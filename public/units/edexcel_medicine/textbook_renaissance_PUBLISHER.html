@@ -3,15 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <title>The History Revision Hub &bull; The Medical Renaissance in Britain (c1500–c1700) Master Textbook</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,400;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/fonts/editorial-fonts.css">
   <style>
     *, *:before, *:after { box-sizing: border-box; }
 
     @page {
       size: A4 portrait;
-      margin: 12mm 14mm 12mm 14mm;
+      margin: 0;
     }
 
     body {
@@ -27,9 +25,10 @@
     }
 
     .page {
-      width: 100%;
-      height: 273mm;
-      max-height: 273mm;
+      width: 210mm;
+      height: 297mm;
+      max-height: 297mm;
+      padding: 12mm 14mm 12mm 14mm;
       overflow: hidden;
       page-break-after: always;
       break-after: always;
@@ -37,6 +36,7 @@
       flex-direction: column;
       justify-content: space-between;
       position: relative;
+      background: #ffffff;
     }
 
     /* Common Running Header & Footer */
@@ -74,7 +74,7 @@
        PAGE 1: MASTER FRONT COVER
        ========================================================================== */
     .cover-page {
-      padding: 0;
+      padding: 12mm 14mm 12mm 14mm;
     }
 
     .cover-top-masthead {
@@ -97,7 +97,7 @@
 
     .masthead-badge {
       font-family: 'Inter', sans-serif;
-      font-size: 7.5pt;
+      font-size: 7.6pt;
       font-weight: 800;
       background: #1e3a8a;
       color: #ffffff;
@@ -142,13 +142,15 @@
       margin: 0;
     }
 
-    /* Middle Row: Calibrated 54mm height */
+    /* Middle Row: Calibrated 55mm height */
     .cover-middle-row {
       display: grid;
       grid-template-columns: 80mm 1fr;
       gap: 9px;
-      margin-bottom: 3px;
-      height: 54mm;
+      margin-bottom: 4px;
+      height: 55mm;
+      min-height: 0;
+      overflow: hidden;
       flex-shrink: 0;
     }
 
@@ -160,41 +162,57 @@
       display: flex;
       flex-direction: column;
       height: 100%;
+      min-height: 0;
+      overflow: hidden;
     }
 
     .cover-hero-artwork-frame {
       flex: 1;
+      min-height: 0;
       overflow: hidden;
       border-radius: 3px;
-      background: #ffffff;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
     }
 
     .cover-hero-img {
       width: 100%;
       height: 100%;
-      object-fit: cover;
-      object-position: center 25%;
+      object-fit: contain;
       display: block;
     }
 
     .cover-hero-caption {
       font-family: 'Inter', sans-serif;
-      font-size: 6.4pt;
-      line-height: 1.2;
+      font-size: 7.55pt;
+      line-height: 1.18;
       color: #475569;
       margin-top: 2px;
+      flex-shrink: 0;
     }
 
     .cover-synopsis-card {
       border: 1px solid #cbd5e1;
       border-left: 4px solid #1e3a8a;
       border-radius: 4px;
-      padding: 5px 9px;
+      padding: 6px 10px;
       background: #ffffff;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       height: 100%;
+      min-height: 0;
+      overflow: hidden;
+    }
+
+    .cover-synopsis-body {
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
     }
 
     .blurb-header {
@@ -228,7 +246,7 @@
 
     .cover-overview-footer {
       font-family: 'Inter', sans-serif;
-      font-size: 6.8pt;
+      font-size: 7.55pt;
       color: #64748b;
       border-top: 1px solid #e2e8f0;
       padding-top: 2px;
@@ -272,7 +290,7 @@
 
     .dossier-header-badge {
       font-family: 'Inter', sans-serif;
-      font-size: 7.2pt;
+      font-size: 7.55pt;
       font-weight: 800;
       color: #93c5fd;
       letter-spacing: 0.04em;
@@ -332,7 +350,7 @@
 
     .card-heading {
       font-family: 'Inter', sans-serif;
-      font-size: 9.0pt;
+      font-size: 8.6pt;
       font-weight: 900;
       color: #0f172a;
       line-height: 1.15;
@@ -385,8 +403,8 @@
       align-items: flex-start;
       gap: 4px;
       font-family: 'Inter', sans-serif;
-      font-size: 7.2pt;
-      line-height: 1.22;
+      font-size: 7.55pt;
+      line-height: 1.18;
       color: #334155;
     }
 
@@ -411,10 +429,10 @@
     .master-exam-ribbon {
       background: #0f172a;
       color: #ffffff;
-      padding: 3.5px 9px;
+      padding: 4px 10px;
       display: flex;
       justify-content: space-between;
-      gap: 8px;
+      gap: 10px;
       border-top: 2px solid #1e3a8a;
       align-items: center;
       flex-shrink: 0;
@@ -429,9 +447,9 @@
 
     .ribbon-cell-title {
       font-family: 'Inter', sans-serif;
-      font-size: 6.1pt;
+      font-size: 7.5pt;
       font-weight: 900;
-      letter-spacing: 0.06em;
+      letter-spacing: 0.03em;
       text-transform: uppercase;
       color: #93c5fd;
       margin-bottom: 1px;
@@ -440,7 +458,7 @@
 
     .ribbon-cell-content {
       font-family: 'Inter', sans-serif;
-      font-size: 6.35pt;
+      font-size: 7.55pt;
       font-weight: 700;
       color: #e2e8f0;
       line-height: 1.2;
@@ -462,13 +480,13 @@
        SPREAD PAGES: DOUBLE-PAGE NARRATIVE
        ========================================================================== */
     .spread-page {
-      padding: 0;
+      padding: 12mm 18mm 12mm 18mm;
     }
 
     .spread-banner {
       border-bottom: 1.5px solid #0f172a;
-      padding-bottom: 3.5px;
-      margin-bottom: 5px;
+      padding-bottom: 6px;
+      margin-bottom: 8px;
       flex-shrink: 0;
     }
 
@@ -476,24 +494,24 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 2px;
+      margin-bottom: 3px;
     }
 
     .enquiry-pill {
       font-family: 'Inter', sans-serif;
-      font-size: 6.8pt;
+      font-size: 7.0pt;
       font-weight: 800;
       letter-spacing: 0.12em;
       text-transform: uppercase;
       background: #0f172a;
       color: #ffffff;
-      padding: 1.5px 6px;
+      padding: 2px 7px;
       border-radius: 2px;
     }
 
     .spec-tag {
       font-family: 'Inter', sans-serif;
-      font-size: 6.5pt;
+      font-size: 6.8pt;
       font-weight: 700;
       color: #64748b;
       letter-spacing: 0.06em;
@@ -502,40 +520,143 @@
 
     .enquiry-title {
       font-family: 'Cinzel', serif;
-      font-size: 11.5pt;
+      font-size: 13.5pt;
       font-weight: 800;
       color: #0f172a;
-      margin: 0 0 2.5px 0;
+      margin: 0 0 4px 0;
       line-height: 1.15;
+    }
+
+    .enquiry-title.recto-title {
+      font-size: 12.0pt;
     }
 
     .enquiry-question-box {
       background: #f1f5f9;
-      border-left: 3px solid #0f172a;
-      padding: 2.5px 6px;
-      font-size: 7.3pt;
+      border-left: 3.5px solid #0f172a;
+      padding: 4.5px 9px;
+      font-size: 8.6pt;
       display: flex;
       align-items: center;
-      gap: 6px;
+      gap: 7px;
     }
 
     .eq-badge {
       font-family: 'Inter', sans-serif;
-      font-size: 6pt;
+      font-size: 6.3pt;
       font-weight: 900;
       letter-spacing: 0.08em;
       text-transform: uppercase;
       background: #0f172a;
       color: #ffffff;
-      padding: 1px 5px;
+      padding: 1.5px 6px;
       border-radius: 2px;
       flex-shrink: 0;
     }
 
     .eq-text {
       font-family: 'Playfair Display', Georgia, serif;
-      font-size: 7.6pt;
+      font-size: 8.8pt;
+      line-height: 1.30;
       color: #1e293b;
+    }
+
+    /* 5-Stage Narrative Arc Flow Bar (Verso only) */
+    .story-flow {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      border: 1px solid #cbd5e1;
+      border-radius: 4px;
+      overflow: hidden;
+      margin-bottom: 9px;
+      background: #ffffff;
+      flex-shrink: 0;
+    }
+
+    .flow-cell {
+      display: flex;
+      flex-direction: column;
+      border-right: 1px solid #cbd5e1;
+      min-width: 0;
+    }
+
+    .flow-cell:last-child {
+      border-right: none;
+    }
+
+    .flow-kicker {
+      font-family: 'Inter', sans-serif;
+      font-size: 6.3pt;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      padding: 2.5px 5px;
+      text-align: center;
+      color: #ffffff;
+      background: #334155;
+      line-height: 1.18;
+    }
+
+    .flow-cell.flow-part1 .flow-kicker {
+      background: #1e3a8a;
+    }
+
+    .flow-title {
+      font-family: 'Inter', sans-serif;
+      font-size: 6.8pt;
+      font-weight: 700;
+      line-height: 1.24;
+      color: #0f172a;
+      padding: 4px 5px;
+      text-align: center;
+      background: #f8fafc;
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .flow-cell.flow-part1 .flow-title {
+      background: #eff6ff;
+      color: #1e3a8a;
+    }
+
+    /* Facing-Page Reading Bridge (Verso only) */
+    .verso-bridge {
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #1e3a8a;
+      background: #f8fafc;
+      border-radius: 3px;
+      padding: 5px 9px;
+      margin-top: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .bridge-pill {
+      font-family: 'Inter', sans-serif;
+      font-size: 6.2pt;
+      font-weight: 900;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      background: #1e3a8a;
+      color: #ffffff;
+      padding: 2px 6px;
+      border-radius: 2px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .bridge-text {
+      font-family: 'Inter', sans-serif;
+      font-size: 7.2pt;
+      line-height: 1.28;
+      color: #334155;
+    }
+
+    .bridge-text strong {
+      color: #0f172a;
     }
 
     .spread-body {
@@ -543,12 +664,12 @@
       display: flex;
       flex-direction: column;
       min-height: 0;
-      margin-bottom: 12px;
+      margin-bottom: 0;
     }
 
     .prose-columns {
       column-count: 2;
-      column-gap: 16px;
+      column-gap: 8mm;
       column-fill: balance;
       text-align: justify;
       text-justify: inter-word;
@@ -557,20 +678,24 @@
 
     .block-section {
       break-inside: auto;
-      margin-bottom: 5px;
+      margin-bottom: 8px;
+    }
+
+    .block-section:last-child {
+      margin-bottom: 0;
     }
 
     .block-header {
       break-after: avoid;
       break-inside: avoid;
       font-family: 'Inter', sans-serif;
-      font-size: 8.2pt;
+      font-size: 9.4pt;
       font-weight: 800;
       color: #0f172a;
-      margin-bottom: 2.5px;
-      border-bottom: 1px solid #cbd5e1;
-      padding-bottom: 1.5px;
-      letter-spacing: 0.02em;
+      margin: 0 0 4px 0;
+      border-bottom: 1.2px solid #cbd5e1;
+      padding-bottom: 2.5px;
+      letter-spacing: 0.015em;
     }
 
     .block-workbook-question {
@@ -578,73 +703,118 @@
       break-after: avoid;
       background: #f8fafc;
       border-left: 2.5px solid #1e3a8a;
-      padding: 1.5px 6px;
-      margin: 1.5px 0 2.5px 0;
+      padding: 3.5px 7px;
+      margin: 2.5px 0 6px 0;
       border-radius: 0 2px 2px 0;
-      line-height: 1.22;
+      line-height: 1.26;
     }
 
     .block-workbook-question .bwq-text {
       font-family: 'Playfair Display', Georgia, serif;
       font-style: italic;
       font-weight: 600;
-      font-size: 7.2pt;
+      font-size: 8.4pt;
       color: #1e3a8a;
-      line-height: 1.2;
+      line-height: 1.26;
       display: block;
-    }
-
-    .verso-page .block-workbook-question {
-      margin: 1.5px 0 3.0px 0;
-      padding: 1.5px 6px;
-    }
-    .verso-page .block-workbook-question .bwq-text {
-      font-size: 7.3pt;
-    }
-
-    .recto-page .block-workbook-question {
-      margin: 1.0px 0 2.0px 0;
-      padding: 1.0px 5px;
-    }
-    .recto-page .block-workbook-question .bwq-text {
-      font-size: 6.9pt;
-      line-height: 1.18;
     }
 
     .prose-p {
       font-family: 'Lora', Georgia, serif;
-      font-size: 11.2pt;
-      line-height: 1.54;
+      font-size: 11.5pt;
+      line-height: 1.56;
       color: #1e293b;
       margin: 0 0 6px 0;
       text-indent: 0;
     }
 
-    /* Calibrated Base Typography per Page Type (Verso vs Recto) */
-    .verso-page .prose-p {
-      font-size: 11.0pt;
-      line-height: 1.50;
-      margin: 0 0 6.0px 0;
-    }
-    .verso-page .block-section {
-      margin-bottom: 6.5px;
-    }
-    .verso-page .block-header {
-      font-size: 8.4pt;
-      margin-bottom: 2.5px;
+    .prose-p:last-child {
+      margin-bottom: 0;
     }
 
-    .recto-page .prose-p {
-      font-size: 9.6pt;
+    /* ==========================================================================
+       PAGE 15: HISTORIC ENVIRONMENT ANATOMY & EVACUATION ATLAS
+       ========================================================================== */
+    .atlas-main {
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      gap: 10px;
+    }
+
+    .atlas-dual-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .atlas-card {
+      border: 1px solid #cbd5e1;
+      border-radius: 4px;
+      padding: 6px;
+      background: #fafaf9;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .atlas-img-frame {
+      height: 76mm;
+      overflow: hidden;
+      border-radius: 3px;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .atlas-img-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    .atlas-caption {
+      font-family: 'Inter', sans-serif;
+      font-size: 7.6pt;
+      color: #334155;
+      margin-top: 5px;
+      line-height: 1.30;
+    }
+
+    .flashpoints-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 9px;
+      align-content: start;
+    }
+
+    .fp-card {
+      border: 1px solid #cbd5e1;
+      border-left: 4px solid #1e3a8a;
+      border-radius: 4px;
+      padding: 8px 11px;
+      background: #ffffff;
+    }
+
+    .fp-title {
+      font-family: 'Inter', sans-serif;
+      font-size: 8.8pt;
+      font-weight: 800;
+      color: #0f172a;
+      margin: 0 0 4px 0;
+    }
+
+    .fp-body {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 8.4pt;
+      color: #334155;
       line-height: 1.38;
-      margin: 0 0 3.5px 0;
-    }
-    .recto-page .block-section {
-      margin-bottom: 3.5px;
-    }
-    .recto-page .block-header {
-      font-size: 7.8pt;
-      margin-bottom: 1.6px;
+      margin: 0;
     }
 
     /* ==========================================================================
@@ -702,7 +872,7 @@
     }
 
     .milestone-date-badge {
-      width: 20mm;
+      width: 25mm;
       flex-shrink: 0;
       font-family: 'Inter', sans-serif;
       font-size: 7.4pt;
@@ -710,6 +880,7 @@
       color: #1e3a8a;
       text-align: right;
       padding-top: 1px;
+      white-space: nowrap;
     }
 
     .milestone-connector {
@@ -772,7 +943,7 @@
        BACK COVER: MASTER KNOWLEDGE RETRIEVAL QUIZ
        ========================================================================== */
     .quiz-page {
-      padding: 0;
+      padding: 12mm 14mm 12mm 14mm;
     }
 
     .quiz-masthead {
@@ -815,7 +986,7 @@
       border-radius: 3px;
       padding: 3.5px 8px;
       font-family: 'Inter', sans-serif;
-      font-size: 6.4pt;
+      font-size: 7.6pt;
       line-height: 1.25;
       color: #334155;
       margin-bottom: 6px;
@@ -875,18 +1046,18 @@
       padding: 0;
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
+      justify-content: flex-start;
       flex: 1;
-      gap: 2px;
+      gap: 4px;
     }
 
     .quiz-card-list li {
       display: flex;
       align-items: flex-start;
-      gap: 3px;
+      gap: 4px;
       font-family: 'Lora', Georgia, serif;
-      font-size: 6.6pt;
-      line-height: 1.22;
+      font-size: 7.4pt;
+      line-height: 1.26;
       color: #1e293b;
     }
 
@@ -895,11 +1066,18 @@
       font-weight: 800;
       color: #0f172a;
       flex-shrink: 0;
-      min-width: 12px;
+      min-width: 14px;
     }
 
     .q-txt {
       flex: 1;
+    }
+
+    @media print {
+      .page:last-of-type {
+        page-break-after: avoid !important;
+        break-after: avoid !important;
+      }
     }
   </style>
 </head>
@@ -932,7 +1110,7 @@
         </div>
 
         <div class="cover-synopsis-card">
-          <div>
+          <div class="cover-synopsis-body">
             <div class="blurb-header">HISTORICAL OVERVIEW &bull; c1500–c1700</div>
             <div class="cover-synopsis-quote">
               <p>The collapse of feudalism, the printing press, and Renaissance humanism dismantled the Church's monopoly over medical learning. Scholars began questioning ancient texts, insisting that knowledge must rest on direct anatomical dissection and observable evidence. In 1543, Andreas Vesalius published De Humani Corporis Fabrica, proving Galen had committed over two hundred anatomical errors.</p>
@@ -1080,15 +1258,15 @@
       <div class="master-exam-ribbon">
         <div class="ribbon-cell">
           <div class="ribbon-cell-title">Specification Paper</div>
-          <div class="ribbon-cell-content">Paper 1 Option 11 &bull; Thematic Study</div>
+          <div class="ribbon-cell-content">Paper 1 Option 11 &bull; Thematic</div>
         </div>
         <div class="ribbon-cell">
           <div class="ribbon-cell-title">Section B Question Architecture</div>
-          <div class="ribbon-cell-content">Q3: Similarity/Diff [4m] &bull; Q4: Causation [12m] &bull; Q5/Q6: Essay [16m+4m]</div>
+          <div class="ribbon-cell-content">Q3 [4m] &bull; Q4 [12m] &bull; Q5/6 [16m + 4 SPaG]</div>
         </div>
         <div class="ribbon-cell">
           <div class="ribbon-cell-title">Assessment Weighting</div>
-          <div class="ribbon-cell-content">36 Raw Marks + 4 SPaG &bull; 70% of Paper 1 Total</div>
+          <div class="ribbon-cell-content">36 Marks + 4 SPaG (70% Paper 1)</div>
         </div>
       </div>
     
@@ -1123,23 +1301,47 @@
         </div>
       </div>
 
+      <div class="story-flow">
+          <div class="flow-cell flow-part1">
+            <div class="flow-kicker">c1440–1476</div>
+            <div class="flow-title">The Printing Press and the Information Revolution</div>
+          </div>
+          <div class="flow-cell flow-part1">
+            <div class="flow-kicker">c1500</div>
+            <div class="flow-title">Renaissance Humanism: Questioning Ancient Authority</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">1660–1662</div>
+            <div class="flow-title">The Royal Society and the Spirit of Nullius in Verba</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">1665</div>
+            <div class="flow-title">Philosophical Transactions and Empirical Peer Review</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">1665–1676</div>
+            <div class="flow-title">Early Microscopes and Microscopic Anatomy</div>
+          </div></div>
+
       <div class="spread-body">
         <div class="prose-columns">
           
           <div class="block-section">
             <h3 class="block-header">Stage 1 &mdash; The Printing Press and the Information Revolution (c1440–c1500)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why did printing break the clerical monopoly on medical learning?&rdquo;</span></div>
-            <p class="prose-p"><p>During the Medical Renaissance from 1500 to 1700, new print technology transformed the <strong>transmission of ideas</strong> across Europe. Around 1440 in Germany, <strong>Johannes Gutenberg</strong> built the <strong>printing press</strong> using movable metal type. In 1476, William Caxton opened England's first print shop in Westminster, ending slow hand-copying by monks.</p><p>Printed books soon changed how doctors debated <strong>disease and illness</strong>. Because print made identical pages without tired scribes' copying errors, clear <strong>woodcut</strong> body drawings spread in thousands of copies. Cheap printed books broke Church control over which medical ideas reached readers.</p></p>
+            <p class="prose-p">During the Medical Renaissance from 1500 to 1700, new print technology transformed the <strong>transmission of ideas</strong> across Europe. Around 1440 in Germany, <strong>Johannes Gutenberg</strong> built the <strong>printing press</strong> using movable metal type. In 1476, William Caxton opened England's first print shop in Westminster, ending slow hand-copying by monks.</p><p class="prose-p">Printed books soon changed how doctors debated <strong>disease and illness</strong>. Because print made identical pages without tired scribes' copying errors, clear <strong>woodcut</strong> body drawings spread in thousands of copies. Cheap printed books broke Church control over which medical ideas reached readers.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 2 &mdash; Renaissance Humanism: Questioning Ancient Authority</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;How did humanism inspire physicians to challenge Galen?&rdquo;</span></div>
-            <p class="prose-p"><p>Alongside printing, <strong>Renaissance Humanism</strong> prized fresh study of the real world over blind faith in Church rules. After Constantinople fell in 1453, scholars brought old Greek medical scrolls to Italy. Comparing Greek books with medieval Latin copies showed that centuries of poor copying had twisted old teachings.</p><p>Finding those mistakes sparked new curiosity across Europe's medical schools. Instead of treating old books as untouchable truth, doctors began testing Galen's ideas through <strong>direct human dissection</strong>. This questioning mindset paved the way for a <strong>scientific approach</strong> to medicine.</p></p>
+            <p class="prose-p">Alongside printing, <strong>Renaissance Humanism</strong> prized fresh study of the real world over blind faith in Church rules. After Constantinople fell in 1453, scholars brought old Greek medical scrolls to Italy. Comparing Greek books with medieval Latin copies showed that centuries of poor copying had twisted old teachings.</p><p class="prose-p">Finding those mistakes sparked new curiosity across Europe's medical schools. Instead of treating old books as untouchable truth, doctors began testing Galen's ideas through <strong>direct human dissection</strong>. This questioning mindset paved the way for a <strong>scientific approach</strong> to medicine.</p>
           </div>
         </div>
       </div>
+
+      <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 3 (PART II)</span><span class="bridge-text"><strong>Stage 3:</strong> The Royal Society and the Spirit of Nullius in Verba &bull; <strong>Stage 4:</strong> Philosophical Transactions and Empirical Peer Review &bull; <strong>Stage 5:</strong> Early Microscopes and Microscopic Anatomy</span></div>
 
       <footer class="page-footer">
         <span class="footer-left">Page 2 &bull; Enquiry 01: The New Spirit of Enquiry</span>
@@ -1160,7 +1362,7 @@
           <span class="enquiry-pill" style="background: #1e3a8a;">ENQUIRY 01 &bull; PART II</span>
           <span class="spec-tag" style="color: #1e3a8a; font-weight: 700;">Turning Points &amp; Historical Consequences</span>
         </div>
-        <h2 class="enquiry-title" style="font-size: 11pt;">Nullius in Verba & The Royal Society (1660)</h2>
+        <h2 class="enquiry-title recto-title">Nullius in Verba & The Royal Society (1660)</h2>
         <div class="enquiry-question-box" style="border-left-color: #1e3a8a; background: #eff6ff;">
           <span class="eq-badge" style="background: #1e3a8a;">DECISIVE HISTORICAL MECHANISM</span>
           <span class="eq-text" style="color: #1e3a8a;">Transformed medical enquiry from passive philosophical debate into active empirical investigation.</span>
@@ -1173,21 +1375,21 @@
           <div class="block-section">
             <h3 class="block-header">Stage 3 &mdash; The Royal Society and the Spirit of Nullius in Verba (1660)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why was experimental observation central to the Royal Society?&rdquo;</span></div>
-            <p class="prose-p"><p>In November <strong>1660</strong>, thinkers Christopher Wren, Robert Boyle, and John Wilkins met in London to start the <strong>Royal Society</strong>. Their group pushed hands-on tests over dusty book debates. In 1662, <strong>King Charles II</strong> gave them a Royal Charter, lending royal backing to new science.</p><p>Crucially, the <strong>work of the Royal Society</strong> lived by its Latin motto, <strong>Nullius in Verba</strong>, meaning "Take nobody's word for it." Fellows argued that real proof must replace blind trust in Galen. Every medical claim had to be shown openly through <strong>repeatable tests</strong> before live witnesses.</p></p>
+            <p class="prose-p">In November <strong>1660</strong>, thinkers Christopher Wren, Robert Boyle, and John Wilkins met in London to start the <strong>Royal Society</strong>. Their group pushed hands-on tests over dusty book debates. In 1662, <strong>King Charles II</strong> gave them a Royal Charter, lending royal backing to new science.</p><p class="prose-p">Crucially, the <strong>work of the Royal Society</strong> lived by its Latin motto, <strong>Nullius in Verba</strong>, meaning "Take nobody's word for it." Fellows argued that real proof must replace blind trust in Galen. Every medical claim had to be shown openly through <strong>repeatable tests</strong> before live witnesses.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 4 &mdash; Philosophical Transactions and Empirical Peer Review (1665)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;How did scientific journals speed up the exchange of medical knowledge?&rdquo;</span></div>
-            <p class="prose-p"><p>To spread news beyond London, Royal Society secretary Henry Oldenburg started <strong>Philosophical Transactions</strong> in <strong>1665</strong>. As the world's first science journal, it gave researchers a regular printed forum. Written in clear English and Latin, monthly issues sped up the <strong>transmission of ideas</strong> far faster than thick, pricey textbooks.</p><p>Oldenburg also had expert panels check papers before print to weed out weak claims. Early issues shared trials on <strong>blood transfusions</strong>, breathing, and magnified tissues so distant thinkers could repeat tests within weeks. Open print debate slowly replaced medieval secrecy.</p></p>
+            <p class="prose-p">To spread news beyond London, Royal Society secretary Henry Oldenburg started <strong>Philosophical Transactions</strong> in <strong>1665</strong>. As the world's first science journal, it gave researchers a regular printed forum. Written in clear English and Latin, monthly issues sped up the <strong>transmission of ideas</strong> far faster than thick, pricey textbooks.</p><p class="prose-p">Oldenburg also had expert panels check papers before print to weed out weak claims. Early issues shared trials on <strong>blood transfusions</strong>, breathing, and magnified tissues so distant thinkers could repeat tests within weeks. Open print debate slowly replaced medieval secrecy.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 5 &mdash; Early Microscopes and Microscopic Anatomy (1665–1680s)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why did 17th-century microscopes fail to transform medical treatment?&rdquo;</span></div>
-            <p class="prose-p"><p>Skilled Dutch and English lens makers also built stronger microscopes to see beyond the naked eye. In 1665, <strong>Robert Hooke</strong> published <strong>Micrographia</strong>, showing huge drawings of fleas and tiny cork plant units he named cells. In the 1670s, <strong>Antony van Leeuwenhoek</strong> spotted tiny germs in pond water and tooth plaque.</p><p>Yet early glass lenses blurred edges with fuzzy colour rings, stopping doctors from tracking germs inside human flesh. Because nobody linked those tiny specks to sickness, miasma and the <strong>Four Humours</strong> still ruled bedside care. Print and lenses broke old rules, yet cures lagged behind.</p></p>
+            <p class="prose-p">Skilled Dutch and English lens makers also built stronger microscopes to see beyond the naked eye. In 1665, <strong>Robert Hooke</strong> published <strong>Micrographia</strong>, showing huge drawings of fleas and tiny cork plant units he named cells. In the 1670s, <strong>Antony van Leeuwenhoek</strong> spotted tiny germs in pond water and tooth plaque.</p><p class="prose-p">Yet early glass lenses blurred edges with fuzzy colour rings, stopping doctors from tracking germs inside human flesh. Because nobody linked those tiny specks to sickness, miasma and the <strong>Four Humours</strong> still ruled bedside care. Print and lenses broke old rules, yet cures lagged behind.</p>
           </div>
         </div>
       </div>
@@ -1218,23 +1420,47 @@
         </div>
       </div>
 
+      <div class="story-flow">
+          <div class="flow-cell flow-part1">
+            <div class="flow-kicker">1660s</div>
+            <div class="flow-title">Thomas Sydenham: The Art of Bedside Observation</div>
+          </div>
+          <div class="flow-cell flow-part1">
+            <div class="flow-kicker">1666–1670s</div>
+            <div class="flow-title">Empirical Therapeutics: Cinchona Bark for Malaria</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">c1670s</div>
+            <div class="flow-title">The Cool Therapy for Smallpox Fevers</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">1676</div>
+            <div class="flow-title">Disease Classification and Observationes Medicae</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">1680s</div>
+            <div class="flow-title">Conservative Resistance and the Limits of Sydenham's Impact</div>
+          </div></div>
+
       <div class="spread-body">
         <div class="prose-columns">
           
           <div class="block-section">
             <h3 class="block-header">Stage 1 &mdash; Thomas Sydenham: The Art of Bedside Observation</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why did Sydenham believe bedside observation surpassed textbook learning?&rdquo;</span></div>
-            <p class="prose-p"><p>In seventeenth-century London, English doctor <strong>Thomas Sydenham</strong> built a <strong>scientific approach</strong> to <strong>improving diagnosis</strong>. Claiming true skill came from sickrooms rather than Galen's books or star charts, he studied real illnesses closely instead of guessing humours. Medical skill, Sydenham insisted, had to be learned at the patient's <strong>bedside</strong>.</p><p>Sitting beside hundreds of feverish Londoners, Sydenham tracked pulse, skin colour, breathing, and fever swings day by day. Seeing bodies often recover on their own, he urged doctors to watch natural healing instead of rushing harsh purges. Careful daily <strong>case notes</strong> curbed harmful over-treatment.</p></p>
+            <p class="prose-p">In seventeenth-century London, English doctor <strong>Thomas Sydenham</strong> built a <strong>scientific approach</strong> to <strong>improving diagnosis</strong>. Claiming true skill came from sickrooms rather than Galen's books or star charts, he studied real illnesses closely instead of guessing humours. Medical skill, Sydenham insisted, had to be learned at the patient's <strong>bedside</strong>.</p><p class="prose-p">Sitting beside hundreds of feverish Londoners, Sydenham tracked pulse, skin colour, breathing, and fever swings day by day. Seeing bodies often recover on their own, he urged doctors to watch natural healing instead of rushing harsh purges. Careful daily <strong>case notes</strong> curbed harmful over-treatment.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 2 &mdash; Empirical Therapeutics: Cinchona Bark for Malaria</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why did cinchona bark for malaria challenge traditional humoral balance?&rdquo;</span></div>
-            <p class="prose-p"><p>Sydenham also backed cures that worked in real sickrooms rather than fitting Galen's rules. To treat <strong>ague</strong>, England's name for shivering malaria fevers, he used <strong>cinchona bark</strong> from Peru in South America. Rich in natural <strong>quinine</strong>, the foreign bark angered old doctors because it fitted no humoral rule.</p><p>Yet cinchona bark stopped recurring ague fevers cleanly without bleeding or purging. Proving one target drug cured one disease, Sydenham also mixed <strong>laudanum</strong> from opium and sherry to ease pain. Real sickbed results were starting to beat ancient books.</p></p>
+            <p class="prose-p">Sydenham also backed cures that worked in real sickrooms rather than fitting Galen's rules. To treat <strong>ague</strong>, England's name for shivering malaria fevers, he used <strong>cinchona bark</strong> from Peru in South America. Rich in natural <strong>quinine</strong>, the foreign bark angered old doctors because it fitted no humoral rule.</p><p class="prose-p">Yet cinchona bark stopped recurring ague fevers cleanly without bleeding or purging. Proving one target drug cured one disease, Sydenham also mixed <strong>laudanum</strong> from opium and sherry to ease pain. Real sickbed results were starting to beat ancient books.</p>
           </div>
         </div>
       </div>
+
+      <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 5 (PART II)</span><span class="bridge-text"><strong>Stage 3:</strong> The Cool Therapy for Smallpox Fevers &bull; <strong>Stage 4:</strong> Disease Classification and Observationes Medicae &bull; <strong>Stage 5:</strong> Conservative Resistance and the Limits of Sydenham's Impact</span></div>
 
       <footer class="page-footer">
         <span class="footer-left">Page 4 &bull; Enquiry 02: Thomas Sydenham & The Art of Bedside Observation</span>
@@ -1255,7 +1481,7 @@
           <span class="enquiry-pill" style="background: #1e3a8a;">ENQUIRY 02 &bull; PART II</span>
           <span class="spec-tag" style="color: #1e3a8a; font-weight: 700;">Turning Points &amp; Historical Consequences</span>
         </div>
-        <h2 class="enquiry-title" style="font-size: 11pt;">Sydenham & The Concept of Disease Species</h2>
+        <h2 class="enquiry-title recto-title">Sydenham & The Concept of Disease Species</h2>
         <div class="enquiry-question-box" style="border-left-color: #1e3a8a; background: #eff6ff;">
           <span class="eq-badge" style="background: #1e3a8a;">DECISIVE HISTORICAL MECHANISM</span>
           <span class="eq-text" style="color: #1e3a8a;">Sydenham moved medicine away from individual humoural imbalance toward specific, identifiable disease entities.</span>
@@ -1268,21 +1494,21 @@
           <div class="block-section">
             <h3 class="block-header">Stage 3 &mdash; The Cool Therapy for Smallpox Fevers</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why did Sydenham’s cool treatment drastically cut smallpox deaths?&rdquo;</span></div>
-            <p class="prose-p"><p>Close bedside watching next led Sydenham to challenge standard cures during fierce smallpox outbreaks. Old-school doctors used the <strong>sweating method</strong>, trapping sick patients under thick quilts in shut, airless rooms and pouring hot spiced drinks down them. Trapping body heat often caused severe thirst and <strong>fatal heatstroke</strong>.</p><p>Trusting sickroom proof instead, Sydenham started his gentle <strong>cool therapy</strong> plan to bring fevers down safely. He threw bedroom windows open for fresh air, stripped off heavy blankets, and served light broths with cool <strong>barley water</strong>. Kept cool and hydrated, far more smallpox patients survived.</p></p>
+            <p class="prose-p">Close bedside watching next led Sydenham to challenge standard cures during fierce smallpox outbreaks. Old-school doctors used the <strong>sweating method</strong>, trapping sick patients under thick quilts in shut, airless rooms and pouring hot spiced drinks down them. Trapping body heat often caused severe thirst and <strong>fatal heatstroke</strong>.</p><p class="prose-p">Trusting sickroom proof instead, Sydenham started his gentle <strong>cool therapy</strong> plan to bring fevers down safely. He threw bedroom windows open for fresh air, stripped off heavy blankets, and served light broths with cool <strong>barley water</strong>. Kept cool and hydrated, far more smallpox patients survived.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 4 &mdash; Disease Classification and Observationes Medicae (1676)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;How did classifying diseases challenge traditional individual humoral theory?&rdquo;</span></div>
-            <p class="prose-p"><p>Sydenham's boldest step in <strong>improving diagnosis</strong> grouped illnesses into clear families, much like plants in a garden book. Showing that different patients with the same illness shared core signs broke Galen's old claim. Every sick person did not just have a one-off <strong>humoral mix</strong>.</p><p>In <strong>1676</strong>, Sydenham published <strong>Observationes Medicae</strong>, setting out clear bedside signs for smallpox, dysentery, and gout. He separated <strong>measles and scarlet fever</strong> as two distinct illnesses for the first time. Medical students across Britain and Europe used his handbook for two hundred years.</p></p>
+            <p class="prose-p">Sydenham's boldest step in <strong>improving diagnosis</strong> grouped illnesses into clear families, much like plants in a garden book. Showing that different patients with the same illness shared core signs broke Galen's old claim. Every sick person did not just have a one-off <strong>humoral mix</strong>.</p><p class="prose-p">In <strong>1676</strong>, Sydenham published <strong>Observationes Medicae</strong>, setting out clear bedside signs for smallpox, dysentery, and gout. He separated <strong>measles and scarlet fever</strong> as two distinct illnesses for the first time. Medical students across Britain and Europe used his handbook for two hundred years.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 5 &mdash; Conservative Resistance and the Limits of Sydenham's Impact</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why did medical treatments remain mostly medieval despite Sydenham?&rdquo;</span></div>
-            <p class="prose-p"><p>Even so, Sydenham's sharp attacks on Latin book-learning angered London's elite <strong>Royal College of Physicians</strong>. Traditional fellows blocked his top fellowship, while Oxford and Cambridge kept teaching Galen's books. Stubborn resistance in medical schools slowed change, leaving most country doctors tied to old <strong>Latin</strong> rules.</p><p>Without clear microscope proof of bacteria, Sydenham still blamed <strong>bad air</strong> (miasma) for spreading plagues. For non-feverish illnesses, he even kept ordering traditional <strong>purging</strong>, so everyday British doctors went on bleeding and purging patients for another hundred years.</p></p>
+            <p class="prose-p">Even so, Sydenham's sharp attacks on Latin book-learning angered London's elite <strong>Royal College of Physicians</strong>. Traditional fellows blocked his top fellowship, while Oxford and Cambridge kept teaching Galen's books. Stubborn resistance in medical schools slowed change, leaving most country doctors tied to old <strong>Latin</strong> rules.</p><p class="prose-p">Without clear microscope proof of bacteria, Sydenham still blamed <strong>bad air</strong> (miasma) for spreading plagues. For non-feverish illnesses, he even kept ordering traditional <strong>purging</strong>, so everyday British doctors went on bleeding and purging patients for another hundred years.</p>
           </div>
         </div>
       </div>
@@ -1313,23 +1539,47 @@
         </div>
       </div>
 
+      <div class="story-flow">
+          <div class="flow-cell flow-part1">
+            <div class="flow-kicker">1537</div>
+            <div class="flow-title">Andreas Vesalius and Anatomical Dissection at Padua</div>
+          </div>
+          <div class="flow-cell flow-part1">
+            <div class="flow-kicker">1543</div>
+            <div class="flow-title">De Humani Corporis Fabrica: A Printing Masterpiece</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">1543</div>
+            <div class="flow-title">Correcting Ancient Dogma: Jawbone, Septum and Sternum</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">1544</div>
+            <div class="flow-title">Academic Backlash and Resignation from Padua</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">1545–1553</div>
+            <div class="flow-title">English Dissemination: Thomas Geminus and Surgical Training</div>
+          </div></div>
+
       <div class="spread-body">
         <div class="prose-columns">
           
           <div class="block-section">
             <h3 class="block-header">Stage 1 &mdash; Andreas Vesalius and Anatomical Dissection at Padua (1537)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why was a professor dissecting human bodies revolutionary in 1537?&rdquo;</span></div>
-            <p class="prose-p"><p>Major <strong>improvements in medical training</strong> began in <strong>1537</strong>, when twenty-two-year-old <strong>Andreas Vesalius</strong> became Professor of Surgery and Anatomy at Padua in Italy. Old professors read Latin from high chairs while barbers cut below. Vesalius broke that habit by cutting bodies open with his own hands in front of crowded student benches.</p><p>Letting students inspect real organs up close replaced blind book faith with direct sight. Checking human corpses from Venetian courts against Galen's books, Vesalius proved <strong>around 300 errors</strong>. Because Rome had banned human cutting, Galen had cut <strong>apes, dogs, and pigs</strong> instead.</p></p>
+            <p class="prose-p">Major <strong>improvements in medical training</strong> began in <strong>1537</strong>, when twenty-two-year-old <strong>Andreas Vesalius</strong> became Professor of Surgery and Anatomy at Padua in Italy. Old professors read Latin from high chairs while barbers cut below. Vesalius broke that habit by cutting bodies open with his own hands in front of crowded student benches.</p><p class="prose-p">Letting students inspect real organs up close replaced blind book faith with direct sight. Checking human corpses from Venetian courts against Galen's books, Vesalius proved <strong>around 300 errors</strong>. Because Rome had banned human cutting, Galen had cut <strong>apes, dogs, and pigs</strong> instead.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 2 &mdash; De Humani Corporis Fabrica: A Printing Masterpiece (1543)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why was The Fabrica considered a masterpiece of Renaissance science?&rdquo;</span></div>
-            <p class="prose-p"><p>In <strong>1543</strong>, twenty-eight-year-old Vesalius published his landmark book, <strong>De Humani Corporis Fabrica</strong> (<em>On the Fabric of the Human Body</em>). Printed in Basel by Johannes Oporinus, the large volume spread identical, clean body charts across Europe. Clear notes linked straight to numbered drawings so students everywhere could study true human anatomy.</p><p>Inside stood <strong>over two hundred</strong> fine woodcuts drawn by skilled artists from Titian's workshop, showing layered muscles, nerves, and bones in lifelike poses. Mixing great art, <strong>human dissection</strong>, and print set a bold new standard for Renaissance medical training.</p></p>
+            <p class="prose-p">In <strong>1543</strong>, twenty-eight-year-old Vesalius published his landmark book, <strong>De Humani Corporis Fabrica</strong> (<em>On the Fabric of the Human Body</em>). Printed in Basel by Johannes Oporinus, the large volume spread identical, clean body charts across Europe. Clear notes linked straight to numbered drawings so students everywhere could study true human anatomy.</p><p class="prose-p">Inside stood <strong>over two hundred</strong> fine woodcuts drawn by skilled artists from Titian's workshop, showing layered muscles, nerves, and bones in lifelike poses. Mixing great art, <strong>human dissection</strong>, and print set a bold new standard for Renaissance medical training.</p>
           </div>
         </div>
       </div>
+
+      <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 7 (PART II)</span><span class="bridge-text"><strong>Stage 3:</strong> Correcting Ancient Dogma: Jawbone, Septum and Sternum &bull; <strong>Stage 4:</strong> Academic Backlash and Resignation from Padua &bull; <strong>Stage 5:</strong> English Dissemination: Thomas Geminus and Surgical Training</span></div>
 
       <footer class="page-footer">
         <span class="footer-left">Page 6 &bull; Enquiry 03: Andreas Vesalius & The Anatomical Revolution</span>
@@ -1350,7 +1600,7 @@
           <span class="enquiry-pill" style="background: #1e3a8a;">ENQUIRY 03 &bull; PART II</span>
           <span class="spec-tag" style="color: #1e3a8a; font-weight: 700;">Turning Points &amp; Historical Consequences</span>
         </div>
-        <h2 class="enquiry-title" style="font-size: 11pt;">The Anatomical Breakthrough: Vesalius vs Galen</h2>
+        <h2 class="enquiry-title recto-title">The Anatomical Breakthrough: Vesalius vs Galen</h2>
         <div class="enquiry-question-box" style="border-left-color: #1e3a8a; background: #eff6ff;">
           <span class="eq-badge" style="background: #1e3a8a;">DECISIVE HISTORICAL MECHANISM</span>
           <span class="eq-text" style="color: #1e3a8a;">Vesalius destroyed the myth of classical infallibility and established direct dissection as medical training.</span>
@@ -1363,21 +1613,21 @@
           <div class="block-section">
             <h3 class="block-header">Stage 3 &mdash; Correcting Ancient Dogma: Jawbone, Septum and Sternum</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;How did human dissection prove Galen had relied on apes, pigs, and dogs?&rdquo;</span></div>
-            <p class="prose-p"><p>Through cutting real human bodies, Vesalius proved Galen's famous mistakes one by one. First, he showed the human lower jaw was <strong>one solid bone</strong>, not two halves as in dogs and pigs. Next, he showed the breastbone, or <strong>sternum</strong>, had <strong>three parts</strong> rather than seven, exposing Galen's study of apes.</p><p>Most vital of all was the heart's central dividing wall, or <strong>septum</strong>. Galen claimed blood seeped across through tiny unseen holes, yet Vesalius proved the wall was solid muscle with zero pores. Showing blood could not cross directly paved the way for <strong>William Harvey</strong>.</p></p>
+            <p class="prose-p">Through cutting real human bodies, Vesalius proved Galen's famous mistakes one by one. First, he showed the human lower jaw was <strong>one solid bone</strong>, not two halves as in dogs and pigs. Next, he showed the breastbone, or <strong>sternum</strong>, had <strong>three parts</strong> rather than seven, exposing Galen's study of apes.</p><p class="prose-p">Most vital of all was the heart's central dividing wall, or <strong>septum</strong>. Galen claimed blood seeped across through tiny unseen holes, yet Vesalius proved the wall was solid muscle with zero pores. Showing blood could not cross directly paved the way for <strong>William Harvey</strong>.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 4 &mdash; Academic Backlash and Resignation from Padua (1544)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why did Galenist attacks drive Vesalius to resign from Padua in 1544?&rdquo;</span></div>
-            <p class="prose-p"><p>Challenging fifteen centuries of trusted Latin books sparked fierce anger from Galenist professors who treated ancient books as sacred. In Paris, Vesalius's former teacher Jacobus Sylvius mocked him as arrogant and mad. Refusing to admit Galen was wrong, Sylvius claimed human bodies must have shrunk since Roman times.</p><p>Worn down by bitter attacks from rival teachers, Vesalius quit Padua in <strong>1544</strong> and burned many unpublished notes. Leaving university halls behind, he became royal court doctor to <strong>Emperor Charles V</strong> in Madrid, spending his later years treating rich courtiers instead of writing new books.</p></p>
+            <p class="prose-p">Challenging fifteen centuries of trusted Latin books sparked fierce anger from Galenist professors who treated ancient books as sacred. In Paris, Vesalius's former teacher Jacobus Sylvius mocked him as arrogant and mad. Refusing to admit Galen was wrong, Sylvius claimed human bodies must have shrunk since Roman times.</p><p class="prose-p">Worn down by bitter attacks from rival teachers, Vesalius quit Padua in <strong>1544</strong> and burned many unpublished notes. Leaving university halls behind, he became royal court doctor to <strong>Emperor Charles V</strong> in Madrid, spending his later years treating rich courtiers instead of writing new books.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 5 &mdash; English Dissemination: Thomas Geminus and Surgical Training</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;How did Compendiosa (1545) spread Vesalius’s anatomy to London barber-surgeons?&rdquo;</span></div>
-            <p class="prose-p"><p>Even so, the <strong>impact in England of Vesalius</strong> spread quickly through busy London print shops. In 1545, royal engraver Thomas Geminus copied Vesalius's plates onto sharp <strong>copperplates</strong> in his book <em>Compendiosa</em>. In 1553, Nicholas Udall translated the guide into English so local barber-surgeons who lacked Latin could read it.</p><p>Backed by <strong>King Henry VIII</strong>, who united London's <strong>Company of Barber-Surgeons</strong> in 1540, Vesalius's drawings guided yearly dissections of executed criminals for trainees. While better anatomy did not cure fevers overnight, surgeons learned far more accurately how the body worked.</p></p>
+            <p class="prose-p">Even so, the <strong>impact in England of Vesalius</strong> spread quickly through busy London print shops. In 1545, royal engraver Thomas Geminus copied Vesalius's plates onto sharp <strong>copperplates</strong> in his book <em>Compendiosa</em>. In 1553, Nicholas Udall translated the guide into English so local barber-surgeons who lacked Latin could read it.</p><p class="prose-p">Backed by <strong>King Henry VIII</strong>, who united London's <strong>Company of Barber-Surgeons</strong> in 1540, Vesalius's drawings guided yearly dissections of executed criminals for trainees. While better anatomy did not cure fevers overnight, surgeons learned far more accurately how the body worked.</p>
           </div>
         </div>
       </div>
@@ -1408,23 +1658,47 @@
         </div>
       </div>
 
+      <div class="story-flow">
+          <div class="flow-cell flow-part1">
+            <div class="flow-kicker">c1615</div>
+            <div class="flow-title">William Harvey and Dissecting Cold-Blooded Animals</div>
+          </div>
+          <div class="flow-cell flow-part1">
+            <div class="flow-kicker">1620s</div>
+            <div class="flow-title">The Mechanical Pump and Mathematical Proof of Circulation</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">1628</div>
+            <div class="flow-title">De Motu Cordis (1628) and the Tourniquet Experiment</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">1630s–1650s</div>
+            <div class="flow-title">Professional Scepticism and the Limits of Immediate Impact</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">1661</div>
+            <div class="flow-title">Completing the Circulatory Puzzle: Marcello Malpighi</div>
+          </div></div>
+
       <div class="spread-body">
         <div class="prose-columns">
           
           <div class="block-section">
             <h3 class="block-header">Stage 1 &mdash; William Harvey and Dissecting Cold-Blooded Animals</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why did Harvey study cold-blooded animals to understand the human heart?&rdquo;</span></div>
-            <p class="prose-p"><p>Born in Kent, English royal doctor <strong>William Harvey</strong> studied at Padua under <strong>Girolamo Fabricius</strong>, who had spotted tiny flap-like <strong>valves</strong> inside veins. Fabricius thought those flaps just slowed blood down. Back in London, Harvey saw the flaps forced one-way blood flow back toward the heart.</p><p>Warm-blooded animal hearts beat far too fast for the eye to follow, so Harvey cut open live cold-blooded <strong>frogs, toads, and snakes</strong>. Watching their slow beats showed each squeeze pushed blood outward. Disproving Galen's idea of a passive heat stove, Harvey proved the heart worked like a <strong>muscular pump</strong>.</p></p>
+            <p class="prose-p">Born in Kent, English royal doctor <strong>William Harvey</strong> studied at Padua under <strong>Girolamo Fabricius</strong>, who had spotted tiny flap-like <strong>valves</strong> inside veins. Fabricius thought those flaps just slowed blood down. Back in London, Harvey saw the flaps forced one-way blood flow back toward the heart.</p><p class="prose-p">Warm-blooded animal hearts beat far too fast for the eye to follow, so Harvey cut open live cold-blooded <strong>frogs, toads, and snakes</strong>. Watching their slow beats showed each squeeze pushed blood outward. Disproving Galen's idea of a passive heat stove, Harvey proved the heart worked like a <strong>muscular pump</strong>.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 2 &mdash; The Mechanical Pump and Mathematical Proof of Circulation</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;How did mathematical calculations prove Galen’s theory impossible?&rdquo;</span></div>
-            <p class="prose-p"><p>Next, Harvey used simple <strong>maths</strong> to prove the <strong>circulation of the blood</strong> beyond doubt. Measuring heart chambers, he worked out that two ounces of blood left the heart on each beat. Across seventy beats a minute, the heart pumped <strong>over five hundred pints</strong> an hour, three times an adult's body weight.</p><p>Digested food could never make that huge flood of new blood without bursting every artery open. Harvey's figures shattered Galen's old claim that the <strong>liver</strong> endlessly made fresh blood from food. Instead, Harvey proved the exact same blood moved around the body in an <strong>endless closed loop</strong>.</p></p>
+            <p class="prose-p">Next, Harvey used simple <strong>maths</strong> to prove the <strong>circulation of the blood</strong> beyond doubt. Measuring heart chambers, he worked out that two ounces of blood left the heart on each beat. Across seventy beats a minute, the heart pumped <strong>over five hundred pints</strong> an hour, three times an adult's body weight.</p><p class="prose-p">Digested food could never make that huge flood of new blood without bursting every artery open. Harvey's figures shattered Galen's old claim that the <strong>liver</strong> endlessly made fresh blood from food. Instead, Harvey proved the exact same blood moved around the body in an <strong>endless closed loop</strong>.</p>
           </div>
         </div>
       </div>
+
+      <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 9 (PART II)</span><span class="bridge-text"><strong>Stage 3:</strong> De Motu Cordis (1628) and the Tourniquet Experiment &bull; <strong>Stage 4:</strong> Professional Scepticism and the Limits of Immediate Impact &bull; <strong>Stage 5:</strong> Completing the Circulatory Puzzle: Marcello Malpighi</span></div>
 
       <footer class="page-footer">
         <span class="footer-left">Page 8 &bull; Enquiry 04: William Harvey & The Circulation of the Blood</span>
@@ -1445,7 +1719,7 @@
           <span class="enquiry-pill" style="background: #1e3a8a;">ENQUIRY 04 &bull; PART II</span>
           <span class="spec-tag" style="color: #1e3a8a; font-weight: 700;">Turning Points &amp; Historical Consequences</span>
         </div>
-        <h2 class="enquiry-title" style="font-size: 11pt;">Harvey & The Mechanical Circuit of the Blood</h2>
+        <h2 class="enquiry-title recto-title">Harvey & The Mechanical Circuit of the Blood</h2>
         <div class="enquiry-question-box" style="border-left-color: #1e3a8a; background: #eff6ff;">
           <span class="eq-badge" style="background: #1e3a8a;">DECISIVE HISTORICAL MECHANISM</span>
           <span class="eq-text" style="color: #1e3a8a;">Harvey proved the heart is a muscular pump, though bloodletting continued for over a century due to entrenched tradition.</span>
@@ -1458,21 +1732,21 @@
           <div class="block-section">
             <h3 class="block-header">Stage 3 &mdash; De Motu Cordis (1628) and the Tourniquet Experiment</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;How did Harvey’s 1628 forearm ligature test prove one-way venous flow?&rdquo;</span></div>
-            <p class="prose-p"><p>In <strong>1628</strong>, Harvey published his Latin book <em>De Motu Cordis</em> in Frankfurt so scholars across Europe could test his proof. Inside, he set out a clear <strong>tourniquet test</strong> on a living arm. Tying a tight cord round a volunteer's upper arm cut deep artery flow until the hand turned cold without a pulse.</p><p>Loosening the cord slightly let artery blood rush into the forearm while still blocking surface veins, making veins swell up. Pressing a finger backward down a swollen vein away from the heart hit <strong>one-way valves</strong>, proving visibly that veins carried blood strictly back toward the heart.</p></p>
+            <p class="prose-p">In <strong>1628</strong>, Harvey published his Latin book <em>De Motu Cordis</em> in Frankfurt so scholars across Europe could test his proof. Inside, he set out a clear <strong>tourniquet test</strong> on a living arm. Tying a tight cord round a volunteer's upper arm cut deep artery flow until the hand turned cold without a pulse.</p><p class="prose-p">Loosening the cord slightly let artery blood rush into the forearm while still blocking surface veins, making veins swell up. Pressing a finger backward down a swollen vein away from the heart hit <strong>one-way valves</strong>, proving visibly that veins carried blood strictly back toward the heart.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 4 &mdash; Professional Scepticism and the Limits of Immediate Impact</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why was Harvey’s discovery fiercely rejected by established doctors?&rdquo;</span></div>
-            <p class="prose-p"><p>Despite clear physical proof, conservative doctors clung to fifteen centuries of Galen's teaching. Critics mocked Harvey as a <strong>circulator</strong>, a sneering Latin word for a travelling street quack. Worse still, rich London patients feared a doctor who defied Galen, costing Harvey much of his private income.</p><p>Medical schools in Paris and London took <strong>nearly fifty years</strong> to teach blood circulation in degrees. Nor did Harvey's discovery improve sickbed cures straight away. Doctors still knew nothing of germs or <strong>blood groups</strong> and kept bleeding sick patients for generations.</p></p>
+            <p class="prose-p">Despite clear physical proof, conservative doctors clung to fifteen centuries of Galen's teaching. Critics mocked Harvey as a <strong>circulator</strong>, a sneering Latin word for a travelling street quack. Worse still, rich London patients feared a doctor who defied Galen, costing Harvey much of his private income.</p><p class="prose-p">Medical schools in Paris and London took <strong>nearly fifty years</strong> to teach blood circulation in degrees. Nor did Harvey's discovery improve sickbed cures straight away. Doctors still knew nothing of germs or <strong>blood groups</strong> and kept bleeding sick patients for generations.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 5 &mdash; Completing the Circulatory Puzzle: Marcello Malpighi (1661)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why was the discovery of capillaries the final proof Harvey was right?&rdquo;</span></div>
-            <p class="prose-p"><p>One puzzle still remained in 1628: lacking strong microscopes, Harvey could not see how blood crossed from arteries into veins through <strong>capillaries</strong>. He could only guess that tiny artery streams soaked through sponge-like flesh before gathering back into small veins. Rival doctors attacked that missing link.</p><p>In <strong>1661</strong>, four years after Harvey died, Italian doctor <strong>Marcello Malpighi</strong> studied thin living frog lungs under a stronger microscope. He spotted tiny <strong>capillary</strong> tubes linking arteries straight to veins in one unbroken path. Malpighi's lens proved Harvey right, though doctors still went on bleeding those veins.</p></p>
+            <p class="prose-p">One puzzle still remained in 1628: lacking strong microscopes, Harvey could not see how blood crossed from arteries into veins through <strong>capillaries</strong>. He could only guess that tiny artery streams soaked through sponge-like flesh before gathering back into small veins. Rival doctors attacked that missing link.</p><p class="prose-p">In <strong>1661</strong>, four years after Harvey died, Italian doctor <strong>Marcello Malpighi</strong> studied thin living frog lungs under a stronger microscope. He spotted tiny <strong>capillary</strong> tubes linking arteries straight to veins in one unbroken path. Malpighi's lens proved Harvey right, though doctors still went on bleeding those veins.</p>
           </div>
         </div>
       </div>
@@ -1503,23 +1777,47 @@
         </div>
       </div>
 
+      <div class="story-flow">
+          <div class="flow-cell flow-part1">
+            <div class="flow-kicker">Spring 1665</div>
+            <div class="flow-title">The Great Plague Strikes London: St Giles and Royal Flight</div>
+          </div>
+          <div class="flow-cell flow-part1">
+            <div class="flow-kicker">Summer 1665</div>
+            <div class="flow-title">Supernatural Fears and Humoral Continuity</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">1665</div>
+            <div class="flow-title">Civic Regulation: Quarantines, Red Crosses and Pest Houses</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">1665</div>
+            <div class="flow-title">Misguided Prevention: Animal Culls and Tobacco Fires</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">Autumn–Winter 1665</div>
+            <div class="flow-title">The Dead Carts and the Great Demographic Toll</div>
+          </div></div>
+
       <div class="spread-body">
         <div class="prose-columns">
           
           <div class="block-section">
             <h3 class="block-header">Stage 1 &mdash; The Great Plague Strikes London: St Giles and Royal Flight (1665)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why did the rich flee London while the poor suffered catastrophic mortality?&rdquo;</span></div>
-            <p class="prose-p"><p>In spring <strong>1665</strong>, bubonic plague struck England's capital again in the <strong>Great Plague in London</strong>. Starting in crowded wooden slums in <strong>St Giles</strong> outside the city walls, open sewage and street rubbish bred black rats carrying plague fleas. Warm summer weather soon turned the local outbreak into a city-wide crisis.</p><p>As weekly death tolls soared, <strong>King Charles II</strong> and his court fled with rich merchants to country towns like Oxford and Salisbury. Over thirty doctors and parish priests abandoned London too. Trapped inside guarded gates, four hundred thousand poor Londoners faced the <strong>plague</strong> without medical help.</p></p>
+            <p class="prose-p">In spring <strong>1665</strong>, bubonic plague struck England's capital again in the <strong>Great Plague in London</strong>. Starting in crowded wooden slums in <strong>St Giles</strong> outside the city walls, open sewage and street rubbish bred black rats carrying plague fleas. Warm summer weather soon turned the local outbreak into a city-wide crisis.</p><p class="prose-p">As weekly death tolls soared, <strong>King Charles II</strong> and his court fled with rich merchants to country towns like Oxford and Salisbury. Over thirty doctors and parish priests abandoned London too. Trapped inside guarded gates, four hundred thousand poor Londoners faced the <strong>plague</strong> without medical help.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 2 &mdash; Supernatural Fears and Humoral Continuity (1665)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why did citizens in London still rely on miasma, pomanders, and pigeons?&rdquo;</span></div>
-            <p class="prose-p"><p>Across <strong>1665</strong>, <strong>continuity</strong> in <strong>prevention, treatment and care</strong> showed how closely everyday medicine still matched the Middle Ages. Knowing nothing of <em>Yersinia pestis</em> bacteria or rat fleas, Londoners still blamed God's anger and <strong>miasma</strong> (bad air). Frightened citizens read bright comets and eclipses as warnings of God's wrath.</p><p>Although Vesalius and Harvey had reshaped anatomy, care <strong>within the community</strong> and in <strong>hospitals</strong> offered no cure for deadly fevers. Plague doctors wore herb-stuffed <strong>beaked masks</strong> and sold herbal <strong>pomanders</strong>, while folk healers strapped plucked live pigeons onto swollen buboes.</p></p>
+            <p class="prose-p">Across <strong>1665</strong>, <strong>continuity</strong> in <strong>prevention, treatment and care</strong> showed how closely everyday medicine still matched the Middle Ages. Knowing nothing of <em>Yersinia pestis</em> bacteria or rat fleas, Londoners still blamed God's anger and <strong>miasma</strong> (bad air). Frightened citizens read bright comets and eclipses as warnings of God's wrath.</p><p class="prose-p">Although Vesalius and Harvey had reshaped anatomy, care <strong>within the community</strong> and in <strong>hospitals</strong> offered no cure for deadly fevers. Plague doctors wore herb-stuffed <strong>beaked masks</strong> and sold herbal <strong>pomanders</strong>, while folk healers strapped plucked live pigeons onto swollen buboes.</p>
           </div>
         </div>
       </div>
+
+      <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 11 (PART II)</span><span class="bridge-text"><strong>Stage 3:</strong> Civic Regulation: Quarantines, Red Crosses and Pest Houses &bull; <strong>Stage 4:</strong> Misguided Prevention: Animal Culls and Tobacco Fires &bull; <strong>Stage 5:</strong> The Dead Carts and the Great Demographic Toll</span></div>
 
       <footer class="page-footer">
         <span class="footer-left">Page 10 &bull; Enquiry 05: Continuity in Treatment & The Great Plague of London</span>
@@ -1540,7 +1838,7 @@
           <span class="enquiry-pill" style="background: #1e3a8a;">ENQUIRY 05 &bull; PART II</span>
           <span class="spec-tag" style="color: #1e3a8a; font-weight: 700;">Turning Points &amp; Historical Consequences</span>
         </div>
-        <h2 class="enquiry-title" style="font-size: 11pt;">The Great Plague of 1665: Municipal Intervention</h2>
+        <h2 class="enquiry-title recto-title">The Great Plague of 1665: Municipal Intervention</h2>
         <div class="enquiry-question-box" style="border-left-color: #1e3a8a; background: #eff6ff;">
           <span class="eq-badge" style="background: #1e3a8a;">DECISIVE HISTORICAL MECHANISM</span>
           <span class="eq-text" style="color: #1e3a8a;">Key Contrast: While 1348 response was disorganized, 1665 featured organized state and municipal surveillance.</span>
@@ -1553,21 +1851,21 @@
           <div class="block-section">
             <h3 class="block-header">Stage 3 &mdash; Civic Regulation: Quarantines, Red Crosses and Pest Houses (1665)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;How did the Lord Mayor’s quarantine orders and watchmen top 1348 rules?&rdquo;</span></div>
-            <p class="prose-p"><p>Where responses to the <strong>Great Plague in London</strong> went far beyond 1348 rules was in strict town attempts to prevent its spread. Under the Lord Mayor's <strong>Plague Orders</strong>, infected homes were nailed shut from outside for <strong>forty days</strong>, locking sick and healthy people together while armed watchmen guarded doors day and night.</p><p>Every shut door bore a painted <strong>red cross</strong> with "Lord Have Mercy Upon Us!", while female Searchers logged night burials. Outside the walls, officials built wooden <strong>pest houses</strong> in open fields to isolate sick victims, though shortages meant most sufferers stayed locked inside crowded tenements.</p></p>
+            <p class="prose-p">Where responses to the <strong>Great Plague in London</strong> went far beyond 1348 rules was in strict town attempts to prevent its spread. Under the Lord Mayor's <strong>Plague Orders</strong>, infected homes were nailed shut from outside for <strong>forty days</strong>, locking sick and healthy people together while armed watchmen guarded doors day and night.</p><p class="prose-p">Every shut door bore a painted <strong>red cross</strong> with "Lord Have Mercy Upon Us!", while female Searchers logged night burials. Outside the walls, officials built wooden <strong>pest houses</strong> in open fields to isolate sick victims, though shortages meant most sufferers stayed locked inside crowded tenements.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 4 &mdash; Misguided Prevention: Animal Culls and Tobacco Fires (1665)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why was slaughtering cats and dogs a tragic medical mistake?&rdquo;</span></div>
-            <p class="prose-p"><p>Misguided belief in <strong>miasma</strong> also led town leaders into a tragic mistake. Blaming household pets and dirty fur for spreading bad air, the Lord Mayor ordered the killing of <strong>200,000 dogs and cats</strong> across London. Wiping out the city's rat-hunters let flea-carrying black rats breed faster than ever.</p><p>Wasting effort fighting harmless smells instead of fleas, officials burned <strong>coal, pitch, and sulphur</strong> in smoky street fires at road junctions day and night. Parents and teachers even pushed children into smoking <strong>tobacco</strong> in clay pipes, hoping strong smoke blocked foul summer air.</p></p>
+            <p class="prose-p">Misguided belief in <strong>miasma</strong> also led town leaders into a tragic mistake. Blaming household pets and dirty fur for spreading bad air, the Lord Mayor ordered the killing of <strong>200,000 dogs and cats</strong> across London. Wiping out the city's rat-hunters let flea-carrying black rats breed faster than ever.</p><p class="prose-p">Wasting effort fighting harmless smells instead of fleas, officials burned <strong>coal, pitch, and sulphur</strong> in smoky street fires at road junctions day and night. Parents and teachers even pushed children into smoking <strong>tobacco</strong> in clay pipes, hoping strong smoke blocked foul summer air.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 5 &mdash; The Dead Carts and the Great Demographic Toll (1665)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;What did 100,000 plague deaths in 1665 reveal about Renaissance medicine?&rdquo;</span></div>
-            <p class="prose-p"><p>At the height of the outbreak in September 1665, London lost <strong>over eight thousand lives</strong> a week. With churchyards overflowing, <strong>dead carts</strong> with ringing bells rolled down midnight streets as drivers shouted, "Bring out your dead!" Bodies were tipped by torchlight into deep mass pits at Aldgate and Holywell Mount.</p><p>Weekly parish <strong>Bills of Mortality</strong> logged <strong>over 100,000 deaths</strong>, nearly a quarter of London's people, before cold December frost killed the fleas. Winter weather ended the crisis where Renaissance medicine could not, showing how little treatment had changed since 1348.</p></p>
+            <p class="prose-p">At the height of the outbreak in September 1665, London lost <strong>over eight thousand lives</strong> a week. With churchyards overflowing, <strong>dead carts</strong> with ringing bells rolled down midnight streets as drivers shouted, "Bring out your dead!" Bodies were tipped by torchlight into deep mass pits at Aldgate and Holywell Mount.</p><p class="prose-p">Weekly parish <strong>Bills of Mortality</strong> logged <strong>over 100,000 deaths</strong>, nearly a quarter of London's people, before cold December frost killed the fleas. Winter weather ended the crisis where Renaissance medicine could not, showing how little treatment had changed since 1348.</p>
           </div>
         </div>
       </div>
@@ -1824,27 +2122,161 @@
   <script>
     // Client-side auto-fit engines
 
+    function autoFitCoverPage() {
+      const cover = document.querySelector('.cover-page');
+      if (!cover) return;
+      const synCard = cover.querySelector('.cover-synopsis-card');
+      const synBody = cover.querySelector('.cover-synopsis-body');
+      const synQuote = cover.querySelector('.cover-synopsis-quote');
+      const synPs = synQuote ? Array.from(synQuote.querySelectorAll('p')) : [];
+      const synFtr = cover.querySelector('.cover-overview-footer');
+      if (synCard && synBody && synQuote && synFtr && synPs.length) {
+        const applySyn = (pt, lh, mb) => {
+          synQuote.style.fontSize = pt.toFixed(2) + 'pt';
+          synQuote.style.lineHeight = lh.toFixed(2);
+          synPs.forEach((p, idx) => {
+            p.style.marginBottom = idx < synPs.length - 1 ? mb.toFixed(1) + 'px' : '0px';
+          });
+        };
+        let best = null;
+        for (let step = 0; step <= 22; step++) {
+          const t = step / 22;
+          const pt = 7.55 + t * 1.65;
+          const lh = 1.24 + t * 0.12;
+          const mb = 3.0 + t * 2.0;
+          applySyn(pt, lh, mb);
+          const fTop = synFtr.getBoundingClientRect().top;
+          const lastPBottom = synPs[synPs.length - 1].getBoundingClientRect().bottom;
+          if (
+            synCard.scrollHeight <= synCard.clientHeight &&
+            synBody.scrollHeight <= synBody.clientHeight &&
+            fTop - lastPBottom >= 10
+          ) {
+            best = { pt, lh, mb };
+          }
+        }
+        if (best) {
+          applySyn(best.pt, best.lh, best.mb);
+        } else {
+          applySyn(7.55, 1.20, 2.5);
+        }
+      }
+    }
+
+    function autoFitSpinePage() {
+      const spinePage = document.querySelector('.spine-page');
+      if (!spinePage) return;
+      const list = spinePage.querySelector('.spine-list');
+      const footer = spinePage.querySelector('.page-footer');
+      const items = Array.from(spinePage.querySelectorAll('.milestone-item'));
+      const titles = Array.from(spinePage.querySelectorAll('.milestone-title'));
+      const descs = Array.from(spinePage.querySelectorAll('.milestone-desc'));
+      const badges = Array.from(spinePage.querySelectorAll('.milestone-date-badge'));
+      const contents = Array.from(spinePage.querySelectorAll('.milestone-content'));
+      if (!list || !footer || !items.length) return;
+
+      let best = null;
+      for (let step = 0; step <= 30; step++) {
+        const t = step / 30;
+        const tFs = +(8.2 + t * 1.8).toFixed(2);
+        const dFs = +(7.4 + t * 1.8).toFixed(2);
+        const dLh = +(1.26 + t * 0.14).toFixed(2);
+        const bFs = +(7.4 + t * 1.4).toFixed(2);
+        const padV = +(3.5 + t * 4.0).toFixed(1);
+        const gap = +(5.0 + t * 6.0).toFixed(1);
+
+        list.style.gap = gap + 'px';
+        titles.forEach(el => { el.style.fontSize = tFs + 'pt'; });
+        descs.forEach(el => { el.style.fontSize = dFs + 'pt'; el.style.lineHeight = dLh; });
+        badges.forEach(el => { el.style.fontSize = bFs + 'pt'; });
+        contents.forEach(el => { el.style.padding = padV + 'px 9px'; });
+
+        const fTop = footer.getBoundingClientRect().top;
+        const lastBottom = items[items.length - 1].getBoundingClientRect().bottom;
+        const clr = fTop - lastBottom;
+        if (spinePage.scrollHeight <= spinePage.clientHeight + 1 && clr >= 10) {
+          best = { tFs, dFs, dLh, bFs, padV, gap };
+        }
+      }
+      if (best) {
+        list.style.gap = best.gap + 'px';
+        titles.forEach(el => { el.style.fontSize = best.tFs + 'pt'; });
+        descs.forEach(el => { el.style.fontSize = best.dFs + 'pt'; el.style.lineHeight = best.dLh; });
+        badges.forEach(el => { el.style.fontSize = best.bFs + 'pt'; });
+        contents.forEach(el => { el.style.padding = best.padV + 'px 9px'; });
+      }
+    }
+
+    function autoFitAtlasPage() {
+      const atlasPage = document.querySelector('.atlas-page');
+      if (!atlasPage) return;
+      const main = atlasPage.querySelector('.atlas-main');
+      const footer = atlasPage.querySelector('.page-footer');
+      const frames = Array.from(atlasPage.querySelectorAll('.atlas-img-frame'));
+      const caps = Array.from(atlasPage.querySelectorAll('.atlas-caption'));
+      const fpGrid = atlasPage.querySelector('.flashpoints-grid');
+      const fpCards = Array.from(atlasPage.querySelectorAll('.fp-card'));
+      const fpTitles = Array.from(atlasPage.querySelectorAll('.fp-title'));
+      const fpBodies = Array.from(atlasPage.querySelectorAll('.fp-body'));
+      if (!main || !footer || !frames.length || !fpCards.length) return;
+
+      let best = null;
+      for (let step = 0; step <= 40; step++) {
+        const t = step / 40;
+        const imgMm = +(66 + t * 42).toFixed(1);
+        const capFs = +(7.4 + t * 1.4).toFixed(2);
+        const fpT = +(8.6 + t * 2.4).toFixed(2);
+        const fpB = +(8.2 + t * 2.4).toFixed(2);
+        const fpLh = +(1.36 + t * 0.18).toFixed(2);
+        const padV = +(7 + t * 9).toFixed(1);
+        const gap = +(8 + t * 10).toFixed(1);
+
+        main.style.gap = gap + 'px';
+        if (fpGrid) fpGrid.style.gap = gap + 'px';
+        frames.forEach(f => { f.style.height = imgMm + 'mm'; });
+        caps.forEach(c => { c.style.fontSize = capFs + 'pt'; });
+        fpCards.forEach(c => { c.style.padding = padV + 'px 12px'; });
+        fpTitles.forEach(el => { el.style.fontSize = fpT + 'pt'; });
+        fpBodies.forEach(el => { el.style.fontSize = fpB + 'pt'; el.style.lineHeight = fpLh; });
+
+        const fTop = footer.getBoundingClientRect().top;
+        const lastCard = fpCards[fpCards.length - 1];
+        const clr = fTop - lastCard.getBoundingClientRect().bottom;
+        if (atlasPage.scrollHeight <= atlasPage.clientHeight + 1 && clr >= 12) {
+          best = { imgMm, capFs, fpT, fpB, fpLh, padV, gap };
+        }
+      }
+      if (best) {
+        main.style.gap = best.gap + 'px';
+        if (fpGrid) fpGrid.style.gap = best.gap + 'px';
+        frames.forEach(f => { f.style.height = best.imgMm + 'mm'; });
+        caps.forEach(c => { c.style.fontSize = best.capFs + 'pt'; });
+        fpCards.forEach(c => { c.style.padding = best.padV + 'px 12px'; });
+        fpTitles.forEach(el => { el.style.fontSize = best.fpT + 'pt'; });
+        fpBodies.forEach(el => { el.style.fontSize = best.fpB + 'pt'; el.style.lineHeight = best.fpLh; });
+      }
+    }
+
     function autoFitSpreadTypography() {
       document.querySelectorAll('.spread-page').forEach(page => {
         const body = page.querySelector('.spread-body');
         const cols = page.querySelector('.prose-columns');
         const footer = page.querySelector('.page-footer');
+        const bridge = page.querySelector('.verso-bridge');
         if (!body || !cols || !footer) return;
 
         const paras = Array.from(body.querySelectorAll('.prose-p'));
         const blocks = Array.from(body.querySelectorAll('.block-section'));
+        const headers = Array.from(body.querySelectorAll('.block-header'));
         const qBoxes = Array.from(body.querySelectorAll('.block-workbook-question'));
+        const qTexts = Array.from(body.querySelectorAll('.block-workbook-question .bwq-text'));
         if (!paras.length) return;
 
         const isRecto = page.classList.contains('recto-page');
 
         const getClearance = () => {
-          const fTop = footer.getBoundingClientRect().top;
-          let maxBottom = 0;
-          if (cols) {
-            const cBottom = cols.getBoundingClientRect().bottom;
-            if (cBottom > maxBottom) maxBottom = cBottom;
-          }
+          const boundTop = bridge ? bridge.getBoundingClientRect().top : footer.getBoundingClientRect().top;
+          let maxBottom = cols.getBoundingClientRect().bottom;
           const allElements = body.querySelectorAll('.prose-p, .block-header, .block-section, .block-workbook-question');
           allElements.forEach(el => {
             const rects = el.getClientRects();
@@ -1852,77 +2284,80 @@
               if (rects[i].bottom > maxBottom) maxBottom = rects[i].bottom;
             }
           });
-          return fTop - maxBottom;
+          return boundTop - maxBottom;
         };
 
-        const MIN_CLEARANCE = 55;
-
-        const checkOverflow = () => {
-          const clearance = getClearance();
-          const pageOver = page.scrollHeight > page.clientHeight;
-          const colOver = cols.scrollWidth > cols.clientWidth + 2;
-          return (clearance < MIN_CLEARANCE) || pageOver || colOver;
-        };
-
-        let currentFs = parseFloat(window.getComputedStyle(paras[0]).fontSize) * 0.75;
-        let currentLh = parseFloat(window.getComputedStyle(paras[0]).lineHeight) / (currentFs * (96/72));
-        if (isNaN(currentLh) || currentLh < 1.2) currentLh = isRecto ? 1.38 : 1.50;
-        let currentMb = parseFloat(window.getComputedStyle(paras[0]).marginBottom) || (isRecto ? 3.5 : 6.0);
-        let attempts = 0;
-
-        // Downward scaling until safe clearance (>= 55px) and zero overflow
-        while (checkOverflow() && attempts < 40 && currentFs > 8.4) {
-          currentFs -= 0.10;
-          currentLh = Math.max(1.28, currentLh - 0.010);
-          currentMb = Math.max(1.8, currentMb - 0.15);
+        const applyParams = (pt, lh, pMb, sMb, hFs, qFs) => {
           paras.forEach(p => {
-            p.style.fontSize = currentFs.toFixed(2) + 'pt';
-            p.style.lineHeight = currentLh.toFixed(2);
-            p.style.marginBottom = currentMb.toFixed(1) + 'px';
+            p.style.fontSize = pt.toFixed(2) + 'pt';
+            p.style.lineHeight = lh.toFixed(2);
+            p.style.marginBottom = p.nextElementSibling ? pMb.toFixed(1) + 'px' : '0px';
           });
-          blocks.forEach(b => {
-            b.style.marginBottom = Math.max(2.0, currentMb * 0.9).toFixed(1) + 'px';
+          blocks.forEach((b, idx) => {
+            b.style.marginBottom = idx < blocks.length - 1 ? sMb.toFixed(1) + 'px' : '0px';
+          });
+          headers.forEach(h => {
+            h.style.fontSize = hFs.toFixed(2) + 'pt';
+          });
+          qTexts.forEach(qt => {
+            qt.style.fontSize = qFs.toFixed(2) + 'pt';
           });
           qBoxes.forEach(q => {
-            q.style.margin = '1px 0 2px 0';
-            q.style.padding = '1px 4px';
+            q.style.padding = isRecto ? '3px 6.5px' : '3.5px 7px';
+            q.style.margin = isRecto ? '2px 0 5px 0' : '2.5px 0 6px 0';
           });
-          attempts++;
+        };
+
+        const minPt = isRecto ? 10.5 : 11.0;
+        const maxPt = isRecto ? 14.2 : 14.4;
+        let best = null;
+
+        for (let pt = minPt; pt <= maxPt + 0.001; pt += 0.05) {
+          const t = (pt - minPt) / Math.max(0.5, maxPt - minPt);
+          const lh = isRecto ? 1.46 + t * 0.28 : 1.54 + t * 0.28;
+          const pMb = isRecto ? 5.0 + t * 8.0 : 6.0 + t * 9.0;
+          const sMb = isRecto ? 8.0 + t * 12.0 : 10.0 + t * 14.0;
+          const hFs = isRecto ? 9.0 + t * 1.6 : 9.4 + t * 1.6;
+          const qFs = isRecto ? 8.2 + t * 1.2 : 8.4 + t * 1.2;
+          applyParams(pt, lh, pMb, sMb, hFs, qFs);
+
+          const clr = getClearance();
+          const pageOver = page.scrollHeight > page.clientHeight + 1;
+          const colOver = cols.scrollWidth > cols.clientWidth + 2;
+          if (!pageOver && !colOver && clr >= 10) {
+            best = { pt, lh, pMb, sMb, hFs, qFs, clr };
+          }
         }
 
-        // Upward scaling: ONLY on Verso, ONLY if clearance > 90px, capped at 11.2pt
-        if (!isRecto && getClearance() > 90 && !checkOverflow()) {
-          let testSize = currentFs;
-          let testLine = currentLh;
-          let testMb = currentMb;
-          let upAttempts = 0;
-          while (testSize < 11.2 && upAttempts < 15) {
-            testSize += 0.08;
-            testLine = Math.min(1.52, testLine + 0.008);
-            testMb = Math.min(6.5, testMb + 0.15);
-            paras.forEach(p => {
-              p.style.fontSize = testSize.toFixed(2) + 'pt';
-              p.style.lineHeight = testLine.toFixed(2);
-              p.style.marginBottom = testMb.toFixed(1) + 'px';
-            });
-            blocks.forEach(b => {
-              b.style.marginBottom = Math.max(2.5, testMb * 0.9).toFixed(1) + 'px';
-            });
-            if (checkOverflow()) {
-              testSize -= 0.08;
-              testLine -= 0.008;
-              testMb -= 0.15;
-              paras.forEach(p => {
-                p.style.fontSize = testSize.toFixed(2) + 'pt';
-                p.style.lineHeight = testLine.toFixed(2);
-                p.style.marginBottom = testMb.toFixed(1) + 'px';
-              });
-              blocks.forEach(b => {
-                b.style.marginBottom = Math.max(2.5, testMb * 0.9).toFixed(1) + 'px';
-              });
+        if (best) {
+          // Micro-tune line-height and block spacing if 1-line wrap cliff left > 23px gap
+          let cur = { ...best };
+          for (let step = 0; step < 16 && cur.clr > 23; step++) {
+            const next = {
+              ...cur,
+              lh: Math.min(1.88, cur.lh + 0.015),
+              pMb: Math.min(18, cur.pMb + 0.8),
+              sMb: Math.min(30, cur.sMb + 2.0),
+            };
+            applyParams(next.pt, next.lh, next.pMb, next.sMb, next.hFs, next.qFs);
+            const clr = getClearance();
+            const pageOver = page.scrollHeight > page.clientHeight + 1;
+            const colOver = cols.scrollWidth > cols.clientWidth + 2;
+            if (!pageOver && !colOver && clr >= 10) {
+              cur = { ...next, clr };
+            } else {
               break;
             }
-            upAttempts++;
+          }
+          applyParams(cur.pt, cur.lh, cur.pMb, cur.sMb, cur.hFs, cur.qFs);
+        } else {
+          // Emergency downward fallback only if even minPt overflows
+          for (let pt = minPt - 0.1; pt >= 9.4; pt -= 0.1) {
+            applyParams(pt, 1.38, 3.5, 5.5, 8.6, 7.8);
+            const clr = getClearance();
+            if (page.scrollHeight <= page.clientHeight + 1 && cols.scrollWidth <= cols.clientWidth + 2 && clr >= 12) {
+              break;
+            }
           }
         }
       });
@@ -1931,26 +2366,62 @@
     function autoFitQuizPage() {
       const quizPage = document.querySelector('.quiz-page');
       if (!quizPage) return;
+      const footer = quizPage.querySelector('.page-footer');
+      const grid = quizPage.querySelector('.quiz-grid');
+      const lists = Array.from(quizPage.querySelectorAll('.quiz-card-list'));
       const items = Array.from(quizPage.querySelectorAll('.quiz-card-list li'));
       const cards = Array.from(quizPage.querySelectorAll('.quiz-card'));
-      let fs = 6.6;
-      let lh = 1.22;
-      let attempts = 0;
-      while (quizPage.scrollHeight > quizPage.clientHeight && attempts < 14 && fs > 5.8) {
-        fs -= 0.08;
-        lh = Math.max(1.14, lh - 0.01);
+      const topics = Array.from(quizPage.querySelectorAll('.quiz-card-topic'));
+      const locs = Array.from(quizPage.querySelectorAll('.quiz-card-loc'));
+      if (!footer || !grid || !cards.length || !items.length) return;
+
+      const applyQuizParams = (p) => {
+        grid.style.gap = p.gridGap.toFixed(1) + 'px';
+        lists.forEach(ul => { ul.style.gap = p.liGap.toFixed(1) + 'px'; });
         items.forEach(li => {
-          li.style.fontSize = fs.toFixed(2) + 'pt';
-          li.style.lineHeight = lh.toFixed(2);
+          li.style.fontSize = p.fs.toFixed(2) + 'pt';
+          li.style.lineHeight = p.lh.toFixed(2);
         });
-        cards.forEach(c => {
-          c.style.padding = '3.5px 6px';
-        });
-        attempts++;
+        cards.forEach(c => { c.style.padding = p.padV.toFixed(1) + 'px 8px'; });
+        topics.forEach(el => { el.style.fontSize = p.topicFs.toFixed(2) + 'pt'; });
+        locs.forEach(el => { el.style.fontSize = p.locFs.toFixed(2) + 'pt'; });
+      };
+
+      grid.style.flex = '0 0 auto';
+      let best = null;
+      for (let fs = 7.55; fs <= 10.4; fs += 0.05) {
+        const t = (fs - 7.55) / (10.4 - 7.55);
+        const params = {
+          fs,
+          lh: 1.20 + t * 0.22,
+          liGap: 1.8 + t * 4.2,
+          padV: 4.0 + t * 5.0,
+          gridGap: 5.0 + t * 4.0,
+          topicFs: 7.6 + t * 1.6,
+          locFs: 6.4 + t * 1.1,
+        };
+        applyQuizParams(params);
+
+        const fTop = footer.getBoundingClientRect().top;
+        const maxCardBottom = Math.max(...cards.map(c => c.getBoundingClientRect().bottom));
+        const anyCardClipped = cards.some(c => c.scrollHeight > c.clientHeight + 1);
+        if (quizPage.scrollHeight <= quizPage.clientHeight + 1 && !anyCardClipped && fTop - maxCardBottom >= 6) {
+          best = params;
+        }
       }
+
+      if (best) {
+        applyQuizParams(best);
+      } else {
+        applyQuizParams({ fs: 7.55, lh: 1.18, liGap: 1.5, padV: 3.5, gridGap: 4.5, topicFs: 7.5, locFs: 6.2 });
+      }
+      grid.style.flex = '1';
     }
 
     window.addEventListener('load', () => {
+      autoFitCoverPage();
+      autoFitSpinePage();
+      autoFitAtlasPage();
       autoFitSpreadTypography();
       autoFitQuizPage();
     });

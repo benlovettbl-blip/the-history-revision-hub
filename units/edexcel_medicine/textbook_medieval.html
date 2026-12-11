@@ -3,15 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <title>The History Revision Hub &bull; Medieval Medicine in Britain (c1250–c1500) Master Textbook</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,400;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/fonts/editorial-fonts.css">
   <style>
     *, *:before, *:after { box-sizing: border-box; }
 
     @page {
       size: A4 portrait;
-      margin: 12mm 14mm 12mm 14mm;
+      margin: 0;
     }
 
     body {
@@ -27,9 +25,10 @@
     }
 
     .page {
-      width: 100%;
-      height: 273mm;
-      max-height: 273mm;
+      width: 210mm;
+      height: 297mm;
+      max-height: 297mm;
+      padding: 12mm 14mm 12mm 14mm;
       overflow: hidden;
       page-break-after: always;
       break-after: always;
@@ -37,6 +36,7 @@
       flex-direction: column;
       justify-content: space-between;
       position: relative;
+      background: #ffffff;
     }
 
     /* Common Running Header & Footer */
@@ -74,7 +74,7 @@
        PAGE 1: MASTER FRONT COVER
        ========================================================================== */
     .cover-page {
-      padding: 0;
+      padding: 12mm 14mm 12mm 14mm;
     }
 
     .cover-top-masthead {
@@ -97,7 +97,7 @@
 
     .masthead-badge {
       font-family: 'Inter', sans-serif;
-      font-size: 7.5pt;
+      font-size: 7.6pt;
       font-weight: 800;
       background: #1e3a8a;
       color: #ffffff;
@@ -142,13 +142,15 @@
       margin: 0;
     }
 
-    /* Middle Row: Calibrated 54mm height */
+    /* Middle Row: Calibrated 55mm height */
     .cover-middle-row {
       display: grid;
       grid-template-columns: 80mm 1fr;
       gap: 9px;
-      margin-bottom: 3px;
-      height: 54mm;
+      margin-bottom: 4px;
+      height: 55mm;
+      min-height: 0;
+      overflow: hidden;
       flex-shrink: 0;
     }
 
@@ -160,41 +162,57 @@
       display: flex;
       flex-direction: column;
       height: 100%;
+      min-height: 0;
+      overflow: hidden;
     }
 
     .cover-hero-artwork-frame {
       flex: 1;
+      min-height: 0;
       overflow: hidden;
       border-radius: 3px;
-      background: #ffffff;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
     }
 
     .cover-hero-img {
       width: 100%;
       height: 100%;
-      object-fit: cover;
-      object-position: center 25%;
+      object-fit: contain;
       display: block;
     }
 
     .cover-hero-caption {
       font-family: 'Inter', sans-serif;
-      font-size: 6.4pt;
-      line-height: 1.2;
+      font-size: 7.55pt;
+      line-height: 1.18;
       color: #475569;
       margin-top: 2px;
+      flex-shrink: 0;
     }
 
     .cover-synopsis-card {
       border: 1px solid #cbd5e1;
       border-left: 4px solid #1e3a8a;
       border-radius: 4px;
-      padding: 5px 9px;
+      padding: 6px 10px;
       background: #ffffff;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       height: 100%;
+      min-height: 0;
+      overflow: hidden;
+    }
+
+    .cover-synopsis-body {
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
     }
 
     .blurb-header {
@@ -228,7 +246,7 @@
 
     .cover-overview-footer {
       font-family: 'Inter', sans-serif;
-      font-size: 6.8pt;
+      font-size: 7.55pt;
       color: #64748b;
       border-top: 1px solid #e2e8f0;
       padding-top: 2px;
@@ -272,7 +290,7 @@
 
     .dossier-header-badge {
       font-family: 'Inter', sans-serif;
-      font-size: 7.2pt;
+      font-size: 7.55pt;
       font-weight: 800;
       color: #93c5fd;
       letter-spacing: 0.04em;
@@ -332,7 +350,7 @@
 
     .card-heading {
       font-family: 'Inter', sans-serif;
-      font-size: 9.0pt;
+      font-size: 8.6pt;
       font-weight: 900;
       color: #0f172a;
       line-height: 1.15;
@@ -385,8 +403,8 @@
       align-items: flex-start;
       gap: 4px;
       font-family: 'Inter', sans-serif;
-      font-size: 7.2pt;
-      line-height: 1.22;
+      font-size: 7.55pt;
+      line-height: 1.18;
       color: #334155;
     }
 
@@ -411,10 +429,10 @@
     .master-exam-ribbon {
       background: #0f172a;
       color: #ffffff;
-      padding: 3.5px 9px;
+      padding: 4px 10px;
       display: flex;
       justify-content: space-between;
-      gap: 8px;
+      gap: 10px;
       border-top: 2px solid #1e3a8a;
       align-items: center;
       flex-shrink: 0;
@@ -429,9 +447,9 @@
 
     .ribbon-cell-title {
       font-family: 'Inter', sans-serif;
-      font-size: 6.1pt;
+      font-size: 7.5pt;
       font-weight: 900;
-      letter-spacing: 0.06em;
+      letter-spacing: 0.03em;
       text-transform: uppercase;
       color: #93c5fd;
       margin-bottom: 1px;
@@ -440,7 +458,7 @@
 
     .ribbon-cell-content {
       font-family: 'Inter', sans-serif;
-      font-size: 6.35pt;
+      font-size: 7.55pt;
       font-weight: 700;
       color: #e2e8f0;
       line-height: 1.2;
@@ -462,13 +480,13 @@
        SPREAD PAGES: DOUBLE-PAGE NARRATIVE
        ========================================================================== */
     .spread-page {
-      padding: 0;
+      padding: 12mm 18mm 12mm 18mm;
     }
 
     .spread-banner {
       border-bottom: 1.5px solid #0f172a;
-      padding-bottom: 3.5px;
-      margin-bottom: 5px;
+      padding-bottom: 6px;
+      margin-bottom: 8px;
       flex-shrink: 0;
     }
 
@@ -476,24 +494,24 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 2px;
+      margin-bottom: 3px;
     }
 
     .enquiry-pill {
       font-family: 'Inter', sans-serif;
-      font-size: 6.8pt;
+      font-size: 7.0pt;
       font-weight: 800;
       letter-spacing: 0.12em;
       text-transform: uppercase;
       background: #0f172a;
       color: #ffffff;
-      padding: 1.5px 6px;
+      padding: 2px 7px;
       border-radius: 2px;
     }
 
     .spec-tag {
       font-family: 'Inter', sans-serif;
-      font-size: 6.5pt;
+      font-size: 6.8pt;
       font-weight: 700;
       color: #64748b;
       letter-spacing: 0.06em;
@@ -502,40 +520,143 @@
 
     .enquiry-title {
       font-family: 'Cinzel', serif;
-      font-size: 11.5pt;
+      font-size: 13.5pt;
       font-weight: 800;
       color: #0f172a;
-      margin: 0 0 2.5px 0;
+      margin: 0 0 4px 0;
       line-height: 1.15;
+    }
+
+    .enquiry-title.recto-title {
+      font-size: 12.0pt;
     }
 
     .enquiry-question-box {
       background: #f1f5f9;
-      border-left: 3px solid #0f172a;
-      padding: 2.5px 6px;
-      font-size: 7.3pt;
+      border-left: 3.5px solid #0f172a;
+      padding: 4.5px 9px;
+      font-size: 8.6pt;
       display: flex;
       align-items: center;
-      gap: 6px;
+      gap: 7px;
     }
 
     .eq-badge {
       font-family: 'Inter', sans-serif;
-      font-size: 6pt;
+      font-size: 6.3pt;
       font-weight: 900;
       letter-spacing: 0.08em;
       text-transform: uppercase;
       background: #0f172a;
       color: #ffffff;
-      padding: 1px 5px;
+      padding: 1.5px 6px;
       border-radius: 2px;
       flex-shrink: 0;
     }
 
     .eq-text {
       font-family: 'Playfair Display', Georgia, serif;
-      font-size: 7.6pt;
+      font-size: 8.8pt;
+      line-height: 1.30;
       color: #1e293b;
+    }
+
+    /* 5-Stage Narrative Arc Flow Bar (Verso only) */
+    .story-flow {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      border: 1px solid #cbd5e1;
+      border-radius: 4px;
+      overflow: hidden;
+      margin-bottom: 9px;
+      background: #ffffff;
+      flex-shrink: 0;
+    }
+
+    .flow-cell {
+      display: flex;
+      flex-direction: column;
+      border-right: 1px solid #cbd5e1;
+      min-width: 0;
+    }
+
+    .flow-cell:last-child {
+      border-right: none;
+    }
+
+    .flow-kicker {
+      font-family: 'Inter', sans-serif;
+      font-size: 6.3pt;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      padding: 2.5px 5px;
+      text-align: center;
+      color: #ffffff;
+      background: #334155;
+      line-height: 1.18;
+    }
+
+    .flow-cell.flow-part1 .flow-kicker {
+      background: #1e3a8a;
+    }
+
+    .flow-title {
+      font-family: 'Inter', sans-serif;
+      font-size: 6.8pt;
+      font-weight: 700;
+      line-height: 1.24;
+      color: #0f172a;
+      padding: 4px 5px;
+      text-align: center;
+      background: #f8fafc;
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .flow-cell.flow-part1 .flow-title {
+      background: #eff6ff;
+      color: #1e3a8a;
+    }
+
+    /* Facing-Page Reading Bridge (Verso only) */
+    .verso-bridge {
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #1e3a8a;
+      background: #f8fafc;
+      border-radius: 3px;
+      padding: 5px 9px;
+      margin-top: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .bridge-pill {
+      font-family: 'Inter', sans-serif;
+      font-size: 6.2pt;
+      font-weight: 900;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      background: #1e3a8a;
+      color: #ffffff;
+      padding: 2px 6px;
+      border-radius: 2px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .bridge-text {
+      font-family: 'Inter', sans-serif;
+      font-size: 7.2pt;
+      line-height: 1.28;
+      color: #334155;
+    }
+
+    .bridge-text strong {
+      color: #0f172a;
     }
 
     .spread-body {
@@ -543,12 +664,12 @@
       display: flex;
       flex-direction: column;
       min-height: 0;
-      margin-bottom: 12px;
+      margin-bottom: 0;
     }
 
     .prose-columns {
       column-count: 2;
-      column-gap: 16px;
+      column-gap: 8mm;
       column-fill: balance;
       text-align: justify;
       text-justify: inter-word;
@@ -557,20 +678,24 @@
 
     .block-section {
       break-inside: auto;
-      margin-bottom: 5px;
+      margin-bottom: 8px;
+    }
+
+    .block-section:last-child {
+      margin-bottom: 0;
     }
 
     .block-header {
       break-after: avoid;
       break-inside: avoid;
       font-family: 'Inter', sans-serif;
-      font-size: 8.2pt;
+      font-size: 9.4pt;
       font-weight: 800;
       color: #0f172a;
-      margin-bottom: 2.5px;
-      border-bottom: 1px solid #cbd5e1;
-      padding-bottom: 1.5px;
-      letter-spacing: 0.02em;
+      margin: 0 0 4px 0;
+      border-bottom: 1.2px solid #cbd5e1;
+      padding-bottom: 2.5px;
+      letter-spacing: 0.015em;
     }
 
     .block-workbook-question {
@@ -578,73 +703,118 @@
       break-after: avoid;
       background: #f8fafc;
       border-left: 2.5px solid #1e3a8a;
-      padding: 1.5px 6px;
-      margin: 1.5px 0 2.5px 0;
+      padding: 3.5px 7px;
+      margin: 2.5px 0 6px 0;
       border-radius: 0 2px 2px 0;
-      line-height: 1.22;
+      line-height: 1.26;
     }
 
     .block-workbook-question .bwq-text {
       font-family: 'Playfair Display', Georgia, serif;
       font-style: italic;
       font-weight: 600;
-      font-size: 7.2pt;
+      font-size: 8.4pt;
       color: #1e3a8a;
-      line-height: 1.2;
+      line-height: 1.26;
       display: block;
-    }
-
-    .verso-page .block-workbook-question {
-      margin: 1.5px 0 3.0px 0;
-      padding: 1.5px 6px;
-    }
-    .verso-page .block-workbook-question .bwq-text {
-      font-size: 7.3pt;
-    }
-
-    .recto-page .block-workbook-question {
-      margin: 1.0px 0 2.0px 0;
-      padding: 1.0px 5px;
-    }
-    .recto-page .block-workbook-question .bwq-text {
-      font-size: 6.9pt;
-      line-height: 1.18;
     }
 
     .prose-p {
       font-family: 'Lora', Georgia, serif;
-      font-size: 11.2pt;
-      line-height: 1.54;
+      font-size: 11.5pt;
+      line-height: 1.56;
       color: #1e293b;
       margin: 0 0 6px 0;
       text-indent: 0;
     }
 
-    /* Calibrated Base Typography per Page Type (Verso vs Recto) */
-    .verso-page .prose-p {
-      font-size: 11.0pt;
-      line-height: 1.50;
-      margin: 0 0 6.0px 0;
-    }
-    .verso-page .block-section {
-      margin-bottom: 6.5px;
-    }
-    .verso-page .block-header {
-      font-size: 8.4pt;
-      margin-bottom: 2.5px;
+    .prose-p:last-child {
+      margin-bottom: 0;
     }
 
-    .recto-page .prose-p {
-      font-size: 9.6pt;
+    /* ==========================================================================
+       PAGE 15: HISTORIC ENVIRONMENT ANATOMY & EVACUATION ATLAS
+       ========================================================================== */
+    .atlas-main {
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      gap: 10px;
+    }
+
+    .atlas-dual-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .atlas-card {
+      border: 1px solid #cbd5e1;
+      border-radius: 4px;
+      padding: 6px;
+      background: #fafaf9;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .atlas-img-frame {
+      height: 76mm;
+      overflow: hidden;
+      border-radius: 3px;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .atlas-img-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    .atlas-caption {
+      font-family: 'Inter', sans-serif;
+      font-size: 7.6pt;
+      color: #334155;
+      margin-top: 5px;
+      line-height: 1.30;
+    }
+
+    .flashpoints-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 9px;
+      align-content: start;
+    }
+
+    .fp-card {
+      border: 1px solid #cbd5e1;
+      border-left: 4px solid #1e3a8a;
+      border-radius: 4px;
+      padding: 8px 11px;
+      background: #ffffff;
+    }
+
+    .fp-title {
+      font-family: 'Inter', sans-serif;
+      font-size: 8.8pt;
+      font-weight: 800;
+      color: #0f172a;
+      margin: 0 0 4px 0;
+    }
+
+    .fp-body {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 8.4pt;
+      color: #334155;
       line-height: 1.38;
-      margin: 0 0 3.5px 0;
-    }
-    .recto-page .block-section {
-      margin-bottom: 3.5px;
-    }
-    .recto-page .block-header {
-      font-size: 7.8pt;
-      margin-bottom: 1.6px;
+      margin: 0;
     }
 
     /* ==========================================================================
@@ -702,7 +872,7 @@
     }
 
     .milestone-date-badge {
-      width: 20mm;
+      width: 25mm;
       flex-shrink: 0;
       font-family: 'Inter', sans-serif;
       font-size: 7.4pt;
@@ -710,6 +880,7 @@
       color: #1e3a8a;
       text-align: right;
       padding-top: 1px;
+      white-space: nowrap;
     }
 
     .milestone-connector {
@@ -772,7 +943,7 @@
        BACK COVER: MASTER KNOWLEDGE RETRIEVAL QUIZ
        ========================================================================== */
     .quiz-page {
-      padding: 0;
+      padding: 12mm 14mm 12mm 14mm;
     }
 
     .quiz-masthead {
@@ -815,7 +986,7 @@
       border-radius: 3px;
       padding: 3.5px 8px;
       font-family: 'Inter', sans-serif;
-      font-size: 6.4pt;
+      font-size: 7.6pt;
       line-height: 1.25;
       color: #334155;
       margin-bottom: 6px;
@@ -875,18 +1046,18 @@
       padding: 0;
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
+      justify-content: flex-start;
       flex: 1;
-      gap: 2px;
+      gap: 4px;
     }
 
     .quiz-card-list li {
       display: flex;
       align-items: flex-start;
-      gap: 3px;
+      gap: 4px;
       font-family: 'Lora', Georgia, serif;
-      font-size: 6.6pt;
-      line-height: 1.22;
+      font-size: 7.4pt;
+      line-height: 1.26;
       color: #1e293b;
     }
 
@@ -895,11 +1066,18 @@
       font-weight: 800;
       color: #0f172a;
       flex-shrink: 0;
-      min-width: 12px;
+      min-width: 14px;
     }
 
     .q-txt {
       flex: 1;
+    }
+
+    @media print {
+      .page:last-of-type {
+        page-break-after: avoid !important;
+        break-after: avoid !important;
+      }
     }
   </style>
 </head>
@@ -932,7 +1110,7 @@
         </div>
 
         <div class="cover-synopsis-card">
-          <div>
+          <div class="cover-synopsis-body">
             <div class="blurb-header">HISTORICAL OVERVIEW &bull; c1250–c1500</div>
             <div class="cover-synopsis-quote">
               <p>In medieval Britain, illness was understood through Catholic theological dogma and ancient classical authority. The Church held an institutional monopoly over learning, scriptoria, and universities, declaring Claudius Galen infallible. Disease was interpreted as divine retribution for sin, celestial alignment, or humoural imbalance, while human dissection remained strictly prohibited and questioning doctrine was condemned as heresy.</p>
@@ -1080,15 +1258,15 @@
       <div class="master-exam-ribbon">
         <div class="ribbon-cell">
           <div class="ribbon-cell-title">Specification Paper</div>
-          <div class="ribbon-cell-content">Paper 1 Option 11 &bull; Thematic Study</div>
+          <div class="ribbon-cell-content">Paper 1 Option 11 &bull; Thematic</div>
         </div>
         <div class="ribbon-cell">
           <div class="ribbon-cell-title">Section B Question Architecture</div>
-          <div class="ribbon-cell-content">Q3: Similarity/Diff [4m] &bull; Q4: Causation [12m] &bull; Q5/Q6: Essay [16m+4m]</div>
+          <div class="ribbon-cell-content">Q3 [4m] &bull; Q4 [12m] &bull; Q5/6 [16m + 4 SPaG]</div>
         </div>
         <div class="ribbon-cell">
           <div class="ribbon-cell-title">Assessment Weighting</div>
-          <div class="ribbon-cell-content">36 Raw Marks + 4 SPaG &bull; 70% of Paper 1 Total</div>
+          <div class="ribbon-cell-content">36 Marks + 4 SPaG (70% Paper 1)</div>
         </div>
       </div>
     
@@ -1123,23 +1301,47 @@
         </div>
       </div>
 
+      <div class="story-flow">
+          <div class="flow-cell flow-part1">
+            <div class="flow-kicker">Divine Punishment</div>
+            <div class="flow-title">Divine Retribution and Original Sin</div>
+          </div>
+          <div class="flow-cell flow-part1">
+            <div class="flow-kicker">Leprosy & Isolation</div>
+            <div class="flow-title">Moral Taint: Leprosy and Social Exclusion</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">Astrology & Zodiac</div>
+            <div class="flow-title">Astrological Influences and the Zodiac Man</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">Prayers & Pilgrimage</div>
+            <div class="flow-title">Spiritual Intercession, Relics, and Miracle Cures</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">Church Censorship</div>
+            <div class="flow-title">Monastic Scriptoria, Galen and Church Censorship</div>
+          </div></div>
+
       <div class="spread-body">
         <div class="prose-columns">
           
           <div class="block-section">
             <h3 class="block-header">Stage 1 &mdash; Divine Retribution and Original Sin</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why did medieval Christians view epidemic disease as punishment from God?&rdquo;</span></div>
-            <p class="prose-p"><p>Between 1250 and 1500, the <strong>Roman Catholic Church</strong> held huge power over daily life and learning across England. Ordinary Christians and scholars alike turned to <strong>supernatural</strong> and <strong>religious explanations</strong> when sudden illness struck. Taught by priests about <strong>original sin</strong>, most people saw sickness as a punishment sent by God to test faith or punish wrong.</p><p>Because illness felt like God's judgment, people tried prayer before earthly cures. Priests taught that bearing pain patiently cut a soul's time in Purgatory. When deadly plagues struck, towns turned to fasting, confessions, and barefoot marches to beg God for mercy.</p></p>
+            <p class="prose-p">Between 1250 and 1500, the <strong>Roman Catholic Church</strong> held huge power over daily life and learning across England. Ordinary Christians and scholars alike turned to <strong>supernatural</strong> and <strong>religious explanations</strong> when sudden illness struck. Taught by priests about <strong>original sin</strong>, most people saw sickness as a punishment sent by God to test faith or punish wrong.</p><p class="prose-p">Because illness felt like God's judgment, people tried prayer before earthly cures. Priests taught that bearing pain patiently cut a soul's time in Purgatory. When deadly plagues struck, towns turned to fasting, confessions, and barefoot marches to beg God for mercy.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 2 &mdash; Moral Taint: Leprosy and Social Exclusion</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;How did Biblical moral stigma shape the treatment of medieval lepers?&rdquo;</span></div>
-            <p class="prose-p"><p>Few illnesses showed how medieval Christians linked sickness with sin more clearly than <strong>leprosy</strong>, a painful skin and nerve disease. Guided by Biblical rules on sin, neighbours blamed leprosy sores on sinful living. Once <strong>parish priests</strong> or bishops confirmed the illness, a solemn church rite declared the sick person legally dead to the town.</p><p>Cast out from family homes, sufferers went to live in isolated <strong>Lazar houses</strong> outside city walls. Town laws barred lepers from busy market lanes and public wells. On country roads, they wore <strong>grey cloaks</strong> and shook <strong>wooden clappers</strong> so healthy travellers kept clear.</p></p>
+            <p class="prose-p">Few illnesses showed how medieval Christians linked sickness with sin more clearly than <strong>leprosy</strong>, a painful skin and nerve disease. Guided by Biblical rules on sin, neighbours blamed leprosy sores on sinful living. Once <strong>parish priests</strong> or bishops confirmed the illness, a solemn church rite declared the sick person legally dead to the town.</p><p class="prose-p">Cast out from family homes, sufferers went to live in isolated <strong>Lazar houses</strong> outside city walls. Town laws barred lepers from busy market lanes and public wells. On country roads, they wore <strong>grey cloaks</strong> and shook <strong>wooden clappers</strong> so healthy travellers kept clear.</p>
           </div>
         </div>
       </div>
+
+      <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 3 (PART II)</span><span class="bridge-text"><strong>Stage 3:</strong> Astrological Influences and the Zodiac Man &bull; <strong>Stage 4:</strong> Spiritual Intercession, Relics, and Miracle Cures &bull; <strong>Stage 5:</strong> Monastic Scriptoria, Galen and Church Censorship</span></div>
 
       <footer class="page-footer">
         <span class="footer-left">Page 2 &bull; Enquiry 01: Supernatural & Religious Explanations of Disease</span>
@@ -1160,7 +1362,7 @@
           <span class="enquiry-pill" style="background: #1e3a8a;">ENQUIRY 01 &bull; PART II</span>
           <span class="spec-tag" style="color: #1e3a8a; font-weight: 700;">Turning Points &amp; Historical Consequences</span>
         </div>
-        <h2 class="enquiry-title" style="font-size: 11pt;">Teleology & The Papal Monopoly on Knowledge</h2>
+        <h2 class="enquiry-title recto-title">Teleology & The Papal Monopoly on Knowledge</h2>
         <div class="enquiry-question-box" style="border-left-color: #1e3a8a; background: #eff6ff;">
           <span class="eq-badge" style="background: #1e3a8a;">DECISIVE HISTORICAL MECHANISM</span>
           <span class="eq-text" style="color: #1e3a8a;">Questioning Galen became synonymous with heresy against God, freezing anatomical progress for over 1,300 years.</span>
@@ -1173,21 +1375,21 @@
           <div class="block-section">
             <h3 class="block-header">Stage 3 &mdash; Astrological Influences and the Zodiac Man</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;How did physicians use Zodiac Man charts and the 1345 alignment?&rdquo;</span></div>
-            <p class="prose-p"><p>Alongside God's anger, medieval healers used <strong>astrology</strong>, the study of stars and planets, to explain sudden illness. Guided by translated Arabic books, doctors believed planets ruled parts of the human body. Drawn <strong>Zodiac Man</strong> charts mapped star signs onto organs, blood flow, and body fluids.</p><p>Doctors always checked the stars before cutting a vein for <strong>bloodletting</strong> or surgery, fearing an unlucky sign might kill the patient. When the Black Death struck Europe in 1348, Paris scholars blamed a <strong>1345 alignment</strong> of Mars, Saturn, and Jupiter in <strong>Aquarius</strong> for poisoning the air.</p></p>
+            <p class="prose-p">Alongside God's anger, medieval healers used <strong>astrology</strong>, the study of stars and planets, to explain sudden illness. Guided by translated Arabic books, doctors believed planets ruled parts of the human body. Drawn <strong>Zodiac Man</strong> charts mapped star signs onto organs, blood flow, and body fluids.</p><p class="prose-p">Doctors always checked the stars before cutting a vein for <strong>bloodletting</strong> or surgery, fearing an unlucky sign might kill the patient. When the Black Death struck Europe in 1348, Paris scholars blamed a <strong>1345 alignment</strong> of Mars, Saturn, and Jupiter in <strong>Aquarius</strong> for poisoning the air.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 4 &mdash; Spiritual Intercession, Relics, and Miracle Cures</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why did sick people turn to pilgrimage shrines rather than doctors?&rdquo;</span></div>
-            <p class="prose-p"><p>Seeing illness as supernatural made help from saints seem far stronger than human medicine. Sick people walked to Canterbury Cathedral to pray at Thomas Becket's tomb, or visited Walsingham. There, pilgrims hoped for miracles by touching <strong>holy relics</strong> of dead saints.</p><p>Rich families paid priests for <strong>chantry masses</strong> and bought church <strong>indulgences</strong> to win healing and clear sins. When plague broke out, monks carried <strong>jewelled caskets</strong> holding saints' bones through crowded streets. From stone castles to mud cottages, faith came first when illness struck.</p></p>
+            <p class="prose-p">Seeing illness as supernatural made help from saints seem far stronger than human medicine. Sick people walked to Canterbury Cathedral to pray at Thomas Becket's tomb, or visited Walsingham. There, pilgrims hoped for miracles by touching <strong>holy relics</strong> of dead saints.</p><p class="prose-p">Rich families paid priests for <strong>chantry masses</strong> and bought church <strong>indulgences</strong> to win healing and clear sins. When plague broke out, monks carried <strong>jewelled caskets</strong> holding saints' bones through crowded streets. From stone castles to mud cottages, faith came first when illness struck.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 5 &mdash; Monastic Scriptoria, Galen and Church Censorship</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why did church enforcement of Galen prevent medical progress?&rdquo;</span></div>
-            <p class="prose-p"><p>Monks saved ancient medical books by hand-copying Latin pages inside <strong>monastic writing rooms</strong>, giving the Church tight control over medical ideas. Church leaders backed the Roman doctor <strong>Claudius Galen</strong> because his books praised one wise Creator. Questioning Galen was treated as <strong>heresy</strong>, a crime against God.</p><p>Across Europe's universities, church leaders crushed fresh testing in favour of repeating old books. Around <strong>1277</strong>, leaders jailed the English friar <strong>Roger Bacon</strong> for urging doctors to test ideas for themselves. Fear of church courts kept scholars from questioning how the body worked.</p></p>
+            <p class="prose-p">Monks saved ancient medical books by hand-copying Latin pages inside <strong>monastic writing rooms</strong>, giving the Church tight control over medical ideas. Church leaders backed the Roman doctor <strong>Claudius Galen</strong> because his books praised one wise Creator. Questioning Galen was treated as <strong>heresy</strong>, a crime against God.</p><p class="prose-p">Across Europe's universities, church leaders crushed fresh testing in favour of repeating old books. Around <strong>1277</strong>, leaders jailed the English friar <strong>Roger Bacon</strong> for urging doctors to test ideas for themselves. Fear of church courts kept scholars from questioning how the body worked.</p>
           </div>
         </div>
       </div>
@@ -1218,23 +1420,47 @@
         </div>
       </div>
 
+      <div class="story-flow">
+          <div class="flow-cell flow-part1">
+            <div class="flow-kicker">Classical Authority</div>
+            <div class="flow-title">Galenic Rationality and University Learning</div>
+          </div>
+          <div class="flow-cell flow-part1">
+            <div class="flow-kicker">Four Humours</div>
+            <div class="flow-title">The Four Humours and Humoral Equilibrium</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">Theory of Opposites</div>
+            <div class="flow-title">Galen's Theory of Opposites and Animal Dissections</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">Urine Charts</div>
+            <div class="flow-title">Diagnostic Uroscopy: The Matula and the Urine Wheel</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">Miasma Theory</div>
+            <div class="flow-title">Miasma Theory and Foul Environmental Vapours</div>
+          </div></div>
+
       <div class="spread-body">
         <div class="prose-columns">
           
           <div class="block-section">
             <h3 class="block-header">Stage 1 &mdash; Galenic Rationality and University Learning (1250–1500)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;How did medieval universities combine natural causes with Galen’s books?&rdquo;</span></div>
-            <p class="prose-p"><p>Between 1250 and 1500, learned doctors in England also looked for <strong>rational explanations</strong> of the cause of <strong>disease</strong> and illness. Borrowed from ancient Greece, classical books taught that sickness had <strong>natural causes</strong> inside the body rather than coming purely from angry spirits. Doctors checked a patient's pulse, fever, and skin carefully at the bedside.</p><p>Above all, medical training at Oxford, Cambridge, and Paris followed the enduring influence of <strong>Claudius Galen</strong>, a Roman doctor from the second century AD. Monks copied Galen's books by hand, and teachers treated every line as fixed truth without testing them on bodies.</p></p>
+            <p class="prose-p">Between 1250 and 1500, learned doctors in England also looked for <strong>rational explanations</strong> of the cause of <strong>disease</strong> and illness. Borrowed from ancient Greece, classical books taught that sickness had <strong>natural causes</strong> inside the body rather than coming purely from angry spirits. Doctors checked a patient's pulse, fever, and skin carefully at the bedside.</p><p class="prose-p">Above all, medical training at Oxford, Cambridge, and Paris followed the enduring influence of <strong>Claudius Galen</strong>, a Roman doctor from the second century AD. Monks copied Galen's books by hand, and teachers treated every line as fixed truth without testing them on bodies.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 2 &mdash; The Four Humours and Humoral Equilibrium</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why did humoral theory seem logical to medieval people?&rdquo;</span></div>
-            <p class="prose-p"><p>At the heart of medieval medicine stood the <strong>Theory of the Four Humours</strong>, started in ancient Greece and built up by Galen. It taught that every body held four fluids: <strong>blood</strong>, phlegm, yellow bile, and <strong>black bile</strong>. Good health needed all four balanced, linking body fluids to air, fire, water, and earth.</p><p>Doctors thought a person's mix shifted with age, food, and the seasons. Cold, wet winters caused extra <strong>phlegm</strong> and chest coughs, while hot summers raised <strong>yellow bile</strong> and fevers. Seeing nosebleeds, vomit, and winter mucus at sickbeds made this theory look true.</p></p>
+            <p class="prose-p">At the heart of medieval medicine stood the <strong>Theory of the Four Humours</strong>, started in ancient Greece and built up by Galen. It taught that every body held four fluids: <strong>blood</strong>, phlegm, yellow bile, and <strong>black bile</strong>. Good health needed all four balanced, linking body fluids to air, fire, water, and earth.</p><p class="prose-p">Doctors thought a person's mix shifted with age, food, and the seasons. Cold, wet winters caused extra <strong>phlegm</strong> and chest coughs, while hot summers raised <strong>yellow bile</strong> and fevers. Seeing nosebleeds, vomit, and winter mucus at sickbeds made this theory look true.</p>
           </div>
         </div>
       </div>
+
+      <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 5 (PART II)</span><span class="bridge-text"><strong>Stage 3:</strong> Galen's Theory of Opposites and Animal Dissections &bull; <strong>Stage 4:</strong> Diagnostic Uroscopy: The Matula and the Urine Wheel &bull; <strong>Stage 5:</strong> Miasma Theory and Foul Environmental Vapours</span></div>
 
       <footer class="page-footer">
         <span class="footer-left">Page 4 &bull; Enquiry 02: Rational Explanations</span>
@@ -1255,7 +1481,7 @@
           <span class="enquiry-pill" style="background: #1e3a8a;">ENQUIRY 02 &bull; PART II</span>
           <span class="spec-tag" style="color: #1e3a8a; font-weight: 700;">Turning Points &amp; Historical Consequences</span>
         </div>
-        <h2 class="enquiry-title" style="font-size: 11pt;">The Humoural Axis: Balance, Phlebotomy & Opposites</h2>
+        <h2 class="enquiry-title recto-title">The Humoural Axis: Balance, Phlebotomy & Opposites</h2>
         <div class="enquiry-question-box" style="border-left-color: #1e3a8a; background: #eff6ff;">
           <span class="eq-badge" style="background: #1e3a8a;">DECISIVE HISTORICAL MECHANISM</span>
           <span class="eq-text" style="color: #1e3a8a;">Humoural medicine was rational because it sought natural biological causes rather than demonology, yet remained medically ineffective.</span>
@@ -1268,21 +1494,21 @@
           <div class="block-section">
             <h3 class="block-header">Stage 3 &mdash; Galen's Theory of Opposites and Animal Dissections</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;How did the Theory of Opposites provide practical treatment rules?&rdquo;</span></div>
-            <p class="prose-p"><p>In England, doctors cured unbalanced fluids using Galen's <strong>Theory of Opposites</strong>. Galen taught that opposites cured each other by cooling or warming the body. Doctors treated cold, wet phlegm with hot crushed pepper and wine, or calmed hot summer fevers with cooling cucumber.</p><p>Medieval anatomy also rested on Galen's books, even though Roman law had banned <strong>human dissection</strong>. Forced to cut open pigs, monkeys, and dogs instead, Galen passed over three hundred errors into Europe. His mistakes, such as a two-bone jaw and tiny <strong>heart septum</strong> holes, went unquestioned until 1500.</p></p>
+            <p class="prose-p">In England, doctors cured unbalanced fluids using Galen's <strong>Theory of Opposites</strong>. Galen taught that opposites cured each other by cooling or warming the body. Doctors treated cold, wet phlegm with hot crushed pepper and wine, or calmed hot summer fevers with cooling cucumber.</p><p class="prose-p">Medieval anatomy also rested on Galen's books, even though Roman law had banned <strong>human dissection</strong>. Forced to cut open pigs, monkeys, and dogs instead, Galen passed over three hundred errors into Europe. His mistakes, such as a two-bone jaw and tiny <strong>heart septum</strong> holes, went unquestioned until 1500.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 4 &mdash; Diagnostic Uroscopy: The Matula and the Urine Wheel</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why did uroscopy give physicians great diagnostic authority?&rdquo;</span></div>
-            <p class="prose-p"><p>University doctors won huge respect without ever cutting skin or touching rich patients directly. Their main bedside tool was a <strong>matula</strong>, a pear-shaped glass <strong>uroscopy</strong> flask shaped like a bladder. Holding the urine up to bright window light, doctors checked its cloudiness, floating bits, and even tasted drops.</p><p>Next, the doctor matched the liquid against twenty painted colours on a <strong>urine chart</strong> to see which humour was out of balance. Before ordering <strong>bloodletting</strong> or purging, he checked star signs on a <strong>Zodiac Man</strong> chart, charging steep fees without knowing about germs.</p></p>
+            <p class="prose-p">University doctors won huge respect without ever cutting skin or touching rich patients directly. Their main bedside tool was a <strong>matula</strong>, a pear-shaped glass <strong>uroscopy</strong> flask shaped like a bladder. Holding the urine up to bright window light, doctors checked its cloudiness, floating bits, and even tasted drops.</p><p class="prose-p">Next, the doctor matched the liquid against twenty painted colours on a <strong>urine chart</strong> to see which humour was out of balance. Before ordering <strong>bloodletting</strong> or purging, he checked star signs on a <strong>Zodiac Man</strong> chart, charging steep fees without knowing about germs.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 5 &mdash; Miasma Theory and Foul Environmental Vapours</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why did rational physicians link bad smells directly to epidemics?&rdquo;</span></div>
-            <p class="prose-p"><p>To explain why whole towns fell ill at once, medieval doctors turned to the <strong>miasma theory</strong>. Taken from ancient Greece, miasma blamed sickness on <strong>bad air</strong> rising from rotting waste, stagnant swamps, and unburied bodies. Poisonous fumes, doctors taught, drifted on the wind to sicken anyone nearby.</p><p>Crowded medieval towns made these fears worse as open drains, <strong>cesspits</strong>, and rotting butcher scraps filled lanes with foul smells. People believed breathing bad air poisoned the heart and unbalanced body fluids. Town councils cleared street dung and burned <strong>tar barrels</strong> to drive foul smells away.</p></p>
+            <p class="prose-p">To explain why whole towns fell ill at once, medieval doctors turned to the <strong>miasma theory</strong>. Taken from ancient Greece, miasma blamed sickness on <strong>bad air</strong> rising from rotting waste, stagnant swamps, and unburied bodies. Poisonous fumes, doctors taught, drifted on the wind to sicken anyone nearby.</p><p class="prose-p">Crowded medieval towns made these fears worse as open drains, <strong>cesspits</strong>, and rotting butcher scraps filled lanes with foul smells. People believed breathing bad air poisoned the heart and unbalanced body fluids. Town councils cleared street dung and burned <strong>tar barrels</strong> to drive foul smells away.</p>
           </div>
         </div>
       </div>
@@ -1313,23 +1539,47 @@
         </div>
       </div>
 
+      <div class="story-flow">
+          <div class="flow-cell flow-part1">
+            <div class="flow-kicker">Religious Rituals</div>
+            <div class="flow-title">Spiritual Remedies: Prayer, Penance and Processions</div>
+          </div>
+          <div class="flow-cell flow-part1">
+            <div class="flow-kicker">Bloodletting</div>
+            <div class="flow-title">Phlebotomy: Restoring Humoral Balance by Bloodletting</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">Purging & Enemas</div>
+            <div class="flow-title">Purging, Emetics and Clysters: Evacuating Corrupt Humours</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">Herbal Remedies</div>
+            <div class="flow-title">Herbal Remedies, Simples and the Great Theriac</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">Regimen Sanitatis</div>
+            <div class="flow-title">The Regimen Sanitatis and Preventative Health</div>
+          </div></div>
+
       <div class="spread-body">
         <div class="prose-columns">
           
           <div class="block-section">
             <h3 class="block-header">Stage 1 &mdash; Spiritual Remedies: Prayer, Penance and Processions</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why did ordinary people consider prayer more vital than medicine?&rdquo;</span></div>
-            <p class="prose-p"><p>In medieval England, <strong>approaches to prevention and treatment</strong> grew straight out of beliefs about sickness. Because people saw disease and illness as a test or punishment from God, <strong>religious actions</strong> always came before physical cures. Worried families fasted, prayed in Latin, and paid for masses beside the sickbed to beg saints for mercy.</p><p>When the <strong>1348 Black Death</strong> swept across Europe, terror drove religious acts to fierce extremes. Hoping hard pain would win God's pardon, <strong>flagellant</strong> groups marched barefoot from town to town. Whipping their bare backs in market squares, they showed how deeply fear ruled medieval life.</p></p>
+            <p class="prose-p">In medieval England, <strong>approaches to prevention and treatment</strong> grew straight out of beliefs about sickness. Because people saw disease and illness as a test or punishment from God, <strong>religious actions</strong> always came before physical cures. Worried families fasted, prayed in Latin, and paid for masses beside the sickbed to beg saints for mercy.</p><p class="prose-p">When the <strong>1348 Black Death</strong> swept across Europe, terror drove religious acts to fierce extremes. Hoping hard pain would win God's pardon, <strong>flagellant</strong> groups marched barefoot from town to town. Whipping their bare backs in market squares, they showed how deeply fear ruled medieval life.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 2 &mdash; Phlebotomy: Restoring Humoral Balance by Bloodletting</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why was bloodletting the most universal physical treatment?&rdquo;</span></div>
-            <p class="prose-p"><p>Among physical cures, <strong>bloodletting</strong> was the main treatment used to balance the four humours. Since doctors blamed fevers on too much blood, opening a vein seemed the best cure. Healers cut veins with small sharp knives called fleams, or placed <strong>leeches</strong> on skin to suck blood out.</p><p>Barber-surgeons also used <strong>wet cupping</strong>, setting hot brass cups over scratched skin to pull blood outward. Healthy monks and townspeople even booked routine <strong>bloodletting</strong> every spring to stay well. Measuring blood in bowls looked careful, yet heavy blood loss often left weak patients worse off.</p></p>
+            <p class="prose-p">Among physical cures, <strong>bloodletting</strong> was the main treatment used to balance the four humours. Since doctors blamed fevers on too much blood, opening a vein seemed the best cure. Healers cut veins with small sharp knives called fleams, or placed <strong>leeches</strong> on skin to suck blood out.</p><p class="prose-p">Barber-surgeons also used <strong>wet cupping</strong>, setting hot brass cups over scratched skin to pull blood outward. Healthy monks and townspeople even booked routine <strong>bloodletting</strong> every spring to stay well. Measuring blood in bowls looked careful, yet heavy blood loss often left weak patients worse off.</p>
           </div>
         </div>
       </div>
+
+      <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 7 (PART II)</span><span class="bridge-text"><strong>Stage 3:</strong> Purging, Emetics and Clysters: Evacuating Corrupt Humours &bull; <strong>Stage 4:</strong> Herbal Remedies, Simples and the Great Theriac &bull; <strong>Stage 5:</strong> The Regimen Sanitatis and Preventative Health</span></div>
 
       <footer class="page-footer">
         <span class="footer-left">Page 6 &bull; Enquiry 03: Approaches to Prevention & Treatment</span>
@@ -1350,7 +1600,7 @@
           <span class="enquiry-pill" style="background: #1e3a8a;">ENQUIRY 03 &bull; PART II</span>
           <span class="spec-tag" style="color: #1e3a8a; font-weight: 700;">Turning Points &amp; Historical Consequences</span>
         </div>
-        <h2 class="enquiry-title" style="font-size: 11pt;">Regimen Sanitatis: Preventive Hygiene & The Six Non-Naturals</h2>
+        <h2 class="enquiry-title recto-title">Regimen Sanitatis: Preventive Hygiene & The Six Non-Naturals</h2>
         <div class="enquiry-question-box" style="border-left-color: #1e3a8a; background: #eff6ff;">
           <span class="eq-badge" style="background: #1e3a8a;">DECISIVE HISTORICAL MECHANISM</span>
           <span class="eq-text" style="color: #1e3a8a;">Medieval people actively cared about hygiene; sickness was prevented by keeping the internal humours and external environment pure.</span>
@@ -1363,21 +1613,21 @@
           <div class="block-section">
             <h3 class="block-header">Stage 3 &mdash; Purging, Emetics and Clysters: Evacuating Corrupt Humours</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;How was purging believed to restore bodily equilibrium?&rdquo;</span></div>
-            <p class="prose-p"><p>When bleeding failed to cure a fever, healers ordered <strong>purging</strong> to clear bad humours from the stomach and gut. Doctors mixed fierce vomiting drinks called <strong>emetics</strong> from bitter herbs and roots to drive out extra <strong>yellow bile</strong>. Although these harsh brews caused awful cramps, violent vomiting looked like proof of healing.</p><p>To clear <strong>black bile</strong> and waste from the lower gut, healers gave strong herbal <strong>laxatives</strong> and warm washes called <strong>clysters</strong>. Using a metal pipe tied to an oiled pig's bladder, barber-surgeons squirted warm chamomile water into the bowel to flush bad humours out.</p></p>
+            <p class="prose-p">When bleeding failed to cure a fever, healers ordered <strong>purging</strong> to clear bad humours from the stomach and gut. Doctors mixed fierce vomiting drinks called <strong>emetics</strong> from bitter herbs and roots to drive out extra <strong>yellow bile</strong>. Although these harsh brews caused awful cramps, violent vomiting looked like proof of healing.</p><p class="prose-p">To clear <strong>black bile</strong> and waste from the lower gut, healers gave strong herbal <strong>laxatives</strong> and warm washes called <strong>clysters</strong>. Using a metal pipe tied to an oiled pig's bladder, barber-surgeons squirted warm chamomile water into the bowel to flush bad humours out.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 4 &mdash; Herbal Remedies, Simples and the Great Theriac</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why did herbal recipes remain popular across all social classes?&rdquo;</span></div>
-            <p class="prose-p"><p>For everyday coughs, cuts, and sore joints, village families trusted gentle <strong>herbal remedies</strong> instead of harsh purges. Learned healers read old plant guides like Dioscorides' <strong>Materia Medica</strong>, written by a Greek army doctor. Cottage families brewed mint, sage, chamomile, and plantain with honey into warm teas and ointments.</p><p>Rich nobles bought <strong>theriac</strong>, a famous seventy-item cure mixed by town <strong>apothecaries</strong> from opium, snake meat, and rare spices. Real plant drugs like opium and <strong>willow bark</strong> genuinely eased mild pain or fever. That comfort kept people trusting herbal cures even though none killed germs.</p></p>
+            <p class="prose-p">For everyday coughs, cuts, and sore joints, village families trusted gentle <strong>herbal remedies</strong> instead of harsh purges. Learned healers read old plant guides like Dioscorides' <strong>Materia Medica</strong>, written by a Greek army doctor. Cottage families brewed mint, sage, chamomile, and plantain with honey into warm teas and ointments.</p><p class="prose-p">Rich nobles bought <strong>theriac</strong>, a famous seventy-item cure mixed by town <strong>apothecaries</strong> from opium, snake meat, and rare spices. Real plant drugs like opium and <strong>willow bark</strong> genuinely eased mild pain or fever. That comfort kept people trusting herbal cures even though none killed germs.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 5 &mdash; The Regimen Sanitatis and Preventative Health</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;How did wealthy barons attempt to prevent sickness before it struck?&rdquo;</span></div>
-            <p class="prose-p"><p>Rich lords also tried to stay healthy by following the <strong>Regimen Sanitatis</strong>, simple health rules from the Italian school at <strong>Salerno</strong>. Its rhymes told nobles to keep six daily habits steady: diet, exercise, sleep, bowel habits, fresh air, and calm feelings. Too much food or sudden anger was thought to upset the humours.</p><p>Because bad air was blamed for plague, <strong>purifying the air</strong> lay at the heart of prevention. Rich citizens carried <strong>sweet pomanders</strong>, silver balls stuffed with cloves and spices, to block bad smells. Towns also burned sweet herbs indoors and tar barrels in dirty streets.</p></p>
+            <p class="prose-p">Rich lords also tried to stay healthy by following the <strong>Regimen Sanitatis</strong>, simple health rules from the Italian school at <strong>Salerno</strong>. Its rhymes told nobles to keep six daily habits steady: diet, exercise, sleep, bowel habits, fresh air, and calm feelings. Too much food or sudden anger was thought to upset the humours.</p><p class="prose-p">Because bad air was blamed for plague, <strong>purifying the air</strong> lay at the heart of prevention. Rich citizens carried <strong>sweet pomanders</strong>, silver balls stuffed with cloves and spices, to block bad smells. Towns also burned sweet herbs indoors and tar barrels in dirty streets.</p>
           </div>
         </div>
       </div>
@@ -1408,23 +1658,47 @@
         </div>
       </div>
 
+      <div class="story-flow">
+          <div class="flow-cell flow-part1">
+            <div class="flow-kicker">Physicians</div>
+            <div class="flow-title">University-Trained Physicians: Theory Over Practice</div>
+          </div>
+          <div class="flow-cell flow-part1">
+            <div class="flow-kicker">Apothecaries</div>
+            <div class="flow-title">Guild Apothecaries and Spicers: Retail Medicine</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">Barber-Surgeons</div>
+            <div class="flow-title">Barber-Surgeons and Practical Craft Medicine</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">Monastic Hospitals</div>
+            <div class="flow-title">Monastic Hospitals: The Philosophy of 'Care Not Cure'</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">Household Healers</div>
+            <div class="flow-title">Domestic Women Healers and Household Medicine</div>
+          </div></div>
+
       <div class="spread-body">
         <div class="prose-columns">
           
           <div class="block-section">
             <h3 class="block-header">Stage 1 &mdash; University-Trained Physicians: Theory Over Practice</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why were university physicians accessible only to the ultra-wealthy?&rdquo;</span></div>
-            <p class="prose-p"><p>Medieval <strong>medical training</strong>, treatment, and care depended heavily on wealth and social rank. At the top stood university <strong>physicians</strong>, who spent up to ten years reading Latin books and star charts at Oxford, Cambridge, Paris, or Bologna. Their costly study taught Galen's rules without ever cutting open a human body.</p><p>By 1300, <strong>fewer than one hundred</strong> trained <strong>physicians</strong> worked across all of England, letting them charge huge fees. Only kings, bishops, and rich lords could afford their <strong>uroscopy</strong> urine checks and star charts. Looking down on bloody handwork, physicians left cutting and bleeding to lower-status workers.</p></p>
+            <p class="prose-p">Medieval <strong>medical training</strong>, treatment, and care depended heavily on wealth and social rank. At the top stood university <strong>physicians</strong>, who spent up to ten years reading Latin books and star charts at Oxford, Cambridge, Paris, or Bologna. Their costly study taught Galen's rules without ever cutting open a human body.</p><p class="prose-p">By 1300, <strong>fewer than one hundred</strong> trained <strong>physicians</strong> worked across all of England, letting them charge huge fees. Only kings, bishops, and rich lords could afford their <strong>uroscopy</strong> urine checks and star charts. Looking down on bloody handwork, physicians left cutting and bleeding to lower-status workers.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 2 &mdash; Guild Apothecaries and Spicers: Retail Medicine</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;How did apothecaries provide accessible medicines to townspeople?&rdquo;</span></div>
-            <p class="prose-p"><p>Town traders and craft workers who could not pay a physician visited a local <strong>apothecary</strong>, a skilled shopkeeper who mixed medicines. Instead of costly universities, each <strong>apothecary</strong> trained through years of <strong>guild learning</strong>, keeping prices far lower for town families. Blending garden herbs with eastern spices, they stocked both cheap balms and rich cures.</p><p>From busy street shops, apothecaries sold simple <strong>herbal remedies</strong>, chest syrups, and purging brews alongside dried fruit and candles. University physicians disliked these rivals and claimed apothecaries lacked proper training, yet townspeople relied on them every week for affordable care.</p></p>
+            <p class="prose-p">Town traders and craft workers who could not pay a physician visited a local <strong>apothecary</strong>, a skilled shopkeeper who mixed medicines. Instead of costly universities, each <strong>apothecary</strong> trained through years of <strong>guild learning</strong>, keeping prices far lower for town families. Blending garden herbs with eastern spices, they stocked both cheap balms and rich cures.</p><p class="prose-p">From busy street shops, apothecaries sold simple <strong>herbal remedies</strong>, chest syrups, and purging brews alongside dried fruit and candles. University physicians disliked these rivals and claimed apothecaries lacked proper training, yet townspeople relied on them every week for affordable care.</p>
           </div>
         </div>
       </div>
+
+      <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 9 (PART II)</span><span class="bridge-text"><strong>Stage 3:</strong> Barber-Surgeons and Practical Craft Medicine &bull; <strong>Stage 4:</strong> Monastic Hospitals: The Philosophy of 'Care Not Cure' &bull; <strong>Stage 5:</strong> Domestic Women Healers and Household Medicine</span></div>
 
       <footer class="page-footer">
         <span class="footer-left">Page 8 &bull; Enquiry 04: Medical Care Providers & Monastic Hospitals</span>
@@ -1445,7 +1719,7 @@
           <span class="enquiry-pill" style="background: #1e3a8a;">ENQUIRY 04 &bull; PART II</span>
           <span class="spec-tag" style="color: #1e3a8a; font-weight: 700;">Turning Points &amp; Historical Consequences</span>
         </div>
-        <h2 class="enquiry-title" style="font-size: 11pt;">'Care Not Cure': The Monastic Hospital Philosophy</h2>
+        <h2 class="enquiry-title recto-title">'Care Not Cure': The Monastic Hospital Philosophy</h2>
         <div class="enquiry-question-box" style="border-left-color: #1e3a8a; background: #eff6ff;">
           <span class="eq-badge" style="background: #1e3a8a;">DECISIVE HISTORICAL MECHANISM</span>
           <span class="eq-text" style="color: #1e3a8a;">"Care Not Cure" defines the institutional purpose of all 500+ medieval English monastic hospitals.</span>
@@ -1458,21 +1732,21 @@
           <div class="block-section">
             <h3 class="block-header">Stage 3 &mdash; Barber-Surgeons and Practical Craft Medicine</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why were barber-surgeons viewed as lower-status craftsmen?&rdquo;</span></div>
-            <p class="prose-p"><p>For broken bones, bad cuts, and sore teeth, townspeople turned to the <strong>barber surgeon</strong>, who trained alongside hair-cutters rather than at university. Working with sharp razors in street shops, a <strong>barber-surgeon</strong> carried out <strong>bloodletting</strong>, pulled rotten teeth, lanced boils, and stitched cuts. Because they touched blood directly, educated doctors looked down on them.</p><p>Experienced surgeons also cut off shattered limbs and dug out bladder stones with iron tools and bone saws. With no painkillers or germ killers, strong helpers held awake patients down while surgeons burned stumps shut with boiling oil or hot irons. Shock and wound rot killed many soon after.</p></p>
+            <p class="prose-p">For broken bones, bad cuts, and sore teeth, townspeople turned to the <strong>barber surgeon</strong>, who trained alongside hair-cutters rather than at university. Working with sharp razors in street shops, a <strong>barber-surgeon</strong> carried out <strong>bloodletting</strong>, pulled rotten teeth, lanced boils, and stitched cuts. Because they touched blood directly, educated doctors looked down on them.</p><p class="prose-p">Experienced surgeons also cut off shattered limbs and dug out bladder stones with iron tools and bone saws. With no painkillers or germ killers, strong helpers held awake patients down while surgeons burned stumps shut with boiling oil or hot irons. Shock and wound rot killed many soon after.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 4 &mdash; Monastic Hospitals: The Philosophy of 'Care Not Cure'</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why did monastic hospitals deliberately avoid medical treatment?&rdquo;</span></div>
-            <p class="prose-p"><p>By 1500, monks and nuns ran over 1,100 <strong>monastic hospitals</strong> across England, putting eternal souls ahead of physical cures. Famous London houses like <strong>St Bartholomew's</strong> and <strong>St Thomas'</strong> welcomed tired travellers, old pilgrims, and the homeless poor. Contagious plague or leprosy victims were turned away to keep shelters safe.</p><p>Inside these <strong>hospitals</strong>, monks and nuns followed a strict rule of <strong>care not cure</strong>. Nuns washed bed sheets, served warm broth, and kept rooms quiet while trusting God to heal. Beds faced an open chapel altar so sick guests could watch Mass and prepare their souls.</p></p>
+            <p class="prose-p">By 1500, monks and nuns ran over 1,100 <strong>monastic hospitals</strong> across England, putting eternal souls ahead of physical cures. Famous London houses like <strong>St Bartholomew's</strong> and <strong>St Thomas'</strong> welcomed tired travellers, old pilgrims, and the homeless poor. Contagious plague or leprosy victims were turned away to keep shelters safe.</p><p class="prose-p">Inside these <strong>hospitals</strong>, monks and nuns followed a strict rule of <strong>care not cure</strong>. Nuns washed bed sheets, served warm broth, and kept rooms quiet while trusting God to heal. Beds faced an open chapel altar so sick guests could watch Mass and prepare their souls.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 5 &mdash; Domestic Women Healers and Household Medicine</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why did the vast majority of sick people rely on female family members?&rdquo;</span></div>
-            <p class="prose-p"><p>Because over ninety percent of medieval people lived in country villages far from town guilds, everyday <strong>care within the community</strong> and <strong>at home</strong> fell to women. Mothers, wives, and village <strong>wise women</strong> nursed sick neighbours for free across rural parishes. They passed down plant cures in handwritten <strong>leechbooks</strong> that poor families could afford.</p><p>Growing chamomile, sage, and mint in cottage gardens, women brewed <strong>herbal remedies</strong> and delivered almost every village baby. Male doctors avoided women's health altogether, yet wise women risked <strong>witchcraft</strong> charges if patients died. Everyone stood helpless when plague reached England's ports in 1348.</p></p>
+            <p class="prose-p">Because over ninety percent of medieval people lived in country villages far from town guilds, everyday <strong>care within the community</strong> and <strong>at home</strong> fell to women. Mothers, wives, and village <strong>wise women</strong> nursed sick neighbours for free across rural parishes. They passed down plant cures in handwritten <strong>leechbooks</strong> that poor families could afford.</p><p class="prose-p">Growing chamomile, sage, and mint in cottage gardens, women brewed <strong>herbal remedies</strong> and delivered almost every village baby. Male doctors avoided women's health altogether, yet wise women risked <strong>witchcraft</strong> charges if patients died. Everyone stood helpless when plague reached England's ports in 1348.</p>
           </div>
         </div>
       </div>
@@ -1503,23 +1777,47 @@
         </div>
       </div>
 
+      <div class="story-flow">
+          <div class="flow-cell flow-part1">
+            <div class="flow-kicker">June 1348</div>
+            <div class="flow-title">The Pestilence Arrives: Maritime Trade and Melcombe Regis</div>
+          </div>
+          <div class="flow-cell flow-part1">
+            <div class="flow-kicker">Autumn 1348</div>
+            <div class="flow-title">The Dual Pathology: Bubonic Swellings and Pneumonic Terror</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">Winter 1348</div>
+            <div class="flow-title">Desperate Cures: Live Hens, Bloodletting and Crushed Emeralds</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">1349</div>
+            <div class="flow-title">Quarantine, Butchery Orders and Environmental Cleansing</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">1349–1350</div>
+            <div class="flow-title">Demographic Collapse: Mass Graves and Feudal Transformation</div>
+          </div></div>
+
       <div class="spread-body">
         <div class="prose-columns">
           
           <div class="block-section">
             <h3 class="block-header">Stage 1 &mdash; The Pestilence Arrives: Maritime Trade and Melcombe Regis (1348)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;How did trade routes unwittingly bring the plague to England?&rdquo;</span></div>
-            <p class="prose-p"><p>In June 1348, the <strong>Black Death</strong> reached Melcombe Regis in Dorset aboard a trading ship sailing from Gascony, France across the English Channel. Deep inside the ship's dark hold, black rats and fleas carrying <em>Yersinia pestis</em> bacteria hid among crates of wool and grain. Neither sailors nor dockworkers guessed that tiny flea bites carried a deadly killer.</p><p>As cargo came ashore onto crowded Dorset docks, infected rats slipped into wooden houses and narrow alleys. Open rubbish piles, filthy drains, and river boats spread rats swiftly along busy trade routes. Within weeks, the plague tore inland through Bristol and Gloucester before hitting <strong>London</strong> by autumn 1348.</p></p>
+            <p class="prose-p">In June 1348, the <strong>Black Death</strong> reached Melcombe Regis in Dorset aboard a trading ship sailing from Gascony, France across the English Channel. Deep inside the ship's dark hold, black rats and fleas carrying <em>Yersinia pestis</em> bacteria hid among crates of wool and grain. Neither sailors nor dockworkers guessed that tiny flea bites carried a deadly killer.</p><p class="prose-p">As cargo came ashore onto crowded Dorset docks, infected rats slipped into wooden houses and narrow alleys. Open rubbish piles, filthy drains, and river boats spread rats swiftly along busy trade routes. Within weeks, the plague tore inland through Bristol and Gloucester before hitting <strong>London</strong> by autumn 1348.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 2 &mdash; The Dual Pathology: Bubonic Swellings and Pneumonic Terror</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why was the pneumonic strain far deadlier than the bubonic form?&rdquo;</span></div>
-            <p class="prose-p"><p>Across <strong>1348–49</strong>, the Black Death struck terrified English towns in two deadly forms. In <strong>bubonic plague</strong>, flea bites sent bacteria into lymph glands, raising agonising black swellings called <strong>buboes</strong> in the groin, neck, and armpits. Victims suffered raging fevers, vomiting, dark skin blotches, and violent shaking from internal bleeding.</p><p>Far deadlier was <strong>pneumonic plague</strong>, which attacked the lungs and made sick people cough up bloody spit. Coughing sprayed germs straight into cottage air, infecting whole families without needing a single flea bite. Killing nearly every victim <strong>within three days</strong>, pneumonic plague wiped out entire villages.</p></p>
+            <p class="prose-p">Across <strong>1348–49</strong>, the Black Death struck terrified English towns in two deadly forms. In <strong>bubonic plague</strong>, flea bites sent bacteria into lymph glands, raising agonising black swellings called <strong>buboes</strong> in the groin, neck, and armpits. Victims suffered raging fevers, vomiting, dark skin blotches, and violent shaking from internal bleeding.</p><p class="prose-p">Far deadlier was <strong>pneumonic plague</strong>, which attacked the lungs and made sick people cough up bloody spit. Coughing sprayed germs straight into cottage air, infecting whole families without needing a single flea bite. Killing nearly every victim <strong>within three days</strong>, pneumonic plague wiped out entire villages.</p>
           </div>
         </div>
       </div>
+
+      <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 11 (PART II)</span><span class="bridge-text"><strong>Stage 3:</strong> Desperate Cures: Live Hens, Bloodletting and Crushed Emeralds &bull; <strong>Stage 4:</strong> Quarantine, Butchery Orders and Environmental Cleansing &bull; <strong>Stage 5:</strong> Demographic Collapse: Mass Graves and Feudal Transformation</span></div>
 
       <footer class="page-footer">
         <span class="footer-left">Page 10 &bull; Enquiry 05: Case Study</span>
@@ -1540,7 +1838,7 @@
           <span class="enquiry-pill" style="background: #1e3a8a;">ENQUIRY 05 &bull; PART II</span>
           <span class="spec-tag" style="color: #1e3a8a; font-weight: 700;">Turning Points &amp; Historical Consequences</span>
         </div>
-        <h2 class="enquiry-title" style="font-size: 11pt;">Astrology, Miasma & Contagion: The 1348 Conjunction</h2>
+        <h2 class="enquiry-title recto-title">Astrology, Miasma & Contagion: The 1348 Conjunction</h2>
         <div class="enquiry-question-box" style="border-left-color: #1e3a8a; background: #eff6ff;">
           <span class="eq-badge" style="background: #1e3a8a;">DECISIVE HISTORICAL MECHANISM</span>
           <span class="eq-text" style="color: #1e3a8a;">Medieval authorities attempted practical public health measures, but lacked biological knowledge of flea vectors.</span>
@@ -1553,21 +1851,21 @@
           <div class="block-section">
             <h3 class="block-header">Stage 3 &mdash; Desperate Cures: Live Hens, Bloodletting and Crushed Emeralds</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why were medical treatments completely useless against the plague?&rdquo;</span></div>
-            <p class="prose-p"><p>Medieval <strong>responses</strong> and <strong>approaches to treatment</strong> during the Black Death failed completely because nobody knew about germs. Blaming God's wrath and bad air instead, healers targeted the wrong cause. Village healers strapped live plucked hens or dried toads onto sores, while <strong>cutting open buboes</strong> with dirty knives caused fatal blood poisoning.</p><p>Rich patients fared no better under university doctors, whose fierce <strong>bloodletting</strong> only weakened dying bodies. Nobles swallowed <strong>crushed jewels</strong> in vinegar or costly theriac while barefoot <strong>flagellants</strong> whipped themselves in market streets. Rich lords and poor ploughmen died alike because no cure could stop <em>Yersinia pestis</em>.</p></p>
+            <p class="prose-p">Medieval <strong>responses</strong> and <strong>approaches to treatment</strong> during the Black Death failed completely because nobody knew about germs. Blaming God's wrath and bad air instead, healers targeted the wrong cause. Village healers strapped live plucked hens or dried toads onto sores, while <strong>cutting open buboes</strong> with dirty knives caused fatal blood poisoning.</p><p class="prose-p">Rich patients fared no better under university doctors, whose fierce <strong>bloodletting</strong> only weakened dying bodies. Nobles swallowed <strong>crushed jewels</strong> in vinegar or costly theriac while barefoot <strong>flagellants</strong> whipped themselves in market streets. Rich lords and poor ploughmen died alike because no cure could stop <em>Yersinia pestis</em>.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 4 &mdash; Quarantine, Butchery Orders and Environmental Cleansing</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;How did belief in miasma shape royal prevention orders?&rdquo;</span></div>
-            <p class="prose-p"><p>As parish graveyards filled, royal and town leaders rushed out <strong>attempts to prevent its spread</strong>. Town councils in <strong>Gloucester</strong> and London ordered early <strong>quarantine</strong> rules, locking sick families indoors and banning visitors. Yet shutting healthy relatives inside with rat-filled walls and straw floors doomed whole households together.</p><p>Blaming rotting <strong>miasma</strong> for bad air, <strong>King Edward III</strong> ordered London leaders in 1349 to clear street dung. Royal orders banned butchers from dumping animal guts and waste into lanes or the River Thames. Councils also burned pitch, sulphur, and sweet herbs day and night to clean the air.</p></p>
+            <p class="prose-p">As parish graveyards filled, royal and town leaders rushed out <strong>attempts to prevent its spread</strong>. Town councils in <strong>Gloucester</strong> and London ordered early <strong>quarantine</strong> rules, locking sick families indoors and banning visitors. Yet shutting healthy relatives inside with rat-filled walls and straw floors doomed whole households together.</p><p class="prose-p">Blaming rotting <strong>miasma</strong> for bad air, <strong>King Edward III</strong> ordered London leaders in 1349 to clear street dung. Royal orders banned butchers from dumping animal guts and waste into lanes or the River Thames. Councils also burned pitch, sulphur, and sweet herbs day and night to clean the air.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 5 &mdash; Demographic Collapse: Mass Graves and Feudal Transformation</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;How did losing a third of England’s people weaken feudal serfdom?&rdquo;</span></div>
-            <p class="prose-p"><p>By winter 1349, London graveyards overflowed so badly that workers dug deep mass pits at East Smithfield, stacking coffins five deep. Between 1348 and 1350, roughly <strong>1.5 to 2 million</strong> people, over a third of England's population,died across town and countryside. Hundreds of lords were left desperate for farm workers.</p><p>Acute worker shortages let surviving peasants demand higher pay and leave strict manors for richer estates. Parliament's harsh 1351 Statute of Labourers tried freezing wages, sparking anger before the 1381 Peasants' Revolt. Medicine had failed against the plague, yet the loss of life reshaped English society.</p></p>
+            <p class="prose-p">By winter 1349, London graveyards overflowed so badly that workers dug deep mass pits at East Smithfield, stacking coffins five deep. Between 1348 and 1350, roughly <strong>1.5 to 2 million</strong> people, over a third of England's population,died across town and countryside. Hundreds of lords were left desperate for farm workers.</p><p class="prose-p">Acute worker shortages let surviving peasants demand higher pay and leave strict manors for richer estates. Parliament's harsh 1351 Statute of Labourers tried freezing wages, sparking anger before the 1381 Peasants' Revolt. Medicine had failed against the plague, yet the loss of life reshaped English society.</p>
           </div>
         </div>
       </div>
@@ -1824,27 +2122,161 @@
   <script>
     // Client-side auto-fit engines
 
+    function autoFitCoverPage() {
+      const cover = document.querySelector('.cover-page');
+      if (!cover) return;
+      const synCard = cover.querySelector('.cover-synopsis-card');
+      const synBody = cover.querySelector('.cover-synopsis-body');
+      const synQuote = cover.querySelector('.cover-synopsis-quote');
+      const synPs = synQuote ? Array.from(synQuote.querySelectorAll('p')) : [];
+      const synFtr = cover.querySelector('.cover-overview-footer');
+      if (synCard && synBody && synQuote && synFtr && synPs.length) {
+        const applySyn = (pt, lh, mb) => {
+          synQuote.style.fontSize = pt.toFixed(2) + 'pt';
+          synQuote.style.lineHeight = lh.toFixed(2);
+          synPs.forEach((p, idx) => {
+            p.style.marginBottom = idx < synPs.length - 1 ? mb.toFixed(1) + 'px' : '0px';
+          });
+        };
+        let best = null;
+        for (let step = 0; step <= 22; step++) {
+          const t = step / 22;
+          const pt = 7.55 + t * 1.65;
+          const lh = 1.24 + t * 0.12;
+          const mb = 3.0 + t * 2.0;
+          applySyn(pt, lh, mb);
+          const fTop = synFtr.getBoundingClientRect().top;
+          const lastPBottom = synPs[synPs.length - 1].getBoundingClientRect().bottom;
+          if (
+            synCard.scrollHeight <= synCard.clientHeight &&
+            synBody.scrollHeight <= synBody.clientHeight &&
+            fTop - lastPBottom >= 10
+          ) {
+            best = { pt, lh, mb };
+          }
+        }
+        if (best) {
+          applySyn(best.pt, best.lh, best.mb);
+        } else {
+          applySyn(7.55, 1.20, 2.5);
+        }
+      }
+    }
+
+    function autoFitSpinePage() {
+      const spinePage = document.querySelector('.spine-page');
+      if (!spinePage) return;
+      const list = spinePage.querySelector('.spine-list');
+      const footer = spinePage.querySelector('.page-footer');
+      const items = Array.from(spinePage.querySelectorAll('.milestone-item'));
+      const titles = Array.from(spinePage.querySelectorAll('.milestone-title'));
+      const descs = Array.from(spinePage.querySelectorAll('.milestone-desc'));
+      const badges = Array.from(spinePage.querySelectorAll('.milestone-date-badge'));
+      const contents = Array.from(spinePage.querySelectorAll('.milestone-content'));
+      if (!list || !footer || !items.length) return;
+
+      let best = null;
+      for (let step = 0; step <= 30; step++) {
+        const t = step / 30;
+        const tFs = +(8.2 + t * 1.8).toFixed(2);
+        const dFs = +(7.4 + t * 1.8).toFixed(2);
+        const dLh = +(1.26 + t * 0.14).toFixed(2);
+        const bFs = +(7.4 + t * 1.4).toFixed(2);
+        const padV = +(3.5 + t * 4.0).toFixed(1);
+        const gap = +(5.0 + t * 6.0).toFixed(1);
+
+        list.style.gap = gap + 'px';
+        titles.forEach(el => { el.style.fontSize = tFs + 'pt'; });
+        descs.forEach(el => { el.style.fontSize = dFs + 'pt'; el.style.lineHeight = dLh; });
+        badges.forEach(el => { el.style.fontSize = bFs + 'pt'; });
+        contents.forEach(el => { el.style.padding = padV + 'px 9px'; });
+
+        const fTop = footer.getBoundingClientRect().top;
+        const lastBottom = items[items.length - 1].getBoundingClientRect().bottom;
+        const clr = fTop - lastBottom;
+        if (spinePage.scrollHeight <= spinePage.clientHeight + 1 && clr >= 10) {
+          best = { tFs, dFs, dLh, bFs, padV, gap };
+        }
+      }
+      if (best) {
+        list.style.gap = best.gap + 'px';
+        titles.forEach(el => { el.style.fontSize = best.tFs + 'pt'; });
+        descs.forEach(el => { el.style.fontSize = best.dFs + 'pt'; el.style.lineHeight = best.dLh; });
+        badges.forEach(el => { el.style.fontSize = best.bFs + 'pt'; });
+        contents.forEach(el => { el.style.padding = best.padV + 'px 9px'; });
+      }
+    }
+
+    function autoFitAtlasPage() {
+      const atlasPage = document.querySelector('.atlas-page');
+      if (!atlasPage) return;
+      const main = atlasPage.querySelector('.atlas-main');
+      const footer = atlasPage.querySelector('.page-footer');
+      const frames = Array.from(atlasPage.querySelectorAll('.atlas-img-frame'));
+      const caps = Array.from(atlasPage.querySelectorAll('.atlas-caption'));
+      const fpGrid = atlasPage.querySelector('.flashpoints-grid');
+      const fpCards = Array.from(atlasPage.querySelectorAll('.fp-card'));
+      const fpTitles = Array.from(atlasPage.querySelectorAll('.fp-title'));
+      const fpBodies = Array.from(atlasPage.querySelectorAll('.fp-body'));
+      if (!main || !footer || !frames.length || !fpCards.length) return;
+
+      let best = null;
+      for (let step = 0; step <= 40; step++) {
+        const t = step / 40;
+        const imgMm = +(66 + t * 42).toFixed(1);
+        const capFs = +(7.4 + t * 1.4).toFixed(2);
+        const fpT = +(8.6 + t * 2.4).toFixed(2);
+        const fpB = +(8.2 + t * 2.4).toFixed(2);
+        const fpLh = +(1.36 + t * 0.18).toFixed(2);
+        const padV = +(7 + t * 9).toFixed(1);
+        const gap = +(8 + t * 10).toFixed(1);
+
+        main.style.gap = gap + 'px';
+        if (fpGrid) fpGrid.style.gap = gap + 'px';
+        frames.forEach(f => { f.style.height = imgMm + 'mm'; });
+        caps.forEach(c => { c.style.fontSize = capFs + 'pt'; });
+        fpCards.forEach(c => { c.style.padding = padV + 'px 12px'; });
+        fpTitles.forEach(el => { el.style.fontSize = fpT + 'pt'; });
+        fpBodies.forEach(el => { el.style.fontSize = fpB + 'pt'; el.style.lineHeight = fpLh; });
+
+        const fTop = footer.getBoundingClientRect().top;
+        const lastCard = fpCards[fpCards.length - 1];
+        const clr = fTop - lastCard.getBoundingClientRect().bottom;
+        if (atlasPage.scrollHeight <= atlasPage.clientHeight + 1 && clr >= 12) {
+          best = { imgMm, capFs, fpT, fpB, fpLh, padV, gap };
+        }
+      }
+      if (best) {
+        main.style.gap = best.gap + 'px';
+        if (fpGrid) fpGrid.style.gap = best.gap + 'px';
+        frames.forEach(f => { f.style.height = best.imgMm + 'mm'; });
+        caps.forEach(c => { c.style.fontSize = best.capFs + 'pt'; });
+        fpCards.forEach(c => { c.style.padding = best.padV + 'px 12px'; });
+        fpTitles.forEach(el => { el.style.fontSize = best.fpT + 'pt'; });
+        fpBodies.forEach(el => { el.style.fontSize = best.fpB + 'pt'; el.style.lineHeight = best.fpLh; });
+      }
+    }
+
     function autoFitSpreadTypography() {
       document.querySelectorAll('.spread-page').forEach(page => {
         const body = page.querySelector('.spread-body');
         const cols = page.querySelector('.prose-columns');
         const footer = page.querySelector('.page-footer');
+        const bridge = page.querySelector('.verso-bridge');
         if (!body || !cols || !footer) return;
 
         const paras = Array.from(body.querySelectorAll('.prose-p'));
         const blocks = Array.from(body.querySelectorAll('.block-section'));
+        const headers = Array.from(body.querySelectorAll('.block-header'));
         const qBoxes = Array.from(body.querySelectorAll('.block-workbook-question'));
+        const qTexts = Array.from(body.querySelectorAll('.block-workbook-question .bwq-text'));
         if (!paras.length) return;
 
         const isRecto = page.classList.contains('recto-page');
 
         const getClearance = () => {
-          const fTop = footer.getBoundingClientRect().top;
-          let maxBottom = 0;
-          if (cols) {
-            const cBottom = cols.getBoundingClientRect().bottom;
-            if (cBottom > maxBottom) maxBottom = cBottom;
-          }
+          const boundTop = bridge ? bridge.getBoundingClientRect().top : footer.getBoundingClientRect().top;
+          let maxBottom = cols.getBoundingClientRect().bottom;
           const allElements = body.querySelectorAll('.prose-p, .block-header, .block-section, .block-workbook-question');
           allElements.forEach(el => {
             const rects = el.getClientRects();
@@ -1852,77 +2284,80 @@
               if (rects[i].bottom > maxBottom) maxBottom = rects[i].bottom;
             }
           });
-          return fTop - maxBottom;
+          return boundTop - maxBottom;
         };
 
-        const MIN_CLEARANCE = 55;
-
-        const checkOverflow = () => {
-          const clearance = getClearance();
-          const pageOver = page.scrollHeight > page.clientHeight;
-          const colOver = cols.scrollWidth > cols.clientWidth + 2;
-          return (clearance < MIN_CLEARANCE) || pageOver || colOver;
-        };
-
-        let currentFs = parseFloat(window.getComputedStyle(paras[0]).fontSize) * 0.75;
-        let currentLh = parseFloat(window.getComputedStyle(paras[0]).lineHeight) / (currentFs * (96/72));
-        if (isNaN(currentLh) || currentLh < 1.2) currentLh = isRecto ? 1.38 : 1.50;
-        let currentMb = parseFloat(window.getComputedStyle(paras[0]).marginBottom) || (isRecto ? 3.5 : 6.0);
-        let attempts = 0;
-
-        // Downward scaling until safe clearance (>= 55px) and zero overflow
-        while (checkOverflow() && attempts < 40 && currentFs > 8.4) {
-          currentFs -= 0.10;
-          currentLh = Math.max(1.28, currentLh - 0.010);
-          currentMb = Math.max(1.8, currentMb - 0.15);
+        const applyParams = (pt, lh, pMb, sMb, hFs, qFs) => {
           paras.forEach(p => {
-            p.style.fontSize = currentFs.toFixed(2) + 'pt';
-            p.style.lineHeight = currentLh.toFixed(2);
-            p.style.marginBottom = currentMb.toFixed(1) + 'px';
+            p.style.fontSize = pt.toFixed(2) + 'pt';
+            p.style.lineHeight = lh.toFixed(2);
+            p.style.marginBottom = p.nextElementSibling ? pMb.toFixed(1) + 'px' : '0px';
           });
-          blocks.forEach(b => {
-            b.style.marginBottom = Math.max(2.0, currentMb * 0.9).toFixed(1) + 'px';
+          blocks.forEach((b, idx) => {
+            b.style.marginBottom = idx < blocks.length - 1 ? sMb.toFixed(1) + 'px' : '0px';
+          });
+          headers.forEach(h => {
+            h.style.fontSize = hFs.toFixed(2) + 'pt';
+          });
+          qTexts.forEach(qt => {
+            qt.style.fontSize = qFs.toFixed(2) + 'pt';
           });
           qBoxes.forEach(q => {
-            q.style.margin = '1px 0 2px 0';
-            q.style.padding = '1px 4px';
+            q.style.padding = isRecto ? '3px 6.5px' : '3.5px 7px';
+            q.style.margin = isRecto ? '2px 0 5px 0' : '2.5px 0 6px 0';
           });
-          attempts++;
+        };
+
+        const minPt = isRecto ? 10.5 : 11.0;
+        const maxPt = isRecto ? 14.2 : 14.4;
+        let best = null;
+
+        for (let pt = minPt; pt <= maxPt + 0.001; pt += 0.05) {
+          const t = (pt - minPt) / Math.max(0.5, maxPt - minPt);
+          const lh = isRecto ? 1.46 + t * 0.28 : 1.54 + t * 0.28;
+          const pMb = isRecto ? 5.0 + t * 8.0 : 6.0 + t * 9.0;
+          const sMb = isRecto ? 8.0 + t * 12.0 : 10.0 + t * 14.0;
+          const hFs = isRecto ? 9.0 + t * 1.6 : 9.4 + t * 1.6;
+          const qFs = isRecto ? 8.2 + t * 1.2 : 8.4 + t * 1.2;
+          applyParams(pt, lh, pMb, sMb, hFs, qFs);
+
+          const clr = getClearance();
+          const pageOver = page.scrollHeight > page.clientHeight + 1;
+          const colOver = cols.scrollWidth > cols.clientWidth + 2;
+          if (!pageOver && !colOver && clr >= 10) {
+            best = { pt, lh, pMb, sMb, hFs, qFs, clr };
+          }
         }
 
-        // Upward scaling: ONLY on Verso, ONLY if clearance > 90px, capped at 11.2pt
-        if (!isRecto && getClearance() > 90 && !checkOverflow()) {
-          let testSize = currentFs;
-          let testLine = currentLh;
-          let testMb = currentMb;
-          let upAttempts = 0;
-          while (testSize < 11.2 && upAttempts < 15) {
-            testSize += 0.08;
-            testLine = Math.min(1.52, testLine + 0.008);
-            testMb = Math.min(6.5, testMb + 0.15);
-            paras.forEach(p => {
-              p.style.fontSize = testSize.toFixed(2) + 'pt';
-              p.style.lineHeight = testLine.toFixed(2);
-              p.style.marginBottom = testMb.toFixed(1) + 'px';
-            });
-            blocks.forEach(b => {
-              b.style.marginBottom = Math.max(2.5, testMb * 0.9).toFixed(1) + 'px';
-            });
-            if (checkOverflow()) {
-              testSize -= 0.08;
-              testLine -= 0.008;
-              testMb -= 0.15;
-              paras.forEach(p => {
-                p.style.fontSize = testSize.toFixed(2) + 'pt';
-                p.style.lineHeight = testLine.toFixed(2);
-                p.style.marginBottom = testMb.toFixed(1) + 'px';
-              });
-              blocks.forEach(b => {
-                b.style.marginBottom = Math.max(2.5, testMb * 0.9).toFixed(1) + 'px';
-              });
+        if (best) {
+          // Micro-tune line-height and block spacing if 1-line wrap cliff left > 23px gap
+          let cur = { ...best };
+          for (let step = 0; step < 16 && cur.clr > 23; step++) {
+            const next = {
+              ...cur,
+              lh: Math.min(1.88, cur.lh + 0.015),
+              pMb: Math.min(18, cur.pMb + 0.8),
+              sMb: Math.min(30, cur.sMb + 2.0),
+            };
+            applyParams(next.pt, next.lh, next.pMb, next.sMb, next.hFs, next.qFs);
+            const clr = getClearance();
+            const pageOver = page.scrollHeight > page.clientHeight + 1;
+            const colOver = cols.scrollWidth > cols.clientWidth + 2;
+            if (!pageOver && !colOver && clr >= 10) {
+              cur = { ...next, clr };
+            } else {
               break;
             }
-            upAttempts++;
+          }
+          applyParams(cur.pt, cur.lh, cur.pMb, cur.sMb, cur.hFs, cur.qFs);
+        } else {
+          // Emergency downward fallback only if even minPt overflows
+          for (let pt = minPt - 0.1; pt >= 9.4; pt -= 0.1) {
+            applyParams(pt, 1.38, 3.5, 5.5, 8.6, 7.8);
+            const clr = getClearance();
+            if (page.scrollHeight <= page.clientHeight + 1 && cols.scrollWidth <= cols.clientWidth + 2 && clr >= 12) {
+              break;
+            }
           }
         }
       });
@@ -1931,26 +2366,62 @@
     function autoFitQuizPage() {
       const quizPage = document.querySelector('.quiz-page');
       if (!quizPage) return;
+      const footer = quizPage.querySelector('.page-footer');
+      const grid = quizPage.querySelector('.quiz-grid');
+      const lists = Array.from(quizPage.querySelectorAll('.quiz-card-list'));
       const items = Array.from(quizPage.querySelectorAll('.quiz-card-list li'));
       const cards = Array.from(quizPage.querySelectorAll('.quiz-card'));
-      let fs = 6.6;
-      let lh = 1.22;
-      let attempts = 0;
-      while (quizPage.scrollHeight > quizPage.clientHeight && attempts < 14 && fs > 5.8) {
-        fs -= 0.08;
-        lh = Math.max(1.14, lh - 0.01);
+      const topics = Array.from(quizPage.querySelectorAll('.quiz-card-topic'));
+      const locs = Array.from(quizPage.querySelectorAll('.quiz-card-loc'));
+      if (!footer || !grid || !cards.length || !items.length) return;
+
+      const applyQuizParams = (p) => {
+        grid.style.gap = p.gridGap.toFixed(1) + 'px';
+        lists.forEach(ul => { ul.style.gap = p.liGap.toFixed(1) + 'px'; });
         items.forEach(li => {
-          li.style.fontSize = fs.toFixed(2) + 'pt';
-          li.style.lineHeight = lh.toFixed(2);
+          li.style.fontSize = p.fs.toFixed(2) + 'pt';
+          li.style.lineHeight = p.lh.toFixed(2);
         });
-        cards.forEach(c => {
-          c.style.padding = '3.5px 6px';
-        });
-        attempts++;
+        cards.forEach(c => { c.style.padding = p.padV.toFixed(1) + 'px 8px'; });
+        topics.forEach(el => { el.style.fontSize = p.topicFs.toFixed(2) + 'pt'; });
+        locs.forEach(el => { el.style.fontSize = p.locFs.toFixed(2) + 'pt'; });
+      };
+
+      grid.style.flex = '0 0 auto';
+      let best = null;
+      for (let fs = 7.55; fs <= 10.4; fs += 0.05) {
+        const t = (fs - 7.55) / (10.4 - 7.55);
+        const params = {
+          fs,
+          lh: 1.20 + t * 0.22,
+          liGap: 1.8 + t * 4.2,
+          padV: 4.0 + t * 5.0,
+          gridGap: 5.0 + t * 4.0,
+          topicFs: 7.6 + t * 1.6,
+          locFs: 6.4 + t * 1.1,
+        };
+        applyQuizParams(params);
+
+        const fTop = footer.getBoundingClientRect().top;
+        const maxCardBottom = Math.max(...cards.map(c => c.getBoundingClientRect().bottom));
+        const anyCardClipped = cards.some(c => c.scrollHeight > c.clientHeight + 1);
+        if (quizPage.scrollHeight <= quizPage.clientHeight + 1 && !anyCardClipped && fTop - maxCardBottom >= 6) {
+          best = params;
+        }
       }
+
+      if (best) {
+        applyQuizParams(best);
+      } else {
+        applyQuizParams({ fs: 7.55, lh: 1.18, liGap: 1.5, padV: 3.5, gridGap: 4.5, topicFs: 7.5, locFs: 6.2 });
+      }
+      grid.style.flex = '1';
     }
 
     window.addEventListener('load', () => {
+      autoFitCoverPage();
+      autoFitSpinePage();
+      autoFitAtlasPage();
       autoFitSpreadTypography();
       autoFitQuizPage();
     });

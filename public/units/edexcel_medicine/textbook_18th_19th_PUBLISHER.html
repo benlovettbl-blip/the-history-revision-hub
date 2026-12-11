@@ -3,15 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <title>The History Revision Hub &bull; The Scientific & Industrial Medical Revolution (c1700–c1900) Master Textbook</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,400;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/fonts/editorial-fonts.css">
   <style>
     *, *:before, *:after { box-sizing: border-box; }
 
     @page {
       size: A4 portrait;
-      margin: 12mm 14mm 12mm 14mm;
+      margin: 0;
     }
 
     body {
@@ -27,9 +25,10 @@
     }
 
     .page {
-      width: 100%;
-      height: 273mm;
-      max-height: 273mm;
+      width: 210mm;
+      height: 297mm;
+      max-height: 297mm;
+      padding: 12mm 14mm 12mm 14mm;
       overflow: hidden;
       page-break-after: always;
       break-after: always;
@@ -37,6 +36,7 @@
       flex-direction: column;
       justify-content: space-between;
       position: relative;
+      background: #ffffff;
     }
 
     /* Common Running Header & Footer */
@@ -74,7 +74,7 @@
        PAGE 1: MASTER FRONT COVER
        ========================================================================== */
     .cover-page {
-      padding: 0;
+      padding: 12mm 14mm 12mm 14mm;
     }
 
     .cover-top-masthead {
@@ -97,7 +97,7 @@
 
     .masthead-badge {
       font-family: 'Inter', sans-serif;
-      font-size: 7.5pt;
+      font-size: 7.6pt;
       font-weight: 800;
       background: #1e3a8a;
       color: #ffffff;
@@ -142,13 +142,15 @@
       margin: 0;
     }
 
-    /* Middle Row: Calibrated 54mm height */
+    /* Middle Row: Calibrated 55mm height */
     .cover-middle-row {
       display: grid;
       grid-template-columns: 80mm 1fr;
       gap: 9px;
-      margin-bottom: 3px;
-      height: 54mm;
+      margin-bottom: 4px;
+      height: 55mm;
+      min-height: 0;
+      overflow: hidden;
       flex-shrink: 0;
     }
 
@@ -160,41 +162,57 @@
       display: flex;
       flex-direction: column;
       height: 100%;
+      min-height: 0;
+      overflow: hidden;
     }
 
     .cover-hero-artwork-frame {
       flex: 1;
+      min-height: 0;
       overflow: hidden;
       border-radius: 3px;
-      background: #ffffff;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
     }
 
     .cover-hero-img {
       width: 100%;
       height: 100%;
-      object-fit: cover;
-      object-position: center 25%;
+      object-fit: contain;
       display: block;
     }
 
     .cover-hero-caption {
       font-family: 'Inter', sans-serif;
-      font-size: 6.4pt;
-      line-height: 1.2;
+      font-size: 7.55pt;
+      line-height: 1.18;
       color: #475569;
       margin-top: 2px;
+      flex-shrink: 0;
     }
 
     .cover-synopsis-card {
       border: 1px solid #cbd5e1;
       border-left: 4px solid #1e3a8a;
       border-radius: 4px;
-      padding: 5px 9px;
+      padding: 6px 10px;
       background: #ffffff;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       height: 100%;
+      min-height: 0;
+      overflow: hidden;
+    }
+
+    .cover-synopsis-body {
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
     }
 
     .blurb-header {
@@ -228,7 +246,7 @@
 
     .cover-overview-footer {
       font-family: 'Inter', sans-serif;
-      font-size: 6.8pt;
+      font-size: 7.55pt;
       color: #64748b;
       border-top: 1px solid #e2e8f0;
       padding-top: 2px;
@@ -272,7 +290,7 @@
 
     .dossier-header-badge {
       font-family: 'Inter', sans-serif;
-      font-size: 7.2pt;
+      font-size: 7.55pt;
       font-weight: 800;
       color: #93c5fd;
       letter-spacing: 0.04em;
@@ -332,7 +350,7 @@
 
     .card-heading {
       font-family: 'Inter', sans-serif;
-      font-size: 9.0pt;
+      font-size: 8.6pt;
       font-weight: 900;
       color: #0f172a;
       line-height: 1.15;
@@ -385,8 +403,8 @@
       align-items: flex-start;
       gap: 4px;
       font-family: 'Inter', sans-serif;
-      font-size: 7.2pt;
-      line-height: 1.22;
+      font-size: 7.55pt;
+      line-height: 1.18;
       color: #334155;
     }
 
@@ -411,10 +429,10 @@
     .master-exam-ribbon {
       background: #0f172a;
       color: #ffffff;
-      padding: 3.5px 9px;
+      padding: 4px 10px;
       display: flex;
       justify-content: space-between;
-      gap: 8px;
+      gap: 10px;
       border-top: 2px solid #1e3a8a;
       align-items: center;
       flex-shrink: 0;
@@ -429,9 +447,9 @@
 
     .ribbon-cell-title {
       font-family: 'Inter', sans-serif;
-      font-size: 6.1pt;
+      font-size: 7.5pt;
       font-weight: 900;
-      letter-spacing: 0.06em;
+      letter-spacing: 0.03em;
       text-transform: uppercase;
       color: #93c5fd;
       margin-bottom: 1px;
@@ -440,7 +458,7 @@
 
     .ribbon-cell-content {
       font-family: 'Inter', sans-serif;
-      font-size: 6.35pt;
+      font-size: 7.55pt;
       font-weight: 700;
       color: #e2e8f0;
       line-height: 1.2;
@@ -462,13 +480,13 @@
        SPREAD PAGES: DOUBLE-PAGE NARRATIVE
        ========================================================================== */
     .spread-page {
-      padding: 0;
+      padding: 12mm 18mm 12mm 18mm;
     }
 
     .spread-banner {
       border-bottom: 1.5px solid #0f172a;
-      padding-bottom: 3.5px;
-      margin-bottom: 5px;
+      padding-bottom: 6px;
+      margin-bottom: 8px;
       flex-shrink: 0;
     }
 
@@ -476,24 +494,24 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 2px;
+      margin-bottom: 3px;
     }
 
     .enquiry-pill {
       font-family: 'Inter', sans-serif;
-      font-size: 6.8pt;
+      font-size: 7.0pt;
       font-weight: 800;
       letter-spacing: 0.12em;
       text-transform: uppercase;
       background: #0f172a;
       color: #ffffff;
-      padding: 1.5px 6px;
+      padding: 2px 7px;
       border-radius: 2px;
     }
 
     .spec-tag {
       font-family: 'Inter', sans-serif;
-      font-size: 6.5pt;
+      font-size: 6.8pt;
       font-weight: 700;
       color: #64748b;
       letter-spacing: 0.06em;
@@ -502,40 +520,143 @@
 
     .enquiry-title {
       font-family: 'Cinzel', serif;
-      font-size: 11.5pt;
+      font-size: 13.5pt;
       font-weight: 800;
       color: #0f172a;
-      margin: 0 0 2.5px 0;
+      margin: 0 0 4px 0;
       line-height: 1.15;
+    }
+
+    .enquiry-title.recto-title {
+      font-size: 12.0pt;
     }
 
     .enquiry-question-box {
       background: #f1f5f9;
-      border-left: 3px solid #0f172a;
-      padding: 2.5px 6px;
-      font-size: 7.3pt;
+      border-left: 3.5px solid #0f172a;
+      padding: 4.5px 9px;
+      font-size: 8.6pt;
       display: flex;
       align-items: center;
-      gap: 6px;
+      gap: 7px;
     }
 
     .eq-badge {
       font-family: 'Inter', sans-serif;
-      font-size: 6pt;
+      font-size: 6.3pt;
       font-weight: 900;
       letter-spacing: 0.08em;
       text-transform: uppercase;
       background: #0f172a;
       color: #ffffff;
-      padding: 1px 5px;
+      padding: 1.5px 6px;
       border-radius: 2px;
       flex-shrink: 0;
     }
 
     .eq-text {
       font-family: 'Playfair Display', Georgia, serif;
-      font-size: 7.6pt;
+      font-size: 8.8pt;
+      line-height: 1.30;
       color: #1e293b;
+    }
+
+    /* 5-Stage Narrative Arc Flow Bar (Verso only) */
+    .story-flow {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      border: 1px solid #cbd5e1;
+      border-radius: 4px;
+      overflow: hidden;
+      margin-bottom: 9px;
+      background: #ffffff;
+      flex-shrink: 0;
+    }
+
+    .flow-cell {
+      display: flex;
+      flex-direction: column;
+      border-right: 1px solid #cbd5e1;
+      min-width: 0;
+    }
+
+    .flow-cell:last-child {
+      border-right: none;
+    }
+
+    .flow-kicker {
+      font-family: 'Inter', sans-serif;
+      font-size: 6.3pt;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      padding: 2.5px 5px;
+      text-align: center;
+      color: #ffffff;
+      background: #334155;
+      line-height: 1.18;
+    }
+
+    .flow-cell.flow-part1 .flow-kicker {
+      background: #1e3a8a;
+    }
+
+    .flow-title {
+      font-family: 'Inter', sans-serif;
+      font-size: 6.8pt;
+      font-weight: 700;
+      line-height: 1.24;
+      color: #0f172a;
+      padding: 4px 5px;
+      text-align: center;
+      background: #f8fafc;
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .flow-cell.flow-part1 .flow-title {
+      background: #eff6ff;
+      color: #1e3a8a;
+    }
+
+    /* Facing-Page Reading Bridge (Verso only) */
+    .verso-bridge {
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #1e3a8a;
+      background: #f8fafc;
+      border-radius: 3px;
+      padding: 5px 9px;
+      margin-top: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .bridge-pill {
+      font-family: 'Inter', sans-serif;
+      font-size: 6.2pt;
+      font-weight: 900;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      background: #1e3a8a;
+      color: #ffffff;
+      padding: 2px 6px;
+      border-radius: 2px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .bridge-text {
+      font-family: 'Inter', sans-serif;
+      font-size: 7.2pt;
+      line-height: 1.28;
+      color: #334155;
+    }
+
+    .bridge-text strong {
+      color: #0f172a;
     }
 
     .spread-body {
@@ -543,12 +664,12 @@
       display: flex;
       flex-direction: column;
       min-height: 0;
-      margin-bottom: 12px;
+      margin-bottom: 0;
     }
 
     .prose-columns {
       column-count: 2;
-      column-gap: 16px;
+      column-gap: 8mm;
       column-fill: balance;
       text-align: justify;
       text-justify: inter-word;
@@ -557,20 +678,24 @@
 
     .block-section {
       break-inside: auto;
-      margin-bottom: 5px;
+      margin-bottom: 8px;
+    }
+
+    .block-section:last-child {
+      margin-bottom: 0;
     }
 
     .block-header {
       break-after: avoid;
       break-inside: avoid;
       font-family: 'Inter', sans-serif;
-      font-size: 8.2pt;
+      font-size: 9.4pt;
       font-weight: 800;
       color: #0f172a;
-      margin-bottom: 2.5px;
-      border-bottom: 1px solid #cbd5e1;
-      padding-bottom: 1.5px;
-      letter-spacing: 0.02em;
+      margin: 0 0 4px 0;
+      border-bottom: 1.2px solid #cbd5e1;
+      padding-bottom: 2.5px;
+      letter-spacing: 0.015em;
     }
 
     .block-workbook-question {
@@ -578,73 +703,118 @@
       break-after: avoid;
       background: #f8fafc;
       border-left: 2.5px solid #1e3a8a;
-      padding: 1.5px 6px;
-      margin: 1.5px 0 2.5px 0;
+      padding: 3.5px 7px;
+      margin: 2.5px 0 6px 0;
       border-radius: 0 2px 2px 0;
-      line-height: 1.22;
+      line-height: 1.26;
     }
 
     .block-workbook-question .bwq-text {
       font-family: 'Playfair Display', Georgia, serif;
       font-style: italic;
       font-weight: 600;
-      font-size: 7.2pt;
+      font-size: 8.4pt;
       color: #1e3a8a;
-      line-height: 1.2;
+      line-height: 1.26;
       display: block;
-    }
-
-    .verso-page .block-workbook-question {
-      margin: 1.5px 0 3.0px 0;
-      padding: 1.5px 6px;
-    }
-    .verso-page .block-workbook-question .bwq-text {
-      font-size: 7.3pt;
-    }
-
-    .recto-page .block-workbook-question {
-      margin: 1.0px 0 2.0px 0;
-      padding: 1.0px 5px;
-    }
-    .recto-page .block-workbook-question .bwq-text {
-      font-size: 6.9pt;
-      line-height: 1.18;
     }
 
     .prose-p {
       font-family: 'Lora', Georgia, serif;
-      font-size: 11.2pt;
-      line-height: 1.54;
+      font-size: 11.5pt;
+      line-height: 1.56;
       color: #1e293b;
       margin: 0 0 6px 0;
       text-indent: 0;
     }
 
-    /* Calibrated Base Typography per Page Type (Verso vs Recto) */
-    .verso-page .prose-p {
-      font-size: 11.0pt;
-      line-height: 1.50;
-      margin: 0 0 6.0px 0;
-    }
-    .verso-page .block-section {
-      margin-bottom: 6.5px;
-    }
-    .verso-page .block-header {
-      font-size: 8.4pt;
-      margin-bottom: 2.5px;
+    .prose-p:last-child {
+      margin-bottom: 0;
     }
 
-    .recto-page .prose-p {
-      font-size: 9.6pt;
+    /* ==========================================================================
+       PAGE 15: HISTORIC ENVIRONMENT ANATOMY & EVACUATION ATLAS
+       ========================================================================== */
+    .atlas-main {
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      gap: 10px;
+    }
+
+    .atlas-dual-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .atlas-card {
+      border: 1px solid #cbd5e1;
+      border-radius: 4px;
+      padding: 6px;
+      background: #fafaf9;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .atlas-img-frame {
+      height: 76mm;
+      overflow: hidden;
+      border-radius: 3px;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .atlas-img-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    .atlas-caption {
+      font-family: 'Inter', sans-serif;
+      font-size: 7.6pt;
+      color: #334155;
+      margin-top: 5px;
+      line-height: 1.30;
+    }
+
+    .flashpoints-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 9px;
+      align-content: start;
+    }
+
+    .fp-card {
+      border: 1px solid #cbd5e1;
+      border-left: 4px solid #1e3a8a;
+      border-radius: 4px;
+      padding: 8px 11px;
+      background: #ffffff;
+    }
+
+    .fp-title {
+      font-family: 'Inter', sans-serif;
+      font-size: 8.8pt;
+      font-weight: 800;
+      color: #0f172a;
+      margin: 0 0 4px 0;
+    }
+
+    .fp-body {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 8.4pt;
+      color: #334155;
       line-height: 1.38;
-      margin: 0 0 3.5px 0;
-    }
-    .recto-page .block-section {
-      margin-bottom: 3.5px;
-    }
-    .recto-page .block-header {
-      font-size: 7.8pt;
-      margin-bottom: 1.6px;
+      margin: 0;
     }
 
     /* ==========================================================================
@@ -702,7 +872,7 @@
     }
 
     .milestone-date-badge {
-      width: 20mm;
+      width: 25mm;
       flex-shrink: 0;
       font-family: 'Inter', sans-serif;
       font-size: 7.4pt;
@@ -710,6 +880,7 @@
       color: #1e3a8a;
       text-align: right;
       padding-top: 1px;
+      white-space: nowrap;
     }
 
     .milestone-connector {
@@ -772,7 +943,7 @@
        BACK COVER: MASTER KNOWLEDGE RETRIEVAL QUIZ
        ========================================================================== */
     .quiz-page {
-      padding: 0;
+      padding: 12mm 14mm 12mm 14mm;
     }
 
     .quiz-masthead {
@@ -815,7 +986,7 @@
       border-radius: 3px;
       padding: 3.5px 8px;
       font-family: 'Inter', sans-serif;
-      font-size: 6.4pt;
+      font-size: 7.6pt;
       line-height: 1.25;
       color: #334155;
       margin-bottom: 6px;
@@ -875,18 +1046,18 @@
       padding: 0;
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
+      justify-content: flex-start;
       flex: 1;
-      gap: 2px;
+      gap: 4px;
     }
 
     .quiz-card-list li {
       display: flex;
       align-items: flex-start;
-      gap: 3px;
+      gap: 4px;
       font-family: 'Lora', Georgia, serif;
-      font-size: 6.6pt;
-      line-height: 1.22;
+      font-size: 7.4pt;
+      line-height: 1.26;
       color: #1e293b;
     }
 
@@ -895,11 +1066,18 @@
       font-weight: 800;
       color: #0f172a;
       flex-shrink: 0;
-      min-width: 12px;
+      min-width: 14px;
     }
 
     .q-txt {
       flex: 1;
+    }
+
+    @media print {
+      .page:last-of-type {
+        page-break-after: avoid !important;
+        break-after: avoid !important;
+      }
     }
   </style>
 </head>
@@ -932,7 +1110,7 @@
         </div>
 
         <div class="cover-synopsis-card">
-          <div>
+          <div class="cover-synopsis-body">
             <div class="blurb-header">HISTORICAL OVERVIEW &bull; c1700–c1900</div>
             <div class="cover-synopsis-quote">
               <p>The Industrial Revolution created packed, unsewered urban slums where cholera, typhus, and tuberculosis raged. In 1796, Edward Jenner developed the first smallpox vaccine. In 1861, Louis Pasteur published Germ Theory, proving microscopic pathogens caused decay—a breakthrough weaponised by Robert Koch to isolate the specific bacterial microbes of anthrax, tuberculosis, and cholera.</p>
@@ -1080,15 +1258,15 @@
       <div class="master-exam-ribbon">
         <div class="ribbon-cell">
           <div class="ribbon-cell-title">Specification Paper</div>
-          <div class="ribbon-cell-content">Paper 1 Option 11 &bull; Thematic Study</div>
+          <div class="ribbon-cell-content">Paper 1 Option 11 &bull; Thematic</div>
         </div>
         <div class="ribbon-cell">
           <div class="ribbon-cell-title">Section B Question Architecture</div>
-          <div class="ribbon-cell-content">Q3: Similarity/Diff [4m] &bull; Q4: Causation [12m] &bull; Q5/Q6: Essay [16m+4m]</div>
+          <div class="ribbon-cell-content">Q3 [4m] &bull; Q4 [12m] &bull; Q5/6 [16m + 4 SPaG]</div>
         </div>
         <div class="ribbon-cell">
           <div class="ribbon-cell-title">Assessment Weighting</div>
-          <div class="ribbon-cell-content">36 Raw Marks + 4 SPaG &bull; 70% of Paper 1 Total</div>
+          <div class="ribbon-cell-content">36 Marks + 4 SPaG (70% Paper 1)</div>
         </div>
       </div>
     
@@ -1123,23 +1301,47 @@
         </div>
       </div>
 
+      <div class="story-flow">
+          <div class="flow-cell flow-part1">
+            <div class="flow-kicker">c1700–1850s</div>
+            <div class="flow-title">Spontaneous Generation and Miasma Orthodoxy</div>
+          </div>
+          <div class="flow-cell flow-part1">
+            <div class="flow-kicker">1861</div>
+            <div class="flow-title">Louis Pasteur and the Germ Theory Breakthrough</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">1867–1876</div>
+            <div class="flow-title">British Medical Scepticism and John Tyndall</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">1876–1882</div>
+            <div class="flow-title">Robert Koch: The Father of Modern Bacteriology</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">1882–1884</div>
+            <div class="flow-title">Isolating Specific Pathogens: Tuberculosis and Cholera</div>
+          </div></div>
+
       <div class="spread-body">
         <div class="prose-columns">
           
           <div class="block-section">
             <h3 class="block-header">Stage 1 &mdash; Spontaneous Generation and Miasma Orthodoxy (c1700–1850s)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why did doctors believe disease created germs, rather than vice versa?&rdquo;</span></div>
-            <p class="prose-p"><p>Into the 1800s, doctors in <strong>Britain</strong> still struggled to explain <strong>disease and illness</strong>. Before <strong>1861</strong>, most doctors backed <strong>spontaneous generation</strong>. Because tiny germs appeared inside rotting food or flesh, doctors thought the rot itself made the germs, treating germs as an effect of decay rather than its cause.</p><p>At the same time, city leaders blamed cholera and typhus on foul <strong>miasma</strong> smells rising from cesspits. Thinking bad air poisoned blood, town councils flushed streets with limewash instead of hunting unseen germs, leaving crowded towns helpless when fevers struck.</p></p>
+            <p class="prose-p">Into the 1800s, doctors in <strong>Britain</strong> still struggled to explain <strong>disease and illness</strong>. Before <strong>1861</strong>, most doctors backed <strong>spontaneous generation</strong>. Because tiny germs appeared inside rotting food or flesh, doctors thought the rot itself made the germs, treating germs as an effect of decay rather than its cause.</p><p class="prose-p">At the same time, city leaders blamed cholera and typhus on foul <strong>miasma</strong> smells rising from cesspits. Thinking bad air poisoned blood, town councils flushed streets with limewash instead of hunting unseen germs, leaving crowded towns helpless when fevers struck.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 2 &mdash; Louis Pasteur and the Germ Theory Breakthrough (1861)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;How did the swan-neck flask disprove spontaneous generation?&rdquo;</span></div>
-            <p class="prose-p"><p>That old idea collapsed in <strong>1861</strong> thanks to French chemist <strong>Louis Pasteur</strong>. Asked by brewers in Lille why vats of beetroot drink turned sour, Pasteur used microscopes to spot living yeast and spoilage germs growing in the liquid. Heating wine gently, called <strong>pasteurisation</strong>, killed those germs cleanly.</p><p>To silence critics, Pasteur ran his famous <strong>swan-neck flask</strong> test. Boiling broth killed all germs inside, while curved glass necks let air in yet trapped dust. Snapping a neck let dusty air and decay rush in, proving <strong>Pasteur's Germ Theory</strong> that airborne germs caused rot.</p></p>
+            <p class="prose-p">That old idea collapsed in <strong>1861</strong> thanks to French chemist <strong>Louis Pasteur</strong>. Asked by brewers in Lille why vats of beetroot drink turned sour, Pasteur used microscopes to spot living yeast and spoilage germs growing in the liquid. Heating wine gently, called <strong>pasteurisation</strong>, killed those germs cleanly.</p><p class="prose-p">To silence critics, Pasteur ran his famous <strong>swan-neck flask</strong> test. Boiling broth killed all germs inside, while curved glass necks let air in yet trapped dust. Snapping a neck let dusty air and decay rush in, proving <strong>Pasteur's Germ Theory</strong> that airborne germs caused rot.</p>
           </div>
         </div>
       </div>
+
+      <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 3 (PART II)</span><span class="bridge-text"><strong>Stage 3:</strong> British Medical Scepticism and John Tyndall &bull; <strong>Stage 4:</strong> Robert Koch: The Father of Modern Bacteriology &bull; <strong>Stage 5:</strong> Isolating Specific Pathogens: Tuberculosis and Cholera</span></div>
 
       <footer class="page-footer">
         <span class="footer-left">Page 2 &bull; Enquiry 01: Ideas on Causes</span>
@@ -1160,7 +1362,7 @@
           <span class="enquiry-pill" style="background: #1e3a8a;">ENQUIRY 01 &bull; PART II</span>
           <span class="spec-tag" style="color: #1e3a8a; font-weight: 700;">Turning Points &amp; Historical Consequences</span>
         </div>
-        <h2 class="enquiry-title" style="font-size: 11pt;">Germ Theory vs Spontaneous Generation (1861)</h2>
+        <h2 class="enquiry-title recto-title">Germ Theory vs Spontaneous Generation (1861)</h2>
         <div class="enquiry-question-box" style="border-left-color: #1e3a8a; background: #eff6ff;">
           <span class="eq-badge" style="background: #1e3a8a;">DECISIVE HISTORICAL MECHANISM</span>
           <span class="eq-text" style="color: #1e3a8a;">Microbes are the primary cause of disease, not the secondary result of decay.</span>
@@ -1173,21 +1375,21 @@
           <div class="block-section">
             <h3 class="block-header">Stage 3 &mdash; British Medical Scepticism and John Tyndall (1867–1876)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why did British doctors refuse to believe germs caused human illness?&rdquo;</span></div>
-            <p class="prose-p"><p>Even so, <strong>Pasteur's Germ Theory</strong> met stubborn resistance for over a decade in Britain. Leading London doctor Charlton Bastian defended spontaneous generation, arguing diseases grew inside human tissue. Old-school doctors also ignored Pasteur because he was a chemist studying wine rather than a hospital doctor.</p><p>Senior British physicians clung to bad-air ideas rather than admit error. Views shifted in the 1870s after physicist <strong>John Tyndall</strong> used light beams to prove dust carried germs. Meanwhile, surgeon <strong>Joseph Lister</strong> cut ward deaths using clean dressings.</p></p>
+            <p class="prose-p">Even so, <strong>Pasteur's Germ Theory</strong> met stubborn resistance for over a decade in Britain. Leading London doctor Charlton Bastian defended spontaneous generation, arguing diseases grew inside human tissue. Old-school doctors also ignored Pasteur because he was a chemist studying wine rather than a hospital doctor.</p><p class="prose-p">Senior British physicians clung to bad-air ideas rather than admit error. Views shifted in the 1870s after physicist <strong>John Tyndall</strong> used light beams to prove dust carried germs. Meanwhile, surgeon <strong>Joseph Lister</strong> cut ward deaths using clean dressings.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 4 &mdash; Robert Koch: The Father of Modern Bacteriology (1876–1882)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;How did Koch’s staining and culture methods prove specificity?&rdquo;</span></div>
-            <p class="prose-p"><p>While Pasteur proved germs caused rot, <strong>Koch's work on microbes</strong> linked specific germs to human illnesses. In <strong>1876</strong>, German country doctor <strong>Robert Koch</strong> tracked anthrax in sheep. Taking pure <strong>anthrax germs</strong> from dead sheep and injecting them into healthy mice proved one specific microbe caused one specific disease.</p><p>To stop liquid broths mixing together, Koch grew single germ types on <strong>solid agar jelly</strong> inside flat glass dishes. Next, he dyed clear germs with bright <strong>methyl violet</strong> stain so each one stood out clearly under a microscope. His repeatable steps launched modern germ hunting across Europe.</p></p>
+            <p class="prose-p">While Pasteur proved germs caused rot, <strong>Koch's work on microbes</strong> linked specific germs to human illnesses. In <strong>1876</strong>, German country doctor <strong>Robert Koch</strong> tracked anthrax in sheep. Taking pure <strong>anthrax germs</strong> from dead sheep and injecting them into healthy mice proved one specific microbe caused one specific disease.</p><p class="prose-p">To stop liquid broths mixing together, Koch grew single germ types on <strong>solid agar jelly</strong> inside flat glass dishes. Next, he dyed clear germs with bright <strong>methyl violet</strong> stain so each one stood out clearly under a microscope. His repeatable steps launched modern germ hunting across Europe.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 5 &mdash; Isolating Specific Pathogens: Tuberculosis and Cholera (1882–1883)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;How did Koch’s discovery of TB (1882) and cholera (1883) end miasma?&rdquo;</span></div>
-            <p class="prose-p"><p>Armed with solid jelly plates and bright stains, Koch's Berlin team tracked down Europe's deadliest killers. In <strong>1882</strong>, Koch found the germ causing <strong>tuberculosis</strong>, proving a lung disease that killed one in seven people was spread by infection rather than inherited family weakness.</p><p>Travelling to Egypt and India in <strong>1883</strong>, Koch found the comma-shaped <strong>cholera germ</strong> in dirty water, proving John Snow right over bad air. By taking clear photos through microscopes, Koch gave visual proof that silenced doubters. Unmasking germs was a triumph, though finding cures still lay ahead.</p></p>
+            <p class="prose-p">Armed with solid jelly plates and bright stains, Koch's Berlin team tracked down Europe's deadliest killers. In <strong>1882</strong>, Koch found the germ causing <strong>tuberculosis</strong>, proving a lung disease that killed one in seven people was spread by infection rather than inherited family weakness.</p><p class="prose-p">Travelling to Egypt and India in <strong>1883</strong>, Koch found the comma-shaped <strong>cholera germ</strong> in dirty water, proving John Snow right over bad air. By taking clear photos through microscopes, Koch gave visual proof that silenced doubters. Unmasking germs was a triumph, though finding cures still lay ahead.</p>
           </div>
         </div>
       </div>
@@ -1218,23 +1420,47 @@
         </div>
       </div>
 
+      <div class="story-flow">
+          <div class="flow-cell flow-part1">
+            <div class="flow-kicker">1721–1795</div>
+            <div class="flow-title">The Scourge of Smallpox and Suttonian Inoculation</div>
+          </div>
+          <div class="flow-cell flow-part1">
+            <div class="flow-kicker">1796–1798</div>
+            <div class="flow-title">Edward Jenner and the James Phipps Vaccination</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">1798–1810s</div>
+            <div class="flow-title">Scepticism, Caricatures and Anti-Vaccination Backlash</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">1802–1840</div>
+            <div class="flow-title">Government Intervention: Grants and the 1840 Vaccination Act</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">1853–1871</div>
+            <div class="flow-title">Compulsory Vaccination and Eradication</div>
+          </div></div>
+
       <div class="spread-body">
         <div class="prose-columns">
           
           <div class="block-section">
             <h3 class="block-header">Stage 1 &mdash; The Scourge of Smallpox and Suttonian Inoculation (1721–1795)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why was inoculation dangerous for poor urban communities?&rdquo;</span></div>
-            <p class="prose-p"><p>Across eighteenth-century Britain, <strong>smallpox</strong> was the deadliest killer, claiming around forty thousand lives a year and leaving survivors scarred or blind. Before <strong>Jenner</strong> and the <strong>development of vaccination</strong>, the only defence was <strong>inoculation</strong> (variolation), brought from Turkey by Lady Mary Wortley Montagu in 1721.</p><p>By the 1760s, private doctors charged steep fees for weeks of shut-in care that poor families could not afford. Worse still, inoculation rubbed <strong>live smallpox pus</strong> into arm scratches. It killed around two to three percent of patients and often sparked fresh outbreaks in crowded streets.</p></p>
+            <p class="prose-p">Across eighteenth-century Britain, <strong>smallpox</strong> was the deadliest killer, claiming around forty thousand lives a year and leaving survivors scarred or blind. Before <strong>Jenner</strong> and the <strong>development of vaccination</strong>, the only defence was <strong>inoculation</strong> (variolation), brought from Turkey by Lady Mary Wortley Montagu in 1721.</p><p class="prose-p">By the 1760s, private doctors charged steep fees for weeks of shut-in care that poor families could not afford. Worse still, inoculation rubbed <strong>live smallpox pus</strong> into arm scratches. It killed around two to three percent of patients and often sparked fresh outbreaks in crowded streets.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 2 &mdash; Edward Jenner and the James Phipps Vaccination (1796)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;How did Jenner use scientific experimentation to test folklore?&rdquo;</span></div>
-            <p class="prose-p"><p>In 1796 in Gloucestershire, country doctor <strong>Edward Jenner</strong> tested a local farm belief that milkmaids who caught mild cowpox never caught deadly smallpox. In May 1796, Jenner took cowpox matter from blisters on milkmaid Sarah Nelmes and rubbed it into arm scratches on eight-year-old <strong>James Phipps</strong>, his gardener's son.</p><p>Six weeks later, Jenner gave Phipps live smallpox matter and watched closely, yet the boy stayed completely well. Repeating the test across twenty-three more people before printing his findings in 1798, Jenner named his new <strong>vaccination</strong> method after <strong>vacca</strong>, the Latin word for cow.</p></p>
+            <p class="prose-p">In 1796 in Gloucestershire, country doctor <strong>Edward Jenner</strong> tested a local farm belief that milkmaids who caught mild cowpox never caught deadly smallpox. In May 1796, Jenner took cowpox matter from blisters on milkmaid Sarah Nelmes and rubbed it into arm scratches on eight-year-old <strong>James Phipps</strong>, his gardener's son.</p><p class="prose-p">Six weeks later, Jenner gave Phipps live smallpox matter and watched closely, yet the boy stayed completely well. Repeating the test across twenty-three more people before printing his findings in 1798, Jenner named his new <strong>vaccination</strong> method after <strong>vacca</strong>, the Latin word for cow.</p>
           </div>
         </div>
       </div>
+
+      <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 5 (PART II)</span><span class="bridge-text"><strong>Stage 3:</strong> Scepticism, Caricatures and Anti-Vaccination Backlash &bull; <strong>Stage 4:</strong> Government Intervention: Grants and the 1840 Vaccination Act &bull; <strong>Stage 5:</strong> Compulsory Vaccination and Eradication</span></div>
 
       <footer class="page-footer">
         <span class="footer-left">Page 4 &bull; Enquiry 02: Approaches to Prevention</span>
@@ -1255,7 +1481,7 @@
           <span class="enquiry-pill" style="background: #1e3a8a;">ENQUIRY 02 &bull; PART II</span>
           <span class="spec-tag" style="color: #1e3a8a; font-weight: 700;">Turning Points &amp; Historical Consequences</span>
         </div>
-        <h2 class="enquiry-title" style="font-size: 11pt;">Inoculation vs Vaccination: The 1796 Breakthrough</h2>
+        <h2 class="enquiry-title recto-title">Inoculation vs Vaccination: The 1796 Breakthrough</h2>
         <div class="enquiry-question-box" style="border-left-color: #1e3a8a; background: #eff6ff;">
           <span class="eq-badge" style="background: #1e3a8a;">DECISIVE HISTORICAL MECHANISM</span>
           <span class="eq-text" style="color: #1e3a8a;">Jenner transformed preventive medicine from risky variolation to safe, universal vaccination.</span>
@@ -1268,21 +1494,21 @@
           <div class="block-section">
             <h3 class="block-header">Stage 3 &mdash; Scepticism, Caricatures and Anti-Vaccination Backlash (1798–1810s)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why did London doctors and church leaders resist vaccination?&rdquo;</span></div>
-            <p class="prose-p"><p>When Jenner sent his paper to London in 1798, the <strong>Royal Society</strong> refused to print it. Jenner could not explain how <strong>cowpox vaccination</strong> stopped smallpox because Germ Theory lay over sixty years away. Meanwhile, private inoculators feared losing money, and preachers hated mixing animal matter with human blood.</p><p>Artist James Gillray stirred panic with an 1802 cartoon showing patients sprouting small cows from their arms. Early trust sank further when careless doctors reused <strong>dirty needles</strong> or mixed in live smallpox by mistake, slowing down the <strong>development and use of vaccinations</strong>.</p></p>
+            <p class="prose-p">When Jenner sent his paper to London in 1798, the <strong>Royal Society</strong> refused to print it. Jenner could not explain how <strong>cowpox vaccination</strong> stopped smallpox because Germ Theory lay over sixty years away. Meanwhile, private inoculators feared losing money, and preachers hated mixing animal matter with human blood.</p><p class="prose-p">Artist James Gillray stirred panic with an 1802 cartoon showing patients sprouting small cows from their arms. Early trust sank further when careless doctors reused <strong>dirty needles</strong> or mixed in live smallpox by mistake, slowing down the <strong>development and use of vaccinations</strong>.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 4 &mdash; Government Intervention: Grants and the 1840 Vaccination Act</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why did the British government abandon laissez-faire for vaccination?&rdquo;</span></div>
-            <p class="prose-p"><p>Yet cowpox proved far safer and cheaper than inoculation, pushing MPs to act. Impressed as smallpox deaths fell, Parliament gave Jenner <strong>£30,000</strong> across 1802 and 1807 to open free clinics. Abroad, French ruler Napoleon vaccinated his whole army and praised Jenner across Europe.</p><p>Public health took a huge step forward with the <strong>1840 Vaccination Act</strong>, which gave free smallpox vaccination to every baby out of local taxes. At the same time, Parliament banned old live <strong>inoculation</strong> as a crime, stopping private doctors from spreading smallpox through crowded towns.</p></p>
+            <p class="prose-p">Yet cowpox proved far safer and cheaper than inoculation, pushing MPs to act. Impressed as smallpox deaths fell, Parliament gave Jenner <strong>£30,000</strong> across 1802 and 1807 to open free clinics. Abroad, French ruler Napoleon vaccinated his whole army and praised Jenner across Europe.</p><p class="prose-p">Public health took a huge step forward with the <strong>1840 Vaccination Act</strong>, which gave free smallpox vaccination to every baby out of local taxes. At the same time, Parliament banned old live <strong>inoculation</strong> as a crime, stopping private doctors from spreading smallpox through crowded towns.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 5 &mdash; Compulsory Vaccination and Eradication (1853–1871)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why did making vaccination compulsory spark fierce public protests?&rdquo;</span></div>
-            <p class="prose-p"><p>Because outbreaks still hit unvaccinated towns, Parliament passed the <strong>1853 Compulsory Vaccination Act</strong> for all babies. Working-class parents and the <strong>Anti-Vaccination League</strong> protested angrily, seeing fines and forced jabs as state bullying over family choices.</p><p>Under the stricter <strong>1871 Act</strong> (enforced from <strong>1872</strong>), parish <strong>vaccination officers</strong> tracked birth lists and fined parents who refused. Angry marches broke out in Leicester and London, yet enforced vaccination crushed British smallpox deaths. World campaigns finally wiped out smallpox globally by <strong>1980</strong>.</p></p>
+            <p class="prose-p">Because outbreaks still hit unvaccinated towns, Parliament passed the <strong>1853 Compulsory Vaccination Act</strong> for all babies. Working-class parents and the <strong>Anti-Vaccination League</strong> protested angrily, seeing fines and forced jabs as state bullying over family choices.</p><p class="prose-p">Under the stricter <strong>1871 Act</strong> (enforced from <strong>1872</strong>), parish <strong>vaccination officers</strong> tracked birth lists and fined parents who refused. Angry marches broke out in Leicester and London, yet enforced vaccination crushed British smallpox deaths. World campaigns finally wiped out smallpox globally by <strong>1980</strong>.</p>
           </div>
         </div>
       </div>
@@ -1313,23 +1539,47 @@
         </div>
       </div>
 
+      <div class="story-flow">
+          <div class="flow-cell flow-part1">
+            <div class="flow-kicker">c1700–1850</div>
+            <div class="flow-title">Pauper Hospital Squalor and Pre-Modern Nursing</div>
+          </div>
+          <div class="flow-cell flow-part1">
+            <div class="flow-kicker">1854–1856</div>
+            <div class="flow-title">Florence Nightingale at Scutari: The Sanitary Revolution</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">1859</div>
+            <div class="flow-title">Notes on Nursing and Statistical Reform</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">1860s</div>
+            <div class="flow-title">The Pavilion Plan: Revolutionising Hospital Architecture</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">1860–1890s</div>
+            <div class="flow-title">Professional Nurse Training and Mary Seacole</div>
+          </div></div>
+
       <div class="spread-body">
         <div class="prose-columns">
           
           <div class="block-section">
             <h3 class="block-header">Stage 1 &mdash; Pauper Hospital Squalor and Pre-Modern Nursing (c1700–1850)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why were early Victorian hospital wards notorious death traps?&rdquo;</span></div>
-            <p class="prose-p"><p>In early nineteenth-century Britain, cramped <strong>hospitals</strong> offered poor standards of <strong>care and treatment</strong> inside stuffy wards that bred deadly fevers. Sick patients shared dirty sheets on crowded wooden beds. Ward doctors spread germs from dead bodies to living patients by operating in blood-stiff coats without washing hands.</p><p>Early <strong>nursing</strong> had a bad name, mocked by Charles Dickens's drunken nurse Betsy Prig. Hired from poorhouses with no training, ward cleaners neglected scrubbing, feeding, and basic care. Going into hospital was far deadlier than staying at home.</p></p>
+            <p class="prose-p">In early nineteenth-century Britain, cramped <strong>hospitals</strong> offered poor standards of <strong>care and treatment</strong> inside stuffy wards that bred deadly fevers. Sick patients shared dirty sheets on crowded wooden beds. Ward doctors spread germs from dead bodies to living patients by operating in blood-stiff coats without washing hands.</p><p class="prose-p">Early <strong>nursing</strong> had a bad name, mocked by Charles Dickens's drunken nurse Betsy Prig. Hired from poorhouses with no training, ward cleaners neglected scrubbing, feeding, and basic care. Going into hospital was far deadlier than staying at home.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 2 &mdash; Florence Nightingale at Scutari: The Sanitary Revolution (1854–1856)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;How did Nightingale use her 1854–56 experience to push hospital reform in Britain?&rdquo;</span></div>
-            <p class="prose-p"><p>Pressure to reform <strong>hospital care</strong> grew after Britain entered the <strong>Crimean War</strong> in 1854 and press reports exposed filthy army wards at Scutari. War Minister Sidney Herbert sent <strong>Florence Nightingale</strong> there with thirty-eight nurses. Scrubbing wards, boiling sheets, and clearing drains cut deaths from <strong>42% down to 2%</strong>.</p><p>Returning home in 1856, Nightingale worked hard to improve <strong>hospitals in Britain</strong> as well. With clear number tables for Queen Victoria and ministers, she proved dirty British wards killed more patients than surgery, forcing leaders to act.</p></p>
+            <p class="prose-p">Pressure to reform <strong>hospital care</strong> grew after Britain entered the <strong>Crimean War</strong> in 1854 and press reports exposed filthy army wards at Scutari. War Minister Sidney Herbert sent <strong>Florence Nightingale</strong> there with thirty-eight nurses. Scrubbing wards, boiling sheets, and clearing drains cut deaths from <strong>42% down to 2%</strong>.</p><p class="prose-p">Returning home in 1856, Nightingale worked hard to improve <strong>hospitals in Britain</strong> as well. With clear number tables for Queen Victoria and ministers, she proved dirty British wards killed more patients than surgery, forcing leaders to act.</p>
           </div>
         </div>
       </div>
+
+      <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 7 (PART II)</span><span class="bridge-text"><strong>Stage 3:</strong> Notes on Nursing and Statistical Reform &bull; <strong>Stage 4:</strong> The Pavilion Plan: Revolutionising Hospital Architecture &bull; <strong>Stage 5:</strong> Professional Nurse Training and Mary Seacole</span></div>
 
       <footer class="page-footer">
         <span class="footer-left">Page 6 &bull; Enquiry 03: Improvements in Hospital Care</span>
@@ -1350,7 +1600,7 @@
           <span class="enquiry-pill" style="background: #1e3a8a;">ENQUIRY 03 &bull; PART II</span>
           <span class="spec-tag" style="color: #1e3a8a; font-weight: 700;">Turning Points &amp; Historical Consequences</span>
         </div>
-        <h2 class="enquiry-title" style="font-size: 11pt;">The Pavilion Plan & Florence Nightingale's Sanitation</h2>
+        <h2 class="enquiry-title recto-title">The Pavilion Plan & Florence Nightingale's Sanitation</h2>
         <div class="enquiry-question-box" style="border-left-color: #1e3a8a; background: #eff6ff;">
           <span class="eq-badge" style="background: #1e3a8a;">DECISIVE HISTORICAL MECHANISM</span>
           <span class="eq-text" style="color: #1e3a8a;">Nightingale professionalized nursing and made hospitals places of recovery rather than death.</span>
@@ -1363,21 +1613,21 @@
           <div class="block-section">
             <h3 class="block-header">Stage 3 &mdash; Notes on Nursing and Statistical Reform (1859)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why did Nightingale’s belief in miasma still produce effective hygiene?&rdquo;</span></div>
-            <p class="prose-p"><p>Returning home a national hero, Nightingale shaped <strong>nursing and hospitals in Britain</strong> for decades. In <strong>1859</strong>, she wrote <em>Notes on Nursing</em> for everyday homes. It called for five daily basics: fresh air, clean water, good drains, strict cleanliness, and daylight. Clearing bad smells swept away filth and germs.</p><p>Skilled in hospital numbers, Nightingale drew wedge-shaped <strong>coxcomb charts</strong> to win over MPs, generals, and Queen Victoria. Her clear charts proved most army deaths came from sickness rather than wounds, winning funds to rebuild old barracks and wards.</p></p>
+            <p class="prose-p">Returning home a national hero, Nightingale shaped <strong>nursing and hospitals in Britain</strong> for decades. In <strong>1859</strong>, she wrote <em>Notes on Nursing</em> for everyday homes. It called for five daily basics: fresh air, clean water, good drains, strict cleanliness, and daylight. Clearing bad smells swept away filth and germs.</p><p class="prose-p">Skilled in hospital numbers, Nightingale drew wedge-shaped <strong>coxcomb charts</strong> to win over MPs, generals, and Queen Victoria. Her clear charts proved most army deaths came from sickness rather than wounds, winning funds to rebuild old barracks and wards.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 4 &mdash; The Pavilion Plan: Revolutionising Hospital Architecture (1860s)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;How did the pavilion plan prevent cross-infection between wards?&rdquo;</span></div>
-            <p class="prose-p"><p>In 1859, Nightingale's second book, <em>Notes on Hospitals</em>, reshaped hospital design around her <strong>pavilion plan</strong>, used at St Thomas' Hospital beside the Thames. Instead of one cramped block, builders placed detached single-storey wings along covered walks so fever wards stayed apart from surgery rooms.</p><p>Tall windows sat opposite each other to sweep fresh air across every bright ward. Polished wood floors and washable tiled walls replaced damp plaster so nurses could scrub rooms daily with <strong>carbolic wash</strong>, cutting deadly ward infections across British cities.</p></p>
+            <p class="prose-p">In 1859, Nightingale's second book, <em>Notes on Hospitals</em>, reshaped hospital design around her <strong>pavilion plan</strong>, used at St Thomas' Hospital beside the Thames. Instead of one cramped block, builders placed detached single-storey wings along covered walks so fever wards stayed apart from surgery rooms.</p><p class="prose-p">Tall windows sat opposite each other to sweep fresh air across every bright ward. Polished wood floors and washable tiled walls replaced damp plaster so nurses could scrub rooms daily with <strong>carbolic wash</strong>, cutting deadly ward infections across British cities.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 5 &mdash; Professional Nurse Training and Mary Seacole (1860–1890s)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;How did the Nightingale School transform nursing and hospitals across Britain?&rdquo;</span></div>
-            <p class="prose-p"><p>In <strong>1860</strong>, Nightingale turned <strong>nursing</strong> into a skilled career by opening the <strong>Nightingale Training School</strong> at St Thomas' Hospital in London. Paid for by the £44,000 public <strong>Nightingale Fund</strong>, trainee nurses learned strict ward hygiene, feeding, and patient care under trained matrons.</p><p>Trained Nightingale matrons soon carried these habits into town and workhouse hospitals across Britain. By 1900, middle-class women saw nursing as a proud calling rather than drunken labour. Together with clean surgery, <strong>Nightingale's</strong> wards and nurses made British hospitals places of healing.</p></p>
+            <p class="prose-p">In <strong>1860</strong>, Nightingale turned <strong>nursing</strong> into a skilled career by opening the <strong>Nightingale Training School</strong> at St Thomas' Hospital in London. Paid for by the £44,000 public <strong>Nightingale Fund</strong>, trainee nurses learned strict ward hygiene, feeding, and patient care under trained matrons.</p><p class="prose-p">Trained Nightingale matrons soon carried these habits into town and workhouse hospitals across Britain. By 1900, middle-class women saw nursing as a proud calling rather than drunken labour. Together with clean surgery, <strong>Nightingale's</strong> wards and nurses made British hospitals places of healing.</p>
           </div>
         </div>
       </div>
@@ -1408,23 +1658,47 @@
         </div>
       </div>
 
+      <div class="story-flow">
+          <div class="flow-cell flow-part1">
+            <div class="flow-kicker">c1700–1846</div>
+            <div class="flow-title">Pre-Anaesthetic Surgery: Raw Speed and Agony</div>
+          </div>
+          <div class="flow-cell flow-part1">
+            <div class="flow-kicker">1847–1853</div>
+            <div class="flow-title">James Simpson and the Discovery of Chloroform</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">1847–1865</div>
+            <div class="flow-title">The Black Period of Surgery: Sepsis and Gangrene</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">1865–1870s</div>
+            <div class="flow-title">Joseph Lister and the Carbolic Acid Spray</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">1880s–1890s</div>
+            <div class="flow-title">From Antiseptic to Aseptic Surgery</div>
+          </div></div>
+
       <div class="spread-body">
         <div class="prose-columns">
           
           <div class="block-section">
             <h3 class="block-header">Stage 1 &mdash; Pre-Anaesthetic Surgery: Raw Speed and Agony (c1700–1846)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why was surgical speed essential before the discovery of anaesthetics?&rdquo;</span></div>
-            <p class="prose-p"><p>Before <strong>1846</strong>, surgery was a terrifying ordeal because awake patients felt every cut while strong helpers pinned them down. Surgeons raced the clock. London surgeon <strong>Robert Liston</strong> could saw off a leg in under thirty seconds, limiting operations to quick surface cuts and fast amputations.</p><p>Agonising pain and heavy blood loss triggered fatal <strong>surgical shock</strong> on wooden tables. In December <strong>1846</strong>, Liston ran Britain's first major operation using <strong>ether anaesthetic</strong>, proving unconscious surgery worked. Yet ether still burned throats, caused vomiting, and risked exploding near open gas lamps.</p></p>
+            <p class="prose-p">Before <strong>1846</strong>, surgery was a terrifying ordeal because awake patients felt every cut while strong helpers pinned them down. Surgeons raced the clock. London surgeon <strong>Robert Liston</strong> could saw off a leg in under thirty seconds, limiting operations to quick surface cuts and fast amputations.</p><p class="prose-p">Agonising pain and heavy blood loss triggered fatal <strong>surgical shock</strong> on wooden tables. In December <strong>1846</strong>, Liston ran Britain's first major operation using <strong>ether anaesthetic</strong>, proving unconscious surgery worked. Yet ether still burned throats, caused vomiting, and risked exploding near open gas lamps.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 2 &mdash; James Simpson and the Discovery of Chloroform (1847)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;How did Simpson (1847) and Queen Victoria (1853) popularise chloroform?&rdquo;</span></div>
-            <p class="prose-p"><p>Smooth pain relief arrived in November <strong>1847</strong>, when Edinburgh doctor <strong>James Young Simpson</strong> hunted a gentler gas for childbirth. Testing bottled liquids after dinner with two friends, Simpson breathed <strong>chloroform</strong> fumes and woke up under the dining table, thrilled by how fast and calmly it worked.</p><p>Early <strong>anaesthetics</strong> still faced fierce doubts across Britain. Doctors feared deadly heart overdoses after fifteen-year-old Hannah Greener died in 1848, while priests claimed easing birth pain broke God's Bible curse. Doubt faded in 1853 when <strong>Queen Victoria</strong> used chloroform with <strong>Dr John Snow</strong> during Prince Leopold's birth.</p></p>
+            <p class="prose-p">Smooth pain relief arrived in November <strong>1847</strong>, when Edinburgh doctor <strong>James Young Simpson</strong> hunted a gentler gas for childbirth. Testing bottled liquids after dinner with two friends, Simpson breathed <strong>chloroform</strong> fumes and woke up under the dining table, thrilled by how fast and calmly it worked.</p><p class="prose-p">Early <strong>anaesthetics</strong> still faced fierce doubts across Britain. Doctors feared deadly heart overdoses after fifteen-year-old Hannah Greener died in 1848, while priests claimed easing birth pain broke God's Bible curse. Doubt faded in 1853 when <strong>Queen Victoria</strong> used chloroform with <strong>Dr John Snow</strong> during Prince Leopold's birth.</p>
           </div>
         </div>
       </div>
+
+      <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 9 (PART II)</span><span class="bridge-text"><strong>Stage 3:</strong> The Black Period of Surgery: Sepsis and Gangrene &bull; <strong>Stage 4:</strong> Joseph Lister and the Carbolic Acid Spray &bull; <strong>Stage 5:</strong> From Antiseptic to Aseptic Surgery</span></div>
 
       <footer class="page-footer">
         <span class="footer-left">Page 8 &bull; Enquiry 04: The Surgical Revolution</span>
@@ -1445,7 +1719,7 @@
           <span class="enquiry-pill" style="background: #1e3a8a;">ENQUIRY 04 &bull; PART II</span>
           <span class="spec-tag" style="color: #1e3a8a; font-weight: 700;">Turning Points &amp; Historical Consequences</span>
         </div>
-        <h2 class="enquiry-title" style="font-size: 11pt;">The Dual Conquest: Pain (Simpson) & Sepsis (Lister)</h2>
+        <h2 class="enquiry-title recto-title">The Dual Conquest: Pain (Simpson) & Sepsis (Lister)</h2>
         <div class="enquiry-question-box" style="border-left-color: #1e3a8a; background: #eff6ff;">
           <span class="eq-badge" style="background: #1e3a8a;">DECISIVE HISTORICAL MECHANISM</span>
           <span class="eq-text" style="color: #1e3a8a;">Exam Linkage: Overcoming pain (anesthesia) required overcoming sepsis (antisepsis) before modern surgery could succeed.</span>
@@ -1458,21 +1732,21 @@
           <div class="block-section">
             <h3 class="block-header">Stage 3 &mdash; The Black Period of Surgery: Sepsis and Gangrene (1847–1865)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why did conquering surgical pain lead to higher patient death rates?&rdquo;</span></div>
-            <p class="prose-p"><p>Strangely, beating pain brought the <strong>Black Period of Surgery</strong> between <strong>1847 and 1865</strong>. With unconscious patients lying still on the table, surgeons tried longer, deeper operations inside the body using unwashed tools, exposing delicate organs to dirty ward air for far longer.</p><p>Rejecting Germ Theory, senior surgeons wore stiff, blood-caked coats as proud badges of skill. Working bare-handed with dirty knives and rags carried germs deep inside open cuts. Deadly <strong>hospital gangrene</strong> and blood poisoning surged through wards, killing up to <strong>half</strong> of all surgical patients.</p></p>
+            <p class="prose-p">Strangely, beating pain brought the <strong>Black Period of Surgery</strong> between <strong>1847 and 1865</strong>. With unconscious patients lying still on the table, surgeons tried longer, deeper operations inside the body using unwashed tools, exposing delicate organs to dirty ward air for far longer.</p><p class="prose-p">Rejecting Germ Theory, senior surgeons wore stiff, blood-caked coats as proud badges of skill. Working bare-handed with dirty knives and rags carried germs deep inside open cuts. Deadly <strong>hospital gangrene</strong> and blood poisoning surged through wards, killing up to <strong>half</strong> of all surgical patients.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 4 &mdash; Joseph Lister and the Carbolic Acid Spray (1865–1870s)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;How did Lister apply Germ Theory to solve hospital gangrene?&rdquo;</span></div>
-            <p class="prose-p"><p>Surgery turned a corner in <strong>1865</strong> under Scottish surgeon <strong>Joseph Lister</strong> at Glasgow Royal Infirmary, showing the combined impact of <strong>anaesthetics</strong> and <strong>antiseptics</strong> on surgery. Reading Pasteur's 1861 Germ Theory and seeing carbolic acid clean sewage safely in Carlisle, Lister saw living airborne germs rotted open wounds.</p><p>In August 1865, Lister wrapped carbolic-soaked lint round eleven-year-old Jamie Greenlees's <strong>open broken leg</strong>, healing it cleanly without gangrene. Next, he washed tools in carbolic and sprayed operating air with a <strong>carbolic acid mist</strong>. Within three years, his surgical death rate fell from 46% down to <strong>15%</strong>.</p></p>
+            <p class="prose-p">Surgery turned a corner in <strong>1865</strong> under Scottish surgeon <strong>Joseph Lister</strong> at Glasgow Royal Infirmary, showing the combined impact of <strong>anaesthetics</strong> and <strong>antiseptics</strong> on surgery. Reading Pasteur's 1861 Germ Theory and seeing carbolic acid clean sewage safely in Carlisle, Lister saw living airborne germs rotted open wounds.</p><p class="prose-p">In August 1865, Lister wrapped carbolic-soaked lint round eleven-year-old Jamie Greenlees's <strong>open broken leg</strong>, healing it cleanly without gangrene. Next, he washed tools in carbolic and sprayed operating air with a <strong>carbolic acid mist</strong>. Within three years, his surgical death rate fell from 46% down to <strong>15%</strong>.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 5 &mdash; From Antiseptic to Aseptic Surgery (1880s–1890s)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;What is the crucial difference between antiseptic and aseptic surgery?&rdquo;</span></div>
-            <p class="prose-p"><p>Many doctors still hated Lister's harsh carbolic spray because it cracked hands, stung lungs, and made knives slippery. From the late 1880s, pioneers moved beyond <strong>antiseptics</strong> to <strong>aseptic surgery</strong>. Instead of spraying acid onto open wounds, aseptic theatres kept every germ out before cutting began.</p><p>Clean tiled rooms boiled steel knives inside <strong>steam sterilisers</strong> at 140°C before every operation. Staff scrubbed hands and wore <strong>rubber gloves</strong>, masks, and clean white gowns to block skin germs. Within fifty years, surgery moved from bloody thirty-second amputations to calm, germ-free operations.</p></p>
+            <p class="prose-p">Many doctors still hated Lister's harsh carbolic spray because it cracked hands, stung lungs, and made knives slippery. From the late 1880s, pioneers moved beyond <strong>antiseptics</strong> to <strong>aseptic surgery</strong>. Instead of spraying acid onto open wounds, aseptic theatres kept every germ out before cutting began.</p><p class="prose-p">Clean tiled rooms boiled steel knives inside <strong>steam sterilisers</strong> at 140°C before every operation. Staff scrubbed hands and wore <strong>rubber gloves</strong>, masks, and clean white gowns to block skin germs. Within fifty years, surgery moved from bloody thirty-second amputations to calm, germ-free operations.</p>
           </div>
         </div>
       </div>
@@ -1503,23 +1777,47 @@
         </div>
       </div>
 
+      <div class="story-flow">
+          <div class="flow-cell flow-part1">
+            <div class="flow-kicker">1831–1848</div>
+            <div class="flow-title">Industrial Slums, Cholera and the 1848 Public Health Act</div>
+          </div>
+          <div class="flow-cell flow-part1">
+            <div class="flow-kicker">1854</div>
+            <div class="flow-title">John Snow and the Broad Street Pump Handle</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">1854</div>
+            <div class="flow-title">The Water Company Comparison and Statistical Proof</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">1858–1865</div>
+            <div class="flow-title">The Great Stink of 1858 and Bazalgette's London Sewers</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">1875</div>
+            <div class="flow-title">The 1875 Public Health Act: The Death of Laissez-Faire</div>
+          </div></div>
+
       <div class="spread-body">
         <div class="prose-columns">
           
           <div class="block-section">
             <h3 class="block-header">Stage 1 &mdash; Industrial Slums, Cholera and the 1848 Public Health Act</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why did towns refuse to set up health boards under the 1848 Act?&rdquo;</span></div>
-            <p class="prose-p"><p>Fast factory growth crammed poor families into damp city cellars lacking drains, toilets, or clean water pipes. Filthy slums fuelled deadly <strong>cholera</strong> waves between 1831 and 1854 that killed tens of thousands through severe water loss. Reformer <strong>Edwin Chadwick</strong> shocked Britain with his <strong>1842</strong> report linking dirty streets to sickness.</p><p>Yet <strong>laissez-faire</strong> government policy insisted leaders should not meddle in private towns, while landlords hated paying higher local taxes. Parliament's <strong>1848 Public Health Act</strong> stayed weak because its rules were optional, letting reluctant town councils ignore expensive drain building.</p></p>
+            <p class="prose-p">Fast factory growth crammed poor families into damp city cellars lacking drains, toilets, or clean water pipes. Filthy slums fuelled deadly <strong>cholera</strong> waves between 1831 and 1854 that killed tens of thousands through severe water loss. Reformer <strong>Edwin Chadwick</strong> shocked Britain with his <strong>1842</strong> report linking dirty streets to sickness.</p><p class="prose-p">Yet <strong>laissez-faire</strong> government policy insisted leaders should not meddle in private towns, while landlords hated paying higher local taxes. Parliament's <strong>1848 Public Health Act</strong> stayed weak because its rules were optional, letting reluctant town councils ignore expensive drain building.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 2 &mdash; John Snow and the Broad Street Pump Handle (1854)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;How did Snow use epidemiological mapping to prove water transmission?&rdquo;</span></div>
-            <p class="prose-p"><p>In August <strong>1854</strong>, <strong>combating cholera in London</strong> turned urgent when a sudden Soho outbreak killed over five hundred people in ten days. Local doctor <strong>John Snow</strong> rejected bad-air ideas because cholera caused watery gut sickness rather than lung coughs. Instead, Snow argued cholera spread through dirty drinking water.</p><p>Knocking on Soho doors, Snow drew a <strong>spot map</strong> marking every death with a black bar. Cases clustered tightly round the <strong>Broad Street pump</strong>, while beer-drinking brewery workers stayed well. Removing the <strong>Broad Street pump</strong> handle on 8 September 1854 halted local deaths and guided <strong>attempts to prevent its spread</strong>.</p></p>
+            <p class="prose-p">In August <strong>1854</strong>, <strong>combating cholera in London</strong> turned urgent when a sudden Soho outbreak killed over five hundred people in ten days. Local doctor <strong>John Snow</strong> rejected bad-air ideas because cholera caused watery gut sickness rather than lung coughs. Instead, Snow argued cholera spread through dirty drinking water.</p><p class="prose-p">Knocking on Soho doors, Snow drew a <strong>spot map</strong> marking every death with a black bar. Cases clustered tightly round the <strong>Broad Street pump</strong>, while beer-drinking brewery workers stayed well. Removing the <strong>Broad Street pump</strong> handle on 8 September 1854 halted local deaths and guided <strong>attempts to prevent its spread</strong>.</p>
           </div>
         </div>
       </div>
+
+      <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 11 (PART II)</span><span class="bridge-text"><strong>Stage 3:</strong> The Water Company Comparison and Statistical Proof &bull; <strong>Stage 4:</strong> The Great Stink of 1858 and Bazalgette's London Sewers &bull; <strong>Stage 5:</strong> The 1875 Public Health Act: The Death of Laissez-Faire</span></div>
 
       <footer class="page-footer">
         <span class="footer-left">Page 10 &bull; Enquiry 05: Public Health & Cholera</span>
@@ -1540,7 +1838,7 @@
           <span class="enquiry-pill" style="background: #1e3a8a;">ENQUIRY 05 &bull; PART II</span>
           <span class="spec-tag" style="color: #1e3a8a; font-weight: 700;">Turning Points &amp; Historical Consequences</span>
         </div>
-        <h2 class="enquiry-title" style="font-size: 11pt;">The End of Laissez-Faire: The Public Health Act of 1875</h2>
+        <h2 class="enquiry-title recto-title">The End of Laissez-Faire: The Public Health Act of 1875</h2>
         <div class="enquiry-question-box" style="border-left-color: #1e3a8a; background: #eff6ff;">
           <span class="eq-badge" style="background: #1e3a8a;">DECISIVE HISTORICAL MECHANISM</span>
           <span class="eq-text" style="color: #1e3a8a;">Constitutional Turning Point: The 1875 Act permanently transformed the British state from passive observer to guardian of public health.</span>
@@ -1553,21 +1851,21 @@
           <div class="block-section">
             <h3 class="block-header">Stage 3 &mdash; The Water Company Comparison and Statistical Proof (1854)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;How did Snow’s Southwark and Lambeth study prove waterborne cholera?&rdquo;</span></div>
-            <p class="prose-p"><p>To win solid proof across south London, Snow studied two rival water firms, Southwark and Vauxhall versus Lambeth. Both companies piped water into neighbouring homes along the exact same streets. Residents breathed the very same street air yet drank different Thames water, ruling out bad air.</p><p>Snow tracked thousands of homes and found Southwark customers suffered <strong>over eight times more</strong> cholera deaths. Southwark drew sewage-filled water from central London, while Lambeth pumped clean water upstream. Even after workers found a leaking cesspit beside Broad Street's well, stubborn doctors resisted Snow's proof for thirty years.</p></p>
+            <p class="prose-p">To win solid proof across south London, Snow studied two rival water firms, Southwark and Vauxhall versus Lambeth. Both companies piped water into neighbouring homes along the exact same streets. Residents breathed the very same street air yet drank different Thames water, ruling out bad air.</p><p class="prose-p">Snow tracked thousands of homes and found Southwark customers suffered <strong>over eight times more</strong> cholera deaths. Southwark drew sewage-filled water from central London, while Lambeth pumped clean water upstream. Even after workers found a leaking cesspit beside Broad Street's well, stubborn doctors resisted Snow's proof for thirty years.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 4 &mdash; The Great Stink of 1858 and Bazalgette's London Sewers</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why did fear of miasma paradoxically save thousands from cholera?&rdquo;</span></div>
-            <p class="prose-p"><p>Self-interest finally broke Westminster's deadlock during the <strong>Great Stink of 1858</strong>. Blazing summer heat baked raw human sewage in the River Thames until a foul stench choked the Houses of Parliament. Panicked MPs soaked curtains in <strong>chloride of lime</strong> to hide the smell and passed sewer funding in eighteen days.</p><p>Parliament gave engineer <strong>Joseph Bazalgette</strong> £3 million between 1859 and 1865. Bazalgette built 82 miles of giant <strong>underground sewers</strong> and over 1,000 miles of street drains to pump waste eastwards away from London. Built to clear foul smells, separating sewage from drinking water ended London cholera after 1866.</p></p>
+            <p class="prose-p">Self-interest finally broke Westminster's deadlock during the <strong>Great Stink of 1858</strong>. Blazing summer heat baked raw human sewage in the River Thames until a foul stench choked the Houses of Parliament. Panicked MPs soaked curtains in <strong>chloride of lime</strong> to hide the smell and passed sewer funding in eighteen days.</p><p class="prose-p">Parliament gave engineer <strong>Joseph Bazalgette</strong> £3 million between 1859 and 1865. Bazalgette built 82 miles of giant <strong>underground sewers</strong> and over 1,000 miles of street drains to pump waste eastwards away from London. Built to clear foul smells, separating sewage from drinking water ended London cholera after 1866.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 5 &mdash; The 1875 Public Health Act: The Death of Laissez-Faire</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why was the 1875 Act the definitive death blow to laissez-faire?&rdquo;</span></div>
-            <p class="prose-p"><p>By the 1870s, two big shifts forced national change: the <strong>1867 Reform Act</strong> gave working-class men the vote, and Pasteur's Germ Theory proved dirty water bred deadly germs. Needing new city workers' votes, Prime Minister Benjamin Disraeli passed the compulsory <strong>Public Health Act (1875)</strong> across England and Wales.</p><p>Every town council was now forced by law to build sewers, pipe clean water, light streets, and hire <strong>medical officers of health</strong> and food inspectors. Ending <strong>laissez-faire</strong> for good, working-class votes and germ science made clean water and sewers every council's legal duty.</p></p>
+            <p class="prose-p">By the 1870s, two big shifts forced national change: the <strong>1867 Reform Act</strong> gave working-class men the vote, and Pasteur's Germ Theory proved dirty water bred deadly germs. Needing new city workers' votes, Prime Minister Benjamin Disraeli passed the compulsory <strong>Public Health Act (1875)</strong> across England and Wales.</p><p class="prose-p">Every town council was now forced by law to build sewers, pipe clean water, light streets, and hire <strong>medical officers of health</strong> and food inspectors. Ending <strong>laissez-faire</strong> for good, working-class votes and germ science made clean water and sewers every council's legal duty.</p>
           </div>
         </div>
       </div>
@@ -1824,27 +2122,161 @@
   <script>
     // Client-side auto-fit engines
 
+    function autoFitCoverPage() {
+      const cover = document.querySelector('.cover-page');
+      if (!cover) return;
+      const synCard = cover.querySelector('.cover-synopsis-card');
+      const synBody = cover.querySelector('.cover-synopsis-body');
+      const synQuote = cover.querySelector('.cover-synopsis-quote');
+      const synPs = synQuote ? Array.from(synQuote.querySelectorAll('p')) : [];
+      const synFtr = cover.querySelector('.cover-overview-footer');
+      if (synCard && synBody && synQuote && synFtr && synPs.length) {
+        const applySyn = (pt, lh, mb) => {
+          synQuote.style.fontSize = pt.toFixed(2) + 'pt';
+          synQuote.style.lineHeight = lh.toFixed(2);
+          synPs.forEach((p, idx) => {
+            p.style.marginBottom = idx < synPs.length - 1 ? mb.toFixed(1) + 'px' : '0px';
+          });
+        };
+        let best = null;
+        for (let step = 0; step <= 22; step++) {
+          const t = step / 22;
+          const pt = 7.55 + t * 1.65;
+          const lh = 1.24 + t * 0.12;
+          const mb = 3.0 + t * 2.0;
+          applySyn(pt, lh, mb);
+          const fTop = synFtr.getBoundingClientRect().top;
+          const lastPBottom = synPs[synPs.length - 1].getBoundingClientRect().bottom;
+          if (
+            synCard.scrollHeight <= synCard.clientHeight &&
+            synBody.scrollHeight <= synBody.clientHeight &&
+            fTop - lastPBottom >= 10
+          ) {
+            best = { pt, lh, mb };
+          }
+        }
+        if (best) {
+          applySyn(best.pt, best.lh, best.mb);
+        } else {
+          applySyn(7.55, 1.20, 2.5);
+        }
+      }
+    }
+
+    function autoFitSpinePage() {
+      const spinePage = document.querySelector('.spine-page');
+      if (!spinePage) return;
+      const list = spinePage.querySelector('.spine-list');
+      const footer = spinePage.querySelector('.page-footer');
+      const items = Array.from(spinePage.querySelectorAll('.milestone-item'));
+      const titles = Array.from(spinePage.querySelectorAll('.milestone-title'));
+      const descs = Array.from(spinePage.querySelectorAll('.milestone-desc'));
+      const badges = Array.from(spinePage.querySelectorAll('.milestone-date-badge'));
+      const contents = Array.from(spinePage.querySelectorAll('.milestone-content'));
+      if (!list || !footer || !items.length) return;
+
+      let best = null;
+      for (let step = 0; step <= 30; step++) {
+        const t = step / 30;
+        const tFs = +(8.2 + t * 1.8).toFixed(2);
+        const dFs = +(7.4 + t * 1.8).toFixed(2);
+        const dLh = +(1.26 + t * 0.14).toFixed(2);
+        const bFs = +(7.4 + t * 1.4).toFixed(2);
+        const padV = +(3.5 + t * 4.0).toFixed(1);
+        const gap = +(5.0 + t * 6.0).toFixed(1);
+
+        list.style.gap = gap + 'px';
+        titles.forEach(el => { el.style.fontSize = tFs + 'pt'; });
+        descs.forEach(el => { el.style.fontSize = dFs + 'pt'; el.style.lineHeight = dLh; });
+        badges.forEach(el => { el.style.fontSize = bFs + 'pt'; });
+        contents.forEach(el => { el.style.padding = padV + 'px 9px'; });
+
+        const fTop = footer.getBoundingClientRect().top;
+        const lastBottom = items[items.length - 1].getBoundingClientRect().bottom;
+        const clr = fTop - lastBottom;
+        if (spinePage.scrollHeight <= spinePage.clientHeight + 1 && clr >= 10) {
+          best = { tFs, dFs, dLh, bFs, padV, gap };
+        }
+      }
+      if (best) {
+        list.style.gap = best.gap + 'px';
+        titles.forEach(el => { el.style.fontSize = best.tFs + 'pt'; });
+        descs.forEach(el => { el.style.fontSize = best.dFs + 'pt'; el.style.lineHeight = best.dLh; });
+        badges.forEach(el => { el.style.fontSize = best.bFs + 'pt'; });
+        contents.forEach(el => { el.style.padding = best.padV + 'px 9px'; });
+      }
+    }
+
+    function autoFitAtlasPage() {
+      const atlasPage = document.querySelector('.atlas-page');
+      if (!atlasPage) return;
+      const main = atlasPage.querySelector('.atlas-main');
+      const footer = atlasPage.querySelector('.page-footer');
+      const frames = Array.from(atlasPage.querySelectorAll('.atlas-img-frame'));
+      const caps = Array.from(atlasPage.querySelectorAll('.atlas-caption'));
+      const fpGrid = atlasPage.querySelector('.flashpoints-grid');
+      const fpCards = Array.from(atlasPage.querySelectorAll('.fp-card'));
+      const fpTitles = Array.from(atlasPage.querySelectorAll('.fp-title'));
+      const fpBodies = Array.from(atlasPage.querySelectorAll('.fp-body'));
+      if (!main || !footer || !frames.length || !fpCards.length) return;
+
+      let best = null;
+      for (let step = 0; step <= 40; step++) {
+        const t = step / 40;
+        const imgMm = +(66 + t * 42).toFixed(1);
+        const capFs = +(7.4 + t * 1.4).toFixed(2);
+        const fpT = +(8.6 + t * 2.4).toFixed(2);
+        const fpB = +(8.2 + t * 2.4).toFixed(2);
+        const fpLh = +(1.36 + t * 0.18).toFixed(2);
+        const padV = +(7 + t * 9).toFixed(1);
+        const gap = +(8 + t * 10).toFixed(1);
+
+        main.style.gap = gap + 'px';
+        if (fpGrid) fpGrid.style.gap = gap + 'px';
+        frames.forEach(f => { f.style.height = imgMm + 'mm'; });
+        caps.forEach(c => { c.style.fontSize = capFs + 'pt'; });
+        fpCards.forEach(c => { c.style.padding = padV + 'px 12px'; });
+        fpTitles.forEach(el => { el.style.fontSize = fpT + 'pt'; });
+        fpBodies.forEach(el => { el.style.fontSize = fpB + 'pt'; el.style.lineHeight = fpLh; });
+
+        const fTop = footer.getBoundingClientRect().top;
+        const lastCard = fpCards[fpCards.length - 1];
+        const clr = fTop - lastCard.getBoundingClientRect().bottom;
+        if (atlasPage.scrollHeight <= atlasPage.clientHeight + 1 && clr >= 12) {
+          best = { imgMm, capFs, fpT, fpB, fpLh, padV, gap };
+        }
+      }
+      if (best) {
+        main.style.gap = best.gap + 'px';
+        if (fpGrid) fpGrid.style.gap = best.gap + 'px';
+        frames.forEach(f => { f.style.height = best.imgMm + 'mm'; });
+        caps.forEach(c => { c.style.fontSize = best.capFs + 'pt'; });
+        fpCards.forEach(c => { c.style.padding = best.padV + 'px 12px'; });
+        fpTitles.forEach(el => { el.style.fontSize = best.fpT + 'pt'; });
+        fpBodies.forEach(el => { el.style.fontSize = best.fpB + 'pt'; el.style.lineHeight = best.fpLh; });
+      }
+    }
+
     function autoFitSpreadTypography() {
       document.querySelectorAll('.spread-page').forEach(page => {
         const body = page.querySelector('.spread-body');
         const cols = page.querySelector('.prose-columns');
         const footer = page.querySelector('.page-footer');
+        const bridge = page.querySelector('.verso-bridge');
         if (!body || !cols || !footer) return;
 
         const paras = Array.from(body.querySelectorAll('.prose-p'));
         const blocks = Array.from(body.querySelectorAll('.block-section'));
+        const headers = Array.from(body.querySelectorAll('.block-header'));
         const qBoxes = Array.from(body.querySelectorAll('.block-workbook-question'));
+        const qTexts = Array.from(body.querySelectorAll('.block-workbook-question .bwq-text'));
         if (!paras.length) return;
 
         const isRecto = page.classList.contains('recto-page');
 
         const getClearance = () => {
-          const fTop = footer.getBoundingClientRect().top;
-          let maxBottom = 0;
-          if (cols) {
-            const cBottom = cols.getBoundingClientRect().bottom;
-            if (cBottom > maxBottom) maxBottom = cBottom;
-          }
+          const boundTop = bridge ? bridge.getBoundingClientRect().top : footer.getBoundingClientRect().top;
+          let maxBottom = cols.getBoundingClientRect().bottom;
           const allElements = body.querySelectorAll('.prose-p, .block-header, .block-section, .block-workbook-question');
           allElements.forEach(el => {
             const rects = el.getClientRects();
@@ -1852,77 +2284,80 @@
               if (rects[i].bottom > maxBottom) maxBottom = rects[i].bottom;
             }
           });
-          return fTop - maxBottom;
+          return boundTop - maxBottom;
         };
 
-        const MIN_CLEARANCE = 55;
-
-        const checkOverflow = () => {
-          const clearance = getClearance();
-          const pageOver = page.scrollHeight > page.clientHeight;
-          const colOver = cols.scrollWidth > cols.clientWidth + 2;
-          return (clearance < MIN_CLEARANCE) || pageOver || colOver;
-        };
-
-        let currentFs = parseFloat(window.getComputedStyle(paras[0]).fontSize) * 0.75;
-        let currentLh = parseFloat(window.getComputedStyle(paras[0]).lineHeight) / (currentFs * (96/72));
-        if (isNaN(currentLh) || currentLh < 1.2) currentLh = isRecto ? 1.38 : 1.50;
-        let currentMb = parseFloat(window.getComputedStyle(paras[0]).marginBottom) || (isRecto ? 3.5 : 6.0);
-        let attempts = 0;
-
-        // Downward scaling until safe clearance (>= 55px) and zero overflow
-        while (checkOverflow() && attempts < 40 && currentFs > 8.4) {
-          currentFs -= 0.10;
-          currentLh = Math.max(1.28, currentLh - 0.010);
-          currentMb = Math.max(1.8, currentMb - 0.15);
+        const applyParams = (pt, lh, pMb, sMb, hFs, qFs) => {
           paras.forEach(p => {
-            p.style.fontSize = currentFs.toFixed(2) + 'pt';
-            p.style.lineHeight = currentLh.toFixed(2);
-            p.style.marginBottom = currentMb.toFixed(1) + 'px';
+            p.style.fontSize = pt.toFixed(2) + 'pt';
+            p.style.lineHeight = lh.toFixed(2);
+            p.style.marginBottom = p.nextElementSibling ? pMb.toFixed(1) + 'px' : '0px';
           });
-          blocks.forEach(b => {
-            b.style.marginBottom = Math.max(2.0, currentMb * 0.9).toFixed(1) + 'px';
+          blocks.forEach((b, idx) => {
+            b.style.marginBottom = idx < blocks.length - 1 ? sMb.toFixed(1) + 'px' : '0px';
+          });
+          headers.forEach(h => {
+            h.style.fontSize = hFs.toFixed(2) + 'pt';
+          });
+          qTexts.forEach(qt => {
+            qt.style.fontSize = qFs.toFixed(2) + 'pt';
           });
           qBoxes.forEach(q => {
-            q.style.margin = '1px 0 2px 0';
-            q.style.padding = '1px 4px';
+            q.style.padding = isRecto ? '3px 6.5px' : '3.5px 7px';
+            q.style.margin = isRecto ? '2px 0 5px 0' : '2.5px 0 6px 0';
           });
-          attempts++;
+        };
+
+        const minPt = isRecto ? 10.5 : 11.0;
+        const maxPt = isRecto ? 14.2 : 14.4;
+        let best = null;
+
+        for (let pt = minPt; pt <= maxPt + 0.001; pt += 0.05) {
+          const t = (pt - minPt) / Math.max(0.5, maxPt - minPt);
+          const lh = isRecto ? 1.46 + t * 0.28 : 1.54 + t * 0.28;
+          const pMb = isRecto ? 5.0 + t * 8.0 : 6.0 + t * 9.0;
+          const sMb = isRecto ? 8.0 + t * 12.0 : 10.0 + t * 14.0;
+          const hFs = isRecto ? 9.0 + t * 1.6 : 9.4 + t * 1.6;
+          const qFs = isRecto ? 8.2 + t * 1.2 : 8.4 + t * 1.2;
+          applyParams(pt, lh, pMb, sMb, hFs, qFs);
+
+          const clr = getClearance();
+          const pageOver = page.scrollHeight > page.clientHeight + 1;
+          const colOver = cols.scrollWidth > cols.clientWidth + 2;
+          if (!pageOver && !colOver && clr >= 10) {
+            best = { pt, lh, pMb, sMb, hFs, qFs, clr };
+          }
         }
 
-        // Upward scaling: ONLY on Verso, ONLY if clearance > 90px, capped at 11.2pt
-        if (!isRecto && getClearance() > 90 && !checkOverflow()) {
-          let testSize = currentFs;
-          let testLine = currentLh;
-          let testMb = currentMb;
-          let upAttempts = 0;
-          while (testSize < 11.2 && upAttempts < 15) {
-            testSize += 0.08;
-            testLine = Math.min(1.52, testLine + 0.008);
-            testMb = Math.min(6.5, testMb + 0.15);
-            paras.forEach(p => {
-              p.style.fontSize = testSize.toFixed(2) + 'pt';
-              p.style.lineHeight = testLine.toFixed(2);
-              p.style.marginBottom = testMb.toFixed(1) + 'px';
-            });
-            blocks.forEach(b => {
-              b.style.marginBottom = Math.max(2.5, testMb * 0.9).toFixed(1) + 'px';
-            });
-            if (checkOverflow()) {
-              testSize -= 0.08;
-              testLine -= 0.008;
-              testMb -= 0.15;
-              paras.forEach(p => {
-                p.style.fontSize = testSize.toFixed(2) + 'pt';
-                p.style.lineHeight = testLine.toFixed(2);
-                p.style.marginBottom = testMb.toFixed(1) + 'px';
-              });
-              blocks.forEach(b => {
-                b.style.marginBottom = Math.max(2.5, testMb * 0.9).toFixed(1) + 'px';
-              });
+        if (best) {
+          // Micro-tune line-height and block spacing if 1-line wrap cliff left > 23px gap
+          let cur = { ...best };
+          for (let step = 0; step < 16 && cur.clr > 23; step++) {
+            const next = {
+              ...cur,
+              lh: Math.min(1.88, cur.lh + 0.015),
+              pMb: Math.min(18, cur.pMb + 0.8),
+              sMb: Math.min(30, cur.sMb + 2.0),
+            };
+            applyParams(next.pt, next.lh, next.pMb, next.sMb, next.hFs, next.qFs);
+            const clr = getClearance();
+            const pageOver = page.scrollHeight > page.clientHeight + 1;
+            const colOver = cols.scrollWidth > cols.clientWidth + 2;
+            if (!pageOver && !colOver && clr >= 10) {
+              cur = { ...next, clr };
+            } else {
               break;
             }
-            upAttempts++;
+          }
+          applyParams(cur.pt, cur.lh, cur.pMb, cur.sMb, cur.hFs, cur.qFs);
+        } else {
+          // Emergency downward fallback only if even minPt overflows
+          for (let pt = minPt - 0.1; pt >= 9.4; pt -= 0.1) {
+            applyParams(pt, 1.38, 3.5, 5.5, 8.6, 7.8);
+            const clr = getClearance();
+            if (page.scrollHeight <= page.clientHeight + 1 && cols.scrollWidth <= cols.clientWidth + 2 && clr >= 12) {
+              break;
+            }
           }
         }
       });
@@ -1931,26 +2366,62 @@
     function autoFitQuizPage() {
       const quizPage = document.querySelector('.quiz-page');
       if (!quizPage) return;
+      const footer = quizPage.querySelector('.page-footer');
+      const grid = quizPage.querySelector('.quiz-grid');
+      const lists = Array.from(quizPage.querySelectorAll('.quiz-card-list'));
       const items = Array.from(quizPage.querySelectorAll('.quiz-card-list li'));
       const cards = Array.from(quizPage.querySelectorAll('.quiz-card'));
-      let fs = 6.6;
-      let lh = 1.22;
-      let attempts = 0;
-      while (quizPage.scrollHeight > quizPage.clientHeight && attempts < 14 && fs > 5.8) {
-        fs -= 0.08;
-        lh = Math.max(1.14, lh - 0.01);
+      const topics = Array.from(quizPage.querySelectorAll('.quiz-card-topic'));
+      const locs = Array.from(quizPage.querySelectorAll('.quiz-card-loc'));
+      if (!footer || !grid || !cards.length || !items.length) return;
+
+      const applyQuizParams = (p) => {
+        grid.style.gap = p.gridGap.toFixed(1) + 'px';
+        lists.forEach(ul => { ul.style.gap = p.liGap.toFixed(1) + 'px'; });
         items.forEach(li => {
-          li.style.fontSize = fs.toFixed(2) + 'pt';
-          li.style.lineHeight = lh.toFixed(2);
+          li.style.fontSize = p.fs.toFixed(2) + 'pt';
+          li.style.lineHeight = p.lh.toFixed(2);
         });
-        cards.forEach(c => {
-          c.style.padding = '3.5px 6px';
-        });
-        attempts++;
+        cards.forEach(c => { c.style.padding = p.padV.toFixed(1) + 'px 8px'; });
+        topics.forEach(el => { el.style.fontSize = p.topicFs.toFixed(2) + 'pt'; });
+        locs.forEach(el => { el.style.fontSize = p.locFs.toFixed(2) + 'pt'; });
+      };
+
+      grid.style.flex = '0 0 auto';
+      let best = null;
+      for (let fs = 7.55; fs <= 10.4; fs += 0.05) {
+        const t = (fs - 7.55) / (10.4 - 7.55);
+        const params = {
+          fs,
+          lh: 1.20 + t * 0.22,
+          liGap: 1.8 + t * 4.2,
+          padV: 4.0 + t * 5.0,
+          gridGap: 5.0 + t * 4.0,
+          topicFs: 7.6 + t * 1.6,
+          locFs: 6.4 + t * 1.1,
+        };
+        applyQuizParams(params);
+
+        const fTop = footer.getBoundingClientRect().top;
+        const maxCardBottom = Math.max(...cards.map(c => c.getBoundingClientRect().bottom));
+        const anyCardClipped = cards.some(c => c.scrollHeight > c.clientHeight + 1);
+        if (quizPage.scrollHeight <= quizPage.clientHeight + 1 && !anyCardClipped && fTop - maxCardBottom >= 6) {
+          best = params;
+        }
       }
+
+      if (best) {
+        applyQuizParams(best);
+      } else {
+        applyQuizParams({ fs: 7.55, lh: 1.18, liGap: 1.5, padV: 3.5, gridGap: 4.5, topicFs: 7.5, locFs: 6.2 });
+      }
+      grid.style.flex = '1';
     }
 
     window.addEventListener('load', () => {
+      autoFitCoverPage();
+      autoFitSpinePage();
+      autoFitAtlasPage();
       autoFitSpreadTypography();
       autoFitQuizPage();
     });

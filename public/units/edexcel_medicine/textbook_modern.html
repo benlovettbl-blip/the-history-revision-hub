@@ -3,15 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <title>The History Revision Hub &bull; Modern Medicine & High-Technology Healthcare (c1900–present) Master Textbook</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,400;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/fonts/editorial-fonts.css">
   <style>
     *, *:before, *:after { box-sizing: border-box; }
 
     @page {
       size: A4 portrait;
-      margin: 12mm 14mm 12mm 14mm;
+      margin: 0;
     }
 
     body {
@@ -27,9 +25,10 @@
     }
 
     .page {
-      width: 100%;
-      height: 273mm;
-      max-height: 273mm;
+      width: 210mm;
+      height: 297mm;
+      max-height: 297mm;
+      padding: 12mm 14mm 12mm 14mm;
       overflow: hidden;
       page-break-after: always;
       break-after: always;
@@ -37,6 +36,7 @@
       flex-direction: column;
       justify-content: space-between;
       position: relative;
+      background: #ffffff;
     }
 
     /* Common Running Header & Footer */
@@ -74,7 +74,7 @@
        PAGE 1: MASTER FRONT COVER
        ========================================================================== */
     .cover-page {
-      padding: 0;
+      padding: 12mm 14mm 12mm 14mm;
     }
 
     .cover-top-masthead {
@@ -97,7 +97,7 @@
 
     .masthead-badge {
       font-family: 'Inter', sans-serif;
-      font-size: 7.5pt;
+      font-size: 7.6pt;
       font-weight: 800;
       background: #1e3a8a;
       color: #ffffff;
@@ -142,13 +142,15 @@
       margin: 0;
     }
 
-    /* Middle Row: Calibrated 54mm height */
+    /* Middle Row: Calibrated 55mm height */
     .cover-middle-row {
       display: grid;
       grid-template-columns: 80mm 1fr;
       gap: 9px;
-      margin-bottom: 3px;
-      height: 54mm;
+      margin-bottom: 4px;
+      height: 55mm;
+      min-height: 0;
+      overflow: hidden;
       flex-shrink: 0;
     }
 
@@ -160,41 +162,57 @@
       display: flex;
       flex-direction: column;
       height: 100%;
+      min-height: 0;
+      overflow: hidden;
     }
 
     .cover-hero-artwork-frame {
       flex: 1;
+      min-height: 0;
       overflow: hidden;
       border-radius: 3px;
-      background: #ffffff;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
     }
 
     .cover-hero-img {
       width: 100%;
       height: 100%;
-      object-fit: cover;
-      object-position: center 25%;
+      object-fit: contain;
       display: block;
     }
 
     .cover-hero-caption {
       font-family: 'Inter', sans-serif;
-      font-size: 6.4pt;
-      line-height: 1.2;
+      font-size: 7.55pt;
+      line-height: 1.18;
       color: #475569;
       margin-top: 2px;
+      flex-shrink: 0;
     }
 
     .cover-synopsis-card {
       border: 1px solid #cbd5e1;
       border-left: 4px solid #1e3a8a;
       border-radius: 4px;
-      padding: 5px 9px;
+      padding: 6px 10px;
       background: #ffffff;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       height: 100%;
+      min-height: 0;
+      overflow: hidden;
+    }
+
+    .cover-synopsis-body {
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
     }
 
     .blurb-header {
@@ -228,7 +246,7 @@
 
     .cover-overview-footer {
       font-family: 'Inter', sans-serif;
-      font-size: 6.8pt;
+      font-size: 7.55pt;
       color: #64748b;
       border-top: 1px solid #e2e8f0;
       padding-top: 2px;
@@ -272,7 +290,7 @@
 
     .dossier-header-badge {
       font-family: 'Inter', sans-serif;
-      font-size: 7.2pt;
+      font-size: 7.55pt;
       font-weight: 800;
       color: #93c5fd;
       letter-spacing: 0.04em;
@@ -332,7 +350,7 @@
 
     .card-heading {
       font-family: 'Inter', sans-serif;
-      font-size: 9.0pt;
+      font-size: 8.6pt;
       font-weight: 900;
       color: #0f172a;
       line-height: 1.15;
@@ -385,8 +403,8 @@
       align-items: flex-start;
       gap: 4px;
       font-family: 'Inter', sans-serif;
-      font-size: 7.2pt;
-      line-height: 1.22;
+      font-size: 7.55pt;
+      line-height: 1.18;
       color: #334155;
     }
 
@@ -411,10 +429,10 @@
     .master-exam-ribbon {
       background: #0f172a;
       color: #ffffff;
-      padding: 3.5px 9px;
+      padding: 4px 10px;
       display: flex;
       justify-content: space-between;
-      gap: 8px;
+      gap: 10px;
       border-top: 2px solid #1e3a8a;
       align-items: center;
       flex-shrink: 0;
@@ -429,9 +447,9 @@
 
     .ribbon-cell-title {
       font-family: 'Inter', sans-serif;
-      font-size: 6.1pt;
+      font-size: 7.5pt;
       font-weight: 900;
-      letter-spacing: 0.06em;
+      letter-spacing: 0.03em;
       text-transform: uppercase;
       color: #93c5fd;
       margin-bottom: 1px;
@@ -440,7 +458,7 @@
 
     .ribbon-cell-content {
       font-family: 'Inter', sans-serif;
-      font-size: 6.35pt;
+      font-size: 7.55pt;
       font-weight: 700;
       color: #e2e8f0;
       line-height: 1.2;
@@ -462,13 +480,13 @@
        SPREAD PAGES: DOUBLE-PAGE NARRATIVE
        ========================================================================== */
     .spread-page {
-      padding: 0;
+      padding: 12mm 18mm 12mm 18mm;
     }
 
     .spread-banner {
       border-bottom: 1.5px solid #0f172a;
-      padding-bottom: 3.5px;
-      margin-bottom: 5px;
+      padding-bottom: 6px;
+      margin-bottom: 8px;
       flex-shrink: 0;
     }
 
@@ -476,24 +494,24 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 2px;
+      margin-bottom: 3px;
     }
 
     .enquiry-pill {
       font-family: 'Inter', sans-serif;
-      font-size: 6.8pt;
+      font-size: 7.0pt;
       font-weight: 800;
       letter-spacing: 0.12em;
       text-transform: uppercase;
       background: #0f172a;
       color: #ffffff;
-      padding: 1.5px 6px;
+      padding: 2px 7px;
       border-radius: 2px;
     }
 
     .spec-tag {
       font-family: 'Inter', sans-serif;
-      font-size: 6.5pt;
+      font-size: 6.8pt;
       font-weight: 700;
       color: #64748b;
       letter-spacing: 0.06em;
@@ -502,40 +520,143 @@
 
     .enquiry-title {
       font-family: 'Cinzel', serif;
-      font-size: 11.5pt;
+      font-size: 13.5pt;
       font-weight: 800;
       color: #0f172a;
-      margin: 0 0 2.5px 0;
+      margin: 0 0 4px 0;
       line-height: 1.15;
+    }
+
+    .enquiry-title.recto-title {
+      font-size: 12.0pt;
     }
 
     .enquiry-question-box {
       background: #f1f5f9;
-      border-left: 3px solid #0f172a;
-      padding: 2.5px 6px;
-      font-size: 7.3pt;
+      border-left: 3.5px solid #0f172a;
+      padding: 4.5px 9px;
+      font-size: 8.6pt;
       display: flex;
       align-items: center;
-      gap: 6px;
+      gap: 7px;
     }
 
     .eq-badge {
       font-family: 'Inter', sans-serif;
-      font-size: 6pt;
+      font-size: 6.3pt;
       font-weight: 900;
       letter-spacing: 0.08em;
       text-transform: uppercase;
       background: #0f172a;
       color: #ffffff;
-      padding: 1px 5px;
+      padding: 1.5px 6px;
       border-radius: 2px;
       flex-shrink: 0;
     }
 
     .eq-text {
       font-family: 'Playfair Display', Georgia, serif;
-      font-size: 7.6pt;
+      font-size: 8.8pt;
+      line-height: 1.30;
       color: #1e293b;
+    }
+
+    /* 5-Stage Narrative Arc Flow Bar (Verso only) */
+    .story-flow {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      border: 1px solid #cbd5e1;
+      border-radius: 4px;
+      overflow: hidden;
+      margin-bottom: 9px;
+      background: #ffffff;
+      flex-shrink: 0;
+    }
+
+    .flow-cell {
+      display: flex;
+      flex-direction: column;
+      border-right: 1px solid #cbd5e1;
+      min-width: 0;
+    }
+
+    .flow-cell:last-child {
+      border-right: none;
+    }
+
+    .flow-kicker {
+      font-family: 'Inter', sans-serif;
+      font-size: 6.3pt;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      padding: 2.5px 5px;
+      text-align: center;
+      color: #ffffff;
+      background: #334155;
+      line-height: 1.18;
+    }
+
+    .flow-cell.flow-part1 .flow-kicker {
+      background: #1e3a8a;
+    }
+
+    .flow-title {
+      font-family: 'Inter', sans-serif;
+      font-size: 6.8pt;
+      font-weight: 700;
+      line-height: 1.24;
+      color: #0f172a;
+      padding: 4px 5px;
+      text-align: center;
+      background: #f8fafc;
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .flow-cell.flow-part1 .flow-title {
+      background: #eff6ff;
+      color: #1e3a8a;
+    }
+
+    /* Facing-Page Reading Bridge (Verso only) */
+    .verso-bridge {
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #1e3a8a;
+      background: #f8fafc;
+      border-radius: 3px;
+      padding: 5px 9px;
+      margin-top: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .bridge-pill {
+      font-family: 'Inter', sans-serif;
+      font-size: 6.2pt;
+      font-weight: 900;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      background: #1e3a8a;
+      color: #ffffff;
+      padding: 2px 6px;
+      border-radius: 2px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .bridge-text {
+      font-family: 'Inter', sans-serif;
+      font-size: 7.2pt;
+      line-height: 1.28;
+      color: #334155;
+    }
+
+    .bridge-text strong {
+      color: #0f172a;
     }
 
     .spread-body {
@@ -543,12 +664,12 @@
       display: flex;
       flex-direction: column;
       min-height: 0;
-      margin-bottom: 12px;
+      margin-bottom: 0;
     }
 
     .prose-columns {
       column-count: 2;
-      column-gap: 16px;
+      column-gap: 8mm;
       column-fill: balance;
       text-align: justify;
       text-justify: inter-word;
@@ -557,20 +678,24 @@
 
     .block-section {
       break-inside: auto;
-      margin-bottom: 5px;
+      margin-bottom: 8px;
+    }
+
+    .block-section:last-child {
+      margin-bottom: 0;
     }
 
     .block-header {
       break-after: avoid;
       break-inside: avoid;
       font-family: 'Inter', sans-serif;
-      font-size: 8.2pt;
+      font-size: 9.4pt;
       font-weight: 800;
       color: #0f172a;
-      margin-bottom: 2.5px;
-      border-bottom: 1px solid #cbd5e1;
-      padding-bottom: 1.5px;
-      letter-spacing: 0.02em;
+      margin: 0 0 4px 0;
+      border-bottom: 1.2px solid #cbd5e1;
+      padding-bottom: 2.5px;
+      letter-spacing: 0.015em;
     }
 
     .block-workbook-question {
@@ -578,73 +703,118 @@
       break-after: avoid;
       background: #f8fafc;
       border-left: 2.5px solid #1e3a8a;
-      padding: 1.5px 6px;
-      margin: 1.5px 0 2.5px 0;
+      padding: 3.5px 7px;
+      margin: 2.5px 0 6px 0;
       border-radius: 0 2px 2px 0;
-      line-height: 1.22;
+      line-height: 1.26;
     }
 
     .block-workbook-question .bwq-text {
       font-family: 'Playfair Display', Georgia, serif;
       font-style: italic;
       font-weight: 600;
-      font-size: 7.2pt;
+      font-size: 8.4pt;
       color: #1e3a8a;
-      line-height: 1.2;
+      line-height: 1.26;
       display: block;
-    }
-
-    .verso-page .block-workbook-question {
-      margin: 1.5px 0 3.0px 0;
-      padding: 1.5px 6px;
-    }
-    .verso-page .block-workbook-question .bwq-text {
-      font-size: 7.3pt;
-    }
-
-    .recto-page .block-workbook-question {
-      margin: 1.0px 0 2.0px 0;
-      padding: 1.0px 5px;
-    }
-    .recto-page .block-workbook-question .bwq-text {
-      font-size: 6.9pt;
-      line-height: 1.18;
     }
 
     .prose-p {
       font-family: 'Lora', Georgia, serif;
-      font-size: 11.2pt;
-      line-height: 1.54;
+      font-size: 11.5pt;
+      line-height: 1.56;
       color: #1e293b;
       margin: 0 0 6px 0;
       text-indent: 0;
     }
 
-    /* Calibrated Base Typography per Page Type (Verso vs Recto) */
-    .verso-page .prose-p {
-      font-size: 11.0pt;
-      line-height: 1.50;
-      margin: 0 0 6.0px 0;
-    }
-    .verso-page .block-section {
-      margin-bottom: 6.5px;
-    }
-    .verso-page .block-header {
-      font-size: 8.4pt;
-      margin-bottom: 2.5px;
+    .prose-p:last-child {
+      margin-bottom: 0;
     }
 
-    .recto-page .prose-p {
-      font-size: 9.6pt;
+    /* ==========================================================================
+       PAGE 15: HISTORIC ENVIRONMENT ANATOMY & EVACUATION ATLAS
+       ========================================================================== */
+    .atlas-main {
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      gap: 10px;
+    }
+
+    .atlas-dual-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .atlas-card {
+      border: 1px solid #cbd5e1;
+      border-radius: 4px;
+      padding: 6px;
+      background: #fafaf9;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .atlas-img-frame {
+      height: 76mm;
+      overflow: hidden;
+      border-radius: 3px;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .atlas-img-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    .atlas-caption {
+      font-family: 'Inter', sans-serif;
+      font-size: 7.6pt;
+      color: #334155;
+      margin-top: 5px;
+      line-height: 1.30;
+    }
+
+    .flashpoints-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 9px;
+      align-content: start;
+    }
+
+    .fp-card {
+      border: 1px solid #cbd5e1;
+      border-left: 4px solid #1e3a8a;
+      border-radius: 4px;
+      padding: 8px 11px;
+      background: #ffffff;
+    }
+
+    .fp-title {
+      font-family: 'Inter', sans-serif;
+      font-size: 8.8pt;
+      font-weight: 800;
+      color: #0f172a;
+      margin: 0 0 4px 0;
+    }
+
+    .fp-body {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 8.4pt;
+      color: #334155;
       line-height: 1.38;
-      margin: 0 0 3.5px 0;
-    }
-    .recto-page .block-section {
-      margin-bottom: 3.5px;
-    }
-    .recto-page .block-header {
-      font-size: 7.8pt;
-      margin-bottom: 1.6px;
+      margin: 0;
     }
 
     /* ==========================================================================
@@ -702,7 +872,7 @@
     }
 
     .milestone-date-badge {
-      width: 20mm;
+      width: 25mm;
       flex-shrink: 0;
       font-family: 'Inter', sans-serif;
       font-size: 7.4pt;
@@ -710,6 +880,7 @@
       color: #1e3a8a;
       text-align: right;
       padding-top: 1px;
+      white-space: nowrap;
     }
 
     .milestone-connector {
@@ -772,7 +943,7 @@
        BACK COVER: MASTER KNOWLEDGE RETRIEVAL QUIZ
        ========================================================================== */
     .quiz-page {
-      padding: 0;
+      padding: 12mm 14mm 12mm 14mm;
     }
 
     .quiz-masthead {
@@ -815,7 +986,7 @@
       border-radius: 3px;
       padding: 3.5px 8px;
       font-family: 'Inter', sans-serif;
-      font-size: 6.4pt;
+      font-size: 7.6pt;
       line-height: 1.25;
       color: #334155;
       margin-bottom: 6px;
@@ -875,18 +1046,18 @@
       padding: 0;
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
+      justify-content: flex-start;
       flex: 1;
-      gap: 2px;
+      gap: 4px;
     }
 
     .quiz-card-list li {
       display: flex;
       align-items: flex-start;
-      gap: 3px;
+      gap: 4px;
       font-family: 'Lora', Georgia, serif;
-      font-size: 6.6pt;
-      line-height: 1.22;
+      font-size: 7.4pt;
+      line-height: 1.26;
       color: #1e293b;
     }
 
@@ -895,11 +1066,18 @@
       font-weight: 800;
       color: #0f172a;
       flex-shrink: 0;
-      min-width: 12px;
+      min-width: 14px;
     }
 
     .q-txt {
       flex: 1;
+    }
+
+    @media print {
+      .page:last-of-type {
+        page-break-after: avoid !important;
+        break-after: avoid !important;
+      }
     }
   </style>
 </head>
@@ -932,7 +1110,7 @@
         </div>
 
         <div class="cover-synopsis-card">
-          <div>
+          <div class="cover-synopsis-body">
             <div class="blurb-header">HISTORICAL OVERVIEW &bull; c1900–present</div>
             <div class="cover-synopsis-quote">
               <p>The twentieth century witnessed an unprecedented acceleration of clinical capability. In 1928, Alexander Fleming discovered penicillin, transformed into mass-produced antibiotics by Florey and Chain during the Second World War. With the 1948 launch of the National Health Service by Aneurin Bevan, medical treatment in Britain became a universal human right, free at the point of delivery.</p>
@@ -1080,15 +1258,15 @@
       <div class="master-exam-ribbon">
         <div class="ribbon-cell">
           <div class="ribbon-cell-title">Specification Paper</div>
-          <div class="ribbon-cell-content">Paper 1 Option 11 &bull; Thematic Study</div>
+          <div class="ribbon-cell-content">Paper 1 Option 11 &bull; Thematic</div>
         </div>
         <div class="ribbon-cell">
           <div class="ribbon-cell-title">Section B Question Architecture</div>
-          <div class="ribbon-cell-content">Q3: Similarity/Diff [4m] &bull; Q4: Causation [12m] &bull; Q5/Q6: Essay [16m+4m]</div>
+          <div class="ribbon-cell-content">Q3 [4m] &bull; Q4 [12m] &bull; Q5/6 [16m + 4 SPaG]</div>
         </div>
         <div class="ribbon-cell">
           <div class="ribbon-cell-title">Assessment Weighting</div>
-          <div class="ribbon-cell-content">36 Raw Marks + 4 SPaG &bull; 70% of Paper 1 Total</div>
+          <div class="ribbon-cell-content">36 Marks + 4 SPaG (70% Paper 1)</div>
         </div>
       </div>
     
@@ -1123,23 +1301,47 @@
         </div>
       </div>
 
+      <div class="story-flow">
+          <div class="flow-cell flow-part1">
+            <div class="flow-kicker">c1900–1940s</div>
+            <div class="flow-title">Mendel, Heredity & The Chromosomal Mystery</div>
+          </div>
+          <div class="flow-cell flow-part1">
+            <div class="flow-kicker">1951–1952</div>
+            <div class="flow-title">Rosalind Franklin & Photograph 51</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">1953</div>
+            <div class="flow-title">Watson & Crick’s Double Helix Model</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">1990–2003</div>
+            <div class="flow-title">The Human Genome Project</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">2000s–Present</div>
+            <div class="flow-title">Genetic Screening & The Treatment Gap</div>
+          </div></div>
+
       <div class="spread-body">
         <div class="prose-columns">
           
           <div class="block-section">
             <h3 class="block-header">Stage 1 &mdash; Mendel, Heredity & The Chromosomal Mystery (c1900–1940s)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why did doctors assume proteins carried hereditary traits?&rdquo;</span></div>
-            <p class="prose-p"><p>Across modern Britain, advances in understanding illness and disease showed the role of <strong>genetic</strong> and <strong>lifestyle factors</strong> on health. Family illnesses like haemophilia proved germs could not cause every sickness. In 1900, scientists looked again at monk <strong>Gregor Mendel</strong> and his 1866 pea-plant rules showing traits passed down in clear ratios.</p><p>Strong microscopes soon spotted thread-like parts inside cells, yet lenses could not read the code inside DNA. Because cell proteins looked far more varied, experts wrongly guessed <strong>proteins</strong> carried family traits, hiding DNA's real job until the 1940s.</p></p>
+            <p class="prose-p">Across modern Britain, advances in understanding illness and disease showed the role of <strong>genetic</strong> and <strong>lifestyle factors</strong> on health. Family illnesses like haemophilia proved germs could not cause every sickness. In 1900, scientists looked again at monk <strong>Gregor Mendel</strong> and his 1866 pea-plant rules showing traits passed down in clear ratios.</p><p class="prose-p">Strong microscopes soon spotted thread-like parts inside cells, yet lenses could not read the code inside DNA. Because cell proteins looked far more varied, experts wrongly guessed <strong>proteins</strong> carried family traits, hiding DNA's real job until the 1940s.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 2 &mdash; Rosalind Franklin & Photograph 51 (1951–1952)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;How did Photograph 51 prove DNA’s helical structure?&rdquo;</span></div>
-            <p class="prose-p"><p>In 1951, British chemist <strong>Rosalind Franklin</strong> joined King's College London to map DNA's shape alongside student Raymond Gosling. Beaming narrow X-rays through damp DNA threads for sixty-two hours in a basement lab, they caught tiny atomic shadow patterns on glass photo plates.</p><p>In May 1952, Franklin took <strong>Photograph 51</strong>, whose sharp black X-shape proved DNA formed a spiral with twin outer strands. In January 1953, colleague <strong>Maurice Wilkins</strong> showed Photograph 51 to James Watson without Franklin's consent, giving Cambridge researchers the exact measurements to crack DNA.</p></p>
+            <p class="prose-p">In 1951, British chemist <strong>Rosalind Franklin</strong> joined King's College London to map DNA's shape alongside student Raymond Gosling. Beaming narrow X-rays through damp DNA threads for sixty-two hours in a basement lab, they caught tiny atomic shadow patterns on glass photo plates.</p><p class="prose-p">In May 1952, Franklin took <strong>Photograph 51</strong>, whose sharp black X-shape proved DNA formed a spiral with twin outer strands. In January 1953, colleague <strong>Maurice Wilkins</strong> showed Photograph 51 to James Watson without Franklin's consent, giving Cambridge researchers the exact measurements to crack DNA.</p>
           </div>
         </div>
       </div>
+
+      <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 3 (PART II)</span><span class="bridge-text"><strong>Stage 3:</strong> Watson & Crick’s Double Helix Model &bull; <strong>Stage 4:</strong> The Human Genome Project &bull; <strong>Stage 5:</strong> Genetic Screening & The Treatment Gap</span></div>
 
       <footer class="page-footer">
         <span class="footer-left">Page 2 &bull; Enquiry 01: Ideas on Causes</span>
@@ -1160,7 +1362,7 @@
           <span class="enquiry-pill" style="background: #1e3a8a;">ENQUIRY 01 &bull; PART II</span>
           <span class="spec-tag" style="color: #1e3a8a; font-weight: 700;">Turning Points &amp; Historical Consequences</span>
         </div>
-        <h2 class="enquiry-title" style="font-size: 11pt;">The DNA Revolution & The Human Genome Project</h2>
+        <h2 class="enquiry-title recto-title">The DNA Revolution & The Human Genome Project</h2>
         <div class="enquiry-question-box" style="border-left-color: #1e3a8a; background: #eff6ff;">
           <span class="eq-badge" style="background: #1e3a8a;">DECISIVE HISTORICAL MECHANISM</span>
           <span class="eq-text" style="color: #1e3a8a;">Modern medicine shifted from treating external bacterial invaders to correcting internal cellular and genetic flaws.</span>
@@ -1173,21 +1375,21 @@
           <div class="block-section">
             <h3 class="block-header">Stage 3 &mdash; Watson & Crick’s Double Helix Model (1953)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;How did base pairing explain hereditary replication?&rdquo;</span></div>
-            <p class="prose-p"><p>Using Franklin's clear image and measurements, <strong>James Watson</strong> and <strong>Francis Crick</strong> built tall wire-and-metal models in Cambridge. Rather than mixing liquids in test tubes, they tested how atoms fitted together in space. In 1953, they showed DNA formed a <strong>double helix</strong> like a twisted ladder.</p><p>Better still, they cracked how DNA copies itself through <strong>base-pairing</strong>, where each chemical rung pairs strictly with one partner. Unzipping the two strands turned each half into a fresh copying pattern for new cells. Printing their short paper in <strong>Nature</strong> in April 1953 revealed life's code.</p></p>
+            <p class="prose-p">Using Franklin's clear image and measurements, <strong>James Watson</strong> and <strong>Francis Crick</strong> built tall wire-and-metal models in Cambridge. Rather than mixing liquids in test tubes, they tested how atoms fitted together in space. In 1953, they showed DNA formed a <strong>double helix</strong> like a twisted ladder.</p><p class="prose-p">Better still, they cracked how DNA copies itself through <strong>base-pairing</strong>, where each chemical rung pairs strictly with one partner. Unzipping the two strands turned each half into a fresh copying pattern for new cells. Printing their short paper in <strong>Nature</strong> in April 1953 revealed life's code.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 4 &mdash; The Human Genome Project (1990–2003)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why was mapping 3 billion base pairs a medical milestone?&rdquo;</span></div>
-            <p class="prose-p"><p>Cracking DNA's shape later sparked the global <strong>Human Genome Project</strong> from <strong>1990 to 2003</strong>. Led in Britain by the <strong>Wellcome Trust</strong> alongside US labs, teams across six nations worked together. They posted every finding free online nightly so no single firm could lock up gene data.</p><p>Using fast computers, teams mapped all <strong>three billion base pairs</strong> across 25,000 human genes by April 2003. Scientists found over four thousand faulty genes behind illnesses like <strong>cystic fibrosis</strong>, sickle cell, and BRCA breast cancers, opening a brand-new chapter in modern diagnosis.</p></p>
+            <p class="prose-p">Cracking DNA's shape later sparked the global <strong>Human Genome Project</strong> from <strong>1990 to 2003</strong>. Led in Britain by the <strong>Wellcome Trust</strong> alongside US labs, teams across six nations worked together. They posted every finding free online nightly so no single firm could lock up gene data.</p><p class="prose-p">Using fast computers, teams mapped all <strong>three billion base pairs</strong> across 25,000 human genes by April 2003. Scientists found over four thousand faulty genes behind illnesses like <strong>cystic fibrosis</strong>, sickle cell, and BRCA breast cancers, opening a brand-new chapter in modern diagnosis.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 5 &mdash; Genetic Screening & The Treatment Gap (2000s–Present)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why did understanding causes outpace finding cures?&rdquo;</span></div>
-            <p class="prose-p"><p>Cheap DNA swabs like <strong>BRCA1/2 gene tests</strong> soon helped women with family cancer histories spot high risk early and choose surgery before tumours grew. Gene testing pushed care away from late rescue toward spotting personal risk years ahead.</p><p>Yet while doctors can read DNA faults from a simple spit swab, fixing broken genes inside billions of living body cells stays far harder. A stubborn <strong>treatment gap</strong> still sits between spotting faulty genes fast and curing them safely inside patients.</p></p>
+            <p class="prose-p">Cheap DNA swabs like <strong>BRCA1/2 gene tests</strong> soon helped women with family cancer histories spot high risk early and choose surgery before tumours grew. Gene testing pushed care away from late rescue toward spotting personal risk years ahead.</p><p class="prose-p">Yet while doctors can read DNA faults from a simple spit swab, fixing broken genes inside billions of living body cells stays far harder. A stubborn <strong>treatment gap</strong> still sits between spotting faulty genes fast and curing them safely inside patients.</p>
           </div>
         </div>
       </div>
@@ -1218,23 +1420,47 @@
         </div>
       </div>
 
+      <div class="story-flow">
+          <div class="flow-cell flow-part1">
+            <div class="flow-kicker">Early X-Rays</div>
+            <div class="flow-title">Wilhelm Röntgen & The Discovery of X-Rays</div>
+          </div>
+          <div class="flow-cell flow-part1">
+            <div class="flow-kicker">Lab Tests & Scopes</div>
+            <div class="flow-title">Blood Testing & Flexible Endoscopy</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">CT & MRI Scans</div>
+            <div class="flow-title">Godfrey Hounsfield, CT Scans & MRI</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">Lifestyle Disease Shift</div>
+            <div class="flow-title">The Shift to Chronic & Lifestyle Diseases</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">Health Campaigns</div>
+            <div class="flow-title">State Lifestyle Campaigns & Prevention vs Cure</div>
+          </div></div>
+
       <div class="spread-body">
         <div class="prose-columns">
           
           <div class="block-section">
             <h3 class="block-header">Stage 1 &mdash; Wilhelm Röntgen & The Discovery of X-Rays (1895–1918)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;How did British doctors adopt X-rays from 1896 and on the Western Front?&rdquo;</span></div>
-            <p class="prose-p"><p>Modern <strong>improvements in diagnosis</strong> began in November <strong>1895</strong>, when German scientist Wilhelm Röntgen found <strong>X-rays</strong>. Change came swiftly in <strong>1896</strong>, when Scottish doctor John Macintyre opened the world's first hospital X-ray room in Glasgow. Invisible rays passed right through soft skin while dense bone and metal cast clear shadows.</p><p>During the First World War, the British Army used <strong>six mobile X-ray vans</strong> on the Western Front. Finding bullets and shell splinters before cutting stopped blind probing with metal tools. Even though early glass tubes overheated fast, hospital X-rays transformed how doctors checked wounds.</p></p>
+            <p class="prose-p">Modern <strong>improvements in diagnosis</strong> began in November <strong>1895</strong>, when German scientist Wilhelm Röntgen found <strong>X-rays</strong>. Change came swiftly in <strong>1896</strong>, when Scottish doctor John Macintyre opened the world's first hospital X-ray room in Glasgow. Invisible rays passed right through soft skin while dense bone and metal cast clear shadows.</p><p class="prose-p">During the First World War, the British Army used <strong>six mobile X-ray vans</strong> on the Western Front. Finding bullets and shell splinters before cutting stopped blind probing with metal tools. Even though early glass tubes overheated fast, hospital X-rays transformed how doctors checked wounds.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 2 &mdash; Blood Testing & Flexible Endoscopy (1930s–1960s)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why was fibre-optic endoscopy superior to exploratory surgery?&rdquo;</span></div>
-            <p class="prose-p"><p>By the 1950s, hospital labs changed diagnosis through the wide <strong>availability of blood tests</strong>, <strong>scans and monitors</strong>. Simple blood tests spotted sugar spikes in diabetes, checked iron levels, and matched safe blood groups. Tiny tissue samples checked under microscopes also caught cancer cells without cutting patients open.</p><p>At the same time, optical experts bundled thin glass threads into flexible <strong>endoscopes</strong> that bent bright light inside stomachs, guts, and lungs. Passing slim tube cameras through natural body openings ended much risky <strong>open surgery</strong>, helping patients heal faster with far less pain.</p></p>
+            <p class="prose-p">By the 1950s, hospital labs changed diagnosis through the wide <strong>availability of blood tests</strong>, <strong>scans and monitors</strong>. Simple blood tests spotted sugar spikes in diabetes, checked iron levels, and matched safe blood groups. Tiny tissue samples checked under microscopes also caught cancer cells without cutting patients open.</p><p class="prose-p">At the same time, optical experts bundled thin glass threads into flexible <strong>endoscopes</strong> that bent bright light inside stomachs, guts, and lungs. Passing slim tube cameras through natural body openings ended much risky <strong>open surgery</strong>, helping patients heal faster with far less pain.</p>
           </div>
         </div>
       </div>
+
+      <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 5 (PART II)</span><span class="bridge-text"><strong>Stage 3:</strong> Godfrey Hounsfield, CT Scans & MRI &bull; <strong>Stage 4:</strong> The Shift to Chronic & Lifestyle Diseases &bull; <strong>Stage 5:</strong> State Lifestyle Campaigns & Prevention vs Cure</span></div>
 
       <footer class="page-footer">
         <span class="footer-left">Page 4 &bull; Enquiry 02: Lifestyle Factors & The Technological Revolution in Diagnosis</span>
@@ -1255,7 +1481,7 @@
           <span class="enquiry-pill" style="background: #1e3a8a;">ENQUIRY 02 &bull; PART II</span>
           <span class="spec-tag" style="color: #1e3a8a; font-weight: 700;">Turning Points &amp; Historical Consequences</span>
         </div>
-        <h2 class="enquiry-title" style="font-size: 11pt;">Non-Invasive Diagnostic Technology: From X-Rays to MRI</h2>
+        <h2 class="enquiry-title recto-title">Non-Invasive Diagnostic Technology: From X-Rays to MRI</h2>
         <div class="enquiry-question-box" style="border-left-color: #1e3a8a; background: #eff6ff;">
           <span class="eq-badge" style="background: #1e3a8a;">DECISIVE HISTORICAL MECHANISM</span>
           <span class="eq-text" style="color: #1e3a8a;">Diagnostic imaging eliminated exploratory surgery and allowed early disease detection before symptoms manifest.</span>
@@ -1268,21 +1494,21 @@
           <div class="block-section">
             <h3 class="block-header">Stage 3 &mdash; Godfrey Hounsfield, CT Scans & MRI (1971–1980s)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why did CT scans transform internal soft-tissue diagnosis?&rdquo;</span></div>
-            <p class="prose-p"><p>Flat X-ray pictures still had a clear blind spot: they could not show soft organs hidden behind ribs or the skull. In <strong>1971</strong>, British engineer Godfrey Hounsfield solved this problem at EMI labs by building the <strong>CT scanner</strong>. Computers joined thousands of angled X-ray slices into sharp 3D organ views.</p><p>Hospital <strong>scans</strong> leaped ahead again in the 1980s with <strong>MRI</strong> machines, which used magnets and radio waves to picture soft brain and spine tissue safely without X-rays. Paired with electronic bedside heart and oxygen <strong>monitors</strong>, staff could watch patients closely round the clock.</p></p>
+            <p class="prose-p">Flat X-ray pictures still had a clear blind spot: they could not show soft organs hidden behind ribs or the skull. In <strong>1971</strong>, British engineer Godfrey Hounsfield solved this problem at EMI labs by building the <strong>CT scanner</strong>. Computers joined thousands of angled X-ray slices into sharp 3D organ views.</p><p class="prose-p">Hospital <strong>scans</strong> leaped ahead again in the 1980s with <strong>MRI</strong> machines, which used magnets and radio waves to picture soft brain and spine tissue safely without X-rays. Paired with electronic bedside heart and oxygen <strong>monitors</strong>, staff could watch patients closely round the clock.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 4 &mdash; The Shift to Chronic & Lifestyle Diseases (c1950–1980s)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;What drove the shift from infectious to lifestyle diseases?&rdquo;</span></div>
-            <p class="prose-p"><p>Meanwhile, Britain's main causes of death changed sharply once clean water, childhood jabs, and <strong>antibiotics</strong> tamed old infectious fevers. Average British lifespans climbed past <strong>seventy-five years</strong> after the Second World War. Living longer meant older people faced slower, long-term illnesses instead.</p><p>Soon cancer, strokes, and <strong>heart disease</strong> led British death lists as large studies proved the impact of <strong>lifestyle factors</strong> on health. Heavy smoking, sugary food, lack of exercise, and heavy drinking drove chronic sickness across post-war Britain, placing huge pressure on crowded NHS wards.</p></p>
+            <p class="prose-p">Meanwhile, Britain's main causes of death changed sharply once clean water, childhood jabs, and <strong>antibiotics</strong> tamed old infectious fevers. Average British lifespans climbed past <strong>seventy-five years</strong> after the Second World War. Living longer meant older people faced slower, long-term illnesses instead.</p><p class="prose-p">Soon cancer, strokes, and <strong>heart disease</strong> led British death lists as large studies proved the impact of <strong>lifestyle factors</strong> on health. Heavy smoking, sugary food, lack of exercise, and heavy drinking drove chronic sickness across post-war Britain, placing huge pressure on crowded NHS wards.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 5 &mdash; State Lifestyle Campaigns & Prevention vs Cure (1980s–Present)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why do governments favour lifestyle prevention over treatment?&rdquo;</span></div>
-            <p class="prose-p"><p>Because treating heart disease, diabetes, and cancer cost the NHS billions, ministers backed new approaches to <strong>prevention</strong> through <strong>government lifestyle campaigns</strong>. Leaders launched food drives like ‘5 a day’, Change4Life, and sugar taxes on fizzy drinks. Parliament also passed the <strong>1983 seatbelt law</strong> to cut fatal road crashes.</p><p>England's <strong>2007 smoking ban</strong> barred smoking inside all enclosed workplaces, pubs, and stations, quickly cutting heart-attack admissions from <strong>secondhand smoke</strong>. Even in an age of 3D body scanners, stopping bad habits before illness struck saved far more lives.</p></p>
+            <p class="prose-p">Because treating heart disease, diabetes, and cancer cost the NHS billions, ministers backed new approaches to <strong>prevention</strong> through <strong>government lifestyle campaigns</strong>. Leaders launched food drives like ‘5 a day’, Change4Life, and sugar taxes on fizzy drinks. Parliament also passed the <strong>1983 seatbelt law</strong> to cut fatal road crashes.</p><p class="prose-p">England's <strong>2007 smoking ban</strong> barred smoking inside all enclosed workplaces, pubs, and stations, quickly cutting heart-attack admissions from <strong>secondhand smoke</strong>. Even in an age of 3D body scanners, stopping bad habits before illness struck saved far more lives.</p>
           </div>
         </div>
       </div>
@@ -1313,23 +1539,47 @@
         </div>
       </div>
 
+      <div class="story-flow">
+          <div class="flow-cell flow-part1">
+            <div class="flow-kicker">1906–1909</div>
+            <div class="flow-title">Paul Ehrlich & Salvarsan 606</div>
+          </div>
+          <div class="flow-cell flow-part1">
+            <div class="flow-kicker">1932–1935</div>
+            <div class="flow-title">Gerhard Domagk & Prontosil</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">1942</div>
+            <div class="flow-title">Unequal Access & The Wartime Emergency Medical Service</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">1945–1948</div>
+            <div class="flow-title">Aneurin Bevan & The Launch of the NHS</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">1950s–Present</div>
+            <div class="flow-title">High-Tech Care, Surgical Milestones & Escalating Costs</div>
+          </div></div>
+
       <div class="spread-body">
         <div class="prose-columns">
           
           <div class="block-section">
             <h3 class="block-header">Stage 1 &mdash; Paul Ehrlich & Salvarsan 606 (1906–1909)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why was Salvarsan 606 termed the first "magic bullet"?&rdquo;</span></div>
-            <p class="prose-p"><p>Once Robert Koch showed how to stain and spot single germs, German scientist <strong>Paul Ehrlich</strong> led new <strong>advances in medicines</strong> by hunting <strong>magic bullets</strong>. Just as dyes stuck to one kind of germ, Ehrlich searched for a man-made drug that could kill one disease inside the body without harming healthy flesh.</p><p>With Japanese scientist <strong>Sahachiro Hata</strong>, Ehrlich tested hundreds of arsenic mixtures without luck. In <strong>1909</strong>, Hata checked their 606th trial again and found it worked. Sold worldwide as <strong>Salvarsan 606</strong>, it killed <strong>syphilis</strong> germs inside blood safely, becoming the world's first chemical cure.</p></p>
+            <p class="prose-p">Once Robert Koch showed how to stain and spot single germs, German scientist <strong>Paul Ehrlich</strong> led new <strong>advances in medicines</strong> by hunting <strong>magic bullets</strong>. Just as dyes stuck to one kind of germ, Ehrlich searched for a man-made drug that could kill one disease inside the body without harming healthy flesh.</p><p class="prose-p">With Japanese scientist <strong>Sahachiro Hata</strong>, Ehrlich tested hundreds of arsenic mixtures without luck. In <strong>1909</strong>, Hata checked their 606th trial again and found it worked. Sold worldwide as <strong>Salvarsan 606</strong>, it killed <strong>syphilis</strong> germs inside blood safely, becoming the world's first chemical cure.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 2 &mdash; Gerhard Domagk & Prontosil (1932–1935)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;How did Prontosil prove synthetic drugs could kill microbes?&rdquo;</span></div>
-            <p class="prose-p"><p>Because Salvarsan 606 could not cure everyday blood poisoning, German doctor <strong>Gerhard Domagk</strong> tested hundreds of bright leather dyes at Bayer labs. In <strong>1932</strong>, Domagk found red <strong>Prontosil</strong> killed deadly strep germs in mice while sparing healthy organs. In 1935, he used it to save his own dying daughter after a needle prick.</p><p>French scientists in Paris soon found Prontosil's active ingredient, <strong>sulphonamide</strong>, proving lab-made pills worked far beyond syphilis. Cheap sulphonamide pills slashed deaths from childbed fever, scarlet fever, and lung infections across the late 1930s, opening the age of <strong>antibiotics</strong>.</p></p>
+            <p class="prose-p">Because Salvarsan 606 could not cure everyday blood poisoning, German doctor <strong>Gerhard Domagk</strong> tested hundreds of bright leather dyes at Bayer labs. In <strong>1932</strong>, Domagk found red <strong>Prontosil</strong> killed deadly strep germs in mice while sparing healthy organs. In 1935, he used it to save his own dying daughter after a needle prick.</p><p class="prose-p">French scientists in Paris soon found Prontosil's active ingredient, <strong>sulphonamide</strong>, proving lab-made pills worked far beyond syphilis. Cheap sulphonamide pills slashed deaths from childbed fever, scarlet fever, and lung infections across the late 1930s, opening the age of <strong>antibiotics</strong>.</p>
           </div>
         </div>
       </div>
+
+      <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 7 (PART II)</span><span class="bridge-text"><strong>Stage 3:</strong> Unequal Access & The Wartime Emergency Medical Service &bull; <strong>Stage 4:</strong> Aneurin Bevan & The Launch of the NHS &bull; <strong>Stage 5:</strong> High-Tech Care, Surgical Milestones & Escalating Costs</span></div>
 
       <footer class="page-footer">
         <span class="footer-left">Page 6 &bull; Enquiry 03: The Search for Magic Bullets, High-Tech Treatments & The Birth of the NHS</span>
@@ -1350,7 +1600,7 @@
           <span class="enquiry-pill" style="background: #1e3a8a;">ENQUIRY 03 &bull; PART II</span>
           <span class="spec-tag" style="color: #1e3a8a; font-weight: 700;">Turning Points &amp; Historical Consequences</span>
         </div>
-        <h2 class="enquiry-title" style="font-size: 11pt;">Magic Bullets vs Broad-Spectrum Antibiotics</h2>
+        <h2 class="enquiry-title recto-title">Magic Bullets vs Broad-Spectrum Antibiotics</h2>
         <div class="enquiry-question-box" style="border-left-color: #1e3a8a; background: #eff6ff;">
           <span class="eq-badge" style="background: #1e3a8a;">DECISIVE HISTORICAL MECHANISM</span>
           <span class="eq-text" style="color: #1e3a8a;">Key Distinction: Magic bullets are synthetic chemical compounds; antibiotics are natural antimicrobial substances produced by microorganisms.</span>
@@ -1363,21 +1613,21 @@
           <div class="block-section">
             <h3 class="block-header">Stage 3 &mdash; Unequal Access & The Wartime Emergency Medical Service (1911–1945)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;How did unequal care before 1948 and WWII boost demand for universal care?&rdquo;</span></div>
-            <p class="prose-p"><p>Despite stronger drugs, <strong>access to care</strong> in Britain before 1948 stayed deeply unfair under the <strong>1911 National Insurance Act</strong>. Only paying male workers got free GP visits, leaving wives, children, and old people facing steep doctor bills or charity wards. Many town hospitals struggled under heavy debts.</p><p>The Second World War broke that uneven system through the <strong>Emergency Medical Service</strong>, which linked charity and council hospitals to treat war casualties free. Wartime child evacuation exposed deep poverty, while the <strong>1942 Beveridge Report</strong> fuelled strong public demand for universal healthcare funded by taxes.</p></p>
+            <p class="prose-p">Despite stronger drugs, <strong>access to care</strong> in Britain before 1948 stayed deeply unfair under the <strong>1911 National Insurance Act</strong>. Only paying male workers got free GP visits, leaving wives, children, and old people facing steep doctor bills or charity wards. Many town hospitals struggled under heavy debts.</p><p class="prose-p">The Second World War broke that uneven system through the <strong>Emergency Medical Service</strong>, which linked charity and council hospitals to treat war casualties free. Wartime child evacuation exposed deep poverty, while the <strong>1942 Beveridge Report</strong> fuelled strong public demand for universal healthcare funded by taxes.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 4 &mdash; Aneurin Bevan & The Launch of the NHS (1945–1948)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;How did Bevan compromise to persuade resistant doctors?&rdquo;</span></div>
-            <p class="prose-p"><p>Britain's biggest shift in <strong>care and treatment</strong> arrived after 1945, when Health Minister <strong>Aneurin Bevan</strong> built the <strong>NHS</strong>. Over ninety percent of doctors first opposed state rules through the <strong>British Medical Association</strong>, fearing lost freedom and lower pay.</p><p>Bevan won doctors over by letting GPs keep per-patient fees and letting consultants keep private pay beds inside hospitals. Launched on <strong>5 July 1948</strong>, the NHS was <strong>free at the point</strong> of use. Soon the impact of the NHS gave everyone improved access to care and <strong>mass vaccinations</strong> against polio and diphtheria.</p></p>
+            <p class="prose-p">Britain's biggest shift in <strong>care and treatment</strong> arrived after 1945, when Health Minister <strong>Aneurin Bevan</strong> built the <strong>NHS</strong>. Over ninety percent of doctors first opposed state rules through the <strong>British Medical Association</strong>, fearing lost freedom and lower pay.</p><p class="prose-p">Bevan won doctors over by letting GPs keep per-patient fees and letting consultants keep private pay beds inside hospitals. Launched on <strong>5 July 1948</strong>, the NHS was <strong>free at the point</strong> of use. Soon the impact of the NHS gave everyone improved access to care and <strong>mass vaccinations</strong> against polio and diphtheria.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 5 &mdash; High-Tech Care, Surgical Milestones & Escalating Costs (1950s–Present)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why has modern medical success created financial strain?&rdquo;</span></div>
-            <p class="prose-p"><p>Post-war <strong>science and technology</strong> also brought high-tech medical and <strong>surgical treatment</strong> in hospitals free to every patient. In 1962, surgeon John Charnley perfected hip replacements for aching pensioners. Soon <strong>kidney dialysis</strong> machines cleaned poisoned blood alongside organ transplants, small <strong>keyhole</strong> cuts, and fast body scans.</p><p>Yet keeping citizens alive into their eighties swelled demand for clinics, pills, and hip wards. Longer lives brought steep cost pressures from an <strong>ageing population</strong> and pricey new drugs. Bevan's <strong>NHS</strong> changed British lives forever, even as its own success stretched tight public budgets.</p></p>
+            <p class="prose-p">Post-war <strong>science and technology</strong> also brought high-tech medical and <strong>surgical treatment</strong> in hospitals free to every patient. In 1962, surgeon John Charnley perfected hip replacements for aching pensioners. Soon <strong>kidney dialysis</strong> machines cleaned poisoned blood alongside organ transplants, small <strong>keyhole</strong> cuts, and fast body scans.</p><p class="prose-p">Yet keeping citizens alive into their eighties swelled demand for clinics, pills, and hip wards. Longer lives brought steep cost pressures from an <strong>ageing population</strong> and pricey new drugs. Bevan's <strong>NHS</strong> changed British lives forever, even as its own success stretched tight public budgets.</p>
           </div>
         </div>
       </div>
@@ -1408,23 +1658,47 @@
         </div>
       </div>
 
+      <div class="story-flow">
+          <div class="flow-cell flow-part1">
+            <div class="flow-kicker">1928–1929</div>
+            <div class="flow-title">Alexander Fleming’s Accidental Discovery</div>
+          </div>
+          <div class="flow-cell flow-part1">
+            <div class="flow-kicker">1938–1940</div>
+            <div class="flow-title">Florey, Chain & The Oxford Team</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">1940–1941</div>
+            <div class="flow-title">Mice Trials & The Tragic Case of Albert Alexander</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">1941–1944</div>
+            <div class="flow-title">Peoria & US Industrial Mass Production</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">1944–Present</div>
+            <div class="flow-title">D-Day Allied Victory & The Superbug Threat</div>
+          </div></div>
+
       <div class="spread-body">
         <div class="prose-columns">
           
           <div class="block-section">
             <h3 class="block-header">Stage 1 &mdash; Alexander Fleming’s Accidental Discovery (1928–1929)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why could Fleming not turn mould into a clinical medicine?&rdquo;</span></div>
-            <p class="prose-p"><p>Treating wounded soldiers in the First World War showed Scottish doctor <strong>Alexander Fleming</strong> how badly harsh washes failed inside deep cuts. Strong carbolic acid killed helpful white blood cells without reaching deep germs. Returning to <strong>St Mary's Hospital</strong> in London in <strong>September 1928</strong>, Fleming tidied old germ dishes on his bench.</p><p>A stray green mould spore had landed on one dish and cleared a ring of dead germs around it. Spotting its gentle power, Fleming named the juice <strong>penicillin</strong>. Yet crude mould juice stayed weak, and after 1929 <strong>Fleming</strong> could not purify enough to treat people.</p></p>
+            <p class="prose-p">Treating wounded soldiers in the First World War showed Scottish doctor <strong>Alexander Fleming</strong> how badly harsh washes failed inside deep cuts. Strong carbolic acid killed helpful white blood cells without reaching deep germs. Returning to <strong>St Mary's Hospital</strong> in London in <strong>September 1928</strong>, Fleming tidied old germ dishes on his bench.</p><p class="prose-p">A stray green mould spore had landed on one dish and cleared a ring of dead germs around it. Spotting its gentle power, Fleming named the juice <strong>penicillin</strong>. Yet crude mould juice stayed weak, and after 1929 <strong>Fleming</strong> could not purify enough to treat people.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 2 &mdash; Florey, Chain & The Oxford Team (1938–1940)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;How did Norman Heatley solve the purification challenge?&rdquo;</span></div>
-            <p class="prose-p"><p>In 1938, Australian scientist <strong>Howard Florey</strong> and German-Jewish chemist <strong>Ernst Chain</strong> took up <strong>Fleming's</strong> forgotten discovery at Oxford University. Together their Oxford team had the chemistry skills Fleming lacked to turn <strong>penicillin</strong> into a real drug. Grants from British and US funds paid for trials to make pure penicillin.</p><p>Working in wartime Oxford basements, scientist <strong>Norman Heatley</strong> rigged milk churns, hospital bedpans, and glass jars to brew mould juice in bulk. Heatley then <strong>freeze-dried</strong> the weak liquid into a lasting brown powder, packing tiny vials ready for safe tests in humans.</p></p>
+            <p class="prose-p">In 1938, Australian scientist <strong>Howard Florey</strong> and German-Jewish chemist <strong>Ernst Chain</strong> took up <strong>Fleming's</strong> forgotten discovery at Oxford University. Together their Oxford team had the chemistry skills Fleming lacked to turn <strong>penicillin</strong> into a real drug. Grants from British and US funds paid for trials to make pure penicillin.</p><p class="prose-p">Working in wartime Oxford basements, scientist <strong>Norman Heatley</strong> rigged milk churns, hospital bedpans, and glass jars to brew mould juice in bulk. Heatley then <strong>freeze-dried</strong> the weak liquid into a lasting brown powder, packing tiny vials ready for safe tests in humans.</p>
           </div>
         </div>
       </div>
+
+      <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 9 (PART II)</span><span class="bridge-text"><strong>Stage 3:</strong> Mice Trials & The Tragic Case of Albert Alexander &bull; <strong>Stage 4:</strong> Peoria & US Industrial Mass Production &bull; <strong>Stage 5:</strong> D-Day Allied Victory & The Superbug Threat</span></div>
 
       <footer class="page-footer">
         <span class="footer-left">Page 8 &bull; Enquiry 04: Case Study 1</span>
@@ -1445,7 +1719,7 @@
           <span class="enquiry-pill" style="background: #1e3a8a;">ENQUIRY 04 &bull; PART II</span>
           <span class="spec-tag" style="color: #1e3a8a; font-weight: 700;">Turning Points &amp; Historical Consequences</span>
         </div>
-        <h2 class="enquiry-title" style="font-size: 11pt;">The Industrial Scale of Penicillin: Florey, Chain & WWII</h2>
+        <h2 class="enquiry-title recto-title">The Industrial Scale of Penicillin: Florey, Chain & WWII</h2>
         <div class="enquiry-question-box" style="border-left-color: #1e3a8a; background: #eff6ff;">
           <span class="eq-badge" style="background: #1e3a8a;">DECISIVE HISTORICAL MECHANISM</span>
           <span class="eq-text" style="color: #1e3a8a;">Industrial mass-production, government wartime finance, and US chemical technology turned penicillin into a reality.</span>
@@ -1458,21 +1732,21 @@
           <div class="block-section">
             <h3 class="block-header">Stage 3 &mdash; Mice Trials & The Tragic Case of Albert Alexander (1940–1941)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why was Alexander’s trial both a success and a tragedy?&rdquo;</span></div>
-            <p class="prose-p"><p>In May <strong>1940</strong>, <strong>Florey and Chain's</strong> Oxford team ran a key mouse trial: eight mice caught deadly blood germs, and four got <strong>penicillin</strong>. Within one day, all four treated mice bounced back healthy while the four untreated mice died, proving pure penicillin cured deadly infections inside the body.</p><p>First human tests began in February <strong>1941</strong> on Oxford policeman <strong>Albert Alexander</strong>, dying after a rose-thorn scratch turned septic. Alexander rallied fast at first, even while doctors saved scarce penicillin from his urine. Sadly, supplies ran out too soon and <strong>blood poisoning</strong> killed him days later.</p></p>
+            <p class="prose-p">In May <strong>1940</strong>, <strong>Florey and Chain's</strong> Oxford team ran a key mouse trial: eight mice caught deadly blood germs, and four got <strong>penicillin</strong>. Within one day, all four treated mice bounced back healthy while the four untreated mice died, proving pure penicillin cured deadly infections inside the body.</p><p class="prose-p">First human tests began in February <strong>1941</strong> on Oxford policeman <strong>Albert Alexander</strong>, dying after a rose-thorn scratch turned septic. Alexander rallied fast at first, even while doctors saved scarce penicillin from his urine. Sadly, supplies ran out too soon and <strong>blood poisoning</strong> killed him days later.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 4 &mdash; Peoria & US Industrial Mass Production (1941–1944)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;How did US industrial fermentation enable mass production?&rdquo;</span></div>
-            <p class="prose-p"><p>Because British factories were busy making bombs under air raids, Florey and Heatley flew to America in July <strong>1941</strong> with mould spores hidden in their coats. In Illinois, corn-steep liquid and a mouldy melon boosted yields two hundred times. After December 1941, huge <strong>US government money</strong> funded giant drug plants.</p><p>American firms built vast <strong>deep fermentation tanks</strong> pumped with clean air to brew pure <strong>penicillin</strong> day and night. By D-Day in <strong>June 1944</strong>, US factories supplied <strong>2.3 million doses</strong> for Allied troops, stopping wound gangrene and saving thousands of injured soldiers from losing limbs.</p></p>
+            <p class="prose-p">Because British factories were busy making bombs under air raids, Florey and Heatley flew to America in July <strong>1941</strong> with mould spores hidden in their coats. In Illinois, corn-steep liquid and a mouldy melon boosted yields two hundred times. After December 1941, huge <strong>US government money</strong> funded giant drug plants.</p><p class="prose-p">American firms built vast <strong>deep fermentation tanks</strong> pumped with clean air to brew pure <strong>penicillin</strong> day and night. By D-Day in <strong>June 1944</strong>, US factories supplied <strong>2.3 million doses</strong> for Allied troops, stopping wound gangrene and saving thousands of injured soldiers from losing limbs.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 5 &mdash; D-Day Allied Victory & The Superbug Threat (1944–Present)</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why did Fleming warn that antibiotic overuse causes resistance?&rdquo;</span></div>
-            <p class="prose-p"><p>Mass-made <strong>penicillin</strong> saved thousands across Europe and won <strong>Fleming, Florey, and Chain</strong> the <strong>1945 Nobel Prize</strong>. Handed out free on the post-war NHS after 1948, penicillin wiped out throat infections, lung infections, and syphilis. <strong>Antibiotics</strong> transformed everyday hospital wards across Britain.</p><p>Yet in his 1945 speech, Fleming warned that taking half-finished courses would breed tougher germs. Over later decades, needless prescriptions and farm use helped germs evolve defences, creating dangerous hospital superbugs like <strong>MRSA</strong>. Even Fleming's wonder mould never ended the race against changing germs.</p></p>
+            <p class="prose-p">Mass-made <strong>penicillin</strong> saved thousands across Europe and won <strong>Fleming, Florey, and Chain</strong> the <strong>1945 Nobel Prize</strong>. Handed out free on the post-war NHS after 1948, penicillin wiped out throat infections, lung infections, and syphilis. <strong>Antibiotics</strong> transformed everyday hospital wards across Britain.</p><p class="prose-p">Yet in his 1945 speech, Fleming warned that taking half-finished courses would breed tougher germs. Over later decades, needless prescriptions and farm use helped germs evolve defences, creating dangerous hospital superbugs like <strong>MRSA</strong>. Even Fleming's wonder mould never ended the race against changing germs.</p>
           </div>
         </div>
       </div>
@@ -1503,23 +1777,47 @@
         </div>
       </div>
 
+      <div class="story-flow">
+          <div class="flow-cell flow-part1">
+            <div class="flow-kicker">The Smoking Epidemic</div>
+            <div class="flow-title">The Diagnostic Challenge: Why Early Lung Cancer Eludes Detection</div>
+          </div>
+          <div class="flow-cell flow-part1">
+            <div class="flow-kicker">Diagnostic Scans</div>
+            <div class="flow-title">High-Tech Diagnostic Scans: CT, PET-CT & Bronchoscopy</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">High-Tech Surgery</div>
+            <div class="flow-title">Precision Interventions: Keyhole Surgery & CyberKnife Radiotherapy</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">Genetic Therapies</div>
+            <div class="flow-title">Targeted Genetic Oncology: Gene Sequencing & Immunotherapy</div>
+          </div>
+          <div class="flow-cell flow-part2">
+            <div class="flow-kicker">Government Bans & Law</div>
+            <div class="flow-title">Government Statutory Action: Legislation & Prevention Campaigns</div>
+          </div></div>
+
       <div class="spread-body">
         <div class="prose-columns">
           
           <div class="block-section">
             <h3 class="block-header">Stage 1 &mdash; The Diagnostic Challenge: Why Early Lung Cancer Eludes Detection</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why do scarce lung pain receptors cause late Stage 3 or 4 diagnosis?&rdquo;</span></div>
-            <p class="prose-p"><p>Driven by mass <strong>cigarette smoking</strong>, <strong>lung cancer</strong> became Britain's deadliest cancer and a central focus in the fight against <strong>lung cancer</strong> today. Spotting tumours early was very hard because spongy lung tissue holds few <strong>pain nerves</strong>. Growing tumours caused no early chest pain for months.</p><p>Early wheezing and tiredness felt like a mild smoker's cough, so people waited months before seeing a GP. When coughed blood finally sent patients for help, <strong>Stage 3 or 4</strong> diagnosis came too late because the cancer had already spread to <strong>lymph glands</strong> and other organs.</p></p>
+            <p class="prose-p">Driven by mass <strong>cigarette smoking</strong>, <strong>lung cancer</strong> became Britain's deadliest cancer and a central focus in the fight against <strong>lung cancer</strong> today. Spotting tumours early was very hard because spongy lung tissue holds few <strong>pain nerves</strong>. Growing tumours caused no early chest pain for months.</p><p class="prose-p">Early wheezing and tiredness felt like a mild smoker's cough, so people waited months before seeing a GP. When coughed blood finally sent patients for help, <strong>Stage 3 or 4</strong> diagnosis came too late because the cancer had already spread to <strong>lymph glands</strong> and other organs.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 2 &mdash; High-Tech Diagnostic Scans: CT, PET-CT & Bronchoscopy</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;How do CT, PET-CT scans, and bronchoscopy detect lung tumours early?&rdquo;</span></div>
-            <p class="prose-p"><p>Flat chest X-rays often missed early lumps hidden behind the heart and ribs. Twenty-first-century hospitals transformed <strong>diagnosis</strong> through <strong>science and technology</strong>, led by sharp <strong>CT scans</strong>. Rotating X-ray machines linked to computers built 3D views to spot tiny symptom-free lung lumps early.</p><p>Specialist NHS centres paired CT pictures with <strong>PET-CT</strong> scans after injecting <strong>glowing sugar</strong> into an arm vein. Fast-growing cancer cells soaked up the sugar and lit up clearly across the body. Doctors then confirmed the cancer type via <strong>bronchoscopy</strong>, guiding a slim camera down the airways for a tiny sample.</p></p>
+            <p class="prose-p">Flat chest X-rays often missed early lumps hidden behind the heart and ribs. Twenty-first-century hospitals transformed <strong>diagnosis</strong> through <strong>science and technology</strong>, led by sharp <strong>CT scans</strong>. Rotating X-ray machines linked to computers built 3D views to spot tiny symptom-free lung lumps early.</p><p class="prose-p">Specialist NHS centres paired CT pictures with <strong>PET-CT</strong> scans after injecting <strong>glowing sugar</strong> into an arm vein. Fast-growing cancer cells soaked up the sugar and lit up clearly across the body. Doctors then confirmed the cancer type via <strong>bronchoscopy</strong>, guiding a slim camera down the airways for a tiny sample.</p>
           </div>
         </div>
       </div>
+
+      <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 11 (PART II)</span><span class="bridge-text"><strong>Stage 3:</strong> Precision Interventions: Keyhole Surgery & CyberKnife Radiotherapy &bull; <strong>Stage 4:</strong> Targeted Genetic Oncology: Gene Sequencing & Immunotherapy &bull; <strong>Stage 5:</strong> Government Statutory Action: Legislation & Prevention Campaigns</span></div>
 
       <footer class="page-footer">
         <span class="footer-left">Page 10 &bull; Enquiry 05: Case Study 2</span>
@@ -1540,7 +1838,7 @@
           <span class="enquiry-pill" style="background: #1e3a8a;">ENQUIRY 05 &bull; PART II</span>
           <span class="spec-tag" style="color: #1e3a8a; font-weight: 700;">Turning Points &amp; Historical Consequences</span>
         </div>
-        <h2 class="enquiry-title" style="font-size: 11pt;">Public Health & Lifestyle: The Anti-Smoking Crusade</h2>
+        <h2 class="enquiry-title recto-title">Public Health & Lifestyle: The Anti-Smoking Crusade</h2>
         <div class="enquiry-question-box" style="border-left-color: #1e3a8a; background: #eff6ff;">
           <span class="eq-badge" style="background: #1e3a8a;">DECISIVE HISTORICAL MECHANISM</span>
           <span class="eq-text" style="color: #1e3a8a;">Government action transitioned from sanitary infrastructure (sewers) to public education and behavioral regulation.</span>
@@ -1553,21 +1851,21 @@
           <div class="block-section">
             <h3 class="block-header">Stage 3 &mdash; Precision Interventions: Keyhole Surgery & CyberKnife Radiotherapy</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;How have keyhole lung surgery and CyberKnife helped frail lung patients?&rdquo;</span></div>
-            <p class="prose-p"><p>Old open-chest lung surgery cut through heavy chest muscles and pulled ribs wide apart, causing awful pain and slow healing. Modern surgeons instead use <strong>keyhole lung surgery</strong> with tiny cameras and slim tools slipped between ribs. Avoiding wide rib-spreading cuts hospital stays down to just a few days.</p><p>For older or frail patients who cannot risk general surgery, hospitals use robotic <strong>CyberKnife</strong> beams. Tracking lung motion on every breath, the machine fires focused <strong>high-dose radiation</strong> from hundreds of angles straight at the tumour while sparing healthy lung tissue nearby.</p></p>
+            <p class="prose-p">Old open-chest lung surgery cut through heavy chest muscles and pulled ribs wide apart, causing awful pain and slow healing. Modern surgeons instead use <strong>keyhole lung surgery</strong> with tiny cameras and slim tools slipped between ribs. Avoiding wide rib-spreading cuts hospital stays down to just a few days.</p><p class="prose-p">For older or frail patients who cannot risk general surgery, hospitals use robotic <strong>CyberKnife</strong> beams. Tracking lung motion on every breath, the machine fires focused <strong>high-dose radiation</strong> from hundreds of angles straight at the tumour while sparing healthy lung tissue nearby.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 4 &mdash; Targeted Genetic Oncology: Gene Sequencing & Immunotherapy</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;How do DNA sequencing and immunotherapy improve on blunt chemotherapy?&rdquo;</span></div>
-            <p class="prose-p"><p>Mapping the <strong>human genome</strong> in 2003 also moved advanced lung-cancer <strong>treatment</strong> beyond blunt drugs toward targeted care. Hospital labs now read tumour <strong>DNA</strong> to spot specific <strong>gene faults</strong> driving growth. Doctors can then match daily pills directly to each patient's exact cancer profile.</p><p>Targeted <strong>gene drugs</strong> block signals feeding tumour cells without wiping out healthy blood cells like older drugs, causing far fewer harsh side effects. Alongside them, <strong>immunotherapy</strong> drips train the body's own defence cells to unmask and destroy hidden tumours, helping patients live longer.</p></p>
+            <p class="prose-p">Mapping the <strong>human genome</strong> in 2003 also moved advanced lung-cancer <strong>treatment</strong> beyond blunt drugs toward targeted care. Hospital labs now read tumour <strong>DNA</strong> to spot specific <strong>gene faults</strong> driving growth. Doctors can then match daily pills directly to each patient's exact cancer profile.</p><p class="prose-p">Targeted <strong>gene drugs</strong> block signals feeding tumour cells without wiping out healthy blood cells like older drugs, causing far fewer harsh side effects. Alongside them, <strong>immunotherapy</strong> drips train the body's own defence cells to unmask and destroy hidden tumours, helping patients live longer.</p>
           </div>
 
           
           <div class="block-section">
             <h3 class="block-header">Stage 5 &mdash; Government Statutory Action: Legislation & Prevention Campaigns</h3>
             <div class="block-workbook-question"><span class="bwq-text">&ldquo;Why did Britain pass the 2007 smoking ban and 2016 plain-pack laws?&rdquo;</span></div>
-            <p class="prose-p"><p>Poor survival once lung cancer spread led Whitehall to pair hospital care with firm <strong>government action</strong>, since stopping smoking saved far more lives than late cures. Following earlier TV ad bans, England's <strong>2007 smoking ban</strong> outlawed smoking in all enclosed workplaces, pubs, and public transport.</p><p>In <strong>2016</strong>, Parliament enforced drab <strong>plain tobacco packs</strong> covered in grim health warnings to remove youth appeal, alongside banning smoking in cars with children. Backed by plans for a <strong>smoke-free generation</strong> law, stopping young people lighting their first cigarette stays Britain's strongest shield.</p></p>
+            <p class="prose-p">Poor survival once lung cancer spread led Whitehall to pair hospital care with firm <strong>government action</strong>, since stopping smoking saved far more lives than late cures. Following earlier TV ad bans, England's <strong>2007 smoking ban</strong> outlawed smoking in all enclosed workplaces, pubs, and public transport.</p><p class="prose-p">In <strong>2016</strong>, Parliament enforced drab <strong>plain tobacco packs</strong> covered in grim health warnings to remove youth appeal, alongside banning smoking in cars with children. Backed by plans for a <strong>smoke-free generation</strong> law, stopping young people lighting their first cigarette stays Britain's strongest shield.</p>
           </div>
         </div>
       </div>
@@ -1824,27 +2122,161 @@
   <script>
     // Client-side auto-fit engines
 
+    function autoFitCoverPage() {
+      const cover = document.querySelector('.cover-page');
+      if (!cover) return;
+      const synCard = cover.querySelector('.cover-synopsis-card');
+      const synBody = cover.querySelector('.cover-synopsis-body');
+      const synQuote = cover.querySelector('.cover-synopsis-quote');
+      const synPs = synQuote ? Array.from(synQuote.querySelectorAll('p')) : [];
+      const synFtr = cover.querySelector('.cover-overview-footer');
+      if (synCard && synBody && synQuote && synFtr && synPs.length) {
+        const applySyn = (pt, lh, mb) => {
+          synQuote.style.fontSize = pt.toFixed(2) + 'pt';
+          synQuote.style.lineHeight = lh.toFixed(2);
+          synPs.forEach((p, idx) => {
+            p.style.marginBottom = idx < synPs.length - 1 ? mb.toFixed(1) + 'px' : '0px';
+          });
+        };
+        let best = null;
+        for (let step = 0; step <= 22; step++) {
+          const t = step / 22;
+          const pt = 7.55 + t * 1.65;
+          const lh = 1.24 + t * 0.12;
+          const mb = 3.0 + t * 2.0;
+          applySyn(pt, lh, mb);
+          const fTop = synFtr.getBoundingClientRect().top;
+          const lastPBottom = synPs[synPs.length - 1].getBoundingClientRect().bottom;
+          if (
+            synCard.scrollHeight <= synCard.clientHeight &&
+            synBody.scrollHeight <= synBody.clientHeight &&
+            fTop - lastPBottom >= 10
+          ) {
+            best = { pt, lh, mb };
+          }
+        }
+        if (best) {
+          applySyn(best.pt, best.lh, best.mb);
+        } else {
+          applySyn(7.55, 1.20, 2.5);
+        }
+      }
+    }
+
+    function autoFitSpinePage() {
+      const spinePage = document.querySelector('.spine-page');
+      if (!spinePage) return;
+      const list = spinePage.querySelector('.spine-list');
+      const footer = spinePage.querySelector('.page-footer');
+      const items = Array.from(spinePage.querySelectorAll('.milestone-item'));
+      const titles = Array.from(spinePage.querySelectorAll('.milestone-title'));
+      const descs = Array.from(spinePage.querySelectorAll('.milestone-desc'));
+      const badges = Array.from(spinePage.querySelectorAll('.milestone-date-badge'));
+      const contents = Array.from(spinePage.querySelectorAll('.milestone-content'));
+      if (!list || !footer || !items.length) return;
+
+      let best = null;
+      for (let step = 0; step <= 30; step++) {
+        const t = step / 30;
+        const tFs = +(8.2 + t * 1.8).toFixed(2);
+        const dFs = +(7.4 + t * 1.8).toFixed(2);
+        const dLh = +(1.26 + t * 0.14).toFixed(2);
+        const bFs = +(7.4 + t * 1.4).toFixed(2);
+        const padV = +(3.5 + t * 4.0).toFixed(1);
+        const gap = +(5.0 + t * 6.0).toFixed(1);
+
+        list.style.gap = gap + 'px';
+        titles.forEach(el => { el.style.fontSize = tFs + 'pt'; });
+        descs.forEach(el => { el.style.fontSize = dFs + 'pt'; el.style.lineHeight = dLh; });
+        badges.forEach(el => { el.style.fontSize = bFs + 'pt'; });
+        contents.forEach(el => { el.style.padding = padV + 'px 9px'; });
+
+        const fTop = footer.getBoundingClientRect().top;
+        const lastBottom = items[items.length - 1].getBoundingClientRect().bottom;
+        const clr = fTop - lastBottom;
+        if (spinePage.scrollHeight <= spinePage.clientHeight + 1 && clr >= 10) {
+          best = { tFs, dFs, dLh, bFs, padV, gap };
+        }
+      }
+      if (best) {
+        list.style.gap = best.gap + 'px';
+        titles.forEach(el => { el.style.fontSize = best.tFs + 'pt'; });
+        descs.forEach(el => { el.style.fontSize = best.dFs + 'pt'; el.style.lineHeight = best.dLh; });
+        badges.forEach(el => { el.style.fontSize = best.bFs + 'pt'; });
+        contents.forEach(el => { el.style.padding = best.padV + 'px 9px'; });
+      }
+    }
+
+    function autoFitAtlasPage() {
+      const atlasPage = document.querySelector('.atlas-page');
+      if (!atlasPage) return;
+      const main = atlasPage.querySelector('.atlas-main');
+      const footer = atlasPage.querySelector('.page-footer');
+      const frames = Array.from(atlasPage.querySelectorAll('.atlas-img-frame'));
+      const caps = Array.from(atlasPage.querySelectorAll('.atlas-caption'));
+      const fpGrid = atlasPage.querySelector('.flashpoints-grid');
+      const fpCards = Array.from(atlasPage.querySelectorAll('.fp-card'));
+      const fpTitles = Array.from(atlasPage.querySelectorAll('.fp-title'));
+      const fpBodies = Array.from(atlasPage.querySelectorAll('.fp-body'));
+      if (!main || !footer || !frames.length || !fpCards.length) return;
+
+      let best = null;
+      for (let step = 0; step <= 40; step++) {
+        const t = step / 40;
+        const imgMm = +(66 + t * 42).toFixed(1);
+        const capFs = +(7.4 + t * 1.4).toFixed(2);
+        const fpT = +(8.6 + t * 2.4).toFixed(2);
+        const fpB = +(8.2 + t * 2.4).toFixed(2);
+        const fpLh = +(1.36 + t * 0.18).toFixed(2);
+        const padV = +(7 + t * 9).toFixed(1);
+        const gap = +(8 + t * 10).toFixed(1);
+
+        main.style.gap = gap + 'px';
+        if (fpGrid) fpGrid.style.gap = gap + 'px';
+        frames.forEach(f => { f.style.height = imgMm + 'mm'; });
+        caps.forEach(c => { c.style.fontSize = capFs + 'pt'; });
+        fpCards.forEach(c => { c.style.padding = padV + 'px 12px'; });
+        fpTitles.forEach(el => { el.style.fontSize = fpT + 'pt'; });
+        fpBodies.forEach(el => { el.style.fontSize = fpB + 'pt'; el.style.lineHeight = fpLh; });
+
+        const fTop = footer.getBoundingClientRect().top;
+        const lastCard = fpCards[fpCards.length - 1];
+        const clr = fTop - lastCard.getBoundingClientRect().bottom;
+        if (atlasPage.scrollHeight <= atlasPage.clientHeight + 1 && clr >= 12) {
+          best = { imgMm, capFs, fpT, fpB, fpLh, padV, gap };
+        }
+      }
+      if (best) {
+        main.style.gap = best.gap + 'px';
+        if (fpGrid) fpGrid.style.gap = best.gap + 'px';
+        frames.forEach(f => { f.style.height = best.imgMm + 'mm'; });
+        caps.forEach(c => { c.style.fontSize = best.capFs + 'pt'; });
+        fpCards.forEach(c => { c.style.padding = best.padV + 'px 12px'; });
+        fpTitles.forEach(el => { el.style.fontSize = best.fpT + 'pt'; });
+        fpBodies.forEach(el => { el.style.fontSize = best.fpB + 'pt'; el.style.lineHeight = best.fpLh; });
+      }
+    }
+
     function autoFitSpreadTypography() {
       document.querySelectorAll('.spread-page').forEach(page => {
         const body = page.querySelector('.spread-body');
         const cols = page.querySelector('.prose-columns');
         const footer = page.querySelector('.page-footer');
+        const bridge = page.querySelector('.verso-bridge');
         if (!body || !cols || !footer) return;
 
         const paras = Array.from(body.querySelectorAll('.prose-p'));
         const blocks = Array.from(body.querySelectorAll('.block-section'));
+        const headers = Array.from(body.querySelectorAll('.block-header'));
         const qBoxes = Array.from(body.querySelectorAll('.block-workbook-question'));
+        const qTexts = Array.from(body.querySelectorAll('.block-workbook-question .bwq-text'));
         if (!paras.length) return;
 
         const isRecto = page.classList.contains('recto-page');
 
         const getClearance = () => {
-          const fTop = footer.getBoundingClientRect().top;
-          let maxBottom = 0;
-          if (cols) {
-            const cBottom = cols.getBoundingClientRect().bottom;
-            if (cBottom > maxBottom) maxBottom = cBottom;
-          }
+          const boundTop = bridge ? bridge.getBoundingClientRect().top : footer.getBoundingClientRect().top;
+          let maxBottom = cols.getBoundingClientRect().bottom;
           const allElements = body.querySelectorAll('.prose-p, .block-header, .block-section, .block-workbook-question');
           allElements.forEach(el => {
             const rects = el.getClientRects();
@@ -1852,77 +2284,80 @@
               if (rects[i].bottom > maxBottom) maxBottom = rects[i].bottom;
             }
           });
-          return fTop - maxBottom;
+          return boundTop - maxBottom;
         };
 
-        const MIN_CLEARANCE = 55;
-
-        const checkOverflow = () => {
-          const clearance = getClearance();
-          const pageOver = page.scrollHeight > page.clientHeight;
-          const colOver = cols.scrollWidth > cols.clientWidth + 2;
-          return (clearance < MIN_CLEARANCE) || pageOver || colOver;
-        };
-
-        let currentFs = parseFloat(window.getComputedStyle(paras[0]).fontSize) * 0.75;
-        let currentLh = parseFloat(window.getComputedStyle(paras[0]).lineHeight) / (currentFs * (96/72));
-        if (isNaN(currentLh) || currentLh < 1.2) currentLh = isRecto ? 1.38 : 1.50;
-        let currentMb = parseFloat(window.getComputedStyle(paras[0]).marginBottom) || (isRecto ? 3.5 : 6.0);
-        let attempts = 0;
-
-        // Downward scaling until safe clearance (>= 55px) and zero overflow
-        while (checkOverflow() && attempts < 40 && currentFs > 8.4) {
-          currentFs -= 0.10;
-          currentLh = Math.max(1.28, currentLh - 0.010);
-          currentMb = Math.max(1.8, currentMb - 0.15);
+        const applyParams = (pt, lh, pMb, sMb, hFs, qFs) => {
           paras.forEach(p => {
-            p.style.fontSize = currentFs.toFixed(2) + 'pt';
-            p.style.lineHeight = currentLh.toFixed(2);
-            p.style.marginBottom = currentMb.toFixed(1) + 'px';
+            p.style.fontSize = pt.toFixed(2) + 'pt';
+            p.style.lineHeight = lh.toFixed(2);
+            p.style.marginBottom = p.nextElementSibling ? pMb.toFixed(1) + 'px' : '0px';
           });
-          blocks.forEach(b => {
-            b.style.marginBottom = Math.max(2.0, currentMb * 0.9).toFixed(1) + 'px';
+          blocks.forEach((b, idx) => {
+            b.style.marginBottom = idx < blocks.length - 1 ? sMb.toFixed(1) + 'px' : '0px';
+          });
+          headers.forEach(h => {
+            h.style.fontSize = hFs.toFixed(2) + 'pt';
+          });
+          qTexts.forEach(qt => {
+            qt.style.fontSize = qFs.toFixed(2) + 'pt';
           });
           qBoxes.forEach(q => {
-            q.style.margin = '1px 0 2px 0';
-            q.style.padding = '1px 4px';
+            q.style.padding = isRecto ? '3px 6.5px' : '3.5px 7px';
+            q.style.margin = isRecto ? '2px 0 5px 0' : '2.5px 0 6px 0';
           });
-          attempts++;
+        };
+
+        const minPt = isRecto ? 10.5 : 11.0;
+        const maxPt = isRecto ? 14.2 : 14.4;
+        let best = null;
+
+        for (let pt = minPt; pt <= maxPt + 0.001; pt += 0.05) {
+          const t = (pt - minPt) / Math.max(0.5, maxPt - minPt);
+          const lh = isRecto ? 1.46 + t * 0.28 : 1.54 + t * 0.28;
+          const pMb = isRecto ? 5.0 + t * 8.0 : 6.0 + t * 9.0;
+          const sMb = isRecto ? 8.0 + t * 12.0 : 10.0 + t * 14.0;
+          const hFs = isRecto ? 9.0 + t * 1.6 : 9.4 + t * 1.6;
+          const qFs = isRecto ? 8.2 + t * 1.2 : 8.4 + t * 1.2;
+          applyParams(pt, lh, pMb, sMb, hFs, qFs);
+
+          const clr = getClearance();
+          const pageOver = page.scrollHeight > page.clientHeight + 1;
+          const colOver = cols.scrollWidth > cols.clientWidth + 2;
+          if (!pageOver && !colOver && clr >= 10) {
+            best = { pt, lh, pMb, sMb, hFs, qFs, clr };
+          }
         }
 
-        // Upward scaling: ONLY on Verso, ONLY if clearance > 90px, capped at 11.2pt
-        if (!isRecto && getClearance() > 90 && !checkOverflow()) {
-          let testSize = currentFs;
-          let testLine = currentLh;
-          let testMb = currentMb;
-          let upAttempts = 0;
-          while (testSize < 11.2 && upAttempts < 15) {
-            testSize += 0.08;
-            testLine = Math.min(1.52, testLine + 0.008);
-            testMb = Math.min(6.5, testMb + 0.15);
-            paras.forEach(p => {
-              p.style.fontSize = testSize.toFixed(2) + 'pt';
-              p.style.lineHeight = testLine.toFixed(2);
-              p.style.marginBottom = testMb.toFixed(1) + 'px';
-            });
-            blocks.forEach(b => {
-              b.style.marginBottom = Math.max(2.5, testMb * 0.9).toFixed(1) + 'px';
-            });
-            if (checkOverflow()) {
-              testSize -= 0.08;
-              testLine -= 0.008;
-              testMb -= 0.15;
-              paras.forEach(p => {
-                p.style.fontSize = testSize.toFixed(2) + 'pt';
-                p.style.lineHeight = testLine.toFixed(2);
-                p.style.marginBottom = testMb.toFixed(1) + 'px';
-              });
-              blocks.forEach(b => {
-                b.style.marginBottom = Math.max(2.5, testMb * 0.9).toFixed(1) + 'px';
-              });
+        if (best) {
+          // Micro-tune line-height and block spacing if 1-line wrap cliff left > 23px gap
+          let cur = { ...best };
+          for (let step = 0; step < 16 && cur.clr > 23; step++) {
+            const next = {
+              ...cur,
+              lh: Math.min(1.88, cur.lh + 0.015),
+              pMb: Math.min(18, cur.pMb + 0.8),
+              sMb: Math.min(30, cur.sMb + 2.0),
+            };
+            applyParams(next.pt, next.lh, next.pMb, next.sMb, next.hFs, next.qFs);
+            const clr = getClearance();
+            const pageOver = page.scrollHeight > page.clientHeight + 1;
+            const colOver = cols.scrollWidth > cols.clientWidth + 2;
+            if (!pageOver && !colOver && clr >= 10) {
+              cur = { ...next, clr };
+            } else {
               break;
             }
-            upAttempts++;
+          }
+          applyParams(cur.pt, cur.lh, cur.pMb, cur.sMb, cur.hFs, cur.qFs);
+        } else {
+          // Emergency downward fallback only if even minPt overflows
+          for (let pt = minPt - 0.1; pt >= 9.4; pt -= 0.1) {
+            applyParams(pt, 1.38, 3.5, 5.5, 8.6, 7.8);
+            const clr = getClearance();
+            if (page.scrollHeight <= page.clientHeight + 1 && cols.scrollWidth <= cols.clientWidth + 2 && clr >= 12) {
+              break;
+            }
           }
         }
       });
@@ -1931,26 +2366,62 @@
     function autoFitQuizPage() {
       const quizPage = document.querySelector('.quiz-page');
       if (!quizPage) return;
+      const footer = quizPage.querySelector('.page-footer');
+      const grid = quizPage.querySelector('.quiz-grid');
+      const lists = Array.from(quizPage.querySelectorAll('.quiz-card-list'));
       const items = Array.from(quizPage.querySelectorAll('.quiz-card-list li'));
       const cards = Array.from(quizPage.querySelectorAll('.quiz-card'));
-      let fs = 6.6;
-      let lh = 1.22;
-      let attempts = 0;
-      while (quizPage.scrollHeight > quizPage.clientHeight && attempts < 14 && fs > 5.8) {
-        fs -= 0.08;
-        lh = Math.max(1.14, lh - 0.01);
+      const topics = Array.from(quizPage.querySelectorAll('.quiz-card-topic'));
+      const locs = Array.from(quizPage.querySelectorAll('.quiz-card-loc'));
+      if (!footer || !grid || !cards.length || !items.length) return;
+
+      const applyQuizParams = (p) => {
+        grid.style.gap = p.gridGap.toFixed(1) + 'px';
+        lists.forEach(ul => { ul.style.gap = p.liGap.toFixed(1) + 'px'; });
         items.forEach(li => {
-          li.style.fontSize = fs.toFixed(2) + 'pt';
-          li.style.lineHeight = lh.toFixed(2);
+          li.style.fontSize = p.fs.toFixed(2) + 'pt';
+          li.style.lineHeight = p.lh.toFixed(2);
         });
-        cards.forEach(c => {
-          c.style.padding = '3.5px 6px';
-        });
-        attempts++;
+        cards.forEach(c => { c.style.padding = p.padV.toFixed(1) + 'px 8px'; });
+        topics.forEach(el => { el.style.fontSize = p.topicFs.toFixed(2) + 'pt'; });
+        locs.forEach(el => { el.style.fontSize = p.locFs.toFixed(2) + 'pt'; });
+      };
+
+      grid.style.flex = '0 0 auto';
+      let best = null;
+      for (let fs = 7.55; fs <= 10.4; fs += 0.05) {
+        const t = (fs - 7.55) / (10.4 - 7.55);
+        const params = {
+          fs,
+          lh: 1.20 + t * 0.22,
+          liGap: 1.8 + t * 4.2,
+          padV: 4.0 + t * 5.0,
+          gridGap: 5.0 + t * 4.0,
+          topicFs: 7.6 + t * 1.6,
+          locFs: 6.4 + t * 1.1,
+        };
+        applyQuizParams(params);
+
+        const fTop = footer.getBoundingClientRect().top;
+        const maxCardBottom = Math.max(...cards.map(c => c.getBoundingClientRect().bottom));
+        const anyCardClipped = cards.some(c => c.scrollHeight > c.clientHeight + 1);
+        if (quizPage.scrollHeight <= quizPage.clientHeight + 1 && !anyCardClipped && fTop - maxCardBottom >= 6) {
+          best = params;
+        }
       }
+
+      if (best) {
+        applyQuizParams(best);
+      } else {
+        applyQuizParams({ fs: 7.55, lh: 1.18, liGap: 1.5, padV: 3.5, gridGap: 4.5, topicFs: 7.5, locFs: 6.2 });
+      }
+      grid.style.flex = '1';
     }
 
     window.addEventListener('load', () => {
+      autoFitCoverPage();
+      autoFitSpinePage();
+      autoFitAtlasPage();
       autoFitSpreadTypography();
       autoFitQuizPage();
     });

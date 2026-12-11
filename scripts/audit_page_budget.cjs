@@ -291,7 +291,7 @@ async function auditPageBudget(page, options = {}) {
               if (el.style.display === 'none') return false;
               if (
                 el.matches(
-                  '.page, .page-container, .a4-page, .a5-page, .page-landscape, .sheet-page, .textbook-page, .back-body-content, .back-container, .page-inner, .page-body-full, .page-flex-full, .page-body-stretch, .two-column-prose, .prose-two-column, .page-prose-body, .narrative-block',
+                  '.page, .page-container, .a4-page, .a5-page, .page-landscape, .sheet-page, .textbook-page, .back-body-content, .back-container, .page-inner, .page-body-full, .page-flex-full, .page-body-stretch, .spread-body, .two-column-prose, .prose-two-column, .page-prose-body, .narrative-block',
                 )
               ) {
                 return false;

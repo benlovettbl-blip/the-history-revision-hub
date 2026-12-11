@@ -28,6 +28,7 @@
 const fs = require('fs');
 const path = require('path');
 const puppeteer = require('puppeteer');
+const pdfParse = require('pdf-parse');
 const { auditPageBudget, printSpaceAuditReport } = require('./audit_page_budget.cjs');
 const { MEDICINE_ERAS } = require('./components/medicine_textbook_metadata.cjs');
 
@@ -207,17 +208,39 @@ function generateEraHtml(eraKey, unitData) {
       '',
     );
 
-    // Format paragraphs
-    const formatBlockParas = (block, defaultAct) => {
-      if (!block || !block.text) return '';
-      const parts = block.text.split(/<br\s*\/?>\s*<br\s*\/?>|\n\s*\n/).filter((p) => p.trim());
-      return parts
-        .map((p) => {
-          const cleaned = cleanProse(p);
-          return `<p class="prose-p">${formatMarkdown(cleaned)}</p>`;
-        })
-        .join('');
-    };
+    // Format paragraphs cleanly without creating nested <p> tags
+function formatBlockParas(block) {
+  if (!block) return '';
+  const raw = block.text || block.content || '';
+  if (!raw) return '';
+  const pMatches = raw.match(/<p[^>]*>([\s\S]*?)<\/p>/gi);
+  if (pMatches && pMatches.length > 0) {
+    return pMatches
+      .map((m) => cleanProse(m.replace(/^<p[^>]*>/i, '').replace(/<\/p>$/i, '')))
+      .filter(Boolean)
+      .map((cleaned) => `<p class="prose-p">${formatMarkdown(cleaned)}</p>`)
+      .join('');
+  }
+  const parts = raw.split(/<br\s*\/?>\s*<br\s*\/?>|\n\s*\n/).filter((p) => p.trim());
+  return parts
+    .map((p) => cleanProse(p))
+    .filter(Boolean)
+    .map((cleaned) => `<p class="prose-p">${formatMarkdown(cleaned)}</p>`)
+    .join('');
+}
+
+function stripTrailingDate(title) {
+  return String(title || '')
+    .replace(/\s*\([^)]*\d{4}[^)]*\)\s*\.?\s*$/, '')
+    .replace(/,\s*(?:c\.?\s*)?\d{4}(?:[–\-]\d{2,4}|[–\-]present)?\s*$/i, '')
+    .replace(/\.$/, '')
+    .trim();
+}
+
+function extractDateFromParen(title) {
+  const m = String(title || '').match(/\(([^)]*\d{4}[^)]*)\)\s*\.?\s*$/);
+  return m ? m[1].trim() : '';
+}
 
     // Verso: Blocks 0 & 1 (Acts 1 & 2)
     const block1 = blocks[0] || {};
@@ -243,6 +266,31 @@ function generateEraHtml(eraKey, unitData) {
     const q4 = getBlockQuestion(block4, 3);
     const q5 = getBlockQuestion(block5, 4);
 
+    const wbStages = Array.isArray(lesson.workbook_stages) ? lesson.workbook_stages : [];
+    const flowCellsHtml = blocks
+      .slice(0, 5)
+      .map((b, bIdx) => {
+        const stKicker =
+          (wbStages[bIdx] && (wbStages[bIdx].theme || wbStages[bIdx].date || wbStages[bIdx].dates)) ||
+          extractDateFromParen(b.title) ||
+          `Stage ${bIdx + 1}`;
+        const stTitle = stripTrailingDate(cleanBlockTitle(b.title || `Stage ${bIdx + 1}`));
+        const isPart1 = bIdx < 2;
+        return `
+          <div class="flow-cell ${isPart1 ? 'flow-part1' : 'flow-part2'}">
+            <div class="flow-kicker">${stKicker}</div>
+            <div class="flow-title">${stTitle}</div>
+          </div>`;
+      })
+      .join('');
+
+    const rectoBridgeItems = [block3, block4, block5]
+      .map((b, idx) =>
+        b && b.title ? `<strong>Stage ${idx + 3}:</strong> ${stripTrailingDate(cleanBlockTitle(b.title))}` : '',
+      )
+      .filter(Boolean)
+      .join(' &bull; ');
+
     // ----------------------------------------------------
     // VERSO PAGE (PART I)
     // ----------------------------------------------------
@@ -265,6 +313,8 @@ function generateEraHtml(eraKey, unitData) {
           <span class="eq-text"><em>${lesson.enquiry_question || 'How did medical understanding develop across this period?'}</em></span>
         </div>
       </div>
+
+      ${flowCellsHtml ? `<div class="story-flow">${flowCellsHtml}</div>` : ''}
 
       <div class="spread-body">
         <div class="prose-columns">
@@ -292,6 +342,12 @@ function generateEraHtml(eraKey, unitData) {
         </div>
       </div>
 
+      ${
+        rectoBridgeItems
+          ? `<div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE ${rectoPageNum} (PART II)</span><span class="bridge-text">${rectoBridgeItems}</span></div>`
+          : ''
+      }
+
       <footer class="page-footer">
         <span class="footer-left">Page ${versoPageNum} &bull; Enquiry 0${lIdx + 1}: ${shortTitle}</span>
         <span class="footer-mid">The History Revision Hub &bull; GCSE Master Textbook Standard</span>
@@ -311,7 +367,7 @@ function generateEraHtml(eraKey, unitData) {
           <span class="enquiry-pill" style="background: #1e3a8a;">ENQUIRY 0${lIdx + 1} &bull; PART II</span>
           <span class="spec-tag" style="color: #1e3a8a; font-weight: 700;">Turning Points &amp; Historical Consequences</span>
         </div>
-        <h2 class="enquiry-title" style="font-size: 11pt;">${cs.title || 'Historical Significance &amp; Decisive Turning Points'}</h2>
+        <h2 class="enquiry-title recto-title">${cs.title || 'Historical Significance &amp; Decisive Turning Points'}</h2>
         <div class="enquiry-question-box" style="border-left-color: #1e3a8a; background: #eff6ff;">
           <span class="eq-badge" style="background: #1e3a8a;">DECISIVE HISTORICAL MECHANISM</span>
           <span class="eq-text" style="color: #1e3a8a;">${cleanTakeaway}</span>
@@ -369,16 +425,15 @@ function generateEraHtml(eraKey, unitData) {
   let wfPage15Html = '';
 
   if (eraKey === 'western_front') {
-    const milestones = eraMeta.timeline || [];
+    const milestones = (eraMeta.timeline || []).slice(0, 12);
     const spineHtml = milestones
-      .slice(0, 12)
       .map(
         (m, idx) => `
       <div class="milestone-item">
         <div class="milestone-date-badge">${m.year}</div>
         <div class="milestone-connector">
           <div class="milestone-node"></div>
-          ${idx < 11 ? '<div class="milestone-line"></div>' : ''}
+          ${idx < milestones.length - 1 ? '<div class="milestone-line"></div>' : ''}
         </div>
         <div class="milestone-content">
           <div class="milestone-header-row">
@@ -428,47 +483,49 @@ function generateEraHtml(eraKey, unitData) {
         <span class="header-enquiry">Historic Environment Anatomy &bull; Evacuation &amp; Terrain</span>
       </header>
 
-      <div class="spine-intro-banner" style="margin-bottom: 5px;">
+      <div class="spine-intro-banner">
         <span class="spine-pill">HISTORIC ENVIRONMENT ATLAS</span>
-        <h2 class="spine-title" style="font-size: 11pt;">The Western Front Theater &amp; The RAMC Chain of Evacuation</h2>
+        <h2 class="spine-title">The Western Front Theatre &amp; The RAMC Chain of Evacuation</h2>
         <p class="spine-subtitle">Understanding how battlefield geography, trench architecture, and transport bottlenecks dictated surgical survival rates.</p>
       </div>
 
-      <div class="atlas-dual-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 6px;">
-        <div class="atlas-card" style="border: 1px solid #cbd5e1; border-radius: 4px; padding: 4px; background: #fafaf9; box-sizing: border-box;">
-          <div style="height: 50mm; overflow: hidden; border-radius: 3px; background: #fff; text-align: center; box-sizing: border-box;">
-            ${trenchImgUri ? `<img src="${trenchImgUri}" style="width: 100%; height: 100%; object-fit: contain; display: block;" alt="Trench System Diagram">` : ''}
+      <div class="atlas-main">
+        <div class="atlas-dual-grid">
+          <div class="atlas-card">
+            <div class="atlas-img-frame">
+              ${trenchImgUri ? `<img src="${trenchImgUri}" alt="Trench System Diagram">` : ''}
+            </div>
+            <div class="atlas-caption">
+              <strong>Trench Anatomy:</strong> Frontline, support, and reserve lines connected by zigzag communications trenches to contain blast radius.
+            </div>
           </div>
-          <div style="font-size: 6.3pt; color: #475569; margin-top: 3px; line-height: 1.25;">
-            <strong>Trench Anatomy:</strong> Frontline, support, and reserve lines connected by zigzag communications trenches to contain blast radius.
+          <div class="atlas-card">
+            <div class="atlas-img-frame">
+              ${evacImgUri ? `<img src="${evacImgUri}" alt="RAMC Evacuation Chain">` : ''}
+            </div>
+            <div class="atlas-caption">
+              <strong>Chain of Evacuation:</strong> Stretcher Bearers &rarr; Regimental Aid Post &rarr; Dressing Stations &rarr; Casualty Clearing Station &rarr; Base Hospitals.
+            </div>
           </div>
         </div>
-        <div class="atlas-card" style="border: 1px solid #cbd5e1; border-radius: 4px; padding: 4px; background: #fafaf9; box-sizing: border-box;">
-          <div style="height: 50mm; overflow: hidden; border-radius: 3px; background: #fff; text-align: center; box-sizing: border-box;">
-            ${evacImgUri ? `<img src="${evacImgUri}" style="width: 100%; height: 100%; object-fit: contain; display: block;" alt="RAMC Evacuation Chain">` : ''}
-          </div>
-          <div style="font-size: 6.3pt; color: #475569; margin-top: 3px; line-height: 1.25;">
-            <strong>Chain of Evacuation:</strong> Stretcher Bearers &rarr; Regimental Aid Post &rarr; Dressing Stations &rarr; Casualty Clearing Station &rarr; Base Hospitals.
-          </div>
-        </div>
-      </div>
 
-      <div class="flashpoints-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 6px; flex: 1;">
-        <div class="fp-card" style="border: 1px solid #cbd5e1; border-left: 3.5px solid #1e3a8a; border-radius: 3px; padding: 5px 8px; background: #fff;">
-          <div style="font-size: 7pt; font-weight: 800; color: #0f172a; margin-bottom: 2px;">1. Manured Soil Ecology &amp; Gas Gangrene</div>
-          <div style="font-size: 6.4pt; color: #334155; line-height: 1.28;">Intensively farmed Flanders clay contained lethal clostridium and tetanus bacteria. Shrapnel blasted soiled uniform cloth deep into lacerations, causing rapid anaerobic tissue necrosis.</div>
-        </div>
-        <div class="fp-card" style="border: 1px solid #cbd5e1; border-left: 3.5px solid #1e3a8a; border-radius: 3px; padding: 5px 8px; background: #fff;">
-          <div style="font-size: 7pt; font-weight: 800; color: #0f172a; margin-bottom: 2px;">2. Mud, Crater Fields &amp; Bearer Relays</div>
-          <div style="font-size: 6.4pt; color: #334155; line-height: 1.28;">Continuous artillery bombardments destroyed natural drainage canals. Carrying a single stretcher through Passchendaele mud required up to eight exhausted bearers over six agonizing hours.</div>
-        </div>
-        <div class="fp-card" style="border: 1px solid #cbd5e1; border-left: 3.5px solid #1e3a8a; border-radius: 3px; padding: 5px 8px; background: #fff;">
-          <div style="font-size: 7pt; font-weight: 800; color: #0f172a; margin-bottom: 2px;">3. Triage &amp; The Critical 12-Hour Window</div>
-          <div style="font-size: 6.4pt; color: #334155; line-height: 1.28;">Casualty Clearing Stations performed vital emergency surgery. Unless abdominal and chest trauma cases reached the surgeon’s table within 12 hours, peritonitis and irreversible shock proved fatal.</div>
-        </div>
-        <div class="fp-card" style="border: 1px solid #cbd5e1; border-left: 3.5px solid #1e3a8a; border-radius: 3px; padding: 5px 8px; background: #fff;">
-          <div style="font-size: 7pt; font-weight: 800; color: #0f172a; margin-bottom: 2px;">4. Subterranean &amp; Mobile Infrastructure</div>
-          <div style="font-size: 6.4pt; color: #334155; line-height: 1.28;">At Arras, British engineers linked ancient limestone quarries into Thompson's Cave, a bombproof 700-bed hospital with electric lights, operating theatres, and piped water 20 meters underground.</div>
+        <div class="flashpoints-grid">
+          <div class="fp-card">
+            <h4 class="fp-title">1. Manured Soil Ecology &amp; Gas Gangrene</h4>
+            <p class="fp-body">Intensively farmed Flanders clay contained deadly bacteria from manured farmland soil, causing tetanus and gas gangrene. Shrapnel blasted dirty uniform cloth deep into jagged wounds, creating ideal conditions for deep tissue infection.</p>
+          </div>
+          <div class="fp-card">
+            <h4 class="fp-title">2. Mud, Crater Fields &amp; Bearer Relays</h4>
+            <p class="fp-body">Continuous artillery bombardments destroyed natural drainage canals. Carrying a single stretcher through Passchendaele mud required up to eight exhausted bearers over six agonising hours.</p>
+          </div>
+          <div class="fp-card">
+            <h4 class="fp-title">3. Triage &amp; The Critical 12-Hour Window</h4>
+            <p class="fp-body">Casualty Clearing Stations performed vital emergency surgery. Unless abdominal and chest trauma cases reached the surgeon’s table within 12 hours, peritonitis and irreversible shock proved fatal.</p>
+          </div>
+          <div class="fp-card">
+            <h4 class="fp-title">4. Subterranean &amp; Mobile Infrastructure</h4>
+            <p class="fp-body">At Arras, British engineers linked ancient limestone quarries into Thompson's Cave, a bombproof 700-bed hospital with electric lights, operating theatres, and piped water 20 metres underground.</p>
+          </div>
         </div>
       </div>
 
@@ -619,15 +676,15 @@ function generateEraHtml(eraKey, unitData) {
       <div class="master-exam-ribbon">
         <div class="ribbon-cell">
           <div class="ribbon-cell-title">Specification Paper</div>
-          <div class="ribbon-cell-content">Paper 1 Option 11 &bull; Historic Environment</div>
+          <div class="ribbon-cell-content">Paper 1 Option 11 &bull; Historic Env.</div>
         </div>
         <div class="ribbon-cell">
           <div class="ribbon-cell-title">Section A Question Architecture</div>
-          <div class="ribbon-cell-content">Q1: Features [4m] &bull; Q2(a): Utility [8m] &bull; Q2(b): Follow-Up [4m]</div>
+          <div class="ribbon-cell-content">Q1 [4m] &bull; Q2(a) [8m] &bull; Q2(b) [4m]</div>
         </div>
         <div class="ribbon-cell">
           <div class="ribbon-cell-title">Assessment Weighting</div>
-          <div class="ribbon-cell-content">16 Raw Marks + 4 SPaG &bull; 30% of Paper 1 Total</div>
+          <div class="ribbon-cell-content">16 Marks + 4 SPaG (30% Paper 1)</div>
         </div>
       </div>
     `;
@@ -636,15 +693,15 @@ function generateEraHtml(eraKey, unitData) {
       <div class="master-exam-ribbon">
         <div class="ribbon-cell">
           <div class="ribbon-cell-title">Specification Paper</div>
-          <div class="ribbon-cell-content">Paper 1 Option 11 &bull; Thematic Study</div>
+          <div class="ribbon-cell-content">Paper 1 Option 11 &bull; Thematic</div>
         </div>
         <div class="ribbon-cell">
           <div class="ribbon-cell-title">Section B Question Architecture</div>
-          <div class="ribbon-cell-content">Q3: Similarity/Diff [4m] &bull; Q4: Causation [12m] &bull; Q5/Q6: Essay [16m+4m]</div>
+          <div class="ribbon-cell-content">Q3 [4m] &bull; Q4 [12m] &bull; Q5/6 [16m + 4 SPaG]</div>
         </div>
         <div class="ribbon-cell">
           <div class="ribbon-cell-title">Assessment Weighting</div>
-          <div class="ribbon-cell-content">36 Raw Marks + 4 SPaG &bull; 70% of Paper 1 Total</div>
+          <div class="ribbon-cell-content">36 Marks + 4 SPaG (70% Paper 1)</div>
         </div>
       </div>
     `;
@@ -655,15 +712,13 @@ function generateEraHtml(eraKey, unitData) {
 <head>
   <meta charset="UTF-8">
   <title>The History Revision Hub &bull; ${eraMeta.title} (${eraMeta.period}) Master Textbook</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,400;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/fonts/editorial-fonts.css">
   <style>
     *, *:before, *:after { box-sizing: border-box; }
 
     @page {
       size: A4 portrait;
-      margin: 12mm 14mm 12mm 14mm;
+      margin: 0;
     }
 
     body {
@@ -679,9 +734,10 @@ function generateEraHtml(eraKey, unitData) {
     }
 
     .page {
-      width: 100%;
-      height: 273mm;
-      max-height: 273mm;
+      width: 210mm;
+      height: 297mm;
+      max-height: 297mm;
+      padding: 12mm 14mm 12mm 14mm;
       overflow: hidden;
       page-break-after: always;
       break-after: always;
@@ -689,6 +745,7 @@ function generateEraHtml(eraKey, unitData) {
       flex-direction: column;
       justify-content: space-between;
       position: relative;
+      background: #ffffff;
     }
 
     /* Common Running Header & Footer */
@@ -726,7 +783,7 @@ function generateEraHtml(eraKey, unitData) {
        PAGE 1: MASTER FRONT COVER
        ========================================================================== */
     .cover-page {
-      padding: 0;
+      padding: 12mm 14mm 12mm 14mm;
     }
 
     .cover-top-masthead {
@@ -749,7 +806,7 @@ function generateEraHtml(eraKey, unitData) {
 
     .masthead-badge {
       font-family: 'Inter', sans-serif;
-      font-size: 7.5pt;
+      font-size: 7.6pt;
       font-weight: 800;
       background: #1e3a8a;
       color: #ffffff;
@@ -794,13 +851,15 @@ function generateEraHtml(eraKey, unitData) {
       margin: 0;
     }
 
-    /* Middle Row: Calibrated 54mm height */
+    /* Middle Row: Calibrated 55mm height */
     .cover-middle-row {
       display: grid;
       grid-template-columns: 80mm 1fr;
       gap: 9px;
-      margin-bottom: 3px;
-      height: 54mm;
+      margin-bottom: 4px;
+      height: 55mm;
+      min-height: 0;
+      overflow: hidden;
       flex-shrink: 0;
     }
 
@@ -812,41 +871,57 @@ function generateEraHtml(eraKey, unitData) {
       display: flex;
       flex-direction: column;
       height: 100%;
+      min-height: 0;
+      overflow: hidden;
     }
 
     .cover-hero-artwork-frame {
       flex: 1;
+      min-height: 0;
       overflow: hidden;
       border-radius: 3px;
-      background: #ffffff;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
     }
 
     .cover-hero-img {
       width: 100%;
       height: 100%;
-      object-fit: cover;
-      object-position: center 25%;
+      object-fit: contain;
       display: block;
     }
 
     .cover-hero-caption {
       font-family: 'Inter', sans-serif;
-      font-size: 6.4pt;
-      line-height: 1.2;
+      font-size: 7.55pt;
+      line-height: 1.18;
       color: #475569;
       margin-top: 2px;
+      flex-shrink: 0;
     }
 
     .cover-synopsis-card {
       border: 1px solid #cbd5e1;
       border-left: 4px solid #1e3a8a;
       border-radius: 4px;
-      padding: 5px 9px;
+      padding: 6px 10px;
       background: #ffffff;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       height: 100%;
+      min-height: 0;
+      overflow: hidden;
+    }
+
+    .cover-synopsis-body {
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
     }
 
     .blurb-header {
@@ -880,7 +955,7 @@ function generateEraHtml(eraKey, unitData) {
 
     .cover-overview-footer {
       font-family: 'Inter', sans-serif;
-      font-size: 6.8pt;
+      font-size: 7.55pt;
       color: #64748b;
       border-top: 1px solid #e2e8f0;
       padding-top: 2px;
@@ -924,7 +999,7 @@ function generateEraHtml(eraKey, unitData) {
 
     .dossier-header-badge {
       font-family: 'Inter', sans-serif;
-      font-size: 7.2pt;
+      font-size: 7.55pt;
       font-weight: 800;
       color: #93c5fd;
       letter-spacing: 0.04em;
@@ -984,7 +1059,7 @@ function generateEraHtml(eraKey, unitData) {
 
     .card-heading {
       font-family: 'Inter', sans-serif;
-      font-size: 9.0pt;
+      font-size: 8.6pt;
       font-weight: 900;
       color: #0f172a;
       line-height: 1.15;
@@ -1037,8 +1112,8 @@ function generateEraHtml(eraKey, unitData) {
       align-items: flex-start;
       gap: 4px;
       font-family: 'Inter', sans-serif;
-      font-size: 7.2pt;
-      line-height: 1.22;
+      font-size: 7.55pt;
+      line-height: 1.18;
       color: #334155;
     }
 
@@ -1063,10 +1138,10 @@ function generateEraHtml(eraKey, unitData) {
     .master-exam-ribbon {
       background: #0f172a;
       color: #ffffff;
-      padding: 3.5px 9px;
+      padding: 4px 10px;
       display: flex;
       justify-content: space-between;
-      gap: 8px;
+      gap: 10px;
       border-top: 2px solid #1e3a8a;
       align-items: center;
       flex-shrink: 0;
@@ -1081,9 +1156,9 @@ function generateEraHtml(eraKey, unitData) {
 
     .ribbon-cell-title {
       font-family: 'Inter', sans-serif;
-      font-size: 6.1pt;
+      font-size: 7.5pt;
       font-weight: 900;
-      letter-spacing: 0.06em;
+      letter-spacing: 0.03em;
       text-transform: uppercase;
       color: #93c5fd;
       margin-bottom: 1px;
@@ -1092,7 +1167,7 @@ function generateEraHtml(eraKey, unitData) {
 
     .ribbon-cell-content {
       font-family: 'Inter', sans-serif;
-      font-size: 6.35pt;
+      font-size: 7.55pt;
       font-weight: 700;
       color: #e2e8f0;
       line-height: 1.2;
@@ -1114,13 +1189,13 @@ function generateEraHtml(eraKey, unitData) {
        SPREAD PAGES: DOUBLE-PAGE NARRATIVE
        ========================================================================== */
     .spread-page {
-      padding: 0;
+      padding: 12mm 18mm 12mm 18mm;
     }
 
     .spread-banner {
       border-bottom: 1.5px solid #0f172a;
-      padding-bottom: 3.5px;
-      margin-bottom: 5px;
+      padding-bottom: 6px;
+      margin-bottom: 8px;
       flex-shrink: 0;
     }
 
@@ -1128,24 +1203,24 @@ function generateEraHtml(eraKey, unitData) {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 2px;
+      margin-bottom: 3px;
     }
 
     .enquiry-pill {
       font-family: 'Inter', sans-serif;
-      font-size: 6.8pt;
+      font-size: 7.0pt;
       font-weight: 800;
       letter-spacing: 0.12em;
       text-transform: uppercase;
       background: #0f172a;
       color: #ffffff;
-      padding: 1.5px 6px;
+      padding: 2px 7px;
       border-radius: 2px;
     }
 
     .spec-tag {
       font-family: 'Inter', sans-serif;
-      font-size: 6.5pt;
+      font-size: 6.8pt;
       font-weight: 700;
       color: #64748b;
       letter-spacing: 0.06em;
@@ -1154,40 +1229,143 @@ function generateEraHtml(eraKey, unitData) {
 
     .enquiry-title {
       font-family: 'Cinzel', serif;
-      font-size: 11.5pt;
+      font-size: 13.5pt;
       font-weight: 800;
       color: #0f172a;
-      margin: 0 0 2.5px 0;
+      margin: 0 0 4px 0;
       line-height: 1.15;
+    }
+
+    .enquiry-title.recto-title {
+      font-size: 12.0pt;
     }
 
     .enquiry-question-box {
       background: #f1f5f9;
-      border-left: 3px solid #0f172a;
-      padding: 2.5px 6px;
-      font-size: 7.3pt;
+      border-left: 3.5px solid #0f172a;
+      padding: 4.5px 9px;
+      font-size: 8.6pt;
       display: flex;
       align-items: center;
-      gap: 6px;
+      gap: 7px;
     }
 
     .eq-badge {
       font-family: 'Inter', sans-serif;
-      font-size: 6pt;
+      font-size: 6.3pt;
       font-weight: 900;
       letter-spacing: 0.08em;
       text-transform: uppercase;
       background: #0f172a;
       color: #ffffff;
-      padding: 1px 5px;
+      padding: 1.5px 6px;
       border-radius: 2px;
       flex-shrink: 0;
     }
 
     .eq-text {
       font-family: 'Playfair Display', Georgia, serif;
-      font-size: 7.6pt;
+      font-size: 8.8pt;
+      line-height: 1.30;
       color: #1e293b;
+    }
+
+    /* 5-Stage Narrative Arc Flow Bar (Verso only) */
+    .story-flow {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      border: 1px solid #cbd5e1;
+      border-radius: 4px;
+      overflow: hidden;
+      margin-bottom: 9px;
+      background: #ffffff;
+      flex-shrink: 0;
+    }
+
+    .flow-cell {
+      display: flex;
+      flex-direction: column;
+      border-right: 1px solid #cbd5e1;
+      min-width: 0;
+    }
+
+    .flow-cell:last-child {
+      border-right: none;
+    }
+
+    .flow-kicker {
+      font-family: 'Inter', sans-serif;
+      font-size: 6.3pt;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      padding: 2.5px 5px;
+      text-align: center;
+      color: #ffffff;
+      background: #334155;
+      line-height: 1.18;
+    }
+
+    .flow-cell.flow-part1 .flow-kicker {
+      background: #1e3a8a;
+    }
+
+    .flow-title {
+      font-family: 'Inter', sans-serif;
+      font-size: 6.8pt;
+      font-weight: 700;
+      line-height: 1.24;
+      color: #0f172a;
+      padding: 4px 5px;
+      text-align: center;
+      background: #f8fafc;
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .flow-cell.flow-part1 .flow-title {
+      background: #eff6ff;
+      color: #1e3a8a;
+    }
+
+    /* Facing-Page Reading Bridge (Verso only) */
+    .verso-bridge {
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid #1e3a8a;
+      background: #f8fafc;
+      border-radius: 3px;
+      padding: 5px 9px;
+      margin-top: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .bridge-pill {
+      font-family: 'Inter', sans-serif;
+      font-size: 6.2pt;
+      font-weight: 900;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      background: #1e3a8a;
+      color: #ffffff;
+      padding: 2px 6px;
+      border-radius: 2px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .bridge-text {
+      font-family: 'Inter', sans-serif;
+      font-size: 7.2pt;
+      line-height: 1.28;
+      color: #334155;
+    }
+
+    .bridge-text strong {
+      color: #0f172a;
     }
 
     .spread-body {
@@ -1195,12 +1373,12 @@ function generateEraHtml(eraKey, unitData) {
       display: flex;
       flex-direction: column;
       min-height: 0;
-      margin-bottom: 12px;
+      margin-bottom: 0;
     }
 
     .prose-columns {
       column-count: 2;
-      column-gap: 16px;
+      column-gap: 8mm;
       column-fill: balance;
       text-align: justify;
       text-justify: inter-word;
@@ -1209,20 +1387,24 @@ function generateEraHtml(eraKey, unitData) {
 
     .block-section {
       break-inside: auto;
-      margin-bottom: 5px;
+      margin-bottom: 8px;
+    }
+
+    .block-section:last-child {
+      margin-bottom: 0;
     }
 
     .block-header {
       break-after: avoid;
       break-inside: avoid;
       font-family: 'Inter', sans-serif;
-      font-size: 8.2pt;
+      font-size: 9.4pt;
       font-weight: 800;
       color: #0f172a;
-      margin-bottom: 2.5px;
-      border-bottom: 1px solid #cbd5e1;
-      padding-bottom: 1.5px;
-      letter-spacing: 0.02em;
+      margin: 0 0 4px 0;
+      border-bottom: 1.2px solid #cbd5e1;
+      padding-bottom: 2.5px;
+      letter-spacing: 0.015em;
     }
 
     .block-workbook-question {
@@ -1230,73 +1412,118 @@ function generateEraHtml(eraKey, unitData) {
       break-after: avoid;
       background: #f8fafc;
       border-left: 2.5px solid #1e3a8a;
-      padding: 1.5px 6px;
-      margin: 1.5px 0 2.5px 0;
+      padding: 3.5px 7px;
+      margin: 2.5px 0 6px 0;
       border-radius: 0 2px 2px 0;
-      line-height: 1.22;
+      line-height: 1.26;
     }
 
     .block-workbook-question .bwq-text {
       font-family: 'Playfair Display', Georgia, serif;
       font-style: italic;
       font-weight: 600;
-      font-size: 7.2pt;
+      font-size: 8.4pt;
       color: #1e3a8a;
-      line-height: 1.2;
+      line-height: 1.26;
       display: block;
-    }
-
-    .verso-page .block-workbook-question {
-      margin: 1.5px 0 3.0px 0;
-      padding: 1.5px 6px;
-    }
-    .verso-page .block-workbook-question .bwq-text {
-      font-size: 7.3pt;
-    }
-
-    .recto-page .block-workbook-question {
-      margin: 1.0px 0 2.0px 0;
-      padding: 1.0px 5px;
-    }
-    .recto-page .block-workbook-question .bwq-text {
-      font-size: 6.9pt;
-      line-height: 1.18;
     }
 
     .prose-p {
       font-family: 'Lora', Georgia, serif;
-      font-size: 11.2pt;
-      line-height: 1.54;
+      font-size: 11.5pt;
+      line-height: 1.56;
       color: #1e293b;
       margin: 0 0 6px 0;
       text-indent: 0;
     }
 
-    /* Calibrated Base Typography per Page Type (Verso vs Recto) */
-    .verso-page .prose-p {
-      font-size: 11.0pt;
-      line-height: 1.50;
-      margin: 0 0 6.0px 0;
-    }
-    .verso-page .block-section {
-      margin-bottom: 6.5px;
-    }
-    .verso-page .block-header {
-      font-size: 8.4pt;
-      margin-bottom: 2.5px;
+    .prose-p:last-child {
+      margin-bottom: 0;
     }
 
-    .recto-page .prose-p {
-      font-size: 9.6pt;
+    /* ==========================================================================
+       PAGE 15: HISTORIC ENVIRONMENT ANATOMY & EVACUATION ATLAS
+       ========================================================================== */
+    .atlas-main {
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      gap: 10px;
+    }
+
+    .atlas-dual-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .atlas-card {
+      border: 1px solid #cbd5e1;
+      border-radius: 4px;
+      padding: 6px;
+      background: #fafaf9;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .atlas-img-frame {
+      height: 76mm;
+      overflow: hidden;
+      border-radius: 3px;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .atlas-img-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    .atlas-caption {
+      font-family: 'Inter', sans-serif;
+      font-size: 7.6pt;
+      color: #334155;
+      margin-top: 5px;
+      line-height: 1.30;
+    }
+
+    .flashpoints-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 9px;
+      align-content: start;
+    }
+
+    .fp-card {
+      border: 1px solid #cbd5e1;
+      border-left: 4px solid #1e3a8a;
+      border-radius: 4px;
+      padding: 8px 11px;
+      background: #ffffff;
+    }
+
+    .fp-title {
+      font-family: 'Inter', sans-serif;
+      font-size: 8.8pt;
+      font-weight: 800;
+      color: #0f172a;
+      margin: 0 0 4px 0;
+    }
+
+    .fp-body {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 8.4pt;
+      color: #334155;
       line-height: 1.38;
-      margin: 0 0 3.5px 0;
-    }
-    .recto-page .block-section {
-      margin-bottom: 3.5px;
-    }
-    .recto-page .block-header {
-      font-size: 7.8pt;
-      margin-bottom: 1.6px;
+      margin: 0;
     }
 
     /* ==========================================================================
@@ -1354,7 +1581,7 @@ function generateEraHtml(eraKey, unitData) {
     }
 
     .milestone-date-badge {
-      width: 20mm;
+      width: 25mm;
       flex-shrink: 0;
       font-family: 'Inter', sans-serif;
       font-size: 7.4pt;
@@ -1362,6 +1589,7 @@ function generateEraHtml(eraKey, unitData) {
       color: #1e3a8a;
       text-align: right;
       padding-top: 1px;
+      white-space: nowrap;
     }
 
     .milestone-connector {
@@ -1424,7 +1652,7 @@ function generateEraHtml(eraKey, unitData) {
        BACK COVER: MASTER KNOWLEDGE RETRIEVAL QUIZ
        ========================================================================== */
     .quiz-page {
-      padding: 0;
+      padding: 12mm 14mm 12mm 14mm;
     }
 
     .quiz-masthead {
@@ -1467,7 +1695,7 @@ function generateEraHtml(eraKey, unitData) {
       border-radius: 3px;
       padding: 3.5px 8px;
       font-family: 'Inter', sans-serif;
-      font-size: 6.4pt;
+      font-size: 7.6pt;
       line-height: 1.25;
       color: #334155;
       margin-bottom: 6px;
@@ -1527,18 +1755,18 @@ function generateEraHtml(eraKey, unitData) {
       padding: 0;
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
+      justify-content: flex-start;
       flex: 1;
-      gap: 2px;
+      gap: 4px;
     }
 
     .quiz-card-list li {
       display: flex;
       align-items: flex-start;
-      gap: 3px;
+      gap: 4px;
       font-family: 'Lora', Georgia, serif;
-      font-size: 6.6pt;
-      line-height: 1.22;
+      font-size: 7.4pt;
+      line-height: 1.26;
       color: #1e293b;
     }
 
@@ -1547,11 +1775,18 @@ function generateEraHtml(eraKey, unitData) {
       font-weight: 800;
       color: #0f172a;
       flex-shrink: 0;
-      min-width: 12px;
+      min-width: 14px;
     }
 
     .q-txt {
       flex: 1;
+    }
+
+    @media print {
+      .page:last-of-type {
+        page-break-after: avoid !important;
+        break-after: avoid !important;
+      }
     }
   </style>
 </head>
@@ -1584,7 +1819,7 @@ function generateEraHtml(eraKey, unitData) {
         </div>
 
         <div class="cover-synopsis-card">
-          <div>
+          <div class="cover-synopsis-body">
             <div class="blurb-header">HISTORICAL OVERVIEW &bull; ${eraMeta.period}</div>
             <div class="cover-synopsis-quote">
               <p>${synopsisData.p1}</p>
@@ -1656,27 +1891,161 @@ function generateEraHtml(eraKey, unitData) {
   <script>
     // Client-side auto-fit engines
 
+    function autoFitCoverPage() {
+      const cover = document.querySelector('.cover-page');
+      if (!cover) return;
+      const synCard = cover.querySelector('.cover-synopsis-card');
+      const synBody = cover.querySelector('.cover-synopsis-body');
+      const synQuote = cover.querySelector('.cover-synopsis-quote');
+      const synPs = synQuote ? Array.from(synQuote.querySelectorAll('p')) : [];
+      const synFtr = cover.querySelector('.cover-overview-footer');
+      if (synCard && synBody && synQuote && synFtr && synPs.length) {
+        const applySyn = (pt, lh, mb) => {
+          synQuote.style.fontSize = pt.toFixed(2) + 'pt';
+          synQuote.style.lineHeight = lh.toFixed(2);
+          synPs.forEach((p, idx) => {
+            p.style.marginBottom = idx < synPs.length - 1 ? mb.toFixed(1) + 'px' : '0px';
+          });
+        };
+        let best = null;
+        for (let step = 0; step <= 22; step++) {
+          const t = step / 22;
+          const pt = 7.55 + t * 1.65;
+          const lh = 1.24 + t * 0.12;
+          const mb = 3.0 + t * 2.0;
+          applySyn(pt, lh, mb);
+          const fTop = synFtr.getBoundingClientRect().top;
+          const lastPBottom = synPs[synPs.length - 1].getBoundingClientRect().bottom;
+          if (
+            synCard.scrollHeight <= synCard.clientHeight &&
+            synBody.scrollHeight <= synBody.clientHeight &&
+            fTop - lastPBottom >= 10
+          ) {
+            best = { pt, lh, mb };
+          }
+        }
+        if (best) {
+          applySyn(best.pt, best.lh, best.mb);
+        } else {
+          applySyn(7.55, 1.20, 2.5);
+        }
+      }
+    }
+
+    function autoFitSpinePage() {
+      const spinePage = document.querySelector('.spine-page');
+      if (!spinePage) return;
+      const list = spinePage.querySelector('.spine-list');
+      const footer = spinePage.querySelector('.page-footer');
+      const items = Array.from(spinePage.querySelectorAll('.milestone-item'));
+      const titles = Array.from(spinePage.querySelectorAll('.milestone-title'));
+      const descs = Array.from(spinePage.querySelectorAll('.milestone-desc'));
+      const badges = Array.from(spinePage.querySelectorAll('.milestone-date-badge'));
+      const contents = Array.from(spinePage.querySelectorAll('.milestone-content'));
+      if (!list || !footer || !items.length) return;
+
+      let best = null;
+      for (let step = 0; step <= 30; step++) {
+        const t = step / 30;
+        const tFs = +(8.2 + t * 1.8).toFixed(2);
+        const dFs = +(7.4 + t * 1.8).toFixed(2);
+        const dLh = +(1.26 + t * 0.14).toFixed(2);
+        const bFs = +(7.4 + t * 1.4).toFixed(2);
+        const padV = +(3.5 + t * 4.0).toFixed(1);
+        const gap = +(5.0 + t * 6.0).toFixed(1);
+
+        list.style.gap = gap + 'px';
+        titles.forEach(el => { el.style.fontSize = tFs + 'pt'; });
+        descs.forEach(el => { el.style.fontSize = dFs + 'pt'; el.style.lineHeight = dLh; });
+        badges.forEach(el => { el.style.fontSize = bFs + 'pt'; });
+        contents.forEach(el => { el.style.padding = padV + 'px 9px'; });
+
+        const fTop = footer.getBoundingClientRect().top;
+        const lastBottom = items[items.length - 1].getBoundingClientRect().bottom;
+        const clr = fTop - lastBottom;
+        if (spinePage.scrollHeight <= spinePage.clientHeight + 1 && clr >= 10) {
+          best = { tFs, dFs, dLh, bFs, padV, gap };
+        }
+      }
+      if (best) {
+        list.style.gap = best.gap + 'px';
+        titles.forEach(el => { el.style.fontSize = best.tFs + 'pt'; });
+        descs.forEach(el => { el.style.fontSize = best.dFs + 'pt'; el.style.lineHeight = best.dLh; });
+        badges.forEach(el => { el.style.fontSize = best.bFs + 'pt'; });
+        contents.forEach(el => { el.style.padding = best.padV + 'px 9px'; });
+      }
+    }
+
+    function autoFitAtlasPage() {
+      const atlasPage = document.querySelector('.atlas-page');
+      if (!atlasPage) return;
+      const main = atlasPage.querySelector('.atlas-main');
+      const footer = atlasPage.querySelector('.page-footer');
+      const frames = Array.from(atlasPage.querySelectorAll('.atlas-img-frame'));
+      const caps = Array.from(atlasPage.querySelectorAll('.atlas-caption'));
+      const fpGrid = atlasPage.querySelector('.flashpoints-grid');
+      const fpCards = Array.from(atlasPage.querySelectorAll('.fp-card'));
+      const fpTitles = Array.from(atlasPage.querySelectorAll('.fp-title'));
+      const fpBodies = Array.from(atlasPage.querySelectorAll('.fp-body'));
+      if (!main || !footer || !frames.length || !fpCards.length) return;
+
+      let best = null;
+      for (let step = 0; step <= 40; step++) {
+        const t = step / 40;
+        const imgMm = +(66 + t * 42).toFixed(1);
+        const capFs = +(7.4 + t * 1.4).toFixed(2);
+        const fpT = +(8.6 + t * 2.4).toFixed(2);
+        const fpB = +(8.2 + t * 2.4).toFixed(2);
+        const fpLh = +(1.36 + t * 0.18).toFixed(2);
+        const padV = +(7 + t * 9).toFixed(1);
+        const gap = +(8 + t * 10).toFixed(1);
+
+        main.style.gap = gap + 'px';
+        if (fpGrid) fpGrid.style.gap = gap + 'px';
+        frames.forEach(f => { f.style.height = imgMm + 'mm'; });
+        caps.forEach(c => { c.style.fontSize = capFs + 'pt'; });
+        fpCards.forEach(c => { c.style.padding = padV + 'px 12px'; });
+        fpTitles.forEach(el => { el.style.fontSize = fpT + 'pt'; });
+        fpBodies.forEach(el => { el.style.fontSize = fpB + 'pt'; el.style.lineHeight = fpLh; });
+
+        const fTop = footer.getBoundingClientRect().top;
+        const lastCard = fpCards[fpCards.length - 1];
+        const clr = fTop - lastCard.getBoundingClientRect().bottom;
+        if (atlasPage.scrollHeight <= atlasPage.clientHeight + 1 && clr >= 12) {
+          best = { imgMm, capFs, fpT, fpB, fpLh, padV, gap };
+        }
+      }
+      if (best) {
+        main.style.gap = best.gap + 'px';
+        if (fpGrid) fpGrid.style.gap = best.gap + 'px';
+        frames.forEach(f => { f.style.height = best.imgMm + 'mm'; });
+        caps.forEach(c => { c.style.fontSize = best.capFs + 'pt'; });
+        fpCards.forEach(c => { c.style.padding = best.padV + 'px 12px'; });
+        fpTitles.forEach(el => { el.style.fontSize = best.fpT + 'pt'; });
+        fpBodies.forEach(el => { el.style.fontSize = best.fpB + 'pt'; el.style.lineHeight = best.fpLh; });
+      }
+    }
+
     function autoFitSpreadTypography() {
       document.querySelectorAll('.spread-page').forEach(page => {
         const body = page.querySelector('.spread-body');
         const cols = page.querySelector('.prose-columns');
         const footer = page.querySelector('.page-footer');
+        const bridge = page.querySelector('.verso-bridge');
         if (!body || !cols || !footer) return;
 
         const paras = Array.from(body.querySelectorAll('.prose-p'));
         const blocks = Array.from(body.querySelectorAll('.block-section'));
+        const headers = Array.from(body.querySelectorAll('.block-header'));
         const qBoxes = Array.from(body.querySelectorAll('.block-workbook-question'));
+        const qTexts = Array.from(body.querySelectorAll('.block-workbook-question .bwq-text'));
         if (!paras.length) return;
 
         const isRecto = page.classList.contains('recto-page');
 
         const getClearance = () => {
-          const fTop = footer.getBoundingClientRect().top;
-          let maxBottom = 0;
-          if (cols) {
-            const cBottom = cols.getBoundingClientRect().bottom;
-            if (cBottom > maxBottom) maxBottom = cBottom;
-          }
+          const boundTop = bridge ? bridge.getBoundingClientRect().top : footer.getBoundingClientRect().top;
+          let maxBottom = cols.getBoundingClientRect().bottom;
           const allElements = body.querySelectorAll('.prose-p, .block-header, .block-section, .block-workbook-question');
           allElements.forEach(el => {
             const rects = el.getClientRects();
@@ -1684,77 +2053,80 @@ function generateEraHtml(eraKey, unitData) {
               if (rects[i].bottom > maxBottom) maxBottom = rects[i].bottom;
             }
           });
-          return fTop - maxBottom;
+          return boundTop - maxBottom;
         };
 
-        const MIN_CLEARANCE = 55;
-
-        const checkOverflow = () => {
-          const clearance = getClearance();
-          const pageOver = page.scrollHeight > page.clientHeight;
-          const colOver = cols.scrollWidth > cols.clientWidth + 2;
-          return (clearance < MIN_CLEARANCE) || pageOver || colOver;
-        };
-
-        let currentFs = parseFloat(window.getComputedStyle(paras[0]).fontSize) * 0.75;
-        let currentLh = parseFloat(window.getComputedStyle(paras[0]).lineHeight) / (currentFs * (96/72));
-        if (isNaN(currentLh) || currentLh < 1.2) currentLh = isRecto ? 1.38 : 1.50;
-        let currentMb = parseFloat(window.getComputedStyle(paras[0]).marginBottom) || (isRecto ? 3.5 : 6.0);
-        let attempts = 0;
-
-        // Downward scaling until safe clearance (>= 55px) and zero overflow
-        while (checkOverflow() && attempts < 40 && currentFs > 8.4) {
-          currentFs -= 0.10;
-          currentLh = Math.max(1.28, currentLh - 0.010);
-          currentMb = Math.max(1.8, currentMb - 0.15);
+        const applyParams = (pt, lh, pMb, sMb, hFs, qFs) => {
           paras.forEach(p => {
-            p.style.fontSize = currentFs.toFixed(2) + 'pt';
-            p.style.lineHeight = currentLh.toFixed(2);
-            p.style.marginBottom = currentMb.toFixed(1) + 'px';
+            p.style.fontSize = pt.toFixed(2) + 'pt';
+            p.style.lineHeight = lh.toFixed(2);
+            p.style.marginBottom = p.nextElementSibling ? pMb.toFixed(1) + 'px' : '0px';
           });
-          blocks.forEach(b => {
-            b.style.marginBottom = Math.max(2.0, currentMb * 0.9).toFixed(1) + 'px';
+          blocks.forEach((b, idx) => {
+            b.style.marginBottom = idx < blocks.length - 1 ? sMb.toFixed(1) + 'px' : '0px';
+          });
+          headers.forEach(h => {
+            h.style.fontSize = hFs.toFixed(2) + 'pt';
+          });
+          qTexts.forEach(qt => {
+            qt.style.fontSize = qFs.toFixed(2) + 'pt';
           });
           qBoxes.forEach(q => {
-            q.style.margin = '1px 0 2px 0';
-            q.style.padding = '1px 4px';
+            q.style.padding = isRecto ? '3px 6.5px' : '3.5px 7px';
+            q.style.margin = isRecto ? '2px 0 5px 0' : '2.5px 0 6px 0';
           });
-          attempts++;
+        };
+
+        const minPt = isRecto ? 10.5 : 11.0;
+        const maxPt = isRecto ? 14.2 : 14.4;
+        let best = null;
+
+        for (let pt = minPt; pt <= maxPt + 0.001; pt += 0.05) {
+          const t = (pt - minPt) / Math.max(0.5, maxPt - minPt);
+          const lh = isRecto ? 1.46 + t * 0.28 : 1.54 + t * 0.28;
+          const pMb = isRecto ? 5.0 + t * 8.0 : 6.0 + t * 9.0;
+          const sMb = isRecto ? 8.0 + t * 12.0 : 10.0 + t * 14.0;
+          const hFs = isRecto ? 9.0 + t * 1.6 : 9.4 + t * 1.6;
+          const qFs = isRecto ? 8.2 + t * 1.2 : 8.4 + t * 1.2;
+          applyParams(pt, lh, pMb, sMb, hFs, qFs);
+
+          const clr = getClearance();
+          const pageOver = page.scrollHeight > page.clientHeight + 1;
+          const colOver = cols.scrollWidth > cols.clientWidth + 2;
+          if (!pageOver && !colOver && clr >= 10) {
+            best = { pt, lh, pMb, sMb, hFs, qFs, clr };
+          }
         }
 
-        // Upward scaling: ONLY on Verso, ONLY if clearance > 90px, capped at 11.2pt
-        if (!isRecto && getClearance() > 90 && !checkOverflow()) {
-          let testSize = currentFs;
-          let testLine = currentLh;
-          let testMb = currentMb;
-          let upAttempts = 0;
-          while (testSize < 11.2 && upAttempts < 15) {
-            testSize += 0.08;
-            testLine = Math.min(1.52, testLine + 0.008);
-            testMb = Math.min(6.5, testMb + 0.15);
-            paras.forEach(p => {
-              p.style.fontSize = testSize.toFixed(2) + 'pt';
-              p.style.lineHeight = testLine.toFixed(2);
-              p.style.marginBottom = testMb.toFixed(1) + 'px';
-            });
-            blocks.forEach(b => {
-              b.style.marginBottom = Math.max(2.5, testMb * 0.9).toFixed(1) + 'px';
-            });
-            if (checkOverflow()) {
-              testSize -= 0.08;
-              testLine -= 0.008;
-              testMb -= 0.15;
-              paras.forEach(p => {
-                p.style.fontSize = testSize.toFixed(2) + 'pt';
-                p.style.lineHeight = testLine.toFixed(2);
-                p.style.marginBottom = testMb.toFixed(1) + 'px';
-              });
-              blocks.forEach(b => {
-                b.style.marginBottom = Math.max(2.5, testMb * 0.9).toFixed(1) + 'px';
-              });
+        if (best) {
+          // Micro-tune line-height and block spacing if 1-line wrap cliff left > 23px gap
+          let cur = { ...best };
+          for (let step = 0; step < 16 && cur.clr > 23; step++) {
+            const next = {
+              ...cur,
+              lh: Math.min(1.88, cur.lh + 0.015),
+              pMb: Math.min(18, cur.pMb + 0.8),
+              sMb: Math.min(30, cur.sMb + 2.0),
+            };
+            applyParams(next.pt, next.lh, next.pMb, next.sMb, next.hFs, next.qFs);
+            const clr = getClearance();
+            const pageOver = page.scrollHeight > page.clientHeight + 1;
+            const colOver = cols.scrollWidth > cols.clientWidth + 2;
+            if (!pageOver && !colOver && clr >= 10) {
+              cur = { ...next, clr };
+            } else {
               break;
             }
-            upAttempts++;
+          }
+          applyParams(cur.pt, cur.lh, cur.pMb, cur.sMb, cur.hFs, cur.qFs);
+        } else {
+          // Emergency downward fallback only if even minPt overflows
+          for (let pt = minPt - 0.1; pt >= 9.4; pt -= 0.1) {
+            applyParams(pt, 1.38, 3.5, 5.5, 8.6, 7.8);
+            const clr = getClearance();
+            if (page.scrollHeight <= page.clientHeight + 1 && cols.scrollWidth <= cols.clientWidth + 2 && clr >= 12) {
+              break;
+            }
           }
         }
       });
@@ -1763,26 +2135,62 @@ function generateEraHtml(eraKey, unitData) {
     function autoFitQuizPage() {
       const quizPage = document.querySelector('.quiz-page');
       if (!quizPage) return;
+      const footer = quizPage.querySelector('.page-footer');
+      const grid = quizPage.querySelector('.quiz-grid');
+      const lists = Array.from(quizPage.querySelectorAll('.quiz-card-list'));
       const items = Array.from(quizPage.querySelectorAll('.quiz-card-list li'));
       const cards = Array.from(quizPage.querySelectorAll('.quiz-card'));
-      let fs = 6.6;
-      let lh = 1.22;
-      let attempts = 0;
-      while (quizPage.scrollHeight > quizPage.clientHeight && attempts < 14 && fs > 5.8) {
-        fs -= 0.08;
-        lh = Math.max(1.14, lh - 0.01);
+      const topics = Array.from(quizPage.querySelectorAll('.quiz-card-topic'));
+      const locs = Array.from(quizPage.querySelectorAll('.quiz-card-loc'));
+      if (!footer || !grid || !cards.length || !items.length) return;
+
+      const applyQuizParams = (p) => {
+        grid.style.gap = p.gridGap.toFixed(1) + 'px';
+        lists.forEach(ul => { ul.style.gap = p.liGap.toFixed(1) + 'px'; });
         items.forEach(li => {
-          li.style.fontSize = fs.toFixed(2) + 'pt';
-          li.style.lineHeight = lh.toFixed(2);
+          li.style.fontSize = p.fs.toFixed(2) + 'pt';
+          li.style.lineHeight = p.lh.toFixed(2);
         });
-        cards.forEach(c => {
-          c.style.padding = '3.5px 6px';
-        });
-        attempts++;
+        cards.forEach(c => { c.style.padding = p.padV.toFixed(1) + 'px 8px'; });
+        topics.forEach(el => { el.style.fontSize = p.topicFs.toFixed(2) + 'pt'; });
+        locs.forEach(el => { el.style.fontSize = p.locFs.toFixed(2) + 'pt'; });
+      };
+
+      grid.style.flex = '0 0 auto';
+      let best = null;
+      for (let fs = 7.55; fs <= 10.4; fs += 0.05) {
+        const t = (fs - 7.55) / (10.4 - 7.55);
+        const params = {
+          fs,
+          lh: 1.20 + t * 0.22,
+          liGap: 1.8 + t * 4.2,
+          padV: 4.0 + t * 5.0,
+          gridGap: 5.0 + t * 4.0,
+          topicFs: 7.6 + t * 1.6,
+          locFs: 6.4 + t * 1.1,
+        };
+        applyQuizParams(params);
+
+        const fTop = footer.getBoundingClientRect().top;
+        const maxCardBottom = Math.max(...cards.map(c => c.getBoundingClientRect().bottom));
+        const anyCardClipped = cards.some(c => c.scrollHeight > c.clientHeight + 1);
+        if (quizPage.scrollHeight <= quizPage.clientHeight + 1 && !anyCardClipped && fTop - maxCardBottom >= 6) {
+          best = params;
+        }
       }
+
+      if (best) {
+        applyQuizParams(best);
+      } else {
+        applyQuizParams({ fs: 7.55, lh: 1.18, liGap: 1.5, padV: 3.5, gridGap: 4.5, topicFs: 7.5, locFs: 6.2 });
+      }
+      grid.style.flex = '1';
     }
 
     window.addEventListener('load', () => {
+      autoFitCoverPage();
+      autoFitSpinePage();
+      autoFitAtlasPage();
       autoFitSpreadTypography();
       autoFitQuizPage();
     });
@@ -1827,15 +2235,27 @@ async function renderEra(eraKey, unitData, browser) {
   await page.setViewport({ width: 794, height: 1123, deviceScaleFactor: 2 });
   await page.emulateMediaType('print');
   await page.setContent(html, { waitUntil: 'domcontentloaded', timeout: 60000 });
+
+  // Inject self-hosted fonts via local file:// URLs for Puppeteer rendering only
+  const fontsCssPath = path.join(ROOT_DIR, 'public', 'fonts', 'editorial-fonts.css');
+  if (fs.existsSync(fontsCssPath)) {
+    const fontsDirUrl = 'file:///' + path.join(ROOT_DIR, 'public', 'fonts').replace(/\\/g, '/') + '/';
+    const localFontsCss = fs.readFileSync(fontsCssPath, 'utf8').replace(/url\(\/fonts\//g, `url(${fontsDirUrl}`);
+    await page.addStyleTag({ content: localFontsCss });
+  }
+
   try {
     await Promise.race([
       page.evaluateHandle('document.fonts.ready'),
-      new Promise((r) => setTimeout(r, 2000)),
+      new Promise((r) => setTimeout(r, 3000)),
     ]);
   } catch (e) {}
 
   // Evaluate auto-fit engines
   await page.evaluate(() => {
+    if (typeof autoFitCoverPage === 'function') autoFitCoverPage();
+    if (typeof autoFitSpinePage === 'function') autoFitSpinePage();
+    if (typeof autoFitAtlasPage === 'function') autoFitAtlasPage();
     if (typeof autoFitSpreadTypography === 'function') autoFitSpreadTypography();
     if (typeof autoFitQuizPage === 'function') autoFitQuizPage();
   });
@@ -1844,6 +2264,9 @@ async function renderEra(eraKey, unitData, browser) {
   // Run reprographic space audit
   const auditReport = await auditPageBudget(page);
   printSpaceAuditReport(auditReport);
+  if (auditReport.hasErrors) {
+    throw new Error(`Page budget audit failed with errors for ${eraKey}`);
+  }
 
   // Compile PDF (Canonical single-PDF standard)
   const canonicalPdfPath = path.join(
@@ -1865,8 +2288,60 @@ async function renderEra(eraKey, unitData, browser) {
     },
   });
 
+  // Sync *_PUBLISHER.pdf mirror if present
+  const publisherPdfPath = canonicalPdfPath.replace(/\.pdf$/, '_PUBLISHER.pdf');
+  if (fs.existsSync(publisherPdfPath)) {
+    fs.copyFileSync(canonicalPdfPath, publisherPdfPath);
+  }
+
+  // Verify exact physical page count & 100% verbatim block sync via pdf-parse
+  const expectedPages = eraKey === 'western_front' ? 16 : 12;
+  const pdfBuf = fs.readFileSync(canonicalPdfPath);
+  const parsedPdf = await pdfParse(pdfBuf);
+  if (parsedPdf.numpages !== expectedPages) {
+    throw new Error(
+      `PDF page count mismatch for ${eraKey}: expected ${expectedPages}, got ${parsedPdf.numpages}`,
+    );
+  }
+
+  const normStr = (s) =>
+    String(s || '')
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .replace(/æ/gi, 'ae')
+      .replace(/œ/gi, 'oe')
+      .replace(/ø/gi, 'o')
+      .replace(/ß/g, 'ss')
+      .replace(/[^a-zA-Z0-9]/g, '')
+      .toLowerCase();
+
+  const normPdf = normStr(parsedPdf.text);
+  const eraLessons = unitData.lessons.slice(eraMeta.lessonStart, eraMeta.lessonStart + eraMeta.lessonCount);
+  let matchedBlocks = 0;
+  let totalBlocks = 0;
+  eraLessons.forEach((l) => {
+    (l.narrative_blocks || []).forEach((b) => {
+      totalBlocks++;
+      const cleanTxt = normStr(
+        cleanProse(b.text || b.content || '')
+          .replace(/<[^>]+>/g, ' ')
+          .replace(/\*\*|\*/g, ''),
+      );
+      const headProbe = cleanTxt.slice(0, 40);
+      const tailProbe = cleanTxt.slice(-40);
+      if (headProbe && tailProbe && normPdf.includes(headProbe) && normPdf.includes(tailProbe)) {
+        matchedBlocks++;
+      }
+    });
+  });
+
   const pdfStats = fs.statSync(canonicalPdfPath);
-  console.log(`[PDF] Generated: ${canonicalPdfPath} (${(pdfStats.size / 1024).toFixed(1)} KB)`);
+  console.log(
+    `[PDF] Generated: ${canonicalPdfPath} (${(pdfStats.size / 1024).toFixed(1)} KB) | Pages: ${parsedPdf.numpages}/${expectedPages} | Verbatim Blocks: ${matchedBlocks}/${totalBlocks}`,
+  );
+  if (matchedBlocks !== totalBlocks) {
+    throw new Error(`Verbatim block mismatch for ${eraKey}: ${matchedBlocks}/${totalBlocks}`);
+  }
 
   await page.close();
   return { eraKey, pdfPath: canonicalPdfPath, auditReport };

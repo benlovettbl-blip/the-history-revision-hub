@@ -819,41 +819,62 @@ const MEDICINE_ERAS = {
       {
         year: 'Oct–Nov 1914',
         event:
-          'First Battle of Ypres; British establish the Ypres Salient; trench system solidifies.',
+          'First Battle of Ypres & Ypres Salient: British troops hold the exposed salient bulge under German artillery observation from surrounding ridges.',
+      },
+      {
+        year: 'Winter 1914–15',
+        event:
+          'Trench Foot, Whale Oil & Buddy Inspections: Flooded trenches trigger widespread trench foot until battalions enforce dry socks, whale oil rubs, and duckboards.',
       },
       {
         year: 'Apr–May 1915',
-        event: 'Second Battle of Ypres; German army deploys chlorine gas for the first time.',
+        event:
+          'Second Battle of Ypres & Chlorine Gas Attacks: German troops release chlorine gas cylinders for the first time, prompting urgent emergency respirators.',
+      },
+      {
+        year: '1915',
+        event:
+          'Wound Debridement & Carrel-Dakin Irrigation: Surgeons cut away dead tissue infected by manured soil and flush deep ragged wounds with sterilised sodium hypochlorite.',
+      },
+      {
+        year: 'Late 1915–16',
+        event:
+          'Brodie Steel Helmet & Small Box Respirator: Mass-issued steel helmets curb shrapnel head injuries while improved gas masks counter phosgene and mustard gas.',
       },
       {
         year: 'Dec 1915',
         event:
-          'Thomas Splint introduced on Western Front, slashing broken-femur death rates from 80% to 20%.',
+          'Thomas Splint Cuts Broken-Thigh-Bone Deaths: Rigid leg traction stops jagged bones tearing arteries in transit, slashing mortality from 80% to 20%.',
+      },
+      {
+        year: '1915–1916',
+        event:
+          'Mobile X-Ray Vans Near the Frontline: Portable X-ray units at Casualty Clearing Stations locate embedded shrapnel without blind metal probing.',
       },
       {
         year: 'Jul–Nov 1916',
         event:
-          'Battle of the Somme; 57,000 British casualties on Day 1; CCS triage tested to extremes.',
+          'Battle of the Somme & CCS Surgical Triage: 57,000 British casualties on Day 1 test the evacuation chain and expand Casualty Clearing Stations near railheads.',
       },
       {
         year: 'Apr–May 1917',
         event:
-          "Battle of Arras; British utilize subterranean limestone quarries (Thompson's Cave 700-bed hospital).",
+          "Battle of Arras & Thompson's Cave Hospital: Engineers link chalk tunnels into a bombproof 700-bed underground hospital with electric light and operating theatres.",
       },
       {
         year: 'Jul–Nov 1917',
         event:
-          'Third Battle of Ypres (Passchendaele); liquid mud neutralizes motor ambulances; stretcher relay teams.',
+          'Third Battle of Ypres (Passchendaele) Mud: Liquid shell-crater mud stalls motor ambulances, forcing six- to eight-man stretcher relay teams.',
       },
       {
         year: 'Nov 1917',
         event:
-          "Battle of Cambrai; Oswald Hope Robertson establishes world's first mobile blood bank with sodium citrate.",
+          'Battle of Cambrai & Mobile Blood Bank: Captain Oswald Robertson stores citrated Group O blood with glucose on ice, launching pre-collected transfusion depots.',
       },
       {
         year: '1917–1918',
         event:
-          "Harold Gillies pioneers facial reconstructive plastic surgery at Queen's Hospital in Sidcup.",
+          "Harvey Cushing & Harold Gillies's Specialist Surgery: Cushing lowers brain-wound deaths with magnets and local anaesthetic while Gillies rebuilds faces at Sidcup.",
       },
     ],
     keyFigures: [
