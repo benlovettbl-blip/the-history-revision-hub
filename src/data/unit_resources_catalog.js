@@ -1200,6 +1200,8 @@ export const UNIT_RESOURCES_CATALOG = {
       htmlUrl: '/units/water_and_sanitation/pupil_workbook.html',
       pdfUrl: '/pdfs/water_and_sanitation_pupil_workbook.pdf',
       downloadName: 'KS3_Water_and_Sanitation_Pupil_Workbook.pdf',
+      markSchemeHtmlUrl: '/units/water_and_sanitation/workbook_markscheme.html',
+      markSchemePdfUrl: '/pdfs/water_and_sanitation_pupil_workbook_markscheme.pdf',
       printSpec: PRINT_SPEC_A3,
     },
     retrieval: {
@@ -1271,6 +1273,8 @@ export const UNIT_RESOURCES_CATALOG = {
       htmlUrl: '/units/medieval_england/pupil_workbook.html',
       pdfUrl: '/pdfs/medieval_england_pupil_workbook.pdf',
       downloadName: 'KS3_Medieval_England_Pupil_Workbook.pdf',
+      markSchemeHtmlUrl: '/units/medieval_england/workbook_markscheme.html',
+      markSchemePdfUrl: '/pdfs/medieval_england_pupil_workbook_markscheme.pdf',
       printSpec: PRINT_SPEC_A3,
     },
     retrieval: {
@@ -1342,6 +1346,8 @@ export const UNIT_RESOURCES_CATALOG = {
       htmlUrl: '/units/monarchy_religion_power/pupil_workbook.html',
       pdfUrl: '/pdfs/monarchy_religion_power_pupil_workbook.pdf',
       downloadName: 'KS3_Crown_Church_Parliament_Pupil_Workbook.pdf',
+      markSchemeHtmlUrl: '/units/monarchy_religion_power/workbook_markscheme.html',
+      markSchemePdfUrl: '/pdfs/monarchy_religion_power_pupil_workbook_markscheme.pdf',
       printSpec: PRINT_SPEC_A3,
     },
     retrieval: {
@@ -1413,6 +1419,8 @@ export const UNIT_RESOURCES_CATALOG = {
       htmlUrl: '/units/first_british_empire/pupil_workbook.html',
       pdfUrl: '/pdfs/first_british_empire_pupil_workbook.pdf',
       downloadName: 'KS3_First_British_Empire_Pupil_Workbook.pdf',
+      markSchemeHtmlUrl: '/units/first_british_empire/workbook_markscheme.html',
+      markSchemePdfUrl: '/pdfs/first_british_empire_pupil_workbook_markscheme.pdf',
       printSpec: PRINT_SPEC_A3,
     },
     retrieval: {
@@ -1484,6 +1492,8 @@ export const UNIT_RESOURCES_CATALOG = {
       htmlUrl: '/units/industrialisation_and_empire/pupil_workbook.html',
       pdfUrl: '/pdfs/industrialisation_and_empire_pupil_workbook.pdf',
       downloadName: 'KS3_Industrialisation_Pupil_Workbook.pdf',
+      markSchemeHtmlUrl: '/units/industrialisation_and_empire/workbook_markscheme.html',
+      markSchemePdfUrl: '/pdfs/industrialisation_and_empire_pupil_workbook_markscheme.pdf',
       printSpec: PRINT_SPEC_A3,
     },
     retrieval: {
@@ -1555,6 +1565,8 @@ export const UNIT_RESOURCES_CATALOG = {
       htmlUrl: '/units/second_british_empire/pupil_workbook.html',
       pdfUrl: '/pdfs/second_british_empire_pupil_workbook.pdf',
       downloadName: 'KS3_Second_British_Empire_Pupil_Workbook.pdf',
+      markSchemeHtmlUrl: '/units/second_british_empire/workbook_markscheme.html',
+      markSchemePdfUrl: '/pdfs/second_british_empire_pupil_workbook_markscheme.pdf',
       printSpec: PRINT_SPEC_A3,
     },
     retrieval: {
@@ -1626,6 +1638,8 @@ export const UNIT_RESOURCES_CATALOG = {
       htmlUrl: '/units/australia/pupil_workbook.html',
       pdfUrl: '/pdfs/australia_pupil_workbook.pdf',
       downloadName: 'KS3_Australia_Pupil_Workbook.pdf',
+      markSchemeHtmlUrl: '/units/australia/workbook_markscheme.html',
+      markSchemePdfUrl: '/pdfs/australia_pupil_workbook_markscheme.pdf',
       printSpec: PRINT_SPEC_A3,
     },
     retrieval: {
@@ -1697,6 +1711,8 @@ export const UNIT_RESOURCES_CATALOG = {
       htmlUrl: '/units/great_war/pupil_workbook.html',
       pdfUrl: '/pdfs/great_war_pupil_workbook.pdf',
       downloadName: 'KS3_Causes_of_Great_War_Pupil_Workbook.pdf',
+      markSchemeHtmlUrl: '/units/great_war/workbook_markscheme.html',
+      markSchemePdfUrl: '/pdfs/great_war_pupil_workbook_markscheme.pdf',
       printSpec: PRINT_SPEC_A3,
     },
     retrieval: {
@@ -1768,6 +1784,8 @@ export const UNIT_RESOURCES_CATALOG = {
       htmlUrl: '/units/great_war_part2/pupil_workbook.html',
       pdfUrl: '/pdfs/great_war_part2_pupil_workbook.pdf',
       downloadName: 'KS3_Course_of_Great_War_Pupil_Workbook.pdf',
+      markSchemeHtmlUrl: '/units/great_war_part2/workbook_markscheme.html',
+      markSchemePdfUrl: '/pdfs/great_war_part2_pupil_workbook_markscheme.pdf',
       printSpec: PRINT_SPEC_A3,
       editions: [
         {
@@ -1859,6 +1877,8 @@ export const UNIT_RESOURCES_CATALOG = {
       htmlUrl: '/units/the_shoah/pupil_workbook.html',
       pdfUrl: '/pdfs/the_shoah_pupil_workbook.pdf',
       downloadName: 'KS3_The_Shoah_Pupil_Workbook.pdf',
+      markSchemeHtmlUrl: '/units/the_shoah/workbook_markscheme.html',
+      markSchemePdfUrl: '/pdfs/the_shoah_pupil_workbook_markscheme.pdf',
       printSpec: PRINT_SPEC_A3,
     },
     retrieval: {
@@ -1930,6 +1950,8 @@ export const UNIT_RESOURCES_CATALOG = {
       htmlUrl: '/units/post_war_britain/pupil_workbook.html',
       pdfUrl: '/pdfs/post_war_britain_pupil_workbook.pdf',
       downloadName: 'KS3_Post_War_Britain_Pupil_Workbook.pdf',
+      markSchemeHtmlUrl: '/units/post_war_britain/workbook_markscheme.html',
+      markSchemePdfUrl: '/pdfs/post_war_britain_pupil_workbook_markscheme.pdf',
       printSpec: PRINT_SPEC_A3,
     },
     retrieval: {
@@ -2001,6 +2023,8 @@ export const UNIT_RESOURCES_CATALOG = {
       htmlUrl: '/units/cold_war/pupil_workbook.html',
       pdfUrl: '/pdfs/cold_war_pupil_workbook.pdf',
       downloadName: 'Cold_War_Pupil_Workbook.pdf',
+      markSchemeHtmlUrl: '/units/cold_war/workbook_markscheme.html',
+      markSchemePdfUrl: '/pdfs/cold_war_pupil_workbook_markscheme.pdf',
       printSpec: PRINT_SPEC_A3,
     },
     retrieval: {

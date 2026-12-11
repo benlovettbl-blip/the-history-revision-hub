@@ -1,0 +1,998 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teacher Copy — KS3: The Shoah</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+    * { box-sizing: border-box; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+    body { margin: 0 auto; padding: 22px; background: #f8fafc; color: #0f172a; max-width: 940px; }
+    .banner { background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%); color: #ffffff; padding: 20px 24px; border-radius: 10px; margin-bottom: 18px; }
+    .q-card { background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 16px 18px; margin-bottom: 16px; }
+    .page-pill-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
+    .page-pill { background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; padding: 3px 9px; border-radius: 4px; }
+    .spec-pill { background: #f1f5f9; color: #334155; border: 1px solid #cbd5e1; font-size: 0.72rem; font-weight: 700; padding: 2px 8px; border-radius: 4px; }
+    .q-title { font-weight: 800; font-size: 1.08rem; color: #0f172a; margin-bottom: 5px; }
+    .sub-q-block { border-top: 1px solid #e2e8f0; padding-top: 10px; margin-top: 10px; }
+    .sub-q-header { display: flex; justify-content: space-between; align-items: center; font-size: 0.80rem; font-weight: 800; color: #1e293b; text-transform: uppercase; margin-bottom: 4px; gap: 8px; flex-wrap: wrap; }
+    .tariff-chip { background: #f8fafc; color: #1e293b; border: 1px solid #cbd5e1; padding: 1px 7px; border-radius: 4px; font-size: 0.71rem; font-weight: 700; text-transform: none; }
+    .stem-line { font-weight: 700; font-size: 0.90rem; color: #0f172a; margin-bottom: 7px; line-height: 1.40; }
+    .clue-box { background: #fffbeb; border-left: 4px solid #b45309; padding: 8px 11px; border-radius: 4px; font-size: 0.80rem; line-height: 1.46; margin-bottom: 8px; color: #1e293b; }
+    .disc-box { background: #f0fdf4; border-left: 4px solid #047857; padding: 7px 11px; border-radius: 4px; font-size: 0.80rem; line-height: 1.45; margin-top: 10px; color: #064e3b; }
+    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 12px 14px; border-radius: 7px; font-size: 0.86rem; line-height: 1.58; color: #0f172a; }
+    .wagoll-label { font-size: 0.75rem; font-weight: 800; text-transform: uppercase; color: #1e293b; margin-bottom: 8px; padding-bottom: 5px; border-bottom: 1px solid #e2e8f0; letter-spacing: 0.03em; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #1e293b; border-radius: 5px; padding: 8px 11px; margin: 0 0 9px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.68rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #1e293b; margin-bottom: 4px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.58; }
+    .level-table { width: 100%; border-collapse: collapse; margin-top: 6px; font-size: 0.79rem; line-height: 1.42; }
+    .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 6px 8px; text-align: left; vertical-align: top; }
+    .level-table th { background: #f1f5f9; color: #0f172a; font-weight: 800; }
+    .print-btn { background: #1e293b; color: #ffffff; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 700; font-size: 0.85rem; }
+    @page { size: A4 portrait; margin: 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0; background: #ffffff; max-width: none; }
+      .banner, .clue-box, .disc-box, .wagoll-para, tr { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line { break-after: avoid; page-break-after: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <div class="no-print" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px;">
+    <a href="/?unit=the_shoah&view=lessons" style="color: #1e293b; text-decoration: none; font-weight: 700; font-size: 0.9rem;">&larr; Back to The Shoah (1933–1948) Hub</a>
+    <button class="print-btn" onclick="window.print()">Print Teacher Copy &amp; Tiered Models</button>
+  </div>
+  
+    <div class="banner">
+      <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #e2e8f0; font-weight: 800;">
+        The History Revision Hub &bull; Page-Matched Year 9 Teacher Copy &amp; Tiered WAGOLLs
+      </div>
+      <h1 style="margin: 5px 0 4px 0; font-size: 1.40rem;">
+        KS3: The Shoah — Solemn Witness Teacher Copy
+      </h1>
+      <div style="font-size: 0.88rem; color: #f8fafc;">
+        Matches Printed Key Stage 3 Pupil Workbook Page-for-Page &bull; 5-Stage Chronological Cribs, Primary Testimony Keys &amp; Tiered Models
+      </div>
+    </div>
+
+    <div class="q-card" style="padding: 12px 18px;">
+      <div class="page-pill-row">
+        <span class="page-pill" style="background: #334155;">Teacher Overview &amp; Differentiation Key</span>
+        <span class="spec-pill">Year 9 &bull; 7 Enquiries</span>
+      </div>
+      <div style="font-size: 0.84rem; line-height: 1.52; color: #334155;">
+        <strong>How to Use This Teacher Copy:</strong> Each enquiry card matches the pupil workbook spread numbers, provides the 5-Stage factual crib table for live Cornell note checking, outlines the facing-page task, and presents the <strong>multi-paragraph Top-Band WAGOLL</strong> alongside Building / Developing / Mastery assessment indicators.
+      </div>
+    </div>
+    <div class="q-card">
+      <div class="page-pill-row">
+        <span class="page-pill">Printed Workbook pp. 2–5</span>
+        <span class="spec-pill">Enquiry 1 of 7 &bull; Year 9</span>
+      </div>
+      <div class="q-title">Enquiry 1: Pre-War Diversity &amp; Antisemitism</div>
+      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+        <strong>Big Enquiry Question:</strong> Who were the Jews of Europe before the Second World War?
+      </div>
+
+      
+    <div class="sub-q-block" style="margin-top: 0;">
+      <div class="sub-q-header">
+        <span>Page 2 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
+        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">9.5 Million Lives</div></td>
+          <td style="width: 34%; font-weight: 700;">Where did most of Europe’s 9.5 million Jewish people live in the 1930s?</td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Around 9.5 million Jews lived across Europe → made up under two percent of Europe&#39;s people</li><li>Over sixty percent lived in Poland, Hungary, Romania, and the USSR → millions spoke Yiddish daily</li><li>Smaller communities lived in Germany, Britain, and France → enriched science, literature, and public life</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Eastern Europe</div></td>
+          <td style="width: 34%; font-weight: 700;">What made Jewish culture flourish in Eastern Europe’s cities like Vilna?</td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Millions in country shtetls and cities like Warsaw → built lively Yiddish newspapers, theatres, and unions</li><li>Vilna was known as the Jerusalem of the North → home to world-famous talmudic study academies</li><li>Traditional study stood beside modern Hebrew schools, socialist parties, and Zionist youth clubs</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Western &amp; Central Europe</div></td>
+          <td style="width: 34%; font-weight: 700;">How had German Jews shown deep loyalty to Germany after 1871?</td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>After winning equal citizen rights in 1871 → German Jews studied at universities and entered top professions</li><li>Over 100,000 German Jews fought in the First World War and 12,000 died → veterans like Richard Stern won Iron Crosses</li><li>German Jews spoke German at home and saw themselves as loyal, patriotic citizens</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Southern Europe</div></td>
+          <td style="width: 34%; font-weight: 700;">What made the Sephardic Jewish port community of Thessaloniki unique?</td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Sephardic families driven from Spain in 1492 → kept alive Ladino, their Judeo-Spanish language, for four centuries</li><li>Over half of Thessaloniki&#39;s people were Jewish → earned the Greek port city the name Mother of Israel</li><li>Jewish dockworkers and merchants ran the busy harbour → the whole port closed every Saturday for the Sabbath</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Roots of Antisemitism</div></td>
+          <td style="width: 34%; font-weight: 700;">Why was Nazi racial antisemitism deadlier than older religious hatred?</td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Medieval Christian anti-Judaism targeted religious belief → baptism or conversion could in theory end persecution</li><li>Nineteenth-century writers like Wilhelm Marr invented racial antisemitism → falsely claimed Jewishness stayed in the blood</li><li>Hitler put this racial lie at the core of Nazi beliefs → neither conversion nor loyalty could save anyone</li></ul></td>
+        </tr></tbody>
+      </table>
+    </div>
+      
+    <div class="sub-q-block">
+      <div class="sub-q-header">
+        <span>Pages 4–5 &bull; Solemn Witness &amp; Primary Testimony Guide</span>
+        <span class="tariff-chip">PHASE 1 • PRE-WAR EUROPEAN JEWISH LIFE (PRE-1939)</span>
+      </div>
+      
+      <div style="font-size: 0.80rem; color: #334155; margin-bottom: 7px;"><strong>Historical Bridge:</strong> Draw on [1.1]–[1.5] to contrast Eastern Yiddishland, integrated German citizens, and Sephardic Thessaloniki before testing Wilhelm Marr’s 1879 racial shift.</div>
+      <table class="level-table" style="margin-bottom: 8px;"><thead><tr><th>Primary Voice</th><th>Testimony Focus</th></tr></thead><tbody><tr><td style="width: 28%; font-weight: 700;">Victim Memoir • Eastern Europe (1910)</td><td><strong>Pauline Wengeroff, Memoirs of a Grandmother (Berlin, 1910 • Brest-Litovsk &amp; Minsk)</strong><div style="font-style: italic; color: #334155; margin-top: 2px;">“On erev yom tov,¹ the eve of the festival, there was again much hurried work at home. All the rooms were bedecked with greens and magnificently lit. We children were dressed up and the table covered for supper. The wind…</div></td></tr>
+<tr><td style="width: 28%; font-weight: 700;">Ideological Source — Read Critically (1879)</td><td><strong>Wilhelm Marr, Der Sieg des Judenthums über das Germanenthum (Berlin, 1879)</strong><div style="font-style: italic; color: #334155; margin-top: 2px;">“We are faced with a social and biological question, not a religious one. Baptism¹ cannot change the blood. A Jew who converts to Christianity remains a Jew in his physical nature, his instincts, and his racial constitut…</div></td></tr></tbody></table>
+      
+      <div class="clue-box" style="margin-bottom: 0;"><strong>Key Understanding Checks:</strong><ul style="margin: 4px 0 0 0; padding-left: 18px;"><li>Cited at least two contrasting European Jewish communities</li><li>Distinguished religious anti-Judaism from racial antisemitism</li><li>Used accurate pre-war figures (9.5M across Europe; &lt;1% in Germany)</li></ul></div>
+    </div>
+      
+      <div class="sub-q-block">
+        <div class="sub-q-header">
+          <span>Page 5 &bull; Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)</span>
+          <span class="tariff-chip">Non-Tariff Disciplinary Writing</span>
+        </div>
+        <div class="stem-line">Describe two features of pre-war Jewish life in Eastern Europe.</div>
+        <div class="model-box">
+          <div class="wagoll-label">Exemplar Disciplinary Response (Top Band):</div>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Key Argument &amp; Evidence</div>
+        <p>One key feature was a lively Yiddish-speaking culture across Poland and Eastern Europe. Millions spoke Yiddish daily, supporting busy Warsaw bookshops like Esther Gitlin’s, packed theatres, trade unions, and daily Yiddish newspapers.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Deeper Explanation &amp; Verdict</div>
+        <p>A second feature was the mix of tradition and modern life across small market towns called shtetls and cities like Vilna, known as the &quot;Jerusalem of the North&quot;, where famous talmudic academies stood beside modern Hebrew schools and Zionist youth clubs.</p>
+      </div>
+        </div>
+        
+        <table class="level-table" style="margin-top: 8px;">
+          <thead>
+            <tr>
+              <th style="width: 33%;">Building (Partial Understanding)</th>
+              <th style="width: 33%;">Developing (Clear Understanding)</th>
+              <th style="width: 34%;">Mastery (Full Understanding)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Identifies two real features clearly, but needs named cities like Warsaw or Vilna and specific details on cultural and religious life.</td>
+              <td>Names Yiddish culture, Warsaw, shtetls, and Vilna accurately. Add specific examples like Esther Gitlin’s bookshop, trade unions, and Zionist youth clubs for Top Model.</td>
+              <td><strong>Two crisp features backed by exact lesson evidence: Yiddish daily life, Warsaw bookshops and theatres, shtetls, Vilna’s talmudic academies, and youth clubs.</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-header">
+          <span>Page 5 &bull; Short Explanation • One Consequence (1 PEEL Paragraph • 5 mins)</span>
+          <span class="tariff-chip">Non-Tariff Disciplinary Writing</span>
+        </div>
+        <div class="stem-line">Explain one consequence of the development of 19th-century racial antisemitism for European Jews.</div>
+        <div class="model-box">
+          <div class="wagoll-label">Exemplar Disciplinary Response (Top Band):</div>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Key Argument &amp; Evidence</div>
+        <p>One major consequence of 19th-century racial antisemitism was that hatred became inescapable for European Jews. Unlike older Christian anti-Judaism, where baptism and conversion could end religious persecution, writers such as Wilhelm Marr in 1879 used pseudo-scientific biological racism to claim Jewishness was fixed in the blood.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Deeper Explanation &amp; Verdict</div>
+        <p>Even after German Jews won legal emancipation in 1871 and fought loyally in the First World War, Adolf Hitler and the Nazi Party placed this racial lie at the centre of their worldview. Consequently, neither conversion nor loyalty could shield Jewish families from Nazi persecution.</p>
+      </div>
+        </div>
+        
+        <table class="level-table" style="margin-top: 8px;">
+          <thead>
+            <tr>
+              <th style="width: 33%;">Building (Partial Understanding)</th>
+              <th style="width: 33%;">Developing (Clear Understanding)</th>
+              <th style="width: 34%;">Mastery (Full Understanding)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Spots the key shift from religion to race clearly, but needs named evidence such as Wilhelm Marr (1879) and an explicit link back to the question.</td>
+              <td>Uses accurate evidence from Wilhelm Marr (1879) and links to later Nazi targeting. Contrasting it directly with older Christian anti-Judaism and 1871 legal rights makes it even sharper.</td>
+              <td><strong>Crisp PEEL paragraph contrasting older religious hatred with Marr’s 1879 biological racism, citing 1871 emancipation and WWI service, and closing with a clear question link.</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="disc-box"><strong>Class Discussion:</strong> Why is it a historical error to imagine pre-war European Jews as a single, uniform group?</div>
+    </div>
+    <div class="q-card">
+      <div class="page-pill-row">
+        <span class="page-pill">Printed Workbook pp. 6–9</span>
+        <span class="spec-pill">Enquiry 2 of 7 &bull; Year 9</span>
+      </div>
+      <div class="q-title">Enquiry 2: Stripping Rights &amp; Kristallnacht (1933–1939)</div>
+      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+        <strong>Big Enquiry Question:</strong> How were German Jews progressively stripped of citizenship and rights (1933–1939)?
+      </div>
+
+      
+    <div class="sub-q-block" style="margin-top: 0;">
+      <div class="sub-q-header">
+        <span>Page 6 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
+        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">April 1933</div></td>
+          <td style="width: 34%; font-weight: 700;">How did the Nazis target Jewish shops and state jobs in April 1933?</td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>On 1 April 1933, SA stormtroopers picketed Jewish shops → smeared Jude on windows to scare away customers</li><li>Boycott guards warned Germans away from Jewish shops, doctors, and lawyers → veteran Richard Stern stood wearing his Iron Cross</li><li>On 7 April 1933, the Civil Service Law → sacked Jewish judges, teachers, and civil servants overnight</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Sept 1935</div></td>
+          <td style="width: 34%; font-weight: 700;">How did the September 1935 Nuremberg Laws strip Jews of citizenship?</td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>The Reich Citizenship Law took away voting and equal rights → turned German Jews into second-class subjects</li><li>The Blood and Honour Law → banned marriage and relationships between Jews and non-Jewish Germans</li><li>Anyone with three or four Jewish grandparents was classed as Jewish → ignored personal faith or church membership</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1935–1938</div></td>
+          <td style="width: 34%; font-weight: 700;">How did over 400 Nazi decrees enforce &quot;social death&quot; by 1938?</td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Under forced Aryanisation, Jewish owners had to sell shops and factories for tiny sums → family savings vanished</li><li>Over 400 decrees barred Jews from parks, cinemas, and state schools → even banned radios and family pets</li><li>Professor Victor Klemperer called this gradual social death → old friends crossed the road in silence</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Nov 1938</div></td>
+          <td style="width: 34%; font-weight: 700;">What happened across Germany during Kristallnacht in November 1938?</td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Joseph Goebbels sent SA, SS, and Hitler Youth onto the streets → burned 1,400 synagogues and smashed 7,500 shops</li><li>At least 91 Jews were murdered and 30,000 Jewish men arrested → sent to brutal concentration camps</li><li>The regime fined Germany&#39;s Jews one billion marks → forced victims to pay for state-ordered damage</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1938–1939</div></td>
+          <td style="width: 34%; font-weight: 700;">Why did most refugees find borders shut despite the Kindertransport?</td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>At the July 1938 Évian Conference, 32 nations offered sympathy → still kept borders closed to Jewish refugees</li><li>Desperate families queued outside embassies for visas → tight foreign quotas trapped them inside Nazi rule</li><li>Britain&#39;s Kindertransport saved nearly 10,000 unaccompanied children → parents were barred and most were later murdered</li></ul></td>
+        </tr></tbody>
+      </table>
+    </div>
+      
+    <div class="sub-q-block">
+      <div class="sub-q-header">
+        <span>Pages 8–9 &bull; Solemn Witness &amp; Primary Testimony Guide</span>
+        <span class="tariff-chip">PHASE 2 • LEGAL EXCLUSION &amp; FORCED EMIGRATION (1933–1939)</span>
+      </div>
+      
+      <div style="font-size: 0.80rem; color: #334155; margin-bottom: 7px;"><strong>Historical Bridge:</strong> Connect the April 1933 boycott [2.1] and 1935 Nuremberg Laws [2.2] to Victor Klemperer’s diary [2.3] and the November 1938 turning point [2.4–2.5].</div>
+      <table class="level-table" style="margin-bottom: 8px;"><thead><tr><th>Primary Voice</th><th>Testimony Focus</th></tr></thead><tbody><tr><td style="width: 28%; font-weight: 700;">Secret Diary Testimony • Dresden (1935–1938)</td><td><strong>Professor Victor Klemperer (WWI veteran &amp; Dresden scholar), I Will Bear Witness</strong><div style="font-style: italic; color: #334155; margin-top: 2px;">“No one can imagine the number of separate blows that fall upon us. Today it is a decree that Jews may not own radio sets. Tomorrow, Jews are forbidden from using the lending library... Next week, yellow park benches are…</div></td></tr>
+<tr><td style="width: 28%; font-weight: 700;">Child Refugee Memoir • Vienna (December 1938)</td><td><strong>Lore Segal (aged 10), Other People’s Houses (first Kindertransport)</strong><div style="font-style: italic; color: #334155; margin-top: 2px;">“The children were not due to assemble until nine in the evening, but my suitcase stood ready at the door of our apartment all day. It was December, 1938. I was ten years old. I was going away on the first transport that…</div></td></tr></tbody></table>
+      
+      <div class="clue-box" style="margin-bottom: 0;"><strong>Key Understanding Checks:</strong><ul style="margin: 4px 0 0 0; padding-left: 18px;"><li>Traced chronological escalation (1933 → 1935 → 1938)</li><li>Explained “social death” using Victor Klemperer’s diary</li><li>Showed how closed borders trapped families despite Kindertransport</li></ul></div>
+    </div>
+      
+      <div class="sub-q-block">
+        <div class="sub-q-header">
+          <span>Page 9 &bull; Chronological Narrative • Beginning, Middle &amp; Outcome (3 Short Paragraphs • 10 mins)</span>
+          <span class="tariff-chip">Non-Tariff Disciplinary Writing</span>
+        </div>
+        <div class="stem-line">Write a narrative account analysing the key stages in the persecution of German Jews between 1933 and 1939.</div>
+        <div class="model-box">
+          <div class="wagoll-label">Exemplar Disciplinary Response (Top Band):</div>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — First Factor / Point</div>
+        <p>First, soon after Adolf Hitler became Chancellor on 30 January 1933, Nazi persecution moved rapidly from street intimidation to legal exclusion. On 1 April 1933, SA stormtroopers picketed Jewish businesses, and on 7 April the Civil Service Law dismissed Jewish teachers, judges, and state officials from public life.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>This early exclusion led directly to formal racial segregation in September 1935 through the Nuremberg Laws. The Reich Citizenship Law stripped German Jews of citizenship, while a companion law banned marriage between Jews and non-Jewish Germans. Combined with over 400 local bans and forced Aryanisation of family businesses, these decrees inflicted what Dresden professor Victor Klemperer called gradual &quot;social death&quot;.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Substantiated Verdict</div>
+        <p>Consequently, once Jewish citizens were isolated, state violence erupted during Kristallnacht on 9–10 November 1938. Ordered by Joseph Goebbels, SA and SS mobs burned over 1,400 synagogues, murdered at least 91 Jews, and sent 30,000 men to camps alongside a one-billion-mark fine, forcing nearly 10,000 children to flee on the Kindertransport while foreign borders stayed largely closed.</p>
+      </div>
+        </div>
+        
+        <table class="level-table" style="margin-top: 8px;">
+          <thead>
+            <tr>
+              <th style="width: 33%;">Building (Partial Understanding)</th>
+              <th style="width: 33%;">Developing (Clear Understanding)</th>
+              <th style="width: 34%;">Mastery (Full Understanding)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Covers all three chronological stages in the right order, but needs exact dates, figures, and causal links explaining how legal exclusion prepared the way for violent terror.</td>
+              <td>Strong chronological narrative across 1933, 1935, and 1938 with accurate dates and statistics. Adding Victor Klemperer’s &quot;social death&quot; and tighter causal links between stages reaches Top Model.</td>
+              <td><strong>Three tightly linked chronological paragraphs tracing 1933 boycotts, the 1935 Nuremberg Laws and &quot;social death&quot;, and the 1938 Kristallnacht pogrom with exact lesson evidence.</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="disc-box"><strong>Class Discussion:</strong> How did the Nuremberg Laws convert pseudo-scientific biological ideas into state law?</div>
+    </div>
+    <div class="q-card">
+      <div class="page-pill-row">
+        <span class="page-pill">Printed Workbook pp. 10–13</span>
+        <span class="spec-pill">Enquiry 3 of 7 &bull; Year 9</span>
+      </div>
+      <div class="q-title">Enquiry 3: WWII Outbreak &amp; Ghettoisation (1939–1941)</div>
+      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+        <strong>Big Enquiry Question:</strong> How did the outbreak of WWII transform Nazi anti-Jewish policy (1939–1941)?
+      </div>
+
+      
+    <div class="sub-q-block" style="margin-top: 0;">
+      <div class="sub-q-header">
+        <span>Page 10 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
+        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Sept 1939</div></td>
+          <td style="width: 34%; font-weight: 700;">How did invading Poland in 1939 put two million more Jews under Nazi rule?</td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Invading western Poland in September 1939 → placed over two million Polish Jews under Nazi control</li><li>Captured ten times Germany&#39;s remaining Jewish population → ended pre-war talk of forced emigration</li><li>Heydrich&#39;s 21 September Schnellbrief → forced rural Jews into big cities near direct railway junctions</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1939–1940</div></td>
+          <td style="width: 34%; font-weight: 700;">Why were Polish Jews forced into Star of David armbands and labour gangs?</td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>From November 1939, Polish Jews aged ten and up wore blue Star of David armbands → visibly marked for abuse</li><li>Nazis set up Jewish councils and seized men for forced labour gangs → cleared rubble under armed guard</li><li>Officials froze bank accounts and took businesses without pay → left whole communities penniless and hungry</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1940–1941</div></td>
+          <td style="width: 34%; font-weight: 700;">How were 450,000 Jewish people sealed inside the Warsaw Ghetto in 1940?</td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>In 1940, Nazis locked Jews into sealed ghettos in Łódź, Kraków, Lublin, and Warsaw → Dawid Sierakowiak recorded winter hunger</li><li>A 3-metre brick wall topped with wire and broken glass → sealed Warsaw&#39;s ghetto in November 1940</li><li>Over 450,000 people crammed into 1.3 square miles → seven to nine people per room under shoot-to-kill guards</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1940–1942</div></td>
+          <td style="width: 34%; font-weight: 700;">How did brave child smugglers help families survive ghetto starvation?</td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Official Warsaw rations gave just 180 to 220 calories a day → about eight percent of adult food needs</li><li>Hunger and typhus fever killed over 80,000 people inside Warsaw between 1940 and 1942</li><li>Children as young as six crawled through drains and wall gaps → smuggled flour and potatoes despite shoot-on-sight guards</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1940–1943</div></td>
+          <td style="width: 34%; font-weight: 700;">Why did Emanuel Ringelblum’s team bury secret milk cans beneath Warsaw?</td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Warsaw families ran soup kitchens, secret schools, prayers, and concerts → refused to let hunger erase their humanity</li><li>Historian Emanuel Ringelblum led Oyneg Shabes → collected diaries, ration cards, drawings, and reports of Nazi crimes</li><li>In August 1942, teenager David Graber and volunteers buried pages in milk cans → dug up after the war as proof</li></ul></td>
+        </tr></tbody>
+      </table>
+    </div>
+      
+    <div class="sub-q-block">
+      <div class="sub-q-header">
+        <span>Pages 12–13 &bull; Solemn Witness &amp; Primary Testimony Guide</span>
+        <span class="tariff-chip">PHASE 3 • WORLD WAR II &amp; FORCED GHETTOISATION (1939–1941)</span>
+      </div>
+      
+      <div style="font-size: 0.80rem; color: #334155; margin-bottom: 7px;"><strong>Historical Bridge:</strong> Compare Heydrich’s September 1939 order [3.1] and Warsaw’s 180-calorie starvation policy [3.3–3.4] with Sources A and B below before writing on page 13.</div>
+      <table class="level-table" style="margin-bottom: 8px;"><thead><tr><th>Primary Voice</th><th>Testimony Focus</th></tr></thead><tbody><tr><td style="width: 28%; font-weight: 700;">Source A • Secret Ghetto Diary (January 1941)</td><td><strong>Mary Berg (aged 16), Warsaw Ghetto: A Diary</strong><div style="font-style: italic; color: #334155; margin-top: 2px;">“The official German food ration is 180 calories a day—a slice of sawdust bread and grey water. Starvation stalks every doorway; corpses wrapped in newspaper lie on the pavements each morning awaiting collection. The onl…</div></td></tr>
+<tr><td style="width: 28%; font-weight: 700;">Source B • Buried Underground Testament (3 Aug 1942)</td><td><strong>David Graber (aged 19), Oyneg Shabes¹ Milk-Can Cache, Warsaw (ŻIH Archive)</strong><div style="font-style: italic; color: #334155; margin-top: 2px;">“What we were unable to cry and shriek out to the world, we buried in the ground. May the treasure fall into good hands, may it last into better times, may it alarm and alert the world to what happened in the twentieth c…</div></td></tr>
+<tr><td style="width: 28%; font-weight: 700;">Perpetrator Directive — Read Critically (21 Sept 1939)</td><td><strong>Reinhard Heydrich, Express Directive (Schnellbrief) to Einsatzgruppen Chiefs (PS-3363)</strong><div style="font-style: italic; color: #334155; margin-top: 2px;">“The total measures planned (that is, the final aim [Endziel]) are to be kept strictly secret... The first prerequisite for the final aim is the concentration of Jews from the country into the larger cities near railway …</div></td></tr></tbody></table>
+      <table class="level-table" style="margin-bottom: 8px;"><thead><tr><th>Perpetrator Euphemism</th><th>Historical Reality (Teacher Decoding Key)</th></tr></thead><tbody><tr><td style="width: 38%; font-weight: 700;">“Final aim” (Endziel) / “stages”</td><td>Secrecy shrouding forced uprooting of 2M+ Polish Jews into walled urban prisons beside rail lines.</td></tr>
+<tr><td style="width: 38%; font-weight: 700;">“Jewish residential district”</td><td>Coercive 1.3 sq. mile enclosure at 180 kcal/day engineered to exhaust and kill residents.</td></tr></tbody></table>
+      <div class="clue-box" style="margin-bottom: 0;"><strong>Key Understanding Checks:</strong><ul style="margin: 4px 0 0 0; padding-left: 18px;"><li>Evaluated BOTH Source A (Mary Berg) and Source B (Oyneg Shabes)</li><li>Weighed provenance strengths and scope limits without dismissing utility</li><li>Grounded claims in Warsaw Ghetto context (450,000 trapped; 180 kcal)</li></ul></div>
+    </div>
+      
+      <div class="sub-q-block">
+        <div class="sub-q-header">
+          <span>Page 13 &bull; Primary Source Enquiry • Content, Context &amp; Provenance (2 Paragraphs • 12 mins)</span>
+          <span class="tariff-chip">Non-Tariff Disciplinary Writing</span>
+        </div>
+        <div class="stem-line">Study Sources A and B. How useful are Sources A and B for an enquiry into living conditions and physical confinement in the Warsaw Ghetto? Explain your answer using Sources A and B and your knowledge of the historical context.</div>
+        <div class="model-box">
+          <div class="wagoll-label">Exemplar Disciplinary Response (Top Band):</div>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Key Argument &amp; Evidence</div>
+        <p>Mary Berg’s secret diary (Source A) is very useful because, as a young eyewitness inside Warsaw, she records the daily terror of &quot;180 calories a day&quot; of sawdust bread and children slipping through wall cracks to survive. This matches wider conditions in the 1.3-square-mile walled ghetto, where over 450,000 people were crowded behind a 3-metre brick wall and over 80,000 died of starvation and typhus, though her diary only covers what she personally witnessed.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Deeper Explanation &amp; Verdict</div>
+        <p>Emanuel Ringelblum’s Oneg Shabbat archive (Source B) is even stronger because his team systematically collected diaries, ration cards, and death reports, burying them in sealed milk cans in August 1942 free from Nazi censorship to preserve the full truth of ghetto life.</p>
+      </div>
+        </div>
+        
+        <table class="level-table" style="margin-top: 8px;">
+          <thead>
+            <tr>
+              <th style="width: 33%;">Building (Partial Understanding)</th>
+              <th style="width: 33%;">Developing (Clear Understanding)</th>
+              <th style="width: 34%;">Mastery (Full Understanding)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Picks out accurate details from both sources, but needs contextual facts on the Warsaw Ghetto and comments on each source’s strengths and limits.</td>
+              <td>Explains what both sources show and begins to weigh reliability and scope. Adding exact ghetto figures (450,000 people, 1.3 square miles, 80,000 dead) elevates it to Top Model.</td>
+              <td><strong>Balances source details, provenance strengths and limits, and exact contextual figures (450,000 trapped, 1.3 square miles, 80,000 deaths) in two concise paragraphs.</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="disc-box"><strong>Class Discussion:</strong> Why did the outbreak of war cause the Nazi leadership to create the ghettos?</div>
+    </div>
+    <div class="q-card">
+      <div class="page-pill-row">
+        <span class="page-pill">Printed Workbook pp. 14–17</span>
+        <span class="spec-pill">Enquiry 4 of 7 &bull; Year 9</span>
+      </div>
+      <div class="q-title">Enquiry 4: Barbarossa &amp; The Holocaust by Bullets (1941–1942)</div>
+      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+        <strong>Big Enquiry Question:</strong> How and why did persecution turn into systematic mass murder (1941–1942)?
+      </div>
+
+      
+    <div class="sub-q-block" style="margin-top: 0;">
+      <div class="sub-q-header">
+        <span>Page 14 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
+        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">June 1941</div></td>
+          <td style="width: 34%; font-weight: 700;">Why was Operation Barbarossa fought in 1941 as a war of extermination?</td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>On 22 June 1941, Hitler launched Operation Barbarossa → planned a racial war of extermination, or Vernichtungskrieg</li><li>Nazi propaganda fed troops the false Judeo-Bolshevism myth → falsely claimed Jews secretly ran Soviet communism</li><li>Germany&#39;s regular army issued the Commissar Order → told soldiers to shoot captured Soviet political officers without trial</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Summer 1941</div></td>
+          <td style="width: 34%; font-weight: 700;">How did the SS Einsatzgruppen murder 1.5 million Soviet Jews?</td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Four SS Einsatzgruppen squads followed the advancing army → hunted Jewish communities town by town</li><li>Militarised Order Police units like Reserve Police Battalion 101 → gave manpower to guard and shoot civilians</li><li>From August 1941, squads murdered women and children too → shot over 1.5 million Jews beside open pits</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Sept 1941</div></td>
+          <td style="width: 34%; font-weight: 700;">What happened at the Babyn Yar ravine outside Kyiv in September 1941?</td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>On 29 September 1941, Kyiv posters tricked Jews into gathering with warm clothes → claimed they were being resettled</li><li>SS Sonderkommando 4a and Order Police marched families to Babyn Yar → forced them to undress and enter the gorge</li><li>Non-stop shooting killed 33,771 Jewish men, women, and children in 36 hours → clerks typed the tally for Berlin</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Autumn 1941</div></td>
+          <td style="width: 34%; font-weight: 700;">How did local Baltic police helpers assist German killing squads?</td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Lithuanian and Latvian auxiliary police volunteered to help Germans → identified, guarded, and shot Jewish neighbours</li><li>Killers shot over 70,000 Jewish victims in Ponary Forest → destroyed historic Vilna within months</li><li>Local helpers multiplied small SS squads → let Einsatzgruppe A murder nearly 250,000 people in half a year</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Late 1941</div></td>
+          <td style="width: 34%; font-weight: 700;">Why did Heinrich Himmler switch from mass shootings to Chełmno gas vans?</td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>SS chief Heinrich Himmler grew physically sick watching a Minsk shooting → worried about his killers&#39; morale</li><li>Executioners suffered nervous breakdowns and heavy drinking → Himmler ordered ways to distance killers from murder</li><li>In December 1941 at Chełmno, guards suffocated victims in sealed exhaust vans → stepped toward death camps</li></ul></td>
+        </tr></tbody>
+      </table>
+    </div>
+      
+    <div class="sub-q-block">
+      <div class="sub-q-header">
+        <span>Pages 16–17 &bull; Solemn Witness &amp; Primary Testimony Guide</span>
+        <span class="tariff-chip">PHASE 4 • SYSTEMATIC MASS MURDER BEGINS (JUNE 1941–1942)</span>
+      </div>
+      
+      <div style="font-size: 0.80rem; color: #334155; margin-bottom: 7px;"><strong>Historical Bridge:</strong> Test Christopher Browning (Interpretation 1) and Daniel Goldhagen (Interpretation 2) against Hermann Graebe’s sworn eyewitness affidavit and Major Trapp’s offer at Józefów [4.2].</div>
+      <table class="level-table" style="margin-bottom: 8px;"><thead><tr><th>Primary Voice</th><th>Testimony Focus</th></tr></thead><tbody><tr><td style="width: 28%; font-weight: 700;">Sworn Nuremberg Affidavit 2992-PS (5 Oct 1942)</td><td><strong>Hermann Friedrich Graebe (German engineer who rescued workers in Ukraine), IMT Nov 1945</strong><div style="font-style: italic; color: #334155; margin-top: 2px;">“Without screaming or weeping these people undressed and stood around in family groups. They kissed each other, said farewells, and waited for a sign from an SS man standing near the pit with a whip... An old woman with …</div></td></tr>
+<tr><td style="width: 28%; font-weight: 700;">Interpretation 1 • Situational Conformity</td><td><strong>Christopher Browning, Ordinary Men: Reserve Police Battalion 101 (1992)</strong><div style="font-style: italic; color: #334155; margin-top: 2px;">“Browning studied 500 middle-aged policemen from Hamburg at Józefów (July 1942). When Major Wilhelm Trapp openly offered any man permission to step out without punishment, fewer than fifteen stepped aside. Browning argue…</div></td></tr>
+<tr><td style="width: 28%; font-weight: 700;">Interpretation 2 • Ideological Hatred</td><td><strong>Daniel Goldhagen, Hitler’s Willing Executioners (1996)</strong><div style="font-style: italic; color: #334155; margin-top: 2px;">“Goldhagen rejects peer pressure as the primary explanation. He argues that generations of deeply rooted ‘eliminationist antisemitism’ in German society convinced ordinary policemen that Jewish civilians were mortal raci…</div></td></tr></tbody></table>
+      
+      <div class="clue-box" style="margin-bottom: 0;"><strong>Key Understanding Checks:</strong><ul style="margin: 4px 0 0 0; padding-left: 18px;"><li>Contrasted Browning (conformity) with Goldhagen (antisemitism)</li><li>Used exact Battalion 101 / Major Trapp evidence to test both views</li><li>Avoided blaming “Hitler alone” by analysing ordinary perpetrators</li></ul></div>
+    </div>
+      
+      <div class="sub-q-block">
+        <div class="sub-q-header">
+          <span>Page 17 &bull; Comparing Interpretations • Contrasting Views (2 Paragraphs • 12 mins)</span>
+          <span class="tariff-chip">Non-Tariff Disciplinary Writing</span>
+        </div>
+        <div class="stem-line">Study Interpretations 1 and 2. How do Interpretations 1 and 2 differ about why ordinary German policemen participated in mass shootings during the Holocaust? Explain your answer using both interpretations and your own knowledge.</div>
+        <div class="model-box">
+          <div class="wagoll-label">Exemplar Disciplinary Response (Top Band):</div>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Key Argument &amp; Evidence</div>
+        <p>Interpretations 1 and 2 clash directly over whether Reserve Police Battalion 101 murdered civilians out of social conformity or committed Nazi hatred. In Interpretation 1, Christopher Browning argues these middle-aged Hamburg reservists were &quot;ordinary men&quot;, not fanatical SS believers; even when Major Wilhelm Trapp let them step out at Józefów, over 80% shot because of group conformity and fear of seeming cowardly to comrades during the 1941 &quot;Holocaust by Bullets&quot;.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Deeper Explanation &amp; Verdict</div>
+        <p>By contrast, Daniel Goldhagen argues in Interpretation 2 that peer pressure was not the cause. Instead, generations of &quot;eliminationist antisemitism&quot; led ordinary Germans to view Jews as enemies, so they shot men, women, and children willingly and without remorse out of ideological belief.</p>
+      </div>
+        </div>
+        
+        <table class="level-table" style="margin-top: 8px;">
+          <thead>
+            <tr>
+              <th style="width: 33%;">Building (Partial Understanding)</th>
+              <th style="width: 33%;">Developing (Clear Understanding)</th>
+              <th style="width: 34%;">Mastery (Full Understanding)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Identifies the basic disagreement between peer pressure and hatred, but needs named historians, short quotes, and lesson context on Reserve Police Battalion 101.</td>
+              <td>Contrasts Browning and Goldhagen accurately using key terms and quotes. Opening with a clear summary of the overall clash and adding wider 1941 context reaches Top Model.</td>
+              <td><strong>Defines the clash of views immediately, supports both historians with precise quotes and Battalion 101 evidence, and links directly to the 1941 &quot;Holocaust by Bullets&quot;.</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="disc-box"><strong>Class Discussion:</strong> Why did the invasion of the USSR trigger the transition from segregation to annihilation?</div>
+    </div>
+    <div class="q-card">
+      <div class="page-pill-row">
+        <span class="page-pill">Printed Workbook pp. 20–23</span>
+        <span class="spec-pill">Enquiry 5 of 7 &bull; Year 9</span>
+      </div>
+      <div class="q-title">Enquiry 5: The &quot;Final Solution&quot; &amp; Armed Resistance (1942–1944)</div>
+      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+        <strong>Big Enquiry Question:</strong> How did the &quot;Final Solution&quot; operate, and how did Jews resist?
+      </div>
+
+      
+    <div class="sub-q-block" style="margin-top: 0;">
+      <div class="sub-q-header">
+        <span>Page 20 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
+        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Jan 1942</div></td>
+          <td style="width: 34%; font-weight: 700;">What logistics did fifteen Nazi officials coordinate at Wannsee in 1942?</td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Fifteen senior Nazis and civil servants met at Wannsee on 20 January 1942 → over half held university doctorates</li><li>Chaired by Reinhard Heydrich, they coordinated ministries and railways → carried out the Final Solution</li><li>Adolf Eichmann drew up European population tables → targeted eleven million Jews, even in Britain and neutral states</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1942–1943</div></td>
+          <td style="width: 34%; font-weight: 700;">What made Bełżec, Sobibór, and Treblinka pure extermination camps?</td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Bełżec, Sobibór, and Treblinka had zero work selection → existed only to murder Poland&#39;s 2.2 million Jews</li><li>Fake station signs and lies about showers tricked arrivals → engine exhaust killed almost everyone within two hours</li><li>These three Operation Reinhard camps murdered roughly 1.7 million Jews → SS later planted trees to hide crimes</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1942–1944</div></td>
+          <td style="width: 34%; font-weight: 700;">How did Auschwitz-Birkenau combine slave labour with Zyklon B murder?</td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Auschwitz-Birkenau was both a slave-labour prison and a killing centre → trains came from Greece, Italy, and across Europe</li><li>SS doctors selected stronger adults for tattooed slave work → sent mothers, children, and older people straight to gas</li><li>Underground chambers used poisonous Zyklon B pellets → murdered at least 1.1 million people, about one million Jewish</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">April–May 1943</div></td>
+          <td style="width: 34%; font-weight: 700;">How did Mordechai Anielewicz’s fighters resist in Warsaw for 27 days?</td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>In April 1943, Mordechai Anielewicz&#39;s ŻOB and the ŻZW ambushed SS troops → chose fighting over Treblinka trains</li><li>Armed with smuggled pistols and homemade petrol bombs → several hundred civilians held off German tanks for 27 days</li><li>SS General Jürgen Stroop crushed the revolt → only by burning Warsaw&#39;s apartment blocks to the ground</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1943–1944</div></td>
+          <td style="width: 34%; font-weight: 700;">How did prisoner revolts at Treblinka, Sobibór, and Auschwitz fight back?</td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>In August 1943, Treblinka inmates seized armoury guns and burned buildings → helped 300 prisoners break out</li><li>In October 1943 at Sobibór, an underground committee ambushed SS guards → helped 300 prisoners escape</li><li>Roza Robota&#39;s women smuggled gunpowder to the Sonderkommando → blew up Crematorium IV in October 1944</li></ul></td>
+        </tr></tbody>
+      </table>
+    </div>
+      
+    <div class="sub-q-block">
+      <div class="sub-q-header">
+        <span>Pages 22–23 &bull; Solemn Witness &amp; Primary Testimony Guide</span>
+        <span class="tariff-chip">PHASE 4 • INDUSTRIAL EXTERMINATION &amp; ARMED RESISTANCE (1942–1944)</span>
+      </div>
+      
+      <div style="font-size: 0.80rem; color: #334155; margin-bottom: 7px;"><strong>Historical Bridge:</strong> Link Wannsee [5.1] and the Operation Reinhard vs. Birkenau camp distinction [5.2–5.3] to the Warsaw Ghetto and camp revolts [5.4–5.5].</div>
+      <table class="level-table" style="margin-bottom: 8px;"><thead><tr><th>Primary Voice</th><th>Testimony Focus</th></tr></thead><tbody><tr><td style="width: 28%; font-weight: 700;">Perpetrator Protocol — Read Critically (20 Jan 1942)</td><td><strong>Reinhard Heydrich, Wannsee Conference Protocol (NG-2586, Berlin)</strong><div style="font-style: italic; color: #334155; margin-top: 2px;">“In large labour columns, with separation of the sexes, Jews capable of work will be led into these areas constructing roads, in the course of which without doubt a large portion will be eliminated by natural diminution¹…</div></td></tr>
+<tr><td style="width: 28%; font-weight: 700;">Smuggled Final Letter • Warsaw Ghetto (23 April 1943)</td><td><strong>Mordechai Anielewicz (aged 23, ŻOB Commander), letter to Yitzhak Zuckerman</strong><div style="font-style: italic; color: #334155; margin-top: 2px;">“The Germans ran twice from the ghetto... We have virtually no rifles—only pistols, home-made grenades, and Molotov cocktails. Yet every young man and woman here knows why we stand fast... The dream of my life has risen …</div></td></tr></tbody></table>
+      <table class="level-table" style="margin-bottom: 8px;"><thead><tr><th>Perpetrator Euphemism</th><th>Historical Reality (Teacher Decoding Key)</th></tr></thead><tbody><tr><td style="width: 38%; font-weight: 700;">“Eliminated by natural diminution”</td><td>Deliberate murder through forced labour, starvation, and exposure.</td></tr>
+<tr><td style="width: 38%; font-weight: 700;">“Treated accordingly” / “Final Solution”</td><td>Immediate industrial gassing at Bełżec, Sobibór, Treblinka, and Birkenau.</td></tr></tbody></table>
+      <div class="clue-box" style="margin-bottom: 0;"><strong>Key Understanding Checks:</strong><ul style="margin: 4px 0 0 0; padding-left: 18px;"><li>Distinguished Operation Reinhard pure death camps from concentration camps</li><li>Backed both writing prompts with exact camp and Warsaw Uprising facts</li><li>Explained BOTH structural barriers and Jewish determination to resist</li></ul></div>
+    </div>
+      
+      <div class="sub-q-block">
+        <div class="sub-q-header">
+          <span>Page 23 &bull; Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)</span>
+          <span class="tariff-chip">Non-Tariff Disciplinary Writing</span>
+        </div>
+        <div class="stem-line">Describe two features of the Operation Reinhard extermination camps.</div>
+        <div class="model-box">
+          <div class="wagoll-label">Exemplar Disciplinary Response (Top Band):</div>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Key Argument &amp; Evidence</div>
+        <p>One key feature of the Operation Reinhard camps at Bełżec, Sobibór, and Treblinka was calculated deception to prevent panic. Exhausted families stepping off cattle trains saw fake station signs and were told they were entering showers.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Deeper Explanation &amp; Verdict</div>
+        <p>A second feature was their sole purpose of rapid mass murder with zero slave-labour selection. Almost every arrival was forced into gas chambers pumped with engine exhaust and killed within two hours, murdering roughly 1.7 million people in under two years.</p>
+      </div>
+        </div>
+        
+        <table class="level-table" style="margin-top: 8px;">
+          <thead>
+            <tr>
+              <th style="width: 33%;">Building (Partial Understanding)</th>
+              <th style="width: 33%;">Developing (Clear Understanding)</th>
+              <th style="width: 34%;">Mastery (Full Understanding)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Describes two accurate features, but needs named camps (Bełżec, Sobibór, Treblinka), exact details on engine-exhaust gas chambers, and killing times.</td>
+              <td>Clearly identifies deception and rapid extermination at all three Operation Reinhard camps. Adding the overall death toll (1.7 million) completes the supporting detail.</td>
+              <td><strong>Two crisp features naming all three camps and backing each point with exact lesson details (fake signs, engine exhaust, two-hour murder, 1.7 million victims).</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-header">
+          <span>Page 23 &bull; Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)</span>
+          <span class="tariff-chip">Non-Tariff Disciplinary Writing</span>
+        </div>
+        <div class="stem-line">Explain why Jewish fighters in the Warsaw Ghetto chose to launch an armed uprising in April 1943.</div>
+        <div class="model-box">
+          <div class="wagoll-label">Exemplar Disciplinary Response (Top Band):</div>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Key Argument &amp; Evidence</div>
+        <p>One key reason Jewish fighters in the Warsaw Ghetto launched an armed uprising in April 1943 was the certainty that German deportation meant immediate death. Underground reports proved that trains leaving Warsaw were taking families straight to Treblinka’s gas chambers rather than work camps, leaving the ghetto’s last 60,000 residents with no illusion of survival. Consequently, fighters chose to launch an armed uprising in April 1943 rather than board the cattle trains.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Deeper Explanation &amp; Verdict</div>
+        <p>Another decisive reason was the determination of young Jews to defend human dignity on their own terms. Even knowing military rescue was impossible, 24-year-old Mordechai Anielewicz led the Jewish Combat Organisation (ŻOB), alongside the ŻZW, against German tanks using smuggled pistols, rifles, and homemade petrol bombs for 27 days until SS General Jürgen Stroop burned the ghetto down. Therefore, protecting Jewish honour in the face of extermination drove fighters to launch the April 1943 uprising.</p>
+      </div>
+        </div>
+        
+        <table class="level-table" style="margin-top: 8px;">
+          <thead>
+            <tr>
+              <th style="width: 33%;">Building (Partial Understanding)</th>
+              <th style="width: 33%;">Developing (Clear Understanding)</th>
+              <th style="width: 34%;">Mastery (Full Understanding)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Gives two valid reasons in separate paragraphs, but needs specific names (Mordechai Anielewicz, ŻOB), numbers (60,000 remaining, 27 days), and explicit wrap-up links.</td>
+              <td>Develops two strong reasons with accurate names, weapons, and figures (60,000 residents, ŻOB, Anielewicz, 27 days). Close both paragraphs with explicit &quot;Therefore / Consequently&quot; question links.</td>
+              <td><strong>Two crisp PEEL paragraphs combining exact evidence (Treblinka, 60,000 residents, Anielewicz, ŻOB/ŻZW, 27 days, Stroop) with explicit causal links mirroring the question.</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="disc-box"><strong>Class Discussion:</strong> Why was the involvement of ordinary government departments vital to the success of the Final Solution?</div>
+    </div>
+    <div class="q-card">
+      <div class="page-pill-row">
+        <span class="page-pill">Printed Workbook pp. 24–27</span>
+        <span class="spec-pill">Enquiry 6 of 7 &bull; Year 9</span>
+      </div>
+      <div class="q-title">Enquiry 6: Responsibility, Complicity &amp; Rescue across Europe</div>
+      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+        <strong>Big Enquiry Question:</strong> Who was responsible, who collaborated, and who tried to save?
+      </div>
+
+      
+    <div class="sub-q-block" style="margin-top: 0;">
+      <div class="sub-q-header">
+        <span>Page 24 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
+        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Perpetrators</div></td>
+          <td style="width: 34%; font-weight: 700;">How did &quot;desk murderers&quot; and Reichsbahn railway clerks enable genocide?</td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Civil servants and lawyers acted as desk murderers → wrote citizenship bans and property seizures without firing guns</li><li>Deutsche Reichsbahn clerks scheduled deportation cattle trains → ran death-camp transports alongside normal passenger traffic</li><li>Railway accountants billed the SS per kilometre → even charged half-price fares for children under ten</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Collaborators</div></td>
+          <td style="width: 34%; font-weight: 700;">How did Vichy French police and Hungarian officials aid deportations?</td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>In July 1942, French police under Vichy carried out the Vel&#39; d&#39;Hiv roundup → arrested over 13,000 Jews, including 4,000 children</li><li>In spring 1944, Hungarian officials and police helped Eichmann → deported 437,000 Jews to Auschwitz in 54 days</li><li>Local police and railway crews ran roundups → let small German SS teams empty whole communities fast</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Bystanders</div></td>
+          <td style="width: 34%; font-weight: 700;">How did silent bystanders across occupied Europe profit from deportations?</td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Millions watched Jewish neighbours marched to stations → fear and everyday indifference let daytime roundups run smoothly</li><li>Local residents bid at public auctions for stolen furniture and coats → profited directly from deportations</li><li>Neighbours moved into emptied Jewish flats → historian Ian Kershaw wrote indifference paved the road to Auschwitz</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Rescuers</div></td>
+          <td style="width: 34%; font-weight: 700;">How did ordinary citizens rescue Jews in Denmark and Le Chambon?</td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>When Gestapo plans leaked in October 1943 → Danish neighbours, doctors, and students hid Jewish families</li><li>Danish fishing boats carried over 7,200 Jews to neutral Sweden → saved over 99% of Denmark&#39;s Jews</li><li>Pastor André Trocmé&#39;s village of Le Chambon-sur-Lignon → hid around 3,500 Jewish refugees without one betrayal</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Allied Dilemmas</div></td>
+          <td style="width: 34%; font-weight: 700;">What did Jan Karski report in 1942, and how did the Allies respond?</td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Polish courier Jan Karski slipped into Warsaw&#39;s ghetto in 1942 → carried microfilmed proof to Eden and Roosevelt</li><li>Allied governments issued a December 1942 declaration → publicly condemned Nazi cold-blooded extermination</li><li>Commanders prioritised beating Germany&#39;s army first → refused 1944 pleas to bomb Auschwitz rail lines</li></ul></td>
+        </tr></tbody>
+      </table>
+    </div>
+      
+    <div class="sub-q-block">
+      <div class="sub-q-header">
+        <span>Pages 26–27 &bull; Solemn Witness &amp; Primary Testimony Guide</span>
+        <span class="tariff-chip">PHASE 4 • COMPLICITY, BYSTANDERS &amp; RESCUE ACROSS EUROPE (1939–1945)</span>
+      </div>
+      
+      <div style="font-size: 0.80rem; color: #334155; margin-bottom: 7px;"><strong>Historical Bridge:</strong> Trace Raul Hilberg’s spectrum [6.1–6.4] and compare Source C (Danish rescue) against Source D (Vichy French police order) before writing on page 27.</div>
+      <table class="level-table" style="margin-bottom: 8px;"><thead><tr><th>Primary Voice</th><th>Testimony Focus</th></tr></thead><tbody><tr><td style="width: 28%; font-weight: 700;">Source C • Eyewitness &amp; Church Rescue Protest (Oct 1943)</td><td><strong>Danish Rescue Crossing &amp; Bishop Hans Fuglsang-Damgaard’s Pastoral Protest (3 Oct 1943)</strong><div style="font-style: italic; color: #334155; margin-top: 2px;">“Wherever Jews are persecuted as Jews on racial or religious grounds, it is the duty of the Christian Church to protest... Notwithstanding our differing religious beliefs, we shall fight to ensure that our Jewish brother…</div></td></tr>
+<tr><td style="width: 28%; font-weight: 700;">Source D • French Police Order — Read Critically (July 1942)</td><td><strong>Paris Prefecture of Police, Opération Vent Printanier (Vélodrome d’Hiver Roundup, 16–17 July 1942)</strong><div style="font-style: italic; color: #334155; margin-top: 2px;">“In accordance with instructions, 9,000 Parisian municipal police officers executed the arrest of foreign Jews across all 20 arrondissements. Total arrests: 13,152 individuals, including 3,118 men, 5,919 women, and 4,115…</div></td></tr></tbody></table>
+      <table class="level-table" style="margin-bottom: 8px;"><thead><tr><th>Perpetrator Euphemism</th><th>Historical Reality (Teacher Decoding Key)</th></tr></thead><tbody><tr><td style="width: 38%; font-weight: 700;">“Opération Vent Printanier” (Spring Wind)</td><td>Mass arrest of 13,152 Jewish civilians (4,115 children) held without food or water in a Paris stadium.</td></tr>
+<tr><td style="width: 38%; font-weight: 700;">“Transit to the East”</td><td>Deportation via Drancy straight to Auschwitz-Birkenau gas chambers.</td></tr></tbody></table>
+      <div class="clue-box" style="margin-bottom: 0;"><strong>Key Understanding Checks:</strong><ul style="margin: 4px 0 0 0; padding-left: 18px;"><li>Evaluated BOTH Source C (Danish rescue) and Source D (Vél d’Hiv order)</li><li>Explained provenance reliability (police record vs. public church protest)</li><li>Used non-binary European examples beyond Hitler and the SS</li></ul></div>
+    </div>
+      
+      <div class="sub-q-block">
+        <div class="sub-q-header">
+          <span>Page 27 &bull; Primary Source Enquiry • Content, Context &amp; Provenance (2 Paragraphs • 12 mins)</span>
+          <span class="tariff-chip">Non-Tariff Disciplinary Writing</span>
+        </div>
+        <div class="stem-line">Study Sources C and D. How useful are Sources C and D for an enquiry into the responses of ordinary people and authorities to Nazi persecution and deportations? Explain your answer using Sources C and D and your knowledge of the historical context.</div>
+        <div class="model-box">
+          <div class="wagoll-label">Exemplar Disciplinary Response (Top Band):</div>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Key Argument &amp; Evidence</div>
+        <p>Source C is highly useful for showing active rescue by ordinary citizens: this firsthand account describes how Danish fishermen, doctors, and neighbours hid families after Gestapo plans leaked in October 1943 and ferried over 7,200 Jews across the Øresund to neutral Sweden, saving over 99% of Denmark’s Jewish community. Its personal perspective reveals ordinary courage, though it covers only one local rescue network.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Deeper Explanation &amp; Verdict</div>
+        <p>Conversely, Source D, an official Paris Prefecture of Police order from July 1942, provides reliable administrative proof of state collaboration. It records French police carrying out Opération Vent Printanier to arrest 13,152 Jews—including 4,115 children—at the Vélodrome d’Hiver before deportation through Drancy, proving how Nazi genocide depended on European authorities as well as German squads.</p>
+      </div>
+        </div>
+        
+        <table class="level-table" style="margin-top: 8px;">
+          <thead>
+            <tr>
+              <th style="width: 33%;">Building (Partial Understanding)</th>
+              <th style="width: 33%;">Developing (Clear Understanding)</th>
+              <th style="width: 34%;">Mastery (Full Understanding)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Identifies key facts from both sources, but needs exact provenance comments explaining why a witness account and an official police record are valuable.</td>
+              <td>Covers both rescue and collaboration with accurate numbers. Adding how Source C’s personal view contrasts with Source D’s official bureaucracy (Vichy France, Drancy) reaches Top Model.</td>
+              <td><strong>Weighs content, provenance, and limits of both sources cleanly, contrasting Danish civic rescue (7,200 saved) with Vichy French police collaboration (13,152 arrested).</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="disc-box"><strong>Class Discussion:</strong> How does modern bureaucracy diffuse personal moral responsibility for catastrophic crimes?</div>
+    </div>
+    <div class="q-card">
+      <div class="page-pill-row">
+        <span class="page-pill">Printed Workbook pp. 28–31</span>
+        <span class="spec-pill">Enquiry 7 of 7 &bull; Year 9</span>
+      </div>
+      <div class="q-title">Enquiry 7: Liberation, Aftermath &amp; Legacy of Memory (1944–1948)</div>
+      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+        <strong>Big Enquiry Question:</strong> What was lost, and what does survivor testimony teach us?
+      </div>
+
+      
+    <div class="sub-q-block" style="margin-top: 0;">
+      <div class="sub-q-header">
+        <span>Page 28 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
+        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Winter 1944–45</div></td>
+          <td style="width: 34%; font-weight: 700;">Why did Himmler force starving inmates onto freezing death marches?</td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>As Allied armies closed in during winter 1944–1945 → Himmler emptied eastern camps to hide crimes and keep slave labour</li><li>Starving inmates marched in thin cotton clothes and wooden clogs → walked through snow with almost no food or water</li><li>SS guards shot anyone who fell behind → 200,000 to 250,000 prisoners died before Germany surrendered</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Jan–May 1945</div></td>
+          <td style="width: 34%; font-weight: 700;">What shocking scenes did British troops and Dimbleby find at Bergen-Belsen?</td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>On 15 April 1945, British troops entered Bergen-Belsen → found 60,000 starving inmates and 13,000 unburied corpses</li><li>BBC reporter Richard Dimbleby wept on air → described Bergen-Belsen to listeners as a world of a nightmare</li><li>Typhus and extreme starvation had ruined bodies → thousands of freed inmates died in those first spring weeks</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1945–1948</div></td>
+          <td style="width: 34%; font-weight: 700;">What hardships did survivors face in Displaced Persons camps after 1945?</td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>With borders still tight, over 250,000 homeless survivors lived in Displaced Persons camps → started schools and new families</li><li>In August 1945, Britain welcomed 300 orphaned young survivors → recovered beside England&#39;s Lake District lakes</li><li>Turning back the survivor ship SS Exodus in 1947 shocked the world → sped up Israel&#39;s founding in 1948</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1945–1948</div></td>
+          <td style="width: 34%; font-weight: 700;">How did the 1945 Nuremberg court and Raphael Lemkin reshape world law?</td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>At Nuremberg in November 1945, Allied judges rejected following orders → held leaders personally guilty for crimes against humanity</li><li>Four Allied nations tried top Nazi leaders together → sentenced twelve senior defendants to death</li><li>Scholar Raphael Lemkin coined the word genocide → led to the 1948 United Nations Genocide Convention</li></ul></td>
+        </tr>
+
+        <tr>
+          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Post-1945</div></td>
+          <td style="width: 34%; font-weight: 700;">What civilisation was lost in the Shoah, and why does memory matter?</td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Nazi Germany and its helpers murdered six million Jews, including 1.5 million children → two-thirds of European Jews</li><li>The Shoah destroyed a thousand-year world of Yiddish market towns, Vilna&#39;s academies, Warsaw&#39;s theatres, and Ladino songs</li><li>Writers like Elie Wiesel and Primo Levi shared their memories → gave meaning to Never Again for future generations</li></ul></td>
+        </tr></tbody>
+      </table>
+    </div>
+      
+    <div class="sub-q-block">
+      <div class="sub-q-header">
+        <span>Pages 30–31 &bull; Solemn Witness &amp; Primary Testimony Guide</span>
+        <span class="tariff-chip">PHASE 4 • LIBERATION, DISPLACEMENT, JUSTICE &amp; MEMORY (1944–1948)</span>
+      </div>
+      
+      <div style="font-size: 0.80rem; color: #334155; margin-bottom: 7px;"><strong>Historical Bridge:</strong> Weigh immediate Allied liberation [7.1–7.2] against ongoing post-war mortality, DP camps, and Kielce [7.3] alongside Nuremberg, Raphael Lemkin, and Primo Levi [7.4–7.5].</div>
+      <table class="level-table" style="margin-bottom: 8px;"><thead><tr><th>Primary Voice</th><th>Testimony Focus</th></tr></thead><tbody><tr><td style="width: 28%; font-weight: 700;">BBC Liberation Dispatch • Bergen-Belsen (15 April 1945)</td><td><strong>Richard Dimbleby (BBC Correspondent entering Bergen-Belsen with British 11th Armoured Division)</strong><div style="font-style: italic; color: #334155; margin-top: 2px;">“Here over an acre of ground lay dead and dying people... I must tell the exact truth of what I have seen with my own eyes, without a single word of exaggeration. No one in Britain or in the years to come must ever dare …</div></td></tr>
+<tr><td style="width: 28%; font-weight: 700;">DP Envoy Report (1945) &amp; Auschwitz Survivor Testimony (1947/76)</td><td><strong>Earl G. Harrison (Aug 1945) &amp; Primo Levi, If This Is a Man (Turin, 1947 / 1976)</strong><div style="font-style: italic; color: #334155; margin-top: 2px;">Harrison: “Many Jewish displaced persons... are living under guard behind barbed-wire fences... amidst crowded, frequently unsanitary and generally grim conditions.” — Primo Levi: “The need to tell our story to ‘the rest…</div></td></tr></tbody></table>
+      
+      <div class="clue-box" style="margin-bottom: 0;"><strong>Key Understanding Checks:</strong><ul style="margin: 4px 0 0 0; padding-left: 18px;"><li>Balanced immediate Allied liberation against post-1945 suffering</li><li>Cited concrete evidence (Belsen typhus, DP camps, Kielce 1946, SS Exodus)</li><li>Reached a clear, solemn verdict avoiding simplistic “happy endings”</li></ul></div>
+    </div>
+      
+      <div class="sub-q-block">
+        <div class="sub-q-header">
+          <span>Page 31 &bull; Judgement Essay • Agree, Disagree &amp; Verdict (Agree / Disagree / Verdict • 15 mins)</span>
+          <span class="tariff-chip">Non-Tariff Disciplinary Writing</span>
+        </div>
+        <div class="stem-line">‘The liberation of the concentration camps in 1945 marked the end of the suffering of Holocaust survivors.’ How far do you agree?</div>
+        <div class="model-box">
+          <div class="wagoll-label">Exemplar Disciplinary Response (Top Band):</div>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — First Factor / Point</div>
+        <p>On the one hand, Allied liberation in early 1945 ended systematic Nazi murder and daily camp terror. When Soviet troops liberated around 7,000 survivors at Auschwitz on 27 January 1945 and Britain’s 11th Armoured Division entered Bergen-Belsen on 15 April 1945, they halted the death marches and brought urgent water, food, and medical care to tens of thousands of starving prisoners.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Second Factor / Counter-Point</div>
+        <p>On the other hand, deep physical and emotional suffering lasted far beyond 1945. At Bergen-Belsen, thousands remained too weak to survive typhus and malnutrition in those first spring weeks, while survivors across Europe discovered that their families and thousand-year communities were gone among six million murdered Jews. With foreign borders largely shut, over 250,000 stateless people lived in Displaced Persons camps across Germany and Austria, ships like the <em>SS Exodus</em> were turned back from Palestine in 1947, and survivors returning to Poland faced deadly attacks such as the July 1946 Kielce pogrom.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Substantiated Verdict</div>
+        <p>Overall, I strongly disagree with the statement. Although 1945 ended Nazi extermination, bereavement, displacement, and lifelong trauma meant survivors’ suffering continued for decades.</p>
+      </div>
+        </div>
+        
+        <table class="level-table" style="margin-top: 8px;">
+          <thead>
+            <tr>
+              <th style="width: 33%;">Building (Partial Understanding)</th>
+              <th style="width: 33%;">Developing (Clear Understanding)</th>
+              <th style="width: 34%;">Mastery (Full Understanding)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Balances both sides and gives a clear verdict, but needs exact dates, numbers, and named examples (e.g. 27 January 1945, 250,000 in DP camps, Kielce pogrom).</td>
+              <td>Strong two-sided argument with accurate dates and examples (Auschwitz Jan 1945, Bergen-Belsen Apr 1945, 250,000 in DP camps, Kielce 1946). Adding exact camp figures and the SS Exodus completes Top Model.</td>
+              <td><strong>Solemn, well-balanced judgement essay pairing exact liberation details (27 Jan and 15 Apr 1945) with post-war realities (typhus, 250,000 in DP camps, SS Exodus, Kielce 1946) and a decisive verdict.</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="disc-box"><strong>Class Discussion:</strong> Why was liberation often accompanied by profound grief and trauma rather than celebration?</div>
+    </div>
+    <div class="q-card" style="border-color: #0284c7;">
+      <div class="page-pill-row">
+        <span class="page-pill" style="background: #0284c7;">Unit Chronology, Centrefold &amp; Progression Key</span>
+        <span class="spec-pill">Back Cover &amp; Mind-Map Quick Reference</span>
+      </div>
+      <div class="q-title">Whole-Unit Anchor Chronology &amp; Centrefold Map</div>
+      <div class="clue-box" style="margin-bottom: 10px;"><strong>Printed Centrefold / Visual Comparison Pages:</strong><ul style="margin: 4px 0 0 0; padding-left: 18px;"><li><strong>p. 4:</strong> Pre-War Diversity &amp; From Religious Anti-Judaism to Racial Antisemitism</li><li><strong>p. 8:</strong> Cumulative Exclusion, “Social Death” &amp; Closed International Borders (1933–1939)</li><li><strong>p. 12:</strong> Nazi Confinement vs. Jewish Spiritual Resistance (Amidah) in the Warsaw Ghetto</li><li><strong>p. 16:</strong> The Holocaust by Bullets &amp; Why “Ordinary Men” Became Killers</li><li><strong>p. 17:</strong> Barbarossa &amp; The Holocaust by Bullets (1941–1942)</li><li><strong>p. 18:</strong> Diversity, Persecution &amp; The Enclosed Ghettos</li><li><strong>p. 19:</strong> Resistance, Moral Witness &amp; Rebuilding Life</li><li><strong>p. 22:</strong> The “Final Solution”, Death-Camp Logistics &amp; Jewish Armed Uprisings</li></ul></div>
+      <table class="level-table" style="margin-bottom: 12px;">
+        <thead><tr><th>Spread</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+        <tbody>
+        <tr>
+          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 2–5</td>
+          <td style="width: 34%; font-weight: 700;">Pre-War Diversity &amp; Antisemitism</td>
+          <td>Around 9.5 million Jews lived across Europe → made up under two percent of Europe&#39;s people</td>
+        </tr>
+
+        <tr>
+          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 6–9</td>
+          <td style="width: 34%; font-weight: 700;">Stripping Rights &amp; Kristallnacht (1933–1939)</td>
+          <td>On 1 April 1933, SA stormtroopers picketed Jewish shops → smeared Jude on windows to scare away customers</td>
+        </tr>
+
+        <tr>
+          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 10–13</td>
+          <td style="width: 34%; font-weight: 700;">WWII Outbreak &amp; Ghettoisation (1939–1941)</td>
+          <td>Invading western Poland in September 1939 → placed over two million Polish Jews under Nazi control</td>
+        </tr>
+
+        <tr>
+          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 14–17</td>
+          <td style="width: 34%; font-weight: 700;">Barbarossa &amp; The Holocaust by Bullets (1941–1942)</td>
+          <td>On 22 June 1941, Hitler launched Operation Barbarossa → planned a racial war of extermination, or Vernichtungskrieg</td>
+        </tr>
+
+        <tr>
+          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 20–23</td>
+          <td style="width: 34%; font-weight: 700;">The &quot;Final Solution&quot; &amp; Armed Resistance (1942–1944)</td>
+          <td>Fifteen senior Nazis and civil servants met at Wannsee on 20 January 1942 → over half held university doctorates</td>
+        </tr>
+
+        <tr>
+          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 24–27</td>
+          <td style="width: 34%; font-weight: 700;">Responsibility, Complicity &amp; Rescue across Europe</td>
+          <td>Civil servants and lawyers acted as desk murderers → wrote citizenship bans and property seizures without firing guns</td>
+        </tr>
+
+        <tr>
+          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 28–31</td>
+          <td style="width: 34%; font-weight: 700;">Liberation, Aftermath &amp; Legacy of Memory (1944–1948)</td>
+          <td>As Allied armies closed in during winter 1944–1945 → Himmler emptied eastern camps to hide crimes and keep slave labour</td>
+        </tr></tbody>
+      </table>
+      <div class="q-title" style="margin-top: 8px;">KS3 Back-Cover 5-Band Progression Descriptors</div>
+      <table class="level-table">
+        <thead><tr><th style="width: 22%;">Band</th><th>What to Look For When Marking Enquiry Writing</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Emerging</strong></td><td>Identifies basic historical facts and names using starter stems with simple descriptive sentences.</td></tr>
+          <tr><td><strong>Developing</strong></td><td>Describes key events accurately using chronological dates and relevant factual details from the 5-Stage Spine.</td></tr>
+          <tr><td><strong>Secure</strong></td><td>Explains causes, consequences, or change over time clearly in structured PEEL paragraphs with accurate evidence.</td></tr>
+          <tr><td><strong>Advancing</strong></td><td>Compares factors or differing historical viewpoints analytically, linking evidence smoothly across paragraphs.</td></tr>
+          <tr><td><strong>Mastery</strong></td><td>Sustains a well-supported historical judgement weighing factor significance and primary source limitations.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  <footer style="margin-top: 22px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.73rem; color: #64748b; text-align: center; line-height: 1.5;">
+    The History Revision Hub &bull; The Shoah (1933–1948) Teacher Copy &bull; Independent Key Stage 3 Curriculum Resource
+  </footer>
+</body>
+</html>

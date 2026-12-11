@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-11T20:31:54.536Z",
+  "updatedAt": "2026-12-11T22:58:39.461Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "dda4c851576d8c4e555340f67c0f014ea17bffae85bcc24b65c181dcb4df8279",
@@ -2412,11 +2412,11 @@
       "uploadedAt": "2026-12-09T23:54:41.231Z"
     },
     "pdfs/australia_pupil_workbook.pdf": {
-      "sha256": "c4d4294578aaaaea3ddcdf89032bfa228bd967b71a150ebaeb4176073a54246b",
-      "md5": "2dde92027df1730856abdbe6a93bdc1c",
-      "bytes": 6388781,
-      "mtimeMs": 1796990864213,
-      "uploadedAt": "2026-12-11T12:09:33.347Z"
+      "sha256": "5daee58515ba41addcda0f729278995372e6c14e9371bdfbd5ba1587ef5c56d2",
+      "md5": "2a6992a7530c4eda3581918b86e5b6a4",
+      "bytes": 6277045,
+      "mtimeMs": 1797029560719,
+      "uploadedAt": "2026-12-11T22:54:20.245Z"
     },
     "pdfs/australia_retrieval_answer_key.pdf": {
       "sha256": "0ea520037bd3090593786f40cd534cc6ffbac8aa4e3fb057fa442ee1eff2496b",
@@ -2447,25 +2447,25 @@
       "uploadedAt": "2026-12-11T13:18:10.065Z"
     },
     "pdfs/australia/australia_lesson_03_workbook.pdf": {
-      "sha256": "1acc1e3d6bca8a9522c3851c9502ca94ced7db4b8978330041d5036a493b2638",
-      "md5": "704e796593a967f26f6a6ad95a0cc0e1",
-      "bytes": 865058,
-      "mtimeMs": 1796990864162,
-      "uploadedAt": "2026-12-11T12:09:32.812Z"
+      "sha256": "3af57bfb7b7adab711a6286887067eefd130da2af94845d684f619e4ae8acd50",
+      "md5": "f0c6cae24a3881f772f05e2acfac9e8b",
+      "bytes": 788366,
+      "mtimeMs": 1797029565648,
+      "uploadedAt": "2026-12-11T22:54:20.106Z"
     },
     "pdfs/australia/australia_lesson_02_workbook.pdf": {
-      "sha256": "41da5ba259ee12420878051dc2b7969ecd1cc01b25d9126b62aebddcb2ece571",
-      "md5": "f8b1a3d5e5b822f52ff7b10c0babdd1b",
-      "bytes": 2511783,
-      "mtimeMs": 1796990864153,
-      "uploadedAt": "2026-12-11T12:09:33.155Z"
+      "sha256": "9fbc8f5ce9d8b6835c1f0c35dbb7cb17b6b97dcda30da121892aad97ad726a91",
+      "md5": "fe7baf8cabedbb6429755288efd70b52",
+      "bytes": 2403602,
+      "mtimeMs": 1797029564646,
+      "uploadedAt": "2026-12-11T22:54:19.347Z"
     },
     "pdfs/australia/australia_lesson_04_workbook.pdf": {
-      "sha256": "785b6d764970ac2cff2e364b943f5ca6fb22bb7d342cc499a1a6fb3d181a7933",
-      "md5": "d3a6be438486d6a2942b3e0f310a8662",
-      "bytes": 861500,
-      "mtimeMs": 1796990864168,
-      "uploadedAt": "2026-12-11T12:09:33.045Z"
+      "sha256": "093a759f4800d91001d2fef6310ff64048b94d1d9337610644928e3526d824fd",
+      "md5": "56b1a487877cb443a49b194504c88125",
+      "bytes": 788632,
+      "mtimeMs": 1797029566595,
+      "uploadedAt": "2026-12-11T22:54:19.531Z"
     },
     "pdfs/australia/australia_Guided_Quick_Story_Pack.pdf": {
       "sha256": "3ecdd5565c9510667a5b890989338c1de49446d0eafd8033d82375f28b622d1b",
@@ -2475,11 +2475,11 @@
       "uploadedAt": "2026-12-09T23:54:41.602Z"
     },
     "pdfs/australia/australia_lesson_05_workbook.pdf": {
-      "sha256": "855bd49bee8dc14fa623ce942f65f37ee9804773b41694a79ff2749adb187bfb",
-      "md5": "21595864eca49ec0e103dd9ca79ea607",
-      "bytes": 804605,
-      "mtimeMs": 1796990864176,
-      "uploadedAt": "2026-12-11T12:09:33.129Z"
+      "sha256": "781c4878cf8f26e3846a58e25124fc781d43b6e56d32b01ba8a8c9184fcbbfb7",
+      "md5": "b7cf45ecbbf58e2bbec45ebcf340a6e1",
+      "bytes": 728077,
+      "mtimeMs": 1797029567490,
+      "uploadedAt": "2026-12-11T22:54:19.623Z"
     },
     "pdfs/callsign_archive/callsign_archive_source_bibliography.pdf": {
       "sha256": "2e35caf99c4cc426b1075657642cfbafbfe80d616416a9f3386a8b503ba58501",
@@ -2489,11 +2489,11 @@
       "uploadedAt": "2026-12-09T23:54:41.662Z"
     },
     "pdfs/australia/australia_lesson_01_workbook.pdf": {
-      "sha256": "81c57e893900d460a27e882bf39e06981f8084a4d57e8e5beedfabf17ed5a774",
-      "md5": "a904a2a2637a1eb1db1452861ad261aa",
-      "bytes": 864283,
-      "mtimeMs": 1796990864127,
-      "uploadedAt": "2026-12-11T12:09:32.858Z"
+      "sha256": "0babfee067d472e3f521253aa5f9241d82274acc373942e09d810f009842dc6c",
+      "md5": "050f924de36717be6154969448aab909",
+      "bytes": 831631,
+      "mtimeMs": 1797029563441,
+      "uploadedAt": "2026-12-11T22:54:19.763Z"
     },
     "pdfs/australia/australia_source_bibliography.pdf": {
       "sha256": "cd7240f1911c26f448f0432d5d2e0fb0129607ea040812ffef24842c50de2316",
@@ -2776,11 +2776,11 @@
       "uploadedAt": "2026-12-11T14:48:24.732Z"
     },
     "pdfs/cold_war_pupil_workbook.pdf": {
-      "sha256": "82c1421034b6f39e267f14924e36d6ac508fa4e5c111d2e723bb762a68c91d35",
-      "md5": "4ffc466d5dc1bbeaf3b0be1b4f038689",
-      "bytes": 6898247,
-      "mtimeMs": 1797020992623,
-      "uploadedAt": "2026-12-11T20:31:54.186Z"
+      "sha256": "498ce0c3551b28362390c297f2d22cea915e2e4555a5fad12483284b3e34780f",
+      "md5": "541ab9e1704798fbe6b7b6bd09207b84",
+      "bytes": 6768985,
+      "mtimeMs": 1797029533888,
+      "uploadedAt": "2026-12-11T22:54:20.087Z"
     },
     "pdfs/cold_war_scheme_of_work.pdf": {
       "sha256": "31baa7cd5636bc0f36a7e48c1d7e934dab7657221cc501ac57aa7c547fbd8318",
@@ -2818,18 +2818,18 @@
       "uploadedAt": "2026-12-11T12:09:34.889Z"
     },
     "pdfs/cold_war/cold_war_lesson_03_workbook.pdf": {
-      "sha256": "792e89c370811ec4b0d8a321968a3666e125c5a660a6844afc329c96610e3d95",
-      "md5": "cd561f769bc03a48284b2ebcbe1f44bf",
-      "bytes": 2648085,
-      "mtimeMs": 1797020998031,
-      "uploadedAt": "2026-12-11T20:31:54.087Z"
+      "sha256": "cdb8d7dcc2c405e16f6be5263941b7cf2c96dd780fec35d386da16443c6eaf4f",
+      "md5": "abbdd8e14142402f16e6147f2a3a3bb8",
+      "bytes": 2587241,
+      "mtimeMs": 1797029539030,
+      "uploadedAt": "2026-12-11T22:54:19.996Z"
     },
     "pdfs/cold_war/cold_war_lesson_01_workbook.pdf": {
-      "sha256": "3cc2140fd9a1ff09152c082e407db68fc311338eeac98392dedf3cacfed26acf",
-      "md5": "b1413e42741da1c65ba78f96d45238ee",
-      "bytes": 959959,
-      "mtimeMs": 1797020995490,
-      "uploadedAt": "2026-12-11T20:31:53.945Z"
+      "sha256": "2f84f464f71872a55263ca04538f07551ed67571c90f06de87ecf83276c71d3c",
+      "md5": "d00495ff262f928decd650c8eb9e98e3",
+      "bytes": 879522,
+      "mtimeMs": 1797029536642,
+      "uploadedAt": "2026-12-11T22:54:19.745Z"
     },
     "pdfs/cold_war/cold_war_Guided_Quick_Story_Pack.pdf": {
       "sha256": "45f815aab8f91ee56a1b53117c0d7baea6d2cba5c420cd468374dd67f6b80fe5",
@@ -2839,39 +2839,39 @@
       "uploadedAt": "2026-12-09T23:54:44.818Z"
     },
     "pdfs/cold_war/cold_war_lesson_02_workbook.pdf": {
-      "sha256": "838707b78ddc2869db46b1c02ce8e9f69615678e289f1b791b538f2e74d1824d",
-      "md5": "1c615f1f76c4a35adfa55b2373aa7e44",
-      "bytes": 976200,
-      "mtimeMs": 1797020996624,
-      "uploadedAt": "2026-12-11T20:31:54.087Z"
+      "sha256": "e2da60a0060446714aebe0c0997f124e1e2a2c0f8be2f84270655e164d4ab14d",
+      "md5": "35f3056438cb4afb83e1fda78a28a8fb",
+      "bytes": 937937,
+      "mtimeMs": 1797029537770,
+      "uploadedAt": "2026-12-11T22:54:19.694Z"
     },
     "pdfs/cold_war/cold_war_lesson_06_workbook.pdf": {
-      "sha256": "c941cd258742dd782d9cca4ba212059795150f9ccab71ee9a99fdc0e6a25d8df",
-      "md5": "6e4d1f4f83459f94a6539d125d714368",
-      "bytes": 900492,
-      "mtimeMs": 1797021001676,
-      "uploadedAt": "2026-12-11T20:31:54.189Z"
+      "sha256": "d85a1ffe72af295889c0f40c863e4e9e4adefa7f1df766436e21e8b59d301ac2",
+      "md5": "11f58c01bfc92b6ab5c52716bb4c9a5c",
+      "bytes": 857241,
+      "mtimeMs": 1797029542152,
+      "uploadedAt": "2026-12-11T22:54:19.978Z"
     },
     "pdfs/cold_war/cold_war_lesson_07_workbook.pdf": {
-      "sha256": "55c14008c9d9195b55383e85bd4c0623faed55764fe9e2b31f2bd038defc42c0",
-      "md5": "70249146551b137ae0c9aac21b93f9fd",
-      "bytes": 961722,
-      "mtimeMs": 1797021002846,
-      "uploadedAt": "2026-12-11T20:31:54.360Z"
+      "sha256": "aa8d44145c85b841566dae0bc8b2cd656e0eaa59ae5f6e1b05eff5bd98226e70",
+      "md5": "008a7ddfe3499a188149f466a1e39abf",
+      "bytes": 880156,
+      "mtimeMs": 1797029543228,
+      "uploadedAt": "2026-12-11T22:54:20.150Z"
     },
     "pdfs/cold_war/cold_war_lesson_04_workbook.pdf": {
-      "sha256": "bc846c2c636302fcf4d8862e7cbb67b9be9e381927553c5e2e79394ef685b91d",
-      "md5": "3a08a9c7db8acb8fb6b57007f16eaa40",
-      "bytes": 905061,
-      "mtimeMs": 1797020999180,
-      "uploadedAt": "2026-12-11T20:31:53.933Z"
+      "sha256": "fca0afba9988f4a96e5c03ec0d9ac5081cc728dc18b91bb985b006e38815f85e",
+      "md5": "4428d9d9c4df15d98d316864b96bd3c2",
+      "bytes": 866516,
+      "mtimeMs": 1797029539944,
+      "uploadedAt": "2026-12-11T22:54:19.852Z"
     },
     "pdfs/cold_war/cold_war_lesson_05_workbook.pdf": {
-      "sha256": "43e52ae744502679bdcece8d5357ae1e65128adc68db96845a9966d1a4c9775d",
-      "md5": "83bb4ee70dd7299156fdcd42089ad7e2",
-      "bytes": 2344622,
-      "mtimeMs": 1797021000551,
-      "uploadedAt": "2026-12-11T20:31:54.088Z"
+      "sha256": "4dd01a2a27688018f3afa55d0d5c6627b5a90af7352dafbd756576c12db0dc56",
+      "md5": "9a851695ebf914a9c1e09495c45413c6",
+      "bytes": 2283253,
+      "mtimeMs": 1797029541245,
+      "uploadedAt": "2026-12-11T22:54:20.093Z"
     },
     "pdfs/cold_war/cold_war_source_bibliography.pdf": {
       "sha256": "6cad51547da1ed64fb4162fa058e9a73e38000d81922c4c1f97cfbbd048d17b5",
@@ -4001,11 +4001,11 @@
       "uploadedAt": "2026-12-11T12:09:39.987Z"
     },
     "pdfs/first_british_empire_pupil_workbook.pdf": {
-      "sha256": "58578c72385b689706891d01e3b2af5cbe1e52b4cd179d8f2c5d8fec3ab787f8",
-      "md5": "889b76f77bad21736b44d44bc815f392",
-      "bytes": 5577442,
-      "mtimeMs": 1796990837149,
-      "uploadedAt": "2026-12-11T12:09:40.198Z"
+      "sha256": "dd45d6e4bc3e6b0a02f143dfc1ee3df6a1a75de9a75e3a84987671f947c5c4be",
+      "md5": "33ad9449de940c910f0bac3737aa8c4c",
+      "bytes": 5543959,
+      "mtimeMs": 1797029547670,
+      "uploadedAt": "2026-12-11T22:54:20.374Z"
     },
     "pdfs/first_british_empire_textbook.pdf": {
       "sha256": "83595c927ac61c114b735517c94d8c95ea41c5894661f07328196b80a8ee11f3",
@@ -4015,25 +4015,25 @@
       "uploadedAt": "2026-12-11T12:09:40.128Z"
     },
     "pdfs/first_british_empire/first_british_empire_lesson_02_workbook.pdf": {
-      "sha256": "2c4033a0b06520ed7468de875e0b78f3e95a1b9e893908f72598814f19d90aac",
-      "md5": "d81180f022b68c435a9ecfeae4608eaa",
-      "bytes": 1345480,
-      "mtimeMs": 1796990837076,
-      "uploadedAt": "2026-12-11T12:09:40.487Z"
+      "sha256": "f14b94241db13f3ee666f555949ac6b394ec3ddb219e10bd8ee9344683585f61",
+      "md5": "52918e34a3f18e5e09589428b8f99868",
+      "bytes": 1258670,
+      "mtimeMs": 1797029551522,
+      "uploadedAt": "2026-12-11T22:54:20.396Z"
     },
     "pdfs/first_british_empire/first_british_empire_lesson_03_workbook.pdf": {
-      "sha256": "0ea3aa3498859cac0fc09e7b5e0ac896c22f082c8c85fcdc7fbe5752d3c43e22",
-      "md5": "c3c394d704429125ba21d3f7ee2e85fa",
-      "bytes": 875216,
-      "mtimeMs": 1796990837082,
-      "uploadedAt": "2026-12-11T12:09:40.013Z"
+      "sha256": "f1a307198b39a985a70b854c52371b00b57fe80ee88ecaa3e3729bdd4a7374f3",
+      "md5": "2b349e229ed230085ba16252d0b34d97",
+      "bytes": 823549,
+      "mtimeMs": 1797029552569,
+      "uploadedAt": "2026-12-11T22:54:20.291Z"
     },
     "pdfs/first_british_empire/first_british_empire_lesson_01_workbook.pdf": {
-      "sha256": "abf12e5f046af9cb0bd1b127af05e8345a344546a8f33f790a81cda52f4a5f11",
-      "md5": "36a3085cdc6d49332ebb4bfe0bc8d5f4",
-      "bytes": 942389,
-      "mtimeMs": 1796990837065,
-      "uploadedAt": "2026-12-11T12:09:39.959Z"
+      "sha256": "5ecc697b30fe234abae2670dc8374bc4e9929e1ecd840835ac5bb10a597f5f54",
+      "md5": "353065cccf29cbfbef0563d4199776d8",
+      "bytes": 875869,
+      "mtimeMs": 1797029550427,
+      "uploadedAt": "2026-12-11T22:54:20.509Z"
     },
     "pdfs/first_british_empire/first_british_empire_Guided_Quick_Story_Pack.pdf": {
       "sha256": "b693a5bba138c130131cee692a71fc5c4226e19551131476097da881ac9c01d8",
@@ -4043,32 +4043,32 @@
       "uploadedAt": "2026-12-09T23:54:55.872Z"
     },
     "pdfs/first_british_empire/first_british_empire_lesson_04_workbook.pdf": {
-      "sha256": "992fae02f6cd528955379556d21dd5da351712e92ba13e3668fa30b20a27b46e",
-      "md5": "6a0e951f717d2aedec6f7b07db889c90",
-      "bytes": 882632,
-      "mtimeMs": 1796990837091,
-      "uploadedAt": "2026-12-11T12:09:40.096Z"
+      "sha256": "f1bd9e9160c66ff55f6f86ac7d725706225b486799686c95b6b6eb6b9118f522",
+      "md5": "ac375beb5642f31c624bd5774a433458",
+      "bytes": 783070,
+      "mtimeMs": 1797029553490,
+      "uploadedAt": "2026-12-11T22:54:20.491Z"
     },
     "pdfs/first_british_empire/first_british_empire_lesson_05_workbook.pdf": {
-      "sha256": "0f4d79f8b253c249e6dfb292ed1843ffc7fe02b622894c6512406050612e8154",
-      "md5": "334ba17b8127d640bde858faed094fd5",
-      "bytes": 863485,
-      "mtimeMs": 1796990837098,
-      "uploadedAt": "2026-12-11T12:09:40.071Z"
+      "sha256": "85ec27e61a206ce715ce5fa2b8ef328564e7d099822deb0141ba64d1121a7d53",
+      "md5": "b3545c1bb51773301ce991920ae5c019",
+      "bytes": 778694,
+      "mtimeMs": 1797029554437,
+      "uploadedAt": "2026-12-11T22:54:20.598Z"
     },
     "pdfs/first_british_empire/first_british_empire_lesson_06_workbook.pdf": {
-      "sha256": "c14444bb3c16ba7f4160729d5e72fee0fc3441c526b30bfe79e9aeef7e361b5d",
-      "md5": "dbb9c9dd00ba8effb84b3c191e0e84f6",
-      "bytes": 868578,
-      "mtimeMs": 1796990837107,
-      "uploadedAt": "2026-12-11T12:09:40.261Z"
+      "sha256": "3f70c9e48557310d854ea1bbdb2e8bc76513767f4f3414acaed67deeda320191",
+      "md5": "f2a7c2b314fcb9d3fbd57632b6f65dcf",
+      "bytes": 801860,
+      "mtimeMs": 1797029555389,
+      "uploadedAt": "2026-12-11T22:54:20.541Z"
     },
     "pdfs/first_british_empire/first_british_empire_lesson_07_workbook.pdf": {
-      "sha256": "e1db3a86a42f4549c948fbb002c98bcb25e924c5b91534e4fe63eb7e2d138c85",
-      "md5": "254db06a6c3009006b0bfd4d1c381d68",
-      "bytes": 814190,
-      "mtimeMs": 1796990837113,
-      "uploadedAt": "2026-12-11T12:09:40.236Z"
+      "sha256": "4e302979bda790cb93244c96d6000213ffb5da820a6f4f0f1a1ff08219714936",
+      "md5": "aaba987f41075ee93f24355dd652b109",
+      "bytes": 762587,
+      "mtimeMs": 1797029556335,
+      "uploadedAt": "2026-12-11T22:54:20.523Z"
     },
     "pdfs/first_british_empire/first_british_empire_source_bibliography.pdf": {
       "sha256": "a228f2ce0d8e9469725ad4bd372f6e4fc083b8adc56303e346aeebcde77b00fe",
@@ -4400,11 +4400,11 @@
       "uploadedAt": "2026-12-11T13:18:10.300Z"
     },
     "pdfs/great_war_pupil_workbook.pdf": {
-      "sha256": "3c4c254ad61bb2d398229dd9cfa98c211a2cf43c244b9073152cdf3970be24bb",
-      "md5": "2500f3db5dcfe85f108804a86da5bdd7",
-      "bytes": 6168047,
-      "mtimeMs": 1796994262302,
-      "uploadedAt": "2026-12-11T13:07:45.791Z"
+      "sha256": "d16c76df3f980844855bdd9ee883fcd267edea5618b78b355826b2e4f02253bb",
+      "md5": "af0dfd7f3ba51d7f0f479fc8c29e33de",
+      "bytes": 6020179,
+      "mtimeMs": 1797029423752,
+      "uploadedAt": "2026-12-11T22:54:20.872Z"
     },
     "pdfs/great_war_retrieval_companion.pdf": {
       "sha256": "0595004e2487838185e47b31180b3f16a4f331f859a32c44ecdf960ff5a6a320",
@@ -4414,11 +4414,11 @@
       "uploadedAt": "2026-12-11T12:09:40.829Z"
     },
     "pdfs/great_war/great_war_lesson_02_workbook.pdf": {
-      "sha256": "3ba46794e76c6719868a7e48726c93895a58a67a9354dcf9d2dc413b846f08b3",
-      "md5": "6ba30351c4888bc4ca5fd328c6eed175",
-      "bytes": 921217,
-      "mtimeMs": 1796994266173,
-      "uploadedAt": "2026-12-11T13:07:45.855Z"
+      "sha256": "8d52a4e97da850413541580540cea540f4c5943c47a3c77ed6fdefba643950a6",
+      "md5": "22743c516cd036ce015c81f7b8eb04eb",
+      "bytes": 843747,
+      "mtimeMs": 1797029427699,
+      "uploadedAt": "2026-12-11T22:54:20.839Z"
     },
     "pdfs/great_war_textbook.pdf": {
       "sha256": "724eef5cb582a427b4ad4731d89b334d76865d3c8290b0c81cf0fac97a1134b5",
@@ -4428,39 +4428,39 @@
       "uploadedAt": "2026-12-11T13:07:44.912Z"
     },
     "pdfs/great_war/great_war_lesson_05_workbook.pdf": {
-      "sha256": "c1a27efb1540c4cf2ac0097c11f9d4c2af8202885dd5d244d0ad0172679b4fcd",
-      "md5": "0e4c364b44d5f845003f702d6e4b9d14",
-      "bytes": 869291,
-      "mtimeMs": 1796994269729,
-      "uploadedAt": "2026-12-11T13:07:45.120Z"
+      "sha256": "4c9ae34634ed6951932853454f5ad4a8179a5ab5ce9bfb22eaef2272d5dd35e6",
+      "md5": "51b28a75577d4a720d9a7005db775932",
+      "bytes": 791987,
+      "mtimeMs": 1797029430633,
+      "uploadedAt": "2026-12-11T22:54:20.956Z"
     },
     "pdfs/great_war/great_war_lesson_04_workbook.pdf": {
-      "sha256": "93e1ba63bfe04c8cacc21c89404af7ceb032b5d204ddb80f45d609b284f8b7c3",
-      "md5": "951d07361504a0cccf521b77e27cee61",
-      "bytes": 2197044,
-      "mtimeMs": 1796994268625,
-      "uploadedAt": "2026-12-11T13:07:44.635Z"
+      "sha256": "a5e2074f405e58c722ce8a82cf27545ed0d05ed56cc087e09c9e49524bd3d3cc",
+      "md5": "40a6ebb99d541dd044b75849677cc07b",
+      "bytes": 2138955,
+      "mtimeMs": 1797029429643,
+      "uploadedAt": "2026-12-11T22:54:20.926Z"
     },
     "pdfs/great_war/great_war_lesson_03_workbook.pdf": {
-      "sha256": "ba36bcf3ab7488cb3a4a0c10c53a58c2e6a5a28441672ace372ddc192f0af872",
-      "md5": "283a367c4df071b830b21df264bae9e3",
-      "bytes": 916878,
-      "mtimeMs": 1796994267344,
-      "uploadedAt": "2026-12-11T13:07:44.900Z"
+      "sha256": "097c8141d0f2a581446a1dc84fd914f417d3d5f5442462eeaecae9e9a1df929a",
+      "md5": "c91579db580822380698be60fe6bdeb7",
+      "bytes": 808474,
+      "mtimeMs": 1797029428613,
+      "uploadedAt": "2026-12-11T22:54:20.857Z"
     },
     "pdfs/great_war/great_war_lesson_01_workbook.pdf": {
-      "sha256": "c2564e6599518afdb02cb94ced2e566015a335154adb6b6e33ad7f414968777c",
-      "md5": "01363514977962a9e7a85159920840a6",
-      "bytes": 989280,
-      "mtimeMs": 1796994265063,
-      "uploadedAt": "2026-12-11T13:07:44.883Z"
+      "sha256": "40a2e231aaf1c05807b546d1cd3bfb50a184c4d2a558fc07bcb2a6c9859db7a4",
+      "md5": "c0cf5419b4307d741a21ad585c21500b",
+      "bytes": 852930,
+      "mtimeMs": 1797029426663,
+      "uploadedAt": "2026-12-11T22:54:20.664Z"
     },
     "pdfs/great_war/great_war_lesson_06_workbook.pdf": {
-      "sha256": "b1d0754c42728cdbcc9ef849f8fab3dc3297ff009fe2a5accc264c7551c332e1",
-      "md5": "e8d4564a1d70cc06f4140aa8d1a00e0b",
-      "bytes": 218601,
-      "mtimeMs": 1796994270055,
-      "uploadedAt": "2026-12-11T13:07:44.924Z"
+      "sha256": "c462537a7ce1fe5bc7c94b4f83365c28497416cdb9174b7aced4a7cd768b7681",
+      "md5": "f29bc0c011e106c0f437d44fd907ca88",
+      "bytes": 217824,
+      "mtimeMs": 1797029430964,
+      "uploadedAt": "2026-12-11T22:54:20.891Z"
     },
     "pdfs/great_war/great_war_Guided_Quick_Story_Pack.pdf": {
       "sha256": "d33b132a917f63cfcacc9fc9f679e59bb6f470f574f3e95bb328132f61431a64",
@@ -4743,11 +4743,11 @@
       "uploadedAt": "2026-12-11T12:09:42.922Z"
     },
     "pdfs/industrialisation_and_empire_pupil_workbook.pdf": {
-      "sha256": "c339723823daa0099b2d6f0ca78540976e5aea7c93c598790a09a6d6cb917188",
-      "md5": "f3188dd7640f1af6ecdcf084323157d4",
-      "bytes": 9545230,
-      "mtimeMs": 1796990864364,
-      "uploadedAt": "2026-12-11T12:09:44.228Z"
+      "sha256": "5f4f7c797d0cbb0fbad549f0fa029ebcbb6109d6ea72c6609d8f7b2f0401818a",
+      "md5": "e78a3baec0b112aa30e0cf3fe3d8e7af",
+      "bytes": 9436066,
+      "mtimeMs": 1797029390418,
+      "uploadedAt": "2026-12-11T22:54:21.578Z"
     },
     "pdfs/industrialisation_and_empire_textbook.pdf": {
       "sha256": "2a1e3b0f0ff050e4d5aa1c74e5ce6aa2d779eb17751e6475acf3668199530b34",
@@ -4757,11 +4757,11 @@
       "uploadedAt": "2026-12-11T12:09:42.975Z"
     },
     "pdfs/industrialisation_and_empire/industrialisation_and_empire_lesson_01_workbook.pdf": {
-      "sha256": "261d65884674c630f4725139e82c8e9c4af4a4097164e23610afb753d79ef2f8",
-      "md5": "e1d1ca7046570c805142300b56bf6f4f",
-      "bytes": 940579,
-      "mtimeMs": 1796990864249,
-      "uploadedAt": "2026-12-11T12:09:43.143Z"
+      "sha256": "bb0abae5509cf57c9a8f72fea2991b49c05abbc1ddcf3937f6ef43d8195c0f6b",
+      "md5": "53f3b741a3fe551cf4bd839a5b2fa441",
+      "bytes": 909671,
+      "mtimeMs": 1797029395011,
+      "uploadedAt": "2026-12-11T22:54:21.011Z"
     },
     "pdfs/industrialisation_and_empire/industrialisation_and_empire_Guided_Quick_Story_Pack.pdf": {
       "sha256": "f9118b4cbfd1045312afea470da729867f45eac6f37a47f925792fbb6de16630",
@@ -4771,11 +4771,11 @@
       "uploadedAt": "2026-12-09T23:55:02.174Z"
     },
     "pdfs/industrialisation_and_empire/industrialisation_and_empire_lesson_02_workbook.pdf": {
-      "sha256": "551fabe72df944497b7e89e6aa976411056ba9f6893cd8178873173e2cb1975b",
-      "md5": "b58ff2f4fb733fcdef15e551253dbe4a",
-      "bytes": 870197,
-      "mtimeMs": 1796990864257,
-      "uploadedAt": "2026-12-11T12:09:43.156Z"
+      "sha256": "134c867a09d6d8dd55783937c704a6886e8cd58517fec9d113cdbb174619a6d7",
+      "md5": "b3019d597f34a88a0831a1e28b6f49b2",
+      "bytes": 838734,
+      "mtimeMs": 1797029395847,
+      "uploadedAt": "2026-12-11T22:54:21.264Z"
     },
     "pdfs/industrialisation_and_empire_scheme_of_work.pdf": {
       "sha256": "a59138174f594eda74dd09884c7b5beb93d80ae41250020fd7779d197bd4fffe",
@@ -4785,25 +4785,25 @@
       "uploadedAt": "2026-12-11T13:18:10.109Z"
     },
     "pdfs/industrialisation_and_empire/industrialisation_and_empire_lesson_03_workbook.pdf": {
-      "sha256": "3f4b09e0c14ad32de14f045c2e96c9f3d9e016c0722df2a641933259e16922d6",
-      "md5": "be056b3ae49dcaebd6f3139ee6de142a",
-      "bytes": 948563,
-      "mtimeMs": 1796990864264,
-      "uploadedAt": "2026-12-11T12:09:43.547Z"
+      "sha256": "0272d3c405cd4481df5d86f9b9851f386be5ab65eaf39d300206a603cad0d079",
+      "md5": "283dcac944a64c69caa9338415971641",
+      "bytes": 917014,
+      "mtimeMs": 1797029396690,
+      "uploadedAt": "2026-12-11T22:54:21.065Z"
     },
     "pdfs/industrialisation_and_empire/industrialisation_and_empire_lesson_04_workbook.pdf": {
-      "sha256": "f48f76172585243a6fd2658751ba3b37866cb0b118c8e1a4aab83f442a40fd80",
-      "md5": "cff7dc424c49ea53bf9917d2afb3fcb0",
-      "bytes": 2019762,
-      "mtimeMs": 1796990864280,
-      "uploadedAt": "2026-12-11T12:09:43.197Z"
+      "sha256": "e33b8394eb32ae17a26678dd7107b3ffe3eb0cd439e7456d601810651fdd84ec",
+      "md5": "961b45df8291035f9b02fc581a351244",
+      "bytes": 1997386,
+      "mtimeMs": 1797029397580,
+      "uploadedAt": "2026-12-11T22:54:21.231Z"
     },
     "pdfs/industrialisation_and_empire/industrialisation_and_empire_lesson_05_workbook.pdf": {
-      "sha256": "156444b568130e67b331157ae5011f6beb26307da510169967cd36157e57b05d",
-      "md5": "0589d7d661dea50220f25c90c39afa5c",
-      "bytes": 909351,
-      "mtimeMs": 1796990864288,
-      "uploadedAt": "2026-12-11T12:09:43.179Z"
+      "sha256": "426263d306a16de914c9852c081446cbbef8a9bad66eb630fb6190351385b537",
+      "md5": "74c679980f555a1e50c3e2299822e731",
+      "bytes": 859822,
+      "mtimeMs": 1797029398535,
+      "uploadedAt": "2026-12-11T22:54:21.199Z"
     },
     "pdfs/industrialisation_and_empire/industrialisation_and_empire_source_bibliography.pdf": {
       "sha256": "acc8ccd220968d55168edccb05ef5a12bee411a82ccfe4fc1637e03299a69d57",
@@ -9832,11 +9832,11 @@
       "uploadedAt": "2026-12-11T14:48:26.317Z"
     },
     "pdfs/post_war_britain_pupil_workbook.pdf": {
-      "sha256": "8927bc6ff5f5c4504ceea76b5ca3140359823cab44c55b85330e7608e6088de1",
-      "md5": "b0eb093aee3bd22a9ea1461ecde1864b",
-      "bytes": 5703962,
-      "mtimeMs": 1797000455919,
-      "uploadedAt": "2026-12-11T14:48:26.635Z"
+      "sha256": "8bf531137104500e3631dd0f0f6b9239b06e146c8c428570b0b419c36515f827",
+      "md5": "655aa278e3b8bb868528bbd3b2351943",
+      "bytes": 5532481,
+      "mtimeMs": 1797029581466,
+      "uploadedAt": "2026-12-11T22:54:21.976Z"
     },
     "pdfs/post_war_britain_retrieval_companion.pdf": {
       "sha256": "cae9fca9f27fdd2321ba648b99a2338762e5e46362900fdd7f91534b7421cb98",
@@ -9853,18 +9853,18 @@
       "uploadedAt": "2026-12-11T13:18:10.645Z"
     },
     "pdfs/post_war_britain/post_war_britain_lesson_03_workbook.pdf": {
-      "sha256": "12cb35a04c9a5eb5f423aa9ccdcd1168da9753fbe946a4fe52a73a2337d6564d",
-      "md5": "3c6273d51944597dfabc6930267426a1",
-      "bytes": 952801,
-      "mtimeMs": 1797000460972,
-      "uploadedAt": "2026-12-11T14:48:26.679Z"
+      "sha256": "dab1a82a32dc3611b52e7f51b6f5a9656c5f7150c908c920b3834a0427e0a055",
+      "md5": "6d910c69c3016a635741085e3fb9e384",
+      "bytes": 849257,
+      "mtimeMs": 1797029586253,
+      "uploadedAt": "2026-12-11T22:54:21.461Z"
     },
     "pdfs/post_war_britain/post_war_britain_lesson_01_workbook.pdf": {
-      "sha256": "dbdeccd24f098dfb43c478e55c2ec30a997370979f3e8deec71ebe626b45451f",
-      "md5": "49ed0c85a429be47d6881792223c3f00",
-      "bytes": 974027,
-      "mtimeMs": 1797000458704,
-      "uploadedAt": "2026-12-11T14:48:26.511Z"
+      "sha256": "16e3ff04f40ce02347973ef5f108798708ba3dc4b7237b52a253f8266ed366e1",
+      "md5": "1e204f0c9597662d5f0895c281c45c56",
+      "bytes": 859860,
+      "mtimeMs": 1797029584397,
+      "uploadedAt": "2026-12-11T22:54:21.479Z"
     },
     "pdfs/post_war_britain_textbook.pdf": {
       "sha256": "14c25c4157feee6a3b6f39ea064df66c5330656942b0fdeb6a84a2e5c0d4db54",
@@ -9874,25 +9874,25 @@
       "uploadedAt": "2026-12-11T20:21:03.232Z"
     },
     "pdfs/post_war_britain/post_war_britain_lesson_04_workbook.pdf": {
-      "sha256": "37f7b697bfc3bf1679d2e0c6c56dcd2948540f626a65fb2afdbfdeedef46675a",
-      "md5": "429596d95f8a17fc2b6365afb7154cf8",
-      "bytes": 2034547,
-      "mtimeMs": 1797000462284,
-      "uploadedAt": "2026-12-11T14:48:27.059Z"
+      "sha256": "72f8ed99d67f4d6fa4a0d688c8479be5c53402d1645d976af8bc64fc02e0aeed",
+      "md5": "e0be0ee41818f681dc2e87cf211d9eab",
+      "bytes": 1947606,
+      "mtimeMs": 1797029587437,
+      "uploadedAt": "2026-12-11T22:54:21.611Z"
     },
     "pdfs/post_war_britain/post_war_britain_lesson_02_workbook.pdf": {
-      "sha256": "fb3a06bba6955436e0619597b7466bd1b2389257a980bf664edbc9216800c471",
-      "md5": "ad9abb3bbb6a0bded585b97bea46ff95",
-      "bytes": 890340,
-      "mtimeMs": 1797000459824,
-      "uploadedAt": "2026-12-11T14:48:26.551Z"
+      "sha256": "0c36658e6071475ef9c6001419452511d2fcb5e59c16f2adfb6a35777e858357",
+      "md5": "2a9dadfe50c832ebead3d78e39e5ebf2",
+      "bytes": 828238,
+      "mtimeMs": 1797029585211,
+      "uploadedAt": "2026-12-11T22:54:21.352Z"
     },
     "pdfs/post_war_britain/post_war_britain_lesson_05_workbook.pdf": {
-      "sha256": "fdf30e75becb28f4da6623adabace8d93eda4b3c73a5cac04a4ac114667ae626",
-      "md5": "4f28c2f929be99bfb695a61683bb82ca",
-      "bytes": 908412,
-      "mtimeMs": 1797000463356,
-      "uploadedAt": "2026-12-11T14:48:26.702Z"
+      "sha256": "1eaeefe3e96443ec661e2b6a6b76e9a6a02eb11c51e8b4d60372273f4238513c",
+      "md5": "3e4da3f3c0271b832b017a03038f70cf",
+      "bytes": 846142,
+      "mtimeMs": 1797029588481,
+      "uploadedAt": "2026-12-11T22:54:21.595Z"
     },
     "pdfs/post_war_britain/post_war_britain_Guided_Quick_Story_Pack.pdf": {
       "sha256": "2ba3c6c400d4284dc78b901aaadfdcdb5381ff161c3d3eb3dd87c7018351604d",
@@ -10532,11 +10532,11 @@
       "uploadedAt": "2026-12-11T12:10:15.897Z"
     },
     "pdfs/second_british_empire_pupil_workbook.pdf": {
-      "sha256": "2798e6f9153cc09fb51b199559ad71c39595d68e846bc6ebe66ef39c41e9a25b",
-      "md5": "eab1a42a535fdaa732beb98987c8b6db",
-      "bytes": 6832805,
-      "mtimeMs": 1796990864502,
-      "uploadedAt": "2026-12-11T12:10:16.063Z"
+      "sha256": "6a16a9971111261eeafebf1411820ad1cf190c33fee70c13652d75ebcb945536",
+      "md5": "3a4b378423c37da5fff61818937d7c0a",
+      "bytes": 6116594,
+      "mtimeMs": 1797029378530,
+      "uploadedAt": "2026-12-11T22:54:21.921Z"
     },
     "pdfs/second_british_empire_textbook.pdf": {
       "sha256": "5871b83436e2a91326aeca74fe61f9efa687f1e70369035f84bfda907b8f203f",
@@ -10546,18 +10546,18 @@
       "uploadedAt": "2026-12-11T12:10:16.075Z"
     },
     "pdfs/second_british_empire/second_british_empire_lesson_01_workbook.pdf": {
-      "sha256": "902cf16e768884dd8a90744b5561c027833041597a28fff5faa246af3d102b2c",
-      "md5": "7787c09ae327584788e71a7f1e99c441",
-      "bytes": 836648,
-      "mtimeMs": 1796990864400,
-      "uploadedAt": "2026-12-11T12:10:15.769Z"
+      "sha256": "23afbe7a257eca34ea99416af9c65e07720b397f275d77ba261b2366721f8578",
+      "md5": "98db175f7d4395803bbb6a9d7f853a6b",
+      "bytes": 830494,
+      "mtimeMs": 1797029381037,
+      "uploadedAt": "2026-12-11T22:54:21.827Z"
     },
     "pdfs/second_british_empire/second_british_empire_lesson_02_workbook.pdf": {
-      "sha256": "d8c21af0d8dfffda0717999eb65c034d0e601c37514c0cec6954b104581d29a2",
-      "md5": "1a18ba9d4788a9b6c085e84d023540b1",
-      "bytes": 786615,
-      "mtimeMs": 1796990864409,
-      "uploadedAt": "2026-12-11T12:10:15.821Z"
+      "sha256": "e29815380b0f151d6b5f570e17b51102ef1ac2eb6663b8a352c5f48492ba8613",
+      "md5": "9a0a1d49c43e11d5f2bf1137dfb9aad8",
+      "bytes": 727868,
+      "mtimeMs": 1797029381928,
+      "uploadedAt": "2026-12-11T22:54:21.809Z"
     },
     "pdfs/second_british_empire_scheme_of_work.pdf": {
       "sha256": "3b5e898f9fb11713dde5b4c9288eb70ecbb61ecf186d234f215903bc9949ca3a",
@@ -10567,11 +10567,11 @@
       "uploadedAt": "2026-12-11T13:18:10.924Z"
     },
     "pdfs/second_british_empire/second_british_empire_lesson_03_workbook.pdf": {
-      "sha256": "9091d6d36a782b8c2f063a5f549b36e097a4809359aa1b17a2de295f9882d2d2",
-      "md5": "72c661e5591832e2348b89a1eae053fe",
-      "bytes": 848401,
-      "mtimeMs": 1796990864417,
-      "uploadedAt": "2026-12-11T12:10:15.832Z"
+      "sha256": "0334395f325e990d2c3d10c8fbe9155b13379f805c32b438e7a3468847bc133d",
+      "md5": "36a6dd1e47907a217aac98da261156e3",
+      "bytes": 789344,
+      "mtimeMs": 1797029382779,
+      "uploadedAt": "2026-12-11T22:54:21.778Z"
     },
     "pdfs/second_british_empire/second_british_empire_Guided_Quick_Story_Pack.pdf": {
       "sha256": "12c729d648c8be3a00cfd9bfcdd320608c939b1163c9999f4e6f7a2a792d3ab1",
@@ -10581,11 +10581,11 @@
       "uploadedAt": "2026-12-09T23:55:53.211Z"
     },
     "pdfs/second_british_empire/second_british_empire_lesson_05_workbook.pdf": {
-      "sha256": "44995cf735c7e9ff7ebfbfb4c019c8dcb2b57d92e398ee4f4c44229eec0ae94a",
-      "md5": "9d194fadd549dc2077ebd713fe2a8aea",
-      "bytes": 862333,
-      "mtimeMs": 1796990864450,
-      "uploadedAt": "2026-12-11T12:10:15.977Z"
+      "sha256": "b87a285b4261e627bb17819b84359cb16fac20201977c1732d057e738e757a3a",
+      "md5": "1859c87d4ba458c73b58886f3164e062",
+      "bytes": 772188,
+      "mtimeMs": 1797029384887,
+      "uploadedAt": "2026-12-11T22:54:21.954Z"
     },
     "pdfs/second_british_empire/second_british_empire_source_bibliography.pdf": {
       "sha256": "e81745c792ed0a02b049fc9d354572486d17bfc7c46e070dfc6be16c0fb2daeb",
@@ -10595,11 +10595,11 @@
       "uploadedAt": "2026-12-11T14:48:27.077Z"
     },
     "pdfs/second_british_empire/second_british_empire_lesson_04_workbook.pdf": {
-      "sha256": "57ea7d8559c22dde88d003044848d49e674422675a39cd52926b55496aa703c7",
-      "md5": "ccf0c88120d5959423138e564dc644bf",
-      "bytes": 2112749,
-      "mtimeMs": 1796990864433,
-      "uploadedAt": "2026-12-11T12:10:15.920Z"
+      "sha256": "e1e17fa1cf4f80e3192386cb45a84d2e1ced30c7ff92fea4d50528f40d5be851",
+      "md5": "fc291e3a43c13ab2b7a7bddb00ac266a",
+      "bytes": 2021615,
+      "mtimeMs": 1797029383887,
+      "uploadedAt": "2026-12-11T22:54:21.941Z"
     },
     "pdfs/The_Course_of_the_Great_War_Combined_Master_Scholar_Workbook.pdf": {
       "sha256": "7b418b01c1ab68f0aafec2bf1ea1d0500c52c3fd6843ef4365ff720ca30cc0c6",
@@ -10637,18 +10637,18 @@
       "uploadedAt": "2026-12-11T13:18:10.816Z"
     },
     "pdfs/the_shoah/the_shoah_lesson_02_workbook.pdf": {
-      "sha256": "3e171648c2e9345244a74f2136c2b6d86d67153c256ebc78dd13e774b423b222",
-      "md5": "1f89abf3ce39880483124403a78fa5b8",
-      "bytes": 1017946,
-      "mtimeMs": 1797020407147,
-      "uploadedAt": "2026-12-11T20:21:04.150Z"
+      "sha256": "178c8571f7ad58a7aed2735df3cdf5431e9dcb0da6ef26e209e3b298cdbd9324",
+      "md5": "1de0ad6b01e2d932e2cf66f8000da708",
+      "bytes": 1080320,
+      "mtimeMs": 1797029873454,
+      "uploadedAt": "2026-12-11T22:58:39.180Z"
     },
     "pdfs/the_shoah_pupil_workbook.pdf": {
-      "sha256": "d55f78b26fb0c03580591ea716c385e198c70dc342dc7f96f3f68d5f6129ca37",
-      "md5": "fe0b3c181bd76f7acacd13208b206231",
-      "bytes": 5556060,
-      "mtimeMs": 1797020402130,
-      "uploadedAt": "2026-12-11T20:21:04.021Z"
+      "sha256": "ec95120acca1064581b50142534cd470cd139bcd942eab5f0d91fa176cb23357",
+      "md5": "84e022c2f0d9e3a858ac936f8bb0fe9d",
+      "bytes": 5603227,
+      "mtimeMs": 1797029868445,
+      "uploadedAt": "2026-12-11T22:58:39.208Z"
     },
     "pdfs/the_shoah/the_shoah_Guided_Quick_Story_Pack.pdf": {
       "sha256": "c0b9484788cf65d6c338b5c6d9eb1e82181467ddf3395ffc8ae88c83e1ebeef8",
@@ -10658,46 +10658,46 @@
       "uploadedAt": "2026-12-09T23:55:53.583Z"
     },
     "pdfs/the_shoah/the_shoah_lesson_04_workbook.pdf": {
-      "sha256": "6a0b3b1af67c16bbedc8ea19c64d6630244c7459db3eedc2a6d4b75c86c70671",
-      "md5": "c56ddab8fa552b66a6e1dbe5b1c63fb6",
-      "bytes": 1003853,
-      "mtimeMs": 1797020409732,
-      "uploadedAt": "2026-12-11T20:21:04.320Z"
+      "sha256": "3492db7babbb541af395262049c7fc281c57f1dfe0572bb1ba7a738223a35851",
+      "md5": "9bf7b6cdfe1a10385963a72d80ec45f9",
+      "bytes": 1066418,
+      "mtimeMs": 1797029876114,
+      "uploadedAt": "2026-12-11T22:58:39.086Z"
     },
     "pdfs/the_shoah/the_shoah_lesson_03_workbook.pdf": {
-      "sha256": "fb338174cd8116d2e1e980a33bda641c424c08226b543f899eb1c451d6b5ab8c",
-      "md5": "c886f6fbd54feb583a0189c77fa92e99",
-      "bytes": 1012251,
-      "mtimeMs": 1797020408472,
-      "uploadedAt": "2026-12-11T20:21:04.106Z"
+      "sha256": "f4efdd48b295bbbdd58061f218de0842b069dfbd6a60738aa323451b63c3e531",
+      "md5": "d78bafd8ba87ea8e5e3280f16d5868d2",
+      "bytes": 1056660,
+      "mtimeMs": 1797029874794,
+      "uploadedAt": "2026-12-11T22:58:39.062Z"
     },
     "pdfs/the_shoah/the_shoah_lesson_05_workbook.pdf": {
-      "sha256": "496d95cb4f166aedae073be1536c40f1e76d2984aadd71057449f6553c7e58c2",
-      "md5": "c96f962f840b9c371f476016ce90213f",
-      "bytes": 1101925,
-      "mtimeMs": 1797020410605,
-      "uploadedAt": "2026-12-11T20:21:04.248Z"
+      "sha256": "3aa89d76284b4798036ebdf98642f870f5f2dc31dad5b0de5787bb87109d81bd",
+      "md5": "6f119d5f15a5e0935e6f2933d9c32d3c",
+      "bytes": 1137353,
+      "mtimeMs": 1797029877657,
+      "uploadedAt": "2026-12-11T22:58:39.205Z"
     },
     "pdfs/the_shoah_textbook.pdf": {
-      "sha256": "08976faefe98a16e49162b683c8adaca7cae67a21d851e38c9530e320ab8f9d9",
-      "md5": "a23024eddee9102dda672c6cce6cc249",
-      "bytes": 2197993,
-      "mtimeMs": 1797020422174,
-      "uploadedAt": "2026-12-11T20:21:04.068Z"
+      "sha256": "03708a93e5e0e79ebd6a32807acb0e8e9c3e517061b8a5f14c9a4b77d3d255d0",
+      "md5": "a2bcddf7d05fa9bb271eede07efbcb2b",
+      "bytes": 2200508,
+      "mtimeMs": 1797029888409,
+      "uploadedAt": "2026-12-11T22:58:39.206Z"
     },
     "pdfs/the_shoah/the_shoah_lesson_01_workbook.pdf": {
-      "sha256": "ce86a6e8aa4838622c3cf7425798311f339d2f3574aa6c56e4b2877e8fa8aba8",
-      "md5": "bb27c08e0be15da9562403bdeb888a63",
-      "bytes": 1040687,
-      "mtimeMs": 1797020405766,
-      "uploadedAt": "2026-12-11T20:21:04.050Z"
+      "sha256": "d3357def867a0bad5138b399970eec00a72b3d099ed65fb547771981137c7cbd",
+      "md5": "17d12ca59a65a67de015189ba19162d6",
+      "bytes": 1076073,
+      "mtimeMs": 1797029872078,
+      "uploadedAt": "2026-12-11T22:58:39.154Z"
     },
     "pdfs/the_shoah/the_shoah_lesson_06_workbook.pdf": {
-      "sha256": "c9cf33f871efa6a00e0edaa870e6a9280e8cfc5b345f8f80499b141767ef3068",
-      "md5": "a7ee47aad92795bcdb2cd7c47659f784",
-      "bytes": 1051327,
-      "mtimeMs": 1797020412078,
-      "uploadedAt": "2026-12-11T20:21:04.359Z"
+      "sha256": "d17f4cb85e2da9e474f760aea8c211dbea1fe17bda252db507e1b1f63d83acd3",
+      "md5": "11cb76eb9231b4ae51b17cf91aab47c5",
+      "bytes": 1086719,
+      "mtimeMs": 1797029879176,
+      "uploadedAt": "2026-12-11T22:58:39.004Z"
     },
     "pdfs/the_shoah/the_shoah_source_bibliography.pdf": {
       "sha256": "d2819187ebc026e342b5f8f6be70899d77aa2b33f13a6bad2be46697ccccc978",
@@ -10707,11 +10707,11 @@
       "uploadedAt": "2026-12-11T14:48:27.169Z"
     },
     "pdfs/the_shoah/the_shoah_lesson_07_workbook.pdf": {
-      "sha256": "2599149509d06b00ecc7b034a6171bf86e72a4046453a4b440ea1f54d4261076",
-      "md5": "94a4b47f1773d2fabf8860ee4a364a20",
-      "bytes": 1039791,
-      "mtimeMs": 1797020413478,
-      "uploadedAt": "2026-12-11T20:21:04.284Z"
+      "sha256": "5b4d4e6c818cfb98b51b3d989bfa4c608a29e7ba96ca8c34bf94b38b8fb0477e",
+      "md5": "7e6fee341588d523da1a5540e5f6b41b",
+      "bytes": 1047011,
+      "mtimeMs": 1797029880541,
+      "uploadedAt": "2026-12-11T22:58:39.461Z"
     },
     "pdfs/usa_mastery_KT2.pdf": {
       "sha256": "5784728ad21088059f64616c0aa73dca766ec8d565e0293d7c7cee5cc62ce918",
@@ -11498,25 +11498,25 @@
       "uploadedAt": "2026-12-11T13:18:10.940Z"
     },
     "pdfs/water_and_sanitation/water_and_sanitation_lesson_02_workbook.pdf": {
-      "sha256": "24e570aa275fe89ba98be78729dda1a339a6f08bacee176ac2b543127e8c8f8f",
-      "md5": "0282c74c9d9c02f513a93db56aa02b68",
-      "bytes": 854468,
-      "mtimeMs": 1796990838022,
-      "uploadedAt": "2026-12-11T12:10:22.117Z"
+      "sha256": "bf4d4ce210dac898b038428bf532e551d4f156a7f33f3a66d3fcbde96ad9df50",
+      "md5": "943f7dfbbbcd6eba1e67fde996fd68df",
+      "bytes": 765004,
+      "mtimeMs": 1797029574777,
+      "uploadedAt": "2026-12-11T22:54:22.122Z"
     },
     "pdfs/water_and_sanitation_pupil_workbook.pdf": {
-      "sha256": "d58696fc2c9c15267610668da3f28ad6aaccc1f24b5f69207fd02921ff92ffa6",
-      "md5": "1c5bac854ce5d7825003a498f520e35a",
-      "bytes": 5877705,
-      "mtimeMs": 1796990838210,
-      "uploadedAt": "2026-12-11T12:10:23.072Z"
+      "sha256": "0c16b03d6f1e742270b0b6618a9bcec0e4a2c1296edce881c082da70c9a39906",
+      "md5": "e37de83fb288d7db5ff6163f2d838521",
+      "bytes": 5246527,
+      "mtimeMs": 1797029571395,
+      "uploadedAt": "2026-12-11T22:54:22.528Z"
     },
     "pdfs/water_and_sanitation/water_and_sanitation_lesson_01_workbook.pdf": {
-      "sha256": "8831e819dc87e6dbdf9a2ebeafdc9fb39b55bdb0cd48b88889f6617669433413",
-      "md5": "4ca1676aca23552a1fd28e09e4c138b4",
-      "bytes": 850706,
-      "mtimeMs": 1796990837381,
-      "uploadedAt": "2026-12-11T12:10:22.257Z"
+      "sha256": "2123e034ecdfdf70bca7e8f418aabfc9e4b52f6b0c6ef5209630f3398f3db705",
+      "md5": "a273a14d325b2ac0c5b7977a067f5d6b",
+      "bytes": 812351,
+      "mtimeMs": 1797029573823,
+      "uploadedAt": "2026-12-11T22:54:22.096Z"
     },
     "pdfs/water_and_sanitation/water_and_sanitation_Guided_Quick_Story_Pack.pdf": {
       "sha256": "00b9bcc4b4e37bf32be4b4ccfda21f6b0967ca6987d37ac678f3cf08319e2110",
@@ -11526,18 +11526,18 @@
       "uploadedAt": "2026-12-09T23:55:59.134Z"
     },
     "pdfs/water_and_sanitation/water_and_sanitation_lesson_04_workbook.pdf": {
-      "sha256": "801cdfb5e7f44cf6be3441ea7aba0cc9b23c0c8d83b91623e8659c2807f17ef1",
-      "md5": "dc71f924ccbf38a9ff1e14eccded1cd8",
-      "bytes": 856958,
-      "mtimeMs": 1796990838081,
-      "uploadedAt": "2026-12-11T12:10:22.784Z"
+      "sha256": "a92bdd12acdbf2034e0ddb79b51bd35c78ad5ca158c5dcd3f1869aa950210faa",
+      "md5": "da70fa4d91ad59ce1dc1ac7e0430d4f0",
+      "bytes": 786696,
+      "mtimeMs": 1797029576671,
+      "uploadedAt": "2026-12-11T22:54:22.139Z"
     },
     "pdfs/water_and_sanitation/water_and_sanitation_lesson_05_workbook.pdf": {
-      "sha256": "0d780e9e2d67633060ae93d20d5ab7f6a53ecdfd3061ea3a0ae88ddeda2990cb",
-      "md5": "48538cbf261e4212e3f1b3ad50e79a23",
-      "bytes": 778423,
-      "mtimeMs": 1796990838105,
-      "uploadedAt": "2026-12-11T12:10:22.538Z"
+      "sha256": "5477044131b9833c361a28405b7dc7ad8216d3c0f6b209efa43f06bea5a815a7",
+      "md5": "f6347d617123c60664d19454c06012c6",
+      "bytes": 708156,
+      "mtimeMs": 1797029577496,
+      "uploadedAt": "2026-12-11T22:54:22.148Z"
     },
     "pdfs/water_and_sanitation_textbook.pdf": {
       "sha256": "8321fe36ec609091d7ee0da6c46546444948985b7881a43fee9b8111121bf6be",
@@ -11547,11 +11547,11 @@
       "uploadedAt": "2026-12-11T12:10:22.404Z"
     },
     "pdfs/water_and_sanitation/water_and_sanitation_lesson_03_workbook.pdf": {
-      "sha256": "6f93ed7f020f32b1b7d9a790f5879936a3ea63702cd87e45e45896a7b4d124a9",
-      "md5": "aaf9e169128e2f7e74c8c4c30c1a2ea6",
-      "bytes": 1711674,
-      "mtimeMs": 1796990838054,
-      "uploadedAt": "2026-12-11T12:10:22.470Z"
+      "sha256": "fd8f9090110781e4aaaeccb356d846d98710e3d2de855f93d7101470b3f4051b",
+      "md5": "ba81cf0ebcb4053d77f3fca079c7e2c8",
+      "bytes": 1286715,
+      "mtimeMs": 1797029575696,
+      "uploadedAt": "2026-12-11T22:54:22.167Z"
     },
     "pdfs/water_and_sanitation/water_and_sanitation_lesson_06_workbook.pdf": {
       "sha256": "3ff419506d6773cd78827b0b34c5b7d48fd3e79d049ad286e38a9171be6b7dd6",
@@ -11946,11 +11946,11 @@
       "uploadedAt": "2026-12-09T23:56:01.411Z"
     },
     "pdfs/year_9_sow.pdf": {
-      "sha256": "43bd21a7228aeeda7637a0a833c40dbb298855473aafa538c2f0939d0b779b12",
-      "md5": "3c7162765e2e908deaa2c9ffc2d215b9",
+      "sha256": "c9bc3c94389face6dc7a47897dd65c955bbfd23a642c623d23953b695aaed688",
+      "md5": "4efa304dd965af95f2a28d44a67ead52",
       "bytes": 1521219,
-      "mtimeMs": 1797021028198,
-      "uploadedAt": "2026-12-11T20:31:54.536Z"
+      "mtimeMs": 1797029900681,
+      "uploadedAt": "2026-12-11T22:58:39.279Z"
     },
     "pdfs/mocks/maos_china/maos_china_mock_kt3.pdf": {
       "sha256": "9cf075ab82883b89317fd301be7ffeedb84e8558515ba1f8ee4d71eb3e73dc5b",
@@ -12562,18 +12562,18 @@
       "uploadedAt": "2026-12-11T12:10:24.256Z"
     },
     "pdfs/cold_war/cold_war_pupil_workbook.pdf": {
-      "sha256": "82c1421034b6f39e267f14924e36d6ac508fa4e5c111d2e723bb762a68c91d35",
-      "md5": "4ffc466d5dc1bbeaf3b0be1b4f038689",
-      "bytes": 6898247,
-      "mtimeMs": 1797020992623,
-      "uploadedAt": "2026-12-11T20:31:54.330Z"
+      "sha256": "498ce0c3551b28362390c297f2d22cea915e2e4555a5fad12483284b3e34780f",
+      "md5": "541ab9e1704798fbe6b7b6bd09207b84",
+      "bytes": 6768985,
+      "mtimeMs": 1797029533888,
+      "uploadedAt": "2026-12-11T22:54:20.276Z"
     },
     "pdfs/post_war_britain/post_war_britain_lesson_06_workbook.pdf": {
-      "sha256": "29eeb774085d87c740989b22a222d9d778ae8c00c186867a13e913dbf25a2607",
-      "md5": "4f32c7b9628944c8e7a1d10d66d4033a",
-      "bytes": 863782,
-      "mtimeMs": 1797000464372,
-      "uploadedAt": "2026-12-11T14:48:26.761Z"
+      "sha256": "5bd971e1db1ed48403c44648885d4d750bc742dc82e747f98453b195979be144",
+      "md5": "ed5c3e3595c4f968b27c06b07acbea0b",
+      "bytes": 800533,
+      "mtimeMs": 1797029589364,
+      "uploadedAt": "2026-12-11T22:54:21.631Z"
     },
     "pdfs/post_war_britain/post_war_britain_textbook.pdf": {
       "sha256": "2d4ed47cd2b2ded2d18360818c76d586155e1c6ba88bda73a65fc6d665154b6a",
@@ -12583,11 +12583,11 @@
       "uploadedAt": "2026-12-11T14:48:26.984Z"
     },
     "pdfs/post_war_britain/post_war_britain_pupil_workbook.pdf": {
-      "sha256": "8927bc6ff5f5c4504ceea76b5ca3140359823cab44c55b85330e7608e6088de1",
-      "md5": "b0eb093aee3bd22a9ea1461ecde1864b",
-      "bytes": 5703962,
-      "mtimeMs": 1797000455919,
-      "uploadedAt": "2026-12-11T14:48:27.131Z"
+      "sha256": "8bf531137104500e3631dd0f0f6b9239b06e146c8c428570b0b419c36515f827",
+      "md5": "655aa278e3b8bb868528bbd3b2351943",
+      "bytes": 5532481,
+      "mtimeMs": 1797029581466,
+      "uploadedAt": "2026-12-11T22:54:22.034Z"
     },
     "pdfs/ks2_ww2_pupil_workbook_spine_markscheme.pdf": {
       "sha256": "ed6c8c57d5cc1d18e05d8d9dada1f936858239f27e7729253b516fa9d2d65d3e",
@@ -12756,6 +12756,90 @@
       "bytes": 1029993,
       "mtimeMs": 1797020581264,
       "uploadedAt": "2026-12-11T20:23:43.769Z"
+    },
+    "pdfs/cold_war_pupil_workbook_markscheme.pdf": {
+      "sha256": "0a917df849d75291a6d40738ee4facd3832f4b308f0b47b1ce0bcf8e70185d7e",
+      "md5": "928d982d7d0cf595cfdbcae6e751ddc7",
+      "bytes": 1115242,
+      "mtimeMs": 1797029636592,
+      "uploadedAt": "2026-12-11T22:54:19.497Z"
+    },
+    "pdfs/australia_pupil_workbook_markscheme.pdf": {
+      "sha256": "41deb41e199070a04098ec10a6061c20f01ee43d49bdaab551b6f7005d8e4eab",
+      "md5": "64c7af4d7078cc0ad88798733e7c0239",
+      "bytes": 952599,
+      "mtimeMs": 1797029629563,
+      "uploadedAt": "2026-12-11T22:54:19.574Z"
+    },
+    "pdfs/first_british_empire_pupil_workbook_markscheme.pdf": {
+      "sha256": "34a1266f7ddcf12374009ec6912c7248e310b6081a0d1943d623dd5c0e0c44ee",
+      "md5": "878196c3d83631621ade81320fab7f8c",
+      "bytes": 1096318,
+      "mtimeMs": 1797029695534,
+      "uploadedAt": "2026-12-11T22:54:58.048Z"
+    },
+    "pdfs/great_war_part2_pupil_workbook_markscheme.pdf": {
+      "sha256": "032845b1304fe5daa00a28e2407c9bfb998b5c62dfd6ee23171b78e731a9a23d",
+      "md5": "9b70e1610cc88310ae8970063201eb55",
+      "bytes": 900254,
+      "mtimeMs": 1797029632315,
+      "uploadedAt": "2026-12-11T22:54:20.579Z"
+    },
+    "pdfs/great_war_pupil_workbook_markscheme.pdf": {
+      "sha256": "17b673269d6d57f07d2228a4a4d82097b9c0abb1626b59ad53913d2d9467e0e7",
+      "md5": "0bfbc764a0ce85c5cdd0954282c01656",
+      "bytes": 1002670,
+      "mtimeMs": 1797029630973,
+      "uploadedAt": "2026-12-11T22:54:20.593Z"
+    },
+    "pdfs/industrialisation_and_empire_pupil_workbook_markscheme.pdf": {
+      "sha256": "b48b184666cf4f2be409a7684498eacf176604b47fc3707e1aaeec5b42dc62d5",
+      "md5": "4a771e66a310470cc2ed06c4d68996e8",
+      "bytes": 929560,
+      "mtimeMs": 1797029626474,
+      "uploadedAt": "2026-12-11T22:54:20.936Z"
+    },
+    "pdfs/monarchy_religion_power_pupil_workbook_markscheme.pdf": {
+      "sha256": "384407243d825608f3c3067975775e57d0edd6ec85f0314c7cbbe18d55539c23",
+      "md5": "eaa33799d40d877da7d99fad54b83b7a",
+      "bytes": 882159,
+      "mtimeMs": 1797029623668,
+      "uploadedAt": "2026-12-11T22:54:21.172Z"
+    },
+    "pdfs/post_war_britain_pupil_workbook_markscheme.pdf": {
+      "sha256": "392f7b7c1061bcb6b111245f2ab3c6ef2d077baf0192c24e64b04350f1a171bf",
+      "md5": "87700cda716dcf792f8ffe4263f003fd",
+      "bytes": 1004101,
+      "mtimeMs": 1797029635163,
+      "uploadedAt": "2026-12-11T22:54:21.186Z"
+    },
+    "pdfs/medieval_england_pupil_workbook_markscheme.pdf": {
+      "sha256": "3a6d706dadce95fa31e6c6e411061b234d08670dd3cec68b204b9b3ea9554db8",
+      "md5": "23f5da63cb9c0d7a79479cfc87e8682d",
+      "bytes": 886766,
+      "mtimeMs": 1797029694070,
+      "uploadedAt": "2026-12-11T22:54:58.049Z"
+    },
+    "pdfs/second_british_empire_pupil_workbook_markscheme.pdf": {
+      "sha256": "19135fc58c5d542499f53e7adb9f47febb68f1189117d0da7aa952461e2a7bf5",
+      "md5": "e4249bee2ce140ecb7431a813fdcd5f7",
+      "bytes": 932518,
+      "mtimeMs": 1797029628160,
+      "uploadedAt": "2026-12-11T22:54:21.677Z"
+    },
+    "pdfs/water_and_sanitation_pupil_workbook_markscheme.pdf": {
+      "sha256": "2c329d66fd34329a23c80cb280a59c14c1afdfaa1b8a24f35f3cf309dae7a120",
+      "md5": "8f4be8b14487fd8aaf350bf14708129f",
+      "bytes": 976602,
+      "mtimeMs": 1797029692544,
+      "uploadedAt": "2026-12-11T22:54:58.047Z"
+    },
+    "pdfs/the_shoah_pupil_workbook_markscheme.pdf": {
+      "sha256": "aa5b1f1624f804f0f137ae4e29cb72c424f5aec7555f2fa679a51772055aeddf",
+      "md5": "06b7beae1169c029e72c489e73f0f76c",
+      "bytes": 1209532,
+      "mtimeMs": 1797029633748,
+      "uploadedAt": "2026-12-11T22:54:22.007Z"
     }
   }
 }

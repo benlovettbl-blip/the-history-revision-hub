@@ -1,0 +1,680 @@
+/**
+ * scripts/render_all_ks3_workbook_markschemes.cjs
+ *
+ * Compiles Page-Matched Teacher Copies, Stage Factual Cribs, Thinking Lab Guides,
+ * and Tiered Multi-Paragraph WAGOLLs across all 12 KS3 Units (12 PDFs + 12 HTMLs).
+ *
+ * Outputs per unit:
+ *  - HTML: public/units/<unit>/workbook_markscheme.html & units/<unit>/workbook_markscheme.html
+ *  - PDF:  public/pdfs/<unit>_pupil_workbook_markscheme.pdf
+ *
+ * Usage:
+ *   node scripts/render_all_ks3_workbook_markschemes.cjs                        # All 12 KS3 units
+ *   node scripts/render_all_ks3_workbook_markschemes.cjs first_british_empire   # Single unit(s)
+ */
+
+const fs = require('fs');
+const path = require('path');
+const vm = require('vm');
+const puppeteer = require('puppeteer');
+
+const ROOT_DIR = path.resolve(__dirname, '..');
+const PDFS_DIR = path.join(ROOT_DIR, 'public', 'pdfs');
+
+function loadWorkbookPageMap() {
+  const code = fs
+    .readFileSync(path.join(ROOT_DIR, 'src', 'engine', 'workbook_page_map.js'), 'utf8')
+    .replace(/export const /g, 'var ')
+    .replace(/export function /g, 'function ');
+  const ctx = {};
+  vm.runInNewContext(code, ctx);
+  return ctx.WORKBOOK_PAGE_MAP || {};
+}
+
+const WORKBOOK_PAGE_MAP = loadWorkbookPageMap();
+
+const ALL_KS3_UNITS = [
+  { id: 'water_and_sanitation', year: 'Year 7', accent: '#0369a1', light: '#f0f9ff', border: '#bae6fd', label: 'Water & Sanitation Through Time' },
+  { id: 'medieval_england', year: 'Year 7', accent: '#7c2d12', light: '#fff7ed', border: '#fed7aa', label: 'Medieval England, 1066–1485' },
+  { id: 'monarchy_religion_power', year: 'Year 8', accent: '#6d28d9', light: '#f5f3ff', border: '#ddd6fe', label: 'Crown, Church, or Parliament?' },
+  { id: 'first_british_empire', year: 'Year 8', accent: '#991b1b', light: '#fef2f2', border: '#fecaca', label: 'The First British Empire (1600–1838)' },
+  { id: 'industrialisation_and_empire', year: 'Year 8', accent: '#b45309', light: '#fffbeb', border: '#fde68a', label: 'The Industrial Revolution (1750–1872)' },
+  { id: 'second_british_empire', year: 'Year 8', accent: '#9a3412', light: '#fff7ed', border: '#fed7aa', label: 'The Second British Empire (1783–1914)' },
+  { id: 'australia', year: 'Year 8', accent: '#047857', light: '#ecfdf5', border: '#a7f3d0', label: 'The History of Australia (1770–1901)' },
+  { id: 'great_war', year: 'Year 9', accent: '#475569', light: '#f8fafc', border: '#cbd5e1', label: 'Causes of the Great War (1871–1914)' },
+  { id: 'great_war_part2', year: 'Year 9', accent: '#334155', light: '#f8fafc', border: '#cbd5e1', label: 'The Great War: Western Front & Aftermath' },
+  { id: 'the_shoah', year: 'Year 9', accent: '#1e293b', light: '#f8fafc', border: '#cbd5e1', label: 'The Shoah (1933–1948)', solemn: true },
+  { id: 'post_war_britain', year: 'Year 9', accent: '#1d4ed8', light: '#eff6ff', border: '#bfdbfe', label: 'Rights, Protest & Post-War Britain' },
+  { id: 'cold_war', year: 'Year 9', accent: '#0f766e', light: '#f0fdfa', border: '#99f6e4', label: 'The Cold War & Global Flashpoints' },
+];
+
+function esc(s) {
+  return String(s ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+function decodeHtmlEntities(s) {
+  return String(s ?? '')
+    .replace(/&nbsp;/gi, ' ')
+    .replace(/&bull;/gi, '•')
+    .replace(/&amp;/gi, '&')
+    .replace(/&lt;/gi, '<')
+    .replace(/&gt;/gi, '>')
+    .replace(/&quot;/gi, '"')
+    .replace(/&apos;|&#39;/gi, "'")
+    .replace(/&rsquo;/gi, '’')
+    .replace(/&lsquo;/gi, '‘')
+    .replace(/&rdquo;/gi, '”')
+    .replace(/&ldquo;/gi, '“')
+    .replace(/&ndash;/gi, '–')
+    .replace(/&mdash;/gi, '—')
+    .replace(/&larr;/gi, '←')
+    .replace(/&rarr;/gi, '→');
+}
+
+function stripTags(s) {
+  return decodeHtmlEntities(String(s ?? '').replace(/<[^>]+>/g, ' '))
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function stripTariffs(s) {
+  return String(s ?? '')
+    .replace(/\s*\[\s*\d+\s*(?:–|-)?\s*\d*\s*marks?[^\]]*\]/gi, '')
+    .replace(/\s*\(\s*\d+\s*marks?\s*\)/gi, '')
+    .replace(/\s*[•·]\s*\d+\s*marks?\b/gi, '')
+    .replace(/\s{2,}/g, ' ')
+    .trim();
+}
+
+function sanitizeInlineModelHtml(html) {
+  let s = decodeHtmlEntities(String(html || '').trim());
+  if (!s) return '';
+  const tokens = [];
+  const keepTag = (tag) => {
+    const idx = tokens.length;
+    tokens.push(tag);
+    return `__SAFE_TAG_${idx}__`;
+  };
+  s = s.replace(/<\/?(strong|em|b|i)\s*>/gi, (m) => keepTag(m.toLowerCase()));
+  s = s.replace(/<br\s*\/?>/gi, () => keepTag('<br>'));
+  s = s.replace(/<[^>]+>/g, ' ');
+  s = s.replace(/\s+/g, ' ').trim();
+  s = s.replace(/\s+([.,;:!?])/g, '$1');
+  s = esc(s);
+  s = s.replace(/__SAFE_TAG_(\d+)__/g, (_, i) => tokens[Number(i)] || '');
+  return s.replace(/(?:\s*<br>\s*){3,}/g, '<br><br>').trim();
+}
+
+function splitLongSingleParagraph(text) {
+  const clean = stripTags(text);
+  if (!clean) return [];
+  const protectedTxt = clean
+    .replace(/\b(c|St|Mr|Mrs|Ms|Dr|Prof|Rev|vs)\./gi, '$1__DOT__')
+    .replace(/\b(e\.g|i\.e)\./gi, (m) => m.replace(/\./g, '__DOT__'));
+  const sentences = protectedTxt
+    .split(/(?<=[.!?])\s+(?=[A-Z“"‘'\d])/)
+    .map((s) => s.replace(/__DOT__/g, '.').trim())
+    .filter(Boolean);
+  if (sentences.length >= 6) {
+    const third = Math.ceil(sentences.length / 3);
+    return [
+      sentences.slice(0, third).join(' '),
+      sentences.slice(third, third * 2).join(' '),
+      sentences.slice(third * 2).join(' '),
+    ].filter(Boolean);
+  }
+  if (sentences.length >= 3) {
+    const mid = Math.ceil(sentences.length / 2);
+    return [sentences.slice(0, mid).join(' '), sentences.slice(mid).join(' ')];
+  }
+  return [clean];
+}
+
+function formatModelParagraphCards(rawText, highlightTerms = []) {
+  const raw = String(rawText || '').trim();
+  if (!raw) return '';
+  let paras = [];
+  if (/<p\b/i.test(raw)) {
+    const matches = [...raw.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/gi)].map((m) => m[1]);
+    paras = matches.length ? matches : raw.split(/(?:<br\s*\/?>\s*){2,}|\n\s*\n/i);
+  } else {
+    paras = raw.split(/(?:<br\s*\/?>\s*){2,}|\n\s*\n/i);
+  }
+
+  let cleanParas = paras.map(sanitizeInlineModelHtml).filter(Boolean);
+  if (cleanParas.length === 1 && stripTags(cleanParas[0]).split(/\s+/).length >= 55) {
+    cleanParas = splitLongSingleParagraph(cleanParas[0]).map((p) => esc(p));
+  }
+  if (!cleanParas.length) return '';
+
+  // Highlight up to 3 key terms per model if no <strong> already exists
+  const hasStrong = cleanParas.some((p) => /<strong>/i.test(p));
+  if (!hasStrong && Array.isArray(highlightTerms) && highlightTerms.length) {
+    const terms = [...new Set(highlightTerms.map((t) => stripTags(t).replace(/\s*\([^)]*\)\s*/g, '').trim()))]
+      .filter((t) => t.length >= 4)
+      .sort((a, b) => b.length - a.length)
+      .slice(0, 6);
+    cleanParas = cleanParas.map((p) => {
+      let out = p;
+      let count = 0;
+      for (const term of terms) {
+        if (count >= 2) break;
+        const re = new RegExp(`(?![^<]*>)\\b(${esc(term).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')})\\b`, 'i');
+        if (re.test(out)) {
+          out = out.replace(re, '<strong>$1</strong>');
+          count++;
+        }
+      }
+      return out;
+    });
+  }
+
+  if (cleanParas.length === 1) {
+    return `<p class="wagoll-single-p">${cleanParas[0]}</p>`;
+  }
+
+  const getLabel = (idx, total) => {
+    if (total === 2) {
+      return idx === 0 ? 'Paragraph 1 — Key Argument & Evidence' : 'Paragraph 2 — Deeper Explanation & Verdict';
+    }
+    if (total === 3) {
+      return idx === 0
+        ? 'Paragraph 1 — First Factor / Point'
+        : idx === 1
+          ? 'Paragraph 2 — Second Factor / Counter-Point'
+          : 'Paragraph 3 — Substantiated Verdict';
+    }
+    if (idx === 0) return 'Introduction — Line of Argument';
+    if (idx === total - 1) return 'Conclusion — Overall Judgement';
+    return `Paragraph ${idx} — Analytical Point`;
+  };
+
+  return cleanParas
+    .map(
+      (p, idx) => `
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">${esc(getLabel(idx, cleanParas.length))}</div>
+        <p>${p}</p>
+      </div>`,
+    )
+    .join('\n');
+}
+
+function renderStageCribTable(lesson, stageAnswers, pVerso) {
+  const saArr = (stageAnswers.lessons && stageAnswers.lessons[lesson.id]) || [];
+  const wbStages = lesson.workbook_stages || [];
+  const isThematic = lesson.spine_mode === 'thematic';
+
+  const rowsHtml = wbStages
+    .map((st, idx) => {
+      const cribObj = saArr[idx] || {};
+      const bullets = (cribObj.passage || []).map((p) => `<li>${esc(stripTags(p.bullet))}</li>`).join('');
+      const badge = isThematic
+        ? st.theme || st.date || st.dates || ''
+        : st.date || st.dates || st.theme || '';
+      const qText = st.questionHeading || st.question || st.title || '';
+      return `
+        <tr>
+          <td style="width: 96px; font-weight: 800;">Stage ${idx + 1}<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">${esc(stripTags(badge))}</div></td>
+          <td style="width: 34%; font-weight: 700;">${esc(stripTags(qText))}</td>
+          <td><ul style="margin: 0; padding-left: 16px;">${bullets}</ul></td>
+        </tr>`;
+    })
+    .join('\n');
+
+  return `
+    <div class="sub-q-block" style="margin-top: 0;">
+      <div class="sub-q-header">
+        <span>${pVerso ? `Page ${pVerso} &bull; ` : ''}5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
+        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      </div>
+      <table class="level-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Printed Stage Question</th>
+            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
+          </tr>
+        </thead>
+        <tbody>${rowsHtml}</tbody>
+      </table>
+    </div>`;
+}
+
+function renderRectoGuide(lesson, unitMeta, rectoPageLabel) {
+  const r = lesson.workbook_recto;
+  if (!r) return '';
+
+  const isSolemn = Boolean(unitMeta.solemn || r.archetype === 'solemn_witness');
+  const sectionHeader = isSolemn
+    ? `Solemn Witness &amp; Primary Testimony Guide`
+    : `Right-Page Thinking Lab Guide &bull; ${esc(stripTags(r.title || r.kicker || 'Enquiry Task'))}`;
+  const chipLabel = isSolemn
+    ? stripTags(r.phaseLabel || 'Primary Testimony')
+    : stripTags(String(r.archetype || 'Thinking Lab').replace(/_/g, ' ').toUpperCase());
+
+  let detailHtml = '';
+  const a = r.archetype;
+
+  if (a === 'causal_pie' && Array.isArray(r.factors)) {
+    const rows = r.factors
+      .map(
+        (f) => `<tr><td style="width: 48px; font-weight: 800; text-align: center;">${esc(stripTags(f.code || ''))}</td><td style="width: 38%; font-weight: 700;">${esc(stripTags(f.label || ''))}</td><td>${esc(stripTags(f.hint || ''))}</td></tr>`,
+      )
+      .join('\n');
+    detailHtml = `
+      <div class="stem-line">${esc(stripTags(r.question || r.verdictPrompt || ''))}</div>
+      <table class="level-table"><thead><tr><th>Slice</th><th>Causal Factor</th><th>Expected Evidence Cues</th></tr></thead><tbody>${rows}</tbody></table>`;
+  } else if (a === 'historiography_spectrum') {
+    const i1 = r.interp1 || {};
+    const i2 = r.interp2 || {};
+    detailHtml = `
+      <div class="stem-line">${esc(stripTags(r.spectrumPrompt || r.question || ''))}</div>
+      <table class="level-table">
+        <thead><tr><th>Pole</th><th>Historian / Interpretation</th><th>Core Claim</th></tr></thead>
+        <tbody>
+          <tr><td style="width: 22%; font-weight: 800;">${esc(stripTags(r.leftPole || 'View 1'))}</td><td style="width: 32%; font-weight: 700;">${esc(stripTags(i1.author || i1.label || ''))}</td><td>${esc(stripTags(i1.extract || ''))}</td></tr>
+          <tr><td style="font-weight: 800;">${esc(stripTags(r.rightPole || 'View 2'))}</td><td style="font-weight: 700;">${esc(stripTags(i2.author || i2.label || ''))}</td><td>${esc(stripTags(i2.extract || ''))}</td></tr>
+        </tbody>
+      </table>`;
+  } else if (a === 'map_and_source') {
+    const boxes = (r.mapTask && r.mapTask.boxes) || [];
+    const boxRows = boxes
+      .map((b) => `<tr><td style="width: 38%; font-weight: 700;">${esc(stripTags(b.leg || b.label || ''))}</td><td>${esc(stripTags(b.placeholder || b.hint || ''))}</td></tr>`)
+      .join('\n');
+    const st = r.sourceTask || {};
+    detailHtml = `
+      ${r.mapTask ? `<div class="stem-line">${esc(stripTags(r.mapTask.prompt || ''))}</div>` : ''}
+      ${boxRows ? `<table class="level-table" style="margin-bottom: 8px;"><thead><tr><th>Map Callout</th><th>Pupil Focus</th></tr></thead><tbody>${boxRows}</tbody></table>` : ''}
+      ${st.question ? `<div class="clue-box" style="margin-bottom: 0;"><strong>${esc(stripTags(st.badge || 'Primary Record'))}:</strong> ${esc(stripTags(st.question))}</div>` : ''}`;
+  } else if (a === 'living_graph' && Array.isArray(r.events)) {
+    const rows = r.events
+      .map((ev) => `<tr><td style="width: 24%; font-weight: 800;">${esc(stripTags(ev.stage || ''))}</td><td>${esc(stripTags(ev.label || ''))}</td></tr>`)
+      .join('\n');
+    detailHtml = `
+      <div class="stem-line">${esc(stripTags(r.verdictPrompt || r.question || ''))}</div>
+      <table class="level-table"><thead><tr><th>Stage Anchor</th><th>Living Graph Turning Point (${esc(stripTags(r.yAxisTitle || 'Tension / Risk'))})</th></tr></thead><tbody>${rows}</tbody></table>`;
+  } else if (a === 'weighing_pyramid' && Array.isArray(r.cards)) {
+    const list = r.cards.map((c) => `<li>${esc(stripTags(typeof c === 'string' ? c : c.label || c.title || ''))}</li>`).join('');
+    detailHtml = `
+      <div class="stem-line">${esc(stripTags(r.question || ''))}</div>
+      <div class="clue-box" style="margin-bottom: 0;"><strong>Printed Priority Cards:</strong><ul style="margin: 4px 0 0 0; padding-left: 18px;">${list}</ul></div>`;
+  } else if (a === 'paradox_milestone_essay' && r.paradoxBox) {
+    const pb = r.paradoxBox;
+    detailHtml = `
+      <div class="stem-line">${esc(stripTags(r.question || ''))}</div>
+      <table class="level-table">
+        <thead><tr><th>${esc(stripTags(pb.leftLabel || 'Contrast A'))}</th><th>${esc(stripTags(pb.rightLabel || 'Contrast B'))}</th></tr></thead>
+        <tbody><tr><td>${esc(stripTags(pb.leftPrompt || ''))}</td><td>${esc(stripTags(pb.rightPrompt || ''))}</td></tr></tbody>
+      </table>`;
+  } else if (a === 'myth_reality_capstone' && Array.isArray(r.myths)) {
+    const rows = r.myths
+      .map((m) => `<tr><td style="width: 44%; font-weight: 700;">${esc(stripTags(m.myth || ''))}</td><td>${esc(stripTags(m.cue || ''))}</td></tr>`)
+      .join('\n');
+    detailHtml = `
+      <div class="stem-line">${esc(stripTags(r.question || ''))}</div>
+      <table class="level-table"><thead><tr><th>Common Myth</th><th>Archival Reality &amp; Proof Key</th></tr></thead><tbody>${rows}</tbody></table>`;
+  } else if (a === 'summit_shift_matrix' && Array.isArray(r.items)) {
+    const rows = r.items
+      .map(
+        (it) => `<tr><td style="width: 24%; font-weight: 700;">${esc(stripTags(it.label || ''))}</td><td style="width: 38%;">${esc(stripTags(it.yalta || ''))}</td><td>${esc(stripTags(it.potsdam || ''))}</td></tr>`,
+      )
+      .join('\n');
+    detailHtml = `
+      <div class="stem-line">${esc(stripTags(r.question || r.title || ''))}</div>
+      <table class="level-table"><thead><tr><th>Dimension</th><th>Earlier Position (Yalta)</th><th>Later Shift (Potsdam)</th></tr></thead><tbody>${rows}</tbody></table>`;
+  } else if (isSolemn) {
+    const exRows = (r.primaryExtracts || [])
+      .map(
+        (ex) => `<tr><td style="width: 28%; font-weight: 700;">${esc(stripTags(ex.badge || ex.label || 'Testimony'))}</td><td><strong>${esc(stripTags(ex.attribution || ''))}</strong><div style="font-style: italic; color: #334155; margin-top: 2px;">${esc(stripTags(ex.text || '').slice(0, 220))}${stripTags(ex.text || '').length > 220 ? '…' : ''}</div></td></tr>`,
+      )
+      .join('\n');
+    const euphRows = (r.euphemismTable || [])
+      .map((ep) => `<tr><td style="width: 38%; font-weight: 700;">${esc(stripTags(ep.term || ''))}</td><td>${esc(stripTags(ep.reality || ''))}</td></tr>`)
+      .join('\n');
+    const checks = (r.masteryChecks || []).map((c) => `<li>${esc(stripTags(c))}</li>`).join('');
+    detailHtml = `
+      ${r.cornellBridge ? `<div style="font-size: 0.80rem; color: #334155; margin-bottom: 7px;"><strong>Historical Bridge:</strong> ${esc(stripTags(r.cornellBridge))}</div>` : ''}
+      ${exRows ? `<table class="level-table" style="margin-bottom: 8px;"><thead><tr><th>Primary Voice</th><th>Testimony Focus</th></tr></thead><tbody>${exRows}</tbody></table>` : ''}
+      ${euphRows ? `<table class="level-table" style="margin-bottom: 8px;"><thead><tr><th>Perpetrator Euphemism</th><th>Historical Reality (Teacher Decoding Key)</th></tr></thead><tbody>${euphRows}</tbody></table>` : ''}
+      ${checks ? `<div class="clue-box" style="margin-bottom: 0;"><strong>Key Understanding Checks:</strong><ul style="margin: 4px 0 0 0; padding-left: 18px;">${checks}</ul></div>` : ''}`;
+  } else {
+    detailHtml = `<div class="stem-line">${esc(stripTags(r.question || r.cornellBridge || r.title || ''))}</div>`;
+  }
+
+  return `
+    <div class="sub-q-block">
+      <div class="sub-q-header">
+        <span>${rectoPageLabel ? `${esc(rectoPageLabel)} &bull; ` : ''}${sectionHeader}</span>
+        <span class="tariff-chip">${esc(chipLabel)}</span>
+      </div>
+      ${detailHtml}
+    </div>`;
+}
+
+function renderTaskAndWazolls(lesson, unitMeta, taskPageLabel) {
+  const tasks = lesson.tasks || [];
+  if (!tasks.length) return '';
+  const isSolemn = Boolean(unitMeta.solemn);
+
+  return tasks
+    .map((task, idx) => {
+      const rawTitle = task.title || `Written Enquiry Task ${idx + 1}`;
+      const cleanTitle = isSolemn ? stripTariffs(stripTags(rawTitle)) : stripTags(rawTitle);
+      const cleanQuestion = isSolemn ? stripTariffs(stripTags(task.question || '')) : stripTags(task.question || '');
+      const tiers = task.model_tiers || {};
+      const topText = (tiers.tier_top && tiers.tier_top.text) || task.model_answer || task.model || '';
+      const hlTerms = [
+        ...(task.key_terms || []),
+        ...((lesson.workbook_recto && lesson.workbook_recto.wordBank) || []),
+      ];
+
+      const tierGrid =
+        tiers.tier_building || tiers.tier_developing || tiers.tier_top
+          ? `
+        <table class="level-table" style="margin-top: 8px;">
+          <thead>
+            <tr>
+              <th style="width: 33%;">Building (${esc(stripTags(tiers.tier_building?.level || 'Partial'))})</th>
+              <th style="width: 33%;">Developing (${esc(stripTags(tiers.tier_developing?.level || 'Clear'))})</th>
+              <th style="width: 34%;">Mastery (${esc(stripTags(tiers.tier_top?.level || 'Exemplar'))})</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>${esc(stripTags(tiers.tier_building?.verdict || ''))}</td>
+              <td>${esc(stripTags(tiers.tier_developing?.verdict || ''))}</td>
+              <td><strong>${esc(stripTags(tiers.tier_top?.verdict || ''))}</strong></td>
+            </tr>
+          </tbody>
+        </table>`
+          : '';
+
+      return `
+      <div class="sub-q-block">
+        <div class="sub-q-header">
+          <span>${taskPageLabel ? `${esc(taskPageLabel)} &bull; ` : ''}${esc(cleanTitle)}</span>
+          <span class="tariff-chip">${isSolemn ? 'Non-Tariff Disciplinary Writing' : esc(stripTags(task.badge || 'Tiered KS3 Model'))}</span>
+        </div>
+        <div class="stem-line">${esc(cleanQuestion)}</div>
+        <div class="model-box">
+          <div class="wagoll-label">${isSolemn ? 'Exemplar Disciplinary Response (Top Band):' : 'Top-Band / Mastery Model Answer (WAGOLL):'}</div>
+          ${formatModelParagraphCards(topText, hlTerms)}
+        </div>
+        ${tierGrid}
+      </div>`;
+    })
+    .join('\n');
+}
+
+function extractCentrefoldKeyRows(unitId, lessons) {
+  const wbHtml = fs.readFileSync(path.join(ROOT_DIR, 'public', 'units', unitId, 'pupil_workbook.html'), 'utf8');
+  const pages = wbHtml.split(/(?=<div[^>]*class="[^"]*\b(?:page-container|a4-page)\b[^"]*"[^>]*>)/i).slice(1);
+  const cfItems = [];
+  pages.forEach((p, idx) => {
+    const pNum = idx + 1;
+    if (pNum <= 1 || pNum >= pages.length) return;
+    if (/Look\s*(?:&rarr;|→)\s*Listen|Six Lives|Dual-Pathway/i.test(p)) {
+      const h = [...p.matchAll(/<h[12][^>]*>([\s\S]*?)<\/h[12]>/gi)]
+        .map((m) => stripTags(m[1]))
+        .filter(Boolean);
+      if (h[0]) cfItems.push({ page: `p. ${pNum}`, heading: h[0] });
+    }
+  });
+  return cfItems;
+}
+
+function buildUnitTeacherHtml(unitMeta, unitData, stageAnswers) {
+  const unitTitle = unitData.title || unitMeta.label;
+  const lessons = unitData.lessons || [];
+  const pm = WORKBOOK_PAGE_MAP[unitMeta.id] || {};
+  const cfItems = extractCentrefoldKeyRows(unitMeta.id, lessons);
+  const isSolemn = Boolean(unitMeta.solemn);
+
+  let body = `
+    <div class="banner">
+      <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #e2e8f0; font-weight: 800;">
+        The History Revision Hub &bull; Page-Matched ${esc(unitMeta.year)} Teacher Copy &amp; Tiered WAGOLLs
+      </div>
+      <h1 style="margin: 5px 0 4px 0; font-size: 1.40rem;">
+        ${esc(stripTags(unitTitle))} — ${isSolemn ? 'Solemn Witness Teacher Copy' : 'Pupil Workbook Teacher Copy'}
+      </h1>
+      <div style="font-size: 0.88rem; color: #f8fafc;">
+        Matches Printed Key Stage 3 Pupil Workbook Page-for-Page &bull; 5-Stage Chronological Cribs, ${isSolemn ? 'Primary Testimony Keys' : 'Thinking Lab Guides'} &amp; Tiered Models
+      </div>
+    </div>
+
+    <div class="q-card" style="padding: 12px 18px;">
+      <div class="page-pill-row">
+        <span class="page-pill" style="background: #334155;">Teacher Overview &amp; Differentiation Key</span>
+        <span class="spec-pill">${esc(unitMeta.year)} &bull; ${lessons.length} Enquiries</span>
+      </div>
+      <div style="font-size: 0.84rem; line-height: 1.52; color: #334155;">
+        <strong>How to Use This Teacher Copy:</strong> Each enquiry card matches the pupil workbook spread numbers, provides the 5-Stage factual crib table for live Cornell note checking, outlines the facing-page task, and presents the <strong>multi-paragraph Top-Band WAGOLL</strong> alongside Building / Developing / Mastery assessment indicators.
+      </div>
+    </div>`;
+
+  for (let idx = 0; idx < lessons.length; idx++) {
+    const lesson = lessons[idx];
+    const pInfo = pm[lesson.id] || {};
+    const spreadText = pInfo.spread || `Enquiry ${idx + 1}`;
+    const pStart = pInfo.page || null;
+    const pEnd = pInfo.endPage || null;
+    const isFourPageSpread = pStart && pEnd && pEnd - pStart >= 3;
+    const rectoPageLabel = pEnd ? (isFourPageSpread ? `Pages ${pStart + 2}–${pEnd}` : `Page ${pEnd}`) : '';
+    const taskPageLabel = pEnd ? `Page ${pEnd}` : '';
+
+    const subTitle = stripTags(lesson.title || '').replace(/^Enquiry\s+\d+\s*[:–-]\s*/i, '');
+    const eq = stripTags(lesson.enquiry_question || lesson.enquiryQuestion || '');
+    const rawClassDisc =
+      (lesson.teacher_notes && lesson.teacher_notes.objectives && lesson.teacher_notes.objectives[0]?.question) ||
+      `What evidence from ${subTitle} best supports your conclusion?`;
+    const classDisc = stripTags(rawClassDisc).replace(/^(?:Hinge\s+Question|Class\s+Discussion)\s*:\s*/i, '');
+
+    body += `
+    <div class="q-card">
+      <div class="page-pill-row">
+        <span class="page-pill">Printed Workbook ${esc(spreadText)}</span>
+        <span class="spec-pill">Enquiry ${idx + 1} of ${lessons.length} &bull; ${esc(unitMeta.year)}</span>
+      </div>
+      <div class="q-title">Enquiry ${idx + 1}: ${esc(subTitle)}</div>
+      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+        <strong>Big Enquiry Question:</strong> ${esc(eq)}
+      </div>
+
+      ${renderStageCribTable(lesson, stageAnswers, pStart)}
+      ${renderRectoGuide(lesson, unitMeta, rectoPageLabel)}
+      ${renderTaskAndWazolls(lesson, unitMeta, taskPageLabel)}
+
+      <div class="disc-box"><strong>Class Discussion:</strong> ${esc(stripTags(classDisc))}</div>
+    </div>`;
+  }
+
+  // Centrefold / Timeline Overview Card
+  const timelineRows = lessons
+    .map((l, idx) => {
+      const pInfo = pm[l.id] || {};
+      const saArr = (stageAnswers.lessons && stageAnswers.lessons[l.id]) || [];
+      const anchor = stripTags(saArr[0]?.passage?.[0]?.bullet || '');
+      return `
+        <tr>
+          <td style="width: 82px; font-weight: 800; white-space: nowrap;">${esc(pInfo.spread || `Enq ${idx + 1}`)}</td>
+          <td style="width: 34%; font-weight: 700;">${esc(stripTags(l.title || ''))}</td>
+          <td>${esc(anchor)}</td>
+        </tr>`;
+    })
+    .join('\n');
+
+  const cfSummaryHtml = cfItems.length
+    ? `<div class="clue-box" style="margin-bottom: 10px;"><strong>Printed Centrefold / Visual Comparison Pages:</strong><ul style="margin: 4px 0 0 0; padding-left: 18px;">${cfItems
+        .slice(0, 8)
+        .map((c) => `<li><strong>${esc(c.page)}:</strong> ${esc(c.heading)}</li>`)
+        .join('')}</ul></div>`
+    : '';
+
+  body += `
+    <div class="q-card" style="border-color: #0284c7;">
+      <div class="page-pill-row">
+        <span class="page-pill" style="background: #0284c7;">Unit Chronology, Centrefold &amp; Progression Key</span>
+        <span class="spec-pill">Back Cover &amp; Mind-Map Quick Reference</span>
+      </div>
+      <div class="q-title">Whole-Unit Anchor Chronology &amp; Centrefold Map</div>
+      ${cfSummaryHtml}
+      <table class="level-table" style="margin-bottom: 12px;">
+        <thead><tr><th>Spread</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+        <tbody>${timelineRows}</tbody>
+      </table>
+      <div class="q-title" style="margin-top: 8px;">KS3 Back-Cover 5-Band Progression Descriptors</div>
+      <table class="level-table">
+        <thead><tr><th style="width: 22%;">Band</th><th>What to Look For When Marking Enquiry Writing</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Emerging</strong></td><td>Identifies basic historical facts and names using starter stems with simple descriptive sentences.</td></tr>
+          <tr><td><strong>Developing</strong></td><td>Describes key events accurately using chronological dates and relevant factual details from the 5-Stage Spine.</td></tr>
+          <tr><td><strong>Secure</strong></td><td>Explains causes, consequences, or change over time clearly in structured PEEL paragraphs with accurate evidence.</td></tr>
+          <tr><td><strong>Advancing</strong></td><td>Compares factors or differing historical viewpoints analytically, linking evidence smoothly across paragraphs.</td></tr>
+          <tr><td><strong>Mastery</strong></td><td>Sustains a well-supported historical judgement weighing factor significance and primary source limitations.</td></tr>
+        </tbody>
+      </table>
+    </div>`;
+
+  return `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>${esc(`Teacher Copy — ${stripTags(unitTitle)}`)}</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+    * { box-sizing: border-box; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+    body { margin: 0 auto; padding: 22px; background: #f8fafc; color: #0f172a; max-width: 940px; }
+    .banner { background: linear-gradient(135deg, ${unitMeta.accent} 0%, #0f172a 100%); color: #ffffff; padding: 20px 24px; border-radius: 10px; margin-bottom: 18px; }
+    .q-card { background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 16px 18px; margin-bottom: 16px; }
+    .page-pill-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
+    .page-pill { background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; padding: 3px 9px; border-radius: 4px; }
+    .spec-pill { background: #f1f5f9; color: #334155; border: 1px solid #cbd5e1; font-size: 0.72rem; font-weight: 700; padding: 2px 8px; border-radius: 4px; }
+    .q-title { font-weight: 800; font-size: 1.08rem; color: #0f172a; margin-bottom: 5px; }
+    .sub-q-block { border-top: 1px solid #e2e8f0; padding-top: 10px; margin-top: 10px; }
+    .sub-q-header { display: flex; justify-content: space-between; align-items: center; font-size: 0.80rem; font-weight: 800; color: ${unitMeta.accent}; text-transform: uppercase; margin-bottom: 4px; gap: 8px; flex-wrap: wrap; }
+    .tariff-chip { background: ${unitMeta.light}; color: ${unitMeta.accent}; border: 1px solid ${unitMeta.border}; padding: 1px 7px; border-radius: 4px; font-size: 0.71rem; font-weight: 700; text-transform: none; }
+    .stem-line { font-weight: 700; font-size: 0.90rem; color: #0f172a; margin-bottom: 7px; line-height: 1.40; }
+    .clue-box { background: #fffbeb; border-left: 4px solid #b45309; padding: 8px 11px; border-radius: 4px; font-size: 0.80rem; line-height: 1.46; margin-bottom: 8px; color: #1e293b; }
+    .disc-box { background: #f0fdf4; border-left: 4px solid #047857; padding: 7px 11px; border-radius: 4px; font-size: 0.80rem; line-height: 1.45; margin-top: 10px; color: #064e3b; }
+    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 12px 14px; border-radius: 7px; font-size: 0.86rem; line-height: 1.58; color: #0f172a; }
+    .wagoll-label { font-size: 0.75rem; font-weight: 800; text-transform: uppercase; color: ${unitMeta.accent}; margin-bottom: 8px; padding-bottom: 5px; border-bottom: 1px solid #e2e8f0; letter-spacing: 0.03em; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid ${unitMeta.accent}; border-radius: 5px; padding: 8px 11px; margin: 0 0 9px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.68rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: ${unitMeta.accent}; margin-bottom: 4px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.58; }
+    .level-table { width: 100%; border-collapse: collapse; margin-top: 6px; font-size: 0.79rem; line-height: 1.42; }
+    .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 6px 8px; text-align: left; vertical-align: top; }
+    .level-table th { background: #f1f5f9; color: #0f172a; font-weight: 800; }
+    .print-btn { background: ${unitMeta.accent}; color: #ffffff; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 700; font-size: 0.85rem; }
+    @page { size: A4 portrait; margin: 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0; background: #ffffff; max-width: none; }
+      .banner, .clue-box, .disc-box, .wagoll-para, tr { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line { break-after: avoid; page-break-after: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <div class="no-print" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px;">
+    <a href="/?unit=${esc(unitMeta.id)}&view=lessons" style="color: ${unitMeta.accent}; text-decoration: none; font-weight: 700; font-size: 0.9rem;">&larr; Back to ${esc(unitMeta.label)} Hub</a>
+    <button class="print-btn" onclick="window.print()">Print Teacher Copy &amp; Tiered Models</button>
+  </div>
+  ${body}
+  <footer style="margin-top: 22px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.73rem; color: #64748b; text-align: center; line-height: 1.5;">
+    The History Revision Hub &bull; ${esc(unitMeta.label)} Teacher Copy &bull; Independent Key Stage 3 Curriculum Resource
+  </footer>
+</body>
+</html>`;
+}
+
+async function compilePdf(browser, htmlPath, pdfPath, label) {
+  const page = await browser.newPage();
+  await page.goto('file:///' + htmlPath.replace(/\\/g, '/'), { waitUntil: 'networkidle0', timeout: 60000 });
+  const pdfBuf = await page.pdf({
+    format: 'A4',
+    printBackground: true,
+    preferCSSPageSize: true,
+    timeout: 120000,
+  });
+  await page.close();
+
+  const tmpPdf = `${pdfPath}.tmp.${process.pid}`;
+  fs.writeFileSync(tmpPdf, pdfBuf);
+  try { fs.unlinkSync(pdfPath); } catch (_) {}
+  fs.renameSync(tmpPdf, pdfPath);
+
+  const szMiB = fs.statSync(pdfPath).size / (1024 * 1024);
+  if (szMiB >= 18) {
+    throw new Error(`❌ ${label} PDF exceeded 18 MiB (${szMiB.toFixed(2)} MiB)!`);
+  }
+  console.log(`✅ Compiled ${label} (${szMiB.toFixed(2)} MiB) -> ${pdfPath}`);
+}
+
+async function run() {
+  const argFilters = process.argv.slice(2).filter(Boolean);
+  const targetUnits = argFilters.length
+    ? ALL_KS3_UNITS.filter((u) => argFilters.includes(u.id))
+    : ALL_KS3_UNITS;
+
+  if (!targetUnits.length) {
+    throw new Error(`No matching KS3 units for args: ${argFilters.join(', ')}`);
+  }
+
+  fs.mkdirSync(PDFS_DIR, { recursive: true });
+
+  const chromePath =
+    process.env.PUPPETEER_EXECUTABLE_PATH ||
+    (fs.existsSync('C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe')
+      ? 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe'
+      : undefined);
+
+  const browser = await puppeteer.launch({
+    headless: 'new',
+    executablePath: chromePath,
+    args: ['--no-sandbox', '--disable-setuid-sandbox'],
+  });
+
+  try {
+    for (const unitMeta of targetUnits) {
+      const unitData = JSON.parse(fs.readFileSync(path.join(ROOT_DIR, 'data', `${unitMeta.id}.json`), 'utf8'));
+      const stageAnswers = JSON.parse(
+        fs.readFileSync(path.join(ROOT_DIR, 'public', 'data', 'stage_answers', `${unitMeta.id}.json`), 'utf8'),
+      );
+
+      const pubDir = path.join(ROOT_DIR, 'public', 'units', unitMeta.id);
+      const unitDir = path.join(ROOT_DIR, 'units', unitMeta.id);
+      fs.mkdirSync(pubDir, { recursive: true });
+      fs.mkdirSync(unitDir, { recursive: true });
+
+      const html = buildUnitTeacherHtml(unitMeta, unitData, stageAnswers);
+      const pubHtml = path.join(pubDir, 'workbook_markscheme.html');
+      const unitHtml = path.join(unitDir, 'workbook_markscheme.html');
+      const pdfPath = path.join(PDFS_DIR, `${unitMeta.id}_pupil_workbook_markscheme.pdf`);
+
+      fs.writeFileSync(pubHtml, html, 'utf8');
+      fs.writeFileSync(unitHtml, html, 'utf8');
+
+      await compilePdf(browser, pubHtml, pdfPath, `${unitMeta.id} KS3 Teacher Copy`);
+    }
+  } finally {
+    await browser.close();
+  }
+}
+
+if (require.main === module) {
+  run().catch((err) => {
+    console.error('❌ Fatal error in render_all_ks3_workbook_markschemes:', err);
+    process.exit(1);
+  });
+}
+
+module.exports = { run };
