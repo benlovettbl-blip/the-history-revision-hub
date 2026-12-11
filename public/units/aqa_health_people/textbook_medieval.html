@@ -708,6 +708,38 @@
     .page-lesson-ks2 .block-prose .prose-p { text-align: left; hyphens: none; }
     .block-prose .prose-p:last-child { margin-bottom: 0; break-after: avoid; page-break-after: avoid; }
     .block-prose strong { font-weight: 700; color: #0b1324; }
+    .verso-bridge {
+      margin-top: auto;
+      padding: 5px 10px;
+      background: #f8fafc;
+      border: 1px solid rgba(15, 23, 42, 0.14);
+      border-left: 3px solid var(--navy, #0f172a);
+      border-radius: 3px;
+      font-family: 'Inter', sans-serif;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 28px;
+    }
+    .verso-bridge .bridge-pill {
+      font-size: 6.8pt;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: #ffffff;
+      background: var(--navy, #0f172a);
+      padding: 2px 6px;
+      border-radius: 2px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .verso-bridge .bridge-text {
+      font-size: 7.4pt;
+      font-weight: 600;
+      color: var(--muted, #334155);
+      line-height: 1.25;
+      overflow: hidden;
+    }
 
     /* ================= REFERENCE DOSSIER & VOCAB PAGES ================= */
     .ref-sec-label {
@@ -1082,7 +1114,7 @@
 
       <div class="ref-term-row" style="padding: 12px 10px;">
         <span class="ref-term-k">Black Death</span>
-        <span class="ref-term-v" style="font-size: 10.6pt; line-height: 1.48;">Catastrophic pandemic of bubonic and pneumonic plague that struck Britain in 1348–1350, killing 30–40% of the population.</span>
+        <span class="ref-term-v" style="font-size: 10.6pt; line-height: 1.48;">Catastrophic pandemic of bubonic and pneumonic plague that struck Britain in 1348–1350, killing around 40% of the population.</span>
       </div>
 
       <div class="ref-term-row" style="padding: 12px 10px;">
@@ -1113,7 +1145,7 @@
       </div>
       <p class="spine-lead">Four Humours, Islamic Scholarship, Barber-Surgeons, Monastic Hygiene &amp; the 1348 Black Death</p>
 
-      <div class="ms-list">
+      <div class="ms-list" style="gap: 3px;">
         <div class="ms-line"></div>
         
       <div class="ms-row">
@@ -1123,12 +1155,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">1</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Supernatural Faith, Astrology &amp; Four Humours</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Supernatural Faith, Astrology &amp; Four Humours</span>
             <span class="ms-stage-tag">Enquiry 1</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Church teaching linked sin to illness while university physicians trusted Hippocrates, Galen, urine charts, and Zodiac Man diagrams.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Church teaching linked sin to illness while university physicians trusted Hippocrates, Galen, urine charts, and Zodiac Man diagrams.</p>
         </div>
       </div>
 
@@ -1139,12 +1171,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">2</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Islamic Medicine &amp; Surgical Scholarship</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Islamic Medicine &amp; Surgical Scholarship</span>
             <span class="ms-stage-tag">Enquiry 2</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Rhazes separated smallpox from measles, Avicenna wrote the Canon of Medicine, and Abulcasis illustrated 200 surgical tools and catgut.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Rhazes separated smallpox from measles, Avicenna wrote the Canon of Medicine, and Abulcasis illustrated 200 surgical tools and catgut.</p>
         </div>
       </div>
 
@@ -1155,12 +1187,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">3</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">St Bartholomew’s &amp; 1,100 Christian Hospitals</span>
+            <span class="ms-title" style="font-size: 7.8pt;">St Bartholomew’s &amp; 1,100 Christian Hospitals</span>
             <span class="ms-stage-tag">Enquiry 3</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Monks and nuns built over 1,100 English hospices offering clean beds, broth, and daily Mass—"care, not cure"—while isolating lepers.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Monks and nuns built over 1,100 English hospices offering clean beds, broth, and daily Mass—"care, not cure"—while isolating lepers.</p>
         </div>
       </div>
 
@@ -1171,12 +1203,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">4</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Canterbury Priory Monastic Waterworks Plan</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Canterbury Priory Monastic Waterworks Plan</span>
             <span class="ms-stage-tag">Enquiry 3</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Wealthy abbeys engineered lead conduits, settling tanks, lavatorium washrooms, and flushing rere-dorters far cleaner than medieval towns.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Wealthy abbeys engineered lead conduits, settling tanks, lavatorium washrooms, and flushing rere-dorters far cleaner than medieval towns.</p>
         </div>
       </div>
 
@@ -1187,12 +1219,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">5</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Church Orthodoxy &amp; Roger Bacon Imprisoned</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Church Orthodoxy &amp; Roger Bacon Imprisoned</span>
             <span class="ms-stage-tag">Enquiry 3</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Because Galen fitted belief in one Creator, universities taught his anatomy unchallenged and jailed English friar Roger Bacon for urging experiments.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Because Galen fitted belief in one Creator, universities taught his anatomy unchallenged and jailed English friar Roger Bacon for urging experiments.</p>
         </div>
       </div>
 
@@ -1203,12 +1235,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">6</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">The Black Death Kills 30–40% of Britain</span>
+            <span class="ms-title" style="font-size: 7.8pt;">The Black Death Kills 30–40% of Britain</span>
             <span class="ms-stage-tag">Enquiry 4</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Landing at Melcombe Regis in June 1348, bubonic and pneumonic plague sparked flagellants, posies, 40-day quarantine, and higher peasant wages.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Landing at Melcombe Regis in June 1348, bubonic and pneumonic plague sparked flagellants, posies, 40-day quarantine, and higher peasant wages.</p>
         </div>
       </div>
 
@@ -1219,12 +1251,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">7</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">John of Arderne Publishes English Practica</span>
+            <span class="ms-title" style="font-size: 7.8pt;">John of Arderne Publishes English Practica</span>
             <span class="ms-stage-tag">Enquiry 2</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Hundred Years’ War surgeon John of Arderne brewed painkilling ointment, achieved 50%+ fistula survival, and co-founded the Guild of Surgeons.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Hundred Years’ War surgeon John of Arderne brewed painkilling ointment, achieved 50%+ fistula survival, and co-founded the Guild of Surgeons.</p>
         </div>
       </div>
 
@@ -1235,12 +1267,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">8</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Parliament Passes the Statute of Cambridge</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Parliament Passes the Statute of Cambridge</span>
             <span class="ms-stage-tag">Enquiry 3</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Following Edward III’s 1349 writ, Parliament fined urban river polluters—yet weak local taxes and miasma beliefs limited lasting enforcement.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Following Edward III’s 1349 writ, Parliament fined urban river polluters—yet weak local taxes and miasma beliefs limited lasting enforcement.</p>
         </div>
       </div>
       </div>
@@ -1302,37 +1334,39 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 16.3px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">Supernatural Beliefs: God &amp; Astrology</span>
+              <span class="block-title" style="font-size: 10.44pt;">Supernatural Beliefs: God &amp; Astrology</span>
               <span class="block-date">c1000–1500</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Across medieval villages and towns, church bells tolled whenever fever struck. Most people explained sickness through <strong>supernatural</strong> causes. The Christian Church taught that <strong>God</strong> controlled every breath and sent disease to punish sin or test human faith. Sick pilgrims therefore walked to holy shrines, prayed to saints, fasted, and bought amulets hoping for a miracle cure.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Educated doctors also studied <strong>astrology</strong>, the belief that planets and stars shaped the human body. Physicians carried folding almanacs showing a <strong>Zodiac Man</strong>, a diagram linking each star sign to a specific body part. Before cutting a vein or mixing medicine, a doctor checked the stars to ensure the moon stood in a safe position.</p>
+              <p class="prose-p" style="font-size: 14.25pt; line-height: 1.77; margin-bottom: 14.8px;">Across medieval villages and towns, church bells tolled whenever fever struck. Most people explained sickness through <strong>supernatural</strong> causes. The Christian Church taught that <strong>God</strong> controlled every breath and sent disease to punish sin or test human faith. Sick pilgrims therefore walked to holy shrines, prayed to saints, fasted, and bought amulets hoping for a miracle cure.</p>
+<p class="prose-p" style="font-size: 14.25pt; line-height: 1.77; margin-bottom: 0px;">Educated doctors also studied <strong>astrology</strong>, the belief that planets and stars shaped the human body. Physicians carried folding almanacs showing a <strong>Zodiac Man</strong>, a diagram linking each star sign to a specific body part. Before cutting a vein or mixing medicine, a doctor checked the stars to ensure the moon stood in a safe position.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> Why did medieval Britons link illness to God and astrology?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.08pt;"><strong>1.</strong> Why did medieval people link illness to God and astrology?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">Hippocrates &amp; the Four Humours</span>
+              <span class="block-title" style="font-size: 10.44pt;">Hippocrates &amp; the Four Humours</span>
               <span class="block-date">c460 BC–1500</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Alongside religious faith, educated doctors relied on <strong>natural</strong> theories inherited from ancient Greece. Around 400 BC, the Greek doctor <strong>Hippocrates</strong> rejected supernatural myths and argued that sickness came from physical changes inside the body. He taught doctors to observe patients carefully, record daily symptoms, and swear the Hippocratic Oath to protect patients from harm.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">At the heart of <strong>Hippocratic</strong> ideas lay the <strong>Four Humours</strong>. Doctors believed the human body contained four vital liquids: blood, phlegm, yellow bile, and black bile. Each humour matched a season and an element. Good health depended on keeping all four liquids balanced. If a patient developed a fever or cough, doctors blamed too much of one humour.</p>
+              <p class="prose-p" style="font-size: 14.25pt; line-height: 1.77; margin-bottom: 14.8px;">Alongside religious faith, educated doctors relied on <strong>natural</strong> theories inherited from ancient Greece. Around 400 BC, the Greek doctor <strong>Hippocrates</strong> rejected supernatural myths and argued that sickness came from physical changes inside the body. He taught doctors to observe patients carefully, record daily symptoms, and swear the Hippocratic Oath to protect patients from harm.</p>
+<p class="prose-p" style="font-size: 14.25pt; line-height: 1.77; margin-bottom: 0px;">At the heart of <strong>Hippocratic</strong> ideas lay the <strong>Four Humours</strong>. Doctors believed the human body contained four vital liquids: blood, phlegm, yellow bile, and black bile. Each humour matched a season and an element. Good health depended on keeping all four liquids balanced. If a patient developed a fever or cough, doctors blamed too much of one humour.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How did Hippocrates explain the natural causes of human illness?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.08pt;"><strong>2.</strong> How did Hippocrates explain the natural causes of human illness?</div>
           </div>
       </div>
     </div>
+
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 5 (PART II)</span><span class="bridge-text">Stage 3: Galen’s Theory of Opposites &amp; Miasma · Stage 4: Training Medieval Doctors &amp; Diagnosis · Stage 5: Humoral Treatments: Bloodletting &amp; Purging</span></div>
 
     <footer class="ftr">
       <span>The History Revision Hub · Enquiry 01: Supernatural &amp; Natural Beliefs: Hippocrates, Galen, Four Humours &amp; Medieval Doctors</span>
@@ -1356,48 +1390,48 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 10.8px;">
+          <div class="block-section spread-block" style="margin-bottom: 10.5px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">Galen’s Theory of Opposites &amp; Miasma</span>
+              <span class="block-title" style="font-size: 9.7pt;">Galen’s Theory of Opposites &amp; Miasma</span>
               <span class="block-date">AD 129–1500</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.45pt; line-height: 1.55; margin-bottom: 5.8px;">Five hundred years after Hippocrates, the Roman physician Claudius Galen expanded humoral theory into a complete system. His <strong>Galenic</strong> methods introduced the <strong>Theory of Opposites</strong>. A cold, wet phlegm illness needed hot, dry pepper; a fiery fever needed cooling cucumber. Galen also dissected pigs and apes to describe anatomy, producing mistakes because animal bodies differed from human ones.</p>
-<p class="prose-p" style="font-size: 12.45pt; line-height: 1.55; margin-bottom: 0px;">Yet Galen’s books stayed unquestioned for over a thousand years. Because Galen wrote that one intelligent Creator designed the human body, the medieval Christian Church approved his texts and copied them in monasteries. Alongside humours, medieval Britons also feared <strong>miasma</strong>, poisonous foul-smelling air rising from rotting rubbish, swamps, and open drains that seemed to carry deadly fevers.</p>
+              <p class="prose-p" style="font-size: 12.3pt; line-height: 1.57; margin-bottom: 6.3px;">Five hundred years after Hippocrates, the Roman physician Claudius Galen expanded humoral theory into a complete system. His <strong>Galenic</strong> methods introduced the <strong>Theory of Opposites</strong>. A cold, wet phlegm illness needed hot, dry pepper; a fiery fever needed cooling cucumber. Galen also dissected pigs and apes to describe anatomy, producing mistakes because animal bodies differed from human ones.</p>
+<p class="prose-p" style="font-size: 12.3pt; line-height: 1.57; margin-bottom: 0px;">Yet Galen’s books stayed unquestioned for over a thousand years. Because Galen wrote that one intelligent Creator designed the human body, the medieval Christian Church approved his texts and copied them in monasteries. Alongside humours, medieval Britons also feared <strong>miasma</strong>, poisonous foul-smelling air rising from rotting rubbish, swamps, and open drains that seemed to carry deadly fevers.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> Why did Galenic ideas and miasma remain unchallenged in medieval Britain?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.5pt;"><strong>3.</strong> Why did Galenic ideas and miasma remain unchallenged for centuries?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 10.8px;">
+          <div class="block-section spread-block" style="margin-bottom: 10.5px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">Training Medieval Doctors &amp; Diagnosis</span>
+              <span class="block-title" style="font-size: 9.7pt;">Training Medieval Doctors &amp; Diagnosis</span>
               <span class="block-date">c1100–1500</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.45pt; line-height: 1.55; margin-bottom: 5.8px;">Becoming one of England’s licensed <strong>medieval doctors</strong> required seven to ten years of expensive university study at Oxford, Cambridge, Paris, or Bologna. Students spent their years memorising Latin translations of Hippocrates, Galen, and Islamic scholars. Practical training barely existed. When a rare dissection happened, a barber cut the body while the professor read Galen aloud from a high desk.</p>
-<p class="prose-p" style="font-size: 12.45pt; line-height: 1.55; margin-bottom: 0px;">Because fewer than a hundred university physicians practised in medieval England, only royalty and rich nobles could pay their fees. At the bedside, a physician rarely touched wounds. Instead, he held a glass urine flask up to the light and matched its colour against a <strong>urine chart</strong>. He also felt the pulse and checked astrology tables before planning a humoral cure.</p>
+              <p class="prose-p" style="font-size: 12.3pt; line-height: 1.57; margin-bottom: 6.3px;">Becoming one of England’s licensed <strong>medieval doctors</strong> required seven to ten years of expensive university study at Oxford, Cambridge, Paris, or Bologna. Students spent their years memorising Latin translations of Hippocrates, Galen, and Islamic scholars. Practical training barely existed. When a rare dissection happened, a barber cut the body while the professor read Galen aloud from a high desk.</p>
+<p class="prose-p" style="font-size: 12.3pt; line-height: 1.57; margin-bottom: 0px;">Because fewer than a hundred university physicians practised in medieval England, only royalty and rich nobles could pay their fees. At the bedside, a physician rarely touched wounds. Instead, he held a glass urine flask up to the light and matched its colour against a <strong>urine chart</strong>. He also felt the pulse and checked astrology tables before planning a humoral cure.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> How were medieval doctors trained, and how did they diagnose illness?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.5pt;"><strong>4.</strong> How were medieval doctors trained, and how did they diagnose illness?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">Humoral Treatments: Bloodletting &amp; Purging</span>
+              <span class="block-title" style="font-size: 9.7pt;">Humoral Treatments: Bloodletting &amp; Purging</span>
               <span class="block-date">c1000–1500</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.45pt; line-height: 1.55; margin-bottom: 5.8px;">Once a physician decided which humour was excessive, he ordered drastic treatments to drain it away. <strong>Bloodletting</strong> was the most common Galenic remedy. Barber-surgeons cut open a vein with a sharp lancet, attached live leeches to draw blood slowly, or placed heated glass cups over scratched skin to pull blood to the surface.</p>
-<p class="prose-p" style="font-size: 12.45pt; line-height: 1.55; margin-bottom: 0px;">Doctors also ordered vigorous <strong>purging</strong> to empty the stomach and bowels. Patients swallowed bitter emetics to trigger vomiting, drank strong laxatives, or received enemas pumped through metal clyster pipes. Wealthy patients bought <strong>theriac</strong>, a spice-and-herb mixture containing up to seventy ingredients. Though bleeding often weakened sick bodies further, families trusted these ancient rituals because no better scientific explanation existed.</p>
+              <p class="prose-p" style="font-size: 12.3pt; line-height: 1.57; margin-bottom: 6.3px;">Once a physician decided which humour was excessive, he ordered drastic treatments to drain it away. <strong>Bloodletting</strong> was the most common Galenic remedy. Barber-surgeons cut open a vein with a sharp lancet, attached live leeches to draw blood slowly, or placed heated glass cups over scratched skin to pull blood to the surface.</p>
+<p class="prose-p" style="font-size: 12.3pt; line-height: 1.57; margin-bottom: 0px;">Doctors also ordered vigorous <strong>purging</strong> to empty the stomach and bowels. Patients swallowed bitter emetics to trigger vomiting, drank strong laxatives, or received enemas pumped through metal clyster pipes. Wealthy patients bought <strong>theriac</strong>, a spice-and-herb mixture containing up to seventy ingredients. Though bleeding often weakened sick bodies further, families trusted these ancient rituals because no better scientific explanation existed.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> What treatments did medieval doctors prescribe to rebalance the Four Humours?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.5pt;"><strong>5.</strong> What treatments did medieval doctors prescribe to rebalance humours?</div>
           </div>
       </div>
     </div>
@@ -1458,37 +1492,39 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 12.7px;">
+          <div class="block-section spread-block" style="margin-bottom: 14.4px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">Islamic Medicine: Rhazes &amp; Avicenna</span>
+              <span class="block-title" style="font-size: 10.2pt;">Islamic Medicine: Rhazes &amp; Avicenna</span>
               <span class="block-date">c850–1200</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.95pt; line-height: 1.75; margin-bottom: 12.2px;">While Western Europe lost many Greek books after Rome fell, the vital importance of <strong>Islamic medicine</strong> grew across Baghdad, Cairo, and Córdoba. Inspired by Islamic teachings urging charity and medical learning, caliphs funded libraries and clean public hospitals called bimaristans. These hospitals separated infectious wards, treated rich and poor alike, and trained student doctors directly at the bedside.</p>
-<p class="prose-p" style="font-size: 13.95pt; line-height: 1.75; margin-bottom: 0px;">Two brilliant physicians led this advance. <strong>Rhazes</strong> (Al-Razi, c865–925) stressed careful clinical observation, wrote over 150 books, and became the first doctor to distinguish clearly between smallpox and measles. He even dared to challenge mistakes in Galen. Later, <strong>Avicenna</strong> (Ibn Sina, 980–1037) wrote the million-word <em>Canon of Medicine</em>, listing 760 drugs and diagnosing conditions from anorexia to diabetes.</p>
+              <p class="prose-p" style="font-size: 13.7pt; line-height: 1.72; margin-bottom: 13px;">While Western Europe lost many Greek books after Rome fell, the vital importance of <strong>Islamic medicine</strong> grew across Baghdad, Cairo, and Córdoba. Inspired by Islamic teachings urging charity and medical learning, caliphs funded libraries and clean public hospitals called bimaristans. These hospitals separated infectious wards, treated rich and poor alike, and trained student doctors directly at the bedside.</p>
+<p class="prose-p" style="font-size: 13.7pt; line-height: 1.72; margin-bottom: 0px;">Two brilliant physicians led this advance. <strong>Rhazes</strong> (Al-Razi, c865–925) stressed careful clinical observation, wrote over 150 books, and became the first doctor to distinguish clearly between smallpox and measles. He even dared to challenge mistakes in Galen. Later, <strong>Avicenna</strong> (Ibn Sina, 980–1037) wrote the million-word <em>Canon of Medicine</em>, listing 760 drugs and diagnosing conditions from anorexia to diabetes.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> Why was Islamic medicine under Rhazes and Avicenna so important?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.89pt;"><strong>1.</strong> Why was Islamic medicine under Rhazes and Avicenna so important?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">Abulcasis &amp; Knowledge Reaching Europe</span>
+              <span class="block-title" style="font-size: 10.2pt;">Abulcasis &amp; Knowledge Reaching Europe</span>
               <span class="block-date">c936–1250</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.95pt; line-height: 1.75; margin-bottom: 12.2px;">In Muslim Spain, the great Córdoba surgeon <strong>Abulcasis</strong> (Al-Zahrawi, 936–1013) transformed practical surgery. His thirty-volume encyclopaedia, <em>Al-Tasrif</em>, included clear drawings of over two hundred surgical instruments—including forceps, scalpels, bone saws, and syringes. He pioneered dissolving stitches made from animal catgut, set dislocated shoulders, and used silk thread to tie off bleeding arteries centuries before Western Europe.</p>
-<p class="prose-p" style="font-size: 13.95pt; line-height: 1.75; margin-bottom: 0px;">Slowly, this wealth of learning reached Britain. Merchant trade through Sicily and Spain, alongside military contact during the Crusades, brought Christian scholars face to face with Islamic libraries. At translation centres in Toledo and Salerno, scholars turned Arabic books by Rhazes, Avicenna, and Abulcasis into Latin. Soon Avicenna’s <em>Canon</em> became standard reading at Oxford and Cambridge.</p>
+              <p class="prose-p" style="font-size: 13.7pt; line-height: 1.72; margin-bottom: 13px;">In Muslim Spain, the great Córdoba surgeon <strong>Abulcasis</strong> (Al-Zahrawi, 936–1013) transformed practical surgery. His thirty-volume encyclopaedia, <em>Al-Tasrif</em>, included clear drawings of over two hundred surgical instruments—including forceps, scalpels, bone saws, and syringes. He pioneered dissolving stitches made from animal catgut, set dislocated shoulders, and used silk thread to tie off bleeding arteries centuries before Western Europe.</p>
+<p class="prose-p" style="font-size: 13.7pt; line-height: 1.72; margin-bottom: 0px;">Slowly, this wealth of learning reached Britain. Merchant trade through Sicily and Spain, alongside military contact during the Crusades, brought Christian scholars face to face with Islamic libraries. At translation centres in Toledo and Salerno, scholars turned Arabic books by Rhazes, Avicenna, and Abulcasis into Latin. Soon Avicenna’s <em>Canon</em> became standard reading at Oxford and Cambridge.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How did Abulcasis advance surgery, and how did Islamic ideas reach Europe?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.89pt;"><strong>2.</strong> How did Abulcasis advance surgery, and how did Islamic ideas reach Europe?</div>
           </div>
       </div>
     </div>
+
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 7 (PART II)</span><span class="bridge-text">Stage 3: Barber-Surgeons, Cauterisation &amp; Wound Men · Stage 4: John of Arderne: England’s Master Surgeon · Stage 5: Apothecaries, Wise Women &amp; Herbal Remedies</span></div>
 
     <footer class="ftr">
       <span>The History Revision Hub · Enquiry 02: Medieval Surgery, Barber-Surgeons, John of Arderne &amp; Islamic Medicine</span>
@@ -1512,48 +1548,48 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 9.5px;">
+          <div class="block-section spread-block" style="margin-bottom: 8.4px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">Barber-Surgeons, Cauterisation &amp; Wound Men</span>
+              <span class="block-title" style="font-size: 9.44pt;">Barber-Surgeons, Cauterisation &amp; Wound Men</span>
               <span class="block-date">c1100–1450</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.2pt; line-height: 1.52; margin-bottom: 5.2px;">In medieval Britain, most operations relied on practical techniques carried out by <strong>barber-surgeons</strong> trained through apprenticeships rather than university lectures. Alongside cutting hair and pulling teeth, they lanced boils, set broken limbs, and treated battlefield injuries. Military surgeons carried <strong>wound men</strong> diagrams—illustrations showing every arrow, sword, and club injury a soldier might suffer—to guide quick emergency treatment.</p>
-<p class="prose-p" style="font-size: 12.2pt; line-height: 1.52; margin-bottom: 0px;">Surgeons showed surprising skill on surface wounds, even using wine as a mild antiseptic and herbal sponges soaked in opium or hemlock to dull pain. Yet herbal doses could easily kill a patient. To seal bleeding vessels, surgeons pressed red-hot irons onto flesh in painful <strong>cauterisation</strong>. Without safe anaesthetics or knowledge of germs, shock, blood loss, and infection made deep internal surgery nearly fatal.</p>
+              <p class="prose-p" style="font-size: 11.8pt; line-height: 1.52; margin-bottom: 5.1px;">In medieval Britain, most operations relied on practical techniques carried out by <strong>barber-surgeons</strong> trained through apprenticeships rather than university lectures. Alongside cutting hair and pulling teeth, they lanced boils, set broken limbs, and treated battlefield injuries. Military surgeons carried <strong>wound men</strong> diagrams—illustrations showing every arrow, sword, and club injury a soldier might suffer—to guide quick emergency treatment.</p>
+<p class="prose-p" style="font-size: 11.8pt; line-height: 1.52; margin-bottom: 0px;">Surgeons showed surprising skill on surface wounds, even using wine as a mild antiseptic and herbal sponges soaked in opium or hemlock to dull pain. Yet herbal doses could easily kill a patient. Surgeons also drilled skulls (trepanning) to relieve head pressure or release imagined evil spirits. To seal bleeding vessels, surgeons pressed red-hot irons onto flesh in painful <strong>cauterisation</strong>. Without safe anaesthetics or knowledge of germs, shock, blood loss, and infection made deep internal surgery nearly fatal.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> What techniques and dangers shaped medieval barber-surgeons’ work?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.29pt;"><strong>3.</strong> What techniques and dangers shaped medieval barber-surgeons’ work?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 9.5px;">
+          <div class="block-section spread-block" style="margin-bottom: 8.4px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">John of Arderne: England’s Master Surgeon</span>
+              <span class="block-title" style="font-size: 9.44pt;">John of Arderne: England’s Master Surgeon</span>
               <span class="block-date">1307–1392</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.2pt; line-height: 1.52; margin-bottom: 5.2px;">One remarkable English pioneer stood well above ordinary barber-surgeons. <strong>John of Arderne</strong> served as an army surgeon during the Hundred Years’ War before practising in Newark and London. He specialised in curing painful anal fistulas caused by long hours riding armoured warhorses. Rather than relying blindly on ancient books, Arderne relied on steady hands, gentle speech, and direct bedside experience.</p>
-<p class="prose-p" style="font-size: 12.2pt; line-height: 1.52; margin-bottom: 0px;">Arderne designed custom surgical probes and brewed his own painkilling ointment from hemlock, opium, and henbane to avoid agonising cautery. Remarkably, over half his fistula patients survived—an extraordinary medieval success rate. In 1376 he wrote <em>Practica</em>, an illustrated English surgical manual advising cleanliness and charging nobles huge fees while treating the poor free. He also helped found London’s elite Guild of Surgeons.</p>
+              <p class="prose-p" style="font-size: 11.8pt; line-height: 1.52; margin-bottom: 5.1px;">One remarkable English pioneer stood well above ordinary barber-surgeons. <strong>John of Arderne</strong> served as an army surgeon during the Hundred Years’ War before practising in Newark and London. He specialised in curing painful anal fistulas caused by long hours riding armoured warhorses. Rather than relying blindly on ancient books, Arderne relied on steady hands, gentle speech, and direct bedside experience.</p>
+<p class="prose-p" style="font-size: 11.8pt; line-height: 1.52; margin-bottom: 0px;">Arderne designed custom surgical probes and brewed his own painkilling ointment from hemlock, opium, and henbane to avoid agonising cautery. Remarkably, over half his fistula patients survived—an extraordinary medieval success rate. In 1376 he wrote <em>Practica</em>, an illustrated English surgical manual advising cleanliness and charging nobles huge fees while treating the poor free. He also helped found London’s elite Guild of Surgeons.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> Why was John of Arderne such an unusual and successful medieval surgeon?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.29pt;"><strong>4.</strong> Why was John of Arderne such an unusual and successful medieval surgeon?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">Apothecaries, Wise Women &amp; Herbal Remedies</span>
+              <span class="block-title" style="font-size: 9.44pt;">Apothecaries, Wise Women &amp; Herbal Remedies</span>
               <span class="block-date">c1000–1500</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.2pt; line-height: 1.52; margin-bottom: 5.2px;">Because university doctors were scarce and costly, most medieval townspeople turned to <strong>apothecaries</strong>. Trained through guild apprenticeships, apothecaries mixed imported spices, tree resins, and local plants into syrups, poultices, and ointments. Although physicians looked down on them as mere shopkeepers, apothecaries gave busy craftsmen practical advice and affordable medicines without seven years of Latin theory.</p>
-<p class="prose-p" style="font-size: 12.2pt; line-height: 1.52; margin-bottom: 0px;">In the countryside, mothers, midwives, and local <strong>wise women</strong> provided nearly all everyday medical care. Barred from attending medieval universities, women handed down <strong>herbal remedies</strong> from mother to daughter. Alongside folk charms, many of their plant cures genuinely worked. Honey slowed wound infection, plantain and aloe soothed burns, and willow bark eased feverish aches far more safely than aggressive bloodletting.</p>
+              <p class="prose-p" style="font-size: 11.8pt; line-height: 1.52; margin-bottom: 5.1px;">Because university doctors were scarce and costly, most medieval townspeople turned to <strong>apothecaries</strong>. Trained through guild apprenticeships, apothecaries mixed imported spices, tree resins, and local plants into syrups, poultices, and ointments. Although physicians looked down on them as mere shopkeepers, apothecaries gave busy craftsmen practical advice and affordable medicines without seven years of Latin theory.</p>
+<p class="prose-p" style="font-size: 11.8pt; line-height: 1.52; margin-bottom: 0px;">In the countryside, mothers, midwives, and local <strong>wise women</strong> provided nearly all everyday medical care. Barred from attending medieval universities, women handed down <strong>herbal remedies</strong> from mother to daughter. In early English manuscripts such as Bald’s Leechbook (c950–1000), Anglo-Saxon healers brewed garlic, onion, and oxgall eye salves that modern tests show killed bacteria. Honey slowed wound infection, plantain and aloe soothed burns, and willow bark eased feverish aches far more safely than aggressive bloodletting.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> How did apothecaries and wise women care for ordinary medieval people?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.29pt;"><strong>5.</strong> How did apothecaries and wise women care for ordinary medieval people?</div>
           </div>
       </div>
     </div>
@@ -1614,37 +1650,39 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 12.1px;">
+          <div class="block-section spread-block" style="margin-bottom: 14px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">Christianity: Helping &amp; Hindering Medicine</span>
+              <span class="block-title" style="font-size: 10.15pt;">Christianity: Helping &amp; Hindering Medicine</span>
               <span class="block-date">c1000–1500</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.75pt; line-height: 1.73; margin-bottom: 11.5px;">Assessing the contribution of <strong>Christianity</strong> to medieval medical progress reveals sharp contradictions. On the positive side, monks preserved ancient Greek and Arabic medical books by copying manuscripts painstakingly by hand in abbey libraries. The Church also founded Europe’s earliest universities and taught that caring for the sick and poor was a sacred Christian duty.</p>
-<p class="prose-p" style="font-size: 13.75pt; line-height: 1.73; margin-bottom: 0px;">Yet Church authority also slowed scientific discovery. Because Galen’s ideas fitted Christian belief in one Creator, universities taught his books as unchallengeable fact. For centuries the Church restricted human dissection, insisting bodies stay intact for Judgement Day. When the English monk <strong>Roger Bacon</strong> argued in the 1260s that doctors should perform independent experiments rather than trust old books, Church leaders imprisoned him.</p>
+              <p class="prose-p" style="font-size: 13.6pt; line-height: 1.71; margin-bottom: 12.6px;">Assessing the contribution of <strong>Christianity</strong> to medieval medical progress reveals sharp contradictions. On the positive side, monks preserved ancient Greek and Arabic medical books by copying manuscripts painstakingly by hand in abbey libraries. The Church also founded Europe’s earliest universities and taught that caring for the sick and poor was a sacred Christian duty.</p>
+<p class="prose-p" style="font-size: 13.6pt; line-height: 1.71; margin-bottom: 0px;">Yet Church authority also slowed scientific discovery. Because Galen’s ideas fitted Christian belief in one Creator, universities taught his books as unchallengeable fact. For centuries the Church restricted human dissection, insisting bodies stay intact for Judgement Day. When the English monk <strong>Roger Bacon</strong> argued in the 1260s that doctors should perform independent experiments rather than trust old books, Church leaders imprisoned him.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> In what ways did Christianity both help and hinder medieval medicine?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.85pt;"><strong>1.</strong> In what ways did Christianity both help and hinder medieval medicine?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">Christian Hospitals: Care, Not Cure</span>
+              <span class="block-title" style="font-size: 10.15pt;">Christian Hospitals: Care, Not Cure</span>
               <span class="block-date">1123–1500</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.75pt; line-height: 1.73; margin-bottom: 11.5px;">Between 1000 and 1500, the Christian Church founded over 1,100 <strong>hospitals</strong> across England. Major institutions like <strong>St Bartholomew’s</strong> in London (founded 1123) and <strong>St Leonard’s</strong> in York held dozens of beds, though most were tiny twelve-bed hospices run by monks and nuns. Many served weary travellers, orphans, and frail elderly people rather than emergency accident victims.</p>
-<p class="prose-p" style="font-size: 13.75pt; line-height: 1.73; margin-bottom: 0px;">Medieval hospitals offered "care, not cure." Few employed university physicians or surgeons. Instead, nuns washed linens frequently, brewed herbal soups, kept wards airy, and placed beds facing an altar so patients heard Mass seven times a day. To protect residents, hospitals turned away pregnant women, the mentally ill, and infectious sufferers—sending victims of leprosy to isolated <strong>leper houses</strong> outside town walls.</p>
+              <p class="prose-p" style="font-size: 13.6pt; line-height: 1.71; margin-bottom: 12.6px;">Between 1000 and 1500, the Christian Church founded over 1,100 <strong>hospitals</strong> across England. Major institutions like <strong>St Bartholomew’s</strong> in London (founded 1123) and <strong>St Leonard’s</strong> in York held dozens of beds, though most were tiny twelve-bed hospices run by monks and nuns. Many served weary travellers, orphans, and frail elderly people rather than emergency accident victims.</p>
+<p class="prose-p" style="font-size: 13.6pt; line-height: 1.71; margin-bottom: 0px;">Medieval hospitals offered "care, not cure." Few employed university physicians or surgeons. Instead, nuns washed linens frequently, brewed herbal soups, kept wards airy, and placed beds facing an altar so patients heard Mass seven times a day. To protect residents, hospitals turned away pregnant women, the mentally ill, and infectious sufferers—sending victims of leprosy to isolated <strong>leper houses</strong> outside town walls.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How did medieval Christian hospitals care for the sick?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.85pt;"><strong>2.</strong> How did medieval Christian hospitals care for the sick?</div>
           </div>
       </div>
     </div>
+
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 9 (PART II)</span><span class="bridge-text">Stage 3: Monastic Hygiene Systems &amp; Clean Water · Stage 4: Medieval Towns: Cesspits, Water &amp; Rakers · Stage 5: Limits of Town Councils &amp; King’s Ordinances</span></div>
 
     <footer class="ftr">
       <span>The History Revision Hub · Enquiry 03: Medieval Public Health: Monasteries vs Towns &amp; the Christian Church</span>
@@ -1668,48 +1706,48 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
           <div class="block-section spread-block" style="margin-bottom: 9.5px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">Monastic Hygiene Systems &amp; Clean Water</span>
+              <span class="block-title" style="font-size: 9.57pt;">Monastic Hygiene Systems &amp; Clean Water</span>
               <span class="block-date">c1150–1500</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.2pt; line-height: 1.52; margin-bottom: 5.2px;">While English towns struggled with filth, medieval <strong>monasteries</strong> achieved remarkable standards of public health. Monastic rules taught that cleanliness stood next to godliness, and wealthy abbeys owned vast farmland to pay skilled engineers. Most monasteries stood away from crowded cities beside fast-flowing rivers, allowing monks to separate clean drinking water upstream from dirty waste downstream.</p>
-<p class="prose-p" style="font-size: 12.2pt; line-height: 1.52; margin-bottom: 0px;">Survivals like the 1165 waterworks plan of Christ Church Priory in Canterbury reveal sophisticated <strong>monastic hygiene systems</strong>. Lead pipes carried fresh spring water through settling tanks to filter out silt before reaching the kitchen, infirmary, and <strong>lavatorium</strong> wash-basins. Separate underground channels flushed sewage away from communal latrines called <strong>rere-dorters</strong>, while monastic herb gardens supplied fresh medicinal plants.</p>
+              <p class="prose-p" style="font-size: 12.05pt; line-height: 1.55; margin-bottom: 5.7px;">While English towns struggled with filth, medieval <strong>monasteries</strong> achieved remarkable standards of public health. Monastic rules taught that cleanliness stood next to godliness, and wealthy abbeys owned vast farmland to pay skilled engineers. Most monasteries stood away from crowded cities beside fast-flowing rivers, allowing monks to separate clean drinking water upstream from dirty waste downstream.</p>
+<p class="prose-p" style="font-size: 12.05pt; line-height: 1.55; margin-bottom: 0px;">Survivals like the 1165 waterworks plan of Christ Church Priory in Canterbury reveal sophisticated <strong>monastic hygiene systems</strong>. Lead pipes carried fresh spring water through settling tanks to filter out silt before reaching the kitchen, infirmary, and <strong>lavatorium</strong> wash-basins. Separate underground channels flushed sewage away from communal latrines called <strong>rere-dorters</strong>, while monastic herb gardens supplied fresh medicinal plants.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> Why were monastic hygiene systems so much cleaner than medieval towns?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.4pt;"><strong>3.</strong> Why were monastic hygiene systems so much cleaner than medieval towns?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 9.5px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">Medieval Towns: Cesspits, Water &amp; Rakers</span>
+              <span class="block-title" style="font-size: 9.57pt;">Medieval Towns: Cesspits, Water &amp; Rakers</span>
               <span class="block-date">c1200–1500</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.2pt; line-height: 1.52; margin-bottom: 5.2px;">Medieval <strong>towns</strong> were far dirtier than monasteries, though not completely neglected. As trade grew in London, York, and Bristol, timber houses packed tightly inside town walls. Animals roamed narrow lanes, butchers dumped blood and guts into gutters, and tanners poisoned streams with leather-making chemicals. Without understanding germs, residents judged danger only by bad smells.</p>
-<p class="prose-p" style="font-size: 12.2pt; line-height: 1.52; margin-bottom: 0px;">Urban <strong>water supplies</strong> came from local rivers, shallow wells, or piped stone conduits. Yet human waste sat in stone-lined <strong>cesspits</strong> dug right beside wells, allowing sewage to seep invisibly into drinking water. Towns did make real efforts at sanitation. Councils built public privies over rivers, paid night-time <strong>gong farmers</strong> to empty cesspits, and hired <strong>rakers</strong> to cart street dung outside the walls.</p>
+              <p class="prose-p" style="font-size: 12.05pt; line-height: 1.55; margin-bottom: 5.7px;">Medieval <strong>towns</strong> were far dirtier than monasteries, though not completely neglected. As trade grew in London, York, and Bristol, timber houses packed tightly inside town walls. Animals roamed narrow lanes, butchers dumped blood and guts into gutters, and tanners poisoned streams with leather-making chemicals. Without understanding germs, residents judged danger only by bad smells.</p>
+<p class="prose-p" style="font-size: 12.05pt; line-height: 1.55; margin-bottom: 0px;">Urban <strong>water supplies</strong> came from local rivers, shallow wells, or piped stone conduits. Yet human waste sat in stone-lined <strong>cesspits</strong> dug right beside wells, allowing sewage to seep invisibly into drinking water. Towns did make real efforts at sanitation. Councils built public privies over rivers, paid night-time <strong>gong farmers</strong> to empty cesspits, and hired <strong>rakers</strong> to cart street dung outside the walls.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> What sanitation problems did medieval towns face, and how did they respond?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.4pt;"><strong>4.</strong> What sanitation problems did medieval towns face, and how did they respond?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">Limits of Town Councils &amp; King’s Ordinances</span>
+              <span class="block-title" style="font-size: 9.57pt;">Limits of Town Councils &amp; King’s Ordinances</span>
               <span class="block-date">1349–1480</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.2pt; line-height: 1.52; margin-bottom: 5.2px;">Medieval rulers did not ignore urban filth completely. Alarmed by stench and plague, <strong>town councils</strong> fined householders who threw chamber-pots from windows or left dung heaps outside doors. English monarchs also issued <strong>king’s ordinances</strong> on street cleanliness. In 1349 King Edward III ordered London’s Mayor to clear rotting refuse, and Parliament’s 1388 Statute of Cambridge fined anyone dumping animal guts into town rivers.</p>
-<p class="prose-p" style="font-size: 12.2pt; line-height: 1.52; margin-bottom: 0px;">Even so, these measures achieved only patchy results. Without regular local taxation, councils lacked the wealth that monasteries enjoyed to build lead water pipes or pave muddy streets. With no permanent police force or sanitary inspectors, fines went unpaid once an epidemic passed. Above all, because medieval Britons blamed miasma rather than invisible germs, laws tackled bad smells while leaking cesspits kept poisoning drinking water.</p>
+              <p class="prose-p" style="font-size: 12.05pt; line-height: 1.55; margin-bottom: 5.7px;">Medieval rulers did not ignore urban filth completely. Alarmed by stench and plague, <strong>town councils</strong> fined householders who threw chamber-pots from windows or left dung heaps outside doors. English monarchs also issued <strong>king’s ordinances</strong> on street cleanliness. In 1349 King Edward III ordered London’s Mayor to clear rotting refuse, and Parliament’s 1388 Statute of Cambridge fined anyone dumping animal guts into town rivers.</p>
+<p class="prose-p" style="font-size: 12.05pt; line-height: 1.55; margin-bottom: 0px;">Even so, these measures achieved only patchy results. Without regular local taxation, councils lacked the wealth that monasteries enjoyed to build lead water pipes or pave muddy streets. With no permanent police force or sanitary inspectors, fines went unpaid once an epidemic passed. Above all, because medieval Britons blamed miasma rather than invisible germs, laws tackled bad smells while leaking cesspits kept poisoning drinking water.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> Why did medieval town councils and king’s ordinances achieve only limited success?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.4pt;"><strong>5.</strong> Why did medieval town councils and king’s ordinances achieve only limited success?</div>
           </div>
       </div>
     </div>
@@ -1770,37 +1808,39 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13px;">
+          <div class="block-section spread-block" style="margin-bottom: 14.5px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">Arrival &amp; Symptoms of the Black Death</span>
+              <span class="block-title" style="font-size: 10.22pt;">Arrival &amp; Symptoms of the Black Death</span>
               <span class="block-date">Jun 1348–1350</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.05pt; line-height: 1.76; margin-bottom: 12.5px;">In June 1348, a trading ship from France docked at the Dorset port of Melcombe Regis carrying a terrifying cargo. Within weeks, the <strong>Black Death</strong> raced along roads and rivers through Bristol, London, and northern England, reaching Scotland and Wales by 1349. Unseen by medieval eyes, plague bacteria spread via fleas living on black rats—and through coughs in the even deadlier airborne pneumonic form.</p>
-<p class="prose-p" style="font-size: 14.05pt; line-height: 1.76; margin-bottom: 0px;">Victims suffered agonising symptoms. High fevers, shivering, and vomiting were followed by dark, apple-sized swellings called <strong>buboes</strong> erupting in the armpits and groin. Black blotches appeared beneath the skin from internal bleeding. Most sufferers died within three to five days. In crowded cities and quiet farmsteads alike, churchyards overflowed into mass burial pits.</p>
+              <p class="prose-p" style="font-size: 13.75pt; line-height: 1.72; margin-bottom: 13.1px;">In June 1348, a trading ship from France docked at the Dorset port of Melcombe Regis carrying a terrifying cargo. Within weeks, the <strong>Black Death</strong> raced along roads and rivers through Bristol, London, and northern England, reaching Scotland and Wales by 1349. Unseen by medieval eyes, plague bacteria spread via fleas living on black rats—and through coughs in the even deadlier airborne pneumonic form.</p>
+<p class="prose-p" style="font-size: 13.75pt; line-height: 1.72; margin-bottom: 0px;">Victims suffered agonising symptoms. High fevers, shivering, and vomiting were followed by dark, apple-sized swellings called <strong>buboes</strong> erupting in the armpits and groin. Black blotches appeared beneath the skin from internal bleeding. Most sufferers died within three to five days. In crowded cities and quiet farmsteads alike, churchyards overflowed into mass burial pits.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> How did the Black Death reach Britain, and what symptoms terrified victims?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.9pt;"><strong>1.</strong> How did the Black Death reach Britain, and what symptoms terrified victims?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">Beliefs About Causes: God, Planets &amp; Miasma</span>
+              <span class="block-title" style="font-size: 10.22pt;">Beliefs About Causes: God, Planets &amp; Miasma</span>
               <span class="block-date">1348–1349</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.05pt; line-height: 1.76; margin-bottom: 12.5px;">Terrified by death on an unimaginable scale, medieval Britons searched desperately for explanations. Above all, bishops and villagers blamed <strong>God</strong>, convinced that pride, greed, and sin had provoked divine punishment. University scholars also pointed to <strong>planets</strong>: professors in Paris blamed a rare alignment of Saturn, Jupiter, and Mars in March 1345 for corrupting the atmosphere.</p>
-<p class="prose-p" style="font-size: 14.05pt; line-height: 1.76; margin-bottom: 0px;">Natural theories operated side by side with faith. Doctors blamed clouds of poisonous <strong>miasma</strong> blown from rotting rubbish, swamps, or distant earthquakes. Once breathed in, this bad air supposedly poisoned the patient’s <strong>humours</strong>, causing dark, corrupted blood to gather inside painful buboes. Across continental Europe, desperate fear even sparked cruel scapegoating against Jewish communities—though England had expelled its Jews in 1290.</p>
+              <p class="prose-p" style="font-size: 13.75pt; line-height: 1.72; margin-bottom: 13.1px;">Terrified by death on an unimaginable scale, medieval Britons searched desperately for explanations. Above all, bishops and villagers blamed <strong>God</strong>, convinced that pride, greed, and sin had provoked divine punishment. University scholars also pointed to <strong>planets</strong>: professors in Paris blamed a rare alignment of Saturn, Jupiter, and Mars in March 1345 for corrupting the atmosphere.</p>
+<p class="prose-p" style="font-size: 13.75pt; line-height: 1.72; margin-bottom: 0px;">Natural theories operated side by side with faith. Doctors blamed clouds of poisonous <strong>miasma</strong> blown from rotting rubbish, swamps, or distant earthquakes. Once breathed in, this bad air supposedly poisoned the patient’s <strong>humours</strong>, causing dark, corrupted blood to gather inside painful buboes. Across continental Europe, desperate fear even sparked cruel scapegoating against Jewish communities—though England had expelled its Jews in 1290.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> What did medieval Britons believe caused the Black Death?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.9pt;"><strong>2.</strong> What did medieval Britons believe caused the plague?</div>
           </div>
       </div>
     </div>
+
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 11 (PART II)</span><span class="bridge-text">Stage 3: Supernatural Responses: Flagellants &amp; Prayer · Stage 4: Treatments &amp; Prevention: Posies &amp; Quarantine · Stage 5: Social, Economic &amp; Public Health Impact</span></div>
 
     <footer class="ftr">
       <span>The History Revision Hub · Enquiry 04: The Black Death in Britain (1348–1350): Beliefs, Treatments &amp; Consequences</span>
@@ -1824,48 +1864,48 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 10px;">
+          <div class="block-section spread-block" style="margin-bottom: 10.3px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">Supernatural Responses: Flagellants &amp; Prayer</span>
+              <span class="block-title" style="font-size: 9.59pt;">Supernatural Responses: Flagellants &amp; Prayer</span>
               <span class="block-date">1348–1349</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.3pt; line-height: 1.54; margin-bottom: 5.4px;">Because most Britons believed God had sent the plague, religious responses dominated 1348 and 1349. Archbishops ordered nationwide fasting, special Masses, and solemn barefoot processions carrying relics through plague-struck towns. Families lit tall wax candles as tall as a sick child, recited protective prayers, and wore magical written charms hoping to turn away God’s anger.</p>
-<p class="prose-p" style="font-size: 12.3pt; line-height: 1.54; margin-bottom: 0px;">The most extreme religious movement was the <strong>flagellants</strong>. Bands of men marched from town to town stripped to the waist, chanting hymns while whipping their own backs with leather scourges studded with iron spikes until blood poured down. By punishing their own bodies publicly, flagellants hoped God would spare the town. Ironically, huge crowds gathering to watch only spread airborne pneumonic plague faster.</p>
+              <p class="prose-p" style="font-size: 12.1pt; line-height: 1.57; margin-bottom: 6.3px;">Because most Britons believed God had sent the plague, religious responses dominated 1348 and 1349. Archbishops ordered nationwide fasting, special Masses, and solemn barefoot processions carrying relics through plague-struck towns. Families lit tall wax candles as tall as a sick child, recited protective prayers, and wore magical written charms hoping to turn away God’s anger.</p>
+<p class="prose-p" style="font-size: 12.1pt; line-height: 1.57; margin-bottom: 0px;">The most extreme religious movement was the <strong>flagellants</strong>. Bands of men marched from town to town stripped to the waist, chanting hymns while whipping their own backs with leather scourges studded with iron spikes until blood poured down. By punishing their own bodies publicly, flagellants hoped God would spare the town. Ironically, huge crowds gathering to watch only spread airborne pneumonic plague faster.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> How did medieval people use religious actions to try to stop the Black Death?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.42pt;"><strong>3.</strong> How did medieval people use religious actions to stop the plague?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 10px;">
+          <div class="block-section spread-block" style="margin-bottom: 10.3px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">Treatments &amp; Prevention: Posies &amp; Quarantine</span>
+              <span class="block-title" style="font-size: 9.59pt;">Treatments &amp; Prevention: Posies &amp; Quarantine</span>
               <span class="block-date">1348–1349</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.3pt; line-height: 1.54; margin-bottom: 5.4px;">Medical treatments proved painfully ineffective. Doctors drained blood to clear poisoned humours, lanced swollen buboes with knives, and smeared sores with butter, onion, and human dung. Desperate healers even strapped shaved live chickens onto buboes to draw out poison or prescribed crushed emeralds for wealthy nobles. Most bleeding and cutting simply accelerated infection and shock.</p>
-<p class="prose-p" style="font-size: 12.3pt; line-height: 1.54; margin-bottom: 0px;">Prevention efforts focused heavily on blocking miasma and separating the sick. Citizens carried sweet-smelling <strong>herbal posies</strong> and pomanders stuffed with lavender, herbs, and vinegar, while towns lit smoky fires on street corners. Rich landowners fled into the countryside. Most practically of all, ports and councils introduced early <strong>quarantine</strong>—isolating incoming ships and shutting infected families indoors for forty days—which helped slow person-to-person spread.</p>
+              <p class="prose-p" style="font-size: 12.1pt; line-height: 1.57; margin-bottom: 6.3px;">Medical treatments proved painfully ineffective. Doctors drained blood to clear poisoned humours, lanced swollen buboes with knives, and smeared sores with butter, onion, and human dung. Desperate healers even strapped shaved live chickens onto buboes to draw out poison or prescribed crushed emeralds for wealthy nobles. Most bleeding and cutting simply accelerated infection and shock.</p>
+<p class="prose-p" style="font-size: 12.1pt; line-height: 1.57; margin-bottom: 0px;">Prevention efforts focused heavily on blocking miasma and separating the sick. Citizens carried sweet-smelling <strong>herbal posies</strong> and pomanders stuffed with lavender, herbs, and vinegar, while towns lit smoky fires on street corners. Rich landowners fled into the countryside. Most practically of all, ports and councils introduced early <strong>quarantine</strong>—isolating incoming ships and shutting infected families indoors for forty days—which helped slow person-to-person spread.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> What medical treatments and prevention attempts were used against the Black Death?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.42pt;"><strong>4.</strong> What medical treatments and prevention attempts were used against the plague?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">Social, Economic &amp; Public Health Impact</span>
+              <span class="block-title" style="font-size: 9.59pt;">Social, Economic &amp; Public Health Impact</span>
               <span class="block-date">1349–1381</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.3pt; line-height: 1.54; margin-bottom: 5.4px;">By 1350 the Black Death had killed between thirty and forty per cent of Britain’s population—around one and a half to two million people. Whole villages stood abandoned, crops rotted in unharvested fields, and surviving farmworkers suddenly held rare bargaining power. Peasants demanded double wages and better food, weakening strict feudal serfdom despite Parliament passing the 1351 Statute of Labourers to freeze pay.</p>
-<p class="prose-p" style="font-size: 12.3pt; line-height: 1.54; margin-bottom: 0px;">Resentment over frozen wages and war taxes helped ignite the <strong>Peasants’ Revolt of 1381</strong>. Meanwhile, public health saw brief royal action as Edward III and later Parliament passed street-cleaning ordinances—including the 1388 Statute of Cambridge—to fight supposed miasma. Yet in medical theory, the Black Death brought almost no breakthrough: bewildered survivors still blamed God, stars, and humours for another three hundred years.</p>
+              <p class="prose-p" style="font-size: 12.1pt; line-height: 1.57; margin-bottom: 6.3px;">By 1350 the Black Death had killed between thirty and forty per cent of Britain’s population—around one and a half to two million people. Whole villages stood abandoned, crops rotted in unharvested fields, and surviving farmworkers suddenly held rare bargaining power. Peasants demanded double wages and better food, weakening strict feudal serfdom despite Parliament passing the 1351 Statute of Labourers to freeze pay.</p>
+<p class="prose-p" style="font-size: 12.1pt; line-height: 1.57; margin-bottom: 0px;">Resentment over frozen wages and war taxes helped ignite the <strong>Peasants’ Revolt of 1381</strong>. Meanwhile, public health saw brief royal action as Edward III and later Parliament passed street-cleaning ordinances—including the 1388 Statute of Cambridge—to fight supposed miasma. Yet in medical theory, the Black Death brought almost no breakthrough: bewildered survivors still blamed God, stars, and humours for another three hundred years.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> What were the social, economic, and public health consequences of the Black Death?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.42pt;"><strong>5.</strong> What were the social, economic, and public health consequences of the Black Death?</div>
           </div>
       </div>
     </div>
@@ -1894,45 +1934,45 @@
         <b>Classroom &amp; Homework Retrieval Protocol:</b> Test your partner aloud or write full-sentence answers in your exercise book using the page references shown. Zero answers are printed so this classroom textbook remains reusable all year.
       </div>
 
-      <div class="quiz-grid " style="gap: 11px;">
+      <div class="quiz-grid " style="gap: 10.9px;">
         
-        <div class="quiz-card" style="padding: 11.9px 12px;">
+        <div class="quiz-card" style="padding: 11.7px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.78pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: Supernatural &amp; Natural Beliefs: Hippocrates, Galen, Four Humours &amp; Medieval Doctors</span>
+            <span class="quiz-card-tt" style="font-size: 9.74pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: Supernatural &amp; Natural Beliefs: Hippocrates, Galen, Four Humours &amp; Medieval Doctors</span>
             <span class="quiz-card-loc">pp. 4–5</span>
           </div>
-          <ol class="quiz-ol" start="1" style="font-size: 11.65pt; line-height: 1.51;">
-            <li style="margin-bottom: 5.4px;">What did the medieval Christian Church teach was a major supernatural cause of sickness?</li><li style="margin-bottom: 5.4px;">Why did sick medieval pilgrims travel to holy shrines?</li><li style="margin-bottom: 5.4px;">What did medieval doctors believe astrology controlled?</li><li style="margin-bottom: 5.4px;">What diagram did medieval physicians check before cutting a vein or mixing medicine?</li><li style="margin-bottom: 0px;">Which ancient Greek doctor rejected supernatural myths in favour of natural explanations?</li>
+          <ol class="quiz-ol" start="1" style="font-size: 11.55pt; line-height: 1.5;">
+            <li style="margin-bottom: 5.3px;">What did the medieval Christian Church teach was a major supernatural cause of sickness?</li><li style="margin-bottom: 5.3px;">Why did sick medieval pilgrims travel to holy shrines?</li><li style="margin-bottom: 5.3px;">What did medieval doctors believe astrology controlled?</li><li style="margin-bottom: 5.3px;">What diagram did medieval physicians check before cutting a vein or mixing medicine?</li><li style="margin-bottom: 0px;">Which ancient Greek doctor rejected supernatural myths in favour of natural explanations?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 11.9px 12px;">
+        <div class="quiz-card" style="padding: 11.7px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.78pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: Medieval Surgery, Barber-Surgeons, John of Arderne &amp; Islamic Medicine</span>
+            <span class="quiz-card-tt" style="font-size: 9.74pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: Medieval Surgery, Barber-Surgeons, John of Arderne &amp; Islamic Medicine</span>
             <span class="quiz-card-loc">pp. 6–7</span>
           </div>
-          <ol class="quiz-ol" start="6" style="font-size: 11.65pt; line-height: 1.51;">
-            <li style="margin-bottom: 5.4px;">What were the clean public hospitals funded across Baghdad and Cairo called?</li><li style="margin-bottom: 5.4px;">Which two diseases did Islamic physician Rhazes first distinguish clearly?</li><li style="margin-bottom: 5.4px;">What famous million-word medical textbook did Avicenna (Ibn Sina) write?</li><li style="margin-bottom: 5.4px;">How many drugs did Avicenna catalogue in his Canon of Medicine?</li><li style="margin-bottom: 0px;">How many surgical instruments did Abulcasis illustrate in his encyclopaedia Al-Tasrif?</li>
+          <ol class="quiz-ol" start="6" style="font-size: 11.55pt; line-height: 1.5;">
+            <li style="margin-bottom: 5.3px;">What were the clean public hospitals funded across Baghdad and Cairo called?</li><li style="margin-bottom: 5.3px;">Which two diseases did Islamic physician Rhazes first distinguish clearly?</li><li style="margin-bottom: 5.3px;">What famous million-word medical textbook did Avicenna (Ibn Sina) write?</li><li style="margin-bottom: 5.3px;">How did Islamic caliphates advance medical learning and preserve surgical techniques for Western Europe?</li><li style="margin-bottom: 0px;">How many surgical instruments did Abulcasis illustrate in his encyclopaedia Al-Tasrif?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 11.9px 12px;">
+        <div class="quiz-card" style="padding: 11.7px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.78pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: Medieval Public Health: Monasteries vs Towns &amp; the Christian Church</span>
+            <span class="quiz-card-tt" style="font-size: 9.74pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: Medieval Public Health: Monasteries vs Towns &amp; the Christian Church</span>
             <span class="quiz-card-loc">pp. 8–9</span>
           </div>
-          <ol class="quiz-ol" start="11" style="font-size: 11.65pt; line-height: 1.51;">
-            <li style="margin-bottom: 5.4px;">How did medieval monasteries preserve ancient Greek and Arabic medical texts?</li><li style="margin-bottom: 5.4px;">Why did the medieval Christian Church restrict routine human dissection?</li><li style="margin-bottom: 5.4px;">Which English monk was imprisoned in the 1260s for urging independent medical experiments?</li><li style="margin-bottom: 5.4px;">What positive educational institutions did the medieval Church help establish across Europe?</li><li style="margin-bottom: 0px;">Roughly how many Christian hospitals existed across England by 1500?</li>
+          <ol class="quiz-ol" start="11" style="font-size: 11.55pt; line-height: 1.5;">
+            <li style="margin-bottom: 5.3px;">How did medieval monasteries preserve ancient Greek and Arabic medical texts?</li><li style="margin-bottom: 5.3px;">Why did the medieval Christian Church restrict routine human dissection?</li><li style="margin-bottom: 5.3px;">Which English monk was imprisoned in the 1260s for urging independent medical experiments?</li><li style="margin-bottom: 5.3px;">Why did the medieval Christian Church both protect medical care and hold back scientific progress?</li><li style="margin-bottom: 0px;">Roughly how many Christian hospitals existed across England by 1500?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 11.9px 12px;">
+        <div class="quiz-card" style="padding: 11.7px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.78pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: The Black Death in Britain (1348–1350): Beliefs, Treatments &amp; Consequences</span>
+            <span class="quiz-card-tt" style="font-size: 9.74pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: The Black Death in Britain (1348–1350): Beliefs, Treatments &amp; Consequences</span>
             <span class="quiz-card-loc">pp. 10–11</span>
           </div>
-          <ol class="quiz-ol" start="16" style="font-size: 11.65pt; line-height: 1.51;">
-            <li style="margin-bottom: 5.4px;">At which Dorset port did the Black Death first land in England in June 1348?</li><li style="margin-bottom: 5.4px;">How did the bubonic form of the Black Death actually spread?</li><li style="margin-bottom: 5.4px;">What were the painful apple-sized swellings in the armpits and groin called?</li><li style="margin-bottom: 5.4px;">How did the even deadlier pneumonic form of plague spread between people?</li><li style="margin-bottom: 0px;">What supernatural cause did bishops and villagers blame most widely for the Black Death?</li>
+          <ol class="quiz-ol" start="16" style="font-size: 11.55pt; line-height: 1.5;">
+            <li style="margin-bottom: 5.3px;">At which Dorset port did the Black Death first land in England in June 1348?</li><li style="margin-bottom: 5.3px;">How did the bubonic form of the Black Death actually spread?</li><li style="margin-bottom: 5.3px;">Why could neither supernatural beliefs nor humoral medicine explain how plague raced across Britain in 1348?</li><li style="margin-bottom: 5.3px;">How did the even deadlier pneumonic form of plague spread between people?</li><li style="margin-bottom: 0px;">What supernatural cause did bishops and villagers blame most widely for the Black Death?</li>
           </ol>
         </div>
       </div>

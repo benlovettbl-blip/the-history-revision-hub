@@ -283,21 +283,22 @@
       white-space: nowrap;
     }
     .dir-title {
-      font-size: 9.5pt;
+      font-size: 11.2pt;
       font-weight: 800;
       color: var(--navy);
-      line-height: 1.24;
+      line-height: 1.22;
     }
-    .dir-table-dense .dir-title { font-size: 8.9pt; }
+    .dir-table-dense .dir-title { font-size: 9.8pt; }
     .dir-eq {
       font-family: 'Lora', Georgia, serif;
       font-style: italic;
-      font-size: 8.5pt;
-      color: #475569;
-      margin-top: 2px;
+      font-weight: 500;
+      font-size: 10.0pt;
+      color: var(--navy);
+      margin-top: 2.5px;
       line-height: 1.28;
     }
-    .dir-table-dense .dir-eq { font-size: 8.0pt; }
+    .dir-table-dense .dir-eq { font-size: 8.8pt; }
     .dir-date {
       font-size: 7.8pt;
       font-weight: 800;
@@ -627,6 +628,10 @@
       break-inside: auto;
       margin-bottom: 8px;
     }
+    .page-spread-verso .block-section:nth-child(2) {
+      break-before: column;
+      -webkit-column-break-before: always;
+    }
     .block-hdr {
       break-after: avoid;
       break-inside: avoid;
@@ -703,6 +708,38 @@
     .page-lesson-ks2 .block-prose .prose-p { text-align: left; hyphens: none; }
     .block-prose .prose-p:last-child { margin-bottom: 0; break-after: avoid; page-break-after: avoid; }
     .block-prose strong { font-weight: 700; color: #0b1324; }
+    .verso-bridge {
+      margin-top: auto;
+      padding: 5px 10px;
+      background: #f8fafc;
+      border: 1px solid rgba(15, 23, 42, 0.14);
+      border-left: 3px solid var(--navy, #0f172a);
+      border-radius: 3px;
+      font-family: 'Inter', sans-serif;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 28px;
+    }
+    .verso-bridge .bridge-pill {
+      font-size: 6.8pt;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: #ffffff;
+      background: var(--navy, #0f172a);
+      padding: 2px 6px;
+      border-radius: 2px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .verso-bridge .bridge-text {
+      font-size: 7.4pt;
+      font-weight: 600;
+      color: var(--muted, #334155);
+      line-height: 1.25;
+      overflow: hidden;
+    }
 
     /* ================= REFERENCE DOSSIER & VOCAB PAGES ================= */
     .ref-sec-label {
@@ -891,7 +928,7 @@
       </div>
 
       
-      <div class="cover-hero-grid" style="height: 111mm;">
+      <div class="cover-hero-grid" style="height: 90mm;">
         <div class="cover-title-card">
           <div>
             <div class="cover-kicker">PEARSON EDEXCEL GCSE (9–1) · PAPER 3 MODERN DEPTH · KEY TOPIC 4</div>
@@ -919,7 +956,7 @@
           <span class="syn-kicker">THE BIG STORY · 1964–1975</span>
           <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
         </div>
-        <p class="syn-body" style="font-size: 11.6pt;">Examine why the first "television war" tore American society apart between anti-war "Doves" and pro-war "Hawks". Analyse draft-card burnings, Muhammad Ali, the My Lai Massacre revelations, Kent State shootings, Pentagon Papers, and Nixon’s "Silent Majority" &amp; Hard Hat Riot; follow Kissinger’s 1973 Paris Peace Accords, Watergate, and the 1975 Fall of Saigon; and weigh the military, political, and social reasons for US failure.</p>
+        <p class="syn-body" style="font-size: 11.4pt;">Examine why the first "television war" tore American society apart between anti-war "Doves" and pro-war "Hawks". Analyse draft-card burnings, Muhammad Ali, the My Lai Massacre revelations, Kent State shootings, Pentagon Papers, and Nixon’s "Silent Majority" &amp; Hard Hat Riot; follow Kissinger’s 1973 Paris Peace Accords, Watergate, and the 1975 Fall of Saigon; and weigh the military, political, and social reasons for US failure.</p>
       </div>
 
       
@@ -940,43 +977,43 @@
           <tbody>
             
           <tr>
-            <td class="dir-code" style="padding: 24.2px 10px;"><span class="code-pill">ENQUIRY 01</span></td>
-            <td class="dir-main" style="padding: 24.2px 10px;">
-              <div class="dir-title">Growing Opposition: Media, My Lai &amp; Kent State</div>
-              <div class="dir-eq">Why did public opposition to the Vietnam War surge inside the USA after 1968?</div>
+            <td class="dir-code" style="padding: 11.5px 10px;"><span class="code-pill">ENQUIRY 01</span></td>
+            <td class="dir-main" style="padding: 11.5px 10px;">
+              <div class="dir-title" style="font-size: 12.5pt;">Growing Opposition: Media, My Lai &amp; Kent State</div>
+              <div class="dir-eq" style="font-size: 10.9pt;">Why did public opposition to the Vietnam War surge inside the USA after 1968?</div>
             </td>
-            <td class="dir-date" style="padding: 24.2px 10px;">1968–1971</td>
-            <td class="dir-pg" style="text-align: right; padding: 24.2px 10px;">pp. 4–5</td>
+            <td class="dir-date" style="padding: 11.5px 10px; font-size: 9pt;">1968–1971</td>
+            <td class="dir-pg" style="text-align: right; padding: 11.5px 10px; font-size: 9.8pt;">pp. 4–5</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 24.2px 10px;"><span class="code-pill">ENQUIRY 02</span></td>
-            <td class="dir-main" style="padding: 24.2px 10px;">
-              <div class="dir-title">Support for the War &amp; The ‘Silent Majority’</div>
-              <div class="dir-eq">Why did millions of Americans continue to support the war in Vietnam?</div>
+            <td class="dir-code" style="padding: 11.5px 10px;"><span class="code-pill">ENQUIRY 02</span></td>
+            <td class="dir-main" style="padding: 11.5px 10px;">
+              <div class="dir-title" style="font-size: 12.5pt;">Support for the War &amp; The ‘Silent Majority’</div>
+              <div class="dir-eq" style="font-size: 10.9pt;">Why did millions of Americans continue to support the war in Vietnam?</div>
             </td>
-            <td class="dir-date" style="padding: 24.2px 10px;">1968–1972</td>
-            <td class="dir-pg" style="text-align: right; padding: 24.2px 10px;">pp. 6–7</td>
+            <td class="dir-date" style="padding: 11.5px 10px; font-size: 9pt;">1968–1972</td>
+            <td class="dir-pg" style="text-align: right; padding: 11.5px 10px; font-size: 9.8pt;">pp. 6–7</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 24.2px 10px;"><span class="code-pill">ENQUIRY 03</span></td>
-            <td class="dir-main" style="padding: 24.2px 10px;">
-              <div class="dir-title">The Paris Peace Accords &amp; Fall of Saigon</div>
-              <div class="dir-eq">How did the USA withdraw from Vietnam, and why did Saigon fall so fast?</div>
+            <td class="dir-code" style="padding: 11.5px 10px;"><span class="code-pill">ENQUIRY 03</span></td>
+            <td class="dir-main" style="padding: 11.5px 10px;">
+              <div class="dir-title" style="font-size: 12.5pt;">The Paris Peace Accords &amp; Fall of Saigon</div>
+              <div class="dir-eq" style="font-size: 10.9pt;">How did the USA withdraw from Vietnam, and why did Saigon fall so fast?</div>
             </td>
-            <td class="dir-date" style="padding: 24.2px 10px;">1972–1975</td>
-            <td class="dir-pg" style="text-align: right; padding: 24.2px 10px;">pp. 8–9</td>
+            <td class="dir-date" style="padding: 11.5px 10px; font-size: 9pt;">1972–1975</td>
+            <td class="dir-pg" style="text-align: right; padding: 11.5px 10px; font-size: 9.8pt;">pp. 8–9</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 24.2px 10px;"><span class="code-pill">ENQUIRY 04</span></td>
-            <td class="dir-main" style="padding: 24.2px 10px;">
-              <div class="dir-title">Explaining US Failure in Vietnam</div>
-              <div class="dir-eq">Why did the world’s strongest superpower fail to win the Vietnam War?</div>
+            <td class="dir-code" style="padding: 11.5px 10px;"><span class="code-pill">ENQUIRY 04</span></td>
+            <td class="dir-main" style="padding: 11.5px 10px;">
+              <div class="dir-title" style="font-size: 12.5pt;">Explaining US Failure in Vietnam</div>
+              <div class="dir-eq" style="font-size: 10.9pt;">Why did the world’s strongest superpower fail to win the Vietnam War?</div>
             </td>
-            <td class="dir-date" style="padding: 24.2px 10px;">1954–1975</td>
-            <td class="dir-pg" style="text-align: right; padding: 24.2px 10px;">pp. 10–11</td>
+            <td class="dir-date" style="padding: 11.5px 10px; font-size: 9pt;">1954–1975</td>
+            <td class="dir-pg" style="text-align: right; padding: 11.5px 10px; font-size: 9.8pt;">pp. 10–11</td>
           </tr>
           </tbody>
         </table>
@@ -1121,7 +1158,7 @@
       </div>
       <p class="spine-lead">From draft protests, My Lai, and Kent State to the Paris Peace Accords and the Fall of Saigon.</p>
 
-      <div class="ms-list">
+      <div class="ms-list" style="gap: 3px;">
         <div class="ms-line"></div>
         
       <div class="ms-row">
@@ -1131,12 +1168,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">1</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">King’s Riverside Speech, Muhammad Ali &amp; Pentagon March</span>
+            <span class="ms-title" style="font-size: 7.8pt;">King’s Riverside Speech, Muhammad Ali &amp; Pentagon March</span>
             <span class="ms-stage-tag">Enquiry 1</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">MLK condemns Vietnam as an enemy of the poor; boxing champion Muhammad Ali refuses the draft as 100,000 protest at the Pentagon.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">MLK condemns Vietnam as an enemy of the poor; boxing champion Muhammad Ali refuses the draft as 100,000 protest at the Pentagon.</p>
         </div>
       </div>
 
@@ -1147,12 +1184,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">2</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">My Lai Massacre (Exposed by Seymour Hersh in Nov 1969)</span>
+            <span class="ms-title" style="font-size: 7.8pt;">My Lai Massacre (Exposed by Seymour Hersh in Nov 1969)</span>
             <span class="ms-stage-tag">Enquiry 1</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Lt William Calley’s Charlie Company murders 347–504 unarmed villagers at My Lai; 1969 press exposure devastates US moral authority.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Lt William Calley’s Charlie Company murders 347–504 unarmed villagers at My Lai; 1969 press exposure devastates US moral authority.</p>
         </div>
       </div>
 
@@ -1163,12 +1200,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">3</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Nixon’s "Silent Majority" Speech &amp; Washington Moratorium</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Nixon’s "Silent Majority" Speech &amp; Washington Moratorium</span>
             <span class="ms-stage-tag">Enquiry 2</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Nixon appeals to patriotic middle Americans on TV (77% approval) even as 500,000 anti-war marchers fill Washington DC.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Nixon appeals to patriotic middle Americans on TV (77% approval) even as 500,000 anti-war marchers fill Washington DC.</p>
         </div>
       </div>
 
@@ -1179,12 +1216,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">4</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Kent State Shootings &amp; New York "Hard Hat Riot"</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Kent State Shootings &amp; New York "Hard Hat Riot"</span>
             <span class="ms-stage-tag">Enquiry 1</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Ohio National Guardsmen shoot dead four students protesting Cambodia, while construction workers beat anti-war protesters in Manhattan.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Ohio National Guardsmen shoot dead four students protesting Cambodia, while construction workers beat anti-war protesters in Manhattan.</p>
         </div>
       </div>
 
@@ -1195,12 +1232,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">5</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">VVAW Medal Throw-Back &amp; The Pentagon Papers</span>
+            <span class="ms-title" style="font-size: 7.8pt;">VVAW Medal Throw-Back &amp; The Pentagon Papers</span>
             <span class="ms-stage-tag">Enquiry 1</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Vietnam Veterans Against the War hurl medals onto Capitol steps; Daniel Ellsberg leaks secret DoD files proving four presidents misled the public.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Vietnam Veterans Against the War hurl medals onto Capitol steps; Daniel Ellsberg leaks secret DoD files proving four presidents misled the public.</p>
         </div>
       </div>
 
@@ -1211,12 +1248,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">6</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Repeal of Tonkin Resolution &amp; 26th Amendment (Vote at 18)</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Repeal of Tonkin Resolution &amp; 26th Amendment (Vote at 18)</span>
             <span class="ms-stage-tag">Enquiry 4</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Congress revokes LBJ’s blank cheque and lowers the federal voting age from 21 to 18 ("Old enough to fight, old enough to vote").</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Congress revokes LBJ’s blank cheque and lowers the federal voting age from 21 to 18 ("Old enough to fight, old enough to vote").</p>
         </div>
       </div>
 
@@ -1227,12 +1264,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">7</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Operation Linebacker II ("Christmas Bombings")</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Operation Linebacker II ("Christmas Bombings")</span>
             <span class="ms-stage-tag">Enquiry 3</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">B-52 bombers pound Hanoi and Haiphong for eleven days to compel North Vietnam and Saigon’s President Thieu back to negotiations.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">B-52 bombers pound Hanoi and Haiphong for eleven days to compel North Vietnam and Saigon’s President Thieu back to negotiations.</p>
         </div>
       </div>
 
@@ -1243,12 +1280,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">8</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Paris Peace Accords End Direct US Military Role</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Paris Peace Accords End Direct US Military Role</span>
             <span class="ms-stage-tag">Enquiry 3</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Kissinger and Le Duc Tho sign ceasefire: US troops withdraw and POWs return, but 150,000 NVA troops remain inside South Vietnam.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Kissinger and Le Duc Tho sign ceasefire: US troops withdraw and POWs return, but 150,000 NVA troops remain inside South Vietnam.</p>
         </div>
       </div>
 
@@ -1259,12 +1296,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">9</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">War Powers Act, Aid Cuts &amp; Nixon’s Watergate Resignation</span>
+            <span class="ms-title" style="font-size: 7.8pt;">War Powers Act, Aid Cuts &amp; Nixon’s Watergate Resignation</span>
             <span class="ms-stage-tag">Enquiry 3</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Congress restricts presidential war-making, halves military aid to Saigon, and Watergate forces Nixon to resign in August 1974.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Congress restricts presidential war-making, halves military aid to Saigon, and Watergate forces Nixon to resign in August 1974.</p>
         </div>
       </div>
 
@@ -1275,12 +1312,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">10</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Fall of Saigon Ends the Vietnam War</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Fall of Saigon Ends the Vietnam War</span>
             <span class="ms-stage-tag">Enquiry 3</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">North Vietnamese tanks crash through Saigon’s Presidential Palace gates after helicopter evacuations; 58,220 US troops and ~2–3m Vietnamese died.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">North Vietnamese tanks crash through Saigon’s Presidential Palace gates after helicopter evacuations; 58,220 US troops and ~2–3m Vietnamese died.</p>
         </div>
       </div>
       </div>
@@ -1292,7 +1329,7 @@
     </footer>
   </section>
 
-  <section class="page textbook-page page-lesson page-spread" id="page-4" data-page="4">
+  <section class="page textbook-page page-lesson page-spread page-spread-verso" id="page-4" data-page="4">
     <div class="lesson-top">
       <div class="hdr">
         <div class="hdr-num">
@@ -1342,37 +1379,39 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13px;">
+          <div class="block-section spread-block" style="margin-bottom: 14.5px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">The Living Room War &amp; Television Media</span>
+              <span class="block-title" style="font-size: 10.22pt;">The Living Room War &amp; Television Media</span>
               <span class="block-date">1965–1968</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.05pt; line-height: 1.76; margin-bottom: 12.5px;">Vietnam became history's first <strong>Living Room War</strong> because uncensored TV and media coverage of the war reached ninety percent of American households by the late 1960s. Carrying lightweight colour film cameras, reporters flew aboard combat helicopters alongside young conscript infantrymen. Evening bulletins showed wounded soldiers, burning thatched villages, and zipped body bags during family dinner.</p>
-<p class="prose-p" style="font-size: 14.05pt; line-height: 1.76; margin-bottom: 0px;">Nightly network broadcasts widened the <strong>credibility gap</strong> between upbeat Pentagon press briefings and bloody jungle stalemate. High-profile figures fuelled growing opposition to the conflict, above all world heavyweight boxing champion <strong>Muhammad Ali</strong>. In April 1967, Ali refused military induction on religious and moral grounds, losing his world boxing title and inspiring anti-war youth across America.</p>
+              <p class="prose-p" style="font-size: 13.75pt; line-height: 1.72; margin-bottom: 13.1px;">Vietnam became history's first <strong>Living Room War</strong> because uncensored TV and media coverage of the war reached ninety percent of American households by the late 1960s. Carrying lightweight colour film cameras, reporters flew aboard combat helicopters alongside young conscript infantrymen. Evening bulletins showed wounded soldiers, burning thatched villages, and zipped body bags during family dinner.</p>
+<p class="prose-p" style="font-size: 13.75pt; line-height: 1.72; margin-bottom: 0px;">Nightly network broadcasts widened the <strong>credibility gap</strong> between upbeat Pentagon press briefings and bloody jungle stalemate. High-profile figures fuelled growing opposition to the conflict, above all world heavyweight boxing champion <strong>Muhammad Ali</strong>. In April 1967, Ali refused military induction on religious and moral grounds, losing his world boxing title and inspiring anti-war youth across America.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> How did uncensored "Living Room War" television erode support at home?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.9pt;"><strong>1.</strong> How did uncensored "Living Room War" television erode support at home?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">The Draft System &amp; Class Inequity</span>
+              <span class="block-title" style="font-size: 10.22pt;">The Draft System &amp; Class Inequity</span>
               <span class="block-date">1966–1969</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.05pt; line-height: 1.76; margin-bottom: 12.5px;">Bitter public anger centred on <strong>the draft system</strong>, which conscripted over two million young American men through local Selective Service boards between 1964 and 1973. Wealthy and middle-class white students routinely escaped combat through <strong>college student deferments</strong>, medical notes, or National Guard places. Working-class, low-income, and Black youths consequently bore a disproportionate share of front-line jungle deaths.</p>
-<p class="prose-p" style="font-size: 14.05pt; line-height: 1.76; margin-bottom: 0px;">On university campuses nationwide, <strong>the student movement</strong> swelled into a mass protest force led by Students for a Democratic Society. Demonstrators held all-night teach-ins, marched on Washington, and staged public <strong>draft card burning</strong> rallies outside federal courthouses. Meanwhile, more than thirty thousand draft-age men crossed into Canada and Sweden rather than fight in Vietnam.</p>
+              <p class="prose-p" style="font-size: 13.75pt; line-height: 1.72; margin-bottom: 13.1px;">Bitter public anger centred on <strong>the draft system</strong>, which conscripted over two million young American men through local Selective Service boards between 1964 and 1973. Wealthy and middle-class white students routinely escaped combat through <strong>college student deferments</strong>, medical notes, or National Guard places. Working-class, low-income, and Black youths consequently bore a disproportionate share of front-line jungle deaths.</p>
+<p class="prose-p" style="font-size: 13.75pt; line-height: 1.72; margin-bottom: 0px;">On university campuses nationwide, <strong>the student movement</strong> swelled into a mass protest force led by Students for a Democratic Society. Demonstrators held all-night teach-ins, marched on Washington, and staged public <strong>draft card burning</strong> rallies outside federal courthouses. Meanwhile, more than thirty thousand draft-age men crossed into Canada and Sweden rather than fight in Vietnam.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> Why did college deferments in the Selective Service draft spark protests?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.9pt;"><strong>2.</strong> Why did college deferments in the Selective Service draft spark protests?</div>
           </div>
       </div>
     </div>
+
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 5 (PART II)</span><span class="bridge-text">Stage 3: Exposure of the My Lai Massacre · Stage 4: The Kent State University Shootings · Stage 5: Publication of the Pentagon Papers</span></div>
 
     <footer class="ftr">
       <span>The History Revision Hub · Enquiry 01: Growing Opposition: Media, My Lai &amp; Kent State</span>
@@ -1396,48 +1435,48 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 12.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 11.1px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">Exposure of the My Lai Massacre</span>
+              <span class="block-title" style="font-size: 9.78pt;">Exposure of the My Lai Massacre</span>
               <span class="block-date">November 1969</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.59; margin-bottom: 6.4px;">Moral revulsion deepened when Americans learned the truth about the <strong>My Lai Massacre</strong> of March 1968. On 16 March 1968, angry soldiers of Charlie Company led by junior officer <strong>William Calley</strong> entered My Lai hamlet expecting Vietcong fighters. Encountering zero enemy gunfire, troops rounded up and murdered between 347 and 504 unarmed women, children, and elderly villagers.</p>
-<p class="prose-p" style="font-size: 12.75pt; line-height: 1.59; margin-bottom: 0px;">Army commanders hushed up the slaughter for twenty months until former soldier <strong>Ron Ridenhour</strong> wrote to Congress and investigative journalist <strong>Seymour Hersh</strong> broke the story in November 1969. Shocking colour photographs in <em>Life</em> magazine sickened millions of readers. When the March 1971 court-martial and trial of <strong>Lt. Calley</strong> convicted him alone — before Nixon placed him under house arrest — public reaction split sharply.</p>
+              <p class="prose-p" style="font-size: 12.45pt; line-height: 1.59; margin-bottom: 6.6px;">Moral revulsion deepened when Americans learned the truth about the <strong>My Lai Massacre</strong> of March 1968. On 16 March 1968, angry soldiers of Charlie Company led by junior officer William <strong>Calley</strong> entered My Lai hamlet expecting Vietcong fighters. Encountering zero enemy gunfire, troops rounded up and murdered between 347 and 504 unarmed women, children, and elderly villagers.</p>
+<p class="prose-p" style="font-size: 12.45pt; line-height: 1.59; margin-bottom: 0px;">Army commanders hushed up the slaughter for twenty months until former soldier Ron Ridenhour wrote to Congress and investigative journalist <strong>Seymour Hersh</strong> broke the story in November 1969. Shocking colour photographs in <em>Life</em> magazine sickened millions of readers. When the March 1971 court-martial and trial of <strong>Lt. Calley</strong> convicted him alone — before Nixon placed him under house arrest — public reaction split sharply.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> How did Seymour Hersh’s 1969 My Lai revelations damage war support?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.56pt;"><strong>3.</strong> How did Seymour Hersh’s 1969 My Lai revelations damage war support?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 12.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 11.1px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">The Kent State University Shootings</span>
+              <span class="block-title" style="font-size: 9.78pt;">The Kent State University Shootings</span>
               <span class="block-date">4 May 1970</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.59; margin-bottom: 6.4px;">Campus fury boiled over on 30 April 1970 when Nixon announced on television the invasion of neutral Cambodia by US and South Vietnamese troops to destroy border bases. Students who had believed the war was winding down poured onto streets in protest. At <strong>Kent State University</strong> in Ohio, demonstrators clashed with local police and burned the campus <strong>ROTC</strong> military building.</p>
-<p class="prose-p" style="font-size: 12.75pt; line-height: 1.59; margin-bottom: 0px;">Ohio's governor ordered exhausted, armed National Guardsmen onto the university commons. On 4 May 1970, guardsmen fired sixty-seven live rifle rounds into an unarmed crowd during the <strong>Kent State University shootings</strong>. Four students died — two merely walking between classes — and nine were wounded, prompting over 2 million students to strike across 400 campuses nationwide.</p>
+              <p class="prose-p" style="font-size: 12.45pt; line-height: 1.59; margin-bottom: 6.6px;">Campus fury boiled over on 30 April 1970 when Nixon announced on television the invasion of neutral Cambodia by US and South Vietnamese troops to destroy border bases. Students who had believed the war was winding down poured onto streets in protest. At <strong>Kent State University</strong> in Ohio, demonstrators clashed with local police and burned the campus ROTC military building.</p>
+<p class="prose-p" style="font-size: 12.45pt; line-height: 1.59; margin-bottom: 0px;">Ohio's governor ordered exhausted, armed National Guardsmen onto the university commons. On 4 May 1970, guardsmen fired sixty-seven live rifle rounds into an unarmed crowd during the <strong>Kent State University shootings</strong>. Four students died — two merely walking between classes — and nine were wounded, prompting over 2 million students to strike across 400 campuses nationwide.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> Why did the May 1970 Kent State shootings shut down 400 US campuses?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.56pt;"><strong>4.</strong> Why did the May 1970 Kent State shootings shut down 400 US campuses?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">Publication of the Pentagon Papers</span>
+              <span class="block-title" style="font-size: 9.78pt;">Publication of the Pentagon Papers</span>
               <span class="block-date">June 1971</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.59; margin-bottom: 6.4px;">Public trust in government collapsed further in June 1971 when <em>The New York Times</em> began printing leaked pages from <strong>the Pentagon Papers</strong>. Disillusioned former Department of Defense analyst <strong>Daniel Ellsberg</strong> had secretly photocopied the 7,000-page classified history of Vietnam. He handed the files to reporters to expose decades of official deceit.</p>
-<p class="prose-p" style="font-size: 12.75pt; line-height: 1.59; margin-bottom: 0px;">The secret study proved that four presidents — Truman, Eisenhower, Kennedy, and Johnson — had systematically misled Congress and voters while privately planning wider military escalation. Nixon sought a federal court injunction to gag the press, but in <strong>New York Times Co. v. United States</strong> the Supreme Court upheld press freedom, confirming to voters that Washington had lied.</p>
+              <p class="prose-p" style="font-size: 12.45pt; line-height: 1.59; margin-bottom: 6.6px;">Public trust in government collapsed further in June 1971 when <em>The New York Times</em> began printing leaked pages from <strong>the Pentagon Papers</strong>. Disillusioned former Department of Defense analyst Daniel Ellsberg had secretly photocopied the 7,000-page classified history of Vietnam. He handed the files to reporters to expose decades of official deceit.</p>
+<p class="prose-p" style="font-size: 12.45pt; line-height: 1.59; margin-bottom: 0px;">The secret study proved that four presidents — Truman, Eisenhower, Kennedy, and Johnson — had systematically misled Congress and voters while privately planning wider military escalation. Nixon sought a federal court injunction to gag the press, but in <strong>New York Times Co. v. United States</strong> the Supreme Court upheld press freedom, confirming to voters that Washington had lied.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> What did Daniel Ellsberg’s 1971 Pentagon Papers leak prove to voters?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.56pt;"><strong>5.</strong> What did Daniel Ellsberg’s 1971 Pentagon Papers leak prove to voters?</div>
           </div>
       </div>
     </div>
@@ -1448,7 +1487,7 @@
     </footer>
   </section>
 
-  <section class="page textbook-page page-lesson page-spread" id="page-6" data-page="6">
+  <section class="page textbook-page page-lesson page-spread page-spread-verso" id="page-6" data-page="6">
     <div class="lesson-top">
       <div class="hdr">
         <div class="hdr-num">
@@ -1498,37 +1537,39 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 15.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">Cold War Patriotism &amp; The Red Threat</span>
+              <span class="block-title" style="font-size: 10.38pt;">Cold War Patriotism &amp; The Red Threat</span>
               <span class="block-date">1965–1969</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Despite noisy student marches on television, opinion polls before 1968 showed broad support for the war rooted in Cold War <strong>anti-communism</strong>. Millions of older voters felt a deep <strong>fear of communism</strong>, vividly remembering appeasement at Munich, Pearl Harbor, and Korea. To these patriotic citizens, halting communist expansion in Vietnam kept Southeast Asia free.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Powerful veterans' organisations such as <strong>the American Legion</strong> and conservative campus chapters of <strong>Young Americans for Freedom (YAF)</strong> held flag rallies backing US soldiers overseas. Once in the White House, President Nixon drew directly on these traditional values. He sought to appeal to moderate Americans for support for his Vietnamisation policy against anti-war protesters.</p>
+              <p class="prose-p" style="font-size: 14.1pt; line-height: 1.76; margin-bottom: 14.3px;">Despite noisy student marches on television, opinion polls before 1968 showed broad support for the war rooted in Cold War <strong>anti-communism</strong>. Millions of older voters felt a deep <strong>fear of communism</strong>, vividly remembering appeasement at Munich, Pearl Harbor, and Korea. To these patriotic citizens, halting communist expansion in Vietnam kept Southeast Asia free.</p>
+<p class="prose-p" style="font-size: 14.1pt; line-height: 1.76; margin-bottom: 0px;">Powerful veterans' organisations such as the American Legion and conservative campus chapters of <strong>Young Americans for Freedom (YAF)</strong> held flag rallies backing US soldiers overseas. Once in the White House, President Nixon drew directly on these traditional values. He sought to appeal to moderate Americans for support for his Vietnamisation policy against anti-war protesters.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> Why did patriotic "Middle America" back anti-communist containment?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.03pt;"><strong>1.</strong> Why did patriotic "Middle America" back anti-communist containment?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">Nixon's 'Silent Majority' Address</span>
+              <span class="block-title" style="font-size: 10.38pt;">Nixon's 'Silent Majority' Address</span>
               <span class="block-date">3 November 1969</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Two weeks after giant Moratorium peace marches filled American cities in October 1969, President Nixon went on prime-time television on 3 November 1969. Speaking directly past critical reporters and campus radicals, he called on <strong>the ‘silent majority’</strong> for political backing. He addressed working-class, suburban, and older conservative Americans who paid taxes, obeyed laws, and stayed off the streets.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Nixon warned that sudden surrender would trigger a communist bloodbath in Vietnam and humiliate America across the world. Instead, he urged patriotic voters to support gradual troop handovers and <strong>"peace with honour"</strong>. Opinion polls gave his broadcast 77 percent approval, with tens of thousands of citizens sending supportive telegrams to the White House within days.</p>
+              <p class="prose-p" style="font-size: 14.1pt; line-height: 1.76; margin-bottom: 14.3px;">Two weeks after giant Moratorium peace marches filled American cities in October 1969, President Nixon went on prime-time television on 3 November 1969. Speaking directly past critical reporters and campus radicals, he called on <strong>the ‘silent majority’</strong> for political backing. He addressed working-class, suburban, and older conservative Americans who paid taxes, obeyed laws, and stayed off the streets.</p>
+<p class="prose-p" style="font-size: 14.1pt; line-height: 1.76; margin-bottom: 0px;">Nixon warned that sudden surrender would trigger a communist bloodbath in Vietnam and humiliate America across the world. Instead, he urged patriotic voters to support gradual troop handovers and <strong>"peace with honour"</strong>. Opinion polls gave his broadcast 77 percent approval, with tens of thousands of citizens sending supportive telegrams to the White House within days.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How did Nixon’s 1969 "Silent Majority" address rally suburban voters?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.03pt;"><strong>2.</strong> How did Nixon’s 1969 "Silent Majority" address rally suburban voters?</div>
           </div>
       </div>
     </div>
+
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 7 (PART II)</span><span class="bridge-text">Stage 3: The Hard Hat Riots in New York City · Stage 4: Congressional Hawks &amp; The Fear of Humiliation · Stage 5: Nixon's 49-State Landslide Re-election</span></div>
 
     <footer class="ftr">
       <span>The History Revision Hub · Enquiry 02: Support for the War &amp; The ‘Silent Majority’</span>
@@ -1552,48 +1593,48 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 11px;">
+          <div class="block-section spread-block" style="margin-bottom: 11.3px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">The Hard Hat Riots in New York City</span>
+              <span class="block-title" style="font-size: 9.73pt;">The Hard Hat Riots in New York City</span>
               <span class="block-date">8 May 1970</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.5pt; line-height: 1.56; margin-bottom: 5.9px;">Bitter class and generational anger spilled into street violence in New York City on 8 May 1970 during the <strong>Hard Hat Riots</strong>. Four days after the Kent State shootings, roughly one thousand anti-war university students gathered near <strong>Wall Street</strong> in Lower Manhattan. Chanting anti-war slogans against Nixon, protesters demanded that city hall fly its flag at half-mast.</p>
-<p class="prose-p" style="font-size: 12.5pt; line-height: 1.56; margin-bottom: 0px;">At lunchtime, two hundred helmeted <strong>hard hats</strong> — blue-collar steel and construction workers from <strong>the World Trade Center</strong> site nearby — marched in waving American flags in fierce patriotism. Swinging heavy boots and fists while police barely intervened, they chased demonstrators down Broadway. Days later, union leaders visited the White House and handed a grateful Nixon a white construction helmet.</p>
+              <p class="prose-p" style="font-size: 12.35pt; line-height: 1.6; margin-bottom: 6.8px;">Bitter class and generational anger spilled into street violence in New York City on 8 May 1970 during the <strong>Hard Hat Riots</strong>. Four days after the Kent State shootings, roughly one thousand anti-war university students gathered near <strong>Wall Street</strong> in Lower Manhattan. Chanting anti-war slogans against Nixon, protesters demanded that city hall fly its flag at half-mast.</p>
+<p class="prose-p" style="font-size: 12.35pt; line-height: 1.6; margin-bottom: 0px;">At lunchtime, two hundred helmeted <strong>hard hats</strong> — blue-collar steel and construction workers from <strong>the World Trade Center</strong> site nearby — marched in waving American flags in fierce patriotism. Swinging heavy boots and fists while police barely intervened, they chased demonstrators down Broadway. Days later, union leaders visited the White House and handed a grateful Nixon a white construction helmet.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> What did the May 1970 Manhattan Hard Hat Riots show about class divides?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.52pt;"><strong>3.</strong> What did the May 1970 Manhattan Hard Hat Riots show about class divides?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 11px;">
+          <div class="block-section spread-block" style="margin-bottom: 11.3px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">Congressional Hawks &amp; The Fear of Humiliation</span>
+              <span class="block-title" style="font-size: 9.73pt;">Congressional Hawks &amp; The Fear of Humiliation</span>
               <span class="block-date">1970–1972</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.5pt; line-height: 1.56; margin-bottom: 5.9px;">On Capitol Hill, pro-war lawmakers from Southern and Midwestern states — known as <strong>hawks</strong> — warned that abandoning Saigon would dishonour fallen American soldiers and invite Soviet or Chinese aggression abroad. Repeating Eisenhower's domino argument, conservative congressmen predicted communist insurgencies would topple Thailand, Malaysia, and the Philippines if South Vietnam fell.</p>
-<p class="prose-p" style="font-size: 12.5pt; line-height: 1.56; margin-bottom: 0px;">Those hawkish warnings struck a deep chord with <strong>blue-collar families</strong> who cheered the 200 workers on Wall Street. Working-class parents bitterly resented that privileged college students avoided military service while working-class sons were drafted to fight in Vietnamese jungles. To millions of trade and factory households, campus protesters burning flags looked like ungrateful elites insulting ordinary GIs.</p>
+              <p class="prose-p" style="font-size: 12.35pt; line-height: 1.6; margin-bottom: 6.8px;">On Capitol Hill, pro-war lawmakers from Southern and Midwestern states — known as <strong>hawks</strong> — warned that abandoning Saigon would dishonour fallen American soldiers and invite Soviet or Chinese aggression abroad. Repeating Eisenhower's domino argument, conservative congressmen predicted communist insurgencies would topple Thailand, Malaysia, and the Philippines if South Vietnam fell.</p>
+<p class="prose-p" style="font-size: 12.35pt; line-height: 1.6; margin-bottom: 0px;">Those hawkish warnings struck a deep chord with <strong>blue-collar families</strong> who cheered the 200 workers on Wall Street. Working-class parents bitterly resented that privileged college students avoided military service while working-class sons were drafted to fight in Vietnamese jungles. To millions of trade and factory households, campus protesters burning flags looked like ungrateful elites insulting ordinary GIs.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> Why did congressional hawks fear immediate military withdrawal?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.52pt;"><strong>4.</strong> Why did congressional hawks fear immediate military withdrawal?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">Nixon's 49-State Landslide Re-election</span>
+              <span class="block-title" style="font-size: 9.73pt;">Nixon's 49-State Landslide Re-election</span>
               <span class="block-date">November 1972</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.5pt; line-height: 1.56; margin-bottom: 5.9px;">Conservative cultural resentment carried <strong>Richard Nixon</strong> to a sweeping re-election triumph in November 1972. Voters rewarded his steady troop reductions under Vietnamisation, his historic Cold War summits in <strong>Beijing and Moscow</strong>, and Kissinger's October promise that peace was near. Meanwhile, anti-war Democratic senator <strong>George McGovern</strong>'s call for immediate unconditional withdrawal struck moderate voters as too radical.</p>
-<p class="prose-p" style="font-size: 12.5pt; line-height: 1.56; margin-bottom: 0px;">On election night, Nixon captured nearly 61 percent of the popular vote and carried <strong>forty-nine out of fifty states</strong>, leaving McGovern only Massachusetts and the federal capital. Yet that massive landslide reflected deep public war-weariness rather than appetite for fresh combat, leaving a bruised nation bitterly divided over Vietnam's moral cost.</p>
+              <p class="prose-p" style="font-size: 12.35pt; line-height: 1.6; margin-bottom: 6.8px;">Conservative cultural resentment carried <strong>Richard Nixon</strong> to a sweeping re-election triumph in November 1972. Voters rewarded his steady troop reductions under Vietnamisation, his historic Cold War summits in Beijing and <strong>Moscow</strong>, and Kissinger's October promise that peace was near. Meanwhile, anti-war Democratic senator George McGovern's call for immediate unconditional withdrawal struck moderate voters as too radical.</p>
+<p class="prose-p" style="font-size: 12.35pt; line-height: 1.6; margin-bottom: 0px;">On election night, Nixon captured nearly 61 percent of the popular vote and carried <strong>forty-nine out of fifty states</strong>, leaving McGovern only Massachusetts and the federal capital. Yet that massive landslide reflected deep public war-weariness rather than appetite for fresh combat, leaving a bruised nation bitterly divided over Vietnam's moral cost.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> What did Nixon’s 49-state 1972 landslide over McGovern demonstrate?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.52pt;"><strong>5.</strong> What did Nixon’s 49-state 1972 landslide over McGovern demonstrate?</div>
           </div>
       </div>
     </div>
@@ -1604,7 +1645,7 @@
     </footer>
   </section>
 
-  <section class="page textbook-page page-lesson page-spread" id="page-8" data-page="8">
+  <section class="page textbook-page page-lesson page-spread page-spread-verso" id="page-8" data-page="8">
     <div class="lesson-top">
       <div class="hdr">
         <div class="hdr-num">
@@ -1654,37 +1695,39 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 16.3px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">Secret Paris Negotiations (Kissinger &amp; Le Duc Tho)</span>
+              <span class="block-title" style="font-size: 10.44pt;">Secret Paris Negotiations (Kissinger &amp; Le Duc Tho)</span>
               <span class="block-date">1969–1972</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Formal four-party peace talks in Paris dragged on for years over minor protocol disputes like the shape of the negotiating table. Secret <strong>peace negotiations</strong> therefore began in <strong>August 1969</strong> without Saigon's knowledge. Meeting privately in quiet suburban villas outside Paris, Nixon's adviser <strong>Henry Kissinger</strong> bargained directly with North Vietnamese diplomat Le Duc Tho.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Decisive breakthroughs finally came during the intense 1972–73 talks. In October 1972, Hanoi dropped its demand to oust Thieu, and Kissinger agreed <strong>150,000 North Vietnamese soldiers</strong> of the NVA could stay inside South Vietnam after US departure. Allowing Northern regiments to remain in place proved fatal, paving the way for the <strong>Fall of Saigon</strong> to North Vietnamese forces in 1975.</p>
+              <p class="prose-p" style="font-size: 14.25pt; line-height: 1.77; margin-bottom: 14.8px;">Formal four-party peace talks in Paris dragged on for years over minor protocol disputes like the shape of the negotiating table. Secret <strong>peace negotiations</strong> therefore began in <strong>August 1969</strong> without Saigon's knowledge. Meeting privately in quiet suburban villas outside Paris, Nixon's adviser <strong>Henry Kissinger</strong> bargained directly with North Vietnamese diplomat Le Duc Tho.</p>
+<p class="prose-p" style="font-size: 14.25pt; line-height: 1.77; margin-bottom: 0px;">Decisive breakthroughs finally came during the intense 1972–73 talks. In October 1972, Hanoi dropped its demand to oust Thieu, and Kissinger agreed <strong>150,000 North Vietnamese soldiers</strong> of the NVA could stay inside South Vietnam after US departure. Allowing Northern regiments to remain in place proved fatal, paving the way for the <strong>Fall of Saigon</strong> to North Vietnamese forces in 1975.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> Why was Kissinger’s October 1972 NVA troop concession fatal for Saigon?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.08pt;"><strong>1.</strong> Why was Kissinger’s October 1972 NVA troop concession fatal for Saigon?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">Operation Linebacker II (Christmas Bombings)</span>
+              <span class="block-title" style="font-size: 10.44pt;">Operation Linebacker II (Christmas Bombings)</span>
               <span class="block-date">18–29 December 1972</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Kept out of the secret villa talks, South Vietnamese President <strong>Nguyen Van Thieu</strong> furiously rejected Kissinger's October draft treaty. Thieu knew leaving 150,000 Northern troops inside his borders spelled eventual ruin for Saigon. When Washington returned with sixty-nine textual changes to appease Thieu, <strong>Le Duc Tho</strong> suspended talks in December 1972, prompting <strong>Richard Nixon</strong> to use massive air power.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">From 18 to 29 December 1972, Nixon ordered <strong>Operation Linebacker II</strong> — the eleven-day <strong>Christmas Bombings</strong>. Waves of heavy <strong>B-52 Stratofortress</strong> bombers dropped 20,000 tons of high explosives on Hanoi and Haiphong rail hubs and missile sites. Fifteen B-52s were shot down and foreign allies condemned the raids, yet both sides returned to Paris in January.</p>
+              <p class="prose-p" style="font-size: 14.25pt; line-height: 1.77; margin-bottom: 14.8px;">Kept out of the secret villa talks, South Vietnamese President <strong>Nguyen Van Thieu</strong> furiously rejected Kissinger's October draft treaty. Thieu knew leaving 150,000 Northern troops inside his borders spelled eventual ruin for Saigon. When Washington returned with sixty-nine textual changes to appease Thieu, <strong>Le Duc Tho</strong> suspended talks in December 1972, prompting <strong>Richard Nixon</strong> to use massive air power.</p>
+<p class="prose-p" style="font-size: 14.25pt; line-height: 1.77; margin-bottom: 0px;">From 18 to 29 December 1972, Nixon ordered <strong>Operation Linebacker II</strong> — the eleven-day <strong>Christmas Bombings</strong>. Waves of heavy <strong>B-52</strong> Stratofortress bombers dropped 20,000 tons of high explosives on Hanoi and Haiphong rail hubs and missile sites. Fifteen B-52s were shot down and foreign allies condemned the raids, yet both sides returned to Paris in January.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> Why did Nixon unleash the December 1972 Linebacker II bombings?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.08pt;"><strong>2.</strong> Why did Nixon unleash the December 1972 Linebacker II bombings?</div>
           </div>
       </div>
     </div>
+
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 9 (PART II)</span><span class="bridge-text">Stage 3: Signing of the Paris Peace Accords · Stage 4: Departure of Final US Combat Troops · Stage 5: Congress Passes the War Powers Act Over Nixon's Veto</span></div>
 
     <footer class="ftr">
       <span>The History Revision Hub · Enquiry 03: The Paris Peace Accords &amp; Fall of Saigon</span>
@@ -1708,48 +1751,48 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 12.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 11.1px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">Signing of the Paris Peace Accords</span>
+              <span class="block-title" style="font-size: 9.78pt;">Signing of the Paris Peace Accords</span>
               <span class="block-date">27 January 1973</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.59; margin-bottom: 6.4px;">On 27 January 1973 in Paris, foreign ministers from the USA, North Vietnam, South Vietnam, and the Vietcong gathered at the Majestic Hotel. Together they signed the <strong>Paris Peace Agreement</strong> — widely called the <strong>Paris Peace Accords</strong>. Its opening clauses ordered an immediate nationwide ceasefire in place, ending direct American combat across Vietnam.</p>
-<p class="prose-p" style="font-size: 12.75pt; line-height: 1.59; margin-bottom: 0px;">Every remaining US combat soldier and military adviser had to withdraw within <strong>60 days</strong>, while Hanoi released 591 American <strong>prisoners of war</strong> from Northern prisons. Yet the treaty brought no lasting peace for Vietnamese families. Crucially, the accords left North Vietnamese communist forces embedded inside South Vietnam after US troops departed, facing Thieu's army across fragile truce lines.</p>
+              <p class="prose-p" style="font-size: 12.45pt; line-height: 1.59; margin-bottom: 6.6px;">On 27 January 1973 in Paris, foreign ministers from the USA, North Vietnam, South Vietnam, and the Vietcong gathered at the Majestic Hotel. Together they signed the <strong>Paris Peace Agreement</strong> — widely called the <strong>Paris Peace</strong> Accords. Its opening clauses ordered an immediate nationwide ceasefire in place, ending direct American combat across Vietnam.</p>
+<p class="prose-p" style="font-size: 12.45pt; line-height: 1.59; margin-bottom: 0px;">Every remaining US combat soldier and military adviser had to withdraw within <strong>60 days</strong>, while Hanoi released 591 American <strong>prisoners of war</strong> from Northern prisons. Yet the treaty brought no lasting peace for Vietnamese families. Crucially, the accords left North Vietnamese communist forces embedded inside South Vietnam after US troops departed, facing Thieu's army across fragile truce lines.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> What did the January 1973 Paris Peace Accords require from both sides?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.56pt;"><strong>3.</strong> What did the January 1973 Paris Peace Accords require from both sides?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 12.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 11.1px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">Departure of Final US Combat Troops</span>
+              <span class="block-title" style="font-size: 9.78pt;">Departure of Final US Combat Troops</span>
               <span class="block-date">29 March 1973</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.59; margin-bottom: 6.4px;">On 29 March 1973, General Frederick Weyand folded the command colours as the last combat troops flew home from Saigon, ending service by over 2.7 million Americans. For the USA, the economic and human costs of the war were immense: <strong>58,220 dead</strong>, 300,000 wounded, and <strong>$168 billion</strong> spent, fuelling stubborn 1970s inflation.</p>
-<p class="prose-p" style="font-size: 12.75pt; line-height: 1.59; margin-bottom: 0px;">Because North Vietnamese troops stayed in the South, Washington's exit left Saigon isolated without direct American military backing to survive on its own. Recorded White House tapes suggest Nixon and Kissinger privately accepted the <strong>'decent interval' strategy</strong>. They hoped Saigon would hold out briefly to spare Washington blame while Congress vowed to stop undeclared foreign wars.</p>
+              <p class="prose-p" style="font-size: 12.45pt; line-height: 1.59; margin-bottom: 6.6px;">On 29 March 1973, General Frederick Weyand folded the command colours as the last combat troops flew home from Saigon, ending service by over 2.7 million Americans. For the USA, the economic and human costs of the war were immense: <strong>58,220 dead</strong>, 300,000 wounded, and <strong>$168 billion</strong> spent, fuelling stubborn 1970s inflation. War spending diverted billions from Johnson's <strong>Great Society</strong> programmes, while returning veterans endured widespread trauma and <strong>PTSD</strong>.</p>
+<p class="prose-p" style="font-size: 12.45pt; line-height: 1.59; margin-bottom: 0px;">Because North Vietnamese troops stayed in the South, Washington's exit left Saigon isolated without direct American military backing to survive on its own. Recorded White House tapes suggest Nixon and Kissinger privately accepted the <strong>'decent interval' strategy</strong>. They hoped Saigon would hold out briefly to spare Washington blame while Congress vowed to stop undeclared foreign wars.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> How did the March 1973 US troop pullout leave South Vietnam isolated?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.56pt;"><strong>4.</strong> How did the March 1973 US troop pullout leave South Vietnam isolated?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">Congress Passes the War Powers Act Over Nixon's Veto</span>
+              <span class="block-title" style="font-size: 9.78pt;">Congress Passes the War Powers Act Over Nixon's Veto</span>
               <span class="block-date">7 November 1973</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.59; margin-bottom: 6.4px;">Deepening Watergate scandals and revelations of secret Cambodian bombings soon spurred lawmakers on Capitol Hill to curb unchecked presidential war-making. In November 1973, both houses of Congress passed the landmark <strong>War Powers Act</strong>. Under its strict constitutional terms, any president had to notify Congress within 48 hours of sending US armed forces into hostilities abroad.</p>
-<p class="prose-p" style="font-size: 12.75pt; line-height: 1.59; margin-bottom: 0px;">Unless Congress voted formal approval, all US combat forces had to be withdrawn within sixty days. President Nixon vetoed the measure as an unconstitutional handicap, but lawmakers enacted it into federal law by passing a <strong>congressional veto override</strong>. Nine years after handing Johnson a blank cheque at Tonkin, Congress locked the legal door against re-entering Vietnam.</p>
+              <p class="prose-p" style="font-size: 12.45pt; line-height: 1.59; margin-bottom: 6.6px;">Deepening Watergate scandals and revelations of secret Cambodian bombings soon spurred lawmakers on Capitol Hill to curb unchecked presidential war-making. In November 1973, both houses of Congress passed the landmark <strong>War Powers Act</strong>. Under its strict constitutional terms, any president had to notify Congress within 48 hours of sending US armed forces into hostilities abroad.</p>
+<p class="prose-p" style="font-size: 12.45pt; line-height: 1.59; margin-bottom: 0px;">Unless Congress voted formal approval, all US combat forces had to be withdrawn within sixty days. President Nixon vetoed the measure as an unconstitutional handicap, but lawmakers enacted it into federal law by passing a <strong>congressional veto override</strong>. Nine years after handing Johnson a blank cheque at Tonkin, Congress locked the legal door against re-entering Vietnam.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> How did the November 1973 War Powers Act curb presidential war powers?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.56pt;"><strong>5.</strong> How did the November 1973 War Powers Act curb presidential war powers?</div>
           </div>
       </div>
     </div>
@@ -1760,7 +1803,7 @@
     </footer>
   </section>
 
-  <section class="page textbook-page page-lesson page-spread" id="page-10" data-page="10">
+  <section class="page textbook-page page-lesson page-spread page-spread-verso" id="page-10" data-page="10">
     <div class="lesson-top">
       <div class="hdr">
         <div class="hdr-num">
@@ -1810,37 +1853,39 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 16.9px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">The North Vietnamese Spring Offensive</span>
+              <span class="block-title" style="font-size: 10.29pt;">The North Vietnamese Spring Offensive</span>
               <span class="block-date">1975 Spring Offensive</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">By late 1974, South Vietnam's fragile economy reeled from global oil price shocks and deep US congressional aid cuts. Starved of fuel, spare parts, and artillery shells, ARVN units grew hollowed out. Confident post-Watergate Washington would not intervene as it had during the 1968 <strong>Tet Offensive</strong>, Hanoi planned a decisive conventional invasion for spring 1975.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Commanded by <strong>General Van Tien Dung</strong>, North Vietnamese tank and heavy artillery divisions stormed Ban Me Thuot in the Central Highlands in March 1975. President Thieu ordered a panicked northern retreat that collapsed into <strong>the 'Convoy of Tears'</strong>. Fleeing soldiers and terrified civilian families came under heavy shellfire along jammed highways as ARVN defences disintegrated.</p>
+              <p class="prose-p" style="font-size: 13.9pt; line-height: 1.8; margin-bottom: 15px;">By late 1974, South Vietnam's fragile economy reeled from global oil price shocks and deep US congressional aid cuts. Starved of fuel, spare parts, and artillery shells, ARVN units grew hollowed out. Confident post-Watergate Washington would not intervene as it had during the 1968 <strong>Tet Offensive</strong>, Hanoi planned a decisive conventional invasion for spring 1975.</p>
+<p class="prose-p" style="font-size: 13.9pt; line-height: 1.8; margin-bottom: 0px;">Commanded by General Van Tien Dung, North Vietnamese tank and heavy artillery divisions stormed Ban Me Thuot in the Central Highlands in March 1975. President Thieu ordered a panicked northern retreat that collapsed into the 'Convoy of Tears'. Fleeing soldiers and terrified civilian families came under heavy shellfire along jammed highways as ARVN defences disintegrated.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> Why did ARVN forces collapse so fast during the 1975 Spring Offensive?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.96pt;"><strong>1.</strong> Why did ARVN forces collapse so fast during the 1975 Spring Offensive?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">Operation Frequent Wind &amp; The Fall of Saigon</span>
+              <span class="block-title" style="font-size: 10.29pt;">Operation Frequent Wind &amp; The Fall of Saigon</span>
               <span class="block-date">Fall of Saigon</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">By late April 1975, eighteen North Vietnamese divisions encircled Saigon and shelled Tan Son Nhut airfield. On 29–30 April, US Marine helicopters flew round the clock in <strong>Operation Frequent Wind</strong>, history's largest helicopter evacuation. Across nineteen chaotic hours, crews lifted over seven thousand Americans and endangered South Vietnamese allies from rooftops out to Seventh Fleet ships offshore.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Before noon on 30 April 1975, North Vietnamese Tank 390 crashed through the iron gates of Saigon's Presidential Palace. Unconditional surrender meant Vietnam was reunified under communist rule as the <strong>Socialist Republic of Vietnam</strong>. For a conscript army whose average combat soldier was just 19 years old, two decades of intervention ended in defeat and lasting <strong>Vietnam Syndrome</strong>.</p>
+              <p class="prose-p" style="font-size: 13.9pt; line-height: 1.8; margin-bottom: 15px;">By late April 1975, eighteen North Vietnamese divisions encircled Saigon and shelled Tan Son Nhut airfield. On 29–30 April, US Marine helicopters flew round the clock in Operation Frequent Wind, history's largest helicopter evacuation. Across nineteen chaotic hours, crews lifted over seven thousand Americans and endangered South Vietnamese allies from rooftops out to Seventh Fleet ships offshore.</p>
+<p class="prose-p" style="font-size: 13.9pt; line-height: 1.8; margin-bottom: 0px;">Before noon on 30 April 1975, North Vietnamese Tank 390 crashed through the iron gates of Saigon's Presidential Palace. Unconditional surrender meant Vietnam was reunified under communist rule as the <strong>Socialist Republic of Vietnam</strong>. For a conscript army whose average combat soldier was just 19 years old, two decades of intervention ended in defeat and lasting Vietnam Syndrome.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How did Operation Frequent Wind and Saigon’s fall end the war in 1975?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.96pt;"><strong>2.</strong> How did Operation Frequent Wind and Saigon’s fall end the war in 1975?</div>
           </div>
       </div>
     </div>
+
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 11 (PART II)</span><span class="bridge-text">Stage 3: Vietnamese Revolutionary Nationalism &amp; Asymmetric Will · Stage 4: Failure of Industrial Military Tactics in Jungle Warfare · Stage 5: The Collapse of the American Domestic Home Front</span></div>
 
     <footer class="ftr">
       <span>The History Revision Hub · Enquiry 04: Explaining US Failure in Vietnam</span>
@@ -1864,48 +1909,48 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 11.5px;">
+          <div class="block-section spread-block" style="margin-bottom: 11.3px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">Vietnamese Revolutionary Nationalism &amp; Asymmetric Will</span>
+              <span class="block-title" style="font-size: 9.81pt;">Vietnamese Revolutionary Nationalism &amp; Asymmetric Will</span>
               <span class="block-date">Vietnamese Will &amp; Tactics</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.6pt; line-height: 1.57; margin-bottom: 6.1px;">Superpower defeat stemmed first from North Vietnam's resilience and <strong>Vietnamese revolutionary nationalism</strong>. Unlike young US draftees counting down twelve months on tour before flying home, Northern regulars and Southern guerrillas fought a generational struggle for national independence and reunification. Hanoi absorbed appalling war losses exceeding one million fighters killed without surrendering its political goal.</p>
-<p class="prose-p" style="font-size: 12.6pt; line-height: 1.57; margin-bottom: 0px;">Skilled <strong>Vietcong tactics</strong> — close-quarters ambushes, Cu Chi tunnel networks, and punji traps — blunted American firepower beneath dense jungle cover. Equally vital, steady Russian and Chinese support supplied modern surface-to-air missiles, heavy artillery, fuel, and cargo trucks. Those vital war supplies rolled south down <strong>the Ho Chi Minh Trail</strong> despite years of relentless American bombing.</p>
+              <p class="prose-p" style="font-size: 12.5pt; line-height: 1.59; margin-bottom: 6.7px;">Superpower defeat stemmed first from North Vietnam's resilience and Vietnamese revolutionary nationalism. Unlike young US draftees counting down twelve months on tour before flying home, Northern regulars and Southern guerrillas fought a generational struggle for national independence and reunification. Hanoi absorbed appalling war losses exceeding one million fighters killed without surrendering its political goal.</p>
+<p class="prose-p" style="font-size: 12.5pt; line-height: 1.59; margin-bottom: 0px;">Skilled <strong>Vietcong tactics</strong> — close-quarters ambushes, Cu Chi tunnel networks, and punji traps — blunted American firepower beneath dense jungle cover. Equally vital, steady Russian and Chinese support supplied modern surface-to-air missiles, heavy artillery, fuel, and cargo trucks. Those vital war supplies rolled south down <strong>the Ho Chi Minh Trail</strong> despite years of relentless American bombing.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> Why couldn’t US firepower defeat Vietnamese revolutionary nationalism?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.58pt;"><strong>3.</strong> Why couldn’t US firepower defeat Vietnamese revolutionary nationalism?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 11.5px;">
+          <div class="block-section spread-block" style="margin-bottom: 11.3px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">Failure of Industrial Military Tactics in Jungle Warfare</span>
+              <span class="block-title" style="font-size: 9.81pt;">Failure of Industrial Military Tactics in Jungle Warfare</span>
               <span class="block-date">Saigon &amp; US Failures</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.6pt; line-height: 1.57; margin-bottom: 6.1px;">American armed forces also struggled because conventional <strong>US tactics</strong> failed in a rural guerrilla war. Twelve-month conscript rotations stripped rifle squads of veteran experience, while heroin abuse, combat refusals, and fragging wrecked late-war morale. Worse still, Saigon regime illegitimacy and widespread <strong>ARVN corruption</strong> crippled the South, with generals stealing American aid and selling military fuel on the black market.</p>
-<p class="prose-p" style="font-size: 12.6pt; line-height: 1.57; margin-bottom: 0px;">Heavy-handed American firepower deepened that political failure across the southern countryside. Free-fire zones, Agent Orange chemical spraying, napalm strikes, and <strong>Search and Destroy</strong> village burnings caused catastrophic rural peasant alienation. Every burned ancestral hamlet pushed grieving farming families to shelter, feed, and guide the very guerrillas US troops had been sent to defeat.</p>
+              <p class="prose-p" style="font-size: 12.5pt; line-height: 1.59; margin-bottom: 6.7px;">American armed forces also struggled because conventional <strong>US tactics</strong> failed in a rural guerrilla war. Twelve-month conscript rotations stripped rifle squads of veteran experience, while heroin abuse, combat refusals, and fragging wrecked late-war morale. Worse still, Saigon regime illegitimacy and widespread <strong>ARVN</strong> corruption crippled the South, with generals stealing American aid and selling military fuel on the black market.</p>
+<p class="prose-p" style="font-size: 12.5pt; line-height: 1.59; margin-bottom: 0px;">Heavy-handed American firepower deepened that political failure across the southern countryside. Free-fire zones, Agent Orange chemical spraying, napalm strikes, and <strong>Search and Destroy</strong> village burnings caused catastrophic rural peasant alienation. Every burned ancestral hamlet pushed grieving farming families to shelter, feed, and guide the very guerrillas US troops had been sent to defeat.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> How did ARVN corruption and US village raids alienate rural peasants?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.58pt;"><strong>4.</strong> How did ARVN corruption and US village raids alienate rural peasants?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">The Collapse of the American Domestic Home Front</span>
+              <span class="block-title" style="font-size: 9.81pt;">The Collapse of the American Domestic Home Front</span>
               <span class="block-date">US Home Front Collapse</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.6pt; line-height: 1.57; margin-bottom: 6.1px;">Ultimately, growing opposition to the war across the USA shattered <strong>domestic consensus</strong> on the home front. Living-room television footage, <strong>high inflation and deficits</strong>, and moral disgust after My Lai and Kent State turned citizens against the Vietnam war. Mounting tolls of <strong>58,220 American military deaths</strong> and over 300,000 wounded destroyed political willingness to keep fighting.</p>
-<p class="prose-p" style="font-size: 12.6pt; line-height: 1.57; margin-bottom: 0px;">In response, Congress slashed <strong>military funding</strong> for Saigon and barred any return of US combat forces after 1973. Scarred for a generation by the <strong>"Vietnam Syndrome"</strong>, America emerged from Saigon's fall distrustful of presidential promises and reluctant to send ground troops abroad.</p>
+              <p class="prose-p" style="font-size: 12.5pt; line-height: 1.59; margin-bottom: 6.7px;">Ultimately, growing opposition to the war across the USA shattered <strong>domestic consensus</strong> on the home front. Living-room television footage, <strong>high inflation and deficits</strong>, and moral disgust after My Lai and Kent State turned citizens against the Vietnam war. Mounting tolls of <strong>58,220 American military deaths</strong> and over 300,000 wounded destroyed political willingness to keep fighting.</p>
+<p class="prose-p" style="font-size: 12.5pt; line-height: 1.59; margin-bottom: 0px;">In response, Congress slashed <strong>military funding</strong> for Saigon and barred any return of US combat forces after 1973. Scarred for a generation by the "Vietnam Syndrome", America emerged from Saigon's fall distrustful of presidential promises and reluctant to send ground troops abroad.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> How did 58,220 US deaths break domestic consensus and create "Vietnam Syndrome"?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.58pt;"><strong>5.</strong> How did 58,220 US deaths break domestic consensus and create "Vietnam Syndrome"?</div>
           </div>
       </div>
     </div>
@@ -1934,45 +1979,45 @@
         <b>Classroom &amp; Homework Retrieval Protocol:</b> Test your partner aloud or write full-sentence answers in your exercise book using the page references shown. Zero answers are printed so this classroom textbook remains reusable all year.
       </div>
 
-      <div class="quiz-grid " style="gap: 8.8px;">
+      <div class="quiz-grid " style="gap: 8.9px;">
         
-        <div class="quiz-card" style="padding: 9.3px 12px;">
+        <div class="quiz-card" style="padding: 9.5px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.26pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: Growing Opposition: Media, My Lai &amp; Kent State</span>
+            <span class="quiz-card-tt" style="font-size: 9.3pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: Growing Opposition: Media, My Lai &amp; Kent State</span>
             <span class="quiz-card-loc">pp. 4–5</span>
           </div>
-          <ol class="quiz-ol" start="1" style="font-size: 10.35pt; line-height: 1.43;">
-            <li style="margin-bottom: 3.9px;">Which heavyweight boxing champion famously refused to be drafted in 1967, citing religious beliefs?</li><li style="margin-bottom: 3.9px;">What percentage of American households received nightly network television broadcasts during the Vietnam War?</li><li style="margin-bottom: 3.9px;">What was the name of the system used to select young men for compulsory military service in Vietnam?</li><li style="margin-bottom: 3.9px;">What symbolic protest method involved young men burning their official government service notices?</li><li style="margin-bottom: 0px;">In which South Vietnamese village did US troops massacre over 500 unarmed civilians in March 1968?</li>
+          <ol class="quiz-ol" start="1" style="font-size: 10.45pt; line-height: 1.44;">
+            <li style="margin-bottom: 4px;">Which heavyweight boxing champion famously refused to be drafted in 1967, citing religious beliefs?</li><li style="margin-bottom: 4px;">What percentage of American households received nightly network television broadcasts during the Vietnam War?</li><li style="margin-bottom: 4px;">What was the name of the system used to select young men for compulsory military service in Vietnam?</li><li style="margin-bottom: 4px;">In which South Vietnamese village did US troops massacre over 500 unarmed civilians in March 1968?</li><li style="margin-bottom: 0px;">Who was the US Army lieutenant court-martialed and convicted of murder for ordering the My Lai massacre?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 9.3px 12px;">
+        <div class="quiz-card" style="padding: 9.5px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.26pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: Support for the War &amp; The ‘Silent Majority’</span>
+            <span class="quiz-card-tt" style="font-size: 9.3pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: Support for the War &amp; The ‘Silent Majority’</span>
             <span class="quiz-card-loc">pp. 6–7</span>
           </div>
-          <ol class="quiz-ol" start="6" style="font-size: 10.35pt; line-height: 1.43;">
-            <li style="margin-bottom: 3.9px;">What was the primary political motivation for pro-war supporters in the US, fearing the global spread of communism?</li><li style="margin-bottom: 3.9px;">What was the main purpose of President Nixon's 'Silent Majority' speech in 1969?</li><li style="margin-bottom: 3.9px;">What pro-war student organisation was formed to counter the radical anti-war Student Mobilisation Committee?</li><li style="margin-bottom: 3.9px;">What term did Nixon use in November 1969 to describe the patriotic Americans who supported his war policy?</li><li style="margin-bottom: 0px;">What demographic groups formed the primary social base for Nixon's Silent Majority?</li>
+          <ol class="quiz-ol" start="6" style="font-size: 10.45pt; line-height: 1.44;">
+            <li style="margin-bottom: 4px;">What was the primary political motivation for pro-war supporters in the US, fearing the global spread of communism?</li><li style="margin-bottom: 4px;">What was the main purpose of President Nixon's 'Silent Majority' speech in 1969?</li><li style="margin-bottom: 4px;">What pro-war student organisation was formed to counter the radical anti-war Student Mobilisation Committee?</li><li style="margin-bottom: 4px;">How did President Nixon rally conservative Americans behind gradual withdrawal despite huge 1969 peace marches?</li><li style="margin-bottom: 0px;">What demographic groups formed the primary social base for Nixon's Silent Majority?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 9.3px 12px;">
+        <div class="quiz-card" style="padding: 9.5px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.26pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: The Paris Peace Accords &amp; Fall of Saigon</span>
+            <span class="quiz-card-tt" style="font-size: 9.3pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: The Paris Peace Accords &amp; Fall of Saigon</span>
             <span class="quiz-card-loc">pp. 8–9</span>
           </div>
-          <ol class="quiz-ol" start="11" style="font-size: 10.35pt; line-height: 1.43;">
-            <li style="margin-bottom: 3.9px;">What event marked the official end of the Vietnam War and the defeat of South Vietnam in 1975?</li><li style="margin-bottom: 3.9px;">What bombing campaign was ordered to force the signing of the accords in late 1972?</li><li style="margin-bottom: 3.9px;">In what month and year did Henry Kissinger begin covert peace talks with Le Duc Tho in a quiet Paris suburb?</li><li style="margin-bottom: 3.9px;">Which US president was responsible for negotiating and signing the 1973 Paris Peace Accords?</li><li style="margin-bottom: 0px;">Who was the chief North Vietnamese secret negotiator who met with Henry Kissinger in Paris?</li>
+          <ol class="quiz-ol" start="11" style="font-size: 10.45pt; line-height: 1.44;">
+            <li style="margin-bottom: 4px;">What event marked the official end of the Vietnam War and the defeat of South Vietnam in 1975?</li><li style="margin-bottom: 4px;">What bombing campaign was ordered to force the signing of the accords in late 1972?</li><li style="margin-bottom: 4px;">In what month and year did Henry Kissinger begin covert peace talks with Le Duc Tho in a quiet Paris suburb?</li><li style="margin-bottom: 4px;">Which US president was responsible for negotiating and signing the 1973 Paris Peace Accords?</li><li style="margin-bottom: 0px;">Who was the chief North Vietnamese secret negotiator who met with Henry Kissinger in Paris?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 9.3px 12px;">
+        <div class="quiz-card" style="padding: 9.5px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.26pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: Explaining US Failure in Vietnam</span>
+            <span class="quiz-card-tt" style="font-size: 9.3pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: Explaining US Failure in Vietnam</span>
             <span class="quiz-card-loc">pp. 10–11</span>
           </div>
-          <ol class="quiz-ol" start="16" style="font-size: 10.35pt; line-height: 1.43;">
-            <li style="margin-bottom: 3.9px;">Which 1968 offensive, though a military defeat for the Vietcong, was a political victory that shattered US support?</li><li style="margin-bottom: 3.9px;">What was the primary economic consequence of the war's high military expenditure on the US homefront?</li><li style="margin-bottom: 3.9px;">Which North Vietnamese general commanded the final 1975 Spring Offensive that conquered South Vietnam?</li><li style="margin-bottom: 3.9px;">What was the average age of a US combat soldier in Vietnam, which contributed to low morale and inexperience?</li><li style="margin-bottom: 0px;">What was the code name of the massive emergency US helicopter evacuation from Saigon on 29 April 1975?</li>
+          <ol class="quiz-ol" start="16" style="font-size: 10.45pt; line-height: 1.44;">
+            <li style="margin-bottom: 4px;">Which 1968 offensive, though a military defeat for the Vietcong, was a political victory that shattered US support?</li><li style="margin-bottom: 4px;">What was the primary economic consequence of the war's high military expenditure on the US homefront?</li><li style="margin-bottom: 4px;">Which North Vietnamese general commanded the final 1975 Spring Offensive that conquered South Vietnam?</li><li style="margin-bottom: 4px;">Why did South Vietnam's army collapse so rapidly during North Vietnam's spring 1975 offensive?</li><li style="margin-bottom: 0px;">What was the code name of the massive emergency US helicopter evacuation from Saigon on 29 April 1975?</li>
           </ol>
         </div>
       </div>

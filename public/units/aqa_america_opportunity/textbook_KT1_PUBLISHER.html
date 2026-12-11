@@ -708,6 +708,38 @@
     .page-lesson-ks2 .block-prose .prose-p { text-align: left; hyphens: none; }
     .block-prose .prose-p:last-child { margin-bottom: 0; break-after: avoid; page-break-after: avoid; }
     .block-prose strong { font-weight: 700; color: #0b1324; }
+    .verso-bridge {
+      margin-top: auto;
+      padding: 5px 10px;
+      background: #f8fafc;
+      border: 1px solid rgba(15, 23, 42, 0.14);
+      border-left: 3px solid var(--navy, #0f172a);
+      border-radius: 3px;
+      font-family: 'Inter', sans-serif;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 28px;
+    }
+    .verso-bridge .bridge-pill {
+      font-size: 6.8pt;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: #ffffff;
+      background: var(--navy, #0f172a);
+      padding: 2px 6px;
+      border-radius: 2px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .verso-bridge .bridge-text {
+      font-size: 7.4pt;
+      font-weight: 600;
+      color: var(--muted, #334155);
+      line-height: 1.25;
+      overflow: hidden;
+    }
 
     /* ================= REFERENCE DOSSIER & VOCAB PAGES ================= */
     .ref-sec-label {
@@ -1105,7 +1137,7 @@
       </div>
       <p class="spine-lead">Ford Assembly Line, Jazz &amp; Flappers, Prohibition, Red Scare, Quotas &amp; Jim Crow</p>
 
-      <div class="ms-list">
+      <div class="ms-list" style="gap: 3px;">
         <div class="ms-line"></div>
         
       <div class="ms-row">
@@ -1115,12 +1147,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">1</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Ford Assembly Line, Hire Purchase &amp; Left-Behind Farmers</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Ford Assembly Line, Hire Purchase &amp; Left-Behind Farmers</span>
             <span class="ms-stage-tag">Enquiry 1</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Ford’s Model T assembly line, electricity, and credit fuel consumer sales while tariffs and overproduction trap Midwest wheat farmers and coal miners.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Ford’s Model T assembly line, electricity, and credit fuel consumer sales while tariffs and overproduction trap Midwest wheat farmers and coal miners.</p>
         </div>
       </div>
 
@@ -1131,12 +1163,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">2</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Jazz Age, Cinema Talkies &amp; Divided Lives for American Women</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Jazz Age, Cinema Talkies &amp; Divided Lives for American Women</span>
             <span class="ms-stage-tag">Enquiry 1</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Radio, Bessie Smith’s blues, The Jazz Singer (1927), and the 19th Amendment thrill cities while rural women and minority workers see slower change.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Radio, Bessie Smith’s blues, The Jazz Singer (1927), and the 19th Amendment thrill cities while rural women and minority workers see slower change.</p>
         </div>
       </div>
 
@@ -1147,12 +1179,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">3</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">18th Amendment Prohibition, Speakeasies &amp; Al Capone’s Outfit</span>
+            <span class="ms-title" style="font-size: 7.8pt;">18th Amendment Prohibition, Speakeasies &amp; Al Capone’s Outfit</span>
             <span class="ms-stage-tag">Enquiry 2</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Dry agents fail to police speakeasies and bootleggers; Al Capone dominates Chicago crime until the 1933 21st Amendment repeals Prohibition.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Dry agents fail to police speakeasies and bootleggers; Al Capone dominates Chicago crime until the 1933 21st Amendment repeals Prohibition.</p>
         </div>
       </div>
 
@@ -1163,12 +1195,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">4</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">First Red Scare, Sacco &amp; Vanzetti, Immigration Quotas &amp; KKK</span>
+            <span class="ms-title" style="font-size: 7.8pt;">First Red Scare, Sacco &amp; Vanzetti, Immigration Quotas &amp; KKK</span>
             <span class="ms-stage-tag">Enquiry 2</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">1921/1924 quota acts shut southern and eastern European immigration; Sacco and Vanzetti die in 1927 while Jim Crow and the Klan terrorise minorities.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">1921/1924 quota acts shut southern and eastern European immigration; Sacco and Vanzetti die in 1927 while Jim Crow and the Klan terrorise minorities.</p>
         </div>
       </div>
 
@@ -1179,12 +1211,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">5</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Emergency Quota &amp; National Origins Immigration Acts</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Emergency Quota &amp; National Origins Immigration Acts</span>
             <span class="ms-stage-tag">Enquiry 3</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Congress slashes immigration from southern and eastern Europe to 2% of 1890 census totals while barring Asian immigrants.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Congress slashes immigration from southern and eastern Europe to 2% of 1890 census totals while barring Asian immigrants.</p>
         </div>
       </div>
 
@@ -1195,12 +1227,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">6</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Execution of Italian Anarchists Sacco and Vanzetti</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Execution of Italian Anarchists Sacco and Vanzetti</span>
             <span class="ms-stage-tag">Enquiry 3</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Despite international protests over judicial bias during the Red Scare, both immigrant workers are executed in Massachusetts.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Despite international protests over judicial bias during the Red Scare, both immigrant workers are executed in Massachusetts.</p>
         </div>
       </div>
 
@@ -1211,12 +1243,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">7</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">St Valentine’s Day Massacre Shocks Chicago</span>
+            <span class="ms-title" style="font-size: 7.8pt;">St Valentine’s Day Massacre Shocks Chicago</span>
             <span class="ms-stage-tag">Enquiry 4</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Al Capone’s gunmen murder seven rival gangsters, turning national opinion decisively against failing Prohibition enforcement.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Al Capone’s gunmen murder seven rival gangsters, turning national opinion decisively against failing Prohibition enforcement.</p>
         </div>
       </div>
 
@@ -1227,12 +1259,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">8</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Great Migration &amp; NAACP Silent Parades</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Great Migration &amp; NAACP Silent Parades</span>
             <span class="ms-stage-tag">Enquiry 4</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Over a million Black southerners move north for jobs and safety while the NAACP fights lynching and segregation.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Over a million Black southerners move north for jobs and safety while the NAACP fights lynching and segregation.</p>
         </div>
       </div>
       </div>
@@ -1294,37 +1326,39 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 12.4px;">
+          <div class="block-section spread-block" style="margin-bottom: 14.2px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">Henry Ford, Mass Production &amp; the Motor Industry</span>
+              <span class="block-title" style="font-size: 10.17pt;">Henry Ford, Mass Production &amp; the Motor Industry</span>
               <span class="block-date">1920–1929</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.85pt; line-height: 1.74; margin-bottom: 11.9px;">Between 1920 and 1929, the United States experienced a dazzling <strong>economic ‘boom’</strong> that lifted industrial output by half. At the heart of this transformation stood industrialist <strong>Henry Ford</strong>, who revolutionised the <strong>motor industry</strong> inside his vast Detroit factories. By introducing a moving assembly line where each worker fitted one identical part, Ford replaced slow craft workshops with rapid <strong>mass production</strong>.</p>
-<p class="prose-p" style="font-size: 13.85pt; line-height: 1.74; margin-bottom: 0px;">Speed slashed costs dramatically. By 1925, a black Model T rolled off Ford’s line every ten seconds, dropping its price from $850 to just $295. Nearly twenty-six million cars filled American streets by 1929. Car manufacturing also created four million jobs across rubber, glass, steel, petrol, roadside diners, and concrete highway construction, spreading industrial <strong>benefits</strong> across northern cities.</p>
+              <p class="prose-p" style="font-size: 13.65pt; line-height: 1.71; margin-bottom: 12.8px;">Between 1920 and 1929, the United States experienced a dazzling <strong>economic ‘boom’</strong> that lifted industrial output by half. At the heart of this transformation stood industrialist <strong>Henry Ford</strong>, who revolutionised the <strong>motor industry</strong> inside his vast Detroit factories. By introducing a moving assembly line where each worker fitted one identical part, Ford replaced slow craft workshops with rapid <strong>mass production</strong>.</p>
+<p class="prose-p" style="font-size: 13.65pt; line-height: 1.71; margin-bottom: 0px;">Speed slashed costs dramatically. By 1925, a black Model T rolled off Ford’s line every ten seconds, dropping its price from $850 to just $295. Nearly twenty-six million cars filled American streets by 1929. Car manufacturing also created four million jobs across rubber, glass, steel, petrol, roadside diners, and concrete highway construction, spreading industrial <strong>benefits</strong> across northern cities.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> How did Henry Ford and mass production drive the 1920s economic ‘boom’?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.87pt;"><strong>1.</strong> How did Henry Ford and mass production drive the 1920s economic ‘boom’?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">Consumerism, Advertising &amp; Hire Purchase</span>
+              <span class="block-title" style="font-size: 10.17pt;">Consumerism, Advertising &amp; Hire Purchase</span>
               <span class="block-date">1922–1929</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.85pt; line-height: 1.74; margin-bottom: 11.9px;">Cheap electricity powered a wave of middle-class <strong>consumerism</strong> across urban America. Between 1920 and 1929, the share of wired homes jumped from one-third to nearly seventy per cent. Families rushed to buy electric vacuum cleaners, washing machines, toasters, and refrigerators, freeing hours of exhausting domestic chores and driving factory orders higher every year.</p>
-<p class="prose-p" style="font-size: 13.85pt; line-height: 1.74; margin-bottom: 0px;">Two clever sales methods turned cautious savers into eager shoppers. First, modern <strong>advertising</strong> filled glossy magazines, highway billboards, and radio broadcasts with colourful slogans promising happiness and status. Second, <strong>hire purchase</strong> plans—known as "buy now, pay later"—let buyers take home cars and radios for a tiny deposit and monthly instalments, masking growing household debt.</p>
+              <p class="prose-p" style="font-size: 13.65pt; line-height: 1.71; margin-bottom: 12.8px;">Cheap electricity powered a wave of middle-class <strong>consumerism</strong> across urban America. Between 1920 and 1929, the share of wired homes jumped from one-third to nearly seventy per cent. Families rushed to buy electric vacuum cleaners, washing machines, toasters, and refrigerators, freeing hours of exhausting domestic chores and driving factory orders higher every year.</p>
+<p class="prose-p" style="font-size: 13.65pt; line-height: 1.71; margin-bottom: 0px;">Two clever sales methods turned cautious savers into eager shoppers. First, modern <strong>advertising</strong> filled glossy magazines, highway billboards, and radio broadcasts with colourful slogans promising happiness and status. Second, <strong>hire purchase</strong> plans—known as "buy now, pay later"—let buyers take home cars and radios for a tiny deposit and monthly instalments, masking growing household debt.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> Why did advertising and hire purchase transform everyday American consumerism?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.87pt;"><strong>2.</strong> Why did advertising and hire purchase transform everyday American consumerism?</div>
           </div>
       </div>
     </div>
+
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 5 (PART II)</span><span class="bridge-text">Stage 3: Republican Policies &amp; the Stock Market Boom · Stage 4: Farmers &amp; Old Industries Left Behind · Stage 5: Deepening Inequalities of Wealth Across America</span></div>
 
     <footer class="ftr">
       <span>The History Revision Hub · Enquiry 01: The 1920s Economic ‘Boom’: Mass Production, Republican Policies &amp; Inequality</span>
@@ -1348,48 +1382,48 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 11px;">
+          <div class="block-section spread-block" style="margin-bottom: 10.3px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">Republican Policies &amp; the Stock Market Boom</span>
+              <span class="block-title" style="font-size: 9.67pt;">Republican Policies &amp; the Stock Market Boom</span>
               <span class="block-date">1921–1929</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.5pt; line-height: 1.56; margin-bottom: 5.9px;">Three successive Republican presidents—Warren Harding, Calvin Coolidge, and Herbert Hoover—backed big business wholeheartedly. Under Coolidge’s motto "the business of America is business", <strong>Republican policies</strong> rested on three pillars. First, <strong>laissez-faire</strong> kept government rules, trade unions, and workplace inspectors weak so owners kept costs low.</p>
-<p class="prose-p" style="font-size: 12.5pt; line-height: 1.56; margin-bottom: 0px;">Second, high <strong>tariffs</strong>—especially the 1922 Fordney-McCumber Tariff—taxed foreign imports heavily, protecting American makers from European competition. Third, sharp <strong>tax cuts</strong> under Treasury Secretary Andrew Mellon left wealthy investors with millions to invest. Flush with spare cash, banks and ordinary clerks poured money into Wall Street shares, driving a speculative <strong>stock market boom</strong> where prices climbed far faster than real factory sales.</p>
+              <p class="prose-p" style="font-size: 12.25pt; line-height: 1.57; margin-bottom: 6.1px;">Three successive Republican presidents—Warren Harding, Calvin Coolidge, and Herbert Hoover—backed big business wholeheartedly. Under Coolidge’s motto "the business of America is business", <strong>Republican policies</strong> rested on three pillars. First, <strong>laissez-faire</strong> kept government rules, trade unions, and workplace inspectors weak so owners kept costs low.</p>
+<p class="prose-p" style="font-size: 12.25pt; line-height: 1.57; margin-bottom: 0px;">Second, high <strong>tariffs</strong>—especially the 1922 Fordney-McCumber Tariff—taxed foreign imports heavily, protecting American makers from European competition. Third, sharp <strong>tax cuts</strong> under Treasury Secretary Andrew Mellon left wealthy investors with millions to invest. Flush with spare cash, banks and ordinary clerks poured money into Wall Street shares, driving a speculative <strong>stock market boom</strong> where prices climbed far faster than real factory sales.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> How did Republican policies encourage industrial growth and the stock market boom?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.48pt;"><strong>3.</strong> How did Republican policies encourage industrial growth and the stock market boom?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 11px;">
+          <div class="block-section spread-block" style="margin-bottom: 10.3px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">Farmers &amp; Old Industries Left Behind</span>
+              <span class="block-title" style="font-size: 9.67pt;">Farmers &amp; Old Industries Left Behind</span>
               <span class="block-date">1920–1929</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.5pt; line-height: 1.56; margin-bottom: 5.9px;">Beneath the glitter of Detroit and New York, nearly half of all Americans saw no share in the boom. Thirty million <strong>farmers</strong> faced devastating hardship after 1920. During the First World War, high crop prices had tempted farmers to borrow heavily for tractors and land. Once European farms recovered and foreign countries retaliated against US tariffs, American wheat and cotton faced crushing <strong>overproduction</strong>.</p>
-<p class="prose-p" style="font-size: 12.5pt; line-height: 1.56; margin-bottom: 0px;">Huge surpluses triggered catastrophic <strong>falling prices</strong>, cutting average farm incomes in half and forcing six hundred thousand rural families off foreclosed land. Meanwhile, workers in <strong>old industries</strong> fared little better. Coal mining slumped as homes switched to oil and electricity; New England textiles bled jobs to synthetic rayon and low-wage southern mills; and railways lost freight to highways.</p>
+              <p class="prose-p" style="font-size: 12.25pt; line-height: 1.57; margin-bottom: 6.1px;">Beneath the glitter of Detroit and New York, nearly half of all Americans saw no share in the boom. Thirty million <strong>farmers</strong> faced devastating hardship after 1920. During the First World War, high crop prices had tempted farmers to borrow heavily for tractors and land. Once European farms recovered and foreign countries retaliated against US tariffs, American wheat and cotton faced crushing <strong>overproduction</strong>.</p>
+<p class="prose-p" style="font-size: 12.25pt; line-height: 1.57; margin-bottom: 0px;">Huge surpluses triggered catastrophic <strong>falling prices</strong>, cutting average farm incomes in half and forcing six hundred thousand rural families off foreclosed land. Meanwhile, workers in <strong>old industries</strong> fared little better. Coal mining slumped as homes switched to oil and electricity; New England textiles bled jobs to synthetic rayon and low-wage southern mills; and railways lost freight to highways.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> Why did farmers and workers in old industries miss out on 1920s prosperity?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.48pt;"><strong>4.</strong> Why did farmers and workers in old industries miss out on 1920s prosperity?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">Deepening Inequalities of Wealth Across America</span>
+              <span class="block-title" style="font-size: 9.67pt;">Deepening Inequalities of Wealth Across America</span>
               <span class="block-date">1920–1929</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.5pt; line-height: 1.56; margin-bottom: 5.9px;">By 1929, uneven prosperity of the boom and glaring <strong>inequalities of wealth</strong> (alongside agricultural problems) split the United States into two separate nations. While corporate profits jumped over sixty per cent, average industrial wages crept up far more slowly. The richest five per cent of Americans pocketed roughly one-third of all national income, whereas forty-two per cent of households earned under $1,500 a year—too little for basic comfort.</p>
-<p class="prose-p" style="font-size: 12.5pt; line-height: 1.56; margin-bottom: 0px;">African American sharecroppers in the South, Black newcomers crowded into northern tenements during the Great Migration, and recent immigrants in steel towns earned the lowest pay and faced constant layoffs. By autumn 1929, factories were turning out more cars and radios than cash-strapped workers could ever afford to buy, leaving the glittering boom resting on fragile credit.</p>
+              <p class="prose-p" style="font-size: 12.25pt; line-height: 1.57; margin-bottom: 6.1px;">By 1929, uneven prosperity of the boom and glaring <strong>inequalities of wealth</strong> (alongside agricultural problems) split the United States into two separate nations. While corporate profits jumped over sixty per cent, average industrial wages crept up far more slowly. The richest five per cent of Americans pocketed roughly one-third of all national income, whereas forty-two per cent of households earned under $1,500 a year—too little for basic comfort.</p>
+<p class="prose-p" style="font-size: 12.25pt; line-height: 1.57; margin-bottom: 0px;">African American sharecroppers in the South, Black newcomers crowded into northern tenements during the Great Migration, and recent immigrants in steel towns earned the lowest pay and faced constant layoffs. By autumn 1929, factories were turning out more cars and radios than cash-strapped workers could ever afford to buy, leaving the glittering boom resting on fragile credit.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> How deep were inequalities of wealth across the United States by 1929?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.48pt;"><strong>5.</strong> How deep were inequalities of wealth across the United States by 1929?</div>
           </div>
       </div>
     </div>
@@ -1450,37 +1484,39 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 12.6px;">
+          <div class="block-section spread-block" style="margin-bottom: 14px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">The Jazz Age, Cinema &amp; ‘Talkies’</span>
+              <span class="block-title" style="font-size: 10.15pt;">The Jazz Age, Cinema &amp; ‘Talkies’</span>
               <span class="block-date">1920–1929</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.9pt; line-height: 1.75; margin-bottom: 12px;">Rising city wages and shorter working hours sparked a vibrant explosion in <strong>popular culture</strong> and commercial <strong>entertainment</strong>. African American musicians migrating north carried <strong>jazz</strong> from New Orleans into Chicago dance halls and New York’s Harlem Renaissance. Trailblazers such as King Oliver, Louis Armstrong, Bessie Smith, and Duke Ellington electrified youth with upbeat rhythms, though segregated clubs often barred Black listeners from white audiences.</p>
-<p class="prose-p" style="font-size: 13.9pt; line-height: 1.75; margin-bottom: 0px;">Simultaneously, Hollywood became the world’s film capital. Weekly <strong>cinema</strong> attendance doubled from fifty million in 1920 to over one hundred million by 1929. Audiences adored silent stars like Charlie Chaplin and Rudolph Valentino. Then Warner Brothers released <em>The Jazz Singer</em> in 1927, launching synchronised sound <strong>talkies</strong> that set national standards in fashion, slang, and romance.</p>
+              <p class="prose-p" style="font-size: 13.6pt; line-height: 1.71; margin-bottom: 12.6px;">Rising city wages and shorter working hours sparked a vibrant explosion in <strong>popular culture</strong> and commercial <strong>entertainment</strong>. African American musicians migrating north carried <strong>jazz</strong> from New Orleans into Chicago dance halls and New York’s Harlem Renaissance. Trailblazers such as King Oliver, Louis Armstrong, Bessie Smith, and Duke Ellington electrified youth with upbeat rhythms, though segregated clubs often barred Black listeners from white audiences.</p>
+<p class="prose-p" style="font-size: 13.6pt; line-height: 1.71; margin-bottom: 0px;">Simultaneously, Hollywood became the world’s film capital. Weekly <strong>cinema</strong> attendance doubled from fifty million in 1920 to over one hundred million by 1929. Audiences adored silent stars like Charlie Chaplin and Rudolph Valentino. Then Warner Brothers released <em>The Jazz Singer</em> in 1927, launching synchronised sound <strong>talkies</strong> that set national standards in fashion, slang, and romance.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> How did jazz and cinema transform popular culture in the 1920s?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.85pt;"><strong>1.</strong> How did jazz and cinema transform popular culture in the 1920s?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">Radio, Spectator Sport &amp; the Motor Car</span>
+              <span class="block-title" style="font-size: 10.15pt;">Radio, Spectator Sport &amp; the Motor Car</span>
               <span class="block-date">1920–1929</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.9pt; line-height: 1.75; margin-bottom: 12px;">Before 1920, scarcely anyone owned a wireless; by 1929, ten million households gathered nightly around a family <strong>radio</strong>. After Pittsburgh’s KDKA aired the first commercial broadcast in 1920, over six hundred stations sprang up, linking into national networks like NBC. Families heard jazz concerts, election speeches, and soap advertisements simultaneously from Maine to California.</p>
-<p class="prose-p" style="font-size: 13.9pt; line-height: 1.75; margin-bottom: 0px;">Radio and cheap newspapers turned professional <strong>sport</strong> into a booming national pastime. Baseball slugger Babe Ruth packed Yankee Stadium while boxing’s Jack Dempsey drew million-dollar gates. Meanwhile, the affordable <strong>motor car</strong> transformed leisure completely: millions escaped strict parental supervision on weekend drives to dance halls, roadside cafés, and suburban beaches.</p>
+              <p class="prose-p" style="font-size: 13.6pt; line-height: 1.71; margin-bottom: 12.6px;">Before 1920, scarcely anyone owned a wireless; by 1929, ten million households gathered nightly around a family <strong>radio</strong>. After Pittsburgh’s KDKA aired the first commercial broadcast in 1920, over six hundred stations sprang up, linking into national networks like NBC. Families heard jazz concerts, election speeches, and soap advertisements simultaneously from Maine to California.</p>
+<p class="prose-p" style="font-size: 13.6pt; line-height: 1.71; margin-bottom: 0px;">Radio and cheap newspapers turned professional <strong>sport</strong> into a booming national pastime. Baseball slugger Babe Ruth packed Yankee Stadium while boxing’s Jack Dempsey drew million-dollar gates. Meanwhile, the affordable <strong>motor car</strong> transformed leisure completely: millions escaped strict parental supervision on weekend drives to dance halls, roadside cafés, and suburban beaches.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> In what ways did radio, sport, and the motor car change leisure habits?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.85pt;"><strong>2.</strong> In what ways did radio, sport, and the motor car change leisure habits?</div>
           </div>
       </div>
     </div>
+
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 7 (PART II)</span><span class="bridge-text">Stage 3: The Vote &amp; New Jobs for Urban Women · Stage 4: ‘Flappers’ &amp; Urban Social Freedom · Stage 5: Urban Freedom vs Rural &amp; Working-Class Reality</span></div>
 
     <footer class="ftr">
       <span>The History Revision Hub · Enquiry 02: Roaring Twenties Popular Culture &amp; the Changing Lives of Women</span>
@@ -1504,48 +1540,48 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 12px;">
+          <div class="block-section spread-block" style="margin-bottom: 11.1px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">The Vote &amp; New Jobs for Urban Women</span>
+              <span class="block-title" style="font-size: 9.78pt;">The Vote &amp; New Jobs for Urban Women</span>
               <span class="block-date">1920–1929</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 6.3px;">In August 1920, the Nineteenth Amendment finally granted American women the right to vote after decades of suffrage campaigning. Alongside legal citizenship came sweeping shifts in employment. Expanding corporate headquarters, banks, and department stores created millions of <strong>new jobs</strong> for women as typists, stenographers, telephone operators, teachers, and retail clerks.</p>
-<p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 0px;">Between 1920 and 1929, the number of employed women rose by a quarter to 10.6 million. Earning their own wages gave young, unmarried city women real financial independence to rent flats and choose partners freely. Yet sharp limits endured: female staff earned far less than men, rarely reached management, and Southern Jim Crow states still blocked Black women from voting.</p>
+              <p class="prose-p" style="font-size: 12.45pt; line-height: 1.59; margin-bottom: 6.6px;">In August 1920, the Nineteenth Amendment finally granted American women the right to vote after decades of suffrage campaigning. Alongside legal citizenship came sweeping shifts in employment. Expanding corporate headquarters, banks, and department stores created millions of <strong>new jobs</strong> for women as typists, stenographers, telephone operators, teachers, and retail clerks.</p>
+<p class="prose-p" style="font-size: 12.45pt; line-height: 1.59; margin-bottom: 0px;">Between 1920 and 1929, the number of employed women rose by a quarter to 10.6 million. Earning their own wages gave young, unmarried city women real financial independence to rent flats and choose partners freely. Yet sharp limits endured: female staff earned far less than men, rarely reached management, and Southern Jim Crow states still blocked Black women from voting.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> What political and employment gains did women make in the 1920s?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.56pt;"><strong>3.</strong> What political and employment gains did women make in the 1920s?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 12px;">
+          <div class="block-section spread-block" style="margin-bottom: 11.1px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">‘Flappers’ &amp; Urban Social Freedom</span>
+              <span class="block-title" style="font-size: 9.78pt;">‘Flappers’ &amp; Urban Social Freedom</span>
               <span class="block-date">1920–1929</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 6.3px;">For young, mostly middle-class city women, the 1920s brought dramatic personal liberation. Nicknamed <strong>‘flappers’</strong>, fashionable young women ditched stiff corsets and floor-length skirts for knee-length dresses, bobbed hair, lipstick, and high heels. Inspired by film stars like Clara Bow, flappers danced the Charleston in crowded jazz clubs and drove out alone without family chaperones.</p>
-<p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 0px;">Flappers openly smoked cigarettes, drank illegal cocktails in speakeasies, and discussed romance freely—pushing the national divorce rate to double its 1914 level by 1929. Yet this bold <strong>urban freedom</strong> sparked fierce backlash. Rural Protestant ministers and groups like the Anti-Flirt League condemned short skirts and jazz dancing as reckless immorality destroying American family life.</p>
+              <p class="prose-p" style="font-size: 12.45pt; line-height: 1.59; margin-bottom: 6.6px;">For young, mostly middle-class city women, the 1920s brought dramatic personal liberation. Nicknamed <strong>‘flappers’</strong>, fashionable young women ditched stiff corsets and floor-length skirts for knee-length dresses, bobbed hair, lipstick, and high heels. Inspired by film stars like Clara Bow, flappers danced the Charleston in crowded jazz clubs and drove out alone without family chaperones.</p>
+<p class="prose-p" style="font-size: 12.45pt; line-height: 1.59; margin-bottom: 0px;">Flappers openly smoked cigarettes, drank illegal cocktails in speakeasies, and discussed romance freely—pushing the national divorce rate to double its 1914 level by 1929. Yet this bold <strong>urban freedom</strong> sparked fierce backlash. Rural Protestant ministers and groups like the Anti-Flirt League condemned short skirts and jazz dancing as reckless immorality destroying American family life.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> How did ‘flappers’ challenge traditional expectations of women in cities?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.56pt;"><strong>4.</strong> How did ‘flappers’ challenge traditional expectations of women in cities?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">Urban Freedom vs Rural &amp; Working-Class Reality</span>
+              <span class="block-title" style="font-size: 9.78pt;">Urban Freedom vs Rural &amp; Working-Class Reality</span>
               <span class="block-date">1920–1929</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 6.3px;">Looking closely at everyday evidence reveals a sharp <strong>contrast</strong> between glossy magazine <strong>urban freedom</strong> and <strong>rural or working-class reality</strong>. Flapper fashion required spare cash, leisure hours, and city anonymity. Across America’s vast countryside, eighty-five per cent of farmsteads still had no electricity or indoor plumbing in 1929, leaving farm wives hauling well water and scrubbing laundry over wood stoves.</p>
-<p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 0px;">Working-class immigrant mothers in eastern tenements and African American women in both North and South faced equally hard lives. Forced into exhausting textile mills, sweatshops, or white families’ kitchens for low wages, they lacked time or money for jazz clubs. Consequently, most married women remained defined primarily as dutiful homemakers.</p>
+              <p class="prose-p" style="font-size: 12.45pt; line-height: 1.59; margin-bottom: 6.6px;">Looking closely at everyday evidence reveals a sharp <strong>contrast</strong> between glossy magazine <strong>urban freedom</strong> and <strong>rural or working-class reality</strong>. Flapper fashion required spare cash, leisure hours, and city anonymity. Across America’s vast countryside, eighty-five per cent of farmsteads still had no electricity or indoor plumbing in 1929, leaving farm wives hauling well water and scrubbing laundry over wood stoves.</p>
+<p class="prose-p" style="font-size: 12.45pt; line-height: 1.59; margin-bottom: 0px;">Working-class immigrant mothers in eastern tenements and African American women in both North and South faced equally hard lives. Forced into exhausting textile mills, sweatshops, or white families’ kitchens for low wages, they lacked time or money for jazz clubs. Consequently, most married women remained defined primarily as dutiful homemakers.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> Why did rural and working-class women experience far less freedom than ‘flappers’?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.56pt;"><strong>5.</strong> Why did rural and working-class women experience far less freedom than ‘flappers’?</div>
           </div>
       </div>
     </div>
@@ -1606,37 +1642,39 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13px;">
+          <div class="block-section spread-block" style="margin-bottom: 14.7px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">The 18th Amendment, Volstead Act &amp; Reasons for Prohibition</span>
+              <span class="block-title" style="font-size: 10.24pt;">The 18th Amendment, Volstead Act &amp; Reasons for Prohibition</span>
               <span class="block-date">1920</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.05pt; line-height: 1.76; margin-bottom: 12.5px;">In January 1920, the United States launched a sweeping social experiment called <strong>Prohibition</strong>. Under the <strong>18th Amendment</strong> and its enforcement law, the <strong>Volstead Act</strong>, making, selling, or transporting any drink containing over 0.5 per cent alcohol became illegal. Supporters hailed this ban—nicknamed the "Noble Experiment"—as a triumph for clean living.</p>
-<p class="prose-p" style="font-size: 14.05pt; line-height: 1.76; margin-bottom: 0px;">Three powerful motives drove the ban. First, <strong>moral</strong> reformers and women’s temperance groups blamed saloons for domestic violence, missed factory shifts, and wasted family pay. Second, rural <strong>religious</strong> campaigners in the Anti-Saloon League saw drinking as sinful immigrant city vice. Third, <strong>wartime</strong> patriotism during 1917–18 branded German-American brewers like Pabst and Busch unpatriotic while arguing grain was needed for Allied soldiers’ bread.</p>
+              <p class="prose-p" style="font-size: 13.8pt; line-height: 1.73; margin-bottom: 13.3px;">In January 1920, the United States launched a sweeping social experiment called <strong>Prohibition</strong>. Under the <strong>18th Amendment</strong> and its enforcement law, the <strong>Volstead Act</strong>, making, selling, or transporting any drink containing over 0.5 per cent alcohol became illegal. Supporters hailed this ban—nicknamed the "Noble Experiment"—as a triumph for clean living.</p>
+<p class="prose-p" style="font-size: 13.8pt; line-height: 1.73; margin-bottom: 0px;">Three powerful motives drove the ban. First, <strong>moral</strong> reformers and women’s temperance groups blamed saloons for domestic violence, missed factory shifts, and wasted family pay. Second, rural <strong>religious</strong> campaigners in the Anti-Saloon League saw drinking as sinful immigrant city vice. Third, <strong>wartime</strong> patriotism during 1917–18 branded German-American brewers like Pabst and Busch unpatriotic while arguing grain was needed for Allied soldiers’ bread.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> Why did moral reformers win Prohibition in January 1920?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.92pt;"><strong>1.</strong> Why did moral reformers win Prohibition in January 1920?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">Speakeasies, Bootleggers &amp; Homemade Moonshine</span>
+              <span class="block-title" style="font-size: 10.24pt;">Speakeasies, Bootleggers &amp; Homemade Moonshine</span>
               <span class="block-date">1920–1929</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.05pt; line-height: 1.76; margin-bottom: 12.5px;">Far from drying up thirst, Prohibition drove drinking underground. Millions of city dwellers ignored a law they never wanted, slipping into secret bars called <strong>speakeasies</strong> via whispered passwords. New York City alone boasted thirty-two thousand speakeasies—twice as many legal saloons as before 1920—while respectable jazz clubs and politicians drank openly behind locked doors.</p>
-<p class="prose-p" style="font-size: 14.05pt; line-height: 1.76; margin-bottom: 0px;">Supplying that colossal demand made <strong>bootleggers</strong> fabulously rich. Fast "rum-runner" boats dodged Coast Guard patrols from Canada and the Caribbean, while modified cars hauled Canadian whisky down back roads. Poorer drinkers brewed foul homemade "moonshine" in bathtubs and woodland stills—poisonous batches containing wood alcohol killed thousands or blinded drinkers nationwide.</p>
+              <p class="prose-p" style="font-size: 13.8pt; line-height: 1.73; margin-bottom: 13.3px;">Far from drying up thirst, Prohibition drove drinking underground. Millions of city dwellers ignored a law they never wanted, slipping into secret bars called <strong>speakeasies</strong> via whispered passwords. New York City alone boasted thirty-two thousand speakeasies—twice as many legal saloons as before 1920—while respectable jazz clubs and politicians drank openly behind locked doors.</p>
+<p class="prose-p" style="font-size: 13.8pt; line-height: 1.73; margin-bottom: 0px;">Supplying that colossal demand made <strong>bootleggers</strong> fabulously rich. Fast "rum-runner" boats dodged Coast Guard patrols from Canada and the Caribbean, while modified cars hauled Canadian whisky down back roads. Poorer drinkers brewed foul homemade "moonshine" in bathtubs and woodland stills—poisonous batches containing wood alcohol killed thousands or blinded drinkers nationwide.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How did speakeasies and bootleggers keep illegal alcohol flowing across America?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.92pt;"><strong>2.</strong> How did speakeasies and bootleggers keep illegal alcohol flowing across America?</div>
           </div>
       </div>
     </div>
+
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 9 (PART II)</span><span class="bridge-text">Stage 3: Weak Enforcement &amp; Widespread Police Corruption · Stage 4: Al Capone, Gangsterism &amp; the St Valentine’s Day Massacre · Stage 5: Why Prohibition Failed &amp; the 21st Amendment</span></div>
 
     <footer class="ftr">
       <span>The History Revision Hub · Enquiry 03: Prohibition, Speakeasies &amp; Organised Crime: Why the ‘Noble Experiment’ Failed</span>
@@ -1660,48 +1698,48 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 13px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">Weak Enforcement &amp; Widespread Police Corruption</span>
+              <span class="block-title" style="font-size: 10.02pt;">Weak Enforcement &amp; Widespread Police Corruption</span>
               <span class="block-date">1920–1929</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Enforcing Prohibition proved impossible from day one. Congress handed the task to barely fifteen hundred—later three thousand—underpaid federal agents to guard nearly nineteen thousand miles of coastlines and borders. Even honest officers like New York’s famous duo "Izzy and Moe" could shut down only a fraction of the illegal breweries operating nightly.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Worse still, staggering liquor profits poisoned law enforcement through deep <strong>corruption</strong>. Bootleggers paid local police captains, judges, and city politicians huge weekly bribes to tip off raids and drop charges. Roughly one in twelve federal agents was dismissed for taking bribes, while Chicago Mayor "Big Bill" Thompson openly took gangster money and promised to keep the city "wide open".</p>
+              <p class="prose-p" style="font-size: 12.9pt; line-height: 1.63; margin-bottom: 7.6px;">Enforcing Prohibition proved impossible from day one. Congress handed the task to barely fifteen hundred—later three thousand—underpaid federal agents to guard nearly nineteen thousand miles of coastlines and borders. Even honest officers like New York’s famous duo "Izzy and Moe" could shut down only a fraction of the illegal breweries operating nightly.</p>
+<p class="prose-p" style="font-size: 12.9pt; line-height: 1.63; margin-bottom: 0px;">Worse still, staggering liquor profits poisoned law enforcement through deep <strong>corruption</strong>. Bootleggers paid local police captains, judges, and city politicians huge weekly bribes to tip off raids and drop charges. Roughly one in twelve federal agents was dismissed for taking bribes, while Chicago Mayor "Big Bill" Thompson openly took gangster money and promised to keep the city "wide open".</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> Why were federal agents and local police unable to stop illegal alcohol?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.75pt;"><strong>3.</strong> Why were federal agents and local police unable to stop illegal alcohol?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 13px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">Al Capone, Gangsterism &amp; the St Valentine’s Day Massacre</span>
+              <span class="block-title" style="font-size: 10.02pt;">Al Capone, Gangsterism &amp; the St Valentine’s Day Massacre</span>
               <span class="block-date">1925–1931</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Organised crime quickly seized control of the illegal alcohol trade, turning gang leaders into wealthy urban celebrities. The most notorious boss was Chicago’s <strong>Al Capone</strong>, whose ruthless gang earned roughly sixty million dollars a year from speakeasies, gambling, and protection rackets. Capone defended his empire with a private army of bodyguards, bribed mayors, and intimidated witnesses.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Rival gangs fought bloody turf wars for bootlegging territory using armoured limousines and submachine guns, killing over four hundred gangsters in Chicago alone. Violence climaxed on 14 February 1929 in the <strong>St Valentine’s Day Massacre</strong>. Disguised partly in police uniforms, Capone’s gunmen lined seven rivals from "Bugs" Moran’s gang against a garage wall and shot them dead.</p>
+              <p class="prose-p" style="font-size: 12.9pt; line-height: 1.63; margin-bottom: 7.6px;">Organised crime quickly seized control of the illegal alcohol trade, turning gang leaders into wealthy urban celebrities. The most notorious boss was Chicago’s <strong>Al Capone</strong>, whose ruthless gang earned roughly sixty million dollars a year from speakeasies, gambling, and protection rackets. Capone defended his empire with a private army of bodyguards, bribed mayors, and intimidated witnesses.</p>
+<p class="prose-p" style="font-size: 12.9pt; line-height: 1.63; margin-bottom: 0px;">Rival gangs fought bloody turf wars for bootlegging territory using armoured limousines and submachine guns, killing over four hundred gangsters in Chicago alone. Violence climaxed on 14 February 1929 in the <strong>St Valentine’s Day Massacre</strong>. Disguised partly in police uniforms, Capone’s gunmen lined seven rivals from "Bugs" Moran’s gang against a garage wall and shot them dead.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> How did Al Capone build his criminal empire and shock America in 1929?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.75pt;"><strong>4.</strong> How did Al Capone build his criminal empire and shock America in 1929?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">Why Prohibition Failed &amp; the 21st Amendment</span>
+              <span class="block-title" style="font-size: 10.02pt;">Why Prohibition Failed &amp; the 21st Amendment</span>
               <span class="block-date">1933</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Shocked by the 1929 massacre, federal investigators finally bypassed bribed Chicago courts by targeting Capone’s unpaid income taxes. In 1931, a clean jury convicted Capone of tax evasion and sentenced him to eleven years in prison. Yet jailing one boss could not rescue a discredited law that millions broke daily.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">By 1932, the Great Depression sealed <strong>why Prohibition failed</strong> politically. Legalising alcohol offered a clear double lifeline: reviving thousands of brewery and farming jobs while raising desperately needed federal tax revenues instead of handing fortunes to gangsters. In December 1933, President Franklin Roosevelt’s backing helped ratify the <strong>21st Amendment</strong>, permanently repealing Prohibition.</p>
+              <p class="prose-p" style="font-size: 12.9pt; line-height: 1.63; margin-bottom: 7.6px;">Shocked by the 1929 massacre, federal investigators finally bypassed bribed Chicago courts by targeting Capone’s unpaid income taxes. In 1931, a clean jury convicted Capone of tax evasion and sentenced him to eleven years in prison. Yet jailing one boss could not rescue a discredited law that millions broke daily.</p>
+<p class="prose-p" style="font-size: 12.9pt; line-height: 1.63; margin-bottom: 0px;">By 1932, the Great Depression sealed <strong>why Prohibition failed</strong> politically. Legalising alcohol offered a clear double lifeline: reviving thousands of brewery and farming jobs while raising desperately needed federal tax revenues instead of handing fortunes to gangsters. In December 1933, President Franklin Roosevelt’s backing helped ratify the <strong>21st Amendment</strong>, permanently repealing Prohibition.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> Why did Prohibition fail and get repealed by the 21st Amendment in 1933?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.75pt;"><strong>5.</strong> Why did Prohibition fail and get repealed by the 21st Amendment in 1933?</div>
           </div>
       </div>
     </div>
@@ -1762,37 +1800,39 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.2px;">
+          <div class="block-section spread-block" style="margin-bottom: 15.1px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">The Red Scare &amp; Palmer Raids</span>
+              <span class="block-title" style="font-size: 10.29pt;">The Red Scare &amp; Palmer Raids</span>
               <span class="block-date">1920–1921</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.1pt; line-height: 1.77; margin-bottom: 12.7px;">Although America boasted of its "Open Door" to newcomers, fears of foreign radicals boiled over in 1919 into the <strong>Red Scare</strong>. Following Russia’s 1917 Communist Revolution, four million American workers struck for better postwar pay. Meanwhile, anarchist parcel bombs exploded outside officials’ homes, including the house of Attorney General A. Mitchell Palmer.</p>
-<p class="prose-p" style="font-size: 14.1pt; line-height: 1.77; margin-bottom: 0px;">Conservative newspapers instantly blamed eastern and southern European immigrants for spreading Bolshevism. Between November 1919 and January 1920, federal agents launched the Palmer Raids across thirty cities, smashing union offices and arresting six thousand suspected communists without search warrants. Over five hundred foreign-born detainees were deported aboard the ship <em>Buford</em>—though most proved innocent of any plot.</p>
+              <p class="prose-p" style="font-size: 13.9pt; line-height: 1.74; margin-bottom: 13.6px;">Although America boasted of its "Open Door" to newcomers, fears of foreign radicals boiled over in 1919 into the <strong>Red Scare</strong>. Following Russia’s 1917 Communist Revolution, four million American workers struck for better postwar pay. Meanwhile, anarchist parcel bombs exploded outside officials’ homes, including the house of Attorney General A. Mitchell Palmer.</p>
+<p class="prose-p" style="font-size: 13.9pt; line-height: 1.74; margin-bottom: 0px;">Conservative newspapers instantly blamed eastern and southern European immigrants for spreading Bolshevism. Between November 1919 and January 1920, federal agents launched the Palmer Raids across thirty cities, smashing union offices and arresting six thousand suspected communists without search warrants. Over five hundred foreign-born detainees were deported aboard the ship <em>Buford</em>—though most proved innocent of any plot.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> What sparked the 1919–1920 Red Scare and how did authorities respond?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.96pt;"><strong>1.</strong> What sparked the 1919–1920 Red Scare and how did authorities respond?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">Closing the Door: 1921 &amp; 1924 Immigration Restrictions</span>
+              <span class="block-title" style="font-size: 10.29pt;">Closing the Door: 1921 &amp; 1924 Immigration Restrictions</span>
               <span class="block-date">1921–1924</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.1pt; line-height: 1.77; margin-bottom: 12.7px;">Anti-immigrant hostility quickly hardened into permanent law. Many White Anglo-Saxon Protestant (WASP) Americans feared that millions of Catholic and Jewish newcomers from Italy, Poland, and Russia threatened traditional jobs, wages, and small-town values. Congress responded with tough <strong>immigration restrictions</strong> ending centuries of open entry.</p>
-<p class="prose-p" style="font-size: 14.1pt; line-height: 1.77; margin-bottom: 0px;">The <strong>Emergency Quota Act 1921</strong> capped total arrivals at 357,000 a year, limiting each nationality to three per cent of its 1910 US population. Three years later, the harsher <strong>National Origins Act 1924</strong> lowered that ceiling to two per cent of the older 1890 census. This deliberately starved Italy, Poland, and Russia of visas while granting Britain and Germany generous quotas and banning Asian entry outright.</p>
+              <p class="prose-p" style="font-size: 13.9pt; line-height: 1.74; margin-bottom: 13.6px;">Anti-immigrant hostility quickly hardened into permanent law. Many White Anglo-Saxon Protestant (WASP) Americans feared that millions of Catholic and Jewish newcomers from Italy, Poland, and Russia threatened traditional jobs, wages, and small-town values. Congress responded with tough <strong>immigration restrictions</strong> ending centuries of open entry.</p>
+<p class="prose-p" style="font-size: 13.9pt; line-height: 1.74; margin-bottom: 0px;">The <strong>Emergency Quota Act 1921</strong> capped total arrivals at 357,000 a year, limiting each nationality to three per cent of its 1910 US population. Three years later, the harsher <strong>National Origins Act 1924</strong> lowered that ceiling to two per cent of the older 1890 census. This deliberately starved Italy, Poland, and Russia of visas while granting Britain and Germany generous quotas and banning Asian entry outright.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How did 1921 and 1924 immigration restrictions cut visas for Italy and Poland?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.96pt;"><strong>2.</strong> How did 1921 and 1924 immigration restrictions cut visas for Italy and Poland?</div>
           </div>
       </div>
     </div>
+
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 11 (PART II)</span><span class="bridge-text">Stage 3: The Trial of Sacco and Vanzetti · Stage 4: Jim Crow Laws, Segregation, Lynching &amp; Great Migration · Stage 5: Revival of the Ku Klux Klan</span></div>
 
     <footer class="ftr">
       <span>The History Revision Hub · Enquiry 04: A Divided Society: Immigration Restrictions, the Red Scare, Jim Crow &amp; the Ku Klux Klan</span>
@@ -1816,48 +1856,48 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 10.8px;">
+          <div class="block-section spread-block" style="margin-bottom: 10.5px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">The Trial of Sacco and Vanzetti</span>
+              <span class="block-title" style="font-size: 9.7pt;">The Trial of Sacco and Vanzetti</span>
               <span class="block-date">1920–1927</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.45pt; line-height: 1.55; margin-bottom: 5.8px;">Nothing exposed American intolerance more starkly than the case of <strong>Sacco and Vanzetti</strong>. In April 1920, armed robbers murdered two factory paymasters in South Braintree, Massachusetts. Police soon arrested two Italian-born anarchists—shoemaker Nicola Sacco and fishmonger Bartolomeo Vanzetti—who carried pistols and feared arrest in the Palmer Raids.</p>
-<p class="prose-p" style="font-size: 12.45pt; line-height: 1.55; margin-bottom: 0px;">At their 1921 trial, the prosecution’s evidence proved shaky: eyewitnesses disagreed and ballistics tests failed to match Sacco’s gun, while Vanzetti produced strong alibis. Yet Judge Webster Thayer openly mocked the defendants’ foreign accents and radical beliefs. Despite global protests and another criminal’s confession, Sacco and Vanzetti were executed in the electric chair in August 1927.</p>
+              <p class="prose-p" style="font-size: 12.3pt; line-height: 1.57; margin-bottom: 6.3px;">Nothing exposed American intolerance more starkly than the case of <strong>Sacco and Vanzetti</strong>. In April 1920, armed robbers murdered two factory paymasters in South Braintree, Massachusetts. Police soon arrested two Italian-born anarchists—shoemaker Nicola Sacco and fishmonger Bartolomeo Vanzetti—who carried pistols and feared arrest in the Palmer Raids.</p>
+<p class="prose-p" style="font-size: 12.3pt; line-height: 1.57; margin-bottom: 0px;">At their 1921 trial, the prosecution’s evidence proved shaky: eyewitnesses disagreed and ballistics tests failed to match Sacco’s gun, while Vanzetti produced strong alibis. Yet Judge Webster Thayer openly mocked the defendants’ foreign accents and radical beliefs. Despite global protests and another criminal’s confession, Sacco and Vanzetti were executed in the electric chair in August 1927.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> Why did the trial and execution of Sacco and Vanzetti divide public opinion?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.5pt;"><strong>3.</strong> Why did the trial and execution of Sacco and Vanzetti divide public opinion?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 10.8px;">
+          <div class="block-section spread-block" style="margin-bottom: 10.5px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">Jim Crow Laws, Segregation, Lynching &amp; Great Migration</span>
+              <span class="block-title" style="font-size: 9.7pt;">Jim Crow Laws, Segregation, Lynching &amp; Great Migration</span>
               <span class="block-date">1920–1929</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.45pt; line-height: 1.55; margin-bottom: 5.8px;">Severe <strong>racial tension</strong> scarred every region of 1920s America. Across southern states, harsh <strong>Jim Crow laws</strong> enforced rigid <strong>segregation</strong> across schools, hospitals, buses, and graveyards, keeping Black facilities chronically underfunded. Poll taxes and rigged literacy tests blocked most African Americans from voting, while all-white juries denied them justice.</p>
-<p class="prose-p" style="font-size: 12.45pt; line-height: 1.55; margin-bottom: 0px;">Worse still, white supremacist mobs murdered over four hundred Black men and women through public <strong>lynching</strong> during the 1920s, yet Congress blocked federal anti-lynching bills. Seeking safety, fair schools, and industrial wages, more than 1.5 million African Americans moved north between 1916 and 1930 in the <strong>Great Migration</strong>. Over in New York’s Harlem, Black writers and musicians sparked the <strong>Harlem Renaissance</strong>, though Black families still faced cramped segregated housing and 1919 race riots.</p>
+              <p class="prose-p" style="font-size: 12.3pt; line-height: 1.57; margin-bottom: 6.3px;">Severe <strong>racial tension</strong> scarred every region of 1920s America. Across southern states, harsh <strong>Jim Crow laws</strong> enforced rigid <strong>segregation</strong> across schools, hospitals, buses, and graveyards, keeping Black facilities chronically underfunded. Poll taxes and rigged literacy tests blocked most African Americans from voting, while all-white juries denied them justice.</p>
+<p class="prose-p" style="font-size: 12.3pt; line-height: 1.57; margin-bottom: 0px;">Worse still, white supremacist mobs murdered over four hundred Black men and women through public <strong>lynching</strong> during the 1920s, yet Congress blocked federal anti-lynching bills. Seeking safety, fair schools, and industrial wages, more than 1.5 million African Americans moved north between 1916 and 1930 in the <strong>Great Migration</strong>. Over in New York’s Harlem, Black writers and musicians sparked the <strong>Harlem Renaissance</strong>, though Black families still faced cramped segregated housing and 1919 race riots.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> How did Jim Crow laws and racial violence harm African Americans?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.5pt;"><strong>4.</strong> How did Jim Crow laws and racial violence harm African Americans?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">Revival of the Ku Klux Klan</span>
+              <span class="block-title" style="font-size: 9.7pt;">Revival of the Ku Klux Klan</span>
               <span class="block-date">1920–1929</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.45pt; line-height: 1.55; margin-bottom: 5.8px;">Out of rural fear and postwar intolerance came the dramatic revival of the <strong>Ku Klux Klan</strong> (KKK). Reborn in Georgia in 1915 after the racist film <em>The Birth of a Nation</em>, the second Klan exploded after 1920 to nearly five million members. It spread far beyond the South into Indiana, Ohio, and Oregon. Defending "100% American" Protestant supremacy, hooded Klansmen terrorised African Americans alongside Catholics, Jews, and recent immigrants.</p>
-<p class="prose-p" style="font-size: 12.45pt; line-height: 1.55; margin-bottom: 0px;">Klan members burned fiery crosses, boycotted Jewish shops, lynched Black citizens, and helped elect state governors and judges, marching thirty thousand strong through Washington in 1925. Yet greed and hypocrisy soon shattered their support. After Indiana Grand Dragon David Stephenson was convicted of brutally assaulting and murdering a young woman in 1925, millions abandoned the Klan in disgust.</p>
+              <p class="prose-p" style="font-size: 12.3pt; line-height: 1.57; margin-bottom: 6.3px;">Out of rural fear and postwar intolerance came the dramatic revival of the <strong>Ku Klux Klan</strong> (KKK). Reborn in Georgia in 1915 after the racist film <em>The Birth of a Nation</em>, the second Klan exploded after 1920 to nearly five million members. It spread far beyond the South into Indiana, Ohio, and Oregon. Defending "100% American" Protestant supremacy, hooded Klansmen terrorised African Americans alongside Catholics, Jews, and recent immigrants.</p>
+<p class="prose-p" style="font-size: 12.3pt; line-height: 1.57; margin-bottom: 0px;">Klan members burned fiery crosses, boycotted Jewish shops, lynched Black citizens, and helped elect state governors and judges, marching thirty thousand strong through Washington in 1925. Yet greed and hypocrisy soon shattered their support. After Indiana Grand Dragon David Stephenson was convicted of brutally assaulting and murdering a young woman in 1925, millions abandoned the Klan in disgust.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> Why did the Ku Klux Klan grow to millions—and why did it decline?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.5pt;"><strong>5.</strong> Why did the Ku Klux Klan grow to millions—and why did it decline?</div>
           </div>
       </div>
     </div>
@@ -1886,45 +1926,45 @@
         <b>Classroom &amp; Homework Retrieval Protocol:</b> Test your partner aloud or write full-sentence answers in your exercise book using the page references shown. Zero answers are printed so this classroom textbook remains reusable all year.
       </div>
 
-      <div class="quiz-grid " style="gap: 10.6px;">
+      <div class="quiz-grid " style="gap: 10.3px;">
         
-        <div class="quiz-card" style="padding: 11.4px 12px;">
+        <div class="quiz-card" style="padding: 11.1px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.68pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: The 1920s Economic ‘Boom’: Mass Production, Republican Policies &amp; Inequality</span>
+            <span class="quiz-card-tt" style="font-size: 9.62pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: The 1920s Economic ‘Boom’: Mass Production, Republican Policies &amp; Inequality</span>
             <span class="quiz-card-loc">pp. 4–5</span>
           </div>
-          <ol class="quiz-ol" start="1" style="font-size: 11.4pt; line-height: 1.49;">
-            <li style="margin-bottom: 5.1px;">By how much did Henry Ford’s moving assembly line reduce the price of a Model T by 1925?</li><li style="margin-bottom: 5.1px;">Approximately how many motor cars were registered on American roads by 1929?</li><li style="margin-bottom: 5.1px;">Which supplier industries expanded rapidly to serve the 1920s motor industry?</li><li style="margin-bottom: 5.1px;">Where were Henry Ford’s giant Highland Park and River Rouge car plants located?</li><li style="margin-bottom: 0px;">What did "hire purchase" allow 1920s American shoppers to do?</li>
+          <ol class="quiz-ol" start="1" style="font-size: 11.25pt; line-height: 1.48;">
+            <li style="margin-bottom: 4.9px;">By how much did Henry Ford’s moving assembly line reduce the price of a Model T by 1925?</li><li style="margin-bottom: 4.9px;">Approximately how many motor cars were registered on American roads by 1929?</li><li style="margin-bottom: 4.9px;">Which supplier industries expanded rapidly to serve the 1920s motor industry?</li><li style="margin-bottom: 4.9px;">How did mass production and new sales methods combine to drive 1920s urban consumerism?</li><li style="margin-bottom: 0px;">What did "hire purchase" allow 1920s American shoppers to do?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 11.4px 12px;">
+        <div class="quiz-card" style="padding: 11.1px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.68pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: Roaring Twenties Popular Culture &amp; the Changing Lives of Women</span>
+            <span class="quiz-card-tt" style="font-size: 9.62pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: Roaring Twenties Popular Culture &amp; the Changing Lives of Women</span>
             <span class="quiz-card-loc">pp. 6–7</span>
           </div>
-          <ol class="quiz-ol" start="6" style="font-size: 11.4pt; line-height: 1.49;">
-            <li style="margin-bottom: 5.1px;">From which American city did jazz music originate before spreading north in the 1920s?</li><li style="margin-bottom: 5.1px;">Which 1927 Hollywood film introduced synchronised spoken dialogue and launched the era of "talkies"?</li><li style="margin-bottom: 5.1px;">Roughly how many cinema tickets were Americans buying every week by 1929?</li><li style="margin-bottom: 5.1px;">Which famous New York neighbourhood became the centre of Black arts, literature, and jazz in the 1920s?</li><li style="margin-bottom: 0px;">Approximately how many American households owned a radio set by 1929?</li>
+          <ol class="quiz-ol" start="6" style="font-size: 11.25pt; line-height: 1.48;">
+            <li style="margin-bottom: 4.9px;">From which American city did jazz music originate before spreading north in the 1920s?</li><li style="margin-bottom: 4.9px;">Which 1927 Hollywood film introduced synchronised spoken dialogue and launched the era of "talkies"?</li><li style="margin-bottom: 4.9px;">Roughly how many cinema tickets were Americans buying every week by 1929?</li><li style="margin-bottom: 4.9px;">Which famous New York neighbourhood became the centre of Black arts, literature, and jazz in the 1920s?</li><li style="margin-bottom: 0px;">Approximately how many American households owned a radio set by 1929?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 11.4px 12px;">
+        <div class="quiz-card" style="padding: 11.1px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.68pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: Prohibition, Speakeasies &amp; Organised Crime: Why the ‘Noble Experiment’ Failed</span>
+            <span class="quiz-card-tt" style="font-size: 9.62pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: Prohibition, Speakeasies &amp; Organised Crime: Why the ‘Noble Experiment’ Failed</span>
             <span class="quiz-card-loc">pp. 8–9</span>
           </div>
-          <ol class="quiz-ol" start="11" style="font-size: 11.4pt; line-height: 1.49;">
-            <li style="margin-bottom: 5.1px;">Which constitutional amendment banned the manufacture, sale, and transport of alcohol in January 1920?</li><li style="margin-bottom: 5.1px;">What was the name of the 1919 law that defined intoxicating liquor as any drink above 0.5% alcohol?</li><li style="margin-bottom: 5.1px;">Which wartime feeling helped Prohibitionists win support in 1917–1918?</li><li style="margin-bottom: 5.1px;">Which lobbying organisation led Protestant rural church campaigns for Prohibition?</li><li style="margin-bottom: 0px;">What were the secret, unlicensed bars that thrived across 1920s cities called?</li>
+          <ol class="quiz-ol" start="11" style="font-size: 11.25pt; line-height: 1.48;">
+            <li style="margin-bottom: 4.9px;">Which constitutional amendment banned the manufacture, sale, and transport of alcohol in January 1920?</li><li style="margin-bottom: 4.9px;">What was the name of the 1919 law that defined intoxicating liquor as any drink above 0.5% alcohol?</li><li style="margin-bottom: 4.9px;">Which wartime feeling helped Prohibitionists win support in 1917–1918?</li><li style="margin-bottom: 4.9px;">Which lobbying organisation led Protestant rural church campaigns for Prohibition?</li><li style="margin-bottom: 0px;">What were the secret, unlicensed bars that thrived across 1920s cities called?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 11.4px 12px;">
+        <div class="quiz-card" style="padding: 11.1px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.68pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: A Divided Society: Immigration Restrictions, the Red Scare, Jim Crow &amp; the Ku Klux Klan</span>
+            <span class="quiz-card-tt" style="font-size: 9.62pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: A Divided Society: Immigration Restrictions, the Red Scare, Jim Crow &amp; the Ku Klux Klan</span>
             <span class="quiz-card-loc">pp. 10–11</span>
           </div>
-          <ol class="quiz-ol" start="16" style="font-size: 11.4pt; line-height: 1.49;">
-            <li style="margin-bottom: 5.1px;">Which overseas event triggered fear of communist revolution during America’s 1919–20 Red Scare?</li><li style="margin-bottom: 5.1px;">Who led the 1919–1920 federal raids arresting around 6,000 suspected radicals without warrants?</li><li style="margin-bottom: 5.1px;">Roughly how many American workers took part in postwar strikes during 1919?</li><li style="margin-bottom: 5.1px;">What happened to over five hundred detainees arrested in the 1919–1920 Palmer Raids?</li><li style="margin-bottom: 0px;">How did the Emergency Quota Act of 1921 limit European immigration?</li>
+          <ol class="quiz-ol" start="16" style="font-size: 11.25pt; line-height: 1.48;">
+            <li style="margin-bottom: 4.9px;">Which overseas event triggered fear of communist revolution during America’s 1919–20 Red Scare?</li><li style="margin-bottom: 4.9px;">Who led the 1919–1920 federal raids arresting around 6,000 suspected radicals without warrants?</li><li style="margin-bottom: 4.9px;">How did postwar radical fears between 1919 and 1924 reshape American immigration policy?</li><li style="margin-bottom: 4.9px;">What happened to over five hundred detainees arrested in the 1919–1920 Palmer Raids?</li><li style="margin-bottom: 0px;">How did the Emergency Quota Act of 1921 limit European immigration?</li>
           </ol>
         </div>
       </div>

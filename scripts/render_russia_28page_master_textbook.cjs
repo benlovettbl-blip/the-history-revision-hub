@@ -1027,6 +1027,23 @@ function buildRussiaTextbookHtml() {
     }
 
     function autoFitSpreadTypography() {
+      const measureLeafBottom = (root) => {
+        let maxB = 0;
+        const leaves = root.querySelectorAll('p, h2, h3, h4, .block-header, .sec-head, .block-hdr, li');
+        for (const el of leaves) {
+          for (const r of el.getClientRects()) {
+            if (r.width > 0 && r.height > 0 && r.bottom > maxB) maxB = r.bottom;
+          }
+        }
+        if (maxB === 0) {
+          for (const el of root.children) {
+            const b = el.getBoundingClientRect().bottom;
+            if (b > maxB) maxB = b;
+          }
+        }
+        return maxB || root.getBoundingClientRect().bottom;
+      };
+
       document.querySelectorAll('.textbook-page').forEach(page => {
         const pageNum = parseInt(page.getAttribute('data-page'), 10);
         if (pageNum < 4 || pageNum > 27) return;
@@ -1034,60 +1051,134 @@ function buildRussiaTextbookHtml() {
         if (!prose) return;
         const paragraphs = Array.from(page.querySelectorAll('.prose-p'));
         const blocks = Array.from(page.querySelectorAll('.narrative-block'));
+        const headers = Array.from(page.querySelectorAll('.block-header, .sec-head'));
         if (!paragraphs.length) return;
         const footer = page.querySelector('.page-running-footer');
         const footerTop = footer ? footer.getBoundingClientRect().top : page.clientHeight - 30;
 
-        let currentFs = 11.5;
-        let currentMb = 5.5;
-        let iterations = 0;
+        const headerBanner = page.querySelector('.enquiry-title-banner, .recto-header-banner');
+        prose.style.paddingLeft = '';
+        prose.style.paddingRight = '';
+        prose.style.paddingTop = '';
+        prose.style.columnGap = '';
+        if (headerBanner) headerBanner.style.marginBottom = '';
 
-        const applySpread = (fs, mb) => {
-          const lh = Math.max(1.48, 1.58 - (11.5 - fs) * 0.04).toFixed(2);
+        const applySpread = (st) => {
           paragraphs.forEach(p => {
-            p.style.fontSize = fs.toFixed(2) + 'pt';
-            p.style.lineHeight = lh;
-            p.style.marginBottom = mb.toFixed(1) + 'px';
+            p.style.fontSize = st.fs.toFixed(2) + 'pt';
+            p.style.lineHeight = st.lh.toFixed(2);
+            p.style.marginBottom = st.mb.toFixed(1) + 'px';
           });
-          blocks.forEach(b => b.style.marginBottom = Math.max(3.5, mb * 1.1).toFixed(1) + 'px');
+          blocks.forEach((b, idx) => {
+            b.style.marginBottom = idx < blocks.length - 1 ? st.blockMb.toFixed(1) + 'px' : '0px';
+          });
+          headers.forEach(h => { h.style.marginBottom = st.hdrMb.toFixed(1) + 'px'; });
+          prose.style.paddingLeft = st.padX ? st.padX.toFixed(2) + 'mm' : '';
+          prose.style.paddingRight = st.padX ? st.padX.toFixed(2) + 'mm' : '';
+          prose.style.paddingTop = st.padTop ? st.padTop.toFixed(1) + 'px' : '';
+          prose.style.columnGap = st.colGap.toFixed(2) + 'mm';
         };
-        applySpread(currentFs, currentMb);
 
-        while ((prose.getBoundingClientRect().bottom > footerTop - 6 || page.scrollHeight > page.clientHeight || prose.scrollWidth > prose.clientWidth + 2) && currentFs > 11.5 && iterations < 10) {
-          currentFs -= 0.05;
-          currentMb = Math.max(3.0, currentMb - 0.2);
-          applySpread(currentFs, currentMb);
-          iterations++;
-        }
-        // Only reduce spacing first if 11.5pt is near boundary, preserving >= 11.5pt standard
-        while ((prose.getBoundingClientRect().bottom > footerTop - 6 || page.scrollHeight > page.clientHeight) && currentMb > 1.8) {
-          currentMb -= 0.2;
-          applySpread(currentFs, currentMb);
-        }
-        if ((prose.getBoundingClientRect().bottom > footerTop - 6 || page.scrollHeight > page.clientHeight) && currentFs >= 11.5) {
-          // Slight margin squeeze inside page banner before falling back
-          const headerBanner = page.querySelector('.enquiry-title-banner, .recto-header-banner');
-          if (headerBanner) headerBanner.style.marginBottom = '1.8mm';
-        }
-        while ((prose.getBoundingClientRect().bottom > footerTop - 6 || page.scrollHeight > page.clientHeight) && currentFs > 10.6) {
-          currentFs -= 0.1;
-          applySpread(currentFs, currentMb);
+        const fitsClean = () => {
+          const leafBottom = measureLeafBottom(prose);
+          const proseBottom = prose.getBoundingClientRect().bottom;
+          return Math.max(leafBottom, proseBottom) <= footerTop - 8 && page.scrollHeight <= page.clientHeight + 0.5 && prose.scrollWidth <= prose.clientWidth + 2;
+        };
+
+        let bestState = null;
+        for (let testFs = 11.5; testFs <= 14.6 + 0.001; testFs += 0.05) {
+          const st = {
+            fs: testFs,
+            lh: 1.52 + (testFs - 10.5) * 0.07,
+            mb: Math.min(15.0, 5.5 + (testFs - 10.5) * 2.2),
+            blockMb: Math.min(22.0, 7.5 + (testFs - 10.5) * 3.4),
+            hdrMb: Math.min(7.5, 3.0 + Math.max(0, testFs - 11.5) * 1.0),
+            padX: 0,
+            colGap: 8.0,
+            padTop: 0,
+          };
+          applySpread(st);
+          if (fitsClean()) {
+            bestState = st;
+          } else break;
         }
 
-        const clearance = footerTop - prose.getBoundingClientRect().bottom;
-        if (clearance > 30 && prose.getBoundingClientRect().bottom <= footerTop - 6) {
-          let bestUpFs = currentFs;
-          let bestUpMb = currentMb;
-          for (let testFs = currentFs; testFs <= 13.0; testFs += 0.15) {
-            const testMb = Math.min(12, currentMb + (testFs - currentFs) * 1.6);
-            applySpread(testFs, testMb);
-            const newBottom = prose.getBoundingClientRect().bottom;
-            if (newBottom <= footerTop - 8 && page.scrollHeight <= page.clientHeight && prose.scrollWidth <= prose.clientWidth + 2) {
-              bestUpFs = testFs;
-              bestUpMb = testMb;
-            } else break;
+        if (!bestState) {
+          for (let testFs = 11.4; testFs >= 8.8 - 0.001; testFs -= 0.1) {
+            const t = Math.max(0, (testFs - 8.8) / (11.4 - 8.8));
+            const st = {
+              fs: testFs,
+              lh: 1.26 + t * 0.22,
+              mb: 1.8 + t * 2.7,
+              blockMb: 2.5 + t * 3.0,
+              hdrMb: 1.5 + t * 1.0,
+              padX: 0,
+              colGap: 8.0,
+              padTop: 0,
+            };
+            applySpread(st);
+            if (fitsClean()) {
+              bestState = st;
+              break;
+            }
           }
-          applySpread(bestUpFs, bestUpMb);
+        }
+
+        if (bestState) {
+          applySpread(bestState);
+
+          let step = 0;
+          while (step < 24) {
+            const curGap = footerTop - measureLeafBottom(prose);
+            if (curGap <= 28) break;
+            const nextState = {
+              ...bestState,
+              lh: Math.min(1.88, bestState.lh + 0.02),
+              mb: Math.min(18.0, bestState.mb + 0.5),
+              blockMb: Math.min(26.0, bestState.blockMb + 0.7),
+              hdrMb: Math.min(9.0, bestState.hdrMb + 0.2),
+            };
+            if (nextState.lh === bestState.lh && nextState.mb === bestState.mb && nextState.blockMb === bestState.blockMb) break;
+            applySpread(nextState);
+            if (fitsClean()) {
+              bestState = nextState;
+            } else {
+              applySpread(bestState);
+              break;
+            }
+            step++;
+          }
+
+          step = 0;
+          while (step < 26) {
+            const curGap = footerTop - measureLeafBottom(prose);
+            if (curGap <= 48) break;
+            const nextState = {
+              ...bestState,
+              padX: Math.min(11.0, bestState.padX + 0.45),
+              colGap: Math.min(14.5, bestState.colGap + 0.25),
+              padTop: Math.min(12.0, bestState.padTop + 0.5),
+              lh: Math.min(1.94, bestState.lh + 0.01),
+              mb: Math.min(22.0, bestState.mb + 0.3),
+              blockMb: Math.min(32.0, bestState.blockMb + 0.4),
+            };
+            if (
+              nextState.padX === bestState.padX &&
+              nextState.colGap === bestState.colGap &&
+              nextState.padTop === bestState.padTop &&
+              nextState.lh === bestState.lh &&
+              nextState.mb === bestState.mb &&
+              nextState.blockMb === bestState.blockMb
+            ) break;
+            applySpread(nextState);
+            if (fitsClean()) {
+              bestState = nextState;
+            } else {
+              applySpread(bestState);
+              break;
+            }
+            step++;
+          }
         }
       });
     }

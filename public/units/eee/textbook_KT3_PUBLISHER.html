@@ -708,6 +708,38 @@
     .page-lesson-ks2 .block-prose .prose-p { text-align: left; hyphens: none; }
     .block-prose .prose-p:last-child { margin-bottom: 0; break-after: avoid; page-break-after: avoid; }
     .block-prose strong { font-weight: 700; color: #0b1324; }
+    .verso-bridge {
+      margin-top: auto;
+      padding: 5px 10px;
+      background: #f8fafc;
+      border: 1px solid rgba(15, 23, 42, 0.14);
+      border-left: 3px solid var(--navy, #0f172a);
+      border-radius: 3px;
+      font-family: 'Inter', sans-serif;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 28px;
+    }
+    .verso-bridge .bridge-pill {
+      font-size: 6.8pt;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: #ffffff;
+      background: var(--navy, #0f172a);
+      padding: 2px 6px;
+      border-radius: 2px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .verso-bridge .bridge-text {
+      font-size: 7.4pt;
+      font-weight: 600;
+      color: var(--muted, #334155);
+      line-height: 1.25;
+      overflow: hidden;
+    }
 
     /* ================= REFERENCE DOSSIER & VOCAB PAGES ================= */
     .ref-sec-label {
@@ -1126,7 +1158,7 @@
       </div>
       <p class="spine-lead">Education, theatre, Tudor poor relief, navigational science, and the Lost Colony of Roanoke.</p>
 
-      <div class="ms-list">
+      <div class="ms-list" style="gap: 3px;">
         <div class="ms-line"></div>
         
       <div class="ms-row">
@@ -1136,12 +1168,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">1</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Expansion of Grammar Schools, Petty Schools &amp; Universities</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Expansion of Grammar Schools, Petty Schools &amp; Universities</span>
             <span class="ms-stage-tag">Enquiry 1</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Over 70 new grammar schools teach Latin, Greek, and Humanism to gentry/merchant sons, propelling male literacy from ~20% toward 30%.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Over 70 new grammar schools teach Latin, Greek, and Humanism to gentry/merchant sons, propelling male literacy from ~20% toward 30%.</p>
         </div>
       </div>
 
@@ -1152,12 +1184,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">2</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Statute of Artificers Regulates Wages &amp; Poor Rates</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Statute of Artificers Regulates Wages &amp; Poor Rates</span>
             <span class="ms-stage-tag">Enquiry 2</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Parliament requires JPs to set maximum wages and threatens imprisonment for citizens who refuse to pay local poor relief.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Parliament requires JPs to set maximum wages and threatens imprisonment for citizens who refuse to pay local poor relief.</p>
         </div>
       </div>
 
@@ -1168,12 +1200,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">3</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Gerardus Mercator Publishes Cylindrical World Map</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Gerardus Mercator Publishes Cylindrical World Map</span>
             <span class="ms-stage-tag">Enquiry 3</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Parallel lines of latitude and longitude allow ocean navigators to plot accurate compass bearings alongside astrolabes and backstaffs.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Parallel lines of latitude and longitude allow ocean navigators to plot accurate compass bearings alongside astrolabes and backstaffs.</p>
         </div>
       </div>
 
@@ -1184,12 +1216,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">4</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Vagabonds Act Enforces Compulsory National Poor Rate</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Vagabonds Act Enforces Compulsory National Poor Rate</span>
             <span class="ms-stage-tag">Enquiry 2</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Able-bodied vagrants face whipping and ear-boring, while towns must register the "deserving" impotent poor and levy compulsory taxes.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Able-bodied vagrants face whipping and ear-boring, while towns must register the "deserving" impotent poor and levy compulsory taxes.</p>
         </div>
       </div>
 
@@ -1200,12 +1232,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">5</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">James Burbage Opens "The Theatre" in Shoreditch</span>
+            <span class="ms-title" style="font-size: 7.8pt;">James Burbage Opens "The Theatre" in Shoreditch</span>
             <span class="ms-stage-tag">Enquiry 1</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Purpose-built circular open-air London playhouses welcome penny "groundlings" and wealthy gallery patrons to secular drama.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Purpose-built circular open-air London playhouses welcome penny "groundlings" and wealthy gallery patrons to secular drama.</p>
         </div>
       </div>
 
@@ -1216,12 +1248,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">6</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Poor Relief Act Provides Raw Materials for the Able-Bodied</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Poor Relief Act Provides Raw Materials for the Able-Bodied</span>
             <span class="ms-stage-tag">Enquiry 2</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Parliament recognises structural unemployment for the first time: JPs supply wool and flax for the "able-bodied" poor and Houses of Correction.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Parliament recognises structural unemployment for the first time: JPs supply wool and flax for the "able-bodied" poor and Houses of Correction.</p>
         </div>
       </div>
 
@@ -1232,12 +1264,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">7</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Sir Francis Drake Circumnavigates the Globe</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Sir Francis Drake Circumnavigates the Globe</span>
             <span class="ms-stage-tag">Enquiry 3</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Setting out with five ships, Drake claims Nova Albion, crosses the Moluccas spice islands, and returns 4,700% profit to investors.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Setting out with five ships, Drake claims Nova Albion, crosses the Moluccas spice islands, and returns 4,700% profit to investors.</p>
         </div>
       </div>
 
@@ -1248,12 +1280,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">8</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Raleigh’s Royal Charter &amp; Fact-Finding Voyage to Roanoke</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Raleigh’s Royal Charter &amp; Fact-Finding Voyage to Roanoke</span>
             <span class="ms-stage-tag">Enquiry 4</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Amadas and Barlowe trade peacefully with Algonquian people and bring Manteo and Wanchese back to London to promote investment.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Amadas and Barlowe trade peacefully with Algonquian people and bring Manteo and Wanchese back to London to promote investment.</p>
         </div>
       </div>
 
@@ -1264,12 +1296,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">9</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Ralph Lane’s First Roanoke Colony Fails</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Ralph Lane’s First Roanoke Colony Fails</span>
             <span class="ms-stage-tag">Enquiry 4</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Damage to the seawater-soaked Tiger’s food stores, winter scarcity, and Lane’s killing of Chief Wingina force settlers home with Drake.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Damage to the seawater-soaked Tiger’s food stores, winter scarcity, and Lane’s killing of Chief Wingina force settlers home with Drake.</p>
         </div>
       </div>
 
@@ -1280,12 +1312,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">10</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">John White’s Second Settlement &amp; The "Lost Colony"</span>
+            <span class="ms-title" style="font-size: 7.8pt;">John White’s Second Settlement &amp; The "Lost Colony"</span>
             <span class="ms-stage-tag">Enquiry 4</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Delayed three years by the 1588 Armada shipping embargo, White returns in 1590 to find Roanoke deserted and "CROATOAN" carved on a post.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Delayed three years by the 1588 Armada shipping embargo, White returns in 1590 to find Roanoke deserted and "CROATOAN" carved on a post.</p>
         </div>
       </div>
       </div>
@@ -1347,37 +1379,39 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 17px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">Attitudes to Education &amp; Literacy</span>
+              <span class="block-title" style="font-size: 10.31pt;">Attitudes to Education &amp; Literacy</span>
               <span class="block-date">Attitudes &amp; Literacy</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Renaissance humanism and Protestant Bible reading encouraged education in the home and schools, yet <strong>widespread illiteracy</strong> persisted across Elizabethan society. By the 1580s, literacy reached roughly 30% of men and 10% of women, mainly among gentry, merchants, and wealthy yeoman farmers. Poor farm labourers’ children still worked in the fields from age six without formal schooling.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Tradesmen’s and yeomen’s sons learned their letters from a <strong>hornbook</strong>—a wooden paddle covered with clear horn—at elementary <strong>petty schools</strong> run in a teacher’s home. Girls who received lessons usually attended local dame schools to learn basic reading, needlework, and household skills. Above all, Tudor schooling taught children to obey God, the Queen, and their social betters.</p>
+              <p class="prose-p" style="font-size: 13.95pt; line-height: 1.8; margin-bottom: 15.2px;">Renaissance humanism and Protestant Bible reading encouraged education in the home and schools, yet <strong>widespread illiteracy</strong> persisted across Elizabethan society. By the 1580s, literacy reached roughly 30% of men and 10% of women, mainly among gentry, merchants, and wealthy yeoman farmers. Poor farm labourers’ children still worked in the fields from age six without formal schooling.</p>
+<p class="prose-p" style="font-size: 13.95pt; line-height: 1.8; margin-bottom: 0px;">Tradesmen’s and yeomen’s sons learned their letters from a <strong>hornbook</strong>—a wooden paddle covered with clear horn—at elementary <strong>petty schools</strong> run in a teacher’s home. Girls who received lessons usually attended local dame schools to learn basic reading, needlework, and household skills. Above all, Tudor schooling taught children to obey God, the Queen, and their social betters.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> How did Tudor hierarchy and gender shape basic literacy and schooling?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.97pt;"><strong>1.</strong> How did Tudor hierarchy and gender shape basic literacy and schooling?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">Grammar Schools</span>
+              <span class="block-title" style="font-size: 10.31pt;">Grammar Schools</span>
               <span class="block-date">Grammar Schools</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Town <strong>grammar schools</strong> grew rapidly under Elizabeth: over seventy new schools were founded in the 1560s and 1570s by wealthy Protestant benefactors and merchant guilds. Bright boys aged ten to fourteen from gentry, professional, and merchant families—alongside a handful of poor scholarship boys—studied from six in the morning until five at night.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Grammar-school lessons centred on <strong>Latin</strong> and Greek writers such as Cicero and Virgil alongside scripture, public speaking, archery, and strict birch-rod beatings. School monitors even reported boys caught speaking English in the yard. Meanwhile, many craftsmen’s and shopkeepers’ sons moved from petty school into a seven-year <strong>apprenticeship</strong> to learn skilled trades and bookkeeping.</p>
+              <p class="prose-p" style="font-size: 13.95pt; line-height: 1.8; margin-bottom: 15.2px;">Town <strong>grammar schools</strong> grew rapidly under Elizabeth: over seventy new schools were founded in the 1560s and 1570s by wealthy Protestant benefactors and merchant guilds. Bright boys aged ten to fourteen from gentry, professional, and merchant families—alongside a handful of poor scholarship boys—studied from six in the morning until five at night.</p>
+<p class="prose-p" style="font-size: 13.95pt; line-height: 1.8; margin-bottom: 0px;">Grammar-school lessons centred on <strong>Latin</strong> and Greek writers such as Cicero and Virgil alongside scripture, public speaking, archery, and strict birch-rod beatings. School monitors even reported boys caught speaking English in the yard. Meanwhile, many craftsmen’s and shopkeepers’ sons moved from petty school into a seven-year <strong>apprenticeship</strong> to learn skilled trades and bookkeeping.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How did endowed grammar schools educate gentry and merchant sons?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.97pt;"><strong>2.</strong> How did endowed grammar schools educate gentry and merchant sons?</div>
           </div>
       </div>
     </div>
+
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 5 (PART II)</span><span class="bridge-text">Stage 3: Universities &amp; Noble Education · Stage 4: Sports and Pastimes by Social Class · Stage 5: Development of the Theatre</span></div>
 
     <footer class="ftr">
       <span>The History Revision Hub · Enquiry 01: Education and Leisure in Elizabethan England</span>
@@ -1401,48 +1435,48 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 12.5px;">
+          <div class="block-section spread-block" style="margin-bottom: 11.9px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">Universities &amp; Noble Education</span>
+              <span class="block-title" style="font-size: 9.89pt;">Universities &amp; Noble Education</span>
               <span class="block-date">Universities &amp; Tutors</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.8pt; line-height: 1.6; margin-bottom: 6.6px;">At the top of Tudor society, noble children studied <strong>at home by private tutors</strong>, just as scholar Roger Ascham had taught young Princess Elizabeth. Noble boys learned Latin, French, history, fencing, riding, and court manners to prepare for high office. Noble girls studied languages, music, dancing, and running great estates before entering another noble household.</p>
-<p class="prose-p" style="font-size: 12.8pt; line-height: 1.6; margin-bottom: 0px;">At fourteen or fifteen, gifted grammar-school boys and gentlemen’s sons entered England’s two universities, <strong>Oxford and Cambridge</strong>. Under Elizabeth, new Protestant colleges like Emmanuel College, Cambridge (1584) opened to train loyal, educated Anglican clergy able to preach against Catholicism. Many gentry sons also studied common law in London at the <strong>Inns of Court</strong>.</p>
+              <p class="prose-p" style="font-size: 12.65pt; line-height: 1.61; margin-bottom: 7px;">At the top of Tudor society, noble children studied <strong>at home by private tutors</strong>, just as scholar Roger Ascham had taught young Princess Elizabeth. Noble boys learned Latin, French, history, fencing, riding, and court manners to prepare for high office. Noble girls studied languages, music, dancing, and running great estates before entering another noble household.</p>
+<p class="prose-p" style="font-size: 12.65pt; line-height: 1.61; margin-bottom: 0px;">At fourteen or fifteen, gifted grammar-school boys and gentlemen’s sons entered England’s two universities, <strong>Oxford and Cambridge</strong>. Under Elizabeth, new Protestant colleges like Emmanuel College, Cambridge (1584) opened to train loyal, educated Anglican clergy able to preach against Catholicism. Many gentry sons also studied common law in London at the <strong>Inns of Court</strong>.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> How did noble home tutors differ from Oxford, Cambridge, and Law Inns?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.64pt;"><strong>3.</strong> How did noble home tutors differ from Oxford, Cambridge, and Law Inns?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 12.5px;">
+          <div class="block-section spread-block" style="margin-bottom: 11.9px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">Sports and Pastimes by Social Class</span>
+              <span class="block-title" style="font-size: 9.89pt;">Sports and Pastimes by Social Class</span>
               <span class="block-date">Sports by Class</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.8pt; line-height: 1.6; margin-bottom: 6.6px;">Elizabethan sport and pastimes reflected sharp divides of wealth, land, and gender. Only titled nobles and landed gentry owned walled deer parks for horseback <strong>hunting</strong> or kept trained falcons for <strong>hawking</strong>. Wealthy gentlemen also fenced, played indoor real tennis, danced courtly steps, and played the lute while noblewomen rode to the hounds.</p>
-<p class="prose-p" style="font-size: 12.8pt; line-height: 1.6; margin-bottom: 0px;">Working farmers and town apprentices played rough folk <strong>football</strong>, chasing an inflated pig’s bladder between rival villages with frequent broken bones. Yet cruel blood sports drew rich and poor together inside noisy Southwark rings. Courtiers and labourers alike paid pennies to bet on <strong>bear-baiting</strong>—setting mastiffs upon a chained bear—and cock-fighting.</p>
+              <p class="prose-p" style="font-size: 12.65pt; line-height: 1.61; margin-bottom: 7px;">Elizabethan sport and pastimes reflected sharp divides of wealth, land, and gender. Only titled nobles and landed gentry owned walled deer parks for horseback <strong>hunting</strong> or kept trained falcons for <strong>hawking</strong>. Wealthy gentlemen also fenced, played indoor real tennis, danced courtly steps, and played the lute while noblewomen rode to the hounds.</p>
+<p class="prose-p" style="font-size: 12.65pt; line-height: 1.61; margin-bottom: 0px;">Working farmers and town apprentices played rough folk <strong>football</strong>, chasing an inflated pig’s bladder between rival villages with frequent broken bones. Yet cruel blood sports drew rich and poor together inside noisy Southwark rings. Courtiers and labourers alike paid pennies to bet on <strong>bear-baiting</strong>—setting mastiffs upon a chained bear—and cock-fighting.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> How did Elizabethan sports and pastimes reflect sharp social class divides?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.64pt;"><strong>4.</strong> How did Elizabethan sports and pastimes reflect sharp social class divides?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">Development of the Theatre</span>
+              <span class="block-title" style="font-size: 9.89pt;">Development of the Theatre</span>
               <span class="block-date">Rise of the Theatre</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.8pt; line-height: 1.6; margin-bottom: 6.6px;">The <strong>theatre</strong> grew from touring troupes into Elizabethan England’s liveliest pastime after 1572 laws required actors to hold a nobleman’s licence. In 1576, actor James Burbage built England’s first permanent playhouse, <strong>The Theatre</strong>, in Shoreditch outside City of London rule. Rival open-air theatres like the Curtain (1577) and the Rose (1587) soon opened nearby.</p>
-<p class="prose-p" style="font-size: 12.8pt; line-height: 1.6; margin-bottom: 0px;">Performances drew up to 2,000 spectators across every class: wealthy gentry sat in covered galleries while poor <strong>groundlings</strong> paid one penny to stand in the open yard. <strong>Puritans</strong> and cautious London aldermen fiercely opposed playhouses, warning that packed crowds spread deadly <strong>plague</strong>, drew pickpockets, and encouraged idleness. Protected by Elizabeth’s own love of drama, however, London’s playhouses flourished.</p>
+              <p class="prose-p" style="font-size: 12.65pt; line-height: 1.61; margin-bottom: 7px;">The <strong>theatre</strong> grew from touring troupes into Elizabethan England’s liveliest pastime after 1572 laws required actors to hold a nobleman’s licence. In 1576, actor James Burbage built England’s first permanent playhouse, <strong>The Theatre</strong>, in Shoreditch outside City of London rule. Rival open-air theatres like the Curtain (1577) and the Rose (1587) soon opened nearby.</p>
+<p class="prose-p" style="font-size: 12.65pt; line-height: 1.61; margin-bottom: 0px;">Performances drew up to 2,000 spectators across every class: wealthy gentry sat in covered galleries while poor <strong>groundlings</strong> paid one penny to stand in the open yard. <strong>Puritans</strong> and cautious London aldermen fiercely opposed playhouses, warning that packed crowds spread deadly <strong>plague</strong>, drew pickpockets, and encouraged idleness. Protected by Elizabeth’s own love of drama, however, London’s playhouses flourished.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> Why did purpose-built London playhouses thrive despite Puritan anger?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.64pt;"><strong>5.</strong> Why did purpose-built London playhouses thrive despite Puritan anger?</div>
           </div>
       </div>
     </div>
@@ -1503,37 +1537,39 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 15.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">Population Growth &amp; Rising Prices</span>
+              <span class="block-title" style="font-size: 10.38pt;">Population Growth &amp; Rising Prices</span>
               <span class="block-date">Population &amp; Inflation</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Sharp growth in <strong>poverty</strong> and <strong>vagabondage</strong> across Elizabethan England began with a rapid rise in population. Between 1558 and 1588, England’s population rose from roughly 3 million to nearly 4 million people. Fast-growing towns like London and Norwich outstripped local grain supplies, driving up bread prices and cottage rents everywhere.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Rural hardship deepened whenever wet summers ruined harvests in the 1570s, worsening sharp price <strong>inflation</strong> lingering from earlier Tudor <strong>coin debasement</strong>. With surplus labourers competing for scarce work and the <strong>1563 Statute of Artificers</strong> capping maximum wages, real wages plunged and thousands of poor families went hungry.</p>
+              <p class="prose-p" style="font-size: 14.1pt; line-height: 1.76; margin-bottom: 14.3px;">Sharp growth in <strong>poverty</strong> and <strong>vagabondage</strong> across Elizabethan England began with a rapid rise in population. Between 1558 and 1588, England’s population rose from roughly 3 million to nearly 4 million people. Fast-growing towns like London and Norwich outstripped local grain supplies, driving up bread prices and cottage rents everywhere.</p>
+<p class="prose-p" style="font-size: 14.1pt; line-height: 1.76; margin-bottom: 0px;">Rural hardship deepened whenever wet summers ruined harvests in the 1570s, worsening sharp price <strong>inflation</strong> lingering from earlier Tudor <strong>coin debasement</strong>. With surplus labourers competing for scarce work and the <strong>1563 Statute of Artificers</strong> capping maximum wages, real wages plunged and thousands of poor families went hungry.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> How did rapid population growth and bad harvests fuel food inflation?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.03pt;"><strong>1.</strong> How did rapid population growth and bad harvests fuel food inflation?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">Changes in Farming: Enclosure &amp; Sheep</span>
+              <span class="block-title" style="font-size: 10.38pt;">Changes in Farming: Enclosure &amp; Sheep</span>
               <span class="block-date">Enclosure &amp; Wool</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Countryside farming changes pushed thousands more poor villagers off the land. Because English woollen cloth made up <strong>over 80% of exports</strong> sold abroad, gentry landlords increasingly carried out <strong>enclosure</strong> across Midland shires. Landowners hedged shared village strip-fields and common grazing land into private pastures for profitable <strong>commercial sheep farming</strong> instead of grain.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Growing grain employed whole villages around the year, whereas tending enclosed sheep flocks needed barely one tenth the farmhands. Greedy landlords also practised <strong>rack-renting</strong>, raising cottage rents and entry fees far beyond what small peasant families could afford. Whenever foreign embargoes hit cloth weaving too, evicted families drifted toward towns looking for bread and shelter.</p>
+              <p class="prose-p" style="font-size: 14.1pt; line-height: 1.76; margin-bottom: 14.3px;">Countryside farming changes pushed thousands more poor villagers off the land. Because English woollen cloth made up <strong>over 80% of exports</strong> sold abroad, gentry landlords increasingly carried out <strong>enclosure</strong> across Midland shires. Landowners hedged shared village strip-fields and common grazing land into private pastures for profitable <strong>commercial sheep farming</strong> instead of grain.</p>
+<p class="prose-p" style="font-size: 14.1pt; line-height: 1.76; margin-bottom: 0px;">Growing grain employed whole villages around the year, whereas tending enclosed sheep flocks needed barely one tenth the farmhands. Greedy landlords also practised <strong>rack-renting</strong>, raising cottage rents and entry fees far beyond what small peasant families could afford. Whenever foreign embargoes hit cloth weaving too, evicted families drifted toward towns looking for bread and shelter.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> Why did enclosure and profitable sheep farming cause rural eviction?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.03pt;"><strong>2.</strong> Why did enclosure and profitable sheep farming cause rural eviction?</div>
           </div>
       </div>
     </div>
+
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 7 (PART II)</span><span class="bridge-text">Stage 3: Changing Attitudes to the Poor · Stage 4: The 1572 Vagabonds Act · Stage 5: The 1576 Act for Relief of the Poor</span></div>
 
     <footer class="ftr">
       <span>The History Revision Hub · Enquiry 02: The Problem of the Poor and Vagabondage</span>
@@ -1557,48 +1593,48 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 13.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">Changing Attitudes to the Poor</span>
+              <span class="block-title" style="font-size: 10.12pt;">Changing Attitudes to the Poor</span>
               <span class="block-date">Deserving vs Idle Poor</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Tudor officials divided poor people into two sharp legal categories. Parishes willingly helped the <strong>‘impotent’ poor</strong> (or deserving poor)—orphans, widows, the sick, and the elderly unable to work—using a <strong>compulsory poor rate</strong>. By contrast, able-bodied wanderers without work were condemned as <strong>idle poor</strong> who refused honest labour.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Rising <strong>vagabondage</strong> terrified landowners and town magistrates across Elizabethan England. With no local police force, officials feared roaming bands of unemployed beggars spread crime, plague, and dangerous disorder. Pamphlets and ballads warning of dishonest tricksters convinced Parliament that tougher national laws were needed to control the poor.</p>
+              <p class="prose-p" style="font-size: 13.1pt; line-height: 1.65; margin-bottom: 8px;">Tudor officials divided poor people into two sharp legal categories. Parishes willingly helped the <strong>‘impotent’ poor</strong> (or deserving poor)—orphans, widows, the sick, and the elderly unable to work—using a <strong>compulsory poor rate</strong>. By contrast, able-bodied wanderers without work were condemned as <strong>idle poor</strong> who refused honest labour.</p>
+<p class="prose-p" style="font-size: 13.1pt; line-height: 1.65; margin-bottom: 0px;">Rising <strong>vagabondage</strong> terrified landowners and town magistrates across Elizabethan England. With no local police force, officials feared roaming bands of unemployed beggars spread crime, plague, and dangerous disorder. Pamphlets and ballads warning of dishonest tricksters convinced Parliament that tougher national laws were needed to control the poor.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> Why did Tudor authorities divide the impotent poor from the idle poor?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.83pt;"><strong>3.</strong> Why did Tudor authorities divide the impotent poor from the idle poor?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 13.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">The 1572 Vagabonds Act</span>
+              <span class="block-title" style="font-size: 10.12pt;">The 1572 Vagabonds Act</span>
               <span class="block-date">1572 Vagabonds Act</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Alarmed by rising poverty after the 1569 northern revolt, Parliament passed the <strong>1572 Vagabonds Act</strong> combining harsh deterrence with local poor relief. Justices of the Peace had to keep a register of poor people in every parish. Towns and parishes raised a weekly <strong>poor rate</strong> tax to support those unable to work.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Toward able-bodied vagrants aged over fourteen caught begging without a licence, the 1572 Act kept brutal physical punishments. First offenders were whipped through the streets and burned through the <strong>ear</strong> with a <strong>hot iron</strong>. Any vagrant caught begging a second time faced <strong>imprisonment</strong> or even execution as a felon.</p>
+              <p class="prose-p" style="font-size: 13.1pt; line-height: 1.65; margin-bottom: 8px;">Alarmed by rising poverty after the 1569 northern revolt, Parliament passed the <strong>1572 Vagabonds Act</strong> combining harsh deterrence with local poor relief. Justices of the Peace had to keep a register of poor people in every parish. Towns and parishes raised a weekly <strong>poor rate</strong> tax to support those unable to work.</p>
+<p class="prose-p" style="font-size: 13.1pt; line-height: 1.65; margin-bottom: 0px;">Toward able-bodied vagrants aged over fourteen caught begging without a licence, the 1572 Act kept brutal physical punishments. First offenders were whipped through the streets and burned through the <strong>ear</strong> with a <strong>hot iron</strong>. Any vagrant caught begging a second time faced <strong>imprisonment</strong> or even execution as a felon.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> How did the 1572 Vagabonds Act combine whipping with compulsory rates?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.83pt;"><strong>4.</strong> How did the 1572 Vagabonds Act combine whipping with compulsory rates?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">The 1576 Act for Relief of the Poor</span>
+              <span class="block-title" style="font-size: 10.12pt;">The 1576 Act for Relief of the Poor</span>
               <span class="block-date">1576 Poor Relief Act</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Four years later, changing attitudes and policies towards the poor reached a milestone when cloth slumps threw willing weavers out of work. Passing the <strong>1576 Poor Relief Act</strong>, Parliament recognised genuine unemployment by requiring parishes to supply work materials alongside Bridewells. Local officials bought raw wool, hemp, flax, and iron so the able-bodied poor could spin for wages.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Stubborn vagrants who still refused parish work were sent to a county <strong>House of Correction</strong> (Bridewell) for hard labour rather than the gallows. Although rural poverty persisted in 1588, the 1563, 1572, and 1576 statutes established a national framework of parish poor relief across England.</p>
+              <p class="prose-p" style="font-size: 13.1pt; line-height: 1.65; margin-bottom: 8px;">Four years later, changing attitudes and policies towards the poor reached a milestone when cloth slumps threw willing weavers out of work. Passing the <strong>1576 Poor Relief Act</strong>, Parliament recognised genuine unemployment by requiring parishes to supply work materials alongside Bridewells. Local officials bought raw wool, hemp, flax, and iron so the able-bodied poor could spin for wages.</p>
+<p class="prose-p" style="font-size: 13.1pt; line-height: 1.65; margin-bottom: 0px;">Stubborn vagrants who still refused parish work were sent to a county <strong>House of Correction</strong> (Bridewell) for hard labour rather than the gallows. Although rural poverty persisted in 1588, the 1563, 1572, and 1576 statutes established a national framework of parish poor relief across England.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> How did the 1576 Poor Relief Act help the able-bodied poor find work?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.83pt;"><strong>5.</strong> How did the 1576 Poor Relief Act help the able-bodied poor find work?</div>
           </div>
       </div>
     </div>
@@ -1659,37 +1695,39 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 17px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">New Navigational Technology</span>
+              <span class="block-title" style="font-size: 10.53pt;">New Navigational Technology</span>
               <span class="block-date">1558–1575</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">English exploration expanded rapidly under Elizabeth thanks to new technology on ships and ocean sailing. Mariners fixed their north-south latitude far from land using brass <strong>astrolabe</strong> discs and steadier <strong>marine quadrants</strong>. From 1561, English captains also studied a translated Spanish manual, <strong><em>The Art of Navigation</em></strong>.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Chart-making leaped ahead in 1569 when Flemish cartographer <strong>Gerardus Mercator</strong> published a flat world map with parallel grid lines. Navigators could now plot straight compass courses across vast seas. Checking ship speed in knots with a knotted <strong>log and line</strong> rope, Elizabethan captains crossed oceans with growing confidence.</p>
+              <p class="prose-p" style="font-size: 14.45pt; line-height: 1.79; margin-bottom: 15.5px;">English exploration expanded rapidly under Elizabeth thanks to new technology on ships and ocean sailing. Mariners fixed their north-south latitude far from land using brass <strong>astrolabe</strong> discs and steadier <strong>marine quadrants</strong>. From 1561, English captains also studied a translated Spanish manual, <strong><em>The Art of Navigation</em></strong>.</p>
+<p class="prose-p" style="font-size: 14.45pt; line-height: 1.79; margin-bottom: 0px;">Chart-making leaped ahead in 1569 when Flemish cartographer <strong>Gerardus Mercator</strong> published a flat world map with parallel grid lines. Navigators could now plot straight compass courses across vast seas. Checking ship speed in knots with a knotted <strong>log and line</strong> rope, Elizabethan captains crossed oceans with growing confidence.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> How did astrolabes, quadrants, and Mercator maps transform navigation?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.15pt;"><strong>1.</strong> How did astrolabes, quadrants, and Mercator maps transform navigation?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">Improvements in Ship Design</span>
+              <span class="block-title" style="font-size: 10.53pt;">Improvements in Ship Design</span>
               <span class="block-date">1558–1577</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">English royal shipyards also transformed ship design from the early 1570s. Navy Treasurer <strong>Sir John Hawkins</strong> replaced high-sided medieval carracks with lower, sleeker <strong>race-built galleons</strong>. Longer hulls and lowered forecastles reduced wind drag, rode Atlantic storms more steadily, and left roomier holds below deck to carry months of food and fresh water.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Improved rigging combined broad square mainsails for downwind speed with <strong>triangular lateen sails</strong> on the stern mizzenmast for agile windward tacking. Full-length gun decks mounted heavy bronze culverins and demi-culverins to batter enemy hulls from long range, making English galleons formidable tools for trade, exploration, and naval war.</p>
+              <p class="prose-p" style="font-size: 14.45pt; line-height: 1.79; margin-bottom: 15.5px;">English royal shipyards also transformed ship design from the early 1570s. Navy Treasurer <strong>Sir John Hawkins</strong> replaced high-sided medieval carracks with lower, sleeker <strong>race-built galleons</strong>. Longer hulls and lowered forecastles reduced wind drag, rode Atlantic storms more steadily, and left roomier holds below deck to carry months of food and fresh water.</p>
+<p class="prose-p" style="font-size: 14.45pt; line-height: 1.79; margin-bottom: 0px;">Improved rigging combined broad square mainsails for downwind speed with <strong>triangular lateen sails</strong> on the stern mizzenmast for agile windward tacking. Full-length gun decks mounted heavy bronze culverins and demi-culverins to batter enemy hulls from long range, making English galleons formidable tools for trade, exploration, and naval war.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How did race-built galleons and lateen sails improve ocean ships?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.15pt;"><strong>2.</strong> How did race-built galleons and lateen sails improve ocean ships?</div>
           </div>
       </div>
     </div>
+
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 9 (PART II)</span><span class="bridge-text">Stage 3: The Search for New Trade Routes · Stage 4: Drake’s Circumnavigation · Stage 5: Significance of Drake’s Voyage</span></div>
 
     <footer class="ftr">
       <span>The History Revision Hub · Enquiry 03: Exploration and Voyages of Discovery</span>
@@ -1713,48 +1751,48 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 14.2px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">The Search for New Trade Routes</span>
+              <span class="block-title" style="font-size: 10.1pt;">The Search for New Trade Routes</span>
               <span class="block-date">1560s–1570s</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">The <strong>drive to expand trade</strong> grew urgent when conflict with Spain disrupted Antwerp’s vital cloth market. English merchants needed new markets for woollen cloth and direct access to Asian spices, silks, and American goods. Investors pooled money in <strong>joint-stock companies</strong> to share the high cost and risk of long ocean voyages.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Other captains hunted Atlantic profits across <strong>Africa</strong> and the Americas. In the 1560s, <strong>John Hawkins</strong> sailed to West Africa, capturing enslaved Africans to sell in Spanish America for silver, sugar, and hides. He thus pioneered England’s brutal role in the <strong>transatlantic slave trade</strong>. Meanwhile, explorers also searched northern routes hoping to reach Asia.</p>
+              <p class="prose-p" style="font-size: 13.05pt; line-height: 1.67; margin-bottom: 8.4px;">The <strong>drive to expand trade</strong> grew urgent when conflict with Spain disrupted Antwerp’s vital cloth market. English merchants needed new markets for woollen cloth and direct access to Asian spices, silks, and American goods. Investors pooled money in <strong>joint-stock companies</strong> to share the high cost and risk of long ocean voyages.</p>
+<p class="prose-p" style="font-size: 13.05pt; line-height: 1.67; margin-bottom: 0px;">Other captains hunted Atlantic profits across <strong>Africa</strong> and the Americas. In the 1560s, <strong>John Hawkins</strong> sailed to West Africa, capturing enslaved Africans to sell in Spanish America for silver, sugar, and hides. He thus pioneered England’s brutal role in the <strong>transatlantic slave trade</strong>. Meanwhile, explorers also searched northern routes hoping to reach Asia.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> Why did Antwerp’s collapse drive English trade and Atlantic voyages?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.81pt;"><strong>3.</strong> Why did Antwerp’s collapse drive English trade and Atlantic voyages?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 14.2px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">Drake’s Circumnavigation</span>
+              <span class="block-title" style="font-size: 10.1pt;">Drake’s Circumnavigation</span>
               <span class="block-date">1577–1580</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;"><strong>Sir Francis Drake</strong>’s circumnavigation of the globe combined revenge for San Juan de Ulúa, plundering Spanish silver, and seeking Pacific trade. Sailing from Plymouth Sound in December 1577 with five ships, Drake battled icy gales through South America’s Strait of Magellan. Only the <em>Golden Hind</em> reached the open Pacific Ocean in September 1578.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Raiding unfortified Spanish ports along Chile and Peru, Drake captured the silver galleon <em>Cacafuego</em> in March 1579. Sailing north that June, he repaired his hull on California’s welcoming Indigenous coast and claimed <strong><em>Nova Albion</em></strong> for Elizabeth. Crossing the <strong>Pacific Ocean</strong> and rounding Africa, he anchored back in Plymouth Sound in September 1580.</p>
+              <p class="prose-p" style="font-size: 13.05pt; line-height: 1.67; margin-bottom: 8.4px;"><strong>Sir Francis Drake</strong>’s circumnavigation of the globe combined revenge for San Juan de Ulúa, plundering Spanish silver, and seeking Pacific trade. Sailing from Plymouth Sound in December 1577 with five ships, Drake battled icy gales through South America’s Strait of Magellan. Only the <em>Golden Hind</em> reached the open Pacific Ocean in September 1578.</p>
+<p class="prose-p" style="font-size: 13.05pt; line-height: 1.67; margin-bottom: 0px;">Raiding unfortified Spanish ports along Chile and Peru, Drake captured the silver galleon <em>Cacafuego</em> in March 1579. Sailing north that June, he repaired his hull on California’s welcoming Indigenous coast and claimed <strong><em>Nova Albion</em></strong> for Elizabeth. Crossing the <strong>Pacific Ocean</strong> and rounding Africa, he anchored back in Plymouth Sound in September 1580.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> How did Francis Drake complete his 1577–80 circumnavigation?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.81pt;"><strong>4.</strong> How did Francis Drake complete his 1577–80 circumnavigation?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">Significance of Drake’s Voyage</span>
+              <span class="block-title" style="font-size: 10.1pt;">Significance of Drake’s Voyage</span>
               <span class="block-date">1580–1588</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Completing the first English <strong>circumnavigation</strong> in 1580 made Drake a national hero, and the significance of his voyage was huge. Around <strong>£400,000</strong> in Spanish treasure yielded backers a <strong>4,700% return</strong> and helped pay off Elizabeth’s royal debts. Drake’s survival also boosted English morale and naval prestige across Europe.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Beyond treasure, Drake claimed <strong>Nova Albion</strong> on North America’s Pacific coast for Elizabeth and gathered vital charts of global winds and currents. Celebrated by <strong>Elizabeth knighting Drake</strong> in 1581, his voyage encouraged further English exploration and American settlement—while sharpening Spanish anger toward war.</p>
+              <p class="prose-p" style="font-size: 13.05pt; line-height: 1.67; margin-bottom: 8.4px;">Completing the first English <strong>circumnavigation</strong> in 1580 made Drake a national hero, and the significance of his voyage was huge. Around <strong>£400,000</strong> in Spanish treasure yielded backers a <strong>4,700% return</strong> and helped pay off Elizabeth’s royal debts. Drake’s survival also boosted English morale and naval prestige across Europe.</p>
+<p class="prose-p" style="font-size: 13.05pt; line-height: 1.67; margin-bottom: 0px;">Beyond treasure, Drake claimed <strong>Nova Albion</strong> on North America’s Pacific coast for Elizabeth and gathered vital charts of global winds and currents. Celebrated by <strong>Elizabeth knighting Drake</strong> in 1581, his voyage encouraged further English exploration and American settlement—while sharpening Spanish anger toward war.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> Why was Drake’s circumnavigation so significant for England?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.81pt;"><strong>5.</strong> Why was Drake’s circumnavigation so significant for England?</div>
           </div>
       </div>
     </div>
@@ -1815,37 +1853,39 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 18.1px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">Raleigh’s Patent &amp; Planning</span>
+              <span class="block-title" style="font-size: 10.6pt;">Raleigh’s Patent &amp; Planning</span>
               <span class="block-date">1584</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">English plans for the colonisation of <strong>Virginia</strong> combined rivalry with Catholic Spain, hopes of gold and raw materials, and new markets for woollen cloth. In 1584, royal favourite <strong>Sir Walter Raleigh</strong> received a royal patent from Elizabeth to settle unclaimed North American lands. Raising private funds, Raleigh named Virginia after the Virgin Queen.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">In 1584, Raleigh sent an initial scouting voyage to Roanoke Island in North America. Explorers returned with glowing reports of fertile land, plentiful fish, and friendly <strong>Indigenous peoples</strong>, bringing two Indigenous men back to England to help plan a full settlement. Raleigh hoped a Virginia colony would also provide a base to raid Spanish treasure fleets.</p>
+              <p class="prose-p" style="font-size: 14.6pt; line-height: 1.82; margin-bottom: 16px;">English plans for the colonisation of <strong>Virginia</strong> combined rivalry with Catholic Spain, hopes of gold and raw materials, and new markets for woollen cloth. In 1584, royal favourite <strong>Sir Walter Raleigh</strong> received a royal patent from Elizabeth to settle unclaimed North American lands. Raising private funds, Raleigh named Virginia after the Virgin Queen.</p>
+<p class="prose-p" style="font-size: 14.6pt; line-height: 1.82; margin-bottom: 0px;">In 1584, Raleigh sent an initial scouting voyage to Roanoke Island in North America. Explorers returned with glowing reports of fertile land, plentiful fish, and friendly <strong>Indigenous peoples</strong>, bringing two Indigenous men back to England to help plan a full settlement. Raleigh hoped a Virginia colony would also provide a base to raid Spanish treasure fleets.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> Why did Sir Walter Raleigh plan to colonise Virginia in 1584?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>1.</strong> Why did Sir Walter Raleigh plan to colonise Virginia in 1584?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">Recruiting Colonists &amp; Leaders</span>
+              <span class="block-title" style="font-size: 10.6pt;">Recruiting Colonists &amp; Leaders</span>
               <span class="block-date">APRIL 1585</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Two Algonquian men who visited London in 1584—<strong>Manteo and Wanchese</strong>—taught their language to scientist <strong>Thomas Harriot</strong> and artist John White. In April 1585, Raleigh sent seven ships carrying 108 male colonists to Roanoke Island. His cousin <strong>Sir Richard Grenville</strong> commanded at sea, while soldier Ralph Lane governed ashore.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Flawed recruitment doomed that first settlement in Virginia from the start. Bitter quarrels divided Grenville and Lane, and half the settlers were soldiers and gentlemen chasing quick gold. Too few farmers, masons, and winter fishermen sailed, leaving the fort unable to feed itself.</p>
+              <p class="prose-p" style="font-size: 14.6pt; line-height: 1.82; margin-bottom: 16px;">Two Algonquian men who visited London in 1584—<strong>Manteo and Wanchese</strong>—taught their language to scientist <strong>Thomas Harriot</strong> and artist John White. In April 1585, Raleigh sent seven ships carrying 108 male colonists to Roanoke Island. His cousin <strong>Sir Richard Grenville</strong> commanded at sea, while soldier Ralph Lane governed ashore.</p>
+<p class="prose-p" style="font-size: 14.6pt; line-height: 1.82; margin-bottom: 0px;">Flawed recruitment doomed that first settlement in Virginia from the start. Bitter quarrels divided Grenville and Lane, and half the settlers were soldiers and gentlemen chasing quick gold. Too few farmers, masons, and winter fishermen sailed, leaving the fort unable to feed itself.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> Why did recruiting 107 soldiers and gentlemen weaken the 1585 voyage?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>2.</strong> Why did recruiting 107 soldiers and gentlemen weaken the 1585 voyage?</div>
           </div>
       </div>
     </div>
+
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 11 (PART II)</span><span class="bridge-text">Stage 3: The First Roanoke Colony &amp; Disaster · Stage 4: Conflict &amp; Evacuation · Stage 5: The ‘Lost Colony’ &amp; Significance</span></div>
 
     <footer class="ftr">
       <span>The History Revision Hub · Enquiry 04: Raleigh and the Colonisation of Virginia</span>
@@ -1869,48 +1909,48 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 13.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">The First Roanoke Colony &amp; Disaster</span>
+              <span class="block-title" style="font-size: 10.12pt;">The First Roanoke Colony &amp; Disaster</span>
               <span class="block-date">JUNE 1585–1586</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Bad luck struck before <strong>Ralph Lane</strong>’s settlers even landed in summer 1585. Having left England too late in April to plant spring crops, Grenville’s flagship <strong><em>The Tiger</em></strong> hit a shallow sandbar. Seawater flooded the cargo hold and ruined most of the colony’s seed corn, salt, and gunpowder.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">After Grenville sailed back to England for fresh supplies, Lane’s 108 men faced winter on Roanoke with empty food stores. Unable to grow their own grain or catch enough fish, the hungry Englishmen depended completely on local <strong>Indigenous peoples</strong> for maize. Tensions rose rapidly as food ran short and European diseases killed villagers.</p>
+              <p class="prose-p" style="font-size: 13.1pt; line-height: 1.65; margin-bottom: 8px;">Bad luck struck before <strong>Ralph Lane</strong>’s settlers even landed in summer 1585. Having left England too late in April to plant spring crops, Grenville’s flagship <strong><em>The Tiger</em></strong> hit a shallow sandbar. Seawater flooded the cargo hold and ruined most of the colony’s seed corn, salt, and gunpowder.</p>
+<p class="prose-p" style="font-size: 13.1pt; line-height: 1.65; margin-bottom: 0px;">After Grenville sailed back to England for fresh supplies, Lane’s 108 men faced winter on Roanoke with empty food stores. Unable to grow their own grain or catch enough fish, the hungry Englishmen depended completely on local <strong>Indigenous peoples</strong> for maize. Tensions rose rapidly as food ran short and European diseases killed villagers.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> How did the wreck of the Tiger ruin seed corn and force food reliance?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.83pt;"><strong>3.</strong> How did the wreck of the Tiger ruin seed corn and force food reliance?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 13.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">Conflict &amp; Evacuation</span>
+              <span class="block-title" style="font-size: 10.12pt;">Conflict &amp; Evacuation</span>
               <span class="block-date">JUNE 1586</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Relations with the local Secotan people had already soured in July 1585 when Grenville burned Aquascogoc village <strong>over a missing silver cup</strong>. By spring 1586, severe drought gripped the Carolina coast. Secotan ruler <strong>Chief Wingina</strong>—who took the wary name Pemisapan—stopped trading maize to armed English strangers while his own villagers went hungry.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Fearing Wingina was gathering inland warriors to wipe out the English fort, Governor Ralph Lane launched a pre-emptive raid on 1 June 1586, <strong>killing Chief Wingina</strong>. All local food trade stopped at once. Days later, when <strong>Sir Francis Drake</strong> anchored offshore after raiding Spanish Caribbean ports, Lane’s starving colonists boarded his ships and abandoned Roanoke.</p>
+              <p class="prose-p" style="font-size: 13.1pt; line-height: 1.65; margin-bottom: 8px;">Relations with the local Secotan people had already soured in July 1585 when Grenville burned Aquascogoc village <strong>over a missing silver cup</strong>. By spring 1586, severe drought gripped the Carolina coast. Secotan ruler <strong>Chief Wingina</strong>—who took the wary name Pemisapan—stopped trading maize to armed English strangers while his own villagers went hungry.</p>
+<p class="prose-p" style="font-size: 13.1pt; line-height: 1.65; margin-bottom: 0px;">Fearing Wingina was gathering inland warriors to wipe out the English fort, Governor Ralph Lane launched a pre-emptive raid on 1 June 1586, <strong>killing Chief Wingina</strong>. All local food trade stopped at once. Days later, when <strong>Sir Francis Drake</strong> anchored offshore after raiding Spanish Caribbean ports, Lane’s starving colonists boarded his ships and abandoned Roanoke.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> Why did killing Chief Wingina force Lane’s colonists to flee with Drake?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.83pt;"><strong>4.</strong> Why did killing Chief Wingina force Lane’s colonists to flee with Drake?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">The ‘Lost Colony’ &amp; Significance</span>
+              <span class="block-title" style="font-size: 10.12pt;">The ‘Lost Colony’ &amp; Significance</span>
               <span class="block-date">1587–1590</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Sending families rather than soldiers, Raleigh appointed artist <strong>John White</strong> governor of a second voyage in May 1587 carrying 115 men, women, and children to <strong>Virginia</strong>. Dropped back on Roanoke Island instead, White’s daughter gave birth there on 18 August 1587 to <strong>Virginia Dare</strong>—the first English child born in the Americas. Days later, White sailed home for urgent supplies.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Back in England, White could not sail relief ships for three years because Elizabeth held every vessel against the <strong>1588 Spanish Armada</strong>. When White finally reached silent Roanoke in August 1590, all settlers had vanished as the <strong>‘Lost Colony’</strong>, leaving only <strong>CROATOAN</strong> carved into a palisade post.</p>
+              <p class="prose-p" style="font-size: 13.1pt; line-height: 1.65; margin-bottom: 8px;">Sending families rather than soldiers, Raleigh appointed artist <strong>John White</strong> governor of a second voyage in May 1587 carrying 115 men, women, and children to <strong>Virginia</strong>. Dropped back on Roanoke Island instead, White’s daughter gave birth there on 18 August 1587 to <strong>Virginia Dare</strong>—the first English child born in the Americas. Days later, White sailed home for urgent supplies.</p>
+<p class="prose-p" style="font-size: 13.1pt; line-height: 1.65; margin-bottom: 0px;">Back in England, White could not sail relief ships for three years because Elizabeth held every vessel against the <strong>1588 Spanish Armada</strong>. When White finally reached silent Roanoke in August 1590, all settlers had vanished as the <strong>‘Lost Colony’</strong>, leaving only <strong>CROATOAN</strong> carved into a palisade post.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> Why did the 1588 Spanish Armada leave John White’s Roanoke settlers stranded?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.83pt;"><strong>5.</strong> Why did the 1588 Spanish Armada leave John White’s Roanoke settlers stranded?</div>
           </div>
       </div>
     </div>
@@ -1939,45 +1979,45 @@
         <b>Classroom &amp; Homework Retrieval Protocol:</b> Test your partner aloud or write full-sentence answers in your exercise book using the page references shown. Zero answers are printed so this classroom textbook remains reusable all year.
       </div>
 
-      <div class="quiz-grid " style="gap: 9.8px;">
+      <div class="quiz-grid " style="gap: 9.5px;">
         
-        <div class="quiz-card" style="padding: 10.5px 12px;">
+        <div class="quiz-card" style="padding: 10.1px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.5pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: Education and Leisure in Elizabethan England</span>
+            <span class="quiz-card-tt" style="font-size: 9.42pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: Education and Leisure in Elizabethan England</span>
             <span class="quiz-card-loc">pp. 4–5</span>
           </div>
-          <ol class="quiz-ol" start="1" style="font-size: 10.95pt; line-height: 1.47;">
-            <li style="margin-bottom: 4.6px;">How widespread was illiteracy among ordinary labourers in Elizabethan England?</li><li style="margin-bottom: 4.6px;">What percentages of men and women were literate by the end of Queen Elizabeth's reign?</li><li style="margin-bottom: 4.6px;">What language formed the core curriculum in Elizabethan grammar schools, studied through Virgil, Cicero, and Ovid?</li><li style="margin-bottom: 4.6px;">Who founded dozens of new town grammar schools in the 1560s and 1570s to replace dissolved monastic schools?</li><li style="margin-bottom: 0px;">Which two universities provided higher education in Elizabethan England for clergymen, physicians, and statesmen?</li>
+          <ol class="quiz-ol" start="1" style="font-size: 10.75pt; line-height: 1.45;">
+            <li style="margin-bottom: 4.4px;">How widespread was illiteracy among ordinary labourers in Elizabethan England?</li><li style="margin-bottom: 4.4px;">What percentages of men and women were literate by the end of Queen Elizabeth's reign?</li><li style="margin-bottom: 4.4px;">How did social class shape different educational routes for Elizabethan children beyond basic reading?</li><li style="margin-bottom: 4.4px;">What language formed the core curriculum in Elizabethan grammar schools, studied through Virgil, Cicero, and Ovid?</li><li style="margin-bottom: 0px;">Who founded dozens of new town grammar schools in the 1560s and 1570s to replace dissolved monastic schools?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 10.5px 12px;">
+        <div class="quiz-card" style="padding: 10.1px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.5pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: The Problem of the Poor and Vagabondage</span>
+            <span class="quiz-card-tt" style="font-size: 9.42pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: The Problem of the Poor and Vagabondage</span>
             <span class="quiz-card-loc">pp. 6–7</span>
           </div>
-          <ol class="quiz-ol" start="6" style="font-size: 10.95pt; line-height: 1.47;">
-            <li style="margin-bottom: 4.6px;">Which 1563 parliamentary law capped maximum wages for labourers even as food prices rose?</li><li style="margin-bottom: 4.6px;">What earlier Tudor monetary policy contributed to lingering price inflation during Elizabeth's reign?</li><li style="margin-bottom: 4.6px;">What proportion of English exports consisted of raw wool and woollen cloth during Elizabeth's reign?</li><li style="margin-bottom: 4.6px;">Into what profitable livestock farming did gentry landlords convert enclosed arable strip-fields?</li><li style="margin-bottom: 0px;">What term described landlords sharply driving up entry fines and farm rents on rural tenants?</li>
+          <ol class="quiz-ol" start="6" style="font-size: 10.75pt; line-height: 1.45;">
+            <li style="margin-bottom: 4.4px;">Which 1563 parliamentary law capped maximum wages for labourers even as food prices rose?</li><li style="margin-bottom: 4.4px;">What earlier Tudor monetary policy contributed to lingering price inflation during Elizabeth's reign?</li><li style="margin-bottom: 4.4px;">What proportion of English exports consisted of raw wool and woollen cloth during Elizabeth's reign?</li><li style="margin-bottom: 4.4px;">Into what profitable livestock farming did gentry landlords convert enclosed arable strip-fields?</li><li style="margin-bottom: 0px;">What term described landlords sharply driving up entry fines and farm rents on rural tenants?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 10.5px 12px;">
+        <div class="quiz-card" style="padding: 10.1px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.5pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: Exploration and Voyages of Discovery</span>
+            <span class="quiz-card-tt" style="font-size: 9.42pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: Exploration and Voyages of Discovery</span>
             <span class="quiz-card-loc">pp. 8–9</span>
           </div>
-          <ol class="quiz-ol" start="11" style="font-size: 10.95pt; line-height: 1.47;">
-            <li style="margin-bottom: 4.6px;">Which translated 1561 Spanish manual spread mathematical navigation skills among Elizabethan sea captains?</li><li style="margin-bottom: 4.6px;">Which North American Pacific territory did Francis Drake claim for Elizabeth during his voyage?</li><li style="margin-bottom: 4.6px;">What triangular sails mounted on the mizzenmast gave race-built galleons agile windward tacking?</li><li style="margin-bottom: 4.6px;">How did Sir John Hawkins improve Elizabethan warships from the 1570s?</li><li style="margin-bottom: 0px;">How did English merchants share the high cost and risk of funding distant ocean voyages?</li>
+          <ol class="quiz-ol" start="11" style="font-size: 10.75pt; line-height: 1.45;">
+            <li style="margin-bottom: 4.4px;">Which translated 1561 Spanish manual spread mathematical navigation skills among Elizabethan sea captains?</li><li style="margin-bottom: 4.4px;">Which North American Pacific territory did Francis Drake claim for Elizabeth during his voyage?</li><li style="margin-bottom: 4.4px;">What triangular sails mounted on the mizzenmast gave race-built galleons agile windward tacking?</li><li style="margin-bottom: 4.4px;">How did better navigation tools and redesigned ships together make long ocean voyages possible?</li><li style="margin-bottom: 0px;">How did English merchants share the high cost and risk of funding distant ocean voyages?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 10.5px 12px;">
+        <div class="quiz-card" style="padding: 10.1px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.5pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: Raleigh and the Colonisation of Virginia</span>
+            <span class="quiz-card-tt" style="font-size: 9.42pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: Raleigh and the Colonisation of Virginia</span>
             <span class="quiz-card-loc">pp. 10–11</span>
           </div>
-          <ol class="quiz-ol" start="16" style="font-size: 10.95pt; line-height: 1.47;">
-            <li style="margin-bottom: 4.6px;">Why did Sir Walter Raleigh send an initial scouting voyage to Virginia in 1584?</li><li style="margin-bottom: 4.6px;">What strategic advantage against Spain did Raleigh hope a Virginia colony would provide?</li><li style="margin-bottom: 4.6px;">Who served as the military governor of the 1585 Roanoke settlement on the ground?</li><li style="margin-bottom: 4.6px;">Which flagship of the 1585 Roanoke expedition ran aground, destroying the colonists' grain and seed food supplies?</li><li style="margin-bottom: 0px;">What vital supplies were ruined by seawater when the Tiger struck a sandbar at Ocracoke Inlet in June 1585?</li>
+          <ol class="quiz-ol" start="16" style="font-size: 10.75pt; line-height: 1.45;">
+            <li style="margin-bottom: 4.4px;">Why was the 1585 Roanoke settlement poorly equipped to survive on its own from arrival?</li><li style="margin-bottom: 4.4px;">What strategic advantage against Spain did Raleigh hope a Virginia colony would provide?</li><li style="margin-bottom: 4.4px;">Who served as the military governor of the 1585 Roanoke settlement on the ground?</li><li style="margin-bottom: 4.4px;">Which flagship of the 1585 Roanoke expedition ran aground, destroying the colonists' grain and seed food supplies?</li><li style="margin-bottom: 0px;">What vital supplies were ruined by seawater when the Tiger struck a sandbar at Ocracoke Inlet in June 1585?</li>
           </ol>
         </div>
       </div>

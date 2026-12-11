@@ -708,6 +708,38 @@
     .page-lesson-ks2 .block-prose .prose-p { text-align: left; hyphens: none; }
     .block-prose .prose-p:last-child { margin-bottom: 0; break-after: avoid; page-break-after: avoid; }
     .block-prose strong { font-weight: 700; color: #0b1324; }
+    .verso-bridge {
+      margin-top: auto;
+      padding: 5px 10px;
+      background: #f8fafc;
+      border: 1px solid rgba(15, 23, 42, 0.14);
+      border-left: 3px solid var(--navy, #0f172a);
+      border-radius: 3px;
+      font-family: 'Inter', sans-serif;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 28px;
+    }
+    .verso-bridge .bridge-pill {
+      font-size: 6.8pt;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: #ffffff;
+      background: var(--navy, #0f172a);
+      padding: 2px 6px;
+      border-radius: 2px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .verso-bridge .bridge-text {
+      font-size: 7.4pt;
+      font-weight: 600;
+      color: var(--muted, #334155);
+      line-height: 1.25;
+      overflow: hidden;
+    }
 
     /* ================= REFERENCE DOSSIER & VOCAB PAGES ================= */
     .ref-sec-label {
@@ -1121,7 +1153,7 @@
       </div>
       <p class="spine-lead">From the Kaiser’s abdication and Versailles to 1923 hyperinflation and Stresemann’s recovery.</p>
 
-      <div class="ms-list">
+      <div class="ms-list" style="gap: 3px;">
         <div class="ms-line"></div>
         
       <div class="ms-row">
@@ -1131,12 +1163,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">1</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Kaiser Abdicates &amp; Armistice Signed</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Kaiser Abdicates &amp; Armistice Signed</span>
             <span class="ms-stage-tag">Enquiry 1</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Kiel naval mutinies force Wilhelm II to flee to Holland; SPD leader Friedrich Ebert takes power as "November Criminals" sign the Armistice.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Kiel naval mutinies force Wilhelm II to flee to Holland; SPD leader Friedrich Ebert takes power as "November Criminals" sign the Armistice.</p>
         </div>
       </div>
 
@@ -1147,12 +1179,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">2</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Spartacist Uprising Crushed by Freikorps</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Spartacist Uprising Crushed by Freikorps</span>
             <span class="ms-stage-tag">Enquiry 1</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Rosa Luxemburg and Karl Liebknecht’s communist revolt in Berlin is crushed by right-wing ex-soldier Freikorps units.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Rosa Luxemburg and Karl Liebknecht’s communist revolt in Berlin is crushed by right-wing ex-soldier Freikorps units.</p>
         </div>
       </div>
 
@@ -1163,12 +1195,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">3</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Treaty of Versailles ("Diktat") Signed</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Treaty of Versailles ("Diktat") Signed</span>
             <span class="ms-stage-tag">Enquiry 2</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Article 231 War Guilt, £6.6 billion reparations, 100,000-man army cap, demilitarised Rhineland, and 13% territorial loss outrage Germans.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Article 231 War Guilt, £6.6 billion reparations, 100,000-man army cap, demilitarised Rhineland, and 13% territorial loss outrage Germans.</p>
         </div>
       </div>
 
@@ -1179,12 +1211,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">4</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Weimar Constitution Adopted</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Weimar Constitution Adopted</span>
             <span class="ms-stage-tag">Enquiry 1</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Universal suffrage at 20 ensures democracy, but Proportional Representation breeds weak coalitions and Article 48 allows presidential decrees.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Universal suffrage at 20 ensures democracy, but Proportional Representation breeds weak coalitions and Article 48 allows presidential decrees.</p>
         </div>
       </div>
 
@@ -1195,12 +1227,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">5</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">The Kapp Putsch in Berlin</span>
+            <span class="ms-title" style="font-size: 7.8pt;">The Kapp Putsch in Berlin</span>
             <span class="ms-stage-tag">Enquiry 2</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">5,000 Freikorps seize Berlin when ordered to disband; Army declines to shoot ("Reichswehr does not fire on Reichswehr"), defeated by general strike.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">5,000 Freikorps seize Berlin when ordered to disband; Army declines to shoot ("Reichswehr does not fire on Reichswehr"), defeated by general strike.</p>
         </div>
       </div>
 
@@ -1211,12 +1243,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">6</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Occupation of the Ruhr &amp; Hyperinflation</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Occupation of the Ruhr &amp; Hyperinflation</span>
             <span class="ms-stage-tag">Enquiry 2</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">French/Belgian troops seize Ruhr factories over unpaid reparations; printing money to pay striking workers sends bread to 200 billion marks.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">French/Belgian troops seize Ruhr factories over unpaid reparations; printing money to pay striking workers sends bread to 200 billion marks.</p>
         </div>
       </div>
 
@@ -1227,12 +1259,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">7</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Stresemann’s Rentenmark Ends Passive Resistance</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Stresemann’s Rentenmark Ends Passive Resistance</span>
             <span class="ms-stage-tag">Enquiry 3</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Gustav Stresemann calls off Ruhr strikes and replaces worthless marks with the land-backed Rentenmark (later Reichsmark, 1924).</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Gustav Stresemann calls off Ruhr strikes and replaces worthless marks with the land-backed Rentenmark (later Reichsmark, 1924).</p>
         </div>
       </div>
 
@@ -1243,12 +1275,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">8</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">The Dawes Plan Restores US Loans</span>
+            <span class="ms-title" style="font-size: 7.8pt;">The Dawes Plan Restores US Loans</span>
             <span class="ms-stage-tag">Enquiry 3</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Reduces annual reparations instalments and injects 800 million gold marks of US loans, reviving German factories—though "dancing on a volcano".</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Reduces annual reparations instalments and injects 800 million gold marks of US loans, reviving German factories—though "dancing on a volcano".</p>
         </div>
       </div>
 
@@ -1259,12 +1291,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">9</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Locarno Pact &amp; Entry into the League of Nations</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Locarno Pact &amp; Entry into the League of Nations</span>
             <span class="ms-stage-tag">Enquiry 3</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Germany voluntarily accepts its western borders with France/Belgium and joins the League Council as a respected Great Power.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Germany voluntarily accepts its western borders with France/Belgium and joins the League Council as a respected Great Power.</p>
         </div>
       </div>
 
@@ -1275,12 +1307,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">10</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Kellogg-Briand Pact, Young Plan &amp; Golden Twenties</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Kellogg-Briand Pact, Young Plan &amp; Golden Twenties</span>
             <span class="ms-stage-tag">Enquiry 3</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Reparations cut to £2 billion as Bauhaus architecture, Otto Dix art, Marlene Dietrich cinema, and "New Women" flourish alongside rural anger.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Reparations cut to £2 billion as Bauhaus architecture, Otto Dix art, Marlene Dietrich cinema, and "New Women" flourish alongside rural anger.</p>
         </div>
       </div>
       </div>
@@ -1342,37 +1374,39 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 12.7px;">
+          <div class="block-section spread-block" style="margin-bottom: 13.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">Mutiny on the High Seas: The Kiel Sailors' Revolt and Imperial Collapse</span>
+              <span class="block-title" style="font-size: 10.13pt;">Mutiny on the High Seas: The Kiel Sailors' Revolt and Imperial Collapse</span>
               <span class="block-date">1918</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.95pt; line-height: 1.75; margin-bottom: 12.2px;">By autumn 1918, Imperial Germany faced military collapse near the end of the First World War and bitter anger at home. Four years of the British <strong>Allied naval blockade</strong> had choked off food and fuel imports, causing severe food shortages and ‘Turnip Winter’ starvation that killed over 750,000 civilians. When German admirals ordered one suicidal final battle against the British fleet, exhausted crews refused to sail.</p>
-<p class="prose-p" style="font-size: 13.95pt; line-height: 1.75; margin-bottom: 0px;">Open revolt began with the mutiny of German sailors at <strong>Kiel</strong> on 3 November 1918, as 40,000 sailors seized warships and naval bases. Within days, mass strikes and <strong>political unrest</strong> swept German cities as workers’ and soldiers’ councils took over town halls. Although naval mutiny forced surrender, right-wing nationalists soon smeared the civilian politicians who made peace as the <strong>November Criminals</strong>.</p>
+              <p class="prose-p" style="font-size: 13.55pt; line-height: 1.71; margin-bottom: 12.5px;">By autumn 1918, Imperial Germany faced military collapse near the end of the First World War and bitter anger at home. Four years of the British <strong>Allied naval blockade</strong> had choked off food and fuel imports, causing severe food shortages and ‘Turnip Winter’ starvation that killed over 750,000 civilians. When German admirals ordered one suicidal final battle against the British fleet, exhausted crews refused to sail.</p>
+<p class="prose-p" style="font-size: 13.55pt; line-height: 1.71; margin-bottom: 0px;">Open revolt began with the mutiny of German sailors at <strong>Kiel</strong> on 3 November 1918, as 40,000 sailors seized warships and naval bases. Within days, mass strikes and <strong>political unrest</strong> swept German cities as workers’ and soldiers’ councils took over town halls. Although naval mutiny forced surrender, right-wing nationalists soon smeared the civilian politicians who made peace as the <strong>November Criminals</strong>.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> How did naval mutiny and civilian starvation force military leaders to surrender?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.83pt;"><strong>1.</strong> How did naval mutiny and civilian starvation force military leaders to surrender?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">Flight to the Border: The Abdication of Kaiser Wilhelm II and the Birth of the Republic</span>
+              <span class="block-title" style="font-size: 10.13pt;">Flight to the Border: The Abdication of Kaiser Wilhelm II and the Birth of the Republic</span>
               <span class="block-date">9 Nov 1918</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.95pt; line-height: 1.75; margin-bottom: 12.2px;">On 9 November 1918, general strikes paralysed Berlin as armed crowds surrounded government ministries. At army headquarters in Spa, Field Marshal Paul von Hindenburg warned Emperor Wilhelm II that front-line regiments would no longer obey orders. Chancellor Prince Max of Baden announced the <strong>abdication of the Kaiser</strong> that morning, ending five centuries of Hohenzollern dynasty rule.</p>
-<p class="prose-p" style="font-size: 13.95pt; line-height: 1.75; margin-bottom: 0px;">Wilhelm fled by royal train into neutral Dutch exile at dawn next day. Back in Berlin, moderate Social Democratic (SPD) politician <strong>Philipp Scheidemann</strong> rushed to a Reichstag window and proclaimed a <strong>new republic</strong> to prevent communists from declaring a Soviet republic first. Hours later, Prince Max handed the chancellorship to SPD leader <strong>Friedrich Ebert</strong>—soon branded one of the November Criminals.</p>
+              <p class="prose-p" style="font-size: 13.55pt; line-height: 1.71; margin-bottom: 12.5px;">On 9 November 1918, general strikes paralysed Berlin as armed crowds surrounded government ministries. At army headquarters in Spa, Field Marshal Paul von Hindenburg warned Emperor Wilhelm II that front-line regiments would no longer obey orders. Chancellor Prince Max of Baden announced the <strong>abdication of the Kaiser</strong> that morning, ending five centuries of Hohenzollern dynasty rule.</p>
+<p class="prose-p" style="font-size: 13.55pt; line-height: 1.71; margin-bottom: 0px;">Wilhelm fled by royal train into neutral Dutch exile at dawn next day. Back in Berlin, moderate Social Democratic (SPD) politician <strong>Philipp Scheidemann</strong> rushed to a Reichstag window and proclaimed a <strong>new republic</strong> to prevent communists from declaring a Soviet republic first. Hours later, Prince Max handed the chancellorship to SPD leader <strong>Friedrich Ebert</strong>—soon branded one of the November Criminals.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> Why did Scheidemann rush to proclaim a republic on 9 November 1918?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.83pt;"><strong>2.</strong> Why did Scheidemann rush to proclaim a republic on 9 November 1918?</div>
           </div>
       </div>
     </div>
+
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 5 (PART II)</span><span class="bridge-text">Stage 3: The Armistice &amp; The Ebert-Groener Pact: Forging a Secret Alliance with the Old Army · Stage 4: Flight from Berlin: The National Assembly Convened in Weimar · Stage 5: The Weimar Constitution: Progressive Universal Suffrage and Fatal Emergency Powers</span></div>
 
     <footer class="ftr">
       <span>The History Revision Hub · Enquiry 01: The Origins of the Republic</span>
@@ -1396,48 +1430,48 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
           <div class="block-section spread-block" style="margin-bottom: 10.5px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">The Armistice &amp; The Ebert-Groener Pact: Forging a Secret Alliance with the Old Army</span>
+              <span class="block-title" style="font-size: 9.7pt;">The Armistice &amp; The Ebert-Groener Pact: Forging a Secret Alliance with the Old Army</span>
               <span class="block-date">Nov 1918</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.4pt; line-height: 1.55; margin-bottom: 5.7px;">Taking office amid armed marches in Berlin, moderate socialist Chancellor <strong>Friedrich Ebert</strong> moved fast to prevent total collapse. On the night of 10 November 1918, Ebert made a secret telephone deal with <strong>General Wilhelm Groener</strong> of the Imperial Army. Groener promised the officer corps would crush communist uprisings provided Ebert protected traditional army discipline and officers’ rank.</p>
-<p class="prose-p" style="font-size: 12.4pt; line-height: 1.55; margin-bottom: 0px;">At dawn on 11 November 1918, civilian envoy <strong>Matthias Erzberger</strong> entered a French railway carriage in Compiègne forest and signed the <strong>armistice</strong>. Fighting stopped at once across the Western Front, yet generals like Hindenburg escaped public blame for defeat. Leaving civilian democrats to sign the surrender handed right-wing nationalists a lasting weapon against the infant republic.</p>
+              <p class="prose-p" style="font-size: 12.3pt; line-height: 1.57; margin-bottom: 6.3px;">Taking office amid armed marches in Berlin, moderate socialist Chancellor <strong>Friedrich Ebert</strong> moved fast to prevent total collapse. On the night of 10 November 1918, Ebert made a secret telephone deal with <strong>General Wilhelm Groener</strong> of the Imperial Army. Groener promised the officer corps would crush communist uprisings provided Ebert protected traditional army discipline and officers’ rank.</p>
+<p class="prose-p" style="font-size: 12.3pt; line-height: 1.57; margin-bottom: 0px;">At dawn on 11 November 1918, civilian envoy <strong>Matthias Erzberger</strong> entered a French railway carriage in Compiègne forest and signed the <strong>armistice</strong>. Fighting stopped at once across the Western Front, yet generals like Hindenburg escaped public blame for defeat. Leaving civilian democrats to sign the surrender handed right-wing nationalists a lasting weapon against the infant republic.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> Why did Ebert form a secret pact with the Imperial Army leadership?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.5pt;"><strong>3.</strong> Why did Ebert form a secret pact with the Imperial Army leadership?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 10.5px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">Flight from Berlin: The National Assembly Convened in Weimar</span>
+              <span class="block-title" style="font-size: 9.7pt;">Flight from Berlin: The National Assembly Convened in Weimar</span>
               <span class="block-date">Jan–Feb 1919</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.4pt; line-height: 1.55; margin-bottom: 5.7px;">In January 1919, nationwide elections for a constitutional convention drew a remarkable <strong>eighty-three percent</strong> voter turnout across Germany. Moderate pro-democratic parties won 76% of the ballots. Together they formed a broad coalition uniting the SPD, Catholic Centre Party, and German Democratic Party, and delegates soon elected Friedrich Ebert as the Republic’s first constitutional President.</p>
-<p class="prose-p" style="font-size: 12.4pt; line-height: 1.55; margin-bottom: 0px;">Because continuing street warfare and communist strikes made Berlin too dangerous for calm debate, newly elected deputies travelled south-west to quiet Weimar in February 1919. Meeting inside the <strong>National Theatre</strong>, the National Assembly drafted a modern parliamentary democracy. Choosing Weimar linked the new state with German poets and enlightenment culture rather than Prussian militarism.</p>
+              <p class="prose-p" style="font-size: 12.3pt; line-height: 1.57; margin-bottom: 6.3px;">In January 1919, nationwide elections for a constitutional convention drew a remarkable <strong>eighty-three percent</strong> voter turnout across Germany. Moderate pro-democratic parties won 76% of the ballots. Together they formed a broad coalition uniting the SPD, Catholic Centre Party, and German Democratic Party, and delegates soon elected Friedrich Ebert as the Republic’s first constitutional President.</p>
+<p class="prose-p" style="font-size: 12.3pt; line-height: 1.57; margin-bottom: 0px;">Because continuing street warfare and communist strikes made Berlin too dangerous for calm debate, newly elected deputies travelled south-west to quiet Weimar in February 1919. Meeting inside the <strong>National Theatre</strong>, the National Assembly drafted a modern parliamentary democracy. Choosing Weimar linked the new state with German poets and enlightenment culture rather than Prussian militarism.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> Why was the constitutional assembly held in Weimar rather than Berlin?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.5pt;"><strong>4.</strong> Why was the constitutional assembly held in Weimar rather than Berlin?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">The Weimar Constitution: Progressive Universal Suffrage and Fatal Emergency Powers</span>
+              <span class="block-title" style="font-size: 9.7pt;">The Weimar Constitution: Progressive Universal Suffrage and Fatal Emergency Powers</span>
               <span class="block-date">Aug 1919</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.4pt; line-height: 1.55; margin-bottom: 5.7px;">Signed into law in August 1919, the new <strong>Weimar Constitution</strong> combined bold democratic strengths with hidden dangers. It guaranteed free speech, press freedom, and religious equality while granting universal secret voting rights to <strong>citizens aged twenty</strong> and over. Voters elected the Reich President <strong>every 7 years</strong> and chose Reichstag deputies to pass national laws and taxes.</p>
-<p class="prose-p" style="font-size: 12.4pt; line-height: 1.55; margin-bottom: 0px;">Yet two deep structural weaknesses undermined stability from the start. <strong>Proportional Representation</strong> allocated seats strictly by vote share, so it allowed small fringe parties to multiply, causing unstable coalition governments. Worse still, <strong>Article 48</strong> was a constitutional clause allowing the President to bypass the Reichstag and rule by <strong>emergency decree</strong>, giving future authoritarians a legal shortcut to dictatorship.</p>
+              <p class="prose-p" style="font-size: 12.3pt; line-height: 1.57; margin-bottom: 6.3px;">Signed into law in August 1919, the new <strong>Weimar Constitution</strong> combined bold democratic strengths with hidden dangers. It guaranteed free speech, press freedom, and religious equality while granting universal secret voting rights to <strong>citizens aged twenty</strong> and over. Voters elected the Reich President <strong>every 7 years</strong> and chose Reichstag deputies to pass national laws and taxes.</p>
+<p class="prose-p" style="font-size: 12.3pt; line-height: 1.57; margin-bottom: 0px;">Yet two deep structural weaknesses undermined stability from the start. <strong>Proportional Representation</strong> allocated seats strictly by vote share, so it allowed small fringe parties to multiply, causing unstable coalition governments. Worse still, <strong>Article 48</strong> was a constitutional clause allowing the President to bypass the Reichstag and rule by <strong>emergency decree</strong>, giving future authoritarians a legal shortcut to dictatorship.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> Why did proportional representation and Article 48 weaken Weimar?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.5pt;"><strong>5.</strong> Why did proportional representation and Article 48 weaken Weimar?</div>
           </div>
       </div>
     </div>
@@ -1498,37 +1532,39 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13px;">
+          <div class="block-section spread-block" style="margin-bottom: 13.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">Red Flags in Berlin: The Spartacist Uprising and the Freikorps Bloodbath</span>
+              <span class="block-title" style="font-size: 10.13pt;">Red Flags in Berlin: The Spartacist Uprising and the Freikorps Bloodbath</span>
               <span class="block-date">Jan 1919</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.05pt; line-height: 1.76; margin-bottom: 12.5px;">Violent challenges to the Republic from Left and Right began in January 1919, when revolutionary communists tried to topple Ebert’s government. Led by <strong>Rosa Luxemburg</strong> and <strong>Karl Liebknecht</strong>, the communist <strong>Spartacist League</strong> called a general strike across Berlin. Tens of thousands of armed workers seized newspaper offices and railway stations.</p>
-<p class="prose-p" style="font-size: 14.05pt; line-height: 1.76; margin-bottom: 0px;">Lacking a reliable republican army, Defence Minister Gustav Noske turned to the <strong>Freikorps</strong>—volunteer units of demobilised imperial soldiers who hated communism. Armed with rifles, artillery, and flamethrowers, Freikorps brigades crushed the <strong>Spartacists</strong> in bloody street fighting and murdered Liebknecht and Luxemburg in custody. That bloodshed poisoned relations between Social Democrats and Communists throughout the Weimar years.</p>
+              <p class="prose-p" style="font-size: 13.55pt; line-height: 1.71; margin-bottom: 12.5px;">Violent challenges to the Republic from Left and Right began in January 1919, when revolutionary communists tried to topple Ebert’s government. Led by <strong>Rosa Luxemburg</strong> and <strong>Karl Liebknecht</strong>, the communist <strong>Spartacist League</strong> called a general strike across Berlin. Tens of thousands of armed workers seized newspaper offices and railway stations.</p>
+<p class="prose-p" style="font-size: 13.55pt; line-height: 1.71; margin-bottom: 0px;">Lacking a reliable republican army, Defence Minister Gustav Noske turned to the <strong>Freikorps</strong>—volunteer units of demobilised imperial soldiers who hated communism. Armed with rifles, artillery, and flamethrowers, Freikorps brigades crushed the <strong>Spartacists</strong> in bloody street fighting and murdered Liebknecht and Luxemburg in custody. That bloodshed poisoned relations between Social Democrats and Communists throughout the Weimar years.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> Why did the government rely on right-wing paramilitaries to crush the Spartacists?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.83pt;"><strong>1.</strong> Why did the government rely on right-wing paramilitaries to crush the Spartacists?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">The Diktat of Versailles: War Guilt, Reparations and the 'Stab in the Back' Legend</span>
+              <span class="block-title" style="font-size: 10.13pt;">The Diktat of Versailles: War Guilt, Reparations and the 'Stab in the Back' Legend</span>
               <span class="block-date">Jun 1919</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.05pt; line-height: 1.76; margin-bottom: 12.5px;">On 28 June 1919, Allied threats to resume the war forced German envoys to sign the <strong>Treaty of Versailles</strong>. Despised across Germany as a humiliating <strong><em>Diktat</em></strong> (dictated peace), its harsh terms fuelled the early unpopularity of the Republic. <strong>Article 231</strong>—the War Guilt Clause, forcing Germany to accept total blame for the war—justified £6.6 billion in reparations.</p>
-<p class="prose-p" style="font-size: 14.05pt; line-height: 1.76; margin-bottom: 0px;">Versailles also stripped Germany of 13% of its European land and all overseas colonies, demilitarised the Rhineland, and capped the army at <strong>100,000 men</strong> without tanks or aircraft. Furious generals and nationalists spread the <strong>‘stab in the back’</strong> theory (<em>Dolchstoss</em>), falsely claiming that socialists and Jews had betrayed an unbeaten German army in 1918.</p>
+              <p class="prose-p" style="font-size: 13.55pt; line-height: 1.71; margin-bottom: 12.5px;">On 28 June 1919, Allied threats to resume the war forced German envoys to sign the <strong>Treaty of Versailles</strong>. Despised across Germany as a humiliating <strong><em>Diktat</em></strong> (dictated peace), its harsh terms fuelled the early unpopularity of the Republic. <strong>Article 231</strong>—the War Guilt Clause, forcing Germany to accept total blame for the war—justified £6.6 billion in reparations.</p>
+<p class="prose-p" style="font-size: 13.55pt; line-height: 1.71; margin-bottom: 0px;">Versailles also stripped Germany of 13% of its European land and all overseas colonies, demilitarised the Rhineland, and capped the army at <strong>100,000 men</strong> without tanks or aircraft. Furious generals and nationalists spread the <strong>‘stab in the back’</strong> theory (<em>Dolchstoss</em>), falsely claiming that socialists and Jews had betrayed an unbeaten German army in 1918.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How did the Versailles Treaty foster deep nationalist hatred of the Republic?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.83pt;"><strong>2.</strong> How did the Versailles Treaty foster deep nationalist hatred of the Republic?</div>
           </div>
       </div>
     </div>
+
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 7 (PART II)</span><span class="bridge-text">Stage 3: The Ehrhardt Brigade Marches: The Kapp Putsch and the General Strike · Stage 4: Bullets from the Shadows: The Assassinations of Erzberger and Rathenau · Stage 5: French Troops in the Ruhr &amp; The Mark Collapses: The Nightmare of Hyperinflation</span></div>
 
     <footer class="ftr">
       <span>The History Revision Hub · Enquiry 02: Early Challenges to the Republic</span>
@@ -1552,48 +1588,48 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 11px;">
+          <div class="block-section spread-block" style="margin-bottom: 10.9px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">The Ehrhardt Brigade Marches: The Kapp Putsch and the General Strike</span>
+              <span class="block-title" style="font-size: 9.75pt;">The Ehrhardt Brigade Marches: The Kapp Putsch and the General Strike</span>
               <span class="block-date">Mar 1920</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.5pt; line-height: 1.56; margin-bottom: 5.9px;">In March 1920, violent backlash erupted on the right when Ebert’s cabinet tried to disband <strong>Freikorps</strong> brigades under Versailles troop limits. Led by nationalist official <strong>Wolfgang Kapp</strong> and General Walther von Lüttwitz, 5,000 armed marine brigadiers marched into Berlin in the <strong>Kapp Putsch</strong>. Declaring a new nationalist government, they forced Ebert’s cabinet to flee south to Stuttgart.</p>
-<p class="prose-p" style="font-size: 12.5pt; line-height: 1.56; margin-bottom: 0px;">When Ebert ordered the regular army (<em>Reichswehr</em>) to shoot the rebels, General Hans von Seeckt flatly refused. He declared coldly: <em>‘Reichswehr does not fire upon Reichswehr.’</em> Saved instead by trade unions, Ebert’s government called on the workers of Berlin to launch a <strong>General Strike</strong>. Shutting off water, gas, coal, and trams paralysed Berlin until Kapp fled after four days.</p>
+              <p class="prose-p" style="font-size: 12.4pt; line-height: 1.58; margin-bottom: 6.5px;">In March 1920, violent backlash erupted on the right when Ebert’s cabinet tried to disband <strong>Freikorps</strong> brigades under Versailles troop limits. Led by nationalist official <strong>Wolfgang Kapp</strong> and General Walther von Lüttwitz, 5,000 armed marine brigadiers marched into Berlin in the <strong>Kapp Putsch</strong>. Declaring a new nationalist government, they forced Ebert’s cabinet to flee south to Stuttgart.</p>
+<p class="prose-p" style="font-size: 12.4pt; line-height: 1.58; margin-bottom: 0px;">When Ebert ordered the regular army (<em>Reichswehr</em>) to shoot the rebels, General Hans von Seeckt flatly refused. He declared coldly: <em>‘Reichswehr does not fire upon Reichswehr.’</em> Saved instead by trade unions, Ebert’s government called on the workers of Berlin to launch a <strong>General Strike</strong>. Shutting off water, gas, coal, and trams paralysed Berlin until Kapp fled after four days.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> Why did the army refuse to defend Ebert against the right-wing putsch?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.54pt;"><strong>3.</strong> Why did the army refuse to defend Ebert against the right-wing putsch?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 11px;">
+          <div class="block-section spread-block" style="margin-bottom: 10.9px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">Bullets from the Shadows: The Assassinations of Erzberger and Rathenau</span>
+              <span class="block-title" style="font-size: 9.75pt;">Bullets from the Shadows: The Assassinations of Erzberger and Rathenau</span>
               <span class="block-date">1921–1922</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.5pt; line-height: 1.56; margin-bottom: 5.9px;">When open street coups failed to topple Weimar democracy, right-wing extremists turned to targeted murder through secret squads like <strong>Organisation Consul</strong>. Formed by ex-Freikorps officers sworn to destroy the Republic, these nationalist terror gangs carried out over <strong>350 political assassinations</strong> across Germany between 1919 and 1922 to shatter parliamentary stability.</p>
-<p class="prose-p" style="font-size: 12.5pt; line-height: 1.56; margin-bottom: 0px;">In August 1921, Organisation Consul gunmen shot dead finance reformer <strong>Matthias Erzberger</strong> in the Black Forest for signing the 1918 Armistice. In June 1922, assassins ambushed Jewish Foreign Minister <strong>Walther Rathenau</strong> in his open car in Berlin with submachine guns and a grenade. Left-wing rebels were executed harshly, whereas biased imperial judges gave right-wing killers light prison terms.</p>
+              <p class="prose-p" style="font-size: 12.4pt; line-height: 1.58; margin-bottom: 6.5px;">When open street coups failed to topple Weimar democracy, right-wing extremists turned to targeted murder through secret squads like <strong>Organisation Consul</strong>. Formed by ex-Freikorps officers sworn to destroy the Republic, these nationalist terror gangs carried out over <strong>350 political assassinations</strong> across Germany between 1919 and 1922 to shatter parliamentary stability.</p>
+<p class="prose-p" style="font-size: 12.4pt; line-height: 1.58; margin-bottom: 0px;">In August 1921, Organisation Consul gunmen shot dead finance reformer <strong>Matthias Erzberger</strong> in the Black Forest for signing the 1918 Armistice. In June 1922, assassins ambushed Jewish Foreign Minister <strong>Walther Rathenau</strong> in his open car in Berlin with submachine guns and a grenade. Left-wing rebels were executed harshly, whereas biased imperial judges gave right-wing killers light prison terms.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> How did judicial bias protect right-wing nationalist assassins?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.54pt;"><strong>4.</strong> How did judicial bias protect right-wing nationalist assassins?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">French Troops in the Ruhr &amp; The Mark Collapses: The Nightmare of Hyperinflation</span>
+              <span class="block-title" style="font-size: 9.75pt;">French Troops in the Ruhr &amp; The Mark Collapses: The Nightmare of Hyperinflation</span>
               <span class="block-date">1923</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.5pt; line-height: 1.56; margin-bottom: 5.9px;">Germany’s sharpest challenges of 1923 erupted in January because Germany had failed to pay its scheduled reparations of coal and timber toward its <strong>£6.6 billion</strong> bill. Sixty thousand soldiers launched the <strong>French occupation of the Ruhr</strong> alongside Belgian troops, seizing mines and steelworks across Germany’s industrial heartland. Chancellor Wilhelm Cuno urged <strong>Passive Resistance</strong>, paying Ruhr workers to strike by printing paper banknotes.</p>
-<p class="prose-p" style="font-size: 12.5pt; line-height: 1.56; margin-bottom: 0px;">As Ruhr tax income stopped and printing presses ran day and night, Germany plunged into catastrophic <strong>hyperinflation</strong>. By November 1923, one loaf of bread cost <strong>201 billion marks</strong> and workers carried wages home in wheelbarrows twice daily. Worst hit were the <strong>middle classes</strong>, because their life savings and fixed pensions became completely worthless overnight, eroding middle-class faith in democracy.</p>
+              <p class="prose-p" style="font-size: 12.4pt; line-height: 1.58; margin-bottom: 6.5px;">Germany’s sharpest challenges of 1923 erupted in January because Germany had failed to pay its scheduled reparations of coal and timber toward its <strong>£6.6 billion</strong> bill. Sixty thousand soldiers launched the <strong>French occupation of the Ruhr</strong> alongside Belgian troops, seizing mines and steelworks across Germany’s industrial heartland. Chancellor Wilhelm Cuno urged <strong>Passive Resistance</strong>, paying Ruhr workers to strike by printing paper banknotes.</p>
+<p class="prose-p" style="font-size: 12.4pt; line-height: 1.58; margin-bottom: 0px;">As Ruhr tax income stopped and printing presses ran day and night, Germany plunged into catastrophic <strong>hyperinflation</strong>. By November 1923, one loaf of bread cost <strong>201 billion marks</strong> and workers carried wages home in wheelbarrows twice daily. Worst hit were the <strong>middle classes</strong>, because their life savings and fixed pensions became completely worthless overnight, eroding middle-class faith in democracy.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> How did passive resistance in the Ruhr trigger runaway hyperinflation?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.54pt;"><strong>5.</strong> How did passive resistance in the Ruhr trigger runaway hyperinflation?</div>
           </div>
       </div>
     </div>
@@ -1654,37 +1690,39 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 14.5px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">Burning the Trillion-Mark Notes: Stresemann and the Miracle of the Rentenmark</span>
+              <span class="block-title" style="font-size: 10.22pt;">Burning the Trillion-Mark Notes: Stresemann and the Miracle of the Rentenmark</span>
               <span class="block-date">Nov 1923</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">In August 1923, amid economic ruin, moderate People’s Party leader <strong>Gustav Stresemann</strong> became Chancellor of a broad coalition before serving as Foreign Minister until 1929. Driving Weimar’s <strong>economic recovery</strong>, Stresemann bravely called off passive resistance in the Ruhr that September so factories could reopen. He also cut state spending and civil service jobs to steady the national budget.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">In November 1923, Stresemann replaced worthless paper notes with a strictly limited temporary currency called the <strong>Rentenmark</strong>. Tied directly to German property, agricultural and industrial land values, it steadied shop prices at once. In August 1924, an independent central bank replaced it with the permanent gold-backed <strong>Reichsmark</strong>, restoring lasting confidence in German money.</p>
+              <p class="prose-p" style="font-size: 13.75pt; line-height: 1.72; margin-bottom: 13.1px;">In August 1923, amid economic ruin, moderate People’s Party leader <strong>Gustav Stresemann</strong> became Chancellor of a broad coalition before serving as Foreign Minister until 1929. Driving Weimar’s <strong>economic recovery</strong>, Stresemann bravely called off passive resistance in the Ruhr that September so factories could reopen. He also cut state spending and civil service jobs to steady the national budget.</p>
+<p class="prose-p" style="font-size: 13.75pt; line-height: 1.72; margin-bottom: 0px;">In November 1923, Stresemann replaced worthless paper notes with a strictly limited temporary currency called the <strong>Rentenmark</strong>. Tied directly to German property, agricultural and industrial land values, it steadied shop prices at once. In August 1924, an independent central bank replaced it with the permanent gold-backed <strong>Reichsmark</strong>, restoring lasting confidence in German money.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> How did the Rentenmark restore basic confidence in the monetary system?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.9pt;"><strong>1.</strong> How did the Rentenmark restore basic confidence in the monetary system?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">Wall Street Gold: The Dawes Plan and the Influx of American Loans</span>
+              <span class="block-title" style="font-size: 10.22pt;">Wall Street Gold: The Dawes Plan and the Influx of American Loans</span>
               <span class="block-date">1924</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Pursuing realistic diplomacy called <em>Erfüllungspolitik</em> (fulfilment)—complying with Allied terms to win peaceful revisions—Stresemann agreed the <strong>Dawes Plan</strong> with American banker Charles Dawes in <strong>1924</strong>. Total reparations stayed at £6.6 billion on paper, yet annual payments dropped to an affordable one billion marks at first, rising later only as German industry expanded.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Crucially, the Dawes settlement brought French troops out of the Ruhr by 1925 and unlocked an influx of <strong>American loans</strong> totalling <strong>800 million gold marks</strong>. Over the next five years, Wall Street loans and investment worth nearly three billion dollars modernised German coalmines, chemical works, railways, and housing. Yet building recovery on short-term American credit left Germany dangerously exposed.</p>
+              <p class="prose-p" style="font-size: 13.75pt; line-height: 1.72; margin-bottom: 13.1px;">Pursuing realistic diplomacy called <em>Erfüllungspolitik</em> (fulfilment)—complying with Allied terms to win peaceful revisions—Stresemann agreed the <strong>Dawes Plan</strong> with American banker Charles Dawes in <strong>1924</strong>. Total reparations stayed at £6.6 billion on paper, yet annual payments dropped to an affordable one billion marks at first, rising later only as German industry expanded.</p>
+<p class="prose-p" style="font-size: 13.75pt; line-height: 1.72; margin-bottom: 0px;">Crucially, the Dawes settlement brought French troops out of the Ruhr by 1925 and unlocked an influx of <strong>American loans</strong> totalling <strong>800 million gold marks</strong>. Over the next five years, Wall Street loans and investment worth nearly three billion dollars modernised German coalmines, chemical works, railways, and housing. Yet building recovery on short-term American credit left Germany dangerously exposed.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> Why did American loans provide temporary relief but leave Germany vulnerable?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.9pt;"><strong>2.</strong> Why did American loans provide temporary relief but leave Germany vulnerable?</div>
           </div>
       </div>
     </div>
+
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 9 (PART II)</span><span class="bridge-text">Stage 3: The Spirit of Reconciliation: The Locarno Treaties and Demilitarising the Rhineland · Stage 4: Return to the World Stage: Germany Joins the League of Nations · Stage 5: Dancing on a Volcano: The Kellogg-Briand Pact, the Young Plan and Hidden Vulnerabilities</span></div>
 
     <footer class="ftr">
       <span>The History Revision Hub · Enquiry 03: The Recovery of the Republic</span>
@@ -1708,48 +1746,48 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 11.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 11.1px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">The Spirit of Reconciliation: The Locarno Treaties and Demilitarising the Rhineland</span>
+              <span class="block-title" style="font-size: 9.7pt;">The Spirit of Reconciliation: The Locarno Treaties and Demilitarising the Rhineland</span>
               <span class="block-date">1925</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.55pt; line-height: 1.57; margin-bottom: 6px;">Stresemann matched financial reform with patient diplomacy to win international acceptance for Germany abroad. In October 1925, he met British, French, Belgian, and Italian leaders in Switzerland to sign the <strong>Locarno Pact</strong>. Unlike Versailles, Germany voluntarily recognised its western borders as permanent, giving up <strong>Alsace-Lorraine</strong> while promising to revise eastern borders only by peaceful agreement.</p>
-<p class="prose-p" style="font-size: 12.55pt; line-height: 1.57; margin-bottom: 0px;">Under Locarno, every signatory also backed permanent Rhineland demilitarisation, reassuring France against invasion while barring another French occupation of the Ruhr. Hailed across Europe as the warm ‘Spirit of Locarno’, the treaty ended Germany’s bitter post-war isolation, and Allied governments withdrew occupation troops from Cologne in early 1926.</p>
+              <p class="prose-p" style="font-size: 12.3pt; line-height: 1.59; margin-bottom: 6.7px;">Stresemann matched financial reform with patient diplomacy to win international acceptance for Germany abroad. In October 1925, he met British, French, Belgian, and Italian leaders in Switzerland to sign the <strong>Locarno Pact</strong>. Unlike Versailles, Germany voluntarily recognised its western borders as permanent, giving up <strong>Alsace-Lorraine</strong> while promising to revise eastern borders only by peaceful agreement.</p>
+<p class="prose-p" style="font-size: 12.3pt; line-height: 1.59; margin-bottom: 0px;">Under Locarno, every signatory also backed permanent Rhineland demilitarisation, reassuring France against invasion while barring another French occupation of the Ruhr. Hailed across Europe as the warm ‘Spirit of Locarno’, the treaty ended Germany’s bitter post-war isolation, and Allied governments withdrew occupation troops from Cologne in early 1926.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> How did the Locarno Treaties break Germany’s post-war diplomatic isolation?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.5pt;"><strong>3.</strong> How did the Locarno Treaties break Germany’s post-war diplomatic isolation?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 11.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 11.1px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">Return to the World Stage: Germany Joins the League of Nations</span>
+              <span class="block-title" style="font-size: 9.7pt;">Return to the World Stage: Germany Joins the League of Nations</span>
               <span class="block-date">Sep 1926</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.55pt; line-height: 1.57; margin-bottom: 6px;">Locarno’s trust paved the way for Stresemann’s greatest diplomatic triumph in September <strong>1926</strong>: joining the <strong>League of Nations</strong>. Welcomed unanimously into the peacekeeping assembly at Geneva, Germany immediately received a permanent seat on the <strong>League of Nations Council</strong> alongside Britain, France, Italy, and Japan. Seven years after Versailles, Germany sat once again as an equal great power.</p>
-<p class="prose-p" style="font-size: 12.55pt; line-height: 1.57; margin-bottom: 0px;">Sitting at Geneva’s top table let Stresemann speak up peacefully for German-speaking minorities in Poland and Czechoslovakia while pressing for early Rhineland troop withdrawals. In December 1926, Stresemann and French Foreign Minister Aristide Briand shared the <strong>Nobel Peace Prize</strong>, though German nationalists attacked Stresemann for cooperating with former enemies.</p>
+              <p class="prose-p" style="font-size: 12.3pt; line-height: 1.59; margin-bottom: 6.7px;">Locarno’s trust paved the way for Stresemann’s greatest diplomatic triumph in September <strong>1926</strong>: joining the <strong>League of Nations</strong>. Welcomed unanimously into the peacekeeping assembly at Geneva, Germany immediately received a permanent seat on the <strong>League of Nations Council</strong> alongside Britain, France, Italy, and Japan. Seven years after Versailles, Germany sat once again as an equal great power.</p>
+<p class="prose-p" style="font-size: 12.3pt; line-height: 1.59; margin-bottom: 0px;">Sitting at Geneva’s top table let Stresemann speak up peacefully for German-speaking minorities in Poland and Czechoslovakia while pressing for early Rhineland troop withdrawals. In December 1926, Stresemann and French Foreign Minister Aristide Briand shared the <strong>Nobel Peace Prize</strong>, though German nationalists attacked Stresemann for cooperating with former enemies.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> Why was admission to the League of Nations a major victory for Stresemann?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.5pt;"><strong>4.</strong> Why was admission to the League of Nations a major victory for Stresemann?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">Dancing on a Volcano: The Kellogg-Briand Pact, the Young Plan and Hidden Vulnerabilities</span>
+              <span class="block-title" style="font-size: 9.7pt;">Dancing on a Volcano: The Kellogg-Briand Pact, the Young Plan and Hidden Vulnerabilities</span>
               <span class="block-date">1928–1929</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.55pt; line-height: 1.57; margin-bottom: 6px;">In August 1928, Germany joined sixty-two nations in signing the <strong>Kellogg-Briand Pact</strong>, renouncing war as an instrument of national policy. Building on the Dawes settlement, Stresemann then negotiated the <strong>Young Plan</strong> in August 1929. It slashed total reparations from <strong>£6.6 billion to £2 billion</strong>, stretched smaller annual payments until 1988, and secured full Allied withdrawal from the Rhineland by 1930.</p>
-<p class="prose-p" style="font-size: 12.55pt; line-height: 1.57; margin-bottom: 0px;">Furious nationalists led by press baron Alfred Hugenberg and <strong>Adolf Hitler</strong> launched a noisy referendum campaign against paying another pfennig. Although four million Germans voted with the nationalists, the Young Plan passed in parliament. Days before dying of a stroke in October 1929, Stresemann gave a grim warning about borrowed prosperity: <em>“Germany is dancing on a volcano.”</em></p>
+              <p class="prose-p" style="font-size: 12.3pt; line-height: 1.59; margin-bottom: 6.7px;">In August 1928, Germany joined sixty-two nations in signing the <strong>Kellogg-Briand Pact</strong>, renouncing war as an instrument of national policy. Building on the Dawes settlement, Stresemann then negotiated the <strong>Young Plan</strong> in August 1929. It slashed total reparations from <strong>£6.6 billion to £2 billion</strong>, stretched smaller annual payments until 1988, and secured full Allied withdrawal from the Rhineland by 1930.</p>
+<p class="prose-p" style="font-size: 12.3pt; line-height: 1.59; margin-bottom: 0px;">Furious nationalists led by press baron Alfred Hugenberg and <strong>Adolf Hitler</strong> launched a noisy referendum campaign against paying another pfennig. Although four million Germans voted with the nationalists, the Young Plan passed in parliament. Days before dying of a stroke in October 1929, Stresemann gave a grim warning about borrowed prosperity: <em>“Germany is dancing on a volcano.”</em></p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> Why did right-wing nationalists fiercely oppose the Young Plan?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.5pt;"><strong>5.</strong> Why did right-wing nationalists fiercely oppose the Young Plan?</div>
           </div>
       </div>
     </div>
@@ -1810,37 +1848,39 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 12.1px;">
+          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">Wages, Tenements and Pensions: Standard of Living and Unemployment Insurance in the Twenties</span>
+              <span class="block-title" style="font-size: 10.06pt;">Wages, Tenements and Pensions: Standard of Living and Unemployment Insurance in the Twenties</span>
               <span class="block-date">Wages &amp; Welfare</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.75pt; line-height: 1.73; margin-bottom: 11.5px;">Between 1924 and 1929, Weimar Germany saw welcome changes in the standard of living for industrial workers as factories reopened. Hourly real wages climbed steadily—rising <strong>25%</strong> overall between 1925 and 1928—while working hours moved toward an eight-hour day. Even so, debt-burdened farmers and the <strong>middle classes</strong> of shopkeepers and clerks felt squeezed by taxes and big business.</p>
-<p class="prose-p" style="font-size: 13.75pt; line-height: 1.73; margin-bottom: 0px;">Welfare protection widened significantly in 1927 when parliament passed the <strong>Unemployment Insurance Act</strong>. Funded by 3% wage contributions split between employers and workers, it guaranteed weekly jobless benefits for <strong>over seventeen million workers</strong>. Municipal councils and housing societies also built <strong>over 2 million modern homes</strong> fitted with running water and electricity, easing city overcrowding.</p>
+              <p class="prose-p" style="font-size: 13.4pt; line-height: 1.69; margin-bottom: 12px;">Between 1924 and 1929, Weimar Germany saw welcome changes in the standard of living for industrial workers as factories reopened. Hourly real wages climbed steadily—rising <strong>25%</strong> overall between 1925 and 1928—while working hours moved toward an eight-hour day. Even so, debt-burdened farmers and the <strong>middle classes</strong> of shopkeepers and clerks felt squeezed by taxes and big business.</p>
+<p class="prose-p" style="font-size: 13.4pt; line-height: 1.69; margin-bottom: 0px;">Welfare protection widened significantly in 1927 when parliament passed the <strong>Unemployment Insurance Act</strong>. Funded by 3% wage contributions split between employers and workers, it guaranteed weekly jobless benefits for <strong>over seventeen million workers</strong>. Municipal councils and housing societies also built <strong>over 2 million modern homes</strong> fitted with running water and electricity, easing city overcrowding.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> How did welfare legislation and real wage growth raise living standards?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.78pt;"><strong>1.</strong> How did welfare legislation and real wage growth raise living standards?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">The Bubikopf and the Vote: The Emancipation and Clashes of the 'New Woman'</span>
+              <span class="block-title" style="font-size: 10.06pt;">The Bubikopf and the Vote: The Emancipation and Clashes of the 'New Woman'</span>
               <span class="block-date">The New Woman</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.75pt; line-height: 1.73; margin-bottom: 11.5px;">The Golden Years also brought bold changes in the position of women in work, politics, and leisure. Guaranteed equal voting rights under the Weimar Constitution, women turned out strongly at elections. As a result, Germany had a higher proportion of female Reichstag deputies (roughly 10%) than Britain or the USA, while women expanded into <strong>clerical, retail, and teaching roles</strong>.</p>
-<p class="prose-p" style="font-size: 13.75pt; line-height: 1.73; margin-bottom: 0px;">In big cities like Berlin, wage-earning young typists and shop assistants embraced the <strong>‘New Woman’ (<em>Neue Frau</em>)</strong>. Rejecting stiff imperial corsets and chaperones, they wore the <em>Bubikopf</em> short bobbed haircut, cosmetics, and knee-length dresses while visiting cafés and cinemas freely. Yet working-class wives still faced double shifts at home, and male unions resented married ‘double-earners’.</p>
+              <p class="prose-p" style="font-size: 13.4pt; line-height: 1.69; margin-bottom: 12px;">The Golden Years also brought bold changes in the position of women in work, politics, and leisure. Guaranteed equal voting rights under the Weimar Constitution, women turned out strongly at elections. As a result, Germany had a higher proportion of female Reichstag deputies (roughly 10%) than Britain or the USA, while women expanded into <strong>clerical, retail, and teaching roles</strong>.</p>
+<p class="prose-p" style="font-size: 13.4pt; line-height: 1.69; margin-bottom: 0px;">In big cities like Berlin, wage-earning young typists and shop assistants embraced the <strong>‘New Woman’ (<em>Neue Frau</em>)</strong>. Rejecting stiff imperial corsets and chaperones, they wore the <em>Bubikopf</em> short bobbed haircut, cosmetics, and knee-length dresses while visiting cafés and cinemas freely. Yet working-class wives still faced double shifts at home, and male unions resented married ‘double-earners’.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> Why did urban women experience new freedoms while traditional roles persisted?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.78pt;"><strong>2.</strong> Why did urban women experience new freedoms while traditional roles persisted?</div>
           </div>
       </div>
     </div>
+
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 11 (PART II)</span><span class="bridge-text">Stage 3: Glass, Steel and Functional Design: Walter Gropius and the Bauhaus Revolution · Stage 4: Neue Sachlichkeit &amp; Weimar Cinema: Otto Dix, The Cabinet of Dr. Caligari and Modernist Irony · Stage 5: The Conservative Backlash: Degeneracy Accusations and the Cultural Fault Lines of the Republic</span></div>
 
     <footer class="ftr">
       <span>The History Revision Hub · Enquiry 04: Changes in Society</span>
@@ -1864,48 +1904,48 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 11.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 11.1px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">Glass, Steel and Functional Design: Walter Gropius and the Bauhaus Revolution</span>
+              <span class="block-title" style="font-size: 9.78pt;">Glass, Steel and Functional Design: Walter Gropius and the Bauhaus Revolution</span>
               <span class="block-date">Bauhaus Design</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.55pt; line-height: 1.57; margin-bottom: 6px;">Once imperial censorship vanished in 1918, bold <strong>cultural changes</strong> flourished across German cities, led by developments in architecture. Architect Walter Gropius had founded the <strong>Bauhaus school</strong> in 1919 to unite fine artists, engineers, and modern craftsmen. In 1925, the school moved into a famous steel, concrete, and glass campus at Dessau.</p>
-<p class="prose-p" style="font-size: 12.55pt; line-height: 1.57; margin-bottom: 0px;">Rejecting heavy nineteenth-century stone carvings and gilded decoration, Bauhaus teachers taught one clear design rule: <strong>form must follow practical function</strong>. Using steel frames, flat roofs, tubular metal chairs, and wide glass curtain walls, Bauhaus designers created sunlit workers’ flats and affordable everyday furniture. Before long, Weimar’s functionalist architecture was reshaping modern city skylines across the world.</p>
+              <p class="prose-p" style="font-size: 12.45pt; line-height: 1.59; margin-bottom: 6.6px;">Once imperial censorship vanished in 1918, bold <strong>cultural changes</strong> flourished across German cities, led by developments in architecture. Architect Walter Gropius had founded the <strong>Bauhaus school</strong> in 1919 to unite fine artists, engineers, and modern craftsmen. In 1925, the school moved into a famous steel, concrete, and glass campus at Dessau.</p>
+<p class="prose-p" style="font-size: 12.45pt; line-height: 1.59; margin-bottom: 0px;">Rejecting heavy nineteenth-century stone carvings and gilded decoration, Bauhaus teachers taught one clear design rule: <strong>form must follow practical function</strong>. Using steel frames, flat roofs, tubular metal chairs, and wide glass curtain walls, Bauhaus designers created sunlit workers’ flats and affordable everyday furniture. Before long, Weimar’s functionalist architecture was reshaping modern city skylines across the world.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> How did the Bauhaus school embody modern functionalist design?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.56pt;"><strong>3.</strong> How did the Bauhaus school embody modern functionalist design?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 11.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 11.1px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">Neue Sachlichkeit &amp; Weimar Cinema: Otto Dix, The Cabinet of Dr. Caligari and Modernist Irony</span>
+              <span class="block-title" style="font-size: 9.78pt;">Neue Sachlichkeit &amp; Weimar Cinema: Otto Dix, The Cabinet of Dr. Caligari and Modernist Irony</span>
               <span class="block-date">New Objectivity Art</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.55pt; line-height: 1.57; margin-bottom: 6px;">Equally daring innovation reshaped Weimar art as painters turned away from dreamy pre-war romanticism toward <strong>New Objectivity (<em>Neue Sachlichkeit</em>)</strong>. Scarred by First World War trench slaughter and post-war street hunger, avant-garde artists refused to romanticise German society. Instead, they painted modern urban life with cold realism and biting satire.</p>
-<p class="prose-p" style="font-size: 12.55pt; line-height: 1.57; margin-bottom: 0px;">Two disillusioned war veterans—<strong>Otto Dix and George Grosz</strong>—led this movement across Berlin and Dresden galleries. Their paintings juxtaposed mutilated war veterans and corrupt industrialists on city pavements. Depicting legless trench beggars beside greedy profiteers, generals, and cabaret dancers, their canvases exposed the raw social wounds beneath Weimar’s glittering surface.</p>
+              <p class="prose-p" style="font-size: 12.45pt; line-height: 1.59; margin-bottom: 6.6px;">Equally daring innovation reshaped Weimar art as painters turned away from dreamy pre-war romanticism toward <strong>New Objectivity (<em>Neue Sachlichkeit</em>)</strong>. Scarred by First World War trench slaughter and post-war street hunger, avant-garde artists refused to romanticise German society. Instead, they painted modern urban life with cold realism and biting satire.</p>
+<p class="prose-p" style="font-size: 12.45pt; line-height: 1.59; margin-bottom: 0px;">Two disillusioned war veterans—<strong>Otto Dix and George Grosz</strong>—led this movement across Berlin and Dresden galleries. Their paintings juxtaposed mutilated war veterans and corrupt industrialists on city pavements. Depicting legless trench beggars beside greedy profiteers, generals, and cabaret dancers, their canvases exposed the raw social wounds beneath Weimar’s glittering surface.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> Why did Neue Sachlichkeit painters reject traditional romantic art?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.56pt;"><strong>4.</strong> Why did Neue Sachlichkeit painters reject traditional romantic art?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">The Conservative Backlash: Degeneracy Accusations and the Cultural Fault Lines of the Republic</span>
+              <span class="block-title" style="font-size: 9.78pt;">The Conservative Backlash: Degeneracy Accusations and the Cultural Fault Lines of the Republic</span>
               <span class="block-date">Cinema &amp; Backlash</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.55pt; line-height: 1.57; margin-bottom: 6px;">Weimar cinema won world acclaim too, centred on Europe’s largest, best-equipped film stages at <strong>UFA film studios</strong> in Babelsberg near Berlin. Visionary director <strong>Fritz Lang</strong> amazed international audiences with his futuristic silent epic <em>Metropolis</em> (1927). Other German landmarks included <em>The Cabinet of Dr Caligari</em> and Walter Ruttmann’s innovative documentary <em>Berlin: Symphony of a Metropolis</em> (1927).</p>
-<p class="prose-p" style="font-size: 12.55pt; line-height: 1.57; margin-bottom: 0px;">Yet Berlin’s daring cabaret clubs, open nightlife, and modernist galleries provoked bitter anger across conservative small towns, churches, and nationalist groups. Traditionalists denounced Weimar culture as un-German, decadent, and morally degenerate, branding modernism ‘Cultural Bolshevism’. That deep cultural divide alienated millions of rural and middle-class Germans from the Republic long before the Depression struck.</p>
+              <p class="prose-p" style="font-size: 12.45pt; line-height: 1.59; margin-bottom: 6.6px;">Weimar cinema won world acclaim too, centred on Europe’s largest, best-equipped film stages at <strong>UFA film studios</strong> in Babelsberg near Berlin. Visionary director <strong>Fritz Lang</strong> amazed international audiences with his futuristic silent epic <em>Metropolis</em> (1927). Other German landmarks included <em>The Cabinet of Dr Caligari</em> and Walter Ruttmann’s innovative documentary <em>Berlin: Symphony of a Metropolis</em> (1927).</p>
+<p class="prose-p" style="font-size: 12.45pt; line-height: 1.59; margin-bottom: 0px;">Yet Berlin’s daring cabaret clubs, open nightlife, and modernist galleries provoked bitter anger across conservative small towns, churches, and nationalist groups. Traditionalists denounced Weimar culture as un-German, decadent, and morally degenerate, branding modernism ‘Cultural Bolshevism’. That deep cultural divide alienated millions of rural and middle-class Germans from the Republic long before the Depression struck.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> Why did conservative Germans view Berlin culture as degenerate?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.56pt;"><strong>5.</strong> Why did conservative Germans view Berlin culture as degenerate?</div>
           </div>
       </div>
     </div>

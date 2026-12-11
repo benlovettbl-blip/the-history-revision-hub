@@ -708,6 +708,38 @@
     .page-lesson-ks2 .block-prose .prose-p { text-align: left; hyphens: none; }
     .block-prose .prose-p:last-child { margin-bottom: 0; break-after: avoid; page-break-after: avoid; }
     .block-prose strong { font-weight: 700; color: #0b1324; }
+    .verso-bridge {
+      margin-top: auto;
+      padding: 5px 10px;
+      background: #f8fafc;
+      border: 1px solid rgba(15, 23, 42, 0.14);
+      border-left: 3px solid var(--navy, #0f172a);
+      border-radius: 3px;
+      font-family: 'Inter', sans-serif;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 28px;
+    }
+    .verso-bridge .bridge-pill {
+      font-size: 6.8pt;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: #ffffff;
+      background: var(--navy, #0f172a);
+      padding: 2px 6px;
+      border-radius: 2px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .verso-bridge .bridge-text {
+      font-size: 7.4pt;
+      font-weight: 600;
+      color: var(--muted, #334155);
+      line-height: 1.25;
+      overflow: hidden;
+    }
 
     /* ================= REFERENCE DOSSIER & VOCAB PAGES ================= */
     .ref-sec-label {
@@ -1121,7 +1153,7 @@
       </div>
       <p class="spine-lead">From the Great Turn and Ukrainian Famine to Magnitogorsk, 1936 Family Code, and June 1940 decrees.</p>
 
-      <div class="ms-list">
+      <div class="ms-list" style="gap: 3px;">
         <div class="ms-line"></div>
         
       <div class="ms-row">
@@ -1131,12 +1163,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">1</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Gosplan Launches First Five-Year Plan ("Great Turn")</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Gosplan Launches First Five-Year Plan ("Great Turn")</span>
             <span class="ms-stage-tag">Enquiry 2</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Replacing NEP markets, state planners demand soaring coal, iron, oil, and electricity targets, building Magnitogorsk and Dnieproges.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Replacing NEP markets, state planners demand soaring coal, iron, oil, and electricity targets, building Magnitogorsk and Dnieproges.</p>
         </div>
       </div>
 
@@ -1147,12 +1179,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">2</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Forced Collectivisation &amp; "Liquidation of the Kulaks"</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Forced Collectivisation &amp; "Liquidation of the Kulaks"</span>
             <span class="ms-stage-tag">Enquiry 1</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">25,000 urban activists compel peasant households into kolkhozy; rich and defiant families are shot or deported to Siberia.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">25,000 urban activists compel peasant households into kolkhozy; rich and defiant families are shot or deported to Siberia.</p>
         </div>
       </div>
 
@@ -1163,12 +1195,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">3</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">"Dizzy with Success" Pause Before Second Drive</span>
+            <span class="ms-title" style="font-size: 7.8pt;">"Dizzy with Success" Pause Before Second Drive</span>
             <span class="ms-stage-tag">Enquiry 1</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Mass livestock slaughter and village riots briefly slow quotas before renewed coercion places over 90% of farms in collectives by 1936.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Mass livestock slaughter and village riots briefly slow quotas before renewed coercion places over 90% of farms in collectives by 1936.</p>
         </div>
       </div>
 
@@ -1179,12 +1211,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">4</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Law of Five Ears &amp; Catastrophic Ukrainian Famine</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Law of Five Ears &amp; Catastrophic Ukrainian Famine</span>
             <span class="ms-stage-tag">Enquiry 1</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Blacklists, internal blockades, and exported grain cause 5–7 million starvation deaths (Holodomor in Ukraine, Kazakhstan, and Volga).</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Blacklists, internal blockades, and exported grain cause 5–7 million starvation deaths (Holodomor in Ukraine, Kazakhstan, and Volga).</p>
         </div>
       </div>
 
@@ -1195,12 +1227,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">5</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Internal Passports Trap Collective Peasants on Farms</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Internal Passports Trap Collective Peasants on Farms</span>
             <span class="ms-stage-tag">Enquiry 3</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Urban identity passes lock starved villagers out of cities, creating a second-class peasant status resembling new serfdom.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Urban identity passes lock starved villagers out of cities, creating a second-class peasant status resembling new serfdom.</p>
         </div>
       </div>
 
@@ -1211,12 +1243,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">6</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Second Five-Year Plan &amp; Eastern Industrial Giants</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Second Five-Year Plan &amp; Eastern Industrial Giants</span>
             <span class="ms-stage-tag">Enquiry 2</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">New Urals steel plants, Moscow Metro palaces, and machine factories transform the USSR into Europe’s leading heavy manufacturer.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">New Urals steel plants, Moscow Metro palaces, and machine factories transform the USSR into Europe’s leading heavy manufacturer.</p>
         </div>
       </div>
 
@@ -1227,12 +1259,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">7</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Aleksei Stakhanov’s 102-Ton Coal Shift &amp; Shock Brigades</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Aleksei Stakhanov’s 102-Ton Coal Shift &amp; Shock Brigades</span>
             <span class="ms-stage-tag">Enquiry 2</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Stakhanovite heroics raise work norms across factories while non-meeting labourers face cuts or sabotage accusations.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Stakhanovite heroics raise work norms across factories while non-meeting labourers face cuts or sabotage accusations.</p>
         </div>
       </div>
 
@@ -1243,12 +1275,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">8</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Conservative Family Code &amp; Women’s Double Burden</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Conservative Family Code &amp; Women’s Double Burden</span>
             <span class="ms-stage-tag">Enquiry 4</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Stalin bans abortion and tightens divorce to boost birthrates while women reach 43% of industrial labour with few crèches.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Stalin bans abortion and tightens divorce to boost birthrates while women reach 43% of industrial labour with few crèches.</p>
         </div>
       </div>
 
@@ -1259,12 +1291,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">9</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Russification, Alphabet Shifts &amp; Korean Deportations</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Russification, Alphabet Shifts &amp; Korean Deportations</span>
             <span class="ms-stage-tag">Enquiry 4</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Mandatory Russian schooling replaces Arabic/Latin scripts and NKVD cattle cars deport 172,000 Soviet Koreans to Central Asia.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Mandatory Russian schooling replaces Arabic/Latin scripts and NKVD cattle cars deport 172,000 Soviet Koreans to Central Asia.</p>
         </div>
       </div>
 
@@ -1275,12 +1307,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">10</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Third Plan Arms Switch &amp; Harsh Labour Discipline Laws</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Third Plan Arms Switch &amp; Harsh Labour Discipline Laws</span>
             <span class="ms-stage-tag">Enquiry 2 &amp; 3</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Rearmament doubles tank output alongside workbooks and June 1940 decrees jailing workers for 21 minutes’ lateness.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Rearmament doubles tank output alongside workbooks and June 1940 decrees jailing workers for 21 minutes’ lateness.</p>
         </div>
       </div>
       </div>
@@ -1342,37 +1374,39 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 10mm; padding-left: 3.6mm; padding-right: 3.6mm; padding-top: 4px;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 28px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">Reasons for Ending the NEP &amp; Collectivisation</span>
+              <span class="block-title" style="font-size: 10.6pt;">Reasons for Ending the NEP &amp; Collectivisation</span>
               <span class="block-date">1928 – 1929</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Between 1928 and 1929, Stalin abruptly ended Lenin’s <strong>NEP</strong> to transform Soviet <strong>agriculture</strong>. His Five-Year Plans needed millions of new city workers fed on cheap state bread. Moscow also had to export surplus wheat abroad to buy Western machinery.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Stalin’s reasons for <strong>collectivisation</strong> were ideological too. Merging tiny family strips into collective farms (<em>kolkhozes</em>) promised modern <strong>mechanisation</strong> through shared tractors. Equally vital, ending private farming shattered capitalist independence across the countryside.</p>
+              <p class="prose-p" style="font-size: 14.6pt; line-height: 1.94; margin-bottom: 18.8px;">Between 1928 and 1929, Stalin abruptly ended Lenin’s <strong>NEP</strong> to transform Soviet <strong>agriculture</strong>. His Five-Year Plans needed millions of new city workers fed on cheap state bread. Moscow also had to export surplus wheat abroad to buy Western machinery.</p>
+<p class="prose-p" style="font-size: 14.6pt; line-height: 1.94; margin-bottom: 0px;">Stalin’s reasons for <strong>collectivisation</strong> were ideological too. Merging tiny family strips into collective farms (<em>kolkhozes</em>) promised modern <strong>mechanisation</strong> through shared tractors. Equally vital, ending private farming shattered capitalist independence across the countryside.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> Why did Stalin end the NEP and launch collective farming in 1929?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>1.</strong> Why did Stalin end the NEP and launch collective farming in 1929?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">Nature of Collective Farms &amp; Tractor Stations</span>
+              <span class="block-title" style="font-size: 10.6pt;">Nature of Collective Farms &amp; Tractor Stations</span>
               <span class="block-date">1929 – 1932</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">The organisation of collectives relied on fierce coercion. In late 1929, Moscow sent 25,000 fanatical urban activists alongside OGPU police into villages. Peasants were forced to sign away strips, ploughs and horses into giant <em>kolkhozes</em>—covering over ninety per cent of farmland by 1937.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">On a <em>kolkhoz</em>, state grain quotas always came first while families shared leftover workday pay. Moscow policed farms through 2,500 <strong>Machine Tractor Stations (MTS)</strong>. MTS depots rented scarce tractors for heavy fees and housed political officers watching every harvest.</p>
+              <p class="prose-p" style="font-size: 14.6pt; line-height: 1.94; margin-bottom: 18.8px;">The organisation of collectives relied on fierce coercion. In late 1929, Moscow sent 25,000 fanatical urban activists alongside OGPU police into villages. Peasants were forced to sign away strips, ploughs and horses into giant <em>kolkhozes</em>—covering over ninety per cent of farmland by 1937.</p>
+<p class="prose-p" style="font-size: 14.6pt; line-height: 1.94; margin-bottom: 0px;">On a <em>kolkhoz</em>, state grain quotas always came first while families shared leftover workday pay. Moscow policed farms through 2,500 <strong>Machine Tractor Stations (MTS)</strong>. MTS depots rented scarce tractors for heavy fees and housed political officers watching every harvest.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How were collectives organised and controlled through tractor stations?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>2.</strong> How were collectives organised and controlled through tractor stations?</div>
           </div>
       </div>
     </div>
+
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 5 (PART II)</span><span class="bridge-text">Stage 3: “Liquidation of the Kulaks as a Class” · Stage 4: Peasant Resistance &amp; Livestock Slaughter · Stage 5: The Famine in Ukraine (Holodomor) &amp; Overall Impact</span></div>
 
     <footer class="ftr">
       <span>The History Revision Hub · Enquiry 01: Collectivisation, Kulaks &amp; the Famine in Ukraine</span>
@@ -1396,48 +1430,48 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 15.9px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">“Liquidation of the Kulaks as a Class”</span>
+              <span class="block-title" style="font-size: 10.39pt;">“Liquidation of the Kulaks as a Class”</span>
               <span class="block-date">1929 – 1933</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">To frighten hesitant villagers, Stalin launched a ruthless attack on the <strong>kulaks</strong> in December 1929, ordering them liquidated as a class. Originally meaning wealthier farmers hiring labour, the label trapped anyone owning two cows or a tin roof. Jealous neighbours and Party quotas soon condemned ordinary hardworking families.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">OGPU squads smashed doors, stripped families of warm coats and shot resisters. Roughly 1.8 million people were crammed into cattle trains bound for Siberia, the Urals and Kazakhstan. Deporting Russia’s best farmers wrecked farming skills and crippled collective harvests.</p>
+              <p class="prose-p" style="font-size: 13.6pt; line-height: 1.7; margin-bottom: 9.1px;">To frighten hesitant villagers, Stalin launched a ruthless attack on the <strong>kulaks</strong> in December 1929, ordering them liquidated as a class. Originally meaning wealthier farmers hiring labour, the label trapped anyone owning two cows or a tin roof. Jealous neighbours and Party quotas soon condemned ordinary hardworking families.</p>
+<p class="prose-p" style="font-size: 13.6pt; line-height: 1.7; margin-bottom: 0px;">OGPU squads smashed doors, stripped families of warm coats and shot resisters. Roughly 1.8 million people were crammed into cattle trains bound for Siberia, the Urals and Kazakhstan. Deporting Russia’s best farmers wrecked farming skills and crippled collective harvests.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> How did the attack on the kulaks harm farming during collectivisation?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.04pt;"><strong>3.</strong> How did the attack on the kulaks harm farming during collectivisation?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 15.9px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">Peasant Resistance &amp; Livestock Slaughter</span>
+              <span class="block-title" style="font-size: 10.39pt;">Peasant Resistance &amp; Livestock Slaughter</span>
               <span class="block-date">1930 – 1933</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Collectivisation faced widespread opposition across Soviet villages. Women often led <em>bab’i bunty</em> ("women’s riots") surrounding officials with pitchforks because soldiers hesitated to shoot mothers. Elsewhere, angry villagers burned kolkhoz barns and murdered Party enforcers.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Most devastatingly, peasants butchered their animals rather than surrender them unpaid. Between 1929 and 1933, Soviet horses halved to 16 million while cattle fell nearly half and sheep dropped two-thirds. Alarmed, Stalin blamed local bosses briefly in March 1930 ("Dizzy with Success") before forcing everyone back inside.</p>
+              <p class="prose-p" style="font-size: 13.6pt; line-height: 1.7; margin-bottom: 9.1px;">Collectivisation faced widespread opposition across Soviet villages. Women often led <em>bab’i bunty</em> ("women’s riots") surrounding officials with pitchforks because soldiers hesitated to shoot mothers. Elsewhere, angry villagers burned kolkhoz barns and murdered Party enforcers.</p>
+<p class="prose-p" style="font-size: 13.6pt; line-height: 1.7; margin-bottom: 0px;">Most devastatingly, peasants butchered their animals rather than surrender them unpaid. Between 1929 and 1933, Soviet horses halved to 16 million while cattle fell nearly half and sheep dropped two-thirds. Alarmed, Stalin blamed local bosses briefly in March 1930 ("Dizzy with Success") before forcing everyone back inside.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> How did peasants oppose collectivisation and damage farm output?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.04pt;"><strong>4.</strong> How did peasants oppose collectivisation and damage farm output?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">The Famine in Ukraine (Holodomor) &amp; Overall Impact</span>
+              <span class="block-title" style="font-size: 10.39pt;">The Famine in Ukraine (Holodomor) &amp; Overall Impact</span>
               <span class="block-date">1932 – 1933</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">The grim peak struck in 1932–33 with the catastrophic <strong>Famine in Ukraine</strong> (called <em>Holodomor</em>), Kazakhstan and southern Russia. Suspecting Ukrainian sabotage despite falling yields, Moscow kept enforcing impossible grain quotas. Blacklisted villages lost food supplies, and the "Law of Five Ears" punished picking fallen wheat with shooting.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">NKVD troops cordoned railways to trap starving families while ships exported wheat overseas for factory machines. Up to seven million citizens died—around four million in Ukraine alone. Although grain yields lagged, state seizures doubled to feed factory towns and crush village independence.</p>
+              <p class="prose-p" style="font-size: 13.6pt; line-height: 1.7; margin-bottom: 9.1px;">The grim peak struck in 1932–33 with the catastrophic <strong>Famine in Ukraine</strong> (called <em>Holodomor</em>), Kazakhstan and southern Russia. Suspecting Ukrainian sabotage despite falling yields, Moscow kept enforcing impossible grain quotas. Blacklisted villages lost food supplies, and the "Law of Five Ears" punished picking fallen wheat with shooting.</p>
+<p class="prose-p" style="font-size: 13.6pt; line-height: 1.7; margin-bottom: 0px;">NKVD troops cordoned railways to trap starving families while ships exported wheat overseas for factory machines. Up to seven million citizens died—around four million in Ukraine alone. Although grain yields lagged, state seizures doubled to feed factory towns and crush village independence.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> Why was the 1932–33 Ukrainian famine so deadly for villages?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.04pt;"><strong>5.</strong> Why was the 1932–33 Ukrainian famine so deadly for villages?</div>
           </div>
       </div>
     </div>
@@ -1498,37 +1532,39 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 18.7px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">Reasons for Stalin’s Rapid Industrialisation Drive</span>
+              <span class="block-title" style="font-size: 10.6pt;">Reasons for Stalin’s Rapid Industrialisation Drive</span>
               <span class="block-date">1928 – 1931</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Stalin’s urgent motives for rapid <strong>industrialisation</strong> blended military survival with the failings of the NEP. By 1928 Soviet iron and coal lagged far behind Britain, Germany and the USA. In 1931 Stalin warned: "We are fifty or a hundred years behind advanced countries—catch up in ten years or they crush us."</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Economically, "Socialism in One Country" needed steel, tractors and tanks made at home without capitalist loans. Replacing slow NEP workshops with giant blast furnaces also expanded the Soviet working class. Rapid growth visibly proved socialist planning beat Western Great Depression unemployment.</p>
+              <p class="prose-p" style="font-size: 14.6pt; line-height: 1.84; margin-bottom: 16px;">Stalin’s urgent motives for rapid <strong>industrialisation</strong> blended military survival with the failings of the NEP. By 1928 Soviet iron and coal lagged far behind Britain, Germany and the USA. In 1931 Stalin warned: "We are fifty or a hundred years behind advanced countries—catch up in ten years or they crush us."</p>
+<p class="prose-p" style="font-size: 14.6pt; line-height: 1.84; margin-bottom: 0px;">Economically, "Socialism in One Country" needed steel, tractors and tanks made at home without capitalist loans. Replacing slow NEP workshops with giant blast furnaces also expanded the Soviet working class. Rapid growth visibly proved socialist planning beat Western Great Depression unemployment.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> Why did Stalin launch rapid industrialisation and replace the NEP?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>1.</strong> Why did Stalin launch rapid industrialisation and replace the NEP?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">Gosplan &amp; the Three Five-Year Plans</span>
+              <span class="block-title" style="font-size: 10.6pt;">Gosplan &amp; the Three Five-Year Plans</span>
               <span class="block-date">1928 – 1941</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Rather than letting prices guide output, Moscow empowered central agency <strong>Gosplan</strong> to run three <strong>Five-Year Plans</strong>. Gosplan drafted mammoth books setting binding tonnage quotas for every coal mine and mill. Managers were even ordered to hit First Plan goals in four years.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">The First Plan (1928–32) prioritised heavy foundations: coal, iron, steel and oil. The Second Plan (1933–37) continued steel while expanding railways, engineering, electricity and the Moscow Metro, briefly promising lighter consumer goods. By 1938, Hitler’s rise forced the Third Plan (1938–41)—cut short by Germany’s 1941 invasion—to switch desperately into tanks, aircraft and military munitions.</p>
+              <p class="prose-p" style="font-size: 14.6pt; line-height: 1.84; margin-bottom: 16px;">Rather than letting prices guide output, Moscow empowered central agency <strong>Gosplan</strong> to run three <strong>Five-Year Plans</strong>. Gosplan drafted mammoth books setting binding tonnage quotas for every coal mine and mill. Managers were even ordered to hit First Plan goals in four years.</p>
+<p class="prose-p" style="font-size: 14.6pt; line-height: 1.84; margin-bottom: 0px;">The First Plan (1928–32) prioritised heavy foundations: coal, iron, steel and oil. The Second Plan (1933–37) continued steel while expanding railways, engineering, electricity and the Moscow Metro, briefly promising lighter consumer goods. By 1938, Hitler’s rise forced the Third Plan (1938–41)—cut short by Germany’s 1941 invasion—to switch desperately into tanks, aircraft and military munitions.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How did Gosplan steer the three Five-Year Plans between 1928 and 1941?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>2.</strong> How did Gosplan steer the three Five-Year Plans between 1928 and 1941?</div>
           </div>
       </div>
     </div>
+
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 7 (PART II)</span><span class="bridge-text">Stage 3: Spectacular Industrial Successes · Stage 4: Failures, Botched Quality &amp; Forced Labour · Stage 5: The Stakhanovite Movement &amp; Piece-Rate Pressure</span></div>
 
     <footer class="ftr">
       <span>The History Revision Hub · Enquiry 02: Industrialisation, Five-Year Plans &amp; Stakhanovites</span>
@@ -1552,48 +1588,48 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 15.9px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">Spectacular Industrial Successes</span>
+              <span class="block-title" style="font-size: 10.39pt;">Spectacular Industrial Successes</span>
               <span class="block-date">1928 – 1940</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">By crude output, the Five-Year Plans achieved remarkable <strong>successes</strong>. Between 1928 and 1940, Soviet coal quadrupled from 35 million to 166 million tonnes while steel soared to 18 million tonnes. Electricity output grew nearly tenfold, lifting the USSR into Europe’s second-largest industrial giant.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Iconic cities and dams sprang from bare steppe: Magnitogorsk steelworks in the Urals, Kuznetsk coal mines and the giant Dnieproges hydroelectric dam. Stalingrad tractor factories were built ready to convert fast into tanks. Putting major factories east of the Urals positioned Soviet war output safely before invasion hit in 1941.</p>
+              <p class="prose-p" style="font-size: 13.6pt; line-height: 1.7; margin-bottom: 9.1px;">By crude output, the Five-Year Plans achieved remarkable <strong>successes</strong>. Between 1928 and 1940, Soviet coal quadrupled from 35 million to 166 million tonnes while steel soared to 18 million tonnes. Electricity output grew nearly tenfold, lifting the USSR into Europe’s second-largest industrial giant.</p>
+<p class="prose-p" style="font-size: 13.6pt; line-height: 1.7; margin-bottom: 0px;">Iconic cities and dams sprang from bare steppe: Magnitogorsk steelworks in the Urals, Kuznetsk coal mines and the giant Dnieproges hydroelectric dam. Stalingrad tractor factories were built ready to convert fast into tanks. Putting major factories east of the Urals positioned Soviet war output safely before invasion hit in 1941.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> What major successes did Stalin’s Five-Year Plans achieve by 1941?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.04pt;"><strong>3.</strong> What major successes did Stalin’s Five-Year Plans achieve by 1941?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 15.9px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">Failures, Botched Quality &amp; Forced Labour</span>
+              <span class="block-title" style="font-size: 10.39pt;">Failures, Botched Quality &amp; Forced Labour</span>
               <span class="block-date">1929 – 1941</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Yet behind booming Five-Year Plan totals lay major <strong>failures</strong>. Measuring output solely by weight encouraged brittle tractors and huge unusable metal bolts. Managers faked output books to dodge arrest, while ordinary clothes, shoes and soap ran desperately short.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Megaprojects also relied heavily on lethal Gulag forced labour. Over 126,000 prisoners hacked frozen rock by hand to dig the Belomor Canal in twenty winter months. Roughly 25,000 workers perished building a canal too shallow for battleships, while 1937–38 purges decimated skilled engineers.</p>
+              <p class="prose-p" style="font-size: 13.6pt; line-height: 1.7; margin-bottom: 9.1px;">Yet behind booming Five-Year Plan totals lay major <strong>failures</strong>. Measuring output solely by weight encouraged brittle tractors and huge unusable metal bolts. Managers faked output books to dodge arrest, while ordinary clothes, shoes and soap ran desperately short.</p>
+<p class="prose-p" style="font-size: 13.6pt; line-height: 1.7; margin-bottom: 0px;">Megaprojects also relied heavily on lethal Gulag forced labour. Over 126,000 prisoners hacked frozen rock by hand to dig the Belomor Canal in twenty winter months. Roughly 25,000 workers perished building a canal too shallow for battleships, while 1937–38 purges decimated skilled engineers.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> What failures and human costs hid behind Five-Year Plan output?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.04pt;"><strong>4.</strong> What failures and human costs hid behind Five-Year Plan output?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">The Stakhanovite Movement &amp; Piece-Rate Pressure</span>
+              <span class="block-title" style="font-size: 10.39pt;">The Stakhanovite Movement &amp; Piece-Rate Pressure</span>
               <span class="block-date">1935 – 1940</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">In August 1935, Donbas miner Alexei Stakhanov allegedly cut 102 tonnes of coal in one six-hour shift—fourteen times his normal quota. Seizing this feat, Stalin launched the <strong>Stakhanovite Movement</strong>. Record-breakers won medals, bonuses and scarce Moscow flats to inspire non-stop socialist effort.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Privately, extra helpers cleared coal behind Stakhanov during a staged publicity shift. Worse for ordinary shopfloors, Gosplan raised baseline daily targets up to thirty per cent across mines and factories. Exhausted colleagues worked harder for the same pay—and some angrily smashed hated Stakhanovites’ tools.</p>
+              <p class="prose-p" style="font-size: 13.6pt; line-height: 1.7; margin-bottom: 9.1px;">In August 1935, Donbas miner Alexei Stakhanov allegedly cut 102 tonnes of coal in one six-hour shift—fourteen times his normal quota. Seizing this feat, Stalin launched the <strong>Stakhanovite Movement</strong>. Record-breakers won medals, bonuses and scarce Moscow flats to inspire non-stop socialist effort.</p>
+<p class="prose-p" style="font-size: 13.6pt; line-height: 1.7; margin-bottom: 0px;">Privately, extra helpers cleared coal behind Stakhanov during a staged publicity shift. Worse for ordinary shopfloors, Gosplan raised baseline daily targets up to thirty per cent across mines and factories. Exhausted colleagues worked harder for the same pay—and some angrily smashed hated Stakhanovites’ tools.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> What was the Stakhanovite Movement, and how did factory workers react to it?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.04pt;"><strong>5.</strong> What was the Stakhanovite Movement, and how did factory workers react to it?</div>
           </div>
       </div>
     </div>
@@ -1654,37 +1690,39 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 9.75mm; padding-left: 3.15mm; padding-right: 3.15mm; padding-top: 3.5px;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 27.5px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">Living Conditions in Booming Soviet Towns</span>
+              <span class="block-title" style="font-size: 10.6pt;">Living Conditions in Booming Soviet Towns</span>
               <span class="block-date">1928 – 1938</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Between 1926 and 1939, the USSR’s urban population doubled as twenty million peasants moved into expanding <strong>towns</strong>. Yet Gosplan poured concrete into steel mills rather than flats. In Moscow and Leningrad, families squeezed into cramped <strong>kommunalki</strong>—sharing one stove, toilet and corridor between crowded single rooms.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">In brand-new steel towns like Magnitogorsk, families endured freezing wooden tents and mud barracks without running water. Food rationing returned from 1929 to 1935. Working mothers spent hours queueing daily for coarse bread or a single pair of boots.</p>
+              <p class="prose-p" style="font-size: 14.6pt; line-height: 1.94; margin-bottom: 18.5px;">Between 1926 and 1939, the USSR’s urban population doubled as twenty million peasants moved into expanding <strong>towns</strong>. Yet Gosplan poured concrete into steel mills rather than flats. In Moscow and Leningrad, families squeezed into cramped <strong>kommunalki</strong>—sharing one stove, toilet and corridor between crowded single rooms.</p>
+<p class="prose-p" style="font-size: 14.6pt; line-height: 1.94; margin-bottom: 0px;">In brand-new steel towns like Magnitogorsk, families endured freezing wooden tents and mud barracks without running water. Food rationing returned from 1929 to 1935. Working mothers spent hours queueing daily for coarse bread or a single pair of boots.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> What were daily living conditions like inside overcrowded 1930s towns?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>1.</strong> What were daily living conditions like inside overcrowded 1930s towns?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">Working Conditions, Discipline &amp; Internal Passports</span>
+              <span class="block-title" style="font-size: 10.6pt;">Working Conditions, Discipline &amp; Internal Passports</span>
               <span class="block-date">1932 – 1940</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Early <strong>working conditions</strong> mixed full employment with exhausting hours and strict control. High job-hopping alarmed planners, so Moscow imposed mandatory urban <strong>internal passports</strong> in December 1932. From 1938, bosses held every worker’s labour book to prevent quitting without permission.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Workplace penalties grew tougher as European war approached. Unemployment pay ended in 1930, strikes remained banned, and faulty work risked sabotage arrest. By June 1940, decrees imposed eight-hour seven-day shifts and criminal prison terms for arriving over twenty minutes late.</p>
+              <p class="prose-p" style="font-size: 14.6pt; line-height: 1.94; margin-bottom: 18.5px;">Early <strong>working conditions</strong> mixed full employment with exhausting hours and strict control. High job-hopping alarmed planners, so Moscow imposed mandatory urban <strong>internal passports</strong> in December 1932. From 1938, bosses held every worker’s labour book to prevent quitting without permission.</p>
+<p class="prose-p" style="font-size: 14.6pt; line-height: 1.94; margin-bottom: 0px;">Workplace penalties grew tougher as European war approached. Unemployment pay ended in 1930, strikes remained banned, and faulty work risked sabotage arrest. By June 1940, decrees imposed eight-hour seven-day shifts and criminal prison terms for arriving over twenty minutes late.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How did factory working conditions and discipline tighten between 1930 and 1940?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>2.</strong> How did factory working conditions and discipline tighten between 1930 and 1940?</div>
           </div>
       </div>
     </div>
+
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 9 (PART II)</span><span class="bridge-text">Stage 3: Living &amp; Working Conditions in the Countryside · Stage 4: Sharp Inequality Among Soviet Social Groups · Stage 5: Genuine Gains: Metro Palaces, Health &amp; Welfare</span></div>
 
     <footer class="ftr">
       <span>The History Revision Hub · Enquiry 03: Living &amp; Working Conditions: Towns vs Countryside</span>
@@ -1708,48 +1746,48 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 18.5px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">Living &amp; Working Conditions in the Countryside</span>
+              <span class="block-title" style="font-size: 10.49pt;">Living &amp; Working Conditions in the Countryside</span>
               <span class="block-date">1929 – 1941</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Harsh as towns felt, life in the <strong>countryside</strong> remained far worse, leaving peasants second-class citizens. Collective farmers were denied 1932 internal passports, tying families legally to their <em>kolkhoz</em> unless granted rare manager permits.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Villagers received no fixed wages—only leftover grain after state quotas and tractor fees. Most rural districts lacked electricity, paved roads or hospitals even by 1940. Families survived primarily from their tiny half-acre cottage gardens and single milk cow.</p>
+              <p class="prose-p" style="font-size: 13.8pt; line-height: 1.78; margin-bottom: 10.9px;">Harsh as towns felt, life in the <strong>countryside</strong> remained far worse, leaving peasants second-class citizens. Collective farmers were denied 1932 internal passports, tying families legally to their <em>kolkhoz</em> unless granted rare manager permits.</p>
+<p class="prose-p" style="font-size: 13.8pt; line-height: 1.78; margin-bottom: 0px;">Villagers received no fixed wages—only leftover grain after state quotas and tractor fees. Most rural districts lacked electricity, paved roads or hospitals even by 1940. Families survived primarily from their tiny half-acre cottage gardens and single milk cow.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> Why were living conditions much harsher in the countryside than in towns?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.12pt;"><strong>3.</strong> Why were living conditions much harsher in the countryside than in towns?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 18.5px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">Sharp Inequality Among Soviet Social Groups</span>
+              <span class="block-title" style="font-size: 10.49pt;">Sharp Inequality Among Soviet Social Groups</span>
               <span class="block-date">1930s</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Despite claiming classlessness in the 1936 Constitution, Stalinism brought starkly differing experiences across <strong>social groups</strong> after Stalin attacked equal pay in 1931. At the bottom lingered powerless collective farmers, Gulag prisoners and disenfranchised former elites.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Above average labourers rose a new elite of engineers, army officers and senior Party officials (the <strong>nomenklatura</strong>). Alongside Stakhanovites, top bosses enjoyed chauffeur-driven cars, country <em>dachas</em> and Kremlin clinics. Curtained "closed stores" sold elites butter and silk hidden from street queues.</p>
+              <p class="prose-p" style="font-size: 13.8pt; line-height: 1.78; margin-bottom: 10.9px;">Despite claiming classlessness in the 1936 Constitution, Stalinism brought starkly differing experiences across <strong>social groups</strong> after Stalin attacked equal pay in 1931. At the bottom lingered powerless collective farmers, Gulag prisoners and disenfranchised former elites.</p>
+<p class="prose-p" style="font-size: 13.8pt; line-height: 1.78; margin-bottom: 0px;">Above average labourers rose a new elite of engineers, army officers and senior Party officials (the <strong>nomenklatura</strong>). Alongside Stakhanovites, top bosses enjoyed chauffeur-driven cars, country <em>dachas</em> and Kremlin clinics. Curtained "closed stores" sold elites butter and silk hidden from street queues.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> How did Stalinism create differing experiences across Soviet social groups?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.12pt;"><strong>4.</strong> How did Stalinism create differing experiences across Soviet social groups?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">Genuine Gains: Metro Palaces, Health &amp; Welfare</span>
+              <span class="block-title" style="font-size: 10.49pt;">Genuine Gains: Metro Palaces, Health &amp; Welfare</span>
               <span class="block-date">1933 – 1941</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Balancing harsh shortages, Stalin’s regime delivered genuine public welfare gains in cities. Between 1928 and 1940, Soviet doctor numbers tripled and hospital beds doubled, sharply reducing typhus and cholera. Full employment also wiped out 1920s dole queues.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Everyday urban leisure expanded via factory sports halls, cheap cinema and subsidised Crimean health passes. Opened in May 1935, Moscow’s chandelier-lit marble <strong>Moscow Metro</strong> stations offered tired commuters grand "Palaces for the People". Even cramped flat dwellers shared pride in public monuments.</p>
+              <p class="prose-p" style="font-size: 13.8pt; line-height: 1.78; margin-bottom: 10.9px;">Balancing harsh shortages, Stalin’s regime delivered genuine public welfare gains in cities. Between 1928 and 1940, Soviet doctor numbers tripled and hospital beds doubled, sharply reducing typhus and cholera. Full employment also wiped out 1920s dole queues.</p>
+<p class="prose-p" style="font-size: 13.8pt; line-height: 1.78; margin-bottom: 0px;">Everyday urban leisure expanded via factory sports halls, cheap cinema and subsidised Crimean health passes. Opened in May 1935, Moscow’s chandelier-lit marble <strong>Moscow Metro</strong> stations offered tired commuters grand "Palaces for the People". Even cramped flat dwellers shared pride in public monuments.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> What genuine living standard gains did many urban workers see by 1940?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.12pt;"><strong>5.</strong> What genuine living standard gains did many urban workers see by 1940?</div>
           </div>
       </div>
     </div>
@@ -1810,37 +1848,39 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 19.9px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">The “Great Retreat” &amp; 1936 Family Code</span>
+              <span class="block-title" style="font-size: 10.6pt;">The “Great Retreat” &amp; 1936 Family Code</span>
               <span class="block-date">1930 – 1936</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">By the early 1930s, easy Bolshevik divorces, crowded flats and famine left homeless orphans roaming streets as birth rates plunged. Determined to build stable homes raising workers and soldiers, Stalin abolished <strong>Zhenotdel</strong> in 1930. Policy swung sharply back toward traditional <strong>family life</strong>.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Unveiled in June 1936, Stalin’s <strong>Family Code</strong> outlawed abortion except for severe medical danger. Divorce fees rose steeply from 50 roubles to 300 roubles, while large-family mothers received cash grants. State posters praised loyal motherhood alongside factory shifts.</p>
+              <p class="prose-p" style="font-size: 14.6pt; line-height: 1.88; margin-bottom: 16px;">By the early 1930s, easy Bolshevik divorces, crowded flats and famine left homeless orphans roaming streets as birth rates plunged. Determined to build stable homes raising workers and soldiers, Stalin abolished <strong>Zhenotdel</strong> in 1930. Policy swung sharply back toward traditional <strong>family life</strong>.</p>
+<p class="prose-p" style="font-size: 14.6pt; line-height: 1.88; margin-bottom: 0px;">Unveiled in June 1936, Stalin’s <strong>Family Code</strong> outlawed abortion except for severe medical danger. Divorce fees rose steeply from 50 roubles to 300 roubles, while large-family mothers received cash grants. State posters praised loyal motherhood alongside factory shifts.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> Why did Stalin reverse early Bolshevik freedoms with the 1936 Family Code?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>1.</strong> Why did Stalin reverse early Bolshevik freedoms with the 1936 Family Code?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">Women’s Employment &amp; the “Double Burden”</span>
+              <span class="block-title" style="font-size: 10.6pt;">Women’s Employment &amp; the “Double Burden”</span>
               <span class="block-date">1928 – 1941</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Economically, Stalinism transformed women’s <strong>employment</strong> dramatically across every city. Five-Year Plan labour shortages swept women into formerly male trades, lifting female workers from under three million to over thirteen million by 1940. Women filled 43 per cent of industrial roles and 79 per cent of doctors.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Heroines like tractor driver Pasha Angelina became national stars, yet managers still paid women less in lower-grade textile or cleaning roles. Because state laundries and crèches stayed poorly funded, working wives carried an exhausting <strong>"double burden"</strong>—finishing factory shifts before queuing for bread and scrubbing shared kitchens alone.</p>
+              <p class="prose-p" style="font-size: 14.6pt; line-height: 1.88; margin-bottom: 16px;">Economically, Stalinism transformed women’s <strong>employment</strong> dramatically across every city. Five-Year Plan labour shortages swept women into formerly male trades, lifting female workers from under three million to over thirteen million by 1940. Women filled 43 per cent of industrial roles and 79 per cent of doctors.</p>
+<p class="prose-p" style="font-size: 14.6pt; line-height: 1.88; margin-bottom: 0px;">Heroines like tractor driver Pasha Angelina became national stars, yet managers still paid women less in lower-grade textile or cleaning roles. Because state laundries and crèches stayed poorly funded, working wives carried an exhausting <strong>"double burden"</strong>—finishing factory shifts before queuing for bread and scrubbing shared kitchens alone.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How did the Five-Year Plans change women’s work and create a double burden?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>2.</strong> How did the Five-Year Plans change women’s work and create a double burden?</div>
           </div>
       </div>
     </div>
+
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 11 (PART II)</span><span class="bridge-text">Stage 3: The Political Position of Women · Stage 4: From National Tolerance to Russification &amp; Purges · Stage 5: Ethnic Operations &amp; Mass Borderland Deportations</span></div>
 
     <footer class="ftr">
       <span>The History Revision Hub · Enquiry 04: Women, Family Life &amp; Ethnic Persecution</span>
@@ -1864,48 +1904,48 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 16.7px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">The Political Position of Women</span>
+              <span class="block-title" style="font-size: 10.49pt;">The Political Position of Women</span>
               <span class="block-date">1928 – 1941</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Despite posters hailing "Soviet Women Equals", the true <strong>political position of women</strong> stayed sharply restricted across the USSR. Closing Zhenotdel ended any dedicated Party lobby for female rights, while female Party membership stayed below 15 per cent.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Women held around 19 per cent of seats in ceremonial Supreme Soviet assemblies and local welfare panels. However, Stalin’s decisive Politburo, NKVD command and Red Army leadership remained completely male. Even veteran feminist Aleksandra Kollontai stayed safely posted abroad.</p>
+              <p class="prose-p" style="font-size: 13.8pt; line-height: 1.72; margin-bottom: 9.6px;">Despite posters hailing "Soviet Women Equals", the true <strong>political position of women</strong> stayed sharply restricted across the USSR. Closing Zhenotdel ended any dedicated Party lobby for female rights, while female Party membership stayed below 15 per cent.</p>
+<p class="prose-p" style="font-size: 13.8pt; line-height: 1.72; margin-bottom: 0px;">Women held around 19 per cent of seats in ceremonial Supreme Soviet assemblies and local welfare panels. However, Stalin’s decisive Politburo, NKVD command and Red Army leadership remained completely male. Even veteran feminist Aleksandra Kollontai stayed safely posted abroad.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> Why did women’s real political power remain weak inside Stalin’s USSR?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.12pt;"><strong>3.</strong> Why did women’s real political power remain weak inside Stalin’s USSR?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 16.7px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">From National Tolerance to Russification &amp; Purges</span>
+              <span class="block-title" style="font-size: 10.49pt;">From National Tolerance to Russification &amp; Purges</span>
               <span class="block-date">1928 – 1938</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">During the 1920s, Lenin’s <em>Korenizatsiya</em> ("indigenisation") encouraged minority languages and schools across republics. Under Stalin, however, rapid centralisation reversed tolerance toward Russian dominance and fierce <strong>persecution of ethnic minorities</strong>.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Following the 1932–33 Ukrainian Holodomor, Moscow attacked minority pride as "bourgeois nationalism". Police arrested thousands of Ukrainian writers, closed Yiddish schools and devastated nomadic Kazakhs during collectivisation. In 1938, Moscow made Russian compulsory across every republic’s schools.</p>
+              <p class="prose-p" style="font-size: 13.8pt; line-height: 1.72; margin-bottom: 9.6px;">During the 1920s, Lenin’s <em>Korenizatsiya</em> ("indigenisation") encouraged minority languages and schools across republics. Under Stalin, however, rapid centralisation reversed tolerance toward Russian dominance and fierce <strong>persecution of ethnic minorities</strong>.</p>
+<p class="prose-p" style="font-size: 13.8pt; line-height: 1.72; margin-bottom: 0px;">Following the 1932–33 Ukrainian Holodomor, Moscow attacked minority pride as "bourgeois nationalism". Police arrested thousands of Ukrainian writers, closed Yiddish schools and devastated nomadic Kazakhs during collectivisation. In 1938, Moscow made Russian compulsory across every republic’s schools.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> Why did Stalin abandon Lenin’s 1920s tolerance of nationalities during the 1930s?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.12pt;"><strong>4.</strong> Why did Stalin abandon Lenin’s 1920s tolerance of nationalities during the 1930s?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">Ethnic Operations &amp; Mass Borderland Deportations</span>
+              <span class="block-title" style="font-size: 10.49pt;">Ethnic Operations &amp; Mass Borderland Deportations</span>
               <span class="block-date">1935 – 1941</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Between 1935 and 1941, Stalin widened terror to entire ethnic border communities. Fearing Japanese spies in autumn 1937, NKVD trains deported <strong>172,000 Soviet Koreans</strong> wholesale from the Far East into Kazakhstan and Uzbekistan. Thousands perished during their first freezing steppe winter.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Simultaneously, 1937–38 NKVD "National Operations" hunted Poles, Germans, Finns, Latvians and Estonians—shooting over 110,000 ethnic Poles simply by heritage. After 1939 Nazi–Soviet borderland annexations, Moscow deported 400,000 Polish and Baltic families east right up to June 1941.</p>
+              <p class="prose-p" style="font-size: 13.8pt; line-height: 1.72; margin-bottom: 9.6px;">Between 1935 and 1941, Stalin widened terror to entire ethnic border communities. Fearing Japanese spies in autumn 1937, NKVD trains deported <strong>172,000 Soviet Koreans</strong> wholesale from the Far East into Kazakhstan and Uzbekistan. Thousands perished during their first freezing steppe winter.</p>
+<p class="prose-p" style="font-size: 13.8pt; line-height: 1.72; margin-bottom: 0px;">Simultaneously, 1937–38 NKVD "National Operations" hunted Poles, Germans, Finns, Latvians and Estonians—shooting over 110,000 ethnic Poles simply by heritage. After 1939 Nazi–Soviet borderland annexations, Moscow deported 400,000 Polish and Baltic families east right up to June 1941.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> How did NKVD operations target ethnic minorities between 1935 and 1941?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.12pt;"><strong>5.</strong> How did NKVD operations target ethnic minorities between 1935 and 1941?</div>
           </div>
       </div>
     </div>
@@ -1934,45 +1974,45 @@
         <b>Classroom &amp; Homework Retrieval Protocol:</b> Test your partner aloud or write full-sentence answers in your exercise book using the page references shown. Zero answers are printed so this classroom textbook remains reusable all year.
       </div>
 
-      <div class="quiz-grid " style="gap: 11.1px;">
+      <div class="quiz-grid " style="gap: 10.4px;">
         
-        <div class="quiz-card" style="padding: 12px;">
+        <div class="quiz-card" style="padding: 11.2px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.8pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: Collectivisation, Kulaks &amp; the Famine in Ukraine</span>
+            <span class="quiz-card-tt" style="font-size: 9.64pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: Collectivisation, Kulaks &amp; the Famine in Ukraine</span>
             <span class="quiz-card-loc">pp. 4–5</span>
           </div>
-          <ol class="quiz-ol" start="1" style="font-size: 11.7pt; line-height: 1.51;">
-            <li style="margin-bottom: 5.4px;">Why did Stalin decide Lenin’s NEP had to end in 1928–29?</li><li style="margin-bottom: 5.4px;">How was agricultural "mechanisation" supposed to help Soviet farming?</li><li style="margin-bottom: 5.4px;">What political motive pushed Stalin toward collectivisation alongside economic goals?</li><li style="margin-bottom: 5.4px;">What did Stalin intend to buy abroad using surplus wheat exported overseas?</li><li style="margin-bottom: 0px;">Who were the “Twenty-Five Thousanders” sent into Soviet villages in late 1929?</li>
+          <ol class="quiz-ol" start="1" style="font-size: 11.3pt; line-height: 1.49;">
+            <li style="margin-bottom: 5px;">Why did Stalin decide Lenin’s NEP had to end in 1928–29?</li><li style="margin-bottom: 5px;">How was agricultural "mechanisation" supposed to help Soviet farming?</li><li style="margin-bottom: 5px;">What political motive pushed Stalin toward collectivisation alongside economic goals?</li><li style="margin-bottom: 5px;">How did Machine Tractor Stations help Stalin achieve both economic and political goals in the countryside?</li><li style="margin-bottom: 0px;">Who were the “Twenty-Five Thousanders” sent into Soviet villages in late 1929?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 12px;">
+        <div class="quiz-card" style="padding: 11.2px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.8pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: Industrialisation, Five-Year Plans &amp; Stakhanovites</span>
+            <span class="quiz-card-tt" style="font-size: 9.64pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: Industrialisation, Five-Year Plans &amp; Stakhanovites</span>
             <span class="quiz-card-loc">pp. 6–7</span>
           </div>
-          <ol class="quiz-ol" start="6" style="font-size: 11.7pt; line-height: 1.51;">
-            <li style="margin-bottom: 5.4px;">Why did Stalin insist in 1931 that the USSR had only ten years to catch up with advanced industrial states?</li><li style="margin-bottom: 5.4px;">Why did “Socialism in One Country” require rapid heavy industrialisation?</li><li style="margin-bottom: 5.4px;">How did the 1929 Western Great Depression aid Soviet industrial propaganda?</li><li style="margin-bottom: 5.4px;">How did industrialisation strengthen Stalin’s political base?</li><li style="margin-bottom: 0px;">What was the chief role of “Gosplan”?</li>
+          <ol class="quiz-ol" start="6" style="font-size: 11.3pt; line-height: 1.49;">
+            <li style="margin-bottom: 5px;">Why did Stalin insist in 1931 that the USSR had only ten years to catch up with advanced industrial states?</li><li style="margin-bottom: 5px;">Why did “Socialism in One Country” require rapid heavy industrialisation?</li><li style="margin-bottom: 5px;">How did the 1929 Western Great Depression aid Soviet industrial propaganda?</li><li style="margin-bottom: 5px;">How did external military fears and Gosplan priorities shape the shift across the three Five-Year Plans?</li><li style="margin-bottom: 0px;">What was the chief role of “Gosplan”?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 12px;">
+        <div class="quiz-card" style="padding: 11.2px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.8pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: Living &amp; Working Conditions: Towns vs Countryside</span>
+            <span class="quiz-card-tt" style="font-size: 9.64pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: Living &amp; Working Conditions: Towns vs Countryside</span>
             <span class="quiz-card-loc">pp. 8–9</span>
           </div>
-          <ol class="quiz-ol" start="11" style="font-size: 11.7pt; line-height: 1.51;">
-            <li style="margin-bottom: 5.4px;">Roughly how many rural peasants migrated into Soviet towns between 1926 and 1939?</li><li style="margin-bottom: 5.4px;">What was a “kommunalka” inside 1930s Soviet cities?</li><li style="margin-bottom: 5.4px;">How did builders in brand-new cities like Magnitogorsk house tens of thousands of early recruits?</li><li style="margin-bottom: 5.4px;">During which years were Soviet urban food ration cards strictly enforced during the Plans?</li><li style="margin-bottom: 0px;">Why did Stalin introduce mandatory urban “internal passports” in December 1932?</li>
+          <ol class="quiz-ol" start="11" style="font-size: 11.3pt; line-height: 1.49;">
+            <li style="margin-bottom: 5px;">Roughly how many rural peasants migrated into Soviet towns between 1926 and 1939?</li><li style="margin-bottom: 5px;">What was a “kommunalka” inside 1930s Soviet cities?</li><li style="margin-bottom: 5px;">How did builders in brand-new cities like Magnitogorsk house tens of thousands of early recruits?</li><li style="margin-bottom: 5px;">Why did millions of new urban migrants face both cramped rooms and harsh workplace controls by 1940?</li><li style="margin-bottom: 0px;">Why did Stalin introduce mandatory urban “internal passports” in December 1932?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 12px;">
+        <div class="quiz-card" style="padding: 11.2px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.8pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: Women, Family Life &amp; Ethnic Persecution</span>
+            <span class="quiz-card-tt" style="font-size: 9.64pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: Women, Family Life &amp; Ethnic Persecution</span>
             <span class="quiz-card-loc">pp. 10–11</span>
           </div>
-          <ol class="quiz-ol" start="16" style="font-size: 11.7pt; line-height: 1.51;">
-            <li style="margin-bottom: 5.4px;">Why did Stalin’s government disband the Party’s Women’s Department (Zhenotdel) in 1930?</li><li style="margin-bottom: 5.4px;">What dramatic changes did Stalin’s June 1936 Family Code enforce?</li><li style="margin-bottom: 5.4px;">Why did Stalin fear falling Soviet birth rates in the mid-1930s?</li><li style="margin-bottom: 5.4px;">Who were the street orphans alarming Soviet city authorities in the early 1930s?</li><li style="margin-bottom: 0px;">Roughly how many women were working in paid Soviet urban and industrial employment by 1940?</li>
+          <ol class="quiz-ol" start="16" style="font-size: 11.3pt; line-height: 1.49;">
+            <li style="margin-bottom: 5px;">Why did Stalin’s government disband the Party’s Women’s Department (Zhenotdel) in 1930?</li><li style="margin-bottom: 5px;">What dramatic changes did Stalin’s June 1936 Family Code enforce?</li><li style="margin-bottom: 5px;">Why did Stalin's 1930s family and labour policies create a heavy 'double burden' for Soviet women?</li><li style="margin-bottom: 5px;">Who were the street orphans alarming Soviet city authorities in the early 1930s?</li><li style="margin-bottom: 0px;">Roughly how many women were working in paid Soviet urban and industrial employment by 1940?</li>
           </ol>
         </div>
       </div>

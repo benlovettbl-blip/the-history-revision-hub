@@ -708,6 +708,38 @@
     .page-lesson-ks2 .block-prose .prose-p { text-align: left; hyphens: none; }
     .block-prose .prose-p:last-child { margin-bottom: 0; break-after: avoid; page-break-after: avoid; }
     .block-prose strong { font-weight: 700; color: #0b1324; }
+    .verso-bridge {
+      margin-top: auto;
+      padding: 5px 10px;
+      background: #f8fafc;
+      border: 1px solid rgba(15, 23, 42, 0.14);
+      border-left: 3px solid var(--navy, #0f172a);
+      border-radius: 3px;
+      font-family: 'Inter', sans-serif;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 28px;
+    }
+    .verso-bridge .bridge-pill {
+      font-size: 6.8pt;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: #ffffff;
+      background: var(--navy, #0f172a);
+      padding: 2px 6px;
+      border-radius: 2px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .verso-bridge .bridge-text {
+      font-size: 7.4pt;
+      font-weight: 600;
+      color: var(--muted, #334155);
+      line-height: 1.25;
+      overflow: hidden;
+    }
 
     /* ================= REFERENCE DOSSIER & VOCAB PAGES ================= */
     .ref-sec-label {
@@ -1121,7 +1153,7 @@
       </div>
       <p class="spine-lead">Religious Settlement, Catholics &amp; Puritans, Mary Queen of Scots, Spanish War &amp; 1588 Armada</p>
 
-      <div class="ms-list">
+      <div class="ms-list" style="gap: 3px;">
         <div class="ms-line"></div>
         
       <div class="ms-row">
@@ -1131,12 +1163,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">1</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Mary, Queen of Scots Flees to England &amp; Triggers the Succession Dilemma</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Mary, Queen of Scots Flees to England &amp; Triggers the Succession Dilemma</span>
             <span class="ms-stage-tag">Enquiry 1</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Deposed Scottish Catholic cousin Mary Stuart crosses the Solway Firth seeking protection, creating a nineteen-year dynastic danger inside English custody.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Deposed Scottish Catholic cousin Mary Stuart crosses the Solway Firth seeking protection, creating a nineteen-year dynastic danger inside English custody.</p>
         </div>
       </div>
 
@@ -1147,12 +1179,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">2</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">The Northern Rebellion led by Northumberland &amp; Westmorland</span>
+            <span class="ms-title" style="font-size: 7.8pt;">The Northern Rebellion led by Northumberland &amp; Westmorland</span>
             <span class="ms-stage-tag">Enquiry 1</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Northern Catholic earls celebrate Latin Mass in Durham Cathedral to free Mary Stuart; Elizabeth’s royal forces crush the rising and execute hundreds of rebels.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Northern Catholic earls celebrate Latin Mass in Durham Cathedral to free Mary Stuart; Elizabeth’s royal forces crush the rising and execute hundreds of rebels.</p>
         </div>
       </div>
 
@@ -1163,12 +1195,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">3</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Papal Bull Regnans in Excelsis Excommunicates Elizabeth</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Papal Bull Regnans in Excelsis Excommunicates Elizabeth</span>
             <span class="ms-stage-tag">Enquiry 2</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Pope Pius V declares the heretic Queen deposed and releases Catholic subjects from obedience, hardening treason laws and dividing English Catholic loyalties.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Pope Pius V declares the heretic Queen deposed and releases Catholic subjects from obedience, hardening treason laws and dividing English Catholic loyalties.</p>
         </div>
       </div>
 
@@ -1179,12 +1211,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">4</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Ridolfi Plot &amp; Archbishop Grindal Suspended Over Prophesyings</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Ridolfi Plot &amp; Archbishop Grindal Suspended Over Prophesyings</span>
             <span class="ms-stage-tag">Enquiry 2</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Norfolk is executed over an assassination conspiracy while moderate Archbishop Grindal defies Elizabeth by defending Puritan sermon discussions.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Norfolk is executed over an assassination conspiracy while moderate Archbishop Grindal defies Elizabeth by defending Puritan sermon discussions.</p>
         </div>
       </div>
 
@@ -1195,12 +1227,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">5</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Jesuit Missionaries, Campion’s Execution &amp; the Bond of Association</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Jesuit Missionaries, Campion’s Execution &amp; the Bond of Association</span>
             <span class="ms-stage-tag">Enquiry 3</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Edmund Campion’s secret mission, the Throckmorton Plot, and Walsingham’s counter-espionage spur Parliament to tighten anti-priest and treason statutes.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Edmund Campion’s secret mission, the Throckmorton Plot, and Walsingham’s counter-espionage spur Parliament to tighten anti-priest and treason statutes.</p>
         </div>
       </div>
 
@@ -1211,12 +1243,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">6</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Whitgift’s Three Articles Break Puritan Presbytery</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Whitgift’s Three Articles Break Puritan Presbytery</span>
             <span class="ms-stage-tag">Enquiry 3</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">New Archbishop John Whitgift demands clerical subscription to the Prayer Book and bishops, driving stubborn nonconformists out of parish pulpits.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">New Archbishop John Whitgift demands clerical subscription to the Prayer Book and bishops, driving stubborn nonconformists out of parish pulpits.</p>
         </div>
       </div>
 
@@ -1227,12 +1259,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">7</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Treaty of Nonsuch, Babington Plot &amp; Execution at Fotheringhay</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Treaty of Nonsuch, Babington Plot &amp; Execution at Fotheringhay</span>
             <span class="ms-stage-tag">Enquiry 4</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">England sends Leicester’s army to the Dutch rebels, Walsingham deciphers Mary Stuart’s death warrant at Chartley, and Mary is beheaded on 8 February 1587.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">England sends Leicester’s army to the Dutch rebels, Walsingham deciphers Mary Stuart’s death warrant at Chartley, and Mary is beheaded on 8 February 1587.</p>
         </div>
       </div>
 
@@ -1243,12 +1275,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">8</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Calais Fireships, Battle of Gravelines &amp; Defeat of the Spanish Armada</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Calais Fireships, Battle of Gravelines &amp; Defeat of the Spanish Armada</span>
             <span class="ms-stage-tag">Enquiry 4</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Lord Howard and Drake scatter Philip II’s crescent fleet with fireships and heavy cannon off Gravelines before Atlantic gales wreck surviving galleons.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Lord Howard and Drake scatter Philip II’s crescent fleet with fireships and heavy cannon off Gravelines before Atlantic gales wreck surviving galleons.</p>
         </div>
       </div>
       </div>
@@ -1310,37 +1342,39 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 15.9px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">Elizabeth’s ‘Middle Way’ Religious Settlement</span>
+              <span class="block-title" style="font-size: 10.4pt;">Elizabeth’s ‘Middle Way’ Religious Settlement</span>
               <span class="block-date">1559–1568</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Inheriting a realm bruised by rapid religious switches under Edward VI and Catholic Mary I, Elizabeth searched for compromise over sharp <strong>religious matters</strong>. Her 1559 <strong>Act of Supremacy</strong> named her "Supreme Governor" of the Church of England. Choosing "Governor" rather than "Head" helped uneasy Catholics and Protestants accept a female church ruler.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Alongside it, the <strong>Act of Uniformity</strong> required weekly attendance at services using an English Prayer Book, or a one-shilling fine. Yet this Protestant <strong>Middle Way</strong> kept traditional cathedrals, choirs, organs, bishops, and priest robes. In the 1560s, most English Catholics conformed quietly at parish church while praying secretly at home.</p>
+              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.76; margin-bottom: 14.5px;">Inheriting a realm bruised by rapid religious switches under Edward VI and Catholic Mary I, Elizabeth searched for compromise over sharp <strong>religious matters</strong>. Her 1559 <strong>Act of Supremacy</strong> named her "Supreme Governor" of the Church of England. Choosing "Governor" rather than "Head" helped uneasy Catholics and Protestants accept a female church ruler.</p>
+<p class="prose-p" style="font-size: 14.15pt; line-height: 1.76; margin-bottom: 0px;">Alongside it, the <strong>Act of Uniformity</strong> required weekly attendance at services using an English Prayer Book, or a one-shilling fine. Yet this Protestant <strong>Middle Way</strong> kept traditional cathedrals, choirs, organs, bishops, and priest robes. In the 1560s, most English Catholics conformed quietly at parish church while praying secretly at home.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> How did Elizabeth I’s ‘Middle Way’ seek to settle religious matters in 1559?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.04pt;"><strong>1.</strong> How did Elizabeth I’s ‘Middle Way’ seek to settle religious matters in 1559?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">The Northern Rebellion (1569) &amp; Durham Cathedral</span>
+              <span class="block-title" style="font-size: 10.4pt;">The Northern Rebellion (1569) &amp; Durham Cathedral</span>
               <span class="block-date">1569</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Early religious quiet cracked in November 1569 when the Catholic Earls of Northumberland and Westmorland sparked the <strong>Northern Rebellion</strong>. Angry at losing border influence—and stirred by schemes to wed Mary, Queen of Scots to Norfolk—four thousand horsemen marched into <strong>Durham Cathedral</strong>. Rebels tore down Protestant tables, burned English Bibles, and celebrated forbidden Latin Mass.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Yet the rising swiftly fizzled out. Expected Spanish troops never landed, loyal royal forces marched north, and southern Catholics stayed faithful to Elizabeth. The earls fled across the Scottish border after reaching Bramham Moor. To deter future northern treason, Elizabeth ordered roughly four hundred and fifty rebel villagers hanged.</p>
+              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.76; margin-bottom: 14.5px;">Early religious quiet cracked in November 1569 when the Catholic Earls of Northumberland and Westmorland sparked the <strong>Northern Rebellion</strong>. Angry at losing border influence—and stirred by schemes to wed Mary, Queen of Scots to Norfolk—four thousand horsemen marched into <strong>Durham Cathedral</strong>. Rebels tore down Protestant tables, burned English Bibles, and celebrated forbidden Latin Mass.</p>
+<p class="prose-p" style="font-size: 14.15pt; line-height: 1.76; margin-bottom: 0px;">Yet the rising swiftly fizzled out. Expected Spanish troops never landed, loyal royal forces marched north, and southern Catholics stayed faithful to Elizabeth. The earls fled across the Scottish border after reaching Bramham Moor. To deter future northern treason, Elizabeth ordered roughly four hundred and fifty rebel villagers hanged.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> Why did the 1569 Northern Rebellion break out, and why did it fail?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.04pt;"><strong>2.</strong> Why did the 1569 Northern Rebellion break out, and why did it fail?</div>
           </div>
       </div>
     </div>
+
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 5 (PART II)</span><span class="bridge-text">Stage 3: Elizabeth’s Excommunication: The 1570 Papal Bull · Stage 4: Seminary Priests &amp; Jesuit Missionaries: Edmund Campion · Stage 5: Recusancy Fines, Repression &amp; Divided Catholic Loyalties</span></div>
 
     <footer class="ftr">
       <span>The History Revision Hub · Enquiry 01: Religious Matters: The Middle Way, Jesuits &amp; Catholic Threat</span>
@@ -1364,48 +1398,48 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 13px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">Elizabeth’s Excommunication: The 1570 Papal Bull</span>
+              <span class="block-title" style="font-size: 10.02pt;">Elizabeth’s Excommunication: The 1570 Papal Bull</span>
               <span class="block-date">1570</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Too late to save the northern earls, <strong>Pope Pius V</strong> dealt religious peace a harsh blow in February 1570. His Latin decree Regnans in Excelsis pronounced Elizabeth’s <strong>excommunication</strong>, calling her a pretended queen. The Papal Bull commanded English Catholics never to obey her laws, threatening her supporters with excommunication too.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">When lawyer John Felton nailed the decree onto the Bishop of London’s gate, Whitehall reacted furiously. Felton was executed for treason, and 1571 laws made bringing papal decrees into England high treason. Sadly for peaceful believers, Rome’s order made councillors view every English Catholic as a suspected assassin.</p>
+              <p class="prose-p" style="font-size: 12.9pt; line-height: 1.63; margin-bottom: 7.6px;">Too late to save the northern earls, <strong>Pope Pius V</strong> dealt religious peace a harsh blow in February 1570. His Latin decree <strong>Regnans in Excelsis</strong> pronounced Elizabeth’s <strong>excommunication</strong>, calling her a pretended queen. The Papal Bull commanded English Catholics never to obey her laws, threatening her supporters with excommunication too.</p>
+<p class="prose-p" style="font-size: 12.9pt; line-height: 1.63; margin-bottom: 0px;">When lawyer John Felton nailed the decree onto the Bishop of London’s gate, Whitehall reacted furiously. Felton was executed for treason, and 1571 laws made bringing papal decrees into England high treason. Sadly for peaceful believers, Rome’s order made councillors view every English Catholic as a suspected assassin.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> How did Pope Pius V’s 1570 Papal Bull change the position of English Catholics?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.75pt;"><strong>3.</strong> How did Pope Pius V’s 1570 Papal Bull change the position of English Catholics?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 13px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">Seminary Priests &amp; Jesuit Missionaries: Edmund Campion</span>
+              <span class="block-title" style="font-size: 10.02pt;">Seminary Priests &amp; Jesuit Missionaries: Edmund Campion</span>
               <span class="block-date">1574–1585</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Elizabeth’s council hoped aged Catholic priests would die off, letting English Catholicism fade quietly. Instead, exiled scholar <strong>William Allen</strong> opened a seminary at Douai in 1568. From 1574, fearless young priests slipped across the Channel disguised as merchants. Sympathetic gentry sheltered them inside clever carpenter Nicholas Owen’s secret wall "priest holes".</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Tensions jumped in 1580 when Europe’s papal order, the <strong>Jesuits</strong>, arrived led by former Oxford scholar <strong>Edmund Campion</strong>. Although Campion’s famous letter insisted he sought souls rather than treason, Walsingham’s spies tracked him across Berkshire in 1581. Brutally racked in the Tower and tried on treason charges, Campion was executed at Tyburn in December 1581.</p>
+              <p class="prose-p" style="font-size: 12.9pt; line-height: 1.63; margin-bottom: 7.6px;">Elizabeth’s council hoped aged Catholic priests would die off, letting English Catholicism fade quietly. Instead, exiled scholar <strong>William Allen</strong> opened a seminary at Douai in 1568. From 1574, fearless young priests slipped across the Channel disguised as merchants. Sympathetic gentry sheltered them inside clever carpenter Nicholas Owen’s secret wall "priest holes".</p>
+<p class="prose-p" style="font-size: 12.9pt; line-height: 1.63; margin-bottom: 0px;">Tensions jumped in 1580 when Europe’s papal order, the <strong>Jesuits</strong>, arrived led by former Oxford scholar <strong>Edmund Campion</strong>. Although Campion’s famous letter insisted he sought souls rather than treason, Walsingham’s spies tracked him across Berkshire in 1581. Brutally racked in the Tower and tried on treason charges, Campion was executed at Tyburn in December 1581.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> Why did Douai priests and Jesuits like Campion alarm the government?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.75pt;"><strong>4.</strong> Why did Douai priests and Jesuits like Campion alarm the government?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">Recusancy Fines, Repression &amp; Divided Catholic Loyalties</span>
+              <span class="block-title" style="font-size: 10.02pt;">Recusancy Fines, Repression &amp; Divided Catholic Loyalties</span>
               <span class="block-date">1581–1603</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Shocked by plots and Jesuit preaching, Parliament escalated pressure through stricter <strong>recusancy laws</strong>. In 1581, fines for missing Anglican church leaped from a shilling weekly to twenty pounds per month. The 1585 Priests Act made simply being an overseas priest in England high treason. Even lay helpers faced execution, like York wife Margaret Clitherow pressed to death in 1586.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Added to a 1593 law confining recusants within five miles of home, repression broke open political resistance. By 1600 under two per cent risked strict recusancy, while many attended parish church outwardly as "church papists". Crucially, when Spain’s Armada arrived in 1588, overwhelming majorities of English Catholics backed Queen Elizabeth loyally.</p>
+              <p class="prose-p" style="font-size: 12.9pt; line-height: 1.63; margin-bottom: 7.6px;">Shocked by plots and Jesuit preaching, Parliament escalated pressure through stricter <strong>recusancy laws</strong>. In 1581, fines for missing Anglican church leaped from a shilling weekly to twenty pounds per month. The 1585 Priests Act made simply being an overseas priest in England high treason. Even lay helpers faced execution, like York wife <strong>Margaret Clitherow</strong> pressed to death in 1586.</p>
+<p class="prose-p" style="font-size: 12.9pt; line-height: 1.63; margin-bottom: 0px;">Added to a 1593 law confining recusants within five miles of home, repression broke open political resistance. By 1600 under two per cent risked strict recusancy, while many attended parish church outwardly as "church papists". Crucially, when Spain’s Armada arrived in 1588, overwhelming majorities of English Catholics backed Queen Elizabeth loyally.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> How effectively did recusancy laws break open Catholic resistance by 1600?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.75pt;"><strong>5.</strong> How effectively did recusancy laws break open Catholic resistance by 1600?</div>
           </div>
       </div>
     </div>
@@ -1466,37 +1500,39 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 16.5px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">Puritan Beliefs &amp; Demands</span>
+              <span class="block-title" style="font-size: 10.47pt;">Puritan Beliefs &amp; Demands</span>
               <span class="block-date">1559–1568</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">While Catholics wished Elizabeth’s Church were less Protestant, zealous <strong>Puritans</strong> insisted it had stopped halfway. Many had fled Mary I’s burnings to Geneva under Swiss reformer <strong>John Calvin</strong>. Returning exiles wanted to "purify" worship strictly by scripture. Saints’ holidays, organ music, kneeling at communion, and silver chapel crucifixes looked dangerously Catholic.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Yet Puritans did not speak with one voice. Most were respectful moderates—like Privy Councillors Walsingham and Leicester—accepting Elizabeth as Supreme Governor while urging plainer services. Stricter <strong>Presbyterians</strong> led by Thomas Cartwright demanded replacing bishops with elected elders. Only a tiny Separatist fringe talked about walking outside the parish Church completely.</p>
+              <p class="prose-p" style="font-size: 14.3pt; line-height: 1.77; margin-bottom: 15px;">While Catholics wished Elizabeth’s Church were less Protestant, zealous <strong>Puritans</strong> insisted it had stopped halfway. Many had fled Mary I’s burnings to Geneva under Swiss reformer <strong>John Calvin</strong>. Returning exiles wanted to "purify" worship strictly by scripture. Saints’ holidays, organ music, kneeling at communion, and silver chapel crucifixes looked dangerously Catholic.</p>
+<p class="prose-p" style="font-size: 14.3pt; line-height: 1.77; margin-bottom: 0px;">Yet Puritans did not speak with one voice. Most were respectful moderates—like Privy Councillors Walsingham and Leicester—accepting Elizabeth as Supreme Governor while urging plainer services. Stricter <strong>Presbyterians</strong> led by Thomas Cartwright demanded replacing bishops with elected elders. Only a tiny Separatist fringe talked about walking outside the parish Church completely.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> What did Puritans dislike inside Elizabeth’s Church?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.1pt;"><strong>1.</strong> What did Puritans dislike inside Elizabeth’s Church?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">Early Clashes: Vestments Controversy &amp; Matthew Parker</span>
+              <span class="block-title" style="font-size: 10.47pt;">Early Clashes: Vestments Controversy &amp; Matthew Parker</span>
               <span class="block-date">1563–1572</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Early trouble erupted over clerical dress, or <strong>vestments</strong>. Elizabeth insisted priests wear clean white surplices and square caps to command parish respect. Convinced surplices smelled of Rome, many Puritan clergy preached in plain black gowns instead. Elizabeth quickly ordered Archbishop of Canterbury <strong>Matthew Parker</strong> to restore strict order.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">In 1566 Parker published his <em>Book of Advertisements</em> setting clear rules on robes and communion. When London’s ministers viewed a model priest wearing the required attire, thirty-seven refused to submit and lost their parishes. Worse still, Puritan MPs tried changing the Prayer Book in 1571. Elizabeth swiftly silenced them to guard her royal Church control.</p>
+              <p class="prose-p" style="font-size: 14.3pt; line-height: 1.77; margin-bottom: 15px;">Early trouble erupted over clerical dress, or <strong>vestments</strong>. Elizabeth insisted priests wear clean white surplices and square caps to command parish respect. Convinced surplices smelled of Rome, many Puritan clergy preached in plain black gowns instead. Elizabeth quickly ordered Archbishop of Canterbury <strong>Matthew Parker</strong> to restore strict order.</p>
+<p class="prose-p" style="font-size: 14.3pt; line-height: 1.77; margin-bottom: 0px;">In 1566 Parker published his <em>Book of Advertisements</em> setting clear rules on robes and communion. When London’s ministers viewed a model priest wearing the required attire, thirty-seven refused to submit and lost their parishes. Worse still, Puritan MPs tried changing the Prayer Book in 1571. Elizabeth swiftly silenced them to guard her royal Church control.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> Why did Archbishop Matthew Parker clash with Puritans over vestments?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.1pt;"><strong>2.</strong> Why did Archbishop Matthew Parker clash with Puritans over vestments?</div>
           </div>
       </div>
     </div>
+
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 7 (PART II)</span><span class="bridge-text">Stage 3: Prophesyings &amp; the Suspension of Archbishop Grindal · Stage 4: Archbishop John Whitgift’s Crackdown &amp; Three Articles · Stage 5: Separatists, Marprelate Tracts &amp; Limits of the Puritan Threat</span></div>
 
     <footer class="ftr">
       <span>The History Revision Hub · Enquiry 02: The Puritan Challenge: Grindal, Whitgift &amp; Limits of Dissent</span>
@@ -1520,48 +1556,48 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 12.8px;">
+          <div class="block-section spread-block" style="margin-bottom: 12.6px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">Prophesyings &amp; the Suspension of Archbishop Grindal</span>
+              <span class="block-title" style="font-size: 9.96pt;">Prophesyings &amp; the Suspension of Archbishop Grindal</span>
               <span class="block-date">1576–1583</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.85pt; line-height: 1.6; margin-bottom: 6.7px;">When Parker died in 1575, Elizabeth chose evangelical <strong>Edmund Grindal</strong> as Archbishop, hoping to lift parish preaching standards safely. Instead, a bitter clash exploded over <strong>prophesyings</strong>. These day-long regional meetings let town clergy practise sermons and discuss Bible verses, helping train poorly educated village vicars.</p>
-<p class="prose-p" style="font-size: 12.85pt; line-height: 1.6; margin-bottom: 0px;">Elizabeth loathed unlicensed gatherings, fearing prophesyings bred criticism of monarchy and bishops, and ordered Grindal to ban them in 1576. In a brave letter, Grindal reminded his Queen that God’s Word overruled earthly kings and refused. Furious at defiance from her chief bishop, Elizabeth suspended Grindal under house arrest until his death in 1583.</p>
+              <p class="prose-p" style="font-size: 12.8pt; line-height: 1.62; margin-bottom: 7.4px;">When Parker died in 1575, Elizabeth chose evangelical <strong>Edmund Grindal</strong> as Archbishop, hoping to lift parish preaching standards safely. Instead, a bitter clash exploded over <strong>prophesyings</strong>. These day-long regional meetings let town clergy practise sermons and discuss Bible verses, helping train poorly educated village vicars.</p>
+<p class="prose-p" style="font-size: 12.8pt; line-height: 1.62; margin-bottom: 0px;">Elizabeth loathed unlicensed gatherings, fearing prophesyings bred criticism of monarchy and bishops, and ordered Grindal to ban them in 1576. In a brave letter, Grindal reminded his Queen that God’s Word overruled earthly kings and refused. Furious at defiance from her chief bishop, Elizabeth suspended Grindal under house arrest until his death in 1583.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> Why did Elizabeth suspend Archbishop Edmund Grindal over prophesyings?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.71pt;"><strong>3.</strong> Why did Elizabeth suspend Archbishop Edmund Grindal over prophesyings?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 12.8px;">
+          <div class="block-section spread-block" style="margin-bottom: 12.6px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">Archbishop John Whitgift’s Crackdown &amp; Three Articles</span>
+              <span class="block-title" style="font-size: 9.96pt;">Archbishop John Whitgift’s Crackdown &amp; Three Articles</span>
               <span class="block-date">1583–1593</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.85pt; line-height: 1.6; margin-bottom: 6.7px;">Learning from Grindal’s defiance, Elizabeth appointed hardline scholar <strong>John Whitgift</strong> in 1583, fondly calling him her "little black husband". Whitgift banned unauthorised preaching exercises immediately and issued his strict <strong>Three Articles</strong>. Every minister had to swear agreement with royal supremacy, every word of the Prayer Book, and all Thirty-Nine Articles of faith.</p>
-<p class="prose-p" style="font-size: 12.85pt; line-height: 1.6; margin-bottom: 0px;">Three to four hundred ministers initially balked at swearing the Prayer Book held "nothing contrary to God’s Word". Even Burghley warned against sounding like the Spanish Inquisition. Supported solidly by Elizabeth, Whitgift expanded the <strong>Court of High Commission</strong>. Interrogating suspects under oath cleanly broke underground Presbyterian networks across the Midlands.</p>
+              <p class="prose-p" style="font-size: 12.8pt; line-height: 1.62; margin-bottom: 7.4px;">Learning from Grindal’s defiance, Elizabeth appointed hardline scholar <strong>John Whitgift</strong> in 1583, fondly calling him her "little black husband". Whitgift banned unauthorised preaching exercises immediately and issued his strict <strong>Three Articles</strong>. Every minister had to swear agreement with royal supremacy, every word of the Prayer Book, and all Thirty-Nine Articles of faith.</p>
+<p class="prose-p" style="font-size: 12.8pt; line-height: 1.62; margin-bottom: 0px;">Three to four hundred ministers initially balked at swearing the Prayer Book held "nothing contrary to God’s Word". Even Burghley warned against sounding like the Spanish Inquisition. Supported solidly by Elizabeth, Whitgift expanded the <strong>Court of High Commission</strong>. Interrogating suspects under oath cleanly broke underground Presbyterian networks across the Midlands.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> How did Archbishop John Whitgift crush Presbyterians after 1583?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.71pt;"><strong>4.</strong> How did Archbishop John Whitgift crush Presbyterians after 1583?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">Separatists, Marprelate Tracts &amp; Limits of the Puritan Threat</span>
+              <span class="block-title" style="font-size: 9.96pt;">Separatists, Marprelate Tracts &amp; Limits of the Puritan Threat</span>
               <span class="block-date">1588–1603</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.85pt; line-height: 1.6; margin-bottom: 6.7px;">By 1590, clear <strong>limits</strong> confined the Puritan challenge. Extreme <strong>Separatists</strong>—first Robert Browne and later Henry Barrow and John Greenwood—left parishes to build independent congregations. Secret 1588–89 "Martin Marprelate" tracts mocked Anglican bishops coarsely. Sober Puritan MPs recoiled in disgust at such vulgar attacks during wartime Armada tension.</p>
-<p class="prose-p" style="font-size: 12.85pt; line-height: 1.6; margin-bottom: 0px;">When Robert Dudley (1588) and Walsingham (1590) died, radicals lost vital Council shields. Parliament’s 1593 Act against Seditious Sectaries drove hundreds into Dutch exile and executed Barrow and Greenwood. Overall, Puritans failed to topple Elizabeth’s settlement because overwhelming majorities hated anarchy and valued Elizabeth’s protection against Catholic Spain.</p>
+              <p class="prose-p" style="font-size: 12.8pt; line-height: 1.62; margin-bottom: 7.4px;">By 1590, clear <strong>limits</strong> confined the Puritan challenge. Extreme <strong>Separatists</strong>—first Robert Browne and later Henry Barrow and John Greenwood—left parishes to build independent congregations. Secret 1588–89 "Martin Marprelate" tracts mocked Anglican bishops coarsely. Sober Puritan MPs recoiled in disgust at such vulgar attacks during wartime Armada tension.</p>
+<p class="prose-p" style="font-size: 12.8pt; line-height: 1.62; margin-bottom: 0px;">When Robert Dudley (1588) and Walsingham (1590) died, radicals lost vital Council shields. Parliament’s 1593 Act against Seditious Sectaries drove hundreds into Dutch exile and executed Barrow and Greenwood. Overall, Puritans failed to topple Elizabeth’s settlement because overwhelming majorities hated anarchy and valued Elizabeth’s protection against Catholic Spain.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> Why did Puritans fail to topple Elizabeth’s settlement by 1593?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.71pt;"><strong>5.</strong> Why did Puritans fail to topple Elizabeth’s settlement by 1593?</div>
           </div>
       </div>
     </div>
@@ -1622,37 +1658,39 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 15.4px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">Mary’s Arrival in England &amp; Elizabeth’s Terrible Dilemma</span>
+              <span class="block-title" style="font-size: 10.33pt;">Mary’s Arrival in England &amp; Elizabeth’s Terrible Dilemma</span>
               <span class="block-date">1568</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;"><strong>Mary, Queen of Scots</strong> carried a dramatic <strong>background</strong> before crossing into England in May 1568. Crowned Scottish queen as a baby, she was also Henry VII’s great-granddaughter. This strong <strong>dynastic</strong> claim made her Elizabeth’s closest blood heir. After her husband Lord Darnley’s murder and Scottish rebellion, Mary escaped Lochleven Castle seeking Elizabeth’s help.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Her arrival caused a sharp clash between <strong>Elizabeth and Parliament</strong> over her custody. Returning Mary to Scotland risked French troops, while keeping her inside England placed a Catholic rival queen inside Tudor gates. MPs demanded Mary’s execution immediately. Instead, Elizabeth refused to execute an anointed queen and confined her in Midlands castles for nineteen years.</p>
+              <p class="prose-p" style="font-size: 14pt; line-height: 1.75; margin-bottom: 14px;"><strong>Mary, Queen of Scots</strong> carried a dramatic <strong>background</strong> before crossing into England in May 1568. Crowned Scottish queen as a baby, she was also Henry VII’s great-granddaughter. This strong <strong>dynastic</strong> claim made her Elizabeth’s closest blood heir. After her husband Lord Darnley’s murder and Scottish rebellion, Mary escaped Lochleven Castle seeking Elizabeth’s help.</p>
+<p class="prose-p" style="font-size: 14pt; line-height: 1.75; margin-bottom: 0px;">Her arrival caused a sharp clash between <strong>Elizabeth and Parliament</strong> over her custody. Returning Mary to Scotland risked French troops, while keeping her inside England placed a Catholic rival queen inside Tudor gates. MPs demanded Mary’s execution immediately. Instead, Elizabeth refused to execute an anointed queen and confined her in Midlands castles for nineteen years.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> Why did Mary, Queen of Scots’s 1568 arrival worry Parliament?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.99pt;"><strong>1.</strong> Why did Mary, Queen of Scots’s 1568 arrival worry Parliament?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">The Ridolfi Plot (1571) &amp; Execution of Norfolk</span>
+              <span class="block-title" style="font-size: 10.33pt;">The Ridolfi Plot (1571) &amp; Execution of Norfolk</span>
               <span class="block-date">1571</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Just as MPs feared, captive Mary soon became the centre of deadly <strong>plots</strong>. In 1571 Florentine banker <strong>Roberto Ridolfi</strong> carried coded plans approved by Mary, Rome, and Madrid. Six thousand Spanish troops from the Netherlands would invade Essex and assassinate Elizabeth. Plotters planned to crown Mary wedded to England’s premier nobleman, the Duke of Norfolk.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Burghley’s agents caught coded letters in Dover and tortured Norfolk’s secretaries until the plot crumbled. Outraged MPs in the 1572 Parliament demanded Elizabeth execute both Norfolk and Mary immediately. Elizabeth signed Norfolk’s death warrant in June 1572. Yet she vetoed Parliament’s bill against Mary, refusing again to spill royal blood.</p>
+              <p class="prose-p" style="font-size: 14pt; line-height: 1.75; margin-bottom: 14px;">Just as MPs feared, captive Mary soon became the centre of deadly <strong>plots</strong>. In 1571 Florentine banker <strong>Roberto Ridolfi</strong> carried coded plans approved by Mary, Rome, and Madrid. Six thousand Spanish troops from the Netherlands would invade Essex and assassinate Elizabeth. Plotters planned to crown Mary wedded to England’s premier nobleman, the Duke of Norfolk.</p>
+<p class="prose-p" style="font-size: 14pt; line-height: 1.75; margin-bottom: 0px;">Burghley’s agents caught coded letters in Dover and tortured Norfolk’s secretaries until the plot crumbled. Outraged MPs in the 1572 Parliament demanded Elizabeth execute both Norfolk and Mary immediately. Elizabeth signed Norfolk’s death warrant in June 1572. Yet she vetoed Parliament’s bill against Mary, refusing again to spill royal blood.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> What did the 1571 Ridolfi Plot plan for Elizabeth and Mary?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.99pt;"><strong>2.</strong> What did the 1571 Ridolfi Plot plan for Elizabeth and Mary?</div>
           </div>
       </div>
     </div>
+
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 9 (PART II)</span><span class="bridge-text">Stage 3: The Throckmorton Plot (1583) &amp; Bond of Association · Stage 4: Walsingham’s Trap &amp; the Babington Plot · Stage 5: Trial, Execution at Fotheringhay (1587) &amp; Impact</span></div>
 
     <footer class="ftr">
       <span>The History Revision Hub · Enquiry 03: Mary, Queen of Scots: Arrival, Plots, Walsingham &amp; Execution</span>
@@ -1676,48 +1714,48 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 12px;">
+          <div class="block-section spread-block" style="margin-bottom: 11.3px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">The Throckmorton Plot (1583) &amp; Bond of Association</span>
+              <span class="block-title" style="font-size: 9.81pt;">The Throckmorton Plot (1583) &amp; Bond of Association</span>
               <span class="block-date">1583</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 6.3px;">Tensions jumped again in 1583 when Walsingham’s spies placed young Catholic gentleman <strong>Francis Throckmorton</strong> under six months’ secret watch. Under Rack interrogation, Throckmorton confessed acting as courier between Mary Stuart, Mary’s French cousin the Duke of Guise, and Spanish Ambassador Bernardino de Mendoza. Guise’s French Catholic army planned to land in Sussex, ignite an English Catholic rising, free Mary, and topple Elizabeth.</p>
-<p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 0px;">Throckmorton was executed and Mendoza angrily expelled from England. Worse followed in 1584 when an assassin murdered Dutch Protestant leader William of Orange with a pistol. Terrified Elizabeth stood next, Burghley and Walsingham crafted the <strong>Bond of Association</strong>—turned into Act of Parliament in 1585. Under it, anyone on whose behalf a plot aimed at Elizabeth’s life would automatically forfeit all throne claims and face death if her involvement was proved.</p>
+              <p class="prose-p" style="font-size: 12.5pt; line-height: 1.59; margin-bottom: 6.7px;">Tensions jumped again in 1583 when Walsingham’s spies placed young Catholic gentleman <strong>Francis Throckmorton</strong> under six months’ secret watch. Under Rack interrogation, Throckmorton confessed acting as courier between Mary Stuart, Mary’s French cousin the Duke of Guise, and Spanish Ambassador Bernardino de Mendoza. Guise’s French Catholic army planned to land in Sussex, ignite an English Catholic rising, free Mary, and topple Elizabeth.</p>
+<p class="prose-p" style="font-size: 12.5pt; line-height: 1.59; margin-bottom: 0px;">Throckmorton was executed and Mendoza angrily expelled from England. Worse followed in 1584 when an assassin murdered Dutch Protestant leader William of Orange with a pistol. Terrified Elizabeth stood next, Burghley and Walsingham crafted the <strong>Bond of Association</strong>—turned into Act of Parliament in 1585. Under it, anyone on whose behalf a plot aimed at Elizabeth’s life would automatically forfeit all throne claims and face death if her involvement was proved.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> How did the 1583 Throckmorton Plot lead to Parliament’s Bond of Association?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.58pt;"><strong>3.</strong> How did the 1583 Throckmorton Plot lead to Parliament’s Bond of Association?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 12px;">
+          <div class="block-section spread-block" style="margin-bottom: 11.3px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">Walsingham’s Trap &amp; the Babington Plot</span>
+              <span class="block-title" style="font-size: 9.81pt;">Walsingham’s Trap &amp; the Babington Plot</span>
               <span class="block-date">1586</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 6.3px;">Determined to catch Mary beyond doubt, spymaster <strong>Sir Francis Walsingham</strong> put his European <strong>spy network</strong> to work around Chartley Hall in 1586. Double agent Gilbert Gifford smuggled Mary’s mail inside hollow corks tucked into weekly <strong>beer barrels</strong>. Every barrel stopped at Walsingham’s house where master decoder Thomas Phelippes copied every secret cipher.</p>
-<p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 0px;">Soon gentleman <strong>Anthony Babington</strong> wrote Mary describing six plotters ready to free her and kill Elizabeth. On 17 July 1586, Mary replied in code approving Babington’s plan and asking details about "the six gentlemen". Phelippes sketched a tiny gallows onto the decoded sheet. Tortured conspirators confessed everything, leaving Elizabeth with signed proof of treason.</p>
+              <p class="prose-p" style="font-size: 12.5pt; line-height: 1.59; margin-bottom: 6.7px;">Determined to catch Mary beyond doubt, spymaster <strong>Sir Francis Walsingham</strong> put his European <strong>spy network</strong> to work around Chartley Hall in 1586. Double agent Gilbert Gifford smuggled Mary’s mail inside hollow corks tucked into weekly <strong>beer barrels</strong>. Every barrel stopped at Walsingham’s house where master decoder Thomas Phelippes copied every secret cipher.</p>
+<p class="prose-p" style="font-size: 12.5pt; line-height: 1.59; margin-bottom: 0px;">Soon gentleman <strong>Anthony Babington</strong> wrote Mary describing six plotters ready to free her and kill Elizabeth. On 17 July 1586, Mary replied in code approving Babington’s plan and asking details about "the six gentlemen". Phelippes sketched a tiny gallows onto the decoded sheet. Tortured conspirators confessed everything, leaving Elizabeth with signed proof of treason.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> How did Sir Francis Walsingham use the 1586 Babington Plot to seal Mary’s fate?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.58pt;"><strong>4.</strong> How did Sir Francis Walsingham use the 1586 Babington Plot to seal Mary’s fate?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">Trial, Execution at Fotheringhay (1587) &amp; Impact</span>
+              <span class="block-title" style="font-size: 9.81pt;">Trial, Execution at Fotheringhay (1587) &amp; Impact</span>
               <span class="block-date">1587</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 6.3px;">Put on <strong>trial</strong> at <strong>Fotheringhay Castle</strong> in October 1586, Mary denied English courts held power over a foreign queen, yet commissioners found her guilty. Still Elizabeth stalled until signing the warrant on 1 February 1587, which Burghley and William Davison rushed north. On <strong>8 February 1587</strong>, Mary stepped onto Fotheringhay’s scaffold in crimson robes and was beheaded.</p>
-<p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 0px;">Learning the news, Elizabeth wept furiously and jailed clerk Davison to prove clean hands abroad. Yet the <strong>impact</strong> helped security at home. Because Mary willed her claim to foreign Philip II rather than Scottish James VI, English Catholics lost any native figurehead. James VI kept peaceful neutrality, while horrified Philip II launched the 1588 Armada.</p>
+              <p class="prose-p" style="font-size: 12.5pt; line-height: 1.59; margin-bottom: 6.7px;">Put on <strong>trial</strong> at <strong>Fotheringhay Castle</strong> in October 1586, Mary denied English courts held power over a foreign queen, yet commissioners found her guilty. Still Elizabeth stalled until signing the warrant on 1 February 1587, which Burghley and William Davison rushed north. On <strong>8 February 1587</strong>, Mary stepped onto Fotheringhay’s scaffold in crimson robes and was beheaded.</p>
+<p class="prose-p" style="font-size: 12.5pt; line-height: 1.59; margin-bottom: 0px;">Learning the news, Elizabeth wept furiously and jailed clerk Davison to prove clean hands abroad. Yet the <strong>impact</strong> helped security at home. Because Mary willed her claim to foreign Philip II rather than Scottish James VI, English Catholics lost any native figurehead. James VI kept peaceful neutrality, while horrified Philip II launched the 1588 Armada.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> What was the political impact of Mary’s 1587 execution?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.58pt;"><strong>5.</strong> What was the political impact of Mary’s 1587 execution?</div>
           </div>
       </div>
     </div>
@@ -1778,37 +1816,39 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 17.5px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">Reasons for Conflict: Trade, Religion &amp; the Netherlands</span>
+              <span class="block-title" style="font-size: 10.6pt;">Reasons for Conflict: Trade, Religion &amp; the Netherlands</span>
               <span class="block-date">1568–1585</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Long-running <strong>conflict with Spain</strong> grew from three interlocking rivalries over religion, trade, and European <strong>politics</strong>. English mariners shattered Spain’s American monopoly and raided silver fleets, while Elizabeth seized Spanish pay-gold in 1568. Devout King <strong>Philip II</strong> hated heretic England persecuting priests and backing Dutch rebels.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">The final trigger lay directly across the North Sea in the <strong>Netherlands</strong>. After Spanish commander Parma captured Protestant Antwerp in 1585, England panicked that Spanish armies opposite Kent would invade next. In August 1585 Elizabeth launched open military <strong>intervention</strong>, signing the <strong>Treaty of Nonsuch</strong> to send Robert Dudley with seven thousand troops.</p>
+              <p class="prose-p" style="font-size: 14.6pt; line-height: 1.8; margin-bottom: 16px;">Long-running <strong>conflict with Spain</strong> grew from three interlocking rivalries over religion, trade, and European <strong>politics</strong>. English mariners shattered Spain’s American monopoly and raided silver fleets, while Elizabeth seized Spanish pay-gold in 1568. Devout King <strong>Philip II</strong> hated heretic England persecuting priests and backing Dutch rebels.</p>
+<p class="prose-p" style="font-size: 14.6pt; line-height: 1.8; margin-bottom: 0px;">The final trigger lay directly across the North Sea in the <strong>Netherlands</strong>. After Spanish commander Parma captured Protestant Antwerp in 1585, England panicked that Spanish armies opposite Kent would invade next. In August 1585 Elizabeth launched open military <strong>intervention</strong>, signing the <strong>Treaty of Nonsuch</strong> to send Robert Dudley with seven thousand troops.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> Why did cold hostility between England and Spain turn into open war in 1585?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>1.</strong> Why did cold hostility between England and Spain turn into open war in 1585?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">Philip II’s Invasion Plan &amp; Drake’s Cadiz Raid</span>
+              <span class="block-title" style="font-size: 10.6pt;">Philip II’s Invasion Plan &amp; Drake’s Cadiz Raid</span>
               <span class="block-date">1587</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Outraged by Mary Stuart’s execution, Philip II ordered a massive 130-ship <strong>Spanish Armada</strong> up the Channel to embark Parma’s seventeen thousand invasion troops marshalled at Dunkirk and Nieuwpoort for Kent. Yet in April 1587 Francis <strong>Drake’s raids</strong> struck <strong>Cadiz</strong> harbour. Burning thirty warships "singed the King of Spain’s beard" and delayed invasion for a full year.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Worse still, Drake destroyed heaps of seasoned oak barrel timber ashore, leaving 1588 Spanish water casks green and rotten. Seasick aristocrat <strong>Medina Sidonia</strong> inherited shaky naval <strong>leadership</strong> when Spain’s top admiral died. His tall boarding Spanish galleons now faced nimble <strong>English race-built galleons</strong> built by Matthew Baker for fast <strong>naval warfare</strong>.</p>
+              <p class="prose-p" style="font-size: 14.6pt; line-height: 1.8; margin-bottom: 16px;">Outraged by Mary Stuart’s execution, Philip II ordered a massive 130-ship <strong>Spanish Armada</strong> up the Channel to embark Parma’s twenty-seven thousand Antwerp soldiers for Kent. Yet in April 1587 Francis <strong>Drake’s raids</strong> struck <strong>Cadiz</strong> harbour. Burning thirty warships "singed the King of Spain’s beard" and delayed invasion for a full year.</p>
+<p class="prose-p" style="font-size: 14.6pt; line-height: 1.8; margin-bottom: 0px;">Worse still, Drake destroyed heaps of seasoned oak barrel timber ashore, leaving 1588 Spanish water casks green and rotten. Seasick aristocrat <strong>Medina Sidonia</strong> inherited shaky naval <strong>leadership</strong> when Spain’s top admiral died. His tall boarding Spanish galleons now faced nimble <strong>English race-built galleons</strong> built by Matthew Baker for fast <strong>naval warfare</strong>.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How did Drake’s 1587 Cadiz raid and ship design aid England?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>2.</strong> How did Drake’s 1587 Cadiz raid and ship design aid England?</div>
           </div>
       </div>
     </div>
+
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 11 (PART II)</span><span class="bridge-text">Stage 3: Channel Crescent Formation &amp; the Calais Fireships · Stage 4: Battle of Gravelines, Tilbury Speech &amp; Atlantic Storms · Stage 5: Why England Won &amp; Significance of Victory</span></div>
 
     <footer class="ftr">
       <span>The History Revision Hub · Enquiry 04: Conflict with Spain &amp; the Spanish Armada</span>
@@ -1832,48 +1872,48 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 12.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">Channel Crescent Formation &amp; the Calais Fireships</span>
+              <span class="block-title" style="font-size: 9.99pt;">Channel Crescent Formation &amp; the Calais Fireships</span>
               <span class="block-date">July–7 Aug 1588</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Sighted off Cornwall on 29 July 1588 while warning beacons flared inland, Medina Sidonia arranged his fleet into an awesome <strong>Channel crescent formation</strong>. Heavy front-line ships shielded transports cleanly along the <strong>course</strong> up past Plymouth and Portland. For one exhausting week, Howard and Drake fired rapidly yet sank only two Spanish stragglers while powder ran low.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Anchoring off Calais on 6 August, disaster struck Spain: Parma’s flat barges lay trapped behind Dutch gunboats without a deep port. On midnight of <strong>7 August 1588</strong>, English commanders packed eight old ships with tar and loaded guns. Floating blazing downwind, those <strong>Calais fireships</strong> panicked Spanish captains into hacking anchor cables and scattering blindly north.</p>
+              <p class="prose-p" style="font-size: 12.85pt; line-height: 1.63; margin-bottom: 7.5px;">Sighted off Cornwall on 29 July 1588 while warning beacons flared inland, Medina Sidonia arranged his fleet into an awesome <strong>Channel crescent formation</strong>. Heavy front-line ships shielded transports cleanly along the <strong>course</strong> up past Plymouth and Portland. For one exhausting week, Howard and Drake fired rapidly yet sank only two Spanish stragglers while powder ran low.</p>
+<p class="prose-p" style="font-size: 12.85pt; line-height: 1.63; margin-bottom: 0px;">Anchoring off Calais on 6 August, disaster struck Spain: Parma’s flat barges lay trapped behind Dutch gunboats without a deep port. On midnight of <strong>7 August 1588</strong>, English commanders packed eight old ships with tar and loaded guns. Floating blazing downwind, those <strong>Calais fireships</strong> panicked Spanish captains into hacking anchor cables and scattering blindly north.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> Why were the 1588 Calais fireships the turning point against Spain?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.73pt;"><strong>3.</strong> Why were the 1588 Calais fireships the turning point against Spain?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 12.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">Battle of Gravelines, Tilbury Speech &amp; Atlantic Storms</span>
+              <span class="block-title" style="font-size: 9.99pt;">Battle of Gravelines, Tilbury Speech &amp; Atlantic Storms</span>
               <span class="block-date">8 Aug–Sept 1588</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">At dawn on <strong>8 August 1588</strong>, Howard and Drake attacked scattered Spanish hulls at the <strong>Battle of Gravelines</strong>. Closing to pistol range without risking boarding, English four-wheeled cannons reloaded three times faster than Spanish two-wheeled carts. Broadsides shattered hulls and drove Spain northeast, while Elizabeth rallied troops at <strong>Tilbury</strong> declaring she held "the heart and stomach of a king".</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Blocking gales forced starving Spanish crews northward round stormy Scotland and jagged western Ireland. With anchors cut at Calais and inaccurate sea charts, Atlantic storms battered leaking hulls open. Dozens of ships smashed onto Irish rocks. Only around sixty-seven battered vessels ever limped home into Spain.</p>
+              <p class="prose-p" style="font-size: 12.85pt; line-height: 1.63; margin-bottom: 7.5px;">At dawn on <strong>8 August 1588</strong>, Howard and Drake attacked scattered Spanish hulls at the <strong>Battle of Gravelines</strong>. Closing to pistol range without risking boarding, English four-wheeled cannons reloaded three times faster than Spanish two-wheeled carts. Broadsides shattered hulls and drove Spain northeast, while Elizabeth rallied troops at <strong>Tilbury</strong> declaring she held "the heart and stomach of a king".</p>
+<p class="prose-p" style="font-size: 12.85pt; line-height: 1.63; margin-bottom: 0px;">Blocking gales forced starving Spanish crews northward round stormy Scotland and jagged western Ireland. With anchors cut at Calais and inaccurate sea charts, Atlantic storms battered leaking hulls open. Dozens of ships smashed onto Irish rocks. Only around sixty-seven battered vessels ever limped home into Spain.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> How did Gravelines and Atlantic storms defeat Spain in 1588?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.73pt;"><strong>4.</strong> How did Gravelines and Atlantic storms defeat Spain in 1588?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">Why England Won &amp; Significance of Victory</span>
+              <span class="block-title" style="font-size: 9.99pt;">Why England Won &amp; Significance of Victory</span>
               <span class="block-date">1588–1604</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">English triumph in 1588 united superior <strong>tactics and technology</strong> with Spanish errors and fierce weather. Baker’s fast warships, compact four-wheeled guns, Cadiz sabotage, and Calais fireships broke Spain’s crescent before Gravelines broadsides crippled hulls. Meanwhile, Philip II’s rigid Dunkirk plan lacked a safe port before northern storms wrecked half his Armada.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">The <strong>significance</strong> of the <strong>defeat of the Spanish Armada</strong> carried immense <strong>political</strong> and religious weight. Elizabeth rode to St Paul’s giving thanks that "God blew with His winds". Victory cemented Protestant national pride and boosted overseas sea confidence. Yet Philip rebuilt ships, keeping costly English warfare alive until 1604.</p>
+              <p class="prose-p" style="font-size: 12.85pt; line-height: 1.63; margin-bottom: 7.5px;">English triumph in 1588 united superior <strong>tactics and technology</strong> with Spanish errors and fierce weather. Baker’s fast warships, compact four-wheeled guns, Cadiz sabotage, and Calais fireships broke Spain’s crescent before Gravelines broadsides crippled hulls. Meanwhile, Philip II’s rigid Dunkirk plan lacked a safe port before northern storms wrecked half his Armada.</p>
+<p class="prose-p" style="font-size: 12.85pt; line-height: 1.63; margin-bottom: 0px;">The <strong>significance</strong> of the <strong>defeat of the Spanish Armada</strong> carried immense <strong>political</strong> and religious weight. Elizabeth rode to St Paul’s giving thanks that "God blew with His winds". Victory cemented Protestant national pride and boosted overseas sea confidence. Yet Philip rebuilt ships, keeping costly English warfare alive until 1604.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> Why did England defeat the Spanish Armada, and what was the significance of 1588?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.73pt;"><strong>5.</strong> Why did England defeat the Spanish Armada, and what was the significance of 1588?</div>
           </div>
       </div>
     </div>
@@ -1902,45 +1942,45 @@
         <b>Classroom &amp; Homework Retrieval Protocol:</b> Test your partner aloud or write full-sentence answers in your exercise book using the page references shown. Zero answers are printed so this classroom textbook remains reusable all year.
       </div>
 
-      <div class="quiz-grid " style="gap: 11.2px;">
+      <div class="quiz-grid " style="gap: 11.1px;">
         
-        <div class="quiz-card" style="padding: 12.1px 12px;">
+        <div class="quiz-card" style="padding: 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.82pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: Religious Matters: The Middle Way, Jesuits &amp; Catholic Threat</span>
+            <span class="quiz-card-tt" style="font-size: 9.8pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: Religious Matters: The Middle Way, Jesuits &amp; Catholic Threat</span>
             <span class="quiz-card-loc">pp. 4–5</span>
           </div>
-          <ol class="quiz-ol" start="1" style="font-size: 11.75pt; line-height: 1.51;">
-            <li style="margin-bottom: 5.5px;">What title did Elizabeth I take in her 1559 Act of Supremacy instead of "Supreme Head"?</li><li style="margin-bottom: 5.5px;">Why is Elizabeth’s 1559 religious settlement often called the ‘Middle Way’?</li><li style="margin-bottom: 5.5px;">How much was the initial 1559 fine for missing weekly parish church?</li><li style="margin-bottom: 5.5px;">How did most English Catholics respond to Elizabeth’s settlement in the 1560s?</li><li style="margin-bottom: 0px;">Which two northern nobles led the November 1569 Northern Rebellion?</li>
+          <ol class="quiz-ol" start="1" style="font-size: 11.7pt; line-height: 1.51;">
+            <li style="margin-bottom: 5.4px;">What title did Elizabeth I take in her 1559 Act of Supremacy instead of "Supreme Head"?</li><li style="margin-bottom: 5.4px;">Why is Elizabeth’s 1559 religious settlement often called the ‘Middle Way’?</li><li style="margin-bottom: 5.4px;">Why did early Catholic quiet break down into open northern rebellion by November 1569?</li><li style="margin-bottom: 5.4px;">How did most English Catholics respond to Elizabeth’s settlement in the 1560s?</li><li style="margin-bottom: 0px;">Which famous cathedral did rebels seize in November 1569 to celebrate Latin Mass?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 12.1px 12px;">
+        <div class="quiz-card" style="padding: 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.82pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: The Puritan Challenge: Grindal, Whitgift &amp; Limits of Dissent</span>
+            <span class="quiz-card-tt" style="font-size: 9.8pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: The Puritan Challenge: Grindal, Whitgift &amp; Limits of Dissent</span>
             <span class="quiz-card-loc">pp. 6–7</span>
           </div>
-          <ol class="quiz-ol" start="6" style="font-size: 11.75pt; line-height: 1.51;">
-            <li style="margin-bottom: 5.5px;">Where had many leading English Puritans spent Mary I’s reign in Protestant exile?</li><li style="margin-bottom: 5.5px;">Which features of Elizabeth’s 1559 Church angered Puritans most?</li><li style="margin-bottom: 5.5px;">What did strict Presbyterians led by Thomas Cartwright demand?</li><li style="margin-bottom: 5.5px;">How did most moderate English Puritans act under Elizabeth’s rule?</li><li style="margin-bottom: 0px;">What caused the 1560s Vestments Controversy?</li>
+          <ol class="quiz-ol" start="6" style="font-size: 11.7pt; line-height: 1.51;">
+            <li style="margin-bottom: 5.4px;">Where had many leading English Puritans spent Mary I’s reign in Protestant exile?</li><li style="margin-bottom: 5.4px;">Which features of Elizabeth’s 1559 Church angered Puritans most?</li><li style="margin-bottom: 5.4px;">What did strict Presbyterians led by Thomas Cartwright demand?</li><li style="margin-bottom: 5.4px;">How did most moderate English Puritans act under Elizabeth’s rule?</li><li style="margin-bottom: 0px;">What caused the 1560s Vestments Controversy?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 12.1px 12px;">
+        <div class="quiz-card" style="padding: 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.82pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: Mary, Queen of Scots: Arrival, Plots, Walsingham &amp; Execution</span>
+            <span class="quiz-card-tt" style="font-size: 9.8pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: Mary, Queen of Scots: Arrival, Plots, Walsingham &amp; Execution</span>
             <span class="quiz-card-loc">pp. 8–9</span>
           </div>
-          <ol class="quiz-ol" start="11" style="font-size: 11.75pt; line-height: 1.51;">
-            <li style="margin-bottom: 5.5px;">Why did many European Catholics consider Mary, Queen of Scots England’s rightful heir?</li><li style="margin-bottom: 5.5px;">In which year did Mary, Queen of Scots flee Scottish imprisonment into England?</li><li style="margin-bottom: 5.5px;">How did Parliament’s desired treatment of Mary differ sharply from Queen Elizabeth’s?</li><li style="margin-bottom: 5.5px;">How did Elizabeth solve the problem immediately after Mary arrived in 1568?</li><li style="margin-bottom: 0px;">Who carried European letters linking Spanish troops, Pope Pius V, and the Duke of Norfolk in 1571?</li>
+          <ol class="quiz-ol" start="11" style="font-size: 11.7pt; line-height: 1.51;">
+            <li style="margin-bottom: 5.4px;">Why did many European Catholics consider Mary, Queen of Scots England’s rightful heir?</li><li style="margin-bottom: 5.4px;">Why did Elizabeth keep Mary Stuart captive for years rather than freeing or executing her?</li><li style="margin-bottom: 5.4px;">How did Parliament’s desired treatment of Mary differ sharply from Queen Elizabeth’s?</li><li style="margin-bottom: 5.4px;">How did Elizabeth solve the problem immediately after Mary arrived in 1568?</li><li style="margin-bottom: 0px;">Who carried European letters linking Spanish troops, Pope Pius V, and the Duke of Norfolk in 1571?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 12.1px 12px;">
+        <div class="quiz-card" style="padding: 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.82pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: Conflict with Spain &amp; the Spanish Armada</span>
+            <span class="quiz-card-tt" style="font-size: 9.8pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: Conflict with Spain &amp; the Spanish Armada</span>
             <span class="quiz-card-loc">pp. 10–11</span>
           </div>
-          <ol class="quiz-ol" start="16" style="font-size: 11.75pt; line-height: 1.51;">
-            <li style="margin-bottom: 5.5px;">Which August 1585 English treaty led King Philip II to regard England as openly at war with Spain?</li><li style="margin-bottom: 5.5px;">Who was the Spanish commander whose 1585 capture of Antwerp alarmed Elizabeth into intervening?</li><li style="margin-bottom: 5.5px;">Which long-running maritime actions angered King Philip II before 1585?</li><li style="margin-bottom: 5.5px;">Why did King Philip II resent Elizabeth’s religious policies inside England?</li><li style="margin-bottom: 0px;">What did Francis Drake destroy during his April 1587 raid on Cadiz ("singeing the King’s beard")?</li>
+          <ol class="quiz-ol" start="16" style="font-size: 11.7pt; line-height: 1.51;">
+            <li style="margin-bottom: 5.4px;">Which August 1585 English treaty led King Philip II to regard England as openly at war with Spain?</li><li style="margin-bottom: 5.4px;">How did events between 1585 and 1587 turn long-running Anglo-Spanish friction into open invasion plans?</li><li style="margin-bottom: 5.4px;">Which long-running maritime actions angered King Philip II before 1585?</li><li style="margin-bottom: 5.4px;">Why did King Philip II resent Elizabeth’s religious policies inside England?</li><li style="margin-bottom: 0px;">What did Francis Drake destroy during his April 1587 raid on Cadiz ("singeing the King’s beard")?</li>
           </ol>
         </div>
       </div>

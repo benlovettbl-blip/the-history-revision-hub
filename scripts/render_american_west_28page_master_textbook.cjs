@@ -427,7 +427,7 @@ function buildAwTextbookHtml() {
     }
 
     .masthead-title {
-      font-size: 7.2pt;
+      font-size: 7.6pt;
       font-weight: 800;
       letter-spacing: 0.10em;
       color: #ffffff;
@@ -437,7 +437,7 @@ function buildAwTextbookHtml() {
     .masthead-badge {
       background: rgba(255, 255, 255, 0.15);
       color: #ffffff;
-      font-size: 6.2pt;
+      font-size: 7.5pt;
       font-weight: 700;
       padding: 1.5px 6px;
       border-radius: 2px;
@@ -456,7 +456,7 @@ function buildAwTextbookHtml() {
       background: rgba(255, 255, 255, 0.15);
       color: #e2e8f0;
       font-family: var(--font-sans);
-      font-size: 6.6pt;
+      font-size: 7.5pt;
       font-weight: 700;
       letter-spacing: 0.08em;
       padding: 1.5px 8px;
@@ -509,10 +509,10 @@ function buildAwTextbookHtml() {
 
     .cover-hero-caption {
       font-family: var(--font-sans);
-      font-size: 6.0pt;
+      font-size: 7.5pt;
       color: #94a3b8;
       background: #0b1329;
-      padding: 3px 8px;
+      padding: 2.5px 8px;
       text-align: center;
       border-top: 1px solid rgba(255, 255, 255, 0.1);
       font-style: italic;
@@ -541,7 +541,7 @@ function buildAwTextbookHtml() {
 
     .cover-synopsis-badge {
       font-family: var(--font-sans);
-      font-size: 6.6pt;
+      font-size: 7.5pt;
       font-weight: 800;
       color: var(--cme-navy);
       text-transform: uppercase;
@@ -550,7 +550,7 @@ function buildAwTextbookHtml() {
 
     .cover-synopsis-tag {
       font-family: var(--font-sans);
-      font-size: 6.2pt;
+      font-size: 7.5pt;
       font-weight: 700;
       color: var(--cme-terracotta);
       letter-spacing: 0.04em;
@@ -1203,7 +1203,7 @@ function buildAwTextbookHtml() {
 
     .qtm-title-group p {
       font-family: var(--font-sans);
-      font-size: 6.8pt;
+      font-size: 7.5pt;
       color: var(--cme-terracotta);
       font-weight: 700;
       text-transform: uppercase;
@@ -1213,7 +1213,7 @@ function buildAwTextbookHtml() {
 
     .qtm-badge {
       font-family: var(--font-sans);
-      font-size: 6.2pt;
+      font-size: 7.5pt;
       font-weight: 800;
       color: #ffffff;
       background: var(--cme-navy);
@@ -1227,13 +1227,13 @@ function buildAwTextbookHtml() {
       background: #f8fafc;
       border: 1px solid #cbd5e1;
       border-left: 3px solid var(--cme-blue-accent);
-      padding: 2mm 3.5mm;
+      padding: 1.5mm 3mm;
       border-radius: 2px;
       font-family: var(--font-sans);
-      font-size: 6.4pt;
-      line-height: 1.35;
+      font-size: 7.5pt;
+      line-height: 1.24;
       color: #334155;
-      margin-bottom: 2.2mm;
+      margin-bottom: 1.6mm;
     }
 
     .quiz-instructions-banner strong {
@@ -1244,7 +1244,7 @@ function buildAwTextbookHtml() {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
       grid-template-rows: repeat(3, 1fr);
-      gap: 3.5mm 12px;
+      gap: 2.2mm 10px;
       flex: 1;
       min-height: 0;
     }
@@ -1254,7 +1254,7 @@ function buildAwTextbookHtml() {
       border: 1px solid #cbd5e1;
       border-top: 2.5px solid var(--cme-navy);
       border-radius: 3px;
-      padding: 2.5mm 3.5mm;
+      padding: 1.8mm 2.8mm;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -1265,13 +1265,13 @@ function buildAwTextbookHtml() {
       justify-content: space-between;
       align-items: baseline;
       border-bottom: 1px solid #e2e8f0;
-      padding-bottom: 1mm;
-      margin-bottom: 1.5mm;
+      padding-bottom: 0.6mm;
+      margin-bottom: 1mm;
     }
 
     .quiz-card-title {
       font-family: var(--font-display);
-      font-size: 7.2pt;
+      font-size: 7.5pt;
       font-weight: 800;
       color: var(--cme-navy);
       letter-spacing: 0.04em;
@@ -1279,7 +1279,7 @@ function buildAwTextbookHtml() {
 
     .quiz-card-range {
       font-family: var(--font-sans);
-      font-size: 5.6pt;
+      font-size: 7.5pt;
       font-weight: 700;
       color: #64748b;
     }
@@ -1290,15 +1290,15 @@ function buildAwTextbookHtml() {
       flex-direction: column;
       justify-content: space-between;
       flex: 1;
-      gap: 1.2px;
+      gap: 1.0px;
     }
 
     .quiz-q-item {
       display: flex;
       align-items: baseline;
       gap: 3px;
-      font-size: 6.4pt;
-      line-height: 1.22;
+      font-size: 7.5pt;
+      line-height: 1.14;
       color: #1e293b;
     }
 
@@ -1617,6 +1617,23 @@ function buildAwTextbookHtml() {
     }
 
     function autoFitSpreadTypography() {
+      const measureLeafBottom = (root) => {
+        let maxB = 0;
+        const leaves = root.querySelectorAll('p, h2, h3, h4, .block-header, .sec-head, .block-hdr, li');
+        for (const el of leaves) {
+          for (const r of el.getClientRects()) {
+            if (r.width > 0 && r.height > 0 && r.bottom > maxB) maxB = r.bottom;
+          }
+        }
+        if (maxB === 0) {
+          for (const el of root.children) {
+            const b = el.getBoundingClientRect().bottom;
+            if (b > maxB) maxB = b;
+          }
+        }
+        return maxB || root.getBoundingClientRect().bottom;
+      };
+
       document.querySelectorAll('.textbook-page').forEach(page => {
         const pageNum = parseInt(page.getAttribute('data-page'), 10);
         if (pageNum >= 4 && pageNum <= 27) {
@@ -1624,71 +1641,141 @@ function buildAwTextbookHtml() {
           if (!prose) return;
           const paragraphs = Array.from(page.querySelectorAll('.prose-p'));
           const blocks = Array.from(page.querySelectorAll('.narrative-block, .flashpoint-subcard'));
+          const headers = Array.from(page.querySelectorAll('.block-header, .sec-head'));
           if (!paragraphs.length) return;
 
           const footer = page.querySelector('.page-running-footer');
           const footerTop = footer ? footer.getBoundingClientRect().top : page.clientHeight - 30;
 
-          // 1. Check if colliding with footer or overflowing horizontally/vertically -> Scale DOWN
-          let currentFs = parseFloat(window.getComputedStyle(paragraphs[0]).fontSize) * 0.75;
-          let currentMb = parseFloat(window.getComputedStyle(paragraphs[0]).marginBottom) || 6;
-          let iterations = 0;
+          const headerBanner = page.querySelector('.enquiry-title-banner, .recto-header-banner');
+          prose.style.paddingLeft = '';
+          prose.style.paddingRight = '';
+          prose.style.paddingTop = '';
+          prose.style.columnGap = '';
+          if (headerBanner) headerBanner.style.marginBottom = '';
 
-          while ((prose.getBoundingClientRect().bottom > footerTop - 6 || page.scrollHeight > page.clientHeight || prose.scrollWidth > prose.clientWidth + 2) && currentFs > 8.5 && iterations < 45) {
-            currentFs -= 0.15;
-            currentMb = Math.max(2.0, currentMb - 0.25);
+          const applySpread = (st) => {
             paragraphs.forEach(p => {
-              p.style.fontSize = currentFs.toFixed(2) + 'pt';
-              p.style.lineHeight = (currentFs * 0.130 + 0.06).toFixed(2);
-              p.style.marginBottom = currentMb.toFixed(1) + 'px';
+              p.style.fontSize = st.fs.toFixed(2) + 'pt';
+              p.style.lineHeight = st.lh.toFixed(2);
+              p.style.marginBottom = st.mb.toFixed(1) + 'px';
             });
-            blocks.forEach(b => {
-              b.style.marginBottom = Math.max(3.0, currentMb * 1.05).toFixed(1) + 'px';
+            blocks.forEach((b, idx) => {
+              b.style.marginBottom = idx < blocks.length - 1 ? st.blockMb.toFixed(1) + 'px' : '0px';
             });
-            iterations++;
+            headers.forEach(h => { h.style.marginBottom = st.hdrMb.toFixed(1) + 'px'; });
+            prose.style.paddingLeft = st.padX ? st.padX.toFixed(2) + 'mm' : '';
+            prose.style.paddingRight = st.padX ? st.padX.toFixed(2) + 'mm' : '';
+            prose.style.paddingTop = st.padTop ? st.padTop.toFixed(1) + 'px' : '';
+            prose.style.columnGap = st.colGap.toFixed(2) + 'mm';
+          };
+
+          const fitsClean = () => {
+            const leafBottom = measureLeafBottom(prose);
+            const proseBottom = prose.getBoundingClientRect().bottom;
+            return Math.max(leafBottom, proseBottom) <= footerTop - 8 && page.scrollHeight <= page.clientHeight + 0.5 && prose.scrollWidth <= prose.clientWidth + 2;
+          };
+
+          // 1. Deterministic upward search from 11.5pt to 14.6pt (100% idempotent)
+          let bestState = null;
+          for (let testFs = 11.5; testFs <= 14.6 + 0.001; testFs += 0.05) {
+            const st = {
+              fs: testFs,
+              lh: 1.52 + (testFs - 10.5) * 0.07,
+              mb: Math.min(15.0, 5.5 + (testFs - 10.5) * 2.2),
+              blockMb: Math.min(22.0, 7.5 + (testFs - 10.5) * 3.4),
+              hdrMb: Math.min(7.5, 3.0 + Math.max(0, testFs - 11.5) * 1.0),
+              padX: 0,
+              colGap: 8.0,
+              padTop: 0,
+            };
+            applySpread(st);
+            if (fitsClean()) {
+              bestState = st;
+            } else {
+              break;
+            }
           }
 
-          // 2. If page has substantial empty space (clearance > 30px) -> Scale UP
-          let lowestBottom = prose.getBoundingClientRect().bottom;
-          let clearance = footerTop - lowestBottom;
-
-          if (clearance > 30 && prose.getBoundingClientRect().bottom <= footerTop - 6) {
-            let bestUpFs = currentFs;
-            let bestUpMb = currentMb;
-
-            for (let testFs = currentFs; testFs <= 13.5; testFs += 0.15) {
-              const testLh = (1.50 + (testFs - 10.5) * 0.035).toFixed(2);
-              const testMb = Math.min(14, currentMb + (testFs - currentFs) * 1.8);
-              paragraphs.forEach(p => {
-                p.style.fontSize = testFs.toFixed(2) + 'pt';
-                p.style.lineHeight = testLh;
-                p.style.marginBottom = testMb.toFixed(1) + 'px';
-              });
-              blocks.forEach(b => {
-                b.style.marginBottom = (testMb * 1.05).toFixed(1) + 'px';
-              });
-
-              const newBottom = prose.getBoundingClientRect().bottom;
-              const newClearance = footerTop - newBottom;
-
-              if (newBottom <= footerTop - 6 && page.scrollHeight <= page.clientHeight && prose.scrollWidth <= prose.clientWidth + 2 && newClearance >= 6) {
-                bestUpFs = testFs;
-                bestUpMb = testMb;
-              } else {
+          // 2. Downward fallback ONLY if 11.5pt fails
+          if (!bestState) {
+            for (let testFs = 11.4; testFs >= 8.8 - 0.001; testFs -= 0.1) {
+              const t = Math.max(0, (testFs - 8.8) / (11.4 - 8.8));
+              const st = {
+                fs: testFs,
+                lh: 1.26 + t * 0.22,
+                mb: 1.8 + t * 2.7,
+                blockMb: 2.5 + t * 3.0,
+                hdrMb: 1.5 + t * 1.0,
+                padX: 0,
+                colGap: 8.0,
+                padTop: 0,
+              };
+              applySpread(st);
+              if (fitsClean()) {
+                bestState = st;
                 break;
               }
             }
+          }
 
-            // Apply best upward settings
-            const finalLh = (1.50 + (bestUpFs - 10.5) * 0.035).toFixed(2);
-            paragraphs.forEach(p => {
-              p.style.fontSize = bestUpFs.toFixed(2) + 'pt';
-              p.style.lineHeight = finalLh;
-              p.style.marginBottom = bestUpMb.toFixed(1) + 'px';
-            });
-            blocks.forEach(b => {
-              b.style.marginBottom = (bestUpMb * 1.05).toFixed(1) + 'px';
-            });
+          if (bestState) {
+            applySpread(bestState);
+
+            // 3. Micro-tuner Stage 1: spacing/line-height up to clearance <= 28px
+            let step = 0;
+            while (step < 24) {
+              const curGap = footerTop - measureLeafBottom(prose);
+              if (curGap <= 28) break;
+              const nextState = {
+                ...bestState,
+                lh: Math.min(1.88, bestState.lh + 0.02),
+                mb: Math.min(18.0, bestState.mb + 0.5),
+                blockMb: Math.min(26.0, bestState.blockMb + 0.7),
+                hdrMb: Math.min(9.0, bestState.hdrMb + 0.2),
+              };
+              if (nextState.lh === bestState.lh && nextState.mb === bestState.mb && nextState.blockMb === bestState.blockMb) break;
+              applySpread(nextState);
+              if (fitsClean()) {
+                bestState = nextState;
+              } else {
+                applySpread(bestState);
+                break;
+              }
+              step++;
+            }
+
+            // 4. Micro-tuner Stage 2: Sparse-Page Editorial Measure (ONLY if clearance > 48px)
+            step = 0;
+            while (step < 26) {
+              const curGap = footerTop - measureLeafBottom(prose);
+              if (curGap <= 48) break;
+              const nextState = {
+                ...bestState,
+                padX: Math.min(11.0, bestState.padX + 0.45),
+                colGap: Math.min(14.5, bestState.colGap + 0.25),
+                padTop: Math.min(12.0, bestState.padTop + 0.5),
+                lh: Math.min(1.94, bestState.lh + 0.01),
+                mb: Math.min(22.0, bestState.mb + 0.3),
+                blockMb: Math.min(32.0, bestState.blockMb + 0.4),
+              };
+              if (
+                nextState.padX === bestState.padX &&
+                nextState.colGap === bestState.colGap &&
+                nextState.padTop === bestState.padTop &&
+                nextState.lh === bestState.lh &&
+                nextState.mb === bestState.mb &&
+                nextState.blockMb === bestState.blockMb
+              ) break;
+              applySpread(nextState);
+              if (fitsClean()) {
+                bestState = nextState;
+              } else {
+                applySpread(bestState);
+                break;
+              }
+              step++;
+            }
           }
         }
       });
@@ -1754,6 +1841,34 @@ async function main() {
     await page.evaluate(() => {
       if (typeof autoFitCoverBlurb === 'function') autoFitCoverBlurb();
       if (typeof autoFitCoverEnquiries === 'function') autoFitCoverEnquiries();
+      // Ensure all Page 1 Cover TOC and metadata elements meet >= 7.5pt legibility gate
+      const p1 = document.querySelector('#page-1');
+      if (p1) {
+        p1.querySelectorAll('.aw-cov-enq-title').forEach((el) => { el.style.fontSize = '7.7pt'; });
+        p1.querySelectorAll('.aw-cov-enq-q').forEach((el) => { el.style.fontSize = '7.5pt'; el.style.lineHeight = '1.14'; });
+        p1.querySelectorAll('.aw-cov-enq-card span').forEach((el) => {
+          if (!el.classList.contains('aw-cov-enq-title')) el.style.fontSize = '7.5pt';
+        });
+        p1.querySelectorAll('.cover-curriculum-strip, .cover-footer-meta').forEach((el) => {
+          el.style.fontSize = '7.5pt';
+          el.style.whiteSpace = 'normal';
+          el.style.flexWrap = 'wrap';
+          el.style.gap = '3px 8px';
+        });
+        p1.querySelectorAll('.cover-curriculum-strip span, .cover-footer-meta span').forEach((s) => {
+          s.style.whiteSpace = 'normal';
+        });
+        const grid = p1.querySelector('#cover-enquiries-grid');
+        if (grid) grid.style.gap = '2.5px 6px';
+        p1.querySelectorAll('.aw-cov-enq-card').forEach((c) => { c.style.padding = '2px 5px'; });
+        const hero = p1.querySelector('.cover-hero-img-box, .cover-hero-wrap');
+        const syn = p1.querySelector('.cover-synopsis-card');
+        if (syn) syn.style.padding = '8px 12px';
+        p1.querySelectorAll('.cover-synopsis-body p').forEach((p) => { p.style.fontSize = '9.0pt'; p.style.lineHeight = '1.34'; p.style.marginBottom = '3px'; });
+        if (hero && p1.scrollHeight > p1.clientHeight) {
+          hero.style.height = '62mm';
+        }
+      }
       if (typeof autoFitInsideCoverDirectory === 'function') autoFitInsideCoverDirectory();
       if (typeof autoFitPage3Milestones === 'function') autoFitPage3Milestones();
       if (typeof autoFitSpreadTypography === 'function') autoFitSpreadTypography();

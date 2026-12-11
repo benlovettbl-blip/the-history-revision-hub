@@ -708,6 +708,38 @@
     .page-lesson-ks2 .block-prose .prose-p { text-align: left; hyphens: none; }
     .block-prose .prose-p:last-child { margin-bottom: 0; break-after: avoid; page-break-after: avoid; }
     .block-prose strong { font-weight: 700; color: #0b1324; }
+    .verso-bridge {
+      margin-top: auto;
+      padding: 5px 10px;
+      background: #f8fafc;
+      border: 1px solid rgba(15, 23, 42, 0.14);
+      border-left: 3px solid var(--navy, #0f172a);
+      border-radius: 3px;
+      font-family: 'Inter', sans-serif;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 28px;
+    }
+    .verso-bridge .bridge-pill {
+      font-size: 6.8pt;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: #ffffff;
+      background: var(--navy, #0f172a);
+      padding: 2px 6px;
+      border-radius: 2px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .verso-bridge .bridge-text {
+      font-size: 7.4pt;
+      font-weight: 600;
+      color: var(--muted, #334155);
+      line-height: 1.25;
+      overflow: hidden;
+    }
 
     /* ================= REFERENCE DOSSIER & VOCAB PAGES ================= */
     .ref-sec-label {
@@ -1121,7 +1153,7 @@
       </div>
       <p class="spine-lead">From Sovnarkom decrees and Civil War victory to Red Terror, Kronstadt, and the NEP.</p>
 
-      <div class="ms-list">
+      <div class="ms-list" style="gap: 3px;">
         <div class="ms-line"></div>
         
       <div class="ms-row">
@@ -1131,12 +1163,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">1</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Sovnarkom Decrees, Cheka Created &amp; Worker Control</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Sovnarkom Decrees, Cheka Created &amp; Worker Control</span>
             <span class="ms-stage-tag">Enquiry 1</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Lenin’s new cabinet issues Decrees on Peace, Land, and Workers’ Control, creates Dzerzhinsky’s Cheka secret police, and shuts opposition presses.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Lenin’s new cabinet issues Decrees on Peace, Land, and Workers’ Control, creates Dzerzhinsky’s Cheka secret police, and shuts opposition presses.</p>
         </div>
       </div>
 
@@ -1147,12 +1179,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">2</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Dissolution of the Elected Constituent Assembly</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Dissolution of the Elected Constituent Assembly</span>
             <span class="ms-stage-tag">Enquiry 1</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">After Socialist Revolutionaries win the nationwide vote (Bolsheviks 24%), Red Guards lock deputies out after one 13-hour sitting.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">After Socialist Revolutionaries win the nationwide vote (Bolsheviks 24%), Red Guards lock deputies out after one 13-hour sitting.</p>
         </div>
       </div>
 
@@ -1163,12 +1195,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">3</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Treaty of Brest-Litovsk Ends War at Severe Cost</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Treaty of Brest-Litovsk Ends War at Severe Cost</span>
             <span class="ms-stage-tag">Enquiry 1</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Russia surrenders Poland, the Baltic states, Finland, Ukraine, 34% of population, and half its industry—enraging patriotic Whites and Allies.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Russia surrenders Poland, the Baltic states, Finland, Ukraine, 34% of population, and half its industry—enraging patriotic Whites and Allies.</p>
         </div>
       </div>
 
@@ -1179,12 +1211,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">4</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Romanov Execution at Yekaterinburg &amp; Red Terror Launched</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Romanov Execution at Yekaterinburg &amp; Red Terror Launched</span>
             <span class="ms-stage-tag">Enquiry 3</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Whites advance toward Yekaterinburg as Romanovs are shot; Fanny Kaplan’s attempt on Lenin triggers mass Cheka arrests and executions.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Whites advance toward Yekaterinburg as Romanovs are shot; Fanny Kaplan’s attempt on Lenin triggers mass Cheka arrests and executions.</p>
         </div>
       </div>
 
@@ -1195,12 +1227,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">5</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Trotsky’s 5-Million Red Army Defeats Divided Whites</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Trotsky’s 5-Million Red Army Defeats Divided Whites</span>
             <span class="ms-stage-tag">Enquiry 2</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Holding Moscow/Petrograd rail hubs, conscripting ex-tsarist officers under commissars, and exploiting White disunity wins the Civil War.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Holding Moscow/Petrograd rail hubs, conscripting ex-tsarist officers under commissars, and exploiting White disunity wins the Civil War.</p>
         </div>
       </div>
 
@@ -1211,12 +1243,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">6</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">War Communism &amp; Catastrophic 1921 Volga Famine</span>
+            <span class="ms-title" style="font-size: 7.8pt;">War Communism &amp; Catastrophic 1921 Volga Famine</span>
             <span class="ms-stage-tag">Enquiry 3</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Armed grain squads, banning private trade, and nationalisation collapse crop sowing, sparking Tambov rebellions and five million famine deaths.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Armed grain squads, banning private trade, and nationalisation collapse crop sowing, sparking Tambov rebellions and five million famine deaths.</p>
         </div>
       </div>
 
@@ -1227,12 +1259,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">7</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Kronstadt Naval Mutiny Shakes Bolshevik Credibility</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Kronstadt Naval Mutiny Shakes Bolshevik Credibility</span>
             <span class="ms-stage-tag">Enquiry 4</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Former revolutionary sailors demand secret ballots and an end to grain seizures; 50,000 Red troops storm icebound Kronstadt.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Former revolutionary sailors demand secret ballots and an end to grain seizures; 50,000 Red troops storm icebound Kronstadt.</p>
         </div>
       </div>
 
@@ -1243,12 +1275,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">8</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Tenth Party Congress Passes NEP &amp; Ban on Factions</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Tenth Party Congress Passes NEP &amp; Ban on Factions</span>
             <span class="ms-stage-tag">Enquiry 4</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Lenin replaces forced requisitioning with a grain tax in kind, legalises small trade ("Nepmen"), yet tightens one-party discipline.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Lenin replaces forced requisitioning with a grain tax in kind, legalises small trade ("Nepmen"), yet tightens one-party discipline.</p>
         </div>
       </div>
 
@@ -1259,12 +1291,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">9</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Creation of the USSR (Soviet Union) &amp; Zhenotdel Reforms</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Creation of the USSR (Soviet Union) &amp; Zhenotdel Reforms</span>
             <span class="ms-stage-tag">Enquiry 4</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Treaty unites Soviet republics as Likbez literacy classes, 1920 legal abortion, civil marriage, and agitprop cinema reshape social life.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Treaty unites Soviet republics as Likbez literacy classes, 1920 legal abortion, civil marriage, and agitprop cinema reshape social life.</p>
         </div>
       </div>
 
@@ -1275,12 +1307,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">10</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Death of Vladimir Lenin Opens Succession Vacuum</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Death of Vladimir Lenin Opens Succession Vacuum</span>
             <span class="ms-stage-tag">Enquiry 4</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">After devastating strokes, Lenin dies leaving an explosive Politburo power struggle without a constitutional successor.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">After devastating strokes, Lenin dies leaving an explosive Politburo power struggle without a constitutional successor.</p>
         </div>
       </div>
       </div>
@@ -1342,37 +1374,39 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 18.7px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">Popular Bolshevik Decrees &amp; Sovnarkom</span>
+              <span class="block-title" style="font-size: 10.6pt;">Popular Bolshevik Decrees &amp; Sovnarkom</span>
               <span class="block-date">Oct–Nov 1917</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">On 26 October 1917, Lenin formed a new Bolshevik cabinet called <strong>Sovnarkom</strong>, the Council of People’s Commissars. Issuing early Bolshevik <strong>decrees</strong> of November–December 1917 brought urgent popularity across Russia. The Decree on Peace called for an immediate armistice without conquered territory, appealing to exhausted front-line soldiers.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Simultaneously, the Decree on Land legalised peasant seizures of aristocratic, Crown and Church estates without compensation. Factory workers gained an eight-hour working day, unemployment insurance and workshop committees. Early decrees also ended noble titles and granted women legal equality.</p>
+              <p class="prose-p" style="font-size: 14.6pt; line-height: 1.84; margin-bottom: 16px;">On 26 October 1917, Lenin formed a new Bolshevik cabinet called <strong>Sovnarkom</strong>, the Council of People’s Commissars. Issuing early Bolshevik <strong>decrees</strong> of November–December 1917 brought urgent popularity across Russia. The Decree on Peace called for an immediate armistice without conquered territory, appealing to exhausted front-line soldiers.</p>
+<p class="prose-p" style="font-size: 14.6pt; line-height: 1.84; margin-bottom: 0px;">Simultaneously, the Decree on Land legalised peasant seizures of aristocratic, Crown and Church estates without compensation. Factory workers gained an eight-hour working day, unemployment insurance and workshop committees. Early decrees also ended noble titles and granted women legal equality.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> How did early Bolshevik decrees strengthen Lenin’s grip on power in 1917?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>1.</strong> How did early Bolshevik decrees strengthen Lenin’s grip on power in 1917?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">Coercion, Press Bans &amp; First Restrictions</span>
+              <span class="block-title" style="font-size: 10.6pt;">Coercion, Press Bans &amp; First Restrictions</span>
               <span class="block-date">Nov–Dec 1917</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Popular decrees came paired with swift removal of political <strong>opposition</strong>. Within days of taking Petrograd, Sovnarkom shut down hostile newspapers and outlawed the liberal Constitutional Democratic Party, known as the <strong>Kadets</strong>. Only a handful of Left Socialist Revolutionaries briefly entered junior posts.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">On 7 December 1917, Lenin set up the <strong>Cheka</strong>, a secret political police force headed by Felix Dzerzhinsky. Tasked with crushing counter-revolution and sabotage, the Cheka answered only to Bolshevik leaders. It operated outside normal courts from Petrograd.</p>
+              <p class="prose-p" style="font-size: 14.6pt; line-height: 1.84; margin-bottom: 16px;">Popular decrees came paired with swift removal of political <strong>opposition</strong>. Within days of taking Petrograd, Sovnarkom shut down hostile newspapers and outlawed the liberal Constitutional Democratic Party, known as the <strong>Kadets</strong>. Only a handful of Left Socialist Revolutionaries briefly entered junior posts.</p>
+<p class="prose-p" style="font-size: 14.6pt; line-height: 1.84; margin-bottom: 0px;">On 7 December 1917, Lenin set up the <strong>Cheka</strong>, a secret political police force headed by Felix Dzerzhinsky. Tasked with crushing counter-revolution and sabotage, the Cheka answered only to Bolshevik leaders. It operated outside normal courts from Petrograd.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How did the Bolsheviks weaken political opposition before winter 1917?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>2.</strong> How did the Bolsheviks weaken political opposition before winter 1917?</div>
           </div>
       </div>
     </div>
+
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 5 (PART II)</span><span class="bridge-text">Stage 3: Closing the Constituent Assembly · Stage 4: Treaty of Brest-Litovsk: Reasons &amp; Terms · Stage 5: Significance &amp; Hostile Reactions to the Treaty</span></div>
 
     <footer class="ftr">
       <span>The History Revision Hub · Enquiry 01: Early Bolshevik Rule &amp; Brest-Litovsk</span>
@@ -1396,48 +1430,48 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 13.4px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">Closing the Constituent Assembly</span>
+              <span class="block-title" style="font-size: 10.07pt;">Closing the Constituent Assembly</span>
               <span class="block-date">Jan 1918</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Having criticised Kerensky for delaying Russia’s democratic elections, Lenin allowed voting for the nationwide <strong>Constituent Assembly</strong> to go ahead in November 1917. Over forty million citizens voted, making it the freest election in Russian history. However, peasant voters overwhelmingly backed the Socialist Revolutionaries, who won 370 seats compared to just 175 for the Bolsheviks.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">When the Constituent Assembly finally met at the Tauride Palace on 5 January 1918, delegates rejected Lenin’s demand to surrender power to Sovnarkom. Armed Bolshevik guards fired on pro-Assembly street marchers, killing twelve people, and locked the palace doors the next morning. The <strong>closing of the Constituent Assembly</strong> ended Russia’s brief experiment with multi-party democracy.</p>
+              <p class="prose-p" style="font-size: 13pt; line-height: 1.64; margin-bottom: 7.8px;">Having criticised Kerensky for delaying Russia’s democratic elections, Lenin allowed voting for the nationwide <strong>Constituent Assembly</strong> to go ahead in November 1917. Over forty million citizens voted, making it the freest election in Russian history. However, peasant voters overwhelmingly backed the Socialist Revolutionaries, who won 370 seats compared to just 175 for the Bolsheviks.</p>
+<p class="prose-p" style="font-size: 13pt; line-height: 1.64; margin-bottom: 0px;">When the Constituent Assembly finally met at the Tauride Palace on 5 January 1918, delegates rejected Lenin’s demand to surrender power to Sovnarkom. Armed Bolshevik guards fired on pro-Assembly street marchers, killing twelve people, and locked the palace doors the next morning. The <strong>closing of the Constituent Assembly</strong> ended Russia’s brief experiment with multi-party democracy.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> Why did Lenin shut down the Constituent Assembly after only one day?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.79pt;"><strong>3.</strong> Why did Lenin shut down the Constituent Assembly after only one day?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 13.4px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">Treaty of Brest-Litovsk: Reasons &amp; Terms</span>
+              <span class="block-title" style="font-size: 10.07pt;">Treaty of Brest-Litovsk: Reasons &amp; Terms</span>
               <span class="block-date">Mar 1918</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Lenin’s core reasons for seeking the <strong>Treaty of Brest-Litovsk</strong> were survival and keeping his promise of peace. Russia’s army had melted away, and when Trotsky walked out of talks hoping German workers would revolt, German forces marched rapidly eastward in February 1918. Lenin warned his divided party that refusing Germany’s ultimatum would destroy Bolshevik rule overnight.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Signed on 3 March 1918, the terms stripped Russia of huge western lands: Poland, Finland, Ukraine and the Baltic states. Russia lost 34 per cent of its population, 54 per cent of its industry and 89 per cent of its coalfields. Moscow also lost over half its farmland and owed three billion gold roubles.</p>
+              <p class="prose-p" style="font-size: 13pt; line-height: 1.64; margin-bottom: 7.8px;">Lenin’s core reasons for seeking the <strong>Treaty of Brest-Litovsk</strong> were survival and keeping his promise of peace. Russia’s army had melted away, and when Trotsky walked out of talks hoping German workers would revolt, German forces marched rapidly eastward in February 1918. Lenin warned his divided party that refusing Germany’s ultimatum would destroy Bolshevik rule overnight.</p>
+<p class="prose-p" style="font-size: 13pt; line-height: 1.64; margin-bottom: 0px;">Signed on 3 March 1918, the terms stripped Russia of huge western lands: Poland, Finland, Ukraine and the Baltic states. Russia lost 34 per cent of its population, 54 per cent of its industry and 89 per cent of its coalfields. Moscow also lost over half its farmland and owed three billion gold roubles.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> What were Lenin’s reasons for signing Brest-Litovsk and its main terms?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.79pt;"><strong>4.</strong> What were Lenin’s reasons for signing Brest-Litovsk and its main terms?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">Significance &amp; Hostile Reactions to the Treaty</span>
+              <span class="block-title" style="font-size: 10.07pt;">Significance &amp; Hostile Reactions to the Treaty</span>
               <span class="block-date">Spring 1918</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Different reactions to the Treaty of Brest-Litovsk split opinion sharply at home and abroad. Furious Left Socialist Revolutionaries resigned from Sovnarkom and later shot the German ambassador to restart war. Russian officers saw handing away Ukraine as betrayal while cities faced fresh hunger.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Britain, France and other Western Allies condemned Russia’s exit for freeing German divisions for the Western Front. The treaty’s double-edged significance was clear. It bought Lenin breathing space to move Russia’s capital to Moscow, yet helped unite patriotic White armies and Allied troops against him.</p>
+              <p class="prose-p" style="font-size: 13pt; line-height: 1.64; margin-bottom: 7.8px;">Different reactions to the Treaty of Brest-Litovsk split opinion sharply at home and abroad. Furious Left Socialist Revolutionaries resigned from Sovnarkom and later shot the German ambassador to restart war. Russian officers saw handing away Ukraine as betrayal while cities faced fresh hunger.</p>
+<p class="prose-p" style="font-size: 13pt; line-height: 1.64; margin-bottom: 0px;">Britain, France and other Western Allies condemned Russia’s exit for freeing German divisions for the Western Front. The treaty’s double-edged significance was clear. It bought Lenin breathing space to move Russia’s capital to Moscow, yet helped unite patriotic White armies and Allied troops against him.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> What was Brest-Litovsk’s significance and how did Russians and Allies react?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.79pt;"><strong>5.</strong> What was Brest-Litovsk’s significance and how did Russians and Allies react?</div>
           </div>
       </div>
     </div>
@@ -1498,37 +1532,39 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 12.7px;">
+          <div class="block-section spread-block" style="margin-bottom: 14.5px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">Causes &amp; Rival Factions of the Civil War</span>
+              <span class="block-title" style="font-size: 10.22pt;">Causes &amp; Rival Factions of the Civil War</span>
               <span class="block-date">Summer 1918</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.95pt; line-height: 1.75; margin-bottom: 12.2px;">The causes of the Russian <strong>Civil War</strong> grew out of anger over closing the Constituent Assembly, signing Brest-Litovsk and early grain seizures. Fighting erupted in May 1918 when 40,000 armed Czech prisoners of war—known as the Czech Legion—seized the Trans-Siberian Railway after clashing with local Soviets. Soon anti-Bolshevik forces known as the <strong>Whites</strong> assembled around tsarist generals Anton Denikin, Nikolai Yudenich and Alexander Kolchak.</p>
-<p class="prose-p" style="font-size: 13.95pt; line-height: 1.75; margin-bottom: 0px;">Alongside Reds and Whites stood regional peasant armies called the Greens, who fought both sides to stop men and grain being taken from villages. National independence armies in Ukraine, Poland and the Baltic also battled Moscow. Yet the Whites shared only hatred of Bolshevism: tsarist officers wanted empire restored, while moderate socialists wanted the Constituent Assembly back.</p>
+              <p class="prose-p" style="font-size: 13.75pt; line-height: 1.72; margin-bottom: 13.1px;">The causes of the Russian <strong>Civil War</strong> grew out of anger over closing the Constituent Assembly, signing Brest-Litovsk and early grain seizures. Fighting erupted in May 1918 when 40,000 armed Czech prisoners of war—known as the Czech Legion—seized the Trans-Siberian Railway after clashing with local Soviets. Soon anti-Bolshevik forces known as the <strong>Whites</strong> assembled around tsarist generals Anton Denikin, Nikolai Yudenich and Alexander Kolchak.</p>
+<p class="prose-p" style="font-size: 13.75pt; line-height: 1.72; margin-bottom: 0px;">Alongside Reds and Whites stood regional peasant armies called the Greens, who fought both sides to stop men and grain being taken from villages. National independence armies in Ukraine, Poland and the Baltic also battled Moscow. Yet the Whites shared only hatred of Bolshevism: tsarist officers wanted empire restored, while moderate socialists wanted the Constituent Assembly back.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> What were the main causes of the Civil War and who fought in it?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.9pt;"><strong>1.</strong> What were the main causes of the Civil War and who fought in it?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">Nature of Fighting &amp; Foreign Intervention</span>
+              <span class="block-title" style="font-size: 10.22pt;">Nature of Fighting &amp; Foreign Intervention</span>
               <span class="block-date">1918 – 1920</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.95pt; line-height: 1.75; margin-bottom: 12.2px;">Unlike First World War trench deadlock, the Civil War’s nature was brutal, fast-moving and fought along railway corridors by cavalry and armoured trains. Both Red and White troops tortured prisoners, burned rebellious villages and massacred Jewish communities in horrific pogroms across Ukraine. Around ten million people perished, mostly from typhus, cold and starvation rather than bullets.</p>
-<p class="prose-p" style="font-size: 13.95pt; line-height: 1.75; margin-bottom: 0px;"><strong>Foreign intervention</strong> complicated the war as Britain, France, Japan and the United States sent troops, artillery and money to the Whites. Western leaders hoped to guard Allied weapons ports, restart war against Germany and stop communism spreading. Yet war-weary Western soldiers refused major offensives, withdrawing by 1920 and handing Lenin easy propaganda against "foreign invaders".</p>
+              <p class="prose-p" style="font-size: 13.75pt; line-height: 1.72; margin-bottom: 13.1px;">Unlike First World War trench deadlock, the Civil War’s nature was brutal, fast-moving and fought along railway corridors by cavalry and armoured trains. Both Red and White troops tortured prisoners, burned rebellious villages and massacred Jewish communities in horrific pogroms across Ukraine. Around ten million people perished, mostly from typhus, cold and starvation rather than bullets.</p>
+<p class="prose-p" style="font-size: 13.75pt; line-height: 1.72; margin-bottom: 0px;"><strong>Foreign intervention</strong> complicated the war as Britain, France, Japan and the United States sent troops, artillery and money to the Whites. Western leaders hoped to guard Allied weapons ports, restart war against Germany and stop communism spreading. Yet war-weary Western soldiers refused major offensives, withdrawing by 1920 and handing Lenin easy propaganda against "foreign invaders".</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> What was the nature of the Civil War and why did foreign intervention fail?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.9pt;"><strong>2.</strong> What was the nature of the Civil War and why did foreign intervention fail?</div>
           </div>
       </div>
     </div>
+
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 7 (PART II)</span><span class="bridge-text">Stage 3: Leon Trotsky &amp; the Red Army Machine · Stage 4: Bolshevik Strengths vs White Defeat · Stage 5: Consequences of the Civil War</span></div>
 
     <footer class="ftr">
       <span>The History Revision Hub · Enquiry 02: The Civil War &amp; Bolshevik Victory</span>
@@ -1552,48 +1588,48 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 13.4px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">Leon Trotsky &amp; the Red Army Machine</span>
+              <span class="block-title" style="font-size: 10.07pt;">Leon Trotsky &amp; the Red Army Machine</span>
               <span class="block-date">1918 – 1920</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Appointed Commissar for War in March 1918, Leon <strong>Trotsky</strong> rebuilt chaotic Red Guards into a five-million-strong conscript <strong>Red Army</strong>. Defying angry fellow Bolsheviks, Trotsky recruited around 50,000 experienced former tsarist officers to command troops effectively. To stop betrayal, Bolshevik political commissars shadowed every commander, while officers’ families were held hostage in Moscow.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Trotsky restored traditional ranks, harsh discipline and execution for desertion—even ordering every tenth man shot in fleeing units. For over two years he lived aboard a fortified armoured train equipped with printing presses, radio transmitters and spare boots. Appearing suddenly at crisis points near Tsaritsyn, Kazan and Petrograd, Trotsky’s energy inspired victory.</p>
+              <p class="prose-p" style="font-size: 13pt; line-height: 1.64; margin-bottom: 7.8px;">Appointed Commissar for War in March 1918, Leon <strong>Trotsky</strong> rebuilt chaotic Red Guards into a five-million-strong conscript <strong>Red Army</strong>. Defying angry fellow Bolsheviks, Trotsky recruited around 50,000 experienced former tsarist officers to command troops effectively. To stop betrayal, Bolshevik political commissars shadowed every commander, while officers’ families were held hostage in Moscow.</p>
+<p class="prose-p" style="font-size: 13pt; line-height: 1.64; margin-bottom: 0px;">Trotsky restored traditional ranks, harsh discipline and execution for desertion—even ordering every tenth man shot in fleeing units. For over two years he lived aboard a fortified armoured train equipped with printing presses, radio transmitters and spare boots. Appearing suddenly at crisis points near Tsaritsyn, Kazan and Petrograd, Trotsky’s energy inspired victory.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> How did Leon Trotsky turn the Red Army into a disciplined winning force?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.79pt;"><strong>3.</strong> How did Leon Trotsky turn the Red Army into a disciplined winning force?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 13.4px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">Bolshevik Strengths vs White Defeat</span>
+              <span class="block-title" style="font-size: 10.07pt;">Bolshevik Strengths vs White Defeat</span>
               <span class="block-date">1919 – 1920</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Geography and unity gave Lenin decisive reasons for Bolshevik <strong>victory</strong>. The Reds held Russia’s central heartland containing Moscow, Petrograd, main armaments factories and railway hubs. Operating on short internal rail lines, Red commanders shifted troops rapidly from Kolchak in the east to Denikin in the south and Yudenich outside Petrograd.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Conversely, White <strong>defeat</strong> flowed from bitter disunity and social blindness. Separated across Siberia, southern Russia and Estonia, White generals quarrelled over power, rarely attacked together, and let officers loot villages. Crucially, returning seized estates to former landlords convinced Russian peasants that a White triumph meant losing their land.</p>
+              <p class="prose-p" style="font-size: 13pt; line-height: 1.64; margin-bottom: 7.8px;">Geography and unity gave Lenin decisive reasons for Bolshevik <strong>victory</strong>. The Reds held Russia’s central heartland containing Moscow, Petrograd, main armaments factories and railway hubs. Operating on short internal rail lines, Red commanders shifted troops rapidly from Kolchak in the east to Denikin in the south and Yudenich outside Petrograd.</p>
+<p class="prose-p" style="font-size: 13pt; line-height: 1.64; margin-bottom: 0px;">Conversely, White <strong>defeat</strong> flowed from bitter disunity and social blindness. Separated across Siberia, southern Russia and Estonia, White generals quarrelled over power, rarely attacked together, and let officers loot villages. Crucially, returning seized estates to former landlords convinced Russian peasants that a White triumph meant losing their land.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> Why did Red strengths combine with White weaknesses to ensure victory?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.79pt;"><strong>4.</strong> Why did Red strengths combine with White weaknesses to ensure victory?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">Consequences of the Civil War</span>
+              <span class="block-title" style="font-size: 10.07pt;">Consequences of the Civil War</span>
               <span class="block-date">1920 – 1921</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">By November 1920, Baron Wrangel’s surviving White forces evacuated Crimea, sealing Communist survival across Russia by 1921. Fighting in Central Asia and the Far East dragged into 1922. Yet the consequences were devastating: industrial output fell to one-fifth of 1913 levels, railways lay broken, and coal and iron production collapsed.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Politically, the Civil War transformed the Bolsheviks into a hardened military dictatorship accustomed to ruling by force and decree. Hopes of sparking European revolution died when Poland defeated the Red Army outside Warsaw in August 1920. Lenin now governed an isolated, starving country alone.</p>
+              <p class="prose-p" style="font-size: 13pt; line-height: 1.64; margin-bottom: 7.8px;">By November 1920, Baron Wrangel’s surviving White forces evacuated Crimea, sealing Communist survival across Russia by 1921. Fighting in Central Asia and the Far East dragged into 1922. Yet the consequences were devastating: industrial output fell to one-fifth of 1913 levels, railways lay broken, and coal and iron production collapsed.</p>
+<p class="prose-p" style="font-size: 13pt; line-height: 1.64; margin-bottom: 0px;">Politically, the Civil War transformed the Bolsheviks into a hardened military dictatorship accustomed to ruling by force and decree. Hopes of sparking European revolution died when Poland defeated the Red Army outside Warsaw in August 1920. Lenin now governed an isolated, starving country alone.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> What were the key consequences of the Civil War by 1921?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.79pt;"><strong>5.</strong> What were the key consequences of the Civil War by 1921?</div>
           </div>
       </div>
     </div>
@@ -1654,37 +1690,39 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8.75mm; padding-left: 1.35mm; padding-right: 1.35mm; padding-top: 1.5px;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 25.5px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">The Red Terror &amp; Execution of the Romanovs</span>
+              <span class="block-title" style="font-size: 10.6pt;">The Red Terror &amp; Execution of the Romanovs</span>
               <span class="block-date">July–Sept 1918</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">As Czech Legion forces neared Yekaterinburg in July 1918, local Bolsheviks feared White rescue of a monarchist symbol. On 16–17 July, Moscow sanctioned the <strong>execution of Tsar Nicholas II</strong> and his family. Empress Alexandra, five children and four servants died inside Ipatiev House cellar.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Six weeks later, Socialist Revolutionary Fanny Kaplan shot and wounded Lenin in Moscow, while Petrograd Cheka chief Uritsky was murdered. In retaliation, Dzerzhinsky’s <strong>Cheka</strong> unleashed the <strong>Red Terror</strong>. Squads arrested "class enemies", priests and strikers without trial, shooting perhaps 140,000 victims by 1922.</p>
+              <p class="prose-p" style="font-size: 14.6pt; line-height: 1.91; margin-bottom: 17.1px;">As Czech Legion forces neared Yekaterinburg in July 1918, local Bolsheviks feared White rescue of a monarchist symbol. On 16–17 July, Moscow sanctioned the <strong>execution of Tsar Nicholas II</strong> and his family. Empress Alexandra, five children and four servants died inside Ipatiev House cellar.</p>
+<p class="prose-p" style="font-size: 14.6pt; line-height: 1.91; margin-bottom: 0px;">Six weeks later, Socialist Revolutionary Fanny Kaplan shot and wounded Lenin in Moscow, while Petrograd Cheka chief Uritsky was murdered. In retaliation, Dzerzhinsky’s <strong>Cheka</strong> unleashed the <strong>Red Terror</strong>. Squads arrested "class enemies", priests and strikers without trial, shooting perhaps 140,000 victims by 1922.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> Why did the Bolsheviks kill Nicholas II and launch the Red Terror in 1918?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>1.</strong> Why did the Bolsheviks kill Nicholas II and launch the Red Terror in 1918?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">War Communism: Reasons &amp; Key Policies</span>
+              <span class="block-title" style="font-size: 10.6pt;">War Communism: Reasons &amp; Key Policies</span>
               <span class="block-date">1918 – 1920</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">By summer 1918, losing Ukraine at Brest-Litovsk and surging inflation threatened hunger in cities and the Red Army. Lenin launched <strong>War Communism</strong> from both military emergency and socialist zeal. The state took total control to push weapons and bread directly to soldiers.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Under War Communism, the state nationalised factories, banned strikes and forced labour brigades. Armed detachments raided villages in <em>prodrazverstka</em> (<strong>grain requisitioning</strong>), seizing grain by force. Private trade became illegal, money collapsed, and strict class rationing fed troops and workers first.</p>
+              <p class="prose-p" style="font-size: 14.6pt; line-height: 1.91; margin-bottom: 17.1px;">By summer 1918, losing Ukraine at Brest-Litovsk and surging inflation threatened hunger in cities and the Red Army. Lenin launched <strong>War Communism</strong> from both military emergency and socialist zeal. The state took total control to push weapons and bread directly to soldiers.</p>
+<p class="prose-p" style="font-size: 14.6pt; line-height: 1.91; margin-bottom: 0px;">Under War Communism, the state nationalised factories, banned strikes and forced labour brigades. Armed detachments raided villages in <em>prodrazverstka</em> (<strong>grain requisitioning</strong>), seizing grain by force. Private trade became illegal, money collapsed, and strict class rationing fed troops and workers first.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> What were the reasons for War Communism and what harsh policies did it impose?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>2.</strong> What were the reasons for War Communism and what harsh policies did it impose?</div>
           </div>
       </div>
     </div>
+
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 9 (PART II)</span><span class="bridge-text">Stage 3: Effects, Famine &amp; Unpopularity of War Communism · Stage 4: The Kronstadt Naval Mutiny · Stage 5: Centralisation, the Politburo &amp; Creation of the USSR</span></div>
 
     <footer class="ftr">
       <span>The History Revision Hub · Enquiry 03: Red Terror, War Communism &amp; Kronstadt</span>
@@ -1708,48 +1746,48 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 14.6px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">Effects, Famine &amp; Unpopularity of War Communism</span>
+              <span class="block-title" style="font-size: 10.23pt;">Effects, Famine &amp; Unpopularity of War Communism</span>
               <span class="block-date">1920 – 1922</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Although War Communism fed Red soldiers, its effects and bitter <strong>unpopularity</strong> nearly toppled the Bolsheviks. Furious at armed squads seizing even spring seed grain, peasants killed cattle and hid crops. Soon villagers sowed barely half as much food as before.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Severe drought then struck the Volga basin in 1921, cutting harvests below half of pre-war norms. Catastrophic famine killed five million people before American charity arrived. Meanwhile, factory workers suffered icy barracks and bread cuts, sparking strikes and the Tambov peasant uprising.</p>
+              <p class="prose-p" style="font-size: 13.3pt; line-height: 1.67; margin-bottom: 8.5px;">Although War Communism fed Red soldiers, its effects and bitter <strong>unpopularity</strong> nearly toppled the Bolsheviks. Furious at armed squads seizing even spring seed grain, peasants killed cattle and hid crops. Soon villagers sowed barely half as much food as before.</p>
+<p class="prose-p" style="font-size: 13.3pt; line-height: 1.67; margin-bottom: 0px;">Severe drought then struck the Volga basin in 1921, cutting harvests below half of pre-war norms. Catastrophic famine killed five million people before American charity arrived. Meanwhile, factory workers suffered icy barracks and bread cuts, sparking strikes and the Tambov peasant uprising.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> What were the effects and unpopularity of War Communism by 1921?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.91pt;"><strong>3.</strong> What were the effects and unpopularity of War Communism by 1921?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 14.6px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">The Kronstadt Naval Mutiny</span>
+              <span class="block-title" style="font-size: 10.23pt;">The Kronstadt Naval Mutiny</span>
               <span class="block-date">March 1921</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">The sharpest shock struck in March 1921 at the island naval base of Kronstadt outside Petrograd. Once praised as the "pride and glory of the Revolution", 16,000 sailors mutinied after seeing Petrograd strikes. Angry crews heard peasants’ outrage over forced grain seizures.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">The <strong>Kronstadt Mutiny</strong> demanded secret Soviet elections, socialist free speech and an end to grain requisitioning—"Soviets without Bolsheviks". Alarmed before the Tenth Party Congress, Lenin sent 50,000 troops under Tukhachevsky to storm the sea fortress across ice. Thousands died, yet Lenin realised War Communism was doomed.</p>
+              <p class="prose-p" style="font-size: 13.3pt; line-height: 1.67; margin-bottom: 8.5px;">The sharpest shock struck in March 1921 at the island naval base of Kronstadt outside Petrograd. Once praised as the "pride and glory of the Revolution", 16,000 sailors mutinied after seeing Petrograd strikes. Angry crews heard peasants’ outrage over forced grain seizures.</p>
+<p class="prose-p" style="font-size: 13.3pt; line-height: 1.67; margin-bottom: 0px;">The <strong>Kronstadt Mutiny</strong> demanded secret Soviet elections, socialist free speech and an end to grain requisitioning—"Soviets without Bolsheviks". Alarmed before the Tenth Party Congress, Lenin sent 50,000 troops under Tukhachevsky to storm the sea fortress across ice. Thousands died, yet Lenin realised War Communism was doomed.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> Why was the March 1921 Kronstadt Mutiny such a shock for Lenin’s government?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.91pt;"><strong>4.</strong> Why was the March 1921 Kronstadt Mutiny such a shock for Lenin’s government?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">Centralisation, the Politburo &amp; Creation of the USSR</span>
+              <span class="block-title" style="font-size: 10.23pt;">Centralisation, the Politburo &amp; Creation of the USSR</span>
               <span class="block-date">1919 – 1922</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Beneath all crises lay growing <strong>centralisation</strong> of Soviet government. Local Soviets became rubber stamps as real authority passed from Sovnarkom into the five-member <strong>Politburo</strong>—including Lenin, Trotsky and Stalin. At the Tenth Party Congress in March 1921, Lenin also passed a "Ban on Factions", silencing public disagreement inside the Party.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Central Party control absorbed former borderlands through the formal <strong>creation of the USSR</strong>—the Union of Soviet Socialist Republics—in December 1922. Ukraine, Belarus and Transcaucasia gained nominal equality and local cultural rights on paper. Yet Moscow’s centralised Communist Party controlled defence, foreign policy and secret policing everywhere.</p>
+              <p class="prose-p" style="font-size: 13.3pt; line-height: 1.67; margin-bottom: 8.5px;">Beneath all crises lay growing <strong>centralisation</strong> of Soviet government. Local Soviets became rubber stamps as real authority passed from Sovnarkom into the five-member <strong>Politburo</strong>—including Lenin, Trotsky and Stalin. At the Tenth Party Congress in March 1921, Lenin also passed a "Ban on Factions", silencing public disagreement inside the Party.</p>
+<p class="prose-p" style="font-size: 13.3pt; line-height: 1.67; margin-bottom: 0px;">Central Party control absorbed former borderlands through the formal <strong>creation of the USSR</strong>—the Union of Soviet Socialist Republics—in December 1922. Ukraine, Belarus and Transcaucasia gained nominal equality and local cultural rights on paper. Yet Moscow’s centralised Communist Party controlled defence, foreign policy and secret policing everywhere.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> How did centralisation, the Politburo and the USSR transform Soviet rule?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.91pt;"><strong>5.</strong> How did centralisation, the Politburo and the USSR transform Soviet rule?</div>
           </div>
       </div>
     </div>
@@ -1810,37 +1848,39 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 16.5px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">The New Economic Policy: Reasons &amp; Terms</span>
+              <span class="block-title" style="font-size: 10.47pt;">The New Economic Policy: Reasons &amp; Terms</span>
               <span class="block-date">March 1921</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Lenin’s core reasons for launching the <strong>New Economic Policy (NEP)</strong> in March 1921 were stark survival after Tambov, Petrograd strikes and the Kronstadt Mutiny. War Communism had wrecked output and turned peasants hostile. Calling the move "one step backward to take two steps forward", Lenin needed immediate incentives to encourage farmers to sow grain again.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Under the NEP, armed grain requisitioning stopped immediately. Peasants paid a smaller, fixed tax in kind—and after 1923 in cash—and were legally free to sell surplus produce at open markets for private profit. Small workshops employing fewer than twenty workers returned to private hands, while the state kept "the commanding heights" of heavy industry, banks, mines and railways.</p>
+              <p class="prose-p" style="font-size: 14.3pt; line-height: 1.77; margin-bottom: 15px;">Lenin’s core reasons for launching the <strong>New Economic Policy (NEP)</strong> in March 1921 were stark survival after Tambov, Petrograd strikes and the Kronstadt Mutiny. War Communism had wrecked output and turned peasants hostile. Calling the move "one step backward to take two steps forward", Lenin needed immediate incentives to encourage farmers to sow grain again.</p>
+<p class="prose-p" style="font-size: 14.3pt; line-height: 1.77; margin-bottom: 0px;">Under the NEP, armed grain requisitioning stopped immediately. Peasants paid a smaller, fixed tax in kind—and after 1923 in cash—and were legally free to sell surplus produce at open markets for private profit. Small workshops employing fewer than twenty workers returned to private hands, while the state kept "the commanding heights" of heavy industry, banks, mines and railways.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> What were Lenin’s reasons for introducing the New Economic Policy in 1921?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.1pt;"><strong>1.</strong> What were Lenin’s reasons for introducing the New Economic Policy in 1921?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">Effects of the NEP: Recovery &amp; the Scissors Crisis</span>
+              <span class="block-title" style="font-size: 10.47pt;">Effects of the NEP: Recovery &amp; the Scissors Crisis</span>
               <span class="block-date">1921 – 1925</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">The NEP brought rapid effects on the <strong>economy</strong>. Grain harvests recovered from 37 million tonnes in 1921 to over 72 million tonnes by 1925, ending urban starvation as cafés reopened. Private middlemen known as <strong>Nepmen</strong> handled small trade, while richer peasants—often called <strong>kulaks</strong>—leased extra land.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Different reactions divided Soviet cities and Party members. Slow state factory output triggered Trotsky’s 1923 <strong>Scissors Crisis</strong>, as costly factory goods discouraged peasants from selling cheap grain until Moscow lowered prices. Meanwhile, Red Army veterans hated wealthy Nepmen flaunting silk suits beside urban unemployment.</p>
+              <p class="prose-p" style="font-size: 14.3pt; line-height: 1.77; margin-bottom: 15px;">The NEP brought rapid effects on the <strong>economy</strong>. Grain harvests recovered from 37 million tonnes in 1921 to over 72 million tonnes by 1925, ending urban starvation as cafés reopened. Private middlemen known as <strong>Nepmen</strong> handled small trade, while richer peasants—often called <strong>kulaks</strong>—leased extra land.</p>
+<p class="prose-p" style="font-size: 14.3pt; line-height: 1.77; margin-bottom: 0px;">Different reactions divided Soviet cities and Party members. Slow state factory output triggered Trotsky’s 1923 <strong>Scissors Crisis</strong>, as costly factory goods discouraged peasants from selling cheap grain until Moscow lowered prices. Meanwhile, Red Army veterans hated wealthy Nepmen flaunting silk suits beside urban unemployment.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> What were the economic effects of the NEP on farms, shops and factories?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.1pt;"><strong>2.</strong> What were the economic effects of the NEP on farms, shops and factories?</div>
           </div>
       </div>
     </div>
+
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 11 (PART II)</span><span class="bridge-text">Stage 3: Social Changes for Women &amp; Family Life · Stage 4: Education, Literacy Drives &amp; Youth Organisations · Stage 5: Agitprop, Cinema &amp; Experimental Culture</span></div>
 
     <footer class="ftr">
       <span>The History Revision Hub · Enquiry 04: The NEP &amp; Bolshevik Social Change</span>
@@ -1864,48 +1904,48 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 13.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">Social Changes for Women &amp; Family Life</span>
+              <span class="block-title" style="font-size: 10.12pt;">Social Changes for Women &amp; Family Life</span>
               <span class="block-date">1921 – 1924</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Early Bolshevik <strong>social changes</strong> brought dramatic legal gains for <strong>women</strong>. New family codes introduced civil marriage, legalised easy divorce on either partner’s request, and promised equal pay. In 1920, Soviet Russia became the first nation to legalise abortion on demand alongside planned public nurseries.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Led by Aleksandra Kollontai and Inessa Armand, <strong>Zhenotdel</strong> trained female delegates and campaigned for equal rights up to 1924. Yet everyday practice lagged behind laws: NEP unemployment hit female workers hardest, and easy "postcard divorces" abandoned many mothers alone. Meanwhile, conservative Central Asian villages violently resisted unveiling.</p>
+              <p class="prose-p" style="font-size: 13.1pt; line-height: 1.65; margin-bottom: 8px;">Early Bolshevik <strong>social changes</strong> brought dramatic legal gains for <strong>women</strong>. New family codes introduced civil marriage, legalised easy divorce on either partner’s request, and promised equal pay. In 1920, Soviet Russia became the first nation to legalise abortion on demand alongside planned public nurseries.</p>
+<p class="prose-p" style="font-size: 13.1pt; line-height: 1.65; margin-bottom: 0px;">Led by Aleksandra Kollontai and Inessa Armand, <strong>Zhenotdel</strong> trained female delegates and campaigned for equal rights up to 1924. Yet everyday practice lagged behind laws: NEP unemployment hit female workers hardest, and easy "postcard divorces" abandoned many mothers alone. Meanwhile, conservative Central Asian villages violently resisted unveiling.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> How far did Bolshevik social changes improve the lives of women by 1924?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.83pt;"><strong>3.</strong> How far did Bolshevik social changes improve the lives of women by 1924?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 13.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">Education, Literacy Drives &amp; Youth Organisations</span>
+              <span class="block-title" style="font-size: 10.12pt;">Education, Literacy Drives &amp; Youth Organisations</span>
               <span class="block-date">1918 – 1924</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Education Commissar Anatoly Lunacharsky declared that citizens who could not read could not build socialism. In December 1919, Bolshevik leader Lenin launched <strong>Likbez</strong>—the Campaign to Liquidate Illiteracy. Literate citizens were ordered to teach reading inside factory clubs, village huts and Red Army barracks.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">In <strong>education</strong>, Sovnarkom scrapped fees, banned corporal punishment and introduced mixed co-educational schools. Special worker faculties (<em>Rabfaks</em>) helped factory youths reach university. Simultaneously, the <strong>Komsomol</strong> and <strong>Young Pioneers</strong> (founded 1922) blended summer camps with Marxist atheism and devotion to Communist leadership.</p>
+              <p class="prose-p" style="font-size: 13.1pt; line-height: 1.65; margin-bottom: 8px;">Education Commissar Anatoly Lunacharsky declared that citizens who could not read could not build socialism. In December 1919, Bolshevik leader Lenin launched <strong>Likbez</strong>—the Campaign to Liquidate Illiteracy. Literate citizens were ordered to teach reading inside factory clubs, village huts and Red Army barracks.</p>
+<p class="prose-p" style="font-size: 13.1pt; line-height: 1.65; margin-bottom: 0px;">In <strong>education</strong>, Sovnarkom scrapped fees, banned corporal punishment and introduced mixed co-educational schools. Special worker faculties (<em>Rabfaks</em>) helped factory youths reach university. Simultaneously, the <strong>Komsomol</strong> and <strong>Young Pioneers</strong> (founded 1922) blended summer camps with Marxist atheism and devotion to Communist leadership.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> How did Bolshevik education tackle illiteracy and win youth loyalty?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.83pt;"><strong>4.</strong> How did Bolshevik education tackle illiteracy and win youth loyalty?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">Agitprop, Cinema &amp; Experimental Culture</span>
+              <span class="block-title" style="font-size: 10.12pt;">Agitprop, Cinema &amp; Experimental Culture</span>
               <span class="block-date">1921 – 1924</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Early Bolshevik <strong>culture</strong> combined experimental art with persuasive propaganda called <strong>Agitprop</strong>. Calling cinema "the most important of all arts", Lenin backed mobile film trucks screening Sergei Eisenstein’s dramas in villages. Poets like Mayakovsky and Constructivist architects designed bold street murals and geometric workers’ clubs.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Lunacharsky protected writers and theatres provided they did not attack Soviet rule. Yet cultural freedom had tight limits from 1922 onward. Moscow created <strong>Glavlit</strong> to censor manuscripts and deported critical intellectuals abroad, just as Lenin suffered strokes leaving his succession uncertain.</p>
+              <p class="prose-p" style="font-size: 13.1pt; line-height: 1.65; margin-bottom: 8px;">Early Bolshevik <strong>culture</strong> combined experimental art with persuasive propaganda called <strong>Agitprop</strong>. Calling cinema "the most important of all arts", Lenin backed mobile film trucks screening Sergei Eisenstein’s dramas in villages. Poets like Mayakovsky and Constructivist architects designed bold street murals and geometric workers’ clubs.</p>
+<p class="prose-p" style="font-size: 13.1pt; line-height: 1.65; margin-bottom: 0px;">Lunacharsky protected writers and theatres provided they did not attack Soviet rule. Yet cultural freedom had tight limits from 1922 onward. Moscow created <strong>Glavlit</strong> to censor manuscripts and deported critical intellectuals abroad, just as Lenin suffered strokes leaving his succession uncertain.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> How did Soviet culture balance bold art with state control under Lenin?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.83pt;"><strong>5.</strong> How did Soviet culture balance bold art with state control under Lenin?</div>
           </div>
       </div>
     </div>
@@ -1934,45 +1974,45 @@
         <b>Classroom &amp; Homework Retrieval Protocol:</b> Test your partner aloud or write full-sentence answers in your exercise book using the page references shown. Zero answers are printed so this classroom textbook remains reusable all year.
       </div>
 
-      <div class="quiz-grid " style="gap: 11.7px;">
+      <div class="quiz-grid " style="gap: 11.2px;">
         
-        <div class="quiz-card" style="padding: 12.6px 12px;">
+        <div class="quiz-card" style="padding: 12.1px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.92pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: Early Bolshevik Rule &amp; Brest-Litovsk</span>
+            <span class="quiz-card-tt" style="font-size: 9.82pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: Early Bolshevik Rule &amp; Brest-Litovsk</span>
             <span class="quiz-card-loc">pp. 4–5</span>
           </div>
-          <ol class="quiz-ol" start="1" style="font-size: 12pt; line-height: 1.53;">
-            <li style="margin-bottom: 5.8px;">What was Sovnarkom, created on 26 October 1917?</li><li style="margin-bottom: 5.8px;">What did the Decree on Land of October 1917 permit?</li><li style="margin-bottom: 5.8px;">Which workplace reform did early Bolshevik decrees grant industrial workers?</li><li style="margin-bottom: 5.8px;">Why did Lenin issue rapid popular decrees immediately after seizing Petrograd?</li><li style="margin-bottom: 0px;">Who led the Cheka secret police founded in December 1917?</li>
+          <ol class="quiz-ol" start="1" style="font-size: 11.75pt; line-height: 1.51;">
+            <li style="margin-bottom: 5.5px;">What was Sovnarkom, created on 26 October 1917?</li><li style="margin-bottom: 5.5px;">What did the Decree on Land of October 1917 permit?</li><li style="margin-bottom: 5.5px;">Which workplace reform did early Bolshevik decrees grant industrial workers?</li><li style="margin-bottom: 5.5px;">Why did Lenin issue rapid popular decrees immediately after seizing Petrograd?</li><li style="margin-bottom: 0px;">Who led the Cheka secret police founded in December 1917?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 12.6px 12px;">
+        <div class="quiz-card" style="padding: 12.1px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.92pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: The Civil War &amp; Bolshevik Victory</span>
+            <span class="quiz-card-tt" style="font-size: 9.82pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: The Civil War &amp; Bolshevik Victory</span>
             <span class="quiz-card-loc">pp. 6–7</span>
           </div>
-          <ol class="quiz-ol" start="6" style="font-size: 12pt; line-height: 1.53;">
-            <li style="margin-bottom: 5.8px;">Which event in May 1918 triggered full-scale fighting along the Trans-Siberian Railway?</li><li style="margin-bottom: 5.8px;">Who were the "Whites" during the Russian Civil War?</li><li style="margin-bottom: 5.8px;">Who were the "Green" forces fighting in the countryside?</li><li style="margin-bottom: 5.8px;">Name two prominent White military commanders.</li><li style="margin-bottom: 0px;">How did Civil War battles differ from First World War trench fighting?</li>
+          <ol class="quiz-ol" start="6" style="font-size: 11.75pt; line-height: 1.51;">
+            <li style="margin-bottom: 5.5px;">Which event in May 1918 triggered full-scale fighting along the Trans-Siberian Railway?</li><li style="margin-bottom: 5.5px;">Who were the "Whites" during the Russian Civil War?</li><li style="margin-bottom: 5.5px;">Who were the "Green" forces fighting in the countryside?</li><li style="margin-bottom: 5.5px;">Why did anti-Bolshevik armies struggle to defeat Lenin despite uniting tsarist generals and foreign backers?</li><li style="margin-bottom: 0px;">How did Civil War battles differ from First World War trench fighting?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 12.6px 12px;">
+        <div class="quiz-card" style="padding: 12.1px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.92pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: Red Terror, War Communism &amp; Kronstadt</span>
+            <span class="quiz-card-tt" style="font-size: 9.82pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: Red Terror, War Communism &amp; Kronstadt</span>
             <span class="quiz-card-loc">pp. 8–9</span>
           </div>
-          <ol class="quiz-ol" start="11" style="font-size: 12pt; line-height: 1.53;">
-            <li style="margin-bottom: 5.8px;">Where were Tsar Nicholas II and his family executed on 16–17 July 1918?</li><li style="margin-bottom: 5.8px;">Which event directly sparked the official declaration of the Red Terror in late August 1918?</li><li style="margin-bottom: 5.8px;">Approximately how many victims were shot by the Cheka during the Red Terror era (1918–22)?</li><li style="margin-bottom: 5.8px;">Why did the Bolsheviks murder all the Romanov children alongside Tsar Nicholas II?</li><li style="margin-bottom: 0px;">What was "prodrazverstka" under War Communism?</li>
+          <ol class="quiz-ol" start="11" style="font-size: 11.75pt; line-height: 1.51;">
+            <li style="margin-bottom: 5.5px;">Where were Tsar Nicholas II and his family executed on 16–17 July 1918?</li><li style="margin-bottom: 5.5px;">Which event directly sparked the official declaration of the Red Terror in late August 1918?</li><li style="margin-bottom: 5.5px;">How did emergency conditions in summer 1918 reshape Bolshevik policing and economic policy simultaneously?</li><li style="margin-bottom: 5.5px;">Why did the Bolsheviks murder all the Romanov children alongside Tsar Nicholas II?</li><li style="margin-bottom: 0px;">What was "prodrazverstka" under War Communism?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 12.6px 12px;">
+        <div class="quiz-card" style="padding: 12.1px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.92pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: The NEP &amp; Bolshevik Social Change</span>
+            <span class="quiz-card-tt" style="font-size: 9.82pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: The NEP &amp; Bolshevik Social Change</span>
             <span class="quiz-card-loc">pp. 10–11</span>
           </div>
-          <ol class="quiz-ol" start="16" style="font-size: 12pt; line-height: 1.53;">
-            <li style="margin-bottom: 5.8px;">When did Lenin officially announce the New Economic Policy (NEP)?</li><li style="margin-bottom: 5.8px;">What replaced armed grain requisitioning under the NEP?</li><li style="margin-bottom: 5.8px;">Which "commanding heights" of the Soviet economy remained strictly under state control under the NEP?</li><li style="margin-bottom: 5.8px;">How did Lenin defend the NEP against Communists accusing him of reviving capitalism?</li><li style="margin-bottom: 0px;">How did grain production change between 1921 and 1925 under the NEP?</li>
+          <ol class="quiz-ol" start="16" style="font-size: 11.75pt; line-height: 1.51;">
+            <li style="margin-bottom: 5.5px;">Why did Lenin introduce market incentives in 1921 despite angering idealistic Communists?</li><li style="margin-bottom: 5.5px;">What replaced armed grain requisitioning under the NEP?</li><li style="margin-bottom: 5.5px;">Which "commanding heights" of the Soviet economy remained strictly under state control under the NEP?</li><li style="margin-bottom: 5.5px;">How did Lenin defend the NEP against Communists accusing him of reviving capitalism?</li><li style="margin-bottom: 0px;">How did grain production change between 1921 and 1925 under the NEP?</li>
           </ol>
         </div>
       </div>

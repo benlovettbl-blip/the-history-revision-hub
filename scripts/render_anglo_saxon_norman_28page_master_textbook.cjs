@@ -575,6 +575,33 @@ async function main() {
     await page.evaluate(() => {
       if (typeof autoFitCoverBlurb === 'function') autoFitCoverBlurb();
       if (typeof autoFitCoverEnquiries === 'function') autoFitCoverEnquiries();
+      const p1 = document.querySelector('#page-1');
+      if (p1) {
+        p1.querySelectorAll('.aw-cov-enq-title').forEach((el) => { el.style.fontSize = '7.7pt'; });
+        p1.querySelectorAll('.aw-cov-enq-q').forEach((el) => { el.style.fontSize = '7.5pt'; el.style.lineHeight = '1.14'; });
+        p1.querySelectorAll('.aw-cov-enq-card span').forEach((el) => {
+          if (!el.classList.contains('aw-cov-enq-title')) el.style.fontSize = '7.5pt';
+        });
+        p1.querySelectorAll('.cover-curriculum-strip, .cover-footer-meta').forEach((el) => {
+          el.style.fontSize = '7.5pt';
+          el.style.whiteSpace = 'normal';
+          el.style.flexWrap = 'wrap';
+          el.style.gap = '3px 8px';
+        });
+        p1.querySelectorAll('.cover-curriculum-strip span, .cover-footer-meta span').forEach((s) => {
+          s.style.whiteSpace = 'normal';
+        });
+        const grid = p1.querySelector('#cover-enquiries-grid');
+        if (grid) grid.style.gap = '2.5px 6px';
+        p1.querySelectorAll('.aw-cov-enq-card').forEach((c) => { c.style.padding = '2px 5px'; });
+        const hero = p1.querySelector('.cover-hero-img-box, .cover-hero-wrap');
+        const syn = p1.querySelector('.cover-synopsis-card');
+        if (syn) syn.style.padding = '8px 12px';
+        p1.querySelectorAll('.cover-synopsis-body p').forEach((p) => { p.style.fontSize = '9.0pt'; p.style.lineHeight = '1.34'; p.style.marginBottom = '3px'; });
+        if (hero && p1.scrollHeight > p1.clientHeight) {
+          hero.style.height = '62mm';
+        }
+      }
       if (typeof autoFitInsideCoverDirectory === 'function') autoFitInsideCoverDirectory();
       if (typeof autoFitPage3Milestones === 'function') autoFitPage3Milestones();
       if (typeof autoFitSpreadTypography === 'function') autoFitSpreadTypography();

@@ -708,6 +708,38 @@
     .page-lesson-ks2 .block-prose .prose-p { text-align: left; hyphens: none; }
     .block-prose .prose-p:last-child { margin-bottom: 0; break-after: avoid; page-break-after: avoid; }
     .block-prose strong { font-weight: 700; color: #0b1324; }
+    .verso-bridge {
+      margin-top: auto;
+      padding: 5px 10px;
+      background: #f8fafc;
+      border: 1px solid rgba(15, 23, 42, 0.14);
+      border-left: 3px solid var(--navy, #0f172a);
+      border-radius: 3px;
+      font-family: 'Inter', sans-serif;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 28px;
+    }
+    .verso-bridge .bridge-pill {
+      font-size: 7.6pt;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: #ffffff;
+      background: var(--navy, #0f172a);
+      padding: 2px 6px;
+      border-radius: 2px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .verso-bridge .bridge-text {
+      font-size: 7.6pt;
+      font-weight: 600;
+      color: var(--muted, #334155);
+      line-height: 1.25;
+      overflow: hidden;
+    }
 
     /* ================= REFERENCE DOSSIER & VOCAB PAGES ================= */
     .ref-sec-label {
@@ -955,7 +987,7 @@
               <div class="dir-title" style="font-size: 11.63pt;">Cold War in Asia (II): French Defeat in Indochina, the Vietcong &amp; Growing US Involvement in Vietnam</div>
               <div class="dir-eq" style="font-size: 10.22pt;">Why did France’s 1954 defeat at Dien Bien Phu draw the United States deeper into Vietnam?</div>
             </td>
-            <td class="dir-date" style="padding: 9.4px 10px; font-size: 8.65pt;">1945–1968</td>
+            <td class="dir-date" style="padding: 9.4px 10px; font-size: 8.65pt;">1945–1963</td>
             <td class="dir-pg" style="text-align: right; padding: 9.4px 10px; font-size: 9.45pt;">pp. 6–7</td>
           </tr>
 
@@ -1121,7 +1153,7 @@
       </div>
       <p class="spine-lead">China 1949, Korean War, Vietnam, Warsaw Pact, Space Race, Hungary 1956 &amp; U-2 Crisis</p>
 
-      <div class="ms-list">
+      <div class="ms-list" style="gap: 3px;">
         <div class="ms-line"></div>
         
       <div class="ms-row">
@@ -1131,12 +1163,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">1</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Mao Zedong’s Communist Revolution &amp; Sino-Soviet Treaty</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Mao Zedong’s Communist Revolution &amp; Sino-Soviet Treaty</span>
             <span class="ms-stage-tag">Enquiry 1</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Mao proclaims the People’s Republic of China (Oct 1949) and signs the Feb 1950 alliance with Stalin, rattling Washington’s Asian containment.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Mao proclaims the People’s Republic of China (Oct 1949) and signs the Feb 1950 alliance with Stalin, rattling Washington’s Asian containment.</p>
         </div>
       </div>
 
@@ -1147,12 +1179,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">2</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Korean War: Invasion, Inchon, Chinese Entry &amp; Armistice</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Korean War: Invasion, Inchon, Chinese Entry &amp; Armistice</span>
             <span class="ms-stage-tag">Enquiry 1</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">North Korea crosses the 38th Parallel; UN landings at Inchon trigger 300,000 Chinese troops until the July 1953 Panmunjom armistice freezes the divide.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">North Korea crosses the 38th Parallel; UN landings at Inchon trigger 300,000 Chinese troops until the July 1953 Panmunjom armistice freezes the divide.</p>
         </div>
       </div>
 
@@ -1163,12 +1195,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">3</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Dien Bien Phu, Geneva Accords &amp; Rising US Vietnam Role</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Dien Bien Phu, Geneva Accords &amp; Rising US Vietnam Role</span>
             <span class="ms-stage-tag">Enquiry 2</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Giáp crushes French rule in May 1954; Geneva splits Vietnam at the 17th Parallel, and Diem’s cancelled vote fuels Vietcong war and 16,300 US advisers.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Giáp crushes French rule in May 1954; Geneva splits Vietnam at the 17th Parallel, and Diem’s cancelled vote fuels Vietcong war and 16,300 US advisers.</p>
         </div>
       </div>
 
@@ -1179,12 +1211,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">4</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Warsaw Pact (1955), ICBMs, Polaris &amp; Space Race</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Warsaw Pact (1955), ICBMs, Polaris &amp; Space Race</span>
             <span class="ms-stage-tag">Enquiry 2</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Rearmed West Germany joins NATO; Moscow creates the Warsaw Pact, launches Sputnik (1957) and Yuri Gagarin (1961), before Apollo 11 wins the Moon (1969).</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Rearmed West Germany joins NATO; Moscow creates the Warsaw Pact, launches Sputnik (1957) and Yuri Gagarin (1961), before Apollo 11 wins the Moon (1969).</p>
         </div>
       </div>
 
@@ -1195,12 +1227,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">5</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Khrushchev’s ‘Thaw’ &amp; Soviet Tanks Crush Hungary</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Khrushchev’s ‘Thaw’ &amp; Soviet Tanks Crush Hungary</span>
             <span class="ms-stage-tag">Enquiry 3</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">De-Stalinisation sparks the Hungarian Uprising; when Imre Nagy quits the Warsaw Pact during Suez, 4,000 Soviet tanks storm Budapest.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">De-Stalinisation sparks the Hungarian Uprising; when Imre Nagy quits the Warsaw Pact during Suez, 4,000 Soviet tanks storm Budapest.</p>
         </div>
       </div>
 
@@ -1211,12 +1243,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">6</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Gary Powers’ U-2 Shot Down &amp; Paris Summit Collapses</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Gary Powers’ U-2 Shot Down &amp; Paris Summit Collapses</span>
             <span class="ms-stage-tag">Enquiry 3</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Soviet missiles capture CIA pilot Gary Powers over Sverdlovsk; Khrushchev walks out of the Paris Peace Summit when Eisenhower refuses to apologise.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Soviet missiles capture CIA pilot Gary Powers over Sverdlovsk; Khrushchev walks out of the Paris Peace Summit when Eisenhower refuses to apologise.</p>
         </div>
       </div>
 
@@ -1227,12 +1259,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">7</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">General MacArthur’s UN Amphibious Landings at Inchon</span>
+            <span class="ms-title" style="font-size: 7.8pt;">General MacArthur’s UN Amphibious Landings at Inchon</span>
             <span class="ms-stage-tag">Enquiry 4</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Bypassing the USSR’s Security Council boycott, UN forces retake Seoul before marching toward China’s Yalu River frontier.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Bypassing the USSR’s Security Council boycott, UN forces retake Seoul before marching toward China’s Yalu River frontier.</p>
         </div>
       </div>
 
@@ -1243,12 +1275,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">8</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Yuri Gagarin Orbits Earth Ahead of Apollo Moon Pledge</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Yuri Gagarin Orbits Earth Ahead of Apollo Moon Pledge</span>
             <span class="ms-stage-tag">Enquiry 4</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Extending Moscow’s Sputnik lead, Gagarin’s spaceflight pushes Kennedy to commit NASA to the $25bn Apollo programme.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Extending Moscow’s Sputnik lead, Gagarin’s spaceflight pushes Kennedy to commit NASA to the $25bn Apollo programme.</p>
         </div>
       </div>
       </div>
@@ -1310,37 +1342,39 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 16.1px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">Mao’s 1949 Revolution &amp; Sino-Soviet Treaty</span>
+              <span class="block-title" style="font-size: 10.42pt;">Mao’s 1949 Revolution &amp; Sino-Soviet Treaty</span>
               <span class="block-date">1949–Feb 1950</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">On 1 October 1949, communist leader <strong>Mao Zedong</strong> stood above Tiananmen Gate in Beijing and proclaimed the People’s Republic of <strong>China</strong>. After years of bitter civil war, Mao’s peasant armies had driven US-backed Nationalist leader Chiang Kai-shek onto the island of Taiwan. Overnight, a quarter of the world’s population entered the communist camp.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Months later, in February 1950, Mao and Stalin signed the <strong>Sino-Soviet Treaty (1950)</strong>, promising mutual defence and Soviet industrial loans—despite private tension between both leaders. Coming just after the 1949 Soviet atomic bomb test, Mao’s <strong>1949 Communist Revolution</strong> shocked Washington. Critics accused President Truman of "losing China", pushing America toward aggressive global containment.</p>
+              <p class="prose-p" style="font-size: 14.2pt; line-height: 1.76; margin-bottom: 14.7px;">On 1 October 1949, communist leader <strong>Mao Zedong</strong> stood above Tiananmen Gate in Beijing and proclaimed the People’s Republic of <strong>China</strong>. After years of bitter civil war, Mao’s peasant armies had driven US-backed Nationalist leader Chiang Kai-shek onto the island of Taiwan. Overnight, a quarter of the world’s population entered the communist camp.</p>
+<p class="prose-p" style="font-size: 14.2pt; line-height: 1.76; margin-bottom: 0px;">Months later, in February 1950, Mao and Stalin signed the <strong>Sino-Soviet Treaty (1950)</strong>, promising mutual defence and Soviet industrial loans—despite private tension between both leaders. Coming just after the 1949 Soviet atomic bomb test, Mao’s <strong>1949 Communist Revolution</strong> shocked Washington. Critics accused President Truman of "losing China", pushing America toward aggressive global containment.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> Why did Mao’s 1949 revolution and the 1950 Sino-Soviet Treaty alarm the West?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.06pt;"><strong>1.</strong> Why did Mao’s 1949 revolution and the 1950 Sino-Soviet Treaty alarm the West?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">Divided Korea &amp; the 38th Parallel Flashpoint</span>
+              <span class="block-title" style="font-size: 10.42pt;">Divided Korea &amp; the 38th Parallel Flashpoint</span>
               <span class="block-date">1945–1950</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Like Germany, Korea had been split temporarily along the 38th Parallel after Japan’s 1945 defeat. In the North, Moscow backed hardline communist ruler Kim Il-sung; in the South, Washington backed authoritarian anti-communist Syngman Rhee. Both leaders openly vowed to reunite Korea under their own rule.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">By early 1950, Kim Il-sung begged Stalin for permission to attack. Secretary of State Dean Acheson had left Korea off America’s Pacific defence perimeter. Boosted by that signal and Mao’s victory in China, Stalin supplied North Korean tanks while warning Kim not to expect Soviet troops.</p>
+              <p class="prose-p" style="font-size: 14.2pt; line-height: 1.76; margin-bottom: 14.7px;">Like Germany, Korea had been split temporarily along the 38th Parallel after Japan’s 1945 defeat. In the North, Moscow backed hardline communist ruler Kim Il-sung; in the South, Washington backed authoritarian anti-communist Syngman Rhee. Both leaders openly vowed to reunite Korea under their own rule.</p>
+<p class="prose-p" style="font-size: 14.2pt; line-height: 1.76; margin-bottom: 0px;">By early 1950, Kim Il-sung begged Stalin for permission to attack. Secretary of State Dean Acheson had left Korea off America’s Pacific defence perimeter. Boosted by that signal and Mao’s victory in China, Stalin supplied North Korean tanks while warning Kim not to expect Soviet troops.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> Why did Korea’s split along the 38th Parallel spark tension by 1950?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.06pt;"><strong>2.</strong> Why did Korea’s split along the 38th Parallel spark tension by 1950?</div>
           </div>
       </div>
     </div>
+
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 5 (PART II)</span><span class="bridge-text">Stage 3: North Korean Invasion &amp; UN Intervention · Stage 4: Chinese Entry &amp; War of Attrition · Stage 5: The 1953 Armistice &amp; Global Impact</span></div>
 
     <footer class="ftr">
       <span>The History Revision Hub · Enquiry 01: Cold War in Asia (I): Mao’s 1949 Communist Victory in China, Sino-Soviet Relations &amp; the Korean War</span>
@@ -1364,48 +1398,48 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13px;">
+          <div class="block-section spread-block" style="margin-bottom: 12.1px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">North Korean Invasion &amp; UN Intervention</span>
+              <span class="block-title" style="font-size: 9.91pt;">North Korean Invasion &amp; UN Intervention</span>
               <span class="block-date">Jun–Sep 1950</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.9pt; line-height: 1.61; margin-bottom: 6.8px;">On 25 June 1950, 100,000 Soviet-armed troops launched a massive <strong>North Korean invasion</strong> across the 38th Parallel. Within weeks, South Korean and small American units were pinned into a tiny coastal pocket around Pusan. Truman immediately asked the United Nations to condemn the attack.</p>
-<p class="prose-p" style="font-size: 12.9pt; line-height: 1.61; margin-bottom: 0px;">Normally, a Soviet veto would have blocked UN action. Crucially, Stalin was boycotting the UN Security Council in protest at Taiwan—not Mao’s Beijing—holding China’s seat. With Moscow absent, the Council approved military <strong>UN intervention</strong> under US General Douglas MacArthur. On 15 September 1950, daring amphibious landings at Inchon cut behind enemy lines, liberating Seoul and driving North Koreans back.</p>
+              <p class="prose-p" style="font-size: 12.7pt; line-height: 1.61; margin-bottom: 7.1px;">On 25 June 1950, 100,000 Soviet-armed troops launched a massive <strong>North Korean invasion</strong> across the 38th Parallel. Within weeks, South Korean and small American units were pinned into a tiny coastal pocket around Pusan. Truman immediately asked the United Nations to condemn the attack.</p>
+<p class="prose-p" style="font-size: 12.7pt; line-height: 1.61; margin-bottom: 0px;">Normally, a Soviet veto would have blocked UN action. Crucially, Stalin was boycotting the UN Security Council in protest at Taiwan—not Mao’s Beijing—holding China’s seat. With Moscow absent, the Council approved military <strong>UN intervention</strong> under US General Douglas MacArthur. On 15 September 1950, daring amphibious landings at Inchon cut behind enemy lines, liberating Seoul and driving North Koreans back.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> How did the United Nations intervene after North Korea invaded in 1950?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.66pt;"><strong>3.</strong> How did the United Nations intervene after North Korea invaded in 1950?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 13px;">
+          <div class="block-section spread-block" style="margin-bottom: 12.1px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">Chinese Entry &amp; War of Attrition</span>
+              <span class="block-title" style="font-size: 9.91pt;">Chinese Entry &amp; War of Attrition</span>
               <span class="block-date">Oct 1950–1951</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.9pt; line-height: 1.61; margin-bottom: 6.8px;">Victory tempted Truman and MacArthur into changing goals from containment to rolling back communism entirely. Ignoring blunt Chinese warnings, UN armies crossed the 38th Parallel in October 1950 and marched north toward the Yalu River—China’s border. Convinced American bombers would strike Manchuria next, Mao ordered massive <strong>Chinese entry</strong> into the conflict.</p>
-<p class="prose-p" style="font-size: 12.9pt; line-height: 1.61; margin-bottom: 0px;">Surging across frozen mountains in October–November 1950, over 300,000 Chinese soldiers drove stunned UN troops back south in freezing blizzards. When MacArthur publicly demanded bombing China and even using atomic weapons, Truman sacked him in April 1951 to prevent a Third World War. Millions of Korean civilians fled ruined towns as trenches locked along the 38th Parallel.</p>
+              <p class="prose-p" style="font-size: 12.7pt; line-height: 1.61; margin-bottom: 7.1px;">Victory tempted Truman and MacArthur into changing goals from containment to rolling back communism entirely. Ignoring blunt Chinese warnings, UN armies crossed the 38th Parallel in October 1950 and marched north toward the Yalu River—China’s border. Convinced American bombers would strike Manchuria next, Mao ordered massive <strong>Chinese entry</strong> into the conflict.</p>
+<p class="prose-p" style="font-size: 12.7pt; line-height: 1.61; margin-bottom: 0px;">Surging across frozen mountains in October–November 1950, over 300,000 Chinese soldiers drove stunned UN troops back south in freezing blizzards. When MacArthur publicly demanded bombing China and even using atomic weapons, Truman sacked him in April 1951 to prevent a Third World War. Millions of Korean civilians fled ruined towns as trenches locked along the 38th Parallel.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> Why did China enter the Korean War in October 1950—and with what impact?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.66pt;"><strong>4.</strong> Why did China enter the Korean War in October 1950—and with what impact?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">The 1953 Armistice &amp; Global Impact</span>
+              <span class="block-title" style="font-size: 9.91pt;">The 1953 Armistice &amp; Global Impact</span>
               <span class="block-date">Jul 1953</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.9pt; line-height: 1.61; margin-bottom: 6.8px;">For two gruelling years, peace talks dragged on at Panmunjom while artillery duels killed tens of thousands over barren hills. Only after Stalin died in March 1953 and new US President Dwight D. Eisenhower hinted at nuclear escalation did Beijing and Moscow press Pyongyang to compromise. On 27 July 1953, commanders signed a formal <strong>armistice</strong>.</p>
-<p class="prose-p" style="font-size: 12.9pt; line-height: 1.61; margin-bottom: 0px;">The <strong>Korean War (1950–1953)</strong> changed the Cold War permanently. Over three million Koreans, Chinese, and UN soldiers (mostly Korean civilians) died, yet the border stayed almost exactly at the 38th Parallel. Washington proved it would fight communism with armies in Asia—tripling military budgets under directive NSC-68 and forging new Pacific alliances.</p>
+              <p class="prose-p" style="font-size: 12.7pt; line-height: 1.61; margin-bottom: 7.1px;">For two gruelling years, peace talks dragged on at Panmunjom while artillery duels killed tens of thousands over barren hills. Only after Stalin died in March 1953 and new US President Dwight D. Eisenhower hinted at nuclear escalation did Beijing and Moscow press Pyongyang to compromise. On 27 July 1953, commanders signed a formal <strong>armistice</strong>.</p>
+<p class="prose-p" style="font-size: 12.7pt; line-height: 1.61; margin-bottom: 0px;">The <strong>Korean War (1950–1953)</strong> changed the Cold War permanently. Over three million Koreans, Chinese, and UN soldiers (mostly Korean civilians) died, yet the border stayed almost exactly at the 38th Parallel. Washington proved it would fight communism with armies in Asia—tripling military budgets under directive NSC-68 and forging new Pacific alliances.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> What did the Korean War (1950–1953) achieve and cost by the July 1953 armistice?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.66pt;"><strong>5.</strong> What did the Korean War (1950–1953) achieve and cost by the July 1953 armistice?</div>
           </div>
       </div>
     </div>
@@ -1427,7 +1461,7 @@
           <div class="hdr-kt">EAST &amp; WEST COLD WAR, 1945–1972 · KT2 (1949–1960)</div>
           <h2 class="hdr-h2">Cold War in Asia (II): French Defeat in Indochina, the Vietcong &amp; Growing US Involvement in Vietnam</h2>
         </div>
-        <div class="hdr-dt">1945–1968</div>
+        <div class="hdr-dt">1945–1963</div>
       </div>
 
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
@@ -1453,7 +1487,7 @@
         </div>
 
         <div class="flow-st">
-          <div class="flow-kicker">1961–1968</div>
+          <div class="flow-kicker">1961–1963</div>
           <div class="flow-lbl">Why Guerrilla War Trapped US Power</div>
         </div>
       </div>
@@ -1466,37 +1500,39 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 15.6px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">French Indochina &amp; Domino Theory</span>
+              <span class="block-title" style="font-size: 10.35pt;">French Indochina &amp; Domino Theory</span>
               <span class="block-date">1945–1954</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Before 1945, France ruled Vietnam, Laos, and Cambodia as French Indochina. When Japan surrendered in 1945, charismatic communist and nationalist leader Ho Chi Minh declared Vietnam’s independence. Refusing to surrender empire, France sent troops back, sparking an exhausting guerrilla war against Ho’s Viet Minh movement.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Initially reluctant to back colonialism, the United States reversed course after Mao’s 1949 revolution and Korea. Because Communist China now armed the Viet Minh, President Dwight D. <strong>Eisenhower</strong> warned of the "Domino Theory"—arguing that if Vietnam fell, neighbouring nations would topple like dominoes. By 1954, the United States was paying nearly eighty per cent of France’s war bill.</p>
+              <p class="prose-p" style="font-size: 14.05pt; line-height: 1.75; margin-bottom: 14.1px;">Before 1945, France ruled Vietnam, Laos, and Cambodia as French Indochina. When Japan surrendered in 1945, charismatic communist and nationalist leader Ho Chi Minh declared Vietnam’s independence. Refusing to surrender empire, France sent troops back, sparking an exhausting guerrilla war against Ho’s Viet Minh movement.</p>
+<p class="prose-p" style="font-size: 14.05pt; line-height: 1.75; margin-bottom: 0px;">Initially reluctant to back colonialism, the United States reversed course after Mao’s 1949 revolution and Korea. Because Communist China now armed the Viet Minh, President Dwight D. <strong>Eisenhower</strong> warned of the "Domino Theory"—arguing that if Vietnam fell, neighbouring nations would topple like dominoes. By 1954, the United States was paying nearly eighty per cent of France’s war bill.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> Why did the United States fund France’s war in Indochina by 1954?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.01pt;"><strong>1.</strong> Why did the United States fund France’s war in Indochina by 1954?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">Dien Bien Phu &amp; the 1954 Geneva Accords</span>
+              <span class="block-title" style="font-size: 10.35pt;">Dien Bien Phu &amp; the 1954 Geneva Accords</span>
               <span class="block-date">May–Jul 1954</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">In spring <strong>1954</strong>, France’s military gamble collapsed inside a remote jungle valley called <strong>Dien Bien Phu</strong>. Disassembling cannons and hauling them up sheer cliffs by bicycle and rope, Viet Minh General Võ Nguyên Giáp pounded the trapped French garrison for fifty-six days. On 7 May 1954, ten thousand French troops surrendered in a humiliating <strong>French defeat</strong>.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Peace talks opened immediately in Switzerland. In July 1954, the <strong>Geneva Accords</strong> ended French rule across Indochina—granting independence to Laos and Cambodia while <strong>dividing Vietnam</strong> temporarily along the 17th Parallel. Ho Chi Minh’s communists governed the North, anti-communists held the South, and nationwide reunification elections were promised for July 1956.</p>
+              <p class="prose-p" style="font-size: 14.05pt; line-height: 1.75; margin-bottom: 14.1px;">In spring <strong>1954</strong>, France’s military gamble collapsed inside a remote jungle valley called <strong>Dien Bien Phu</strong>. Disassembling cannons and hauling them up sheer cliffs by bicycle and rope, Viet Minh General Võ Nguyên Giáp pounded the trapped French garrison for fifty-six days. On 7 May 1954, ten thousand French troops surrendered in a humiliating <strong>French defeat</strong>.</p>
+<p class="prose-p" style="font-size: 14.05pt; line-height: 1.75; margin-bottom: 0px;">Peace talks opened immediately in Switzerland. In July 1954, the <strong>Geneva Accords</strong> ended French rule across Indochina—granting independence to Laos and Cambodia while <strong>dividing Vietnam</strong> temporarily along the 17th Parallel. Ho Chi Minh’s communists governed the North, anti-communists held the South, and nationwide reunification elections were promised for July 1956.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How did France’s defeat at Dien Bien Phu lead to the 1954 Geneva Accords?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.01pt;"><strong>2.</strong> How did France’s defeat at Dien Bien Phu lead to the 1954 Geneva Accords?</div>
           </div>
       </div>
     </div>
+
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 7 (PART II)</span><span class="bridge-text">Stage 3: Diem’s Dictatorship &amp; Rise of the Vietcong · Stage 4: Growing US Involvement Under Eisenhower &amp; Kennedy · Stage 5: Why Guerrilla War Trapped US Power</span></div>
 
     <footer class="ftr">
       <span>The History Revision Hub · Enquiry 02: Cold War in Asia (II): French Defeat in Indochina, the Vietcong &amp; Growing US Involvement in Vietnam</span>
@@ -1515,53 +1551,53 @@
           <div class="hdr-kt">EAST &amp; WEST COLD WAR, 1945–1972 · KT2 (1949–1960)</div>
           <h2 class="hdr-h2">Cold War in Asia (II): French Defeat in Indochina, the Vietcong &amp; Growing US Involvement in Vietnam — Escalation &amp; Consequences</h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">1955–1968</div>
+        <div class="hdr-dt" style="background: var(--navy);">1955–1963</div>
       </div>
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 11.5px;">
+          <div class="block-section spread-block" style="margin-bottom: 11.3px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">Diem’s Dictatorship &amp; Rise of the Vietcong</span>
+              <span class="block-title" style="font-size: 9.81pt;">Diem’s Dictatorship &amp; Rise of the Vietcong</span>
               <span class="block-date">1955–1960</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.6pt; line-height: 1.57; margin-bottom: 6.1px;">Those promised 1956 elections never took place. Knowing popular war hero Ho Chi Minh would win overwhelmingly, President <strong>Eisenhower</strong> backed South Vietnam’s fiercely anti-communist ruler, Ngo Dinh Diem, in cancelling the vote. Yet Diem soon became Washington’s nightmare: a corrupt authoritarian from a wealthy Catholic minority ruling a mainly Buddhist peasant country.</p>
-<p class="prose-p" style="font-size: 12.6pt; line-height: 1.57; margin-bottom: 0px;">Diem jailed political critics, reversed land reforms, and forced peasants into fortified "Strategic Hamlets". In December 1960, southern communists and nationalists united as the National Liberation Front—mocked by Diem as the <strong>Vietcong</strong>. Supplied from the North along the jungle Ho Chi Minh Trail, Vietcong guerrillas assassinated village officials and won growing rural sympathy.</p>
+              <p class="prose-p" style="font-size: 12.5pt; line-height: 1.59; margin-bottom: 6.7px;">Those promised 1956 elections never took place. Knowing popular war hero Ho Chi Minh would win overwhelmingly, President <strong>Eisenhower</strong> backed South Vietnam’s fiercely anti-communist ruler, Ngo Dinh Diem, in cancelling the vote. Yet Diem soon became Washington’s nightmare: a corrupt authoritarian from a wealthy Catholic minority ruling a mainly Buddhist peasant country.</p>
+<p class="prose-p" style="font-size: 12.5pt; line-height: 1.59; margin-bottom: 0px;">Diem jailed political critics, reversed land reforms, and forced peasants into fortified "Strategic Hamlets". In December 1960, southern communists and nationalists united as the National Liberation Front—mocked by Diem as the <strong>Vietcong</strong>. Supplied from the North along the jungle Ho Chi Minh Trail, Vietcong guerrillas assassinated village officials and won growing rural sympathy.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> Why did the Vietcong insurgency grow inside South Vietnam after 1956?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.58pt;"><strong>3.</strong> Why did the Vietcong insurgency grow inside South Vietnam after 1956?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 11.5px;">
+          <div class="block-section spread-block" style="margin-bottom: 11.3px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">Growing US Involvement Under Eisenhower &amp; Kennedy</span>
+              <span class="block-title" style="font-size: 9.81pt;">Growing US Involvement Under Eisenhower &amp; Kennedy</span>
               <span class="block-date">1955–1963</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.6pt; line-height: 1.57; margin-bottom: 6.1px;">Step by step, Washington stepped into France’s vacated shoes. <strong>Growing US involvement in Vietnam</strong> began quietly under <strong>Eisenhower</strong>, who poured billions into Saigon’s army and sent roughly nine hundred US military advisers by 1960. Determined to look tough after losing Cuba and Berlin’s Wall crisis, President John F. <strong>Kennedy</strong> raised the stakes dramatically.</p>
-<p class="prose-p" style="font-size: 12.6pt; line-height: 1.57; margin-bottom: 0px;">Between 1961 and 1963, Kennedy sent helicopters, defoliant sprays, Green Beret commandos, and over 16,300 US military "advisers" who soon flew combat missions. When Buddhist monks burned themselves alive protesting Diem’s repression in 1963, Kennedy secretly approved South Vietnamese generals overthrowing Diem—leaving Washington even deeper in charge of Saigon’s survival.</p>
+              <p class="prose-p" style="font-size: 12.5pt; line-height: 1.59; margin-bottom: 6.7px;">Step by step, Washington stepped into France’s vacated shoes. <strong>Growing US involvement in Vietnam</strong> began quietly under <strong>Eisenhower</strong>, who poured billions into Saigon’s army and sent roughly nine hundred US military advisers by 1960. Determined to look tough after losing Cuba and Berlin’s Wall crisis, President John F. <strong>Kennedy</strong> raised the stakes dramatically.</p>
+<p class="prose-p" style="font-size: 12.5pt; line-height: 1.59; margin-bottom: 0px;">Between 1961 and 1963, Kennedy sent helicopters, defoliant sprays, Green Beret commandos, and over 16,300 US military "advisers" who soon flew combat missions. When Buddhist monks burned themselves alive protesting Diem’s repression in 1963, Kennedy secretly approved South Vietnamese generals overthrowing Diem—leaving Washington even deeper in charge of Saigon’s survival.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> How did US involvement in Vietnam grow under Eisenhower and Kennedy?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.58pt;"><strong>4.</strong> How did US involvement in Vietnam grow under Eisenhower and Kennedy?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">Why Guerrilla War Trapped US Power</span>
-              <span class="block-date">1961–1968</span>
+              <span class="block-title" style="font-size: 9.81pt;">Why Guerrilla War Trapped US Power</span>
+              <span class="block-date">1961–1963</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.6pt; line-height: 1.57; margin-bottom: 6.1px;">By late 1963, Washington had learned the bitter lesson taught to France at Dien Bien Phu. Wealth and modern weapons could not easily crush determined guerrilla fighters on their home soil. Unlike Korea’s open battlefronts, the <strong>Vietcong</strong> avoided large battles, striking ambushes, laying bamboo punji traps, and vanishing into deep underground tunnel complexes.</p>
-<p class="prose-p" style="font-size: 12.6pt; line-height: 1.57; margin-bottom: 0px;">Worse still, heavy-handed raids and Saigon’s corruption convinced many peasants that Americans were simply replacing French colonialists. What began as Eisenhower’s small advisory mission escalated after Kennedy’s 1963 death into full-scale American combat deployment by 1965, showing how Domino Theory fears pulled the USA into a quagmire.</p>
+              <p class="prose-p" style="font-size: 12.5pt; line-height: 1.59; margin-bottom: 6.7px;">By late 1963, Washington had learned the bitter lesson taught to France at Dien Bien Phu. Wealth and modern weapons could not easily crush determined guerrilla fighters on their home soil. Unlike Korea’s open battlefronts, the <strong>Vietcong</strong> avoided large battles, striking ambushes, laying bamboo punji traps, and vanishing into deep underground tunnel complexes.</p>
+<p class="prose-p" style="font-size: 12.5pt; line-height: 1.59; margin-bottom: 0px;">Worse still, heavy-handed raids and Saigon’s corruption convinced many peasants that Americans were simply replacing French colonialists. What began as Eisenhower’s small advisory mission grew under Kennedy to 16,300 US military personnel by November 1963, trapping Washington inside an escalating guerrilla conflict.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> Why did growing US military power struggle to defeat the Vietcong?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.58pt;"><strong>5.</strong> Why did growing US military power struggle to defeat the Vietcong?</div>
           </div>
       </div>
     </div>
@@ -1622,37 +1658,39 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 18.7px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">Escalation of the Nuclear Arms Race</span>
+              <span class="block-title" style="font-size: 10.6pt;">Escalation of the Nuclear Arms Race</span>
               <span class="block-date">1949–1954</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">For four years after Hiroshima, America relied on its nuclear monopoly to deter Soviet armies in Europe. That shield vanished in August 1949 when the USSR tested its first atomic bomb. Fear gripped Washington, triggering an unstoppable <strong>nuclear Arms Race</strong> where neither superpower dared fall behind.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Soon both nations built thermonuclear hydrogen bombs ("H-bombs"), unleashing blasts hundreds of times stronger than Hiroshima. America tested its first H-bomb in 1952; the USSR followed in 1953. In March 1954, America’s Castle Bravo test exploded at fifteen megatons, spreading widespread radioactive fallout harming civilians and islands.</p>
+              <p class="prose-p" style="font-size: 14.6pt; line-height: 1.84; margin-bottom: 16px;">For four years after Hiroshima, America relied on its nuclear monopoly to deter Soviet armies in Europe. That shield vanished in August 1949 when the USSR tested its first atomic bomb. Fear gripped Washington, triggering an unstoppable <strong>nuclear Arms Race</strong> where neither superpower dared fall behind.</p>
+<p class="prose-p" style="font-size: 14.6pt; line-height: 1.84; margin-bottom: 0px;">Soon both nations built thermonuclear hydrogen bombs ("H-bombs"), unleashing blasts hundreds of times stronger than Hiroshima. America tested its first H-bomb in 1952; the USSR followed in 1953. In March 1954, America’s Castle Bravo test exploded at fifteen megatons, spreading widespread radioactive fallout harming civilians and islands.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> How did the nuclear Arms Race escalate dramatically between 1949 and 1954?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>1.</strong> How did the nuclear Arms Race escalate dramatically between 1949 and 1954?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">Formation of the Warsaw Pact</span>
+              <span class="block-title" style="font-size: 10.6pt;">Formation of the Warsaw Pact</span>
               <span class="block-date">1955</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">By 1955, nuclear rivalry had hardened Europe’s military alliances too. Fearing Soviet tank superiority, Western leaders invited democratic West Germany (FRG) to rearm and join NATO on 5 May 1955. Having lost 27 million people fighting Germany, Russians viewed a rearmed West Germany inside NATO with alarm.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Nine days later, on 14 May 1955, Moscow announced the <strong>Formation of the Warsaw Pact (1955)</strong>. Signed in Poland by eight communist countries—with Tito’s Yugoslavia staying outside—it placed Eastern armies under a Soviet commander. This gave Soviet forces legal authority to remain stationed inside satellite states.</p>
+              <p class="prose-p" style="font-size: 14.6pt; line-height: 1.84; margin-bottom: 16px;">By 1955, nuclear rivalry had hardened Europe’s military alliances too. Fearing Soviet tank superiority, Western leaders invited democratic West Germany (FRG) to rearm and join NATO on 5 May 1955. Having lost 27 million people fighting Germany, Russians viewed a rearmed West Germany inside NATO with alarm.</p>
+<p class="prose-p" style="font-size: 14.6pt; line-height: 1.84; margin-bottom: 0px;">Nine days later, on 14 May 1955, Moscow announced the <strong>Formation of the Warsaw Pact (1955)</strong>. Signed in Poland by eight communist countries—with Tito’s Yugoslavia staying outside—it placed Eastern armies under a Soviet commander. This gave Soviet forces legal authority to remain stationed inside satellite states.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> Why did Moscow announce the formation of the Warsaw Pact in May 1955?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>2.</strong> Why did Moscow announce the formation of the Warsaw Pact in May 1955?</div>
           </div>
       </div>
     </div>
+
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 9 (PART II)</span><span class="bridge-text">Stage 3: ICBMs, Polaris &amp; Mutually Assured Destruction · Stage 4: The Space Race: Sputnik &amp; Yuri Gagarin · Stage 5: Kennedy’s Challenge &amp; the Apollo Programme</span></div>
 
     <footer class="ftr">
       <span>The History Revision Hub · Enquiry 03: Military &amp; Technological Rivalry: Arms Race, Warsaw Pact (1955) &amp; the Space Race (Sputnik to Apollo)</span>
@@ -1676,48 +1714,48 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 14.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">ICBMs, Polaris &amp; Mutually Assured Destruction</span>
+              <span class="block-title" style="font-size: 10.26pt;">ICBMs, Polaris &amp; Mutually Assured Destruction</span>
               <span class="block-date">1957–1960s</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Until the mid-1950s, nuclear weapons depended on slow bombers taking hours to cross oceans. Everything changed in August 1957 when Soviet engineers tested the first Intercontinental Ballistic Missile—<strong>ICBMs</strong> crossing the globe in thirty minutes. Warning times shrank overnight inside the <strong>nuclear Arms Race</strong>.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Washington fielded Minuteman land rockets alongside <strong>Polaris</strong> missiles launched from submerged nuclear submarines in 1960. Because submarines hid underwater, second-strike nuclear retaliation was guaranteed. Neither superpower could strike first without Mutually Assured Destruction (MAD), guaranteeing total destruction on both sides.</p>
+              <p class="prose-p" style="font-size: 13.35pt; line-height: 1.68; margin-bottom: 8.6px;">Until the mid-1950s, nuclear weapons depended on slow bombers taking hours to cross oceans. Everything changed in August 1957 when Soviet engineers tested the first Intercontinental Ballistic Missile—<strong>ICBMs</strong> crossing the globe in thirty minutes. Warning times shrank overnight inside the <strong>nuclear Arms Race</strong>.</p>
+<p class="prose-p" style="font-size: 13.35pt; line-height: 1.68; margin-bottom: 0px;">Washington fielded Minuteman land rockets alongside <strong>Polaris</strong> missiles launched from submerged nuclear submarines in 1960. Because submarines hid underwater, second-strike nuclear retaliation was guaranteed. Neither superpower could strike first without Mutually Assured Destruction (MAD), guaranteeing total destruction on both sides.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> How did ICBMs and Polaris submarines change the nuclear Arms Race?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.93pt;"><strong>3.</strong> How did ICBMs and Polaris submarines change the nuclear Arms Race?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 14.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">The Space Race: Sputnik &amp; Yuri Gagarin</span>
+              <span class="block-title" style="font-size: 10.26pt;">The Space Race: Sputnik &amp; Yuri Gagarin</span>
               <span class="block-date">1957–1963</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Rocket science turned the skies into the Cold War’s brightest propaganda arena: the <strong>Space Race</strong>. On 4 October <strong>1957</strong>, Soviet designer Sergei Korolev launched <strong>Sputnik</strong>, a metal sphere broadcasting radio beeps every ninety-six minutes. Americans panicked because the rocket lifting Sputnik could also launch nuclear ICBMs at US cities.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Moscow pressed its lead relentlessly. On 12 April <strong>1961</strong>, Soviet pilot <strong>Yuri Gagarin</strong> became the first human in space aboard Vostok 1. In 1963, Valentina Tereshkova became the first woman in orbit, giving Khrushchev loud bragging rights.</p>
+              <p class="prose-p" style="font-size: 13.35pt; line-height: 1.68; margin-bottom: 8.6px;">Rocket science turned the skies into the Cold War’s brightest propaganda arena: the <strong>Space Race</strong>. On 4 October <strong>1957</strong>, Soviet designer Sergei Korolev launched <strong>Sputnik</strong>, a metal sphere broadcasting radio beeps every ninety-six minutes. Americans panicked because the rocket lifting Sputnik could also launch nuclear ICBMs at US cities.</p>
+<p class="prose-p" style="font-size: 13.35pt; line-height: 1.68; margin-bottom: 0px;">Moscow pressed its lead relentlessly. On 12 April <strong>1961</strong>, Soviet pilot <strong>Yuri Gagarin</strong> became the first human in space aboard Vostok 1. In 1963, Valentina Tereshkova became the first woman in orbit, giving Khrushchev loud bragging rights.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> Why did Sputnik (1957) and Yuri Gagarin (1961) shock the Western world?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.93pt;"><strong>4.</strong> Why did Sputnik (1957) and Yuri Gagarin (1961) shock the Western world?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">Kennedy’s Challenge &amp; the Apollo Programme</span>
+              <span class="block-title" style="font-size: 10.26pt;">Kennedy’s Challenge &amp; the Apollo Programme</span>
               <span class="block-date">1961–1969</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Gagarin’s flight humiliated Washington just weeks after the Bay of Pigs disaster. In May 1961, President John F. Kennedy announced a bold Cold War race: landing a human on the Moon before 1970. Congress poured twenty-five billion dollars into NASA’s <strong>Apollo programme</strong>, aided by mathematicians like Katherine Johnson.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Both sides suffered tragic setbacks, including the 1966 death of Soviet designer Korolev. Even so, Apollo 11 landed Neil Armstrong and Buzz Aldrin on the Moon on 20 July 1969 before 600 million viewers. Both the Arms Race and Space Race cost tens of billions of dollars, straining superpower budgets.</p>
+              <p class="prose-p" style="font-size: 13.35pt; line-height: 1.68; margin-bottom: 8.6px;">Gagarin’s flight humiliated Washington just weeks after the Bay of Pigs disaster. In May 1961, President John F. Kennedy announced a bold Cold War race: landing a human on the Moon before 1970. Congress poured twenty-five billion dollars into NASA’s <strong>Apollo programme</strong>, aided by mathematicians like Katherine Johnson.</p>
+<p class="prose-p" style="font-size: 13.35pt; line-height: 1.68; margin-bottom: 0px;">Both sides suffered tragic setbacks, including the 1966 death of Soviet designer Korolev. Even so, Apollo 11 landed Neil Armstrong and Buzz Aldrin on the Moon on 20 July 1969 before 600 million viewers. Both the Arms Race and Space Race cost tens of billions of dollars, straining superpower budgets.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> How did the Apollo programme reverse Soviet space prestige by July 1969?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.93pt;"><strong>5.</strong> How did the Apollo programme reverse Soviet space prestige by July 1969?</div>
           </div>
       </div>
     </div>
@@ -1778,37 +1816,39 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 17.1px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">Khrushchev’s ‘Thaw’ &amp; Peaceful Coexistence</span>
+              <span class="block-title" style="font-size: 10.47pt;">Khrushchev’s ‘Thaw’ &amp; Peaceful Coexistence</span>
               <span class="block-date">1953–Feb 1956</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Stalin’s death in March 1953 opened a brief breath of spring across the Cold War. Emerging as Soviet leader, Nikita Khrushchev launched <strong>Khrushchev’s ‘Thaw’</strong>. He pulled troops out of neutral Austria in 1955, met Eisenhower at Geneva, and preached <strong>peaceful coexistence</strong>—arguing rival systems could compete without nuclear war.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Then in February 1956, Khrushchev stunned Soviet delegates with a "Secret Speech" denouncing Stalin’s purges, torture, and cult of personality. News leaked immediately across Eastern Europe. Reformers in Poland and Hungary cheered—believing Moscow would now let them govern themselves peacefully. Yet Khrushchev soon proved his Thaw had strict steel limits.</p>
+              <p class="prose-p" style="font-size: 14.3pt; line-height: 1.79; margin-bottom: 15.4px;">Stalin’s death in March 1953 opened a brief breath of spring across the Cold War. Emerging as Soviet leader, Nikita Khrushchev launched <strong>Khrushchev’s ‘Thaw’</strong>. He pulled troops out of neutral Austria in 1955, met Eisenhower at Geneva, and preached <strong>peaceful coexistence</strong>—arguing rival systems could compete without nuclear war.</p>
+<p class="prose-p" style="font-size: 14.3pt; line-height: 1.79; margin-bottom: 0px;">Then in February 1956, Khrushchev stunned Soviet delegates with a "Secret Speech" denouncing Stalin’s purges, torture, and cult of personality. News leaked immediately across Eastern Europe. Reformers in Poland and Hungary cheered—believing Moscow would now let them govern themselves peacefully. Yet Khrushchev soon proved his Thaw had strict steel limits.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> What did Khrushchev mean by his ‘Thaw’ and peaceful coexistence in 1956?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.1pt;"><strong>1.</strong> What did Khrushchev mean by his ‘Thaw’ and peaceful coexistence in 1956?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">The Hungarian Uprising Breaks Out</span>
+              <span class="block-title" style="font-size: 10.47pt;">The Hungarian Uprising Breaks Out</span>
               <span class="block-date">Oct 1956</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Nowhere did the Thaw ignite faster than during the 1956 <strong>Hungarian Uprising</strong>, where Rákosi had crushed wages and churches via the brutal AVH secret police. On 23 October 1956, Budapest students and workers demanded free elections and Soviet withdrawal. Crowds sawed down Stalin’s bronze statue until only his boots remained.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Fighting erupted as AVH police fired on crowds. Hoping to calm Budapest, Moscow allowed moderate communist Imre Nagy to become Prime Minister. Initially, Khrushchev hesitated—until Nagy announced multi-party free elections and, on 1 November 1956, declared Hungary would withdraw from the <strong>Warsaw Pact</strong> and become neutral.</p>
+              <p class="prose-p" style="font-size: 14.3pt; line-height: 1.79; margin-bottom: 15.4px;">Nowhere did the Thaw ignite faster than during the 1956 <strong>Hungarian Uprising</strong>, where Rákosi had crushed wages and churches via the brutal AVH secret police. On 23 October 1956, Budapest students and workers demanded free elections and Soviet withdrawal. Crowds sawed down Stalin’s bronze statue until only his boots remained.</p>
+<p class="prose-p" style="font-size: 14.3pt; line-height: 1.79; margin-bottom: 0px;">Fighting erupted as AVH police fired on crowds. Hoping to calm Budapest, Moscow allowed moderate communist Imre Nagy to become Prime Minister. Initially, Khrushchev hesitated—until Nagy announced multi-party free elections and, on 1 November 1956, declared Hungary would withdraw from the <strong>Warsaw Pact</strong> and become neutral.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> Why did the Hungarian Uprising erupt in Budapest in October 1956?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.1pt;"><strong>2.</strong> Why did the Hungarian Uprising erupt in Budapest in October 1956?</div>
           </div>
       </div>
     </div>
+
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 11 (PART II)</span><span class="bridge-text">Stage 3: Soviet Tanks Crush Hungary &amp; Western Silence · Stage 4: The U-2 Crisis &amp; Capture of Gary Powers · Stage 5: Collapse of the Paris Peace Summit</span></div>
 
     <footer class="ftr">
       <span>The History Revision Hub · Enquiry 04: Khrushchev’s ‘Thaw’, the Hungarian Uprising (1956) &amp; the U-2 Crisis / Paris Summit Collapse</span>
@@ -1832,48 +1872,48 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 12.5px;">
+          <div class="block-section spread-block" style="margin-bottom: 11.5px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">Soviet Tanks Crush Hungary &amp; Western Silence</span>
+              <span class="block-title" style="font-size: 9.83pt;">Soviet Tanks Crush Hungary &amp; Western Silence</span>
               <span class="block-date">4 Nov 1956</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.8pt; line-height: 1.6; margin-bottom: 6.6px;">Quitting the Warsaw Pact crossed Moscow’s absolute red line. Fearing other satellites would follow and weaken the Soviet buffer, Khrushchev ordered 200,000 troops and 4,000 tanks to storm Budapest at dawn on 4 November 1956. Heroic street fighters armed with petrol bombs fought fiercely for days, yet over 2,500 Hungarians died, 200,000 fled abroad, and Nagy was later executed under pro-Soviet ruler János Kádár.</p>
-<p class="prose-p" style="font-size: 12.8pt; line-height: 1.6; margin-bottom: 0px;">Desperate Hungarian radio pleas begged for American rescue—yet none came. Britain and France were busy invading Egypt during the Suez Crisis, while President Eisenhower refused to risk nuclear war inside Moscow’s accepted sphere. Peaceful coexistence survived on paper, yet Eastern Europeans learned the West would not rescue them.</p>
+              <p class="prose-p" style="font-size: 12.55pt; line-height: 1.6; margin-bottom: 6.8px;">Quitting the Warsaw Pact crossed Moscow’s absolute red line. Fearing other satellites would follow and weaken the Soviet buffer, Khrushchev ordered 200,000 troops and 4,000 tanks to storm Budapest at dawn on 4 November 1956. Heroic street fighters armed with petrol bombs fought fiercely for days, yet over 2,500 Hungarians died, 200,000 fled abroad, and Nagy was later executed under pro-Soviet ruler János Kádár.</p>
+<p class="prose-p" style="font-size: 12.55pt; line-height: 1.6; margin-bottom: 0px;">Desperate Hungarian radio pleas begged for American rescue—yet none came. Britain and France were busy invading Egypt during the Suez Crisis, while President Eisenhower refused to risk nuclear war inside Moscow’s accepted sphere. Peaceful coexistence survived on paper, yet Eastern Europeans learned the West would not rescue them.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> Why did Khrushchev crush Hungary in November 1956 while the West watched?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.6pt;"><strong>3.</strong> Why did Khrushchev crush Hungary in November 1956 while the West watched?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 12.5px;">
+          <div class="block-section spread-block" style="margin-bottom: 11.5px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">The U-2 Crisis &amp; Capture of Gary Powers</span>
+              <span class="block-title" style="font-size: 9.83pt;">The U-2 Crisis &amp; Capture of Gary Powers</span>
               <span class="block-date">1 May 1960</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.8pt; line-height: 1.6; margin-bottom: 6.6px;">Despite Hungary’s tragedy, summit diplomacy revived by 1959 when Khrushchev visited America and arranged a major four-power conference in Paris for May 1960 to discuss Berlin and nuclear tests. Yet hidden tension lingered: since 1956, high-flying American Lockheed U-2 spy planes had secretly photographed Soviet missile bases from 70,000 feet, beyond Soviet fighter reach.</p>
-<p class="prose-p" style="font-size: 12.8pt; line-height: 1.6; margin-bottom: 0px;">Everything exploded on 1 <strong>May 1960</strong>—just two weeks before Paris. A new Soviet surface-to-air missile hit a U-2 flown by CIA pilot Francis <strong>Gary Powers</strong> deep inside Russia. Believing Powers dead, Washington lied that a NASA weather plane had drifted off course. Days later, Khrushchev sprung his trap: Powers was alive in Moscow with intact spy cameras—exposing Eisenhower as a liar during the <strong>U-2 Crisis</strong>.</p>
+              <p class="prose-p" style="font-size: 12.55pt; line-height: 1.6; margin-bottom: 6.8px;">Despite Hungary’s tragedy, summit diplomacy revived by 1959 when Khrushchev visited America and arranged a major four-power conference in Paris for May 1960 to discuss Berlin and nuclear tests. Yet hidden tension lingered: since 1956, high-flying American Lockheed U-2 spy planes had secretly photographed Soviet missile bases from 70,000 feet, beyond Soviet fighter reach.</p>
+<p class="prose-p" style="font-size: 12.55pt; line-height: 1.6; margin-bottom: 0px;">Everything exploded on 1 <strong>May 1960</strong>—just two weeks before Paris. A new Soviet surface-to-air missile hit a U-2 flown by CIA pilot Francis <strong>Gary Powers</strong> deep inside Russia. Believing Powers dead, Washington lied that a NASA weather plane had drifted off course. Days later, Khrushchev sprung his trap: Powers was alive in Moscow with intact spy cameras—exposing Eisenhower as a liar during the <strong>U-2 Crisis</strong>.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> How did downing Gary Powers’ U-2 spy plane humiliate President Eisenhower?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.6pt;"><strong>4.</strong> How did downing Gary Powers’ U-2 spy plane humiliate President Eisenhower?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">Collapse of the Paris Peace Summit</span>
+              <span class="block-title" style="font-size: 9.83pt;">Collapse of the Paris Peace Summit</span>
               <span class="block-date">May 1960</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.8pt; line-height: 1.6; margin-bottom: 6.6px;">When leaders assembled in Paris on 16 May 1960, the mood was electric with anger. Eisenhower agreed to suspend further U-2 flights, yet refused Khrushchev’s public demand for a full apology and punishment of officials. Facing pressure from Soviet military hardliners and criticism from Mao’s China, Khrushchev stormed out after one session.</p>
-<p class="prose-p" style="font-size: 12.8pt; line-height: 1.6; margin-bottom: 0px;">The collapse of the <strong>Paris Peace Summit</strong> killed Khrushchev’s 1950s ‘Thaw’ overnight. Eisenhower cancelled his planned trip to Moscow, and Gary Powers received ten years in prison before a 1962 spy swap. Unresolved quarrels over Berlin and nuclear weapons passed straight to incoming US President John F. Kennedy.</p>
+              <p class="prose-p" style="font-size: 12.55pt; line-height: 1.6; margin-bottom: 6.8px;">When leaders assembled in Paris on 16 May 1960, the mood was electric with anger. Eisenhower agreed to suspend further U-2 flights, yet refused Khrushchev’s public demand for a full apology and punishment of officials. Facing pressure from Soviet military hardliners and criticism from Mao’s China, Khrushchev stormed out after one session.</p>
+<p class="prose-p" style="font-size: 12.55pt; line-height: 1.6; margin-bottom: 0px;">The collapse of the <strong>Paris Peace Summit</strong> killed Khrushchev’s 1950s ‘Thaw’ overnight. Eisenhower cancelled his planned trip to Moscow, and Gary Powers received ten years in prison before a 1962 spy swap. Unresolved quarrels over Berlin and nuclear weapons passed straight to incoming US President John F. Kennedy.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> Why did the Paris Peace Summit collapse in May 1960—and what followed?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.6pt;"><strong>5.</strong> Why did the Paris Peace Summit collapse in May 1960—and what followed?</div>
           </div>
       </div>
     </div>
@@ -1902,45 +1942,45 @@
         <b>Classroom &amp; Homework Retrieval Protocol:</b> Test your partner aloud or write full-sentence answers in your exercise book using the page references shown. Zero answers are printed so this classroom textbook remains reusable all year.
       </div>
 
-      <div class="quiz-grid " style="gap: 10.6px;">
+      <div class="quiz-grid " style="gap: 10.1px;">
         
-        <div class="quiz-card" style="padding: 11.4px 12px;">
+        <div class="quiz-card" style="padding: 10.8px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.68pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: Cold War in Asia (I): Mao’s 1949 Communist Victory in China, Sino-Soviet Relations &amp; the Korean War</span>
+            <span class="quiz-card-tt" style="font-size: 9.56pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: Cold War in Asia (I): Mao’s 1949 Communist Victory in China, Sino-Soviet Relations &amp; the Korean War</span>
             <span class="quiz-card-loc">pp. 4–5</span>
           </div>
-          <ol class="quiz-ol" start="1" style="font-size: 11.4pt; line-height: 1.49;">
-            <li style="margin-bottom: 5.1px;">When did Mao Zedong proclaim the communist People’s Republic of China?</li><li style="margin-bottom: 5.1px;">Where did Mao’s defeated Nationalist rivals under Chiang Kai-shek flee in 1949?</li><li style="margin-bottom: 5.1px;">What did the February 1950 Sino-Soviet Treaty agree between Mao and Stalin?</li><li style="margin-bottom: 5.1px;">Why did Mao’s 1949 victory hit President Truman politically inside America?</li><li style="margin-bottom: 0px;">Along which line of latitude was Korea divided in 1945?</li>
+          <ol class="quiz-ol" start="1" style="font-size: 11.1pt; line-height: 1.47;">
+            <li style="margin-bottom: 4.8px;">When did Mao Zedong proclaim the communist People’s Republic of China?</li><li style="margin-bottom: 4.8px;">How did communist victory in China during 1949 help trigger war on the Korean peninsula in 1950?</li><li style="margin-bottom: 4.8px;">What did the February 1950 Sino-Soviet Treaty agree between Mao and Stalin?</li><li style="margin-bottom: 4.8px;">Why did Mao’s 1949 victory hit President Truman politically inside America?</li><li style="margin-bottom: 0px;">Along which line of latitude was Korea divided in 1945?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 11.4px 12px;">
+        <div class="quiz-card" style="padding: 10.8px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.68pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: Cold War in Asia (II): French Defeat in Indochina, the Vietcong &amp; Growing US Involvement in Vietnam</span>
+            <span class="quiz-card-tt" style="font-size: 9.56pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: Cold War in Asia (II): French Defeat in Indochina, the Vietcong &amp; Growing US Involvement in Vietnam</span>
             <span class="quiz-card-loc">pp. 6–7</span>
           </div>
-          <ol class="quiz-ol" start="6" style="font-size: 11.4pt; line-height: 1.49;">
-            <li style="margin-bottom: 5.1px;">Which European country tried to re-establish colonial control over Vietnam after 1945?</li><li style="margin-bottom: 5.1px;">Who led the Vietnamese nationalist and communist Viet Minh movement against France?</li><li style="margin-bottom: 5.1px;">Roughly what share of France’s Indochina war costs was America paying by 1954?</li><li style="margin-bottom: 5.1px;">What did President Eisenhower warn would happen under his April 1954 "Domino Theory"?</li><li style="margin-bottom: 0px;">Which decisive battle in May 1954 ended French colonial rule in Indochina?</li>
+          <ol class="quiz-ol" start="6" style="font-size: 11.1pt; line-height: 1.47;">
+            <li style="margin-bottom: 4.8px;">Which European country tried to re-establish colonial control over Vietnam after 1945?</li><li style="margin-bottom: 4.8px;">Why did Washington bankroll colonial warfare in Indochina before 1954 despite earlier doubts?</li><li style="margin-bottom: 4.8px;">Roughly what share of France’s Indochina war costs was America paying by 1954?</li><li style="margin-bottom: 4.8px;">What did President Eisenhower warn would happen under his April 1954 "Domino Theory"?</li><li style="margin-bottom: 0px;">Why did the 1954 Geneva peace settlement soon collapse into fresh guerrilla conflict inside South Vietnam?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 11.4px 12px;">
+        <div class="quiz-card" style="padding: 10.8px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.68pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: Military &amp; Technological Rivalry: Arms Race, Warsaw Pact (1955) &amp; the Space Race (Sputnik to Apollo)</span>
+            <span class="quiz-card-tt" style="font-size: 9.56pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: Military &amp; Technological Rivalry: Arms Race, Warsaw Pact (1955) &amp; the Space Race (Sputnik to Apollo)</span>
             <span class="quiz-card-loc">pp. 8–9</span>
           </div>
-          <ol class="quiz-ol" start="11" style="font-size: 11.4pt; line-height: 1.49;">
-            <li style="margin-bottom: 5.1px;">When did the Soviet Union break America’s nuclear monopoly by testing its first atomic bomb?</li><li style="margin-bottom: 5.1px;">In which years did the USA and USSR test their first thermonuclear hydrogen bombs?</li><li style="margin-bottom: 5.1px;">How powerful was America’s March 1954 Castle Bravo hydrogen bomb test compared with Hiroshima?</li><li style="margin-bottom: 5.1px;">What dangerous consequence did 1950s open-air hydrogen bomb tests cause before the 1963 Test Ban?</li><li style="margin-bottom: 0px;">What Western decision triggered the formation of the Warsaw Pact on 14 May 1955?</li>
+          <ol class="quiz-ol" start="11" style="font-size: 11.1pt; line-height: 1.47;">
+            <li style="margin-bottom: 4.8px;">When did the Soviet Union break America’s nuclear monopoly by testing its first atomic bomb?</li><li style="margin-bottom: 4.8px;">In which years did the USA and USSR test their first thermonuclear hydrogen bombs?</li><li style="margin-bottom: 4.8px;">How powerful was America’s March 1954 Castle Bravo hydrogen bomb test compared with Hiroshima?</li><li style="margin-bottom: 4.8px;">What dangerous consequence did 1950s open-air hydrogen bomb tests cause before the 1963 Test Ban?</li><li style="margin-bottom: 0px;">What Western decision triggered the formation of the Warsaw Pact on 14 May 1955?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 11.4px 12px;">
+        <div class="quiz-card" style="padding: 10.8px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.68pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: Khrushchev’s ‘Thaw’, the Hungarian Uprising (1956) &amp; the U-2 Crisis / Paris Summit Collapse</span>
+            <span class="quiz-card-tt" style="font-size: 9.56pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: Khrushchev’s ‘Thaw’, the Hungarian Uprising (1956) &amp; the U-2 Crisis / Paris Summit Collapse</span>
             <span class="quiz-card-loc">pp. 10–11</span>
           </div>
-          <ol class="quiz-ol" start="16" style="font-size: 11.4pt; line-height: 1.49;">
-            <li style="margin-bottom: 5.1px;">When did Soviet dictator Joseph Stalin die, opening the door to Khrushchev’s ‘Thaw’?</li><li style="margin-bottom: 5.1px;">What did Nikita Khrushchev mean by "peaceful coexistence" in 1956?</li><li style="margin-bottom: 5.1px;">What explosive step did Khrushchev take in his February 1956 "Secret Speech"?</li><li style="margin-bottom: 5.1px;">Which neutral country did Soviet troops peacefully withdraw from in 1955 as part of the early Thaw?</li><li style="margin-bottom: 0px;">What symbolic act did Budapest protesters carry out on 23 October 1956?</li>
+          <ol class="quiz-ol" start="16" style="font-size: 11.1pt; line-height: 1.47;">
+            <li style="margin-bottom: 4.8px;">When did Soviet dictator Joseph Stalin die, opening the door to Khrushchev’s ‘Thaw’?</li><li style="margin-bottom: 4.8px;">What did Nikita Khrushchev mean by "peaceful coexistence" in 1956?</li><li style="margin-bottom: 4.8px;">What explosive step did Khrushchev take in his February 1956 "Secret Speech"?</li><li style="margin-bottom: 4.8px;">How did Khrushchev’s 1956 speech unintentionally ignite rebellion inside Hungary by October?</li><li style="margin-bottom: 0px;">What symbolic act did Budapest protesters carry out on 23 October 1956?</li>
           </ol>
         </div>
       </div>

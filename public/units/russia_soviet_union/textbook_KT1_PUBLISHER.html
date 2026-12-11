@@ -708,6 +708,38 @@
     .page-lesson-ks2 .block-prose .prose-p { text-align: left; hyphens: none; }
     .block-prose .prose-p:last-child { margin-bottom: 0; break-after: avoid; page-break-after: avoid; }
     .block-prose strong { font-weight: 700; color: #0b1324; }
+    .verso-bridge {
+      margin-top: auto;
+      padding: 5px 10px;
+      background: #f8fafc;
+      border: 1px solid rgba(15, 23, 42, 0.14);
+      border-left: 3px solid var(--navy, #0f172a);
+      border-radius: 3px;
+      font-family: 'Inter', sans-serif;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 28px;
+    }
+    .verso-bridge .bridge-pill {
+      font-size: 6.8pt;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: #ffffff;
+      background: var(--navy, #0f172a);
+      padding: 2px 6px;
+      border-radius: 2px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .verso-bridge .bridge-text {
+      font-size: 7.4pt;
+      font-weight: 600;
+      color: var(--muted, #334155);
+      line-height: 1.25;
+      overflow: hidden;
+    }
 
     /* ================= REFERENCE DOSSIER & VOCAB PAGES ================= */
     .ref-sec-label {
@@ -1121,7 +1153,7 @@
       </div>
       <p class="spine-lead">From Romanov wartime paralysis and International Women’s Day to Pskov abdication and October.</p>
 
-      <div class="ms-list">
+      <div class="ms-list" style="gap: 3px;">
         <div class="ms-line"></div>
         
       <div class="ms-row">
@@ -1131,12 +1163,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">1</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Eastern Front Disasters &amp; Rasputin Scandal</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Eastern Front Disasters &amp; Rasputin Scandal</span>
             <span class="ms-stage-tag">Enquiry 1</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Over five million casualties, shell shortages, and Nicholas II’s decision to command at Mogilev leave Petrograd distrusting Tsarina Alexandra and Rasputin.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Over five million casualties, shell shortages, and Nicholas II’s decision to command at Mogilev leave Petrograd distrusting Tsarina Alexandra and Rasputin.</p>
         </div>
       </div>
 
@@ -1147,12 +1179,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">2</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">300% Inflation, Transport Paralysis &amp; Bread Queues</span>
+            <span class="ms-title" style="font-size: 7.8pt;">300% Inflation, Transport Paralysis &amp; Bread Queues</span>
             <span class="ms-stage-tag">Enquiry 1</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Frozen locomotives choke grain supplies into Petrograd and Moscow as workers strike over shrinking real wages and 40,000 Putilov lockouts.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Frozen locomotives choke grain supplies into Petrograd and Moscow as workers strike over shrinking real wages and 40,000 Putilov lockouts.</p>
         </div>
       </div>
 
@@ -1163,12 +1195,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">3</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">International Women’s Day March Becomes General Strike</span>
+            <span class="ms-title" style="font-size: 7.8pt;">International Women’s Day March Becomes General Strike</span>
             <span class="ms-stage-tag">Enquiry 2</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Textile women march for bread on Nevsky Prospekt, joined by 200,000+ striking metalworkers and Cossacks refusing to fire.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Textile women march for bread on Nevsky Prospekt, joined by 200,000+ striking metalworkers and Cossacks refusing to fire.</p>
         </div>
       </div>
 
@@ -1179,12 +1211,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">4</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Petrograd Garrison Mutinies; Duma &amp; Soviet Form</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Petrograd Garrison Mutinies; Duma &amp; Soviet Form</span>
             <span class="ms-stage-tag">Enquiry 2</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Volhynian Guards shoot officers and join crowds; Provisional Duma Committee and Petrograd Soviet establish rival authority inside Tauride Palace.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Volhynian Guards shoot officers and join crowds; Provisional Duma Committee and Petrograd Soviet establish rival authority inside Tauride Palace.</p>
         </div>
       </div>
 
@@ -1195,12 +1227,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">5</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Soviet Order No. 1 &amp; Tsar Nicholas II Abdicates at Pskov</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Soviet Order No. 1 &amp; Tsar Nicholas II Abdicates at Pskov</span>
             <span class="ms-stage-tag">Enquiry 2</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Order No. 1 gives the Soviet army veto power; generals persuade Nicholas II to abdicate at Pskov, ending 304 years of Romanov rule.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Order No. 1 gives the Soviet army veto power; generals persuade Nicholas II to abdicate at Pskov, ending 304 years of Romanov rule.</p>
         </div>
       </div>
 
@@ -1211,12 +1243,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">6</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Lenin’s Sealed Train &amp; April Theses</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Lenin’s Sealed Train &amp; April Theses</span>
             <span class="ms-stage-tag">Enquiry 3</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Returning via Germany, Lenin rejects Dual Control with "No support for the Provisional Government", promising Peace, Bread and Land.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Returning via Germany, Lenin rejects Dual Control with "No support for the Provisional Government", promising Peace, Bread and Land.</p>
         </div>
       </div>
 
@@ -1227,12 +1259,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">7</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">June Offensive Disaster &amp; The July Days</span>
+            <span class="ms-title" style="font-size: 7.8pt;">June Offensive Disaster &amp; The July Days</span>
             <span class="ms-stage-tag">Enquiry 3</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Kerensky’s failed Galicia offensive sparks armed July protests in Petrograd; Lenin flees to Finland while Bolsheviks are temporarily discredited.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Kerensky’s failed Galicia offensive sparks armed July protests in Petrograd; Lenin flees to Finland while Bolsheviks are temporarily discredited.</p>
         </div>
       </div>
 
@@ -1243,12 +1275,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">8</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">The Kornilov Revolt Arms Bolshevik Red Guards</span>
+            <span class="ms-title" style="font-size: 7.8pt;">The Kornilov Revolt Arms Bolshevik Red Guards</span>
             <span class="ms-stage-tag">Enquiry 4</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Kerensky arms 40,000 Petrograd Soviet Red Guards to halt General Kornilov’s rail advance, leaving Bolsheviks armed as saviours of the revolution.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Kerensky arms 40,000 Petrograd Soviet Red Guards to halt General Kornilov’s rail advance, leaving Bolsheviks armed as saviours of the revolution.</p>
         </div>
       </div>
 
@@ -1259,12 +1291,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">9</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Lenin Returns &amp; Trotsky Leads Military Revolutionary Committee</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Lenin Returns &amp; Trotsky Leads Military Revolutionary Committee</span>
             <span class="ms-stage-tag">Enquiry 4</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Trotsky chairs the MRC in Smolny Institute, winning Petrograd Garrison allegiance before soldiers are sent to the front.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Trotsky chairs the MRC in Smolny Institute, winning Petrograd Garrison allegiance before soldiers are sent to the front.</p>
         </div>
       </div>
 
@@ -1275,12 +1307,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">10</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Red Guards Capture Petrograd &amp; The Winter Palace</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Red Guards Capture Petrograd &amp; The Winter Palace</span>
             <span class="ms-stage-tag">Enquiry 4</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Red Guards seize bridges, telegraph exchanges, and the Winter Palace after a blank Aurora shot as Kerensky flees.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Red Guards seize bridges, telegraph exchanges, and the Winter Palace after a blank Aurora shot as Kerensky flees.</p>
         </div>
       </div>
       </div>
@@ -1342,37 +1374,39 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 18.7px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">Military Defeats in the First World War</span>
+              <span class="block-title" style="font-size: 10.6pt;">Military Defeats in the First World War</span>
               <span class="block-date">1914–1916</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">When the <strong>First World War</strong> began in August 1914, patriotic crowds cheered <strong>Tsar Nicholas II</strong> outside the Winter Palace. Within weeks, outdated training and poor railways produced catastrophic <strong>military defeats</strong> against modern German forces at Tannenberg and the Masurian Lakes. By December 1916, Russia had lost over 5 million men dead, wounded, or captured.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Supply failures deepened army bitterness. Recruits marched into battle without enough boots, warm coats, or artillery shells, sometimes waiting for dead comrades to drop a rifle. Although General Brusilov won brief gains in summer 1916, fresh Austrian and German counter-attacks shattered morale and triggered mass desertion.</p>
+              <p class="prose-p" style="font-size: 14.6pt; line-height: 1.84; margin-bottom: 16px;">When the <strong>First World War</strong> began in August 1914, patriotic crowds cheered <strong>Tsar Nicholas II</strong> outside the Winter Palace. Within weeks, outdated training and poor railways produced catastrophic <strong>military defeats</strong> against modern German forces at Tannenberg and the Masurian Lakes. By December 1916, Russia had lost over 5 million men dead, wounded, or captured.</p>
+<p class="prose-p" style="font-size: 14.6pt; line-height: 1.84; margin-bottom: 0px;">Supply failures deepened army bitterness. Recruits marched into battle without enough boots, warm coats, or artillery shells, sometimes waiting for dead comrades to drop a rifle. Although General Brusilov won brief gains in summer 1916, fresh Austrian and German counter-attacks shattered morale and triggered mass desertion.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> How did First World War military defeats weaken Russia by 1916?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>1.</strong> How did First World War military defeats weaken Russia by 1916?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">Rural Strain and Growing Peasant Discontent</span>
+              <span class="block-title" style="font-size: 10.6pt;">Rural Strain and Growing Peasant Discontent</span>
               <span class="block-date">1915–JAN 1917</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">War disrupted the countryside, home to four-fifths of Russia’s population. Between 1915 and early 1917, conscripting 15 million <strong>peasants</strong> and requisitioning over two million horses stripped villages of farm labour. Growing discontent <strong>among peasants</strong> sharpened as casualty lists lengthened.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Economic chaos broke the food trade between countryside and towns. Printing paper money caused prices to treble by early 1917, making manufactured goods unaffordable. Rather than trade harvests for worthless paper roubles, millions of peasants hoarded surplus grain.</p>
+              <p class="prose-p" style="font-size: 14.6pt; line-height: 1.84; margin-bottom: 16px;">War disrupted the countryside, home to four-fifths of Russia’s population. Between 1915 and early 1917, conscripting 15 million <strong>peasants</strong> and requisitioning over two million horses stripped villages of farm labour. Growing discontent <strong>among peasants</strong> sharpened as casualty lists lengthened.</p>
+<p class="prose-p" style="font-size: 14.6pt; line-height: 1.84; margin-bottom: 0px;">Economic chaos broke the food trade between countryside and towns. Printing paper money caused prices to treble by early 1917, making manufactured goods unaffordable. Rather than trade harvests for worthless paper roubles, millions of peasants hoarded surplus grain.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> Why did peasant discontent grow between 1915 and 1917?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>2.</strong> Why did peasant discontent grow between 1915 and 1917?</div>
           </div>
       </div>
     </div>
+
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 5 (PART II)</span><span class="bridge-text">Stage 3: Economic Crisis and Town Worker Strikes · Stage 4: The Tsar as Commander-in-Chief · Stage 5: Alexandra, Rasputin, and Royal Isolation</span></div>
 
     <footer class="ftr">
       <span>The History Revision Hub · Enquiry 01: Growth of Opposition to the Tsar in Early 1917</span>
@@ -1396,48 +1430,48 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 15.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">Economic Crisis and Town Worker Strikes</span>
+              <span class="block-title" style="font-size: 10.23pt;">Economic Crisis and Town Worker Strikes</span>
               <span class="block-date">1915–FEB 1917</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Across Petrograd and Moscow, wartime crowding stretched housing and food supplies to breaking point. Munitions growth brought tens of thousands of new <strong>town workers</strong> into slums where families shared freezing rooms. Meanwhile, army priority clogged single-track railways, cutting Petrograd’s daily coal and flour deliveries almost in half.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">The <strong>economic</strong> and <strong>social effects</strong> were severe. While living costs rose 300 per cent between 1914 and 1917, industrial wages rose far more slowly, slashing real buying power. Exhausted mothers stood in queues before dawn at minus twenty degrees only to hear bakeries had run dry, driving 145,000 workers out on strike in January 1917.</p>
+              <p class="prose-p" style="font-size: 13.3pt; line-height: 1.71; margin-bottom: 9.4px;">Across Petrograd and Moscow, wartime crowding stretched housing and food supplies to breaking point. Munitions growth brought tens of thousands of new <strong>town workers</strong> into slums where families shared freezing rooms. Meanwhile, army priority clogged single-track railways, cutting Petrograd’s daily coal and flour deliveries almost in half.</p>
+<p class="prose-p" style="font-size: 13.3pt; line-height: 1.71; margin-bottom: 0px;">The <strong>economic</strong> and <strong>social effects</strong> were severe. While living costs rose 300 per cent between 1914 and 1917, industrial wages rose far more slowly, slashing real buying power. Exhausted mothers stood in queues before dawn at minus twenty degrees only to hear bakeries had run dry, driving 145,000 workers out on strike in January 1917.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> What social and economic effects hit town workers in early 1917?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.91pt;"><strong>3.</strong> What social and economic effects hit town workers in early 1917?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 15.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">The Tsar as Commander-in-Chief</span>
+              <span class="block-title" style="font-size: 10.23pt;">The Tsar as Commander-in-Chief</span>
               <span class="block-date">AUG 1915–1916</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">In August 1915, against unanimous advice from cabinet ministers, <strong>Tsar Nicholas II</strong> dismissed Grand Duke Nikolai and named himself <strong>commander-in-chief</strong> at Mogilev headquarters. Nicholas lacked military training, yet believed a Romanov ruler must stand beside his soldiers during Russia’s darkest trial.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">The <strong>political effects</strong> were immediate and fatal. Previously, anger fell upon incompetent generals and corrupt officials rather than the throne. Now every casualty list and retreat damaged Nicholas directly, while his physical absence left Petrograd’s daily government adrift.</p>
+              <p class="prose-p" style="font-size: 13.3pt; line-height: 1.71; margin-bottom: 9.4px;">In August 1915, against unanimous advice from cabinet ministers, <strong>Tsar Nicholas II</strong> dismissed Grand Duke Nikolai and named himself <strong>commander-in-chief</strong> at Mogilev headquarters. Nicholas lacked military training, yet believed a Romanov ruler must stand beside his soldiers during Russia’s darkest trial.</p>
+<p class="prose-p" style="font-size: 13.3pt; line-height: 1.71; margin-bottom: 0px;">The <strong>political effects</strong> were immediate and fatal. Previously, anger fell upon incompetent generals and corrupt officials rather than the throne. Now every casualty list and retreat damaged Nicholas directly, while his physical absence left Petrograd’s daily government adrift.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> Why was taking command of the army in 1915 disastrous for Nicholas II?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.91pt;"><strong>4.</strong> Why was taking command of the army in 1915 disastrous for Nicholas II?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">Alexandra, Rasputin, and Royal Isolation</span>
+              <span class="block-title" style="font-size: 10.23pt;">Alexandra, Rasputin, and Royal Isolation</span>
               <span class="block-date">1915–DEC 1916</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">With Nicholas at Mogilev, German-born Tsarina Alexandra oversaw domestic affairs and leaned heavily on <strong>Rasputin</strong>, a Siberian mystic who eased her son Alexei’s painful haemophilia. Ordinary soldiers and nobles alike hated hearing rumours that a dirty, drunken peasant influenced cabinet appointments while Russians died fighting Germany.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">To save the dynasty, Prince Felix Yusupov and two nobles assassinated <strong>Rasputin</strong> in December 1916. Yet Nicholas still rejected <strong>State Duma</strong> calls for a responsible parliament, stubbornly defending complete autocracy even as bread queues froze outside palace gates.</p>
+              <p class="prose-p" style="font-size: 13.3pt; line-height: 1.71; margin-bottom: 9.4px;">With Nicholas at Mogilev, German-born Tsarina Alexandra oversaw domestic affairs and leaned heavily on <strong>Rasputin</strong>, a Siberian mystic who eased her son Alexei’s painful haemophilia. Ordinary soldiers and nobles alike hated hearing rumours that a dirty, drunken peasant influenced cabinet appointments while Russians died fighting Germany.</p>
+<p class="prose-p" style="font-size: 13.3pt; line-height: 1.71; margin-bottom: 0px;">To save the dynasty, Prince Felix Yusupov and two nobles assassinated <strong>Rasputin</strong> in December 1916. Yet Nicholas still rejected <strong>State Duma</strong> calls for a responsible parliament, stubbornly defending complete autocracy even as bread queues froze outside palace gates.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> How did Alexandra and Rasputin destroy support for the monarchy?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.91pt;"><strong>5.</strong> How did Alexandra and Rasputin destroy support for the monarchy?</div>
           </div>
       </div>
     </div>
@@ -1498,37 +1532,39 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 18.7px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">Putilov Strikes and International Women’s Day</span>
+              <span class="block-title" style="font-size: 10.6pt;">Putilov Strikes and International Women’s Day</span>
               <span class="block-date">18–23 FEB 1917</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Bitterly cold winter snow gripped <strong>Petrograd in February 1917</strong>, freezing locomotives and starving city bakeries of flour. On 18 February, workers at the giant Putilov steelworks demanded higher wages; management locked out 30,000 employees on 22 February, pouring angry skilled craftsmen onto snowbound streets.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Next morning, 23 February (8 March in western calendars), city officials announced strict bread rationing. Furious women textile workers celebrating <strong>International Women’s Day</strong> marched out from the Vyborg district urging metalworkers to join them. By dusk, nearly 90,000 men and women marched toward the city centre chanting “Bread! Down with the war!”</p>
+              <p class="prose-p" style="font-size: 14.6pt; line-height: 1.84; margin-bottom: 16px;">Bitterly cold winter snow gripped <strong>Petrograd in February 1917</strong>, freezing locomotives and starving city bakeries of flour. On 18 February, workers at the giant Putilov steelworks demanded higher wages; management locked out 30,000 employees on 22 February, pouring angry skilled craftsmen onto snowbound streets.</p>
+<p class="prose-p" style="font-size: 14.6pt; line-height: 1.84; margin-bottom: 0px;">Next morning, 23 February (8 March in western calendars), city officials announced strict bread rationing. Furious women textile workers celebrating <strong>International Women’s Day</strong> marched out from the Vyborg district urging metalworkers to join them. By dusk, nearly 90,000 men and women marched toward the city centre chanting “Bread! Down with the war!”</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> How did immediate strikes ignite the February Revolution in Petrograd?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>1.</strong> How did immediate strikes ignite the February Revolution in Petrograd?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">General Strike Paralyses the Capital</span>
+              <span class="block-title" style="font-size: 10.6pt;">General Strike Paralyses the Capital</span>
               <span class="block-date">24–25 FEB 1917</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Across 24 and 25 February 1917, protests grew into a near-total <strong>general strike</strong> of over 200,000 workers. Trams froze mid-street, newspapers stopped printing, and red banners demanded "Down with the Tsar!". Even middle-class students and clerks marched across frozen Neva bridges past police cordons.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Crucially, traditional Tsarist policing began faltering. Cossack horsemen—normally feared for brutal whip charges—merely rode slowly past protesters and exchanged friendly winks. Yet 400 miles south at Mogilev, <strong>Tsar Nicholas II</strong> brushed off emergency warnings as street hooliganism.</p>
+              <p class="prose-p" style="font-size: 14.6pt; line-height: 1.84; margin-bottom: 16px;">Across 24 and 25 February 1917, protests grew into a near-total <strong>general strike</strong> of over 200,000 workers. Trams froze mid-street, newspapers stopped printing, and red banners demanded "Down with the Tsar!". Even middle-class students and clerks marched across frozen Neva bridges past police cordons.</p>
+<p class="prose-p" style="font-size: 14.6pt; line-height: 1.84; margin-bottom: 0px;">Crucially, traditional Tsarist policing began faltering. Cossack horsemen—normally feared for brutal whip charges—merely rode slowly past protesters and exchanged friendly winks. Yet 400 miles south at Mogilev, <strong>Tsar Nicholas II</strong> brushed off emergency warnings as street hooliganism.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> Why did street protests grow unstoppable on 24–25 February 1917?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>2.</strong> Why did street protests grow unstoppable on 24–25 February 1917?</div>
           </div>
       </div>
     </div>
+
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 7 (PART II)</span><span class="bridge-text">Stage 3: Fatal Orders and the Garrison Mutiny · Stage 4: The Tsar’s Absence and Twin Centres of Power · Stage 5: Abdication at Pskov and End of the Romanovs</span></div>
 
     <footer class="ftr">
       <span>The History Revision Hub · Enquiry 02: The February Revolution</span>
@@ -1552,48 +1588,48 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 14.4px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">Fatal Orders and the Garrison Mutiny</span>
+              <span class="block-title" style="font-size: 10.2pt;">Fatal Orders and the Garrison Mutiny</span>
               <span class="block-date">26–27 FEB 1917</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">On Saturday night, 25 February, Nicholas II telegraphed Petrograd commander General Khabalov ordering him to crush disorder by rifle fire the next day. On Sunday 26 February, training detachments opened fire along Nevsky Prospekt, killing roughly forty unarmed demonstrators and turning shock into cold fury.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">That night brought the decisive <strong>mutiny in the army</strong> inside the Petrograd Garrison. Sergeants in the Volynsky Regiment refused to shoot civilians; next morning they shot their officer and rallied other barracks. Within hours, 66,000—soon 170,000—mutinied and opened the Peter and Paul Fortress arsenals to workers.</p>
+              <p class="prose-p" style="font-size: 13.25pt; line-height: 1.67; margin-bottom: 8.3px;">On Saturday night, 25 February, Nicholas II telegraphed Petrograd commander General Khabalov ordering him to crush disorder by rifle fire the next day. On Sunday 26 February, training detachments opened fire along Nevsky Prospekt, killing roughly forty unarmed demonstrators and turning shock into cold fury.</p>
+<p class="prose-p" style="font-size: 13.25pt; line-height: 1.67; margin-bottom: 0px;">That night brought the decisive <strong>mutiny in the army</strong> inside the Petrograd Garrison. Sergeants in the Volynsky Regiment refused to shoot civilians; next morning they shot their officer and rallied other barracks. Within hours, 66,000—soon 170,000—mutinied and opened the Peter and Paul Fortress arsenals to workers.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> Why did the mutiny in the Petrograd Garrison decide the February Revolution?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.89pt;"><strong>3.</strong> Why did the mutiny in the Petrograd Garrison decide the February Revolution?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 14.4px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">The Tsar’s Absence and Twin Centres of Power</span>
+              <span class="block-title" style="font-size: 10.2pt;">The Tsar’s Absence and Twin Centres of Power</span>
               <span class="block-date">27–28 FEB 1917</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Throughout those crucial five days, the <strong>Tsar’s absence</strong> at Mogilev proved fatal to the monarchy. Relying on optimistic palace wires, Nicholas ordered the <strong>State Duma</strong> dissolved on 26 February. Twelve prominent deputies refused to go home, staying inside Petrograd’s Tauride Palace to form a temporary executive committee.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Simultaneously, factory workers and mutinous soldiers packed another wing of the same Tauride Palace, electing delegates to the revived <strong>Petrograd Soviet</strong>. Realising too late on 28 February that Khabalov’s command had collapsed, Nicholas boarded his imperial train toward Petrograd—only for loyal-turned-rebel railway workers to trap him 150 miles short.</p>
+              <p class="prose-p" style="font-size: 13.25pt; line-height: 1.67; margin-bottom: 8.3px;">Throughout those crucial five days, the <strong>Tsar’s absence</strong> at Mogilev proved fatal to the monarchy. Relying on optimistic palace wires, Nicholas ordered the <strong>State Duma</strong> dissolved on 26 February. Twelve prominent deputies refused to go home, staying inside Petrograd’s Tauride Palace to form a temporary executive committee.</p>
+<p class="prose-p" style="font-size: 13.25pt; line-height: 1.67; margin-bottom: 0px;">Simultaneously, factory workers and mutinous soldiers packed another wing of the same Tauride Palace, electing delegates to the revived <strong>Petrograd Soviet</strong>. Realising too late on 28 February that Khabalov’s command had collapsed, Nicholas boarded his imperial train toward Petrograd—only for loyal-turned-rebel railway workers to trap him 150 miles short.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> How did the Tsar’s absence help new authorities take over on 27 February?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.89pt;"><strong>4.</strong> How did the Tsar’s absence help new authorities take over on 27 February?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">Abdication at Pskov and End of the Romanovs</span>
+              <span class="block-title" style="font-size: 10.2pt;">Abdication at Pskov and End of the Romanovs</span>
               <span class="block-date">2–3 MAR 1917</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Shunted into a railway siding at <strong>Pskov</strong> on 1 March, Nicholas met General Ruzsky and read telegrams from all senior front-line commanders. To his quiet shock, every leading general agreed with visiting Duma envoys Guchkov and Shulgin: the army could no longer fight unless Nicholas gave up the crown.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">On 2 March 1917, inside his green-draped train carriage, Nicholas signed his <strong>abdication</strong>, passing the throne to his brother Grand Duke Mikhail rather than his fragile son Alexei. When Mikhail refused the crown next day without an elected assembly’s consent, three centuries of Romanov rule ended overnight.</p>
+              <p class="prose-p" style="font-size: 13.25pt; line-height: 1.67; margin-bottom: 8.3px;">Shunted into a railway siding at <strong>Pskov</strong> on 1 March, Nicholas met General Ruzsky and read telegrams from all senior front-line commanders. To his quiet shock, every leading general agreed with visiting Duma envoys Guchkov and Shulgin: the army could no longer fight unless Nicholas gave up the crown.</p>
+<p class="prose-p" style="font-size: 13.25pt; line-height: 1.67; margin-bottom: 0px;">On 2 March 1917, inside his green-draped train carriage, Nicholas signed his <strong>abdication</strong>, passing the throne to his brother Grand Duke Mikhail rather than his fragile son Alexei. When Mikhail refused the crown next day without an elected assembly’s consent, three centuries of Romanov rule ended overnight.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> Why did Nicholas II sign his abdication at Pskov on 2 March 1917?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.89pt;"><strong>5.</strong> Why did Nicholas II sign his abdication at Pskov on 2 March 1917?</div>
           </div>
       </div>
     </div>
@@ -1654,37 +1690,39 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 18.7px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">Establishment of the Provisional Government</span>
+              <span class="block-title" style="font-size: 10.6pt;">Establishment of the Provisional Government</span>
               <span class="block-date">2–3 MAR 1917</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Following Nicholas II’s abdication, twelve Duma deputies formed the <strong>Provisional Government</strong> on 2 March 1917—an establishment led by Prince Georgy Lvov alongside eloquent lawyer Alexander <strong>Kerensky</strong>. This establishment was meant as a temporary bridge until nationwide elections for a <strong>Constituent Assembly</strong>.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Initially, the cabinet passed popular liberal reforms: abolishing the Okhrana secret police, releasing political prisoners, granting free press and assembly, and ending religious discrimination. Yet those very freedoms allowed angry opponents to organise openly, while the ministers remained unelected landlords and industrialists out of touch with workers.</p>
+              <p class="prose-p" style="font-size: 14.6pt; line-height: 1.84; margin-bottom: 16px;">Following Nicholas II’s abdication, twelve Duma deputies formed the <strong>Provisional Government</strong> on 2 March 1917—an establishment led by Prince Georgy Lvov alongside eloquent lawyer Alexander <strong>Kerensky</strong>. This establishment was meant as a temporary bridge until nationwide elections for a <strong>Constituent Assembly</strong>.</p>
+<p class="prose-p" style="font-size: 14.6pt; line-height: 1.84; margin-bottom: 0px;">Initially, the cabinet passed popular liberal reforms: abolishing the Okhrana secret police, releasing political prisoners, granting free press and assembly, and ending religious discrimination. Yet those very freedoms allowed angry opponents to organise openly, while the ministers remained unelected landlords and industrialists out of touch with workers.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> What problems did the newly formed Provisional Government face in March 1917?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>1.</strong> What problems did the newly formed Provisional Government face in March 1917?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">Dual Control and Soviet Order Number 1</span>
+              <span class="block-title" style="font-size: 10.6pt;">Dual Control and Soviet Order Number 1</span>
               <span class="block-date">1 MAR–APR 1917</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">From day one, ministers did not rule alone: they operated in uneasy partnership with the <strong>Petrograd Soviet</strong>, an arrangement historians call <strong>Dual Control</strong>. Because workers and soldiers trusted elected Soviet deputies far more than privileged ministers, the Soviet held practical control over railways, postal offices, factories, and troops.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">On 1 March, the Soviet issued <strong>Soviet Order Number 1</strong>, which proved devastating to government authority. It instructed regiments to elect soldier committees to guard all weapons. Troops would obey Provisional Government orders only when approved by the Soviet, leaving Kerensky and Lvov with formal responsibility but zero real obedience.</p>
+              <p class="prose-p" style="font-size: 14.6pt; line-height: 1.84; margin-bottom: 16px;">From day one, ministers did not rule alone: they operated in uneasy partnership with the <strong>Petrograd Soviet</strong>, an arrangement historians call <strong>Dual Control</strong>. Because workers and soldiers trusted elected Soviet deputies far more than privileged ministers, the Soviet held practical control over railways, postal offices, factories, and troops.</p>
+<p class="prose-p" style="font-size: 14.6pt; line-height: 1.84; margin-bottom: 0px;">On 1 March, the Soviet issued <strong>Soviet Order Number 1</strong>, which proved devastating to government authority. It instructed regiments to elect soldier committees to guard all weapons. Troops would obey Provisional Government orders only when approved by the Soviet, leaving Kerensky and Lvov with formal responsibility but zero real obedience.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How did Dual Control and Soviet Order Number 1 weaken the government?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>2.</strong> How did Dual Control and Soviet Order Number 1 weaken the government?</div>
           </div>
       </div>
     </div>
+
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 9 (PART II)</span><span class="bridge-text">Stage 3: Weaknesses Over War and the Land Question · Stage 4: Kerensky and the Disastrous June Offensive · Stage 5: Significance of the Kornilov Revolt</span></div>
 
     <footer class="ftr">
       <span>The History Revision Hub · Enquiry 03: The Provisional Government, Dual Control &amp; Kornilov</span>
@@ -1708,48 +1746,48 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 14.2px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">Weaknesses Over War and the Land Question</span>
+              <span class="block-title" style="font-size: 10.18pt;">Weaknesses Over War and the Land Question</span>
               <span class="block-date">MAR–MAY 1917</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Fatal <strong>weaknesses and failures</strong> rapidly alienated ordinary Russians from the Provisional Government. Dependent on British and French financial loans, the cabinet insisted Russia must honour alliances and keep fighting Germany. When Foreign Minister Milyukov leaked his commitment to Allied victory in April, furious street protests forced his resignation.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Equally damaging was hesitation over land and food. Believing only an elected <strong>Constituent Assembly</strong> could legally transfer noble estates, ministers told peasants to wait. Yet war chaos stalled voting repeatedly, so impatient villagers seized estates and burned manor houses while urban bread shortages persisted.</p>
+              <p class="prose-p" style="font-size: 13.2pt; line-height: 1.66; margin-bottom: 8.2px;">Fatal <strong>weaknesses and failures</strong> rapidly alienated ordinary Russians from the Provisional Government. Dependent on British and French financial loans, the cabinet insisted Russia must honour alliances and keep fighting Germany. When Foreign Minister Milyukov leaked his commitment to Allied victory in April, furious street protests forced his resignation.</p>
+<p class="prose-p" style="font-size: 13.2pt; line-height: 1.66; margin-bottom: 0px;">Equally damaging was hesitation over land and food. Believing only an elected <strong>Constituent Assembly</strong> could legally transfer noble estates, ministers told peasants to wait. Yet war chaos stalled voting repeatedly, so impatient villagers seized estates and burned manor houses while urban bread shortages persisted.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> Why were the Provisional Government’s policies on war and land failures?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.87pt;"><strong>3.</strong> Why were the Provisional Government’s policies on war and land failures?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 14.2px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">Kerensky and the Disastrous June Offensive</span>
+              <span class="block-title" style="font-size: 10.18pt;">Kerensky and the Disastrous June Offensive</span>
               <span class="block-date">JUN–JUL 1917</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Seeking patriotic glory to silence critics, War Minister Alexander <strong>Kerensky</strong> toured front-line trenches in May 1917, delivering fiery speeches to persuade weary soldiers to attack once more. On 18 June, he launched a major offensive against Austro-Hungarian forces in Galicia, gambling everything on military triumph.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">After brief gains, German reinforcements smashed back through disintegrating Russian regiments. Around 400,000 Russian soldiers were killed, wounded, or captured while entire units shot officers and headed home. Elevated to Prime Minister in July, Kerensky now faced fury on both the left and conservative right.</p>
+              <p class="prose-p" style="font-size: 13.2pt; line-height: 1.66; margin-bottom: 8.2px;">Seeking patriotic glory to silence critics, War Minister Alexander <strong>Kerensky</strong> toured front-line trenches in May 1917, delivering fiery speeches to persuade weary soldiers to attack once more. On 18 June, he launched a major offensive against Austro-Hungarian forces in Galicia, gambling everything on military triumph.</p>
+<p class="prose-p" style="font-size: 13.2pt; line-height: 1.66; margin-bottom: 0px;">After brief gains, German reinforcements smashed back through disintegrating Russian regiments. Around 400,000 Russian soldiers were killed, wounded, or captured while entire units shot officers and headed home. Elevated to Prime Minister in July, Kerensky now faced fury on both the left and conservative right.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> How did Kerensky’s June Offensive wreck his reputation in summer 1917?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.87pt;"><strong>4.</strong> How did Kerensky’s June Offensive wreck his reputation in summer 1917?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">Significance of the Kornilov Revolt</span>
+              <span class="block-title" style="font-size: 10.18pt;">Significance of the Kornilov Revolt</span>
               <span class="block-date">AUG–SEP 1917</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">In July 1917, Kerensky appointed conservative General <strong>Lavr Kornilov</strong> as Commander-in-Chief to restore discipline. Fearing socialist anarchy, Kornilov ordered Cossack and Caucasian troops toward Petrograd on 27 August during the <strong>Kornilov Revolt</strong>. His clear goal was shutting the Petrograd Soviet and imposing military rule.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Panicking, Kerensky begged the Petrograd Soviet for protection, freed jailed Bolshevik leaders, and handed 40,000 rifles to Red Guard workers. Railwaymen blocked Kornilov’s trains and socialist agitators talked his soldiers out of fighting. The <strong>significance</strong> was immense: Kerensky looked weak and double-dealing, while the Bolsheviks emerged armed and heroic.</p>
+              <p class="prose-p" style="font-size: 13.2pt; line-height: 1.66; margin-bottom: 8.2px;">In July 1917, Kerensky appointed conservative General <strong>Lavr Kornilov</strong> as Commander-in-Chief to restore discipline. Fearing socialist anarchy, Kornilov ordered Cossack and Caucasian troops toward Petrograd on 27 August during the <strong>Kornilov Revolt</strong>. His clear goal was shutting the Petrograd Soviet and imposing military rule.</p>
+<p class="prose-p" style="font-size: 13.2pt; line-height: 1.66; margin-bottom: 0px;">Panicking, Kerensky begged the Petrograd Soviet for protection, freed jailed Bolshevik leaders, and handed 40,000 rifles to Red Guard workers. Railwaymen blocked Kornilov’s trains and socialist agitators talked his soldiers out of fighting. The <strong>significance</strong> was immense: Kerensky looked weak and double-dealing, while the Bolsheviks emerged armed and heroic.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> What was the significance of the Kornilov Revolt in August 1917?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.87pt;"><strong>5.</strong> What was the significance of the Kornilov Revolt in August 1917?</div>
           </div>
       </div>
     </div>
@@ -1810,37 +1848,39 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 17px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">Lenin’s Return and the April Theses</span>
+              <span class="block-title" style="font-size: 10.53pt;">Lenin’s Return and the April Theses</span>
               <span class="block-date">3–4 APR 1917</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">While the Bolshevik Party initially supported the Provisional Government cautiously, German officials gambled on sending exiled leader <strong>Vladimir Lenin</strong> home across Europe in a sealed train. Steaming into Petrograd’s Finland Station on 3 April 1917, <strong>Lenin’s return</strong> electrified waiting Red Guards and sailors beneath glaring searchlights.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Next day Lenin stunned even loyal Bolsheviks with his <strong>April Theses</strong>. He demanded an immediate halt to the First World War, land transfer to peasants, and zero cooperation with “capitalist” ministers. Two crystal-clear slogans—<strong>“Peace, Bread and Land”</strong> and <strong>“All Power to the Soviets”</strong>—soon drove surging growth in support for the <strong>Bolshevik Party</strong>.</p>
+              <p class="prose-p" style="font-size: 14.45pt; line-height: 1.79; margin-bottom: 15.5px;">While the Bolshevik Party initially supported the Provisional Government cautiously, German officials gambled on sending exiled leader <strong>Vladimir Lenin</strong> home across Europe in a sealed train. Steaming into Petrograd’s Finland Station on 3 April 1917, <strong>Lenin’s return</strong> electrified waiting Red Guards and sailors beneath glaring searchlights.</p>
+<p class="prose-p" style="font-size: 14.45pt; line-height: 1.79; margin-bottom: 0px;">Next day Lenin stunned even loyal Bolsheviks with his <strong>April Theses</strong>. He demanded an immediate halt to the First World War, land transfer to peasants, and zero cooperation with “capitalist” ministers. Two crystal-clear slogans—<strong>“Peace, Bread and Land”</strong> and <strong>“All Power to the Soviets”</strong>—soon drove surging growth in support for the <strong>Bolshevik Party</strong>.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> How did Lenin’s return and April Theses transform Bolshevik policy in April 1917?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.15pt;"><strong>1.</strong> How did Lenin’s return and April Theses transform Bolshevik policy in April 1917?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">The July Days Setback and Autumn Soviet Surge</span>
+              <span class="block-title" style="font-size: 10.53pt;">The July Days Setback and Autumn Soviet Surge</span>
               <span class="block-date">JUL–SEP 1917</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">After the failed June Offensive, 20,000 armed Kronstadt sailors, workers, and soldiers flooded Petrograd on 3–6 July 1917 demanding Soviet power. Lenin judged this <strong>“July Days”</strong> uprising premature and offered lukewarm backing. Loyal troops crushed the march, shut Pravda presses, arrested Leon Trotsky, and forced Lenin across the Finnish border.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Yet Provisional Government recovery proved brief. As inflation worsened and Kornilov’s August threat forced Kerensky to arm Red Guards, weary voters abandoned Mensheviks and Socialist Revolutionaries who backed continuing the war. By September, Bolshevik membership had soared tenfold and Bolsheviks held majorities in both the Petrograd and Moscow Soviets.</p>
+              <p class="prose-p" style="font-size: 14.45pt; line-height: 1.79; margin-bottom: 15.5px;">After the failed June Offensive, 20,000 armed Kronstadt sailors, workers, and soldiers flooded Petrograd on 3–6 July 1917 demanding Soviet power. Lenin judged this <strong>“July Days”</strong> uprising premature and offered lukewarm backing. Loyal troops crushed the march, shut Pravda presses, arrested Leon Trotsky, and forced Lenin across the Finnish border.</p>
+<p class="prose-p" style="font-size: 14.45pt; line-height: 1.79; margin-bottom: 0px;">Yet Provisional Government recovery proved brief. As inflation worsened and Kornilov’s August threat forced Kerensky to arm Red Guards, weary voters abandoned Mensheviks and Socialist Revolutionaries who backed continuing the war. By September, Bolshevik membership had soared tenfold and Bolsheviks held majorities in both the Petrograd and Moscow Soviets.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How did the Bolsheviks recover from the July Days by September 1917?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.15pt;"><strong>2.</strong> How did the Bolsheviks recover from the July Days by September 1917?</div>
           </div>
       </div>
     </div>
+
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 11 (PART II)</span><span class="bridge-text">Stage 3: Roles of Lenin and Trotsky Before the Coup · Stage 4: The Bolshevik Seizure of Power · Stage 5: Reasons for Bolshevik Victory in October</span></div>
 
     <footer class="ftr">
       <span>The History Revision Hub · Enquiry 04: Lenin’s Return &amp; the Bolshevik Seizure of Power</span>
@@ -1864,48 +1904,48 @@
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 13.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">Roles of Lenin and Trotsky Before the Coup</span>
+              <span class="block-title" style="font-size: 10.12pt;">Roles of Lenin and Trotsky Before the Coup</span>
               <span class="block-date">10–24 OCT 1917</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Understanding the <strong>roles of Trotsky and Lenin</strong> explains why October 1917 succeeded. Slipping back into Petrograd in disguise, <strong>Lenin</strong> badgered his hesitant Central Committee on 10 October into voting 10–2 for armed seizure. He rejected Zinoviev and Kamenev’s warnings and insisted on striking before the Soviet Congress opened.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">While Lenin supplied relentless political will, <strong>Leon Trotsky</strong> directed the practical takeover. Newly elected Chairman of the Petrograd Soviet, Trotsky formed the <strong>Military Revolutionary Committee (MRC)</strong> on 9 October, claiming to defend Petrograd from German troops. Instead, he used the MRC legally to win over garrison troops and deploy Red Guards.</p>
+              <p class="prose-p" style="font-size: 13.1pt; line-height: 1.65; margin-bottom: 8px;">Understanding the <strong>roles of Trotsky and Lenin</strong> explains why October 1917 succeeded. Slipping back into Petrograd in disguise, <strong>Lenin</strong> badgered his hesitant Central Committee on 10 October into voting 10–2 for armed seizure. He rejected Zinoviev and Kamenev’s warnings and insisted on striking before the Soviet Congress opened.</p>
+<p class="prose-p" style="font-size: 13.1pt; line-height: 1.65; margin-bottom: 0px;">While Lenin supplied relentless political will, <strong>Leon Trotsky</strong> directed the practical takeover. Newly elected Chairman of the Petrograd Soviet, Trotsky formed the <strong>Military Revolutionary Committee (MRC)</strong> on 9 October, claiming to defend Petrograd from German troops. Instead, he used the MRC legally to win over garrison troops and deploy Red Guards.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> What distinct roles did Lenin and Trotsky play in planning October 1917?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.83pt;"><strong>3.</strong> What distinct roles did Lenin and Trotsky play in planning October 1917?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 13.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">The Bolshevik Seizure of Power</span>
+              <span class="block-title" style="font-size: 10.12pt;">The Bolshevik Seizure of Power</span>
               <span class="block-date">24–25 OCT 1917</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">When Kerensky shut down Bolshevik presses on 24 October 1917, Trotsky seized the legal pretext to defend the Soviet. Throughout that night, calm Red Guards and Kronstadt sailors seized bridges, telephone exchanges, railways, and state banks. Meanwhile, Petrograd cafés, trams, and theatres stayed open normally.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">By dawn on 25 October, Kerensky fled in a borrowed American Embassy car seeking loyal troops. Only military cadets and the Women’s Death Battalion guarded ministers inside the sprawling Winter Palace. At 9:40 pm the cruiser <strong>Aurora</strong> fired a blank shell, and Red Guards entered to arrest the cabinet at 2:00 am.</p>
+              <p class="prose-p" style="font-size: 13.1pt; line-height: 1.65; margin-bottom: 8px;">When Kerensky shut down Bolshevik presses on 24 October 1917, Trotsky seized the legal pretext to defend the Soviet. Throughout that night, calm Red Guards and Kronstadt sailors seized bridges, telephone exchanges, railways, and state banks. Meanwhile, Petrograd cafés, trams, and theatres stayed open normally.</p>
+<p class="prose-p" style="font-size: 13.1pt; line-height: 1.65; margin-bottom: 0px;">By dawn on 25 October, Kerensky fled in a borrowed American Embassy car seeking loyal troops. Only military cadets and the Women’s Death Battalion guarded ministers inside the sprawling Winter Palace. At 9:40 pm the cruiser <strong>Aurora</strong> fired a blank shell, and Red Guards entered to arrest the cabinet at 2:00 am.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> How did the Bolsheviks carry out their seizure of power in October 1917?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.83pt;"><strong>4.</strong> How did the Bolsheviks carry out their seizure of power in October 1917?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">Reasons for Bolshevik Victory in October</span>
+              <span class="block-title" style="font-size: 10.12pt;">Reasons for Bolshevik Victory in October</span>
               <span class="block-date">25–26 OCT 1917</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Multiple <strong>reasons for their success</strong> converged inside Smolny Institute on 25 October 1917. First, the Provisional Government possessed almost no loyal troops willing to fight for it after the Kornilov crisis. Second, Bolshevik slogans met immediate mass demands for land and peace far more crisply than rival coalition speeches.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Third, Lenin’s timing and Trotsky’s Military Revolutionary Committee struck before opposition groups could unite. Outraged Mensheviks and moderate Socialist Revolutionaries walked out of the Second All-Russian Congress of Soviets in protest. Trotsky jeered they belonged in the “dustbin of history”—handing Lenin clear Soviet backing to announce a Bolshevik government.</p>
+              <p class="prose-p" style="font-size: 13.1pt; line-height: 1.65; margin-bottom: 8px;">Multiple <strong>reasons for their success</strong> converged inside Smolny Institute on 25 October 1917. First, the Provisional Government possessed almost no loyal troops willing to fight for it after the Kornilov crisis. Second, Bolshevik slogans met immediate mass demands for land and peace far more crisply than rival coalition speeches.</p>
+<p class="prose-p" style="font-size: 13.1pt; line-height: 1.65; margin-bottom: 0px;">Third, Lenin’s timing and Trotsky’s Military Revolutionary Committee struck before opposition groups could unite. Outraged Mensheviks and moderate Socialist Revolutionaries walked out of the Second All-Russian Congress of Soviets in protest. Trotsky jeered they belonged in the “dustbin of history”—handing Lenin clear Soviet backing to announce a Bolshevik government.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> What were the main reasons for the Bolsheviks’ success in October 1917?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.83pt;"><strong>5.</strong> What were the main reasons for the Bolsheviks’ success in October 1917?</div>
           </div>
       </div>
     </div>
@@ -1934,45 +1974,45 @@
         <b>Classroom &amp; Homework Retrieval Protocol:</b> Test your partner aloud or write full-sentence answers in your exercise book using the page references shown. Zero answers are printed so this classroom textbook remains reusable all year.
       </div>
 
-      <div class="quiz-grid " style="gap: 11.7px;">
+      <div class="quiz-grid " style="gap: 11.2px;">
         
-        <div class="quiz-card" style="padding: 12.6px 12px;">
+        <div class="quiz-card" style="padding: 12.1px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.92pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: Growth of Opposition to the Tsar in Early 1917</span>
+            <span class="quiz-card-tt" style="font-size: 9.82pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: Growth of Opposition to the Tsar in Early 1917</span>
             <span class="quiz-card-loc">pp. 4–5</span>
           </div>
-          <ol class="quiz-ol" start="1" style="font-size: 12pt; line-height: 1.53;">
-            <li style="margin-bottom: 5.8px;">Which two 1914 battles inflicted early catastrophic defeats on Russian forces?</li><li style="margin-bottom: 5.8px;">Roughly how many Russian soldiers were killed, wounded, or captured by late 1916?</li><li style="margin-bottom: 5.8px;">What vital front-line equipment did Russian infantry often share in 1915–16?</li><li style="margin-bottom: 5.8px;">Which 1916 Russian offensive brought brief gains before fresh setbacks broke morale?</li><li style="margin-bottom: 0px;">Approximately how many peasant men were conscripted into the army during WWI?</li>
+          <ol class="quiz-ol" start="1" style="font-size: 11.75pt; line-height: 1.51;">
+            <li style="margin-bottom: 5.5px;">Which two 1914 battles inflicted early catastrophic defeats on Russian forces?</li><li style="margin-bottom: 5.5px;">Roughly how many Russian soldiers were killed, wounded, or captured by late 1916?</li><li style="margin-bottom: 5.5px;">What vital front-line equipment did Russian infantry often share in 1915–16?</li><li style="margin-bottom: 5.5px;">Which 1916 Russian offensive brought brief gains before fresh setbacks broke morale?</li><li style="margin-bottom: 0px;">Approximately how many peasant men were conscripted into the army during WWI?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 12.6px 12px;">
+        <div class="quiz-card" style="padding: 12.1px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.92pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: The February Revolution</span>
+            <span class="quiz-card-tt" style="font-size: 9.82pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: The February Revolution</span>
             <span class="quiz-card-loc">pp. 6–7</span>
           </div>
-          <ol class="quiz-ol" start="6" style="font-size: 12pt; line-height: 1.53;">
-            <li style="margin-bottom: 5.8px;">Which giant Petrograd metalworks locked out 30,000 workers on 22 February 1917?</li><li style="margin-bottom: 5.8px;">What event brought tens of thousands of women textile workers onto Petrograd streets on 23 February?</li><li style="margin-bottom: 5.8px;">Roughly how many Petrograd workers were striking by the end of 23 February 1917?</li><li style="margin-bottom: 5.8px;">What immediate rumour helped drive housewives out onto Vyborg streets on 23 February?</li><li style="margin-bottom: 0px;">How many workers joined Petrograd’s city-wide general strike by 25 February 1917?</li>
+          <ol class="quiz-ol" start="6" style="font-size: 11.75pt; line-height: 1.51;">
+            <li style="margin-bottom: 5.5px;">Which giant Petrograd metalworks locked out 30,000 workers on 22 February 1917?</li><li style="margin-bottom: 5.5px;">What event brought tens of thousands of women textile workers onto Petrograd streets on 23 February?</li><li style="margin-bottom: 5.5px;">How did economic grievances in February 1917 escalate rapidly into an open political strike against Nicholas II?</li><li style="margin-bottom: 5.5px;">What immediate rumour helped drive housewives out onto Vyborg streets on 23 February?</li><li style="margin-bottom: 0px;">How many workers joined Petrograd’s city-wide general strike by 25 February 1917?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 12.6px 12px;">
+        <div class="quiz-card" style="padding: 12.1px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.92pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: The Provisional Government, Dual Control &amp; Kornilov</span>
+            <span class="quiz-card-tt" style="font-size: 9.82pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: The Provisional Government, Dual Control &amp; Kornilov</span>
             <span class="quiz-card-loc">pp. 8–9</span>
           </div>
-          <ol class="quiz-ol" start="11" style="font-size: 12pt; line-height: 1.53;">
-            <li style="margin-bottom: 5.8px;">Who served as the first Prime Minister of the Provisional Government in March 1917?</li><li style="margin-bottom: 5.8px;">Why did the Provisional Government lack popular legitimacy in spring 1917?</li><li style="margin-bottom: 5.8px;">Which body was the Provisional Government waiting to elect before passing permanent laws?</li><li style="margin-bottom: 5.8px;">Which liberal freedoms did the Provisional Government introduce in March 1917?</li><li style="margin-bottom: 0px;">What did historians call the split authority between the Provisional Government and Petrograd Soviet?</li>
+          <ol class="quiz-ol" start="11" style="font-size: 11.75pt; line-height: 1.51;">
+            <li style="margin-bottom: 5.5px;">Who served as the first Prime Minister of the Provisional Government in March 1917?</li><li style="margin-bottom: 5.5px;">Why did the Provisional Government lack popular legitimacy in spring 1917?</li><li style="margin-bottom: 5.5px;">Which body was the Provisional Government waiting to elect before passing permanent laws?</li><li style="margin-bottom: 5.5px;">Which liberal freedoms did the Provisional Government introduce in March 1917?</li><li style="margin-bottom: 0px;">What did historians call the split authority between the Provisional Government and Petrograd Soviet?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 12.6px 12px;">
+        <div class="quiz-card" style="padding: 12.1px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.92pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: Lenin’s Return &amp; the Bolshevik Seizure of Power</span>
+            <span class="quiz-card-tt" style="font-size: 9.82pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: Lenin’s Return &amp; the Bolshevik Seizure of Power</span>
             <span class="quiz-card-loc">pp. 10–11</span>
           </div>
-          <ol class="quiz-ol" start="16" style="font-size: 12pt; line-height: 1.53;">
-            <li style="margin-bottom: 5.8px;">Who transported Vladimir Lenin back across Europe from Switzerland in April 1917?</li><li style="margin-bottom: 5.8px;">At which Petrograd railway terminal did Lenin deliver his first speech on 3 April 1917?</li><li style="margin-bottom: 5.8px;">What were the two most famous slogans from Lenin’s April Theses?</li><li style="margin-bottom: 5.8px;">What position did the April Theses take toward the Provisional Government?</li><li style="margin-bottom: 0px;">Why did the chaotic July Days demonstrations end in a setback for the Bolsheviks?</li>
+          <ol class="quiz-ol" start="16" style="font-size: 11.75pt; line-height: 1.51;">
+            <li style="margin-bottom: 5.5px;">Who transported Vladimir Lenin back across Europe from Switzerland in April 1917?</li><li style="margin-bottom: 5.5px;">At which Petrograd railway terminal did Lenin deliver his first speech on 3 April 1917?</li><li style="margin-bottom: 5.5px;">What were the two most famous slogans from Lenin’s April Theses?</li><li style="margin-bottom: 5.5px;">What position did the April Theses take toward the Provisional Government?</li><li style="margin-bottom: 0px;">Why did the chaotic July Days demonstrations end in a setback for the Bolsheviks?</li>
           </ol>
         </div>
       </div>

@@ -522,7 +522,7 @@ function renderSinglePageLessonHtml(cfg, lesson, lIdx, pageNum, totalPages, isKs
       return `
         <div class="block-section">
           <div class="block-hdr">
-            <span class="stage-pill">STAGE ${bIdx + 1}</span>
+            <span class="stage-pill">${isKs2 ? `STAGE ${bIdx + 1}` : `[${lIdx + 1}.${bIdx + 1}] STAGE ${bIdx + 1}`}</span>
             <span class="block-title">${esc(bTitle)}</span>
             ${bDate ? `<span class="block-date">${esc(bDate)}</span>` : ''}
           </div>
@@ -628,7 +628,7 @@ function renderTwoPageSpreadLessonHtml(cfg, lesson, lIdx, versoPageNum, totalPag
         return `
           <div class="block-section spread-block">
             <div class="block-hdr">
-              <span class="stage-pill">STAGE ${bIdx + 1}</span>
+              <span class="stage-pill">[${lIdx + 1}.${bIdx + 1}] STAGE ${bIdx + 1}</span>
               <span class="block-title">${esc(bTitle)}</span>
               ${bDate ? `<span class="block-date">${esc(bDate)}</span>` : ''}
             </div>
@@ -642,6 +642,10 @@ function renderTwoPageSpreadLessonHtml(cfg, lesson, lIdx, versoPageNum, totalPag
       .join('\n');
 
   const rectoDate = deriveLessonPeriod('', wbStages.slice(2), lessonDate || cfg.period);
+
+  const versoBridgeTitles = rectoBlocks
+    .map((b, i) => `Stage ${versoBlocks.length + i + 1}: ${normalizeHeadingPunctuation(stripTrailingDate(b.title || b.heading || `Part ${i + 1}`))}`)
+    .join(' · ');
 
   return `
   <section class="page textbook-page page-lesson page-spread page-spread-verso" id="page-${versoPageNum}" data-page="${versoPageNum}">
@@ -678,6 +682,8 @@ function renderTwoPageSpreadLessonHtml(cfg, lesson, lIdx, versoPageNum, totalPag
         ${renderBlockSlice(versoBlocks, 0)}
       </div>
     </div>
+
+    ${versoBridgeTitles ? `<div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE ${rectoPageNum} (PART II)</span><span class="bridge-text">${esc(versoBridgeTitles)}</span></div>` : ''}
 
     <footer class="ftr">
       <span>The History Revision Hub · Enquiry ${numStr}: ${esc(dispTitle)}</span>
@@ -720,7 +726,9 @@ async function buildUnitHtml(cfg) {
   }
   const unitData = JSON.parse(fs.readFileSync(dataPath, 'utf8'));
   const allLessons = Array.isArray(unitData.lessons) ? unitData.lessons : [];
-  const filteredLessons = allLessons.filter((l) => !/assessment|masterclass/i.test(l.title || ''));
+  const filteredLessons = cfg.includeAssessmentLessons
+    ? allLessons
+    : allLessons.filter((l) => !/assessment|masterclass/i.test(l.title || ''));
   const lessons = Array.isArray(cfg.lessonIndices)
     ? cfg.lessonIndices.map((idx) => filteredLessons[idx]).filter(Boolean)
     : filteredLessons;
@@ -729,6 +737,7 @@ async function buildUnitHtml(cfg) {
   const isKs2 = tmpl === '16p_ks2';
   const isSpreads =
     tmpl === '16p_spreads' ||
+    tmpl === '20p_7spreads' ||
     tmpl === '16p_5spreads' ||
     tmpl === '12p_4spreads' ||
     tmpl === '12p_3spreads';
@@ -738,7 +747,9 @@ async function buildUnitHtml(cfg) {
       ? 8
       : tmpl === '12p_extended' || tmpl === '12p_4spreads' || tmpl === '12p_3spreads'
         ? 12
-        : 16;
+        : tmpl === '20p_7spreads'
+          ? 20
+          : 16;
 
   const heroUri = await encodeHeroImage(cfg.heroImage);
   const triptychPanels = Array.isArray(cfg.heroTriptych)
@@ -1166,6 +1177,36 @@ async function buildUnitHtml(cfg) {
       twoColCards: true,
     });
     bodyAndBackHtml = `${spreadPgs}\n${quizPg}`;
+  } else if (tmpl === '20p_7spreads') {
+    const spreadPgs = lessons
+      .map((l, i) => renderTwoPageSpreadLessonHtml(cfg, l, i, 4 + i * 2, totalPages))
+      .join('\n');
+    const vocabPg = renderKs2VocabPageHtml(cfg, lessons, 18, totalPages, false);
+    const quizPg1 = renderQuizPageHtml({
+      cfg,
+      lessonSlice: lessons.slice(0, 4),
+      startLessonIdx: 0,
+      startQuestionNum: 1,
+      pageNum: 19,
+      totalPages,
+      totalQuestionsLabel: '35',
+      subTitleLabel: 'Master Knowledge Retrieval Quiz · Part I (Questions 1–20)',
+      pageLocatorFn: spreadLoc,
+      twoColCards: true,
+    });
+    const quizPg2 = renderQuizPageHtml({
+      cfg,
+      lessonSlice: lessons.slice(4),
+      startLessonIdx: 4,
+      startQuestionNum: 21,
+      pageNum: 20,
+      totalPages,
+      totalQuestionsLabel: '35',
+      subTitleLabel: 'Master Knowledge Retrieval Quiz · Part II (Questions 21–35)',
+      pageLocatorFn: spreadLoc,
+      twoColCards: true,
+    });
+    bodyAndBackHtml = `${spreadPgs}\n${vocabPg}\n${quizPg1}\n${quizPg2}`;
   } else if (tmpl === '16p_ks2') {
     const lessonPgs = lessons
       .map((l, i) => renderSinglePageLessonHtml(cfg, l, i, i + 3, totalPages, true))
@@ -1902,6 +1943,38 @@ async function buildUnitHtml(cfg) {
     .page-lesson-ks2 .block-prose .prose-p { text-align: left; hyphens: none; }
     .block-prose .prose-p:last-child { margin-bottom: 0; break-after: avoid; page-break-after: avoid; }
     .block-prose strong { font-weight: 700; color: #0b1324; }
+    .verso-bridge {
+      margin-top: auto;
+      padding: 5px 10px;
+      background: #f8fafc;
+      border: 1px solid rgba(15, 23, 42, 0.14);
+      border-left: 3px solid var(--navy, #0f172a);
+      border-radius: 3px;
+      font-family: 'Inter', sans-serif;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 28px;
+    }
+    .verso-bridge .bridge-pill {
+      font-size: 6.8pt;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: #ffffff;
+      background: var(--navy, #0f172a);
+      padding: 2px 6px;
+      border-radius: 2px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .verso-bridge .bridge-text {
+      font-size: 7.4pt;
+      font-weight: 600;
+      color: var(--muted, #334155);
+      line-height: 1.25;
+      overflow: hidden;
+    }
 
     /* ================= REFERENCE DOSSIER & VOCAB PAGES ================= */
     .ref-sec-label {
@@ -2208,83 +2281,252 @@ async function calibrateAndAuditInBrowser(page) {
     }
 
     // 1. Calibrate Lesson Pages (Single-page KS3, Single-column KS2, and Two-page Spreads)
+    const measureLeafBottom = (root) => {
+      let maxB = 0;
+      const leaves = root.querySelectorAll('p, h2, h3, h4, .block-hdr, .block-header, .spread-stage-q, .block-workbook-question, li');
+      for (const el of leaves) {
+        for (const r of el.getClientRects()) {
+          if (r.width > 0 && r.height > 0 && r.bottom > maxB) maxB = r.bottom;
+        }
+      }
+      if (maxB === 0) {
+        for (const el of root.children) {
+          const b = el.getBoundingClientRect().bottom;
+          if (b > maxB) maxB = b;
+        }
+      }
+      return maxB;
+    };
+
     document.querySelectorAll('.page-lesson').forEach((pg) => {
       const isKs2 = pg.classList.contains('page-lesson-ks2');
       const isSpread = pg.classList.contains('page-spread');
       const ftr = pg.querySelector('.ftr');
+      const bridge = pg.querySelector('.verso-bridge');
       const cols = pg.querySelector('.prose-columns, .prose-single-wide');
       const paras = Array.from(pg.querySelectorAll('.block-prose .prose-p'));
       const secs = Array.from(pg.querySelectorAll('.block-section'));
+      const hdrTitles = Array.from(pg.querySelectorAll('.block-hdr .block-title'));
+      const stageQs = Array.from(pg.querySelectorAll('.spread-stage-q'));
       if (!ftr || !cols || !paras.length) return;
 
+      cols.style.paddingLeft = '';
+      cols.style.paddingRight = '';
+      cols.style.paddingTop = '';
+      cols.style.columnGap = '';
+
       const isSpreadPart1 = isSpread && secs.length <= 2;
-      const minPt = isSpread ? 11.0 : isKs2 ? 11.0 : 9.4;
-      const maxPt = isSpreadPart1 ? 14.2 : isSpread ? 13.0 : isKs2 ? 13.4 : 12.1;
+      const minPt = isSpread ? 10.6 : isKs2 ? 10.8 : 9.2;
+      const maxPt = isSpreadPart1 ? 14.6 : isSpread ? 14.0 : isKs2 ? 13.8 : 12.6;
 
-      let chosen = null;
-      for (let pt = minPt; pt <= maxPt; pt += 0.05) {
-        const t = (pt - minPt) / Math.max(0.5, maxPt - minPt);
-        const lh = (
-          isSpreadPart1
-            ? 1.42 + t * 0.36
-            : isSpread
-              ? 1.38 + t * 0.24
-              : (isKs2 ? 1.52 : 1.35) + t * 0.20
-        ).toFixed(2);
-        const secMb = ((isKs2 ? 7.5 : 3.5) + t * (isSpread ? 10.0 : 6.0)).toFixed(1);
-        const pMb = (2.5 + t * (isSpreadPart1 ? 10.5 : 4.5)).toFixed(1);
-
+      const applyState = (st) => {
         paras.forEach((p) => {
-          p.style.fontSize = pt.toFixed(2) + 'pt';
-          p.style.lineHeight = lh;
-          p.style.marginBottom = p.nextElementSibling ? pMb + 'px' : '0px';
+          p.style.fontSize = st.pt.toFixed(2) + 'pt';
+          p.style.lineHeight = st.lh.toFixed(2);
+          p.style.marginBottom = p.nextElementSibling ? st.pMb.toFixed(1) + 'px' : '0px';
         });
         secs.forEach((s) => {
-          s.style.marginBottom = s.nextElementSibling ? secMb + 'px' : '0px';
+          s.style.marginBottom = s.nextElementSibling ? st.secMb.toFixed(1) + 'px' : '0px';
         });
+        if (isSpread && st.hdrFs) {
+          hdrTitles.forEach((el) => { el.style.fontSize = st.hdrFs.toFixed(2) + 'pt'; });
+        }
+        if (isSpread && st.qFs) {
+          stageQs.forEach((el) => { el.style.fontSize = st.qFs.toFixed(2) + 'pt'; });
+        }
+        cols.style.paddingLeft = st.padX ? st.padX.toFixed(2) + 'mm' : '';
+        cols.style.paddingRight = st.padX ? st.padX.toFixed(2) + 'mm' : '';
+        cols.style.paddingTop = st.padTop ? st.padTop.toFixed(1) + 'px' : '';
+        if (isSpread && st.colGap) cols.style.columnGap = st.colGap.toFixed(2) + 'mm';
+      };
 
-        const ftrTop = ftr.getBoundingClientRect().top;
-        const childBottom = Math.max(
-          cols.getBoundingClientRect().bottom,
-          ...Array.from(cols.querySelectorAll('p, .block-hdr, .spread-stage-q')).map((el) => el.getBoundingClientRect().bottom)
-        );
-        const clearance = ftrTop - childBottom;
+      const measureState = () => {
+        const limitTop = bridge ? bridge.getBoundingClientRect().top : ftr.getBoundingClientRect().top;
+        const leafBottom = measureLeafBottom(cols);
+        const clearance = limitTop - leafBottom;
         const pageOverflow = pg.scrollHeight - pg.clientHeight;
         const horizOverflow = cols.scrollWidth - cols.clientWidth;
+        return { clearance, pageOverflow, horizOverflow };
+      };
 
-        if (pageOverflow <= 1 && horizOverflow <= 2 && clearance >= 22) {
-          chosen = { pt, lh, secMb, pMb, clearance: Math.round(clearance) };
+      let chosen = null;
+      for (let pt = minPt; pt <= maxPt + 0.001; pt += 0.05) {
+        const t = (pt - minPt) / Math.max(0.5, maxPt - minPt);
+        const lh = isSpreadPart1
+          ? 1.44 + t * 0.36
+          : isSpread
+            ? 1.40 + t * 0.34
+            : (isKs2 ? 1.52 : 1.36) + t * 0.24;
+        const secMb = (isKs2 ? 7.5 : 3.5) + t * (isSpread ? 14.0 : 8.0);
+        const pMb = 2.5 + t * (isSpreadPart1 ? 13.5 : 7.5);
+        const hdrFs = 8.8 + t * 1.8;
+        const qFs = 7.8 + t * 1.4;
+        const st = { pt, lh, secMb, pMb, hdrFs, qFs, padX: 0, padTop: 0, colGap: isSpread ? 8.0 : 0 };
+
+        applyState(st);
+        const { clearance, pageOverflow, horizOverflow } = measureState();
+
+        if (pageOverflow <= 0.5 && horizOverflow <= 2 && clearance >= 14) {
+          chosen = st;
+        }
+      }
+
+      // Downward fallback if even minPt overflows (prevents ovf=1)
+      if (!chosen) {
+        for (let pt = minPt - 0.1; pt >= 8.4; pt -= 0.1) {
+          const t = Math.max(0, (pt - 8.4) / Math.max(0.5, minPt - 8.4));
+          const st = {
+            pt,
+            lh: 1.24 + t * 0.14,
+            secMb: 1.5 + t * 2.0,
+            pMb: 1.0 + t * 1.5,
+            hdrFs: 8.2 + t * 0.6,
+            qFs: 7.4 + t * 0.4,
+            padX: 0,
+            padTop: 0,
+            colGap: isSpread ? 8.0 : 0,
+          };
+          applyState(st);
+          const { clearance, pageOverflow, horizOverflow } = measureState();
+          if (pageOverflow <= 0.5 && horizOverflow <= 2 && clearance >= 8) {
+            chosen = st;
+            break;
+          }
         }
       }
 
       if (chosen) {
-        paras.forEach((p) => {
-          p.style.fontSize = chosen.pt.toFixed(2) + 'pt';
-          p.style.lineHeight = chosen.lh;
-          p.style.marginBottom = p.nextElementSibling ? chosen.pMb + 'px' : '0px';
-        });
-        secs.forEach((s) => {
-          s.style.marginBottom = s.nextElementSibling ? chosen.secMb + 'px' : '0px';
-        });
+        applyState(chosen);
+        // Micro-tuner Stage 1: expand line-height & block/para spacing if clearance > 28px
+        let cur = { ...chosen };
+        let step = 0;
+        while (step < 24) {
+          const m = measureState();
+          if (m.clearance <= 28 || m.pageOverflow > 0.5 || m.horizOverflow > 2) break;
+          const next = {
+            ...cur,
+            lh: Math.min(isSpread ? 1.88 : 1.72, cur.lh + 0.02),
+            secMb: Math.min(isSpread ? 24 : 16, cur.secMb + 0.6),
+            pMb: Math.min(isSpread ? 16 : 12, cur.pMb + 0.45),
+          };
+          if (next.lh === cur.lh && next.secMb === cur.secMb && next.pMb === cur.pMb) break;
+          applyState(next);
+          const nm = measureState();
+          if (nm.pageOverflow <= 0.5 && nm.horizOverflow <= 2 && nm.clearance >= 12) {
+            cur = next;
+          } else {
+            applyState(cur);
+            break;
+          }
+          step++;
+        }
+
+        // Micro-tuner Stage 2: Sparse-Page Editorial Measure (ONLY for spreads when clearance > 48px)
+        if (isSpread) {
+          step = 0;
+          while (step < 34) {
+            const m = measureState();
+            if (m.clearance <= 48 || m.pageOverflow > 0.5 || m.horizOverflow > 2) break;
+            const next = {
+              ...cur,
+              padX: Math.min(13.5, cur.padX + 0.45),
+              colGap: Math.min(15.0, (cur.colGap || 8.0) + 0.25),
+              padTop: Math.min(18.0, cur.padTop + 0.6),
+              lh: Math.min(1.96, cur.lh + 0.01),
+              pMb: Math.min(26.0, cur.pMb + 0.4),
+              secMb: Math.min(38.0, cur.secMb + 0.6),
+            };
+            if (
+              next.padX === cur.padX &&
+              next.colGap === cur.colGap &&
+              next.padTop === cur.padTop &&
+              next.lh === cur.lh &&
+              next.pMb === cur.pMb &&
+              next.secMb === cur.secMb
+            ) break;
+            applyState(next);
+            const nm = measureState();
+            if (nm.pageOverflow <= 0.5 && nm.horizOverflow <= 2 && nm.clearance >= 12) {
+              cur = next;
+            } else {
+              applyState(cur);
+              break;
+            }
+            step++;
+          }
+          // Stage 2b: Single-axis vertical settle (never triggers column line-reflow) if a wrap cliff left gap > 65px
+          for (let vStep = 0; vStep < 22; vStep++) {
+            const m = measureState();
+            if (m.clearance <= 65 || m.pageOverflow > 0.5 || m.horizOverflow > 2) break;
+            const next = {
+              ...cur,
+              padTop: Math.min(24.0, cur.padTop + 1.0),
+              secMb: Math.min(44.0, cur.secMb + 1.0),
+            };
+            if (next.padTop === cur.padTop && next.secMb === cur.secMb) break;
+            applyState(next);
+            const nm = measureState();
+            if (nm.pageOverflow <= 0.5 && nm.horizOverflow <= 2 && nm.clearance >= 12) {
+              cur = next;
+            } else {
+              // Try padTop alone if secMb caused a column jump
+              const nextPad = { ...cur, padTop: Math.min(24.0, cur.padTop + 1.0) };
+              if (nextPad.padTop === cur.padTop) { applyState(cur); break; }
+              applyState(nextPad);
+              const pm = measureState();
+              if (pm.pageOverflow <= 0.5 && pm.horizOverflow <= 2 && pm.clearance >= 12) {
+                cur = nextPad;
+              } else {
+                applyState(cur);
+                break;
+              }
+            }
+          }
+        }
       }
     });
 
-    // 2. Calibrate Page 2 Milestones
+    // 2. Calibrate Page 2 Milestones (bidirectional 0..36 scaler)
     const spinePg = document.querySelector('.page-spine');
     if (spinePg) {
       const ftr = spinePg.querySelector('.ftr');
       const list = spinePg.querySelector('.ms-list');
       const descs = Array.from(spinePg.querySelectorAll('.ms-desc'));
+      const titles = Array.from(spinePg.querySelectorAll('.ms-title'));
+      const dates = Array.from(spinePg.querySelectorAll('.ms-date'));
       const cards = Array.from(spinePg.querySelectorAll('.ms-card'));
-      let sz = 9.1;
-      while (
-        sz > 7.3 &&
-        (spinePg.scrollHeight > spinePg.clientHeight + 1 ||
-          list.getBoundingClientRect().bottom > ftr.getBoundingClientRect().top - 6)
-      ) {
-        sz -= 0.1;
-        descs.forEach((d) => { d.style.fontSize = sz.toFixed(1) + 'pt'; });
-        cards.forEach((c) => { c.style.padding = '4px 9px'; });
+      if (ftr && list && cards.length) {
+        const isFlexList = getComputedStyle(list).display.includes('flex') || getComputedStyle(list).display.includes('grid');
+        const applySpineStep = (step) => {
+          const t = step / 36;
+          const descSz = 7.2 + t * 3.4;
+          const titleSz = 7.8 + t * 3.2;
+          const dateSz = 6.8 + t * 2.2;
+          const padY = 3.2 + t * 6.8;
+          const padX = 8 + t * 4;
+          const gapPx = 3 + t * 9;
+          descs.forEach((d) => { d.style.fontSize = descSz.toFixed(2) + 'pt'; d.style.lineHeight = (1.28 + t * 0.24).toFixed(2); });
+          titles.forEach((el) => { el.style.fontSize = titleSz.toFixed(2) + 'pt'; });
+          dates.forEach((el) => { el.style.fontSize = dateSz.toFixed(2) + 'pt'; });
+          cards.forEach((c, idx) => {
+            c.style.padding = `${padY.toFixed(1)}px ${padX.toFixed(1)}px`;
+            if (!isFlexList) c.style.marginBottom = idx < cards.length - 1 ? gapPx.toFixed(1) + 'px' : '0px';
+          });
+          if (isFlexList) list.style.gap = gapPx.toFixed(1) + 'px';
+        };
+
+        let bestStep = 0;
+        for (let step = 0; step <= 36; step++) {
+          applySpineStep(step);
+          const lastCardBottom = cards[cards.length - 1].getBoundingClientRect().bottom;
+          const ftrTop = ftr.getBoundingClientRect().top;
+          if (spinePg.scrollHeight <= spinePg.clientHeight + 0.5 && lastCardBottom <= ftrTop - 10) {
+            bestStep = step;
+          } else {
+            break;
+          }
+        }
+        applySpineStep(bestStep);
       }
     }
 
@@ -2390,15 +2632,28 @@ async function calibrateAndAuditInBrowser(page) {
       const ragBoxes = pg.querySelectorAll('.rag-box').length;
       let clearance = 0;
       if (ftr) {
-        const contentEl =
-          pg.querySelector('.prose-columns, .prose-single-wide') ||
-          pg.querySelector('.ms-list') ||
-          pg.querySelector('.quiz-grid') ||
-          pg.querySelector('.vocab-grid') ||
-          pg.querySelector('.ref-terms-grid') ||
-          pg.querySelector('.cover-dir-wrap');
-        if (contentEl) {
-          clearance = Math.round(ftr.getBoundingClientRect().top - contentEl.getBoundingClientRect().bottom);
+        const bridge = pg.querySelector('.verso-bridge');
+        const limitTop = bridge ? bridge.getBoundingClientRect().top : ftr.getBoundingClientRect().top;
+        const proseEl = pg.querySelector('.prose-columns, .prose-single-wide');
+        if (proseEl) {
+          let maxB = 0;
+          const leaves = proseEl.querySelectorAll('p, h2, h3, h4, .block-hdr, .block-header, .spread-stage-q, .block-workbook-question, li');
+          for (const el of leaves) {
+            for (const r of el.getClientRects()) {
+              if (r.width > 0 && r.height > 0 && r.bottom > maxB) maxB = r.bottom;
+            }
+          }
+          clearance = maxB > 0 ? Math.round(limitTop - maxB) : Math.round(limitTop - proseEl.getBoundingClientRect().bottom);
+        } else {
+          const contentEl =
+            pg.querySelector('.ms-list') ||
+            pg.querySelector('.quiz-grid') ||
+            pg.querySelector('.vocab-grid') ||
+            pg.querySelector('.ref-terms-grid') ||
+            pg.querySelector('.cover-dir-wrap');
+          if (contentEl) {
+            clearance = Math.round(limitTop - contentEl.getBoundingClientRect().bottom);
+          }
         }
       }
       return {
