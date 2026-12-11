@@ -1,0 +1,2384 @@
+{
+  "unitId": "ks2_ww2",
+  "unitTitle": "KS2: World War II & The Home Front (1933–1945)",
+  "illustratedPdfUrl": "/pdfs/ks2_ww2_pupil_workbook.pdf",
+  "spinePdfUrl": "/pdfs/ks2_ww2_pupil_workbook_spine.pdf",
+  "lessons": {
+    "lesson_1": {
+      "lessonId": "lesson_1",
+      "lessonNum": 1,
+      "bookletSpread": "pp. 3–4",
+      "looseWorksheetPdfUrl": "/pdfs/ks2_ww2/lesson_01_outbreak_gasmasks_worksheet.pdf",
+      "illustrated": {
+        "tasks": [
+          {
+            "taskNum": 1,
+            "side": "Side 1",
+            "type": "source_detective_multi",
+            "badge": "Primary Evidence",
+            "title": "Source Detective • The Civilian Rubber Gas Mask",
+            "sourceCaption": "Source B (Artefact): 1939 British civilian black rubber gas mask with clear eyepiece window and green metal filter tin.",
+            "subQuestions": [
+              "Look at Source B. How did the rubber mask, eyepiece, and front filter tin protect a person during a gas alert?",
+              "Why was every child told to carry their mask inside a cardboard box on a string strap wherever they went (to school, the shops, and play)?"
+            ],
+            "prompt": "Look at Source B. How did the rubber mask, eyepiece, and front filter tin protect a person during a gas alert?",
+            "answerParts": [
+              {
+                "num": 1,
+                "label": "Rubber Mask, Eyepiece & Filter Tin",
+                "text": "The tight black rubber seal kept poisoned air out, the clear window let the wearer see, and chemicals inside the front green metal filter tin cleaned poisonous gas from the air breathed in."
+              },
+              {
+                "num": 2,
+                "label": "Cardboard Box & String Strap",
+                "text": "Carried over the shoulder everywhere (school, shops, and play) so nobody would be caught outdoors without protection if a gas rattle sounded, while protecting the rubber mask from tearing."
+              }
+            ],
+            "modelAnswer": "1) Rubber Mask, Eyepiece & Filter Tin: The tight black rubber seal kept poisoned air out, the clear window let the wearer see, and chemicals inside the front green metal filter tin cleaned poisonous gas from the air breathed in. 2) Cardboard Box & String Strap: Carried over the shoulder everywhere (school, shops, and play) so nobody would be caught outdoors without protection if a gas rattle sounded, while protecting the rubber mask from tearing."
+          },
+          {
+            "taskNum": 2,
+            "side": "Side 1",
+            "type": "timeline_3step",
+            "badge": "Chronology",
+            "title": "September 1939 Timeline • Britain Prepares",
+            "prompt": "Complete the 3-step chronological enquiry questions.",
+            "steps": [
+              {
+                "step": 1,
+                "badge": "STEP 1 • 1 SEPT 1939",
+                "title": "Invasion & Blackout",
+                "desc": "Germany invades Poland; Britain switches off streetlamps and covers windows at sunset.",
+                "prompt": "Why could even one chink of bedroom light be dangerous at night?"
+              },
+              {
+                "step": 2,
+                "badge": "STEP 2 • 3 SEPT 1939",
+                "title": "11:15am Radio Broadcast",
+                "desc": "Chamberlain announces war on BBC radio; minutes later a false-alarm siren wails.",
+                "prompt": "How might families listening around the wireless radio have felt?"
+              },
+              {
+                "step": 3,
+                "badge": "STEP 3 • AUTUMN 1939",
+                "title": "Daily Home Front Rules",
+                "desc": "38 million gas masks, taped windows, Identity Cards, and ARP wardens on patrol.",
+                "prompt": "Why did Britain prepare months before heavy bombing began?"
+              }
+            ],
+            "stepAnswers": [
+              {
+                "step": 1,
+                "title": "Invasion & Blackout",
+                "text": "Even one tiny chink of bedroom light could shine out in the dark and help enemy bomber pilots spot towns, factories, and streets below."
+              },
+              {
+                "step": 2,
+                "title": "11:15am Radio Broadcast",
+                "text": "Families felt worried and silent listening to Neville Chamberlain announce war, and many rushed down to cellars minutes later when the false-alarm siren wailed."
+              },
+              {
+                "step": 3,
+                "title": "Daily Home Front Rules",
+                "text": "Leaders remembered poison gas in the First World War and wanted everyone trained with gas masks, taped windows, Identity Cards, and ARP wardens before real raids started."
+              }
+            ],
+            "modelAnswer": "Step 1 (Invasion & Blackout): Even one tiny chink of bedroom light could shine out in the dark and help enemy bomber pilots spot towns, factories, and streets below. Step 2 (11:15am Radio Broadcast): Families felt worried and silent listening to Neville Chamberlain announce war, and many rushed down to cellars minutes later when the false-alarm siren wailed. Step 3 (Daily Home Front Rules): Leaders remembered poison gas in the First World War and wanted everyone trained with gas masks, taped windows, Identity Cards, and ARP wardens before real raids started."
+          },
+          {
+            "taskNum": 3,
+            "side": "Side 2",
+            "type": "visual_investigation",
+            "badge": "Visual Investigation",
+            "title": "Home Front Emergency Kit • Inspect & Explain",
+            "prompt": "Inspect and explain all four evidence clues.",
+            "ledgerItems": [
+              {
+                "title": "Cardboard Gas Mask Box & String Strap",
+                "prompt": "How did the box protect the rubber mask while keeping hands free?"
+              },
+              {
+                "title": "Anti-Dimming Stick (Eyepiece Soap)",
+                "prompt": "Why was this rubbed inside the clear eyepieces before wearing the mask?"
+              },
+              {
+                "title": "Criss-Cross Gummed Window Tape",
+                "prompt": "Why did families stick brown paper strips across glass window panes?"
+              },
+              {
+                "title": "National Identity Card",
+                "prompt": "Why did every adult and child carry an official Identity Card?"
+              }
+            ],
+            "introNote": "",
+            "answerParts": [
+              {
+                "num": 1,
+                "label": "Cardboard Box & String Strap",
+                "text": "Protected the rubber mask from knocks and rain while leaving both hands free."
+              },
+              {
+                "num": 2,
+                "label": "Anti-Dimming Stick",
+                "text": "Rubbed inside the eyepieces so warm breath would not mist up the clear window."
+              },
+              {
+                "num": 3,
+                "label": "Criss-Cross Window Tape",
+                "text": "Stopped glass panes shattering into sharp flying splinters during bomb blasts."
+              },
+              {
+                "num": 4,
+                "label": "National Identity Card",
+                "text": "Proved every citizen’s identity for rationing and helped reunite families separated in air raids."
+              }
+            ],
+            "modelAnswer": "1) Cardboard Box & String Strap: Protected the rubber mask from knocks and rain while leaving both hands free. 2) Anti-Dimming Stick: Rubbed inside the eyepieces so warm breath would not mist up the clear window. 3) Criss-Cross Window Tape: Stopped glass panes shattering into sharp flying splinters during bomb blasts. 4) National Identity Card: Proved every citizen’s identity for rationing and helped reunite families separated in air raids."
+          },
+          {
+            "taskNum": 4,
+            "side": "Side 2",
+            "type": "thinking_heads",
+            "badge": "Thinking Heads",
+            "title": "Thinking Heads • Two Historical Viewpoints",
+            "prompt": "Write from both historical viewpoints.",
+            "personas": [
+              {
+                "name": "10-Year-Old Schoolchild in a Gas Mask Drill",
+                "prompt": "What does the rubber mask smell and feel like in class, and how does practising together with classmates make you feel?"
+              },
+              {
+                "name": "ARP Warden Patrolling Dark Streets at Night",
+                "prompt": "Why is your job checking curtains and calling \"Put that light out!\" so important for your whole street?"
+              }
+            ],
+            "viewpoints": [
+              {
+                "name": "10-Year-Old Schoolchild",
+                "text": "Hot rubber smells strange and makes voices sound muffled, yet practising together with classmates and teachers makes air raid drills feel calmer."
+              },
+              {
+                "name": "ARP Warden",
+                "text": "Even one chink of bedroom light could guide night bombers towards the whole neighbourhood, so checking curtains protects every neighbour on the street."
+              }
+            ],
+            "modelAnswer": "10-Year-Old Schoolchild: \"Hot rubber smells strange and makes voices sound muffled, yet practising together with classmates and teachers makes air raid drills feel calmer.\" ARP Warden: \"Even one chink of bedroom light could guide night bombers towards the whole neighbourhood, so checking curtains protects every neighbour on the street.\""
+          },
+          {
+            "taskNum": 5,
+            "side": "Side 2",
+            "type": "big_question",
+            "badge": "Extended Writing • WAGOLL",
+            "title": "Historian Mission Challenge • Answering the Enquiry",
+            "prompt": "Why did ordinary British families carry cardboard boxes and tape their windows in September 1939?",
+            "starter": "In September 1939, ordinary British families carried cardboard boxes and taped their windows because...",
+            "wordBank": [
+              "38 million gas masks",
+              "Blackout curtains",
+              "criss-cross tape",
+              "Home Front"
+            ],
+            "modelAnswer": "In September 1939, British families carried cardboard gas mask boxes and blacked out their windows because the government feared enemy planes would drop poison gas and high-explosive bombs on towns and cities. Every citizen received one of 38 million rubber gas masks to carry on a shoulder string wherever they went. At sunset, strict Blackout curtains hid towns from bombers overhead, criss-cross brown paper tape stopped glass splintering indoors, and 1.4 million volunteer ARP wardens patrolled dark streets to keep the Home Front safe."
+          }
+        ]
+      },
+      "spine": {
+        "spreadLabel": "pp. 2–3",
+        "rectoPageLabel": "p. 3",
+        "tasks": [
+          {
+            "taskNum": 1,
+            "title": "Task 1: Home Front Detective",
+            "badge": "CAUSE & PROTECTION",
+            "question": "Explain how carrying a gas mask in a cardboard box and following Blackout rules helped protect British families in September 1939.",
+            "connectives": "First, families carried... • This protected them because... • After dark, people also... • As a result,...",
+            "keyTerms": [
+              "gas mask",
+              "filter tin",
+              "cardboard box",
+              "Blackout curtains",
+              "white stripes"
+            ],
+            "modelAnswer": "First, families carried rubber gas masks inside square cardboard boxes on shoulder strings so they could pull them on in seconds if enemy aircraft dropped poison gas. Toddlers even had red-and-blue \"Mickey Mouse\" masks so they looked less scary. After dark, people also followed Blackout rules by hanging thick black curtains and switching off streetlights so German night bombers could not spot cities below, while painted white stripes on kerbs and lampposts guided pedestrians safely through pitch-dark streets."
+          },
+          {
+            "taskNum": 2,
+            "title": "Task 2: Answer Today’s Big Enquiry Question",
+            "badge": "BIG ENQUIRY PARAGRAPH",
+            "question": "Why did British families carry gas masks and black out windows in 1939?",
+            "connectives": "In September 1939,... • One important reason was... • Furthermore, volunteers... • Overall, this meant...",
+            "keyTerms": [
+              "Neville Chamberlain",
+              "air raid siren",
+              "38 million gas masks",
+              "Blackout",
+              "ARP Warden"
+            ],
+            "modelAnswer": "In September 1939, British families carried gas masks and blacked out their windows because war had reached ordinary homes. After Prime Minister Neville Chamberlain announced war on 3 September 1939, an air raid siren sounded fifteen minutes later. Remembering poison gas from the First World War, the government handed out 38 million free gas masks for everyone to carry. Furthermore, strict Blackout curtains hid towns from German night bombers, while over 1.4 million volunteer ARP wardens patrolled darkened streets calling, \"Put that light out!\""
+          }
+        ]
+      }
+    },
+    "lesson_2": {
+      "lessonId": "lesson_2",
+      "lessonNum": 2,
+      "bookletSpread": "pp. 5–6",
+      "looseWorksheetPdfUrl": "/pdfs/ks2_ww2/lesson_02_evacuation_worksheet.pdf",
+      "illustrated": {
+        "tasks": [
+          {
+            "taskNum": 1,
+            "side": "Side 1",
+            "type": "source_detective_multi",
+            "badge": "Primary Evidence",
+            "title": "Luggage Label & Map Detective • Operation Pied Piper",
+            "sourceCaption": "Source B (Map): City danger zones (ports and factories) and safer countryside reception areas in 1939.",
+            "subQuestions": [
+              "Why did every evacuee wear a brown paper luggage label tied to their coat, and who helped guide school lines safely onto the trains?",
+              "Looking at Source B, why did trains take London children west to Devon, Cornwall, and Wales rather than south-east to Kent?"
+            ],
+            "prompt": "Why did every evacuee wear a brown paper luggage label tied to their coat, and who helped guide school lines safely onto the trains?",
+            "answerParts": [
+              {
+                "num": 1,
+                "label": "Brown Luggage Label & Helpers",
+                "text": "Every child wore a tied coat label showing their name, school, and destination so nobody got lost among 1.5 million travellers; schoolteachers, railway staff, police, and WVS volunteers guided lines onto the trains."
+              },
+              {
+                "num": 2,
+                "label": "Why West to Devon, Cornwall & Wales Instead of Kent",
+                "text": "Source B shows Kent lay right across the narrow English Channel near enemy bomber routes, whereas western countryside counties were far away from bomber airfields and crowded city docks."
+              }
+            ],
+            "modelAnswer": "1) Brown Luggage Label & Helpers: Every child wore a tied coat label showing their name, school, and destination so nobody got lost among 1.5 million travellers; schoolteachers, railway staff, police, and WVS volunteers guided lines onto the trains. 2) Why West to Devon, Cornwall & Wales Instead of Kent: Source B shows Kent lay right across the narrow English Channel near enemy bomber routes, whereas western countryside counties were far away from bomber airfields and crowded city docks."
+          },
+          {
+            "taskNum": 2,
+            "side": "Side 1",
+            "type": "timeline_3step",
+            "badge": "Chronology",
+            "title": "Pied Piper Timeline • City Platform to Country Billet",
+            "prompt": "Complete the 3-step chronological enquiry questions.",
+            "steps": [
+              {
+                "step": 1,
+                "badge": "STEP 1 • 1 SEPT 1939",
+                "title": "Goodbye at the Station",
+                "desc": "1.5 million children wave goodbye to parents at city barriers and board steam trains with teachers.",
+                "prompt": "Why did school-age children travel with teachers rather than parents?"
+              },
+              {
+                "step": 2,
+                "badge": "STEP 2 • TRAIN JOURNEY",
+                "title": "Heading to Reception Areas",
+                "desc": "Long steam train ride eating packed sandwiches; signs hidden and destinations often kept quiet.",
+                "prompt": "What sights out of the carriage window surprised city children?"
+              },
+              {
+                "step": 3,
+                "badge": "STEP 3 • VILLAGE HALL",
+                "title": "Billeting Officer Placement",
+                "desc": "Children gather in village halls where Billeting Officers match them with local host homes.",
+                "prompt": "Why were evacuee experiences so varied from home to home?"
+              }
+            ],
+            "stepAnswers": [
+              {
+                "step": 1,
+                "title": "Goodbye at the Station",
+                "text": "Mothers stayed home to care for babies or do vital city work, and keeping children in calm school groups with their teachers helped prevent panic on crowded station platforms."
+              },
+              {
+                "step": 2,
+                "title": "Heading to Reception Areas",
+                "text": "Many city children had never visited the countryside before and were amazed by green fields, apple orchards, farm cottages, and live cows and sheep."
+              },
+              {
+                "step": 3,
+                "title": "Billeting Officer Placement",
+                "text": "Children were paired with total strangers at the village hall—some host families were warm and loving for years, while others were strict or left children feeling homesick."
+              }
+            ],
+            "modelAnswer": "Step 1 (Goodbye at the Station): Mothers stayed home to care for babies or do vital city work, and keeping children in calm school groups with their teachers helped prevent panic on crowded station platforms. Step 2 (Heading to Reception Areas): Many city children had never visited the countryside before and were amazed by green fields, apple orchards, farm cottages, and live cows and sheep. Step 3 (Billeting Officer Placement): Children were paired with total strangers at the village hall—some host families were warm and loving for years, while others were strict or left children feeling homesick."
+          },
+          {
+            "taskNum": 3,
+            "side": "Side 2",
+            "type": "visual_investigation",
+            "badge": "Visual Investigation",
+            "title": "The Sept 1939 Evacuee Suitcase • Essential Packing List",
+            "prompt": "Inspect and explain all four evidence clues.",
+            "ledgerItems": [
+              {
+                "title": "Gas Mask in Cardboard Box (Compulsory)",
+                "prompt": "Why did evacuees still carry gas masks even in quiet country villages?"
+              },
+              {
+                "title": "Warm Woollen Jumper, Nightclothes & Boots",
+                "prompt": "Why did government lists insist on warm clothes and sturdy boots?"
+              },
+              {
+                "title": "Toothbrush, Comb, Towel & Soap",
+                "prompt": "Why did each child pack their own wash kit for their host family?"
+              },
+              {
+                "title": "Sandwiches, Apple & Stamped Postcard Home",
+                "prompt": "Why was a pre-addressed postcard so important on arrival?"
+              }
+            ],
+            "introNote": "",
+            "answerParts": [
+              {
+                "num": 1,
+                "label": "Compulsory Gas Mask",
+                "text": "Enemy planes might still fly over or drop gas near country towns, so masks had to be carried everywhere."
+              },
+              {
+                "num": 2,
+                "label": "Warm Jumper, Nightclothes & Boots",
+                "text": "Country cottages had cold bedrooms and muddy lanes in autumn and winter."
+              },
+              {
+                "num": 3,
+                "label": "Wash Kit (Toothbrush, Towel & Soap)",
+                "text": "Host families had limited supplies, so each child brought their own hygiene kit."
+              },
+              {
+                "num": 4,
+                "label": "Sandwiches, Apple & Stamped Postcard",
+                "text": "Kept children fed on long delayed train journeys and let them post their safe arrival address straight home to worried parents."
+              }
+            ],
+            "modelAnswer": "1) Compulsory Gas Mask: Enemy planes might still fly over or drop gas near country towns, so masks had to be carried everywhere. 2) Warm Jumper, Nightclothes & Boots: Country cottages had cold bedrooms and muddy lanes in autumn and winter. 3) Wash Kit (Toothbrush, Towel & Soap): Host families had limited supplies, so each child brought their own hygiene kit. 4) Sandwiches, Apple & Stamped Postcard: Kept children fed on long delayed train journeys and let them post their safe arrival address straight home to worried parents."
+          },
+          {
+            "taskNum": 4,
+            "side": "Side 2",
+            "type": "thinking_heads",
+            "badge": "Thinking Heads",
+            "title": "Thinking Heads • Two Historical Viewpoints",
+            "prompt": "Write from both historical viewpoints.",
+            "personas": [
+              {
+                "name": "City Evacuee Waiting in the Village Hall",
+                "prompt": "How do you feel waving goodbye at the railway station, seeing green fields and cows, and waiting to meet your host family?"
+              },
+              {
+                "name": "Countryside Host Mother Welcoming Evacuees",
+                "prompt": "What preparations are you making in your cottage to keep tired, homesick city children safe and fed?"
+              }
+            ],
+            "viewpoints": [
+              {
+                "name": "City Evacuee in the Village Hall",
+                "text": "Missing Mum and Dad after waving goodbye at the barrier, amazed by green fields and cows, yet anxious wondering which stranger will take me home."
+              },
+              {
+                "name": "Countryside Host Mother",
+                "text": "Preparing spare beds, hot soup, and a warm welcome to keep tired, homesick city children safe from air raids."
+              }
+            ],
+            "modelAnswer": "City Evacuee in the Village Hall: \"Missing Mum and Dad after waving goodbye at the barrier, amazed by green fields and cows, yet anxious wondering which stranger will take me home.\" Countryside Host Mother: \"Preparing spare beds, hot soup, and a warm welcome to keep tired, homesick city children safe from air raids.\""
+          },
+          {
+            "taskNum": 5,
+            "side": "Side 2",
+            "type": "big_question",
+            "badge": "Extended Writing • WAGOLL",
+            "title": "Historian Mission Challenge • Answering the Enquiry",
+            "prompt": "Postcard Home: Write a short postcard to Mum and Dad describing your train ride, brown luggage label, and new countryside billet.",
+            "starter": "Dear Mum and Dad, I arrived safely in the countryside after a long steam train ride with my school class...",
+            "wordBank": [
+              "steam train",
+              "luggage label",
+              "Billeting Officer",
+              "host family"
+            ],
+            "modelAnswer": "Dear Mum and Dad, I arrived safely in Devon after a long steam train ride with my school class! My brown luggage label stayed tied to my coat and I kept my gas mask box safe over my shoulder. At the village hall, the Billeting Officer placed me with Mrs Evans, who lives in a stone cottage beside a farm. Today I helped feed pigs and saw orchards for the first time, though it feels very quiet at night without London buses. I miss you both lots—please write soon! Love, Sam."
+          }
+        ]
+      },
+      "spine": {
+        "spreadLabel": "pp. 4–5",
+        "rectoPageLabel": "p. 5",
+        "tasks": [
+          {
+            "taskNum": 1,
+            "title": "Task 1: Evacuation Investigation",
+            "badge": "CAUSE & JOURNEY",
+            "question": "Why did Operation Pied Piper send 1.5 million children out of big cities in September 1939, and why did every child wear a luggage label?",
+            "connectives": "The government launched... • Children left big cities because... • Each evacuee wore... • So that...",
+            "keyTerms": [
+              "Operation Pied Piper",
+              "air raids",
+              "luggage label",
+              "steam train",
+              "reception areas"
+            ],
+            "modelAnswer": "The government launched Operation Pied Piper on 1 September 1939 to move around 1.5 million schoolchildren, teachers, and mothers out of crowded cities where German air raids were feared. Steam trains carried them to safer countryside counties such as Devon, Cornwall, Norfolk, and Wales. Each evacuee wore a cardboard luggage label pinned to their coat so teachers and Billeting Officers could identify every child, keep school groups together, and match them safely with host families."
+          },
+          {
+            "taskNum": 2,
+            "title": "Task 2: Answer Today’s Big Enquiry Question",
+            "badge": "BIG ENQUIRY PARAGRAPH",
+            "question": "What was it like for evacuated children to be sent away in 1939?",
+            "connectives": "For many evacuated children,... • On the one hand, some felt... • On the other hand, others... • Overall,...",
+            "keyTerms": [
+              "evacuee",
+              "village hall",
+              "Billeting Officer",
+              "host family",
+              "countryside farms"
+            ],
+            "modelAnswer": "For many evacuated children, being sent away in 1939 felt exciting and frightening at the same time. After arriving at a village hall, a volunteer Billeting Officer matched nervous children to host families, and brothers and sisters especially feared being split up. On the one hand, some evacuees were treated like family and amazed to see live cows and apples growing on trees. On the other hand, others felt lonely or lived in strict homes, and thousands returned to the cities during the quiet \"Phoney War\" of late 1939."
+          }
+        ]
+      }
+    },
+    "lesson_3": {
+      "lessonId": "lesson_3",
+      "lessonNum": 3,
+      "bookletSpread": "pp. 7–8",
+      "looseWorksheetPdfUrl": "/pdfs/ks2_ww2/lesson_03_prewar_life_worksheet.pdf",
+      "illustrated": {
+        "tasks": [
+          {
+            "taskNum": 1,
+            "side": "Side 1",
+            "type": "source_detective_multi",
+            "badge": "Primary Evidence",
+            "title": "Pre-War Photo & Exclusion Sign Detective • Before and After",
+            "sourceCaption": "Source B (Metal Sign, Germany, c. 1935–1937): Original anti-Jewish sign reading \"Juden werden hier nicht bedient\" (\"Jews are not served here\"), preserved in the Jewish Museum Berlin.",
+            "subQuestions": [
+              "What does Source A (the 1925 Jewish sports club football team) prove about Jewish communities’ hobbies, pride, and everyday lives?",
+              "Why do historians study pre-war family photographs like Source A before examining exclusion signs like Source B and the November 1938 school ban?"
+            ],
+            "prompt": "What does Source A (the 1925 Jewish sports club football team) prove about Jewish communities’ hobbies, pride, and everyday lives?",
+            "answerParts": [
+              {
+                "num": 1,
+                "label": "What Source A Proves",
+                "text": "Shows proud footballers of Jewish club SC Hakoah Vienna before a packed stadium, proving Jewish communities had thriving hobbies, sports teams, pride, and ordinary everyday lives."
+              },
+              {
+                "num": 2,
+                "label": "Why Study Pre-War Photos First",
+                "text": "Seeing real families and children enjoying normal life first helps historians remember them as full human beings rather than only looking at Nazi exclusion signs like Source B."
+              }
+            ],
+            "modelAnswer": "1) What Source A Proves: Shows proud footballers of Jewish club SC Hakoah Vienna before a packed stadium, proving Jewish communities had thriving hobbies, sports teams, pride, and ordinary everyday lives. 2) Why Study Pre-War Photos First: Seeing real families and children enjoying normal life first helps historians remember them as full human beings rather than only looking at Nazi exclusion signs like Source B."
+          },
+          {
+            "taskNum": 2,
+            "side": "Side 1",
+            "type": "timeline_3step",
+            "badge": "Chronology",
+            "title": "1933–1938 Timeline • Rights Taken Away Step by Step",
+            "prompt": "Complete the 3-step chronological enquiry questions.",
+            "steps": [
+              {
+                "step": 1,
+                "badge": "STEP 1 • JAN 1933",
+                "title": "Early Bans Begin",
+                "desc": "Hitler becomes Chancellor; shop boycotts and bans from sports clubs and swimming pools begin.",
+                "prompt": "How would losing your sports team or park affect a young child?"
+              },
+              {
+                "step": 2,
+                "badge": "STEP 2 • SEPT 1935",
+                "title": "The Nuremberg Laws",
+                "desc": "Unfair laws strip German Jewish families of their citizenship and equal legal protection.",
+                "prompt": "What did losing citizenship mean for families who loved their country?"
+              },
+              {
+                "step": 3,
+                "badge": "STEP 3 • NOV 1938",
+                "title": "Kristallnacht & School Ban",
+                "desc": "9–10 Nov: synagogues and shops attacked; 15 Nov: Jewish children expelled from state schools.",
+                "prompt": "Why did parents now search urgently to get their children to safety?"
+              }
+            ],
+            "stepAnswers": [
+              {
+                "step": 1,
+                "title": "Early Bans Begin",
+                "text": "Being shut out of parks, swimming pools, and local sports teams made Jewish children feel lonely, confused, and left out from friends they had grown up beside."
+              },
+              {
+                "step": 2,
+                "title": "The Nuremberg Laws",
+                "text": "Losing German citizenship stripped away equal legal protection and told loyal families they no longer belonged as full citizens in their own homeland."
+              },
+              {
+                "step": 3,
+                "title": "Kristallnacht & School Ban",
+                "text": "After synagogues burned, 30,000 men were locked up during Kristallnacht, and Jewish children were expelled from school on 15 November 1938, parents knew staying was no longer safe."
+              }
+            ],
+            "modelAnswer": "Step 1 (Early Bans Begin): Being shut out of parks, swimming pools, and local sports teams made Jewish children feel lonely, confused, and left out from friends they had grown up beside. Step 2 (The Nuremberg Laws): Losing German citizenship stripped away equal legal protection and told loyal families they no longer belonged as full citizens in their own homeland. Step 3 (Kristallnacht & School Ban): After synagogues burned, 30,000 men were locked up during Kristallnacht, and Jewish children were expelled from school on 15 November 1938, parents knew staying was no longer safe."
+          },
+          {
+            "taskNum": 3,
+            "side": "Side 2",
+            "type": "visual_investigation",
+            "badge": "Visual Investigation",
+            "title": "Before 1933 vs Late 1938 • Comparing Everyday Rights",
+            "prompt": "Inspect and explain all four evidence clues.",
+            "ledgerItems": [
+              {
+                "title": "School & Classroom Friendships",
+                "prompt": "Compare going to local school before 1933 with 15 November 1938:"
+              },
+              {
+                "title": "Football Teams, Swimming Pools & Parks",
+                "prompt": "How did everyday play and hobbies change for Jewish children?"
+              },
+              {
+                "title": "Citizenship & Belonging (1935 Nuremberg Laws)",
+                "prompt": "What rights were taken away from Jewish parents and neighbours?"
+              },
+              {
+                "title": "Safety After Kristallnacht (9–10 November 1938)",
+                "prompt": "Why did staying in Germany or Austria suddenly become too dangerous?"
+              }
+            ],
+            "introNote": "",
+            "answerParts": [
+              {
+                "num": 1,
+                "label": "School & Friendships",
+                "text": "Before 1933 Jewish children learned beside classmates in local schools; on 15 Nov 1938 they were banned from state schools altogether."
+              },
+              {
+                "num": 2,
+                "label": "Football, Pools & Parks",
+                "text": "Shut out of sports teams, swimming baths, cinemas, and park benches by exclusion signs."
+              },
+              {
+                "num": 3,
+                "label": "1935 Nuremberg Laws",
+                "text": "Stripped German Jewish families of citizenship and equal legal protection."
+              },
+              {
+                "num": 4,
+                "label": "After Kristallnacht (Nov 1938)",
+                "text": "Violent attacks on synagogues, homes, and shops showed staying had become physically dangerous, so parents searched urgently for rescue visas."
+              }
+            ],
+            "modelAnswer": "1) School & Friendships: Before 1933 Jewish children learned beside classmates in local schools; on 15 Nov 1938 they were banned from state schools altogether. 2) Football, Pools & Parks: Shut out of sports teams, swimming baths, cinemas, and park benches by exclusion signs. 3) 1935 Nuremberg Laws: Stripped German Jewish families of citizenship and equal legal protection. 4) After Kristallnacht (Nov 1938): Violent attacks on synagogues, homes, and shops showed staying had become physically dangerous, so parents searched urgently for rescue visas."
+          },
+          {
+            "taskNum": 4,
+            "side": "Side 2",
+            "type": "thinking_heads",
+            "badge": "Thinking Heads",
+            "title": "Thinking Heads • Two Historical Viewpoints",
+            "prompt": "Write from both historical viewpoints.",
+            "personas": [
+              {
+                "name": "Jewish Pupil Shut Out of School (November 1938)",
+                "prompt": "How do you feel being told you can no longer walk through your school gates or sit beside your classmates?"
+              },
+              {
+                "name": "Non-Jewish Classmate Looking at an Empty Desk",
+                "prompt": "What thoughts go through your mind seeing your friend’s empty seat under unfair adult rules?"
+              }
+            ],
+            "viewpoints": [
+              {
+                "name": "Jewish Pupil Shut Out of School, Nov 1938",
+                "text": "Hurt, bewildered, and lonely standing outside closed school gates despite having done nothing wrong."
+              },
+              {
+                "name": "Non-Jewish Classmate Inside",
+                "text": "Troubled looking at a friend’s empty desk, realising how unfair adult laws have separated classmates."
+              }
+            ],
+            "modelAnswer": "Jewish Pupil Shut Out of School, Nov 1938: \"Hurt, bewildered, and lonely standing outside closed school gates despite having done nothing wrong.\" Non-Jewish Classmate Inside: \"Troubled looking at a friend’s empty desk, realising how unfair adult laws have separated classmates.\""
+          },
+          {
+            "taskNum": 5,
+            "side": "Side 2",
+            "type": "big_question",
+            "badge": "Extended Writing • WAGOLL",
+            "title": "Historian Mission Challenge • Answering the Enquiry",
+            "prompt": "Why is it important to learn about Jewish children’s everyday lives before 1933, and how were their rights taken away by 1938?",
+            "starter": "Learning about Jewish children’s everyday lives before 1933 is important because...",
+            "wordBank": [
+              "Berlin and Vienna",
+              "exclusion signs",
+              "Nuremberg Laws",
+              "Kristallnacht"
+            ],
+            "modelAnswer": "Jewish children’s everyday rights in Nazi Germany were taken away step by step between 1933 and 1938 before the war even began. Before 1933, Jewish families in cities like Berlin and Vienna lived settled lives, sharing schools and sports clubs. After Hitler took power in 1933, exclusion signs (\"Jews are not served here\") shut families out of shops, parks, and swimming pools, and the 1935 Nuremberg Laws stripped away their citizenship. Finally, after the violent Kristallnacht attacks in November 1938, Jewish children were banned from state schools altogether, forcing parents to seek urgent safety abroad."
+          }
+        ]
+      },
+      "spine": {
+        "spreadLabel": "pp. 6–7",
+        "rectoPageLabel": "p. 7",
+        "tasks": [
+          {
+            "taskNum": 1,
+            "title": "Task 1: Change Over Time",
+            "badge": "SIMILARITY & CHANGE",
+            "question": "How did everyday life for Jewish children in Germany change between peaceful pre-1933 childhoods and the unfair laws passed by 1938?",
+            "connectives": "Before 1933, Jewish families... • However, after 1933... • By 1935 and 1938,... • This meant children...",
+            "keyTerms": [
+              "Schultüte",
+              "sports clubs",
+              "exclusion signs",
+              "Nuremberg Laws",
+              "state schools"
+            ],
+            "modelAnswer": "Before 1933, Jewish children in Germany enjoyed the same ordinary childhoods as their classmates, playing in local football teams, riding bicycles, and carrying a Schultüte filled with sweets on their first day of school. However, after Adolf Hitler and the Nazi Party took power in January 1933, over 400 unfair laws stripped away their rights. The 1935 Nuremberg Laws took away their citizenship, families were banned from parks, pools, and cinemas, and by 15 November 1938 Jewish children were completely banned from German state schools."
+          },
+          {
+            "taskNum": 2,
+            "title": "Task 2: Answer Today’s Big Enquiry Question",
+            "badge": "BIG ENQUIRY PARAGRAPH",
+            "question": "How were Jewish children’s everyday rights taken away in Nazi Germany?",
+            "connectives": "Step by step after 1933,... • First, unfair rules... • Worse still, in November 1938... • Consequently,...",
+            "keyTerms": [
+              "Civil Rights",
+              "discrimination",
+              "1935 Nuremberg Laws",
+              "November 1938",
+              "persecution"
+            ],
+            "modelAnswer": "Step by step after January 1933, the Nazi government took away Jewish children’s everyday rights through over 400 anti-Jewish laws. First, the 1935 Nuremberg Laws stripped away their citizenship, while discrimination banned them from public parks, swimming pools, cinemas, bicycles, and pets. Inside classrooms, Jewish teachers were sacked and Jewish pupils were forced onto separate benches. Worse still, in November 1938 the violent November Pogrom (Kristallnacht) saw synagogues burned, 30,000 Jewish men arrested, and Jewish children completely banned from German state schools."
+          }
+        ]
+      }
+    },
+    "lesson_4": {
+      "lessonId": "lesson_4",
+      "lessonNum": 4,
+      "bookletSpread": "pp. 9–10",
+      "looseWorksheetPdfUrl": "/pdfs/ks2_ww2/lesson_04_kindertransport_worksheet.pdf",
+      "illustrated": {
+        "tasks": [
+          {
+            "taskNum": 1,
+            "side": "Side 1",
+            "type": "source_detective_multi",
+            "badge": "Primary Evidence",
+            "title": "Identity Tag & Route Map Detective • Crossing to Safety",
+            "sourceCaption": "Source B (Map): Kindertransport trains across Europe via the Dutch border and Hook of Holland ferry to Harwich and London.",
+            "subQuestions": [
+              "Why did Kindertransport children wear numbered cardboard tags on string around their necks when arriving at Harwich and London?",
+              "Using Source B, why did crossing the border into the Netherlands feel like the first real moment of safety on the journey?"
+            ],
+            "prompt": "Why did Kindertransport children wear numbered cardboard tags on string around their necks when arriving at Harwich and London?",
+            "answerParts": [
+              {
+                "num": 1,
+                "label": "Numbered Neck Tags",
+                "text": "Worn on string around each child’s neck so British helpers at Harwich and London Liverpool Street could safely match young children who spoke no English yet with their sponsors and foster families."
+              },
+              {
+                "num": 2,
+                "label": "Crossing Into the Netherlands",
+                "text": "Inside Nazi Germany armed guards inspected trains, so crossing the border at Bentheim meant leaving Nazi control behind and being greeted with hot cocoa and kindness by Dutch volunteers."
+              }
+            ],
+            "modelAnswer": "1) Numbered Neck Tags: Worn on string around each child’s neck so British helpers at Harwich and London Liverpool Street could safely match young children who spoke no English yet with their sponsors and foster families. 2) Crossing Into the Netherlands: Inside Nazi Germany armed guards inspected trains, so crossing the border at Bentheim meant leaving Nazi control behind and being greeted with hot cocoa and kindness by Dutch volunteers."
+          },
+          {
+            "taskNum": 2,
+            "side": "Side 1",
+            "type": "timeline_3step",
+            "badge": "Chronology",
+            "title": "Kindertransport Rescue Timeline • Prague to Liverpool Street",
+            "prompt": "Complete the 3-step chronological enquiry questions.",
+            "steps": [
+              {
+                "step": 1,
+                "badge": "STEP 1 • NOV 1938",
+                "title": "Parliament Approves Rescue",
+                "desc": "After Kristallnacht, Britain allows children under 17 in with a £50 sponsor guarantee, without parents.",
+                "prompt": "Why was this decision both lifesaving and heartbreaking?"
+              },
+              {
+                "step": 2,
+                "badge": "STEP 2 • MAY 1939",
+                "title": "Goodbye at Prague Station",
+                "desc": "Nine-year-old Vera waves goodbye to Mum and Dad, crossing via the Netherlands to Hook of Holland.",
+                "prompt": "How did Dutch volunteers welcome frightened children at the border?"
+              },
+              {
+                "step": 3,
+                "badge": "STEP 3 • HARWICH & LONDON",
+                "title": "Meeting Foster Families",
+                "desc": "Ferry docks at Harwich in Essex; steam trains carry children to London Liverpool Street Station.",
+                "prompt": "What challenges faced a 9-year-old who spoke no English yet?"
+              }
+            ],
+            "stepAnswers": [
+              {
+                "step": 1,
+                "title": "Parliament Approves Rescue",
+                "text": "Allowing unaccompanied under-17s into Britain saved nearly 10,000 young lives, yet it was heartbreaking because parents were refused visas and had to send their children away alone."
+              },
+              {
+                "step": 2,
+                "title": "Goodbye at Prague Station",
+                "text": "Once trains crossed out of Nazi control at Bentheim into the neutral Netherlands, kind Dutch volunteers greeted the children with warm cocoa, buns, and comforting smiles."
+              },
+              {
+                "step": 3,
+                "title": "Meeting Foster Families",
+                "text": "Children had to miss their families far away while learning a brand-new language, getting used to unfamiliar foods and schools, and living with strangers."
+              }
+            ],
+            "modelAnswer": "Step 1 (Parliament Approves Rescue): Allowing unaccompanied under-17s into Britain saved nearly 10,000 young lives, yet it was heartbreaking because parents were refused visas and had to send their children away alone. Step 2 (Goodbye at Prague Station): Once trains crossed out of Nazi control at Bentheim into the neutral Netherlands, kind Dutch volunteers greeted the children with warm cocoa, buns, and comforting smiles. Step 3 (Meeting Foster Families): Children had to miss their families far away while learning a brand-new language, getting used to unfamiliar foods and schools, and living with strangers."
+          },
+          {
+            "taskNum": 3,
+            "side": "Side 2",
+            "type": "visual_investigation",
+            "badge": "Visual Investigation",
+            "title": "Vera's One Small Suitcase • Treasured Memories",
+            "prompt": "Inspect and explain all four evidence clues.",
+            "ledgerItems": [
+              {
+                "title": "Warm Coat, Dresses & Sturdy Shoes",
+                "prompt": "Why did Vera’s mother pack clothes slightly too big for a 9-year-old?"
+              },
+              {
+                "title": "Black-and-White Family Photograph",
+                "prompt": "Why was a photo of Mum, Dad, and Grandmother so precious?"
+              },
+              {
+                "title": "Vera's Treasured English Porcelain Doll",
+                "prompt": "How could a familiar toy comfort a young child travelling alone?"
+              },
+              {
+                "title": "Small Autograph Diary Signed by Mum & Dad",
+                "prompt": "Why did Vera treasure her parents’ handwritten messages all her life?"
+              }
+            ],
+            "introNote": "",
+            "answerParts": [
+              {
+                "num": 1,
+                "label": "Slightly Larger Warm Clothes",
+                "text": "Vera’s mother knew Vera was growing and did not know how long they would be apart."
+              },
+              {
+                "num": 2,
+                "label": "Family Photograph",
+                "text": "Kept precious faces of Mum, Dad, and Grandmother close in a strange country."
+              },
+              {
+                "num": 3,
+                "label": "English Porcelain Doll",
+                "text": "Familiar comfort object for a frightened 9-year-old travelling alone."
+              },
+              {
+                "num": 4,
+                "label": "Signed Autograph Diary",
+                "text": "Held her parents’ loving handwritten Czech messages, which Vera treasured all her life."
+              }
+            ],
+            "modelAnswer": "1) Slightly Larger Warm Clothes: Vera’s mother knew Vera was growing and did not know how long they would be apart. 2) Family Photograph: Kept precious faces of Mum, Dad, and Grandmother close in a strange country. 3) English Porcelain Doll: Familiar comfort object for a frightened 9-year-old travelling alone. 4) Signed Autograph Diary: Held her parents’ loving handwritten Czech messages, which Vera treasured all her life."
+          },
+          {
+            "taskNum": 4,
+            "side": "Side 2",
+            "type": "thinking_heads",
+            "badge": "Thinking Heads",
+            "title": "Thinking Heads • Two Historical Viewpoints",
+            "prompt": "Write from both historical viewpoints.",
+            "personas": [
+              {
+                "name": "Nine-Year-Old Vera on the Train from Prague",
+                "prompt": "What are you feeling as your parents wave on the platform and you hold your doll and autograph diary on the way to Britain?"
+              },
+              {
+                "name": "British Foster Mother at Liverpool Street Station",
+                "prompt": "How can you help a tired refugee child who speaks Czech feel safe and welcome in your home tonight?"
+              }
+            ],
+            "viewpoints": [
+              {
+                "name": "Nine-Year-Old Vera on the Train",
+                "text": "Trying to be brave waving to Mum and Dad on Prague platform, clutching my doll and diary while wondering what England will be like."
+              },
+              {
+                "name": "British Foster Mother at Liverpool Street",
+                "text": "Smiling gently, using simple gestures, a warm meal, and a cosy bedroom to help a tired Czech-speaking child feel safe."
+              }
+            ],
+            "modelAnswer": "Nine-Year-Old Vera on the Train: \"Trying to be brave waving to Mum and Dad on Prague platform, clutching my doll and diary while wondering what England will be like.\" British Foster Mother at Liverpool Street: \"Smiling gently, using simple gestures, a warm meal, and a cosy bedroom to help a tired Czech-speaking child feel safe.\""
+          },
+          {
+            "taskNum": 5,
+            "side": "Side 2",
+            "type": "big_question",
+            "badge": "Extended Writing • WAGOLL",
+            "title": "Historian Mission Challenge • Answering the Enquiry",
+            "prompt": "Why did the Kindertransport of 1938–1939 bring both safety and heartbreak for refugee children and their families?",
+            "starter": "The Kindertransport of 1938–1939 brought both life-saving safety and deep heartbreak because...",
+            "wordBank": [
+              "10,000 children",
+              "£50 guarantee",
+              "Vera Schaufeld",
+              "Liverpool Street"
+            ],
+            "modelAnswer": "Nearly 10,000 Kindertransport children travelled alone to safety in Britain between December 1938 and August 1939 after Parliament allowed under-17s in with a £50 sponsor guarantee following Kristallnacht. Because parents were not granted visas, nine-year-old Vera Löwyová (Vera Schaufeld) had to wave goodbye to her mother and father in Prague carrying just one small suitcase, her doll, and a signed diary. Travelling on sealed trains across the Dutch border, by overnight ferry from Hook of Holland to Harwich, and into London Liverpool Street Station brought life-saving safety alongside deep family heartbreak."
+          }
+        ]
+      },
+      "spine": {
+        "spreadLabel": "pp. 8–9",
+        "rectoPageLabel": "p. 9",
+        "tasks": [
+          {
+            "taskNum": 1,
+            "title": "Task 1: Refugee Journey Detective",
+            "badge": "EVIDENCE & EMPATHY",
+            "question": "Why could Kindertransport children pack only one small suitcase, and how did £50 sponsors, trains, and ferries bring them to Britain?",
+            "connectives": "After November 1938,... • Parents packed carefully because... • Children travelled by... • Finally,...",
+            "keyTerms": [
+              "one small suitcase",
+              "£50 sponsor",
+              "Hook of Holland",
+              "Harwich ferry",
+              "Liverpool Street"
+            ],
+            "modelAnswer": "After November 1938, strict rules allowed each Kindertransport child to pack only one small suitcase and ten Reichsmarks, so nine-year-old Vera Löwyová chose warm clothes, her autograph diary, and her porcelain doll. Every child also needed a British sponsor or charity to promise £50 for their care. Wearing numbered cards around their necks, children travelled for two days by train across Germany into the Netherlands, sailed overnight from the Hook of Holland to Harwich, and rode steam trains into London’s Liverpool Street Station."
+          },
+          {
+            "taskNum": 2,
+            "title": "Task 2: Answer Today’s Big Enquiry Question",
+            "badge": "BIG ENQUIRY PARAGRAPH",
+            "question": "How did 10,000 Kindertransport children travel alone to safety in Britain?",
+            "connectives": "Between December 1938 and August 1939,... • Although children reached safety,... • At the same time,...",
+            "keyTerms": [
+              "Kindertransport",
+              "10,000 children",
+              "refugee",
+              "Vera Löwyová",
+              "foster families"
+            ],
+            "modelAnswer": "Between December 1938 and September 1939, nearly 10,000 mostly Jewish children travelled alone to safety in Britain after charities begged Parliament to speed up permits following the November Pogrom. Each child needed a £50 sponsor and had to leave their parents behind. Children like nine-year-old Vera Löwyová rode trains across Germany into the Netherlands, where Dutch volunteers gave them hot chocolate, then sailed overnight to Harwich and arrived at Liverpool Street Station, where British foster families welcomed them to safety."
+          }
+        ]
+      }
+    },
+    "lesson_5": {
+      "lessonId": "lesson_5",
+      "lessonNum": 5,
+      "bookletSpread": "pp. 11–12",
+      "looseWorksheetPdfUrl": "/pdfs/ks2_ww2/lesson_05_rescuers_winton_worksheet.pdf",
+      "illustrated": {
+        "tasks": [
+          {
+            "taskNum": 1,
+            "side": "Side 1",
+            "type": "source_detective_multi",
+            "badge": "Primary Evidence",
+            "title": "Scrapbook Detective • The 1939 Foster Home Appeal",
+            "sourceCaption": "Source B (Scrapbook Clipping, 1939): Stoke-on-Trent newspaper appeal ( \"Among The Ladies — Refugee Children\" ) pasted inside Nicholas Winton's scrapbook seeking British foster homes.",
+            "subQuestions": [
+              "Look closely at Source B. Why did Nicholas Winton place appeals and children's photos in local British newspapers across towns like Stoke-on-Trent?",
+              "Why was keeping accurate scrapbook records of every child and foster address so valuable both in 1939 and when survivors saw it in 1988?"
+            ],
+            "prompt": "Look closely at Source B. Why did Nicholas Winton place appeals and children's photos in local British newspapers across towns like Stoke-on-Trent?",
+            "answerParts": [
+              {
+                "num": 1,
+                "label": "Newspaper Appeals (Source B)",
+                "text": "Placing children’s photographs and urgent appeals in local British papers like Stoke-on-Trent reached ordinary families across Britain willing to offer a foster home and £50 guarantee."
+              },
+              {
+                "num": 2,
+                "label": "Why Accurate Scrapbook Records Mattered",
+                "text": "Ensured every arriving child matched a verified foster address in 1939, and fifty years later in 1988 allowed grown-up \"Nicky’s Children\" to trace how they had been rescued."
+              }
+            ],
+            "modelAnswer": "1) Newspaper Appeals (Source B): Placing children’s photographs and urgent appeals in local British papers like Stoke-on-Trent reached ordinary families across Britain willing to offer a foster home and £50 guarantee. 2) Why Accurate Scrapbook Records Mattered: Ensured every arriving child matched a verified foster address in 1939, and fifty years later in 1988 allowed grown-up \"Nicky’s Children\" to trace how they had been rescued."
+          },
+          {
+            "taskNum": 2,
+            "side": "Side 1",
+            "type": "timeline_3step",
+            "badge": "Chronology",
+            "title": "The Rescue Chain • Teamwork in Prague and London",
+            "prompt": "Complete the 3-step chronological enquiry questions.",
+            "steps": [
+              {
+                "step": 1,
+                "badge": "LINK 1 • DEC 1938",
+                "title": "Hotel Desk in Prague",
+                "desc": "Nicholas Winton cancels his holiday and records endangered children’s names and photos.",
+                "prompt": "Why did Prague families urgently need a rescue organiser?"
+              },
+              {
+                "step": 2,
+                "badge": "LINK 2 • SPRING 1939",
+                "title": "London & Prague Team",
+                "desc": "Winton & Babette find £50 guarantees in London; Trevor Chadwick puts children onto trains in Prague.",
+                "prompt": "Why could neither end of the rescue succeed without the other?"
+              },
+              {
+                "step": 3,
+                "badge": "LINK 3 • MAR–SEPT 1939",
+                "title": "8 Trains & Closed Borders",
+                "desc": "Eight trains bring 669 children safely to London; war on 1 Sept 1939 stops the ninth train.",
+                "prompt": "Why did the stopped ninth train sadden Winton all his life?"
+              }
+            ],
+            "stepAnswers": [
+              {
+                "step": 1,
+                "title": "Hotel Desk in Prague",
+                "text": "Thousands of parents were desperate in freezing refugee camps with no British foster sponsors or visas yet, so someone had to list every child and start matching them to UK homes."
+              },
+              {
+                "step": 2,
+                "title": "London & Prague Team",
+                "text": "In London, Nicholas Winton and Babette secured the £50 guarantees and Home Office permits, while in Prague, Trevor Chadwick and Doreen Warriner gathered travel papers and put children safely onto the trains."
+              },
+              {
+                "step": 3,
+                "title": "8 Trains & Closed Borders",
+                "text": "The ninth train was carrying 250 more children on 1 September 1939 when war broke out and closed the borders, meaning most of those children never escaped to Britain."
+              }
+            ],
+            "modelAnswer": "Step 1 (Hotel Desk in Prague): Thousands of parents were desperate in freezing refugee camps with no British foster sponsors or visas yet, so someone had to list every child and start matching them to UK homes. Step 2 (London & Prague Team): In London, Nicholas Winton and Babette secured the £50 guarantees and Home Office permits, while in Prague, Trevor Chadwick and Doreen Warriner gathered travel papers and put children safely onto the trains. Step 3 (8 Trains & Closed Borders): The ninth train was carrying 250 more children on 1 September 1939 when war broke out and closed the borders, meaning most of those children never escaped to Britain."
+          },
+          {
+            "taskNum": 3,
+            "side": "Side 2",
+            "type": "visual_investigation",
+            "badge": "Visual Investigation",
+            "title": "The 50-Year Attic Secret & Being an Upstander",
+            "prompt": "Inspect and explain all four evidence clues.",
+            "ledgerItems": [
+              {
+                "title": "Not a Politician — An Ordinary 29-Year-Old Volunteer",
+                "prompt": "How did Winton fit rescue work around his ordinary London day job?"
+              },
+              {
+                "title": "The Scrapbook Kept Quietly in the Attic (1939–1988)",
+                "prompt": "Why did Winton never boast or seek medals for 50 years after the war?"
+              },
+              {
+                "title": "Bystander vs Upstander",
+                "prompt": "In your own words, what makes someone an \"upstander\"?"
+              },
+              {
+                "title": "Foster Parents Across Britain",
+                "prompt": "Why were ordinary British foster families vital heroes in the chain too?"
+              }
+            ],
+            "introNote": "",
+            "answerParts": [
+              {
+                "num": 1,
+                "label": "Fitting Rescue Around a Day Job",
+                "text": "Worked at the London Stock Exchange by day, then typed Home Office letters and foster appeals late every evening."
+              },
+              {
+                "num": 2,
+                "label": "Kept Quiet for 50 Years",
+                "text": "He helped children out of moral duty rather than for fame, and felt lasting sorrow for the ninth train stopped on 1 September 1939."
+              },
+              {
+                "num": 3,
+                "label": "Upstander",
+                "text": "Someone who steps forward to help others facing unfairness or danger instead of looking away as a bystander."
+              },
+              {
+                "num": 4,
+                "label": "British Foster Families",
+                "text": "Without hundreds of ordinary families opening their homes and promising £50, the Home Office would not have issued visas."
+              }
+            ],
+            "modelAnswer": "1) Fitting Rescue Around a Day Job: Worked at the London Stock Exchange by day, then typed Home Office letters and foster appeals late every evening. 2) Kept Quiet for 50 Years: He helped children out of moral duty rather than for fame, and felt lasting sorrow for the ninth train stopped on 1 September 1939. 3) Upstander: Someone who steps forward to help others facing unfairness or danger instead of looking away as a bystander. 4) British Foster Families: Without hundreds of ordinary families opening their homes and promising £50, the Home Office would not have issued visas."
+          },
+          {
+            "taskNum": 4,
+            "side": "Side 2",
+            "type": "thinking_heads",
+            "badge": "Thinking Heads",
+            "title": "Thinking Heads • Two Historical Viewpoints",
+            "prompt": "Write from both historical viewpoints.",
+            "personas": [
+              {
+                "name": "Trevor Chadwick on the Platform in Prague",
+                "prompt": "How do you stay calm checking travel papers and comforting crying parents while armed guards watch the station?"
+              },
+              {
+                "name": "Nicholas Winton Working Late at Night in London",
+                "prompt": "Why do you keep writing letters and chasing Home Office visas late into the night before war closes the borders?"
+              }
+            ],
+            "viewpoints": [
+              {
+                "name": "Trevor Chadwick on Prague Platform",
+                "text": "Keeping a steady voice while armed Gestapo guards watch, checking every visa stamp and comforting crying parents as the whistle blows."
+              },
+              {
+                "name": "Nicholas Winton Late at Night in London",
+                "text": "Every extra foster sponsor and Home Office permit completed tonight means another child reaches Britain before war slams borders shut."
+              }
+            ],
+            "modelAnswer": "Trevor Chadwick on Prague Platform: \"Keeping a steady voice while armed Gestapo guards watch, checking every visa stamp and comforting crying parents as the whistle blows.\" Nicholas Winton Late at Night in London: \"Every extra foster sponsor and Home Office permit completed tonight means another child reaches Britain before war slams borders shut.\""
+          },
+          {
+            "taskNum": 5,
+            "side": "Side 2",
+            "type": "big_question",
+            "badge": "Extended Writing • WAGOLL",
+            "title": "Historian Mission Challenge • Answering the Enquiry",
+            "prompt": "How did ordinary volunteers like Nicholas Winton and Trevor Chadwick rescue 669 children from Prague before war broke out?",
+            "starter": "Ordinary volunteers like Nicholas Winton and Trevor Chadwick rescued 669 children from Prague because they chose to be upstanders...",
+            "wordBank": [
+              "Hotel Alcron",
+              "£50 guarantees",
+              "Trevor Chadwick",
+              "eight trains"
+            ],
+            "modelAnswer": "Ordinary volunteers rescued 669 children from Prague before war began through determined teamwork across two countries. After cancelling his skiing holiday in December 1938, 29-year-old Nicholas Winton listed endangered children at Prague’s Hotel Alcron, then worked every evening in London with his mother Babette placing newspaper appeals for British foster homes and £50 guarantees. Meanwhile, Doreen Warriner and schoolteacher Trevor Chadwick braved danger in Prague to put children onto eight trains before war broke out on 1 September 1939—showing what ordinary upstanders can achieve."
+          }
+        ]
+      },
+      "spine": {
+        "spreadLabel": "pp. 10–11",
+        "rectoPageLabel": "p. 11",
+        "tasks": [
+          {
+            "taskNum": 1,
+            "title": "Task 1: How the Rescue Worked",
+            "badge": "CAUSE & ACTION",
+            "question": "How did Nicholas Winton, Trevor Chadwick, and Doreen Warriner work together between Prague and London to save 669 children?",
+            "connectives": "In December 1938,... • Back in London, Winton... • Meanwhile in Prague,... • Together, they...",
+            "keyTerms": [
+              "Hotel Alcron",
+              "£50 guarantees",
+              "foster homes",
+              "Trevor Chadwick",
+              "eight trains"
+            ],
+            "modelAnswer": "In December 1938, Nicholas Winton cancelled his skiing holiday and travelled to Prague, where he listed the names and photos of refugee children at his hotel table. Back in London, Winton worked by day and spent every evening with his mother Babi pressing for visas and finding foster homes and £50 sponsors. Meanwhile in Prague, Doreen Warriner organised relief work and Dorset teacher Trevor Chadwick bravely stayed after Nazi troops arrived, leading children past armed guards onto eight rescue trains that saved 669 children."
+          },
+          {
+            "taskNum": 2,
+            "title": "Task 2: Answer Today’s Big Enquiry Question",
+            "badge": "BIG ENQUIRY PARAGRAPH",
+            "question": "How did ordinary volunteers rescue 669 children from Prague before war began?",
+            "connectives": "Ordinary volunteers proved that... • Instead of standing by,... • Even fifty years later in 1988,...",
+            "keyTerms": [
+              "Nicholas Winton",
+              "Doreen Warriner",
+              "upstander",
+              "669 children",
+              "1939 scrapbook"
+            ],
+            "modelAnswer": "Ordinary volunteers rescued 669 children from Prague because they refused to be bystanders and chose to act as upstanders. Working through the British Committee for Refugees from Czechoslovakia, Doreen Warriner organised relief in Prague and Trevor Chadwick guided children past armed Nazi guards onto trains. Back in London, Nicholas Winton and his mother Babi arranged visas, £50 sponsors, and foster homes, bringing eight trains safely to Liverpool Street Station before war stopped the ninth train on 1 September 1939. Winton kept his 1939 scrapbook secret for nearly fifty years."
+          }
+        ]
+      }
+    },
+    "lesson_6": {
+      "lessonId": "lesson_6",
+      "lessonNum": 6,
+      "bookletSpread": "pp. 13–14",
+      "looseWorksheetPdfUrl": "/pdfs/ks2_ww2/lesson_06_the_blitz_shelters_worksheet.pdf",
+      "illustrated": {
+        "tasks": [
+          {
+            "taskNum": 1,
+            "side": "Side 1",
+            "type": "source_detective_multi",
+            "badge": "Primary Evidence",
+            "title": "Shelter Detective • Gardens and Underground Platforms",
+            "sourceCaption": "Source B (Photograph, 1940): Families sleeping with blankets on a deep London Underground station platform during a night raid.",
+            "subQuestions": [
+              "Compare Sources A and B. How did corrugated steel Anderson shelters and deep Underground platforms protect people from bomb blasts?",
+              "Why couldn’t every city family build an Anderson shelter, and how did families keep spirits up during noisy nights underground?"
+            ],
+            "prompt": "Compare Sources A and B. How did corrugated steel Anderson shelters and deep Underground platforms protect people from bomb blasts?",
+            "answerParts": [
+              {
+                "num": 1,
+                "label": "How Anderson & Tube Shelters Protected Families",
+                "text": "Curved corrugated steel buried under 15 inches of garden soil absorbed blast waves and flying shrapnel, while deep Underground Tube platforms lay tens of feet beneath London clay."
+              },
+              {
+                "num": 2,
+                "label": "Why Not Everyone Built an Anderson Shelter & Keeping Spirits Up",
+                "text": "Families in flats or paved terraces had no garden soil to dig into; underground, people shared blankets, WVS mugs of hot tea, and community singing."
+              }
+            ],
+            "modelAnswer": "1) How Anderson & Tube Shelters Protected Families: Curved corrugated steel buried under 15 inches of garden soil absorbed blast waves and flying shrapnel, while deep Underground Tube platforms lay tens of feet beneath London clay. 2) Why Not Everyone Built an Anderson Shelter & Keeping Spirits Up: Families in flats or paved terraces had no garden soil to dig into; underground, people shared blankets, WVS mugs of hot tea, and community singing."
+          },
+          {
+            "taskNum": 2,
+            "side": "Side 1",
+            "type": "timeline_3step",
+            "badge": "Chronology",
+            "title": "A Night in the Blitz • Dusk to Dawn",
+            "prompt": "Complete the 3-step chronological enquiry questions.",
+            "steps": [
+              {
+                "step": 1,
+                "badge": "STEP 1 • DUSK",
+                "title": "The Wailing Siren",
+                "desc": "Blackout curtains drawn; the rising-and-falling air raid siren warns enemy bombers are approaching.",
+                "prompt": "What emergency items did families grab quickly on hearing the siren?"
+              },
+              {
+                "step": 2,
+                "badge": "STEP 2 • NIGHT RAID",
+                "title": "Shelters & Firefighters",
+                "desc": "Families shelter below while ARP wardens and Auxiliary Firefighters tackle incendiary fires.",
+                "prompt": "Why were rooftop fire watchers with sand buckets so important?"
+              },
+              {
+                "step": 3,
+                "badge": "STEP 3 • DAWN",
+                "title": "The Steady \"All Clear\"",
+                "desc": "A steady siren note signals bombers have left; WVS mobile canteens serve hot tea by rubble.",
+                "prompt": "How did neighbours help families whose homes had been damaged?"
+              }
+            ],
+            "stepAnswers": [
+              {
+                "step": 1,
+                "title": "The Wailing Siren",
+                "text": "Families grabbed their cardboard gas mask boxes, warm coats and woollen blankets, a torch, drinking water, biscuits, and a small tin of first-aid supplies."
+              },
+              {
+                "step": 2,
+                "title": "Shelters & Firefighters",
+                "text": "Fire watchers spotted small incendiary firebombs landing on roofs right away and smothered them with sand or stirrup pumps before whole streets caught fire."
+              },
+              {
+                "step": 3,
+                "title": "The Steady \"All Clear\"",
+                "text": "Neighbours, ARP wardens, and WVS volunteers dug survivors from rubble, shared hot cups of tea, offered spare bedrooms, and helped clear broken glass."
+              }
+            ],
+            "modelAnswer": "Step 1 (The Wailing Siren): Families grabbed their cardboard gas mask boxes, warm coats and woollen blankets, a torch, drinking water, biscuits, and a small tin of first-aid supplies. Step 2 (Shelters & Firefighters): Fire watchers spotted small incendiary firebombs landing on roofs right away and smothered them with sand or stirrup pumps before whole streets caught fire. Step 3 (The Steady \"All Clear\"): Neighbours, ARP wardens, and WVS volunteers dug survivors from rubble, shared hot cups of tea, offered spare bedrooms, and helped clear broken glass."
+          },
+          {
+            "taskNum": 3,
+            "side": "Side 2",
+            "type": "visual_investigation",
+            "badge": "Visual Investigation",
+            "title": "Shelter Engineering & Night Raid Survival Kit",
+            "prompt": "Inspect and explain all four evidence clues.",
+            "ledgerItems": [
+              {
+                "title": "15 Inches of Garden Soil Over Curved Steel",
+                "prompt": "Why was piling thick earth on top of an Anderson shelter so effective?"
+              },
+              {
+                "title": "Indoor Steel Morrison Table Shelter (1941)",
+                "prompt": "How did a Morrison shelter protect a family if upstairs floors collapsed?"
+              },
+              {
+                "title": "Warm Blankets, Flask of Hot Tea & Biscuits",
+                "prompt": "Why were garden shelters cold and damp during winter nights?"
+              },
+              {
+                "title": "Torch, First-Aid Tin & Card Games / Knitting",
+                "prompt": "Why did parents pack quiet games and singing books for children?"
+              }
+            ],
+            "introNote": "",
+            "answerParts": [
+              {
+                "num": 1,
+                "label": "15 Inches of Garden Soil",
+                "text": "Thick earth cushioned blast shockwaves and stopped sharp metal shrapnel (and families even grew vegetables on top!)."
+              },
+              {
+                "num": 2,
+                "label": "Indoor Morrison Cage",
+                "text": "Its thick steel tabletop supported falling brickwork if upper floors collapsed during a raid."
+              },
+              {
+                "num": 3,
+                "label": "Blankets, Hot Tea & Biscuits",
+                "text": "Sunken garden shelters were freezing and damp on winter nights."
+              },
+              {
+                "num": 4,
+                "label": "Torch, First-Aid Tin & Games",
+                "text": "Blackout rules meant pitch darkness, and quiet card games, knitting, or songs calmed frightened children during long raids."
+              }
+            ],
+            "modelAnswer": "1) 15 Inches of Garden Soil: Thick earth cushioned blast shockwaves and stopped sharp metal shrapnel (and families even grew vegetables on top!). 2) Indoor Morrison Cage: Its thick steel tabletop supported falling brickwork if upper floors collapsed during a raid. 3) Blankets, Hot Tea & Biscuits: Sunken garden shelters were freezing and damp on winter nights. 4) Torch, First-Aid Tin & Games: Blackout rules meant pitch darkness, and quiet card games, knitting, or songs calmed frightened children during long raids."
+          },
+          {
+            "taskNum": 4,
+            "side": "Side 2",
+            "type": "thinking_heads",
+            "badge": "Thinking Heads",
+            "title": "Thinking Heads • Two Historical Viewpoints",
+            "prompt": "Write from both historical viewpoints.",
+            "personas": [
+              {
+                "name": "Child Inside a Damp Garden Anderson Shelter",
+                "prompt": "What can you hear and feel under your blankets during a night raid, and how does singing with your family help?"
+              },
+              {
+                "name": "Auxiliary Firefighter / Fire Watcher Above Ground",
+                "prompt": "What dangers do you face in the dark street pumping water onto incendiary fires while others shelter?"
+              }
+            ],
+            "viewpoints": [
+              {
+                "name": "Child in a Garden Anderson Shelter",
+                "text": "Shivering under woollen blankets listening to distant thuds, feeling braver singing together with Mum by torchlight."
+              },
+              {
+                "name": "Auxiliary Firefighter / Fire Watcher",
+                "text": "Braving smoke, sparks, and falling shrapnel with sand buckets and hoses so incendiary fires do not spread down the street."
+              }
+            ],
+            "modelAnswer": "Child in a Garden Anderson Shelter: \"Shivering under woollen blankets listening to distant thuds, feeling braver singing together with Mum by torchlight.\" Auxiliary Firefighter / Fire Watcher: \"Braving smoke, sparks, and falling shrapnel with sand buckets and hoses so incendiary fires do not spread down the street.\""
+          },
+          {
+            "taskNum": 5,
+            "side": "Side 2",
+            "type": "big_question",
+            "badge": "Extended Writing • WAGOLL",
+            "title": "Historian Mission Challenge • Answering the Enquiry",
+            "prompt": "How did ordinary families and emergency workers protect communities during the Blitz of 1940–1941?",
+            "starter": "During the Blitz of 1940–1941, ordinary British families and emergency volunteers protected their communities through...",
+            "wordBank": [
+              "wailing siren",
+              "Anderson and Morrison shelters",
+              "ARP wardens",
+              "Auxiliary Firefighters"
+            ],
+            "modelAnswer": "British families kept safe during the Blitz of 1940–1941 through clever shelter engineering and brave community teamwork. When the wailing siren sounded across cities from London to Coventry, Liverpool, and Clydebank, families with gardens hurried into corrugated steel Anderson shelters buried under 15 inches of blast-absorbing soil. Families without gardens slept inside strong steel-mesh Morrison table cages indoors or on deep London Underground platforms, while ARP wardens and Auxiliary Firefighters risked their lives fighting fires until the All Clear sounded at dawn."
+          }
+        ]
+      },
+      "spine": {
+        "spreadLabel": "pp. 12–13",
+        "rectoPageLabel": "p. 13",
+        "tasks": [
+          {
+            "taskNum": 1,
+            "title": "Task 1: Shelter Engineering",
+            "badge": "COMPARE & EXPLAIN",
+            "question": "Compare garden Anderson shelters, indoor Morrison table shelters, and London Underground stations. How did each keep families safe?",
+            "connectives": "Families with gardens built... • Indoors, families without gardens... • Deep underground,...",
+            "keyTerms": [
+              "Anderson shelter",
+              "corrugated steel",
+              "15 inches of soil",
+              "Morrison shelter",
+              "Tube platforms"
+            ],
+            "modelAnswer": "Families with gardens built corrugated steel Anderson shelters buried 3 feet deep and covered with 15 inches of soil to block bomb blasts. Indoors, families without gardens received steel-mesh Morrison shelters from 1941, eating meals on top by day and sleeping safely inside the steel cage at night. Deep underground, over 150,000 Londoners sheltered each night on Tube station platforms fitted with triple bunk beds, first-aid posts, and lending libraries."
+          },
+          {
+            "taskNum": 2,
+            "title": "Task 2: Answer Today’s Big Enquiry Question",
+            "badge": "BIG ENQUIRY PARAGRAPH",
+            "question": "How did British families keep safe when bombs fell during the Blitz?",
+            "connectives": "During the Blitz of 1940–1941,... • Families protected themselves by... • Above ground, brave volunteers...",
+            "keyTerms": [
+              "The Blitz",
+              "air raid shelters",
+              "incendiary bombs",
+              "ARP wardens",
+              "Auxiliary Firefighters"
+            ],
+            "modelAnswer": "During the Blitz of 1940–1941, starting on \"Black Saturday\" (7 September 1940), British families kept safe by taking cover in corrugated steel Anderson shelters, indoor Morrison table cages, and deep London Tube stations. Above ground, brave volunteers worked through the raids: the Auxiliary Fire Service fought dockland blazes, while rooftop firewatchers put out firebombs with sandbags and stirrup pumps, even saving St Paul’s Cathedral. Each morning, the Women’s Voluntary Services served hot sweet tea and rehoused bombed-out families."
+          }
+        ]
+      }
+    },
+    "lesson_7": {
+      "lessonId": "lesson_7",
+      "lessonNum": 7,
+      "bookletSpread": "pp. 15–16",
+      "looseWorksheetPdfUrl": "/pdfs/ks2_ww2/lesson_07_dig_for_victory_rationing_worksheet.pdf",
+      "illustrated": {
+        "tasks": [
+          {
+            "taskNum": 1,
+            "side": "Side 1",
+            "type": "source_detective_multi",
+            "badge": "Primary Evidence",
+            "title": "Ration Book & Poster Detective • Fair Shares for All",
+            "sourceCaption": "Source B (Poster): Mary Tunbridge’s Ministry of Information \"Dig for Victory\" poster showing a young child in a white sunhat carrying a hoe and spade.",
+            "subQuestions": [
+              "How did the coupons inside Source A make sure wealthy families could not buy up all the bacon, butter, and sugar in the shops?",
+              "How does Source B persuade ordinary families—even young children—that growing potatoes and carrots helped win the war?"
+            ],
+            "prompt": "How did the coupons inside Source A make sure wealthy families could not buy up all the bacon, butter, and sugar in the shops?",
+            "answerParts": [
+              {
+                "num": 1,
+                "label": "Coupons in Source A",
+                "text": "Shopkeepers snipped or stamped dated coupons for every rationed item, so wealthy shoppers could not buy extra bacon, butter, or sugar without coupons."
+              },
+              {
+                "num": 2,
+                "label": "Source B (\"Dig for Victory\" Poster)",
+                "text": "Showing a young child in a sunhat proudly carrying a spade and hoe persuaded everyone—even schoolchildren—that growing vegetables at home directly helped win the war."
+              }
+            ],
+            "modelAnswer": "1) Coupons in Source A: Shopkeepers snipped or stamped dated coupons for every rationed item, so wealthy shoppers could not buy extra bacon, butter, or sugar without coupons. 2) Source B (\"Dig for Victory\" Poster): Showing a young child in a sunhat proudly carrying a spade and hoe persuaded everyone—even schoolchildren—that growing vegetables at home directly helped win the war."
+          },
+          {
+            "taskNum": 2,
+            "side": "Side 1",
+            "type": "timeline_3step",
+            "badge": "Chronology",
+            "title": "Feeding Island Britain • From Atlantic Ships to Allotments",
+            "prompt": "Complete the 3-step chronological enquiry questions.",
+            "steps": [
+              {
+                "step": 1,
+                "badge": "STEP 1 • ATLANTIC OCEAN",
+                "title": "U-Boat Wolf Packs",
+                "desc": "German submarines sink merchant ships carrying imported sugar, meat, wheat, and fruit.",
+                "prompt": "How did growing potatoes in Britain help save merchant sailors at sea?"
+              },
+              {
+                "step": 2,
+                "badge": "STEP 2 • JAN 1940",
+                "title": "Ration Books Begin",
+                "desc": "Every citizen registers with local shops; buff books for adults, green for toddlers & mothers.",
+                "prompt": "Why did toddlers and expectant mothers get extra milk and orange juice?"
+              },
+              {
+                "step": 3,
+                "badge": "STEP 3 • HOME KITCHENS",
+                "title": "Allotments & Woolton Pie",
+                "desc": "Unrationed garden vegetables fill plates in dishes like Lord Woolton Pie and carrot scones.",
+                "prompt": "Why did British children actually grow healthier under rationing?"
+              }
+            ],
+            "stepAnswers": [
+              {
+                "step": 1,
+                "title": "U-Boat Wolf Packs",
+                "text": "Every ton of potatoes and vegetables grown on British gardens and allotments freed up cargo space on ships and meant fewer sailors had to cross dangerous U-boat waters."
+              },
+              {
+                "step": 2,
+                "title": "Ration Books Begin",
+                "text": "Young children and expectant mothers needed extra calcium and vitamins to grow strong bones and stay healthy even while sugary treats and imported fruit were scarce."
+              },
+              {
+                "step": 3,
+                "title": "Allotments & Woolton Pie",
+                "text": "Guaranteed fair shares of protein and dairy, far less white sugar, extra free school milk and cod liver oil, and plenty of fresh home-grown vegetables made children taller and stronger."
+              }
+            ],
+            "modelAnswer": "Step 1 (U-Boat Wolf Packs): Every ton of potatoes and vegetables grown on British gardens and allotments freed up cargo space on ships and meant fewer sailors had to cross dangerous U-boat waters. Step 2 (Ration Books Begin): Young children and expectant mothers needed extra calcium and vitamins to grow strong bones and stay healthy even while sugary treats and imported fruit were scarce. Step 3 (Allotments & Woolton Pie): Guaranteed fair shares of protein and dairy, far less white sugar, extra free school milk and cod liver oil, and plenty of fresh home-grown vegetables made children taller and stronger."
+          },
+          {
+            "taskNum": 3,
+            "side": "Side 2",
+            "type": "visual_investigation",
+            "badge": "Visual Investigation",
+            "title": "Weekly Adult Ration Allowance & Wartime Kitchen Menu",
+            "prompt": "Inspect and explain all four evidence clues.",
+            "ledgerItems": [
+              {
+                "title": "Only 1 Fresh Egg & 2 oz of Butter Per Week",
+                "prompt": "How did cooks bake cakes and omelettes using dried egg powder and carrots?"
+              },
+              {
+                "title": "Unrationed Potatoes, Carrots, Cabbages & Swedes",
+                "prompt": "Why did families dig up flower lawns and park grass for allotments?"
+              },
+              {
+                "title": "Lord Woolton Pie (Named After the Minister of Food)",
+                "prompt": "What ingredients went into Woolton Pie instead of rationed beef?"
+              },
+              {
+                "title": "Plan Your Own Healthy 1942 Wartime Dinner",
+                "prompt": "Starter, main course, and pudding using ration-friendly ingredients:"
+              }
+            ],
+            "introNote": "",
+            "answerParts": [
+              {
+                "num": 1,
+                "label": "Baking with 1 Egg & 2oz Butter",
+                "text": "Cooks reconstituted tins of dried egg powder with water and grated naturally sweet carrots into cakes and puddings instead of sugar and fat."
+              },
+              {
+                "num": 2,
+                "label": "Digging Up Lawns & Parks",
+                "text": "Fresh vegetables and potatoes were unrationed and filled hungry stomachs while saving ship space."
+              },
+              {
+                "num": 3,
+                "label": "Lord Woolton Pie",
+                "text": "Chopped carrots, potatoes, cauliflower, and swede baked under oatmeal pastry instead of rationed beef."
+              },
+              {
+                "num": 4,
+                "label": "Sample 1942 Dinner",
+                "text": "Allotment leek & potato soup, Lord Woolton vegetable pie, and steamed carrot sponge pudding."
+              }
+            ],
+            "modelAnswer": "1) Baking with 1 Egg & 2oz Butter: Cooks reconstituted tins of dried egg powder with water and grated naturally sweet carrots into cakes and puddings instead of sugar and fat. 2) Digging Up Lawns & Parks: Fresh vegetables and potatoes were unrationed and filled hungry stomachs while saving ship space. 3) Lord Woolton Pie: Chopped carrots, potatoes, cauliflower, and swede baked under oatmeal pastry instead of rationed beef. 4) Sample 1942 Dinner: Allotment leek & potato soup, Lord Woolton vegetable pie, and steamed carrot sponge pudding."
+          },
+          {
+            "taskNum": 4,
+            "side": "Side 2",
+            "type": "thinking_heads",
+            "badge": "Thinking Heads",
+            "title": "Thinking Heads • Two Historical Viewpoints",
+            "prompt": "Write from both historical viewpoints.",
+            "personas": [
+              {
+                "name": "Local Corner Grocer Snipping Ration Coupons",
+                "prompt": "Why must you clip every customer’s registered coupon book fairly, even when neighbours ask for extra sugar or bananas?"
+              },
+              {
+                "name": "Parent Tending an Allotment & Cooking Dinner",
+                "prompt": "How do you use your garden vegetables and small weekly rations to keep your growing children full and healthy?"
+              }
+            ],
+            "viewpoints": [
+              {
+                "name": "Local Corner Grocer",
+                "text": "Clipping every registered coupon book strictly and fairly guarantees poorer families down the road still get their weekly share of butter, bacon, and tea."
+              },
+              {
+                "name": "Parent Tending an Allotment",
+                "text": "Combining small weekly meat and cheese rations with baskets of home-grown potatoes, cabbages, and carrots keeps my children full and healthy."
+              }
+            ],
+            "modelAnswer": "Local Corner Grocer: \"Clipping every registered coupon book strictly and fairly guarantees poorer families down the road still get their weekly share of butter, bacon, and tea.\" Parent Tending an Allotment: \"Combining small weekly meat and cheese rations with baskets of home-grown potatoes, cabbages, and carrots keeps my children full and healthy.\""
+          },
+          {
+            "taskNum": 5,
+            "side": "Side 2",
+            "type": "big_question",
+            "badge": "Extended Writing • WAGOLL",
+            "title": "Historian Mission Challenge • Answering the Enquiry",
+            "prompt": "Why did the British government ration food from January 1940 and ask families to \"Dig for Victory\"?",
+            "starter": "The British government rationed food from January 1940 and asked families to \"Dig for Victory\" because...",
+            "wordBank": [
+              "Atlantic convoys",
+              "U-boats",
+              "ration book",
+              "Dig for Victory"
+            ],
+            "modelAnswer": "Britain rationed food from January 1940 and asked families to \"Dig for Victory\" because the island imported over two-thirds of its food by ship and German U-boats were attacking Atlantic convoys. Registered coupon books guaranteed \"Fair Shares for All\"—such as 1 fresh egg, 2oz of butter, and 4oz of bacon per adult each week—so wealthy shoppers could not buy everything. Meanwhile, growing unrationed potatoes and carrots across 1.4 million allotments saved vital ship space and helped British children grow up healthier."
+          }
+        ]
+      },
+      "spine": {
+        "spreadLabel": "pp. 16–17",
+        "rectoPageLabel": "p. 17",
+        "tasks": [
+          {
+            "taskNum": 1,
+            "title": "Task 1: Ration Books & Fair Shares",
+            "badge": "CAUSE & CONSEQUENCE",
+            "question": "Why did submarine attacks in the Atlantic Ocean force Britain to introduce ration books in January 1940, and how did coupons keep food fair?",
+            "connectives": "Before the war, island Britain... • When U-boats attacked... • Ration coupons meant that...",
+            "keyTerms": [
+              "merchant ships",
+              "Atlantic U-boats",
+              "January 1940",
+              "ration coupons",
+              "fair shares"
+            ],
+            "modelAnswer": "Before the war, island Britain imported over 70% of its food by merchant ships across the Atlantic. When German U-boat submarines sank convoys to starve Britain, the Ministry of Food introduced rationing in January 1940 under the motto \"Fair Shares for All\". Everyone received a paper ration book filled with coupons that shopkeepers snipped each week, ensuring wealthy shoppers could not buy everything while poorer families went hungry — and green books gave mothers and young children extra milk, cod liver oil, and orange juice."
+          },
+          {
+            "taskNum": 2,
+            "title": "Task 2: Answer Today’s Big Enquiry Question",
+            "badge": "BIG ENQUIRY PARAGRAPH",
+            "question": "Why did Britain ration food and ask families to ‘Dig for Victory’?",
+            "connectives": "Britain kept everyone fed in two ways:... • First, rationing ensured... • Second, Dig for Victory meant...",
+            "keyTerms": [
+              "ration book",
+              "1 fresh egg a week",
+              "Dig for Victory",
+              "1.4 million allotments",
+              "Lord Woolton Pie"
+            ],
+            "modelAnswer": "Britain rationed food and launched \"Dig for Victory\" because German U-boats were sinking the ships carrying over 70% of Britain’s food. First, ration books with weekly coupons guaranteed \"Fair Shares for All\", limiting adults to items like one fresh egg and 50g of butter a week. Second, because home-grown vegetables were never rationed, families dug 1.4 million allotments, followed Potato Pete posters, and baked meat-free Lord Woolton Pie. Eating less sugar and more fresh vegetables actually helped British children grow taller and healthier."
+          }
+        ]
+      }
+    },
+    "lesson_8": {
+      "lessonId": "lesson_8",
+      "lessonNum": 8,
+      "bookletSpread": "pp. 17–18",
+      "looseWorksheetPdfUrl": "/pdfs/ks2_ww2/lesson_08_women_at_war_land_army_worksheet.pdf",
+      "illustrated": {
+        "tasks": [
+          {
+            "taskNum": 1,
+            "side": "Side 1",
+            "type": "source_detective_multi",
+            "badge": "Primary Evidence",
+            "title": "Visual Source Detective • Farms and Munitions Factories",
+            "sourceCaption": "Source B (Photograph, 1942): Women factory workers carefully inspecting metal artillery shells on a wartime production line.",
+            "subQuestions": [
+              "Look at Source A (the Land Army harvest watercolour) and Source B (munitions workers). What practical clothes and tools do you notice?",
+              "Why would Britain’s food supply and air defence have struggled without millions of women stepping into these skilled jobs?"
+            ],
+            "prompt": "Look at Source A (the Land Army harvest watercolour) and Source B (munitions workers). What practical clothes and tools do you notice?",
+            "answerParts": [
+              {
+                "num": 1,
+                "label": "Practical Clothes & Tools (Sources A & B)",
+                "text": "Land Girls wear sturdy jumpers, breeches, and boots with pitchforks for heavy harvest labour; munitions workers wear protective overalls and hair coverings while measuring metal shells with precision gauges."
+              },
+              {
+                "num": 2,
+                "label": "Why Britain Needed Millions of Women",
+                "text": "With millions of men away in the forces, women harvested food during the U-boat blockade and built the shells, Spitfires, and radar networks defending Britain."
+              }
+            ],
+            "modelAnswer": "1) Practical Clothes & Tools (Sources A & B): Land Girls wear sturdy jumpers, breeches, and boots with pitchforks for heavy harvest labour; munitions workers wear protective overalls and hair coverings while measuring metal shells with precision gauges. 2) Why Britain Needed Millions of Women: With millions of men away in the forces, women harvested food during the U-boat blockade and built the shells, Spitfires, and radar networks defending Britain."
+          },
+          {
+            "taskNum": 2,
+            "side": "Side 1",
+            "type": "timeline_3step",
+            "badge": "Chronology",
+            "title": "Mobilising Women • 1939 Volunteers to 1943 Peak",
+            "prompt": "Complete the 3-step chronological enquiry questions.",
+            "steps": [
+              {
+                "step": 1,
+                "badge": "STEP 1 • 1939–1940",
+                "title": "Volunteers Step Forward",
+                "desc": "Millions of men join the forces; women volunteer for the revived Land Army, nursing, and WVS.",
+                "prompt": "Why were farms and factories suddenly short of workers?"
+              },
+              {
+                "step": 2,
+                "badge": "STEP 2 • DEC 1941",
+                "title": "National Service Act",
+                "desc": "Unmarried women aged 20–30 are legally called up to choose farming, factories, or auxiliary services.",
+                "prompt": "Why was December 1941 a turning point in British history?"
+              },
+              {
+                "step": 3,
+                "badge": "STEP 3 • 1943 PEAK",
+                "title": "Over 7 Million Women",
+                "desc": "Women build Spitfires, fell timber, run radar stations, and harvest crops across Britain.",
+                "prompt": "How did wartime jobs change attitudes towards what women could do?"
+              }
+            ],
+            "stepAnswers": [
+              {
+                "step": 1,
+                "title": "Volunteers Step Forward",
+                "text": "Millions of young British men had left their peacetime jobs on farms, in mines, and in workshops to serve as soldiers, sailors, and airmen overseas."
+              },
+              {
+                "step": 2,
+                "title": "National Service Act",
+                "text": "For the first time in British history, Parliament passed a law calling up unmarried women aged 20 to 30 for essential national war work."
+              },
+              {
+                "step": 3,
+                "title": "Over 7 Million Women",
+                "text": "Seeing women drive tractors, fell timber, build Spitfires, operate radar, and ferry warplanes proved they could master tough skilled jobs once reserved only for men."
+              }
+            ],
+            "modelAnswer": "Step 1 (Volunteers Step Forward): Millions of young British men had left their peacetime jobs on farms, in mines, and in workshops to serve as soldiers, sailors, and airmen overseas. Step 2 (National Service Act): For the first time in British history, Parliament passed a law calling up unmarried women aged 20 to 30 for essential national war work. Step 3 (Over 7 Million Women): Seeing women drive tractors, fell timber, build Spitfires, operate radar, and ferry warplanes proved they could master tough skilled jobs once reserved only for men."
+          },
+          {
+            "taskNum": 3,
+            "side": "Side 2",
+            "type": "visual_investigation",
+            "badge": "Visual Investigation",
+            "title": "Four Vital Wartime Roles • Duties and Hazards",
+            "prompt": "Inspect and explain all four evidence clues.",
+            "ledgerItems": [
+              {
+                "title": "Women's Land Army ('Land Girls' — 80,000 Workers)",
+                "prompt": "What tough jobs did Land Girls do in winter mud from 5:00am?"
+              },
+              {
+                "title": "Women's Timber Corps ('Lumberjills')",
+                "prompt": "Why did Lumberjills saw down tall pine trees for coal mines and railways?"
+              },
+              {
+                "title": "Munitions Factory 'Canary Girls' & Aircraft Builders",
+                "prompt": "Why were shell-packers nicknamed \"Canary Girls\", and what risks did they face?"
+              },
+              {
+                "title": "ATS, WAAF, WRNS & ATA Ferry Pilots",
+                "prompt": "How did uniformed women support the army, navy, and Royal Air Force?"
+              }
+            ],
+            "introNote": "",
+            "answerParts": [
+              {
+                "num": 1,
+                "label": "Women’s Land Army (80,000)",
+                "text": "Milking cows before dawn, driving tractors, ploughing clay fields, digging ditches, and harvesting crops."
+              },
+              {
+                "num": 2,
+                "label": "Lumberjills (Timber Corps)",
+                "text": "Sawing down tall pine trees so coal mines had wooden pit props to stay open."
+              },
+              {
+                "num": 3,
+                "label": "Canary Girls",
+                "text": "Toxic yellow TNT powder stained their skin and hair bright yellow, and a single metal spark could cause an explosion."
+              },
+              {
+                "num": 4,
+                "label": "ATS, WAAF, WRNS & ATA",
+                "text": "Operated coastal radar screens and anti-aircraft searchlights, crewed naval bases, and ferried warplanes."
+              }
+            ],
+            "modelAnswer": "1) Women’s Land Army (80,000): Milking cows before dawn, driving tractors, ploughing clay fields, digging ditches, and harvesting crops. 2) Lumberjills (Timber Corps): Sawing down tall pine trees so coal mines had wooden pit props to stay open. 3) Canary Girls: Toxic yellow TNT powder stained their skin and hair bright yellow, and a single metal spark could cause an explosion. 4) ATS, WAAF, WRNS & ATA: Operated coastal radar screens and anti-aircraft searchlights, crewed naval bases, and ferried warplanes."
+          },
+          {
+            "taskNum": 4,
+            "side": "Side 2",
+            "type": "thinking_heads",
+            "badge": "Thinking Heads",
+            "title": "Thinking Heads • Two Historical Viewpoints",
+            "prompt": "Write from both historical viewpoints.",
+            "personas": [
+              {
+                "name": "\"Canary Girl\" Working a Munitions Night Shift",
+                "prompt": "What safety rules must you follow around explosive TNT powder that stains your skin yellow, and why are you proud of your work?"
+              },
+              {
+                "name": "Former City Typist Working as a Land Girl or Lumberjill",
+                "prompt": "How have your hands and daily routine changed moving from a city office to driving tractors or sawing timber?"
+              }
+            ],
+            "viewpoints": [
+              {
+                "name": "\"Canary Girl\" on Night Shift",
+                "text": "Wearing wooden-soled shoes with no metal hairpins so nothing sparks near TNT powder—my hands and hair are stained yellow, but every shell protects our troops."
+              },
+              {
+                "name": "Former Typist Turned Land Girl",
+                "text": "My hands are calloused from tractor steering wheels and frosty 5am milking, yet I feel proud seeing fields of wheat ready for harvest."
+              }
+            ],
+            "modelAnswer": "\"Canary Girl\" on Night Shift: \"Wearing wooden-soled shoes with no metal hairpins so nothing sparks near TNT powder—my hands and hair are stained yellow, but every shell protects our troops.\" Former Typist Turned Land Girl: \"My hands are calloused from tractor steering wheels and frosty 5am milking, yet I feel proud seeing fields of wheat ready for harvest.\""
+          },
+          {
+            "taskNum": 5,
+            "side": "Side 2",
+            "type": "big_question",
+            "badge": "Extended Writing • WAGOLL",
+            "title": "Historian Mission Challenge • Answering the Enquiry",
+            "prompt": "How did women on farms, in forests, and in factories keep Britain fighting during the Second World War?",
+            "starter": "Women kept Britain fighting during the Second World War by stepping into skilled, essential jobs across...",
+            "wordBank": [
+              "1941 National Service Act",
+              "Land Girls",
+              "Canary Girls",
+              "radar and Spitfires"
+            ],
+            "modelAnswer": "Women’s work on farms, in forests, and in factories kept Britain fighting throughout the Second World War. After Parliament passed the December 1941 National Service Act calling up unmarried women aged 20 to 30, over 80,000 Land Girls harvested food and Lumberjills cut timber for coal mines. In munitions factories, nearly a million women including \"Canary Girls\" filled artillery shells despite dangerous TNT powder, while women in the ATS, WAAF, and ATA operated radar and ferried Spitfires to RAF airfields."
+          }
+        ]
+      },
+      "spine": {
+        "spreadLabel": "pp. 18–19",
+        "rectoPageLabel": "p. 19",
+        "tasks": [
+          {
+            "taskNum": 1,
+            "title": "Task 1: Wartime Jobs Compared",
+            "badge": "ROLES & EVIDENCE",
+            "question": "Describe the vital work carried out by Land Girls on farms, Lumberjills in forests, and \"Canary Girls\" inside munitions factories.",
+            "connectives": "Across the countryside, Land Girls... • In British forests, Lumberjills... • Inside dangerous factories,...",
+            "keyTerms": [
+              "80,000 Land Girls",
+              "Lumberjills",
+              "Canary Girls",
+              "artillery shells",
+              "yellow skin"
+            ],
+            "modelAnswer": "Across the countryside, over 80,000 Land Girls in the Women’s Land Army kept Britain fed by ploughing fields, milking cows, harvesting wheat, and catching rats. In British forests, Lumberjills of the Women’s Timber Corps swung heavy axes and saws to fell pine trees for coal-mine pit props, telegraph poles, and military crates. Inside dangerous munitions factories, nearly a million women made shells; workers packing toxic powder were nicknamed \"Canary Girls\" because chemicals stained their skin yellow, and they wore wooden-soled shoes to prevent sparks."
+          },
+          {
+            "taskNum": 2,
+            "title": "Task 2: Answer Today’s Big Enquiry Question",
+            "badge": "BIG ENQUIRY PARAGRAPH",
+            "question": "How did women’s work on farms and in factories keep Britain fighting?",
+            "connectives": "From December 1941 onwards,... • Millions of women stepped into... • Furthermore, women in uniform...",
+            "keyTerms": [
+              "conscription",
+              "1941 National Service Act",
+              "munitions",
+              "ATS & WAAF",
+              "ATA Spitfire pilots"
+            ],
+            "modelAnswer": "From December 1941 onwards, the National Service Act called up unmarried women aged 20 to 30 to fill vital jobs while millions of men fought overseas. On the land, 80,000 Land Girls grew food and Lumberjills felled timber for mines and crates. Inside factories, nearly a million women — including \"Canary Girls\" — built the shells and weapons the armed forces needed. Furthermore, women served in uniform like Princess Elizabeth in the ATS, while 168 female ATA pilots ferried Spitfires and Lancaster bombers from factories to RAF airfields."
+          }
+        ]
+      }
+    },
+    "lesson_9": {
+      "lessonId": "lesson_9",
+      "lessonNum": 9,
+      "bookletSpread": "pp. 19–20",
+      "looseWorksheetPdfUrl": "/pdfs/ks2_ww2/lesson_09_bletchley_codebreakers_worksheet.pdf",
+      "illustrated": {
+        "tasks": [
+          {
+            "taskNum": 1,
+            "side": "Side 1",
+            "type": "source_detective_multi",
+            "badge": "Primary Evidence",
+            "title": "Machine Detective • Enigma & Alan Turing's Bombe",
+            "sourceCaption": "Source B (Photograph): Spinning metal drums on a Bombe machine operated by Wrens at Bletchley Park to find daily Enigma settings.",
+            "subQuestions": [
+              "Why couldn’t human codebreakers solve Enigma’s daily settings using only pencil and paper before the clock struck midnight?",
+              "Looking at Source B, how did Alan Turing and Gordon Welchman’s Bombe machine help codebreakers crack German messages each morning?"
+            ],
+            "prompt": "Why couldn’t human codebreakers solve Enigma’s daily settings using only pencil and paper before the clock struck midnight?",
+            "answerParts": [
+              {
+                "num": 1,
+                "label": "Why Pencil & Paper Alone Couldn’t Crack Enigma in Time",
+                "text": "Enigma had over 158 million million million possible settings and German operators changed the key every midnight, giving codebreakers less than 24 hours."
+              },
+              {
+                "num": 2,
+                "label": "How the Bombe Helped (Source B)",
+                "text": "Its rows of spinning electrical drums tested thousands of wheel combinations automatically using clues like German weather reports to rule out wrong settings each morning."
+              }
+            ],
+            "modelAnswer": "1) Why Pencil & Paper Alone Couldn’t Crack Enigma in Time: Enigma had over 158 million million million possible settings and German operators changed the key every midnight, giving codebreakers less than 24 hours. 2) How the Bombe Helped (Source B): Its rows of spinning electrical drums tested thousands of wheel combinations automatically using clues like German weather reports to rule out wrong settings each morning."
+          },
+          {
+            "taskNum": 2,
+            "side": "Side 1",
+            "type": "timeline_3step",
+            "badge": "Chronology",
+            "title": "The Secret Signal Pipeline • Radio Wave to Safe Convoy",
+            "prompt": "Complete the 3-step chronological enquiry questions.",
+            "steps": [
+              {
+                "step": 1,
+                "badge": "STEP 1 • Y-STATIONS",
+                "title": "Listening to Morse Radio",
+                "desc": "Wireless listeners copy down scrambled 5-letter German Morse groups and rush them to Bletchley.",
+                "prompt": "Why did messages seem like nonsense letters at first?"
+              },
+              {
+                "step": 2,
+                "badge": "STEP 2 • WOODEN HUTS",
+                "title": "Running the Bombe",
+                "desc": "Mathematicians and Wrens use weather clues and Bombe drums to find that day’s Enigma key.",
+                "prompt": "Why were predictable German weather forecasts such a helpful clue?"
+              },
+              {
+                "step": 3,
+                "badge": "STEP 3 • ULTRA SECRET",
+                "title": "Saving Atlantic Ships",
+                "desc": "Decoded \"Ultra\" warnings steer Allied food convoys safely away from U-boat wolf packs.",
+                "prompt": "How did codebreaking in Buckinghamshire keep food on British tables?"
+              }
+            ],
+            "stepAnswers": [
+              {
+                "step": 1,
+                "title": "Listening to Morse Radio",
+                "text": "German Enigma machines scrambled every plain letter through spinning wired rotors and plugboard cables, turning real orders into random-looking Morse letters."
+              },
+              {
+                "step": 2,
+                "title": "Running the Bombe",
+                "text": "Because German ships sent daily weather reports using repeated words like \"Wetter\", codebreakers could use those \"cribs\" to let Alan Turing's Bombe machine rule out false rotor keys fast."
+              },
+              {
+                "step": 3,
+                "title": "Saving Atlantic Ships",
+                "text": "Secret \"Ultra\" intelligence from Bletchley Park showed where German U-boats were waiting so Allied food convoys could steer safely around wolf packs to British ports."
+              }
+            ],
+            "modelAnswer": "Step 1 (Listening to Morse Radio): German Enigma machines scrambled every plain letter through spinning wired rotors and plugboard cables, turning real orders into random-looking Morse letters. Step 2 (Running the Bombe): Because German ships sent daily weather reports using repeated words like \"Wetter\", codebreakers could use those \"cribs\" to let Alan Turing's Bombe machine rule out false rotor keys fast. Step 3 (Saving Atlantic Ships): Secret \"Ultra\" intelligence from Bletchley Park showed where German U-boats were waiting so Allied food convoys could steer safely around wolf packs to British ports."
+          },
+          {
+            "taskNum": 3,
+            "side": "Side 2",
+            "type": "visual_investigation",
+            "badge": "Visual Investigation",
+            "title": "Cipher Challenge & The 30-Year Official Secret",
+            "prompt": "Inspect and explain all four evidence clues.",
+            "ledgerItems": [
+              {
+                "title": "Spinning Numbered Wheels & Plugboard Wires",
+                "prompt": "How did Enigma scramble a letter if you pressed the same key twice?"
+              },
+              {
+                "title": "10,000 Staff — Around 75% Women (Wrens & Clerks)",
+                "prompt": "Why was Bletchley Park a giant team effort rather than one lone inventor?"
+              },
+              {
+                "title": "Signing the Official Secrets Act",
+                "prompt": "What would have happened if Germany found out Britain could read Enigma?"
+              },
+              {
+                "title": "Keeping Silent for 30 Years After 1945",
+                "prompt": "Why couldn’t codebreakers tell even their parents what they had done?"
+              }
+            ],
+            "introNote": "Cipher Wheel Solution: I V U F J H I U = H U T E I G H T (\"HUT EIGHT\" — Alan Turing’s Naval Enigma hut!).",
+            "answerParts": [
+              {
+                "num": 1,
+                "label": "Pressing the Same Key Twice",
+                "text": "Each key press stepped the rotors forward a notch, creating a brand-new electrical path so pressing A twice lit up two different letters."
+              },
+              {
+                "num": 2,
+                "label": "Giant Team Effort (75% Women)",
+                "text": "Needed wireless listeners, engineers, mathematicians, and thousands of Wrens and clerks working 24-hour shifts."
+              },
+              {
+                "num": 3,
+                "label": "Official Secrets Act",
+                "text": "If Germany suspected Enigma was broken, it would replace the cipher immediately."
+              },
+              {
+                "num": 4,
+                "label": "Silent for 30 Years",
+                "text": "Wartime oaths remained classified until the 1970s, so workers never even told their parents."
+              }
+            ],
+            "modelAnswer": "Cipher Wheel Solution: I V U F J H I U = H U T E I G H T (\"HUT EIGHT\" — Alan Turing’s Naval Enigma hut!). 1) Pressing the Same Key Twice: Each key press stepped the rotors forward a notch, creating a brand-new electrical path so pressing A twice lit up two different letters. 2) Giant Team Effort (75% Women): Needed wireless listeners, engineers, mathematicians, and thousands of Wrens and clerks working 24-hour shifts. 3) Official Secrets Act: If Germany suspected Enigma was broken, it would replace the cipher immediately. 4) Silent for 30 Years: Wartime oaths remained classified until the 1970s, so workers never even told their parents."
+          },
+          {
+            "taskNum": 4,
+            "side": "Side 2",
+            "type": "thinking_heads",
+            "badge": "Thinking Heads",
+            "title": "Thinking Heads • Two Historical Viewpoints",
+            "prompt": "Write from both historical viewpoints.",
+            "personas": [
+              {
+                "name": "Alan Turing Working Against the Clock in Hut 8",
+                "prompt": "Why is building a fast logical machine before midnight resets so urgent for sailors crossing the Atlantic?"
+              },
+              {
+                "name": "Young Wren Operating a Clattering Bombe Machine",
+                "prompt": "What is it like working long shifts on top-secret machines while telling your family you only do \"office filing\"?"
+              }
+            ],
+            "viewpoints": [
+              {
+                "name": "Alan Turing in Hut 8",
+                "text": "Every hour saved finding today’s Naval Enigma key before midnight means Atlantic merchant ships can dodge U-boat wolf packs tonight."
+              },
+              {
+                "name": "Young Wren Operating a Bombe",
+                "text": "My ears ring from clattering metal drums on night shift, yet when I go home on leave I simply smile and say I do dull office filing."
+              }
+            ],
+            "modelAnswer": "Alan Turing in Hut 8: \"Every hour saved finding today’s Naval Enigma key before midnight means Atlantic merchant ships can dodge U-boat wolf packs tonight.\" Young Wren Operating a Bombe: \"My ears ring from clattering metal drums on night shift, yet when I go home on leave I simply smile and say I do dull office filing.\""
+          },
+          {
+            "taskNum": 5,
+            "side": "Side 2",
+            "type": "big_question",
+            "badge": "Extended Writing • WAGOLL",
+            "title": "Historian Mission Challenge • Answering the Enquiry",
+            "prompt": "How did secret codebreakers working at Bletchley Park help shorten the Second World War?",
+            "starter": "Secret codebreakers at Bletchley Park helped shorten the Second World War and save countless lives by...",
+            "wordBank": [
+              "Enigma cipher",
+              "Alan Turing’s Bombe",
+              "Wrens",
+              "Atlantic convoys"
+            ],
+            "modelAnswer": "Secret codebreakers at Bletchley Park helped win and shorten the Second World War by cracking Germany’s Enigma cipher. Because Enigma had 158 million million million settings and reset every midnight, Alan Turing and Gordon Welchman designed spinning Bombe machines to find the daily key rapidly. Around 7,500 women—three-quarters of Station X’s 10,000 staff—operated machines and wireless stations while keeping total silence under the Official Secrets Act, allowing \"Ultra\" warnings to steer Atlantic food convoys safely past U-boats."
+          }
+        ]
+      },
+      "spine": {
+        "spreadLabel": "pp. 20–21",
+        "rectoPageLabel": "p. 21",
+        "tasks": [
+          {
+            "taskNum": 1,
+            "title": "Task 1: Cracking the Enigma Machine",
+            "badge": "PROBLEM & SOLUTION",
+            "question": "Why was the German Enigma cipher machine so difficult for humans to solve, and how did Alan Turing’s Bombe machine help crack it?",
+            "connectives": "The Enigma machine scrambled... • Every midnight, operators... • To beat the clock, Alan Turing...",
+            "keyTerms": [
+              "Enigma rotors",
+              "plugboard wires",
+              "midnight reset",
+              "Alan Turing",
+              "Bombe machine"
+            ],
+            "modelAnswer": "The German Enigma machine was impossible for humans to solve by hand because its spinning wired rotors and electrical plugboard created over 158 million million million possible settings, and operators changed the code at midnight every night. Building on vital clues shared by Polish mathematicians, Alan Turing and Gordon Welchman invented an electric machine called the Bombe at Bletchley Park. Using daily German weather forecasts, the Bombe’s spinning drums ruled out wrong settings in minutes so messages could be read in time."
+          },
+          {
+            "taskNum": 2,
+            "title": "Task 2: Answer Today’s Big Enquiry Question",
+            "badge": "BIG ENQUIRY PARAGRAPH",
+            "question": "How did secret codebreakers at Bletchley Park help win the war?",
+            "connectives": "Secret work at Bletchley Park helped... • Over 7,500 women operated... • By reading U-boat messages,...",
+            "keyTerms": [
+              "Bletchley Park",
+              "Station X",
+              "WRNS (\"Wrens\")",
+              "Official Secrets Act",
+              "Atlantic convoys"
+            ],
+            "modelAnswer": "Secret codebreakers at Bletchley Park (\"Station X\") helped win the war by breaking Germany’s Enigma codes using Alan Turing’s Bombe machine and Tommy Flowers’s Colossus computer. Around 7,500 female Wrens and civilian women worked eight-hour shifts wiring machines, logging signals, and translating messages, keeping silent under the Official Secrets Act until the 1970s. Their top-secret Ultra intelligence steered ships safely past U-boats and helped plan D-Day, shortening the Second World War by at least two years and saving millions of lives."
+          }
+        ]
+      }
+    },
+    "lesson_10": {
+      "lessonId": "lesson_10",
+      "lessonNum": 10,
+      "bookletSpread": "pp. 21–22",
+      "looseWorksheetPdfUrl": "/pdfs/ks2_ww2/lesson_10_ve_day_remembrance_worksheet.pdf",
+      "illustrated": {
+        "tasks": [
+          {
+            "taskNum": 1,
+            "side": "Side 1",
+            "type": "source_detective_multi",
+            "badge": "Primary Evidence",
+            "title": "VE Day Photo Detective • Joy Amid Bomb Rubble",
+            "sourceCaption": "Source B (Photograph, May 1945): Children smiling at a neighbourhood VE Day street party table decorated with flags.",
+            "subQuestions": [
+              "Look closely at Sources A and B. How did ordinary streets and families celebrate peace in Europe on Tuesday 8 May 1945?",
+              "Why were many VE Day street parties held right beside bomb-damaged houses, and how could neighbours host parties while food was still rationed?"
+            ],
+            "prompt": "Look closely at Sources A and B. How did ordinary streets and families celebrate peace in Europe on Tuesday 8 May 1945?",
+            "answerParts": [
+              {
+                "num": 1,
+                "label": "Celebrating Peace (Sources A & B)",
+                "text": "Huge crowds cheered along Whitehall, tore down blackout curtains, hung Union Flag bunting, and laid long tables in neighbourhood streets for children’s parties."
+              },
+              {
+                "num": 2,
+                "label": "Bomb-Damaged Streets & Rationed Food",
+                "text": "Over 2 million British homes had been damaged by raids, and neighbours pooled saved sugar, jam, and margarine coupons so every child on the street could share sandwiches and cake."
+              }
+            ],
+            "modelAnswer": "1) Celebrating Peace (Sources A & B): Huge crowds cheered along Whitehall, tore down blackout curtains, hung Union Flag bunting, and laid long tables in neighbourhood streets for children’s parties. 2) Bomb-Damaged Streets & Rationed Food: Over 2 million British homes had been damaged by raids, and neighbours pooled saved sugar, jam, and margarine coupons so every child on the street could share sandwiches and cake."
+          },
+          {
+            "taskNum": 2,
+            "side": "Side 1",
+            "type": "timeline_3step",
+            "badge": "Chronology",
+            "title": "Peace & Rebuilding Timeline • 1945 to 1954",
+            "prompt": "Complete the 3-step chronological enquiry questions.",
+            "steps": [
+              {
+                "step": 1,
+                "badge": "STEP 1 • 8 MAY 1945",
+                "title": "Victory in Europe (VE Day)",
+                "desc": "Churchill broadcasts at 3:00pm; streetlamps shine again and crowds cheer at Buckingham Palace.",
+                "prompt": "Why was switching streetlamps back on after six dark years magical for children?"
+              },
+              {
+                "step": 2,
+                "badge": "STEP 2 • 15 AUG 1945",
+                "title": "VJ Day Ends World War II",
+                "desc": "Three months after VE Day, fighting in Asia and the Pacific finally ends on Victory over Japan Day.",
+                "prompt": "Why did families with soldiers in Asia still worry on VE Day in May?"
+              },
+              {
+                "step": 3,
+                "badge": "STEP 3 • 1945–1954",
+                "title": "Rebuilding & Remembrance",
+                "desc": "New homes built, the National Health Service (NHS) opens in 1948, and rationing ends in July 1954.",
+                "prompt": "Why did rebuilding bombed cities and ending rationing take nine years?"
+              }
+            ],
+            "stepAnswers": [
+              {
+                "step": 1,
+                "title": "Step 1",
+                "text": "Step 1 (Victory in Europe (VE Day)): Many young children had never seen brightly lit streets, glowing shop windows, or celebratory bonfires before, so tearing down blackout curtains felt magical and meant night bombing was over."
+              },
+              {
+                "step": 2,
+                "title": "VJ Day Ends World War II",
+                "text": "Although war in Europe had ended on 8 May 1945, bitter fighting against Japan in Asia continued for three more months until VJ Day on 15 August 1945."
+              },
+              {
+                "step": 3,
+                "title": "Rebuilding & Remembrance",
+                "text": "Over two million homes had been damaged or destroyed and Britain faced huge war debts and ship shortages, so food rationing lasted until 1954 while new council homes and the 1948 NHS were built."
+              }
+            ],
+            "modelAnswer": "Step 1 (Step 1): Step 1 (Victory in Europe (VE Day)): Many young children had never seen brightly lit streets, glowing shop windows, or celebratory bonfires before, so tearing down blackout curtains felt magical and meant night bombing was over. Step 2 (VJ Day Ends World War II): Although war in Europe had ended on 8 May 1945, bitter fighting against Japan in Asia continued for three more months until VJ Day on 15 August 1945. Step 3 (Rebuilding & Remembrance): Over two million homes had been damaged or destroyed and Britain faced huge war debts and ship shortages, so food rationing lasted until 1954 while new council homes and the 1948 NHS were built."
+          },
+          {
+            "taskNum": 3,
+            "side": "Side 2",
+            "type": "visual_investigation",
+            "badge": "Visual Investigation",
+            "title": "\"Laughter Through Tears\" & Why We Remember",
+            "prompt": "Inspect and explain all four evidence clues.",
+            "ledgerItems": [
+              {
+                "title": "Sharing Saved Sugar, Jam & Margarine Coupons",
+                "prompt": "How did neighbours work together so every child had cake and sandwiches?"
+              },
+              {
+                "title": "Empty Chairs at Family Tables",
+                "prompt": "Why did many adults feel quiet grief alongside relief on 8 May 1945?"
+              },
+              {
+                "title": "Rebuilding Bombed Homes & Founding the NHS (1948)",
+                "prompt": "How did wartime teamwork inspire Britain to build a fairer peacetime society?"
+              },
+              {
+                "title": "Poppies & the Cenotaph on Remembrance Sunday",
+                "prompt": "Why do communities across Britain and the Commonwealth still remember today?"
+              }
+            ],
+            "introNote": "",
+            "answerParts": [
+              {
+                "num": 1,
+                "label": "Sharing Saved Coupons",
+                "text": "Neighbours each brought a spoonful of saved sugar, jam, flour, or margarine to bake cakes together for the street’s children."
+              },
+              {
+                "num": 2,
+                "label": "Empty Chairs",
+                "text": "Over 450,000 British soldiers and civilians had died, and families still worried for loved ones fighting in Asia until VJ Day (15 Aug 1945)."
+              },
+              {
+                "num": 3,
+                "label": "Rebuilding & the 1948 NHS",
+                "text": "Sharing wartime hardships inspired people to build new homes and free healthcare for rich and poor alike."
+              },
+              {
+                "num": 4,
+                "label": "Poppies & Remembrance",
+                "text": "Honours service and sacrifice across Britain and the Commonwealth so future generations value peace."
+              }
+            ],
+            "modelAnswer": "1) Sharing Saved Coupons: Neighbours each brought a spoonful of saved sugar, jam, flour, or margarine to bake cakes together for the street’s children. 2) Empty Chairs: Over 450,000 British soldiers and civilians had died, and families still worried for loved ones fighting in Asia until VJ Day (15 Aug 1945). 3) Rebuilding & the 1948 NHS: Sharing wartime hardships inspired people to build new homes and free healthcare for rich and poor alike. 4) Poppies & Remembrance: Honours service and sacrifice across Britain and the Commonwealth so future generations value peace."
+          },
+          {
+            "taskNum": 4,
+            "side": "Side 2",
+            "type": "thinking_heads",
+            "badge": "Thinking Heads",
+            "title": "Thinking Heads • Two Historical Viewpoints",
+            "prompt": "Write from both historical viewpoints.",
+            "personas": [
+              {
+                "name": "Young Child Staying Up Late at a VE Day Street Party",
+                "prompt": "What is it like seeing bright streetlamps, bonfires, and bunting for the first time without fearing the air raid siren?"
+              },
+              {
+                "name": "Parent Smiling at the Party While Remembering Lost Loved Ones",
+                "prompt": "Why did people call VE Day a day of \"laughter through tears\" as you watch the children celebrate?"
+              }
+            ],
+            "viewpoints": [
+              {
+                "name": "Young Child at a VE Day Street Party",
+                "text": "Magical staying up late seeing glowing streetlamps, bonfires, and red-white-and-blue flags without ever fearing the air raid siren again!"
+              },
+              {
+                "name": "Bereaved Parent at the Party",
+                "text": "Clapping and smiling for the children’s joy while quietly remembering a loved one who never came home."
+              }
+            ],
+            "modelAnswer": "Young Child at a VE Day Street Party: \"Magical staying up late seeing glowing streetlamps, bonfires, and red-white-and-blue flags without ever fearing the air raid siren again!\" Bereaved Parent at the Party: \"Clapping and smiling for the children’s joy while quietly remembering a loved one who never came home.\""
+          },
+          {
+            "taskNum": 5,
+            "side": "Side 2",
+            "type": "big_question",
+            "badge": "Extended Writing • WAGOLL",
+            "title": "Historian Mission Challenge • Answering the Enquiry",
+            "prompt": "Why was VE Day on 8 May 1945 a day of both joyful street parties and quiet sadness for British families?",
+            "starter": "VE Day on 8 May 1945 was a day of both joyful celebration and quiet sadness across Britain because...",
+            "wordBank": [
+              "Winston Churchill",
+              "street parties",
+              "450,000 fallen",
+              "VJ Day"
+            ],
+            "modelAnswer": "VE Day on 8 May 1945 brought both joyful street parties and quiet sadness across Britain. After Winston Churchill announced at 3:00pm that war in Europe was won, neighbours tore down blackout curtains, hung bunting, and pooled saved ration coupons to give children cakes and sandwiches in the street. At the same time, families grieved for over 450,000 British military and civilian dead, stood beside bombed houses, and worried for soldiers still fighting in Asia until VJ Day in August 1945."
+          }
+        ]
+      },
+      "spine": {
+        "spreadLabel": "pp. 22–23",
+        "rectoPageLabel": "p. 23",
+        "tasks": [
+          {
+            "taskNum": 1,
+            "title": "Task 1: Street Parties & Ration Coupons",
+            "badge": "CELEBRATION & CHANGE",
+            "question": "How did neighbours celebrate Victory in Europe Day on 8 May 1945 while rationing was still in place, and how did Britain rebuild by 1948?",
+            "connectives": "On 8 May 1945, families... • Because food was still rationed,... • After the war, Britain rebuilt...",
+            "keyTerms": [
+              "8 May 1945",
+              "Winston Churchill",
+              "shared coupons",
+              "prefab homes",
+              "National Health Service (1948)"
+            ],
+            "modelAnswer": "On Tuesday 8 May 1945, after Prime Minister Winston Churchill announced at 3:00pm that war in Europe was over, crowds cheered at Whitehall and Trafalgar Square as blackout curtains came down. Even though rationing lasted until 1954, neighbours hosted joyful street parties with red, white, and blue bunting, cakes, and bonfires. After the war, Britain rebuilt over 2 million bomb-damaged homes with council and prefab houses, and in 1948 founded the National Health Service (NHS) so everyone could see a doctor free."
+          },
+          {
+            "taskNum": 2,
+            "title": "Task 2: Answer Today’s Big Enquiry Question",
+            "badge": "BIG ENQUIRY PARAGRAPH",
+            "question": "Why did VE Day bring both street parties and sadness across Britain?",
+            "connectives": "VE Day brought huge relief because... • Yet amid the bunting and music,... • Today, we still remember...",
+            "keyTerms": [
+              "VE Day",
+              "street parties",
+              "empty chairs",
+              "Far East (VJ Day)",
+              "The Cenotaph & poppies"
+            ],
+            "modelAnswer": "VE Day on 8 May 1945 brought huge relief and joyful street parties because Nazi Germany had surrendered unconditionally after nearly six years of war in Europe. Yet amid the bunting and bonfires, many families felt deep sadness mourning over 380,000 British service personnel and 67,000 civilians who had been killed, while soldiers were still fighting Japan in Asia until VJ Day on 15 August 1945. Today, Britain still honours that sacrifice every 11 November at The Cenotaph with a two-minute silence and the red poppy."
+          }
+        ]
+      }
+    },
+    "lesson_11": {
+      "lessonId": "lesson_11",
+      "lessonNum": 11,
+      "bookletSpread": "pp. 23–24",
+      "looseWorksheetPdfUrl": "/pdfs/ks2_ww2/lesson_11_windermere_children_worksheet.pdf",
+      "illustrated": {
+        "tasks": [
+          {
+            "taskNum": 1,
+            "side": "Side 1",
+            "type": "source_detective_multi",
+            "badge": "Primary Evidence",
+            "title": "Arrival & Recovery Detective • Stepping Onto Safe British Soil",
+            "sourceCaption": "Source B (Photograph, Aug 1945): Smiling child survivors peering from an RAF Short Stirling doorway with their suitcase as a British helper lifts the youngest down (Imperial War Museum, Public Domain).",
+            "subQuestions": [
+              "Look closely at Source B. What clues in the children’s faces and the helper’s arms show relief, kindness, and a safe new start?",
+              "Why did newly arrived children hide crusts of bread under their pillows at night, and why did kind staff never scold them for it?"
+            ],
+            "prompt": "Look closely at Source B. What clues in the children’s faces and the helper’s arms show relief, kindness, and a safe new start?",
+            "answerParts": [
+              {
+                "num": 1,
+                "label": "Clues in Source B",
+                "text": "Boys peer out smiling with their small suitcase while a British helper gently lifts the youngest child down the aircraft steps in his arms, showing safety, warmth, and a hopeful new start."
+              },
+              {
+                "num": 2,
+                "label": "Hiding Bread Under Pillows",
+                "text": "Years of starvation left children afraid food would run out; kind Calgarth staff never scolded them, letting plentiful daily meals rebuild trust naturally."
+              }
+            ],
+            "modelAnswer": "1) Clues in Source B: Boys peer out smiling with their small suitcase while a British helper gently lifts the youngest child down the aircraft steps in his arms, showing safety, warmth, and a hopeful new start. 2) Hiding Bread Under Pillows: Years of starvation left children afraid food would run out; kind Calgarth staff never scolded them, letting plentiful daily meals rebuild trust naturally."
+          },
+          {
+            "taskNum": 2,
+            "side": "Side 1",
+            "type": "timeline_3step",
+            "badge": "Chronology",
+            "title": "Prague to Lake Windermere • Journey to Recovery",
+            "prompt": "Complete the 3-step chronological enquiry questions.",
+            "steps": [
+              {
+                "step": 1,
+                "badge": "STEP 1 • AUG 1945",
+                "title": "10 RAF Stirling Bombers",
+                "desc": "Warplanes built for bombing are converted into rescue aircraft flying 300 survivors from Prague to Carlisle.",
+                "prompt": "Why was flying inside RAF bombers a powerful symbol of peace?"
+              },
+              {
+                "step": 2,
+                "badge": "STEP 2 • AUTUMN 1945",
+                "title": "Healing at Calgarth Estate",
+                "desc": "Clean white sheets, hot meals, English lessons, painting with Marie Paneth, football, and bicycles.",
+                "prompt": "How did art, sport, and Lake District nature help without forcing talk?"
+              },
+              {
+                "step": 3,
+                "badge": "STEP 3 • LIFELONG BOND",
+                "title": "The '45 Aid Society",
+                "desc": "Having lost families, the survivors become brothers and sisters for life and share lessons in schools.",
+                "prompt": "How did survivors like Olympic captain Ben Helfgott give back to Britain?"
+              }
+            ],
+            "stepAnswers": [
+              {
+                "step": 1,
+                "title": "10 RAF Stirling Bombers",
+                "text": "Heavy aircraft that had dropped bombs during the war were now turned into flying mercy planes carrying 300 orphaned child survivors to safety and a fresh start in Britain."
+              },
+              {
+                "step": 2,
+                "title": "Healing at Calgarth Estate",
+                "text": "Painting with Marie Paneth, playing football, and riding donated red bicycles beside Lake Windermere let children express feelings, rebuild strength, and feel free at their own pace."
+              },
+              {
+                "step": 3,
+                "title": "The '45 Aid Society",
+                "text": "Survivors became doctors, teachers, engineers, and sports leaders like Sir Ben Helfgott, formed the '45 Aid Society in 1963 to thank Britain, and shared their true stories in British schools."
+              }
+            ],
+            "modelAnswer": "Step 1 (10 RAF Stirling Bombers): Heavy aircraft that had dropped bombs during the war were now turned into flying mercy planes carrying 300 orphaned child survivors to safety and a fresh start in Britain. Step 2 (Healing at Calgarth Estate): Painting with Marie Paneth, playing football, and riding donated red bicycles beside Lake Windermere let children express feelings, rebuild strength, and feel free at their own pace. Step 3 (The '45 Aid Society): Survivors became doctors, teachers, engineers, and sports leaders like Sir Ben Helfgott, formed the '45 Aid Society in 1963 to thank Britain, and shared their true stories in British schools."
+          },
+          {
+            "taskNum": 3,
+            "side": "Side 2",
+            "type": "visual_investigation",
+            "badge": "Visual Investigation",
+            "title": "Comparing Rescues & Rebuilding Lives at Calgarth",
+            "prompt": "Inspect and explain all four evidence clues.",
+            "ledgerItems": [
+              {
+                "title": "Clean Beds & Hiding Bread Under Pillows",
+                "prompt": "How did plentiful breakfasts every morning slowly rebuild trust?"
+              },
+              {
+                "title": "Art Therapy with Marie Paneth & English Classes",
+                "prompt": "Why did painting and learning English help teenagers look to the future?"
+              },
+              {
+                "title": "Football Matches, Swimming & Donated Bicycles",
+                "prompt": "Why did riding bicycles freely along country lanes mean so much?"
+              },
+              {
+                "title": "Lifelong Friendship in the '45 Aid Society",
+                "prompt": "Why did the Windermere survivors stay close friends for over 75 years?"
+              }
+            ],
+            "introNote": "",
+            "answerParts": [
+              {
+                "num": 1,
+                "label": "Plentiful Breakfasts & Clean Beds",
+                "text": "Seeing warm food on the table every single morning proved they would never go hungry again."
+              },
+              {
+                "num": 2,
+                "label": "Art Therapy & English Classes",
+                "text": "Painting with Marie Paneth expressed feelings without forcing painful talk, while English unlocked new friendships and jobs."
+              },
+              {
+                "num": 3,
+                "label": "Football, Swimming & Bicycles",
+                "text": "After years locked behind barbed wire, pedalling freely along quiet Lake District lanes felt like pure freedom."
+              },
+              {
+                "num": 4,
+                "label": "Lifelong ’45 Aid Society",
+                "text": "Having lost parents and siblings, the 300 survivors supported one another as brothers and sisters for over 75 years."
+              }
+            ],
+            "modelAnswer": "1) Plentiful Breakfasts & Clean Beds: Seeing warm food on the table every single morning proved they would never go hungry again. 2) Art Therapy & English Classes: Painting with Marie Paneth expressed feelings without forcing painful talk, while English unlocked new friendships and jobs. 3) Football, Swimming & Bicycles: After years locked behind barbed wire, pedalling freely along quiet Lake District lanes felt like pure freedom. 4) Lifelong ’45 Aid Society: Having lost parents and siblings, the 300 survivors supported one another as brothers and sisters for over 75 years."
+          },
+          {
+            "taskNum": 4,
+            "side": "Side 2",
+            "type": "thinking_heads",
+            "badge": "Thinking Heads",
+            "title": "Thinking Heads • Two Historical Viewpoints",
+            "prompt": "Write from both historical viewpoints.",
+            "personas": [
+              {
+                "name": "Teenage Survivor Arriving at Lake Windermere (August 1945)",
+                "prompt": "What does it feel like sleeping in clean white sheets with no guards outside and riding a bicycle beside the quiet lake?"
+              },
+              {
+                "name": "Calgarth Care Worker / Art Therapist Marie Paneth",
+                "prompt": "Why do patience, listening, hot meals, and art matter so much when helping traumatised young people feel safe again?"
+              }
+            ],
+            "viewpoints": [
+              {
+                "name": "Teenage Survivor at Lake Windermere",
+                "text": "Sleeping in clean white sheets with no guards outside and riding a bicycle beside sparkling water feels \"like arriving in paradise\"."
+              },
+              {
+                "name": "Care Worker / Marie Paneth",
+                "text": "Never rushing or scolding traumatised children—offering hot food, quiet art materials, and patient kindness lets trust grow day by day."
+              }
+            ],
+            "modelAnswer": "Teenage Survivor at Lake Windermere: \"Sleeping in clean white sheets with no guards outside and riding a bicycle beside sparkling water feels \"like arriving in paradise\".\" Care Worker / Marie Paneth: \"Never rushing or scolding traumatised children—offering hot food, quiet art materials, and patient kindness lets trust grow day by day.\""
+          },
+          {
+            "taskNum": 5,
+            "side": "Side 2",
+            "type": "big_question",
+            "badge": "Extended Writing • WAGOLL",
+            "title": "Historian Mission Challenge • Answering the Enquiry",
+            "prompt": "How did 300 child survivors begin to rebuild their lives by Lake Windermere in August 1945?",
+            "starter": "In August 1945, 300 orphaned child survivors began to rebuild their lives by Lake Windermere through...",
+            "wordBank": [
+              "10 RAF Stirling bombers",
+              "Calgarth Estate",
+              "Marie Paneth",
+              "’45 Aid Society"
+            ],
+            "modelAnswer": "In August 1945, 300 orphaned child survivors rebuilt their lives by Lake Windermere through patient British kindness and their own resilience. Flown from Prague to Carlisle inside 10 converted RAF Short Stirling bombers, they arrived at the Calgarth Estate exhausted and frightened, even hiding bread under their pillows at night. Caring helpers like Dr Oscar Friedman and art therapist Marie Paneth gave them nourishing meals, painting, English classes, football, and red bicycles, helping them form a lifelong family in the ’45 Aid Society."
+          }
+        ]
+      },
+      "spine": {
+        "spreadLabel": "pp. 24–25",
+        "rectoPageLabel": "p. 25",
+        "tasks": [
+          {
+            "taskNum": 1,
+            "title": "Task 1: Arrival at Lake Windermere",
+            "badge": "CARE & RECOVERY",
+            "question": "How did 300 orphaned child survivors travel to Lake Windermere in August 1945, and how did staff help them feel safe again?",
+            "connectives": "In August 1945, ten RAF bombers... • At the Calgarth Estate,... • Staff showed patience when...",
+            "keyTerms": [
+              "RAF Stirling bombers",
+              "Calgarth Estate",
+              "bread crusts",
+              "Dr Oscar Friedman",
+              "Marie Paneth"
+            ],
+            "modelAnswer": "On 14 August 1945, funded by the Central British Fund, ten RAF Short Stirling bombers flew 300 orphaned Jewish child survivors from Prague to RAF Crosby-on-Eden in Cumbria, where coaches took them to wooden chalets on the Calgarth Estate by Lake Windermere. Many children hid bread under their pillows because they feared food might disappear again. Child specialist Dr Oscar Friedman and art teacher Marie Paneth never rushed anyone to talk, helping the children feel safe through gentle patience, warm meals, and kind care."
+          },
+          {
+            "taskNum": 2,
+            "title": "Task 2: Answer Today’s Big Enquiry Question",
+            "badge": "BIG ENQUIRY PARAGRAPH",
+            "question": "How did 300 child survivors rebuild their lives by Lake Windermere?",
+            "connectives": "By Lake Windermere, the children... • Alongside warm meals and art,... • Decades later, survivors...",
+            "keyTerms": [
+              "Windermere Children",
+              "donated bicycles",
+              "English lessons",
+              "’45 Aid Society",
+              "oral history"
+            ],
+            "modelAnswer": "By Lake Windermere, the 300 child survivors slowly rebuilt their lives through patient care at the Calgarth Estate. Alongside hot meals, English lessons, art, and football, local people donated shiny red bicycles so they could ride freely down Cumbrian lanes. Calling themselves \"The Boys\", they stayed lifelong friends and became doctors, teachers, parents, and British Olympic weightlifter Sir Ben Helfgott. In 1963, they founded The ’45 Aid Society, and survivors like Arek Hersh MBE and Sam Laskier shared oral history in schools to keep real voices alive."
+          }
+        ]
+      }
+    }
+  }
+}

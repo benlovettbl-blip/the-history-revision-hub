@@ -31,6 +31,10 @@ import {
 } from './video_utils.js';
 import { isStaffModeActive } from '../data/unit_resources_catalog.js';
 import { renderConsolidateStationHTML, initConsolidateStation } from './lesson_consolidate_station.js';
+import {
+  renderKs2WorkbookStationPlaceholder,
+  hydrateKs2WorkbookStation,
+} from './ks2_workbook_station.js';
 import { renderKs3ThinkingLabWorkspaceHTML } from './ks3_thinking_lab_preview.js';
 import {
   renderLessonExamPracticeHTML,
@@ -7319,7 +7323,9 @@ export function renderLesson(lesson) {
     }
 
     if (!isTrip) {
-      if (lesson.tasks && lesson.tasks.length > 0 && !(isGCSE && hasLessonExamPractice(lesson))) {
+      if (isKs2) {
+        htmlTasks = renderKs2WorkbookStationPlaceholder(unitId, lesson, currentIndex, emitWbStylesOnce);
+      } else if (lesson.tasks && lesson.tasks.length > 0 && !(isGCSE && hasLessonExamPractice(lesson))) {
         const hasModels = lesson.tasks.some(
           (t) =>
             !!(
@@ -9075,6 +9081,9 @@ export function renderLesson(lesson) {
   try {
     initConsolidateStation(lesson);
     initLessonExamPractice(unitId, lesson);
+    if (isKs2) {
+      hydrateKs2WorkbookStation(contentArea, unitId, lesson, currentIndex);
+    }
     if (!isTrip && !isKs2) {
       hydrateLessonExtensionSlots(contentArea, unitId, currentIndex);
     }

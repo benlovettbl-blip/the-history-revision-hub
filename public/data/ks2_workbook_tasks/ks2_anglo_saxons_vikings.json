@@ -1,0 +1,902 @@
+{
+  "unitId": "ks2_anglo_saxons_vikings",
+  "unitTitle": "KS2: Anglo-Saxons & Vikings — Struggle for the Kingdom of England (AD 410–1066)",
+  "illustratedPdfUrl": "/pdfs/ks2_anglo_saxons_vikings_pupil_workbook.pdf",
+  "spinePdfUrl": "/pdfs/ks2_anglo_saxons_vikings_pupil_workbook_spine.pdf",
+  "lessons": {
+    "lesson_1": {
+      "lessonId": "lesson_1",
+      "lessonNum": 1,
+      "bookletSpread": "pp. 3–4",
+      "looseWorksheetPdfUrl": "/pdfs/ks2_anglo_saxons_vikings/lesson_01_anglo_saxon_settlement_worksheet.pdf",
+      "illustrated": {
+        "tasks": [
+          {
+            "taskNum": 1,
+            "side": "Side 1",
+            "type": "source_detective",
+            "badge": "Source Detective",
+            "title": "Source Detective — Inspect the Clue",
+            "sourceCaption": "Source A: Reconstructed Anglo-Saxon Village House at West Stow & Bede's Account of the Settlers (AD 731)",
+            "sourceClue": "Venerable Bede (AD 731): \"Those who came over were of the three most powerful nations of Germany — Saxons, Angles, and Jutes. From the Jutes are descended the people of Kent [...] From the Angles [...] Mercians, all the race of the Northumbrians.\"",
+            "prompt": "Compare the West Stow house with Bede's words in Source A. Which three peoples crossed the sea, and how were their homes built?",
+            "starter": "Looking closely at Source A, Bede records that the Angles, Saxons, and Jutes crossed the sea and built homes from...",
+            "wordBank": [],
+            "modelAnswer": "West Stow's reconstructed timber house has sturdy oak wall-planks, a steep thatched roof reaching low toward the ground, and no glass windows—built from local woodland timber and reeds to trap warmth from a central hearth while keeping weaving looms dry."
+          },
+          {
+            "taskNum": 2,
+            "side": "Side 1",
+            "type": "chronology",
+            "badge": "Chronology",
+            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
+            "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
+            "events": [
+              "Angles, Saxons, and Jutes cross the North Sea in wooden rowing ships (c. AD 450)",
+              "Emperor Honorius tells Romano-British towns to defend themselves (AD 410)",
+              "Seven rival Anglo-Saxon kingdoms (the Heptarchy) rule lowland Britain (c. AD 600)",
+              "Timber halls and weaving villages like West Stow grow across eastern Britain (c. AD 500)"
+            ],
+            "quickExplainPrompt": "Which of these four events was the biggest turning point, and why? (Start with: \"I think... because...\")",
+            "chronoOrder": [
+              {
+                "num": 1,
+                "text": "AD 410 — Emperor Honorius tells Romano-British towns to defend themselves"
+              },
+              {
+                "num": 2,
+                "text": "c. AD 450 — Angles, Saxons, and Jutes cross the North Sea in wooden rowing boats"
+              },
+              {
+                "num": 3,
+                "text": "c. AD 500–550 — Timber halls and weaving villages grow across eastern Britain"
+              },
+              {
+                "num": 4,
+                "text": "c. AD 600 — Seven rival Anglo-Saxon kingdoms (the Heptarchy) rule most of lowland Britain."
+              }
+            ],
+            "quickExplainAnswer": "Key turning point: c. AD 600 — Seven rival Anglo-Saxon kingdoms (the Heptarchy) rule most of lowland Britain—while earlier steps built towards this change over time.",
+            "modelAnswer": "1) AD 410 — Emperor Honorius tells Romano-British towns to defend themselves 2) c. AD 450 — Angles, Saxons, and Jutes cross the North Sea in wooden rowing boats 3) c. AD 500–550 — Timber halls and weaving villages grow across eastern Britain 4) c. AD 600 — Seven rival Anglo-Saxon kingdoms (the Heptarchy) rule most of lowland Britain."
+          },
+          {
+            "taskNum": 3,
+            "side": "Side 2",
+            "type": "investigation",
+            "badge": "Investigation",
+            "title": "Why Did It Matter? — Cause & Consequence",
+            "prompt": "Explain BOTH the \"push reasons\" and \"pull reasons\" that persuaded Angles, Saxons, and Jutes to cross the North Sea after AD 410.",
+            "starter": "After the Roman legions left in AD 410, Angles, Saxons, and Jutes crossed the North Sea for both push and pull reasons...",
+            "wordBank": [],
+            "modelAnswer": "Angles, Saxons, and Jutes were pushed out of low-lying North Sea coastlands by salty flooding that ruined crops, and pulled to Britain by fertile cleared farmland, mild river valleys, and the absence of Roman legions after AD 410."
+          },
+          {
+            "taskNum": 4,
+            "side": "Side 2",
+            "type": "thinking_heads",
+            "badge": "Thinking Heads",
+            "title": "Two Points of View — Thinking Heads",
+            "prompt": "Compare both historical viewpoints in full sentences.",
+            "personas": [
+              {
+                "name": "Angle or Saxon Farming Settler",
+                "prompt": "Why did your family leave flooded coastlands to build timber halls in Britain?"
+              },
+              {
+                "name": "Romano-British Villager",
+                "prompt": "How does life feel watching newcomers settle eastern valleys after AD 410?"
+              }
+            ],
+            "viewpoints": [
+              {
+                "name": "Saxon Settler",
+                "text": "Flooded coastal marshes ruined our barley at home; here we clear rich valleys and build warm timber halls."
+              },
+              {
+                "name": "Romano-British Villager",
+                "text": "Since the Roman army left in AD 410, newcomers speaking Old English and worshipping Woden have taken over the eastern valleys."
+              }
+            ],
+            "modelAnswer": "Saxon Settler: \"Flooded coastal marshes ruined our barley at home; here we clear rich valleys and build warm timber halls.\" Romano-British Villager: \"Since the Roman army left in AD 410, newcomers speaking Old English and worshipping Woden have taken over the eastern valleys.\""
+          },
+          {
+            "taskNum": 5,
+            "side": "Side 2",
+            "type": "big_question",
+            "badge": "Big Question • WAGOLL",
+            "title": "Big Question Challenge — Show What You Know",
+            "prompt": "Why did Angles, Saxons, and Jutes cross the sea to settle in Britain?",
+            "starter": "The Angles, Saxons, and Jutes were North Sea farming peoples who transformed post-Roman Britain by creating...",
+            "wordBank": [
+              "Heptarchy Old English -ham and -ton Woden and Thunor"
+            ],
+            "modelAnswer": "After the Roman army left Britain around AD 410, Angles, Saxons, and Jutes crossed the North Sea from Denmark and northern Germany. Salty floods pushed families away from waterlogged homelands, while Britain's fertile fields pulled them to settle permanently. Instead of living in stone Roman towns, they built thatched timber halls, formed seven kingdoms including Wessex and Mercia, and left behind place-names ending in -ham and -ton as well as weekday names like Wednesday (Woden's day) and Thursday (Thunor's day)."
+          }
+        ]
+      },
+      "spine": {
+        "spreadLabel": "pp. 2–3",
+        "rectoPageLabel": "p. 3",
+        "tasks": [
+          {
+            "taskNum": 1,
+            "title": "Task 1: Focused Historian Paragraph",
+            "badge": "VILLAGE & LANGUAGE",
+            "question": "Describe everyday life inside an Anglo-Saxon village like West Stow, and explain how the seven kingdoms shaped Britain’s map and weekdays.",
+            "connectives": "Inside riverside villages,... • At the centre stood... • Over time, seven kingdoms... • Even today, place-names...",
+            "keyTerms": [
+              "ceorls",
+              "West Stow",
+              "timber mead hall",
+              "cyning",
+              "Heptarchy",
+              "-ham, -ton & -ford"
+            ],
+            "modelAnswer": "Inside Anglo-Saxon villages like West Stow, free ceorl farmers ploughed fields, wove wool inside sunken thatch huts, and met at the warrior king's (cyning) timber mead hall. Strong chiefs formed seven kingdoms—the Heptarchy—where Old English left place-names ending in -ham, -ton, and -ford, while old gods named Tuesday, Wednesday, Thursday, and Friday."
+          },
+          {
+            "taskNum": 2,
+            "title": "Task 2: Answer Today’s Big Enquiry Question",
+            "badge": "BIG ENQUIRY PARAGRAPH",
+            "question": "Why did Angles, Saxons, and Jutes cross the sea to settle in Britain?",
+            "connectives": "After AD 410, push factors... • At the same time, Britain pulled... • Families sailed across in... • Overall,...",
+            "keyTerms": [
+              "migration",
+              "Angles, Saxons & Jutes",
+              "flooded marshes",
+              "fertile farmland",
+              "Nydam boat",
+              "Old English"
+            ],
+            "modelAnswer": "After the Roman army left Britain around AD 410, Angles, Saxons, and Jutes crossed the North Sea from Denmark and northern Germany. Salty floods pushed families away from waterlogged homelands, while Britain's fertile fields pulled them to settle permanently. Instead of living in stone Roman towns, they built thatched timber halls, formed seven kingdoms including Wessex and Mercia, and left behind place-names ending in -ham and -ton as well as weekday names like Wednesday (Woden's day) and Thursday (Thunor's day)."
+          }
+        ]
+      }
+    },
+    "lesson_2": {
+      "lessonId": "lesson_2",
+      "lessonNum": 2,
+      "bookletSpread": "pp. 5–6",
+      "looseWorksheetPdfUrl": "/pdfs/ks2_anglo_saxons_vikings/lesson_02_sutton_hoo_monasteries_worksheet.pdf",
+      "illustrated": {
+        "tasks": [
+          {
+            "taskNum": 1,
+            "side": "Side 1",
+            "type": "source_detective",
+            "badge": "Source Detective",
+            "title": "Source Detective — Inspect the Clue",
+            "sourceCaption": "Source A: The Iconic Iron-and-Bronze Sutton Hoo Helmet (Buried c. AD 625)",
+            "sourceClue": "Archaeology Clue: Acidic Suffolk sand dissolved the 27m oak ship and bones in Mound 1, leaving iron ship rivets, Sri Lankan garnets, and this iconic warrior helmet!",
+            "prompt": "Look closely at the eyebrows and nose-guard on Source A. What hidden animals can you spot, and what did this helmet show?",
+            "starter": "Looking closely at Source A, the gilded dragon eyebrows and boar heads on the Sutton Hoo helmet showed...",
+            "wordBank": [],
+            "modelAnswer": "The Sutton Hoo helmet features gilded dragon eyebrows whose wings form eyebrows, a nose-guard shaped like a flying bird/dragon body, and stamped bronze panels of warriors—proving Anglo-Saxon smiths possessed extraordinary artistic skill and royal patrons."
+          },
+          {
+            "taskNum": 2,
+            "side": "Side 1",
+            "type": "chronology",
+            "badge": "Chronology",
+            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
+            "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
+            "events": [
+              "Venerable Bede finishes his History of the English People at Jarrow (AD 731)",
+              "Monk Augustine arrives in Canterbury from Rome to convert Kent (AD 597)",
+              "Monk Aidan from Iona founds Lindisfarne monastery in Northumbria (AD 635)",
+              "A royal ship burial (likely King Raedwald) is sealed inside Mound 1 at Sutton Hoo (c. AD 625)"
+            ],
+            "quickExplainPrompt": "Which of these four events was the biggest turning point, and why? (Start with: \"I think... because...\")",
+            "chronoOrder": [
+              {
+                "num": 1,
+                "text": "AD 597 — Monk Augustine arrives in Canterbury from Rome"
+              },
+              {
+                "num": 2,
+                "text": "c. AD 625 — A royal ship burial (likely King Raedwald) is sealed inside Mound 1 at Sutton Hoo"
+              },
+              {
+                "num": 3,
+                "text": "AD 635 — Monk Aidan from Iona founds Lindisfarne monastery in Northumbria"
+              },
+              {
+                "num": 4,
+                "text": "AD 731 — Venerable Bede finishes his History of the English People at Jarrow."
+              }
+            ],
+            "quickExplainAnswer": "Key turning point: AD 731 — Venerable Bede finishes his History of the English People at Jarrow—while earlier steps built towards this change over time.",
+            "modelAnswer": "1) AD 597 — Monk Augustine arrives in Canterbury from Rome 2) c. AD 625 — A royal ship burial (likely King Raedwald) is sealed inside Mound 1 at Sutton Hoo 3) AD 635 — Monk Aidan from Iona founds Lindisfarne monastery in Northumbria 4) AD 731 — Venerable Bede finishes his History of the English People at Jarrow."
+          },
+          {
+            "taskNum": 3,
+            "side": "Side 2",
+            "type": "investigation",
+            "badge": "Investigation",
+            "title": "Why Did It Matter? — Cause & Consequence",
+            "prompt": "How did Christianity spread across Anglo-Saxon Britain from TWO different directions between AD 597 and AD 635?",
+            "starter": "Between AD 597 and AD 635, Christian missionaries reached Anglo-Saxon kingdoms along two different routes...",
+            "wordBank": [],
+            "modelAnswer": "Acidic sandy soil at Sutton Hoo rotted away the oak planks and human bones, leaving dark sand stains and hundreds of iron rivets still arranged in the exact 27-metre shape of a ship. Foreign objects—Frankish coins, Byzantine silver spoons, and Sri Lankan garnets—prove wide trade links."
+          },
+          {
+            "taskNum": 4,
+            "side": "Side 2",
+            "type": "thinking_heads",
+            "badge": "Thinking Heads",
+            "title": "Two Points of View — Thinking Heads",
+            "prompt": "Compare both historical viewpoints in full sentences.",
+            "personas": [
+              {
+                "name": "Sutton Hoo Royal Goldsmith",
+                "prompt": "What do the 27-metre ship, helmet, and garnet clasps prove about your king?"
+              },
+              {
+                "name": "Christian Monk at Lindisfarne",
+                "prompt": "How are monasteries, stone churches, and Gospel books changing Britain?"
+              }
+            ],
+            "viewpoints": [
+              {
+                "name": "Sutton Hoo Goldsmith",
+                "text": "Our gold clasps and dragon helmet honour a mighty warrior king!"
+              },
+              {
+                "name": "Lindisfarne Monk",
+                "text": "Christian monasteries bring Latin and Old English literacy, stone churches, and illuminated Gospel books."
+              }
+            ],
+            "modelAnswer": "Sutton Hoo Goldsmith: \"Our gold clasps and dragon helmet honour a mighty warrior king!\" Lindisfarne Monk: \"Christian monasteries bring Latin and Old English literacy, stone churches, and illuminated Gospel books.\""
+          },
+          {
+            "taskNum": 5,
+            "side": "Side 2",
+            "type": "big_question",
+            "badge": "Big Question • WAGOLL",
+            "title": "Big Question Challenge — Show What You Know",
+            "prompt": "What do Sutton Hoo and early monasteries tell us about Saxon Britain?",
+            "starter": "Historians need both buried archaeological treasures like Sutton Hoo and monastic books like Bede’s history because...",
+            "wordBank": [
+              "Basil Brown iron rivets Venerable Bede AD 731"
+            ],
+            "modelAnswer": "The Sutton Hoo ship burial proves that early Anglo-Saxon kings like Raedwald of East Anglia were wealthy, cultured rulers rather than 'Dark Age' barbarians. Inside a 27-metre ship lay a dragon-browed helmet, gold clasps set with garnets from Asia, and silver spoons from Byzantium. At the same time, missionaries like Augustine at Canterbury (AD 597) and Aidan at Lindisfarne (AD 635) spread Christianity across Britain, founding monasteries where monks and nuns created illuminated manuscripts like the Lindisfarne Gospels and Bede wrote England's earliest history book."
+          }
+        ]
+      },
+      "spine": {
+        "spreadLabel": "pp. 4–5",
+        "rectoPageLabel": "p. 5",
+        "tasks": [
+          {
+            "taskNum": 1,
+            "title": "Task 1: Focused Historian Paragraph",
+            "badge": "ARCHAEOLOGY & BELIEF",
+            "question": "What did Basil Brown’s 1939 excavation of Mound 1 at Sutton Hoo uncover, and how did Christianity reach Britain from both Rome and Iona?",
+            "connectives": "Although acidic soil rotted... • Inside the burial chamber,... • Meanwhile, Christian monks arrived... • Together, this proves...",
+            "keyTerms": [
+              "Sutton Hoo",
+              "Basil Brown",
+              "iron rivets",
+              "King Raedwald",
+              "Augustine (Canterbury)",
+              "Aidan (Lindisfarne)"
+            ],
+            "modelAnswer": "In 1939, Basil Brown's excavation of Mound 1 at Sutton Hoo uncovered iron rivets tracing a 27-metre royal ship burial, likely for King Raedwald, filled with a bronze-and-iron helmet, garnet sword gems, and silver spoons. Meanwhile, Christianity reached Britain from two paths: Pope Gregory sent Augustine to Canterbury in AD 597, and Aidan sailed from Iona to build a sea abbey at Lindisfarne in AD 635."
+          },
+          {
+            "taskNum": 2,
+            "title": "Task 2: Answer Today’s Big Enquiry Question",
+            "badge": "BIG ENQUIRY PARAGRAPH",
+            "question": "What do Sutton Hoo and early monasteries tell us about Saxon Britain?",
+            "connectives": "Archaeological grave goods show... • Furthermore, stone monasteries... • Inside quiet scriptoriums,... • Overall,...",
+            "keyTerms": [
+              "excavation",
+              "grave goods",
+              "monastery",
+              "Abbess Hilda (Whitby)",
+              "calfskin vellum",
+              "Venerable Bede"
+            ],
+            "modelAnswer": "The Sutton Hoo ship burial proves that early Anglo-Saxon kings like Raedwald of East Anglia were wealthy, cultured rulers rather than 'Dark Age' barbarians. Inside a 27-metre ship lay a dragon-browed helmet, gold clasps set with garnets from Asia, and silver spoons from Byzantium. At the same time, missionaries like Augustine at Canterbury (AD 597) and Aidan at Lindisfarne (AD 635) spread Christianity across Britain, founding monasteries where monks and nuns created illuminated manuscripts like the Lindisfarne Gospels and Bede wrote England's earliest history book."
+          }
+        ]
+      }
+    },
+    "lesson_3": {
+      "lessonId": "lesson_3",
+      "lessonNum": 3,
+      "bookletSpread": "pp. 7–8",
+      "looseWorksheetPdfUrl": "/pdfs/ks2_anglo_saxons_vikings/lesson_03_lindisfarne_heathen_army_worksheet.pdf",
+      "illustrated": {
+        "tasks": [
+          {
+            "taskNum": 1,
+            "side": "Side 1",
+            "type": "source_detective",
+            "badge": "Source Detective",
+            "title": "Source Detective — Inspect the Clue",
+            "sourceCaption": "Source A: 9th-Century Gokstad Oak Longship & Anglo-Saxon Chronicle Entry for AD 793 (AD 793 text / c. AD 890 ship)",
+            "sourceClue": "Anglo-Saxon Chronicle (AD 793): \"Here terrible portents came over the land of Northumbria [...] immense flashes of lightning, and fiery dragons were seen flying in the air [...] and the ravaging of heathen men miserably destroyed God's church at Lindisfarne.\"",
+            "prompt": "Compare the oak longship and AD 793 chronicle in Source A. How did longships aid raids, and why call Vikings \"heathen men\"?",
+            "starter": "Looking closely at Source A, sleek clinker-built longships helped Viking raiders strike Lindisfarne in AD 793 because...",
+            "wordBank": [],
+            "modelAnswer": "The Gokstad oak longship has sleek overlapping planks, oar-holes along both sides, and a shallow curved keel, while the AD 793 Chronicle describes \"heathen men\" destroying God's church at Lindisfarne—showing how fast sea vessels let raiders strike isolated island monasteries before help arrived."
+          },
+          {
+            "taskNum": 2,
+            "side": "Side 1",
+            "type": "chronology",
+            "badge": "Chronology",
+            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
+            "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
+            "events": [
+              "The Great Heathen Army lands in East Anglia to stay over winter and conquer (AD 865)",
+              "Viking raiders strike St Cuthbert’s island monastery at Lindisfarne (8 June AD 793)",
+              "York, East Anglia, and Mercia fall until only Wessex remains unconquered (AD 866–874)",
+              "Summer hit-and-run Viking raids strike British coasts and river mouths (AD 800–860)"
+            ],
+            "quickExplainPrompt": "Which of these four events was the biggest turning point, and why? (Start with: \"I think... because...\")",
+            "chronoOrder": [
+              {
+                "num": 1,
+                "text": "AD 793 — Viking raiders attack Lindisfarne monastery on Holy Island"
+              },
+              {
+                "num": 2,
+                "text": "AD 800–860 — Summer hit-and-run raids strike coasts and river estuaries"
+              },
+              {
+                "num": 3,
+                "text": "AD 865 — The Great Heathen Army lands in East Anglia to stay over winter and conquer kingdoms"
+              },
+              {
+                "num": 4,
+                "text": "AD 866–874 — York (Northumbria), East Anglia, and Mercia fall until only Wessex remains."
+              }
+            ],
+            "quickExplainAnswer": "Key turning point: AD 866–874 — York (Northumbria), East Anglia, and Mercia fall until only Wessex remains—while earlier steps built towards this change over time.",
+            "modelAnswer": "1) AD 793 — Viking raiders attack Lindisfarne monastery on Holy Island 2) AD 800–860 — Summer hit-and-run raids strike coasts and river estuaries 3) AD 865 — The Great Heathen Army lands in East Anglia to stay over winter and conquer kingdoms 4) AD 866–874 — York (Northumbria), East Anglia, and Mercia fall until only Wessex remains."
+          },
+          {
+            "taskNum": 3,
+            "side": "Side 2",
+            "type": "investigation",
+            "badge": "Investigation",
+            "title": "Why Did It Matter? — Cause & Consequence",
+            "prompt": "Why was the clinker-built Viking longship such a brilliant piece of engineering for raiding and invading Britain?",
+            "starter": "The clinker-built Viking longship gave Norse warriors a huge technological advantage because...",
+            "wordBank": [],
+            "modelAnswer": "Coastal monasteries like Lindisfarne were rich in silver chalices, gold book-covers, food stores, and captives, yet stood isolated by the sea and guarded only by peaceful unarmed monks. Meanwhile, scarcity of steep fjord farmland in Scandinavia pushed warriors to seek wealth and land abroad."
+          },
+          {
+            "taskNum": 4,
+            "side": "Side 2",
+            "type": "thinking_heads",
+            "badge": "Thinking Heads",
+            "title": "Two Points of View — Thinking Heads",
+            "prompt": "Compare both historical viewpoints in full sentences.",
+            "personas": [
+              {
+                "name": "Monk Witness at Lindisfarne (AD 793)",
+                "prompt": "Why did the surprise raid on unarmed Holy Island shock Christian Europe?"
+              },
+              {
+                "name": "Scandinavian Longship Navigator",
+                "prompt": "Why are families leaving steep fjords, and how do clinker ships help you win?"
+              }
+            ],
+            "viewpoints": [
+              {
+                "name": "Lindisfarne Monk",
+                "text": "Peaceful scholars and St Cuthbert's shrine were attacked without warning!"
+              },
+              {
+                "name": "Scandinavian Navigator",
+                "text": "Good farmland is scarce in steep fjords, and our shallow-draught clinker ships can cross seas and row up rivers to win new land."
+              }
+            ],
+            "modelAnswer": "Lindisfarne Monk: \"Peaceful scholars and St Cuthbert's shrine were attacked without warning!\" Scandinavian Navigator: \"Good farmland is scarce in steep fjords, and our shallow-draught clinker ships can cross seas and row up rivers to win new land.\""
+          },
+          {
+            "taskNum": 5,
+            "side": "Side 2",
+            "type": "big_question",
+            "badge": "Big Question • WAGOLL",
+            "title": "Big Question Challenge — Show What You Know",
+            "prompt": "Why did Vikings raid Britain, and how did they conquer Saxon kingdoms?",
+            "starter": "Vikings sailed west from Scandinavia for wealth and farmland, and between AD 793 and AD 877 their attacks transformed from...",
+            "wordBank": [
+              "Scandinavia shortage of farmland Great Heathen Army Jorvik"
+            ],
+            "modelAnswer": "Viking raiders first shocked Britain in June AD 793 by attacking Lindisfarne because island monasteries held rich silver treasures without soldiers to guard them. Their secret weapon was the clinker-built oak longship, whose overlapping planks crossed stormy seas under a wool sail while its shallow 1-metre hull rowed straight up English rivers and onto beaches. In AD 865, summer raids turned into full invasion when the Great Heathen Army stayed over winter at camps like Repton and conquered Northumbria, East Anglia, and Mercia one by one—leaving only Wessex standing."
+          }
+        ]
+      },
+      "spine": {
+        "spreadLabel": "pp. 6–7",
+        "rectoPageLabel": "p. 7",
+        "tasks": [
+          {
+            "taskNum": 1,
+            "title": "Task 1: Focused Historian Paragraph",
+            "badge": "ENGINEERING & CHANGE",
+            "question": "How did clinker-built longship engineering help Viking raiders strike by surprise, and how did Viking aims change in AD 865?",
+            "connectives": "Viking shipbuilders overlapped... • Across seas and shallow rivers,... • Before AD 865, raiders... • However, in AD 865,...",
+            "keyTerms": [
+              "clinker-built",
+              "oak strakes",
+              "1-metre shallow draught",
+              "woollen sail",
+              "Great Heathen Army",
+              "Repton & Jorvik"
+            ],
+            "modelAnswer": "Viking raiders struck fast in clinker-built longships made of overlapping oak strakes sealed with tarred wool. Wide woollen sails and a 1-metre shallow draught let crews glide far up narrow English rivers by surprise. After years of seasonal raids, Viking aims changed in AD 865 when the Great Heathen Army landed to conquer and stay, digging camp at Repton and seizing York (Jorvik)."
+          },
+          {
+            "taskNum": 2,
+            "title": "Task 2: Answer Today’s Big Enquiry Question",
+            "badge": "BIG ENQUIRY PARAGRAPH",
+            "question": "Why did Vikings raid Britain, and how did they conquer Saxon kingdoms?",
+            "connectives": "On 8 June AD 793,... • Coastal monasteries tempted raiders because... • Later, larger fleets invaded to... • Overall,...",
+            "keyTerms": [
+              "Scandinavia",
+              "Lindisfarne Priory",
+              "monastery reliquary",
+              "Ivar & Guthrum",
+              "fertile farmland",
+              "Wessex"
+            ],
+            "modelAnswer": "Viking raiders first shocked Britain in June AD 793 by attacking Lindisfarne because island monasteries held rich silver treasures without soldiers to guard them. Their secret weapon was the clinker-built oak longship, whose overlapping planks crossed stormy seas under a wool sail while its shallow 1-metre hull rowed straight up English rivers and onto beaches. In AD 865, summer raids turned into full invasion when the Great Heathen Army stayed over winter at camps like Repton and conquered Northumbria, East Anglia, and Mercia one by one—leaving only Wessex standing."
+          }
+        ]
+      }
+    },
+    "lesson_4": {
+      "lessonId": "lesson_4",
+      "lessonNum": 4,
+      "bookletSpread": "pp. 9–10",
+      "looseWorksheetPdfUrl": "/pdfs/ks2_anglo_saxons_vikings/lesson_04_alfred_burhs_danelaw_worksheet.pdf",
+      "illustrated": {
+        "tasks": [
+          {
+            "taskNum": 1,
+            "side": "Side 1",
+            "type": "source_detective",
+            "badge": "Source Detective",
+            "title": "Source Detective — Inspect the Clue",
+            "sourceCaption": "Source A: The Gold, Enamel & Rock-Crystal Alfred Jewel (c. AD 880s, Ashmolean Museum)",
+            "sourceClue": "Alfred Jewel & King Alfred's Preface (c. AD 890): \"+ AELFRED MEC HEHT GEWYRCAN [Alfred ordered me to be made].\" — \"We should turn certain books which are most needful for all men to know into the language that we can all understand.\"",
+            "prompt": "Look closely at Source A and its Old English words. What does the Alfred Jewel prove mattered to Alfred besides winning battles?",
+            "starter": "Looking closely at Source A, the gold inscription around the Alfred Jewel proves King Alfred cared deeply about...",
+            "wordBank": [],
+            "modelAnswer": "Around the gold frame of the Alfred Jewel runs the Old English inscription \"AELFRED MEC HEHT GEWYRCAN\" (\"Alfred ordered me to be made\"). Its socket held a thin wooden pointer (aestel) sent with translated books to bishops—proving Alfred valued reading and education alongside warfare."
+          },
+          {
+            "taskNum": 2,
+            "side": "Side 1",
+            "type": "chronology",
+            "badge": "Chronology",
+            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
+            "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
+            "events": [
+              "Alfred builds 33 walled burhs and translates books into Old English (AD 880s–899)",
+              "Guthrum’s winter attack at Chippenham forces Alfred into Athelney marshes (Jan AD 878)",
+              "Baptised Guthrum and Alfred agree the Danelaw border along Watling Street (AD 878–886)",
+              "Alfred rallies the Wessex fyrd and wins the Battle of Edington (May AD 878)"
+            ],
+            "quickExplainPrompt": "Which of these four events was the biggest turning point, and why? (Start with: \"I think... because...\")",
+            "chronoOrder": [
+              {
+                "num": 1,
+                "text": "Jan AD 878 — Guthrum's winter attack at Chippenham forces Alfred into Athelney marshes"
+              },
+              {
+                "num": 2,
+                "text": "May AD 878 — Alfred rallies the Wessex fyrd and wins the Battle of Edington"
+              },
+              {
+                "num": 3,
+                "text": "AD 878–886 — Guthrum is baptised and a treaty sets the Danelaw border along Watling Street"
+              },
+              {
+                "num": 4,
+                "text": "AD 880s–899 — Alfred builds 33 walled burhs and launches Old English book translations and the Chronicle."
+              }
+            ],
+            "quickExplainAnswer": "Key turning point: AD 880s–899 — Alfred builds 33 walled burhs and launches Old English book translations and the Chronicle—while earlier steps built towards this change over time.",
+            "modelAnswer": "1) Jan AD 878 — Guthrum's winter attack at Chippenham forces Alfred into Athelney marshes 2) May AD 878 — Alfred rallies the Wessex fyrd and wins the Battle of Edington 3) AD 878–886 — Guthrum is baptised and a treaty sets the Danelaw border along Watling Street 4) AD 880s–899 — Alfred builds 33 walled burhs and launches Old English book translations and the Chronicle."
+          },
+          {
+            "taskNum": 3,
+            "side": "Side 2",
+            "type": "investigation",
+            "badge": "Investigation",
+            "title": "Why Did It Matter? — Cause & Consequence",
+            "prompt": "How did King Alfred's clever network of 33 fortified burhs and taller warships stop future Viking raids from overwhelming Wessex?",
+            "starter": "After AD 878, King Alfred made sure Wessex could never be caught off guard again by building...",
+            "wordBank": [],
+            "modelAnswer": "Alfred built a ring of 33 fortified towns (burhs) surrounded by earth ramparts and ditches so no family in Wessex lived more than 20 miles from safety, and split his fyrd army into two halves so soldiers guarded forts while the other half harvested crops."
+          },
+          {
+            "taskNum": 4,
+            "side": "Side 2",
+            "type": "thinking_heads",
+            "badge": "Thinking Heads",
+            "title": "Two Points of View — Thinking Heads",
+            "prompt": "Compare both historical viewpoints in full sentences.",
+            "personas": [
+              {
+                "name": "Wessex Builder Under King Alfred",
+                "prompt": "How do 33 walled burhs, ships, and English books keep Wessex safe?"
+              },
+              {
+                "name": "Danish Settler in the Danelaw",
+                "prompt": "What did your treaty with Alfred give Danish families north of Watling Street?"
+              }
+            ],
+            "viewpoints": [
+              {
+                "name": "Wessex Builder",
+                "text": "Our 33 walled burhs, ships, and schools saved English laws and language!"
+              },
+              {
+                "name": "Danelaw Settler",
+                "text": "Our treaty with Alfred gave Danish families peaceful farms, trade towns, and Danish laws north and east of Watling Street."
+              }
+            ],
+            "modelAnswer": "Wessex Builder: \"Our 33 walled burhs, ships, and schools saved English laws and language!\" Danelaw Settler: \"Our treaty with Alfred gave Danish families peaceful farms, trade towns, and Danish laws north and east of Watling Street.\""
+          },
+          {
+            "taskNum": 5,
+            "side": "Side 2",
+            "type": "big_question",
+            "badge": "Big Question • WAGOLL",
+            "title": "Big Question Challenge — Show What You Know",
+            "prompt": "How did King Alfred save Wessex from Viking conquest in AD 878?",
+            "starter": "Historians call King Alfred of Wessex 'Alfred the Great' because he combined...",
+            "wordBank": [
+              "Edington Danelaw 33 burhs Anglo-Saxon Chronicle"
+            ],
+            "modelAnswer": "King Alfred saved Wessex in AD 878 by refusing to surrender in the Somerset marshes at Athelney, rallying his shire fyrd, and defeating Guthrum at the Battle of Edington. Instead of endless war, Alfred made wise peace with baptised Guthrum along Watling Street, recognising the Danelaw in the north and east. Historians call him 'Alfred the Great'—the only English monarch with that title—because he protected families with 33 fortified burhs like Wareham, reorganised the army and navy, wrote fair laws, and translated books into Old English so ordinary people could learn."
+          }
+        ]
+      },
+      "spine": {
+        "spreadLabel": "pp. 10–11",
+        "rectoPageLabel": "p. 11",
+        "tasks": [
+          {
+            "taskNum": 1,
+            "title": "Task 1: Focused Historian Paragraph",
+            "badge": "DEFENCE & PEACE",
+            "question": "How did King Alfred’s peace treaty with Guthrum divide England, and how did 33 fortified burhs, warships, and schools protect Wessex?",
+            "connectives": "After Guthrum’s baptism,... • Their treaty divided land along... • To prevent future surprise raids,... • Alfred also valued...",
+            "keyTerms": [
+              "Guthrum",
+              "Watling Street",
+              "Danelaw",
+              "33 burhs",
+              "60-oar warships",
+              "Old English & Alfred Jewel"
+            ],
+            "modelAnswer": "After defeating Guthrum at Edington in AD 878, King Alfred agreed a peace treaty splitting England along Roman Watling Street, leaving north and east England as the Viking Danelaw. To defend Wessex, Alfred built 33 fortified burhs so no home lay over 20 miles from safety, launched 60-oar warships, and translated Latin books into Old English while gifting bishops the Alfred Jewel."
+          },
+          {
+            "taskNum": 2,
+            "title": "Task 2: Answer Today’s Big Enquiry Question",
+            "badge": "BIG ENQUIRY PARAGRAPH",
+            "question": "How did King Alfred save Wessex from Viking conquest in AD 878?",
+            "connectives": "In January AD 878, disaster struck when... • From the marshes, Alfred... • Following victory in May AD 878,... • Overall,...",
+            "keyTerms": [
+              "Chippenham",
+              "Athelney marshes",
+              "fyrd",
+              "shield wall",
+              "Battle of Edington",
+              "Anglo-Saxon Chronicle"
+            ],
+            "modelAnswer": "King Alfred saved Wessex in AD 878 by refusing to surrender in the Somerset marshes at Athelney, rallying his shire fyrd, and defeating Guthrum at the Battle of Edington. Instead of endless war, Alfred made wise peace with baptised Guthrum along Watling Street, recognising the Danelaw in the north and east. Historians call him 'Alfred the Great'—the only English monarch with that title—because he protected families with 33 fortified burhs like Wareham, reorganised the army and navy, wrote fair laws, and translated books into Old English so ordinary people could learn."
+          }
+        ]
+      }
+    },
+    "lesson_5": {
+      "lessonId": "lesson_5",
+      "lessonNum": 5,
+      "bookletSpread": "pp. 11–12",
+      "looseWorksheetPdfUrl": "/pdfs/ks2_anglo_saxons_vikings/lesson_05_jorvik_traders_settlers_worksheet.pdf",
+      "illustrated": {
+        "tasks": [
+          {
+            "taskNum": 1,
+            "side": "Side 1",
+            "type": "source_detective",
+            "badge": "Source Detective",
+            "title": "Source Detective — Inspect the Clue",
+            "sourceCaption": "Source A: 8th-Century Coppergate Helmet Discovered in Waterlogged Soil at York (Late 8th Century AD, Unearthed 1982)",
+            "sourceClue": "Latin brass inscription on the Coppergate Helmet: \"In the name of our Lord Jesus Christ, the Holy Spirit, and God; to all we say Amen. Oshere.\" In plain words: The brass strip across this hornless iron helmet asks God to protect its Anglo-Saxon owner, a nobleman named Oshere.",
+            "prompt": "Look at the hornless Coppergate Helmet in Source A. What two important lessons does this surviving iron helmet teach archaeologists?",
+            "starter": "Looking closely at Source A, the hornless iron Coppergate Helmet preserved in York’s wet soil teaches archaeologists...",
+            "wordBank": [],
+            "modelAnswer": "Preserved in York's wet oxygen-free soil, the Coppergate Helmet and fine-toothed antler combs prove skilled metalwork and neat personal grooming—challenging the myth of scruffy, unwashed barbarians."
+          },
+          {
+            "taskNum": 2,
+            "side": "Side 1",
+            "type": "chronology",
+            "badge": "Chronology",
+            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
+            "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
+            "events": [
+              "Archaeologists excavate 40,000 Viking-Age objects beneath Coppergate (1976–1981)",
+              "Vikings capture Eoforwic (York) and rename the bustling city Jorvik (AD 866)",
+              "Coppergate workshops trade silk, amber, and Baghdad silver dirhams (10th Century AD)",
+              "Viking families share out Yorkshire farmland and build \"-by\" villages (c. AD 876)"
+            ],
+            "quickExplainPrompt": "Which of these four events was the biggest turning point, and why? (Start with: \"I think... because...\")",
+            "chronoOrder": [
+              {
+                "num": 1,
+                "text": "AD 866 — Vikings capture Eoforwic (York) and rename it Jorvik"
+              },
+              {
+                "num": 2,
+                "text": "c. AD 876 — Halfdan shares out Yorkshire farmland among Viking settlers building '-by' villages"
+              },
+              {
+                "num": 3,
+                "text": "10th Century AD — Busy Coppergate workshops trade silk, amber, and Baghdad silver dirhams"
+              },
+              {
+                "num": 4,
+                "text": "1976–1981 — Archaeologists excavate 40,000 Viking-Age objects beneath Coppergate."
+              }
+            ],
+            "quickExplainAnswer": "Key turning point: 1976–1981 — Archaeologists excavate 40,000 Viking-Age objects beneath Coppergate—while earlier steps built towards this change over time.",
+            "modelAnswer": "1) AD 866 — Vikings capture Eoforwic (York) and rename it Jorvik 2) c. AD 876 — Halfdan shares out Yorkshire farmland among Viking settlers building '-by' villages 3) 10th Century AD — Busy Coppergate workshops trade silk, amber, and Baghdad silver dirhams 4) 1976–1981 — Archaeologists excavate 40,000 Viking-Age objects beneath Coppergate."
+          },
+          {
+            "taskNum": 3,
+            "side": "Side 2",
+            "type": "investigation",
+            "badge": "Investigation",
+            "title": "Why Did It Matter? — Cause & Consequence",
+            "prompt": "How did treasures from Byzantium, Baghdad, and the Red Sea reach Jorvik, and how far west did Viking knarrs sail?",
+            "starter": "Archaeology proves that Viking merchants and navigators connected Britain to three continents because...",
+            "wordBank": [],
+            "modelAnswer": "Finding silk from Byzantium, amber from the Baltic, cowrie shells from the Red Sea, and silver dirham coins minted in Baghdad and Samarkand proves Vikings were long-distance international merchants connected to trade routes across Europe and Asia."
+          },
+          {
+            "taskNum": 4,
+            "side": "Side 2",
+            "type": "thinking_heads",
+            "badge": "Thinking Heads",
+            "title": "Two Points of View — Thinking Heads",
+            "prompt": "Compare both historical viewpoints in full sentences.",
+            "personas": [
+              {
+                "name": "Monastic Chronicler",
+                "prompt": "Why did monks describe Viking armies as fierce raiders and conquerors?"
+              },
+              {
+                "name": "Coppergate Archaeologist in York",
+                "prompt": "What do 40,000 finds—combs, shoes, and Baghdad coins—prove about Viking life?"
+              }
+            ],
+            "viewpoints": [
+              {
+                "name": "Monk Chronicler",
+                "text": "Raider stones, burned churches, and silver hoards prove Viking armies caused real terror."
+              },
+              {
+                "name": "Coppergate Archaeologist",
+                "text": "40,000 York finds—combs, shoes, games, '-by' farms, and Baghdad coins—prove most Vikings lived as skilled craftworkers and traders."
+              }
+            ],
+            "modelAnswer": "Monk Chronicler: \"Raider stones, burned churches, and silver hoards prove Viking armies caused real terror.\" Coppergate Archaeologist: \"40,000 York finds—combs, shoes, games, '-by' farms, and Baghdad coins—prove most Vikings lived as skilled craftworkers and traders.\""
+          },
+          {
+            "taskNum": 5,
+            "side": "Side 2",
+            "type": "big_question",
+            "badge": "Big Question • WAGOLL",
+            "title": "Big Question Challenge — Show What You Know",
+            "prompt": "Were the Vikings only fierce raiders, or peaceful traders and settlers too?",
+            "starter": "I strongly disagree that the Vikings were ONLY violent raiders, even though...",
+            "wordBank": [
+              "Lindisfarne Jorvik Thing Old Norse"
+            ],
+            "modelAnswer": "Archaeology beneath Coppergate in Jorvik (York) proves the Vikings were far more than fierce raiders. Wet, oxygen-free mud preserved 40,000 everyday objects, including leather shoes, hnefatafl board games, wooden cups, and hundreds of carved antler combs showing Vikings cared about neatness. Silk from Byzantium, Red Sea shells, and Islamic silver dirham coins from Baghdad prove Jorvik was a bustling international trading city, while '-by' villages, Thing law-assemblies, and Old Norse words like sky, egg, window, and law show how deeply Scandinavian families shaped Britain."
+          }
+        ]
+      },
+      "spine": {
+        "spreadLabel": "pp. 12–13",
+        "rectoPageLabel": "p. 13",
+        "tasks": [
+          {
+            "taskNum": 1,
+            "title": "Task 1: Focused Historian Paragraph",
+            "badge": "EVIDENCE & SOCIETY",
+            "question": "What did wet peat beneath Coppergate in York preserve, and how did Viking trade routes and Thing law-assemblies work?",
+            "connectives": "Beneath Coppergate’s oxygen-free peat,... • Craft workshops produced... • Far beyond Britain, merchants... • Outdoors at a Thing,...",
+            "keyTerms": [
+              "Coppergate (Jorvik)",
+              "40,000 objects",
+              "deer-antler combs",
+              "Baghdad dirhams",
+              "knarr cargo ships",
+              "Thing assembly"
+            ],
+            "modelAnswer": "Between 1976 and 1981, wet air-free peat beneath Coppergate in York (Jorvik) preserved 40,000 Viking objects, including leather boots, games, and deer-antler combs. Wide knarr cargo ships linked York to Byzantium, Baghdad silver dirhams, and Vinland, while Danelaw communities settled disputes and voted on rules outdoors at local Thing law-assemblies."
+          },
+          {
+            "taskNum": 2,
+            "title": "Task 2: Answer Today’s Big Enquiry Question",
+            "badge": "BIG ENQUIRY PARAGRAPH",
+            "question": "Were the Vikings only fierce raiders, or peaceful traders and settlers too?",
+            "connectives": "Monks described Vikings as..., yet... • Archaeological finds in Jorvik prove... • Across the Danelaw, families... • Overall,...",
+            "keyTerms": [
+              "Jorvik",
+              "Byzantium silk",
+              "Vinland",
+              "karls & thralls",
+              "women’s household keys",
+              "Old Norse words"
+            ],
+            "modelAnswer": "Archaeology beneath Coppergate in Jorvik (York) proves the Vikings were far more than fierce raiders. Wet, oxygen-free mud preserved 40,000 everyday objects, including leather shoes, hnefatafl board games, wooden cups, and hundreds of carved antler combs showing Vikings cared about neatness. Silk from Byzantium, Red Sea shells, and Islamic silver dirham coins from Baghdad prove Jorvik was a bustling international trading city, while '-by' villages, Thing law-assemblies, and Old Norse words like sky, egg, window, and law show how deeply Scandinavian families shaped Britain."
+          }
+        ]
+      }
+    },
+    "lesson_6": {
+      "lessonId": "lesson_6",
+      "lessonNum": 6,
+      "bookletSpread": "pp. 13–14",
+      "looseWorksheetPdfUrl": "/pdfs/ks2_anglo_saxons_vikings/lesson_06_athelstan_cnut_1066_worksheet.pdf",
+      "illustrated": {
+        "tasks": [
+          {
+            "taskNum": 1,
+            "side": "Side 1",
+            "type": "source_detective",
+            "badge": "Source Detective",
+            "title": "Source Detective — Inspect the Clue",
+            "sourceCaption": "Source A: Illuminated Portrait of King Athelstan Presenting a Book to St Cuthbert (c. AD 934) — Earliest Portrait of an English King",
+            "sourceClue": "Anglo-Saxon Chronicle Poem (AD 937): \"Here Athelstan King, of earls the lord, bracelet-giver of heroes, and his brother Edmund, a lasting glory won [...] with the edges of swords, at Brunanburh! They clove the board-wall.\"",
+            "prompt": "Inspect King Athelstan's portrait and the AD 937 poem in Source A. How did Athelstan use faith and battle strength to unite England?",
+            "starter": "Looking closely at Source A, King Athelstan used both Christian faith and battlefield strength to unite England by...",
+            "wordBank": [],
+            "modelAnswer": "Painted around AD 934 during his own lifetime, this manuscript illumination is the earliest surviving portrait of an English monarch—showing crowned King Athelstan presenting a book to St Cuthbert at Chester-le-Street to unite northern Northumbria and southern Wessex peacefully."
+          },
+          {
+            "taskNum": 2,
+            "side": "Side 1",
+            "type": "chronology",
+            "badge": "Chronology",
+            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
+            "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
+            "events": [
+              "Duke William of Normandy defeats Harold at the Battle of Hastings (14 October 1066)",
+              "Aethelflaed recaptures Mercian burhs and King Athelstan unites all England (AD 917–927)",
+              "Harold Godwinson defeats Viking King Harald Hardrada at Stamford Bridge (25 Sept 1066)",
+              "Danish King Cnut rules England, Denmark, and Norway in peace (AD 1016–1035)"
+            ],
+            "quickExplainPrompt": "Which of these four events was the biggest turning point, and why? (Start with: \"I think... because...\")",
+            "chronoOrder": [
+              {
+                "num": 1,
+                "text": "AD 917–927 — Aethelflaed recaptures Mercian burhs and King Athelstan unites all England"
+              },
+              {
+                "num": 2,
+                "text": "AD 1016–1035 — Danish King Cnut rules England, Denmark, and Norway in his North Sea Empire"
+              },
+              {
+                "num": 3,
+                "text": "25 September 1066 — Harold Godwinson defeats Viking King Harald Hardrada at Stamford Bridge"
+              },
+              {
+                "num": 4,
+                "text": "14 October 1066 — Duke William of Normandy defeats Harold at the Battle of Hastings."
+              }
+            ],
+            "quickExplainAnswer": "Key turning point: 14 October 1066 — Duke William of Normandy defeats Harold at the Battle of Hastings—while earlier steps built towards this change over time.",
+            "modelAnswer": "1) AD 917–927 — Aethelflaed recaptures Mercian burhs and King Athelstan unites all England 2) AD 1016–1035 — Danish King Cnut rules England, Denmark, and Norway in his North Sea Empire 3) 25 September 1066 — Harold Godwinson defeats Viking King Harald Hardrada at Stamford Bridge 4) 14 October 1066 — Duke William of Normandy defeats Harold at the Battle of Hastings."
+          },
+          {
+            "taskNum": 3,
+            "side": "Side 2",
+            "type": "investigation",
+            "badge": "Investigation",
+            "title": "Why Did It Matter? — Cause & Consequence",
+            "prompt": "Why are Aethelflaed (\"Lady of the Mercians\") and her nephew King Athelstan so important in the story of how \"England\" was born?",
+            "starter": "Aethelflaed and her nephew King Athelstan played a vital role in creating one Kingdom of England because...",
+            "wordBank": [],
+            "modelAnswer": "Paying silver Danegeld failed because Viking fleets kept coming back demanding even larger sums of silver! By contrast, King Cnut later brought 19 years of peace by keeping Anglo-Saxon laws, supporting English churches, and protecting England with his own fleet."
+          },
+          {
+            "taskNum": 4,
+            "side": "Side 2",
+            "type": "thinking_heads",
+            "badge": "Thinking Heads",
+            "title": "Two Points of View — Thinking Heads",
+            "prompt": "Compare both historical viewpoints in full sentences.",
+            "personas": [
+              {
+                "name": "Housecarl of King Harold II (1066)",
+                "prompt": "How did your shield wall smash Hardrada at Stamford Bridge before marching south?"
+              },
+              {
+                "name": "Historian of 1066",
+                "prompt": "Why did two invasions in nineteen days and Norman tactics end Saxon rule?"
+              }
+            ],
+            "viewpoints": [
+              {
+                "name": "Housecarl of Harold II",
+                "text": "The Witan chose Harold, and we marched north in four days to smash Hardrada at Stamford Bridge!"
+              },
+              {
+                "name": "1066 Historian",
+                "text": "Fighting two invasions in nineteen days exhausted Harold's shield wall before William's feigned retreats broke their line at Hastings."
+              }
+            ],
+            "modelAnswer": "Housecarl of Harold II: \"The Witan chose Harold, and we marched north in four days to smash Hardrada at Stamford Bridge!\" 1066 Historian: \"Fighting two invasions in nineteen days exhausted Harold's shield wall before William's feigned retreats broke their line at Hastings.\""
+          },
+          {
+            "taskNum": 5,
+            "side": "Side 2",
+            "type": "big_question",
+            "badge": "Big Question • WAGOLL",
+            "title": "Big Question Challenge — Show What You Know",
+            "prompt": "How was one Kingdom of England forged—and why did 1066 change everything?",
+            "starter": "Looking across the whole story from AD 410 to 1066, no single side wiped the others out because...",
+            "wordBank": [
+              "Athelstan King Cnut Stamford Bridge Hastings"
+            ],
+            "modelAnswer": "Between AD 900 and 1066, Alfred's daughter Aethelflaed (\"Lady of the Mercians\") and grandson King Athelstan captured Viking strongholds and united Wessex, Mercia, and York into one single Kingdom of England by AD 927. Even after renewed raids, silver Danegeld payments, and Danish King Cnut's peaceful reign (AD 1016–1035), England remained a wealthy united kingdom under Edward the Confessor. Everything changed in 1066 when Edward died childless: King Harold Godwinson defeated Viking King Harald Hardrada at Stamford Bridge on 25 September, ending the Viking Age, only for his exhausted army to lose to Duke William of Normandy at the Battle of Hastings on 14 October 1066."
+          }
+        ]
+      },
+      "spine": {
+        "spreadLabel": "pp. 14–15",
+        "rectoPageLabel": "p. 15",
+        "tasks": [
+          {
+            "taskNum": 1,
+            "title": "Task 1: Focused Historian Paragraph",
+            "badge": "UNIFICATION & RULERS",
+            "question": "How did Aethelflaed (\"Lady of the Mercians\") and King Athelstan unite England by AD 937, and how did King Cnut rule from AD 1016?",
+            "connectives": "After AD 899, Aethelflaed... • Next, her nephew Athelstan... • Decades later, after Danegeld raids,... • Together, this shows...",
+            "keyTerms": [
+              "Aethelflaed",
+              "Tamworth & Derby",
+              "King Athelstan",
+              "Battle of Brunanburh (AD 937)",
+              "Danegeld",
+              "King Cnut"
+            ],
+            "modelAnswer": "After Alfred died, his daughter Aethelflaed, Lady of the Mercians, fortified towns like Tamworth and won back Derby, before her nephew King Athelstan defeated rivals at the Battle of Brunanburh in AD 937 to unite England. Later, after King Aethelred paid Danegeld silver bribes in vain, Danish prince King Cnut took the throne in AD 1016 and ruled England, Denmark, and Norway peacefully."
+          },
+          {
+            "taskNum": 2,
+            "title": "Task 2: Answer Today’s Big Enquiry Question",
+            "badge": "BIG ENQUIRY PARAGRAPH",
+            "question": "How was one Kingdom of England forged—and why did 1066 change everything?",
+            "connectives": "Between AD 911 and 937,... • Later, in January 1066,... • Marching north then south,... • Consequently, autumn 1066...",
+            "keyTerms": [
+              "Witan",
+              "Harold Godwinson",
+              "Harald Hardrada",
+              "Stamford Bridge",
+              "Duke William",
+              "Battle of Hastings (1066)"
+            ],
+            "modelAnswer": "Between AD 900 and 1066, Alfred's daughter Aethelflaed (\"Lady of the Mercians\") and grandson King Athelstan captured Viking strongholds and united Wessex, Mercia, and York into one single Kingdom of England by AD 927. Even after renewed raids, silver Danegeld payments, and Danish King Cnut's peaceful reign (AD 1016–1035), England remained a wealthy united kingdom under Edward the Confessor. Everything changed in 1066 when Edward died childless: King Harold Godwinson defeated Viking King Harald Hardrada at Stamford Bridge on 25 September, ending the Viking Age, only for his exhausted army to lose to Duke William of Normandy at the Battle of Hastings on 14 October 1066."
+          }
+        ]
+      }
+    }
+  }
+}

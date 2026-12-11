@@ -1,0 +1,322 @@
+{
+  "ks2_crime_and_punishment": {
+    "lesson_1": {
+      "task2_chrono": [
+        { "num": 1, "text": "Emperor Claudius’s legions invade Britain and bring written Roman laws (AD 43)" },
+        { "num": 2, "text": "Town magistrates and market officials establish stone basilica courts in Londinium (c. AD 100)" },
+        { "num": 3, "text": "Robbed bathers at Aquae Sulis (Bath) drop scratched lead curse tablets to Sulis Minerva (c. AD 200)" },
+        { "num": 4, "text": "Roman army rule in Britain ends as legions withdraw from provinces (c. AD 410)" }
+      ],
+      "task2_quick_explain": "AD 43 mattered most because the Roman invasion brought Britain’s first written laws, stopping local rulers from making up unfair rules on the spot.",
+      "task4_viewpoints": [
+        { "name": "Roman Basilica Magistrate", "text": "Written laws from the Twelve Tables and checked bronze scales stop judges making up secret rules and keep busy market towns orderly." },
+        { "name": "Robbed Bather at Aquae Sulis", "text": "Roman Britain has no police detectives to trace an unseen cloak thief, so dropping a folded lead curse tablet into the spring asks goddess Sulis Minerva for justice." }
+      ]
+    },
+    "lesson_2": {
+      "task2_chrono": [
+        { "num": 1, "text": "Anglo-Saxon farming villages form local Hundred Courts and ten-person tithings (c. AD 550)" },
+        { "num": 2, "text": "King Aethelberht of Kent writes down early Old English shilling compensation fines (c. AD 600)" },
+        { "num": 3, "text": "King Alfred the Great compiles his written Old English law book, the Domboc (c. AD 890)" },
+        { "num": 4, "text": "Norman Conquest reshapes royal courts at the end of the Anglo-Saxon era (AD 1066)" }
+      ],
+      "task2_quick_explain": "Writing down shilling compensation fines around AD 600 mattered hugely because silver wergild stopped families taking deadly revenge in blood feuds.",
+      "task4_viewpoints": [
+        { "name": "Anglo-Saxon Hundred Elder", "text": "Placing every man in a ten-person tithing, shouting the Hue and Cry, and setting silver wergild fines keeps small villages peaceful without prisons." },
+        { "name": "Suspect Facing Hot Iron", "text": "Red-hot iron burns everyone’s skin—whether a three-day burn heals cleanly or festers is down to luck and superstition, not real witness proof!" }
+      ]
+    },
+    "lesson_3": {
+      "task2_chrono": [
+        { "num": 1, "text": "William the Conqueror creates royal hunting reserves under harsh Norman Forest Laws (c. AD 1079)" },
+        { "num": 2, "text": "King Henry II sends travelling judges across England with twelve-person juries (AD 1166)" },
+        { "num": 3, "text": "King John seals Magna Carta AND Pope Innocent III bans priests from Trial by Ordeal (AD 1215)" },
+        { "num": 4, "text": "Whaddon Folio artists paint five scarlet-robed justices at the Court of King’s Bench (c. AD 1460)" }
+      ],
+      "task2_quick_explain": "AD 1215 was the biggest turning point because ending Trial by Ordeal and sealing Magna Carta made twelve-person jury trials England’s fair standard.",
+      "task4_viewpoints": [
+        { "name": "New Forest Villager (c. 1085)", "text": "William’s Forest Laws locked up green woods we used for firewood and food, punishing starving villagers who hunted deer with blinding or steep fines!" },
+        { "name": "Henry II’s Royal Assize Judge", "text": "Travelling royal courts apply one Common Law across England, where twelve local jury neighbours weigh real evidence under Magna Carta’s fair-trial promise." }
+      ]
+    },
+    "lesson_4": {
+      "task2_chrono": [
+        { "num": 1, "text": "Queen Elizabeth I passes the Poor Law separating sick locals from whipped beggars (AD 1601)" },
+        { "num": 2, "text": "Guards seize Guy Fawkes holding his dark lantern beside 36 gunpowder barrels (5 Nov 1605)" },
+        { "num": 3, "text": "Matthew Hopkins stirs up East Anglian witchcraft panics during Civil War chaos (AD 1645–1647)" },
+        { "num": 4, "text": "Parliament passes the Witchcraft Act ending witch trials in Britain (AD 1736)" }
+      ],
+      "task2_quick_explain": "The 1736 Witchcraft Act mattered most because calm science and strict court proof finally stopped innocent people being executed in witch panics.",
+      "task4_viewpoints": [
+        { "name": "Fearful Stuart Guard (1605)", "text": "Finding thirty-six barrels of gunpowder beneath Parliament terrified the King’s court, so brutal public treason deaths were meant to scare off any future plotters." },
+        { "name": "Royal Society Thinker (1660s)", "text": "True science asks for solid evidence you can test—calm proof exposed Matthew Hopkins’s sleep-deprived confessions and swimming tests as cruel superstition." }
+      ]
+    },
+    "lesson_5": {
+      "task2_chrono": [
+        { "num": 1, "text": "Notorious highwayman Dick Turpin is tried and hanged at York (AD 1739)" },
+        { "num": 2, "text": "First Fleet of British convict transportation ships sails for Australia (AD 1787)" },
+        { "num": 3, "text": "Elizabeth Fry opens a school and sewing workshops for women inside Newgate Prison (AD 1817)" },
+        { "num": 4, "text": "Robert Peel’s Gaols Act reforms prisons following Elizabeth Fry’s Newgate campaign (AD 1823)" }
+      ],
+      "task2_quick_explain": "Elizabeth Fry’s 1817 Newgate school mattered most because it proved kindness, warm clothes, and teaching skills reform prisoners far better than cruel hangings.",
+      "task4_viewpoints": [
+        { "name": "Georgian Landowner MP", "text": "We feared paid police would cost high taxes and act like foreign spies, so we thought over 220 Bloody Code hanging laws would scare thieves away." },
+        { "name": "Quaker Reformer Elizabeth Fry", "text": "Juries refused to hang petty thieves, and inside Newgate Prison teaching women and children to read and sew proved rehabilitation truly changes lives." }
+      ]
+    },
+    "lesson_6": {
+      "task2_chrono": [
+        { "num": 1, "text": "Home Secretary Sir Robert Peel establishes London’s unarmed Metropolitan Police (AD 1829)" },
+        { "num": 2, "text": "Scotland Yard opens its pioneering Fingerprint Bureau in London (AD 1901)" },
+        { "num": 3, "text": "Parliament abolishes the death penalty for murder across Britain (AD 1965)" },
+        { "num": 4, "text": "Professor Sir Alec Jeffreys discovers genetic DNA profiling at Leicester University (AD 1984)" }
+      ],
+      "task2_quick_explain": "Sir Robert Peel creating unarmed police in 1829 mattered most because Britain finally gained trained, paid officers trusted to prevent crime peacefully.",
+      "task4_viewpoints": [
+        { "name": "1829 London \"Bobby\" Constable", "text": "Wearing calm dark blue instead of red soldier coats—and carrying only a wooden truncheon and rattle—shows citizens we patrol to prevent crime with their trust." },
+        { "name": "Leicester DNA Scientist (1984)", "text": "Tiny DNA clues left at a crime scene act like a genetic barcode that catches guilty criminals with certainty and clears innocent people straight away." }
+      ]
+    }
+  },
+  "ks2_kingdom_of_benin": {
+    "lesson_1": {
+      "task2_chrono": [
+        { "num": 1, "text": "Early Edo farming villages clear sunlit rainforest plots for yams and oil palms (c. AD 500–800)" },
+        { "num": 2, "text": "Anglo-Saxon rulers in Britain build smaller timber burh forts while Ogiso rule Edo (c. AD 900)" },
+        { "num": 3, "text": "Linked red-clay Iya ditches and banks stretch across 500+ Edo rainforest settlements (c. AD 1100)" },
+        { "num": 4, "text": "Edo elders banish the last Ogiso ruler and invite help from sacred Ife (c. AD 1180)" }
+      ],
+      "task2_quick_explain": "Digging linked Iya ditches and banks across 500+ settlements mattered most because it united rainforest communities and protected farms on a monumental scale.",
+      "task4_viewpoints": [
+        { "name": "Edo Iya Earthwork Builder (c. AD 950)", "text": "We chop deep red-clay ditches with iron hoes and pass woven reed baskets up human chains so the hot sun bakes strong walls around our villages." },
+        { "name": "Anglo-Saxon Villager in Britain (c. AD 950)", "text": "Our timber burh ramparts guard English towns well against Viking raids, yet Edo’s 16,000 km of linked rainforest moats dwarf our earthworks!" }
+      ]
+    },
+    "lesson_2": {
+      "task2_chrono": [
+        { "num": 1, "text": "Prince Oranmiyan arrives from sacred Ife and his Edo-born son becomes Oba Eweka I (c. AD 1180)" },
+        { "num": 2, "text": "Oba Ewedo moves the royal palace to its grand central site in Benin City (c. AD 1255)" },
+        { "num": 3, "text": "Oba Ewuare the Great digs the giant inner city moat with nine guarded gates and palm-oil lamps (c. AD 1440)" },
+        { "num": 4, "text": "Oba Ozolua expands Benin’s power before Oba Esigie’s sixteenth-century Golden Age (c. AD 1480)" }
+      ],
+      "task2_quick_explain": "Oba Ewuare rebuilding Benin City around AD 1440 mattered most because its deep moat, wide drained streets, craft guilds, and palm-oil lamps launched Benin’s Golden Age.",
+      "task4_viewpoints": [
+        { "name": "Guard at One of Benin’s Nine Gates", "text": "Our deep inner moat and nine locked gates keep Benin City safe and collect fair trade tolls, while palm-oil lamps light wide streets after sunset." },
+        { "name": "Palace Singer Wearing Coral Beads", "text": "Every Oba traces a sacred royal line back to Prince Oranmiyan of Ife and Oba Eweka I, wearing heavy coral beads to link Edo with its ancestors." }
+      ]
+    },
+    "lesson_3": {
+      "task2_chrono": [
+        { "num": 1, "text": "West African metalworkers in Ife and early Benin master beeswax-and-clay lost-wax casting (c. AD 1300)" },
+        { "num": 2, "text": "Oba Oguola organises royal brass-casting traditions inside Benin City (c. AD 1380)" },
+        { "num": 3, "text": "Increased brass manilla trade lets Igun Street casters pour hundreds of detailed court plaques (c. AD 1500)" },
+        { "num": 4, "text": "Over 900 cast brass plaques line the wooden pillars of the Oba’s palace courtyards (c. AD 1550–1650)" }
+      ],
+      "task2_quick_explain": "Mastering lost-wax casting mattered most because it let royal Igun Street artists cast hundreds of gleaming palace plaques without paper books.",
+      "task4_viewpoints": [
+        { "name": "Igun Street Master Brass-Caster", "text": "We carve every coral bead in soft beeswax over clay, melt the wax out in fire, and pour glowing liquid brass to create a one-of-a-kind palace plaque." },
+        { "name": "Igbesanmwan Royal Ivory-Carver", "text": "Our carved white elephant tusks and brass pillar plaques work just like Benin’s history books, preserving kings, battles, and feasts for future generations." }
+      ]
+    },
+    "lesson_4": {
+      "task2_chrono": [
+        { "num": 1, "text": "Oba Ewuare establishes the annual Igue royal thanksgiving festival in Benin City (c. AD 1450)" },
+        { "num": 2, "text": "Oba Esigie defeats invading rivals from Idah with Queen Mother Idia’s wise counsel (c. AD 1515)" },
+        { "num": 3, "text": "Oba Esigie creates the royal office of Iyoba (Queen Mother) and honours Idia with an ivory mask (c. AD 1515)" },
+        { "num": 4, "text": "British explorer Cyril Punch photographs a working Benin ancestral altar with tusks and bells (AD 1891)" }
+      ],
+      "task2_quick_explain": "Honouring Queen Mother Idia in c. AD 1515 mattered most because she helped save the kingdom in war and created the lasting royal office of Iyoba.",
+      "task4_viewpoints": [
+        { "name": "Queen Mother (Iyoba) Idia at Uselu", "text": "My wise battle plans helped Oba Esigie defeat Idah invaders, and the ivory mask he wears on his hip honours women’s vital counsel at Benin’s court." },
+        { "name": "Edo Rainforest Yam Farmer & Weaver", "text": "Our village farms yams and plantains, presses red palm oil, and weaves bright cotton cloth to feed busy city markets and celebrate the winter Igue festival." }
+      ]
+    },
+    "lesson_5": {
+      "task2_chrono": [
+        { "num": 1, "text": "Portuguese explorer João Afonso de Aveiro reaches Gwato port and visits Benin City (AD 1485)" },
+        { "num": 2, "text": "The Oba sends a royal Benin ambassador by ship to King Manuel’s court in Lisbon (c. AD 1514)" },
+        { "num": 3, "text": "English Captain Thomas Windham meets a Benin Oba speaking fluent Portuguese (AD 1553)" },
+        { "num": 4, "text": "Dutch scholar Olfert Dapper publishes merchant accounts praising Benin’s 30 wide clean streets (AD 1668)" }
+      ],
+      "task2_quick_explain": "Portuguese arrival in AD 1485 mattered most because Benin traded on equal royal terms, importing brass manillas that fuelled its great Golden Age of brass plaques.",
+      "task4_viewpoints": [
+        { "name": "Oba’s Official at Gwato River Port", "text": "Foreign ships must carry the Oba’s royal licence and accept our fixed prices, trading brass manillas and cowrie shells for Benin pepper, cloth, and ivory." },
+        { "name": "Dutch Trader Read by Dapper (1668)", "text": "I was amazed by Benin City’s thirty dead-straight 120-foot avenues, polished mirror-smooth clay walls, and vast royal palace matching a great European city." }
+      ]
+    },
+    "lesson_6": {
+      "task2_chrono": [
+        { "num": 1, "text": "Oba Ovonramwen Nogbaisi becomes Oba and defends Benin’s palm-oil trade tolls (AD 1888)" },
+        { "num": 2, "text": "Twelve hundred British troops capture Benin City, exile Ovonramwen, and loot 4,000+ bronzes (Feb 1897)" },
+        { "num": 3, "text": "The Benin monarchy is restored under Oba Eweka II while Igun Street revives royal casting (AD 1914)" },
+        { "num": 4, "text": "Cambridge, London’s Horniman Museum, and Germany begin formal restitution of bronzes to Nigeria (AD 2021–2026)" }
+      ],
+      "task2_quick_explain": "The February 1897 British invasion changed Benin most because troops exiled the Oba, burned the palace, and scattered over 4,000 sacred artworks worldwide.",
+      "task4_viewpoints": [
+        { "name": "Oba Ovonramwen Defending Benin (1897)", "text": "Protecting Benin’s trade tolls and sacred Igue rituals defended our people’s independence against British companies wanting free control of our palm oil and rubber." },
+        { "name": "Curator in Benin City Today", "text": "Returning the 1897 looted bronzes to Nigeria reunites living Edo families and Igun Street casters with the sacred visual history stolen from our ancestors." }
+      ]
+    }
+  },
+  "ks2_victorian_britain": {
+    "lesson_1": {
+      "task2_chrono": [
+        { "num": 1, "text": "Eighteen-year-old Princess Victoria inherits the British throne upon the death of King William IV (June 1837)" },
+        { "num": 2, "text": "Rowland Hill launches the world’s first sticky stamp, the one-penny Penny Black (May 1840)" },
+        { "num": 3, "text": "Great Western Railway and major lines adopt standard Greenwich 'Railway Time' across stations (1840–1847)" },
+        { "num": 4, "text": "Queen Victoria becomes the first British monarch to ride a steam train from Slough to Paddington (June 1842)" }
+      ],
+      "task2_quick_explain": "Adopting standard Railway Time and building steam lines changed everyday life most by shrinking four-day journeys into hours and putting all Britain on one clock.",
+      "task4_viewpoints": [
+        { "name": "Isambard Kingdom Brunel (GWR)", "text": "My broad-gauge tracks, deep Box Tunnel, and standard Greenwich Railway Time link London to Bristol in hours and bring fresh milk and goods safely." },
+        { "name": "Mill Worker Buying a Penny Black", "text": "Sending a letter home for just one penny means I can keep in touch with family far away without them paying an expensive fee at the door!" }
+      ]
+    },
+    "lesson_2": {
+      "task2_chrono": [
+        { "num": 1, "text": "Humphry Davy invents the wire-gauze miner’s safety lamp to reduce underground firedamp blasts (1815)" },
+        { "num": 2, "text": "Steam-powered Lancashire cotton mills expand rapidly across booming 'Cottonopolis' Manchester (1830s)" },
+        { "num": 3, "text": "Royal Commission inspectors interview eight-year-old trapper Sarah Gooder in a Yorkshire coal pit (1841–1842)" },
+        { "num": 4, "text": "Victorian Census reveals more Britons live in towns and cities than in the countryside for the first time (1851)" }
+      ],
+      "task2_quick_explain": "The 1841–1842 Royal Commission interviews mattered most because shocking MPs with real child testimonies finally led to laws banning young children from coal pits.",
+      "task4_viewpoints": [
+        { "name": "Cotton-Mill Child Scavenger", "text": "Crawling barefoot under clattering iron power looms for twelve hours risks crushed fingers and fills my lungs with thick white cotton fluff." },
+        { "name": "Eight-Year-Old Coal-Mine Trapper", "text": "Sitting all alone in pitch-black damp tunnels for twelve hours tugging heavy air doors open is freezing and terrifying without a candle." }
+      ]
+    },
+    "lesson_3": {
+      "task2_chrono": [
+        { "num": 1, "text": "Poor Law Amendment Act groups parishes to build strict, family-splitting Union Workhouses (1834)" },
+        { "num": 2, "text": "Lord Shaftesbury’s Mines and Collieries Act bans all females and boys under ten from working underground (1842)" },
+        { "num": 3, "text": "Parliament passes the Ten Hours Act limiting women and teenagers in textile mills to ten hours a day (1847)" },
+        { "num": 4, "text": "Ten-year-old orphan Jim Jarvis leads Thomas Barnardo across freezing East London rooftops, inspiring Barnardo’s Homes (1870)" }
+      ],
+      "task2_quick_explain": "Lord Shaftesbury’s 1842 Mines Act mattered most because it proved Parliament could pass clear laws and hire inspectors to rescue children from dangerous work.",
+      "task4_viewpoints": [
+        { "name": "7th Earl of Shaftesbury (1842)", "text": "Showing MPs drawings of eight-year-old trappers and chained hurriers shocked Parliament into banning all women and boys under ten from underground mines." },
+        { "name": "Dr Thomas Barnardo in Stepney", "text": "When homeless boy Jim Jarvis showed me eleven children shivering on an icy rooftop, I promised no destitute child would ever be turned away." }
+      ]
+    },
+    "lesson_4": {
+      "task2_chrono": [
+        { "num": 1, "text": "William Forster’s Elementary Education Act sets up local School Boards to build missing schools (1870)" },
+        { "num": 2, "text": "Mundella’s Education Act makes school attendance compulsory for children aged five to ten (1880)" },
+        { "num": 3, "text": "Parliament abolishes weekly 'school pence' fees so elementary Board Schools become free (1891)" },
+        { "num": 4, "text": "School leaving age rises to twelve as Victorian literacy climbs above ninety-five per cent (1899)" }
+      ],
+      "task2_quick_explain": "The 1891 Act ending weekly school pence fees mattered most because even the poorest families could finally afford to send every child to school.",
+      "task4_viewpoints": [
+        { "name": "Strict 1885 Board School Teacher", "text": "With sixty children in one room, strict silence, high windows, and chanting the Three Rs on cheap Welsh slates help everyone master reading and sums." },
+        { "name": "Ten-Year-Old Left-Handed Pupil", "text": "I love learning to read stories and play hoops at break, yet I dread the bamboo cane, the Dunce’s Cap, and being forced to write with my right hand." }
+      ]
+    },
+    "lesson_5": {
+      "task2_chrono": [
+        { "num": 1, "text": "Ada Lovelace publishes the world’s first computer algorithm for Charles Babbage’s Analytical Engine (1843)" },
+        { "num": 2, "text": "Queen Victoria and Prince Albert open the Great Exhibition inside Hyde Park’s Crystal Palace (1 May 1851)" },
+        { "num": 3, "text": "Alexander Graham Bell patents the electric telephone transmitting human speech along wires (1876)" },
+        { "num": 4, "text": "Sir Joseph Swan demonstrates his glowing incandescent carbon-filament electric lightbulb in Newcastle (1878–1879)" }
+      ],
+      "task2_quick_explain": "Joseph Swan’s electric lightbulb and Bell’s telephone transformed daily homes most by replacing smoky gas flames and letting people speak instantly across miles.",
+      "task4_viewpoints": [
+        { "name": "1851 Shilling-Day Rail Visitor", "text": "Riding a cheap train to stand beneath Crystal Palace’s soaring glass roof arching over full-grown elm trees felt like stepping into a wonderland of inventions!" },
+        { "name": "Ada Lovelace & Sir Joseph Swan", "text": "From writing the first computer algorithm in 1843 to lighting rooms with safe glowing electric bulbs in 1878, Victorian science paved the way for modern life." }
+      ]
+    },
+    "lesson_6": {
+      "task2_chrono": [
+        { "num": 1, "text": "Parliament passes the Bank Holidays Act giving workers four guaranteed paid public holidays (1871)" },
+        { "num": 2, "text": "John Kemp Starley’s chain-driven Rover 'safety bicycle' replaces tall, wobbly penny-farthings (1885)" },
+        { "num": 3, "text": "Huge crowds outside St Paul’s Cathedral celebrate Queen Victoria’s sixty-year Diamond Jubilee (June 1897)" },
+        { "num": 4, "text": "Queen Victoria dies at Osborne House aged 81 after a 63-year reign over a transformed Britain (22 Jan 1901)" }
+      ],
+      "task2_quick_explain": "The 1871 Bank Holidays Act changed working families’ lives most by guaranteeing paid days off to enjoy trains, seaside piers, and outdoor leisure.",
+      "task4_viewpoints": [
+        { "name": "Back-to-Back Terrace Mother", "text": "While rich villas have hot baths and servants, I boil kettles on the coal grate for a Friday tin bath and queue at one cold courtyard tap." },
+        { "name": "Bank Holiday Day-Tripper (1890)", "text": "Paid Bank Holidays, cheap steam trains to seaside piers, Saturday FA Cup football, and safe Rover bicycles brought joyful freedom to ordinary workers!" }
+      ]
+    }
+  },
+  "ks2_local_history_detective": {
+    "lesson_1": {
+      "task2_chrono": [
+        { "num": 1, "text": "Roman legions build walled castra forts at Chester, Manchester, and Lancaster (AD 43–410)" },
+        { "num": 2, "text": "King William I’s scribes record 13,000+ early place-names in the Domesday Book (AD 1086)" },
+        { "num": 3, "text": "Victorian Ordnance Survey teams publish detailed 1880s street plans and carve benchmarks (1880s)" },
+        { "num": 4, "text": "Ordnance Survey erects concrete hilltop triangulation ('trig') pillars across Britain (1936)" }
+      ],
+      "task2_quick_explain": "Detailed 1880s Ordnance Survey street plans help local detectives most because they map every vanished pond, smithy, mill, and street wall to exact scale.",
+      "task4_viewpoints": [
+        { "name": "1086 Domesday Royal Scribe", "text": "Writing down every village name, landowner, plough, and watermill in Latin preserves how Anglo-Saxon and Viking settlements looked in 1086." },
+        { "name": "1885 Ordnance Survey Leveller", "text": "Chiselling a broad-arrow benchmark onto this stone church wall locks in exact height above sea level so every street plan stays accurate." }
+      ]
+    },
+    "lesson_2": {
+      "task2_chrono": [
+        { "num": 1, "text": "Tudor carpenters frame overhanging oak 'jetty' houses with wattle and daub (1500s)" },
+        { "num": 2, "text": "Georgian architects build symmetrical stone terraces with sliding sash windows in Bath (1760s–1770s)" },
+        { "num": 3, "text": "Post Office repaints dark-green Victorian cast-iron pillar postboxes bright red (AD 1874)" },
+        { "num": 4, "text": "Railways carry machine-made red brick and terracotta to Victorian town halls (1880s–1890s)" }
+      ],
+      "task2_quick_explain": "Railways carrying cheap machine-made red brick in the 1880s changed British high streets most, turning towns into bright red-brick shopping streets.",
+      "task4_viewpoints": [
+        { "name": "Tudor High Street Carpenter", "text": "Projecting our oak-framed upper floor out in an overhanging jetty keeps dry living space bigger upstairs while sheltering shoppers from rain below." },
+        { "name": "1874 Victorian Post Office Engineer", "text": "People kept bumping into dark-green pillar boxes in foggy lanes—painting every V.R. postbox bright red makes them easy to spot on any street!" }
+      ]
+    },
+    "lesson_3": {
+      "task2_chrono": [
+        { "num": 1, "text": "Parish churches in England and Wales begin keeping baptism, marriage, and burial registers (AD 1538)" },
+        { "num": 2, "text": "Britain holds its first national Census naming every person and occupation in each house (AD 1841)" },
+        { "num": 3, "text": "Government rules require British headteachers to write weekly School Logbooks (AD 1862)" },
+        { "num": 4, "text": "1921 UK Census household sheets open to public local history detectives after 100 years (AD 2022)" }
+      ],
+      "task2_quick_explain": "The 1841 Census mattered most because for the first time Britain recorded every ordinary family’s name, age, job, and address on one night.",
+      "task4_viewpoints": [
+        { "name": "1881 Door-to-Door Census Enumerator", "text": "Tonight I copied carpenters, joiners, domestic servants, and ostlers born from Plymouth to Ireland—proving how varied and mobile Victorian streets were." },
+        { "name": "1876 Village Headteacher", "text": "My School Logbook explains half the desks are empty this week because older pupils are helping families lift potatoes during harvest before snow hits." }
+      ]
+    },
+    "lesson_4": {
+      "task2_chrono": [
+        { "num": 1, "text": "Wymondham townspeople raise an octagonal timber Market Cross on open oak pillars (AD 1618)" },
+        { "num": 2, "text": "Thomas Telford completes the cast-iron Pontcysyllte Canal Aqueduct for narrowboats (AD 1805)" },
+        { "num": 3, "text": "Victorian steam railways connect market towns, ports, and red-brick stations across Britain (1840s)" },
+        { "num": 4, "text": "Thousands of rural branch-line stations close and become walking trails after the Beeching Report (1960s)" }
+      ],
+      "task2_quick_explain": "Victorian steam railways in the 1840s changed local work most by bringing fresh milk, fish, coal, and daily jobs straight to brick stations.",
+      "task4_viewpoints": [
+        { "name": "1795 Canal Narrowboat Steerer", "text": "On smooth canal water and gated locks, one towpath horse pulls 30 tonnes of fragile pottery cleanly without jarring potholes or broken wheels." },
+        { "name": "1860 Railway Stationmaster", "text": "Steam trains reach London and distant ports in hours—carrying morning milk, sea fish, coal, and mail right to our town’s new Station Road." }
+      ]
+    },
+    "lesson_5": {
+      "task2_chrono": [
+        { "num": 1, "text": "First World War breaks out and Fabian Ware begins recording soldiers’ battlefield graves (AD 1914)" },
+        { "num": 2, "text": "Royal Charter establishes the War Graves Commission with equal white Portland stone headstones (May 1917)" },
+        { "num": 3, "text": "Bereaved British villages and towns raise over 100,000 local War Memorials and receive bronze plaques (1919–1922)" },
+        { "num": 4, "text": "Communities add 1939–1945 Rolls of Honour to local War Memorial crosses and church plaques (AD 1945+)" }
+      ],
+      "task2_quick_explain": "Sir Fabian Ware’s 1917 Royal Charter mattered most because it recorded every fallen soldier and treated generals and privates equally forever.",
+      "task4_viewpoints": [
+        { "name": "Sir Fabian Ware (May 1917)", "text": "Wealthy officers and young privates fought and fell side by side, so every family deserves the exact same carved white Portland headstone." },
+        { "name": "Primary Pupil Tracing a Local Name", "text": "Looking up one carved War Memorial name in free CWGC records and the 1911 Census turned initials on stone back into a real local neighbour!" }
+      ]
+    },
+    "lesson_6": {
+      "task2_chrono": [
+        { "num": 1, "text": "London installs the world’s earliest ceramic historical Blue Plaques on famous homes (AD 1866)" },
+        { "num": 2, "text": "Octavia Hill, Robert Hunter, and Hardwicke Rawnsley co-found the National Trust (January 1895)" },
+        { "num": 3, "text": "Parliament passes the Town and Country Planning Act creating legally protected Listed Buildings (AD 1947)" },
+        { "num": 4, "text": "Britain switches from pounds, shillings, and pence to 100 new pence on Decimal Day (15 February 1971)" }
+      ],
+      "task2_quick_explain": "Founding the National Trust in 1895 and passing 1947 Listed Building laws mattered most because they legally protected historic buildings and green spaces for everyone.",
+      "task4_viewpoints": [
+        { "name": "Octavia Hill (January 1895)", "text": "Every town family needs green open-air sitting rooms and saved historic buildings so beauty and heritage are never lost to bulldozers." },
+        { "name": "Older Resident in an Oral History Interview", "text": "I still remember counting out pre-1971 silver shillings at our corner grocer’s wooden counter—sharing spoken stories keeps everyday memories alive!" }
+      ]
+    }
+  }
+}

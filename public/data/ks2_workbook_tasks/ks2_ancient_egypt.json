@@ -1,0 +1,902 @@
+{
+  "unitId": "ks2_ancient_egypt",
+  "unitTitle": "KS2: Ancient Egypt — The River Nile, Pyramids, Pharaohs & The Afterlife (c. 3100–30 BC)",
+  "illustratedPdfUrl": "/pdfs/ks2_ancient_egypt_pupil_workbook.pdf",
+  "spinePdfUrl": "/pdfs/ks2_ancient_egypt_pupil_workbook_spine.pdf",
+  "lessons": {
+    "lesson_1": {
+      "lessonId": "lesson_1",
+      "lessonNum": 1,
+      "bookletSpread": "pp. 3–4",
+      "looseWorksheetPdfUrl": "/pdfs/ks2_ancient_egypt/lesson_01_nile_cradles_worksheet.pdf",
+      "illustrated": {
+        "tasks": [
+          {
+            "taskNum": 1,
+            "side": "Side 1",
+            "type": "source_detective",
+            "badge": "Source Detective",
+            "title": "Source Detective — Inspect the Clue",
+            "sourceCaption": "Source A: Mesopotamian Clay Cuneiform Tablet from Ancient Sumer (c. 3000 BC)",
+            "sourceClue": "River Cradle Clue: Just like the Nile in Egypt, giant rivers in Sumer, the Indus Valley, and Shang China supplied water, soft mud, and boat transport!",
+            "prompt": "Using the clues from Source A and the story of the Nile, explain how great rivers helped early cities in Sumer and Egypt grow.",
+            "starter": "Looking closely at Source A, great rivers like the Tigris, Euphrates, and Nile helped early cities grow by...",
+            "wordBank": [],
+            "modelAnswer": "The Narmer Palette and shaduf painting show how Nile flood silt (Kemet) and bucket-lever irrigation grew surplus grain, while King Narmer united Upper and Lower Egypt under one Double Crown around 3100 BC."
+          },
+          {
+            "taskNum": 2,
+            "side": "Side 1",
+            "type": "chronology",
+            "badge": "Chronology",
+            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
+            "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
+            "events": [
+              "King Narmer unites Upper and Lower Egypt wearing the Double Crown (c. 3100 BC)",
+              "Early river farming villages grow beside the Nile, Tigris/Euphrates, Indus, and Yellow River (c. 3500 BC)",
+              "Old Kingdom scribes and farmers expand shaduf canals along the Nile valley (c. 2700 BC)",
+              "Villagers harvest wild grain and papyrus reeds along marshy Nile banks (c. 4500 BC)"
+            ],
+            "quickExplainPrompt": "Which of these four events mattered most, and why? (Start with: \"I think... because...\")",
+            "chronoOrder": [
+              {
+                "num": 1,
+                "text": "c. 3500 BC — Earliest river villages grow along the Nile, Tigris/Euphrates, and Indus"
+              },
+              {
+                "num": 2,
+                "text": "c. 3100 BC — King Narmer unites Upper and Lower Egypt"
+              },
+              {
+                "num": 3,
+                "text": "Every Summer — Nile inundation leaves rich black silt (Kemet)"
+              },
+              {
+                "num": 4,
+                "text": "Autumn–Spring — Farmers lift canal water with shadufs and harvest wheat, barley, and papyrus."
+              }
+            ],
+            "quickExplainAnswer": "Key turning point: Autumn–Spring — Farmers lift canal water with shadufs and harvest wheat, barley, and papyrus—while earlier steps built towards this change over time.",
+            "modelAnswer": "1) c. 3500 BC — Earliest river villages grow along the Nile, Tigris/Euphrates, and Indus 2) c. 3100 BC — King Narmer unites Upper and Lower Egypt 3) Every Summer — Nile inundation leaves rich black silt (Kemet) 4) Autumn–Spring — Farmers lift canal water with shadufs and harvest wheat, barley, and papyrus."
+          },
+          {
+            "taskNum": 3,
+            "side": "Side 2",
+            "type": "investigation",
+            "badge": "Investigation",
+            "title": "Why Did It Matter? — Cause & Consequence",
+            "prompt": "Name the four earliest river civilisations and explain why Egypt needed the Nile’s Black Land.",
+            "starter": "Around 3500 BC, the world’s four earliest river civilisations grew beside giant rivers, including...",
+            "wordBank": [],
+            "modelAnswer": "River Nile gifts: fertile black silt for wheat/barley, fresh drinking and irrigation water via shadufs, papyrus reeds for paper/boats/sandals, fish and waterfowl, and a smooth water highway for wooden barges."
+          },
+          {
+            "taskNum": 4,
+            "side": "Side 2",
+            "type": "thinking_heads",
+            "badge": "Thinking Heads",
+            "title": "Two Points of View — Thinking Heads",
+            "prompt": "Compare both historical viewpoints in full sentences.",
+            "personas": [
+              {
+                "name": "Farmer on the Black Land (Kemet)",
+                "prompt": "How do the summer flood and your wooden shaduf keep your family fed?"
+              },
+              {
+                "name": "Nile River Boat Captain",
+                "prompt": "How do river currents and north breezes help connect Upper and Lower Egypt?"
+              }
+            ],
+            "viewpoints": [
+              {
+                "name": "Nile Farmer",
+                "text": "We welcome the summer flood because black Kemet mud feeds our wheat and flax!"
+              },
+              {
+                "name": "Desert Caravan Scout",
+                "text": "Step beyond the green Nile strip into Deshret and scorching sand stretches for hundreds of miles!"
+              }
+            ],
+            "modelAnswer": "Nile Farmer: \"We welcome the summer flood because black Kemet mud feeds our wheat and flax!\" Desert Caravan Scout: \"Step beyond the green Nile strip into Deshret and scorching sand stretches for hundreds of miles!\""
+          },
+          {
+            "taskNum": 5,
+            "side": "Side 2",
+            "type": "big_question",
+            "badge": "Big Question • WAGOLL",
+            "title": "Big Question Challenge — Show What You Know",
+            "prompt": "Why did Ancient Egypt grow so strong beside the River Nile?",
+            "starter": "Calling Ancient Egypt \"the Gift of the Nile\" makes complete historical sense because...",
+            "wordBank": [
+              "inundation Kemet shaduf King Narmer"
+            ],
+            "modelAnswer": "Historians call Ancient Egypt the \"Gift of the Nile\" because without the river no cities could survive in the dry Sahara Desert. Every summer, the Nile’s inundation spread rich black mud called Kemet across the banks so farmers could grow wheat, barley, flax, and papyrus using wooden shadufs. The river also carried wooden trading boats north and south, allowing King Narmer to unite Upper and Lower Egypt around 3100 BC."
+          }
+        ]
+      },
+      "spine": {
+        "spreadLabel": "pp. 2–3",
+        "rectoPageLabel": "p. 3",
+        "tasks": [
+          {
+            "taskNum": 1,
+            "title": "Task 1: Focused Historian Paragraph",
+            "badge": "GEOGRAPHY & FARMING",
+            "question": "How did the yearly Nile flood (inundation), black silt, and shaduf levers help Egyptian villages grow rich harvests in a dry desert?",
+            "connectives": "Without the River Nile,... • Every summer, floodwaters left... • Using wooden shaduf levers,... • Along the riverbanks, papyrus...",
+            "keyTerms": [
+              "inundation",
+              "Kemet (Black Land)",
+              "Deshret (Red Land)",
+              "shaduf",
+              "irrigation canals",
+              "papyrus"
+            ],
+            "modelAnswer": "Each summer, the Nile's yearly inundation flooded farmland and left fertile black silt called Kemet beside the dry Deshret desert. As waters fell, Egyptian farmers dug irrigation canals and swung tall wooden shaduf levers to lift water up to higher plots, growing rich wheat, barley, flax, and tall marsh papyrus reeds."
+          },
+          {
+            "taskNum": 2,
+            "title": "Task 2: Answer Today’s Big Enquiry Question",
+            "badge": "BIG ENQUIRY PARAGRAPH",
+            "question": "Why did Ancient Egypt grow so strong beside the River Nile?",
+            "connectives": "Like three other river cradles,... • Fertile Nile silt allowed... • In addition, the river acted as... • Around 3100 BC,...",
+            "keyTerms": [
+              "River Nile",
+              "surplus grain",
+              "Nile highway",
+              "Upper & Lower Egypt",
+              "King Narmer",
+              "double crown"
+            ],
+            "modelAnswer": "Historians call Ancient Egypt the \"Gift of the Nile\" because without the river no cities could survive in the dry Sahara Desert. Every summer, the Nile’s inundation spread rich black mud called Kemet across the banks so farmers could grow wheat, barley, flax, and papyrus using wooden shadufs. The river also carried wooden trading boats north and south, allowing King Narmer to unite Upper and Lower Egypt around 3100 BC."
+          }
+        ]
+      }
+    },
+    "lesson_2": {
+      "lessonId": "lesson_2",
+      "lessonNum": 2,
+      "bookletSpread": "pp. 5–6",
+      "looseWorksheetPdfUrl": "/pdfs/ks2_ancient_egypt/lesson_02_giza_pyramids_sphinx_worksheet.pdf",
+      "illustrated": {
+        "tasks": [
+          {
+            "taskNum": 1,
+            "side": "Side 1",
+            "type": "source_detective",
+            "badge": "Source Detective",
+            "title": "Source Detective — Inspect the Clue",
+            "sourceCaption": "Source A: Single Cut Limestone Block from Pharaoh Khufu’s Great Pyramid at Giza (c. 2560 BC)",
+            "sourceClue": "Archaeology Clue: Excavated bakeries, fish bones, and neat workers’ graves prove paid Egyptian crews—NOT whipped slaves—built Giza!",
+            "prompt": "Using the limestone block in Source A and what you know about Giza, explain what makes building Pharaoh Khufu's Great Pyramid so astonishing.",
+            "starter": "Looking closely at Source A, the giant stepped limestone blocks of Khufu’s Great Pyramid are astonishing because...",
+            "wordBank": [],
+            "modelAnswer": "Source A and B show quarried limestone blocks cut with copper chisels and wooden mallets, floated along Nile flood canals on barges, and dragged up ramps on wooden sledges over wet sand."
+          },
+          {
+            "taskNum": 2,
+            "side": "Side 1",
+            "type": "chronology",
+            "badge": "Chronology",
+            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
+            "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
+            "events": [
+              "Artisans at Deir el-Medina stage history’s first recorded strike over late rations (c. 1152 BC)",
+              "Architect Imhotep builds the six-tiered stone Step Pyramid for Djoser at Saqqara (c. 2650 BC)",
+              "Pharaoh Khafre’s workers carve the 73-metre Great Sphinx from Giza bedrock (c. 2520 BC)",
+              "Paid Egyptian crews raise the Great Pyramid of Khufu using 2.3 million stone blocks (c. 2560 BC)"
+            ],
+            "quickExplainPrompt": "Which of these four events mattered most, and why? (Start with: \"I think... because...\")",
+            "chronoOrder": [
+              {
+                "num": 1,
+                "text": "c. 2670 BC — Architect Imhotep designs Djoser’s Step Pyramid at Saqqara"
+              },
+              {
+                "num": 2,
+                "text": "c. 2560 BC — 2.3 million blocks complete Khufu’s Great Pyramid at Giza"
+              },
+              {
+                "num": 3,
+                "text": "c. 2520 BC — Pharaoh Khafre’s pyramid and the Great Sphinx are carved"
+              },
+              {
+                "num": 4,
+                "text": "Modern Excavations — Giza bakeries and fish bones prove builders were paid workers."
+              }
+            ],
+            "quickExplainAnswer": "Key turning point: Modern Excavations — Giza bakeries and fish bones prove builders were paid workers—while earlier steps built towards this change over time.",
+            "modelAnswer": "1) c. 2670 BC — Architect Imhotep designs Djoser’s Step Pyramid at Saqqara 2) c. 2560 BC — 2.3 million blocks complete Khufu’s Great Pyramid at Giza 3) c. 2520 BC — Pharaoh Khafre’s pyramid and the Great Sphinx are carved 4) Modern Excavations — Giza bakeries and fish bones prove builders were paid workers."
+          },
+          {
+            "taskNum": 3,
+            "side": "Side 2",
+            "type": "investigation",
+            "badge": "Investigation",
+            "title": "Why Did It Matter? — Cause & Consequence",
+            "prompt": "Why did people once think slaves built the pyramids, and how did archaeologists prove that wrong?",
+            "starter": "For hundreds of years, stories and films claimed whipped slaves built Giza’s pyramids, yet archaeology proves...",
+            "wordBank": [],
+            "modelAnswer": "Pouring water onto desert sand in front of a wooden sledge halves friction so stone haulers can pull multi-tonne blocks without wheels or cranes!"
+          },
+          {
+            "taskNum": 4,
+            "side": "Side 2",
+            "type": "thinking_heads",
+            "badge": "Thinking Heads",
+            "title": "Two Points of View — Thinking Heads",
+            "prompt": "Compare both historical viewpoints in full sentences.",
+            "personas": [
+              {
+                "name": "Giza Stone-Hauling Team Leader",
+                "prompt": "How do barges, wet sand, and good rations help your crew move 2.5-tonne blocks?"
+              },
+              {
+                "name": "Deir el-Medina Tomb Painter",
+                "prompt": "What is daily life like for your skilled family painting royal tombs?"
+              }
+            ],
+            "viewpoints": [
+              {
+                "name": "Giza Quarry Master",
+                "text": "We float gleaming white Tura casing stones right up to Giza harbour while the Nile is in flood!"
+              },
+              {
+                "name": "Pyramid Village Baker",
+                "text": "Our ovens bake thousands of loaves daily to feed the proud teams hauling Khufu’s blocks!"
+              }
+            ],
+            "modelAnswer": "Giza Quarry Master: \"We float gleaming white Tura casing stones right up to Giza harbour while the Nile is in flood!\" Pyramid Village Baker: \"Our ovens bake thousands of loaves daily to feed the proud teams hauling Khufu’s blocks!\""
+          },
+          {
+            "taskNum": 5,
+            "side": "Side 2",
+            "type": "big_question",
+            "badge": "Big Question • WAGOLL",
+            "title": "Big Question Challenge — Show What You Know",
+            "prompt": "How and why did Egyptians build the giant Pyramids of Giza?",
+            "starter": "Old Kingdom Egyptians built giant stone tombs and the Great Sphinx through clever ideas and teamwork...",
+            "wordBank": [
+              "Imhotep Great Pyramid sledges Great Sphinx"
+            ],
+            "modelAnswer": "Old Kingdom Egyptians built the Great Pyramid at Giza as an eternal stone staircase to the sun god Ra for Pharaoh Khufu. Quarry teams cut 2.3 million limestone blocks with copper chisels, floated heavy stones along Nile flood canals, and pulled wooden sledges over wet sand ramps. Far from being slaves, archaeological finds of bakeries, beef and fish bones, and healed bones prove Giza’s builders were skilled, well-fed Egyptian workers."
+          }
+        ]
+      },
+      "spine": {
+        "spreadLabel": "pp. 4–5",
+        "rectoPageLabel": "p. 5",
+        "tasks": [
+          {
+            "taskNum": 1,
+            "title": "Task 1: Focused Historian Paragraph",
+            "badge": "ENGINEERING & EVIDENCE",
+            "question": "How did Egyptian builders quarry, float, and haul heavy limestone blocks at Giza — and what proves paid workers (not slaves) built them?",
+            "connectives": "Quarried limestone blocks floated... • By pouring water onto desert sand,... • Excavations at the builders’ village reveal... • Therefore,...",
+            "keyTerms": [
+              "copper chisels",
+              "Tura limestone",
+              "Nile barges",
+              "wet-sand sledges",
+              "builders’ village",
+              "bread, fish & medical care"
+            ],
+            "modelAnswer": "Without iron tools or cranes, Egyptian masons split Tura limestone using copper chisels and floated heavy blocks across the Nile on barges. Teams dragged sledges over wet sand to halve friction and hauled stones up ramps. Nearby builders' villages packed with bread ovens, beef and fish bones, and healed broken bones prove paid skilled workers—not slaves—built the pyramids."
+          },
+          {
+            "taskNum": 2,
+            "title": "Task 2: Answer Today’s Big Enquiry Question",
+            "badge": "BIG ENQUIRY PARAGRAPH",
+            "question": "How and why did Egyptians build the giant Pyramids of Giza?",
+            "connectives": "Egyptians built pyramids because... • From Imhotep’s Step Pyramid,... • Skilled teams hauled blocks... • Beside Khafre’s causeway,...",
+            "keyTerms": [
+              "Pharaoh Khufu",
+              "Imhotep",
+              "2.3 million blocks",
+              "Great Pyramid",
+              "Great Sphinx",
+              "eternal tomb"
+            ],
+            "modelAnswer": "Old Kingdom Egyptians built the Great Pyramid at Giza as an eternal stone staircase to the sun god Ra for Pharaoh Khufu. Quarry teams cut 2.3 million limestone blocks with copper chisels, floated heavy stones along Nile flood canals, and pulled wooden sledges over wet sand ramps. Far from being slaves, archaeological finds of bakeries, beef and fish bones, and healed bones prove Giza’s builders were skilled, well-fed Egyptian workers."
+          }
+        ]
+      }
+    },
+    "lesson_3": {
+      "lessonId": "lesson_3",
+      "lessonNum": 3,
+      "bookletSpread": "pp. 7–8",
+      "looseWorksheetPdfUrl": "/pdfs/ks2_ancient_egypt/lesson_03_scribes_hieroglyphs_rosetta_worksheet.pdf",
+      "illustrated": {
+        "tasks": [
+          {
+            "taskNum": 1,
+            "side": "Side 1",
+            "type": "source_detective",
+            "badge": "Source Detective",
+            "title": "Source Detective — Inspect the Clue",
+            "sourceCaption": "Source A: The Rosetta Stone Carved in Three Scripts (Carved 196 BC, Discovered AD 1799)",
+            "sourceClue": "Artefact note: Three bands cross this broken dark grey slab — tiny picture signs at the top, quick everyday script in the middle, and capital letters below. Its final carved line orders: \"Set up this hard stone in three scripts.\"",
+            "prompt": "Using the three script bands on Source A and our lesson story, explain how Jean-François Champollion cracked Egyptian hieroglyphs in 1822.",
+            "starter": "Looking closely at Source A, the three different scripts carved onto the Rosetta Stone allowed Champollion to...",
+            "wordBank": [],
+            "modelAnswer": "The Rosetta Stone carries the exact same 196 BC royal decree carved in three scripts (Hieroglyphs, Demotic, and Ancient Greek), letting scholars match Greek royal names to oval hieroglyphic cartouches."
+          },
+          {
+            "taskNum": 2,
+            "side": "Side 1",
+            "type": "chronology",
+            "badge": "Chronology",
+            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
+            "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
+            "events": [
+              "Jean-François Champollion deciphers Egyptian hieroglyphs in Paris (AD 1822)",
+              "Early Egyptian scribes paint sacred hieroglyphs on temple walls and papyrus (c. 3100 BC)",
+              "Soldiers near Rashid (Rosetta) uncover the carved black Rosetta Stone slab (AD 1799)",
+              "Priests in Memphis carve a royal decree in three scripts onto the Rosetta Stone (196 BC)"
+            ],
+            "quickExplainPrompt": "Which of these four events mattered most, and why? (Start with: \"I think... because...\")",
+            "chronoOrder": [
+              {
+                "num": 1,
+                "text": "c. 3100 BC — Early hieroglyphs and papyrus scrolls record taxes and royal names"
+              },
+              {
+                "num": 2,
+                "text": "196 BC — Priests carve the three-script Rosetta Stone for Ptolemy V"
+              },
+              {
+                "num": 3,
+                "text": "AD 1799 — Soldiers uncover the Rosetta Stone at Rashid (Rosetta)"
+              },
+              {
+                "num": 4,
+                "text": "AD 1822 — Jean-François Champollion cracks the hieroglyphic code!"
+              }
+            ],
+            "quickExplainAnswer": "Key turning point: AD 1822 — Jean-François Champollion cracks the hieroglyphic code!—while earlier steps built towards this change over time.",
+            "modelAnswer": "1) c. 3100 BC — Early hieroglyphs and papyrus scrolls record taxes and royal names 2) 196 BC — Priests carve the three-script Rosetta Stone for Ptolemy V 3) AD 1799 — Soldiers uncover the Rosetta Stone at Rashid (Rosetta) 4) AD 1822 — Jean-François Champollion cracks the hieroglyphic code!"
+          },
+          {
+            "taskNum": 3,
+            "side": "Side 2",
+            "type": "investigation",
+            "badge": "Investigation",
+            "title": "Why Did It Matter? — Cause & Consequence",
+            "prompt": "Explain what the Rosetta Stone is and how Jean-François Champollion cracked hieroglyphs in 1822.",
+            "starter": "For centuries nobody could read Egyptian hieroglyphs, until the Rosetta Stone changed everything because...",
+            "wordBank": [],
+            "modelAnswer": "Mud-brick homes were painted white to bounce off fierce sun heat, had tiny high windows to keep hot dust out, and flat roofs where families cooked and slept in cool night air."
+          },
+          {
+            "taskNum": 4,
+            "side": "Side 2",
+            "type": "thinking_heads",
+            "badge": "Thinking Heads",
+            "title": "Two Points of View — Thinking Heads",
+            "prompt": "Compare both historical viewpoints in full sentences.",
+            "personas": [
+              {
+                "name": "Temple Scribe in Thebes",
+                "prompt": "Why did you train for years to master 700 hieroglyphs, papyrus, and maths?"
+              },
+              {
+                "name": "Jean-François Champollion (1822)",
+                "prompt": "How did royal cartouches and Greek on the Rosetta Stone unlock hieroglyphs?"
+              }
+            ],
+            "viewpoints": [
+              {
+                "name": "Young Trainee Scribe",
+                "text": "My fingers ache copying 700 hieroglyphs onto papyrus, yet scribes never have to haul heavy stones or dig canals!"
+              },
+              {
+                "name": "Nile Farmer",
+                "text": "We grow all Egypt’s grain, weave cool linen, and play Senet on our flat roof at sunset!"
+              }
+            ],
+            "modelAnswer": "Young Trainee Scribe: \"My fingers ache copying 700 hieroglyphs onto papyrus, yet scribes never have to haul heavy stones or dig canals!\" Nile Farmer: \"We grow all Egypt’s grain, weave cool linen, and play Senet on our flat roof at sunset!\""
+          },
+          {
+            "taskNum": 5,
+            "side": "Side 2",
+            "type": "big_question",
+            "badge": "Big Question • WAGOLL",
+            "title": "Big Question Challenge — Show What You Know",
+            "prompt": "What was daily life like in Egypt—and how were hieroglyphs cracked?",
+            "starter": "Across Egypt’s social pyramid, rich officials and peasant farmers lived very different working lives, yet shared clever desert habits...",
+            "wordBank": [
+              "viziers scribes peasant farmers flat roofs"
+            ],
+            "modelAnswer": "Most ordinary Egyptians were farmers living in whitewashed mud-brick houses with flat roofs, wearing cool white linen and reed sandals, and playing Senet. Meanwhile, trained scribes used reed brushes and papyrus scrolls to write over 700 hieroglyphs for taxes and temples. After hieroglyphs were forgotten for centuries, the 1799 discovery of the three-script Rosetta Stone let Jean-François Champollion match Ancient Greek with royal cartouches to unlock Egypt’s written history in 1822."
+          }
+        ]
+      },
+      "spine": {
+        "spreadLabel": "pp. 6–7",
+        "rectoPageLabel": "p. 7",
+        "tasks": [
+          {
+            "taskNum": 1,
+            "title": "Task 1: Focused Historian Paragraph",
+            "badge": "WRITING & DECIPHERMENT",
+            "question": "Why were scribes respected in Ancient Egypt, and how did Jean-François Champollion use the Rosetta Stone to crack hieroglyphs in 1822?",
+            "connectives": "Near the top of Egyptian society,... • For centuries, nobody could read... • Found in 1799, the Rosetta Stone... • By matching royal cartouches,...",
+            "keyTerms": [
+              "scribe",
+              "papyrus & reed pens",
+              "hieroglyphs",
+              "Rosetta Stone (196 BC)",
+              "Greek script",
+              "Champollion (1822)"
+            ],
+            "modelAnswer": "Trained scribes held high respect in Egypt because they read papyrus scrolls, wrote over 700 hieroglyphs with reed pens, and recorded vital grain taxes. Long after the script was forgotten, French troops discovered the 196 BC Rosetta Stone in 1799. By matching Ancient Greek names to oval royal cartouches, Jean-François Champollion unlocked hieroglyphs again in 1822."
+          },
+          {
+            "taskNum": 2,
+            "title": "Task 2: Answer Today’s Big Enquiry Question",
+            "badge": "BIG ENQUIRY PARAGRAPH",
+            "question": "What was daily life like in Egypt—and how were hieroglyphs cracked?",
+            "connectives": "Egyptian society was shaped like... • Ordinary farming families lived in... • Meanwhile, trained scribes... • Thanks to the Rosetta Stone,...",
+            "keyTerms": [
+              "social pyramid",
+              "vizier",
+              "whitewashed mud-brick homes",
+              "flat roofs & Senet",
+              "hieroglyphs",
+              "cartouche"
+            ],
+            "modelAnswer": "Most ordinary Egyptians were farmers living in whitewashed mud-brick houses with flat roofs, wearing cool white linen and reed sandals, and playing Senet. Meanwhile, trained scribes used reed brushes and papyrus scrolls to write over 700 hieroglyphs for taxes and temples. After hieroglyphs were forgotten for centuries, the 1799 discovery of the three-script Rosetta Stone let Jean-François Champollion match Ancient Greek with royal cartouches to unlock Egypt’s written history in 1822."
+          }
+        ]
+      }
+    },
+    "lesson_4": {
+      "lessonId": "lesson_4",
+      "lessonNum": 4,
+      "bookletSpread": "pp. 9–10",
+      "looseWorksheetPdfUrl": "/pdfs/ks2_ancient_egypt/lesson_04_gods_mummies_afterlife_worksheet.pdf",
+      "illustrated": {
+        "tasks": [
+          {
+            "taskNum": 1,
+            "side": "Side 1",
+            "type": "source_detective",
+            "badge": "Source Detective",
+            "title": "Source Detective — Inspect the Clue",
+            "sourceCaption": "Source A: Bronze & Gold-Leaf Statue of Anubis Facing a Kneeling Worshipper (New Kingdom) (c. 1330 BC, New Kingdom)",
+            "sourceClue": "Afterlife Clue: Jackal-headed Anubis watched over mummification (natron salt & four canopic jars) and weighed the heart against Ma’at’s Feather!",
+            "prompt": "Using Source A and what you learned about Egyptian beliefs, explain why jackal-headed Anubis was so important inside royal tombs.",
+            "starter": "Looking closely at Source A, the black-and-gold jackal shrine of Anubis was placed inside royal tombs because...",
+            "wordBank": [],
+            "modelAnswer": "Anubis’s jackal shrine, four Canopic jars, heart scarabs, and shabti servant figures show how carefully Egyptians protected organs, spells, and helpers for eternal life in the Field of Reeds."
+          },
+          {
+            "taskNum": 2,
+            "side": "Side 1",
+            "type": "chronology",
+            "badge": "Chronology",
+            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
+            "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
+            "events": [
+              "Scribe Hunefer’s painted Book of the Dead papyrus shows the Weighing of the Heart (c. 1275 BC)",
+              "Desert sand burials naturally dry early Egyptian bodies before stone tombs (c. 3400 BC)",
+              "New Kingdom embalmers perfect 70-day natron mummification and four canopic jars (c. 1500 BC)",
+              "Old Kingdom pyramid texts carve protective afterlife spells inside royal chambers (c. 2350 BC)"
+            ],
+            "quickExplainPrompt": "Which of these four events mattered most, and why? (Start with: \"I think... because...\")",
+            "chronoOrder": [
+              {
+                "num": 1,
+                "text": "Day 1–15 — Embalmers wash the body, store lungs, liver, stomach, and intestines in four Canopic jars, and leave the heart in place"
+              },
+              {
+                "num": 2,
+                "text": "Day 16–55 — Dry natron salt absorbs all moisture over 40 days"
+              },
+              {
+                "num": 3,
+                "text": "Day 56–70 — Priests wrap hundreds of yards of linen bandages with protective scarab amulets"
+              },
+              {
+                "num": 4,
+                "text": "Afterlife Hall — The heart is weighed against Ma’at’s feather of truth!"
+              }
+            ],
+            "quickExplainAnswer": "Key turning point: Afterlife Hall — The heart is weighed against Ma’at’s feather of truth!—while earlier steps built towards this change over time.",
+            "modelAnswer": "1) Day 1–15 — Embalmers wash the body, store lungs, liver, stomach, and intestines in four Canopic jars, and leave the heart in place 2) Day 16–55 — Dry natron salt absorbs all moisture over 40 days 3) Day 56–70 — Priests wrap hundreds of yards of linen bandages with protective scarab amulets 4) Afterlife Hall — The heart is weighed against Ma’at’s feather of truth!"
+          },
+          {
+            "taskNum": 3,
+            "side": "Side 2",
+            "type": "investigation",
+            "badge": "Investigation",
+            "title": "Why Did It Matter? — Cause & Consequence",
+            "prompt": "Explain why priests spent seventy days making mummies and how natron salt worked.",
+            "starter": "Ancient Egyptian priests spent seventy careful days making mummies because they believed...",
+            "wordBank": [],
+            "modelAnswer": "If the heart was lighter than or balanced Ma’at’s feather, Osiris welcomed the soul into the sunny Field of Reeds; if heavy with lies and cruelty, monster Ammit gobbled it up!"
+          },
+          {
+            "taskNum": 4,
+            "side": "Side 2",
+            "type": "thinking_heads",
+            "badge": "Thinking Heads",
+            "title": "Two Points of View — Thinking Heads",
+            "prompt": "Compare both historical viewpoints in full sentences.",
+            "personas": [
+              {
+                "name": "Chief Embalmer",
+                "prompt": "Why do you pack the body in natron salt for 40 days yet leave the heart inside?"
+              },
+              {
+                "name": "Soul Entering Osiris’s Hall",
+                "prompt": "Why are you hoping your heart weighs no more than Ma’at’s Feather of Truth?"
+              }
+            ],
+            "viewpoints": [
+              {
+                "name": "Chief Embalmer of Anubis",
+                "text": "We pack dry natron salt for forty days and guard the heart inside the chest!"
+              },
+              {
+                "name": "Ibis-Headed Scribe God Thoth",
+                "text": "I stand beside the golden scales recording whether your heart balances Ma’at’s feather of truth!"
+              }
+            ],
+            "modelAnswer": "Chief Embalmer of Anubis: \"We pack dry natron salt for forty days and guard the heart inside the chest!\" Ibis-Headed Scribe God Thoth: \"I stand beside the golden scales recording whether your heart balances Ma’at’s feather of truth!\""
+          },
+          {
+            "taskNum": 5,
+            "side": "Side 2",
+            "type": "big_question",
+            "badge": "Big Question • WAGOLL",
+            "title": "Big Question Challenge — Show What You Know",
+            "prompt": "Why did Ancient Egyptians make mummies for the afterlife?",
+            "starter": "Mummification and the Weighing of the Heart reveal a huge amount about Egyptian values because...",
+            "wordBank": [
+              "polytheistic mummification Ma'at Field of Reeds"
+            ],
+            "modelAnswer": "Ancient Egyptians mummified the dead because they believed the soul needed a preserved body to live forever in the Field of Reeds. Over 70 days, embalmers stored four organs in Canopic jars, dried the body in natron salt, and wrapped it in linen with heart scarabs and blue shabti helpers. They left the heart inside so Anubis and Thoth could weigh it against Ma’at’s feather of truth in front of Osiris."
+          }
+        ]
+      },
+      "spine": {
+        "spreadLabel": "pp. 10–11",
+        "rectoPageLabel": "p. 11",
+        "tasks": [
+          {
+            "taskNum": 1,
+            "title": "Task 1: Focused Historian Paragraph",
+            "badge": "BELIEFS & RITUAL",
+            "question": "How did priests embalm a mummy over seventy days, and what happened during the Weighing of the Heart in the Hall of Two Truths?",
+            "connectives": "Because Egyptians believed the spirit... • Over seventy days, priests used... • Next, Anubis weighed the heart against... • If the heart balanced,...",
+            "keyTerms": [
+              "ka & ba",
+              "natron salt",
+              "canopic jars",
+              "linen bandages & amulets",
+              "Feather of Ma’at",
+              "Field of Reeds"
+            ],
+            "modelAnswer": "Priests preserved bodies for the ka and ba spirits over seventy days, sealing organs inside four canopic jars, drying the body in natron salt, and wrapping linen bandages around lucky amulets. Next, Anubis led souls into the Hall of Two Truths to weigh their heart against Ma'at's feather of truth so kind souls could enter the Field of Reeds."
+          },
+          {
+            "taskNum": 2,
+            "title": "Task 2: Answer Today’s Big Enquiry Question",
+            "badge": "BIG ENQUIRY PARAGRAPH",
+            "question": "Why did Ancient Egyptians make mummies for the afterlife?",
+            "connectives": "Egyptians worshipped many gods, such as... • Preserving the body mattered because... • Inside the tomb, spells and... • Overall,...",
+            "keyTerms": [
+              "Osiris & Anubis",
+              "mummification",
+              "natron",
+              "shabti figures",
+              "Book of the Dead",
+              "afterlife"
+            ],
+            "modelAnswer": "Ancient Egyptians mummified the dead because they believed the soul needed a preserved body to live forever in the Field of Reeds. Over 70 days, embalmers stored four organs in Canopic jars, dried the body in natron salt, and wrapped it in linen with heart scarabs and blue shabti helpers. They left the heart inside so Anubis and Thoth could weigh it against Ma’at’s feather of truth in front of Osiris."
+          }
+        ]
+      }
+    },
+    "lesson_5": {
+      "lessonId": "lesson_5",
+      "lessonNum": 5,
+      "bookletSpread": "pp. 11–12",
+      "looseWorksheetPdfUrl": "/pdfs/ks2_ancient_egypt/lesson_05_hatshepsut_ramesses_pharaohs_worksheet.pdf",
+      "illustrated": {
+        "tasks": [
+          {
+            "taskNum": 1,
+            "side": "Side 1",
+            "type": "source_detective",
+            "badge": "Source Detective",
+            "title": "Source Detective — Inspect the Clue",
+            "sourceCaption": "Source A: Seated Limestone Statue of Female Pharaoh Hatshepsut Wearing Kingly Regalia (c. 1470 BC)",
+            "sourceClue": "Royal Power Clue: Hatshepsut ruled for twenty peaceful years not merely as queen consort, but crowned as full Pharaoh of Upper and Lower Egypt.",
+            "prompt": "Using the royal statue in Source A and what you know about Hatshepsut, explain how she proved she ruled Egypt as a full pharaoh.",
+            "starter": "Looking closely at Source A, sculpting female Pharaoh Hatshepsut in a king's striped headcloth and pleated kilt shows...",
+            "wordBank": [],
+            "modelAnswer": "Hatshepsut’s sphinx statue shows her wearing the sacred royal nemes headdress and beard of kingship, while the Kadesh clay tablet records Ramesses II and the Hittite king pledging eternal peace."
+          },
+          {
+            "taskNum": 2,
+            "side": "Side 1",
+            "type": "chronology",
+            "badge": "Chronology",
+            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
+            "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
+            "events": [
+              "UNESCO engineers lift Abu Simbel’s giant cliff statues above rising Lake Nasser (AD 1968)",
+              "Female Pharaoh Hatshepsut sends five Red Sea ships to the Land of Punt (c. 1470 BC)",
+              "Ramesses II and the Hittites sign the world’s oldest surviving peace treaty (1258 BC)",
+              "Ramesses II clashes with Hittite war chariots at the Battle of Kadesh (1274 BC)"
+            ],
+            "quickExplainPrompt": "Which of these four events mattered most, and why? (Start with: \"I think... because...\")",
+            "chronoOrder": [
+              {
+                "num": 1,
+                "text": "c. 1479–1458 BC — Pharaoh Hatshepsut sails to Punt and builds Deir el-Bahari temple"
+              },
+              {
+                "num": 2,
+                "text": "c. 1350 BC — Akhenaten and Queen Nefertiti build a new sun-disc capital at Amarna"
+              },
+              {
+                "num": 3,
+                "text": "1274 BC — Ramesses II fights the Hittite chariots at Kadesh"
+              },
+              {
+                "num": 4,
+                "text": "c. 1259 BC — Egypt and the Hittites sign the world’s oldest surviving peace treaty and Abu Simbel stands on the Nile."
+              }
+            ],
+            "quickExplainAnswer": "Key turning point: c. 1259 BC — Egypt and the Hittites sign the world’s oldest surviving peace treaty and Abu Simbel stands on the Nile—while earlier steps built towards this change over time.",
+            "modelAnswer": "1) c. 1479–1458 BC — Pharaoh Hatshepsut sails to Punt and builds Deir el-Bahari temple 2) c. 1350 BC — Akhenaten and Queen Nefertiti build a new sun-disc capital at Amarna 3) 1274 BC — Ramesses II fights the Hittite chariots at Kadesh 4) c. 1259 BC — Egypt and the Hittites sign the world’s oldest surviving peace treaty and Abu Simbel stands on the Nile."
+          },
+          {
+            "taskNum": 3,
+            "side": "Side 2",
+            "type": "investigation",
+            "badge": "Investigation",
+            "title": "Why Did It Matter? — Cause & Consequence",
+            "prompt": "Explain why Ramesses II and the Hittites signed the Kadesh Peace Treaty around 1259 BC.",
+            "starter": "Around 1259 BC, Pharaoh Ramesses II and the Hittite king decided to sign a peace treaty because...",
+            "wordBank": [],
+            "modelAnswer": "Hatshepsut strengthened Egypt through peaceful Red Sea trade (gold, ebony, ivory, incense trees) and jobs, while Ramesses II combined frontier defence, monumental temples at Abu Simbel, and lasting peace diplomacy."
+          },
+          {
+            "taskNum": 4,
+            "side": "Side 2",
+            "type": "thinking_heads",
+            "badge": "Thinking Heads",
+            "title": "Two Points of View — Thinking Heads",
+            "prompt": "Compare both historical viewpoints in full sentences.",
+            "personas": [
+              {
+                "name": "Pharaoh Hatshepsut",
+                "prompt": "How did peaceful Red Sea trade with Punt and Deir el-Bahri enrich Egypt?"
+              },
+              {
+                "name": "Pharaoh Ramesses II",
+                "prompt": "Why are you proud of both Abu Simbel and your 1258 BC Hittite Peace Treaty?"
+              }
+            ],
+            "viewpoints": [
+              {
+                "name": "Pharaoh Hatshepsut",
+                "text": "My ships returned from Punt loaded with fragrant myrrh trees and gold without losing an army!"
+              },
+              {
+                "name": "Pharaoh Ramesses II",
+                "text": "After clashing with Hittite chariots at Kadesh, my silver peace treaty kept Egypt safe for decades and raised Abu Simbel!"
+              }
+            ],
+            "modelAnswer": "Pharaoh Hatshepsut: \"My ships returned from Punt loaded with fragrant myrrh trees and gold without losing an army!\" Pharaoh Ramesses II: \"After clashing with Hittite chariots at Kadesh, my silver peace treaty kept Egypt safe for decades and raised Abu Simbel!\""
+          },
+          {
+            "taskNum": 5,
+            "side": "Side 2",
+            "type": "big_question",
+            "badge": "Big Question • WAGOLL",
+            "title": "Big Question Challenge — Show What You Know",
+            "prompt": "What made Hatshepsut, Nefertiti, and Ramesses II such famous rulers?",
+            "starter": "Both Pharaoh Hatshepsut and Pharaoh Ramesses II achieved remarkable things during the New Kingdom, however...",
+            "wordBank": [
+              "Hatshepsut Deir el-Bahari Ramesses II Abu Simbel"
+            ],
+            "modelAnswer": "New Kingdom Egypt produced remarkable rulers who used both peaceful trade and diplomacy. Female Pharaoh Hatshepsut wore the sacred symbols of kingship, built her cliff temple at Deir el-Bahari, and sent Red Sea ships to Punt for gold and incense trees. Later, after Queen Nefertiti’s Amarna age, Ramesses II ruled for 66 years, carved giant cliff temples at Abu Simbel, and signed the world’s oldest surviving written peace treaty after the Battle of Kadesh."
+          }
+        ]
+      },
+      "spine": {
+        "spreadLabel": "pp. 12–13",
+        "rectoPageLabel": "p. 13",
+        "tasks": [
+          {
+            "taskNum": 1,
+            "title": "Task 1: Focused Historian Paragraph",
+            "badge": "LEADERSHIP & SIGNIFICANCE",
+            "question": "How did Pharaoh Hatshepsut prove a woman could rule Egypt powerfully through trade and temple-building rather than constant war?",
+            "connectives": "Around 1479 BC, Hatshepsut became... • To show full royal power,... • Her famous sea expedition to Punt... • At Deir el-Bahri,...",
+            "keyTerms": [
+              "Pharaoh Hatshepsut",
+              "false royal beard",
+              "Land of Punt",
+              "myrrh & frankincense trees",
+              "Deir el-Bahri",
+              "stone obelisks"
+            ],
+            "modelAnswer": "Around 1479 BC, Hatshepsut crowned herself full pharaoh, wearing the striped royal headdress and false royal beard on statues. Instead of constant war, she sent five ships to the Land of Punt for gold and live myrrh and frankincense trees, carved her voyage onto her cliff temple at Deir el-Bahri, and raised tall stone obelisks at Karnak."
+          },
+          {
+            "taskNum": 2,
+            "title": "Task 2: Answer Today’s Big Enquiry Question",
+            "badge": "BIG ENQUIRY PARAGRAPH",
+            "question": "What made Hatshepsut, Nefertiti, and Ramesses II such famous rulers?",
+            "connectives": "During the New Kingdom, Hatshepsut... • Later, Akhenaten and Nefertiti... • Finally, Ramesses II became famous for... • Overall,...",
+            "keyTerms": [
+              "Hatshepsut",
+              "Akhenaten & Nefertiti",
+              "sun-disc Aten",
+              "Ramesses II",
+              "Battle of Kadesh",
+              "Abu Simbel & peace treaty"
+            ],
+            "modelAnswer": "New Kingdom Egypt produced remarkable rulers who used both peaceful trade and diplomacy. Female Pharaoh Hatshepsut wore the sacred symbols of kingship, built her cliff temple at Deir el-Bahari, and sent Red Sea ships to Punt for gold and incense trees. Later, after Queen Nefertiti’s Amarna age, Ramesses II ruled for 66 years, carved giant cliff temples at Abu Simbel, and signed the world’s oldest surviving written peace treaty after the Battle of Kadesh."
+          }
+        ]
+      }
+    },
+    "lesson_6": {
+      "lessonId": "lesson_6",
+      "lessonNum": 6,
+      "bookletSpread": "pp. 13–14",
+      "looseWorksheetPdfUrl": "/pdfs/ks2_ancient_egypt/lesson_06_tutankhamun_cleopatra_worksheet.pdf",
+      "illustrated": {
+        "tasks": [
+          {
+            "taskNum": 1,
+            "side": "Side 1",
+            "type": "source_detective",
+            "badge": "Source Detective",
+            "title": "Source Detective — Inspect the Clue",
+            "sourceCaption": "Source A: 1923 Photograph of Howard Carter Inspecting Tutankhamun’s Golden Shrine (KV62)",
+            "sourceClue": "KV62 Clue (1922): Hidden beneath later workmen’s huts, Tutankhamun’s small tomb held 5,398 fragile treasures needing careful conservation!",
+            "prompt": "Using Source A and what you learned about KV62, explain why Howard Carter and his Egyptian team spent ten patient years recording Tutankhamun's tomb.",
+            "starter": "Looking closely at Source A, Howard Carter and his team spent ten patient years cataloguing KV62 because...",
+            "wordBank": [],
+            "modelAnswer": "The 1923 archival photo of Howard Carter at Tutankhamun’s shrine and Cleopatra’s silver coin show both how 3,200-year-old New Kingdom gold survived intact in KV62 and how Ptolemaic queens ruled in Greek and Egyptian up to 30 BC."
+          },
+          {
+            "taskNum": 2,
+            "side": "Side 1",
+            "type": "chronology",
+            "badge": "Chronology",
+            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
+            "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
+            "events": [
+              "Howard Carter and Egyptian dig foremen uncover Tutankhamun’s intact tomb KV62 (AD 1922)",
+              "Nine-year-old Tutankhamun becomes pharaoh and restores worship of Amun (c. 1332 BC)",
+              "Roman general Octavian defeats Cleopatra VII and Egypt becomes a Roman province (30 BC)",
+              "Scholar-queen Cleopatra VII takes the throne of Ptolemaic Alexandria (51 BC)"
+            ],
+            "quickExplainPrompt": "Which of these four events mattered most, and why? (Start with: \"I think... because...\")",
+            "chronoOrder": [
+              {
+                "num": 1,
+                "text": "c. 1323 BC — Teenage Pharaoh Tutankhamun is sealed inside KV62 in the Valley of the Kings"
+              },
+              {
+                "num": 2,
+                "text": "332 BC — Alexander the Great conquers Egypt and founds coastal Alexandria"
+              },
+              {
+                "num": 3,
+                "text": "30 BC — Queen Cleopatra VII dies and Egypt becomes a Roman province"
+              },
+              {
+                "num": 4,
+                "text": "November 1922 — Howard Carter and Egyptian excavators uncover KV62’s 5,000 treasures!"
+              }
+            ],
+            "quickExplainAnswer": "Key turning point: November 1922 — Howard Carter and Egyptian excavators uncover KV62’s 5,000 treasures!—while earlier steps built towards this change over time.",
+            "modelAnswer": "1) c. 1323 BC — Teenage Pharaoh Tutankhamun is sealed inside KV62 in the Valley of the Kings 2) 332 BC — Alexander the Great conquers Egypt and founds coastal Alexandria 3) 30 BC — Queen Cleopatra VII dies and Egypt becomes a Roman province 4) November 1922 — Howard Carter and Egyptian excavators uncover KV62’s 5,000 treasures!"
+          },
+          {
+            "taskNum": 3,
+            "side": "Side 2",
+            "type": "investigation",
+            "badge": "Investigation",
+            "title": "Why Did It Matter? — Cause & Consequence",
+            "prompt": "Explain who Queen Cleopatra VII was and how Egypt became part of Rome in 30 BC.",
+            "starter": "Queen Cleopatra VII was no ordinary ruler during Ancient Egypt's final decades because...",
+            "wordBank": [],
+            "modelAnswer": "Cleopatra VII lived closer to us today (about 2,050 years ago) than she did to Khufu’s Great Pyramid (built 2,530 years before her!), showing just how breathtakingly long Ancient Egyptian civilisation lasted."
+          },
+          {
+            "taskNum": 4,
+            "side": "Side 2",
+            "type": "thinking_heads",
+            "badge": "Thinking Heads",
+            "title": "Two Points of View — Thinking Heads",
+            "prompt": "Compare both historical viewpoints in full sentences.",
+            "personas": [
+              {
+                "name": "Egyptian Foreman at KV62 (1922)",
+                "prompt": "What amazed your team most among Tutankhamun’s 5,398 untouched treasures?"
+              },
+              {
+                "name": "Queen Cleopatra VII (30 BC)",
+                "prompt": "How did speaking Egyptian and eight other languages help you defend Alexandria?"
+              }
+            ],
+            "viewpoints": [
+              {
+                "name": "Egyptian Excavator with Howard Carter (Nov 1922)",
+                "text": "After clearing rubble in the Valley of the Kings, our candle flickered off solid gold couches, chariots, and Tutankhamun’s untouched seal!"
+              },
+              {
+                "name": "Queen Cleopatra VII in Alexandria (30 BC)",
+                "text": "I speak nine languages including ancient Egyptian to defend our 3,000-year kingdom against Rome’s legions!"
+              }
+            ],
+            "modelAnswer": "Egyptian Excavator with Howard Carter (Nov 1922): \"After clearing rubble in the Valley of the Kings, our candle flickered off solid gold couches, chariots, and Tutankhamun’s untouched seal!\" Queen Cleopatra VII in Alexandria (30 BC): \"I speak nine languages including ancient Egyptian to defend our 3,000-year kingdom against Rome’s legions!\""
+          },
+          {
+            "taskNum": 5,
+            "side": "Side 2",
+            "type": "big_question",
+            "badge": "Big Question • WAGOLL",
+            "title": "Big Question Challenge — Show What You Know",
+            "prompt": "Why did Tutankhamun’s treasure survive—and how did pharaonic Egypt end?",
+            "starter": "Across more than three thousand years beside the River Nile, Ancient Egypt achieved astonishing wonders...",
+            "wordBank": [
+              "River Nile pyramids hieroglyphs Tutankhamun"
+            ],
+            "modelAnswer": "Tutankhamun’s tomb astonished the world in November 1922 because rock rubble in the Valley of the Kings had hidden KV62 from ancient tomb robbers for over 3,200 years, preserving 5,000 treasures including his 11kg gold mask and golden throne. Centuries after Tutankhamun, Greek Ptolemies ruled from Alexandria until multi-lingual Queen Cleopatra VII’s defeat by Rome in 30 BC ended pharaonic rule—yet Egypt’s monuments, calendar, medicine, and writing inspired the world forever."
+          }
+        ]
+      },
+      "spine": {
+        "spreadLabel": "pp. 14–15",
+        "rectoPageLabel": "p. 15",
+        "tasks": [
+          {
+            "taskNum": 1,
+            "title": "Task 1: Focused Historian Paragraph",
+            "badge": "DISCOVERY & ENDINGS",
+            "question": "Why did Tutankhamun’s tomb escape ancient robbers in the Valley of the Kings, and what did Howard Carter’s team find in November 1922?",
+            "connectives": "New Kingdom pharaohs hid tombs... • Rock chippings from a later tomb... • In November 1922, Carter and Egyptian excavators... • Inside KV62 lay...",
+            "keyTerms": [
+              "Valley of the Kings",
+              "Tutankhamun",
+              "hidden steps",
+              "Howard Carter (1922)",
+              "KV62",
+              "solid gold death mask"
+            ],
+            "modelAnswer": "Boy-king Tutankhamun's tomb KV62 in the Valley of the Kings escaped ancient robbers because later workmen piled white stone rubble right over its hidden steps. In November 1922, Howard Carter and water boy Hussein Abdel Rassoul uncovered sealed doors, revealing over 5,000 treasures and an 11-kilogram solid gold death mask inside a stone sarcophagus."
+          },
+          {
+            "taskNum": 2,
+            "title": "Task 2: Answer Today’s Big Enquiry Question",
+            "badge": "BIG ENQUIRY PARAGRAPH",
+            "question": "Why did Tutankhamun’s treasure survive—and how did pharaonic Egypt end?",
+            "connectives": "Tutankhamun’s treasure survived because... • Centuries later, Greek Ptolemies ruled... • Clever Queen Cleopatra VII spoke... • In 30 BC,...",
+            "keyTerms": [
+              "5,000 treasures",
+              "sarcophagus",
+              "Alexandria",
+              "Cleopatra VII",
+              "Octavian (Augustus)",
+              "Roman province (30 BC)"
+            ],
+            "modelAnswer": "Tutankhamun’s tomb astonished the world in November 1922 because rock rubble in the Valley of the Kings had hidden KV62 from ancient tomb robbers for over 3,200 years, preserving 5,000 treasures including his 11kg gold mask and golden throne. Centuries after Tutankhamun, Greek Ptolemies ruled from Alexandria until multi-lingual Queen Cleopatra VII’s defeat by Rome in 30 BC ended pharaonic rule—yet Egypt’s monuments, calendar, medicine, and writing inspired the world forever."
+          }
+        ]
+      }
+    }
+  }
+}

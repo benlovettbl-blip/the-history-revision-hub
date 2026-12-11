@@ -1,0 +1,902 @@
+{
+  "unitId": "ks2_early_islamic_baghdad",
+  "unitTitle": "KS2: Early Islamic Civilisation — Round City of Baghdad, Silk Roads & House of Wisdom (c. AD 750–1258)",
+  "illustratedPdfUrl": "/pdfs/ks2_early_islamic_baghdad_pupil_workbook.pdf",
+  "spinePdfUrl": "/pdfs/ks2_early_islamic_baghdad_pupil_workbook_spine.pdf",
+  "lessons": {
+    "lesson_1": {
+      "lessonId": "lesson_1",
+      "lessonNum": 1,
+      "bookletSpread": "pp. 3–4",
+      "looseWorksheetPdfUrl": "/pdfs/ks2_early_islamic_baghdad/lesson_01_round_city_baghdad_worksheet.pdf",
+      "illustrated": {
+        "tasks": [
+          {
+            "taskNum": 1,
+            "side": "Side 1",
+            "type": "source_detective",
+            "badge": "Source Detective",
+            "title": "Source Detective — Inspect the Clue",
+            "sourceCaption": "Source A: Golden Dome and Geometric Tilework of the Dome of the Rock (AD 691)",
+            "sourceClue": "Contrast Clue (c. AD 900): Early Islamic builders mastered geometry and domes—soon founding million-strong Baghdad while Saxon towns stayed tiny!",
+            "prompt": "Look closely at Source A. What does this building show about early Islamic wealth and skill?",
+            "starter": "Looking closely at Source A, the golden dome and geometric tilework of the Dome of the Rock reveal early Islamic...",
+            "wordBank": [],
+            "modelAnswer": "The Round City plan, Bab al-Wastani brick gate, and gold dinar show careful geometric town planning, fired-brick defensive arches, and rich gold coinage trusted across three continents."
+          },
+          {
+            "taskNum": 2,
+            "side": "Side 1",
+            "type": "chronology",
+            "badge": "Chronology",
+            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
+            "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
+            "events": [
+              "Suburbs, markets, and palaces around Baghdad grow toward nearly one million residents (c. AD 900)",
+              "The Abbasid Caliphate replaces Umayyad rule and looks east toward Mesopotamia (AD 750)",
+              "King Alfred the Great defends small timber burhs in Anglo-Saxon Wessex (AD 878)",
+              "Caliph al-Mansur lays out the geometric double-walled Round City of Baghdad (AD 762)"
+            ],
+            "quickExplainPrompt": "Which of these four events mattered most, and why? (Start with: \"I think... because...\")",
+            "chronoOrder": [
+              {
+                "num": 1,
+                "text": "AD 622–750 — Islam spreads rapidly from Mecca and Medina across the Middle East, North Africa, and Spain"
+              },
+              {
+                "num": 2,
+                "text": "AD 762 — Caliph al-Mansur lays out the circular brick Round City of Baghdad on the Tigris"
+              },
+              {
+                "num": 3,
+                "text": "AD 786–833 — Under Harun al-Rashid and al-Ma’mun, Baghdad’s suburbs grow towards one million residents"
+              },
+              {
+                "num": 4,
+                "text": "c. AD 900 — Baghdad thrives as the world’s largest crossroads while Alfred’s English burhs hold a few thousand."
+              }
+            ],
+            "quickExplainAnswer": "Key turning point: c. AD 900 — Baghdad thrives as the world’s largest crossroads while Alfred’s English burhs hold a few thousand—while earlier steps built towards this change over time.",
+            "modelAnswer": "1) AD 622–750 — Islam spreads rapidly from Mecca and Medina across the Middle East, North Africa, and Spain 2) AD 762 — Caliph al-Mansur lays out the circular brick Round City of Baghdad on the Tigris 3) AD 786–833 — Under Harun al-Rashid and al-Ma’mun, Baghdad’s suburbs grow towards one million residents 4) c. AD 900 — Baghdad thrives as the world’s largest crossroads while Alfred’s English burhs hold a few thousand."
+          },
+          {
+            "taskNum": 3,
+            "side": "Side 2",
+            "type": "investigation",
+            "badge": "Investigation",
+            "title": "Why Did It Matter? — Cause & Consequence",
+            "prompt": "Explain why Caliph al-Mansur chose the River Tigris in AD 762 and built Baghdad as a circle.",
+            "starter": "In AD 762, Caliph al-Mansur chose a fertile bend on the River Tigris for his circular capital because...",
+            "wordBank": [],
+            "modelAnswer": "Why a circle? Every point on the outer wall sat equidistant from the Caliph’s central palace and mosque, symbolising harmony and making defence faster."
+          },
+          {
+            "taskNum": 4,
+            "side": "Side 2",
+            "type": "thinking_heads",
+            "badge": "Thinking Heads",
+            "title": "Two Points of View — Thinking Heads",
+            "prompt": "Compare both historical viewpoints in full sentences.",
+            "personas": [
+              {
+                "name": "Surveyor of the Round City (AD 762)",
+                "prompt": "Why did Caliph al-Mansur build a 2km circle with four gates beside the Tigris?"
+              },
+              {
+                "name": "Traveller From Anglo-Saxon Wessex",
+                "prompt": "How does million-strong Baghdad compare with timber burhs back in Britain?"
+              }
+            ],
+            "viewpoints": [
+              {
+                "name": "Architect of Caliph al-Mansur (AD 762)",
+                "text": "We traced our two-kilometre circle in glowing ashes at night before laying millions of mud and baked bricks beside the Tigris!"
+              },
+              {
+                "name": "Anglo-Saxon Traveller From Wessex (AD 900)",
+                "text": "Our largest timber burh at Winchester holds under ten thousand people—Baghdad has a million citizens, marble baths, and streets of bookshops!"
+              }
+            ],
+            "modelAnswer": "Architect of Caliph al-Mansur (AD 762): \"We traced our two-kilometre circle in glowing ashes at night before laying millions of mud and baked bricks beside the Tigris!\" Anglo-Saxon Traveller From Wessex (AD 900): \"Our largest timber burh at Winchester holds under ten thousand people—Baghdad has a million citizens, marble baths, and streets of bookshops!\""
+          },
+          {
+            "taskNum": 5,
+            "side": "Side 2",
+            "type": "big_question",
+            "badge": "Big Question • WAGOLL",
+            "title": "Big Question Challenge — Show What You Know",
+            "prompt": "Why was the Round City of Baghdad built, and how big did it grow?",
+            "starter": "By AD 900, Baghdad had grown into the bustling Crossroads of the World because...",
+            "wordBank": [
+              "Caliph al-Mansur Silk Roads Madinat al-Salam Anglo-Saxon Britain"
+            ],
+            "modelAnswer": "Caliph al-Mansur built the Round City of Baghdad beside the River Tigris in AD 762 because canals linked it directly to the Euphrates, the Persian Gulf, and overland Silk Roads. Four guarded gates led straight to the central Green Dome Palace and Great Mosque. By AD 900, while Anglo-Saxon towns in Britain held just a few thousand people in wooden houses, Baghdad had grown into a bustling city of nearly one million citizens!"
+          }
+        ]
+      },
+      "spine": {
+        "spreadLabel": "pp. 2–3",
+        "rectoPageLabel": "p. 3",
+        "tasks": [
+          {
+            "taskNum": 1,
+            "title": "Task 1: Focused Historian Paragraph",
+            "badge": "CAUSE & COMPARE",
+            "question": "How did 100,000 builders design the circular Round City of Baghdad, and how did Baghdad around AD 900 compare with Anglo-Saxon towns?",
+            "connectives": "First, architects planned... • Inside the double walls,... • By contrast, in Britain... • This shows that...",
+            "keyTerms": [
+              "Caliph al-Mansur",
+              "River Tigris",
+              "Madinat al-Salam",
+              "four iron gates",
+              "one million people",
+              "Anglo-Saxon"
+            ],
+            "modelAnswer": "In AD 762, Caliph al-Mansur hired 100,000 workers to build Madinat al-Salam (\"City of Peace\") beside the River Tigris, marking a two-kilometre ring with burning cotton seeds and linking four iron gates to a central Great Mosque and palace. By AD 900, Baghdad held nearly one million people—dwarfing Anglo-Saxon towns of 5,000 to 10,000."
+          },
+          {
+            "taskNum": 2,
+            "title": "Task 2: Answer Today’s Big Enquiry Question",
+            "badge": "BIG ENQUIRY PARAGRAPH",
+            "question": "Why was the Round City of Baghdad built, and how big did it grow?",
+            "connectives": "To begin with,... • Another important reason was... • Over time, the city grew because... • Overall,...",
+            "keyTerms": [
+              "Abbasid",
+              "canals",
+              "River Euphrates",
+              "quffa boats",
+              "Great Mosque",
+              "Green Dome Palace"
+            ],
+            "modelAnswer": "Caliph al-Mansur built the Round City of Baghdad beside the River Tigris in AD 762 because canals linked it directly to the Euphrates, the Persian Gulf, and overland Silk Roads. Four guarded gates led straight to the central Green Dome Palace and Great Mosque. By AD 900, while Anglo-Saxon towns in Britain held just a few thousand people in wooden houses, Baghdad had grown into a bustling city of nearly one million citizens!"
+          }
+        ]
+      }
+    },
+    "lesson_2": {
+      "lessonId": "lesson_2",
+      "lessonNum": 2,
+      "bookletSpread": "pp. 5–6",
+      "looseWorksheetPdfUrl": "/pdfs/ks2_early_islamic_baghdad/lesson_02_house_of_wisdom_paper_worksheet.pdf",
+      "illustrated": {
+        "tasks": [
+          {
+            "taskNum": 1,
+            "side": "Side 1",
+            "type": "source_detective",
+            "badge": "Source Detective",
+            "title": "Source Detective — Inspect the Clue",
+            "sourceCaption": "Source A: 11th-Century Arabic Qur’an Page on Rag Paper With Gold Medallions (11th Century, c. AD 1000–1099)",
+            "sourceClue": "Paper Clue: Rag-pulp paper mills in Baghdad (from c. AD 794) were far cheaper than calfskin parchment, powering over 100 busy bookshops!",
+            "prompt": "Look closely at Source A. Why was rag paper a breakthrough compared with European parchment?",
+            "starter": "Looking closely at Source A, writing Arabic books on smooth cotton-and-linen rag paper beat animal parchment because...",
+            "wordBank": [],
+            "modelAnswer": "Yahya al-Wasiti’s 1237 library painting shows scholars debating in front of neat cubbyholes stacked flat with bound paper books, while Hunayn ibn Ishaq’s manuscript proves Greek medical texts were translated into Arabic and later Latin."
+          },
+          {
+            "taskNum": 2,
+            "side": "Side 1",
+            "type": "chronology",
+            "badge": "Chronology",
+            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
+            "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
+            "events": [
+              "Over 100 bustling bookshops line Baghdad’s Paper-Sellers’ Market (c. AD 890)",
+              "Rag-pulp paper mills open in Baghdad, replacing costly animal parchment (c. AD 794)",
+              "The Banu Musa brothers publish their Book of Ingenious Devices in Baghdad (c. AD 850)",
+              "Caliph al-Ma’mun expands the multi-faith House of Wisdom translation academy (c. AD 830)"
+            ],
+            "quickExplainPrompt": "Which of these four events mattered most, and why? (Start with: \"I think... because...\")",
+            "chronoOrder": [
+              {
+                "num": 1,
+                "text": "c. AD 751–794 — Paper-making skills travel from China via Samarkand to open Baghdad’s first paper mill"
+              },
+              {
+                "num": 2,
+                "text": "c. AD 813–833 — Caliph al-Ma’mun expands the House of Wisdom and funds global book-hunting envoys"
+              },
+              {
+                "num": 3,
+                "text": "Mid-800s AD — Hunayn ibn Ishaq and multi-faith teams translate Greek, Indian, and Persian texts into Arabic"
+              },
+              {
+                "num": 4,
+                "text": "AD 859 — Fatima al-Fihri founds the great mosque-school of al-Qarawiyyin in Fez!"
+              }
+            ],
+            "quickExplainAnswer": "Key turning point: AD 859 — Fatima al-Fihri founds the great mosque-school of al-Qarawiyyin in Fez!—while earlier steps built towards this change over time.",
+            "modelAnswer": "1) c. AD 751–794 — Paper-making skills travel from China via Samarkand to open Baghdad’s first paper mill 2) c. AD 813–833 — Caliph al-Ma’mun expands the House of Wisdom and funds global book-hunting envoys 3) Mid-800s AD — Hunayn ibn Ishaq and multi-faith teams translate Greek, Indian, and Persian texts into Arabic 4) AD 859 — Fatima al-Fihri founds the great mosque-school of al-Qarawiyyin in Fez!"
+          },
+          {
+            "taskNum": 3,
+            "side": "Side 2",
+            "type": "investigation",
+            "badge": "Investigation",
+            "title": "Why Did It Matter? — Cause & Consequence",
+            "prompt": "Explain why learning paper-making via Samarkand was such a turning point for Baghdad and the world.",
+            "starter": "Learning the secret of paper-making via Samarkand changed Baghdad and world learning forever because...",
+            "wordBank": [],
+            "modelAnswer": "Multi-faith teamwork meant scholars who read Greek, Syriac, Hebrew, Persian, Sanskrit, and Arabic could check every word accurately and rescue fragile ancient scrolls before they rotted away."
+          },
+          {
+            "taskNum": 4,
+            "side": "Side 2",
+            "type": "thinking_heads",
+            "badge": "Thinking Heads",
+            "title": "Two Points of View — Thinking Heads",
+            "prompt": "Compare both historical viewpoints in full sentences.",
+            "personas": [
+              {
+                "name": "Translator at the House of Wisdom",
+                "prompt": "Why are Muslim, Christian, and Jewish scholars translating Greek and Indian scrolls?"
+              },
+              {
+                "name": "Baghdad Paper-Mill Craftworker",
+                "prompt": "How did rag-pulp paper allow over 100 bookshops to flourish across Baghdad?"
+              }
+            ],
+            "viewpoints": [
+              {
+                "name": "Translator Hunayn ibn Ishaq in the House of Wisdom",
+                "text": "By comparing three Greek manuscripts of Galen before translating into clear Arabic on fresh paper, we save medical wisdom for all humanity!"
+              },
+              {
+                "name": "Baghdad Paper-Seller",
+                "text": "Our souk has over a hundred bookshops selling astronomy, poetry, and history on affordable Samarkand-style rag paper!"
+              }
+            ],
+            "modelAnswer": "Translator Hunayn ibn Ishaq in the House of Wisdom: \"By comparing three Greek manuscripts of Galen before translating into clear Arabic on fresh paper, we save medical wisdom for all humanity!\" Baghdad Paper-Seller: \"Our souk has over a hundred bookshops selling astronomy, poetry, and history on affordable Samarkand-style rag paper!\""
+          },
+          {
+            "taskNum": 5,
+            "side": "Side 2",
+            "type": "big_question",
+            "badge": "Big Question • WAGOLL",
+            "title": "Big Question Challenge — Show What You Know",
+            "prompt": "How did cheap paper and Baghdad’s House of Wisdom save world knowledge?",
+            "starter": "Rescuing and spreading Golden Age knowledge took an extraordinary team effort across the Islamic world...",
+            "wordBank": [
+              "Caliph al-Ma’mun Hunayn ibn Ishaq Fatima al-Fihri Queen Zubayda"
+            ],
+            "modelAnswer": "Baghdad’s House of Wisdom rescued and expanded world knowledge by combining cheap paper with open-minded teamwork. After learning paper-making via Samarkand, Baghdad replaced expensive animal skins with over a hundred bustling paper bookshops. Inside Bayt al-Hikma, Muslim, Christian, and Jewish scholars like Hunayn ibn Ishaq translated Greek, Persian, and Indian books into Arabic, while pioneers like Fatima al-Fihri founded enduring centres of learning."
+          }
+        ]
+      },
+      "spine": {
+        "spreadLabel": "pp. 4–5",
+        "rectoPageLabel": "p. 5",
+        "tasks": [
+          {
+            "taskNum": 1,
+            "title": "Task 1: Focused Historian Paragraph",
+            "badge": "CHANGE & SIGNIFICANCE",
+            "question": "Why was rag paper from Samarkand such an improvement over calfskin parchment, and how did women patrons support learning and travellers?",
+            "connectives": "Previously, scribes used... • Once rag paper arrived,... • Furthermore, generous patrons... • Consequently,...",
+            "keyTerms": [
+              "Samarkand",
+              "rag paper",
+              "parchment",
+              "100 bookshops",
+              "Fatima al-Fihri",
+              "Queen Zubayda"
+            ],
+            "modelAnswer": "Via Samarkand, Baghdad learned paper-making from rags, creating smooth white sheets far cheaper than scraping costly calfskin parchment in Europe, so over 100 bookshops opened. Wise women patrons also backed learning and travellers: in AD 859 Fatima al-Fihri founded al-Qarawiyyin college in Fez, while Queen Zubayda built cool stone wells along the desert Hajj road."
+          },
+          {
+            "taskNum": 2,
+            "title": "Task 2: Answer Today’s Big Enquiry Question",
+            "badge": "BIG ENQUIRY PARAGRAPH",
+            "question": "How did cheap paper and Baghdad’s House of Wisdom save world knowledge?",
+            "connectives": "First, cheap paper meant... • Inside the royal library,... • Rather than copying blindly,... • Overall,...",
+            "keyTerms": [
+              "House of Wisdom",
+              "Caliph al-Ma’mun",
+              "Translation Movement",
+              "Hunayn ibn Ishaq",
+              "Arabic",
+              "patrons"
+            ],
+            "modelAnswer": "Baghdad’s House of Wisdom rescued and expanded world knowledge by combining cheap paper with open-minded teamwork. After learning paper-making via Samarkand, Baghdad replaced expensive animal skins with over a hundred bustling paper bookshops. Inside Bayt al-Hikma, Muslim, Christian, and Jewish scholars like Hunayn ibn Ishaq translated Greek, Persian, and Indian books into Arabic, while pioneers like Fatima al-Fihri founded enduring centres of learning."
+          }
+        ]
+      }
+    },
+    "lesson_3": {
+      "lessonId": "lesson_3",
+      "lessonNum": 3,
+      "bookletSpread": "pp. 7–8",
+      "looseWorksheetPdfUrl": "/pdfs/ks2_early_islamic_baghdad/lesson_03_algebra_astrolabes_hospitals_worksheet.pdf",
+      "illustrated": {
+        "tasks": [
+          {
+            "taskNum": 1,
+            "side": "Side 1",
+            "type": "source_detective",
+            "badge": "Source Detective",
+            "title": "Source Detective — Inspect the Clue",
+            "sourceCaption": "Source A: Arabic Maths Page From Al-Khwarizmi’s Kitab al-Jabr (c. AD 820, Medieval Manuscript Copy)",
+            "sourceClue": "Science Clue: Al-Khwarizmi’s book Kitab al-Jabr gave us the word \"algebra\", while the Latin spelling of his own name gave us \"algorithm\"!",
+            "prompt": "Which two everyday maths and computing words come directly from Source A’s author?",
+            "starter": "Looking closely at Source A, the two everyday maths and computing words from al-Khwarizmi and his book al-Jabr are...",
+            "wordBank": [],
+            "modelAnswer": "Al-Khwarizmi’s algebra page, the engraved brass astrolabe, and al-Zahrawi’s illustrated surgical knives prove Golden Age scholars combined pure mathematics, precision metalwork, and practical hospital surgery."
+          },
+          {
+            "taskNum": 2,
+            "side": "Side 1",
+            "type": "chronology",
+            "badge": "Chronology",
+            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
+            "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
+            "events": [
+              "Ibn al-Haytham tests pinhole light rays (AD 1011) and Ibn Sina writes Canon of Medicine (AD 1025)",
+              "Al-Khwarizmi writes his pioneering book on algebra and 0–9 Hindu-Arabic numerals (c. AD 820)",
+              "Astronomer Al-Sufi maps constellations and records the Andromeda Galaxy (AD 964)",
+              "Physician Al-Razi hangs fresh meat to choose the cleanest air for Baghdad’s hospital (c. AD 900)"
+            ],
+            "quickExplainPrompt": "Which of these four events mattered most, and why? (Start with: \"I think... because...\")",
+            "chronoOrder": [
+              {
+                "num": 1,
+                "text": "c. AD 820 — Al-Khwarizmi writes Kitab al-Jabr (algebra) and champions 0–9 numerals in Baghdad"
+              },
+              {
+                "num": 2,
+                "text": "c. AD 900 — Al-Razi directs Baghdad’s free bimaristan hospital and distinguishes measles from smallpox"
+              },
+              {
+                "num": 3,
+                "text": "Mid-900s AD — Mariam al-Asturlabi crafts precision brass astrolabes and al-Zahrawi designs 200 surgical tools"
+              },
+              {
+                "num": 4,
+                "text": "c. AD 1011 — Ibn al-Haytham’s Book of Optics proves light travels in straight lines into the eye!"
+              }
+            ],
+            "quickExplainAnswer": "Key turning point: c. AD 1011 — Ibn al-Haytham’s Book of Optics proves light travels in straight lines into the eye!—while earlier steps built towards this change over time.",
+            "modelAnswer": "1) c. AD 820 — Al-Khwarizmi writes Kitab al-Jabr (algebra) and champions 0–9 numerals in Baghdad 2) c. AD 900 — Al-Razi directs Baghdad’s free bimaristan hospital and distinguishes measles from smallpox 3) Mid-900s AD — Mariam al-Asturlabi crafts precision brass astrolabes and al-Zahrawi designs 200 surgical tools 4) c. AD 1011 — Ibn al-Haytham’s Book of Optics proves light travels in straight lines into the eye!"
+          },
+          {
+            "taskNum": 3,
+            "side": "Side 2",
+            "type": "investigation",
+            "badge": "Investigation",
+            "title": "Why Did It Matter? — Cause & Consequence",
+            "prompt": "Explain how Ibn al-Haytham and doctor al-Razi used clever experiments instead of guesswork.",
+            "starter": "Both Ibn al-Haytham and Baghdad doctor al-Razi proved the power of real scientific testing because...",
+            "wordBank": [],
+            "modelAnswer": "Words & Inventions Today: \"Algebra\" (al-jabr), \"Algorithm\" (al-Khwarizmi), \"Zero\" (sifr), cameras/glasses (Ibn al-Haytham’s optics), and dissolving stitches & separate hospital wards."
+          },
+          {
+            "taskNum": 4,
+            "side": "Side 2",
+            "type": "thinking_heads",
+            "badge": "Thinking Heads",
+            "title": "Two Points of View — Thinking Heads",
+            "prompt": "Compare both historical viewpoints in full sentences.",
+            "personas": [
+              {
+                "name": "Mathematician Al-Khwarizmi",
+                "prompt": "Why are 0–9 place-value numerals and algebra far easier than Roman numerals?"
+              },
+              {
+                "name": "Doctor at a Baghdad Bimaristan",
+                "prompt": "How do clean separate wards, free care, and clinical notes heal patients?"
+              }
+            ],
+            "viewpoints": [
+              {
+                "name": "Mathematician Al-Khwarizmi",
+                "text": "With nine Indian digits and the little circle sifr (zero), merchants and astronomers can calculate millions in seconds!"
+              },
+              {
+                "name": "Chief Doctor Al-Razi at Baghdad’s Bimaristan",
+                "text": "Our hospital gates stand open free of charge to rich and poor alike, with clean wards, music, and tested herbal pharmacies!"
+              }
+            ],
+            "modelAnswer": "Mathematician Al-Khwarizmi: \"With nine Indian digits and the little circle sifr (zero), merchants and astronomers can calculate millions in seconds!\" Chief Doctor Al-Razi at Baghdad’s Bimaristan: \"Our hospital gates stand open free of charge to rich and poor alike, with clean wards, music, and tested herbal pharmacies!\""
+          },
+          {
+            "taskNum": 5,
+            "side": "Side 2",
+            "type": "big_question",
+            "badge": "Big Question • WAGOLL",
+            "title": "Big Question Challenge — Show What You Know",
+            "prompt": "What amazing discoveries did Baghdad’s doctors and scientists make?",
+            "starter": "Although maths, optics, and medicine all transformed human life, I think the biggest Golden Age breakthrough was...",
+            "wordBank": [
+              "al-Khwarizmi Ibn al-Haytham bimaristan al-Zahrawi"
+            ],
+            "modelAnswer": "Golden Age scientists transformed maths, space, optics, and medicine together. In Baghdad around AD 820, al-Khwarizmi championed Hindu-Arabic numerals (0–9 including zero) and wrote the first algebra textbook—giving us both \"algebra\" and computer \"algorithms\". Makers like Mariam al-Asturlabi built brass astrolabes to read the stars, Ibn al-Haytham used a pinhole camera to prove light enters our eyes, and doctors al-Razi and al-Zahrawi pioneered free bimaristan hospitals and dissolving surgical stitches."
+          }
+        ]
+      },
+      "spine": {
+        "spreadLabel": "pp. 6–7",
+        "rectoPageLabel": "p. 7",
+        "tasks": [
+          {
+            "taskNum": 1,
+            "title": "Task 1: Focused Historian Paragraph",
+            "badge": "SCIENCE & MEDICINE",
+            "question": "Explain how Hindu-Arabic numerals with zero helped mathematicians, and how free bimaristan hospitals cared for rich and poor patients.",
+            "connectives": "In mathematics, using... • This was useful because... • Meanwhile, inside hospitals,... • As a result,...",
+            "keyTerms": [
+              "Muhammad al-Khwarizmi",
+              "sifr (zero)",
+              "algebra",
+              "bimaristan",
+              "clean wards",
+              "pharmacy"
+            ],
+            "modelAnswer": "At the House of Wisdom, Muhammad al-Khwarizmi shared Hindu-Arabic numerals 0 to 9 with sifr (zero), making calculations far simpler and writing al-Jabr, which gave English \"algebra\". Meanwhile, Islamic cities opened free bimaristan teaching hospitals with fresh air, clean wards, bedside notes, and pharmacies caring equally for rich and poor patients."
+          },
+          {
+            "taskNum": 2,
+            "title": "Task 2: Answer Today’s Big Enquiry Question",
+            "badge": "BIG ENQUIRY PARAGRAPH",
+            "question": "What amazing discoveries did Baghdad’s doctors and scientists make?",
+            "connectives": "Scholars made breakthroughs in... • For example, experiments proved... • Skilled doctors also... • Altogether,...",
+            "keyTerms": [
+              "astrolabe",
+              "Mariam al-Asturlabi",
+              "Ibn al-Haytham",
+              "camera obscura",
+              "al-Razi",
+              "al-Zahrawi"
+            ],
+            "modelAnswer": "Golden Age scientists transformed maths, space, optics, and medicine together. In Baghdad around AD 820, al-Khwarizmi championed Hindu-Arabic numerals (0–9 including zero) and wrote the first algebra textbook—giving us both \"algebra\" and computer \"algorithms\". Makers like Mariam al-Asturlabi built brass astrolabes to read the stars, Ibn al-Haytham used a pinhole camera to prove light enters our eyes, and doctors al-Razi and al-Zahrawi pioneered free bimaristan hospitals and dissolving surgical stitches."
+          }
+        ]
+      }
+    },
+    "lesson_4": {
+      "lessonId": "lesson_4",
+      "lessonNum": 4,
+      "bookletSpread": "pp. 9–10",
+      "looseWorksheetPdfUrl": "/pdfs/ks2_early_islamic_baghdad/lesson_04_silk_road_viking_dirhams_worksheet.pdf",
+      "illustrated": {
+        "tasks": [
+          {
+            "taskNum": 1,
+            "side": "Side 1",
+            "type": "source_detective",
+            "badge": "Source Detective",
+            "title": "Source Detective — Inspect the Clue",
+            "sourceCaption": "Source A: Painted Arab Dhow Ship on the Indian Ocean (Baghdad, AD 1237)",
+            "sourceClue": "Maritime Clue: Riding seasonal Indian Ocean monsoon winds, wooden dhows carried Chinese porcelain, spices, and ivory up to Basra and Baghdad.",
+            "prompt": "Look closely at Source A. How did wooden dhow ships connect Baghdad to distant lands?",
+            "starter": "Looking closely at Source A, wooden dhow ships with sails connected Baghdad and Basra to distant lands by...",
+            "wordBank": [],
+            "modelAnswer": "Al-Wasiti’s stitched dhow painting, the Kufic silver dirham, and fragrant spice sacks show how river, desert, and ocean routes poured silk, spices, and pure silver currency through Baghdad."
+          },
+          {
+            "taskNum": 2,
+            "side": "Side 1",
+            "type": "chronology",
+            "badge": "Chronology",
+            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
+            "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
+            "events": [
+              "Vikings bury thousands of Islamic silver dirhams in the Cuerdale Hoard in England (c. AD 905)",
+              "Anglo-Saxon King Offa of Mercia mints a gold coin copying an Abbasid dinar (c. AD 774)",
+              "Merchant ships sail from Basra to Tang China and East Africa using monsoon winds (c. AD 850)",
+              "Fortified brick caravanserais shelter Silk Road caravans across Persia and Central Asia (c. AD 820)"
+            ],
+            "quickExplainPrompt": "Which of these four events mattered most, and why? (Start with: \"I think... because...\")",
+            "chronoOrder": [
+              {
+                "num": 1,
+                "text": "AD 774 — Caliph al-Mansur mints gold dinars (soon copied in gold by Anglo-Saxon King Offa of Mercia!)"
+              },
+              {
+                "num": 2,
+                "text": "9th–10th Century AD — Camel caravans rest every 30km at fortified Silk Road caravanserais"
+              },
+              {
+                "num": 3,
+                "text": "Monsoon Seasons — Triangular-sailed dhows sail from Basra port to India and China"
+              },
+              {
+                "num": 4,
+                "text": "c. AD 900–930 — Viking river traders bring thousands of Islamic silver dirhams back to Scandinavia and northern England!"
+              }
+            ],
+            "quickExplainAnswer": "Key turning point: c. AD 900–930 — Viking river traders bring thousands of Islamic silver dirhams back to Scandinavia and northern England!—while earlier steps built towards this change over time.",
+            "modelAnswer": "1) AD 774 — Caliph al-Mansur mints gold dinars (soon copied in gold by Anglo-Saxon King Offa of Mercia!) 2) 9th–10th Century AD — Camel caravans rest every 30km at fortified Silk Road caravanserais 3) Monsoon Seasons — Triangular-sailed dhows sail from Basra port to India and China 4) c. AD 900–930 — Viking river traders bring thousands of Islamic silver dirhams back to Scandinavia and northern England!"
+          },
+          {
+            "taskNum": 3,
+            "side": "Side 2",
+            "type": "investigation",
+            "badge": "Investigation",
+            "title": "Why Did It Matter? — Cause & Consequence",
+            "prompt": "Explain how caravanserais and paper sakk cheques helped Silk Road merchants travel safely.",
+            "starter": "Crossing thousands of miles of desert and sea was dangerous for medieval traders, so...",
+            "wordBank": [],
+            "modelAnswer": "Paper sakk (\"cheques\"): let a merchant deposit gold in Baghdad and cash a signed paper slip thousands of miles away in Cairo or Samarkand without risking robbery on desert trails!"
+          },
+          {
+            "taskNum": 4,
+            "side": "Side 2",
+            "type": "thinking_heads",
+            "badge": "Thinking Heads",
+            "title": "Two Points of View — Thinking Heads",
+            "prompt": "Compare both historical viewpoints in full sentences.",
+            "personas": [
+              {
+                "name": "Silk Road Caravan Merchant",
+                "prompt": "How do stone caravanserais and paper sakk cheques keep long journeys safe?"
+              },
+              {
+                "name": "Viking Trader in Jorvik (York)",
+                "prompt": "How did pure silver dirhams from Baghdad reach England’s rivers?"
+              }
+            ],
+            "viewpoints": [
+              {
+                "name": "Basra Dhow Captain",
+                "text": "With our triangular lateen sail catching Indian Ocean winds and a brass astrolabe sighting the stars, we bring pepper, cardamom, and Chinese porcelain up to Baghdad!"
+              },
+              {
+                "name": "Viking Trader in Jorvik (York)",
+                "text": "We weigh pure silver dirhams stamped with Kufic script from Baghdad because no coin in the world has finer silver!"
+              }
+            ],
+            "modelAnswer": "Basra Dhow Captain: \"With our triangular lateen sail catching Indian Ocean winds and a brass astrolabe sighting the stars, we bring pepper, cardamom, and Chinese porcelain up to Baghdad!\" Viking Trader in Jorvik (York): \"We weigh pure silver dirhams stamped with Kufic script from Baghdad because no coin in the world has finer silver!\""
+          },
+          {
+            "taskNum": 5,
+            "side": "Side 2",
+            "type": "big_question",
+            "badge": "Big Question • WAGOLL",
+            "title": "Big Question Challenge — Show What You Know",
+            "prompt": "How did Baghdad’s traders connect the world all the way to Britain?",
+            "starter": "Between AD 850 and 1000, Baghdad's traders linked three continents, and astonishing coin clues even connect them to Britain...",
+            "wordBank": [
+              "Silk Road Basra dirhams King Offa of Mercia"
+            ],
+            "modelAnswer": "Baghdad stood at the crossroads of global trade around AD 900. Overland camel caravans rested safely at brick caravanserais bringing Chinese silk and paper, while triangular-sailed dhow ships carried Indian spices into Basra and merchants used early paper cheques (sakk). Amazingly, Viking traders sailing Russian rivers swapped northern furs for pure Abbasid silver dirhams—carrying thousands of Arabic coins all the way back to Scandinavia and Viking England!"
+          }
+        ]
+      },
+      "spine": {
+        "spreadLabel": "pp. 10–11",
+        "rectoPageLabel": "p. 11",
+        "tasks": [
+          {
+            "taskNum": 1,
+            "title": "Task 1: Focused Historian Paragraph",
+            "badge": "CAUSE & TRADE",
+            "question": "How did roadside caravanserais, stitched wooden dhow ships, and paper sakk cheques help merchants trade safely across huge distances?",
+            "connectives": "Across desert trails,... • Out at sea, sailors... • To avoid carrying heavy coins,... • Therefore,...",
+            "keyTerms": [
+              "Silk Road",
+              "bazaar",
+              "caravanserai",
+              "Indian Ocean",
+              "dhow",
+              "sakk (cheque)"
+            ],
+            "modelAnswer": "Along hot Silk Road tracks feeding Baghdad's bazaars, brick caravanserais every thirty miles gave camel trains locked gates and cool wells overnight. From Basra, wooden dhow ships sewn with coconut rope crossed the Indian Ocean, while banks issued paper sakk (cheques) so merchants travelled safely without heavy silver sacks."
+          },
+          {
+            "taskNum": 2,
+            "title": "Task 2: Answer Today’s Big Enquiry Question",
+            "badge": "BIG ENQUIRY PARAGRAPH",
+            "question": "How did Baghdad’s traders connect the world all the way to Britain?",
+            "connectives": "Baghdad stood where... • Overland and by sea,... • Archaeological evidence proves... • In conclusion,...",
+            "keyTerms": [
+              "Basra",
+              "astrolabe",
+              "silver dirham",
+              "Viking Jorvik",
+              "King Offa",
+              "Arabic dinar"
+            ],
+            "modelAnswer": "Baghdad stood at the crossroads of global trade around AD 900. Overland camel caravans rested safely at brick caravanserais bringing Chinese silk and paper, while triangular-sailed dhow ships carried Indian spices into Basra and merchants used early paper cheques (sakk). Amazingly, Viking traders sailing Russian rivers swapped northern furs for pure Abbasid silver dirhams—carrying thousands of Arabic coins all the way back to Scandinavia and Viking England!"
+          }
+        ]
+      }
+    },
+    "lesson_5": {
+      "lessonId": "lesson_5",
+      "lessonNum": 5,
+      "bookletSpread": "pp. 11–12",
+      "looseWorksheetPdfUrl": "/pdfs/ks2_early_islamic_baghdad/lesson_05_geometric_art_everyday_baghdad_worksheet.pdf",
+      "illustrated": {
+        "tasks": [
+          {
+            "taskNum": 1,
+            "side": "Side 1",
+            "type": "source_detective",
+            "badge": "Source Detective",
+            "title": "Source Detective — Inspect the Clue",
+            "sourceCaption": "Source A: 9th-Century Cobalt-Blue-on-White Glazed Bowl From Iraq (9th Century AD)",
+            "sourceClue": "Craft Clue: Inspired by prized Chinese white porcelain arriving on Silk Roads, Iraqi potters invented dazzling cobalt-blue and golden lustre glazes!",
+            "prompt": "Look closely at Source A. How did Iraqi potters make everyday clay bowls look so luxurious?",
+            "starter": "Looking closely at Source A, Iraqi potters made everyday clay bowls look luxurious like fine porcelain by...",
+            "wordBank": [],
+            "modelAnswer": "The Kufic calligraphy bowl, geometric silk brocade, and 32-piece ceramic shatranj chess set reveal a refined city culture prizing proverbs, symmetry, fine textiles, and strategy games."
+          },
+          {
+            "taskNum": 2,
+            "side": "Side 1",
+            "type": "chronology",
+            "badge": "Chronology",
+            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
+            "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
+            "events": [
+              "Yahya al-Wasiti paints vivid scenes of everyday Abbasid libraries, ships, and camels (AD 1237)",
+              "Abbasid potters in Iraq invent shimmering metallic lustreware glazes (c. AD 830)",
+              "Tiled public hammam bathhouses, perfumed soap, and citrus gardens flourish across Baghdad (c. AD 900)",
+              "Calligrapher Ibn Muqla sets proportional geometric rules for graceful cursive Arabic script (c. AD 920)"
+            ],
+            "quickExplainPrompt": "Which of these four events mattered most, and why? (Start with: \"I think... because...\")",
+            "chronoOrder": [
+              {
+                "num": 1,
+                "text": "Dawn in Baghdad — Windcatcher towers (badgirs) funnel cool morning breezes into shaded fountain courtyards"
+              },
+              {
+                "num": 2,
+                "text": "Midday Orchards & Markets — Cooks prepare spiced lamb with pomegranates, almonds, lemons, and aubergines"
+              },
+              {
+                "num": 3,
+                "text": "Afternoon Workshops — Potters glaze metallic lustreware and calligraphers pen Kufic script"
+              },
+              {
+                "num": 4,
+                "text": "Evening Courtyard — Families light enamelled glass lamps, recite stories, and play shatranj (chess)!"
+              }
+            ],
+            "quickExplainAnswer": "Key turning point: Evening Courtyard — Families light enamelled glass lamps, recite stories, and play shatranj (chess)!—while earlier steps built towards this change over time.",
+            "modelAnswer": "1) Dawn in Baghdad — Windcatcher towers (badgirs) funnel cool morning breezes into shaded fountain courtyards 2) Midday Orchards & Markets — Cooks prepare spiced lamb with pomegranates, almonds, lemons, and aubergines 3) Afternoon Workshops — Potters glaze metallic lustreware and calligraphers pen Kufic script 4) Evening Courtyard — Families light enamelled glass lamps, recite stories, and play shatranj (chess)!"
+          },
+          {
+            "taskNum": 3,
+            "side": "Side 2",
+            "type": "investigation",
+            "badge": "Investigation",
+            "title": "Why Did It Matter? — Cause & Consequence",
+            "prompt": "Explain how Baghdad’s builders and farmers helped families thrive in Iraq’s hot climate.",
+            "starter": "Even though Iraqi summers were scorching hot, families in Baghdad lived comfortably and ate well because...",
+            "wordBank": [],
+            "modelAnswer": "Three Pillars of Islamic Art: 1) Geometric tessellations (repeating stars and polygons drawn with ruler and compass); 2) Arabesque (spiralling leaves and vines); 3) Calligraphy (artistic Arabic script)."
+          },
+          {
+            "taskNum": 4,
+            "side": "Side 2",
+            "type": "thinking_heads",
+            "badge": "Thinking Heads",
+            "title": "Two Points of View — Thinking Heads",
+            "prompt": "Compare both historical viewpoints in full sentences.",
+            "personas": [
+              {
+                "name": "Geometric Tile & Calligraphy Artist",
+                "prompt": "How do compasses and reed pens create dazzling mosque and palace designs?"
+              },
+              {
+                "name": "Citizen in a Baghdad Courtyard",
+                "prompt": "What foods, games (shatranj), and hammam routines fill everyday life?"
+              }
+            ],
+            "viewpoints": [
+              {
+                "name": "Baghdad Tile-Maker",
+                "text": "With just a brass compass and straightedge I interlock eight-pointed turquoise and gold stars into an endless pattern!"
+              },
+              {
+                "name": "Young Chess Player in Baghdad",
+                "text": "Moving my carved elephant, horse, and counsellor across the shatranj board teaches sharp tactics—shah mat!"
+              }
+            ],
+            "modelAnswer": "Baghdad Tile-Maker: \"With just a brass compass and straightedge I interlock eight-pointed turquoise and gold stars into an endless pattern!\" Young Chess Player in Baghdad: \"Moving my carved elephant, horse, and counsellor across the shatranj board teaches sharp tactics—shah mat!\""
+          },
+          {
+            "taskNum": 5,
+            "side": "Side 2",
+            "type": "big_question",
+            "badge": "Big Question • WAGOLL",
+            "title": "Big Question Challenge — Show What You Know",
+            "prompt": "What was everyday family life like in Baghdad around AD 900?",
+            "starter": "Exploring homes, kitchens, mosques, and workshops in AD 900 Baghdad proves early Islamic civilisation was...",
+            "wordBank": [
+              "windcatcher cane sugar geometric shatranj"
+            ],
+            "modelAnswer": "Everyday life in Baghdad around AD 900 was cool, clean, and creative. Families escaped summer heat inside fountain courtyards cooled by tall windcatcher towers, visited steam bathhouses with scented soap, and enjoyed orchards of lemons, oranges, pomegranates, and cane sugar. Because mosques avoided human statues, artists mastered dazzling geometric star mosaics, scrolling arabesque vines, lustreware bowls, and Kufic calligraphy, while evenings brought poetry and games of chess."
+          }
+        ]
+      },
+      "spine": {
+        "spreadLabel": "pp. 12–13",
+        "rectoPageLabel": "p. 13",
+        "tasks": [
+          {
+            "taskNum": 1,
+            "title": "Task 1: Focused Historian Paragraph",
+            "badge": "EVERYDAY LIFE",
+            "question": "How did courtyard houses, windcatcher towers, and public hammams keep families in Baghdad cool, comfortable, and clean during hot summers?",
+            "connectives": "To beat the summer heat,... • Above the rooftops,... • In every neighbourhood,... • This meant families...",
+            "keyTerms": [
+              "courtyard",
+              "fountains",
+              "windcatcher (badgir)",
+              "hammam",
+              "olive-oil soap",
+              "rosewater"
+            ],
+            "modelAnswer": "To beat fierce summer heat, Baghdad homes hid shaded inner courtyards cooled by splashing fountains, while tall rooftop windcatchers (badgirs) scooped evening breezes indoors and pushed hot air out. Every street also offered steamed public hammam bathhouses where residents washed cleanly with olive-oil soap and splashed sweet rosewater."
+          },
+          {
+            "taskNum": 2,
+            "title": "Task 2: Answer Today’s Big Enquiry Question",
+            "badge": "BIG ENQUIRY PARAGRAPH",
+            "question": "What was everyday family life like in Baghdad around AD 900?",
+            "connectives": "Everyday life combined... • In kitchens and gardens,... • Skilled craftworkers also... • In the evenings,...",
+            "keyTerms": [
+              "lustreware",
+              "geometric stars",
+              "arabesque",
+              "calligraphy",
+              "silk tiraz",
+              "shatranj (chess)"
+            ],
+            "modelAnswer": "Everyday life in Baghdad around AD 900 was cool, clean, and creative. Families escaped summer heat inside fountain courtyards cooled by tall windcatcher towers, visited steam bathhouses with scented soap, and enjoyed orchards of lemons, oranges, pomegranates, and cane sugar. Because mosques avoided human statues, artists mastered dazzling geometric star mosaics, scrolling arabesque vines, lustreware bowls, and Kufic calligraphy, while evenings brought poetry and games of chess."
+          }
+        ]
+      }
+    },
+    "lesson_6": {
+      "lessonId": "lesson_6",
+      "lessonNum": 6,
+      "bookletSpread": "pp. 13–14",
+      "looseWorksheetPdfUrl": "/pdfs/ks2_early_islamic_baghdad/lesson_06_siege_1258_islamic_legacy_worksheet.pdf",
+      "illustrated": {
+        "tasks": [
+          {
+            "taskNum": 1,
+            "side": "Side 1",
+            "type": "source_detective",
+            "badge": "Source Detective",
+            "title": "Source Detective — Inspect the Clue",
+            "sourceCaption": "Source A: Mongol-Era Siege Trebuchet Hurling Stones at Walls (AD 1307 Painting)",
+            "sourceClue": "Survival Clue: Though siege engines breached Baghdad in Feb 1258, 400,000 saved books and copies in Cairo & Spain kept Golden Age science alive!",
+            "prompt": "Look closely at Source A. How did siege engines help Hulagu Khan capture Baghdad in 1258?",
+            "starter": "Looking closely at Source A, heavy counterweight trebuchet siege engines helped Hulagu Khan capture Baghdad in 1258 by...",
+            "wordBank": [],
+            "modelAnswer": "The 14th-century siege manuscript, Rashid al-Din’s trebuchet illustration, and Toledo’s stone bridge show both how Mongol siege engines breached Baghdad’s brick walls in 1258 and how Spanish translation centres carried Arabic science into Europe."
+          },
+          {
+            "taskNum": 2,
+            "side": "Side 1",
+            "type": "chronology",
+            "badge": "Chronology",
+            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
+            "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
+            "events": [
+              "European universities study Latin translations of Al-Khwarizmi, Ibn Sina, and Ibn al-Haytham (AD 1300s)",
+              "Translators in Toledo and Córdoba (Al-Andalus) translate Arabic science books into Latin (AD 1150s)",
+              "Hulagu Khan’s Mongol army besieges and captures Abbasid Baghdad in thirteen days (Feb AD 1258)",
+              "Astronomer Nasir al-Din al-Tusi rescues 400,000 manuscripts for Maragheh Observatory (AD 1258–1259)"
+            ],
+            "quickExplainPrompt": "Which of these four events mattered most, and why? (Start with: \"I think... because...\")",
+            "chronoOrder": [
+              {
+                "num": 1,
+                "text": "AD 762–1050 — Baghdad’s Round City and House of Wisdom lead the world in paper, maths, optics, and hospitals"
+              },
+              {
+                "num": 2,
+                "text": "10th–12th Century AD — Libraries and translators flourish in Córdoba and Toledo in Spain"
+              },
+              {
+                "num": 3,
+                "text": "February 1258 — Hulagu Khan’s Mongol army besieges and sacks Baghdad"
+              },
+              {
+                "num": 4,
+                "text": "1300s–Today — Translated Arabic science fuels Europe’s Renaissance, modern maths, cameras, and hospitals!"
+              }
+            ],
+            "quickExplainAnswer": "Key turning point: 1300s–Today — Translated Arabic science fuels Europe’s Renaissance, modern maths, cameras, and hospitals!—while earlier steps built towards this change over time.",
+            "modelAnswer": "1) AD 762–1050 — Baghdad’s Round City and House of Wisdom lead the world in paper, maths, optics, and hospitals 2) 10th–12th Century AD — Libraries and translators flourish in Córdoba and Toledo in Spain 3) February 1258 — Hulagu Khan’s Mongol army besieges and sacks Baghdad 4) 1300s–Today — Translated Arabic science fuels Europe’s Renaissance, modern maths, cameras, and hospitals!"
+          },
+          {
+            "taskNum": 3,
+            "side": "Side 2",
+            "type": "investigation",
+            "badge": "Investigation",
+            "title": "Why Did It Matter? — Cause & Consequence",
+            "prompt": "Explain why Baghdad fell in February 1258 and how Spanish cities passed Arabic science to Europe.",
+            "starter": "By AD 1258, Baghdad could not stop Hulagu Khan’s vast Mongol army because...",
+            "wordBank": [],
+            "modelAnswer": "Classroom Legacy Hunt: 0–9 numbers on the clock/calculator, paper notebooks, eyeglasses/cameras (Ibn al-Haytham), computer algorithms, cotton shirts, and words like algebra, zero, orange, lemon, sofa, and sugar!"
+          },
+          {
+            "taskNum": 4,
+            "side": "Side 2",
+            "type": "thinking_heads",
+            "badge": "Thinking Heads",
+            "title": "Two Points of View — Thinking Heads",
+            "prompt": "Compare both historical viewpoints in full sentences.",
+            "personas": [
+              {
+                "name": "Chronicler of the AD 1258 Siege",
+                "prompt": "What happened when Hulagu Khan’s army breached Baghdad’s walls and canals?"
+              },
+              {
+                "name": "Translator in Toledo / Córdoba",
+                "prompt": "How did Arabic manuscripts survive 1258 and spark Europe’s Renaissance?"
+              }
+            ],
+            "viewpoints": [
+              {
+                "name": "Baghdad Chronicler (February 1258)",
+                "text": "Stone-throwing trebuchets breached our brick walls and ruined the Caliph’s palaces and canals after five hundred glorious years!"
+              },
+              {
+                "name": "Translator in Toledo, Spain",
+                "text": "Here in Spain copies of al-Khwarizmi’s algebra, Ibn al-Haytham’s optics, and al-Zahrawi’s surgery live on in Latin to teach all Europe!"
+              }
+            ],
+            "modelAnswer": "Baghdad Chronicler (February 1258): \"Stone-throwing trebuchets breached our brick walls and ruined the Caliph’s palaces and canals after five hundred glorious years!\" Translator in Toledo, Spain: \"Here in Spain copies of al-Khwarizmi’s algebra, Ibn al-Haytham’s optics, and al-Zahrawi’s surgery live on in Latin to teach all Europe!\""
+          },
+          {
+            "taskNum": 5,
+            "side": "Side 2",
+            "type": "big_question",
+            "badge": "Big Question • WAGOLL",
+            "title": "Big Question Challenge — Show What You Know",
+            "prompt": "Why did Baghdad fall in 1258, and how did its ideas survive?",
+            "starter": "Although Hulagu Khan destroyed Baghdad’s House of Wisdom in February 1258, the Golden Age never truly disappeared because...",
+            "wordBank": [
+              "House of Wisdom Toledo algorithm chemistry"
+            ],
+            "modelAnswer": "In February 1258, Hulagu Khan’s Mongol army used siege trebuchets to capture Baghdad, destroying its canals and the House of Wisdom. Yet the Golden Age’s discoveries did not disappear! Because cheap paper had spread books from Cairo to Córdoba and Toledo in Spain, translators turned Arabic breakthroughs—0–9 numerals, zero, algebra, algorithms, pinhole optics, astrolabes, and hospital surgery—into Latin, helping spark Europe’s Renaissance and shaping our everyday world today."
+          }
+        ]
+      },
+      "spine": {
+        "spreadLabel": "pp. 14–15",
+        "rectoPageLabel": "p. 15",
+        "tasks": [
+          {
+            "taskNum": 1,
+            "title": "Task 1: Focused Historian Paragraph",
+            "badge": "SURVIVAL & LEGACY",
+            "question": "How did libraries and multi-faith translators in Cairo, Córdoba, and Toledo rescue Golden Age books after Baghdad fell in February 1258?",
+            "connectives": "Although Baghdad fell in 1258,... • Earlier, paper copies... • In Spanish cities,... • Thanks to this,...",
+            "keyTerms": [
+              "Cairo & Damascus",
+              "Al-Andalus",
+              "Córdoba",
+              "Toledo",
+              "Latin translations",
+              "Renaissance"
+            ],
+            "modelAnswer": "When Mongol armies burned Baghdad in February 1258, Golden Age books survived inside great libraries in Cairo, Damascus, and Muslim Spain (Al-Andalus), especially Córdoba. In Toledo, Christian, Muslim, and Jewish scholars translated al-Khwarizmi, Ibn al-Haytham, and Ibn Sina into Latin, helping spark Europe's Renaissance."
+          },
+          {
+            "taskNum": 2,
+            "title": "Task 2: Answer Today’s Big Enquiry Question",
+            "badge": "BIG ENQUIRY PARAGRAPH",
+            "question": "Why did Baghdad fall in 1258, and how did its ideas survive?",
+            "connectives": "In early 1258, Baghdad weakened because... • Despite the siege,... • Even today, we still use... • Overall,...",
+            "keyTerms": [
+              "Hulagu Khan",
+              "Mongol siege",
+              "trebuchet",
+              "0 to 9 digits",
+              "algorithm",
+              "Arabic legacy"
+            ],
+            "modelAnswer": "In February 1258, Hulagu Khan’s Mongol army used siege trebuchets to capture Baghdad, destroying its canals and the House of Wisdom. Yet the Golden Age’s discoveries did not disappear! Because cheap paper had spread books from Cairo to Córdoba and Toledo in Spain, translators turned Arabic breakthroughs—0–9 numerals, zero, algebra, algorithms, pinhole optics, astrolabes, and hospital surgery—into Latin, helping spark Europe’s Renaissance and shaping our everyday world today."
+          }
+        ]
+      }
+    }
+  }
+}
