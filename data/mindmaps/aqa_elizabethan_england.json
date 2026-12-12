@@ -981,9 +981,23 @@
                     ]
                   }
                 ]
-              },
+              }
+            ]
+          },
+          {
+            "id": "kt2_2",
+            "code": "2.2",
+            "tier": 2,
+            "label": "2.2 Elizabethan Theatre and Culture",
+            "dateChip": "1574–1603",
+            "lessonIndex": 5,
+            "stageIndex": 0,
+            "searchTerm": "the Globe",
+            "q2Chain": "Pastimes & Blood Sports → Permanent Theatres & Globe → Shakespeare & Court Patrons",
+            "gloss": "2. Elizabethan theatre and culture: Growth of the Elizabethan theatre: the Globe, William Shakespeare, acting companies, and patrons; Attitudes towards theatre: support from court vs opposition from Puritans and London authorities",
+            "children": [
               {
-                "id": "kt2_1_l6_s1",
+                "id": "kt2_2_l6_s1",
                 "tier": 3,
                 "label": "Everyday Pastimes, Blood Sports & First Theatres",
                 "dateChip": "1558–1603",
@@ -993,7 +1007,7 @@
                 "gloss": "Wealthy nobles enjoyed hawking, deer hunting, real tennis, and lute music, while ordinary workers played rough parish football, sang ballads in taverns, and gambled on bloody Southwark bear-baiting and cockfighting. Banned inside London walls in 1574, actor-manager James Burbage built The Theatre in Shoreditch in 1576, and his sons later rebuilt its timbers in Southwark in 1599 as the iconic Globe.",
                 "children": [
                   {
-                    "id": "kt2_1_l6_s1_c1",
+                    "id": "kt2_2_l6_s1_c1",
                     "tier": 4,
                     "tag": "Q1 Interpret",
                     "label": "pastimes → blood sports",
@@ -1003,7 +1017,7 @@
                     "gloss": "Before theatres opened, rich hunted deer while crowds packed Southwark bear-baiting rings. Built lively commercial Bankside entertainment districts where the first permanent playhouses soon stood.",
                     "children": [
                       {
-                        "id": "kt2_1_l6_s1_c1_t1",
+                        "id": "kt2_2_l6_s1_c1_t1",
                         "tier": 5,
                         "label": "Rich hunted deer; crowds bet on bear-baiting",
                         "lessonIndex": 5,
@@ -1012,7 +1026,7 @@
                         "gloss": "Nobles hunted and played lute music while townspeople packed Southwark bear-baiting and taverns."
                       },
                       {
-                        "id": "kt2_1_l6_s1_c1_t2",
+                        "id": "kt2_2_l6_s1_c1_t2",
                         "tier": 5,
                         "label": "Southwark rings launched commercial Bankside",
                         "lessonIndex": 5,
@@ -1023,7 +1037,7 @@
                     ]
                   },
                   {
-                    "id": "kt2_1_l6_s1_c2",
+                    "id": "kt2_2_l6_s1_c2",
                     "tier": 4,
                     "tag": "Q2 Importance",
                     "label": "Birth of Permanent Theatres & the Globe",
@@ -1033,7 +1047,7 @@
                     "gloss": "City bans pushed actor James Burbage to erect permanent timber playhouses outside London’s walls. Turned roaming street players into wealthy shareholders running commercial stages for thousands daily.",
                     "children": [
                       {
-                        "id": "kt2_1_l6_s1_c2_t1",
+                        "id": "kt2_2_l6_s1_c2_t1",
                         "tier": 5,
                         "label": "1576 The Theatre built outside city bans",
                         "lessonIndex": 5,
@@ -1042,7 +1056,7 @@
                         "gloss": "After London bans in 1574, James Burbage built The Theatre in Shoreditch in 1576."
                       },
                       {
-                        "id": "kt2_1_l6_s1_c2_t2",
+                        "id": "kt2_2_l6_s1_c2_t2",
                         "tier": 5,
                         "label": "1599 Globe staged drama for thousands daily",
                         "lessonIndex": 5,
@@ -1055,7 +1069,7 @@
                 ]
               },
               {
-                "id": "kt2_1_l6_s2",
+                "id": "kt2_2_l6_s2",
                 "tier": 3,
                 "label": "Inside the Globe: Shakespeare & Court Support",
                 "dateChip": "1587–1603",
@@ -1065,7 +1079,7 @@
                 "gloss": "Open-air circular playhouses charged one penny for poor groundlings standing in the pit and extra pennies for covered gallery seats, using lavish costumes, trapdoors, and boy actors rather than painted scenery. Under 1572 vagrancy laws, unlicensed actors faced arrest, so companies relied on noble patrons like the Lord Chamberlain to back playwrights including William Shakespeare and Christopher Marlowe. The theatre enjoyed vital support from court and Queen Elizabeth, who hired actors for royal holidays and taxed them lightly, while facing intense opposition from Puritans warning of sin and London authorities fearing plague, riots, and pickpockets.",
                 "children": [
                   {
-                    "id": "kt2_1_l6_s2_c1",
+                    "id": "kt2_2_l6_s2_c1",
                     "tier": 4,
                     "tag": "Q3 Account",
                     "label": "groundlings → galleries",
@@ -1075,7 +1089,7 @@
                     "gloss": "A penny bought standing room in the pit while gentry sat sheltered in tiered galleries. Mixed nobles, craftsmen, and apprentices inside one dramatic space, making playwrights write for every taste.",
                     "children": [
                       {
-                        "id": "kt2_1_l6_s2_c1_t1",
+                        "id": "kt2_2_l6_s2_c1_t1",
                         "tier": 5,
                         "label": "1d bought pit standing; extra bought galleries",
                         "lessonIndex": 5,
@@ -1084,7 +1098,7 @@
                         "gloss": "A penny bought standing room in the pit while gentry sat sheltered in tiered wooden galleries."
                       },
                       {
-                        "id": "kt2_1_l6_s2_c1_t2",
+                        "id": "kt2_2_l6_s2_c1_t2",
                         "tier": 5,
                         "label": "Shared space mixed nobles & apprentices",
                         "lessonIndex": 5,
@@ -1095,7 +1109,7 @@
                     ]
                   },
                   {
-                    "id": "kt2_1_l6_s2_c2",
+                    "id": "kt2_2_l6_s2_c2",
                     "tier": 4,
                     "tag": "Q4 Site Study",
                     "label": "Shakespeare, Acting Companies & Patrons",
@@ -1105,7 +1119,7 @@
                     "gloss": "Royal and noble patrons protected licensed acting companies from arrest as vagabonds. Gave playwrights steady incomes and court audiences while rewarding England with timeless English drama.",
                     "children": [
                       {
-                        "id": "kt2_1_l6_s2_c2_t1",
+                        "id": "kt2_2_l6_s2_c2_t1",
                         "tier": 5,
                         "label": "1572 vagrancy law required noble patrons",
                         "lessonIndex": 5,
@@ -1114,7 +1128,7 @@
                         "gloss": "Under 1572 vagrancy laws, unlicensed actors faced arrest unless backed by noble patrons."
                       },
                       {
-                        "id": "kt2_1_l6_s2_c2_t2",
+                        "id": "kt2_2_l6_s2_c2_t2",
                         "tier": 5,
                         "label": "Lord Chamberlain’s Men backed Shakespeare",
                         "lessonIndex": 5,
@@ -1125,7 +1139,7 @@
                     ]
                   },
                   {
-                    "id": "kt2_1_l6_s2_c3",
+                    "id": "kt2_2_l6_s2_c3",
                     "tier": 4,
                     "tag": "Q1 Interpret",
                     "label": "Theatre Attitudes: Court vs Puritans",
@@ -1135,7 +1149,7 @@
                     "gloss": "Playhouses won glowing royal protection even while Puritans and London mayors hated them. Kept Southwark stages packed and profitable only because Privy Council backing outweighed local opposition.",
                     "children": [
                       {
-                        "id": "kt2_1_l6_s2_c3_t1",
+                        "id": "kt2_2_l6_s2_c3_t1",
                         "tier": 5,
                         "label": "Queen & Privy Council protected playhouses",
                         "lessonIndex": 5,
@@ -1144,7 +1158,7 @@
                         "gloss": "Elizabeth enjoyed court plays and taxed theatres lightly, shielding stages from total closure."
                       },
                       {
-                        "id": "kt2_1_l6_s2_c3_t2",
+                        "id": "kt2_2_l6_s2_c3_t2",
                         "tier": 5,
                         "label": "Puritans & mayors feared sin, riot & plague",
                         "lessonIndex": 5,
@@ -1159,19 +1173,19 @@
             ]
           },
           {
-            "id": "kt2_2",
-            "code": "2.2",
+            "id": "kt2_3",
+            "code": "2.3",
             "tier": 2,
-            "label": "2.2 Elizabethan Theatre and Culture",
+            "label": "2.3 Poverty: Causes & 1601 Poor Law",
             "dateChip": "1563–1601",
             "lessonIndex": 6,
             "stageIndex": 0,
             "searchTerm": "Inflation",
             "q2Chain": "Population Growth & Inflation → Enclosure & Cloth Slump → Attitudes to the Poor",
-            "gloss": "2. Elizabethan theatre and culture: Growth of the Elizabethan theatre: the Globe, William Shakespeare, acting companies, and patrons; Attitudes towards theatre: support from court vs opposition from Puritans and London authorities",
+            "gloss": "3. The poor: reasons for poverty and Elizabethan responses: Reasons for the increase in poverty: population growth, inflation, bad harvests, enclosure, and dissolution legacy; Attitudes and responses to poverty: deserving vs idle poor, local schemes Norwich, Ipswich, and the 1601 Elizabethan Poor Law",
             "children": [
               {
-                "id": "kt2_2_l7_s1",
+                "id": "kt2_3_l7_s1",
                 "tier": 3,
                 "label": "Population Growth, Inflation, Enclosure & Cloth",
                 "dateChip": "1558–1597",
@@ -1181,7 +1195,7 @@
                 "gloss": "Population growth from three million to over four million strained jobs and pushed food prices up via inflation, while bad harvests—especially four failures in 1594–97—pushed struggling labourers into starvation. Landlords fenced common fields via enclosure for profitable sheep grazing, reducing village farm jobs just as the Antwerp cloth slump hit weavers and the earlier dissolution of monasteries removed vital local charity.",
                 "children": [
                   {
-                    "id": "kt2_2_l7_s1_c1",
+                    "id": "kt2_3_l7_s1_c1",
                     "tier": 4,
                     "tag": "Q2 Importance",
                     "label": "increase in poverty → population growth",
@@ -1191,7 +1205,7 @@
                     "gloss": "England’s population jumped by a million while silver coin debasement and 1590s harvests drove bread prices up. Left more mouths competing for fewer jobs while weekly farm wages bought half as much bread.",
                     "children": [
                       {
-                        "id": "kt2_2_l7_s1_c1_t1",
+                        "id": "kt2_3_l7_s1_c1_t1",
                         "tier": 5,
                         "label": "Population hit 4m+ while inflation doubled",
                         "lessonIndex": 6,
@@ -1200,7 +1214,7 @@
                         "gloss": "Population growth from three to over four million plus coin debasement drove food prices skyward."
                       },
                       {
-                        "id": "kt2_2_l7_s1_c1_t2",
+                        "id": "kt2_3_l7_s1_c1_t2",
                         "tier": 5,
                         "label": "1594–97 harvest failures caused starvation",
                         "lessonIndex": 6,
@@ -1211,7 +1225,7 @@
                     ]
                   },
                   {
-                    "id": "kt2_2_l7_s1_c2",
+                    "id": "kt2_3_l7_s1_c2",
                     "tier": 4,
                     "tag": "Q3 Account",
                     "label": "Enclosure, Cloth Slump & Abbey Closures",
@@ -1221,7 +1235,7 @@
                     "gloss": "Sheep fences replaced plough teams while closed monasteries left old and sick villagers without help. Stripped rural villages of both jobs and traditional monastery charity during hard winters.",
                     "children": [
                       {
-                        "id": "kt2_2_l7_s1_c2_t1",
+                        "id": "kt2_3_l7_s1_c2_t1",
                         "tier": 5,
                         "label": "Sheep enclosure & cloth slump cut farm jobs",
                         "lessonIndex": 6,
@@ -1230,7 +1244,7 @@
                         "gloss": "Landlords fenced commons for sheep while the Antwerp cloth slump threw rural weavers out of work."
                       },
                       {
-                        "id": "kt2_2_l7_s1_c2_t2",
+                        "id": "kt2_3_l7_s1_c2_t2",
                         "tier": 5,
                         "label": "Dissolved abbeys left poor without charity",
                         "lessonIndex": 6,
@@ -1243,7 +1257,7 @@
                 ]
               },
               {
-                "id": "kt2_2_l7_s2",
+                "id": "kt2_3_l7_s2",
                 "tier": 3,
                 "label": "Attitudes to the Poor & 1601 Poor Law",
                 "dateChip": "1567–1598",
@@ -1253,7 +1267,7 @@
                 "gloss": "Most Elizabethans aided helpless deserving poor—elderly widows, orphans, and blind neighbours—while Parliament’s 1572 Vagabonds Act ordered idle wandering beggars whipped and ear-bored. Seeing whipping fail, cities like Norwich (1570), Ipswich, and York taxed wealthy citizens to fund wool spinning work, schooling for poor children, hospitals, and private charities like Burghley’s Almshouses. Frightened by the seriousness of 1594–97 famine, bread riots, and rising vagrancy, Parliament united earlier experiments in the 1601 Elizabethan Poor Law, taxing every parish via Overseers to aid the deserving, employ the able-bodied, and punish the idle.",
                 "children": [
                   {
-                    "id": "kt2_2_l7_s2_c1",
+                    "id": "kt2_3_l7_s2_c1",
                     "tier": 4,
                     "tag": "Q4 Site Study",
                     "label": "attitudes to poverty → vagabondage",
@@ -1263,7 +1277,7 @@
                     "gloss": "Lurid tales like Thomas Harman’s 1567 book fuelled fear of wandering beggars and rebellion. Separated deserving poor widows and orphans from idle vagabonds whipped under the 1572 Vagabonds Act.",
                     "children": [
                       {
-                        "id": "kt2_2_l7_s2_c1_t1",
+                        "id": "kt2_3_l7_s2_c1_t1",
                         "tier": 5,
                         "label": "Harman’s 1567 book stoked vagabond panic",
                         "lessonIndex": 6,
@@ -1272,7 +1286,7 @@
                         "gloss": "Lurid pamphlets like Thomas Harman’s 1567 book fuelled elite fears of wandering beggars."
                       },
                       {
-                        "id": "kt2_2_l7_s2_c1_t2",
+                        "id": "kt2_3_l7_s2_c1_t2",
                         "tier": 5,
                         "label": "1572 Vagabonds Act whipped idle beggars",
                         "lessonIndex": 6,
@@ -1283,7 +1297,7 @@
                     ]
                   },
                   {
-                    "id": "kt2_2_l7_s2_c2",
+                    "id": "kt2_3_l7_s2_c2",
                     "tier": 4,
                     "tag": "Q1 Interpret",
                     "label": "Local Schemes: Norwich, Ipswich & Charities",
@@ -1293,7 +1307,7 @@
                     "gloss": "Forward-thinking towns like Norwich proved survey-led work schemes and taxes beat mere whipping. Built real municipal blueprints that Parliament later copied directly into national law.",
                     "children": [
                       {
-                        "id": "kt2_2_l7_s2_c2_t1",
+                        "id": "kt2_3_l7_s2_c2_t1",
                         "tier": 5,
                         "label": "Norwich (1570) taxed rich for work schemes",
                         "lessonIndex": 6,
@@ -1302,7 +1316,7 @@
                         "gloss": "Norwich (1570), Ipswich, and York surveyed the poor and taxed wealthy citizens to fund spinning work."
                       },
                       {
-                        "id": "kt2_2_l7_s2_c2_t2",
+                        "id": "kt2_3_l7_s2_c2_t2",
                         "tier": 5,
                         "label": "Town blueprints shaped national Poor Law",
                         "lessonIndex": 6,
@@ -1313,7 +1327,7 @@
                     ]
                   },
                   {
-                    "id": "kt2_2_l7_s2_c3",
+                    "id": "kt2_3_l7_s2_c3",
                     "tier": 4,
                     "tag": "Q2 Importance",
                     "label": "1590s Famine & 1601 Elizabethan Poor Law",
@@ -1323,7 +1337,7 @@
                     "gloss": "Famine and riot threats in the late 1590s finally compelled national parish relief across England. Made the state permanently responsible for parish poverty relief for more than two hundred years.",
                     "children": [
                       {
-                        "id": "kt2_2_l7_s2_c3_t1",
+                        "id": "kt2_3_l7_s2_c3_t1",
                         "tier": 5,
                         "label": "1590s famine & bread riots forced reform",
                         "lessonIndex": 6,
@@ -1332,7 +1346,7 @@
                         "gloss": "Severe 1594–97 famine, bread riots, and rising vagrancy forced Parliament into national action."
                       },
                       {
-                        "id": "kt2_2_l7_s2_c3_t2",
+                        "id": "kt2_3_l7_s2_c3_t2",
                         "tier": 5,
                         "label": "1601 Poor Law taxed every parish via Overseers",
                         "lessonIndex": 6,
@@ -1347,19 +1361,19 @@
             ]
           },
           {
-            "id": "kt2_3",
-            "code": "2.3",
+            "id": "kt2_4",
+            "code": "2.4",
             "tier": 2,
-            "label": "2.3 Poverty: Causes & 1601 Poor Law",
+            "label": "2.4 English Sailors: Hawkins & Drake",
             "dateChip": "1562–1600",
             "lessonIndex": 7,
             "stageIndex": 0,
             "searchTerm": "Race-built galleon",
             "q2Chain": "Motives, Charts & Galleons → John Hawkins & Slave Trade → Drake’s Circumnavigation",
-            "gloss": "3. The poor: reasons for poverty and Elizabethan responses: Reasons for the increase in poverty: population growth, inflation, bad harvests, enclosure, and dissolution legacy; Attitudes and responses to poverty: deserving vs idle poor, local schemes Norwich, Ipswich, and the 1601 Elizabethan Poor Law",
+            "gloss": "4. English sailors: Hawkins, Drake, and Raleigh: Voyages of discovery, privateering, trade, and early involvement in the transatlantic slave trade John Hawkins; Sir Francis Drake’s circumnavigation 1577–80, Sir Walter Raleigh’s Roanoke colony, and the East India Company 1600",
             "children": [
               {
-                "id": "kt2_3_l8_s1",
+                "id": "kt2_4_l8_s1",
                 "tier": 3,
                 "label": "Voyage Motives, Race-Built Ships & John Hawkins",
                 "dateChip": "1558–1580",
@@ -1369,7 +1383,7 @@
                 "gloss": "Closing Antwerp cloth markets drove English merchants to seek direct Asian spices and American trade, aided by printed sea charts, astrolabes, magnetic compasses, and Matthew Baker’s swift race-built galleons. Plymouth captain John Hawkins pioneered England’s role in the transatlantic slave trade in 1562–68, violently seizing hundreds of West Africans for Caribbean sale until Spanish warships crushed his fleet at San Juan de Ulúa.",
                 "children": [
                   {
-                    "id": "kt2_3_l8_s1_c1",
+                    "id": "kt2_4_l8_s1_c1",
                     "tier": 4,
                     "tag": "Q3 Account",
                     "label": "voyages → trade",
@@ -1379,7 +1393,7 @@
                     "gloss": "Better maps, astrolabes, and fast race-built galleons let small English crews cross oceans. Turned island sailors locked out of Europe’s ports into ocean explorers chasing spices and silver.",
                     "children": [
                       {
-                        "id": "kt2_3_l8_s1_c1_t1",
+                        "id": "kt2_4_l8_s1_c1_t1",
                         "tier": 5,
                         "label": "Printed charts, astrolabes & Baker’s galleons",
                         "lessonIndex": 7,
@@ -1388,7 +1402,7 @@
                         "gloss": "Printed sea charts, astrolabes, and Matthew Baker’s swift race-built galleons enabled ocean voyages."
                       },
                       {
-                        "id": "kt2_3_l8_s1_c1_t2",
+                        "id": "kt2_4_l8_s1_c1_t2",
                         "tier": 5,
                         "label": "Antwerp slump pushed global spice & silver",
                         "lessonIndex": 7,
@@ -1399,7 +1413,7 @@
                     ]
                   },
                   {
-                    "id": "kt2_3_l8_s1_c2",
+                    "id": "kt2_4_l8_s1_c2",
                     "tier": 4,
                     "tag": "Q4 Site Study",
                     "label": "John Hawkins & the Transatlantic Slave Trade",
@@ -1409,7 +1423,7 @@
                     "gloss": "Hawkins violently kidnapped West Africans to sell illegally in Spain’s Caribbean colonies. Drew England into brutal human trafficking while igniting violent naval conflict with Spain.",
                     "children": [
                       {
-                        "id": "kt2_3_l8_s1_c2_t1",
+                        "id": "kt2_4_l8_s1_c2_t1",
                         "tier": 5,
                         "label": "Hawkins started English slaving in 1562–68",
                         "lessonIndex": 7,
@@ -1418,7 +1432,7 @@
                         "gloss": "John Hawkins violently kidnapped West Africans in 1562–68 to sell in Spain’s Caribbean colonies."
                       },
                       {
-                        "id": "kt2_3_l8_s1_c2_t2",
+                        "id": "kt2_4_l8_s1_c2_t2",
                         "tier": 5,
                         "label": "1568 San Juan de Ulúa clash ignited Spain war",
                         "lessonIndex": 7,
@@ -1431,7 +1445,7 @@
                 ]
               },
               {
-                "id": "kt2_3_l8_s2",
+                "id": "kt2_4_l8_s2",
                 "tier": 3,
                 "label": "Drake’s Circumnavigation, Roanoke & Global Trade",
                 "dateChip": "1577–1580",
@@ -1441,7 +1455,7 @@
                 "gloss": "Using royal privateering backing, Francis Drake’s 1577–80 circumnavigation aboard the Golden Hind raided Spanish Pacific silver ships, claimed Nova Albion, and brought £400,000 home—earning a knighthood that infuriated Spain. Court favourite Walter Raleigh won a 1584 royal charter and organised two Virginia expeditions to Roanoke Island, failing due to bad harvests, ruined food supplies, violent clashes with local Algonquian peoples, and Armada shipping delays. Merchants pooled huge capital into royal monopoly companies trading furs with Russia, silk with Turkey, and spices via the 1600 East India Company—shifting England from coastal wool exports toward permanent Asian and global commerce.",
                 "children": [
                   {
-                    "id": "kt2_3_l8_s2_c1",
+                    "id": "kt2_4_l8_s2_c1",
                     "tier": 4,
                     "tag": "Q1 Interpret",
                     "label": "Francis Drake → circumnavigation 1577–1580",
@@ -1451,7 +1465,7 @@
                     "gloss": "Drake sailed around the globe raiding unguarded Spanish Pacific treasure ports and returning rich. Multiplied Elizabeth’s royal treasury forty-seven times for investors while provoking Philip II toward war.",
                     "children": [
                       {
-                        "id": "kt2_3_l8_s2_c1_t1",
+                        "id": "kt2_4_l8_s2_c1_t1",
                         "tier": 5,
                         "label": "Drake circled globe in Golden Hind (1577–80)",
                         "lessonIndex": 7,
@@ -1460,7 +1474,7 @@
                         "gloss": "Francis Drake’s 1577–80 circumnavigation raided Pacific treasure ports and claimed Nova Albion."
                       },
                       {
-                        "id": "kt2_3_l8_s2_c1_t2",
+                        "id": "kt2_4_l8_s2_c1_t2",
                         "tier": 5,
                         "label": "£400k plunder earned knighthood & Spain’s fury",
                         "lessonIndex": 7,
@@ -1471,7 +1485,7 @@
                     ]
                   },
                   {
-                    "id": "kt2_3_l8_s2_c2",
+                    "id": "kt2_4_l8_s2_c2",
                     "tier": 4,
                     "tag": "Q2 Importance",
                     "label": "Walter Raleigh & the Failed Roanoke Colonies",
@@ -1481,7 +1495,7 @@
                     "gloss": "Raleigh raised funds for England’s first North American settlement in Virginia, only for settlers to vanish. Taught English planners brutal lessons about food supplies and Indigenous diplomacy before later Virginia settlements.",
                     "children": [
                       {
-                        "id": "kt2_3_l8_s2_c2_t1",
+                        "id": "kt2_4_l8_s2_c2_t1",
                         "tier": 5,
                         "label": "Raleigh’s 1584 charter backed Roanoke colony",
                         "lessonIndex": 7,
@@ -1490,7 +1504,7 @@
                         "gloss": "Walter Raleigh funded two Virginia expeditions to Roanoke Island, only for settlers to vanish."
                       },
                       {
-                        "id": "kt2_3_l8_s2_c2_t2",
+                        "id": "kt2_4_l8_s2_c2_t2",
                         "tier": 5,
                         "label": "Bad harvests, clashes & Armada doomed Roanoke",
                         "lessonIndex": 7,
@@ -1501,7 +1515,7 @@
                     ]
                   },
                   {
-                    "id": "kt2_3_l8_s2_c3",
+                    "id": "kt2_4_l8_s2_c3",
                     "tier": 4,
                     "tag": "Q3 Account",
                     "label": "Global Trading Companies & East India Co.",
@@ -1511,7 +1525,7 @@
                     "gloss": "Organised merchant companies shifted England’s wealth from coastal piracy toward permanent world trade. Laid commercial foundations for England’s worldwide trading empire far outlasting privateering raids.",
                     "children": [
                       {
-                        "id": "kt2_3_l8_s2_c3_t1",
+                        "id": "kt2_4_l8_s2_c3_t1",
                         "tier": 5,
                         "label": "Monopoly companies shifted piracy to trade",
                         "lessonIndex": 7,
@@ -1520,201 +1534,13 @@
                         "gloss": "Merchants pooled capital into monopoly companies trading furs with Russia and silk with Turkey."
                       },
                       {
-                        "id": "kt2_3_l8_s2_c3_t2",
+                        "id": "kt2_4_l8_s2_c3_t2",
                         "tier": 5,
                         "label": "1600 East India Co. launched Asian commerce",
                         "lessonIndex": 7,
                         "stageIndex": 4,
                         "searchTerm": "Muscovy Company",
                         "gloss": "The 1600 East India Company shifted England permanently from wool exports toward Asian global trade."
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "id": "kt2_4",
-            "code": "2.4",
-            "tier": 2,
-            "label": "2.4 English Sailors: Hawkins & Drake",
-            "dateChip": "c1568–1603",
-            "lessonIndex": 4,
-            "stageIndex": 0,
-            "searchTerm": "Great Chain of Being",
-            "q2Chain": "Great Chain Social Order → Growing Prosperity → The Great Rebuilding",
-            "gloss": "4. English sailors: Hawkins, Drake, and Raleigh: Voyages of discovery, privateering, trade, and early involvement in the transatlantic slave trade John Hawkins; Sir Francis Drake’s circumnavigation 1577–80, Sir Walter Raleigh’s Roanoke colony, and the East India Company 1600",
-            "children": [
-              {
-                "id": "kt2_4_l5_s1",
-                "tier": 3,
-                "label": "Great Chain of Being & Rise of the Gentry",
-                "dateChip": "1558–1603",
-                "lessonIndex": 4,
-                "stageIndex": 0,
-                "searchTerm": "Great Chain of Being",
-                "gloss": "Elizabethans believed God ordered society in the Great Chain of Being, leaving the wealthy elite with rich meat banquets and brick houses while the labouring poor survived on rye bread, pottage, and rising prices. Buying former monastic land, selling food to growing towns, and investing in overseas trade sparked the rise of the gentry, who showed off growing prosperity through expensive fashions despite royal sumptuary laws.",
-                "children": [
-                  {
-                    "id": "kt2_4_l5_s1_c1",
-                    "tier": 4,
-                    "tag": "Q4 Site Study",
-                    "label": "living standards → Great Chain hierarchy",
-                    "lessonIndex": 4,
-                    "stageIndex": 0,
-                    "searchTerm": "Great Chain of Being",
-                    "gloss": "Elizabethans believed God fixed every person’s rank from queen down to beggar. Created vast gaps in diet, housing, and comfort between rich landowners and ordinary wage earners.",
-                    "children": [
-                      {
-                        "id": "kt2_4_l5_s1_c1_t1",
-                        "tier": 5,
-                        "label": "Great Chain of Being fixed strict social rank",
-                        "lessonIndex": 4,
-                        "stageIndex": 0,
-                        "searchTerm": "Great Chain of Being",
-                        "gloss": "Elizabethans believed God fixed every person’s rank from monarch down to landless beggar."
-                      },
-                      {
-                        "id": "kt2_4_l5_s1_c1_t2",
-                        "tier": 5,
-                        "label": "Elite ate meat banquets; poor ate rye pottage",
-                        "lessonIndex": 4,
-                        "stageIndex": 0,
-                        "searchTerm": "elite",
-                        "gloss": "Vast gaps separated rich gentry brick houses and meat feasts from labourers’ pottage and rising prices."
-                      }
-                    ]
-                  },
-                  {
-                    "id": "kt2_4_l5_s1_c2",
-                    "tier": 4,
-                    "tag": "Q1 Interpret",
-                    "label": "Growing Prosperity & Rise of the Gentry",
-                    "lessonIndex": 4,
-                    "stageIndex": 1,
-                    "searchTerm": "growing prosperity",
-                    "gloss": "Ex-monastic land and trade profits turned country gentry into England’s booming class. Shifted real wealth and local leadership away from old medieval barons toward educated country squires.",
-                    "children": [
-                      {
-                        "id": "kt2_4_l5_s1_c2_t1",
-                        "tier": 5,
-                        "label": "Ex-monastic lands & trade boomed gentry",
-                        "lessonIndex": 4,
-                        "stageIndex": 1,
-                        "searchTerm": "growing prosperity",
-                        "gloss": "Buying former abbey land and trading overseas turned country gentry into England’s booming class."
-                      },
-                      {
-                        "id": "kt2_4_l5_s1_c2_t2",
-                        "tier": 5,
-                        "label": "Educated squires rose above medieval barons",
-                        "lessonIndex": 4,
-                        "stageIndex": 1,
-                        "searchTerm": "rise of the gentry",
-                        "gloss": "Wealth and local leadership shifted away from old feudal barons toward fashionable country squires."
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "id": "kt2_4_l5_s2",
-                "tier": 3,
-                "label": "Great Rebuilding, Smythson & Golden Age Debate",
-                "dateChip": "1570–1597",
-                "lessonIndex": 4,
-                "stageIndex": 2,
-                "searchTerm": "Great Chain of Being",
-                "gloss": "Because internal rebellions grew rarer, architect Robert Smythson designed bright gentry homes like Bess of Hardwick’s Hardwick Hall with vast glass windows, symmetry, and long galleries that celebrated wealth rather than warfare. Wealthy merchants and nobles founded dozens of grammar schools alongside expanding Oxford and Cambridge colleges to train gentry and yeomen sons in Latin, rhetoric, and law, though poor children and most girls remained excluded. While literature, drama, and gentry architecture flourished, historians question the ‘Golden Age’ myth because royal propaganda masked persecution of Catholics, rising inflation, deadly plague outbreaks, and severe 1590s famine.",
-                "children": [
-                  {
-                    "id": "kt2_4_l5_s2_c1",
-                    "tier": 4,
-                    "tag": "Q2 Importance",
-                    "label": "Great Rebuilding → Hardwick Hall",
-                    "lessonIndex": 4,
-                    "stageIndex": 2,
-                    "searchTerm": "Great Rebuilding",
-                    "gloss": "Peace at home replaced grim castles with glass-filled prodigy houses like Hardwick Hall. Turned elite architecture from defensive stone forts into bright display palaces celebrating Tudor peace.",
-                    "children": [
-                      {
-                        "id": "kt2_4_l5_s2_c1_t1",
-                        "tier": 5,
-                        "label": "Peace replaced stone castles with glass",
-                        "lessonIndex": 4,
-                        "stageIndex": 2,
-                        "searchTerm": "Great Rebuilding",
-                        "gloss": "Fewer internal rebellions replaced grim castles with bright prodigy houses like Hardwick Hall."
-                      },
-                      {
-                        "id": "kt2_4_l5_s2_c1_t2",
-                        "tier": 5,
-                        "label": "Smythson & Bess built symmetrical Hardwick",
-                        "lessonIndex": 4,
-                        "stageIndex": 2,
-                        "searchTerm": "Hardwick Hall",
-                        "gloss": "Architect Robert Smythson built Bess of Hardwick’s symmetrical glass palace celebrating Tudor peace."
-                      }
-                    ]
-                  },
-                  {
-                    "id": "kt2_4_l5_s2_c2",
-                    "tier": 4,
-                    "tag": "Q3 Account",
-                    "label": "Grammar Schools, Oxford & Cambridge Growth",
-                    "lessonIndex": 4,
-                    "stageIndex": 3,
-                    "searchTerm": "grammar schools",
-                    "gloss": "Endowed grammar schools trained gentry and merchant boys for law, Church, and office. Equipped middling and gentry sons for royal administration while excluding almost all poor children and girls.",
-                    "children": [
-                      {
-                        "id": "kt2_4_l5_s2_c2_t1",
-                        "tier": 5,
-                        "label": "Grammar schools trained gentry & merchant boys",
-                        "lessonIndex": 4,
-                        "stageIndex": 3,
-                        "searchTerm": "grammar schools",
-                        "gloss": "Endowed grammar schools taught gentry and merchant sons Latin, rhetoric, and law."
-                      },
-                      {
-                        "id": "kt2_4_l5_s2_c2_t2",
-                        "tier": 5,
-                        "label": "Oxford & Cambridge expanded; poor barred",
-                        "lessonIndex": 4,
-                        "stageIndex": 3,
-                        "searchTerm": "Oxford",
-                        "gloss": "Expanding Oxford and Cambridge colleges prepared boys for office while excluding girls and poor youth."
-                      }
-                    ]
-                  },
-                  {
-                    "id": "kt2_4_l5_s2_c3",
-                    "tier": 4,
-                    "tag": "Q4 Site Study",
-                    "label": "The ‘Golden Age’ Debate: Myth vs Reality",
-                    "lessonIndex": 4,
-                    "stageIndex": 4,
-                    "searchTerm": "‘Golden Age’",
-                    "gloss": "Gloriana propaganda celebrated peace and art while ignoring inflation, plague, and hunger. Shows the \"Golden Age\" label fit wealthy patrons and playwrights far better than struggling day-labourers.",
-                    "children": [
-                      {
-                        "id": "kt2_4_l5_s2_c3_t1",
-                        "tier": 5,
-                        "label": "‘Golden Age’ ignored plague, war & inflation",
-                        "lessonIndex": 4,
-                        "stageIndex": 4,
-                        "searchTerm": "‘Golden Age’",
-                        "gloss": "Gloriana propaganda celebrated drama and peace while masking Catholic persecution, plague, and hunger."
-                      },
-                      {
-                        "id": "kt2_4_l5_s2_c3_t2",
-                        "tier": 5,
-                        "label": "Prosperity fit wealthy elites far better",
-                        "lessonIndex": 4,
-                        "stageIndex": 4,
-                        "searchTerm": "wealthy elite",
-                        "gloss": "Historians note the ‘Golden Age’ fit rich patrons and playwrights far better than day-labourers."
                       }
                     ]
                   }
@@ -2284,9 +2110,23 @@
                     ]
                   }
                 ]
-              },
+              }
+            ]
+          },
+          {
+            "id": "kt3_3",
+            "code": "3.3",
+            "tier": 2,
+            "label": "3.3 Conflict with Spain: Causes & Navy",
+            "dateChip": "1568–1588",
+            "lessonIndex": 11,
+            "stageIndex": 0,
+            "searchTerm": "Treaty of Nonsuch",
+            "q2Chain": "Trade & Religious Rivalry → 1585 Treaty of Nonsuch → 1587 Cadiz & Race-Built Ships",
+            "gloss": "3. Conflict with Spain: causes and naval rivalry: Reasons for conflict with Philip II’s Spain: religion, politics, Netherlands intervention, and Drake’s raids Cadiz 1587; Naval warfare: English race-built galleons vs Spanish galleons, tactics, and leadership",
+            "children": [
               {
-                "id": "kt3_2_l12_s1",
+                "id": "kt3_3_l12_s1",
                 "tier": 3,
                 "label": "Causes of Spain War, Nonsuch & 1587 Cadiz",
                 "dateChip": "1568–1585",
@@ -2296,7 +2136,7 @@
                 "gloss": "Conflict with Spain grew from Hawkins and Drake’s New World raids, Protestant-Catholic rivalry, and Spain’s backing of Mary Stuart, boiling over when England signed the 1585 Treaty of Nonsuch sending Leicester’s army to aid Dutch rebels. Drake’s 1587 raid on Cadiz destroyed 30 ships and seasoned barrel staves, delaying the Armada by a year and causing food to rot—leaving seasick Medina Sidonia’s heavy Spanish galleons facing sleek English race-built warships.",
                 "children": [
                   {
-                    "id": "kt3_2_l12_s1_c1",
+                    "id": "kt3_3_l12_s1_c1",
                     "tier": 4,
                     "tag": "Q2 Importance",
                     "label": "conflict with Spain → reasons",
@@ -2306,7 +2146,7 @@
                     "gloss": "Privateering, Catholic plots, and England’s 1585 Treaty of Nonsuch backing Dutch rebels sparked open war. Convinced Catholic Philip II that conquering England was the only way to save his Spanish Netherlands empire.",
                     "children": [
                       {
-                        "id": "kt3_2_l12_s1_c1_t1",
+                        "id": "kt3_3_l12_s1_c1_t1",
                         "tier": 5,
                         "label": "Raids, faith & 1585 Treaty of Nonsuch",
                         "lessonIndex": 11,
@@ -2315,7 +2155,7 @@
                         "gloss": "New World privateering, religious rivalry, and the 1585 Treaty of Nonsuch backing Dutch rebels caused war."
                       },
                       {
-                        "id": "kt3_2_l12_s1_c1_t2",
+                        "id": "kt3_3_l12_s1_c1_t2",
                         "tier": 5,
                         "label": "Philip II invaded to save Spanish Netherlands",
                         "lessonIndex": 11,
@@ -2326,7 +2166,7 @@
                     ]
                   },
                   {
-                    "id": "kt3_2_l12_s1_c2",
+                    "id": "kt3_3_l12_s1_c2",
                     "tier": 4,
                     "tag": "Q3 Account",
                     "label": "Philip II’s Invasion Plan & Drake’s Cadiz Raid",
@@ -2336,7 +2176,7 @@
                     "gloss": "Drake burned thirty Spanish warships and priceless barrel wood at Cadiz, delaying Spain’s huge fleet a year. Sabotaged Spain’s food barrels and forced cautious, seasick Medina Sidonia into flawed Channel command.",
                     "children": [
                       {
-                        "id": "kt3_2_l12_s1_c2_t1",
+                        "id": "kt3_3_l12_s1_c2_t1",
                         "tier": 5,
                         "label": "1587 Cadiz raid burned 30 ships & stave wood",
                         "lessonIndex": 11,
@@ -2345,7 +2185,7 @@
                         "gloss": "Drake’s 1587 raid on Cadiz destroyed 30 ships and seasoned barrel staves, delaying Spain a year."
                       },
                       {
-                        "id": "kt3_2_l12_s1_c2_t2",
+                        "id": "kt3_3_l12_s1_c2_t2",
                         "tier": 5,
                         "label": "Rotting food & poor tactics hurt Sidonia",
                         "lessonIndex": 11,
@@ -2358,290 +2198,102 @@
                 ]
               },
               {
-                "id": "kt3_2_l12_s2",
+                "id": "kt3_3_l12_s2",
                 "tier": 3,
-                "label": "Channel Crescent, Calais Fireships & Gravelines",
-                "dateChip": "July–7 Aug 1588",
+                "label": "Philip II’s Invasion Plan & 1587 Cadiz Raid",
+                "dateChip": "1587–July 1588",
                 "lessonIndex": 11,
-                "stageIndex": 2,
-                "searchTerm": "Treaty of Nonsuch",
-                "gloss": "Sailing in an unbreakable Channel crescent formation for a week, Spanish ships reached Calais safely until English admirals sent eight blazing fireships into their crowded anchorage on 7 August 1588, forcing captains to cut anchor cables and scatter. At the Battle of Gravelines (8 August 1588), agile English ships battered isolated Spanish galleons with rapid broadsides; while Elizabeth rallied troops at Tilbury, gales forced the retreating Armada round Scotland and Ireland, sinking nearly half the fleet. English victory stemmed from agile race-built galleons, superior four-wheeled gun carriages, fireships at Calais, flawed Spanish rendezvous plans, and Atlantic storms—boosting English Protestant pride even though war with Spain lasted until 1604.",
+                "stageIndex": 1,
+                "searchTerm": "Cadiz",
+                "gloss": "Outraged by Mary Stuart’s execution, Philip II ordered a 130-ship Spanish Armada up the Channel to embark Parma’s 27,000 Antwerp soldiers for Kent. In April 1587 Francis Drake burned 30 warships at Cadiz and destroyed seasoned oak barrel timber, delaying invasion a year and leaving 1588 water casks rotting as seasick Medina Sidonia’s tall boarding galleons faced Matthew Baker’s fast English race-built warships.",
                 "children": [
                   {
-                    "id": "kt3_2_l12_s2_c1",
-                    "tier": 4,
-                    "tag": "Q4 Site Study",
-                    "label": "Channel crescent formation → Calais fireships",
-                    "lessonIndex": 11,
-                    "stageIndex": 2,
-                    "searchTerm": "Channel crescent formation",
-                    "gloss": "Tight Spanish crescent discipline repelled Channel gunfire until midnight English fireships scattered them at Calais. Broke Spain’s unbreakable defensive shell cleanly without boarding a single ship.",
-                    "children": [
-                      {
-                        "id": "kt3_2_l12_s2_c1_t1",
-                        "tier": 5,
-                        "label": "Channel crescent shield resisted gunfire",
-                        "lessonIndex": 11,
-                        "stageIndex": 2,
-                        "searchTerm": "Channel crescent formation",
-                        "gloss": "Spain’s tight crescent formation repelled long-range English gunfire all the way to Calais."
-                      },
-                      {
-                        "id": "kt3_2_l12_s2_c1_t2",
-                        "tier": 5,
-                        "label": "7 Aug Calais fireships scattered Spanish fleet",
-                        "lessonIndex": 11,
-                        "stageIndex": 2,
-                        "searchTerm": "course",
-                        "gloss": "Eight English fireships on 7 August 1588 forced Spanish captains to cut cables and break formation."
-                      }
-                    ]
-                  },
-                  {
-                    "id": "kt3_2_l12_s2_c2",
+                    "id": "kt3_3_l12_s2_c1",
                     "tier": 4,
                     "tag": "Q1 Interpret",
-                    "label": "Battle of Gravelines, Tilbury & Storms",
+                    "label": "130-Ship Armada → Parma’s 27k Antwerp Troops",
                     "lessonIndex": 11,
-                    "stageIndex": 3,
-                    "searchTerm": "8 August 1588",
-                    "gloss": "English broadsides smashed scattered Spanish ships off Gravelines before fierce gales wrecked survivors round Ireland. Turned tactical English blockade into crushing strategic ruin across treacherous Scottish and Irish rocks.",
-                    "children": [
-                      {
-                        "id": "kt3_2_l12_s2_c2_t1",
-                        "tier": 5,
-                        "label": "8 Aug Gravelines broadsides battered galleons",
-                        "lessonIndex": 11,
-                        "stageIndex": 3,
-                        "searchTerm": "8 August 1588",
-                        "gloss": "Agile race-built English ships with four-wheeled carriages battered isolated galleons off Gravelines."
-                      },
-                      {
-                        "id": "kt3_2_l12_s2_c2_t2",
-                        "tier": 5,
-                        "label": "Tilbury speech rallied troops; gales wrecked",
-                        "lessonIndex": 11,
-                        "stageIndex": 3,
-                        "searchTerm": "Battle of Gravelines",
-                        "gloss": "While Elizabeth rallied troops at Tilbury, Atlantic gales sank nearly half the Armada round Ireland."
-                      }
-                    ]
-                  },
-                  {
-                    "id": "kt3_2_l12_s2_c3",
-                    "tier": 4,
-                    "tag": "Q2 Importance",
-                    "label": "Why England Won & Significance of Victory",
-                    "lessonIndex": 11,
-                    "stageIndex": 4,
-                    "searchTerm": "tactics and technology",
-                    "gloss": "Technology, Spanish planning errors, fireships, and weather united to save Protestant England from conquest. Made Elizabeth an immortal Protestant hero even though sea war with Spain dragged quietly on past 1603.",
-                    "children": [
-                      {
-                        "id": "kt3_2_l12_s2_c3_t1",
-                        "tier": 5,
-                        "label": "Ships, fireships, errors & storms won 1588",
-                        "lessonIndex": 11,
-                        "stageIndex": 4,
-                        "searchTerm": "tactics and technology",
-                        "gloss": "Agile galleons, gun carriages, Calais fireships, Parma rendezvous flaws, and storms defeated Spain."
-                      },
-                      {
-                        "id": "kt3_2_l12_s2_c3_t2",
-                        "tier": 5,
-                        "label": "Boosted Protestant pride; war lasted to 1604",
-                        "lessonIndex": 11,
-                        "stageIndex": 4,
-                        "searchTerm": "significance",
-                        "gloss": "Victory cemented Elizabeth’s Protestant legend even though Anglo-Spanish sea war continued until 1604."
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "id": "kt3_3",
-            "code": "3.3",
-            "tier": 2,
-            "label": "3.3 Conflict with Spain: Causes & Navy",
-            "dateChip": "1559–1588",
-            "lessonIndex": 8,
-            "stageIndex": 0,
-            "searchTerm": "Middle Way",
-            "q2Chain": "Elizabeth’s ‘Middle Way’ → The 1569 Northern Rebellion → Elizabeth’s Excommunication",
-            "gloss": "3. Conflict with Spain: causes and naval rivalry: Reasons for conflict with Philip II’s Spain: religion, politics, Netherlands intervention, and Drake’s raids Cadiz 1587; Naval warfare: English race-built galleons vs Spanish galleons, tactics, and leadership",
-            "children": [
-              {
-                "id": "kt3_3_l9_s1",
-                "tier": 3,
-                "label": "1559 ‘Middle Way’ & Northern Rebellion",
-                "dateChip": "1559–1568",
-                "lessonIndex": 8,
-                "stageIndex": 0,
-                "searchTerm": "Middle Way",
-                "gloss": "Through the 1559 Acts of Supremacy and Uniformity, Elizabeth crafted a Protestant ‘Middle Way’ naming her Supreme Governor, restoring an English Prayer Book, and keeping bishops and fine robes so moderate Catholics and Protestants could worship together. Triggered by loss of northern court patronage, resentment of Protestant bishops, and plots to marry Mary Queen of Scots to Norfolk, the 1569 Northern Rebellion celebrated Mass in Durham Cathedral before collapsing against loyal royal troops.",
-                "children": [
-                  {
-                    "id": "kt3_3_l9_s1_c1",
-                    "tier": 4,
-                    "tag": "Q3 Account",
-                    "label": "religious matters → Middle Way",
-                    "lessonIndex": 8,
-                    "stageIndex": 0,
-                    "searchTerm": "religious matters",
-                    "gloss": "Elizabeth designed a Protestant Church keeping bishops, music, and robes to avoid civil war. Won quiet outward conformity from most ordinary subjects during Elizabeth’s crucial first decade.",
-                    "children": [
-                      {
-                        "id": "kt3_3_l9_s1_c1_t1",
-                        "tier": 5,
-                        "label": "1559 Settlement blended Protestant & Catholic",
-                        "lessonIndex": 8,
-                        "stageIndex": 0,
-                        "searchTerm": "religious matters",
-                        "gloss": "The 1559 Supremacy and Uniformity Acts named Elizabeth Supreme Governor while keeping bishops and robes."
-                      },
-                      {
-                        "id": "kt3_3_l9_s1_c1_t2",
-                        "tier": 5,
-                        "label": "Middle Way won broad outward conformity",
-                        "lessonIndex": 8,
-                        "stageIndex": 0,
-                        "searchTerm": "Act of Supremacy",
-                        "gloss": "Elizabeth’s moderate settlement kept outward peace among most subjects during her first decade."
-                      }
-                    ]
-                  },
-                  {
-                    "id": "kt3_3_l9_s1_c2",
-                    "tier": 4,
-                    "tag": "Q4 Site Study",
-                    "label": "The Northern Rebellion & Durham Cathedral",
-                    "lessonIndex": 8,
                     "stageIndex": 1,
-                    "searchTerm": "Northern Rebellion",
-                    "gloss": "Mary Queen of Scots’s arrival and fading northern influence pushed Catholic earls into open revolt. Proved northern armed Catholic rising lacked broad national backing yet rattled Protestant councillors badly.",
+                    "searchTerm": "Spanish Armada",
+                    "gloss": "Philip II planned for 130 Spanish ships to sail up the Channel and ferry Parma’s 27,000 soldiers from Antwerp to Kent. Tied invasion success to an ambitious naval rendezvous that Dutch gunboats and English warships soon disrupted.",
                     "children": [
                       {
-                        "id": "kt3_3_l9_s1_c2_t1",
+                        "id": "kt3_3_l12_s2_c1_t1",
                         "tier": 5,
-                        "label": "1569 Northern Earls held Mass in Durham",
-                        "lessonIndex": 8,
+                        "label": "Mary Stuart’s death spurred 130-ship Armada",
+                        "lessonIndex": 11,
                         "stageIndex": 1,
-                        "searchTerm": "Northern Rebellion",
-                        "gloss": "Loss of court patronage and plots for Mary Stuart pushed Catholic earls to take Durham Cathedral in 1569."
+                        "searchTerm": "Spanish Armada",
+                        "gloss": "Outraged by Mary Stuart’s execution, Philip II ordered a 130-ship Spanish Armada up the Channel."
                       },
                       {
-                        "id": "kt3_3_l9_s1_c2_t2",
+                        "id": "kt3_3_l12_s2_c1_t2",
                         "tier": 5,
-                        "label": "Revolt collapsed quickly against royal troops",
-                        "lessonIndex": 8,
+                        "label": "Plan aimed to ferry Parma’s 27k troops to Kent",
+                        "lessonIndex": 11,
                         "stageIndex": 1,
-                        "searchTerm": "Durham Cathedral",
-                        "gloss": "The Northern Rebellion lacked national support and collapsed, though it rattled Protestant councillors."
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "id": "kt3_3_l9_s2",
-                "tier": 3,
-                "label": "1570 Papal Bull, Jesuit Priests & Recusancy Laws",
-                "dateChip": "1570",
-                "lessonIndex": 8,
-                "stageIndex": 2,
-                "searchTerm": "Middle Way",
-                "gloss": "Pope Pius V’s 1570 Papal Bull Regnans in Excelsis excommunicated Elizabeth and absolved Catholics from obeying her laws, transforming private religious faith into suspected political treason. From 1574 seminary priests trained by William Allen at Douai and Jesuits like Edmund Campion (1580) toured gentry houses using hidden priest holes, terrifying councillors even though Campion insisted his mission was purely spiritual. Parliament crushed Catholic numbers via £20 monthly recusancy fines (1581) and the 1585 Priests Act making Catholic priesthood treason, leaving less than two per cent practising openly while most Catholics stayed loyal in 1588.",
-                "children": [
-                  {
-                    "id": "kt3_3_l9_s2_c1",
-                    "tier": 4,
-                    "tag": "Q1 Interpret",
-                    "label": "excommunication → Papal Bull 1570",
-                    "lessonIndex": 8,
-                    "stageIndex": 2,
-                    "searchTerm": "Pope Pius V",
-                    "gloss": "Pope Pius V declared Elizabeth an illegal heretic and ordered English Catholics to disobey her. Turned loyal English Catholics overnight into suspected traitors in the eyes of Privy Councillors.",
-                    "children": [
-                      {
-                        "id": "kt3_3_l9_s2_c1_t1",
-                        "tier": 5,
-                        "label": "1570 Papal Bull excommunicated Elizabeth",
-                        "lessonIndex": 8,
-                        "stageIndex": 2,
-                        "searchTerm": "Pope Pius V",
-                        "gloss": "Pope Pius V’s 1570 Bull Regnans in Excelsis absolved English Catholics from obeying Elizabeth."
-                      },
-                      {
-                        "id": "kt3_3_l9_s2_c1_t2",
-                        "tier": 5,
-                        "label": "Turned private Catholic faith into treason",
-                        "lessonIndex": 8,
-                        "stageIndex": 2,
-                        "searchTerm": "Regnans in Excelsis",
-                        "gloss": "Excommunication made loyal English Catholics look like suspected traitors to Privy Councillors."
+                        "searchTerm": "Spanish Armada",
+                        "gloss": "Philip II ordered the fleet to embark Parma’s 27,000 soldiers from Antwerp for a Kent landing."
                       }
                     ]
                   },
                   {
-                    "id": "kt3_3_l9_s2_c2",
+                    "id": "kt3_3_l12_s2_c2",
                     "tier": 4,
                     "tag": "Q2 Importance",
-                    "label": "Seminary Priests & Jesuit Missionaries",
-                    "lessonIndex": 8,
-                    "stageIndex": 3,
-                    "searchTerm": "William Allen",
-                    "gloss": "Young English priests trained in Europe slipped ashore to keep Catholicism alive inside secret gentry chapels. Kept devout Catholic gentry loyal to Rome despite fierce royal hunts and public trials.",
+                    "label": "‘Singeing the King’s Beard’ & Green Oak Casks",
+                    "lessonIndex": 11,
+                    "stageIndex": 1,
+                    "searchTerm": "Cadiz",
+                    "gloss": "Drake’s April 1587 raid on Cadiz burned thirty warships and destroyed seasoned oak timber for water barrels. Delayed the Armada by a year and left Spanish crews drinking sour water from green rotting casks in 1588.",
                     "children": [
                       {
-                        "id": "kt3_3_l9_s2_c2_t1",
+                        "id": "kt3_3_l12_s2_c2_t1",
                         "tier": 5,
-                        "label": "Douai & 1580 Jesuits hid in priest holes",
-                        "lessonIndex": 8,
-                        "stageIndex": 3,
-                        "searchTerm": "William Allen",
-                        "gloss": "Douai seminary priests and Jesuits like Edmund Campion (1580) toured gentry chapels in secret."
+                        "label": "Burned 30 ships at Cadiz; delayed sail a year",
+                        "lessonIndex": 11,
+                        "stageIndex": 1,
+                        "searchTerm": "Cadiz",
+                        "gloss": "In April 1587 Francis Drake burned 30 Spanish warships at Cadiz and delayed invasion a full year."
                       },
                       {
-                        "id": "kt3_3_l9_s2_c2_t2",
+                        "id": "kt3_3_l12_s2_c2_t2",
                         "tier": 5,
-                        "label": "Kept gentry Catholic despite royal manhunts",
-                        "lessonIndex": 8,
-                        "stageIndex": 3,
-                        "searchTerm": "Jesuits",
-                        "gloss": "Missionary priests sustained devout Catholic gentry despite Walsingham’s hunts and Campion’s execution."
+                        "label": "Green oak casks spoiled 1588 food and water",
+                        "lessonIndex": 11,
+                        "stageIndex": 1,
+                        "searchTerm": "Cadiz",
+                        "gloss": "Destroying seasoned barrel timber left 1588 Spanish water casks green and rotting at sea."
                       }
                     ]
                   },
                   {
-                    "id": "kt3_3_l9_s2_c3",
+                    "id": "kt3_3_l12_s2_c3",
                     "tier": 4,
                     "tag": "Q3 Account",
-                    "label": "Recusancy Fines, Repression & Catholic Loyalty",
-                    "lessonIndex": 8,
-                    "stageIndex": 4,
-                    "searchTerm": "recusancy laws",
-                    "gloss": "Crushing £20 fines and the 1585 Priests Act broke open recusant networks yet most Catholics stayed loyal. Proved relentless state pressure crippled public Catholic worship while loyalist Catholics rejected foreign invasion.",
+                    "label": "Medina Sidonia vs Race-Built English Galleons",
+                    "lessonIndex": 11,
+                    "stageIndex": 1,
+                    "searchTerm": "English race-built galleons",
+                    "gloss": "When Spain’s top admiral died, seasick aristocrat Medina Sidonia took command of tall boarding galleons. Meanwhile Matthew Baker built sleek English race-built galleons designed for fast broadside naval warfare.",
                     "children": [
                       {
-                        "id": "kt3_3_l9_s2_c3_t1",
+                        "id": "kt3_3_l12_s2_c3_t1",
                         "tier": 5,
-                        "label": "£20 monthly fines (1581) & 1585 Priests Act",
-                        "lessonIndex": 8,
-                        "stageIndex": 4,
-                        "searchTerm": "recusancy laws",
-                        "gloss": "Parliament crushed open recusancy with £20 monthly fines (1581) and made Catholic priesthood treason (1585)."
+                        "label": "Seasick Medina Sidonia led tall boarding ships",
+                        "lessonIndex": 11,
+                        "stageIndex": 1,
+                        "searchTerm": "Medina Sidonia",
+                        "gloss": "Seasick aristocrat Medina Sidonia inherited command of Spain’s tall boarding galleons."
                       },
                       {
-                        "id": "kt3_3_l9_s2_c3_t2",
+                        "id": "kt3_3_l12_s2_c3_t2",
                         "tier": 5,
-                        "label": "Under 2% recusants; most stayed loyal 1588",
-                        "lessonIndex": 8,
-                        "stageIndex": 4,
-                        "searchTerm": "Margaret Clitherow",
-                        "gloss": "State pressure reduced open Catholics below 2%, yet most English Catholics stayed loyal in 1588."
+                        "label": "Baker’s race-built galleons built for speed",
+                        "lessonIndex": 11,
+                        "stageIndex": 1,
+                        "searchTerm": "English race-built galleons",
+                        "gloss": "Matthew Baker designed nimble English race-built galleons built for fast broadside warfare."
                       }
                     ]
                   }
@@ -2654,182 +2306,212 @@
             "code": "3.4",
             "tier": 2,
             "label": "3.4 The Spanish Armada (1588)",
-            "dateChip": "1559–1588",
-            "lessonIndex": 8,
-            "stageIndex": 0,
-            "searchTerm": "Middle Way",
-            "q2Chain": "Elizabeth’s ‘Middle Way’ → The 1569 Northern Rebellion → Elizabeth’s Excommunication",
+            "dateChip": "July–Sept 1588",
+            "lessonIndex": 11,
+            "stageIndex": 2,
+            "searchTerm": "Battle of Gravelines",
+            "q2Chain": "Channel Crescent → Calais Fireships → Gravelines & Storms",
             "gloss": "4. The Spanish Armada (1588): defeat and consequences: Course of the Armada: Channel crescent formation, Calais fireships, Battle of Gravelines, and storms; Reasons for English victory and the political/religious significance of defeat for Elizabeth’s reign",
             "children": [
               {
-                "id": "kt3_4_l9_s1",
+                "id": "kt3_4_l12_s1",
                 "tier": 3,
-                "label": "1559 ‘Middle Way’ & Northern Rebellion",
-                "dateChip": "1559–1568",
-                "lessonIndex": 8,
-                "stageIndex": 0,
-                "searchTerm": "Middle Way",
-                "gloss": "Through the 1559 Acts of Supremacy and Uniformity, Elizabeth crafted a Protestant ‘Middle Way’ naming her Supreme Governor, restoring an English Prayer Book, and keeping bishops and fine robes so moderate Catholics and Protestants could worship together. Triggered by loss of northern court patronage, resentment of Protestant bishops, and plots to marry Mary Queen of Scots to Norfolk, the 1569 Northern Rebellion celebrated Mass in Durham Cathedral before collapsing against loyal royal troops.",
+                "label": "Channel Crescent, Calais Fireships & Gravelines",
+                "dateChip": "July–7 Aug 1588",
+                "lessonIndex": 11,
+                "stageIndex": 2,
+                "searchTerm": "Treaty of Nonsuch",
+                "gloss": "Sailing in an unbreakable Channel crescent formation for a week, Spanish ships reached Calais safely until English admirals sent eight blazing fireships into their crowded anchorage on 7 August 1588, forcing captains to cut anchor cables and scatter. At the Battle of Gravelines (8 August 1588), agile English ships battered isolated Spanish galleons with rapid broadsides; while Elizabeth rallied troops at Tilbury, gales forced the retreating Armada round Scotland and Ireland, sinking nearly half the fleet. English victory stemmed from agile race-built galleons, superior four-wheeled gun carriages, fireships at Calais, flawed Spanish rendezvous plans, and Atlantic storms—boosting English Protestant pride even though war with Spain lasted until 1604.",
                 "children": [
                   {
-                    "id": "kt3_4_l9_s1_c1",
+                    "id": "kt3_4_l12_s1_c1",
                     "tier": 4,
                     "tag": "Q4 Site Study",
-                    "label": "religious matters → Middle Way",
-                    "lessonIndex": 8,
-                    "stageIndex": 0,
-                    "searchTerm": "religious matters",
-                    "gloss": "Elizabeth designed a Protestant Church keeping bishops, music, and robes to avoid civil war. Won quiet outward conformity from most ordinary subjects during Elizabeth’s crucial first decade.",
+                    "label": "Channel crescent formation → Calais fireships",
+                    "lessonIndex": 11,
+                    "stageIndex": 2,
+                    "searchTerm": "Channel crescent formation",
+                    "gloss": "Tight Spanish crescent discipline repelled Channel gunfire until midnight English fireships scattered them at Calais. Broke Spain’s unbreakable defensive shell cleanly without boarding a single ship.",
                     "children": [
                       {
-                        "id": "kt3_4_l9_s1_c1_t1",
+                        "id": "kt3_4_l12_s1_c1_t1",
                         "tier": 5,
-                        "label": "1559 Settlement blended Protestant & Catholic",
-                        "lessonIndex": 8,
-                        "stageIndex": 0,
-                        "searchTerm": "religious matters",
-                        "gloss": "The 1559 Supremacy and Uniformity Acts named Elizabeth Supreme Governor while keeping bishops and robes."
+                        "label": "Channel crescent shield resisted gunfire",
+                        "lessonIndex": 11,
+                        "stageIndex": 2,
+                        "searchTerm": "Channel crescent formation",
+                        "gloss": "Spain’s tight crescent formation repelled long-range English gunfire all the way to Calais."
                       },
                       {
-                        "id": "kt3_4_l9_s1_c1_t2",
+                        "id": "kt3_4_l12_s1_c1_t2",
                         "tier": 5,
-                        "label": "Middle Way won broad outward conformity",
-                        "lessonIndex": 8,
-                        "stageIndex": 0,
-                        "searchTerm": "Act of Supremacy",
-                        "gloss": "Elizabeth’s moderate settlement kept outward peace among most subjects during her first decade."
+                        "label": "7 Aug Calais fireships scattered Spanish fleet",
+                        "lessonIndex": 11,
+                        "stageIndex": 2,
+                        "searchTerm": "course",
+                        "gloss": "Eight English fireships on 7 August 1588 forced Spanish captains to cut cables and break formation."
                       }
                     ]
                   },
                   {
-                    "id": "kt3_4_l9_s1_c2",
+                    "id": "kt3_4_l12_s1_c2",
                     "tier": 4,
                     "tag": "Q1 Interpret",
-                    "label": "The Northern Rebellion & Durham Cathedral",
-                    "lessonIndex": 8,
-                    "stageIndex": 1,
-                    "searchTerm": "Northern Rebellion",
-                    "gloss": "Mary Queen of Scots’s arrival and fading northern influence pushed Catholic earls into open revolt. Proved northern armed Catholic rising lacked broad national backing yet rattled Protestant councillors badly.",
+                    "label": "Battle of Gravelines, Tilbury & Storms",
+                    "lessonIndex": 11,
+                    "stageIndex": 3,
+                    "searchTerm": "8 August 1588",
+                    "gloss": "English broadsides smashed scattered Spanish ships off Gravelines before fierce gales wrecked survivors round Ireland. Turned tactical English blockade into crushing strategic ruin across treacherous Scottish and Irish rocks.",
                     "children": [
                       {
-                        "id": "kt3_4_l9_s1_c2_t1",
+                        "id": "kt3_4_l12_s1_c2_t1",
                         "tier": 5,
-                        "label": "1569 Northern Earls held Mass in Durham",
-                        "lessonIndex": 8,
-                        "stageIndex": 1,
-                        "searchTerm": "Northern Rebellion",
-                        "gloss": "Loss of court patronage and plots for Mary Stuart pushed Catholic earls to take Durham Cathedral in 1569."
+                        "label": "8 Aug Gravelines broadsides battered galleons",
+                        "lessonIndex": 11,
+                        "stageIndex": 3,
+                        "searchTerm": "8 August 1588",
+                        "gloss": "Agile race-built English ships with four-wheeled carriages battered isolated galleons off Gravelines."
                       },
                       {
-                        "id": "kt3_4_l9_s1_c2_t2",
+                        "id": "kt3_4_l12_s1_c2_t2",
                         "tier": 5,
-                        "label": "Revolt collapsed quickly against royal troops",
-                        "lessonIndex": 8,
-                        "stageIndex": 1,
-                        "searchTerm": "Durham Cathedral",
-                        "gloss": "The Northern Rebellion lacked national support and collapsed, though it rattled Protestant councillors."
+                        "label": "Tilbury speech rallied troops; gales wrecked",
+                        "lessonIndex": 11,
+                        "stageIndex": 3,
+                        "searchTerm": "Battle of Gravelines",
+                        "gloss": "While Elizabeth rallied troops at Tilbury, Atlantic gales sank nearly half the Armada round Ireland."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_4_l12_s1_c3",
+                    "tier": 4,
+                    "tag": "Q2 Importance",
+                    "label": "Why England Won & Significance of Victory",
+                    "lessonIndex": 11,
+                    "stageIndex": 4,
+                    "searchTerm": "tactics and technology",
+                    "gloss": "Technology, Spanish planning errors, fireships, and weather united to save Protestant England from conquest. Made Elizabeth an immortal Protestant hero even though sea war with Spain dragged quietly on past 1603.",
+                    "children": [
+                      {
+                        "id": "kt3_4_l12_s1_c3_t1",
+                        "tier": 5,
+                        "label": "Ships, fireships, errors & storms won 1588",
+                        "lessonIndex": 11,
+                        "stageIndex": 4,
+                        "searchTerm": "tactics and technology",
+                        "gloss": "Agile galleons, gun carriages, Calais fireships, Parma rendezvous flaws, and storms defeated Spain."
+                      },
+                      {
+                        "id": "kt3_4_l12_s1_c3_t2",
+                        "tier": 5,
+                        "label": "Boosted Protestant pride; war lasted to 1604",
+                        "lessonIndex": 11,
+                        "stageIndex": 4,
+                        "searchTerm": "significance",
+                        "gloss": "Victory cemented Elizabeth’s Protestant legend even though Anglo-Spanish sea war continued until 1604."
                       }
                     ]
                   }
                 ]
               },
               {
-                "id": "kt3_4_l9_s2",
+                "id": "kt3_4_l12_s2",
                 "tier": 3,
-                "label": "1570 Papal Bull, Jesuit Priests & Recusancy Laws",
-                "dateChip": "1570",
-                "lessonIndex": 8,
-                "stageIndex": 2,
-                "searchTerm": "Middle Way",
-                "gloss": "Pope Pius V’s 1570 Papal Bull Regnans in Excelsis excommunicated Elizabeth and absolved Catholics from obeying her laws, transforming private religious faith into suspected political treason. From 1574 seminary priests trained by William Allen at Douai and Jesuits like Edmund Campion (1580) toured gentry houses using hidden priest holes, terrifying councillors even though Campion insisted his mission was purely spiritual. Parliament crushed Catholic numbers via £20 monthly recusancy fines (1581) and the 1585 Priests Act making Catholic priesthood treason, leaving less than two per cent practising openly while most Catholics stayed loyal in 1588.",
+                "label": "Tilbury Speech, Storms & Why England Won",
+                "dateChip": "8 Aug–1604",
+                "lessonIndex": 11,
+                "stageIndex": 3,
+                "searchTerm": "Tilbury",
+                "gloss": "At dawn on 8 August 1588, English four-wheeled cannons battered scattered Spanish ships at Gravelines while Elizabeth rallied troops at Tilbury declaring she held ‘the heart and stomach of a king’. Blocking gales forced starving Spanish crews round Scotland and Ireland, leaving around 67 battered vessels to limp home; victory united fast race-built galleons, Calais fireships, flawed Dunkirk plans, and storms, boosting Protestant pride even though war lasted until 1604.",
                 "children": [
                   {
-                    "id": "kt3_4_l9_s2_c1",
+                    "id": "kt3_4_l12_s2_c1",
+                    "tier": 4,
+                    "tag": "Q1 Interpret",
+                    "label": "Tilbury Speech & Four-Wheeled Broadsides",
+                    "lessonIndex": 11,
+                    "stageIndex": 3,
+                    "searchTerm": "Tilbury",
+                    "gloss": "Compact English four-wheeled gun carriages reloaded three times faster than Spanish two-wheeled carts at Gravelines. While Howard and Drake shattered hulls at sea, Elizabeth rallied land troops at Tilbury in royal armour.",
+                    "children": [
+                      {
+                        "id": "kt3_4_l12_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Elizabeth at Tilbury: ‘heart and stomach’",
+                        "lessonIndex": 11,
+                        "stageIndex": 3,
+                        "searchTerm": "Tilbury",
+                        "gloss": "Elizabeth rallied troops at Tilbury declaring she held ‘the heart and stomach of a king’."
+                      },
+                      {
+                        "id": "kt3_4_l12_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Four-wheeled guns reloaded 3x faster in battle",
+                        "lessonIndex": 11,
+                        "stageIndex": 3,
+                        "searchTerm": "Battle of Gravelines",
+                        "gloss": "English four-wheeled cannons reloaded three times faster than Spanish two-wheeled gun carts."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_4_l12_s2_c2",
                     "tier": 4,
                     "tag": "Q2 Importance",
-                    "label": "excommunication → Papal Bull 1570",
-                    "lessonIndex": 8,
-                    "stageIndex": 2,
-                    "searchTerm": "Pope Pius V",
-                    "gloss": "Pope Pius V declared Elizabeth an illegal heretic and ordered English Catholics to disobey her. Turned loyal English Catholics overnight into suspected traitors in the eyes of Privy Councillors.",
+                    "label": "Cut Anchors → Wrecks Round Scotland & Ireland",
+                    "lessonIndex": 11,
+                    "stageIndex": 3,
+                    "searchTerm": "Battle of Gravelines",
+                    "gloss": "With anchor cables cut at Calais and blocking gales preventing return south, leaking Spanish ships fled around Scotland and Ireland. Dozens smashed onto rocky coasts with bad sea charts, leaving only around 67 vessels to reach Spain.",
                     "children": [
                       {
-                        "id": "kt3_4_l9_s2_c1_t1",
+                        "id": "kt3_4_l12_s2_c2_t1",
                         "tier": 5,
-                        "label": "1570 Papal Bull excommunicated Elizabeth",
-                        "lessonIndex": 8,
-                        "stageIndex": 2,
-                        "searchTerm": "Pope Pius V",
-                        "gloss": "Pope Pius V’s 1570 Bull Regnans in Excelsis absolved English Catholics from obeying Elizabeth."
+                        "label": "Gales forced leaking ships north with bad maps",
+                        "lessonIndex": 11,
+                        "stageIndex": 3,
+                        "searchTerm": "Battle of Gravelines",
+                        "gloss": "Blocking gales forced cut-anchor Spanish crews north round Scotland and Ireland with poor maps."
                       },
                       {
-                        "id": "kt3_4_l9_s2_c1_t2",
+                        "id": "kt3_4_l12_s2_c2_t2",
                         "tier": 5,
-                        "label": "Turned private Catholic faith into treason",
-                        "lessonIndex": 8,
-                        "stageIndex": 2,
-                        "searchTerm": "Regnans in Excelsis",
-                        "gloss": "Excommunication made loyal English Catholics look like suspected traitors to Privy Councillors."
+                        "label": "Only ~67 battered Spanish vessels limped home",
+                        "lessonIndex": 11,
+                        "stageIndex": 3,
+                        "searchTerm": "Battle of Gravelines",
+                        "gloss": "Dozens of ships wrecked onto Irish rocks, leaving only around 67 battered vessels to limp home."
                       }
                     ]
                   },
                   {
-                    "id": "kt3_4_l9_s2_c2",
+                    "id": "kt3_4_l12_s2_c3",
                     "tier": 4,
                     "tag": "Q3 Account",
-                    "label": "Seminary Priests & Jesuit Missionaries",
-                    "lessonIndex": 8,
-                    "stageIndex": 3,
-                    "searchTerm": "William Allen",
-                    "gloss": "Young English priests trained in Europe slipped ashore to keep Catholicism alive inside secret gentry chapels. Kept devout Catholic gentry loyal to Rome despite fierce royal hunts and public trials.",
-                    "children": [
-                      {
-                        "id": "kt3_4_l9_s2_c2_t1",
-                        "tier": 5,
-                        "label": "Douai & 1580 Jesuits hid in priest holes",
-                        "lessonIndex": 8,
-                        "stageIndex": 3,
-                        "searchTerm": "William Allen",
-                        "gloss": "Douai seminary priests and Jesuits like Edmund Campion (1580) toured gentry chapels in secret."
-                      },
-                      {
-                        "id": "kt3_4_l9_s2_c2_t2",
-                        "tier": 5,
-                        "label": "Kept gentry Catholic despite royal manhunts",
-                        "lessonIndex": 8,
-                        "stageIndex": 3,
-                        "searchTerm": "Jesuits",
-                        "gloss": "Missionary priests sustained devout Catholic gentry despite Walsingham’s hunts and Campion’s execution."
-                      }
-                    ]
-                  },
-                  {
-                    "id": "kt3_4_l9_s2_c3",
-                    "tier": 4,
-                    "tag": "Q4 Site Study",
-                    "label": "Recusancy Fines, Repression & Catholic Loyalty",
-                    "lessonIndex": 8,
+                    "label": "Tactics, Weather & Legacy of 1588 Victory",
+                    "lessonIndex": 11,
                     "stageIndex": 4,
-                    "searchTerm": "recusancy laws",
-                    "gloss": "Crushing £20 fines and the 1585 Priests Act broke open recusant networks yet most Catholics stayed loyal. Proved relentless state pressure crippled public Catholic worship while loyalist Catholics rejected foreign invasion.",
+                    "searchTerm": "defeat of the Spanish Armada",
+                    "gloss": "English victory united Baker’s fast galleons, Cadiz sabotage, Calais fireships, Philip II’s flawed Dunkirk plan, and northern storms. Elizabeth celebrated at St Paul’s that ‘God blew with His winds’, though costly Anglo-Spanish war dragged on until 1604.",
                     "children": [
                       {
-                        "id": "kt3_4_l9_s2_c3_t1",
+                        "id": "kt3_4_l12_s2_c3_t1",
                         "tier": 5,
-                        "label": "£20 monthly fines (1581) & 1585 Priests Act",
-                        "lessonIndex": 8,
+                        "label": "‘God blew with His winds’ cheered St Paul’s",
+                        "lessonIndex": 11,
                         "stageIndex": 4,
-                        "searchTerm": "recusancy laws",
-                        "gloss": "Parliament crushed open recusancy with £20 monthly fines (1581) and made Catholic priesthood treason (1585)."
+                        "searchTerm": "defeat of the Spanish Armada",
+                        "gloss": "Elizabeth rode to St Paul’s giving thanks that ‘God blew with His winds’ to save Protestant England."
                       },
                       {
-                        "id": "kt3_4_l9_s2_c3_t2",
+                        "id": "kt3_4_l12_s2_c3_t2",
                         "tier": 5,
-                        "label": "Under 2% recusants; most stayed loyal 1588",
-                        "lessonIndex": 8,
+                        "label": "Boosted Protestant pride despite war to 1604",
+                        "lessonIndex": 11,
                         "stageIndex": 4,
-                        "searchTerm": "Margaret Clitherow",
-                        "gloss": "State pressure reduced open Catholics below 2%, yet most English Catholics stayed loyal in 1588."
+                        "searchTerm": "significance",
+                        "gloss": "Victory cemented Protestant national pride, yet Philip rebuilt ships and war continued until 1604."
                       }
                     ]
                   }

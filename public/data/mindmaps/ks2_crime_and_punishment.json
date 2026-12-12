@@ -58,25 +58,25 @@
                     "lessonIndex": 0,
                     "stageIndex": 0,
                     "searchTerm": "Twelve Tables",
-                    "gloss": "Ancient Roman code establishing; clear written laws.",
+                    "gloss": "Ancient Roman law code setting out clear written rules for citizens.",
                     "children": [
                       {
                         "id": "kt1_1_s1_p1_t1",
                         "tier": 5,
-                        "label": "Ancient Roman code establishing",
+                        "label": "Rome’s ancient code of written laws",
                         "lessonIndex": 0,
                         "stageIndex": 0,
                         "searchTerm": "Twelve Tables",
-                        "gloss": "Ancient Roman code establishing"
+                        "gloss": "Rome’s ancient code of written laws"
                       },
                       {
                         "id": "kt1_1_s1_p1_t2",
                         "tier": 5,
-                        "label": "clear written laws",
+                        "label": "Posted on boards so everyone knew the rules",
                         "lessonIndex": 0,
                         "stageIndex": 0,
                         "searchTerm": "Twelve Tables",
-                        "gloss": "clear written laws"
+                        "gloss": "Posted on boards so everyone knew the rules"
                       }
                     ]
                   },
@@ -88,25 +88,25 @@
                     "lessonIndex": 0,
                     "stageIndex": 0,
                     "searchTerm": "basilica",
-                    "gloss": "Grand stone town hall where; Roman court cases were heard.",
+                    "gloss": "Grand stone town hall by the forum where Roman court cases were heard.",
                     "children": [
                       {
                         "id": "kt1_1_s1_p2_t1",
                         "tier": 5,
-                        "label": "Grand stone town hall where",
+                        "label": "Large stone town hall in Roman Britain",
                         "lessonIndex": 0,
                         "stageIndex": 0,
                         "searchTerm": "basilica",
-                        "gloss": "Grand stone town hall where"
+                        "gloss": "Large stone town hall in Roman Britain"
                       },
                       {
                         "id": "kt1_1_s1_p2_t2",
                         "tier": 5,
-                        "label": "Roman court cases were heard",
+                        "label": "Roman judges heard serious cases inside",
                         "lessonIndex": 0,
                         "stageIndex": 0,
                         "searchTerm": "basilica",
-                        "gloss": "Roman court cases were heard"
+                        "gloss": "Roman judges heard serious cases inside"
                       }
                     ]
                   },
@@ -118,25 +118,25 @@
                     "lessonIndex": 0,
                     "stageIndex": 0,
                     "searchTerm": "magistrate",
-                    "gloss": "Senior Roman judge who weighed; witness evidence and set fines.",
+                    "gloss": "Official Roman judge who heard witnesses and decided court sentences.",
                     "children": [
                       {
                         "id": "kt1_1_s1_p3_t1",
                         "tier": 5,
-                        "label": "Senior Roman judge who weighed",
+                        "label": "Roman judge who questioned court witnesses",
                         "lessonIndex": 0,
                         "stageIndex": 0,
                         "searchTerm": "magistrate",
-                        "gloss": "Senior Roman judge who weighed"
+                        "gloss": "Roman judge who questioned court witnesses"
                       },
                       {
                         "id": "kt1_1_s1_p3_t2",
                         "tier": 5,
-                        "label": "witness evidence and set fines",
+                        "label": "Checked market scales and set sentences",
                         "lessonIndex": 0,
                         "stageIndex": 0,
                         "searchTerm": "magistrate",
-                        "gloss": "witness evidence and set fines"
+                        "gloss": "Checked market scales and set sentences"
                       }
                     ]
                   }
@@ -160,25 +160,25 @@
                     "lessonIndex": 0,
                     "stageIndex": 1,
                     "searchTerm": "vigiles",
-                    "gloss": "Night-watchmen who watched streets for; fires rather than solving thefts.",
+                    "gloss": "Town night-watchmen who patrolled dark streets to spot fires and stop brawls.",
                     "children": [
                       {
                         "id": "kt1_1_s2_p1_t1",
                         "tier": 5,
-                        "label": "Night-watchmen who watched streets for",
+                        "label": "Night-watchmen patrolled streets for fires",
                         "lessonIndex": 0,
                         "stageIndex": 1,
                         "searchTerm": "vigiles",
-                        "gloss": "Night-watchmen who watched streets for"
+                        "gloss": "Night-watchmen patrolled streets for fires"
                       },
                       {
                         "id": "kt1_1_s2_p1_t2",
                         "tier": 5,
-                        "label": "fires rather than solving thefts",
+                        "label": "Victims had to catch thieves themselves",
                         "lessonIndex": 0,
                         "stageIndex": 1,
                         "searchTerm": "vigiles",
-                        "gloss": "fires rather than solving thefts"
+                        "gloss": "Victims had to catch thieves themselves"
                       }
                     ]
                   },
@@ -190,25 +190,25 @@
                     "lessonIndex": 0,
                     "stageIndex": 1,
                     "searchTerm": "Roman citizens",
-                    "gloss": "Privileged people who usually paid; fines or faced exile.",
+                    "gloss": "Privileged citizens who usually paid money fines or faced exile abroad.",
                     "children": [
                       {
                         "id": "kt1_1_s2_p2_t1",
                         "tier": 5,
-                        "label": "Privileged people who usually paid",
+                        "label": "Wealthy citizens avoided harsh beatings",
                         "lessonIndex": 0,
                         "stageIndex": 1,
                         "searchTerm": "Roman citizens",
-                        "gloss": "Privileged people who usually paid"
+                        "gloss": "Wealthy citizens avoided harsh beatings"
                       },
                       {
                         "id": "kt1_1_s2_p2_t2",
                         "tier": 5,
-                        "label": "fines or faced exile",
+                        "label": "Courts punished them with fines or exile",
                         "lessonIndex": 0,
                         "stageIndex": 1,
                         "searchTerm": "Roman citizens",
-                        "gloss": "fines or faced exile"
+                        "gloss": "Courts punished them with fines or exile"
                       }
                     ]
                   },
@@ -220,25 +220,25 @@
                     "lessonIndex": 0,
                     "stageIndex": 1,
                     "searchTerm": "enslaved people",
-                    "gloss": "Workers with no rights who faced; whipping, mines, or the arena.",
+                    "gloss": "Workers with no legal rights who faced whipping, hard mine labour, or the arena.",
                     "children": [
                       {
                         "id": "kt1_1_s2_p3_t1",
                         "tier": 5,
-                        "label": "Workers with no rights who faced",
+                        "label": "Enslaved workers had zero legal rights",
                         "lessonIndex": 0,
                         "stageIndex": 1,
                         "searchTerm": "enslaved people",
-                        "gloss": "Workers with no rights who faced"
+                        "gloss": "Enslaved workers had zero legal rights"
                       },
                       {
                         "id": "kt1_1_s2_p3_t2",
                         "tier": 5,
-                        "label": "whipping, mines, or the arena",
+                        "label": "Faced whipping, hard mines, or the arena",
                         "lessonIndex": 0,
                         "stageIndex": 1,
                         "searchTerm": "enslaved people",
-                        "gloss": "whipping, mines, or the arena"
+                        "gloss": "Faced whipping, hard mines, or the arena"
                       }
                     ]
                   }
@@ -262,25 +262,25 @@
                     "lessonIndex": 0,
                     "stageIndex": 2,
                     "searchTerm": "Aquae Sulis",
-                    "gloss": "Roman spa town at Bath; built around steaming sacred springs.",
+                    "gloss": "Roman spa town at Bath built around steaming sacred mineral springs.",
                     "children": [
                       {
                         "id": "kt1_1_s3_p1_t1",
                         "tier": 5,
-                        "label": "Roman spa town at Bath",
+                        "label": "Roman spa town now called Bath",
                         "lessonIndex": 0,
                         "stageIndex": 2,
                         "searchTerm": "Aquae Sulis",
-                        "gloss": "Roman spa town at Bath"
+                        "gloss": "Roman spa town now called Bath"
                       },
                       {
                         "id": "kt1_1_s3_p1_t2",
                         "tier": 5,
-                        "label": "built around steaming sacred springs",
+                        "label": "Cloaks and coins vanished beside the pools",
                         "lessonIndex": 0,
                         "stageIndex": 2,
                         "searchTerm": "Aquae Sulis",
-                        "gloss": "built around steaming sacred springs"
+                        "gloss": "Cloaks and coins vanished beside the pools"
                       }
                     ]
                   },
@@ -292,25 +292,25 @@
                     "lessonIndex": 0,
                     "stageIndex": 2,
                     "searchTerm": "curse tablets",
-                    "gloss": "Thin folded lead sheets scratched; with Latin pleas against thieves.",
+                    "gloss": "Thin folded lead sheets scratched with Latin pleas asking to punish thieves.",
                     "children": [
                       {
                         "id": "kt1_1_s3_p2_t1",
                         "tier": 5,
-                        "label": "Thin folded lead sheets scratched",
+                        "label": "Thin lead sheets scratched in Latin",
                         "lessonIndex": 0,
                         "stageIndex": 2,
                         "searchTerm": "curse tablets",
-                        "gloss": "Thin folded lead sheets scratched"
+                        "gloss": "Thin lead sheets scratched in Latin"
                       },
                       {
                         "id": "kt1_1_s3_p2_t2",
                         "tier": 5,
-                        "label": "with Latin pleas against thieves",
+                        "label": "Folded shut and dropped in the hot spring",
                         "lessonIndex": 0,
                         "stageIndex": 2,
                         "searchTerm": "curse tablets",
-                        "gloss": "with Latin pleas against thieves"
+                        "gloss": "Folded shut and dropped in the hot spring"
                       }
                     ]
                   },
@@ -322,25 +322,25 @@
                     "lessonIndex": 0,
                     "stageIndex": 2,
                     "searchTerm": "Sulis Minerva",
-                    "gloss": "Goddess asked to punish; unseen bathhouse cloak thieves.",
+                    "gloss": "Goddess worshipped at Bath who was asked to punish unseen cloak thieves.",
                     "children": [
                       {
                         "id": "kt1_1_s3_p3_t1",
                         "tier": 5,
-                        "label": "Goddess asked to punish",
+                        "label": "Goddess worshipped at Bath’s sacred spring",
                         "lessonIndex": 0,
                         "stageIndex": 2,
                         "searchTerm": "Sulis Minerva",
-                        "gloss": "Goddess asked to punish"
+                        "gloss": "Goddess worshipped at Bath’s sacred spring"
                       },
                       {
                         "id": "kt1_1_s3_p3_t2",
                         "tier": 5,
-                        "label": "unseen bathhouse cloak thieves",
+                        "label": "Robbed bathers begged her to punish thieves",
                         "lessonIndex": 0,
                         "stageIndex": 2,
                         "searchTerm": "Sulis Minerva",
-                        "gloss": "unseen bathhouse cloak thieves"
+                        "gloss": "Robbed bathers begged her to punish thieves"
                       }
                     ]
                   }
@@ -378,25 +378,25 @@
                     "lessonIndex": 1,
                     "stageIndex": 0,
                     "searchTerm": "tithing",
-                    "gloss": "Group of ten neighbours aged twelve; and over answering for one another.",
+                    "gloss": "Group of ten male neighbours aged twelve and over who answered for each other.",
                     "children": [
                       {
                         "id": "kt1_2_s1_p1_t1",
                         "tier": 5,
-                        "label": "Group of ten neighbours aged twelve",
+                        "label": "Group of ten male villagers aged 12+",
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "searchTerm": "tithing",
-                        "gloss": "Group of ten neighbours aged twelve"
+                        "gloss": "Group of ten male villagers aged 12+"
                       },
                       {
                         "id": "kt1_2_s1_p1_t2",
                         "tier": 5,
-                        "label": "and over answering for one another",
+                        "label": "Neighbours answered for each other’s acts",
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "searchTerm": "tithing",
-                        "gloss": "and over answering for one another"
+                        "gloss": "Neighbours answered for each other’s acts"
                       }
                     ]
                   },
@@ -408,25 +408,25 @@
                     "lessonIndex": 1,
                     "stageIndex": 0,
                     "searchTerm": "King’s Peace",
-                    "gloss": "Lawful village order that every; tithing promised to protect.",
+                    "gloss": "Lawful order across the village that every tithing promised to protect.",
                     "children": [
                       {
                         "id": "kt1_2_s1_p2_t1",
                         "tier": 5,
-                        "label": "Lawful village order that every",
+                        "label": "Lawful order promised across every village",
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "searchTerm": "King’s Peace",
-                        "gloss": "Lawful village order that every"
+                        "gloss": "Lawful order promised across every village"
                       },
                       {
                         "id": "kt1_2_s1_p2_t2",
                         "tier": 5,
-                        "label": "tithing promised to protect",
+                        "label": "Tithings brought lawbreakers to court",
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "searchTerm": "King’s Peace",
-                        "gloss": "tithing promised to protect"
+                        "gloss": "Tithings brought lawbreakers to court"
                       }
                     ]
                   },
@@ -438,25 +438,25 @@
                     "lessonIndex": 1,
                     "stageIndex": 0,
                     "searchTerm": "Hue and Cry",
-                    "gloss": "Loud horn and shout alarm forcing; every villager to chase a thief.",
+                    "gloss": "Loud horn and shout alarm requiring every nearby villager to chase a thief.",
                     "children": [
                       {
                         "id": "kt1_2_s1_p3_t1",
                         "tier": 5,
-                        "label": "Loud horn and shout alarm forcing",
+                        "label": "Loud horn and shout raised to catch thieves",
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "searchTerm": "Hue and Cry",
-                        "gloss": "Loud horn and shout alarm forcing"
+                        "gloss": "Loud horn and shout raised to catch thieves"
                       },
                       {
                         "id": "kt1_2_s1_p3_t2",
                         "tier": 5,
-                        "label": "every villager to chase a thief",
+                        "label": "Every villager had to join the chase",
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "searchTerm": "Hue and Cry",
-                        "gloss": "every villager to chase a thief"
+                        "gloss": "Every villager had to join the chase"
                       }
                     ]
                   }
@@ -480,25 +480,25 @@
                     "lessonIndex": 1,
                     "stageIndex": 1,
                     "searchTerm": "blood feud",
-                    "gloss": "Deadly cycle of revenge attacks; between two angry families.",
+                    "gloss": "Deadly cycle of revenge attacks carried out between two angry families.",
                     "children": [
                       {
                         "id": "kt1_2_s2_p1_t1",
                         "tier": 5,
-                        "label": "Deadly cycle of revenge attacks",
+                        "label": "Deadly cycle of revenge between families",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "blood feud",
-                        "gloss": "Deadly cycle of revenge attacks"
+                        "gloss": "Deadly cycle of revenge between families"
                       },
                       {
                         "id": "kt1_2_s2_p1_t2",
                         "tier": 5,
-                        "label": "between two angry families",
+                        "label": "One injury sparked endless payback attacks",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "blood feud",
-                        "gloss": "between two angry families"
+                        "gloss": "One injury sparked endless payback attacks"
                       }
                     ]
                   },
@@ -510,25 +510,25 @@
                     "lessonIndex": 1,
                     "stageIndex": 1,
                     "searchTerm": "wergild",
-                    "gloss": "Fixed silver person-price paid to; an injured victim’s family.",
+                    "gloss": "Fixed silver person-price paid to an injured victim’s family to stop feuds.",
                     "children": [
                       {
                         "id": "kt1_2_s2_p2_t1",
                         "tier": 5,
-                        "label": "Fixed silver person-price paid to",
+                        "label": "Silver person-price paid to end feuds",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "wergild",
-                        "gloss": "Fixed silver person-price paid to"
+                        "gloss": "Silver person-price paid to end feuds"
                       },
                       {
                         "id": "kt1_2_s2_p2_t2",
                         "tier": 5,
-                        "label": "an injured victim’s family",
+                        "label": "Noble thanes cost six times free farmers",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "wergild",
-                        "gloss": "an injured victim’s family"
+                        "gloss": "Noble thanes cost six times free farmers"
                       }
                     ]
                   },
@@ -540,25 +540,25 @@
                     "lessonIndex": 1,
                     "stageIndex": 1,
                     "searchTerm": "King Alfred the Great",
-                    "gloss": "Ruler who gathered English laws into; his written Domboc law code.",
+                    "gloss": "Anglo-Saxon ruler who gathered English laws and fixed silver wergild fines.",
                     "children": [
                       {
                         "id": "kt1_2_s2_p3_t1",
                         "tier": 5,
-                        "label": "Ruler who gathered English laws into",
+                        "label": "United English laws into a written code",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "King Alfred the Great",
-                        "gloss": "Ruler who gathered English laws into"
+                        "gloss": "United English laws into a written code"
                       },
                       {
                         "id": "kt1_2_s2_p3_t2",
                         "tier": 5,
-                        "label": "his written Domboc law code",
+                        "label": "Fixed silver wergild to stop blood feuds",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "King Alfred the Great",
-                        "gloss": "his written Domboc law code"
+                        "gloss": "Fixed silver wergild to stop blood feuds"
                       }
                     ]
                   }
@@ -582,25 +582,25 @@
                     "lessonIndex": 1,
                     "stageIndex": 2,
                     "searchTerm": "Hundred Court",
-                    "gloss": "Monthly open-air local court where; elders heard witness oaths.",
+                    "gloss": "Monthly open-air local court where elders heard witnesses and oath-helpers.",
                     "children": [
                       {
                         "id": "kt1_2_s3_p1_t1",
                         "tier": 5,
-                        "label": "Monthly open-air local court where",
+                        "label": "Local outdoor court held once a month",
                         "lessonIndex": 1,
                         "stageIndex": 2,
                         "searchTerm": "Hundred Court",
-                        "gloss": "Monthly open-air local court where"
+                        "gloss": "Local outdoor court held once a month"
                       },
                       {
                         "id": "kt1_2_s3_p1_t2",
                         "tier": 5,
-                        "label": "elders heard witness oaths",
+                        "label": "Oath-helpers swore a neighbour was honest",
                         "lessonIndex": 1,
                         "stageIndex": 2,
                         "searchTerm": "Hundred Court",
-                        "gloss": "elders heard witness oaths"
+                        "gloss": "Oath-helpers swore a neighbour was honest"
                       }
                     ]
                   },
@@ -612,25 +612,25 @@
                     "lessonIndex": 1,
                     "stageIndex": 2,
                     "searchTerm": "Trial by Ordeal",
-                    "gloss": "Last-resort church test asking God; to reveal guilt or innocence.",
+                    "gloss": "Last-resort church test asking God to reveal a suspect’s guilt or innocence.",
                     "children": [
                       {
                         "id": "kt1_2_s3_p2_t1",
                         "tier": 5,
-                        "label": "Last-resort church test asking God",
+                        "label": "Last-resort church test when oaths clashed",
                         "lessonIndex": 1,
                         "stageIndex": 2,
                         "searchTerm": "Trial by Ordeal",
-                        "gloss": "Last-resort church test asking God"
+                        "gloss": "Last-resort church test when oaths clashed"
                       },
                       {
                         "id": "kt1_2_s3_p2_t2",
                         "tier": 5,
-                        "label": "to reveal guilt or innocence",
+                        "label": "Priests asked God to judge guilt cleanly",
                         "lessonIndex": 1,
                         "stageIndex": 2,
                         "searchTerm": "Trial by Ordeal",
-                        "gloss": "to reveal guilt or innocence"
+                        "gloss": "Priests asked God to judge guilt cleanly"
                       }
                     ]
                   },
@@ -642,25 +642,25 @@
                     "lessonIndex": 1,
                     "stageIndex": 2,
                     "searchTerm": "Trial by Hot Iron",
-                    "gloss": "Carrying glowing iron three paces before che; the bandaged hand three days later.",
+                    "gloss": "Carrying glowing iron three paces before checking the bandaged hand three days later.",
                     "children": [
                       {
                         "id": "kt1_2_s3_p3_t1",
                         "tier": 5,
-                        "label": "Carrying glowing iron three paces before che",
+                        "label": "Suspect carried glowing iron three paces",
                         "lessonIndex": 1,
                         "stageIndex": 2,
                         "searchTerm": "Trial by Hot Iron",
-                        "gloss": "Carrying glowing iron three paces before che"
+                        "gloss": "Suspect carried glowing iron three paces"
                       },
                       {
                         "id": "kt1_2_s3_p3_t2",
                         "tier": 5,
-                        "label": "the bandaged hand three days later",
+                        "label": "Cleanly healed burns proved God’s favour",
                         "lessonIndex": 1,
                         "stageIndex": 2,
                         "searchTerm": "Trial by Hot Iron",
-                        "gloss": "the bandaged hand three days later"
+                        "gloss": "Cleanly healed burns proved God’s favour"
                       }
                     ]
                   }
@@ -713,25 +713,25 @@
                     "lessonIndex": 2,
                     "stageIndex": 0,
                     "searchTerm": "William the Conqueror",
-                    "gloss": "Norman king who kept tithings; yet created royal hunting reserves.",
+                    "gloss": "Norman king who kept Saxon tithings while taking court fines for the Crown.",
                     "children": [
                       {
                         "id": "kt2_3_s1_p1_t1",
                         "tier": 5,
-                        "label": "Norman king who kept tithings",
+                        "label": "Kept Saxon tithings and the Hue and Cry",
                         "lessonIndex": 2,
                         "stageIndex": 0,
                         "searchTerm": "William the Conqueror",
-                        "gloss": "Norman king who kept tithings"
+                        "gloss": "Kept Saxon tithings and the Hue and Cry"
                       },
                       {
                         "id": "kt2_3_s1_p1_t2",
                         "tier": 5,
-                        "label": "yet created royal hunting reserves",
+                        "label": "Sent court fines straight to the King",
                         "lessonIndex": 2,
                         "stageIndex": 0,
                         "searchTerm": "William the Conqueror",
-                        "gloss": "yet created royal hunting reserves"
+                        "gloss": "Sent court fines straight to the King"
                       }
                     ]
                   },
@@ -743,25 +743,25 @@
                     "lessonIndex": 2,
                     "stageIndex": 0,
                     "searchTerm": "Forest Laws",
-                    "gloss": "Strict Norman rules banning villagers from; hunting deer or cutting wood.",
+                    "gloss": "Strict Norman rules banning villagers from hunting deer or cutting royal wood.",
                     "children": [
                       {
                         "id": "kt2_3_s1_p2_t1",
                         "tier": 5,
-                        "label": "Strict Norman rules banning villagers from",
+                        "label": "Norman rules guarded deer in royal forests",
                         "lessonIndex": 2,
                         "stageIndex": 0,
                         "searchTerm": "Forest Laws",
-                        "gloss": "Strict Norman rules banning villagers from"
+                        "gloss": "Norman rules guarded deer in royal forests"
                       },
                       {
                         "id": "kt2_3_s1_p2_t2",
                         "tier": 5,
-                        "label": "hunting deer or cutting wood",
+                        "label": "Banned villagers from hunting or cutting wood",
                         "lessonIndex": 2,
                         "stageIndex": 0,
                         "searchTerm": "Forest Laws",
-                        "gloss": "hunting deer or cutting wood"
+                        "gloss": "Banned villagers from hunting or cutting wood"
                       }
                     ]
                   },
@@ -773,25 +773,25 @@
                     "lessonIndex": 2,
                     "stageIndex": 0,
                     "searchTerm": "poaching",
-                    "gloss": "Secretly hunting deer or rabbits; on royal or lordly land.",
+                    "gloss": "Secretly hunting wild deer or cutting wood on royal land without permission.",
                     "children": [
                       {
                         "id": "kt2_3_s1_p3_t1",
                         "tier": 5,
-                        "label": "Secretly hunting deer or rabbits",
+                        "label": "Secretly hunting royal deer without permit",
                         "lessonIndex": 2,
                         "stageIndex": 0,
                         "searchTerm": "poaching",
-                        "gloss": "Secretly hunting deer or rabbits"
+                        "gloss": "Secretly hunting royal deer without permit"
                       },
                       {
                         "id": "kt2_3_s1_p3_t2",
                         "tier": 5,
-                        "label": "on royal or lordly land",
+                        "label": "Robin Hood ballads cheered forest outlaws",
                         "lessonIndex": 2,
                         "stageIndex": 0,
                         "searchTerm": "poaching",
-                        "gloss": "on royal or lordly land"
+                        "gloss": "Robin Hood ballads cheered forest outlaws"
                       }
                     ]
                   }
@@ -815,25 +815,25 @@
                     "lessonIndex": 2,
                     "stageIndex": 1,
                     "searchTerm": "Common Law",
-                    "gloss": "One shared English legal system enforced; by Henry II’s travelling judges.",
+                    "gloss": "One shared English legal system enforced across counties by Henry II’s judges.",
                     "children": [
                       {
                         "id": "kt2_3_s2_p1_t1",
                         "tier": 5,
-                        "label": "One shared English legal system enforced",
+                        "label": "One shared law across the whole kingdom",
                         "lessonIndex": 2,
                         "stageIndex": 1,
                         "searchTerm": "Common Law",
-                        "gloss": "One shared English legal system enforced"
+                        "gloss": "One shared law across the whole kingdom"
                       },
                       {
                         "id": "kt2_3_s2_p1_t2",
                         "tier": 5,
-                        "label": "by Henry II’s travelling judges",
+                        "label": "Henry II sent royal judges round counties",
                         "lessonIndex": 2,
                         "stageIndex": 1,
                         "searchTerm": "Common Law",
-                        "gloss": "by Henry II’s travelling judges"
+                        "gloss": "Henry II sent royal judges round counties"
                       }
                     ]
                   },
@@ -845,25 +845,25 @@
                     "lessonIndex": 2,
                     "stageIndex": 1,
                     "searchTerm": "jury",
-                    "gloss": "Twelve sworn neighbours weighing courtroom; evidence to decide verdicts.",
+                    "gloss": "Twelve local neighbours who weighed courtroom evidence to decide verdicts.",
                     "children": [
                       {
                         "id": "kt2_3_s2_p2_t1",
                         "tier": 5,
-                        "label": "Twelve sworn neighbours weighing courtroom",
+                        "label": "Twelve neighbours judged courtroom evidence",
                         "lessonIndex": 2,
                         "stageIndex": 1,
                         "searchTerm": "jury",
-                        "gloss": "Twelve sworn neighbours weighing courtroom"
+                        "gloss": "Twelve neighbours judged courtroom evidence"
                       },
                       {
                         "id": "kt2_3_s2_p2_t2",
                         "tier": 5,
-                        "label": "evidence to decide verdicts",
+                        "label": "Replaced Trial by Ordeal after 1215",
                         "lessonIndex": 2,
                         "stageIndex": 1,
                         "searchTerm": "jury",
-                        "gloss": "evidence to decide verdicts"
+                        "gloss": "Replaced Trial by Ordeal after 1215"
                       }
                     ]
                   },
@@ -875,25 +875,25 @@
                     "lessonIndex": 2,
                     "stageIndex": 1,
                     "searchTerm": "Magna Carta",
-                    "gloss": "1215 charter sealed by King; John promising lawful trials.",
+                    "gloss": "1215 charter sealed by King John promising no free person faced unlawful prison.",
                     "children": [
                       {
                         "id": "kt2_3_s2_p3_t1",
                         "tier": 5,
-                        "label": "1215 charter sealed by King",
+                        "label": "1215 charter sealed by King John at Runnymede",
                         "lessonIndex": 2,
                         "stageIndex": 1,
                         "searchTerm": "Magna Carta",
-                        "gloss": "1215 charter sealed by King"
+                        "gloss": "1215 charter sealed by King John at Runnymede"
                       },
                       {
                         "id": "kt2_3_s2_p3_t2",
                         "tier": 5,
-                        "label": "John promising lawful trials",
+                        "label": "Promised free people lawful jury trials",
                         "lessonIndex": 2,
                         "stageIndex": 1,
                         "searchTerm": "Magna Carta",
-                        "gloss": "John promising lawful trials"
+                        "gloss": "Promised free people lawful jury trials"
                       }
                     ]
                   }
@@ -917,25 +917,25 @@
                     "lessonIndex": 2,
                     "stageIndex": 2,
                     "searchTerm": "Durham Cathedral",
-                    "gloss": "Northern cathedral famous for its; twelfth-century bronze lion Sanctuary Knocke.",
+                    "gloss": "Northern cathedral famous for its twelfth-century bronze lion Sanctuary Knocker.",
                     "children": [
                       {
                         "id": "kt2_3_s3_p1_t1",
                         "tier": 5,
-                        "label": "Northern cathedral famous for its",
+                        "label": "Northern cathedral with a bronze knocker",
                         "lessonIndex": 2,
                         "stageIndex": 2,
                         "searchTerm": "Durham Cathedral",
-                        "gloss": "Northern cathedral famous for its"
+                        "gloss": "Northern cathedral with a bronze knocker"
                       },
                       {
                         "id": "kt2_3_s3_p1_t2",
                         "tier": 5,
-                        "label": "twelfth-century bronze lion Sanctuary Knocke",
+                        "label": "Fugitives gripped the ring to claim safety",
                         "lessonIndex": 2,
                         "stageIndex": 2,
                         "searchTerm": "Durham Cathedral",
-                        "gloss": "twelfth-century bronze lion Sanctuary Knocke"
+                        "gloss": "Fugitives gripped the ring to claim safety"
                       }
                     ]
                   },
@@ -947,25 +947,25 @@
                     "lessonIndex": 2,
                     "stageIndex": 2,
                     "searchTerm": "sanctuary",
-                    "gloss": "Safe Church shelter lasting up to; forty days before trial or exile.",
+                    "gloss": "Safe Church shelter lasting up to forty days before a fugitive faced trial or exile.",
                     "children": [
                       {
                         "id": "kt2_3_s3_p2_t1",
                         "tier": 5,
-                        "label": "Safe Church shelter lasting up to",
+                        "label": "Gave 37 to 40 days’ safety from the sheriff",
                         "lessonIndex": 2,
                         "stageIndex": 2,
                         "searchTerm": "sanctuary",
-                        "gloss": "Safe Church shelter lasting up to"
+                        "gloss": "Gave 37 to 40 days’ safety from the sheriff"
                       },
                       {
                         "id": "kt2_3_s3_p2_t2",
                         "tier": 5,
-                        "label": "forty days before trial or exile",
+                        "label": "Fugitives then faced trial or lifelong exile",
                         "lessonIndex": 2,
                         "stageIndex": 2,
                         "searchTerm": "sanctuary",
-                        "gloss": "forty days before trial or exile"
+                        "gloss": "Fugitives then faced trial or lifelong exile"
                       }
                     ]
                   },
@@ -977,25 +977,25 @@
                     "lessonIndex": 2,
                     "stageIndex": 2,
                     "searchTerm": "pillory",
-                    "gloss": "Upright wooden frame locking a; dishonest trader’s head and wrists.",
+                    "gloss": "Upright wooden frame locking a dishonest trader’s head and wrists in public.",
                     "children": [
                       {
                         "id": "kt2_3_s3_p3_t1",
                         "tier": 5,
-                        "label": "Upright wooden frame locking a",
+                        "label": "Wooden frame locked head and wrists upright",
                         "lessonIndex": 2,
                         "stageIndex": 2,
                         "searchTerm": "pillory",
-                        "gloss": "Upright wooden frame locking a"
+                        "gloss": "Wooden frame locked head and wrists upright"
                       },
                       {
                         "id": "kt2_3_s3_p3_t2",
                         "tier": 5,
-                        "label": "dishonest trader’s head and wrists",
+                        "label": "Publicly shamed bakers selling light loaves",
                         "lessonIndex": 2,
                         "stageIndex": 2,
                         "searchTerm": "pillory",
-                        "gloss": "dishonest trader’s head and wrists"
+                        "gloss": "Publicly shamed bakers selling light loaves"
                       }
                     ]
                   }
@@ -1033,25 +1033,25 @@
                     "lessonIndex": 3,
                     "stageIndex": 0,
                     "searchTerm": "vagrants",
-                    "gloss": "Homeless jobless people wandering; from parish to parish.",
+                    "gloss": "Homeless jobless people who wandered from parish to parish seeking food or work.",
                     "children": [
                       {
                         "id": "kt2_4_s1_p1_t1",
                         "tier": 5,
-                        "label": "Homeless jobless people wandering",
+                        "label": "Jobless people wandered between Tudor towns",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "vagrants",
-                        "gloss": "Homeless jobless people wandering"
+                        "gloss": "Jobless people wandered between Tudor towns"
                       },
                       {
                         "id": "kt2_4_s1_p1_t2",
                         "tier": 5,
-                        "label": "from parish to parish",
+                        "label": "Tudor towns feared homeless strangers",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "vagrants",
-                        "gloss": "from parish to parish"
+                        "gloss": "Tudor towns feared homeless strangers"
                       }
                     ]
                   },
@@ -1063,25 +1063,25 @@
                     "lessonIndex": 3,
                     "stageIndex": 0,
                     "searchTerm": "1601 Poor Law",
-                    "gloss": "Elizabethan Act aiding elderly locals; while punishing able-bodied beggars.",
+                    "gloss": "Elizabethan law giving parish help to sick locals while punishing able beggars.",
                     "children": [
                       {
                         "id": "kt2_4_s1_p2_t1",
                         "tier": 5,
-                        "label": "Elizabethan Act aiding elderly locals",
+                        "label": "1601 law split the poor into two groups",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "1601 Poor Law",
-                        "gloss": "Elizabethan Act aiding elderly locals"
+                        "gloss": "1601 law split the poor into two groups"
                       },
                       {
                         "id": "kt2_4_s1_p2_t2",
                         "tier": 5,
-                        "label": "while punishing able-bodied beggars",
+                        "label": "Elderly and sick locals got parish support",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "1601 Poor Law",
-                        "gloss": "while punishing able-bodied beggars"
+                        "gloss": "Elderly and sick locals got parish support"
                       }
                     ]
                   },
@@ -1093,25 +1093,25 @@
                     "lessonIndex": 3,
                     "stageIndex": 0,
                     "searchTerm": "sturdy beggars",
-                    "gloss": "Tudor label for healthy jobless; people whipped behind carts.",
+                    "gloss": "Tudor label for healthy jobless people whipped behind carts or sent to Bridewells.",
                     "children": [
                       {
                         "id": "kt2_4_s1_p3_t1",
                         "tier": 5,
-                        "label": "Tudor label for healthy jobless",
+                        "label": "Healthy jobless people faced harsh whipping",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "sturdy beggars",
-                        "gloss": "Tudor label for healthy jobless"
+                        "gloss": "Healthy jobless people faced harsh whipping"
                       },
                       {
                         "id": "kt2_4_s1_p3_t2",
                         "tier": 5,
-                        "label": "people whipped behind carts",
+                        "label": "Others worked inside Bridewell workhouses",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "sturdy beggars",
-                        "gloss": "people whipped behind carts"
+                        "gloss": "Others worked inside Bridewell workhouses"
                       }
                     ]
                   }
@@ -1135,25 +1135,25 @@
                     "lessonIndex": 3,
                     "stageIndex": 1,
                     "searchTerm": "High Treason",
-                    "gloss": "Plotting to kill the; monarch or destroy Parliament.",
+                    "gloss": "Serious crime of plotting to kill the monarch or destroy Parliament.",
                     "children": [
                       {
                         "id": "kt2_4_s2_p1_t1",
                         "tier": 5,
-                        "label": "Plotting to kill the",
+                        "label": "Plotting to kill the monarch or government",
                         "lessonIndex": 3,
                         "stageIndex": 1,
                         "searchTerm": "High Treason",
-                        "gloss": "Plotting to kill the"
+                        "gloss": "Plotting to kill the monarch or government"
                       },
                       {
                         "id": "kt2_4_s2_p1_t2",
                         "tier": 5,
-                        "label": "monarch or destroy Parliament",
+                        "label": "Punished brutally to deter future rebels",
                         "lessonIndex": 3,
                         "stageIndex": 1,
                         "searchTerm": "High Treason",
-                        "gloss": "monarch or destroy Parliament"
+                        "gloss": "Punished brutally to deter future rebels"
                       }
                     ]
                   },
@@ -1165,25 +1165,25 @@
                     "lessonIndex": 3,
                     "stageIndex": 1,
                     "searchTerm": "Monteagle Letter",
-                    "gloss": "Unsigned warning note that tipped off King; James I before 5 November 1605.",
+                    "gloss": "Unsigned warning note that alerted King James I before 5 November 1605.",
                     "children": [
                       {
                         "id": "kt2_4_s2_p2_t1",
                         "tier": 5,
-                        "label": "Unsigned warning note that tipped off King",
+                        "label": "Unsigned note warned of a Parliament blast",
                         "lessonIndex": 3,
                         "stageIndex": 1,
                         "searchTerm": "Monteagle Letter",
-                        "gloss": "Unsigned warning note that tipped off King"
+                        "gloss": "Unsigned note warned of a Parliament blast"
                       },
                       {
                         "id": "kt2_4_s2_p2_t2",
                         "tier": 5,
-                        "label": "James I before 5 November 1605",
+                        "label": "Alerted King James I before 5 November 1605",
                         "lessonIndex": 3,
                         "stageIndex": 1,
                         "searchTerm": "Monteagle Letter",
-                        "gloss": "James I before 5 November 1605"
+                        "gloss": "Alerted King James I before 5 November 1605"
                       }
                     ]
                   },
@@ -1195,25 +1195,25 @@
                     "lessonIndex": 3,
                     "stageIndex": 1,
                     "searchTerm": "dark lantern",
-                    "gloss": "Shuttered iron candle holder seized with; Guy Fawkes beside 36 barrels.",
+                    "gloss": "Shuttered iron candle holder seized with Guy Fawkes beside 36 gunpowder barrels.",
                     "children": [
                       {
                         "id": "kt2_4_s2_p3_t1",
                         "tier": 5,
-                        "label": "Shuttered iron candle holder seized with",
+                        "label": "Shuttered lantern seized with Guy Fawkes",
                         "lessonIndex": 3,
                         "stageIndex": 1,
                         "searchTerm": "dark lantern",
-                        "gloss": "Shuttered iron candle holder seized with"
+                        "gloss": "Shuttered lantern seized with Guy Fawkes"
                       },
                       {
                         "id": "kt2_4_s2_p3_t2",
                         "tier": 5,
-                        "label": "Guy Fawkes beside 36 barrels",
+                        "label": "Fawkes guarded 36 barrels under Parliament",
                         "lessonIndex": 3,
                         "stageIndex": 1,
                         "searchTerm": "dark lantern",
-                        "gloss": "Guy Fawkes beside 36 barrels"
+                        "gloss": "Fawkes guarded 36 barrels under Parliament"
                       }
                     ]
                   }
@@ -1237,25 +1237,25 @@
                     "lessonIndex": 3,
                     "stageIndex": 2,
                     "searchTerm": "superstition",
-                    "gloss": "Blaming bad harvests or illness on; magic instead of natural causes.",
+                    "gloss": "Blaming bad harvests, storms, or illness on magic instead of natural causes.",
                     "children": [
                       {
                         "id": "kt2_4_s3_p1_t1",
                         "tier": 5,
-                        "label": "Blaming bad harvests or illness on",
+                        "label": "People blamed bad harvests on evil magic",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "superstition",
-                        "gloss": "Blaming bad harvests or illness on"
+                        "gloss": "People blamed bad harvests on evil magic"
                       },
                       {
                         "id": "kt2_4_s3_p1_t2",
                         "tier": 5,
-                        "label": "magic instead of natural causes",
+                        "label": "Civil War fear sparked deadly witch panics",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "superstition",
-                        "gloss": "magic instead of natural causes"
+                        "gloss": "Civil War fear sparked deadly witch panics"
                       }
                     ]
                   },
@@ -1267,25 +1267,25 @@
                     "lessonIndex": 3,
                     "stageIndex": 2,
                     "searchTerm": "Matthew Hopkins",
-                    "gloss": "East Anglian Witchfinder General who; charged towns fees in 1645–1647.",
+                    "gloss": "East Anglian Witchfinder General who charged towns fees for trials in 1645–1647.",
                     "children": [
                       {
                         "id": "kt2_4_s3_p2_t1",
                         "tier": 5,
-                        "label": "East Anglian Witchfinder General who",
+                        "label": "Witchfinder General hunted across East Anglia",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "Matthew Hopkins",
-                        "gloss": "East Anglian Witchfinder General who"
+                        "gloss": "Witchfinder General hunted across East Anglia"
                       },
                       {
                         "id": "kt2_4_s3_p2_t2",
                         "tier": 5,
-                        "label": "charged towns fees in 1645–1647",
+                        "label": "Charged towns fees and forced confessions",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "Matthew Hopkins",
-                        "gloss": "charged towns fees in 1645–1647"
+                        "gloss": "Charged towns fees and forced confessions"
                       }
                     ]
                   },
@@ -1297,25 +1297,25 @@
                     "lessonIndex": 3,
                     "stageIndex": 2,
                     "searchTerm": "Royal Society",
-                    "gloss": "Scientific group founded in 1660; encouraging rational proof over magic.",
+                    "gloss": "Scientific group founded in 1660 that encouraged real proof instead of magic.",
                     "children": [
                       {
                         "id": "kt2_4_s3_p3_t1",
                         "tier": 5,
-                        "label": "Scientific group founded in 1660",
+                        "label": "Science society founded in London in 1660",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "Royal Society",
-                        "gloss": "Scientific group founded in 1660"
+                        "gloss": "Science society founded in London in 1660"
                       },
                       {
                         "id": "kt2_4_s3_p3_t2",
                         "tier": 5,
-                        "label": "encouraging rational proof over magic",
+                        "label": "Judges demanded proof, ending trials in 1736",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "Royal Society",
-                        "gloss": "encouraging rational proof over magic"
+                        "gloss": "Judges demanded proof, ending trials in 1736"
                       }
                     ]
                   }
@@ -1368,25 +1368,25 @@
                     "lessonIndex": 4,
                     "stageIndex": 0,
                     "searchTerm": "import taxes",
-                    "gloss": "Heavy customs duties making legal; tea, silk, and brandy expensive.",
+                    "gloss": "Heavy customs duties that made legal tea, silk, and brandy very expensive.",
                     "children": [
                       {
                         "id": "kt3_5_s1_p1_t1",
                         "tier": 5,
-                        "label": "Heavy customs duties making legal",
+                        "label": "High taxes made legal tea and silk costly",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "import taxes",
-                        "gloss": "Heavy customs duties making legal"
+                        "gloss": "High taxes made legal tea and silk costly"
                       },
                       {
                         "id": "kt3_5_s1_p1_t2",
                         "tier": 5,
-                        "label": "tea, silk, and brandy expensive",
+                        "label": "Many Britons wanted cheaper untaxed goods",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "import taxes",
-                        "gloss": "tea, silk, and brandy expensive"
+                        "gloss": "Many Britons wanted cheaper untaxed goods"
                       }
                     ]
                   },
@@ -1398,25 +1398,25 @@
                     "lessonIndex": 4,
                     "stageIndex": 0,
                     "searchTerm": "smuggling",
-                    "gloss": "Secretly landing untaxed barrels onto; dark coves at night.",
+                    "gloss": "Secretly landing untaxed tea and brandy onto dark coastal coves at night.",
                     "children": [
                       {
                         "id": "kt3_5_s1_p2_t1",
                         "tier": 5,
-                        "label": "Secretly landing untaxed barrels onto",
+                        "label": "Gangs rowed untaxed goods onto dark coves",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "smuggling",
-                        "gloss": "Secretly landing untaxed barrels onto"
+                        "gloss": "Gangs rowed untaxed goods onto dark coves"
                       },
                       {
                         "id": "kt3_5_s1_p2_t2",
                         "tier": 5,
-                        "label": "dark coves at night",
+                        "label": "Villagers cheered it as a \"social crime\"",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "smuggling",
-                        "gloss": "dark coves at night"
+                        "gloss": "Villagers cheered it as a \"social crime\""
                       }
                     ]
                   },
@@ -1428,25 +1428,25 @@
                     "lessonIndex": 4,
                     "stageIndex": 0,
                     "searchTerm": "highwaymen",
-                    "gloss": "Mounted pistol robbers like Dick; Turpin holding up lonely coaches.",
+                    "gloss": "Mounted pistol robbers like Dick Turpin who held up lonely stagecoaches.",
                     "children": [
                       {
                         "id": "kt3_5_s1_p3_t1",
                         "tier": 5,
-                        "label": "Mounted pistol robbers like Dick",
+                        "label": "Masked riders robbed coaches on lonely roads",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "highwaymen",
-                        "gloss": "Mounted pistol robbers like Dick"
+                        "gloss": "Masked riders robbed coaches on lonely roads"
                       },
                       {
                         "id": "kt3_5_s1_p3_t2",
                         "tier": 5,
-                        "label": "Turpin holding up lonely coaches",
+                        "label": "Dick Turpin was hanged for robbery in 1739",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "highwaymen",
-                        "gloss": "Turpin holding up lonely coaches"
+                        "gloss": "Dick Turpin was hanged for robbery in 1739"
                       }
                     ]
                   }
@@ -1470,25 +1470,25 @@
                     "lessonIndex": 4,
                     "stageIndex": 1,
                     "searchTerm": "Bloody Code",
-                    "gloss": "Over 220 Georgian laws punishing; even small thefts with death.",
+                    "gloss": "Over 220 Georgian laws that punished even small thefts with the death penalty.",
                     "children": [
                       {
                         "id": "kt3_5_s2_p1_t1",
                         "tier": 5,
-                        "label": "Over 220 Georgian laws punishing",
+                        "label": "Over 220 crimes carried death by 1810",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "Bloody Code",
-                        "gloss": "Over 220 Georgian laws punishing"
+                        "gloss": "Over 220 crimes carried death by 1810"
                       },
                       {
                         "id": "kt3_5_s2_p1_t2",
                         "tier": 5,
-                        "label": "even small thefts with death",
+                        "label": "MPs used harsh laws instead of funding police",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "Bloody Code",
-                        "gloss": "even small thefts with death"
+                        "gloss": "MPs used harsh laws instead of funding police"
                       }
                     ]
                   },
@@ -1500,25 +1500,25 @@
                     "lessonIndex": 4,
                     "stageIndex": 1,
                     "searchTerm": "five shillings",
-                    "gloss": "Shop theft amount that carried; the death penalty by 1810.",
+                    "gloss": "Small shop theft value that carried the death penalty under Georgian law.",
                     "children": [
                       {
                         "id": "kt3_5_s2_p2_t1",
                         "tier": 5,
-                        "label": "Shop theft amount that carried",
+                        "label": "Stealing five shillings meant death by 1810",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "five shillings",
-                        "gloss": "Shop theft amount that carried"
+                        "gloss": "Stealing five shillings meant death by 1810"
                       },
                       {
                         "id": "kt3_5_s2_p2_t2",
                         "tier": 5,
-                        "label": "the death penalty by 1810",
+                        "label": "Public hangings failed to stop pickpockets",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "five shillings",
-                        "gloss": "the death penalty by 1810"
+                        "gloss": "Public hangings failed to stop pickpockets"
                       }
                     ]
                   },
@@ -1530,25 +1530,25 @@
                     "lessonIndex": 4,
                     "stageIndex": 1,
                     "searchTerm": "twelve-person juries",
-                    "gloss": "Ordinary jurors who undervalued stolen; goods to spare petty thieves.",
+                    "gloss": "Ordinary jurors who undervalued stolen goods or acquitted petty thieves to spare lives.",
                     "children": [
                       {
                         "id": "kt3_5_s2_p3_t1",
                         "tier": 5,
-                        "label": "Ordinary jurors who undervalued stolen",
+                        "label": "Kind juries refused to hang petty thieves",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "twelve-person juries",
-                        "gloss": "Ordinary jurors who undervalued stolen"
+                        "gloss": "Kind juries refused to hang petty thieves"
                       },
                       {
                         "id": "kt3_5_s2_p3_t2",
                         "tier": 5,
-                        "label": "goods to spare petty thieves",
+                        "label": "Valued stolen items under five shillings",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "twelve-person juries",
-                        "gloss": "goods to spare petty thieves"
+                        "gloss": "Valued stolen items under five shillings"
                       }
                     ]
                   }
@@ -1572,25 +1572,25 @@
                     "lessonIndex": 4,
                     "stageIndex": 2,
                     "searchTerm": "transportation",
-                    "gloss": "Shipping over 160,000 British convicts to; Australia between 1787 and 1868.",
+                    "gloss": "Shipping over 160,000 British convicts to Australia between 1787 and 1868.",
                     "children": [
                       {
                         "id": "kt3_5_s3_p1_t1",
                         "tier": 5,
-                        "label": "Shipping over 160,000 British convicts to",
+                        "label": "Over 160,000 convicts sailed to Australia",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "transportation",
-                        "gloss": "Shipping over 160,000 British convicts to"
+                        "gloss": "Over 160,000 convicts sailed to Australia"
                       },
                       {
                         "id": "kt3_5_s3_p1_t2",
                         "tier": 5,
-                        "label": "Australia between 1787 and 1868",
+                        "label": "Prisoners cleared land and built roads",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "transportation",
-                        "gloss": "Australia between 1787 and 1868"
+                        "gloss": "Prisoners cleared land and built roads"
                       }
                     ]
                   },
@@ -1602,25 +1602,25 @@
                     "lessonIndex": 4,
                     "stageIndex": 2,
                     "searchTerm": "Elizabeth Fry",
-                    "gloss": "Quaker reformer who started schooling; and sewing inside Newgate Prison.",
+                    "gloss": "Quaker reformer who started schooling and sewing classes inside Newgate Prison.",
                     "children": [
                       {
                         "id": "kt3_5_s3_p2_t1",
                         "tier": 5,
-                        "label": "Quaker reformer who started schooling",
+                        "label": "Quaker reformer visited Newgate in 1813",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "Elizabeth Fry",
-                        "gloss": "Quaker reformer who started schooling"
+                        "gloss": "Quaker reformer visited Newgate in 1813"
                       },
                       {
                         "id": "kt3_5_s3_p2_t2",
                         "tier": 5,
-                        "label": "and sewing inside Newgate Prison",
+                        "label": "Opened a children’s school and sewing work",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "Elizabeth Fry",
-                        "gloss": "and sewing inside Newgate Prison"
+                        "gloss": "Opened a children’s school and sewing work"
                       }
                     ]
                   },
@@ -1632,25 +1632,25 @@
                     "lessonIndex": 4,
                     "stageIndex": 2,
                     "searchTerm": "rehabilitation",
-                    "gloss": "Helping prisoners reform through clean; wards, reading, and work skills.",
+                    "gloss": "Helping prisoners reform through clean wards, reading, and practical work skills.",
                     "children": [
                       {
                         "id": "kt3_5_s3_p3_t1",
                         "tier": 5,
-                        "label": "Helping prisoners reform through clean",
+                        "label": "Clean wards and skills helped inmates reform",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "rehabilitation",
-                        "gloss": "Helping prisoners reform through clean"
+                        "gloss": "Clean wards and skills helped inmates reform"
                       },
                       {
                         "id": "kt3_5_s3_p3_t2",
                         "tier": 5,
-                        "label": "wards, reading, and work skills",
+                        "label": "Fry’s success inspired the 1823 Gaols Act",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "rehabilitation",
-                        "gloss": "wards, reading, and work skills"
+                        "gloss": "Fry’s success inspired the 1823 Gaols Act"
                       }
                     ]
                   }
@@ -1688,25 +1688,25 @@
                     "lessonIndex": 5,
                     "stageIndex": 0,
                     "searchTerm": "Sir Robert Peel",
-                    "gloss": "Home Secretary who founded London’s; Metropolitan Police in 1829.",
+                    "gloss": "Home Secretary who founded London’s paid Metropolitan Police force in 1829.",
                     "children": [
                       {
                         "id": "kt3_6_s1_p1_t1",
                         "tier": 5,
-                        "label": "Home Secretary who founded London’s",
+                        "label": "Home Secretary cut 180 hanging laws",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "Sir Robert Peel",
-                        "gloss": "Home Secretary who founded London’s"
+                        "gloss": "Home Secretary cut 180 hanging laws"
                       },
                       {
                         "id": "kt3_6_s1_p1_t2",
                         "tier": 5,
-                        "label": "Metropolitan Police in 1829",
+                        "label": "Founded London’s paid police force in 1829",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "Sir Robert Peel",
-                        "gloss": "Metropolitan Police in 1829"
+                        "gloss": "Founded London’s paid police force in 1829"
                       }
                     ]
                   },
@@ -1718,25 +1718,25 @@
                     "lessonIndex": 5,
                     "stageIndex": 0,
                     "searchTerm": "Bobbies",
-                    "gloss": "Friendly nickname for uniformed police weari; blue coats and top hats.",
+                    "gloss": "Friendly nickname for London’s uniformed police wearing blue coats and top hats.",
                     "children": [
                       {
                         "id": "kt3_6_s1_p2_t1",
                         "tier": 5,
-                        "label": "Friendly nickname for uniformed police weari",
+                        "label": "First 1,000 officers walked street beats",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "Bobbies",
-                        "gloss": "Friendly nickname for uniformed police weari"
+                        "gloss": "First 1,000 officers walked street beats"
                       },
                       {
                         "id": "kt3_6_s1_p2_t2",
                         "tier": 5,
-                        "label": "blue coats and top hats",
+                        "label": "Wore civilian blue coats and tall top hats",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "Bobbies",
-                        "gloss": "blue coats and top hats"
+                        "gloss": "Wore civilian blue coats and tall top hats"
                       }
                     ]
                   },
@@ -1748,25 +1748,25 @@
                     "lessonIndex": 5,
                     "stageIndex": 0,
                     "searchTerm": "policing by consent",
-                    "gloss": "Keeping peace with public trust and; wooden truncheons rather than guns.",
+                    "gloss": "Keeping peace through public trust and wooden truncheons rather than guns.",
                     "children": [
                       {
                         "id": "kt3_6_s1_p3_t1",
                         "tier": 5,
-                        "label": "Keeping peace with public trust and",
+                        "label": "Built public trust to prevent street crime",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "policing by consent",
-                        "gloss": "Keeping peace with public trust and"
+                        "gloss": "Built public trust to prevent street crime"
                       },
                       {
                         "id": "kt3_6_s1_p3_t2",
                         "tier": 5,
-                        "label": "wooden truncheons rather than guns",
+                        "label": "Carried only a wooden truncheon and rattle",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "policing by consent",
-                        "gloss": "wooden truncheons rather than guns"
+                        "gloss": "Carried only a wooden truncheon and rattle"
                       }
                     ]
                   }
@@ -1790,25 +1790,25 @@
                     "lessonIndex": 5,
                     "stageIndex": 1,
                     "searchTerm": "Pentonville Prison",
-                    "gloss": "1842 London prison built for; solitary cells and hard labour.",
+                    "gloss": "1842 London prison built for solitary cells and hard treadwheel labour.",
                     "children": [
                       {
                         "id": "kt3_6_s2_p1_t1",
                         "tier": 5,
-                        "label": "1842 London prison built for",
+                        "label": "Model London prison opened in 1842",
                         "lessonIndex": 5,
                         "stageIndex": 1,
                         "searchTerm": "Pentonville Prison",
-                        "gloss": "1842 London prison built for"
+                        "gloss": "Model London prison opened in 1842"
                       },
                       {
                         "id": "kt3_6_s2_p1_t2",
                         "tier": 5,
-                        "label": "solitary cells and hard labour",
+                        "label": "Forced inmates onto the heavy treadwheel",
                         "lessonIndex": 5,
                         "stageIndex": 1,
                         "searchTerm": "Pentonville Prison",
-                        "gloss": "solitary cells and hard labour"
+                        "gloss": "Forced inmates onto the heavy treadwheel"
                       }
                     ]
                   },
@@ -1820,25 +1820,25 @@
                     "lessonIndex": 5,
                     "stageIndex": 1,
                     "searchTerm": "Separate System",
-                    "gloss": "Strict Victorian regime keeping; inmates silent and isolated.",
+                    "gloss": "Strict Victorian prison regime that kept inmates silent and isolated in cells.",
                     "children": [
                       {
                         "id": "kt3_6_s2_p2_t1",
                         "tier": 5,
-                        "label": "Strict Victorian regime keeping",
+                        "label": "Kept prisoners completely silent and alone",
                         "lessonIndex": 5,
                         "stageIndex": 1,
                         "searchTerm": "Separate System",
-                        "gloss": "Strict Victorian regime keeping"
+                        "gloss": "Kept prisoners completely silent and alone"
                       },
                       {
                         "id": "kt3_6_s2_p2_t2",
                         "tier": 5,
-                        "label": "inmates silent and isolated",
+                        "label": "Aimed to make inmates reflect on crimes",
                         "lessonIndex": 5,
                         "stageIndex": 1,
                         "searchTerm": "Separate System",
-                        "gloss": "inmates silent and isolated"
+                        "gloss": "Aimed to make inmates reflect on crimes"
                       }
                     ]
                   },
@@ -1850,25 +1850,25 @@
                     "lessonIndex": 5,
                     "stageIndex": 1,
                     "searchTerm": "1965",
-                    "gloss": "Year Parliament abolished the death; penalty for murder in Britain.",
+                    "gloss": "Year Parliament abolished the death penalty for murder across Britain.",
                     "children": [
                       {
                         "id": "kt3_6_s2_p3_t1",
                         "tier": 5,
-                        "label": "Year Parliament abolished the death",
+                        "label": "Public hanging ended across Britain in 1868",
                         "lessonIndex": 5,
                         "stageIndex": 1,
                         "searchTerm": "1965",
-                        "gloss": "Year Parliament abolished the death"
+                        "gloss": "Public hanging ended across Britain in 1868"
                       },
                       {
                         "id": "kt3_6_s2_p3_t2",
                         "tier": 5,
-                        "label": "penalty for murder in Britain",
+                        "label": "Parliament ended murder executions in 1965",
                         "lessonIndex": 5,
                         "stageIndex": 1,
                         "searchTerm": "1965",
-                        "gloss": "penalty for murder in Britain"
+                        "gloss": "Parliament ended murder executions in 1965"
                       }
                     ]
                   }
@@ -1892,25 +1892,25 @@
                     "lessonIndex": 5,
                     "stageIndex": 2,
                     "searchTerm": "Fingerprint Bureau",
-                    "gloss": "Opened at Scotland Yard in 1901; to match unique fingertip ridges.",
+                    "gloss": "Detective office opened at Scotland Yard in 1901 to match unique fingertip ridges.",
                     "children": [
                       {
                         "id": "kt3_6_s3_p1_t1",
                         "tier": 5,
-                        "label": "Opened at Scotland Yard in 1901",
+                        "label": "Scotland Yard opened the bureau in 1901",
                         "lessonIndex": 5,
                         "stageIndex": 2,
                         "searchTerm": "Fingerprint Bureau",
-                        "gloss": "Opened at Scotland Yard in 1901"
+                        "gloss": "Scotland Yard opened the bureau in 1901"
                       },
                       {
                         "id": "kt3_6_s3_p1_t2",
                         "tier": 5,
-                        "label": "to match unique fingertip ridges",
+                        "label": "Matched suspects using unique fingertips",
                         "lessonIndex": 5,
                         "stageIndex": 2,
                         "searchTerm": "Fingerprint Bureau",
-                        "gloss": "to match unique fingertip ridges"
+                        "gloss": "Matched suspects using unique fingertips"
                       }
                     ]
                   },
@@ -1922,25 +1922,25 @@
                     "lessonIndex": 5,
                     "stageIndex": 2,
                     "searchTerm": "Sir Alec Jeffreys",
-                    "gloss": "Leicester University scientist who discovere; genetic DNA profiling in 1984.",
+                    "gloss": "Leicester University scientist who discovered genetic DNA profiling in 1984.",
                     "children": [
                       {
                         "id": "kt3_6_s3_p2_t1",
                         "tier": 5,
-                        "label": "Leicester University scientist who discovere",
+                        "label": "Leicester professor invented DNA tests (1984)",
                         "lessonIndex": 5,
                         "stageIndex": 2,
                         "searchTerm": "Sir Alec Jeffreys",
-                        "gloss": "Leicester University scientist who discovere"
+                        "gloss": "Leicester professor invented DNA tests (1984)"
                       },
                       {
                         "id": "kt3_6_s3_p2_t2",
                         "tier": 5,
-                        "label": "genetic DNA profiling in 1984",
+                        "label": "Cleared an innocent teen and caught culprit",
                         "lessonIndex": 5,
                         "stageIndex": 2,
                         "searchTerm": "Sir Alec Jeffreys",
-                        "gloss": "genetic DNA profiling in 1984"
+                        "gloss": "Cleared an innocent teen and caught culprit"
                       }
                     ]
                   },
@@ -1952,25 +1952,25 @@
                     "lessonIndex": 5,
                     "stageIndex": 2,
                     "searchTerm": "DNA profiling",
-                    "gloss": "Forensic test identifying guilty offenders; and clearing innocent suspects.",
+                    "gloss": "Forensic science test that identifies guilty offenders and clears innocent suspects.",
                     "children": [
                       {
                         "id": "kt3_6_s3_p3_t1",
                         "tier": 5,
-                        "label": "Forensic test identifying guilty offenders",
+                        "label": "Scientific proof catches real offenders",
                         "lessonIndex": 5,
                         "stageIndex": 2,
                         "searchTerm": "DNA profiling",
-                        "gloss": "Forensic test identifying guilty offenders"
+                        "gloss": "Scientific proof catches real offenders"
                       },
                       {
                         "id": "kt3_6_s3_p3_t2",
                         "tier": 5,
-                        "label": "and clearing innocent suspects",
+                        "label": "Forensics and cyber teams guard communities",
                         "lessonIndex": 5,
                         "stageIndex": 2,
                         "searchTerm": "DNA profiling",
-                        "gloss": "and clearing innocent suspects"
+                        "gloss": "Forensics and cyber teams guard communities"
                       }
                     ]
                   }

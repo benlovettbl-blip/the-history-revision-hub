@@ -58,25 +58,25 @@
                     "lessonIndex": 0,
                     "stageIndex": 0,
                     "searchTerm": "rainforest",
-                    "gloss": "Lush tropical woodland in southern Nigeria; supplying yams and palm oil.",
+                    "gloss": "Lush tropical woodland in southern Nigeria supplying yams, plantains, and palm oil.",
                     "children": [
                       {
                         "id": "kt1_1_s1_p1_t1",
                         "tier": 5,
-                        "label": "Lush tropical woodland in southern Nigeria",
+                        "label": "Edo lay in southern Nigeria’s rainforest",
                         "lessonIndex": 0,
                         "stageIndex": 0,
                         "searchTerm": "rainforest",
-                        "gloss": "Lush tropical woodland in southern Nigeria"
+                        "gloss": "Edo lay in southern Nigeria’s rainforest"
                       },
                       {
                         "id": "kt1_1_s1_p1_t2",
                         "tier": 5,
-                        "label": "supplying yams and palm oil",
+                        "label": "Families grew white yams and red palm oil",
                         "lessonIndex": 0,
                         "stageIndex": 0,
                         "searchTerm": "rainforest",
-                        "gloss": "supplying yams and palm oil"
+                        "gloss": "Families grew white yams and red palm oil"
                       }
                     ]
                   },
@@ -88,25 +88,25 @@
                     "lessonIndex": 0,
                     "stageIndex": 0,
                     "searchTerm": "Ogiso",
-                    "gloss": "Early rulers of Benin who united; forest villages and settled disputes.",
+                    "gloss": "Early rulers of Benin who united forest villages and settled disputes fairly.",
                     "children": [
                       {
                         "id": "kt1_1_s1_p2_t1",
                         "tier": 5,
-                        "label": "Early rulers of Benin who united",
+                        "label": "Thirty-one early kings and queens ruled Edo",
                         "lessonIndex": 0,
                         "stageIndex": 0,
                         "searchTerm": "Ogiso",
-                        "gloss": "Early rulers of Benin who united"
+                        "gloss": "Thirty-one early kings and queens ruled Edo"
                       },
                       {
                         "id": "kt1_1_s1_p2_t2",
                         "tier": 5,
-                        "label": "forest villages and settled disputes",
+                        "label": "United forest villages and settled disputes",
                         "lessonIndex": 0,
                         "stageIndex": 0,
                         "searchTerm": "Ogiso",
-                        "gloss": "forest villages and settled disputes"
+                        "gloss": "United forest villages and settled disputes"
                       }
                     ]
                   },
@@ -118,25 +118,25 @@
                     "lessonIndex": 0,
                     "stageIndex": 0,
                     "searchTerm": "Kings of the Sky",
-                    "gloss": "English meaning of the; sacred royal title Ogiso.",
+                    "gloss": "English meaning of the sacred early royal title Ogiso.",
                     "children": [
                       {
                         "id": "kt1_1_s1_p3_t1",
                         "tier": 5,
-                        "label": "English meaning of the",
+                        "label": "Sacred English meaning of the title Ogiso",
                         "lessonIndex": 0,
                         "stageIndex": 0,
                         "searchTerm": "Kings of the Sky",
-                        "gloss": "English meaning of the"
+                        "gloss": "Sacred English meaning of the title Ogiso"
                       },
                       {
                         "id": "kt1_1_s1_p3_t2",
                         "tier": 5,
-                        "label": "sacred royal title Ogiso",
+                        "label": "Honoured Edo’s earliest rainforest rulers",
                         "lessonIndex": 0,
                         "stageIndex": 0,
                         "searchTerm": "Kings of the Sky",
-                        "gloss": "sacred royal title Ogiso"
+                        "gloss": "Honoured Edo’s earliest rainforest rulers"
                       }
                     ]
                   }
@@ -160,25 +160,25 @@
                     "lessonIndex": 0,
                     "stageIndex": 1,
                     "searchTerm": "Iya",
-                    "gloss": "Deep protective ditches and high; earth banks surrounding Edo towns.",
+                    "gloss": "Deep hand-dug ditches and high earth banks surrounding Edo towns and villages.",
                     "children": [
                       {
                         "id": "kt1_1_s2_p1_t1",
                         "tier": 5,
-                        "label": "Deep protective ditches and high",
+                        "label": "Deep ditches and tall banks around Edo towns",
                         "lessonIndex": 0,
                         "stageIndex": 1,
                         "searchTerm": "Iya",
-                        "gloss": "Deep protective ditches and high"
+                        "gloss": "Deep ditches and tall banks around Edo towns"
                       },
                       {
                         "id": "kt1_1_s2_p1_t2",
                         "tier": 5,
-                        "label": "earth banks surrounding Edo towns",
+                        "label": "Dug by hand with iron hoes and reed baskets",
                         "lessonIndex": 0,
                         "stageIndex": 1,
                         "searchTerm": "Iya",
-                        "gloss": "earth banks surrounding Edo towns"
+                        "gloss": "Dug by hand with iron hoes and reed baskets"
                       }
                     ]
                   },
@@ -190,25 +190,25 @@
                     "lessonIndex": 0,
                     "stageIndex": 1,
                     "searchTerm": "red laterite clay",
-                    "gloss": "Iron-rich tropical soil that baked; rock-hard in the hot sun.",
+                    "gloss": "Iron-rich tropical soil that baked rock-hard like brick under the hot sun.",
                     "children": [
                       {
                         "id": "kt1_1_s2_p2_t1",
                         "tier": 5,
-                        "label": "Iron-rich tropical soil that baked",
+                        "label": "Iron-rich red soil baked hard in the hot sun",
                         "lessonIndex": 0,
                         "stageIndex": 1,
                         "searchTerm": "red laterite clay",
-                        "gloss": "Iron-rich tropical soil that baked"
+                        "gloss": "Iron-rich red soil baked hard in the hot sun"
                       },
                       {
                         "id": "kt1_1_s2_p2_t2",
                         "tier": 5,
-                        "label": "rock-hard in the hot sun",
+                        "label": "Many clay walls stood two storeys high",
                         "lessonIndex": 0,
                         "stageIndex": 1,
                         "searchTerm": "red laterite clay",
-                        "gloss": "rock-hard in the hot sun"
+                        "gloss": "Many clay walls stood two storeys high"
                       }
                     ]
                   },
@@ -220,25 +220,25 @@
                     "lessonIndex": 0,
                     "stageIndex": 1,
                     "searchTerm": "sixteen thousand kilometres",
-                    "gloss": "Total length of Benin’s linked; village and city earthworks.",
+                    "gloss": "Total length of Benin’s linked village and city earthwork rings.",
                     "children": [
                       {
                         "id": "kt1_1_s2_p3_t1",
                         "tier": 5,
-                        "label": "Total length of Benin’s linked",
+                        "label": "Linked rings stretched 16,000 km in total",
                         "lessonIndex": 0,
                         "stageIndex": 1,
                         "searchTerm": "sixteen thousand kilometres",
-                        "gloss": "Total length of Benin’s linked"
+                        "gloss": "Linked rings stretched 16,000 km in total"
                       },
                       {
                         "id": "kt1_1_s2_p3_t2",
                         "tier": 5,
-                        "label": "village and city earthworks",
+                        "label": "Protected more than 500 Edo settlements",
                         "lessonIndex": 0,
                         "stageIndex": 1,
                         "searchTerm": "sixteen thousand kilometres",
-                        "gloss": "village and city earthworks"
+                        "gloss": "Protected more than 500 Edo settlements"
                       }
                     ]
                   }
@@ -262,25 +262,25 @@
                     "lessonIndex": 0,
                     "stageIndex": 2,
                     "searchTerm": "Anglo-Saxon villages",
-                    "gloss": "Small British farming settlements growing; barley and herding sheep.",
+                    "gloss": "Small AD 900 British settlements farming barley and herding sheep around timber halls.",
                     "children": [
                       {
                         "id": "kt1_1_s3_p1_t1",
                         "tier": 5,
-                        "label": "Small British farming settlements growing",
+                        "label": "Farmed barley and sheep around timber halls",
                         "lessonIndex": 0,
                         "stageIndex": 2,
                         "searchTerm": "Anglo-Saxon villages",
-                        "gloss": "Small British farming settlements growing"
+                        "gloss": "Farmed barley and sheep around timber halls"
                       },
                       {
                         "id": "kt1_1_s3_p1_t2",
                         "tier": 5,
-                        "label": "barley and herding sheep",
+                        "label": "Monks wrote on sheepskin across Britain",
                         "lessonIndex": 0,
                         "stageIndex": 2,
                         "searchTerm": "Anglo-Saxon villages",
-                        "gloss": "barley and herding sheep"
+                        "gloss": "Monks wrote on sheepskin across Britain"
                       }
                     ]
                   },
@@ -292,25 +292,25 @@
                     "lessonIndex": 0,
                     "stageIndex": 2,
                     "searchTerm": "timber burhs",
-                    "gloss": "Walled Anglo-Saxon towns built to; defend against Viking raids.",
+                    "gloss": "Smaller walled Anglo-Saxon towns built across Britain to defend against Viking raids.",
                     "children": [
                       {
                         "id": "kt1_1_s3_p2_t1",
                         "tier": 5,
-                        "label": "Walled Anglo-Saxon towns built to",
+                        "label": "Smaller walled towns built in AD 900 Britain",
                         "lessonIndex": 0,
                         "stageIndex": 2,
                         "searchTerm": "timber burhs",
-                        "gloss": "Walled Anglo-Saxon towns built to"
+                        "gloss": "Smaller walled towns built in AD 900 Britain"
                       },
                       {
                         "id": "kt1_1_s3_p2_t2",
                         "tier": 5,
-                        "label": "defend against Viking raids",
+                        "label": "Protected English families from Viking raids",
                         "lessonIndex": 0,
                         "stageIndex": 2,
                         "searchTerm": "timber burhs",
-                        "gloss": "defend against Viking raids"
+                        "gloss": "Protected English families from Viking raids"
                       }
                     ]
                   },
@@ -322,25 +322,25 @@
                     "lessonIndex": 0,
                     "stageIndex": 2,
                     "searchTerm": "earthwork walls",
-                    "gloss": "Monumental linked Benin ramparts four times; longer than China’s Great Wall.",
+                    "gloss": "Monumental linked Benin ramparts stretching four times longer than China’s Great Wall.",
                     "children": [
                       {
                         "id": "kt1_1_s3_p3_t1",
                         "tier": 5,
-                        "label": "Monumental linked Benin ramparts four times",
+                        "label": "Four times longer than China’s Great Wall",
                         "lessonIndex": 0,
                         "stageIndex": 2,
                         "searchTerm": "earthwork walls",
-                        "gloss": "Monumental linked Benin ramparts four times"
+                        "gloss": "Four times longer than China’s Great Wall"
                       },
                       {
                         "id": "kt1_1_s3_p3_t2",
                         "tier": 5,
-                        "label": "longer than China’s Great Wall",
+                        "label": "Showed Edo’s huge teamwork and skill",
                         "lessonIndex": 0,
                         "stageIndex": 2,
                         "searchTerm": "earthwork walls",
-                        "gloss": "longer than China’s Great Wall"
+                        "gloss": "Showed Edo’s huge teamwork and skill"
                       }
                     ]
                   }
@@ -378,25 +378,25 @@
                     "lessonIndex": 1,
                     "stageIndex": 0,
                     "searchTerm": "Uzama elders",
-                    "gloss": "Senior Edo kingmakers who banished; the last cruel Ogiso ruler.",
+                    "gloss": "Senior Edo kingmakers who banished the last cruel Ogiso ruler around AD 1180.",
                     "children": [
                       {
                         "id": "kt1_2_s1_p1_t1",
                         "tier": 5,
-                        "label": "Senior Edo kingmakers who banished",
+                        "label": "Senior Edo chiefs banished the last Ogiso",
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "searchTerm": "Uzama elders",
-                        "gloss": "Senior Edo kingmakers who banished"
+                        "gloss": "Senior Edo chiefs banished the last Ogiso"
                       },
                       {
                         "id": "kt1_2_s1_p1_t2",
                         "tier": 5,
-                        "label": "the last cruel Ogiso ruler",
+                        "label": "Kingmakers sought a fair ruler from Ife",
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "searchTerm": "Uzama elders",
-                        "gloss": "the last cruel Ogiso ruler"
+                        "gloss": "Kingmakers sought a fair ruler from Ife"
                       }
                     ]
                   },
@@ -408,25 +408,25 @@
                     "lessonIndex": 1,
                     "stageIndex": 0,
                     "searchTerm": "sacred Ife",
-                    "gloss": "Yoruba spiritual city north-west of; Benin where Oranmiyan came from.",
+                    "gloss": "Holy Yoruba city north-west of Benin where Prince Oranmiyan travelled from.",
                     "children": [
                       {
                         "id": "kt1_2_s1_p2_t1",
                         "tier": 5,
-                        "label": "Yoruba spiritual city north-west of",
+                        "label": "Holy Yoruba city north-west of Benin",
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "searchTerm": "sacred Ife",
-                        "gloss": "Yoruba spiritual city north-west of"
+                        "gloss": "Holy Yoruba city north-west of Benin"
                       },
                       {
                         "id": "kt1_2_s1_p2_t2",
                         "tier": 5,
-                        "label": "Benin where Oranmiyan came from",
+                        "label": "Prince Oranmiyan travelled south from Ife",
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "searchTerm": "sacred Ife",
-                        "gloss": "Benin where Oranmiyan came from"
+                        "gloss": "Prince Oranmiyan travelled south from Ife"
                       }
                     ]
                   },
@@ -438,25 +438,25 @@
                     "lessonIndex": 1,
                     "stageIndex": 0,
                     "searchTerm": "Oba Eweka I",
-                    "gloss": "Oranmiyan’s Edo-born son who founded; Benin’s royal Oba dynasty.",
+                    "gloss": "Oranmiyan’s Edo-born son who founded Benin’s 800-year royal Oba dynasty.",
                     "children": [
                       {
                         "id": "kt1_2_s1_p3_t1",
                         "tier": 5,
-                        "label": "Oranmiyan’s Edo-born son who founded",
+                        "label": "Oranmiyan’s Edo-born son became first Oba",
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "searchTerm": "Oba Eweka I",
-                        "gloss": "Oranmiyan’s Edo-born son who founded"
+                        "gloss": "Oranmiyan’s Edo-born son became first Oba"
                       },
                       {
                         "id": "kt1_2_s1_p3_t2",
                         "tier": 5,
-                        "label": "Benin’s royal Oba dynasty",
+                        "label": "His royal dynasty has lasted over 800 years",
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "searchTerm": "Oba Eweka I",
-                        "gloss": "Benin’s royal Oba dynasty"
+                        "gloss": "His royal dynasty has lasted over 800 years"
                       }
                     ]
                   }
@@ -480,25 +480,25 @@
                     "lessonIndex": 1,
                     "stageIndex": 1,
                     "searchTerm": "Oba Ewuare the Great",
-                    "gloss": "Fifteenth-century warrior-king who rebuilt E; as a grand capital.",
+                    "gloss": "Fifteenth-century warrior-king who rebuilt Benin City as a grand capital named Edo.",
                     "children": [
                       {
                         "id": "kt1_2_s2_p1_t1",
                         "tier": 5,
-                        "label": "Fifteenth-century warrior-king who rebuilt E",
+                        "label": "Warrior-king rebuilt Benin City c. AD 1440",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "Oba Ewuare the Great",
-                        "gloss": "Fifteenth-century warrior-king who rebuilt E"
+                        "gloss": "Warrior-king rebuilt Benin City c. AD 1440"
                       },
                       {
                         "id": "kt1_2_s2_p1_t2",
                         "tier": 5,
-                        "label": "as a grand capital",
+                        "label": "Named the capital Edo and planned avenues",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "Oba Ewuare the Great",
-                        "gloss": "as a grand capital"
+                        "gloss": "Named the capital Edo and planned avenues"
                       }
                     ]
                   },
@@ -510,25 +510,25 @@
                     "lessonIndex": 1,
                     "stageIndex": 1,
                     "searchTerm": "nine fortified gates",
-                    "gloss": "Guarded wooden entrances collecting royal; tolls around the inner moat.",
+                    "gloss": "Guarded wooden entrances collecting royal tolls along Benin City’s inner moat.",
                     "children": [
                       {
                         "id": "kt1_2_s2_p2_t1",
                         "tier": 5,
-                        "label": "Guarded wooden entrances collecting royal",
+                        "label": "Guarded entrances lined the deep inner moat",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "nine fortified gates",
-                        "gloss": "Guarded wooden entrances collecting royal"
+                        "gloss": "Guarded entrances lined the deep inner moat"
                       },
                       {
                         "id": "kt1_2_s2_p2_t2",
                         "tier": 5,
-                        "label": "tolls around the inner moat",
+                        "label": "Royal guards checked visitors and took tolls",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "nine fortified gates",
-                        "gloss": "tolls around the inner moat"
+                        "gloss": "Royal guards checked visitors and took tolls"
                       }
                     ]
                   },
@@ -540,25 +540,25 @@
                     "lessonIndex": 1,
                     "stageIndex": 1,
                     "searchTerm": "palm-oil lamps",
-                    "gloss": "Tall iron street lights keeping Benin’s; broad avenues bright after dark.",
+                    "gloss": "Tall iron street lights keeping Benin’s broad avenues bright long after dark.",
                     "children": [
                       {
                         "id": "kt1_2_s2_p3_t1",
                         "tier": 5,
-                        "label": "Tall iron street lights keeping Benin’s",
+                        "label": "Tall iron street lamps lit wide avenues",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "palm-oil lamps",
-                        "gloss": "Tall iron street lights keeping Benin’s"
+                        "gloss": "Tall iron street lamps lit wide avenues"
                       },
                       {
                         "id": "kt1_2_s2_p3_t2",
                         "tier": 5,
-                        "label": "broad avenues bright after dark",
+                        "label": "Lit Benin centuries before London streets",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "palm-oil lamps",
-                        "gloss": "broad avenues bright after dark"
+                        "gloss": "Lit Benin centuries before London streets"
                       }
                     ]
                   }
@@ -582,25 +582,25 @@
                     "lessonIndex": 1,
                     "stageIndex": 2,
                     "searchTerm": "brass palace birds",
-                    "gloss": "Giant cast metal birds perched high; on pointed palace roof turrets.",
+                    "gloss": "Giant cast metal birds perched high on pointed wooden palace roof turrets.",
                     "children": [
                       {
                         "id": "kt1_2_s3_p1_t1",
                         "tier": 5,
-                        "label": "Giant cast metal birds perched high",
+                        "label": "Giant brass birds crowned tall roof turrets",
                         "lessonIndex": 1,
                         "stageIndex": 2,
                         "searchTerm": "brass palace birds",
-                        "gloss": "Giant cast metal birds perched high"
+                        "gloss": "Giant brass birds crowned tall roof turrets"
                       },
                       {
                         "id": "kt1_2_s3_p1_t2",
                         "tier": 5,
-                        "label": "on pointed palace roof turrets",
+                        "label": "Outstretched metal wings watched over Edo",
                         "lessonIndex": 1,
                         "stageIndex": 2,
                         "searchTerm": "brass palace birds",
-                        "gloss": "on pointed palace roof turrets"
+                        "gloss": "Outstretched metal wings watched over Edo"
                       }
                     ]
                   },
@@ -612,25 +612,25 @@
                     "lessonIndex": 1,
                     "stageIndex": 2,
                     "searchTerm": "red coral beads",
-                    "gloss": "Polished sea-coral crowns and collars; symbolising the Oba’s sacred rank.",
+                    "gloss": "Heavy polished sea-coral crowns and collars symbolising the Oba’s sacred rank.",
                     "children": [
                       {
                         "id": "kt1_2_s3_p2_t1",
                         "tier": 5,
-                        "label": "Polished sea-coral crowns and collars",
+                        "label": "Heavy sea-coral regalia showed sacred rank",
                         "lessonIndex": 1,
                         "stageIndex": 2,
                         "searchTerm": "red coral beads",
-                        "gloss": "Polished sea-coral crowns and collars"
+                        "gloss": "Heavy sea-coral regalia showed sacred rank"
                       },
                       {
                         "id": "kt1_2_s3_p2_t2",
                         "tier": 5,
-                        "label": "symbolising the Oba’s sacred rank",
+                        "label": "Two attendants supported the Oba’s arms",
                         "lessonIndex": 1,
                         "stageIndex": 2,
                         "searchTerm": "red coral beads",
-                        "gloss": "symbolising the Oba’s sacred rank"
+                        "gloss": "Two attendants supported the Oba’s arms"
                       }
                     ]
                   },
@@ -642,25 +642,25 @@
                     "lessonIndex": 1,
                     "stageIndex": 2,
                     "searchTerm": "craft guilds",
-                    "gloss": "Forty specialist groups of royal; artists organised in dedicated streets.",
+                    "gloss": "Forty specialist groups of royal artists organised across dedicated city streets.",
                     "children": [
                       {
                         "id": "kt1_2_s3_p3_t1",
                         "tier": 5,
-                        "label": "Forty specialist groups of royal",
+                        "label": "Ewuare organised forty royal craft guilds",
                         "lessonIndex": 1,
                         "stageIndex": 2,
                         "searchTerm": "craft guilds",
-                        "gloss": "Forty specialist groups of royal"
+                        "gloss": "Ewuare organised forty royal craft guilds"
                       },
                       {
                         "id": "kt1_2_s3_p3_t2",
                         "tier": 5,
-                        "label": "artists organised in dedicated streets",
+                        "label": "Families passed secret art skills to kids",
                         "lessonIndex": 1,
                         "stageIndex": 2,
                         "searchTerm": "craft guilds",
-                        "gloss": "artists organised in dedicated streets"
+                        "gloss": "Families passed secret art skills to kids"
                       }
                     ]
                   }
@@ -713,25 +713,25 @@
                     "lessonIndex": 2,
                     "stageIndex": 0,
                     "searchTerm": "copper and zinc",
-                    "gloss": "Two metals mixed together to; create gleaming golden-yellow brass.",
+                    "gloss": "Two metals mixed together to create gleaming golden-yellow brass for Benin art.",
                     "children": [
                       {
                         "id": "kt2_3_s1_p1_t1",
                         "tier": 5,
-                        "label": "Two metals mixed together to",
+                        "label": "Copper mixed with zinc made gleaming brass",
                         "lessonIndex": 2,
                         "stageIndex": 0,
                         "searchTerm": "copper and zinc",
-                        "gloss": "Two metals mixed together to"
+                        "gloss": "Copper mixed with zinc made gleaming brass"
                       },
                       {
                         "id": "kt2_3_s1_p1_t2",
                         "tier": 5,
-                        "label": "create gleaming golden-yellow brass",
+                        "label": "Most \"Benin Bronzes\" are actually brass",
                         "lessonIndex": 2,
                         "stageIndex": 0,
                         "searchTerm": "copper and zinc",
-                        "gloss": "create gleaming golden-yellow brass"
+                        "gloss": "Most \"Benin Bronzes\" are actually brass"
                       }
                     ]
                   },
@@ -743,25 +743,25 @@
                     "lessonIndex": 2,
                     "stageIndex": 0,
                     "searchTerm": "Igun Street",
-                    "gloss": "Historic Benin City street where; royal brass-casters lived and worked.",
+                    "gloss": "Historic Benin City street where hereditary royal brass-casters lived and worked.",
                     "children": [
                       {
                         "id": "kt2_3_s1_p2_t1",
                         "tier": 5,
-                        "label": "Historic Benin City street where",
+                        "label": "Royal brass-casters lived on Igun Street",
                         "lessonIndex": 2,
                         "stageIndex": 0,
                         "searchTerm": "Igun Street",
-                        "gloss": "Historic Benin City street where"
+                        "gloss": "Royal brass-casters lived on Igun Street"
                       },
                       {
                         "id": "kt2_3_s1_p2_t2",
                         "tier": 5,
-                        "label": "royal brass-casters lived and worked",
+                        "label": "Parents trained apprentices in secret craft",
                         "lessonIndex": 2,
                         "stageIndex": 0,
                         "searchTerm": "Igun Street",
-                        "gloss": "royal brass-casters lived and worked"
+                        "gloss": "Parents trained apprentices in secret craft"
                       }
                     ]
                   },
@@ -773,25 +773,25 @@
                     "lessonIndex": 2,
                     "stageIndex": 0,
                     "searchTerm": "royal guild",
-                    "gloss": "Specialist families allowed to cast sacred; brass solely for the Oba.",
+                    "gloss": "Specialist families permitted by royal law to cast sacred brass solely for the Oba.",
                     "children": [
                       {
                         "id": "kt2_3_s1_p3_t1",
                         "tier": 5,
-                        "label": "Specialist families allowed to cast sacred",
+                        "label": "Only the sacred Oba could own cast brass",
                         "lessonIndex": 2,
                         "stageIndex": 0,
                         "searchTerm": "royal guild",
-                        "gloss": "Specialist families allowed to cast sacred"
+                        "gloss": "Only the sacred Oba could own cast brass"
                       },
                       {
                         "id": "kt2_3_s1_p3_t2",
                         "tier": 5,
-                        "label": "brass solely for the Oba",
+                        "label": "Guild families worked solely for the palace",
                         "lessonIndex": 2,
                         "stageIndex": 0,
                         "searchTerm": "royal guild",
-                        "gloss": "brass solely for the Oba"
+                        "gloss": "Guild families worked solely for the palace"
                       }
                     ]
                   }
@@ -815,25 +815,25 @@
                     "lessonIndex": 2,
                     "stageIndex": 1,
                     "searchTerm": "lost-wax casting",
-                    "gloss": "Melting carved beeswax out of a; clay shell before pouring molten metal.",
+                    "gloss": "Clever casting method melting beeswax out of a clay shell before pouring molten brass.",
                     "children": [
                       {
                         "id": "kt2_3_s2_p1_t1",
                         "tier": 5,
-                        "label": "Melting carved beeswax out of a",
+                        "label": "African smiths mastered this before Europe",
                         "lessonIndex": 2,
                         "stageIndex": 1,
                         "searchTerm": "lost-wax casting",
-                        "gloss": "Melting carved beeswax out of a"
+                        "gloss": "African smiths mastered this before Europe"
                       },
                       {
                         "id": "kt2_3_s2_p1_t2",
                         "tier": 5,
-                        "label": "clay shell before pouring molten metal",
+                        "label": "Melted wax drained out, leaving a mould",
                         "lessonIndex": 2,
                         "stageIndex": 1,
                         "searchTerm": "lost-wax casting",
-                        "gloss": "clay shell before pouring molten metal"
+                        "gloss": "Melted wax drained out, leaving a mould"
                       }
                     ]
                   },
@@ -845,25 +845,25 @@
                     "lessonIndex": 2,
                     "stageIndex": 1,
                     "searchTerm": "beeswax model",
-                    "gloss": "Hand-carved wax layer holding every; tiny bead, feather, and leaf.",
+                    "gloss": "Hand-carved wax layer over clay holding every tiny bead, feather, and leaf.",
                     "children": [
                       {
                         "id": "kt2_3_s2_p2_t1",
                         "tier": 5,
-                        "label": "Hand-carved wax layer holding every",
+                        "label": "Shaped over clay and carved with bone tools",
                         "lessonIndex": 2,
                         "stageIndex": 1,
                         "searchTerm": "beeswax model",
-                        "gloss": "Hand-carved wax layer holding every"
+                        "gloss": "Shaped over clay and carved with bone tools"
                       },
                       {
                         "id": "kt2_3_s2_p2_t2",
                         "tier": 5,
-                        "label": "tiny bead, feather, and leaf",
+                        "label": "Held every tiny bead, feather, and pattern",
                         "lessonIndex": 2,
                         "stageIndex": 1,
                         "searchTerm": "beeswax model",
-                        "gloss": "tiny bead, feather, and leaf"
+                        "gloss": "Held every tiny bead, feather, and pattern"
                       }
                     ]
                   },
@@ -875,25 +875,25 @@
                     "lessonIndex": 2,
                     "stageIndex": 1,
                     "searchTerm": "clay crucible",
-                    "gloss": "Heat-proof pot used to melt; brass inside a charcoal furnace.",
+                    "gloss": "Heat-proof clay pot used to melt golden brass inside a charcoal furnace.",
                     "children": [
                       {
                         "id": "kt2_3_s2_p3_t1",
                         "tier": 5,
-                        "label": "Heat-proof pot used to melt",
+                        "label": "Heat-proof pot melted brass in hot charcoal",
                         "lessonIndex": 2,
                         "stageIndex": 1,
                         "searchTerm": "clay crucible",
-                        "gloss": "Heat-proof pot used to melt"
+                        "gloss": "Heat-proof pot melted brass in hot charcoal"
                       },
                       {
                         "id": "kt2_3_s2_p3_t2",
                         "tier": 5,
-                        "label": "brass inside a charcoal furnace",
+                        "label": "Casters poured glowing liquid into the mould",
                         "lessonIndex": 2,
                         "stageIndex": 1,
                         "searchTerm": "clay crucible",
-                        "gloss": "brass inside a charcoal furnace"
+                        "gloss": "Casters poured glowing liquid into the mould"
                       }
                     ]
                   }
@@ -917,25 +917,25 @@
                     "lessonIndex": 2,
                     "stageIndex": 2,
                     "searchTerm": "wooden palace pillars",
-                    "gloss": "Tall courtyard posts where over; 900 brass plaques were nailed.",
+                    "gloss": "Tall courtyard posts inside the palace where over 900 brass plaques were nailed.",
                     "children": [
                       {
                         "id": "kt2_3_s3_p1_t1",
                         "tier": 5,
-                        "label": "Tall courtyard posts where over",
+                        "label": "Over 900 brass plaques nailed onto pillars",
                         "lessonIndex": 2,
                         "stageIndex": 2,
                         "searchTerm": "wooden palace pillars",
-                        "gloss": "Tall courtyard posts where over"
+                        "gloss": "Over 900 brass plaques nailed onto pillars"
                       },
                       {
                         "id": "kt2_3_s3_p1_t2",
                         "tier": 5,
-                        "label": "900 brass plaques were nailed",
+                        "label": "Corner nail holes still show on plaques today",
                         "lessonIndex": 2,
                         "stageIndex": 2,
                         "searchTerm": "wooden palace pillars",
-                        "gloss": "900 brass plaques were nailed"
+                        "gloss": "Corner nail holes still show on plaques today"
                       }
                     ]
                   },
@@ -947,25 +947,25 @@
                     "lessonIndex": 2,
                     "stageIndex": 2,
                     "searchTerm": "carved ivory tusks",
-                    "gloss": "Two-metre elephant tusks sculpted with Obas; and set on brass heads.",
+                    "gloss": "Two-metre elephant tusks sculpted with Obas and set atop cast brass altar heads.",
                     "children": [
                       {
                         "id": "kt2_3_s3_p2_t1",
                         "tier": 5,
-                        "label": "Two-metre elephant tusks sculpted with Obas",
+                        "label": "Two-metre tusks carved by Igbesanmwan guild",
                         "lessonIndex": 2,
                         "stageIndex": 2,
                         "searchTerm": "carved ivory tusks",
-                        "gloss": "Two-metre elephant tusks sculpted with Obas"
+                        "gloss": "Two-metre tusks carved by Igbesanmwan guild"
                       },
                       {
                         "id": "kt2_3_s3_p2_t2",
                         "tier": 5,
-                        "label": "and set on brass heads",
+                        "label": "Stood atop cast brass heads on royal altars",
                         "lessonIndex": 2,
                         "stageIndex": 2,
                         "searchTerm": "carved ivory tusks",
-                        "gloss": "and set on brass heads"
+                        "gloss": "Stood atop cast brass heads on royal altars"
                       }
                     ]
                   },
@@ -977,25 +977,25 @@
                     "lessonIndex": 2,
                     "stageIndex": 2,
                     "searchTerm": "visual history archive",
-                    "gloss": "Shining picture record of kings,; battles, rituals, and visitors.",
+                    "gloss": "Shining picture record of kings, battles, rituals, and visitors without paper books.",
                     "children": [
                       {
                         "id": "kt2_3_s3_p3_t1",
                         "tier": 5,
-                        "label": "Shining picture record of kings,",
+                        "label": "Plaques and tusks recorded Benin’s history",
                         "lessonIndex": 2,
                         "stageIndex": 2,
                         "searchTerm": "visual history archive",
-                        "gloss": "Shining picture record of kings,"
+                        "gloss": "Plaques and tusks recorded Benin’s history"
                       },
                       {
                         "id": "kt2_3_s3_p3_t2",
                         "tier": 5,
-                        "label": "battles, rituals, and visitors",
+                        "label": "Largest figure showed the Oba’s importance",
                         "lessonIndex": 2,
                         "stageIndex": 2,
                         "searchTerm": "visual history archive",
-                        "gloss": "battles, rituals, and visitors"
+                        "gloss": "Largest figure showed the Oba’s importance"
                       }
                     ]
                   }
@@ -1033,25 +1033,25 @@
                     "lessonIndex": 3,
                     "stageIndex": 0,
                     "searchTerm": "Leopard of the House",
-                    "gloss": "Royal title comparing the fearless, wise Oba; to the king of the forest.",
+                    "gloss": "Royal praise title comparing the fearless, wise Oba to the king of the forest.",
                     "children": [
                       {
                         "id": "kt2_4_s1_p1_t1",
                         "tier": 5,
-                        "label": "Royal title comparing the fearless, wise Oba",
+                        "label": "Praise title compared the Oba to a leopard",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "Leopard of the House",
-                        "gloss": "Royal title comparing the fearless, wise Oba"
+                        "gloss": "Praise title compared the Oba to a leopard"
                       },
                       {
                         "id": "kt2_4_s1_p1_t2",
                         "tier": 5,
-                        "label": "to the king of the forest",
+                        "label": "Tame leopards were kept at the royal court",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "Leopard of the House",
-                        "gloss": "to the king of the forest"
+                        "gloss": "Tame leopards were kept at the royal court"
                       }
                     ]
                   },
@@ -1063,25 +1063,25 @@
                     "lessonIndex": 3,
                     "stageIndex": 0,
                     "searchTerm": "Olokun",
-                    "gloss": "Edo god of rivers, seas,; and wealth honoured across Benin.",
+                    "gloss": "Generous Edo god of rivers, deep oceans, white chalk, and wealth.",
                     "children": [
                       {
                         "id": "kt2_4_s1_p2_t1",
                         "tier": 5,
-                        "label": "Edo god of rivers, seas,",
+                        "label": "Edo god of rivers, deep oceans, and wealth",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "Olokun",
-                        "gloss": "Edo god of rivers, seas,"
+                        "gloss": "Edo god of rivers, deep oceans, and wealth"
                       },
                       {
                         "id": "kt2_4_s1_p2_t2",
                         "tier": 5,
-                        "label": "and wealth honoured across Benin",
+                        "label": "The Oba linked earthly land and spirit worlds",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "Olokun",
-                        "gloss": "and wealth honoured across Benin"
+                        "gloss": "The Oba linked earthly land and spirit worlds"
                       }
                     ]
                   },
@@ -1093,25 +1093,25 @@
                     "lessonIndex": 3,
                     "stageIndex": 0,
                     "searchTerm": "mudfish",
-                    "gloss": "River fish able to cross damp; land, linking water and earth.",
+                    "gloss": "River fish able to cross damp mud, symbolising the Oba linking land and Olokun.",
                     "children": [
                       {
                         "id": "kt2_4_s1_p3_t1",
                         "tier": 5,
-                        "label": "River fish able to cross damp",
+                        "label": "Mudfish swam in rivers and crossed damp mud",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "mudfish",
-                        "gloss": "River fish able to cross damp"
+                        "gloss": "Mudfish swam in rivers and crossed damp mud"
                       },
                       {
                         "id": "kt2_4_s1_p3_t2",
                         "tier": 5,
-                        "label": "land, linking water and earth",
+                        "label": "Symbolised the Oba linking land and water",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "mudfish",
-                        "gloss": "land, linking water and earth"
+                        "gloss": "Symbolised the Oba linking land and water"
                       }
                     ]
                   }
@@ -1135,25 +1135,25 @@
                     "lessonIndex": 3,
                     "stageIndex": 1,
                     "searchTerm": "Iyoba",
-                    "gloss": "High royal title meaning Queen; Mother created by Oba Esigie.",
+                    "gloss": "High royal title meaning Queen Mother created by Oba Esigie for wise Idia.",
                     "children": [
                       {
                         "id": "kt2_4_s2_p1_t1",
                         "tier": 5,
-                        "label": "High royal title meaning Queen",
+                        "label": "High royal title meaning Queen Mother",
                         "lessonIndex": 3,
                         "stageIndex": 1,
                         "searchTerm": "Iyoba",
-                        "gloss": "High royal title meaning Queen"
+                        "gloss": "High royal title meaning Queen Mother"
                       },
                       {
                         "id": "kt2_4_s2_p1_t2",
                         "tier": 5,
-                        "label": "Mother created by Oba Esigie",
+                        "label": "Created by Oba Esigie after victory at Idah",
                         "lessonIndex": 3,
                         "stageIndex": 1,
                         "searchTerm": "Iyoba",
-                        "gloss": "Mother created by Oba Esigie"
+                        "gloss": "Created by Oba Esigie after victory at Idah"
                       }
                     ]
                   },
@@ -1165,25 +1165,25 @@
                     "lessonIndex": 3,
                     "stageIndex": 1,
                     "searchTerm": "Uselu palace",
-                    "gloss": "Grand royal residence outside Benin City; built for the Queen Mother.",
+                    "gloss": "Grand royal residence with its own chiefs built outside Benin City for Idia.",
                     "children": [
                       {
                         "id": "kt2_4_s2_p2_t1",
                         "tier": 5,
-                        "label": "Grand royal residence outside Benin City",
+                        "label": "Grand palace built outside Benin City walls",
                         "lessonIndex": 3,
                         "stageIndex": 1,
                         "searchTerm": "Uselu palace",
-                        "gloss": "Grand royal residence outside Benin City"
+                        "gloss": "Grand palace built outside Benin City walls"
                       },
                       {
                         "id": "kt2_4_s2_p2_t2",
                         "tier": 5,
-                        "label": "built for the Queen Mother",
+                        "label": "Queen Mother Idia ruled there with own chiefs",
                         "lessonIndex": 3,
                         "stageIndex": 1,
                         "searchTerm": "Uselu palace",
-                        "gloss": "built for the Queen Mother"
+                        "gloss": "Queen Mother Idia ruled there with own chiefs"
                       }
                     ]
                   },
@@ -1195,25 +1195,25 @@
                     "lessonIndex": 3,
                     "stageIndex": 1,
                     "searchTerm": "carved ivory mask",
-                    "gloss": "Famous white ivory hip pendant; celebrating Idia’s protective wisdom.",
+                    "gloss": "Famous white ivory hip pendant celebrating Queen Mother Idia’s protective wisdom.",
                     "children": [
                       {
                         "id": "kt2_4_s2_p3_t1",
                         "tier": 5,
-                        "label": "Famous white ivory hip pendant",
+                        "label": "Pale ivory hip mask showed Idia’s calm face",
                         "lessonIndex": 3,
                         "stageIndex": 1,
                         "searchTerm": "carved ivory mask",
-                        "gloss": "Famous white ivory hip pendant"
+                        "gloss": "Pale ivory hip mask showed Idia’s calm face"
                       },
                       {
                         "id": "kt2_4_s2_p3_t2",
                         "tier": 5,
-                        "label": "celebrating Idia’s protective wisdom",
+                        "label": "Oba Esigie wore it at sacred court rituals",
                         "lessonIndex": 3,
                         "stageIndex": 1,
                         "searchTerm": "carved ivory mask",
-                        "gloss": "celebrating Idia’s protective wisdom"
+                        "gloss": "Oba Esigie wore it at sacred court rituals"
                       }
                     ]
                   }
@@ -1237,25 +1237,25 @@
                     "lessonIndex": 3,
                     "stageIndex": 2,
                     "searchTerm": "white yams",
-                    "gloss": "Staple root crop grown in; rainforest clearings alongside plantains.",
+                    "gloss": "Staple root crop grown by Edo families in sunny forest plots beside plantains.",
                     "children": [
                       {
                         "id": "kt2_4_s3_p1_t1",
                         "tier": 5,
-                        "label": "Staple root crop grown in",
+                        "label": "Edo families farmed yams in forest plots",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "white yams",
-                        "gloss": "Staple root crop grown in"
+                        "gloss": "Edo families farmed yams in forest plots"
                       },
                       {
                         "id": "kt2_4_s3_p1_t2",
                         "tier": 5,
-                        "label": "rainforest clearings alongside plantains",
+                        "label": "Grew sweet plantains and vegetables too",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "white yams",
-                        "gloss": "rainforest clearings alongside plantains"
+                        "gloss": "Grew sweet plantains and vegetables too"
                       }
                     ]
                   },
@@ -1267,25 +1267,25 @@
                     "lessonIndex": 3,
                     "stageIndex": 2,
                     "searchTerm": "cotton cloth",
-                    "gloss": "Finely spun blue-and-white woven textiles; prized across West Africa.",
+                    "gloss": "Finely woven Edo cotton textiles prized by families and traders across West Africa.",
                     "children": [
                       {
                         "id": "kt2_4_s3_p2_t1",
                         "tier": 5,
-                        "label": "Finely spun blue-and-white woven textiles",
+                        "label": "Edo women wove fine cotton cloth at home",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "cotton cloth",
-                        "gloss": "Finely spun blue-and-white woven textiles"
+                        "gloss": "Edo women wove fine cotton cloth at home"
                       },
                       {
                         "id": "kt2_4_s3_p2_t2",
                         "tier": 5,
-                        "label": "prized across West Africa",
+                        "label": "Prized across West Africa by sea traders",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "cotton cloth",
-                        "gloss": "prized across West Africa"
+                        "gloss": "Prized across West Africa by sea traders"
                       }
                     ]
                   },
@@ -1297,25 +1297,25 @@
                     "lessonIndex": 3,
                     "stageIndex": 2,
                     "searchTerm": "Igue festival",
-                    "gloss": "Joyful annual royal thanksgiving renewing; the Oba and blessing Benin.",
+                    "gloss": "Joyful annual winter festival renewing the Oba’s strength and blessing Benin.",
                     "children": [
                       {
                         "id": "kt2_4_s3_p3_t1",
                         "tier": 5,
-                        "label": "Joyful annual royal thanksgiving renewing",
+                        "label": "Annual winter feast gathered Edo families",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "Igue festival",
-                        "gloss": "Joyful annual royal thanksgiving renewing"
+                        "gloss": "Annual winter feast gathered Edo families"
                       },
                       {
                         "id": "kt2_4_s3_p3_t2",
                         "tier": 5,
-                        "label": "the Oba and blessing Benin",
+                        "label": "Music and dancing blessed Benin for the year",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "Igue festival",
-                        "gloss": "the Oba and blessing Benin"
+                        "gloss": "Music and dancing blessed Benin for the year"
                       }
                     ]
                   }
@@ -1368,25 +1368,25 @@
                     "lessonIndex": 4,
                     "stageIndex": 0,
                     "searchTerm": "João Afonso de Aveiro",
-                    "gloss": "Portuguese explorer who visited Benin; City in AD 1485.",
+                    "gloss": "Portuguese explorer who sailed to Gwato and visited Benin’s court in AD 1485.",
                     "children": [
                       {
                         "id": "kt3_5_s1_p1_t1",
                         "tier": 5,
-                        "label": "Portuguese explorer who visited Benin",
+                        "label": "Portuguese explorer reached Gwato in 1485",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "João Afonso de Aveiro",
-                        "gloss": "Portuguese explorer who visited Benin"
+                        "gloss": "Portuguese explorer reached Gwato in 1485"
                       },
                       {
                         "id": "kt3_5_s1_p1_t2",
                         "tier": 5,
-                        "label": "City in AD 1485",
+                        "label": "Benin met Europeans as an independent equal",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "João Afonso de Aveiro",
-                        "gloss": "City in AD 1485"
+                        "gloss": "Benin met Europeans as an independent equal"
                       }
                     ]
                   },
@@ -1398,25 +1398,25 @@
                     "lessonIndex": 4,
                     "stageIndex": 0,
                     "searchTerm": "Gwato port",
-                    "gloss": "River harbour where foreign captains had; to obtain the Oba’s licence.",
+                    "gloss": "Busy river harbour where foreign captains needed the Oba’s licence to trade.",
                     "children": [
                       {
                         "id": "kt3_5_s1_p2_t1",
                         "tier": 5,
-                        "label": "River harbour where foreign captains had",
+                        "label": "River port linking Benin to ocean ships",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "Gwato port",
-                        "gloss": "River harbour where foreign captains had"
+                        "gloss": "River port linking Benin to ocean ships"
                       },
                       {
                         "id": "kt3_5_s1_p2_t2",
                         "tier": 5,
-                        "label": "to obtain the Oba’s licence",
+                        "label": "Captains needed the Oba’s licence to trade",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "Gwato port",
-                        "gloss": "to obtain the Oba’s licence"
+                        "gloss": "Captains needed the Oba’s licence to trade"
                       }
                     ]
                   },
@@ -1428,25 +1428,25 @@
                     "lessonIndex": 4,
                     "stageIndex": 0,
                     "searchTerm": "royal ambassadors",
-                    "gloss": "Benin diplomats sent by ship to the; King of Portugal’s court in Lisbon.",
+                    "gloss": "Benin diplomats sent by ship to Portugal’s royal court in Lisbon.",
                     "children": [
                       {
                         "id": "kt3_5_s1_p3_t1",
                         "tier": 5,
-                        "label": "Benin diplomats sent by ship to the",
+                        "label": "Benin sent royal envoys by ship to Lisbon",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "royal ambassadors",
-                        "gloss": "Benin diplomats sent by ship to the"
+                        "gloss": "Benin sent royal envoys by ship to Lisbon"
                       },
                       {
                         "id": "kt3_5_s1_p3_t2",
                         "tier": 5,
-                        "label": "King of Portugal’s court in Lisbon",
+                        "label": "One Oba spoke fluent Portuguese by 1553",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "royal ambassadors",
-                        "gloss": "King of Portugal’s court in Lisbon"
+                        "gloss": "One Oba spoke fluent Portuguese by 1553"
                       }
                     ]
                   }
@@ -1470,25 +1470,25 @@
                     "lessonIndex": 4,
                     "stageIndex": 1,
                     "searchTerm": "Benin pepper",
-                    "gloss": "Fiery rainforest spice shipped to; Europe in dozens of chests.",
+                    "gloss": "Fiery rainforest spice prized by European merchants alongside cloth and ivory.",
                     "children": [
                       {
                         "id": "kt3_5_s2_p1_t1",
                         "tier": 5,
-                        "label": "Fiery rainforest spice shipped to",
+                        "label": "Fiery forest spice bought by sea merchants",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "Benin pepper",
-                        "gloss": "Fiery rainforest spice shipped to"
+                        "gloss": "Fiery forest spice bought by sea merchants"
                       },
                       {
                         "id": "kt3_5_s2_p1_t2",
                         "tier": 5,
-                        "label": "Europe in dozens of chests",
+                        "label": "Benin also sold cloth and carved ivory",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "Benin pepper",
-                        "gloss": "Europe in dozens of chests"
+                        "gloss": "Benin also sold cloth and carved ivory"
                       }
                     ]
                   },
@@ -1500,25 +1500,25 @@
                     "lessonIndex": 4,
                     "stageIndex": 1,
                     "searchTerm": "brass manillas",
-                    "gloss": "Horseshoe-shaped metal bracelets melted down; to cast Benin plaques.",
+                    "gloss": "Horseshoe-shaped metal bracelets melted down on Igun Street to cast palace plaques.",
                     "children": [
                       {
                         "id": "kt3_5_s2_p2_t1",
                         "tier": 5,
-                        "label": "Horseshoe-shaped metal bracelets melted down",
+                        "label": "Imported metal rings melted on Igun Street",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "brass manillas",
-                        "gloss": "Horseshoe-shaped metal bracelets melted down"
+                        "gloss": "Imported metal rings melted on Igun Street"
                       },
                       {
                         "id": "kt3_5_s2_p2_t2",
                         "tier": 5,
-                        "label": "to cast Benin plaques",
+                        "label": "Sparked a golden boom in palace plaques",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "brass manillas",
-                        "gloss": "to cast Benin plaques"
+                        "gloss": "Sparked a golden boom in palace plaques"
                       }
                     ]
                   },
@@ -1530,25 +1530,25 @@
                     "lessonIndex": 4,
                     "stageIndex": 1,
                     "searchTerm": "cowrie shells",
-                    "gloss": "Glossy white sea shells used; as everyday market currency.",
+                    "gloss": "Glossy white sea shells unloaded by traders and used as everyday market coins.",
                     "children": [
                       {
                         "id": "kt3_5_s2_p3_t1",
                         "tier": 5,
-                        "label": "Glossy white sea shells used",
+                        "label": "Glossy white shells used as market coins",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "cowrie shells",
-                        "gloss": "Glossy white sea shells used"
+                        "gloss": "Glossy white shells used as market coins"
                       },
                       {
                         "id": "kt3_5_s2_p3_t2",
                         "tier": 5,
-                        "label": "as everyday market currency",
+                        "label": "Made buying everyday goods quick and easy",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "cowrie shells",
-                        "gloss": "as everyday market currency"
+                        "gloss": "Made buying everyday goods quick and easy"
                       }
                     ]
                   }
@@ -1572,25 +1572,25 @@
                     "lessonIndex": 4,
                     "stageIndex": 2,
                     "searchTerm": "thirty straight streets",
-                    "gloss": "Broad 120-foot main avenues; crossing seventeenth-century Benin City.",
+                    "gloss": "Broad 120-foot main avenues crossing clean seventeenth-century Benin City.",
                     "children": [
                       {
                         "id": "kt3_5_s3_p1_t1",
                         "tier": 5,
-                        "label": "Broad 120-foot main avenues",
+                        "label": "Dapper praised 30 straight wide avenues",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "thirty straight streets",
-                        "gloss": "Broad 120-foot main avenues"
+                        "gloss": "Dapper praised 30 straight wide avenues"
                       },
                       {
                         "id": "kt3_5_s3_p1_t2",
                         "tier": 5,
-                        "label": "crossing seventeenth-century Benin City",
+                        "label": "Each avenue stretched 120 feet across",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "thirty straight streets",
-                        "gloss": "crossing seventeenth-century Benin City"
+                        "gloss": "Each avenue stretched 120 feet across"
                       }
                     ]
                   },
@@ -1602,25 +1602,25 @@
                     "lessonIndex": 4,
                     "stageIndex": 2,
                     "searchTerm": "town of Haarlem",
-                    "gloss": "Wealthy Dutch city compared in size; to the Oba’s vast walled palace.",
+                    "gloss": "Wealthy Dutch town matched in size by the Oba’s vast walled palace complex.",
                     "children": [
                       {
                         "id": "kt3_5_s3_p2_t1",
                         "tier": 5,
-                        "label": "Wealthy Dutch city compared in size",
+                        "label": "Benin’s palace matched Haarlem in size",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "town of Haarlem",
-                        "gloss": "Wealthy Dutch city compared in size"
+                        "gloss": "Benin’s palace matched Haarlem in size"
                       },
                       {
                         "id": "kt3_5_s3_p2_t2",
                         "tier": 5,
-                        "label": "to the Oba’s vast walled palace",
+                        "label": "Astounded Dutch writers in AD 1668",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "town of Haarlem",
-                        "gloss": "to the Oba’s vast walled palace"
+                        "gloss": "Astounded Dutch writers in AD 1668"
                       }
                     ]
                   },
@@ -1632,25 +1632,25 @@
                     "lessonIndex": 4,
                     "stageIndex": 2,
                     "searchTerm": "polished clay walls",
-                    "gloss": "Smooth red-earth house walls washed; until they shone like mirrors.",
+                    "gloss": "Smooth red-earth house walls washed and rubbed until they shone like mirrors.",
                     "children": [
                       {
                         "id": "kt3_5_s3_p3_t1",
                         "tier": 5,
-                        "label": "Smooth red-earth house walls washed",
+                        "label": "Smooth red clay walls shone like mirrors",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "polished clay walls",
-                        "gloss": "Smooth red-earth house walls washed"
+                        "gloss": "Smooth red clay walls shone like mirrors"
                       },
                       {
                         "id": "kt3_5_s3_p3_t2",
                         "tier": 5,
-                        "label": "until they shone like mirrors",
+                        "label": "Far cleaner than muddy 1660s London lanes",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "polished clay walls",
-                        "gloss": "until they shone like mirrors"
+                        "gloss": "Far cleaner than muddy 1660s London lanes"
                       }
                     ]
                   }
@@ -1688,25 +1688,25 @@
                     "lessonIndex": 5,
                     "stageIndex": 0,
                     "searchTerm": "palm oil and rubber",
-                    "gloss": "Valuable rainforest resources wanted; by British Empire factories.",
+                    "gloss": "Valuable rainforest goods wanted by expanding British Empire factories in the 1890s.",
                     "children": [
                       {
                         "id": "kt3_6_s1_p1_t1",
                         "tier": 5,
-                        "label": "Valuable rainforest resources wanted",
+                        "label": "British factories wanted palm oil and rubber",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "palm oil and rubber",
-                        "gloss": "Valuable rainforest resources wanted"
+                        "gloss": "British factories wanted palm oil and rubber"
                       },
                       {
                         "id": "kt3_6_s1_p1_t2",
                         "tier": 5,
-                        "label": "by British Empire factories",
+                        "label": "Pushed British officials to control Edo trade",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "palm oil and rubber",
-                        "gloss": "by British Empire factories"
+                        "gloss": "Pushed British officials to control Edo trade"
                       }
                     ]
                   },
@@ -1718,25 +1718,25 @@
                     "lessonIndex": 5,
                     "stageIndex": 0,
                     "searchTerm": "customs tolls",
-                    "gloss": "Royal Benin trade taxes; defended firmly by Ovonramwen.",
+                    "gloss": "Royal Benin border taxes defended firmly by Oba Ovonramwen in the 1890s.",
                     "children": [
                       {
                         "id": "kt3_6_s1_p2_t1",
                         "tier": 5,
-                        "label": "Royal Benin trade taxes",
+                        "label": "Ovonramwen defended Benin’s royal taxes",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "customs tolls",
-                        "gloss": "Royal Benin trade taxes"
+                        "gloss": "Ovonramwen defended Benin’s royal taxes"
                       },
                       {
                         "id": "kt3_6_s1_p2_t2",
                         "tier": 5,
-                        "label": "defended firmly by Ovonramwen",
+                        "label": "Guarded Edo’s independence from Britain",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "customs tolls",
-                        "gloss": "defended firmly by Ovonramwen"
+                        "gloss": "Guarded Edo’s independence from Britain"
                       }
                     ]
                   },
@@ -1748,25 +1748,25 @@
                     "lessonIndex": 5,
                     "stageIndex": 0,
                     "searchTerm": "February 1897",
-                    "gloss": "February 1897 invasion by 1,200; British soldiers into Benin City.",
+                    "gloss": "Punishing attack by 1,200 British soldiers on Benin City in February 1897.",
                     "children": [
                       {
                         "id": "kt3_6_s1_p3_t1",
                         "tier": 5,
-                        "label": "February 1897 invasion by 1,200",
+                        "label": "Uninvited British party ambushed in Jan 1897",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "February 1897",
-                        "gloss": "February 1897 invasion by 1,200"
+                        "gloss": "Uninvited British party ambushed in Jan 1897"
                       },
                       {
                         "id": "kt3_6_s1_p3_t2",
                         "tier": 5,
-                        "label": "British soldiers into Benin City",
+                        "label": "1,200 British soldiers invaded Benin in Feb",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "February 1897",
-                        "gloss": "British soldiers into Benin City"
+                        "gloss": "1,200 British soldiers invaded Benin in Feb"
                       }
                     ]
                   }
@@ -1790,25 +1790,25 @@
                     "lessonIndex": 5,
                     "stageIndex": 1,
                     "searchTerm": "palace storehouses",
-                    "gloss": "Royal rooms stripped of sacred plaques,; brass heads, and carved tusks.",
+                    "gloss": "Royal palace rooms stripped of sacred brass plaques, heads, and carved ivory tusks.",
                     "children": [
                       {
                         "id": "kt3_6_s2_p1_t1",
                         "tier": 5,
-                        "label": "Royal rooms stripped of sacred plaques,",
+                        "label": "Soldiers stripped plaques from palace walls",
                         "lessonIndex": 5,
                         "stageIndex": 1,
                         "searchTerm": "palace storehouses",
-                        "gloss": "Royal rooms stripped of sacred plaques,"
+                        "gloss": "Soldiers stripped plaques from palace walls"
                       },
                       {
                         "id": "kt3_6_s2_p1_t2",
                         "tier": 5,
-                        "label": "brass heads, and carved tusks",
+                        "label": "Sacred ivory tusks taken from royal altars",
                         "lessonIndex": 5,
                         "stageIndex": 1,
                         "searchTerm": "palace storehouses",
-                        "gloss": "brass heads, and carved tusks"
+                        "gloss": "Sacred ivory tusks taken from royal altars"
                       }
                     ]
                   },
@@ -1820,25 +1820,25 @@
                     "lessonIndex": 5,
                     "stageIndex": 1,
                     "searchTerm": "four thousand artworks",
-                    "gloss": "Number of Benin treasures crated and; auctioned to pay war costs.",
+                    "gloss": "Over 4,000 Benin treasures crated for London and auctioned to pay British war costs.",
                     "children": [
                       {
                         "id": "kt3_6_s2_p2_t1",
                         "tier": 5,
-                        "label": "Number of Benin treasures crated and",
+                        "label": "Over 4,000 artworks crated for London",
                         "lessonIndex": 5,
                         "stageIndex": 1,
                         "searchTerm": "four thousand artworks",
-                        "gloss": "Number of Benin treasures crated and"
+                        "gloss": "Over 4,000 artworks crated for London"
                       },
                       {
                         "id": "kt3_6_s2_p2_t2",
                         "tier": 5,
-                        "label": "auctioned to pay war costs",
+                        "label": "Auctioned off to pay British invasion costs",
                         "lessonIndex": 5,
                         "stageIndex": 1,
                         "searchTerm": "four thousand artworks",
-                        "gloss": "auctioned to pay war costs"
+                        "gloss": "Auctioned off to pay British invasion costs"
                       }
                     ]
                   },
@@ -1850,25 +1850,25 @@
                     "lessonIndex": 5,
                     "stageIndex": 1,
                     "searchTerm": "world museums",
-                    "gloss": "Over 160 collections across Europe and; America that bought looted bronzes.",
+                    "gloss": "Over 160 collections in Europe and America that bought the looted Benin bronzes.",
                     "children": [
                       {
                         "id": "kt3_6_s2_p3_t1",
                         "tier": 5,
-                        "label": "Over 160 collections across Europe and",
+                        "label": "Scattered across 160+ global museums",
                         "lessonIndex": 5,
                         "stageIndex": 1,
                         "searchTerm": "world museums",
-                        "gloss": "Over 160 collections across Europe and"
+                        "gloss": "Scattered across 160+ global museums"
                       },
                       {
                         "id": "kt3_6_s2_p3_t2",
                         "tier": 5,
-                        "label": "America that bought looted bronzes",
+                        "label": "Stunned experts who doubted African art",
                         "lessonIndex": 5,
                         "stageIndex": 1,
                         "searchTerm": "world museums",
-                        "gloss": "America that bought looted bronzes"
+                        "gloss": "Stunned experts who doubted African art"
                       }
                     ]
                   }
@@ -1892,25 +1892,25 @@
                     "lessonIndex": 5,
                     "stageIndex": 2,
                     "searchTerm": "restitution",
-                    "gloss": "Rightfully returning looted 1897 bronzes; from foreign museums to Nigeria.",
+                    "gloss": "Rightfully returning looted 1897 Benin bronzes from foreign museums home to Nigeria.",
                     "children": [
                       {
                         "id": "kt3_6_s3_p1_t1",
                         "tier": 5,
-                        "label": "Rightfully returning looted 1897 bronzes",
+                        "label": "Returning looted 1897 art home to Nigeria",
                         "lessonIndex": 5,
                         "stageIndex": 2,
                         "searchTerm": "restitution",
-                        "gloss": "Rightfully returning looted 1897 bronzes"
+                        "gloss": "Returning looted 1897 art home to Nigeria"
                       },
                       {
                         "id": "kt3_6_s3_p1_t2",
                         "tier": 5,
-                        "label": "from foreign museums to Nigeria",
+                        "label": "Begun since 2021 by UK, US, and German museums",
                         "lessonIndex": 5,
                         "stageIndex": 2,
                         "searchTerm": "restitution",
-                        "gloss": "from foreign museums to Nigeria"
+                        "gloss": "Begun since 2021 by UK, US, and German museums"
                       }
                     ]
                   },
@@ -1922,25 +1922,25 @@
                     "lessonIndex": 5,
                     "stageIndex": 2,
                     "searchTerm": "Oba Ewuare II",
-                    "gloss": "Modern Oba of Benin leading royal; ceremonies and welcoming returned art.",
+                    "gloss": "Modern Oba of Benin who leads royal ceremonies and welcomes returned Edo artworks.",
                     "children": [
                       {
                         "id": "kt3_6_s3_p2_t1",
                         "tier": 5,
-                        "label": "Modern Oba of Benin leading royal",
+                        "label": "Modern Oba of Benin wears red coral beads",
                         "lessonIndex": 5,
                         "stageIndex": 2,
                         "searchTerm": "Oba Ewuare II",
-                        "gloss": "Modern Oba of Benin leading royal"
+                        "gloss": "Modern Oba of Benin wears red coral beads"
                       },
                       {
                         "id": "kt3_6_s3_p2_t2",
                         "tier": 5,
-                        "label": "ceremonies and welcoming returned art",
+                        "label": "Leads Igue feasts and welcomes returned art",
                         "lessonIndex": 5,
                         "stageIndex": 2,
                         "searchTerm": "Oba Ewuare II",
-                        "gloss": "ceremonies and welcoming returned art"
+                        "gloss": "Leads Igue feasts and welcomes returned art"
                       }
                     ]
                   },
@@ -1952,25 +1952,25 @@
                     "lessonIndex": 5,
                     "stageIndex": 2,
                     "searchTerm": "living Edo culture",
-                    "gloss": "Vibrant traditions, Igue festivals, and; active Igun Street brass-casting today.",
+                    "gloss": "Vibrant Edo traditions, Igue festivals, and active Igun Street brass-casting today.",
                     "children": [
                       {
                         "id": "kt3_6_s3_p3_t1",
                         "tier": 5,
-                        "label": "Vibrant traditions, Igue festivals, and",
+                        "label": "Igun Street families still cast brass today",
                         "lessonIndex": 5,
                         "stageIndex": 2,
                         "searchTerm": "living Edo culture",
-                        "gloss": "Vibrant traditions, Igue festivals, and"
+                        "gloss": "Igun Street families still cast brass today"
                       },
                       {
                         "id": "kt3_6_s3_p3_t2",
                         "tier": 5,
-                        "label": "active Igun Street brass-casting today",
+                        "label": "Ancient lost-wax craft thrives in Benin City",
                         "lessonIndex": 5,
                         "stageIndex": 2,
                         "searchTerm": "living Edo culture",
-                        "gloss": "active Igun Street brass-casting today"
+                        "gloss": "Ancient lost-wax craft thrives in Benin City"
                       }
                     ]
                   }

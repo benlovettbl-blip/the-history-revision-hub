@@ -32,7 +32,7 @@
             "id": "kt1_1",
             "code": "1",
             "tier": 2,
-            "label": "1. Secret Code in Place-Names and Old Ordnance Survey Maps",
+            "label": "1. Place-Names and Old Ordnance Survey Maps",
             "dateChip": "AD 43–1936",
             "lessonIndex": 0,
             "stageIndex": 0,
@@ -58,25 +58,25 @@
                     "lessonIndex": 0,
                     "stageIndex": 0,
                     "searchTerm": "castra",
-                    "gloss": "Latin word for a walled Roman; fort behind -chester and -caster.",
+                    "gloss": "Latin word for a walled Roman fort, giving us place-names ending in -chester and -caster.",
                     "children": [
                       {
                         "id": "kt1_1_s1_p1_t1",
                         "tier": 5,
-                        "label": "Latin word for a walled Roman",
+                        "label": "Latin word for a walled Roman fort",
                         "lessonIndex": 0,
                         "stageIndex": 0,
                         "searchTerm": "castra",
-                        "gloss": "Latin word for a walled Roman"
+                        "gloss": "Latin word for a walled Roman fort"
                       },
                       {
                         "id": "kt1_1_s1_p1_t2",
                         "tier": 5,
-                        "label": "fort behind -chester and -caster",
+                        "label": "Found in -chester and -caster town names",
                         "lessonIndex": 0,
                         "stageIndex": 0,
                         "searchTerm": "castra",
-                        "gloss": "fort behind -chester and -caster"
+                        "gloss": "Found in -chester and -caster town names"
                       }
                     ]
                   },
@@ -88,25 +88,25 @@
                     "lessonIndex": 0,
                     "stageIndex": 0,
                     "searchTerm": "homesteads",
-                    "gloss": "Anglo-Saxon family farms remembered in; -ham and -ton names.",
+                    "gloss": "Anglo-Saxon family farms remembered in village and town names ending in -ham and -ton.",
                     "children": [
                       {
                         "id": "kt1_1_s1_p2_t1",
                         "tier": 5,
-                        "label": "Anglo-Saxon family farms remembered in",
+                        "label": "Anglo-Saxon farms named in -ham endings",
                         "lessonIndex": 0,
                         "stageIndex": 0,
                         "searchTerm": "homesteads",
-                        "gloss": "Anglo-Saxon family farms remembered in"
+                        "gloss": "Anglo-Saxon farms named in -ham endings"
                       },
                       {
                         "id": "kt1_1_s1_p2_t2",
                         "tier": 5,
-                        "label": "-ham and -ton names",
+                        "label": "Fenced Saxon farms left -ton town names",
                         "lessonIndex": 0,
                         "stageIndex": 0,
                         "searchTerm": "homesteads",
-                        "gloss": "-ham and -ton names"
+                        "gloss": "Fenced Saxon farms left -ton town names"
                       }
                     ]
                   },
@@ -118,25 +118,25 @@
                     "lessonIndex": 0,
                     "stageIndex": 0,
                     "searchTerm": "Domesday Book",
-                    "gloss": "King William’s 1086 survey naming; over 13,000 English places.",
+                    "gloss": "King William’s 1086 survey that recorded over 13,000 English place-names and early spellings.",
                     "children": [
                       {
                         "id": "kt1_1_s1_p3_t1",
                         "tier": 5,
-                        "label": "King William’s 1086 survey naming",
+                        "label": "King William’s 1086 great land survey",
                         "lessonIndex": 0,
                         "stageIndex": 0,
                         "searchTerm": "Domesday Book",
-                        "gloss": "King William’s 1086 survey naming"
+                        "gloss": "King William’s 1086 great land survey"
                       },
                       {
                         "id": "kt1_1_s1_p3_t2",
                         "tier": 5,
-                        "label": "over 13,000 English places",
+                        "label": "Listed over 13,000 English place-names",
                         "lessonIndex": 0,
                         "stageIndex": 0,
                         "searchTerm": "Domesday Book",
-                        "gloss": "over 13,000 English places"
+                        "gloss": "Listed over 13,000 English place-names"
                       }
                     ]
                   }
@@ -160,25 +160,25 @@
                     "lessonIndex": 0,
                     "stageIndex": 1,
                     "searchTerm": "Ordnance Survey",
-                    "gloss": "Britain’s national mapping agency; founded in 1791.",
+                    "gloss": "Britain’s national mapping agency, founded in 1791 to map every town, parish, and lane.",
                     "children": [
                       {
                         "id": "kt1_1_s2_p1_t1",
                         "tier": 5,
-                        "label": "Britain’s national mapping agency",
+                        "label": "Britain’s national map agency, begun 1791",
                         "lessonIndex": 0,
                         "stageIndex": 1,
                         "searchTerm": "Ordnance Survey",
-                        "gloss": "Britain’s national mapping agency"
+                        "gloss": "Britain’s national map agency, begun 1791"
                       },
                       {
                         "id": "kt1_1_s2_p1_t2",
                         "tier": 5,
-                        "label": "founded in 1791",
+                        "label": "Mapped every British street and parish",
                         "lessonIndex": 0,
                         "stageIndex": 1,
                         "searchTerm": "Ordnance Survey",
-                        "gloss": "founded in 1791"
+                        "gloss": "Mapped every British street and parish"
                       }
                     ]
                   },
@@ -190,25 +190,25 @@
                     "lessonIndex": 0,
                     "stageIndex": 1,
                     "searchTerm": "vanished mills",
-                    "gloss": "Lost workplaces and ponds still; visible on 1880s town maps.",
+                    "gloss": "Lost workplaces, smithies, and ponds that still appear clearly on detailed 1880s town maps.",
                     "children": [
                       {
                         "id": "kt1_1_s2_p2_t1",
                         "tier": 5,
-                        "label": "Lost workplaces and ponds still",
+                        "label": "1880s OS maps show lost mills and ponds",
                         "lessonIndex": 0,
                         "stageIndex": 1,
                         "searchTerm": "vanished mills",
-                        "gloss": "Lost workplaces and ponds still"
+                        "gloss": "1880s OS maps show lost mills and ponds"
                       },
                       {
                         "id": "kt1_1_s2_p2_t2",
                         "tier": 5,
-                        "label": "visible on 1880s town maps",
+                        "label": "Old maps reveal fields now under houses",
                         "lessonIndex": 0,
                         "stageIndex": 1,
                         "searchTerm": "vanished mills",
-                        "gloss": "visible on 1880s town maps"
+                        "gloss": "Old maps reveal fields now under houses"
                       }
                     ]
                   },
@@ -220,25 +220,25 @@
                     "lessonIndex": 0,
                     "stageIndex": 1,
                     "searchTerm": "Gloucester",
-                    "gloss": "Historic city whose 1880s OS plan; shows old churches and banks.",
+                    "gloss": "Historic city whose 1880s Ordnance Survey map shows old churches, pumps, mills, and fields.",
                     "children": [
                       {
                         "id": "kt1_1_s2_p3_t1",
                         "tier": 5,
-                        "label": "Historic city whose 1880s OS plan",
+                        "label": "1880s Gloucester maps show old landmarks",
                         "lessonIndex": 0,
                         "stageIndex": 1,
                         "searchTerm": "Gloucester",
-                        "gloss": "Historic city whose 1880s OS plan"
+                        "gloss": "1880s Gloucester maps show old landmarks"
                       },
                       {
                         "id": "kt1_1_s2_p3_t2",
                         "tier": 5,
-                        "label": "shows old churches and banks",
+                        "label": "Comparing maps reveals what changed here",
                         "lessonIndex": 0,
                         "stageIndex": 1,
                         "searchTerm": "Gloucester",
-                        "gloss": "shows old churches and banks"
+                        "gloss": "Comparing maps reveals what changed here"
                       }
                     ]
                   }
@@ -262,25 +262,25 @@
                     "lessonIndex": 0,
                     "stageIndex": 2,
                     "searchTerm": "broad arrow",
-                    "gloss": "Three-line upward symbol carved beneath; a stone benchmark bar.",
+                    "gloss": "Upward three-line symbol chiseled beneath a benchmark bar on walls to show height above sea level.",
                     "children": [
                       {
                         "id": "kt1_1_s3_p1_t1",
                         "tier": 5,
-                        "label": "Three-line upward symbol carved beneath",
+                        "label": "Three-line arrow carved into stone walls",
                         "lessonIndex": 0,
                         "stageIndex": 2,
                         "searchTerm": "broad arrow",
-                        "gloss": "Three-line upward symbol carved beneath"
+                        "gloss": "Three-line arrow carved into stone walls"
                       },
                       {
                         "id": "kt1_1_s3_p1_t2",
                         "tier": 5,
-                        "label": "a stone benchmark bar",
+                        "label": "Benchmarks mark exact height above sea",
                         "lessonIndex": 0,
                         "stageIndex": 2,
                         "searchTerm": "broad arrow",
-                        "gloss": "a stone benchmark bar"
+                        "gloss": "Benchmarks mark exact height above sea"
                       }
                     ]
                   },
@@ -292,25 +292,25 @@
                     "lessonIndex": 0,
                     "stageIndex": 2,
                     "searchTerm": "trig pillars",
-                    "gloss": "White concrete hilltop columns built; from 1936 for sighting angles.",
+                    "gloss": "White concrete hilltop columns built from 1936 so map-makers could measure triangle angles.",
                     "children": [
                       {
                         "id": "kt1_1_s3_p2_t1",
                         "tier": 5,
-                        "label": "White concrete hilltop columns built",
+                        "label": "Over 6,500 concrete pillars built 1936+",
                         "lessonIndex": 0,
                         "stageIndex": 2,
                         "searchTerm": "trig pillars",
-                        "gloss": "White concrete hilltop columns built"
+                        "gloss": "Over 6,500 concrete pillars built 1936+"
                       },
                       {
                         "id": "kt1_1_s3_p2_t2",
                         "tier": 5,
-                        "label": "from 1936 for sighting angles",
+                        "label": "Mounted theodolites on British hilltops",
                         "lessonIndex": 0,
                         "stageIndex": 2,
                         "searchTerm": "trig pillars",
-                        "gloss": "from 1936 for sighting angles"
+                        "gloss": "Mounted theodolites on British hilltops"
                       }
                     ]
                   },
@@ -322,25 +322,25 @@
                     "lessonIndex": 0,
                     "stageIndex": 2,
                     "searchTerm": "surveyors",
-                    "gloss": "Map-makers who measured exact heights; and triangle angles outdoors.",
+                    "gloss": "Map-makers who used benchmarks and trig pillars outdoors to measure exact heights and angles.",
                     "children": [
                       {
                         "id": "kt1_1_s3_p3_t1",
                         "tier": 5,
-                        "label": "Map-makers who measured exact heights",
+                        "label": "Surveyors measured exact land heights",
                         "lessonIndex": 0,
                         "stageIndex": 2,
                         "searchTerm": "surveyors",
-                        "gloss": "Map-makers who measured exact heights"
+                        "gloss": "Surveyors measured exact land heights"
                       },
                       {
                         "id": "kt1_1_s3_p3_t2",
                         "tier": 5,
-                        "label": "and triangle angles outdoors",
+                        "label": "Teams sighted angles across miles of land",
                         "lessonIndex": 0,
                         "stageIndex": 2,
                         "searchTerm": "surveyors",
-                        "gloss": "and triangle angles outdoors"
+                        "gloss": "Teams sighted angles across miles of land"
                       }
                     ]
                   }
@@ -378,25 +378,25 @@
                     "lessonIndex": 1,
                     "stageIndex": 0,
                     "searchTerm": "oak timber",
-                    "gloss": "Heavy wooden beams pegged together; to frame Tudor town houses.",
+                    "gloss": "Heavy oak beams pegged together to build sturdy frames for Tudor town houses.",
                     "children": [
                       {
                         "id": "kt1_2_s1_p1_t1",
                         "tier": 5,
-                        "label": "Heavy wooden beams pegged together",
+                        "label": "Heavy oak beams framed Tudor town houses",
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "searchTerm": "oak timber",
-                        "gloss": "Heavy wooden beams pegged together"
+                        "gloss": "Heavy oak beams framed Tudor town houses"
                       },
                       {
                         "id": "kt1_2_s1_p1_t2",
                         "tier": 5,
-                        "label": "to frame Tudor town houses",
+                        "label": "Look above modern shopfronts to spot them",
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "searchTerm": "oak timber",
-                        "gloss": "to frame Tudor town houses"
+                        "gloss": "Look above modern shopfronts to spot them"
                       }
                     ]
                   },
@@ -408,25 +408,25 @@
                     "lessonIndex": 1,
                     "stageIndex": 0,
                     "searchTerm": "upper jetty",
-                    "gloss": "Overhanging top floor jutting out; to make extra space upstairs.",
+                    "gloss": "Overhanging Tudor upper floor jutting out over the street to make extra room upstairs.",
                     "children": [
                       {
                         "id": "kt1_2_s1_p2_t1",
                         "tier": 5,
-                        "label": "Overhanging top floor jutting out",
+                        "label": "Upper floor jutted out over the street",
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "searchTerm": "upper jetty",
-                        "gloss": "Overhanging top floor jutting out"
+                        "gloss": "Upper floor jutted out over the street"
                       },
                       {
                         "id": "kt1_2_s1_p2_t2",
                         "tier": 5,
-                        "label": "to make extra space upstairs",
+                        "label": "Jetties made extra living space upstairs",
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "searchTerm": "upper jetty",
-                        "gloss": "to make extra space upstairs"
+                        "gloss": "Jetties made extra living space upstairs"
                       }
                     ]
                   },
@@ -438,25 +438,25 @@
                     "lessonIndex": 1,
                     "stageIndex": 0,
                     "searchTerm": "wattle and daub",
-                    "gloss": "Woven sticks and plaster filling; spaces between dark Tudor beams.",
+                    "gloss": "Woven sticks coated with mud, straw, and lime used to fill gaps between dark Tudor beams.",
                     "children": [
                       {
                         "id": "kt1_2_s1_p3_t1",
                         "tier": 5,
-                        "label": "Woven sticks and plaster filling",
+                        "label": "Woven sticks filled spaces between beams",
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "searchTerm": "wattle and daub",
-                        "gloss": "Woven sticks and plaster filling"
+                        "gloss": "Woven sticks filled spaces between beams"
                       },
                       {
                         "id": "kt1_2_s1_p3_t2",
                         "tier": 5,
-                        "label": "spaces between dark Tudor beams",
+                        "label": "Daub mixed mud, straw, and white lime",
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "searchTerm": "wattle and daub",
-                        "gloss": "spaces between dark Tudor beams"
+                        "gloss": "Daub mixed mud, straw, and white lime"
                       }
                     ]
                   }
@@ -480,25 +480,25 @@
                     "lessonIndex": 1,
                     "stageIndex": 1,
                     "searchTerm": "sash windows",
-                    "gloss": "Tall Georgian wooden window frames sliding; up and down on cords.",
+                    "gloss": "Balanced Georgian wooden window frames with small panes that slid up and down on cords.",
                     "children": [
                       {
                         "id": "kt1_2_s2_p1_t1",
                         "tier": 5,
-                        "label": "Tall Georgian wooden window frames sliding",
+                        "label": "Georgian streets prized calm symmetry",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "sash windows",
-                        "gloss": "Tall Georgian wooden window frames sliding"
+                        "gloss": "Georgian streets prized calm symmetry"
                       },
                       {
                         "id": "kt1_2_s2_p1_t2",
                         "tier": 5,
-                        "label": "up and down on cords",
+                        "label": "Sash windows slid up and down on cords",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "sash windows",
-                        "gloss": "up and down on cords"
+                        "gloss": "Sash windows slid up and down on cords"
                       }
                     ]
                   },
@@ -510,25 +510,25 @@
                     "lessonIndex": 1,
                     "stageIndex": 1,
                     "searchTerm": "red brick",
-                    "gloss": "Bright machine-made Victorian bricks; carried cheaply by train.",
+                    "gloss": "Bright machine-made Victorian bricks and Welsh slates carried cheaply nationwide by train.",
                     "children": [
                       {
                         "id": "kt1_2_s2_p2_t1",
                         "tier": 5,
-                        "label": "Bright machine-made Victorian bricks",
+                        "label": "Trains carried cheap machine-made bricks",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "red brick",
-                        "gloss": "Bright machine-made Victorian bricks"
+                        "gloss": "Trains carried cheap machine-made bricks"
                       },
                       {
                         "id": "kt1_2_s2_p2_t2",
                         "tier": 5,
-                        "label": "carried cheaply by train",
+                        "label": "Victorian towns gained bright red brick",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "red brick",
-                        "gloss": "carried cheaply by train"
+                        "gloss": "Victorian towns gained bright red brick"
                       }
                     ]
                   },
@@ -540,25 +540,25 @@
                     "lessonIndex": 1,
                     "stageIndex": 1,
                     "searchTerm": "terracotta",
-                    "gloss": "Moulded baked clay ornament; decorating grand Victorian halls.",
+                    "gloss": "Moulded baked clay ornament decorating grand Victorian halls like Liverpool’s Victoria Building.",
                     "children": [
                       {
                         "id": "kt1_2_s2_p3_t1",
                         "tier": 5,
-                        "label": "Moulded baked clay ornament",
+                        "label": "Moulded baked clay trimmed grand halls",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "terracotta",
-                        "gloss": "Moulded baked clay ornament"
+                        "gloss": "Moulded baked clay trimmed grand halls"
                       },
                       {
                         "id": "kt1_2_s2_p3_t2",
                         "tier": 5,
-                        "label": "decorating grand Victorian halls",
+                        "label": "Liverpool’s 1892 hall used red terracotta",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "terracotta",
-                        "gloss": "decorating grand Victorian halls"
+                        "gloss": "Liverpool’s 1892 hall used red terracotta"
                       }
                     ]
                   }
@@ -582,25 +582,25 @@
                     "lessonIndex": 1,
                     "stageIndex": 2,
                     "searchTerm": "royal cyphers",
-                    "gloss": "Monarchs’ initials like V.R. or; G.R. cast onto red postboxes.",
+                    "gloss": "Monarchs’ initials like V.R. or G.R. cast onto red postboxes to show when they were made.",
                     "children": [
                       {
                         "id": "kt1_2_s3_p1_t1",
                         "tier": 5,
-                        "label": "Monarchs’ initials like V.R. or",
+                        "label": "Cast-iron postboxes carry royal initials",
                         "lessonIndex": 1,
                         "stageIndex": 2,
                         "searchTerm": "royal cyphers",
-                        "gloss": "Monarchs’ initials like V.R. or"
+                        "gloss": "Cast-iron postboxes carry royal initials"
                       },
                       {
                         "id": "kt1_2_s3_p1_t2",
                         "tier": 5,
-                        "label": "G.R. cast onto red postboxes",
+                        "label": "V.R. marks Victoria and G.R. marks George",
                         "lessonIndex": 1,
                         "stageIndex": 2,
                         "searchTerm": "royal cyphers",
-                        "gloss": "G.R. cast onto red postboxes"
+                        "gloss": "V.R. marks Victoria and G.R. marks George"
                       }
                     ]
                   },
@@ -612,25 +612,25 @@
                     "lessonIndex": 1,
                     "stageIndex": 2,
                     "searchTerm": "datestones",
-                    "gloss": "Carved stone plaques recording the; year and original building name.",
+                    "gloss": "Carved stone plaques above doorways recording the exact year a building was finished.",
                     "children": [
                       {
                         "id": "kt1_2_s3_p2_t1",
                         "tier": 5,
-                        "label": "Carved stone plaques recording the",
+                        "label": "Carved stone plaques set above doorways",
                         "lessonIndex": 1,
                         "stageIndex": 2,
                         "searchTerm": "datestones",
-                        "gloss": "Carved stone plaques recording the"
+                        "gloss": "Carved stone plaques set above doorways"
                       },
                       {
                         "id": "kt1_2_s3_p2_t2",
                         "tier": 5,
-                        "label": "year and original building name",
+                        "label": "Datestones show the exact year built",
                         "lessonIndex": 1,
                         "stageIndex": 2,
                         "searchTerm": "datestones",
-                        "gloss": "year and original building name"
+                        "gloss": "Datestones show the exact year built"
                       }
                     ]
                   },
@@ -642,25 +642,25 @@
                     "lessonIndex": 1,
                     "stageIndex": 2,
                     "searchTerm": "ghost signs",
-                    "gloss": "Faded hand-painted adverts surviving high; on old brick walls.",
+                    "gloss": "Faded hand-painted adverts for tea or cocoa still surviving high on old brick walls.",
                     "children": [
                       {
                         "id": "kt1_2_s3_p3_t1",
                         "tier": 5,
-                        "label": "Faded hand-painted adverts surviving high",
+                        "label": "Faded painted adverts survive on old brick",
                         "lessonIndex": 1,
                         "stageIndex": 2,
                         "searchTerm": "ghost signs",
-                        "gloss": "Faded hand-painted adverts surviving high"
+                        "gloss": "Faded painted adverts survive on old brick"
                       },
                       {
                         "id": "kt1_2_s3_p3_t2",
                         "tier": 5,
-                        "label": "on old brick walls",
+                        "label": "Ghost signs recall Victorian local shops",
                         "lessonIndex": 1,
                         "stageIndex": 2,
                         "searchTerm": "ghost signs",
-                        "gloss": "on old brick walls"
+                        "gloss": "Ghost signs recall Victorian local shops"
                       }
                     ]
                   }
@@ -687,7 +687,7 @@
             "id": "kt2_3",
             "code": "3",
             "tier": 2,
-            "label": "3. Who Lived in Number 12? Censuses, Parish Books and School Logbooks",
+            "label": "3. Censuses, Parish Books and Logbooks",
             "dateChip": "1538–1921",
             "lessonIndex": 2,
             "stageIndex": 0,
@@ -713,25 +713,25 @@
                     "lessonIndex": 2,
                     "stageIndex": 0,
                     "searchTerm": "enumerators",
-                    "gloss": "Local officers who walked door; to door copying Census schedules.",
+                    "gloss": "Local officers who walked door to door every ten years copying Census schedules.",
                     "children": [
                       {
                         "id": "kt2_3_s1_p1_t1",
                         "tier": 5,
-                        "label": "Local officers who walked door",
+                        "label": "Census counted Britain every ten years",
                         "lessonIndex": 2,
                         "stageIndex": 0,
                         "searchTerm": "enumerators",
-                        "gloss": "Local officers who walked door"
+                        "gloss": "Census counted Britain every ten years"
                       },
                       {
                         "id": "kt2_3_s1_p1_t2",
                         "tier": 5,
-                        "label": "to door copying Census schedules",
+                        "label": "Officers walked door to door from 1841",
                         "lessonIndex": 2,
                         "stageIndex": 0,
                         "searchTerm": "enumerators",
-                        "gloss": "to door copying Census schedules"
+                        "gloss": "Officers walked door to door from 1841"
                       }
                     ]
                   },
@@ -743,25 +743,25 @@
                     "lessonIndex": 2,
                     "stageIndex": 0,
                     "searchTerm": "occupations",
-                    "gloss": "Jobs column listing carpenters,; servants, ostlers, and lamplighters.",
+                    "gloss": "Census jobs column listing vanished trades such as ostlers, washerwomen, and lamplighters.",
                     "children": [
                       {
                         "id": "kt2_3_s1_p2_t1",
                         "tier": 5,
-                        "label": "Jobs column listing carpenters,",
+                        "label": "Census sheets list every person’s job",
                         "lessonIndex": 2,
                         "stageIndex": 0,
                         "searchTerm": "occupations",
-                        "gloss": "Jobs column listing carpenters,"
+                        "gloss": "Census sheets list every person’s job"
                       },
                       {
                         "id": "kt2_3_s1_p2_t2",
                         "tier": 5,
-                        "label": "servants, ostlers, and lamplighters",
+                        "label": "1881 pages reveal ostlers and washerwomen",
                         "lessonIndex": 2,
                         "stageIndex": 0,
                         "searchTerm": "occupations",
-                        "gloss": "servants, ostlers, and lamplighters"
+                        "gloss": "1881 pages reveal ostlers and washerwomen"
                       }
                     ]
                   },
@@ -773,25 +773,25 @@
                     "lessonIndex": 2,
                     "stageIndex": 0,
                     "searchTerm": "lamplighters",
-                    "gloss": "Victorian workers who lit street gas lamps; at dusk with a long pole.",
+                    "gloss": "Victorian workers who walked streets at dusk lighting gas lamps with a long pole.",
                     "children": [
                       {
                         "id": "kt2_3_s1_p3_t1",
                         "tier": 5,
-                        "label": "Victorian workers who lit street gas lamps",
+                        "label": "Lamplighters lit street gas lamps at dusk",
                         "lessonIndex": 2,
                         "stageIndex": 0,
                         "searchTerm": "lamplighters",
-                        "gloss": "Victorian workers who lit street gas lamps"
+                        "gloss": "Lamplighters lit street gas lamps at dusk"
                       },
                       {
                         "id": "kt2_3_s1_p3_t2",
                         "tier": 5,
-                        "label": "at dusk with a long pole",
+                        "label": "Census sheets stay sealed for 100 years",
                         "lessonIndex": 2,
                         "stageIndex": 0,
                         "searchTerm": "lamplighters",
-                        "gloss": "at dusk with a long pole"
+                        "gloss": "Census sheets stay sealed for 100 years"
                       }
                     ]
                   }
@@ -815,25 +815,25 @@
                     "lessonIndex": 2,
                     "stageIndex": 1,
                     "searchTerm": "parish registers",
-                    "gloss": "Church books started in 1538; listing baptisms, weddings, and burials.",
+                    "gloss": "Handwritten church books kept since 1538 listing local baptisms, marriages, and burials.",
                     "children": [
                       {
                         "id": "kt2_3_s2_p1_t1",
                         "tier": 5,
-                        "label": "Church books started in 1538",
+                        "label": "Church books kept records since 1538",
                         "lessonIndex": 2,
                         "stageIndex": 1,
                         "searchTerm": "parish registers",
-                        "gloss": "Church books started in 1538"
+                        "gloss": "Church books kept records since 1538"
                       },
                       {
                         "id": "kt2_3_s2_p1_t2",
                         "tier": 5,
-                        "label": "listing baptisms, weddings, and burials",
+                        "label": "Listed baptisms, weddings, and burials",
                         "lessonIndex": 2,
                         "stageIndex": 1,
                         "searchTerm": "parish registers",
-                        "gloss": "listing baptisms, weddings, and burials"
+                        "gloss": "Listed baptisms, weddings, and burials"
                       }
                     ]
                   },
@@ -845,25 +845,25 @@
                     "lessonIndex": 2,
                     "stageIndex": 1,
                     "searchTerm": "baptisms",
-                    "gloss": "Church christening records naming babies,; parents, and fathers’ trades.",
+                    "gloss": "Church christening entries naming babies, their parents, and sometimes fathers’ trades.",
                     "children": [
                       {
                         "id": "kt2_3_s2_p2_t1",
                         "tier": 5,
-                        "label": "Church christening records naming babies,",
+                        "label": "Christening entries name babies and parents",
                         "lessonIndex": 2,
                         "stageIndex": 1,
                         "searchTerm": "baptisms",
-                        "gloss": "Church christening records naming babies,"
+                        "gloss": "Christening entries name babies and parents"
                       },
                       {
                         "id": "kt2_3_s2_p2_t2",
                         "tier": 5,
-                        "label": "parents, and fathers’ trades",
+                        "label": "Vicars wrote entries with sharp quill pens",
                         "lessonIndex": 2,
                         "stageIndex": 1,
                         "searchTerm": "baptisms",
-                        "gloss": "parents, and fathers’ trades"
+                        "gloss": "Vicars wrote entries with sharp quill pens"
                       }
                     ]
                   },
@@ -875,25 +875,25 @@
                     "lessonIndex": 2,
                     "stageIndex": 1,
                     "searchTerm": "headstones",
-                    "gloss": "Carved churchyard memorials recording names,; death dates, and ages.",
+                    "gloss": "Carved churchyard memorials recording family names, ages, and dates, though weather wears stone.",
                     "children": [
                       {
                         "id": "kt2_3_s2_p3_t1",
                         "tier": 5,
-                        "label": "Carved churchyard memorials recording names,",
+                        "label": "Carved stones show names, dates, and ages",
                         "lessonIndex": 2,
                         "stageIndex": 1,
                         "searchTerm": "headstones",
-                        "gloss": "Carved churchyard memorials recording names,"
+                        "gloss": "Carved stones show names, dates, and ages"
                       },
                       {
                         "id": "kt2_3_s2_p3_t2",
                         "tier": 5,
-                        "label": "death dates, and ages",
+                        "label": "Rain and frost wear outdoor stone slowly",
                         "lessonIndex": 2,
                         "stageIndex": 1,
                         "searchTerm": "headstones",
-                        "gloss": "death dates, and ages"
+                        "gloss": "Rain and frost wear outdoor stone slowly"
                       }
                     ]
                   }
@@ -917,25 +917,25 @@
                     "lessonIndex": 2,
                     "stageIndex": 2,
                     "searchTerm": "School Logbooks",
-                    "gloss": "Compulsory weekly diaries written by; British headteachers from 1862.",
+                    "gloss": "Weekly school diaries written by British headteachers from 1862 for visiting inspectors.",
                     "children": [
                       {
                         "id": "kt2_3_s3_p1_t1",
                         "tier": 5,
-                        "label": "Compulsory weekly diaries written by",
+                        "label": "Headteachers wrote weekly books from 1862",
                         "lessonIndex": 2,
                         "stageIndex": 2,
                         "searchTerm": "School Logbooks",
-                        "gloss": "Compulsory weekly diaries written by"
+                        "gloss": "Headteachers wrote weekly books from 1862"
                       },
                       {
                         "id": "kt2_3_s3_p1_t2",
                         "tier": 5,
-                        "label": "British headteachers from 1862",
+                        "label": "Logbooks recorded daily school events",
                         "lessonIndex": 2,
                         "stageIndex": 2,
                         "searchTerm": "School Logbooks",
-                        "gloss": "British headteachers from 1862"
+                        "gloss": "Logbooks recorded daily school events"
                       }
                     ]
                   },
@@ -947,25 +947,25 @@
                     "lessonIndex": 2,
                     "stageIndex": 2,
                     "searchTerm": "slate boards",
-                    "gloss": "Reusable grey stone writing tablets; used by Victorian pupils.",
+                    "gloss": "Reusable grey stone writing tablets used by Victorian pupils for sums beside the coal stove.",
                     "children": [
                       {
                         "id": "kt2_3_s3_p2_t1",
                         "tier": 5,
-                        "label": "Reusable grey stone writing tablets",
+                        "label": "Pupils wrote sums on grey slate boards",
                         "lessonIndex": 2,
                         "stageIndex": 2,
                         "searchTerm": "slate boards",
-                        "gloss": "Reusable grey stone writing tablets"
+                        "gloss": "Pupils wrote sums on grey slate boards"
                       },
                       {
                         "id": "kt2_3_s3_p2_t2",
                         "tier": 5,
-                        "label": "used by Victorian pupils",
+                        "label": "Slates wiped clean for reuse every lesson",
                         "lessonIndex": 2,
                         "stageIndex": 2,
                         "searchTerm": "slate boards",
-                        "gloss": "used by Victorian pupils"
+                        "gloss": "Slates wiped clean for reuse every lesson"
                       }
                     ]
                   },
@@ -977,25 +977,25 @@
                     "lessonIndex": 2,
                     "stageIndex": 2,
                     "searchTerm": "harvests",
-                    "gloss": "Autumn farm work that emptied; country classrooms in September.",
+                    "gloss": "Autumn farm work picking corn or potatoes that often emptied country classrooms.",
                     "children": [
                       {
                         "id": "kt2_3_s3_p3_t1",
                         "tier": 5,
-                        "label": "Autumn farm work that emptied",
+                        "label": "Autumn harvests emptied village classrooms",
                         "lessonIndex": 2,
                         "stageIndex": 2,
                         "searchTerm": "harvests",
-                        "gloss": "Autumn farm work that emptied"
+                        "gloss": "Autumn harvests emptied village classrooms"
                       },
                       {
                         "id": "kt2_3_s3_p3_t2",
                         "tier": 5,
-                        "label": "country classrooms in September",
+                        "label": "Snowstorms and measles also closed schools",
                         "lessonIndex": 2,
                         "stageIndex": 2,
                         "searchTerm": "harvests",
-                        "gloss": "country classrooms in September"
+                        "gloss": "Snowstorms and measles also closed schools"
                       }
                     ]
                   }
@@ -1033,25 +1033,25 @@
                     "lessonIndex": 3,
                     "stageIndex": 0,
                     "searchTerm": "market crosses",
-                    "gloss": "Roofed town shelters where country farmers; sold butter, wool, and grain.",
+                    "gloss": "Roofed town shelters like Wymondham’s 1618 cross where farmers sold butter, wool, and corn.",
                     "children": [
                       {
                         "id": "kt2_4_s1_p1_t1",
                         "tier": 5,
-                        "label": "Roofed town shelters where country farmers",
+                        "label": "Roofed halls kept market traders dry",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "market crosses",
-                        "gloss": "Roofed town shelters where country farmers"
+                        "gloss": "Roofed halls kept market traders dry"
                       },
                       {
                         "id": "kt2_4_s1_p1_t2",
                         "tier": 5,
-                        "label": "sold butter, wool, and grain",
+                        "label": "Farmers sold wool, butter, cheese, and corn",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "market crosses",
-                        "gloss": "sold butter, wool, and grain"
+                        "gloss": "Farmers sold wool, butter, cheese, and corn"
                       }
                     ]
                   },
@@ -1063,25 +1063,25 @@
                     "lessonIndex": 3,
                     "stageIndex": 0,
                     "searchTerm": "turnpike roads",
-                    "gloss": "Main 18th-century toll highways; maintained for horse-drawn coaches.",
+                    "gloss": "18th-century toll roads whose gate fees paid to smooth muddy lanes for horse coaches.",
                     "children": [
                       {
                         "id": "kt2_4_s1_p2_t1",
                         "tier": 5,
-                        "label": "Main 18th-century toll highways",
+                        "label": "Turnpike trusts charged tolls at road gates",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "turnpike roads",
-                        "gloss": "Main 18th-century toll highways"
+                        "gloss": "Turnpike trusts charged tolls at road gates"
                       },
                       {
                         "id": "kt2_4_s1_p2_t2",
                         "tier": 5,
-                        "label": "maintained for horse-drawn coaches",
+                        "label": "Tolls paid to smooth muddy coach highways",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "turnpike roads",
-                        "gloss": "maintained for horse-drawn coaches"
+                        "gloss": "Tolls paid to smooth muddy coach highways"
                       }
                     ]
                   },
@@ -1093,25 +1093,25 @@
                     "lessonIndex": 3,
                     "stageIndex": 0,
                     "searchTerm": "milestones",
-                    "gloss": "Carved roadside stones recording exact; miles to towns and London.",
+                    "gloss": "Carved roadside stones showing exact distances to nearby market towns and London.",
                     "children": [
                       {
                         "id": "kt2_4_s1_p3_t1",
                         "tier": 5,
-                        "label": "Carved roadside stones recording exact",
+                        "label": "Roadside stones carved with exact miles",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "milestones",
-                        "gloss": "Carved roadside stones recording exact"
+                        "gloss": "Roadside stones carved with exact miles"
                       },
                       {
                         "id": "kt2_4_s1_p3_t2",
                         "tier": 5,
-                        "label": "miles to towns and London",
+                        "label": "Milestones showed distance to market towns",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "milestones",
-                        "gloss": "miles to towns and London"
+                        "gloss": "Milestones showed distance to market towns"
                       }
                     ]
                   }
@@ -1135,25 +1135,25 @@
                     "lessonIndex": 3,
                     "stageIndex": 1,
                     "searchTerm": "narrowboats",
-                    "gloss": "Long, slim cargo boats pulled smoothly; along canals by one horse.",
+                    "gloss": "Slim cargo boats pulled smoothly along canals by one towpath horse carrying 30 tonnes.",
                     "children": [
                       {
                         "id": "kt2_4_s2_p1_t1",
                         "tier": 5,
-                        "label": "Long, slim cargo boats pulled smoothly",
+                        "label": "One horse pulled a 30-tonne narrowboat",
                         "lessonIndex": 3,
                         "stageIndex": 1,
                         "searchTerm": "narrowboats",
-                        "gloss": "Long, slim cargo boats pulled smoothly"
+                        "gloss": "One horse pulled a 30-tonne narrowboat"
                       },
                       {
                         "id": "kt2_4_s2_p1_t2",
                         "tier": 5,
-                        "label": "along canals by one horse",
+                        "label": "Smooth canals carried coal without breaking",
                         "lessonIndex": 3,
                         "stageIndex": 1,
                         "searchTerm": "narrowboats",
-                        "gloss": "along canals by one horse"
+                        "gloss": "Smooth canals carried coal without breaking"
                       }
                     ]
                   },
@@ -1165,25 +1165,25 @@
                     "lessonIndex": 3,
                     "stageIndex": 1,
                     "searchTerm": "canal locks",
-                    "gloss": "Water-filled chambers with wooden gates; lifting boats up hills.",
+                    "gloss": "Gated water chambers built like steps to lift heavy canal boats uphill and back down.",
                     "children": [
                       {
                         "id": "kt2_4_s2_p2_t1",
                         "tier": 5,
-                        "label": "Water-filled chambers with wooden gates",
+                        "label": "Gated water steps lifted boats uphill",
                         "lessonIndex": 3,
                         "stageIndex": 1,
                         "searchTerm": "canal locks",
-                        "gloss": "Water-filled chambers with wooden gates"
+                        "gloss": "Gated water steps lifted boats uphill"
                       },
                       {
                         "id": "kt2_4_s2_p2_t2",
                         "tier": 5,
-                        "label": "lifting boats up hills",
+                        "label": "Iron aqueducts carried canals over valleys",
                         "lessonIndex": 3,
                         "stageIndex": 1,
                         "searchTerm": "canal locks",
-                        "gloss": "lifting boats up hills"
+                        "gloss": "Iron aqueducts carried canals over valleys"
                       }
                     ]
                   },
@@ -1195,25 +1195,25 @@
                     "lessonIndex": 3,
                     "stageIndex": 1,
                     "searchTerm": "waterwheels",
-                    "gloss": "Giant riverside wheels turning; millstones and textile machinery.",
+                    "gloss": "Giant riverside wheels turned by fast water to power millstones and local workshops.",
                     "children": [
                       {
                         "id": "kt2_4_s2_p3_t1",
                         "tier": 5,
-                        "label": "Giant riverside wheels turning",
+                        "label": "Fast river streams turned giant waterwheels",
                         "lessonIndex": 3,
                         "stageIndex": 1,
                         "searchTerm": "waterwheels",
-                        "gloss": "Giant riverside wheels turning"
+                        "gloss": "Fast river streams turned giant waterwheels"
                       },
                       {
                         "id": "kt2_4_s2_p3_t2",
                         "tier": 5,
-                        "label": "millstones and textile machinery",
+                        "label": "Waterwheels powered riverside local mills",
                         "lessonIndex": 3,
                         "stageIndex": 1,
                         "searchTerm": "waterwheels",
-                        "gloss": "millstones and textile machinery"
+                        "gloss": "Waterwheels powered riverside local mills"
                       }
                     ]
                   }
@@ -1237,25 +1237,25 @@
                     "lessonIndex": 3,
                     "stageIndex": 2,
                     "searchTerm": "steam railways",
-                    "gloss": "Fast Victorian train lines linking; ports, mines, farms, and cities.",
+                    "gloss": "Fast Victorian train lines from the 1830s bringing fresh milk, fish, and vegetables to towns.",
                     "children": [
                       {
                         "id": "kt2_4_s3_p1_t1",
                         "tier": 5,
-                        "label": "Fast Victorian train lines linking",
+                        "label": "1830s steam trains linked British towns",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "steam railways",
-                        "gloss": "Fast Victorian train lines linking"
+                        "gloss": "1830s steam trains linked British towns"
                       },
                       {
                         "id": "kt2_4_s3_p1_t2",
                         "tier": 5,
-                        "label": "ports, mines, farms, and cities",
+                        "label": "Trains brought fresh milk and coastal fish",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "steam railways",
-                        "gloss": "ports, mines, farms, and cities"
+                        "gloss": "Trains brought fresh milk and coastal fish"
                       }
                     ]
                   },
@@ -1267,25 +1267,25 @@
                     "lessonIndex": 3,
                     "stageIndex": 2,
                     "searchTerm": "Station Road",
-                    "gloss": "Common street name still pointing to; a live or vanished station.",
+                    "gloss": "Common street name, alongside Mill Lane and Wharf Street, pointing to past local work.",
                     "children": [
                       {
                         "id": "kt2_4_s3_p2_t1",
                         "tier": 5,
-                        "label": "Common street name still pointing to",
+                        "label": "Street names mark vanished local workplaces",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "Station Road",
-                        "gloss": "Common street name still pointing to"
+                        "gloss": "Street names mark vanished local workplaces"
                       },
                       {
                         "id": "kt2_4_s3_p2_t2",
                         "tier": 5,
-                        "label": "a live or vanished station",
+                        "label": "Tannery Row and Station Road give clues",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "Station Road",
-                        "gloss": "a live or vanished station"
+                        "gloss": "Tannery Row and Station Road give clues"
                       }
                     ]
                   },
@@ -1297,25 +1297,25 @@
                     "lessonIndex": 3,
                     "stageIndex": 2,
                     "searchTerm": "branch lines",
-                    "gloss": "Smaller rural train routes, many turned; into walking trails after the 1960s.",
+                    "gloss": "Smaller rural train routes closed in the 1960s, many now turned into straight walking paths.",
                     "children": [
                       {
                         "id": "kt2_4_s3_p3_t1",
                         "tier": 5,
-                        "label": "Smaller rural train routes, many turned",
+                        "label": "Many rural branch lines closed in the 1960s",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "branch lines",
-                        "gloss": "Smaller rural train routes, many turned"
+                        "gloss": "Many rural branch lines closed in the 1960s"
                       },
                       {
                         "id": "kt2_4_s3_p3_t2",
                         "tier": 5,
-                        "label": "into walking trails after the 1960s",
+                        "label": "Old tracks became straight walking trails",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "branch lines",
-                        "gloss": "into walking trails after the 1960s"
+                        "gloss": "Old tracks became straight walking trails"
                       }
                     ]
                   }
@@ -1368,25 +1368,25 @@
                     "lessonIndex": 4,
                     "stageIndex": 0,
                     "searchTerm": "War Memorials",
-                    "gloss": "Local crosses and church; plaques naming fallen neighbours.",
+                    "gloss": "Over 100,000 local stone crosses and church plaques built by neighbours after 1918.",
                     "children": [
                       {
                         "id": "kt3_5_s1_p1_t1",
                         "tier": 5,
-                        "label": "Local crosses and church",
+                        "label": "Over 100,000 local memorials built 1918+",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "War Memorials",
-                        "gloss": "Local crosses and church"
+                        "gloss": "Over 100,000 local memorials built 1918+"
                       },
                       {
                         "id": "kt3_5_s1_p1_t2",
                         "tier": 5,
-                        "label": "plaques naming fallen neighbours",
+                        "label": "Communities honoured fallen buried abroad",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "War Memorials",
-                        "gloss": "plaques naming fallen neighbours"
+                        "gloss": "Communities honoured fallen buried abroad"
                       }
                     ]
                   },
@@ -1398,25 +1398,25 @@
                     "lessonIndex": 4,
                     "stageIndex": 0,
                     "searchTerm": "surnames",
-                    "gloss": "Family names carved in stone—often; brothers from one street.",
+                    "gloss": "Family names carved into stone memorials, often showing brothers from the same street.",
                     "children": [
                       {
                         "id": "kt3_5_s1_p2_t1",
                         "tier": 5,
-                        "label": "Family names carved in stone—often",
+                        "label": "Carved surnames often show local brothers",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "surnames",
-                        "gloss": "Family names carved in stone—often"
+                        "gloss": "Carved surnames often show local brothers"
                       },
                       {
                         "id": "kt3_5_s1_p2_t2",
                         "tier": 5,
-                        "label": "brothers from one street",
+                        "label": "Second World War names were added after 1945",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "surnames",
-                        "gloss": "brothers from one street"
+                        "gloss": "Second World War names were added after 1945"
                       }
                     ]
                   },
@@ -1428,25 +1428,25 @@
                     "lessonIndex": 4,
                     "stageIndex": 0,
                     "searchTerm": "poppy wreaths",
-                    "gloss": "Red Remembrance tributes laid at; local memorials each November.",
+                    "gloss": "Red Remembrance tributes laid by communities at local memorials every November.",
                     "children": [
                       {
                         "id": "kt3_5_s1_p3_t1",
                         "tier": 5,
-                        "label": "Red Remembrance tributes laid at",
+                        "label": "Neighbours lay red poppies each November",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "poppy wreaths",
-                        "gloss": "Red Remembrance tributes laid at"
+                        "gloss": "Neighbours lay red poppies each November"
                       },
                       {
                         "id": "kt3_5_s1_p3_t2",
                         "tier": 5,
-                        "label": "local memorials each November",
+                        "label": "Plaques keep local service memories alive",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "poppy wreaths",
-                        "gloss": "local memorials each November"
+                        "gloss": "Plaques keep local service memories alive"
                       }
                     ]
                   }
@@ -1470,25 +1470,25 @@
                     "lessonIndex": 4,
                     "stageIndex": 1,
                     "searchTerm": "Fabian Ware",
-                    "gloss": "Red Cross commander who founded the; War Graves Commission in 1917.",
+                    "gloss": "Red Cross leader who recorded graves and founded the War Graves Commission in 1917.",
                     "children": [
                       {
                         "id": "kt3_5_s2_p1_t1",
                         "tier": 5,
-                        "label": "Red Cross commander who founded the",
+                        "label": "Fabian Ware mapped unmarked war graves",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "Fabian Ware",
-                        "gloss": "Red Cross commander who founded the"
+                        "gloss": "Fabian Ware mapped unmarked war graves"
                       },
                       {
                         "id": "kt3_5_s2_p1_t2",
                         "tier": 5,
-                        "label": "War Graves Commission in 1917",
+                        "label": "Founded War Graves Commission in 1917",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "Fabian Ware",
-                        "gloss": "War Graves Commission in 1917"
+                        "gloss": "Founded War Graves Commission in 1917"
                       }
                     ]
                   },
@@ -1500,25 +1500,25 @@
                     "lessonIndex": 4,
                     "stageIndex": 1,
                     "searchTerm": "Portland stone",
-                    "gloss": "Pale Dorset limestone used; for uniform CWGC headstones.",
+                    "gloss": "Pale limestone used so generals and privates received identical white headstones.",
                     "children": [
                       {
                         "id": "kt3_5_s2_p2_t1",
                         "tier": 5,
-                        "label": "Pale Dorset limestone used",
+                        "label": "All ranks received identical white stones",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "Portland stone",
-                        "gloss": "Pale Dorset limestone used"
+                        "gloss": "All ranks received identical white stones"
                       },
                       {
                         "id": "kt3_5_s2_p2_t2",
                         "tier": 5,
-                        "label": "for uniform CWGC headstones",
+                        "label": "Pale Portland limestone resists weathering",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "Portland stone",
-                        "gloss": "for uniform CWGC headstones"
+                        "gloss": "Pale Portland limestone resists weathering"
                       }
                     ]
                   },
@@ -1530,25 +1530,25 @@
                     "lessonIndex": 4,
                     "stageIndex": 1,
                     "searchTerm": "regiments",
-                    "gloss": "County or city army units; whose badges appear on headstones.",
+                    "gloss": "County or city army units whose badges are carved onto white war grave headstones.",
                     "children": [
                       {
                         "id": "kt3_5_s2_p3_t1",
                         "tier": 5,
-                        "label": "County or city army units",
+                        "label": "Regiment badges appear on white headstones",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "regiments",
-                        "gloss": "County or city army units"
+                        "gloss": "Regiment badges appear on white headstones"
                       },
                       {
                         "id": "kt3_5_s2_p3_t2",
                         "tier": 5,
-                        "label": "whose badges appear on headstones",
+                        "label": "Unknown soldiers say Known Unto God",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "regiments",
-                        "gloss": "whose badges appear on headstones"
+                        "gloss": "Unknown soldiers say Known Unto God"
                       }
                     ]
                   }
@@ -1572,25 +1572,25 @@
                     "lessonIndex": 4,
                     "stageIndex": 2,
                     "searchTerm": "memorial plaques",
-                    "gloss": "Round bronze WWI medallions cast; with each fallen person’s name.",
+                    "gloss": "Round bronze WWI plaques nicknamed the Dead Man’s Penny, given equally to families.",
                     "children": [
                       {
                         "id": "kt3_5_s3_p1_t1",
                         "tier": 5,
-                        "label": "Round bronze WWI medallions cast",
+                        "label": "Bronze WWI plaques named fallen soldiers",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "memorial plaques",
-                        "gloss": "Round bronze WWI medallions cast"
+                        "gloss": "Bronze WWI plaques named fallen soldiers"
                       },
                       {
                         "id": "kt3_5_s3_p1_t2",
                         "tier": 5,
-                        "label": "with each fallen person’s name",
+                        "label": "Nicknamed the Dead Man’s Penny by families",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "memorial plaques",
-                        "gloss": "with each fallen person’s name"
+                        "gloss": "Nicknamed the Dead Man’s Penny by families"
                       }
                     ]
                   },
@@ -1602,25 +1602,25 @@
                     "lessonIndex": 4,
                     "stageIndex": 2,
                     "searchTerm": "service medals",
-                    "gloss": "Silver and rainbow campaign ribbons; awarded for wartime service.",
+                    "gloss": "Silver wartime medals and War Graves registers showing a soldier’s unit, age, and home.",
                     "children": [
                       {
                         "id": "kt3_5_s3_p2_t1",
                         "tier": 5,
-                        "label": "Silver and rainbow campaign ribbons",
+                        "label": "Wartime silver medals honour fallen troops",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "service medals",
-                        "gloss": "Silver and rainbow campaign ribbons"
+                        "gloss": "Wartime silver medals honour fallen troops"
                       },
                       {
                         "id": "kt3_5_s3_p2_t2",
                         "tier": 5,
-                        "label": "awarded for wartime service",
+                        "label": "CWGC registers show age, unit, and home",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "service medals",
-                        "gloss": "awarded for wartime service"
+                        "gloss": "CWGC registers show age, unit, and home"
                       }
                     ]
                   },
@@ -1632,25 +1632,25 @@
                     "lessonIndex": 4,
                     "stageIndex": 2,
                     "searchTerm": "local newspapers",
-                    "gloss": "Wartime town papers printing soldiers’; letters, photos, and tributes.",
+                    "gloss": "Library wartime newspapers and 1911 censuses that trace carved names back to local streets.",
                     "children": [
                       {
                         "id": "kt3_5_s3_p3_t1",
                         "tier": 5,
-                        "label": "Wartime town papers printing soldiers’",
+                        "label": "1911 censuses trace a name to one house",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "local newspapers",
-                        "gloss": "Wartime town papers printing soldiers’"
+                        "gloss": "1911 censuses trace a name to one house"
                       },
                       {
                         "id": "kt3_5_s3_p3_t2",
                         "tier": 5,
-                        "label": "letters, photos, and tributes",
+                        "label": "Wartime papers printed letters and tributes",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "local newspapers",
-                        "gloss": "letters, photos, and tributes"
+                        "gloss": "Wartime papers printed letters and tributes"
                       }
                     ]
                   }
@@ -1662,7 +1662,7 @@
             "id": "kt3_6",
             "code": "6",
             "tier": 2,
-            "label": "6. Living Memory, Oral History and Saving Local Heritage",
+            "label": "6. Living Memory and Saving Local Heritage",
             "dateChip": "1895–Present",
             "lessonIndex": 5,
             "stageIndex": 0,
@@ -1688,25 +1688,25 @@
                     "lessonIndex": 5,
                     "stageIndex": 0,
                     "searchTerm": "oral history",
-                    "gloss": "Recording older people’s spoken memories; of everyday past life.",
+                    "gloss": "Recording older neighbours’ spoken memories of everyday life with clear permission first.",
                     "children": [
                       {
                         "id": "kt3_6_s1_p1_t1",
                         "tier": 5,
-                        "label": "Recording older people’s spoken memories",
+                        "label": "Ask clear consent before recording stories",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "oral history",
-                        "gloss": "Recording older people’s spoken memories"
+                        "gloss": "Ask clear consent before recording stories"
                       },
                       {
                         "id": "kt3_6_s1_p1_t2",
                         "tier": 5,
-                        "label": "of everyday past life",
+                        "label": "Interviews capture post-1945 daily life",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "oral history",
-                        "gloss": "of everyday past life"
+                        "gloss": "Interviews capture post-1945 daily life"
                       }
                     ]
                   },
@@ -1718,25 +1718,25 @@
                     "lessonIndex": 5,
                     "stageIndex": 0,
                     "searchTerm": "shillings",
-                    "gloss": "Pre-decimal British coins used before; Decimal Day in February 1971.",
+                    "gloss": "Pre-decimal British coins worth twelve pennies before Decimal Day in February 1971.",
                     "children": [
                       {
                         "id": "kt3_6_s1_p2_t1",
                         "tier": 5,
-                        "label": "Pre-decimal British coins used before",
+                        "label": "Twelve-penny shillings ran until 1971",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "shillings",
-                        "gloss": "Pre-decimal British coins used before"
+                        "gloss": "Twelve-penny shillings ran until 1971"
                       },
                       {
                         "id": "kt3_6_s1_p2_t2",
                         "tier": 5,
-                        "label": "Decimal Day in February 1971",
+                        "label": "1971 Decimal coins introduced 100 new pence",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "shillings",
-                        "gloss": "Decimal Day in February 1971"
+                        "gloss": "1971 Decimal coins introduced 100 new pence"
                       }
                     ]
                   },
@@ -1748,25 +1748,25 @@
                     "lessonIndex": 5,
                     "stageIndex": 0,
                     "searchTerm": "archive photos",
-                    "gloss": "Dated street photographs used; to cross-check spoken memories.",
+                    "gloss": "Dated street photographs used by historians to check spoken memories and exact years.",
                     "children": [
                       {
                         "id": "kt3_6_s1_p3_t1",
                         "tier": 5,
-                        "label": "Dated street photographs used",
+                        "label": "Dated street photos check spoken memories",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "archive photos",
-                        "gloss": "Dated street photographs used"
+                        "gloss": "Dated street photos check spoken memories"
                       },
                       {
                         "id": "kt3_6_s1_p3_t2",
                         "tier": 5,
-                        "label": "to cross-check spoken memories",
+                        "label": "Photos show old grocers and street signs",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "archive photos",
-                        "gloss": "to cross-check spoken memories"
+                        "gloss": "Photos show old grocers and street signs"
                       }
                     ]
                   }
@@ -1790,25 +1790,25 @@
                     "lessonIndex": 5,
                     "stageIndex": 1,
                     "searchTerm": "Octavia Hill",
-                    "gloss": "Social reformer who co-founded the; National Trust in 1895.",
+                    "gloss": "Social reformer who co-founded the National Trust in 1895 to guard green spaces.",
                     "children": [
                       {
                         "id": "kt3_6_s2_p1_t1",
                         "tier": 5,
-                        "label": "Social reformer who co-founded the",
+                        "label": "Octavia Hill co-founded the National Trust",
                         "lessonIndex": 5,
                         "stageIndex": 1,
                         "searchTerm": "Octavia Hill",
-                        "gloss": "Social reformer who co-founded the"
+                        "gloss": "Octavia Hill co-founded the National Trust"
                       },
                       {
                         "id": "kt3_6_s2_p1_t2",
                         "tier": 5,
-                        "label": "National Trust in 1895",
+                        "label": "Charity began in 1895 to save open spaces",
                         "lessonIndex": 5,
                         "stageIndex": 1,
                         "searchTerm": "Octavia Hill",
-                        "gloss": "National Trust in 1895"
+                        "gloss": "Charity began in 1895 to save open spaces"
                       }
                     ]
                   },
@@ -1820,25 +1820,25 @@
                     "lessonIndex": 5,
                     "stageIndex": 1,
                     "searchTerm": "National Trust",
-                    "gloss": "Charity protecting historic buildings,; mills, coasts, and countryside.",
+                    "gloss": "Charity protecting historic houses, mills, coasts, and green countryside across Britain.",
                     "children": [
                       {
                         "id": "kt3_6_s2_p2_t1",
                         "tier": 5,
-                        "label": "Charity protecting historic buildings,",
+                        "label": "Protects historic houses, mills, and coasts",
                         "lessonIndex": 5,
                         "stageIndex": 1,
                         "searchTerm": "National Trust",
-                        "gloss": "Charity protecting historic buildings,"
+                        "gloss": "Protects historic houses, mills, and coasts"
                       },
                       {
                         "id": "kt3_6_s2_p2_t2",
                         "tier": 5,
-                        "label": "mills, coasts, and countryside",
+                        "label": "London’s Blue Plaques began back in 1866",
                         "lessonIndex": 5,
                         "stageIndex": 1,
                         "searchTerm": "National Trust",
-                        "gloss": "mills, coasts, and countryside"
+                        "gloss": "London’s Blue Plaques began back in 1866"
                       }
                     ]
                   },
@@ -1850,25 +1850,25 @@
                     "lessonIndex": 5,
                     "stageIndex": 1,
                     "searchTerm": "Listed Buildings",
-                    "gloss": "Historic structures protected from demolitio; by law since 1947.",
+                    "gloss": "Historic structures protected by law since 1947 so they cannot be knocked down freely.",
                     "children": [
                       {
                         "id": "kt3_6_s2_p3_t1",
                         "tier": 5,
-                        "label": "Historic structures protected from demolitio",
+                        "label": "1947 law protects Listed Buildings",
                         "lessonIndex": 5,
                         "stageIndex": 1,
                         "searchTerm": "Listed Buildings",
-                        "gloss": "Historic structures protected from demolitio"
+                        "gloss": "1947 law protects Listed Buildings"
                       },
                       {
                         "id": "kt3_6_s2_p3_t2",
                         "tier": 5,
-                        "label": "by law since 1947",
+                        "label": "Grade I tops protected historic buildings",
                         "lessonIndex": 5,
                         "stageIndex": 1,
                         "searchTerm": "Listed Buildings",
-                        "gloss": "by law since 1947"
+                        "gloss": "Grade I tops protected historic buildings"
                       }
                     ]
                   }
@@ -1892,25 +1892,25 @@
                     "lessonIndex": 5,
                     "stageIndex": 2,
                     "searchTerm": "Heritage Trails",
-                    "gloss": "Mapped walking routes connecting local; historic stops and stories.",
+                    "gloss": "Mapped walking routes linking local historic buildings, plaques, and community stories.",
                     "children": [
                       {
                         "id": "kt3_6_s3_p1_t1",
                         "tier": 5,
-                        "label": "Mapped walking routes connecting local",
+                        "label": "Walking trails link local historic stops",
                         "lessonIndex": 5,
                         "stageIndex": 2,
                         "searchTerm": "Heritage Trails",
-                        "gloss": "Mapped walking routes connecting local"
+                        "gloss": "Walking trails link local historic stops"
                       },
                       {
                         "id": "kt3_6_s3_p1_t2",
                         "tier": 5,
-                        "label": "historic stops and stories",
+                        "label": "Trails share plaques, maps, and stories",
                         "lessonIndex": 5,
                         "stageIndex": 2,
                         "searchTerm": "Heritage Trails",
-                        "gloss": "historic stops and stories"
+                        "gloss": "Trails share plaques, maps, and stories"
                       }
                     ]
                   },
@@ -1922,25 +1922,25 @@
                     "lessonIndex": 5,
                     "stageIndex": 2,
                     "searchTerm": "county archives",
-                    "gloss": "Free public record offices holding; local maps, censuses, and logbooks.",
+                    "gloss": "Free County Record Offices and libraries holding local maps, censuses, and school logbooks.",
                     "children": [
                       {
                         "id": "kt3_6_s3_p2_t1",
                         "tier": 5,
-                        "label": "Free public record offices holding",
+                        "label": "Record offices hold maps and censuses",
                         "lessonIndex": 5,
                         "stageIndex": 2,
                         "searchTerm": "county archives",
-                        "gloss": "Free public record offices holding"
+                        "gloss": "Record offices hold maps and censuses"
                       },
                       {
                         "id": "kt3_6_s3_p2_t2",
                         "tier": 5,
-                        "label": "local maps, censuses, and logbooks",
+                        "label": "Local libraries share trails with visitors",
                         "lessonIndex": 5,
                         "stageIndex": 2,
                         "searchTerm": "county archives",
-                        "gloss": "local maps, censuses, and logbooks"
+                        "gloss": "Local libraries share trails with visitors"
                       }
                     ]
                   },
@@ -1952,25 +1952,25 @@
                     "lessonIndex": 5,
                     "stageIndex": 2,
                     "searchTerm": "doorstep clues",
-                    "gloss": "Everyday street names, postboxes,; benchmarks, and buildings outside.",
+                    "gloss": "Everyday street names, postboxes, benchmarks, and buildings waiting on your doorstep.",
                     "children": [
                       {
                         "id": "kt3_6_s3_p3_t1",
                         "tier": 5,
-                        "label": "Everyday street names, postboxes,",
+                        "label": "Every street holds settler and map clues",
                         "lessonIndex": 5,
                         "stageIndex": 2,
                         "searchTerm": "doorstep clues",
-                        "gloss": "Everyday street names, postboxes,"
+                        "gloss": "Every street holds settler and map clues"
                       },
                       {
                         "id": "kt3_6_s3_p3_t2",
                         "tier": 5,
-                        "label": "benchmarks, and buildings outside",
+                        "label": "Bricks, postboxes, and memorials tell stories",
                         "lessonIndex": 5,
                         "stageIndex": 2,
                         "searchTerm": "doorstep clues",
-                        "gloss": "benchmarks, and buildings outside"
+                        "gloss": "Bricks, postboxes, and memorials tell stories"
                       }
                     ]
                   }

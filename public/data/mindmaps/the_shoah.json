@@ -2032,7 +2032,7 @@
                     "lessonIndex": 4,
                     "stageIndex": 3,
                     "searchTerm": "Jürgen Stroop",
-                    "gloss": "Stroop burned Warsaw block-by-block; Shut Treblinka and Sobibór after.",
+                    "gloss": "Stroop burned Warsaw block-by-block; SS closed Treblinka and Sobibór after 1943 revolts.",
                     "children": [
                       {
                         "id": "kt2_l5_s3_c3_t1",
@@ -2046,11 +2046,11 @@
                       {
                         "id": "kt2_l5_s3_c3_t2",
                         "tier": 5,
-                        "label": "Shut Treblinka and Sobibór after",
+                        "label": "Closed Treblinka & Sobibór after 1943 revolts",
                         "lessonIndex": 4,
                         "stageIndex": 3,
                         "searchTerm": "Jürgen Stroop",
-                        "gloss": "Shut Treblinka and Sobibór after"
+                        "gloss": "Closed Treblinka & Sobibór after 1943 revolts"
                       }
                     ]
                   },

@@ -32,7 +32,7 @@
             "id": "kt1_1",
             "code": "1",
             "tier": 2,
-            "label": "1. Young Queen Victoria, Steam Railways and Shrinking Britain",
+            "label": "1. Queen Victoria and Steam Railways",
             "dateChip": "1837–1860",
             "lessonIndex": 0,
             "stageIndex": 0,
@@ -58,25 +58,25 @@
                     "lessonIndex": 0,
                     "stageIndex": 0,
                     "searchTerm": "1837",
-                    "gloss": "Year eighteen-year-old Victoria inherited; the British throne.",
+                    "gloss": "Year eighteen-year-old Victoria inherited the British throne at Kensington Palace.",
                     "children": [
                       {
                         "id": "kt1_1_s1_p1_t1",
                         "tier": 5,
-                        "label": "Year eighteen-year-old Victoria inherited",
+                        "label": "Victoria became queen aged 18 in 1837",
                         "lessonIndex": 0,
                         "stageIndex": 0,
                         "searchTerm": "1837",
-                        "gloss": "Year eighteen-year-old Victoria inherited"
+                        "gloss": "Victoria became queen aged 18 in 1837"
                       },
                       {
                         "id": "kt1_1_s1_p1_t2",
                         "tier": 5,
-                        "label": "the British throne",
+                        "label": "Parliament passed laws while Victoria reigned",
                         "lessonIndex": 0,
                         "stageIndex": 0,
                         "searchTerm": "1837",
-                        "gloss": "the British throne"
+                        "gloss": "Parliament passed laws while Victoria reigned"
                       }
                     ]
                   },
@@ -88,25 +88,25 @@
                     "lessonIndex": 0,
                     "stageIndex": 0,
                     "searchTerm": "Prince Albert",
-                    "gloss": "Victoria’s husband who championed; British science and engineering.",
+                    "gloss": "Queen Victoria’s husband from 1840 who championed British science, art, and engineering.",
                     "children": [
                       {
                         "id": "kt1_1_s1_p2_t1",
                         "tier": 5,
-                        "label": "Victoria’s husband who championed",
+                        "label": "Victoria married Prince Albert in 1840",
                         "lessonIndex": 0,
                         "stageIndex": 0,
                         "searchTerm": "Prince Albert",
-                        "gloss": "Victoria’s husband who championed"
+                        "gloss": "Victoria married Prince Albert in 1840"
                       },
                       {
                         "id": "kt1_1_s1_p2_t2",
                         "tier": 5,
-                        "label": "British science and engineering",
+                        "label": "Albert championed science and engineering",
                         "lessonIndex": 0,
                         "stageIndex": 0,
                         "searchTerm": "Prince Albert",
-                        "gloss": "British science and engineering"
+                        "gloss": "Albert championed science and engineering"
                       }
                     ]
                   },
@@ -118,25 +118,25 @@
                     "lessonIndex": 0,
                     "stageIndex": 0,
                     "searchTerm": "Paddington",
-                    "gloss": "London station reached by Victoria’s; first train ride in 1842.",
+                    "gloss": "London station where Victoria finished her first steam train journey in June 1842.",
                     "children": [
                       {
                         "id": "kt1_1_s1_p3_t1",
                         "tier": 5,
-                        "label": "London station reached by Victoria’s",
+                        "label": "Victoria rode her first steam train in 1842",
                         "lessonIndex": 0,
                         "stageIndex": 0,
                         "searchTerm": "Paddington",
-                        "gloss": "London station reached by Victoria’s"
+                        "gloss": "Victoria rode her first steam train in 1842"
                       },
                       {
                         "id": "kt1_1_s1_p3_t2",
                         "tier": 5,
-                        "label": "first train ride in 1842",
+                        "label": "Her Paddington trip showed trains were safe",
                         "lessonIndex": 0,
                         "stageIndex": 0,
                         "searchTerm": "Paddington",
-                        "gloss": "first train ride in 1842"
+                        "gloss": "Her Paddington trip showed trains were safe"
                       }
                     ]
                   }
@@ -160,25 +160,25 @@
                     "lessonIndex": 0,
                     "stageIndex": 1,
                     "searchTerm": "navvies",
-                    "gloss": "Hardworking labourers who dug railway; cuttings and laid iron tracks.",
+                    "gloss": "Strong labourers who dug railway cuttings by hand and laid around 6,000 miles of track.",
                     "children": [
                       {
                         "id": "kt1_1_s2_p1_t1",
                         "tier": 5,
-                        "label": "Hardworking labourers who dug railway",
+                        "label": "Navvies dug cuttings with picks and shovels",
                         "lessonIndex": 0,
                         "stageIndex": 1,
                         "searchTerm": "navvies",
-                        "gloss": "Hardworking labourers who dug railway"
+                        "gloss": "Navvies dug cuttings with picks and shovels"
                       },
                       {
                         "id": "kt1_1_s2_p1_t2",
                         "tier": 5,
-                        "label": "cuttings and laid iron tracks",
+                        "label": "Workers laid around 6,000 miles of iron track",
                         "lessonIndex": 0,
                         "stageIndex": 1,
                         "searchTerm": "navvies",
-                        "gloss": "cuttings and laid iron tracks"
+                        "gloss": "Workers laid around 6,000 miles of iron track"
                       }
                     ]
                   },
@@ -190,25 +190,25 @@
                     "lessonIndex": 0,
                     "stageIndex": 1,
                     "searchTerm": "Box Tunnel",
-                    "gloss": "Two-mile rock tunnel blasted by Brunel; on the Great Western line.",
+                    "gloss": "Two-mile hillside rock tunnel blasted by Brunel on his Great Western Railway.",
                     "children": [
                       {
                         "id": "kt1_1_s2_p2_t1",
                         "tier": 5,
-                        "label": "Two-mile rock tunnel blasted by Brunel",
+                        "label": "Brunel blasted the two-mile Box Tunnel",
                         "lessonIndex": 0,
                         "stageIndex": 1,
                         "searchTerm": "Box Tunnel",
-                        "gloss": "Two-mile rock tunnel blasted by Brunel"
+                        "gloss": "Brunel blasted the two-mile Box Tunnel"
                       },
                       {
                         "id": "kt1_1_s2_p2_t2",
                         "tier": 5,
-                        "label": "on the Great Western line",
+                        "label": "Great Western Railway linked London to Bristol",
                         "lessonIndex": 0,
                         "stageIndex": 1,
                         "searchTerm": "Box Tunnel",
-                        "gloss": "on the Great Western line"
+                        "gloss": "Great Western Railway linked London to Bristol"
                       }
                     ]
                   },
@@ -220,25 +220,25 @@
                     "lessonIndex": 0,
                     "stageIndex": 1,
                     "searchTerm": "SS Great Britain",
-                    "gloss": "Brunel’s pioneering iron-hulled; screw-propeller ocean steamship.",
+                    "gloss": "Isambard Kingdom Brunel’s pioneering iron-hulled steamship built to cross the ocean.",
                     "children": [
                       {
                         "id": "kt1_1_s2_p3_t1",
                         "tier": 5,
-                        "label": "Brunel’s pioneering iron-hulled",
+                        "label": "Brunel launched the iron ship SS Great Britain",
                         "lessonIndex": 0,
                         "stageIndex": 1,
                         "searchTerm": "SS Great Britain",
-                        "gloss": "Brunel’s pioneering iron-hulled"
+                        "gloss": "Brunel launched the iron ship SS Great Britain"
                       },
                       {
                         "id": "kt1_1_s2_p3_t2",
                         "tier": 5,
-                        "label": "screw-propeller ocean steamship",
+                        "label": "Fast trains brought fresh milk and fish daily",
                         "lessonIndex": 0,
                         "stageIndex": 1,
                         "searchTerm": "SS Great Britain",
-                        "gloss": "screw-propeller ocean steamship"
+                        "gloss": "Fast trains brought fresh milk and fish daily"
                       }
                     ]
                   }
@@ -262,25 +262,25 @@
                     "lessonIndex": 0,
                     "stageIndex": 2,
                     "searchTerm": "Greenwich",
-                    "gloss": "London observatory time adopted across; stations as shared Railway Time.",
+                    "gloss": "Shared Greenwich Railway Time adopted by stations so Britain ran on one national timetable.",
                     "children": [
                       {
                         "id": "kt1_1_s3_p1_t1",
                         "tier": 5,
-                        "label": "London observatory time adopted across",
+                        "label": "Stations adopted shared Greenwich Railway Time",
                         "lessonIndex": 0,
                         "stageIndex": 2,
                         "searchTerm": "Greenwich",
-                        "gloss": "London observatory time adopted across"
+                        "gloss": "Stations adopted shared Greenwich Railway Time"
                       },
                       {
                         "id": "kt1_1_s3_p1_t2",
                         "tier": 5,
-                        "label": "stations as shared Railway Time",
+                        "label": "One national timetable stopped train crashes",
                         "lessonIndex": 0,
                         "stageIndex": 2,
                         "searchTerm": "Greenwich",
-                        "gloss": "stations as shared Railway Time"
+                        "gloss": "One national timetable stopped train crashes"
                       }
                     ]
                   },
@@ -292,25 +292,25 @@
                     "lessonIndex": 0,
                     "stageIndex": 2,
                     "searchTerm": "Penny Black",
-                    "gloss": "World’s first sticky one-penny stamp; launched in May 1840.",
+                    "gloss": "World’s first sticky one-penny stamp, launched by Sir Rowland Hill in May 1840.",
                     "children": [
                       {
                         "id": "kt1_1_s3_p2_t1",
                         "tier": 5,
-                        "label": "World’s first sticky one-penny stamp",
+                        "label": "Rowland Hill launched the Penny Black in 1840",
                         "lessonIndex": 0,
                         "stageIndex": 2,
                         "searchTerm": "Penny Black",
-                        "gloss": "World’s first sticky one-penny stamp"
+                        "gloss": "Rowland Hill launched the Penny Black in 1840"
                       },
                       {
                         "id": "kt1_1_s3_p2_t2",
                         "tier": 5,
-                        "label": "launched in May 1840",
+                        "label": "Anyone could send a letter for just one penny",
                         "lessonIndex": 0,
                         "stageIndex": 2,
                         "searchTerm": "Penny Black",
-                        "gloss": "launched in May 1840"
+                        "gloss": "Anyone could send a letter for just one penny"
                       }
                     ]
                   },
@@ -322,25 +322,25 @@
                     "lessonIndex": 0,
                     "stageIndex": 2,
                     "searchTerm": "V.R.",
-                    "gloss": "Royal initials for Victoria Regina cast; onto red iron pillar boxes.",
+                    "gloss": "Royal initials for Victoria Regina cast onto red iron postboxes across Britain.",
                     "children": [
                       {
                         "id": "kt1_1_s3_p3_t1",
                         "tier": 5,
-                        "label": "Royal initials for Victoria Regina cast",
+                        "label": "V.R. stands for Latin Victoria Regina",
                         "lessonIndex": 0,
                         "stageIndex": 2,
                         "searchTerm": "V.R.",
-                        "gloss": "Royal initials for Victoria Regina cast"
+                        "gloss": "V.R. stands for Latin Victoria Regina"
                       },
                       {
                         "id": "kt1_1_s3_p3_t2",
                         "tier": 5,
-                        "label": "onto red iron pillar boxes",
+                        "label": "Red V.R. postboxes helped families post mail",
                         "lessonIndex": 0,
                         "stageIndex": 2,
                         "searchTerm": "V.R.",
-                        "gloss": "onto red iron pillar boxes"
+                        "gloss": "Red V.R. postboxes helped families post mail"
                       }
                     ]
                   }
@@ -352,7 +352,7 @@
             "id": "kt1_2",
             "code": "2",
             "tier": 2,
-            "label": "2. Chimneys, Cotton Mills and Children Underground",
+            "label": "2. Cotton Mills and Children Underground",
             "dateChip": "1837–1850",
             "lessonIndex": 1,
             "stageIndex": 0,
@@ -378,25 +378,25 @@
                     "lessonIndex": 1,
                     "stageIndex": 0,
                     "searchTerm": "Cottonopolis",
-                    "gloss": "Victorian nickname for smoky Manchester; packed with steam cotton mills.",
+                    "gloss": "Victorian nickname for smoky Manchester because it was packed with steam cotton mills.",
                     "children": [
                       {
                         "id": "kt1_2_s1_p1_t1",
                         "tier": 5,
-                        "label": "Victorian nickname for smoky Manchester",
+                        "label": "Manchester was nicknamed smoky Cottonopolis",
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "searchTerm": "Cottonopolis",
-                        "gloss": "Victorian nickname for smoky Manchester"
+                        "gloss": "Manchester was nicknamed smoky Cottonopolis"
                       },
                       {
                         "id": "kt1_2_s1_p1_t2",
                         "tier": 5,
-                        "label": "packed with steam cotton mills",
+                        "label": "Tall mill chimneys turned daytime skies grey",
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "searchTerm": "Cottonopolis",
-                        "gloss": "packed with steam cotton mills"
+                        "gloss": "Tall mill chimneys turned daytime skies grey"
                       }
                     ]
                   },
@@ -408,25 +408,25 @@
                     "lessonIndex": 1,
                     "stageIndex": 0,
                     "searchTerm": "1851",
-                    "gloss": "Census year proving more Britons lived; in towns than in the countryside.",
+                    "gloss": "Historic Census year proving more Britons lived in towns than in the countryside.",
                     "children": [
                       {
                         "id": "kt1_2_s1_p2_t1",
                         "tier": 5,
-                        "label": "Census year proving more Britons lived",
+                        "label": "1851 Census showed most Britons lived in towns",
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "searchTerm": "1851",
-                        "gloss": "Census year proving more Britons lived"
+                        "gloss": "1851 Census showed most Britons lived in towns"
                       },
                       {
                         "id": "kt1_2_s1_p2_t2",
                         "tier": 5,
-                        "label": "in towns than in the countryside",
+                        "label": "Country families moved to northern mill towns",
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "searchTerm": "1851",
-                        "gloss": "in towns than in the countryside"
+                        "gloss": "Country families moved to northern mill towns"
                       }
                     ]
                   },
@@ -438,25 +438,25 @@
                     "lessonIndex": 1,
                     "stageIndex": 0,
                     "searchTerm": "cellars",
-                    "gloss": "Damp, crowded basement rooms rented; by poor factory families.",
+                    "gloss": "Damp, crowded basement rooms rented by poor factory families beside muddy lanes.",
                     "children": [
                       {
                         "id": "kt1_2_s1_p3_t1",
                         "tier": 5,
-                        "label": "Damp, crowded basement rooms rented",
+                        "label": "Poor workers squeezed into damp brick cellars",
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "searchTerm": "cellars",
-                        "gloss": "Damp, crowded basement rooms rented"
+                        "gloss": "Poor workers squeezed into damp brick cellars"
                       },
                       {
                         "id": "kt1_2_s1_p3_t2",
                         "tier": 5,
-                        "label": "by poor factory families",
+                        "label": "Low adult wages forced children to earn pay",
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "searchTerm": "cellars",
-                        "gloss": "by poor factory families"
+                        "gloss": "Low adult wages forced children to earn pay"
                       }
                     ]
                   }
@@ -480,25 +480,25 @@
                     "lessonIndex": 1,
                     "stageIndex": 1,
                     "searchTerm": "twelve-hour",
-                    "gloss": "Exhausting daily factory shift worked by; children six days a week.",
+                    "gloss": "Exhausting daily factory shifts worked by Lancashire mill children for six days a week.",
                     "children": [
                       {
                         "id": "kt1_2_s2_p1_t1",
                         "tier": 5,
-                        "label": "Exhausting daily factory shift worked by",
+                        "label": "Children worked twelve-hour cotton mill shifts",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "twelve-hour",
-                        "gloss": "Exhausting daily factory shift worked by"
+                        "gloss": "Children worked twelve-hour cotton mill shifts"
                       },
                       {
                         "id": "kt1_2_s2_p1_t2",
                         "tier": 5,
-                        "label": "children six days a week",
+                        "label": "Overseers fined workers arriving minutes late",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "twelve-hour",
-                        "gloss": "children six days a week"
+                        "gloss": "Overseers fined workers arriving minutes late"
                       }
                     ]
                   },
@@ -510,25 +510,25 @@
                     "lessonIndex": 1,
                     "stageIndex": 1,
                     "searchTerm": "piecers",
-                    "gloss": "Nimble children leaning over spinning; frames to tie broken threads.",
+                    "gloss": "Nimble children who leaned over whirring spinning frames to twist snapped cotton threads.",
                     "children": [
                       {
                         "id": "kt1_2_s2_p2_t1",
                         "tier": 5,
-                        "label": "Nimble children leaning over spinning",
+                        "label": "Piecers leaned over frames to tie snapped yarn",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "piecers",
-                        "gloss": "Nimble children leaning over spinning"
+                        "gloss": "Piecers leaned over frames to tie snapped yarn"
                       },
                       {
                         "id": "kt1_2_s2_p2_t2",
                         "tier": 5,
-                        "label": "frames to tie broken threads",
+                        "label": "Thick white cotton dust caused winter coughs",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "piecers",
-                        "gloss": "frames to tie broken threads"
+                        "gloss": "Thick white cotton dust caused winter coughs"
                       }
                     ]
                   },
@@ -540,25 +540,25 @@
                     "lessonIndex": 1,
                     "stageIndex": 1,
                     "searchTerm": "power looms",
-                    "gloss": "Deafening steam-driven weaving machines; that scavengers crawled beneath.",
+                    "gloss": "Deafening steam-driven weaving machines that barefoot scavengers crawled beneath to sweep.",
                     "children": [
                       {
                         "id": "kt1_2_s2_p3_t1",
                         "tier": 5,
-                        "label": "Deafening steam-driven weaving machines",
+                        "label": "Deafening steam power looms wove cotton cloth",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "power looms",
-                        "gloss": "Deafening steam-driven weaving machines"
+                        "gloss": "Deafening steam power looms wove cotton cloth"
                       },
                       {
                         "id": "kt1_2_s2_p3_t2",
                         "tier": 5,
-                        "label": "that scavengers crawled beneath",
+                        "label": "Barefoot scavengers swept fluff under looms",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "power looms",
-                        "gloss": "that scavengers crawled beneath"
+                        "gloss": "Barefoot scavengers swept fluff under looms"
                       }
                     ]
                   }
@@ -582,25 +582,25 @@
                     "lessonIndex": 1,
                     "stageIndex": 2,
                     "searchTerm": "trappers",
-                    "gloss": "Eight-year-olds sitting in total darkness; pulling pit air doors open.",
+                    "gloss": "Scared eight-year-olds sitting alone in pitch darkness pulling coal-mine air doors open.",
                     "children": [
                       {
                         "id": "kt1_2_s3_p1_t1",
                         "tier": 5,
-                        "label": "Eight-year-olds sitting in total darkness",
+                        "label": "Eight-year-old trappers sat in total darkness",
                         "lessonIndex": 1,
                         "stageIndex": 2,
                         "searchTerm": "trappers",
-                        "gloss": "Eight-year-olds sitting in total darkness"
+                        "gloss": "Eight-year-old trappers sat in total darkness"
                       },
                       {
                         "id": "kt1_2_s3_p1_t2",
                         "tier": 5,
-                        "label": "pulling pit air doors open",
+                        "label": "Sarah Gooder pulled pit air doors for 12 hours",
                         "lessonIndex": 1,
                         "stageIndex": 2,
                         "searchTerm": "trappers",
-                        "gloss": "pulling pit air doors open"
+                        "gloss": "Sarah Gooder pulled pit air doors for 12 hours"
                       }
                     ]
                   },
@@ -612,25 +612,25 @@
                     "lessonIndex": 1,
                     "stageIndex": 2,
                     "searchTerm": "corves",
-                    "gloss": "Heavy wooden coal tubs dragged along; low wet seams by hurriers.",
+                    "gloss": "Heavy wooden coal tubs dragged along wet, low rock tunnels by chained child hurriers.",
                     "children": [
                       {
                         "id": "kt1_2_s3_p2_t1",
                         "tier": 5,
-                        "label": "Heavy wooden coal tubs dragged along",
+                        "label": "Hurriers wore chains to drag heavy coal corves",
                         "lessonIndex": 1,
                         "stageIndex": 2,
                         "searchTerm": "corves",
-                        "gloss": "Heavy wooden coal tubs dragged along"
+                        "gloss": "Hurriers wore chains to drag heavy coal corves"
                       },
                       {
                         "id": "kt1_2_s3_p2_t2",
                         "tier": 5,
-                        "label": "low wet seams by hurriers",
+                        "label": "Children hauled coal through low wet tunnels",
                         "lessonIndex": 1,
                         "stageIndex": 2,
                         "searchTerm": "corves",
-                        "gloss": "low wet seams by hurriers"
+                        "gloss": "Children hauled coal through low wet tunnels"
                       }
                     ]
                   },
@@ -642,25 +642,25 @@
                     "lessonIndex": 1,
                     "stageIndex": 2,
                     "searchTerm": "Davy lamps",
-                    "gloss": "Wire-mesh oil lanterns stopping; underground firedamp gas exploding.",
+                    "gloss": "Wire-mesh oil lanterns carried underground to stop invisible firedamp gas exploding.",
                     "children": [
                       {
                         "id": "kt1_2_s3_p3_t1",
                         "tier": 5,
-                        "label": "Wire-mesh oil lanterns stopping",
+                        "label": "Wire-mesh Davy lamps gave safer pit light",
                         "lessonIndex": 1,
                         "stageIndex": 2,
                         "searchTerm": "Davy lamps",
-                        "gloss": "Wire-mesh oil lanterns stopping"
+                        "gloss": "Wire-mesh Davy lamps gave safer pit light"
                       },
                       {
                         "id": "kt1_2_s3_p3_t2",
                         "tier": 5,
-                        "label": "underground firedamp gas exploding",
+                        "label": "Mesh stopped invisible firedamp gas exploding",
                         "lessonIndex": 1,
                         "stageIndex": 2,
                         "searchTerm": "Davy lamps",
-                        "gloss": "underground firedamp gas exploding"
+                        "gloss": "Mesh stopped invisible firedamp gas exploding"
                       }
                     ]
                   }
@@ -687,7 +687,7 @@
             "id": "kt2_3",
             "code": "3",
             "tier": 2,
-            "label": "3. Workhouses, Ragged Schools and Champions of Reform",
+            "label": "3. Workhouses, Ragged Schools and Reform",
             "dateChip": "1834–1880",
             "lessonIndex": 2,
             "stageIndex": 0,
@@ -713,25 +713,25 @@
                     "lessonIndex": 2,
                     "stageIndex": 0,
                     "searchTerm": "1834 Poor Law",
-                    "gloss": "Law setting up harsh Union; Workhouses for destitute families.",
+                    "gloss": "Strict law sending jobless families into bleak Union Workhouses and splitting them up.",
                     "children": [
                       {
                         "id": "kt2_3_s1_p1_t1",
                         "tier": 5,
-                        "label": "Law setting up harsh Union",
+                        "label": "1834 law sent poor families to workhouses",
                         "lessonIndex": 2,
                         "stageIndex": 0,
                         "searchTerm": "1834 Poor Law",
-                        "gloss": "Law setting up harsh Union"
+                        "gloss": "1834 law sent poor families to workhouses"
                       },
                       {
                         "id": "kt2_3_s1_p1_t2",
                         "tier": 5,
-                        "label": "Workhouses for destitute families",
+                        "label": "Guardians split husbands, wives, and children",
                         "lessonIndex": 2,
                         "stageIndex": 0,
                         "searchTerm": "1834 Poor Law",
-                        "gloss": "Workhouses for destitute families"
+                        "gloss": "Guardians split husbands, wives, and children"
                       }
                     ]
                   },
@@ -743,25 +743,25 @@
                     "lessonIndex": 2,
                     "stageIndex": 0,
                     "searchTerm": "gruel",
-                    "gloss": "Thin watery oatmeal porridge served; in silent workhouse halls.",
+                    "gloss": "Thin watery oatmeal porridge served in tiny bowls inside silent workhouse dining halls.",
                     "children": [
                       {
                         "id": "kt2_3_s1_p2_t1",
                         "tier": 5,
-                        "label": "Thin watery oatmeal porridge served",
+                        "label": "Inmates ate tiny bowls of watery oatmeal gruel",
                         "lessonIndex": 2,
                         "stageIndex": 0,
                         "searchTerm": "gruel",
-                        "gloss": "Thin watery oatmeal porridge served"
+                        "gloss": "Inmates ate tiny bowls of watery oatmeal gruel"
                       },
                       {
                         "id": "kt2_3_s1_p2_t2",
                         "tier": 5,
-                        "label": "in silent workhouse halls",
+                        "label": "1838 Oliver Twist exposed workhouse cruelty",
                         "lessonIndex": 2,
                         "stageIndex": 0,
                         "searchTerm": "gruel",
-                        "gloss": "in silent workhouse halls"
+                        "gloss": "1838 Oliver Twist exposed workhouse cruelty"
                       }
                     ]
                   },
@@ -773,25 +773,25 @@
                     "lessonIndex": 2,
                     "stageIndex": 0,
                     "searchTerm": "oakum",
-                    "gloss": "Tar-soaked old ship rope unpicked; strand by strand by inmates.",
+                    "gloss": "Stiff tarred ship rope unpicked strand by strand by hungry inmates until fingers bled.",
                     "children": [
                       {
                         "id": "kt2_3_s1_p3_t1",
                         "tier": 5,
-                        "label": "Tar-soaked old ship rope unpicked",
+                        "label": "Inmates unpicked stiff tarred oakum ship rope",
                         "lessonIndex": 2,
                         "stageIndex": 0,
                         "searchTerm": "oakum",
-                        "gloss": "Tar-soaked old ship rope unpicked"
+                        "gloss": "Inmates unpicked stiff tarred oakum ship rope"
                       },
                       {
                         "id": "kt2_3_s1_p3_t2",
                         "tier": 5,
-                        "label": "strand by strand by inmates",
+                        "label": "Everyone wore scratchy grey workhouse clothes",
                         "lessonIndex": 2,
                         "stageIndex": 0,
                         "searchTerm": "oakum",
-                        "gloss": "strand by strand by inmates"
+                        "gloss": "Everyone wore scratchy grey workhouse clothes"
                       }
                     ]
                   }
@@ -815,25 +815,25 @@
                     "lessonIndex": 2,
                     "stageIndex": 1,
                     "searchTerm": "Lord Shaftesbury",
-                    "gloss": "Compassionate MP known as the Poor; Man’s Earl who fought for children.",
+                    "gloss": "Compassionate MP known as the Poor Man’s Earl who campaigned for factory and mine children.",
                     "children": [
                       {
                         "id": "kt2_3_s2_p1_t1",
                         "tier": 5,
-                        "label": "Compassionate MP known as the Poor",
+                        "label": "Shaftesbury was called the Poor Man’s Earl",
                         "lessonIndex": 2,
                         "stageIndex": 1,
                         "searchTerm": "Lord Shaftesbury",
-                        "gloss": "Compassionate MP known as the Poor"
+                        "gloss": "Shaftesbury was called the Poor Man’s Earl"
                       },
                       {
                         "id": "kt2_3_s2_p1_t2",
                         "tier": 5,
-                        "label": "Man’s Earl who fought for children",
+                        "label": "Printed 1842 pit drawings shocked British MPs",
                         "lessonIndex": 2,
                         "stageIndex": 1,
                         "searchTerm": "Lord Shaftesbury",
-                        "gloss": "Man’s Earl who fought for children"
+                        "gloss": "Printed 1842 pit drawings shocked British MPs"
                       }
                     ]
                   },
@@ -845,25 +845,25 @@
                     "lessonIndex": 2,
                     "stageIndex": 1,
                     "searchTerm": "1842 Mines Act",
-                    "gloss": "Law banning all women, girls, and; boys under ten from coal pits.",
+                    "gloss": "Law championed by Shaftesbury banning all women, girls, and boys under ten from coal pits.",
                     "children": [
                       {
                         "id": "kt2_3_s2_p2_t1",
                         "tier": 5,
-                        "label": "Law banning all women, girls, and",
+                        "label": "1842 Act banned women and girls from mines",
                         "lessonIndex": 2,
                         "stageIndex": 1,
                         "searchTerm": "1842 Mines Act",
-                        "gloss": "Law banning all women, girls, and"
+                        "gloss": "1842 Act banned women and girls from mines"
                       },
                       {
                         "id": "kt2_3_s2_p2_t2",
                         "tier": 5,
-                        "label": "boys under ten from coal pits",
+                        "label": "No boy under ten could work underground",
                         "lessonIndex": 2,
                         "stageIndex": 1,
                         "searchTerm": "1842 Mines Act",
-                        "gloss": "boys under ten from coal pits"
+                        "gloss": "No boy under ten could work underground"
                       }
                     ]
                   },
@@ -875,25 +875,25 @@
                     "lessonIndex": 2,
                     "stageIndex": 1,
                     "searchTerm": "Factory Inspectors",
-                    "gloss": "Paid officials checking textile mills; child age and hour limits.",
+                    "gloss": "Paid officials appointed from 1833 to inspect mills, followed by the 1847 Ten Hours Act.",
                     "children": [
                       {
                         "id": "kt2_3_s2_p3_t1",
                         "tier": 5,
-                        "label": "Paid officials checking textile mills",
+                        "label": "Paid Factory Inspectors checked textile mills",
                         "lessonIndex": 2,
                         "stageIndex": 1,
                         "searchTerm": "Factory Inspectors",
-                        "gloss": "Paid officials checking textile mills"
+                        "gloss": "Paid Factory Inspectors checked textile mills"
                       },
                       {
                         "id": "kt2_3_s2_p3_t2",
                         "tier": 5,
-                        "label": "child age and hour limits",
+                        "label": "1847 Ten Hours Act capped daily factory shifts",
                         "lessonIndex": 2,
                         "stageIndex": 1,
                         "searchTerm": "Factory Inspectors",
-                        "gloss": "child age and hour limits"
+                        "gloss": "1847 Ten Hours Act capped daily factory shifts"
                       }
                     ]
                   }
@@ -917,25 +917,25 @@
                     "lessonIndex": 2,
                     "stageIndex": 2,
                     "searchTerm": "Ragged Schools",
-                    "gloss": "Free charity schools teaching reading and; trades to shoeless poor children.",
+                    "gloss": "Free charity schools where kind volunteers taught shoeless children reading, trades, and soup.",
                     "children": [
                       {
                         "id": "kt2_3_s3_p1_t1",
                         "tier": 5,
-                        "label": "Free charity schools teaching reading and",
+                        "label": "Free Ragged Schools taught shoeless children",
                         "lessonIndex": 2,
                         "stageIndex": 2,
                         "searchTerm": "Ragged Schools",
-                        "gloss": "Free charity schools teaching reading and"
+                        "gloss": "Free Ragged Schools taught shoeless children"
                       },
                       {
                         "id": "kt2_3_s3_p1_t2",
                         "tier": 5,
-                        "label": "trades to shoeless poor children",
+                        "label": "Volunteers gave lessons, trades, and hot soup",
                         "lessonIndex": 2,
                         "stageIndex": 2,
                         "searchTerm": "Ragged Schools",
-                        "gloss": "trades to shoeless poor children"
+                        "gloss": "Volunteers gave lessons, trades, and hot soup"
                       }
                     ]
                   },
@@ -947,25 +947,25 @@
                     "lessonIndex": 2,
                     "stageIndex": 2,
                     "searchTerm": "Jim Jarvis",
-                    "gloss": "Ten-year-old homeless boy who showed; children sleeping on icy roofs.",
+                    "gloss": "Ten-year-old homeless orphan who showed Thomas Barnardo eleven boys sleeping on an icy roof.",
                     "children": [
                       {
                         "id": "kt2_3_s3_p2_t1",
                         "tier": 5,
-                        "label": "Ten-year-old homeless boy who showed",
+                        "label": "Orphan Jim Jarvis guided Barnardo in 1870",
                         "lessonIndex": 2,
                         "stageIndex": 2,
                         "searchTerm": "Jim Jarvis",
-                        "gloss": "Ten-year-old homeless boy who showed"
+                        "gloss": "Orphan Jim Jarvis guided Barnardo in 1870"
                       },
                       {
                         "id": "kt2_3_s3_p2_t2",
                         "tier": 5,
-                        "label": "children sleeping on icy roofs",
+                        "label": "Eleven boys shivered on an icy East End roof",
                         "lessonIndex": 2,
                         "stageIndex": 2,
                         "searchTerm": "Jim Jarvis",
-                        "gloss": "children sleeping on icy roofs"
+                        "gloss": "Eleven boys shivered on an icy East End roof"
                       }
                     ]
                   },
@@ -977,25 +977,25 @@
                     "lessonIndex": 2,
                     "stageIndex": 2,
                     "searchTerm": "Barnardo’s Homes",
-                    "gloss": "Warm East End shelters promising never; to refuse a destitute child.",
+                    "gloss": "Warm East End shelters opened by Thomas Barnardo promising never to refuse a destitute child.",
                     "children": [
                       {
                         "id": "kt2_3_s3_p3_t1",
                         "tier": 5,
-                        "label": "Warm East End shelters promising never",
+                        "label": "Thomas Barnardo opened warm East End shelters",
                         "lessonIndex": 2,
                         "stageIndex": 2,
                         "searchTerm": "Barnardo’s Homes",
-                        "gloss": "Warm East End shelters promising never"
+                        "gloss": "Thomas Barnardo opened warm East End shelters"
                       },
                       {
                         "id": "kt2_3_s3_p3_t2",
                         "tier": 5,
-                        "label": "to refuse a destitute child",
+                        "label": "Promised no destitute child would be refused",
                         "lessonIndex": 2,
                         "stageIndex": 2,
                         "searchTerm": "Barnardo’s Homes",
-                        "gloss": "to refuse a destitute child"
+                        "gloss": "Promised no destitute child would be refused"
                       }
                     ]
                   }
@@ -1007,7 +1007,7 @@
             "id": "kt2_4",
             "code": "4",
             "tier": 2,
-            "label": "4. Inside a Victorian Classroom — Slates, Drill and the 1870 Act",
+            "label": "4. Victorian Classrooms and the 1870 Act",
             "dateChip": "1870–1901",
             "lessonIndex": 3,
             "stageIndex": 0,
@@ -1033,25 +1033,25 @@
                     "lessonIndex": 3,
                     "stageIndex": 0,
                     "searchTerm": "William Forster",
-                    "gloss": "MP who steered the landmark; 1870 Education Act through Parliament.",
+                    "gloss": "MP who steered the landmark 1870 Education Act through Parliament to build Board Schools.",
                     "children": [
                       {
                         "id": "kt2_4_s1_p1_t1",
                         "tier": 5,
-                        "label": "MP who steered the landmark",
+                        "label": "Forster steered the 1870 Education Act",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "William Forster",
-                        "gloss": "MP who steered the landmark"
+                        "gloss": "Forster steered the 1870 Education Act"
                       },
                       {
                         "id": "kt2_4_s1_p1_t2",
                         "tier": 5,
-                        "label": "1870 Education Act through Parliament",
+                        "label": "Local boards built red-brick Board Schools",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "William Forster",
-                        "gloss": "1870 Education Act through Parliament"
+                        "gloss": "Local boards built red-brick Board Schools"
                       }
                     ]
                   },
@@ -1063,25 +1063,25 @@
                     "lessonIndex": 3,
                     "stageIndex": 0,
                     "searchTerm": "compulsory",
-                    "gloss": "Required by law from 1880 for; every child aged five to ten.",
+                    "gloss": "School attendance made required by law from 1880 for every child aged five to ten.",
                     "children": [
                       {
                         "id": "kt2_4_s1_p2_t1",
                         "tier": 5,
-                        "label": "Required by law from 1880 for",
+                        "label": "1880 law made school compulsory ages 5 to 10",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "compulsory",
-                        "gloss": "Required by law from 1880 for"
+                        "gloss": "1880 law made school compulsory ages 5 to 10"
                       },
                       {
                         "id": "kt2_4_s1_p2_t2",
                         "tier": 5,
-                        "label": "every child aged five to ten",
+                        "label": "High classroom windows stopped daydreaming",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "compulsory",
-                        "gloss": "every child aged five to ten"
+                        "gloss": "High classroom windows stopped daydreaming"
                       }
                     ]
                   },
@@ -1093,25 +1093,25 @@
                     "lessonIndex": 3,
                     "stageIndex": 0,
                     "searchTerm": "1891",
-                    "gloss": "Year Parliament ended weekly penny fees; so primary school became free.",
+                    "gloss": "Year Parliament ended weekly school pence fees so primary schooling became free for all.",
                     "children": [
                       {
                         "id": "kt2_4_s1_p3_t1",
                         "tier": 5,
-                        "label": "Year Parliament ended weekly penny fees",
+                        "label": "1891 law abolished weekly school pence fees",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "1891",
-                        "gloss": "Year Parliament ended weekly penny fees"
+                        "gloss": "1891 law abolished weekly school pence fees"
                       },
                       {
                         "id": "kt2_4_s1_p3_t2",
                         "tier": 5,
-                        "label": "so primary school became free",
+                        "label": "Primary education finally became free for all",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "1891",
-                        "gloss": "so primary school became free"
+                        "gloss": "Primary education finally became free for all"
                       }
                     ]
                   }
@@ -1135,25 +1135,25 @@
                     "lessonIndex": 3,
                     "stageIndex": 1,
                     "searchTerm": "Three Rs",
-                    "gloss": "Core Victorian timetable of; Reading, Writing, and Arithmetic.",
+                    "gloss": "Core Victorian morning timetable teaching Reading, Writing, and Arithmetic to sixty pupils.",
                     "children": [
                       {
                         "id": "kt2_4_s2_p1_t1",
                         "tier": 5,
-                        "label": "Core Victorian timetable of",
+                        "label": "Morning lessons drilled Reading and Writing",
                         "lessonIndex": 3,
                         "stageIndex": 1,
                         "searchTerm": "Three Rs",
-                        "gloss": "Core Victorian timetable of"
+                        "gloss": "Morning lessons drilled Reading and Writing"
                       },
                       {
                         "id": "kt2_4_s2_p1_t2",
                         "tier": 5,
-                        "label": "Reading, Writing, and Arithmetic",
+                        "label": "Pupils chanted Arithmetic tables in unison",
                         "lessonIndex": 3,
                         "stageIndex": 1,
                         "searchTerm": "Three Rs",
-                        "gloss": "Reading, Writing, and Arithmetic"
+                        "gloss": "Pupils chanted Arithmetic tables in unison"
                       }
                     ]
                   },
@@ -1165,25 +1165,25 @@
                     "lessonIndex": 3,
                     "stageIndex": 1,
                     "searchTerm": "inkwells",
-                    "gloss": "Small white porcelain pots set into; wooden desks holding black ink.",
+                    "gloss": "White porcelain ink pots set into wooden desks while younger pupils used grey Welsh slates.",
                     "children": [
                       {
                         "id": "kt2_4_s2_p2_t1",
                         "tier": 5,
-                        "label": "Small white porcelain pots set into",
+                        "label": "Beginners scratched sums on grey Welsh slates",
                         "lessonIndex": 3,
                         "stageIndex": 1,
                         "searchTerm": "inkwells",
-                        "gloss": "Small white porcelain pots set into"
+                        "gloss": "Beginners scratched sums on grey Welsh slates"
                       },
                       {
                         "id": "kt2_4_s2_p2_t2",
                         "tier": 5,
-                        "label": "wooden desks holding black ink",
+                        "label": "Older classes dipped steel pens in inkwells",
                         "lessonIndex": 3,
                         "stageIndex": 1,
                         "searchTerm": "inkwells",
-                        "gloss": "wooden desks holding black ink"
+                        "gloss": "Older classes dipped steel pens in inkwells"
                       }
                     ]
                   },
@@ -1195,25 +1195,25 @@
                     "lessonIndex": 3,
                     "stageIndex": 1,
                     "searchTerm": "copperplate",
-                    "gloss": "Neat looping cursive handwriting written; with a right-handed dip pen.",
+                    "gloss": "Neat looping handwriting written with dip pens, with left-handers forced to use right hands.",
                     "children": [
                       {
                         "id": "kt2_4_s2_p3_t1",
                         "tier": 5,
-                        "label": "Neat looping cursive handwriting written",
+                        "label": "Steel nibs wrote neat looping copperplate",
                         "lessonIndex": 3,
                         "stageIndex": 1,
                         "searchTerm": "copperplate",
-                        "gloss": "Neat looping cursive handwriting written"
+                        "gloss": "Steel nibs wrote neat looping copperplate"
                       },
                       {
                         "id": "kt2_4_s2_p3_t2",
                         "tier": 5,
-                        "label": "with a right-handed dip pen",
+                        "label": "Left-handers were forced to write right-handed",
                         "lessonIndex": 3,
                         "stageIndex": 1,
                         "searchTerm": "copperplate",
-                        "gloss": "with a right-handed dip pen"
+                        "gloss": "Left-handers were forced to write right-handed"
                       }
                     ]
                   }
@@ -1237,25 +1237,25 @@
                     "lessonIndex": 3,
                     "stageIndex": 2,
                     "searchTerm": "bamboo cane",
-                    "gloss": "Thin stick struck across hands when; pupils talked or blotched ink.",
+                    "gloss": "Thin stick struck across palms for talking or ink blots, alongside the pointed Dunce’s Cap.",
                     "children": [
                       {
                         "id": "kt2_4_s3_p1_t1",
                         "tier": 5,
-                        "label": "Thin stick struck across hands when",
+                        "label": "Stern teachers hit palms with a bamboo cane",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "bamboo cane",
-                        "gloss": "Thin stick struck across hands when"
+                        "gloss": "Stern teachers hit palms with a bamboo cane"
                       },
                       {
                         "id": "kt2_4_s3_p1_t2",
                         "tier": 5,
-                        "label": "pupils talked or blotched ink",
+                        "label": "Slow learners wore a tall paper Dunce’s Cap",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "bamboo cane",
-                        "gloss": "pupils talked or blotched ink"
+                        "gloss": "Slow learners wore a tall paper Dunce’s Cap"
                       }
                     ]
                   },
@@ -1267,25 +1267,25 @@
                     "lessonIndex": 3,
                     "stageIndex": 2,
                     "searchTerm": "needlework",
-                    "gloss": "Afternoon sewing lessons taught to; girls while boys learned woodwork.",
+                    "gloss": "Afternoon sewing samplers taught to girls while boys practised woodwork and drawing.",
                     "children": [
                       {
                         "id": "kt2_4_s3_p2_t1",
                         "tier": 5,
-                        "label": "Afternoon sewing lessons taught to",
+                        "label": "Girls stitched neat needlework in afternoons",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "needlework",
-                        "gloss": "Afternoon sewing lessons taught to"
+                        "gloss": "Girls stitched neat needlework in afternoons"
                       },
                       {
                         "id": "kt2_4_s3_p2_t2",
                         "tier": 5,
-                        "label": "girls while boys learned woodwork",
+                        "label": "Boys practised woodwork and technical drawing",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "needlework",
-                        "gloss": "girls while boys learned woodwork"
+                        "gloss": "Boys practised woodwork and technical drawing"
                       }
                     ]
                   },
@@ -1297,25 +1297,25 @@
                     "lessonIndex": 3,
                     "stageIndex": 2,
                     "searchTerm": "iron hoops",
-                    "gloss": "Popular playground rings bowled fast; stone yards with a stick.",
+                    "gloss": "Playground iron hoops bowled with sticks alongside military drill, marbles, and hopscotch.",
                     "children": [
                       {
                         "id": "kt2_4_s3_p3_t1",
                         "tier": 5,
-                        "label": "Popular playground rings bowled fast",
+                        "label": "Breaktime games used iron hoops and marbles",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "iron hoops",
-                        "gloss": "Popular playground rings bowled fast"
+                        "gloss": "Breaktime games used iron hoops and marbles"
                       },
                       {
                         "id": "kt2_4_s3_p3_t2",
                         "tier": 5,
-                        "label": "stone yards with a stick",
+                        "label": "Classes marched outdoors for military drill",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "iron hoops",
-                        "gloss": "stone yards with a stick"
+                        "gloss": "Classes marched outdoors for military drill"
                       }
                     ]
                   }
@@ -1342,7 +1342,7 @@
             "id": "kt3_5",
             "code": "5",
             "tier": 2,
-            "label": "5. Workshop of the World — The 1851 Crystal Palace and Inventions",
+            "label": "5. Crystal Palace and Great Inventions",
             "dateChip": "1851–1901",
             "lessonIndex": 4,
             "stageIndex": 0,
@@ -1368,25 +1368,25 @@
                     "lessonIndex": 4,
                     "stageIndex": 0,
                     "searchTerm": "Joseph Paxton",
-                    "gloss": "Clever gardener-architect who designed; the prefab iron-and-glass hall.",
+                    "gloss": "Gardener-architect who designed the iron-and-glass Crystal Palace for Hyde Park in 1851.",
                     "children": [
                       {
                         "id": "kt3_5_s1_p1_t1",
                         "tier": 5,
-                        "label": "Clever gardener-architect who designed",
+                        "label": "Sir Joseph Paxton designed the Crystal Palace",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "Joseph Paxton",
-                        "gloss": "Clever gardener-architect who designed"
+                        "gloss": "Sir Joseph Paxton designed the Crystal Palace"
                       },
                       {
                         "id": "kt3_5_s1_p1_t2",
                         "tier": 5,
-                        "label": "the prefab iron-and-glass hall",
+                        "label": "Used iron girders and 300,000 glass panes",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "Joseph Paxton",
-                        "gloss": "the prefab iron-and-glass hall"
+                        "gloss": "Used iron girders and 300,000 glass panes"
                       }
                     ]
                   },
@@ -1398,25 +1398,25 @@
                     "lessonIndex": 4,
                     "stageIndex": 0,
                     "searchTerm": "100,000",
-                    "gloss": "Number of global inventions and; treasures displayed inside the Exhibition.",
+                    "gloss": "Over 100,000 global inventions and exhibits seen by six million visitors at the 1851 show.",
                     "children": [
                       {
                         "id": "kt3_5_s1_p2_t1",
                         "tier": 5,
-                        "label": "Number of global inventions and",
+                        "label": "Six million visitors saw 100,000 exhibits",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "100,000",
-                        "gloss": "Number of global inventions and"
+                        "gloss": "Six million visitors saw 100,000 exhibits"
                       },
                       {
                         "id": "kt3_5_s1_p2_t2",
                         "tier": 5,
-                        "label": "treasures displayed inside the Exhibition",
+                        "label": "Showcased Britain as Workshop of the World",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "100,000",
-                        "gloss": "treasures displayed inside the Exhibition"
+                        "gloss": "Showcased Britain as Workshop of the World"
                       }
                     ]
                   },
@@ -1428,25 +1428,25 @@
                     "lessonIndex": 4,
                     "stageIndex": 0,
                     "searchTerm": "Science Museum",
-                    "gloss": "Famous London museum built with; profits from 1851 Exhibition tickets.",
+                    "gloss": "Famous South Kensington museum built with profits from 1851 Great Exhibition tickets.",
                     "children": [
                       {
                         "id": "kt3_5_s1_p3_t1",
                         "tier": 5,
-                        "label": "Famous London museum built with",
+                        "label": "1851 ticket profits funded London museums",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "Science Museum",
-                        "gloss": "Famous London museum built with"
+                        "gloss": "1851 ticket profits funded London museums"
                       },
                       {
                         "id": "kt3_5_s1_p3_t2",
                         "tier": 5,
-                        "label": "profits from 1851 Exhibition tickets",
+                        "label": "Built the Science and Natural History Museums",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "Science Museum",
-                        "gloss": "profits from 1851 Exhibition tickets"
+                        "gloss": "Built the Science and Natural History Museums"
                       }
                     ]
                   }
@@ -1470,25 +1470,25 @@
                     "lessonIndex": 4,
                     "stageIndex": 1,
                     "searchTerm": "1876",
-                    "gloss": "Year Scottish-born Alexander Graham Bell; patented the speaking telephone.",
+                    "gloss": "Year Scottish-born Alexander Graham Bell patented the speaking telephone after electric telegraphs.",
                     "children": [
                       {
                         "id": "kt3_5_s2_p1_t1",
                         "tier": 5,
-                        "label": "Year Scottish-born Alexander Graham Bell",
+                        "label": "Alexander Graham Bell patented phones in 1876",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "1876",
-                        "gloss": "Year Scottish-born Alexander Graham Bell"
+                        "gloss": "Alexander Graham Bell patented phones in 1876"
                       },
                       {
                         "id": "kt3_5_s2_p1_t2",
                         "tier": 5,
-                        "label": "patented the speaking telephone",
+                        "label": "Telegraphs sent coded pulses along wires",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "1876",
-                        "gloss": "patented the speaking telephone"
+                        "gloss": "Telegraphs sent coded pulses along wires"
                       }
                     ]
                   },
@@ -1500,25 +1500,25 @@
                     "lessonIndex": 4,
                     "stageIndex": 1,
                     "searchTerm": "Joseph Swan",
-                    "gloss": "Newcastle chemist who demonstrated a; glowing lightbulb in 1878.",
+                    "gloss": "Newcastle chemist who demonstrated a glowing incandescent electric lightbulb in 1878.",
                     "children": [
                       {
                         "id": "kt3_5_s2_p2_t1",
                         "tier": 5,
-                        "label": "Newcastle chemist who demonstrated a",
+                        "label": "Chemist Joseph Swan showed his lightbulb 1878",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "Joseph Swan",
-                        "gloss": "Newcastle chemist who demonstrated a"
+                        "gloss": "Chemist Joseph Swan showed his lightbulb 1878"
                       },
                       {
                         "id": "kt3_5_s2_p2_t2",
                         "tier": 5,
-                        "label": "glowing lightbulb in 1878",
+                        "label": "Cameras and flushing toilets changed homes",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "Joseph Swan",
-                        "gloss": "glowing lightbulb in 1878"
+                        "gloss": "Cameras and flushing toilets changed homes"
                       }
                     ]
                   },
@@ -1530,25 +1530,25 @@
                     "lessonIndex": 4,
                     "stageIndex": 1,
                     "searchTerm": "Cragside",
-                    "gloss": "Northumberland house first lit; by hydro-electric Swan lightbulbs.",
+                    "gloss": "Northumberland home first lit in history by hydro-electricity powering Swan lightbulbs.",
                     "children": [
                       {
                         "id": "kt3_5_s2_p3_t1",
                         "tier": 5,
-                        "label": "Northumberland house first lit",
+                        "label": "Cragside was first lit by hydro-electricity",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "Cragside",
-                        "gloss": "Northumberland house first lit"
+                        "gloss": "Cragside was first lit by hydro-electricity"
                       },
                       {
                         "id": "kt3_5_s2_p3_t2",
                         "tier": 5,
-                        "label": "by hydro-electric Swan lightbulbs",
+                        "label": "Flowing water powered Swan’s glowing bulbs",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "Cragside",
-                        "gloss": "by hydro-electric Swan lightbulbs"
+                        "gloss": "Flowing water powered Swan’s glowing bulbs"
                       }
                     ]
                   }
@@ -1572,25 +1572,25 @@
                     "lessonIndex": 4,
                     "stageIndex": 2,
                     "searchTerm": "Ada Lovelace",
-                    "gloss": "Brilliant mathematician who foresaw; programmable computers in 1843.",
+                    "gloss": "Mathematician who worked on Babbage’s Analytical Engine and foresaw modern computers in 1843.",
                     "children": [
                       {
                         "id": "kt3_5_s3_p1_t1",
                         "tier": 5,
-                        "label": "Brilliant mathematician who foresaw",
+                        "label": "Ada Lovelace studied the Analytical Engine",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "Ada Lovelace",
-                        "gloss": "Brilliant mathematician who foresaw"
+                        "gloss": "Ada Lovelace studied the Analytical Engine"
                       },
                       {
                         "id": "kt3_5_s3_p1_t2",
                         "tier": 5,
-                        "label": "programmable computers in 1843",
+                        "label": "She saw machines could compose music in 1843",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "Ada Lovelace",
-                        "gloss": "programmable computers in 1843"
+                        "gloss": "She saw machines could compose music in 1843"
                       }
                     ]
                   },
@@ -1602,25 +1602,25 @@
                     "lessonIndex": 4,
                     "stageIndex": 2,
                     "searchTerm": "algorithm",
-                    "gloss": "Step-by-step mathematical instructions; for Babbage’s machine.",
+                    "gloss": "Step-by-step computer instructions written by Ada Lovelace in 1843 for Babbage’s machine.",
                     "children": [
                       {
                         "id": "kt3_5_s3_p2_t1",
                         "tier": 5,
-                        "label": "Step-by-step mathematical instructions",
+                        "label": "Wrote the first computer algorithm in 1843",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "algorithm",
-                        "gloss": "Step-by-step mathematical instructions"
+                        "gloss": "Wrote the first computer algorithm in 1843"
                       },
                       {
                         "id": "kt3_5_s3_p2_t2",
                         "tier": 5,
-                        "label": "for Babbage’s machine",
+                        "label": "Step-by-step code guided Babbage’s machine",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "algorithm",
-                        "gloss": "for Babbage’s machine"
+                        "gloss": "Step-by-step code guided Babbage’s machine"
                       }
                     ]
                   },
@@ -1632,25 +1632,25 @@
                     "lessonIndex": 4,
                     "stageIndex": 2,
                     "searchTerm": "Mary Seacole",
-                    "gloss": "Jamaican-Scottish nurse who cared for; at her 1855 British Hotel.",
+                    "gloss": "Jamaican-Scottish nurse who funded her 1855 British Hotel to feed and heal Crimean soldiers.",
                     "children": [
                       {
                         "id": "kt3_5_s3_p3_t1",
                         "tier": 5,
-                        "label": "Jamaican-Scottish nurse who cared for",
+                        "label": "Nurse Mary Seacole helped Crimean soldiers",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "Mary Seacole",
-                        "gloss": "Jamaican-Scottish nurse who cared for"
+                        "gloss": "Nurse Mary Seacole helped Crimean soldiers"
                       },
                       {
                         "id": "kt3_5_s3_p3_t2",
                         "tier": 5,
-                        "label": "at her 1855 British Hotel",
+                        "label": "Funded her 1855 British Hotel near Balaclava",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "Mary Seacole",
-                        "gloss": "at her 1855 British Hotel"
+                        "gloss": "Funded her 1855 British Hotel near Balaclava"
                       }
                     ]
                   }
@@ -1662,7 +1662,7 @@
             "id": "kt3_6",
             "code": "6",
             "tier": 2,
-            "label": "6. Rich and Poor Homes, Seaside Holidays and 63-Year Legacy",
+            "label": "6. Victorian Homes, Holidays and Legacy",
             "dateChip": "1850–1901",
             "lessonIndex": 5,
             "stageIndex": 0,
@@ -1688,25 +1688,25 @@
                     "lessonIndex": 5,
                     "stageIndex": 0,
                     "searchTerm": "villas",
-                    "gloss": "Spacious brick homes of wealthy families; with parlours and indoor baths.",
+                    "gloss": "Spacious brick homes of wealthy families featuring parlours and indoor plumbed baths.",
                     "children": [
                       {
                         "id": "kt3_6_s1_p1_t1",
                         "tier": 5,
-                        "label": "Spacious brick homes of wealthy families",
+                        "label": "Rich families lived in spacious brick villas",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "villas",
-                        "gloss": "Spacious brick homes of wealthy families"
+                        "gloss": "Rich families lived in spacious brick villas"
                       },
                       {
                         "id": "kt3_6_s1_p1_t2",
                         "tier": 5,
-                        "label": "with parlours and indoor baths",
+                        "label": "Wealthy homes had parlours and indoor baths",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "villas",
-                        "gloss": "with parlours and indoor baths"
+                        "gloss": "Wealthy homes had parlours and indoor baths"
                       }
                     ]
                   },
@@ -1718,25 +1718,25 @@
                     "lessonIndex": 5,
                     "stageIndex": 0,
                     "searchTerm": "servants",
-                    "gloss": "Maids and cooks working downstairs; from dawn answering wall bells.",
+                    "gloss": "Maids and cooks working below stairs who answered jangling wall bells from dawn.",
                     "children": [
                       {
                         "id": "kt3_6_s1_p2_t1",
                         "tier": 5,
-                        "label": "Maids and cooks working downstairs",
+                        "label": "Servants worked below stairs from early dawn",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "servants",
-                        "gloss": "Maids and cooks working downstairs"
+                        "gloss": "Servants worked below stairs from early dawn"
                       },
                       {
                         "id": "kt3_6_s1_p2_t2",
                         "tier": 5,
-                        "label": "from dawn answering wall bells",
+                        "label": "Wall bells summoned maids and house cooks",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "servants",
-                        "gloss": "from dawn answering wall bells"
+                        "gloss": "Wall bells summoned maids and house cooks"
                       }
                     ]
                   },
@@ -1748,25 +1748,25 @@
                     "lessonIndex": 5,
                     "stageIndex": 0,
                     "searchTerm": "courtyard tap",
-                    "gloss": "Single outdoor cold water pipe shared; by rows of back-to-back families.",
+                    "gloss": "Shared outdoor cold water pipe used by cramped back-to-back families who bathed in tin tubs.",
                     "children": [
                       {
                         "id": "kt3_6_s1_p3_t1",
                         "tier": 5,
-                        "label": "Single outdoor cold water pipe shared",
+                        "label": "Back-to-back rows shared one courtyard tap",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "courtyard tap",
-                        "gloss": "Single outdoor cold water pipe shared"
+                        "gloss": "Back-to-back rows shared one courtyard tap"
                       },
                       {
                         "id": "kt3_6_s1_p3_t2",
                         "tier": 5,
-                        "label": "by rows of back-to-back families",
+                        "label": "Poor families filled tin baths by the fire",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "courtyard tap",
-                        "gloss": "by rows of back-to-back families"
+                        "gloss": "Poor families filled tin baths by the fire"
                       }
                     ]
                   }
@@ -1790,25 +1790,25 @@
                     "lessonIndex": 5,
                     "stageIndex": 1,
                     "searchTerm": "Blackpool",
-                    "gloss": "Bustling Lancashire seaside pier resort; reached by mill excursion trains.",
+                    "gloss": "Seaside pier resort packed on the four new paid holidays after the 1871 Bank Holidays Act.",
                     "children": [
                       {
                         "id": "kt3_6_s2_p1_t1",
                         "tier": 5,
-                        "label": "Bustling Lancashire seaside pier resort",
+                        "label": "1871 Act gave workers four paid Bank Holidays",
                         "lessonIndex": 5,
                         "stageIndex": 1,
                         "searchTerm": "Blackpool",
-                        "gloss": "Bustling Lancashire seaside pier resort"
+                        "gloss": "1871 Act gave workers four paid Bank Holidays"
                       },
                       {
                         "id": "kt3_6_s2_p1_t2",
                         "tier": 5,
-                        "label": "reached by mill excursion trains",
+                        "label": "Cheap trains packed Blackpool and Brighton",
                         "lessonIndex": 5,
                         "stageIndex": 1,
                         "searchTerm": "Blackpool",
-                        "gloss": "reached by mill excursion trains"
+                        "gloss": "Cheap trains packed Blackpool and Brighton"
                       }
                     ]
                   },
@@ -1820,25 +1820,25 @@
                     "lessonIndex": 5,
                     "stageIndex": 1,
                     "searchTerm": "FA Cup",
-                    "gloss": "Famous national football knockout; competition launched in 1871.",
+                    "gloss": "National football knockout launched in 1871 as Saturday half-holidays grew popular.",
                     "children": [
                       {
                         "id": "kt3_6_s2_p2_t1",
                         "tier": 5,
-                        "label": "Famous national football knockout",
+                        "label": "National FA Cup football launched in 1871",
                         "lessonIndex": 5,
                         "stageIndex": 1,
                         "searchTerm": "FA Cup",
-                        "gloss": "Famous national football knockout"
+                        "gloss": "National FA Cup football launched in 1871"
                       },
                       {
                         "id": "kt3_6_s2_p2_t2",
                         "tier": 5,
-                        "label": "competition launched in 1871",
+                        "label": "Saturday half-holidays filled loud stadiums",
                         "lessonIndex": 5,
                         "stageIndex": 1,
                         "searchTerm": "FA Cup",
-                        "gloss": "competition launched in 1871"
+                        "gloss": "Saturday half-holidays filled loud stadiums"
                       }
                     ]
                   },
@@ -1850,25 +1850,25 @@
                     "lessonIndex": 5,
                     "stageIndex": 1,
                     "searchTerm": "safety bicycle",
-                    "gloss": "Equal-wheeled 1885 chain bike; that replaced tall penny-farthings.",
+                    "gloss": "John Kemp Starley’s equal-wheeled 1885 chain bike that replaced wobbly penny-farthings.",
                     "children": [
                       {
                         "id": "kt3_6_s2_p3_t1",
                         "tier": 5,
-                        "label": "Equal-wheeled 1885 chain bike",
+                        "label": "1885 safety bikes replaced penny-farthings",
                         "lessonIndex": 5,
                         "stageIndex": 1,
                         "searchTerm": "safety bicycle",
-                        "gloss": "Equal-wheeled 1885 chain bike"
+                        "gloss": "1885 safety bikes replaced penny-farthings"
                       },
                       {
                         "id": "kt3_6_s2_p3_t2",
                         "tier": 5,
-                        "label": "that replaced tall penny-farthings",
+                        "label": "Chain-driven bikes let men and women cycle",
                         "lessonIndex": 5,
                         "stageIndex": 1,
                         "searchTerm": "safety bicycle",
-                        "gloss": "that replaced tall penny-farthings"
+                        "gloss": "Chain-driven bikes let men and women cycle"
                       }
                     ]
                   }
@@ -1892,25 +1892,25 @@
                     "lessonIndex": 5,
                     "stageIndex": 2,
                     "searchTerm": "1897",
-                    "gloss": "Year Queen Victoria celebrated sixty; years at her Diamond Jubilee.",
+                    "gloss": "Year Queen Victoria celebrated sixty years on the throne at her Diamond Jubilee.",
                     "children": [
                       {
                         "id": "kt3_6_s3_p1_t1",
                         "tier": 5,
-                        "label": "Year Queen Victoria celebrated sixty",
+                        "label": "1897 Diamond Jubilee marked sixty years",
                         "lessonIndex": 5,
                         "stageIndex": 2,
                         "searchTerm": "1897",
-                        "gloss": "Year Queen Victoria celebrated sixty"
+                        "gloss": "1897 Diamond Jubilee marked sixty years"
                       },
                       {
                         "id": "kt3_6_s3_p1_t2",
                         "tier": 5,
-                        "label": "years at her Diamond Jubilee",
+                        "label": "Crowds cheered Victoria outside St Paul’s",
                         "lessonIndex": 5,
                         "stageIndex": 2,
                         "searchTerm": "1897",
-                        "gloss": "years at her Diamond Jubilee"
+                        "gloss": "Crowds cheered Victoria outside St Paul’s"
                       }
                     ]
                   },
@@ -1922,25 +1922,25 @@
                     "lessonIndex": 5,
                     "stageIndex": 2,
                     "searchTerm": "British Empire",
-                    "gloss": "Worldwide territories ruled by Britain; a quarter of Earth’s people.",
+                    "gloss": "Worldwide territories ruled under Victoria covering about one quarter of Earth’s people.",
                     "children": [
                       {
                         "id": "kt3_6_s3_p2_t1",
                         "tier": 5,
-                        "label": "Worldwide territories ruled by Britain",
+                        "label": "British Empire ruled a quarter of Earth",
                         "lessonIndex": 5,
                         "stageIndex": 2,
                         "searchTerm": "British Empire",
-                        "gloss": "Worldwide territories ruled by Britain"
+                        "gloss": "British Empire ruled a quarter of Earth"
                       },
                       {
                         "id": "kt3_6_s3_p2_t2",
                         "tier": 5,
-                        "label": "a quarter of Earth’s people",
+                        "label": "Britain’s home population doubled since 1837",
                         "lessonIndex": 5,
                         "stageIndex": 2,
                         "searchTerm": "British Empire",
-                        "gloss": "a quarter of Earth’s people"
+                        "gloss": "Britain’s home population doubled since 1837"
                       }
                     ]
                   },
@@ -1952,25 +1952,25 @@
                     "lessonIndex": 5,
                     "stageIndex": 2,
                     "searchTerm": "Osborne House",
-                    "gloss": "Seaside royal home on the Isle of; Wight where Victoria died in January 1901.",
+                    "gloss": "Royal seaside home on the Isle of Wight where Victoria died on 22 January 1901 after a 63-year reign.",
                     "children": [
                       {
                         "id": "kt3_6_s3_p3_t1",
                         "tier": 5,
-                        "label": "Seaside royal home on the Isle of",
+                        "label": "Victoria died at Osborne House in 1901",
                         "lessonIndex": 5,
                         "stageIndex": 2,
                         "searchTerm": "Osborne House",
-                        "gloss": "Seaside royal home on the Isle of"
+                        "gloss": "Victoria died at Osborne House in 1901"
                       },
                       {
                         "id": "kt3_6_s3_p3_t2",
                         "tier": 5,
-                        "label": "Wight where Victoria died in January 1901",
+                        "label": "Poverty and crowded homes still remained",
                         "lessonIndex": 5,
                         "stageIndex": 2,
                         "searchTerm": "Osborne House",
-                        "gloss": "Wight where Victoria died in January 1901"
+                        "gloss": "Poverty and crowded homes still remained"
                       }
                     ]
                   }
