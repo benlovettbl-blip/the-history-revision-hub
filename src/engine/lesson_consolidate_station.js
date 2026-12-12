@@ -14,8 +14,6 @@ import { generateQuestionId, recordQuestionResult } from '../storage.js';
 import { isStaffModeActive } from '../data/unit_resources_catalog.js';
 import { renderConsolidateLabPillHTML } from '../interactive_labs/lab_registry.js';
 import { isKs2ActiveContext } from '../utils/ks2_mode.js';
-import { isVivaEnabledForSchool } from './school_config.js';
-import { openHistoriansVivaModal } from './viva_studio.js';
 import './confidence_calibration.css';
 import {
   isCalibrationEnabled,
@@ -258,10 +256,6 @@ export function renderConsolidateStationHTML(lesson) {
 
   const quickCount = Math.min(5, rawQuiz.length);
   const isTeacherOn = isStaffModeActive();
-  const showVivaBtn =
-    !isKs2ActiveContext(unitId, activeUnit) &&
-    isVivaEnabledForSchool() &&
-    activeUnit?.type !== 'trip';
   const isGcseLesson = Boolean(
     !isKs2ActiveContext(unitId, activeUnit) &&
       activeUnit?.type !== 'trip' &&
@@ -350,16 +344,6 @@ export function renderConsolidateStationHTML(lesson) {
               ? `
             <button type="button" onclick="window.hhOpenGcseGuidedRevision && window.hhOpenGcseGuidedRevision('${unitId}', { lessonIndex: ${currentIdx} })" style="padding: 7px 12px; border-radius: 8px; border: 1.5px solid #60a5fa; background: #1d4ed8; color: #ffffff; font-size: 0.8rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">
               <i class="fa-solid fa-bolt" style="color:#fde047;"></i> 10m Revise Topic
-            </button>
-          `
-              : ''
-          }
-
-          ${
-            showVivaBtn
-              ? `
-            <button type="button" class="hh-quick-tip hh-consolidate-viva-btn" onclick="window.launchLessonViva && window.launchLessonViva('${lesson.id}')" style="padding: 7px 12px; border-radius: 8px; border: 1.5px solid #818cf8; background: rgba(79, 70, 229, 0.25); color: #e0e7ff; font-size: 0.8rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;" data-hh-tip="Talk through your essay in 90s → get a 1-page plan for next lesson (or type quietly).">
-              <i class="fa-solid fa-microphone" style="color:#a5b4fc;"></i> 90s Viva Essay Prep
             </button>
           `
               : ''
@@ -458,16 +442,6 @@ function buildLessonClozeState(lesson, currentIdx, lessonsList) {
 
 export function initConsolidateStation(lesson) {
   if (!lesson) return;
-  if (typeof document !== 'undefined') {
-    const hasWbViva = Boolean(
-      document.querySelector('.wb-unified-station [onclick*="launchLessonViva"]'),
-    );
-    if (hasWbViva) {
-      document
-        .querySelectorAll(`#consolidate-station-${lesson.id} .hh-consolidate-viva-btn`)
-        .forEach((btn) => btn.remove());
-    }
-  }
   const rawQuiz = lesson.quiz || lesson.quick_quiz || lesson.quiz_questions || [];
   const activeUnit = appStore?.state?.activeUnitData;
   const lessonsList = (activeUnit && (activeUnit.lessons || activeUnit.subtopics)) || [];
@@ -1436,22 +1410,6 @@ window.resetArenaTimer = function (lessonId, gameKey, defaultSeconds = 60) {
   a[`${gameKey}TimerSeconds`] = defaultSeconds;
   if (gameKey === 'standoff') a.standoffPhase = 'roleA';
   renderProjectorPortal(lessonId);
-};
-
-window.launchLessonViva = function (lessonId) {
-  const activeUnit = appStore?.state?.activeUnitData;
-  if (!activeUnit) return;
-  const lessonsList = activeUnit.lessons || activeUnit.subtopics || [];
-  const idx = lessonsList.findIndex((l) => l && l.id === lessonId);
-  const lesson = idx >= 0 ? lessonsList[idx] : lessonsList[0];
-  const unitId = activeUnit.id || appStore?.state?.selectedUnitId || window.currentUnitId || '';
-  if (!lesson || !unitId) return;
-  openHistoriansVivaModal({
-    unitId,
-    unitData: activeUnit,
-    lesson,
-    lessonIndex: idx >= 0 ? idx : 0,
-  });
 };
 
 window.refreshConsolidateTeacherMode = function (isActive) {

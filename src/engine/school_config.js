@@ -84,7 +84,7 @@ function buildDefaultConfig(slug = 'default') {
       escapeRoomsEnabled: true,
       chessClubEnabled: true,
       rankingsBannerEnabled: false,
-      vivaEnabled: true,
+      vivaEnabled: false,
       localHistoryPacks: [],
       requireAccessCode: false,
       hasCustomStaffKey: false,
@@ -102,7 +102,7 @@ function buildDefaultConfig(slug = 'default') {
     escapeRoomsEnabled: true,
     chessClubEnabled: true,
     rankingsBannerEnabled: false,
-    vivaEnabled: true,
+    vivaEnabled: false,
     localHistoryPacks: cleanSlug === 'default' ? ['solent_hampshire'] : [],
     requireAccessCode: false,
     hasCustomStaffKey: false,
@@ -130,7 +130,7 @@ function sanitizeClientConfig(raw, slug) {
     escapeRoomsEnabled: raw.escapeRoomsEnabled !== false,
     chessClubEnabled: raw.chessClubEnabled !== false,
     rankingsBannerEnabled: false,
-    vivaEnabled: raw.vivaEnabled !== false,
+    vivaEnabled: false,
     localHistoryPacks: Array.isArray(raw.localHistoryPacks)
       ? Array.from(
           new Set(
@@ -382,10 +382,8 @@ export function isChessClubEnabledForSchool({ ignoreStaffOverride = false } = {}
   return cfg ? cfg.chessClubEnabled !== false : true;
 }
 
-export function isVivaEnabledForSchool({ ignoreStaffOverride = false } = {}) {
-  if (!ignoreStaffOverride && isStaffShowAllOverride()) return true;
-  const cfg = getActiveSchoolConfig();
-  return cfg ? cfg.vivaEnabled !== false : true;
+export function isVivaEnabledForSchool() {
+  return false;
 }
 
 export function getEnabledLocalHistoryPacksForSchool() {

@@ -37,8 +37,6 @@ const trainerState = {
   // Map<questionId, { openPanel: 'try'|'wagoll'|'cap'|null, recallMode, revealedChips, selfCheckedIds, tryIt, cap }>
   cardUi: new Map(),
   earnedXpSet: new Set(),
-  activeRecognition: null,
-  listeningQuestionId: null,
   tryTimers: new Map(),
 };
 
@@ -75,17 +73,6 @@ function formatCountdown(seconds) {
   const mins = Math.floor(s / 60);
   const rem = s % 60;
   return `${mins}:${String(rem).padStart(2, '0')}`;
-}
-
-function stopActiveMic() {
-  if (trainerState.activeRecognition) {
-    try {
-      trainerState.activeRecognition.onend = null;
-      trainerState.activeRecognition.stop();
-    } catch (e) {}
-    trainerState.activeRecognition = null;
-  }
-  trainerState.listeningQuestionId = null;
 }
 
 function clearAllTryTimers() {
@@ -439,10 +426,6 @@ function renderTryItDrawerHTML(q, ui) {
   if (ui.openPanel !== 'try') return '';
   const tr = ui.tryIt;
   const cfg = q.tryIt;
-  const isListening = trainerState.listeningQuestionId === q.id;
-  const speechSupported =
-    typeof window !== 'undefined' &&
-    Boolean(window.SpeechRecognition || window.webkitSpeechRecognition);
   const earned = trainerState.earnedXpSet.has(`${q.id}:try`) || trainerState.earnedXpSet.has(`${q.id}:selfcheck`);
 
   const slotsBodyHtml =
@@ -590,18 +573,6 @@ function renderTryItDrawerHTML(q, ui) {
             >
               ⏱️ <span id="met-try-timer-${escapeHtml(q.id)}">${formatCountdown(tr.secondsLeft)}</span> ${tr.timerRunning ? 'Pause' : 'Start'}
             </button>
-            ${
-              speechSupported && tr.mode === 'type'
-                ? `<button
-                    type="button"
-                    class="met-dictate-btn ${isListening ? 'is-listening' : ''}"
-                    data-met-action="toggle-dictate"
-                    data-q-id="${escapeHtml(q.id)}"
-                  >
-                    🎙️ <span>${isListening ? 'Stop' : 'Dictate'}</span>
-                  </button>`
-                : ''
-            }
           </div>
         </div>
       </div>
@@ -1033,69 +1004,6 @@ function findQuestionById(qId, extraQuestion = null) {
   return trainerState.directory?.allQuestions.find((q) => q.id === qId) || null;
 }
 
-function handleToggleDictation(q, scopeRoot = document) {
-  const SpeechRec =
-    typeof window !== 'undefined' &&
-    (window.SpeechRecognition || window.webkitSpeechRecognition);
-  if (!SpeechRec) return;
-
-  if (trainerState.listeningQuestionId === q.id && trainerState.activeRecognition) {
-    stopActiveMic();
-    rerenderSingleQuestionCard(q.id, scopeRoot, q);
-    return;
-  }
-
-  stopActiveMic();
-  const ui = getOrCreateCardState(q);
-  const targetSlotId = ui.tryIt.activeSlotId || q.tryIt?.slots?.[0]?.id || 'slot_1';
-
-  try {
-    const rec = new SpeechRec();
-    rec.lang = 'en-GB';
-    rec.continuous = true;
-    rec.interimResults = true;
-
-    const existingVal = ui.tryIt.slotValues[targetSlotId] || '';
-    const basePrefix = existingVal ? `${existingVal.trim()} ` : '';
-    let finalAccum = '';
-
-    rec.onresult = (event) => {
-      let interim = '';
-      for (let i = event.resultIndex; i < event.results.length; i++) {
-        const transcript = event.results[i][0]?.transcript || '';
-        if (event.results[i].isFinal) {
-          finalAccum += `${transcript.trim()} `;
-        } else {
-          interim += transcript;
-        }
-      }
-      const nextText = `${basePrefix}${finalAccum}${interim}`.trimStart();
-      ui.tryIt.slotValues[targetSlotId] = nextText;
-      const queryBase = scopeRoot && typeof scopeRoot.querySelector === 'function' ? scopeRoot : document;
-      const ta = queryBase.querySelector(`textarea[data-q-id="${q.id}"][data-slot-id="${targetSlotId}"]`);
-      if (ta) ta.value = nextText;
-    };
-
-    rec.onerror = () => {
-      stopActiveMic();
-      rerenderSingleQuestionCard(q.id, scopeRoot, q);
-    };
-
-    rec.onend = () => {
-      trainerState.activeRecognition = null;
-      trainerState.listeningQuestionId = null;
-      rerenderSingleQuestionCard(q.id, scopeRoot, q);
-    };
-
-    trainerState.activeRecognition = rec;
-    trainerState.listeningQuestionId = q.id;
-    rec.start();
-    rerenderSingleQuestionCard(q.id, scopeRoot, q);
-  } catch (e) {
-    stopActiveMic();
-  }
-}
-
 function handleToggleTryTimer(q, scopeRoot = document) {
   const ui = getOrCreateCardState(q);
   const tr = ui.tryIt;
@@ -1218,7 +1126,6 @@ function attachTrainerDelegatedEvents(mainEl, { scopedQuestion = null, onActivit
     if (action === 'select-course') {
       const nextUnit = actionEl.getAttribute('data-unit-id');
       if (nextUnit && nextUnit !== trainerState.unitId) {
-        stopActiveMic();
         clearAllTryTimers();
         if (typeof window !== 'undefined' && typeof window.switchView === 'function') {
           await window.switchView('exam-trainer', nextUnit, false, {});
@@ -1286,7 +1193,6 @@ function attachTrainerDelegatedEvents(mainEl, { scopedQuestion = null, onActivit
     }
 
     if (action === 'back-to-directory') {
-      stopActiveMic();
       trainerState.selectedLessonIndex = null;
       trainerState.searchQuery = '';
       trainerState.familyFilter = null;
@@ -1304,7 +1210,6 @@ function attachTrainerDelegatedEvents(mainEl, { scopedQuestion = null, onActivit
     }
 
     if (action === 'read-lesson') {
-      stopActiveMic();
       const idx = parseInt(actionEl.getAttribute('data-lesson-index'), 10) || 0;
       if (typeof window !== 'undefined' && typeof window.switchView === 'function') {
         window.switchView('lessons', trainerState.unitId, false, { lessonIndex: idx });
@@ -1313,7 +1218,6 @@ function attachTrainerDelegatedEvents(mainEl, { scopedQuestion = null, onActivit
     }
 
     if (action === 'launch-guided-lesson') {
-      stopActiveMic();
       const idx = parseInt(actionEl.getAttribute('data-lesson-index'), 10) || 0;
       if (typeof window !== 'undefined' && typeof window.launchGcseGuidedRevision === 'function') {
         window.launchGcseGuidedRevision(trainerState.unitId, { lessonIndex: idx });
@@ -1342,21 +1246,18 @@ function attachTrainerDelegatedEvents(mainEl, { scopedQuestion = null, onActivit
     }
 
     if (action === 'toggle-try') {
-      stopActiveMic();
       ui.openPanel = ui.openPanel === 'try' ? null : 'try';
       rerenderSingleQuestionCard(q.id, scopeRoot, scopedQuestion);
       return;
     }
 
     if (action === 'toggle-wagoll') {
-      stopActiveMic();
       ui.openPanel = ui.openPanel === 'wagoll' ? null : 'wagoll';
       rerenderSingleQuestionCard(q.id, scopeRoot, scopedQuestion);
       return;
     }
 
     if (action === 'toggle-cap') {
-      stopActiveMic();
       if (!q.examinerCap) return;
       ui.openPanel = ui.openPanel === 'cap' ? null : 'cap';
       rerenderSingleQuestionCard(q.id, scopeRoot, scopedQuestion);
@@ -1365,7 +1266,6 @@ function attachTrainerDelegatedEvents(mainEl, { scopedQuestion = null, onActivit
 
     // --- Tool 1: Try It ---
     if (action === 'switch-try-mode') {
-      stopActiveMic();
       const nextMode = actionEl.getAttribute('data-mode') === 'paper' ? 'paper' : 'type';
       ui.tryIt.mode = nextMode;
       rerenderSingleQuestionCard(q.id, scopeRoot, scopedQuestion);
@@ -1377,13 +1277,7 @@ function attachTrainerDelegatedEvents(mainEl, { scopedQuestion = null, onActivit
       return;
     }
 
-    if (action === 'toggle-dictate') {
-      handleToggleDictation(q, scopeRoot);
-      return;
-    }
-
     if (action === 'clear-try-it') {
-      stopActiveMic();
       ui.tryIt.slotValues = {};
       ui.tryIt.compared = false;
       ui.tryIt.matchedLabels = [];
@@ -1395,7 +1289,6 @@ function attachTrainerDelegatedEvents(mainEl, { scopedQuestion = null, onActivit
     }
 
     if (action === 'compare-try-it') {
-      stopActiveMic();
       (q.tryIt?.slots || []).forEach((sl) => {
         const ta = scopeRoot.querySelector(`textarea[data-q-id="${q.id}"][data-slot-id="${sl.id}"]`);
         if (ta) ui.tryIt.slotValues[sl.id] = ta.value;
@@ -1504,7 +1397,6 @@ function highlightDeepLinkedCard(questionNum) {
  * Main entrypoint wired into `src/navigation.js` (`viewName === 'exam-trainer'`).
  */
 export async function renderMobileExamTrainer(rawUnitId, options = {}) {
-  stopActiveMic();
   clearAllTryTimers();
 
   const resolvedUnitId = resolveGcseExamUnitId(rawUnitId);
@@ -1759,7 +1651,6 @@ export function renderSingleExamCard(
 }
 
 export function stopExamTrainerAudioAndTimers() {
-  stopActiveMic();
   clearAllTryTimers();
 }
 

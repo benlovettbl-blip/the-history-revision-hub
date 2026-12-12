@@ -74,10 +74,8 @@ import { initLaptopModeForLesson } from './laptop_mode.js';
 import { translateKs2SourceBadge } from '../utils/ks2_mode.js';
 import { openCpBritainAtlasModal } from '../cp_britain_whitechapel_atlas.js';
 import {
-  isVivaEnabledForSchool,
   isLocalHistoryPackEnabledForSchool,
 } from './school_config.js';
-import './viva_studio.js';
 import './lesson_chrome_v2.css';
 import { initLessonChromeV2 } from './lesson_chrome_v2.js';
 import {
@@ -7514,11 +7512,6 @@ export function renderLesson(lesson) {
                   <i class="fa-solid fa-book-open"></i> ${isKs2 ? `${lesson.tasks.length} Writing Challenges` : stationSpreadBadge ? stationSpreadBadge : `${lesson.tasks.length} in Workbook`}
                 </span>
                 ${revealBtn}
-                ${
-                  !isKs2 && isVivaEnabledForSchool()
-                    ? `<button type="button" class="hh-quick-tip" onclick="window.launchLessonViva && window.launchLessonViva('${lesson.id}')" style="background: #eef2ff; color: #312e81; border: 1.5px solid #a5b4fc; border-radius: 6px; padding: 5px 10px; font-size: 0.78rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 5px;" data-hh-tip="Talk through your essay in 90s → get a 1-page plan for next lesson (or type quietly)."><i class="fa-solid fa-microphone" style="color: #4f46e5;"></i> 90s Viva Plan</button>`
-                    : ''
-                }
                 <button type="button" onclick="window.toggleAllWorkbookStrips && window.toggleAllWorkbookStrips(this)" style="background: #ffffff; color: #334155; border: 1px solid #cbd5e1; border-radius: 6px; padding: 5px 10px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 5px;">
                   <i class="fa-solid fa-expand"></i> Expand All
                 </button>

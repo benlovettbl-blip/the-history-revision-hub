@@ -9,16 +9,11 @@
  *  4. Genuine 3-Option Historical Thinking Questions (zero joke giveaways, zero quoted Latin answers in question stems!).
  *  5. Audio Stop-on-Transition + `🔊 Replay` / `⏹ Stop` pills + 8 distinct medieval stage soundtracks.
  *  6. In-Game Folio 46v & Titchfield Hundred Archive Modal (100% firewall-safe — zero school web-filter "Blocked" popups!).
- *  7. Year 7 "Class Drama Booth" (`🎙️ Voice Act!`) — record character lines locally in browser + printable Class Drama Script!
+ *  7. Year 7 Printable Class Read-Aloud Script & 11-Voice Studio Cast Preview (`🎭 Class Script`).
  */
 
 import './domesday_stubitone.css';
-import {
-  DomesdayAudioDirector,
-  saveClassVoiceRecording,
-  deleteClassVoiceRecording,
-  clearAllClassVoiceRecordings,
-} from './domesday_music.js';
+import { DomesdayAudioDirector } from './domesday_music.js';
 import { mountLivingDioramaFX } from './domesday_living_fx.js';
 import { renderSolentGisSvgHTML } from './solent_svg_map.js';
 import { resolveAudioUrl } from '../engine/assets.js';
@@ -460,12 +455,6 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
   let pointerMovedDuringTap = false;
   let pointerDownTime = 0;
 
-  // MediaRecorder state for optional Class Drama Booth
-  let activeMediaRecorder = null;
-  let activeMicStream = null;
-  let recordingClipId = null;
-  let recordedChunks = [];
-
   const state = {
     step: ctx.startAtBeat0 ? 'beat0' : 'cover',
     isFullscreen: Boolean(ctx.autoFullscreen),
@@ -763,20 +752,6 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
   }
 
   hydrateSessionState();
-
-  function cleanupMicRecorder() {
-    if (activeMediaRecorder && activeMediaRecorder.state !== 'inactive') {
-      try {
-        activeMediaRecorder.stop();
-      } catch (_) {}
-    }
-    activeMediaRecorder = null;
-    recordingClipId = null;
-    if (activeMicStream) {
-      activeMicStream.getTracks().forEach((t) => t.stop());
-      activeMicStream = null;
-    }
-  }
 
   function cleanupFx() {
     if (activeFx) {
@@ -1116,8 +1091,8 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
           <strong style="color:#9a3412;">HistoryStep • Year 7 Drama &amp; Oracy Extension</strong>
           <button onclick="window.print()" style="padding:8px 18px;font-weight:800;border-radius:8px;border:none;background:#ea580c;color:#fff;cursor:pointer;">🖨️ Print Class Script</button>
         </div>
-        <h1>🎭 The 1086 Domesday Survey: Stubitone — Class Voice-Acting Script</h1>
-        <div class="sub">Assign 10 pupils a medieval character! Record directly inside the simulation’s <strong>🎙️ Voice Act</strong> booth to hear your own class inside the audit.</div>
+        <h1>🎭 The 1086 Domesday Survey: Stubitone — Class Read-Aloud Script</h1>
+        <div class="sub">Assign 10 pupils a medieval character for live classroom read-aloud during the 1086 audit.</div>
         ${DRAMA_CAST_SCRIPT.map(
           (c, i) => `
           <div class="cue">
@@ -1232,7 +1207,6 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
     );
     const prevStep = curIdx > 0 ? STEPS[curIdx - 1].id : '';
     const nextStep = curIdx < STEPS.length - 1 ? STEPS[curIdx + 1].id : '';
-    const customCount = audio.classBlobUrls.size;
 
     return `
       <div class="dst-step-strip" role="tablist" aria-label="1086 Domesday Stages">
@@ -1270,9 +1244,9 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
         <span class="dst-score-chip" title="Your Silver Penny Score (carries over to Stage 7 Royal Rank!)">
           🪙 ${state.score}<span class="dst-score-verb"> pts</span> • ${state.bennetSightings.size >= 3 ? '🥕 3/3★' : `🥕 ${state.bennetSightings.size}/3`}
         </span>
-        <button type="button" class="dst-icon-btn dst-hide-narrow ${audio.voicePack === 'class_cast' ? 'is-active' : ''}" data-dst-action="drama" title="Class Voice-Acting Booth & Printable Script">
-          <i class="fa-solid fa-microphone-lines"></i>
-          <span class="dst-btn-lbl">${audio.voicePack === 'class_cast' ? `Class Cast (${customCount})` : 'Voice Act'}</span>
+        <button type="button" class="dst-icon-btn dst-hide-narrow" data-dst-action="drama" title="1086 Studio Cast & Printable Class Read-Aloud Script">
+          <i class="fa-solid fa-masks-theater"></i>
+          <span class="dst-btn-lbl">Class Script</span>
         </button>
         ${
           state.score > 0 || state.step !== 'cover'
@@ -2475,17 +2449,13 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
     }
 
     if (state.activeModal === 'drama') {
-      const canRecord =
-        typeof navigator !== 'undefined' &&
-        Boolean(navigator.mediaDevices?.getUserMedia) &&
-        typeof MediaRecorder !== 'undefined';
       return `
         <div class="dst-inner-modal-backdrop" id="dst-inner-modal-bg">
-          <div class="dst-inner-modal" role="dialog" aria-modal="true" aria-label="Class Voice-Acting Booth">
+          <div class="dst-inner-modal" role="dialog" aria-modal="true" aria-label="1086 Cast Script & Studio Voices">
             <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
               <div>
-                <div style="font-size:0.7rem;font-weight:900;color:#fde047;text-transform:uppercase;">YEAR 7 DRAMA &amp; ORACY STUDIO (STORED LOCALLY ON THIS DEVICE)</div>
-                <h3 style="margin:2px 0 0;font-size:1.15rem;color:#fef3c7;">🎙️ Voice-Act the 1086 Cast!</h3>
+                <div style="font-size:0.7rem;font-weight:900;color:#fde047;text-transform:uppercase;">YEAR 7 DRAMA &amp; ORACY EXTENSION</div>
+                <h3 style="margin:2px 0 0;font-size:1.15rem;color:#fef3c7;">🎭 1086 Cast Script &amp; Studio Voices</h3>
               </div>
               <div style="display:flex;gap:6px;flex-wrap:wrap;">
                 <button type="button" class="dst-icon-btn" id="dst-drama-print-btn" style="border-color:#fbbf24;color:#fef08a;">
@@ -2495,51 +2465,20 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
               </div>
             </div>
 
-            <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:9px 12px;border-radius:10px;background:#292524;border:1.5px solid #78350f;margin-bottom:10px;">
-              <div style="font-size:0.81rem;font-weight:800;color:#fef3c7;">
-                Active Voice Pack:
-                <button type="button" class="dst-step-pill ${audio.voicePack === 'studio' ? 'is-active' : ''}" data-set-vopack="studio" style="margin-left:6px;">🎬 Studio Cast (11 Voices)</button>
-                <button type="button" class="dst-step-pill ${audio.voicePack === 'class_cast' ? 'is-active' : ''}" data-set-vopack="class_cast">🎭 Class Cast (${audio.classBlobUrls.size} Recorded)</button>
-              </div>
-              ${
-                audio.classBlobUrls.size > 0
-                  ? `<button type="button" class="dst-icon-btn" id="dst-drama-clear-all" style="font-size:0.72rem;border-color:#ef4444;color:#fecaca;">🗑 Clear All</button>`
-                  : ''
-              }
+            <div style="padding:9px 12px;border-radius:10px;background:#292524;border:1.5px solid #78350f;margin-bottom:10px;font-size:0.81rem;font-weight:700;color:#fef3c7;">
+              🎬 <strong>Studio Cast (11 Voices)</strong> &mdash; preview each character line below or print the 1-page Class Script for live classroom read-aloud.
             </div>
-
-            ${
-              !canRecord
-                ? `<div style="padding:10px;border-radius:8px;background:rgba(245,158,11,0.18);border:1px solid #f59e0b;font-size:0.8rem;color:#fef3c7;margin-bottom:10px;">
-                     💡 Microphone recording isn’t enabled in this browser window, or you can print the 1-page Class Script above for live classroom read-aloud!
-                   </div>`
-                : ''
-            }
 
             <div>
               ${DRAMA_CAST_SCRIPT.map((item) => {
-                const hasCustom = audio.classBlobUrls.has(item.clipId);
-                const isRec = recordingClipId === item.clipId;
                 return `
-                  <div class="dst-drama-row" style="border-color:${isRec ? '#ef4444' : hasCustom ? '#22c55e' : '#44403c'};">
+                  <div class="dst-drama-row" style="border-color:#44403c;">
                     <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:4px;">
-                      <strong style="font-size:0.83rem;color:#fde047;">${hasCustom ? '✅ ' : '🎭 '}${item.role}</strong>
+                      <strong style="font-size:0.83rem;color:#fde047;">🎭 ${item.role}</strong>
                       <div style="display:flex;gap:5px;">
-                        ${
-                          canRecord
-                            ? `<button type="button" class="dst-icon-btn ${isRec ? 'is-armed-warn' : ''}" data-rec-clip="${item.clipId}" style="min-height:30px;padding:3px 9px;font-size:0.72rem;">
-                                 ${isRec ? '⏹ Stop Mic' : '🔴 Record'}
-                               </button>`
-                            : ''
-                        }
                         <button type="button" class="dst-icon-btn" data-preview-clip="${item.clipId}" style="min-height:30px;padding:3px 9px;font-size:0.72rem;">
                           ▶ Hear
                         </button>
-                        ${
-                          hasCustom
-                            ? `<button type="button" class="dst-icon-btn" data-del-clip="${item.clipId}" style="min-height:30px;padding:3px 8px;font-size:0.72rem;color:#fca5a5;">✕</button>`
-                            : ''
-                        }
                       </div>
                     </div>
                     <div style="font-size:0.73rem;color:#a8a29e;font-style:italic;margin-bottom:3px;">Tip: ${item.direction}</div>
@@ -2971,46 +2910,6 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
     });
   }
 
-  async function toggleMicRecordingForClip(clipId) {
-    if (recordingClipId === clipId) {
-      cleanupMicRecorder();
-      syncModalSlot();
-      return;
-    }
-    cleanupMicRecorder();
-    if (!navigator.mediaDevices?.getUserMedia || typeof MediaRecorder === 'undefined') return;
-    try {
-      audio.stopVoice();
-      activeMicStream = await navigator.mediaDevices.getUserMedia({ audio: true });
-      recordedChunks = [];
-      recordingClipId = clipId;
-      activeMediaRecorder = new MediaRecorder(activeMicStream);
-      activeMediaRecorder.ondataavailable = (ev) => {
-        if (ev.data && ev.data.size > 0) recordedChunks.push(ev.data);
-      };
-      activeMediaRecorder.onstop = async () => {
-        const finishedClip = clipId;
-        const blob = new Blob(recordedChunks, {
-          type: activeMediaRecorder?.mimeType || 'audio/webm',
-        });
-        recordedChunks = [];
-        if (blob.size > 400) {
-          await saveClassVoiceRecording(finishedClip, blob);
-          await audio.refreshClassRecordings();
-          audio.setVoicePack('class_cast');
-        }
-        cleanupMicRecorder();
-        syncHudOnly();
-        syncModalSlot();
-      };
-      activeMediaRecorder.start();
-      syncModalSlot();
-    } catch (_) {
-      cleanupMicRecorder();
-      syncModalSlot();
-    }
-  }
-
   function bindDelegatedShellEvents() {
     shellEl.addEventListener(
       'pointerdown',
@@ -3068,9 +2967,8 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
         return;
       }
 
-      // Inner Modal Controls (Archive & Drama Booth)
+      // Inner Modal Controls (Archive & Class Script)
       if (e.target.closest('[data-close-inner-modal]') || e.target.id === 'dst-inner-modal-bg') {
-        cleanupMicRecorder();
         state.activeModal = null;
         syncModalSlot();
         syncHudOnly();
@@ -3093,41 +2991,9 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
         return;
       }
 
-      const voPackBtn = e.target.closest('[data-set-vopack]');
-      if (voPackBtn) {
-        audio.setVoicePack(voPackBtn.dataset.setVopack);
-        syncHudOnly();
-        syncModalSlot();
-        return;
-      }
-
-      const recBtn = e.target.closest('[data-rec-clip]');
-      if (recBtn) {
-        await toggleMicRecordingForClip(recBtn.dataset.recClip);
-        return;
-      }
-
       const prevBtn = e.target.closest('[data-preview-clip]');
       if (prevBtn) {
         audio.playVoice(prevBtn.dataset.previewClip);
-        return;
-      }
-
-      const delBtn = e.target.closest('[data-del-clip]');
-      if (delBtn) {
-        await deleteClassVoiceRecording(delBtn.dataset.delClip);
-        await audio.refreshClassRecordings();
-        syncHudOnly();
-        syncModalSlot();
-        return;
-      }
-
-      if (e.target.closest('#dst-drama-clear-all')) {
-        await clearAllClassVoiceRecordings();
-        await audio.refreshClassRecordings();
-        audio.setVoicePack('studio');
-        syncHudOnly();
-        syncModalSlot();
         return;
       }
 
@@ -4215,7 +4081,6 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
       disconnectObserver.disconnect();
       disconnectObserver = null;
     }
-    cleanupMicRecorder();
     if (typeof window !== 'undefined') {
       window.removeEventListener('pointerup', onWindowPointerUp);
       if ('speechSynthesis' in window) {

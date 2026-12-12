@@ -44,6 +44,8 @@ if (privacyHtml) {
     'cloudflare-customer-dpa',
     'ico.org.uk',
     'btn-clear-local-data',
+    'Typing Mode',
+    'sessionStorage',
   ]) {
     if (!privacyHtml.includes(token)) {
       failures.push(`public/privacy.html missing required disclosure token: "${token}"`);
@@ -156,25 +158,56 @@ if (clientCfg && !clientCfg.includes('rankingsBannerEnabled: false')) {
 if (apiCfg && !apiCfg.includes('rankingsBannerEnabled: false')) {
   failures.push('functions/api/school_config.js must default rankingsBannerEnabled to false');
 }
+if (clientCfg && !clientCfg.includes('vivaEnabled: false')) {
+  failures.push('src/engine/school_config.js must keep vivaEnabled locked to false');
+}
+if (apiCfg && !apiCfg.includes('vivaEnabled: false')) {
+  failures.push('functions/api/school_config.js must keep vivaEnabled locked to false');
+}
 
 const retiredPaths = [
   'functions/api/chess_sync.js',
+  'functions/api/coach_feedback.js',
+  'functions/api/viva_token.js',
+  'functions/api/examiner_calibration_bank.js',
   'src/engine/school_rankings.js',
   'src/data/historical_callsigns.js',
   'src/live_war_room.js',
   'src/live_thinking_lab.js',
+  'src/engine/smart_paper_lens.js',
+  'src/engine/viva_studio.js',
+  'src/engine/viva_studio.css',
+  'src/utils/viva_docx_builder.js',
 ];
 for (const rel of retiredPaths) {
   if (fs.existsSync(path.join(ROOT, rel))) {
-    failures.push(`Retired telemetry/leaderboard/live-room file must stay deleted: ${rel}`);
+    failures.push(`Retired telemetry/leaderboard/AI/camera/mic file must stay deleted: ${rel}`);
   }
 }
 
-for (const jsPath of collectJsFiles(path.join(ROOT, 'src'))) {
+const prohibitedRuntimePatterns = [
+  { label: 'Microphone/camera stream (getUserMedia)', re: /\bgetUserMedia\b/ },
+  { label: 'Audio/video recorder (MediaRecorder)', re: /\bMediaRecorder\b/ },
+  { label: 'Browser speech recognition (SpeechRecognition)', re: /\b(?:webkit)?SpeechRecognition\b/ },
+  { label: 'Camera capture input attribute', re: /capture\s*=\s*["'](?:environment|user)["']/i },
+  { label: 'Client/function Gemini API call', re: /generativelanguage\.googleapis\.com/i },
+  { label: 'Retired /api/coach_feedback endpoint', re: /\/api\/coach_feedback/ },
+  { label: 'Retired /api/viva_token endpoint', re: /\/api\/viva_token/ },
+];
+
+for (const jsPath of [
+  ...collectJsFiles(path.join(ROOT, 'src')),
+  ...collectJsFiles(path.join(ROOT, 'functions')),
+]) {
   const rel = path.relative(ROOT, jsPath);
   const text = fs.readFileSync(jsPath, 'utf8');
   if (/\/api\/chess_sync/.test(text)) {
     failures.push(`Retired /api/chess_sync endpoint reference found in ${rel}`);
+  }
+  for (const rule of prohibitedRuntimePatterns) {
+    if (rule.re.test(text)) {
+      failures.push(`Prohibited camera/mic/AI-upload hook (${rule.label}) in ${rel}`);
+    }
   }
 }
 

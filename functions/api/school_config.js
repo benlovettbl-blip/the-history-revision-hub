@@ -229,7 +229,7 @@ function buildDefaultConfig(slug) {
       escapeRoomsEnabled: true,
       chessClubEnabled: true,
       rankingsBannerEnabled: false,
-      vivaEnabled: true,
+      vivaEnabled: false,
       localHistoryPacks: [],
       requireAccessCode: false,
       accessCodeDigest: '',
@@ -247,7 +247,7 @@ function buildDefaultConfig(slug) {
     escapeRoomsEnabled: true,
     chessClubEnabled: true,
     rankingsBannerEnabled: false,
-    vivaEnabled: true,
+    vivaEnabled: false,
     // Main site ('default') enables Solent & South Hampshire until switched off in School Controls;
     // every newly provisioned commercial/pilot school starts 100% national ([]).
     localHistoryPacks: cleanSlug === 'default' ? ['solent_hampshire'] : [],
@@ -274,7 +274,7 @@ function normalizeRecord(raw, slug) {
     escapeRoomsEnabled: raw.escapeRoomsEnabled !== false,
     chessClubEnabled: raw.chessClubEnabled !== false,
     rankingsBannerEnabled: false,
-    vivaEnabled: raw.vivaEnabled !== false,
+    vivaEnabled: false,
     localHistoryPacks: Array.isArray(raw.localHistoryPacks)
       ? Array.from(
           new Set(
@@ -303,7 +303,7 @@ export function toPublicConfig(record) {
     escapeRoomsEnabled: record.escapeRoomsEnabled !== false,
     chessClubEnabled: record.chessClubEnabled !== false,
     rankingsBannerEnabled: false,
-    vivaEnabled: record.vivaEnabled !== false,
+    vivaEnabled: false,
     localHistoryPacks: Array.isArray(record.localHistoryPacks)
       ? [...record.localHistoryPacks]
       : [],
@@ -420,9 +420,7 @@ async function applyConfigPatch(kv, currentRecord, patch, role) {
     next.chessClubEnabled = patch.chessClubEnabled;
   }
   next.rankingsBannerEnabled = false;
-  if (typeof patch.vivaEnabled === 'boolean') {
-    next.vivaEnabled = patch.vivaEnabled;
-  }
+  next.vivaEnabled = false;
   if (Array.isArray(patch.localHistoryPacks)) {
     const deduped = [];
     const seen = new Set();

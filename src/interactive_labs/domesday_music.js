@@ -16,9 +16,7 @@
  *  2. School Laptop Audio CPU Guard:
  *     - Compact 0.55s mono reverb impulse (85% lighter than 1.65s stereo) and automatic dry-routing
  *       on <=4-thread Chromebooks/laptops so low-spec devices never stutter or crash.
- *  3. Stop-on-Transition & Class Voice-Acting Pack (`studio` | `class_cast`):
- *     - Supports local `IndexedDB` browser mic recordings (`Class Drama Booth`) + optional static
- *       `/audio/labs/domesday/class_cast/<id>.mp3` files, falling back seamlessly to Studio TTS.
+ *  3. Stop-on-Transition & 11-Voice Studio Cast Audio Director (`studio` pre-recorded MP3s).
  */
 
 import { DOMESDAY_VO_CLIPS } from './domesday_vo_manifest.js';
@@ -26,9 +24,6 @@ import { resolveAudioUrl } from '../engine/assets.js';
 
 const STORAGE_MUTE_KEY = 'hh_domesday_audio_muted_v1';
 const STORAGE_MUSIC_ENABLED_KEY = 'hh_domesday_music_enabled_v1';
-const STORAGE_VOICE_PACK_KEY = 'hh_domesday_voice_pack_v1';
-const IDB_NAME = 'hh_domesday_class_voices_db_v1';
-const IDB_STORE = 'recordings';
 
 // Concert & Medieval Modal Pitches (Hz)
 const N = {
@@ -350,111 +345,6 @@ const VICTORY_TRUMPET = [
   N.Fs4, N.A4, N.D5, N.Fs5, N.E5, N.D5, N.B4, 0, N.A4, N.B4, N.Cs5, N.E5, N.D5, 0, 0, 0,
 ];
 
-// ============================================================================
-// LOCAL BROWSER INDEXED-DB FOR YEAR 7 "CLASS DRAMA BOOTH" RECORDINGS
-// (100% local to device/smartboard — zero external uploads, zero GDPR risk)
-// ============================================================================
-function openVoiceDb() {
-  return new Promise((resolve, reject) => {
-    if (typeof indexedDB === 'undefined') {
-      resolve(null);
-      return;
-    }
-    try {
-      const req = indexedDB.open(IDB_NAME, 1);
-      req.onupgradeneeded = () => {
-        const db = req.result;
-        if (!db.objectStoreNames.contains(IDB_STORE)) {
-          db.createObjectStore(IDB_STORE);
-        }
-      };
-      req.onsuccess = () => resolve(req.result);
-      req.onerror = () => reject(req.error);
-    } catch (err) {
-      resolve(null);
-    }
-  });
-}
-
-export async function saveClassVoiceRecording(clipId, blob) {
-  const db = await openVoiceDb();
-  if (!db) return false;
-  return new Promise((resolve) => {
-    const tx = db.transaction(IDB_STORE, 'readwrite');
-    tx.objectStore(IDB_STORE).put(blob, clipId);
-    tx.oncomplete = () => {
-      db.close();
-      resolve(true);
-    };
-    tx.onerror = () => {
-      db.close();
-      resolve(false);
-    };
-  });
-}
-
-export async function deleteClassVoiceRecording(clipId) {
-  const db = await openVoiceDb();
-  if (!db) return false;
-  return new Promise((resolve) => {
-    const tx = db.transaction(IDB_STORE, 'readwrite');
-    tx.objectStore(IDB_STORE).delete(clipId);
-    tx.oncomplete = () => {
-      db.close();
-      resolve(true);
-    };
-    tx.onerror = () => {
-      db.close();
-      resolve(false);
-    };
-  });
-}
-
-export async function clearAllClassVoiceRecordings() {
-  const db = await openVoiceDb();
-  if (!db) return false;
-  return new Promise((resolve) => {
-    const tx = db.transaction(IDB_STORE, 'readwrite');
-    tx.objectStore(IDB_STORE).clear();
-    tx.oncomplete = () => {
-      db.close();
-      resolve(true);
-    };
-    tx.onerror = () => {
-      db.close();
-      resolve(false);
-    };
-  });
-}
-
-export async function loadClassVoiceBlobMap() {
-  const map = new Map();
-  const db = await openVoiceDb();
-  if (!db) return map;
-  return new Promise((resolve) => {
-    const tx = db.transaction(IDB_STORE, 'readonly');
-    const store = tx.objectStore(IDB_STORE);
-    const req = store.openCursor();
-    req.onsuccess = (e) => {
-      const cursor = e.target.result;
-      if (cursor) {
-        if (cursor.value instanceof Blob) {
-          map.set(String(cursor.key), URL.createObjectURL(cursor.value));
-        }
-        cursor.continue();
-      }
-    };
-    tx.oncomplete = () => {
-      db.close();
-      resolve(map);
-    };
-    tx.onerror = () => {
-      db.close();
-      resolve(map);
-    };
-  });
-}
-
 export class DomesdayAudioDirector {
   constructor() {
     this.ctx = null;
@@ -473,43 +363,23 @@ export class DomesdayAudioDirector {
     this.onVoStateChange = null;
     this._voPausedByVisibility = false;
 
-    this.voicePack = 'studio'; // 'studio' | 'class_cast'
-    this.classBlobUrls = new Map();
-
     try {
       this.muted = localStorage.getItem(STORAGE_MUTE_KEY) === 'true';
       const savedMusic = localStorage.getItem(STORAGE_MUSIC_ENABLED_KEY);
       if (savedMusic === 'false') this.musicEnabled = false;
-      const savedPack = localStorage.getItem(STORAGE_VOICE_PACK_KEY);
-      if (savedPack === 'class_cast' || savedPack === 'studio') {
-        this.voicePack = savedPack;
-      }
+      localStorage.removeItem('hh_domesday_voice_pack_v1');
     } catch (_) {}
 
-    this.refreshClassRecordings();
+    try {
+      if (typeof indexedDB !== 'undefined' && indexedDB.deleteDatabase) {
+        indexedDB.deleteDatabase('hh_domesday_class_voices_db_v1');
+      }
+    } catch (_) {}
 
     this._onVisibilityChange = () => this.handleVisibilityChange();
     if (typeof document !== 'undefined') {
       document.addEventListener('visibilitychange', this._onVisibilityChange);
     }
-  }
-
-  async refreshClassRecordings() {
-    for (const url of this.classBlobUrls.values()) {
-      try {
-        URL.revokeObjectURL(url);
-      } catch (_) {}
-    }
-    this.classBlobUrls = await loadClassVoiceBlobMap();
-    return this.classBlobUrls.size;
-  }
-
-  setVoicePack(pack) {
-    this.voicePack = pack === 'class_cast' ? 'class_cast' : 'studio';
-    try {
-      localStorage.setItem(STORAGE_VOICE_PACK_KEY, this.voicePack);
-    } catch (_) {}
-    return this.voicePack;
   }
 
   getActiveTrackTitle() {
@@ -855,15 +725,12 @@ export class DomesdayAudioDirector {
   }
 
   // =========================================================================
-  // STUDIO & CLASS-CAST VOICEOVER PLAYBACK WITH AUTO-DUCKING & CLEAN STOP
+  // STUDIO VOICEOVER PLAYBACK WITH AUTO-DUCKING & CLEAN STOP
   // =========================================================================
   playVoice(clipId) {
     this.ensureContext();
     this.stopVoice();
-    if (this.muted || !clipId) return;
-
-    const customBlobUrl = this.voicePack === 'class_cast' ? this.classBlobUrls.get(clipId) : null;
-    if (!customBlobUrl && !DOMESDAY_VO_CLIPS.has(clipId)) return;
+    if (this.muted || !clipId || !DOMESDAY_VO_CLIPS.has(clipId)) return;
 
     try {
       if (!this.sharedVoEl) {
@@ -872,16 +739,10 @@ export class DomesdayAudioDirector {
       }
       const audio = this.sharedVoEl;
       const studioUrl = resolveAudioUrl(`/audio/labs/domesday/${clipId}.mp3`);
-      const primaryUrl =
-        customBlobUrl ||
-        (this.voicePack === 'class_cast'
-          ? resolveAudioUrl(`/audio/labs/domesday/class_cast/${clipId}.mp3`)
-          : studioUrl);
-      let triedStudioFallback = primaryUrl === studioUrl;
 
       audio.onended = null;
       audio.onerror = null;
-      audio.src = primaryUrl;
+      audio.src = studioUrl;
       audio.volume = 0.96;
       this.activeVoAudio = audio;
       this.isDucked = true;
@@ -898,15 +759,7 @@ export class DomesdayAudioDirector {
       };
 
       audio.onended = finish;
-      audio.onerror = () => {
-        if (!triedStudioFallback && DOMESDAY_VO_CLIPS.has(clipId)) {
-          triedStudioFallback = true;
-          audio.src = studioUrl;
-          audio.play().catch(finish);
-          return;
-        }
-        finish();
-      };
+      audio.onerror = finish;
       audio.play().catch(() => {
         if (!triedStudioFallback && DOMESDAY_VO_CLIPS.has(clipId)) {
           triedStudioFallback = true;
@@ -1177,12 +1030,6 @@ export class DomesdayAudioDirector {
       document.removeEventListener('visibilitychange', this._onVisibilityChange);
     }
     this.stopVoice();
-    for (const url of this.classBlobUrls.values()) {
-      try {
-        URL.revokeObjectURL(url);
-      } catch (_) {}
-    }
-    this.classBlobUrls.clear();
     if (this.timerId) {
       clearInterval(this.timerId);
       this.timerId = null;

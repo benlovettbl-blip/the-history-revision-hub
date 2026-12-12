@@ -16,7 +16,6 @@ import {
   fetchStageAnswersForUnit,
   findMatchingExamQuestion,
   resolveStageAnswersEntry,
-  runOptionalAiCoachCheck,
 } from './coach_lens.js';
 import { cancelSpeech, getBestVoice, getSpeechRate } from './speech.js';
 import { isKs2ActiveContext } from '../utils/ks2_mode.js';
@@ -400,7 +399,7 @@ export function analyzeDraftGuardrails({
       hasDanglingEnding: false,
       isPromptEcho: false,
       hasEvidenceOrCausal: false,
-      message: 'Type or speak your answer above. Use "Need a step up?" if you want a hint or starter.',
+      message: 'Type your answer in your own words above. Use "Need a step up?" if you want a hint or starter.',
     };
   }
 
@@ -703,8 +702,6 @@ export function createWritingWorkspaceController({
   getStore,
   buildKey,
   saveRecord,
-  wireDictation,
-  stopDictation,
   getPupilMeta,
   savePupilMeta,
   onPrintExport,
@@ -822,8 +819,6 @@ export function createWritingWorkspaceController({
           ></textarea>
         </div>
 
-        <div class="hh-laptop-dictate-live" id="hh-dock-dictate-live" aria-live="polite"></div>
-
         <div class="hh-dock-status-row">
           <span class="hh-dock-word-counter" id="hh-dock-word-counter">Your own words: 0</span>
           <span id="hh-dock-matched-kws" style="font-weight:700;color:#4338ca;"></span>
@@ -831,20 +826,16 @@ export function createWritingWorkspaceController({
 
         <div class="hh-guardrail-pill" id="hh-guardrail-pill" role="status" aria-live="polite">
           <i class="fa-solid fa-pen-nib" style="margin-top:2px;flex-shrink:0;"></i>
-          <span id="hh-guardrail-msg">Type or speak your answer above.</span>
+          <span id="hh-guardrail-msg">Type your answer in your own words above.</span>
         </div>
 
         <div class="hh-dock-action-row">
-          <button type="button" class="hh-dock-secondary-btn" id="hh-dock-dictate-btn" aria-pressed="false">
-            <i class="fa-solid fa-microphone"></i> <span>Dictate</span>
-          </button>
           <button type="button" class="hh-dock-primary-btn" id="hh-dock-selfcheck-btn">
             <i class="fa-solid fa-clipboard-check"></i> <span>Local Self-Check</span>
           </button>
         </div>
 
         <div class="hh-selfcheck-panel" id="hh-selfcheck-panel" hidden></div>
-        <div class="hh-laptop-coach-panel" id="hh-dock-ai-panel" hidden></div>
         <div class="hh-dock-mode-footer">
           <button type="button" class="hh-dock-disable-typing-btn" id="hh-dock-disable-typing-btn">
             <i class="fa-solid fa-power-off" aria-hidden="true"></i>
@@ -864,6 +855,9 @@ export function createWritingWorkspaceController({
         <div class="hh-laptop-meta-inputs" style="margin-top:4px;">
           <input type="text" id="hh-dock-pupil-name" placeholder="First Name or Initials (session only)" aria-label="Pupil Name" />
           <input type="text" id="hh-dock-pupil-class" placeholder="Class / Group (optional)" aria-label="Class or Group" />
+        </div>
+        <div style="font-size:0.72rem;color:#475569;margin:2px 0 4px;">
+          Stays on this laptop only &mdash; your name wipes when the browser closes. Shared laptop? Tap <strong>Manage Device Storage &rarr; Clear Local Data</strong> in the footer after downloading.
         </div>
         <div class="hh-laptop-action-row" style="margin-top:4px;">
           <button type="button" class="hh-laptop-action-btn slate" id="hh-dock-btn-print">
@@ -1215,14 +1209,7 @@ export function createWritingWorkspaceController({
           : ''
       }
       <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-top:8px;">
-        <span style="font-size:0.74rem;opacity:0.85;">Works offline with zero wait.</span>
-        ${
-          hasOnline
-            ? `<button type="button" class="hh-dock-secondary-btn" id="hh-dock-ask-ai-btn" style="min-height:30px;font-size:0.74rem;">
-                <i class="fa-solid fa-wand-magic-sparkles"></i> Ask AI Coach
-              </button>`
-            : ''
-        }
+        <span style="font-size:0.74rem;opacity:0.85;">Works 100% locally on this device &mdash; zero data sent online.</span>
       </div>
     `;
     panel.hidden = false;
@@ -1230,26 +1217,6 @@ export function createWritingWorkspaceController({
     panel.querySelector('#hh-selfcheck-close-btn')?.addEventListener('click', () => {
       panel.hidden = true;
     });
-
-    const aiBtn = panel.querySelector('#hh-dock-ask-ai-btn');
-    if (aiBtn) {
-      aiBtn.addEventListener('click', async () => {
-        const aiPanel = dockEl.querySelector('#hh-dock-ai-panel');
-        const fullDraft = composeFinalAnswerText(liveFields.lockedPrefix, liveFields.pupilText);
-        const origHtml = aiBtn.innerHTML;
-        aiBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Checking...';
-        const res = await runOptionalAiCoachCheck({
-          meta: qMeta,
-          draft: fullDraft,
-          panelEl: aiPanel,
-          aiBtnEl: aiBtn,
-        });
-        aiBtn.innerHTML = origHtml;
-        if (!res?.ok && res?.silentOffline) {
-          aiBtn.hidden = true;
-        }
-      });
-    }
   }
 
   function renderDockExportList() {
@@ -1503,23 +1470,6 @@ export function createWritingWorkspaceController({
       onDisableTypingMode?.();
     });
 
-    // Wire dictation button using a live proxy meta getter so it always tracks active question
-    const dictBtn = dockEl.querySelector('#hh-dock-dictate-btn');
-    const liveEl = dockEl.querySelector('#hh-dock-dictate-live');
-    if (dictBtn && ta && wireDictation) {
-      wireDictation({
-        textarea: ta,
-        btn: dictBtn,
-        liveEl,
-        chipsEl: null,
-        getMeta: () => {
-          const q = getActiveQuestionMeta();
-          const ctx = getContext?.() || {};
-          return q ? { ...q, ...ctx } : ctx;
-        },
-      });
-    }
-
     if (!escBound) {
       escBound = true;
       document.addEventListener('keydown', (e) => {
@@ -1560,7 +1510,6 @@ export function createWritingWorkspaceController({
     if (triggerEl) lastTriggerBtn = triggerEl;
     else if (triggerPillsByQId.has(qMeta.questionId)) lastTriggerBtn = triggerPillsByQId.get(qMeta.questionId);
 
-    stopDictation?.();
     const dock = ensureDockElement();
     if (!dock) {
       isHydratingQuestion = false;
@@ -1601,14 +1550,9 @@ export function createWritingWorkspaceController({
     // Auto-reset all 3 helper tiers + self-check panels to State 0 on question switch
     setTierDrawer(null);
     const selfPanel = dock.querySelector('#hh-selfcheck-panel');
-    const aiPanel = dock.querySelector('#hh-dock-ai-panel');
     if (selfPanel) {
       selfPanel.hidden = true;
       selfPanel.innerHTML = '';
-    }
-    if (aiPanel) {
-      aiPanel.hidden = true;
-      aiPanel.innerHTML = '';
     }
 
     // Synchronously restore BOTH textarea & locked starter BEFORE async scaffold fetch so old state never leaks
@@ -1680,7 +1624,6 @@ export function createWritingWorkspaceController({
     clearExportNudge();
     openSeq += 1;
     isHydratingQuestion = false;
-    stopDictation?.();
     if (dockEl) {
       dockEl.hidden = true;
       dockEl.inert = true;

@@ -329,9 +329,9 @@
         <h2 id="summary-heading">Summary at a Glance</h2>
         <ul>
           <li><strong>Free, Open-Access Educational Resource:</strong> No paid subscriptions, online checkouts, or public student accounts operate on this site.</li>
-          <li><strong>Zero Student Registration or PII:</strong> Pupils never enter a name, email address, password, date of birth, or school roll number to study.</li>
+          <li><strong>Zero Student Accounts or Server PII:</strong> Pupils never register or send a name, email address, photo, voice recording, or typed work to our servers.</li>
           <li><strong>Zero Advertising or Analytics Cookies:</strong> We do not run Google Analytics, Meta pixels, third-party ad networks, or cross-site tracking cookies.</li>
-          <li><strong>Local-Device Study Progress:</strong> Quiz mastery, pinned courses, reading tint overlays, and offline caches stay strictly on your own device and can be erased in one tap below.</li>
+          <li><strong>Local-Device Study Progress &amp; Typing Mode:</strong> Quiz mastery, pinned courses, reading tint overlays, Typing Mode drafts, and optional Word (<code>.doc</code>) exports stay strictly on your own device and can be erased in one tap below.</li>
         </ul>
       </section>
 
@@ -356,8 +356,16 @@
           flashcards, and play revision games immediately with <strong>zero registration</strong>.
         </p>
         <p>
-          We do <strong>not</strong> ask for or collect student names, email addresses, home addresses,
-          telephone numbers, photographs, contacts, microphone recordings, or precise geolocation.
+          We do <strong>not</strong> ask for or collect student accounts, email addresses, home addresses,
+          telephone numbers, photographs, contacts, camera feeds, microphone recordings, or precise geolocation.
+        </p>
+        <p>
+          <strong>Optional Typing Mode &amp; Word (<code>.doc</code>) Export:</strong> Pupils who switch on
+          <strong>Typing Mode</strong> on a laptop can optionally type a first name (or initials) and class
+          solely to generate a clean header on their own downloaded Word (<code>.doc</code>) document. That
+          optional header is held <strong>only in temporary <code>sessionStorage</code></strong>, wipes
+          automatically when the browser closes, and is built entirely in the pupil&rsquo;s browser&mdash;neither
+          the name nor the exported file is ever sent to HistoryStep or any third party.
         </p>
       </section>
 
@@ -379,6 +387,7 @@
         <ul>
           <li><strong>Accessibility &amp; Reading Preferences:</strong> Coloured visual-stress overlays, dark/light theme, font sizing, and audio playback settings.</li>
           <li><strong>Local Spaced-Retrieval &amp; Calibration Progress:</strong> Leitner mastery progress, optional confidence-check preference, 7-day caught-trap re-checks, pinned courses, and most recently opened lesson.</li>
+          <li><strong>Typing Mode Drafts &amp; Optional Word Export:</strong> Typed lesson answers are saved in <code>localStorage</code> on your device only if you switch <strong>Typing Mode</strong> on (exempt under PECR Regulation 6 / Schedule A1 as a user-requested feature). Optional Word-header names and classes stay in temporary <code>sessionStorage</code> only and wipe when the browser closes.</li>
           <li><strong>Offline Lesson Packs:</strong> Static curriculum files you explicitly choose to save for offline study.</li>
           <li><strong>Shared Device (Guest Mode) &amp; Offline Save Codes:</strong> Inside <em>Display &amp; Access &rarr; Device &amp; Progress</em> (or the footer), anyone on a shared school Chromebook can enable <strong>Shared Device (Guest Mode)</strong> to pause all persistent <code>localStorage</code> writes for that session, or carry anonymous progress home via an offline <code>#state=</code> Save Code or local QR code (never transmitted to our servers).</li>
         </ul>
@@ -438,6 +447,11 @@
             <strong>Research Labs</strong> may optionally tap predefined reaction buttons on curriculum
             prototypes. There is zero free-text input, and zero IP addresses, cookies, or personal
             identifiers are stored. This feature is disabled in Key Stage 2 mode and mobile apps.
+          </li>
+          <li>
+            <strong>Zero AI Pupil Data Uploads, Zero Camera, Zero Microphone:</strong> HistoryStep never
+            requests camera or microphone permissions and never sends pupil writing, photographs, or voice
+            audio to external AI providers. All writing starters and self-checks run 100% locally in your browser.
           </li>
           <li>
             <strong>Zero Student Accounts, Callsigns, Leaderboards, or Live Rooms:</strong>
@@ -510,18 +524,22 @@
             <tbody>
               <tr>
                 <td>Personal Identifiers (Name, Email, Account ID, Phone)</td>
-                <td><strong>Not collected &bull; Not shared</strong></td>
+                <td><strong>Not collected &bull; Not shared</strong> (optional Typing Mode Word-header name stays in temporary browser <code>sessionStorage</code> only and auto-wipes on close)</td>
               </tr>
               <tr>
                 <td>Location, Contacts, Photos, Camera, Microphone</td>
                 <td><strong>Not requested &bull; Not accessed</strong></td>
               </tr>
               <tr>
+                <td>AI Uploads of Pupil Work, Voice, or Images</td>
+                <td><strong>None</strong> (all writing self-checks run 100% locally on device)</td>
+              </tr>
+              <tr>
                 <td>Public Student Account / Login Requirement</td>
                 <td><strong>None</strong> (instant open access)</td>
               </tr>
               <tr>
-                <td>Study Progress, Accessibility Overlays &amp; Offline Units</td>
+                <td>Typed Work, Study Progress, Accessibility Overlays &amp; Offline Units</td>
                 <td><strong>Stored locally on device only</strong> (1-click erasable)</td>
               </tr>
               <tr>

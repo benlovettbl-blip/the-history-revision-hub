@@ -13,18 +13,9 @@ import { cancelSpeech, getBestVoice, getSpeechRate } from './speech.js';
 import { normalizeLessonExamPractice } from './exam_practice_adapter.js';
 
 const stageAnswersCache = new Map();
-const feedbackResultCache = new Map();
-const boxLastCheckTs = new Map();
 const usedStartersByBox = new Map();
-const boxHistory = new Map();
 
-const SESSION_SOFT_CAP = 15;
-const COOLDOWN_MS = 8_000;
-let sessionChecksUsed = 0;
 let activeSpeakButton = null;
-let activeRecognition = null;
-let activeDictateBtn = null;
-let activeDictateStatusEl = null;
 
 const GCSE_UNIT_IDS = new Set([
   'cme_new',
@@ -93,19 +84,6 @@ function inferKeyStage(unitId, unitData) {
     return 'GCSE';
   }
   return 'KS3';
-}
-
-export function resolveCoachEndpoint() {
-  if (typeof window !== 'undefined' && window.HH_COACH_API_URL) {
-    return String(window.HH_COACH_API_URL);
-  }
-  if (typeof window !== 'undefined') {
-    const h = window.location.hostname;
-    if (h === 'localhost' || h === '127.0.0.1') {
-      return 'https://historystep.co.uk/api/coach_feedback';
-    }
-  }
-  return '/api/coach_feedback';
 }
 
 export async function fetchStageAnswersForUnit(unitId) {
@@ -499,117 +477,6 @@ export function speakCoachCard(btnEl, coaching) {
   utt.onend = () => stopCoachSpeech(btnEl);
   utt.onerror = () => stopCoachSpeech(btnEl);
   window.speechSynthesis.speak(utt);
-}
-
-function getSpeechRecognitionCtor() {
-  if (typeof window === 'undefined') return null;
-  return window.SpeechRecognition || window.webkitSpeechRecognition || null;
-}
-
-function stopActiveDictation() {
-  if (activeRecognition) {
-    try {
-      activeRecognition.onend = null;
-      activeRecognition.onerror = null;
-      activeRecognition.onresult = null;
-      activeRecognition.stop();
-    } catch (_) {}
-    activeRecognition = null;
-  }
-  if (activeDictateBtn) {
-    activeDictateBtn.setAttribute('aria-pressed', 'false');
-    activeDictateBtn.classList.remove('is-listening');
-    activeDictateBtn.innerHTML = '<i class="fa-solid fa-microphone" aria-hidden="true"></i> <span>Speak Answer</span>';
-    activeDictateBtn = null;
-  }
-  if (activeDictateStatusEl) {
-    activeDictateStatusEl.hidden = true;
-    activeDictateStatusEl.textContent = '';
-    activeDictateStatusEl = null;
-  }
-}
-
-function appendSpokenTextToTextarea(textarea, transcript) {
-  const clean = String(transcript || '').replace(/\s+/g, ' ').trim();
-  if (!textarea || !clean) return;
-  const current = String(textarea.value || '');
-  const trimmed = current.trim();
-  const startsSentence = trimmed.length === 0 || /[.!?\n]$/.test(trimmed);
-  const formatted = startsSentence ? clean.charAt(0).toUpperCase() + clean.slice(1) : clean;
-  const sep = trimmed.length === 0 ? '' : /\s$/.test(current) ? '' : ' ';
-  textarea.value = `${current}${sep}${formatted} `;
-  textarea.dispatchEvent(new Event('input', { bubbles: true }));
-}
-
-function toggleDictationForBox(btnEl, statusEl, textarea) {
-  const Ctor = getSpeechRecognitionCtor();
-  if (!Ctor || !textarea) return;
-
-  const wasThisBtn = activeDictateBtn === btnEl && activeRecognition;
-  stopActiveDictation();
-  if (wasThisBtn) return;
-
-  stopCoachSpeech(activeSpeakButton);
-
-  const rec = new Ctor();
-  rec.lang = 'en-GB';
-  rec.continuous = true;
-  rec.interimResults = true;
-
-  activeRecognition = rec;
-  activeDictateBtn = btnEl;
-  activeDictateStatusEl = statusEl;
-
-  btnEl.setAttribute('aria-pressed', 'true');
-  btnEl.classList.add('is-listening');
-  btnEl.innerHTML = '<i class="fa-solid fa-stop" aria-hidden="true"></i> <span>Stop Speaking</span>';
-  if (statusEl) {
-    statusEl.hidden = false;
-    statusEl.textContent = 'Listening... speak clearly, then tap Stop Speaking.';
-  }
-
-  rec.onresult = (event) => {
-    let finalChunk = '';
-    let interimChunk = '';
-    for (let i = event.resultIndex; i < event.results.length; i++) {
-      const res = event.results[i];
-      const txt = res[0]?.transcript || '';
-      if (res.isFinal) finalChunk += txt + ' ';
-      else interimChunk += txt;
-    }
-    if (finalChunk.trim()) {
-      appendSpokenTextToTextarea(textarea, finalChunk);
-    }
-    if (statusEl) {
-      statusEl.textContent = interimChunk.trim()
-        ? `Hearing: "${interimChunk.trim()}"`
-        : 'Listening... speak clearly, then tap Stop Speaking.';
-    }
-  };
-
-  rec.onerror = (event) => {
-    const err = event?.error || '';
-    stopActiveDictation();
-    if (statusEl && (err === 'not-allowed' || err === 'service-not-allowed')) {
-      statusEl.hidden = false;
-      statusEl.textContent = 'Microphone permission was blocked — allow mic access in your browser bar to dictate.';
-    } else if (statusEl && err === 'no-speech') {
-      statusEl.hidden = false;
-      statusEl.textContent = 'No voice heard yet — tap Speak Answer again when ready.';
-    }
-  };
-
-  rec.onend = () => {
-    if (activeRecognition === rec) {
-      stopActiveDictation();
-    }
-  };
-
-  try {
-    rec.start();
-  } catch (_) {
-    stopActiveDictation();
-  }
 }
 
 function appendStarterToTextarea(textarea, starterText) {
@@ -1008,49 +875,21 @@ export function attachCoachControlsToBox({ actionsEl, panelEl, textarea, meta })
   ensureCoachLensStyles();
 
   const labelShort = meta.questionLabel || 'this question';
-  const supportsDictation = Boolean(getSpeechRecognitionCtor());
-  const hasExistingDictateBtn = Boolean(actionsEl.parentElement?.querySelector('.hh-laptop-dictate-btn'));
-  const showCoachDictate = supportsDictation && !hasExistingDictateBtn;
   actionsEl.classList.add('hh-coach-actions');
   actionsEl.innerHTML = `
-    ${
-      showCoachDictate
-        ? `<button type="button" class="hh-coach-btn hh-coach-btn-dictate" aria-pressed="false" aria-label="Speak your answer for ${escHtml(labelShort)}">
-      <i class="fa-solid fa-microphone" aria-hidden="true"></i>
-      <span>Speak Answer</span>
-    </button>`
-        : ''
-    }
     <button type="button" class="hh-coach-btn hh-coach-btn-starter" aria-label="Give me a starter for ${escHtml(labelShort)}">
       <i class="fa-solid fa-lightbulb" aria-hidden="true"></i>
       <span>Give Me a Starter</span>
     </button>
     <button type="button" class="hh-coach-btn hh-coach-btn-check" aria-label="Check my draft for ${escHtml(labelShort)}">
-      <i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i>
-      <span>Check My Draft</span>
+      <i class="fa-solid fa-clipboard-check" aria-hidden="true"></i>
+      <span>Self-Check Draft</span>
     </button>
   `;
 
-  let dictateStatusEl = null;
-  if (showCoachDictate) {
-    dictateStatusEl = document.createElement('div');
-    dictateStatusEl.className = 'hh-coach-dictate-status';
-    dictateStatusEl.setAttribute('role', 'status');
-    dictateStatusEl.setAttribute('aria-live', 'polite');
-    dictateStatusEl.hidden = true;
-    panelEl.insertAdjacentElement('beforebegin', dictateStatusEl);
-  }
-
-  const dictateBtn = actionsEl.querySelector('.hh-coach-btn-dictate');
   const starterBtn = actionsEl.querySelector('.hh-coach-btn-starter');
   const checkBtn = actionsEl.querySelector('.hh-coach-btn-check');
   const boxKey = `${meta.unitId}::${meta.lessonId}::${meta.questionId}`;
-
-  if (dictateBtn) {
-    dictateBtn.addEventListener('click', () => {
-      toggleDictationForBox(dictateBtn, dictateStatusEl, textarea);
-    });
-  }
 
   starterBtn.addEventListener('click', async () => {
     const used = usedStartersByBox.get(boxKey) || [];
@@ -1074,14 +913,12 @@ export function attachCoachControlsToBox({ actionsEl, panelEl, textarea, meta })
   });
 
   checkBtn.addEventListener('click', async () => {
-    if (checkBtn.getAttribute('aria-disabled') === 'true') return;
-    stopActiveDictation();
     const draft = String(textarea.value || '').trim();
     const words = countWords(draft);
+    const prevStarters = usedStartersByBox.get(boxKey) || [];
+    const starter = await getLocalStarter(meta, draft, prevStarters);
 
     if (words < 4) {
-      const used = usedStartersByBox.get(boxKey) || [];
-      const starter = await getLocalStarter(meta, draft, used);
       renderCoachPanelContent(
         panelEl,
         textarea,
@@ -1089,7 +926,7 @@ export function attachCoachControlsToBox({ actionsEl, panelEl, textarea, meta })
           badge: { id: 'great_start', label: 'Ready to Start' },
           coaching: {
             what_you_nailed: 'Your answer box is open and ready whenever you are.',
-            one_next_upgrade: 'Type or speak at least one short sentence first (4+ words), then tap Check My Draft again for personal coaching.',
+            one_next_upgrade: 'Type at least one short sentence first (4+ words), then tap Self-Check Draft again.',
             starter_suggestion: starter,
             reading_clue: meta.stageNum ? `Look at Stage ${meta.stageNum} for one clue to include.` : '',
           },
@@ -1100,194 +937,47 @@ export function attachCoachControlsToBox({ actionsEl, panelEl, textarea, meta })
       return;
     }
 
-    const cacheKey = `${boxKey}::${draft}`;
-    if (feedbackResultCache.has(cacheKey)) {
-      renderCoachPanelContent(panelEl, textarea, feedbackResultCache.get(cacheKey), meta, boxKey);
-      return;
+    const payload = await buildCoachRequestPayload(meta, draft);
+    const hasCausal = /\b(?:because|therefore|consequently|led to|meant that|caused|however|although|as a result|so that|whereas|due to)\b/i.test(draft);
+    const hasDate = /\b(?:1\d{3}|20[0-2]\d|\d{1,4}\s*(?:BC|AD|BCE|CE))\b/i.test(draft);
+    const matchedTerms = (payload.keyTerms || []).filter((t) => t && draft.toLowerCase().includes(t.toLowerCase()));
+    const hasSpecifics = hasDate || matchedTerms.length > 0;
+
+    let nailed = `You have written ${words} words tackling ${labelShort} — saved safely on this device.`;
+    if (matchedTerms.length > 0) {
+      nailed = `Strong historical detail (${words} words) using ${matchedTerms.slice(0, 2).join(', ')}.`;
+    } else if (hasCausal) {
+      nailed = `Good explanation (${words} words) with clear causal reasoning.`;
     }
 
-    if (sessionChecksUsed >= SESSION_SOFT_CAP) {
-      const used = usedStartersByBox.get(boxKey) || [];
-      const starter = await getLocalStarter(meta, draft, used);
-      renderCoachPanelContent(
-        panelEl,
-        textarea,
-        {
-          badge: { id: 'strong_evidence', label: 'Great Effort Today' },
-          coaching: {
-            what_you_nailed: `You have already completed ${SESSION_SOFT_CAP} coach checks in this session — brilliant perseverance.`,
-            one_next_upgrade: 'Compare your draft against the Reveal Answer drawer or ask your teacher to read your finished paragraph.',
-            starter_suggestion: starter,
-            reading_clue: '',
-          },
+    let upgrade = 'Compare your answer against the Reveal Answer drawer above to verify every key fact.';
+    if (!hasSpecifics) {
+      upgrade = 'Add one specific name, date, or key historical term from the lesson to make your answer sharper.';
+    } else if (!hasCausal) {
+      upgrade = 'Explain why this mattered using a causal link such as "because", "therefore", or "this led to".';
+    }
+
+    renderCoachPanelContent(
+      panelEl,
+      textarea,
+      {
+        badge: {
+          id: hasSpecifics && hasCausal ? 'strong_evidence' : 'great_start',
+          label: hasSpecifics && hasCausal ? 'Solid Draft' : 'Local Self-Check',
         },
-        meta,
-        boxKey,
-      );
-      return;
-    }
-
-    const lastTs = boxLastCheckTs.get(boxKey) || 0;
-    const remainingMs = COOLDOWN_MS - (Date.now() - lastTs);
-    if (remainingMs > 0) {
-      const secs = Math.ceil(remainingMs / 1000);
-      const cachedLast = Array.from(feedbackResultCache.entries())
-        .reverse()
-        .find(([k]) => k.startsWith(`${boxKey}::`));
-      if (cachedLast) {
-        renderCoachPanelContent(
-          panelEl,
-          textarea,
-          { ...cachedLast[1], devNote: `Add a few edits first — ready for another live check in ${secs}s.` },
-          meta,
-          boxKey,
-        );
-      }
-      return;
-    }
-
-    checkBtn.setAttribute('aria-disabled', 'true');
-    const origHtml = checkBtn.innerHTML;
-    checkBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin" aria-hidden="true"></i> <span>Checking...</span>';
-
-    try {
-      const payload = await buildCoachRequestPayload(meta, draft);
-      const prevHist = boxHistory.get(boxKey);
-      const prevStarters = usedStartersByBox.get(boxKey) || [];
-      payload.previousStarters = prevStarters.slice(-5);
-      if (prevHist) {
-        payload.previousCheck = {
-          checkCount: prevHist.checkCount,
-          lastMove: prevHist.lastMove,
-          lastUpgrade: prevHist.lastUpgrade,
-          lastWordCount: prevHist.lastWordCount,
-        };
-      }
-
-      const res = await fetch(resolveCoachEndpoint(), {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(payload),
-      });
-      const json = await res.json().catch(() => null);
-
-      if (res.ok && json?.ok && json?.coaching) {
-        sessionChecksUsed += 1;
-        boxLastCheckTs.set(boxKey, Date.now());
-        const nextCheckCount = (prevHist?.checkCount || 0) + 1;
-        if (json.coaching.starter_suggestion) {
-          usedStartersByBox.set(boxKey, [...prevStarters, json.coaching.starter_suggestion].slice(-5));
-        }
-        boxHistory.set(boxKey, {
-          checkCount: nextCheckCount,
-          lastMove: json.meta?.move || '',
-          lastUpgrade: json.coaching.one_next_upgrade || '',
-          lastWordCount: words,
-        });
-        const enriched = {
-          ...json,
-          progressLabel: nextCheckCount >= 2 ? `Draft ${nextCheckCount} • Growing Stronger` : '',
-        };
-        feedbackResultCache.set(cacheKey, enriched);
-        renderCoachPanelContent(panelEl, textarea, enriched, meta, boxKey);
-      } else {
-        const starter = await getLocalStarter(meta, draft, prevStarters);
-        const isNotConfigured = res.status === 404 || res.status === 503 || json?.code === 'COACH_NOT_CONFIGURED';
-        renderCoachPanelContent(
-          panelEl,
-          textarea,
-          {
-            badge: { id: 'great_start', label: 'Self-Check Guide' },
-            coaching: {
-              what_you_nailed: `You have written ${words} words directly tackling this question — keep going!`,
-              one_next_upgrade:
-                json?.error && !isNotConfigured
-                  ? json.error
-                  : 'Re-read your draft and check you have included one specific name or date from the lesson plus a "because" explanation.',
-              starter_suggestion: starter,
-              reading_clue: meta.stageNum ? `Check Stage ${meta.stageNum} to double-check one key fact.` : '',
-            },
-            devNote: isNotConfigured
-              ? 'Offline starter mode active (Live AI Coach connects automatically once GEMINI_API_KEY is configured on Cloudflare).'
-              : '',
-          },
-          meta,
-          boxKey,
-        );
-      }
-    } catch (_) {
-      const prevStarters = usedStartersByBox.get(boxKey) || [];
-      const starter = await getLocalStarter(meta, draft, prevStarters);
-      renderCoachPanelContent(
-        panelEl,
-        textarea,
-        {
-          badge: { id: 'great_start', label: 'Offline Self-Check' },
-          coaching: {
-            what_you_nailed: `You have drafted ${words} words — your work is safely saved on this device.`,
-            one_next_upgrade: 'Check that your answer names one historical fact and explains why it mattered.',
-            starter_suggestion: starter,
-            reading_clue: '',
-          },
-          devNote: 'Could not reach the coaching endpoint right now — local starter shown instead.',
+        coaching: {
+          what_you_nailed: nailed,
+          one_next_upgrade: upgrade,
+          starter_suggestion: starter,
+          reading_clue: meta.stageNum ? `Check Stage ${meta.stageNum} to double-check one key detail.` : '',
         },
-        meta,
-        boxKey,
-      );
-    } finally {
-      checkBtn.removeAttribute('aria-disabled');
-      checkBtn.innerHTML = origHtml;
-    }
+      },
+      meta,
+      boxKey,
+    );
   });
 }
 
 export function resetLessonCoachSession() {
   stopCoachSpeech(activeSpeakButton);
-  stopActiveDictation();
-}
-
-export async function runOptionalAiCoachCheck({ meta, draft, panelEl, aiBtnEl } = {}) {
-  if (!panelEl || !meta) return { ok: false, silentOffline: true };
-  const cleanDraft = String(draft || '').trim();
-  if (countWords(cleanDraft) < 4) return { ok: false, reason: 'too_short' };
-  if (typeof navigator !== 'undefined' && navigator.onLine === false) {
-    return { ok: false, silentOffline: true };
-  }
-
-  const boxKey = `${meta.unitId}::${meta.lessonId}::${meta.questionId}`;
-  const cacheKey = `${boxKey}::${cleanDraft}`;
-  if (feedbackResultCache.has(cacheKey)) {
-    renderCoachPanelContent(panelEl, null, feedbackResultCache.get(cacheKey), meta, boxKey);
-    return { ok: true, cached: true };
-  }
-  if (sessionChecksUsed >= SESSION_SOFT_CAP) {
-    return { ok: false, reason: 'cap_reached', silentOffline: true };
-  }
-  const lastTs = boxLastCheckTs.get(boxKey) || 0;
-  if (COOLDOWN_MS - (Date.now() - lastTs) > 0) {
-    return { ok: false, reason: 'cooldown' };
-  }
-
-  if (aiBtnEl) aiBtnEl.disabled = true;
-  try {
-    const payload = await buildCoachRequestPayload(meta, cleanDraft);
-    const res = await fetch(resolveCoachEndpoint(), {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(payload),
-    });
-    const json = await res.json().catch(() => null);
-    if (res.ok && json?.ok && json?.coaching) {
-      sessionChecksUsed += 1;
-      boxLastCheckTs.set(boxKey, Date.now());
-      feedbackResultCache.set(cacheKey, json);
-      renderCoachPanelContent(panelEl, null, json, meta, boxKey);
-      return { ok: true };
-    }
-    return { ok: false, silentOffline: true };
-  } catch (_) {
-    return { ok: false, silentOffline: true };
-  } finally {
-    if (aiBtnEl) aiBtnEl.disabled = false;
-  }
 }

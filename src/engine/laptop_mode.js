@@ -14,7 +14,6 @@
 
 import './writing_workspace.css';
 import { attachCoachControlsToBox, resetLessonCoachSession } from './coach_lens.js';
-import { closeSmartPaperLensIfOpen, initSmartPaperLensForLesson } from './smart_paper_lens.js';
 import { createWritingWorkspaceController } from './writing_workspace.js';
 import { isKs2ActiveContext } from '../utils/ks2_mode.js';
 
@@ -24,15 +23,12 @@ const SCHEMAS_STORAGE_KEY = 'hh_laptop_lesson_schemas_v1';
 const META_STORAGE_KEY = 'hh_laptop_pupil_meta_v1';
 const LAST_BACKUP_KEY = 'hh_laptop_last_backup_at_v1';
 const BACKUP_NUDGE_DISMISSED_KEY = 'hh_laptop_backup_nudge_dismissed_v1';
-const PRECISION_DICTATE_KEY = 'hh_laptop_precision_dictate_v1';
 
 const BACKUP_NUDGE_LESSON_THRESHOLD = 5;
 const BACKUP_NUDGE_DAYS = 14;
 
 let activeContext = null;
 let headerWired = false;
-let activeDictationSession = null;
-let escListenerWired = false;
 let workspaceCtrl = null;
 
 function escHtml(str) {
@@ -1829,43 +1825,6 @@ function buildLessonVocabTerms(unitData, lesson) {
   return out.slice(0, 80);
 }
 
-function applyVocabCasing(text, vocabTerms = []) {
-  let result = String(text || '');
-  if (!result || !Array.isArray(vocabTerms) || vocabTerms.length === 0) return result;
-  for (const term of vocabTerms) {
-    if (!term || term.length < 3) continue;
-    const escaped = term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-    const rx = new RegExp(`\\b${escaped}\\b`, 'gi');
-    result = result.replace(rx, term);
-  }
-  return result;
-}
-
-function isPrecisionDictateEnabled() {
-  if (isKs2ActiveContext(activeContext?.unitId, activeContext?.unitData)) return false;
-  try {
-    return localStorage.getItem(PRECISION_DICTATE_KEY) === 'true';
-  } catch (_) {
-    return false;
-  }
-}
-
-function setPrecisionDictateEnabled(enabled) {
-  try {
-    localStorage.setItem(PRECISION_DICTATE_KEY, enabled ? 'true' : 'false');
-  } catch (_) {}
-}
-
-function stopActiveDictation() {
-  if (!activeDictationSession) return false;
-  const session = activeDictationSession;
-  activeDictationSession = null;
-  try {
-    session.stop();
-  } catch (_) {}
-  return true;
-}
-
 function ensureWritingWorkspace() {
   if (!workspaceCtrl) {
     workspaceCtrl = createWritingWorkspaceController({
@@ -1874,8 +1833,6 @@ function ensureWritingWorkspace() {
       getStore: getLaptopWorkStore,
       buildKey: buildRecordKey,
       saveRecord: saveLaptopWorkRecord,
-      wireDictation: wireDictationControls,
-      stopDictation: stopActiveDictation,
       getPupilMeta,
       savePupilMeta,
       onPrintExport: handlePrintExport,
@@ -1887,390 +1844,6 @@ function ensureWritingWorkspace() {
     });
   }
   return workspaceCtrl;
-}
-
-function resolveSafeDictationRange(textarea) {
-  const val = String(textarea?.value || '');
-  if (!textarea || (typeof document !== 'undefined' && document.activeElement !== textarea)) {
-    return { start: val.length, end: val.length };
-  }
-  let start = typeof textarea.selectionStart === 'number' ? textarea.selectionStart : val.length;
-  let end = typeof textarea.selectionEnd === 'number' ? textarea.selectionEnd : start;
-
-  // Guard against stale selection at index 0 when text already exists
-  if (start === 0 && end === 0 && val.length > 0) {
-    return { start: val.length, end: val.length };
-  }
-
-  // Never split inside the middle of an existing word (e.g. "Ga|len's" -> snap to end of word)
-  if (start === end && start > 0 && start < val.length) {
-    const wordChar = /[A-Za-z0-9'\u2019]/;
-    if (wordChar.test(val[start - 1]) && wordChar.test(val[start])) {
-      while (start < val.length && wordChar.test(val[start])) {
-        start += 1;
-      }
-      end = start;
-    }
-  }
-  return { start, end: Math.max(start, end) };
-}
-
-function joinDictatedSegment(basePrefix, spokenText, baseSuffix) {
-  const cleanSpoken = String(spokenText || '').trim();
-  const left = String(basePrefix || '');
-  const right = String(baseSuffix || '');
-  if (!cleanSpoken) return `${left}${right}`;
-  const needsLeftSpace = left.length > 0 && !/\s$/.test(left);
-  const needsRightSpace = right.length > 0 && !/^\s/.test(right);
-  return `${left}${needsLeftSpace ? ' ' : ''}${cleanSpoken}${needsRightSpace ? ' ' : ''}${right}`;
-}
-
-function insertChipAtCursor(textarea, term) {
-  if (!textarea || !term) return;
-  const start = typeof textarea.selectionStart === 'number' ? textarea.selectionStart : textarea.value.length;
-  const end = typeof textarea.selectionEnd === 'number' ? textarea.selectionEnd : start;
-  const before = textarea.value.slice(0, start);
-  const after = textarea.value.slice(end);
-  textarea.value = joinDictatedSegment(before, term, after);
-  const newPos = before.length + (before.length && !/\s$/.test(before) ? 1 : 0) + term.length;
-  try {
-    textarea.focus({ preventScroll: true });
-    textarea.setSelectionRange(newPos, newPos);
-  } catch (_) {}
-  textarea.dispatchEvent(new Event('input', { bubbles: true }));
-}
-
-function setDictateStatus(liveEl, msg, { isError = false } = {}) {
-  if (!liveEl) return;
-  if (!msg) {
-    liveEl.textContent = '';
-    liveEl.classList.remove('is-visible', 'is-error');
-    return;
-  }
-  liveEl.textContent = msg;
-  liveEl.classList.add('is-visible');
-  liveEl.classList.toggle('is-error', Boolean(isError));
-}
-
-function renderDictateVocabChips(chipsEl, textarea) {
-  if (!chipsEl) return;
-  const terms = Array.isArray(activeContext?.vocabTerms) ? activeContext.vocabTerms.slice(0, 8) : [];
-  if (terms.length === 0) {
-    chipsEl.innerHTML = '';
-    chipsEl.classList.remove('is-visible');
-    return;
-  }
-  chipsEl.innerHTML =
-    `<span style="font-size:0.7rem;font-weight:700;color:#64748b;">Tap term to insert:</span>` +
-    terms
-      .map(
-        (t) =>
-          `<button type="button" class="hh-laptop-vocab-chip" data-term="${escHtml(t)}">+ ${escHtml(t)}</button>`,
-      )
-      .join('');
-  chipsEl.querySelectorAll('.hh-laptop-vocab-chip').forEach((chip) => {
-    chip.addEventListener('click', () => insertChipAtCursor(textarea, chip.getAttribute('data-term') || ''));
-  });
-  chipsEl.classList.add('is-visible');
-}
-
-function float32ToPcm16Base64(float32, inputRate) {
-  const targetRate = 16000;
-  let samples = float32;
-  if (inputRate && inputRate !== targetRate) {
-    const ratio = inputRate / targetRate;
-    const outLen = Math.max(1, Math.floor(float32.length / ratio));
-    samples = new Float32Array(outLen);
-    for (let i = 0; i < outLen; i++) {
-      const idx = Math.min(float32.length - 1, Math.floor(i * ratio));
-      samples[i] = float32[idx];
-    }
-  }
-  const pcm = new Int16Array(samples.length);
-  for (let i = 0; i < samples.length; i++) {
-    const s = Math.max(-1, Math.min(1, samples[i]));
-    pcm[i] = s < 0 ? s * 0x8000 : s * 0x7fff;
-  }
-  const bytes = new Uint8Array(pcm.buffer);
-  let bin = '';
-  for (let i = 0; i < bytes.length; i += 0x8000) {
-    bin += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
-  }
-  return btoa(bin);
-}
-
-async function startPrecisionDictationSession({ textarea, btn, liveEl, chipsEl, key }) {
-  const vocabTerms = activeContext?.vocabTerms || [];
-  const initRange = resolveSafeDictationRange(textarea);
-  const basePrefix = textarea.value.slice(0, initRange.start);
-  const baseSuffix = textarea.value.slice(initRange.end);
-
-  btn.classList.add('is-listening');
-  btn.innerHTML = `<i class="fa-solid fa-stop"></i> <span>Stop</span>`;
-  btn.setAttribute('aria-pressed', 'true');
-  setDictateStatus(liveEl, 'Connecting precision history microphone...');
-  renderDictateVocabChips(chipsEl, textarea);
-
-  let ws = null;
-  let stream = null;
-  let audioCtx = null;
-  let processor = null;
-  let stopped = false;
-
-  const cleanup = () => {
-    if (stopped) return;
-    stopped = true;
-    try {
-      if (ws && ws.readyState === WebSocket.OPEN) {
-        ws.send(JSON.stringify({ realtimeInput: { activityEnd: {} } }));
-        ws.close();
-      }
-    } catch (_) {}
-    try {
-      if (processor) processor.disconnect();
-    } catch (_) {}
-    try {
-      if (audioCtx) audioCtx.close();
-    } catch (_) {}
-    try {
-      if (stream) stream.getTracks().forEach((t) => t.stop());
-    } catch (_) {}
-    btn.classList.remove('is-listening');
-    btn.innerHTML = `<i class="fa-solid fa-microphone"></i> <span>Dictate</span>`;
-    btn.setAttribute('aria-pressed', 'false');
-    if (chipsEl) chipsEl.classList.remove('is-visible');
-    if (activeDictationSession?.key === key) activeDictationSession = null;
-  };
-
-  activeDictationSession = { key, stop: cleanup };
-
-  try {
-    const res = await fetch('/api/viva_token', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        action: 'mint_transcribe',
-        unitId: activeContext?.unitId || '',
-        lessonId: activeContext?.lessonId || '',
-        customVocabulary: vocabTerms.slice(0, 80),
-      }),
-    });
-    const data = await res.json().catch(() => ({}));
-    if (!res.ok || !data?.ok || !data?.token) {
-      cleanup();
-      setDictateStatus(
-        liveEl,
-        data?.error || 'Precision History Dictate is unavailable right now — switch off Precision mode to use free browser dictation.',
-        { isError: true },
-      );
-      return;
-    }
-
-    if (stopped) return;
-    stream = await navigator.mediaDevices.getUserMedia({ audio: true });
-    if (stopped) {
-      stream.getTracks().forEach((t) => t.stop());
-      return;
-    }
-
-    const wsUrl = `wss://generativelanguage.googleapis.com/ws/google.ai.generativelanguage.v1beta.GenerativeService.BidiGenerateContentConstrained?access_token=${encodeURIComponent(data.token)}`;
-    ws = new WebSocket(wsUrl);
-
-    ws.onopen = () => {
-      if (stopped) return;
-      ws.send(JSON.stringify({ setup: { model: data.model || 'models/gemini-3.5-transcribe-live' } }));
-    };
-
-    ws.onmessage = (evt) => {
-      if (stopped) return;
-      let msg = null;
-      try {
-        msg = JSON.parse(evt.data);
-      } catch (_) {
-        return;
-      }
-      if (msg.setupComplete) {
-        setDictateStatus(liveEl, 'Listening (Precision History Spelling)... click Stop when finished.');
-        ws.send(JSON.stringify({ realtimeInput: { activityStart: {} } }));
-        const AudioCtx = window.AudioContext || window.webkitAudioContext;
-        audioCtx = new AudioCtx();
-        const src = audioCtx.createMediaStreamSource(stream);
-        processor = audioCtx.createScriptProcessor(4096, 1, 1);
-        processor.onaudioprocess = (e) => {
-          if (stopped || !ws || ws.readyState !== WebSocket.OPEN) return;
-          const b64 = float32ToPcm16Base64(e.inputBuffer.getChannelData(0), audioCtx.sampleRate);
-          ws.send(JSON.stringify({ realtimeInput: { audio: { data: b64, mimeType: 'audio/pcm;rate=16000' } } }));
-        };
-        src.connect(processor);
-        processor.connect(audioCtx.destination);
-      }
-      const sc = msg.serverContent;
-      if (sc?.interimInputTranscription?.text) {
-        setDictateStatus(liveEl, `Hearing: "${sc.interimInputTranscription.text}"`);
-      }
-      // SMART mode emits cumulative session transcript: replace the current segment buffer cleanly
-      if (sc?.inputTranscription && typeof sc.inputTranscription.text === 'string') {
-        const cleaned = applyVocabCasing(sc.inputTranscription.text, vocabTerms);
-        textarea.value = joinDictatedSegment(basePrefix, cleaned, baseSuffix);
-        if (textarea.classList.contains('hh-laptop-textarea')) autoResizeTextarea(textarea);
-        textarea.dispatchEvent(new Event('input', { bubbles: true }));
-        setDictateStatus(liveEl, 'Listening (Precision History Spelling)... click Stop when finished.');
-      }
-    };
-
-    ws.onerror = () => {
-      setDictateStatus(liveEl, 'Microphone stream interrupted — your saved words are safe.', { isError: true });
-      cleanup();
-    };
-    ws.onclose = () => {
-      if (!stopped) {
-        setDictateStatus(liveEl, '');
-        cleanup();
-      }
-    };
-  } catch (err) {
-    cleanup();
-    setDictateStatus(
-      liveEl,
-      err?.name === 'NotAllowedError'
-        ? 'Microphone access was blocked. Allow microphone permission in your browser bar and try again.'
-        : 'Could not start Precision microphone. Try free browser dictation instead.',
-      { isError: true },
-    );
-  }
-}
-
-function startBrowserSpeechDictation({ textarea, btn, liveEl, chipsEl, key }) {
-  const SpeechRec =
-    typeof window !== 'undefined' && (window.SpeechRecognition || window.webkitSpeechRecognition);
-  if (!SpeechRec) {
-    const canPrecision = !isKs2ActiveContext(activeContext?.unitId, activeContext?.unitData);
-    setDictateStatus(
-      liveEl,
-      canPrecision
-        ? 'Live browser dictation works best in Chrome or Edge. You can also tick "Precision History Spelling" inside Export My Work below.'
-        : 'Voice dictation works in Chrome or Edge on this device.',
-      { isError: true },
-    );
-    return;
-  }
-
-  const vocabTerms = activeContext?.vocabTerms || [];
-  let stopped = false;
-
-  const rec = new SpeechRec();
-  rec.lang = 'en-GB';
-  rec.continuous = true;
-  rec.interimResults = true;
-
-  const cleanup = () => {
-    if (stopped) return;
-    stopped = true;
-    try {
-      rec.stop();
-    } catch (_) {}
-    btn.classList.remove('is-listening');
-    btn.innerHTML = `<i class="fa-solid fa-microphone"></i> <span>Dictate</span>`;
-    btn.setAttribute('aria-pressed', 'false');
-    if (chipsEl) chipsEl.classList.remove('is-visible');
-    if (activeDictationSession?.key === key) activeDictationSession = null;
-  };
-
-  activeDictationSession = { key, stop: cleanup };
-  btn.classList.add('is-listening');
-  btn.innerHTML = `<i class="fa-solid fa-stop"></i> <span>Stop</span>`;
-  btn.setAttribute('aria-pressed', 'true');
-  setDictateStatus(liveEl, 'Listening (UK English)... speak clearly, then click Stop.');
-  renderDictateVocabChips(chipsEl, textarea);
-
-  rec.onresult = (event) => {
-    let interim = '';
-    let chunkFinal = '';
-    for (let i = event.resultIndex; i < event.results.length; i++) {
-      const transcript = event.results[i][0]?.transcript || '';
-      if (event.results[i].isFinal) {
-        chunkFinal += `${transcript.trim()} `;
-      } else {
-        interim += transcript;
-      }
-    }
-    if (chunkFinal.trim()) {
-      const { start, end } = resolveSafeDictationRange(textarea);
-      const before = textarea.value.slice(0, start);
-      const after = textarea.value.slice(end);
-      const normalized = applyVocabCasing(chunkFinal.trim(), vocabTerms);
-      const needsLeftSpace = before.length > 0 && !/\s$/.test(before);
-      const nextCaretPos = before.length + (needsLeftSpace ? 1 : 0) + normalized.length;
-      textarea.value = joinDictatedSegment(before, normalized, after);
-      try {
-        textarea.selectionStart = nextCaretPos;
-        textarea.selectionEnd = nextCaretPos;
-      } catch (_) {}
-      if (textarea.classList.contains('hh-laptop-textarea')) autoResizeTextarea(textarea);
-      textarea.dispatchEvent(new Event('input', { bubbles: true }));
-    }
-    if (interim.trim()) {
-      setDictateStatus(liveEl, `Hearing: "${interim.trim()}"`);
-    } else if (!stopped) {
-      setDictateStatus(liveEl, 'Listening (UK English)... speak clearly, then click Stop.');
-    }
-  };
-
-  rec.onerror = (e) => {
-    const code = e?.error || '';
-    const msg =
-      code === 'not-allowed' || code === 'service-not-allowed'
-        ? 'Microphone permission was blocked. Allow the microphone icon in your browser address bar.'
-        : code === 'no-speech'
-          ? 'No speech heard — click Dictate again when ready.'
-          : code === 'network'
-            ? 'Browser speech service could not connect on this network.'
-            : 'Microphone stopped unexpectedly — your typed work is saved.';
-    setDictateStatus(liveEl, msg, { isError: code !== 'no-speech' });
-    cleanup();
-  };
-
-  rec.onend = () => {
-    if (!stopped) {
-      setDictateStatus(liveEl, '');
-      cleanup();
-    }
-  };
-
-  try {
-    rec.start();
-  } catch (_) {
-    cleanup();
-    setDictateStatus(liveEl, 'Could not open microphone — check no other tab is using it.', { isError: true });
-  }
-}
-
-function wireDictationControls({ textarea, btn, liveEl, chipsEl, meta, getMeta }) {
-  if (!textarea || !btn) return;
-  if (!escListenerWired && typeof document !== 'undefined') {
-    escListenerWired = true;
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && activeDictationSession) {
-        e.preventDefault();
-        stopActiveDictation();
-      }
-    });
-  }
-  btn.addEventListener('click', () => {
-    const resolvedMeta = typeof getMeta === 'function' ? getMeta() : meta;
-    const key = buildRecordKey(resolvedMeta?.unitId, resolvedMeta?.lessonId, resolvedMeta?.questionId);
-    if (activeDictationSession?.key === key) {
-      stopActiveDictation();
-      setDictateStatus(liveEl, '');
-      return;
-    }
-    stopActiveDictation();
-    if (isPrecisionDictateEnabled()) {
-      startPrecisionDictationSession({ textarea, btn, liveEl, chipsEl, key });
-    } else {
-      startBrowserSpeechDictation({ textarea, btn, liveEl, chipsEl, key });
-    }
-  });
 }
 
 function wireTextareaAutoSave(textarea, meta) {
@@ -2334,17 +1907,12 @@ function createCollapsibleTypingBox(meta, placeholder) {
     </summary>
     <div class="hh-laptop-box-body">
       <textarea class="hh-laptop-textarea" data-min-height="${minH}" rows="${meta.questionType === 'exam' ? 5 : 3}" placeholder="${escHtml(placeholder)}"></textarea>
-      <div class="hh-laptop-dictate-live" aria-live="polite"></div>
-      <div class="hh-laptop-vocab-chips"></div>
       <div class="hh-laptop-box-footer">
         <div class="hh-laptop-box-meta">
           <span class="hh-laptop-save-status">Auto-saves on this device</span>
           <span class="hh-laptop-word-count">0 words</span>
         </div>
         <div class="hh-laptop-footer-right" style="display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap;">
-          <button type="button" class="hh-laptop-dictate-btn hh-quick-tip" aria-pressed="false" data-hh-tip="Speak your answer straight into this box (UK English, auto-saves to Word).">
-            <i class="fa-solid fa-microphone"></i> <span>Dictate</span>
-          </button>
           <div class="hh-laptop-coach-actions"></div>
         </div>
       </div>
@@ -2354,31 +1922,18 @@ function createCollapsibleTypingBox(meta, placeholder) {
   const ta = details.querySelector('textarea');
   const actionsEl = details.querySelector('.hh-laptop-coach-actions');
   const panelEl = details.querySelector('.hh-laptop-coach-panel');
-  const dictateBtn = details.querySelector('.hh-laptop-dictate-btn');
-  const liveEl = details.querySelector('.hh-laptop-dictate-live');
-  const chipsEl = details.querySelector('.hh-laptop-vocab-chips');
   details.addEventListener('toggle', () => {
     if (details.open) autoResizeTextarea(ta);
   });
   wireTextareaAutoSave(ta, meta);
-  wireDictationControls({ textarea: ta, btn: dictateBtn, liveEl, chipsEl, meta });
   attachCoachControlsToBox({ actionsEl, panelEl, textarea: ta, meta });
   return details;
 }
 
 function attachSyncBarToExistingTextarea(ta, meta) {
   const wrap = ta.parentElement;
-  let dictateBtn = null;
-  let liveEl = null;
-  let chipsEl = null;
   if (wrap) {
     wrap.classList.add('hh-laptop-exam-sync-wrap');
-    liveEl = document.createElement('div');
-    liveEl.className = 'hh-laptop-dictate-live hh-laptop-only';
-    liveEl.setAttribute('aria-live', 'polite');
-
-    chipsEl = document.createElement('div');
-    chipsEl.className = 'hh-laptop-vocab-chips hh-laptop-only-flex';
 
     const syncBar = document.createElement('div');
     syncBar.className = 'hh-laptop-exam-sync-bar hh-laptop-only-flex';
@@ -2388,20 +1943,14 @@ function attachSyncBarToExistingTextarea(ta, meta) {
         <span class="hh-laptop-word-count">0 words</span>
       </div>
       <div class="hh-laptop-footer-right" style="display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap;">
-        <button type="button" class="hh-laptop-dictate-btn hh-quick-tip" aria-pressed="false" data-hh-tip="Speak your answer straight into this box (UK English, auto-saves to Word).">
-          <i class="fa-solid fa-microphone"></i> <span>Dictate</span>
-        </button>
         <div class="hh-laptop-coach-actions"></div>
       </div>
     `;
     const panelEl = document.createElement('div');
     panelEl.className = 'hh-laptop-coach-panel hh-laptop-only';
     panelEl.hidden = true;
-    dictateBtn = syncBar.querySelector('.hh-laptop-dictate-btn');
     ta.insertAdjacentElement('afterend', panelEl);
     ta.insertAdjacentElement('afterend', syncBar);
-    ta.insertAdjacentElement('afterend', chipsEl);
-    ta.insertAdjacentElement('afterend', liveEl);
     attachCoachControlsToBox({
       actionsEl: syncBar.querySelector('.hh-laptop-coach-actions'),
       panelEl,
@@ -2410,7 +1959,6 @@ function attachSyncBarToExistingTextarea(ta, meta) {
     });
   }
   wireTextareaAutoSave(ta, meta);
-  wireDictationControls({ textarea: ta, btn: dictateBtn, liveEl, chipsEl, meta });
 }
 
 function createWriteTriggerPill(qMeta, extraClass = '') {
@@ -2697,20 +2245,13 @@ function injectExportDrawer(container) {
         <input type="checkbox" id="hh-laptop-include-gaps" />
         <span>Include full blank boxes for unanswered questions <span style="color:#64748b;">(unticked = clean assessment sheet with compact gap links)</span></span>
       </label>
-      ${
-        !isKs2ActiveContext(activeContext?.unitId, activeContext?.unitData)
-          ? `
-      <label class="hh-laptop-gap-toggle" style="display:flex;margin-bottom:12px;">
-        <input type="checkbox" id="hh-laptop-precision-toggle" ${isPrecisionDictateEnabled() ? 'checked' : ''} />
-        <span><strong>Precision History Dictation</strong> (Gemini Live Transcribe &mdash; cleaner spelling for specialist names like <em>Stresemann</em> &amp; <em>Walsingham</em>)</span>
-      </label>
-      `
-          : ''
-      }
 
       <div class="hh-laptop-meta-inputs">
         <input type="text" id="hh-laptop-pupil-name" value="${escHtml(meta.name)}" placeholder="First Name or Initials (wipes when browser closes)" aria-label="Pupil Name" />
         <input type="text" id="hh-laptop-pupil-class" value="${escHtml(meta.className)}" placeholder="Class / Group (optional)" aria-label="Class or Group" />
+      </div>
+      <div class="hh-laptop-privacy-tip" style="font-size:0.74rem;color:#475569;margin:-4px 0 10px;">
+        Stays on this laptop only &mdash; your name wipes when the browser closes. On a shared school laptop? Download your Word file, then tap <strong>Manage Device Storage &rarr; Clear Local Data</strong> in the footer.
       </div>
 
       <div style="font-size:0.78rem;font-weight:800;text-transform:uppercase;letter-spacing:0.04em;color:#475569;margin-bottom:4px;">
@@ -2771,20 +2312,6 @@ function injectExportDrawer(container) {
   drawer.querySelector('#hh-laptop-btn-print').addEventListener('click', () => handlePrintExport(getActiveScope()));
   drawer.querySelector('#hh-laptop-btn-copy').addEventListener('click', () => handleCopyExport(getActiveScope()));
   drawer.querySelector('#hh-laptop-btn-word').addEventListener('click', () => handleWordExport(getActiveScope()));
-
-  const precisionCb = drawer.querySelector('#hh-laptop-precision-toggle');
-  if (precisionCb) {
-    precisionCb.addEventListener('change', () => {
-      stopActiveDictation();
-      setPrecisionDictateEnabled(precisionCb.checked);
-      showDrawerStatus(
-        precisionCb.checked
-          ? 'Precision History Dictation enabled for Dictate buttons on this device.'
-          : 'Switched back to free UK browser dictation ($0.00).',
-        'success',
-      );
-    });
-  }
 
   // Wire backup nudge actions
   drawer.querySelector('#hh-laptop-nudge-save').addEventListener('click', () => exportBackupJson());
@@ -2910,9 +2437,7 @@ function handleDeepLinkFromUrl(container) {
 
 export function initLaptopModeForLesson({ container, unitData, unitId, lesson, lessonIndex }) {
   if (typeof document === 'undefined' || !container || !lesson) return;
-  stopActiveDictation();
   resetLessonCoachSession();
-  closeSmartPaperLensIfOpen();
   workspaceCtrl?.closeDock?.();
   initGlobalLaptopModeHeader();
 
@@ -2933,7 +2458,6 @@ export function initLaptopModeForLesson({ container, unitData, unitId, lesson, l
   };
 
   injectTypingBoxes(container, activeContext);
-  initSmartPaperLensForLesson({ container, activeContext });
   injectExportDrawer(container);
   syncHeaderControls();
   handleDeepLinkFromUrl(container);
