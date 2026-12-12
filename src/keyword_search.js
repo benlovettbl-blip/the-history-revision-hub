@@ -2100,7 +2100,8 @@ export function initKeywordSearch(db = null, { deferIndex = false } = {}) {
     };
   }
 
-  ensureModalDOM();
+  // Lazy-mount <dialog id="keyword-search-modal"> on first openKeywordSearch() call
+  // so modal chrome/status text stays out of initial page DOM.
 
   if (!isInitialized) {
     isInitialized = true;
