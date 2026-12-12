@@ -104,7 +104,7 @@ async function main() {
       }
       stageBannerHits++;
     }
-    for (const ep of l.exam_practice || []) {
+    for (const ep of (Array.isArray(l.exam_practice) ? l.exam_practice : l.exam_practice?.questions || [])) {
       if (!ep.model_tiers || Array.isArray(ep.model_tiers) || typeof ep.model_tiers !== 'object') {
         throw new Error(`Invalid model_tiers schema (must be Object, not Array) in ${l.id}: ${ep.id}`);
       }

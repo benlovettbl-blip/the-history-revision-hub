@@ -5,9 +5,9 @@
 
 ## 1. Executive Summary
 
-- **Schema Split (`ARRAY` vs `OBJECT`):** **5 units** use `ARRAY` (`maos_china`, `aqa_health_people`, `aqa_elizabethan_england`, `aqa_norman_england`, `aqa_power_people`), while **23 units** use `OBJECT`. This breaks `src/keyword_search.js` (ARRAY-only) and `src/infographic_viewer.js` (OBJECT-only).
-- **Dual Stage-5 Renderers:** **4 OCR units** run on `ancient_lesson_renderer.js` (missing timers, Projector Mode, scaffolding drawers, and tiered model tabs), while **24 Edexcel/AQA units** run on the 3,217-line `lesson_renderer_exam_section.js`.
-- **Legacy Double-Renderer (`lesson.tasks`):** **3 units** (`richard_and_john`, `russia_soviet_union`, `maos_china`) also carry `lesson.tasks`, triggering a second post-exam section.
+- **Schema Split (`ARRAY` vs `OBJECT`):** **0 units** use `ARRAY`, while **28 units** use `OBJECT`.
+- **Stage-5 Renderer Unification:** **24 Edexcel/AQA units** and **4/4 OCR units** run on unified `stage5_exam_renderer.js` (OCR `J198` via `ancient_lesson_renderer.js`, with timers, Projector Mode, scaffolding drawers, and tiered model tabs).
+- **Legacy Double-Renderer (`lesson.tasks`):** **0 units** carry `lesson.tasks`.
 - **Missing Pupil Scaffolding:** **0 units** lack full `scaffolding` coverage: .
 - **Missing Examiner Tips:** **0 units** lack full `examiner_tip` coverage: .
 - **Hardcoded Workbook Badge Fallback:** **0 units** omit explicit `inWorkbook` flags: .
@@ -32,24 +32,24 @@
 | `warfare_british_society` | 12 | Shared | OBJECT | 78 | 0 | 78/78 | 78/78 | 78/78 | 0/78 | 78/78 | 2m×6, 4m×46, 8m×6, 12m×11, 16m×9 | 0 | 37 |
 | `migrants_britain` | 13 | Shared | OBJECT | 68 | 0 | 68/68 | 68/68 | 68/68 | 0/68 | 68/68 | 2m×4, 4m×40, 8m×4, 12m×12, 16m×8 | 0 | 17 |
 | `anglo_saxon_norman` | B1 | Shared | OBJECT | 35 | 0 | 35/35 | 35/35 | 35/35 | 0/35 | 35/35 | 4m×21, 12m×8, 16m×6 | 0 | 5 |
-| `richard_and_john` | B2 | Shared | OBJECT | 35 | 12 | 35/35 | 35/35 | 35/35 | 0/35 | 35/35 | 4m×20, 12m×11, 16m×4 | 0 | 5 |
+| `richard_and_john` | B2 | Shared | OBJECT | 35 | 0 | 35/35 | 35/35 | 35/35 | 0/35 | 35/35 | 4m×20, 12m×11, 16m×4 | 0 | 5 |
 | `henry_viii_ministers` | B3 | Shared | OBJECT | 36 | 0 | 36/36 | 36/36 | 36/36 | 0/36 | 36/36 | 4m×21, 12m×9, 16m×6 | 0 | 2 |
 | `american_west` | P3 | Shared | OBJECT | 38 | 0 | 38/38 | 38/38 | 38/38 | 0/38 | 38/38 | 4m×21, 8m×17 | 0 | 8 |
-| `russia_soviet_union` | 30 | Shared | OBJECT | 48 | 16 | 48/48 | 48/48 | 48/48 | 0/48 | 48/48 | 4m×24, 8m×4, 12m×16, 16m×4 | 0 | 5 |
-| `maos_china` | 32 | Shared | ARRAY | 48 | 16 | 48/48 | 48/48 | 48/48 | 0/48 | 48/48 | 4m×24, 8m×4, 12m×16, 16m×4 | 0 | 14 |
-| `ocr_persian_empire` | J198/01-A | OCR-only | OBJECT | 60 | 0 | 60/60 | 60/60 | 60/60 | 0/60 | 60/60 | 4m×12, 6m×12, 10m×12, 15m×12, 20m×12 | 0 | 15 |
-| `ocr_alexander` | J198/01-D | OCR-only | OBJECT | 60 | 0 | 60/60 | 60/60 | 60/60 | 0/60 | 60/60 | 5m×36, 10m×12, 20m×12 | 0 | 21 |
-| `ocr_foundations_of_rome` | J198/02-A | OCR-only | OBJECT | 60 | 0 | 60/60 | 60/60 | 60/60 | 0/60 | 60/60 | 4m×12, 6m×12, 10m×12, 15m×12, 20m×12 | 0 | 12 |
-| `ocr_cleopatra` | J198/02-C | OCR-only | OBJECT | 60 | 0 | 60/60 | 60/60 | 60/60 | 0/60 | 60/60 | 5m×36, 10m×12, 20m×12 | 0 | 7 |
+| `russia_soviet_union` | 30 | Shared | OBJECT | 48 | 0 | 48/48 | 48/48 | 48/48 | 0/48 | 48/48 | 4m×24, 8m×4, 12m×16, 16m×4 | 0 | 5 |
+| `maos_china` | 32 | Shared | OBJECT | 48 | 0 | 48/48 | 48/48 | 48/48 | 0/48 | 48/48 | 4m×24, 8m×4, 12m×16, 16m×4 | 0 | 14 |
+| `ocr_persian_empire` | J198/01-A | Shared | OBJECT | 60 | 0 | 60/60 | 60/60 | 60/60 | 0/60 | 60/60 | 4m×12, 6m×12, 10m×12, 15m×12, 20m×12 | 0 | 15 |
+| `ocr_alexander` | J198/01-D | Shared | OBJECT | 60 | 0 | 60/60 | 60/60 | 60/60 | 0/60 | 60/60 | 5m×36, 10m×12, 20m×12 | 0 | 21 |
+| `ocr_foundations_of_rome` | J198/02-A | Shared | OBJECT | 60 | 0 | 60/60 | 60/60 | 60/60 | 0/60 | 60/60 | 4m×12, 6m×12, 10m×12, 15m×12, 20m×12 | 0 | 12 |
+| `ocr_cleopatra` | J198/02-C | Shared | OBJECT | 60 | 0 | 60/60 | 60/60 | 60/60 | 0/60 | 60/60 | 5m×36, 10m×12, 20m×12 | 0 | 7 |
 | `aqa_germany` | 8145/1A/B | Shared | OBJECT | 51 | 0 | 51/51 | 51/51 | 51/51 | 0/51 | 51/51 | 4m×26, 8m×12, 12m×13 | 0 | 3 |
 | `aqa_conflict_interwar` | 8145/1B/B | Shared | OBJECT | 36 | 0 | 36/36 | 36/36 | 36/36 | 0/36 | 36/36 | 4m×12, 8m×6, 12m×6, 16m×12 | 0 | 7 |
 | `aqa_conflict_ww1` | 8145/1B/A | Shared | OBJECT | 36 | 0 | 36/36 | 36/36 | 36/36 | 0/36 | 36/36 | 4m×12, 8m×6, 12m×6, 16m×12 | 0 | 8 |
 | `aqa_cold_war` | 8145/1B/C | Shared | OBJECT | 33 | 0 | 33/33 | 33/33 | 33/33 | 0/33 | 33/33 | 4m×6, 8m×10, 12m×5, 16m×12 | 0 | 1 |
-| `aqa_health_people` | 8145/2A/A | Shared | ARRAY | 34 | 0 | 34/34 | 34/34 | 34/34 | 0/34 | 34/34 | 8m×29, 16m×5 | 0 | 2 |
-| `aqa_elizabethan_england` | 8145/2B/C | Shared | ARRAY | 35 | 0 | 35/35 | 35/35 | 35/35 | 35/35 | 35/35 | 8m×32, 16m×3 | 0 | 3 |
+| `aqa_health_people` | 8145/2A/A | Shared | OBJECT | 34 | 0 | 34/34 | 34/34 | 34/34 | 0/34 | 34/34 | 8m×29, 16m×5 | 0 | 2 |
+| `aqa_elizabethan_england` | 8145/2B/C | Shared | OBJECT | 35 | 0 | 35/35 | 35/35 | 35/35 | 35/35 | 35/35 | 8m×32, 16m×3 | 0 | 3 |
 | `aqa_america_opportunity` | 8145/1A/D | Shared | OBJECT | 48 | 0 | 48/48 | 48/48 | 48/48 | 0/48 | 48/48 | 4m×24, 8m×13, 12m×11 | 0 | 14 |
-| `aqa_norman_england` | 8145/2B/A | Shared | ARRAY | 39 | 0 | 39/39 | 39/39 | 39/39 | 39/39 | 39/39 | 8m×36, 16m×3 | 0 | 6 |
-| `aqa_power_people` | 8145/2A/B | Shared | ARRAY | 44 | 0 | 44/44 | 44/44 | 44/44 | 0/44 | 44/44 | 8m×40, 16m×4 | 0 | 4 |
+| `aqa_norman_england` | 8145/2B/A | Shared | OBJECT | 39 | 0 | 39/39 | 39/39 | 39/39 | 39/39 | 39/39 | 8m×36, 16m×3 | 0 | 6 |
+| `aqa_power_people` | 8145/2A/B | Shared | OBJECT | 44 | 0 | 44/44 | 44/44 | 44/44 | 0/44 | 44/44 | 8m×40, 16m×4 | 0 | 4 |
 
 ## 3. Pearson Edexcel (`1HI0`, 15 Units)
 
@@ -226,11 +226,11 @@
   - `lesson_4_1`: `catastrophic famine`, `livestock losses` — _Explain why collectivisation led to catastrophic famine and livestock losses between 1929 and 1933. [12 marks]_
   - `lesson_4_3`: `urban housing` — _Give two things you can infer from Source D about urban housing in 1930s Soviet cities. [4 marks]_
   - `lesson_4_3`: `urban gains` — _Explain why living and working conditions worsened for many ordinary Soviet citizens during the 1930s despite some urban gains. [12 marks]_
-- **Mock Bank Diagnostics:** 0 tariff/stem flags, 5 spec-alignment hits
-  - Mock `lesson_3_4`: `school pupils` — _Give two things you can infer from Source D about life for school pupils under the Cult of Stalin during the 1930s._
-  - Mock `lesson_3_4`: `youth organisations`, `history books` — _Explain why control over schools, youth organisations and history books was vital to maintaining Stalin’s dictatorship._
-  - Mock `lesson_4_1`: `catastrophic famine`, `livestock losses` — _Explain why collectivisation led to catastrophic famine and livestock losses between 1929 and 1933._
-  - Mock `lesson_4_3`: `urban housing` — _Give two things you can infer from Source D about urban housing in 1930s Soviet cities._
+- **Mock Bank Diagnostics:** 0 tariff/stem flags, 16 spec-alignment hits
+  - Mock `lesson_1_2`: `March` — _Explain why Tsar Nicholas II abdicated in March 1917._
+  - Mock `lesson_1_3`: `March`, `September` — _Explain why the Provisional Government lost control between March and September 1917._
+  - Mock `lesson_2_1`: `March` — _Explain why the Bolsheviks signed the Treaty of Brest-Litovsk in March 1918._
+  - Mock `lesson_2_3`: `March` — _Give two things you can infer from Source D about the aims of the Kronstadt sailors in March 1921._
 
 ### `maos_china` (32) — 48 lesson Qs | 48 mock bank Qs
 - **Over-Narrowed Sub-Focus Stems (3):**

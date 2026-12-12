@@ -897,23 +897,25 @@ function extractClassroomAnswerCrib(enriched, lesson) {
     tariff = condense(primaryTask.tariff || primaryTask.topic || primaryTask.title || 'Workbook Writing Task', 58);
     question = condense(primaryTask.question || primaryTask.prompt || primaryTask.text || '', 130);
     model = condense(primaryTask.model_answer || primaryTask.model || primaryTask.wagoll || '', 220);
-  } else if (lesson.exam_practice && Array.isArray(lesson.exam_practice.questions) && lesson.exam_practice.questions.length > 0) {
-    const qs = lesson.exam_practice.questions;
-    // Summarise all sub-tariffs cleanly and highlight the highest-mark / main analytical question
-    const allTariffs = qs.map((q) => cleanText(q.tariff || (q.marks ? `${q.marks}m` : ''))).filter(Boolean).join(' + ');
-    const mainQ = qs[qs.length - 1] || qs[0];
-    tariff = condense(allTariffs || lesson.exam_practice.tariff || 'Edexcel GCSE Practice', 58);
-    question = condense(mainQ.question || mainQ.text || '', 130);
-    model = condense(
-      mainQ.model ||
-        mainQ.model_answer ||
-        mainQ.wagoll ||
-        mainQ.model_tiers?.secure ||
-        mainQ.model_tiers?.grade_8_9 ||
-        mainQ.prompt ||
-        '',
-      220
-    );
+  } else if (lesson.exam_practice && (Array.isArray(lesson.exam_practice) || Array.isArray(lesson.exam_practice.questions))) {
+    const qs = Array.isArray(lesson.exam_practice) ? lesson.exam_practice : lesson.exam_practice.questions;
+    if (qs.length > 0) {
+      // Summarise all sub-tariffs cleanly and highlight the highest-mark / main analytical question
+      const allTariffs = qs.map((q) => cleanText(q.tariff || (q.marks ? `${q.marks}m` : ''))).filter(Boolean).join(' + ');
+      const mainQ = qs[qs.length - 1] || qs[0];
+      tariff = condense(allTariffs || lesson.exam_practice.tariff || 'Edexcel GCSE Practice', 58);
+      question = condense(mainQ.question || mainQ.text || '', 130);
+      model = condense(
+        mainQ.model ||
+          mainQ.model_answer ||
+          mainQ.wagoll ||
+          mainQ.model_tiers?.secure ||
+          mainQ.model_tiers?.grade_8_9 ||
+          mainQ.prompt ||
+          '',
+        220
+      );
+    }
   } else if (lesson.gcse_task && Array.isArray(lesson.gcse_task.tasks) && lesson.gcse_task.tasks.length > 0) {
     const gt = lesson.gcse_task.tasks[lesson.gcse_task.tasks.length - 1];
     tariff = condense(gt.tariff || lesson.gcse_task.title || 'GCSE Exam Task', 58);
@@ -955,7 +957,9 @@ function extractSowRowSummary(enriched, lesson, idx) {
       46
     );
   } else if (lesson.exam_practice) {
-    const qs = Array.isArray(lesson.exam_practice.questions) ? lesson.exam_practice.questions : [];
+    const qs = Array.isArray(lesson.exam_practice)
+      ? lesson.exam_practice
+      : (Array.isArray(lesson.exam_practice.questions) ? lesson.exam_practice.questions : []);
     const badges = qs
       .map((q) => cleanText(q.tariff || (q.marks ? `${q.marks}m` : '')))
       .filter(Boolean)

@@ -203,8 +203,19 @@ const lessonsEnriched = ALL_LESSONS_RAW.map((lesson, idx) => {
   const numPad = String(idx + 1).padStart(2, '0');
   const rawVss = lesson.visual_story_sheet || {};
   const truncVss = (s, max) => {
-    const c = stripHtml(s).replace(/["“”']/g, '');
-    return c.length <= max ? c : `${c.slice(0, max - 1).trim()}…`;
+    const c = stripHtml(s)
+      .replace(/["“”']/g, '')
+      .replace(/\s+/g, ' ')
+      .trim();
+    if (c.length <= max) return c;
+    let cut = c.slice(0, max + 1);
+    const sp = cut.lastIndexOf(' ');
+    cut = sp >= 4 ? cut.slice(0, sp) : cut.slice(0, max);
+    cut = cut.replace(/[\s,;:–—·•&+-]+$/, '');
+    while (/\b(?:a|an|and|the|of|to|in|on|at|by|for|with|or|as|into|from)$/i.test(cut) && cut.includes(' ')) {
+      cut = cut.replace(/\s+\S+$/, '').replace(/[\s,;:–—·•&+-]+$/, '');
+    }
+    return cut || c.slice(0, max).trim();
   };
   const baseCards = (rawVss.cards || []).slice(0, 5).map((card, cIdx) => {
     const wb = enrichedWorkbookStages[cIdx] || {};
@@ -217,9 +228,9 @@ const lessonsEnriched = ALL_LESSONS_RAW.map((lesson, idx) => {
           type: 'flow',
           kicker: `${String(lesson.prefix || 'EDEXCEL 1HI0/32').toUpperCase()} • ${String(card.heading || '').toUpperCase().slice(0, 26)}`,
           steps: [
-            { label: truncVss(card.heading, 14), sub1: truncVss(wb.date || card.date, 18), sub2: truncVss(triggerClean[0] || '', 18) },
-            { label: 'Key Driver', sub1: truncVss(wb.actor || '', 18), sub2: truncVss(card.stat || '', 18) },
-            { label: 'Causal Shift', sub1: truncVss(wb.connective || 'Next phase', 18), sub2: truncVss(wb.spec_focus || '', 18) },
+            { label: truncVss(card.heading, 17), sub1: truncVss(wb.date || card.date, 18), sub2: truncVss(triggerClean[0] || '', 20) },
+            { label: 'Key Driver', sub1: truncVss(wb.actor || '', 20), sub2: truncVss(card.stat || '', 20) },
+            { label: 'Causal Shift', sub1: truncVss(wb.connective || 'Next phase', 20), sub2: truncVss(wb.spec_focus || '', 20) },
           ],
         },
       };
@@ -233,12 +244,12 @@ const lessonsEnriched = ALL_LESSONS_RAW.map((lesson, idx) => {
           leftHeader: '▲ POLICY / IDEOLOGY',
           rightHeader: '✗ IMPACT / RESISTANCE',
           leftItems: [
-            { title: truncVss(wb.actor || card.heading, 20), sub: truncVss(card.stat || wb.date, 24) },
-            { title: 'Core Measure', sub: truncVss(triggerClean[0] || wb.spec_focus || '', 24) },
+            { title: truncVss(wb.actor || card.heading, 24), sub: truncVss(card.stat || wb.date, 28) },
+            { title: 'Core Measure', sub: truncVss(triggerClean[0] || wb.spec_focus || '', 28) },
           ],
           rightItems: [
-            { title: 'Human Outcome', sub: truncVss(triggerClean[1] || card.date || '', 24) },
-            { title: 'Wider Effect', sub: truncVss(wb.connective || 'Lasting impact', 24) },
+            { title: 'Human Outcome', sub: truncVss(triggerClean[1] || card.date || '', 28) },
+            { title: 'Wider Effect', sub: truncVss(wb.connective || 'Lasting impact', 28) },
           ],
         },
       };
@@ -330,20 +341,13 @@ const lessonsEnriched = ALL_LESSONS_RAW.map((lesson, idx) => {
     timeline_anchor: timelineMilestones[idx] || lesson.datesBadge,
     flashcards,
     sources: normalizedSources,
-    exam_practice: normalizedExamPractice,
+    exam_practice: {
+      title: 'Edexcel GCSE (9–1) Paper 3 (1HI0/32) Exam Practice',
+      tariff: normalizedExamPractice.map((q) => q.tariff || (q.marks ? `${q.marks}m` : '')).filter(Boolean).join(' + '),
+      paper_code: '1HI0/32',
+      questions: normalizedExamPractice,
+    },
     visual_story_sheet: normalizedVss,
-    tasks: [
-      {
-        id: `${lesson.id}_task_1`,
-        title: 'Verso 5-Stage Chronological Spine',
-        instruction: 'Complete the 5-stage causal table using paragraphs from Blocks 1–5.',
-      },
-      {
-        id: `${lesson.id}_task_2`,
-        title: 'Recto Topic-Led Deep Thinking Task',
-        instruction: `Answer all 5 Cornell Stage Questions and complete the Paper 3 written practice on ${lesson.title}.`,
-      },
-    ],
     utility_starters: normalizedSources.slice(0, 2).map((s) => ({
       source: `Source ${s.letter}`,
       prompt: s.question,

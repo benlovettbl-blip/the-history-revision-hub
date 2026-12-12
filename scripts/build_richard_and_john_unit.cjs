@@ -762,24 +762,12 @@ function buildLessonObject(rawLesson, idx) {
     source_context: sourceContextMap,
   };
 
-  const canonicalLessonId = `lesson_${idx + 1}`;
+  const canonLessonId = `lesson_${idx + 1}`;
   const kiMatch = KEY_INDIVIDUALS.find((k) => k.id === rawLesson.key_individual_id) || KEY_INDIVIDUALS[0];
-  const tasks = [
-    {
-      type: 'workbook_verso',
-      title: 'Verso: 5-Stage Chronological Spine',
-      desc: 'Trace Stages 1–5 causal turning points using paragraph evidence ([1.1]–[5.2]).',
-    },
-    {
-      type: 'workbook_recto',
-      title: `Recto: ${rawLesson.tasks?.recto_focus || 'Source & Paper 2B Enquiry'}`,
-      desc: `Apply historical thinking and complete ${rawLesson.tasks?.exam_focus || 'Paper 2B Practice'} (${rawLesson.exam_practice?.q4c ? '4m + 16m' : '4m + 12m'}).`,
-    },
-  ];
 
   return {
-    id: canonicalLessonId,
-    slug: `richard_and_john_${canonicalLessonId}`,
+    id: canonLessonId,
+    slug: `richard_and_john_${canonLessonId}`,
     alias_ids: [rawLesson.id, `rj_l${idx + 1}`],
     unitId: 'richard_and_john',
     key_topic: ktNames[rawLesson.ktNum],
@@ -803,7 +791,6 @@ function buildLessonObject(rawLesson, idx) {
     key_individual_id: rawLesson.key_individual_id,
     key_individual: kiMatch,
     recto_graphic: rawLesson.recto_graphic,
-    tasks,
     narrative_blocks,
     workbook_stages,
     causal_domino_spine: {

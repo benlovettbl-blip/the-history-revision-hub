@@ -33429,7 +33429,7 @@ export default {
             "date": "Nov–Dec 1942",
             "img": "/images/med_stage_beveridge_ems_1942.jpg",
             "mode": "caviglioli_svg",
-            "stat": "600,000+ Copies Sold Fighting “Five Giants”",
+            "stat": "1911 Gaps • 1942 Beveridge Report",
             "html": "Before 1948, the <strong>1911 Insurance Act</strong> left women, children, and pensioners paying GP bills—until WWII’s <strong>Emergency Medical Service</strong> proved state-run hospitals worked.",
             "spoken": "New wonder drugs meant little if working families still could not afford a doctor. Before 1948, the 1911 Insurance Act left women, children, and pensioners paying GP bills—until WWII’s Emergency Medical Service proved state-run hospitals worked.",
             "paired_prose_hash": "232f5a126b",
@@ -33437,8 +33437,8 @@ export default {
             "svgConfig": {
               "type": "gauge",
               "percent": 90,
-              "statText": "600k+",
-              "gaugeLabel": "SOLD",
+              "statText": "1942",
+              "gaugeLabel": "BEVERIDGE",
               "ringColor": "#0284c7",
               "fromTitle": "1911 INSURANCE GAP",
               "fromSub": "Women, kids & elderly paid GPs",
@@ -33504,7 +33504,7 @@ export default {
             "date": "1948–Today",
             "img": "/images/nhs_established.jpg",
             "mode": "caviglioli_svg",
-            "stat": "8 Million+ Gained Free Doctors Overnight",
+            "stat": "5 July 1948 • Free Healthcare for All",
             "html": "<strong>Chemical magic bullets</strong> gave doctors weapons against internal infection, while the <strong>1948 NHS</strong> ended money barriers—making healthcare a <strong>universal right</strong> across Britain.",
             "spoken": "Chemical cures and universal access together transformed everyday life in Britain. Chemical magic bullets gave doctors weapons against internal infection, while the 1948 NHS ended money barriers—making healthcare a universal right across Britain.",
             "connective": "Chemical cures and universal access together transformed everyday life in Britain.",
@@ -33517,7 +33517,7 @@ export default {
               "rightTitle": "NHS (July 1948)",
               "rightRole": "Bevan’s Tax Model",
               "rightNeed": "Free at delivery",
-              "rightGive": "8m+ gain GP care",
+              "rightGive": "Free GP care for all",
               "centerLabel": "ACCESS",
               "bottomNote": "Targeted drugs + free NHS care made health a citizen right"
             }
@@ -35328,7 +35328,7 @@ export default {
                   "sub": "Fleming, Florey, Chain"
                 },
                 {
-                  "title": "200m+ Saved",
+                  "title": "Saved Thousands",
                   "sub": "Beat war gangrene"
                 }
               ],
@@ -35352,7 +35352,7 @@ export default {
             "date": "Since 1944",
             "img": "/images/penicillin_propaganda.jpg",
             "mode": "contain",
-            "stat": "Over 200 Million Lives Saved Worldwide",
+            "stat": "Mass-Made Antibiotic Saved Lives",
             "html": "Chance put mould on Fleming’s plate, yet <strong>Oxford teamwork</strong>, wartime urgency, and <strong>US factory tanks</strong> turned a fragile mould into medicine’s greatest <strong>antibiotic wonder drug</strong>.",
             "spoken": "Chance sparked the find, yet teamwork and wartime industry saved millions. Chance put mould on Fleming’s plate, yet Oxford teamwork, wartime urgency, and US factory tanks turned a fragile mould into medicine’s greatest antibiotic wonder drug.",
             "connective": "Chance sparked the discovery, but teamwork and wartime industry saved millions."

@@ -42,6 +42,7 @@ function decodeEntities(str) {
 function normalizeProse(str) {
   let s = decodeEntities(str);
   s = s.replace(/<[^>]+>/g, ' ');
+  s = s.replace(/\*\*/g, '');
   s = s.replace(/\[\s*\d+\.\d+(?:\s*[–-]\s*\d+\.\d+)?\s*\]/g, ' ');
   s = s
     .replace(/[\u2018\u2019]/g, "'")
@@ -76,7 +77,13 @@ const WORD_NUMS = {
   ten: 10,
   eleven: 11,
   twelve: 12,
+  thirteen: 13,
+  fourteen: 14,
   fifteen: 15,
+  sixteen: 16,
+  seventeen: 17,
+  eighteen: 18,
+  nineteen: 19,
   twenty: 20,
   thirty: 30,
   forty: 40,
@@ -97,7 +104,7 @@ const SCALE_MULT = {
   bn: 1e9,
 };
 
-const CASUALTY_RE = /\b(died|killed|dead|perished|murdered|slain|casualties|executed|deaths|fatalities|starved|massacred)\b/i;
+const CASUALTY_RE = /\b(died|killed|killing|dead|perished|murdered|slain|slaughtered|casualties|executed|shot|shooting|wounded|deaths|fatalities|starved|massacred|claimed|claiming)\b|\b(?:lost|claimed|claiming|cost|taken)\b[^.!?\n]{0,36}\blives\b|\blost\s+(?:over|around|nearly|about|up\s+to)?\s*(?:[\d,.]+\s*(?:to|-|–)\s*)?[\d,.a-z\s-]{1,28}\b(?:men|soldiers|troops|lives|sailors|civilians)\b/i;
 
 function extractNumbers(rawStr, options = {}) {
   const { includeSmallThousand = true } = options;
@@ -125,9 +132,41 @@ function extractNumbers(rawStr, options = {}) {
     }
   }
 
+  // 0b. Compound hundreds phrases: "two hundred and twenty-five thousand", "one-hundred-and-twenty-thousand"
+  const compHundredRe =
+    /\b(one|two|three|four|five|six|seven|eight|nine)[-\s]+hundred(?:[-\s]+and)?[-\s]+(?:(twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)(?:[-\s]+(one|two|three|four|five|six|seven|eight|nine))?|(ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|one|two|three|four|five|six|seven|eight|nine))[-\s]+(thousand|million|billion)\b/gi;
+  while ((m = compHundredRe.exec(text)) !== null) {
+    const start = m.index;
+    const end = start + m[0].length;
+    if (overlaps(start, end)) continue;
+    const h = WORD_NUMS[m[1].toLowerCase()] || 1;
+    const rem = m[2]
+      ? (WORD_NUMS[m[2].toLowerCase()] || 0) + (m[3] ? WORD_NUMS[m[3].toLowerCase()] || 0 : 0)
+      : WORD_NUMS[(m[4] || '').toLowerCase()] || 0;
+    const scale = SCALE_MULT[m[5].toLowerCase()];
+    const val = (h * 100 + rem) * scale;
+    seenSpans.push([start, end]);
+    results.push({ value: val, raw: m[0], index: start, end, hasScale: true });
+  }
+
+  // 0c. Mixed numeric-to-word/numeric range sharing a trailing scale: "1.5 to two million", "2 to 3 million"
+  const rangeScaleRe =
+    /\b(\d+(?:\.\d+)?)\s*(?:to|[-–])\s*(?:(\d+(?:\.\d+)?)|(one|two|three|four|five|six|seven|eight|nine|ten))\s+(thousand|million|billion)\b/gi;
+  while ((m = rangeScaleRe.exec(text)) !== null) {
+    const start = m.index;
+    const end = start + m[0].length;
+    if (overlaps(start, end)) continue;
+    const scale = SCALE_MULT[m[4].toLowerCase()];
+    const v1 = parseFloat(m[1]);
+    const v2 = m[2] ? parseFloat(m[2]) : WORD_NUMS[m[3].toLowerCase()];
+    seenSpans.push([start, end]);
+    if (Number.isFinite(v1)) results.push({ value: v1 * scale, raw: m[1] + ' ' + m[4], index: start, end, hasScale: true });
+    if (Number.isFinite(v2)) results.push({ value: v2 * scale, raw: (m[2] || m[3]) + ' ' + m[4], index: start, end, hasScale: true });
+  }
+
   // 1. Written phrases: "twenty-seven million", "forty-five million", "half a million", "a million", "one hundred thousand", "four million"
   const writtenRe =
-    /\b(?:(twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)[-\s](one|two|three|four|five|six|seven|eight|nine)|(half\s+a|a|an|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|fifteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)(?:\s+hundred)?|hundred)\s+(thousand|million|billion)\b/gi;
+    /\b(?:(twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)[-\s](one|two|three|four|five|six|seven|eight|nine)|(half\s+a|a|an|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)(?:[-\s]+hundred)?|hundred)[-\s]+(thousand|million|billion)\b/gi;
   while ((m = writtenRe.exec(text)) !== null) {
     const start = m.index;
     const end = start + m[0].length;
@@ -174,20 +213,45 @@ function extractNumbers(rawStr, options = {}) {
     results.push({ value: val, raw: m[0].trim(), index: start, end, hasScale: Boolean(suffix) || val >= 10000 });
   }
 
+  results.sort((a, b) => a.index - b.index);
   return results;
 }
 
+const NON_CASUALTY_OBJECT_RE = /^\s*(?:\+|percent|%|petitions|signatures|dollars?\s+damage|property\s+damage|damage|(?:enslaved\s+)?workers\s+struck|people\s+forced|experienced\s+peasants|soviet\s+koreans|homes|houses|villages|shops|synagogues|wagons|injured|demolished|rifles|troops\s+raised)\b|\b(?:forced|deported|exiled|smashed|burned|damaged|demolished|injured|rejected|struck)\s+(?:over|roughly|around|up\s+to)?\s*$/i;
+
 function getCasualtyNumbers(rawStr) {
   const casNums = [];
-  // Split strictly into independent clauses/sentences (including comma-separated stat lists) so adjacent clauses never bleed
-  const clauses = normalizeProse(rawStr).split(/(?<=[.!?])\s+|[|•·;\n]+|,\s+(?=(?:and\s+)?\d)/);
+  // Split strictly into independent clauses/sentences so adjacent clauses never bleed
+  const clauses = normalizeProse(rawStr).split(/(?<=[.!?])\s+|[|•·;\n]+|,\s+(?=(?:and|while)\s+(?:troops|soldiers|police|militia|guards|workers|Nazis|SSF|\d))/i);
   for (const clause of clauses) {
     if (!CASUALTY_RE.test(clause)) continue;
     const nums = extractNumbers(clause, { includeSmallThousand: true });
-    for (const n of nums) {
+    for (let ni = 0; ni < nums.length; ni++) {
+      const n = nums[ni];
       if (n.value < 5000) continue;
-      const winStart = Math.max(0, n.index - 28);
-      const winEnd = Math.min(clause.length, n.end + 28);
+
+      // Skip figures explicitly attached to non-casualty nouns/verbs (petitions, $40m damage, deportations, property)
+      const rightImmediate = clause.slice(n.end, Math.min(clause.length, n.end + 28));
+      const leftImmediate = clause.slice(Math.max(0, n.index - 24), n.index);
+      if (NON_CASUALTY_OBJECT_RE.test(rightImmediate) || /\b(?:deported|exiled|forced|smashed|burned|rejected)\s+(?:over|roughly|around|at\s+least)?\s*$/i.test(leftImmediate) || /\$\s*$/.test(leftImmediate)) {
+        continue;
+      }
+
+      // Expand range boundaries seamlessly across "X to Y", "X and Y", "X-Y"
+      let leftIdx = ni;
+      while (leftIdx > 0 && /^\s*(?:to|and|-)\s*$/i.test(clause.slice(nums[leftIdx - 1].end, nums[leftIdx].index))) {
+        leftIdx--;
+      }
+      let rightIdx = ni;
+      while (rightIdx + 1 < nums.length && /^\s*(?:to|and|-)\s*$/i.test(clause.slice(nums[rightIdx].end, nums[rightIdx + 1].index))) {
+        rightIdx++;
+      }
+
+      let winStart = Math.max(0, nums[leftIdx].index - 85);
+      let winEnd = Math.min(clause.length, nums[rightIdx].end + 85);
+      if (leftIdx > 0 && nums[leftIdx - 1].end > winStart) winStart = nums[leftIdx - 1].end;
+      if (rightIdx + 1 < nums.length && nums[rightIdx + 1].index < winEnd) winEnd = nums[rightIdx + 1].index;
+
       const localWin = clause.slice(winStart, winEnd);
       if (CASUALTY_RE.test(localWin)) {
         casNums.push({ ...n, context: clause.trim().slice(0, 140) });
@@ -1073,6 +1137,8 @@ function isLikelyMorphologicalPair(a, b) {
     'dirham|durham',
     'kennington|kensington',
     'chrism|christ',
+    'committed|committee',
+    'virgil|virgin',
     'darics|darius',
     'sharir|sharif',
     'sharir|shamir',
@@ -1591,7 +1657,7 @@ function auditUnit(unitId, data, stageAnswers) {
       lessonProseNorm,
       stages.map((s) => normalizeProse(JSON.stringify(s))).join(' '),
       (lesson.sources || []).map((s) => normalizeProse(`${s.title || ''} ${s.caption || ''} ${s.text || ''} ${s.context || ''}`)).join(' '),
-      (lesson.quiz || []).map((q) => normalizeProse(`${q.question || ''} ${q.answer || ''} ${q.explanation || ''}`)).join(' '),
+      (lesson.quiz || []).map((q) => normalizeProse(`${q.question || q.q || ''} ${q.answer || q.a || ''} ${q.explanation || ''}`)).join(' '),
     ].join(' ');
     const lessonAllNums = extractNumbers(lessonFullRefNorm, { includeSmallThousand: true }).map((n) => n.value);
 
@@ -1645,8 +1711,13 @@ function auditUnit(unitId, data, stageAnswers) {
           const cardCasNums = cardParts.flatMap((part) => getCasualtyNumbers(part));
 
           if (cardCasNums.length > 0 && blockCasNums.length > 0) {
-            // Only conflict if NONE of the card's casualty figures match ANY of the block's casualty figures (avoids flagging subset breakdowns like "6M murdered, including 1.5M children")
-            const anyMatch = cardCasNums.some((cn) => blockCasNums.some((bn) => approxEqual(cn.value, bn.value, 0.25)));
+            const sumBlockCas = blockCasNums.length >= 2 ? blockCasNums.reduce((s, b) => s + b.value, 0) : null;
+            // Only conflict if NONE of the card's casualty figures match ANY (or total sum) of the block's casualty figures
+            const anyMatch = cardCasNums.some(
+              (cn) =>
+                blockCasNums.some((bn) => approxEqual(cn.value, bn.value, 0.25)) ||
+                (sumBlockCas !== null && approxEqual(cn.value, sumBlockCas, 0.2)),
+            );
             if (!anyMatch) {
               const cn = cardCasNums[0];
               findings.push({
@@ -1696,13 +1767,14 @@ function auditUnit(unitId, data, stageAnswers) {
         // Skip "Exam Link" / mark-tariff cards where "4m", "8m", "12m", "16m" mean marks, AND skip metre measurements ("27m", "146m", "20m", "1m" near physical structures/dimensions)
         const vssCardCorpus = [card.heading || '', card.badge || '', card.html || '', card.spoken || '', ...collectStrings(card.svgConfig || {})].join(' | ');
         const isExamTariffCard = /exam link|exam question|mark scheme|minute|\b\d+m\s*[•·-]\s*\d+\s*min|\b(?:4|6|8|10|12|16|20)m\b.*\b(?:mark|question|write|explain|account|source|essay)\b|\b(?:mark|question|write|explain|account|source|essay)\b.*\b(?:4|6|8|10|12|16|20)m\b/i.test(vssCardCorpus);
+        const isDurationContext = /\bmonths?\b/i.test(vssCardCorpus) && /\bin\s+\d+m\b/i.test(vssCardCorpus);
         const isMetreContext = /\b(pyramid|ship|boat|longship|wheel|tall|high|long|wide|deep|wall|rampart|sand|bar-lev|canal|metres|meters)\b/i.test(vssCardCorpus);
         const cardLargeNums = extractNumbers(
           [card.html || '', card.spoken || '', ...collectStrings(card.svgConfig || {})].join(' | '),
           { includeSmallThousand: false },
         ).filter((n) => {
           if (n.value < 10000) return false;
-          if ((isExamTariffCard || isMetreContext) && /^\d+m$/i.test(n.raw)) return false;
+          if ((isExamTariffCard || isMetreContext || isDurationContext) && /^\d+m$/i.test(n.raw)) return false;
           return true;
         });
         const seenCardLarge = new Set();
@@ -1815,7 +1887,13 @@ function auditUnit(unitId, data, stageAnswers) {
         const exclusiveOtherHits = otherHitsInClue.filter((t) => !ownTermTokens.has(t));
         // Ignore clues that are clearly describing a person's actions ("Led...", "Patented...", "Founded...")
         if (/^(patented|founded|authored|led|commanded|signed|created|invented|organised)\b/i.test(item.clueNorm)) continue;
-        if ((verbatimHit || exclusiveOtherHits.length >= 3) && item.step !== other.step) {
+        // Ignore valid clues defining the target term where another stage's term is only an incidental subordinate/trailing mention
+        const otherHitIdx = verbatimHit ? item.clueNorm.indexOf(otherTermNorm) : -1;
+        const prefixBeforeOther = otherHitIdx > 0 ? item.clueNorm.slice(0, otherHitIdx) : '';
+        const isSubordinateMention =
+          otherHitIdx > 12 &&
+          /\b(?:before|while|after|killed\s+in|dropping|federalizing|federalising|stationed\s+on)\b/i.test(prefixBeforeOther);
+        if ((verbatimHit || exclusiveOtherHits.length >= 3) && item.step !== other.step && !isSubordinateMention) {
           findings.push({
             type: 'CLUE_TERM_MISMATCH',
             unitId,

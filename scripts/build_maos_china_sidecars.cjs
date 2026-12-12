@@ -92,7 +92,8 @@ function buildSpecTree() {
     const subTopics = sec.topics.map((top, tIdx) => {
       const lessonIdx = sIdx * 4 + tIdx;
       const lesson = UNIT.lessons[lessonIdx];
-      const q2 = lesson.exam_practice.find((q) => q.marks === 12) || lesson.exam_practice[1] || lesson.exam_practice[0];
+      const epArr = Array.isArray(lesson.exam_practice) ? lesson.exam_practice : lesson.exam_practice?.questions || [];
+      const q2 = epArr.find((q) => q.marks === 12) || epArr[1] || epArr[0];
       return {
         id: `kt${kNum}_${tIdx + 1}`,
         code: `${kNum}.${tIdx + 1}`,
@@ -570,7 +571,8 @@ function writeMockExamBankMaosChina() {
     const ktNum = Math.floor(idx / 4) + 1;
     const ktEntry = mockByKt[ktNum];
     const items = [];
-    const q1 = l.exam_practice.find((q) => q.marks === 4) || l.exam_practice[0];
+    const epArr = Array.isArray(l.exam_practice) ? l.exam_practice : l.exam_practice?.questions || [];
+    const q1 = epArr.find((q) => q.marks === 4) || epArr[0];
     const stimImg = q1.source_stimuli && q1.source_stimuli[0];
     const srcObj = l.sources[0];
 
@@ -594,7 +596,7 @@ function writeMockExamBankMaosChina() {
       mockUrl: `/pdfs/mocks/maos_china/${ktEntry.mockId}.pdf`,
     });
 
-    const q2 = l.exam_practice.find((q) => q.marks === 12) || l.exam_practice[1];
+    const q2 = epArr.find((q) => q.marks === 12) || epArr[1];
     items.push({
       id: `maos_china_${l.id}_q2`,
       mockId: ktEntry.mockId,

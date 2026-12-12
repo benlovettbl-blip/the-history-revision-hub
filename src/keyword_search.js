@@ -9,7 +9,7 @@ import { isUnitAllowedForSchool } from './engine/school_config.js';
 import { isVerifiedPdf } from './verified_pdf_manifest.js';
 import { isKs2ActiveContext, isKs2UnitId } from './utils/ks2_mode.js';
 import { getCanonicalUnitTitle } from './data/unit_titles.js';
-import { getNormalizedExamQuestions } from './engine/exam_practice_adapter.js';
+import { getNormalizedExamQuestions, hasLessonExamPractice } from './engine/exam_practice_adapter.js';
 
 let searchIndex = [];
 let isInitialized = false;
@@ -555,8 +555,8 @@ export function buildKeywordSearchIndex(db) {
         }
       });
 
-      // Index task-embedded sources
-      if (Array.isArray(l.tasks)) {
+      // Index task-embedded sources (skip legacy tasks on GCSE lessons that use canonical exam_practice)
+      if (Array.isArray(l.tasks) && !hasLessonExamPractice(l)) {
         l.tasks.forEach((t) => {
           if (t.source && typeof t.source === 'object') {
             const title = (

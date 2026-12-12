@@ -1244,247 +1244,252 @@ const unitData = {
           "explanation": "Bayeux Tapestry Scene 32 depicts people staring fearfully at Halley’s Comet."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "aqa_norman_england_l01_q1",
-          "type": "aqa_interpretation_8",
-          "typeLabel": "AQA Paper 2B • Q1 Convincing Interpretation (8 Marks)",
-          "marks": 8,
-          "spag": 0,
-          "source_extract": {
-            "label": "Interpretation A",
-            "author": "Adapted from a modern political study of eleventh-century England (2021)",
-            "text": "Harold Godwinson’s claim to the English throne in 1066 was entirely weak and illegal. Because he possessed no royal Wessex blood, he seized the crown purely through force and a dubious deathbed rumour, leaving English nobles deeply reluctant to accept him."
-          },
-          "question": "How convincing is Interpretation A about the strengths of Harold Godwinson’s claim to the English throne in 1066? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
-          "prompt": "Evaluate how far Interpretation A is convincing using your OWN contextual knowledge ONLY—test both accurate claims AND exaggeration or omissions. Strictly ZERO author/date provenance!",
-          "examiner_tip": "AQA Paper 2B Q1 awards zero marks for author bias or provenance, and simply paraphrasing claims without detailed contextual testing is capped at Level 2 (max 4/8). Quote specific claims inside Interpretation A and test them against c1066–c1100 facts.",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Workbook • Lesson 1 (p. 3)",
-          "model": "<p>Interpretation A is convincing in noting that Harold Godwinson lacked hereditary royal blood. Unlike young Edgar Ætheling, who was Edward the Confessor’s great-nephew and grandson of former king Edmund Ironside, Harold came from an earl’s family. His position also looked shaky to outsiders because Norman writers claimed he had sworn a sacred oath on saintly relics in 1064 to back Duke William’s claim, while controversial Archbishop Stigand stood beside his coronation.</p><p>However, calling Harold’s claim “entirely weak and illegal” with reluctant nobles is unconvincing. In Anglo-Saxon England, the Witan chose an adult warrior rather than fourteen-year-old Edgar, who grew up in Hungary without estates or loyal thegns. Harold held more land than King Edward, had defeated Welsh raiders, and received Edward’s dying commendation on 5 January 1066, giving him strong legal and noble backing overall.</p>",
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>Interpretation A says Harold had no royal Wessex blood and seized the crown illegally. This is partly true because Edgar Ætheling had royal blood while Harold did not. However, Harold was very wealthy, had beaten Welsh raiders, and was elected king by the Witan.</p>",
-              "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2B (8145/2B/A) Exam Practice",
+        "tariff": "8m + 8m + 8m",
+        "paper_code": "8145/2B/A",
+        "questions": [
+          {
+            "id": "aqa_norman_england_l01_q1",
+            "type": "aqa_interpretation_8",
+            "typeLabel": "AQA Paper 2B • Q1 Convincing Interpretation (8 Marks)",
+            "marks": 8,
+            "spag": 0,
+            "source_extract": {
+              "label": "Interpretation A",
+              "author": "Adapted from a modern political study of eleventh-century England (2021)",
+              "text": "Harold Godwinson’s claim to the English throne in 1066 was entirely weak and illegal. Because he possessed no royal Wessex blood, he seized the crown purely through force and a dubious deathbed rumour, leaving English nobles deeply reluctant to accept him."
             },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Interpretation A is convincing about Harold’s lack of royal blood. Unlike fourteen-year-old Edgar Ætheling, who was Edward the Confessor’s great-nephew, Harold was not born into the Wessex royal line, and Normans accused him of breaking a 1064 sacred oath to Duke William.</p><p>However, Interpretation A goes too far by saying English nobles were reluctant to accept him. The Witan of nobles and bishops freely elected Harold on 6 January 1066 because he was rich, had crushed Welsh raiders, and could defend England against Norse and Norman fleets.</p>",
-              "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
+            "question": "How convincing is Interpretation A about the strengths of Harold Godwinson’s claim to the English throne in 1066? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+            "prompt": "Evaluate how far Interpretation A is convincing using your OWN contextual knowledge ONLY—test both accurate claims AND exaggeration or omissions. Strictly ZERO author/date provenance!",
+            "examiner_tip": "AQA Paper 2B Q1 awards zero marks for author bias or provenance, and simply paraphrasing claims without detailed contextual testing is capped at Level 2 (max 4/8). Quote specific claims inside Interpretation A and test them against c1066–c1100 facts.",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Lesson 1 (p. 3)",
+            "model": "<p>Interpretation A is convincing in noting that Harold Godwinson lacked hereditary royal blood. Unlike young Edgar Ætheling, who was Edward the Confessor’s great-nephew and grandson of former king Edmund Ironside, Harold came from an earl’s family. His position also looked shaky to outsiders because Norman writers claimed he had sworn a sacred oath on saintly relics in 1064 to back Duke William’s claim, while controversial Archbishop Stigand stood beside his coronation.</p><p>However, calling Harold’s claim “entirely weak and illegal” with reluctant nobles is unconvincing. In Anglo-Saxon England, the Witan chose an adult warrior rather than fourteen-year-old Edgar, who grew up in Hungary without estates or loyal thegns. Harold held more land than King Edward, had defeated Welsh raiders, and received Edward’s dying commendation on 5 January 1066, giving him strong legal and noble backing overall.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic",
+                "score": "2 / 8 marks",
+                "level": "Level 1 (Simple Assertion)",
+                "badge": "Grade 2–3",
+                "text": "<p>Interpretation A says Harold had no royal Wessex blood and seized the crown illegally. This is partly true because Edgar Ætheling had royal blood while Harold did not. However, Harold was very wealthy, had beaten Welsh raiders, and was elected king by the Witan.</p>",
+                "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
+              },
+              "tier_5m": {
+                "title": "5/8 Developing",
+                "score": "5 / 8 marks",
+                "level": "Level 2–3 (Developed Explanation)",
+                "badge": "Grade 5–6",
+                "text": "<p>Interpretation A is convincing about Harold’s lack of royal blood. Unlike fourteen-year-old Edgar Ætheling, who was Edward the Confessor’s great-nephew, Harold was not born into the Wessex royal line, and Normans accused him of breaking a 1064 sacred oath to Duke William.</p><p>However, Interpretation A goes too far by saying English nobles were reluctant to accept him. The Witan of nobles and bishops freely elected Harold on 6 January 1066 because he was rich, had crushed Welsh raiders, and could defend England against Norse and Norman fleets.</p>",
+                "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 ★",
+                "score": "8 / 8 marks",
+                "level": "Level 4 (Convincing / Sustained Analysis)",
+                "badge": "AQA 2B Benchmark",
+                "text": "<p>Interpretation A is convincing in noting that Harold Godwinson lacked hereditary royal blood. Unlike young Edgar Ætheling, who was Edward the Confessor’s great-nephew and grandson of former king Edmund Ironside, Harold came from an earl’s family. His position also looked shaky to outsiders because Norman writers claimed he had sworn a sacred oath on saintly relics in 1064 to back Duke William’s claim, while controversial Archbishop Stigand stood beside his coronation.</p><p>However, calling Harold’s claim “entirely weak and illegal” with reluctant nobles is unconvincing. In Anglo-Saxon England, the Witan chose an adult warrior rather than fourteen-year-old Edgar, who grew up in Hungary without estates or loyal thegns. Harold held more land than King Edward, had defeated Welsh raiders, and received Edward’s dying commendation on 5 January 1066, giving him strong legal and noble backing overall.</p>",
+                "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
+              }
             },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Convincing / Sustained Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Interpretation A is convincing in noting that Harold Godwinson lacked hereditary royal blood. Unlike young Edgar Ætheling, who was Edward the Confessor’s great-nephew and grandson of former king Edmund Ironside, Harold came from an earl’s family. His position also looked shaky to outsiders because Norman writers claimed he had sworn a sacred oath on saintly relics in 1064 to back Duke William’s claim, while controversial Archbishop Stigand stood beside his coronation.</p><p>However, calling Harold’s claim “entirely weak and illegal” with reluctant nobles is unconvincing. In Anglo-Saxon England, the Witan chose an adult warrior rather than fourteen-year-old Edgar, who grew up in Hungary without estates or loyal thegns. Harold held more land than King Edward, had defeated Welsh raiders, and received Edward’s dying commendation on 5 January 1066, giving him strong legal and noble backing overall.</p>",
-              "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
+            "mark_scheme": "Level 1 (1–2m): Simple agreement/disagreement or basic fact check. Level 2 (3–4m cap): Paraphrases or explains one point using basic own knowledge. Level 3 (5–6m): Weighs both convincing strengths and limits/exaggerations. Level 4 (7–8m): Complex, sustained evaluation judging overall convincingness purely via contextual knowledge.",
+            "scaffolding": {
+              "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "C1",
+                  "name": "Test Convincing Claims (AO4)",
+                  "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
+                },
+                {
+                  "letter": "C2",
+                  "name": "Test Limits & Verdict (AO4)",
+                  "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
+                "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
+                "Overall, Interpretation A is partially/largely convincing because..."
+              ],
+              "connectives_label": "Evaluation Connectives",
+              "connectives_bank": [
+                "Tested against own knowledge",
+                "This is supported by",
+                "However, it exaggerates",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Succession crisis",
+                "Edward the Confessor",
+                "Witan",
+                "Harold Godwinson",
+                "Edgar Ætheling",
+                "Harald Hardrada",
+                "William of Normandy",
+                "Papal banner"
+              ]
             }
           },
-          "mark_scheme": "Level 1 (1–2m): Simple agreement/disagreement or basic fact check. Level 2 (3–4m cap): Paraphrases or explains one point using basic own knowledge. Level 3 (5–6m): Weighs both convincing strengths and limits/exaggerations. Level 4 (7–8m): Complex, sustained evaluation judging overall convincingness purely via contextual knowledge.",
-          "scaffolding": {
-            "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "C1",
-                "name": "Test Convincing Claims (AO4)",
-                "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
+          {
+            "id": "aqa_norman_england_l01_q2",
+            "type": "aqa_importance_8",
+            "typeLabel": "AQA Paper 2B • Q2 Explain Importance (8 Marks)",
+            "marks": 8,
+            "spag": 0,
+            "question": "Explain what was important about support from the Papacy for William of Normandy in 1066. [8 marks]",
+            "prompt": "Write two sharp PEEL paragraphs explaining two distinct reasons WHY the person, reform, or event mattered—tracing immediate effects AND wider Norman consequences.",
+            "examiner_tip": "Pure narrative description of what happened without explaining importance or consequences is capped at Level 2 (max 4/8). Open paragraphs with \"First, X was important because...\" and connect directly to royal control, feudal land, law, or Church authority.",
+            "model": "<p>Support from the Papacy was vitally important first because it gave Duke William moral and religious justification across Christian Europe. Although William claimed Edward the Confessor had promised him the throne in 1051 and Harold had broken a 1064 oath over saintly relics, invading another Christian king still looked risky. By promising to reform England’s Church and remove Archbishop Stigand, who was frowned upon by Rome, William won Pope Alexander II’s consecrated banner. This turned an inheritance dispute into a holy crusade.</p><p>Second, papal backing was crucial in solving William’s military recruitment problem. Normandy alone could not supply enough knights to conquer a wealthy, tightly governed kingdom. Armed with Rome’s blessing, William drew eager knights from Normandy, Brittany, and Flanders, helping him build seven hundred transport ships and invade at a decisive moment when Halley’s Comet blazed overhead.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic",
+                "score": "2 / 8 marks",
+                "level": "Level 1 (Simple Assertion)",
+                "badge": "Grade 2–3",
+                "text": "<p>Support from the Papacy was important because Pope Alexander II gave Duke William a special consecrated papal banner. William promised to remove Archbishop Stigand and reform England’s Church. This made knights from Brittany and Flanders travel to Normandy to help build seven hundred ships and fight King Harold.</p>",
+                "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
               },
-              {
-                "letter": "C2",
-                "name": "Test Limits & Verdict (AO4)",
-                "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
+              "tier_5m": {
+                "title": "5/8 Developing",
+                "score": "5 / 8 marks",
+                "level": "Level 2–3 (Developed Explanation)",
+                "badge": "Grade 5–6",
+                "text": "<p>Support from the Papacy was important because Pope Alexander II gave William a consecrated papal banner after William promised to reform England’s Church and remove Archbishop Stigand. This gave William religious justification for invading England and made Harold look like an oath-breaker who had broken his 1064 promise on saintly relics.</p><p>It was also important practically because papal backing helped William gather a much larger army. Ambitious knights flocked from Normandy, Brittany, and Flanders to join his crusade, helping him build seven hundred transport ships against a wealthy kingdom.</p>",
+                "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 ★",
+                "score": "8 / 8 marks",
+                "level": "Level 4 (Convincing / Sustained Analysis)",
+                "badge": "AQA 2B Benchmark",
+                "text": "<p>Support from the Papacy was vitally important first because it gave Duke William moral and religious justification across Christian Europe. Although William claimed Edward the Confessor had promised him the throne in 1051 and Harold had broken a 1064 oath over saintly relics, invading another Christian king still looked risky. By promising to reform England’s Church and remove Archbishop Stigand, who was frowned upon by Rome, William won Pope Alexander II’s consecrated banner. This turned an inheritance dispute into a holy crusade.</p><p>Second, papal backing was crucial in solving William’s military recruitment problem. Normandy alone could not supply enough knights to conquer a wealthy, tightly governed kingdom. Armed with Rome’s blessing, William drew eager knights from Normandy, Brittany, and Flanders, helping him build seven hundred transport ships and invade at a decisive moment when Halley’s Comet blazed overhead.</p>",
+                "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
               }
-            ],
-            "sentence_starters": [
-              "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
-              "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
-              "Overall, Interpretation A is partially/largely convincing because..."
-            ],
-            "connectives_label": "Evaluation Connectives",
-            "connectives_bank": [
-              "Tested against own knowledge",
-              "This is supported by",
-              "However, it exaggerates",
-              "Overall"
-            ],
-            "vocab_bank": [
-              "Succession crisis",
-              "Edward the Confessor",
-              "Witan",
-              "Harold Godwinson",
-              "Edgar Ætheling",
-              "Harald Hardrada",
-              "William of Normandy",
-              "Papal banner"
-            ]
-          }
-        },
-        {
-          "id": "aqa_norman_england_l01_q2",
-          "type": "aqa_importance_8",
-          "typeLabel": "AQA Paper 2B • Q2 Explain Importance (8 Marks)",
-          "marks": 8,
-          "spag": 0,
-          "question": "Explain what was important about support from the Papacy for William of Normandy in 1066. [8 marks]",
-          "prompt": "Write two sharp PEEL paragraphs explaining two distinct reasons WHY the person, reform, or event mattered—tracing immediate effects AND wider Norman consequences.",
-          "examiner_tip": "Pure narrative description of what happened without explaining importance or consequences is capped at Level 2 (max 4/8). Open paragraphs with \"First, X was important because...\" and connect directly to royal control, feudal land, law, or Church authority.",
-          "model": "<p>Support from the Papacy was vitally important first because it gave Duke William moral and religious justification across Christian Europe. Although William claimed Edward the Confessor had promised him the throne in 1051 and Harold had broken a 1064 oath over saintly relics, invading another Christian king still looked risky. By promising to reform England’s Church and remove Archbishop Stigand, who was frowned upon by Rome, William won Pope Alexander II’s consecrated banner. This turned an inheritance dispute into a holy crusade.</p><p>Second, papal backing was crucial in solving William’s military recruitment problem. Normandy alone could not supply enough knights to conquer a wealthy, tightly governed kingdom. Armed with Rome’s blessing, William drew eager knights from Normandy, Brittany, and Flanders, helping him build seven hundred transport ships and invade at a decisive moment when Halley’s Comet blazed overhead.</p>",
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>Support from the Papacy was important because Pope Alexander II gave Duke William a special consecrated papal banner. William promised to remove Archbishop Stigand and reform England’s Church. This made knights from Brittany and Flanders travel to Normandy to help build seven hundred ships and fight King Harold.</p>",
-              "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Support from the Papacy was important because Pope Alexander II gave William a consecrated papal banner after William promised to reform England’s Church and remove Archbishop Stigand. This gave William religious justification for invading England and made Harold look like an oath-breaker who had broken his 1064 promise on saintly relics.</p><p>It was also important practically because papal backing helped William gather a much larger army. Ambitious knights flocked from Normandy, Brittany, and Flanders to join his crusade, helping him build seven hundred transport ships against a wealthy kingdom.</p>",
-              "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Convincing / Sustained Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Support from the Papacy was vitally important first because it gave Duke William moral and religious justification across Christian Europe. Although William claimed Edward the Confessor had promised him the throne in 1051 and Harold had broken a 1064 oath over saintly relics, invading another Christian king still looked risky. By promising to reform England’s Church and remove Archbishop Stigand, who was frowned upon by Rome, William won Pope Alexander II’s consecrated banner. This turned an inheritance dispute into a holy crusade.</p><p>Second, papal backing was crucial in solving William’s military recruitment problem. Normandy alone could not supply enough knights to conquer a wealthy, tightly governed kingdom. Armed with Rome’s blessing, William drew eager knights from Normandy, Brittany, and Flanders, helping him build seven hundred transport ships and invade at a decisive moment when Halley’s Comet blazed overhead.</p>",
-              "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
+            "mark_scheme": "Level 1 (1–2m): Simple descriptive facts. Level 2 (3–4m cap): Descriptive story or explains one basic reason for importance. Level 3 (5–6m): Explains two developed reasons with precise Norman details. Level 4 (7–8m): Analyses immediate and broader structural importance across Norman England.",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "First Consequence (AO1 + AO2)",
+                  "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
+                },
+                {
+                  "letter": "2",
+                  "name": "Second Consequence & Wider Context",
+                  "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, this was important because it immediately changed...",
+                "Second, it had wider consequences across the reign because...",
+                "Taken together, its overall importance lay in how it..."
+              ],
+              "connectives_label": "Consequence Connectives",
+              "connectives_bank": [
+                "This mattered because",
+                "As a direct result",
+                "More widely",
+                "Consequently"
+              ],
+              "vocab_bank": [
+                "Succession crisis",
+                "Edward the Confessor",
+                "Witan",
+                "Harold Godwinson",
+                "Edgar Ætheling",
+                "Harald Hardrada",
+                "William of Normandy",
+                "Papal banner"
+              ]
             }
           },
-          "mark_scheme": "Level 1 (1–2m): Simple descriptive facts. Level 2 (3–4m cap): Descriptive story or explains one basic reason for importance. Level 3 (5–6m): Explains two developed reasons with precise Norman details. Level 4 (7–8m): Analyses immediate and broader structural importance across Norman England.",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "scaffolding": {
-            "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "1",
-                "name": "First Consequence (AO1 + AO2)",
-                "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
+          {
+            "id": "aqa_norman_england_l01_q3",
+            "type": "aqa_account_8",
+            "typeLabel": "AQA Paper 2B • Q3 Analytical Account (8 Marks)",
+            "marks": 8,
+            "spag": 0,
+            "question": "Write an account of the ways in which the death of Edward the Confessor led to a succession crisis in 1066. [8 marks]",
+            "prompt": "Build an analytical sequence showing HOW events developed over time—linking triggers, turning points, and wider political/social outcomes.",
+            "examiner_tip": "A chronological list or descriptive story without explaining causal links between stages is capped at Level 2 (max 4/8). Use explicit connectives (\"This crisis forced...\", \"As a direct consequence...\") across steps.",
+            "model": "<p>When King Edward the Confessor died childless on 5 January 1066 beside Westminster Abbey, England’s wealth and tight government made the empty throne an immediate target. Although fourteen-year-old Edgar Ætheling held the closest Wessex royal blood, his upbringing in Hungary left him without estates or loyal thegns. Fearing imminent foreign raids, the Witan relied on Edward’s dying commendation to crown Earl Harold Godwinson on 6 January instead.</p><p>Harold’s swift crowning directly triggered rival overseas invasions. Across the Channel, Duke William cited Edward’s 1051 promise and Harold’s 1064 relic oath, using Archbishop Stigand’s controversial presence to win Pope Alexander II’s banner and raise seven hundred ships. Meanwhile, Harold’s exiled brother Tostig, driven from Northumbria in 1065, sought revenge by backing Norwegian king Harald Hardrada’s 1042 claim, bringing three hundred longships and turning a disputed succession into a two-front war.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic",
+                "score": "2 / 8 marks",
+                "level": "Level 1 (Simple Assertion)",
+                "badge": "Grade 2–3",
+                "text": "<p>Edward the Confessor died in January 1066 with no sons or daughters. The Witan chose Earl Harold Godwinson to be king instead of young Edgar Ætheling. This made Duke William of Normandy and King Harald Hardrada of Norway angry because both wanted England, so they got armies and fleets ready to invade.</p>",
+                "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
               },
-              {
-                "letter": "2",
-                "name": "Second Consequence & Wider Context",
-                "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
+              "tier_5m": {
+                "title": "5/8 Developing",
+                "score": "5 / 8 marks",
+                "level": "Level 2–3 (Developed Explanation)",
+                "badge": "Grade 5–6",
+                "text": "<p>Edward the Confessor died on 5 January 1066 leaving no children with Queen Edith. Because young Edgar Ætheling had grown up in Hungary with no army or estates, the Witan passed over him and crowned Earl Harold Godwinson on 6 January 1066.</p><p>After that, two foreign rivals challenged Harold’s crown. Duke William of Normandy was furious because he believed Edward had promised him the throne in 1051 and Harold had sworn an oath in 1064, so he gained papal support and built seven hundred ships. At the same time, Harold’s exiled brother Tostig joined Harald Hardrada’s three hundred Viking longships.</p>",
+                "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 ★",
+                "score": "8 / 8 marks",
+                "level": "Level 4 (Convincing / Sustained Analysis)",
+                "badge": "AQA 2B Benchmark",
+                "text": "<p>When King Edward the Confessor died childless on 5 January 1066 beside Westminster Abbey, England’s wealth and tight government made the empty throne an immediate target. Although fourteen-year-old Edgar Ætheling held the closest Wessex royal blood, his upbringing in Hungary left him without estates or loyal thegns. Fearing imminent foreign raids, the Witan relied on Edward’s dying commendation to crown Earl Harold Godwinson on 6 January instead.</p><p>Harold’s swift crowning directly triggered rival overseas invasions. Across the Channel, Duke William cited Edward’s 1051 promise and Harold’s 1064 relic oath, using Archbishop Stigand’s controversial presence to win Pope Alexander II’s banner and raise seven hundred ships. Meanwhile, Harold’s exiled brother Tostig, driven from Northumbria in 1065, sought revenge by backing Norwegian king Harald Hardrada’s 1042 claim, bringing three hundred longships and turning a disputed succession into a two-front war.</p>",
+                "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
               }
-            ],
-            "sentence_starters": [
-              "First, this was important because it immediately changed...",
-              "Second, it had wider consequences across the reign because...",
-              "Taken together, its overall importance lay in how it..."
-            ],
-            "connectives_label": "Consequence Connectives",
-            "connectives_bank": [
-              "This mattered because",
-              "As a direct result",
-              "More widely",
-              "Consequently"
-            ],
-            "vocab_bank": [
-              "Succession crisis",
-              "Edward the Confessor",
-              "Witan",
-              "Harold Godwinson",
-              "Edgar Ætheling",
-              "Harald Hardrada",
-              "William of Normandy",
-              "Papal banner"
-            ]
-          }
-        },
-        {
-          "id": "aqa_norman_england_l01_q3",
-          "type": "aqa_account_8",
-          "typeLabel": "AQA Paper 2B • Q3 Analytical Account (8 Marks)",
-          "marks": 8,
-          "spag": 0,
-          "question": "Write an account of the ways in which the death of Edward the Confessor led to a succession crisis in 1066. [8 marks]",
-          "prompt": "Build an analytical sequence showing HOW events developed over time—linking triggers, turning points, and wider political/social outcomes.",
-          "examiner_tip": "A chronological list or descriptive story without explaining causal links between stages is capped at Level 2 (max 4/8). Use explicit connectives (\"This crisis forced...\", \"As a direct consequence...\") across steps.",
-          "model": "<p>When King Edward the Confessor died childless on 5 January 1066 beside Westminster Abbey, England’s wealth and tight government made the empty throne an immediate target. Although fourteen-year-old Edgar Ætheling held the closest Wessex royal blood, his upbringing in Hungary left him without estates or loyal thegns. Fearing imminent foreign raids, the Witan relied on Edward’s dying commendation to crown Earl Harold Godwinson on 6 January instead.</p><p>Harold’s swift crowning directly triggered rival overseas invasions. Across the Channel, Duke William cited Edward’s 1051 promise and Harold’s 1064 relic oath, using Archbishop Stigand’s controversial presence to win Pope Alexander II’s banner and raise seven hundred ships. Meanwhile, Harold’s exiled brother Tostig, driven from Northumbria in 1065, sought revenge by backing Norwegian king Harald Hardrada’s 1042 claim, bringing three hundred longships and turning a disputed succession into a two-front war.</p>",
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>Edward the Confessor died in January 1066 with no sons or daughters. The Witan chose Earl Harold Godwinson to be king instead of young Edgar Ætheling. This made Duke William of Normandy and King Harald Hardrada of Norway angry because both wanted England, so they got armies and fleets ready to invade.</p>",
-              "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Edward the Confessor died on 5 January 1066 leaving no children with Queen Edith. Because young Edgar Ætheling had grown up in Hungary with no army or estates, the Witan passed over him and crowned Earl Harold Godwinson on 6 January 1066.</p><p>After that, two foreign rivals challenged Harold’s crown. Duke William of Normandy was furious because he believed Edward had promised him the throne in 1051 and Harold had sworn an oath in 1064, so he gained papal support and built seven hundred ships. At the same time, Harold’s exiled brother Tostig joined Harald Hardrada’s three hundred Viking longships.</p>",
-              "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Convincing / Sustained Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>When King Edward the Confessor died childless on 5 January 1066 beside Westminster Abbey, England’s wealth and tight government made the empty throne an immediate target. Although fourteen-year-old Edgar Ætheling held the closest Wessex royal blood, his upbringing in Hungary left him without estates or loyal thegns. Fearing imminent foreign raids, the Witan relied on Edward’s dying commendation to crown Earl Harold Godwinson on 6 January instead.</p><p>Harold’s swift crowning directly triggered rival overseas invasions. Across the Channel, Duke William cited Edward’s 1051 promise and Harold’s 1064 relic oath, using Archbishop Stigand’s controversial presence to win Pope Alexander II’s banner and raise seven hundred ships. Meanwhile, Harold’s exiled brother Tostig, driven from Northumbria in 1065, sought revenge by backing Norwegian king Harald Hardrada’s 1042 claim, bringing three hundred longships and turning a disputed succession into a two-front war.</p>",
-              "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
+            "mark_scheme": "Level 1 (1–2m): Basic chronological description. Level 2 (3–4m cap): Descriptive sequence or one cause/change without wider causal links. Level 3 (5–6m): Analytical account showing connected causation across multiple stages. Level 4 (7–8m): Coherent, complex sequence evaluating cause, consequence, and long-term impact.",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Opening Cause / Stage 1 (AO1 + AO2)",
+                  "prompt": "Explain how the crisis or development began using precise names, dates, and events."
+                },
+                {
+                  "letter": "2",
+                  "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
+                  "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "This development began when... which created immediate pressure because...",
+                "As a direct consequence, this escalated into... forcing...",
+                "Ultimately, these connected stages reshaped the wider situation because..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "As a direct consequence",
+                "This triggered",
+                "Which in turn forced",
+                "Escalating into"
+              ],
+              "vocab_bank": [
+                "Succession crisis",
+                "Edward the Confessor",
+                "Witan",
+                "Harold Godwinson",
+                "Edgar Ætheling",
+                "Harald Hardrada",
+                "William of Normandy",
+                "Papal banner"
+              ]
             }
-          },
-          "mark_scheme": "Level 1 (1–2m): Basic chronological description. Level 2 (3–4m cap): Descriptive sequence or one cause/change without wider causal links. Level 3 (5–6m): Analytical account showing connected causation across multiple stages. Level 4 (7–8m): Coherent, complex sequence evaluating cause, consequence, and long-term impact.",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "scaffolding": {
-            "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "1",
-                "name": "Opening Cause / Stage 1 (AO1 + AO2)",
-                "prompt": "Explain how the crisis or development began using precise names, dates, and events."
-              },
-              {
-                "letter": "2",
-                "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
-                "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
-              }
-            ],
-            "sentence_starters": [
-              "This development began when... which created immediate pressure because...",
-              "As a direct consequence, this escalated into... forcing...",
-              "Ultimately, these connected stages reshaped the wider situation because..."
-            ],
-            "connectives_label": "Causal Connectives",
-            "connectives_bank": [
-              "As a direct consequence",
-              "This triggered",
-              "Which in turn forced",
-              "Escalating into"
-            ],
-            "vocab_bank": [
-              "Succession crisis",
-              "Edward the Confessor",
-              "Witan",
-              "Harold Godwinson",
-              "Edgar Ætheling",
-              "Harald Hardrada",
-              "William of Normandy",
-              "Papal banner"
-            ]
           }
-        }
-      ],
+        ]
+      },
       "teacher_notes": {
         "primer": "Explain the causes of the 1066 succession crisis and evaluate the strengths and weaknesses of the four claimants to the English throne. Spec Anchor (KT 1.1): 1.1 Causes of Norman Conquest, including the death of Edward the Confessor and the succession crisis; the claimants and claims to the English throne: Harold Godwinson, Harald Hardrada, William of Normandy, and Edgar Ætheling.",
         "misconceptions": [
@@ -2585,247 +2590,252 @@ const unitData = {
           "explanation": "After William encircled London, Edgar Ætheling and bishops submitted at Berkhamsted."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "aqa_norman_england_l02_q1",
-          "type": "aqa_interpretation_8",
-          "typeLabel": "AQA Paper 2B • Q1 Convincing Interpretation (8 Marks)",
-          "marks": 8,
-          "spag": 0,
-          "source_extract": {
-            "label": "Interpretation A",
-            "author": "Adapted from a modern military survey of 1066 (2018)",
-            "text": "William won at Hastings simply because King Harold’s army was worn out and second-rate. Exhausted after Stamford Bridge and lacking proper soldiers, the English shieldwall crumbled swiftly before superior Norman knights."
-          },
-          "question": "How convincing is Interpretation A about why William of Normandy won the Battle of Hastings? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
-          "prompt": "Evaluate how far Interpretation A is convincing using your OWN contextual knowledge ONLY—test both accurate claims AND exaggeration or omissions. Strictly ZERO author/date provenance!",
-          "examiner_tip": "AQA Paper 2B Q1 awards zero marks for author bias or provenance, and simply paraphrasing claims without detailed contextual testing is capped at Level 2 (max 4/8). Quote specific claims inside Interpretation A and test them against c1066–c1100 facts.",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "model": "<p>Interpretation A is convincing in highlighting how worn out Harold’s men were before 14 October 1066. Harold raced 190 miles north to crush Hardrada at Stamford Bridge on 25 September, losing irreplaceable elite housecarls. When William landed at Pevensey three days later, Harold marched straight back through London without waiting for fresh northern levies.</p><p>However, calling the English army “second-rate” and claiming it “crumbled swiftly” is unconvincing. On steep Senlac Ridge, chainmailed housecarls wielding long Danish battle-axes anchored a tight overlapping shieldwall that threw back Norman foot soldiers and charging Breton horsemen all morning. The wall broke only late in the day when William rallied panicked Bretons and combined skyward archery with cavalry feigned retreats to thin the line, showing Norman military skill mattered as much as English tiredness.</p>",
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>Interpretation A says Harold only lost because his soldiers were tired and second-rate. It is true his men were exhausted after fighting at Stamford Bridge, but they actually held a strong shieldwall on Senlac Ridge until William used plunging archers and feigned retreats to defeat and kill Harold.</p>",
-              "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2B (8145/2B/A) Exam Practice",
+        "tariff": "8m + 8m + 8m",
+        "paper_code": "8145/2B/A",
+        "questions": [
+          {
+            "id": "aqa_norman_england_l02_q1",
+            "type": "aqa_interpretation_8",
+            "typeLabel": "AQA Paper 2B • Q1 Convincing Interpretation (8 Marks)",
+            "marks": 8,
+            "spag": 0,
+            "source_extract": {
+              "label": "Interpretation A",
+              "author": "Adapted from a modern military survey of 1066 (2018)",
+              "text": "William won at Hastings simply because King Harold’s army was worn out and second-rate. Exhausted after Stamford Bridge and lacking proper soldiers, the English shieldwall crumbled swiftly before superior Norman knights."
             },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Interpretation A is convincing about Harold’s exhaustion before Hastings. Racing 190 miles north for Stamford Bridge cost him irreplaceable elite housecarls, and William’s Pevensey landing forced Harold back south through London without waiting for fresh northern troops.</p><p>However, saying the English army was “second-rate” and crumbled swiftly is unconvincing because chainmailed housecarls with Danish battle-axes held a tight shieldwall on steep Senlac Ridge all morning until William used cavalry feigned retreats and archers tilting bows skyward to kill Harold late in the day.</p>",
-              "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
+            "question": "How convincing is Interpretation A about why William of Normandy won the Battle of Hastings? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+            "prompt": "Evaluate how far Interpretation A is convincing using your OWN contextual knowledge ONLY—test both accurate claims AND exaggeration or omissions. Strictly ZERO author/date provenance!",
+            "examiner_tip": "AQA Paper 2B Q1 awards zero marks for author bias or provenance, and simply paraphrasing claims without detailed contextual testing is capped at Level 2 (max 4/8). Quote specific claims inside Interpretation A and test them against c1066–c1100 facts.",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "model": "<p>Interpretation A is convincing in highlighting how worn out Harold’s men were before 14 October 1066. Harold raced 190 miles north to crush Hardrada at Stamford Bridge on 25 September, losing irreplaceable elite housecarls. When William landed at Pevensey three days later, Harold marched straight back through London without waiting for fresh northern levies.</p><p>However, calling the English army “second-rate” and claiming it “crumbled swiftly” is unconvincing. On steep Senlac Ridge, chainmailed housecarls wielding long Danish battle-axes anchored a tight overlapping shieldwall that threw back Norman foot soldiers and charging Breton horsemen all morning. The wall broke only late in the day when William rallied panicked Bretons and combined skyward archery with cavalry feigned retreats to thin the line, showing Norman military skill mattered as much as English tiredness.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic",
+                "score": "2 / 8 marks",
+                "level": "Level 1 (Simple Assertion)",
+                "badge": "Grade 2–3",
+                "text": "<p>Interpretation A says Harold only lost because his soldiers were tired and second-rate. It is true his men were exhausted after fighting at Stamford Bridge, but they actually held a strong shieldwall on Senlac Ridge until William used plunging archers and feigned retreats to defeat and kill Harold.</p>",
+                "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
+              },
+              "tier_5m": {
+                "title": "5/8 Developing",
+                "score": "5 / 8 marks",
+                "level": "Level 2–3 (Developed Explanation)",
+                "badge": "Grade 5–6",
+                "text": "<p>Interpretation A is convincing about Harold’s exhaustion before Hastings. Racing 190 miles north for Stamford Bridge cost him irreplaceable elite housecarls, and William’s Pevensey landing forced Harold back south through London without waiting for fresh northern troops.</p><p>However, saying the English army was “second-rate” and crumbled swiftly is unconvincing because chainmailed housecarls with Danish battle-axes held a tight shieldwall on steep Senlac Ridge all morning until William used cavalry feigned retreats and archers tilting bows skyward to kill Harold late in the day.</p>",
+                "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 ★",
+                "score": "8 / 8 marks",
+                "level": "Level 4 (Convincing / Sustained Analysis)",
+                "badge": "AQA 2B Benchmark",
+                "text": "<p>Interpretation A is convincing in highlighting how worn out Harold’s men were before 14 October 1066. Harold raced 190 miles north to crush Hardrada at Stamford Bridge on 25 September, losing irreplaceable elite housecarls. When William landed at Pevensey three days later, Harold marched straight back through London without waiting for fresh northern levies.</p><p>However, calling the English army “second-rate” and claiming it “crumbled swiftly” is unconvincing. On steep Senlac Ridge, chainmailed housecarls wielding long Danish battle-axes anchored a tight overlapping shieldwall that threw back Norman foot soldiers and charging Breton horsemen all morning. The wall broke only late in the day when William rallied panicked Bretons and combined skyward archery with cavalry feigned retreats to thin the line, showing Norman military skill mattered as much as English tiredness.</p>",
+                "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
+              }
             },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Convincing / Sustained Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Interpretation A is convincing in highlighting how worn out Harold’s men were before 14 October 1066. Harold raced 190 miles north to crush Hardrada at Stamford Bridge on 25 September, losing irreplaceable elite housecarls. When William landed at Pevensey three days later, Harold marched straight back through London without waiting for fresh northern levies.</p><p>However, calling the English army “second-rate” and claiming it “crumbled swiftly” is unconvincing. On steep Senlac Ridge, chainmailed housecarls wielding long Danish battle-axes anchored a tight overlapping shieldwall that threw back Norman foot soldiers and charging Breton horsemen all morning. The wall broke only late in the day when William rallied panicked Bretons and combined skyward archery with cavalry feigned retreats to thin the line, showing Norman military skill mattered as much as English tiredness.</p>",
-              "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
+            "mark_scheme": "Level 1 (1–2m): Simple agreement/disagreement or basic fact check. Level 2 (3–4m cap): Paraphrases or explains one point using basic own knowledge. Level 3 (5–6m): Weighs both convincing strengths and limits/exaggerations. Level 4 (7–8m): Complex, sustained evaluation judging overall convincingness purely via contextual knowledge.",
+            "scaffolding": {
+              "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "C1",
+                  "name": "Test Convincing Claims (AO4)",
+                  "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
+                },
+                {
+                  "letter": "C2",
+                  "name": "Test Limits & Verdict (AO4)",
+                  "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
+                "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
+                "Overall, Interpretation A is partially/largely convincing because..."
+              ],
+              "connectives_label": "Evaluation Connectives",
+              "connectives_bank": [
+                "Tested against own knowledge",
+                "This is supported by",
+                "However, it exaggerates",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Stamford Bridge",
+                "Housecarls",
+                "The fyrd",
+                "Shieldwall",
+                "Cavalry",
+                "Archers",
+                "Feigned retreat",
+                "Motte-and-bailey"
+              ]
             }
           },
-          "mark_scheme": "Level 1 (1–2m): Simple agreement/disagreement or basic fact check. Level 2 (3–4m cap): Paraphrases or explains one point using basic own knowledge. Level 3 (5–6m): Weighs both convincing strengths and limits/exaggerations. Level 4 (7–8m): Complex, sustained evaluation judging overall convincingness purely via contextual knowledge.",
-          "scaffolding": {
-            "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "C1",
-                "name": "Test Convincing Claims (AO4)",
-                "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
+          {
+            "id": "aqa_norman_england_l02_q2",
+            "type": "aqa_importance_8",
+            "typeLabel": "AQA Paper 2B • Q2 Explain Importance (8 Marks)",
+            "marks": 8,
+            "spag": 0,
+            "question": "Explain what was important about castles and military innovations during the 1066 campaign. [8 marks]",
+            "prompt": "Write two sharp PEEL paragraphs explaining two distinct reasons WHY the person, reform, or event mattered—tracing immediate effects AND wider Norman consequences.",
+            "examiner_tip": "Pure narrative description of what happened without explaining importance or consequences is capped at Level 2 (max 4/8). Open paragraphs with \"First, X was important because...\" and connect directly to royal control, feudal land, law, or Church authority.",
+            "model": "<p>Pre-cut timber castles were crucial first because they secured Duke William’s beachhead and forced King Harold into a premature battle. Unlike Anglo-Saxon England, which relied on large walled burhs rather than private strongholds, Normans built motte-and-bailey forts rapidly inside Pevensey’s Roman walls and atop a steep mound at Hastings after landing on 28 September. These forts guarded William’s ships while Norman knights burned Sussex villages around Harold’s estates, provoking Harold into rushing south without waiting for northern levies.</p><p>Second, Norman combined-arms military innovations decided the Battle of Hastings itself. While English housecarls and fyrd spearmen fought statically on foot behind locked timber shields, William paired mounted cavalry with massed archers. After lifting his helmet to stop Breton panic at midday, William used deliberate cavalry feigned retreats and plunging high-angle archery to break the shieldwall, killing Harold and winning England.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic",
+                "score": "2 / 8 marks",
+                "level": "Level 1 (Simple Assertion)",
+                "badge": "Grade 2–3",
+                "text": "<p>Castles and military innovations were important because Duke William built pre-cut wooden motte-and-bailey castles inside Pevensey’s Roman walls and at Hastings as soon as he landed. Later at Hastings, his mounted knights pretended to run away and archers shot over the shieldwall to defeat King Harold’s foot soldiers.</p>",
+                "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
               },
-              {
-                "letter": "C2",
-                "name": "Test Limits & Verdict (AO4)",
-                "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
+              "tier_5m": {
+                "title": "5/8 Developing",
+                "score": "5 / 8 marks",
+                "level": "Level 2–3 (Developed Explanation)",
+                "badge": "Grade 5–6",
+                "text": "<p>Rapid-build castles were important after William landed on 28 September because building pre-cut timber motte-and-bailey forts inside Pevensey’s walls and atop a mound at Hastings protected his ships and supplies. From these bases, Normans burned Sussex villages around Harold’s estates, goading Harold to march straight down from London without northern levies.</p><p>Military innovations at Hastings were also important because William paired mounted cavalry with massed archers who tilted bows skyward to drop arrows onto the shieldwall. He also launched feigned retreats by horsemen to make inexperienced fyrd soldiers break line and chase downhill.</p>",
+                "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 ★",
+                "score": "8 / 8 marks",
+                "level": "Level 4 (Convincing / Sustained Analysis)",
+                "badge": "AQA 2B Benchmark",
+                "text": "<p>Pre-cut timber castles were crucial first because they secured Duke William’s beachhead and forced King Harold into a premature battle. Unlike Anglo-Saxon England, which relied on large walled burhs rather than private strongholds, Normans built motte-and-bailey forts rapidly inside Pevensey’s Roman walls and atop a steep mound at Hastings after landing on 28 September. These forts guarded William’s ships while Norman knights burned Sussex villages around Harold’s estates, provoking Harold into rushing south without waiting for northern levies.</p><p>Second, Norman combined-arms military innovations decided the Battle of Hastings itself. While English housecarls and fyrd spearmen fought statically on foot behind locked timber shields, William paired mounted cavalry with massed archers. After lifting his helmet to stop Breton panic at midday, William used deliberate cavalry feigned retreats and plunging high-angle archery to break the shieldwall, killing Harold and winning England.</p>",
+                "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
               }
-            ],
-            "sentence_starters": [
-              "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
-              "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
-              "Overall, Interpretation A is partially/largely convincing because..."
-            ],
-            "connectives_label": "Evaluation Connectives",
-            "connectives_bank": [
-              "Tested against own knowledge",
-              "This is supported by",
-              "However, it exaggerates",
-              "Overall"
-            ],
-            "vocab_bank": [
-              "Stamford Bridge",
-              "Housecarls",
-              "The fyrd",
-              "Shieldwall",
-              "Cavalry",
-              "Archers",
-              "Feigned retreat",
-              "Motte-and-bailey"
-            ]
-          }
-        },
-        {
-          "id": "aqa_norman_england_l02_q2",
-          "type": "aqa_importance_8",
-          "typeLabel": "AQA Paper 2B • Q2 Explain Importance (8 Marks)",
-          "marks": 8,
-          "spag": 0,
-          "question": "Explain what was important about castles and military innovations during the 1066 campaign. [8 marks]",
-          "prompt": "Write two sharp PEEL paragraphs explaining two distinct reasons WHY the person, reform, or event mattered—tracing immediate effects AND wider Norman consequences.",
-          "examiner_tip": "Pure narrative description of what happened without explaining importance or consequences is capped at Level 2 (max 4/8). Open paragraphs with \"First, X was important because...\" and connect directly to royal control, feudal land, law, or Church authority.",
-          "model": "<p>Pre-cut timber castles were crucial first because they secured Duke William’s beachhead and forced King Harold into a premature battle. Unlike Anglo-Saxon England, which relied on large walled burhs rather than private strongholds, Normans built motte-and-bailey forts rapidly inside Pevensey’s Roman walls and atop a steep mound at Hastings after landing on 28 September. These forts guarded William’s ships while Norman knights burned Sussex villages around Harold’s estates, provoking Harold into rushing south without waiting for northern levies.</p><p>Second, Norman combined-arms military innovations decided the Battle of Hastings itself. While English housecarls and fyrd spearmen fought statically on foot behind locked timber shields, William paired mounted cavalry with massed archers. After lifting his helmet to stop Breton panic at midday, William used deliberate cavalry feigned retreats and plunging high-angle archery to break the shieldwall, killing Harold and winning England.</p>",
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>Castles and military innovations were important because Duke William built pre-cut wooden motte-and-bailey castles inside Pevensey’s Roman walls and at Hastings as soon as he landed. Later at Hastings, his mounted knights pretended to run away and archers shot over the shieldwall to defeat King Harold’s foot soldiers.</p>",
-              "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Rapid-build castles were important after William landed on 28 September because building pre-cut timber motte-and-bailey forts inside Pevensey’s walls and atop a mound at Hastings protected his ships and supplies. From these bases, Normans burned Sussex villages around Harold’s estates, goading Harold to march straight down from London without northern levies.</p><p>Military innovations at Hastings were also important because William paired mounted cavalry with massed archers who tilted bows skyward to drop arrows onto the shieldwall. He also launched feigned retreats by horsemen to make inexperienced fyrd soldiers break line and chase downhill.</p>",
-              "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Convincing / Sustained Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Pre-cut timber castles were crucial first because they secured Duke William’s beachhead and forced King Harold into a premature battle. Unlike Anglo-Saxon England, which relied on large walled burhs rather than private strongholds, Normans built motte-and-bailey forts rapidly inside Pevensey’s Roman walls and atop a steep mound at Hastings after landing on 28 September. These forts guarded William’s ships while Norman knights burned Sussex villages around Harold’s estates, provoking Harold into rushing south without waiting for northern levies.</p><p>Second, Norman combined-arms military innovations decided the Battle of Hastings itself. While English housecarls and fyrd spearmen fought statically on foot behind locked timber shields, William paired mounted cavalry with massed archers. After lifting his helmet to stop Breton panic at midday, William used deliberate cavalry feigned retreats and plunging high-angle archery to break the shieldwall, killing Harold and winning England.</p>",
-              "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
+            "mark_scheme": "Level 1 (1–2m): Simple descriptive facts. Level 2 (3–4m cap): Descriptive story or explains one basic reason for importance. Level 3 (5–6m): Explains two developed reasons with precise Norman details. Level 4 (7–8m): Analyses immediate and broader structural importance across Norman England.",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Lesson 2 (p. 5)",
+            "scaffolding": {
+              "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "First Consequence (AO1 + AO2)",
+                  "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
+                },
+                {
+                  "letter": "2",
+                  "name": "Second Consequence & Wider Context",
+                  "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, this was important because it immediately changed...",
+                "Second, it had wider consequences across the reign because...",
+                "Taken together, its overall importance lay in how it..."
+              ],
+              "connectives_label": "Consequence Connectives",
+              "connectives_bank": [
+                "This mattered because",
+                "As a direct result",
+                "More widely",
+                "Consequently"
+              ],
+              "vocab_bank": [
+                "Stamford Bridge",
+                "Housecarls",
+                "The fyrd",
+                "Shieldwall",
+                "Cavalry",
+                "Archers",
+                "Feigned retreat",
+                "Motte-and-bailey"
+              ]
             }
           },
-          "mark_scheme": "Level 1 (1–2m): Simple descriptive facts. Level 2 (3–4m cap): Descriptive story or explains one basic reason for importance. Level 3 (5–6m): Explains two developed reasons with precise Norman details. Level 4 (7–8m): Analyses immediate and broader structural importance across Norman England.",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Workbook • Lesson 2 (p. 5)",
-          "scaffolding": {
-            "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "1",
-                "name": "First Consequence (AO1 + AO2)",
-                "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
+          {
+            "id": "aqa_norman_england_l02_q3",
+            "type": "aqa_account_8",
+            "typeLabel": "AQA Paper 2B • Q3 Analytical Account (8 Marks)",
+            "marks": 8,
+            "spag": 0,
+            "question": "Write an account of the ways in which King Harold II’s fortunes changed between Stamford Bridge and his death at Hastings. [8 marks]",
+            "prompt": "Build an analytical sequence showing HOW events developed over time—linking triggers, turning points, and wider political/social outcomes.",
+            "examiner_tip": "A chronological list or descriptive story without explaining causal links between stages is capped at Level 2 (max 4/8). Use explicit connectives (\"This crisis forced...\", \"As a direct consequence...\") across steps.",
+            "model": "<p>In late September 1066, Harold’s fortunes peaked with a stunning northern victory. After Hardrada and Tostig beat Edwin and Morcar at Gate Fulford, Harold marched 190 miles north in four days and surprised unarmoured Vikings at Stamford Bridge on 25 September. His housecarls killed both Hardrada and Tostig, leaving just twenty-four of three hundred longships to flee, though at heavy cost to Harold’s best fighters.</p><p>That loss soon tipped the campaign when southerly winds brought William’s fleet unopposed to Pevensey on 28 September. Burning Sussex villages from new castles at Pevensey and Hastings goaded weary Harold to rush south without northern levies and seize Senlac Ridge on 13 October. Although Harold’s shieldwall held all morning on 14 October, William’s midday rally sparked feigned retreats and plunging archery that thinned the crest, letting knights slay Harold.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic",
+                "score": "2 / 8 marks",
+                "level": "Level 1 (Simple Assertion)",
+                "badge": "Grade 2–3",
+                "text": "<p>First, King Harold defeated Harald Hardrada and Tostig at the Battle of Stamford Bridge on 25 September 1066. Then Duke William landed at Pevensey on 28 September, so Harold marched quickly back south through London to Senlac Ridge, where he fought at Hastings on 14 October and was killed late in the day.</p>",
+                "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
               },
-              {
-                "letter": "2",
-                "name": "Second Consequence & Wider Context",
-                "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
+              "tier_5m": {
+                "title": "5/8 Developing",
+                "score": "5 / 8 marks",
+                "level": "Level 2–3 (Developed Explanation)",
+                "badge": "Grade 5–6",
+                "text": "<p>On 25 September 1066, Harold won a great victory at Stamford Bridge after marching 190 miles north in four days. His housecarls caught the Vikings without chainmail across the River Derwent and killed both Harald Hardrada and Tostig.</p><p>Three days later, William landed unopposed at Pevensey, built castles at Pevensey and Hastings, and raided Sussex. Harold hurried straight back through London to Senlac Ridge, where his shieldwall held all morning on 14 October until Norman feigned retreats and plunging arrows broke the line and four knights killed him.</p>",
+                "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 ★",
+                "score": "8 / 8 marks",
+                "level": "Level 4 (Convincing / Sustained Analysis)",
+                "badge": "AQA 2B Benchmark",
+                "text": "<p>In late September 1066, Harold’s fortunes peaked with a stunning northern victory. After Hardrada and Tostig beat Edwin and Morcar at Gate Fulford, Harold marched 190 miles north in four days and surprised unarmoured Vikings at Stamford Bridge on 25 September. His housecarls killed both Hardrada and Tostig, leaving just twenty-four of three hundred longships to flee, though at heavy cost to Harold’s best fighters.</p><p>That loss soon tipped the campaign when southerly winds brought William’s fleet unopposed to Pevensey on 28 September. Burning Sussex villages from new castles at Pevensey and Hastings goaded weary Harold to rush south without northern levies and seize Senlac Ridge on 13 October. Although Harold’s shieldwall held all morning on 14 October, William’s midday rally sparked feigned retreats and plunging archery that thinned the crest, letting knights slay Harold.</p>",
+                "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
               }
-            ],
-            "sentence_starters": [
-              "First, this was important because it immediately changed...",
-              "Second, it had wider consequences across the reign because...",
-              "Taken together, its overall importance lay in how it..."
-            ],
-            "connectives_label": "Consequence Connectives",
-            "connectives_bank": [
-              "This mattered because",
-              "As a direct result",
-              "More widely",
-              "Consequently"
-            ],
-            "vocab_bank": [
-              "Stamford Bridge",
-              "Housecarls",
-              "The fyrd",
-              "Shieldwall",
-              "Cavalry",
-              "Archers",
-              "Feigned retreat",
-              "Motte-and-bailey"
-            ]
-          }
-        },
-        {
-          "id": "aqa_norman_england_l02_q3",
-          "type": "aqa_account_8",
-          "typeLabel": "AQA Paper 2B • Q3 Analytical Account (8 Marks)",
-          "marks": 8,
-          "spag": 0,
-          "question": "Write an account of the ways in which King Harold II’s fortunes changed between Stamford Bridge and his death at Hastings. [8 marks]",
-          "prompt": "Build an analytical sequence showing HOW events developed over time—linking triggers, turning points, and wider political/social outcomes.",
-          "examiner_tip": "A chronological list or descriptive story without explaining causal links between stages is capped at Level 2 (max 4/8). Use explicit connectives (\"This crisis forced...\", \"As a direct consequence...\") across steps.",
-          "model": "<p>In late September 1066, Harold’s fortunes peaked with a stunning northern victory. After Hardrada and Tostig beat Edwin and Morcar at Gate Fulford, Harold marched 190 miles north in four days and surprised unarmoured Vikings at Stamford Bridge on 25 September. His housecarls killed both Hardrada and Tostig, leaving just twenty-four of three hundred longships to flee, though at heavy cost to Harold’s best fighters.</p><p>That loss soon tipped the campaign when southerly winds brought William’s fleet unopposed to Pevensey on 28 September. Burning Sussex villages from new castles at Pevensey and Hastings goaded weary Harold to rush south without northern levies and seize Senlac Ridge on 13 October. Although Harold’s shieldwall held all morning on 14 October, William’s midday rally sparked feigned retreats and plunging archery that thinned the crest, letting knights slay Harold.</p>",
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>First, King Harold defeated Harald Hardrada and Tostig at the Battle of Stamford Bridge on 25 September 1066. Then Duke William landed at Pevensey on 28 September, so Harold marched quickly back south through London to Senlac Ridge, where he fought at Hastings on 14 October and was killed late in the day.</p>",
-              "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>On 25 September 1066, Harold won a great victory at Stamford Bridge after marching 190 miles north in four days. His housecarls caught the Vikings without chainmail across the River Derwent and killed both Harald Hardrada and Tostig.</p><p>Three days later, William landed unopposed at Pevensey, built castles at Pevensey and Hastings, and raided Sussex. Harold hurried straight back through London to Senlac Ridge, where his shieldwall held all morning on 14 October until Norman feigned retreats and plunging arrows broke the line and four knights killed him.</p>",
-              "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Convincing / Sustained Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>In late September 1066, Harold’s fortunes peaked with a stunning northern victory. After Hardrada and Tostig beat Edwin and Morcar at Gate Fulford, Harold marched 190 miles north in four days and surprised unarmoured Vikings at Stamford Bridge on 25 September. His housecarls killed both Hardrada and Tostig, leaving just twenty-four of three hundred longships to flee, though at heavy cost to Harold’s best fighters.</p><p>That loss soon tipped the campaign when southerly winds brought William’s fleet unopposed to Pevensey on 28 September. Burning Sussex villages from new castles at Pevensey and Hastings goaded weary Harold to rush south without northern levies and seize Senlac Ridge on 13 October. Although Harold’s shieldwall held all morning on 14 October, William’s midday rally sparked feigned retreats and plunging archery that thinned the crest, letting knights slay Harold.</p>",
-              "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
+            "mark_scheme": "Level 1 (1–2m): Basic chronological description. Level 2 (3–4m cap): Descriptive sequence or one cause/change without wider causal links. Level 3 (5–6m): Analytical account showing connected causation across multiple stages. Level 4 (7–8m): Coherent, complex sequence evaluating cause, consequence, and long-term impact.",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Opening Cause / Stage 1 (AO1 + AO2)",
+                  "prompt": "Explain how the crisis or development began using precise names, dates, and events."
+                },
+                {
+                  "letter": "2",
+                  "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
+                  "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "This development began when... which created immediate pressure because...",
+                "As a direct consequence, this escalated into... forcing...",
+                "Ultimately, these connected stages reshaped the wider situation because..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "As a direct consequence",
+                "This triggered",
+                "Which in turn forced",
+                "Escalating into"
+              ],
+              "vocab_bank": [
+                "Stamford Bridge",
+                "Housecarls",
+                "The fyrd",
+                "Shieldwall",
+                "Cavalry",
+                "Archers",
+                "Feigned retreat",
+                "Motte-and-bailey"
+              ]
             }
-          },
-          "mark_scheme": "Level 1 (1–2m): Basic chronological description. Level 2 (3–4m cap): Descriptive sequence or one cause/change without wider causal links. Level 3 (5–6m): Analytical account showing connected causation across multiple stages. Level 4 (7–8m): Coherent, complex sequence evaluating cause, consequence, and long-term impact.",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "scaffolding": {
-            "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "1",
-                "name": "Opening Cause / Stage 1 (AO1 + AO2)",
-                "prompt": "Explain how the crisis or development began using precise names, dates, and events."
-              },
-              {
-                "letter": "2",
-                "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
-                "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
-              }
-            ],
-            "sentence_starters": [
-              "This development began when... which created immediate pressure because...",
-              "As a direct consequence, this escalated into... forcing...",
-              "Ultimately, these connected stages reshaped the wider situation because..."
-            ],
-            "connectives_label": "Causal Connectives",
-            "connectives_bank": [
-              "As a direct consequence",
-              "This triggered",
-              "Which in turn forced",
-              "Escalating into"
-            ],
-            "vocab_bank": [
-              "Stamford Bridge",
-              "Housecarls",
-              "The fyrd",
-              "Shieldwall",
-              "Cavalry",
-              "Archers",
-              "Feigned retreat",
-              "Motte-and-bailey"
-            ]
           }
-        }
-      ],
+        ]
+      },
       "teacher_notes": {
         "primer": "Compare Anglo-Saxon and Norman tactics and military innovations across the Battles of Stamford Bridge and Hastings, including cavalry, archers, housecarls, and castles. Spec Anchor (KT 1.2): 1.2 Military aspects: Battle of Stamford Bridge and Battle of Hastings (1066); Anglo-Saxon and Norman tactics and military innovations, including cavalry, archers, housecarls, and castles.",
         "misconceptions": [
@@ -3923,247 +3933,252 @@ const unitData = {
           "explanation": "By 1075 English levies and Norman clergy actively defended William's throne against rebellious great earls."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "aqa_norman_england_l03_q1",
-          "type": "aqa_interpretation_8",
-          "typeLabel": "AQA Paper 2B • Q1 Convincing Interpretation (8 Marks)",
-          "marks": 8,
-          "spag": 0,
-          "source_extract": {
-            "label": "Interpretation A",
-            "author": "Adapted from a twentieth-century history of medieval warfare (2019)",
-            "text": "William I kept control of England solely through merciless terror and scorched-earth violence. Rather than negotiating or winning local backing, he smashed every rebellion with the same ruthless brutality used during the Harrying of the North."
-          },
-          "question": "How convincing is Interpretation A about how King William I maintained control between 1067 and 1075? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
-          "prompt": "Evaluate how far Interpretation A is convincing using your OWN contextual knowledge ONLY—test both accurate claims AND exaggeration or omissions. Strictly ZERO author/date provenance!",
-          "examiner_tip": "AQA Paper 2B Q1 awards zero marks for author bias or provenance, and simply paraphrasing claims without detailed contextual testing is capped at Level 2 (max 4/8). Quote specific claims inside Interpretation A and test them against c1066–c1100 facts.",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "model": "<p>Interpretation A is convincing about William’s savage response to northern rebellion. After 1069 rebels backed Edgar Ætheling and King Sweyn’s two hundred Danish ships to storm York’s wooden castles, William unleashed the winter 1069–70 Harrying of the North. Burning barns, smashing iron ploughs, and slaughtering cattle starved up to a hundred thousand people and left Yorkshire marked “waste” in Domesday Book.</p><p>However, claiming William used “solely” scorched-earth terror without negotiation or local backing is unconvincing. After an eighteen-day siege at Exeter in 1068, William gave the city generous surrender terms. He also bought off Danish fleets with silver, built five hundred motte-and-bailey castles across England, and used loyal English fyrd troops under Archbishop Lanfranc to defeat Exeter and the 1075 Revolt of the Earls.</p>",
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>Interpretation A says William only kept control through terror like the Harrying of the North. That happened in 1069 when his men burned Yorkshire crops and farms so many people starved, though he also built motte-and-bailey castles and gave Exeter generous terms in 1068.</p>",
-              "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2B (8145/2B/A) Exam Practice",
+        "tariff": "8m + 8m + 8m",
+        "paper_code": "8145/2B/A",
+        "questions": [
+          {
+            "id": "aqa_norman_england_l03_q1",
+            "type": "aqa_interpretation_8",
+            "typeLabel": "AQA Paper 2B • Q1 Convincing Interpretation (8 Marks)",
+            "marks": 8,
+            "spag": 0,
+            "source_extract": {
+              "label": "Interpretation A",
+              "author": "Adapted from a twentieth-century history of medieval warfare (2019)",
+              "text": "William I kept control of England solely through merciless terror and scorched-earth violence. Rather than negotiating or winning local backing, he smashed every rebellion with the same ruthless brutality used during the Harrying of the North."
             },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Interpretation A is convincing about the 1069–70 Harrying of the North, when William burned Yorkshire barns, smashed iron ploughs, and slaughtered cattle so up to a hundred thousand starved and land stayed marked “waste” for decades.</p><p>However, saying he never negotiated or won local backing is unconvincing because William gave Exeter generous surrender terms in 1068, paid silver bribes to make Danish fleets leave, built five hundred motte-and-bailey castles, and used English fyrd troops against Exeter and the 1075 earls.</p>",
-              "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
+            "question": "How convincing is Interpretation A about how King William I maintained control between 1067 and 1075? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+            "prompt": "Evaluate how far Interpretation A is convincing using your OWN contextual knowledge ONLY—test both accurate claims AND exaggeration or omissions. Strictly ZERO author/date provenance!",
+            "examiner_tip": "AQA Paper 2B Q1 awards zero marks for author bias or provenance, and simply paraphrasing claims without detailed contextual testing is capped at Level 2 (max 4/8). Quote specific claims inside Interpretation A and test them against c1066–c1100 facts.",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "model": "<p>Interpretation A is convincing about William’s savage response to northern rebellion. After 1069 rebels backed Edgar Ætheling and King Sweyn’s two hundred Danish ships to storm York’s wooden castles, William unleashed the winter 1069–70 Harrying of the North. Burning barns, smashing iron ploughs, and slaughtering cattle starved up to a hundred thousand people and left Yorkshire marked “waste” in Domesday Book.</p><p>However, claiming William used “solely” scorched-earth terror without negotiation or local backing is unconvincing. After an eighteen-day siege at Exeter in 1068, William gave the city generous surrender terms. He also bought off Danish fleets with silver, built five hundred motte-and-bailey castles across England, and used loyal English fyrd troops under Archbishop Lanfranc to defeat Exeter and the 1075 Revolt of the Earls.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic",
+                "score": "2 / 8 marks",
+                "level": "Level 1 (Simple Assertion)",
+                "badge": "Grade 2–3",
+                "text": "<p>Interpretation A says William only kept control through terror like the Harrying of the North. That happened in 1069 when his men burned Yorkshire crops and farms so many people starved, though he also built motte-and-bailey castles and gave Exeter generous terms in 1068.</p>",
+                "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
+              },
+              "tier_5m": {
+                "title": "5/8 Developing",
+                "score": "5 / 8 marks",
+                "level": "Level 2–3 (Developed Explanation)",
+                "badge": "Grade 5–6",
+                "text": "<p>Interpretation A is convincing about the 1069–70 Harrying of the North, when William burned Yorkshire barns, smashed iron ploughs, and slaughtered cattle so up to a hundred thousand starved and land stayed marked “waste” for decades.</p><p>However, saying he never negotiated or won local backing is unconvincing because William gave Exeter generous surrender terms in 1068, paid silver bribes to make Danish fleets leave, built five hundred motte-and-bailey castles, and used English fyrd troops against Exeter and the 1075 earls.</p>",
+                "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 ★",
+                "score": "8 / 8 marks",
+                "level": "Level 4 (Convincing / Sustained Analysis)",
+                "badge": "AQA 2B Benchmark",
+                "text": "<p>Interpretation A is convincing about William’s savage response to northern rebellion. After 1069 rebels backed Edgar Ætheling and King Sweyn’s two hundred Danish ships to storm York’s wooden castles, William unleashed the winter 1069–70 Harrying of the North. Burning barns, smashing iron ploughs, and slaughtering cattle starved up to a hundred thousand people and left Yorkshire marked “waste” in Domesday Book.</p><p>However, claiming William used “solely” scorched-earth terror without negotiation or local backing is unconvincing. After an eighteen-day siege at Exeter in 1068, William gave the city generous surrender terms. He also bought off Danish fleets with silver, built five hundred motte-and-bailey castles across England, and used loyal English fyrd troops under Archbishop Lanfranc to defeat Exeter and the 1075 Revolt of the Earls.</p>",
+                "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
+              }
             },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Convincing / Sustained Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Interpretation A is convincing about William’s savage response to northern rebellion. After 1069 rebels backed Edgar Ætheling and King Sweyn’s two hundred Danish ships to storm York’s wooden castles, William unleashed the winter 1069–70 Harrying of the North. Burning barns, smashing iron ploughs, and slaughtering cattle starved up to a hundred thousand people and left Yorkshire marked “waste” in Domesday Book.</p><p>However, claiming William used “solely” scorched-earth terror without negotiation or local backing is unconvincing. After an eighteen-day siege at Exeter in 1068, William gave the city generous surrender terms. He also bought off Danish fleets with silver, built five hundred motte-and-bailey castles across England, and used loyal English fyrd troops under Archbishop Lanfranc to defeat Exeter and the 1075 Revolt of the Earls.</p>",
-              "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
+            "mark_scheme": "Level 1 (1–2m): Simple agreement/disagreement or basic fact check. Level 2 (3–4m cap): Paraphrases or explains one point using basic own knowledge. Level 3 (5–6m): Weighs both convincing strengths and limits/exaggerations. Level 4 (7–8m): Complex, sustained evaluation judging overall convincingness purely via contextual knowledge.",
+            "scaffolding": {
+              "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "C1",
+                  "name": "Test Convincing Claims (AO4)",
+                  "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
+                },
+                {
+                  "letter": "C2",
+                  "name": "Test Limits & Verdict (AO4)",
+                  "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
+                "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
+                "Overall, Interpretation A is partially/largely convincing because..."
+              ],
+              "connectives_label": "Evaluation Connectives",
+              "connectives_bank": [
+                "Tested against own knowledge",
+                "This is supported by",
+                "However, it exaggerates",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Harrying of the North",
+                "Marcher earldoms",
+                "Exeter",
+                "Edwin and Morcar",
+                "Hereward the Wake",
+                "Ely",
+                "Revolt of the Earls",
+                "Earl Waltheof"
+              ]
             }
           },
-          "mark_scheme": "Level 1 (1–2m): Simple agreement/disagreement or basic fact check. Level 2 (3–4m cap): Paraphrases or explains one point using basic own knowledge. Level 3 (5–6m): Weighs both convincing strengths and limits/exaggerations. Level 4 (7–8m): Complex, sustained evaluation judging overall convincingness purely via contextual knowledge.",
-          "scaffolding": {
-            "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "C1",
-                "name": "Test Convincing Claims (AO4)",
-                "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
+          {
+            "id": "aqa_norman_england_l03_q2",
+            "type": "aqa_importance_8",
+            "typeLabel": "AQA Paper 2B • Q2 Explain Importance (8 Marks)",
+            "marks": 8,
+            "spag": 0,
+            "question": "Explain what was important about the Harrying of the North (1069–70) for Norman control of England. [8 marks]",
+            "prompt": "Write two sharp PEEL paragraphs explaining two distinct reasons WHY the person, reform, or event mattered—tracing immediate effects AND wider Norman consequences.",
+            "examiner_tip": "Pure narrative description of what happened without explaining importance or consequences is capped at Level 2 (max 4/8). Open paragraphs with \"First, X was important because...\" and connect directly to royal control, feudal land, law, or Church authority.",
+            "model": "<p>The Harrying of the North was vitally important first because it permanently broke northern military resistance and blocked future foreign invasions. Throughout 1069, northern rebels around Edgar Ætheling had killed Earl Robert Cumin at Durham and teamed up with two hundred Danish ships and Scottish allies to destroy York’s castles. By paying the Danes to leave and systematically burning barns, smashing iron ploughs, and slaughtering cattle from Yorkshire to Durham over winter 1069–70, William left rebels and invading fleets with no food or supplies to survive a northern campaign.</p><p>Second, the devastation reshaped northern society and crushed wider English defiance. Chroniclers claimed up to a hundred thousand starved, with families eating dogs or selling themselves into slavery, while Domesday Book still recorded Yorkshire as “waste” decades later. Although Hereward briefly held Ely until 1071, the north never threatened Norman kingship again.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic",
+                "score": "2 / 8 marks",
+                "level": "Level 1 (Simple Assertion)",
+                "badge": "Grade 2–3",
+                "text": "<p>The Harrying of the North was important because King William burned farms, barns, ploughs, and cattle from Yorkshire to Durham in winter 1069 and 1070. Up to a hundred thousand people starved to death and land remained waste, stopping northern rebels from fighting William again.</p>",
+                "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
               },
-              {
-                "letter": "C2",
-                "name": "Test Limits & Verdict (AO4)",
-                "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
+              "tier_5m": {
+                "title": "5/8 Developing",
+                "score": "5 / 8 marks",
+                "level": "Level 2–3 (Developed Explanation)",
+                "badge": "Grade 5–6",
+                "text": "<p>The Harrying of the North was important militarily because northern rebels around Edgar Ætheling had stormed York’s castles with Scottish allies and Danish ships in 1069. When William burned barns, smashed ploughs, and killed cattle across Yorkshire, he stopped future Scottish or Danish armies from finding food to invade through the north.</p><p>It was also important politically because the terrible starvation terrified other districts. Chroniclers claimed up to a hundred thousand died and Yorkshire stayed “waste” for decades, helping prevent another northern rising after 1070.</p>",
+                "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 ★",
+                "score": "8 / 8 marks",
+                "level": "Level 4 (Convincing / Sustained Analysis)",
+                "badge": "AQA 2B Benchmark",
+                "text": "<p>The Harrying of the North was vitally important first because it permanently broke northern military resistance and blocked future foreign invasions. Throughout 1069, northern rebels around Edgar Ætheling had killed Earl Robert Cumin at Durham and teamed up with two hundred Danish ships and Scottish allies to destroy York’s castles. By paying the Danes to leave and systematically burning barns, smashing iron ploughs, and slaughtering cattle from Yorkshire to Durham over winter 1069–70, William left rebels and invading fleets with no food or supplies to survive a northern campaign.</p><p>Second, the devastation reshaped northern society and crushed wider English defiance. Chroniclers claimed up to a hundred thousand starved, with families eating dogs or selling themselves into slavery, while Domesday Book still recorded Yorkshire as “waste” decades later. Although Hereward briefly held Ely until 1071, the north never threatened Norman kingship again.</p>",
+                "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
               }
-            ],
-            "sentence_starters": [
-              "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
-              "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
-              "Overall, Interpretation A is partially/largely convincing because..."
-            ],
-            "connectives_label": "Evaluation Connectives",
-            "connectives_bank": [
-              "Tested against own knowledge",
-              "This is supported by",
-              "However, it exaggerates",
-              "Overall"
-            ],
-            "vocab_bank": [
-              "Harrying of the North",
-              "Marcher earldoms",
-              "Exeter",
-              "Edwin and Morcar",
-              "Hereward the Wake",
-              "Ely",
-              "Revolt of the Earls",
-              "Earl Waltheof"
-            ]
-          }
-        },
-        {
-          "id": "aqa_norman_england_l03_q2",
-          "type": "aqa_importance_8",
-          "typeLabel": "AQA Paper 2B • Q2 Explain Importance (8 Marks)",
-          "marks": 8,
-          "spag": 0,
-          "question": "Explain what was important about the Harrying of the North (1069–70) for Norman control of England. [8 marks]",
-          "prompt": "Write two sharp PEEL paragraphs explaining two distinct reasons WHY the person, reform, or event mattered—tracing immediate effects AND wider Norman consequences.",
-          "examiner_tip": "Pure narrative description of what happened without explaining importance or consequences is capped at Level 2 (max 4/8). Open paragraphs with \"First, X was important because...\" and connect directly to royal control, feudal land, law, or Church authority.",
-          "model": "<p>The Harrying of the North was vitally important first because it permanently broke northern military resistance and blocked future foreign invasions. Throughout 1069, northern rebels around Edgar Ætheling had killed Earl Robert Cumin at Durham and teamed up with two hundred Danish ships and Scottish allies to destroy York’s castles. By paying the Danes to leave and systematically burning barns, smashing iron ploughs, and slaughtering cattle from Yorkshire to Durham over winter 1069–70, William left rebels and invading fleets with no food or supplies to survive a northern campaign.</p><p>Second, the devastation reshaped northern society and crushed wider English defiance. Chroniclers claimed up to a hundred thousand starved, with families eating dogs or selling themselves into slavery, while Domesday Book still recorded Yorkshire as “waste” decades later. Although Hereward briefly held Ely until 1071, the north never threatened Norman kingship again.</p>",
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>The Harrying of the North was important because King William burned farms, barns, ploughs, and cattle from Yorkshire to Durham in winter 1069 and 1070. Up to a hundred thousand people starved to death and land remained waste, stopping northern rebels from fighting William again.</p>",
-              "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>The Harrying of the North was important militarily because northern rebels around Edgar Ætheling had stormed York’s castles with Scottish allies and Danish ships in 1069. When William burned barns, smashed ploughs, and killed cattle across Yorkshire, he stopped future Scottish or Danish armies from finding food to invade through the north.</p><p>It was also important politically because the terrible starvation terrified other districts. Chroniclers claimed up to a hundred thousand died and Yorkshire stayed “waste” for decades, helping prevent another northern rising after 1070.</p>",
-              "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Convincing / Sustained Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>The Harrying of the North was vitally important first because it permanently broke northern military resistance and blocked future foreign invasions. Throughout 1069, northern rebels around Edgar Ætheling had killed Earl Robert Cumin at Durham and teamed up with two hundred Danish ships and Scottish allies to destroy York’s castles. By paying the Danes to leave and systematically burning barns, smashing iron ploughs, and slaughtering cattle from Yorkshire to Durham over winter 1069–70, William left rebels and invading fleets with no food or supplies to survive a northern campaign.</p><p>Second, the devastation reshaped northern society and crushed wider English defiance. Chroniclers claimed up to a hundred thousand starved, with families eating dogs or selling themselves into slavery, while Domesday Book still recorded Yorkshire as “waste” decades later. Although Hereward briefly held Ely until 1071, the north never threatened Norman kingship again.</p>",
-              "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
+            "mark_scheme": "Level 1 (1–2m): Simple descriptive facts. Level 2 (3–4m cap): Descriptive story or explains one basic reason for importance. Level 3 (5–6m): Explains two developed reasons with precise Norman details. Level 4 (7–8m): Analyses immediate and broader structural importance across Norman England.",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "First Consequence (AO1 + AO2)",
+                  "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
+                },
+                {
+                  "letter": "2",
+                  "name": "Second Consequence & Wider Context",
+                  "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, this was important because it immediately changed...",
+                "Second, it had wider consequences across the reign because...",
+                "Taken together, its overall importance lay in how it..."
+              ],
+              "connectives_label": "Consequence Connectives",
+              "connectives_bank": [
+                "This mattered because",
+                "As a direct result",
+                "More widely",
+                "Consequently"
+              ],
+              "vocab_bank": [
+                "Harrying of the North",
+                "Marcher earldoms",
+                "Exeter",
+                "Edwin and Morcar",
+                "Hereward the Wake",
+                "Ely",
+                "Revolt of the Earls",
+                "Earl Waltheof"
+              ]
             }
           },
-          "mark_scheme": "Level 1 (1–2m): Simple descriptive facts. Level 2 (3–4m cap): Descriptive story or explains one basic reason for importance. Level 3 (5–6m): Explains two developed reasons with precise Norman details. Level 4 (7–8m): Analyses immediate and broader structural importance across Norman England.",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "scaffolding": {
-            "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "1",
-                "name": "First Consequence (AO1 + AO2)",
-                "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
+          {
+            "id": "aqa_norman_england_l03_q3",
+            "type": "aqa_account_8",
+            "typeLabel": "AQA Paper 2B • Q3 Analytical Account (8 Marks)",
+            "marks": 8,
+            "spag": 0,
+            "question": "Write an account of the ways in which King William dealt with English and Norman rebellions between 1067 and 1075. [8 marks]",
+            "prompt": "Build an analytical sequence showing HOW events developed over time—linking triggers, turning points, and wider political/social outcomes.",
+            "examiner_tip": "A chronological list or descriptive story without explaining causal links between stages is capped at Level 2 (max 4/8). Use explicit connectives (\"This crisis forced...\", \"As a direct consequence...\") across steps.",
+            "model": "<p>Between 1067 and 1068, William met early resistance sparked by Danegeld taxes and Bishop Odo’s land grabs with rapid marches, mercy, and castles. After Eadric the Wild raided Hereford and Gytha held Exeter, William marched with English fyrd troops, undermined Exeter’s walls over eighteen days, and granted generous terms. Building castles at Warwick and Nottingham then swiftly forced Edwin and Morcar to yield.</p><p>However, when Edgar Ætheling and two hundred Danish ships stormed York in 1069, William escalated to total force. He bribed the Danes with silver, rebuilt York’s mottes, and starved Yorkshire in the 1069–70 Harrying before building a two-mile wooden bridge and using monks’ secret paths to crush Hereward at Ely in 1071. By 1075, castles and loyal fyrd forces let regent Lanfranc defeat the Revolt of the Earls, culminating in Waltheof’s 1076 execution.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic",
+                "score": "2 / 8 marks",
+                "level": "Level 1 (Simple Assertion)",
+                "badge": "Grade 2–3",
+                "text": "<p>First, William besieged Exeter in 1068 and built castles at Warwick and Nottingham. In 1069 he paid the Danes silver and burned Yorkshire during the Harrying of the North. In 1071 he defeated Hereward at Ely, and in 1075 Lanfranc stopped three rebellious earls.</p>",
+                "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
               },
-              {
-                "letter": "2",
-                "name": "Second Consequence & Wider Context",
-                "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
+              "tier_5m": {
+                "title": "5/8 Developing",
+                "score": "5 / 8 marks",
+                "level": "Level 2–3 (Developed Explanation)",
+                "badge": "Grade 5–6",
+                "text": "<p>In 1068 William ended Gytha’s rising by besieging Exeter for eighteen days and granting generous terms, then built castles at Warwick and Nottingham to make Edwin and Morcar surrender after they rebelled over broken marriage promises.</p><p>When northern rebels joined Danish ships at York in 1069, William paid the Danes silver to leave and carried out the Harrying of the North. Later, in 1071, he built a two-mile bridge over the Fens to beat Hereward at Ely, and in 1075 Lanfranc used English fyrd troops to stop the Revolt of the Earls.</p>",
+                "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 ★",
+                "score": "8 / 8 marks",
+                "level": "Level 4 (Convincing / Sustained Analysis)",
+                "badge": "AQA 2B Benchmark",
+                "text": "<p>Between 1067 and 1068, William met early resistance sparked by Danegeld taxes and Bishop Odo’s land grabs with rapid marches, mercy, and castles. After Eadric the Wild raided Hereford and Gytha held Exeter, William marched with English fyrd troops, undermined Exeter’s walls over eighteen days, and granted generous terms. Building castles at Warwick and Nottingham then swiftly forced Edwin and Morcar to yield.</p><p>However, when Edgar Ætheling and two hundred Danish ships stormed York in 1069, William escalated to total force. He bribed the Danes with silver, rebuilt York’s mottes, and starved Yorkshire in the 1069–70 Harrying before building a two-mile wooden bridge and using monks’ secret paths to crush Hereward at Ely in 1071. By 1075, castles and loyal fyrd forces let regent Lanfranc defeat the Revolt of the Earls, culminating in Waltheof’s 1076 execution.</p>",
+                "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
               }
-            ],
-            "sentence_starters": [
-              "First, this was important because it immediately changed...",
-              "Second, it had wider consequences across the reign because...",
-              "Taken together, its overall importance lay in how it..."
-            ],
-            "connectives_label": "Consequence Connectives",
-            "connectives_bank": [
-              "This mattered because",
-              "As a direct result",
-              "More widely",
-              "Consequently"
-            ],
-            "vocab_bank": [
-              "Harrying of the North",
-              "Marcher earldoms",
-              "Exeter",
-              "Edwin and Morcar",
-              "Hereward the Wake",
-              "Ely",
-              "Revolt of the Earls",
-              "Earl Waltheof"
-            ]
-          }
-        },
-        {
-          "id": "aqa_norman_england_l03_q3",
-          "type": "aqa_account_8",
-          "typeLabel": "AQA Paper 2B • Q3 Analytical Account (8 Marks)",
-          "marks": 8,
-          "spag": 0,
-          "question": "Write an account of the ways in which King William dealt with English and Norman rebellions between 1067 and 1075. [8 marks]",
-          "prompt": "Build an analytical sequence showing HOW events developed over time—linking triggers, turning points, and wider political/social outcomes.",
-          "examiner_tip": "A chronological list or descriptive story without explaining causal links between stages is capped at Level 2 (max 4/8). Use explicit connectives (\"This crisis forced...\", \"As a direct consequence...\") across steps.",
-          "model": "<p>Between 1067 and 1068, William met early resistance sparked by Danegeld taxes and Bishop Odo’s land grabs with rapid marches, mercy, and castles. After Eadric the Wild raided Hereford and Gytha held Exeter, William marched with English fyrd troops, undermined Exeter’s walls over eighteen days, and granted generous terms. Building castles at Warwick and Nottingham then swiftly forced Edwin and Morcar to yield.</p><p>However, when Edgar Ætheling and two hundred Danish ships stormed York in 1069, William escalated to total force. He bribed the Danes with silver, rebuilt York’s mottes, and starved Yorkshire in the 1069–70 Harrying before building a two-mile wooden bridge and using monks’ secret paths to crush Hereward at Ely in 1071. By 1075, castles and loyal fyrd forces let regent Lanfranc defeat the Revolt of the Earls, culminating in Waltheof’s 1076 execution.</p>",
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>First, William besieged Exeter in 1068 and built castles at Warwick and Nottingham. In 1069 he paid the Danes silver and burned Yorkshire during the Harrying of the North. In 1071 he defeated Hereward at Ely, and in 1075 Lanfranc stopped three rebellious earls.</p>",
-              "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>In 1068 William ended Gytha’s rising by besieging Exeter for eighteen days and granting generous terms, then built castles at Warwick and Nottingham to make Edwin and Morcar surrender after they rebelled over broken marriage promises.</p><p>When northern rebels joined Danish ships at York in 1069, William paid the Danes silver to leave and carried out the Harrying of the North. Later, in 1071, he built a two-mile bridge over the Fens to beat Hereward at Ely, and in 1075 Lanfranc used English fyrd troops to stop the Revolt of the Earls.</p>",
-              "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Convincing / Sustained Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Between 1067 and 1068, William met early resistance sparked by Danegeld taxes and Bishop Odo’s land grabs with rapid marches, mercy, and castles. After Eadric the Wild raided Hereford and Gytha held Exeter, William marched with English fyrd troops, undermined Exeter’s walls over eighteen days, and granted generous terms. Building castles at Warwick and Nottingham then swiftly forced Edwin and Morcar to yield.</p><p>However, when Edgar Ætheling and two hundred Danish ships stormed York in 1069, William escalated to total force. He bribed the Danes with silver, rebuilt York’s mottes, and starved Yorkshire in the 1069–70 Harrying before building a two-mile wooden bridge and using monks’ secret paths to crush Hereward at Ely in 1071. By 1075, castles and loyal fyrd forces let regent Lanfranc defeat the Revolt of the Earls, culminating in Waltheof’s 1076 execution.</p>",
-              "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
+            "mark_scheme": "Level 1 (1–2m): Basic chronological description. Level 2 (3–4m cap): Descriptive sequence or one cause/change without wider causal links. Level 3 (5–6m): Analytical account showing connected causation across multiple stages. Level 4 (7–8m): Coherent, complex sequence evaluating cause, consequence, and long-term impact.",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Lesson 3 (p. 7)",
+            "scaffolding": {
+              "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Opening Cause / Stage 1 (AO1 + AO2)",
+                  "prompt": "Explain how the crisis or development began using precise names, dates, and events."
+                },
+                {
+                  "letter": "2",
+                  "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
+                  "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "This development began when... which created immediate pressure because...",
+                "As a direct consequence, this escalated into... forcing...",
+                "Ultimately, these connected stages reshaped the wider situation because..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "As a direct consequence",
+                "This triggered",
+                "Which in turn forced",
+                "Escalating into"
+              ],
+              "vocab_bank": [
+                "Harrying of the North",
+                "Marcher earldoms",
+                "Exeter",
+                "Edwin and Morcar",
+                "Hereward the Wake",
+                "Ely",
+                "Revolt of the Earls",
+                "Earl Waltheof"
+              ]
             }
-          },
-          "mark_scheme": "Level 1 (1–2m): Basic chronological description. Level 2 (3–4m cap): Descriptive sequence or one cause/change without wider causal links. Level 3 (5–6m): Analytical account showing connected causation across multiple stages. Level 4 (7–8m): Coherent, complex sequence evaluating cause, consequence, and long-term impact.",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Workbook • Lesson 3 (p. 7)",
-          "scaffolding": {
-            "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "1",
-                "name": "Opening Cause / Stage 1 (AO1 + AO2)",
-                "prompt": "Explain how the crisis or development began using precise names, dates, and events."
-              },
-              {
-                "letter": "2",
-                "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
-                "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
-              }
-            ],
-            "sentence_starters": [
-              "This development began when... which created immediate pressure because...",
-              "As a direct consequence, this escalated into... forcing...",
-              "Ultimately, these connected stages reshaped the wider situation because..."
-            ],
-            "connectives_label": "Causal Connectives",
-            "connectives_bank": [
-              "As a direct consequence",
-              "This triggered",
-              "Which in turn forced",
-              "Escalating into"
-            ],
-            "vocab_bank": [
-              "Harrying of the North",
-              "Marcher earldoms",
-              "Exeter",
-              "Edwin and Morcar",
-              "Hereward the Wake",
-              "Ely",
-              "Revolt of the Earls",
-              "Earl Waltheof"
-            ]
           }
-        }
-      ],
+        ]
+      },
       "teacher_notes": {
         "primer": "Explain how William I crushed the 1067–1075 revolts using motte-and-bailey castles, Marcher earldoms, and the Harrying of the North. Spec Anchor (KT 1.3): 1.3 Establishing and maintaining control: the Harrying of the North and the building of motte-and-bailey castles; revolts, 1067–1075 (Exeter, Edwin and Morcar, Edgar Ætheling, Hereward the Wake at Ely, and the Revolt of the Earls).",
         "misconceptions": [
@@ -5264,247 +5279,252 @@ const unitData = {
           "explanation": "Rufus’s death let younger brother Henry I seize Winchester’s treasury immediately."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "aqa_norman_england_l04_q1",
-          "type": "aqa_interpretation_8",
-          "typeLabel": "AQA Paper 2B • Q1 Convincing Interpretation (8 Marks)",
-          "marks": 8,
-          "spag": 0,
-          "source_extract": {
-            "label": "Interpretation A",
-            "author": "Adapted from a modern biographical essay on Norman kingship (2020)",
-            "text": "William II Rufus was an utter failure as a king whose brutal greed ruined royal authority after 1087. Unpopular with both barons and ordinary Englishmen, he lost control of his borders and relied solely on bullying the Church to survive."
-          },
-          "question": "How convincing is Interpretation A about William II Rufus’s rule in England (1087–c1100)? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
-          "prompt": "Evaluate how far Interpretation A is convincing using your OWN contextual knowledge ONLY—test both accurate claims AND exaggeration or omissions. Strictly ZERO author/date provenance!",
-          "examiner_tip": "AQA Paper 2B Q1 awards zero marks for author bias or provenance, and simply paraphrasing claims without detailed contextual testing is capped at Level 2 (max 4/8). Quote specific claims inside Interpretation A and test them against c1066–c1100 facts.",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Workbook • Lesson 4 (p. 9)",
-          "model": "<p>Interpretation A is convincing about the bitter anger provoked by William II Rufus’s greed. Once safe after 1088, Rufus broke his promises of lower taxes and better laws. Alongside hated minister Ranulf Flambard, he squeezed heirs with huge feudal reliefs, imposed heavy Danegeld, and left bishoprics empty to pocket Church rents, leading monks to rejoice when an arrow killed him in the New Forest in August 1100.</p><p>However, calling Rufus an “utter failure” who lost his borders and survived solely by bullying the Church is unconvincing. In 1088, Rufus rallied thousands of native English fyrd troops to starve Bishop Odo out of Pevensey and Rochester castles. Far from losing border control, Rufus forced Scottish King Malcolm III into submission, built Carlisle castle on the northern frontier, and raised ten thousand marks in 1096 to hold Normandy.</p>",
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>Interpretation A says Rufus was hated for his greed and failed as king. He really did tax people heavily and leave bishoprics empty with Ranulf Flambard, which monks hated, though he did beat Bishop Odo in 1088 and forced Scotland’s king to submit.</p>",
-              "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2B (8145/2B/A) Exam Practice",
+        "tariff": "8m + 8m + 8m",
+        "paper_code": "8145/2B/A",
+        "questions": [
+          {
+            "id": "aqa_norman_england_l04_q1",
+            "type": "aqa_interpretation_8",
+            "typeLabel": "AQA Paper 2B • Q1 Convincing Interpretation (8 Marks)",
+            "marks": 8,
+            "spag": 0,
+            "source_extract": {
+              "label": "Interpretation A",
+              "author": "Adapted from a modern biographical essay on Norman kingship (2020)",
+              "text": "William II Rufus was an utter failure as a king whose brutal greed ruined royal authority after 1087. Unpopular with both barons and ordinary Englishmen, he lost control of his borders and relied solely on bullying the Church to survive."
             },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Interpretation A is convincing about Rufus’s unpopularity and greed. With Ranulf Flambard’s help, he broke his 1088 vows of lower taxes, raised heavy Danegeld, squeezed heirs for huge feudal reliefs, and kept bishoprics vacant to pocket Church rents.</p><p>However, saying he was an “utter failure” who lost border control is unconvincing because Rufus defeated Bishop Odo’s 1088 rebellion with English fyrd soldiers, forced Scottish King Malcolm III to submit, built Carlisle castle, and paid for Normandy in 1096.</p>",
-              "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
+            "question": "How convincing is Interpretation A about William II Rufus’s rule in England (1087–c1100)? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+            "prompt": "Evaluate how far Interpretation A is convincing using your OWN contextual knowledge ONLY—test both accurate claims AND exaggeration or omissions. Strictly ZERO author/date provenance!",
+            "examiner_tip": "AQA Paper 2B Q1 awards zero marks for author bias or provenance, and simply paraphrasing claims without detailed contextual testing is capped at Level 2 (max 4/8). Quote specific claims inside Interpretation A and test them against c1066–c1100 facts.",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Lesson 4 (p. 9)",
+            "model": "<p>Interpretation A is convincing about the bitter anger provoked by William II Rufus’s greed. Once safe after 1088, Rufus broke his promises of lower taxes and better laws. Alongside hated minister Ranulf Flambard, he squeezed heirs with huge feudal reliefs, imposed heavy Danegeld, and left bishoprics empty to pocket Church rents, leading monks to rejoice when an arrow killed him in the New Forest in August 1100.</p><p>However, calling Rufus an “utter failure” who lost his borders and survived solely by bullying the Church is unconvincing. In 1088, Rufus rallied thousands of native English fyrd troops to starve Bishop Odo out of Pevensey and Rochester castles. Far from losing border control, Rufus forced Scottish King Malcolm III into submission, built Carlisle castle on the northern frontier, and raised ten thousand marks in 1096 to hold Normandy.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic",
+                "score": "2 / 8 marks",
+                "level": "Level 1 (Simple Assertion)",
+                "badge": "Grade 2–3",
+                "text": "<p>Interpretation A says Rufus was hated for his greed and failed as king. He really did tax people heavily and leave bishoprics empty with Ranulf Flambard, which monks hated, though he did beat Bishop Odo in 1088 and forced Scotland’s king to submit.</p>",
+                "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
+              },
+              "tier_5m": {
+                "title": "5/8 Developing",
+                "score": "5 / 8 marks",
+                "level": "Level 2–3 (Developed Explanation)",
+                "badge": "Grade 5–6",
+                "text": "<p>Interpretation A is convincing about Rufus’s unpopularity and greed. With Ranulf Flambard’s help, he broke his 1088 vows of lower taxes, raised heavy Danegeld, squeezed heirs for huge feudal reliefs, and kept bishoprics vacant to pocket Church rents.</p><p>However, saying he was an “utter failure” who lost border control is unconvincing because Rufus defeated Bishop Odo’s 1088 rebellion with English fyrd soldiers, forced Scottish King Malcolm III to submit, built Carlisle castle, and paid for Normandy in 1096.</p>",
+                "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 ★",
+                "score": "8 / 8 marks",
+                "level": "Level 4 (Convincing / Sustained Analysis)",
+                "badge": "AQA 2B Benchmark",
+                "text": "<p>Interpretation A is convincing about the bitter anger provoked by William II Rufus’s greed. Once safe after 1088, Rufus broke his promises of lower taxes and better laws. Alongside hated minister Ranulf Flambard, he squeezed heirs with huge feudal reliefs, imposed heavy Danegeld, and left bishoprics empty to pocket Church rents, leading monks to rejoice when an arrow killed him in the New Forest in August 1100.</p><p>However, calling Rufus an “utter failure” who lost his borders and survived solely by bullying the Church is unconvincing. In 1088, Rufus rallied thousands of native English fyrd troops to starve Bishop Odo out of Pevensey and Rochester castles. Far from losing border control, Rufus forced Scottish King Malcolm III into submission, built Carlisle castle on the northern frontier, and raised ten thousand marks in 1096 to hold Normandy.</p>",
+                "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
+              }
             },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Convincing / Sustained Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Interpretation A is convincing about the bitter anger provoked by William II Rufus’s greed. Once safe after 1088, Rufus broke his promises of lower taxes and better laws. Alongside hated minister Ranulf Flambard, he squeezed heirs with huge feudal reliefs, imposed heavy Danegeld, and left bishoprics empty to pocket Church rents, leading monks to rejoice when an arrow killed him in the New Forest in August 1100.</p><p>However, calling Rufus an “utter failure” who lost his borders and survived solely by bullying the Church is unconvincing. In 1088, Rufus rallied thousands of native English fyrd troops to starve Bishop Odo out of Pevensey and Rochester castles. Far from losing border control, Rufus forced Scottish King Malcolm III into submission, built Carlisle castle on the northern frontier, and raised ten thousand marks in 1096 to hold Normandy.</p>",
-              "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
+            "mark_scheme": "Level 1 (1–2m): Simple agreement/disagreement or basic fact check. Level 2 (3–4m cap): Paraphrases or explains one point using basic own knowledge. Level 3 (5–6m): Weighs both convincing strengths and limits/exaggerations. Level 4 (7–8m): Complex, sustained evaluation judging overall convincingness purely via contextual knowledge.",
+            "scaffolding": {
+              "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "C1",
+                  "name": "Test Convincing Claims (AO4)",
+                  "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
+                },
+                {
+                  "letter": "C2",
+                  "name": "Test Limits & Verdict (AO4)",
+                  "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
+                "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
+                "Overall, Interpretation A is partially/largely convincing because..."
+              ],
+              "connectives_label": "Evaluation Connectives",
+              "connectives_bank": [
+                "Tested against own knowledge",
+                "This is supported by",
+                "However, it exaggerates",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Royal writs",
+                "Royal treasury",
+                "Patronage",
+                "William II Rufus",
+                "Robert Curthose",
+                "Odo’s 1088 rebellion",
+                "Ranulf Flambard",
+                "New Forest"
+              ]
             }
           },
-          "mark_scheme": "Level 1 (1–2m): Simple agreement/disagreement or basic fact check. Level 2 (3–4m cap): Paraphrases or explains one point using basic own knowledge. Level 3 (5–6m): Weighs both convincing strengths and limits/exaggerations. Level 4 (7–8m): Complex, sustained evaluation judging overall convincingness purely via contextual knowledge.",
-          "scaffolding": {
-            "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "C1",
-                "name": "Test Convincing Claims (AO4)",
-                "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
+          {
+            "id": "aqa_norman_england_l04_q2",
+            "type": "aqa_importance_8",
+            "typeLabel": "AQA Paper 2B • Q2 Explain Importance (8 Marks)",
+            "marks": 8,
+            "spag": 0,
+            "question": "Explain what was important about Bishop Odo’s 1088 rebellion for William II Rufus’s authority. [8 marks]",
+            "prompt": "Write two sharp PEEL paragraphs explaining two distinct reasons WHY the person, reform, or event mattered—tracing immediate effects AND wider Norman consequences.",
+            "examiner_tip": "Pure narrative description of what happened without explaining importance or consequences is capped at Level 2 (max 4/8). Open paragraphs with \"First, X was important because...\" and connect directly to royal control, feudal land, law, or Church authority.",
+            "model": "<p>Bishop Odo’s 1088 rebellion was hugely important first because it directly tested William I’s 1087 divided inheritance. Because William I left Normandy to eldest son Robert Curthose and England to William II Rufus, cross-Channel barons including Odo, Robert of Mortain, and Roger of Montgomery rose across Kent, Sussex, and the Marches to reunite both realms under Robert. Defeating them at Pevensey and Rochester secured Rufus’s English crown and ended Odo’s power through banishment.</p><p>Second, the crisis shaped how Rufus governed afterward. Victory proved the value of Rufus rallying native English fyrd troops with promises of lower taxes and better laws while Robert failed to send ships. Yet once Odo fell and Rufus tried rebel Bishop William of St Calais in a royal court, Rufus dropped those vows and taxed England ruthlessly via Ranulf Flambard until 1100.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic",
+                "score": "2 / 8 marks",
+                "level": "Level 1 (Simple Assertion)",
+                "badge": "Grade 2–3",
+                "text": "<p>Odo’s 1088 rebellion was important because Bishop Odo and cross-Channel barons tried to make Robert Curthose king instead of William II Rufus. Rufus starved Odo out of Pevensey and Rochester castles with help from loyal English fyrd soldiers and banished Odo, securing his throne.</p>",
+                "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
               },
-              {
-                "letter": "C2",
-                "name": "Test Limits & Verdict (AO4)",
-                "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
+              "tier_5m": {
+                "title": "5/8 Developing",
+                "score": "5 / 8 marks",
+                "level": "Level 2–3 (Developed Explanation)",
+                "badge": "Grade 5–6",
+                "text": "<p>Bishop Odo’s 1088 rebellion was important because it challenged William I’s decision to split Normandy and England between Robert Curthose and William Rufus. Powerful cross-Channel barons like Robert of Mortain backed Odo to put pliable Robert on the English throne so they would not serve two masters.</p><p>Crushing the revolt was vital for Rufus’s authority because he promised lower taxes and hunting rights to win thousands of English fyrd troops. Starving Odo out of Pevensey and Rochester let Rufus banish his uncle and secure his rule.</p>",
+                "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 ★",
+                "score": "8 / 8 marks",
+                "level": "Level 4 (Convincing / Sustained Analysis)",
+                "badge": "AQA 2B Benchmark",
+                "text": "<p>Bishop Odo’s 1088 rebellion was hugely important first because it directly tested William I’s 1087 divided inheritance. Because William I left Normandy to eldest son Robert Curthose and England to William II Rufus, cross-Channel barons including Odo, Robert of Mortain, and Roger of Montgomery rose across Kent, Sussex, and the Marches to reunite both realms under Robert. Defeating them at Pevensey and Rochester secured Rufus’s English crown and ended Odo’s power through banishment.</p><p>Second, the crisis shaped how Rufus governed afterward. Victory proved the value of Rufus rallying native English fyrd troops with promises of lower taxes and better laws while Robert failed to send ships. Yet once Odo fell and Rufus tried rebel Bishop William of St Calais in a royal court, Rufus dropped those vows and taxed England ruthlessly via Ranulf Flambard until 1100.</p>",
+                "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
               }
-            ],
-            "sentence_starters": [
-              "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
-              "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
-              "Overall, Interpretation A is partially/largely convincing because..."
-            ],
-            "connectives_label": "Evaluation Connectives",
-            "connectives_bank": [
-              "Tested against own knowledge",
-              "This is supported by",
-              "However, it exaggerates",
-              "Overall"
-            ],
-            "vocab_bank": [
-              "Royal writs",
-              "Royal treasury",
-              "Patronage",
-              "William II Rufus",
-              "Robert Curthose",
-              "Odo’s 1088 rebellion",
-              "Ranulf Flambard",
-              "New Forest"
-            ]
-          }
-        },
-        {
-          "id": "aqa_norman_england_l04_q2",
-          "type": "aqa_importance_8",
-          "typeLabel": "AQA Paper 2B • Q2 Explain Importance (8 Marks)",
-          "marks": 8,
-          "spag": 0,
-          "question": "Explain what was important about Bishop Odo’s 1088 rebellion for William II Rufus’s authority. [8 marks]",
-          "prompt": "Write two sharp PEEL paragraphs explaining two distinct reasons WHY the person, reform, or event mattered—tracing immediate effects AND wider Norman consequences.",
-          "examiner_tip": "Pure narrative description of what happened without explaining importance or consequences is capped at Level 2 (max 4/8). Open paragraphs with \"First, X was important because...\" and connect directly to royal control, feudal land, law, or Church authority.",
-          "model": "<p>Bishop Odo’s 1088 rebellion was hugely important first because it directly tested William I’s 1087 divided inheritance. Because William I left Normandy to eldest son Robert Curthose and England to William II Rufus, cross-Channel barons including Odo, Robert of Mortain, and Roger of Montgomery rose across Kent, Sussex, and the Marches to reunite both realms under Robert. Defeating them at Pevensey and Rochester secured Rufus’s English crown and ended Odo’s power through banishment.</p><p>Second, the crisis shaped how Rufus governed afterward. Victory proved the value of Rufus rallying native English fyrd troops with promises of lower taxes and better laws while Robert failed to send ships. Yet once Odo fell and Rufus tried rebel Bishop William of St Calais in a royal court, Rufus dropped those vows and taxed England ruthlessly via Ranulf Flambard until 1100.</p>",
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>Odo’s 1088 rebellion was important because Bishop Odo and cross-Channel barons tried to make Robert Curthose king instead of William II Rufus. Rufus starved Odo out of Pevensey and Rochester castles with help from loyal English fyrd soldiers and banished Odo, securing his throne.</p>",
-              "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Bishop Odo’s 1088 rebellion was important because it challenged William I’s decision to split Normandy and England between Robert Curthose and William Rufus. Powerful cross-Channel barons like Robert of Mortain backed Odo to put pliable Robert on the English throne so they would not serve two masters.</p><p>Crushing the revolt was vital for Rufus’s authority because he promised lower taxes and hunting rights to win thousands of English fyrd troops. Starving Odo out of Pevensey and Rochester let Rufus banish his uncle and secure his rule.</p>",
-              "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Convincing / Sustained Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Bishop Odo’s 1088 rebellion was hugely important first because it directly tested William I’s 1087 divided inheritance. Because William I left Normandy to eldest son Robert Curthose and England to William II Rufus, cross-Channel barons including Odo, Robert of Mortain, and Roger of Montgomery rose across Kent, Sussex, and the Marches to reunite both realms under Robert. Defeating them at Pevensey and Rochester secured Rufus’s English crown and ended Odo’s power through banishment.</p><p>Second, the crisis shaped how Rufus governed afterward. Victory proved the value of Rufus rallying native English fyrd troops with promises of lower taxes and better laws while Robert failed to send ships. Yet once Odo fell and Rufus tried rebel Bishop William of St Calais in a royal court, Rufus dropped those vows and taxed England ruthlessly via Ranulf Flambard until 1100.</p>",
-              "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
+            "mark_scheme": "Level 1 (1–2m): Simple descriptive facts. Level 2 (3–4m cap): Descriptive story or explains one basic reason for importance. Level 3 (5–6m): Explains two developed reasons with precise Norman details. Level 4 (7–8m): Analyses immediate and broader structural importance across Norman England.",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "First Consequence (AO1 + AO2)",
+                  "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
+                },
+                {
+                  "letter": "2",
+                  "name": "Second Consequence & Wider Context",
+                  "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, this was important because it immediately changed...",
+                "Second, it had wider consequences across the reign because...",
+                "Taken together, its overall importance lay in how it..."
+              ],
+              "connectives_label": "Consequence Connectives",
+              "connectives_bank": [
+                "This mattered because",
+                "As a direct result",
+                "More widely",
+                "Consequently"
+              ],
+              "vocab_bank": [
+                "Royal writs",
+                "Royal treasury",
+                "Patronage",
+                "William II Rufus",
+                "Robert Curthose",
+                "Odo’s 1088 rebellion",
+                "Ranulf Flambard",
+                "New Forest"
+              ]
             }
           },
-          "mark_scheme": "Level 1 (1–2m): Simple descriptive facts. Level 2 (3–4m cap): Descriptive story or explains one basic reason for importance. Level 3 (5–6m): Explains two developed reasons with precise Norman details. Level 4 (7–8m): Analyses immediate and broader structural importance across Norman England.",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "scaffolding": {
-            "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "1",
-                "name": "First Consequence (AO1 + AO2)",
-                "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
+          {
+            "id": "aqa_norman_england_l04_q3",
+            "type": "aqa_account_8",
+            "typeLabel": "AQA Paper 2B • Q3 Analytical Account (8 Marks)",
+            "marks": 8,
+            "spag": 0,
+            "question": "Write an account of the ways in which King William I’s government and his 1087 inheritance shaped Norman rule down to c1100. [8 marks]",
+            "prompt": "Build an analytical sequence showing HOW events developed over time—linking triggers, turning points, and wider political/social outcomes.",
+            "examiner_tip": "A chronological list or descriptive story without explaining causal links between stages is capped at Level 2 (max 4/8). Use explicit connectives (\"This crisis forced...\", \"As a direct consequence...\") across steps.",
+            "model": "<p>Because William I spent over half his reign defending Normandy, he built a cross-Channel system uniting Norman force with Anglo-Saxon government. Using sealed royal writs stamped with his double-sided Great Seal, trusted regents like Lanfranc and Odo, sheriffs, and Winchester’s silver treasury, William maintained iron control—even imprisoning Odo in Rouen tower in 1082 after he hired knights without permission.</p><p>William’s death in September 1087 split that empire and sparked immediate crisis. Leaving Normandy to rebellious Robert Curthose while rushing Rufus to claim England’s crown and Winchester treasury tore baronial loyalties apart, triggering Odo’s 1088 revolt. After rallying English fyrd troops to crush Odo, Rufus weaponised his father’s treasury machinery through Ranulf Flambard—squeezing Danegeld, reliefs, and empty bishoprics to fortify Carlisle, build London’s Tower wall, and lease Normandy in 1096 until his 1100 New Forest death.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic",
+                "score": "2 / 8 marks",
+                "level": "Level 1 (Simple Assertion)",
+                "badge": "Grade 2–3",
+                "text": "<p>William I ruled England with royal writs, sheriffs, and the silver treasury at Winchester Castle. When he died in 1087, he gave Normandy to Robert and England to William Rufus. That caused Odo’s 1088 rebellion, which Rufus won before taxing England heavily until 1100.</p>",
+                "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
               },
-              {
-                "letter": "2",
-                "name": "Second Consequence & Wider Context",
-                "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
+              "tier_5m": {
+                "title": "5/8 Developing",
+                "score": "5 / 8 marks",
+                "level": "Level 2–3 (Developed Explanation)",
+                "badge": "Grade 5–6",
+                "text": "<p>William I kept control across Normandy and England using sealed royal writs, sheriffs, regents like Lanfranc, and the silver treasury at Winchester Castle. He also used scattered estates and crown-wearings to hold barons loyal, and jailed Odo in 1082.</p><p>When William died in 1087, he gave Normandy to Robert Curthose and England to William Rufus, which caused Bishop Odo’s 1088 rebellion. After beating Odo with English fyrd help, Rufus used Ranulf Flambard and Winchester’s tax system to control Scotland, lease Normandy in 1096, and rule strongly until 1100.</p>",
+                "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 ★",
+                "score": "8 / 8 marks",
+                "level": "Level 4 (Convincing / Sustained Analysis)",
+                "badge": "AQA 2B Benchmark",
+                "text": "<p>Because William I spent over half his reign defending Normandy, he built a cross-Channel system uniting Norman force with Anglo-Saxon government. Using sealed royal writs stamped with his double-sided Great Seal, trusted regents like Lanfranc and Odo, sheriffs, and Winchester’s silver treasury, William maintained iron control—even imprisoning Odo in Rouen tower in 1082 after he hired knights without permission.</p><p>William’s death in September 1087 split that empire and sparked immediate crisis. Leaving Normandy to rebellious Robert Curthose while rushing Rufus to claim England’s crown and Winchester treasury tore baronial loyalties apart, triggering Odo’s 1088 revolt. After rallying English fyrd troops to crush Odo, Rufus weaponised his father’s treasury machinery through Ranulf Flambard—squeezing Danegeld, reliefs, and empty bishoprics to fortify Carlisle, build London’s Tower wall, and lease Normandy in 1096 until his 1100 New Forest death.</p>",
+                "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
               }
-            ],
-            "sentence_starters": [
-              "First, this was important because it immediately changed...",
-              "Second, it had wider consequences across the reign because...",
-              "Taken together, its overall importance lay in how it..."
-            ],
-            "connectives_label": "Consequence Connectives",
-            "connectives_bank": [
-              "This mattered because",
-              "As a direct result",
-              "More widely",
-              "Consequently"
-            ],
-            "vocab_bank": [
-              "Royal writs",
-              "Royal treasury",
-              "Patronage",
-              "William II Rufus",
-              "Robert Curthose",
-              "Odo’s 1088 rebellion",
-              "Ranulf Flambard",
-              "New Forest"
-            ]
-          }
-        },
-        {
-          "id": "aqa_norman_england_l04_q3",
-          "type": "aqa_account_8",
-          "typeLabel": "AQA Paper 2B • Q3 Analytical Account (8 Marks)",
-          "marks": 8,
-          "spag": 0,
-          "question": "Write an account of the ways in which King William I’s government and his 1087 inheritance shaped Norman rule down to c1100. [8 marks]",
-          "prompt": "Build an analytical sequence showing HOW events developed over time—linking triggers, turning points, and wider political/social outcomes.",
-          "examiner_tip": "A chronological list or descriptive story without explaining causal links between stages is capped at Level 2 (max 4/8). Use explicit connectives (\"This crisis forced...\", \"As a direct consequence...\") across steps.",
-          "model": "<p>Because William I spent over half his reign defending Normandy, he built a cross-Channel system uniting Norman force with Anglo-Saxon government. Using sealed royal writs stamped with his double-sided Great Seal, trusted regents like Lanfranc and Odo, sheriffs, and Winchester’s silver treasury, William maintained iron control—even imprisoning Odo in Rouen tower in 1082 after he hired knights without permission.</p><p>William’s death in September 1087 split that empire and sparked immediate crisis. Leaving Normandy to rebellious Robert Curthose while rushing Rufus to claim England’s crown and Winchester treasury tore baronial loyalties apart, triggering Odo’s 1088 revolt. After rallying English fyrd troops to crush Odo, Rufus weaponised his father’s treasury machinery through Ranulf Flambard—squeezing Danegeld, reliefs, and empty bishoprics to fortify Carlisle, build London’s Tower wall, and lease Normandy in 1096 until his 1100 New Forest death.</p>",
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>William I ruled England with royal writs, sheriffs, and the silver treasury at Winchester Castle. When he died in 1087, he gave Normandy to Robert and England to William Rufus. That caused Odo’s 1088 rebellion, which Rufus won before taxing England heavily until 1100.</p>",
-              "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>William I kept control across Normandy and England using sealed royal writs, sheriffs, regents like Lanfranc, and the silver treasury at Winchester Castle. He also used scattered estates and crown-wearings to hold barons loyal, and jailed Odo in 1082.</p><p>When William died in 1087, he gave Normandy to Robert Curthose and England to William Rufus, which caused Bishop Odo’s 1088 rebellion. After beating Odo with English fyrd help, Rufus used Ranulf Flambard and Winchester’s tax system to control Scotland, lease Normandy in 1096, and rule strongly until 1100.</p>",
-              "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Convincing / Sustained Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Because William I spent over half his reign defending Normandy, he built a cross-Channel system uniting Norman force with Anglo-Saxon government. Using sealed royal writs stamped with his double-sided Great Seal, trusted regents like Lanfranc and Odo, sheriffs, and Winchester’s silver treasury, William maintained iron control—even imprisoning Odo in Rouen tower in 1082 after he hired knights without permission.</p><p>William’s death in September 1087 split that empire and sparked immediate crisis. Leaving Normandy to rebellious Robert Curthose while rushing Rufus to claim England’s crown and Winchester treasury tore baronial loyalties apart, triggering Odo’s 1088 revolt. After rallying English fyrd troops to crush Odo, Rufus weaponised his father’s treasury machinery through Ranulf Flambard—squeezing Danegeld, reliefs, and empty bishoprics to fortify Carlisle, build London’s Tower wall, and lease Normandy in 1096 until his 1100 New Forest death.</p>",
-              "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
+            "mark_scheme": "Level 1 (1–2m): Basic chronological description. Level 2 (3–4m cap): Descriptive sequence or one cause/change without wider causal links. Level 3 (5–6m): Analytical account showing connected causation across multiple stages. Level 4 (7–8m): Coherent, complex sequence evaluating cause, consequence, and long-term impact.",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Opening Cause / Stage 1 (AO1 + AO2)",
+                  "prompt": "Explain how the crisis or development began using precise names, dates, and events."
+                },
+                {
+                  "letter": "2",
+                  "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
+                  "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "This development began when... which created immediate pressure because...",
+                "As a direct consequence, this escalated into... forcing...",
+                "Ultimately, these connected stages reshaped the wider situation because..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "As a direct consequence",
+                "This triggered",
+                "Which in turn forced",
+                "Escalating into"
+              ],
+              "vocab_bank": [
+                "Royal writs",
+                "Royal treasury",
+                "Patronage",
+                "William II Rufus",
+                "Robert Curthose",
+                "Odo’s 1088 rebellion",
+                "Ranulf Flambard",
+                "New Forest"
+              ]
             }
-          },
-          "mark_scheme": "Level 1 (1–2m): Basic chronological description. Level 2 (3–4m cap): Descriptive sequence or one cause/change without wider causal links. Level 3 (5–6m): Analytical account showing connected causation across multiple stages. Level 4 (7–8m): Coherent, complex sequence evaluating cause, consequence, and long-term impact.",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "scaffolding": {
-            "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "1",
-                "name": "Opening Cause / Stage 1 (AO1 + AO2)",
-                "prompt": "Explain how the crisis or development began using precise names, dates, and events."
-              },
-              {
-                "letter": "2",
-                "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
-                "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
-              }
-            ],
-            "sentence_starters": [
-              "This development began when... which created immediate pressure because...",
-              "As a direct consequence, this escalated into... forcing...",
-              "Ultimately, these connected stages reshaped the wider situation because..."
-            ],
-            "connectives_label": "Causal Connectives",
-            "connectives_bank": [
-              "As a direct consequence",
-              "This triggered",
-              "Which in turn forced",
-              "Escalating into"
-            ],
-            "vocab_bank": [
-              "Royal writs",
-              "Royal treasury",
-              "Patronage",
-              "William II Rufus",
-              "Robert Curthose",
-              "Odo’s 1088 rebellion",
-              "Ranulf Flambard",
-              "New Forest"
-            ]
           }
-        }
-      ],
+        ]
+      },
       "teacher_notes": {
         "primer": "Explain how William I used writs, patronage, and the Winchester treasury to rule, and assess William II Rufus’s 1087 inheritance, Odo’s 1088 rebellion, and Rufus’s rule to c1100. Spec Anchor (KT 1.4): 1.4 King William’s leadership and government, patronage, writs, royal treasury, and authority; William II (William Rufus) and his inheritance, 1087–c1100, including Odo’s 1088 rebellion, Robert Curthose, and Rufus’s rule.",
         "misconceptions": [
@@ -6605,247 +6625,252 @@ const unitData = {
           "explanation": "Exiled Saxon warriors famously joined the Varangian Guard in Constantinople."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "aqa_norman_england_l05_q1",
-          "type": "aqa_interpretation_8",
-          "typeLabel": "AQA Paper 2B • Q1 Convincing Interpretation (8 Marks)",
-          "marks": 8,
-          "spag": 0,
-          "source_extract": {
-            "label": "Interpretation A",
-            "author": "Adapted from a modern social history textbook (2020)",
-            "text": "The Norman feudal system brought swift, orderly justice and stability for everyone in England. By giving every baron, knight, and peasant clear protective rights, feudalism created a fair partnership from top to bottom."
-          },
-          "question": "How convincing is Interpretation A about the impact of Norman feudalism on English society? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
-          "prompt": "Evaluate how far Interpretation A is convincing using your OWN contextual knowledge ONLY—test both accurate claims AND exaggeration or omissions. Strictly ZERO author/date provenance!",
-          "examiner_tip": "AQA Paper 2B Q1 awards zero marks for author bias or provenance, and simply paraphrasing claims without detailed contextual testing is capped at Level 2 (max 4/8). Quote specific claims inside Interpretation A and test them against c1066–c1100 facts.",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "model": "<p>Interpretation A is convincing only regarding order at the top of Norman government. Claiming all English soil, William I granted fiefs to roughly two hundred tenants-in-chief for homage, counsel, and forty days of annual knight service, giving the Crown five thousand horsemen. Primogeniture and the 1086 Salisbury loyalty oaths also kept noble estates and duties stable.</p><p>However, calling feudalism a “fair partnership from top to bottom” is unconvincing. For the Anglo-Saxon elite, forfeiture after 1067–75 revolts wiped out native power: by 1086 Englishmen held under five per cent of land while eleven Norman families held half the kingdom’s wealth. Worse, free peasant ceorls sank into tied unfree villeins and cottars owing two or three days of weekly demesne labour plus mill and marriage fines, making the system harsh rather than fair.</p>",
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>Interpretation A says feudalism was fair and protective for everyone. It gave the king five thousand knights from barons, but it was not fair for English peasants because ceorls became unfree villeins who owed unpaid work and fines to Norman lords.</p>",
-              "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2B (8145/2B/A) Exam Practice",
+        "tariff": "8m + 8m + 8m",
+        "paper_code": "8145/2B/A",
+        "questions": [
+          {
+            "id": "aqa_norman_england_l05_q1",
+            "type": "aqa_interpretation_8",
+            "typeLabel": "AQA Paper 2B • Q1 Convincing Interpretation (8 Marks)",
+            "marks": 8,
+            "spag": 0,
+            "source_extract": {
+              "label": "Interpretation A",
+              "author": "Adapted from a modern social history textbook (2020)",
+              "text": "The Norman feudal system brought swift, orderly justice and stability for everyone in England. By giving every baron, knight, and peasant clear protective rights, feudalism created a fair partnership from top to bottom."
             },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Interpretation A is partly convincing because feudalism gave kings and roughly two hundred tenants-in-chief clear order, supplying around five thousand knights through forty days of knight service and keeping estates whole through primogeniture.</p><p>However, calling it a “fair partnership” for everyone is unconvincing because native English lords lost over ninety-five per cent of land by 1086, and free peasant ceorls sank into tied unfree villeins owing weekly unpaid demesne work and steep oven or watermill fees.</p>",
-              "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
+            "question": "How convincing is Interpretation A about the impact of Norman feudalism on English society? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+            "prompt": "Evaluate how far Interpretation A is convincing using your OWN contextual knowledge ONLY—test both accurate claims AND exaggeration or omissions. Strictly ZERO author/date provenance!",
+            "examiner_tip": "AQA Paper 2B Q1 awards zero marks for author bias or provenance, and simply paraphrasing claims without detailed contextual testing is capped at Level 2 (max 4/8). Quote specific claims inside Interpretation A and test them against c1066–c1100 facts.",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "model": "<p>Interpretation A is convincing only regarding order at the top of Norman government. Claiming all English soil, William I granted fiefs to roughly two hundred tenants-in-chief for homage, counsel, and forty days of annual knight service, giving the Crown five thousand horsemen. Primogeniture and the 1086 Salisbury loyalty oaths also kept noble estates and duties stable.</p><p>However, calling feudalism a “fair partnership from top to bottom” is unconvincing. For the Anglo-Saxon elite, forfeiture after 1067–75 revolts wiped out native power: by 1086 Englishmen held under five per cent of land while eleven Norman families held half the kingdom’s wealth. Worse, free peasant ceorls sank into tied unfree villeins and cottars owing two or three days of weekly demesne labour plus mill and marriage fines, making the system harsh rather than fair.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic",
+                "score": "2 / 8 marks",
+                "level": "Level 1 (Simple Assertion)",
+                "badge": "Grade 2–3",
+                "text": "<p>Interpretation A says feudalism was fair and protective for everyone. It gave the king five thousand knights from barons, but it was not fair for English peasants because ceorls became unfree villeins who owed unpaid work and fines to Norman lords.</p>",
+                "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
+              },
+              "tier_5m": {
+                "title": "5/8 Developing",
+                "score": "5 / 8 marks",
+                "level": "Level 2–3 (Developed Explanation)",
+                "badge": "Grade 5–6",
+                "text": "<p>Interpretation A is partly convincing because feudalism gave kings and roughly two hundred tenants-in-chief clear order, supplying around five thousand knights through forty days of knight service and keeping estates whole through primogeniture.</p><p>However, calling it a “fair partnership” for everyone is unconvincing because native English lords lost over ninety-five per cent of land by 1086, and free peasant ceorls sank into tied unfree villeins owing weekly unpaid demesne work and steep oven or watermill fees.</p>",
+                "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 ★",
+                "score": "8 / 8 marks",
+                "level": "Level 4 (Convincing / Sustained Analysis)",
+                "badge": "AQA 2B Benchmark",
+                "text": "<p>Interpretation A is convincing only regarding order at the top of Norman government. Claiming all English soil, William I granted fiefs to roughly two hundred tenants-in-chief for homage, counsel, and forty days of annual knight service, giving the Crown five thousand horsemen. Primogeniture and the 1086 Salisbury loyalty oaths also kept noble estates and duties stable.</p><p>However, calling feudalism a “fair partnership from top to bottom” is unconvincing. For the Anglo-Saxon elite, forfeiture after 1067–75 revolts wiped out native power: by 1086 Englishmen held under five per cent of land while eleven Norman families held half the kingdom’s wealth. Worse, free peasant ceorls sank into tied unfree villeins and cottars owing two or three days of weekly demesne labour plus mill and marriage fines, making the system harsh rather than fair.</p>",
+                "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
+              }
             },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Convincing / Sustained Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Interpretation A is convincing only regarding order at the top of Norman government. Claiming all English soil, William I granted fiefs to roughly two hundred tenants-in-chief for homage, counsel, and forty days of annual knight service, giving the Crown five thousand horsemen. Primogeniture and the 1086 Salisbury loyalty oaths also kept noble estates and duties stable.</p><p>However, calling feudalism a “fair partnership from top to bottom” is unconvincing. For the Anglo-Saxon elite, forfeiture after 1067–75 revolts wiped out native power: by 1086 Englishmen held under five per cent of land while eleven Norman families held half the kingdom’s wealth. Worse, free peasant ceorls sank into tied unfree villeins and cottars owing two or three days of weekly demesne labour plus mill and marriage fines, making the system harsh rather than fair.</p>",
-              "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
+            "mark_scheme": "Level 1 (1–2m): Simple agreement/disagreement or basic fact check. Level 2 (3–4m cap): Paraphrases or explains one point using basic own knowledge. Level 3 (5–6m): Weighs both convincing strengths and limits/exaggerations. Level 4 (7–8m): Complex, sustained evaluation judging overall convincingness purely via contextual knowledge.",
+            "scaffolding": {
+              "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "C1",
+                  "name": "Test Convincing Claims (AO4)",
+                  "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
+                },
+                {
+                  "letter": "C2",
+                  "name": "Test Limits & Verdict (AO4)",
+                  "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
+                "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
+                "Overall, Interpretation A is partially/largely convincing because..."
+              ],
+              "connectives_label": "Evaluation Connectives",
+              "connectives_bank": [
+                "Tested against own knowledge",
+                "This is supported by",
+                "However, it exaggerates",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Feudal system",
+                "Tenants-in-chief",
+                "Knight service",
+                "Homage",
+                "Villeins",
+                "Primogeniture",
+                "Feudal relief",
+                "Forfeiture"
+              ]
             }
           },
-          "mark_scheme": "Level 1 (1–2m): Simple agreement/disagreement or basic fact check. Level 2 (3–4m cap): Paraphrases or explains one point using basic own knowledge. Level 3 (5–6m): Weighs both convincing strengths and limits/exaggerations. Level 4 (7–8m): Complex, sustained evaluation judging overall convincingness purely via contextual knowledge.",
-          "scaffolding": {
-            "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "C1",
-                "name": "Test Convincing Claims (AO4)",
-                "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
+          {
+            "id": "aqa_norman_england_l05_q2",
+            "type": "aqa_importance_8",
+            "typeLabel": "AQA Paper 2B • Q2 Explain Importance (8 Marks)",
+            "marks": 8,
+            "spag": 0,
+            "question": "Explain what was important about feudal landholding and inheritance laws for Norman kings. [8 marks]",
+            "prompt": "Write two sharp PEEL paragraphs explaining two distinct reasons WHY the person, reform, or event mattered—tracing immediate effects AND wider Norman consequences.",
+            "examiner_tip": "Pure narrative description of what happened without explaining importance or consequences is capped at Level 2 (max 4/8). Open paragraphs with \"First, X was important because...\" and connect directly to royal control, feudal land, law, or Church authority.",
+            "model": "<p>Feudal landholding was vitally important first because it converted English territory directly into military security and political control. Claiming personal ownership of every acre, William I kept a fifth for royal estates and split the rest among around two hundred tenants-in-chief who knelt in homage. Through subinfeudation, barons endowed knights owing forty days of annual cavalry service and castle guard at Dover or Rochester, supplying five thousand knights—or scutage silver under Rufus to hire mercenaries—without draining royal treasure.</p><p>Second, Norman inheritance laws gave monarchs lasting financial and dynastic power over great nobles. Primogeniture kept estates intact with eldest sons so families could still afford knight service. Meanwhile, Crown rights over reliefs—cash taxes driven sky-high by Rufus and Flambard—wardship of minors, arranged marriages, and instant forfeiture for treason kept tenants-in-chief dependent on royal favour.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic",
+                "score": "2 / 8 marks",
+                "level": "Level 1 (Simple Assertion)",
+                "badge": "Grade 2–3",
+                "text": "<p>Feudal landholding and inheritance laws were important because the king claimed ownership of all English land and gave fiefs to barons in return for knights. Under primogeniture, the eldest son inherited the whole estate and paid a cash relief tax to the king.</p>",
+                "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
               },
-              {
-                "letter": "C2",
-                "name": "Test Limits & Verdict (AO4)",
-                "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
+              "tier_5m": {
+                "title": "5/8 Developing",
+                "score": "5 / 8 marks",
+                "level": "Level 2–3 (Developed Explanation)",
+                "badge": "Grade 5–6",
+                "text": "<p>Feudal landholding was important because granting fiefs to around two hundred Norman tenants-in-chief bought royal loyalty and gave kings roughly five thousand elite knights through forty days of unpaid knight service and castle guard at strongholds like Dover or Rochester.</p><p>Inheritance laws were also important because primogeniture stopped estates splitting among younger sons into farms too small to fund knights, while heirs had to pay a relief to inherit land. The Crown could also control underage heirs through wardship, arrange noble marriages, and seize land for treason.</p>",
+                "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 ★",
+                "score": "8 / 8 marks",
+                "level": "Level 4 (Convincing / Sustained Analysis)",
+                "badge": "AQA 2B Benchmark",
+                "text": "<p>Feudal landholding was vitally important first because it converted English territory directly into military security and political control. Claiming personal ownership of every acre, William I kept a fifth for royal estates and split the rest among around two hundred tenants-in-chief who knelt in homage. Through subinfeudation, barons endowed knights owing forty days of annual cavalry service and castle guard at Dover or Rochester, supplying five thousand knights—or scutage silver under Rufus to hire mercenaries—without draining royal treasure.</p><p>Second, Norman inheritance laws gave monarchs lasting financial and dynastic power over great nobles. Primogeniture kept estates intact with eldest sons so families could still afford knight service. Meanwhile, Crown rights over reliefs—cash taxes driven sky-high by Rufus and Flambard—wardship of minors, arranged marriages, and instant forfeiture for treason kept tenants-in-chief dependent on royal favour.</p>",
+                "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
               }
-            ],
-            "sentence_starters": [
-              "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
-              "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
-              "Overall, Interpretation A is partially/largely convincing because..."
-            ],
-            "connectives_label": "Evaluation Connectives",
-            "connectives_bank": [
-              "Tested against own knowledge",
-              "This is supported by",
-              "However, it exaggerates",
-              "Overall"
-            ],
-            "vocab_bank": [
-              "Feudal system",
-              "Tenants-in-chief",
-              "Knight service",
-              "Homage",
-              "Villeins",
-              "Primogeniture",
-              "Feudal relief",
-              "Forfeiture"
-            ]
-          }
-        },
-        {
-          "id": "aqa_norman_england_l05_q2",
-          "type": "aqa_importance_8",
-          "typeLabel": "AQA Paper 2B • Q2 Explain Importance (8 Marks)",
-          "marks": 8,
-          "spag": 0,
-          "question": "Explain what was important about feudal landholding and inheritance laws for Norman kings. [8 marks]",
-          "prompt": "Write two sharp PEEL paragraphs explaining two distinct reasons WHY the person, reform, or event mattered—tracing immediate effects AND wider Norman consequences.",
-          "examiner_tip": "Pure narrative description of what happened without explaining importance or consequences is capped at Level 2 (max 4/8). Open paragraphs with \"First, X was important because...\" and connect directly to royal control, feudal land, law, or Church authority.",
-          "model": "<p>Feudal landholding was vitally important first because it converted English territory directly into military security and political control. Claiming personal ownership of every acre, William I kept a fifth for royal estates and split the rest among around two hundred tenants-in-chief who knelt in homage. Through subinfeudation, barons endowed knights owing forty days of annual cavalry service and castle guard at Dover or Rochester, supplying five thousand knights—or scutage silver under Rufus to hire mercenaries—without draining royal treasure.</p><p>Second, Norman inheritance laws gave monarchs lasting financial and dynastic power over great nobles. Primogeniture kept estates intact with eldest sons so families could still afford knight service. Meanwhile, Crown rights over reliefs—cash taxes driven sky-high by Rufus and Flambard—wardship of minors, arranged marriages, and instant forfeiture for treason kept tenants-in-chief dependent on royal favour.</p>",
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>Feudal landholding and inheritance laws were important because the king claimed ownership of all English land and gave fiefs to barons in return for knights. Under primogeniture, the eldest son inherited the whole estate and paid a cash relief tax to the king.</p>",
-              "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Feudal landholding was important because granting fiefs to around two hundred Norman tenants-in-chief bought royal loyalty and gave kings roughly five thousand elite knights through forty days of unpaid knight service and castle guard at strongholds like Dover or Rochester.</p><p>Inheritance laws were also important because primogeniture stopped estates splitting among younger sons into farms too small to fund knights, while heirs had to pay a relief to inherit land. The Crown could also control underage heirs through wardship, arrange noble marriages, and seize land for treason.</p>",
-              "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Convincing / Sustained Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Feudal landholding was vitally important first because it converted English territory directly into military security and political control. Claiming personal ownership of every acre, William I kept a fifth for royal estates and split the rest among around two hundred tenants-in-chief who knelt in homage. Through subinfeudation, barons endowed knights owing forty days of annual cavalry service and castle guard at Dover or Rochester, supplying five thousand knights—or scutage silver under Rufus to hire mercenaries—without draining royal treasure.</p><p>Second, Norman inheritance laws gave monarchs lasting financial and dynastic power over great nobles. Primogeniture kept estates intact with eldest sons so families could still afford knight service. Meanwhile, Crown rights over reliefs—cash taxes driven sky-high by Rufus and Flambard—wardship of minors, arranged marriages, and instant forfeiture for treason kept tenants-in-chief dependent on royal favour.</p>",
-              "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
+            "mark_scheme": "Level 1 (1–2m): Simple descriptive facts. Level 2 (3–4m cap): Descriptive story or explains one basic reason for importance. Level 3 (5–6m): Explains two developed reasons with precise Norman details. Level 4 (7–8m): Analyses immediate and broader structural importance across Norman England.",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Lesson 5 (p. 11)",
+            "scaffolding": {
+              "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "First Consequence (AO1 + AO2)",
+                  "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
+                },
+                {
+                  "letter": "2",
+                  "name": "Second Consequence & Wider Context",
+                  "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, this was important because it immediately changed...",
+                "Second, it had wider consequences across the reign because...",
+                "Taken together, its overall importance lay in how it..."
+              ],
+              "connectives_label": "Consequence Connectives",
+              "connectives_bank": [
+                "This mattered because",
+                "As a direct result",
+                "More widely",
+                "Consequently"
+              ],
+              "vocab_bank": [
+                "Feudal system",
+                "Tenants-in-chief",
+                "Knight service",
+                "Homage",
+                "Villeins",
+                "Primogeniture",
+                "Feudal relief",
+                "Forfeiture"
+              ]
             }
           },
-          "mark_scheme": "Level 1 (1–2m): Simple descriptive facts. Level 2 (3–4m cap): Descriptive story or explains one basic reason for importance. Level 3 (5–6m): Explains two developed reasons with precise Norman details. Level 4 (7–8m): Analyses immediate and broader structural importance across Norman England.",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Workbook • Lesson 5 (p. 11)",
-          "scaffolding": {
-            "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "1",
-                "name": "First Consequence (AO1 + AO2)",
-                "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
+          {
+            "id": "aqa_norman_england_l05_q3",
+            "type": "aqa_account_8",
+            "typeLabel": "AQA Paper 2B • Q3 Analytical Account (8 Marks)",
+            "marks": 8,
+            "spag": 0,
+            "question": "Write an account of the ways in which landholding and the aristocracy changed in England between 1066 and 1086. [8 marks]",
+            "prompt": "Build an analytical sequence showing HOW events developed over time—linking triggers, turning points, and wider political/social outcomes.",
+            "examiner_tip": "A chronological list or descriptive story without explaining causal links between stages is capped at Level 2 (max 4/8). Use explicit connectives (\"This crisis forced...\", \"As a direct consequence...\") across steps.",
+            "model": "<p>Right after 1066, William I claimed ownership of all English land and used fallen rebels’ estates to reward Norman followers, yet initially hoped to govern alongside compliant English earls such as Edwin, Morcar, and Waltheof. At the same time, he introduced feudal homage and subinfeudation, planting Norman knights across English manors while enforcing primogeniture so eldest sons inherited estates whole.</p><p>Repeated English rebellions between 1067 and 1075 triggered total aristocratic replacement through feudal forfeiture. As rebels lost their lands, William transferred whole shires to loyal Norman barons, renewing direct oaths at Salisbury in 1086. By the 1086 Domesday survey, native English lords held under five per cent of England, only two minor English tenants-in-chief—Thurkill of Arden and Colswein of Lincoln—remained, and eleven Norman families led by Robert of Mortain and Bishop Odo controlled half the kingdom.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic",
+                "score": "2 / 8 marks",
+                "level": "Level 1 (Simple Assertion)",
+                "badge": "Grade 2–3",
+                "text": "<p>After 1066, William took land from English rebels and gave it to loyal Norman barons and knights. He introduced feudalism, knight service, and primogeniture, where the eldest son inherited everything. By 1086, native English lords owned less than five per cent of England’s land.</p>",
+                "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
               },
-              {
-                "letter": "2",
-                "name": "Second Consequence & Wider Context",
-                "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
+              "tier_5m": {
+                "title": "5/8 Developing",
+                "score": "5 / 8 marks",
+                "level": "Level 2–3 (Developed Explanation)",
+                "badge": "Grade 5–6",
+                "text": "<p>After Hastings, William claimed all English land and handed rebels’ estates to Norman barons, although at first he let cooperative English earls like Edwin, Morcar, and Waltheof keep lands. He also brought in feudalism, knight service, and primogeniture for eldest sons.</p><p>However, following the failed revolts of 1067 to 1075, William used forfeiture to replace English nobles with about two hundred Norman tenants-in-chief. By 1086, native lords held less than five per cent of land, only Thurkill of Arden and Colswein of Lincoln survived as minor English tenants-in-chief, and eleven Norman families held half the wealth.</p>",
+                "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 ★",
+                "score": "8 / 8 marks",
+                "level": "Level 4 (Convincing / Sustained Analysis)",
+                "badge": "AQA 2B Benchmark",
+                "text": "<p>Right after 1066, William I claimed ownership of all English land and used fallen rebels’ estates to reward Norman followers, yet initially hoped to govern alongside compliant English earls such as Edwin, Morcar, and Waltheof. At the same time, he introduced feudal homage and subinfeudation, planting Norman knights across English manors while enforcing primogeniture so eldest sons inherited estates whole.</p><p>Repeated English rebellions between 1067 and 1075 triggered total aristocratic replacement through feudal forfeiture. As rebels lost their lands, William transferred whole shires to loyal Norman barons, renewing direct oaths at Salisbury in 1086. By the 1086 Domesday survey, native English lords held under five per cent of England, only two minor English tenants-in-chief—Thurkill of Arden and Colswein of Lincoln—remained, and eleven Norman families led by Robert of Mortain and Bishop Odo controlled half the kingdom.</p>",
+                "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
               }
-            ],
-            "sentence_starters": [
-              "First, this was important because it immediately changed...",
-              "Second, it had wider consequences across the reign because...",
-              "Taken together, its overall importance lay in how it..."
-            ],
-            "connectives_label": "Consequence Connectives",
-            "connectives_bank": [
-              "This mattered because",
-              "As a direct result",
-              "More widely",
-              "Consequently"
-            ],
-            "vocab_bank": [
-              "Feudal system",
-              "Tenants-in-chief",
-              "Knight service",
-              "Homage",
-              "Villeins",
-              "Primogeniture",
-              "Feudal relief",
-              "Forfeiture"
-            ]
-          }
-        },
-        {
-          "id": "aqa_norman_england_l05_q3",
-          "type": "aqa_account_8",
-          "typeLabel": "AQA Paper 2B • Q3 Analytical Account (8 Marks)",
-          "marks": 8,
-          "spag": 0,
-          "question": "Write an account of the ways in which landholding and the aristocracy changed in England between 1066 and 1086. [8 marks]",
-          "prompt": "Build an analytical sequence showing HOW events developed over time—linking triggers, turning points, and wider political/social outcomes.",
-          "examiner_tip": "A chronological list or descriptive story without explaining causal links between stages is capped at Level 2 (max 4/8). Use explicit connectives (\"This crisis forced...\", \"As a direct consequence...\") across steps.",
-          "model": "<p>Right after 1066, William I claimed ownership of all English land and used fallen rebels’ estates to reward Norman followers, yet initially hoped to govern alongside compliant English earls such as Edwin, Morcar, and Waltheof. At the same time, he introduced feudal homage and subinfeudation, planting Norman knights across English manors while enforcing primogeniture so eldest sons inherited estates whole.</p><p>Repeated English rebellions between 1067 and 1075 triggered total aristocratic replacement through feudal forfeiture. As rebels lost their lands, William transferred whole shires to loyal Norman barons, renewing direct oaths at Salisbury in 1086. By the 1086 Domesday survey, native English lords held under five per cent of England, only two minor English tenants-in-chief—Thurkill of Arden and Colswein of Lincoln—remained, and eleven Norman families led by Robert of Mortain and Bishop Odo controlled half the kingdom.</p>",
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>After 1066, William took land from English rebels and gave it to loyal Norman barons and knights. He introduced feudalism, knight service, and primogeniture, where the eldest son inherited everything. By 1086, native English lords owned less than five per cent of England’s land.</p>",
-              "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>After Hastings, William claimed all English land and handed rebels’ estates to Norman barons, although at first he let cooperative English earls like Edwin, Morcar, and Waltheof keep lands. He also brought in feudalism, knight service, and primogeniture for eldest sons.</p><p>However, following the failed revolts of 1067 to 1075, William used forfeiture to replace English nobles with about two hundred Norman tenants-in-chief. By 1086, native lords held less than five per cent of land, only Thurkill of Arden and Colswein of Lincoln survived as minor English tenants-in-chief, and eleven Norman families held half the wealth.</p>",
-              "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Convincing / Sustained Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Right after 1066, William I claimed ownership of all English land and used fallen rebels’ estates to reward Norman followers, yet initially hoped to govern alongside compliant English earls such as Edwin, Morcar, and Waltheof. At the same time, he introduced feudal homage and subinfeudation, planting Norman knights across English manors while enforcing primogeniture so eldest sons inherited estates whole.</p><p>Repeated English rebellions between 1067 and 1075 triggered total aristocratic replacement through feudal forfeiture. As rebels lost their lands, William transferred whole shires to loyal Norman barons, renewing direct oaths at Salisbury in 1086. By the 1086 Domesday survey, native English lords held under five per cent of England, only two minor English tenants-in-chief—Thurkill of Arden and Colswein of Lincoln—remained, and eleven Norman families led by Robert of Mortain and Bishop Odo controlled half the kingdom.</p>",
-              "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
+            "mark_scheme": "Level 1 (1–2m): Basic chronological description. Level 2 (3–4m cap): Descriptive sequence or one cause/change without wider causal links. Level 3 (5–6m): Analytical account showing connected causation across multiple stages. Level 4 (7–8m): Coherent, complex sequence evaluating cause, consequence, and long-term impact.",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Opening Cause / Stage 1 (AO1 + AO2)",
+                  "prompt": "Explain how the crisis or development began using precise names, dates, and events."
+                },
+                {
+                  "letter": "2",
+                  "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
+                  "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "This development began when... which created immediate pressure because...",
+                "As a direct consequence, this escalated into... forcing...",
+                "Ultimately, these connected stages reshaped the wider situation because..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "As a direct consequence",
+                "This triggered",
+                "Which in turn forced",
+                "Escalating into"
+              ],
+              "vocab_bank": [
+                "Feudal system",
+                "Tenants-in-chief",
+                "Knight service",
+                "Homage",
+                "Villeins",
+                "Primogeniture",
+                "Feudal relief",
+                "Forfeiture"
+              ]
             }
-          },
-          "mark_scheme": "Level 1 (1–2m): Basic chronological description. Level 2 (3–4m cap): Descriptive sequence or one cause/change without wider causal links. Level 3 (5–6m): Analytical account showing connected causation across multiple stages. Level 4 (7–8m): Coherent, complex sequence evaluating cause, consequence, and long-term impact.",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "scaffolding": {
-            "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "1",
-                "name": "Opening Cause / Stage 1 (AO1 + AO2)",
-                "prompt": "Explain how the crisis or development began using precise names, dates, and events."
-              },
-              {
-                "letter": "2",
-                "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
-                "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
-              }
-            ],
-            "sentence_starters": [
-              "This development began when... which created immediate pressure because...",
-              "As a direct consequence, this escalated into... forcing...",
-              "Ultimately, these connected stages reshaped the wider situation because..."
-            ],
-            "connectives_label": "Causal Connectives",
-            "connectives_bank": [
-              "As a direct consequence",
-              "This triggered",
-              "Which in turn forced",
-              "Escalating into"
-            ],
-            "vocab_bank": [
-              "Feudal system",
-              "Tenants-in-chief",
-              "Knight service",
-              "Homage",
-              "Villeins",
-              "Primogeniture",
-              "Feudal relief",
-              "Forfeiture"
-            ]
           }
-        }
-      ],
+        ]
+      },
       "teacher_notes": {
         "primer": "Explain the roles, rights, and responsibilities of the feudal system, landholding, knight service, inheritance, and the replacement of the Anglo-Saxon aristocracy. Spec Anchor (KT 2.1): 2.1 Feudalism and government: roles, rights, and responsibilities of the king, tenants-in-chief, knights, and peasants; landholding, lordship, patronage, military service (knight service), inheritance, and changes to the Anglo-Saxon and Norman aristocracies.",
         "misconceptions": [
@@ -7941,247 +7966,252 @@ const unitData = {
           "explanation": "Surveying every plough and holding eliminated hidden revenues, while Salisbury oaths bound knights directly to the Crown."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "aqa_norman_england_l06_q1",
-          "type": "aqa_interpretation_8",
-          "typeLabel": "AQA Paper 2B • Q1 Convincing Interpretation (8 Marks)",
-          "marks": 8,
-          "spag": 0,
-          "source_extract": {
-            "label": "Interpretation A",
-            "author": "Adapted from a modern legal survey of medieval Britain (2019)",
-            "text": "After 1066, the Normans swept away almost the entire Anglo-Saxon legal system. Replacing old English courts with Norman trial by battle and cruel Forest laws created an unrecognisable foreign justice system overnight."
-          },
-          "question": "How convincing is Interpretation A about the changes the Normans made to English law and justice? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
-          "prompt": "Evaluate how far Interpretation A is convincing using your OWN contextual knowledge ONLY—test both accurate claims AND exaggeration or omissions. Strictly ZERO author/date provenance!",
-          "examiner_tip": "AQA Paper 2B Q1 awards zero marks for author bias or provenance, and simply paraphrasing claims without detailed contextual testing is capped at Level 2 (max 4/8). Quote specific claims inside Interpretation A and test them against c1066–c1100 facts.",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "model": "<p>Interpretation A is convincing in pointing out the harsh new laws Normans stamped onto England to protect their warrior elite. William introduced trial by battle for serious Norman disputes, built baronial honorial courts, replaced family wergild payments with royal fines, and imposed the feared murdrum fine of up to forty-six silver marks on hundreds hiding a Norman’s killer. Forest laws across nearly a third of England, especially the New Forest, also fined wood-gathering and blinded deer poachers.</p><p>However, claiming Normans “swept away almost the entire Anglo-Saxon legal system” overnight is unconvincing. England already possessed Europe’s best-organised local policing, which pragmatic Normans preserved. William retained shire courts, hundred courts, and the tithing system of ten villagers over twelve, kept priest-run trial by ordeal with red-hot iron and cold water, and simply swapped earls for Norman sheriffs.</p>",
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>Interpretation A says Normans swept away old English laws and brought trial by battle and Forest laws. Normans really did introduce trial by battle, harsh Forest laws, and the murdrum fine, but they actually kept English shire courts, tithings, and trial by ordeal.</p>",
-              "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2B (8145/2B/A) Exam Practice",
+        "tariff": "8m + 8m + 8m",
+        "paper_code": "8145/2B/A",
+        "questions": [
+          {
+            "id": "aqa_norman_england_l06_q1",
+            "type": "aqa_interpretation_8",
+            "typeLabel": "AQA Paper 2B • Q1 Convincing Interpretation (8 Marks)",
+            "marks": 8,
+            "spag": 0,
+            "source_extract": {
+              "label": "Interpretation A",
+              "author": "Adapted from a modern legal survey of medieval Britain (2019)",
+              "text": "After 1066, the Normans swept away almost the entire Anglo-Saxon legal system. Replacing old English courts with Norman trial by battle and cruel Forest laws created an unrecognisable foreign justice system overnight."
             },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Interpretation A is convincing about tough Norman additions: William brought in trial by battle, replaced wergild with royal fines, imposed the forty-six-mark murdrum fine to deter killings, and used Forest laws across nearly a third of England.</p><p>However, saying Normans swept away almost the entire Anglo-Saxon legal system is unconvincing because they kept shire courts, hundred courts, the tithing system for male villagers over twelve, Norman sheriffs in place of earls, and traditional trial by ordeal using hot iron or cold water.</p>",
-              "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
+            "question": "How convincing is Interpretation A about the changes the Normans made to English law and justice? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+            "prompt": "Evaluate how far Interpretation A is convincing using your OWN contextual knowledge ONLY—test both accurate claims AND exaggeration or omissions. Strictly ZERO author/date provenance!",
+            "examiner_tip": "AQA Paper 2B Q1 awards zero marks for author bias or provenance, and simply paraphrasing claims without detailed contextual testing is capped at Level 2 (max 4/8). Quote specific claims inside Interpretation A and test them against c1066–c1100 facts.",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "model": "<p>Interpretation A is convincing in pointing out the harsh new laws Normans stamped onto England to protect their warrior elite. William introduced trial by battle for serious Norman disputes, built baronial honorial courts, replaced family wergild payments with royal fines, and imposed the feared murdrum fine of up to forty-six silver marks on hundreds hiding a Norman’s killer. Forest laws across nearly a third of England, especially the New Forest, also fined wood-gathering and blinded deer poachers.</p><p>However, claiming Normans “swept away almost the entire Anglo-Saxon legal system” overnight is unconvincing. England already possessed Europe’s best-organised local policing, which pragmatic Normans preserved. William retained shire courts, hundred courts, and the tithing system of ten villagers over twelve, kept priest-run trial by ordeal with red-hot iron and cold water, and simply swapped earls for Norman sheriffs.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic",
+                "score": "2 / 8 marks",
+                "level": "Level 1 (Simple Assertion)",
+                "badge": "Grade 2–3",
+                "text": "<p>Interpretation A says Normans swept away old English laws and brought trial by battle and Forest laws. Normans really did introduce trial by battle, harsh Forest laws, and the murdrum fine, but they actually kept English shire courts, tithings, and trial by ordeal.</p>",
+                "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
+              },
+              "tier_5m": {
+                "title": "5/8 Developing",
+                "score": "5 / 8 marks",
+                "level": "Level 2–3 (Developed Explanation)",
+                "badge": "Grade 5–6",
+                "text": "<p>Interpretation A is convincing about tough Norman additions: William brought in trial by battle, replaced wergild with royal fines, imposed the forty-six-mark murdrum fine to deter killings, and used Forest laws across nearly a third of England.</p><p>However, saying Normans swept away almost the entire Anglo-Saxon legal system is unconvincing because they kept shire courts, hundred courts, the tithing system for male villagers over twelve, Norman sheriffs in place of earls, and traditional trial by ordeal using hot iron or cold water.</p>",
+                "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 ★",
+                "score": "8 / 8 marks",
+                "level": "Level 4 (Convincing / Sustained Analysis)",
+                "badge": "AQA 2B Benchmark",
+                "text": "<p>Interpretation A is convincing in pointing out the harsh new laws Normans stamped onto England to protect their warrior elite. William introduced trial by battle for serious Norman disputes, built baronial honorial courts, replaced family wergild payments with royal fines, and imposed the feared murdrum fine of up to forty-six silver marks on hundreds hiding a Norman’s killer. Forest laws across nearly a third of England, especially the New Forest, also fined wood-gathering and blinded deer poachers.</p><p>However, claiming Normans “swept away almost the entire Anglo-Saxon legal system” overnight is unconvincing. England already possessed Europe’s best-organised local policing, which pragmatic Normans preserved. William retained shire courts, hundred courts, and the tithing system of ten villagers over twelve, kept priest-run trial by ordeal with red-hot iron and cold water, and simply swapped earls for Norman sheriffs.</p>",
+                "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
+              }
             },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Convincing / Sustained Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Interpretation A is convincing in pointing out the harsh new laws Normans stamped onto England to protect their warrior elite. William introduced trial by battle for serious Norman disputes, built baronial honorial courts, replaced family wergild payments with royal fines, and imposed the feared murdrum fine of up to forty-six silver marks on hundreds hiding a Norman’s killer. Forest laws across nearly a third of England, especially the New Forest, also fined wood-gathering and blinded deer poachers.</p><p>However, claiming Normans “swept away almost the entire Anglo-Saxon legal system” overnight is unconvincing. England already possessed Europe’s best-organised local policing, which pragmatic Normans preserved. William retained shire courts, hundred courts, and the tithing system of ten villagers over twelve, kept priest-run trial by ordeal with red-hot iron and cold water, and simply swapped earls for Norman sheriffs.</p>",
-              "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
+            "mark_scheme": "Level 1 (1–2m): Simple agreement/disagreement or basic fact check. Level 2 (3–4m cap): Paraphrases or explains one point using basic own knowledge. Level 3 (5–6m): Weighs both convincing strengths and limits/exaggerations. Level 4 (7–8m): Complex, sustained evaluation judging overall convincingness purely via contextual knowledge.",
+            "scaffolding": {
+              "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "C1",
+                  "name": "Test Convincing Claims (AO4)",
+                  "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
+                },
+                {
+                  "letter": "C2",
+                  "name": "Test Limits & Verdict (AO4)",
+                  "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
+                "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
+                "Overall, Interpretation A is partially/largely convincing because..."
+              ],
+              "connectives_label": "Evaluation Connectives",
+              "connectives_bank": [
+                "Tested against own knowledge",
+                "This is supported by",
+                "However, it exaggerates",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Trial by ordeal",
+                "Trial by battle",
+                "Murdrum fine",
+                "Forest laws",
+                "New Forest",
+                "Domesday Book",
+                "Oath of Salisbury",
+                "Tithing"
+              ]
             }
           },
-          "mark_scheme": "Level 1 (1–2m): Simple agreement/disagreement or basic fact check. Level 2 (3–4m cap): Paraphrases or explains one point using basic own knowledge. Level 3 (5–6m): Weighs both convincing strengths and limits/exaggerations. Level 4 (7–8m): Complex, sustained evaluation judging overall convincingness purely via contextual knowledge.",
-          "scaffolding": {
-            "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "C1",
-                "name": "Test Convincing Claims (AO4)",
-                "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
+          {
+            "id": "aqa_norman_england_l06_q2",
+            "type": "aqa_importance_8",
+            "typeLabel": "AQA Paper 2B • Q2 Explain Importance (8 Marks)",
+            "marks": 8,
+            "spag": 0,
+            "question": "Explain what was important about the Domesday Book (1085–1086) for Norman royal control. [8 marks]",
+            "prompt": "Write two sharp PEEL paragraphs explaining two distinct reasons WHY the person, reform, or event mattered—tracing immediate effects AND wider Norman consequences.",
+            "examiner_tip": "Pure narrative description of what happened without explaining importance or consequences is capped at Level 2 (max 4/8). Open paragraphs with \"First, X was important because...\" and connect directly to royal control, feudal land, law, or Church authority.",
+            "model": "<p>The Domesday Book was hugely important first because it strengthened royal finances during an invasion crisis. Ordered at Gloucester in Christmas 1085 when King Cnut IV of Denmark and Flanders threatened invasion, William needed every shilling to hire mercenaries. Seven teams of commissioners rode circuits for eight months across 13,418 settlements, questioning sworn English and French panels under oath to count ploughs and peasants. Exposing under-taxed manors enabled William and later William II Rufus to squeeze Danegeld and reliefs without barons hiding income.</p><p>Second, Domesday completed the legal conquest of England. Recorded in Winchester’s Great and Little Domesday volumes, its sworn verdicts settled land disputes comparing Edward’s reign against 1086 with no right of appeal—hence “Day of Final Judgement”. Paired with the August 1086 Salisbury Oath, it legalised twenty years of Norman seizures.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic",
+                "score": "2 / 8 marks",
+                "level": "Level 1 (Simple Assertion)",
+                "badge": "Grade 2–3",
+                "text": "<p>The Domesday Book was important because in 1085 and 1086 royal commissioners rode across England counting settlements, ploughs, and peasants under oath. This helped King William check who owned each manor and raise heavy Danegeld taxes when King Cnut IV of Denmark threatened to invade.</p>",
+                "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
               },
-              {
-                "letter": "C2",
-                "name": "Test Limits & Verdict (AO4)",
-                "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
+              "tier_5m": {
+                "title": "5/8 Developing",
+                "score": "5 / 8 marks",
+                "level": "Level 2–3 (Developed Explanation)",
+                "badge": "Grade 5–6",
+                "text": "<p>The Domesday Book was important financially because William ordered it at Christmas 1085 when King Cnut IV of Denmark and Flanders threatened to invade. Seven teams of commissioners inspected 13,418 English settlements in eight months so William could count ploughs and peasants and charge full Danegeld taxes and feudal reliefs.</p><p>It was also important legally because Great and Little Domesday kept at Winchester recorded who held every manor under Edward and in 1086, leaving no appeal against its decisions and legalising twenty years of Norman land grabs.</p>",
+                "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 ★",
+                "score": "8 / 8 marks",
+                "level": "Level 4 (Convincing / Sustained Analysis)",
+                "badge": "AQA 2B Benchmark",
+                "text": "<p>The Domesday Book was hugely important first because it strengthened royal finances during an invasion crisis. Ordered at Gloucester in Christmas 1085 when King Cnut IV of Denmark and Flanders threatened invasion, William needed every shilling to hire mercenaries. Seven teams of commissioners rode circuits for eight months across 13,418 settlements, questioning sworn English and French panels under oath to count ploughs and peasants. Exposing under-taxed manors enabled William and later William II Rufus to squeeze Danegeld and reliefs without barons hiding income.</p><p>Second, Domesday completed the legal conquest of England. Recorded in Winchester’s Great and Little Domesday volumes, its sworn verdicts settled land disputes comparing Edward’s reign against 1086 with no right of appeal—hence “Day of Final Judgement”. Paired with the August 1086 Salisbury Oath, it legalised twenty years of Norman seizures.</p>",
+                "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
               }
-            ],
-            "sentence_starters": [
-              "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
-              "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
-              "Overall, Interpretation A is partially/largely convincing because..."
-            ],
-            "connectives_label": "Evaluation Connectives",
-            "connectives_bank": [
-              "Tested against own knowledge",
-              "This is supported by",
-              "However, it exaggerates",
-              "Overall"
-            ],
-            "vocab_bank": [
-              "Trial by ordeal",
-              "Trial by battle",
-              "Murdrum fine",
-              "Forest laws",
-              "New Forest",
-              "Domesday Book",
-              "Oath of Salisbury",
-              "Tithing"
-            ]
-          }
-        },
-        {
-          "id": "aqa_norman_england_l06_q2",
-          "type": "aqa_importance_8",
-          "typeLabel": "AQA Paper 2B • Q2 Explain Importance (8 Marks)",
-          "marks": 8,
-          "spag": 0,
-          "question": "Explain what was important about the Domesday Book (1085–1086) for Norman royal control. [8 marks]",
-          "prompt": "Write two sharp PEEL paragraphs explaining two distinct reasons WHY the person, reform, or event mattered—tracing immediate effects AND wider Norman consequences.",
-          "examiner_tip": "Pure narrative description of what happened without explaining importance or consequences is capped at Level 2 (max 4/8). Open paragraphs with \"First, X was important because...\" and connect directly to royal control, feudal land, law, or Church authority.",
-          "model": "<p>The Domesday Book was hugely important first because it strengthened royal finances during an invasion crisis. Ordered at Gloucester in Christmas 1085 when King Cnut IV of Denmark and Flanders threatened invasion, William needed every shilling to hire mercenaries. Seven teams of commissioners rode circuits for eight months across 13,418 settlements, questioning sworn English and French panels under oath to count ploughs and peasants. Exposing under-taxed manors enabled William and later William II Rufus to squeeze Danegeld and reliefs without barons hiding income.</p><p>Second, Domesday completed the legal conquest of England. Recorded in Winchester’s Great and Little Domesday volumes, its sworn verdicts settled land disputes comparing Edward’s reign against 1086 with no right of appeal—hence “Day of Final Judgement”. Paired with the August 1086 Salisbury Oath, it legalised twenty years of Norman seizures.</p>",
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>The Domesday Book was important because in 1085 and 1086 royal commissioners rode across England counting settlements, ploughs, and peasants under oath. This helped King William check who owned each manor and raise heavy Danegeld taxes when King Cnut IV of Denmark threatened to invade.</p>",
-              "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>The Domesday Book was important financially because William ordered it at Christmas 1085 when King Cnut IV of Denmark and Flanders threatened to invade. Seven teams of commissioners inspected 13,418 English settlements in eight months so William could count ploughs and peasants and charge full Danegeld taxes and feudal reliefs.</p><p>It was also important legally because Great and Little Domesday kept at Winchester recorded who held every manor under Edward and in 1086, leaving no appeal against its decisions and legalising twenty years of Norman land grabs.</p>",
-              "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Convincing / Sustained Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>The Domesday Book was hugely important first because it strengthened royal finances during an invasion crisis. Ordered at Gloucester in Christmas 1085 when King Cnut IV of Denmark and Flanders threatened invasion, William needed every shilling to hire mercenaries. Seven teams of commissioners rode circuits for eight months across 13,418 settlements, questioning sworn English and French panels under oath to count ploughs and peasants. Exposing under-taxed manors enabled William and later William II Rufus to squeeze Danegeld and reliefs without barons hiding income.</p><p>Second, Domesday completed the legal conquest of England. Recorded in Winchester’s Great and Little Domesday volumes, its sworn verdicts settled land disputes comparing Edward’s reign against 1086 with no right of appeal—hence “Day of Final Judgement”. Paired with the August 1086 Salisbury Oath, it legalised twenty years of Norman seizures.</p>",
-              "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
+            "mark_scheme": "Level 1 (1–2m): Simple descriptive facts. Level 2 (3–4m cap): Descriptive story or explains one basic reason for importance. Level 3 (5–6m): Explains two developed reasons with precise Norman details. Level 4 (7–8m): Analyses immediate and broader structural importance across Norman England.",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "First Consequence (AO1 + AO2)",
+                  "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
+                },
+                {
+                  "letter": "2",
+                  "name": "Second Consequence & Wider Context",
+                  "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, this was important because it immediately changed...",
+                "Second, it had wider consequences across the reign because...",
+                "Taken together, its overall importance lay in how it..."
+              ],
+              "connectives_label": "Consequence Connectives",
+              "connectives_bank": [
+                "This mattered because",
+                "As a direct result",
+                "More widely",
+                "Consequently"
+              ],
+              "vocab_bank": [
+                "Trial by ordeal",
+                "Trial by battle",
+                "Murdrum fine",
+                "Forest laws",
+                "New Forest",
+                "Domesday Book",
+                "Oath of Salisbury",
+                "Tithing"
+              ]
             }
           },
-          "mark_scheme": "Level 1 (1–2m): Simple descriptive facts. Level 2 (3–4m cap): Descriptive story or explains one basic reason for importance. Level 3 (5–6m): Explains two developed reasons with precise Norman details. Level 4 (7–8m): Analyses immediate and broader structural importance across Norman England.",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "scaffolding": {
-            "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "1",
-                "name": "First Consequence (AO1 + AO2)",
-                "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
+          {
+            "id": "aqa_norman_england_l06_q3",
+            "type": "aqa_account_8",
+            "typeLabel": "AQA Paper 2B • Q3 Analytical Account (8 Marks)",
+            "marks": 8,
+            "spag": 0,
+            "question": "Write an account of the ways in which Forest laws and legal changes affected English society under Norman rule. [8 marks]",
+            "prompt": "Build an analytical sequence showing HOW events developed over time—linking triggers, turning points, and wider political/social outcomes.",
+            "examiner_tip": "A chronological list or descriptive story without explaining causal links between stages is capped at Level 2 (max 4/8). Use explicit connectives (\"This crisis forced...\", \"As a direct consequence...\") across steps.",
+            "model": "<p>Immediately after 1066, Norman kings blended familiar Anglo-Saxon policing with harsh conquerors’ laws that deepened fear across English hundreds. While shire courts, hundred courts, tithings, and trial by ordeal continued, Normans added baronial honorial courts, warrior trial by battle, and higher execution and mutilation rates. Replacing family wergild with royal fines and imposing up to forty-six silver marks in murdrum fines on hundreds hiding a Norman’s killer forced villages to police themselves under collective threat.</p><p>From the 1070s onward, expanding Forest laws across nearly a third of England—led by Hampshire’s New Forest—caused bitter rural hardship. Villagers lost cleared hamlets and parish churches, were banned from carrying bows, cutting firewood, or fencing crops against deer, and faced blinding for killing stags. By 1086, Domesday Book sealed these pressures by auditing wealth down to individual villagers.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic",
+                "score": "2 / 8 marks",
+                "level": "Level 1 (Simple Assertion)",
+                "badge": "Grade 2–3",
+                "text": "<p>After 1066, Normans kept shire courts and trial by ordeal, but added trial by battle and the murdrum fine. They also created royal Forest laws like the New Forest, banning peasants from cutting firewood, carrying bows, or hunting deer without harsh punishment.</p>",
+                "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
               },
-              {
-                "letter": "2",
-                "name": "Second Consequence & Wider Context",
-                "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
+              "tier_5m": {
+                "title": "5/8 Developing",
+                "score": "5 / 8 marks",
+                "level": "Level 2–3 (Developed Explanation)",
+                "badge": "Grade 5–6",
+                "text": "<p>After 1066, Normans kept local shire courts, tithings, and trial by ordeal, but added trial by battle and baronial honorial courts. They also replaced family wergild with royal fines and used the forty-six-mark murdrum fine to punish whole hundreds if a Norman’s killer escaped past five days.</p><p>Later, William I and Rufus imposed Forest laws over nearly a third of England, including Hampshire’s New Forest. Chroniclers claimed hamlets were cleared for deer, and peasants could not carry bows, cut firewood, or keep unclipped dogs, facing blinding for poaching.</p>",
+                "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 ★",
+                "score": "8 / 8 marks",
+                "level": "Level 4 (Convincing / Sustained Analysis)",
+                "badge": "AQA 2B Benchmark",
+                "text": "<p>Immediately after 1066, Norman kings blended familiar Anglo-Saxon policing with harsh conquerors’ laws that deepened fear across English hundreds. While shire courts, hundred courts, tithings, and trial by ordeal continued, Normans added baronial honorial courts, warrior trial by battle, and higher execution and mutilation rates. Replacing family wergild with royal fines and imposing up to forty-six silver marks in murdrum fines on hundreds hiding a Norman’s killer forced villages to police themselves under collective threat.</p><p>From the 1070s onward, expanding Forest laws across nearly a third of England—led by Hampshire’s New Forest—caused bitter rural hardship. Villagers lost cleared hamlets and parish churches, were banned from carrying bows, cutting firewood, or fencing crops against deer, and faced blinding for killing stags. By 1086, Domesday Book sealed these pressures by auditing wealth down to individual villagers.</p>",
+                "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
               }
-            ],
-            "sentence_starters": [
-              "First, this was important because it immediately changed...",
-              "Second, it had wider consequences across the reign because...",
-              "Taken together, its overall importance lay in how it..."
-            ],
-            "connectives_label": "Consequence Connectives",
-            "connectives_bank": [
-              "This mattered because",
-              "As a direct result",
-              "More widely",
-              "Consequently"
-            ],
-            "vocab_bank": [
-              "Trial by ordeal",
-              "Trial by battle",
-              "Murdrum fine",
-              "Forest laws",
-              "New Forest",
-              "Domesday Book",
-              "Oath of Salisbury",
-              "Tithing"
-            ]
-          }
-        },
-        {
-          "id": "aqa_norman_england_l06_q3",
-          "type": "aqa_account_8",
-          "typeLabel": "AQA Paper 2B • Q3 Analytical Account (8 Marks)",
-          "marks": 8,
-          "spag": 0,
-          "question": "Write an account of the ways in which Forest laws and legal changes affected English society under Norman rule. [8 marks]",
-          "prompt": "Build an analytical sequence showing HOW events developed over time—linking triggers, turning points, and wider political/social outcomes.",
-          "examiner_tip": "A chronological list or descriptive story without explaining causal links between stages is capped at Level 2 (max 4/8). Use explicit connectives (\"This crisis forced...\", \"As a direct consequence...\") across steps.",
-          "model": "<p>Immediately after 1066, Norman kings blended familiar Anglo-Saxon policing with harsh conquerors’ laws that deepened fear across English hundreds. While shire courts, hundred courts, tithings, and trial by ordeal continued, Normans added baronial honorial courts, warrior trial by battle, and higher execution and mutilation rates. Replacing family wergild with royal fines and imposing up to forty-six silver marks in murdrum fines on hundreds hiding a Norman’s killer forced villages to police themselves under collective threat.</p><p>From the 1070s onward, expanding Forest laws across nearly a third of England—led by Hampshire’s New Forest—caused bitter rural hardship. Villagers lost cleared hamlets and parish churches, were banned from carrying bows, cutting firewood, or fencing crops against deer, and faced blinding for killing stags. By 1086, Domesday Book sealed these pressures by auditing wealth down to individual villagers.</p>",
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>After 1066, Normans kept shire courts and trial by ordeal, but added trial by battle and the murdrum fine. They also created royal Forest laws like the New Forest, banning peasants from cutting firewood, carrying bows, or hunting deer without harsh punishment.</p>",
-              "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>After 1066, Normans kept local shire courts, tithings, and trial by ordeal, but added trial by battle and baronial honorial courts. They also replaced family wergild with royal fines and used the forty-six-mark murdrum fine to punish whole hundreds if a Norman’s killer escaped past five days.</p><p>Later, William I and Rufus imposed Forest laws over nearly a third of England, including Hampshire’s New Forest. Chroniclers claimed hamlets were cleared for deer, and peasants could not carry bows, cut firewood, or keep unclipped dogs, facing blinding for poaching.</p>",
-              "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Convincing / Sustained Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Immediately after 1066, Norman kings blended familiar Anglo-Saxon policing with harsh conquerors’ laws that deepened fear across English hundreds. While shire courts, hundred courts, tithings, and trial by ordeal continued, Normans added baronial honorial courts, warrior trial by battle, and higher execution and mutilation rates. Replacing family wergild with royal fines and imposing up to forty-six silver marks in murdrum fines on hundreds hiding a Norman’s killer forced villages to police themselves under collective threat.</p><p>From the 1070s onward, expanding Forest laws across nearly a third of England—led by Hampshire’s New Forest—caused bitter rural hardship. Villagers lost cleared hamlets and parish churches, were banned from carrying bows, cutting firewood, or fencing crops against deer, and faced blinding for killing stags. By 1086, Domesday Book sealed these pressures by auditing wealth down to individual villagers.</p>",
-              "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
+            "mark_scheme": "Level 1 (1–2m): Basic chronological description. Level 2 (3–4m cap): Descriptive sequence or one cause/change without wider causal links. Level 3 (5–6m): Analytical account showing connected causation across multiple stages. Level 4 (7–8m): Coherent, complex sequence evaluating cause, consequence, and long-term impact.",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Lesson 6 (p. 13)",
+            "scaffolding": {
+              "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Opening Cause / Stage 1 (AO1 + AO2)",
+                  "prompt": "Explain how the crisis or development began using precise names, dates, and events."
+                },
+                {
+                  "letter": "2",
+                  "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
+                  "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "This development began when... which created immediate pressure because...",
+                "As a direct consequence, this escalated into... forcing...",
+                "Ultimately, these connected stages reshaped the wider situation because..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "As a direct consequence",
+                "This triggered",
+                "Which in turn forced",
+                "Escalating into"
+              ],
+              "vocab_bank": [
+                "Trial by ordeal",
+                "Trial by battle",
+                "Murdrum fine",
+                "Forest laws",
+                "New Forest",
+                "Domesday Book",
+                "Oath of Salisbury",
+                "Tithing"
+              ]
             }
-          },
-          "mark_scheme": "Level 1 (1–2m): Basic chronological description. Level 2 (3–4m cap): Descriptive sequence or one cause/change without wider causal links. Level 3 (5–6m): Analytical account showing connected causation across multiple stages. Level 4 (7–8m): Coherent, complex sequence evaluating cause, consequence, and long-term impact.",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Workbook • Lesson 6 (p. 13)",
-          "scaffolding": {
-            "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "1",
-                "name": "Opening Cause / Stage 1 (AO1 + AO2)",
-                "prompt": "Explain how the crisis or development began using precise names, dates, and events."
-              },
-              {
-                "letter": "2",
-                "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
-                "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
-              }
-            ],
-            "sentence_starters": [
-              "This development began when... which created immediate pressure because...",
-              "As a direct consequence, this escalated into... forcing...",
-              "Ultimately, these connected stages reshaped the wider situation because..."
-            ],
-            "connectives_label": "Causal Connectives",
-            "connectives_bank": [
-              "As a direct consequence",
-              "This triggered",
-              "Which in turn forced",
-              "Escalating into"
-            ],
-            "vocab_bank": [
-              "Trial by ordeal",
-              "Trial by battle",
-              "Murdrum fine",
-              "Forest laws",
-              "New Forest",
-              "Domesday Book",
-              "Oath of Salisbury",
-              "Tithing"
-            ]
           }
-        }
-      ],
+        ]
+      },
       "teacher_notes": {
         "primer": "Compare continuity and change in Anglo-Saxon and Norman justice (ordeal, trial by battle, murdrum fine) and evaluate the purpose, impact, and significance of Forest laws and the Domesday Book (1085–1086). Spec Anchor (KT 2.2): 2.2 Anglo-Saxon and Norman government systems, justice, trial by ordeal, trial by battle, and the murdrum fine; the Domesday Book (1085–1086) and Forest laws: purpose, impact, and significance for royal control.",
         "misconceptions": [
@@ -9271,247 +9301,252 @@ const unitData = {
           "explanation": "Continuity in quiet counties contrasted sharply with scorched march routes and decades of northern waste."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "aqa_norman_england_l07_q1",
-          "type": "aqa_interpretation_8",
-          "typeLabel": "AQA Paper 2B • Q1 Convincing Interpretation (8 Marks)",
-          "marks": 8,
-          "spag": 0,
-          "source_extract": {
-            "label": "Interpretation A",
-            "author": "Adapted from a modern rural history overview (2018)",
-            "text": "Apart from swapping an English earl for a French baron, nothing really changed in English villages after 1066. Peasants ploughed the same fields, ate the same food, lived in the same huts, and barely noticed the Norman Conquest."
-          },
-          "question": "How convincing is Interpretation A about continuity and change in village life under the Normans? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
-          "prompt": "Evaluate how far Interpretation A is convincing using your OWN contextual knowledge ONLY—test both accurate claims AND exaggeration or omissions. Strictly ZERO author/date provenance!",
-          "examiner_tip": "AQA Paper 2B Q1 awards zero marks for author bias or provenance, and simply paraphrasing claims without detailed contextual testing is capped at Level 2 (max 4/8). Quote specific claims inside Interpretation A and test them against c1066–c1100 facts.",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Workbook • Lesson 7 (p. 15)",
-          "model": "<p>Interpretation A is convincing about everyday physical continuity in quiet lowland villages. Because Norman lords needed profitable manors, peasants still rotated wheat, barley, oats, and fallow pasture across two or three open fields in scattered strips under English reeves leading eight yoked oxen. Diets of coarse barley or rye bread, vegetable pottage, salted herring, and weak ale stayed plain, while families still lived in smoky wattle-and-daub cottages beside village bells.</p><p>However, claiming villagers “barely noticed” the Conquest is unconvincing. Even on untouched manors, Norman lords raised cash rents, imposed mill and bread-oven fees, and pushed free English ceorls into tied unfree villeins, while rebuilding timber churches in limestone. Furthermore, Forest laws blocked hunting, 1066 marches scorched Sussex, Kent, and Berkshire, and the 1069–70 Harrying left a third of Yorkshire “waste” in 1086.</p>",
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>Interpretation A says nothing changed for villagers except having a French lord. Peasants still ploughed open fields, ate barley bread and vegetable pottage, and lived in wattle-and-daub huts, but rents went up, free ceorls lost freedom, and Yorkshire suffered badly.</p>",
-              "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2B (8145/2B/A) Exam Practice",
+        "tariff": "8m + 8m + 8m",
+        "paper_code": "8145/2B/A",
+        "questions": [
+          {
+            "id": "aqa_norman_england_l07_q1",
+            "type": "aqa_interpretation_8",
+            "typeLabel": "AQA Paper 2B • Q1 Convincing Interpretation (8 Marks)",
+            "marks": 8,
+            "spag": 0,
+            "source_extract": {
+              "label": "Interpretation A",
+              "author": "Adapted from a modern rural history overview (2018)",
+              "text": "Apart from swapping an English earl for a French baron, nothing really changed in English villages after 1066. Peasants ploughed the same fields, ate the same food, lived in the same huts, and barely noticed the Norman Conquest."
             },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Interpretation A is convincing about physical routines in peaceful villages: English reeves still oversaw open-field strip farming with eight oxen, families ate barley bread and pottage, and villagers lived in smoky thatched wattle-and-daub cottages.</p><p>However, claiming peasants “barely noticed” the Conquest is unconvincing because new Norman lords raised cash rents, charged mill and bread-oven fees, and turned free ceorls into tied unfree villeins, while Forest laws blocked hunting and the 1069–70 Harrying left one-third of Yorkshire marked “waste”.</p>",
-              "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
+            "question": "How convincing is Interpretation A about continuity and change in village life under the Normans? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+            "prompt": "Evaluate how far Interpretation A is convincing using your OWN contextual knowledge ONLY—test both accurate claims AND exaggeration or omissions. Strictly ZERO author/date provenance!",
+            "examiner_tip": "AQA Paper 2B Q1 awards zero marks for author bias or provenance, and simply paraphrasing claims without detailed contextual testing is capped at Level 2 (max 4/8). Quote specific claims inside Interpretation A and test them against c1066–c1100 facts.",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Lesson 7 (p. 15)",
+            "model": "<p>Interpretation A is convincing about everyday physical continuity in quiet lowland villages. Because Norman lords needed profitable manors, peasants still rotated wheat, barley, oats, and fallow pasture across two or three open fields in scattered strips under English reeves leading eight yoked oxen. Diets of coarse barley or rye bread, vegetable pottage, salted herring, and weak ale stayed plain, while families still lived in smoky wattle-and-daub cottages beside village bells.</p><p>However, claiming villagers “barely noticed” the Conquest is unconvincing. Even on untouched manors, Norman lords raised cash rents, imposed mill and bread-oven fees, and pushed free English ceorls into tied unfree villeins, while rebuilding timber churches in limestone. Furthermore, Forest laws blocked hunting, 1066 marches scorched Sussex, Kent, and Berkshire, and the 1069–70 Harrying left a third of Yorkshire “waste” in 1086.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic",
+                "score": "2 / 8 marks",
+                "level": "Level 1 (Simple Assertion)",
+                "badge": "Grade 2–3",
+                "text": "<p>Interpretation A says nothing changed for villagers except having a French lord. Peasants still ploughed open fields, ate barley bread and vegetable pottage, and lived in wattle-and-daub huts, but rents went up, free ceorls lost freedom, and Yorkshire suffered badly.</p>",
+                "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
+              },
+              "tier_5m": {
+                "title": "5/8 Developing",
+                "score": "5 / 8 marks",
+                "level": "Level 2–3 (Developed Explanation)",
+                "badge": "Grade 5–6",
+                "text": "<p>Interpretation A is convincing about physical routines in peaceful villages: English reeves still oversaw open-field strip farming with eight oxen, families ate barley bread and pottage, and villagers lived in smoky thatched wattle-and-daub cottages.</p><p>However, claiming peasants “barely noticed” the Conquest is unconvincing because new Norman lords raised cash rents, charged mill and bread-oven fees, and turned free ceorls into tied unfree villeins, while Forest laws blocked hunting and the 1069–70 Harrying left one-third of Yorkshire marked “waste”.</p>",
+                "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 ★",
+                "score": "8 / 8 marks",
+                "level": "Level 4 (Convincing / Sustained Analysis)",
+                "badge": "AQA 2B Benchmark",
+                "text": "<p>Interpretation A is convincing about everyday physical continuity in quiet lowland villages. Because Norman lords needed profitable manors, peasants still rotated wheat, barley, oats, and fallow pasture across two or three open fields in scattered strips under English reeves leading eight yoked oxen. Diets of coarse barley or rye bread, vegetable pottage, salted herring, and weak ale stayed plain, while families still lived in smoky wattle-and-daub cottages beside village bells.</p><p>However, claiming villagers “barely noticed” the Conquest is unconvincing. Even on untouched manors, Norman lords raised cash rents, imposed mill and bread-oven fees, and pushed free English ceorls into tied unfree villeins, while rebuilding timber churches in limestone. Furthermore, Forest laws blocked hunting, 1066 marches scorched Sussex, Kent, and Berkshire, and the 1069–70 Harrying left a third of Yorkshire “waste” in 1086.</p>",
+                "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
+              }
             },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Convincing / Sustained Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Interpretation A is convincing about everyday physical continuity in quiet lowland villages. Because Norman lords needed profitable manors, peasants still rotated wheat, barley, oats, and fallow pasture across two or three open fields in scattered strips under English reeves leading eight yoked oxen. Diets of coarse barley or rye bread, vegetable pottage, salted herring, and weak ale stayed plain, while families still lived in smoky wattle-and-daub cottages beside village bells.</p><p>However, claiming villagers “barely noticed” the Conquest is unconvincing. Even on untouched manors, Norman lords raised cash rents, imposed mill and bread-oven fees, and pushed free English ceorls into tied unfree villeins, while rebuilding timber churches in limestone. Furthermore, Forest laws blocked hunting, 1066 marches scorched Sussex, Kent, and Berkshire, and the 1069–70 Harrying left a third of Yorkshire “waste” in 1086.</p>",
-              "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
+            "mark_scheme": "Level 1 (1–2m): Simple agreement/disagreement or basic fact check. Level 2 (3–4m cap): Paraphrases or explains one point using basic own knowledge. Level 3 (5–6m): Weighs both convincing strengths and limits/exaggerations. Level 4 (7–8m): Complex, sustained evaluation judging overall convincingness purely via contextual knowledge.",
+            "scaffolding": {
+              "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "C1",
+                  "name": "Test Convincing Claims (AO4)",
+                  "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
+                },
+                {
+                  "letter": "C2",
+                  "name": "Test Limits & Verdict (AO4)",
+                  "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
+                "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
+                "Overall, Interpretation A is partially/largely convincing because..."
+              ],
+              "connectives_label": "Evaluation Connectives",
+              "connectives_bank": [
+                "Tested against own knowledge",
+                "This is supported by",
+                "However, it exaggerates",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Open-field system",
+                "Reeve",
+                "Pottage",
+                "Wattle and daub",
+                "Cottars and bordars",
+                "Regional devastation",
+                "Domesday waste",
+                "Mill monopoly"
+              ]
             }
           },
-          "mark_scheme": "Level 1 (1–2m): Simple agreement/disagreement or basic fact check. Level 2 (3–4m cap): Paraphrases or explains one point using basic own knowledge. Level 3 (5–6m): Weighs both convincing strengths and limits/exaggerations. Level 4 (7–8m): Complex, sustained evaluation judging overall convincingness purely via contextual knowledge.",
-          "scaffolding": {
-            "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "C1",
-                "name": "Test Convincing Claims (AO4)",
-                "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
+          {
+            "id": "aqa_norman_england_l07_q2",
+            "type": "aqa_importance_8",
+            "typeLabel": "AQA Paper 2B • Q2 Explain Importance (8 Marks)",
+            "marks": 8,
+            "spag": 0,
+            "question": "Explain what was important about social and economic changes in rural villages under Norman rule. [8 marks]",
+            "prompt": "Write two sharp PEEL paragraphs explaining two distinct reasons WHY the person, reform, or event mattered—tracing immediate effects AND wider Norman consequences.",
+            "examiner_tip": "Pure narrative description of what happened without explaining importance or consequences is capped at Level 2 (max 4/8). Open paragraphs with \"First, X was important because...\" and connect directly to royal control, feudal land, law, or Church authority.",
+            "model": "<p>Economic changes in rural villages were vitally important first because peasant surpluses paid for Norman rule across England and France. Although open-field ploughing remained under English reeves, French bailiffs and Norman lords pushed up manor values in Domesday Book by raising cash rents, charging mandatory watermill and bread-oven fees, and demanding strict unpaid labour. Because wealth drained away to fund Normandy wars and stone castles, peasants worked harder for plain barley bread and pottage while Norman lords rebuilt timber parish churches in carved limestone.</p><p>Second, social and regional changes permanently altered rural life. Many once-independent English ceorls were squeezed downward into tied unfree villeins unable to leave freely, while Forest laws stopped villagers hunting rabbits or deer. Meanwhile, war and border raids scarred Sussex, Kent, Berkshire, Herefordshire, Shropshire, and a third of Yorkshire marked “waste” in 1086.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic",
+                "score": "2 / 8 marks",
+                "level": "Level 1 (Simple Assertion)",
+                "badge": "Grade 2–3",
+                "text": "<p>Rural changes were important because new Norman lords needed cash for castles and Normandy wars, so they made English peasants pay higher cash rents and fees for watermills and ovens. Many free ceorls also sank into unfree villeins, and Yorkshire villages suffered severe devastation after 1069.</p>",
+                "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
               },
-              {
-                "letter": "C2",
-                "name": "Test Limits & Verdict (AO4)",
-                "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
+              "tier_5m": {
+                "title": "5/8 Developing",
+                "score": "5 / 8 marks",
+                "level": "Level 2–3 (Developed Explanation)",
+                "badge": "Grade 5–6",
+                "text": "<p>Economic changes in villages were important because new Norman lords needed silver for Normandy wars and stone castles, so they raised cash rents and charged villagers steep fees to use the lord’s watermill and bread oven. Domesday Book shows many manor values rose as village wealth drained away to France.</p><p>Social changes were also important because many free English ceorls were squeezed down into tied unfree villeins unable to leave or marry without fines, while war and Harrying left Sussex, Welsh border shires, and a third of Yorkshire scarred as “waste”.</p>",
+                "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 ★",
+                "score": "8 / 8 marks",
+                "level": "Level 4 (Convincing / Sustained Analysis)",
+                "badge": "AQA 2B Benchmark",
+                "text": "<p>Economic changes in rural villages were vitally important first because peasant surpluses paid for Norman rule across England and France. Although open-field ploughing remained under English reeves, French bailiffs and Norman lords pushed up manor values in Domesday Book by raising cash rents, charging mandatory watermill and bread-oven fees, and demanding strict unpaid labour. Because wealth drained away to fund Normandy wars and stone castles, peasants worked harder for plain barley bread and pottage while Norman lords rebuilt timber parish churches in carved limestone.</p><p>Second, social and regional changes permanently altered rural life. Many once-independent English ceorls were squeezed downward into tied unfree villeins unable to leave freely, while Forest laws stopped villagers hunting rabbits or deer. Meanwhile, war and border raids scarred Sussex, Kent, Berkshire, Herefordshire, Shropshire, and a third of Yorkshire marked “waste” in 1086.</p>",
+                "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
               }
-            ],
-            "sentence_starters": [
-              "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
-              "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
-              "Overall, Interpretation A is partially/largely convincing because..."
-            ],
-            "connectives_label": "Evaluation Connectives",
-            "connectives_bank": [
-              "Tested against own knowledge",
-              "This is supported by",
-              "However, it exaggerates",
-              "Overall"
-            ],
-            "vocab_bank": [
-              "Open-field system",
-              "Reeve",
-              "Pottage",
-              "Wattle and daub",
-              "Cottars and bordars",
-              "Regional devastation",
-              "Domesday waste",
-              "Mill monopoly"
-            ]
-          }
-        },
-        {
-          "id": "aqa_norman_england_l07_q2",
-          "type": "aqa_importance_8",
-          "typeLabel": "AQA Paper 2B • Q2 Explain Importance (8 Marks)",
-          "marks": 8,
-          "spag": 0,
-          "question": "Explain what was important about social and economic changes in rural villages under Norman rule. [8 marks]",
-          "prompt": "Write two sharp PEEL paragraphs explaining two distinct reasons WHY the person, reform, or event mattered—tracing immediate effects AND wider Norman consequences.",
-          "examiner_tip": "Pure narrative description of what happened without explaining importance or consequences is capped at Level 2 (max 4/8). Open paragraphs with \"First, X was important because...\" and connect directly to royal control, feudal land, law, or Church authority.",
-          "model": "<p>Economic changes in rural villages were vitally important first because peasant surpluses paid for Norman rule across England and France. Although open-field ploughing remained under English reeves, French bailiffs and Norman lords pushed up manor values in Domesday Book by raising cash rents, charging mandatory watermill and bread-oven fees, and demanding strict unpaid labour. Because wealth drained away to fund Normandy wars and stone castles, peasants worked harder for plain barley bread and pottage while Norman lords rebuilt timber parish churches in carved limestone.</p><p>Second, social and regional changes permanently altered rural life. Many once-independent English ceorls were squeezed downward into tied unfree villeins unable to leave freely, while Forest laws stopped villagers hunting rabbits or deer. Meanwhile, war and border raids scarred Sussex, Kent, Berkshire, Herefordshire, Shropshire, and a third of Yorkshire marked “waste” in 1086.</p>",
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>Rural changes were important because new Norman lords needed cash for castles and Normandy wars, so they made English peasants pay higher cash rents and fees for watermills and ovens. Many free ceorls also sank into unfree villeins, and Yorkshire villages suffered severe devastation after 1069.</p>",
-              "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Economic changes in villages were important because new Norman lords needed silver for Normandy wars and stone castles, so they raised cash rents and charged villagers steep fees to use the lord’s watermill and bread oven. Domesday Book shows many manor values rose as village wealth drained away to France.</p><p>Social changes were also important because many free English ceorls were squeezed down into tied unfree villeins unable to leave or marry without fines, while war and Harrying left Sussex, Welsh border shires, and a third of Yorkshire scarred as “waste”.</p>",
-              "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Convincing / Sustained Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Economic changes in rural villages were vitally important first because peasant surpluses paid for Norman rule across England and France. Although open-field ploughing remained under English reeves, French bailiffs and Norman lords pushed up manor values in Domesday Book by raising cash rents, charging mandatory watermill and bread-oven fees, and demanding strict unpaid labour. Because wealth drained away to fund Normandy wars and stone castles, peasants worked harder for plain barley bread and pottage while Norman lords rebuilt timber parish churches in carved limestone.</p><p>Second, social and regional changes permanently altered rural life. Many once-independent English ceorls were squeezed downward into tied unfree villeins unable to leave freely, while Forest laws stopped villagers hunting rabbits or deer. Meanwhile, war and border raids scarred Sussex, Kent, Berkshire, Herefordshire, Shropshire, and a third of Yorkshire marked “waste” in 1086.</p>",
-              "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
+            "mark_scheme": "Level 1 (1–2m): Simple descriptive facts. Level 2 (3–4m cap): Descriptive story or explains one basic reason for importance. Level 3 (5–6m): Explains two developed reasons with precise Norman details. Level 4 (7–8m): Analyses immediate and broader structural importance across Norman England.",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "First Consequence (AO1 + AO2)",
+                  "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
+                },
+                {
+                  "letter": "2",
+                  "name": "Second Consequence & Wider Context",
+                  "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, this was important because it immediately changed...",
+                "Second, it had wider consequences across the reign because...",
+                "Taken together, its overall importance lay in how it..."
+              ],
+              "connectives_label": "Consequence Connectives",
+              "connectives_bank": [
+                "This mattered because",
+                "As a direct result",
+                "More widely",
+                "Consequently"
+              ],
+              "vocab_bank": [
+                "Open-field system",
+                "Reeve",
+                "Pottage",
+                "Wattle and daub",
+                "Cottars and bordars",
+                "Regional devastation",
+                "Domesday waste",
+                "Mill monopoly"
+              ]
             }
           },
-          "mark_scheme": "Level 1 (1–2m): Simple descriptive facts. Level 2 (3–4m cap): Descriptive story or explains one basic reason for importance. Level 3 (5–6m): Explains two developed reasons with precise Norman details. Level 4 (7–8m): Analyses immediate and broader structural importance across Norman England.",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "scaffolding": {
-            "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "1",
-                "name": "First Consequence (AO1 + AO2)",
-                "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
+          {
+            "id": "aqa_norman_england_l07_q3",
+            "type": "aqa_account_8",
+            "typeLabel": "AQA Paper 2B • Q3 Analytical Account (8 Marks)",
+            "marks": 8,
+            "spag": 0,
+            "question": "Write an account of the ways in which village life experienced both continuity and change under Norman rule (c1066–c1100). [8 marks]",
+            "prompt": "Build an analytical sequence showing HOW events developed over time—linking triggers, turning points, and wider political/social outcomes.",
+            "examiner_tip": "A chronological list or descriptive story without explaining causal links between stages is capped at Level 2 (max 4/8). Use explicit connectives (\"This crisis forced...\", \"As a direct consequence...\") across steps.",
+            "model": "<p>Across peaceful southern and Midland shires after 1066, rural life initially relied on deep Anglo-Saxon continuity because Norman lords needed working harvests. English reeves still directed teams of eight yoked oxen across two or three open fields, women spun wool and brewed weak ale, and families ate barley bread and pottage in smoky wattle-and-daub cottages governed by parish church bells.</p><p>Yet Norman demand for cash soon drove sharp social and physical change beneath those familiar habits. Raising rents and charging mill and oven fees pushed free ceorls down into unfree villeins, while Forest laws banned hunting and rich lords rebuilt wooden Saxon churches in limestone. Elsewhere, violence brought sudden ruin: 1066 armies scorched Sussex, Kent, and Berkshire, Welsh border raids scarred Herefordshire and Shropshire, and the 1069–70 Harrying left a third of Yorkshire still “waste” in 1086.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic",
+                "score": "2 / 8 marks",
+                "level": "Level 1 (Simple Assertion)",
+                "badge": "Grade 2–3",
+                "text": "<p>In Norman villages, peasants kept farming scattered open-field strips with oxen, eating vegetable pottage and barley bread, and living in smoky wattle-and-daub cottages beside church bells. However, Norman lords raised rents, turned free ceorls into unfree villeins, rebuilt wooden churches in limestone, and ruined northern Yorkshire.</p>",
+                "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
               },
-              {
-                "letter": "2",
-                "name": "Second Consequence & Wider Context",
-                "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
+              "tier_5m": {
+                "title": "5/8 Developing",
+                "score": "5 / 8 marks",
+                "level": "Level 2–3 (Developed Explanation)",
+                "badge": "Grade 5–6",
+                "text": "<p>Between 1066 and 1100, rural villages kept strong continuity in open-field strip farming led by English reeves, plain food like barley bread and oat pottage, and one- or two-room wattle-and-daub cottages shared with winter cows.</p><p>However, Norman lords brought clear changes by raising cash rents, demanding watermill and bread-oven fees, and pushing free English ceorls into tied unfree villeins, while rebuilding wooden parish churches in carved limestone. Elsewhere, Forest laws banned hunting and the 1069–70 Harrying left a third of Yorkshire marked “waste”.</p>",
+                "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 ★",
+                "score": "8 / 8 marks",
+                "level": "Level 4 (Convincing / Sustained Analysis)",
+                "badge": "AQA 2B Benchmark",
+                "text": "<p>Across peaceful southern and Midland shires after 1066, rural life initially relied on deep Anglo-Saxon continuity because Norman lords needed working harvests. English reeves still directed teams of eight yoked oxen across two or three open fields, women spun wool and brewed weak ale, and families ate barley bread and pottage in smoky wattle-and-daub cottages governed by parish church bells.</p><p>Yet Norman demand for cash soon drove sharp social and physical change beneath those familiar habits. Raising rents and charging mill and oven fees pushed free ceorls down into unfree villeins, while Forest laws banned hunting and rich lords rebuilt wooden Saxon churches in limestone. Elsewhere, violence brought sudden ruin: 1066 armies scorched Sussex, Kent, and Berkshire, Welsh border raids scarred Herefordshire and Shropshire, and the 1069–70 Harrying left a third of Yorkshire still “waste” in 1086.</p>",
+                "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
               }
-            ],
-            "sentence_starters": [
-              "First, this was important because it immediately changed...",
-              "Second, it had wider consequences across the reign because...",
-              "Taken together, its overall importance lay in how it..."
-            ],
-            "connectives_label": "Consequence Connectives",
-            "connectives_bank": [
-              "This mattered because",
-              "As a direct result",
-              "More widely",
-              "Consequently"
-            ],
-            "vocab_bank": [
-              "Open-field system",
-              "Reeve",
-              "Pottage",
-              "Wattle and daub",
-              "Cottars and bordars",
-              "Regional devastation",
-              "Domesday waste",
-              "Mill monopoly"
-            ]
-          }
-        },
-        {
-          "id": "aqa_norman_england_l07_q3",
-          "type": "aqa_account_8",
-          "typeLabel": "AQA Paper 2B • Q3 Analytical Account (8 Marks)",
-          "marks": 8,
-          "spag": 0,
-          "question": "Write an account of the ways in which village life experienced both continuity and change under Norman rule (c1066–c1100). [8 marks]",
-          "prompt": "Build an analytical sequence showing HOW events developed over time—linking triggers, turning points, and wider political/social outcomes.",
-          "examiner_tip": "A chronological list or descriptive story without explaining causal links between stages is capped at Level 2 (max 4/8). Use explicit connectives (\"This crisis forced...\", \"As a direct consequence...\") across steps.",
-          "model": "<p>Across peaceful southern and Midland shires after 1066, rural life initially relied on deep Anglo-Saxon continuity because Norman lords needed working harvests. English reeves still directed teams of eight yoked oxen across two or three open fields, women spun wool and brewed weak ale, and families ate barley bread and pottage in smoky wattle-and-daub cottages governed by parish church bells.</p><p>Yet Norman demand for cash soon drove sharp social and physical change beneath those familiar habits. Raising rents and charging mill and oven fees pushed free ceorls down into unfree villeins, while Forest laws banned hunting and rich lords rebuilt wooden Saxon churches in limestone. Elsewhere, violence brought sudden ruin: 1066 armies scorched Sussex, Kent, and Berkshire, Welsh border raids scarred Herefordshire and Shropshire, and the 1069–70 Harrying left a third of Yorkshire still “waste” in 1086.</p>",
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>In Norman villages, peasants kept farming scattered open-field strips with oxen, eating vegetable pottage and barley bread, and living in smoky wattle-and-daub cottages beside church bells. However, Norman lords raised rents, turned free ceorls into unfree villeins, rebuilt wooden churches in limestone, and ruined northern Yorkshire.</p>",
-              "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Between 1066 and 1100, rural villages kept strong continuity in open-field strip farming led by English reeves, plain food like barley bread and oat pottage, and one- or two-room wattle-and-daub cottages shared with winter cows.</p><p>However, Norman lords brought clear changes by raising cash rents, demanding watermill and bread-oven fees, and pushing free English ceorls into tied unfree villeins, while rebuilding wooden parish churches in carved limestone. Elsewhere, Forest laws banned hunting and the 1069–70 Harrying left a third of Yorkshire marked “waste”.</p>",
-              "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Convincing / Sustained Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Across peaceful southern and Midland shires after 1066, rural life initially relied on deep Anglo-Saxon continuity because Norman lords needed working harvests. English reeves still directed teams of eight yoked oxen across two or three open fields, women spun wool and brewed weak ale, and families ate barley bread and pottage in smoky wattle-and-daub cottages governed by parish church bells.</p><p>Yet Norman demand for cash soon drove sharp social and physical change beneath those familiar habits. Raising rents and charging mill and oven fees pushed free ceorls down into unfree villeins, while Forest laws banned hunting and rich lords rebuilt wooden Saxon churches in limestone. Elsewhere, violence brought sudden ruin: 1066 armies scorched Sussex, Kent, and Berkshire, Welsh border raids scarred Herefordshire and Shropshire, and the 1069–70 Harrying left a third of Yorkshire still “waste” in 1086.</p>",
-              "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
+            "mark_scheme": "Level 1 (1–2m): Basic chronological description. Level 2 (3–4m cap): Descriptive sequence or one cause/change without wider causal links. Level 3 (5–6m): Analytical account showing connected causation across multiple stages. Level 4 (7–8m): Coherent, complex sequence evaluating cause, consequence, and long-term impact.",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Opening Cause / Stage 1 (AO1 + AO2)",
+                  "prompt": "Explain how the crisis or development began using precise names, dates, and events."
+                },
+                {
+                  "letter": "2",
+                  "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
+                  "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "This development began when... which created immediate pressure because...",
+                "As a direct consequence, this escalated into... forcing...",
+                "Ultimately, these connected stages reshaped the wider situation because..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "As a direct consequence",
+                "This triggered",
+                "Which in turn forced",
+                "Escalating into"
+              ],
+              "vocab_bank": [
+                "Open-field system",
+                "Reeve",
+                "Pottage",
+                "Wattle and daub",
+                "Cottars and bordars",
+                "Regional devastation",
+                "Domesday waste",
+                "Mill monopoly"
+              ]
             }
-          },
-          "mark_scheme": "Level 1 (1–2m): Basic chronological description. Level 2 (3–4m cap): Descriptive sequence or one cause/change without wider causal links. Level 3 (5–6m): Analytical account showing connected causation across multiple stages. Level 4 (7–8m): Coherent, complex sequence evaluating cause, consequence, and long-term impact.",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "scaffolding": {
-            "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "1",
-                "name": "Opening Cause / Stage 1 (AO1 + AO2)",
-                "prompt": "Explain how the crisis or development began using precise names, dates, and events."
-              },
-              {
-                "letter": "2",
-                "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
-                "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
-              }
-            ],
-            "sentence_starters": [
-              "This development began when... which created immediate pressure because...",
-              "As a direct consequence, this escalated into... forcing...",
-              "Ultimately, these connected stages reshaped the wider situation because..."
-            ],
-            "connectives_label": "Causal Connectives",
-            "connectives_bank": [
-              "As a direct consequence",
-              "This triggered",
-              "Which in turn forced",
-              "Escalating into"
-            ],
-            "vocab_bank": [
-              "Open-field system",
-              "Reeve",
-              "Pottage",
-              "Wattle and daub",
-              "Cottars and bordars",
-              "Regional devastation",
-              "Domesday waste",
-              "Mill monopoly"
-            ]
           }
-        }
-      ],
+        ]
+      },
       "teacher_notes": {
         "primer": "Evaluate continuity and change in Anglo-Saxon and Norman village life, focusing on peasants, work, food, housing, and regional devastation across rural England. Spec Anchor (KT 2.3): 2.3 Economic and social changes and their consequences: continuity and change in Anglo-Saxon and Norman village life; impact on peasants, work, food, housing, and regional devastation across rural England.",
         "misconceptions": [
@@ -10601,247 +10636,252 @@ const unitData = {
           "explanation": "Urban commerce thrived on southern trade, yet bilingual rule separated French-speaking elites from English peasants."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "aqa_norman_england_l08_q1",
-          "type": "aqa_interpretation_8",
-          "typeLabel": "AQA Paper 2B • Q1 Convincing Interpretation (8 Marks)",
-          "marks": 8,
-          "spag": 0,
-          "source_extract": {
-            "label": "Interpretation A",
-            "author": "Adapted from a modern economic history of eleventh-century Britain (2020)",
-            "text": "The Norman Conquest severely damaged English towns. By tearing down homes to build castles and cutting off old links with Scandinavia, Norman rule ruined urban commerce and left townsmen poorer than before 1066."
-          },
-          "question": "How convincing is Interpretation A about the impact of the Norman Conquest on towns and trade? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
-          "prompt": "Evaluate how far Interpretation A is convincing using your OWN contextual knowledge ONLY—test both accurate claims AND exaggeration or omissions. Strictly ZERO author/date provenance!",
-          "examiner_tip": "AQA Paper 2B Q1 awards zero marks for author bias or provenance, and simply paraphrasing claims without detailed contextual testing is capped at Level 2 (max 4/8). Quote specific claims inside Interpretation A and test them against c1066–c1100 facts.",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "model": "<p>Interpretation A is convincing about the immediate post-1066 shock to English towns. Building urban castles cleared hundreds of timber houses, towns like Oxford and York suffered wartime damage, and older northern trade links to Denmark and Norway faded behind political hostility.</p><p>However, claiming Norman rule ruined commerce and left townsmen poorer down to c1100 is unconvincing. By the 1080s and 1090s, internal peace, stone castle and cathedral construction, and union with Normandy sparked rapid growth: lords founded twenty-one new towns, London topped fifteen thousand residents, and licensed markets multiplied. Ports like London, Dover, and Boston boomed exporting Lincoln and Cotswold wool to Flanders, while free burgesses prospered under cash-only burgage tenure, craft guilds, and credit from Rouen Jewish financiers.</p>",
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>Interpretation A says the Conquest hurt English towns by knocking down houses for castles and cutting Viking trade. That happened at first in Oxford and York, but later towns grew bigger with weekly markets, wool exports to Flanders, and craft guilds.</p>",
-              "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2B (8145/2B/A) Exam Practice",
+        "tariff": "8m + 8m + 8m",
+        "paper_code": "8145/2B/A",
+        "questions": [
+          {
+            "id": "aqa_norman_england_l08_q1",
+            "type": "aqa_interpretation_8",
+            "typeLabel": "AQA Paper 2B • Q1 Convincing Interpretation (8 Marks)",
+            "marks": 8,
+            "spag": 0,
+            "source_extract": {
+              "label": "Interpretation A",
+              "author": "Adapted from a modern economic history of eleventh-century Britain (2020)",
+              "text": "The Norman Conquest severely damaged English towns. By tearing down homes to build castles and cutting off old links with Scandinavia, Norman rule ruined urban commerce and left townsmen poorer than before 1066."
             },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Interpretation A is convincing about early damage right after 1066, when building castles knocked down hundreds of English timber houses, towns like Oxford and York suffered wartime damage, and older northern trade routes with Denmark and Norway declined.</p><p>However, claiming Norman rule left townsmen poorer is unconvincing because from the 1080s towns boomed: kings licensed weekly markets and fairs, wool exports to Flanders grew, twenty-one new towns rose beside castles, and burgesses gained burgage tenure and protective craft guilds.</p>",
-              "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
+            "question": "How convincing is Interpretation A about the impact of the Norman Conquest on towns and trade? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+            "prompt": "Evaluate how far Interpretation A is convincing using your OWN contextual knowledge ONLY—test both accurate claims AND exaggeration or omissions. Strictly ZERO author/date provenance!",
+            "examiner_tip": "AQA Paper 2B Q1 awards zero marks for author bias or provenance, and simply paraphrasing claims without detailed contextual testing is capped at Level 2 (max 4/8). Quote specific claims inside Interpretation A and test them against c1066–c1100 facts.",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "model": "<p>Interpretation A is convincing about the immediate post-1066 shock to English towns. Building urban castles cleared hundreds of timber houses, towns like Oxford and York suffered wartime damage, and older northern trade links to Denmark and Norway faded behind political hostility.</p><p>However, claiming Norman rule ruined commerce and left townsmen poorer down to c1100 is unconvincing. By the 1080s and 1090s, internal peace, stone castle and cathedral construction, and union with Normandy sparked rapid growth: lords founded twenty-one new towns, London topped fifteen thousand residents, and licensed markets multiplied. Ports like London, Dover, and Boston boomed exporting Lincoln and Cotswold wool to Flanders, while free burgesses prospered under cash-only burgage tenure, craft guilds, and credit from Rouen Jewish financiers.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic",
+                "score": "2 / 8 marks",
+                "level": "Level 1 (Simple Assertion)",
+                "badge": "Grade 2–3",
+                "text": "<p>Interpretation A says the Conquest hurt English towns by knocking down houses for castles and cutting Viking trade. That happened at first in Oxford and York, but later towns grew bigger with weekly markets, wool exports to Flanders, and craft guilds.</p>",
+                "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
+              },
+              "tier_5m": {
+                "title": "5/8 Developing",
+                "score": "5 / 8 marks",
+                "level": "Level 2–3 (Developed Explanation)",
+                "badge": "Grade 5–6",
+                "text": "<p>Interpretation A is convincing about early damage right after 1066, when building castles knocked down hundreds of English timber houses, towns like Oxford and York suffered wartime damage, and older northern trade routes with Denmark and Norway declined.</p><p>However, claiming Norman rule left townsmen poorer is unconvincing because from the 1080s towns boomed: kings licensed weekly markets and fairs, wool exports to Flanders grew, twenty-one new towns rose beside castles, and burgesses gained burgage tenure and protective craft guilds.</p>",
+                "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 ★",
+                "score": "8 / 8 marks",
+                "level": "Level 4 (Convincing / Sustained Analysis)",
+                "badge": "AQA 2B Benchmark",
+                "text": "<p>Interpretation A is convincing about the immediate post-1066 shock to English towns. Building urban castles cleared hundreds of timber houses, towns like Oxford and York suffered wartime damage, and older northern trade links to Denmark and Norway faded behind political hostility.</p><p>However, claiming Norman rule ruined commerce and left townsmen poorer down to c1100 is unconvincing. By the 1080s and 1090s, internal peace, stone castle and cathedral construction, and union with Normandy sparked rapid growth: lords founded twenty-one new towns, London topped fifteen thousand residents, and licensed markets multiplied. Ports like London, Dover, and Boston boomed exporting Lincoln and Cotswold wool to Flanders, while free burgesses prospered under cash-only burgage tenure, craft guilds, and credit from Rouen Jewish financiers.</p>",
+                "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
+              }
             },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Convincing / Sustained Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Interpretation A is convincing about the immediate post-1066 shock to English towns. Building urban castles cleared hundreds of timber houses, towns like Oxford and York suffered wartime damage, and older northern trade links to Denmark and Norway faded behind political hostility.</p><p>However, claiming Norman rule ruined commerce and left townsmen poorer down to c1100 is unconvincing. By the 1080s and 1090s, internal peace, stone castle and cathedral construction, and union with Normandy sparked rapid growth: lords founded twenty-one new towns, London topped fifteen thousand residents, and licensed markets multiplied. Ports like London, Dover, and Boston boomed exporting Lincoln and Cotswold wool to Flanders, while free burgesses prospered under cash-only burgage tenure, craft guilds, and credit from Rouen Jewish financiers.</p>",
-              "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
+            "mark_scheme": "Level 1 (1–2m): Simple agreement/disagreement or basic fact check. Level 2 (3–4m cap): Paraphrases or explains one point using basic own knowledge. Level 3 (5–6m): Weighs both convincing strengths and limits/exaggerations. Level 4 (7–8m): Complex, sustained evaluation judging overall convincingness purely via contextual knowledge.",
+            "scaffolding": {
+              "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "C1",
+                  "name": "Test Convincing Claims (AO4)",
+                  "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
+                },
+                {
+                  "letter": "C2",
+                  "name": "Test Limits & Verdict (AO4)",
+                  "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
+                "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
+                "Overall, Interpretation A is partially/largely convincing because..."
+              ],
+              "connectives_label": "Evaluation Connectives",
+              "connectives_bank": [
+                "Tested against own knowledge",
+                "This is supported by",
+                "However, it exaggerates",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Burgess",
+                "Burgage tenure",
+                "Guild",
+                "French borough",
+                "Stone buildings",
+                "Jewish financiers",
+                "Anglo-Norman French",
+                "Wool trade"
+              ]
             }
           },
-          "mark_scheme": "Level 1 (1–2m): Simple agreement/disagreement or basic fact check. Level 2 (3–4m cap): Paraphrases or explains one point using basic own knowledge. Level 3 (5–6m): Weighs both convincing strengths and limits/exaggerations. Level 4 (7–8m): Complex, sustained evaluation judging overall convincingness purely via contextual knowledge.",
-          "scaffolding": {
-            "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "C1",
-                "name": "Test Convincing Claims (AO4)",
-                "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
+          {
+            "id": "aqa_norman_england_l08_q2",
+            "type": "aqa_importance_8",
+            "typeLabel": "AQA Paper 2B • Q2 Explain Importance (8 Marks)",
+            "marks": 8,
+            "spag": 0,
+            "question": "Explain what was important about language and social changes in Norman England (c1066–c1100). [8 marks]",
+            "prompt": "Write two sharp PEEL paragraphs explaining two distinct reasons WHY the person, reform, or event mattered—tracing immediate effects AND wider Norman consequences.",
+            "examiner_tip": "Pure narrative description of what happened without explaining importance or consequences is capped at Level 2 (max 4/8). Open paragraphs with \"First, X was important because...\" and connect directly to royal control, feudal land, law, or Church authority.",
+            "model": "<p>Language changes after 1066 were hugely important because they hardened a visible class divide between conquerors and conquered. Royal courts, baronial halls, and law courts operated in Anglo-Norman French, while Church monks and treasury scribes replaced Old English with Latin. Because over ninety per cent of people kept speaking Old English, status showed even in everyday words, as English peasants tended “cows” and “sheep” outdoors while Norman elites dined on “beef” and “mutton”.</p><p>Second, social and economic changes reshaped opportunity unevenly between countryside and town. While rural villeins lost freedom and saw silver drain toward Normandy’s wars, towns grew through twenty-one new boroughs, licensed markets, wool exports to Flanders, and credit from Rouen Jewish families in London, Lincoln, and Norwich. Burgage tenure and craft guilds also gave free burgesses rare independence and urban prosperity.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic",
+                "score": "2 / 8 marks",
+                "level": "Level 1 (Simple Assertion)",
+                "badge": "Grade 2–3",
+                "text": "<p>Language and social changes were important because Norman lords spoke Anglo-Norman French in castles and courts and churchmen wrote in Latin, while ordinary English villagers kept speaking Old English. Meanwhile, towns grew larger with craft guilds, stone houses, and licensed markets.</p>",
+                "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
               },
-              {
-                "letter": "C2",
-                "name": "Test Limits & Verdict (AO4)",
-                "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
+              "tier_5m": {
+                "title": "5/8 Developing",
+                "score": "5 / 8 marks",
+                "level": "Level 2–3 (Developed Explanation)",
+                "badge": "Grade 5–6",
+                "text": "<p>Language changes were important because royal courts, law courts, and barons spoke Anglo-Norman French and scribes abandoned Old English for Latin, while over ninety per cent of ordinary people kept speaking Old English. This separated rulers from villagers, shown by English farm words like “cows” versus French dining words like “beef”.</p><p>Social changes were also important because townspeople gained freedom and wealth through cash-rent burgage tenure, merchant and craft guilds, weekly licensed markets, and stone buildings funded by Rouen Jewish financiers, whereas rural villeins faced harsher pressure.</p>",
+                "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 ★",
+                "score": "8 / 8 marks",
+                "level": "Level 4 (Convincing / Sustained Analysis)",
+                "badge": "AQA 2B Benchmark",
+                "text": "<p>Language changes after 1066 were hugely important because they hardened a visible class divide between conquerors and conquered. Royal courts, baronial halls, and law courts operated in Anglo-Norman French, while Church monks and treasury scribes replaced Old English with Latin. Because over ninety per cent of people kept speaking Old English, status showed even in everyday words, as English peasants tended “cows” and “sheep” outdoors while Norman elites dined on “beef” and “mutton”.</p><p>Second, social and economic changes reshaped opportunity unevenly between countryside and town. While rural villeins lost freedom and saw silver drain toward Normandy’s wars, towns grew through twenty-one new boroughs, licensed markets, wool exports to Flanders, and credit from Rouen Jewish families in London, Lincoln, and Norwich. Burgage tenure and craft guilds also gave free burgesses rare independence and urban prosperity.</p>",
+                "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
               }
-            ],
-            "sentence_starters": [
-              "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
-              "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
-              "Overall, Interpretation A is partially/largely convincing because..."
-            ],
-            "connectives_label": "Evaluation Connectives",
-            "connectives_bank": [
-              "Tested against own knowledge",
-              "This is supported by",
-              "However, it exaggerates",
-              "Overall"
-            ],
-            "vocab_bank": [
-              "Burgess",
-              "Burgage tenure",
-              "Guild",
-              "French borough",
-              "Stone buildings",
-              "Jewish financiers",
-              "Anglo-Norman French",
-              "Wool trade"
-            ]
-          }
-        },
-        {
-          "id": "aqa_norman_england_l08_q2",
-          "type": "aqa_importance_8",
-          "typeLabel": "AQA Paper 2B • Q2 Explain Importance (8 Marks)",
-          "marks": 8,
-          "spag": 0,
-          "question": "Explain what was important about language and social changes in Norman England (c1066–c1100). [8 marks]",
-          "prompt": "Write two sharp PEEL paragraphs explaining two distinct reasons WHY the person, reform, or event mattered—tracing immediate effects AND wider Norman consequences.",
-          "examiner_tip": "Pure narrative description of what happened without explaining importance or consequences is capped at Level 2 (max 4/8). Open paragraphs with \"First, X was important because...\" and connect directly to royal control, feudal land, law, or Church authority.",
-          "model": "<p>Language changes after 1066 were hugely important because they hardened a visible class divide between conquerors and conquered. Royal courts, baronial halls, and law courts operated in Anglo-Norman French, while Church monks and treasury scribes replaced Old English with Latin. Because over ninety per cent of people kept speaking Old English, status showed even in everyday words, as English peasants tended “cows” and “sheep” outdoors while Norman elites dined on “beef” and “mutton”.</p><p>Second, social and economic changes reshaped opportunity unevenly between countryside and town. While rural villeins lost freedom and saw silver drain toward Normandy’s wars, towns grew through twenty-one new boroughs, licensed markets, wool exports to Flanders, and credit from Rouen Jewish families in London, Lincoln, and Norwich. Burgage tenure and craft guilds also gave free burgesses rare independence and urban prosperity.</p>",
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>Language and social changes were important because Norman lords spoke Anglo-Norman French in castles and courts and churchmen wrote in Latin, while ordinary English villagers kept speaking Old English. Meanwhile, towns grew larger with craft guilds, stone houses, and licensed markets.</p>",
-              "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Language changes were important because royal courts, law courts, and barons spoke Anglo-Norman French and scribes abandoned Old English for Latin, while over ninety per cent of ordinary people kept speaking Old English. This separated rulers from villagers, shown by English farm words like “cows” versus French dining words like “beef”.</p><p>Social changes were also important because townspeople gained freedom and wealth through cash-rent burgage tenure, merchant and craft guilds, weekly licensed markets, and stone buildings funded by Rouen Jewish financiers, whereas rural villeins faced harsher pressure.</p>",
-              "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Convincing / Sustained Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Language changes after 1066 were hugely important because they hardened a visible class divide between conquerors and conquered. Royal courts, baronial halls, and law courts operated in Anglo-Norman French, while Church monks and treasury scribes replaced Old English with Latin. Because over ninety per cent of people kept speaking Old English, status showed even in everyday words, as English peasants tended “cows” and “sheep” outdoors while Norman elites dined on “beef” and “mutton”.</p><p>Second, social and economic changes reshaped opportunity unevenly between countryside and town. While rural villeins lost freedom and saw silver drain toward Normandy’s wars, towns grew through twenty-one new boroughs, licensed markets, wool exports to Flanders, and credit from Rouen Jewish families in London, Lincoln, and Norwich. Burgage tenure and craft guilds also gave free burgesses rare independence and urban prosperity.</p>",
-              "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
+            "mark_scheme": "Level 1 (1–2m): Simple descriptive facts. Level 2 (3–4m cap): Descriptive story or explains one basic reason for importance. Level 3 (5–6m): Explains two developed reasons with precise Norman details. Level 4 (7–8m): Analyses immediate and broader structural importance across Norman England.",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Lesson 8 (p. 17)",
+            "scaffolding": {
+              "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "First Consequence (AO1 + AO2)",
+                  "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
+                },
+                {
+                  "letter": "2",
+                  "name": "Second Consequence & Wider Context",
+                  "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, this was important because it immediately changed...",
+                "Second, it had wider consequences across the reign because...",
+                "Taken together, its overall importance lay in how it..."
+              ],
+              "connectives_label": "Consequence Connectives",
+              "connectives_bank": [
+                "This mattered because",
+                "As a direct result",
+                "More widely",
+                "Consequently"
+              ],
+              "vocab_bank": [
+                "Burgess",
+                "Burgage tenure",
+                "Guild",
+                "French borough",
+                "Stone buildings",
+                "Jewish financiers",
+                "Anglo-Norman French",
+                "Wool trade"
+              ]
             }
           },
-          "mark_scheme": "Level 1 (1–2m): Simple descriptive facts. Level 2 (3–4m cap): Descriptive story or explains one basic reason for importance. Level 3 (5–6m): Explains two developed reasons with precise Norman details. Level 4 (7–8m): Analyses immediate and broader structural importance across Norman England.",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Workbook • Lesson 8 (p. 17)",
-          "scaffolding": {
-            "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "1",
-                "name": "First Consequence (AO1 + AO2)",
-                "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
+          {
+            "id": "aqa_norman_england_l08_q3",
+            "type": "aqa_account_8",
+            "typeLabel": "AQA Paper 2B • Q3 Analytical Account (8 Marks)",
+            "marks": 8,
+            "spag": 0,
+            "question": "Write an account of the ways in which English towns and commerce developed under Norman rule (c1066–c1100). [8 marks]",
+            "prompt": "Build an analytical sequence showing HOW events developed over time—linking triggers, turning points, and wider political/social outcomes.",
+            "examiner_tip": "A chronological list or descriptive story without explaining causal links between stages is capped at Level 2 (max 4/8). Use explicit connectives (\"This crisis forced...\", \"As a direct consequence...\") across steps.",
+            "model": "<p>Immediately after 1066, Norman conquest disrupted older English trading burhs, which held only around five per cent of the population. Building castles cleared hundreds of timber houses, towns such as Oxford and York suffered war damage, and older northern trade routes to Denmark and Norway faded.</p><p>From the 1080s onward, however, domestic peace and cross-Channel links reversed this decline into rapid urban expansion. Eager for market tolls, William I and II licensed weekly markets and fairs, while southern ports like London, Dover, and Boston exported Lincoln and Cotswold wool to Flanders and imported Gascon wine and Caen limestone. Building castles and cathedrals drew masons and weavers into twenty-one new towns and French quarters in Norwich, Nottingham, and Hereford, supported by burgage tenure, craft guilds, stone townhouses, and credit from Rouen Jewish financiers.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic",
+                "score": "2 / 8 marks",
+                "level": "Level 1 (Simple Assertion)",
+                "badge": "Grade 2–3",
+                "text": "<p>First, Normans knocked down hundreds of timber houses in towns to build castles and older trade with Denmark and Norway fell. Then internal peace and stone castle building helped towns grow bigger, with twenty-one new towns, weekly markets, wool exports to Flanders, craft guilds, and stone buildings.</p>",
+                "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
               },
-              {
-                "letter": "2",
-                "name": "Second Consequence & Wider Context",
-                "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
+              "tier_5m": {
+                "title": "5/8 Developing",
+                "score": "5 / 8 marks",
+                "level": "Level 2–3 (Developed Explanation)",
+                "badge": "Grade 5–6",
+                "text": "<p>Right after 1066, towns were bruised when Normans cleared hundreds of timber houses to build castles, Oxford and York suffered war damage, and older trade routes with Denmark and Norway fell.</p><p>Later in the 1080s and 1090s, towns grew quickly because kings licensed weekly markets and fairs, ports like Boston and Dover exported wool to Flanders for wine and Caen stone, and lords founded twenty-one new towns beside castles. Burgesses also prospered through cash burgage tenure, craft guilds, and loans from Jewish families invited from Rouen.</p>",
+                "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 ★",
+                "score": "8 / 8 marks",
+                "level": "Level 4 (Convincing / Sustained Analysis)",
+                "badge": "AQA 2B Benchmark",
+                "text": "<p>Immediately after 1066, Norman conquest disrupted older English trading burhs, which held only around five per cent of the population. Building castles cleared hundreds of timber houses, towns such as Oxford and York suffered war damage, and older northern trade routes to Denmark and Norway faded.</p><p>From the 1080s onward, however, domestic peace and cross-Channel links reversed this decline into rapid urban expansion. Eager for market tolls, William I and II licensed weekly markets and fairs, while southern ports like London, Dover, and Boston exported Lincoln and Cotswold wool to Flanders and imported Gascon wine and Caen limestone. Building castles and cathedrals drew masons and weavers into twenty-one new towns and French quarters in Norwich, Nottingham, and Hereford, supported by burgage tenure, craft guilds, stone townhouses, and credit from Rouen Jewish financiers.</p>",
+                "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
               }
-            ],
-            "sentence_starters": [
-              "First, this was important because it immediately changed...",
-              "Second, it had wider consequences across the reign because...",
-              "Taken together, its overall importance lay in how it..."
-            ],
-            "connectives_label": "Consequence Connectives",
-            "connectives_bank": [
-              "This mattered because",
-              "As a direct result",
-              "More widely",
-              "Consequently"
-            ],
-            "vocab_bank": [
-              "Burgess",
-              "Burgage tenure",
-              "Guild",
-              "French borough",
-              "Stone buildings",
-              "Jewish financiers",
-              "Anglo-Norman French",
-              "Wool trade"
-            ]
-          }
-        },
-        {
-          "id": "aqa_norman_england_l08_q3",
-          "type": "aqa_account_8",
-          "typeLabel": "AQA Paper 2B • Q3 Analytical Account (8 Marks)",
-          "marks": 8,
-          "spag": 0,
-          "question": "Write an account of the ways in which English towns and commerce developed under Norman rule (c1066–c1100). [8 marks]",
-          "prompt": "Build an analytical sequence showing HOW events developed over time—linking triggers, turning points, and wider political/social outcomes.",
-          "examiner_tip": "A chronological list or descriptive story without explaining causal links between stages is capped at Level 2 (max 4/8). Use explicit connectives (\"This crisis forced...\", \"As a direct consequence...\") across steps.",
-          "model": "<p>Immediately after 1066, Norman conquest disrupted older English trading burhs, which held only around five per cent of the population. Building castles cleared hundreds of timber houses, towns such as Oxford and York suffered war damage, and older northern trade routes to Denmark and Norway faded.</p><p>From the 1080s onward, however, domestic peace and cross-Channel links reversed this decline into rapid urban expansion. Eager for market tolls, William I and II licensed weekly markets and fairs, while southern ports like London, Dover, and Boston exported Lincoln and Cotswold wool to Flanders and imported Gascon wine and Caen limestone. Building castles and cathedrals drew masons and weavers into twenty-one new towns and French quarters in Norwich, Nottingham, and Hereford, supported by burgage tenure, craft guilds, stone townhouses, and credit from Rouen Jewish financiers.</p>",
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>First, Normans knocked down hundreds of timber houses in towns to build castles and older trade with Denmark and Norway fell. Then internal peace and stone castle building helped towns grow bigger, with twenty-one new towns, weekly markets, wool exports to Flanders, craft guilds, and stone buildings.</p>",
-              "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Right after 1066, towns were bruised when Normans cleared hundreds of timber houses to build castles, Oxford and York suffered war damage, and older trade routes with Denmark and Norway fell.</p><p>Later in the 1080s and 1090s, towns grew quickly because kings licensed weekly markets and fairs, ports like Boston and Dover exported wool to Flanders for wine and Caen stone, and lords founded twenty-one new towns beside castles. Burgesses also prospered through cash burgage tenure, craft guilds, and loans from Jewish families invited from Rouen.</p>",
-              "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Convincing / Sustained Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Immediately after 1066, Norman conquest disrupted older English trading burhs, which held only around five per cent of the population. Building castles cleared hundreds of timber houses, towns such as Oxford and York suffered war damage, and older northern trade routes to Denmark and Norway faded.</p><p>From the 1080s onward, however, domestic peace and cross-Channel links reversed this decline into rapid urban expansion. Eager for market tolls, William I and II licensed weekly markets and fairs, while southern ports like London, Dover, and Boston exported Lincoln and Cotswold wool to Flanders and imported Gascon wine and Caen limestone. Building castles and cathedrals drew masons and weavers into twenty-one new towns and French quarters in Norwich, Nottingham, and Hereford, supported by burgage tenure, craft guilds, stone townhouses, and credit from Rouen Jewish financiers.</p>",
-              "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
+            "mark_scheme": "Level 1 (1–2m): Basic chronological description. Level 2 (3–4m cap): Descriptive sequence or one cause/change without wider causal links. Level 3 (5–6m): Analytical account showing connected causation across multiple stages. Level 4 (7–8m): Coherent, complex sequence evaluating cause, consequence, and long-term impact.",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Opening Cause / Stage 1 (AO1 + AO2)",
+                  "prompt": "Explain how the crisis or development began using precise names, dates, and events."
+                },
+                {
+                  "letter": "2",
+                  "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
+                  "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "This development began when... which created immediate pressure because...",
+                "As a direct consequence, this escalated into... forcing...",
+                "Ultimately, these connected stages reshaped the wider situation because..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "As a direct consequence",
+                "This triggered",
+                "Which in turn forced",
+                "Escalating into"
+              ],
+              "vocab_bank": [
+                "Burgess",
+                "Burgage tenure",
+                "Guild",
+                "French borough",
+                "Stone buildings",
+                "Jewish financiers",
+                "Anglo-Norman French",
+                "Wool trade"
+              ]
             }
-          },
-          "mark_scheme": "Level 1 (1–2m): Basic chronological description. Level 2 (3–4m cap): Descriptive sequence or one cause/change without wider causal links. Level 3 (5–6m): Analytical account showing connected causation across multiple stages. Level 4 (7–8m): Coherent, complex sequence evaluating cause, consequence, and long-term impact.",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "scaffolding": {
-            "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "1",
-                "name": "Opening Cause / Stage 1 (AO1 + AO2)",
-                "prompt": "Explain how the crisis or development began using precise names, dates, and events."
-              },
-              {
-                "letter": "2",
-                "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
-                "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
-              }
-            ],
-            "sentence_starters": [
-              "This development began when... which created immediate pressure because...",
-              "As a direct consequence, this escalated into... forcing...",
-              "Ultimately, these connected stages reshaped the wider situation because..."
-            ],
-            "connectives_label": "Causal Connectives",
-            "connectives_bank": [
-              "As a direct consequence",
-              "This triggered",
-              "Which in turn forced",
-              "Escalating into"
-            ],
-            "vocab_bank": [
-              "Burgess",
-              "Burgage tenure",
-              "Guild",
-              "French borough",
-              "Stone buildings",
-              "Jewish financiers",
-              "Anglo-Norman French",
-              "Wool trade"
-            ]
           }
-        }
-      ],
+        ]
+      },
       "teacher_notes": {
         "primer": "Explain the growth of Norman towns, markets, trade, guilds, burgage tenure, and stone buildings, and assess wider social and economic consequences including language. Spec Anchor (KT 2.4): 2.4 Growth of Norman towns, markets, trade, commerce, guilds, and stone buildings; social and economic consequences of conquest on Anglo-Saxon and Norman society, including burgage tenure and language.",
         "misconceptions": [
@@ -11936,247 +11976,252 @@ const unitData = {
           "explanation": "Mutual trust let Lanfranc govern England as regent while William defended Normandy."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "aqa_norman_england_l09_q1",
-          "type": "aqa_interpretation_8",
-          "typeLabel": "AQA Paper 2B • Q1 Convincing Interpretation (8 Marks)",
-          "marks": 8,
-          "spag": 0,
-          "source_extract": {
-            "label": "Interpretation A",
-            "author": "Adapted from a modern religious survey of Norman Britain (2019)",
-            "text": "Lanfranc’s reforms succeeded only because the pre-1066 Anglo-Saxon Church was utterly corrupt and decayed. By swiftly sacking every English priest and bishop overnight, Lanfranc built an independent Church completely free from royal interference."
-          },
-          "question": "How convincing is Interpretation A about Archbishop Lanfranc’s reforms of the English Church? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
-          "prompt": "Evaluate how far Interpretation A is convincing using your OWN contextual knowledge ONLY—test both accurate claims AND exaggeration or omissions. Strictly ZERO author/date provenance!",
-          "examiner_tip": "AQA Paper 2B Q1 awards zero marks for author bias or provenance, and simply paraphrasing claims without detailed contextual testing is capped at Level 2 (max 4/8). Quote specific claims inside Interpretation A and test them against c1066–c1100 facts.",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "model": "<p>Interpretation A is convincing about real pre-1066 abuses and rapid top-level Normanisation. Papal reformers rightly criticised Archbishop Stigand’s pluralism in holding Canterbury and Winchester, simony, nepotism, and married rural priests. Once northern rebellions ended in 1070, William and papal legates deposed Stigand, appointed Italian scholar Lanfranc, and replaced native bishops until only Wulfstan of Worcester stayed by 1080.</p><p>However, calling the Anglo-Saxon Church “utterly corrupt”, claiming every priest was sacked overnight, and claiming the Church became “completely free from royal interference” are unconvincing. Pre-1066 England had thriving stone churches, fine Gospels, and devout Wulfstan. In 1076, Lanfranc let married village priests keep their wives, forbidding only future clergy from marrying. Though creating Church courts and winning Canterbury primacy in 1072, Lanfranc still governed closely with William until 1087.</p>",
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>Interpretation A says the English Church was completely corrupt and Lanfranc sacked every English priest. While Stigand was removed in 1070 and Norman bishops replaced most English ones, Lanfranc let married village priests keep their wives in 1076 and worked closely with King William.</p>",
-              "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2B (8145/2B/A) Exam Practice",
+        "tariff": "8m + 8m + 8m",
+        "paper_code": "8145/2B/A",
+        "questions": [
+          {
+            "id": "aqa_norman_england_l09_q1",
+            "type": "aqa_interpretation_8",
+            "typeLabel": "AQA Paper 2B • Q1 Convincing Interpretation (8 Marks)",
+            "marks": 8,
+            "spag": 0,
+            "source_extract": {
+              "label": "Interpretation A",
+              "author": "Adapted from a modern religious survey of Norman Britain (2019)",
+              "text": "Lanfranc’s reforms succeeded only because the pre-1066 Anglo-Saxon Church was utterly corrupt and decayed. By swiftly sacking every English priest and bishop overnight, Lanfranc built an independent Church completely free from royal interference."
             },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Interpretation A is partly convincing because pre-1066 abuses like Stigand’s pluralism, simony, and married rural priests alarmed Rome, and Lanfranc replaced all native bishops except Wulfstan of Worcester by 1080 while banning simony and pluralism.</p><p>However, it exaggerates because pre-1066 England had thriving stone parish churches, glorious illuminated Gospels, and devout figures like Wulfstan. Moreover, Lanfranc let existing married village priests keep their wives in 1076 and worked closely alongside King William rather than breaking free from royal power.</p>",
-              "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
+            "question": "How convincing is Interpretation A about Archbishop Lanfranc’s reforms of the English Church? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+            "prompt": "Evaluate how far Interpretation A is convincing using your OWN contextual knowledge ONLY—test both accurate claims AND exaggeration or omissions. Strictly ZERO author/date provenance!",
+            "examiner_tip": "AQA Paper 2B Q1 awards zero marks for author bias or provenance, and simply paraphrasing claims without detailed contextual testing is capped at Level 2 (max 4/8). Quote specific claims inside Interpretation A and test them against c1066–c1100 facts.",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "model": "<p>Interpretation A is convincing about real pre-1066 abuses and rapid top-level Normanisation. Papal reformers rightly criticised Archbishop Stigand’s pluralism in holding Canterbury and Winchester, simony, nepotism, and married rural priests. Once northern rebellions ended in 1070, William and papal legates deposed Stigand, appointed Italian scholar Lanfranc, and replaced native bishops until only Wulfstan of Worcester stayed by 1080.</p><p>However, calling the Anglo-Saxon Church “utterly corrupt”, claiming every priest was sacked overnight, and claiming the Church became “completely free from royal interference” are unconvincing. Pre-1066 England had thriving stone churches, fine Gospels, and devout Wulfstan. In 1076, Lanfranc let married village priests keep their wives, forbidding only future clergy from marrying. Though creating Church courts and winning Canterbury primacy in 1072, Lanfranc still governed closely with William until 1087.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic",
+                "score": "2 / 8 marks",
+                "level": "Level 1 (Simple Assertion)",
+                "badge": "Grade 2–3",
+                "text": "<p>Interpretation A says the English Church was completely corrupt and Lanfranc sacked every English priest. While Stigand was removed in 1070 and Norman bishops replaced most English ones, Lanfranc let married village priests keep their wives in 1076 and worked closely with King William.</p>",
+                "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
+              },
+              "tier_5m": {
+                "title": "5/8 Developing",
+                "score": "5 / 8 marks",
+                "level": "Level 2–3 (Developed Explanation)",
+                "badge": "Grade 5–6",
+                "text": "<p>Interpretation A is partly convincing because pre-1066 abuses like Stigand’s pluralism, simony, and married rural priests alarmed Rome, and Lanfranc replaced all native bishops except Wulfstan of Worcester by 1080 while banning simony and pluralism.</p><p>However, it exaggerates because pre-1066 England had thriving stone parish churches, glorious illuminated Gospels, and devout figures like Wulfstan. Moreover, Lanfranc let existing married village priests keep their wives in 1076 and worked closely alongside King William rather than breaking free from royal power.</p>",
+                "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 ★",
+                "score": "8 / 8 marks",
+                "level": "Level 4 (Convincing / Sustained Analysis)",
+                "badge": "AQA 2B Benchmark",
+                "text": "<p>Interpretation A is convincing about real pre-1066 abuses and rapid top-level Normanisation. Papal reformers rightly criticised Archbishop Stigand’s pluralism in holding Canterbury and Winchester, simony, nepotism, and married rural priests. Once northern rebellions ended in 1070, William and papal legates deposed Stigand, appointed Italian scholar Lanfranc, and replaced native bishops until only Wulfstan of Worcester stayed by 1080.</p><p>However, calling the Anglo-Saxon Church “utterly corrupt”, claiming every priest was sacked overnight, and claiming the Church became “completely free from royal interference” are unconvincing. Pre-1066 England had thriving stone churches, fine Gospels, and devout Wulfstan. In 1076, Lanfranc let married village priests keep their wives, forbidding only future clergy from marrying. Though creating Church courts and winning Canterbury primacy in 1072, Lanfranc still governed closely with William until 1087.</p>",
+                "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
+              }
             },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Convincing / Sustained Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Interpretation A is convincing about real pre-1066 abuses and rapid top-level Normanisation. Papal reformers rightly criticised Archbishop Stigand’s pluralism in holding Canterbury and Winchester, simony, nepotism, and married rural priests. Once northern rebellions ended in 1070, William and papal legates deposed Stigand, appointed Italian scholar Lanfranc, and replaced native bishops until only Wulfstan of Worcester stayed by 1080.</p><p>However, calling the Anglo-Saxon Church “utterly corrupt”, claiming every priest was sacked overnight, and claiming the Church became “completely free from royal interference” are unconvincing. Pre-1066 England had thriving stone churches, fine Gospels, and devout Wulfstan. In 1076, Lanfranc let married village priests keep their wives, forbidding only future clergy from marrying. Though creating Church courts and winning Canterbury primacy in 1072, Lanfranc still governed closely with William until 1087.</p>",
-              "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
+            "mark_scheme": "Level 1 (1–2m): Simple agreement/disagreement or basic fact check. Level 2 (3–4m cap): Paraphrases or explains one point using basic own knowledge. Level 3 (5–6m): Weighs both convincing strengths and limits/exaggerations. Level 4 (7–8m): Complex, sustained evaluation judging overall convincingness purely via contextual knowledge.",
+            "scaffolding": {
+              "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "C1",
+                  "name": "Test Convincing Claims (AO4)",
+                  "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
+                },
+                {
+                  "letter": "C2",
+                  "name": "Test Limits & Verdict (AO4)",
+                  "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
+                "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
+                "Overall, Interpretation A is partially/largely convincing because..."
+              ],
+              "connectives_label": "Evaluation Connectives",
+              "connectives_bank": [
+                "Tested against own knowledge",
+                "This is supported by",
+                "However, it exaggerates",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Archbishop Stigand",
+                "Normanisation",
+                "Archbishop Lanfranc",
+                "Simony",
+                "Pluralism",
+                "Nepotism",
+                "Clerical celibacy",
+                "Church courts"
+              ]
             }
           },
-          "mark_scheme": "Level 1 (1–2m): Simple agreement/disagreement or basic fact check. Level 2 (3–4m cap): Paraphrases or explains one point using basic own knowledge. Level 3 (5–6m): Weighs both convincing strengths and limits/exaggerations. Level 4 (7–8m): Complex, sustained evaluation judging overall convincingness purely via contextual knowledge.",
-          "scaffolding": {
-            "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "C1",
-                "name": "Test Convincing Claims (AO4)",
-                "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
+          {
+            "id": "aqa_norman_england_l09_q2",
+            "type": "aqa_importance_8",
+            "typeLabel": "AQA Paper 2B • Q2 Explain Importance (8 Marks)",
+            "marks": 8,
+            "spag": 0,
+            "question": "Explain what was important about Archbishop Lanfranc’s Church reforms for Norman England. [8 marks]",
+            "prompt": "Write two sharp PEEL paragraphs explaining two distinct reasons WHY the person, reform, or event mattered—tracing immediate effects AND wider Norman consequences.",
+            "examiner_tip": "Pure narrative description of what happened without explaining importance or consequences is capped at Level 2 (max 4/8). Open paragraphs with \"First, X was important because...\" and connect directly to royal control, feudal land, law, or Church authority.",
+            "model": "<p>Archbishop Lanfranc’s reforms were important first because they brought moral discipline and European standards into the English Church. Appointed in 1070 after Stigand’s deposition, Lanfranc held frequent national councils and synods banning simony, pluralism, and nepotism while insisting bishops live cleanly in their dioceses. His smart 1076 compromise barred future priests and cathedral canons from marrying while sparing existing married village priests. William’s 1072–76 decree also moved spiritual cases—such as clergy crimes, adultery, heresy, and wills—into separate Church courts under Roman Canon Law and archdeacons, boosting clerical independence.</p><p>Second, Lanfranc’s reforms strengthened Norman political security. Shifting isolated rural sees like Dorchester and Sherborne into fortified towns such as Lincoln, Norwich, and Old Sarum linked bishops beside royal sheriffs, while the 1072 Accord of Winchester made York obey Canterbury, uniting the Church against northern rebellion.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic",
+                "score": "2 / 8 marks",
+                "level": "Level 1 (Simple Assertion)",
+                "badge": "Grade 2–3",
+                "text": "<p>Lanfranc’s reforms were important because he held Church councils that banned simony, pluralism, and nepotism, stopped future priests from marrying in 1076, and created separate Church courts under Canon Law. He also moved rural cathedrals into larger fortified towns and made York obey Canterbury in 1072.</p>",
+                "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
               },
-              {
-                "letter": "C2",
-                "name": "Test Limits & Verdict (AO4)",
-                "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
+              "tier_5m": {
+                "title": "5/8 Developing",
+                "score": "5 / 8 marks",
+                "level": "Level 2–3 (Developed Explanation)",
+                "badge": "Grade 5–6",
+                "text": "<p>Lanfranc’s reforms were important morally because his frequent national councils and synods banned simony, pluralism, and nepotism across every diocese, while stopping new priests and cathedral canons from marrying after his 1076 compromise. Separate Church courts run by bishops and new archdeacons also judged spiritual cases under Roman Canon Law instead of shire courts.</p><p>They were also important politically for Norman control because moving isolated rural cathedrals like Dorchester into fortified towns such as Lincoln and Norwich placed bishops beside royal castles, while the 1072 Accord of Winchester made York obey Canterbury.</p>",
+                "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 ★",
+                "score": "8 / 8 marks",
+                "level": "Level 4 (Convincing / Sustained Analysis)",
+                "badge": "AQA 2B Benchmark",
+                "text": "<p>Archbishop Lanfranc’s reforms were important first because they brought moral discipline and European standards into the English Church. Appointed in 1070 after Stigand’s deposition, Lanfranc held frequent national councils and synods banning simony, pluralism, and nepotism while insisting bishops live cleanly in their dioceses. His smart 1076 compromise barred future priests and cathedral canons from marrying while sparing existing married village priests. William’s 1072–76 decree also moved spiritual cases—such as clergy crimes, adultery, heresy, and wills—into separate Church courts under Roman Canon Law and archdeacons, boosting clerical independence.</p><p>Second, Lanfranc’s reforms strengthened Norman political security. Shifting isolated rural sees like Dorchester and Sherborne into fortified towns such as Lincoln, Norwich, and Old Sarum linked bishops beside royal sheriffs, while the 1072 Accord of Winchester made York obey Canterbury, uniting the Church against northern rebellion.</p>",
+                "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
               }
-            ],
-            "sentence_starters": [
-              "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
-              "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
-              "Overall, Interpretation A is partially/largely convincing because..."
-            ],
-            "connectives_label": "Evaluation Connectives",
-            "connectives_bank": [
-              "Tested against own knowledge",
-              "This is supported by",
-              "However, it exaggerates",
-              "Overall"
-            ],
-            "vocab_bank": [
-              "Archbishop Stigand",
-              "Normanisation",
-              "Archbishop Lanfranc",
-              "Simony",
-              "Pluralism",
-              "Nepotism",
-              "Clerical celibacy",
-              "Church courts"
-            ]
-          }
-        },
-        {
-          "id": "aqa_norman_england_l09_q2",
-          "type": "aqa_importance_8",
-          "typeLabel": "AQA Paper 2B • Q2 Explain Importance (8 Marks)",
-          "marks": 8,
-          "spag": 0,
-          "question": "Explain what was important about Archbishop Lanfranc’s Church reforms for Norman England. [8 marks]",
-          "prompt": "Write two sharp PEEL paragraphs explaining two distinct reasons WHY the person, reform, or event mattered—tracing immediate effects AND wider Norman consequences.",
-          "examiner_tip": "Pure narrative description of what happened without explaining importance or consequences is capped at Level 2 (max 4/8). Open paragraphs with \"First, X was important because...\" and connect directly to royal control, feudal land, law, or Church authority.",
-          "model": "<p>Archbishop Lanfranc’s reforms were important first because they brought moral discipline and European standards into the English Church. Appointed in 1070 after Stigand’s deposition, Lanfranc held frequent national councils and synods banning simony, pluralism, and nepotism while insisting bishops live cleanly in their dioceses. His smart 1076 compromise barred future priests and cathedral canons from marrying while sparing existing married village priests. William’s 1072–76 decree also moved spiritual cases—such as clergy crimes, adultery, heresy, and wills—into separate Church courts under Roman Canon Law and archdeacons, boosting clerical independence.</p><p>Second, Lanfranc’s reforms strengthened Norman political security. Shifting isolated rural sees like Dorchester and Sherborne into fortified towns such as Lincoln, Norwich, and Old Sarum linked bishops beside royal sheriffs, while the 1072 Accord of Winchester made York obey Canterbury, uniting the Church against northern rebellion.</p>",
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>Lanfranc’s reforms were important because he held Church councils that banned simony, pluralism, and nepotism, stopped future priests from marrying in 1076, and created separate Church courts under Canon Law. He also moved rural cathedrals into larger fortified towns and made York obey Canterbury in 1072.</p>",
-              "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Lanfranc’s reforms were important morally because his frequent national councils and synods banned simony, pluralism, and nepotism across every diocese, while stopping new priests and cathedral canons from marrying after his 1076 compromise. Separate Church courts run by bishops and new archdeacons also judged spiritual cases under Roman Canon Law instead of shire courts.</p><p>They were also important politically for Norman control because moving isolated rural cathedrals like Dorchester into fortified towns such as Lincoln and Norwich placed bishops beside royal castles, while the 1072 Accord of Winchester made York obey Canterbury.</p>",
-              "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Convincing / Sustained Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Archbishop Lanfranc’s reforms were important first because they brought moral discipline and European standards into the English Church. Appointed in 1070 after Stigand’s deposition, Lanfranc held frequent national councils and synods banning simony, pluralism, and nepotism while insisting bishops live cleanly in their dioceses. His smart 1076 compromise barred future priests and cathedral canons from marrying while sparing existing married village priests. William’s 1072–76 decree also moved spiritual cases—such as clergy crimes, adultery, heresy, and wills—into separate Church courts under Roman Canon Law and archdeacons, boosting clerical independence.</p><p>Second, Lanfranc’s reforms strengthened Norman political security. Shifting isolated rural sees like Dorchester and Sherborne into fortified towns such as Lincoln, Norwich, and Old Sarum linked bishops beside royal sheriffs, while the 1072 Accord of Winchester made York obey Canterbury, uniting the Church against northern rebellion.</p>",
-              "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
+            "mark_scheme": "Level 1 (1–2m): Simple descriptive facts. Level 2 (3–4m cap): Descriptive story or explains one basic reason for importance. Level 3 (5–6m): Explains two developed reasons with precise Norman details. Level 4 (7–8m): Analyses immediate and broader structural importance across Norman England.",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "First Consequence (AO1 + AO2)",
+                  "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
+                },
+                {
+                  "letter": "2",
+                  "name": "Second Consequence & Wider Context",
+                  "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, this was important because it immediately changed...",
+                "Second, it had wider consequences across the reign because...",
+                "Taken together, its overall importance lay in how it..."
+              ],
+              "connectives_label": "Consequence Connectives",
+              "connectives_bank": [
+                "This mattered because",
+                "As a direct result",
+                "More widely",
+                "Consequently"
+              ],
+              "vocab_bank": [
+                "Archbishop Stigand",
+                "Normanisation",
+                "Archbishop Lanfranc",
+                "Simony",
+                "Pluralism",
+                "Nepotism",
+                "Clerical celibacy",
+                "Church courts"
+              ]
             }
           },
-          "mark_scheme": "Level 1 (1–2m): Simple descriptive facts. Level 2 (3–4m cap): Descriptive story or explains one basic reason for importance. Level 3 (5–6m): Explains two developed reasons with precise Norman details. Level 4 (7–8m): Analyses immediate and broader structural importance across Norman England.",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "scaffolding": {
-            "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "1",
-                "name": "First Consequence (AO1 + AO2)",
-                "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
+          {
+            "id": "aqa_norman_england_l09_q3",
+            "type": "aqa_account_8",
+            "typeLabel": "AQA Paper 2B • Q3 Analytical Account (8 Marks)",
+            "marks": 8,
+            "spag": 0,
+            "question": "Write an account of the ways in which Norman rule changed leadership and organisation in the English Church between 1066 and 1089. [8 marks]",
+            "prompt": "Build an analytical sequence showing HOW events developed over time—linking triggers, turning points, and wider political/social outcomes.",
+            "examiner_tip": "A chronological list or descriptive story without explaining causal links between stages is capped at Level 2 (max 4/8). Use explicit connectives (\"This crisis forced...\", \"As a direct consequence...\") across steps.",
+            "model": "<p>During his first four years after 1066, King William moved cautiously, leaving native bishops and even controversial Archbishop Stigand in place while he secured his throne. Once northern rebellions fell in 1070, however, William invited papal legates to Winchester at Easter 1070 to depose Stigand for pluralism and uncanonical status. Appointing Italian scholar Lanfranc triggered swift Normanisation whenever native bishops died or rebelled, leaving Wulfstan of Worcester as the sole English bishop by 1080.</p><p>With French leadership secure, Lanfranc reshaped Church organisation and discipline down to 1089. Regular national councils outlawed simony, pluralism, nepotism, and future clerical marriage via the 1076 compromise. Meanwhile, the 1072 Accord of Winchester forced York under Canterbury’s primacy, William’s 1072–76 decree created separate Church courts under archdeacons, and rural sees shifted into fortified towns like Lincoln and Chester—forging a disciplined, royal-allied Norman Church.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic",
+                "score": "2 / 8 marks",
+                "level": "Level 1 (Simple Assertion)",
+                "badge": "Grade 2–3",
+                "text": "<p>At first King William left native bishops and Archbishop Stigand in place, then in 1070 papal legates removed Stigand and Italian scholar Lanfranc became Archbishop of Canterbury. Lanfranc replaced English bishops with Normans, banned simony and new priest marriages, started separate Church courts, and moved cathedrals into fortified towns.</p>",
+                "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
               },
-              {
-                "letter": "2",
-                "name": "Second Consequence & Wider Context",
-                "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
+              "tier_5m": {
+                "title": "5/8 Developing",
+                "score": "5 / 8 marks",
+                "level": "Level 2–3 (Developed Explanation)",
+                "badge": "Grade 5–6",
+                "text": "<p>Between 1066 and 1070, William left native bishops and controversial Archbishop Stigand in post until northern revolts ended. At Easter 1070, papal legates at Winchester deposed Stigand and William made Lanfranc Archbishop of Canterbury, driving rapid Normanisation until only Wulfstan of Worcester remained by 1080.</p><p>Then Lanfranc used regular national councils and synods to ban simony, pluralism, nepotism, and future priest marriages in 1076. He also created separate Church courts under archdeacons, won York’s obedience to Canterbury in 1072, and moved rural sees into fortified towns like Lincoln and Norwich.</p>",
+                "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 ★",
+                "score": "8 / 8 marks",
+                "level": "Level 4 (Convincing / Sustained Analysis)",
+                "badge": "AQA 2B Benchmark",
+                "text": "<p>During his first four years after 1066, King William moved cautiously, leaving native bishops and even controversial Archbishop Stigand in place while he secured his throne. Once northern rebellions fell in 1070, however, William invited papal legates to Winchester at Easter 1070 to depose Stigand for pluralism and uncanonical status. Appointing Italian scholar Lanfranc triggered swift Normanisation whenever native bishops died or rebelled, leaving Wulfstan of Worcester as the sole English bishop by 1080.</p><p>With French leadership secure, Lanfranc reshaped Church organisation and discipline down to 1089. Regular national councils outlawed simony, pluralism, nepotism, and future clerical marriage via the 1076 compromise. Meanwhile, the 1072 Accord of Winchester forced York under Canterbury’s primacy, William’s 1072–76 decree created separate Church courts under archdeacons, and rural sees shifted into fortified towns like Lincoln and Chester—forging a disciplined, royal-allied Norman Church.</p>",
+                "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
               }
-            ],
-            "sentence_starters": [
-              "First, this was important because it immediately changed...",
-              "Second, it had wider consequences across the reign because...",
-              "Taken together, its overall importance lay in how it..."
-            ],
-            "connectives_label": "Consequence Connectives",
-            "connectives_bank": [
-              "This mattered because",
-              "As a direct result",
-              "More widely",
-              "Consequently"
-            ],
-            "vocab_bank": [
-              "Archbishop Stigand",
-              "Normanisation",
-              "Archbishop Lanfranc",
-              "Simony",
-              "Pluralism",
-              "Nepotism",
-              "Clerical celibacy",
-              "Church courts"
-            ]
-          }
-        },
-        {
-          "id": "aqa_norman_england_l09_q3",
-          "type": "aqa_account_8",
-          "typeLabel": "AQA Paper 2B • Q3 Analytical Account (8 Marks)",
-          "marks": 8,
-          "spag": 0,
-          "question": "Write an account of the ways in which Norman rule changed leadership and organisation in the English Church between 1066 and 1089. [8 marks]",
-          "prompt": "Build an analytical sequence showing HOW events developed over time—linking triggers, turning points, and wider political/social outcomes.",
-          "examiner_tip": "A chronological list or descriptive story without explaining causal links between stages is capped at Level 2 (max 4/8). Use explicit connectives (\"This crisis forced...\", \"As a direct consequence...\") across steps.",
-          "model": "<p>During his first four years after 1066, King William moved cautiously, leaving native bishops and even controversial Archbishop Stigand in place while he secured his throne. Once northern rebellions fell in 1070, however, William invited papal legates to Winchester at Easter 1070 to depose Stigand for pluralism and uncanonical status. Appointing Italian scholar Lanfranc triggered swift Normanisation whenever native bishops died or rebelled, leaving Wulfstan of Worcester as the sole English bishop by 1080.</p><p>With French leadership secure, Lanfranc reshaped Church organisation and discipline down to 1089. Regular national councils outlawed simony, pluralism, nepotism, and future clerical marriage via the 1076 compromise. Meanwhile, the 1072 Accord of Winchester forced York under Canterbury’s primacy, William’s 1072–76 decree created separate Church courts under archdeacons, and rural sees shifted into fortified towns like Lincoln and Chester—forging a disciplined, royal-allied Norman Church.</p>",
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>At first King William left native bishops and Archbishop Stigand in place, then in 1070 papal legates removed Stigand and Italian scholar Lanfranc became Archbishop of Canterbury. Lanfranc replaced English bishops with Normans, banned simony and new priest marriages, started separate Church courts, and moved cathedrals into fortified towns.</p>",
-              "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Between 1066 and 1070, William left native bishops and controversial Archbishop Stigand in post until northern revolts ended. At Easter 1070, papal legates at Winchester deposed Stigand and William made Lanfranc Archbishop of Canterbury, driving rapid Normanisation until only Wulfstan of Worcester remained by 1080.</p><p>Then Lanfranc used regular national councils and synods to ban simony, pluralism, nepotism, and future priest marriages in 1076. He also created separate Church courts under archdeacons, won York’s obedience to Canterbury in 1072, and moved rural sees into fortified towns like Lincoln and Norwich.</p>",
-              "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Convincing / Sustained Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>During his first four years after 1066, King William moved cautiously, leaving native bishops and even controversial Archbishop Stigand in place while he secured his throne. Once northern rebellions fell in 1070, however, William invited papal legates to Winchester at Easter 1070 to depose Stigand for pluralism and uncanonical status. Appointing Italian scholar Lanfranc triggered swift Normanisation whenever native bishops died or rebelled, leaving Wulfstan of Worcester as the sole English bishop by 1080.</p><p>With French leadership secure, Lanfranc reshaped Church organisation and discipline down to 1089. Regular national councils outlawed simony, pluralism, nepotism, and future clerical marriage via the 1076 compromise. Meanwhile, the 1072 Accord of Winchester forced York under Canterbury’s primacy, William’s 1072–76 decree created separate Church courts under archdeacons, and rural sees shifted into fortified towns like Lincoln and Chester—forging a disciplined, royal-allied Norman Church.</p>",
-              "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
+            "mark_scheme": "Level 1 (1–2m): Basic chronological description. Level 2 (3–4m cap): Descriptive sequence or one cause/change without wider causal links. Level 3 (5–6m): Analytical account showing connected causation across multiple stages. Level 4 (7–8m): Coherent, complex sequence evaluating cause, consequence, and long-term impact.",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Lesson 9 (p. 19)",
+            "scaffolding": {
+              "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Opening Cause / Stage 1 (AO1 + AO2)",
+                  "prompt": "Explain how the crisis or development began using precise names, dates, and events."
+                },
+                {
+                  "letter": "2",
+                  "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
+                  "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "This development began when... which created immediate pressure because...",
+                "As a direct consequence, this escalated into... forcing...",
+                "Ultimately, these connected stages reshaped the wider situation because..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "As a direct consequence",
+                "This triggered",
+                "Which in turn forced",
+                "Escalating into"
+              ],
+              "vocab_bank": [
+                "Archbishop Stigand",
+                "Normanisation",
+                "Archbishop Lanfranc",
+                "Simony",
+                "Pluralism",
+                "Nepotism",
+                "Clerical celibacy",
+                "Church courts"
+              ]
             }
-          },
-          "mark_scheme": "Level 1 (1–2m): Basic chronological description. Level 2 (3–4m cap): Descriptive sequence or one cause/change without wider causal links. Level 3 (5–6m): Analytical account showing connected causation across multiple stages. Level 4 (7–8m): Coherent, complex sequence evaluating cause, consequence, and long-term impact.",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Workbook • Lesson 9 (p. 19)",
-          "scaffolding": {
-            "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "1",
-                "name": "Opening Cause / Stage 1 (AO1 + AO2)",
-                "prompt": "Explain how the crisis or development began using precise names, dates, and events."
-              },
-              {
-                "letter": "2",
-                "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
-                "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
-              }
-            ],
-            "sentence_starters": [
-              "This development began when... which created immediate pressure because...",
-              "As a direct consequence, this escalated into... forcing...",
-              "Ultimately, these connected stages reshaped the wider situation because..."
-            ],
-            "connectives_label": "Causal Connectives",
-            "connectives_bank": [
-              "As a direct consequence",
-              "This triggered",
-              "Which in turn forced",
-              "Escalating into"
-            ],
-            "vocab_bank": [
-              "Archbishop Stigand",
-              "Normanisation",
-              "Archbishop Lanfranc",
-              "Simony",
-              "Pluralism",
-              "Nepotism",
-              "Clerical celibacy",
-              "Church courts"
-            ]
           }
-        }
-      ],
+        ]
+      },
       "teacher_notes": {
         "primer": "Examine the condition of the Anglo-Saxon Church before 1066, the replacement of Stigand and native bishops, and Archbishop Lanfranc’s moral and structural Church reforms. Spec Anchor (KT 3.1): 3.1 The Anglo-Saxon Church before 1066, Archbishop Stigand, and Normanisation of bishops and clergy; Archbishop Lanfranc’s Church reforms: councils and synods, Church courts, clerical celibacy, simony, pluralism, and nepotism.",
         "misconceptions": [
@@ -13277,247 +13322,252 @@ const unitData = {
           "explanation": "Tighter diocesan inspection and booming Latin education supplied reliable administrators for both Church and Crown."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "aqa_norman_england_l10_q1",
-          "type": "aqa_interpretation_8",
-          "typeLabel": "AQA Paper 2B • Q1 Convincing Interpretation (8 Marks)",
-          "marks": 8,
-          "spag": 0,
-          "source_extract": {
-            "label": "Interpretation A",
-            "author": "Adapted from a modern cultural history of medieval England (2020)",
-            "text": "The Norman Conquest brought pure cultural destruction to England’s churches and schools. By demolishing ancient Saxon cathedrals and silencing Old English learning, Normans weakened religion and narrowed education."
-          },
-          "question": "How convincing is Interpretation A about the impact of Norman rule on English cathedrals, parish churches, and education? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
-          "prompt": "Evaluate how far Interpretation A is convincing using your OWN contextual knowledge ONLY—test both accurate claims AND exaggeration or omissions. Strictly ZERO author/date provenance!",
-          "examiner_tip": "AQA Paper 2B Q1 awards zero marks for author bias or provenance, and simply paraphrasing claims without detailed contextual testing is capped at Level 2 (max 4/8). Quote specific claims inside Interpretation A and test them against c1066–c1100 facts.",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Workbook • Lesson 10 (p. 21)",
-          "model": "<p>Interpretation A is convincing about cultural losses after 1070. Norman bishops disliked smaller Saxon stone minsters and swept away almost every cathedral—including Canterbury, Winchester, and Ely—within one generation. Masters trained at Bec and Paris ended Old English prose teaching in favour of Latin and French, while bishops and abbeys held roughly twenty-six per cent of England’s land plus compulsory tithes while English parish priests remained poor.</p><p>However, claiming this caused “pure destruction” that weakened religion and narrowed education is unconvincing. Normans erected soaring Romanesque cathedrals in Barnack and Caen limestone—with rounded arches, giant cylindrical piers, chevron carvings, and Durham’s 1093 stone rib vault—and rebuilt over two thousand village churches in stone. Tighter archdeaconries and expanded Latin cathedral schools at Canterbury, York, Lincoln, Winchester, and Exeter also raised standards and trained literate royal clerks.</p>",
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>Interpretation A says Normans destroyed English churches and learning. Normans really did knock down almost every old Anglo-Saxon cathedral and dropped Old English teaching in schools, yet they built huge new Romanesque stone cathedrals like Durham and expanded Latin cathedral schools.</p>",
-              "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2B (8145/2B/A) Exam Practice",
+        "tariff": "8m + 8m + 8m",
+        "paper_code": "8145/2B/A",
+        "questions": [
+          {
+            "id": "aqa_norman_england_l10_q1",
+            "type": "aqa_interpretation_8",
+            "typeLabel": "AQA Paper 2B • Q1 Convincing Interpretation (8 Marks)",
+            "marks": 8,
+            "spag": 0,
+            "source_extract": {
+              "label": "Interpretation A",
+              "author": "Adapted from a modern cultural history of medieval England (2020)",
+              "text": "The Norman Conquest brought pure cultural destruction to England’s churches and schools. By demolishing ancient Saxon cathedrals and silencing Old English learning, Normans weakened religion and narrowed education."
             },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Interpretation A is partly convincing because Normans demolished almost every Anglo-Saxon cathedral, such as Canterbury and Winchester, and pushed aside Old English prose and poetry inside classrooms in favour of Latin grammar and Canon Law.</p><p>However, claiming it caused “pure destruction” and narrowed education is unconvincing because bishops built huge Romanesque stone cathedrals like Durham with rounded arches and a 1093 stone rib vault, rebuilt over two thousand village churches in stone, and expanded cathedral schools and borough grammar schools.</p>",
-              "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
+            "question": "How convincing is Interpretation A about the impact of Norman rule on English cathedrals, parish churches, and education? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+            "prompt": "Evaluate how far Interpretation A is convincing using your OWN contextual knowledge ONLY—test both accurate claims AND exaggeration or omissions. Strictly ZERO author/date provenance!",
+            "examiner_tip": "AQA Paper 2B Q1 awards zero marks for author bias or provenance, and simply paraphrasing claims without detailed contextual testing is capped at Level 2 (max 4/8). Quote specific claims inside Interpretation A and test them against c1066–c1100 facts.",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Lesson 10 (p. 21)",
+            "model": "<p>Interpretation A is convincing about cultural losses after 1070. Norman bishops disliked smaller Saxon stone minsters and swept away almost every cathedral—including Canterbury, Winchester, and Ely—within one generation. Masters trained at Bec and Paris ended Old English prose teaching in favour of Latin and French, while bishops and abbeys held roughly twenty-six per cent of England’s land plus compulsory tithes while English parish priests remained poor.</p><p>However, claiming this caused “pure destruction” that weakened religion and narrowed education is unconvincing. Normans erected soaring Romanesque cathedrals in Barnack and Caen limestone—with rounded arches, giant cylindrical piers, chevron carvings, and Durham’s 1093 stone rib vault—and rebuilt over two thousand village churches in stone. Tighter archdeaconries and expanded Latin cathedral schools at Canterbury, York, Lincoln, Winchester, and Exeter also raised standards and trained literate royal clerks.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic",
+                "score": "2 / 8 marks",
+                "level": "Level 1 (Simple Assertion)",
+                "badge": "Grade 2–3",
+                "text": "<p>Interpretation A says Normans destroyed English churches and learning. Normans really did knock down almost every old Anglo-Saxon cathedral and dropped Old English teaching in schools, yet they built huge new Romanesque stone cathedrals like Durham and expanded Latin cathedral schools.</p>",
+                "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
+              },
+              "tier_5m": {
+                "title": "5/8 Developing",
+                "score": "5 / 8 marks",
+                "level": "Level 2–3 (Developed Explanation)",
+                "badge": "Grade 5–6",
+                "text": "<p>Interpretation A is partly convincing because Normans demolished almost every Anglo-Saxon cathedral, such as Canterbury and Winchester, and pushed aside Old English prose and poetry inside classrooms in favour of Latin grammar and Canon Law.</p><p>However, claiming it caused “pure destruction” and narrowed education is unconvincing because bishops built huge Romanesque stone cathedrals like Durham with rounded arches and a 1093 stone rib vault, rebuilt over two thousand village churches in stone, and expanded cathedral schools and borough grammar schools.</p>",
+                "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 ★",
+                "score": "8 / 8 marks",
+                "level": "Level 4 (Convincing / Sustained Analysis)",
+                "badge": "AQA 2B Benchmark",
+                "text": "<p>Interpretation A is convincing about cultural losses after 1070. Norman bishops disliked smaller Saxon stone minsters and swept away almost every cathedral—including Canterbury, Winchester, and Ely—within one generation. Masters trained at Bec and Paris ended Old English prose teaching in favour of Latin and French, while bishops and abbeys held roughly twenty-six per cent of England’s land plus compulsory tithes while English parish priests remained poor.</p><p>However, claiming this caused “pure destruction” that weakened religion and narrowed education is unconvincing. Normans erected soaring Romanesque cathedrals in Barnack and Caen limestone—with rounded arches, giant cylindrical piers, chevron carvings, and Durham’s 1093 stone rib vault—and rebuilt over two thousand village churches in stone. Tighter archdeaconries and expanded Latin cathedral schools at Canterbury, York, Lincoln, Winchester, and Exeter also raised standards and trained literate royal clerks.</p>",
+                "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
+              }
             },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Convincing / Sustained Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Interpretation A is convincing about cultural losses after 1070. Norman bishops disliked smaller Saxon stone minsters and swept away almost every cathedral—including Canterbury, Winchester, and Ely—within one generation. Masters trained at Bec and Paris ended Old English prose teaching in favour of Latin and French, while bishops and abbeys held roughly twenty-six per cent of England’s land plus compulsory tithes while English parish priests remained poor.</p><p>However, claiming this caused “pure destruction” that weakened religion and narrowed education is unconvincing. Normans erected soaring Romanesque cathedrals in Barnack and Caen limestone—with rounded arches, giant cylindrical piers, chevron carvings, and Durham’s 1093 stone rib vault—and rebuilt over two thousand village churches in stone. Tighter archdeaconries and expanded Latin cathedral schools at Canterbury, York, Lincoln, Winchester, and Exeter also raised standards and trained literate royal clerks.</p>",
-              "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
+            "mark_scheme": "Level 1 (1–2m): Simple agreement/disagreement or basic fact check. Level 2 (3–4m cap): Paraphrases or explains one point using basic own knowledge. Level 3 (5–6m): Weighs both convincing strengths and limits/exaggerations. Level 4 (7–8m): Complex, sustained evaluation judging overall convincingness purely via contextual knowledge.",
+            "scaffolding": {
+              "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "C1",
+                  "name": "Test Convincing Claims (AO4)",
+                  "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
+                },
+                {
+                  "letter": "C2",
+                  "name": "Test Limits & Verdict (AO4)",
+                  "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
+                "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
+                "Overall, Interpretation A is partially/largely convincing because..."
+              ],
+              "connectives_label": "Evaluation Connectives",
+              "connectives_bank": [
+                "Tested against own knowledge",
+                "This is supported by",
+                "However, it exaggerates",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Tithes",
+                "Romanesque architecture",
+                "Chevron carving",
+                "Archdeacon",
+                "Parish priest",
+                "Cathedral school",
+                "Rib vault",
+                "Diocese"
+              ]
             }
           },
-          "mark_scheme": "Level 1 (1–2m): Simple agreement/disagreement or basic fact check. Level 2 (3–4m cap): Paraphrases or explains one point using basic own knowledge. Level 3 (5–6m): Weighs both convincing strengths and limits/exaggerations. Level 4 (7–8m): Complex, sustained evaluation judging overall convincingness purely via contextual knowledge.",
-          "scaffolding": {
-            "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "C1",
-                "name": "Test Convincing Claims (AO4)",
-                "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
+          {
+            "id": "aqa_norman_england_l10_q2",
+            "type": "aqa_importance_8",
+            "typeLabel": "AQA Paper 2B • Q2 Explain Importance (8 Marks)",
+            "marks": 8,
+            "spag": 0,
+            "question": "Explain what was important about cathedral-building programmes and Romanesque architecture in Norman England. [8 marks]",
+            "prompt": "Write two sharp PEEL paragraphs explaining two distinct reasons WHY the person, reform, or event mattered—tracing immediate effects AND wider Norman consequences.",
+            "examiner_tip": "Pure narrative description of what happened without explaining importance or consequences is capped at Level 2 (max 4/8). Open paragraphs with \"First, X was important because...\" and connect directly to royal control, feudal land, law, or Church authority.",
+            "model": "<p>Norman cathedral-building programmes were hugely important religiously because they showed the wealth and continental reform ambitions of the new Church. Using around twenty-six per cent of England’s land recorded in Domesday Book plus parish tithes, Norman bishops replaced smaller Saxon minsters at Canterbury, Winchester, Ely, Lincoln, Norwich, Peterborough, and Durham within one generation. Inspired by Roman arches and Caen’s Abbey of Saint-Étienne, Romanesque masonry used three-storey interiors, rounded arches, giant cylindrical piers, chevron doorways, and Durham’s 1093 rib vault to glorify God.</p><p>Second, these soaring limestone monuments were vital politically for Norman urban control. Built beside royal castles in Lincoln, Norwich, and Durham from imported Barnack and Caen stone, their tall bell towers dwarfed timber English cottages below—proclaiming permanently to conquered townspeople that both divine favour and earthly power belonged to Norman rulers.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic",
+                "score": "2 / 8 marks",
+                "level": "Level 1 (Simple Assertion)",
+                "badge": "Grade 2–3",
+                "text": "<p>Cathedral building and Romanesque architecture were important because Norman bishops knocked down smaller old Saxon minsters and built huge new stone cathedrals at Durham, Canterbury, and Lincoln. Their tall bell towers, thick piers, and rounded arches showed off God’s glory and Norman power.</p>",
+                "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
               },
-              {
-                "letter": "C2",
-                "name": "Test Limits & Verdict (AO4)",
-                "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
+              "tier_5m": {
+                "title": "5/8 Developing",
+                "score": "5 / 8 marks",
+                "level": "Level 2–3 (Developed Explanation)",
+                "badge": "Grade 5–6",
+                "text": "<p>Cathedral-building programmes were important religiously because wealthy Norman bishops swept away smaller Saxon stone minsters at Canterbury, Winchester, Ely, and Durham and replaced them within one generation with towering Romanesque cathedrals. Rounded semicircular arches, huge cylindrical piers, carved chevron doorways, and Durham’s 1093 stone rib vault glorified God and displayed European Church reform.</p><p>They were also important politically because planting huge Barnack or Caen limestone cathedrals beside royal castles at Lincoln, Norwich, and Durham dwarfed wooden English cottages and reminded conquered townspeople of permanent Norman power.</p>",
+                "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 ★",
+                "score": "8 / 8 marks",
+                "level": "Level 4 (Convincing / Sustained Analysis)",
+                "badge": "AQA 2B Benchmark",
+                "text": "<p>Norman cathedral-building programmes were hugely important religiously because they showed the wealth and continental reform ambitions of the new Church. Using around twenty-six per cent of England’s land recorded in Domesday Book plus parish tithes, Norman bishops replaced smaller Saxon minsters at Canterbury, Winchester, Ely, Lincoln, Norwich, Peterborough, and Durham within one generation. Inspired by Roman arches and Caen’s Abbey of Saint-Étienne, Romanesque masonry used three-storey interiors, rounded arches, giant cylindrical piers, chevron doorways, and Durham’s 1093 rib vault to glorify God.</p><p>Second, these soaring limestone monuments were vital politically for Norman urban control. Built beside royal castles in Lincoln, Norwich, and Durham from imported Barnack and Caen stone, their tall bell towers dwarfed timber English cottages below—proclaiming permanently to conquered townspeople that both divine favour and earthly power belonged to Norman rulers.</p>",
+                "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
               }
-            ],
-            "sentence_starters": [
-              "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
-              "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
-              "Overall, Interpretation A is partially/largely convincing because..."
-            ],
-            "connectives_label": "Evaluation Connectives",
-            "connectives_bank": [
-              "Tested against own knowledge",
-              "This is supported by",
-              "However, it exaggerates",
-              "Overall"
-            ],
-            "vocab_bank": [
-              "Tithes",
-              "Romanesque architecture",
-              "Chevron carving",
-              "Archdeacon",
-              "Parish priest",
-              "Cathedral school",
-              "Rib vault",
-              "Diocese"
-            ]
-          }
-        },
-        {
-          "id": "aqa_norman_england_l10_q2",
-          "type": "aqa_importance_8",
-          "typeLabel": "AQA Paper 2B • Q2 Explain Importance (8 Marks)",
-          "marks": 8,
-          "spag": 0,
-          "question": "Explain what was important about cathedral-building programmes and Romanesque architecture in Norman England. [8 marks]",
-          "prompt": "Write two sharp PEEL paragraphs explaining two distinct reasons WHY the person, reform, or event mattered—tracing immediate effects AND wider Norman consequences.",
-          "examiner_tip": "Pure narrative description of what happened without explaining importance or consequences is capped at Level 2 (max 4/8). Open paragraphs with \"First, X was important because...\" and connect directly to royal control, feudal land, law, or Church authority.",
-          "model": "<p>Norman cathedral-building programmes were hugely important religiously because they showed the wealth and continental reform ambitions of the new Church. Using around twenty-six per cent of England’s land recorded in Domesday Book plus parish tithes, Norman bishops replaced smaller Saxon minsters at Canterbury, Winchester, Ely, Lincoln, Norwich, Peterborough, and Durham within one generation. Inspired by Roman arches and Caen’s Abbey of Saint-Étienne, Romanesque masonry used three-storey interiors, rounded arches, giant cylindrical piers, chevron doorways, and Durham’s 1093 rib vault to glorify God.</p><p>Second, these soaring limestone monuments were vital politically for Norman urban control. Built beside royal castles in Lincoln, Norwich, and Durham from imported Barnack and Caen stone, their tall bell towers dwarfed timber English cottages below—proclaiming permanently to conquered townspeople that both divine favour and earthly power belonged to Norman rulers.</p>",
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>Cathedral building and Romanesque architecture were important because Norman bishops knocked down smaller old Saxon minsters and built huge new stone cathedrals at Durham, Canterbury, and Lincoln. Their tall bell towers, thick piers, and rounded arches showed off God’s glory and Norman power.</p>",
-              "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Cathedral-building programmes were important religiously because wealthy Norman bishops swept away smaller Saxon stone minsters at Canterbury, Winchester, Ely, and Durham and replaced them within one generation with towering Romanesque cathedrals. Rounded semicircular arches, huge cylindrical piers, carved chevron doorways, and Durham’s 1093 stone rib vault glorified God and displayed European Church reform.</p><p>They were also important politically because planting huge Barnack or Caen limestone cathedrals beside royal castles at Lincoln, Norwich, and Durham dwarfed wooden English cottages and reminded conquered townspeople of permanent Norman power.</p>",
-              "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Convincing / Sustained Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Norman cathedral-building programmes were hugely important religiously because they showed the wealth and continental reform ambitions of the new Church. Using around twenty-six per cent of England’s land recorded in Domesday Book plus parish tithes, Norman bishops replaced smaller Saxon minsters at Canterbury, Winchester, Ely, Lincoln, Norwich, Peterborough, and Durham within one generation. Inspired by Roman arches and Caen’s Abbey of Saint-Étienne, Romanesque masonry used three-storey interiors, rounded arches, giant cylindrical piers, chevron doorways, and Durham’s 1093 rib vault to glorify God.</p><p>Second, these soaring limestone monuments were vital politically for Norman urban control. Built beside royal castles in Lincoln, Norwich, and Durham from imported Barnack and Caen stone, their tall bell towers dwarfed timber English cottages below—proclaiming permanently to conquered townspeople that both divine favour and earthly power belonged to Norman rulers.</p>",
-              "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
+            "mark_scheme": "Level 1 (1–2m): Simple descriptive facts. Level 2 (3–4m cap): Descriptive story or explains one basic reason for importance. Level 3 (5–6m): Explains two developed reasons with precise Norman details. Level 4 (7–8m): Analyses immediate and broader structural importance across Norman England.",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "First Consequence (AO1 + AO2)",
+                  "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
+                },
+                {
+                  "letter": "2",
+                  "name": "Second Consequence & Wider Context",
+                  "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, this was important because it immediately changed...",
+                "Second, it had wider consequences across the reign because...",
+                "Taken together, its overall importance lay in how it..."
+              ],
+              "connectives_label": "Consequence Connectives",
+              "connectives_bank": [
+                "This mattered because",
+                "As a direct result",
+                "More widely",
+                "Consequently"
+              ],
+              "vocab_bank": [
+                "Tithes",
+                "Romanesque architecture",
+                "Chevron carving",
+                "Archdeacon",
+                "Parish priest",
+                "Cathedral school",
+                "Rib vault",
+                "Diocese"
+              ]
             }
           },
-          "mark_scheme": "Level 1 (1–2m): Simple descriptive facts. Level 2 (3–4m cap): Descriptive story or explains one basic reason for importance. Level 3 (5–6m): Explains two developed reasons with precise Norman details. Level 4 (7–8m): Analyses immediate and broader structural importance across Norman England.",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "scaffolding": {
-            "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "1",
-                "name": "First Consequence (AO1 + AO2)",
-                "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
+          {
+            "id": "aqa_norman_england_l10_q3",
+            "type": "aqa_account_8",
+            "typeLabel": "AQA Paper 2B • Q3 Analytical Account (8 Marks)",
+            "marks": 8,
+            "spag": 0,
+            "question": "Write an account of the ways in which Norman rule transformed Church wealth, buildings, and education between 1070 and c1100. [8 marks]",
+            "prompt": "Build an analytical sequence showing HOW events developed over time—linking triggers, turning points, and wider political/social outcomes.",
+            "examiner_tip": "A chronological list or descriptive story without explaining causal links between stages is capped at Level 2 (max 4/8). Use explicit connectives (\"This crisis forced...\", \"As a direct consequence...\") across steps.",
+            "model": "<p>Once Normanisation placed French bishops into English sees after 1070, Church wealth became the engine of political and architectural transformation. By 1086, Domesday Book showed bishops and monasteries holding twenty-six per cent of England’s land alongside parish tithes and burial dues, turning prelates like Lanfranc and Durham’s Prince-Bishop into royal regents, judges, and suppliers of knights.</p><p>Bishops channelled that vast income directly into rebuilding England’s skyline between 1070 and c1100. Demolishing Saxon minsters at Canterbury, Winchester, Lincoln, and Durham, they raised Romanesque cathedrals featuring rounded arches, drum piers, chevron carvings, and Durham’s 1093 rib vault, while over two thousand village churches gained stone chancels. Simultaneously, archdeacons tightened annual inspections over English secular parish priests, and European masters replaced Old English writing with Latin grammar and Canon Law inside cathedral and borough schools to train literate clerks.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic",
+                "score": "2 / 8 marks",
+                "level": "Level 1 (Simple Assertion)",
+                "badge": "Grade 2–3",
+                "text": "<p>From 1070, Norman bishops and monasteries owned roughly twenty-six per cent of England’s land and collected parish tithes. They used this money to build massive stone Romanesque cathedrals like Durham and Lincoln, sent archdeacons to inspect parish priests, and taught Latin in cathedral schools.</p>",
+                "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
               },
-              {
-                "letter": "2",
-                "name": "Second Consequence & Wider Context",
-                "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
+              "tier_5m": {
+                "title": "5/8 Developing",
+                "score": "5 / 8 marks",
+                "level": "Level 2–3 (Developed Explanation)",
+                "badge": "Grade 5–6",
+                "text": "<p>After 1070, Norman bishops and monasteries controlled roughly twenty-six per cent of England’s land and annual parish tithes, making rich bishops like Lanfranc and Durham’s Prince-Bishop powerful royal regents, judges, and suppliers of feudal knights.</p><p>They spent this wealth rebuilding nearly every Saxon cathedral in Romanesque stone at Canterbury, Lincoln, and Durham alongside over two thousand stone village churches. Meanwhile, archdeacons toured rural deaneries to inspect English parish priests yearly, and cathedral schools at Canterbury, York, and Winchester dropped Old English to teach Latin grammar, rhetoric, and Canon Law.</p>",
+                "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 ★",
+                "score": "8 / 8 marks",
+                "level": "Level 4 (Convincing / Sustained Analysis)",
+                "badge": "AQA 2B Benchmark",
+                "text": "<p>Once Normanisation placed French bishops into English sees after 1070, Church wealth became the engine of political and architectural transformation. By 1086, Domesday Book showed bishops and monasteries holding twenty-six per cent of England’s land alongside parish tithes and burial dues, turning prelates like Lanfranc and Durham’s Prince-Bishop into royal regents, judges, and suppliers of knights.</p><p>Bishops channelled that vast income directly into rebuilding England’s skyline between 1070 and c1100. Demolishing Saxon minsters at Canterbury, Winchester, Lincoln, and Durham, they raised Romanesque cathedrals featuring rounded arches, drum piers, chevron carvings, and Durham’s 1093 rib vault, while over two thousand village churches gained stone chancels. Simultaneously, archdeacons tightened annual inspections over English secular parish priests, and European masters replaced Old English writing with Latin grammar and Canon Law inside cathedral and borough schools to train literate clerks.</p>",
+                "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
               }
-            ],
-            "sentence_starters": [
-              "First, this was important because it immediately changed...",
-              "Second, it had wider consequences across the reign because...",
-              "Taken together, its overall importance lay in how it..."
-            ],
-            "connectives_label": "Consequence Connectives",
-            "connectives_bank": [
-              "This mattered because",
-              "As a direct result",
-              "More widely",
-              "Consequently"
-            ],
-            "vocab_bank": [
-              "Tithes",
-              "Romanesque architecture",
-              "Chevron carving",
-              "Archdeacon",
-              "Parish priest",
-              "Cathedral school",
-              "Rib vault",
-              "Diocese"
-            ]
-          }
-        },
-        {
-          "id": "aqa_norman_england_l10_q3",
-          "type": "aqa_account_8",
-          "typeLabel": "AQA Paper 2B • Q3 Analytical Account (8 Marks)",
-          "marks": 8,
-          "spag": 0,
-          "question": "Write an account of the ways in which Norman rule transformed Church wealth, buildings, and education between 1070 and c1100. [8 marks]",
-          "prompt": "Build an analytical sequence showing HOW events developed over time—linking triggers, turning points, and wider political/social outcomes.",
-          "examiner_tip": "A chronological list or descriptive story without explaining causal links between stages is capped at Level 2 (max 4/8). Use explicit connectives (\"This crisis forced...\", \"As a direct consequence...\") across steps.",
-          "model": "<p>Once Normanisation placed French bishops into English sees after 1070, Church wealth became the engine of political and architectural transformation. By 1086, Domesday Book showed bishops and monasteries holding twenty-six per cent of England’s land alongside parish tithes and burial dues, turning prelates like Lanfranc and Durham’s Prince-Bishop into royal regents, judges, and suppliers of knights.</p><p>Bishops channelled that vast income directly into rebuilding England’s skyline between 1070 and c1100. Demolishing Saxon minsters at Canterbury, Winchester, Lincoln, and Durham, they raised Romanesque cathedrals featuring rounded arches, drum piers, chevron carvings, and Durham’s 1093 rib vault, while over two thousand village churches gained stone chancels. Simultaneously, archdeacons tightened annual inspections over English secular parish priests, and European masters replaced Old English writing with Latin grammar and Canon Law inside cathedral and borough schools to train literate clerks.</p>",
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>From 1070, Norman bishops and monasteries owned roughly twenty-six per cent of England’s land and collected parish tithes. They used this money to build massive stone Romanesque cathedrals like Durham and Lincoln, sent archdeacons to inspect parish priests, and taught Latin in cathedral schools.</p>",
-              "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>After 1070, Norman bishops and monasteries controlled roughly twenty-six per cent of England’s land and annual parish tithes, making rich bishops like Lanfranc and Durham’s Prince-Bishop powerful royal regents, judges, and suppliers of feudal knights.</p><p>They spent this wealth rebuilding nearly every Saxon cathedral in Romanesque stone at Canterbury, Lincoln, and Durham alongside over two thousand stone village churches. Meanwhile, archdeacons toured rural deaneries to inspect English parish priests yearly, and cathedral schools at Canterbury, York, and Winchester dropped Old English to teach Latin grammar, rhetoric, and Canon Law.</p>",
-              "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Convincing / Sustained Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Once Normanisation placed French bishops into English sees after 1070, Church wealth became the engine of political and architectural transformation. By 1086, Domesday Book showed bishops and monasteries holding twenty-six per cent of England’s land alongside parish tithes and burial dues, turning prelates like Lanfranc and Durham’s Prince-Bishop into royal regents, judges, and suppliers of knights.</p><p>Bishops channelled that vast income directly into rebuilding England’s skyline between 1070 and c1100. Demolishing Saxon minsters at Canterbury, Winchester, Lincoln, and Durham, they raised Romanesque cathedrals featuring rounded arches, drum piers, chevron carvings, and Durham’s 1093 rib vault, while over two thousand village churches gained stone chancels. Simultaneously, archdeacons tightened annual inspections over English secular parish priests, and European masters replaced Old English writing with Latin grammar and Canon Law inside cathedral and borough schools to train literate clerks.</p>",
-              "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
+            "mark_scheme": "Level 1 (1–2m): Basic chronological description. Level 2 (3–4m cap): Descriptive sequence or one cause/change without wider causal links. Level 3 (5–6m): Analytical account showing connected causation across multiple stages. Level 4 (7–8m): Coherent, complex sequence evaluating cause, consequence, and long-term impact.",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Opening Cause / Stage 1 (AO1 + AO2)",
+                  "prompt": "Explain how the crisis or development began using precise names, dates, and events."
+                },
+                {
+                  "letter": "2",
+                  "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
+                  "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "This development began when... which created immediate pressure because...",
+                "As a direct consequence, this escalated into... forcing...",
+                "Ultimately, these connected stages reshaped the wider situation because..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "As a direct consequence",
+                "This triggered",
+                "Which in turn forced",
+                "Escalating into"
+              ],
+              "vocab_bank": [
+                "Tithes",
+                "Romanesque architecture",
+                "Chevron carving",
+                "Archdeacon",
+                "Parish priest",
+                "Cathedral school",
+                "Rib vault",
+                "Diocese"
+              ]
             }
-          },
-          "mark_scheme": "Level 1 (1–2m): Basic chronological description. Level 2 (3–4m cap): Descriptive sequence or one cause/change without wider causal links. Level 3 (5–6m): Analytical account showing connected causation across multiple stages. Level 4 (7–8m): Coherent, complex sequence evaluating cause, consequence, and long-term impact.",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "scaffolding": {
-            "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "1",
-                "name": "Opening Cause / Stage 1 (AO1 + AO2)",
-                "prompt": "Explain how the crisis or development began using precise names, dates, and events."
-              },
-              {
-                "letter": "2",
-                "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
-                "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
-              }
-            ],
-            "sentence_starters": [
-              "This development began when... which created immediate pressure because...",
-              "As a direct consequence, this escalated into... forcing...",
-              "Ultimately, these connected stages reshaped the wider situation because..."
-            ],
-            "connectives_label": "Causal Connectives",
-            "connectives_bank": [
-              "As a direct consequence",
-              "This triggered",
-              "Which in turn forced",
-              "Escalating into"
-            ],
-            "vocab_bank": [
-              "Tithes",
-              "Romanesque architecture",
-              "Chevron carving",
-              "Archdeacon",
-              "Parish priest",
-              "Cathedral school",
-              "Rib vault",
-              "Diocese"
-            ]
           }
-        }
-      ],
+        ]
+      },
       "teacher_notes": {
         "primer": "Explain the wealth and political role of the Church, cathedral-building programmes in Romanesque architecture, diocesan and parish administration, and educational changes. Spec Anchor (KT 3.2): 3.2 The wealth and role of the Church, cathedral-building programmes, and Romanesque architecture; changes in diocesan administration, parish priests, and education under Norman rule.",
         "misconceptions": [
@@ -14612,247 +14662,252 @@ const unitData = {
           "explanation": "New king Henry I immediately recalled Anselm and jailed Ranulf Flambard."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "aqa_norman_england_l11_q1",
-          "type": "aqa_interpretation_8",
-          "typeLabel": "AQA Paper 2B • Q1 Convincing Interpretation (8 Marks)",
-          "marks": 8,
-          "spag": 0,
-          "source_extract": {
-            "label": "Interpretation A",
-            "author": "Adapted from a modern political survey of medieval kingship (2021)",
-            "text": "Conflict between English kings and the Papacy was unavoidable from 1066 onward. Both William I and William II Rufus treated the Church purely as a source of royal profit, sparking continuous hostility with Rome."
-          },
-          "question": "How convincing is Interpretation A about relations between the Norman kings and the Papacy (1066–c1100)? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
-          "prompt": "Evaluate how far Interpretation A is convincing using your OWN contextual knowledge ONLY—test both accurate claims AND exaggeration or omissions. Strictly ZERO author/date provenance!",
-          "examiner_tip": "AQA Paper 2B Q1 awards zero marks for author bias or provenance, and simply paraphrasing claims without detailed contextual testing is capped at Level 2 (max 4/8). Quote specific claims inside Interpretation A and test them against c1066–c1100 facts.",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "model": "<p>Interpretation A is convincing about William II Rufus’s reign after Lanfranc died in May 1089. Needing silver for mercenaries and Normandy, Rufus and Ranulf Flambard left bishoprics like Canterbury empty for months or years to pocket manor rents. Forced during a 1093 illness to make Anselm Archbishop, recovered Rufus rejected his five-hundred-pound gift, blocked reform synods, clashed over recognising Pope Urban II at the 1095 Council of Rockingham, and drove Anselm into 1097 exile.</p><p>However, claiming conflict was unavoidable from 1066 because William I sought only profit is unconvincing. William won Pope Alexander II’s banner in 1066, paid Peter’s Pence, and partnered with Lanfranc on real Church reform. Even when Gregory VII demanded homage in 1080, William’s polite refusal alongside strict royal customs avoided clash because Rome respected his sincere reform.</p>",
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>Interpretation A says both William I and Rufus always argued with the Pope over money. Rufus and Ranulf Flambard really did take Church rents and fight Anselm at Rockingham, but William I worked well with Archbishop Lanfranc and kept peace with Pope Gregory VII.</p>",
-              "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2B (8145/2B/A) Exam Practice",
+        "tariff": "8m + 8m + 8m",
+        "paper_code": "8145/2B/A",
+        "questions": [
+          {
+            "id": "aqa_norman_england_l11_q1",
+            "type": "aqa_interpretation_8",
+            "typeLabel": "AQA Paper 2B • Q1 Convincing Interpretation (8 Marks)",
+            "marks": 8,
+            "spag": 0,
+            "source_extract": {
+              "label": "Interpretation A",
+              "author": "Adapted from a modern political survey of medieval kingship (2021)",
+              "text": "Conflict between English kings and the Papacy was unavoidable from 1066 onward. Both William I and William II Rufus treated the Church purely as a source of royal profit, sparking continuous hostility with Rome."
             },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Interpretation A is convincing about William II Rufus after May 1089, when Ranulf Flambard kept bishoprics like Canterbury vacant to take rents into Winchester’s treasury and Rufus clashed fiercely with Archbishop Anselm over Pope Urban II at the 1095 Council of Rockingham.</p><p>However, saying William I sparked continuous hostility from 1066 is unconvincing because William fought under Alexander II’s papal banner, paid Peter’s Pence, worked closely with Lanfranc, and calmly avoided war when Gregory VII demanded homage in 1080.</p>",
-              "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
+            "question": "How convincing is Interpretation A about relations between the Norman kings and the Papacy (1066–c1100)? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+            "prompt": "Evaluate how far Interpretation A is convincing using your OWN contextual knowledge ONLY—test both accurate claims AND exaggeration or omissions. Strictly ZERO author/date provenance!",
+            "examiner_tip": "AQA Paper 2B Q1 awards zero marks for author bias or provenance, and simply paraphrasing claims without detailed contextual testing is capped at Level 2 (max 4/8). Quote specific claims inside Interpretation A and test them against c1066–c1100 facts.",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "model": "<p>Interpretation A is convincing about William II Rufus’s reign after Lanfranc died in May 1089. Needing silver for mercenaries and Normandy, Rufus and Ranulf Flambard left bishoprics like Canterbury empty for months or years to pocket manor rents. Forced during a 1093 illness to make Anselm Archbishop, recovered Rufus rejected his five-hundred-pound gift, blocked reform synods, clashed over recognising Pope Urban II at the 1095 Council of Rockingham, and drove Anselm into 1097 exile.</p><p>However, claiming conflict was unavoidable from 1066 because William I sought only profit is unconvincing. William won Pope Alexander II’s banner in 1066, paid Peter’s Pence, and partnered with Lanfranc on real Church reform. Even when Gregory VII demanded homage in 1080, William’s polite refusal alongside strict royal customs avoided clash because Rome respected his sincere reform.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic",
+                "score": "2 / 8 marks",
+                "level": "Level 1 (Simple Assertion)",
+                "badge": "Grade 2–3",
+                "text": "<p>Interpretation A says both William I and Rufus always argued with the Pope over money. Rufus and Ranulf Flambard really did take Church rents and fight Anselm at Rockingham, but William I worked well with Archbishop Lanfranc and kept peace with Pope Gregory VII.</p>",
+                "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
+              },
+              "tier_5m": {
+                "title": "5/8 Developing",
+                "score": "5 / 8 marks",
+                "level": "Level 2–3 (Developed Explanation)",
+                "badge": "Grade 5–6",
+                "text": "<p>Interpretation A is convincing about William II Rufus after May 1089, when Ranulf Flambard kept bishoprics like Canterbury vacant to take rents into Winchester’s treasury and Rufus clashed fiercely with Archbishop Anselm over Pope Urban II at the 1095 Council of Rockingham.</p><p>However, saying William I sparked continuous hostility from 1066 is unconvincing because William fought under Alexander II’s papal banner, paid Peter’s Pence, worked closely with Lanfranc, and calmly avoided war when Gregory VII demanded homage in 1080.</p>",
+                "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 ★",
+                "score": "8 / 8 marks",
+                "level": "Level 4 (Convincing / Sustained Analysis)",
+                "badge": "AQA 2B Benchmark",
+                "text": "<p>Interpretation A is convincing about William II Rufus’s reign after Lanfranc died in May 1089. Needing silver for mercenaries and Normandy, Rufus and Ranulf Flambard left bishoprics like Canterbury empty for months or years to pocket manor rents. Forced during a 1093 illness to make Anselm Archbishop, recovered Rufus rejected his five-hundred-pound gift, blocked reform synods, clashed over recognising Pope Urban II at the 1095 Council of Rockingham, and drove Anselm into 1097 exile.</p><p>However, claiming conflict was unavoidable from 1066 because William I sought only profit is unconvincing. William won Pope Alexander II’s banner in 1066, paid Peter’s Pence, and partnered with Lanfranc on real Church reform. Even when Gregory VII demanded homage in 1080, William’s polite refusal alongside strict royal customs avoided clash because Rome respected his sincere reform.</p>",
+                "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
+              }
             },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Convincing / Sustained Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Interpretation A is convincing about William II Rufus’s reign after Lanfranc died in May 1089. Needing silver for mercenaries and Normandy, Rufus and Ranulf Flambard left bishoprics like Canterbury empty for months or years to pocket manor rents. Forced during a 1093 illness to make Anselm Archbishop, recovered Rufus rejected his five-hundred-pound gift, blocked reform synods, clashed over recognising Pope Urban II at the 1095 Council of Rockingham, and drove Anselm into 1097 exile.</p><p>However, claiming conflict was unavoidable from 1066 because William I sought only profit is unconvincing. William won Pope Alexander II’s banner in 1066, paid Peter’s Pence, and partnered with Lanfranc on real Church reform. Even when Gregory VII demanded homage in 1080, William’s polite refusal alongside strict royal customs avoided clash because Rome respected his sincere reform.</p>",
-              "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
+            "mark_scheme": "Level 1 (1–2m): Simple agreement/disagreement or basic fact check. Level 2 (3–4m cap): Paraphrases or explains one point using basic own knowledge. Level 3 (5–6m): Weighs both convincing strengths and limits/exaggerations. Level 4 (7–8m): Complex, sustained evaluation judging overall convincingness purely via contextual knowledge.",
+            "scaffolding": {
+              "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "C1",
+                  "name": "Test Convincing Claims (AO4)",
+                  "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
+                },
+                {
+                  "letter": "C2",
+                  "name": "Test Limits & Verdict (AO4)",
+                  "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
+                "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
+                "Overall, Interpretation A is partially/largely convincing because..."
+              ],
+              "connectives_label": "Evaluation Connectives",
+              "connectives_bank": [
+                "Tested against own knowledge",
+                "This is supported by",
+                "However, it exaggerates",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Pope Gregory VII",
+                "Peter’s Pence",
+                "Church vacancies",
+                "Ranulf Flambard",
+                "Archbishop Anselm",
+                "Pallium",
+                "Council of Rockingham",
+                "Investiture Controversy"
+              ]
             }
           },
-          "mark_scheme": "Level 1 (1–2m): Simple agreement/disagreement or basic fact check. Level 2 (3–4m cap): Paraphrases or explains one point using basic own knowledge. Level 3 (5–6m): Weighs both convincing strengths and limits/exaggerations. Level 4 (7–8m): Complex, sustained evaluation judging overall convincingness purely via contextual knowledge.",
-          "scaffolding": {
-            "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "C1",
-                "name": "Test Convincing Claims (AO4)",
-                "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
+          {
+            "id": "aqa_norman_england_l11_q2",
+            "type": "aqa_importance_8",
+            "typeLabel": "AQA Paper 2B • Q2 Explain Importance (8 Marks)",
+            "marks": 8,
+            "spag": 0,
+            "question": "Explain what was important about the 1095 Council of Rockingham for Crown–Church relations. [8 marks]",
+            "prompt": "Write two sharp PEEL paragraphs explaining two distinct reasons WHY the person, reform, or event mattered—tracing immediate effects AND wider Norman consequences.",
+            "examiner_tip": "Pure narrative description of what happened without explaining importance or consequences is capped at Level 2 (max 4/8). Open paragraphs with \"First, X was important because...\" and connect directly to royal control, feudal land, law, or Church authority.",
+            "model": "<p>The March 1095 Council of Rockingham was crucially important first because it forced an open showdown between royal customs and rising papal authority. Under William I, customs barring subjects from recognising a pope without royal permission had held peacefully. When Archbishop Anselm demanded to fetch his woollen pallium from reform Pope Urban II against William II Rufus’s wishes, Rufus accused him of treason at Rockingham Castle. Anselm’s reply—that he owed taxes to Caesar yet spiritual obedience to St Peter’s successor—directly challenged Norman royal supremacy.</p><p>Second, Rockingham revealed dangerous divisions among Rufus’s own supporters and escalated the crisis toward Europe’s Investiture Controversy. While royal-appointed bishops urged Anselm to obey the king, lay barons refused to strip an archbishop’s office, forcing an uneasy truce. Soon after, Rufus’s harassment drove Anselm into exile in 1097, aligning England with papal bans on lay investiture.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic",
+                "score": "2 / 8 marks",
+                "level": "Level 1 (Simple Assertion)",
+                "badge": "Grade 2–3",
+                "text": "<p>The 1095 Council of Rockingham was important because King William Rufus accused Archbishop Anselm of treason for obeying Pope Urban II without royal consent. Anselm refused to give in, barons would not strip his office, and their quarrel soon led to Anselm’s exile in 1097.</p>",
+                "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
               },
-              {
-                "letter": "C2",
-                "name": "Test Limits & Verdict (AO4)",
-                "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
+              "tier_5m": {
+                "title": "5/8 Developing",
+                "score": "5 / 8 marks",
+                "level": "Level 2–3 (Developed Explanation)",
+                "badge": "Grade 5–6",
+                "text": "<p>The 1095 Council of Rockingham was important because Archbishop Anselm refused to obey King William II Rufus over recognising reform Pope Urban II. Rufus insisted no English subject could choose a pope without royal consent, while Anselm replied that spiritual obedience belonged straight to St Peter’s successor in Rome, exposing a deep clash between king and pope.</p><p>It was also important because it split England’s ruling leaders: royal-appointed Norman bishops urged Anselm to submit to Rufus, yet lay barons refused to strip an archbishop’s office, forcing an uneasy truce before Anselm’s 1097 exile.</p>",
+                "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 ★",
+                "score": "8 / 8 marks",
+                "level": "Level 4 (Convincing / Sustained Analysis)",
+                "badge": "AQA 2B Benchmark",
+                "text": "<p>The March 1095 Council of Rockingham was crucially important first because it forced an open showdown between royal customs and rising papal authority. Under William I, customs barring subjects from recognising a pope without royal permission had held peacefully. When Archbishop Anselm demanded to fetch his woollen pallium from reform Pope Urban II against William II Rufus’s wishes, Rufus accused him of treason at Rockingham Castle. Anselm’s reply—that he owed taxes to Caesar yet spiritual obedience to St Peter’s successor—directly challenged Norman royal supremacy.</p><p>Second, Rockingham revealed dangerous divisions among Rufus’s own supporters and escalated the crisis toward Europe’s Investiture Controversy. While royal-appointed bishops urged Anselm to obey the king, lay barons refused to strip an archbishop’s office, forcing an uneasy truce. Soon after, Rufus’s harassment drove Anselm into exile in 1097, aligning England with papal bans on lay investiture.</p>",
+                "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
               }
-            ],
-            "sentence_starters": [
-              "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
-              "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
-              "Overall, Interpretation A is partially/largely convincing because..."
-            ],
-            "connectives_label": "Evaluation Connectives",
-            "connectives_bank": [
-              "Tested against own knowledge",
-              "This is supported by",
-              "However, it exaggerates",
-              "Overall"
-            ],
-            "vocab_bank": [
-              "Pope Gregory VII",
-              "Peter’s Pence",
-              "Church vacancies",
-              "Ranulf Flambard",
-              "Archbishop Anselm",
-              "Pallium",
-              "Council of Rockingham",
-              "Investiture Controversy"
-            ]
-          }
-        },
-        {
-          "id": "aqa_norman_england_l11_q2",
-          "type": "aqa_importance_8",
-          "typeLabel": "AQA Paper 2B • Q2 Explain Importance (8 Marks)",
-          "marks": 8,
-          "spag": 0,
-          "question": "Explain what was important about the 1095 Council of Rockingham for Crown–Church relations. [8 marks]",
-          "prompt": "Write two sharp PEEL paragraphs explaining two distinct reasons WHY the person, reform, or event mattered—tracing immediate effects AND wider Norman consequences.",
-          "examiner_tip": "Pure narrative description of what happened without explaining importance or consequences is capped at Level 2 (max 4/8). Open paragraphs with \"First, X was important because...\" and connect directly to royal control, feudal land, law, or Church authority.",
-          "model": "<p>The March 1095 Council of Rockingham was crucially important first because it forced an open showdown between royal customs and rising papal authority. Under William I, customs barring subjects from recognising a pope without royal permission had held peacefully. When Archbishop Anselm demanded to fetch his woollen pallium from reform Pope Urban II against William II Rufus’s wishes, Rufus accused him of treason at Rockingham Castle. Anselm’s reply—that he owed taxes to Caesar yet spiritual obedience to St Peter’s successor—directly challenged Norman royal supremacy.</p><p>Second, Rockingham revealed dangerous divisions among Rufus’s own supporters and escalated the crisis toward Europe’s Investiture Controversy. While royal-appointed bishops urged Anselm to obey the king, lay barons refused to strip an archbishop’s office, forcing an uneasy truce. Soon after, Rufus’s harassment drove Anselm into exile in 1097, aligning England with papal bans on lay investiture.</p>",
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>The 1095 Council of Rockingham was important because King William Rufus accused Archbishop Anselm of treason for obeying Pope Urban II without royal consent. Anselm refused to give in, barons would not strip his office, and their quarrel soon led to Anselm’s exile in 1097.</p>",
-              "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>The 1095 Council of Rockingham was important because Archbishop Anselm refused to obey King William II Rufus over recognising reform Pope Urban II. Rufus insisted no English subject could choose a pope without royal consent, while Anselm replied that spiritual obedience belonged straight to St Peter’s successor in Rome, exposing a deep clash between king and pope.</p><p>It was also important because it split England’s ruling leaders: royal-appointed Norman bishops urged Anselm to submit to Rufus, yet lay barons refused to strip an archbishop’s office, forcing an uneasy truce before Anselm’s 1097 exile.</p>",
-              "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Convincing / Sustained Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>The March 1095 Council of Rockingham was crucially important first because it forced an open showdown between royal customs and rising papal authority. Under William I, customs barring subjects from recognising a pope without royal permission had held peacefully. When Archbishop Anselm demanded to fetch his woollen pallium from reform Pope Urban II against William II Rufus’s wishes, Rufus accused him of treason at Rockingham Castle. Anselm’s reply—that he owed taxes to Caesar yet spiritual obedience to St Peter’s successor—directly challenged Norman royal supremacy.</p><p>Second, Rockingham revealed dangerous divisions among Rufus’s own supporters and escalated the crisis toward Europe’s Investiture Controversy. While royal-appointed bishops urged Anselm to obey the king, lay barons refused to strip an archbishop’s office, forcing an uneasy truce. Soon after, Rufus’s harassment drove Anselm into exile in 1097, aligning England with papal bans on lay investiture.</p>",
-              "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
+            "mark_scheme": "Level 1 (1–2m): Simple descriptive facts. Level 2 (3–4m cap): Descriptive story or explains one basic reason for importance. Level 3 (5–6m): Explains two developed reasons with precise Norman details. Level 4 (7–8m): Analyses immediate and broader structural importance across Norman England.",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Lesson 11 (p. 23)",
+            "scaffolding": {
+              "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "First Consequence (AO1 + AO2)",
+                  "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
+                },
+                {
+                  "letter": "2",
+                  "name": "Second Consequence & Wider Context",
+                  "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, this was important because it immediately changed...",
+                "Second, it had wider consequences across the reign because...",
+                "Taken together, its overall importance lay in how it..."
+              ],
+              "connectives_label": "Consequence Connectives",
+              "connectives_bank": [
+                "This mattered because",
+                "As a direct result",
+                "More widely",
+                "Consequently"
+              ],
+              "vocab_bank": [
+                "Pope Gregory VII",
+                "Peter’s Pence",
+                "Church vacancies",
+                "Ranulf Flambard",
+                "Archbishop Anselm",
+                "Pallium",
+                "Council of Rockingham",
+                "Investiture Controversy"
+              ]
             }
           },
-          "mark_scheme": "Level 1 (1–2m): Simple descriptive facts. Level 2 (3–4m cap): Descriptive story or explains one basic reason for importance. Level 3 (5–6m): Explains two developed reasons with precise Norman details. Level 4 (7–8m): Analyses immediate and broader structural importance across Norman England.",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Workbook • Lesson 11 (p. 23)",
-          "scaffolding": {
-            "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "1",
-                "name": "First Consequence (AO1 + AO2)",
-                "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
+          {
+            "id": "aqa_norman_england_l11_q3",
+            "type": "aqa_account_8",
+            "typeLabel": "AQA Paper 2B • Q3 Analytical Account (8 Marks)",
+            "marks": 8,
+            "spag": 0,
+            "question": "Write an account of the ways in which relations between Norman kings and the Church changed between 1066 and c1100. [8 marks]",
+            "prompt": "Build an analytical sequence showing HOW events developed over time—linking triggers, turning points, and wider political/social outcomes.",
+            "examiner_tip": "A chronological list or descriptive story without explaining causal links between stages is capped at Level 2 (max 4/8). Use explicit connectives (\"This crisis forced...\", \"As a direct consequence...\") across steps.",
+            "model": "<p>Between 1066 and 1087, Crown–Church relations remained firm yet cooperative because William I delivered genuine reform while guarding royal rights. Having sailed under Pope Alexander II’s banner, William partnered with Lanfranc, paid Peter’s Pence, and refused Pope Gregory VII’s 1080 homage demand without breaking peace, even while banning unapproved papal letters.</p><p>Harmony collapsed after Lanfranc died in May 1089, as William II Rufus and clerk Ranulf Flambard exploited vacant bishoprics for cash—having already tried rebel Bishop William of St Calais in a royal court in 1088. Although a 1093 illness made Rufus appoint Anselm to Canterbury, recovering led Rufus to demand cash and block synods. Anselm’s stand for Pope Urban II at the 1095 Council of Rockingham sparked a bitter stalemate, driving Anselm into 1097 exile and pulling England into Europe’s Investiture Controversy by c1100.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic",
+                "score": "2 / 8 marks",
+                "level": "Level 1 (Simple Assertion)",
+                "badge": "Grade 2–3",
+                "text": "<p>First, King William I and Archbishop Lanfranc got on well and kept peace with Pope Gregory VII. After Lanfranc died in 1089, William Rufus and clerk Ranulf Flambard took money from empty bishoprics and argued with Archbishop Anselm at Rockingham, forcing Anselm into exile in 1097.</p>",
+                "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
               },
-              {
-                "letter": "2",
-                "name": "Second Consequence & Wider Context",
-                "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
+              "tier_5m": {
+                "title": "5/8 Developing",
+                "score": "5 / 8 marks",
+                "level": "Level 2–3 (Developed Explanation)",
+                "badge": "Grade 5–6",
+                "text": "<p>Under William I from 1066 to 1087, Crown and Church worked smoothly together because William backed Lanfranc’s reforms and paid Peter’s Pence, while firmly refusing Pope Gregory VII’s 1080 demand for feudal homage.</p><p>After Lanfranc died in May 1089, relations worsened rapidly because William II Rufus and Ranulf Flambard left bishoprics empty to steal rents into Winchester’s treasury. Forced in 1093 illness to make Anselm Archbishop, Rufus soon quarrelled with him at Rockingham in 1095, pushing Anselm into 1097 exile and joining Europe’s Investiture Controversy.</p>",
+                "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 ★",
+                "score": "8 / 8 marks",
+                "level": "Level 4 (Convincing / Sustained Analysis)",
+                "badge": "AQA 2B Benchmark",
+                "text": "<p>Between 1066 and 1087, Crown–Church relations remained firm yet cooperative because William I delivered genuine reform while guarding royal rights. Having sailed under Pope Alexander II’s banner, William partnered with Lanfranc, paid Peter’s Pence, and refused Pope Gregory VII’s 1080 homage demand without breaking peace, even while banning unapproved papal letters.</p><p>Harmony collapsed after Lanfranc died in May 1089, as William II Rufus and clerk Ranulf Flambard exploited vacant bishoprics for cash—having already tried rebel Bishop William of St Calais in a royal court in 1088. Although a 1093 illness made Rufus appoint Anselm to Canterbury, recovering led Rufus to demand cash and block synods. Anselm’s stand for Pope Urban II at the 1095 Council of Rockingham sparked a bitter stalemate, driving Anselm into 1097 exile and pulling England into Europe’s Investiture Controversy by c1100.</p>",
+                "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
               }
-            ],
-            "sentence_starters": [
-              "First, this was important because it immediately changed...",
-              "Second, it had wider consequences across the reign because...",
-              "Taken together, its overall importance lay in how it..."
-            ],
-            "connectives_label": "Consequence Connectives",
-            "connectives_bank": [
-              "This mattered because",
-              "As a direct result",
-              "More widely",
-              "Consequently"
-            ],
-            "vocab_bank": [
-              "Pope Gregory VII",
-              "Peter’s Pence",
-              "Church vacancies",
-              "Ranulf Flambard",
-              "Archbishop Anselm",
-              "Pallium",
-              "Council of Rockingham",
-              "Investiture Controversy"
-            ]
-          }
-        },
-        {
-          "id": "aqa_norman_england_l11_q3",
-          "type": "aqa_account_8",
-          "typeLabel": "AQA Paper 2B • Q3 Analytical Account (8 Marks)",
-          "marks": 8,
-          "spag": 0,
-          "question": "Write an account of the ways in which relations between Norman kings and the Church changed between 1066 and c1100. [8 marks]",
-          "prompt": "Build an analytical sequence showing HOW events developed over time—linking triggers, turning points, and wider political/social outcomes.",
-          "examiner_tip": "A chronological list or descriptive story without explaining causal links between stages is capped at Level 2 (max 4/8). Use explicit connectives (\"This crisis forced...\", \"As a direct consequence...\") across steps.",
-          "model": "<p>Between 1066 and 1087, Crown–Church relations remained firm yet cooperative because William I delivered genuine reform while guarding royal rights. Having sailed under Pope Alexander II’s banner, William partnered with Lanfranc, paid Peter’s Pence, and refused Pope Gregory VII’s 1080 homage demand without breaking peace, even while banning unapproved papal letters.</p><p>Harmony collapsed after Lanfranc died in May 1089, as William II Rufus and clerk Ranulf Flambard exploited vacant bishoprics for cash—having already tried rebel Bishop William of St Calais in a royal court in 1088. Although a 1093 illness made Rufus appoint Anselm to Canterbury, recovering led Rufus to demand cash and block synods. Anselm’s stand for Pope Urban II at the 1095 Council of Rockingham sparked a bitter stalemate, driving Anselm into 1097 exile and pulling England into Europe’s Investiture Controversy by c1100.</p>",
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>First, King William I and Archbishop Lanfranc got on well and kept peace with Pope Gregory VII. After Lanfranc died in 1089, William Rufus and clerk Ranulf Flambard took money from empty bishoprics and argued with Archbishop Anselm at Rockingham, forcing Anselm into exile in 1097.</p>",
-              "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Under William I from 1066 to 1087, Crown and Church worked smoothly together because William backed Lanfranc’s reforms and paid Peter’s Pence, while firmly refusing Pope Gregory VII’s 1080 demand for feudal homage.</p><p>After Lanfranc died in May 1089, relations worsened rapidly because William II Rufus and Ranulf Flambard left bishoprics empty to steal rents into Winchester’s treasury. Forced in 1093 illness to make Anselm Archbishop, Rufus soon quarrelled with him at Rockingham in 1095, pushing Anselm into 1097 exile and joining Europe’s Investiture Controversy.</p>",
-              "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Convincing / Sustained Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Between 1066 and 1087, Crown–Church relations remained firm yet cooperative because William I delivered genuine reform while guarding royal rights. Having sailed under Pope Alexander II’s banner, William partnered with Lanfranc, paid Peter’s Pence, and refused Pope Gregory VII’s 1080 homage demand without breaking peace, even while banning unapproved papal letters.</p><p>Harmony collapsed after Lanfranc died in May 1089, as William II Rufus and clerk Ranulf Flambard exploited vacant bishoprics for cash—having already tried rebel Bishop William of St Calais in a royal court in 1088. Although a 1093 illness made Rufus appoint Anselm to Canterbury, recovering led Rufus to demand cash and block synods. Anselm’s stand for Pope Urban II at the 1095 Council of Rockingham sparked a bitter stalemate, driving Anselm into 1097 exile and pulling England into Europe’s Investiture Controversy by c1100.</p>",
-              "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
+            "mark_scheme": "Level 1 (1–2m): Basic chronological description. Level 2 (3–4m cap): Descriptive sequence or one cause/change without wider causal links. Level 3 (5–6m): Analytical account showing connected causation across multiple stages. Level 4 (7–8m): Coherent, complex sequence evaluating cause, consequence, and long-term impact.",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Opening Cause / Stage 1 (AO1 + AO2)",
+                  "prompt": "Explain how the crisis or development began using precise names, dates, and events."
+                },
+                {
+                  "letter": "2",
+                  "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
+                  "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "This development began when... which created immediate pressure because...",
+                "As a direct consequence, this escalated into... forcing...",
+                "Ultimately, these connected stages reshaped the wider situation because..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "As a direct consequence",
+                "This triggered",
+                "Which in turn forced",
+                "Escalating into"
+              ],
+              "vocab_bank": [
+                "Pope Gregory VII",
+                "Peter’s Pence",
+                "Church vacancies",
+                "Ranulf Flambard",
+                "Archbishop Anselm",
+                "Pallium",
+                "Council of Rockingham",
+                "Investiture Controversy"
+              ]
             }
-          },
-          "mark_scheme": "Level 1 (1–2m): Basic chronological description. Level 2 (3–4m cap): Descriptive sequence or one cause/change without wider causal links. Level 3 (5–6m): Analytical account showing connected causation across multiple stages. Level 4 (7–8m): Coherent, complex sequence evaluating cause, consequence, and long-term impact.",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "scaffolding": {
-            "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "1",
-                "name": "Opening Cause / Stage 1 (AO1 + AO2)",
-                "prompt": "Explain how the crisis or development began using precise names, dates, and events."
-              },
-              {
-                "letter": "2",
-                "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
-                "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
-              }
-            ],
-            "sentence_starters": [
-              "This development began when... which created immediate pressure because...",
-              "As a direct consequence, this escalated into... forcing...",
-              "Ultimately, these connected stages reshaped the wider situation because..."
-            ],
-            "connectives_label": "Causal Connectives",
-            "connectives_bank": [
-              "As a direct consequence",
-              "This triggered",
-              "Which in turn forced",
-              "Escalating into"
-            ],
-            "vocab_bank": [
-              "Pope Gregory VII",
-              "Peter’s Pence",
-              "Church vacancies",
-              "Ranulf Flambard",
-              "Archbishop Anselm",
-              "Pallium",
-              "Council of Rockingham",
-              "Investiture Controversy"
-            ]
           }
-        }
-      ],
+        ]
+      },
       "teacher_notes": {
         "primer": "Compare relations with the Papacy under William I and William II Rufus, including Ranulf Flambard’s exploitation of Church vacancies, Archbishop Anselm, the 1095 Council of Rockingham, and the Investiture Controversy. Spec Anchor (KT 3.3): 3.3 Relations with the Papacy under William I and William II (William Rufus), Ranulf Flambard, and royal exploitation of Church vacancies; Archbishop Anselm, the Council of Rockingham (1095), and the Investiture Controversy over royal power versus papal authority.",
         "misconceptions": [
@@ -15948,247 +16003,252 @@ const unitData = {
           "explanation": "Abbeys acted as welfare hubs, hospitals, schools, and centres of historical writing across Norman England."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "aqa_norman_england_l12_q1",
-          "type": "aqa_interpretation_8",
-          "typeLabel": "AQA Paper 2B • Q1 Convincing Interpretation (8 Marks)",
-          "marks": 8,
-          "spag": 0,
-          "source_extract": {
-            "label": "Interpretation A",
-            "author": "Adapted from a modern monastic history survey (2019)",
-            "text": "Norman rule was disastrous for English monasticism. By violently forcing foreign French abbots onto ancient Saxon abbeys and banning Old English, the Normans crushed independent monastic life and weakened English learning."
-          },
-          "question": "How convincing is Interpretation A about the effects of Norman rule on English monasteries and monastic life? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
-          "prompt": "Evaluate how far Interpretation A is convincing using your OWN contextual knowledge ONLY—test both accurate claims AND exaggeration or omissions. Strictly ZERO author/date provenance!",
-          "examiner_tip": "AQA Paper 2B Q1 awards zero marks for author bias or provenance, and simply paraphrasing claims without detailed contextual testing is capped at Level 2 (max 4/8). Quote specific claims inside Interpretation A and test them against c1066–c1100 facts.",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "model": "<p>Interpretation A is convincing about early coercion and cultural loss inside Anglo-Saxon abbeys. Because monks fought at Hastings and sheltered Hereward at Ely, William and Lanfranc replaced native leaders until just three English abbots remained by 1087. Forced changes sparked violence at Glastonbury Abbey in 1083, when Abbot Thurstan’s soldiers shot three monks beside the altar over continental chanting, while Old English prose disappeared outside Peterborough Abbey.</p><p>However, calling Norman rule “disastrous” and claiming it weakened learning is unconvincing. Houses expanded from roughly sixty to over two hundred and fifty through new Benedictine abbeys like Battle and French Cluniac priories at Lewes and Castle Acre. Lanfranc’s c1077 Monastic Constitutions enforced strict discipline, while scriptoria imported European texts and inspired Latin historians Eadmer, Simeon of Durham, and Orderic Vitalis.</p>",
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>Interpretation A says Normans harmed monasteries by replacing English abbots and dropping Old English. There really was violence at Glastonbury in 1083, but Normans built many new Benedictine and Cluniac monasteries like Lewes and boosted Latin learning in abbey schools.</p>",
-              "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2B (8145/2B/A) Exam Practice",
+        "tariff": "8m + 8m + 8m",
+        "paper_code": "8145/2B/A",
+        "questions": [
+          {
+            "id": "aqa_norman_england_l12_q1",
+            "type": "aqa_interpretation_8",
+            "typeLabel": "AQA Paper 2B • Q1 Convincing Interpretation (8 Marks)",
+            "marks": 8,
+            "spag": 0,
+            "source_extract": {
+              "label": "Interpretation A",
+              "author": "Adapted from a modern monastic history survey (2019)",
+              "text": "Norman rule was disastrous for English monasticism. By violently forcing foreign French abbots onto ancient Saxon abbeys and banning Old English, the Normans crushed independent monastic life and weakened English learning."
             },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Interpretation A is partly convincing because Normans replaced all but three English abbots by 1087, sparked bloodshed at Glastonbury Abbey in 1083 under Abbot Thurstan when soldiers killed monks beside the altar, and ended Old English monastic writing almost everywhere outside Peterborough Abbey.</p><p>However, claiming Norman rule crushed monastic life and weakened learning is unconvincing because monasteries grew from sixty to over two hundred and fifty under Cluniac revival, Lanfranc’s Constitutions tightened daily discipline, and Latin historians like Eadmer and Orderic Vitalis flourished.</p>",
-              "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
+            "question": "How convincing is Interpretation A about the effects of Norman rule on English monasteries and monastic life? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+            "prompt": "Evaluate how far Interpretation A is convincing using your OWN contextual knowledge ONLY—test both accurate claims AND exaggeration or omissions. Strictly ZERO author/date provenance!",
+            "examiner_tip": "AQA Paper 2B Q1 awards zero marks for author bias or provenance, and simply paraphrasing claims without detailed contextual testing is capped at Level 2 (max 4/8). Quote specific claims inside Interpretation A and test them against c1066–c1100 facts.",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "model": "<p>Interpretation A is convincing about early coercion and cultural loss inside Anglo-Saxon abbeys. Because monks fought at Hastings and sheltered Hereward at Ely, William and Lanfranc replaced native leaders until just three English abbots remained by 1087. Forced changes sparked violence at Glastonbury Abbey in 1083, when Abbot Thurstan’s soldiers shot three monks beside the altar over continental chanting, while Old English prose disappeared outside Peterborough Abbey.</p><p>However, calling Norman rule “disastrous” and claiming it weakened learning is unconvincing. Houses expanded from roughly sixty to over two hundred and fifty through new Benedictine abbeys like Battle and French Cluniac priories at Lewes and Castle Acre. Lanfranc’s c1077 Monastic Constitutions enforced strict discipline, while scriptoria imported European texts and inspired Latin historians Eadmer, Simeon of Durham, and Orderic Vitalis.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic",
+                "score": "2 / 8 marks",
+                "level": "Level 1 (Simple Assertion)",
+                "badge": "Grade 2–3",
+                "text": "<p>Interpretation A says Normans harmed monasteries by replacing English abbots and dropping Old English. There really was violence at Glastonbury in 1083, but Normans built many new Benedictine and Cluniac monasteries like Lewes and boosted Latin learning in abbey schools.</p>",
+                "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
+              },
+              "tier_5m": {
+                "title": "5/8 Developing",
+                "score": "5 / 8 marks",
+                "level": "Level 2–3 (Developed Explanation)",
+                "badge": "Grade 5–6",
+                "text": "<p>Interpretation A is partly convincing because Normans replaced all but three English abbots by 1087, sparked bloodshed at Glastonbury Abbey in 1083 under Abbot Thurstan when soldiers killed monks beside the altar, and ended Old English monastic writing almost everywhere outside Peterborough Abbey.</p><p>However, claiming Norman rule crushed monastic life and weakened learning is unconvincing because monasteries grew from sixty to over two hundred and fifty under Cluniac revival, Lanfranc’s Constitutions tightened daily discipline, and Latin historians like Eadmer and Orderic Vitalis flourished.</p>",
+                "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 ★",
+                "score": "8 / 8 marks",
+                "level": "Level 4 (Convincing / Sustained Analysis)",
+                "badge": "AQA 2B Benchmark",
+                "text": "<p>Interpretation A is convincing about early coercion and cultural loss inside Anglo-Saxon abbeys. Because monks fought at Hastings and sheltered Hereward at Ely, William and Lanfranc replaced native leaders until just three English abbots remained by 1087. Forced changes sparked violence at Glastonbury Abbey in 1083, when Abbot Thurstan’s soldiers shot three monks beside the altar over continental chanting, while Old English prose disappeared outside Peterborough Abbey.</p><p>However, calling Norman rule “disastrous” and claiming it weakened learning is unconvincing. Houses expanded from roughly sixty to over two hundred and fifty through new Benedictine abbeys like Battle and French Cluniac priories at Lewes and Castle Acre. Lanfranc’s c1077 Monastic Constitutions enforced strict discipline, while scriptoria imported European texts and inspired Latin historians Eadmer, Simeon of Durham, and Orderic Vitalis.</p>",
+                "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
+              }
             },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Convincing / Sustained Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Interpretation A is convincing about early coercion and cultural loss inside Anglo-Saxon abbeys. Because monks fought at Hastings and sheltered Hereward at Ely, William and Lanfranc replaced native leaders until just three English abbots remained by 1087. Forced changes sparked violence at Glastonbury Abbey in 1083, when Abbot Thurstan’s soldiers shot three monks beside the altar over continental chanting, while Old English prose disappeared outside Peterborough Abbey.</p><p>However, calling Norman rule “disastrous” and claiming it weakened learning is unconvincing. Houses expanded from roughly sixty to over two hundred and fifty through new Benedictine abbeys like Battle and French Cluniac priories at Lewes and Castle Acre. Lanfranc’s c1077 Monastic Constitutions enforced strict discipline, while scriptoria imported European texts and inspired Latin historians Eadmer, Simeon of Durham, and Orderic Vitalis.</p>",
-              "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
+            "mark_scheme": "Level 1 (1–2m): Simple agreement/disagreement or basic fact check. Level 2 (3–4m cap): Paraphrases or explains one point using basic own knowledge. Level 3 (5–6m): Weighs both convincing strengths and limits/exaggerations. Level 4 (7–8m): Complex, sustained evaluation judging overall convincingness purely via contextual knowledge.",
+            "scaffolding": {
+              "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "C1",
+                  "name": "Test Convincing Claims (AO4)",
+                  "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
+                },
+                {
+                  "letter": "C2",
+                  "name": "Test Limits & Verdict (AO4)",
+                  "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
+                "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
+                "Overall, Interpretation A is partially/largely convincing because..."
+              ],
+              "connectives_label": "Evaluation Connectives",
+              "connectives_bank": [
+                "Tested against own knowledge",
+                "This is supported by",
+                "However, it exaggerates",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Monasticism",
+                "Benedictine houses",
+                "Cluniac orders",
+                "Monastic Constitutions",
+                "Chapter house",
+                "Scriptorium",
+                "Almoner",
+                "Latin usage"
+              ]
             }
           },
-          "mark_scheme": "Level 1 (1–2m): Simple agreement/disagreement or basic fact check. Level 2 (3–4m cap): Paraphrases or explains one point using basic own knowledge. Level 3 (5–6m): Weighs both convincing strengths and limits/exaggerations. Level 4 (7–8m): Complex, sustained evaluation judging overall convincingness purely via contextual knowledge.",
-          "scaffolding": {
-            "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "C1",
-                "name": "Test Convincing Claims (AO4)",
-                "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
+          {
+            "id": "aqa_norman_england_l12_q2",
+            "type": "aqa_importance_8",
+            "typeLabel": "AQA Paper 2B • Q2 Explain Importance (8 Marks)",
+            "marks": 8,
+            "spag": 0,
+            "question": "Explain what was important about Cluniac orders and Lanfranc’s Monastic Constitutions for English monasticism. [8 marks]",
+            "prompt": "Write two sharp PEEL paragraphs explaining two distinct reasons WHY the person, reform, or event mattered—tracing immediate effects AND wider Norman consequences.",
+            "examiner_tip": "Pure narrative description of what happened without explaining importance or consequences is capped at Level 2 (max 4/8). Open paragraphs with \"First, X was important because...\" and connect directly to royal control, feudal land, law, or Church authority.",
+            "model": "<p>Continental Cluniac orders were vitally important first because they powered England’s post-1066 monastic revival and reshaped noble piety. Inspired by Cluny Abbey in Burgundy—independent of local lords and famed for magnificent sung liturgy—William de Warenne and Gundrada founded England’s first Cluniac priory at Lewes in 1077, followed by Norfolk’s ornate Castle Acre Priory around 1089. These priories channelled barons’ guilt over Hastings bloodshed into expanding England’s sixty houses past two hundred and fifty.</p><p>Second, Archbishop Lanfranc’s c1077 Monastic Constitutions were important because they imposed strict daily discipline across English Benedictine houses. Blending the Rule of St Benedict with Cluniac habits, Lanfranc’s handbook enforced total poverty, chastity, cloister hand-sign silence, and eight daily prayer services starting at 2 a.m., banning private pocket money, hunting dogs, and meat feasts while guiding charity and Latin scriptoria.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic",
+                "score": "2 / 8 marks",
+                "level": "Level 1 (Simple Assertion)",
+                "badge": "Grade 2–3",
+                "text": "<p>Cluniac orders and Lanfranc’s Monastic Constitutions were important because Norman barons founded strict Cluniac priories at Lewes and Castle Acre, while Archbishop Lanfranc made English monks follow strict vows of poverty, cloister hand-sign silence, and daily prayer without private pocket money or hunting dogs.</p>",
+                "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
               },
-              {
-                "letter": "C2",
-                "name": "Test Limits & Verdict (AO4)",
-                "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
+              "tier_5m": {
+                "title": "5/8 Developing",
+                "score": "5 / 8 marks",
+                "level": "Level 2–3 (Developed Explanation)",
+                "badge": "Grade 5–6",
+                "text": "<p>Cluniac orders were important because barons such as William de Warenne and Gundrada founded Lewes Priory in 1077 and Castle Acre Priory around 1089, helping England’s monasteries grow from roughly sixty houses to over two hundred and fifty while disciplined monks chanted prayers for noble souls.</p><p>Lanfranc’s Monastic Constitutions were also important because his c1077 handbook replaced looser Saxon customs with strict Benedictine vows of total poverty, chastity, cloister hand-sign silence, and eight daily prayer offices starting around 2 a.m., banning private coins and rich meat feasts outside the sickbay.</p>",
+                "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 ★",
+                "score": "8 / 8 marks",
+                "level": "Level 4 (Convincing / Sustained Analysis)",
+                "badge": "AQA 2B Benchmark",
+                "text": "<p>Continental Cluniac orders were vitally important first because they powered England’s post-1066 monastic revival and reshaped noble piety. Inspired by Cluny Abbey in Burgundy—independent of local lords and famed for magnificent sung liturgy—William de Warenne and Gundrada founded England’s first Cluniac priory at Lewes in 1077, followed by Norfolk’s ornate Castle Acre Priory around 1089. These priories channelled barons’ guilt over Hastings bloodshed into expanding England’s sixty houses past two hundred and fifty.</p><p>Second, Archbishop Lanfranc’s c1077 Monastic Constitutions were important because they imposed strict daily discipline across English Benedictine houses. Blending the Rule of St Benedict with Cluniac habits, Lanfranc’s handbook enforced total poverty, chastity, cloister hand-sign silence, and eight daily prayer services starting at 2 a.m., banning private pocket money, hunting dogs, and meat feasts while guiding charity and Latin scriptoria.</p>",
+                "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
               }
-            ],
-            "sentence_starters": [
-              "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
-              "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
-              "Overall, Interpretation A is partially/largely convincing because..."
-            ],
-            "connectives_label": "Evaluation Connectives",
-            "connectives_bank": [
-              "Tested against own knowledge",
-              "This is supported by",
-              "However, it exaggerates",
-              "Overall"
-            ],
-            "vocab_bank": [
-              "Monasticism",
-              "Benedictine houses",
-              "Cluniac orders",
-              "Monastic Constitutions",
-              "Chapter house",
-              "Scriptorium",
-              "Almoner",
-              "Latin usage"
-            ]
-          }
-        },
-        {
-          "id": "aqa_norman_england_l12_q2",
-          "type": "aqa_importance_8",
-          "typeLabel": "AQA Paper 2B • Q2 Explain Importance (8 Marks)",
-          "marks": 8,
-          "spag": 0,
-          "question": "Explain what was important about Cluniac orders and Lanfranc’s Monastic Constitutions for English monasticism. [8 marks]",
-          "prompt": "Write two sharp PEEL paragraphs explaining two distinct reasons WHY the person, reform, or event mattered—tracing immediate effects AND wider Norman consequences.",
-          "examiner_tip": "Pure narrative description of what happened without explaining importance or consequences is capped at Level 2 (max 4/8). Open paragraphs with \"First, X was important because...\" and connect directly to royal control, feudal land, law, or Church authority.",
-          "model": "<p>Continental Cluniac orders were vitally important first because they powered England’s post-1066 monastic revival and reshaped noble piety. Inspired by Cluny Abbey in Burgundy—independent of local lords and famed for magnificent sung liturgy—William de Warenne and Gundrada founded England’s first Cluniac priory at Lewes in 1077, followed by Norfolk’s ornate Castle Acre Priory around 1089. These priories channelled barons’ guilt over Hastings bloodshed into expanding England’s sixty houses past two hundred and fifty.</p><p>Second, Archbishop Lanfranc’s c1077 Monastic Constitutions were important because they imposed strict daily discipline across English Benedictine houses. Blending the Rule of St Benedict with Cluniac habits, Lanfranc’s handbook enforced total poverty, chastity, cloister hand-sign silence, and eight daily prayer services starting at 2 a.m., banning private pocket money, hunting dogs, and meat feasts while guiding charity and Latin scriptoria.</p>",
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>Cluniac orders and Lanfranc’s Monastic Constitutions were important because Norman barons founded strict Cluniac priories at Lewes and Castle Acre, while Archbishop Lanfranc made English monks follow strict vows of poverty, cloister hand-sign silence, and daily prayer without private pocket money or hunting dogs.</p>",
-              "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Cluniac orders were important because barons such as William de Warenne and Gundrada founded Lewes Priory in 1077 and Castle Acre Priory around 1089, helping England’s monasteries grow from roughly sixty houses to over two hundred and fifty while disciplined monks chanted prayers for noble souls.</p><p>Lanfranc’s Monastic Constitutions were also important because his c1077 handbook replaced looser Saxon customs with strict Benedictine vows of total poverty, chastity, cloister hand-sign silence, and eight daily prayer offices starting around 2 a.m., banning private coins and rich meat feasts outside the sickbay.</p>",
-              "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Convincing / Sustained Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Continental Cluniac orders were vitally important first because they powered England’s post-1066 monastic revival and reshaped noble piety. Inspired by Cluny Abbey in Burgundy—independent of local lords and famed for magnificent sung liturgy—William de Warenne and Gundrada founded England’s first Cluniac priory at Lewes in 1077, followed by Norfolk’s ornate Castle Acre Priory around 1089. These priories channelled barons’ guilt over Hastings bloodshed into expanding England’s sixty houses past two hundred and fifty.</p><p>Second, Archbishop Lanfranc’s c1077 Monastic Constitutions were important because they imposed strict daily discipline across English Benedictine houses. Blending the Rule of St Benedict with Cluniac habits, Lanfranc’s handbook enforced total poverty, chastity, cloister hand-sign silence, and eight daily prayer services starting at 2 a.m., banning private pocket money, hunting dogs, and meat feasts while guiding charity and Latin scriptoria.</p>",
-              "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
+            "mark_scheme": "Level 1 (1–2m): Simple descriptive facts. Level 2 (3–4m cap): Descriptive story or explains one basic reason for importance. Level 3 (5–6m): Explains two developed reasons with precise Norman details. Level 4 (7–8m): Analyses immediate and broader structural importance across Norman England.",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "First Consequence (AO1 + AO2)",
+                  "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
+                },
+                {
+                  "letter": "2",
+                  "name": "Second Consequence & Wider Context",
+                  "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, this was important because it immediately changed...",
+                "Second, it had wider consequences across the reign because...",
+                "Taken together, its overall importance lay in how it..."
+              ],
+              "connectives_label": "Consequence Connectives",
+              "connectives_bank": [
+                "This mattered because",
+                "As a direct result",
+                "More widely",
+                "Consequently"
+              ],
+              "vocab_bank": [
+                "Monasticism",
+                "Benedictine houses",
+                "Cluniac orders",
+                "Monastic Constitutions",
+                "Chapter house",
+                "Scriptorium",
+                "Almoner",
+                "Latin usage"
+              ]
             }
           },
-          "mark_scheme": "Level 1 (1–2m): Simple descriptive facts. Level 2 (3–4m cap): Descriptive story or explains one basic reason for importance. Level 3 (5–6m): Explains two developed reasons with precise Norman details. Level 4 (7–8m): Analyses immediate and broader structural importance across Norman England.",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "scaffolding": {
-            "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "1",
-                "name": "First Consequence (AO1 + AO2)",
-                "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
+          {
+            "id": "aqa_norman_england_l12_q3",
+            "type": "aqa_account_8",
+            "typeLabel": "AQA Paper 2B • Q3 Analytical Account (8 Marks)",
+            "marks": 8,
+            "spag": 0,
+            "question": "Write an account of the ways in which monasteries and monastic life changed under Norman rule (c1066–c1100). [8 marks]",
+            "prompt": "Build an analytical sequence showing HOW events developed over time—linking triggers, turning points, and wider political/social outcomes.",
+            "examiner_tip": "A chronological list or descriptive story without explaining causal links between stages is capped at Level 2 (max 4/8). Use explicit connectives (\"This crisis forced...\", \"As a direct consequence...\") across steps.",
+            "model": "<p>Immediately after 1066, William I and Lanfranc mistrusted English abbeys because abbots fought at Hastings and sheltered Hereward at Ely. Replacing Anglo-Saxon abbots left only three native abbots by 1087 and provoked fierce resentment, culminating at Glastonbury Abbey in 1083 when Abbot Thurstan’s soldiers shot three protesting monks beside the altar over continental chanting.</p><p>Once Norman leadership settled, monastic life expanded rapidly and grew far stricter. Around 1077, Lanfranc’s Monastic Constitutions imposed silence, poverty, eight daily Latin prayer offices from 2 a.m., gatehouse alms, and herbal infirmary care across Benedictine houses. Meanwhile, pious barons multiplied England’s sixty houses past two hundred and fifty through Battle Abbey and Cluniac priories at Lewes and Castle Acre, while scriptoria shifted writing almost entirely from Old English into European Latin histories.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic",
+                "score": "2 / 8 marks",
+                "level": "Level 1 (Simple Assertion)",
+                "badge": "Grade 2–3",
+                "text": "<p>Normans first replaced almost all Anglo-Saxon abbots by 1087, which caused deadly fighting at Glastonbury Abbey in 1083. Then Archbishop Lanfranc wrote strict Monastic Constitutions, barons founded over two hundred new monasteries including Cluniac priories at Lewes and Castle Acre, and monks wrote in Latin.</p>",
+                "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
               },
-              {
-                "letter": "2",
-                "name": "Second Consequence & Wider Context",
-                "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
+              "tier_5m": {
+                "title": "5/8 Developing",
+                "score": "5 / 8 marks",
+                "level": "Level 2–3 (Developed Explanation)",
+                "badge": "Grade 5–6",
+                "text": "<p>At first, William I and Lanfranc replaced native abbots because English abbeys had backed anti-Norman resistance, leaving just three native abbots by 1087 and sparking the bloody 1083 Glastonbury Abbey riot under Norman Abbot Thurstan.</p><p>Soon after, Norman rule transformed daily monastic life and numbers: Lanfranc’s c1077 Monastic Constitutions enforced cloister silence, poverty, charity, and eight daily prayer offices, while England’s sixty houses expanded past two hundred and fifty with Battle Abbey and Cluniac priories at Lewes and Castle Acre, and universal Latin replaced Old English writing outside Peterborough Abbey.</p>",
+                "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 ★",
+                "score": "8 / 8 marks",
+                "level": "Level 4 (Convincing / Sustained Analysis)",
+                "badge": "AQA 2B Benchmark",
+                "text": "<p>Immediately after 1066, William I and Lanfranc mistrusted English abbeys because abbots fought at Hastings and sheltered Hereward at Ely. Replacing Anglo-Saxon abbots left only three native abbots by 1087 and provoked fierce resentment, culminating at Glastonbury Abbey in 1083 when Abbot Thurstan’s soldiers shot three protesting monks beside the altar over continental chanting.</p><p>Once Norman leadership settled, monastic life expanded rapidly and grew far stricter. Around 1077, Lanfranc’s Monastic Constitutions imposed silence, poverty, eight daily Latin prayer offices from 2 a.m., gatehouse alms, and herbal infirmary care across Benedictine houses. Meanwhile, pious barons multiplied England’s sixty houses past two hundred and fifty through Battle Abbey and Cluniac priories at Lewes and Castle Acre, while scriptoria shifted writing almost entirely from Old English into European Latin histories.</p>",
+                "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
               }
-            ],
-            "sentence_starters": [
-              "First, this was important because it immediately changed...",
-              "Second, it had wider consequences across the reign because...",
-              "Taken together, its overall importance lay in how it..."
-            ],
-            "connectives_label": "Consequence Connectives",
-            "connectives_bank": [
-              "This mattered because",
-              "As a direct result",
-              "More widely",
-              "Consequently"
-            ],
-            "vocab_bank": [
-              "Monasticism",
-              "Benedictine houses",
-              "Cluniac orders",
-              "Monastic Constitutions",
-              "Chapter house",
-              "Scriptorium",
-              "Almoner",
-              "Latin usage"
-            ]
-          }
-        },
-        {
-          "id": "aqa_norman_england_l12_q3",
-          "type": "aqa_account_8",
-          "typeLabel": "AQA Paper 2B • Q3 Analytical Account (8 Marks)",
-          "marks": 8,
-          "spag": 0,
-          "question": "Write an account of the ways in which monasteries and monastic life changed under Norman rule (c1066–c1100). [8 marks]",
-          "prompt": "Build an analytical sequence showing HOW events developed over time—linking triggers, turning points, and wider political/social outcomes.",
-          "examiner_tip": "A chronological list or descriptive story without explaining causal links between stages is capped at Level 2 (max 4/8). Use explicit connectives (\"This crisis forced...\", \"As a direct consequence...\") across steps.",
-          "model": "<p>Immediately after 1066, William I and Lanfranc mistrusted English abbeys because abbots fought at Hastings and sheltered Hereward at Ely. Replacing Anglo-Saxon abbots left only three native abbots by 1087 and provoked fierce resentment, culminating at Glastonbury Abbey in 1083 when Abbot Thurstan’s soldiers shot three protesting monks beside the altar over continental chanting.</p><p>Once Norman leadership settled, monastic life expanded rapidly and grew far stricter. Around 1077, Lanfranc’s Monastic Constitutions imposed silence, poverty, eight daily Latin prayer offices from 2 a.m., gatehouse alms, and herbal infirmary care across Benedictine houses. Meanwhile, pious barons multiplied England’s sixty houses past two hundred and fifty through Battle Abbey and Cluniac priories at Lewes and Castle Acre, while scriptoria shifted writing almost entirely from Old English into European Latin histories.</p>",
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic",
-              "score": "2 / 8 marks",
-              "level": "Level 1 (Simple Assertion)",
-              "badge": "Grade 2–3",
-              "text": "<p>Normans first replaced almost all Anglo-Saxon abbots by 1087, which caused deadly fighting at Glastonbury Abbey in 1083. Then Archbishop Lanfranc wrote strict Monastic Constitutions, barons founded over two hundred new monasteries including Cluniac priories at Lewes and Castle Acre, and monks wrote in Latin.</p>",
-              "verdict": "Level 1 gives a brief generalised point with little developed Norman historical knowledge."
             },
-            "tier_5m": {
-              "title": "5/8 Developing",
-              "score": "5 / 8 marks",
-              "level": "Level 2–3 (Developed Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>At first, William I and Lanfranc replaced native abbots because English abbeys had backed anti-Norman resistance, leaving just three native abbots by 1087 and sparking the bloody 1083 Glastonbury Abbey riot under Norman Abbot Thurstan.</p><p>Soon after, Norman rule transformed daily monastic life and numbers: Lanfranc’s c1077 Monastic Constitutions enforced cloister silence, poverty, charity, and eight daily prayer offices, while England’s sixty houses expanded past two hundred and fifty with Battle Abbey and Cluniac priories at Lewes and Castle Acre, and universal Latin replaced Old English writing outside Peterborough Abbey.</p>",
-              "verdict": "Level 3 explains relevant Norman details clearly and begins addressing both sides or causal impact."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 ★",
-              "score": "8 / 8 marks",
-              "level": "Level 4 (Convincing / Sustained Analysis)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>Immediately after 1066, William I and Lanfranc mistrusted English abbeys because abbots fought at Hastings and sheltered Hereward at Ely. Replacing Anglo-Saxon abbots left only three native abbots by 1087 and provoked fierce resentment, culminating at Glastonbury Abbey in 1083 when Abbot Thurstan’s soldiers shot three protesting monks beside the altar over continental chanting.</p><p>Once Norman leadership settled, monastic life expanded rapidly and grew far stricter. Around 1077, Lanfranc’s Monastic Constitutions imposed silence, poverty, eight daily Latin prayer offices from 2 a.m., gatehouse alms, and herbal infirmary care across Benedictine houses. Meanwhile, pious barons multiplied England’s sixty houses past two hundred and fifty through Battle Abbey and Cluniac priories at Lewes and Castle Acre, while scriptoria shifted writing almost entirely from Old English into European Latin histories.</p>",
-              "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
+            "mark_scheme": "Level 1 (1–2m): Basic chronological description. Level 2 (3–4m cap): Descriptive sequence or one cause/change without wider causal links. Level 3 (5–6m): Analytical account showing connected causation across multiple stages. Level 4 (7–8m): Coherent, complex sequence evaluating cause, consequence, and long-term impact.",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Lesson 12 (p. 25)",
+            "scaffolding": {
+              "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Opening Cause / Stage 1 (AO1 + AO2)",
+                  "prompt": "Explain how the crisis or development began using precise names, dates, and events."
+                },
+                {
+                  "letter": "2",
+                  "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
+                  "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "This development began when... which created immediate pressure because...",
+                "As a direct consequence, this escalated into... forcing...",
+                "Ultimately, these connected stages reshaped the wider situation because..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "As a direct consequence",
+                "This triggered",
+                "Which in turn forced",
+                "Escalating into"
+              ],
+              "vocab_bank": [
+                "Monasticism",
+                "Benedictine houses",
+                "Cluniac orders",
+                "Monastic Constitutions",
+                "Chapter house",
+                "Scriptorium",
+                "Almoner",
+                "Latin usage"
+              ]
             }
-          },
-          "mark_scheme": "Level 1 (1–2m): Basic chronological description. Level 2 (3–4m cap): Descriptive sequence or one cause/change without wider causal links. Level 3 (5–6m): Analytical account showing connected causation across multiple stages. Level 4 (7–8m): Coherent, complex sequence evaluating cause, consequence, and long-term impact.",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Workbook • Lesson 12 (p. 25)",
-          "scaffolding": {
-            "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "1",
-                "name": "Opening Cause / Stage 1 (AO1 + AO2)",
-                "prompt": "Explain how the crisis or development began using precise names, dates, and events."
-              },
-              {
-                "letter": "2",
-                "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
-                "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
-              }
-            ],
-            "sentence_starters": [
-              "This development began when... which created immediate pressure because...",
-              "As a direct consequence, this escalated into... forcing...",
-              "Ultimately, these connected stages reshaped the wider situation because..."
-            ],
-            "connectives_label": "Causal Connectives",
-            "connectives_bank": [
-              "As a direct consequence",
-              "This triggered",
-              "Which in turn forced",
-              "Escalating into"
-            ],
-            "vocab_bank": [
-              "Monasticism",
-              "Benedictine houses",
-              "Cluniac orders",
-              "Monastic Constitutions",
-              "Chapter house",
-              "Scriptorium",
-              "Almoner",
-              "Latin usage"
-            ]
           }
-        }
-      ],
+        ]
+      },
       "teacher_notes": {
         "primer": "Explain the reform of English monasteries, replacement of Saxon abbots, growth of Benedictine and Cluniac orders, Lanfranc’s Monastic Constitutions, daily life, charity, schools, and Latin usage. Spec Anchor (KT 3.4): 3.4 Monasticism: reform of English monasteries, replacement of Anglo-Saxon abbots, Benedictine houses, and Cluniac orders; Lanfranc’s Monastic Constitutions, monastic daily life, charity, learning, schools, and the shift to Latin usage.",
         "misconceptions": [
@@ -17290,272 +17350,277 @@ const unitData = {
           "explanation": "Top-level answers use physical evidence selectively to evaluate historical factors rather than reciting guidebook facts."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "aqa_norman_england_l13_q1",
-          "type": "aqa_historic_env_16",
-          "typeLabel": "AQA Paper 2B • Q4 2027 Historic Environment (16 Marks)",
-          "marks": 16,
-          "spag": 0,
-          "question": "2027 Historic Environment (Q4): \"The main reason William of Normandy won the Battle of Hastings was his superior tactics and leadership.\" How far does a study of the Battle of Hastings support this statement? [16 marks]",
-          "prompt": "Test the stated factor using precise physical site evidence first, weigh two alternative causes/functions, and reach a sustained comparative judgement. Never write source provenance—and avoid the tour-guide trap!",
-          "examiner_tip": "Link EVERY physical detail (ridge slope, river bend, 4.6m Caen wall, Barnack West Front, reredorter) directly to Norman conquest, feudal control, royal majesty, or Cluniac faith.",
-          "inWorkbook": false,
-          "workbook_badge": "2027 Prescribed Site • 8p Pack Available",
-          "model": "<p>A study of the 1066 Battle of Hastings site strongly supports the view that Duke William’s tactics and calm leadership proved decisive once fighting began on 14 October. Facing a deadlocked morning battle below Senlac Ridge, William showed rare nerve around midday when Breton cavalry panicked down the lower slope amid rumours of his death. Lifting his steel nasal helmet to rally his ranks, William cut down isolated English pursuers and turned that accident into calculated combined arms. From Telham Hill opposite, William coordinated archers firing high-angle volleys over raised shields while Norman knights staged deliberate feigned retreats down the slope, luring part-time fyrdmen off the crest until horsemen pierced the thinned shieldwall and slew Harold.</p><p>However, the physical geography of the battlefield reveals that terrain nearly handed victory to England instead. Harold chose the steep 750-metre east-west crest of Senlac Ridge to block the sole dry track through the dense Anderida Weald toward London. Shielded on both flanks by boggy stream valleys preventing encirclement, housecarls locked kite shields and swung two-handed Danish axes downward for roughly six hours, blunting uphill cavalry momentum. Yet once fyrdmen left the summit onto lower slopes below Telham Hill, that steep climb and wooded rear trapped broken English troops.</p><p>Pre-battle preparation and English fatigue across Sussex also shaped the battle heavily. Landing unopposed at Pevensey’s ruined Roman fort on 28 September, William built a pre-cut timber motte-and-bailey castle at Hastings to guard his Channel supply line and raided local estates. That pressure forced Harold to march roughly 250 miles south straight after crushing Hardrada at Stamford Bridge on 25 September without waiting for northern levies under Earls Edwin and Morcar.</p><p>Overall, while Senlac Ridge’s slopes caused six hours of deadlock and Stamford Bridge fatigue weakened Harold’s army beforehand, William’s leadership and combined-arms use of feigned retreats and skyward archery proved the decisive catalyst—commemorated later by placing Battle Abbey’s high altar over Harold’s death spot.</p>",
-          "model_tiers": {
-            "tier_4m": {
-              "title": "4/16 Basic",
-              "score": "4 / 16 marks",
-              "level": "Level 1 (Simple Description / Tour-Guide)",
-              "badge": "Grade 2–3",
-              "text": "<p>At the Battle of Hastings in October 1066, King Harold lined up his army along the top of Senlac Ridge with Anderida Weald woods behind him and muddy streams at the sides. His housecarls carried kite shields and Danish battle-axes while Duke William placed his knights, foot soldiers, and archers opposite on Telham Hill after landing at Pevensey and building a wooden castle at Hastings.</p><p>William won the battle because he had mounted knights and archers and used feigned retreats where his horsemen pretended to run away. When English fyrd soldiers ran down the steep slope after them, Norman knights turned back and killed them until Harold died near his banner and Battle Abbey was later built on the spot.</p>",
-              "verdict": "Level 1 describes simple features of the site without linking them clearly to wider Norman control, conquest, architecture, or monasticism."
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2B (8145/2B/A) Exam Practice",
+        "tariff": "16m + 16m + 16m",
+        "paper_code": "8145/2B/A",
+        "questions": [
+          {
+            "id": "aqa_norman_england_l13_q1",
+            "type": "aqa_historic_env_16",
+            "typeLabel": "AQA Paper 2B • Q4 2027 Historic Environment (16 Marks)",
+            "marks": 16,
+            "spag": 0,
+            "question": "2027 Historic Environment (Q4): \"The main reason William of Normandy won the Battle of Hastings was his superior tactics and leadership.\" How far does a study of the Battle of Hastings support this statement? [16 marks]",
+            "prompt": "Test the stated factor using precise physical site evidence first, weigh two alternative causes/functions, and reach a sustained comparative judgement. Never write source provenance—and avoid the tour-guide trap!",
+            "examiner_tip": "Link EVERY physical detail (ridge slope, river bend, 4.6m Caen wall, Barnack West Front, reredorter) directly to Norman conquest, feudal control, royal majesty, or Cluniac faith.",
+            "inWorkbook": false,
+            "workbook_badge": "2027 Prescribed Site • 8p Pack Available",
+            "model": "<p>A study of the 1066 Battle of Hastings site strongly supports the view that Duke William’s tactics and calm leadership proved decisive once fighting began on 14 October. Facing a deadlocked morning battle below Senlac Ridge, William showed rare nerve around midday when Breton cavalry panicked down the lower slope amid rumours of his death. Lifting his steel nasal helmet to rally his ranks, William cut down isolated English pursuers and turned that accident into calculated combined arms. From Telham Hill opposite, William coordinated archers firing high-angle volleys over raised shields while Norman knights staged deliberate feigned retreats down the slope, luring part-time fyrdmen off the crest until horsemen pierced the thinned shieldwall and slew Harold.</p><p>However, the physical geography of the battlefield reveals that terrain nearly handed victory to England instead. Harold chose the steep 750-metre east-west crest of Senlac Ridge to block the sole dry track through the dense Anderida Weald toward London. Shielded on both flanks by boggy stream valleys preventing encirclement, housecarls locked kite shields and swung two-handed Danish axes downward for roughly six hours, blunting uphill cavalry momentum. Yet once fyrdmen left the summit onto lower slopes below Telham Hill, that steep climb and wooded rear trapped broken English troops.</p><p>Pre-battle preparation and English fatigue across Sussex also shaped the battle heavily. Landing unopposed at Pevensey’s ruined Roman fort on 28 September, William built a pre-cut timber motte-and-bailey castle at Hastings to guard his Channel supply line and raided local estates. That pressure forced Harold to march roughly 250 miles south straight after crushing Hardrada at Stamford Bridge on 25 September without waiting for northern levies under Earls Edwin and Morcar.</p><p>Overall, while Senlac Ridge’s slopes caused six hours of deadlock and Stamford Bridge fatigue weakened Harold’s army beforehand, William’s leadership and combined-arms use of feigned retreats and skyward archery proved the decisive catalyst—commemorated later by placing Battle Abbey’s high altar over Harold’s death spot.</p>",
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4/16 Basic",
+                "score": "4 / 16 marks",
+                "level": "Level 1 (Simple Description / Tour-Guide)",
+                "badge": "Grade 2–3",
+                "text": "<p>At the Battle of Hastings in October 1066, King Harold lined up his army along the top of Senlac Ridge with Anderida Weald woods behind him and muddy streams at the sides. His housecarls carried kite shields and Danish battle-axes while Duke William placed his knights, foot soldiers, and archers opposite on Telham Hill after landing at Pevensey and building a wooden castle at Hastings.</p><p>William won the battle because he had mounted knights and archers and used feigned retreats where his horsemen pretended to run away. When English fyrd soldiers ran down the steep slope after them, Norman knights turned back and killed them until Harold died near his banner and Battle Abbey was later built on the spot.</p>",
+                "verdict": "Level 1 describes simple features of the site without linking them clearly to wider Norman control, conquest, architecture, or monasticism."
+              },
+              "tier_10m": {
+                "title": "10/16 Developing",
+                "score": "10 / 16 marks",
+                "level": "Level 2–3 (Structured Site Explanation)",
+                "badge": "Grade 5–6",
+                "text": "<p>Studying the Battle of Hastings strongly supports the statement because Duke William’s tactics and leadership broke a battle that looked evenly matched. Around midday, when Breton horsemen fled downhill in panic, William lifted his nasal helmet to prove he was alive and rallied them against English pursuers. From Telham Hill, he then combined high-angle archery with cavalry feigned retreats down Senlac’s lower slopes, tricking less experienced fyrd troops out of their protective line until horsemen broke through and killed King Harold near his dragon banner.</p><p>On the other hand, terrain and English exhaustion also played huge parts on the site. Harold positioned his chainmailed housecarls atop the steep 750-metre sandstone ridge of Senlac, guarded by boggy stream valleys on each side and Anderida Weald behind, blocking the sole dry track toward London. That steep uphill climb stopped Norman cavalry for roughly six hours. Also, Harold’s men were worn out after marching 190 miles north to fight Harald Hardrada at Stamford Bridge on 25 September and rushing south without Edwin and Morcar’s northern soldiers after William fortified Pevensey and Hastings.</p><p>In conclusion, both English tiredness after Stamford Bridge and Senlac Ridge’s strong hill helped decide how long the battle lasted, yet William’s superior cavalry feigned retreats and leadership ultimately won Hastings by breaking the shieldwall.</p>",
+                "verdict": "Level 3 connects site evidence directly to at least two historical factors with solid Norman detail, needing deeper comparative judgement for Level 4."
+              },
+              "tier_16m": {
+                "title": "16/16 Grade 9 ★",
+                "score": "16 / 16 marks",
+                "level": "Level 4 (Sustained Comparative Evaluation)",
+                "badge": "AQA 2B Benchmark",
+                "text": "<p>A study of the 1066 Battle of Hastings site strongly supports the view that Duke William’s tactics and calm leadership proved decisive once fighting began on 14 October. Facing a deadlocked morning battle below Senlac Ridge, William showed rare nerve around midday when Breton cavalry panicked down the lower slope amid rumours of his death. Lifting his steel nasal helmet to rally his ranks, William cut down isolated English pursuers and turned that accident into calculated combined arms. From Telham Hill opposite, William coordinated archers firing high-angle volleys over raised shields while Norman knights staged deliberate feigned retreats down the slope, luring part-time fyrdmen off the crest until horsemen pierced the thinned shieldwall and slew Harold.</p><p>However, the physical geography of the battlefield reveals that terrain nearly handed victory to England instead. Harold chose the steep 750-metre east-west crest of Senlac Ridge to block the sole dry track through the dense Anderida Weald toward London. Shielded on both flanks by boggy stream valleys preventing encirclement, housecarls locked kite shields and swung two-handed Danish axes downward for roughly six hours, blunting uphill cavalry momentum. Yet once fyrdmen left the summit onto lower slopes below Telham Hill, that steep climb and wooded rear trapped broken English troops.</p><p>Pre-battle preparation and English fatigue across Sussex also shaped the battle heavily. Landing unopposed at Pevensey’s ruined Roman fort on 28 September, William built a pre-cut timber motte-and-bailey castle at Hastings to guard his Channel supply line and raided local estates. That pressure forced Harold to march roughly 250 miles south straight after crushing Hardrada at Stamford Bridge on 25 September without waiting for northern levies under Earls Edwin and Morcar.</p><p>Overall, while Senlac Ridge’s slopes caused six hours of deadlock and Stamford Bridge fatigue weakened Harold’s army beforehand, William’s leadership and combined-arms use of feigned retreats and skyward archery proved the decisive catalyst—commemorated later by placing Battle Abbey’s high altar over Harold’s death spot.</p>",
+                "verdict": "Level 4 sustained evaluation weighing the stated factor against two rivals using precise physical site evidence—zero tour-guide padding and zero provenance (0 SPaG)."
+              }
             },
-            "tier_10m": {
-              "title": "10/16 Developing",
-              "score": "10 / 16 marks",
-              "level": "Level 2–3 (Structured Site Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Studying the Battle of Hastings strongly supports the statement because Duke William’s tactics and leadership broke a battle that looked evenly matched. Around midday, when Breton horsemen fled downhill in panic, William lifted his nasal helmet to prove he was alive and rallied them against English pursuers. From Telham Hill, he then combined high-angle archery with cavalry feigned retreats down Senlac’s lower slopes, tricking less experienced fyrd troops out of their protective line until horsemen broke through and killed King Harold near his dragon banner.</p><p>On the other hand, terrain and English exhaustion also played huge parts on the site. Harold positioned his chainmailed housecarls atop the steep 750-metre sandstone ridge of Senlac, guarded by boggy stream valleys on each side and Anderida Weald behind, blocking the sole dry track toward London. That steep uphill climb stopped Norman cavalry for roughly six hours. Also, Harold’s men were worn out after marching 190 miles north to fight Harald Hardrada at Stamford Bridge on 25 September and rushing south without Edwin and Morcar’s northern soldiers after William fortified Pevensey and Hastings.</p><p>In conclusion, both English tiredness after Stamford Bridge and Senlac Ridge’s strong hill helped decide how long the battle lasted, yet William’s superior cavalry feigned retreats and leadership ultimately won Hastings by breaking the shieldwall.</p>",
-              "verdict": "Level 3 connects site evidence directly to at least two historical factors with solid Norman detail, needing deeper comparative judgement for Level 4."
-            },
-            "tier_16m": {
-              "title": "16/16 Grade 9 ★",
-              "score": "16 / 16 marks",
-              "level": "Level 4 (Sustained Comparative Evaluation)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>A study of the 1066 Battle of Hastings site strongly supports the view that Duke William’s tactics and calm leadership proved decisive once fighting began on 14 October. Facing a deadlocked morning battle below Senlac Ridge, William showed rare nerve around midday when Breton cavalry panicked down the lower slope amid rumours of his death. Lifting his steel nasal helmet to rally his ranks, William cut down isolated English pursuers and turned that accident into calculated combined arms. From Telham Hill opposite, William coordinated archers firing high-angle volleys over raised shields while Norman knights staged deliberate feigned retreats down the slope, luring part-time fyrdmen off the crest until horsemen pierced the thinned shieldwall and slew Harold.</p><p>However, the physical geography of the battlefield reveals that terrain nearly handed victory to England instead. Harold chose the steep 750-metre east-west crest of Senlac Ridge to block the sole dry track through the dense Anderida Weald toward London. Shielded on both flanks by boggy stream valleys preventing encirclement, housecarls locked kite shields and swung two-handed Danish axes downward for roughly six hours, blunting uphill cavalry momentum. Yet once fyrdmen left the summit onto lower slopes below Telham Hill, that steep climb and wooded rear trapped broken English troops.</p><p>Pre-battle preparation and English fatigue across Sussex also shaped the battle heavily. Landing unopposed at Pevensey’s ruined Roman fort on 28 September, William built a pre-cut timber motte-and-bailey castle at Hastings to guard his Channel supply line and raided local estates. That pressure forced Harold to march roughly 250 miles south straight after crushing Hardrada at Stamford Bridge on 25 September without waiting for northern levies under Earls Edwin and Morcar.</p><p>Overall, while Senlac Ridge’s slopes caused six hours of deadlock and Stamford Bridge fatigue weakened Harold’s army beforehand, William’s leadership and combined-arms use of feigned retreats and skyward archery proved the decisive catalyst—commemorated later by placing Battle Abbey’s high altar over Harold’s death spot.</p>",
-              "verdict": "Level 4 sustained evaluation weighing the stated factor against two rivals using precise physical site evidence—zero tour-guide padding and zero provenance (0 SPaG)."
+            "mark_scheme": "Level 1 (1–4m): Simple assertions / descriptive tour. Level 2 (5–8m): Basic explanation linking one site aspect. Level 3 (9–12m): Structured multi-factor analysis with named site features. Level 4 (13–16m): Sustained comparative evaluation weighing site evidence against wider Norman context (0 SPaG).",
+            "scaffolding": {
+              "acronym": "Site Features + Named Factor + 2 Rival Factors + Verdict (0 SPaG) • 24 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "S1",
+                  "name": "Named Factor + Site Evidence",
+                  "prompt": "Test the named factor directly against specific physical features of the site (design, location, function, or people)."
+                },
+                {
+                  "letter": "S2",
+                  "name": "Rival Factor 1 + Site Evidence",
+                  "prompt": "Analyse a second key factor revealed by the site’s physical layout, events, or patronage."
+                },
+                {
+                  "letter": "S3",
+                  "name": "Rival Factor 2 + Wider Context",
+                  "prompt": "Examine a third factor linking physical evidence directly to wider politics, religion, or culture."
+                },
+                {
+                  "letter": "V",
+                  "name": "Substantiated Verdict (0 SPaG)",
+                  "prompt": "Reach a balanced judgement growing directly out of your site-integrated points (target 290–370 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Physical features at the site strongly support the statement because...",
+                "However, other aspects of the site’s design and history reveal that... was equally important because...",
+                "Overall, while the named factor shaped..., the site as a whole demonstrates that..."
+              ],
+              "connectives_label": "Site-Analysis Connectives",
+              "connectives_bank": [
+                "Reflected physically by",
+                "Beyond this single purpose",
+                "Combined with wider context",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Historic environment",
+                "Paper 2B Question 4",
+                "Battle of Hastings (2027)",
+                "The White Tower (2028)",
+                "Castle Acre Priory (2029)",
+                "Bishop Gundulf",
+                "Caen limestone",
+                "Tour-guide trap"
+              ]
             }
           },
-          "mark_scheme": "Level 1 (1–4m): Simple assertions / descriptive tour. Level 2 (5–8m): Basic explanation linking one site aspect. Level 3 (9–12m): Structured multi-factor analysis with named site features. Level 4 (13–16m): Sustained comparative evaluation weighing site evidence against wider Norman context (0 SPaG).",
-          "scaffolding": {
-            "acronym": "Site Features + Named Factor + 2 Rival Factors + Verdict (0 SPaG) • 24 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "S1",
-                "name": "Named Factor + Site Evidence",
-                "prompt": "Test the named factor directly against specific physical features of the site (design, location, function, or people)."
+          {
+            "id": "aqa_norman_england_l13_q2",
+            "type": "aqa_historic_env_16",
+            "typeLabel": "AQA Paper 2B • Q4 2028 Historic Environment (16 Marks)",
+            "marks": 16,
+            "spag": 0,
+            "question": "2028 Historic Environment (Q4): \"The main reason for building the White Tower was to intimidate London and crush rebellions.\" How far does a study of the White Tower support this statement? [16 marks]",
+            "prompt": "Test the stated factor using precise physical site evidence first, weigh two alternative causes/functions, and reach a sustained comparative judgement. Never write source provenance—and avoid the tour-guide trap!",
+            "examiner_tip": "Link EVERY physical detail (ridge slope, river bend, 4.6m Caen wall, Barnack West Front, reredorter) directly to Norman conquest, feudal control, royal majesty, or Cluniac faith.",
+            "inWorkbook": false,
+            "model": "<p>A study of the White Tower strongly confirms that intimidating London and deterring rebellion were central reasons for its construction. Begun around 1078 under monk-architect Bishop Gundulf of Rochester to replace William I’s 1066 timber enclosure, the keep rose 27 metres inside the south-east corner of London’s Roman wall beside two other city forts. Towering high above single-storey timber Saxon houses, its 4.6-metre thick ragstone walls—faced with gleaming pale Caen limestone—sent an unmistakable warning to restless citizens after the 1067–75 revolts. Inside, every defensive detail anticipated siege: windowless vaulted ground stores, an elevated first-floor doorway requiring removable wooden stairs, clockwise spiral corner staircases hindering right-handed attackers, a vertical spine wall, and an internal freshwater well allowing a small Norman garrison to endure long blockades.</p><p>However, the White Tower’s interior shows it was far more than an instrument of fear, also projecting royal majesty and religious authority. Unlike simple frontier motte-and-bailey forts, its spacious upper levels housed a Great Hall, Council Chamber, dressed Caen stone fireplaces, and wall-built latrines where William I and William II Rufus held court and distributed feudal patronage. Equally telling is St John’s Chapel, built cleanly into the south-east apse with smooth Caen limestone, rounded Romanesque arches, and heavy cylindrical piers, visually proclaiming that Norman monarchy stood united with God and Lanfranc’s Church reforms.</p><p>Strategic geography and cross-Channel power also drove the site’s location and later expansion. Standing right beside the River Thames, the keep guarded England’s richest port, monitored European trade ships and royal customs, and defended London against Danish sea raids. Shipping vast quantities of pale Caen stone from Normandy proved William’s wealth, while Rufus’s 1097 outer stone curtain wall funded by Ranulf Flambard later turned the Tower into a secure state prison.</p><p>Overall, while its Council Chamber, St John’s Chapel, and Thames-side port control prove the White Tower combined royal palace prestige, Christian kingship, and trade dominance, security and intimidation remained its primary driving purpose. Every decorative apartment sat literally atop windowless basements, 4.6-metre ramparts, and first-floor defences engineered to keep conquered London firmly under Norman control.</p>",
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4/16 Basic",
+                "score": "4 / 16 marks",
+                "level": "Level 1 (Simple Description / Tour-Guide)",
+                "badge": "Grade 2–3",
+                "text": "<p>The White Tower was ordered by King William I around 1078 and designed by Bishop Gundulf of Rochester next to the River Thames and London’s old Roman wall. It stood 27 metres tall with 4.6-metre thick stone walls trimmed with white Caen limestone shipped from Normandy, a high first-floor door reached by removable wooden stairs, tight clockwise spiral stairs, and an underground well inside the basement.</p><p>Inside the upper floors there were also the Great Hall, the Council Chamber with stone fireplaces, and St John’s Chapel with rounded Romanesque arches. These huge walls and high entrances intimidated Londoners so they could not break in and rebel against Norman rule.</p>",
+                "verdict": "Level 1 describes simple features of the site without linking them clearly to wider Norman control, conquest, architecture, or monasticism."
               },
-              {
-                "letter": "S2",
-                "name": "Rival Factor 1 + Site Evidence",
-                "prompt": "Analyse a second key factor revealed by the site’s physical layout, events, or patronage."
+              "tier_10m": {
+                "title": "10/16 Developing",
+                "score": "10 / 16 marks",
+                "level": "Level 2–3 (Structured Site Explanation)",
+                "badge": "Grade 5–6",
+                "text": "<p>Studying the White Tower clearly supports the statement because its whole structure was built to frighten Londoners and survive rebellions. Ordered around 1078 by William I under Bishop Gundulf of Rochester, the 27-metre keep sat inside the south-east corner of London’s Roman wall, towering over low wooden Saxon houses. Its 4.6-metre thick ragstone walls, elevated first-floor entrance with removable stairs, tight clockwise spiral staircases, internal spine wall, and deep freshwater well meant a small Norman garrison could hold off angry citizens or Danish invaders during a prolonged siege.</p><p>However, the White Tower’s upper storeys also show that royal prestige and religion mattered strongly to Norman kings. Inside the keep sat a spacious Council Chamber, Great Hall, dressed Caen stone fireplaces, and private wall latrines where William I and William II Rufus entertained barons as a glittering royal palace. Beside them stood St John’s Chapel, featuring smooth imported Caen limestone and rounded Romanesque arches linking Norman kingship with Christian Church reform, while its position overlooking the River Thames protected London’s busiest trade port and royal customs.</p><p>Overall, although royal halls and St John’s Chapel show the White Tower projected wealth and religious grandeur, intimidating England’s biggest city with huge stone defences remained the main reason William I built it after the 1067–75 rebellions.</p>",
+                "verdict": "Level 3 connects site evidence directly to at least two historical factors with solid Norman detail, needing deeper comparative judgement for Level 4."
               },
-              {
-                "letter": "S3",
-                "name": "Rival Factor 2 + Wider Context",
-                "prompt": "Examine a third factor linking physical evidence directly to wider politics, religion, or culture."
-              },
-              {
-                "letter": "V",
-                "name": "Substantiated Verdict (0 SPaG)",
-                "prompt": "Reach a balanced judgement growing directly out of your site-integrated points (target 290–370 words)."
+              "tier_16m": {
+                "title": "16/16 Grade 9 ★",
+                "score": "16 / 16 marks",
+                "level": "Level 4 (Sustained Comparative Evaluation)",
+                "badge": "AQA 2B Benchmark",
+                "text": "<p>A study of the White Tower strongly confirms that intimidating London and deterring rebellion were central reasons for its construction. Begun around 1078 under monk-architect Bishop Gundulf of Rochester to replace William I’s 1066 timber enclosure, the keep rose 27 metres inside the south-east corner of London’s Roman wall beside two other city forts. Towering high above single-storey timber Saxon houses, its 4.6-metre thick ragstone walls—faced with gleaming pale Caen limestone—sent an unmistakable warning to restless citizens after the 1067–75 revolts. Inside, every defensive detail anticipated siege: windowless vaulted ground stores, an elevated first-floor doorway requiring removable wooden stairs, clockwise spiral corner staircases hindering right-handed attackers, a vertical spine wall, and an internal freshwater well allowing a small Norman garrison to endure long blockades.</p><p>However, the White Tower’s interior shows it was far more than an instrument of fear, also projecting royal majesty and religious authority. Unlike simple frontier motte-and-bailey forts, its spacious upper levels housed a Great Hall, Council Chamber, dressed Caen stone fireplaces, and wall-built latrines where William I and William II Rufus held court and distributed feudal patronage. Equally telling is St John’s Chapel, built cleanly into the south-east apse with smooth Caen limestone, rounded Romanesque arches, and heavy cylindrical piers, visually proclaiming that Norman monarchy stood united with God and Lanfranc’s Church reforms.</p><p>Strategic geography and cross-Channel power also drove the site’s location and later expansion. Standing right beside the River Thames, the keep guarded England’s richest port, monitored European trade ships and royal customs, and defended London against Danish sea raids. Shipping vast quantities of pale Caen stone from Normandy proved William’s wealth, while Rufus’s 1097 outer stone curtain wall funded by Ranulf Flambard later turned the Tower into a secure state prison.</p><p>Overall, while its Council Chamber, St John’s Chapel, and Thames-side port control prove the White Tower combined royal palace prestige, Christian kingship, and trade dominance, security and intimidation remained its primary driving purpose. Every decorative apartment sat literally atop windowless basements, 4.6-metre ramparts, and first-floor defences engineered to keep conquered London firmly under Norman control.</p>",
+                "verdict": "Level 4 sustained evaluation weighing the stated factor against two rivals using precise physical site evidence—zero tour-guide padding and zero provenance (0 SPaG)."
               }
-            ],
-            "sentence_starters": [
-              "Physical features at the site strongly support the statement because...",
-              "However, other aspects of the site’s design and history reveal that... was equally important because...",
-              "Overall, while the named factor shaped..., the site as a whole demonstrates that..."
-            ],
-            "connectives_label": "Site-Analysis Connectives",
-            "connectives_bank": [
-              "Reflected physically by",
-              "Beyond this single purpose",
-              "Combined with wider context",
-              "Overall"
-            ],
-            "vocab_bank": [
-              "Historic environment",
-              "Paper 2B Question 4",
-              "Battle of Hastings (2027)",
-              "The White Tower (2028)",
-              "Castle Acre Priory (2029)",
-              "Bishop Gundulf",
-              "Caen limestone",
-              "Tour-guide trap"
-            ]
-          }
-        },
-        {
-          "id": "aqa_norman_england_l13_q2",
-          "type": "aqa_historic_env_16",
-          "typeLabel": "AQA Paper 2B • Q4 2028 Historic Environment (16 Marks)",
-          "marks": 16,
-          "spag": 0,
-          "question": "2028 Historic Environment (Q4): \"The main reason for building the White Tower was to intimidate London and crush rebellions.\" How far does a study of the White Tower support this statement? [16 marks]",
-          "prompt": "Test the stated factor using precise physical site evidence first, weigh two alternative causes/functions, and reach a sustained comparative judgement. Never write source provenance—and avoid the tour-guide trap!",
-          "examiner_tip": "Link EVERY physical detail (ridge slope, river bend, 4.6m Caen wall, Barnack West Front, reredorter) directly to Norman conquest, feudal control, royal majesty, or Cluniac faith.",
-          "inWorkbook": false,
-          "model": "<p>A study of the White Tower strongly confirms that intimidating London and deterring rebellion were central reasons for its construction. Begun around 1078 under monk-architect Bishop Gundulf of Rochester to replace William I’s 1066 timber enclosure, the keep rose 27 metres inside the south-east corner of London’s Roman wall beside two other city forts. Towering high above single-storey timber Saxon houses, its 4.6-metre thick ragstone walls—faced with gleaming pale Caen limestone—sent an unmistakable warning to restless citizens after the 1067–75 revolts. Inside, every defensive detail anticipated siege: windowless vaulted ground stores, an elevated first-floor doorway requiring removable wooden stairs, clockwise spiral corner staircases hindering right-handed attackers, a vertical spine wall, and an internal freshwater well allowing a small Norman garrison to endure long blockades.</p><p>However, the White Tower’s interior shows it was far more than an instrument of fear, also projecting royal majesty and religious authority. Unlike simple frontier motte-and-bailey forts, its spacious upper levels housed a Great Hall, Council Chamber, dressed Caen stone fireplaces, and wall-built latrines where William I and William II Rufus held court and distributed feudal patronage. Equally telling is St John’s Chapel, built cleanly into the south-east apse with smooth Caen limestone, rounded Romanesque arches, and heavy cylindrical piers, visually proclaiming that Norman monarchy stood united with God and Lanfranc’s Church reforms.</p><p>Strategic geography and cross-Channel power also drove the site’s location and later expansion. Standing right beside the River Thames, the keep guarded England’s richest port, monitored European trade ships and royal customs, and defended London against Danish sea raids. Shipping vast quantities of pale Caen stone from Normandy proved William’s wealth, while Rufus’s 1097 outer stone curtain wall funded by Ranulf Flambard later turned the Tower into a secure state prison.</p><p>Overall, while its Council Chamber, St John’s Chapel, and Thames-side port control prove the White Tower combined royal palace prestige, Christian kingship, and trade dominance, security and intimidation remained its primary driving purpose. Every decorative apartment sat literally atop windowless basements, 4.6-metre ramparts, and first-floor defences engineered to keep conquered London firmly under Norman control.</p>",
-          "model_tiers": {
-            "tier_4m": {
-              "title": "4/16 Basic",
-              "score": "4 / 16 marks",
-              "level": "Level 1 (Simple Description / Tour-Guide)",
-              "badge": "Grade 2–3",
-              "text": "<p>The White Tower was ordered by King William I around 1078 and designed by Bishop Gundulf of Rochester next to the River Thames and London’s old Roman wall. It stood 27 metres tall with 4.6-metre thick stone walls trimmed with white Caen limestone shipped from Normandy, a high first-floor door reached by removable wooden stairs, tight clockwise spiral stairs, and an underground well inside the basement.</p><p>Inside the upper floors there were also the Great Hall, the Council Chamber with stone fireplaces, and St John’s Chapel with rounded Romanesque arches. These huge walls and high entrances intimidated Londoners so they could not break in and rebel against Norman rule.</p>",
-              "verdict": "Level 1 describes simple features of the site without linking them clearly to wider Norman control, conquest, architecture, or monasticism."
             },
-            "tier_10m": {
-              "title": "10/16 Developing",
-              "score": "10 / 16 marks",
-              "level": "Level 2–3 (Structured Site Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Studying the White Tower clearly supports the statement because its whole structure was built to frighten Londoners and survive rebellions. Ordered around 1078 by William I under Bishop Gundulf of Rochester, the 27-metre keep sat inside the south-east corner of London’s Roman wall, towering over low wooden Saxon houses. Its 4.6-metre thick ragstone walls, elevated first-floor entrance with removable stairs, tight clockwise spiral staircases, internal spine wall, and deep freshwater well meant a small Norman garrison could hold off angry citizens or Danish invaders during a prolonged siege.</p><p>However, the White Tower’s upper storeys also show that royal prestige and religion mattered strongly to Norman kings. Inside the keep sat a spacious Council Chamber, Great Hall, dressed Caen stone fireplaces, and private wall latrines where William I and William II Rufus entertained barons as a glittering royal palace. Beside them stood St John’s Chapel, featuring smooth imported Caen limestone and rounded Romanesque arches linking Norman kingship with Christian Church reform, while its position overlooking the River Thames protected London’s busiest trade port and royal customs.</p><p>Overall, although royal halls and St John’s Chapel show the White Tower projected wealth and religious grandeur, intimidating England’s biggest city with huge stone defences remained the main reason William I built it after the 1067–75 rebellions.</p>",
-              "verdict": "Level 3 connects site evidence directly to at least two historical factors with solid Norman detail, needing deeper comparative judgement for Level 4."
-            },
-            "tier_16m": {
-              "title": "16/16 Grade 9 ★",
-              "score": "16 / 16 marks",
-              "level": "Level 4 (Sustained Comparative Evaluation)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>A study of the White Tower strongly confirms that intimidating London and deterring rebellion were central reasons for its construction. Begun around 1078 under monk-architect Bishop Gundulf of Rochester to replace William I’s 1066 timber enclosure, the keep rose 27 metres inside the south-east corner of London’s Roman wall beside two other city forts. Towering high above single-storey timber Saxon houses, its 4.6-metre thick ragstone walls—faced with gleaming pale Caen limestone—sent an unmistakable warning to restless citizens after the 1067–75 revolts. Inside, every defensive detail anticipated siege: windowless vaulted ground stores, an elevated first-floor doorway requiring removable wooden stairs, clockwise spiral corner staircases hindering right-handed attackers, a vertical spine wall, and an internal freshwater well allowing a small Norman garrison to endure long blockades.</p><p>However, the White Tower’s interior shows it was far more than an instrument of fear, also projecting royal majesty and religious authority. Unlike simple frontier motte-and-bailey forts, its spacious upper levels housed a Great Hall, Council Chamber, dressed Caen stone fireplaces, and wall-built latrines where William I and William II Rufus held court and distributed feudal patronage. Equally telling is St John’s Chapel, built cleanly into the south-east apse with smooth Caen limestone, rounded Romanesque arches, and heavy cylindrical piers, visually proclaiming that Norman monarchy stood united with God and Lanfranc’s Church reforms.</p><p>Strategic geography and cross-Channel power also drove the site’s location and later expansion. Standing right beside the River Thames, the keep guarded England’s richest port, monitored European trade ships and royal customs, and defended London against Danish sea raids. Shipping vast quantities of pale Caen stone from Normandy proved William’s wealth, while Rufus’s 1097 outer stone curtain wall funded by Ranulf Flambard later turned the Tower into a secure state prison.</p><p>Overall, while its Council Chamber, St John’s Chapel, and Thames-side port control prove the White Tower combined royal palace prestige, Christian kingship, and trade dominance, security and intimidation remained its primary driving purpose. Every decorative apartment sat literally atop windowless basements, 4.6-metre ramparts, and first-floor defences engineered to keep conquered London firmly under Norman control.</p>",
-              "verdict": "Level 4 sustained evaluation weighing the stated factor against two rivals using precise physical site evidence—zero tour-guide padding and zero provenance (0 SPaG)."
+            "mark_scheme": "Level 1 (1–4m): Simple assertions / descriptive tour. Level 2 (5–8m): Basic explanation linking one site aspect. Level 3 (9–12m): Structured multi-factor analysis with named site features. Level 4 (13–16m): Sustained comparative evaluation weighing site evidence against wider Norman context (0 SPaG).",
+            "workbook_badge": "2028 Prescribed Site • 8p Pack Available",
+            "scaffolding": {
+              "acronym": "Site Features + Named Factor + 2 Rival Factors + Verdict (0 SPaG) • 24 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "S1",
+                  "name": "Named Factor + Site Evidence",
+                  "prompt": "Test the named factor directly against specific physical features of the site (design, location, function, or people)."
+                },
+                {
+                  "letter": "S2",
+                  "name": "Rival Factor 1 + Site Evidence",
+                  "prompt": "Analyse a second key factor revealed by the site’s physical layout, events, or patronage."
+                },
+                {
+                  "letter": "S3",
+                  "name": "Rival Factor 2 + Wider Context",
+                  "prompt": "Examine a third factor linking physical evidence directly to wider politics, religion, or culture."
+                },
+                {
+                  "letter": "V",
+                  "name": "Substantiated Verdict (0 SPaG)",
+                  "prompt": "Reach a balanced judgement growing directly out of your site-integrated points (target 290–370 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Physical features at the site strongly support the statement because...",
+                "However, other aspects of the site’s design and history reveal that... was equally important because...",
+                "Overall, while the named factor shaped..., the site as a whole demonstrates that..."
+              ],
+              "connectives_label": "Site-Analysis Connectives",
+              "connectives_bank": [
+                "Reflected physically by",
+                "Beyond this single purpose",
+                "Combined with wider context",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Historic environment",
+                "Paper 2B Question 4",
+                "Battle of Hastings (2027)",
+                "The White Tower (2028)",
+                "Castle Acre Priory (2029)",
+                "Bishop Gundulf",
+                "Caen limestone",
+                "Tour-guide trap"
+              ]
             }
           },
-          "mark_scheme": "Level 1 (1–4m): Simple assertions / descriptive tour. Level 2 (5–8m): Basic explanation linking one site aspect. Level 3 (9–12m): Structured multi-factor analysis with named site features. Level 4 (13–16m): Sustained comparative evaluation weighing site evidence against wider Norman context (0 SPaG).",
-          "workbook_badge": "2028 Prescribed Site • 8p Pack Available",
-          "scaffolding": {
-            "acronym": "Site Features + Named Factor + 2 Rival Factors + Verdict (0 SPaG) • 24 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "S1",
-                "name": "Named Factor + Site Evidence",
-                "prompt": "Test the named factor directly against specific physical features of the site (design, location, function, or people)."
+          {
+            "id": "aqa_norman_england_l13_q3",
+            "type": "aqa_historic_env_16",
+            "typeLabel": "AQA Paper 2B • Q4 2029 Historic Environment (16 Marks)",
+            "marks": 16,
+            "spag": 0,
+            "question": "2029 Historic Environment (Q4): \"The main reason for founding and building Castle Acre Priory was to show the wealth and feudal status of the Norman aristocracy.\" How far does a study of Castle Acre Priory support this statement? [16 marks]",
+            "prompt": "Test the stated factor using precise physical site evidence first, weigh two alternative causes/functions, and reach a sustained comparative judgement. Never write source provenance—and avoid the tour-guide trap!",
+            "examiner_tip": "Link EVERY physical detail (ridge slope, river bend, 4.6m Caen wall, Barnack West Front, reredorter) directly to Norman conquest, feudal control, royal majesty, or Cluniac faith.",
+            "inWorkbook": false,
+            "model": "<p>A study of Castle Acre Priory in Norfolk clearly confirms that projecting Norman aristocratic wealth and feudal lordship deeply shaped its location and splendour. Founded around 1089 by William de Warenne II on family manors near the ancient Peddars Way, the monastery stood just half a mile west of the Warennes’ massive earth-and-stone fortress, pairing baronial sword and prayer across one village. No expense was spared displaying noble power: costly cream Barnack limestone hauled along Fenland waterways framed an ornate West Front packed with Romanesque blind arches and chevron carvings. Right beside the church, the Prior’s Lodging offered heated private chambers, stone fireplaces, and a reception hall where the prior entertained travelling Warenne patrons and bishops in high feudal style.</p><p>Yet treating Castle Acre merely as noble vanity ignores the deep medieval religious anxiety driving its foundation. Inspired after visiting Cluny Abbey in Burgundy with his wife Gundrada before founding Lewes Priory in 1077, William de Warenne I and his son endowed Castle Acre as a Cluniac daughter house specifically to buy spiritual salvation after conquest bloodshed. Moving monks out of the cramped castle bailey into the peaceful River Nar valley enabled disciplined brothers to chant eight nonstop daily Latin services, praying eternally for the souls of Warenne parents, heirs, and King William.</p><p>Furthermore, Castle Acre’s physical layout embodied continental Cluniac monastic reform and wider community service. Directly obeying the Abbot of Cluny rather than local lords, its square cloister garth, chapter house, dormitory, and refectory enforced strict Benedictine order, silence, and hygiene—supported by an advanced River Nar water channel flushing the two-storey stone reredorter and stocking Lenten fishponds. Meanwhile, its northern gatehouse and herbal infirmary fed local poor travellers and cared for the sick.</p><p>Overall, while Warenne wealth and feudal lordship paid for Barnack stonework and placed the priory right beneath their Norfolk castle’s shadow, sincere fear of purgatory and Cluniac reform remained inseparable from its creation. Norman barons spent fortunes displaying status precisely because they believed disciplined French monks singing Cluny’s prayers would save their souls.</p>",
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4/16 Basic",
+                "score": "4 / 16 marks",
+                "level": "Level 1 (Simple Description / Tour-Guide)",
+                "badge": "Grade 2–3",
+                "text": "<p>Castle Acre Priory was founded in Norfolk around 1089 by Baron William de Warenne II as a Cluniac monastery linked to Lewes Priory, half a mile away from his family castle beside the Peddars Way. It was built in the sheltered River Nar valley with a fancy Barnack limestone West Front covered in rounded blind arches and zigzag carvings, plus a comfortable Prior’s Lodging with stone fireplaces.</p><p>Behind the church was a square cloister, chapter house, dining refectory, a river water channel flushing the two-storey stone reredorter latrines, and a gatehouse where monks gave daily charity to poor villagers. These grand stone buildings showed Norfolk people how rich and powerful the Norman Warenne lords were.</p>",
+                "verdict": "Level 1 describes simple features of the site without linking them clearly to wider Norman control, conquest, architecture, or monasticism."
               },
-              {
-                "letter": "S2",
-                "name": "Rival Factor 1 + Site Evidence",
-                "prompt": "Analyse a second key factor revealed by the site’s physical layout, events, or patronage."
+              "tier_10m": {
+                "title": "10/16 Developing",
+                "score": "10 / 16 marks",
+                "level": "Level 2–3 (Structured Site Explanation)",
+                "badge": "Grade 5–6",
+                "text": "<p>Studying Castle Acre Priory supports the statement strongly because the Warenne family used its buildings and wealth to broadcast their noble power in Norfolk. William de Warenne II endowed the priory around 1089 just half a mile west of his massive earth-and-stone fortress beside the Peddars Way. Importing costly cream Barnack limestone via Fenland waterways, builders carved a dazzling Romanesque West Front with tiers of blind arches and chevrons, while the heated Prior’s Lodging with private fireplaces and reception hall allowed the prior to act as a rich lord welcoming travelling nobles and bishops.</p><p>However, genuine religious devotion and continental monastic reform were just as important in driving its creation. Following his parents William I de Warenne and Gundrada’s visit to Cluny Abbey in Burgundy and their 1077 foundation of Lewes Priory, William II founded Castle Acre as a Cluniac daughter house so monks would chant nonstop Latin services praying eternally for family and royal souls. Moving the monks out of the cramped castle bailey into the sheltered River Nar valley also allowed a full Benedictine cloister, chapter house, piped stone reredorter latrines, fishponds, and a northern gatehouse offering daily charity to local villagers.</p><p>In conclusion, although Barnack stone carvings and proximity to the castle clearly displayed Warenne feudal wealth, sincere religious anxiety over salvation and Cluniac monastic reform played an equally vital role in founding Castle Acre Priory.</p>",
+                "verdict": "Level 3 connects site evidence directly to at least two historical factors with solid Norman detail, needing deeper comparative judgement for Level 4."
               },
-              {
-                "letter": "S3",
-                "name": "Rival Factor 2 + Wider Context",
-                "prompt": "Examine a third factor linking physical evidence directly to wider politics, religion, or culture."
-              },
-              {
-                "letter": "V",
-                "name": "Substantiated Verdict (0 SPaG)",
-                "prompt": "Reach a balanced judgement growing directly out of your site-integrated points (target 290–370 words)."
+              "tier_16m": {
+                "title": "16/16 Grade 9 ★",
+                "score": "16 / 16 marks",
+                "level": "Level 4 (Sustained Comparative Evaluation)",
+                "badge": "AQA 2B Benchmark",
+                "text": "<p>A study of Castle Acre Priory in Norfolk clearly confirms that projecting Norman aristocratic wealth and feudal lordship deeply shaped its location and splendour. Founded around 1089 by William de Warenne II on family manors near the ancient Peddars Way, the monastery stood just half a mile west of the Warennes’ massive earth-and-stone fortress, pairing baronial sword and prayer across one village. No expense was spared displaying noble power: costly cream Barnack limestone hauled along Fenland waterways framed an ornate West Front packed with Romanesque blind arches and chevron carvings. Right beside the church, the Prior’s Lodging offered heated private chambers, stone fireplaces, and a reception hall where the prior entertained travelling Warenne patrons and bishops in high feudal style.</p><p>Yet treating Castle Acre merely as noble vanity ignores the deep medieval religious anxiety driving its foundation. Inspired after visiting Cluny Abbey in Burgundy with his wife Gundrada before founding Lewes Priory in 1077, William de Warenne I and his son endowed Castle Acre as a Cluniac daughter house specifically to buy spiritual salvation after conquest bloodshed. Moving monks out of the cramped castle bailey into the peaceful River Nar valley enabled disciplined brothers to chant eight nonstop daily Latin services, praying eternally for the souls of Warenne parents, heirs, and King William.</p><p>Furthermore, Castle Acre’s physical layout embodied continental Cluniac monastic reform and wider community service. Directly obeying the Abbot of Cluny rather than local lords, its square cloister garth, chapter house, dormitory, and refectory enforced strict Benedictine order, silence, and hygiene—supported by an advanced River Nar water channel flushing the two-storey stone reredorter and stocking Lenten fishponds. Meanwhile, its northern gatehouse and herbal infirmary fed local poor travellers and cared for the sick.</p><p>Overall, while Warenne wealth and feudal lordship paid for Barnack stonework and placed the priory right beneath their Norfolk castle’s shadow, sincere fear of purgatory and Cluniac reform remained inseparable from its creation. Norman barons spent fortunes displaying status precisely because they believed disciplined French monks singing Cluny’s prayers would save their souls.</p>",
+                "verdict": "Level 4 sustained evaluation weighing the stated factor against two rivals using precise physical site evidence—zero tour-guide padding and zero provenance (0 SPaG)."
               }
-            ],
-            "sentence_starters": [
-              "Physical features at the site strongly support the statement because...",
-              "However, other aspects of the site’s design and history reveal that... was equally important because...",
-              "Overall, while the named factor shaped..., the site as a whole demonstrates that..."
-            ],
-            "connectives_label": "Site-Analysis Connectives",
-            "connectives_bank": [
-              "Reflected physically by",
-              "Beyond this single purpose",
-              "Combined with wider context",
-              "Overall"
-            ],
-            "vocab_bank": [
-              "Historic environment",
-              "Paper 2B Question 4",
-              "Battle of Hastings (2027)",
-              "The White Tower (2028)",
-              "Castle Acre Priory (2029)",
-              "Bishop Gundulf",
-              "Caen limestone",
-              "Tour-guide trap"
-            ]
-          }
-        },
-        {
-          "id": "aqa_norman_england_l13_q3",
-          "type": "aqa_historic_env_16",
-          "typeLabel": "AQA Paper 2B • Q4 2029 Historic Environment (16 Marks)",
-          "marks": 16,
-          "spag": 0,
-          "question": "2029 Historic Environment (Q4): \"The main reason for founding and building Castle Acre Priory was to show the wealth and feudal status of the Norman aristocracy.\" How far does a study of Castle Acre Priory support this statement? [16 marks]",
-          "prompt": "Test the stated factor using precise physical site evidence first, weigh two alternative causes/functions, and reach a sustained comparative judgement. Never write source provenance—and avoid the tour-guide trap!",
-          "examiner_tip": "Link EVERY physical detail (ridge slope, river bend, 4.6m Caen wall, Barnack West Front, reredorter) directly to Norman conquest, feudal control, royal majesty, or Cluniac faith.",
-          "inWorkbook": false,
-          "model": "<p>A study of Castle Acre Priory in Norfolk clearly confirms that projecting Norman aristocratic wealth and feudal lordship deeply shaped its location and splendour. Founded around 1089 by William de Warenne II on family manors near the ancient Peddars Way, the monastery stood just half a mile west of the Warennes’ massive earth-and-stone fortress, pairing baronial sword and prayer across one village. No expense was spared displaying noble power: costly cream Barnack limestone hauled along Fenland waterways framed an ornate West Front packed with Romanesque blind arches and chevron carvings. Right beside the church, the Prior’s Lodging offered heated private chambers, stone fireplaces, and a reception hall where the prior entertained travelling Warenne patrons and bishops in high feudal style.</p><p>Yet treating Castle Acre merely as noble vanity ignores the deep medieval religious anxiety driving its foundation. Inspired after visiting Cluny Abbey in Burgundy with his wife Gundrada before founding Lewes Priory in 1077, William de Warenne I and his son endowed Castle Acre as a Cluniac daughter house specifically to buy spiritual salvation after conquest bloodshed. Moving monks out of the cramped castle bailey into the peaceful River Nar valley enabled disciplined brothers to chant eight nonstop daily Latin services, praying eternally for the souls of Warenne parents, heirs, and King William.</p><p>Furthermore, Castle Acre’s physical layout embodied continental Cluniac monastic reform and wider community service. Directly obeying the Abbot of Cluny rather than local lords, its square cloister garth, chapter house, dormitory, and refectory enforced strict Benedictine order, silence, and hygiene—supported by an advanced River Nar water channel flushing the two-storey stone reredorter and stocking Lenten fishponds. Meanwhile, its northern gatehouse and herbal infirmary fed local poor travellers and cared for the sick.</p><p>Overall, while Warenne wealth and feudal lordship paid for Barnack stonework and placed the priory right beneath their Norfolk castle’s shadow, sincere fear of purgatory and Cluniac reform remained inseparable from its creation. Norman barons spent fortunes displaying status precisely because they believed disciplined French monks singing Cluny’s prayers would save their souls.</p>",
-          "model_tiers": {
-            "tier_4m": {
-              "title": "4/16 Basic",
-              "score": "4 / 16 marks",
-              "level": "Level 1 (Simple Description / Tour-Guide)",
-              "badge": "Grade 2–3",
-              "text": "<p>Castle Acre Priory was founded in Norfolk around 1089 by Baron William de Warenne II as a Cluniac monastery linked to Lewes Priory, half a mile away from his family castle beside the Peddars Way. It was built in the sheltered River Nar valley with a fancy Barnack limestone West Front covered in rounded blind arches and zigzag carvings, plus a comfortable Prior’s Lodging with stone fireplaces.</p><p>Behind the church was a square cloister, chapter house, dining refectory, a river water channel flushing the two-storey stone reredorter latrines, and a gatehouse where monks gave daily charity to poor villagers. These grand stone buildings showed Norfolk people how rich and powerful the Norman Warenne lords were.</p>",
-              "verdict": "Level 1 describes simple features of the site without linking them clearly to wider Norman control, conquest, architecture, or monasticism."
             },
-            "tier_10m": {
-              "title": "10/16 Developing",
-              "score": "10 / 16 marks",
-              "level": "Level 2–3 (Structured Site Explanation)",
-              "badge": "Grade 5–6",
-              "text": "<p>Studying Castle Acre Priory supports the statement strongly because the Warenne family used its buildings and wealth to broadcast their noble power in Norfolk. William de Warenne II endowed the priory around 1089 just half a mile west of his massive earth-and-stone fortress beside the Peddars Way. Importing costly cream Barnack limestone via Fenland waterways, builders carved a dazzling Romanesque West Front with tiers of blind arches and chevrons, while the heated Prior’s Lodging with private fireplaces and reception hall allowed the prior to act as a rich lord welcoming travelling nobles and bishops.</p><p>However, genuine religious devotion and continental monastic reform were just as important in driving its creation. Following his parents William I de Warenne and Gundrada’s visit to Cluny Abbey in Burgundy and their 1077 foundation of Lewes Priory, William II founded Castle Acre as a Cluniac daughter house so monks would chant nonstop Latin services praying eternally for family and royal souls. Moving the monks out of the cramped castle bailey into the sheltered River Nar valley also allowed a full Benedictine cloister, chapter house, piped stone reredorter latrines, fishponds, and a northern gatehouse offering daily charity to local villagers.</p><p>In conclusion, although Barnack stone carvings and proximity to the castle clearly displayed Warenne feudal wealth, sincere religious anxiety over salvation and Cluniac monastic reform played an equally vital role in founding Castle Acre Priory.</p>",
-              "verdict": "Level 3 connects site evidence directly to at least two historical factors with solid Norman detail, needing deeper comparative judgement for Level 4."
-            },
-            "tier_16m": {
-              "title": "16/16 Grade 9 ★",
-              "score": "16 / 16 marks",
-              "level": "Level 4 (Sustained Comparative Evaluation)",
-              "badge": "AQA 2B Benchmark",
-              "text": "<p>A study of Castle Acre Priory in Norfolk clearly confirms that projecting Norman aristocratic wealth and feudal lordship deeply shaped its location and splendour. Founded around 1089 by William de Warenne II on family manors near the ancient Peddars Way, the monastery stood just half a mile west of the Warennes’ massive earth-and-stone fortress, pairing baronial sword and prayer across one village. No expense was spared displaying noble power: costly cream Barnack limestone hauled along Fenland waterways framed an ornate West Front packed with Romanesque blind arches and chevron carvings. Right beside the church, the Prior’s Lodging offered heated private chambers, stone fireplaces, and a reception hall where the prior entertained travelling Warenne patrons and bishops in high feudal style.</p><p>Yet treating Castle Acre merely as noble vanity ignores the deep medieval religious anxiety driving its foundation. Inspired after visiting Cluny Abbey in Burgundy with his wife Gundrada before founding Lewes Priory in 1077, William de Warenne I and his son endowed Castle Acre as a Cluniac daughter house specifically to buy spiritual salvation after conquest bloodshed. Moving monks out of the cramped castle bailey into the peaceful River Nar valley enabled disciplined brothers to chant eight nonstop daily Latin services, praying eternally for the souls of Warenne parents, heirs, and King William.</p><p>Furthermore, Castle Acre’s physical layout embodied continental Cluniac monastic reform and wider community service. Directly obeying the Abbot of Cluny rather than local lords, its square cloister garth, chapter house, dormitory, and refectory enforced strict Benedictine order, silence, and hygiene—supported by an advanced River Nar water channel flushing the two-storey stone reredorter and stocking Lenten fishponds. Meanwhile, its northern gatehouse and herbal infirmary fed local poor travellers and cared for the sick.</p><p>Overall, while Warenne wealth and feudal lordship paid for Barnack stonework and placed the priory right beneath their Norfolk castle’s shadow, sincere fear of purgatory and Cluniac reform remained inseparable from its creation. Norman barons spent fortunes displaying status precisely because they believed disciplined French monks singing Cluny’s prayers would save their souls.</p>",
-              "verdict": "Level 4 sustained evaluation weighing the stated factor against two rivals using precise physical site evidence—zero tour-guide padding and zero provenance (0 SPaG)."
+            "mark_scheme": "Level 1 (1–4m): Simple assertions / descriptive tour. Level 2 (5–8m): Basic explanation linking one site aspect. Level 3 (9–12m): Structured multi-factor analysis with named site features. Level 4 (13–16m): Sustained comparative evaluation weighing site evidence against wider Norman context (0 SPaG).",
+            "workbook_badge": "2029 Prescribed Site • 8p Pack Available",
+            "scaffolding": {
+              "acronym": "Site Features + Named Factor + 2 Rival Factors + Verdict (0 SPaG) • 24 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "S1",
+                  "name": "Named Factor + Site Evidence",
+                  "prompt": "Test the named factor directly against specific physical features of the site (design, location, function, or people)."
+                },
+                {
+                  "letter": "S2",
+                  "name": "Rival Factor 1 + Site Evidence",
+                  "prompt": "Analyse a second key factor revealed by the site’s physical layout, events, or patronage."
+                },
+                {
+                  "letter": "S3",
+                  "name": "Rival Factor 2 + Wider Context",
+                  "prompt": "Examine a third factor linking physical evidence directly to wider politics, religion, or culture."
+                },
+                {
+                  "letter": "V",
+                  "name": "Substantiated Verdict (0 SPaG)",
+                  "prompt": "Reach a balanced judgement growing directly out of your site-integrated points (target 290–370 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Physical features at the site strongly support the statement because...",
+                "However, other aspects of the site’s design and history reveal that... was equally important because...",
+                "Overall, while the named factor shaped..., the site as a whole demonstrates that..."
+              ],
+              "connectives_label": "Site-Analysis Connectives",
+              "connectives_bank": [
+                "Reflected physically by",
+                "Beyond this single purpose",
+                "Combined with wider context",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Historic environment",
+                "Paper 2B Question 4",
+                "Battle of Hastings (2027)",
+                "The White Tower (2028)",
+                "Castle Acre Priory (2029)",
+                "Bishop Gundulf",
+                "Caen limestone",
+                "Tour-guide trap"
+              ]
             }
-          },
-          "mark_scheme": "Level 1 (1–4m): Simple assertions / descriptive tour. Level 2 (5–8m): Basic explanation linking one site aspect. Level 3 (9–12m): Structured multi-factor analysis with named site features. Level 4 (13–16m): Sustained comparative evaluation weighing site evidence against wider Norman context (0 SPaG).",
-          "workbook_badge": "2029 Prescribed Site • 8p Pack Available",
-          "scaffolding": {
-            "acronym": "Site Features + Named Factor + 2 Rival Factors + Verdict (0 SPaG) • 24 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "S1",
-                "name": "Named Factor + Site Evidence",
-                "prompt": "Test the named factor directly against specific physical features of the site (design, location, function, or people)."
-              },
-              {
-                "letter": "S2",
-                "name": "Rival Factor 1 + Site Evidence",
-                "prompt": "Analyse a second key factor revealed by the site’s physical layout, events, or patronage."
-              },
-              {
-                "letter": "S3",
-                "name": "Rival Factor 2 + Wider Context",
-                "prompt": "Examine a third factor linking physical evidence directly to wider politics, religion, or culture."
-              },
-              {
-                "letter": "V",
-                "name": "Substantiated Verdict (0 SPaG)",
-                "prompt": "Reach a balanced judgement growing directly out of your site-integrated points (target 290–370 words)."
-              }
-            ],
-            "sentence_starters": [
-              "Physical features at the site strongly support the statement because...",
-              "However, other aspects of the site’s design and history reveal that... was equally important because...",
-              "Overall, while the named factor shaped..., the site as a whole demonstrates that..."
-            ],
-            "connectives_label": "Site-Analysis Connectives",
-            "connectives_bank": [
-              "Reflected physically by",
-              "Beyond this single purpose",
-              "Combined with wider context",
-              "Overall"
-            ],
-            "vocab_bank": [
-              "Historic environment",
-              "Paper 2B Question 4",
-              "Battle of Hastings (2027)",
-              "The White Tower (2028)",
-              "Castle Acre Priory (2029)",
-              "Bishop Gundulf",
-              "Caen limestone",
-              "Tour-guide trap"
-            ]
           }
-        }
-      ],
+        ]
+      },
       "teacher_notes": {
         "primer": "Master AQA Paper 2B Question 4 (16 marks, 0 SPaG) by analysing location, layout, architectural/terrain features, functions, and key people across the 2027 Battle of Hastings, 2028 White Tower, and 2029 Castle Acre Priory. Spec Anchor (KT 4.1): 4.1 Location, physical layout, architectural/terrain features, and functions of the specified site (2027 Battle of Hastings; 2028 The White Tower; 2029 Castle Acre Priory); key people connected with the site and how its physical features reflect Norman conquest, feudal control, architecture, or monasticism; using site-specific physical evidence to evaluate 16-mark Paper 2B Question 4 historical statements.",
         "misconceptions": [

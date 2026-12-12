@@ -10343,7 +10343,7 @@ const crimePunishmentData = {
                   "sub": "New South Wales & VDL"
                 },
                 {
-                  "title": "160k+ Shipped",
+                  "title": "First Fleet 1787",
                   "sub": "Replaced US colonies"
                 }
               ]
@@ -27424,7 +27424,7 @@ const crimePunishmentData = {
               "statText": "~575",
               "gaugeLabel": "OFFICERS",
               "ringColor": "#0284c7",
-              "fromTitle": "76,000+ INHABITANTS",
+              "fromTitle": "176,000 INHABITANTS",
               "fromSub": "1 constable per ~300 residents",
               "toTitle": "LEMAN ST FIXED BEATS",
               "toSub": "Whistle, truncheon & lantern"

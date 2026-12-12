@@ -104,8 +104,19 @@ const lessonsEnriched = ALL_LESSONS_RAW.map((lesson, idx) => {
   const numPad = String(idx + 1).padStart(2, '0');
   const rawVss = lesson.visual_story_sheet || {};
   const truncVss = (s, max) => {
-    const c = stripHtml(s).replace(/["“”']/g, '');
-    return c.length <= max ? c : `${c.slice(0, max - 1).trim()}…`;
+    const c = stripHtml(s)
+      .replace(/["“”']/g, '')
+      .replace(/\s+/g, ' ')
+      .trim();
+    if (c.length <= max) return c;
+    let cut = c.slice(0, max + 1);
+    const sp = cut.lastIndexOf(' ');
+    cut = sp >= 4 ? cut.slice(0, sp) : cut.slice(0, max);
+    cut = cut.replace(/[\s,;:–—·•&+-]+$/, '');
+    while (/\b(?:a|an|and|the|of|to|in|on|at|by|for|with|or|as|into|from)$/i.test(cut) && cut.includes(' ')) {
+      cut = cut.replace(/\s+\S+$/, '').replace(/[\s,;:–—·•&+-]+$/, '');
+    }
+    return cut || c.slice(0, max).trim();
   };
   const baseCards = (rawVss.cards || []).slice(0, 5).map((card, cIdx) => {
     const wb = enrichedWorkbookStages[cIdx] || {};
@@ -118,9 +129,9 @@ const lessonsEnriched = ALL_LESSONS_RAW.map((lesson, idx) => {
           type: 'flow',
           kicker: `${String(lesson.prefix || 'AQA 8145').toUpperCase()} • ${String(card.heading || '').toUpperCase().slice(0, 26)}`,
           steps: [
-            { label: truncVss(card.heading, 14), sub1: truncVss(wb.date || card.date, 18), sub2: truncVss(triggerClean[0] || '', 18) },
-            { label: 'Key Trigger', sub1: truncVss(wb.actor || '', 18), sub2: truncVss(card.stat || '', 18) },
-            { label: 'Shift / Impact', sub1: truncVss(wb.connective || 'Next phase', 18), sub2: truncVss(wb.spec_focus || '', 18) },
+            { label: truncVss(card.heading, 17), sub1: truncVss(wb.date || card.date, 18), sub2: truncVss(triggerClean[0] || '', 20) },
+            { label: 'Key Trigger', sub1: truncVss(wb.actor || '', 20), sub2: truncVss(card.stat || '', 20) },
+            { label: 'Shift / Impact', sub1: truncVss(wb.connective || 'Next phase', 20), sub2: truncVss(wb.spec_focus || '', 20) },
           ],
         },
       };
@@ -134,12 +145,12 @@ const lessonsEnriched = ALL_LESSONS_RAW.map((lesson, idx) => {
           leftHeader: '▲ CHALLENGERS / REFORM',
           rightHeader: '✗ CROWN / STATE RESPONSE',
           leftItems: [
-            { title: truncVss(wb.actor || card.heading, 20), sub: truncVss(card.stat || wb.date, 24) },
-            { title: 'Core Demand', sub: truncVss(triggerClean[0] || wb.spec_focus || '', 24) },
+            { title: truncVss(wb.actor || card.heading, 24), sub: truncVss(card.stat || wb.date, 28) },
+            { title: 'Core Demand', sub: truncVss(triggerClean[0] || wb.spec_focus || '', 28) },
           ],
           rightItems: [
-            { title: 'Immediate Action', sub: truncVss(triggerClean[1] || card.date || '', 24) },
-            { title: 'Wider Constraint', sub: truncVss(wb.connective || 'Short-term clash', 24) },
+            { title: 'Immediate Action', sub: truncVss(triggerClean[1] || card.date || '', 28) },
+            { title: 'Wider Constraint', sub: truncVss(wb.connective || 'Short-term clash', 28) },
           ],
         },
       };
@@ -202,7 +213,12 @@ const lessonsEnriched = ALL_LESSONS_RAW.map((lesson, idx) => {
       stages: spineStages,
     },
     sources: normalizedSources,
-    exam_practice: normalizedExamPractice,
+    exam_practice: {
+      title: 'AQA GCSE (9–1) Paper 2A (8145/2A/B) Exam Practice',
+      tariff: normalizedExamPractice.map((q) => q.tariff || (q.marks ? `${q.marks}m` : '')).filter(Boolean).join(' + '),
+      paper_code: '8145/2A/B',
+      questions: normalizedExamPractice,
+    },
     visual_story_sheet: normalizedVss,
   };
 });

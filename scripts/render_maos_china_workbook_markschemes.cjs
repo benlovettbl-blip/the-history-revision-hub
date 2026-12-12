@@ -130,7 +130,7 @@ function renderEnquiryLessonMarkScheme(cfg, lessonData, ktNum, idxInKt) {
   const p1 = 4 + idxInKt * 3;
   const p2 = p1 + 1;
   const p3 = p1 + 2;
-  const epArr = Array.isArray(lessonData.exam_practice) ? lessonData.exam_practice : [];
+  const epArr = Array.isArray(lessonData.exam_practice) ? lessonData.exam_practice : lessonData.exam_practice?.questions || [];
   const q1 = epArr.find((q) => parseInt(q.marks, 10) === 4) || epArr[0] || {};
   const q2 = epArr.find((q) => parseInt(q.marks, 10) === 12) || epArr[1] || {};
   const q1Model = (q1.model_tiers && q1.model_tiers.tier_4m && q1.model_tiers.tier_4m.text) || q1.model || '';

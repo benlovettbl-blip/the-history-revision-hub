@@ -9451,7 +9451,7 @@
             },
             {
               "term": "35%",
-              "clue": "Engineers in Syria, Lebanon, and Jordan began constructing vast channels and canals to divert the River Jordan headwaters—the primary northern tributaries of the Jordan River—away from the Sea of Galilee into the Yarmouk River in Jordan, cutting Israel’s water intake by 35%."
+              "clue": "The projected share of Israel's Jordan River water intake that the Arab Headwaters Diversion Plan aimed to cut off."
             }
           ],
           "model_sentence": "Arab states attempted the <strong>Headwaters Diversion Plan</strong> to divert the vital <strong>River Jordan headwaters</strong>, aiming to deprive Israel of roughly <strong>35%</strong> of its freshwater inflow.",
@@ -12587,7 +12587,7 @@
           ],
           "answer": "Between 300,000 and 350,000",
           "a": "Between 300,000 and 350,000",
-          "explanation": "Between 300,000 and 350,000 Palestinians fled into Jordan in 1967."
+          "explanation": "Between 300,000 and 350,000 Palestinians fled into Jordan in 1967, while roughly one million Palestinians across the West Bank and Gaza Strip came under Israeli military rule."
         },
         {
           "stage": 3,
@@ -13482,7 +13482,7 @@
             "stage": 1,
             "question": "Approximately how many Palestinian Arabs were newly displaced across the River Jordan after the 1967 war?",
             "answer": "Between 300,000 and 350,000",
-            "explanation": "Between 300,000 and 350,000 Palestinians fled into Jordan in 1967."
+            "explanation": "Between 300,000 and 350,000 Palestinians fled into Jordan in 1967, while roughly one million Palestinians across the West Bank and Gaza Strip came under Israeli military rule."
           },
           {
             "stage": 1,

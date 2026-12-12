@@ -788,7 +788,7 @@ function renderEnquiryVerso(era, lessonIdx, localIdx, pageNum) {
 function renderEnquiryRecto(era, lessonIdx, localIdx, pageNum) {
   const lesson = UNIT_DATA.lessons[lessonIdx];
   const desired = era.rectoPick[localIdx] || 'q1';
-  const epList = lesson.exam_practice || [];
+  const epList = Array.isArray(lesson.exam_practice) ? lesson.exam_practice : lesson.exam_practice?.questions || [];
   let qObj =
     epList.find((q) => (desired === 'q1' ? /^Q1\./i.test(q.question) : desired === 'q2' ? /^Q2\./i.test(q.question) : /^Q3\./i.test(q.question))) ||
     epList[0];

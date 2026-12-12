@@ -435,18 +435,6 @@ export default {
         "title": "Feudal Pyramid & Dual-Obligation Flow Matrix",
         "subtitle": "Connect each rank in the hierarchy to the land held and service owed."
       },
-      "tasks": [
-        {
-          "type": "workbook_verso",
-          "title": "Verso: 5-Stage Chronological Spine",
-          "desc": "Trace Stages 1–5 causal turning points using paragraph evidence ([1.1]–[5.2])."
-        },
-        {
-          "type": "workbook_recto",
-          "title": "Recto: Feudal Hierarchy Flow Matrix & Paper 2B Q4(a) Two Features Drill",
-          "desc": "Apply historical thinking and complete 4m Features (Q4a) (4m + 12m)."
-        }
-      ],
       "narrative_blocks": [
         {
           "stage": 1,
@@ -1731,18 +1719,6 @@ export default {
         "title": "1189 vs 1199: Richard I & John’s Routes to the Throne",
         "subtitle": "Weigh each king’s claim, securing of power, and chivalric vs suspicious character."
       },
-      "tasks": [
-        {
-          "type": "workbook_verso",
-          "title": "Verso: 5-Stage Chronological Spine",
-          "desc": "Trace Stages 1–5 causal turning points using paragraph evidence ([1.1]–[5.2])."
-        },
-        {
-          "type": "workbook_recto",
-          "title": "Recto: 1189 vs 1199 Succession Weigh-Scale & Paper 2B Q4(b) Explain Why Essay",
-          "desc": "Apply historical thinking and complete 12m Explain Why (Q4b) (4m + 12m)."
-        }
-      ],
       "narrative_blocks": [
         {
           "stage": 1,
@@ -3057,18 +3033,6 @@ export default {
         "title": "The Angevin Exchequer & Royal Revenue Ledger",
         "subtitle": "Audit each Crown income stream, who collected it, and why barons hated its abuse."
       },
-      "tasks": [
-        {
-          "type": "workbook_verso",
-          "title": "Verso: 5-Stage Chronological Spine",
-          "desc": "Trace Stages 1–5 causal turning points using paragraph evidence ([1.1]–[5.2])."
-        },
-        {
-          "type": "workbook_recto",
-          "title": "Recto: Exchequer Revenue Ledger & Paper 2B Q4(a) + Q4(b) Finance Drills",
-          "desc": "Apply historical thinking and complete 4m Features + 12m Explain Why (4m + 12m)."
-        }
-      ],
       "narrative_blocks": [
         {
           "stage": 1,
@@ -4381,18 +4345,6 @@ export default {
         "title": "Tri-Sector English Society & 1189–90 York Pogrom Chain",
         "subtitle": "Contrast open-field villages with chartered towns and trace how debt + antisemitism triggered 1190 violence."
       },
-      "tasks": [
-        {
-          "type": "workbook_verso",
-          "title": "Verso: 5-Stage Chronological Spine",
-          "desc": "Trace Stages 1–5 causal turning points using paragraph evidence ([1.1]–[5.2])."
-        },
-        {
-          "type": "workbook_recto",
-          "title": "Recto: Tri-Sector Society Triangle, York 1190 Causal Chain & Paper 2B Q4(b)",
-          "desc": "Apply historical thinking and complete 12m Explain Why (Q4b) (4m + 12m)."
-        }
-      ],
       "narrative_blocks": [
         {
           "stage": 1,
@@ -5873,18 +5825,6 @@ export default {
         "title": "Why Did England Take the Cross? Crusade Concept & Motive Wheel",
         "subtitle": "Link spiritual forgiveness, chivalric pride, debt relief, and community loyalty across ranks."
       },
-      "tasks": [
-        {
-          "type": "workbook_verso",
-          "title": "Verso: 5-Stage Chronological Spine",
-          "desc": "Trace Stages 1–5 causal turning points using paragraph evidence ([1.1]–[5.2])."
-        },
-        {
-          "type": "workbook_recto",
-          "title": "Recto: Crusade Motive Wheel & Paper 2B Q4(a) Features of England’s Crusading Army",
-          "desc": "Apply historical thinking and complete 4m Features (Q4a) (4m + 12m)."
-        }
-      ],
       "narrative_blocks": [
         {
           "stage": 1,
@@ -7224,18 +7164,6 @@ export default {
         "title": "Outremer Stalemate Matrix: Triumphs at Acre & Arsuf vs Uncaptured Jerusalem",
         "subtitle": "Weigh Richard’s tactical genius against water supply lines, coalition splits, and Saladin’s strategy."
       },
-      "tasks": [
-        {
-          "type": "workbook_verso",
-          "title": "Verso: 5-Stage Chronological Spine",
-          "desc": "Trace Stages 1–5 causal turning points using paragraph evidence ([1.1]–[5.2])."
-        },
-        {
-          "type": "workbook_recto",
-          "title": "Recto: Outremer Decision Matrix & Paper 2B Q4(c) Essay (Why Jerusalem Was Not Retaken)",
-          "desc": "Apply historical thinking and complete 16m How Far Agree (Q4c) (4m + 16m)."
-        }
-      ],
       "narrative_blocks": [
         {
           "stage": 1,
@@ -8543,18 +8471,6 @@ export default {
         "title": "The 150,000-Mark Imperial Ransom Ledger & England’s Burden",
         "subtitle": "Track who paid the ransom across church chalices, Cistercian wool, 25% revenues, and Jewish tallages."
       },
-      "tasks": [
-        {
-          "type": "workbook_verso",
-          "title": "Verso: 5-Stage Chronological Spine",
-          "desc": "Trace Stages 1–5 causal turning points using paragraph evidence ([1.1]–[5.2])."
-        },
-        {
-          "type": "workbook_recto",
-          "title": "Recto: 150,000-Mark Ransom Ledger & Paper 2B Q4(b) Explain Why Essay",
-          "desc": "Apply historical thinking and complete 12m Explain Why (Q4b) (4m + 12m)."
-        }
-      ],
       "narrative_blocks": [
         {
           "stage": 1,
@@ -9904,18 +9820,6 @@ export default {
         "title": "Richard vs John: Continental Aims & Fortress Normandy Triptych (1194–1204)",
         "subtitle": "Compare competing royal aims, £12,000 defensive engineering, and why 1203–04 relief failed."
       },
-      "tasks": [
-        {
-          "type": "workbook_verso",
-          "title": "Verso: 5-Stage Chronological Spine",
-          "desc": "Trace Stages 1–5 causal turning points using paragraph evidence ([1.1]–[5.2])."
-        },
-        {
-          "type": "workbook_recto",
-          "title": "Recto: Normandy Fortress Triptych & Paper 2B Q4(c) Essay (Loss of Normandy 1204)",
-          "desc": "Apply historical thinking and complete 16m How Far Agree (Q4c) (4m + 16m)."
-        }
-      ],
       "narrative_blocks": [
         {
           "stage": 1,
@@ -11398,18 +11302,6 @@ export default {
         "title": "Papacy vs Crown Escalation Spiral (1205–1213)",
         "subtitle": "Track each clash between John and Innocent III from Canterbury’s vacancy to the 1213 Dover settlement."
       },
-      "tasks": [
-        {
-          "type": "workbook_verso",
-          "title": "Verso: 5-Stage Chronological Spine",
-          "desc": "Trace Stages 1–5 causal turning points using paragraph evidence ([1.1]–[5.2])."
-        },
-        {
-          "type": "workbook_recto",
-          "title": "Recto: Papacy Escalation Spiral & Paper 2B Q4(b) Explain Why John Reconciled with Rome",
-          "desc": "Apply historical thinking and complete 12m Explain Why (Q4b) (4m + 12m)."
-        }
-      ],
       "narrative_blocks": [
         {
           "stage": 1,
@@ -12721,18 +12613,6 @@ export default {
         "title": "The Baronial Pressure Cooker: Three Drivers of Revolt (1204–1215)",
         "subtitle": "Connect money extraction, arbitrary royal justice, and military failure at Bouvines."
       },
-      "tasks": [
-        {
-          "type": "workbook_verso",
-          "title": "Verso: 5-Stage Chronological Spine",
-          "desc": "Trace Stages 1–5 causal turning points using paragraph evidence ([1.1]–[5.2])."
-        },
-        {
-          "type": "workbook_recto",
-          "title": "Recto: Baronial Pressure Cooker Diagram & Paper 2B Q4(c) Essay (Causes of 1215 Revolt)",
-          "desc": "Apply historical thinking and complete 16m How Far Agree (Q4c) (4m + 16m)."
-        }
-      ],
       "narrative_blocks": [
         {
           "stage": 1,
@@ -14077,18 +13957,6 @@ export default {
         "title": "Magna Carta Clauses vs Civil War Breakdown (1215–1216)",
         "subtitle": "Link key Runnymede clauses directly to royal betrayal, Rochester’s siege, and French invasion."
       },
-      "tasks": [
-        {
-          "type": "workbook_verso",
-          "title": "Verso: 5-Stage Chronological Spine",
-          "desc": "Trace Stages 1–5 causal turning points using paragraph evidence ([1.1]–[5.2])."
-        },
-        {
-          "type": "workbook_recto",
-          "title": "Recto: Magna Carta Provisions Table & Paper 2B Q4(b) Explain Why Barons’ War Erupted",
-          "desc": "Apply historical thinking and complete 12m Explain Why (Q4b) (4m + 12m)."
-        }
-      ],
       "narrative_blocks": [
         {
           "stage": 1,
@@ -15401,18 +15269,6 @@ export default {
         "title": "The October–November 1216 Turning Point: From Collapse to Regency Recovery",
         "subtitle": "Contrast England’s fractured state under John against Marshal’s swift 1216 rescue steps."
       },
-      "tasks": [
-        {
-          "type": "workbook_verso",
-          "title": "Verso: 5-Stage Chronological Spine",
-          "desc": "Trace Stages 1–5 causal turning points using paragraph evidence ([1.1]–[5.2])."
-        },
-        {
-          "type": "workbook_recto",
-          "title": "Recto: 1216 Turnaround Bridge & Paper 2B Q4(c) Essay (Marshal & Defeat of Invasion)",
-          "desc": "Apply historical thinking and complete 16m How Far Agree (Q4c) (4m + 16m)."
-        }
-      ],
       "narrative_blocks": [
         {
           "stage": 1,

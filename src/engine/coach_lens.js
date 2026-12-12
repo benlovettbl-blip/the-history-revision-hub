@@ -153,7 +153,7 @@ export function findMatchingExamQuestion(meta) {
     includeExtraMocks: true,
   });
   const candidates = [...normEp.allQuestions];
-  if (Array.isArray(lesson.tasks)) {
+  if (Array.isArray(lesson.tasks) && !normEp.hasQuestions) {
     lesson.tasks.forEach((t) => {
       if (t && (t.question || t.prompt || t.text || t.stem || t.synthesis_prompt)) {
         candidates.push(t);

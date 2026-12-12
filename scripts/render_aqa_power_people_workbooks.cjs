@@ -649,12 +649,13 @@ function getSourceLetterForExam(examQ, lesson) {
 }
 
 function renderExamTaskBox(lesson, era) {
+  const epList = Array.isArray(lesson.exam_practice) ? lesson.exam_practice : lesson.exam_practice?.questions || [];
   const wbExam =
-    (lesson.exam_practice || []).find(
+    epList.find(
       (q) =>
         q.inWorkbook &&
         (q.type === 'aqa_utility_8' || q.type === 'aqa_significance_8' || q.type === 'aqa_compare_8'),
-    ) || (lesson.exam_practice || [])[0];
+    ) || epList[0];
 
   if (!wbExam) return '';
 
@@ -825,8 +826,9 @@ function renderPage12FactorMatrix(era) {
 function renderPages13To14Q4Spread(era) {
   const capstoneIdx = era.lessonIndices[3];
   const capstoneLesson = UNIT_DATA.lessons[capstoneIdx];
+  const capEpList = Array.isArray(capstoneLesson.exam_practice) ? capstoneLesson.exam_practice : capstoneLesson.exam_practice?.questions || [];
   const q4 =
-    (capstoneLesson.exam_practice || []).find(
+    capEpList.find(
       (q) => q.type === 'aqa_factors_16_spag' || q.type === 'aqa_factor_essay_16',
     ) || {
       question:

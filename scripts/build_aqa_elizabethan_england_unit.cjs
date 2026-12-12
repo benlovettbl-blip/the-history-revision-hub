@@ -487,7 +487,12 @@ function buildExamPracticeBlock(rawLesson, idx) {
           'Level 1 (1–4m): Basic general comments about the site. Level 2 (5–8m): Simple factual explanation linked to stated factor or alternatives. Level 3 (9–12m): Developed evaluation of stated factor plus one other factor using concrete physical details. Level 4 (13–16m): Complex, sustained comparative evaluation weighing how location, structure, people, and wider Elizabethan context interacted.',
       });
     });
-    return questions;
+    return {
+      title: 'AQA GCSE (9–1) Paper 2B (8145/2B/C) Exam Practice',
+      tariff: questions.map((q) => q.tariff || (q.marks ? `${q.marks}m` : '')).filter(Boolean).join(' + '),
+      paper_code: '8145/2B/C',
+      questions,
+    };
   }
 
   const lessonInWorkbook = lessonNum; // Permanent lessons 1..12 mapped cleanly
@@ -592,7 +597,12 @@ function buildExamPracticeBlock(rawLesson, idx) {
     });
   }
 
-  return questions;
+  return {
+    title: 'AQA GCSE (9–1) Paper 2B (8145/2B/C) Exam Practice',
+    tariff: questions.map((q) => q.tariff || (q.marks ? `${q.marks}m` : '')).filter(Boolean).join(' + '),
+    paper_code: '8145/2B/C',
+    questions,
+  };
 }
 
 function buildLesson(rawLesson, idx) {
@@ -1192,7 +1202,10 @@ function main() {
 
   const totalMcqs = lessons.reduce((acc, l) => acc + l.quiz.length, 0);
   const totalSources = lessons.reduce((acc, l) => acc + l.sources.length, 0);
-  const totalExamQs = lessons.reduce((acc, l) => acc + l.exam_practice.length, 0);
+  const totalExamQs = lessons.reduce(
+    (acc, l) => acc + (Array.isArray(l.exam_practice) ? l.exam_practice.length : (l.exam_practice?.questions?.length || 0)),
+    0,
+  );
   console.log(`✅ Built aqa_elizabethan_england unit successfully!`);
   console.log(`   Lessons: ${lessons.length} | Stages: ${lessons.length * 5} | MCQs: ${totalMcqs} | Sources: ${totalSources} | Exam Qs: ${totalExamQs}`);
   console.log(`   Key Individuals: ${KEY_INDIVIDUALS.length} | Rights Sidecar Records: ${rightsObj.total_sources}`);

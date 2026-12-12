@@ -16015,17 +16015,17 @@ export default {
             "date": "1979–1989",
             "img": "/images/gcse_cold_war/soviet_withdrawal_afghanistan_1989.jpg",
             "mode": "caviglioli_svg",
-            "stat": "15,000 Soviet Dead • Ruinous War Cost",
+            "stat": "10-Year Afghan War • Ruinous Cost",
             "html": "Trapped in guerrilla war against US-backed <strong>Mujahideen</strong> and falling behind in <strong>computer technology</strong>, the Soviet economy was exhausted by <strong>1985</strong>.",
             "spoken": "Bogged down in guerrilla war against American-armed Mujahideen and lagging behind in computer technology, the Soviet economy was exhausted by 1985.",
             "svgConfig": {
               "type": "gauge",
               "percent": 88,
-              "statText": "$8bn",
-              "gaugeLabel": "PER YEAR",
+              "statText": "10 YRS",
+              "gaugeLabel": "QUAGMIRE",
               "ringColor": "#dc2626",
               "fromTitle": "10-YEAR AFGHAN WAR",
-              "fromSub": "15,000 Soviet soldiers killed",
+              "fromSub": "Draining guerrilla conflict",
               "toTitle": "1985 SOVIET CRISIS",
               "toSub": "Drained economy & tech lag"
             }

@@ -40,7 +40,7 @@ function buildMarkSchemeHtml(era) {
       const versoPage = 4 + localIdx * 2;
       const rectoPage = versoPage + 1;
       const desired = era.rectoPick[localIdx] || 'q1';
-      const epList = l.exam_practice || [];
+      const epList = Array.isArray(l.exam_practice) ? l.exam_practice : l.exam_practice?.questions || [];
       const qObj =
         epList.find((q) =>
           desired === 'q1'
@@ -98,9 +98,9 @@ function buildMarkSchemeHtml(era) {
 
   // Pull Q4 WAGOLL from the corresponding lesson or mock exam bank
   const q4Lesson = UNIT_DATA.lessons[era.q4SourceLessonIdx];
-  const q4FromLesson = (q4Lesson.exam_practice || []).find((q) => /Q4\./i.test(q.question));
+  const q4FromLesson = (Array.isArray(q4Lesson.exam_practice) ? q4Lesson.exam_practice : q4Lesson.exam_practice?.questions || []).find((q) => /Q4\./i.test(q.question));
   const q3Lesson = UNIT_DATA.lessons[era.q3SourceLessonIdx];
-  const q3FromLesson = (q3Lesson.exam_practice || []).find((q) => /Q3\./i.test(q.question));
+  const q3FromLesson = (Array.isArray(q3Lesson.exam_practice) ? q3Lesson.exam_practice : q3Lesson.exam_practice?.questions || []).find((q) => /Q3\./i.test(q.question));
 
   const q4Wagoll = q4FromLesson
     ? q4FromLesson.model

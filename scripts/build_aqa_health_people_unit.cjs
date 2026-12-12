@@ -633,7 +633,12 @@ function buildExamPracticeBlock(rawLesson, idx) {
     });
   }
 
-  return questions;
+  return {
+    title: 'AQA GCSE (9–1) Paper 2A (8145/2A/A) Exam Practice',
+    tariff: questions.map((q) => q.tariff || (q.marks ? `${q.marks}m` : '')).filter(Boolean).join(' + '),
+    paper_code: '8145/2A/A',
+    questions,
+  };
 }
 
 const KT_NAMES = {
@@ -1189,7 +1194,10 @@ function main() {
 
   const totalMcqs = lessons.reduce((acc, l) => acc + l.quiz.length, 0);
   const totalSources = lessons.reduce((acc, l) => acc + l.sources.length, 0);
-  const totalExamQs = lessons.reduce((acc, l) => acc + l.exam_practice.length, 0);
+  const totalExamQs = lessons.reduce(
+    (acc, l) => acc + (Array.isArray(l.exam_practice) ? l.exam_practice.length : (l.exam_practice?.questions?.length || 0)),
+    0,
+  );
   console.log(`✅ Built aqa_health_people unit successfully!`);
   console.log(`   Lessons: ${lessons.length} | Stages: ${lessons.length * 5} | MCQs: ${totalMcqs} | Sources: ${totalSources} | Exam Qs: ${totalExamQs}`);
   console.log(`   Key Individuals: ${KEY_INDIVIDUALS.length} | Rights Sidecar Records: ${rightsObj.total_sources}`);

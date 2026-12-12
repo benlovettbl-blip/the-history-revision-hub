@@ -3194,7 +3194,7 @@ export default {
               "leftItems": [
                 {
                   "title": "Security Buffer",
-                  "sub": "27m Soviet war dead"
+                  "sub": "Huge WWII war losses"
                 },
                 {
                   "title": "Loyal Regimes",

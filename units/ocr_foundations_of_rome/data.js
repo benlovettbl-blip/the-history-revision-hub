@@ -13556,7 +13556,7 @@ export default {
           "correct": 0,
           "answer": "Manius Valerius",
           "a": "Manius Valerius",
-          "explanation": "Trusting the Valerian family reputation, plebeians enlisted in ten legions under Dictator Manius Valerius."
+          "explanation": "Trusting the Valerian family reputation, roughly forty thousand plebeian soldiers enlisted in ten legions under Dictator Manius Valerius."
         },
         {
           "stage": 1,

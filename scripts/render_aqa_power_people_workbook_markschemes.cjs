@@ -149,12 +149,13 @@ function renderLessonAnswerPage(era, lessonIdx, localIdx) {
   const cw = (lesson.narrative_blocks || []).find((b) => b && b.concept_widget)?.concept_widget;
   const dtPrompt = cw?.discussion_prompt || cw?.hinge_question || '';
 
+  const epList = Array.isArray(lesson.exam_practice) ? lesson.exam_practice : lesson.exam_practice?.questions || [];
   const wbExam =
-    (lesson.exam_practice || []).find(
+    epList.find(
       (q) =>
         q.inWorkbook &&
         (q.type === 'aqa_utility_8' || q.type === 'aqa_significance_8' || q.type === 'aqa_compare_8'),
-    ) || (lesson.exam_practice || [])[0];
+    ) || epList[0];
 
   const tiers = wbExam?.model_tiers || {};
   const topTier = tiers.tier_8m || Object.values(tiers).slice(-1)[0] || {};
@@ -210,8 +211,9 @@ function renderLessonAnswerPage(era, lessonIdx, localIdx) {
 
 function renderPage6Q4AndRecallKey(era) {
   const capLesson = UNIT_DATA.lessons[era.lessonIndices[3]];
+  const capEpList = Array.isArray(capLesson.exam_practice) ? capLesson.exam_practice : capLesson.exam_practice?.questions || [];
   const q4 =
-    (capLesson.exam_practice || []).find(
+    capEpList.find(
       (q) => q.type === 'aqa_factors_16_spag' || q.type === 'aqa_factor_essay_16',
     ) || {};
   const q4Top = q4.model_tiers?.tier_16m || Object.values(q4.model_tiers || {}).slice(-1)[0] || {};

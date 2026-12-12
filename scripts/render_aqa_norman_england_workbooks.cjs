@@ -101,7 +101,7 @@ const LESSON_CONFIGS = UNIT_DATA.lessons.slice(0, 12).map((l, idx) => {
   const prefix = `Part ${partNum}.${subCode}`;
   const cleanTitle = l.title.replace(/^KT\s*\d+\.\d+:\s*/i, '');
   const pick = RECTO_PICK[idx];
-  const epList = l.exam_practice || [];
+  const epList = Array.isArray(l.exam_practice) ? l.exam_practice : l.exam_practice?.questions || [];
   const qObj =
     epList.find((q) =>
       pick === 'q1'

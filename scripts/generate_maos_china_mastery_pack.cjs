@@ -179,7 +179,7 @@ function buildKtHtmlBody(ktId, imgMap) {
   const sb = MAOS_CHINA_SECTION_B[ktId];
   const cov = COVER_DETAILS[ktId];
 
-  const epArr = Array.isArray(lessonData.exam_practice) ? lessonData.exam_practice : [];
+  const epArr = Array.isArray(lessonData.exam_practice) ? lessonData.exam_practice : lessonData.exam_practice?.questions || [];
   const q1Obj = epArr.find((q) => parseInt(q.marks, 10) === 4) || epArr[0] || {};
   const q2Obj = epArr.find((q) => parseInt(q.marks, 10) === 12) || epArr[1] || {};
   const q1Model = (q1Obj.model_tiers && q1Obj.model_tiers.tier_4m && q1Obj.model_tiers.tier_4m.text) || '';

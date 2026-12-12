@@ -741,12 +741,15 @@ function auditUnit(unitId, reg, mockBanks) {
   const rules = BOARD_PAPER_RULES[boardFamily];
   const d = JSON.parse(fs.readFileSync(dataPath, 'utf8'));
 
+  const ancientRendererSrc = fs.readFileSync(path.join(ROOT, 'src', 'engine', 'ancient_lesson_renderer.js'), 'utf8');
+  const ocrUsesUnifiedStage5 = ancientRendererSrc.includes('renderStage5ExamSection');
+
   const result = {
     unitId,
     code: reg.code,
     examBoard: reg.examBoard,
     boardFamily,
-    renderer: unitId.startsWith('ocr_') ? 'ancient_lesson_renderer.js' : 'lesson_renderer_exam_section.js',
+    renderer: unitId.startsWith('ocr_') && !ocrUsesUnifiedStage5 ? 'ancient_lesson_renderer.js' : 'stage5_exam_renderer.js',
     lessonCount: (d.lessons || []).length,
     epShape: null,
     epWrapperKeys: [],
@@ -937,9 +940,10 @@ function buildMarkdownReport(results, loadErrors) {
   lines.push('');
   lines.push('## 1. Executive Summary');
   lines.push('');
-  lines.push(`- **Schema Split (\`ARRAY\` vs \`OBJECT\`):** **${arrayUnits.length} units** use \`ARRAY\` (\`${arrayUnits.join('`, `')}\`), while **${results.length - arrayUnits.length} units** use \`OBJECT\`. This breaks \`src/keyword_search.js\` (ARRAY-only) and \`src/infographic_viewer.js\` (OBJECT-only).`);
-  lines.push(`- **Dual Stage-5 Renderers:** **4 OCR units** run on \`ancient_lesson_renderer.js\` (missing timers, Projector Mode, scaffolding drawers, and tiered model tabs), while **24 Edexcel/AQA units** run on the 3,217-line \`lesson_renderer_exam_section.js\`.`);
-  lines.push(`- **Legacy Double-Renderer (\`lesson.tasks\`):** **${tasksUnits.length} units** (\`${tasksUnits.join('`, `')}\`) also carry \`lesson.tasks\`, triggering a second post-exam section.`);
+  const ocrSharedCount = results.filter((r) => r.unitId.startsWith('ocr_') && r.renderer === 'stage5_exam_renderer.js').length;
+  lines.push(`- **Schema Split (\`ARRAY\` vs \`OBJECT\`):** **${arrayUnits.length} units** use \`ARRAY\`${arrayUnits.length ? ` (\`${arrayUnits.join('`, `')}\`)` : ''}, while **${results.length - arrayUnits.length} units** use \`OBJECT\`.`);
+  lines.push(`- **Stage-5 Renderer Unification:** **${results.length - ocrSharedCount} Edexcel/AQA units** and **${ocrSharedCount}/4 OCR units** run on unified \`stage5_exam_renderer.js\` (OCR \`J198\` via \`ancient_lesson_renderer.js\`, with timers, Projector Mode, scaffolding drawers, and tiered model tabs).`);
+  lines.push(`- **Legacy Double-Renderer (\`lesson.tasks\`):** **${tasksUnits.length} units**${tasksUnits.length ? ` (\`${tasksUnits.join('`, `')}\`)` : ''} carry \`lesson.tasks\`.`);
   lines.push(`- **Missing Pupil Scaffolding:** **${missingScaff.length} units** lack full \`scaffolding\` coverage: ${missingScaff.join(', ')}.`);
   lines.push(`- **Missing Examiner Tips:** **${missingTips.length} units** lack full \`examiner_tip\` coverage: ${missingTips.join(', ')}.`);
   lines.push(`- **Hardcoded Workbook Badge Fallback:** **${hardcodedWb.length} units** omit explicit \`inWorkbook\` flags: ${hardcodedWb.join(', ')}.`);

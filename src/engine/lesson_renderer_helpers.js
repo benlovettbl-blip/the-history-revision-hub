@@ -35,6 +35,7 @@ import { getLessonInfographicCount, getLessonInfographicsSync } from '../infogra
 import { updateLeitnerBox, generateQuestionId } from '../storage.js';
 import { getSourceTourForAsset } from './source_tour_engine.js';
 import { formatMultiPartExamStemHtml } from './exam_stem_formatter.js';
+import { hasLessonExamPractice } from './exam_practice_adapter.js';
 
 
 // Canonical Key Stage Taxonomy Constants
@@ -5837,6 +5838,19 @@ export function injectArchivalAudioButtons(container = document) {
   }
 }
 
+export function cleanSpotLabel(raw) {
+  return String(raw || '')
+    .replace(/^\s*\d+[\.\):\-]\s+/, '')
+    .replace(/\s*\[\s*-?\d+\.\d+°[^\]]*\]/g, '')
+    .trim();
+}
+
+export function cleanSpotTitle(raw) {
+  return String(raw || '')
+    .replace(/\s*\[\s*-?\d+\.\d+°[^\]]*\]/g, '')
+    .trim();
+}
+
 export function openHotspotWhiteboardModal(mapBlock, bridge = {}) {
   if (typeof document === 'undefined' || !mapBlock) return;
   if (!document.getElementById('crummack-interactive-styles')) {
@@ -5851,22 +5865,27 @@ export function openHotspotWhiteboardModal(mapBlock, bridge = {}) {
       .replace(/>/g, '&gt;');
 
   const rawSpots = Array.isArray(mapBlock.hotspots) ? mapBlock.hotspots : [];
-  const hotspots = rawSpots.map((s, idx) => ({
-    ...s,
-    id: String(s.id || `spot-${idx + 1}`),
-    num: s.num || idx + 1,
-    x: Number.isFinite(Number(s.x)) ? Number(s.x) : 50,
-    y: Number.isFinite(Number(s.y)) ? Number(s.y) : 50,
-    color: s.color || '#0284c7',
-    label:
-      s.label || (s.title ? String(s.title).split(':')[0].trim() : `Location ${idx + 1}`),
-    badge: s.badge || 'Historical Flashpoint',
-    date: s.date || '',
-    title: s.title || s.label || `Location ${idx + 1}`,
-    details: s.details || s.description || s.summary || '',
-    hinge: s.hinge || s.hinge_question || s.question || '',
-    align: s.align || '',
-  }));
+  const hotspots = rawSpots.map((s, idx) => {
+    const x = Number.isFinite(Number(s.x)) ? Number(s.x) : 50;
+    const y = Number.isFinite(Number(s.y)) ? Number(s.y) : 50;
+    const rawTitle = cleanSpotTitle(s.title || s.label || `Location ${idx + 1}`);
+    const rawLabel = cleanSpotLabel(s.label || rawTitle.split(':')[0] || `Location ${idx + 1}`);
+    return {
+      ...s,
+      id: String(s.id || `spot-${idx + 1}`),
+      num: s.num || idx + 1,
+      x,
+      y,
+      color: s.color || '#0284c7',
+      label: rawLabel || `Location ${idx + 1}`,
+      badge: s.badge || 'Historical Flashpoint',
+      date: s.date || '',
+      title: rawTitle || rawLabel || `Location ${idx + 1}`,
+      details: s.details || s.description || s.summary || '',
+      hinge: s.hinge || s.hinge_question || s.question || '',
+      align: s.align || '',
+    };
+  });
 
   const mapImgUrl =
     mapBlock.imageUrl || getAssetUrl(mapBlock.image || mapBlock.src || mapBlock.image_url || '');
@@ -5876,26 +5895,19 @@ export function openHotspotWhiteboardModal(mapBlock, bridge = {}) {
     window._activeWhiteboardKeyHandler = null;
   }
 
-  let modal = document.getElementById('hotspot-whiteboard-lightbox');
-  const wasAlreadyOpen = Boolean(modal && modal.style.display !== 'none');
-  if (!wasAlreadyOpen) {
-    window._wbSavedBodyOverflow = document.body.style.overflow || '';
-  }
-  document.body.style.overflow = 'hidden';
-
-  if (!modal) {
-    modal = document.createElement('div');
-    modal.id = 'hotspot-whiteboard-lightbox';
-    modal.className = 'no-print';
-    modal.setAttribute('role', 'dialog');
-    modal.setAttribute('aria-modal', 'true');
-    document.body.appendChild(modal);
+  const existing = document.getElementById('hotspot-whiteboard-lightbox');
+  if (existing) {
+    try {
+      if (typeof existing.close === 'function' && existing.open) existing.close();
+    } catch (_) {}
+    existing.remove();
   }
 
-  modal.setAttribute('aria-label', mapBlock.title || 'Interactive Whiteboard Map');
-  modal.setAttribute('aria-hidden', 'false');
-  modal.style.cssText =
-    'position: fixed; inset: 0; z-index: 100000; background: rgba(15, 23, 42, 0.96); display: flex; flex-direction: column; padding: 16px 22px; box-sizing: border-box; color: #f8fafc; font-family: "Inter", sans-serif;';
+  const modal = document.createElement('dialog');
+  modal.id = 'hotspot-whiteboard-lightbox';
+  modal.className = 'wb-map-dialog no-print';
+  modal.setAttribute('closedby', 'any');
+  modal.setAttribute('aria-labelledby', 'wb-dialog-title');
 
   const sharedExplored =
     bridge && typeof bridge.getExploredIds === 'function' && bridge.getExploredIds()
@@ -5914,79 +5926,88 @@ export function openHotspotWhiteboardModal(mapBlock, bridge = {}) {
   }
 
   modal.innerHTML = `
-    <div class="wb-lightbox-header" style="display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap; padding-bottom: 12px; border-bottom: 1px solid rgba(148, 163, 184, 0.22); flex-shrink: 0;">
-      <div style="display: flex; align-items: center; gap: 12px; min-width: 0; flex: 1 1 280px; flex-wrap: wrap;">
-        <span style="background: rgba(14, 165, 233, 0.22); border: 1px solid #38bdf8; color: #7dd3fc; padding: 3px 10px; border-radius: 5px; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; white-space: nowrap;">
-          <i class="fa-solid fa-chalkboard-user" style="margin-right: 5px;"></i> Whiteboard Map
-        </span>
-        <div style="min-width: 0;">
-          <h2 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-size: 1.32rem; color: #ffffff; line-height: 1.25;">${mapBlock.title || 'Historical Map'}</h2>
-        </div>
-      </div>
-
-      <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap; flex-shrink: 0;">
-        <div id="wb-explored-counter" style="background: rgba(30, 41, 59, 0.9); border: 1px solid #475569; color: #e2e8f0; padding: 5px 12px; border-radius: 20px; font-size: 0.78rem; font-weight: 800; display: inline-flex; align-items: center; gap: 6px;">
-          <i class="fa-solid fa-location-dot" style="color: #38bdf8;"></i>
-          <span id="wb-explored-text">${sharedExplored.size} / ${hotspots.length} Locations Explored</span>
+    <div class="wb-lightbox-shell">
+      <div class="wb-lightbox-header">
+        <div class="wb-header-title-wrap">
+          <h1 id="wb-dialog-title" class="wb-dialog-title">${mapBlock.title || 'Historical Map'}</h1>
         </div>
 
-        <div class="wb-zoom-group" role="group" aria-label="Map Zoom Controls" style="display: inline-flex; align-items: center; background: #1e293b; border: 1px solid #475569; border-radius: 7px; padding: 2px; gap: 2px;">
-          <button type="button" class="wb-zoom-btn is-active" data-zoom="1" style="background: #0284c7; color: #ffffff; border: none; border-radius: 5px; padding: 4px 10px; font-size: 0.76rem; font-weight: 800; cursor: pointer;">1&times;</button>
-          <button type="button" class="wb-zoom-btn" data-zoom="1.5" style="background: transparent; color: #cbd5e1; border: none; border-radius: 5px; padding: 4px 10px; font-size: 0.76rem; font-weight: 800; cursor: pointer;">1.5&times;</button>
-          <button type="button" class="wb-zoom-btn" data-zoom="2" style="background: transparent; color: #cbd5e1; border: none; border-radius: 5px; padding: 4px 10px; font-size: 0.76rem; font-weight: 800; cursor: pointer;">2&times;</button>
+        <div class="wb-header-controls">
+          <div id="wb-explored-counter" class="wb-explored-pill">
+            <i class="fa-solid fa-location-dot" style="color: #38bdf8;" aria-hidden="true"></i>
+            <span id="wb-explored-text">${sharedExplored.size} / ${hotspots.length} Explored</span>
+          </div>
+
+          <div class="wb-zoom-group" role="group" aria-label="Map Zoom Controls">
+            <button type="button" class="wb-zoom-btn is-active" data-zoom="1" title="Fit Map to Screen (0)">Fit</button>
+            <button type="button" class="wb-zoom-btn" data-zoom="1.5" title="Zoom 1.5x">1.5&times;</button>
+            <button type="button" class="wb-zoom-btn" data-zoom="2" title="Zoom 2x">2&times;</button>
+          </div>
         </div>
 
-        <button type="button" id="wb-close-btn" title="Close Whiteboard Map (Esc)" style="background: rgba(239, 68, 68, 0.16); border: 1px solid rgba(248, 113, 113, 0.5); color: #fecaca; border-radius: 7px; padding: 5px 12px; font-size: 0.82rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">
-          <span style="font-size: 0.70rem; text-transform: uppercase; letter-spacing: 0.04em; opacity: 0.9;">Esc</span>
-          <span style="font-size: 1.15rem; line-height: 1;">&times;</span>
+        <button type="button" id="wb-close-btn" class="wb-close-btn" aria-label="Close Interactive Map" title="Close Interactive Map (Esc)" autofocus>
+          <span class="wb-close-esc-lbl">Esc</span>
+          <span class="wb-close-x" aria-hidden="true">&times;</span>
         </button>
       </div>
-    </div>
 
-    <div class="wb-lightbox-body" style="flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(320px, 0.85fr); gap: 20px; margin-top: 14px;">
-      <div class="whiteboard-map-canvas" id="wb-map-canvas" style="position: relative; overflow: auto; background: #0b1120; border: 1px solid #334155; border-radius: 10px; display: flex; padding: 14px; min-height: 0;">
-        <div class="whiteboard-map-stage" id="wb-map-stage" style="position: relative; display: inline-block; margin: auto; line-height: 0; flex-shrink: 0;">
-          <img id="wb-map-img" src="${mapImgUrl}" alt="${escWbAttr(mapBlock.title || 'Historical Map')}" class="archival-image" style="max-height: calc(100vh - 170px); max-width: 100%; width: auto; height: auto; object-fit: contain; display: block; border-radius: 6px; box-shadow: 0 8px 30px rgba(0,0,0,0.65); user-select: none; -webkit-user-drag: none;" />
-          ${hotspots
-            .map((spot, sIdx) => {
-              const isActive = sIdx === activeIdx;
-              const isLeftAligned = spot.x > 66 || spot.align === 'left';
-              return `
-            <button type="button" class="map-hotspot-pin numbered-hotspot-pin wb-hotspot-pin ${isActive ? 'active-pin' : ''} ${isLeftAligned ? 'pin-align-left' : ''}" data-spot-index="${sIdx}" data-spot-id="${escWbAttr(spot.id)}" aria-label="Pin ${spot.num}: ${escWbAttr(spot.label)}" style="left: ${spot.x}%; top: ${spot.y}%;" title="${escWbAttr(spot.title)}">
-              <span class="pin-pulse" style="background: ${spot.color};"></span>
-              <span class="pin-marker" style="background: ${spot.color};">${spot.num}</span>
-              <span class="pin-label">${spot.label}</span>
-            </button>
-            `;
-            })
-            .join('')}
-        </div>
-      </div>
-
-      <div class="whiteboard-dispatch-panel" style="background: #1e293b; border: 1px solid #334155; border-radius: 10px; padding: 20px 22px; display: flex; flex-direction: column; min-height: 0; overflow-y: auto; box-shadow: 0 8px 24px rgba(0,0,0,0.35);">
-        <div id="wb-dispatch-card-body"></div>
-
-        <div style="margin-top: 14px; padding-top: 12px; border-top: 1px solid rgba(148, 163, 184, 0.18);">
-          <div style="font-size: 0.68rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: #94a3b8; margin-bottom: 8px;">
-            Locations on This Map
+      <div class="wb-lightbox-body">
+        <div class="whiteboard-map-canvas" id="wb-map-canvas">
+          <div class="whiteboard-map-stage" id="wb-map-stage">
+            <img id="wb-map-img" src="${mapImgUrl}" alt="${escWbAttr(mapBlock.title || 'Historical Map')}" class="archival-image wb-stage-img" draggable="false" />
+            ${hotspots
+              .map((spot, sIdx) => {
+                const isActive = sIdx === activeIdx;
+                const isVisited = sharedExplored.has(spot.id);
+                const isLeftAligned = spot.x > 58 || spot.align === 'left';
+                const isBelowAligned = spot.y < 18;
+                const isAboveAligned = spot.y > 82;
+                const posClasses = [
+                  isActive ? 'active-pin' : '',
+                  isVisited ? 'is-visited' : '',
+                  isLeftAligned ? 'pin-align-left' : '',
+                  isBelowAligned ? 'pin-align-below' : '',
+                  isAboveAligned ? 'pin-align-above' : '',
+                ]
+                  .filter(Boolean)
+                  .join(' ');
+                return `
+              <button type="button" class="map-hotspot-pin numbered-hotspot-pin wb-hotspot-pin ${posClasses}" data-spot-index="${sIdx}" data-spot-id="${escWbAttr(spot.id)}" aria-label="Pin ${spot.num}: ${escWbAttr(spot.label)}" style="left: ${spot.x}%; top: ${spot.y}%;" title="${escWbAttr(spot.title)}">
+                <span class="pin-pulse" style="background: ${spot.color};"></span>
+                <span class="pin-marker" style="background: ${spot.color};">${spot.num}</span>
+                <span class="pin-label">${spot.label}</span>
+              </button>
+              `;
+              })
+              .join('')}
           </div>
-          <div id="wb-quick-pills" style="display: flex; flex-wrap: wrap; gap: 7px;"></div>
         </div>
 
-        <div style="margin-top: auto; padding-top: 16px; border-top: 1px solid rgba(148, 163, 184, 0.2); display: flex; align-items: center; justify-content: space-between; gap: 10px;">
-          <button type="button" id="wb-prev-pin-btn" style="background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.2); color: #f8fafc; border-radius: 7px; padding: 7px 14px; font-size: 0.82rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">
-            <span>&larr;</span> <span>Prev Pin</span>
-          </button>
-          <span id="wb-pin-step-indicator" style="font-size: 0.80rem; font-weight: 800; color: #94a3b8; text-align: center;">
-            ${hotspots.length ? `Pin ${activeIdx + 1} of ${hotspots.length}` : ''}
-          </span>
-          <button type="button" id="wb-next-pin-btn" style="background: #0284c7; border: 1px solid #38bdf8; color: #ffffff; border-radius: 7px; padding: 7px 14px; font-size: 0.82rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">
-            <span>Next Pin</span> <span>&rarr;</span>
-          </button>
+        <div class="whiteboard-dispatch-panel">
+          <div class="wb-pills-header" id="wb-quick-pills-wrap">
+            <div class="wb-pills-eyebrow">Locations on This Map</div>
+            <div id="wb-quick-pills" class="wb-quick-pills-list"></div>
+          </div>
+
+          <div id="wb-dispatch-card-body" class="wb-dispatch-card-body"></div>
+
+          <div class="wb-stepper-footer">
+            <button type="button" id="wb-prev-pin-btn" class="wb-stepper-btn wb-stepper-prev">
+              <span aria-hidden="true">&larr;</span> <span>Prev</span>
+            </button>
+            <span id="wb-pin-step-indicator" class="wb-step-indicator">
+              ${hotspots.length ? `Pin ${activeIdx + 1} of ${hotspots.length}` : ''}
+            </span>
+            <button type="button" id="wb-next-pin-btn" class="wb-stepper-btn wb-stepper-next">
+              <span>Next</span> <span aria-hidden="true">&rarr;</span>
+            </button>
+          </div>
         </div>
       </div>
     </div>
   `;
+
+  document.body.appendChild(modal);
 
   const wbImg = modal.querySelector('#wb-map-img');
   const wbCanvas = modal.querySelector('#wb-map-canvas');
@@ -6003,27 +6024,36 @@ export function openHotspotWhiteboardModal(mapBlock, bridge = {}) {
   const closeBtn = modal.querySelector('#wb-close-btn');
 
   let currentZoom = 1;
-  let baseImgWidth = 0;
-  let baseImgHeight = 0;
+  let stageResizeObserver = null;
 
-  const captureBaseSize = () => {
-    if (!wbImg || currentZoom !== 1) return;
-    const rect = wbImg.getBoundingClientRect();
-    if (rect.width > 0 && rect.height > 0) {
-      baseImgWidth = rect.width;
-      baseImgHeight = rect.height;
-    }
+  const isStageOverflowing = () =>
+    Boolean(
+      wbCanvas &&
+        wbStage &&
+        (wbStage.offsetWidth > wbCanvas.clientWidth + 2 ||
+          wbStage.offsetHeight > wbCanvas.clientHeight + 2),
+    );
+
+  const recalcStageSize = () => {
+    if (!wbCanvas || !wbStage || !wbImg) return;
+    const cs = window.getComputedStyle(wbCanvas);
+    const padX = (parseFloat(cs.paddingLeft) || 0) + (parseFloat(cs.paddingRight) || 0);
+    const padY = (parseFloat(cs.paddingTop) || 0) + (parseFloat(cs.paddingBottom) || 0);
+    const availW = Math.max(180, wbCanvas.clientWidth - padX);
+    const availH = Math.max(140, wbCanvas.clientHeight - padY);
+    const natW = wbImg.naturalWidth || 1080;
+    const natH = wbImg.naturalHeight || 740;
+    const scale = Math.min(availW / natW, availH / natH);
+    const fitW = Math.max(120, Math.floor(natW * scale));
+    const fitH = Math.max(120, Math.floor(natH * scale));
+    wbStage.style.width = `${Math.round(fitW * currentZoom)}px`;
+    wbStage.style.height = `${Math.round(fitH * currentZoom)}px`;
+    wbCanvas.style.cursor = isStageOverflowing() ? 'grab' : 'default';
   };
 
-  if (wbImg) {
-    if (wbImg.complete) {
-      requestAnimationFrame(captureBaseSize);
-    }
-    wbImg.addEventListener('load', captureBaseSize);
-  }
-
   const centerOnActivePin = () => {
-    if (currentZoom <= 1 || !wbCanvas || !wbStage || !hotspots[activeIdx]) return;
+    if (!wbCanvas || !wbStage || !hotspots[activeIdx]) return;
+    if (currentZoom <= 1 && !isStageOverflowing()) return;
     const spot = hotspots[activeIdx];
     const targetLeft = (spot.x / 100) * wbStage.offsetWidth - wbCanvas.clientWidth / 2;
     const targetTop = (spot.y / 100) * wbStage.offsetHeight - wbCanvas.clientHeight / 2;
@@ -6034,37 +6064,33 @@ export function openHotspotWhiteboardModal(mapBlock, bridge = {}) {
     });
   };
 
-  const applyZoom = (zoomVal) => {
-    if (!wbImg) return;
-    if (currentZoom === 1) {
-      captureBaseSize();
+  if (wbImg) {
+    if (wbImg.complete && wbImg.naturalWidth > 0) {
+      requestAnimationFrame(recalcStageSize);
     }
-    currentZoom = zoomVal;
+    wbImg.addEventListener('load', () => {
+      recalcStageSize();
+    });
+  }
 
+  if (typeof ResizeObserver !== 'undefined' && wbCanvas) {
+    stageResizeObserver = new ResizeObserver(() => {
+      recalcStageSize();
+    });
+    stageResizeObserver.observe(wbCanvas);
+  }
+
+  const applyZoom = (zoomVal) => {
+    currentZoom = zoomVal;
     zoomBtns.forEach((btn) => {
       const isAct = Number(btn.dataset.zoom) === zoomVal;
       btn.classList.toggle('is-active', isAct);
-      btn.style.background = isAct ? '#0284c7' : 'transparent';
-      btn.style.color = isAct ? '#ffffff' : '#cbd5e1';
     });
-
-    if (zoomVal === 1 || !baseImgWidth || !baseImgHeight) {
-      wbImg.style.width = 'auto';
-      wbImg.style.height = 'auto';
-      wbImg.style.maxHeight = 'calc(100vh - 170px)';
-      wbImg.style.maxWidth = '100%';
-      if (wbCanvas) {
-        wbCanvas.style.cursor = 'default';
-      }
-    } else {
-      wbImg.style.maxHeight = 'none';
-      wbImg.style.maxWidth = 'none';
-      wbImg.style.width = `${Math.round(baseImgWidth * zoomVal)}px`;
-      wbImg.style.height = `${Math.round(baseImgHeight * zoomVal)}px`;
-      if (wbCanvas) {
-        wbCanvas.style.cursor = 'grab';
-      }
+    recalcStageSize();
+    if (zoomVal > 1) {
       requestAnimationFrame(centerOnActivePin);
+    } else if (wbCanvas) {
+      wbCanvas.scrollTo({ left: 0, top: 0, behavior: 'smooth' });
     }
   };
 
@@ -6085,43 +6111,38 @@ export function openHotspotWhiteboardModal(mapBlock, bridge = {}) {
 
     if (dispatchBody) {
       dispatchBody.innerHTML = `
-        <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 8px;">
-          <span style="background: ${spot.color}; color: #ffffff; font-size: 0.72rem; font-weight: 800; padding: 3px 9px; border-radius: 4px; text-transform: uppercase; letter-spacing: 0.05em;">
+        <div class="wb-card-meta-row">
+          <span class="wb-card-pin-badge" style="background: ${spot.color};">
             Pin ${spot.num} &middot; ${spot.badge}
           </span>
-          ${spot.date ? `<span style="font-size: 0.84rem; font-weight: 800; color: #fbbf24; background: rgba(245, 158, 11, 0.14); border: 1px solid rgba(245, 158, 11, 0.35); padding: 2px 9px; border-radius: 4px;">${spot.date}</span>` : ''}
+          ${spot.date ? `<span class="wb-card-date-badge">${spot.date}</span>` : ''}
         </div>
-        <h3 style="margin: 4px 0 10px 0; font-family: 'Playfair Display', Georgia, serif; font-size: 1.32rem; color: #ffffff; line-height: 1.28;">
-          ${spot.title}
-        </h3>
+        <h2 class="wb-card-title">${spot.title}</h2>
         ${
           spotPhotoUrl
             ? `
-          <div style="margin: 0 0 12px 0; border: 1px solid rgba(148, 163, 184, 0.32); border-radius: 8px; overflow: hidden; background: #0b1120;">
-            <img src="${spotPhotoUrl}" alt="${escWbAttr(spot.title)}" style="width: 100%; height: 155px; object-fit: cover; object-position: ${spot.photo_pos || 'center 35%'}; display: block;" />
-            ${spot.photo_caption ? `<div style="padding: 5px 10px; font-size: 0.74rem; color: #cbd5e1; background: rgba(15, 23, 42, 0.9); border-top: 1px solid rgba(148, 163, 184, 0.2);">${spot.photo_caption}</div>` : ''}
+          <div class="wb-card-photo-wrap">
+            <img src="${spotPhotoUrl}" alt="${escWbAttr(spot.title)}" style="width: 100%; height: 150px; object-fit: cover; object-position: ${spot.photo_pos || 'center 35%'}; display: block;" />
+            ${spot.photo_caption ? `<div class="wb-card-photo-cap">${spot.photo_caption}</div>` : ''}
           </div>
         `
             : ''
         }
-        <p style="margin: 0 0 14px 0; font-size: 1.02rem; line-height: 1.6; color: #e2e8f0;">
-          ${spot.details}
-        </p>
+        <p class="wb-card-details">${spot.details}</p>
         ${
           cleanHinge
             ? `
-          <div class="wb-hinge-prompt-box" style="background: rgba(245, 158, 11, 0.14); border: 1px solid rgba(245, 158, 11, 0.42); border-left: 4px solid #f59e0b; border-radius: 8px; padding: 13px 16px;">
-            <div style="font-size: 0.72rem; font-weight: 900; text-transform: uppercase; letter-spacing: 0.06em; color: #fbbf24; margin-bottom: 6px; display: flex; align-items: center; gap: 6px;">
-              <i class="fa-solid fa-comments"></i> Class Discussion Prompt
+          <div class="wb-hinge-prompt-box">
+            <div class="wb-hinge-prompt-label">
+              <i class="fa-solid fa-comments" aria-hidden="true"></i> Class Discussion Prompt
             </div>
-            <div style="font-size: 1.02rem; line-height: 1.55; color: #fef3c7; font-weight: 600;">
-              ${cleanHinge}
-            </div>
+            <div class="wb-hinge-prompt-text">${cleanHinge}</div>
           </div>
         `
             : ''
         }
       `;
+      dispatchBody.scrollTop = 0;
     }
 
     if (quickPillsWrap) {
@@ -6130,9 +6151,9 @@ export function openHotspotWhiteboardModal(mapBlock, bridge = {}) {
           const isAct = idx === activeIdx;
           const isVisited = sharedExplored.has(s.id);
           return `
-            <button type="button" class="wb-quick-pill-btn" data-spot-index="${idx}" style="background: ${isAct ? s.color : isVisited ? 'rgba(255,255,255,0.12)' : 'rgba(255,255,255,0.06)'}; color: #ffffff; border: 1.5px solid ${isAct ? '#ffffff' : isVisited ? 'rgba(56, 189, 248, 0.45)' : 'rgba(255,255,255,0.16)'}; border-radius: 20px; padding: 5px 12px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; transition: all 0.18s ease;">
-              <span style="display: inline-flex; align-items: center; justify-content: center; width: 18px; height: 18px; border-radius: 50%; background: ${s.color}; color: #fff; font-size: 0.68rem; font-weight: 900; border: 1px solid rgba(255,255,255,0.85); flex-shrink: 0;">${s.num}</span>
-              <span>${s.label}</span>
+            <button type="button" class="wb-quick-pill-btn${isAct ? ' is-active' : ''}${isVisited ? ' is-visited' : ''}" data-spot-index="${idx}" style="--wb-pill-color: ${s.color};" title="${escWbAttr(s.title)}">
+              <span class="wb-quick-pill-num" style="background: ${s.color};">${s.num}</span>
+              <span class="wb-quick-pill-txt">${s.label}</span>
             </button>
           `;
         })
@@ -6143,14 +6164,19 @@ export function openHotspotWhiteboardModal(mapBlock, bridge = {}) {
           setActiveIndex(Number(pillBtn.dataset.spotIndex));
         });
       });
+
+      const activePill = quickPillsWrap.querySelector('.wb-quick-pill-btn.is-active');
+      if (activePill && typeof activePill.scrollIntoView === 'function') {
+        activePill.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+      }
     }
 
     if (exploredTextEl) {
-      exploredTextEl.textContent = `${sharedExplored.size} / ${hotspots.length} Locations Explored`;
+      exploredTextEl.textContent = `${sharedExplored.size} / ${hotspots.length} Explored`;
     }
     if (exploredCounterEl) {
       const allDone = hotspots.length > 0 && sharedExplored.size >= hotspots.length;
-      exploredCounterEl.style.borderColor = allDone ? '#10b981' : '#475569';
+      exploredCounterEl.classList.toggle('is-complete', allDone);
     }
     if (stepIndicatorEl) {
       stepIndicatorEl.textContent = hotspots.length
@@ -6167,6 +6193,10 @@ export function openHotspotWhiteboardModal(mapBlock, bridge = {}) {
 
     wbPins.forEach((p, pIdx) => {
       p.classList.toggle('active-pin', pIdx === activeIdx);
+      const pId = p.dataset.spotId;
+      if (pId && sharedExplored.has(pId)) {
+        p.classList.add('is-visited');
+      }
     });
 
     renderRightPanel();
@@ -6175,20 +6205,50 @@ export function openHotspotWhiteboardModal(mapBlock, bridge = {}) {
       bridge.onSelectSpot(spot.id);
     }
 
-    if (currentZoom > 1) {
-      centerOnActivePin();
-    }
+    centerOnActivePin();
   };
 
   const closeWhiteboardModal = () => {
+    try {
+      if (modal.open) {
+        modal.close();
+      } else {
+        modal.remove();
+      }
+    } catch (_) {
+      modal.remove();
+    }
+  };
+
+  modal.addEventListener('close', () => {
     if (window._activeWhiteboardKeyHandler) {
       document.removeEventListener('keydown', window._activeWhiteboardKeyHandler);
       window._activeWhiteboardKeyHandler = null;
     }
-    modal.style.display = 'none';
-    modal.setAttribute('aria-hidden', 'true');
-    document.body.style.overflow = window._wbSavedBodyOverflow || '';
-  };
+    if (stageResizeObserver) {
+      stageResizeObserver.disconnect();
+      stageResizeObserver = null;
+    }
+    modal.remove();
+  });
+
+  // Progressive enhancement fallback for browsers without native <dialog closedby="any">
+  if (!('closedBy' in HTMLDialogElement.prototype)) {
+    const isOutside = (e) => {
+      const r = modal.getBoundingClientRect();
+      return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+    };
+    let pressedOutside = false;
+    modal.addEventListener('pointerdown', (e) => {
+      pressedOutside = isOutside(e);
+    });
+    modal.addEventListener('pointerup', (e) => {
+      if (pressedOutside && isOutside(e)) {
+        closeWhiteboardModal();
+      }
+      pressedOutside = false;
+    });
+  }
 
   wbPins.forEach((p) => {
     p.addEventListener('click', (e) => {
@@ -6213,7 +6273,7 @@ export function openHotspotWhiteboardModal(mapBlock, bridge = {}) {
     closeBtn.addEventListener('click', closeWhiteboardModal);
   }
 
-  // Smooth drag-to-pan on zoomed canvas
+  // Smooth mouse drag-to-pan on zoomed canvas (touch devices scroll natively)
   if (wbCanvas) {
     let isDragging = false;
     let startX = 0;
@@ -6221,16 +6281,18 @@ export function openHotspotWhiteboardModal(mapBlock, bridge = {}) {
     let scrollStartLeft = 0;
     let scrollStartTop = 0;
 
-    wbCanvas.addEventListener('mousedown', (e) => {
-      if (currentZoom <= 1 || e.target.closest('.map-hotspot-pin')) return;
+    wbCanvas.addEventListener('pointerdown', (e) => {
+      if (e.pointerType !== 'mouse' || e.button !== 0) return;
+      if (!isStageOverflowing() || e.target.closest('.map-hotspot-pin')) return;
       isDragging = true;
       startX = e.clientX;
       startY = e.clientY;
       scrollStartLeft = wbCanvas.scrollLeft;
       scrollStartTop = wbCanvas.scrollTop;
       wbCanvas.style.cursor = 'grabbing';
+      wbCanvas.setPointerCapture?.(e.pointerId);
     });
-    wbCanvas.addEventListener('mousemove', (e) => {
+    wbCanvas.addEventListener('pointermove', (e) => {
       if (!isDragging) return;
       wbCanvas.scrollLeft = scrollStartLeft - (e.clientX - startX);
       wbCanvas.scrollTop = scrollStartTop - (e.clientY - startY);
@@ -6238,30 +6300,40 @@ export function openHotspotWhiteboardModal(mapBlock, bridge = {}) {
     const endCanvasDrag = () => {
       if (!isDragging) return;
       isDragging = false;
-      if (currentZoom > 1 && wbCanvas) {
-        wbCanvas.style.cursor = 'grab';
-      }
+      wbCanvas.style.cursor = isStageOverflowing() ? 'grab' : 'default';
     };
-    wbCanvas.addEventListener('mouseup', endCanvasDrag);
-    wbCanvas.addEventListener('mouseleave', endCanvasDrag);
+    wbCanvas.addEventListener('pointerup', endCanvasDrag);
+    wbCanvas.addEventListener('pointercancel', endCanvasDrag);
   }
 
   window._activeWhiteboardKeyHandler = (e) => {
-    if (!modal || modal.style.display === 'none') return;
-    if (e.key === 'Escape') {
-      e.preventDefault();
-      closeWhiteboardModal();
-    } else if (e.key === 'ArrowLeft') {
+    if (!modal.isConnected || !modal.open) return;
+    if (e.key === 'ArrowLeft') {
       e.preventDefault();
       setActiveIndex(activeIdx - 1);
     } else if (e.key === 'ArrowRight') {
       e.preventDefault();
       setActiveIndex(activeIdx + 1);
+    } else if (e.key === '+' || e.key === '=') {
+      e.preventDefault();
+      applyZoom(currentZoom === 1 ? 1.5 : 2);
+    } else if (e.key === '-') {
+      e.preventDefault();
+      applyZoom(currentZoom === 2 ? 1.5 : 1);
+    } else if (e.key === '0') {
+      e.preventDefault();
+      applyZoom(1);
     }
   };
   document.addEventListener('keydown', window._activeWhiteboardKeyHandler);
 
   renderRightPanel();
+  if (typeof modal.showModal === 'function') {
+    modal.showModal();
+  } else {
+    modal.setAttribute('open', 'open');
+  }
+  requestAnimationFrame(recalcStageSize);
 }
 
 if (typeof window !== 'undefined') {
@@ -6388,10 +6460,10 @@ export function initCrummackInteractiveFeatures() {
         box-shadow: 0 0 12px rgba(245, 158, 11, 0.6) !important;
       }
 
-      /* Clean Pinpoint Hotspot Dots (Stage 1 Hook Maps, Sources & Whiteboard Mode — Zero Clunky Number Circles) */
+      /* Numbered Hotspot Pin Badges (Whiteboard Mode & Inline Maps) */
       .map-hotspot-pin.numbered-hotspot-pin {
-        width: 24px !important;
-        height: 24px !important;
+        width: 28px !important;
+        height: 28px !important;
         transform: translate(-50%, -50%) !important;
         background: transparent !important;
         border: none !important;
@@ -6407,46 +6479,89 @@ export function initCrummackInteractiveFeatures() {
       .map-hotspot-pin.numbered-hotspot-pin .pin-pulse {
         left: 50% !important;
         top: 50% !important;
-        width: 16px !important;
-        height: 16px !important;
+        width: 24px !important;
+        height: 24px !important;
         transform: translate(-50%, -50%) scale(1) !important;
         transform-origin: center center !important;
-        opacity: 0.4 !important;
+        opacity: 0.42 !important;
         animation: hotspot-numbered-pulse 2.4s infinite ease-out !important;
       }
       .map-hotspot-pin.numbered-hotspot-pin .pin-marker {
         left: 50% !important;
         top: 50% !important;
         transform: translate(-50%, -50%) !important;
-        width: 9px !important;
-        height: 9px !important;
+        width: 22px !important;
+        height: 22px !important;
         border-radius: 50% !important;
-        border: 1.5px solid #ffffff !important;
-        color: transparent !important;
-        font-size: 0 !important;
-        line-height: 0 !important;
+        border: 2px solid #ffffff !important;
+        color: #ffffff !important;
+        font-family: 'Inter', sans-serif !important;
+        font-size: 0.72rem !important;
+        font-weight: 900 !important;
+        line-height: 1 !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
         overflow: hidden !important;
-        display: block !important;
-        box-shadow: 0 1px 5px rgba(0, 0, 0, 0.65) !important;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.72) !important;
         box-sizing: border-box !important;
+        text-shadow: 0 1px 2px rgba(0, 0, 0, 0.45) !important;
+      }
+      .map-hotspot-pin.numbered-hotspot-pin.is-visited:not(.active-pin) .pin-marker {
+        box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.75), 0 2px 6px rgba(0, 0, 0, 0.65) !important;
       }
       .map-hotspot-pin.numbered-hotspot-pin:hover .pin-marker,
       .map-hotspot-pin.numbered-hotspot-pin.active-pin .pin-marker {
-        width: 12px !important;
-        height: 12px !important;
-        transform: translate(-50%, -50%) scale(1.12) !important;
-        border-color: #ffffff !important;
-        box-shadow: 0 0 0 4px rgba(251, 191, 36, 0.42), 0 2px 6px rgba(0, 0, 0, 0.75) !important;
+        width: 24px !important;
+        height: 24px !important;
+        transform: translate(-50%, -50%) scale(1.16) !important;
+        border-color: #fef3c7 !important;
+        box-shadow: 0 0 0 4px rgba(251, 191, 36, 0.48), 0 3px 10px rgba(0, 0, 0, 0.8) !important;
+      }
+      .stage-hook-map-compact .map-hotspot-pin.numbered-hotspot-pin {
+        width: 20px !important;
+        height: 20px !important;
+      }
+      .stage-hook-map-compact .map-hotspot-pin.numbered-hotspot-pin .pin-pulse {
+        width: 18px !important;
+        height: 18px !important;
+      }
+      .stage-hook-map-compact .map-hotspot-pin.numbered-hotspot-pin .pin-marker {
+        width: 18px !important;
+        height: 18px !important;
+        font-size: 0.62rem !important;
+        border-width: 1.5px !important;
+      }
+      .stage-hook-map-compact .map-hotspot-pin.numbered-hotspot-pin:hover .pin-marker,
+      .stage-hook-map-compact .map-hotspot-pin.numbered-hotspot-pin.active-pin .pin-marker {
+        width: 19px !important;
+        height: 19px !important;
       }
       .map-hotspot-pin.numbered-hotspot-pin .pin-label {
-        left: 19px !important;
+        left: 20px !important;
         right: auto !important;
         top: 50% !important;
         transform: translateY(-50%) !important;
+        max-width: 210px !important;
+        width: max-content !important;
+        white-space: normal !important;
+        line-height: 1.25 !important;
+        text-align: left !important;
+        padding: 4px 8px !important;
       }
       .map-hotspot-pin.numbered-hotspot-pin.pin-align-left .pin-label {
         left: auto !important;
-        right: 19px !important;
+        right: 20px !important;
+        text-align: right !important;
+      }
+      .map-hotspot-pin.numbered-hotspot-pin.pin-align-below .pin-label {
+        top: 18px !important;
+        transform: none !important;
+      }
+      .map-hotspot-pin.numbered-hotspot-pin.pin-align-above .pin-label {
+        top: auto !important;
+        bottom: 18px !important;
+        transform: none !important;
       }
       .map-hotspot-pin.numbered-hotspot-pin:hover .pin-label,
       .map-hotspot-pin.numbered-hotspot-pin:focus-visible .pin-label,
@@ -6454,13 +6569,17 @@ export function initCrummackInteractiveFeatures() {
         display: block !important;
       }
 
-      @media (max-width: 960px) {
-        #hotspot-whiteboard-lightbox .wb-lightbox-body {
-          grid-template-columns: 1fr !important;
-          overflow-y: auto !important;
+      @media (max-width: 640px) {
+        .stage-hook-map-compact .map-hotspot-pin.numbered-hotspot-pin {
+          pointer-events: none !important;
         }
-        #hotspot-whiteboard-lightbox .whiteboard-map-canvas {
-          min-height: 300px !important;
+        .stage-hook-map-compact .map-hotspot-pin.numbered-hotspot-pin .pin-marker {
+          width: 15px !important;
+          height: 15px !important;
+          font-size: 0.56rem !important;
+        }
+        #hotspot-whiteboard-lightbox .wb-hotspot-pin .pin-label {
+          display: none !important;
         }
       }
 
@@ -6805,7 +6924,7 @@ export function assignQuestionNumbers(lesson, targetUnitId) {
   // 4. Pair Share is an oral classroom hinge — excluded from written question numbering
 
   // 5. Standard Tasks
-  if (lesson.tasks) {
+  if (lesson.tasks && !hasLessonExamPractice(lesson)) {
     lesson.tasks.forEach((task) => {
       if (typeof task === 'object' && task !== null) {
         if (
@@ -6828,7 +6947,7 @@ export function assignQuestionNumbers(lesson, targetUnitId) {
   }
 
   // 7. Exam Practice Tasks
-  if (lesson.tasks) {
+  if (lesson.tasks && !hasLessonExamPractice(lesson)) {
     lesson.tasks.forEach((task) => {
       if (typeof task === 'object' && task !== null) {
         if (task.type === 'gcse_exam_practice' || task.type === 'exam_practice') {

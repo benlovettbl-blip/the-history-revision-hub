@@ -428,7 +428,12 @@ function buildExamQuestions(lesson, idx) {
           'Level 1 (1–4m): Simple assertions / descriptive tour. Level 2 (5–8m): Basic explanation linking one site aspect. Level 3 (9–12m): Structured multi-factor analysis with named site features. Level 4 (13–16m): Sustained comparative evaluation weighing site evidence against wider Norman context (0 SPaG).',
       });
     });
-    return list;
+    return {
+      title: 'AQA GCSE (9–1) Paper 2B (8145/2B/A) Exam Practice',
+      tariff: list.map((q) => q.tariff || (q.marks ? `${q.marks}m` : '')).filter(Boolean).join(' + '),
+      paper_code: '8145/2B/A',
+      questions: list,
+    };
   }
 
   // Lessons 1–12: Q1 (8m Interpretation), Q2 (8m Importance), Q3 (8m Account)
@@ -495,7 +500,12 @@ function buildExamQuestions(lesson, idx) {
     });
   }
 
-  return list;
+  return {
+    title: 'AQA GCSE (9–1) Paper 2B (8145/2B/A) Exam Practice',
+    tariff: list.map((q) => q.tariff || (q.marks ? `${q.marks}m` : '')).filter(Boolean).join(' + '),
+    paper_code: '8145/2B/A',
+    questions: list,
+  };
 }
 
 function buildVisualStorySheet(lesson, idx, stages) {
@@ -524,7 +534,8 @@ function buildVisualStorySheet(lesson, idx, stages) {
   });
 
   // 6th Exam Bridge Card
-  const epFirst = buildExamQuestions(lesson, idx)[0];
+  const builtEp = buildExamQuestions(lesson, idx);
+  const epFirst = (Array.isArray(builtEp) ? builtEp : builtEp?.questions || [])[0];
   cards.push({
     id: 'c6',
     badge: 'Exam Link',

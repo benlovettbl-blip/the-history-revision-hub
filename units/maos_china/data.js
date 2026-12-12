@@ -1030,107 +1030,112 @@ window.UNIT_DATA = {
           "explanation": "Exhausted by hyperinflation and Guomindang street executions, city residents welcomed disciplined PLA soldiers who refused to loot and slept on pavements."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "mc_l1_exam_q1",
-          "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1)",
-          "type": "edexcel_inference_4",
-          "question_type": "Edexcel Paper 3 Q1 Source Inference (4m)",
-          "marks": 4,
-          "spag_marks": 0,
-          "time_minutes": 5,
-          "paperCode": "Edexcel Paper 3 (1HI0/32)",
-          "inWorkbook": true,
-          "workbook_badge": "Workbook Task A · Q1 Inference (4m)",
-          "provenance_pill": "Source A · PLA on Nanjing Road (May 1949)",
-          "question": "Give two things you can infer from Source A about how the PLA behaved when entering towns and cities in 1949.",
-          "source_stimuli": [
-            {
-              "label": "Source A",
-              "image": "/images/maos_china/l01_s1_nanjing_road_pla_1949.jpg",
-              "caption": "PLA troops marching along Nanjing Road, Shanghai, May 1949 (Public Domain)."
-            }
-          ],
-          "prompt": "Make two distinct inferences in your own words, supporting each with a specific visual detail from Source A.",
-          "examiner_tip": "Do not include own knowledge or provenance in Q1. Pair each inference directly with a concrete detail visible in the photograph.",
-          "scaffolding": [
-            "Inference 1: What I can infer + visible detail from Source A.",
-            "Inference 2: A second distinct inference + visible detail from Source A."
-          ],
-          "model_tiers": {
-            "tier_1m": {
-              "title": "1/4 Simple Copying",
-              "score": "1 / 4 Marks",
-              "level": "Level 1 (Surface Description)",
-              "text": "<p>Source A shows lots of Communist soldiers marching down a wide street in Shanghai while crowds look at them from the shops.</p>",
-              "verdict": "Level 1 (1/4) — Describes what is visible without making clear inferences."
+      "exam_practice": {
+        "title": "Edexcel GCSE (9–1) Paper 3 (1HI0/32) Exam Practice",
+        "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1) + 12 marks · 18 mins (Edexcel Paper 3 Q2)",
+        "paper_code": "1HI0/32",
+        "questions": [
+          {
+            "id": "mc_l1_exam_q1",
+            "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1)",
+            "type": "edexcel_inference_4",
+            "question_type": "Edexcel Paper 3 Q1 Source Inference (4m)",
+            "marks": 4,
+            "spag_marks": 0,
+            "time_minutes": 5,
+            "paperCode": "Edexcel Paper 3 (1HI0/32)",
+            "inWorkbook": true,
+            "workbook_badge": "Workbook Task A · Q1 Inference (4m)",
+            "provenance_pill": "Source A · PLA on Nanjing Road (May 1949)",
+            "question": "Give two things you can infer from Source A about how the PLA behaved when entering towns and cities in 1949.",
+            "source_stimuli": [
+              {
+                "label": "Source A",
+                "image": "/images/maos_china/l01_s1_nanjing_road_pla_1949.jpg",
+                "caption": "PLA troops marching along Nanjing Road, Shanghai, May 1949 (Public Domain)."
+              }
+            ],
+            "prompt": "Make two distinct inferences in your own words, supporting each with a specific visual detail from Source A.",
+            "examiner_tip": "Do not include own knowledge or provenance in Q1. Pair each inference directly with a concrete detail visible in the photograph.",
+            "scaffolding": [
+              "Inference 1: What I can infer + visible detail from Source A.",
+              "Inference 2: A second distinct inference + visible detail from Source A."
+            ],
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Simple Copying",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Surface Description)",
+                "text": "<p>Source A shows lots of Communist soldiers marching down a wide street in Shanghai while crowds look at them from the shops.</p>",
+                "verdict": "Level 1 (1/4) — Describes what is visible without making clear inferences."
+              },
+              "tier_2m": {
+                "title": "2/4 One Supported Inference",
+                "score": "2 / 4 Marks",
+                "level": "Level 2 (Partial)",
+                "text": "<p>I can infer that the PLA troops were very well disciplined. This is shown by the soldiers marching in neat straight rows down Nanjing Road. Also, people watched them safely from the side of the street.</p>",
+                "verdict": "Level 2 (2/4) — One valid supported inference; second point stays descriptive."
+              },
+              "tier_4m": {
+                "title": "4/4 Two Supported Inferences",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 (Full Marks)",
+                "text": "<p>First, I can infer that Communist commanders enforced strict military discipline to reassure nervous civilians. This is shown in Source A by the PLA columns marching in orderly formation down Nanjing Road without breaking into closed shopfronts.</p><p>Second, I can infer that ordinary Shanghai residents were curious rather than fleeing in terror. This is shown by crowds standing calmly along the pavements watching the troops pass.</p>",
+                "verdict": "Level 2 (4/4) — Two distinct inferences clearly supported by visual details from Source A."
+              }
             },
-            "tier_2m": {
-              "title": "2/4 One Supported Inference",
-              "score": "2 / 4 Marks",
-              "level": "Level 2 (Partial)",
-              "text": "<p>I can infer that the PLA troops were very well disciplined. This is shown by the soldiers marching in neat straight rows down Nanjing Road. Also, people watched them safely from the side of the street.</p>",
-              "verdict": "Level 2 (2/4) — One valid supported inference; second point stays descriptive."
-            },
-            "tier_4m": {
-              "title": "4/4 Two Supported Inferences",
-              "score": "4 / 4 Marks",
-              "level": "Level 2 (Full Marks)",
-              "text": "<p>First, I can infer that Communist commanders enforced strict military discipline to reassure nervous civilians. This is shown in Source A by the PLA columns marching in orderly formation down Nanjing Road without breaking into closed shopfronts.</p><p>Second, I can infer that ordinary Shanghai residents were curious rather than fleeing in terror. This is shown by crowds standing calmly along the pavements watching the troops pass.</p>",
-              "verdict": "Level 2 (4/4) — Two distinct inferences clearly supported by visual details from Source A."
-            }
+            "model": "<p>First, I can infer that Communist commanders enforced strict military discipline to reassure nervous civilians. This is shown in Source A by the PLA columns marching in orderly formation down Nanjing Road without breaking into closed shopfronts.</p><p>Second, I can infer that ordinary Shanghai residents were curious rather than fleeing in terror. This is shown by crowds standing calmly along the pavements watching the troops pass.</p>"
           },
-          "model": "<p>First, I can infer that Communist commanders enforced strict military discipline to reassure nervous civilians. This is shown in Source A by the PLA columns marching in orderly formation down Nanjing Road without breaking into closed shopfronts.</p><p>Second, I can infer that ordinary Shanghai residents were curious rather than fleeing in terror. This is shown by crowds standing calmly along the pavements watching the troops pass.</p>"
-        },
-        {
-          "id": "mc_l1_exam_q2",
-          "tariff": "12 marks · 18 mins (Edexcel Paper 3 Q2)",
-          "type": "edexcel_12m_explain",
-          "question_type": "Edexcel Paper 3 Q2 Explain Why (12m)",
-          "marks": 12,
-          "spag_marks": 0,
-          "time_minutes": 18,
-          "paperCode": "Edexcel Paper 3 (1HI0/32)",
-          "inWorkbook": true,
-          "workbook_badge": "Workbook Task B · Q2 Explain Why (12m)",
-          "question": "Explain why Mao and the CCP succeeded in the Civil War between 1945 and 1949.",
-          "stimulus": [
-            "Leadership and military factors",
-            "Unrest in the towns and cities"
-          ],
-          "prompt": "Write 3 developed PEEL paragraphs covering both stimulus bullets plus one own-knowledge factor, ending each paragraph with a clear causal link.",
-          "examiner_tip": "Cover 3 distinct aspects of content to unlock Level 4 (10–12/12). End every paragraph by tying directly back to why the CCP succeeded.",
-          "scaffolding": [
-            "Paragraph 1 — Mao’s Leadership: Mobile retreats (Yan’an 1947) & rural land redistribution recruiting millions.",
-            "Paragraph 2 — Military Factors: Lin Biao in Manchuria, captured US artillery & 5m peasant helpers at Huaihai (1948–49).",
-            "Paragraph 3 — Unrest in the Towns and Cities: Hyperinflation ruining savings, strikes & Guomindang police brutality."
-          ],
-          "model_tiers": {
-            "tier_4m": {
-              "title": "4–5/12 Simple Outline",
-              "score": "5 / 12 Marks",
-              "level": "Level 2 (Narrative Description)",
-              "text": "<p>Mao and the CCP succeeded in the Civil War because Mao was a patient leader who left Yan’an and shared out landlord estates to poor peasants. Also, the PLA won major battles in Manchuria and Huaihai during 1948 and 1949. Finally, runaway hyperinflation ruined ordinary families inside Nationalist towns and cities, so strikes broke out and people lost faith in Chiang Kai-shek’s weak rule.</p>",
-              "verdict": "Level 2 (5/12) — Accurate points stated briefly without developed explanation or sustained causal links."
+          {
+            "id": "mc_l1_exam_q2",
+            "tariff": "12 marks · 18 mins (Edexcel Paper 3 Q2)",
+            "type": "edexcel_12m_explain",
+            "question_type": "Edexcel Paper 3 Q2 Explain Why (12m)",
+            "marks": 12,
+            "spag_marks": 0,
+            "time_minutes": 18,
+            "paperCode": "Edexcel Paper 3 (1HI0/32)",
+            "inWorkbook": true,
+            "workbook_badge": "Workbook Task B · Q2 Explain Why (12m)",
+            "question": "Explain why Mao and the CCP succeeded in the Civil War between 1945 and 1949.",
+            "stimulus": [
+              "Leadership and military factors",
+              "Unrest in the towns and cities"
+            ],
+            "prompt": "Write 3 developed PEEL paragraphs covering both stimulus bullets plus one own-knowledge factor, ending each paragraph with a clear causal link.",
+            "examiner_tip": "Cover 3 distinct aspects of content to unlock Level 4 (10–12/12). End every paragraph by tying directly back to why the CCP succeeded.",
+            "scaffolding": [
+              "Paragraph 1 — Mao’s Leadership: Mobile retreats (Yan’an 1947) & rural land redistribution recruiting millions.",
+              "Paragraph 2 — Military Factors: Lin Biao in Manchuria, captured US artillery & 5m peasant helpers at Huaihai (1948–49).",
+              "Paragraph 3 — Unrest in the Towns and Cities: Hyperinflation ruining savings, strikes & Guomindang police brutality."
+            ],
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4–5/12 Simple Outline",
+                "score": "5 / 12 Marks",
+                "level": "Level 2 (Narrative Description)",
+                "text": "<p>Mao and the CCP succeeded in the Civil War because Mao was a patient leader who left Yan’an and shared out landlord estates to poor peasants. Also, the PLA won major battles in Manchuria and Huaihai during 1948 and 1949. Finally, runaway hyperinflation ruined ordinary families inside Nationalist towns and cities, so strikes broke out and people lost faith in Chiang Kai-shek’s weak rule.</p>",
+                "verdict": "Level 2 (5/12) — Accurate points stated briefly without developed explanation or sustained causal links."
+              },
+              "tier_8m": {
+                "title": "8/12 Strong Detail, Thin Bookends",
+                "score": "8 / 12 Marks",
+                "level": "Level 3 (Developed Explanation)",
+                "text": "<p>First, Mao’s leadership turned early weakness into growing rural strength. In March 1947, Mao calmly evacuated his wartime base at Yan’an rather than lose trained divisions defending fixed towns, forcing Chiang Kai-shek’s armies to stretch thin along vulnerable northern railways. Meanwhile, CCP cadres distributed landlords’ fields to poor villagers, persuading millions of peasants to join the army or carry vital supplies.</p><p>Second, military factors swung victory decisively in 1948–49. Reorganised under General Lin Biao into the disciplined People’s Liberation Army, Communist units mastered conventional warfare using captured Japanese and American heavy artillery. Cutting Manchurian railways cost Chiang 470,000 troops, while the Huaihai Campaign used five million peasant supply helpers to crush half a million more as coerced conscripts deserted.</p><p>Finally, unrest in the towns and cities crippled the Guomindang from within. Printing reckless paper money sparked runaway hyperinflation that wiped out urban savings and ignited worker strikes and student peace marches across Nanjing and Shanghai. Brutal Nationalist police arrests alienated merchants, whereas disciplined PLA soldiers bought food fairly without looting shops.</p>",
+                "verdict": "Level 3 (8/12) — Solid knowledge across 3 aspects; explicit causal wrap-ups lift to Level 4."
+              },
+              "tier_12m": {
+                "title": "12/12 Analytical PEEL Bookends",
+                "score": "12 / 12 Marks",
+                "level": "Level 4 (Sustained Causal Analysis)",
+                "text": "<p>One major reason Mao and the CCP succeeded in the Civil War was Mao’s patient strategic leadership. Although the Guomindang started in 1945 with three million soldiers and United States equipment, Mao avoided suicidal pitched battles for northern cities and evacuated Yan’an in 1947 to overstretch Nationalist railway supply lines. Simultaneously, redistributing landlords’ estates across liberated countryside turned poor peasants into millions of motivated recruits and spies, whereas Chiang’s rigid personal command alienated field officers. Therefore, Mao’s leadership caused CCP success because it turned early inferiority into deep rural support while wearing down Chiang’s best armies.</p><p>A second decisive factor was superior military organisation and battlefield performance by 1948–49. Reorganised into the People’s Liberation Army under skilled generals like Lin Biao, Communist forces shifted smoothly to conventional siege warfare using captured Japanese and American artillery. In Manchuria and at the crucial Huaihai Campaign, PLA encirclements destroyed nearly one million Nationalist troops backed by five million peasant cart-pushers, whereas forcibly conscripted Guomindang regiments surrendered or starved. Thus, military factors guaranteed CCP success by breaking Nationalist armed power before crossing the Yangtze in April 1949.</p><p>Finally, unrest in the towns and cities fatally hollowed out Chiang’s regime behind front lines. Printing vast paper currency unleashed runaway hyperinflation that doubled rice prices within days and wiped out urban savings. When factory workers struck and students marched for peace, Nationalist secret police responded with mass arrests and street executions—alienating merchants who later welcomed disciplined PLA troops in Shanghai. Consequently, unrest in the towns and cities sealed CCP triumph by leaving Chiang without loyal cities, taxes, or morale by October 1949.</p>",
+                "verdict": "Level 4 (12/12) — Three developed PEEL paragraphs with precise factual detail and explicit wrap-up links."
+              }
             },
-            "tier_8m": {
-              "title": "8/12 Strong Detail, Thin Bookends",
-              "score": "8 / 12 Marks",
-              "level": "Level 3 (Developed Explanation)",
-              "text": "<p>First, Mao’s leadership turned early weakness into growing rural strength. In March 1947, Mao calmly evacuated his wartime base at Yan’an rather than lose trained divisions defending fixed towns, forcing Chiang Kai-shek’s armies to stretch thin along vulnerable northern railways. Meanwhile, CCP cadres distributed landlords’ fields to poor villagers, persuading millions of peasants to join the army or carry vital supplies.</p><p>Second, military factors swung victory decisively in 1948–49. Reorganised under General Lin Biao into the disciplined People’s Liberation Army, Communist units mastered conventional warfare using captured Japanese and American heavy artillery. Cutting Manchurian railways cost Chiang 470,000 troops, while the Huaihai Campaign used five million peasant supply helpers to crush half a million more as coerced conscripts deserted.</p><p>Finally, unrest in the towns and cities crippled the Guomindang from within. Printing reckless paper money sparked runaway hyperinflation that wiped out urban savings and ignited worker strikes and student peace marches across Nanjing and Shanghai. Brutal Nationalist police arrests alienated merchants, whereas disciplined PLA soldiers bought food fairly without looting shops.</p>",
-              "verdict": "Level 3 (8/12) — Solid knowledge across 3 aspects; explicit causal wrap-ups lift to Level 4."
-            },
-            "tier_12m": {
-              "title": "12/12 Analytical PEEL Bookends",
-              "score": "12 / 12 Marks",
-              "level": "Level 4 (Sustained Causal Analysis)",
-              "text": "<p>One major reason Mao and the CCP succeeded in the Civil War was Mao’s patient strategic leadership. Although the Guomindang started in 1945 with three million soldiers and United States equipment, Mao avoided suicidal pitched battles for northern cities and evacuated Yan’an in 1947 to overstretch Nationalist railway supply lines. Simultaneously, redistributing landlords’ estates across liberated countryside turned poor peasants into millions of motivated recruits and spies, whereas Chiang’s rigid personal command alienated field officers. Therefore, Mao’s leadership caused CCP success because it turned early inferiority into deep rural support while wearing down Chiang’s best armies.</p><p>A second decisive factor was superior military organisation and battlefield performance by 1948–49. Reorganised into the People’s Liberation Army under skilled generals like Lin Biao, Communist forces shifted smoothly to conventional siege warfare using captured Japanese and American artillery. In Manchuria and at the crucial Huaihai Campaign, PLA encirclements destroyed nearly one million Nationalist troops backed by five million peasant cart-pushers, whereas forcibly conscripted Guomindang regiments surrendered or starved. Thus, military factors guaranteed CCP success by breaking Nationalist armed power before crossing the Yangtze in April 1949.</p><p>Finally, unrest in the towns and cities fatally hollowed out Chiang’s regime behind front lines. Printing vast paper currency unleashed runaway hyperinflation that doubled rice prices within days and wiped out urban savings. When factory workers struck and students marched for peace, Nationalist secret police responded with mass arrests and street executions—alienating merchants who later welcomed disciplined PLA troops in Shanghai. Consequently, unrest in the towns and cities sealed CCP triumph by leaving Chiang without loyal cities, taxes, or morale by October 1949.</p>",
-              "verdict": "Level 4 (12/12) — Three developed PEEL paragraphs with precise factual detail and explicit wrap-up links."
-            }
-          },
-          "model": "<p>One major reason Mao and the CCP succeeded in the Civil War was Mao’s patient strategic leadership. Although the Guomindang started in 1945 with three million soldiers and United States equipment, Mao avoided suicidal pitched battles for northern cities and evacuated Yan’an in 1947 to overstretch Nationalist railway supply lines. Simultaneously, redistributing landlords’ estates across liberated countryside turned poor peasants into millions of motivated recruits and spies, whereas Chiang’s rigid personal command alienated field officers. Therefore, Mao’s leadership caused CCP success because it turned early inferiority into deep rural support while wearing down Chiang’s best armies.</p><p>A second decisive factor was superior military organisation and battlefield performance by 1948–49. Reorganised into the People’s Liberation Army under skilled generals like Lin Biao, Communist forces shifted smoothly to conventional siege warfare using captured Japanese and American artillery. In Manchuria and at the crucial Huaihai Campaign, PLA encirclements destroyed nearly one million Nationalist troops backed by five million peasant cart-pushers, whereas forcibly conscripted Guomindang regiments surrendered or starved. Thus, military factors guaranteed CCP success by breaking Nationalist armed power before crossing the Yangtze in April 1949.</p><p>Finally, unrest in the towns and cities fatally hollowed out Chiang’s regime behind front lines. Printing vast paper currency unleashed runaway hyperinflation that doubled rice prices within days and wiped out urban savings. When factory workers struck and students marched for peace, Nationalist secret police responded with mass arrests and street executions—alienating merchants who later welcomed disciplined PLA troops in Shanghai. Consequently, unrest in the towns and cities sealed CCP triumph by leaving Chiang without loyal cities, taxes, or morale by October 1949.</p>"
-        }
-      ],
+            "model": "<p>One major reason Mao and the CCP succeeded in the Civil War was Mao’s patient strategic leadership. Although the Guomindang started in 1945 with three million soldiers and United States equipment, Mao avoided suicidal pitched battles for northern cities and evacuated Yan’an in 1947 to overstretch Nationalist railway supply lines. Simultaneously, redistributing landlords’ estates across liberated countryside turned poor peasants into millions of motivated recruits and spies, whereas Chiang’s rigid personal command alienated field officers. Therefore, Mao’s leadership caused CCP success because it turned early inferiority into deep rural support while wearing down Chiang’s best armies.</p><p>A second decisive factor was superior military organisation and battlefield performance by 1948–49. Reorganised into the People’s Liberation Army under skilled generals like Lin Biao, Communist forces shifted smoothly to conventional siege warfare using captured Japanese and American artillery. In Manchuria and at the crucial Huaihai Campaign, PLA encirclements destroyed nearly one million Nationalist troops backed by five million peasant cart-pushers, whereas forcibly conscripted Guomindang regiments surrendered or starved. Thus, military factors guaranteed CCP success by breaking Nationalist armed power before crossing the Yangtze in April 1949.</p><p>Finally, unrest in the towns and cities fatally hollowed out Chiang’s regime behind front lines. Printing vast paper currency unleashed runaway hyperinflation that doubled rice prices within days and wiped out urban savings. When factory workers struck and students marched for peace, Nationalist secret police responded with mass arrests and street executions—alienating merchants who later welcomed disciplined PLA troops in Shanghai. Consequently, unrest in the towns and cities sealed CCP triumph by leaving Chiang without loyal cities, taxes, or morale by October 1949.</p>"
+          }
+        ]
+      },
       "teacher_notes": {
         "primer": "In KT 1.1, pupils weigh the 1945–46 starting balance (Nationalist 3:1 numerical and US equipment advantage vs CCP rural cohesion) and trace how Mao’s leadership, PLA military victories in Manchuria and Huaihai, and urban hyperinflation unrest produced PRC victory in October 1949.",
         "curriculum_link": "Key topic 1: Establishing communist rule, 1945–59 — 1. The Civil War, 1945–49.",
@@ -1226,19 +1231,19 @@ window.UNIT_DATA = {
               "kicker": "KT 1.1 • MAO’S LEADERSHIP",
               "steps": [
                 {
-                  "label": "Mao’s Leaders…",
+                  "label": "Mao’s Leadership",
                   "sub1": "1946–1947",
-                  "sub2": "Trading Yan’an to…"
+                  "sub2": "Yan’an mobility"
                 },
                 {
                   "label": "Key Driver",
-                  "sub1": "Mao Zedong & Rura…",
-                  "sub2": "Land Pledges & Mo…"
+                  "sub1": "Mao & Rural Cadres",
+                  "sub2": "Land for Recruits"
                 },
                 {
                   "label": "Causal Shift",
-                  "sub1": "On the battlefiel…",
-                  "sub2": "Causes of success…"
+                  "sub1": "On the battlefield",
+                  "sub2": "Rural mobilisation"
                 }
               ]
             }
@@ -1282,12 +1287,12 @@ window.UNIT_DATA = {
               "rightHeader": "✗ IMPACT / RESISTANCE",
               "leftItems": [
                 {
-                  "title": "Urban Workers, Stud…",
+                  "title": "Workers & Students",
                   "sub": "Hyperinflation & Strikes"
                 },
                 {
                   "title": "Core Measure",
-                  "sub": "Runaway hyperinflation,…"
+                  "sub": "Runaway hyperinflation"
                 }
               ],
               "rightItems": [
@@ -1502,18 +1507,6 @@ window.UNIT_DATA = {
           "id": "lesson_1_fc_6",
           "front": "Taiwan",
           "back": "Offshore island to which Chiang Kai-shek’s defeated Nationalist government and two million followers fled in 1949."
-        }
-      ],
-      "tasks": [
-        {
-          "id": "lesson_1_task_1",
-          "title": "Verso 5-Stage Chronological Spine",
-          "instruction": "Complete the 5-stage causal table using paragraphs from Blocks 1–5."
-        },
-        {
-          "id": "lesson_1_task_2",
-          "title": "Recto Topic-Led Deep Thinking Task",
-          "instruction": "Answer all 5 Cornell Stage Questions and complete the Paper 3 written practice on KT 1.1: The Civil War, 1945–49."
         }
       ],
       "utility_starters": [
@@ -2146,107 +2139,112 @@ window.UNIT_DATA = {
           "explanation": "Democratic centralism meant anyone resisting Politburo rulings risked dismissal or purge like Gao Gang."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "mc_l2_exam_q1",
-          "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1)",
-          "type": "edexcel_inference_4",
-          "question_type": "Edexcel Paper 3 Q1 Source Inference (4m)",
-          "marks": 4,
-          "spag_marks": 0,
-          "time_minutes": 5,
-          "paperCode": "Edexcel Paper 3 (1HI0/32)",
-          "inWorkbook": true,
-          "workbook_badge": "Workbook Task A · Q1 Inference (4m)",
-          "provenance_pill": "Source A · 1954 Constitution Seminar",
-          "question": "Give two things you can infer from Source A about how the CCP presented its system of government in 1954.",
-          "source_stimuli": [
-            {
-              "label": "Source A",
-              "image": "/images/maos_china/l02_s1_constitution_1954_draft.jpg",
-              "caption": "Group 8 of the 1954 Constitution drafting discussions in Beijing (Public Domain)."
-            }
-          ],
-          "prompt": "Make two distinct inferences in your own words, each backed by a visible detail from Source A.",
-          "examiner_tip": "Focus solely on deductions from Source A without adding own knowledge or provenance.",
-          "scaffolding": [
-            "Inference 1: Deduction about broad consultation + visible group detail.",
-            "Inference 2: Deduction about formality/inclusion + visible seating/banner detail."
-          ],
-          "model_tiers": {
-            "tier_1m": {
-              "title": "1/4 Surface Detail",
-              "score": "1 / 4 Marks",
-              "level": "Level 1 (Description)",
-              "text": "<p>Source A shows a large group of people sitting together in rows beneath a banner at a Constitution meeting in Beijing in 1954.</p>",
-              "verdict": "Level 1 (1/4) — Describes the photo without making genuine inferences."
+      "exam_practice": {
+        "title": "Edexcel GCSE (9–1) Paper 3 (1HI0/32) Exam Practice",
+        "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1) + 12 marks · 18 mins (Edexcel Paper 3 Q2)",
+        "paper_code": "1HI0/32",
+        "questions": [
+          {
+            "id": "mc_l2_exam_q1",
+            "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1)",
+            "type": "edexcel_inference_4",
+            "question_type": "Edexcel Paper 3 Q1 Source Inference (4m)",
+            "marks": 4,
+            "spag_marks": 0,
+            "time_minutes": 5,
+            "paperCode": "Edexcel Paper 3 (1HI0/32)",
+            "inWorkbook": true,
+            "workbook_badge": "Workbook Task A · Q1 Inference (4m)",
+            "provenance_pill": "Source A · 1954 Constitution Seminar",
+            "question": "Give two things you can infer from Source A about how the CCP presented its system of government in 1954.",
+            "source_stimuli": [
+              {
+                "label": "Source A",
+                "image": "/images/maos_china/l02_s1_constitution_1954_draft.jpg",
+                "caption": "Group 8 of the 1954 Constitution drafting discussions in Beijing (Public Domain)."
+              }
+            ],
+            "prompt": "Make two distinct inferences in your own words, each backed by a visible detail from Source A.",
+            "examiner_tip": "Focus solely on deductions from Source A without adding own knowledge or provenance.",
+            "scaffolding": [
+              "Inference 1: Deduction about broad consultation + visible group detail.",
+              "Inference 2: Deduction about formality/inclusion + visible seating/banner detail."
+            ],
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Surface Detail",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Description)",
+                "text": "<p>Source A shows a large group of people sitting together in rows beneath a banner at a Constitution meeting in Beijing in 1954.</p>",
+                "verdict": "Level 1 (1/4) — Describes the photo without making genuine inferences."
+              },
+              "tier_2m": {
+                "title": "2/4 One Supported Inference",
+                "score": "2 / 4 Marks",
+                "level": "Level 2 (Partial)",
+                "text": "<p>I can infer that the CCP wanted the 1954 Constitution to look carefully discussed by many groups. This is shown by dozens of delegates, including women and older scholars, gathered together in rows.</p>",
+                "verdict": "Level 2 (2/4) — One supported inference; needs a second distinct inference for 4/4."
+              },
+              "tier_4m": {
+                "title": "4/4 Two Supported Inferences",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 (Full Marks)",
+                "text": "<p>First, I can infer that the CCP wanted the new 1954 Constitution to appear widely consulted rather than imposed by one ruler. This is shown in Source A by a large mixed assembly of older scholars, women, and younger cadres seated together at a formal seminar.</p><p>Second, I can infer that leaders treated the drafting process as a serious public showcase. This is shown by the formal posed photograph beneath an official commemorative banner.</p>",
+                "verdict": "Level 2 (4/4) — Two distinct, supported inferences drawn cleanly from Source A."
+              }
             },
-            "tier_2m": {
-              "title": "2/4 One Supported Inference",
-              "score": "2 / 4 Marks",
-              "level": "Level 2 (Partial)",
-              "text": "<p>I can infer that the CCP wanted the 1954 Constitution to look carefully discussed by many groups. This is shown by dozens of delegates, including women and older scholars, gathered together in rows.</p>",
-              "verdict": "Level 2 (2/4) — One supported inference; needs a second distinct inference for 4/4."
-            },
-            "tier_4m": {
-              "title": "4/4 Two Supported Inferences",
-              "score": "4 / 4 Marks",
-              "level": "Level 2 (Full Marks)",
-              "text": "<p>First, I can infer that the CCP wanted the new 1954 Constitution to appear widely consulted rather than imposed by one ruler. This is shown in Source A by a large mixed assembly of older scholars, women, and younger cadres seated together at a formal seminar.</p><p>Second, I can infer that leaders treated the drafting process as a serious public showcase. This is shown by the formal posed photograph beneath an official commemorative banner.</p>",
-              "verdict": "Level 2 (4/4) — Two distinct, supported inferences drawn cleanly from Source A."
-            }
+            "model": "<p>First, I can infer that the CCP wanted the new 1954 Constitution to appear widely consulted rather than imposed by one ruler. This is shown in Source A by a large mixed assembly of older scholars, women, and younger cadres seated together at a formal seminar.</p><p>Second, I can infer that leaders treated the drafting process as a serious public showcase. This is shown by the formal posed photograph beneath an official commemorative banner.</p>"
           },
-          "model": "<p>First, I can infer that the CCP wanted the new 1954 Constitution to appear widely consulted rather than imposed by one ruler. This is shown in Source A by a large mixed assembly of older scholars, women, and younger cadres seated together at a formal seminar.</p><p>Second, I can infer that leaders treated the drafting process as a serious public showcase. This is shown by the formal posed photograph beneath an official commemorative banner.</p>"
-        },
-        {
-          "id": "mc_l2_exam_q2",
-          "tariff": "12 marks · 18 mins (Edexcel Paper 3 Q2)",
-          "type": "edexcel_12m_explain",
-          "question_type": "Edexcel Paper 3 Q2 Explain Why (12m)",
-          "marks": 12,
-          "spag_marks": 0,
-          "time_minutes": 18,
-          "paperCode": "Edexcel Paper 3 (1HI0/32)",
-          "inWorkbook": true,
-          "workbook_badge": "Workbook Task B · Q2 Explain Why (12m)",
-          "question": "Explain why the CCP was able to establish strong government control across China between 1949 and 1954.",
-          "stimulus": [
-            "Democratic centralism",
-            "New mass party membership"
-          ],
-          "prompt": "Write 3 developed PEEL paragraphs covering democratic centralism, mass party membership, and Mao’s dominant position.",
-          "examiner_tip": "Use all three aspects explicitly and close each paragraph with an unmistakable wrap-up Link.",
-          "scaffolding": [
-            "Paragraph 1 — Democratic Centralism: Politburo monopoly inside 1954 Constitution & Gao Gang purge.",
-            "Paragraph 2 — New Mass Party Membership: Expansion to 6m+ cadres, danwei work units & street committees.",
-            "Paragraph 3 — Mao’s Dominant Position: Long March prestige, Party/State/PLA posts & Korean War standing."
-          ],
-          "model_tiers": {
-            "tier_4m": {
-              "title": "4–5/12 Simple Summary",
-              "score": "5 / 12 Marks",
-              "level": "Level 2 (Description)",
-              "text": "<p>The CCP established strong government control because democratic centralism meant every local committee had to obey decisions from Beijing leaders without arguing. Also, the CCP recruited millions of new party members to staff danwei work units and street committees inside towns. Finally, Mao was respected as a powerful Chairman after 1949 and the Korean War.</p>",
-              "verdict": "Level 2 (5/12) — Identifies relevant factors briefly without developed explanation."
+          {
+            "id": "mc_l2_exam_q2",
+            "tariff": "12 marks · 18 mins (Edexcel Paper 3 Q2)",
+            "type": "edexcel_12m_explain",
+            "question_type": "Edexcel Paper 3 Q2 Explain Why (12m)",
+            "marks": 12,
+            "spag_marks": 0,
+            "time_minutes": 18,
+            "paperCode": "Edexcel Paper 3 (1HI0/32)",
+            "inWorkbook": true,
+            "workbook_badge": "Workbook Task B · Q2 Explain Why (12m)",
+            "question": "Explain why the CCP was able to establish strong government control across China between 1949 and 1954.",
+            "stimulus": [
+              "Democratic centralism",
+              "New mass party membership"
+            ],
+            "prompt": "Write 3 developed PEEL paragraphs covering democratic centralism, mass party membership, and Mao’s dominant position.",
+            "examiner_tip": "Use all three aspects explicitly and close each paragraph with an unmistakable wrap-up Link.",
+            "scaffolding": [
+              "Paragraph 1 — Democratic Centralism: Politburo monopoly inside 1954 Constitution & Gao Gang purge.",
+              "Paragraph 2 — New Mass Party Membership: Expansion to 6m+ cadres, danwei work units & street committees.",
+              "Paragraph 3 — Mao’s Dominant Position: Long March prestige, Party/State/PLA posts & Korean War standing."
+            ],
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4–5/12 Simple Summary",
+                "score": "5 / 12 Marks",
+                "level": "Level 2 (Description)",
+                "text": "<p>The CCP established strong government control because democratic centralism meant every local committee had to obey decisions from Beijing leaders without arguing. Also, the CCP recruited millions of new party members to staff danwei work units and street committees inside towns. Finally, Mao was respected as a powerful Chairman after 1949 and the Korean War.</p>",
+                "verdict": "Level 2 (5/12) — Identifies relevant factors briefly without developed explanation."
+              },
+              "tier_8m": {
+                "title": "8/12 Clear Knowledge, Missing Links",
+                "score": "8 / 12 Marks",
+                "level": "Level 3 (Developed Explanation)",
+                "text": "<p>First, democratic centralism guaranteed tight obedience from top to bottom inside the Chinese state. Although small non-Communist groups attended the September 1949 CPPCC united front and local branches discussed plans on paper, real national decisions stayed tightly locked inside Mao Zedong’s Politburo Standing Committee. Once Beijing issued orders, every lower committee obeyed without argument, enforced sharply when regional Manchurian boss Gao Gang was purged in 1954 as a warning against rival factions.</p><p>Second, new mass party membership expanded direct CCP control straight into everyday city and village neighbourhoods. Growing rapidly from 4.5 million to over six million members by 1954—and climbing toward ten million soon after—newly trained cadres and Communist Youth League recruits staffed urban danwei work units and alleyway street committees, controlling flats, food ration cards, travel passes, and marriage permissions across half a billion citizens.</p><p>Third, Mao Zedong’s dominant personal position held government ministries, army generals, and regional committees together. Holding Party Chairmanship, State Presidency, and supreme military command simultaneously while holding American forces to a stalemate in the 1950–53 Korean War gave Mao unmatched prestige that senior Politburo colleagues dared not challenge.</p>",
+                "verdict": "Level 3 (8/12) — Accurate 3-aspect explanation; explicit causal bookends elevate to Level 4."
+              },
+              "tier_12m": {
+                "title": "12/12 Full Analytical PEEL",
+                "score": "12 / 12 Marks",
+                "level": "Level 4 (Sustained Causal Analysis)",
+                "text": "<p>One decisive reason the CCP established strong government control across China was Lenin’s strict rule of democratic centralism. Although the 1949 CPPCC united front alongside minority figures such as Soong Ching-ling and the 1954 Constitution projected wide democratic consultation, real power remained tightly locked inside Mao Zedong’s inner Politburo Standing Committee. Under democratic centralism, lower party branches could debate proposals briefly on paper, yet once Beijing decided national policy every regional Military-Administrative Committee owed total obedience downward or faced swift purge, demonstrated starkly by Gao Gang’s 1954 downfall. Therefore, democratic centralism established strong government control by preventing regional bosses or minority parties from blocking central commands.</p><p>A second crucial factor was the rapid growth of new mass party membership between 1949 and 1954. CCP ranks expanded swiftly from 4.5 million to over six million members, reinforced by ambitious youth entering the Communist Youth League. These disciplined cadres staffed every urban danwei work unit and neighbourhood street committee, directly controlling daily food rations, flats, travel passes, and marriage permits while watching neighbours’ visitors. Consequently, new mass party membership gave Beijing intrusive daily supervision over half a billion ordinary citizens.</p><p>Finally, Mao Zedong’s unchallenged dominant position held Party, army, and state ministries tightly unified. Revered for surviving the Long March and leading the 1949 Civil War triumph, Mao simultaneously held Party Chairmanship, State Presidency, and army command. Overseeing the 1950–53 Korean War stalemate against United States forces silenced hesitant colleagues completely. Thus, Mao’s dominant position secured strong CCP government control by uniting every lever of power beneath one unassailable leader by 1954.</p>",
+                "verdict": "Level 4 (12/12) — Rich 3-aspect explanation with exact factual precision and unmistakable PEEL bookends."
+              }
             },
-            "tier_8m": {
-              "title": "8/12 Clear Knowledge, Missing Links",
-              "score": "8 / 12 Marks",
-              "level": "Level 3 (Developed Explanation)",
-              "text": "<p>First, democratic centralism guaranteed tight obedience from top to bottom inside the Chinese state. Although small non-Communist groups attended the September 1949 CPPCC united front and local branches discussed plans on paper, real national decisions stayed tightly locked inside Mao Zedong’s Politburo Standing Committee. Once Beijing issued orders, every lower committee obeyed without argument, enforced sharply when regional Manchurian boss Gao Gang was purged in 1954 as a warning against rival factions.</p><p>Second, new mass party membership expanded direct CCP control straight into everyday city and village neighbourhoods. Growing rapidly from 4.5 million to over six million members by 1954—and climbing toward ten million soon after—newly trained cadres and Communist Youth League recruits staffed urban danwei work units and alleyway street committees, controlling flats, food ration cards, travel passes, and marriage permissions across half a billion citizens.</p><p>Third, Mao Zedong’s dominant personal position held government ministries, army generals, and regional committees together. Holding Party Chairmanship, State Presidency, and supreme military command simultaneously while holding American forces to a stalemate in the 1950–53 Korean War gave Mao unmatched prestige that senior Politburo colleagues dared not challenge.</p>",
-              "verdict": "Level 3 (8/12) — Accurate 3-aspect explanation; explicit causal bookends elevate to Level 4."
-            },
-            "tier_12m": {
-              "title": "12/12 Full Analytical PEEL",
-              "score": "12 / 12 Marks",
-              "level": "Level 4 (Sustained Causal Analysis)",
-              "text": "<p>One decisive reason the CCP established strong government control across China was Lenin’s strict rule of democratic centralism. Although the 1949 CPPCC united front alongside minority figures such as Soong Ching-ling and the 1954 Constitution projected wide democratic consultation, real power remained tightly locked inside Mao Zedong’s inner Politburo Standing Committee. Under democratic centralism, lower party branches could debate proposals briefly on paper, yet once Beijing decided national policy every regional Military-Administrative Committee owed total obedience downward or faced swift purge, demonstrated starkly by Gao Gang’s 1954 downfall. Therefore, democratic centralism established strong government control by preventing regional bosses or minority parties from blocking central commands.</p><p>A second crucial factor was the rapid growth of new mass party membership between 1949 and 1954. CCP ranks expanded swiftly from 4.5 million to over six million members, reinforced by ambitious youth entering the Communist Youth League. These disciplined cadres staffed every urban danwei work unit and neighbourhood street committee, directly controlling daily food rations, flats, travel passes, and marriage permits while watching neighbours’ visitors. Consequently, new mass party membership gave Beijing intrusive daily supervision over half a billion ordinary citizens.</p><p>Finally, Mao Zedong’s unchallenged dominant position held Party, army, and state ministries tightly unified. Revered for surviving the Long March and leading the 1949 Civil War triumph, Mao simultaneously held Party Chairmanship, State Presidency, and army command. Overseeing the 1950–53 Korean War stalemate against United States forces silenced hesitant colleagues completely. Thus, Mao’s dominant position secured strong CCP government control by uniting every lever of power beneath one unassailable leader by 1954.</p>",
-              "verdict": "Level 4 (12/12) — Rich 3-aspect explanation with exact factual precision and unmistakable PEEL bookends."
-            }
-          },
-          "model": "<p>One decisive reason the CCP established strong government control across China was Lenin’s strict rule of democratic centralism. Although the 1949 CPPCC united front alongside minority figures such as Soong Ching-ling and the 1954 Constitution projected wide democratic consultation, real power remained tightly locked inside Mao Zedong’s inner Politburo Standing Committee. Under democratic centralism, lower party branches could debate proposals briefly on paper, yet once Beijing decided national policy every regional Military-Administrative Committee owed total obedience downward or faced swift purge, demonstrated starkly by Gao Gang’s 1954 downfall. Therefore, democratic centralism established strong government control by preventing regional bosses or minority parties from blocking central commands.</p><p>A second crucial factor was the rapid growth of new mass party membership between 1949 and 1954. CCP ranks expanded swiftly from 4.5 million to over six million members, reinforced by ambitious youth entering the Communist Youth League. These disciplined cadres staffed every urban danwei work unit and neighbourhood street committee, directly controlling daily food rations, flats, travel passes, and marriage permits while watching neighbours’ visitors. Consequently, new mass party membership gave Beijing intrusive daily supervision over half a billion ordinary citizens.</p><p>Finally, Mao Zedong’s unchallenged dominant position held Party, army, and state ministries tightly unified. Revered for surviving the Long March and leading the 1949 Civil War triumph, Mao simultaneously held Party Chairmanship, State Presidency, and army command. Overseeing the 1950–53 Korean War stalemate against United States forces silenced hesitant colleagues completely. Thus, Mao’s dominant position secured strong CCP government control by uniting every lever of power beneath one unassailable leader by 1954.</p>"
-        }
-      ],
+            "model": "<p>One decisive reason the CCP established strong government control across China was Lenin’s strict rule of democratic centralism. Although the 1949 CPPCC united front alongside minority figures such as Soong Ching-ling and the 1954 Constitution projected wide democratic consultation, real power remained tightly locked inside Mao Zedong’s inner Politburo Standing Committee. Under democratic centralism, lower party branches could debate proposals briefly on paper, yet once Beijing decided national policy every regional Military-Administrative Committee owed total obedience downward or faced swift purge, demonstrated starkly by Gao Gang’s 1954 downfall. Therefore, democratic centralism established strong government control by preventing regional bosses or minority parties from blocking central commands.</p><p>A second crucial factor was the rapid growth of new mass party membership between 1949 and 1954. CCP ranks expanded swiftly from 4.5 million to over six million members, reinforced by ambitious youth entering the Communist Youth League. These disciplined cadres staffed every urban danwei work unit and neighbourhood street committee, directly controlling daily food rations, flats, travel passes, and marriage permits while watching neighbours’ visitors. Consequently, new mass party membership gave Beijing intrusive daily supervision over half a billion ordinary citizens.</p><p>Finally, Mao Zedong’s unchallenged dominant position held Party, army, and state ministries tightly unified. Revered for surviving the Long March and leading the 1949 Civil War triumph, Mao simultaneously held Party Chairmanship, State Presidency, and army command. Overseeing the 1950–53 Korean War stalemate against United States forces silenced hesitant colleagues completely. Thus, Mao’s dominant position secured strong CCP government control by uniting every lever of power beneath one unassailable leader by 1954.</p>"
+          }
+        ]
+      },
       "teacher_notes": {
         "primer": "KT 1.2 unpacks Mao’s peasant-focused Marxist ideology and unrivalled prestige, contrasted with the real machinery of the CCP state: the CPPCC united-front mask, mass recruitment (4.5m to 6m+), danwei/street committees, and Leninist democratic centralism.",
         "curriculum_link": "Key topic 1: Establishing communist rule, 1945–59 — 2. Communist rule.",
@@ -2342,19 +2340,19 @@ window.UNIT_DATA = {
               "kicker": "KT 1.2 • DOMINANT POSITION",
               "steps": [
                 {
-                  "label": "Dominant Posi…",
+                  "label": "Dominant Rule",
                   "sub1": "1949–1954",
-                  "sub2": "Long March presti…"
+                  "sub2": "Long March prestige"
                 },
                 {
                   "label": "Key Driver",
-                  "sub1": "Mao Zedong & Poli…",
-                  "sub2": "Party, State & Ar…"
+                  "sub1": "Mao & Politburo",
+                  "sub2": "Party, State & Army"
                 },
                 {
                   "label": "Causal Shift",
-                  "sub1": "Beneath Mao’s lea…",
-                  "sub2": "Causes of Mao’s d…"
+                  "sub1": "Beneath Mao’s rule",
+                  "sub2": "Mao’s dominance"
                 }
               ]
             }
@@ -2398,18 +2396,18 @@ window.UNIT_DATA = {
               "rightHeader": "✗ IMPACT / RESISTANCE",
               "leftItems": [
                 {
-                  "title": "CCP Cadres & Work U…",
+                  "title": "Cadres & Work Units",
                   "sub": "4.5m -> 6m+ Members"
                 },
                 {
                   "title": "Core Measure",
-                  "sub": "Expanded from 4.5m to 6…"
+                  "sub": "4.5m to 6m+ Party members"
                 }
               ],
               "rightItems": [
                 {
                   "title": "Human Outcome",
-                  "sub": "danwei & street committ…"
+                  "sub": "Danwei & street watch"
                 },
                 {
                   "title": "Wider Effect",
@@ -2618,18 +2616,6 @@ window.UNIT_DATA = {
           "id": "lesson_2_fc_6",
           "front": "Korean War",
           "back": "1950–53 conflict where Mao sent Chinese People’s Volunteers south, halting US forces and boosting his authority."
-        }
-      ],
-      "tasks": [
-        {
-          "id": "lesson_2_task_1",
-          "title": "Verso 5-Stage Chronological Spine",
-          "instruction": "Complete the 5-stage causal table using paragraphs from Blocks 1–5."
-        },
-        {
-          "id": "lesson_2_task_2",
-          "title": "Recto Topic-Led Deep Thinking Task",
-          "instruction": "Answer all 5 Cornell Stage Questions and complete the Paper 3 written practice on KT 1.2: Communist Rule, 1949–54."
         }
       ],
       "utility_starters": [
@@ -3326,107 +3312,112 @@ window.UNIT_DATA = {
           "explanation": "Eliminating opponents and breaking private capitalists left China’s cities quiet for socialist transformation."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "mc_l3_exam_q1",
-          "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1)",
-          "type": "edexcel_inference_4",
-          "question_type": "Edexcel Paper 3 Q1 Source Inference (4m)",
-          "marks": 4,
-          "spag_marks": 0,
-          "time_minutes": 5,
-          "paperCode": "Edexcel Paper 3 (1HI0/32)",
-          "inWorkbook": true,
-          "workbook_badge": "Workbook Task A · Q1 Inference (4m)",
-          "provenance_pill": "Source A · China Pictorial Trial Report (1951)",
-          "question": "Give two things you can infer from Source A about how the CCP treated alleged opponents in 1951.",
-          "source_stimuli": [
-            {
-              "label": "Source A",
-              "image": "/images/maos_china/l03_s1_tiananmen_plot_execution_1951.jpg",
-              "caption": "China Pictorial (Sept 1951) coverage of public trials and executions of alleged plotters (Public Domain)."
-            }
-          ],
-          "prompt": "Give two clear inferences supported by visual details from Source A, without adding own knowledge.",
-          "examiner_tip": "Avoid quoting own-knowledge death tolls; infer directly from what the photographs show.",
-          "scaffolding": [
-            "Inference 1: Public display/humiliation of prisoners + visual detail.",
-            "Inference 2: State intention to deter others through publicity + press spread detail."
-          ],
-          "model_tiers": {
-            "tier_1m": {
-              "title": "1/4 Surface Description",
-              "score": "1 / 4 Marks",
-              "level": "Level 1 (Description)",
-              "text": "<p>Source A shows prisoners tied up with guards holding rifles next to them in front of big crowds of people watching.</p>",
-              "verdict": "Level 1 (1/4) — Describes the photo surface without making inferences."
+      "exam_practice": {
+        "title": "Edexcel GCSE (9–1) Paper 3 (1HI0/32) Exam Practice",
+        "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1) + 12 marks · 18 mins (Edexcel Paper 3 Q2)",
+        "paper_code": "1HI0/32",
+        "questions": [
+          {
+            "id": "mc_l3_exam_q1",
+            "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1)",
+            "type": "edexcel_inference_4",
+            "question_type": "Edexcel Paper 3 Q1 Source Inference (4m)",
+            "marks": 4,
+            "spag_marks": 0,
+            "time_minutes": 5,
+            "paperCode": "Edexcel Paper 3 (1HI0/32)",
+            "inWorkbook": true,
+            "workbook_badge": "Workbook Task A · Q1 Inference (4m)",
+            "provenance_pill": "Source A · China Pictorial Trial Report (1951)",
+            "question": "Give two things you can infer from Source A about how the CCP treated alleged opponents in 1951.",
+            "source_stimuli": [
+              {
+                "label": "Source A",
+                "image": "/images/maos_china/l03_s1_tiananmen_plot_execution_1951.jpg",
+                "caption": "China Pictorial (Sept 1951) coverage of public trials and executions of alleged plotters (Public Domain)."
+              }
+            ],
+            "prompt": "Give two clear inferences supported by visual details from Source A, without adding own knowledge.",
+            "examiner_tip": "Avoid quoting own-knowledge death tolls; infer directly from what the photographs show.",
+            "scaffolding": [
+              "Inference 1: Public display/humiliation of prisoners + visual detail.",
+              "Inference 2: State intention to deter others through publicity + press spread detail."
+            ],
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Surface Description",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Description)",
+                "text": "<p>Source A shows prisoners tied up with guards holding rifles next to them in front of big crowds of people watching.</p>",
+                "verdict": "Level 1 (1/4) — Describes the photo surface without making inferences."
+              },
+              "tier_2m": {
+                "title": "2/4 One Supported Inference",
+                "score": "2 / 4 Marks",
+                "level": "Level 2 (Partial)",
+                "text": "<p>I can infer that alleged opponents were shown no mercy and were treated harshly. This is shown in Source A by armed guards escorting bound prisoners at the trial. Also, crowds were watching from the sides.</p>",
+                "verdict": "Level 2 (2/4) — One valid supported inference; second point stays descriptive."
+              },
+              "tier_4m": {
+                "title": "4/4 Two Supported Inferences",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 (Full Marks)",
+                "text": "<p>First, I can infer that the CCP deliberately used harsh, visible force against alleged opponents. This is shown in Source A by armed soldiers escorting prisoners with tightly bound arms before public crowds.</p><p>Second, I can infer that leaders wanted citizens nationwide to fear punishment for plotting against the state. This is shown by the trials and executions being printed openly inside an official illustrated magazine.</p>",
+                "verdict": "Level 2 (4/4) — Two distinct, supported inferences drawn cleanly from Source A."
+              }
             },
-            "tier_2m": {
-              "title": "2/4 One Supported Inference",
-              "score": "2 / 4 Marks",
-              "level": "Level 2 (Partial)",
-              "text": "<p>I can infer that alleged opponents were shown no mercy and were treated harshly. This is shown in Source A by armed guards escorting bound prisoners at the trial. Also, crowds were watching from the sides.</p>",
-              "verdict": "Level 2 (2/4) — One valid supported inference; second point stays descriptive."
-            },
-            "tier_4m": {
-              "title": "4/4 Two Supported Inferences",
-              "score": "4 / 4 Marks",
-              "level": "Level 2 (Full Marks)",
-              "text": "<p>First, I can infer that the CCP deliberately used harsh, visible force against alleged opponents. This is shown in Source A by armed soldiers escorting prisoners with tightly bound arms before public crowds.</p><p>Second, I can infer that leaders wanted citizens nationwide to fear punishment for plotting against the state. This is shown by the trials and executions being printed openly inside an official illustrated magazine.</p>",
-              "verdict": "Level 2 (4/4) — Two distinct, supported inferences drawn cleanly from Source A."
-            }
+            "model": "<p>First, I can infer that the CCP deliberately used harsh, visible force against alleged opponents. This is shown in Source A by armed soldiers escorting prisoners with tightly bound arms before public crowds.</p><p>Second, I can infer that leaders wanted citizens nationwide to fear punishment for plotting against the state. This is shown by the trials and executions being printed openly inside an official illustrated magazine.</p>"
           },
-          "model": "<p>First, I can infer that the CCP deliberately used harsh, visible force against alleged opponents. This is shown in Source A by armed soldiers escorting prisoners with tightly bound arms before public crowds.</p><p>Second, I can infer that leaders wanted citizens nationwide to fear punishment for plotting against the state. This is shown by the trials and executions being printed openly inside an official illustrated magazine.</p>"
-        },
-        {
-          "id": "mc_l3_exam_q2",
-          "tariff": "12 marks · 18 mins (Edexcel Paper 3 Q2)",
-          "type": "edexcel_12m_explain",
-          "question_type": "Edexcel Paper 3 Q2 Explain Why (12m)",
-          "marks": 12,
-          "spag_marks": 0,
-          "time_minutes": 18,
-          "paperCode": "Edexcel Paper 3 (1HI0/32)",
-          "inWorkbook": true,
-          "workbook_badge": "Workbook Task B · Q2 Explain Why (12m)",
-          "question": "Explain why the CCP was able to consolidate its hold on power in the years 1951–52.",
-          "stimulus": [
-            "The use of terror against opponents",
-            "The ‘three antis’ and ‘five antis’ movements"
-          ],
-          "prompt": "Write 3 PEEL paragraphs covering 1951 terror, Three Antis & Five Antis, and urban registration/danwei controls.",
-          "examiner_tip": "Ensure Three Antis (Party officials) and Five Antis (private businesses) are clearly distinguished, with 3 separate PEELs.",
-          "scaffolding": [
-            "Paragraph 1 — Use of Terror Against Opponents: Feb 1951 rules, stadium accusation rallies & 700,000+ executions.",
-            "Paragraph 2 — Three Antis & Five Antis Movements: Executing Liu & Zhang (1952); workers auditing 450,000 private firms.",
-            "Paragraph 3 — Beyond Stimuli (Hukou & Danwei Controls): Household registration passes & workplace supervision silencing cities."
-          ],
-          "model_tiers": {
-            "tier_4m": {
-              "title": "4–5/12 Simple Outline",
-              "score": "5 / 12 Marks",
-              "level": "Level 2 (Description)",
-              "text": "<p>The CCP consolidated its hold on power by using public terror and stadium rallies to execute counter-revolutionaries in 1951. Mao also launched the three antis campaign against corrupt Party officials and the five antis campaign against urban business owners in 1952. Finally, citizens had to carry hukou residence passes so nobody could travel freely without permission.</p>",
-              "verdict": "Level 2 (5/12) — Accurate outline without developed explanation or specific supporting detail."
+          {
+            "id": "mc_l3_exam_q2",
+            "tariff": "12 marks · 18 mins (Edexcel Paper 3 Q2)",
+            "type": "edexcel_12m_explain",
+            "question_type": "Edexcel Paper 3 Q2 Explain Why (12m)",
+            "marks": 12,
+            "spag_marks": 0,
+            "time_minutes": 18,
+            "paperCode": "Edexcel Paper 3 (1HI0/32)",
+            "inWorkbook": true,
+            "workbook_badge": "Workbook Task B · Q2 Explain Why (12m)",
+            "question": "Explain why the CCP was able to consolidate its hold on power in the years 1951–52.",
+            "stimulus": [
+              "The use of terror against opponents",
+              "The ‘three antis’ and ‘five antis’ movements"
+            ],
+            "prompt": "Write 3 PEEL paragraphs covering 1951 terror, Three Antis & Five Antis, and urban registration/danwei controls.",
+            "examiner_tip": "Ensure Three Antis (Party officials) and Five Antis (private businesses) are clearly distinguished, with 3 separate PEELs.",
+            "scaffolding": [
+              "Paragraph 1 — Use of Terror Against Opponents: Feb 1951 rules, stadium accusation rallies & 700,000+ executions.",
+              "Paragraph 2 — Three Antis & Five Antis Movements: Executing Liu & Zhang (1952); workers auditing 450,000 private firms.",
+              "Paragraph 3 — Beyond Stimuli (Hukou & Danwei Controls): Household registration passes & workplace supervision silencing cities."
+            ],
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4–5/12 Simple Outline",
+                "score": "5 / 12 Marks",
+                "level": "Level 2 (Description)",
+                "text": "<p>The CCP consolidated its hold on power by using public terror and stadium rallies to execute counter-revolutionaries in 1951. Mao also launched the three antis campaign against corrupt Party officials and the five antis campaign against urban business owners in 1952. Finally, citizens had to carry hukou residence passes so nobody could travel freely without permission.</p>",
+                "verdict": "Level 2 (5/12) — Accurate outline without developed explanation or specific supporting detail."
+              },
+              "tier_8m": {
+                "title": "8/12 Developed Detail, Thin Links",
+                "score": "8 / 12 Marks",
+                "level": "Level 3 (Developed Explanation)",
+                "text": "<p>First, the systematic use of terror crushed open opponents across southern and urban China. With over a million Nationalist stragglers, armed bandits, and secret societies active after 1949—and China entering the Korean War in October 1950—Beijing passed February 1951 regulations authorising death penalties for vague \"counter-revolutionary\" offences. Broadcast mass stadium accusation rallies ended in public executions, killing at least 700,000 suspects and sending over a million to prison camps.</p><p>Second, the three antis and five antis movements brought state officials and urban businesses under strict Party discipline. Late 1951 three antis checks targeted corruption, waste, and bureaucracy inside ministries, executing Long March veterans Liu Qingshan and Zhang Zishan in 1952 to warn cadres. Soon after, shop clerks audited 450,000 private businesses under the five antis, ruining owners with heavy fines and pushing firms into state control.</p><p>Third, permanent hukou household registration permits and workplace danwei dossiers locked down city life. Requiring official passes for flats, rations, and travel prevented independent opposition groups from ever reforming safely.</p>",
+                "verdict": "Level 3 (8/12) — Clear 3-aspect explanation; explicit causal bookend wrap-ups lift to Level 4."
+              },
+              "tier_12m": {
+                "title": "12/12 Full Analytical PEEL",
+                "score": "12 / 12 Marks",
+                "level": "Level 4 (Sustained Causal Analysis)",
+                "text": "<p>One major reason the CCP consolidated its hold on power in 1951–52 was the systematic use of terror against active opponents of communist rule. Fearing over one million Nationalist stragglers, armed rural bandits, and Taiwan sabotage agents once China entered the Korean War in October 1950, Beijing passed sweeping February 1951 death-penalty laws and staged mass stadium accusation rallies broadcast over loudspeakers. Executing at least 700,000 suspects—meeting Mao’s local quota orders—and sending over one million to prison camps wiped out armed resistance and frightened onlookers into silence. Therefore, the use of terror consolidated CCP power by physically eliminating active rivals and deterring future plots.</p><p>A second decisive factor was the twin three antis and five antis movements targeting officials and urban merchants. In late 1951, the three antis purged corruption, waste, and bureaucracy inside CCP ranks, publicly executing decorated Long March veterans Liu Qingshan and Zhang Zishan in February 1952 to enforce total financial obedience. Weeks later, the five antis mobilised clerks and Youth League squads to audit 450,000 private businesses in Shanghai and Tianjin for bribery and tax evasion, driving hundreds of bosses to suicide and forcing surviving firms under state oversight. Thus, these campaigns consolidated control by purifying ministries and breaking independent capitalists.</p><p>Finally, everyday administrative controls locked Chinese cities down permanently once public trials slowed. Requiring hukou household registration permits alongside workplace danwei dossiers tied food rations, flats, and travel strictly to Party approval. Consequently, administrative surveillance consolidated CCP power because citizens could no longer organise or even move freely without state consent.</p>",
+                "verdict": "Level 4 (12/12) — Three crisp, evidence-rich PEEL paragraphs with explicit causal wrap-ups."
+              }
             },
-            "tier_8m": {
-              "title": "8/12 Developed Detail, Thin Links",
-              "score": "8 / 12 Marks",
-              "level": "Level 3 (Developed Explanation)",
-              "text": "<p>First, the systematic use of terror crushed open opponents across southern and urban China. With over a million Nationalist stragglers, armed bandits, and secret societies active after 1949—and China entering the Korean War in October 1950—Beijing passed February 1951 regulations authorising death penalties for vague \"counter-revolutionary\" offences. Broadcast mass stadium accusation rallies ended in public executions, killing at least 700,000 suspects and sending over a million to prison camps.</p><p>Second, the three antis and five antis movements brought state officials and urban businesses under strict Party discipline. Late 1951 three antis checks targeted corruption, waste, and bureaucracy inside ministries, executing Long March veterans Liu Qingshan and Zhang Zishan in 1952 to warn cadres. Soon after, shop clerks audited 450,000 private businesses under the five antis, ruining owners with heavy fines and pushing firms into state control.</p><p>Third, permanent hukou household registration permits and workplace danwei dossiers locked down city life. Requiring official passes for flats, rations, and travel prevented independent opposition groups from ever reforming safely.</p>",
-              "verdict": "Level 3 (8/12) — Clear 3-aspect explanation; explicit causal bookend wrap-ups lift to Level 4."
-            },
-            "tier_12m": {
-              "title": "12/12 Full Analytical PEEL",
-              "score": "12 / 12 Marks",
-              "level": "Level 4 (Sustained Causal Analysis)",
-              "text": "<p>One major reason the CCP consolidated its hold on power in 1951–52 was the systematic use of terror against active opponents of communist rule. Fearing over one million Nationalist stragglers, armed rural bandits, and Taiwan sabotage agents once China entered the Korean War in October 1950, Beijing passed sweeping February 1951 death-penalty laws and staged mass stadium accusation rallies broadcast over loudspeakers. Executing at least 700,000 suspects—meeting Mao’s local quota orders—and sending over one million to prison camps wiped out armed resistance and frightened onlookers into silence. Therefore, the use of terror consolidated CCP power by physically eliminating active rivals and deterring future plots.</p><p>A second decisive factor was the twin three antis and five antis movements targeting officials and urban merchants. In late 1951, the three antis purged corruption, waste, and bureaucracy inside CCP ranks, publicly executing decorated Long March veterans Liu Qingshan and Zhang Zishan in February 1952 to enforce total financial obedience. Weeks later, the five antis mobilised clerks and Youth League squads to audit 450,000 private businesses in Shanghai and Tianjin for bribery and tax evasion, driving hundreds of bosses to suicide and forcing surviving firms under state oversight. Thus, these campaigns consolidated control by purifying ministries and breaking independent capitalists.</p><p>Finally, everyday administrative controls locked Chinese cities down permanently once public trials slowed. Requiring hukou household registration permits alongside workplace danwei dossiers tied food rations, flats, and travel strictly to Party approval. Consequently, administrative surveillance consolidated CCP power because citizens could no longer organise or even move freely without state consent.</p>",
-              "verdict": "Level 4 (12/12) — Three crisp, evidence-rich PEEL paragraphs with explicit causal wrap-ups."
-            }
-          },
-          "model": "<p>One major reason the CCP consolidated its hold on power in 1951–52 was the systematic use of terror against active opponents of communist rule. Fearing over one million Nationalist stragglers, armed rural bandits, and Taiwan sabotage agents once China entered the Korean War in October 1950, Beijing passed sweeping February 1951 death-penalty laws and staged mass stadium accusation rallies broadcast over loudspeakers. Executing at least 700,000 suspects—meeting Mao’s local quota orders—and sending over one million to prison camps wiped out armed resistance and frightened onlookers into silence. Therefore, the use of terror consolidated CCP power by physically eliminating active rivals and deterring future plots.</p><p>A second decisive factor was the twin three antis and five antis movements targeting officials and urban merchants. In late 1951, the three antis purged corruption, waste, and bureaucracy inside CCP ranks, publicly executing decorated Long March veterans Liu Qingshan and Zhang Zishan in February 1952 to enforce total financial obedience. Weeks later, the five antis mobilised clerks and Youth League squads to audit 450,000 private businesses in Shanghai and Tianjin for bribery and tax evasion, driving hundreds of bosses to suicide and forcing surviving firms under state oversight. Thus, these campaigns consolidated control by purifying ministries and breaking independent capitalists.</p><p>Finally, everyday administrative controls locked Chinese cities down permanently once public trials slowed. Requiring hukou household registration permits alongside workplace danwei dossiers tied food rations, flats, and travel strictly to Party approval. Consequently, administrative surveillance consolidated CCP power because citizens could no longer organise or even move freely without state consent.</p>"
-        }
-      ],
+            "model": "<p>One major reason the CCP consolidated its hold on power in 1951–52 was the systematic use of terror against active opponents of communist rule. Fearing over one million Nationalist stragglers, armed rural bandits, and Taiwan sabotage agents once China entered the Korean War in October 1950, Beijing passed sweeping February 1951 death-penalty laws and staged mass stadium accusation rallies broadcast over loudspeakers. Executing at least 700,000 suspects—meeting Mao’s local quota orders—and sending over one million to prison camps wiped out armed resistance and frightened onlookers into silence. Therefore, the use of terror consolidated CCP power by physically eliminating active rivals and deterring future plots.</p><p>A second decisive factor was the twin three antis and five antis movements targeting officials and urban merchants. In late 1951, the three antis purged corruption, waste, and bureaucracy inside CCP ranks, publicly executing decorated Long March veterans Liu Qingshan and Zhang Zishan in February 1952 to enforce total financial obedience. Weeks later, the five antis mobilised clerks and Youth League squads to audit 450,000 private businesses in Shanghai and Tianjin for bribery and tax evasion, driving hundreds of bosses to suicide and forcing surviving firms under state oversight. Thus, these campaigns consolidated control by purifying ministries and breaking independent capitalists.</p><p>Finally, everyday administrative controls locked Chinese cities down permanently once public trials slowed. Requiring hukou household registration permits alongside workplace danwei dossiers tied food rations, flats, and travel strictly to Party approval. Consequently, administrative surveillance consolidated CCP power because citizens could no longer organise or even move freely without state consent.</p>"
+          }
+        ]
+      },
       "teacher_notes": {
         "primer": "KT 1.3 investigates how Beijing shifted from united-front reassurance in 1949 to deliberate shock terror in 1951–52, distinguishing the Campaign to Suppress Counter-Revolutionaries (open foes), Three Antis (Party officials), and Five Antis (urban private capitalists).",
         "curriculum_link": "Key topic 1: Establishing communist rule, 1945–59 — 3. Consolidating the CCP’s hold on power, 1951–52.",
@@ -3524,17 +3515,17 @@ window.UNIT_DATA = {
                 {
                   "label": "Use of Terror",
                   "sub1": "1951",
-                  "sub2": "Mass accusation r…"
+                  "sub2": "Mass rallies & fear"
                 },
                 {
                   "label": "Key Driver",
-                  "sub1": "Local Police & St…",
+                  "sub1": "Police & Crowds",
                   "sub2": "700,000+ Executed"
                 },
                 {
                   "label": "Causal Shift",
-                  "sub1": "Having crushed op…",
-                  "sub2": "Use of terror aga…"
+                  "sub1": "Foes crushed openly",
+                  "sub2": "Terror vs opponents"
                 }
               ]
             }
@@ -3578,12 +3569,12 @@ window.UNIT_DATA = {
               "rightHeader": "✗ IMPACT / RESISTANCE",
               "leftItems": [
                 {
-                  "title": "Shop Clerks & Priva…",
+                  "title": "Clerks & Capitalists",
                   "sub": "Workers Audit Bosses"
                 },
                 {
                   "title": "Core Measure",
-                  "sub": "Targeted bribery, tax e…"
+                  "sub": "Bribery & tax theft purged"
                 }
               ],
               "rightItems": [
@@ -3798,18 +3789,6 @@ window.UNIT_DATA = {
           "id": "lesson_3_fc_6",
           "front": "Hukou",
           "back": "Official household registration pass tying citizens to one approved residence and restricting movement."
-        }
-      ],
-      "tasks": [
-        {
-          "id": "lesson_3_task_1",
-          "title": "Verso 5-Stage Chronological Spine",
-          "instruction": "Complete the 5-stage causal table using paragraphs from Blocks 1–5."
-        },
-        {
-          "id": "lesson_3_task_2",
-          "title": "Recto Topic-Led Deep Thinking Task",
-          "instruction": "Answer all 5 Cornell Stage Questions and complete the Paper 3 written practice on KT 1.3: Consolidating the CCP’s Hold on Power, 1951–52."
         }
       ],
       "utility_starters": [
@@ -4511,558 +4490,563 @@ window.UNIT_DATA = {
           "explanation": "The rapid reversal from blooming flowers to labour camps chilled open debate for decades."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "mc_l4_exam_q1",
-          "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1)",
-          "type": "edexcel_inference_4",
-          "question_type": "Edexcel Paper 3 Q1 Source Inference (4m)",
-          "marks": 4,
-          "spag_marks": 0,
-          "time_minutes": 5,
-          "paperCode": "Edexcel Paper 3 (1HI0/32)",
-          "inWorkbook": true,
-          "workbook_badge": "Workbook Task A · Q1 Inference (4m)",
-          "provenance_pill": "Source A · Anti-Rightist Case Archive (1957)",
-          "question": "Give two things you can infer from Source A about the Anti-Rightist purge of 1957.",
-          "source_stimuli": [
-            {
-              "label": "Source A",
-              "image": "/images/maos_china/l04_s2_anti_rightist_file_2.jpg",
-              "caption": "Official bureaucratic record from the 1957 Anti-Rightist Campaign archive (CC0)."
-            }
-          ],
-          "prompt": "Make two clear inferences in your own words, backed by visible details from Source A.",
-          "examiner_tip": "Do not use own knowledge in Q1—deduce strictly from the stamped document in Source A.",
-          "scaffolding": [
-            "Inference 1: Systematic bureaucratic recording + visible printed/stamped form detail.",
-            "Inference 2: Long-term official tracking of accused individuals + dossier archive detail."
-          ],
-          "model_tiers": {
-            "tier_1m": {
-              "title": "1/4 Surface Copying",
-              "score": "1 / 4 Marks",
-              "level": "Level 1 (Description)",
-              "text": "<p>Source A is an old paper document written in Chinese with black printed characters and a red official stamp at the bottom.</p>",
-              "verdict": "Level 1 (1/4) — Describes physical appearance without making inferences."
+      "exam_practice": {
+        "title": "Edexcel GCSE (9–1) Paper 3 (1HI0/32) Exam Practice",
+        "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1) + 12 marks · 18 mins (Edexcel Paper 3 Q2) + 8 Marks • 15 Mins + 4 Marks • 5 Mins + 4 Marks • 5 Mins + 16 Marks + 4 SPaG • 30 Mins",
+        "paper_code": "1HI0/32",
+        "questions": [
+          {
+            "id": "mc_l4_exam_q1",
+            "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1)",
+            "type": "edexcel_inference_4",
+            "question_type": "Edexcel Paper 3 Q1 Source Inference (4m)",
+            "marks": 4,
+            "spag_marks": 0,
+            "time_minutes": 5,
+            "paperCode": "Edexcel Paper 3 (1HI0/32)",
+            "inWorkbook": true,
+            "workbook_badge": "Workbook Task A · Q1 Inference (4m)",
+            "provenance_pill": "Source A · Anti-Rightist Case Archive (1957)",
+            "question": "Give two things you can infer from Source A about the Anti-Rightist purge of 1957.",
+            "source_stimuli": [
+              {
+                "label": "Source A",
+                "image": "/images/maos_china/l04_s2_anti_rightist_file_2.jpg",
+                "caption": "Official bureaucratic record from the 1957 Anti-Rightist Campaign archive (CC0)."
+              }
+            ],
+            "prompt": "Make two clear inferences in your own words, backed by visible details from Source A.",
+            "examiner_tip": "Do not use own knowledge in Q1—deduce strictly from the stamped document in Source A.",
+            "scaffolding": [
+              "Inference 1: Systematic bureaucratic recording + visible printed/stamped form detail.",
+              "Inference 2: Long-term official tracking of accused individuals + dossier archive detail."
+            ],
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Surface Copying",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Description)",
+                "text": "<p>Source A is an old paper document written in Chinese with black printed characters and a red official stamp at the bottom.</p>",
+                "verdict": "Level 1 (1/4) — Describes physical appearance without making inferences."
+              },
+              "tier_2m": {
+                "title": "2/4 One Supported Inference",
+                "score": "2 / 4 Marks",
+                "level": "Level 2 (Partial)",
+                "text": "<p>I can infer that the Anti-Rightist purge was run through strict government paperwork rather than just street shouting. This is shown by the formal printed form and official red stamp.</p>",
+                "verdict": "Level 2 (2/4) — One supported inference; needs a second distinct point for full marks."
+              },
+              "tier_4m": {
+                "title": "4/4 Two Supported Inferences",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 (Full Marks)",
+                "text": "<p>First, I can infer that the 1957 Anti-Rightist purge was carefully recorded through formal state bureaucracy. This is shown in Source A by the structured printed notice bearing an official red Party or state seal.</p><p>Second, I can infer that Rightist verdicts followed individuals as permanent written records long after 1957. This is shown by the preserved case document being kept for later official review.</p>",
+                "verdict": "Level 2 (4/4) — Two distinct, supported inferences drawn cleanly from Source A."
+              }
             },
-            "tier_2m": {
-              "title": "2/4 One Supported Inference",
-              "score": "2 / 4 Marks",
-              "level": "Level 2 (Partial)",
-              "text": "<p>I can infer that the Anti-Rightist purge was run through strict government paperwork rather than just street shouting. This is shown by the formal printed form and official red stamp.</p>",
-              "verdict": "Level 2 (2/4) — One supported inference; needs a second distinct point for full marks."
-            },
-            "tier_4m": {
-              "title": "4/4 Two Supported Inferences",
-              "score": "4 / 4 Marks",
-              "level": "Level 2 (Full Marks)",
-              "text": "<p>First, I can infer that the 1957 Anti-Rightist purge was carefully recorded through formal state bureaucracy. This is shown in Source A by the structured printed notice bearing an official red Party or state seal.</p><p>Second, I can infer that Rightist verdicts followed individuals as permanent written records long after 1957. This is shown by the preserved case document being kept for later official review.</p>",
-              "verdict": "Level 2 (4/4) — Two distinct, supported inferences drawn cleanly from Source A."
-            }
+            "model": "<p>First, I can infer that the 1957 Anti-Rightist purge was carefully recorded through formal state bureaucracy. This is shown in Source A by the structured printed notice bearing an official red Party or state seal.</p><p>Second, I can infer that Rightist verdicts followed individuals as permanent written records long after 1957. This is shown by the preserved case document being kept for later official review.</p>"
           },
-          "model": "<p>First, I can infer that the 1957 Anti-Rightist purge was carefully recorded through formal state bureaucracy. This is shown in Source A by the structured printed notice bearing an official red Party or state seal.</p><p>Second, I can infer that Rightist verdicts followed individuals as permanent written records long after 1957. This is shown by the preserved case document being kept for later official review.</p>"
-        },
-        {
-          "id": "mc_l4_exam_q2",
-          "tariff": "12 marks · 18 mins (Edexcel Paper 3 Q2)",
-          "type": "edexcel_12m_explain",
-          "question_type": "Edexcel Paper 3 Q2 Explain Why (12m)",
-          "marks": 12,
-          "spag_marks": 0,
-          "time_minutes": 18,
-          "paperCode": "Edexcel Paper 3 (1HI0/32)",
-          "inWorkbook": true,
-          "workbook_badge": "Workbook Task B · Q2 Explain Why (12m)",
-          "question": "Explain why Mao launched the Hundred Flowers campaign in 1956 and then reversed it with the Anti-Rightist purge in 1957.",
-          "stimulus": [
-            "Fear of bureaucracy and the Hungarian Uprising",
-            "Criticism of communist rule"
-          ],
-          "prompt": "Write 3 PEEL paragraphs covering Mao’s 1956 motives, the 1957 explosion of criticism, and the Anti-Rightist crackdown.",
-          "examiner_tip": "Ensure BOTH parts of the question (launching in 1956 AND reversing in 1957) are explained across 3 clear PEEL paragraphs.",
-          "scaffolding": [
-            "Paragraph 1 — Reasons for Launching (1956): Khrushchev’s speech, Hungarian Uprising & checking stiff CCP officials.",
-            "Paragraph 2 — Escalating Criticism (May 1957): Peking University dazibao attacking censorship, rigged elections & CCP monopoly.",
-            "Paragraph 3 — Anti-Rightist Reversal (June 1957): Mao’s \"poisonous weeds\" turn & Deng Xiaoping’s 500,000-victim purge."
-          ],
-          "model_tiers": {
-            "tier_4m": {
-              "title": "4–5/12 Simple Outline",
-              "score": "5 / 12 Marks",
-              "level": "Level 2 (Description)",
-              "text": "<p>Mao launched the Hundred Flowers campaign in 1956 because he worried about political unrest in Hungary and wanted stiff Party bureaucrats checked by loyal intellectuals. However, university students hung big-character posters at Peking University criticising Communist Party monopoly itself. Therefore, Mao reversed course sharply in June 1957 and ordered Deng Xiaoping to purge half a million labelled Rightists into harsh countryside labour camps.</p>",
-              "verdict": "Level 2 (5/12) — Outline summary without developed explanation or bookends."
+          {
+            "id": "mc_l4_exam_q2",
+            "tariff": "12 marks · 18 mins (Edexcel Paper 3 Q2)",
+            "type": "edexcel_12m_explain",
+            "question_type": "Edexcel Paper 3 Q2 Explain Why (12m)",
+            "marks": 12,
+            "spag_marks": 0,
+            "time_minutes": 18,
+            "paperCode": "Edexcel Paper 3 (1HI0/32)",
+            "inWorkbook": true,
+            "workbook_badge": "Workbook Task B · Q2 Explain Why (12m)",
+            "question": "Explain why Mao launched the Hundred Flowers campaign in 1956 and then reversed it with the Anti-Rightist purge in 1957.",
+            "stimulus": [
+              "Fear of bureaucracy and the Hungarian Uprising",
+              "Criticism of communist rule"
+            ],
+            "prompt": "Write 3 PEEL paragraphs covering Mao’s 1956 motives, the 1957 explosion of criticism, and the Anti-Rightist crackdown.",
+            "examiner_tip": "Ensure BOTH parts of the question (launching in 1956 AND reversing in 1957) are explained across 3 clear PEEL paragraphs.",
+            "scaffolding": [
+              "Paragraph 1 — Reasons for Launching (1956): Khrushchev’s speech, Hungarian Uprising & checking stiff CCP officials.",
+              "Paragraph 2 — Escalating Criticism (May 1957): Peking University dazibao attacking censorship, rigged elections & CCP monopoly.",
+              "Paragraph 3 — Anti-Rightist Reversal (June 1957): Mao’s \"poisonous weeds\" turn & Deng Xiaoping’s 500,000-victim purge."
+            ],
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4–5/12 Simple Outline",
+                "score": "5 / 12 Marks",
+                "level": "Level 2 (Description)",
+                "text": "<p>Mao launched the Hundred Flowers campaign in 1956 because he worried about political unrest in Hungary and wanted stiff Party bureaucrats checked by loyal intellectuals. However, university students hung big-character posters at Peking University criticising Communist Party monopoly itself. Therefore, Mao reversed course sharply in June 1957 and ordered Deng Xiaoping to purge half a million labelled Rightists into harsh countryside labour camps.</p>",
+                "verdict": "Level 2 (5/12) — Outline summary without developed explanation or bookends."
+              },
+              "tier_8m": {
+                "title": "8/12 Strong Detail, Thin Bookends",
+                "score": "8 / 12 Marks",
+                "level": "Level 3 (Developed Explanation)",
+                "text": "<p>First, Mao launched the Hundred Flowers campaign in 1956 because of Nikita Khrushchev’s February 1956 denunciation of Stalin and the dramatic Hungarian Uprising that autumn. Fearing arrogant Chinese officials were growing dangerously alienated from workers, students, and intellectuals, Mao invited teachers, writers, and scientists to let a hundred schools contend, expecting loyal feedback on minor office waste rather than serious attacks on Communist Party leadership itself.</p><p>Second, criticism of communist rule exploded far past Mao’s unspoken limits by May 1957. Reassured when Mao promised gentle handling of \"contradictions among the people\" in February 1957, Peking University students erected a lively Democracy Wall covered in bold dazibao posters denouncing CCP censorship, rigged elections, Soviet copying, and single-party control, while one lecturer even compared Communist rule to ancient Qin emperors.</p><p>Third, Mao hit back through Deng Xiaoping’s ruthless Anti-Rightist purge in June 1957. Newspaper editorials suddenly condemned speakers as \"poisonous weeds,\" forcing offices and colleges to meet five per cent Rightist quotas and banishing 500,000 experts including writer Ding Ling and student Lin Zhao to labour camps.</p>",
+                "verdict": "Level 3 (8/12) — Accurate 3-aspect explanation; explicit causal bookend wrap-ups secure Level 4."
+              },
+              "tier_12m": {
+                "title": "12/12 Full Analytical PEEL",
+                "score": "12 / 12 Marks",
+                "level": "Level 4 (Sustained Causal Analysis)",
+                "text": "<p>One major reason Mao launched the Hundred Flowers campaign in 1956 was deep alarm over rigid Stalinist bureaucracy following Nikita Khrushchev’s secret speech and the 1956 Hungarian Uprising. Mao feared arrogant CCP cadres were losing touch with ordinary Chinese workers, students, and intellectuals, risking similar anti-communist explosions inside China. By inviting scientists, teachers, and writers to bloom and contend—and personally reassuring hesitant critics in February 1957—Mao expected polite suggestions correcting minor administrative waste rather than challenges to socialist dictatorship. Therefore, foreign shocks and fear of bureaucratic decay caused Mao to launch open debate in 1956–57.</p><p>However, the campaign rapidly produced a fierce reversal because criticism of communist rule erupted far beyond Mao’s boundaries during May 1957. Once bruised intellectuals trusted Mao’s guarantee, Peking University students hung bold dazibao posters on Democracy Wall attacking CCP censorship, incompetent Party secretaries managing universities, rigged elections, and the single-party monopoly itself. Shocked to hear lecturers warn that angry masses might overthrow Communist rule, Mao secretly claimed he had deliberately lured \"snakes from their holes.\" Consequently, fearless criticism of communist rule directly caused Mao’s abrupt June 1957 reversal.</p><p>Finally, Mao cemented that political U-turn through the ruthless Anti-Rightist purge directed by Deng Xiaoping. Calling outspoken intellectuals \"poisonous weeds\" plotting capitalist restoration, Beijing imposed five per cent workplace quotas that sacked, humiliated, and exiled 500,000 writers, teachers, scientists, and engineers—including Ding Ling and Lin Zhao—to remote countryside labour camps for years. Thus, the Anti-Rightist purge completed Mao’s reversal by silencing China’s independent experts completely ahead of 1958.</p>",
+                "verdict": "Level 4 (12/12) — Developed 3-aspect causal analysis with exact evidence and clear PEEL bookends."
+              }
             },
-            "tier_8m": {
-              "title": "8/12 Strong Detail, Thin Bookends",
-              "score": "8 / 12 Marks",
-              "level": "Level 3 (Developed Explanation)",
-              "text": "<p>First, Mao launched the Hundred Flowers campaign in 1956 because of Nikita Khrushchev’s February 1956 denunciation of Stalin and the dramatic Hungarian Uprising that autumn. Fearing arrogant Chinese officials were growing dangerously alienated from workers, students, and intellectuals, Mao invited teachers, writers, and scientists to let a hundred schools contend, expecting loyal feedback on minor office waste rather than serious attacks on Communist Party leadership itself.</p><p>Second, criticism of communist rule exploded far past Mao’s unspoken limits by May 1957. Reassured when Mao promised gentle handling of \"contradictions among the people\" in February 1957, Peking University students erected a lively Democracy Wall covered in bold dazibao posters denouncing CCP censorship, rigged elections, Soviet copying, and single-party control, while one lecturer even compared Communist rule to ancient Qin emperors.</p><p>Third, Mao hit back through Deng Xiaoping’s ruthless Anti-Rightist purge in June 1957. Newspaper editorials suddenly condemned speakers as \"poisonous weeds,\" forcing offices and colleges to meet five per cent Rightist quotas and banishing 500,000 experts including writer Ding Ling and student Lin Zhao to labour camps.</p>",
-              "verdict": "Level 3 (8/12) — Accurate 3-aspect explanation; explicit causal bookend wrap-ups secure Level 4."
-            },
-            "tier_12m": {
-              "title": "12/12 Full Analytical PEEL",
-              "score": "12 / 12 Marks",
-              "level": "Level 4 (Sustained Causal Analysis)",
-              "text": "<p>One major reason Mao launched the Hundred Flowers campaign in 1956 was deep alarm over rigid Stalinist bureaucracy following Nikita Khrushchev’s secret speech and the 1956 Hungarian Uprising. Mao feared arrogant CCP cadres were losing touch with ordinary Chinese workers, students, and intellectuals, risking similar anti-communist explosions inside China. By inviting scientists, teachers, and writers to bloom and contend—and personally reassuring hesitant critics in February 1957—Mao expected polite suggestions correcting minor administrative waste rather than challenges to socialist dictatorship. Therefore, foreign shocks and fear of bureaucratic decay caused Mao to launch open debate in 1956–57.</p><p>However, the campaign rapidly produced a fierce reversal because criticism of communist rule erupted far beyond Mao’s boundaries during May 1957. Once bruised intellectuals trusted Mao’s guarantee, Peking University students hung bold dazibao posters on Democracy Wall attacking CCP censorship, incompetent Party secretaries managing universities, rigged elections, and the single-party monopoly itself. Shocked to hear lecturers warn that angry masses might overthrow Communist rule, Mao secretly claimed he had deliberately lured \"snakes from their holes.\" Consequently, fearless criticism of communist rule directly caused Mao’s abrupt June 1957 reversal.</p><p>Finally, Mao cemented that political U-turn through the ruthless Anti-Rightist purge directed by Deng Xiaoping. Calling outspoken intellectuals \"poisonous weeds\" plotting capitalist restoration, Beijing imposed five per cent workplace quotas that sacked, humiliated, and exiled 500,000 writers, teachers, scientists, and engineers—including Ding Ling and Lin Zhao—to remote countryside labour camps for years. Thus, the Anti-Rightist purge completed Mao’s reversal by silencing China’s independent experts completely ahead of 1958.</p>",
-              "verdict": "Level 4 (12/12) — Developed 3-aspect causal analysis with exact evidence and clear PEEL bookends."
-            }
+            "model": "<p>One major reason Mao launched the Hundred Flowers campaign in 1956 was deep alarm over rigid Stalinist bureaucracy following Nikita Khrushchev’s secret speech and the 1956 Hungarian Uprising. Mao feared arrogant CCP cadres were losing touch with ordinary Chinese workers, students, and intellectuals, risking similar anti-communist explosions inside China. By inviting scientists, teachers, and writers to bloom and contend—and personally reassuring hesitant critics in February 1957—Mao expected polite suggestions correcting minor administrative waste rather than challenges to socialist dictatorship. Therefore, foreign shocks and fear of bureaucratic decay caused Mao to launch open debate in 1956–57.</p><p>However, the campaign rapidly produced a fierce reversal because criticism of communist rule erupted far beyond Mao’s boundaries during May 1957. Once bruised intellectuals trusted Mao’s guarantee, Peking University students hung bold dazibao posters on Democracy Wall attacking CCP censorship, incompetent Party secretaries managing universities, rigged elections, and the single-party monopoly itself. Shocked to hear lecturers warn that angry masses might overthrow Communist rule, Mao secretly claimed he had deliberately lured \"snakes from their holes.\" Consequently, fearless criticism of communist rule directly caused Mao’s abrupt June 1957 reversal.</p><p>Finally, Mao cemented that political U-turn through the ruthless Anti-Rightist purge directed by Deng Xiaoping. Calling outspoken intellectuals \"poisonous weeds\" plotting capitalist restoration, Beijing imposed five per cent workplace quotas that sacked, humiliated, and exiled 500,000 writers, teachers, scientists, and engineers—including Ding Ling and Lin Zhao—to remote countryside labour camps for years. Thus, the Anti-Rightist purge completed Mao’s reversal by silencing China’s independent experts completely ahead of 1958.</p>"
           },
-          "model": "<p>One major reason Mao launched the Hundred Flowers campaign in 1956 was deep alarm over rigid Stalinist bureaucracy following Nikita Khrushchev’s secret speech and the 1956 Hungarian Uprising. Mao feared arrogant CCP cadres were losing touch with ordinary Chinese workers, students, and intellectuals, risking similar anti-communist explosions inside China. By inviting scientists, teachers, and writers to bloom and contend—and personally reassuring hesitant critics in February 1957—Mao expected polite suggestions correcting minor administrative waste rather than challenges to socialist dictatorship. Therefore, foreign shocks and fear of bureaucratic decay caused Mao to launch open debate in 1956–57.</p><p>However, the campaign rapidly produced a fierce reversal because criticism of communist rule erupted far beyond Mao’s boundaries during May 1957. Once bruised intellectuals trusted Mao’s guarantee, Peking University students hung bold dazibao posters on Democracy Wall attacking CCP censorship, incompetent Party secretaries managing universities, rigged elections, and the single-party monopoly itself. Shocked to hear lecturers warn that angry masses might overthrow Communist rule, Mao secretly claimed he had deliberately lured \"snakes from their holes.\" Consequently, fearless criticism of communist rule directly caused Mao’s abrupt June 1957 reversal.</p><p>Finally, Mao cemented that political U-turn through the ruthless Anti-Rightist purge directed by Deng Xiaoping. Calling outspoken intellectuals \"poisonous weeds\" plotting capitalist restoration, Beijing imposed five per cent workplace quotas that sacked, humiliated, and exiled 500,000 writers, teachers, scientists, and engineers—including Ding Ling and Lin Zhao—to remote countryside labour camps for years. Thus, the Anti-Rightist purge completed Mao’s reversal by silencing China’s independent experts completely ahead of 1958.</p>"
-        },
-        {
-          "id": "maos_china_lesson_4_q3a",
-          "tariff": "8 Marks • 15 Mins",
-          "qCode": "3(a)",
-          "type": "edexcel_utility_8",
-          "question_type": "8-Mark Source Utility",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 15,
-          "paperCode": "1HI0/32",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Workbook • KT1 Section B Capstone (pp. 16–17)",
-          "workbook_source": "capstone",
-          "question": "Study Sources B and C. How useful are Sources B and C for an enquiry into the causes of success of Mao and the CCP in the Civil War, 1945–49? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
-          "sources": [
-            {
-              "id": "mc_kt1_wb_source_b",
-              "letter": "B",
-              "type": "visual",
-              "image": "/images/maos_china/l01_s1_nanjing_road_pla_1949.jpg",
-              "title": "Source B: A photograph of People’s Liberation Army troops entering Nanjing Road, Shanghai (May 1949)",
-              "caption": "Columns of People’s Liberation Army soldiers march calmly past Shanghai shopfronts without looting or seizing civilian property under Mao’s Eight Points for Attention.",
-              "content": "Columns of People’s Liberation Army soldiers march cleanly past Shanghai shopfronts without looting or seizing civilian property. Under strict CCP military rules—known as the Eight Points for Attention—troops slept on pavements outside private homes, reassuring angry townspeople who had endured soaring Guomindang inflation and police brutality.",
-              "citation": "From a contemporary photograph taken in May 1949 showing People’s Liberation Army soldiers marching down Nanjing Road in Shanghai after Guomindang forces retreated.",
-              "provenance": "From a contemporary photograph taken in May 1949 showing People’s Liberation Army soldiers marching down Nanjing Road in Shanghai after Guomindang forces retreated."
+          {
+            "id": "maos_china_lesson_4_q3a",
+            "tariff": "8 Marks • 15 Mins",
+            "qCode": "3(a)",
+            "type": "edexcel_utility_8",
+            "question_type": "8-Mark Source Utility",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 15,
+            "paperCode": "1HI0/32",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT1 Section B Capstone (pp. 16–17)",
+            "workbook_source": "capstone",
+            "question": "Study Sources B and C. How useful are Sources B and C for an enquiry into the causes of success of Mao and the CCP in the Civil War, 1945–49? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
+            "sources": [
+              {
+                "id": "mc_kt1_wb_source_b",
+                "letter": "B",
+                "type": "visual",
+                "image": "/images/maos_china/l01_s1_nanjing_road_pla_1949.jpg",
+                "title": "Source B: A photograph of People’s Liberation Army troops entering Nanjing Road, Shanghai (May 1949)",
+                "caption": "Columns of People’s Liberation Army soldiers march calmly past Shanghai shopfronts without looting or seizing civilian property under Mao’s Eight Points for Attention.",
+                "content": "Columns of People’s Liberation Army soldiers march cleanly past Shanghai shopfronts without looting or seizing civilian property. Under strict CCP military rules—known as the Eight Points for Attention—troops slept on pavements outside private homes, reassuring angry townspeople who had endured soaring Guomindang inflation and police brutality.",
+                "citation": "From a contemporary photograph taken in May 1949 showing People’s Liberation Army soldiers marching down Nanjing Road in Shanghai after Guomindang forces retreated.",
+                "provenance": "From a contemporary photograph taken in May 1949 showing People’s Liberation Army soldiers marching down Nanjing Road in Shanghai after Guomindang forces retreated."
+              },
+              {
+                "id": "mc_kt1_wb_source_c",
+                "letter": "C",
+                "type": "written",
+                "title": "Source C: From a diary entry by an American observer in Shanghai during hyperinflation (December 1948)",
+                "content": "“Housewives run down the street clutching sacks of paper Gold Yuan notes because rice prices double between breakfast and dusk. Shopkeepers hide goods behind shuttered doors while Guomindang secret police arrest striking tram drivers and beat university students who dare march for peace. Even middle-class merchants whisper that Chiang Kai-shek’s regime is rotten beyond repair.”",
+                "citation": "From the eyewitness diary of an American resident in Nationalist-held Shanghai in December 1948, describing urban economic collapse and Guomindang repression before the city fell to Mao’s forces.",
+                "provenance": "From the eyewitness diary of an American resident in Nationalist-held Shanghai in December 1948, describing urban economic collapse and Guomindang repression before the city fell to Mao’s forces."
+              }
+            ],
+            "supporting_sources": [
+              {
+                "id": "mc_kt1_wb_source_b",
+                "letter": "B",
+                "type": "visual",
+                "image": "/images/maos_china/l01_s1_nanjing_road_pla_1949.jpg",
+                "title": "Source B: A photograph of People’s Liberation Army troops entering Nanjing Road, Shanghai (May 1949)",
+                "caption": "Columns of People’s Liberation Army soldiers march calmly past Shanghai shopfronts without looting or seizing civilian property under Mao’s Eight Points for Attention.",
+                "content": "Columns of People’s Liberation Army soldiers march cleanly past Shanghai shopfronts without looting or seizing civilian property. Under strict CCP military rules—known as the Eight Points for Attention—troops slept on pavements outside private homes, reassuring angry townspeople who had endured soaring Guomindang inflation and police brutality.",
+                "citation": "From a contemporary photograph taken in May 1949 showing People’s Liberation Army soldiers marching down Nanjing Road in Shanghai after Guomindang forces retreated.",
+                "provenance": "From a contemporary photograph taken in May 1949 showing People’s Liberation Army soldiers marching down Nanjing Road in Shanghai after Guomindang forces retreated."
+              },
+              {
+                "id": "mc_kt1_wb_source_c",
+                "letter": "C",
+                "type": "written",
+                "title": "Source C: From a diary entry by an American observer in Shanghai during hyperinflation (December 1948)",
+                "content": "“Housewives run down the street clutching sacks of paper Gold Yuan notes because rice prices double between breakfast and dusk. Shopkeepers hide goods behind shuttered doors while Guomindang secret police arrest striking tram drivers and beat university students who dare march for peace. Even middle-class merchants whisper that Chiang Kai-shek’s regime is rotten beyond repair.”",
+                "citation": "From the eyewitness diary of an American resident in Nationalist-held Shanghai in December 1948, describing urban economic collapse and Guomindang repression before the city fell to Mao’s forces.",
+                "provenance": "From the eyewitness diary of an American resident in Nationalist-held Shanghai in December 1948, describing urban economic collapse and Guomindang repression before the city fell to Mao’s forces."
+              }
+            ],
+            "examiner_tip": "Write two balanced paragraphs—one on Source B and one on Source C—combining specific content, Nature/Origin/Purpose, and your own knowledge. Never conclude by saying which source is more useful.",
+            "scaffolding": {
+              "vocab_bank": [
+                "People’s Liberation Army",
+                "Eight Points for Attention",
+                "Nanjing Road",
+                "Gold Yuan notes",
+                "hyperinflation",
+                "Guomindang",
+                "Shanghai",
+                "Huaihai Campaign"
+              ],
+              "sentence_starters": [
+                "Source B is very useful for an enquiry into the causes of CCP success because...",
+                "Considering its provenance, Source B’s accuracy is shaped by...",
+                "Source C is equally useful because this eyewitness account shows..."
+              ],
+              "connectives_bank": [
+                "Therefore",
+                "Consequently",
+                "However",
+                "On the other hand",
+                "By contrast",
+                "This meant",
+                "Overall"
+              ],
+              "steps": [
+                "Paragraph 1: Evaluate Source B—what it shows about the enquiry, specific provenance (NOP) impact, and own knowledge.",
+                "Paragraph 2: Evaluate Source C—quote specific claims, weigh NOP reliability/limits, and add own knowledge.",
+                "Stop after Source C: do NOT compare which source is more useful."
+              ]
             },
-            {
-              "id": "mc_kt1_wb_source_c",
-              "letter": "C",
-              "type": "written",
-              "title": "Source C: From a diary entry by an American observer in Shanghai during hyperinflation (December 1948)",
-              "content": "“Housewives run down the street clutching sacks of paper Gold Yuan notes because rice prices double between breakfast and dusk. Shopkeepers hide goods behind shuttered doors while Guomindang secret police arrest striking tram drivers and beat university students who dare march for peace. Even middle-class merchants whisper that Chiang Kai-shek’s regime is rotten beyond repair.”",
-              "citation": "From the eyewitness diary of an American resident in Nationalist-held Shanghai in December 1948, describing urban economic collapse and Guomindang repression before the city fell to Mao’s forces.",
-              "provenance": "From the eyewitness diary of an American resident in Nationalist-held Shanghai in December 1948, describing urban economic collapse and Guomindang repression before the city fell to Mao’s forces."
-            }
-          ],
-          "supporting_sources": [
-            {
-              "id": "mc_kt1_wb_source_b",
-              "letter": "B",
-              "type": "visual",
-              "image": "/images/maos_china/l01_s1_nanjing_road_pla_1949.jpg",
-              "title": "Source B: A photograph of People’s Liberation Army troops entering Nanjing Road, Shanghai (May 1949)",
-              "caption": "Columns of People’s Liberation Army soldiers march calmly past Shanghai shopfronts without looting or seizing civilian property under Mao’s Eight Points for Attention.",
-              "content": "Columns of People’s Liberation Army soldiers march cleanly past Shanghai shopfronts without looting or seizing civilian property. Under strict CCP military rules—known as the Eight Points for Attention—troops slept on pavements outside private homes, reassuring angry townspeople who had endured soaring Guomindang inflation and police brutality.",
-              "citation": "From a contemporary photograph taken in May 1949 showing People’s Liberation Army soldiers marching down Nanjing Road in Shanghai after Guomindang forces retreated.",
-              "provenance": "From a contemporary photograph taken in May 1949 showing People’s Liberation Army soldiers marching down Nanjing Road in Shanghai after Guomindang forces retreated."
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Surface Extraction",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Content / Description)",
+                "text": "<p>Source B is useful because it shows Communist soldiers marching neatly down Nanjing Road in Shanghai in 1949 without stealing from shops.</p><p>Source C is useful because an American resident wrote that rice prices doubled and police arrested striking workers, proving people hated the Nationalists.</p>",
+                "verdict": "Level 1 (2/8) — Extracts simple points from both sources without contextual knowledge or developed provenance evaluation."
+              },
+              "tier_5m": {
+                "title": "5/8 Sound Source & Context",
+                "score": "5 / 8 Marks",
+                "level": "Level 2 (Developed Content + Context)",
+                "text": "<p>Source B is useful because it shows disciplined People’s Liberation Army troops marching calmly down Nanjing Road in May 1949 without looting closed Shanghai shops. From my own knowledge, Mao enforced strict discipline under his Eight Points for Attention to win civilian trust after defeating Nationalist troops. Because it is an official contemporary photograph from 1949, however, photographers selected calm orderly streets for favourable publicity rather than showing harsh fighting.</p><p>Source C is also useful because a December 1948 eyewitness diary describes housewives carrying sacks of collapsing Gold Yuan paper money while Guomindang secret police arrested striking tram drivers and beat peaceful students. Own knowledge confirms that runaway hyperinflation wiped out middle-class urban savings and turned Shanghai merchants against Chiang Kai-shek’s failing regime.</p>",
+                "verdict": "Level 2 (5/8) — Integrates content and contextual knowledge; sharpening specific NOP impact on both sources lifts to Level 3."
+              },
+              "tier_8m": {
+                "title": "8/8 Full Source Utility ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 3 (Top Band Source Analysis)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>Source B is very useful because it captures disciplined People’s Liberation Army soldiers marching in neat formation down Nanjing Road in Shanghai in May 1949 without looting closed shops. This visually confirms a crucial reason for CCP victory: Mao’s Eight Points for Attention required troops to pay fairly, respect women, and even sleep outside private homes, winning vital urban acceptance after years of Nationalist corruption. Because it is a contemporary photograph taken just as the city fell, it offers direct physical evidence of orderly PLA entry, though photographers naturally framed calm streets to reassure nervous foreigners and merchants while hiding wider wartime suffering.</p><p>Source C is equally valuable as an eyewitness diary recorded by an American resident in Nationalist-held Shanghai in December 1948. It reports housewives clutching sacks of worthless Gold Yuan notes as rice prices doubled daily, while Guomindang secret police beat peace-marching students and arrested tram strikers. Contextual knowledge confirms that printing paper money to pay bloated army bills unleashed hyperinflation and widespread unrest in the towns and cities, leaving even merchants convinced the regime was doomed. Because a private foreign diary was written at the time rather than for CCP propaganda, it offers candid evidence of Nationalist collapse, even though one urban observer missed rural campaigns in Manchuria.</p>",
+                "verdict": "Level 3 (8/8) — Balanced 2-paragraph analysis integrating source details, specific NOP evaluation, and precise contextual knowledge."
+              }
             },
-            {
-              "id": "mc_kt1_wb_source_c",
-              "letter": "C",
-              "type": "written",
-              "title": "Source C: From a diary entry by an American observer in Shanghai during hyperinflation (December 1948)",
-              "content": "“Housewives run down the street clutching sacks of paper Gold Yuan notes because rice prices double between breakfast and dusk. Shopkeepers hide goods behind shuttered doors while Guomindang secret police arrest striking tram drivers and beat university students who dare march for peace. Even middle-class merchants whisper that Chiang Kai-shek’s regime is rotten beyond repair.”",
-              "citation": "From the eyewitness diary of an American resident in Nationalist-held Shanghai in December 1948, describing urban economic collapse and Guomindang repression before the city fell to Mao’s forces.",
-              "provenance": "From the eyewitness diary of an American resident in Nationalist-held Shanghai in December 1948, describing urban economic collapse and Guomindang repression before the city fell to Mao’s forces."
-            }
-          ],
-          "examiner_tip": "Write two balanced paragraphs—one on Source B and one on Source C—combining specific content, Nature/Origin/Purpose, and your own knowledge. Never conclude by saying which source is more useful.",
-          "scaffolding": {
-            "vocab_bank": [
-              "People’s Liberation Army",
-              "Eight Points for Attention",
-              "Nanjing Road",
-              "Gold Yuan notes",
-              "hyperinflation",
-              "Guomindang",
-              "Shanghai",
-              "Huaihai Campaign"
-            ],
-            "sentence_starters": [
-              "Source B is very useful for an enquiry into the causes of CCP success because...",
-              "Considering its provenance, Source B’s accuracy is shaped by...",
-              "Source C is equally useful because this eyewitness account shows..."
-            ],
-            "connectives_bank": [
-              "Therefore",
-              "Consequently",
-              "However",
-              "On the other hand",
-              "By contrast",
-              "This meant",
-              "Overall"
-            ],
-            "steps": [
-              "Paragraph 1: Evaluate Source B—what it shows about the enquiry, specific provenance (NOP) impact, and own knowledge.",
-              "Paragraph 2: Evaluate Source C—quote specific claims, weigh NOP reliability/limits, and add own knowledge.",
-              "Stop after Source C: do NOT compare which source is more useful."
-            ]
+            "model": "<p>Source B is very useful because it captures disciplined People’s Liberation Army soldiers marching in neat formation down Nanjing Road in Shanghai in May 1949 without looting closed shops. This visually confirms a crucial reason for CCP victory: Mao’s Eight Points for Attention required troops to pay fairly, respect women, and even sleep outside private homes, winning vital urban acceptance after years of Nationalist corruption. Because it is a contemporary photograph taken just as the city fell, it offers direct physical evidence of orderly PLA entry, though photographers naturally framed calm streets to reassure nervous foreigners and merchants while hiding wider wartime suffering.</p><p>Source C is equally valuable as an eyewitness diary recorded by an American resident in Nationalist-held Shanghai in December 1948. It reports housewives clutching sacks of worthless Gold Yuan notes as rice prices doubled daily, while Guomindang secret police beat peace-marching students and arrested tram strikers. Contextual knowledge confirms that printing paper money to pay bloated army bills unleashed hyperinflation and widespread unrest in the towns and cities, leaving even merchants convinced the regime was doomed. Because a private foreign diary was written at the time rather than for CCP propaganda, it offers candid evidence of Nationalist collapse, even though one urban observer missed rural campaigns in Manchuria.</p>"
           },
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Surface Extraction",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Simple Content / Description)",
-              "text": "<p>Source B is useful because it shows Communist soldiers marching neatly down Nanjing Road in Shanghai in 1949 without stealing from shops.</p><p>Source C is useful because an American resident wrote that rice prices doubled and police arrested striking workers, proving people hated the Nationalists.</p>",
-              "verdict": "Level 1 (2/8) — Extracts simple points from both sources without contextual knowledge or developed provenance evaluation."
+          {
+            "id": "maos_china_lesson_4_q3b",
+            "tariff": "4 Marks • 5 Mins",
+            "qCode": "3(b)",
+            "type": "edexcel_interp_diff_4",
+            "question_type": "4-Mark Interpretation Difference",
+            "marks": 4,
+            "spag_marks": 0,
+            "time_minutes": 5,
+            "paperCode": "1HI0/32",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT1 Section B Capstone (p. 17)",
+            "workbook_source": "capstone",
+            "question": "Study Interpretations 1 and 2. They give different views about the causes of success of Mao and the CCP in the Civil War, 1945–49. What is the main difference between these views? Explain your answer, using details from both interpretations. [4 marks]",
+            "interpretations": [
+              {
+                "interpNum": "1",
+                "title": "Interpretation 1: From an account by historian Odd Arne Westad, Decisive Encounters (2003)",
+                "author": "From an account by historian Odd Arne Westad, Decisive Encounters (2003)",
+                "content": "“The Chinese Communist Party triumphed between 1945 and 1949 primarily because the Guomindang destroyed itself politically and economically. Chiang Kai-shek printed paper money to pay army bills, unleashing hyperinflation that wiped out urban savings and turned workers, students, and merchants against Nationalist rule. Corrupt officials hoarded food and American weapons while rigid defensive orders trapped entire Guomindang armies in Manchuria.”"
+              },
+              {
+                "interpNum": "2",
+                "title": "Interpretation 2: From an account by historian Jonathan Spence, The Search for Modern China (1990)",
+                "author": "From an account by historian Jonathan Spence, The Search for Modern China (1990)",
+                "content": "“CCP victory rested above all on Mao’s flexible strategy and the military transformation of the People’s Liberation Army. Rather than fighting losing positional battles in 1946, Mao traded northern towns for peasant loyalty through land redistribution. Commanders like Lin Biao forged guerrilla bands into modern armies capable of winning the decisive 1948–49 Manchurian and Huaihai campaigns with disciplined troops who respected villagers.”"
+              }
+            ],
+            "examiner_tip": "Define the core difference between Interpretations 1 and 2 in your first sentence, then support both sides with short direct quotes or clear details from each extract.",
+            "scaffolding": {
+              "vocab_bank": [
+                "People’s Liberation Army",
+                "Eight Points for Attention",
+                "Nanjing Road",
+                "Gold Yuan notes",
+                "hyperinflation",
+                "Guomindang"
+              ],
+              "sentence_starters": [
+                "The main difference between the interpretations is...",
+                "Interpretation 1 argues that...",
+                "Conversely, Interpretation 2 contends that..."
+              ],
+              "connectives_bank": [
+                "Whereas",
+                "Conversely",
+                "By contrast",
+                "Unlike"
+              ],
+              "steps": [
+                "Define the overarching conceptual clash between Interpretation 1 and Interpretation 2 in sentence 1.",
+                "Support with a brief direct quote or detail from Interpretation 1, then a contrasting quote from Interpretation 2."
+              ]
             },
-            "tier_5m": {
-              "title": "5/8 Sound Source & Context",
-              "score": "5 / 8 Marks",
-              "level": "Level 2 (Developed Content + Context)",
-              "text": "<p>Source B is useful because it shows disciplined People’s Liberation Army troops marching calmly down Nanjing Road in May 1949 without looting closed Shanghai shops. From my own knowledge, Mao enforced strict discipline under his Eight Points for Attention to win civilian trust after defeating Nationalist troops. Because it is an official contemporary photograph from 1949, however, photographers selected calm orderly streets for favourable publicity rather than showing harsh fighting.</p><p>Source C is also useful because a December 1948 eyewitness diary describes housewives carrying sacks of collapsing Gold Yuan paper money while Guomindang secret police arrested striking tram drivers and beat peaceful students. Own knowledge confirms that runaway hyperinflation wiped out middle-class urban savings and turned Shanghai merchants against Chiang Kai-shek’s failing regime.</p>",
-              "verdict": "Level 2 (5/8) — Integrates content and contextual knowledge; sharpening specific NOP impact on both sources lifts to Level 3."
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Vague Assertion",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Simple Generalisation)",
+                "text": "<p>Interpretation 1 says the Nationalists lost the war because of mistakes, whereas Interpretation 2 says the Communists won because they were stronger.</p>",
+                "verdict": "Level 1 (1/4) — Generalised contrast without supporting textual quotes or precise focus."
+              },
+              "tier_2m": {
+                "title": "2/4 Surface Contrast",
+                "score": "2 / 4 Marks",
+                "level": "Level 1–2 (Partial Identification)",
+                "text": "<p>Interpretation 1 argues that the CCP won because Nationalist hyperinflation, corruption, and trapped armies caused Guomindang collapse, whereas Interpretation 2 contends Communist victory came from Mao’s flexible strategy, land redistribution, and Lin Biao’s modernised army.</p>",
+                "verdict": "Level 1–2 (2/4) — Summarises both extracts accurately but omits brief supporting quotations."
+              },
+              "tier_4m": {
+                "title": "4/4 Clear Conceptual Difference ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 (Full Marks)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>The main difference between the interpretations is whether Communist victory resulted chiefly from Guomindang collapse or from Mao’s strategic leadership and military transformation. Interpretation 1 blames Nationalist self-destruction, arguing hyperinflation “wiped out urban savings” and rigid orders trapped Chiang’s armies in Manchuria. Conversely, Interpretation 2 stresses positive CCP strengths, claiming Mao “traded northern towns for peasant loyalty” while commanders like Lin Biao forged disciplined modern armies for decisive victories.</p>",
+                "verdict": "Level 2 (4/4) — Clearly identifies the core difference of historical view backed by precise quotes from both interpretations."
+              }
             },
-            "tier_8m": {
-              "title": "8/8 Full Source Utility ★",
-              "score": "8 / 8 Marks",
-              "level": "Level 3 (Top Band Source Analysis)",
-              "badge": "Edexcel Benchmark",
-              "text": "<p>Source B is very useful because it captures disciplined People’s Liberation Army soldiers marching in neat formation down Nanjing Road in Shanghai in May 1949 without looting closed shops. This visually confirms a crucial reason for CCP victory: Mao’s Eight Points for Attention required troops to pay fairly, respect women, and even sleep outside private homes, winning vital urban acceptance after years of Nationalist corruption. Because it is a contemporary photograph taken just as the city fell, it offers direct physical evidence of orderly PLA entry, though photographers naturally framed calm streets to reassure nervous foreigners and merchants while hiding wider wartime suffering.</p><p>Source C is equally valuable as an eyewitness diary recorded by an American resident in Nationalist-held Shanghai in December 1948. It reports housewives clutching sacks of worthless Gold Yuan notes as rice prices doubled daily, while Guomindang secret police beat peace-marching students and arrested tram strikers. Contextual knowledge confirms that printing paper money to pay bloated army bills unleashed hyperinflation and widespread unrest in the towns and cities, leaving even merchants convinced the regime was doomed. Because a private foreign diary was written at the time rather than for CCP propaganda, it offers candid evidence of Nationalist collapse, even though one urban observer missed rural campaigns in Manchuria.</p>",
-              "verdict": "Level 3 (8/8) — Balanced 2-paragraph analysis integrating source details, specific NOP evaluation, and precise contextual knowledge."
-            }
+            "model": "<p>The main difference between the interpretations is whether Communist victory resulted chiefly from Guomindang collapse or from Mao’s strategic leadership and military transformation. Interpretation 1 blames Nationalist self-destruction, arguing hyperinflation “wiped out urban savings” and rigid orders trapped Chiang’s armies in Manchuria. Conversely, Interpretation 2 stresses positive CCP strengths, claiming Mao “traded northern towns for peasant loyalty” while commanders like Lin Biao forged disciplined modern armies for decisive victories.</p>"
           },
-          "model": "<p>Source B is very useful because it captures disciplined People’s Liberation Army soldiers marching in neat formation down Nanjing Road in Shanghai in May 1949 without looting closed shops. This visually confirms a crucial reason for CCP victory: Mao’s Eight Points for Attention required troops to pay fairly, respect women, and even sleep outside private homes, winning vital urban acceptance after years of Nationalist corruption. Because it is a contemporary photograph taken just as the city fell, it offers direct physical evidence of orderly PLA entry, though photographers naturally framed calm streets to reassure nervous foreigners and merchants while hiding wider wartime suffering.</p><p>Source C is equally valuable as an eyewitness diary recorded by an American resident in Nationalist-held Shanghai in December 1948. It reports housewives clutching sacks of worthless Gold Yuan notes as rice prices doubled daily, while Guomindang secret police beat peace-marching students and arrested tram strikers. Contextual knowledge confirms that printing paper money to pay bloated army bills unleashed hyperinflation and widespread unrest in the towns and cities, leaving even merchants convinced the regime was doomed. Because a private foreign diary was written at the time rather than for CCP propaganda, it offers candid evidence of Nationalist collapse, even though one urban observer missed rural campaigns in Manchuria.</p>"
-        },
-        {
-          "id": "maos_china_lesson_4_q3b",
-          "tariff": "4 Marks • 5 Mins",
-          "qCode": "3(b)",
-          "type": "edexcel_interp_diff_4",
-          "question_type": "4-Mark Interpretation Difference",
-          "marks": 4,
-          "spag_marks": 0,
-          "time_minutes": 5,
-          "paperCode": "1HI0/32",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Workbook • KT1 Section B Capstone (p. 17)",
-          "workbook_source": "capstone",
-          "question": "Study Interpretations 1 and 2. They give different views about the causes of success of Mao and the CCP in the Civil War, 1945–49. What is the main difference between these views? Explain your answer, using details from both interpretations. [4 marks]",
-          "interpretations": [
-            {
-              "interpNum": "1",
-              "title": "Interpretation 1: From an account by historian Odd Arne Westad, Decisive Encounters (2003)",
-              "author": "From an account by historian Odd Arne Westad, Decisive Encounters (2003)",
-              "content": "“The Chinese Communist Party triumphed between 1945 and 1949 primarily because the Guomindang destroyed itself politically and economically. Chiang Kai-shek printed paper money to pay army bills, unleashing hyperinflation that wiped out urban savings and turned workers, students, and merchants against Nationalist rule. Corrupt officials hoarded food and American weapons while rigid defensive orders trapped entire Guomindang armies in Manchuria.”"
+          {
+            "id": "maos_china_lesson_4_q3c",
+            "tariff": "4 Marks • 5 Mins",
+            "qCode": "3(c)",
+            "type": "edexcel_interp_why_4",
+            "question_type": "4-Mark Why Interpretations Differ",
+            "marks": 4,
+            "spag_marks": 0,
+            "time_minutes": 5,
+            "paperCode": "1HI0/32",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT1 Section B Capstone (p. 18)",
+            "workbook_source": "capstone",
+            "question": "Suggest one reason why Interpretations 1 and 2 give different views about the causes of success of Mao and the CCP in the Civil War, 1945–49. You may use Sources B and C to help explain your answer. [4 marks]",
+            "interpretations": [
+              {
+                "interpNum": "1",
+                "title": "Interpretation 1: From an account by historian Odd Arne Westad, Decisive Encounters (2003)",
+                "author": "From an account by historian Odd Arne Westad, Decisive Encounters (2003)",
+                "content": "“The Chinese Communist Party triumphed between 1945 and 1949 primarily because the Guomindang destroyed itself politically and economically. Chiang Kai-shek printed paper money to pay army bills, unleashing hyperinflation that wiped out urban savings and turned workers, students, and merchants against Nationalist rule. Corrupt officials hoarded food and American weapons while rigid defensive orders trapped entire Guomindang armies in Manchuria.”"
+              },
+              {
+                "interpNum": "2",
+                "title": "Interpretation 2: From an account by historian Jonathan Spence, The Search for Modern China (1990)",
+                "author": "From an account by historian Jonathan Spence, The Search for Modern China (1990)",
+                "content": "“CCP victory rested above all on Mao’s flexible strategy and the military transformation of the People’s Liberation Army. Rather than fighting losing positional battles in 1946, Mao traded northern towns for peasant loyalty through land redistribution. Commanders like Lin Biao forged guerrilla bands into modern armies capable of winning the decisive 1948–49 Manchurian and Huaihai campaigns with disciplined troops who respected villagers.”"
+              }
+            ],
+            "sources": [
+              {
+                "id": "mc_kt1_wb_source_b",
+                "letter": "B",
+                "type": "visual",
+                "image": "/images/maos_china/l01_s1_nanjing_road_pla_1949.jpg",
+                "title": "Source B: A photograph of People’s Liberation Army troops entering Nanjing Road, Shanghai (May 1949)",
+                "caption": "Columns of People’s Liberation Army soldiers march calmly past Shanghai shopfronts without looting or seizing civilian property under Mao’s Eight Points for Attention.",
+                "content": "Columns of People’s Liberation Army soldiers march cleanly past Shanghai shopfronts without looting or seizing civilian property. Under strict CCP military rules—known as the Eight Points for Attention—troops slept on pavements outside private homes, reassuring angry townspeople who had endured soaring Guomindang inflation and police brutality.",
+                "citation": "From a contemporary photograph taken in May 1949 showing People’s Liberation Army soldiers marching down Nanjing Road in Shanghai after Guomindang forces retreated.",
+                "provenance": "From a contemporary photograph taken in May 1949 showing People’s Liberation Army soldiers marching down Nanjing Road in Shanghai after Guomindang forces retreated."
+              },
+              {
+                "id": "mc_kt1_wb_source_c",
+                "letter": "C",
+                "type": "written",
+                "title": "Source C: From a diary entry by an American observer in Shanghai during hyperinflation (December 1948)",
+                "content": "“Housewives run down the street clutching sacks of paper Gold Yuan notes because rice prices double between breakfast and dusk. Shopkeepers hide goods behind shuttered doors while Guomindang secret police arrest striking tram drivers and beat university students who dare march for peace. Even middle-class merchants whisper that Chiang Kai-shek’s regime is rotten beyond repair.”",
+                "citation": "From the eyewitness diary of an American resident in Nationalist-held Shanghai in December 1948, describing urban economic collapse and Guomindang repression before the city fell to Mao’s forces.",
+                "provenance": "From the eyewitness diary of an American resident in Nationalist-held Shanghai in December 1948, describing urban economic collapse and Guomindang repression before the city fell to Mao’s forces."
+              }
+            ],
+            "supporting_sources": [
+              {
+                "id": "mc_kt1_wb_source_b",
+                "letter": "B",
+                "type": "visual",
+                "image": "/images/maos_china/l01_s1_nanjing_road_pla_1949.jpg",
+                "title": "Source B: A photograph of People’s Liberation Army troops entering Nanjing Road, Shanghai (May 1949)",
+                "caption": "Columns of People’s Liberation Army soldiers march calmly past Shanghai shopfronts without looting or seizing civilian property under Mao’s Eight Points for Attention.",
+                "content": "Columns of People’s Liberation Army soldiers march cleanly past Shanghai shopfronts without looting or seizing civilian property. Under strict CCP military rules—known as the Eight Points for Attention—troops slept on pavements outside private homes, reassuring angry townspeople who had endured soaring Guomindang inflation and police brutality.",
+                "citation": "From a contemporary photograph taken in May 1949 showing People’s Liberation Army soldiers marching down Nanjing Road in Shanghai after Guomindang forces retreated.",
+                "provenance": "From a contemporary photograph taken in May 1949 showing People’s Liberation Army soldiers marching down Nanjing Road in Shanghai after Guomindang forces retreated."
+              },
+              {
+                "id": "mc_kt1_wb_source_c",
+                "letter": "C",
+                "type": "written",
+                "title": "Source C: From a diary entry by an American observer in Shanghai during hyperinflation (December 1948)",
+                "content": "“Housewives run down the street clutching sacks of paper Gold Yuan notes because rice prices double between breakfast and dusk. Shopkeepers hide goods behind shuttered doors while Guomindang secret police arrest striking tram drivers and beat university students who dare march for peace. Even middle-class merchants whisper that Chiang Kai-shek’s regime is rotten beyond repair.”",
+                "citation": "From the eyewitness diary of an American resident in Nationalist-held Shanghai in December 1948, describing urban economic collapse and Guomindang repression before the city fell to Mao’s forces.",
+                "provenance": "From the eyewitness diary of an American resident in Nationalist-held Shanghai in December 1948, describing urban economic collapse and Guomindang repression before the city fell to Mao’s forces."
+              }
+            ],
+            "examiner_tip": "Link Interpretation 1 to specific evidence from Source C and Interpretation 2 to specific evidence from Source B (or explain how historians used different historical focuses).",
+            "scaffolding": {
+              "vocab_bank": [
+                "People’s Liberation Army",
+                "Eight Points for Attention",
+                "Nanjing Road",
+                "Gold Yuan notes",
+                "hyperinflation",
+                "Guomindang"
+              ],
+              "sentence_starters": [
+                "The interpretations differ because the historians gave weight to different historical evidence...",
+                "Interpretation 1 focuses on..., matching Source...",
+                "By contrast, Interpretation 2 highlights..., matching Source..."
+              ],
+              "connectives_bank": [
+                "Because",
+                "Matching",
+                "By contrast",
+                "Whereas"
+              ],
+              "steps": [
+                "Give one clear reason why views differ (e.g. different emphasis/selection of evidence).",
+                "Link specific details from Source B/C directly to the arguments inside Interpretations 1 and 2."
+              ]
             },
-            {
-              "interpNum": "2",
-              "title": "Interpretation 2: From an account by historian Jonathan Spence, The Search for Modern China (1990)",
-              "author": "From an account by historian Jonathan Spence, The Search for Modern China (1990)",
-              "content": "“CCP victory rested above all on Mao’s flexible strategy and the military transformation of the People’s Liberation Army. Rather than fighting losing positional battles in 1946, Mao traded northern towns for peasant loyalty through land redistribution. Commanders like Lin Biao forged guerrilla bands into modern armies capable of winning the decisive 1948–49 Manchurian and Huaihai campaigns with disciplined troops who respected villagers.”"
-            }
-          ],
-          "examiner_tip": "Define the core difference between Interpretations 1 and 2 in your first sentence, then support both sides with short direct quotes or clear details from each extract.",
-          "scaffolding": {
-            "vocab_bank": [
-              "People’s Liberation Army",
-              "Eight Points for Attention",
-              "Nanjing Road",
-              "Gold Yuan notes",
-              "hyperinflation",
-              "Guomindang"
-            ],
-            "sentence_starters": [
-              "The main difference between the interpretations is...",
-              "Interpretation 1 argues that...",
-              "Conversely, Interpretation 2 contends that..."
-            ],
-            "connectives_bank": [
-              "Whereas",
-              "Conversely",
-              "By contrast",
-              "Unlike"
-            ],
-            "steps": [
-              "Define the overarching conceptual clash between Interpretation 1 and Interpretation 2 in sentence 1.",
-              "Support with a brief direct quote or detail from Interpretation 1, then a contrasting quote from Interpretation 2."
-            ]
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Generic Assertion",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Simple Assertion)",
+                "text": "<p>They give different views because the two historians looked at different sources when they wrote their books about China.</p>",
+                "verdict": "Level 1 (1/4) — Asserts historians used different sources without naming specific evidence links."
+              },
+              "tier_2m": {
+                "title": "2/4 Basic Source Matching",
+                "score": "2 / 4 Marks",
+                "level": "Level 1–2 (Simple Link)",
+                "text": "<p>The interpretations differ because Interpretation 1 relies heavily on economic collapse and police arrests seen in Source C’s Shanghai diary on hyperinflation, while Interpretation 2 emphasises Communist army discipline shown in Source B’s Nanjing Road photograph.</p>",
+                "verdict": "Level 1–2 (2/4) — Names which interpretation matches each source but needs sharper detail links."
+              },
+              "tier_4m": {
+                "title": "4/4 Developed Source-Link Reason ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 (Full Marks)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>The interpretations differ because the historians gave greater weight to different strands of Civil War evidence. Interpretation 1 focuses on economic collapse and urban repression inside Nationalist cities, matching Source C’s eyewitness account of paper Gold Yuan notes losing value daily and secret police beating students. By contrast, Interpretation 2 emphasises Communist leadership and military discipline, matching Source B’s photographic evidence of orderly People’s Liberation Army troops reassuring Shanghai residents on Nanjing Road.</p>",
+                "verdict": "Level 2 (4/4) — Explains why the historians differ by tying specific source details directly to Interpretations 1 and 2."
+              }
+            },
+            "model": "<p>The interpretations differ because the historians gave greater weight to different strands of Civil War evidence. Interpretation 1 focuses on economic collapse and urban repression inside Nationalist cities, matching Source C’s eyewitness account of paper Gold Yuan notes losing value daily and secret police beating students. By contrast, Interpretation 2 emphasises Communist leadership and military discipline, matching Source B’s photographic evidence of orderly People’s Liberation Army troops reassuring Shanghai residents on Nanjing Road.</p>"
           },
-          "model_tiers": {
-            "tier_1m": {
-              "title": "1/4 Vague Assertion",
-              "score": "1 / 4 Marks",
-              "level": "Level 1 (Simple Generalisation)",
-              "text": "<p>Interpretation 1 says the Nationalists lost the war because of mistakes, whereas Interpretation 2 says the Communists won because they were stronger.</p>",
-              "verdict": "Level 1 (1/4) — Generalised contrast without supporting textual quotes or precise focus."
-            },
-            "tier_2m": {
-              "title": "2/4 Surface Contrast",
-              "score": "2 / 4 Marks",
-              "level": "Level 1–2 (Partial Identification)",
-              "text": "<p>Interpretation 1 argues that the CCP won because Nationalist hyperinflation, corruption, and trapped armies caused Guomindang collapse, whereas Interpretation 2 contends Communist victory came from Mao’s flexible strategy, land redistribution, and Lin Biao’s modernised army.</p>",
-              "verdict": "Level 1–2 (2/4) — Summarises both extracts accurately but omits brief supporting quotations."
-            },
-            "tier_4m": {
-              "title": "4/4 Clear Conceptual Difference ★",
-              "score": "4 / 4 Marks",
-              "level": "Level 2 (Full Marks)",
-              "badge": "Edexcel Benchmark",
-              "text": "<p>The main difference between the interpretations is whether Communist victory resulted chiefly from Guomindang collapse or from Mao’s strategic leadership and military transformation. Interpretation 1 blames Nationalist self-destruction, arguing hyperinflation “wiped out urban savings” and rigid orders trapped Chiang’s armies in Manchuria. Conversely, Interpretation 2 stresses positive CCP strengths, claiming Mao “traded northern towns for peasant loyalty” while commanders like Lin Biao forged disciplined modern armies for decisive victories.</p>",
-              "verdict": "Level 2 (4/4) — Clearly identifies the core difference of historical view backed by precise quotes from both interpretations."
-            }
-          },
-          "model": "<p>The main difference between the interpretations is whether Communist victory resulted chiefly from Guomindang collapse or from Mao’s strategic leadership and military transformation. Interpretation 1 blames Nationalist self-destruction, arguing hyperinflation “wiped out urban savings” and rigid orders trapped Chiang’s armies in Manchuria. Conversely, Interpretation 2 stresses positive CCP strengths, claiming Mao “traded northern towns for peasant loyalty” while commanders like Lin Biao forged disciplined modern armies for decisive victories.</p>"
-        },
-        {
-          "id": "maos_china_lesson_4_q3c",
-          "tariff": "4 Marks • 5 Mins",
-          "qCode": "3(c)",
-          "type": "edexcel_interp_why_4",
-          "question_type": "4-Mark Why Interpretations Differ",
-          "marks": 4,
-          "spag_marks": 0,
-          "time_minutes": 5,
-          "paperCode": "1HI0/32",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Workbook • KT1 Section B Capstone (p. 18)",
-          "workbook_source": "capstone",
-          "question": "Suggest one reason why Interpretations 1 and 2 give different views about the causes of success of Mao and the CCP in the Civil War, 1945–49. You may use Sources B and C to help explain your answer. [4 marks]",
-          "interpretations": [
-            {
-              "interpNum": "1",
-              "title": "Interpretation 1: From an account by historian Odd Arne Westad, Decisive Encounters (2003)",
-              "author": "From an account by historian Odd Arne Westad, Decisive Encounters (2003)",
-              "content": "“The Chinese Communist Party triumphed between 1945 and 1949 primarily because the Guomindang destroyed itself politically and economically. Chiang Kai-shek printed paper money to pay army bills, unleashing hyperinflation that wiped out urban savings and turned workers, students, and merchants against Nationalist rule. Corrupt officials hoarded food and American weapons while rigid defensive orders trapped entire Guomindang armies in Manchuria.”"
-            },
-            {
-              "interpNum": "2",
-              "title": "Interpretation 2: From an account by historian Jonathan Spence, The Search for Modern China (1990)",
-              "author": "From an account by historian Jonathan Spence, The Search for Modern China (1990)",
-              "content": "“CCP victory rested above all on Mao’s flexible strategy and the military transformation of the People’s Liberation Army. Rather than fighting losing positional battles in 1946, Mao traded northern towns for peasant loyalty through land redistribution. Commanders like Lin Biao forged guerrilla bands into modern armies capable of winning the decisive 1948–49 Manchurian and Huaihai campaigns with disciplined troops who respected villagers.”"
-            }
-          ],
-          "sources": [
-            {
-              "id": "mc_kt1_wb_source_b",
-              "letter": "B",
-              "type": "visual",
-              "image": "/images/maos_china/l01_s1_nanjing_road_pla_1949.jpg",
-              "title": "Source B: A photograph of People’s Liberation Army troops entering Nanjing Road, Shanghai (May 1949)",
-              "caption": "Columns of People’s Liberation Army soldiers march calmly past Shanghai shopfronts without looting or seizing civilian property under Mao’s Eight Points for Attention.",
-              "content": "Columns of People’s Liberation Army soldiers march cleanly past Shanghai shopfronts without looting or seizing civilian property. Under strict CCP military rules—known as the Eight Points for Attention—troops slept on pavements outside private homes, reassuring angry townspeople who had endured soaring Guomindang inflation and police brutality.",
-              "citation": "From a contemporary photograph taken in May 1949 showing People’s Liberation Army soldiers marching down Nanjing Road in Shanghai after Guomindang forces retreated.",
-              "provenance": "From a contemporary photograph taken in May 1949 showing People’s Liberation Army soldiers marching down Nanjing Road in Shanghai after Guomindang forces retreated."
-            },
-            {
-              "id": "mc_kt1_wb_source_c",
-              "letter": "C",
-              "type": "written",
-              "title": "Source C: From a diary entry by an American observer in Shanghai during hyperinflation (December 1948)",
-              "content": "“Housewives run down the street clutching sacks of paper Gold Yuan notes because rice prices double between breakfast and dusk. Shopkeepers hide goods behind shuttered doors while Guomindang secret police arrest striking tram drivers and beat university students who dare march for peace. Even middle-class merchants whisper that Chiang Kai-shek’s regime is rotten beyond repair.”",
-              "citation": "From the eyewitness diary of an American resident in Nationalist-held Shanghai in December 1948, describing urban economic collapse and Guomindang repression before the city fell to Mao’s forces.",
-              "provenance": "From the eyewitness diary of an American resident in Nationalist-held Shanghai in December 1948, describing urban economic collapse and Guomindang repression before the city fell to Mao’s forces."
-            }
-          ],
-          "supporting_sources": [
-            {
-              "id": "mc_kt1_wb_source_b",
-              "letter": "B",
-              "type": "visual",
-              "image": "/images/maos_china/l01_s1_nanjing_road_pla_1949.jpg",
-              "title": "Source B: A photograph of People’s Liberation Army troops entering Nanjing Road, Shanghai (May 1949)",
-              "caption": "Columns of People’s Liberation Army soldiers march calmly past Shanghai shopfronts without looting or seizing civilian property under Mao’s Eight Points for Attention.",
-              "content": "Columns of People’s Liberation Army soldiers march cleanly past Shanghai shopfronts without looting or seizing civilian property. Under strict CCP military rules—known as the Eight Points for Attention—troops slept on pavements outside private homes, reassuring angry townspeople who had endured soaring Guomindang inflation and police brutality.",
-              "citation": "From a contemporary photograph taken in May 1949 showing People’s Liberation Army soldiers marching down Nanjing Road in Shanghai after Guomindang forces retreated.",
-              "provenance": "From a contemporary photograph taken in May 1949 showing People’s Liberation Army soldiers marching down Nanjing Road in Shanghai after Guomindang forces retreated."
-            },
-            {
-              "id": "mc_kt1_wb_source_c",
-              "letter": "C",
-              "type": "written",
-              "title": "Source C: From a diary entry by an American observer in Shanghai during hyperinflation (December 1948)",
-              "content": "“Housewives run down the street clutching sacks of paper Gold Yuan notes because rice prices double between breakfast and dusk. Shopkeepers hide goods behind shuttered doors while Guomindang secret police arrest striking tram drivers and beat university students who dare march for peace. Even middle-class merchants whisper that Chiang Kai-shek’s regime is rotten beyond repair.”",
-              "citation": "From the eyewitness diary of an American resident in Nationalist-held Shanghai in December 1948, describing urban economic collapse and Guomindang repression before the city fell to Mao’s forces.",
-              "provenance": "From the eyewitness diary of an American resident in Nationalist-held Shanghai in December 1948, describing urban economic collapse and Guomindang repression before the city fell to Mao’s forces."
-            }
-          ],
-          "examiner_tip": "Link Interpretation 1 to specific evidence from Source C and Interpretation 2 to specific evidence from Source B (or explain how historians used different historical focuses).",
-          "scaffolding": {
-            "vocab_bank": [
-              "People’s Liberation Army",
-              "Eight Points for Attention",
-              "Nanjing Road",
-              "Gold Yuan notes",
-              "hyperinflation",
-              "Guomindang"
+          {
+            "id": "maos_china_lesson_4_q3d",
+            "tariff": "16 Marks + 4 SPaG • 30 Mins",
+            "qCode": "3(d)",
+            "type": "edexcel_interp_verdict_16",
+            "question_type": "16+4 Mark Historical Interpretation Verdict",
+            "marks": 16,
+            "spag_marks": 4,
+            "time_minutes": 30,
+            "paperCode": "1HI0/32",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT1 Section B Capstone (pp. 18–19)",
+            "workbook_source": "capstone",
+            "question": "How far do you agree with Interpretation 2 about the causes of success of Mao and the CCP in the Civil War, 1945–49? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]",
+            "interpretations": [
+              {
+                "interpNum": "1",
+                "title": "Interpretation 1: From an account by historian Odd Arne Westad, Decisive Encounters (2003)",
+                "author": "From an account by historian Odd Arne Westad, Decisive Encounters (2003)",
+                "content": "“The Chinese Communist Party triumphed between 1945 and 1949 primarily because the Guomindang destroyed itself politically and economically. Chiang Kai-shek printed paper money to pay army bills, unleashing hyperinflation that wiped out urban savings and turned workers, students, and merchants against Nationalist rule. Corrupt officials hoarded food and American weapons while rigid defensive orders trapped entire Guomindang armies in Manchuria.”"
+              },
+              {
+                "interpNum": "2",
+                "title": "Interpretation 2: From an account by historian Jonathan Spence, The Search for Modern China (1990)",
+                "author": "From an account by historian Jonathan Spence, The Search for Modern China (1990)",
+                "content": "“CCP victory rested above all on Mao’s flexible strategy and the military transformation of the People’s Liberation Army. Rather than fighting losing positional battles in 1946, Mao traded northern towns for peasant loyalty through land redistribution. Commanders like Lin Biao forged guerrilla bands into modern armies capable of winning the decisive 1948–49 Manchurian and Huaihai campaigns with disciplined troops who respected villagers.”"
+              }
             ],
-            "sentence_starters": [
-              "The interpretations differ because the historians gave weight to different historical evidence...",
-              "Interpretation 1 focuses on..., matching Source...",
-              "By contrast, Interpretation 2 highlights..., matching Source..."
+            "sources": [
+              {
+                "id": "mc_kt1_wb_source_b",
+                "letter": "B",
+                "type": "visual",
+                "image": "/images/maos_china/l01_s1_nanjing_road_pla_1949.jpg",
+                "title": "Source B: A photograph of People’s Liberation Army troops entering Nanjing Road, Shanghai (May 1949)",
+                "caption": "Columns of People’s Liberation Army soldiers march calmly past Shanghai shopfronts without looting or seizing civilian property under Mao’s Eight Points for Attention.",
+                "content": "Columns of People’s Liberation Army soldiers march cleanly past Shanghai shopfronts without looting or seizing civilian property. Under strict CCP military rules—known as the Eight Points for Attention—troops slept on pavements outside private homes, reassuring angry townspeople who had endured soaring Guomindang inflation and police brutality.",
+                "citation": "From a contemporary photograph taken in May 1949 showing People’s Liberation Army soldiers marching down Nanjing Road in Shanghai after Guomindang forces retreated.",
+                "provenance": "From a contemporary photograph taken in May 1949 showing People’s Liberation Army soldiers marching down Nanjing Road in Shanghai after Guomindang forces retreated."
+              },
+              {
+                "id": "mc_kt1_wb_source_c",
+                "letter": "C",
+                "type": "written",
+                "title": "Source C: From a diary entry by an American observer in Shanghai during hyperinflation (December 1948)",
+                "content": "“Housewives run down the street clutching sacks of paper Gold Yuan notes because rice prices double between breakfast and dusk. Shopkeepers hide goods behind shuttered doors while Guomindang secret police arrest striking tram drivers and beat university students who dare march for peace. Even middle-class merchants whisper that Chiang Kai-shek’s regime is rotten beyond repair.”",
+                "citation": "From the eyewitness diary of an American resident in Nationalist-held Shanghai in December 1948, describing urban economic collapse and Guomindang repression before the city fell to Mao’s forces.",
+                "provenance": "From the eyewitness diary of an American resident in Nationalist-held Shanghai in December 1948, describing urban economic collapse and Guomindang repression before the city fell to Mao’s forces."
+              }
             ],
-            "connectives_bank": [
-              "Because",
-              "Matching",
-              "By contrast",
-              "Whereas"
+            "supporting_sources": [
+              {
+                "id": "mc_kt1_wb_source_b",
+                "letter": "B",
+                "type": "visual",
+                "image": "/images/maos_china/l01_s1_nanjing_road_pla_1949.jpg",
+                "title": "Source B: A photograph of People’s Liberation Army troops entering Nanjing Road, Shanghai (May 1949)",
+                "caption": "Columns of People’s Liberation Army soldiers march calmly past Shanghai shopfronts without looting or seizing civilian property under Mao’s Eight Points for Attention.",
+                "content": "Columns of People’s Liberation Army soldiers march cleanly past Shanghai shopfronts without looting or seizing civilian property. Under strict CCP military rules—known as the Eight Points for Attention—troops slept on pavements outside private homes, reassuring angry townspeople who had endured soaring Guomindang inflation and police brutality.",
+                "citation": "From a contemporary photograph taken in May 1949 showing People’s Liberation Army soldiers marching down Nanjing Road in Shanghai after Guomindang forces retreated.",
+                "provenance": "From a contemporary photograph taken in May 1949 showing People’s Liberation Army soldiers marching down Nanjing Road in Shanghai after Guomindang forces retreated."
+              },
+              {
+                "id": "mc_kt1_wb_source_c",
+                "letter": "C",
+                "type": "written",
+                "title": "Source C: From a diary entry by an American observer in Shanghai during hyperinflation (December 1948)",
+                "content": "“Housewives run down the street clutching sacks of paper Gold Yuan notes because rice prices double between breakfast and dusk. Shopkeepers hide goods behind shuttered doors while Guomindang secret police arrest striking tram drivers and beat university students who dare march for peace. Even middle-class merchants whisper that Chiang Kai-shek’s regime is rotten beyond repair.”",
+                "citation": "From the eyewitness diary of an American resident in Nationalist-held Shanghai in December 1948, describing urban economic collapse and Guomindang repression before the city fell to Mao’s forces.",
+                "provenance": "From the eyewitness diary of an American resident in Nationalist-held Shanghai in December 1948, describing urban economic collapse and Guomindang repression before the city fell to Mao’s forces."
+              }
             ],
-            "steps": [
-              "Give one clear reason why views differ (e.g. different emphasis/selection of evidence).",
-              "Link specific details from Source B/C directly to the arguments inside Interpretations 1 and 2."
-            ]
-          },
-          "model_tiers": {
-            "tier_1m": {
-              "title": "1/4 Generic Assertion",
-              "score": "1 / 4 Marks",
-              "level": "Level 1 (Simple Assertion)",
-              "text": "<p>They give different views because the two historians looked at different sources when they wrote their books about China.</p>",
-              "verdict": "Level 1 (1/4) — Asserts historians used different sources without naming specific evidence links."
+            "examiner_tip": "Evaluate Interpretation 2 (the named interpretation) first with detailed contextual knowledge, then evaluate Interpretation 1, comment on how both historians convey their views through language or selection, and reach a clear final judgement.",
+            "scaffolding": {
+              "vocab_bank": [
+                "People’s Liberation Army",
+                "Eight Points for Attention",
+                "Nanjing Road",
+                "Gold Yuan notes",
+                "hyperinflation",
+                "Guomindang",
+                "Shanghai",
+                "Huaihai Campaign"
+              ],
+              "sentence_starters": [
+                "Interpretation 2 offers a convincing argument because...",
+                "Its historian conveys this view through language such as...",
+                "However, the alternative interpretation reveals an important limit because...",
+                "Overall, I mostly/partly agree with Interpretation 2 because..."
+              ],
+              "connectives_bank": [
+                "However",
+                "Nevertheless",
+                "Furthermore",
+                "Consequently",
+                "Therefore",
+                "Overall"
+              ],
+              "steps": [
+                "Intro + Tone Check: Establish why Interpretation 2 carries weight and note how its historian conveys emphasis.",
+                "Develop Interpretation 2 using precise chronological own knowledge.",
+                "Test the opposing Interpretation: explain how its historian uses different tone/focus and test against own knowledge.",
+                "Conclusion: Deliver a sustained verdict weighing how both explanations interact."
+              ]
             },
-            "tier_2m": {
-              "title": "2/4 Basic Source Matching",
-              "score": "2 / 4 Marks",
-              "level": "Level 1–2 (Simple Link)",
-              "text": "<p>The interpretations differ because Interpretation 1 relies heavily on economic collapse and police arrests seen in Source C’s Shanghai diary on hyperinflation, while Interpretation 2 emphasises Communist army discipline shown in Source B’s Nanjing Road photograph.</p>",
-              "verdict": "Level 1–2 (2/4) — Names which interpretation matches each source but needs sharper detail links."
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4–6/16 Simple Agreement",
+                "score": "5 / 16 Marks",
+                "level": "Level 1–2 (Outline Only)",
+                "text": "<p>I agree with Interpretation 2 because Mao used clever mobile tactics and had a strong, disciplined army that respected poor peasants in villages. The People’s Liberation Army won big decisive battles in 1948 and 1949 and soldiers did not steal food from local villagers like Nationalist troops did.</p><p>However, Interpretation 1 is also right because the Guomindang lost urban support through soaring prices and corruption. In conclusion, both sides explain why Mao won the Chinese Civil War in 1949.</p>",
+                "verdict": "Level 1–2 (5/16) — Briefly touches both views with thin factual support and no analysis of how views are conveyed."
+              },
+              "tier_10m": {
+                "title": "10/16 Sound Both Views + Context",
+                "score": "10 / 16 Marks",
+                "level": "Level 3 (Developed Judgement)",
+                "text": "<p>Interpretation 2 is convincing because Mao Zedong turned severe early military weakness into decisive victory through flexible leadership and army discipline. In 1946, Chiang Kai-shek commanded three million soldiers, major railway cities, and United States weapons, yet Mao wisely evacuated his base at Yan’an in 1947 to overstretch Nationalist supply lines. Meanwhile, CCP land redistribution turned poor peasants into millions of motivated PLA recruits and five million cart-pushers, allowing generals Lin Biao and Zhu De to win the huge 1948–49 Manchurian and Huaihai campaigns while winning urban trust by banning looting.</p><p>However, Interpretation 1 exposes why Nationalist resistance collapsed so swiftly once major campaigns began. To pay army bills without taxing rich landlords, Chiang printed huge sums of paper Gold Yuan currency, triggering hyperinflation that ruined middle-class savings and drove tram drivers and students to strike. Secret police beat protesters, corrupt officers sold American aid, and forced conscription caused entire Nationalist units to surrender at Huaihai.</p><p>Overall, I mostly agree with Interpretation 2 because even an unpopular, corrupt government does not collapse without a well-led rival defeating its armies. Mao’s flexible rural strategy and the PLA’s disciplined military transformation turned Guomindang failures into total Communist triumph by October 1949.</p>",
+                "verdict": "Level 3 (10/16) — Tests both interpretations using accurate context; add analysis of language/tone and fuller conclusion weighting for Level 4."
+              },
+              "tier_16m": {
+                "title": "16/16 + 4 SPaG Sustained Verdict ★",
+                "score": "16 / 16 Marks + 4 SPaG",
+                "level": "Level 4 (Top Band AO1/AO4 Evaluation)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>Interpretation 2 offers a convincing explanation of CCP victory because Communist success required turning stark numerical inferiority in 1945 into decisive battlefield superiority by 1949. Jonathan Spence conveys Mao’s adaptability through purposeful verbs such as “traded” and “forged”, stressing deliberate strategic calculation rather than passive luck on the Communist side.</p><p>Strong contextual knowledge supports Spence’s emphasis on Mao’s strategy and PLA reform. In 1946, Chiang Kai-shek’s Guomindang held roughly three times as many soldiers, major industrial cities, and modern American equipment. Rather than wasting divisions defending fixed northern cities, Mao evacuated his Yan’an headquarters in March 1947 and used land redistribution across liberated villages to recruit millions of motivated peasants alongside five million supply cart-pushers. Under skilled generals Lin Biao and Zhu De, the People’s Liberation Army shifted smoothly from mobile guerrilla ambushes into conventional siege warfare during the 1948–49 Liaoshen and Huaihai campaigns, capturing intact US artillery while enforcing strict Eight Points for Attention rules to reassure conquered cities like Shanghai and Nanjing.</p><p>However, Interpretation 1 exposes why Mao’s offensives broke Nationalist resistance so rapidly once large-scale fighting escalated. Odd Arne Westad uses stark, damning language—“destroyed itself” and “hoarded”—to foreground Guomindang economic collapse and internal rot. Funding bloated armies without taxing wealthy landowners drove Chiang to print paper Gold Yuan currency recklessly, unleashing runaway hyperinflation that doubled food prices daily and wiped out urban middle-class savings. Meanwhile, corrupt officials stockpiled food and American supplies, coercive conscription tied starving peasant recruits together with ropes causing mass desertions at Changchun and Huaihai, and brutal secret police beatings of peace-marching students and striking factory workers sparked bitter unrest in towns and cities long before PLA columns crossed the Yangtze River in April 1949.</p><p>Overall, I mostly agree with Interpretation 2, though Guomindang self-destruction remains essential context. Hyperinflation, corruption, and rigid defensive blunders shattered Nationalist morale across town and countryside alike. Yet without Mao’s patient rural strategy, land-reform mobilisation, and Lin Biao’s disciplined transformation of the People’s Liberation Army, China’s civil war could easily have stalled in protracted north–south partition rather than ending in sweeping Communist victory and the founding of the People’s Republic of China in October 1949.</p>",
+                "verdict": "Level 4 (16/16 + 4 SPaG) — Evaluates both Interpretation 1 and Interpretation 2 with precise context, notes how views are conveyed, and sustains a justified verdict."
+              }
             },
-            "tier_4m": {
-              "title": "4/4 Developed Source-Link Reason ★",
-              "score": "4 / 4 Marks",
-              "level": "Level 2 (Full Marks)",
-              "badge": "Edexcel Benchmark",
-              "text": "<p>The interpretations differ because the historians gave greater weight to different strands of Civil War evidence. Interpretation 1 focuses on economic collapse and urban repression inside Nationalist cities, matching Source C’s eyewitness account of paper Gold Yuan notes losing value daily and secret police beating students. By contrast, Interpretation 2 emphasises Communist leadership and military discipline, matching Source B’s photographic evidence of orderly People’s Liberation Army troops reassuring Shanghai residents on Nanjing Road.</p>",
-              "verdict": "Level 2 (4/4) — Explains why the historians differ by tying specific source details directly to Interpretations 1 and 2."
-            }
-          },
-          "model": "<p>The interpretations differ because the historians gave greater weight to different strands of Civil War evidence. Interpretation 1 focuses on economic collapse and urban repression inside Nationalist cities, matching Source C’s eyewitness account of paper Gold Yuan notes losing value daily and secret police beating students. By contrast, Interpretation 2 emphasises Communist leadership and military discipline, matching Source B’s photographic evidence of orderly People’s Liberation Army troops reassuring Shanghai residents on Nanjing Road.</p>"
-        },
-        {
-          "id": "maos_china_lesson_4_q3d",
-          "tariff": "16 Marks + 4 SPaG • 30 Mins",
-          "qCode": "3(d)",
-          "type": "edexcel_interp_verdict_16",
-          "question_type": "16+4 Mark Historical Interpretation Verdict",
-          "marks": 16,
-          "spag_marks": 4,
-          "time_minutes": 30,
-          "paperCode": "1HI0/32",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Workbook • KT1 Section B Capstone (pp. 18–19)",
-          "workbook_source": "capstone",
-          "question": "How far do you agree with Interpretation 2 about the causes of success of Mao and the CCP in the Civil War, 1945–49? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]",
-          "interpretations": [
-            {
-              "interpNum": "1",
-              "title": "Interpretation 1: From an account by historian Odd Arne Westad, Decisive Encounters (2003)",
-              "author": "From an account by historian Odd Arne Westad, Decisive Encounters (2003)",
-              "content": "“The Chinese Communist Party triumphed between 1945 and 1949 primarily because the Guomindang destroyed itself politically and economically. Chiang Kai-shek printed paper money to pay army bills, unleashing hyperinflation that wiped out urban savings and turned workers, students, and merchants against Nationalist rule. Corrupt officials hoarded food and American weapons while rigid defensive orders trapped entire Guomindang armies in Manchuria.”"
-            },
-            {
-              "interpNum": "2",
-              "title": "Interpretation 2: From an account by historian Jonathan Spence, The Search for Modern China (1990)",
-              "author": "From an account by historian Jonathan Spence, The Search for Modern China (1990)",
-              "content": "“CCP victory rested above all on Mao’s flexible strategy and the military transformation of the People’s Liberation Army. Rather than fighting losing positional battles in 1946, Mao traded northern towns for peasant loyalty through land redistribution. Commanders like Lin Biao forged guerrilla bands into modern armies capable of winning the decisive 1948–49 Manchurian and Huaihai campaigns with disciplined troops who respected villagers.”"
-            }
-          ],
-          "sources": [
-            {
-              "id": "mc_kt1_wb_source_b",
-              "letter": "B",
-              "type": "visual",
-              "image": "/images/maos_china/l01_s1_nanjing_road_pla_1949.jpg",
-              "title": "Source B: A photograph of People’s Liberation Army troops entering Nanjing Road, Shanghai (May 1949)",
-              "caption": "Columns of People’s Liberation Army soldiers march calmly past Shanghai shopfronts without looting or seizing civilian property under Mao’s Eight Points for Attention.",
-              "content": "Columns of People’s Liberation Army soldiers march cleanly past Shanghai shopfronts without looting or seizing civilian property. Under strict CCP military rules—known as the Eight Points for Attention—troops slept on pavements outside private homes, reassuring angry townspeople who had endured soaring Guomindang inflation and police brutality.",
-              "citation": "From a contemporary photograph taken in May 1949 showing People’s Liberation Army soldiers marching down Nanjing Road in Shanghai after Guomindang forces retreated.",
-              "provenance": "From a contemporary photograph taken in May 1949 showing People’s Liberation Army soldiers marching down Nanjing Road in Shanghai after Guomindang forces retreated."
-            },
-            {
-              "id": "mc_kt1_wb_source_c",
-              "letter": "C",
-              "type": "written",
-              "title": "Source C: From a diary entry by an American observer in Shanghai during hyperinflation (December 1948)",
-              "content": "“Housewives run down the street clutching sacks of paper Gold Yuan notes because rice prices double between breakfast and dusk. Shopkeepers hide goods behind shuttered doors while Guomindang secret police arrest striking tram drivers and beat university students who dare march for peace. Even middle-class merchants whisper that Chiang Kai-shek’s regime is rotten beyond repair.”",
-              "citation": "From the eyewitness diary of an American resident in Nationalist-held Shanghai in December 1948, describing urban economic collapse and Guomindang repression before the city fell to Mao’s forces.",
-              "provenance": "From the eyewitness diary of an American resident in Nationalist-held Shanghai in December 1948, describing urban economic collapse and Guomindang repression before the city fell to Mao’s forces."
-            }
-          ],
-          "supporting_sources": [
-            {
-              "id": "mc_kt1_wb_source_b",
-              "letter": "B",
-              "type": "visual",
-              "image": "/images/maos_china/l01_s1_nanjing_road_pla_1949.jpg",
-              "title": "Source B: A photograph of People’s Liberation Army troops entering Nanjing Road, Shanghai (May 1949)",
-              "caption": "Columns of People’s Liberation Army soldiers march calmly past Shanghai shopfronts without looting or seizing civilian property under Mao’s Eight Points for Attention.",
-              "content": "Columns of People’s Liberation Army soldiers march cleanly past Shanghai shopfronts without looting or seizing civilian property. Under strict CCP military rules—known as the Eight Points for Attention—troops slept on pavements outside private homes, reassuring angry townspeople who had endured soaring Guomindang inflation and police brutality.",
-              "citation": "From a contemporary photograph taken in May 1949 showing People’s Liberation Army soldiers marching down Nanjing Road in Shanghai after Guomindang forces retreated.",
-              "provenance": "From a contemporary photograph taken in May 1949 showing People’s Liberation Army soldiers marching down Nanjing Road in Shanghai after Guomindang forces retreated."
-            },
-            {
-              "id": "mc_kt1_wb_source_c",
-              "letter": "C",
-              "type": "written",
-              "title": "Source C: From a diary entry by an American observer in Shanghai during hyperinflation (December 1948)",
-              "content": "“Housewives run down the street clutching sacks of paper Gold Yuan notes because rice prices double between breakfast and dusk. Shopkeepers hide goods behind shuttered doors while Guomindang secret police arrest striking tram drivers and beat university students who dare march for peace. Even middle-class merchants whisper that Chiang Kai-shek’s regime is rotten beyond repair.”",
-              "citation": "From the eyewitness diary of an American resident in Nationalist-held Shanghai in December 1948, describing urban economic collapse and Guomindang repression before the city fell to Mao’s forces.",
-              "provenance": "From the eyewitness diary of an American resident in Nationalist-held Shanghai in December 1948, describing urban economic collapse and Guomindang repression before the city fell to Mao’s forces."
-            }
-          ],
-          "examiner_tip": "Evaluate Interpretation 2 (the named interpretation) first with detailed contextual knowledge, then evaluate Interpretation 1, comment on how both historians convey their views through language or selection, and reach a clear final judgement.",
-          "scaffolding": {
-            "vocab_bank": [
-              "People’s Liberation Army",
-              "Eight Points for Attention",
-              "Nanjing Road",
-              "Gold Yuan notes",
-              "hyperinflation",
-              "Guomindang",
-              "Shanghai",
-              "Huaihai Campaign"
-            ],
-            "sentence_starters": [
-              "Interpretation 2 offers a convincing argument because...",
-              "Its historian conveys this view through language such as...",
-              "However, the alternative interpretation reveals an important limit because...",
-              "Overall, I mostly/partly agree with Interpretation 2 because..."
-            ],
-            "connectives_bank": [
-              "However",
-              "Nevertheless",
-              "Furthermore",
-              "Consequently",
-              "Therefore",
-              "Overall"
-            ],
-            "steps": [
-              "Intro + Tone Check: Establish why Interpretation 2 carries weight and note how its historian conveys emphasis.",
-              "Develop Interpretation 2 using precise chronological own knowledge.",
-              "Test the opposing Interpretation: explain how its historian uses different tone/focus and test against own knowledge.",
-              "Conclusion: Deliver a sustained verdict weighing how both explanations interact."
-            ]
-          },
-          "model_tiers": {
-            "tier_4m": {
-              "title": "4–6/16 Simple Agreement",
-              "score": "5 / 16 Marks",
-              "level": "Level 1–2 (Outline Only)",
-              "text": "<p>I agree with Interpretation 2 because Mao used clever mobile tactics and had a strong, disciplined army that respected poor peasants in villages. The People’s Liberation Army won big decisive battles in 1948 and 1949 and soldiers did not steal food from local villagers like Nationalist troops did.</p><p>However, Interpretation 1 is also right because the Guomindang lost urban support through soaring prices and corruption. In conclusion, both sides explain why Mao won the Chinese Civil War in 1949.</p>",
-              "verdict": "Level 1–2 (5/16) — Briefly touches both views with thin factual support and no analysis of how views are conveyed."
-            },
-            "tier_10m": {
-              "title": "10/16 Sound Both Views + Context",
-              "score": "10 / 16 Marks",
-              "level": "Level 3 (Developed Judgement)",
-              "text": "<p>Interpretation 2 is convincing because Mao Zedong turned severe early military weakness into decisive victory through flexible leadership and army discipline. In 1946, Chiang Kai-shek commanded three million soldiers, major railway cities, and United States weapons, yet Mao wisely evacuated his base at Yan’an in 1947 to overstretch Nationalist supply lines. Meanwhile, CCP land redistribution turned poor peasants into millions of motivated PLA recruits and five million cart-pushers, allowing generals Lin Biao and Zhu De to win the huge 1948–49 Manchurian and Huaihai campaigns while winning urban trust by banning looting.</p><p>However, Interpretation 1 exposes why Nationalist resistance collapsed so swiftly once major campaigns began. To pay army bills without taxing rich landlords, Chiang printed huge sums of paper Gold Yuan currency, triggering hyperinflation that ruined middle-class savings and drove tram drivers and students to strike. Secret police beat protesters, corrupt officers sold American aid, and forced conscription caused entire Nationalist units to surrender at Huaihai.</p><p>Overall, I mostly agree with Interpretation 2 because even an unpopular, corrupt government does not collapse without a well-led rival defeating its armies. Mao’s flexible rural strategy and the PLA’s disciplined military transformation turned Guomindang failures into total Communist triumph by October 1949.</p>",
-              "verdict": "Level 3 (10/16) — Tests both interpretations using accurate context; add analysis of language/tone and fuller conclusion weighting for Level 4."
-            },
-            "tier_16m": {
-              "title": "16/16 + 4 SPaG Sustained Verdict ★",
-              "score": "16 / 16 Marks + 4 SPaG",
-              "level": "Level 4 (Top Band AO1/AO4 Evaluation)",
-              "badge": "Edexcel Benchmark",
-              "text": "<p>Interpretation 2 offers a convincing explanation of CCP victory because Communist success required turning stark numerical inferiority in 1945 into decisive battlefield superiority by 1949. Jonathan Spence conveys Mao’s adaptability through purposeful verbs such as “traded” and “forged”, stressing deliberate strategic calculation rather than passive luck on the Communist side.</p><p>Strong contextual knowledge supports Spence’s emphasis on Mao’s strategy and PLA reform. In 1946, Chiang Kai-shek’s Guomindang held roughly three times as many soldiers, major industrial cities, and modern American equipment. Rather than wasting divisions defending fixed northern cities, Mao evacuated his Yan’an headquarters in March 1947 and used land redistribution across liberated villages to recruit millions of motivated peasants alongside five million supply cart-pushers. Under skilled generals Lin Biao and Zhu De, the People’s Liberation Army shifted smoothly from mobile guerrilla ambushes into conventional siege warfare during the 1948–49 Liaoshen and Huaihai campaigns, capturing intact US artillery while enforcing strict Eight Points for Attention rules to reassure conquered cities like Shanghai and Nanjing.</p><p>However, Interpretation 1 exposes why Mao’s offensives broke Nationalist resistance so rapidly once large-scale fighting escalated. Odd Arne Westad uses stark, damning language—“destroyed itself” and “hoarded”—to foreground Guomindang economic collapse and internal rot. Funding bloated armies without taxing wealthy landowners drove Chiang to print paper Gold Yuan currency recklessly, unleashing runaway hyperinflation that doubled food prices daily and wiped out urban middle-class savings. Meanwhile, corrupt officials stockpiled food and American supplies, coercive conscription tied starving peasant recruits together with ropes causing mass desertions at Changchun and Huaihai, and brutal secret police beatings of peace-marching students and striking factory workers sparked bitter unrest in towns and cities long before PLA columns crossed the Yangtze River in April 1949.</p><p>Overall, I mostly agree with Interpretation 2, though Guomindang self-destruction remains essential context. Hyperinflation, corruption, and rigid defensive blunders shattered Nationalist morale across town and countryside alike. Yet without Mao’s patient rural strategy, land-reform mobilisation, and Lin Biao’s disciplined transformation of the People’s Liberation Army, China’s civil war could easily have stalled in protracted north–south partition rather than ending in sweeping Communist victory and the founding of the People’s Republic of China in October 1949.</p>",
-              "verdict": "Level 4 (16/16 + 4 SPaG) — Evaluates both Interpretation 1 and Interpretation 2 with precise context, notes how views are conveyed, and sustains a justified verdict."
-            }
-          },
-          "model": "<p>Interpretation 2 offers a convincing explanation of CCP victory because Communist success required turning stark numerical inferiority in 1945 into decisive battlefield superiority by 1949. Jonathan Spence conveys Mao’s adaptability through purposeful verbs such as “traded” and “forged”, stressing deliberate strategic calculation rather than passive luck on the Communist side.</p><p>Strong contextual knowledge supports Spence’s emphasis on Mao’s strategy and PLA reform. In 1946, Chiang Kai-shek’s Guomindang held roughly three times as many soldiers, major industrial cities, and modern American equipment. Rather than wasting divisions defending fixed northern cities, Mao evacuated his Yan’an headquarters in March 1947 and used land redistribution across liberated villages to recruit millions of motivated peasants alongside five million supply cart-pushers. Under skilled generals Lin Biao and Zhu De, the People’s Liberation Army shifted smoothly from mobile guerrilla ambushes into conventional siege warfare during the 1948–49 Liaoshen and Huaihai campaigns, capturing intact US artillery while enforcing strict Eight Points for Attention rules to reassure conquered cities like Shanghai and Nanjing.</p><p>However, Interpretation 1 exposes why Mao’s offensives broke Nationalist resistance so rapidly once large-scale fighting escalated. Odd Arne Westad uses stark, damning language—“destroyed itself” and “hoarded”—to foreground Guomindang economic collapse and internal rot. Funding bloated armies without taxing wealthy landowners drove Chiang to print paper Gold Yuan currency recklessly, unleashing runaway hyperinflation that doubled food prices daily and wiped out urban middle-class savings. Meanwhile, corrupt officials stockpiled food and American supplies, coercive conscription tied starving peasant recruits together with ropes causing mass desertions at Changchun and Huaihai, and brutal secret police beatings of peace-marching students and striking factory workers sparked bitter unrest in towns and cities long before PLA columns crossed the Yangtze River in April 1949.</p><p>Overall, I mostly agree with Interpretation 2, though Guomindang self-destruction remains essential context. Hyperinflation, corruption, and rigid defensive blunders shattered Nationalist morale across town and countryside alike. Yet without Mao’s patient rural strategy, land-reform mobilisation, and Lin Biao’s disciplined transformation of the People’s Liberation Army, China’s civil war could easily have stalled in protracted north–south partition rather than ending in sweeping Communist victory and the founding of the People’s Republic of China in October 1949.</p>"
-        }
-      ],
+            "model": "<p>Interpretation 2 offers a convincing explanation of CCP victory because Communist success required turning stark numerical inferiority in 1945 into decisive battlefield superiority by 1949. Jonathan Spence conveys Mao’s adaptability through purposeful verbs such as “traded” and “forged”, stressing deliberate strategic calculation rather than passive luck on the Communist side.</p><p>Strong contextual knowledge supports Spence’s emphasis on Mao’s strategy and PLA reform. In 1946, Chiang Kai-shek’s Guomindang held roughly three times as many soldiers, major industrial cities, and modern American equipment. Rather than wasting divisions defending fixed northern cities, Mao evacuated his Yan’an headquarters in March 1947 and used land redistribution across liberated villages to recruit millions of motivated peasants alongside five million supply cart-pushers. Under skilled generals Lin Biao and Zhu De, the People’s Liberation Army shifted smoothly from mobile guerrilla ambushes into conventional siege warfare during the 1948–49 Liaoshen and Huaihai campaigns, capturing intact US artillery while enforcing strict Eight Points for Attention rules to reassure conquered cities like Shanghai and Nanjing.</p><p>However, Interpretation 1 exposes why Mao’s offensives broke Nationalist resistance so rapidly once large-scale fighting escalated. Odd Arne Westad uses stark, damning language—“destroyed itself” and “hoarded”—to foreground Guomindang economic collapse and internal rot. Funding bloated armies without taxing wealthy landowners drove Chiang to print paper Gold Yuan currency recklessly, unleashing runaway hyperinflation that doubled food prices daily and wiped out urban middle-class savings. Meanwhile, corrupt officials stockpiled food and American supplies, coercive conscription tied starving peasant recruits together with ropes causing mass desertions at Changchun and Huaihai, and brutal secret police beatings of peace-marching students and striking factory workers sparked bitter unrest in towns and cities long before PLA columns crossed the Yangtze River in April 1949.</p><p>Overall, I mostly agree with Interpretation 2, though Guomindang self-destruction remains essential context. Hyperinflation, corruption, and rigid defensive blunders shattered Nationalist morale across town and countryside alike. Yet without Mao’s patient rural strategy, land-reform mobilisation, and Lin Biao’s disciplined transformation of the People’s Liberation Army, China’s civil war could easily have stalled in protracted north–south partition rather than ending in sweeping Communist victory and the founding of the People’s Republic of China in October 1949.</p>"
+          }
+        ]
+      },
       "teacher_notes": {
         "primer": "KT 1.4 explores the dramatic swing from Mao’s 1956–57 Hundred Flowers invitation (sparked by Hungary 1956 and bureaucracy worries) to the June 1957 Anti-Rightist purge directed by Deng Xiaoping that silenced 500,000 experts.",
         "curriculum_link": "Key topic 1: Establishing communist rule, 1945–59 — 4. The Hundred Flowers campaign, 1956–57.",
@@ -5160,17 +5144,17 @@ window.UNIT_DATA = {
                 {
                   "label": "Key Features",
                   "sub1": "1956–May 1957",
-                  "sub2": "Feb 1957 speech,…"
+                  "sub2": "Feb 1957 speech"
                 },
                 {
                   "label": "Key Driver",
-                  "sub1": "Students & Intell…",
+                  "sub1": "Students & Critics",
                   "sub2": "Dazibao & Rallies"
                 },
                 {
                   "label": "Causal Shift",
-                  "sub1": "Soon the tone sha…",
-                  "sub2": "Key features of t…"
+                  "sub1": "Criticism sharpened",
+                  "sub2": "Hundred Flowers"
                 }
               ]
             }
@@ -5214,18 +5198,18 @@ window.UNIT_DATA = {
               "rightHeader": "✗ IMPACT / RESISTANCE",
               "leftItems": [
                 {
-                  "title": "Deng Xiaoping & Wor…",
+                  "title": "Deng & Work Units",
                   "sub": "5% Quota • 500k Purged"
                 },
                 {
                   "title": "Core Measure",
-                  "sub": "Deng led 5% quota unmas…"
+                  "sub": "Deng led 5% purge quota"
                 }
               ],
               "rightItems": [
                 {
                   "title": "Human Outcome",
-                  "sub": "500,000 purged includin…"
+                  "sub": "500,000 labeled Rightists"
                 },
                 {
                   "title": "Wider Effect",
@@ -5434,18 +5418,6 @@ window.UNIT_DATA = {
           "id": "lesson_4_fc_6",
           "front": "Lin Zhao",
           "back": "Outspoken Peking University student writer branded a Rightist in 1957 and later executed during the Cultural Revolution."
-        }
-      ],
-      "tasks": [
-        {
-          "id": "lesson_4_task_1",
-          "title": "Verso 5-Stage Chronological Spine",
-          "instruction": "Complete the 5-stage causal table using paragraphs from Blocks 1–5."
-        },
-        {
-          "id": "lesson_4_task_2",
-          "title": "Recto Topic-Led Deep Thinking Task",
-          "instruction": "Answer all 5 Cornell Stage Questions and complete the Paper 3 written practice on KT 1.4: The Hundred Flowers Campaign, 1956–57."
         }
       ],
       "utility_starters": [
@@ -6147,107 +6119,112 @@ window.UNIT_DATA = {
           "explanation": "Because CCP cadres were rooted inside villages, collectivisation moved rapidly with far less open violence than Stalin’s 1930s drive—though silent resentment grew."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "mc_l5_exam_q1",
-          "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1)",
-          "type": "edexcel_inference_4",
-          "question_type": "Edexcel Paper 3 Q1 Source Inference (4m)",
-          "marks": 4,
-          "spag_marks": 0,
-          "time_minutes": 5,
-          "paperCode": "Edexcel Paper 3 (1HI0/32)",
-          "inWorkbook": true,
-          "workbook_badge": "Workbook Task A · Q1 Inference (4m)",
-          "provenance_pill": "Source C · Village Land-Reform Trial (1950s)",
-          "question": "Give two things you can infer from Source C about how land-reform trials worked during attacks on landlordism.",
-          "source_stimuli": [
-            {
-              "label": "Source C",
-              "image": "/images/maos_china/l05_s2_land_reform_execution_nara.jpg",
-              "caption": "Villagers gathered around an accused landlord during early 1950s land reform (NARA / Public Domain)."
-            }
-          ],
-          "prompt": "Make two clear inferences in your own words, each backed by visual detail from Source C.",
-          "examiner_tip": "Focus only on what can be deduced from Source C without adding outside own-knowledge figures.",
-          "scaffolding": [
-            "Inference 1: Community-wide involvement in trials + dense seated/standing villagers detail.",
-            "Inference 2: Strict coercion/control at the trial + armed guard/bound prisoner detail."
-          ],
-          "model_tiers": {
-            "tier_1m": {
-              "title": "1/4 Surface Copying",
-              "score": "1 / 4 Marks",
-              "level": "Level 1 (Description)",
-              "text": "<p>Source C shows a large crowd of villagers sitting on a hillside watching a man standing near guards in front of them.</p>",
-              "verdict": "Level 1 (1/4) — Describes the scene without drawing inferences."
+      "exam_practice": {
+        "title": "Edexcel GCSE (9–1) Paper 3 (1HI0/32) Exam Practice",
+        "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1) + 12 marks · 18 mins (Edexcel Paper 3 Q2)",
+        "paper_code": "1HI0/32",
+        "questions": [
+          {
+            "id": "mc_l5_exam_q1",
+            "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1)",
+            "type": "edexcel_inference_4",
+            "question_type": "Edexcel Paper 3 Q1 Source Inference (4m)",
+            "marks": 4,
+            "spag_marks": 0,
+            "time_minutes": 5,
+            "paperCode": "Edexcel Paper 3 (1HI0/32)",
+            "inWorkbook": true,
+            "workbook_badge": "Workbook Task A · Q1 Inference (4m)",
+            "provenance_pill": "Source C · Village Land-Reform Trial (1950s)",
+            "question": "Give two things you can infer from Source C about how land-reform trials worked during attacks on landlordism.",
+            "source_stimuli": [
+              {
+                "label": "Source C",
+                "image": "/images/maos_china/l05_s2_land_reform_execution_nara.jpg",
+                "caption": "Villagers gathered around an accused landlord during early 1950s land reform (NARA / Public Domain)."
+              }
+            ],
+            "prompt": "Make two clear inferences in your own words, each backed by visual detail from Source C.",
+            "examiner_tip": "Focus only on what can be deduced from Source C without adding outside own-knowledge figures.",
+            "scaffolding": [
+              "Inference 1: Community-wide involvement in trials + dense seated/standing villagers detail.",
+              "Inference 2: Strict coercion/control at the trial + armed guard/bound prisoner detail."
+            ],
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Surface Copying",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Description)",
+                "text": "<p>Source C shows a large crowd of villagers sitting on a hillside watching a man standing near guards in front of them.</p>",
+                "verdict": "Level 1 (1/4) — Describes the scene without drawing inferences."
+              },
+              "tier_2m": {
+                "title": "2/4 One Supported Inference",
+                "score": "2 / 4 Marks",
+                "level": "Level 2 (Partial)",
+                "text": "<p>I can infer that land-reform trials involved the whole local village rather than happening behind closed doors. This is shown by hundreds of peasants packed together on the hillside watching the trial.</p>",
+                "verdict": "Level 2 (2/4) — One valid supported inference; needs a second distinct inference for 4/4."
+              },
+              "tier_4m": {
+                "title": "4/4 Two Supported Inferences",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 (Full Marks)",
+                "text": "<p>First, I can infer that land-reform trials were staged as public spectacles involving the entire village community. This is shown in Source C by crowds of ordinary rural residents seated across the open hillside watching together.</p><p>Second, I can infer that accused landlords faced tight armed control and serious danger. This is shown by the prisoner standing separated in the centre beside uniformed armed guards.</p>",
+                "verdict": "Level 2 (4/4) — Two distinct, clearly supported inferences drawn from Source C."
+              }
             },
-            "tier_2m": {
-              "title": "2/4 One Supported Inference",
-              "score": "2 / 4 Marks",
-              "level": "Level 2 (Partial)",
-              "text": "<p>I can infer that land-reform trials involved the whole local village rather than happening behind closed doors. This is shown by hundreds of peasants packed together on the hillside watching the trial.</p>",
-              "verdict": "Level 2 (2/4) — One valid supported inference; needs a second distinct inference for 4/4."
-            },
-            "tier_4m": {
-              "title": "4/4 Two Supported Inferences",
-              "score": "4 / 4 Marks",
-              "level": "Level 2 (Full Marks)",
-              "text": "<p>First, I can infer that land-reform trials were staged as public spectacles involving the entire village community. This is shown in Source C by crowds of ordinary rural residents seated across the open hillside watching together.</p><p>Second, I can infer that accused landlords faced tight armed control and serious danger. This is shown by the prisoner standing separated in the centre beside uniformed armed guards.</p>",
-              "verdict": "Level 2 (4/4) — Two distinct, clearly supported inferences drawn from Source C."
-            }
+            "model": "<p>First, I can infer that land-reform trials were staged as public spectacles involving the entire village community. This is shown in Source C by crowds of ordinary rural residents seated across the open hillside watching together.</p><p>Second, I can infer that accused landlords faced tight armed control and serious danger. This is shown by the prisoner standing separated in the centre beside uniformed armed guards.</p>"
           },
-          "model": "<p>First, I can infer that land-reform trials were staged as public spectacles involving the entire village community. This is shown in Source C by crowds of ordinary rural residents seated across the open hillside watching together.</p><p>Second, I can infer that accused landlords faced tight armed control and serious danger. This is shown by the prisoner standing separated in the centre beside uniformed armed guards.</p>"
-        },
-        {
-          "id": "mc_l5_exam_q2",
-          "tariff": "12 marks · 18 mins (Edexcel Paper 3 Q2)",
-          "type": "edexcel_12m_explain",
-          "question_type": "Edexcel Paper 3 Q2 Explain Why (12m)",
-          "marks": 12,
-          "spag_marks": 0,
-          "time_minutes": 18,
-          "paperCode": "Edexcel Paper 3 (1HI0/32)",
-          "inWorkbook": true,
-          "workbook_badge": "Workbook Task B · Q2 Explain Why (12m)",
-          "question": "Explain why agriculture changed from land redistribution (1950) to enforced collectivisation by 1957.",
-          "stimulus": [
-            "Weaknesses of small private plots",
-            "Demands of the First Five-Year Plan"
-          ],
-          "prompt": "Write 3 PEEL paragraphs covering small private plot limits, First Five-Year Plan grain demands, and Mao’s July 1955 political push.",
-          "examiner_tip": "Address both stimulus points plus Mao’s 1955 ideological impatience in three clear PEEL paragraphs.",
-          "scaffolding": [
-            "Paragraph 1 — Small Private Plots & Cooperation: Fragmented strips lacked steel ploughs/pumps, prompting Mutual Aid Teams & Lower APCs.",
-            "Paragraph 2 — Demands of the First Five-Year Plan: Growing factory towns needed reliable grain procurement and farm surplus.",
-            "Paragraph 3 — Beyond Stimuli (Mao’s July 1955 Push): Under 15% voluntary take-up & Mao overriding cautious ministers into Higher APCs."
-          ],
-          "model_tiers": {
-            "tier_4m": {
-              "title": "4–5/12 Simple Summary",
-              "score": "5 / 12 Marks",
-              "level": "Level 2 (Description)",
-              "text": "<p>Agriculture changed between 1950 and 1957 because tiny peasant farms lacked steel ploughs and could not grow enough grain on their own. Also, the First Five-Year Plan needed larger grain supplies to feed growing factory cities and buy Soviet machines. Finally, Mao accused cautious leaders of delaying in July 1955 and forced nearly all villages into large collective farms by 1956.</p>",
-              "verdict": "Level 2 (5/12) — States basic points without developed explanation or sustained causal links."
+          {
+            "id": "mc_l5_exam_q2",
+            "tariff": "12 marks · 18 mins (Edexcel Paper 3 Q2)",
+            "type": "edexcel_12m_explain",
+            "question_type": "Edexcel Paper 3 Q2 Explain Why (12m)",
+            "marks": 12,
+            "spag_marks": 0,
+            "time_minutes": 18,
+            "paperCode": "Edexcel Paper 3 (1HI0/32)",
+            "inWorkbook": true,
+            "workbook_badge": "Workbook Task B · Q2 Explain Why (12m)",
+            "question": "Explain why agriculture changed from land redistribution (1950) to enforced collectivisation by 1957.",
+            "stimulus": [
+              "Weaknesses of small private plots",
+              "Demands of the First Five-Year Plan"
+            ],
+            "prompt": "Write 3 PEEL paragraphs covering small private plot limits, First Five-Year Plan grain demands, and Mao’s July 1955 political push.",
+            "examiner_tip": "Address both stimulus points plus Mao’s 1955 ideological impatience in three clear PEEL paragraphs.",
+            "scaffolding": [
+              "Paragraph 1 — Small Private Plots & Cooperation: Fragmented strips lacked steel ploughs/pumps, prompting Mutual Aid Teams & Lower APCs.",
+              "Paragraph 2 — Demands of the First Five-Year Plan: Growing factory towns needed reliable grain procurement and farm surplus.",
+              "Paragraph 3 — Beyond Stimuli (Mao’s July 1955 Push): Under 15% voluntary take-up & Mao overriding cautious ministers into Higher APCs."
+            ],
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4–5/12 Simple Summary",
+                "score": "5 / 12 Marks",
+                "level": "Level 2 (Description)",
+                "text": "<p>Agriculture changed between 1950 and 1957 because tiny peasant farms lacked steel ploughs and could not grow enough grain on their own. Also, the First Five-Year Plan needed larger grain supplies to feed growing factory cities and buy Soviet machines. Finally, Mao accused cautious leaders of delaying in July 1955 and forced nearly all villages into large collective farms by 1956.</p>",
+                "verdict": "Level 2 (5/12) — States basic points without developed explanation or sustained causal links."
+              },
+              "tier_8m": {
+                "title": "8/12 Clear Detail, Thin Bookends",
+                "score": "8 / 12 Marks",
+                "level": "Level 3 (Developed Explanation)",
+                "text": "<p>First, the tiny size of private farms created by the June 1950 Agrarian Reform Law limited harvests and mechanisation. After dividing forty per cent of China’s farmland among three hundred million poor peasants during Speak Bitterness rallies, scattered family strips lacked money for steel ploughs or irrigation pumps. Beijing responded cautiously with six-household Mutual Aid Teams and 1953 Lower Agricultural Producers’ Cooperatives pooling tools and animals.</p><p>Second, China’s First Five-Year Plan demanded much larger state grain deliveries from 1953 onward. Rapidly expanding factory towns like Anshan and Wuhan required predictable cheap food for millions of workers, while farm exports paid back Soviet machinery loans. Because prosperous peasants preferred hoarding grain or feeding livestock rather than selling at low state prices, planners pushed bigger collectives.</p><p>Third, Mao Zedong’s personal July 1955 intervention replaced gradual voluntary persuasion with strict compulsion. Angry that under fifteen per cent of households had joined cooperatives, Mao mocked cautious ministers as \"tottering like bound-feet women\" and swept ninety-five per cent of villagers into Higher-Stage collectives.</p>",
+                "verdict": "Level 3 (8/12) — Accurate 3-aspect explanation; explicit causal bookend wrap-ups lift to Level 4."
+              },
+              "tier_12m": {
+                "title": "12/12 Full Analytical PEEL",
+                "score": "12 / 12 Marks",
+                "level": "Level 4 (Sustained Causal Analysis)",
+                "text": "<p>One major reason agriculture changed between 1950 and 1957 was the structural economic weakness of tiny private plots created by early land redistribution. Although the June 1950 Agrarian Reform Law divided forty per cent of China’s farmland among three hundred million poor peasants—while executing one to two million landlords in brutal Speak Bitterness village meetings—fragmented family strips lacked capital for steel ploughs, draught oxen, or irrigation pumps. Slowing grain harvests therefore pushed Beijing to introduce six-to-ten-household Mutual Aid Teams and 1953 Agricultural Producers’ Cooperatives pooling tools, labour, and harvest dividends fairly across thirty to fifty households.</p><p>A second crucial driver was the urgent industrial appetite of the First Five-Year Plan beginning in 1953. Building giant steel plants, mines, and railways swelled urban factory populations depending on reliable state grain procurement, while Beijing simultaneously needed agricultural exports to repay costly Soviet machinery and specialist loans. Because independent farmers hoarded grain rather than accept low fixed purchase prices, industrial targets caused CCP planners to advocate larger Higher-Stage collectives placing rural harvests and taxes directly under state control.</p><p>Finally, Mao Zedong’s dramatic political intervention in July 1955 transformed cautious cooperation into rapid enforced collectivisation. Alarmed that fewer than fifteen per cent of peasant households had joined cooperatives voluntarily by mid-1955, Mao overruled cautious Party ministers—accusing hesitant cadres of \"tottering like bound-feet women\"—and ordered immediate nationwide pooling without delay. Consequently, Mao’s ideological pressure completed the decisive shift to enforced collectivisation by late 1956, sweeping over ninety-five per cent of villagers into collectives paid purely by state work-points.</p>",
+                "verdict": "Level 4 (12/12) — Three sharp, evidence-packed PEEL paragraphs with unmistakable causal wrap-ups."
+              }
             },
-            "tier_8m": {
-              "title": "8/12 Clear Detail, Thin Bookends",
-              "score": "8 / 12 Marks",
-              "level": "Level 3 (Developed Explanation)",
-              "text": "<p>First, the tiny size of private farms created by the June 1950 Agrarian Reform Law limited harvests and mechanisation. After dividing forty per cent of China’s farmland among three hundred million poor peasants during Speak Bitterness rallies, scattered family strips lacked money for steel ploughs or irrigation pumps. Beijing responded cautiously with six-household Mutual Aid Teams and 1953 Lower Agricultural Producers’ Cooperatives pooling tools and animals.</p><p>Second, China’s First Five-Year Plan demanded much larger state grain deliveries from 1953 onward. Rapidly expanding factory towns like Anshan and Wuhan required predictable cheap food for millions of workers, while farm exports paid back Soviet machinery loans. Because prosperous peasants preferred hoarding grain or feeding livestock rather than selling at low state prices, planners pushed bigger collectives.</p><p>Third, Mao Zedong’s personal July 1955 intervention replaced gradual voluntary persuasion with strict compulsion. Angry that under fifteen per cent of households had joined cooperatives, Mao mocked cautious ministers as \"tottering like bound-feet women\" and swept ninety-five per cent of villagers into Higher-Stage collectives.</p>",
-              "verdict": "Level 3 (8/12) — Accurate 3-aspect explanation; explicit causal bookend wrap-ups lift to Level 4."
-            },
-            "tier_12m": {
-              "title": "12/12 Full Analytical PEEL",
-              "score": "12 / 12 Marks",
-              "level": "Level 4 (Sustained Causal Analysis)",
-              "text": "<p>One major reason agriculture changed between 1950 and 1957 was the structural economic weakness of tiny private plots created by early land redistribution. Although the June 1950 Agrarian Reform Law divided forty per cent of China’s farmland among three hundred million poor peasants—while executing one to two million landlords in brutal Speak Bitterness village meetings—fragmented family strips lacked capital for steel ploughs, draught oxen, or irrigation pumps. Slowing grain harvests therefore pushed Beijing to introduce six-to-ten-household Mutual Aid Teams and 1953 Agricultural Producers’ Cooperatives pooling tools, labour, and harvest dividends fairly across thirty to fifty households.</p><p>A second crucial driver was the urgent industrial appetite of the First Five-Year Plan beginning in 1953. Building giant steel plants, mines, and railways swelled urban factory populations depending on reliable state grain procurement, while Beijing simultaneously needed agricultural exports to repay costly Soviet machinery and specialist loans. Because independent farmers hoarded grain rather than accept low fixed purchase prices, industrial targets caused CCP planners to advocate larger Higher-Stage collectives placing rural harvests and taxes directly under state control.</p><p>Finally, Mao Zedong’s dramatic political intervention in July 1955 transformed cautious cooperation into rapid enforced collectivisation. Alarmed that fewer than fifteen per cent of peasant households had joined cooperatives voluntarily by mid-1955, Mao overruled cautious Party ministers—accusing hesitant cadres of \"tottering like bound-feet women\"—and ordered immediate nationwide pooling without delay. Consequently, Mao’s ideological pressure completed the decisive shift to enforced collectivisation by late 1956, sweeping over ninety-five per cent of villagers into collectives paid purely by state work-points.</p>",
-              "verdict": "Level 4 (12/12) — Three sharp, evidence-packed PEEL paragraphs with unmistakable causal wrap-ups."
-            }
-          },
-          "model": "<p>One major reason agriculture changed between 1950 and 1957 was the structural economic weakness of tiny private plots created by early land redistribution. Although the June 1950 Agrarian Reform Law divided forty per cent of China’s farmland among three hundred million poor peasants—while executing one to two million landlords in brutal Speak Bitterness village meetings—fragmented family strips lacked capital for steel ploughs, draught oxen, or irrigation pumps. Slowing grain harvests therefore pushed Beijing to introduce six-to-ten-household Mutual Aid Teams and 1953 Agricultural Producers’ Cooperatives pooling tools, labour, and harvest dividends fairly across thirty to fifty households.</p><p>A second crucial driver was the urgent industrial appetite of the First Five-Year Plan beginning in 1953. Building giant steel plants, mines, and railways swelled urban factory populations depending on reliable state grain procurement, while Beijing simultaneously needed agricultural exports to repay costly Soviet machinery and specialist loans. Because independent farmers hoarded grain rather than accept low fixed purchase prices, industrial targets caused CCP planners to advocate larger Higher-Stage collectives placing rural harvests and taxes directly under state control.</p><p>Finally, Mao Zedong’s dramatic political intervention in July 1955 transformed cautious cooperation into rapid enforced collectivisation. Alarmed that fewer than fifteen per cent of peasant households had joined cooperatives voluntarily by mid-1955, Mao overruled cautious Party ministers—accusing hesitant cadres of \"tottering like bound-feet women\"—and ordered immediate nationwide pooling without delay. Consequently, Mao’s ideological pressure completed the decisive shift to enforced collectivisation by late 1956, sweeping over ninety-five per cent of villagers into collectives paid purely by state work-points.</p>"
-        }
-      ],
+            "model": "<p>One major reason agriculture changed between 1950 and 1957 was the structural economic weakness of tiny private plots created by early land redistribution. Although the June 1950 Agrarian Reform Law divided forty per cent of China’s farmland among three hundred million poor peasants—while executing one to two million landlords in brutal Speak Bitterness village meetings—fragmented family strips lacked capital for steel ploughs, draught oxen, or irrigation pumps. Slowing grain harvests therefore pushed Beijing to introduce six-to-ten-household Mutual Aid Teams and 1953 Agricultural Producers’ Cooperatives pooling tools, labour, and harvest dividends fairly across thirty to fifty households.</p><p>A second crucial driver was the urgent industrial appetite of the First Five-Year Plan beginning in 1953. Building giant steel plants, mines, and railways swelled urban factory populations depending on reliable state grain procurement, while Beijing simultaneously needed agricultural exports to repay costly Soviet machinery and specialist loans. Because independent farmers hoarded grain rather than accept low fixed purchase prices, industrial targets caused CCP planners to advocate larger Higher-Stage collectives placing rural harvests and taxes directly under state control.</p><p>Finally, Mao Zedong’s dramatic political intervention in July 1955 transformed cautious cooperation into rapid enforced collectivisation. Alarmed that fewer than fifteen per cent of peasant households had joined cooperatives voluntarily by mid-1955, Mao overruled cautious Party ministers—accusing hesitant cadres of \"tottering like bound-feet women\"—and ordered immediate nationwide pooling without delay. Consequently, Mao’s ideological pressure completed the decisive shift to enforced collectivisation by late 1956, sweeping over ninety-five per cent of villagers into collectives paid purely by state work-points.</p>"
+          }
+        ]
+      },
       "teacher_notes": {
         "primer": "KT 2.1 traces the sweeping transformation of rural China across just seven years: from destroying landlordism in the 1950–52 Agrarian Reform Law, through voluntary Mutual Aid Teams and Lower APCs, to Mao’s sudden July 1955 push enforcing Higher-Stage collectives.",
         "curriculum_link": "Key topic 2: Economic policy, 1949–65 — 1. Early changes in agriculture, 1949–57.",
@@ -6343,19 +6320,19 @@ window.UNIT_DATA = {
               "kicker": "KT 2.1 • REDISTRIBUTION OF LAND",
               "steps": [
                 {
-                  "label": "Redistributio…",
+                  "label": "Land Shared",
                   "sub1": "1950–1952",
-                  "sub2": "Speak Bitterness…"
+                  "sub2": "Speak Bitterness"
                 },
                 {
                   "label": "Key Driver",
-                  "sub1": "CCP Work Teams &…",
-                  "sub2": "40% Land • 1–2m D…"
+                  "sub1": "CCP Work Teams",
+                  "sub2": "40% Land · 1–2m Dead"
                 },
                 {
                   "label": "Causal Shift",
-                  "sub1": "Yet small plots s…",
-                  "sub2": "Features of attac…"
+                  "sub1": "Small plots struggled",
+                  "sub2": "Landlord attacks"
                 }
               ]
             }
@@ -6399,18 +6376,18 @@ window.UNIT_DATA = {
               "rightHeader": "✗ IMPACT / RESISTANCE",
               "leftItems": [
                 {
-                  "title": "Mao Zedong & Planne…",
+                  "title": "Mao & State Planners",
                   "sub": "July 1955 Push"
                 },
                 {
                   "title": "Core Measure",
-                  "sub": "Under 15% joined volunt…"
+                  "sub": "Under 15% joined willingly"
                 }
               ],
               "rightItems": [
                 {
                   "title": "Human Outcome",
-                  "sub": "First Five-Year Plan gr…"
+                  "sub": "1st Five-Year Plan grain"
                 },
                 {
                   "title": "Wider Effect",
@@ -6619,18 +6596,6 @@ window.UNIT_DATA = {
           "id": "lesson_5_fc_6",
           "front": "Enforced Collectivisation",
           "back": "Mao’s 1955–56 drive compelling over 95% of peasants into Higher-Stage collectives without private land deeds."
-        }
-      ],
-      "tasks": [
-        {
-          "id": "lesson_5_task_1",
-          "title": "Verso 5-Stage Chronological Spine",
-          "instruction": "Complete the 5-stage causal table using paragraphs from Blocks 1–5."
-        },
-        {
-          "id": "lesson_5_task_2",
-          "title": "Recto Topic-Led Deep Thinking Task",
-          "instruction": "Answer all 5 Cornell Stage Questions and complete the Paper 3 written practice on KT 2.1: Early Changes in Agriculture, 1949–57."
         }
       ],
       "utility_starters": [
@@ -7336,107 +7301,112 @@ window.UNIT_DATA = {
           "explanation": "Resenting debt repayments and bloated bureaucracy, Mao sought a mass mobilisation leap in 1958."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "mc_l6_exam_q1",
-          "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1)",
-          "type": "edexcel_inference_4",
-          "question_type": "Edexcel Paper 3 Q1 Source Inference (4m)",
-          "marks": 4,
-          "spag_marks": 0,
-          "time_minutes": 5,
-          "paperCode": "Edexcel Paper 3 (1HI0/32)",
-          "inWorkbook": true,
-          "workbook_badge": "Workbook Task A · Q1 Inference (4m)",
-          "provenance_pill": "Source A · Anshan Steel Engineers (1953)",
-          "question": "Give two things you can infer from Source A about industrial work during the First Five-Year Plan.",
-          "source_stimuli": [
-            {
-              "label": "Source A",
-              "image": "/images/maos_china/l06_s1_anshan_engineers_ore.jpg",
-              "caption": "Engineers Guan Zixiang and Luo Yaoxing inspecting iron ore at Anshan Steel (Public Domain)."
-            }
-          ],
-          "prompt": "Make two distinct inferences in your own words supported by details visible in Source A.",
-          "examiner_tip": "Do not bring in outside steel tonnage stats; infer strictly from what Source A shows.",
-          "scaffolding": [
-            "Inference 1: Reliance on trained specialists/science + desk inspection detail.",
-            "Inference 2: Focus on raw material quality for steelmaking + ore samples/tools detail."
-          ],
-          "model_tiers": {
-            "tier_1m": {
-              "title": "1/4 Surface Copying",
-              "score": "1 / 4 Marks",
-              "level": "Level 1 (Description)",
-              "text": "<p>Source A shows two Chinese men sitting at a table looking closely at rocks inside a bright room at Anshan.</p>",
-              "verdict": "Level 1 (1/4) — Describes the photo without making inferences."
+      "exam_practice": {
+        "title": "Edexcel GCSE (9–1) Paper 3 (1HI0/32) Exam Practice",
+        "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1) + 12 marks · 18 mins (Edexcel Paper 3 Q2)",
+        "paper_code": "1HI0/32",
+        "questions": [
+          {
+            "id": "mc_l6_exam_q1",
+            "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1)",
+            "type": "edexcel_inference_4",
+            "question_type": "Edexcel Paper 3 Q1 Source Inference (4m)",
+            "marks": 4,
+            "spag_marks": 0,
+            "time_minutes": 5,
+            "paperCode": "Edexcel Paper 3 (1HI0/32)",
+            "inWorkbook": true,
+            "workbook_badge": "Workbook Task A · Q1 Inference (4m)",
+            "provenance_pill": "Source A · Anshan Steel Engineers (1953)",
+            "question": "Give two things you can infer from Source A about industrial work during the First Five-Year Plan.",
+            "source_stimuli": [
+              {
+                "label": "Source A",
+                "image": "/images/maos_china/l06_s1_anshan_engineers_ore.jpg",
+                "caption": "Engineers Guan Zixiang and Luo Yaoxing inspecting iron ore at Anshan Steel (Public Domain)."
+              }
+            ],
+            "prompt": "Make two distinct inferences in your own words supported by details visible in Source A.",
+            "examiner_tip": "Do not bring in outside steel tonnage stats; infer strictly from what Source A shows.",
+            "scaffolding": [
+              "Inference 1: Reliance on trained specialists/science + desk inspection detail.",
+              "Inference 2: Focus on raw material quality for steelmaking + ore samples/tools detail."
+            ],
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Surface Copying",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Description)",
+                "text": "<p>Source A shows two Chinese men sitting at a table looking closely at rocks inside a bright room at Anshan.</p>",
+                "verdict": "Level 1 (1/4) — Describes the photo without making inferences."
+              },
+              "tier_2m": {
+                "title": "2/4 One Supported Inference",
+                "score": "2 / 4 Marks",
+                "level": "Level 2 (Partial)",
+                "text": "<p>I can infer that early Five-Year Plan steel factories relied carefully on scientific testing rather than guesswork. This is shown by the two engineers examining iron ore specimens closely with instruments at a desk.</p>",
+                "verdict": "Level 2 (2/4) — One supported inference; needs a second distinct inference for full marks."
+              },
+              "tier_4m": {
+                "title": "4/4 Two Supported Inferences",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 (Full Marks)",
+                "text": "<p>First, I can infer that First Five-Year Plan steel production depended on trained technical specialists rather than unskilled mass labour. This is shown in Source A by two formally dressed engineers studying ore specimens carefully at an inspection desk.</p><p>Second, I can infer that raw-material quality control mattered at Anshan in 1953. This is shown by the men measuring and comparing separate ore samples closely before smelting.</p>",
+                "verdict": "Level 2 (4/4) — Two distinct, cleanly supported inferences drawn directly from Source A."
+              }
             },
-            "tier_2m": {
-              "title": "2/4 One Supported Inference",
-              "score": "2 / 4 Marks",
-              "level": "Level 2 (Partial)",
-              "text": "<p>I can infer that early Five-Year Plan steel factories relied carefully on scientific testing rather than guesswork. This is shown by the two engineers examining iron ore specimens closely with instruments at a desk.</p>",
-              "verdict": "Level 2 (2/4) — One supported inference; needs a second distinct inference for full marks."
-            },
-            "tier_4m": {
-              "title": "4/4 Two Supported Inferences",
-              "score": "4 / 4 Marks",
-              "level": "Level 2 (Full Marks)",
-              "text": "<p>First, I can infer that First Five-Year Plan steel production depended on trained technical specialists rather than unskilled mass labour. This is shown in Source A by two formally dressed engineers studying ore specimens carefully at an inspection desk.</p><p>Second, I can infer that raw-material quality control mattered at Anshan in 1953. This is shown by the men measuring and comparing separate ore samples closely before smelting.</p>",
-              "verdict": "Level 2 (4/4) — Two distinct, cleanly supported inferences drawn directly from Source A."
-            }
+            "model": "<p>First, I can infer that First Five-Year Plan steel production depended on trained technical specialists rather than unskilled mass labour. This is shown in Source A by two formally dressed engineers studying ore specimens carefully at an inspection desk.</p><p>Second, I can infer that raw-material quality control mattered at Anshan in 1953. This is shown by the men measuring and comparing separate ore samples closely before smelting.</p>"
           },
-          "model": "<p>First, I can infer that First Five-Year Plan steel production depended on trained technical specialists rather than unskilled mass labour. This is shown in Source A by two formally dressed engineers studying ore specimens carefully at an inspection desk.</p><p>Second, I can infer that raw-material quality control mattered at Anshan in 1953. This is shown by the men measuring and comparing separate ore samples closely before smelting.</p>"
-        },
-        {
-          "id": "mc_l6_exam_q2",
-          "tariff": "12 marks · 18 mins (Edexcel Paper 3 Q2)",
-          "type": "edexcel_12m_explain",
-          "question_type": "Edexcel Paper 3 Q2 Explain Why (12m)",
-          "marks": 12,
-          "spag_marks": 0,
-          "time_minutes": 18,
-          "paperCode": "Edexcel Paper 3 (1HI0/32)",
-          "inWorkbook": true,
-          "workbook_badge": "Workbook Task B · Q2 Explain Why (12m)",
-          "question": "Explain why the first Five-Year Plan achieved rapid industrial growth between 1953 and 1957.",
-          "stimulus": [
-            "USSR financial and technical support",
-            "Targets favouring heavy industry"
-          ],
-          "prompt": "Write 3 PEEL paragraphs covering USSR support, heavy-industry targets, and central state/labour mobilisation.",
-          "examiner_tip": "Explain BOTH external Soviet aid and internal state planning targets across three crisp PEEL paragraphs.",
-          "scaffolding": [
-            "Paragraph 1 — USSR Financial & Technical Support: $300m loans, 156 projects, 10,000+ Soviet engineers & Anshan/Lanzhou training.",
-            "Paragraph 2 — Targets Favouring Heavy Industry: 88% industrial funding into steel, coal & railways (Wuhan Bridge; 5.35m tonnes steel).",
-            "Paragraph 3 — Beyond Stimuli (State Control & Workforce): Command economy & rising urban wages/clinics boosting productivity."
-          ],
-          "model_tiers": {
-            "tier_4m": {
-              "title": "4–5/12 Simple Outline",
-              "score": "5 / 12 Marks",
-              "level": "Level 2 (Description)",
-              "text": "<p>The first Five-Year Plan achieved rapid industrial growth because the USSR sent engineers and $300m loans to help build giant factories like Anshan Steel. Also planners spent nearly 88% of money on heavy industry like coal, iron, and railways. Finally, the Communist government took tight control of factories and paid workers better city wages and clinics.</p>",
-              "verdict": "Level 2 (5/12) — Accurate outline without developed explanation or bookend links."
+          {
+            "id": "mc_l6_exam_q2",
+            "tariff": "12 marks · 18 mins (Edexcel Paper 3 Q2)",
+            "type": "edexcel_12m_explain",
+            "question_type": "Edexcel Paper 3 Q2 Explain Why (12m)",
+            "marks": 12,
+            "spag_marks": 0,
+            "time_minutes": 18,
+            "paperCode": "Edexcel Paper 3 (1HI0/32)",
+            "inWorkbook": true,
+            "workbook_badge": "Workbook Task B · Q2 Explain Why (12m)",
+            "question": "Explain why the first Five-Year Plan achieved rapid industrial growth between 1953 and 1957.",
+            "stimulus": [
+              "USSR financial and technical support",
+              "Targets favouring heavy industry"
+            ],
+            "prompt": "Write 3 PEEL paragraphs covering USSR support, heavy-industry targets, and central state/labour mobilisation.",
+            "examiner_tip": "Explain BOTH external Soviet aid and internal state planning targets across three crisp PEEL paragraphs.",
+            "scaffolding": [
+              "Paragraph 1 — USSR Financial & Technical Support: $300m loans, 156 projects, 10,000+ Soviet engineers & Anshan/Lanzhou training.",
+              "Paragraph 2 — Targets Favouring Heavy Industry: 88% industrial funding into steel, coal & railways (Wuhan Bridge; 5.35m tonnes steel).",
+              "Paragraph 3 — Beyond Stimuli (State Control & Workforce): Command economy & rising urban wages/clinics boosting productivity."
+            ],
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4–5/12 Simple Outline",
+                "score": "5 / 12 Marks",
+                "level": "Level 2 (Description)",
+                "text": "<p>The first Five-Year Plan achieved rapid industrial growth because the USSR sent engineers and $300m loans to help build giant factories like Anshan Steel. Also planners spent nearly 88% of money on heavy industry like coal, iron, and railways. Finally, the Communist government took tight control of factories and paid workers better city wages and clinics.</p>",
+                "verdict": "Level 2 (5/12) — Accurate outline without developed explanation or bookend links."
+              },
+              "tier_8m": {
+                "title": "8/12 Strong Detail, Thin Bookends",
+                "score": "8 / 12 Marks",
+                "level": "Level 3 (Developed Explanation)",
+                "text": "<p>First, USSR financial and technical support jump-started China’s modern heavy industry while hostile Western embargoes blockaded trade. Under the 1950 Sino-Soviet Treaty, Moscow lent China roughly three hundred million dollars—repayable at interest, not free grants—and sent over ten thousand Soviet engineers alongside machinery and blueprints for 156 flagship industrial complexes such as Anshan Steel in Manchuria and Lanzhou Oil Refinery, while training thousands of Chinese students inside Soviet institutes.</p><p>Second, setting daring targets favouring heavy industry concentrated China’s scarce money onto core national infrastructure. Planners Chen Yun and Zhou Enlai poured nearly eighty-eight per cent of all industrial investment into coal, iron, steel, electricity, and flagship rail bridges like the 1957 Wuhan Yangtze River Bridge, helping steel surge from 1.35 to 5.35 million tonnes and industrial output leap nineteen per cent yearly.</p><p>Third, centralised state planning and growing urban labour forces kept factory expansion moving rapidly across cities. Bringing private firms and wages under command control by 1956 removed bottlenecks, while raising urban factory pay around a third alongside clinics and literacy rooms motivated forty million new city residents.</p>",
+                "verdict": "Level 3 (8/12) — Solid 3-aspect explanation; explicit causal wrap-ups lift to Level 4."
+              },
+              "tier_12m": {
+                "title": "12/12 Full Analytical PEEL",
+                "score": "12 / 12 Marks",
+                "level": "Level 4 (Sustained Causal Analysis)",
+                "text": "<p>One major reason the first Five-Year Plan achieved rapid industrial growth between 1953 and 1957 was decisive USSR financial and technical support. Isolated by Western trade embargoes after the Korean War, Beijing used the 1950 Sino-Soviet Treaty to secure roughly $300 million in repayable loans, complete plant machinery for 156 major industrial projects, and over 10,000 Soviet specialists. These advisers delivered modern blueprints to flagship sites like Manchuria’s Anshan Steel complex and Lanzhou Oil Refinery while training Chinese technicians inside Soviet technical institutes. Therefore, Soviet financial and technical support caused rapid industrial growth by supplying advanced engineering and equipment China could never have constructed alone.</p><p>A second crucial factor was setting ambitious targets favouring heavy industry over consumer goods. Planners Chen Yun and Zhou Enlai poured almost eighty-eight per cent of industrial investment into coal, iron, steel, electricity, and railways—deliberately starving cotton cloth, soap, and cooking oil—to fund monumental transport achievements like the double-deck 1957 Wuhan Yangtze River Bridge linking north and south China. As a result, steel surged from 1.35 to 5.35 million tonnes and coal reached 130 million tonnes. Thus, heavy-industry targets produced nineteen per cent annual industrial growth by concentrating every scarce yuan onto strategic output.</p><p>Finally, centralised command planning and expanding urban labour sustained industrial momentum across booming northern and coastal cities. Nationalising private businesses and factory prices by 1956 removed commercial market delays, while boosting city wages around a third alongside new factory housing, clinics, and literacy classes motivated forty million new urban workers. Consequently, centralised state planning and workforce mobilisation drove dramatic industrial transformation between 1953 and 1957.</p>",
+                "verdict": "Level 4 (12/12) — Rich 3-aspect causal analysis with exact figures and clear wrap-up links."
+              }
             },
-            "tier_8m": {
-              "title": "8/12 Strong Detail, Thin Bookends",
-              "score": "8 / 12 Marks",
-              "level": "Level 3 (Developed Explanation)",
-              "text": "<p>First, USSR financial and technical support jump-started China’s modern heavy industry while hostile Western embargoes blockaded trade. Under the 1950 Sino-Soviet Treaty, Moscow lent China roughly three hundred million dollars—repayable at interest, not free grants—and sent over ten thousand Soviet engineers alongside machinery and blueprints for 156 flagship industrial complexes such as Anshan Steel in Manchuria and Lanzhou Oil Refinery, while training thousands of Chinese students inside Soviet institutes.</p><p>Second, setting daring targets favouring heavy industry concentrated China’s scarce money onto core national infrastructure. Planners Chen Yun and Zhou Enlai poured nearly eighty-eight per cent of all industrial investment into coal, iron, steel, electricity, and flagship rail bridges like the 1957 Wuhan Yangtze River Bridge, helping steel surge from 1.35 to 5.35 million tonnes and industrial output leap nineteen per cent yearly.</p><p>Third, centralised state planning and growing urban labour forces kept factory expansion moving rapidly across cities. Bringing private firms and wages under command control by 1956 removed bottlenecks, while raising urban factory pay around a third alongside clinics and literacy rooms motivated forty million new city residents.</p>",
-              "verdict": "Level 3 (8/12) — Solid 3-aspect explanation; explicit causal wrap-ups lift to Level 4."
-            },
-            "tier_12m": {
-              "title": "12/12 Full Analytical PEEL",
-              "score": "12 / 12 Marks",
-              "level": "Level 4 (Sustained Causal Analysis)",
-              "text": "<p>One major reason the first Five-Year Plan achieved rapid industrial growth between 1953 and 1957 was decisive USSR financial and technical support. Isolated by Western trade embargoes after the Korean War, Beijing used the 1950 Sino-Soviet Treaty to secure roughly $300 million in repayable loans, complete plant machinery for 156 major industrial projects, and over 10,000 Soviet specialists. These advisers delivered modern blueprints to flagship sites like Manchuria’s Anshan Steel complex and Lanzhou Oil Refinery while training Chinese technicians inside Soviet technical institutes. Therefore, Soviet financial and technical support caused rapid industrial growth by supplying advanced engineering and equipment China could never have constructed alone.</p><p>A second crucial factor was setting ambitious targets favouring heavy industry over consumer goods. Planners Chen Yun and Zhou Enlai poured almost eighty-eight per cent of industrial investment into coal, iron, steel, electricity, and railways—deliberately starving cotton cloth, soap, and cooking oil—to fund monumental transport achievements like the double-deck 1957 Wuhan Yangtze River Bridge linking north and south China. As a result, steel surged from 1.35 to 5.35 million tonnes and coal reached 130 million tonnes. Thus, heavy-industry targets produced nineteen per cent annual industrial growth by concentrating every scarce yuan onto strategic output.</p><p>Finally, centralised command planning and expanding urban labour sustained industrial momentum across booming northern and coastal cities. Nationalising private businesses and factory prices by 1956 removed commercial market delays, while boosting city wages around a third alongside new factory housing, clinics, and literacy classes motivated forty million new urban workers. Consequently, centralised state planning and workforce mobilisation drove dramatic industrial transformation between 1953 and 1957.</p>",
-              "verdict": "Level 4 (12/12) — Rich 3-aspect causal analysis with exact figures and clear wrap-up links."
-            }
-          },
-          "model": "<p>One major reason the first Five-Year Plan achieved rapid industrial growth between 1953 and 1957 was decisive USSR financial and technical support. Isolated by Western trade embargoes after the Korean War, Beijing used the 1950 Sino-Soviet Treaty to secure roughly $300 million in repayable loans, complete plant machinery for 156 major industrial projects, and over 10,000 Soviet specialists. These advisers delivered modern blueprints to flagship sites like Manchuria’s Anshan Steel complex and Lanzhou Oil Refinery while training Chinese technicians inside Soviet technical institutes. Therefore, Soviet financial and technical support caused rapid industrial growth by supplying advanced engineering and equipment China could never have constructed alone.</p><p>A second crucial factor was setting ambitious targets favouring heavy industry over consumer goods. Planners Chen Yun and Zhou Enlai poured almost eighty-eight per cent of industrial investment into coal, iron, steel, electricity, and railways—deliberately starving cotton cloth, soap, and cooking oil—to fund monumental transport achievements like the double-deck 1957 Wuhan Yangtze River Bridge linking north and south China. As a result, steel surged from 1.35 to 5.35 million tonnes and coal reached 130 million tonnes. Thus, heavy-industry targets produced nineteen per cent annual industrial growth by concentrating every scarce yuan onto strategic output.</p><p>Finally, centralised command planning and expanding urban labour sustained industrial momentum across booming northern and coastal cities. Nationalising private businesses and factory prices by 1956 removed commercial market delays, while boosting city wages around a third alongside new factory housing, clinics, and literacy classes motivated forty million new urban workers. Consequently, centralised state planning and workforce mobilisation drove dramatic industrial transformation between 1953 and 1957.</p>"
-        }
-      ],
+            "model": "<p>One major reason the first Five-Year Plan achieved rapid industrial growth between 1953 and 1957 was decisive USSR financial and technical support. Isolated by Western trade embargoes after the Korean War, Beijing used the 1950 Sino-Soviet Treaty to secure roughly $300 million in repayable loans, complete plant machinery for 156 major industrial projects, and over 10,000 Soviet specialists. These advisers delivered modern blueprints to flagship sites like Manchuria’s Anshan Steel complex and Lanzhou Oil Refinery while training Chinese technicians inside Soviet technical institutes. Therefore, Soviet financial and technical support caused rapid industrial growth by supplying advanced engineering and equipment China could never have constructed alone.</p><p>A second crucial factor was setting ambitious targets favouring heavy industry over consumer goods. Planners Chen Yun and Zhou Enlai poured almost eighty-eight per cent of industrial investment into coal, iron, steel, electricity, and railways—deliberately starving cotton cloth, soap, and cooking oil—to fund monumental transport achievements like the double-deck 1957 Wuhan Yangtze River Bridge linking north and south China. As a result, steel surged from 1.35 to 5.35 million tonnes and coal reached 130 million tonnes. Thus, heavy-industry targets produced nineteen per cent annual industrial growth by concentrating every scarce yuan onto strategic output.</p><p>Finally, centralised command planning and expanding urban labour sustained industrial momentum across booming northern and coastal cities. Nationalising private businesses and factory prices by 1956 removed commercial market delays, while boosting city wages around a third alongside new factory housing, clinics, and literacy classes motivated forty million new urban workers. Consequently, centralised state planning and workforce mobilisation drove dramatic industrial transformation between 1953 and 1957.</p>"
+          }
+        ]
+      },
       "teacher_notes": {
         "primer": "KT 2.2 examines China’s 1953–57 Stalinist First Five-Year Plan: why Korean War security and Marxist goals drove heavy-industry targets, how $300m Soviet loans and 10,000 advisers built 156 flagship projects, and why impressive steel growth left consumer shortages and Maoist impatience.",
         "curriculum_link": "Key topic 2: Economic policy, 1949–65 — 2. Industry and the Five-Year Plan, 1953–57.",
@@ -7534,17 +7504,17 @@ window.UNIT_DATA = {
                 {
                   "label": "USSR Support",
                   "sub1": "1950–1957",
-                  "sub2": "$300m repayable l…"
+                  "sub2": "$300m loan & plans"
                 },
                 {
                   "label": "Key Driver",
-                  "sub1": "USSR Advisers & A…",
-                  "sub2": "$300m • 156 Proje…"
+                  "sub1": "USSR & Anshan Steel",
+                  "sub2": "$300m · 156 Plants"
                 },
                 {
                   "label": "Causal Shift",
-                  "sub1": "Guided by Soviet…",
-                  "sub2": "USSR financial &…"
+                  "sub1": "Soviet plan model",
+                  "sub2": "Soviet tech support"
                 }
               ]
             }
@@ -7808,18 +7778,6 @@ window.UNIT_DATA = {
           "id": "lesson_6_fc_6",
           "front": "Command Economy",
           "back": "Economic system in which central Beijing planners fix production quotas, wages, and prices."
-        }
-      ],
-      "tasks": [
-        {
-          "id": "lesson_6_task_1",
-          "title": "Verso 5-Stage Chronological Spine",
-          "instruction": "Complete the 5-stage causal table using paragraphs from Blocks 1–5."
-        },
-        {
-          "id": "lesson_6_task_2",
-          "title": "Recto Topic-Led Deep Thinking Task",
-          "instruction": "Answer all 5 Cornell Stage Questions and complete the Paper 3 written practice on KT 2.2: Industry and the Five-Year Plan, 1953–57."
         }
       ],
       "utility_starters": [
@@ -8521,107 +8479,112 @@ window.UNIT_DATA = {
           "explanation": "Droughts and floods worsened the crisis, yet man-made seizures of seed grain, continued Russian exports, and militia cordons caused mass starvation."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "mc_l7_exam_q1",
-          "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1)",
-          "type": "edexcel_inference_4",
-          "question_type": "Edexcel Paper 3 Q1 Source Inference (4m)",
-          "marks": 4,
-          "spag_marks": 0,
-          "time_minutes": 5,
-          "paperCode": "Edexcel Paper 3 (1HI0/32)",
-          "inWorkbook": true,
-          "workbook_badge": "Workbook Task A · Q1 Inference (4m)",
-          "provenance_pill": "Source C · Four Pests Poster (1958)",
-          "question": "Give two things you can infer from Source C about how the CCP ran campaigns during the Great Leap Forward.",
-          "source_stimuli": [
-            {
-              "label": "Source C",
-              "image": "/images/maos_china/l07_s3_four_pests_sparrow_poster.jpg",
-              "caption": "1958 Four Pests campaign poster urging citizens to exterminate sparrows (CC BY-SA 4.0)."
-            }
-          ],
-          "prompt": "Make two distinct inferences supported by visual details from Source C, without own knowledge.",
-          "examiner_tip": "Do not cite own-knowledge locust swarms in Q1; stick strictly to deductions from the poster.",
-          "scaffolding": [
-            "Inference 1: Mass mobilisation including children/all ages + youth/adult figures detail.",
-            "Inference 2: Emotional optimism/enthusiasm promoted by the state + bold pose/red slogan detail."
-          ],
-          "model_tiers": {
-            "tier_1m": {
-              "title": "1/4 Surface Copying",
-              "score": "1 / 4 Marks",
-              "level": "Level 1 (Description)",
-              "text": "<p>Source C is a colourful Chinese poster showing a man and a boy holding a gun and stick pointing upward at birds in the sky.</p>",
-              "verdict": "Level 1 (1/4) — Describes the poster image without making inferences."
+      "exam_practice": {
+        "title": "Edexcel GCSE (9–1) Paper 3 (1HI0/32) Exam Practice",
+        "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1) + 12 marks · 18 mins (Edexcel Paper 3 Q2)",
+        "paper_code": "1HI0/32",
+        "questions": [
+          {
+            "id": "mc_l7_exam_q1",
+            "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1)",
+            "type": "edexcel_inference_4",
+            "question_type": "Edexcel Paper 3 Q1 Source Inference (4m)",
+            "marks": 4,
+            "spag_marks": 0,
+            "time_minutes": 5,
+            "paperCode": "Edexcel Paper 3 (1HI0/32)",
+            "inWorkbook": true,
+            "workbook_badge": "Workbook Task A · Q1 Inference (4m)",
+            "provenance_pill": "Source C · Four Pests Poster (1958)",
+            "question": "Give two things you can infer from Source C about how the CCP ran campaigns during the Great Leap Forward.",
+            "source_stimuli": [
+              {
+                "label": "Source C",
+                "image": "/images/maos_china/l07_s3_four_pests_sparrow_poster.jpg",
+                "caption": "1958 Four Pests campaign poster urging citizens to exterminate sparrows (CC BY-SA 4.0)."
+              }
+            ],
+            "prompt": "Make two distinct inferences supported by visual details from Source C, without own knowledge.",
+            "examiner_tip": "Do not cite own-knowledge locust swarms in Q1; stick strictly to deductions from the poster.",
+            "scaffolding": [
+              "Inference 1: Mass mobilisation including children/all ages + youth/adult figures detail.",
+              "Inference 2: Emotional optimism/enthusiasm promoted by the state + bold pose/red slogan detail."
+            ],
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Surface Copying",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Description)",
+                "text": "<p>Source C is a colourful Chinese poster showing a man and a boy holding a gun and stick pointing upward at birds in the sky.</p>",
+                "verdict": "Level 1 (1/4) — Describes the poster image without making inferences."
+              },
+              "tier_2m": {
+                "title": "2/4 One Supported Inference",
+                "score": "2 / 4 Marks",
+                "level": "Level 2 (Partial)",
+                "text": "<p>I can infer that the CCP wanted children as well as adults to take part in Great Leap Forward campaigns. This is shown by the young boy with a red scarf standing beside an older worker to kill sparrows.</p>",
+                "verdict": "Level 2 (2/4) — One valid supported inference; needs a second distinct inference for 4/4."
+              },
+              "tier_4m": {
+                "title": "4/4 Two Supported Inferences",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 (Full Marks)",
+                "text": "<p>First, I can infer that Great Leap campaigns relied on mobilising every generation, including schoolchildren, rather than just officials. This is shown in Source C by a Young Pioneer boy standing enthusiastically alongside an adult peasant attacking sparrows.</p><p>Second, I can infer that Beijing presented mass ecological drives as heroic battles for progress. This is shown by the bold upward gestures and urgent red slogan calling on \"everybody\" to join.</p>",
+                "verdict": "Level 2 (4/4) — Two distinct, clearly supported inferences drawn directly from Source C."
+              }
             },
-            "tier_2m": {
-              "title": "2/4 One Supported Inference",
-              "score": "2 / 4 Marks",
-              "level": "Level 2 (Partial)",
-              "text": "<p>I can infer that the CCP wanted children as well as adults to take part in Great Leap Forward campaigns. This is shown by the young boy with a red scarf standing beside an older worker to kill sparrows.</p>",
-              "verdict": "Level 2 (2/4) — One valid supported inference; needs a second distinct inference for 4/4."
-            },
-            "tier_4m": {
-              "title": "4/4 Two Supported Inferences",
-              "score": "4 / 4 Marks",
-              "level": "Level 2 (Full Marks)",
-              "text": "<p>First, I can infer that Great Leap campaigns relied on mobilising every generation, including schoolchildren, rather than just officials. This is shown in Source C by a Young Pioneer boy standing enthusiastically alongside an adult peasant attacking sparrows.</p><p>Second, I can infer that Beijing presented mass ecological drives as heroic battles for progress. This is shown by the bold upward gestures and urgent red slogan calling on \"everybody\" to join.</p>",
-              "verdict": "Level 2 (4/4) — Two distinct, clearly supported inferences drawn directly from Source C."
-            }
+            "model": "<p>First, I can infer that Great Leap campaigns relied on mobilising every generation, including schoolchildren, rather than just officials. This is shown in Source C by a Young Pioneer boy standing enthusiastically alongside an adult peasant attacking sparrows.</p><p>Second, I can infer that Beijing presented mass ecological drives as heroic battles for progress. This is shown by the bold upward gestures and urgent red slogan calling on \"everybody\" to join.</p>"
           },
-          "model": "<p>First, I can infer that Great Leap campaigns relied on mobilising every generation, including schoolchildren, rather than just officials. This is shown in Source C by a Young Pioneer boy standing enthusiastically alongside an adult peasant attacking sparrows.</p><p>Second, I can infer that Beijing presented mass ecological drives as heroic battles for progress. This is shown by the bold upward gestures and urgent red slogan calling on \"everybody\" to join.</p>"
-        },
-        {
-          "id": "mc_l7_exam_q2",
-          "tariff": "12 marks · 18 mins (Edexcel Paper 3 Q2)",
-          "type": "edexcel_12m_explain",
-          "question_type": "Edexcel Paper 3 Q2 Explain Why (12m)",
-          "marks": 12,
-          "spag_marks": 0,
-          "time_minutes": 18,
-          "paperCode": "Edexcel Paper 3 (1HI0/32)",
-          "inWorkbook": true,
-          "workbook_badge": "Workbook Task B · Q2 Explain Why (12m)",
-          "question": "Explain why the Great Leap Forward resulted in the Great Famine of 1958–62.",
-          "stimulus": [
-            "Organisation of the commune and Lysenkoism",
-            "The Lushan Conference (1959)"
-          ],
-          "prompt": "Write 3 PEEL paragraphs covering communes & Lysenkoism, the Lushan Conference, and backyard furnaces/weather/Soviet withdrawal.",
-          "examiner_tip": "Link each factor directly to how it cut real harvests or raised lethal state grain seizures.",
-          "scaffolding": [
-            "Paragraph 1 — Communes & Lysenkoism: 26,000 communes abolishing private farming, canteen waste, close planting & Four Pests.",
-            "Paragraph 2 — Lushan Conference (1959): Purge of Peng Dehuai terrifying officials into inflated harvest lies and seed seizures.",
-            "Paragraph 3 — Beyond Stimuli (Backyard Furnaces, Weather & Soviet Split): Unharvested crops, 1959–61 droughts/floods & 1,400 USSR experts withdrawn."
-          ],
-          "model_tiers": {
-            "tier_4m": {
-              "title": "4–5/12 Simple Summary",
-              "score": "5 / 12 Marks",
-              "level": "Level 2 (Description)",
-              "text": "<p>The Great Leap Forward caused the Great Famine because giant People’s Communes banned private plots and wasted food in free canteens while Lysenkoism wrecked crop yields. Also Mao purged Marshal Peng Dehuai at the 1959 Lushan Conference so terrified officials lied about huge harvests. Finally, backyard furnaces pulled farmers from ripe fields during severe droughts and floods.</p>",
-              "verdict": "Level 2 (5/12) — Outline summary without developed explanation or specific evidence."
+          {
+            "id": "mc_l7_exam_q2",
+            "tariff": "12 marks · 18 mins (Edexcel Paper 3 Q2)",
+            "type": "edexcel_12m_explain",
+            "question_type": "Edexcel Paper 3 Q2 Explain Why (12m)",
+            "marks": 12,
+            "spag_marks": 0,
+            "time_minutes": 18,
+            "paperCode": "Edexcel Paper 3 (1HI0/32)",
+            "inWorkbook": true,
+            "workbook_badge": "Workbook Task B · Q2 Explain Why (12m)",
+            "question": "Explain why the Great Leap Forward resulted in the Great Famine of 1958–62.",
+            "stimulus": [
+              "Organisation of the commune and Lysenkoism",
+              "The Lushan Conference (1959)"
+            ],
+            "prompt": "Write 3 PEEL paragraphs covering communes & Lysenkoism, the Lushan Conference, and backyard furnaces/weather/Soviet withdrawal.",
+            "examiner_tip": "Link each factor directly to how it cut real harvests or raised lethal state grain seizures.",
+            "scaffolding": [
+              "Paragraph 1 — Communes & Lysenkoism: 26,000 communes abolishing private farming, canteen waste, close planting & Four Pests.",
+              "Paragraph 2 — Lushan Conference (1959): Purge of Peng Dehuai terrifying officials into inflated harvest lies and seed seizures.",
+              "Paragraph 3 — Beyond Stimuli (Backyard Furnaces, Weather & Soviet Split): Unharvested crops, 1959–61 droughts/floods & 1,400 USSR experts withdrawn."
+            ],
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4–5/12 Simple Summary",
+                "score": "5 / 12 Marks",
+                "level": "Level 2 (Description)",
+                "text": "<p>The Great Leap Forward caused the Great Famine because giant People’s Communes banned private plots and wasted food in free canteens while Lysenkoism wrecked crop yields. Also Mao purged Marshal Peng Dehuai at the 1959 Lushan Conference so terrified officials lied about huge harvests. Finally, backyard furnaces pulled farmers from ripe fields during severe droughts and floods.</p>",
+                "verdict": "Level 2 (5/12) — Outline summary without developed explanation or specific evidence."
+              },
+              "tier_8m": {
+                "title": "8/12 Clear Detail, Thin Bookends",
+                "score": "8 / 12 Marks",
+                "level": "Level 3 (Developed Explanation)",
+                "text": "<p>First, the flawed organisation of the commune and crank Soviet Lysenkoism shattered rural food production across China in 1958–61. Merging 750,000 smaller cooperatives into 26,000 giant People’s Communes of up to 25,000 residents abolished private family plots and exhausted village grain reserves through wasteful free mess-hall canteens, while forced close planting, deep ploughing, and the Four Pests drive killing sparrows allowed locusts and crop insects to ruin young harvests.</p><p>Second, the July–August 1959 Lushan Conference silenced all honest policy warnings inside Beijing. When respected Defence Minister Marshal Peng Dehuai sent Mao a polite private letter exposing backyard steel waste, fake harvest statistics, and spreading hunger, Mao furiously dismissed him and promoted loyalist Lin Biao—terrifying provincial officials into inventing huge imaginary harvest figures and seizing vital seed grain from starving villagers.</p><p>Third, backyard clay steel furnaces, severe weather, and the 1960 Soviet split deepened rural catastrophe fatally. Diverting millions of fit farmers into smelting useless brittle pig iron left autumn grain rotting unharvested just as prolonged droughts, Yellow River floods, and Khrushchev abruptly withdrawing 1,400 experts hit China.</p>",
+                "verdict": "Level 3 (8/12) — Strong 3-aspect knowledge; explicit causal wrap-ups lift to Level 4."
+              },
+              "tier_12m": {
+                "title": "12/12 Full Analytical PEEL",
+                "score": "12 / 12 Marks",
+                "level": "Level 4 (Sustained Causal Analysis)",
+                "text": "<p>One major reason the Great Leap Forward resulted in the Great Famine was the disastrous organisation of the commune combined with crank Lysenkoism. Merging 750,000 cooperatives into 26,000 giant People’s Communes of up to 25,000 residents imposed military-style communal living and the abolition of private farming, stripping families of pots and personal motivation while free canteens rapidly emptied grain stores. Simultaneously, forcing peasants to apply Lysenkoism’s deep ploughing and extreme close planting suffocated seeds, while killing sparrows during the Four Pests campaign let locusts devour crops. Therefore, commune organisation and Lysenkoism caused the Great Famine by destroying real farm productivity across China.</p><p>A second decisive turning point was the Lushan Conference of July–August 1959. When respected Defence Minister Marshal Peng Dehuai privately warned Mao of backyard waste and rural starvation, Mao furiously purged him as a right-opportunist and replaced him with loyalist Lin Biao. Terrified of meeting Peng’s fate after 1957’s Anti-Rightist purge, local cadres fabricated colossal harvest yields to please Beijing and stripped villages of seed grain to pay taxes—while China kept exporting grain abroad. Thus, the Lushan Conference turned declining yields into deadly man-made starvation across provinces like Henan, Anhui, and Sichuan.</p><p>Finally, misdirected rural labour and external shocks sealed catastrophe between 1958 and 1962. Pulling millions of fit farmers into useless clay backyard furnaces left ripe grain rotting unharvested, while severe 1959–61 droughts and floods struck just as Nikita Khrushchev withdrew 1,400 Soviet advisers in 1960. Consequently, misplaced labour, natural hardship, and Maoist political fear combined to kill thirty to forty-five million people in the Great Famine.</p>",
+                "verdict": "Level 4 (12/12) — Crisp, evidence-rich 3-aspect causal analysis with unmistakable PEEL bookend links."
+              }
             },
-            "tier_8m": {
-              "title": "8/12 Clear Detail, Thin Bookends",
-              "score": "8 / 12 Marks",
-              "level": "Level 3 (Developed Explanation)",
-              "text": "<p>First, the flawed organisation of the commune and crank Soviet Lysenkoism shattered rural food production across China in 1958–61. Merging 750,000 smaller cooperatives into 26,000 giant People’s Communes of up to 25,000 residents abolished private family plots and exhausted village grain reserves through wasteful free mess-hall canteens, while forced close planting, deep ploughing, and the Four Pests drive killing sparrows allowed locusts and crop insects to ruin young harvests.</p><p>Second, the July–August 1959 Lushan Conference silenced all honest policy warnings inside Beijing. When respected Defence Minister Marshal Peng Dehuai sent Mao a polite private letter exposing backyard steel waste, fake harvest statistics, and spreading hunger, Mao furiously dismissed him and promoted loyalist Lin Biao—terrifying provincial officials into inventing huge imaginary harvest figures and seizing vital seed grain from starving villagers.</p><p>Third, backyard clay steel furnaces, severe weather, and the 1960 Soviet split deepened rural catastrophe fatally. Diverting millions of fit farmers into smelting useless brittle pig iron left autumn grain rotting unharvested just as prolonged droughts, Yellow River floods, and Khrushchev abruptly withdrawing 1,400 experts hit China.</p>",
-              "verdict": "Level 3 (8/12) — Strong 3-aspect knowledge; explicit causal wrap-ups lift to Level 4."
-            },
-            "tier_12m": {
-              "title": "12/12 Full Analytical PEEL",
-              "score": "12 / 12 Marks",
-              "level": "Level 4 (Sustained Causal Analysis)",
-              "text": "<p>One major reason the Great Leap Forward resulted in the Great Famine was the disastrous organisation of the commune combined with crank Lysenkoism. Merging 750,000 cooperatives into 26,000 giant People’s Communes of up to 25,000 residents imposed military-style communal living and the abolition of private farming, stripping families of pots and personal motivation while free canteens rapidly emptied grain stores. Simultaneously, forcing peasants to apply Lysenkoism’s deep ploughing and extreme close planting suffocated seeds, while killing sparrows during the Four Pests campaign let locusts devour crops. Therefore, commune organisation and Lysenkoism caused the Great Famine by destroying real farm productivity across China.</p><p>A second decisive turning point was the Lushan Conference of July–August 1959. When respected Defence Minister Marshal Peng Dehuai privately warned Mao of backyard waste and rural starvation, Mao furiously purged him as a right-opportunist and replaced him with loyalist Lin Biao. Terrified of meeting Peng’s fate after 1957’s Anti-Rightist purge, local cadres fabricated colossal harvest yields to please Beijing and stripped villages of seed grain to pay taxes—while China kept exporting grain abroad. Thus, the Lushan Conference turned declining yields into deadly man-made starvation across provinces like Henan, Anhui, and Sichuan.</p><p>Finally, misdirected rural labour and external shocks sealed catastrophe between 1958 and 1962. Pulling millions of fit farmers into useless clay backyard furnaces left ripe grain rotting unharvested, while severe 1959–61 droughts and floods struck just as Nikita Khrushchev withdrew 1,400 Soviet advisers in 1960. Consequently, misplaced labour, natural hardship, and Maoist political fear combined to kill thirty to forty-five million people in the Great Famine.</p>",
-              "verdict": "Level 4 (12/12) — Crisp, evidence-rich 3-aspect causal analysis with unmistakable PEEL bookend links."
-            }
-          },
-          "model": "<p>One major reason the Great Leap Forward resulted in the Great Famine was the disastrous organisation of the commune combined with crank Lysenkoism. Merging 750,000 cooperatives into 26,000 giant People’s Communes of up to 25,000 residents imposed military-style communal living and the abolition of private farming, stripping families of pots and personal motivation while free canteens rapidly emptied grain stores. Simultaneously, forcing peasants to apply Lysenkoism’s deep ploughing and extreme close planting suffocated seeds, while killing sparrows during the Four Pests campaign let locusts devour crops. Therefore, commune organisation and Lysenkoism caused the Great Famine by destroying real farm productivity across China.</p><p>A second decisive turning point was the Lushan Conference of July–August 1959. When respected Defence Minister Marshal Peng Dehuai privately warned Mao of backyard waste and rural starvation, Mao furiously purged him as a right-opportunist and replaced him with loyalist Lin Biao. Terrified of meeting Peng’s fate after 1957’s Anti-Rightist purge, local cadres fabricated colossal harvest yields to please Beijing and stripped villages of seed grain to pay taxes—while China kept exporting grain abroad. Thus, the Lushan Conference turned declining yields into deadly man-made starvation across provinces like Henan, Anhui, and Sichuan.</p><p>Finally, misdirected rural labour and external shocks sealed catastrophe between 1958 and 1962. Pulling millions of fit farmers into useless clay backyard furnaces left ripe grain rotting unharvested, while severe 1959–61 droughts and floods struck just as Nikita Khrushchev withdrew 1,400 Soviet advisers in 1960. Consequently, misplaced labour, natural hardship, and Maoist political fear combined to kill thirty to forty-five million people in the Great Famine.</p>"
-        }
-      ],
+            "model": "<p>One major reason the Great Leap Forward resulted in the Great Famine was the disastrous organisation of the commune combined with crank Lysenkoism. Merging 750,000 cooperatives into 26,000 giant People’s Communes of up to 25,000 residents imposed military-style communal living and the abolition of private farming, stripping families of pots and personal motivation while free canteens rapidly emptied grain stores. Simultaneously, forcing peasants to apply Lysenkoism’s deep ploughing and extreme close planting suffocated seeds, while killing sparrows during the Four Pests campaign let locusts devour crops. Therefore, commune organisation and Lysenkoism caused the Great Famine by destroying real farm productivity across China.</p><p>A second decisive turning point was the Lushan Conference of July–August 1959. When respected Defence Minister Marshal Peng Dehuai privately warned Mao of backyard waste and rural starvation, Mao furiously purged him as a right-opportunist and replaced him with loyalist Lin Biao. Terrified of meeting Peng’s fate after 1957’s Anti-Rightist purge, local cadres fabricated colossal harvest yields to please Beijing and stripped villages of seed grain to pay taxes—while China kept exporting grain abroad. Thus, the Lushan Conference turned declining yields into deadly man-made starvation across provinces like Henan, Anhui, and Sichuan.</p><p>Finally, misdirected rural labour and external shocks sealed catastrophe between 1958 and 1962. Pulling millions of fit farmers into useless clay backyard furnaces left ripe grain rotting unharvested, while severe 1959–61 droughts and floods struck just as Nikita Khrushchev withdrew 1,400 Soviet advisers in 1960. Consequently, misplaced labour, natural hardship, and Maoist political fear combined to kill thirty to forty-five million people in the Great Famine.</p>"
+          }
+        ]
+      },
       "teacher_notes": {
         "primer": "KT 2.3 is the core KT2 Section B essay topic: Mao’s 1958 motives, the radical restructuring of life into 26,000 People’s Communes, Lysenkoism and backyard furnaces, the decisive 1959 Lushan Conference purge of Peng Dehuai, and the human catastrophe of the Great Famine (30–45m deaths).",
         "curriculum_link": "Key topic 2: Economic policy, 1949–65 — 3. The Great Leap Forward & Great Famine, 1958–62.",
@@ -8717,19 +8680,19 @@ window.UNIT_DATA = {
               "kicker": "KT 2.3 • COMMUNES & LYSENKOISM",
               "steps": [
                 {
-                  "label": "Communes & Ly…",
+                  "label": "Communes & Crops",
                   "sub1": "1958–1959",
-                  "sub2": "Communal living,…"
+                  "sub2": "Communal canteens"
                 },
                 {
                   "label": "Key Driver",
-                  "sub1": "26,000 People’s C…",
+                  "sub1": "26,000 Communes",
                   "sub2": "26,000 Communes"
                 },
                 {
                   "label": "Causal Shift",
                   "sub1": "Within one year",
-                  "sub2": "Organisation of t…"
+                  "sub2": "Communes & farming"
                 }
               ]
             }
@@ -8993,18 +8956,6 @@ window.UNIT_DATA = {
           "id": "lesson_7_fc_6",
           "front": "Great Famine",
           "back": "Catastrophic 1958–62 starvation killing 30 to 45 million people across China’s countryside."
-        }
-      ],
-      "tasks": [
-        {
-          "id": "lesson_7_task_1",
-          "title": "Verso 5-Stage Chronological Spine",
-          "instruction": "Complete the 5-stage causal table using paragraphs from Blocks 1–5."
-        },
-        {
-          "id": "lesson_7_task_2",
-          "title": "Recto Topic-Led Deep Thinking Task",
-          "instruction": "Answer all 5 Cornell Stage Questions and complete the Paper 3 written practice on KT 2.3: The Great Leap Forward & Great Famine, 1958–62."
         }
       ],
       "utility_starters": [
@@ -9703,558 +9654,563 @@ window.UNIT_DATA = {
           "explanation": "Mao’s fury over Liu and Deng’s pragmatic policies fuelled his 1966 Cultural Revolution purge."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "mc_l8_exam_q1",
-          "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1)",
-          "type": "edexcel_inference_4",
-          "question_type": "Edexcel Paper 3 Q1 Source Inference (4m)",
-          "marks": 4,
-          "spag_marks": 0,
-          "time_minutes": 5,
-          "paperCode": "Edexcel Paper 3 (1HI0/32)",
-          "inWorkbook": true,
-          "workbook_badge": "Workbook Task A · Q1 Inference (4m)",
-          "provenance_pill": "Source A · Daqing Oilfield (1960s)",
-          "question": "Give two things you can infer from Source A about China’s industrial recovery in the 1960s.",
-          "source_stimuli": [
-            {
-              "label": "Source A",
-              "image": "/images/maos_china/l08_s2_daqing_oil_field.jpg",
-              "caption": "Workers at the Daqing Oilfield—key to China’s industrial recovery and energy self-reliance (Public Domain)."
-            }
-          ],
-          "prompt": "Make two distinct inferences in your own words supported by details visible in Source A.",
-          "examiner_tip": "Base both inferences strictly on visual clues in Source A without importing outside figures.",
-          "scaffolding": [
-            "Inference 1: Move toward heavy mechanised equipment + steel rig/machinery detail.",
-            "Inference 2: Disciplined teamwork in harsh conditions + grouped workers in padded coats detail."
-          ],
-          "model_tiers": {
-            "tier_1m": {
-              "title": "1/4 Surface Description",
-              "score": "1 / 4 Marks",
-              "level": "Level 1 (Description)",
-              "text": "<p>Source A shows a group of Chinese workers standing together around tall metal oil-drilling pipes outside in cold weather.</p>",
-              "verdict": "Level 1 (1/4) — Describes what is shown without making inferences."
+      "exam_practice": {
+        "title": "Edexcel GCSE (9–1) Paper 3 (1HI0/32) Exam Practice",
+        "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1) + 12 marks · 18 mins (Edexcel Paper 3 Q2) + 8 Marks • 15 Mins + 4 Marks • 5 Mins + 4 Marks • 5 Mins + 16 Marks + 4 SPaG • 30 Mins",
+        "paper_code": "1HI0/32",
+        "questions": [
+          {
+            "id": "mc_l8_exam_q1",
+            "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1)",
+            "type": "edexcel_inference_4",
+            "question_type": "Edexcel Paper 3 Q1 Source Inference (4m)",
+            "marks": 4,
+            "spag_marks": 0,
+            "time_minutes": 5,
+            "paperCode": "Edexcel Paper 3 (1HI0/32)",
+            "inWorkbook": true,
+            "workbook_badge": "Workbook Task A · Q1 Inference (4m)",
+            "provenance_pill": "Source A · Daqing Oilfield (1960s)",
+            "question": "Give two things you can infer from Source A about China’s industrial recovery in the 1960s.",
+            "source_stimuli": [
+              {
+                "label": "Source A",
+                "image": "/images/maos_china/l08_s2_daqing_oil_field.jpg",
+                "caption": "Workers at the Daqing Oilfield—key to China’s industrial recovery and energy self-reliance (Public Domain)."
+              }
+            ],
+            "prompt": "Make two distinct inferences in your own words supported by details visible in Source A.",
+            "examiner_tip": "Base both inferences strictly on visual clues in Source A without importing outside figures.",
+            "scaffolding": [
+              "Inference 1: Move toward heavy mechanised equipment + steel rig/machinery detail.",
+              "Inference 2: Disciplined teamwork in harsh conditions + grouped workers in padded coats detail."
+            ],
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Surface Description",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Description)",
+                "text": "<p>Source A shows a group of Chinese workers standing together around tall metal oil-drilling pipes outside in cold weather.</p>",
+                "verdict": "Level 1 (1/4) — Describes what is shown without making inferences."
+              },
+              "tier_2m": {
+                "title": "2/4 One Supported Inference",
+                "score": "2 / 4 Marks",
+                "level": "Level 2 (Partial)",
+                "text": "<p>I can infer that 1960s industrial recovery relied on organised teams rather than isolated peasants. This is shown in Source A by a coordinated group of workers handling heavy machinery together.</p>",
+                "verdict": "Level 2 (2/4) — One supported inference; needs a second distinct inference for full marks."
+              },
+              "tier_4m": {
+                "title": "4/4 Two Supported Inferences",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 (Full Marks)",
+                "text": "<p>First, I can infer that China’s 1960s industrial recovery invested seriously in modern heavy engineering rather than primitive backyard workshops. This is shown in Source A by workers operating large industrial steel drilling rigs.</p><p>Second, I can infer that extracting domestic energy required tough physical endurance in harsh conditions. This is shown by the drilling crew working outdoors dressed in thick padded winter coats and caps.</p>",
+                "verdict": "Level 2 (4/4) — Two distinct, clearly supported inferences drawn cleanly from Source A."
+              }
             },
-            "tier_2m": {
-              "title": "2/4 One Supported Inference",
-              "score": "2 / 4 Marks",
-              "level": "Level 2 (Partial)",
-              "text": "<p>I can infer that 1960s industrial recovery relied on organised teams rather than isolated peasants. This is shown in Source A by a coordinated group of workers handling heavy machinery together.</p>",
-              "verdict": "Level 2 (2/4) — One supported inference; needs a second distinct inference for full marks."
-            },
-            "tier_4m": {
-              "title": "4/4 Two Supported Inferences",
-              "score": "4 / 4 Marks",
-              "level": "Level 2 (Full Marks)",
-              "text": "<p>First, I can infer that China’s 1960s industrial recovery invested seriously in modern heavy engineering rather than primitive backyard workshops. This is shown in Source A by workers operating large industrial steel drilling rigs.</p><p>Second, I can infer that extracting domestic energy required tough physical endurance in harsh conditions. This is shown by the drilling crew working outdoors dressed in thick padded winter coats and caps.</p>",
-              "verdict": "Level 2 (4/4) — Two distinct, clearly supported inferences drawn cleanly from Source A."
-            }
+            "model": "<p>First, I can infer that China’s 1960s industrial recovery invested seriously in modern heavy engineering rather than primitive backyard workshops. This is shown in Source A by workers operating large industrial steel drilling rigs.</p><p>Second, I can infer that extracting domestic energy required tough physical endurance in harsh conditions. This is shown by the drilling crew working outdoors dressed in thick padded winter coats and caps.</p>"
           },
-          "model": "<p>First, I can infer that China’s 1960s industrial recovery invested seriously in modern heavy engineering rather than primitive backyard workshops. This is shown in Source A by workers operating large industrial steel drilling rigs.</p><p>Second, I can infer that extracting domestic energy required tough physical endurance in harsh conditions. This is shown by the drilling crew working outdoors dressed in thick padded winter coats and caps.</p>"
-        },
-        {
-          "id": "mc_l8_exam_q2",
-          "tariff": "12 marks · 18 mins (Edexcel Paper 3 Q2)",
-          "type": "edexcel_12m_explain",
-          "question_type": "Edexcel Paper 3 Q2 Explain Why (12m)",
-          "marks": 12,
-          "spag_marks": 0,
-          "time_minutes": 18,
-          "paperCode": "Edexcel Paper 3 (1HI0/32)",
-          "inWorkbook": true,
-          "workbook_badge": "Workbook Task B · Q2 Explain Why (12m)",
-          "question": "Explain why Liu Shaoqi and Deng Xiaoping introduced economic reforms between 1962 and 1965.",
-          "stimulus": [
-            "The restoration of private farming",
-            "Industrial and financial pressures"
-          ],
-          "prompt": "Write 3 PEEL paragraphs covering famine/private farming causes, industrial/financial collapse after 1960, and pragmatic leadership after Mao stepped back.",
-          "examiner_tip": "Connect each cause directly to why Liu and Deng introduced reforms between 1962 and 1965.",
-          "scaffolding": [
-            "Paragraph 1 — Restoration of Private Farming: Great Famine collapse, peasant apathy in giant communes & Deng’s cat proverb.",
-            "Paragraph 2 — Industrial & Financial Pressures: 1960 Soviet adviser pull-out, 25,000 failing workshops & idle urban workers.",
-            "Paragraph 3 — Beyond Stimuli (Mao’s Retreat & 1962 Conference): Liu’s 70% man-made verdict & Mao stepping to the Second Line."
-          ],
-          "model_tiers": {
-            "tier_4m": {
-              "title": "4–5/12 Simple Summary",
-              "score": "5 / 12 Marks",
-              "level": "Level 2 (Description)",
-              "text": "<p>Liu Shaoqi and Deng Xiaoping introduced economic reforms in 1962–65 because the Great Leap Forward caused mass starvation and angry peasants refused to work in huge communes. Also, Soviet specialists withdrew from China in 1960 leaving city factories without coal or materials. Finally, Mao stepped back in 1962 so pragmatists could restore private plots and engineers.</p>",
-              "verdict": "Level 2 (5/12) — Accurate outline without developed causal explanation or supporting detail."
+          {
+            "id": "mc_l8_exam_q2",
+            "tariff": "12 marks · 18 mins (Edexcel Paper 3 Q2)",
+            "type": "edexcel_12m_explain",
+            "question_type": "Edexcel Paper 3 Q2 Explain Why (12m)",
+            "marks": 12,
+            "spag_marks": 0,
+            "time_minutes": 18,
+            "paperCode": "Edexcel Paper 3 (1HI0/32)",
+            "inWorkbook": true,
+            "workbook_badge": "Workbook Task B · Q2 Explain Why (12m)",
+            "question": "Explain why Liu Shaoqi and Deng Xiaoping introduced economic reforms between 1962 and 1965.",
+            "stimulus": [
+              "The restoration of private farming",
+              "Industrial and financial pressures"
+            ],
+            "prompt": "Write 3 PEEL paragraphs covering famine/private farming causes, industrial/financial collapse after 1960, and pragmatic leadership after Mao stepped back.",
+            "examiner_tip": "Connect each cause directly to why Liu and Deng introduced reforms between 1962 and 1965.",
+            "scaffolding": [
+              "Paragraph 1 — Restoration of Private Farming: Great Famine collapse, peasant apathy in giant communes & Deng’s cat proverb.",
+              "Paragraph 2 — Industrial & Financial Pressures: 1960 Soviet adviser pull-out, 25,000 failing workshops & idle urban workers.",
+              "Paragraph 3 — Beyond Stimuli (Mao’s Retreat & 1962 Conference): Liu’s 70% man-made verdict & Mao stepping to the Second Line."
+            ],
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4–5/12 Simple Summary",
+                "score": "5 / 12 Marks",
+                "level": "Level 2 (Description)",
+                "text": "<p>Liu Shaoqi and Deng Xiaoping introduced economic reforms in 1962–65 because the Great Leap Forward caused mass starvation and angry peasants refused to work in huge communes. Also, Soviet specialists withdrew from China in 1960 leaving city factories without coal or materials. Finally, Mao stepped back in 1962 so pragmatists could restore private plots and engineers.</p>",
+                "verdict": "Level 2 (5/12) — Accurate outline without developed causal explanation or supporting detail."
+              },
+              "tier_8m": {
+                "title": "8/12 Strong Detail, Thin Bookends",
+                "score": "8 / 12 Marks",
+                "level": "Level 3 (Developed Explanation)",
+                "text": "<p>First, the desperate crisis in farming demanded the immediate restoration of private farming across China’s villages. Giant People’s Communes had ruined work-point incentives and helped cause thirty to forty-five million famine deaths, sparking scattered provincial riots and widespread passive resistance. Shutting down communal canteens, shrinking communes to a third of 1958 size into thirty-household production teams, and reopening household vegetable plots and village markets quickly restored food output.</p><p>Second, severe industrial and financial disruption forced urgent factory reform across cities. After Khrushchev pulled 1,400 Soviet specialists in 1960 and backyard pig iron failed, city factories sat idle without fuel or cotton while millions went short. Liu Shaoqi, Deng Xiaoping, and Chen Yun closed 25,000 unprofitable plants, sent twenty million migrants back to villages, and restored trained engineers and piece-rate bonuses.</p><p>Third, Mao stepping back to the Second Line after the January 1962 Seven Thousand Cadres Conference created essential political room. Once Liu blamed \"seventy per cent man-made errors,\" Deng used pragmatic policies alongside wheat imports and Daqing oilfields.</p>",
+                "verdict": "Level 3 (8/12) — Solid 3-aspect explanation; explicit causal bookend wrap-ups lift to Level 4."
+              },
+              "tier_12m": {
+                "title": "12/12 Full Analytical PEEL",
+                "score": "12 / 12 Marks",
+                "level": "Level 4 (Sustained Causal Analysis)",
+                "text": "<p>One major reason Liu Shaoqi and Deng Xiaoping introduced economic reforms in 1962–65 was the catastrophic collapse of agriculture and urgent need for the restoration of private farming. Great Leap People’s Communes had killed thirty to forty-five million people and left surviving villagers refusing to labour for worthless work-points, triggering rural riots that threatened CCP survival. Concluding that personal rewards were essential to feed starving citizens, Deng closed communal canteens, shrank communes into thirty-family production teams, and restored private plots, pigs, and rural markets—with Anhui even contracting plots to households. Therefore, rural collapse caused economic reform because only family incentives could rapidly end starvation.</p><p>A second decisive driver was acute industrial and financial pressure following backyard steel failure and the 1960 Sino-Soviet split. When Khrushchev withdrew 1,400 Soviet specialists and blueprints, city factories stood idle without coal, timber, or raw cotton while urban food rations plunged. Liu, Deng, and planner Chen Yun therefore shut 25,000 loss-making workshops, returned twenty million urban migrants to villages, and restored trained engineers, strict accounting, and piece-rate bonuses alongside developing China’s self-sufficient Daqing Oilfield. Thus, industrial disruption forced pragmatic reform to restore real production.</p><p>Finally, decisive political space opened after the January 1962 Seven Thousand Cadres Conference. With Liu publicly blaming seventy per cent man-made errors, humiliated Mao stepped back to the Second Line, allowing Liu and Deng to replace ideological slogans with emergency wheat imports and tested practical competence. Consequently, Mao’s temporary retreat enabled Liu and Deng to enact sweeping economic reform until 1965.</p>",
+                "verdict": "Level 4 (12/12) — Developed 3-aspect causal explanation with exact evidence and clear wrap-ups."
+              }
             },
-            "tier_8m": {
-              "title": "8/12 Strong Detail, Thin Bookends",
-              "score": "8 / 12 Marks",
-              "level": "Level 3 (Developed Explanation)",
-              "text": "<p>First, the desperate crisis in farming demanded the immediate restoration of private farming across China’s villages. Giant People’s Communes had ruined work-point incentives and helped cause thirty to forty-five million famine deaths, sparking scattered provincial riots and widespread passive resistance. Shutting down communal canteens, shrinking communes to a third of 1958 size into thirty-household production teams, and reopening household vegetable plots and village markets quickly restored food output.</p><p>Second, severe industrial and financial disruption forced urgent factory reform across cities. After Khrushchev pulled 1,400 Soviet specialists in 1960 and backyard pig iron failed, city factories sat idle without fuel or cotton while millions went short. Liu Shaoqi, Deng Xiaoping, and Chen Yun closed 25,000 unprofitable plants, sent twenty million migrants back to villages, and restored trained engineers and piece-rate bonuses.</p><p>Third, Mao stepping back to the Second Line after the January 1962 Seven Thousand Cadres Conference created essential political room. Once Liu blamed \"seventy per cent man-made errors,\" Deng used pragmatic policies alongside wheat imports and Daqing oilfields.</p>",
-              "verdict": "Level 3 (8/12) — Solid 3-aspect explanation; explicit causal bookend wrap-ups lift to Level 4."
-            },
-            "tier_12m": {
-              "title": "12/12 Full Analytical PEEL",
-              "score": "12 / 12 Marks",
-              "level": "Level 4 (Sustained Causal Analysis)",
-              "text": "<p>One major reason Liu Shaoqi and Deng Xiaoping introduced economic reforms in 1962–65 was the catastrophic collapse of agriculture and urgent need for the restoration of private farming. Great Leap People’s Communes had killed thirty to forty-five million people and left surviving villagers refusing to labour for worthless work-points, triggering rural riots that threatened CCP survival. Concluding that personal rewards were essential to feed starving citizens, Deng closed communal canteens, shrank communes into thirty-family production teams, and restored private plots, pigs, and rural markets—with Anhui even contracting plots to households. Therefore, rural collapse caused economic reform because only family incentives could rapidly end starvation.</p><p>A second decisive driver was acute industrial and financial pressure following backyard steel failure and the 1960 Sino-Soviet split. When Khrushchev withdrew 1,400 Soviet specialists and blueprints, city factories stood idle without coal, timber, or raw cotton while urban food rations plunged. Liu, Deng, and planner Chen Yun therefore shut 25,000 loss-making workshops, returned twenty million urban migrants to villages, and restored trained engineers, strict accounting, and piece-rate bonuses alongside developing China’s self-sufficient Daqing Oilfield. Thus, industrial disruption forced pragmatic reform to restore real production.</p><p>Finally, decisive political space opened after the January 1962 Seven Thousand Cadres Conference. With Liu publicly blaming seventy per cent man-made errors, humiliated Mao stepped back to the Second Line, allowing Liu and Deng to replace ideological slogans with emergency wheat imports and tested practical competence. Consequently, Mao’s temporary retreat enabled Liu and Deng to enact sweeping economic reform until 1965.</p>",
-              "verdict": "Level 4 (12/12) — Developed 3-aspect causal explanation with exact evidence and clear wrap-ups."
-            }
+            "model": "<p>One major reason Liu Shaoqi and Deng Xiaoping introduced economic reforms in 1962–65 was the catastrophic collapse of agriculture and urgent need for the restoration of private farming. Great Leap People’s Communes had killed thirty to forty-five million people and left surviving villagers refusing to labour for worthless work-points, triggering rural riots that threatened CCP survival. Concluding that personal rewards were essential to feed starving citizens, Deng closed communal canteens, shrank communes into thirty-family production teams, and restored private plots, pigs, and rural markets—with Anhui even contracting plots to households. Therefore, rural collapse caused economic reform because only family incentives could rapidly end starvation.</p><p>A second decisive driver was acute industrial and financial pressure following backyard steel failure and the 1960 Sino-Soviet split. When Khrushchev withdrew 1,400 Soviet specialists and blueprints, city factories stood idle without coal, timber, or raw cotton while urban food rations plunged. Liu, Deng, and planner Chen Yun therefore shut 25,000 loss-making workshops, returned twenty million urban migrants to villages, and restored trained engineers, strict accounting, and piece-rate bonuses alongside developing China’s self-sufficient Daqing Oilfield. Thus, industrial disruption forced pragmatic reform to restore real production.</p><p>Finally, decisive political space opened after the January 1962 Seven Thousand Cadres Conference. With Liu publicly blaming seventy per cent man-made errors, humiliated Mao stepped back to the Second Line, allowing Liu and Deng to replace ideological slogans with emergency wheat imports and tested practical competence. Consequently, Mao’s temporary retreat enabled Liu and Deng to enact sweeping economic reform until 1965.</p>"
           },
-          "model": "<p>One major reason Liu Shaoqi and Deng Xiaoping introduced economic reforms in 1962–65 was the catastrophic collapse of agriculture and urgent need for the restoration of private farming. Great Leap People’s Communes had killed thirty to forty-five million people and left surviving villagers refusing to labour for worthless work-points, triggering rural riots that threatened CCP survival. Concluding that personal rewards were essential to feed starving citizens, Deng closed communal canteens, shrank communes into thirty-family production teams, and restored private plots, pigs, and rural markets—with Anhui even contracting plots to households. Therefore, rural collapse caused economic reform because only family incentives could rapidly end starvation.</p><p>A second decisive driver was acute industrial and financial pressure following backyard steel failure and the 1960 Sino-Soviet split. When Khrushchev withdrew 1,400 Soviet specialists and blueprints, city factories stood idle without coal, timber, or raw cotton while urban food rations plunged. Liu, Deng, and planner Chen Yun therefore shut 25,000 loss-making workshops, returned twenty million urban migrants to villages, and restored trained engineers, strict accounting, and piece-rate bonuses alongside developing China’s self-sufficient Daqing Oilfield. Thus, industrial disruption forced pragmatic reform to restore real production.</p><p>Finally, decisive political space opened after the January 1962 Seven Thousand Cadres Conference. With Liu publicly blaming seventy per cent man-made errors, humiliated Mao stepped back to the Second Line, allowing Liu and Deng to replace ideological slogans with emergency wheat imports and tested practical competence. Consequently, Mao’s temporary retreat enabled Liu and Deng to enact sweeping economic reform until 1965.</p>"
-        },
-        {
-          "id": "maos_china_lesson_8_q3a",
-          "tariff": "8 Marks • 15 Mins",
-          "qCode": "3(a)",
-          "type": "edexcel_utility_8",
-          "question_type": "8-Mark Source Utility",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 15,
-          "paperCode": "1HI0/32",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Workbook • KT2 Section B Capstone (pp. 16–17)",
-          "workbook_source": "capstone",
-          "question": "Study Sources B and C. How useful are Sources B and C for an enquiry into the reasons for the failure of the Great Leap Forward, 1958–62? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
-          "sources": [
-            {
-              "id": "mc_kt2_wb_source_b",
-              "letter": "B",
-              "type": "visual",
-              "image": "/images/maos_china/l07_b2_soil_blast_furnaces_1958.jpg",
-              "title": "Source B: A photograph of rural backyard clay blast furnaces during the Great Leap Forward (1958)",
-              "caption": "Peasants and commune workers gather around hand-built clay blast furnaces constructed to meet Beijing’s 1958 steel quotas.",
-              "content": "Villagers pack around hand-built mud and brick chimneys fed with scrap iron pots, door hinges, and local timber. Ordered by Beijing to produce 10.7 million tonnes of steel in 1958, rural communes pulled millions of fit farmers away from autumn fields to smelt brittle lumps of useless pig iron.",
-              "citation": "From a contemporary 1958 photograph showing peasants and commune workers tending rough clay backyard furnaces built during the Great Leap Forward.",
-              "provenance": "From a contemporary 1958 photograph showing peasants and commune workers tending rough clay backyard furnaces built during the Great Leap Forward."
+          {
+            "id": "maos_china_lesson_8_q3a",
+            "tariff": "8 Marks • 15 Mins",
+            "qCode": "3(a)",
+            "type": "edexcel_utility_8",
+            "question_type": "8-Mark Source Utility",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 15,
+            "paperCode": "1HI0/32",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT2 Section B Capstone (pp. 16–17)",
+            "workbook_source": "capstone",
+            "question": "Study Sources B and C. How useful are Sources B and C for an enquiry into the reasons for the failure of the Great Leap Forward, 1958–62? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
+            "sources": [
+              {
+                "id": "mc_kt2_wb_source_b",
+                "letter": "B",
+                "type": "visual",
+                "image": "/images/maos_china/l07_b2_soil_blast_furnaces_1958.jpg",
+                "title": "Source B: A photograph of rural backyard clay blast furnaces during the Great Leap Forward (1958)",
+                "caption": "Peasants and commune workers gather around hand-built clay blast furnaces constructed to meet Beijing’s 1958 steel quotas.",
+                "content": "Villagers pack around hand-built mud and brick chimneys fed with scrap iron pots, door hinges, and local timber. Ordered by Beijing to produce 10.7 million tonnes of steel in 1958, rural communes pulled millions of fit farmers away from autumn fields to smelt brittle lumps of useless pig iron.",
+                "citation": "From a contemporary 1958 photograph showing peasants and commune workers tending rough clay backyard furnaces built during the Great Leap Forward.",
+                "provenance": "From a contemporary 1958 photograph showing peasants and commune workers tending rough clay backyard furnaces built during the Great Leap Forward."
+              },
+              {
+                "id": "mc_kt2_wb_source_c",
+                "letter": "C",
+                "type": "written",
+                "title": "Source C: From Marshal Peng Dehuai’s private Letter of Opinion to Mao Zedong at the Lushan Conference (July 1959)",
+                "content": "“In rushing to achieve great leaps, cadres have exaggerated harvest yields wildly and wasted huge labour on primitive backyard furnaces. Peasants in my home province are eating wild grass while official newspapers boast of bumper crops. We must confront these leftist mistakes honestly before our party loses touch with the masses.”",
+                "citation": "From a confidential letter written by Defence Minister Marshal Peng Dehuai to Chairman Mao at the CCP leadership meeting at Lushan, Jiangxi province, in July 1959 after inspecting rural communes.",
+                "provenance": "From a confidential letter written by Defence Minister Marshal Peng Dehuai to Chairman Mao at the CCP leadership meeting at Lushan, Jiangxi province, in July 1959 after inspecting rural communes."
+              }
+            ],
+            "supporting_sources": [
+              {
+                "id": "mc_kt2_wb_source_b",
+                "letter": "B",
+                "type": "visual",
+                "image": "/images/maos_china/l07_b2_soil_blast_furnaces_1958.jpg",
+                "title": "Source B: A photograph of rural backyard clay blast furnaces during the Great Leap Forward (1958)",
+                "caption": "Peasants and commune workers gather around hand-built clay blast furnaces constructed to meet Beijing’s 1958 steel quotas.",
+                "content": "Villagers pack around hand-built mud and brick chimneys fed with scrap iron pots, door hinges, and local timber. Ordered by Beijing to produce 10.7 million tonnes of steel in 1958, rural communes pulled millions of fit farmers away from autumn fields to smelt brittle lumps of useless pig iron.",
+                "citation": "From a contemporary 1958 photograph showing peasants and commune workers tending rough clay backyard furnaces built during the Great Leap Forward.",
+                "provenance": "From a contemporary 1958 photograph showing peasants and commune workers tending rough clay backyard furnaces built during the Great Leap Forward."
+              },
+              {
+                "id": "mc_kt2_wb_source_c",
+                "letter": "C",
+                "type": "written",
+                "title": "Source C: From Marshal Peng Dehuai’s private Letter of Opinion to Mao Zedong at the Lushan Conference (July 1959)",
+                "content": "“In rushing to achieve great leaps, cadres have exaggerated harvest yields wildly and wasted huge labour on primitive backyard furnaces. Peasants in my home province are eating wild grass while official newspapers boast of bumper crops. We must confront these leftist mistakes honestly before our party loses touch with the masses.”",
+                "citation": "From a confidential letter written by Defence Minister Marshal Peng Dehuai to Chairman Mao at the CCP leadership meeting at Lushan, Jiangxi province, in July 1959 after inspecting rural communes.",
+                "provenance": "From a confidential letter written by Defence Minister Marshal Peng Dehuai to Chairman Mao at the CCP leadership meeting at Lushan, Jiangxi province, in July 1959 after inspecting rural communes."
+              }
+            ],
+            "examiner_tip": "Assess both Source B and Source C in separate paragraphs, weaving together specific details, Nature/Origin/Purpose, and your knowledge of communes, backyard furnaces, and Lushan 1959.",
+            "scaffolding": {
+              "vocab_bank": [
+                "backyard furnaces",
+                "pig iron",
+                "People’s Communes",
+                "Peng Dehuai",
+                "Lushan Conference",
+                "Lysenkoism",
+                "Great Famine",
+                "Sino-Soviet split"
+              ],
+              "sentence_starters": [
+                "Source B is very useful for understanding why the Great Leap Forward failed because...",
+                "Its nature as an official 1958 campaign photograph limits Source B because...",
+                "Source C is exceptionally valuable because Peng Dehuai wrote privately to Mao in July 1959..."
+              ],
+              "connectives_bank": [
+                "Therefore",
+                "Consequently",
+                "However",
+                "On the other hand",
+                "By contrast",
+                "This meant",
+                "Overall"
+              ],
+              "steps": [
+                "Paragraph 1: Evaluate Source B—what it shows about the enquiry, specific provenance (NOP) impact, and own knowledge.",
+                "Paragraph 2: Evaluate Source C—quote specific claims, weigh NOP reliability/limits, and add own knowledge.",
+                "Stop after Source C: do NOT compare which source is more useful."
+              ]
             },
-            {
-              "id": "mc_kt2_wb_source_c",
-              "letter": "C",
-              "type": "written",
-              "title": "Source C: From Marshal Peng Dehuai’s private Letter of Opinion to Mao Zedong at the Lushan Conference (July 1959)",
-              "content": "“In rushing to achieve great leaps, cadres have exaggerated harvest yields wildly and wasted huge labour on primitive backyard furnaces. Peasants in my home province are eating wild grass while official newspapers boast of bumper crops. We must confront these leftist mistakes honestly before our party loses touch with the masses.”",
-              "citation": "From a confidential letter written by Defence Minister Marshal Peng Dehuai to Chairman Mao at the CCP leadership meeting at Lushan, Jiangxi province, in July 1959 after inspecting rural communes.",
-              "provenance": "From a confidential letter written by Defence Minister Marshal Peng Dehuai to Chairman Mao at the CCP leadership meeting at Lushan, Jiangxi province, in July 1959 after inspecting rural communes."
-            }
-          ],
-          "supporting_sources": [
-            {
-              "id": "mc_kt2_wb_source_b",
-              "letter": "B",
-              "type": "visual",
-              "image": "/images/maos_china/l07_b2_soil_blast_furnaces_1958.jpg",
-              "title": "Source B: A photograph of rural backyard clay blast furnaces during the Great Leap Forward (1958)",
-              "caption": "Peasants and commune workers gather around hand-built clay blast furnaces constructed to meet Beijing’s 1958 steel quotas.",
-              "content": "Villagers pack around hand-built mud and brick chimneys fed with scrap iron pots, door hinges, and local timber. Ordered by Beijing to produce 10.7 million tonnes of steel in 1958, rural communes pulled millions of fit farmers away from autumn fields to smelt brittle lumps of useless pig iron.",
-              "citation": "From a contemporary 1958 photograph showing peasants and commune workers tending rough clay backyard furnaces built during the Great Leap Forward.",
-              "provenance": "From a contemporary 1958 photograph showing peasants and commune workers tending rough clay backyard furnaces built during the Great Leap Forward."
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Surface Extraction",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Content / Description)",
+                "text": "<p>Source B is useful because it shows large crowds of Chinese peasants working around simple mud backyard blast furnaces in 1958 rather than harvesting crops.</p><p>Source C is useful because Marshal Peng Dehuai wrote honestly to Mao about false harvest figures and peasants starving on wild grass.</p>",
+                "verdict": "Level 1 (2/8) — Extracts simple points from both sources without contextual knowledge or developed provenance evaluation."
+              },
+              "tier_5m": {
+                "title": "5/8 Sound Source & Context",
+                "score": "5 / 8 Marks",
+                "level": "Level 2 (Developed Content + Context)",
+                "text": "<p>Source B is useful because this 1958 photograph reveals the primitive clay blast furnaces built across rural communes to double steel production within a year. Context confirms that pulling fit farmers away from autumn harvests to smelt cooking pots produced useless pig iron while grain rotted in fields. As a staged state campaign shot, however, it conceals villagers’ exhaustion and hunger.</p><p>Source C is exceptionally useful because Defence Minister Peng Dehuai wrote privately to Mao at Lushan in July 1959 warning that cadres fabricated harvest yields while peasants ate wild grass. Own knowledge confirms Mao purged Peng rather than fixing these policies, letting false quotas and Lysenkoist farming mistakes deepen the terrible Great Famine across rural China.</p>",
+                "verdict": "Level 2 (5/8) — Integrates content and contextual knowledge; sharpening specific NOP impact on both sources lifts to Level 3."
+              },
+              "tier_8m": {
+                "title": "8/8 Full Source Utility ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 3 (Top Band Source Analysis)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>Source B is very useful because it reveals the physical waste and inefficiency of the 1958 backyard steel campaign across rural China. Visually, crowds packed around rough mud-and-brick chimneys fed with scrap iron confirm why industry and farming failed together: communes forced fit farmers away from ripe autumn harvests to smelt household cooking pots and farm tools into brittle, unusable pig iron. As a contemporary 1958 photograph, it provides direct physical evidence of mass campaign methods, though official publicity photography naturally aimed to showcase mass enthusiasm while concealing angry peasants forced to chop down fruit trees and melt family tools for fuel.</p><p>Source C is exceptionally useful because Peng Dehuai’s July 1959 letter was a private insider warning from Mao’s own Defence Minister at the Lushan Conference. Peng exposes the human and political causes of failure: cadres wildly exaggerated grain figures, wasted labour on backyard furnaces, and watched peasants eat wild grass while official newspapers boasted of bumper crops. Because the letter was confidential rather than public propaganda, its testimony carries strong credibility after Peng personally inspected home-province communes in Hunan. Context confirms that Mao’s angry purge of Peng at Lushan silenced honest criticism across the CCP, allowing communes, Lysenkoist mistakes, and excessive state grain seizures to trigger mass famine.</p>",
+                "verdict": "Level 3 (8/8) — Balanced 2-paragraph analysis integrating source details, specific NOP evaluation, and precise contextual knowledge."
+              }
             },
-            {
-              "id": "mc_kt2_wb_source_c",
-              "letter": "C",
-              "type": "written",
-              "title": "Source C: From Marshal Peng Dehuai’s private Letter of Opinion to Mao Zedong at the Lushan Conference (July 1959)",
-              "content": "“In rushing to achieve great leaps, cadres have exaggerated harvest yields wildly and wasted huge labour on primitive backyard furnaces. Peasants in my home province are eating wild grass while official newspapers boast of bumper crops. We must confront these leftist mistakes honestly before our party loses touch with the masses.”",
-              "citation": "From a confidential letter written by Defence Minister Marshal Peng Dehuai to Chairman Mao at the CCP leadership meeting at Lushan, Jiangxi province, in July 1959 after inspecting rural communes.",
-              "provenance": "From a confidential letter written by Defence Minister Marshal Peng Dehuai to Chairman Mao at the CCP leadership meeting at Lushan, Jiangxi province, in July 1959 after inspecting rural communes."
-            }
-          ],
-          "examiner_tip": "Assess both Source B and Source C in separate paragraphs, weaving together specific details, Nature/Origin/Purpose, and your knowledge of communes, backyard furnaces, and Lushan 1959.",
-          "scaffolding": {
-            "vocab_bank": [
-              "backyard furnaces",
-              "pig iron",
-              "People’s Communes",
-              "Peng Dehuai",
-              "Lushan Conference",
-              "Lysenkoism",
-              "Great Famine",
-              "Sino-Soviet split"
-            ],
-            "sentence_starters": [
-              "Source B is very useful for understanding why the Great Leap Forward failed because...",
-              "Its nature as an official 1958 campaign photograph limits Source B because...",
-              "Source C is exceptionally valuable because Peng Dehuai wrote privately to Mao in July 1959..."
-            ],
-            "connectives_bank": [
-              "Therefore",
-              "Consequently",
-              "However",
-              "On the other hand",
-              "By contrast",
-              "This meant",
-              "Overall"
-            ],
-            "steps": [
-              "Paragraph 1: Evaluate Source B—what it shows about the enquiry, specific provenance (NOP) impact, and own knowledge.",
-              "Paragraph 2: Evaluate Source C—quote specific claims, weigh NOP reliability/limits, and add own knowledge.",
-              "Stop after Source C: do NOT compare which source is more useful."
-            ]
+            "model": "<p>Source B is very useful because it reveals the physical waste and inefficiency of the 1958 backyard steel campaign across rural China. Visually, crowds packed around rough mud-and-brick chimneys fed with scrap iron confirm why industry and farming failed together: communes forced fit farmers away from ripe autumn harvests to smelt household cooking pots and farm tools into brittle, unusable pig iron. As a contemporary 1958 photograph, it provides direct physical evidence of mass campaign methods, though official publicity photography naturally aimed to showcase mass enthusiasm while concealing angry peasants forced to chop down fruit trees and melt family tools for fuel.</p><p>Source C is exceptionally useful because Peng Dehuai’s July 1959 letter was a private insider warning from Mao’s own Defence Minister at the Lushan Conference. Peng exposes the human and political causes of failure: cadres wildly exaggerated grain figures, wasted labour on backyard furnaces, and watched peasants eat wild grass while official newspapers boasted of bumper crops. Because the letter was confidential rather than public propaganda, its testimony carries strong credibility after Peng personally inspected home-province communes in Hunan. Context confirms that Mao’s angry purge of Peng at Lushan silenced honest criticism across the CCP, allowing communes, Lysenkoist mistakes, and excessive state grain seizures to trigger mass famine.</p>"
           },
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Surface Extraction",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Simple Content / Description)",
-              "text": "<p>Source B is useful because it shows large crowds of Chinese peasants working around simple mud backyard blast furnaces in 1958 rather than harvesting crops.</p><p>Source C is useful because Marshal Peng Dehuai wrote honestly to Mao about false harvest figures and peasants starving on wild grass.</p>",
-              "verdict": "Level 1 (2/8) — Extracts simple points from both sources without contextual knowledge or developed provenance evaluation."
+          {
+            "id": "maos_china_lesson_8_q3b",
+            "tariff": "4 Marks • 5 Mins",
+            "qCode": "3(b)",
+            "type": "edexcel_interp_diff_4",
+            "question_type": "4-Mark Interpretation Difference",
+            "marks": 4,
+            "spag_marks": 0,
+            "time_minutes": 5,
+            "paperCode": "1HI0/32",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT2 Section B Capstone (p. 17)",
+            "workbook_source": "capstone",
+            "question": "Study Interpretations 1 and 2. They give different views about the reasons for the failure of the Great Leap Forward, 1958–62. What is the main difference between these views? Explain your answer, using details from both interpretations. [4 marks]",
+            "interpretations": [
+              {
+                "interpNum": "1",
+                "title": "Interpretation 1: From an account by historian Frank Dikötter, Mao’s Great Famine (2010)",
+                "author": "From an account by historian Frank Dikötter, Mao’s Great Famine (2010)",
+                "content": "“The Great Leap Forward failed because Mao’s personal political arrogance silenced every practical check. Setting impossible quotas for steel and grain, Mao pushed communes and Lysenkoist pseudoscience into villages, then punished Peng Dehuai at the 1959 Lushan Conference for telling the truth. Terrified local officials fabricated record harvests and handed over seed grain to Moscow and the cities while peasants starved.”"
+              },
+              {
+                "interpNum": "2",
+                "title": "Interpretation 2: From an account by historian Maurice Meisner, Mao’s China and After (1999)",
+                "author": "From an account by historian Maurice Meisner, Mao’s China and After (1999)",
+                "content": "“Although flawed in planning, the Great Leap Forward collapsed under the combined weight of natural disasters, poor technical administration, and the sudden 1960 Sino-Soviet split. Abolishing private plots and running giant communes without trained accountants dislocated rural work incentives just as severe droughts and floods struck northern and central China, and Nikita Khrushchev withdrew 1,400 Soviet technicians.”"
+              }
+            ],
+            "examiner_tip": "Identify the exact contrast—whether Mao’s political arrogance and intimidation or practical administration, weather, and Soviet withdrawal caused collapse—and quote both interpretations.",
+            "scaffolding": {
+              "vocab_bank": [
+                "backyard furnaces",
+                "pig iron",
+                "People’s Communes",
+                "Peng Dehuai",
+                "Lushan Conference",
+                "Lysenkoism"
+              ],
+              "sentence_starters": [
+                "The main difference between the interpretations is...",
+                "Interpretation 1 argues that...",
+                "Conversely, Interpretation 2 contends that..."
+              ],
+              "connectives_bank": [
+                "Whereas",
+                "Conversely",
+                "By contrast",
+                "Unlike"
+              ],
+              "steps": [
+                "Define the overarching conceptual clash between Interpretation 1 and Interpretation 2 in sentence 1.",
+                "Support with a brief direct quote or detail from Interpretation 1, then a contrasting quote from Interpretation 2."
+              ]
             },
-            "tier_5m": {
-              "title": "5/8 Sound Source & Context",
-              "score": "5 / 8 Marks",
-              "level": "Level 2 (Developed Content + Context)",
-              "text": "<p>Source B is useful because this 1958 photograph reveals the primitive clay blast furnaces built across rural communes to double steel production within a year. Context confirms that pulling fit farmers away from autumn harvests to smelt cooking pots produced useless pig iron while grain rotted in fields. As a staged state campaign shot, however, it conceals villagers’ exhaustion and hunger.</p><p>Source C is exceptionally useful because Defence Minister Peng Dehuai wrote privately to Mao at Lushan in July 1959 warning that cadres fabricated harvest yields while peasants ate wild grass. Own knowledge confirms Mao purged Peng rather than fixing these policies, letting false quotas and Lysenkoist farming mistakes deepen the terrible Great Famine across rural China.</p>",
-              "verdict": "Level 2 (5/8) — Integrates content and contextual knowledge; sharpening specific NOP impact on both sources lifts to Level 3."
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Vague Assertion",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Simple Generalisation)",
+                "text": "<p>Interpretation 1 blames Mao Zedong and terrified officials, whereas Interpretation 2 blames bad planning, weather, and the Soviet Union.</p>",
+                "verdict": "Level 1 (1/4) — Generalised contrast without supporting textual quotes or precise focus."
+              },
+              "tier_2m": {
+                "title": "2/4 Surface Contrast",
+                "score": "2 / 4 Marks",
+                "level": "Level 1–2 (Partial Identification)",
+                "text": "<p>Interpretation 1 argues the Great Leap Forward failed because Mao’s personal arrogance and purge of Peng Dehuai terrified officials into faking harvests, while Interpretation 2 stresses severe floods, untrained commune administration, and the 1960 Sino-Soviet split.</p>",
+                "verdict": "Level 1–2 (2/4) — Summarises both extracts accurately but omits brief supporting quotations."
+              },
+              "tier_4m": {
+                "title": "4/4 Clear Conceptual Difference ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 (Full Marks)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>The main difference between the interpretations is whether political intimidation created by Mao or practical, environmental, and international pressures doomed the Great Leap Forward. Interpretation 1 blames Mao’s “personal political arrogance” and his harsh punishment of Peng Dehuai at Lushan for terrifying local officials into fabricating harvest figures. By contrast, Interpretation 2 attributes collapse to “natural disasters, poor technical administration, and the sudden 1960 Sino-Soviet split” disrupting commune work and withdrawing Soviet technicians.</p>",
+                "verdict": "Level 2 (4/4) — Clearly identifies the core difference of historical view backed by precise quotes from both interpretations."
+              }
             },
-            "tier_8m": {
-              "title": "8/8 Full Source Utility ★",
-              "score": "8 / 8 Marks",
-              "level": "Level 3 (Top Band Source Analysis)",
-              "badge": "Edexcel Benchmark",
-              "text": "<p>Source B is very useful because it reveals the physical waste and inefficiency of the 1958 backyard steel campaign across rural China. Visually, crowds packed around rough mud-and-brick chimneys fed with scrap iron confirm why industry and farming failed together: communes forced fit farmers away from ripe autumn harvests to smelt household cooking pots and farm tools into brittle, unusable pig iron. As a contemporary 1958 photograph, it provides direct physical evidence of mass campaign methods, though official publicity photography naturally aimed to showcase mass enthusiasm while concealing angry peasants forced to chop down fruit trees and melt family tools for fuel.</p><p>Source C is exceptionally useful because Peng Dehuai’s July 1959 letter was a private insider warning from Mao’s own Defence Minister at the Lushan Conference. Peng exposes the human and political causes of failure: cadres wildly exaggerated grain figures, wasted labour on backyard furnaces, and watched peasants eat wild grass while official newspapers boasted of bumper crops. Because the letter was confidential rather than public propaganda, its testimony carries strong credibility after Peng personally inspected home-province communes in Hunan. Context confirms that Mao’s angry purge of Peng at Lushan silenced honest criticism across the CCP, allowing communes, Lysenkoist mistakes, and excessive state grain seizures to trigger mass famine.</p>",
-              "verdict": "Level 3 (8/8) — Balanced 2-paragraph analysis integrating source details, specific NOP evaluation, and precise contextual knowledge."
-            }
+            "model": "<p>The main difference between the interpretations is whether political intimidation created by Mao or practical, environmental, and international pressures doomed the Great Leap Forward. Interpretation 1 blames Mao’s “personal political arrogance” and his harsh punishment of Peng Dehuai at Lushan for terrifying local officials into fabricating harvest figures. By contrast, Interpretation 2 attributes collapse to “natural disasters, poor technical administration, and the sudden 1960 Sino-Soviet split” disrupting commune work and withdrawing Soviet technicians.</p>"
           },
-          "model": "<p>Source B is very useful because it reveals the physical waste and inefficiency of the 1958 backyard steel campaign across rural China. Visually, crowds packed around rough mud-and-brick chimneys fed with scrap iron confirm why industry and farming failed together: communes forced fit farmers away from ripe autumn harvests to smelt household cooking pots and farm tools into brittle, unusable pig iron. As a contemporary 1958 photograph, it provides direct physical evidence of mass campaign methods, though official publicity photography naturally aimed to showcase mass enthusiasm while concealing angry peasants forced to chop down fruit trees and melt family tools for fuel.</p><p>Source C is exceptionally useful because Peng Dehuai’s July 1959 letter was a private insider warning from Mao’s own Defence Minister at the Lushan Conference. Peng exposes the human and political causes of failure: cadres wildly exaggerated grain figures, wasted labour on backyard furnaces, and watched peasants eat wild grass while official newspapers boasted of bumper crops. Because the letter was confidential rather than public propaganda, its testimony carries strong credibility after Peng personally inspected home-province communes in Hunan. Context confirms that Mao’s angry purge of Peng at Lushan silenced honest criticism across the CCP, allowing communes, Lysenkoist mistakes, and excessive state grain seizures to trigger mass famine.</p>"
-        },
-        {
-          "id": "maos_china_lesson_8_q3b",
-          "tariff": "4 Marks • 5 Mins",
-          "qCode": "3(b)",
-          "type": "edexcel_interp_diff_4",
-          "question_type": "4-Mark Interpretation Difference",
-          "marks": 4,
-          "spag_marks": 0,
-          "time_minutes": 5,
-          "paperCode": "1HI0/32",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Workbook • KT2 Section B Capstone (p. 17)",
-          "workbook_source": "capstone",
-          "question": "Study Interpretations 1 and 2. They give different views about the reasons for the failure of the Great Leap Forward, 1958–62. What is the main difference between these views? Explain your answer, using details from both interpretations. [4 marks]",
-          "interpretations": [
-            {
-              "interpNum": "1",
-              "title": "Interpretation 1: From an account by historian Frank Dikötter, Mao’s Great Famine (2010)",
-              "author": "From an account by historian Frank Dikötter, Mao’s Great Famine (2010)",
-              "content": "“The Great Leap Forward failed because Mao’s personal political arrogance silenced every practical check. Setting impossible quotas for steel and grain, Mao pushed communes and Lysenkoist pseudoscience into villages, then punished Peng Dehuai at the 1959 Lushan Conference for telling the truth. Terrified local officials fabricated record harvests and handed over seed grain to Moscow and the cities while peasants starved.”"
+          {
+            "id": "maos_china_lesson_8_q3c",
+            "tariff": "4 Marks • 5 Mins",
+            "qCode": "3(c)",
+            "type": "edexcel_interp_why_4",
+            "question_type": "4-Mark Why Interpretations Differ",
+            "marks": 4,
+            "spag_marks": 0,
+            "time_minutes": 5,
+            "paperCode": "1HI0/32",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT2 Section B Capstone (p. 18)",
+            "workbook_source": "capstone",
+            "question": "Suggest one reason why Interpretations 1 and 2 give different views about the reasons for the failure of the Great Leap Forward, 1958–62. You may use Sources B and C to help explain your answer. [4 marks]",
+            "interpretations": [
+              {
+                "interpNum": "1",
+                "title": "Interpretation 1: From an account by historian Frank Dikötter, Mao’s Great Famine (2010)",
+                "author": "From an account by historian Frank Dikötter, Mao’s Great Famine (2010)",
+                "content": "“The Great Leap Forward failed because Mao’s personal political arrogance silenced every practical check. Setting impossible quotas for steel and grain, Mao pushed communes and Lysenkoist pseudoscience into villages, then punished Peng Dehuai at the 1959 Lushan Conference for telling the truth. Terrified local officials fabricated record harvests and handed over seed grain to Moscow and the cities while peasants starved.”"
+              },
+              {
+                "interpNum": "2",
+                "title": "Interpretation 2: From an account by historian Maurice Meisner, Mao’s China and After (1999)",
+                "author": "From an account by historian Maurice Meisner, Mao’s China and After (1999)",
+                "content": "“Although flawed in planning, the Great Leap Forward collapsed under the combined weight of natural disasters, poor technical administration, and the sudden 1960 Sino-Soviet split. Abolishing private plots and running giant communes without trained accountants dislocated rural work incentives just as severe droughts and floods struck northern and central China, and Nikita Khrushchev withdrew 1,400 Soviet technicians.”"
+              }
+            ],
+            "sources": [
+              {
+                "id": "mc_kt2_wb_source_b",
+                "letter": "B",
+                "type": "visual",
+                "image": "/images/maos_china/l07_b2_soil_blast_furnaces_1958.jpg",
+                "title": "Source B: A photograph of rural backyard clay blast furnaces during the Great Leap Forward (1958)",
+                "caption": "Peasants and commune workers gather around hand-built clay blast furnaces constructed to meet Beijing’s 1958 steel quotas.",
+                "content": "Villagers pack around hand-built mud and brick chimneys fed with scrap iron pots, door hinges, and local timber. Ordered by Beijing to produce 10.7 million tonnes of steel in 1958, rural communes pulled millions of fit farmers away from autumn fields to smelt brittle lumps of useless pig iron.",
+                "citation": "From a contemporary 1958 photograph showing peasants and commune workers tending rough clay backyard furnaces built during the Great Leap Forward.",
+                "provenance": "From a contemporary 1958 photograph showing peasants and commune workers tending rough clay backyard furnaces built during the Great Leap Forward."
+              },
+              {
+                "id": "mc_kt2_wb_source_c",
+                "letter": "C",
+                "type": "written",
+                "title": "Source C: From Marshal Peng Dehuai’s private Letter of Opinion to Mao Zedong at the Lushan Conference (July 1959)",
+                "content": "“In rushing to achieve great leaps, cadres have exaggerated harvest yields wildly and wasted huge labour on primitive backyard furnaces. Peasants in my home province are eating wild grass while official newspapers boast of bumper crops. We must confront these leftist mistakes honestly before our party loses touch with the masses.”",
+                "citation": "From a confidential letter written by Defence Minister Marshal Peng Dehuai to Chairman Mao at the CCP leadership meeting at Lushan, Jiangxi province, in July 1959 after inspecting rural communes.",
+                "provenance": "From a confidential letter written by Defence Minister Marshal Peng Dehuai to Chairman Mao at the CCP leadership meeting at Lushan, Jiangxi province, in July 1959 after inspecting rural communes."
+              }
+            ],
+            "supporting_sources": [
+              {
+                "id": "mc_kt2_wb_source_b",
+                "letter": "B",
+                "type": "visual",
+                "image": "/images/maos_china/l07_b2_soil_blast_furnaces_1958.jpg",
+                "title": "Source B: A photograph of rural backyard clay blast furnaces during the Great Leap Forward (1958)",
+                "caption": "Peasants and commune workers gather around hand-built clay blast furnaces constructed to meet Beijing’s 1958 steel quotas.",
+                "content": "Villagers pack around hand-built mud and brick chimneys fed with scrap iron pots, door hinges, and local timber. Ordered by Beijing to produce 10.7 million tonnes of steel in 1958, rural communes pulled millions of fit farmers away from autumn fields to smelt brittle lumps of useless pig iron.",
+                "citation": "From a contemporary 1958 photograph showing peasants and commune workers tending rough clay backyard furnaces built during the Great Leap Forward.",
+                "provenance": "From a contemporary 1958 photograph showing peasants and commune workers tending rough clay backyard furnaces built during the Great Leap Forward."
+              },
+              {
+                "id": "mc_kt2_wb_source_c",
+                "letter": "C",
+                "type": "written",
+                "title": "Source C: From Marshal Peng Dehuai’s private Letter of Opinion to Mao Zedong at the Lushan Conference (July 1959)",
+                "content": "“In rushing to achieve great leaps, cadres have exaggerated harvest yields wildly and wasted huge labour on primitive backyard furnaces. Peasants in my home province are eating wild grass while official newspapers boast of bumper crops. We must confront these leftist mistakes honestly before our party loses touch with the masses.”",
+                "citation": "From a confidential letter written by Defence Minister Marshal Peng Dehuai to Chairman Mao at the CCP leadership meeting at Lushan, Jiangxi province, in July 1959 after inspecting rural communes.",
+                "provenance": "From a confidential letter written by Defence Minister Marshal Peng Dehuai to Chairman Mao at the CCP leadership meeting at Lushan, Jiangxi province, in July 1959 after inspecting rural communes."
+              }
+            ],
+            "examiner_tip": "Explain why historians reached different conclusions by linking Interpretation 1 to political complaints like Source C and Interpretation 2 to practical commune breakdowns like Source B.",
+            "scaffolding": {
+              "vocab_bank": [
+                "backyard furnaces",
+                "pig iron",
+                "People’s Communes",
+                "Peng Dehuai",
+                "Lushan Conference",
+                "Lysenkoism"
+              ],
+              "sentence_starters": [
+                "The interpretations differ because the historians gave weight to different historical evidence...",
+                "Interpretation 1 focuses on..., matching Source...",
+                "By contrast, Interpretation 2 highlights..., matching Source..."
+              ],
+              "connectives_bank": [
+                "Because",
+                "Matching",
+                "By contrast",
+                "Whereas"
+              ],
+              "steps": [
+                "Give one clear reason why views differ (e.g. different emphasis/selection of evidence).",
+                "Link specific details from Source B/C directly to the arguments inside Interpretations 1 and 2."
+              ]
             },
-            {
-              "interpNum": "2",
-              "title": "Interpretation 2: From an account by historian Maurice Meisner, Mao’s China and After (1999)",
-              "author": "From an account by historian Maurice Meisner, Mao’s China and After (1999)",
-              "content": "“Although flawed in planning, the Great Leap Forward collapsed under the combined weight of natural disasters, poor technical administration, and the sudden 1960 Sino-Soviet split. Abolishing private plots and running giant communes without trained accountants dislocated rural work incentives just as severe droughts and floods struck northern and central China, and Nikita Khrushchev withdrew 1,400 Soviet technicians.”"
-            }
-          ],
-          "examiner_tip": "Identify the exact contrast—whether Mao’s political arrogance and intimidation or practical administration, weather, and Soviet withdrawal caused collapse—and quote both interpretations.",
-          "scaffolding": {
-            "vocab_bank": [
-              "backyard furnaces",
-              "pig iron",
-              "People’s Communes",
-              "Peng Dehuai",
-              "Lushan Conference",
-              "Lysenkoism"
-            ],
-            "sentence_starters": [
-              "The main difference between the interpretations is...",
-              "Interpretation 1 argues that...",
-              "Conversely, Interpretation 2 contends that..."
-            ],
-            "connectives_bank": [
-              "Whereas",
-              "Conversely",
-              "By contrast",
-              "Unlike"
-            ],
-            "steps": [
-              "Define the overarching conceptual clash between Interpretation 1 and Interpretation 2 in sentence 1.",
-              "Support with a brief direct quote or detail from Interpretation 1, then a contrasting quote from Interpretation 2."
-            ]
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Generic Assertion",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Simple Assertion)",
+                "text": "<p>The historians give different views because they chose different evidence about leadership and practical village problems during the campaign.</p>",
+                "verdict": "Level 1 (1/4) — Asserts historians used different sources without naming specific evidence links."
+              },
+              "tier_2m": {
+                "title": "2/4 Basic Source Matching",
+                "score": "2 / 4 Marks",
+                "level": "Level 1–2 (Simple Link)",
+                "text": "<p>Interpretation 1 focuses on political complaints like Source C where Peng Dehuai warned Mao about fake yields and silence, whereas Interpretation 2 draws on practical failures like Source B showing untrained peasants struggling with backyard furnaces.</p>",
+                "verdict": "Level 1–2 (2/4) — Names which interpretation matches each source but needs sharper detail links."
+              },
+              "tier_4m": {
+                "title": "4/4 Developed Source-Link Reason ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 (Full Marks)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>The interpretations differ because each historian prioritised different evidence from the crisis. Interpretation 1 draws closely on political testimony like Source C, where Peng Dehuai warned Mao that fearful cadres lied about harvests and suppressed mistakes before the 1959 Lushan purge. Interpretation 2 instead focuses on practical and structural disruption in the countryside, matching Source B’s visual evidence of untrained communes diverting scarce farm labour into wasteful backyard furnaces alongside floods and Soviet withdrawal.</p>",
+                "verdict": "Level 2 (4/4) — Explains why the historians differ by tying specific source details directly to Interpretations 1 and 2."
+              }
+            },
+            "model": "<p>The interpretations differ because each historian prioritised different evidence from the crisis. Interpretation 1 draws closely on political testimony like Source C, where Peng Dehuai warned Mao that fearful cadres lied about harvests and suppressed mistakes before the 1959 Lushan purge. Interpretation 2 instead focuses on practical and structural disruption in the countryside, matching Source B’s visual evidence of untrained communes diverting scarce farm labour into wasteful backyard furnaces alongside floods and Soviet withdrawal.</p>"
           },
-          "model_tiers": {
-            "tier_1m": {
-              "title": "1/4 Vague Assertion",
-              "score": "1 / 4 Marks",
-              "level": "Level 1 (Simple Generalisation)",
-              "text": "<p>Interpretation 1 blames Mao Zedong and terrified officials, whereas Interpretation 2 blames bad planning, weather, and the Soviet Union.</p>",
-              "verdict": "Level 1 (1/4) — Generalised contrast without supporting textual quotes or precise focus."
-            },
-            "tier_2m": {
-              "title": "2/4 Surface Contrast",
-              "score": "2 / 4 Marks",
-              "level": "Level 1–2 (Partial Identification)",
-              "text": "<p>Interpretation 1 argues the Great Leap Forward failed because Mao’s personal arrogance and purge of Peng Dehuai terrified officials into faking harvests, while Interpretation 2 stresses severe floods, untrained commune administration, and the 1960 Sino-Soviet split.</p>",
-              "verdict": "Level 1–2 (2/4) — Summarises both extracts accurately but omits brief supporting quotations."
-            },
-            "tier_4m": {
-              "title": "4/4 Clear Conceptual Difference ★",
-              "score": "4 / 4 Marks",
-              "level": "Level 2 (Full Marks)",
-              "badge": "Edexcel Benchmark",
-              "text": "<p>The main difference between the interpretations is whether political intimidation created by Mao or practical, environmental, and international pressures doomed the Great Leap Forward. Interpretation 1 blames Mao’s “personal political arrogance” and his harsh punishment of Peng Dehuai at Lushan for terrifying local officials into fabricating harvest figures. By contrast, Interpretation 2 attributes collapse to “natural disasters, poor technical administration, and the sudden 1960 Sino-Soviet split” disrupting commune work and withdrawing Soviet technicians.</p>",
-              "verdict": "Level 2 (4/4) — Clearly identifies the core difference of historical view backed by precise quotes from both interpretations."
-            }
-          },
-          "model": "<p>The main difference between the interpretations is whether political intimidation created by Mao or practical, environmental, and international pressures doomed the Great Leap Forward. Interpretation 1 blames Mao’s “personal political arrogance” and his harsh punishment of Peng Dehuai at Lushan for terrifying local officials into fabricating harvest figures. By contrast, Interpretation 2 attributes collapse to “natural disasters, poor technical administration, and the sudden 1960 Sino-Soviet split” disrupting commune work and withdrawing Soviet technicians.</p>"
-        },
-        {
-          "id": "maos_china_lesson_8_q3c",
-          "tariff": "4 Marks • 5 Mins",
-          "qCode": "3(c)",
-          "type": "edexcel_interp_why_4",
-          "question_type": "4-Mark Why Interpretations Differ",
-          "marks": 4,
-          "spag_marks": 0,
-          "time_minutes": 5,
-          "paperCode": "1HI0/32",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Workbook • KT2 Section B Capstone (p. 18)",
-          "workbook_source": "capstone",
-          "question": "Suggest one reason why Interpretations 1 and 2 give different views about the reasons for the failure of the Great Leap Forward, 1958–62. You may use Sources B and C to help explain your answer. [4 marks]",
-          "interpretations": [
-            {
-              "interpNum": "1",
-              "title": "Interpretation 1: From an account by historian Frank Dikötter, Mao’s Great Famine (2010)",
-              "author": "From an account by historian Frank Dikötter, Mao’s Great Famine (2010)",
-              "content": "“The Great Leap Forward failed because Mao’s personal political arrogance silenced every practical check. Setting impossible quotas for steel and grain, Mao pushed communes and Lysenkoist pseudoscience into villages, then punished Peng Dehuai at the 1959 Lushan Conference for telling the truth. Terrified local officials fabricated record harvests and handed over seed grain to Moscow and the cities while peasants starved.”"
-            },
-            {
-              "interpNum": "2",
-              "title": "Interpretation 2: From an account by historian Maurice Meisner, Mao’s China and After (1999)",
-              "author": "From an account by historian Maurice Meisner, Mao’s China and After (1999)",
-              "content": "“Although flawed in planning, the Great Leap Forward collapsed under the combined weight of natural disasters, poor technical administration, and the sudden 1960 Sino-Soviet split. Abolishing private plots and running giant communes without trained accountants dislocated rural work incentives just as severe droughts and floods struck northern and central China, and Nikita Khrushchev withdrew 1,400 Soviet technicians.”"
-            }
-          ],
-          "sources": [
-            {
-              "id": "mc_kt2_wb_source_b",
-              "letter": "B",
-              "type": "visual",
-              "image": "/images/maos_china/l07_b2_soil_blast_furnaces_1958.jpg",
-              "title": "Source B: A photograph of rural backyard clay blast furnaces during the Great Leap Forward (1958)",
-              "caption": "Peasants and commune workers gather around hand-built clay blast furnaces constructed to meet Beijing’s 1958 steel quotas.",
-              "content": "Villagers pack around hand-built mud and brick chimneys fed with scrap iron pots, door hinges, and local timber. Ordered by Beijing to produce 10.7 million tonnes of steel in 1958, rural communes pulled millions of fit farmers away from autumn fields to smelt brittle lumps of useless pig iron.",
-              "citation": "From a contemporary 1958 photograph showing peasants and commune workers tending rough clay backyard furnaces built during the Great Leap Forward.",
-              "provenance": "From a contemporary 1958 photograph showing peasants and commune workers tending rough clay backyard furnaces built during the Great Leap Forward."
-            },
-            {
-              "id": "mc_kt2_wb_source_c",
-              "letter": "C",
-              "type": "written",
-              "title": "Source C: From Marshal Peng Dehuai’s private Letter of Opinion to Mao Zedong at the Lushan Conference (July 1959)",
-              "content": "“In rushing to achieve great leaps, cadres have exaggerated harvest yields wildly and wasted huge labour on primitive backyard furnaces. Peasants in my home province are eating wild grass while official newspapers boast of bumper crops. We must confront these leftist mistakes honestly before our party loses touch with the masses.”",
-              "citation": "From a confidential letter written by Defence Minister Marshal Peng Dehuai to Chairman Mao at the CCP leadership meeting at Lushan, Jiangxi province, in July 1959 after inspecting rural communes.",
-              "provenance": "From a confidential letter written by Defence Minister Marshal Peng Dehuai to Chairman Mao at the CCP leadership meeting at Lushan, Jiangxi province, in July 1959 after inspecting rural communes."
-            }
-          ],
-          "supporting_sources": [
-            {
-              "id": "mc_kt2_wb_source_b",
-              "letter": "B",
-              "type": "visual",
-              "image": "/images/maos_china/l07_b2_soil_blast_furnaces_1958.jpg",
-              "title": "Source B: A photograph of rural backyard clay blast furnaces during the Great Leap Forward (1958)",
-              "caption": "Peasants and commune workers gather around hand-built clay blast furnaces constructed to meet Beijing’s 1958 steel quotas.",
-              "content": "Villagers pack around hand-built mud and brick chimneys fed with scrap iron pots, door hinges, and local timber. Ordered by Beijing to produce 10.7 million tonnes of steel in 1958, rural communes pulled millions of fit farmers away from autumn fields to smelt brittle lumps of useless pig iron.",
-              "citation": "From a contemporary 1958 photograph showing peasants and commune workers tending rough clay backyard furnaces built during the Great Leap Forward.",
-              "provenance": "From a contemporary 1958 photograph showing peasants and commune workers tending rough clay backyard furnaces built during the Great Leap Forward."
-            },
-            {
-              "id": "mc_kt2_wb_source_c",
-              "letter": "C",
-              "type": "written",
-              "title": "Source C: From Marshal Peng Dehuai’s private Letter of Opinion to Mao Zedong at the Lushan Conference (July 1959)",
-              "content": "“In rushing to achieve great leaps, cadres have exaggerated harvest yields wildly and wasted huge labour on primitive backyard furnaces. Peasants in my home province are eating wild grass while official newspapers boast of bumper crops. We must confront these leftist mistakes honestly before our party loses touch with the masses.”",
-              "citation": "From a confidential letter written by Defence Minister Marshal Peng Dehuai to Chairman Mao at the CCP leadership meeting at Lushan, Jiangxi province, in July 1959 after inspecting rural communes.",
-              "provenance": "From a confidential letter written by Defence Minister Marshal Peng Dehuai to Chairman Mao at the CCP leadership meeting at Lushan, Jiangxi province, in July 1959 after inspecting rural communes."
-            }
-          ],
-          "examiner_tip": "Explain why historians reached different conclusions by linking Interpretation 1 to political complaints like Source C and Interpretation 2 to practical commune breakdowns like Source B.",
-          "scaffolding": {
-            "vocab_bank": [
-              "backyard furnaces",
-              "pig iron",
-              "People’s Communes",
-              "Peng Dehuai",
-              "Lushan Conference",
-              "Lysenkoism"
+          {
+            "id": "maos_china_lesson_8_q3d",
+            "tariff": "16 Marks + 4 SPaG • 30 Mins",
+            "qCode": "3(d)",
+            "type": "edexcel_interp_verdict_16",
+            "question_type": "16+4 Mark Historical Interpretation Verdict",
+            "marks": 16,
+            "spag_marks": 4,
+            "time_minutes": 30,
+            "paperCode": "1HI0/32",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT2 Section B Capstone (pp. 18–19)",
+            "workbook_source": "capstone",
+            "question": "How far do you agree with Interpretation 2 about the reasons for the failure of the Great Leap Forward, 1958–62? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]",
+            "interpretations": [
+              {
+                "interpNum": "1",
+                "title": "Interpretation 1: From an account by historian Frank Dikötter, Mao’s Great Famine (2010)",
+                "author": "From an account by historian Frank Dikötter, Mao’s Great Famine (2010)",
+                "content": "“The Great Leap Forward failed because Mao’s personal political arrogance silenced every practical check. Setting impossible quotas for steel and grain, Mao pushed communes and Lysenkoist pseudoscience into villages, then punished Peng Dehuai at the 1959 Lushan Conference for telling the truth. Terrified local officials fabricated record harvests and handed over seed grain to Moscow and the cities while peasants starved.”"
+              },
+              {
+                "interpNum": "2",
+                "title": "Interpretation 2: From an account by historian Maurice Meisner, Mao’s China and After (1999)",
+                "author": "From an account by historian Maurice Meisner, Mao’s China and After (1999)",
+                "content": "“Although flawed in planning, the Great Leap Forward collapsed under the combined weight of natural disasters, poor technical administration, and the sudden 1960 Sino-Soviet split. Abolishing private plots and running giant communes without trained accountants dislocated rural work incentives just as severe droughts and floods struck northern and central China, and Nikita Khrushchev withdrew 1,400 Soviet technicians.”"
+              }
             ],
-            "sentence_starters": [
-              "The interpretations differ because the historians gave weight to different historical evidence...",
-              "Interpretation 1 focuses on..., matching Source...",
-              "By contrast, Interpretation 2 highlights..., matching Source..."
+            "sources": [
+              {
+                "id": "mc_kt2_wb_source_b",
+                "letter": "B",
+                "type": "visual",
+                "image": "/images/maos_china/l07_b2_soil_blast_furnaces_1958.jpg",
+                "title": "Source B: A photograph of rural backyard clay blast furnaces during the Great Leap Forward (1958)",
+                "caption": "Peasants and commune workers gather around hand-built clay blast furnaces constructed to meet Beijing’s 1958 steel quotas.",
+                "content": "Villagers pack around hand-built mud and brick chimneys fed with scrap iron pots, door hinges, and local timber. Ordered by Beijing to produce 10.7 million tonnes of steel in 1958, rural communes pulled millions of fit farmers away from autumn fields to smelt brittle lumps of useless pig iron.",
+                "citation": "From a contemporary 1958 photograph showing peasants and commune workers tending rough clay backyard furnaces built during the Great Leap Forward.",
+                "provenance": "From a contemporary 1958 photograph showing peasants and commune workers tending rough clay backyard furnaces built during the Great Leap Forward."
+              },
+              {
+                "id": "mc_kt2_wb_source_c",
+                "letter": "C",
+                "type": "written",
+                "title": "Source C: From Marshal Peng Dehuai’s private Letter of Opinion to Mao Zedong at the Lushan Conference (July 1959)",
+                "content": "“In rushing to achieve great leaps, cadres have exaggerated harvest yields wildly and wasted huge labour on primitive backyard furnaces. Peasants in my home province are eating wild grass while official newspapers boast of bumper crops. We must confront these leftist mistakes honestly before our party loses touch with the masses.”",
+                "citation": "From a confidential letter written by Defence Minister Marshal Peng Dehuai to Chairman Mao at the CCP leadership meeting at Lushan, Jiangxi province, in July 1959 after inspecting rural communes.",
+                "provenance": "From a confidential letter written by Defence Minister Marshal Peng Dehuai to Chairman Mao at the CCP leadership meeting at Lushan, Jiangxi province, in July 1959 after inspecting rural communes."
+              }
             ],
-            "connectives_bank": [
-              "Because",
-              "Matching",
-              "By contrast",
-              "Whereas"
+            "supporting_sources": [
+              {
+                "id": "mc_kt2_wb_source_b",
+                "letter": "B",
+                "type": "visual",
+                "image": "/images/maos_china/l07_b2_soil_blast_furnaces_1958.jpg",
+                "title": "Source B: A photograph of rural backyard clay blast furnaces during the Great Leap Forward (1958)",
+                "caption": "Peasants and commune workers gather around hand-built clay blast furnaces constructed to meet Beijing’s 1958 steel quotas.",
+                "content": "Villagers pack around hand-built mud and brick chimneys fed with scrap iron pots, door hinges, and local timber. Ordered by Beijing to produce 10.7 million tonnes of steel in 1958, rural communes pulled millions of fit farmers away from autumn fields to smelt brittle lumps of useless pig iron.",
+                "citation": "From a contemporary 1958 photograph showing peasants and commune workers tending rough clay backyard furnaces built during the Great Leap Forward.",
+                "provenance": "From a contemporary 1958 photograph showing peasants and commune workers tending rough clay backyard furnaces built during the Great Leap Forward."
+              },
+              {
+                "id": "mc_kt2_wb_source_c",
+                "letter": "C",
+                "type": "written",
+                "title": "Source C: From Marshal Peng Dehuai’s private Letter of Opinion to Mao Zedong at the Lushan Conference (July 1959)",
+                "content": "“In rushing to achieve great leaps, cadres have exaggerated harvest yields wildly and wasted huge labour on primitive backyard furnaces. Peasants in my home province are eating wild grass while official newspapers boast of bumper crops. We must confront these leftist mistakes honestly before our party loses touch with the masses.”",
+                "citation": "From a confidential letter written by Defence Minister Marshal Peng Dehuai to Chairman Mao at the CCP leadership meeting at Lushan, Jiangxi province, in July 1959 after inspecting rural communes.",
+                "provenance": "From a confidential letter written by Defence Minister Marshal Peng Dehuai to Chairman Mao at the CCP leadership meeting at Lushan, Jiangxi province, in July 1959 after inspecting rural communes."
+              }
             ],
-            "steps": [
-              "Give one clear reason why views differ (e.g. different emphasis/selection of evidence).",
-              "Link specific details from Source B/C directly to the arguments inside Interpretations 1 and 2."
-            ]
-          },
-          "model_tiers": {
-            "tier_1m": {
-              "title": "1/4 Generic Assertion",
-              "score": "1 / 4 Marks",
-              "level": "Level 1 (Simple Assertion)",
-              "text": "<p>The historians give different views because they chose different evidence about leadership and practical village problems during the campaign.</p>",
-              "verdict": "Level 1 (1/4) — Asserts historians used different sources without naming specific evidence links."
+            "examiner_tip": "Test Interpretation 2 against your knowledge of communes, bad weather, and the 1960 Sino-Soviet split, contrast it with Interpretation 1 (Mao’s quotas and the Lushan purge), comment on tone/selection, and deliver a reasoned verdict.",
+            "scaffolding": {
+              "vocab_bank": [
+                "backyard furnaces",
+                "pig iron",
+                "People’s Communes",
+                "Peng Dehuai",
+                "Lushan Conference",
+                "Lysenkoism",
+                "Great Famine",
+                "Sino-Soviet split"
+              ],
+              "sentence_starters": [
+                "Interpretation 2 offers a convincing argument because...",
+                "Its historian conveys this view through language such as...",
+                "However, the alternative interpretation reveals an important limit because...",
+                "Overall, I mostly/partly agree with Interpretation 2 because..."
+              ],
+              "connectives_bank": [
+                "However",
+                "Nevertheless",
+                "Furthermore",
+                "Consequently",
+                "Therefore",
+                "Overall"
+              ],
+              "steps": [
+                "Intro + Tone Check: Establish why Interpretation 2 carries weight and note how its historian conveys emphasis.",
+                "Develop Interpretation 2 using precise chronological own knowledge.",
+                "Test the opposing Interpretation: explain how its historian uses different tone/focus and test against own knowledge.",
+                "Conclusion: Deliver a sustained verdict weighing how both explanations interact."
+              ]
             },
-            "tier_2m": {
-              "title": "2/4 Basic Source Matching",
-              "score": "2 / 4 Marks",
-              "level": "Level 1–2 (Simple Link)",
-              "text": "<p>Interpretation 1 focuses on political complaints like Source C where Peng Dehuai warned Mao about fake yields and silence, whereas Interpretation 2 draws on practical failures like Source B showing untrained peasants struggling with backyard furnaces.</p>",
-              "verdict": "Level 1–2 (2/4) — Names which interpretation matches each source but needs sharper detail links."
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4–6/16 Simple Agreement",
+                "score": "5 / 16 Marks",
+                "level": "Level 1–2 (Outline Only)",
+                "text": "<p>I partly agree with Interpretation 2 because severe droughts along the Yellow River and devastating floods across southern China damaged vital food crops in 1959 and 1960, while Soviet leader Nikita Khrushchev suddenly withdrew 1,400 skilled advisers.</p><p>However, Interpretation 1 is stronger because Mao Zedong set impossible quotas and purged honest Marshal Peng Dehuai at Lushan. Overall, Mao’s political mistakes did far more damage than bad weather alone.</p>",
+                "verdict": "Level 1–2 (5/16) — Briefly touches both views with thin factual support and no analysis of how views are conveyed."
+              },
+              "tier_10m": {
+                "title": "10/16 Sound Both Views + Context",
+                "score": "10 / 16 Marks",
+                "level": "Level 3 (Developed Judgement)",
+                "text": "<p>Interpretation 2 rightly identifies serious practical mistakes and external shocks during 1958–62. Merging 750,000 cooperatives into 26,000 huge people’s communes abolished private household plots and damaged work incentives when communal canteens promised free meals regardless of daily effort. Backyard blast furnaces diverted millions of farmers away from ripe crops, while terrible droughts and floods hit China in 1959–61 just as Nikita Khrushchev withdrew 1,400 Soviet specialists and vital engineering blueprints during the 1960 Sino-Soviet split.</p><p>However, Interpretation 1 exposes why policy failures escalated into a devastating famine across rural China. Mao imposed untested Lysenkoist deep-ploughing and close-planting across rural villages and insisted on impossible grain and steel quotas from Beijing. Crucially, when Defence Minister Peng Dehuai warned Mao at the July 1959 Lushan Conference that peasants were starving and cadres were lying, Mao accused him of treason and purged him. That purge terrified provincial officials into seizing seed grain and continuing food exports to repay Soviet debts while villagers starved.</p><p>Overall, I mostly disagree with Interpretation 2 because droughts and Soviet withdrawal did not force Beijing to punish truth-tellers. Mao’s refusal to abandon failing communes at Lushan in 1959 turned severe setbacks into China’s worst human disaster.</p>",
+                "verdict": "Level 3 (10/16) — Tests both interpretations using accurate context; add analysis of language/tone and fuller conclusion weighting for Level 4."
+              },
+              "tier_16m": {
+                "title": "16/16 + 4 SPaG Sustained Verdict ★",
+                "score": "16 / 16 Marks + 4 SPaG",
+                "level": "Level 4 (Top Band AO1/AO4 Evaluation)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>Interpretation 2 identifies serious structural and external pressures that crippled the Great Leap Forward between 1958 and 1962. Maurice Meisner conveys complexity through balanced, measured phrasing—“combined weight” and “dislocated”—to show practical organisational errors, natural disasters, and diplomatic crisis colliding simultaneously rather than blaming one leader alone.</p><p>Strong contextual evidence backs Meisner’s focus on administration and external shocks. Merging 750,000 cooperatives into 26,000 giant people’s communes abolished private family plots and weakened incentives when communal canteens promised free meals regardless of daily effort. Backyard clay blast furnaces diverted millions of fit farmers away from autumn harvests to smelt scrap tools into useless pig iron, while untested Lysenkoist close-planting, deep-ploughing, and Sparrowcide pest campaigns exhausted soil fertility and triggered locust plagues without trained agronomists or accountants. Furthermore, severe Yellow River droughts and southern floods struck in 1959–61 just as Nikita Khrushchev ended the Sino-Soviet alliance in 1960, pulling out 1,400 Soviet technicians and vital engineering blueprints across China.</p><p>However, Interpretation 1 exposes why economic setbacks escalated into the catastrophic Great Famine that killed well over thirty million people across rural China. Frank Dikötter uses pointed, accusatory language—“personal political arrogance” and “fabricated”—to pin primary responsibility squarely onto Mao’s personal leadership. Mao rejected cautious planning from his First Five-Year Plan and enforced impossible grain and steel quotas from Beijing, boasting China could overtake Britain within fifteen years. Crucially, when Defence Minister Peng Dehuai privately warned at the July 1959 Lushan Conference that cadres were inflating crop yields while villagers ate grass, Mao denounced Peng’s “right-opportunist clique” and launched an anti-rightist purge. Terrified provincial bosses raised grain requisitions still higher, seizing village seed reserves and continuing food exports to pay Soviet debts while countryside canteens closed empty.</p><p>Overall, I largely disagree with Interpretation 2’s attempt to distribute blame evenly onto bad weather and Soviet advisers. Administrative confusion, severe droughts, prolonged floods, and Khrushchev’s 1960 withdrawal certainly crippled grain and steel output across provinces, yet natural disasters alone never produce thirty million famine deaths. Mao’s political decision at Lushan in 1959 to silence honest reporting and double down on failing communes transformed preventable economic errors into China’s deadliest catastrophe.</p>",
+                "verdict": "Level 4 (16/16 + 4 SPaG) — Evaluates both Interpretation 1 and Interpretation 2 with precise context, notes how views are conveyed, and sustains a justified verdict."
+              }
             },
-            "tier_4m": {
-              "title": "4/4 Developed Source-Link Reason ★",
-              "score": "4 / 4 Marks",
-              "level": "Level 2 (Full Marks)",
-              "badge": "Edexcel Benchmark",
-              "text": "<p>The interpretations differ because each historian prioritised different evidence from the crisis. Interpretation 1 draws closely on political testimony like Source C, where Peng Dehuai warned Mao that fearful cadres lied about harvests and suppressed mistakes before the 1959 Lushan purge. Interpretation 2 instead focuses on practical and structural disruption in the countryside, matching Source B’s visual evidence of untrained communes diverting scarce farm labour into wasteful backyard furnaces alongside floods and Soviet withdrawal.</p>",
-              "verdict": "Level 2 (4/4) — Explains why the historians differ by tying specific source details directly to Interpretations 1 and 2."
-            }
-          },
-          "model": "<p>The interpretations differ because each historian prioritised different evidence from the crisis. Interpretation 1 draws closely on political testimony like Source C, where Peng Dehuai warned Mao that fearful cadres lied about harvests and suppressed mistakes before the 1959 Lushan purge. Interpretation 2 instead focuses on practical and structural disruption in the countryside, matching Source B’s visual evidence of untrained communes diverting scarce farm labour into wasteful backyard furnaces alongside floods and Soviet withdrawal.</p>"
-        },
-        {
-          "id": "maos_china_lesson_8_q3d",
-          "tariff": "16 Marks + 4 SPaG • 30 Mins",
-          "qCode": "3(d)",
-          "type": "edexcel_interp_verdict_16",
-          "question_type": "16+4 Mark Historical Interpretation Verdict",
-          "marks": 16,
-          "spag_marks": 4,
-          "time_minutes": 30,
-          "paperCode": "1HI0/32",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Workbook • KT2 Section B Capstone (pp. 18–19)",
-          "workbook_source": "capstone",
-          "question": "How far do you agree with Interpretation 2 about the reasons for the failure of the Great Leap Forward, 1958–62? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]",
-          "interpretations": [
-            {
-              "interpNum": "1",
-              "title": "Interpretation 1: From an account by historian Frank Dikötter, Mao’s Great Famine (2010)",
-              "author": "From an account by historian Frank Dikötter, Mao’s Great Famine (2010)",
-              "content": "“The Great Leap Forward failed because Mao’s personal political arrogance silenced every practical check. Setting impossible quotas for steel and grain, Mao pushed communes and Lysenkoist pseudoscience into villages, then punished Peng Dehuai at the 1959 Lushan Conference for telling the truth. Terrified local officials fabricated record harvests and handed over seed grain to Moscow and the cities while peasants starved.”"
-            },
-            {
-              "interpNum": "2",
-              "title": "Interpretation 2: From an account by historian Maurice Meisner, Mao’s China and After (1999)",
-              "author": "From an account by historian Maurice Meisner, Mao’s China and After (1999)",
-              "content": "“Although flawed in planning, the Great Leap Forward collapsed under the combined weight of natural disasters, poor technical administration, and the sudden 1960 Sino-Soviet split. Abolishing private plots and running giant communes without trained accountants dislocated rural work incentives just as severe droughts and floods struck northern and central China, and Nikita Khrushchev withdrew 1,400 Soviet technicians.”"
-            }
-          ],
-          "sources": [
-            {
-              "id": "mc_kt2_wb_source_b",
-              "letter": "B",
-              "type": "visual",
-              "image": "/images/maos_china/l07_b2_soil_blast_furnaces_1958.jpg",
-              "title": "Source B: A photograph of rural backyard clay blast furnaces during the Great Leap Forward (1958)",
-              "caption": "Peasants and commune workers gather around hand-built clay blast furnaces constructed to meet Beijing’s 1958 steel quotas.",
-              "content": "Villagers pack around hand-built mud and brick chimneys fed with scrap iron pots, door hinges, and local timber. Ordered by Beijing to produce 10.7 million tonnes of steel in 1958, rural communes pulled millions of fit farmers away from autumn fields to smelt brittle lumps of useless pig iron.",
-              "citation": "From a contemporary 1958 photograph showing peasants and commune workers tending rough clay backyard furnaces built during the Great Leap Forward.",
-              "provenance": "From a contemporary 1958 photograph showing peasants and commune workers tending rough clay backyard furnaces built during the Great Leap Forward."
-            },
-            {
-              "id": "mc_kt2_wb_source_c",
-              "letter": "C",
-              "type": "written",
-              "title": "Source C: From Marshal Peng Dehuai’s private Letter of Opinion to Mao Zedong at the Lushan Conference (July 1959)",
-              "content": "“In rushing to achieve great leaps, cadres have exaggerated harvest yields wildly and wasted huge labour on primitive backyard furnaces. Peasants in my home province are eating wild grass while official newspapers boast of bumper crops. We must confront these leftist mistakes honestly before our party loses touch with the masses.”",
-              "citation": "From a confidential letter written by Defence Minister Marshal Peng Dehuai to Chairman Mao at the CCP leadership meeting at Lushan, Jiangxi province, in July 1959 after inspecting rural communes.",
-              "provenance": "From a confidential letter written by Defence Minister Marshal Peng Dehuai to Chairman Mao at the CCP leadership meeting at Lushan, Jiangxi province, in July 1959 after inspecting rural communes."
-            }
-          ],
-          "supporting_sources": [
-            {
-              "id": "mc_kt2_wb_source_b",
-              "letter": "B",
-              "type": "visual",
-              "image": "/images/maos_china/l07_b2_soil_blast_furnaces_1958.jpg",
-              "title": "Source B: A photograph of rural backyard clay blast furnaces during the Great Leap Forward (1958)",
-              "caption": "Peasants and commune workers gather around hand-built clay blast furnaces constructed to meet Beijing’s 1958 steel quotas.",
-              "content": "Villagers pack around hand-built mud and brick chimneys fed with scrap iron pots, door hinges, and local timber. Ordered by Beijing to produce 10.7 million tonnes of steel in 1958, rural communes pulled millions of fit farmers away from autumn fields to smelt brittle lumps of useless pig iron.",
-              "citation": "From a contemporary 1958 photograph showing peasants and commune workers tending rough clay backyard furnaces built during the Great Leap Forward.",
-              "provenance": "From a contemporary 1958 photograph showing peasants and commune workers tending rough clay backyard furnaces built during the Great Leap Forward."
-            },
-            {
-              "id": "mc_kt2_wb_source_c",
-              "letter": "C",
-              "type": "written",
-              "title": "Source C: From Marshal Peng Dehuai’s private Letter of Opinion to Mao Zedong at the Lushan Conference (July 1959)",
-              "content": "“In rushing to achieve great leaps, cadres have exaggerated harvest yields wildly and wasted huge labour on primitive backyard furnaces. Peasants in my home province are eating wild grass while official newspapers boast of bumper crops. We must confront these leftist mistakes honestly before our party loses touch with the masses.”",
-              "citation": "From a confidential letter written by Defence Minister Marshal Peng Dehuai to Chairman Mao at the CCP leadership meeting at Lushan, Jiangxi province, in July 1959 after inspecting rural communes.",
-              "provenance": "From a confidential letter written by Defence Minister Marshal Peng Dehuai to Chairman Mao at the CCP leadership meeting at Lushan, Jiangxi province, in July 1959 after inspecting rural communes."
-            }
-          ],
-          "examiner_tip": "Test Interpretation 2 against your knowledge of communes, bad weather, and the 1960 Sino-Soviet split, contrast it with Interpretation 1 (Mao’s quotas and the Lushan purge), comment on tone/selection, and deliver a reasoned verdict.",
-          "scaffolding": {
-            "vocab_bank": [
-              "backyard furnaces",
-              "pig iron",
-              "People’s Communes",
-              "Peng Dehuai",
-              "Lushan Conference",
-              "Lysenkoism",
-              "Great Famine",
-              "Sino-Soviet split"
-            ],
-            "sentence_starters": [
-              "Interpretation 2 offers a convincing argument because...",
-              "Its historian conveys this view through language such as...",
-              "However, the alternative interpretation reveals an important limit because...",
-              "Overall, I mostly/partly agree with Interpretation 2 because..."
-            ],
-            "connectives_bank": [
-              "However",
-              "Nevertheless",
-              "Furthermore",
-              "Consequently",
-              "Therefore",
-              "Overall"
-            ],
-            "steps": [
-              "Intro + Tone Check: Establish why Interpretation 2 carries weight and note how its historian conveys emphasis.",
-              "Develop Interpretation 2 using precise chronological own knowledge.",
-              "Test the opposing Interpretation: explain how its historian uses different tone/focus and test against own knowledge.",
-              "Conclusion: Deliver a sustained verdict weighing how both explanations interact."
-            ]
-          },
-          "model_tiers": {
-            "tier_4m": {
-              "title": "4–6/16 Simple Agreement",
-              "score": "5 / 16 Marks",
-              "level": "Level 1–2 (Outline Only)",
-              "text": "<p>I partly agree with Interpretation 2 because severe droughts along the Yellow River and devastating floods across southern China damaged vital food crops in 1959 and 1960, while Soviet leader Nikita Khrushchev suddenly withdrew 1,400 skilled advisers.</p><p>However, Interpretation 1 is stronger because Mao Zedong set impossible quotas and purged honest Marshal Peng Dehuai at Lushan. Overall, Mao’s political mistakes did far more damage than bad weather alone.</p>",
-              "verdict": "Level 1–2 (5/16) — Briefly touches both views with thin factual support and no analysis of how views are conveyed."
-            },
-            "tier_10m": {
-              "title": "10/16 Sound Both Views + Context",
-              "score": "10 / 16 Marks",
-              "level": "Level 3 (Developed Judgement)",
-              "text": "<p>Interpretation 2 rightly identifies serious practical mistakes and external shocks during 1958–62. Merging 750,000 cooperatives into 26,000 huge people’s communes abolished private household plots and damaged work incentives when communal canteens promised free meals regardless of daily effort. Backyard blast furnaces diverted millions of farmers away from ripe crops, while terrible droughts and floods hit China in 1959–61 just as Nikita Khrushchev withdrew 1,400 Soviet specialists and vital engineering blueprints during the 1960 Sino-Soviet split.</p><p>However, Interpretation 1 exposes why policy failures escalated into a devastating famine across rural China. Mao imposed untested Lysenkoist deep-ploughing and close-planting across rural villages and insisted on impossible grain and steel quotas from Beijing. Crucially, when Defence Minister Peng Dehuai warned Mao at the July 1959 Lushan Conference that peasants were starving and cadres were lying, Mao accused him of treason and purged him. That purge terrified provincial officials into seizing seed grain and continuing food exports to repay Soviet debts while villagers starved.</p><p>Overall, I mostly disagree with Interpretation 2 because droughts and Soviet withdrawal did not force Beijing to punish truth-tellers. Mao’s refusal to abandon failing communes at Lushan in 1959 turned severe setbacks into China’s worst human disaster.</p>",
-              "verdict": "Level 3 (10/16) — Tests both interpretations using accurate context; add analysis of language/tone and fuller conclusion weighting for Level 4."
-            },
-            "tier_16m": {
-              "title": "16/16 + 4 SPaG Sustained Verdict ★",
-              "score": "16 / 16 Marks + 4 SPaG",
-              "level": "Level 4 (Top Band AO1/AO4 Evaluation)",
-              "badge": "Edexcel Benchmark",
-              "text": "<p>Interpretation 2 identifies serious structural and external pressures that crippled the Great Leap Forward between 1958 and 1962. Maurice Meisner conveys complexity through balanced, measured phrasing—“combined weight” and “dislocated”—to show practical organisational errors, natural disasters, and diplomatic crisis colliding simultaneously rather than blaming one leader alone.</p><p>Strong contextual evidence backs Meisner’s focus on administration and external shocks. Merging 750,000 cooperatives into 26,000 giant people’s communes abolished private family plots and weakened incentives when communal canteens promised free meals regardless of daily effort. Backyard clay blast furnaces diverted millions of fit farmers away from autumn harvests to smelt scrap tools into useless pig iron, while untested Lysenkoist close-planting, deep-ploughing, and Sparrowcide pest campaigns exhausted soil fertility and triggered locust plagues without trained agronomists or accountants. Furthermore, severe Yellow River droughts and southern floods struck in 1959–61 just as Nikita Khrushchev ended the Sino-Soviet alliance in 1960, pulling out 1,400 Soviet technicians and vital engineering blueprints across China.</p><p>However, Interpretation 1 exposes why economic setbacks escalated into the catastrophic Great Famine that killed well over thirty million people across rural China. Frank Dikötter uses pointed, accusatory language—“personal political arrogance” and “fabricated”—to pin primary responsibility squarely onto Mao’s personal leadership. Mao rejected cautious planning from his First Five-Year Plan and enforced impossible grain and steel quotas from Beijing, boasting China could overtake Britain within fifteen years. Crucially, when Defence Minister Peng Dehuai privately warned at the July 1959 Lushan Conference that cadres were inflating crop yields while villagers ate grass, Mao denounced Peng’s “right-opportunist clique” and launched an anti-rightist purge. Terrified provincial bosses raised grain requisitions still higher, seizing village seed reserves and continuing food exports to pay Soviet debts while countryside canteens closed empty.</p><p>Overall, I largely disagree with Interpretation 2’s attempt to distribute blame evenly onto bad weather and Soviet advisers. Administrative confusion, severe droughts, prolonged floods, and Khrushchev’s 1960 withdrawal certainly crippled grain and steel output across provinces, yet natural disasters alone never produce thirty million famine deaths. Mao’s political decision at Lushan in 1959 to silence honest reporting and double down on failing communes transformed preventable economic errors into China’s deadliest catastrophe.</p>",
-              "verdict": "Level 4 (16/16 + 4 SPaG) — Evaluates both Interpretation 1 and Interpretation 2 with precise context, notes how views are conveyed, and sustains a justified verdict."
-            }
-          },
-          "model": "<p>Interpretation 2 identifies serious structural and external pressures that crippled the Great Leap Forward between 1958 and 1962. Maurice Meisner conveys complexity through balanced, measured phrasing—“combined weight” and “dislocated”—to show practical organisational errors, natural disasters, and diplomatic crisis colliding simultaneously rather than blaming one leader alone.</p><p>Strong contextual evidence backs Meisner’s focus on administration and external shocks. Merging 750,000 cooperatives into 26,000 giant people’s communes abolished private family plots and weakened incentives when communal canteens promised free meals regardless of daily effort. Backyard clay blast furnaces diverted millions of fit farmers away from autumn harvests to smelt scrap tools into useless pig iron, while untested Lysenkoist close-planting, deep-ploughing, and Sparrowcide pest campaigns exhausted soil fertility and triggered locust plagues without trained agronomists or accountants. Furthermore, severe Yellow River droughts and southern floods struck in 1959–61 just as Nikita Khrushchev ended the Sino-Soviet alliance in 1960, pulling out 1,400 Soviet technicians and vital engineering blueprints across China.</p><p>However, Interpretation 1 exposes why economic setbacks escalated into the catastrophic Great Famine that killed well over thirty million people across rural China. Frank Dikötter uses pointed, accusatory language—“personal political arrogance” and “fabricated”—to pin primary responsibility squarely onto Mao’s personal leadership. Mao rejected cautious planning from his First Five-Year Plan and enforced impossible grain and steel quotas from Beijing, boasting China could overtake Britain within fifteen years. Crucially, when Defence Minister Peng Dehuai privately warned at the July 1959 Lushan Conference that cadres were inflating crop yields while villagers ate grass, Mao denounced Peng’s “right-opportunist clique” and launched an anti-rightist purge. Terrified provincial bosses raised grain requisitions still higher, seizing village seed reserves and continuing food exports to pay Soviet debts while countryside canteens closed empty.</p><p>Overall, I largely disagree with Interpretation 2’s attempt to distribute blame evenly onto bad weather and Soviet advisers. Administrative confusion, severe droughts, prolonged floods, and Khrushchev’s 1960 withdrawal certainly crippled grain and steel output across provinces, yet natural disasters alone never produce thirty million famine deaths. Mao’s political decision at Lushan in 1959 to silence honest reporting and double down on failing communes transformed preventable economic errors into China’s deadliest catastrophe.</p>"
-        }
-      ],
+            "model": "<p>Interpretation 2 identifies serious structural and external pressures that crippled the Great Leap Forward between 1958 and 1962. Maurice Meisner conveys complexity through balanced, measured phrasing—“combined weight” and “dislocated”—to show practical organisational errors, natural disasters, and diplomatic crisis colliding simultaneously rather than blaming one leader alone.</p><p>Strong contextual evidence backs Meisner’s focus on administration and external shocks. Merging 750,000 cooperatives into 26,000 giant people’s communes abolished private family plots and weakened incentives when communal canteens promised free meals regardless of daily effort. Backyard clay blast furnaces diverted millions of fit farmers away from autumn harvests to smelt scrap tools into useless pig iron, while untested Lysenkoist close-planting, deep-ploughing, and Sparrowcide pest campaigns exhausted soil fertility and triggered locust plagues without trained agronomists or accountants. Furthermore, severe Yellow River droughts and southern floods struck in 1959–61 just as Nikita Khrushchev ended the Sino-Soviet alliance in 1960, pulling out 1,400 Soviet technicians and vital engineering blueprints across China.</p><p>However, Interpretation 1 exposes why economic setbacks escalated into the catastrophic Great Famine that killed well over thirty million people across rural China. Frank Dikötter uses pointed, accusatory language—“personal political arrogance” and “fabricated”—to pin primary responsibility squarely onto Mao’s personal leadership. Mao rejected cautious planning from his First Five-Year Plan and enforced impossible grain and steel quotas from Beijing, boasting China could overtake Britain within fifteen years. Crucially, when Defence Minister Peng Dehuai privately warned at the July 1959 Lushan Conference that cadres were inflating crop yields while villagers ate grass, Mao denounced Peng’s “right-opportunist clique” and launched an anti-rightist purge. Terrified provincial bosses raised grain requisitions still higher, seizing village seed reserves and continuing food exports to pay Soviet debts while countryside canteens closed empty.</p><p>Overall, I largely disagree with Interpretation 2’s attempt to distribute blame evenly onto bad weather and Soviet advisers. Administrative confusion, severe droughts, prolonged floods, and Khrushchev’s 1960 withdrawal certainly crippled grain and steel output across provinces, yet natural disasters alone never produce thirty million famine deaths. Mao’s political decision at Lushan in 1959 to silence honest reporting and double down on failing communes transformed preventable economic errors into China’s deadliest catastrophe.</p>"
+          }
+        ]
+      },
       "teacher_notes": {
         "primer": "KT 2.4 examines how Liu Shaoqi, Deng Xiaoping, and Chen Yun pulled China back from the Great Famine abyss in 1962–65 through smaller production teams, private plots, rural markets, factory bonuses, and Daqing oil—and why that very success alarmed Mao into preparing his 1966 comeback.",
         "curriculum_link": "Key topic 2: Economic policy, 1949–65 — 4. Economic reform.",
@@ -10350,19 +10306,19 @@ window.UNIT_DATA = {
               "kicker": "KT 2.4 • CAUSES OF PRIVATE PLOTS",
               "steps": [
                 {
-                  "label": "Causes of Pri…",
+                  "label": "Private Plots",
                   "sub1": "1961–1962",
-                  "sub2": "Starving peasants…"
+                  "sub2": "Starving peasants"
                 },
                 {
                   "label": "Key Driver",
-                  "sub1": "Peasants & Pragma…",
-                  "sub2": "Incentives & Surv…"
+                  "sub1": "Peasants & Pragmatists",
+                  "sub2": "Incentives & Survival"
                 },
                 {
                   "label": "Causal Shift",
-                  "sub1": "Across the countr…",
-                  "sub2": "Causes of restora…"
+                  "sub1": "Across countryside",
+                  "sub2": "Private plots return"
                 }
               ]
             }
@@ -10406,12 +10362,12 @@ window.UNIT_DATA = {
               "rightHeader": "✗ IMPACT / RESISTANCE",
               "leftItems": [
                 {
-                  "title": "Engineers & Daqing…",
+                  "title": "Engineers & Daqing",
                   "sub": "Engineers & Daqing Oil"
                 },
                 {
                   "title": "Core Measure",
-                  "sub": "25,000 weak plants shut…"
+                  "sub": "25,000 weak plants shut"
                 }
               ],
               "rightItems": [
@@ -10626,18 +10582,6 @@ window.UNIT_DATA = {
           "id": "lesson_8_fc_6",
           "front": "Daqing Oilfield",
           "back": "Huge northeastern oil reserve developed in the early 1960s ending China’s oil dependence on Moscow."
-        }
-      ],
-      "tasks": [
-        {
-          "id": "lesson_8_task_1",
-          "title": "Verso 5-Stage Chronological Spine",
-          "instruction": "Complete the 5-stage causal table using paragraphs from Blocks 1–5."
-        },
-        {
-          "id": "lesson_8_task_2",
-          "title": "Recto Topic-Led Deep Thinking Task",
-          "instruction": "Answer all 5 Cornell Stage Questions and complete the Paper 3 written practice on KT 2.4: Economic Reform Under Liu & Deng, 1962–65."
         }
       ],
       "utility_starters": [
@@ -11339,107 +11283,112 @@ window.UNIT_DATA = {
           "explanation": "Personal political survival against Liu and Deng fused with Mao’s fear of ideological decay."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "mc_l9_exam_q1",
-          "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1)",
-          "type": "edexcel_inference_4",
-          "question_type": "Edexcel Paper 3 Q1 Source Inference (4m)",
-          "marks": 4,
-          "spag_marks": 0,
-          "time_minutes": 5,
-          "paperCode": "Edexcel Paper 3 (1HI0/32)",
-          "inWorkbook": true,
-          "workbook_badge": "Workbook Task A · Q1 Inference (4m)",
-          "provenance_pill": "Source A · Anti-Liu & Deng Poster (1966–67)",
-          "question": "Give two things you can infer from Source A about how Mao’s supporters justified attacking Liu Shaoqi and Deng Xiaoping.",
-          "source_stimuli": [
-            {
-              "label": "Source A",
-              "image": "/images/maos_china/l09_s1_anti_liu_deng_poster.jpg",
-              "caption": "Cultural Revolution poster demanding the expulsion of Liu Shaoqi and Deng Xiaoping (Public Domain)."
-            }
-          ],
-          "prompt": "Make two clear inferences supported by visual details from Source A, without outside knowledge.",
-          "examiner_tip": "Infer strictly from the poster imagery and text—do not add external 1962–66 background.",
-          "scaffolding": [
-            "Inference 1: Presented as ordinary workers triumphing over weak traitors + giant fist vs tiny figures detail.",
-            "Inference 2: Seen as complete expulsion from Party leadership + slogan \"must get out of the Central Committee\" detail."
-          ],
-          "model_tiers": {
-            "tier_1m": {
-              "title": "1/4 Surface Description",
-              "score": "1 / 4 Marks",
-              "level": "Level 1 (Description)",
-              "text": "<p>Source A is a Chinese poster showing a big red worker punching tiny men running away above big bold Chinese writing.</p>",
-              "verdict": "Level 1 (1/4) — Describes the poster image without making inferences."
+      "exam_practice": {
+        "title": "Edexcel GCSE (9–1) Paper 3 (1HI0/32) Exam Practice",
+        "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1) + 12 marks · 18 mins (Edexcel Paper 3 Q2)",
+        "paper_code": "1HI0/32",
+        "questions": [
+          {
+            "id": "mc_l9_exam_q1",
+            "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1)",
+            "type": "edexcel_inference_4",
+            "question_type": "Edexcel Paper 3 Q1 Source Inference (4m)",
+            "marks": 4,
+            "spag_marks": 0,
+            "time_minutes": 5,
+            "paperCode": "Edexcel Paper 3 (1HI0/32)",
+            "inWorkbook": true,
+            "workbook_badge": "Workbook Task A · Q1 Inference (4m)",
+            "provenance_pill": "Source A · Anti-Liu & Deng Poster (1966–67)",
+            "question": "Give two things you can infer from Source A about how Mao’s supporters justified attacking Liu Shaoqi and Deng Xiaoping.",
+            "source_stimuli": [
+              {
+                "label": "Source A",
+                "image": "/images/maos_china/l09_s1_anti_liu_deng_poster.jpg",
+                "caption": "Cultural Revolution poster demanding the expulsion of Liu Shaoqi and Deng Xiaoping (Public Domain)."
+              }
+            ],
+            "prompt": "Make two clear inferences supported by visual details from Source A, without outside knowledge.",
+            "examiner_tip": "Infer strictly from the poster imagery and text—do not add external 1962–66 background.",
+            "scaffolding": [
+              "Inference 1: Presented as ordinary workers triumphing over weak traitors + giant fist vs tiny figures detail.",
+              "Inference 2: Seen as complete expulsion from Party leadership + slogan \"must get out of the Central Committee\" detail."
+            ],
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Surface Description",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Description)",
+                "text": "<p>Source A is a Chinese poster showing a big red worker punching tiny men running away above big bold Chinese writing.</p>",
+                "verdict": "Level 1 (1/4) — Describes the poster image without making inferences."
+              },
+              "tier_2m": {
+                "title": "2/4 One Supported Inference",
+                "score": "2 / 4 Marks",
+                "level": "Level 2 (Partial)",
+                "text": "<p>I can infer that Mao’s supporters claimed ordinary workers had the power to defeat corrupt leaders. This is shown by the giant red-painted worker knocking away tiny figures labelled Liu Shaoqi and Deng Xiaoping.</p>",
+                "verdict": "Level 2 (2/4) — One valid supported inference; needs a second distinct inference for 4/4."
+              },
+              "tier_4m": {
+                "title": "4/4 Two Supported Inferences",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 (Full Marks)",
+                "text": "<p>First, I can infer that Mao’s supporters portrayed the purge as righteous workers crushing weak traitors. This is shown in Source A by the towering muscular worker punching tiny, frightened figures representing Liu Shaoqi and Deng Xiaoping.</p><p>Second, I can infer that the campaign aimed at total political removal rather than mild demotion. This is shown by the bold caption demanding that Liu, Deng, and Tao Zhu \"get out of the Party Central Committee.\"</p>",
+                "verdict": "Level 2 (4/4) — Two distinct, cleanly supported inferences drawn directly from Source A."
+              }
             },
-            "tier_2m": {
-              "title": "2/4 One Supported Inference",
-              "score": "2 / 4 Marks",
-              "level": "Level 2 (Partial)",
-              "text": "<p>I can infer that Mao’s supporters claimed ordinary workers had the power to defeat corrupt leaders. This is shown by the giant red-painted worker knocking away tiny figures labelled Liu Shaoqi and Deng Xiaoping.</p>",
-              "verdict": "Level 2 (2/4) — One valid supported inference; needs a second distinct inference for 4/4."
-            },
-            "tier_4m": {
-              "title": "4/4 Two Supported Inferences",
-              "score": "4 / 4 Marks",
-              "level": "Level 2 (Full Marks)",
-              "text": "<p>First, I can infer that Mao’s supporters portrayed the purge as righteous workers crushing weak traitors. This is shown in Source A by the towering muscular worker punching tiny, frightened figures representing Liu Shaoqi and Deng Xiaoping.</p><p>Second, I can infer that the campaign aimed at total political removal rather than mild demotion. This is shown by the bold caption demanding that Liu, Deng, and Tao Zhu \"get out of the Party Central Committee.\"</p>",
-              "verdict": "Level 2 (4/4) — Two distinct, cleanly supported inferences drawn directly from Source A."
-            }
+            "model": "<p>First, I can infer that Mao’s supporters portrayed the purge as righteous workers crushing weak traitors. This is shown in Source A by the towering muscular worker punching tiny, frightened figures representing Liu Shaoqi and Deng Xiaoping.</p><p>Second, I can infer that the campaign aimed at total political removal rather than mild demotion. This is shown by the bold caption demanding that Liu, Deng, and Tao Zhu \"get out of the Party Central Committee.\"</p>"
           },
-          "model": "<p>First, I can infer that Mao’s supporters portrayed the purge as righteous workers crushing weak traitors. This is shown in Source A by the towering muscular worker punching tiny, frightened figures representing Liu Shaoqi and Deng Xiaoping.</p><p>Second, I can infer that the campaign aimed at total political removal rather than mild demotion. This is shown by the bold caption demanding that Liu, Deng, and Tao Zhu \"get out of the Party Central Committee.\"</p>"
-        },
-        {
-          "id": "mc_l9_exam_q2",
-          "tariff": "12 marks · 18 mins (Edexcel Paper 3 Q2)",
-          "type": "edexcel_12m_explain",
-          "question_type": "Edexcel Paper 3 Q2 Explain Why (12m)",
-          "marks": 12,
-          "spag_marks": 0,
-          "time_minutes": 18,
-          "paperCode": "Edexcel Paper 3 (1HI0/32)",
-          "inWorkbook": true,
-          "workbook_badge": "Workbook Task B · Q2 Explain Why (12m)",
-          "question": "Explain why Mao launched the Cultural Revolution in 1966.",
-          "stimulus": [
-            "The power struggle between Mao, Liu Shaoqi and Deng Xiaoping",
-            "The purification of communism"
-          ],
-          "prompt": "Write 3 PEEL paragraphs covering the Mao/Liu/Deng power struggle, purification of communism (Socialist Education & school reform), and Lin Biao/Jiang Qing’s backing.",
-          "examiner_tip": "Ensure all three factors clearly link back to why Mao launched the Cultural Revolution in 1966.",
-          "scaffolding": [
-            "Paragraph 1 — Power Struggle (Mao, Liu & Deng): Second Line resentment, \"dead ancestor\" complaint & Aug 1966 Bombard poster.",
-            "Paragraph 2 — Purification of Communism: Fear of Khrushchev revisionism, Socialist Education Movement & elitist education reform.",
-            "Paragraph 3 — Beyond Stimuli (Lin Biao, Jiang Qing & Wu Han Spark): PLA Little Red Book loyalty, Shanghai radicals & May 16 Circular."
-          ],
-          "model_tiers": {
-            "tier_4m": {
-              "title": "4–5/12 Simple Summary",
-              "score": "5 / 12 Marks",
-              "level": "Level 2 (Description)",
-              "text": "<p>Mao launched the Cultural Revolution in 1966 because he feared losing political power to Head of State Liu Shaoqi and Deng Xiaoping, who had allowed private farming plots. Mao also wanted to purify communism and stop elitist schools favouring officials’ children. Finally, Lin Biao and Jiang Qing helped him attack Wu Han’s play and purge Beijing.</p>",
-              "verdict": "Level 2 (5/12) — Accurate outline without developed explanation or specific historical evidence."
+          {
+            "id": "mc_l9_exam_q2",
+            "tariff": "12 marks · 18 mins (Edexcel Paper 3 Q2)",
+            "type": "edexcel_12m_explain",
+            "question_type": "Edexcel Paper 3 Q2 Explain Why (12m)",
+            "marks": 12,
+            "spag_marks": 0,
+            "time_minutes": 18,
+            "paperCode": "Edexcel Paper 3 (1HI0/32)",
+            "inWorkbook": true,
+            "workbook_badge": "Workbook Task B · Q2 Explain Why (12m)",
+            "question": "Explain why Mao launched the Cultural Revolution in 1966.",
+            "stimulus": [
+              "The power struggle between Mao, Liu Shaoqi and Deng Xiaoping",
+              "The purification of communism"
+            ],
+            "prompt": "Write 3 PEEL paragraphs covering the Mao/Liu/Deng power struggle, purification of communism (Socialist Education & school reform), and Lin Biao/Jiang Qing’s backing.",
+            "examiner_tip": "Ensure all three factors clearly link back to why Mao launched the Cultural Revolution in 1966.",
+            "scaffolding": [
+              "Paragraph 1 — Power Struggle (Mao, Liu & Deng): Second Line resentment, \"dead ancestor\" complaint & Aug 1966 Bombard poster.",
+              "Paragraph 2 — Purification of Communism: Fear of Khrushchev revisionism, Socialist Education Movement & elitist education reform.",
+              "Paragraph 3 — Beyond Stimuli (Lin Biao, Jiang Qing & Wu Han Spark): PLA Little Red Book loyalty, Shanghai radicals & May 16 Circular."
+            ],
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4–5/12 Simple Summary",
+                "score": "5 / 12 Marks",
+                "level": "Level 2 (Description)",
+                "text": "<p>Mao launched the Cultural Revolution in 1966 because he feared losing political power to Head of State Liu Shaoqi and Deng Xiaoping, who had allowed private farming plots. Mao also wanted to purify communism and stop elitist schools favouring officials’ children. Finally, Lin Biao and Jiang Qing helped him attack Wu Han’s play and purge Beijing.</p>",
+                "verdict": "Level 2 (5/12) — Accurate outline without developed explanation or specific historical evidence."
+              },
+              "tier_8m": {
+                "title": "8/12 Clear Detail, Thin Bookends",
+                "score": "8 / 12 Marks",
+                "level": "Level 3 (Developed Explanation)",
+                "text": "<p>First, the escalating power struggle between Mao Zedong, Liu Shaoqi, and Deng Xiaoping pushed Mao to strike back directly. Sidelined on the Second Line after the Great Famine, Mao watched Liu Shaoqi and Deng Xiaoping run daily economic policy without consulting him and complained bitterly that Deng treated him like a \"dead ancestor.\" Seeing their private plots, rural markets, and factory bonuses as treasonable capitalism, Mao penned \"Bombard the Headquarters\" in August 1966 to demote Liu.</p><p>Second, Mao pursued genuine purification of communism against Soviet-style decay. Horrified by Nikita Khrushchev’s Soviet reforms, he launched the 1962 Socialist Education Movement into rural villages to restore class struggle and demanded sweeping reform of education against stiff exam cramming favouring officials’ children—yet moderate Beijing leaders quietly watered both campaigns down.</p><p>Third, allies Lin Biao and Jiang Qing gave Mao weapons outside Beijing’s ministries. Defence Minister Lin spread millions of pocket Little Red Books across the PLA while Jiang Qing’s Shanghai writers attacked Wu Han’s play Hai Rui Dismissed from Office, enabling the May Sixteenth Circular and Mao’s July 1966 Yangtze swim.</p>",
+                "verdict": "Level 3 (8/12) — Strong 3-aspect explanation; explicit causal bookend wrap-ups lift to Level 4."
+              },
+              "tier_12m": {
+                "title": "12/12 Full Analytical PEEL",
+                "score": "12 / 12 Marks",
+                "level": "Level 4 (Sustained Causal Analysis)",
+                "text": "<p>One major reason Mao launched the Cultural Revolution in 1966 was the bitter power struggle between Mao, Liu Shaoqi, and Deng Xiaoping. Forced onto the Second Line after the Great Famine, Mao grew furious watching Head of State Liu and Party Secretary Deng run daily economic policy without consulting him—complaining Deng treated him like a \"dead ancestor\"—while their private family plots, village markets, and factory wage bonuses looked like returning capitalism. Therefore, Mao’s personal power struggle caused the Cultural Revolution because he needed an outside movement, signalled by his August 1966 \"Bombard the Headquarters\" poster and Sixteen Points, to regain supreme power and demote Liu behind Lin Biao.</p><p>A second decisive motive was Mao’s ideological drive for the purification of communism. Alarmed by Nikita Khrushchev’s Soviet reforms, Mao feared China’s youth were growing soft inside competitive city schools that favoured children of officials and doctors through exam cramming rather than teaching peasant labour values. When cautious moderate cadres quietly blunted his 1962 Socialist Education Movement and stalled his reform of education, Mao grew convinced only fierce mass upheaval could cleanse socialist faith. Thus, ideological purification caused Mao to launch the Cultural Revolution to test youth directly in class struggle.</p><p>Finally, armed backing from Defence Minister Lin Biao and cultural mobilisation by Mao’s wife Jiang Qing made launching the assault possible in 1965–66. Lin’s distribution of the Little Red Book guaranteed PLA military backing around Beijing, while Jiang and Yao Wenyuan’s Shanghai attacks on Wu Han’s play Hai Rui Dismissed from Office enabled Mao to pass the May Sixteenth Circular purging Beijing mayor Peng Zhen and swim the Yangtze River. Consequently, these radical allies gave Mao the power base needed to launch the Cultural Revolution.</p>",
+                "verdict": "Level 4 (12/12) — Crisp, evidence-rich 3-aspect causal analysis with unmistakable PEEL bookends."
+              }
             },
-            "tier_8m": {
-              "title": "8/12 Clear Detail, Thin Bookends",
-              "score": "8 / 12 Marks",
-              "level": "Level 3 (Developed Explanation)",
-              "text": "<p>First, the escalating power struggle between Mao Zedong, Liu Shaoqi, and Deng Xiaoping pushed Mao to strike back directly. Sidelined on the Second Line after the Great Famine, Mao watched Liu Shaoqi and Deng Xiaoping run daily economic policy without consulting him and complained bitterly that Deng treated him like a \"dead ancestor.\" Seeing their private plots, rural markets, and factory bonuses as treasonable capitalism, Mao penned \"Bombard the Headquarters\" in August 1966 to demote Liu.</p><p>Second, Mao pursued genuine purification of communism against Soviet-style decay. Horrified by Nikita Khrushchev’s Soviet reforms, he launched the 1962 Socialist Education Movement into rural villages to restore class struggle and demanded sweeping reform of education against stiff exam cramming favouring officials’ children—yet moderate Beijing leaders quietly watered both campaigns down.</p><p>Third, allies Lin Biao and Jiang Qing gave Mao weapons outside Beijing’s ministries. Defence Minister Lin spread millions of pocket Little Red Books across the PLA while Jiang Qing’s Shanghai writers attacked Wu Han’s play Hai Rui Dismissed from Office, enabling the May Sixteenth Circular and Mao’s July 1966 Yangtze swim.</p>",
-              "verdict": "Level 3 (8/12) — Strong 3-aspect explanation; explicit causal bookend wrap-ups lift to Level 4."
-            },
-            "tier_12m": {
-              "title": "12/12 Full Analytical PEEL",
-              "score": "12 / 12 Marks",
-              "level": "Level 4 (Sustained Causal Analysis)",
-              "text": "<p>One major reason Mao launched the Cultural Revolution in 1966 was the bitter power struggle between Mao, Liu Shaoqi, and Deng Xiaoping. Forced onto the Second Line after the Great Famine, Mao grew furious watching Head of State Liu and Party Secretary Deng run daily economic policy without consulting him—complaining Deng treated him like a \"dead ancestor\"—while their private family plots, village markets, and factory wage bonuses looked like returning capitalism. Therefore, Mao’s personal power struggle caused the Cultural Revolution because he needed an outside movement, signalled by his August 1966 \"Bombard the Headquarters\" poster and Sixteen Points, to regain supreme power and demote Liu behind Lin Biao.</p><p>A second decisive motive was Mao’s ideological drive for the purification of communism. Alarmed by Nikita Khrushchev’s Soviet reforms, Mao feared China’s youth were growing soft inside competitive city schools that favoured children of officials and doctors through exam cramming rather than teaching peasant labour values. When cautious moderate cadres quietly blunted his 1962 Socialist Education Movement and stalled his reform of education, Mao grew convinced only fierce mass upheaval could cleanse socialist faith. Thus, ideological purification caused Mao to launch the Cultural Revolution to test youth directly in class struggle.</p><p>Finally, armed backing from Defence Minister Lin Biao and cultural mobilisation by Mao’s wife Jiang Qing made launching the assault possible in 1965–66. Lin’s distribution of the Little Red Book guaranteed PLA military backing around Beijing, while Jiang and Yao Wenyuan’s Shanghai attacks on Wu Han’s play Hai Rui Dismissed from Office enabled Mao to pass the May Sixteenth Circular purging Beijing mayor Peng Zhen and swim the Yangtze River. Consequently, these radical allies gave Mao the power base needed to launch the Cultural Revolution.</p>",
-              "verdict": "Level 4 (12/12) — Crisp, evidence-rich 3-aspect causal analysis with unmistakable PEEL bookends."
-            }
-          },
-          "model": "<p>One major reason Mao launched the Cultural Revolution in 1966 was the bitter power struggle between Mao, Liu Shaoqi, and Deng Xiaoping. Forced onto the Second Line after the Great Famine, Mao grew furious watching Head of State Liu and Party Secretary Deng run daily economic policy without consulting him—complaining Deng treated him like a \"dead ancestor\"—while their private family plots, village markets, and factory wage bonuses looked like returning capitalism. Therefore, Mao’s personal power struggle caused the Cultural Revolution because he needed an outside movement, signalled by his August 1966 \"Bombard the Headquarters\" poster and Sixteen Points, to regain supreme power and demote Liu behind Lin Biao.</p><p>A second decisive motive was Mao’s ideological drive for the purification of communism. Alarmed by Nikita Khrushchev’s Soviet reforms, Mao feared China’s youth were growing soft inside competitive city schools that favoured children of officials and doctors through exam cramming rather than teaching peasant labour values. When cautious moderate cadres quietly blunted his 1962 Socialist Education Movement and stalled his reform of education, Mao grew convinced only fierce mass upheaval could cleanse socialist faith. Thus, ideological purification caused Mao to launch the Cultural Revolution to test youth directly in class struggle.</p><p>Finally, armed backing from Defence Minister Lin Biao and cultural mobilisation by Mao’s wife Jiang Qing made launching the assault possible in 1965–66. Lin’s distribution of the Little Red Book guaranteed PLA military backing around Beijing, while Jiang and Yao Wenyuan’s Shanghai attacks on Wu Han’s play Hai Rui Dismissed from Office enabled Mao to pass the May Sixteenth Circular purging Beijing mayor Peng Zhen and swim the Yangtze River. Consequently, these radical allies gave Mao the power base needed to launch the Cultural Revolution.</p>"
-        }
-      ],
+            "model": "<p>One major reason Mao launched the Cultural Revolution in 1966 was the bitter power struggle between Mao, Liu Shaoqi, and Deng Xiaoping. Forced onto the Second Line after the Great Famine, Mao grew furious watching Head of State Liu and Party Secretary Deng run daily economic policy without consulting him—complaining Deng treated him like a \"dead ancestor\"—while their private family plots, village markets, and factory wage bonuses looked like returning capitalism. Therefore, Mao’s personal power struggle caused the Cultural Revolution because he needed an outside movement, signalled by his August 1966 \"Bombard the Headquarters\" poster and Sixteen Points, to regain supreme power and demote Liu behind Lin Biao.</p><p>A second decisive motive was Mao’s ideological drive for the purification of communism. Alarmed by Nikita Khrushchev’s Soviet reforms, Mao feared China’s youth were growing soft inside competitive city schools that favoured children of officials and doctors through exam cramming rather than teaching peasant labour values. When cautious moderate cadres quietly blunted his 1962 Socialist Education Movement and stalled his reform of education, Mao grew convinced only fierce mass upheaval could cleanse socialist faith. Thus, ideological purification caused Mao to launch the Cultural Revolution to test youth directly in class struggle.</p><p>Finally, armed backing from Defence Minister Lin Biao and cultural mobilisation by Mao’s wife Jiang Qing made launching the assault possible in 1965–66. Lin’s distribution of the Little Red Book guaranteed PLA military backing around Beijing, while Jiang and Yao Wenyuan’s Shanghai attacks on Wu Han’s play Hai Rui Dismissed from Office enabled Mao to pass the May Sixteenth Circular purging Beijing mayor Peng Zhen and swim the Yangtze River. Consequently, these radical allies gave Mao the power base needed to launch the Cultural Revolution.</p>"
+          }
+        ]
+      },
       "teacher_notes": {
         "primer": "KT 3.1 examines why Mao launched the Cultural Revolution in 1966, weighing his personal power struggle against Liu Shaoqi and Deng Xiaoping alongside his genuine ideological drive to purify communism through the Socialist Education Movement and education reform.",
         "curriculum_link": "Key topic 3: The Cultural Revolution and its aftermath, 1966–76 — 1. Reasons for the Cultural Revolution.",
@@ -11535,19 +11484,19 @@ window.UNIT_DATA = {
               "kicker": "KT 3.1 • PURIFICATION OF COMMUNISM",
               "steps": [
                 {
-                  "label": "Purification…",
+                  "label": "Purification",
                   "sub1": "1962–1965",
-                  "sub2": "Fear of Soviet so…"
+                  "sub2": "Fear Soviet softness"
                 },
                 {
                   "label": "Key Driver",
-                  "sub1": "Mao & Urban Unive…",
-                  "sub2": "Socialist Ed & Sc…"
+                  "sub1": "Mao & Universities",
+                  "sub2": "Socialist Ed Drive"
                 },
                 {
                   "label": "Causal Shift",
-                  "sub1": "Blocked inside Be…",
-                  "sub2": "Purification of c…"
+                  "sub1": "Blocked in Beijing",
+                  "sub2": "Socialist Education"
                 }
               ]
             }
@@ -11591,12 +11540,12 @@ window.UNIT_DATA = {
               "rightHeader": "✗ IMPACT / RESISTANCE",
               "leftItems": [
                 {
-                  "title": "Mao, Wu Han & Peng…",
+                  "title": "Mao, Wu Han & Peng",
                   "sub": "May 16 Circular"
                 },
                 {
                   "title": "Core Measure",
-                  "sub": "Attack on Hai Rui play,…"
+                  "sub": "Hai Rui play & May purge"
                 }
               ],
               "rightItems": [
@@ -11811,18 +11760,6 @@ window.UNIT_DATA = {
           "id": "lesson_9_fc_6",
           "front": "Bombard the Headquarters",
           "back": "Mao’s August 1966 big-character poster accusing senior CCP leaders of suppressing student protesters."
-        }
-      ],
-      "tasks": [
-        {
-          "id": "lesson_9_task_1",
-          "title": "Verso 5-Stage Chronological Spine",
-          "instruction": "Complete the 5-stage causal table using paragraphs from Blocks 1–5."
-        },
-        {
-          "id": "lesson_9_task_2",
-          "title": "Recto Topic-Led Deep Thinking Task",
-          "instruction": "Answer all 5 Cornell Stage Questions and complete the Paper 3 written practice on KT 3.1: Reasons for the Cultural Revolution, 1962–66."
         }
       ],
       "utility_starters": [
@@ -12522,107 +12459,112 @@ window.UNIT_DATA = {
           "explanation": "Burning the British mission in Beijing in 1967 showed how severely anarchy had engulfed China."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "mc_l10_exam_q1",
-          "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1)",
-          "type": "edexcel_inference_4",
-          "question_type": "Edexcel Paper 3 Q1 Source Inference (4m)",
-          "marks": 4,
-          "spag_marks": 0,
-          "time_minutes": 5,
-          "paperCode": "Edexcel Paper 3 (1HI0/32)",
-          "inWorkbook": true,
-          "workbook_badge": "Workbook Task A · Q1 Inference (4m)",
-          "provenance_pill": "Source A · Jiang Qing, Zhou & Red Guards (Dec 1966)",
-          "question": "Give two things you can infer from Source A about how the leadership supported the Red Guards in late 1966.",
-          "source_stimuli": [
-            {
-              "label": "Source A",
-              "image": "/images/maos_china/l10_s1_jiang_qing_zhou_red_guards.jpg",
-              "caption": "Jiang Qing, Zhou Enlai, and Kang Sheng meeting Red Guards in Beijing, December 1966 (Public Domain)."
-            }
-          ],
-          "prompt": "Make two distinct inferences in your own words backed by visual details from Source A.",
-          "examiner_tip": "Focus purely on what can be deduced visually from Source A without adding external facts.",
-          "scaffolding": [
-            "Inference 1: High-level personal approval/unity with students + shared open car/smiles detail.",
-            "Inference 2: Huge organised scale of youth backing + dense applauding crowds detail."
-          ],
-          "model_tiers": {
-            "tier_1m": {
-              "title": "1/4 Surface Description",
-              "score": "1 / 4 Marks",
-              "level": "Level 1 (Description)",
-              "text": "<p>Source A shows Jiang Qing and Zhou Enlai riding in an open car wearing coats while a large crowd watches them.</p>",
-              "verdict": "Level 1 (1/4) — Describes the photo without making inferences."
+      "exam_practice": {
+        "title": "Edexcel GCSE (9–1) Paper 3 (1HI0/32) Exam Practice",
+        "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1) + 12 marks · 18 mins (Edexcel Paper 3 Q2)",
+        "paper_code": "1HI0/32",
+        "questions": [
+          {
+            "id": "mc_l10_exam_q1",
+            "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1)",
+            "type": "edexcel_inference_4",
+            "question_type": "Edexcel Paper 3 Q1 Source Inference (4m)",
+            "marks": 4,
+            "spag_marks": 0,
+            "time_minutes": 5,
+            "paperCode": "Edexcel Paper 3 (1HI0/32)",
+            "inWorkbook": true,
+            "workbook_badge": "Workbook Task A · Q1 Inference (4m)",
+            "provenance_pill": "Source A · Jiang Qing, Zhou & Red Guards (Dec 1966)",
+            "question": "Give two things you can infer from Source A about how the leadership supported the Red Guards in late 1966.",
+            "source_stimuli": [
+              {
+                "label": "Source A",
+                "image": "/images/maos_china/l10_s1_jiang_qing_zhou_red_guards.jpg",
+                "caption": "Jiang Qing, Zhou Enlai, and Kang Sheng meeting Red Guards in Beijing, December 1966 (Public Domain)."
+              }
+            ],
+            "prompt": "Make two distinct inferences in your own words backed by visual details from Source A.",
+            "examiner_tip": "Focus purely on what can be deduced visually from Source A without adding external facts.",
+            "scaffolding": [
+              "Inference 1: High-level personal approval/unity with students + shared open car/smiles detail.",
+              "Inference 2: Huge organised scale of youth backing + dense applauding crowds detail."
+            ],
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Surface Description",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Description)",
+                "text": "<p>Source A shows Jiang Qing and Zhou Enlai riding in an open car wearing coats while a large crowd watches them.</p>",
+                "verdict": "Level 1 (1/4) — Describes the photo without making inferences."
+              },
+              "tier_2m": {
+                "title": "2/4 One Supported Inference",
+                "score": "2 / 4 Marks",
+                "level": "Level 2 (Partial)",
+                "text": "<p>I can infer that top Chinese leaders wanted to show strong public approval of the Red Guards. This is shown by Jiang Qing and Zhou Enlai smiling and applauding from an open car right beside them.</p>",
+                "verdict": "Level 2 (2/4) — One valid supported inference; needs a second distinct inference for full marks."
+              },
+              "tier_4m": {
+                "title": "4/4 Two Supported Inferences",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 (Full Marks)",
+                "text": "<p>First, I can infer that top Beijing leaders actively encouraged Red Guard loyalty by sharing the spotlight with them. This is shown in Source A by Jiang Qing, Zhou Enlai, and Kang Sheng riding warmly in an open parade car applauding Red Guards.</p><p>Second, I can infer that the movement commanded vast enthusiastic youth participation. This is shown by packed rows of uniformed young people cheering and waving around the motorcade.</p>",
+                "verdict": "Level 2 (4/4) — Two distinct, clearly supported inferences drawn directly from Source A."
+              }
             },
-            "tier_2m": {
-              "title": "2/4 One Supported Inference",
-              "score": "2 / 4 Marks",
-              "level": "Level 2 (Partial)",
-              "text": "<p>I can infer that top Chinese leaders wanted to show strong public approval of the Red Guards. This is shown by Jiang Qing and Zhou Enlai smiling and applauding from an open car right beside them.</p>",
-              "verdict": "Level 2 (2/4) — One valid supported inference; needs a second distinct inference for full marks."
-            },
-            "tier_4m": {
-              "title": "4/4 Two Supported Inferences",
-              "score": "4 / 4 Marks",
-              "level": "Level 2 (Full Marks)",
-              "text": "<p>First, I can infer that top Beijing leaders actively encouraged Red Guard loyalty by sharing the spotlight with them. This is shown in Source A by Jiang Qing, Zhou Enlai, and Kang Sheng riding warmly in an open parade car applauding Red Guards.</p><p>Second, I can infer that the movement commanded vast enthusiastic youth participation. This is shown by packed rows of uniformed young people cheering and waving around the motorcade.</p>",
-              "verdict": "Level 2 (4/4) — Two distinct, clearly supported inferences drawn directly from Source A."
-            }
+            "model": "<p>First, I can infer that top Beijing leaders actively encouraged Red Guard loyalty by sharing the spotlight with them. This is shown in Source A by Jiang Qing, Zhou Enlai, and Kang Sheng riding warmly in an open parade car applauding Red Guards.</p><p>Second, I can infer that the movement commanded vast enthusiastic youth participation. This is shown by packed rows of uniformed young people cheering and waving around the motorcade.</p>"
           },
-          "model": "<p>First, I can infer that top Beijing leaders actively encouraged Red Guard loyalty by sharing the spotlight with them. This is shown in Source A by Jiang Qing, Zhou Enlai, and Kang Sheng riding warmly in an open parade car applauding Red Guards.</p><p>Second, I can infer that the movement commanded vast enthusiastic youth participation. This is shown by packed rows of uniformed young people cheering and waving around the motorcade.</p>"
-        },
-        {
-          "id": "mc_l10_exam_q2",
-          "tariff": "12 marks · 18 mins (Edexcel Paper 3 Q2)",
-          "type": "edexcel_12m_explain",
-          "question_type": "Edexcel Paper 3 Q2 Explain Why (12m)",
-          "marks": 12,
-          "spag_marks": 0,
-          "time_minutes": 18,
-          "paperCode": "Edexcel Paper 3 (1HI0/32)",
-          "inWorkbook": true,
-          "workbook_badge": "Workbook Task B · Q2 Explain Why (12m)",
-          "question": "Explain why Red Guard actions led to widespread cultural destruction and the growth of anarchy between 1966 and 1968.",
-          "stimulus": [
-            "Mao’s hold on young people and the mass rallies of 1966",
-            "Jiang Qing and the attack on the CCP"
-          ],
-          "prompt": "Write 3 PEEL paragraphs covering Mao’s hold on youth/1966 rallies, Jiang Qing’s attack on the CCP, and the Four Olds/Red Terror factional splits.",
-          "examiner_tip": "Connect all three factors directly to WHY destruction and anarchy escalated across 1966–68.",
-          "scaffolding": [
-            "Paragraph 1 — Mao’s Hold & 1966 Rallies: 11m youths, free trains, Song Binbin armband, closed schools & police told not to stop them.",
-            "Paragraph 2 — Jiang Qing & Attack on the CCP: Targeting ministries/mayors, Jan 1967 Shanghai Storm & dismantling Party order.",
-            "Paragraph 3 — Beyond Stimuli (Four Olds, Terror & Factional Guns): Qufu/book burning, Lao She’s death & rival gangs looting PLA weapons in Wuhan."
-          ],
-          "model_tiers": {
-            "tier_4m": {
-              "title": "4–5/12 Simple Summary",
-              "score": "5 / 12 Marks",
-              "level": "Level 2 (Description)",
-              "text": "<p>Red Guard actions caused widespread cultural destruction and anarchy across China because Mao praised student rebellion at eight Tiananmen Square mass rallies in 1966 while ordering police not to stop teenagers. Also, Jiang Qing urged students and rebel factory workers to attack Communist Party mayors. Soon Red Guards smashed the four olds and fought rival gangs using raided army guns.</p>",
-              "verdict": "Level 2 (5/12) — Accurate outline without developed explanation or specific historical evidence."
+          {
+            "id": "mc_l10_exam_q2",
+            "tariff": "12 marks · 18 mins (Edexcel Paper 3 Q2)",
+            "type": "edexcel_12m_explain",
+            "question_type": "Edexcel Paper 3 Q2 Explain Why (12m)",
+            "marks": 12,
+            "spag_marks": 0,
+            "time_minutes": 18,
+            "paperCode": "Edexcel Paper 3 (1HI0/32)",
+            "inWorkbook": true,
+            "workbook_badge": "Workbook Task B · Q2 Explain Why (12m)",
+            "question": "Explain why Red Guard actions led to widespread cultural destruction and the growth of anarchy between 1966 and 1968.",
+            "stimulus": [
+              "Mao’s hold on young people and the mass rallies of 1966",
+              "Jiang Qing and the attack on the CCP"
+            ],
+            "prompt": "Write 3 PEEL paragraphs covering Mao’s hold on youth/1966 rallies, Jiang Qing’s attack on the CCP, and the Four Olds/Red Terror factional splits.",
+            "examiner_tip": "Connect all three factors directly to WHY destruction and anarchy escalated across 1966–68.",
+            "scaffolding": [
+              "Paragraph 1 — Mao’s Hold & 1966 Rallies: 11m youths, free trains, Song Binbin armband, closed schools & police told not to stop them.",
+              "Paragraph 2 — Jiang Qing & Attack on the CCP: Targeting ministries/mayors, Jan 1967 Shanghai Storm & dismantling Party order.",
+              "Paragraph 3 — Beyond Stimuli (Four Olds, Terror & Factional Guns): Qufu/book burning, Lao She’s death & rival gangs looting PLA weapons in Wuhan."
+            ],
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4–5/12 Simple Summary",
+                "score": "5 / 12 Marks",
+                "level": "Level 2 (Description)",
+                "text": "<p>Red Guard actions caused widespread cultural destruction and anarchy across China because Mao praised student rebellion at eight Tiananmen Square mass rallies in 1966 while ordering police not to stop teenagers. Also, Jiang Qing urged students and rebel factory workers to attack Communist Party mayors. Soon Red Guards smashed the four olds and fought rival gangs using raided army guns.</p>",
+                "verdict": "Level 2 (5/12) — Accurate outline without developed explanation or specific historical evidence."
+              },
+              "tier_8m": {
+                "title": "8/12 Clear Detail, Thin Bookends",
+                "score": "8 / 12 Marks",
+                "level": "Level 3 (Developed Explanation)",
+                "text": "<p>First, Mao’s extraordinary hold on young people removed all legal, school, and parental restraints across urban China. Shutting secondary schools and universities while granting free train travel brought eleven million excited teenagers to eight mass rallies in Tiananmen Square, where teenager Song Binbin pinned a Red Guard armband onto Mao’s sleeve and thrilling slogans like \"To rebel is justified!\" turned pupils into fearless zealots while police stayed back.</p><p>Second, Jiang Qing and the direct attack on the CCP broke provincial authority everywhere. Urging Red Guards and rebel factory crews through fierce speeches and dazibao wall posters to remove \"capitalist roaders\" triggered Shanghai’s January Storm in 1967, where elected mayors, provincial governors, and Long March generals were spat upon and paraded in dunce caps.</p><p>Third, smashing the four olds escalated rapidly into violent Red Terror and factional armed warfare. Teenagers burnt antique libraries, battered Qufu’s ancient Temple of Confucius, beat beloved novelist Lao She to suicide, and raided PLA depots to fight street battles across Wuhan.</p>",
+                "verdict": "Level 3 (8/12) — Solid 3-aspect explanation; explicit causal bookend wrap-ups lift to Level 4."
+              },
+              "tier_12m": {
+                "title": "12/12 Full Analytical PEEL",
+                "score": "12 / 12 Marks",
+                "level": "Level 4 (Sustained Causal Analysis)",
+                "text": "<p>One major reason Red Guard actions produced widespread cultural destruction and anarchy was Mao’s immense hold on young people during the mass rallies of 1966. Closing schools and offering free train travel brought eleven million weeping, devoted teenagers to eight Tiananmen Square rallies, where Song Binbin’s armband and Mao’s thrilling slogan \"To rebel is justified!\" turned schoolchildren into unchecked zealots. Because Beijing ordered police strictly not to interfere with students, youths faced zero legal boundaries. Therefore, Mao’s hold on youth caused cultural destruction and anarchy by freeing millions of teenagers from teachers, parents, and local policing.</p><p>A second decisive cause was Jiang Qing and the direct attack on the CCP. Steering the Central Cultural Revolution Group, Jiang urged students and rebel workers through dazibao posters and speeches to seize government offices and topple \"capitalist roaders\"—climaxing in Shanghai’s January Storm of 1967. Parading mayors, governors, and Long March commanders in dunce caps shattered everyday civic government across provinces. Thus, Jiang Qing’s attack on the CCP fuelled anarchy by dismantling local authorities capable of keeping public peace.</p><p>Finally, Red Guard attacks on the four olds—old ideas, culture, customs, and habits—spiralled violently into Red Terror and factional warfare. After burning books and porcelain, tearing down Wing On shop signs, and vandalising Qufu’s Temple of Confucius—while driving novelist Lao She and thousands of teachers to death in jet-plane struggle sessions—competing Red Guard gangs turned on one another in 1967. Raiding PLA weapons depots to fight bloody artillery battles in Chongqing and Wuhan proved factional Red Terror had plunged China into anarchy by 1968.</p>",
+                "verdict": "Level 4 (12/12) — Rich 3-aspect causal analysis with exact details and unmistakable PEEL bookends."
+              }
             },
-            "tier_8m": {
-              "title": "8/12 Clear Detail, Thin Bookends",
-              "score": "8 / 12 Marks",
-              "level": "Level 3 (Developed Explanation)",
-              "text": "<p>First, Mao’s extraordinary hold on young people removed all legal, school, and parental restraints across urban China. Shutting secondary schools and universities while granting free train travel brought eleven million excited teenagers to eight mass rallies in Tiananmen Square, where teenager Song Binbin pinned a Red Guard armband onto Mao’s sleeve and thrilling slogans like \"To rebel is justified!\" turned pupils into fearless zealots while police stayed back.</p><p>Second, Jiang Qing and the direct attack on the CCP broke provincial authority everywhere. Urging Red Guards and rebel factory crews through fierce speeches and dazibao wall posters to remove \"capitalist roaders\" triggered Shanghai’s January Storm in 1967, where elected mayors, provincial governors, and Long March generals were spat upon and paraded in dunce caps.</p><p>Third, smashing the four olds escalated rapidly into violent Red Terror and factional armed warfare. Teenagers burnt antique libraries, battered Qufu’s ancient Temple of Confucius, beat beloved novelist Lao She to suicide, and raided PLA depots to fight street battles across Wuhan.</p>",
-              "verdict": "Level 3 (8/12) — Solid 3-aspect explanation; explicit causal bookend wrap-ups lift to Level 4."
-            },
-            "tier_12m": {
-              "title": "12/12 Full Analytical PEEL",
-              "score": "12 / 12 Marks",
-              "level": "Level 4 (Sustained Causal Analysis)",
-              "text": "<p>One major reason Red Guard actions produced widespread cultural destruction and anarchy was Mao’s immense hold on young people during the mass rallies of 1966. Closing schools and offering free train travel brought eleven million weeping, devoted teenagers to eight Tiananmen Square rallies, where Song Binbin’s armband and Mao’s thrilling slogan \"To rebel is justified!\" turned schoolchildren into unchecked zealots. Because Beijing ordered police strictly not to interfere with students, youths faced zero legal boundaries. Therefore, Mao’s hold on youth caused cultural destruction and anarchy by freeing millions of teenagers from teachers, parents, and local policing.</p><p>A second decisive cause was Jiang Qing and the direct attack on the CCP. Steering the Central Cultural Revolution Group, Jiang urged students and rebel workers through dazibao posters and speeches to seize government offices and topple \"capitalist roaders\"—climaxing in Shanghai’s January Storm of 1967. Parading mayors, governors, and Long March commanders in dunce caps shattered everyday civic government across provinces. Thus, Jiang Qing’s attack on the CCP fuelled anarchy by dismantling local authorities capable of keeping public peace.</p><p>Finally, Red Guard attacks on the four olds—old ideas, culture, customs, and habits—spiralled violently into Red Terror and factional warfare. After burning books and porcelain, tearing down Wing On shop signs, and vandalising Qufu’s Temple of Confucius—while driving novelist Lao She and thousands of teachers to death in jet-plane struggle sessions—competing Red Guard gangs turned on one another in 1967. Raiding PLA weapons depots to fight bloody artillery battles in Chongqing and Wuhan proved factional Red Terror had plunged China into anarchy by 1968.</p>",
-              "verdict": "Level 4 (12/12) — Rich 3-aspect causal analysis with exact details and unmistakable PEEL bookends."
-            }
-          },
-          "model": "<p>One major reason Red Guard actions produced widespread cultural destruction and anarchy was Mao’s immense hold on young people during the mass rallies of 1966. Closing schools and offering free train travel brought eleven million weeping, devoted teenagers to eight Tiananmen Square rallies, where Song Binbin’s armband and Mao’s thrilling slogan \"To rebel is justified!\" turned schoolchildren into unchecked zealots. Because Beijing ordered police strictly not to interfere with students, youths faced zero legal boundaries. Therefore, Mao’s hold on youth caused cultural destruction and anarchy by freeing millions of teenagers from teachers, parents, and local policing.</p><p>A second decisive cause was Jiang Qing and the direct attack on the CCP. Steering the Central Cultural Revolution Group, Jiang urged students and rebel workers through dazibao posters and speeches to seize government offices and topple \"capitalist roaders\"—climaxing in Shanghai’s January Storm of 1967. Parading mayors, governors, and Long March commanders in dunce caps shattered everyday civic government across provinces. Thus, Jiang Qing’s attack on the CCP fuelled anarchy by dismantling local authorities capable of keeping public peace.</p><p>Finally, Red Guard attacks on the four olds—old ideas, culture, customs, and habits—spiralled violently into Red Terror and factional warfare. After burning books and porcelain, tearing down Wing On shop signs, and vandalising Qufu’s Temple of Confucius—while driving novelist Lao She and thousands of teachers to death in jet-plane struggle sessions—competing Red Guard gangs turned on one another in 1967. Raiding PLA weapons depots to fight bloody artillery battles in Chongqing and Wuhan proved factional Red Terror had plunged China into anarchy by 1968.</p>"
-        }
-      ],
+            "model": "<p>One major reason Red Guard actions produced widespread cultural destruction and anarchy was Mao’s immense hold on young people during the mass rallies of 1966. Closing schools and offering free train travel brought eleven million weeping, devoted teenagers to eight Tiananmen Square rallies, where Song Binbin’s armband and Mao’s thrilling slogan \"To rebel is justified!\" turned schoolchildren into unchecked zealots. Because Beijing ordered police strictly not to interfere with students, youths faced zero legal boundaries. Therefore, Mao’s hold on youth caused cultural destruction and anarchy by freeing millions of teenagers from teachers, parents, and local policing.</p><p>A second decisive cause was Jiang Qing and the direct attack on the CCP. Steering the Central Cultural Revolution Group, Jiang urged students and rebel workers through dazibao posters and speeches to seize government offices and topple \"capitalist roaders\"—climaxing in Shanghai’s January Storm of 1967. Parading mayors, governors, and Long March commanders in dunce caps shattered everyday civic government across provinces. Thus, Jiang Qing’s attack on the CCP fuelled anarchy by dismantling local authorities capable of keeping public peace.</p><p>Finally, Red Guard attacks on the four olds—old ideas, culture, customs, and habits—spiralled violently into Red Terror and factional warfare. After burning books and porcelain, tearing down Wing On shop signs, and vandalising Qufu’s Temple of Confucius—while driving novelist Lao She and thousands of teachers to death in jet-plane struggle sessions—competing Red Guard gangs turned on one another in 1967. Raiding PLA weapons depots to fight bloody artillery battles in Chongqing and Wuhan proved factional Red Terror had plunged China into anarchy by 1968.</p>"
+          }
+        ]
+      },
       "teacher_notes": {
         "primer": "KT 3.2 traces how Mao’s eight mass rallies of 1966 unleashed eleven million teenage Red Guards against the \"four olds,\" how Jiang Qing directed attacks against CCP offices, and how violent Red Terror and factional weapon raids spiralled into anarchy by 1967–68.",
         "curriculum_link": "Key topic 3: The Cultural Revolution and its aftermath, 1966–76 — 2. The Red Guards and the Red Terror.",
@@ -12718,19 +12660,19 @@ window.UNIT_DATA = {
               "kicker": "KT 3.2 • FOUR OLDS & DESTRUCTION",
               "steps": [
                 {
-                  "label": "Four Olds & D…",
+                  "label": "Four Olds",
                   "sub1": "Aug–Dec 1966",
-                  "sub2": "Smashed shop sign…"
+                  "sub2": "Shop signs smashed"
                 },
                 {
                   "label": "Key Driver",
                   "sub1": "Urban Red Guards",
-                  "sub2": "Qufu & Signs Smas…"
+                  "sub2": "Qufu & Signs Smashed"
                 },
                 {
                   "label": "Causal Shift",
-                  "sub1": "Turning from reli…",
-                  "sub2": "Red Guard attacks…"
+                  "sub1": "Turned on officials",
+                  "sub2": "Red Guard attacks"
                 }
               ]
             }
@@ -12774,12 +12716,12 @@ window.UNIT_DATA = {
               "rightHeader": "✗ IMPACT / RESISTANCE",
               "leftItems": [
                 {
-                  "title": "Red Guards & Black…",
-                  "sub": "Struggle Sessions • Lao…"
+                  "title": "Red Guards vs Victims",
+                  "sub": "Struggle Sessions"
                 },
                 {
                   "title": "Core Measure",
-                  "sub": "House raids, struggle s…"
+                  "sub": "House raids & beatings"
                 }
               ],
               "rightItems": [
@@ -12994,18 +12936,6 @@ window.UNIT_DATA = {
           "id": "lesson_10_fc_6",
           "front": "Lao She",
           "back": "Celebrated Beijing novelist and playwright who drowned himself in August 1966 after brutal Red Guard beatings."
-        }
-      ],
-      "tasks": [
-        {
-          "id": "lesson_10_task_1",
-          "title": "Verso 5-Stage Chronological Spine",
-          "instruction": "Complete the 5-stage causal table using paragraphs from Blocks 1–5."
-        },
-        {
-          "id": "lesson_10_task_2",
-          "title": "Recto Topic-Led Deep Thinking Task",
-          "instruction": "Answer all 5 Cornell Stage Questions and complete the Paper 3 written practice on KT 3.2: The Red Guards and the Red Terror, 1966–67."
         }
       ],
       "utility_starters": [
@@ -13714,107 +13644,112 @@ window.UNIT_DATA = {
           "explanation": "Restricting sideline plots and village markets left rural cash incomes flat."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "mc_l11_exam_q1",
-          "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1)",
-          "type": "edexcel_inference_4",
-          "question_type": "Edexcel Paper 3 Q1 Source Inference (4m)",
-          "marks": 4,
-          "spag_marks": 0,
-          "time_minutes": 5,
-          "paperCode": "Edexcel Paper 3 (1HI0/32)",
-          "inWorkbook": true,
-          "workbook_badge": "Workbook Task A · Q1 Inference (4m)",
-          "provenance_pill": "Source A · Smash Economism Poster (1967)",
-          "question": "Give two things you can infer from Source A about Cultural Revolution attitudes toward industrial wages and bonuses.",
-          "source_stimuli": [
-            {
-              "label": "Source A",
-              "image": "/images/maos_china/l11_s2_smash_economism_poster_1967.jpg",
-              "caption": "1967 poster \"Smash Economism\" attacking industrial wage bonuses (Public Domain)."
-            }
-          ],
-          "prompt": "Make two distinct inferences in your own words backed by visual details from Source A.",
-          "examiner_tip": "Do not bring in 1967 industrial drop figures; infer strictly from what Source A shows.",
-          "scaffolding": [
-            "Inference 1: Hostility toward cash bonuses as corrupt + tiny figures clutching banknotes detail.",
-            "Inference 2: Demand to sweep away material incentives completely + giant worker with broom/slogan detail."
-          ],
-          "model_tiers": {
-            "tier_1m": {
-              "title": "1/4 Surface Description",
-              "score": "1 / 4 Marks",
-              "level": "Level 1 (Description)",
-              "text": "<p>Source A is a poster showing a large worker holding a broom and sweeping away small men carrying banknotes on the ground.</p>",
-              "verdict": "Level 1 (1/4) — Describes the visual poster without making inferences."
+      "exam_practice": {
+        "title": "Edexcel GCSE (9–1) Paper 3 (1HI0/32) Exam Practice",
+        "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1) + 12 marks · 18 mins (Edexcel Paper 3 Q2)",
+        "paper_code": "1HI0/32",
+        "questions": [
+          {
+            "id": "mc_l11_exam_q1",
+            "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1)",
+            "type": "edexcel_inference_4",
+            "question_type": "Edexcel Paper 3 Q1 Source Inference (4m)",
+            "marks": 4,
+            "spag_marks": 0,
+            "time_minutes": 5,
+            "paperCode": "Edexcel Paper 3 (1HI0/32)",
+            "inWorkbook": true,
+            "workbook_badge": "Workbook Task A · Q1 Inference (4m)",
+            "provenance_pill": "Source A · Smash Economism Poster (1967)",
+            "question": "Give two things you can infer from Source A about Cultural Revolution attitudes toward industrial wages and bonuses.",
+            "source_stimuli": [
+              {
+                "label": "Source A",
+                "image": "/images/maos_china/l11_s2_smash_economism_poster_1967.jpg",
+                "caption": "1967 poster \"Smash Economism\" attacking industrial wage bonuses (Public Domain)."
+              }
+            ],
+            "prompt": "Make two distinct inferences in your own words backed by visual details from Source A.",
+            "examiner_tip": "Do not bring in 1967 industrial drop figures; infer strictly from what Source A shows.",
+            "scaffolding": [
+              "Inference 1: Hostility toward cash bonuses as corrupt + tiny figures clutching banknotes detail.",
+              "Inference 2: Demand to sweep away material incentives completely + giant worker with broom/slogan detail."
+            ],
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Surface Description",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Description)",
+                "text": "<p>Source A is a poster showing a large worker holding a broom and sweeping away small men carrying banknotes on the ground.</p>",
+                "verdict": "Level 1 (1/4) — Describes the visual poster without making inferences."
+              },
+              "tier_2m": {
+                "title": "2/4 One Supported Inference",
+                "score": "2 / 4 Marks",
+                "level": "Level 2 (Partial)",
+                "text": "<p>I can infer from Source A that Cultural Revolution radicals condemned extra cash wage bonuses as greedy capitalist corruption. This is shown in the poster by tiny cartoon enemies clutching bundles of banknotes like pests beneath the big broom.</p>",
+                "verdict": "Level 2 (2/4) — One supported inference; needs a second distinct point for full marks."
+              },
+              "tier_4m": {
+                "title": "4/4 Two Supported Inferences",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 (Full Marks)",
+                "text": "<p>First, I can infer that Cultural Revolution radicals condemned extra wage bonuses as selfish capitalist corruption. This is shown in Source A by tiny cartoon enemies clinging greedily to bundles of banknotes.</p><p>Second, I can infer that Maoist propaganda expected loyal workers to wipe out material incentives completely. This is shown by the towering worker forcefully sweeping the cash-holders away under the slogan \"Smash Economism.\"</p>",
+                "verdict": "Level 2 (4/4) — Two distinct, clearly supported inferences drawn directly from Source A."
+              }
             },
-            "tier_2m": {
-              "title": "2/4 One Supported Inference",
-              "score": "2 / 4 Marks",
-              "level": "Level 2 (Partial)",
-              "text": "<p>I can infer from Source A that Cultural Revolution radicals condemned extra cash wage bonuses as greedy capitalist corruption. This is shown in the poster by tiny cartoon enemies clutching bundles of banknotes like pests beneath the big broom.</p>",
-              "verdict": "Level 2 (2/4) — One supported inference; needs a second distinct point for full marks."
-            },
-            "tier_4m": {
-              "title": "4/4 Two Supported Inferences",
-              "score": "4 / 4 Marks",
-              "level": "Level 2 (Full Marks)",
-              "text": "<p>First, I can infer that Cultural Revolution radicals condemned extra wage bonuses as selfish capitalist corruption. This is shown in Source A by tiny cartoon enemies clinging greedily to bundles of banknotes.</p><p>Second, I can infer that Maoist propaganda expected loyal workers to wipe out material incentives completely. This is shown by the towering worker forcefully sweeping the cash-holders away under the slogan \"Smash Economism.\"</p>",
-              "verdict": "Level 2 (4/4) — Two distinct, clearly supported inferences drawn directly from Source A."
-            }
+            "model": "<p>First, I can infer that Cultural Revolution radicals condemned extra wage bonuses as selfish capitalist corruption. This is shown in Source A by tiny cartoon enemies clinging greedily to bundles of banknotes.</p><p>Second, I can infer that Maoist propaganda expected loyal workers to wipe out material incentives completely. This is shown by the towering worker forcefully sweeping the cash-holders away under the slogan \"Smash Economism.\"</p>"
           },
-          "model": "<p>First, I can infer that Cultural Revolution radicals condemned extra wage bonuses as selfish capitalist corruption. This is shown in Source A by tiny cartoon enemies clinging greedily to bundles of banknotes.</p><p>Second, I can infer that Maoist propaganda expected loyal workers to wipe out material incentives completely. This is shown by the towering worker forcefully sweeping the cash-holders away under the slogan \"Smash Economism.\"</p>"
-        },
-        {
-          "id": "mc_l11_exam_q2",
-          "tariff": "12 marks · 18 mins (Edexcel Paper 3 Q2)",
-          "type": "edexcel_12m_explain",
-          "question_type": "Edexcel Paper 3 Q2 Explain Why (12m)",
-          "marks": 12,
-          "spag_marks": 0,
-          "time_minutes": 18,
-          "paperCode": "Edexcel Paper 3 (1HI0/32)",
-          "inWorkbook": true,
-          "workbook_badge": "Workbook Task B · Q2 Explain Why (12m)",
-          "question": "Explain why the Cultural Revolution had damaging effects on China between 1966 and 1971.",
-          "stimulus": [
-            "Political effects, including the purging of the CCP and the fall of Lin Biao",
-            "Social and economic effects"
-          ],
-          "prompt": "Write 3 PEEL paragraphs separating political purges (CCP/Liu/Deng/Lin Biao), social/education collapse, and economic damage to industry/technicians/farming.",
-          "examiner_tip": "Keep political, social/educational, and economic effects sharply separated across 3 PEEL paragraphs.",
-          "scaffolding": [
-            "Paragraph 1 — Political Effects: 60%+ CCP purged, Liu Shaoqi’s 1969 death, Deng’s exile & Lin Biao’s 1971 crash destroying public faith.",
-            "Paragraph 2 — Social Effects & Education: Universities closed 4 years, 130m missed schooling, Lost Generation & split families.",
-            "Paragraph 3 — Economic Effects: 14% industrial drop in 1967, removal of technicians, clogged rail & 17m youths straining farming."
-          ],
-          "model_tiers": {
-            "tier_4m": {
-              "title": "4–5/12 Simple Summary",
-              "score": "5 / 12 Marks",
-              "level": "Level 2 (Description)",
-              "text": "<p>The Cultural Revolution badly damaged China politically because Head of State Liu Shaoqi died untreated in jail, Deng Xiaoping was banished to repair tractors, and Marshal Lin Biao died in a 1971 plane crash over Mongolia. Socially, universities shut down for four years so millions missed proper schooling. Economically, factories lost trained technicians to sweep floors and industrial output fell sharply.</p>",
-              "verdict": "Level 2 (5/12) — Accurate outline without developed explanation or bookend links."
+          {
+            "id": "mc_l11_exam_q2",
+            "tariff": "12 marks · 18 mins (Edexcel Paper 3 Q2)",
+            "type": "edexcel_12m_explain",
+            "question_type": "Edexcel Paper 3 Q2 Explain Why (12m)",
+            "marks": 12,
+            "spag_marks": 0,
+            "time_minutes": 18,
+            "paperCode": "Edexcel Paper 3 (1HI0/32)",
+            "inWorkbook": true,
+            "workbook_badge": "Workbook Task B · Q2 Explain Why (12m)",
+            "question": "Explain why the Cultural Revolution had damaging effects on China between 1966 and 1971.",
+            "stimulus": [
+              "Political effects, including the purging of the CCP and the fall of Lin Biao",
+              "Social and economic effects"
+            ],
+            "prompt": "Write 3 PEEL paragraphs separating political purges (CCP/Liu/Deng/Lin Biao), social/education collapse, and economic damage to industry/technicians/farming.",
+            "examiner_tip": "Keep political, social/educational, and economic effects sharply separated across 3 PEEL paragraphs.",
+            "scaffolding": [
+              "Paragraph 1 — Political Effects: 60%+ CCP purged, Liu Shaoqi’s 1969 death, Deng’s exile & Lin Biao’s 1971 crash destroying public faith.",
+              "Paragraph 2 — Social Effects & Education: Universities closed 4 years, 130m missed schooling, Lost Generation & split families.",
+              "Paragraph 3 — Economic Effects: 14% industrial drop in 1967, removal of technicians, clogged rail & 17m youths straining farming."
+            ],
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4–5/12 Simple Summary",
+                "score": "5 / 12 Marks",
+                "level": "Level 2 (Description)",
+                "text": "<p>The Cultural Revolution badly damaged China politically because Head of State Liu Shaoqi died untreated in jail, Deng Xiaoping was banished to repair tractors, and Marshal Lin Biao died in a 1971 plane crash over Mongolia. Socially, universities shut down for four years so millions missed proper schooling. Economically, factories lost trained technicians to sweep floors and industrial output fell sharply.</p>",
+                "verdict": "Level 2 (5/12) — Accurate outline without developed explanation or bookend links."
+              },
+              "tier_8m": {
+                "title": "8/12 Clear Detail, Thin Bookends",
+                "score": "8 / 12 Marks",
+                "level": "Level 3 (Developed Explanation)",
+                "text": "<p>First, severe political effects crippled experienced Party leadership across Beijing and the provinces. Over sixty per cent of senior CCP cadres lost their posts to army-backed Revolutionary Committees; Head of State Liu Shaoqi died painfully in isolation in 1969, and Deng Xiaoping was exiled to repair tractors in Jiangxi while his son was crippled. When Mao’s named successor Marshal Lin Biao crashed over Mongolia in September 1971 after the alleged Project 571 plot, citizens lost faith in official propaganda.</p><p>Second, social effects devastated China’s family trust and formal education. Universities stayed shut for four years, entrance exams remained cancelled until 1977, and 130 million young people missed regular schooling, leaving a \"Lost Generation\" critically short of qualified teachers, doctors, and scientists.</p><p>Third, chaotic economic effects hurt both urban factories and rural communes. Clogged rail lines hauling Red Guards, banned wage bonuses, and removing skilled technicians to sweep factory floors cut industrial output fourteen per cent in 1967, while exiling 17 million urban youths strained rural food.</p>",
+                "verdict": "Level 3 (8/12) — Solid 3-aspect explanation; explicit causal bookend wrap-ups lift to Level 4."
+              },
+              "tier_12m": {
+                "title": "12/12 Full Analytical PEEL",
+                "score": "12 / 12 Marks",
+                "level": "Level 4 (Sustained Causal Analysis)",
+                "text": "<p>One major reason the Cultural Revolution had damaging effects on China between 1966 and 1971 was severe political upheaval inside leadership. Purging over sixty per cent of senior CCP officials left ministries paralysed behind army-dominated Revolutionary Committees; Head of State Liu Shaoqi suffered brutal beatings and died untreated in a Kaifeng cell in 1969 while Deng Xiaoping was exiled to repair tractors in Jiangxi. Worse still, after naming Marshal Lin Biao his constitutional heir at the Ninth Party Congress in 1969, Mao’s suspicion drove Lin to flee and die in a September 1971 Trident crash over Mongolia, shattering public faith. Therefore, political purges and Lin Biao’s fall caused deep damage by destroying capable government and regime credibility.</p><p>A second deep injury came through social effects, especially the near-total collapse of formal education. Mutual suspicion poisoned families as children denounced parents at street rallies, while universities shut completely for four years and entrance exams stayed cancelled until 1977. Roughly 130 million young people lost regular schooling as political class labels replaced academic merit. Consequently, social and educational disruption had damaging effects by leaving China with a scarred \"Lost Generation\" lacking doctors, teachers, and engineers.</p><p>Finally, chaotic economic effects struck both urban industry and rural farming. Clogged railways hauling Red Guards free, scrapping wage bonuses as \"bourgeois economism,\" and removing trained technicians to sweep floors or clean toilets cut industrial production by nearly fourteen per cent in 1967. Meanwhile, moving seventeen million inexperienced urban youths to poor villages strained commune rations while bans on private plots kept peasant incomes stagnant. Thus, disrupting factories and farming caused severe economic damage across China by 1971.</p>",
+                "verdict": "Level 4 (12/12) — Three crisply separated, evidence-rich PEEL paragraphs with explicit causal wrap-ups."
+              }
             },
-            "tier_8m": {
-              "title": "8/12 Clear Detail, Thin Bookends",
-              "score": "8 / 12 Marks",
-              "level": "Level 3 (Developed Explanation)",
-              "text": "<p>First, severe political effects crippled experienced Party leadership across Beijing and the provinces. Over sixty per cent of senior CCP cadres lost their posts to army-backed Revolutionary Committees; Head of State Liu Shaoqi died painfully in isolation in 1969, and Deng Xiaoping was exiled to repair tractors in Jiangxi while his son was crippled. When Mao’s named successor Marshal Lin Biao crashed over Mongolia in September 1971 after the alleged Project 571 plot, citizens lost faith in official propaganda.</p><p>Second, social effects devastated China’s family trust and formal education. Universities stayed shut for four years, entrance exams remained cancelled until 1977, and 130 million young people missed regular schooling, leaving a \"Lost Generation\" critically short of qualified teachers, doctors, and scientists.</p><p>Third, chaotic economic effects hurt both urban factories and rural communes. Clogged rail lines hauling Red Guards, banned wage bonuses, and removing skilled technicians to sweep factory floors cut industrial output fourteen per cent in 1967, while exiling 17 million urban youths strained rural food.</p>",
-              "verdict": "Level 3 (8/12) — Solid 3-aspect explanation; explicit causal bookend wrap-ups lift to Level 4."
-            },
-            "tier_12m": {
-              "title": "12/12 Full Analytical PEEL",
-              "score": "12 / 12 Marks",
-              "level": "Level 4 (Sustained Causal Analysis)",
-              "text": "<p>One major reason the Cultural Revolution had damaging effects on China between 1966 and 1971 was severe political upheaval inside leadership. Purging over sixty per cent of senior CCP officials left ministries paralysed behind army-dominated Revolutionary Committees; Head of State Liu Shaoqi suffered brutal beatings and died untreated in a Kaifeng cell in 1969 while Deng Xiaoping was exiled to repair tractors in Jiangxi. Worse still, after naming Marshal Lin Biao his constitutional heir at the Ninth Party Congress in 1969, Mao’s suspicion drove Lin to flee and die in a September 1971 Trident crash over Mongolia, shattering public faith. Therefore, political purges and Lin Biao’s fall caused deep damage by destroying capable government and regime credibility.</p><p>A second deep injury came through social effects, especially the near-total collapse of formal education. Mutual suspicion poisoned families as children denounced parents at street rallies, while universities shut completely for four years and entrance exams stayed cancelled until 1977. Roughly 130 million young people lost regular schooling as political class labels replaced academic merit. Consequently, social and educational disruption had damaging effects by leaving China with a scarred \"Lost Generation\" lacking doctors, teachers, and engineers.</p><p>Finally, chaotic economic effects struck both urban industry and rural farming. Clogged railways hauling Red Guards free, scrapping wage bonuses as \"bourgeois economism,\" and removing trained technicians to sweep floors or clean toilets cut industrial production by nearly fourteen per cent in 1967. Meanwhile, moving seventeen million inexperienced urban youths to poor villages strained commune rations while bans on private plots kept peasant incomes stagnant. Thus, disrupting factories and farming caused severe economic damage across China by 1971.</p>",
-              "verdict": "Level 4 (12/12) — Three crisply separated, evidence-rich PEEL paragraphs with explicit causal wrap-ups."
-            }
-          },
-          "model": "<p>One major reason the Cultural Revolution had damaging effects on China between 1966 and 1971 was severe political upheaval inside leadership. Purging over sixty per cent of senior CCP officials left ministries paralysed behind army-dominated Revolutionary Committees; Head of State Liu Shaoqi suffered brutal beatings and died untreated in a Kaifeng cell in 1969 while Deng Xiaoping was exiled to repair tractors in Jiangxi. Worse still, after naming Marshal Lin Biao his constitutional heir at the Ninth Party Congress in 1969, Mao’s suspicion drove Lin to flee and die in a September 1971 Trident crash over Mongolia, shattering public faith. Therefore, political purges and Lin Biao’s fall caused deep damage by destroying capable government and regime credibility.</p><p>A second deep injury came through social effects, especially the near-total collapse of formal education. Mutual suspicion poisoned families as children denounced parents at street rallies, while universities shut completely for four years and entrance exams stayed cancelled until 1977. Roughly 130 million young people lost regular schooling as political class labels replaced academic merit. Consequently, social and educational disruption had damaging effects by leaving China with a scarred \"Lost Generation\" lacking doctors, teachers, and engineers.</p><p>Finally, chaotic economic effects struck both urban industry and rural farming. Clogged railways hauling Red Guards free, scrapping wage bonuses as \"bourgeois economism,\" and removing trained technicians to sweep floors or clean toilets cut industrial production by nearly fourteen per cent in 1967. Meanwhile, moving seventeen million inexperienced urban youths to poor villages strained commune rations while bans on private plots kept peasant incomes stagnant. Thus, disrupting factories and farming caused severe economic damage across China by 1971.</p>"
-        }
-      ],
+            "model": "<p>One major reason the Cultural Revolution had damaging effects on China between 1966 and 1971 was severe political upheaval inside leadership. Purging over sixty per cent of senior CCP officials left ministries paralysed behind army-dominated Revolutionary Committees; Head of State Liu Shaoqi suffered brutal beatings and died untreated in a Kaifeng cell in 1969 while Deng Xiaoping was exiled to repair tractors in Jiangxi. Worse still, after naming Marshal Lin Biao his constitutional heir at the Ninth Party Congress in 1969, Mao’s suspicion drove Lin to flee and die in a September 1971 Trident crash over Mongolia, shattering public faith. Therefore, political purges and Lin Biao’s fall caused deep damage by destroying capable government and regime credibility.</p><p>A second deep injury came through social effects, especially the near-total collapse of formal education. Mutual suspicion poisoned families as children denounced parents at street rallies, while universities shut completely for four years and entrance exams stayed cancelled until 1977. Roughly 130 million young people lost regular schooling as political class labels replaced academic merit. Consequently, social and educational disruption had damaging effects by leaving China with a scarred \"Lost Generation\" lacking doctors, teachers, and engineers.</p><p>Finally, chaotic economic effects struck both urban industry and rural farming. Clogged railways hauling Red Guards free, scrapping wage bonuses as \"bourgeois economism,\" and removing trained technicians to sweep floors or clean toilets cut industrial production by nearly fourteen per cent in 1967. Meanwhile, moving seventeen million inexperienced urban youths to poor villages strained commune rations while bans on private plots kept peasant incomes stagnant. Thus, disrupting factories and farming caused severe economic damage across China by 1971.</p>"
+          }
+        ]
+      },
       "teacher_notes": {
         "primer": "KT 3.3 systematically surveys all three dimensions of Cultural Revolution fallout between 1966 and 1971: political purges (CCP, Liu Shaoqi, Deng Xiaoping, Lin Biao’s 1971 crash), social/educational devastation (Lost Generation), and economic disruption (industry, technicians, countryside move).",
         "curriculum_link": "Key topic 3: The Cultural Revolution and its aftermath, 1966–76 — 3. The effects of the Cultural Revolution.",
@@ -13910,19 +13845,19 @@ window.UNIT_DATA = {
               "kicker": "KT 3.3 • RISE & FALL OF LIN BIAO",
               "steps": [
                 {
-                  "label": "Rise & Fall o…",
+                  "label": "Lin Biao Fall",
                   "sub1": "1969–1971",
-                  "sub2": "1969 Ninth Congre…"
+                  "sub2": "1969 Ninth Congress"
                 },
                 {
                   "label": "Key Driver",
-                  "sub1": "Mao Zedong & Lin…",
-                  "sub2": "1969 Heir -> 1971…"
+                  "sub1": "Mao & Lin Biao",
+                  "sub2": "1969 Heir → 1971"
                 },
                 {
                   "label": "Causal Shift",
-                  "sub1": "Across everyday s…",
-                  "sub2": "Political effects…"
+                  "sub1": "Across society",
+                  "sub2": "Lin Biao’s downfall"
                 }
               ]
             }
@@ -13966,12 +13901,12 @@ window.UNIT_DATA = {
               "rightHeader": "✗ IMPACT / RESISTANCE",
               "leftItems": [
                 {
-                  "title": "Factory Workers & E…",
+                  "title": "Workers & Engineers",
                   "sub": "-14% Output in 1967"
                 },
                 {
                   "title": "Core Measure",
-                  "sub": "Railways clogged, wage…"
+                  "sub": "Rail clogged · pay cut"
                 }
               ],
               "rightItems": [
@@ -14186,18 +14121,6 @@ window.UNIT_DATA = {
           "id": "lesson_11_fc_6",
           "front": "Economism",
           "back": "Radical slur accusing factory managers of bribing workers with wage bonuses instead of pure Maoist slogans."
-        }
-      ],
-      "tasks": [
-        {
-          "id": "lesson_11_task_1",
-          "title": "Verso 5-Stage Chronological Spine",
-          "instruction": "Complete the 5-stage causal table using paragraphs from Blocks 1–5."
-        },
-        {
-          "id": "lesson_11_task_2",
-          "title": "Recto Topic-Led Deep Thinking Task",
-          "instruction": "Answer all 5 Cornell Stage Questions and complete the Paper 3 written practice on KT 3.3: Effects of the Cultural Revolution, 1966–71."
         }
       ],
       "utility_starters": [
@@ -14902,558 +14825,563 @@ window.UNIT_DATA = {
           "explanation": "Returning permanently in 1977–78, Deng Xiaoping replaced Hua and launched China’s modern reforms."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "mc_l12_exam_q1",
-          "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1)",
-          "type": "edexcel_inference_4",
-          "question_type": "Edexcel Paper 3 Q1 Source Inference (4m)",
-          "marks": 4,
-          "spag_marks": 0,
-          "time_minutes": 5,
-          "paperCode": "Edexcel Paper 3 (1HI0/32)",
-          "inWorkbook": true,
-          "workbook_badge": "Workbook Task A · Q1 Inference (4m)",
-          "provenance_pill": "Source A · Down to Countryside Certificate",
-          "question": "Give two things you can infer from Source A about how the CCP promoted the ‘Up to the mountains and down to the villages’ campaign.",
-          "source_stimuli": [
-            {
-              "label": "Source A",
-              "image": "/images/maos_china/l12_s1_down_to_countryside_cert.jpg",
-              "caption": "Honour certificate issued to educated youth sent to Heilongjiang frontier farms (CC BY-SA 4.0)."
-            }
-          ],
-          "prompt": "Make two distinct inferences in your own words supported by visual details from Source A.",
-          "examiner_tip": "Focus only on deductions from Source A without adding external 17m statistics.",
-          "scaffolding": [
-            "Inference 1: Treated rural relocation as a glorious moral honour + red/gold certificate border detail.",
-            "Inference 2: Organised systematically by official regional authorities + printed province/office stamp detail."
-          ],
-          "model_tiers": {
-            "tier_1m": {
-              "title": "1/4 Surface Description",
-              "score": "1 / 4 Marks",
-              "level": "Level 1 (Description)",
-              "text": "<p>Source A is a red and gold paper certificate with large Chinese characters printed in the middle and a border around it.</p>",
-              "verdict": "Level 1 (1/4) — Describes the appearance of the certificate without making inferences."
+      "exam_practice": {
+        "title": "Edexcel GCSE (9–1) Paper 3 (1HI0/32) Exam Practice",
+        "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1) + 12 marks · 18 mins (Edexcel Paper 3 Q2) + 8 Marks • 15 Mins + 4 Marks • 5 Mins + 4 Marks • 5 Mins + 16 Marks + 4 SPaG • 30 Mins",
+        "paper_code": "1HI0/32",
+        "questions": [
+          {
+            "id": "mc_l12_exam_q1",
+            "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1)",
+            "type": "edexcel_inference_4",
+            "question_type": "Edexcel Paper 3 Q1 Source Inference (4m)",
+            "marks": 4,
+            "spag_marks": 0,
+            "time_minutes": 5,
+            "paperCode": "Edexcel Paper 3 (1HI0/32)",
+            "inWorkbook": true,
+            "workbook_badge": "Workbook Task A · Q1 Inference (4m)",
+            "provenance_pill": "Source A · Down to Countryside Certificate",
+            "question": "Give two things you can infer from Source A about how the CCP promoted the ‘Up to the mountains and down to the villages’ campaign.",
+            "source_stimuli": [
+              {
+                "label": "Source A",
+                "image": "/images/maos_china/l12_s1_down_to_countryside_cert.jpg",
+                "caption": "Honour certificate issued to educated youth sent to Heilongjiang frontier farms (CC BY-SA 4.0)."
+              }
+            ],
+            "prompt": "Make two distinct inferences in your own words supported by visual details from Source A.",
+            "examiner_tip": "Focus only on deductions from Source A without adding external 17m statistics.",
+            "scaffolding": [
+              "Inference 1: Treated rural relocation as a glorious moral honour + red/gold certificate border detail.",
+              "Inference 2: Organised systematically by official regional authorities + printed province/office stamp detail."
+            ],
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Surface Description",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Description)",
+                "text": "<p>Source A is a red and gold paper certificate with large Chinese characters printed in the middle and a border around it.</p>",
+                "verdict": "Level 1 (1/4) — Describes the appearance of the certificate without making inferences."
+              },
+              "tier_2m": {
+                "title": "2/4 One Supported Inference",
+                "score": "2 / 4 Marks",
+                "level": "Level 2 (Partial)",
+                "text": "<p>I can infer that the CCP tried to make moving to countryside farms feel like a proud honour. This is shown by the bright red and gold certificate naming it an award of glory.</p>",
+                "verdict": "Level 2 (2/4) — One valid supported inference; needs a second distinct point for full marks."
+              },
+              "tier_4m": {
+                "title": "4/4 Two Supported Inferences",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 (Full Marks)",
+                "text": "<p>First, I can infer that the CCP presented moving away from cities as a proud patriotic achievement rather than punishment. This is shown in Source A by the celebratory gold-and-red Certificate of Honour praising educated youth going to Heilongjiang.</p><p>Second, I can infer that rural relocation was formally managed by state bureaucracy. This is shown by the official printed committee title and red administrative seal at the bottom.</p>",
+                "verdict": "Level 2 (4/4) — Two distinct, cleanly supported inferences drawn directly from Source A."
+              }
             },
-            "tier_2m": {
-              "title": "2/4 One Supported Inference",
-              "score": "2 / 4 Marks",
-              "level": "Level 2 (Partial)",
-              "text": "<p>I can infer that the CCP tried to make moving to countryside farms feel like a proud honour. This is shown by the bright red and gold certificate naming it an award of glory.</p>",
-              "verdict": "Level 2 (2/4) — One valid supported inference; needs a second distinct point for full marks."
-            },
-            "tier_4m": {
-              "title": "4/4 Two Supported Inferences",
-              "score": "4 / 4 Marks",
-              "level": "Level 2 (Full Marks)",
-              "text": "<p>First, I can infer that the CCP presented moving away from cities as a proud patriotic achievement rather than punishment. This is shown in Source A by the celebratory gold-and-red Certificate of Honour praising educated youth going to Heilongjiang.</p><p>Second, I can infer that rural relocation was formally managed by state bureaucracy. This is shown by the official printed committee title and red administrative seal at the bottom.</p>",
-              "verdict": "Level 2 (4/4) — Two distinct, cleanly supported inferences drawn directly from Source A."
-            }
+            "model": "<p>First, I can infer that the CCP presented moving away from cities as a proud patriotic achievement rather than punishment. This is shown in Source A by the celebratory gold-and-red Certificate of Honour praising educated youth going to Heilongjiang.</p><p>Second, I can infer that rural relocation was formally managed by state bureaucracy. This is shown by the official printed committee title and red administrative seal at the bottom.</p>"
           },
-          "model": "<p>First, I can infer that the CCP presented moving away from cities as a proud patriotic achievement rather than punishment. This is shown in Source A by the celebratory gold-and-red Certificate of Honour praising educated youth going to Heilongjiang.</p><p>Second, I can infer that rural relocation was formally managed by state bureaucracy. This is shown by the official printed committee title and red administrative seal at the bottom.</p>"
-        },
-        {
-          "id": "mc_l12_exam_q2",
-          "tariff": "12 marks · 18 mins (Edexcel Paper 3 Q2)",
-          "type": "edexcel_12m_explain",
-          "question_type": "Edexcel Paper 3 Q2 Explain Why (12m)",
-          "marks": 12,
-          "spag_marks": 0,
-          "time_minutes": 18,
-          "paperCode": "Edexcel Paper 3 (1HI0/32)",
-          "inWorkbook": true,
-          "workbook_badge": "Workbook Task B · Q2 Explain Why (12m)",
-          "question": "Explain why the Cultural Revolution came to an end between 1968 and 1976.",
-          "stimulus": [
-            "The restoration of order by the PLA",
-            "The rise and fall of the ‘Gang of Four’ and the death of Mao"
-          ],
-          "prompt": "Write 3 PEEL paragraphs covering PLA restoration of order & Down to the Countryside, Zhou Enlai/Deng Xiaoping’s revival, and Mao’s death & the fall of the Gang of Four.",
-          "examiner_tip": "Show how 1968–76 shifted away from chaos through military order, pragmatic revival, and the October 1976 arrests.",
-          "scaffolding": [
-            "Paragraph 1 — PLA Restoration of Order (1968): Disarming Red Guards, Revolutionary Committees & 17m sent Up to the mountains & down to the villages.",
-            "Paragraph 2 — Zhou Enlai & Deng Xiaoping Revival (1971–75): Post-Lin Biao need for stability, 1972 Nixon summit, Deng returning behind Four Modernisations.",
-            "Paragraph 3 — Death of Mao & Fall of Gang of Four (1976): April Tiananmen protests for Zhou, Mao’s Sept death & Hua Guofeng’s Oct bloodless arrest."
-          ],
-          "model_tiers": {
-            "tier_4m": {
-              "title": "4–5/12 Simple Summary",
-              "score": "5 / 12 Marks",
-              "level": "Level 2 (Description)",
-              "text": "<p>The Cultural Revolution ended between 1968 and 1976 because Mao used the PLA to disarm Red Guards in 1968 and exiled seventeen million urban teenagers to remote frontier villages. Later, Zhou Enlai welcomed President Nixon in 1972 and recalled Deng Xiaoping to restore practical trade and order. Finally, after Mao died in September 1976, Hua Guofeng swiftly arrested the Gang of Four.</p>",
-              "verdict": "Level 2 (5/12) — Outline summary without developed explanation or specific supporting evidence."
+          {
+            "id": "mc_l12_exam_q2",
+            "tariff": "12 marks · 18 mins (Edexcel Paper 3 Q2)",
+            "type": "edexcel_12m_explain",
+            "question_type": "Edexcel Paper 3 Q2 Explain Why (12m)",
+            "marks": 12,
+            "spag_marks": 0,
+            "time_minutes": 18,
+            "paperCode": "Edexcel Paper 3 (1HI0/32)",
+            "inWorkbook": true,
+            "workbook_badge": "Workbook Task B · Q2 Explain Why (12m)",
+            "question": "Explain why the Cultural Revolution came to an end between 1968 and 1976.",
+            "stimulus": [
+              "The restoration of order by the PLA",
+              "The rise and fall of the ‘Gang of Four’ and the death of Mao"
+            ],
+            "prompt": "Write 3 PEEL paragraphs covering PLA restoration of order & Down to the Countryside, Zhou Enlai/Deng Xiaoping’s revival, and Mao’s death & the fall of the Gang of Four.",
+            "examiner_tip": "Show how 1968–76 shifted away from chaos through military order, pragmatic revival, and the October 1976 arrests.",
+            "scaffolding": [
+              "Paragraph 1 — PLA Restoration of Order (1968): Disarming Red Guards, Revolutionary Committees & 17m sent Up to the mountains & down to the villages.",
+              "Paragraph 2 — Zhou Enlai & Deng Xiaoping Revival (1971–75): Post-Lin Biao need for stability, 1972 Nixon summit, Deng returning behind Four Modernisations.",
+              "Paragraph 3 — Death of Mao & Fall of Gang of Four (1976): April Tiananmen protests for Zhou, Mao’s Sept death & Hua Guofeng’s Oct bloodless arrest."
+            ],
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4–5/12 Simple Summary",
+                "score": "5 / 12 Marks",
+                "level": "Level 2 (Description)",
+                "text": "<p>The Cultural Revolution ended between 1968 and 1976 because Mao used the PLA to disarm Red Guards in 1968 and exiled seventeen million urban teenagers to remote frontier villages. Later, Zhou Enlai welcomed President Nixon in 1972 and recalled Deng Xiaoping to restore practical trade and order. Finally, after Mao died in September 1976, Hua Guofeng swiftly arrested the Gang of Four.</p>",
+                "verdict": "Level 2 (5/12) — Outline summary without developed explanation or specific supporting evidence."
+              },
+              "tier_8m": {
+                "title": "8/12 Strong Detail, Thin Bookends",
+                "score": "8 / 12 Marks",
+                "level": "Level 3 (Developed Explanation)",
+                "text": "<p>First, the restoration of order by the PLA ended armed Red Guard street battles in 1968 once railways halted, coal mines stalled, and Soviet border clashes loomed dangerously. Soldiers occupied Tsinghua University, crushed stubborn holdout student gangs, and chaired provincial Revolutionary Committees, while Mao’s December 1968 ‘Up to the mountains and down to the villages’ campaign exiled seventeen million restless youths as zhiqing onto remote frontier farms in Heilongjiang and Yunnan.</p><p>Second, the increased influence of Zhou Enlai and the return to power of Deng Xiaoping rebuilt stable government administration after Marshal Lin Biao’s fatal 1971 air crash over Mongolia. Premier Zhou hosted US President Richard Nixon in Beijing in February 1972 and persuaded Mao to recall Deng in 1973–74 as First Vice-Premier championing the Four Modernisations.</p><p>Third, the death of Mao in September 1976 and swift fall of the ‘Gang of Four’ closed radical rule permanently. Following massive April Tiananmen protests mourning Zhou Enlai, Hua Guofeng and veteran marshals arrested Jiang Qing’s Shanghai faction bloodlessly on 6 October 1976.</p>",
+                "verdict": "Level 3 (8/12) — Solid 3-aspect explanation; explicit causal bookend wrap-ups lift to Level 4."
+              },
+              "tier_12m": {
+                "title": "12/12 Full Analytical PEEL",
+                "score": "12 / 12 Marks",
+                "level": "Level 4 (Sustained Causal Analysis)",
+                "text": "<p>One major reason the Cultural Revolution came to an end between 1968 and 1976 was the restoration of order by the PLA. Alarmed by halted railways, coal shortages, stolen military weapons, and looming Soviet border skirmishes, Mao realised teenagers had fulfilled their purpose by smashing Party rivals and ordered soldiers to crush stubborn holdouts at Tsinghua University and chair provincial Revolutionary Committees. Simultaneously, the ‘Up to the mountains and down to the villages’ campaign exiled seventeen million restless teenagers as zhiqing to remote farms in Heilongjiang and Yunnan without city hukou permits. Therefore, PLA intervention ended the Red Guard phase by removing armed militants from Chinese streets.</p><p>A second decisive factor was the increased influence of Zhou Enlai and the return to power of Deng Xiaoping between 1971 and 1975. Disillusioned by Marshal Lin Biao’s fatal September 1971 crash, Mao needed Zhou’s diplomatic skill—welcoming US President Richard Nixon to Beijing in February 1972—and approved Deng’s 1973 recall to champion the Four Modernisations across agriculture, industry, defence, and science. Thus, Zhou and Deng’s revival ended administrative paralysis by restoring pragmatic governance to Beijing ministries.</p><p>Finally, the death of Mao and rapid fall of the ‘Gang of Four’ permanently ended Cultural Revolution turmoil in 1976. Public grief at Zhou Enlai’s death sparked massive April Tiananmen protests against Jiang Qing’s faction, exposing how little popular support the Gang actually possessed. Barely four weeks after Mao died on 9 September 1976, moderate Chairman Hua Guofeng and veteran marshals arrested the Gang of Four bloodlessly on 6 October, clearing Deng Xiaoping’s return to launch China’s modern reform era.</p>",
+                "verdict": "Level 4 (12/12) — Developed 3-aspect causal explanation with exact evidence and clear wrap-ups."
+              }
             },
-            "tier_8m": {
-              "title": "8/12 Strong Detail, Thin Bookends",
-              "score": "8 / 12 Marks",
-              "level": "Level 3 (Developed Explanation)",
-              "text": "<p>First, the restoration of order by the PLA ended armed Red Guard street battles in 1968 once railways halted, coal mines stalled, and Soviet border clashes loomed dangerously. Soldiers occupied Tsinghua University, crushed stubborn holdout student gangs, and chaired provincial Revolutionary Committees, while Mao’s December 1968 ‘Up to the mountains and down to the villages’ campaign exiled seventeen million restless youths as zhiqing onto remote frontier farms in Heilongjiang and Yunnan.</p><p>Second, the increased influence of Zhou Enlai and the return to power of Deng Xiaoping rebuilt stable government administration after Marshal Lin Biao’s fatal 1971 air crash over Mongolia. Premier Zhou hosted US President Richard Nixon in Beijing in February 1972 and persuaded Mao to recall Deng in 1973–74 as First Vice-Premier championing the Four Modernisations.</p><p>Third, the death of Mao in September 1976 and swift fall of the ‘Gang of Four’ closed radical rule permanently. Following massive April Tiananmen protests mourning Zhou Enlai, Hua Guofeng and veteran marshals arrested Jiang Qing’s Shanghai faction bloodlessly on 6 October 1976.</p>",
-              "verdict": "Level 3 (8/12) — Solid 3-aspect explanation; explicit causal bookend wrap-ups lift to Level 4."
-            },
-            "tier_12m": {
-              "title": "12/12 Full Analytical PEEL",
-              "score": "12 / 12 Marks",
-              "level": "Level 4 (Sustained Causal Analysis)",
-              "text": "<p>One major reason the Cultural Revolution came to an end between 1968 and 1976 was the restoration of order by the PLA. Alarmed by halted railways, coal shortages, stolen military weapons, and looming Soviet border skirmishes, Mao realised teenagers had fulfilled their purpose by smashing Party rivals and ordered soldiers to crush stubborn holdouts at Tsinghua University and chair provincial Revolutionary Committees. Simultaneously, the ‘Up to the mountains and down to the villages’ campaign exiled seventeen million restless teenagers as zhiqing to remote farms in Heilongjiang and Yunnan without city hukou permits. Therefore, PLA intervention ended the Red Guard phase by removing armed militants from Chinese streets.</p><p>A second decisive factor was the increased influence of Zhou Enlai and the return to power of Deng Xiaoping between 1971 and 1975. Disillusioned by Marshal Lin Biao’s fatal September 1971 crash, Mao needed Zhou’s diplomatic skill—welcoming US President Richard Nixon to Beijing in February 1972—and approved Deng’s 1973 recall to champion the Four Modernisations across agriculture, industry, defence, and science. Thus, Zhou and Deng’s revival ended administrative paralysis by restoring pragmatic governance to Beijing ministries.</p><p>Finally, the death of Mao and rapid fall of the ‘Gang of Four’ permanently ended Cultural Revolution turmoil in 1976. Public grief at Zhou Enlai’s death sparked massive April Tiananmen protests against Jiang Qing’s faction, exposing how little popular support the Gang actually possessed. Barely four weeks after Mao died on 9 September 1976, moderate Chairman Hua Guofeng and veteran marshals arrested the Gang of Four bloodlessly on 6 October, clearing Deng Xiaoping’s return to launch China’s modern reform era.</p>",
-              "verdict": "Level 4 (12/12) — Developed 3-aspect causal explanation with exact evidence and clear wrap-ups."
-            }
+            "model": "<p>One major reason the Cultural Revolution came to an end between 1968 and 1976 was the restoration of order by the PLA. Alarmed by halted railways, coal shortages, stolen military weapons, and looming Soviet border skirmishes, Mao realised teenagers had fulfilled their purpose by smashing Party rivals and ordered soldiers to crush stubborn holdouts at Tsinghua University and chair provincial Revolutionary Committees. Simultaneously, the ‘Up to the mountains and down to the villages’ campaign exiled seventeen million restless teenagers as zhiqing to remote farms in Heilongjiang and Yunnan without city hukou permits. Therefore, PLA intervention ended the Red Guard phase by removing armed militants from Chinese streets.</p><p>A second decisive factor was the increased influence of Zhou Enlai and the return to power of Deng Xiaoping between 1971 and 1975. Disillusioned by Marshal Lin Biao’s fatal September 1971 crash, Mao needed Zhou’s diplomatic skill—welcoming US President Richard Nixon to Beijing in February 1972—and approved Deng’s 1973 recall to champion the Four Modernisations across agriculture, industry, defence, and science. Thus, Zhou and Deng’s revival ended administrative paralysis by restoring pragmatic governance to Beijing ministries.</p><p>Finally, the death of Mao and rapid fall of the ‘Gang of Four’ permanently ended Cultural Revolution turmoil in 1976. Public grief at Zhou Enlai’s death sparked massive April Tiananmen protests against Jiang Qing’s faction, exposing how little popular support the Gang actually possessed. Barely four weeks after Mao died on 9 September 1976, moderate Chairman Hua Guofeng and veteran marshals arrested the Gang of Four bloodlessly on 6 October, clearing Deng Xiaoping’s return to launch China’s modern reform era.</p>"
           },
-          "model": "<p>One major reason the Cultural Revolution came to an end between 1968 and 1976 was the restoration of order by the PLA. Alarmed by halted railways, coal shortages, stolen military weapons, and looming Soviet border skirmishes, Mao realised teenagers had fulfilled their purpose by smashing Party rivals and ordered soldiers to crush stubborn holdouts at Tsinghua University and chair provincial Revolutionary Committees. Simultaneously, the ‘Up to the mountains and down to the villages’ campaign exiled seventeen million restless teenagers as zhiqing to remote farms in Heilongjiang and Yunnan without city hukou permits. Therefore, PLA intervention ended the Red Guard phase by removing armed militants from Chinese streets.</p><p>A second decisive factor was the increased influence of Zhou Enlai and the return to power of Deng Xiaoping between 1971 and 1975. Disillusioned by Marshal Lin Biao’s fatal September 1971 crash, Mao needed Zhou’s diplomatic skill—welcoming US President Richard Nixon to Beijing in February 1972—and approved Deng’s 1973 recall to champion the Four Modernisations across agriculture, industry, defence, and science. Thus, Zhou and Deng’s revival ended administrative paralysis by restoring pragmatic governance to Beijing ministries.</p><p>Finally, the death of Mao and rapid fall of the ‘Gang of Four’ permanently ended Cultural Revolution turmoil in 1976. Public grief at Zhou Enlai’s death sparked massive April Tiananmen protests against Jiang Qing’s faction, exposing how little popular support the Gang actually possessed. Barely four weeks after Mao died on 9 September 1976, moderate Chairman Hua Guofeng and veteran marshals arrested the Gang of Four bloodlessly on 6 October, clearing Deng Xiaoping’s return to launch China’s modern reform era.</p>"
-        },
-        {
-          "id": "maos_china_lesson_12_q3a",
-          "tariff": "8 Marks • 15 Mins",
-          "qCode": "3(a)",
-          "type": "edexcel_utility_8",
-          "question_type": "8-Mark Source Utility",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 15,
-          "paperCode": "1HI0/32",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Workbook • KT3 Section B Capstone (pp. 16–17)",
-          "workbook_source": "capstone",
-          "question": "Study Sources B and C. How useful are Sources B and C for an enquiry into the reasons for the Cultural Revolution in 1966? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
-          "sources": [
-            {
-              "id": "mc_kt3_wb_source_b",
-              "letter": "B",
-              "type": "visual",
-              "image": "/images/maos_china/l09_banner_mao_yangtze_swim_1966.jpg",
-              "title": "Source B: A 1966 photograph of Mao Zedong swimming in the Yangtze River before launching mass Red Guard rallies",
-              "caption": "Surrounded by young swimmers carrying loyalty banners in July 1966, Mao signals vigour and readiness to bypass Beijing’s party apparatus.",
-              "content": "Surrounded by young swimmers holding banners reading “Follow Chairman Mao and advance amidst great storms”, seventy-two-year-old Mao swims across the Yangtze River. Front-page photographs proved to party rivals Liu Shaoqi and Deng Xiaoping that Mao remained vigorous and ready to bypass Beijing’s party committees.",
-              "citation": "From an official Xinhua press photograph published across China in July 1966 showing Chairman Mao swimming in the Yangtze River at Wuhan.",
-              "provenance": "From an official Xinhua press photograph published across China in July 1966 showing Chairman Mao swimming in the Yangtze River at Wuhan."
+          {
+            "id": "maos_china_lesson_12_q3a",
+            "tariff": "8 Marks • 15 Mins",
+            "qCode": "3(a)",
+            "type": "edexcel_utility_8",
+            "question_type": "8-Mark Source Utility",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 15,
+            "paperCode": "1HI0/32",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT3 Section B Capstone (pp. 16–17)",
+            "workbook_source": "capstone",
+            "question": "Study Sources B and C. How useful are Sources B and C for an enquiry into the reasons for the Cultural Revolution in 1966? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
+            "sources": [
+              {
+                "id": "mc_kt3_wb_source_b",
+                "letter": "B",
+                "type": "visual",
+                "image": "/images/maos_china/l09_banner_mao_yangtze_swim_1966.jpg",
+                "title": "Source B: A 1966 photograph of Mao Zedong swimming in the Yangtze River before launching mass Red Guard rallies",
+                "caption": "Surrounded by young swimmers carrying loyalty banners in July 1966, Mao signals vigour and readiness to bypass Beijing’s party apparatus.",
+                "content": "Surrounded by young swimmers holding banners reading “Follow Chairman Mao and advance amidst great storms”, seventy-two-year-old Mao swims across the Yangtze River. Front-page photographs proved to party rivals Liu Shaoqi and Deng Xiaoping that Mao remained vigorous and ready to bypass Beijing’s party committees.",
+                "citation": "From an official Xinhua press photograph published across China in July 1966 showing Chairman Mao swimming in the Yangtze River at Wuhan.",
+                "provenance": "From an official Xinhua press photograph published across China in July 1966 showing Chairman Mao swimming in the Yangtze River at Wuhan."
+              },
+              {
+                "id": "mc_kt3_wb_source_c",
+                "letter": "C",
+                "type": "written",
+                "title": "Source C: From the CCP Central Committee’s Sixteen Points Directive on the Cultural Revolution (August 1966)",
+                "content": "“Although the bourgeoisie has been overthrown, it is still trying to use the old ideas, culture, customs, and habits of the exploiting classes to corrupt the masses and stage a comeback. Our objective is to struggle against and overthrow those persons in authority who are taking the capitalist road, and to transform education, literature, and art.”",
+                "citation": "From the official Central Committee resolution steered through by Mao Zedong in August 1966, setting out the aims of the Great Proletarian Cultural Revolution.",
+                "provenance": "From the official Central Committee resolution steered through by Mao Zedong in August 1966, setting out the aims of the Great Proletarian Cultural Revolution."
+              }
+            ],
+            "supporting_sources": [
+              {
+                "id": "mc_kt3_wb_source_b",
+                "letter": "B",
+                "type": "visual",
+                "image": "/images/maos_china/l09_banner_mao_yangtze_swim_1966.jpg",
+                "title": "Source B: A 1966 photograph of Mao Zedong swimming in the Yangtze River before launching mass Red Guard rallies",
+                "caption": "Surrounded by young swimmers carrying loyalty banners in July 1966, Mao signals vigour and readiness to bypass Beijing’s party apparatus.",
+                "content": "Surrounded by young swimmers holding banners reading “Follow Chairman Mao and advance amidst great storms”, seventy-two-year-old Mao swims across the Yangtze River. Front-page photographs proved to party rivals Liu Shaoqi and Deng Xiaoping that Mao remained vigorous and ready to bypass Beijing’s party committees.",
+                "citation": "From an official Xinhua press photograph published across China in July 1966 showing Chairman Mao swimming in the Yangtze River at Wuhan.",
+                "provenance": "From an official Xinhua press photograph published across China in July 1966 showing Chairman Mao swimming in the Yangtze River at Wuhan."
+              },
+              {
+                "id": "mc_kt3_wb_source_c",
+                "letter": "C",
+                "type": "written",
+                "title": "Source C: From the CCP Central Committee’s Sixteen Points Directive on the Cultural Revolution (August 1966)",
+                "content": "“Although the bourgeoisie has been overthrown, it is still trying to use the old ideas, culture, customs, and habits of the exploiting classes to corrupt the masses and stage a comeback. Our objective is to struggle against and overthrow those persons in authority who are taking the capitalist road, and to transform education, literature, and art.”",
+                "citation": "From the official Central Committee resolution steered through by Mao Zedong in August 1966, setting out the aims of the Great Proletarian Cultural Revolution.",
+                "provenance": "From the official Central Committee resolution steered through by Mao Zedong in August 1966, setting out the aims of the Great Proletarian Cultural Revolution."
+              }
+            ],
+            "examiner_tip": "Assess Source B and Source C separately: integrate concrete details from the photograph and directive with their state propaganda purpose and your knowledge of 1962–66 China.",
+            "scaffolding": {
+              "vocab_bank": [
+                "Yangtze River",
+                "Xinhua",
+                "Sixteen Points",
+                "Liu Shaoqi",
+                "Deng Xiaoping",
+                "capitalist road",
+                "Socialist Education Movement",
+                "Red Guards"
+              ],
+              "sentence_starters": [
+                "Source B is very useful for understanding the causes of the Cultural Revolution because...",
+                "Because Source B is an official Xinhua state photograph, its purpose affects its value by...",
+                "Source C is equally useful because the August 1966 Sixteen Points Directive exposes..."
+              ],
+              "connectives_bank": [
+                "Therefore",
+                "Consequently",
+                "However",
+                "On the other hand",
+                "By contrast",
+                "This meant",
+                "Overall"
+              ],
+              "steps": [
+                "Paragraph 1: Evaluate Source B—what it shows about the enquiry, specific provenance (NOP) impact, and own knowledge.",
+                "Paragraph 2: Evaluate Source C—quote specific claims, weigh NOP reliability/limits, and add own knowledge.",
+                "Stop after Source C: do NOT compare which source is more useful."
+              ]
             },
-            {
-              "id": "mc_kt3_wb_source_c",
-              "letter": "C",
-              "type": "written",
-              "title": "Source C: From the CCP Central Committee’s Sixteen Points Directive on the Cultural Revolution (August 1966)",
-              "content": "“Although the bourgeoisie has been overthrown, it is still trying to use the old ideas, culture, customs, and habits of the exploiting classes to corrupt the masses and stage a comeback. Our objective is to struggle against and overthrow those persons in authority who are taking the capitalist road, and to transform education, literature, and art.”",
-              "citation": "From the official Central Committee resolution steered through by Mao Zedong in August 1966, setting out the aims of the Great Proletarian Cultural Revolution.",
-              "provenance": "From the official Central Committee resolution steered through by Mao Zedong in August 1966, setting out the aims of the Great Proletarian Cultural Revolution."
-            }
-          ],
-          "supporting_sources": [
-            {
-              "id": "mc_kt3_wb_source_b",
-              "letter": "B",
-              "type": "visual",
-              "image": "/images/maos_china/l09_banner_mao_yangtze_swim_1966.jpg",
-              "title": "Source B: A 1966 photograph of Mao Zedong swimming in the Yangtze River before launching mass Red Guard rallies",
-              "caption": "Surrounded by young swimmers carrying loyalty banners in July 1966, Mao signals vigour and readiness to bypass Beijing’s party apparatus.",
-              "content": "Surrounded by young swimmers holding banners reading “Follow Chairman Mao and advance amidst great storms”, seventy-two-year-old Mao swims across the Yangtze River. Front-page photographs proved to party rivals Liu Shaoqi and Deng Xiaoping that Mao remained vigorous and ready to bypass Beijing’s party committees.",
-              "citation": "From an official Xinhua press photograph published across China in July 1966 showing Chairman Mao swimming in the Yangtze River at Wuhan.",
-              "provenance": "From an official Xinhua press photograph published across China in July 1966 showing Chairman Mao swimming in the Yangtze River at Wuhan."
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Surface Extraction",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Content / Description)",
+                "text": "<p>Source B is useful because it shows seventy-two-year-old Mao swimming strongly in the Yangtze River to rally young followers in July 1966.</p><p>Source C is useful because the Sixteen Points Directive tells us the CCP wanted to destroy old ideas and remove leaders taking the capitalist road.</p>",
+                "verdict": "Level 1 (2/8) — Extracts simple points from both sources without contextual knowledge or developed provenance evaluation."
+              },
+              "tier_5m": {
+                "title": "5/8 Sound Source & Context",
+                "score": "5 / 8 Marks",
+                "level": "Level 2 (Developed Content + Context)",
+                "text": "<p>Source B is useful because this July 1966 photograph shows Mao projecting physical strength in the Yangtze River surrounded by loyal youth holding loyalty banners before unleashing mass Red Guard rallies. As official Xinhua state propaganda published across front pages, it exaggerates Mao’s athleticism, yet context confirms how he bypassed cautious Beijing leaders Liu Shaoqi and Deng Xiaoping.</p><p>Source C is also useful because the August 1966 Sixteen Points Directive reveals both Mao’s ideological fear of “old ideas” corrupting Chinese youth and his direct order to overthrow officials “taking the capitalist road”. Context shows Mao used these revolutionary slogans to purge Liu and Deng and launch Red Guard attacks on elitist schools and traditional art.</p>",
+                "verdict": "Level 2 (5/8) — Integrates content and contextual knowledge; sharpening specific NOP impact on both sources lifts to Level 3."
+              },
+              "tier_8m": {
+                "title": "8/8 Full Source Utility ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 3 (Top Band Source Analysis)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>Source B is very useful because it captures how Mao staged his July 1966 Yangtze River swim at Wuhan to project unstoppable political vigour before launching mass Red Guard rallies across Beijing. Sidelined after the Great Famine by Liu Shaoqi and Deng Xiaoping’s pragmatic economic recovery, Mao used dramatic spectacles alongside banners urging youth to “advance amidst great storms” to appeal directly over Beijing’s cautious party committees. As an official Xinhua state photograph published on front pages nationwide, its clear purpose was political propaganda—exaggerating the seventy-two-year-old chairman’s effortless stamina—yet that calculated publicity proves exactly how Mao bypassed senior party bureaucrats to rally students and reclaim supreme personal authority.</p><p>Source C is equally useful because the August 1966 Sixteen Points Directive exposes both ideological and factional motives driving Mao’s upheaval. It pairs deep anxiety that “old ideas, culture, customs, and habits” were corrupting youth—matching Mao’s earlier 1962–65 Socialist Education Movement and Jiang Qing’s drive to transform literature, opera, and art—with an explicit command to overthrow “persons in authority who are taking the capitalist road”, targeting Head of State Liu Shaoqi and Deng Xiaoping. Being an official CCP directive steered through the Central Committee by Mao, it masks bitter Politburo power struggles behind lofty revolutionary theory, yet accurately records his stated goals in August 1966.</p>",
+                "verdict": "Level 3 (8/8) — Balanced 2-paragraph analysis integrating source details, specific NOP evaluation, and precise contextual knowledge."
+              }
             },
-            {
-              "id": "mc_kt3_wb_source_c",
-              "letter": "C",
-              "type": "written",
-              "title": "Source C: From the CCP Central Committee’s Sixteen Points Directive on the Cultural Revolution (August 1966)",
-              "content": "“Although the bourgeoisie has been overthrown, it is still trying to use the old ideas, culture, customs, and habits of the exploiting classes to corrupt the masses and stage a comeback. Our objective is to struggle against and overthrow those persons in authority who are taking the capitalist road, and to transform education, literature, and art.”",
-              "citation": "From the official Central Committee resolution steered through by Mao Zedong in August 1966, setting out the aims of the Great Proletarian Cultural Revolution.",
-              "provenance": "From the official Central Committee resolution steered through by Mao Zedong in August 1966, setting out the aims of the Great Proletarian Cultural Revolution."
-            }
-          ],
-          "examiner_tip": "Assess Source B and Source C separately: integrate concrete details from the photograph and directive with their state propaganda purpose and your knowledge of 1962–66 China.",
-          "scaffolding": {
-            "vocab_bank": [
-              "Yangtze River",
-              "Xinhua",
-              "Sixteen Points",
-              "Liu Shaoqi",
-              "Deng Xiaoping",
-              "capitalist road",
-              "Socialist Education Movement",
-              "Red Guards"
-            ],
-            "sentence_starters": [
-              "Source B is very useful for understanding the causes of the Cultural Revolution because...",
-              "Because Source B is an official Xinhua state photograph, its purpose affects its value by...",
-              "Source C is equally useful because the August 1966 Sixteen Points Directive exposes..."
-            ],
-            "connectives_bank": [
-              "Therefore",
-              "Consequently",
-              "However",
-              "On the other hand",
-              "By contrast",
-              "This meant",
-              "Overall"
-            ],
-            "steps": [
-              "Paragraph 1: Evaluate Source B—what it shows about the enquiry, specific provenance (NOP) impact, and own knowledge.",
-              "Paragraph 2: Evaluate Source C—quote specific claims, weigh NOP reliability/limits, and add own knowledge.",
-              "Stop after Source C: do NOT compare which source is more useful."
-            ]
+            "model": "<p>Source B is very useful because it captures how Mao staged his July 1966 Yangtze River swim at Wuhan to project unstoppable political vigour before launching mass Red Guard rallies across Beijing. Sidelined after the Great Famine by Liu Shaoqi and Deng Xiaoping’s pragmatic economic recovery, Mao used dramatic spectacles alongside banners urging youth to “advance amidst great storms” to appeal directly over Beijing’s cautious party committees. As an official Xinhua state photograph published on front pages nationwide, its clear purpose was political propaganda—exaggerating the seventy-two-year-old chairman’s effortless stamina—yet that calculated publicity proves exactly how Mao bypassed senior party bureaucrats to rally students and reclaim supreme personal authority.</p><p>Source C is equally useful because the August 1966 Sixteen Points Directive exposes both ideological and factional motives driving Mao’s upheaval. It pairs deep anxiety that “old ideas, culture, customs, and habits” were corrupting youth—matching Mao’s earlier 1962–65 Socialist Education Movement and Jiang Qing’s drive to transform literature, opera, and art—with an explicit command to overthrow “persons in authority who are taking the capitalist road”, targeting Head of State Liu Shaoqi and Deng Xiaoping. Being an official CCP directive steered through the Central Committee by Mao, it masks bitter Politburo power struggles behind lofty revolutionary theory, yet accurately records his stated goals in August 1966.</p>"
           },
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Surface Extraction",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Simple Content / Description)",
-              "text": "<p>Source B is useful because it shows seventy-two-year-old Mao swimming strongly in the Yangtze River to rally young followers in July 1966.</p><p>Source C is useful because the Sixteen Points Directive tells us the CCP wanted to destroy old ideas and remove leaders taking the capitalist road.</p>",
-              "verdict": "Level 1 (2/8) — Extracts simple points from both sources without contextual knowledge or developed provenance evaluation."
+          {
+            "id": "maos_china_lesson_12_q3b",
+            "tariff": "4 Marks • 5 Mins",
+            "qCode": "3(b)",
+            "type": "edexcel_interp_diff_4",
+            "question_type": "4-Mark Interpretation Difference",
+            "marks": 4,
+            "spag_marks": 0,
+            "time_minutes": 5,
+            "paperCode": "1HI0/32",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT3 Section B Capstone (p. 17)",
+            "workbook_source": "capstone",
+            "question": "Study Interpretations 1 and 2. They give different views about the reasons for the Cultural Revolution in 1966. What is the main difference between these views? Explain your answer, using details from both interpretations. [4 marks]",
+            "interpretations": [
+              {
+                "interpNum": "1",
+                "title": "Interpretation 1: From an account by historian Roderick MacFarquhar, Mao’s Last Revolution (2006)",
+                "author": "From an account by historian Roderick MacFarquhar, Mao’s Last Revolution (2006)",
+                "content": "“Above all, Mao launched the Cultural Revolution as a ruthless power struggle to regain supreme authority. Forced into semi-retirement after the Great Famine, Mao grew furious watching Liu Shaoqi and Deng Xiaoping revive private plots and treat him like a respected ancestor rather than active ruler. Mobilising students against party headquarters let Mao destroy Liu and Deng before they could sideline him permanently.”"
+              },
+              {
+                "interpNum": "2",
+                "title": "Interpretation 2: From an account by historian Stuart Schram, The Thought of Mao Tse-tung (1989)",
+                "author": "From an account by historian Stuart Schram, The Thought of Mao Tse-tung (1989)",
+                "content": "“Mao was driven by a genuine ideological terror that China’s revolution was growing soft and bureaucratic like the Soviet Union under Khrushchev. Disappointed by lukewarm results from the 1962–65 Socialist Education Movement and elitist city schools, Mao believed only a sweeping cultural upheaval could purify communism, reform education, and train revolutionary successors.”"
+              }
+            ],
+            "examiner_tip": "State cleanly whether the disagreement is about personal power versus genuine ideological conviction, and support with brief quotations from both MacFarquhar and Schram.",
+            "scaffolding": {
+              "vocab_bank": [
+                "Yangtze River",
+                "Xinhua",
+                "Sixteen Points",
+                "Liu Shaoqi",
+                "Deng Xiaoping",
+                "capitalist road"
+              ],
+              "sentence_starters": [
+                "The main difference between the interpretations is...",
+                "Interpretation 1 argues that...",
+                "Conversely, Interpretation 2 contends that..."
+              ],
+              "connectives_bank": [
+                "Whereas",
+                "Conversely",
+                "By contrast",
+                "Unlike"
+              ],
+              "steps": [
+                "Define the overarching conceptual clash between Interpretation 1 and Interpretation 2 in sentence 1.",
+                "Support with a brief direct quote or detail from Interpretation 1, then a contrasting quote from Interpretation 2."
+              ]
             },
-            "tier_5m": {
-              "title": "5/8 Sound Source & Context",
-              "score": "5 / 8 Marks",
-              "level": "Level 2 (Developed Content + Context)",
-              "text": "<p>Source B is useful because this July 1966 photograph shows Mao projecting physical strength in the Yangtze River surrounded by loyal youth holding loyalty banners before unleashing mass Red Guard rallies. As official Xinhua state propaganda published across front pages, it exaggerates Mao’s athleticism, yet context confirms how he bypassed cautious Beijing leaders Liu Shaoqi and Deng Xiaoping.</p><p>Source C is also useful because the August 1966 Sixteen Points Directive reveals both Mao’s ideological fear of “old ideas” corrupting Chinese youth and his direct order to overthrow officials “taking the capitalist road”. Context shows Mao used these revolutionary slogans to purge Liu and Deng and launch Red Guard attacks on elitist schools and traditional art.</p>",
-              "verdict": "Level 2 (5/8) — Integrates content and contextual knowledge; sharpening specific NOP impact on both sources lifts to Level 3."
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Vague Assertion",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Simple Generalisation)",
+                "text": "<p>Interpretation 1 says Mao wanted to destroy rivals for power, whereas Interpretation 2 says he genuinely wanted to keep communism pure.</p>",
+                "verdict": "Level 1 (1/4) — Generalised contrast without supporting textual quotes or precise focus."
+              },
+              "tier_2m": {
+                "title": "2/4 Surface Contrast",
+                "score": "2 / 4 Marks",
+                "level": "Level 1–2 (Partial Identification)",
+                "text": "<p>Interpretation 1 argues Mao launched the Cultural Revolution to destroy Liu Shaoqi and Deng Xiaoping after losing power, whereas Interpretation 2 contends he feared China was growing bureaucratic like the Soviet Union and wanted ideological purity.</p>",
+                "verdict": "Level 1–2 (2/4) — Summarises both extracts accurately but omits brief supporting quotations."
+              },
+              "tier_4m": {
+                "title": "4/4 Clear Conceptual Difference ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 (Full Marks)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>The main difference between the two interpretations concerns whether Mao acted primarily out of personal political ambition or genuine ideological conviction in 1966. Interpretation 1 depicts a calculated “ruthless power struggle” in which a sidelined Mao Zedong mobilised university and school students to “destroy Liu and Deng”. Conversely, Interpretation 2 stresses Mao’s “genuine ideological terror”, arguing he wanted to reform elitist schools and prevent China turning bureaucratic like Khrushchev’s Soviet Union.</p>",
+                "verdict": "Level 2 (4/4) — Clearly identifies the core difference of historical view backed by precise quotes from both interpretations."
+              }
             },
-            "tier_8m": {
-              "title": "8/8 Full Source Utility ★",
-              "score": "8 / 8 Marks",
-              "level": "Level 3 (Top Band Source Analysis)",
-              "badge": "Edexcel Benchmark",
-              "text": "<p>Source B is very useful because it captures how Mao staged his July 1966 Yangtze River swim at Wuhan to project unstoppable political vigour before launching mass Red Guard rallies across Beijing. Sidelined after the Great Famine by Liu Shaoqi and Deng Xiaoping’s pragmatic economic recovery, Mao used dramatic spectacles alongside banners urging youth to “advance amidst great storms” to appeal directly over Beijing’s cautious party committees. As an official Xinhua state photograph published on front pages nationwide, its clear purpose was political propaganda—exaggerating the seventy-two-year-old chairman’s effortless stamina—yet that calculated publicity proves exactly how Mao bypassed senior party bureaucrats to rally students and reclaim supreme personal authority.</p><p>Source C is equally useful because the August 1966 Sixteen Points Directive exposes both ideological and factional motives driving Mao’s upheaval. It pairs deep anxiety that “old ideas, culture, customs, and habits” were corrupting youth—matching Mao’s earlier 1962–65 Socialist Education Movement and Jiang Qing’s drive to transform literature, opera, and art—with an explicit command to overthrow “persons in authority who are taking the capitalist road”, targeting Head of State Liu Shaoqi and Deng Xiaoping. Being an official CCP directive steered through the Central Committee by Mao, it masks bitter Politburo power struggles behind lofty revolutionary theory, yet accurately records his stated goals in August 1966.</p>",
-              "verdict": "Level 3 (8/8) — Balanced 2-paragraph analysis integrating source details, specific NOP evaluation, and precise contextual knowledge."
-            }
+            "model": "<p>The main difference between the two interpretations concerns whether Mao acted primarily out of personal political ambition or genuine ideological conviction in 1966. Interpretation 1 depicts a calculated “ruthless power struggle” in which a sidelined Mao Zedong mobilised university and school students to “destroy Liu and Deng”. Conversely, Interpretation 2 stresses Mao’s “genuine ideological terror”, arguing he wanted to reform elitist schools and prevent China turning bureaucratic like Khrushchev’s Soviet Union.</p>"
           },
-          "model": "<p>Source B is very useful because it captures how Mao staged his July 1966 Yangtze River swim at Wuhan to project unstoppable political vigour before launching mass Red Guard rallies across Beijing. Sidelined after the Great Famine by Liu Shaoqi and Deng Xiaoping’s pragmatic economic recovery, Mao used dramatic spectacles alongside banners urging youth to “advance amidst great storms” to appeal directly over Beijing’s cautious party committees. As an official Xinhua state photograph published on front pages nationwide, its clear purpose was political propaganda—exaggerating the seventy-two-year-old chairman’s effortless stamina—yet that calculated publicity proves exactly how Mao bypassed senior party bureaucrats to rally students and reclaim supreme personal authority.</p><p>Source C is equally useful because the August 1966 Sixteen Points Directive exposes both ideological and factional motives driving Mao’s upheaval. It pairs deep anxiety that “old ideas, culture, customs, and habits” were corrupting youth—matching Mao’s earlier 1962–65 Socialist Education Movement and Jiang Qing’s drive to transform literature, opera, and art—with an explicit command to overthrow “persons in authority who are taking the capitalist road”, targeting Head of State Liu Shaoqi and Deng Xiaoping. Being an official CCP directive steered through the Central Committee by Mao, it masks bitter Politburo power struggles behind lofty revolutionary theory, yet accurately records his stated goals in August 1966.</p>"
-        },
-        {
-          "id": "maos_china_lesson_12_q3b",
-          "tariff": "4 Marks • 5 Mins",
-          "qCode": "3(b)",
-          "type": "edexcel_interp_diff_4",
-          "question_type": "4-Mark Interpretation Difference",
-          "marks": 4,
-          "spag_marks": 0,
-          "time_minutes": 5,
-          "paperCode": "1HI0/32",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Workbook • KT3 Section B Capstone (p. 17)",
-          "workbook_source": "capstone",
-          "question": "Study Interpretations 1 and 2. They give different views about the reasons for the Cultural Revolution in 1966. What is the main difference between these views? Explain your answer, using details from both interpretations. [4 marks]",
-          "interpretations": [
-            {
-              "interpNum": "1",
-              "title": "Interpretation 1: From an account by historian Roderick MacFarquhar, Mao’s Last Revolution (2006)",
-              "author": "From an account by historian Roderick MacFarquhar, Mao’s Last Revolution (2006)",
-              "content": "“Above all, Mao launched the Cultural Revolution as a ruthless power struggle to regain supreme authority. Forced into semi-retirement after the Great Famine, Mao grew furious watching Liu Shaoqi and Deng Xiaoping revive private plots and treat him like a respected ancestor rather than active ruler. Mobilising students against party headquarters let Mao destroy Liu and Deng before they could sideline him permanently.”"
+          {
+            "id": "maos_china_lesson_12_q3c",
+            "tariff": "4 Marks • 5 Mins",
+            "qCode": "3(c)",
+            "type": "edexcel_interp_why_4",
+            "question_type": "4-Mark Why Interpretations Differ",
+            "marks": 4,
+            "spag_marks": 0,
+            "time_minutes": 5,
+            "paperCode": "1HI0/32",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT3 Section B Capstone (p. 18)",
+            "workbook_source": "capstone",
+            "question": "Suggest one reason why Interpretations 1 and 2 give different views about the reasons for the Cultural Revolution in 1966. You may use Sources B and C to help explain your answer. [4 marks]",
+            "interpretations": [
+              {
+                "interpNum": "1",
+                "title": "Interpretation 1: From an account by historian Roderick MacFarquhar, Mao’s Last Revolution (2006)",
+                "author": "From an account by historian Roderick MacFarquhar, Mao’s Last Revolution (2006)",
+                "content": "“Above all, Mao launched the Cultural Revolution as a ruthless power struggle to regain supreme authority. Forced into semi-retirement after the Great Famine, Mao grew furious watching Liu Shaoqi and Deng Xiaoping revive private plots and treat him like a respected ancestor rather than active ruler. Mobilising students against party headquarters let Mao destroy Liu and Deng before they could sideline him permanently.”"
+              },
+              {
+                "interpNum": "2",
+                "title": "Interpretation 2: From an account by historian Stuart Schram, The Thought of Mao Tse-tung (1989)",
+                "author": "From an account by historian Stuart Schram, The Thought of Mao Tse-tung (1989)",
+                "content": "“Mao was driven by a genuine ideological terror that China’s revolution was growing soft and bureaucratic like the Soviet Union under Khrushchev. Disappointed by lukewarm results from the 1962–65 Socialist Education Movement and elitist city schools, Mao believed only a sweeping cultural upheaval could purify communism, reform education, and train revolutionary successors.”"
+              }
+            ],
+            "sources": [
+              {
+                "id": "mc_kt3_wb_source_b",
+                "letter": "B",
+                "type": "visual",
+                "image": "/images/maos_china/l09_banner_mao_yangtze_swim_1966.jpg",
+                "title": "Source B: A 1966 photograph of Mao Zedong swimming in the Yangtze River before launching mass Red Guard rallies",
+                "caption": "Surrounded by young swimmers carrying loyalty banners in July 1966, Mao signals vigour and readiness to bypass Beijing’s party apparatus.",
+                "content": "Surrounded by young swimmers holding banners reading “Follow Chairman Mao and advance amidst great storms”, seventy-two-year-old Mao swims across the Yangtze River. Front-page photographs proved to party rivals Liu Shaoqi and Deng Xiaoping that Mao remained vigorous and ready to bypass Beijing’s party committees.",
+                "citation": "From an official Xinhua press photograph published across China in July 1966 showing Chairman Mao swimming in the Yangtze River at Wuhan.",
+                "provenance": "From an official Xinhua press photograph published across China in July 1966 showing Chairman Mao swimming in the Yangtze River at Wuhan."
+              },
+              {
+                "id": "mc_kt3_wb_source_c",
+                "letter": "C",
+                "type": "written",
+                "title": "Source C: From the CCP Central Committee’s Sixteen Points Directive on the Cultural Revolution (August 1966)",
+                "content": "“Although the bourgeoisie has been overthrown, it is still trying to use the old ideas, culture, customs, and habits of the exploiting classes to corrupt the masses and stage a comeback. Our objective is to struggle against and overthrow those persons in authority who are taking the capitalist road, and to transform education, literature, and art.”",
+                "citation": "From the official Central Committee resolution steered through by Mao Zedong in August 1966, setting out the aims of the Great Proletarian Cultural Revolution.",
+                "provenance": "From the official Central Committee resolution steered through by Mao Zedong in August 1966, setting out the aims of the Great Proletarian Cultural Revolution."
+              }
+            ],
+            "supporting_sources": [
+              {
+                "id": "mc_kt3_wb_source_b",
+                "letter": "B",
+                "type": "visual",
+                "image": "/images/maos_china/l09_banner_mao_yangtze_swim_1966.jpg",
+                "title": "Source B: A 1966 photograph of Mao Zedong swimming in the Yangtze River before launching mass Red Guard rallies",
+                "caption": "Surrounded by young swimmers carrying loyalty banners in July 1966, Mao signals vigour and readiness to bypass Beijing’s party apparatus.",
+                "content": "Surrounded by young swimmers holding banners reading “Follow Chairman Mao and advance amidst great storms”, seventy-two-year-old Mao swims across the Yangtze River. Front-page photographs proved to party rivals Liu Shaoqi and Deng Xiaoping that Mao remained vigorous and ready to bypass Beijing’s party committees.",
+                "citation": "From an official Xinhua press photograph published across China in July 1966 showing Chairman Mao swimming in the Yangtze River at Wuhan.",
+                "provenance": "From an official Xinhua press photograph published across China in July 1966 showing Chairman Mao swimming in the Yangtze River at Wuhan."
+              },
+              {
+                "id": "mc_kt3_wb_source_c",
+                "letter": "C",
+                "type": "written",
+                "title": "Source C: From the CCP Central Committee’s Sixteen Points Directive on the Cultural Revolution (August 1966)",
+                "content": "“Although the bourgeoisie has been overthrown, it is still trying to use the old ideas, culture, customs, and habits of the exploiting classes to corrupt the masses and stage a comeback. Our objective is to struggle against and overthrow those persons in authority who are taking the capitalist road, and to transform education, literature, and art.”",
+                "citation": "From the official Central Committee resolution steered through by Mao Zedong in August 1966, setting out the aims of the Great Proletarian Cultural Revolution.",
+                "provenance": "From the official Central Committee resolution steered through by Mao Zedong in August 1966, setting out the aims of the Great Proletarian Cultural Revolution."
+              }
+            ],
+            "examiner_tip": "Connect Interpretation 1 to Mao’s power display in Source B and the “capitalist road” purge order in Source C, and Interpretation 2 to Source C’s ideological goals on culture and education.",
+            "scaffolding": {
+              "vocab_bank": [
+                "Yangtze River",
+                "Xinhua",
+                "Sixteen Points",
+                "Liu Shaoqi",
+                "Deng Xiaoping",
+                "capitalist road"
+              ],
+              "sentence_starters": [
+                "The interpretations differ because the historians gave weight to different historical evidence...",
+                "Interpretation 1 focuses on..., matching Source...",
+                "By contrast, Interpretation 2 highlights..., matching Source..."
+              ],
+              "connectives_bank": [
+                "Because",
+                "Matching",
+                "By contrast",
+                "Whereas"
+              ],
+              "steps": [
+                "Give one clear reason why views differ (e.g. different emphasis/selection of evidence).",
+                "Link specific details from Source B/C directly to the arguments inside Interpretations 1 and 2."
+              ]
             },
-            {
-              "interpNum": "2",
-              "title": "Interpretation 2: From an account by historian Stuart Schram, The Thought of Mao Tse-tung (1989)",
-              "author": "From an account by historian Stuart Schram, The Thought of Mao Tse-tung (1989)",
-              "content": "“Mao was driven by a genuine ideological terror that China’s revolution was growing soft and bureaucratic like the Soviet Union under Khrushchev. Disappointed by lukewarm results from the 1962–65 Socialist Education Movement and elitist city schools, Mao believed only a sweeping cultural upheaval could purify communism, reform education, and train revolutionary successors.”"
-            }
-          ],
-          "examiner_tip": "State cleanly whether the disagreement is about personal power versus genuine ideological conviction, and support with brief quotations from both MacFarquhar and Schram.",
-          "scaffolding": {
-            "vocab_bank": [
-              "Yangtze River",
-              "Xinhua",
-              "Sixteen Points",
-              "Liu Shaoqi",
-              "Deng Xiaoping",
-              "capitalist road"
-            ],
-            "sentence_starters": [
-              "The main difference between the interpretations is...",
-              "Interpretation 1 argues that...",
-              "Conversely, Interpretation 2 contends that..."
-            ],
-            "connectives_bank": [
-              "Whereas",
-              "Conversely",
-              "By contrast",
-              "Unlike"
-            ],
-            "steps": [
-              "Define the overarching conceptual clash between Interpretation 1 and Interpretation 2 in sentence 1.",
-              "Support with a brief direct quote or detail from Interpretation 1, then a contrasting quote from Interpretation 2."
-            ]
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Generic Assertion",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Simple Assertion)",
+                "text": "<p>They give different views because each historian picked different parts of the 1966 evidence to support their argument.</p>",
+                "verdict": "Level 1 (1/4) — Asserts historians used different sources without naming specific evidence links."
+              },
+              "tier_2m": {
+                "title": "2/4 Basic Source Matching",
+                "score": "2 / 4 Marks",
+                "level": "Level 1–2 (Simple Link)",
+                "text": "<p>Interpretation 1 highlights Mao bypassing Liu and Deng like in Source B’s Yangtze swim and Source C’s attack on leaders, while Interpretation 2 focuses on Source C’s call to transform old culture, customs, and education.</p>",
+                "verdict": "Level 1–2 (2/4) — Names which interpretation matches each source but needs sharper detail links."
+              },
+              "tier_4m": {
+                "title": "4/4 Developed Source-Link Reason ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 (Full Marks)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>The two interpretations differ because the historians prioritised contrasting evidence from 1966. Interpretation 1 emphasises Mao’s personal political manoeuvre against party rivals—matching Source B’s staged Yangtze publicity triumph aimed at Beijing committees and Source C’s direct call to overthrow “persons in authority” taking the capitalist road. Interpretation 2 instead takes seriously Source C’s ideological warning against “old ideas, culture, customs, and habits” corrupting youth and its mission to transform education, literature, and art.</p>",
+                "verdict": "Level 2 (4/4) — Explains why the historians differ by tying specific source details directly to Interpretations 1 and 2."
+              }
+            },
+            "model": "<p>The two interpretations differ because the historians prioritised contrasting evidence from 1966. Interpretation 1 emphasises Mao’s personal political manoeuvre against party rivals—matching Source B’s staged Yangtze publicity triumph aimed at Beijing committees and Source C’s direct call to overthrow “persons in authority” taking the capitalist road. Interpretation 2 instead takes seriously Source C’s ideological warning against “old ideas, culture, customs, and habits” corrupting youth and its mission to transform education, literature, and art.</p>"
           },
-          "model_tiers": {
-            "tier_1m": {
-              "title": "1/4 Vague Assertion",
-              "score": "1 / 4 Marks",
-              "level": "Level 1 (Simple Generalisation)",
-              "text": "<p>Interpretation 1 says Mao wanted to destroy rivals for power, whereas Interpretation 2 says he genuinely wanted to keep communism pure.</p>",
-              "verdict": "Level 1 (1/4) — Generalised contrast without supporting textual quotes or precise focus."
-            },
-            "tier_2m": {
-              "title": "2/4 Surface Contrast",
-              "score": "2 / 4 Marks",
-              "level": "Level 1–2 (Partial Identification)",
-              "text": "<p>Interpretation 1 argues Mao launched the Cultural Revolution to destroy Liu Shaoqi and Deng Xiaoping after losing power, whereas Interpretation 2 contends he feared China was growing bureaucratic like the Soviet Union and wanted ideological purity.</p>",
-              "verdict": "Level 1–2 (2/4) — Summarises both extracts accurately but omits brief supporting quotations."
-            },
-            "tier_4m": {
-              "title": "4/4 Clear Conceptual Difference ★",
-              "score": "4 / 4 Marks",
-              "level": "Level 2 (Full Marks)",
-              "badge": "Edexcel Benchmark",
-              "text": "<p>The main difference between the two interpretations concerns whether Mao acted primarily out of personal political ambition or genuine ideological conviction in 1966. Interpretation 1 depicts a calculated “ruthless power struggle” in which a sidelined Mao Zedong mobilised university and school students to “destroy Liu and Deng”. Conversely, Interpretation 2 stresses Mao’s “genuine ideological terror”, arguing he wanted to reform elitist schools and prevent China turning bureaucratic like Khrushchev’s Soviet Union.</p>",
-              "verdict": "Level 2 (4/4) — Clearly identifies the core difference of historical view backed by precise quotes from both interpretations."
-            }
-          },
-          "model": "<p>The main difference between the two interpretations concerns whether Mao acted primarily out of personal political ambition or genuine ideological conviction in 1966. Interpretation 1 depicts a calculated “ruthless power struggle” in which a sidelined Mao Zedong mobilised university and school students to “destroy Liu and Deng”. Conversely, Interpretation 2 stresses Mao’s “genuine ideological terror”, arguing he wanted to reform elitist schools and prevent China turning bureaucratic like Khrushchev’s Soviet Union.</p>"
-        },
-        {
-          "id": "maos_china_lesson_12_q3c",
-          "tariff": "4 Marks • 5 Mins",
-          "qCode": "3(c)",
-          "type": "edexcel_interp_why_4",
-          "question_type": "4-Mark Why Interpretations Differ",
-          "marks": 4,
-          "spag_marks": 0,
-          "time_minutes": 5,
-          "paperCode": "1HI0/32",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Workbook • KT3 Section B Capstone (p. 18)",
-          "workbook_source": "capstone",
-          "question": "Suggest one reason why Interpretations 1 and 2 give different views about the reasons for the Cultural Revolution in 1966. You may use Sources B and C to help explain your answer. [4 marks]",
-          "interpretations": [
-            {
-              "interpNum": "1",
-              "title": "Interpretation 1: From an account by historian Roderick MacFarquhar, Mao’s Last Revolution (2006)",
-              "author": "From an account by historian Roderick MacFarquhar, Mao’s Last Revolution (2006)",
-              "content": "“Above all, Mao launched the Cultural Revolution as a ruthless power struggle to regain supreme authority. Forced into semi-retirement after the Great Famine, Mao grew furious watching Liu Shaoqi and Deng Xiaoping revive private plots and treat him like a respected ancestor rather than active ruler. Mobilising students against party headquarters let Mao destroy Liu and Deng before they could sideline him permanently.”"
-            },
-            {
-              "interpNum": "2",
-              "title": "Interpretation 2: From an account by historian Stuart Schram, The Thought of Mao Tse-tung (1989)",
-              "author": "From an account by historian Stuart Schram, The Thought of Mao Tse-tung (1989)",
-              "content": "“Mao was driven by a genuine ideological terror that China’s revolution was growing soft and bureaucratic like the Soviet Union under Khrushchev. Disappointed by lukewarm results from the 1962–65 Socialist Education Movement and elitist city schools, Mao believed only a sweeping cultural upheaval could purify communism, reform education, and train revolutionary successors.”"
-            }
-          ],
-          "sources": [
-            {
-              "id": "mc_kt3_wb_source_b",
-              "letter": "B",
-              "type": "visual",
-              "image": "/images/maos_china/l09_banner_mao_yangtze_swim_1966.jpg",
-              "title": "Source B: A 1966 photograph of Mao Zedong swimming in the Yangtze River before launching mass Red Guard rallies",
-              "caption": "Surrounded by young swimmers carrying loyalty banners in July 1966, Mao signals vigour and readiness to bypass Beijing’s party apparatus.",
-              "content": "Surrounded by young swimmers holding banners reading “Follow Chairman Mao and advance amidst great storms”, seventy-two-year-old Mao swims across the Yangtze River. Front-page photographs proved to party rivals Liu Shaoqi and Deng Xiaoping that Mao remained vigorous and ready to bypass Beijing’s party committees.",
-              "citation": "From an official Xinhua press photograph published across China in July 1966 showing Chairman Mao swimming in the Yangtze River at Wuhan.",
-              "provenance": "From an official Xinhua press photograph published across China in July 1966 showing Chairman Mao swimming in the Yangtze River at Wuhan."
-            },
-            {
-              "id": "mc_kt3_wb_source_c",
-              "letter": "C",
-              "type": "written",
-              "title": "Source C: From the CCP Central Committee’s Sixteen Points Directive on the Cultural Revolution (August 1966)",
-              "content": "“Although the bourgeoisie has been overthrown, it is still trying to use the old ideas, culture, customs, and habits of the exploiting classes to corrupt the masses and stage a comeback. Our objective is to struggle against and overthrow those persons in authority who are taking the capitalist road, and to transform education, literature, and art.”",
-              "citation": "From the official Central Committee resolution steered through by Mao Zedong in August 1966, setting out the aims of the Great Proletarian Cultural Revolution.",
-              "provenance": "From the official Central Committee resolution steered through by Mao Zedong in August 1966, setting out the aims of the Great Proletarian Cultural Revolution."
-            }
-          ],
-          "supporting_sources": [
-            {
-              "id": "mc_kt3_wb_source_b",
-              "letter": "B",
-              "type": "visual",
-              "image": "/images/maos_china/l09_banner_mao_yangtze_swim_1966.jpg",
-              "title": "Source B: A 1966 photograph of Mao Zedong swimming in the Yangtze River before launching mass Red Guard rallies",
-              "caption": "Surrounded by young swimmers carrying loyalty banners in July 1966, Mao signals vigour and readiness to bypass Beijing’s party apparatus.",
-              "content": "Surrounded by young swimmers holding banners reading “Follow Chairman Mao and advance amidst great storms”, seventy-two-year-old Mao swims across the Yangtze River. Front-page photographs proved to party rivals Liu Shaoqi and Deng Xiaoping that Mao remained vigorous and ready to bypass Beijing’s party committees.",
-              "citation": "From an official Xinhua press photograph published across China in July 1966 showing Chairman Mao swimming in the Yangtze River at Wuhan.",
-              "provenance": "From an official Xinhua press photograph published across China in July 1966 showing Chairman Mao swimming in the Yangtze River at Wuhan."
-            },
-            {
-              "id": "mc_kt3_wb_source_c",
-              "letter": "C",
-              "type": "written",
-              "title": "Source C: From the CCP Central Committee’s Sixteen Points Directive on the Cultural Revolution (August 1966)",
-              "content": "“Although the bourgeoisie has been overthrown, it is still trying to use the old ideas, culture, customs, and habits of the exploiting classes to corrupt the masses and stage a comeback. Our objective is to struggle against and overthrow those persons in authority who are taking the capitalist road, and to transform education, literature, and art.”",
-              "citation": "From the official Central Committee resolution steered through by Mao Zedong in August 1966, setting out the aims of the Great Proletarian Cultural Revolution.",
-              "provenance": "From the official Central Committee resolution steered through by Mao Zedong in August 1966, setting out the aims of the Great Proletarian Cultural Revolution."
-            }
-          ],
-          "examiner_tip": "Connect Interpretation 1 to Mao’s power display in Source B and the “capitalist road” purge order in Source C, and Interpretation 2 to Source C’s ideological goals on culture and education.",
-          "scaffolding": {
-            "vocab_bank": [
-              "Yangtze River",
-              "Xinhua",
-              "Sixteen Points",
-              "Liu Shaoqi",
-              "Deng Xiaoping",
-              "capitalist road"
+          {
+            "id": "maos_china_lesson_12_q3d",
+            "tariff": "16 Marks + 4 SPaG • 30 Mins",
+            "qCode": "3(d)",
+            "type": "edexcel_interp_verdict_16",
+            "question_type": "16+4 Mark Historical Interpretation Verdict",
+            "marks": 16,
+            "spag_marks": 4,
+            "time_minutes": 30,
+            "paperCode": "1HI0/32",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT3 Section B Capstone (pp. 18–19)",
+            "workbook_source": "capstone",
+            "question": "How far do you agree with Interpretation 1 about the reasons for the Cultural Revolution in 1966? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]",
+            "interpretations": [
+              {
+                "interpNum": "1",
+                "title": "Interpretation 1: From an account by historian Roderick MacFarquhar, Mao’s Last Revolution (2006)",
+                "author": "From an account by historian Roderick MacFarquhar, Mao’s Last Revolution (2006)",
+                "content": "“Above all, Mao launched the Cultural Revolution as a ruthless power struggle to regain supreme authority. Forced into semi-retirement after the Great Famine, Mao grew furious watching Liu Shaoqi and Deng Xiaoping revive private plots and treat him like a respected ancestor rather than active ruler. Mobilising students against party headquarters let Mao destroy Liu and Deng before they could sideline him permanently.”"
+              },
+              {
+                "interpNum": "2",
+                "title": "Interpretation 2: From an account by historian Stuart Schram, The Thought of Mao Tse-tung (1989)",
+                "author": "From an account by historian Stuart Schram, The Thought of Mao Tse-tung (1989)",
+                "content": "“Mao was driven by a genuine ideological terror that China’s revolution was growing soft and bureaucratic like the Soviet Union under Khrushchev. Disappointed by lukewarm results from the 1962–65 Socialist Education Movement and elitist city schools, Mao believed only a sweeping cultural upheaval could purify communism, reform education, and train revolutionary successors.”"
+              }
             ],
-            "sentence_starters": [
-              "The interpretations differ because the historians gave weight to different historical evidence...",
-              "Interpretation 1 focuses on..., matching Source...",
-              "By contrast, Interpretation 2 highlights..., matching Source..."
+            "sources": [
+              {
+                "id": "mc_kt3_wb_source_b",
+                "letter": "B",
+                "type": "visual",
+                "image": "/images/maos_china/l09_banner_mao_yangtze_swim_1966.jpg",
+                "title": "Source B: A 1966 photograph of Mao Zedong swimming in the Yangtze River before launching mass Red Guard rallies",
+                "caption": "Surrounded by young swimmers carrying loyalty banners in July 1966, Mao signals vigour and readiness to bypass Beijing’s party apparatus.",
+                "content": "Surrounded by young swimmers holding banners reading “Follow Chairman Mao and advance amidst great storms”, seventy-two-year-old Mao swims across the Yangtze River. Front-page photographs proved to party rivals Liu Shaoqi and Deng Xiaoping that Mao remained vigorous and ready to bypass Beijing’s party committees.",
+                "citation": "From an official Xinhua press photograph published across China in July 1966 showing Chairman Mao swimming in the Yangtze River at Wuhan.",
+                "provenance": "From an official Xinhua press photograph published across China in July 1966 showing Chairman Mao swimming in the Yangtze River at Wuhan."
+              },
+              {
+                "id": "mc_kt3_wb_source_c",
+                "letter": "C",
+                "type": "written",
+                "title": "Source C: From the CCP Central Committee’s Sixteen Points Directive on the Cultural Revolution (August 1966)",
+                "content": "“Although the bourgeoisie has been overthrown, it is still trying to use the old ideas, culture, customs, and habits of the exploiting classes to corrupt the masses and stage a comeback. Our objective is to struggle against and overthrow those persons in authority who are taking the capitalist road, and to transform education, literature, and art.”",
+                "citation": "From the official Central Committee resolution steered through by Mao Zedong in August 1966, setting out the aims of the Great Proletarian Cultural Revolution.",
+                "provenance": "From the official Central Committee resolution steered through by Mao Zedong in August 1966, setting out the aims of the Great Proletarian Cultural Revolution."
+              }
             ],
-            "connectives_bank": [
-              "Because",
-              "Matching",
-              "By contrast",
-              "Whereas"
+            "supporting_sources": [
+              {
+                "id": "mc_kt3_wb_source_b",
+                "letter": "B",
+                "type": "visual",
+                "image": "/images/maos_china/l09_banner_mao_yangtze_swim_1966.jpg",
+                "title": "Source B: A 1966 photograph of Mao Zedong swimming in the Yangtze River before launching mass Red Guard rallies",
+                "caption": "Surrounded by young swimmers carrying loyalty banners in July 1966, Mao signals vigour and readiness to bypass Beijing’s party apparatus.",
+                "content": "Surrounded by young swimmers holding banners reading “Follow Chairman Mao and advance amidst great storms”, seventy-two-year-old Mao swims across the Yangtze River. Front-page photographs proved to party rivals Liu Shaoqi and Deng Xiaoping that Mao remained vigorous and ready to bypass Beijing’s party committees.",
+                "citation": "From an official Xinhua press photograph published across China in July 1966 showing Chairman Mao swimming in the Yangtze River at Wuhan.",
+                "provenance": "From an official Xinhua press photograph published across China in July 1966 showing Chairman Mao swimming in the Yangtze River at Wuhan."
+              },
+              {
+                "id": "mc_kt3_wb_source_c",
+                "letter": "C",
+                "type": "written",
+                "title": "Source C: From the CCP Central Committee’s Sixteen Points Directive on the Cultural Revolution (August 1966)",
+                "content": "“Although the bourgeoisie has been overthrown, it is still trying to use the old ideas, culture, customs, and habits of the exploiting classes to corrupt the masses and stage a comeback. Our objective is to struggle against and overthrow those persons in authority who are taking the capitalist road, and to transform education, literature, and art.”",
+                "citation": "From the official Central Committee resolution steered through by Mao Zedong in August 1966, setting out the aims of the Great Proletarian Cultural Revolution.",
+                "provenance": "From the official Central Committee resolution steered through by Mao Zedong in August 1966, setting out the aims of the Great Proletarian Cultural Revolution."
+              }
             ],
-            "steps": [
-              "Give one clear reason why views differ (e.g. different emphasis/selection of evidence).",
-              "Link specific details from Source B/C directly to the arguments inside Interpretations 1 and 2."
-            ]
-          },
-          "model_tiers": {
-            "tier_1m": {
-              "title": "1/4 Generic Assertion",
-              "score": "1 / 4 Marks",
-              "level": "Level 1 (Simple Assertion)",
-              "text": "<p>They give different views because each historian picked different parts of the 1966 evidence to support their argument.</p>",
-              "verdict": "Level 1 (1/4) — Asserts historians used different sources without naming specific evidence links."
+            "examiner_tip": "Assess Interpretation 1 (power struggle against Liu & Deng) first with detailed post-1962 evidence, weigh Interpretation 2 (ideological renewal and anti-revisionism), examine both historians’ language/tone, and deliver a nuanced verdict.",
+            "scaffolding": {
+              "vocab_bank": [
+                "Yangtze River",
+                "Xinhua",
+                "Sixteen Points",
+                "Liu Shaoqi",
+                "Deng Xiaoping",
+                "capitalist road",
+                "Socialist Education Movement",
+                "Red Guards"
+              ],
+              "sentence_starters": [
+                "Interpretation 1 offers a convincing argument because...",
+                "Its historian conveys this view through language such as...",
+                "However, the alternative interpretation reveals an important limit because...",
+                "Overall, I mostly/partly agree with Interpretation 1 because..."
+              ],
+              "connectives_bank": [
+                "However",
+                "Nevertheless",
+                "Furthermore",
+                "Consequently",
+                "Therefore",
+                "Overall"
+              ],
+              "steps": [
+                "Intro + Tone Check: Establish why Interpretation 1 carries weight and note how its historian conveys emphasis.",
+                "Develop Interpretation 1 using precise chronological own knowledge.",
+                "Test the opposing Interpretation: explain how its historian uses different tone/focus and test against own knowledge.",
+                "Conclusion: Deliver a sustained verdict weighing how both explanations interact."
+              ]
             },
-            "tier_2m": {
-              "title": "2/4 Basic Source Matching",
-              "score": "2 / 4 Marks",
-              "level": "Level 1–2 (Simple Link)",
-              "text": "<p>Interpretation 1 highlights Mao bypassing Liu and Deng like in Source B’s Yangtze swim and Source C’s attack on leaders, while Interpretation 2 focuses on Source C’s call to transform old culture, customs, and education.</p>",
-              "verdict": "Level 1–2 (2/4) — Names which interpretation matches each source but needs sharper detail links."
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4–6/16 Simple Agreement",
+                "score": "5 / 16 Marks",
+                "level": "Level 1–2 (Outline Only)",
+                "text": "<p>I mostly agree with Interpretation 1 because Mao Zedong had lost daily power to Liu Shaoqi and Deng Xiaoping after the Great Famine and used young Red Guards to destroy his political rivals.</p><p>However, Interpretation 2 shows Mao also worried about elitist city schools and young people losing true revolutionary spirit across China. Overall, reclaiming supreme political control was Mao’s main aim in summer 1966.</p>",
+                "verdict": "Level 1–2 (5/16) — Briefly touches both views with thin factual support and no analysis of how views are conveyed."
+              },
+              "tier_10m": {
+                "title": "10/16 Sound Both Views + Context",
+                "score": "10 / 16 Marks",
+                "level": "Level 3 (Developed Judgement)",
+                "text": "<p>Interpretation 1 is convincing because Mao’s personal authority inside the CCP had visibly weakened after 1962. Following the Great Famine, Liu Shaoqi served as Head of State and Deng Xiaoping ran daily Party business, quietly restoring private household plots, rural markets, and expert industrial bonuses. Furious at being treated like a retired dead ancestor, Mao backed fierce attacks on historian Wu Han’s play Hai Rui Dismissed from Office, swam the Yangtze River in July 1966, and unleashed student Red Guards to overthrow Liu Shaoqi and Deng Xiaoping from Beijing.</p><p>However, Interpretation 2 reveals that genuine ideological fears also shaped events in 1966. Watching Nikita Khrushchev denounce Stalin in Moscow made Mao dread that Chinese party officials and city schools were hardening into a soft, privileged bourgeois elite. Frustrated by weak outcomes from his 1962–65 Socialist Education Movement, Mao believed only a sweeping cultural upheaval could purify communism, reform elitist education, and test a new generation of loyal revolutionary successors.</p><p>Overall, I mostly agree with Interpretation 1 because Mao’s fierce determination to crush Liu and Deng drove him to turn deep ideological anxieties into a direct assault on Beijing’s Party leadership.</p>",
+                "verdict": "Level 3 (10/16) — Tests both interpretations using accurate context; add analysis of language/tone and fuller conclusion weighting for Level 4."
+              },
+              "tier_16m": {
+                "title": "16/16 + 4 SPaG Sustained Verdict ★",
+                "score": "16 / 16 Marks + 4 SPaG",
+                "level": "Level 4 (Top Band AO1/AO4 Evaluation)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>Interpretation 1 carries compelling weight because Mao’s personal authority inside the CCP had visibly weakened after 1962, giving him urgent political motives to strike back against party rivals in 1966. Roderick MacFarquhar uses blunt, unsentimental language—“ruthless power struggle” and “destroy Liu and Deng”—to strip away official slogans and present the upheaval primarily as calculated political self-preservation.</p><p>Historical context strongly supports MacFarquhar’s case. Forced to step back into the “second line” away from daily economic management after the Great Famine, Mao watched Head of State Liu Shaoqi and Party Secretary Deng Xiaoping restore private household plots, free rural markets, expert industrial bonuses, and pragmatic recovery policies. Mao later complained angrily that Deng treated him like a dead ancestor at meetings and never consulted him on state decisions. Starting with coordinated attacks in late 1965 on Wu Han’s play Hai Rui Dismissed from Office—widely viewed as coded praise for purged critic Peng Dehuai—Mao bypassed Politburo channels through his July 1966 Yangtze River swim and massive Tiananmen Red Guard rallies to topple Liu, Deng, and Beijing’s entire party apparatus.</p><p>Nevertheless, Interpretation 2 shows that raw personal ambition alone cannot explain why Mao risked tearing apart universities, literature, and daily society rather than staging a quiet leadership purge. Stuart Schram’s sober phrasing—“genuine ideological terror” and “purify communism”—highlights Mao’s deep dread that China would follow Khrushchev’s post-Stalin USSR by hardening into a corrupt, privileged bureaucratic elite. After sluggish results from his 1962–65 Socialist Education Movement, Mao and Jiang Qing targeted elitist urban schooling, Four Olds customs, and traditional bourgeois opera, believing only mass youth rebellion could forge uncorrupted revolutionary successors.</p><p>Overall, I mostly agree with Interpretation 1 because personal power and ideological purity were inseparable inside Mao’s political thinking. To Mao, Liu Shaoqi and Deng Xiaoping’s practical economic concessions proved both personal disrespect and outright betrayal of socialism by “capitalist roaders”. Yet while dread of Soviet-style decay shaped the Cultural Revolution’s sweeping assault on schools, teachers, and culture, it was Mao’s immediate determination to recover supreme political control over his party succession that triggered the violent nationwide Red Guard storm across China in summer 1966.</p>",
+                "verdict": "Level 4 (16/16 + 4 SPaG) — Evaluates both Interpretation 1 and Interpretation 2 with precise context, notes how views are conveyed, and sustains a justified verdict."
+              }
             },
-            "tier_4m": {
-              "title": "4/4 Developed Source-Link Reason ★",
-              "score": "4 / 4 Marks",
-              "level": "Level 2 (Full Marks)",
-              "badge": "Edexcel Benchmark",
-              "text": "<p>The two interpretations differ because the historians prioritised contrasting evidence from 1966. Interpretation 1 emphasises Mao’s personal political manoeuvre against party rivals—matching Source B’s staged Yangtze publicity triumph aimed at Beijing committees and Source C’s direct call to overthrow “persons in authority” taking the capitalist road. Interpretation 2 instead takes seriously Source C’s ideological warning against “old ideas, culture, customs, and habits” corrupting youth and its mission to transform education, literature, and art.</p>",
-              "verdict": "Level 2 (4/4) — Explains why the historians differ by tying specific source details directly to Interpretations 1 and 2."
-            }
-          },
-          "model": "<p>The two interpretations differ because the historians prioritised contrasting evidence from 1966. Interpretation 1 emphasises Mao’s personal political manoeuvre against party rivals—matching Source B’s staged Yangtze publicity triumph aimed at Beijing committees and Source C’s direct call to overthrow “persons in authority” taking the capitalist road. Interpretation 2 instead takes seriously Source C’s ideological warning against “old ideas, culture, customs, and habits” corrupting youth and its mission to transform education, literature, and art.</p>"
-        },
-        {
-          "id": "maos_china_lesson_12_q3d",
-          "tariff": "16 Marks + 4 SPaG • 30 Mins",
-          "qCode": "3(d)",
-          "type": "edexcel_interp_verdict_16",
-          "question_type": "16+4 Mark Historical Interpretation Verdict",
-          "marks": 16,
-          "spag_marks": 4,
-          "time_minutes": 30,
-          "paperCode": "1HI0/32",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Workbook • KT3 Section B Capstone (pp. 18–19)",
-          "workbook_source": "capstone",
-          "question": "How far do you agree with Interpretation 1 about the reasons for the Cultural Revolution in 1966? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]",
-          "interpretations": [
-            {
-              "interpNum": "1",
-              "title": "Interpretation 1: From an account by historian Roderick MacFarquhar, Mao’s Last Revolution (2006)",
-              "author": "From an account by historian Roderick MacFarquhar, Mao’s Last Revolution (2006)",
-              "content": "“Above all, Mao launched the Cultural Revolution as a ruthless power struggle to regain supreme authority. Forced into semi-retirement after the Great Famine, Mao grew furious watching Liu Shaoqi and Deng Xiaoping revive private plots and treat him like a respected ancestor rather than active ruler. Mobilising students against party headquarters let Mao destroy Liu and Deng before they could sideline him permanently.”"
-            },
-            {
-              "interpNum": "2",
-              "title": "Interpretation 2: From an account by historian Stuart Schram, The Thought of Mao Tse-tung (1989)",
-              "author": "From an account by historian Stuart Schram, The Thought of Mao Tse-tung (1989)",
-              "content": "“Mao was driven by a genuine ideological terror that China’s revolution was growing soft and bureaucratic like the Soviet Union under Khrushchev. Disappointed by lukewarm results from the 1962–65 Socialist Education Movement and elitist city schools, Mao believed only a sweeping cultural upheaval could purify communism, reform education, and train revolutionary successors.”"
-            }
-          ],
-          "sources": [
-            {
-              "id": "mc_kt3_wb_source_b",
-              "letter": "B",
-              "type": "visual",
-              "image": "/images/maos_china/l09_banner_mao_yangtze_swim_1966.jpg",
-              "title": "Source B: A 1966 photograph of Mao Zedong swimming in the Yangtze River before launching mass Red Guard rallies",
-              "caption": "Surrounded by young swimmers carrying loyalty banners in July 1966, Mao signals vigour and readiness to bypass Beijing’s party apparatus.",
-              "content": "Surrounded by young swimmers holding banners reading “Follow Chairman Mao and advance amidst great storms”, seventy-two-year-old Mao swims across the Yangtze River. Front-page photographs proved to party rivals Liu Shaoqi and Deng Xiaoping that Mao remained vigorous and ready to bypass Beijing’s party committees.",
-              "citation": "From an official Xinhua press photograph published across China in July 1966 showing Chairman Mao swimming in the Yangtze River at Wuhan.",
-              "provenance": "From an official Xinhua press photograph published across China in July 1966 showing Chairman Mao swimming in the Yangtze River at Wuhan."
-            },
-            {
-              "id": "mc_kt3_wb_source_c",
-              "letter": "C",
-              "type": "written",
-              "title": "Source C: From the CCP Central Committee’s Sixteen Points Directive on the Cultural Revolution (August 1966)",
-              "content": "“Although the bourgeoisie has been overthrown, it is still trying to use the old ideas, culture, customs, and habits of the exploiting classes to corrupt the masses and stage a comeback. Our objective is to struggle against and overthrow those persons in authority who are taking the capitalist road, and to transform education, literature, and art.”",
-              "citation": "From the official Central Committee resolution steered through by Mao Zedong in August 1966, setting out the aims of the Great Proletarian Cultural Revolution.",
-              "provenance": "From the official Central Committee resolution steered through by Mao Zedong in August 1966, setting out the aims of the Great Proletarian Cultural Revolution."
-            }
-          ],
-          "supporting_sources": [
-            {
-              "id": "mc_kt3_wb_source_b",
-              "letter": "B",
-              "type": "visual",
-              "image": "/images/maos_china/l09_banner_mao_yangtze_swim_1966.jpg",
-              "title": "Source B: A 1966 photograph of Mao Zedong swimming in the Yangtze River before launching mass Red Guard rallies",
-              "caption": "Surrounded by young swimmers carrying loyalty banners in July 1966, Mao signals vigour and readiness to bypass Beijing’s party apparatus.",
-              "content": "Surrounded by young swimmers holding banners reading “Follow Chairman Mao and advance amidst great storms”, seventy-two-year-old Mao swims across the Yangtze River. Front-page photographs proved to party rivals Liu Shaoqi and Deng Xiaoping that Mao remained vigorous and ready to bypass Beijing’s party committees.",
-              "citation": "From an official Xinhua press photograph published across China in July 1966 showing Chairman Mao swimming in the Yangtze River at Wuhan.",
-              "provenance": "From an official Xinhua press photograph published across China in July 1966 showing Chairman Mao swimming in the Yangtze River at Wuhan."
-            },
-            {
-              "id": "mc_kt3_wb_source_c",
-              "letter": "C",
-              "type": "written",
-              "title": "Source C: From the CCP Central Committee’s Sixteen Points Directive on the Cultural Revolution (August 1966)",
-              "content": "“Although the bourgeoisie has been overthrown, it is still trying to use the old ideas, culture, customs, and habits of the exploiting classes to corrupt the masses and stage a comeback. Our objective is to struggle against and overthrow those persons in authority who are taking the capitalist road, and to transform education, literature, and art.”",
-              "citation": "From the official Central Committee resolution steered through by Mao Zedong in August 1966, setting out the aims of the Great Proletarian Cultural Revolution.",
-              "provenance": "From the official Central Committee resolution steered through by Mao Zedong in August 1966, setting out the aims of the Great Proletarian Cultural Revolution."
-            }
-          ],
-          "examiner_tip": "Assess Interpretation 1 (power struggle against Liu & Deng) first with detailed post-1962 evidence, weigh Interpretation 2 (ideological renewal and anti-revisionism), examine both historians’ language/tone, and deliver a nuanced verdict.",
-          "scaffolding": {
-            "vocab_bank": [
-              "Yangtze River",
-              "Xinhua",
-              "Sixteen Points",
-              "Liu Shaoqi",
-              "Deng Xiaoping",
-              "capitalist road",
-              "Socialist Education Movement",
-              "Red Guards"
-            ],
-            "sentence_starters": [
-              "Interpretation 1 offers a convincing argument because...",
-              "Its historian conveys this view through language such as...",
-              "However, the alternative interpretation reveals an important limit because...",
-              "Overall, I mostly/partly agree with Interpretation 1 because..."
-            ],
-            "connectives_bank": [
-              "However",
-              "Nevertheless",
-              "Furthermore",
-              "Consequently",
-              "Therefore",
-              "Overall"
-            ],
-            "steps": [
-              "Intro + Tone Check: Establish why Interpretation 1 carries weight and note how its historian conveys emphasis.",
-              "Develop Interpretation 1 using precise chronological own knowledge.",
-              "Test the opposing Interpretation: explain how its historian uses different tone/focus and test against own knowledge.",
-              "Conclusion: Deliver a sustained verdict weighing how both explanations interact."
-            ]
-          },
-          "model_tiers": {
-            "tier_4m": {
-              "title": "4–6/16 Simple Agreement",
-              "score": "5 / 16 Marks",
-              "level": "Level 1–2 (Outline Only)",
-              "text": "<p>I mostly agree with Interpretation 1 because Mao Zedong had lost daily power to Liu Shaoqi and Deng Xiaoping after the Great Famine and used young Red Guards to destroy his political rivals.</p><p>However, Interpretation 2 shows Mao also worried about elitist city schools and young people losing true revolutionary spirit across China. Overall, reclaiming supreme political control was Mao’s main aim in summer 1966.</p>",
-              "verdict": "Level 1–2 (5/16) — Briefly touches both views with thin factual support and no analysis of how views are conveyed."
-            },
-            "tier_10m": {
-              "title": "10/16 Sound Both Views + Context",
-              "score": "10 / 16 Marks",
-              "level": "Level 3 (Developed Judgement)",
-              "text": "<p>Interpretation 1 is convincing because Mao’s personal authority inside the CCP had visibly weakened after 1962. Following the Great Famine, Liu Shaoqi served as Head of State and Deng Xiaoping ran daily Party business, quietly restoring private household plots, rural markets, and expert industrial bonuses. Furious at being treated like a retired dead ancestor, Mao backed fierce attacks on historian Wu Han’s play Hai Rui Dismissed from Office, swam the Yangtze River in July 1966, and unleashed student Red Guards to overthrow Liu Shaoqi and Deng Xiaoping from Beijing.</p><p>However, Interpretation 2 reveals that genuine ideological fears also shaped events in 1966. Watching Nikita Khrushchev denounce Stalin in Moscow made Mao dread that Chinese party officials and city schools were hardening into a soft, privileged bourgeois elite. Frustrated by weak outcomes from his 1962–65 Socialist Education Movement, Mao believed only a sweeping cultural upheaval could purify communism, reform elitist education, and test a new generation of loyal revolutionary successors.</p><p>Overall, I mostly agree with Interpretation 1 because Mao’s fierce determination to crush Liu and Deng drove him to turn deep ideological anxieties into a direct assault on Beijing’s Party leadership.</p>",
-              "verdict": "Level 3 (10/16) — Tests both interpretations using accurate context; add analysis of language/tone and fuller conclusion weighting for Level 4."
-            },
-            "tier_16m": {
-              "title": "16/16 + 4 SPaG Sustained Verdict ★",
-              "score": "16 / 16 Marks + 4 SPaG",
-              "level": "Level 4 (Top Band AO1/AO4 Evaluation)",
-              "badge": "Edexcel Benchmark",
-              "text": "<p>Interpretation 1 carries compelling weight because Mao’s personal authority inside the CCP had visibly weakened after 1962, giving him urgent political motives to strike back against party rivals in 1966. Roderick MacFarquhar uses blunt, unsentimental language—“ruthless power struggle” and “destroy Liu and Deng”—to strip away official slogans and present the upheaval primarily as calculated political self-preservation.</p><p>Historical context strongly supports MacFarquhar’s case. Forced to step back into the “second line” away from daily economic management after the Great Famine, Mao watched Head of State Liu Shaoqi and Party Secretary Deng Xiaoping restore private household plots, free rural markets, expert industrial bonuses, and pragmatic recovery policies. Mao later complained angrily that Deng treated him like a dead ancestor at meetings and never consulted him on state decisions. Starting with coordinated attacks in late 1965 on Wu Han’s play Hai Rui Dismissed from Office—widely viewed as coded praise for purged critic Peng Dehuai—Mao bypassed Politburo channels through his July 1966 Yangtze River swim and massive Tiananmen Red Guard rallies to topple Liu, Deng, and Beijing’s entire party apparatus.</p><p>Nevertheless, Interpretation 2 shows that raw personal ambition alone cannot explain why Mao risked tearing apart universities, literature, and daily society rather than staging a quiet leadership purge. Stuart Schram’s sober phrasing—“genuine ideological terror” and “purify communism”—highlights Mao’s deep dread that China would follow Khrushchev’s post-Stalin USSR by hardening into a corrupt, privileged bureaucratic elite. After sluggish results from his 1962–65 Socialist Education Movement, Mao and Jiang Qing targeted elitist urban schooling, Four Olds customs, and traditional bourgeois opera, believing only mass youth rebellion could forge uncorrupted revolutionary successors.</p><p>Overall, I mostly agree with Interpretation 1 because personal power and ideological purity were inseparable inside Mao’s political thinking. To Mao, Liu Shaoqi and Deng Xiaoping’s practical economic concessions proved both personal disrespect and outright betrayal of socialism by “capitalist roaders”. Yet while dread of Soviet-style decay shaped the Cultural Revolution’s sweeping assault on schools, teachers, and culture, it was Mao’s immediate determination to recover supreme political control over his party succession that triggered the violent nationwide Red Guard storm across China in summer 1966.</p>",
-              "verdict": "Level 4 (16/16 + 4 SPaG) — Evaluates both Interpretation 1 and Interpretation 2 with precise context, notes how views are conveyed, and sustains a justified verdict."
-            }
-          },
-          "model": "<p>Interpretation 1 carries compelling weight because Mao’s personal authority inside the CCP had visibly weakened after 1962, giving him urgent political motives to strike back against party rivals in 1966. Roderick MacFarquhar uses blunt, unsentimental language—“ruthless power struggle” and “destroy Liu and Deng”—to strip away official slogans and present the upheaval primarily as calculated political self-preservation.</p><p>Historical context strongly supports MacFarquhar’s case. Forced to step back into the “second line” away from daily economic management after the Great Famine, Mao watched Head of State Liu Shaoqi and Party Secretary Deng Xiaoping restore private household plots, free rural markets, expert industrial bonuses, and pragmatic recovery policies. Mao later complained angrily that Deng treated him like a dead ancestor at meetings and never consulted him on state decisions. Starting with coordinated attacks in late 1965 on Wu Han’s play Hai Rui Dismissed from Office—widely viewed as coded praise for purged critic Peng Dehuai—Mao bypassed Politburo channels through his July 1966 Yangtze River swim and massive Tiananmen Red Guard rallies to topple Liu, Deng, and Beijing’s entire party apparatus.</p><p>Nevertheless, Interpretation 2 shows that raw personal ambition alone cannot explain why Mao risked tearing apart universities, literature, and daily society rather than staging a quiet leadership purge. Stuart Schram’s sober phrasing—“genuine ideological terror” and “purify communism”—highlights Mao’s deep dread that China would follow Khrushchev’s post-Stalin USSR by hardening into a corrupt, privileged bureaucratic elite. After sluggish results from his 1962–65 Socialist Education Movement, Mao and Jiang Qing targeted elitist urban schooling, Four Olds customs, and traditional bourgeois opera, believing only mass youth rebellion could forge uncorrupted revolutionary successors.</p><p>Overall, I mostly agree with Interpretation 1 because personal power and ideological purity were inseparable inside Mao’s political thinking. To Mao, Liu Shaoqi and Deng Xiaoping’s practical economic concessions proved both personal disrespect and outright betrayal of socialism by “capitalist roaders”. Yet while dread of Soviet-style decay shaped the Cultural Revolution’s sweeping assault on schools, teachers, and culture, it was Mao’s immediate determination to recover supreme political control over his party succession that triggered the violent nationwide Red Guard storm across China in summer 1966.</p>"
-        }
-      ],
+            "model": "<p>Interpretation 1 carries compelling weight because Mao’s personal authority inside the CCP had visibly weakened after 1962, giving him urgent political motives to strike back against party rivals in 1966. Roderick MacFarquhar uses blunt, unsentimental language—“ruthless power struggle” and “destroy Liu and Deng”—to strip away official slogans and present the upheaval primarily as calculated political self-preservation.</p><p>Historical context strongly supports MacFarquhar’s case. Forced to step back into the “second line” away from daily economic management after the Great Famine, Mao watched Head of State Liu Shaoqi and Party Secretary Deng Xiaoping restore private household plots, free rural markets, expert industrial bonuses, and pragmatic recovery policies. Mao later complained angrily that Deng treated him like a dead ancestor at meetings and never consulted him on state decisions. Starting with coordinated attacks in late 1965 on Wu Han’s play Hai Rui Dismissed from Office—widely viewed as coded praise for purged critic Peng Dehuai—Mao bypassed Politburo channels through his July 1966 Yangtze River swim and massive Tiananmen Red Guard rallies to topple Liu, Deng, and Beijing’s entire party apparatus.</p><p>Nevertheless, Interpretation 2 shows that raw personal ambition alone cannot explain why Mao risked tearing apart universities, literature, and daily society rather than staging a quiet leadership purge. Stuart Schram’s sober phrasing—“genuine ideological terror” and “purify communism”—highlights Mao’s deep dread that China would follow Khrushchev’s post-Stalin USSR by hardening into a corrupt, privileged bureaucratic elite. After sluggish results from his 1962–65 Socialist Education Movement, Mao and Jiang Qing targeted elitist urban schooling, Four Olds customs, and traditional bourgeois opera, believing only mass youth rebellion could forge uncorrupted revolutionary successors.</p><p>Overall, I mostly agree with Interpretation 1 because personal power and ideological purity were inseparable inside Mao’s political thinking. To Mao, Liu Shaoqi and Deng Xiaoping’s practical economic concessions proved both personal disrespect and outright betrayal of socialism by “capitalist roaders”. Yet while dread of Soviet-style decay shaped the Cultural Revolution’s sweeping assault on schools, teachers, and culture, it was Mao’s immediate determination to recover supreme political control over his party succession that triggered the violent nationwide Red Guard storm across China in summer 1966.</p>"
+          }
+        ]
+      },
       "teacher_notes": {
         "primer": "KT 3.4 explains how Mao dismantled the Red Guards via the PLA in 1968, traces the disillusionment of 17m sent-down youths, follows Zhou Enlai and Deng Xiaoping’s post-Lin Biao revival (Nixon 1972 & Four Modernisations), and concludes with Mao’s death and the October 1976 arrest of the Gang of Four.",
         "curriculum_link": "Key topic 3: The Cultural Revolution and its aftermath, 1966–76 — 4. The end of the Cultural Revolution, 1968–76.",
@@ -15549,19 +15477,19 @@ window.UNIT_DATA = {
               "kicker": "KT 3.4 • DOWN TO THE VILLAGES",
               "steps": [
                 {
-                  "label": "Down to the V…",
+                  "label": "Sent-Down Youth",
                   "sub1": "1968–1976",
-                  "sub2": "Dec 1968 campaign…"
+                  "sub2": "Dec 1968 rustication"
                 },
                 {
                   "label": "Key Driver",
-                  "sub1": "17m Urban Youths…",
-                  "sub2": "17m Sent-Down You…"
+                  "sub1": "17m Urban Youths",
+                  "sub2": "17m Sent to Farms"
                 },
                 {
                   "label": "Causal Shift",
-                  "sub1": "After Lin Biao’s…",
-                  "sub2": "The ‘Up to the mo…"
+                  "sub1": "After Lin’s crash",
+                  "sub2": "Sent-down campaign"
                 }
               ]
             }
@@ -15605,12 +15533,12 @@ window.UNIT_DATA = {
               "rightHeader": "✗ IMPACT / RESISTANCE",
               "leftItems": [
                 {
-                  "title": "Gang of Four, Zhou…",
+                  "title": "Gang of Four & Zhou",
                   "sub": "Sept 1976 Mao Died"
                 },
                 {
                   "title": "Core Measure",
-                  "sub": "Jiang Qing’s Shanghai q…"
+                  "sub": "Jiang Qing & 1976 unrest"
                 }
               ],
               "rightItems": [
@@ -15825,18 +15753,6 @@ window.UNIT_DATA = {
           "id": "lesson_12_fc_6",
           "front": "Hua Guofeng",
           "back": "Moderate compromise successor chosen by Mao in 1976 who swiftly arrested the Gang of Four in October."
-        }
-      ],
-      "tasks": [
-        {
-          "id": "lesson_12_task_1",
-          "title": "Verso 5-Stage Chronological Spine",
-          "instruction": "Complete the 5-stage causal table using paragraphs from Blocks 1–5."
-        },
-        {
-          "id": "lesson_12_task_2",
-          "title": "Recto Topic-Led Deep Thinking Task",
-          "instruction": "Answer all 5 Cornell Stage Questions and complete the Paper 3 written practice on KT 3.4: The End of the Cultural Revolution, 1968–76."
         }
       ],
       "utility_starters": [
@@ -16542,107 +16458,112 @@ window.UNIT_DATA = {
           "explanation": "Forced convict labour dug infrastructure and mined minerals at minimal state expense."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "mc_l13_exam_q1",
-          "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1)",
-          "type": "edexcel_inference_4",
-          "question_type": "Edexcel Paper 3 Q1 Source Inference (4m)",
-          "marks": 4,
-          "spag_marks": 0,
-          "time_minutes": 5,
-          "paperCode": "Edexcel Paper 3 (1HI0/32)",
-          "inWorkbook": true,
-          "workbook_badge": "Workbook Task A · Q1 Inference (4m)",
-          "provenance_pill": "Source A · Chairman Mao Loyalty Badges (1966–71)",
-          "question": "Give two things you can infer from Source A about the cult of Mao in China.",
-          "source_stimuli": [
-            {
-              "label": "Source A",
-              "image": "/images/maos_china/l13_s1_mao_badges_collection.jpg",
-              "caption": "Cultural Revolution enamel Mao loyalty badges manufactured in billions across China (CC0)."
-            }
-          ],
-          "prompt": "Make two clear inferences supported by details in Source A—avoid adding outside background.",
-          "examiner_tip": "Support each inference directly from what you can see on the badges in Source A.",
-          "scaffolding": [
-            "Inference 1: Mao glorified like a sun/saviour + radiant rays behind portrait & red flags detail.",
-            "Inference 2: Widespread, varied daily devotion across citizens + many distinct circular metal badge designs detail."
-          ],
-          "model_tiers": {
-            "tier_1m": {
-              "title": "1/4 Surface Description",
-              "score": "1 / 4 Marks",
-              "level": "Level 1 (Description)",
-              "text": "<p>Source A shows lots of round red and gold badges with Chairman Mao’s picture on them lined up on black cloth.</p>",
-              "verdict": "Level 1 (1/4) — Describes the badges in the photograph without making historical inferences."
+      "exam_practice": {
+        "title": "Edexcel GCSE (9–1) Paper 3 (1HI0/32) Exam Practice",
+        "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1) + 12 marks · 18 mins (Edexcel Paper 3 Q2)",
+        "paper_code": "1HI0/32",
+        "questions": [
+          {
+            "id": "mc_l13_exam_q1",
+            "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1)",
+            "type": "edexcel_inference_4",
+            "question_type": "Edexcel Paper 3 Q1 Source Inference (4m)",
+            "marks": 4,
+            "spag_marks": 0,
+            "time_minutes": 5,
+            "paperCode": "Edexcel Paper 3 (1HI0/32)",
+            "inWorkbook": true,
+            "workbook_badge": "Workbook Task A · Q1 Inference (4m)",
+            "provenance_pill": "Source A · Chairman Mao Loyalty Badges (1966–71)",
+            "question": "Give two things you can infer from Source A about the cult of Mao in China.",
+            "source_stimuli": [
+              {
+                "label": "Source A",
+                "image": "/images/maos_china/l13_s1_mao_badges_collection.jpg",
+                "caption": "Cultural Revolution enamel Mao loyalty badges manufactured in billions across China (CC0)."
+              }
+            ],
+            "prompt": "Make two clear inferences supported by details in Source A—avoid adding outside background.",
+            "examiner_tip": "Support each inference directly from what you can see on the badges in Source A.",
+            "scaffolding": [
+              "Inference 1: Mao glorified like a sun/saviour + radiant rays behind portrait & red flags detail.",
+              "Inference 2: Widespread, varied daily devotion across citizens + many distinct circular metal badge designs detail."
+            ],
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Surface Description",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Description)",
+                "text": "<p>Source A shows lots of round red and gold badges with Chairman Mao’s picture on them lined up on black cloth.</p>",
+                "verdict": "Level 1 (1/4) — Describes the badges in the photograph without making historical inferences."
+              },
+              "tier_2m": {
+                "title": "2/4 One Supported Inference",
+                "score": "2 / 4 Marks",
+                "level": "Level 2 (Partial)",
+                "text": "<p>I can infer from Source A that propaganda elevated Mao like a radiant saviour rather than an ordinary politician. This is shown by the glowing sunbeams and crimson flags framing Mao’s profile across nearly every badge.</p>",
+                "verdict": "Level 2 (2/4) — One clean supported inference; add a second distinct inference for 4/4."
+              },
+              "tier_4m": {
+                "title": "4/4 Two Supported Inferences",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 (Full Marks)",
+                "text": "<p>First, I can infer from Source A that the cult of Mao elevated him almost like a life-giving sun rather than an ordinary leader. This is shown by the bright gold sunbeams and shining stars surrounding Mao’s smiling portrait on almost every badge.</p><p>Second, I can infer that public displays of personal loyalty were mass-produced for huge sections of society. This is shown by the dozens of distinct badge designs intended for citizens to pin daily onto their clothes.</p>",
+                "verdict": "Level 2 (4/4) — Two distinct, sharply supported inferences anchored purely in Source A."
+              }
             },
-            "tier_2m": {
-              "title": "2/4 One Supported Inference",
-              "score": "2 / 4 Marks",
-              "level": "Level 2 (Partial)",
-              "text": "<p>I can infer from Source A that propaganda elevated Mao like a radiant saviour rather than an ordinary politician. This is shown by the glowing sunbeams and crimson flags framing Mao’s profile across nearly every badge.</p>",
-              "verdict": "Level 2 (2/4) — One clean supported inference; add a second distinct inference for 4/4."
-            },
-            "tier_4m": {
-              "title": "4/4 Two Supported Inferences",
-              "score": "4 / 4 Marks",
-              "level": "Level 2 (Full Marks)",
-              "text": "<p>First, I can infer from Source A that the cult of Mao elevated him almost like a life-giving sun rather than an ordinary leader. This is shown by the bright gold sunbeams and shining stars surrounding Mao’s smiling portrait on almost every badge.</p><p>Second, I can infer that public displays of personal loyalty were mass-produced for huge sections of society. This is shown by the dozens of distinct badge designs intended for citizens to pin daily onto their clothes.</p>",
-              "verdict": "Level 2 (4/4) — Two distinct, sharply supported inferences anchored purely in Source A."
-            }
+            "model": "<p>First, I can infer from Source A that the cult of Mao elevated him almost like a life-giving sun rather than an ordinary leader. This is shown by the bright gold sunbeams and shining stars surrounding Mao’s smiling portrait on almost every badge.</p><p>Second, I can infer that public displays of personal loyalty were mass-produced for huge sections of society. This is shown by the dozens of distinct badge designs intended for citizens to pin daily onto their clothes.</p>"
           },
-          "model": "<p>First, I can infer from Source A that the cult of Mao elevated him almost like a life-giving sun rather than an ordinary leader. This is shown by the bright gold sunbeams and shining stars surrounding Mao’s smiling portrait on almost every badge.</p><p>Second, I can infer that public displays of personal loyalty were mass-produced for huge sections of society. This is shown by the dozens of distinct badge designs intended for citizens to pin daily onto their clothes.</p>"
-        },
-        {
-          "id": "mc_l13_exam_q2",
-          "tariff": "12 marks · 18 mins (Edexcel Paper 3 Q2)",
-          "type": "edexcel_12m_explain",
-          "question_type": "Edexcel Paper 3 Q2 Explain Why (12m)",
-          "marks": 12,
-          "spag_marks": 0,
-          "time_minutes": 18,
-          "paperCode": "Edexcel Paper 3 (1HI0/32)",
-          "inWorkbook": true,
-          "workbook_badge": "Workbook Task B · Q2 Explain Why (12m)",
-          "question": "Explain why Communist control and thought control succeeded across Mao’s China between 1949 and 1976.",
-          "stimulus": [
-            "Propaganda, censorship and the ‘cult of Mao’",
-            "The ‘Reform Through Labour’ system (Laogai)"
-          ],
-          "prompt": "Write 3 PEEL paragraphs covering propaganda/censorship/cult of Mao, Reform Through Labour (Laogai), and work-unit thought control (danwei & dang’an).",
-          "examiner_tip": "Link each paragraph back to how fear, ritual, or surveillance combined to maintain control over citizens.",
-          "scaffolding": [
-            "Paragraph 1 — Propaganda, Censorship & Cult of Mao: People’s Daily, loudspeakers, jammed BBC, Little Red Book & portrait bows.",
-            "Paragraph 2 — Reform Through Labour (Laogai): 1,000+ forced camps, 10m peak inmates, 14-hour toil & weekly confessions.",
-            "Paragraph 3 — Beyond Stimuli (Thought Control & Danwei): Criticism/self-criticism meetings, secret dang’an files & street committees."
-          ],
-          "model_tiers": {
-            "tier_4m": {
-              "title": "4–5/12 Simple Summary",
-              "score": "5 / 12 Marks",
-              "level": "Level 2 (Description)",
-              "text": "<p>Communist control succeeded because the CCP used propaganda posters, street loudspeakers, and the Little Red Book while banning foreign radio broadcasts and critical library books. Anyone who spoke against Mao could be sent to harsh Laogai prison camps to do fourteen-hour hard labour. Citizens also attended criticism meetings and faced neighbourhood watchers inside factories and flats.</p>",
-              "verdict": "Level 2 (5/12) — Accurate general summary without developed causal analysis or detailed examples."
+          {
+            "id": "mc_l13_exam_q2",
+            "tariff": "12 marks · 18 mins (Edexcel Paper 3 Q2)",
+            "type": "edexcel_12m_explain",
+            "question_type": "Edexcel Paper 3 Q2 Explain Why (12m)",
+            "marks": 12,
+            "spag_marks": 0,
+            "time_minutes": 18,
+            "paperCode": "Edexcel Paper 3 (1HI0/32)",
+            "inWorkbook": true,
+            "workbook_badge": "Workbook Task B · Q2 Explain Why (12m)",
+            "question": "Explain why Communist control and thought control succeeded across Mao’s China between 1949 and 1976.",
+            "stimulus": [
+              "Propaganda, censorship and the ‘cult of Mao’",
+              "The ‘Reform Through Labour’ system (Laogai)"
+            ],
+            "prompt": "Write 3 PEEL paragraphs covering propaganda/censorship/cult of Mao, Reform Through Labour (Laogai), and work-unit thought control (danwei & dang’an).",
+            "examiner_tip": "Link each paragraph back to how fear, ritual, or surveillance combined to maintain control over citizens.",
+            "scaffolding": [
+              "Paragraph 1 — Propaganda, Censorship & Cult of Mao: People’s Daily, loudspeakers, jammed BBC, Little Red Book & portrait bows.",
+              "Paragraph 2 — Reform Through Labour (Laogai): 1,000+ forced camps, 10m peak inmates, 14-hour toil & weekly confessions.",
+              "Paragraph 3 — Beyond Stimuli (Thought Control & Danwei): Criticism/self-criticism meetings, secret dang’an files & street committees."
+            ],
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4–5/12 Simple Summary",
+                "score": "5 / 12 Marks",
+                "level": "Level 2 (Description)",
+                "text": "<p>Communist control succeeded because the CCP used propaganda posters, street loudspeakers, and the Little Red Book while banning foreign radio broadcasts and critical library books. Anyone who spoke against Mao could be sent to harsh Laogai prison camps to do fourteen-hour hard labour. Citizens also attended criticism meetings and faced neighbourhood watchers inside factories and flats.</p>",
+                "verdict": "Level 2 (5/12) — Accurate general summary without developed causal analysis or detailed examples."
+              },
+              "tier_8m": {
+                "title": "8/12 Clear Detail, Thin Bookends",
+                "score": "8 / 12 Marks",
+                "level": "Level 3 (Developed Explanation)",
+                "text": "<p>First, state propaganda, strict censorship, and the ‘cult of Mao’ shaped everyday beliefs across cities and rural villages alike. Through Chen Boda’s Central Propaganda Department, the People’s Daily newspaper, village loudspeakers, cinema newsreels, and bright woodcut posters spread identical moral slogans while censors shut private presses, jammed foreign BBC broadcasts, and purged old libraries. Meanwhile, circulating over a billion Little Red Books, wearing enamel Mao badges, and bowing twice daily to portraits made outward loyalty unavoidable.</p><p>Second, the harsh ‘Reform Through Labour’ system crushed active opposition across China. Established under 1954 regulations across over a thousand Laogai camps from Manchuria to Qinghai and Xinjiang, up to ten million inmates endured fourteen-hour toil, poor rations, and weekly self-criticism confessions—while executing fearless critics like student Lin Zhao and cadre Zhang Zhixin terrified citizens.</p><p>Third, everyday thought control inside urban danwei work units prevented private dissent early. Forced criticism sessions, secret dang’an dossiers tracking family class labels, and prying alleyway street committees ensured neighbours policed one another lest families lose housing, rations, or promotion prospects.</p>",
+                "verdict": "Level 3 (8/12) — Strong 3-factor detail; explicit causal bookend statements lift to Level 4."
+              },
+              "tier_12m": {
+                "title": "12/12 Full Analytical PEEL",
+                "score": "12 / 12 Marks",
+                "level": "Level 4 (Sustained Causal Analysis)",
+                "text": "<p>One major reason Communist control and thought control succeeded across Mao’s China between 1949 and 1976 was the seamless fusion of propaganda, censorship, and the ‘cult of Mao’. By controlling the People’s Daily, Xinhua dispatches, street loudspeakers, cinema newsreels, and vivid wall posters, Beijing surrounded literate and illiterate citizens with uniform messages while jamming BBC and Voice of America broadcasts and purging independent libraries. Simultaneously, over one billion Little Red Books, enamel Mao badges, and twice-daily portrait bows turned Chairman Mao into an infallible figure above politics. Therefore, propaganda, censorship, and Mao’s cult made Communist control succeed by eliminating outside ideas and turning obedience into daily habit.</p><p>A second decisive mechanism was physical terror inside the ‘Reform Through Labour’ system (Laogai). Formalised under 1954 regulations across over a thousand forced camps from Manchuria to Qinghai and Xinjiang, the Laogai subjected millions of alleged rightists, landlords, clergy, and dissidents—estimated at ten million inmates at peak—to brutal fourteen-hour toil digging canals or mining coal, near-starvation rations, and weekly thought-reform confessions. Executing brave critics such as Lin Zhao and Zhang Zhixin reinforced the fatal cost of speaking out. Thus, the Laogai enforced Communist control through relentless physical intimidation.</p><p>Finally, everyday thought control inside urban danwei work units and neighbourhood street committees policed private minds long before arrests proved necessary. Citizens endured regular criticism and self-criticism meetings where peers exposed hidden doubts, while secret dang’an dossiers tracked family class labels, ration passes, and career futures. Consequently, fear of ruining an entire family’s housing and jobs drove ordinary citizens into quiet compliance.</p>",
+                "verdict": "Level 4 (12/12) — Complete 3-paragraph causal analysis balancing ideology, Laogai coercion, and workplace surveillance."
+              }
             },
-            "tier_8m": {
-              "title": "8/12 Clear Detail, Thin Bookends",
-              "score": "8 / 12 Marks",
-              "level": "Level 3 (Developed Explanation)",
-              "text": "<p>First, state propaganda, strict censorship, and the ‘cult of Mao’ shaped everyday beliefs across cities and rural villages alike. Through Chen Boda’s Central Propaganda Department, the People’s Daily newspaper, village loudspeakers, cinema newsreels, and bright woodcut posters spread identical moral slogans while censors shut private presses, jammed foreign BBC broadcasts, and purged old libraries. Meanwhile, circulating over a billion Little Red Books, wearing enamel Mao badges, and bowing twice daily to portraits made outward loyalty unavoidable.</p><p>Second, the harsh ‘Reform Through Labour’ system crushed active opposition across China. Established under 1954 regulations across over a thousand Laogai camps from Manchuria to Qinghai and Xinjiang, up to ten million inmates endured fourteen-hour toil, poor rations, and weekly self-criticism confessions—while executing fearless critics like student Lin Zhao and cadre Zhang Zhixin terrified citizens.</p><p>Third, everyday thought control inside urban danwei work units prevented private dissent early. Forced criticism sessions, secret dang’an dossiers tracking family class labels, and prying alleyway street committees ensured neighbours policed one another lest families lose housing, rations, or promotion prospects.</p>",
-              "verdict": "Level 3 (8/12) — Strong 3-factor detail; explicit causal bookend statements lift to Level 4."
-            },
-            "tier_12m": {
-              "title": "12/12 Full Analytical PEEL",
-              "score": "12 / 12 Marks",
-              "level": "Level 4 (Sustained Causal Analysis)",
-              "text": "<p>One major reason Communist control and thought control succeeded across Mao’s China between 1949 and 1976 was the seamless fusion of propaganda, censorship, and the ‘cult of Mao’. By controlling the People’s Daily, Xinhua dispatches, street loudspeakers, cinema newsreels, and vivid wall posters, Beijing surrounded literate and illiterate citizens with uniform messages while jamming BBC and Voice of America broadcasts and purging independent libraries. Simultaneously, over one billion Little Red Books, enamel Mao badges, and twice-daily portrait bows turned Chairman Mao into an infallible figure above politics. Therefore, propaganda, censorship, and Mao’s cult made Communist control succeed by eliminating outside ideas and turning obedience into daily habit.</p><p>A second decisive mechanism was physical terror inside the ‘Reform Through Labour’ system (Laogai). Formalised under 1954 regulations across over a thousand forced camps from Manchuria to Qinghai and Xinjiang, the Laogai subjected millions of alleged rightists, landlords, clergy, and dissidents—estimated at ten million inmates at peak—to brutal fourteen-hour toil digging canals or mining coal, near-starvation rations, and weekly thought-reform confessions. Executing brave critics such as Lin Zhao and Zhang Zhixin reinforced the fatal cost of speaking out. Thus, the Laogai enforced Communist control through relentless physical intimidation.</p><p>Finally, everyday thought control inside urban danwei work units and neighbourhood street committees policed private minds long before arrests proved necessary. Citizens endured regular criticism and self-criticism meetings where peers exposed hidden doubts, while secret dang’an dossiers tracked family class labels, ration passes, and career futures. Consequently, fear of ruining an entire family’s housing and jobs drove ordinary citizens into quiet compliance.</p>",
-              "verdict": "Level 4 (12/12) — Complete 3-paragraph causal analysis balancing ideology, Laogai coercion, and workplace surveillance."
-            }
-          },
-          "model": "<p>One major reason Communist control and thought control succeeded across Mao’s China between 1949 and 1976 was the seamless fusion of propaganda, censorship, and the ‘cult of Mao’. By controlling the People’s Daily, Xinhua dispatches, street loudspeakers, cinema newsreels, and vivid wall posters, Beijing surrounded literate and illiterate citizens with uniform messages while jamming BBC and Voice of America broadcasts and purging independent libraries. Simultaneously, over one billion Little Red Books, enamel Mao badges, and twice-daily portrait bows turned Chairman Mao into an infallible figure above politics. Therefore, propaganda, censorship, and Mao’s cult made Communist control succeed by eliminating outside ideas and turning obedience into daily habit.</p><p>A second decisive mechanism was physical terror inside the ‘Reform Through Labour’ system (Laogai). Formalised under 1954 regulations across over a thousand forced camps from Manchuria to Qinghai and Xinjiang, the Laogai subjected millions of alleged rightists, landlords, clergy, and dissidents—estimated at ten million inmates at peak—to brutal fourteen-hour toil digging canals or mining coal, near-starvation rations, and weekly thought-reform confessions. Executing brave critics such as Lin Zhao and Zhang Zhixin reinforced the fatal cost of speaking out. Thus, the Laogai enforced Communist control through relentless physical intimidation.</p><p>Finally, everyday thought control inside urban danwei work units and neighbourhood street committees policed private minds long before arrests proved necessary. Citizens endured regular criticism and self-criticism meetings where peers exposed hidden doubts, while secret dang’an dossiers tracked family class labels, ration passes, and career futures. Consequently, fear of ruining an entire family’s housing and jobs drove ordinary citizens into quiet compliance.</p>"
-        }
-      ],
+            "model": "<p>One major reason Communist control and thought control succeeded across Mao’s China between 1949 and 1976 was the seamless fusion of propaganda, censorship, and the ‘cult of Mao’. By controlling the People’s Daily, Xinhua dispatches, street loudspeakers, cinema newsreels, and vivid wall posters, Beijing surrounded literate and illiterate citizens with uniform messages while jamming BBC and Voice of America broadcasts and purging independent libraries. Simultaneously, over one billion Little Red Books, enamel Mao badges, and twice-daily portrait bows turned Chairman Mao into an infallible figure above politics. Therefore, propaganda, censorship, and Mao’s cult made Communist control succeed by eliminating outside ideas and turning obedience into daily habit.</p><p>A second decisive mechanism was physical terror inside the ‘Reform Through Labour’ system (Laogai). Formalised under 1954 regulations across over a thousand forced camps from Manchuria to Qinghai and Xinjiang, the Laogai subjected millions of alleged rightists, landlords, clergy, and dissidents—estimated at ten million inmates at peak—to brutal fourteen-hour toil digging canals or mining coal, near-starvation rations, and weekly thought-reform confessions. Executing brave critics such as Lin Zhao and Zhang Zhixin reinforced the fatal cost of speaking out. Thus, the Laogai enforced Communist control through relentless physical intimidation.</p><p>Finally, everyday thought control inside urban danwei work units and neighbourhood street committees policed private minds long before arrests proved necessary. Citizens endured regular criticism and self-criticism meetings where peers exposed hidden doubts, while secret dang’an dossiers tracked family class labels, ration passes, and career futures. Consequently, fear of ruining an entire family’s housing and jobs drove ordinary citizens into quiet compliance.</p>"
+          }
+        ]
+      },
       "teacher_notes": {
         "primer": "KT 4.1 investigates how the CCP fused soft ideological persuasion (propaganda, censorship, cult of Mao) with peer-level thought control (danwei, dang’an) and hard prison coercion (Reform Through Labour / Laogai) across 1949–76.",
         "curriculum_link": "Key topic 4: Life in Mao’s China, 1949–76 — 1. Communist control.",
@@ -16738,19 +16659,19 @@ window.UNIT_DATA = {
               "kicker": "KT 4.1 • CENSORSHIP & BRAVE CRITICS",
               "steps": [
                 {
-                  "label": "Censorship &…",
+                  "label": "Censorship",
                   "sub1": "1949–1976",
-                  "sub2": "Closed private pr…"
+                  "sub2": "Private press closed"
                 },
                 {
                   "label": "Key Driver",
-                  "sub1": "State Press & Dis…",
-                  "sub2": "Jammed BBC • Book…"
+                  "sub1": "Press & Dissidents",
+                  "sub2": "BBC Jammed · Bans"
                 },
                 {
                   "label": "Causal Shift",
-                  "sub1": "Centred on one s…",
-                  "sub2": "Propaganda & cens…"
+                  "sub1": "One supreme leader",
+                  "sub2": "Propaganda & control"
                 }
               ]
             }
@@ -16794,12 +16715,12 @@ window.UNIT_DATA = {
               "rightHeader": "✗ IMPACT / RESISTANCE",
               "leftItems": [
                 {
-                  "title": "Danwei & Street Com…",
+                  "title": "Danwei Committees",
                   "sub": "Dossiers & Criticism"
                 },
                 {
                   "title": "Core Measure",
-                  "sub": "Criticism sessions, sec…"
+                  "sub": "Secret dang’an dossiers"
                 }
               ],
               "rightItems": [
@@ -17014,18 +16935,6 @@ window.UNIT_DATA = {
           "id": "lesson_13_fc_6",
           "front": "Zhang Zhixin",
           "back": "Liaoning Party member imprisoned and executed in 1975 for daring to criticise Mao and Jiang Qing."
-        }
-      ],
-      "tasks": [
-        {
-          "id": "lesson_13_task_1",
-          "title": "Verso 5-Stage Chronological Spine",
-          "instruction": "Complete the 5-stage causal table using paragraphs from Blocks 1–5."
-        },
-        {
-          "id": "lesson_13_task_2",
-          "title": "Recto Topic-Led Deep Thinking Task",
-          "instruction": "Answer all 5 Cornell Stage Questions and complete the Paper 3 written practice on KT 4.1: Communist Control, Propaganda & the Laogai, 1949–76."
         }
       ],
       "utility_starters": [
@@ -17753,107 +17662,112 @@ window.UNIT_DATA = {
           "explanation": "Legal rights and employment transformed women’s lives even though patriarchy persisted at home and on communes."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "mc_l14_exam_q1",
-          "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1)",
-          "type": "edexcel_inference_4",
-          "question_type": "Edexcel Paper 3 Q1 Source Inference (4m)",
-          "marks": 4,
-          "spag_marks": 0,
-          "time_minutes": 5,
-          "paperCode": "Edexcel Paper 3 (1HI0/32)",
-          "inWorkbook": true,
-          "workbook_badge": "Workbook Task A · Q1 Inference (4m)",
-          "provenance_pill": "Source A · People’s Commune Kitchen (1958)",
-          "question": "Give two things you can infer from Source A about how communes changed women’s daily lives in 1958.",
-          "source_stimuli": [
-            {
-              "label": "Source A",
-              "image": "/images/maos_china/l14_s1_commune_kitchen_women.jpg",
-              "caption": "Communal canteen kitchen replacing individual family cooking in 1958 (Public Domain)."
-            }
-          ],
-          "prompt": "Make two inferences clearly supported by visual evidence in Source A.",
-          "examiner_tip": "Do not bring in famine dates unless you are sticking strictly to what Source A depicts.",
-          "scaffolding": [
-            "Inference 1: Cooking shifted from separate homes to mass communal catering + giant brick cauldrons detail.",
-            "Inference 2: Women still overwhelmingly did the kitchen labour + female cooks ladling food detail."
-          ],
-          "model_tiers": {
-            "tier_1m": {
-              "title": "1/4 Surface Description",
-              "score": "1 / 4 Marks",
-              "level": "Level 1 (Description)",
-              "text": "<p>Source A shows women in aprons standing around big pots cooking food inside a kitchen building.</p>",
-              "verdict": "Level 1 (1/4) — Describes the 1958 photo without making supported inferences."
+      "exam_practice": {
+        "title": "Edexcel GCSE (9–1) Paper 3 (1HI0/32) Exam Practice",
+        "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1) + 12 marks · 18 mins (Edexcel Paper 3 Q2)",
+        "paper_code": "1HI0/32",
+        "questions": [
+          {
+            "id": "mc_l14_exam_q1",
+            "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1)",
+            "type": "edexcel_inference_4",
+            "question_type": "Edexcel Paper 3 Q1 Source Inference (4m)",
+            "marks": 4,
+            "spag_marks": 0,
+            "time_minutes": 5,
+            "paperCode": "Edexcel Paper 3 (1HI0/32)",
+            "inWorkbook": true,
+            "workbook_badge": "Workbook Task A · Q1 Inference (4m)",
+            "provenance_pill": "Source A · People’s Commune Kitchen (1958)",
+            "question": "Give two things you can infer from Source A about how communes changed women’s daily lives in 1958.",
+            "source_stimuli": [
+              {
+                "label": "Source A",
+                "image": "/images/maos_china/l14_s1_commune_kitchen_women.jpg",
+                "caption": "Communal canteen kitchen replacing individual family cooking in 1958 (Public Domain)."
+              }
+            ],
+            "prompt": "Make two inferences clearly supported by visual evidence in Source A.",
+            "examiner_tip": "Do not bring in famine dates unless you are sticking strictly to what Source A depicts.",
+            "scaffolding": [
+              "Inference 1: Cooking shifted from separate homes to mass communal catering + giant brick cauldrons detail.",
+              "Inference 2: Women still overwhelmingly did the kitchen labour + female cooks ladling food detail."
+            ],
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Surface Description",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Description)",
+                "text": "<p>Source A shows women in aprons standing around big pots cooking food inside a kitchen building.</p>",
+                "verdict": "Level 1 (1/4) — Describes the 1958 photo without making supported inferences."
+              },
+              "tier_2m": {
+                "title": "2/4 One Supported Inference",
+                "score": "2 / 4 Marks",
+                "level": "Level 2 (Partial)",
+                "text": "<p>I can infer from Source A that communes tried to end individual home cooking in favour of feeding entire villages together. This is shown by the huge industrial-scale cauldrons built into long brick stoves rather than small family hearths.</p>",
+                "verdict": "Level 2 (2/4) — One clean supported inference; needs a second distinct inference for 4/4."
+              },
+              "tier_4m": {
+                "title": "4/4 Two Supported Inferences",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 (Full Marks)",
+                "text": "<p>First, I can infer from Source A that communes replaced small family kitchens with mass collective catering. This is shown by the enormous cauldrons embedded in a brick stove large enough to cook for dozens or hundreds of villagers at once.</p><p>Second, I can infer that preparing meals in communes still remained largely women’s work rather than being shared equally with men. This is shown by all visible workers ladling and stirring around the huge pots being women in aprons.</p>",
+                "verdict": "Level 2 (4/4) — Two perceptive, directly supported inferences from Source A."
+              }
             },
-            "tier_2m": {
-              "title": "2/4 One Supported Inference",
-              "score": "2 / 4 Marks",
-              "level": "Level 2 (Partial)",
-              "text": "<p>I can infer from Source A that communes tried to end individual home cooking in favour of feeding entire villages together. This is shown by the huge industrial-scale cauldrons built into long brick stoves rather than small family hearths.</p>",
-              "verdict": "Level 2 (2/4) — One clean supported inference; needs a second distinct inference for 4/4."
-            },
-            "tier_4m": {
-              "title": "4/4 Two Supported Inferences",
-              "score": "4 / 4 Marks",
-              "level": "Level 2 (Full Marks)",
-              "text": "<p>First, I can infer from Source A that communes replaced small family kitchens with mass collective catering. This is shown by the enormous cauldrons embedded in a brick stove large enough to cook for dozens or hundreds of villagers at once.</p><p>Second, I can infer that preparing meals in communes still remained largely women’s work rather than being shared equally with men. This is shown by all visible workers ladling and stirring around the huge pots being women in aprons.</p>",
-              "verdict": "Level 2 (4/4) — Two perceptive, directly supported inferences from Source A."
-            }
+            "model": "<p>First, I can infer from Source A that communes replaced small family kitchens with mass collective catering. This is shown by the enormous cauldrons embedded in a brick stove large enough to cook for dozens or hundreds of villagers at once.</p><p>Second, I can infer that preparing meals in communes still remained largely women’s work rather than being shared equally with men. This is shown by all visible workers ladling and stirring around the huge pots being women in aprons.</p>"
           },
-          "model": "<p>First, I can infer from Source A that communes replaced small family kitchens with mass collective catering. This is shown by the enormous cauldrons embedded in a brick stove large enough to cook for dozens or hundreds of villagers at once.</p><p>Second, I can infer that preparing meals in communes still remained largely women’s work rather than being shared equally with men. This is shown by all visible workers ladling and stirring around the huge pots being women in aprons.</p>"
-        },
-        {
-          "id": "mc_l14_exam_q2",
-          "tariff": "12 marks · 18 mins (Edexcel Paper 3 Q2)",
-          "type": "edexcel_12m_explain",
-          "question_type": "Edexcel Paper 3 Q2 Explain Why (12m)",
-          "marks": 12,
-          "spag_marks": 0,
-          "time_minutes": 18,
-          "paperCode": "Edexcel Paper 3 (1HI0/32)",
-          "inWorkbook": true,
-          "workbook_badge": "Workbook Task B · Q2 Explain Why (12m)",
-          "question": "Explain why the status of women and family life changed in China between 1949 and 1976.",
-          "stimulus": [
-            "The Marriage Law (1950) and ending foot binding",
-            "Collectivisation and People’s Communes"
-          ],
-          "prompt": "Write 3 PEEL paragraphs covering the 1950 Marriage Law & foot binding ban, collectivisation/communes, and urban danwei work/Iron Girls campaigns.",
-          "examiner_tip": "Mention both major changes and limits (work-points, rural backlash, double burden) while answering why change occurred.",
-          "scaffolding": [
-            "Paragraph 1 — Marriage Law (1950) & Foot Binding: Free choice, divorce rights, outlawed concubines/bound feet & urban wave vs rural pushback.",
-            "Paragraph 2 — Collectivisation & Communes: Stripped elders’ inheritance grip, 1958 canteens/nurseries & female field toil.",
-            "Paragraph 3 — Beyond Stimuli (Urban Danwei & Propaganda): Paid maternity/creches raising urban work to 30% + Iron Girls slogans."
-          ],
-          "model_tiers": {
-            "tier_4m": {
-              "title": "4–5/12 Simple Summary",
-              "score": "5 / 12 Marks",
-              "level": "Level 2 (Description)",
-              "text": "<p>Women’s status and family life changed after 1949 because Mao outlawed painful foot binding and passed the 1950 Marriage Law granting free partner choice and divorce rights. Also, collectivisation and People’s Communes moved meals into communal canteens so women joined field brigades. In cities, factories gave childcare nurseries so thirty per cent of workers were women.</p>",
-              "verdict": "Level 2 (5/12) — Accurate outline lacking developed causal explanation and balanced detail."
+          {
+            "id": "mc_l14_exam_q2",
+            "tariff": "12 marks · 18 mins (Edexcel Paper 3 Q2)",
+            "type": "edexcel_12m_explain",
+            "question_type": "Edexcel Paper 3 Q2 Explain Why (12m)",
+            "marks": 12,
+            "spag_marks": 0,
+            "time_minutes": 18,
+            "paperCode": "Edexcel Paper 3 (1HI0/32)",
+            "inWorkbook": true,
+            "workbook_badge": "Workbook Task B · Q2 Explain Why (12m)",
+            "question": "Explain why the status of women and family life changed in China between 1949 and 1976.",
+            "stimulus": [
+              "The Marriage Law (1950) and ending foot binding",
+              "Collectivisation and People’s Communes"
+            ],
+            "prompt": "Write 3 PEEL paragraphs covering the 1950 Marriage Law & foot binding ban, collectivisation/communes, and urban danwei work/Iron Girls campaigns.",
+            "examiner_tip": "Mention both major changes and limits (work-points, rural backlash, double burden) while answering why change occurred.",
+            "scaffolding": [
+              "Paragraph 1 — Marriage Law (1950) & Foot Binding: Free choice, divorce rights, outlawed concubines/bound feet & urban wave vs rural pushback.",
+              "Paragraph 2 — Collectivisation & Communes: Stripped elders’ inheritance grip, 1958 canteens/nurseries & female field toil.",
+              "Paragraph 3 — Beyond Stimuli (Urban Danwei & Propaganda): Paid maternity/creches raising urban work to 30% + Iron Girls slogans."
+            ],
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4–5/12 Simple Summary",
+                "score": "5 / 12 Marks",
+                "level": "Level 2 (Description)",
+                "text": "<p>Women’s status and family life changed after 1949 because Mao outlawed painful foot binding and passed the 1950 Marriage Law granting free partner choice and divorce rights. Also, collectivisation and People’s Communes moved meals into communal canteens so women joined field brigades. In cities, factories gave childcare nurseries so thirty per cent of workers were women.</p>",
+                "verdict": "Level 2 (5/12) — Accurate outline lacking developed causal explanation and balanced detail."
+              },
+              "tier_8m": {
+                "title": "8/12 Clear Detail, Thin Bookends",
+                "score": "8 / 12 Marks",
+                "level": "Level 3 (Developed Explanation)",
+                "text": "<p>First, ending foot binding and passing the May 1950 Marriage Law shattered traditional Confucian marriage rules across China’s towns and villages. Granting women free partner choice, equal divorce, and property ownership—while setting legal marriage ages at twenty for men and eighteen for women—sparked over 400,000 divorce petitions in 1951 alone as unhappy wives escaped abuse, even though fierce rural male backlash and local violence forced Beijing cadres to slow aggressive divorce campaigns by 1953.</p><p>Second, rural collectivisation and Giant People’s Communes reshaped peasant family routines dramatically from 1953 to 1962. Stripping away inherited family land stripped older fathers of financial authority over married sons, while 1958 communal mess halls and village nurseries tried freeing rural mothers for field brigades—though Great Famine starvation collapsed canteens by 1961 and rural women earned only eight work-points to men’s ten.</p><p>Third, urban industrialisation and danwei work units pulled millions of women into non-farm careers. Providing fifty-six days’ paid maternity leave, workplace housing flats, and on-site factory crèches lifted women’s urban employment from under eight to roughly thirty per cent by 1976 alongside Cultural Revolution Iron Girls propaganda.</p>",
+                "verdict": "Level 3 (8/12) — Strong 3-paragraph coverage; sharpen explicit causal link backs for Level 4."
+              },
+              "tier_12m": {
+                "title": "12/12 Full Analytical PEEL",
+                "score": "12 / 12 Marks",
+                "level": "Level 4 (Sustained Causal Analysis)",
+                "text": "<p>One major reason women’s status and family life changed between 1949 and 1976 was CCP legal reform ending foot binding and introducing the Marriage Law (1950). Determined to smash feudal patriarchy and mobilise half China’s workforce under the famous slogan \"women hold up half the sky,\" Mao’s government outlawed painful foot binding, concubinage, and child betrothal while setting marriage ages at twenty and eighteen and granting equal divorce and property rights—leading to over 400,000 divorce petitions in 1951. Therefore, despite a 1953 retreat under rural male pressure, the 1950 Marriage Law changed family life by breaking parents’ absolute legal hold over daughters.</p><p>A second decisive cause was rural collectivisation and People’s Communes across countryside villages. Pooling ancestral fields stripped village elders of inherited land wealth that once kept married sons dependent, while 1958 commune mess halls and nurseries briefly moved domestic cooking outside private homes so rural mothers joined collective field brigades. Thus, although Great Famine hunger ended canteens by 1961 and female farmers still earned only eight work-points to men’s ten, collectivisation changed rural family life by drawing women permanently into public brigade labour.</p><p>Finally, urban danwei welfare and industrial labour demand transformed city households across growing towns. State factories supplied housing flats, fifty-six days’ paid maternity leave, and workplace crèches, lifting women’s urban workforce share from under eight per cent in 1949 to thirty per cent by 1976 alongside Cultural Revolution Iron Girls campaigns. Consequently, urban welfare and economic needs changed women’s status dramatically, even though fewer than thirteen per cent entered CCP ranks and mothers endured a double burden of housework.</p>",
+                "verdict": "Level 4 (12/12) — Balanced, nuanced causal analysis integrating law, communes, urban welfare, and limits."
+              }
             },
-            "tier_8m": {
-              "title": "8/12 Clear Detail, Thin Bookends",
-              "score": "8 / 12 Marks",
-              "level": "Level 3 (Developed Explanation)",
-              "text": "<p>First, ending foot binding and passing the May 1950 Marriage Law shattered traditional Confucian marriage rules across China’s towns and villages. Granting women free partner choice, equal divorce, and property ownership—while setting legal marriage ages at twenty for men and eighteen for women—sparked over 400,000 divorce petitions in 1951 alone as unhappy wives escaped abuse, even though fierce rural male backlash and local violence forced Beijing cadres to slow aggressive divorce campaigns by 1953.</p><p>Second, rural collectivisation and Giant People’s Communes reshaped peasant family routines dramatically from 1953 to 1962. Stripping away inherited family land stripped older fathers of financial authority over married sons, while 1958 communal mess halls and village nurseries tried freeing rural mothers for field brigades—though Great Famine starvation collapsed canteens by 1961 and rural women earned only eight work-points to men’s ten.</p><p>Third, urban industrialisation and danwei work units pulled millions of women into non-farm careers. Providing fifty-six days’ paid maternity leave, workplace housing flats, and on-site factory crèches lifted women’s urban employment from under eight to roughly thirty per cent by 1976 alongside Cultural Revolution Iron Girls propaganda.</p>",
-              "verdict": "Level 3 (8/12) — Strong 3-paragraph coverage; sharpen explicit causal link backs for Level 4."
-            },
-            "tier_12m": {
-              "title": "12/12 Full Analytical PEEL",
-              "score": "12 / 12 Marks",
-              "level": "Level 4 (Sustained Causal Analysis)",
-              "text": "<p>One major reason women’s status and family life changed between 1949 and 1976 was CCP legal reform ending foot binding and introducing the Marriage Law (1950). Determined to smash feudal patriarchy and mobilise half China’s workforce under the famous slogan \"women hold up half the sky,\" Mao’s government outlawed painful foot binding, concubinage, and child betrothal while setting marriage ages at twenty and eighteen and granting equal divorce and property rights—leading to over 400,000 divorce petitions in 1951. Therefore, despite a 1953 retreat under rural male pressure, the 1950 Marriage Law changed family life by breaking parents’ absolute legal hold over daughters.</p><p>A second decisive cause was rural collectivisation and People’s Communes across countryside villages. Pooling ancestral fields stripped village elders of inherited land wealth that once kept married sons dependent, while 1958 commune mess halls and nurseries briefly moved domestic cooking outside private homes so rural mothers joined collective field brigades. Thus, although Great Famine hunger ended canteens by 1961 and female farmers still earned only eight work-points to men’s ten, collectivisation changed rural family life by drawing women permanently into public brigade labour.</p><p>Finally, urban danwei welfare and industrial labour demand transformed city households across growing towns. State factories supplied housing flats, fifty-six days’ paid maternity leave, and workplace crèches, lifting women’s urban workforce share from under eight per cent in 1949 to thirty per cent by 1976 alongside Cultural Revolution Iron Girls campaigns. Consequently, urban welfare and economic needs changed women’s status dramatically, even though fewer than thirteen per cent entered CCP ranks and mothers endured a double burden of housework.</p>",
-              "verdict": "Level 4 (12/12) — Balanced, nuanced causal analysis integrating law, communes, urban welfare, and limits."
-            }
-          },
-          "model": "<p>One major reason women’s status and family life changed between 1949 and 1976 was CCP legal reform ending foot binding and introducing the Marriage Law (1950). Determined to smash feudal patriarchy and mobilise half China’s workforce under the famous slogan \"women hold up half the sky,\" Mao’s government outlawed painful foot binding, concubinage, and child betrothal while setting marriage ages at twenty and eighteen and granting equal divorce and property rights—leading to over 400,000 divorce petitions in 1951. Therefore, despite a 1953 retreat under rural male pressure, the 1950 Marriage Law changed family life by breaking parents’ absolute legal hold over daughters.</p><p>A second decisive cause was rural collectivisation and People’s Communes across countryside villages. Pooling ancestral fields stripped village elders of inherited land wealth that once kept married sons dependent, while 1958 commune mess halls and nurseries briefly moved domestic cooking outside private homes so rural mothers joined collective field brigades. Thus, although Great Famine hunger ended canteens by 1961 and female farmers still earned only eight work-points to men’s ten, collectivisation changed rural family life by drawing women permanently into public brigade labour.</p><p>Finally, urban danwei welfare and industrial labour demand transformed city households across growing towns. State factories supplied housing flats, fifty-six days’ paid maternity leave, and workplace crèches, lifting women’s urban workforce share from under eight per cent in 1949 to thirty per cent by 1976 alongside Cultural Revolution Iron Girls campaigns. Consequently, urban welfare and economic needs changed women’s status dramatically, even though fewer than thirteen per cent entered CCP ranks and mothers endured a double burden of housework.</p>"
-        }
-      ],
+            "model": "<p>One major reason women’s status and family life changed between 1949 and 1976 was CCP legal reform ending foot binding and introducing the Marriage Law (1950). Determined to smash feudal patriarchy and mobilise half China’s workforce under the famous slogan \"women hold up half the sky,\" Mao’s government outlawed painful foot binding, concubinage, and child betrothal while setting marriage ages at twenty and eighteen and granting equal divorce and property rights—leading to over 400,000 divorce petitions in 1951. Therefore, despite a 1953 retreat under rural male pressure, the 1950 Marriage Law changed family life by breaking parents’ absolute legal hold over daughters.</p><p>A second decisive cause was rural collectivisation and People’s Communes across countryside villages. Pooling ancestral fields stripped village elders of inherited land wealth that once kept married sons dependent, while 1958 commune mess halls and nurseries briefly moved domestic cooking outside private homes so rural mothers joined collective field brigades. Thus, although Great Famine hunger ended canteens by 1961 and female farmers still earned only eight work-points to men’s ten, collectivisation changed rural family life by drawing women permanently into public brigade labour.</p><p>Finally, urban danwei welfare and industrial labour demand transformed city households across growing towns. State factories supplied housing flats, fifty-six days’ paid maternity leave, and workplace crèches, lifting women’s urban workforce share from under eight per cent in 1949 to thirty per cent by 1976 alongside Cultural Revolution Iron Girls campaigns. Consequently, urban welfare and economic needs changed women’s status dramatically, even though fewer than thirteen per cent entered CCP ranks and mothers endured a double burden of housework.</p>"
+          }
+        ]
+      },
       "teacher_notes": {
         "primer": "KT 4.2 examines how Maoist law, collectivisation, and urban employment transformed Chinese family structure and women’s legal rights from 1949 to 1976—while honestly weighing limits like the 1953 rural retreat, 8-vs-10 work-point gaps, and the domestic double burden.",
         "curriculum_link": "Key topic 4: Life in Mao’s China, 1949–76 — 2. Family life and the role of women.",
@@ -17946,22 +17860,22 @@ window.UNIT_DATA = {
             "caption": "City liberation vs rural hostility",
             "svgConfig": {
               "type": "flow",
-              "kicker": "KT 4.2 • RURAL BACKLASH & 1953 PAUS",
+              "kicker": "KT 4.2 • RURAL BACKLASH & 1953 PAUSE",
               "steps": [
                 {
-                  "label": "Rural Backlas…",
+                  "label": "Rural Backlash",
                   "sub1": "1950–1956",
-                  "sub2": "400k+ 1951 divorc…"
+                  "sub2": "400k+ 1951 divorces"
                 },
                 {
                   "label": "Key Driver",
-                  "sub1": "Urban Wives & Rur…",
-                  "sub2": "400k+ 1951 Divorc…"
+                  "sub1": "Wives & Village Elders",
+                  "sub2": "400k+ 1951 Divorces"
                 },
                 {
                   "label": "Causal Shift",
-                  "sub1": "Beyond marriage l…",
-                  "sub2": "Early impact of f…"
+                  "sub1": "Beyond marriage law",
+                  "sub2": "Family law impact"
                 }
               ]
             }
@@ -18010,7 +17924,7 @@ window.UNIT_DATA = {
                 },
                 {
                   "title": "Core Measure",
-                  "sub": "Danwei creches/flats, f…"
+                  "sub": "Danwei creches · 30% jobs"
                 }
               ],
               "rightItems": [
@@ -18020,7 +17934,7 @@ window.UNIT_DATA = {
                 },
                 {
                   "title": "Wider Effect",
-                  "sub": "Weighing equality overa…"
+                  "sub": "Weighing equality"
                 }
               ]
             }
@@ -18225,18 +18139,6 @@ window.UNIT_DATA = {
           "id": "lesson_14_fc_6",
           "front": "Double Burden",
           "back": "Unfair strain on Chinese women expected to complete full-time collective work plus all evening cooking and childcare."
-        }
-      ],
-      "tasks": [
-        {
-          "id": "lesson_14_task_1",
-          "title": "Verso 5-Stage Chronological Spine",
-          "instruction": "Complete the 5-stage causal table using paragraphs from Blocks 1–5."
-        },
-        {
-          "id": "lesson_14_task_2",
-          "title": "Recto Topic-Led Deep Thinking Task",
-          "instruction": "Answer all 5 Cornell Stage Questions and complete the Paper 3 written practice on KT 4.2: Family Life and the Role of Women, 1949–76."
         }
       ],
       "utility_starters": [
@@ -18978,107 +18880,112 @@ window.UNIT_DATA = {
           "explanation": "Barefoot medics transformed preventive hygiene yet had strict clinical limits on severe illnesses."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "mc_l15_exam_q1",
-          "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1)",
-          "type": "edexcel_inference_4",
-          "question_type": "Edexcel Paper 3 Q1 Source Inference (4m)",
-          "marks": 4,
-          "spag_marks": 0,
-          "time_minutes": 5,
-          "paperCode": "Edexcel Paper 3 (1HI0/32)",
-          "inWorkbook": true,
-          "workbook_badge": "Workbook Task A · Q1 Inference (4m)",
-          "provenance_pill": "Source A · Reading Picture Books (Sept 1951)",
-          "question": "Give two things you can infer from Source A about how the CCP encouraged reading in the early 1950s.",
-          "source_stimuli": [
-            {
-              "label": "Source A",
-              "image": "/images/maos_china/l15_s1_reading_picture_books_1951.jpg",
-              "caption": "Shanghai citizens reading illustrated story booklets at a street stall during the 1951 literacy drive (Public Domain)."
-            }
-          ],
-          "prompt": "Make two inferences clearly backed by details from the 1951 photograph.",
-          "examiner_tip": "Support each point specifically from what you observe in Source A.",
-          "scaffolding": [
-            "Inference 1: Made reading accessible outdoors to ordinary working people + crowded street stall with seated stools detail.",
-            "Inference 2: Used pictures alongside simple text to help weak readers + thin illustrated lianhuanhua booklets detail."
-          ],
-          "model_tiers": {
-            "tier_1m": {
-              "title": "1/4 Surface Description",
-              "score": "1 / 4 Marks",
-              "level": "Level 1 (Description)",
-              "text": "<p>Source A shows a crowd of men and boys sitting on benches outside holding thin little books in front of a wooden stand.</p>",
-              "verdict": "Level 1 (1/4) — Describes the 1951 street photograph without drawing inferences."
+      "exam_practice": {
+        "title": "Edexcel GCSE (9–1) Paper 3 (1HI0/32) Exam Practice",
+        "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1) + 12 marks · 18 mins (Edexcel Paper 3 Q2)",
+        "paper_code": "1HI0/32",
+        "questions": [
+          {
+            "id": "mc_l15_exam_q1",
+            "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1)",
+            "type": "edexcel_inference_4",
+            "question_type": "Edexcel Paper 3 Q1 Source Inference (4m)",
+            "marks": 4,
+            "spag_marks": 0,
+            "time_minutes": 5,
+            "paperCode": "Edexcel Paper 3 (1HI0/32)",
+            "inWorkbook": true,
+            "workbook_badge": "Workbook Task A · Q1 Inference (4m)",
+            "provenance_pill": "Source A · Reading Picture Books (Sept 1951)",
+            "question": "Give two things you can infer from Source A about how the CCP encouraged reading in the early 1950s.",
+            "source_stimuli": [
+              {
+                "label": "Source A",
+                "image": "/images/maos_china/l15_s1_reading_picture_books_1951.jpg",
+                "caption": "Shanghai citizens reading illustrated story booklets at a street stall during the 1951 literacy drive (Public Domain)."
+              }
+            ],
+            "prompt": "Make two inferences clearly backed by details from the 1951 photograph.",
+            "examiner_tip": "Support each point specifically from what you observe in Source A.",
+            "scaffolding": [
+              "Inference 1: Made reading accessible outdoors to ordinary working people + crowded street stall with seated stools detail.",
+              "Inference 2: Used pictures alongside simple text to help weak readers + thin illustrated lianhuanhua booklets detail."
+            ],
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Surface Description",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Description)",
+                "text": "<p>Source A shows a crowd of men and boys sitting on benches outside holding thin little books in front of a wooden stand.</p>",
+                "verdict": "Level 1 (1/4) — Describes the 1951 street photograph without drawing inferences."
+              },
+              "tier_2m": {
+                "title": "2/4 One Supported Inference",
+                "score": "2 / 4 Marks",
+                "level": "Level 2 (Partial)",
+                "text": "<p>I can infer from Source A that the state brought cheap reading directly into working neighbourhoods instead of keeping books inside grand libraries. This is shown by the busy open-air wooden bookstall where ordinary citizens sit reading outdoors together.</p>",
+                "verdict": "Level 2 (2/4) — One clean supported inference; needs a second distinct inference for 4/4."
+              },
+              "tier_4m": {
+                "title": "4/4 Two Supported Inferences",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 (Full Marks)",
+                "text": "<p>First, I can infer from Source A that the CCP made reading accessible in everyday working streets rather than leaving books locked inside elite libraries. This is shown by the open-air pavement bookstall surrounded by ordinary citizens sitting casually on low stools.</p><p>Second, I can infer that literacy promoters targeted beginners who could not tackle heavy novels. This is shown by people reading slim pocket-sized illustrated booklets displayed across the stand.</p>",
+                "verdict": "Level 2 (4/4) — Two distinct, solidly grounded inferences drawn from Source A."
+              }
             },
-            "tier_2m": {
-              "title": "2/4 One Supported Inference",
-              "score": "2 / 4 Marks",
-              "level": "Level 2 (Partial)",
-              "text": "<p>I can infer from Source A that the state brought cheap reading directly into working neighbourhoods instead of keeping books inside grand libraries. This is shown by the busy open-air wooden bookstall where ordinary citizens sit reading outdoors together.</p>",
-              "verdict": "Level 2 (2/4) — One clean supported inference; needs a second distinct inference for 4/4."
-            },
-            "tier_4m": {
-              "title": "4/4 Two Supported Inferences",
-              "score": "4 / 4 Marks",
-              "level": "Level 2 (Full Marks)",
-              "text": "<p>First, I can infer from Source A that the CCP made reading accessible in everyday working streets rather than leaving books locked inside elite libraries. This is shown by the open-air pavement bookstall surrounded by ordinary citizens sitting casually on low stools.</p><p>Second, I can infer that literacy promoters targeted beginners who could not tackle heavy novels. This is shown by people reading slim pocket-sized illustrated booklets displayed across the stand.</p>",
-              "verdict": "Level 2 (4/4) — Two distinct, solidly grounded inferences drawn from Source A."
-            }
+            "model": "<p>First, I can infer from Source A that the CCP made reading accessible in everyday working streets rather than leaving books locked inside elite libraries. This is shown by the open-air pavement bookstall surrounded by ordinary citizens sitting casually on low stools.</p><p>Second, I can infer that literacy promoters targeted beginners who could not tackle heavy novels. This is shown by people reading slim pocket-sized illustrated booklets displayed across the stand.</p>"
           },
-          "model": "<p>First, I can infer from Source A that the CCP made reading accessible in everyday working streets rather than leaving books locked inside elite libraries. This is shown by the open-air pavement bookstall surrounded by ordinary citizens sitting casually on low stools.</p><p>Second, I can infer that literacy promoters targeted beginners who could not tackle heavy novels. This is shown by people reading slim pocket-sized illustrated booklets displayed across the stand.</p>"
-        },
-        {
-          "id": "mc_l15_exam_q2",
-          "tariff": "12 marks · 18 mins (Edexcel Paper 3 Q2)",
-          "type": "edexcel_12m_explain",
-          "question_type": "Edexcel Paper 3 Q2 Explain Why (12m)",
-          "marks": 12,
-          "spag_marks": 0,
-          "time_minutes": 18,
-          "paperCode": "Edexcel Paper 3 (1HI0/32)",
-          "inWorkbook": true,
-          "workbook_badge": "Workbook Task B · Q2 Explain Why (12m)",
-          "question": "Explain why health provision changed across China between 1949 and 1976.",
-          "stimulus": [
-            "Low 1949 life expectancy and Patriotic Hygiene Campaigns",
-            "Barefoot doctors and Mao’s attack on urban bias"
-          ],
-          "prompt": "Write 3 PEEL paragraphs covering 1949 disease crisis & hygiene drives, Mao’s 1965 attack on urban bias & barefoot doctors, and commune clinic delivery/limits.",
-          "examiner_tip": "Explain why each pressure or policy forced changes in Chinese healthcare delivery.",
-          "scaffolding": [
-            "Paragraph 1 — 1949 Health Crisis & Hygiene: 35-year life expectancy, cholera/parasites & mass vaccination/clean water drives.",
-            "Paragraph 2 — Urban Bias & Barefoot Doctors (1965–68): June 26 Directive attacking \"Ministry of Urban Gentlemen\" & 1m+ peasant medics.",
-            "Paragraph 3 — Beyond Stimuli (Commune Clinics & Ideological Purge): Rural cooperative care lifting life expectancy near 65 vs purged surgeons after 1966."
-          ],
-          "model_tiers": {
-            "tier_4m": {
-              "title": "4–5/12 Simple Summary",
-              "score": "5 / 12 Marks",
-              "level": "Level 2 (Description)",
-              "text": "<p>Health provision changed in China because millions died young from infectious diseases in 1949, so the government launched Patriotic Hygiene Campaigns against flies and rats plus smallpox vaccinations. Later, Mao criticised hospitals for helping only cities, so over a million barefoot doctors went to villages, pushing average life expectancy from thirty-five up near sixty-five by 1976.</p>",
-              "verdict": "Level 2 (5/12) — Accurate outline lacking developed causal explanation and balanced detail."
+          {
+            "id": "mc_l15_exam_q2",
+            "tariff": "12 marks · 18 mins (Edexcel Paper 3 Q2)",
+            "type": "edexcel_12m_explain",
+            "question_type": "Edexcel Paper 3 Q2 Explain Why (12m)",
+            "marks": 12,
+            "spag_marks": 0,
+            "time_minutes": 18,
+            "paperCode": "Edexcel Paper 3 (1HI0/32)",
+            "inWorkbook": true,
+            "workbook_badge": "Workbook Task B · Q2 Explain Why (12m)",
+            "question": "Explain why health provision changed across China between 1949 and 1976.",
+            "stimulus": [
+              "Low 1949 life expectancy and Patriotic Hygiene Campaigns",
+              "Barefoot doctors and Mao’s attack on urban bias"
+            ],
+            "prompt": "Write 3 PEEL paragraphs covering 1949 disease crisis & hygiene drives, Mao’s 1965 attack on urban bias & barefoot doctors, and commune clinic delivery/limits.",
+            "examiner_tip": "Explain why each pressure or policy forced changes in Chinese healthcare delivery.",
+            "scaffolding": [
+              "Paragraph 1 — 1949 Health Crisis & Hygiene: 35-year life expectancy, cholera/parasites & mass vaccination/clean water drives.",
+              "Paragraph 2 — Urban Bias & Barefoot Doctors (1965–68): June 26 Directive attacking \"Ministry of Urban Gentlemen\" & 1m+ peasant medics.",
+              "Paragraph 3 — Beyond Stimuli (Commune Clinics & Ideological Purge): Rural cooperative care lifting life expectancy near 65 vs purged surgeons after 1966."
+            ],
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4–5/12 Simple Summary",
+                "score": "5 / 12 Marks",
+                "level": "Level 2 (Description)",
+                "text": "<p>Health provision changed in China because millions died young from infectious diseases in 1949, so the government launched Patriotic Hygiene Campaigns against flies and rats plus smallpox vaccinations. Later, Mao criticised hospitals for helping only cities, so over a million barefoot doctors went to villages, pushing average life expectancy from thirty-five up near sixty-five by 1976.</p>",
+                "verdict": "Level 2 (5/12) — Accurate outline lacking developed causal explanation and balanced detail."
+              },
+              "tier_8m": {
+                "title": "8/12 Clear Detail, Thin Bookends",
+                "score": "8 / 12 Marks",
+                "level": "Level 3 (Developed Explanation)",
+                "text": "<p>First, terrible 1949 infectious disease rates forced urgent preventive public-health reform across China’s towns and countryside. With average life expectancy sitting near thirty-five years due to rampant cholera, tuberculosis, and water-borne schistosomiasis snail fever, Beijing organised mass Patriotic Hygiene Campaigns draining stagnant ditches and killing flies and rats alongside free mass smallpox vaccinations and clean municipal waterworks like Shanghai’s.</p><p>Second, Mao Zedong’s sharp June 1965 attack on urban medical bias triggered the nationwide barefoot doctor movement. Angry that qualified physicians treated mostly wealthier city elites—barely fifteen per cent of China—Mao condemned Beijing’s Health Ministry as the \"Ministry of Urban Gentlemen\" and ordered rural brigades to train over one million young peasants for three to six months in basic antibiotics, boiled water hygiene, and traditional herbal acupuncture.</p><p>Third, rural commune cooperative clinics and Cultural Revolution politics reshaped hospital standards simultaneously. Village clinics halved infant deaths and pushed average life expectancy from 35 toward 65 by 1976, yet closing medical colleges, purging senior hospital surgeons, and censoring famine malnutrition diagnoses damaged complex medical care severely.</p>",
+                "verdict": "Level 3 (8/12) — Solid 3-factor explanation; add sharp causal wrap-ups at paragraph ends for Level 4."
+              },
+              "tier_12m": {
+                "title": "12/12 Full Analytical PEEL",
+                "score": "12 / 12 Marks",
+                "level": "Level 4 (Sustained Causal Analysis)",
+                "text": "<p>One major reason health provision changed across China between 1949 and 1976 was the desperate crisis of infectious disease and poor rural sanitation. When the CCP took power, deadly cholera, tuberculosis, and water-borne schistosomiasis kept average Chinese life expectancy near just thirty-five years, threatening both agricultural labour productivity and national strength. Beijing therefore launched nationwide Patriotic Hygiene Campaigns to drain stagnant ditches, eradicate water snails, flies, and rats, build piped municipal waterworks like Shanghai’s, and deliver free mass smallpox vaccinations. Consequently, basic survival and economic needs forced dramatic preventive health reform across villages and towns.</p><p>A second decisive trigger was Mao Zedong’s June 1965 anger at deep urban hospital inequality. Because qualified doctors and modern equipment clustered inside major cities serving roughly fifteen per cent of China’s population, Mao condemned the \"Ministry of Urban Gentlemen\" in his June 26 Directive and demanded shortened, practical rural medical training. Soon over one million young villagers completed three-to-six-month courses as barefoot doctors, spreading boiled water habits, basic antiseptics, and acupuncture inside brigade cooperative clinics. Thus, Mao’s anti-elitist intervention shifted basic health provision decisively from cities into neglected rural communes.</p><p>Finally, Cultural Revolution politics reshaped medical training alongside genuine public-health triumphs. While mass immunisation, clean village wells, and barefoot doctors pushed average life expectancy up from 35 to nearly 65 by 1976 and halved infant deaths, shutting medical colleges, purging experienced surgeons, and short training left clinics helpless against cancer or complex surgery. Therefore, Maoist priorities transformed preventive village health while severely weakening specialist hospital medicine.</p>",
+                "verdict": "Level 4 (12/12) — Rigorous 3-aspect causal explanation capturing preventive triumphs and Cultural Revolution setbacks."
+              }
             },
-            "tier_8m": {
-              "title": "8/12 Clear Detail, Thin Bookends",
-              "score": "8 / 12 Marks",
-              "level": "Level 3 (Developed Explanation)",
-              "text": "<p>First, terrible 1949 infectious disease rates forced urgent preventive public-health reform across China’s towns and countryside. With average life expectancy sitting near thirty-five years due to rampant cholera, tuberculosis, and water-borne schistosomiasis snail fever, Beijing organised mass Patriotic Hygiene Campaigns draining stagnant ditches and killing flies and rats alongside free mass smallpox vaccinations and clean municipal waterworks like Shanghai’s.</p><p>Second, Mao Zedong’s sharp June 1965 attack on urban medical bias triggered the nationwide barefoot doctor movement. Angry that qualified physicians treated mostly wealthier city elites—barely fifteen per cent of China—Mao condemned Beijing’s Health Ministry as the \"Ministry of Urban Gentlemen\" and ordered rural brigades to train over one million young peasants for three to six months in basic antibiotics, boiled water hygiene, and traditional herbal acupuncture.</p><p>Third, rural commune cooperative clinics and Cultural Revolution politics reshaped hospital standards simultaneously. Village clinics halved infant deaths and pushed average life expectancy from 35 toward 65 by 1976, yet closing medical colleges, purging senior hospital surgeons, and censoring famine malnutrition diagnoses damaged complex medical care severely.</p>",
-              "verdict": "Level 3 (8/12) — Solid 3-factor explanation; add sharp causal wrap-ups at paragraph ends for Level 4."
-            },
-            "tier_12m": {
-              "title": "12/12 Full Analytical PEEL",
-              "score": "12 / 12 Marks",
-              "level": "Level 4 (Sustained Causal Analysis)",
-              "text": "<p>One major reason health provision changed across China between 1949 and 1976 was the desperate crisis of infectious disease and poor rural sanitation. When the CCP took power, deadly cholera, tuberculosis, and water-borne schistosomiasis kept average Chinese life expectancy near just thirty-five years, threatening both agricultural labour productivity and national strength. Beijing therefore launched nationwide Patriotic Hygiene Campaigns to drain stagnant ditches, eradicate water snails, flies, and rats, build piped municipal waterworks like Shanghai’s, and deliver free mass smallpox vaccinations. Consequently, basic survival and economic needs forced dramatic preventive health reform across villages and towns.</p><p>A second decisive trigger was Mao Zedong’s June 1965 anger at deep urban hospital inequality. Because qualified doctors and modern equipment clustered inside major cities serving roughly fifteen per cent of China’s population, Mao condemned the \"Ministry of Urban Gentlemen\" in his June 26 Directive and demanded shortened, practical rural medical training. Soon over one million young villagers completed three-to-six-month courses as barefoot doctors, spreading boiled water habits, basic antiseptics, and acupuncture inside brigade cooperative clinics. Thus, Mao’s anti-elitist intervention shifted basic health provision decisively from cities into neglected rural communes.</p><p>Finally, Cultural Revolution politics reshaped medical training alongside genuine public-health triumphs. While mass immunisation, clean village wells, and barefoot doctors pushed average life expectancy up from 35 to nearly 65 by 1976 and halved infant deaths, shutting medical colleges, purging experienced surgeons, and short training left clinics helpless against cancer or complex surgery. Therefore, Maoist priorities transformed preventive village health while severely weakening specialist hospital medicine.</p>",
-              "verdict": "Level 4 (12/12) — Rigorous 3-aspect causal explanation capturing preventive triumphs and Cultural Revolution setbacks."
-            }
-          },
-          "model": "<p>One major reason health provision changed across China between 1949 and 1976 was the desperate crisis of infectious disease and poor rural sanitation. When the CCP took power, deadly cholera, tuberculosis, and water-borne schistosomiasis kept average Chinese life expectancy near just thirty-five years, threatening both agricultural labour productivity and national strength. Beijing therefore launched nationwide Patriotic Hygiene Campaigns to drain stagnant ditches, eradicate water snails, flies, and rats, build piped municipal waterworks like Shanghai’s, and deliver free mass smallpox vaccinations. Consequently, basic survival and economic needs forced dramatic preventive health reform across villages and towns.</p><p>A second decisive trigger was Mao Zedong’s June 1965 anger at deep urban hospital inequality. Because qualified doctors and modern equipment clustered inside major cities serving roughly fifteen per cent of China’s population, Mao condemned the \"Ministry of Urban Gentlemen\" in his June 26 Directive and demanded shortened, practical rural medical training. Soon over one million young villagers completed three-to-six-month courses as barefoot doctors, spreading boiled water habits, basic antiseptics, and acupuncture inside brigade cooperative clinics. Thus, Mao’s anti-elitist intervention shifted basic health provision decisively from cities into neglected rural communes.</p><p>Finally, Cultural Revolution politics reshaped medical training alongside genuine public-health triumphs. While mass immunisation, clean village wells, and barefoot doctors pushed average life expectancy up from 35 to nearly 65 by 1976 and halved infant deaths, shutting medical colleges, purging experienced surgeons, and short training left clinics helpless against cancer or complex surgery. Therefore, Maoist priorities transformed preventive village health while severely weakening specialist hospital medicine.</p>"
-        }
-      ],
+            "model": "<p>One major reason health provision changed across China between 1949 and 1976 was the desperate crisis of infectious disease and poor rural sanitation. When the CCP took power, deadly cholera, tuberculosis, and water-borne schistosomiasis kept average Chinese life expectancy near just thirty-five years, threatening both agricultural labour productivity and national strength. Beijing therefore launched nationwide Patriotic Hygiene Campaigns to drain stagnant ditches, eradicate water snails, flies, and rats, build piped municipal waterworks like Shanghai’s, and deliver free mass smallpox vaccinations. Consequently, basic survival and economic needs forced dramatic preventive health reform across villages and towns.</p><p>A second decisive trigger was Mao Zedong’s June 1965 anger at deep urban hospital inequality. Because qualified doctors and modern equipment clustered inside major cities serving roughly fifteen per cent of China’s population, Mao condemned the \"Ministry of Urban Gentlemen\" in his June 26 Directive and demanded shortened, practical rural medical training. Soon over one million young villagers completed three-to-six-month courses as barefoot doctors, spreading boiled water habits, basic antiseptics, and acupuncture inside brigade cooperative clinics. Thus, Mao’s anti-elitist intervention shifted basic health provision decisively from cities into neglected rural communes.</p><p>Finally, Cultural Revolution politics reshaped medical training alongside genuine public-health triumphs. While mass immunisation, clean village wells, and barefoot doctors pushed average life expectancy up from 35 to nearly 65 by 1976 and halved infant deaths, shutting medical colleges, purging experienced surgeons, and short training left clinics helpless against cancer or complex surgery. Therefore, Maoist priorities transformed preventive village health while severely weakening specialist hospital medicine.</p>"
+          }
+        ]
+      },
       "teacher_notes": {
         "primer": "KT 4.3 compares two striking Maoist paradoxes: massive gains in basic literacy (20% → 70% via Pinyin) and rural preventive health (35 → 65 life expectancy via barefoot doctors) colliding with catastrophic post-1966 disruption to universities and hospital specialists.",
         "curriculum_link": "Key topic 4: Life in Mao’s China, 1949–76 — 3. Education and health.",
@@ -19174,19 +19081,19 @@ window.UNIT_DATA = {
               "kicker": "KT 4.3 • LITERACY & PINYIN",
               "steps": [
                 {
-                  "label": "Literacy & Pi…",
+                  "label": "Literacy & Pinyin",
                   "sub1": "1955–1965",
-                  "sub2": "500+ simplified c…"
+                  "sub2": "500+ simpler chars"
                 },
                 {
                   "label": "Key Driver",
-                  "sub1": "Zhou Youguang & L…",
+                  "sub1": "Zhou Youguang",
                   "sub2": "Literacy 20% → 70%"
                 },
                 {
                   "label": "Causal Shift",
                   "sub1": "Then after 1966",
-                  "sub2": "Growth in literac…"
+                  "sub2": "Literacy & Pinyin"
                 }
               ]
             }
@@ -19230,12 +19137,12 @@ window.UNIT_DATA = {
               "rightHeader": "✗ IMPACT / RESISTANCE",
               "leftItems": [
                 {
-                  "title": "Patriotic Health &…",
+                  "title": "Barefoot Doctors",
                   "sub": "1m+ Peasant Medics"
                 },
                 {
                   "title": "Core Measure",
-                  "sub": "35-year 1949 life expec…"
+                  "sub": "35-yr 1949 life span"
                 }
               ],
               "rightItems": [
@@ -19450,18 +19357,6 @@ window.UNIT_DATA = {
           "id": "lesson_15_fc_6",
           "front": "Lost Generation",
           "back": "Over 100 million Chinese youths robbed of secondary or university education between 1966 and 1976."
-        }
-      ],
-      "tasks": [
-        {
-          "id": "lesson_15_task_1",
-          "title": "Verso 5-Stage Chronological Spine",
-          "instruction": "Complete the 5-stage causal table using paragraphs from Blocks 1–5."
-        },
-        {
-          "id": "lesson_15_task_2",
-          "title": "Recto Topic-Led Deep Thinking Task",
-          "instruction": "Answer all 5 Cornell Stage Questions and complete the Paper 3 written practice on KT 4.3: Education and Health Under Mao, 1949–76."
         }
       ],
       "utility_starters": [
@@ -20191,558 +20086,563 @@ window.UNIT_DATA = {
           "explanation": "A totalitarian Party could tolerate no rival moral authority outside Mao Zedong Thought."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "mc_l16_exam_q1",
-          "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1)",
-          "type": "edexcel_inference_4",
-          "question_type": "Edexcel Paper 3 Q1 Source Inference (4m)",
-          "marks": 4,
-          "spag_marks": 0,
-          "time_minutes": 5,
-          "paperCode": "Edexcel Paper 3 (1HI0/32)",
-          "inWorkbook": true,
-          "workbook_badge": "Workbook Task A · Q1 Inference (4m)",
-          "provenance_pill": "Source A · White Horse Temple, Luoyang (Targeted 1966)",
-          "question": "Give two things you can infer from Source A about why Buddhism and ancient temples were targeted during the Cultural Revolution.",
-          "source_stimuli": [
-            {
-              "label": "Source A",
-              "image": "/images/maos_china/l16_s1_white_horse_temple.jpg",
-              "caption": "White Horse Temple, Luoyang—historic Buddhist sanctuary sacked during 1966 attacks on religion (CC0)."
-            }
-          ],
-          "prompt": "Make two inferences clearly backed by visible features in Source A.",
-          "examiner_tip": "Support each inference from visual details in the temple photograph.",
-          "scaffolding": [
-            "Inference 1: Visible symbols of ancient pre-Communist imperial tradition + ornate upturned roofs & stone archways detail.",
-            "Inference 2: Imposing scale rivalled CCP public buildings + huge enclosed courtyard temple complex detail."
-          ],
-          "model_tiers": {
-            "tier_1m": {
-              "title": "1/4 Surface Description",
-              "score": "1 / 4 Marks",
-              "level": "Level 1 (Description)",
-              "text": "<p>Source A shows an old Chinese temple with curved grey roofs, red pillars, and stone slabs across a wide courtyard.</p>",
-              "verdict": "Level 1 (1/4) — Describes the temple architecture without drawing inferences."
+      "exam_practice": {
+        "title": "Edexcel GCSE (9–1) Paper 3 (1HI0/32) Exam Practice",
+        "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1) + 12 marks · 18 mins (Edexcel Paper 3 Q2) + 8 Marks • 15 Mins + 4 Marks • 5 Mins + 4 Marks • 5 Mins + 16 Marks + 4 SPaG • 30 Mins",
+        "paper_code": "1HI0/32",
+        "questions": [
+          {
+            "id": "mc_l16_exam_q1",
+            "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1)",
+            "type": "edexcel_inference_4",
+            "question_type": "Edexcel Paper 3 Q1 Source Inference (4m)",
+            "marks": 4,
+            "spag_marks": 0,
+            "time_minutes": 5,
+            "paperCode": "Edexcel Paper 3 (1HI0/32)",
+            "inWorkbook": true,
+            "workbook_badge": "Workbook Task A · Q1 Inference (4m)",
+            "provenance_pill": "Source A · White Horse Temple, Luoyang (Targeted 1966)",
+            "question": "Give two things you can infer from Source A about why Buddhism and ancient temples were targeted during the Cultural Revolution.",
+            "source_stimuli": [
+              {
+                "label": "Source A",
+                "image": "/images/maos_china/l16_s1_white_horse_temple.jpg",
+                "caption": "White Horse Temple, Luoyang—historic Buddhist sanctuary sacked during 1966 attacks on religion (CC0)."
+              }
+            ],
+            "prompt": "Make two inferences clearly backed by visible features in Source A.",
+            "examiner_tip": "Support each inference from visual details in the temple photograph.",
+            "scaffolding": [
+              "Inference 1: Visible symbols of ancient pre-Communist imperial tradition + ornate upturned roofs & stone archways detail.",
+              "Inference 2: Imposing scale rivalled CCP public buildings + huge enclosed courtyard temple complex detail."
+            ],
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Surface Description",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Description)",
+                "text": "<p>Source A shows an old Chinese temple with curved grey roofs, red pillars, and stone slabs across a wide courtyard.</p>",
+                "verdict": "Level 1 (1/4) — Describes the temple architecture without drawing inferences."
+              },
+              "tier_2m": {
+                "title": "2/4 One Supported Inference",
+                "score": "2 / 4 Marks",
+                "level": "Level 2 (Partial)",
+                "text": "<p>I can infer from Source A that Buddhist temples stood out unmistakably as symbols of China’s ancient non-communist past. This is shown by the ornate sweeping eaves, carved brackets, and centuries-old tiled halls dominating the skyline.</p>",
+                "verdict": "Level 2 (2/4) — One clean supported inference; needs a second distinct inference for 4/4."
+              },
+              "tier_4m": {
+                "title": "4/4 Two Supported Inferences",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 (Full Marks)",
+                "text": "<p>First, I can infer from Source A that ancient temples represented China’s pre-revolutionary imperial past that Red Guards wanted erased. This is shown by the traditional upturned tiled roofs, carved pillars, and historic stone halls.</p><p>Second, I can infer that major Buddhist sites formed large, respected centres capable of competing with Party loyalty. This is shown by the spacious multi-hall walled complex built to draw large crowds of worshippers.</p>",
+                "verdict": "Level 2 (4/4) — Two distinct inferences clearly tied to features in Source A."
+              }
             },
-            "tier_2m": {
-              "title": "2/4 One Supported Inference",
-              "score": "2 / 4 Marks",
-              "level": "Level 2 (Partial)",
-              "text": "<p>I can infer from Source A that Buddhist temples stood out unmistakably as symbols of China’s ancient non-communist past. This is shown by the ornate sweeping eaves, carved brackets, and centuries-old tiled halls dominating the skyline.</p>",
-              "verdict": "Level 2 (2/4) — One clean supported inference; needs a second distinct inference for 4/4."
-            },
-            "tier_4m": {
-              "title": "4/4 Two Supported Inferences",
-              "score": "4 / 4 Marks",
-              "level": "Level 2 (Full Marks)",
-              "text": "<p>First, I can infer from Source A that ancient temples represented China’s pre-revolutionary imperial past that Red Guards wanted erased. This is shown by the traditional upturned tiled roofs, carved pillars, and historic stone halls.</p><p>Second, I can infer that major Buddhist sites formed large, respected centres capable of competing with Party loyalty. This is shown by the spacious multi-hall walled complex built to draw large crowds of worshippers.</p>",
-              "verdict": "Level 2 (4/4) — Two distinct inferences clearly tied to features in Source A."
-            }
+            "model": "<p>First, I can infer from Source A that ancient temples represented China’s pre-revolutionary imperial past that Red Guards wanted erased. This is shown by the traditional upturned tiled roofs, carved pillars, and historic stone halls.</p><p>Second, I can infer that major Buddhist sites formed large, respected centres capable of competing with Party loyalty. This is shown by the spacious multi-hall walled complex built to draw large crowds of worshippers.</p>"
           },
-          "model": "<p>First, I can infer from Source A that ancient temples represented China’s pre-revolutionary imperial past that Red Guards wanted erased. This is shown by the traditional upturned tiled roofs, carved pillars, and historic stone halls.</p><p>Second, I can infer that major Buddhist sites formed large, respected centres capable of competing with Party loyalty. This is shown by the spacious multi-hall walled complex built to draw large crowds of worshippers.</p>"
-        },
-        {
-          "id": "mc_l16_exam_q2",
-          "tariff": "12 marks · 18 mins (Edexcel Paper 3 Q2)",
-          "type": "edexcel_12m_explain",
-          "question_type": "Edexcel Paper 3 Q2 Explain Why (12m)",
-          "marks": 12,
-          "spag_marks": 0,
-          "time_minutes": 18,
-          "paperCode": "Edexcel Paper 3 (1HI0/32)",
-          "inWorkbook": true,
-          "workbook_badge": "Workbook Task B · Q2 Explain Why (12m)",
-          "question": "Explain why the CCP attacked traditional culture and religion in China between 1949 and 1976.",
-          "stimulus": [
-            "Jiang Qing and revolutionary art and culture",
-            "Traditional ideas, including Confucianism, Buddhism and Christianity"
-          ],
-          "prompt": "Write 3 PEEL paragraphs covering Marxist ideology/Four Olds, Jiang Qing’s revolutionary art monopoly, and political/frontier suspicion of Christianity, Buddhism, Confucianism & Islam.",
-          "examiner_tip": "Explain why different faiths and cultural habits threatened CCP ideological control.",
-          "scaffolding": [
-            "Paragraph 1 — Traditional Culture & Confucianism: Seen as landlord control & hierarchy; 1966 Four Olds, Qufu temple & ancestor tablets.",
-            "Paragraph 2 — Jiang Qing & Revolutionary Art: Replacing emperors/Western classics with Eight Model Operas as pure political weapon.",
-            "Paragraph 3 — Beyond Stimuli (Organised Religions: Christianity, Buddhism & Islam): Foreign imperialism (Korean War), Tibet 1959 & Xinjiang fears."
-          ],
-          "model_tiers": {
-            "tier_4m": {
-              "title": "4–5/12 Simple Summary",
-              "score": "5 / 12 Marks",
-              "level": "Level 2 (Description)",
-              "text": "<p>The CCP attacked traditional culture and religion between 1949 and 1976 because Marxists hated old landlord ideas, village clan halls, and Confucian obedience. Jiang Qing banned traditional Peking operas and Western composers, enforcing just Eight Model Operas like The Red Detachment of Women. Beijing also closed Christian churches, Buddhist monasteries, and Muslim mosques after 1966.</p>",
-              "verdict": "Level 2 (5/12) — Accurate outline lacking developed causal explanation and religious/political distinction."
+          {
+            "id": "mc_l16_exam_q2",
+            "tariff": "12 marks · 18 mins (Edexcel Paper 3 Q2)",
+            "type": "edexcel_12m_explain",
+            "question_type": "Edexcel Paper 3 Q2 Explain Why (12m)",
+            "marks": 12,
+            "spag_marks": 0,
+            "time_minutes": 18,
+            "paperCode": "Edexcel Paper 3 (1HI0/32)",
+            "inWorkbook": true,
+            "workbook_badge": "Workbook Task B · Q2 Explain Why (12m)",
+            "question": "Explain why the CCP attacked traditional culture and religion in China between 1949 and 1976.",
+            "stimulus": [
+              "Jiang Qing and revolutionary art and culture",
+              "Traditional ideas, including Confucianism, Buddhism and Christianity"
+            ],
+            "prompt": "Write 3 PEEL paragraphs covering Marxist ideology/Four Olds, Jiang Qing’s revolutionary art monopoly, and political/frontier suspicion of Christianity, Buddhism, Confucianism & Islam.",
+            "examiner_tip": "Explain why different faiths and cultural habits threatened CCP ideological control.",
+            "scaffolding": [
+              "Paragraph 1 — Traditional Culture & Confucianism: Seen as landlord control & hierarchy; 1966 Four Olds, Qufu temple & ancestor tablets.",
+              "Paragraph 2 — Jiang Qing & Revolutionary Art: Replacing emperors/Western classics with Eight Model Operas as pure political weapon.",
+              "Paragraph 3 — Beyond Stimuli (Organised Religions: Christianity, Buddhism & Islam): Foreign imperialism (Korean War), Tibet 1959 & Xinjiang fears."
+            ],
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4–5/12 Simple Summary",
+                "score": "5 / 12 Marks",
+                "level": "Level 2 (Description)",
+                "text": "<p>The CCP attacked traditional culture and religion between 1949 and 1976 because Marxists hated old landlord ideas, village clan halls, and Confucian obedience. Jiang Qing banned traditional Peking operas and Western composers, enforcing just Eight Model Operas like The Red Detachment of Women. Beijing also closed Christian churches, Buddhist monasteries, and Muslim mosques after 1966.</p>",
+                "verdict": "Level 2 (5/12) — Accurate outline lacking developed causal explanation and religious/political distinction."
+              },
+              "tier_8m": {
+                "title": "8/12 Clear Detail, Thin Bookends",
+                "score": "8 / 12 Marks",
+                "level": "Level 3 (Developed Explanation)",
+                "text": "<p>First, Maoists attacked traditional culture and Confucianism across Chinese towns and countryside because both tied citizens to feudal obedience and older clan loyalties. During the 1966 Four Olds campaign, teenage Red Guards smashed classical scrolls, family ancestor spirit tablets, porcelain heirlooms, and Qufu’s historic Temple of Confucius in Shandong—while villages tore down lineage clan halls—to erase landlord-era memories and concentrate loyalty purely on socialism.</p><p>Second, Mao’s former-actress wife Jiang Qing imposed revolutionary art and culture to transform stage and film into a strict political weapon. Blacklisting William Shakespeare, Mozart, delicate landscape painting, and traditional operas of emperors left only Eight Model Operas and Ballets such as The Red Detachment of Women celebrating militant peasants, workers, and soldiers for a whole decade.</p><p>Third, Beijing distrusted Christianity, Buddhism, and Islam as dangerous rival moral authorities and frontier threats. Expelling foreign Christian missionaries as Western spies during the 1950 Korean War, crushing Tibetan Buddhist monasteries after the 1959 uprising, and shutting Muslim mosques after 1966 tried to wipe out non-Party devotion.</p>",
+                "verdict": "Level 3 (8/12) — Strong 3-factor coverage; sharpen explicit causal bookends for Level 4."
+              },
+              "tier_12m": {
+                "title": "12/12 Full Analytical PEEL",
+                "score": "12 / 12 Marks",
+                "level": "Level 4 (Sustained Causal Analysis)",
+                "text": "<p>One major reason the CCP attacked traditional culture between 1949 and 1976 was Marxist hatred of feudal hierarchy and clan loyalties. CCP leaders argued that traditional Peking operas of emperors and concubines, rural lineage clan halls, private family ancestor spirit tablets, and Confucian philosophy trained ordinary peasants to obey landlords and elders blindly instead of pursuing revolutionary class struggle. Therefore, smashing Four Olds customs across towns and countryside—culminating in Red Guards vandalising Qufu’s Temple of Confucius in November 1966—was driven by a fierce determination to erase older memories competing with Maoist ideology.</p><p>A second decisive cause was Jiang Qing’s determination to impose revolutionary art and culture as an active propaganda weapon serving only workers, peasants, and soldiers. Convinced older Chinese dramas, delicate landscape scrolls, and Western composers like Shakespeare and Mozart preserved bourgeois values, Mao’s wife blacklisted traditional works after 1966 and enforced just Eight Model Operas and Ballets, including The Red Detachment of Women and The White-Haired Girl. Thus, replacing diverse artistic traditions with militant proletarian heroes turned daily leisure into relentless Party loyalty training.</p><p>Finally, political and frontier security fears triggered ruthless attacks on Christianity, Buddhism, and Islam across China. Viewing Christian missions as Western imperialist tools during the 1950 Korean War, Beijing expelled foreign clergy and forced Three-Self Patriotic churches; meanwhile, crushing Tibetan monasteries after the 1959 uprising and shutting mosques and burning Qurans in Xinjiang after 1966 reflected intense fear of border separatism. Consequently, all five major beliefs suffered sustained attacks because the CCP tolerated no moral authority rival to Mao Zedong Thought.</p>",
+                "verdict": "Level 4 (12/12) — Sharp, comprehensive causal analysis addressing culture, Jiang Qing’s art monopoly, and all five beliefs."
+              }
             },
-            "tier_8m": {
-              "title": "8/12 Clear Detail, Thin Bookends",
-              "score": "8 / 12 Marks",
-              "level": "Level 3 (Developed Explanation)",
-              "text": "<p>First, Maoists attacked traditional culture and Confucianism across Chinese towns and countryside because both tied citizens to feudal obedience and older clan loyalties. During the 1966 Four Olds campaign, teenage Red Guards smashed classical scrolls, family ancestor spirit tablets, porcelain heirlooms, and Qufu’s historic Temple of Confucius in Shandong—while villages tore down lineage clan halls—to erase landlord-era memories and concentrate loyalty purely on socialism.</p><p>Second, Mao’s former-actress wife Jiang Qing imposed revolutionary art and culture to transform stage and film into a strict political weapon. Blacklisting William Shakespeare, Mozart, delicate landscape painting, and traditional operas of emperors left only Eight Model Operas and Ballets such as The Red Detachment of Women celebrating militant peasants, workers, and soldiers for a whole decade.</p><p>Third, Beijing distrusted Christianity, Buddhism, and Islam as dangerous rival moral authorities and frontier threats. Expelling foreign Christian missionaries as Western spies during the 1950 Korean War, crushing Tibetan Buddhist monasteries after the 1959 uprising, and shutting Muslim mosques after 1966 tried to wipe out non-Party devotion.</p>",
-              "verdict": "Level 3 (8/12) — Strong 3-factor coverage; sharpen explicit causal bookends for Level 4."
-            },
-            "tier_12m": {
-              "title": "12/12 Full Analytical PEEL",
-              "score": "12 / 12 Marks",
-              "level": "Level 4 (Sustained Causal Analysis)",
-              "text": "<p>One major reason the CCP attacked traditional culture between 1949 and 1976 was Marxist hatred of feudal hierarchy and clan loyalties. CCP leaders argued that traditional Peking operas of emperors and concubines, rural lineage clan halls, private family ancestor spirit tablets, and Confucian philosophy trained ordinary peasants to obey landlords and elders blindly instead of pursuing revolutionary class struggle. Therefore, smashing Four Olds customs across towns and countryside—culminating in Red Guards vandalising Qufu’s Temple of Confucius in November 1966—was driven by a fierce determination to erase older memories competing with Maoist ideology.</p><p>A second decisive cause was Jiang Qing’s determination to impose revolutionary art and culture as an active propaganda weapon serving only workers, peasants, and soldiers. Convinced older Chinese dramas, delicate landscape scrolls, and Western composers like Shakespeare and Mozart preserved bourgeois values, Mao’s wife blacklisted traditional works after 1966 and enforced just Eight Model Operas and Ballets, including The Red Detachment of Women and The White-Haired Girl. Thus, replacing diverse artistic traditions with militant proletarian heroes turned daily leisure into relentless Party loyalty training.</p><p>Finally, political and frontier security fears triggered ruthless attacks on Christianity, Buddhism, and Islam across China. Viewing Christian missions as Western imperialist tools during the 1950 Korean War, Beijing expelled foreign clergy and forced Three-Self Patriotic churches; meanwhile, crushing Tibetan monasteries after the 1959 uprising and shutting mosques and burning Qurans in Xinjiang after 1966 reflected intense fear of border separatism. Consequently, all five major beliefs suffered sustained attacks because the CCP tolerated no moral authority rival to Mao Zedong Thought.</p>",
-              "verdict": "Level 4 (12/12) — Sharp, comprehensive causal analysis addressing culture, Jiang Qing’s art monopoly, and all five beliefs."
-            }
+            "model": "<p>One major reason the CCP attacked traditional culture between 1949 and 1976 was Marxist hatred of feudal hierarchy and clan loyalties. CCP leaders argued that traditional Peking operas of emperors and concubines, rural lineage clan halls, private family ancestor spirit tablets, and Confucian philosophy trained ordinary peasants to obey landlords and elders blindly instead of pursuing revolutionary class struggle. Therefore, smashing Four Olds customs across towns and countryside—culminating in Red Guards vandalising Qufu’s Temple of Confucius in November 1966—was driven by a fierce determination to erase older memories competing with Maoist ideology.</p><p>A second decisive cause was Jiang Qing’s determination to impose revolutionary art and culture as an active propaganda weapon serving only workers, peasants, and soldiers. Convinced older Chinese dramas, delicate landscape scrolls, and Western composers like Shakespeare and Mozart preserved bourgeois values, Mao’s wife blacklisted traditional works after 1966 and enforced just Eight Model Operas and Ballets, including The Red Detachment of Women and The White-Haired Girl. Thus, replacing diverse artistic traditions with militant proletarian heroes turned daily leisure into relentless Party loyalty training.</p><p>Finally, political and frontier security fears triggered ruthless attacks on Christianity, Buddhism, and Islam across China. Viewing Christian missions as Western imperialist tools during the 1950 Korean War, Beijing expelled foreign clergy and forced Three-Self Patriotic churches; meanwhile, crushing Tibetan monasteries after the 1959 uprising and shutting mosques and burning Qurans in Xinjiang after 1966 reflected intense fear of border separatism. Consequently, all five major beliefs suffered sustained attacks because the CCP tolerated no moral authority rival to Mao Zedong Thought.</p>"
           },
-          "model": "<p>One major reason the CCP attacked traditional culture between 1949 and 1976 was Marxist hatred of feudal hierarchy and clan loyalties. CCP leaders argued that traditional Peking operas of emperors and concubines, rural lineage clan halls, private family ancestor spirit tablets, and Confucian philosophy trained ordinary peasants to obey landlords and elders blindly instead of pursuing revolutionary class struggle. Therefore, smashing Four Olds customs across towns and countryside—culminating in Red Guards vandalising Qufu’s Temple of Confucius in November 1966—was driven by a fierce determination to erase older memories competing with Maoist ideology.</p><p>A second decisive cause was Jiang Qing’s determination to impose revolutionary art and culture as an active propaganda weapon serving only workers, peasants, and soldiers. Convinced older Chinese dramas, delicate landscape scrolls, and Western composers like Shakespeare and Mozart preserved bourgeois values, Mao’s wife blacklisted traditional works after 1966 and enforced just Eight Model Operas and Ballets, including The Red Detachment of Women and The White-Haired Girl. Thus, replacing diverse artistic traditions with militant proletarian heroes turned daily leisure into relentless Party loyalty training.</p><p>Finally, political and frontier security fears triggered ruthless attacks on Christianity, Buddhism, and Islam across China. Viewing Christian missions as Western imperialist tools during the 1950 Korean War, Beijing expelled foreign clergy and forced Three-Self Patriotic churches; meanwhile, crushing Tibetan monasteries after the 1959 uprising and shutting mosques and burning Qurans in Xinjiang after 1966 reflected intense fear of border separatism. Consequently, all five major beliefs suffered sustained attacks because the CCP tolerated no moral authority rival to Mao Zedong Thought.</p>"
-        },
-        {
-          "id": "maos_china_lesson_16_q3a",
-          "tariff": "8 Marks • 15 Mins",
-          "qCode": "3(a)",
-          "type": "edexcel_utility_8",
-          "question_type": "8-Mark Source Utility",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 15,
-          "paperCode": "1HI0/32",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Workbook • KT4 Section B Capstone (pp. 16–17)",
-          "workbook_source": "capstone",
-          "question": "Study Sources B and C. How useful are Sources B and C for an enquiry into changes in the status of women and family life in Mao’s China, 1949–76? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
-          "sources": [
-            {
-              "id": "mc_kt4_wb_source_b",
-              "letter": "B",
-              "type": "visual",
-              "image": "/images/maos_china/l14_b3_wuhan_women_textile_1966.jpg",
-              "title": "Source B: A photograph of women textile workers at the Wuhan No. 2 Cotton Mill (1966)",
-              "caption": "Uniformed young women operate modern spinning machines at a state textile plant, reflecting CCP drives to bring women into paid urban industry.",
-              "content": "Uniformed young women operate rows of modern spinning frames inside a bright state cotton factory. Praised in Mao’s slogan that “Women hold up half the sky”, millions of Chinese women entered paid factory jobs, literacy classes, and local government after the 1950 Marriage Law outlawed arranged child brides and concubinage.",
-              "citation": "From an official China Pictorial photograph published in 1966 showing young female operatives inside Wuhan’s state cotton mill.",
-              "provenance": "From an official China Pictorial photograph published in 1966 showing young female operatives inside Wuhan’s state cotton mill."
+          {
+            "id": "maos_china_lesson_16_q3a",
+            "tariff": "8 Marks • 15 Mins",
+            "qCode": "3(a)",
+            "type": "edexcel_utility_8",
+            "question_type": "8-Mark Source Utility",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 15,
+            "paperCode": "1HI0/32",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT4 Section B Capstone (pp. 16–17)",
+            "workbook_source": "capstone",
+            "question": "Study Sources B and C. How useful are Sources B and C for an enquiry into changes in the status of women and family life in Mao’s China, 1949–76? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
+            "sources": [
+              {
+                "id": "mc_kt4_wb_source_b",
+                "letter": "B",
+                "type": "visual",
+                "image": "/images/maos_china/l14_b3_wuhan_women_textile_1966.jpg",
+                "title": "Source B: A photograph of women textile workers at the Wuhan No. 2 Cotton Mill (1966)",
+                "caption": "Uniformed young women operate modern spinning machines at a state textile plant, reflecting CCP drives to bring women into paid urban industry.",
+                "content": "Uniformed young women operate rows of modern spinning frames inside a bright state cotton factory. Praised in Mao’s slogan that “Women hold up half the sky”, millions of Chinese women entered paid factory jobs, literacy classes, and local government after the 1950 Marriage Law outlawed arranged child brides and concubinage.",
+                "citation": "From an official China Pictorial photograph published in 1966 showing young female operatives inside Wuhan’s state cotton mill.",
+                "provenance": "From an official China Pictorial photograph published in 1966 showing young female operatives inside Wuhan’s state cotton mill."
+              },
+              {
+                "id": "mc_kt4_wb_source_c",
+                "letter": "C",
+                "type": "written",
+                "title": "Source C: From oral memories of a rural village woman recalling life in a 1958 commune",
+                "content": "“Before 1950 my grandmother’s feet were bound and girls had no voice over whom they married. Mao’s Marriage Law gave us the right to divorce cruel husbands, which saved many young wives. Yet inside the commune we rose before dawn to haul manure all day, then still had to mend clothes and care for elders at night—and never saw a woman leading our province.”",
+                "citation": "From a later oral testimony recorded by a rural woman who lived through collectivisation and the Great Leap Forward in Henan province.",
+                "provenance": "From a later oral testimony recorded by a rural woman who lived through collectivisation and the Great Leap Forward in Henan province."
+              }
+            ],
+            "supporting_sources": [
+              {
+                "id": "mc_kt4_wb_source_b",
+                "letter": "B",
+                "type": "visual",
+                "image": "/images/maos_china/l14_b3_wuhan_women_textile_1966.jpg",
+                "title": "Source B: A photograph of women textile workers at the Wuhan No. 2 Cotton Mill (1966)",
+                "caption": "Uniformed young women operate modern spinning machines at a state textile plant, reflecting CCP drives to bring women into paid urban industry.",
+                "content": "Uniformed young women operate rows of modern spinning frames inside a bright state cotton factory. Praised in Mao’s slogan that “Women hold up half the sky”, millions of Chinese women entered paid factory jobs, literacy classes, and local government after the 1950 Marriage Law outlawed arranged child brides and concubinage.",
+                "citation": "From an official China Pictorial photograph published in 1966 showing young female operatives inside Wuhan’s state cotton mill.",
+                "provenance": "From an official China Pictorial photograph published in 1966 showing young female operatives inside Wuhan’s state cotton mill."
+              },
+              {
+                "id": "mc_kt4_wb_source_c",
+                "letter": "C",
+                "type": "written",
+                "title": "Source C: From oral memories of a rural village woman recalling life in a 1958 commune",
+                "content": "“Before 1950 my grandmother’s feet were bound and girls had no voice over whom they married. Mao’s Marriage Law gave us the right to divorce cruel husbands, which saved many young wives. Yet inside the commune we rose before dawn to haul manure all day, then still had to mend clothes and care for elders at night—and never saw a woman leading our province.”",
+                "citation": "From a later oral testimony recorded by a rural woman who lived through collectivisation and the Great Leap Forward in Henan province.",
+                "provenance": "From a later oral testimony recorded by a rural woman who lived through collectivisation and the Great Leap Forward in Henan province."
+              }
+            ],
+            "examiner_tip": "Write one paragraph on Source B and one on Source C, balancing what each reveals about legal/work progress versus the rural double burden and male leadership.",
+            "scaffolding": {
+              "vocab_bank": [
+                "1950 Marriage Law",
+                "foot binding",
+                "Wuhan No. 2 Cotton Mill",
+                "China Pictorial",
+                "People’s Communes",
+                "double burden",
+                "work-points",
+                "patriarchy"
+              ],
+              "sentence_starters": [
+                "Source B is useful for studying changes in women’s status because this 1966 photograph shows...",
+                "However, Source B’s purpose as an official China Pictorial image limits it because...",
+                "Source C is especially valuable because an ordinary Henan villager’s oral testimony captures..."
+              ],
+              "connectives_bank": [
+                "Therefore",
+                "Consequently",
+                "However",
+                "On the other hand",
+                "By contrast",
+                "This meant",
+                "Overall"
+              ],
+              "steps": [
+                "Paragraph 1: Evaluate Source B—what it shows about the enquiry, specific provenance (NOP) impact, and own knowledge.",
+                "Paragraph 2: Evaluate Source C—quote specific claims, weigh NOP reliability/limits, and add own knowledge.",
+                "Stop after Source C: do NOT compare which source is more useful."
+              ]
             },
-            {
-              "id": "mc_kt4_wb_source_c",
-              "letter": "C",
-              "type": "written",
-              "title": "Source C: From oral memories of a rural village woman recalling life in a 1958 commune",
-              "content": "“Before 1950 my grandmother’s feet were bound and girls had no voice over whom they married. Mao’s Marriage Law gave us the right to divorce cruel husbands, which saved many young wives. Yet inside the commune we rose before dawn to haul manure all day, then still had to mend clothes and care for elders at night—and never saw a woman leading our province.”",
-              "citation": "From a later oral testimony recorded by a rural woman who lived through collectivisation and the Great Leap Forward in Henan province.",
-              "provenance": "From a later oral testimony recorded by a rural woman who lived through collectivisation and the Great Leap Forward in Henan province."
-            }
-          ],
-          "supporting_sources": [
-            {
-              "id": "mc_kt4_wb_source_b",
-              "letter": "B",
-              "type": "visual",
-              "image": "/images/maos_china/l14_b3_wuhan_women_textile_1966.jpg",
-              "title": "Source B: A photograph of women textile workers at the Wuhan No. 2 Cotton Mill (1966)",
-              "caption": "Uniformed young women operate modern spinning machines at a state textile plant, reflecting CCP drives to bring women into paid urban industry.",
-              "content": "Uniformed young women operate rows of modern spinning frames inside a bright state cotton factory. Praised in Mao’s slogan that “Women hold up half the sky”, millions of Chinese women entered paid factory jobs, literacy classes, and local government after the 1950 Marriage Law outlawed arranged child brides and concubinage.",
-              "citation": "From an official China Pictorial photograph published in 1966 showing young female operatives inside Wuhan’s state cotton mill.",
-              "provenance": "From an official China Pictorial photograph published in 1966 showing young female operatives inside Wuhan’s state cotton mill."
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Surface Extraction",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Content / Description)",
+                "text": "<p>Source B is useful because it shows young women operating modern spinning machines inside a clean factory in 1966 instead of staying at home.</p><p>Source C is useful because a village woman describes how divorce rights helped wives even though commune work and housework left women exhausted.</p>",
+                "verdict": "Level 1 (2/8) — Extracts simple points from both sources without contextual knowledge or developed provenance evaluation."
+              },
+              "tier_5m": {
+                "title": "5/8 Sound Source & Context",
+                "score": "5 / 8 Marks",
+                "level": "Level 2 (Developed Content + Context)",
+                "text": "<p>Source B is useful because it shows female textile operatives running modern spinning machinery inside Wuhan’s state cotton mill in 1966, confirming women gained skilled factory jobs and independent wages under Mao’s rule. Context shows over a third of urban workers were female by 1966. As an official China Pictorial photograph, however, it highlights bright showcase factories while hiding unequal rural work-points, childcare shortages, and the lack of senior female factory managers.</p><p>Source C is valuable because an ordinary Henan villager recalls how the 1950 Marriage Law ended foot binding and granted divorce rights, yet reveals rural communes forced wives to haul manure all day and mend at night while men held senior provincial power.</p>",
+                "verdict": "Level 2 (5/8) — Integrates content and contextual knowledge; sharpening specific NOP impact on both sources lifts to Level 3."
+              },
+              "tier_8m": {
+                "title": "8/8 Full Source Utility ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 3 (Top Band Source Analysis)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>Source B is very useful because it captures young women operating skilled spinning frames inside Wuhan’s No. 2 Cotton Mill in 1966. Visually, rows of uniformed female operatives inside a large industrial plant confirm genuine social change under the CCP: drawing millions of women out of secluded households into waged urban work, literacy classes, and technical roles under Mao’s slogan “Women hold up half the sky”. However, because Source B appeared in the official China Pictorial magazine, its purpose was state celebration, carefully selecting a bright showcase city factory while obscuring childcare strains, lower work-points in villages, and the scarcity of women in senior factory management.</p><p>Source C is especially valuable because an ordinary Henan village woman’s oral testimony reveals both legal liberation and harsh rural reality. She confirms real breakthroughs—ending foot binding and using the 1950 Marriage Law to divorce cruel husbands—while exposing the heavy commune double burden of dawn manure-hauling followed by unpaid sewing and elder care, alongside zero female provincial leadership. Context confirms that after communal canteens collapsed during the Great Famine, rural women resumed full domestic work while earning fewer daily work-points than men. Recorded later in hindsight outside CCP censorship, her personal voice balances urban propaganda, though one Henan villager cannot reflect every city family.</p>",
+                "verdict": "Level 3 (8/8) — Balanced 2-paragraph analysis integrating source details, specific NOP evaluation, and precise contextual knowledge."
+              }
             },
-            {
-              "id": "mc_kt4_wb_source_c",
-              "letter": "C",
-              "type": "written",
-              "title": "Source C: From oral memories of a rural village woman recalling life in a 1958 commune",
-              "content": "“Before 1950 my grandmother’s feet were bound and girls had no voice over whom they married. Mao’s Marriage Law gave us the right to divorce cruel husbands, which saved many young wives. Yet inside the commune we rose before dawn to haul manure all day, then still had to mend clothes and care for elders at night—and never saw a woman leading our province.”",
-              "citation": "From a later oral testimony recorded by a rural woman who lived through collectivisation and the Great Leap Forward in Henan province.",
-              "provenance": "From a later oral testimony recorded by a rural woman who lived through collectivisation and the Great Leap Forward in Henan province."
-            }
-          ],
-          "examiner_tip": "Write one paragraph on Source B and one on Source C, balancing what each reveals about legal/work progress versus the rural double burden and male leadership.",
-          "scaffolding": {
-            "vocab_bank": [
-              "1950 Marriage Law",
-              "foot binding",
-              "Wuhan No. 2 Cotton Mill",
-              "China Pictorial",
-              "People’s Communes",
-              "double burden",
-              "work-points",
-              "patriarchy"
-            ],
-            "sentence_starters": [
-              "Source B is useful for studying changes in women’s status because this 1966 photograph shows...",
-              "However, Source B’s purpose as an official China Pictorial image limits it because...",
-              "Source C is especially valuable because an ordinary Henan villager’s oral testimony captures..."
-            ],
-            "connectives_bank": [
-              "Therefore",
-              "Consequently",
-              "However",
-              "On the other hand",
-              "By contrast",
-              "This meant",
-              "Overall"
-            ],
-            "steps": [
-              "Paragraph 1: Evaluate Source B—what it shows about the enquiry, specific provenance (NOP) impact, and own knowledge.",
-              "Paragraph 2: Evaluate Source C—quote specific claims, weigh NOP reliability/limits, and add own knowledge.",
-              "Stop after Source C: do NOT compare which source is more useful."
-            ]
+            "model": "<p>Source B is very useful because it captures young women operating skilled spinning frames inside Wuhan’s No. 2 Cotton Mill in 1966. Visually, rows of uniformed female operatives inside a large industrial plant confirm genuine social change under the CCP: drawing millions of women out of secluded households into waged urban work, literacy classes, and technical roles under Mao’s slogan “Women hold up half the sky”. However, because Source B appeared in the official China Pictorial magazine, its purpose was state celebration, carefully selecting a bright showcase city factory while obscuring childcare strains, lower work-points in villages, and the scarcity of women in senior factory management.</p><p>Source C is especially valuable because an ordinary Henan village woman’s oral testimony reveals both legal liberation and harsh rural reality. She confirms real breakthroughs—ending foot binding and using the 1950 Marriage Law to divorce cruel husbands—while exposing the heavy commune double burden of dawn manure-hauling followed by unpaid sewing and elder care, alongside zero female provincial leadership. Context confirms that after communal canteens collapsed during the Great Famine, rural women resumed full domestic work while earning fewer daily work-points than men. Recorded later in hindsight outside CCP censorship, her personal voice balances urban propaganda, though one Henan villager cannot reflect every city family.</p>"
           },
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Surface Extraction",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Simple Content / Description)",
-              "text": "<p>Source B is useful because it shows young women operating modern spinning machines inside a clean factory in 1966 instead of staying at home.</p><p>Source C is useful because a village woman describes how divorce rights helped wives even though commune work and housework left women exhausted.</p>",
-              "verdict": "Level 1 (2/8) — Extracts simple points from both sources without contextual knowledge or developed provenance evaluation."
+          {
+            "id": "maos_china_lesson_16_q3b",
+            "tariff": "4 Marks • 5 Mins",
+            "qCode": "3(b)",
+            "type": "edexcel_interp_diff_4",
+            "question_type": "4-Mark Interpretation Difference",
+            "marks": 4,
+            "spag_marks": 0,
+            "time_minutes": 5,
+            "paperCode": "1HI0/32",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT4 Section B Capstone (p. 17)",
+            "workbook_source": "capstone",
+            "question": "Study Interpretations 1 and 2. They give different views about changes in the status of women and family life in Mao’s China, 1949–76. What is the main difference between these views? Explain your answer, using details from both interpretations. [4 marks]",
+            "interpretations": [
+              {
+                "interpNum": "1",
+                "title": "Interpretation 1: From an account by historian Delia Davin, Woman-Work: Women and the Party in Revolutionary China (1976)",
+                "author": "From an account by historian Delia Davin, Woman-Work: Women and the Party in Revolutionary China (1976)",
+                "content": "“Maoist rule transformed the lives of Chinese women to an extent unseen in earlier centuries. By outlawing foot binding, arranged marriage, and concubinage through the 1950 Marriage Law, and drawing millions of women into paid agriculture, factories, and literacy drives, the Communist Party shattered traditional patriarchal family authority and gave women vital legal dignity.”"
+              },
+              {
+                "interpNum": "2",
+                "title": "Interpretation 2: From an account by historian Judith Stacey, Patriarchy and Socialist Revolution in China (1983)",
+                "author": "From an account by historian Judith Stacey, Patriarchy and Socialist Revolution in China (1983)",
+                "content": "“Despite real legal advances, Maoist policies never delivered full equality for women. Collectivisation and communes placed a crushing double burden on wives—demanding full agricultural labour alongside unpaid housework once communal canteens closed. Meanwhile, rural sons stayed favoured to support ageing parents, and the CCP leadership itself remained overwhelmingly male.”"
+              }
+            ],
+            "examiner_tip": "Identify whether the clash is over genuine transformation of women’s rights versus incomplete equality under the double burden, quoting from both Davin and Stacey.",
+            "scaffolding": {
+              "vocab_bank": [
+                "1950 Marriage Law",
+                "foot binding",
+                "Wuhan No. 2 Cotton Mill",
+                "China Pictorial",
+                "People’s Communes",
+                "double burden"
+              ],
+              "sentence_starters": [
+                "The main difference between the interpretations is...",
+                "Interpretation 1 argues that...",
+                "Conversely, Interpretation 2 contends that..."
+              ],
+              "connectives_bank": [
+                "Whereas",
+                "Conversely",
+                "By contrast",
+                "Unlike"
+              ],
+              "steps": [
+                "Define the overarching conceptual clash between Interpretation 1 and Interpretation 2 in sentence 1.",
+                "Support with a brief direct quote or detail from Interpretation 1, then a contrasting quote from Interpretation 2."
+              ]
             },
-            "tier_5m": {
-              "title": "5/8 Sound Source & Context",
-              "score": "5 / 8 Marks",
-              "level": "Level 2 (Developed Content + Context)",
-              "text": "<p>Source B is useful because it shows female textile operatives running modern spinning machinery inside Wuhan’s state cotton mill in 1966, confirming women gained skilled factory jobs and independent wages under Mao’s rule. Context shows over a third of urban workers were female by 1966. As an official China Pictorial photograph, however, it highlights bright showcase factories while hiding unequal rural work-points, childcare shortages, and the lack of senior female factory managers.</p><p>Source C is valuable because an ordinary Henan villager recalls how the 1950 Marriage Law ended foot binding and granted divorce rights, yet reveals rural communes forced wives to haul manure all day and mend at night while men held senior provincial power.</p>",
-              "verdict": "Level 2 (5/8) — Integrates content and contextual knowledge; sharpening specific NOP impact on both sources lifts to Level 3."
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Vague Assertion",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Simple Generalisation)",
+                "text": "<p>Interpretation 1 argues Mao greatly improved Chinese women’s lives and rights, whereas Interpretation 2 says women still did not gain full equality.</p>",
+                "verdict": "Level 1 (1/4) — Generalised contrast without supporting textual quotes or precise focus."
+              },
+              "tier_2m": {
+                "title": "2/4 Surface Contrast",
+                "score": "2 / 4 Marks",
+                "level": "Level 1–2 (Partial Identification)",
+                "text": "<p>Interpretation 1 stresses how the 1950 Marriage Law ended foot binding and brought women into paid work, whereas Interpretation 2 insists communes left women carrying a heavy double burden of farming and housework under male CCP leaders.</p>",
+                "verdict": "Level 1–2 (2/4) — Summarises both extracts accurately but omits brief supporting quotations."
+              },
+              "tier_4m": {
+                "title": "4/4 Clear Conceptual Difference ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 (Full Marks)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>The main difference between the interpretations concerns how deeply Maoist rule truly emancipated Chinese women. Interpretation 1 argues the CCP “shattered traditional patriarchal family authority” by banning arranged marriage and foot binding through the 1950 Marriage Law and opening paid factory and farm work. By contrast, Interpretation 2 insists policies “never delivered full equality” because communes added a heavy “crushing double burden” of fieldwork and unpaid housework while CCP power stayed male-dominated.</p>",
+                "verdict": "Level 2 (4/4) — Clearly identifies the core difference of historical view backed by precise quotes from both interpretations."
+              }
             },
-            "tier_8m": {
-              "title": "8/8 Full Source Utility ★",
-              "score": "8 / 8 Marks",
-              "level": "Level 3 (Top Band Source Analysis)",
-              "badge": "Edexcel Benchmark",
-              "text": "<p>Source B is very useful because it captures young women operating skilled spinning frames inside Wuhan’s No. 2 Cotton Mill in 1966. Visually, rows of uniformed female operatives inside a large industrial plant confirm genuine social change under the CCP: drawing millions of women out of secluded households into waged urban work, literacy classes, and technical roles under Mao’s slogan “Women hold up half the sky”. However, because Source B appeared in the official China Pictorial magazine, its purpose was state celebration, carefully selecting a bright showcase city factory while obscuring childcare strains, lower work-points in villages, and the scarcity of women in senior factory management.</p><p>Source C is especially valuable because an ordinary Henan village woman’s oral testimony reveals both legal liberation and harsh rural reality. She confirms real breakthroughs—ending foot binding and using the 1950 Marriage Law to divorce cruel husbands—while exposing the heavy commune double burden of dawn manure-hauling followed by unpaid sewing and elder care, alongside zero female provincial leadership. Context confirms that after communal canteens collapsed during the Great Famine, rural women resumed full domestic work while earning fewer daily work-points than men. Recorded later in hindsight outside CCP censorship, her personal voice balances urban propaganda, though one Henan villager cannot reflect every city family.</p>",
-              "verdict": "Level 3 (8/8) — Balanced 2-paragraph analysis integrating source details, specific NOP evaluation, and precise contextual knowledge."
-            }
+            "model": "<p>The main difference between the interpretations concerns how deeply Maoist rule truly emancipated Chinese women. Interpretation 1 argues the CCP “shattered traditional patriarchal family authority” by banning arranged marriage and foot binding through the 1950 Marriage Law and opening paid factory and farm work. By contrast, Interpretation 2 insists policies “never delivered full equality” because communes added a heavy “crushing double burden” of fieldwork and unpaid housework while CCP power stayed male-dominated.</p>"
           },
-          "model": "<p>Source B is very useful because it captures young women operating skilled spinning frames inside Wuhan’s No. 2 Cotton Mill in 1966. Visually, rows of uniformed female operatives inside a large industrial plant confirm genuine social change under the CCP: drawing millions of women out of secluded households into waged urban work, literacy classes, and technical roles under Mao’s slogan “Women hold up half the sky”. However, because Source B appeared in the official China Pictorial magazine, its purpose was state celebration, carefully selecting a bright showcase city factory while obscuring childcare strains, lower work-points in villages, and the scarcity of women in senior factory management.</p><p>Source C is especially valuable because an ordinary Henan village woman’s oral testimony reveals both legal liberation and harsh rural reality. She confirms real breakthroughs—ending foot binding and using the 1950 Marriage Law to divorce cruel husbands—while exposing the heavy commune double burden of dawn manure-hauling followed by unpaid sewing and elder care, alongside zero female provincial leadership. Context confirms that after communal canteens collapsed during the Great Famine, rural women resumed full domestic work while earning fewer daily work-points than men. Recorded later in hindsight outside CCP censorship, her personal voice balances urban propaganda, though one Henan villager cannot reflect every city family.</p>"
-        },
-        {
-          "id": "maos_china_lesson_16_q3b",
-          "tariff": "4 Marks • 5 Mins",
-          "qCode": "3(b)",
-          "type": "edexcel_interp_diff_4",
-          "question_type": "4-Mark Interpretation Difference",
-          "marks": 4,
-          "spag_marks": 0,
-          "time_minutes": 5,
-          "paperCode": "1HI0/32",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Workbook • KT4 Section B Capstone (p. 17)",
-          "workbook_source": "capstone",
-          "question": "Study Interpretations 1 and 2. They give different views about changes in the status of women and family life in Mao’s China, 1949–76. What is the main difference between these views? Explain your answer, using details from both interpretations. [4 marks]",
-          "interpretations": [
-            {
-              "interpNum": "1",
-              "title": "Interpretation 1: From an account by historian Delia Davin, Woman-Work: Women and the Party in Revolutionary China (1976)",
-              "author": "From an account by historian Delia Davin, Woman-Work: Women and the Party in Revolutionary China (1976)",
-              "content": "“Maoist rule transformed the lives of Chinese women to an extent unseen in earlier centuries. By outlawing foot binding, arranged marriage, and concubinage through the 1950 Marriage Law, and drawing millions of women into paid agriculture, factories, and literacy drives, the Communist Party shattered traditional patriarchal family authority and gave women vital legal dignity.”"
+          {
+            "id": "maos_china_lesson_16_q3c",
+            "tariff": "4 Marks • 5 Mins",
+            "qCode": "3(c)",
+            "type": "edexcel_interp_why_4",
+            "question_type": "4-Mark Why Interpretations Differ",
+            "marks": 4,
+            "spag_marks": 0,
+            "time_minutes": 5,
+            "paperCode": "1HI0/32",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT4 Section B Capstone (p. 18)",
+            "workbook_source": "capstone",
+            "question": "Suggest one reason why Interpretations 1 and 2 give different views about changes in the status of women and family life in Mao’s China, 1949–76. You may use Sources B and C to help explain your answer. [4 marks]",
+            "interpretations": [
+              {
+                "interpNum": "1",
+                "title": "Interpretation 1: From an account by historian Delia Davin, Woman-Work: Women and the Party in Revolutionary China (1976)",
+                "author": "From an account by historian Delia Davin, Woman-Work: Women and the Party in Revolutionary China (1976)",
+                "content": "“Maoist rule transformed the lives of Chinese women to an extent unseen in earlier centuries. By outlawing foot binding, arranged marriage, and concubinage through the 1950 Marriage Law, and drawing millions of women into paid agriculture, factories, and literacy drives, the Communist Party shattered traditional patriarchal family authority and gave women vital legal dignity.”"
+              },
+              {
+                "interpNum": "2",
+                "title": "Interpretation 2: From an account by historian Judith Stacey, Patriarchy and Socialist Revolution in China (1983)",
+                "author": "From an account by historian Judith Stacey, Patriarchy and Socialist Revolution in China (1983)",
+                "content": "“Despite real legal advances, Maoist policies never delivered full equality for women. Collectivisation and communes placed a crushing double burden on wives—demanding full agricultural labour alongside unpaid housework once communal canteens closed. Meanwhile, rural sons stayed favoured to support ageing parents, and the CCP leadership itself remained overwhelmingly male.”"
+              }
+            ],
+            "sources": [
+              {
+                "id": "mc_kt4_wb_source_b",
+                "letter": "B",
+                "type": "visual",
+                "image": "/images/maos_china/l14_b3_wuhan_women_textile_1966.jpg",
+                "title": "Source B: A photograph of women textile workers at the Wuhan No. 2 Cotton Mill (1966)",
+                "caption": "Uniformed young women operate modern spinning machines at a state textile plant, reflecting CCP drives to bring women into paid urban industry.",
+                "content": "Uniformed young women operate rows of modern spinning frames inside a bright state cotton factory. Praised in Mao’s slogan that “Women hold up half the sky”, millions of Chinese women entered paid factory jobs, literacy classes, and local government after the 1950 Marriage Law outlawed arranged child brides and concubinage.",
+                "citation": "From an official China Pictorial photograph published in 1966 showing young female operatives inside Wuhan’s state cotton mill.",
+                "provenance": "From an official China Pictorial photograph published in 1966 showing young female operatives inside Wuhan’s state cotton mill."
+              },
+              {
+                "id": "mc_kt4_wb_source_c",
+                "letter": "C",
+                "type": "written",
+                "title": "Source C: From oral memories of a rural village woman recalling life in a 1958 commune",
+                "content": "“Before 1950 my grandmother’s feet were bound and girls had no voice over whom they married. Mao’s Marriage Law gave us the right to divorce cruel husbands, which saved many young wives. Yet inside the commune we rose before dawn to haul manure all day, then still had to mend clothes and care for elders at night—and never saw a woman leading our province.”",
+                "citation": "From a later oral testimony recorded by a rural woman who lived through collectivisation and the Great Leap Forward in Henan province.",
+                "provenance": "From a later oral testimony recorded by a rural woman who lived through collectivisation and the Great Leap Forward in Henan province."
+              }
+            ],
+            "supporting_sources": [
+              {
+                "id": "mc_kt4_wb_source_b",
+                "letter": "B",
+                "type": "visual",
+                "image": "/images/maos_china/l14_b3_wuhan_women_textile_1966.jpg",
+                "title": "Source B: A photograph of women textile workers at the Wuhan No. 2 Cotton Mill (1966)",
+                "caption": "Uniformed young women operate modern spinning machines at a state textile plant, reflecting CCP drives to bring women into paid urban industry.",
+                "content": "Uniformed young women operate rows of modern spinning frames inside a bright state cotton factory. Praised in Mao’s slogan that “Women hold up half the sky”, millions of Chinese women entered paid factory jobs, literacy classes, and local government after the 1950 Marriage Law outlawed arranged child brides and concubinage.",
+                "citation": "From an official China Pictorial photograph published in 1966 showing young female operatives inside Wuhan’s state cotton mill.",
+                "provenance": "From an official China Pictorial photograph published in 1966 showing young female operatives inside Wuhan’s state cotton mill."
+              },
+              {
+                "id": "mc_kt4_wb_source_c",
+                "letter": "C",
+                "type": "written",
+                "title": "Source C: From oral memories of a rural village woman recalling life in a 1958 commune",
+                "content": "“Before 1950 my grandmother’s feet were bound and girls had no voice over whom they married. Mao’s Marriage Law gave us the right to divorce cruel husbands, which saved many young wives. Yet inside the commune we rose before dawn to haul manure all day, then still had to mend clothes and care for elders at night—and never saw a woman leading our province.”",
+                "citation": "From a later oral testimony recorded by a rural woman who lived through collectivisation and the Great Leap Forward in Henan province.",
+                "provenance": "From a later oral testimony recorded by a rural woman who lived through collectivisation and the Great Leap Forward in Henan province."
+              }
+            ],
+            "examiner_tip": "Link Interpretation 1 to state-backed urban progress shown in Source B and Interpretation 2 to lived rural testimonies like Source C.",
+            "scaffolding": {
+              "vocab_bank": [
+                "1950 Marriage Law",
+                "foot binding",
+                "Wuhan No. 2 Cotton Mill",
+                "China Pictorial",
+                "People’s Communes",
+                "double burden"
+              ],
+              "sentence_starters": [
+                "The interpretations differ because the historians gave weight to different historical evidence...",
+                "Interpretation 1 focuses on..., matching Source...",
+                "By contrast, Interpretation 2 highlights..., matching Source..."
+              ],
+              "connectives_bank": [
+                "Because",
+                "Matching",
+                "By contrast",
+                "Whereas"
+              ],
+              "steps": [
+                "Give one clear reason why views differ (e.g. different emphasis/selection of evidence).",
+                "Link specific details from Source B/C directly to the arguments inside Interpretations 1 and 2."
+              ]
             },
-            {
-              "interpNum": "2",
-              "title": "Interpretation 2: From an account by historian Judith Stacey, Patriarchy and Socialist Revolution in China (1983)",
-              "author": "From an account by historian Judith Stacey, Patriarchy and Socialist Revolution in China (1983)",
-              "content": "“Despite real legal advances, Maoist policies never delivered full equality for women. Collectivisation and communes placed a crushing double burden on wives—demanding full agricultural labour alongside unpaid housework once communal canteens closed. Meanwhile, rural sons stayed favoured to support ageing parents, and the CCP leadership itself remained overwhelmingly male.”"
-            }
-          ],
-          "examiner_tip": "Identify whether the clash is over genuine transformation of women’s rights versus incomplete equality under the double burden, quoting from both Davin and Stacey.",
-          "scaffolding": {
-            "vocab_bank": [
-              "1950 Marriage Law",
-              "foot binding",
-              "Wuhan No. 2 Cotton Mill",
-              "China Pictorial",
-              "People’s Communes",
-              "double burden"
-            ],
-            "sentence_starters": [
-              "The main difference between the interpretations is...",
-              "Interpretation 1 argues that...",
-              "Conversely, Interpretation 2 contends that..."
-            ],
-            "connectives_bank": [
-              "Whereas",
-              "Conversely",
-              "By contrast",
-              "Unlike"
-            ],
-            "steps": [
-              "Define the overarching conceptual clash between Interpretation 1 and Interpretation 2 in sentence 1.",
-              "Support with a brief direct quote or detail from Interpretation 1, then a contrasting quote from Interpretation 2."
-            ]
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Generic Assertion",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 (Simple Assertion)",
+                "text": "<p>They give different views because the two historians used different kinds of evidence from towns and villages.</p>",
+                "verdict": "Level 1 (1/4) — Asserts historians used different sources without naming specific evidence links."
+              },
+              "tier_2m": {
+                "title": "2/4 Basic Source Matching",
+                "score": "2 / 4 Marks",
+                "level": "Level 1–2 (Simple Link)",
+                "text": "<p>Interpretation 1 focuses on official laws and factory jobs seen in Source B’s cotton mill photograph, whereas Interpretation 2 draws on rural oral voices like Source C describing tough commune labour and exclusive male provincial leadership.</p>",
+                "verdict": "Level 1–2 (2/4) — Names which interpretation matches each source but needs sharper detail links."
+              },
+              "tier_4m": {
+                "title": "4/4 Developed Source-Link Reason ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 (Full Marks)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>The interpretations differ because each historian concentrated on contrasting evidence of women’s lived experience across China. Interpretation 1 focuses on official legal reforms and expanding female employment, matching Source B’s photographic evidence of uniformed skilled women operatives earning industrial wages inside Wuhan’s state cotton mill. Interpretation 2 instead draws on grassroots rural testimony like Source C, emphasising how exhausting dawn-to-night commune shifts, unpaid housework, and exclusively male provincial leadership restricted real gender equality.</p>",
+                "verdict": "Level 2 (4/4) — Explains why the historians differ by tying specific source details directly to Interpretations 1 and 2."
+              }
+            },
+            "model": "<p>The interpretations differ because each historian concentrated on contrasting evidence of women’s lived experience across China. Interpretation 1 focuses on official legal reforms and expanding female employment, matching Source B’s photographic evidence of uniformed skilled women operatives earning industrial wages inside Wuhan’s state cotton mill. Interpretation 2 instead draws on grassroots rural testimony like Source C, emphasising how exhausting dawn-to-night commune shifts, unpaid housework, and exclusively male provincial leadership restricted real gender equality.</p>"
           },
-          "model_tiers": {
-            "tier_1m": {
-              "title": "1/4 Vague Assertion",
-              "score": "1 / 4 Marks",
-              "level": "Level 1 (Simple Generalisation)",
-              "text": "<p>Interpretation 1 argues Mao greatly improved Chinese women’s lives and rights, whereas Interpretation 2 says women still did not gain full equality.</p>",
-              "verdict": "Level 1 (1/4) — Generalised contrast without supporting textual quotes or precise focus."
-            },
-            "tier_2m": {
-              "title": "2/4 Surface Contrast",
-              "score": "2 / 4 Marks",
-              "level": "Level 1–2 (Partial Identification)",
-              "text": "<p>Interpretation 1 stresses how the 1950 Marriage Law ended foot binding and brought women into paid work, whereas Interpretation 2 insists communes left women carrying a heavy double burden of farming and housework under male CCP leaders.</p>",
-              "verdict": "Level 1–2 (2/4) — Summarises both extracts accurately but omits brief supporting quotations."
-            },
-            "tier_4m": {
-              "title": "4/4 Clear Conceptual Difference ★",
-              "score": "4 / 4 Marks",
-              "level": "Level 2 (Full Marks)",
-              "badge": "Edexcel Benchmark",
-              "text": "<p>The main difference between the interpretations concerns how deeply Maoist rule truly emancipated Chinese women. Interpretation 1 argues the CCP “shattered traditional patriarchal family authority” by banning arranged marriage and foot binding through the 1950 Marriage Law and opening paid factory and farm work. By contrast, Interpretation 2 insists policies “never delivered full equality” because communes added a heavy “crushing double burden” of fieldwork and unpaid housework while CCP power stayed male-dominated.</p>",
-              "verdict": "Level 2 (4/4) — Clearly identifies the core difference of historical view backed by precise quotes from both interpretations."
-            }
-          },
-          "model": "<p>The main difference between the interpretations concerns how deeply Maoist rule truly emancipated Chinese women. Interpretation 1 argues the CCP “shattered traditional patriarchal family authority” by banning arranged marriage and foot binding through the 1950 Marriage Law and opening paid factory and farm work. By contrast, Interpretation 2 insists policies “never delivered full equality” because communes added a heavy “crushing double burden” of fieldwork and unpaid housework while CCP power stayed male-dominated.</p>"
-        },
-        {
-          "id": "maos_china_lesson_16_q3c",
-          "tariff": "4 Marks • 5 Mins",
-          "qCode": "3(c)",
-          "type": "edexcel_interp_why_4",
-          "question_type": "4-Mark Why Interpretations Differ",
-          "marks": 4,
-          "spag_marks": 0,
-          "time_minutes": 5,
-          "paperCode": "1HI0/32",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Workbook • KT4 Section B Capstone (p. 18)",
-          "workbook_source": "capstone",
-          "question": "Suggest one reason why Interpretations 1 and 2 give different views about changes in the status of women and family life in Mao’s China, 1949–76. You may use Sources B and C to help explain your answer. [4 marks]",
-          "interpretations": [
-            {
-              "interpNum": "1",
-              "title": "Interpretation 1: From an account by historian Delia Davin, Woman-Work: Women and the Party in Revolutionary China (1976)",
-              "author": "From an account by historian Delia Davin, Woman-Work: Women and the Party in Revolutionary China (1976)",
-              "content": "“Maoist rule transformed the lives of Chinese women to an extent unseen in earlier centuries. By outlawing foot binding, arranged marriage, and concubinage through the 1950 Marriage Law, and drawing millions of women into paid agriculture, factories, and literacy drives, the Communist Party shattered traditional patriarchal family authority and gave women vital legal dignity.”"
-            },
-            {
-              "interpNum": "2",
-              "title": "Interpretation 2: From an account by historian Judith Stacey, Patriarchy and Socialist Revolution in China (1983)",
-              "author": "From an account by historian Judith Stacey, Patriarchy and Socialist Revolution in China (1983)",
-              "content": "“Despite real legal advances, Maoist policies never delivered full equality for women. Collectivisation and communes placed a crushing double burden on wives—demanding full agricultural labour alongside unpaid housework once communal canteens closed. Meanwhile, rural sons stayed favoured to support ageing parents, and the CCP leadership itself remained overwhelmingly male.”"
-            }
-          ],
-          "sources": [
-            {
-              "id": "mc_kt4_wb_source_b",
-              "letter": "B",
-              "type": "visual",
-              "image": "/images/maos_china/l14_b3_wuhan_women_textile_1966.jpg",
-              "title": "Source B: A photograph of women textile workers at the Wuhan No. 2 Cotton Mill (1966)",
-              "caption": "Uniformed young women operate modern spinning machines at a state textile plant, reflecting CCP drives to bring women into paid urban industry.",
-              "content": "Uniformed young women operate rows of modern spinning frames inside a bright state cotton factory. Praised in Mao’s slogan that “Women hold up half the sky”, millions of Chinese women entered paid factory jobs, literacy classes, and local government after the 1950 Marriage Law outlawed arranged child brides and concubinage.",
-              "citation": "From an official China Pictorial photograph published in 1966 showing young female operatives inside Wuhan’s state cotton mill.",
-              "provenance": "From an official China Pictorial photograph published in 1966 showing young female operatives inside Wuhan’s state cotton mill."
-            },
-            {
-              "id": "mc_kt4_wb_source_c",
-              "letter": "C",
-              "type": "written",
-              "title": "Source C: From oral memories of a rural village woman recalling life in a 1958 commune",
-              "content": "“Before 1950 my grandmother’s feet were bound and girls had no voice over whom they married. Mao’s Marriage Law gave us the right to divorce cruel husbands, which saved many young wives. Yet inside the commune we rose before dawn to haul manure all day, then still had to mend clothes and care for elders at night—and never saw a woman leading our province.”",
-              "citation": "From a later oral testimony recorded by a rural woman who lived through collectivisation and the Great Leap Forward in Henan province.",
-              "provenance": "From a later oral testimony recorded by a rural woman who lived through collectivisation and the Great Leap Forward in Henan province."
-            }
-          ],
-          "supporting_sources": [
-            {
-              "id": "mc_kt4_wb_source_b",
-              "letter": "B",
-              "type": "visual",
-              "image": "/images/maos_china/l14_b3_wuhan_women_textile_1966.jpg",
-              "title": "Source B: A photograph of women textile workers at the Wuhan No. 2 Cotton Mill (1966)",
-              "caption": "Uniformed young women operate modern spinning machines at a state textile plant, reflecting CCP drives to bring women into paid urban industry.",
-              "content": "Uniformed young women operate rows of modern spinning frames inside a bright state cotton factory. Praised in Mao’s slogan that “Women hold up half the sky”, millions of Chinese women entered paid factory jobs, literacy classes, and local government after the 1950 Marriage Law outlawed arranged child brides and concubinage.",
-              "citation": "From an official China Pictorial photograph published in 1966 showing young female operatives inside Wuhan’s state cotton mill.",
-              "provenance": "From an official China Pictorial photograph published in 1966 showing young female operatives inside Wuhan’s state cotton mill."
-            },
-            {
-              "id": "mc_kt4_wb_source_c",
-              "letter": "C",
-              "type": "written",
-              "title": "Source C: From oral memories of a rural village woman recalling life in a 1958 commune",
-              "content": "“Before 1950 my grandmother’s feet were bound and girls had no voice over whom they married. Mao’s Marriage Law gave us the right to divorce cruel husbands, which saved many young wives. Yet inside the commune we rose before dawn to haul manure all day, then still had to mend clothes and care for elders at night—and never saw a woman leading our province.”",
-              "citation": "From a later oral testimony recorded by a rural woman who lived through collectivisation and the Great Leap Forward in Henan province.",
-              "provenance": "From a later oral testimony recorded by a rural woman who lived through collectivisation and the Great Leap Forward in Henan province."
-            }
-          ],
-          "examiner_tip": "Link Interpretation 1 to state-backed urban progress shown in Source B and Interpretation 2 to lived rural testimonies like Source C.",
-          "scaffolding": {
-            "vocab_bank": [
-              "1950 Marriage Law",
-              "foot binding",
-              "Wuhan No. 2 Cotton Mill",
-              "China Pictorial",
-              "People’s Communes",
-              "double burden"
+          {
+            "id": "maos_china_lesson_16_q3d",
+            "tariff": "16 Marks + 4 SPaG • 30 Mins",
+            "qCode": "3(d)",
+            "type": "edexcel_interp_verdict_16",
+            "question_type": "16+4 Mark Historical Interpretation Verdict",
+            "marks": 16,
+            "spag_marks": 4,
+            "time_minutes": 30,
+            "paperCode": "1HI0/32",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • KT4 Section B Capstone (pp. 18–19)",
+            "workbook_source": "capstone",
+            "question": "How far do you agree with Interpretation 1 about changes in the status of women and family life in Mao’s China, 1949–76? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]",
+            "interpretations": [
+              {
+                "interpNum": "1",
+                "title": "Interpretation 1: From an account by historian Delia Davin, Woman-Work: Women and the Party in Revolutionary China (1976)",
+                "author": "From an account by historian Delia Davin, Woman-Work: Women and the Party in Revolutionary China (1976)",
+                "content": "“Maoist rule transformed the lives of Chinese women to an extent unseen in earlier centuries. By outlawing foot binding, arranged marriage, and concubinage through the 1950 Marriage Law, and drawing millions of women into paid agriculture, factories, and literacy drives, the Communist Party shattered traditional patriarchal family authority and gave women vital legal dignity.”"
+              },
+              {
+                "interpNum": "2",
+                "title": "Interpretation 2: From an account by historian Judith Stacey, Patriarchy and Socialist Revolution in China (1983)",
+                "author": "From an account by historian Judith Stacey, Patriarchy and Socialist Revolution in China (1983)",
+                "content": "“Despite real legal advances, Maoist policies never delivered full equality for women. Collectivisation and communes placed a crushing double burden on wives—demanding full agricultural labour alongside unpaid housework once communal canteens closed. Meanwhile, rural sons stayed favoured to support ageing parents, and the CCP leadership itself remained overwhelmingly male.”"
+              }
             ],
-            "sentence_starters": [
-              "The interpretations differ because the historians gave weight to different historical evidence...",
-              "Interpretation 1 focuses on..., matching Source...",
-              "By contrast, Interpretation 2 highlights..., matching Source..."
+            "sources": [
+              {
+                "id": "mc_kt4_wb_source_b",
+                "letter": "B",
+                "type": "visual",
+                "image": "/images/maos_china/l14_b3_wuhan_women_textile_1966.jpg",
+                "title": "Source B: A photograph of women textile workers at the Wuhan No. 2 Cotton Mill (1966)",
+                "caption": "Uniformed young women operate modern spinning machines at a state textile plant, reflecting CCP drives to bring women into paid urban industry.",
+                "content": "Uniformed young women operate rows of modern spinning frames inside a bright state cotton factory. Praised in Mao’s slogan that “Women hold up half the sky”, millions of Chinese women entered paid factory jobs, literacy classes, and local government after the 1950 Marriage Law outlawed arranged child brides and concubinage.",
+                "citation": "From an official China Pictorial photograph published in 1966 showing young female operatives inside Wuhan’s state cotton mill.",
+                "provenance": "From an official China Pictorial photograph published in 1966 showing young female operatives inside Wuhan’s state cotton mill."
+              },
+              {
+                "id": "mc_kt4_wb_source_c",
+                "letter": "C",
+                "type": "written",
+                "title": "Source C: From oral memories of a rural village woman recalling life in a 1958 commune",
+                "content": "“Before 1950 my grandmother’s feet were bound and girls had no voice over whom they married. Mao’s Marriage Law gave us the right to divorce cruel husbands, which saved many young wives. Yet inside the commune we rose before dawn to haul manure all day, then still had to mend clothes and care for elders at night—and never saw a woman leading our province.”",
+                "citation": "From a later oral testimony recorded by a rural woman who lived through collectivisation and the Great Leap Forward in Henan province.",
+                "provenance": "From a later oral testimony recorded by a rural woman who lived through collectivisation and the Great Leap Forward in Henan province."
+              }
             ],
-            "connectives_bank": [
-              "Because",
-              "Matching",
-              "By contrast",
-              "Whereas"
+            "supporting_sources": [
+              {
+                "id": "mc_kt4_wb_source_b",
+                "letter": "B",
+                "type": "visual",
+                "image": "/images/maos_china/l14_b3_wuhan_women_textile_1966.jpg",
+                "title": "Source B: A photograph of women textile workers at the Wuhan No. 2 Cotton Mill (1966)",
+                "caption": "Uniformed young women operate modern spinning machines at a state textile plant, reflecting CCP drives to bring women into paid urban industry.",
+                "content": "Uniformed young women operate rows of modern spinning frames inside a bright state cotton factory. Praised in Mao’s slogan that “Women hold up half the sky”, millions of Chinese women entered paid factory jobs, literacy classes, and local government after the 1950 Marriage Law outlawed arranged child brides and concubinage.",
+                "citation": "From an official China Pictorial photograph published in 1966 showing young female operatives inside Wuhan’s state cotton mill.",
+                "provenance": "From an official China Pictorial photograph published in 1966 showing young female operatives inside Wuhan’s state cotton mill."
+              },
+              {
+                "id": "mc_kt4_wb_source_c",
+                "letter": "C",
+                "type": "written",
+                "title": "Source C: From oral memories of a rural village woman recalling life in a 1958 commune",
+                "content": "“Before 1950 my grandmother’s feet were bound and girls had no voice over whom they married. Mao’s Marriage Law gave us the right to divorce cruel husbands, which saved many young wives. Yet inside the commune we rose before dawn to haul manure all day, then still had to mend clothes and care for elders at night—and never saw a woman leading our province.”",
+                "citation": "From a later oral testimony recorded by a rural woman who lived through collectivisation and the Great Leap Forward in Henan province.",
+                "provenance": "From a later oral testimony recorded by a rural woman who lived through collectivisation and the Great Leap Forward in Henan province."
+              }
             ],
-            "steps": [
-              "Give one clear reason why views differ (e.g. different emphasis/selection of evidence).",
-              "Link specific details from Source B/C directly to the arguments inside Interpretations 1 and 2."
-            ]
-          },
-          "model_tiers": {
-            "tier_1m": {
-              "title": "1/4 Generic Assertion",
-              "score": "1 / 4 Marks",
-              "level": "Level 1 (Simple Assertion)",
-              "text": "<p>They give different views because the two historians used different kinds of evidence from towns and villages.</p>",
-              "verdict": "Level 1 (1/4) — Asserts historians used different sources without naming specific evidence links."
+            "examiner_tip": "Evaluate Interpretation 1 (1950 Marriage Law, education, factory work) first, counter with Interpretation 2 (double burden, lower rural work-points, male Politburo), analyse language/tone, and deliver a balanced verdict.",
+            "scaffolding": {
+              "vocab_bank": [
+                "1950 Marriage Law",
+                "foot binding",
+                "Wuhan No. 2 Cotton Mill",
+                "China Pictorial",
+                "People’s Communes",
+                "double burden",
+                "work-points",
+                "patriarchy"
+              ],
+              "sentence_starters": [
+                "Interpretation 1 offers a convincing argument because...",
+                "Its historian conveys this view through language such as...",
+                "However, the alternative interpretation reveals an important limit because...",
+                "Overall, I mostly/partly agree with Interpretation 1 because..."
+              ],
+              "connectives_bank": [
+                "However",
+                "Nevertheless",
+                "Furthermore",
+                "Consequently",
+                "Therefore",
+                "Overall"
+              ],
+              "steps": [
+                "Intro + Tone Check: Establish why Interpretation 1 carries weight and note how its historian conveys emphasis.",
+                "Develop Interpretation 1 using precise chronological own knowledge.",
+                "Test the opposing Interpretation: explain how its historian uses different tone/focus and test against own knowledge.",
+                "Conclusion: Deliver a sustained verdict weighing how both explanations interact."
+              ]
             },
-            "tier_2m": {
-              "title": "2/4 Basic Source Matching",
-              "score": "2 / 4 Marks",
-              "level": "Level 1–2 (Simple Link)",
-              "text": "<p>Interpretation 1 focuses on official laws and factory jobs seen in Source B’s cotton mill photograph, whereas Interpretation 2 draws on rural oral voices like Source C describing tough commune labour and exclusive male provincial leadership.</p>",
-              "verdict": "Level 1–2 (2/4) — Names which interpretation matches each source but needs sharper detail links."
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4–6/16 Simple Agreement",
+                "score": "5 / 16 Marks",
+                "level": "Level 1–2 (Outline Only)",
+                "text": "<p>I agree partly with Interpretation 1 because Mao’s 1950 Marriage Law banned arranged marriage and foot binding, and millions of Chinese women took paid jobs in city factories and learned to read.</p><p>However, Interpretation 2 shows village women still carried heavy farm work plus family chores at night and rarely led the Party. Overall, legal rights improved women’s dignity, yet true equality stayed unfinished by 1976.</p>",
+                "verdict": "Level 1–2 (5/16) — Briefly touches both views with thin factual support and no analysis of how views are conveyed."
+              },
+              "tier_10m": {
+                "title": "10/16 Sound Both Views + Context",
+                "score": "10 / 16 Marks",
+                "level": "Level 3 (Developed Judgement)",
+                "text": "<p>Interpretation 1 highlights genuine advances in women’s legal rights, literacy, and employment across China after 1949. Mao’s 1950 Marriage Law outlawed concubinage, child betrothal, expensive dowries, and arranged marriage, while eradicating foot binding saved younger girls from lifelong physical crippling. Mass literacy classes taught millions of women to read alongside Pinyin, and by 1966 women comprised over a third of urban industrial workers in state mills and maternity clinics, gaining independent wages and wider public respect.</p><p>However, Interpretation 2 exposes sharp limits across rural villages and inside senior CCP leadership. Rural communes routinely paid women fewer daily work-points than men for identical field shifts, and once communal canteens collapsed during the Great Famine, wives returned to full-time cooking, sewing, and elder care atop exhausting farm work. Meanwhile, male villagers resisted women’s divorce claims so fiercely that local CCP officials eased enforcement by 1953, sons stayed favoured for old-age support, and virtually no woman besides Jiang Qing ever reached top Politburo power.</p><p>Overall, I agree partly with Interpretation 1 because legal and urban progress was genuinely historic, though traditional rural family habits and male political dominance endured across China by 1976.</p>",
+                "verdict": "Level 3 (10/16) — Tests both interpretations using accurate context; add analysis of language/tone and fuller conclusion weighting for Level 4."
+              },
+              "tier_16m": {
+                "title": "16/16 + 4 SPaG Sustained Verdict ★",
+                "score": "16 / 16 Marks + 4 SPaG",
+                "level": "Level 4 (Top Band AO1/AO4 Evaluation)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>Interpretation 1 rightly highlights historic legal and social changes that transformed daily opportunities for millions of Chinese women after 1949. Delia Davin conveys a decisive breakthrough through celebratory, emphatic verbs—“transformed” and “shattered”—stressing a sharp break from centuries of imperial family subordination.</p><p>Strong historical context supports Davin’s case for major advances in women’s status. Under Mao’s 1950 Marriage Law, arranged marriage, concubinage, expensive dowries, and child betrothal were outlawed, while women won equal rights to hold land and divorce abusive husbands. Eradicating foot binding spared a generation of young girls lifelong physical crippling, and mass winter literacy classes taught millions to read alongside simplified Pinyin characters. By 1966, women formed over a third of urban industrial workers—symbolised by national model textile spinner Hao Jianxiu—earning independent cash wages, using workplace nurseries and maternity clinics, and winning public respect previously denied inside traditional Confucian households.</p><p>Nevertheless, Interpretation 2 exposes sharp gaps between official CCP slogans and lived everyday reality, especially across rural villages where over eighty per cent of women lived. Judith Stacey’s critical phrasing—“crushing double burden” and “overwhelmingly male”—shifts focus from paper laws to physical exhaustion and persisting patriarchy. Rural male cadres and mothers-in-law frequently blocked women’s divorce claims, forcing Beijing to soften enforcement by 1953, while rural communes still awarded women fewer daily work-points than men regardless of effort. Once communal canteens failed during the Great Famine, wives shouldered cooking, mending, and elder care atop ten-hour field shifts. Moreover, rural parents still favoured sons for old-age support, Red Guard denunciations strained family trust, and virtually no woman apart from Jiang Qing held real Politburo power in Beijing.</p><p>Overall, I agree only partly with Interpretation 1. Measured against pre-1949 feudal customs, Maoist rule unquestionably expanded women’s legal rights, literacy, and waged industrial work, particularly in large industrial cities and provincial towns across China. Yet because the Chinese Communist Party mobilised women primarily as extra economic labour rather than sharing senior political leadership or uprooting traditional rural son-preference in marriage and property inheritance, everyday patriarchy quietly survived across peasant villages—leaving genuine, full gender equality unfinished across China by Mao’s death in September 1976.</p>",
+                "verdict": "Level 4 (16/16 + 4 SPaG) — Evaluates both Interpretation 1 and Interpretation 2 with precise context, notes how views are conveyed, and sustains a justified verdict."
+              }
             },
-            "tier_4m": {
-              "title": "4/4 Developed Source-Link Reason ★",
-              "score": "4 / 4 Marks",
-              "level": "Level 2 (Full Marks)",
-              "badge": "Edexcel Benchmark",
-              "text": "<p>The interpretations differ because each historian concentrated on contrasting evidence of women’s lived experience across China. Interpretation 1 focuses on official legal reforms and expanding female employment, matching Source B’s photographic evidence of uniformed skilled women operatives earning industrial wages inside Wuhan’s state cotton mill. Interpretation 2 instead draws on grassroots rural testimony like Source C, emphasising how exhausting dawn-to-night commune shifts, unpaid housework, and exclusively male provincial leadership restricted real gender equality.</p>",
-              "verdict": "Level 2 (4/4) — Explains why the historians differ by tying specific source details directly to Interpretations 1 and 2."
-            }
-          },
-          "model": "<p>The interpretations differ because each historian concentrated on contrasting evidence of women’s lived experience across China. Interpretation 1 focuses on official legal reforms and expanding female employment, matching Source B’s photographic evidence of uniformed skilled women operatives earning industrial wages inside Wuhan’s state cotton mill. Interpretation 2 instead draws on grassroots rural testimony like Source C, emphasising how exhausting dawn-to-night commune shifts, unpaid housework, and exclusively male provincial leadership restricted real gender equality.</p>"
-        },
-        {
-          "id": "maos_china_lesson_16_q3d",
-          "tariff": "16 Marks + 4 SPaG • 30 Mins",
-          "qCode": "3(d)",
-          "type": "edexcel_interp_verdict_16",
-          "question_type": "16+4 Mark Historical Interpretation Verdict",
-          "marks": 16,
-          "spag_marks": 4,
-          "time_minutes": 30,
-          "paperCode": "1HI0/32",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Workbook • KT4 Section B Capstone (pp. 18–19)",
-          "workbook_source": "capstone",
-          "question": "How far do you agree with Interpretation 1 about changes in the status of women and family life in Mao’s China, 1949–76? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]",
-          "interpretations": [
-            {
-              "interpNum": "1",
-              "title": "Interpretation 1: From an account by historian Delia Davin, Woman-Work: Women and the Party in Revolutionary China (1976)",
-              "author": "From an account by historian Delia Davin, Woman-Work: Women and the Party in Revolutionary China (1976)",
-              "content": "“Maoist rule transformed the lives of Chinese women to an extent unseen in earlier centuries. By outlawing foot binding, arranged marriage, and concubinage through the 1950 Marriage Law, and drawing millions of women into paid agriculture, factories, and literacy drives, the Communist Party shattered traditional patriarchal family authority and gave women vital legal dignity.”"
-            },
-            {
-              "interpNum": "2",
-              "title": "Interpretation 2: From an account by historian Judith Stacey, Patriarchy and Socialist Revolution in China (1983)",
-              "author": "From an account by historian Judith Stacey, Patriarchy and Socialist Revolution in China (1983)",
-              "content": "“Despite real legal advances, Maoist policies never delivered full equality for women. Collectivisation and communes placed a crushing double burden on wives—demanding full agricultural labour alongside unpaid housework once communal canteens closed. Meanwhile, rural sons stayed favoured to support ageing parents, and the CCP leadership itself remained overwhelmingly male.”"
-            }
-          ],
-          "sources": [
-            {
-              "id": "mc_kt4_wb_source_b",
-              "letter": "B",
-              "type": "visual",
-              "image": "/images/maos_china/l14_b3_wuhan_women_textile_1966.jpg",
-              "title": "Source B: A photograph of women textile workers at the Wuhan No. 2 Cotton Mill (1966)",
-              "caption": "Uniformed young women operate modern spinning machines at a state textile plant, reflecting CCP drives to bring women into paid urban industry.",
-              "content": "Uniformed young women operate rows of modern spinning frames inside a bright state cotton factory. Praised in Mao’s slogan that “Women hold up half the sky”, millions of Chinese women entered paid factory jobs, literacy classes, and local government after the 1950 Marriage Law outlawed arranged child brides and concubinage.",
-              "citation": "From an official China Pictorial photograph published in 1966 showing young female operatives inside Wuhan’s state cotton mill.",
-              "provenance": "From an official China Pictorial photograph published in 1966 showing young female operatives inside Wuhan’s state cotton mill."
-            },
-            {
-              "id": "mc_kt4_wb_source_c",
-              "letter": "C",
-              "type": "written",
-              "title": "Source C: From oral memories of a rural village woman recalling life in a 1958 commune",
-              "content": "“Before 1950 my grandmother’s feet were bound and girls had no voice over whom they married. Mao’s Marriage Law gave us the right to divorce cruel husbands, which saved many young wives. Yet inside the commune we rose before dawn to haul manure all day, then still had to mend clothes and care for elders at night—and never saw a woman leading our province.”",
-              "citation": "From a later oral testimony recorded by a rural woman who lived through collectivisation and the Great Leap Forward in Henan province.",
-              "provenance": "From a later oral testimony recorded by a rural woman who lived through collectivisation and the Great Leap Forward in Henan province."
-            }
-          ],
-          "supporting_sources": [
-            {
-              "id": "mc_kt4_wb_source_b",
-              "letter": "B",
-              "type": "visual",
-              "image": "/images/maos_china/l14_b3_wuhan_women_textile_1966.jpg",
-              "title": "Source B: A photograph of women textile workers at the Wuhan No. 2 Cotton Mill (1966)",
-              "caption": "Uniformed young women operate modern spinning machines at a state textile plant, reflecting CCP drives to bring women into paid urban industry.",
-              "content": "Uniformed young women operate rows of modern spinning frames inside a bright state cotton factory. Praised in Mao’s slogan that “Women hold up half the sky”, millions of Chinese women entered paid factory jobs, literacy classes, and local government after the 1950 Marriage Law outlawed arranged child brides and concubinage.",
-              "citation": "From an official China Pictorial photograph published in 1966 showing young female operatives inside Wuhan’s state cotton mill.",
-              "provenance": "From an official China Pictorial photograph published in 1966 showing young female operatives inside Wuhan’s state cotton mill."
-            },
-            {
-              "id": "mc_kt4_wb_source_c",
-              "letter": "C",
-              "type": "written",
-              "title": "Source C: From oral memories of a rural village woman recalling life in a 1958 commune",
-              "content": "“Before 1950 my grandmother’s feet were bound and girls had no voice over whom they married. Mao’s Marriage Law gave us the right to divorce cruel husbands, which saved many young wives. Yet inside the commune we rose before dawn to haul manure all day, then still had to mend clothes and care for elders at night—and never saw a woman leading our province.”",
-              "citation": "From a later oral testimony recorded by a rural woman who lived through collectivisation and the Great Leap Forward in Henan province.",
-              "provenance": "From a later oral testimony recorded by a rural woman who lived through collectivisation and the Great Leap Forward in Henan province."
-            }
-          ],
-          "examiner_tip": "Evaluate Interpretation 1 (1950 Marriage Law, education, factory work) first, counter with Interpretation 2 (double burden, lower rural work-points, male Politburo), analyse language/tone, and deliver a balanced verdict.",
-          "scaffolding": {
-            "vocab_bank": [
-              "1950 Marriage Law",
-              "foot binding",
-              "Wuhan No. 2 Cotton Mill",
-              "China Pictorial",
-              "People’s Communes",
-              "double burden",
-              "work-points",
-              "patriarchy"
-            ],
-            "sentence_starters": [
-              "Interpretation 1 offers a convincing argument because...",
-              "Its historian conveys this view through language such as...",
-              "However, the alternative interpretation reveals an important limit because...",
-              "Overall, I mostly/partly agree with Interpretation 1 because..."
-            ],
-            "connectives_bank": [
-              "However",
-              "Nevertheless",
-              "Furthermore",
-              "Consequently",
-              "Therefore",
-              "Overall"
-            ],
-            "steps": [
-              "Intro + Tone Check: Establish why Interpretation 1 carries weight and note how its historian conveys emphasis.",
-              "Develop Interpretation 1 using precise chronological own knowledge.",
-              "Test the opposing Interpretation: explain how its historian uses different tone/focus and test against own knowledge.",
-              "Conclusion: Deliver a sustained verdict weighing how both explanations interact."
-            ]
-          },
-          "model_tiers": {
-            "tier_4m": {
-              "title": "4–6/16 Simple Agreement",
-              "score": "5 / 16 Marks",
-              "level": "Level 1–2 (Outline Only)",
-              "text": "<p>I agree partly with Interpretation 1 because Mao’s 1950 Marriage Law banned arranged marriage and foot binding, and millions of Chinese women took paid jobs in city factories and learned to read.</p><p>However, Interpretation 2 shows village women still carried heavy farm work plus family chores at night and rarely led the Party. Overall, legal rights improved women’s dignity, yet true equality stayed unfinished by 1976.</p>",
-              "verdict": "Level 1–2 (5/16) — Briefly touches both views with thin factual support and no analysis of how views are conveyed."
-            },
-            "tier_10m": {
-              "title": "10/16 Sound Both Views + Context",
-              "score": "10 / 16 Marks",
-              "level": "Level 3 (Developed Judgement)",
-              "text": "<p>Interpretation 1 highlights genuine advances in women’s legal rights, literacy, and employment across China after 1949. Mao’s 1950 Marriage Law outlawed concubinage, child betrothal, expensive dowries, and arranged marriage, while eradicating foot binding saved younger girls from lifelong physical crippling. Mass literacy classes taught millions of women to read alongside Pinyin, and by 1966 women comprised over a third of urban industrial workers in state mills and maternity clinics, gaining independent wages and wider public respect.</p><p>However, Interpretation 2 exposes sharp limits across rural villages and inside senior CCP leadership. Rural communes routinely paid women fewer daily work-points than men for identical field shifts, and once communal canteens collapsed during the Great Famine, wives returned to full-time cooking, sewing, and elder care atop exhausting farm work. Meanwhile, male villagers resisted women’s divorce claims so fiercely that local CCP officials eased enforcement by 1953, sons stayed favoured for old-age support, and virtually no woman besides Jiang Qing ever reached top Politburo power.</p><p>Overall, I agree partly with Interpretation 1 because legal and urban progress was genuinely historic, though traditional rural family habits and male political dominance endured across China by 1976.</p>",
-              "verdict": "Level 3 (10/16) — Tests both interpretations using accurate context; add analysis of language/tone and fuller conclusion weighting for Level 4."
-            },
-            "tier_16m": {
-              "title": "16/16 + 4 SPaG Sustained Verdict ★",
-              "score": "16 / 16 Marks + 4 SPaG",
-              "level": "Level 4 (Top Band AO1/AO4 Evaluation)",
-              "badge": "Edexcel Benchmark",
-              "text": "<p>Interpretation 1 rightly highlights historic legal and social changes that transformed daily opportunities for millions of Chinese women after 1949. Delia Davin conveys a decisive breakthrough through celebratory, emphatic verbs—“transformed” and “shattered”—stressing a sharp break from centuries of imperial family subordination.</p><p>Strong historical context supports Davin’s case for major advances in women’s status. Under Mao’s 1950 Marriage Law, arranged marriage, concubinage, expensive dowries, and child betrothal were outlawed, while women won equal rights to hold land and divorce abusive husbands. Eradicating foot binding spared a generation of young girls lifelong physical crippling, and mass winter literacy classes taught millions to read alongside simplified Pinyin characters. By 1966, women formed over a third of urban industrial workers—symbolised by national model textile spinner Hao Jianxiu—earning independent cash wages, using workplace nurseries and maternity clinics, and winning public respect previously denied inside traditional Confucian households.</p><p>Nevertheless, Interpretation 2 exposes sharp gaps between official CCP slogans and lived everyday reality, especially across rural villages where over eighty per cent of women lived. Judith Stacey’s critical phrasing—“crushing double burden” and “overwhelmingly male”—shifts focus from paper laws to physical exhaustion and persisting patriarchy. Rural male cadres and mothers-in-law frequently blocked women’s divorce claims, forcing Beijing to soften enforcement by 1953, while rural communes still awarded women fewer daily work-points than men regardless of effort. Once communal canteens failed during the Great Famine, wives shouldered cooking, mending, and elder care atop ten-hour field shifts. Moreover, rural parents still favoured sons for old-age support, Red Guard denunciations strained family trust, and virtually no woman apart from Jiang Qing held real Politburo power in Beijing.</p><p>Overall, I agree only partly with Interpretation 1. Measured against pre-1949 feudal customs, Maoist rule unquestionably expanded women’s legal rights, literacy, and waged industrial work, particularly in large industrial cities and provincial towns across China. Yet because the Chinese Communist Party mobilised women primarily as extra economic labour rather than sharing senior political leadership or uprooting traditional rural son-preference in marriage and property inheritance, everyday patriarchy quietly survived across peasant villages—leaving genuine, full gender equality unfinished across China by Mao’s death in September 1976.</p>",
-              "verdict": "Level 4 (16/16 + 4 SPaG) — Evaluates both Interpretation 1 and Interpretation 2 with precise context, notes how views are conveyed, and sustains a justified verdict."
-            }
-          },
-          "model": "<p>Interpretation 1 rightly highlights historic legal and social changes that transformed daily opportunities for millions of Chinese women after 1949. Delia Davin conveys a decisive breakthrough through celebratory, emphatic verbs—“transformed” and “shattered”—stressing a sharp break from centuries of imperial family subordination.</p><p>Strong historical context supports Davin’s case for major advances in women’s status. Under Mao’s 1950 Marriage Law, arranged marriage, concubinage, expensive dowries, and child betrothal were outlawed, while women won equal rights to hold land and divorce abusive husbands. Eradicating foot binding spared a generation of young girls lifelong physical crippling, and mass winter literacy classes taught millions to read alongside simplified Pinyin characters. By 1966, women formed over a third of urban industrial workers—symbolised by national model textile spinner Hao Jianxiu—earning independent cash wages, using workplace nurseries and maternity clinics, and winning public respect previously denied inside traditional Confucian households.</p><p>Nevertheless, Interpretation 2 exposes sharp gaps between official CCP slogans and lived everyday reality, especially across rural villages where over eighty per cent of women lived. Judith Stacey’s critical phrasing—“crushing double burden” and “overwhelmingly male”—shifts focus from paper laws to physical exhaustion and persisting patriarchy. Rural male cadres and mothers-in-law frequently blocked women’s divorce claims, forcing Beijing to soften enforcement by 1953, while rural communes still awarded women fewer daily work-points than men regardless of effort. Once communal canteens failed during the Great Famine, wives shouldered cooking, mending, and elder care atop ten-hour field shifts. Moreover, rural parents still favoured sons for old-age support, Red Guard denunciations strained family trust, and virtually no woman apart from Jiang Qing held real Politburo power in Beijing.</p><p>Overall, I agree only partly with Interpretation 1. Measured against pre-1949 feudal customs, Maoist rule unquestionably expanded women’s legal rights, literacy, and waged industrial work, particularly in large industrial cities and provincial towns across China. Yet because the Chinese Communist Party mobilised women primarily as extra economic labour rather than sharing senior political leadership or uprooting traditional rural son-preference in marriage and property inheritance, everyday patriarchy quietly survived across peasant villages—leaving genuine, full gender equality unfinished across China by Mao’s death in September 1976.</p>"
-        }
-      ],
+            "model": "<p>Interpretation 1 rightly highlights historic legal and social changes that transformed daily opportunities for millions of Chinese women after 1949. Delia Davin conveys a decisive breakthrough through celebratory, emphatic verbs—“transformed” and “shattered”—stressing a sharp break from centuries of imperial family subordination.</p><p>Strong historical context supports Davin’s case for major advances in women’s status. Under Mao’s 1950 Marriage Law, arranged marriage, concubinage, expensive dowries, and child betrothal were outlawed, while women won equal rights to hold land and divorce abusive husbands. Eradicating foot binding spared a generation of young girls lifelong physical crippling, and mass winter literacy classes taught millions to read alongside simplified Pinyin characters. By 1966, women formed over a third of urban industrial workers—symbolised by national model textile spinner Hao Jianxiu—earning independent cash wages, using workplace nurseries and maternity clinics, and winning public respect previously denied inside traditional Confucian households.</p><p>Nevertheless, Interpretation 2 exposes sharp gaps between official CCP slogans and lived everyday reality, especially across rural villages where over eighty per cent of women lived. Judith Stacey’s critical phrasing—“crushing double burden” and “overwhelmingly male”—shifts focus from paper laws to physical exhaustion and persisting patriarchy. Rural male cadres and mothers-in-law frequently blocked women’s divorce claims, forcing Beijing to soften enforcement by 1953, while rural communes still awarded women fewer daily work-points than men regardless of effort. Once communal canteens failed during the Great Famine, wives shouldered cooking, mending, and elder care atop ten-hour field shifts. Moreover, rural parents still favoured sons for old-age support, Red Guard denunciations strained family trust, and virtually no woman apart from Jiang Qing held real Politburo power in Beijing.</p><p>Overall, I agree only partly with Interpretation 1. Measured against pre-1949 feudal customs, Maoist rule unquestionably expanded women’s legal rights, literacy, and waged industrial work, particularly in large industrial cities and provincial towns across China. Yet because the Chinese Communist Party mobilised women primarily as extra economic labour rather than sharing senior political leadership or uprooting traditional rural son-preference in marriage and property inheritance, everyday patriarchy quietly survived across peasant villages—leaving genuine, full gender equality unfinished across China by Mao’s death in September 1976.</p>"
+          }
+        ]
+      },
       "teacher_notes": {
         "primer": "KT 4.4 completes Key Topic 4 by examining the CCP’s cultural and religious assault—from smashing Four Olds heritage and replacing art with Jiang Qing’s Eight Model Operas to suppressing Confucianism, Buddhism, Christianity, Islam, and private ancestor worship.",
         "curriculum_link": "Key topic 4: Life in Mao’s China, 1949–76 — 4. Cultural change.",
@@ -20838,19 +20738,19 @@ window.UNIT_DATA = {
               "kicker": "KT 4.4 • JIANG QING & MODEL ART",
               "steps": [
                 {
-                  "label": "Jiang Qing &…",
+                  "label": "Jiang Qing Art",
                   "sub1": "1964–1976",
-                  "sub2": "Banned Mozart/Sha…"
+                  "sub2": "Old theatre banned"
                 },
                 {
                   "label": "Key Driver",
                   "sub1": "Jiang Qing",
-                  "sub2": "8 Model Operas On…"
+                  "sub2": "8 Model Operas"
                 },
                 {
                   "label": "Causal Shift",
-                  "sub1": "Turning onto orga…",
-                  "sub2": "Imposition of rev…"
+                  "sub1": "Turned on religion",
+                  "sub2": "Revolutionary art"
                 }
               ]
             }
@@ -20894,12 +20794,12 @@ window.UNIT_DATA = {
               "rightHeader": "✗ IMPACT / RESISTANCE",
               "leftItems": [
                 {
-                  "title": "Maoists, Monks & Cl…",
+                  "title": "Maoists vs Monks",
                   "sub": "Qufu & Tibet Raided"
                 },
                 {
                   "title": "Core Measure",
-                  "sub": "Confucian hierarchy hat…"
+                  "sub": "Confucius & Tibet hit"
                 }
               ],
               "rightItems": [
@@ -20909,7 +20809,7 @@ window.UNIT_DATA = {
                 },
                 {
                   "title": "Wider Effect",
-                  "sub": "Across western borderla…"
+                  "sub": "Western borderlands"
                 }
               ]
             }
@@ -21114,18 +21014,6 @@ window.UNIT_DATA = {
           "id": "lesson_16_fc_6",
           "front": "Qufu",
           "back": "Historic Shandong birthplace of Confucius whose ancient temple suffered heavy Red Guard destruction in 1966."
-        }
-      ],
-      "tasks": [
-        {
-          "id": "lesson_16_task_1",
-          "title": "Verso 5-Stage Chronological Spine",
-          "instruction": "Complete the 5-stage causal table using paragraphs from Blocks 1–5."
-        },
-        {
-          "id": "lesson_16_task_2",
-          "title": "Recto Topic-Led Deep Thinking Task",
-          "instruction": "Answer all 5 Cornell Stage Questions and complete the Paper 3 written practice on KT 4.4: Cultural Change, Art & Attacks on Religion, 1949–76."
         }
       ],
       "utility_starters": [

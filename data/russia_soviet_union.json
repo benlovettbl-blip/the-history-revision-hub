@@ -1308,18 +1308,6 @@
           "explanation": "Nicholas rejected State Duma calls for a responsible parliament and stubbornly defended complete autocracy."
         }
       ],
-      "tasks": [
-        {
-          "id": "lesson_1_1_task_1",
-          "title": "Verso 5-Stage Chronological Spine",
-          "instruction": "Complete the 5-stage causal table using paragraphs from Blocks 1–5."
-        },
-        {
-          "id": "lesson_1_1_task_2",
-          "title": "Recto Topic-Led Deep Thinking Task",
-          "instruction": "Answer all 5 Cornell Stage Questions and complete the Paper 3 written practice on Growth of Opposition to the Tsar in Early 1917."
-        }
-      ],
       "exam_practice": {
         "title": "Edexcel GCSE (9–1) Paper 3 Exam Practice",
         "tariff": "Section A (4 marks & 12 marks) + Section B Interpretations Suite",
@@ -2629,7 +2617,7 @@
           ],
           "answer": "Peter and Paul Fortress",
           "a": "Peter and Paul Fortress",
-          "explanation": "Rebels stormed police stations, arsenals, and the Peter and Paul Fortress."
+          "explanation": "Rebels stormed police stations, arsenals, and the Peter and Paul Fortress, distributing roughly 40,000 rifles to Petrograd factory workers."
         },
         {
           "stage": 4,
@@ -2758,18 +2746,6 @@
           "answer": "Rebel railwaymen trapped his train and senior generals warned the army could not fight",
           "a": "Rebel railwaymen trapped his train and senior generals warned the army could not fight",
           "explanation": "Cut off from his capital and told by every leading front-line commander that troops would no longer obey him, Nicholas gave up the crown."
-        }
-      ],
-      "tasks": [
-        {
-          "id": "lesson_1_2_task_1",
-          "title": "Verso 5-Stage Chronological Spine",
-          "instruction": "Complete the 5-stage causal table using paragraphs from Blocks 1–5."
-        },
-        {
-          "id": "lesson_1_2_task_2",
-          "title": "Recto Topic-Led Deep Thinking Task",
-          "instruction": "Answer all 5 Cornell Stage Questions and complete the Paper 3 written practice on The February Revolution, 1917."
         }
       ],
       "exam_practice": {
@@ -4161,18 +4137,6 @@
           "explanation": "Conservative officers felt betrayed while workers saw Kerensky as weak and double-dealing."
         }
       ],
-      "tasks": [
-        {
-          "id": "lesson_1_3_task_1",
-          "title": "Verso 5-Stage Chronological Spine",
-          "instruction": "Complete the 5-stage causal table using paragraphs from Blocks 1–5."
-        },
-        {
-          "id": "lesson_1_3_task_2",
-          "title": "Recto Topic-Led Deep Thinking Task",
-          "instruction": "Answer all 5 Cornell Stage Questions and complete the Paper 3 written practice on The Provisional Government, Dual Control & Kornilov."
-        }
-      ],
       "exam_practice": {
         "title": "Edexcel GCSE (9–1) Paper 3 Exam Practice",
         "tariff": "Section A (4 marks & 12 marks) + Section B Interpretations Suite",
@@ -5561,18 +5525,6 @@
           "answer": "Backing the unpopular war cost them Soviet majorities before walking out handed Lenin power",
           "a": "Backing the unpopular war cost them Soviet majorities before walking out handed Lenin power",
           "explanation": "Pro-war moderates bled support to Bolshevik slogans, and walking out of the Second Soviet Congress in protest left Lenin unchallenged."
-        }
-      ],
-      "tasks": [
-        {
-          "id": "lesson_1_4_task_1",
-          "title": "Verso 5-Stage Chronological Spine",
-          "instruction": "Complete the 5-stage causal table using paragraphs from Blocks 1–5."
-        },
-        {
-          "id": "lesson_1_4_task_2",
-          "title": "Recto Topic-Led Deep Thinking Task",
-          "instruction": "Answer all 5 Cornell Stage Questions and complete the Paper 3 written practice on Lenin’s Return & the Bolshevik Seizure of Power."
         }
       ],
       "exam_practice": {
@@ -7389,18 +7341,6 @@
           "explanation": "Though saving Lenin short-term, the treaty helped unite patriotic White armies and Allied troops against him."
         }
       ],
-      "tasks": [
-        {
-          "id": "lesson_2_1_task_1",
-          "title": "Verso 5-Stage Chronological Spine",
-          "instruction": "Complete the 5-stage causal table using paragraphs from Blocks 1–5."
-        },
-        {
-          "id": "lesson_2_1_task_2",
-          "title": "Recto Topic-Led Deep Thinking Task",
-          "instruction": "Answer all 5 Cornell Stage Questions and complete the Paper 3 written practice on Early Bolshevik Rule & Brest-Litovsk."
-        }
-      ],
       "exam_practice": {
         "title": "Edexcel GCSE (9–1) Paper 3 Exam Practice",
         "tariff": "Section A (4 marks & 12 marks) + Section B Interpretations Suite",
@@ -7769,7 +7709,7 @@
                   "stroke": "#94a3b8"
                 },
                 {
-                  "label": "2 • Patrioti…",
+                  "label": "2 • Patriots",
                   "sub1": "Recruiting",
                   "sub2": "Whites",
                   "fill": "#ffffff",
@@ -8849,18 +8789,6 @@
           "explanation": "The Civil War hardened the Bolsheviks into a military dictatorship ruling by force and decree."
         }
       ],
-      "tasks": [
-        {
-          "id": "lesson_2_2_task_1",
-          "title": "Verso 5-Stage Chronological Spine",
-          "instruction": "Complete the 5-stage causal table using paragraphs from Blocks 1–5."
-        },
-        {
-          "id": "lesson_2_2_task_2",
-          "title": "Recto Topic-Led Deep Thinking Task",
-          "instruction": "Answer all 5 Cornell Stage Questions and complete the Paper 3 written practice on The Civil War & Bolshevik Victory."
-        }
-      ],
       "exam_practice": {
         "title": "Edexcel GCSE (9–1) Paper 3 Exam Practice",
         "tariff": "Section A (4 marks & 12 marks) + Section B Interpretations Suite",
@@ -9263,7 +9191,7 @@
                   "stroke": "#94a3b8"
                 },
                 {
-                  "label": "3 • Militari…",
+                  "label": "3 • Military",
                   "sub1": "Rule",
                   "sub2": "Command",
                   "fill": "#eff6ff",
@@ -10350,18 +10278,6 @@
           "explanation": "Centralisation left all defence, economic and police levers inside Moscow’s party centre."
         }
       ],
-      "tasks": [
-        {
-          "id": "lesson_2_3_task_1",
-          "title": "Verso 5-Stage Chronological Spine",
-          "instruction": "Complete the 5-stage causal table using paragraphs from Blocks 1–5."
-        },
-        {
-          "id": "lesson_2_3_task_2",
-          "title": "Recto Topic-Led Deep Thinking Task",
-          "instruction": "Answer all 5 Cornell Stage Questions and complete the Paper 3 written practice on Red Terror, War Communism & Kronstadt."
-        }
-      ],
       "exam_practice": {
         "title": "Edexcel GCSE (9–1) Paper 3 Exam Practice",
         "tariff": "Section A (4 marks & 12 marks) + Section B Interpretations Suite",
@@ -10672,7 +10588,7 @@
                   "stroke": "#94a3b8"
                 },
                 {
-                  "label": "3 • Militari…",
+                  "label": "3 • Military",
                   "sub1": "Strikes",
                   "sub2": "Outlawed",
                   "fill": "#eff6ff",
@@ -11820,18 +11736,6 @@
           "explanation": "From 1922 Moscow created Glavlit to censor manuscripts and deported critical intellectuals abroad."
         }
       ],
-      "tasks": [
-        {
-          "id": "lesson_2_4_task_1",
-          "title": "Verso 5-Stage Chronological Spine",
-          "instruction": "Complete the 5-stage causal table using paragraphs from Blocks 1–5."
-        },
-        {
-          "id": "lesson_2_4_task_2",
-          "title": "Recto Topic-Led Deep Thinking Task",
-          "instruction": "Answer all 5 Cornell Stage Questions and complete the Paper 3 written practice on The NEP & Bolshevik Social Change."
-        }
-      ],
       "exam_practice": {
         "title": "Edexcel GCSE (9–1) Paper 3 Exam Practice",
         "tariff": "Section A (4 marks & 12 marks) + Section B Interpretations Suite",
@@ -12540,7 +12444,7 @@
                   "stroke": "#94a3b8"
                 },
                 {
-                  "label": "3 • The Scis…",
+                  "label": "3 • Scissors",
                   "sub1": "Widening Price",
                   "sub2": "Gap",
                   "fill": "#eff6ff",
@@ -12588,7 +12492,7 @@
                   "stroke": "#94a3b8"
                 },
                 {
-                  "label": "2 • Progress…",
+                  "label": "2 • Progressive",
                   "sub1": "No Exams",
                   "sub2": "Canes (1920s)",
                   "fill": "#ffffff",
@@ -13681,18 +13585,6 @@
           "answer": "Sumptuous nationwide fiftieth birthday celebrations hailing him as Lenin’s true heir",
           "a": "Sumptuous nationwide fiftieth birthday celebrations hailing him as Lenin’s true heir",
           "explanation": "By December 1929 Stalin stood unopposed atop the Soviet Party and state."
-        }
-      ],
-      "tasks": [
-        {
-          "id": "lesson_3_1_task_1",
-          "title": "Verso 5-Stage Chronological Spine",
-          "instruction": "Complete the 5-stage causal table using paragraphs from Blocks 1–5."
-        },
-        {
-          "id": "lesson_3_1_task_2",
-          "title": "Recto Topic-Led Deep Thinking Task",
-          "instruction": "Answer all 5 Cornell Stage Questions and complete the Paper 3 written practice on The Struggle for Power & Stalin’s Rise."
         }
       ],
       "exam_practice": {
@@ -15123,18 +15015,6 @@
           "answer": "700,000 shot, wrecked army command and silent conformity",
           "a": "700,000 shot, wrecked army command and silent conformity",
           "explanation": "Terror killed 700,000 in 1937–38, wrecked army command, and imposed silent conformity everywhere."
-        }
-      ],
-      "tasks": [
-        {
-          "id": "lesson_3_2_task_1",
-          "title": "Verso 5-Stage Chronological Spine",
-          "instruction": "Complete the 5-stage causal table using paragraphs from Blocks 1–5."
-        },
-        {
-          "id": "lesson_3_2_task_2",
-          "title": "Recto Topic-Led Deep Thinking Task",
-          "instruction": "Answer all 5 Cornell Stage Questions and complete the Paper 3 written practice on Purges, Show Trials & the NKVD Police State."
         }
       ],
       "exam_practice": {
@@ -16596,18 +16476,6 @@
           "explanation": "Sincere pride among newly promoted young workers reinforced official state propaganda."
         }
       ],
-      "tasks": [
-        {
-          "id": "lesson_3_3_task_1",
-          "title": "Verso 5-Stage Chronological Spine",
-          "instruction": "Complete the 5-stage causal table using paragraphs from Blocks 1–5."
-        },
-        {
-          "id": "lesson_3_3_task_2",
-          "title": "Recto Topic-Led Deep Thinking Task",
-          "instruction": "Answer all 5 Cornell Stage Questions and complete the Paper 3 written practice on Propaganda, Official Culture & the 1936 Constitution."
-        }
-      ],
       "exam_practice": {
         "title": "Edexcel GCSE (9–1) Paper 3 Exam Practice",
         "tariff": "Section A (4 marks & 12 marks) + Section B Interpretations Suite",
@@ -16975,21 +16843,21 @@
                 {
                   "label": "1 • Lenin’s",
                   "sub1": "Standing",
-                  "sub2": "Lenin’s",
+                  "sub2": "Natural Heir",
                   "fill": "#ffffff",
                   "stroke": "#94a3b8"
                 },
                 {
-                  "label": "2 • Omnipres…",
+                  "label": "2 • Omnipresent",
                   "sub1": "Portraits",
                   "sub2": "Cities & Peaks",
                   "fill": "#ffffff",
                   "stroke": "#94a3b8"
                 },
                 {
-                  "label": "3 • Benevole…",
+                  "label": "3 • Benevolent",
                   "sub1": "Hugs, Roses",
-                  "sub2": "“Thank You",
+                  "sub2": "Gratitude Slogans",
                   "fill": "#eff6ff",
                   "stroke": "#1d4ed8"
                 }
@@ -18062,18 +17930,6 @@
           "explanation": "Moscow offered loyal workers rapid upward mobility via literacy, technical colleges and vacated purged posts."
         }
       ],
-      "tasks": [
-        {
-          "id": "lesson_3_4_task_1",
-          "title": "Verso 5-Stage Chronological Spine",
-          "instruction": "Complete the 5-stage causal table using paragraphs from Blocks 1–5."
-        },
-        {
-          "id": "lesson_3_4_task_2",
-          "title": "Recto Topic-Led Deep Thinking Task",
-          "instruction": "Answer all 5 Cornell Stage Questions and complete the Paper 3 written practice on Education, Youth & Rewriting the Past."
-        }
-      ],
       "exam_practice": {
         "title": "Edexcel GCSE (9–1) Paper 3 Exam Practice",
         "tariff": "Section A (4 marks & 12 marks) + Section B Interpretations Suite",
@@ -18778,7 +18634,7 @@
               "kicker": "1934 – 1938 • REWRITING SOVIET HISTORY",
               "steps": [
                 {
-                  "label": "1 • Airbrush…",
+                  "label": "1 • Airbrushing",
                   "sub1": "Vanishing",
                   "sub2": "Leaders",
                   "fill": "#ffffff",
@@ -19914,18 +19770,6 @@
           "explanation": "Although yields lagged, state grain seizures doubled and crushed village independence."
         }
       ],
-      "tasks": [
-        {
-          "id": "lesson_4_1_task_1",
-          "title": "Verso 5-Stage Chronological Spine",
-          "instruction": "Complete the 5-stage causal table using paragraphs from Blocks 1–5."
-        },
-        {
-          "id": "lesson_4_1_task_2",
-          "title": "Recto Topic-Led Deep Thinking Task",
-          "instruction": "Answer all 5 Cornell Stage Questions and complete the Paper 3 written practice on Collectivisation, Kulaks & the Famine in Ukraine."
-        }
-      ],
       "exam_practice": {
         "title": "Edexcel GCSE (9–1) Paper 3 Exam Practice",
         "tariff": "Section A (4 marks & 12 marks) + Section B Interpretations Suite",
@@ -20218,14 +20062,14 @@
               "kicker": "1929 – 1932 • NATURE",
               "steps": [
                 {
-                  "label": "1 • 25,000er…",
+                  "label": "1 • 25,000ers",
                   "sub1": "Coerced",
                   "sub2": "Signatures",
                   "fill": "#ffffff",
                   "stroke": "#94a3b8"
                 },
                 {
-                  "label": "2 • Compulso…",
+                  "label": "2 • Compulsory",
                   "sub1": "Moscow Ate",
                   "sub2": "First",
                   "fill": "#ffffff",
@@ -20274,22 +20118,22 @@
               "steps": [
                 {
                   "label": "Cattle",
-                  "sub1": "70 Million →",
-                  "sub2": "38 Million",
+                  "sub1": "Fell nearly half",
+                  "sub2": "1929–33 slaughter",
                   "fill": "#ffffff",
                   "stroke": "#94a3b8"
                 },
                 {
-                  "label": "Horses (Farm",
-                  "sub1": "34 Million →",
-                  "sub2": "16 Million",
+                  "label": "Horses",
+                  "sub1": "Halved to 16m",
+                  "sub2": "1929–33 losses",
                   "fill": "#ffffff",
                   "stroke": "#94a3b8"
                 },
                 {
                   "label": "Sheep & Goats",
-                  "sub1": "147 Million →",
-                  "sub2": "50 Million",
+                  "sub1": "Dropped two-thirds",
+                  "sub2": "Peasant resistance",
                   "fill": "#eff6ff",
                   "stroke": "#1d4ed8"
                 }
@@ -21349,18 +21193,6 @@
           "answer": "Gosplan raised daily targets up to thirty per cent",
           "a": "Gosplan raised daily targets up to thirty per cent",
           "explanation": "Gosplan raised baseline daily targets up to thirty per cent without extra pay."
-        }
-      ],
-      "tasks": [
-        {
-          "id": "lesson_4_2_task_1",
-          "title": "Verso 5-Stage Chronological Spine",
-          "instruction": "Complete the 5-stage causal table using paragraphs from Blocks 1–5."
-        },
-        {
-          "id": "lesson_4_2_task_2",
-          "title": "Recto Topic-Led Deep Thinking Task",
-          "instruction": "Answer all 5 Cornell Stage Questions and complete the Paper 3 written practice on Industrialisation, Five-Year Plans & Stakhanovites."
         }
       ],
       "exam_practice": {
@@ -22828,18 +22660,6 @@
           "answer": "Public welfare gains balanced cramped flat shortages",
           "a": "Public welfare gains balanced cramped flat shortages",
           "explanation": "Genuine public welfare gains coexisted with cramped flat shortages and harsh workplace discipline."
-        }
-      ],
-      "tasks": [
-        {
-          "id": "lesson_4_3_task_1",
-          "title": "Verso 5-Stage Chronological Spine",
-          "instruction": "Complete the 5-stage causal table using paragraphs from Blocks 1–5."
-        },
-        {
-          "id": "lesson_4_3_task_2",
-          "title": "Recto Topic-Led Deep Thinking Task",
-          "instruction": "Answer all 5 Cornell Stage Questions and complete the Paper 3 written practice on Living & Working Conditions: Towns vs Countryside."
         }
       ],
       "exam_practice": {
@@ -24328,18 +24148,6 @@
           "explanation": "NKVD National Operations shot over 110,000 ethnic Poles simply by heritage."
         }
       ],
-      "tasks": [
-        {
-          "id": "lesson_4_4_task_1",
-          "title": "Verso 5-Stage Chronological Spine",
-          "instruction": "Complete the 5-stage causal table using paragraphs from Blocks 1–5."
-        },
-        {
-          "id": "lesson_4_4_task_2",
-          "title": "Recto Topic-Led Deep Thinking Task",
-          "instruction": "Answer all 5 Cornell Stage Questions and complete the Paper 3 written practice on Women, Family Life & Ethnic Persecution."
-        }
-      ],
       "exam_practice": {
         "title": "Edexcel GCSE (9–1) Paper 3 Exam Practice",
         "tariff": "Section A (4 marks & 12 marks) + Section B Interpretations Suite",
@@ -25119,7 +24927,7 @@
                   "stroke": "#94a3b8"
                 },
                 {
-                  "label": "2 • Religiou…",
+                  "label": "2 • Religious Ban",
                   "sub1": "Mosques",
                   "sub2": "Churches",
                   "fill": "#ffffff",

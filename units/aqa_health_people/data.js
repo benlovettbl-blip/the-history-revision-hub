@@ -1396,155 +1396,160 @@ const unitData = {
           "explanation": "Wealthy patients bought costly Galenic mixtures combining up to seventy spices and herbs."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "aqa_health_people_l1_q1",
-          "tariff": "8 marks",
-          "type": "aqa_utility_8",
-          "question_type": "AQA Paper 2A Q1: Source Utility (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/A)",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Era Workbook • Part 1 (p. 5)",
-          "provenance_pill": "★ High-Yield Forecast",
-          "question": "Q1. How useful is Source B to a historian studying medieval medical treatments? Explain your answer using Source B and your contextual knowledge. [8 marks]",
-          "source_stimuli": [
-            {
-              "label": "Source B",
-              "title": "The Phlebotomy \"Vein Man\" Woodcut (Johannes de Ketham, 1494)",
-              "provenance": "Woodcut medical diagram published in Johannes de Ketham’s Fasciculo de Medicina, Venice, 1494 (used widely across late medieval Europe).",
-              "type": "image",
-              "image": "/images/aqa_health_people/l01_s2_vein_man_ketham.jpg",
-              "caption": "Phlebotomy \"Vein Man\" woodcut from Johannes de Ketham’s Fasciculo de Medicina (1494), mapping safe veins for bloodletting (Public Domain).",
-              "quote": null
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2A (8145/2A/A) Exam Practice",
+        "tariff": "8 marks + 8 marks",
+        "paper_code": "8145/2A/A",
+        "questions": [
+          {
+            "id": "aqa_health_people_l1_q1",
+            "tariff": "8 marks",
+            "type": "aqa_utility_8",
+            "question_type": "AQA Paper 2A Q1: Source Utility (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/A)",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Era Workbook • Part 1 (p. 5)",
+            "provenance_pill": "★ High-Yield Forecast",
+            "question": "Q1. How useful is Source B to a historian studying medieval medical treatments? Explain your answer using Source B and your contextual knowledge. [8 marks]",
+            "source_stimuli": [
+              {
+                "label": "Source B",
+                "title": "The Phlebotomy \"Vein Man\" Woodcut (Johannes de Ketham, 1494)",
+                "provenance": "Woodcut medical diagram published in Johannes de Ketham’s Fasciculo de Medicina, Venice, 1494 (used widely across late medieval Europe).",
+                "type": "image",
+                "image": "/images/aqa_health_people/l01_s2_vein_man_ketham.jpg",
+                "caption": "Phlebotomy \"Vein Man\" woodcut from Johannes de Ketham’s Fasciculo de Medicina (1494), mapping safe veins for bloodletting (Public Domain).",
+                "quote": null
+              }
+            ],
+            "prompt": "Evaluate Content + Own Contextual Knowledge + Provenance (purpose/audience at the exact date of the source) + overall verdict.",
+            "examiner_tip": "AQA Paper 2A Q1 (8m) Top Band (~230–275w): Anchor strictly at the source’s exact date, explain satirical motive (never take cartoons like Gillray 1802 or Beveridge 1942 literally or merely describe them), and weave in own knowledge!",
+            "model": "<p>Source B is very useful for showing how systematically medieval physicians organised <strong>bloodletting</strong>. The diagram maps exact veins across the head, arms, torso, and legs alongside Italian instructions explaining which sickness each vein treated. Contextual knowledge confirms doctors followed Hippocrates’s <strong>Four Humours</strong> and Galen’s <strong>Theory of Opposites</strong>, draining excess blood with lancets, leeches, or heated cups to cure fevers after checking Zodiac Man astrology charts.</p><p>Published in Johannes de Ketham’s <em>Fasciculo de Medicina</em> in 1494, its purpose was to guide university-trained doctors and barber-surgeons across Europe, proving Galenic treatments endured right to the end of the Middle Ages. At its 1494 date, however, this elite textbook omits purging, supernatural pilgrimages, and wise-woman herbal remedies. Overall, Source B gives strong visual proof of formal humoral treatment.</p>",
+            "scaffolding": {
+              "acronym": "Content + Own Knowledge + Provenance (at Date) + Verdict • 10 mins",
+              "button_label": "Starters & Connectives",
+              "sentence_starters": [
+                "This source is highly useful for studying... because its content reveals...",
+                "From my contextual knowledge of this period, this accurately reflects...",
+                "Evaluating its provenance at its exact date, the author’s purpose was..."
+              ],
+              "connectives_label": "Analytical Connectives",
+              "connectives_bank": [
+                "Specifically",
+                "From contextual knowledge",
+                "Regarding provenance",
+                "However, at its date",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Four Humours",
+                "Theory of Opposites",
+                "Miasma",
+                "Astrology",
+                "Bloodletting",
+                "Purging",
+                "Urine chart",
+                "Supernatural"
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Description",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Basic Surface Detail)",
+                "text": "<p>Source B is useful because it shows a standing medieval man with straight lines pointing to veins on his head, arms, torso, and legs. This shows that doctors cut patients’ veins in many places to let blood out when treating medieval illnesses.</p>",
+                "verdict": "Level 1 (2/8) — Describes basic details on the surface without linking provenance or detailed contextual knowledge."
+              },
+              "tier_5m": {
+                "title": "5/8 Developed Utility",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Developed Content & Context)",
+                "text": "<p>Source B is useful because the \"Vein Man\" diagram shows exact points on the head, arms, and legs where medieval doctors bled patients rather than cutting randomly. Contextual knowledge confirms physicians followed the Four Humours and Galen’s Theory of Opposites, believing draining excess blood with lancets, leeches, or heated cups cured fevers alongside Zodiac Man astrology tables.</p><p>Printed in Johannes de Ketham’s 1494 medical book, it proves bloodletting remained standard training across Europe, though it misses herbal cures used by poorer villagers.</p>",
+                "verdict": "Level 3 (5/8) — Evaluates content with accurate own knowledge and touches provenance, needing sharper date-anchored judgement."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (AQA 8/8 Benchmark)",
+                "badge": "Printed Workbook WAGOLL",
+                "text": "<p>Source B is very useful for showing how systematically medieval physicians organised <strong>bloodletting</strong>. The diagram maps exact veins across the head, arms, torso, and legs alongside Italian instructions explaining which sickness each vein treated. Contextual knowledge confirms doctors followed Hippocrates’s <strong>Four Humours</strong> and Galen’s <strong>Theory of Opposites</strong>, draining excess blood with lancets, leeches, or heated cups to cure fevers after checking Zodiac Man astrology charts.</p><p>Published in Johannes de Ketham’s <em>Fasciculo de Medicina</em> in 1494, its purpose was to guide university-trained doctors and barber-surgeons across Europe, proving Galenic treatments endured right to the end of the Middle Ages. At its 1494 date, however, this elite textbook omits purging, supernatural pilgrimages, and wise-woman herbal remedies. Overall, Source B gives strong visual proof of formal humoral treatment.</p>",
+                "verdict": "Level 4 (8/8) — Complex, date-anchored evaluation combining specific source content, rich own knowledge, nuanced provenance, and a sustained verdict."
+              }
             }
-          ],
-          "prompt": "Evaluate Content + Own Contextual Knowledge + Provenance (purpose/audience at the exact date of the source) + overall verdict.",
-          "examiner_tip": "AQA Paper 2A Q1 (8m) Top Band (~230–275w): Anchor strictly at the source’s exact date, explain satirical motive (never take cartoons like Gillray 1802 or Beveridge 1942 literally or merely describe them), and weave in own knowledge!",
-          "model": "<p>Source B is very useful for showing how systematically medieval physicians organised <strong>bloodletting</strong>. The diagram maps exact veins across the head, arms, torso, and legs alongside Italian instructions explaining which sickness each vein treated. Contextual knowledge confirms doctors followed Hippocrates’s <strong>Four Humours</strong> and Galen’s <strong>Theory of Opposites</strong>, draining excess blood with lancets, leeches, or heated cups to cure fevers after checking Zodiac Man astrology charts.</p><p>Published in Johannes de Ketham’s <em>Fasciculo de Medicina</em> in 1494, its purpose was to guide university-trained doctors and barber-surgeons across Europe, proving Galenic treatments endured right to the end of the Middle Ages. At its 1494 date, however, this elite textbook omits purging, supernatural pilgrimages, and wise-woman herbal remedies. Overall, Source B gives strong visual proof of formal humoral treatment.</p>",
-          "scaffolding": {
-            "acronym": "Content + Own Knowledge + Provenance (at Date) + Verdict • 10 mins",
-            "button_label": "Starters & Connectives",
-            "sentence_starters": [
-              "This source is highly useful for studying... because its content reveals...",
-              "From my contextual knowledge of this period, this accurately reflects...",
-              "Evaluating its provenance at its exact date, the author’s purpose was..."
-            ],
-            "connectives_label": "Analytical Connectives",
-            "connectives_bank": [
-              "Specifically",
-              "From contextual knowledge",
-              "Regarding provenance",
-              "However, at its date",
-              "Overall"
-            ],
-            "vocab_bank": [
-              "Four Humours",
-              "Theory of Opposites",
-              "Miasma",
-              "Astrology",
-              "Bloodletting",
-              "Purging",
-              "Urine chart",
-              "Supernatural"
-            ]
           },
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Simple Description",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Basic Surface Detail)",
-              "text": "<p>Source B is useful because it shows a standing medieval man with straight lines pointing to veins on his head, arms, torso, and legs. This shows that doctors cut patients’ veins in many places to let blood out when treating medieval illnesses.</p>",
-              "verdict": "Level 1 (2/8) — Describes basic details on the surface without linking provenance or detailed contextual knowledge."
+          {
+            "id": "aqa_health_people_l1_q2",
+            "tariff": "8 marks",
+            "type": "aqa_significance_8",
+            "question_type": "AQA Paper 2A Q2: Significance Over Time (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/A)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "provenance_pill": "★ High-Yield Forecast",
+            "question": "Q2. Explain the significance of Hippocratic and Galenic methods and treatments in the development of medicine in Britain. [8 marks]",
+            "prompt": "Explain at least TWO aspects of significance: short-term impact at the time AND long-term impact across later centuries.",
+            "examiner_tip": "AQA Paper 2A Q2 (8m) Top Band (~240–280w): Significance is NOT biography—analyse both immediate short-term limits and long-term impact across later centuries!",
+            "model": "<p>In the short term, Hippocratic and Galenic methods were hugely significant because they shifted educated British medicine away from pure superstition towards natural logic. Hippocrates established clinical observation and the <strong>Four Humours</strong>, while Galen added the <strong>Theory of Opposites</strong>, giving Oxford and Cambridge doctors a consistent system for urine-chart diagnosis, bloodletting, and purging. Yet Christian Church endorsement—because Galen praised one Creator—turned his animal-dissection mistakes into sacred truth, restricting human dissection and slowing discovery across c1000–c1500.</p><p>Over the longer term, overturning Galen’s dominance became the starting point of the Renaissance revolution. Andreas Vesalius (1543) disproved Galenic anatomy and William Harvey (1628) disproved Galen’s blood theory. Meanwhile, Hippocrates’s principle of careful bedside observation directly inspired Thomas Sydenham in the 1600s and still shapes modern clinical diagnosis, giving their work lasting significance.</p>",
+            "scaffolding": {
+              "acronym": "Short-Term Impact (At Time) + Long-Term Legacy (Later Centuries) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "sentence_starters": [
+                "In the short term, this breakthrough was significant because...",
+                "However, its immediate impact remained limited because...",
+                "Over the longer term, its significance grew dramatically as..."
+              ],
+              "connectives_label": "Significance Connectives",
+              "connectives_bank": [
+                "In the short term",
+                "Over later centuries",
+                "This unlocked",
+                "Consequently",
+                "Long-term legacy"
+              ],
+              "vocab_bank": [
+                "Four Humours",
+                "Theory of Opposites",
+                "Miasma",
+                "Astrology",
+                "Bloodletting",
+                "Purging",
+                "Urine chart",
+                "Supernatural"
+              ]
             },
-            "tier_5m": {
-              "title": "5/8 Developed Utility",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Developed Content & Context)",
-              "text": "<p>Source B is useful because the \"Vein Man\" diagram shows exact points on the head, arms, and legs where medieval doctors bled patients rather than cutting randomly. Contextual knowledge confirms physicians followed the Four Humours and Galen’s Theory of Opposites, believing draining excess blood with lancets, leeches, or heated cups cured fevers alongside Zodiac Man astrology tables.</p><p>Printed in Johannes de Ketham’s 1494 medical book, it proves bloodletting remained standard training across Europe, though it misses herbal cures used by poorer villagers.</p>",
-              "verdict": "Level 3 (5/8) — Evaluates content with accurate own knowledge and touches provenance, needing sharper date-anchored judgement."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 Exam ★",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (AQA 8/8 Benchmark)",
-              "badge": "Printed Workbook WAGOLL",
-              "text": "<p>Source B is very useful for showing how systematically medieval physicians organised <strong>bloodletting</strong>. The diagram maps exact veins across the head, arms, torso, and legs alongside Italian instructions explaining which sickness each vein treated. Contextual knowledge confirms doctors followed Hippocrates’s <strong>Four Humours</strong> and Galen’s <strong>Theory of Opposites</strong>, draining excess blood with lancets, leeches, or heated cups to cure fevers after checking Zodiac Man astrology charts.</p><p>Published in Johannes de Ketham’s <em>Fasciculo de Medicina</em> in 1494, its purpose was to guide university-trained doctors and barber-surgeons across Europe, proving Galenic treatments endured right to the end of the Middle Ages. At its 1494 date, however, this elite textbook omits purging, supernatural pilgrimages, and wise-woman herbal remedies. Overall, Source B gives strong visual proof of formal humoral treatment.</p>",
-              "verdict": "Level 4 (8/8) — Complex, date-anchored evaluation combining specific source content, rich own knowledge, nuanced provenance, and a sustained verdict."
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic Narrative",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Assertion)",
+                "text": "<p>Hippocrates invented the Four Humours and bedside observation, and Galen invented the Theory of Opposites. Medieval doctors read their Latin books at Oxford and Cambridge for hundreds of years and treated sick patients with bloodletting and purging, so their ideas lasted a very long time.</p>",
+                "verdict": "Level 1 (2/8) — Lists basic facts without analysing short-term vs long-term significance."
+              },
+              "tier_5m": {
+                "title": "5/8 Developed Significance",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Developed Explanation)",
+                "text": "<p>In the short term, Hippocratic and Galenic methods were significant because they moved educated doctors away from purely supernatural explanations towards natural theories like the Four Humours and Theory of Opposites. Christian Church support meant monks copied Galen’s books and universities taught them for seven years, using urine charts and bloodletting.</p><p>In the long term, however, Galen’s unchecked authority held back anatomical progress because doctors trusted his animal dissections over human bodies until Renaissance pioneers like Andreas Vesalius (1543) and William Harvey (1628) finally challenged him.</p>",
+                "verdict": "Level 3 (5/8) — Explains both short-term and long-term impact accurately, needing deeper connection across centuries."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (AQA 8/8 Benchmark)",
+                "badge": "Printed Workbook WAGOLL",
+                "text": "<p>In the short term, Hippocratic and Galenic methods were hugely significant because they shifted educated British medicine away from pure superstition towards natural logic. Hippocrates established clinical observation and the <strong>Four Humours</strong>, while Galen added the <strong>Theory of Opposites</strong>, giving Oxford and Cambridge doctors a consistent system for urine-chart diagnosis, bloodletting, and purging. Yet Christian Church endorsement—because Galen praised one Creator—turned his animal-dissection mistakes into sacred truth, restricting human dissection and slowing discovery across c1000–c1500.</p><p>Over the longer term, overturning Galen’s dominance became the starting point of the Renaissance revolution. Andreas Vesalius (1543) disproved Galenic anatomy and William Harvey (1628) disproved Galen’s blood theory. Meanwhile, Hippocrates’s principle of careful bedside observation directly inspired Thomas Sydenham in the 1600s and still shapes modern clinical diagnosis, giving their work lasting significance.</p>",
+                "verdict": "Level 4 (8/8) — Complex analysis tracing both immediate impact/limits and long-term legacy across later medical eras."
+              }
             }
           }
-        },
-        {
-          "id": "aqa_health_people_l1_q2",
-          "tariff": "8 marks",
-          "type": "aqa_significance_8",
-          "question_type": "AQA Paper 2A Q2: Significance Over Time (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/A)",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "provenance_pill": "★ High-Yield Forecast",
-          "question": "Q2. Explain the significance of Hippocratic and Galenic methods and treatments in the development of medicine in Britain. [8 marks]",
-          "prompt": "Explain at least TWO aspects of significance: short-term impact at the time AND long-term impact across later centuries.",
-          "examiner_tip": "AQA Paper 2A Q2 (8m) Top Band (~240–280w): Significance is NOT biography—analyse both immediate short-term limits and long-term impact across later centuries!",
-          "model": "<p>In the short term, Hippocratic and Galenic methods were hugely significant because they shifted educated British medicine away from pure superstition towards natural logic. Hippocrates established clinical observation and the <strong>Four Humours</strong>, while Galen added the <strong>Theory of Opposites</strong>, giving Oxford and Cambridge doctors a consistent system for urine-chart diagnosis, bloodletting, and purging. Yet Christian Church endorsement—because Galen praised one Creator—turned his animal-dissection mistakes into sacred truth, restricting human dissection and slowing discovery across c1000–c1500.</p><p>Over the longer term, overturning Galen’s dominance became the starting point of the Renaissance revolution. Andreas Vesalius (1543) disproved Galenic anatomy and William Harvey (1628) disproved Galen’s blood theory. Meanwhile, Hippocrates’s principle of careful bedside observation directly inspired Thomas Sydenham in the 1600s and still shapes modern clinical diagnosis, giving their work lasting significance.</p>",
-          "scaffolding": {
-            "acronym": "Short-Term Impact (At Time) + Long-Term Legacy (Later Centuries) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "sentence_starters": [
-              "In the short term, this breakthrough was significant because...",
-              "However, its immediate impact remained limited because...",
-              "Over the longer term, its significance grew dramatically as..."
-            ],
-            "connectives_label": "Significance Connectives",
-            "connectives_bank": [
-              "In the short term",
-              "Over later centuries",
-              "This unlocked",
-              "Consequently",
-              "Long-term legacy"
-            ],
-            "vocab_bank": [
-              "Four Humours",
-              "Theory of Opposites",
-              "Miasma",
-              "Astrology",
-              "Bloodletting",
-              "Purging",
-              "Urine chart",
-              "Supernatural"
-            ]
-          },
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic Narrative",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Simple Assertion)",
-              "text": "<p>Hippocrates invented the Four Humours and bedside observation, and Galen invented the Theory of Opposites. Medieval doctors read their Latin books at Oxford and Cambridge for hundreds of years and treated sick patients with bloodletting and purging, so their ideas lasted a very long time.</p>",
-              "verdict": "Level 1 (2/8) — Lists basic facts without analysing short-term vs long-term significance."
-            },
-            "tier_5m": {
-              "title": "5/8 Developed Significance",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Developed Explanation)",
-              "text": "<p>In the short term, Hippocratic and Galenic methods were significant because they moved educated doctors away from purely supernatural explanations towards natural theories like the Four Humours and Theory of Opposites. Christian Church support meant monks copied Galen’s books and universities taught them for seven years, using urine charts and bloodletting.</p><p>In the long term, however, Galen’s unchecked authority held back anatomical progress because doctors trusted his animal dissections over human bodies until Renaissance pioneers like Andreas Vesalius (1543) and William Harvey (1628) finally challenged him.</p>",
-              "verdict": "Level 3 (5/8) — Explains both short-term and long-term impact accurately, needing deeper connection across centuries."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 Exam ★",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (AQA 8/8 Benchmark)",
-              "badge": "Printed Workbook WAGOLL",
-              "text": "<p>In the short term, Hippocratic and Galenic methods were hugely significant because they shifted educated British medicine away from pure superstition towards natural logic. Hippocrates established clinical observation and the <strong>Four Humours</strong>, while Galen added the <strong>Theory of Opposites</strong>, giving Oxford and Cambridge doctors a consistent system for urine-chart diagnosis, bloodletting, and purging. Yet Christian Church endorsement—because Galen praised one Creator—turned his animal-dissection mistakes into sacred truth, restricting human dissection and slowing discovery across c1000–c1500.</p><p>Over the longer term, overturning Galen’s dominance became the starting point of the Renaissance revolution. Andreas Vesalius (1543) disproved Galenic anatomy and William Harvey (1628) disproved Galen’s blood theory. Meanwhile, Hippocrates’s principle of careful bedside observation directly inspired Thomas Sydenham in the 1600s and still shapes modern clinical diagnosis, giving their work lasting significance.</p>",
-              "verdict": "Level 4 (8/8) — Complex analysis tracing both immediate impact/limits and long-term legacy across later medical eras."
-            }
-          }
-        }
-      ],
+        ]
+      },
       "teacher_notes": {
         "primer": "In KT 1.1, pupils explain how supernatural beliefs, Hippocratic and Galenic ideas, the Four Humours, miasma, astrology, and university training shaped medieval British doctors and humoral treatments.",
         "curriculum_link": "1.1 Medieval medicine: Approaches including natural, supernatural, ideas of Hippocratic and Galenic methods and treatments; Medieval doctors: training, beliefs about cause of illness (Four Humours, miasma, astrology, God). (AQA Paper 2 Sec A 8145/2A/A: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
@@ -2771,155 +2776,160 @@ const unitData = {
           "explanation": "With fewer than a hundred university physicians in England, practical guild apothecaries and village women filled everyday need."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "aqa_health_people_l2_q1",
-          "tariff": "8 marks",
-          "type": "aqa_utility_8",
-          "question_type": "AQA Paper 2A Q1: Source Utility (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/A)",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "provenance_pill": "AQA 8145/2A/A Style",
-          "question": "Q1. How useful is Source A to a historian studying the importance of Islamic medicine in the Middle Ages? Explain your answer using Source A and your contextual knowledge. [8 marks]",
-          "source_stimuli": [
-            {
-              "label": "Source A",
-              "title": "Illuminated Miniature of Rhazes (Al-Razi) Examining a Patient (c. 1250)",
-              "provenance": "Illuminated manuscript of Gerard of Cremona’s Latin translation of Rhazes (Al-Razi), Recueil des traités de médecine, c. 1250.",
-              "type": "image",
-              "image": "/images/aqa_health_people/l02_s1_rhazes_al_razi.jpg",
-              "caption": "Illuminated initial from Gerard of Cremona’s Latin translation of Rhazes’s medical works (c. 1250), showing bedside pulse and urine inspection (Public Domain).",
-              "quote": null
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2A (8145/2A/A) Exam Practice",
+        "tariff": "8 marks + 8 marks",
+        "paper_code": "8145/2A/A",
+        "questions": [
+          {
+            "id": "aqa_health_people_l2_q1",
+            "tariff": "8 marks",
+            "type": "aqa_utility_8",
+            "question_type": "AQA Paper 2A Q1: Source Utility (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/A)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "provenance_pill": "AQA 8145/2A/A Style",
+            "question": "Q1. How useful is Source A to a historian studying the importance of Islamic medicine in the Middle Ages? Explain your answer using Source A and your contextual knowledge. [8 marks]",
+            "source_stimuli": [
+              {
+                "label": "Source A",
+                "title": "Illuminated Miniature of Rhazes (Al-Razi) Examining a Patient (c. 1250)",
+                "provenance": "Illuminated manuscript of Gerard of Cremona’s Latin translation of Rhazes (Al-Razi), Recueil des traités de médecine, c. 1250.",
+                "type": "image",
+                "image": "/images/aqa_health_people/l02_s1_rhazes_al_razi.jpg",
+                "caption": "Illuminated initial from Gerard of Cremona’s Latin translation of Rhazes’s medical works (c. 1250), showing bedside pulse and urine inspection (Public Domain).",
+                "quote": null
+              }
+            ],
+            "prompt": "Evaluate Content + Own Contextual Knowledge + Provenance (purpose/audience at the exact date of the source) + overall verdict.",
+            "examiner_tip": "AQA Paper 2A Q1 (8m) Top Band (~230–275w): Anchor strictly at the source’s exact date, explain satirical motive (never take cartoons like Gillray 1802 or Beveridge 1942 literally or merely describe them), and weave in own knowledge!",
+            "model": "<p>Source A is highly useful because it shows how deeply Islamic scholarship shaped medieval European medicine. Inside the illuminated initial, <strong>Rhazes</strong> personally takes a seated patient’s pulse while examining a glass urine flask. Contextual knowledge confirms Rhazes championed bedside observation over blind dogma: he wrote over 150 books, distinguished smallpox from measles, and dared question Galen, alongside Baghdad’s public <em>bimaristan</em> hospitals and Avicenna’s million-word <em>Canon of Medicine</em>.</p><p>Created around 1250 in Gerard of Cremona’s Latin translation, its purpose was to make Arabic texts accessible to European scholars. Dressing Rhazes in Western scholarly robes confirms Christian universities like Oxford genuinely respected Islamic authority, transmitted via Toledo and Salerno. At its date, this single scene omits Abulcasis’s 200 surgical tools and European resistance to questioning Galen, yet overall it provides strong proof of Islamic medical influence.</p>",
+            "scaffolding": {
+              "acronym": "Content + Own Knowledge + Provenance (at Date) + Verdict • 10 mins",
+              "button_label": "Starters & Connectives",
+              "sentence_starters": [
+                "This source is highly useful for studying... because its content reveals...",
+                "From my contextual knowledge of this period, this accurately reflects...",
+                "Evaluating its provenance at its exact date, the author’s purpose was..."
+              ],
+              "connectives_label": "Analytical Connectives",
+              "connectives_bank": [
+                "Specifically",
+                "From contextual knowledge",
+                "Regarding provenance",
+                "However, at its date",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Islamic medicine",
+                "Canon of Medicine",
+                "Barber-surgeons",
+                "Cauterisation",
+                "Wound Man",
+                "John of Arderne",
+                "Apothecaries",
+                "Wise women"
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Description",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Basic Surface Detail)",
+                "text": "<p>Source A is useful because it shows the famous Islamic doctor Rhazes checking a sick patient’s pulse in bed while holding up a clear glass urine bottle. This shows Islamic doctors carefully examined patients instead of just guessing what made them ill.</p>",
+                "verdict": "Level 1 (2/8) — Describes basic details on the surface without linking provenance or detailed contextual knowledge."
+              },
+              "tier_5m": {
+                "title": "5/8 Developed Utility",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Developed Content & Context)",
+                "text": "<p>Source A is useful because it shows Rhazes personally taking a bedridden patient’s pulse and inspecting a glass urine flask, proving Islamic medicine stressed careful clinical observation. Contextual knowledge shows Rhazes wrote over 150 books, separated smallpox from measles, and even questioned Galen, while Baghdad built clean <em>bimaristan</em> hospitals.</p><p>Painted around 1250 inside Gerard of Cremona’s Latin translation, it proves Western European scholars valued and studied Arabic medical texts, though one miniature cannot show Islamic surgery like Abulcasis’s tools or catgut stitches.</p>",
+                "verdict": "Level 3 (5/8) — Evaluates content with accurate own knowledge and touches provenance, needing sharper date-anchored judgement."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (AQA 8/8 Benchmark)",
+                "badge": "Printed Workbook WAGOLL",
+                "text": "<p>Source A is highly useful because it shows how deeply Islamic scholarship shaped medieval European medicine. Inside the illuminated initial, <strong>Rhazes</strong> personally takes a seated patient’s pulse while examining a glass urine flask. Contextual knowledge confirms Rhazes championed bedside observation over blind dogma: he wrote over 150 books, distinguished smallpox from measles, and dared question Galen, alongside Baghdad’s public <em>bimaristan</em> hospitals and Avicenna’s million-word <em>Canon of Medicine</em>.</p><p>Created around 1250 in Gerard of Cremona’s Latin translation, its purpose was to make Arabic texts accessible to European scholars. Dressing Rhazes in Western scholarly robes confirms Christian universities like Oxford genuinely respected Islamic authority, transmitted via Toledo and Salerno. At its date, this single scene omits Abulcasis’s 200 surgical tools and European resistance to questioning Galen, yet overall it provides strong proof of Islamic medical influence.</p>",
+                "verdict": "Level 4 (8/8) — Complex, date-anchored evaluation combining specific source content, rich own knowledge, nuanced provenance, and a sustained verdict."
+              }
             }
-          ],
-          "prompt": "Evaluate Content + Own Contextual Knowledge + Provenance (purpose/audience at the exact date of the source) + overall verdict.",
-          "examiner_tip": "AQA Paper 2A Q1 (8m) Top Band (~230–275w): Anchor strictly at the source’s exact date, explain satirical motive (never take cartoons like Gillray 1802 or Beveridge 1942 literally or merely describe them), and weave in own knowledge!",
-          "model": "<p>Source A is highly useful because it shows how deeply Islamic scholarship shaped medieval European medicine. Inside the illuminated initial, <strong>Rhazes</strong> personally takes a seated patient’s pulse while examining a glass urine flask. Contextual knowledge confirms Rhazes championed bedside observation over blind dogma: he wrote over 150 books, distinguished smallpox from measles, and dared question Galen, alongside Baghdad’s public <em>bimaristan</em> hospitals and Avicenna’s million-word <em>Canon of Medicine</em>.</p><p>Created around 1250 in Gerard of Cremona’s Latin translation, its purpose was to make Arabic texts accessible to European scholars. Dressing Rhazes in Western scholarly robes confirms Christian universities like Oxford genuinely respected Islamic authority, transmitted via Toledo and Salerno. At its date, this single scene omits Abulcasis’s 200 surgical tools and European resistance to questioning Galen, yet overall it provides strong proof of Islamic medical influence.</p>",
-          "scaffolding": {
-            "acronym": "Content + Own Knowledge + Provenance (at Date) + Verdict • 10 mins",
-            "button_label": "Starters & Connectives",
-            "sentence_starters": [
-              "This source is highly useful for studying... because its content reveals...",
-              "From my contextual knowledge of this period, this accurately reflects...",
-              "Evaluating its provenance at its exact date, the author’s purpose was..."
-            ],
-            "connectives_label": "Analytical Connectives",
-            "connectives_bank": [
-              "Specifically",
-              "From contextual knowledge",
-              "Regarding provenance",
-              "However, at its date",
-              "Overall"
-            ],
-            "vocab_bank": [
-              "Islamic medicine",
-              "Canon of Medicine",
-              "Barber-surgeons",
-              "Cauterisation",
-              "Wound Man",
-              "John of Arderne",
-              "Apothecaries",
-              "Wise women"
-            ]
           },
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Simple Description",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Basic Surface Detail)",
-              "text": "<p>Source A is useful because it shows the famous Islamic doctor Rhazes checking a sick patient’s pulse in bed while holding up a clear glass urine bottle. This shows Islamic doctors carefully examined patients instead of just guessing what made them ill.</p>",
-              "verdict": "Level 1 (2/8) — Describes basic details on the surface without linking provenance or detailed contextual knowledge."
+          {
+            "id": "aqa_health_people_l2_q2",
+            "tariff": "8 marks",
+            "type": "aqa_significance_8",
+            "question_type": "AQA Paper 2A Q2: Significance Over Time (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/A)",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Era Workbook • Part 1 (p. 7)",
+            "provenance_pill": "★ High-Yield Forecast",
+            "question": "Q2. Explain the significance of Islamic medicine and surgery in the development of medicine. [8 marks]",
+            "prompt": "Explain at least TWO aspects of significance: short-term impact at the time AND long-term impact across later centuries.",
+            "examiner_tip": "AQA Paper 2A Q2 (8m) Top Band (~240–280w): Significance is NOT biography—analyse both immediate short-term limits and long-term impact across later centuries!",
+            "model": "<p>In the short term (c850–c1250), Islamic medicine and surgery pushed practical healthcare far ahead of Western Europe. Inspired by Islamic charity, caliphs funded public <em>bimaristan</em> hospitals with separate infectious wards and bedside training. <strong>Rhazes</strong> first distinguished smallpox from measles and questioned Galenic errors, <strong>Avicenna</strong> catalogued 760 drugs in his <em>Canon of Medicine</em>, and Córdoba surgeon <strong>Abulcasis</strong> illustrated over 200 instruments alongside dissolving catgut stitches and silk ligatures.</p><p>Over the longer term, Islamic scholarship became Britain’s vital bridge back to ancient learning. Via trade and the Crusades, translators at Toledo and Salerno turned Arabic treatises into Latin, rescuing lost Greek medicine and making Avicenna standard study at Oxford and Cambridge until the seventeenth century. Although Christian scholars often copied Islamic texts too uncritically, Abulcasis’s ligatures anticipated Ambroise Paré’s Renaissance surgery.</p>",
+            "scaffolding": {
+              "acronym": "Short-Term Impact (At Time) + Long-Term Legacy (Later Centuries) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "sentence_starters": [
+                "In the short term, this breakthrough was significant because...",
+                "However, its immediate impact remained limited because...",
+                "Over the longer term, its significance grew dramatically as..."
+              ],
+              "connectives_label": "Significance Connectives",
+              "connectives_bank": [
+                "In the short term",
+                "Over later centuries",
+                "This unlocked",
+                "Consequently",
+                "Long-term legacy"
+              ],
+              "vocab_bank": [
+                "Islamic medicine",
+                "Canon of Medicine",
+                "Barber-surgeons",
+                "Cauterisation",
+                "Wound Man",
+                "John of Arderne",
+                "Apothecaries",
+                "Wise women"
+              ]
             },
-            "tier_5m": {
-              "title": "5/8 Developed Utility",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Developed Content & Context)",
-              "text": "<p>Source A is useful because it shows Rhazes personally taking a bedridden patient’s pulse and inspecting a glass urine flask, proving Islamic medicine stressed careful clinical observation. Contextual knowledge shows Rhazes wrote over 150 books, separated smallpox from measles, and even questioned Galen, while Baghdad built clean <em>bimaristan</em> hospitals.</p><p>Painted around 1250 inside Gerard of Cremona’s Latin translation, it proves Western European scholars valued and studied Arabic medical texts, though one miniature cannot show Islamic surgery like Abulcasis’s tools or catgut stitches.</p>",
-              "verdict": "Level 3 (5/8) — Evaluates content with accurate own knowledge and touches provenance, needing sharper date-anchored judgement."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 Exam ★",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (AQA 8/8 Benchmark)",
-              "badge": "Printed Workbook WAGOLL",
-              "text": "<p>Source A is highly useful because it shows how deeply Islamic scholarship shaped medieval European medicine. Inside the illuminated initial, <strong>Rhazes</strong> personally takes a seated patient’s pulse while examining a glass urine flask. Contextual knowledge confirms Rhazes championed bedside observation over blind dogma: he wrote over 150 books, distinguished smallpox from measles, and dared question Galen, alongside Baghdad’s public <em>bimaristan</em> hospitals and Avicenna’s million-word <em>Canon of Medicine</em>.</p><p>Created around 1250 in Gerard of Cremona’s Latin translation, its purpose was to make Arabic texts accessible to European scholars. Dressing Rhazes in Western scholarly robes confirms Christian universities like Oxford genuinely respected Islamic authority, transmitted via Toledo and Salerno. At its date, this single scene omits Abulcasis’s 200 surgical tools and European resistance to questioning Galen, yet overall it provides strong proof of Islamic medical influence.</p>",
-              "verdict": "Level 4 (8/8) — Complex, date-anchored evaluation combining specific source content, rich own knowledge, nuanced provenance, and a sustained verdict."
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic Narrative",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Assertion)",
+                "text": "<p>Islamic medicine was very significant because doctors in Baghdad and Cairo built public hospitals and wrote medical books. Rhazes separated smallpox from measles, Avicenna wrote the Canon of Medicine, and Abulcasis drew over 200 surgical instruments that helped doctors in Europe later.</p>",
+                "verdict": "Level 1 (2/8) — Lists basic facts without analysing short-term vs long-term significance."
+              },
+              "tier_5m": {
+                "title": "5/8 Developed Significance",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Developed Explanation)",
+                "text": "<p>In the short term, Islamic medicine was significant because caliphs funded clean <em>bimaristan</em> hospitals with separate infectious wards while Europe fell behind. Rhazes separated smallpox from measles and questioned Galen, Avicenna listed 760 drugs in his <em>Canon of Medicine</em>, and Abulcasis illustrated over 200 surgical tools and dissolving catgut stitches.</p><p>In the longer term, trade and the Crusades carried Arabic books to Toledo and Salerno for Latin translation, preserving ancient Greek ideas and making Avicenna’s <em>Canon</em> standard university reading in Britain for centuries.</p>",
+                "verdict": "Level 3 (5/8) — Explains both short-term and long-term impact accurately, needing deeper connection across centuries."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (AQA 8/8 Benchmark)",
+                "badge": "Printed Workbook WAGOLL",
+                "text": "<p>In the short term (c850–c1250), Islamic medicine and surgery pushed practical healthcare far ahead of Western Europe. Inspired by Islamic charity, caliphs funded public <em>bimaristan</em> hospitals with separate infectious wards and bedside training. <strong>Rhazes</strong> first distinguished smallpox from measles and questioned Galenic errors, <strong>Avicenna</strong> catalogued 760 drugs in his <em>Canon of Medicine</em>, and Córdoba surgeon <strong>Abulcasis</strong> illustrated over 200 instruments alongside dissolving catgut stitches and silk ligatures.</p><p>Over the longer term, Islamic scholarship became Britain’s vital bridge back to ancient learning. Via trade and the Crusades, translators at Toledo and Salerno turned Arabic treatises into Latin, rescuing lost Greek medicine and making Avicenna standard study at Oxford and Cambridge until the seventeenth century. Although Christian scholars often copied Islamic texts too uncritically, Abulcasis’s ligatures anticipated Ambroise Paré’s Renaissance surgery.</p>",
+                "verdict": "Level 4 (8/8) — Complex analysis tracing both immediate impact/limits and long-term legacy across later medical eras."
+              }
             }
           }
-        },
-        {
-          "id": "aqa_health_people_l2_q2",
-          "tariff": "8 marks",
-          "type": "aqa_significance_8",
-          "question_type": "AQA Paper 2A Q2: Significance Over Time (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/A)",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Era Workbook • Part 1 (p. 7)",
-          "provenance_pill": "★ High-Yield Forecast",
-          "question": "Q2. Explain the significance of Islamic medicine and surgery in the development of medicine. [8 marks]",
-          "prompt": "Explain at least TWO aspects of significance: short-term impact at the time AND long-term impact across later centuries.",
-          "examiner_tip": "AQA Paper 2A Q2 (8m) Top Band (~240–280w): Significance is NOT biography—analyse both immediate short-term limits and long-term impact across later centuries!",
-          "model": "<p>In the short term (c850–c1250), Islamic medicine and surgery pushed practical healthcare far ahead of Western Europe. Inspired by Islamic charity, caliphs funded public <em>bimaristan</em> hospitals with separate infectious wards and bedside training. <strong>Rhazes</strong> first distinguished smallpox from measles and questioned Galenic errors, <strong>Avicenna</strong> catalogued 760 drugs in his <em>Canon of Medicine</em>, and Córdoba surgeon <strong>Abulcasis</strong> illustrated over 200 instruments alongside dissolving catgut stitches and silk ligatures.</p><p>Over the longer term, Islamic scholarship became Britain’s vital bridge back to ancient learning. Via trade and the Crusades, translators at Toledo and Salerno turned Arabic treatises into Latin, rescuing lost Greek medicine and making Avicenna standard study at Oxford and Cambridge until the seventeenth century. Although Christian scholars often copied Islamic texts too uncritically, Abulcasis’s ligatures anticipated Ambroise Paré’s Renaissance surgery.</p>",
-          "scaffolding": {
-            "acronym": "Short-Term Impact (At Time) + Long-Term Legacy (Later Centuries) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "sentence_starters": [
-              "In the short term, this breakthrough was significant because...",
-              "However, its immediate impact remained limited because...",
-              "Over the longer term, its significance grew dramatically as..."
-            ],
-            "connectives_label": "Significance Connectives",
-            "connectives_bank": [
-              "In the short term",
-              "Over later centuries",
-              "This unlocked",
-              "Consequently",
-              "Long-term legacy"
-            ],
-            "vocab_bank": [
-              "Islamic medicine",
-              "Canon of Medicine",
-              "Barber-surgeons",
-              "Cauterisation",
-              "Wound Man",
-              "John of Arderne",
-              "Apothecaries",
-              "Wise women"
-            ]
-          },
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic Narrative",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Simple Assertion)",
-              "text": "<p>Islamic medicine was very significant because doctors in Baghdad and Cairo built public hospitals and wrote medical books. Rhazes separated smallpox from measles, Avicenna wrote the Canon of Medicine, and Abulcasis drew over 200 surgical instruments that helped doctors in Europe later.</p>",
-              "verdict": "Level 1 (2/8) — Lists basic facts without analysing short-term vs long-term significance."
-            },
-            "tier_5m": {
-              "title": "5/8 Developed Significance",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Developed Explanation)",
-              "text": "<p>In the short term, Islamic medicine was significant because caliphs funded clean <em>bimaristan</em> hospitals with separate infectious wards while Europe fell behind. Rhazes separated smallpox from measles and questioned Galen, Avicenna listed 760 drugs in his <em>Canon of Medicine</em>, and Abulcasis illustrated over 200 surgical tools and dissolving catgut stitches.</p><p>In the longer term, trade and the Crusades carried Arabic books to Toledo and Salerno for Latin translation, preserving ancient Greek ideas and making Avicenna’s <em>Canon</em> standard university reading in Britain for centuries.</p>",
-              "verdict": "Level 3 (5/8) — Explains both short-term and long-term impact accurately, needing deeper connection across centuries."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 Exam ★",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (AQA 8/8 Benchmark)",
-              "badge": "Printed Workbook WAGOLL",
-              "text": "<p>In the short term (c850–c1250), Islamic medicine and surgery pushed practical healthcare far ahead of Western Europe. Inspired by Islamic charity, caliphs funded public <em>bimaristan</em> hospitals with separate infectious wards and bedside training. <strong>Rhazes</strong> first distinguished smallpox from measles and questioned Galenic errors, <strong>Avicenna</strong> catalogued 760 drugs in his <em>Canon of Medicine</em>, and Córdoba surgeon <strong>Abulcasis</strong> illustrated over 200 instruments alongside dissolving catgut stitches and silk ligatures.</p><p>Over the longer term, Islamic scholarship became Britain’s vital bridge back to ancient learning. Via trade and the Crusades, translators at Toledo and Salerno turned Arabic treatises into Latin, rescuing lost Greek medicine and making Avicenna standard study at Oxford and Cambridge until the seventeenth century. Although Christian scholars often copied Islamic texts too uncritically, Abulcasis’s ligatures anticipated Ambroise Paré’s Renaissance surgery.</p>",
-              "verdict": "Level 4 (8/8) — Complex analysis tracing both immediate impact/limits and long-term legacy across later medical eras."
-            }
-          }
-        }
-      ],
+        ]
+      },
       "teacher_notes": {
         "primer": "In KT 1.2, pupils evaluate the contributions of Islamic scholars (Rhazes, Avicenna, Abulcasis), medieval barber-surgeons, John of Arderne, apothecaries, and wise women to medieval surgery and everyday healing.",
         "curriculum_link": "1.2 Medieval surgery & Islamic medicine: Nature and importance of Islamic medicine and surgery (Rhazes, Avicenna, Abulcasis); Surgery in medieval times: ideas and techniques (barber-surgeons, John of Arderne, cauterisation, wound men); Role of apothecaries, wise women, and herbal remedies. (AQA Paper 2 Sec A 8145/2A/A: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
@@ -4152,155 +4162,160 @@ const unitData = {
           "explanation": "Without steady rates, enforcement staff, or germ knowledge, towns tackled bad odours while water stayed contaminated."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "aqa_health_people_l3_q1",
-          "tariff": "8 marks",
-          "type": "aqa_utility_8",
-          "question_type": "AQA Paper 2A Q1: Source Utility (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/A)",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Era Workbook • Part 1 (p. 9)",
-          "provenance_pill": "★ High-Yield Forecast",
-          "question": "Q1. How useful is Source E to a historian studying medieval public health? Explain your answer using Source E and your contextual knowledge. [8 marks]",
-          "source_stimuli": [
-            {
-              "label": "Source E",
-              "title": "King Edward III’s Ordinance on London’s Filthy Streets (1349)",
-              "provenance": "Adapted from a Royal Writ (King’s Ordinance) issued by King Edward III to the Mayor of London, 1349.",
-              "type": "text",
-              "image": null,
-              "caption": null,
-              "quote": "Because dung and other filth have accumulated in diverse places within our City of London, causing the air to become greatly corrupted and infected to the peril of our subjects dwelling there, we strictly command the Mayor and Sheriffs to cause the streets and lanes to be cleansed of all filth immediately, under heavy penalty."
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2A (8145/2A/A) Exam Practice",
+        "tariff": "8 marks + 8 marks",
+        "paper_code": "8145/2A/A",
+        "questions": [
+          {
+            "id": "aqa_health_people_l3_q1",
+            "tariff": "8 marks",
+            "type": "aqa_utility_8",
+            "question_type": "AQA Paper 2A Q1: Source Utility (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/A)",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Era Workbook • Part 1 (p. 9)",
+            "provenance_pill": "★ High-Yield Forecast",
+            "question": "Q1. How useful is Source E to a historian studying medieval public health? Explain your answer using Source E and your contextual knowledge. [8 marks]",
+            "source_stimuli": [
+              {
+                "label": "Source E",
+                "title": "King Edward III’s Ordinance on London’s Filthy Streets (1349)",
+                "provenance": "Adapted from a Royal Writ (King’s Ordinance) issued by King Edward III to the Mayor of London, 1349.",
+                "type": "text",
+                "image": null,
+                "caption": null,
+                "quote": "Because dung and other filth have accumulated in diverse places within our City of London, causing the air to become greatly corrupted and infected to the peril of our subjects dwelling there, we strictly command the Mayor and Sheriffs to cause the streets and lanes to be cleansed of all filth immediately, under heavy penalty."
+              }
+            ],
+            "prompt": "Evaluate Content + Own Contextual Knowledge + Provenance (purpose/audience at the exact date of the source) + overall verdict.",
+            "examiner_tip": "AQA Paper 2A Q1 (8m) Top Band (~230–275w): Anchor strictly at the source’s exact date, explain satirical motive (never take cartoons like Gillray 1802 or Beveridge 1942 literally or merely describe them), and weave in own knowledge!",
+            "model": "<p>Source E is very useful because it challenges claims that medieval rulers ignored dirty towns while exposing their limited medical understanding. Edward III condemns \"dung and other filth\" corrupting London’s air, matching contextual knowledge of overflowing gutters, roaming animals, and butchers’ offal. Crucially, blaming \"infected\" air proves medieval authorities fought <strong>miasma</strong> rather than invisible germs seeping from cesspits into wells.</p><p>Issued as a Royal Writ to London’s Mayor and Sheriffs during the <strong>1349 Black Death</strong>, its purpose was emergency enforcement under royal penalty, anticipating the <strong>1388 Statute of Cambridge</strong>. Yet its 1349 context reveals key limits: without local taxes or permanent inspectors, town clean-ups faded once plague passed, and the writ ignores much cleaner monastic systems like Canterbury Priory (1165). Overall, Source E accurately exposes both civic effort and medieval limits.</p>",
+            "scaffolding": {
+              "acronym": "Content + Own Knowledge + Provenance (at Date) + Verdict • 10 mins",
+              "button_label": "Starters & Connectives",
+              "sentence_starters": [
+                "This source is highly useful for studying... because its content reveals...",
+                "From my contextual knowledge of this period, this accurately reflects...",
+                "Evaluating its provenance at its exact date, the author’s purpose was..."
+              ],
+              "connectives_label": "Analytical Connectives",
+              "connectives_bank": [
+                "Specifically",
+                "From contextual knowledge",
+                "Regarding provenance",
+                "However, at its date",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Monastic hygiene",
+                "Rere-dorter",
+                "Lavatorium",
+                "Cesspits",
+                "Rakers",
+                "Gong farmers",
+                "Leper houses",
+                "King’s ordinances"
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Description",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Basic Surface Detail)",
+                "text": "<p>Source E is useful because King Edward III says London streets are full of dung and filth that corrupt the air, so he orders the Mayor and Sheriffs to clean the streets immediately or pay a heavy penalty.</p>",
+                "verdict": "Level 1 (2/8) — Describes basic details on the surface without linking provenance or detailed contextual knowledge."
+              },
+              "tier_5m": {
+                "title": "5/8 Developed Utility",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Developed Content & Context)",
+                "text": "<p>Source E is useful because it reveals both severe filth in medieval London—dung piling up in streets—and the king’s belief that \"corrupted\" air spread disease through miasma. Contextual knowledge confirms towns struggled with butchers’ offal and leaking cesspits, while Parliament later passed the 1388 Statute of Cambridge.</p><p>As an official Royal Writ issued in 1349 during the Black Death, its purpose was to force urgent clean-ups, though without permanent inspectors or local taxes it cannot prove rules lasted once plague eased.</p>",
+                "verdict": "Level 3 (5/8) — Evaluates content with accurate own knowledge and touches provenance, needing sharper date-anchored judgement."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (AQA 8/8 Benchmark)",
+                "badge": "Printed Workbook WAGOLL",
+                "text": "<p>Source E is very useful because it challenges claims that medieval rulers ignored dirty towns while exposing their limited medical understanding. Edward III condemns \"dung and other filth\" corrupting London’s air, matching contextual knowledge of overflowing gutters, roaming animals, and butchers’ offal. Crucially, blaming \"infected\" air proves medieval authorities fought <strong>miasma</strong> rather than invisible germs seeping from cesspits into wells.</p><p>Issued as a Royal Writ to London’s Mayor and Sheriffs during the <strong>1349 Black Death</strong>, its purpose was emergency enforcement under royal penalty, anticipating the <strong>1388 Statute of Cambridge</strong>. Yet its 1349 context reveals key limits: without local taxes or permanent inspectors, town clean-ups faded once plague passed, and the writ ignores much cleaner monastic systems like Canterbury Priory (1165). Overall, Source E accurately exposes both civic effort and medieval limits.</p>",
+                "verdict": "Level 4 (8/8) — Complex, date-anchored evaluation combining specific source content, rich own knowledge, nuanced provenance, and a sustained verdict."
+              }
             }
-          ],
-          "prompt": "Evaluate Content + Own Contextual Knowledge + Provenance (purpose/audience at the exact date of the source) + overall verdict.",
-          "examiner_tip": "AQA Paper 2A Q1 (8m) Top Band (~230–275w): Anchor strictly at the source’s exact date, explain satirical motive (never take cartoons like Gillray 1802 or Beveridge 1942 literally or merely describe them), and weave in own knowledge!",
-          "model": "<p>Source E is very useful because it challenges claims that medieval rulers ignored dirty towns while exposing their limited medical understanding. Edward III condemns \"dung and other filth\" corrupting London’s air, matching contextual knowledge of overflowing gutters, roaming animals, and butchers’ offal. Crucially, blaming \"infected\" air proves medieval authorities fought <strong>miasma</strong> rather than invisible germs seeping from cesspits into wells.</p><p>Issued as a Royal Writ to London’s Mayor and Sheriffs during the <strong>1349 Black Death</strong>, its purpose was emergency enforcement under royal penalty, anticipating the <strong>1388 Statute of Cambridge</strong>. Yet its 1349 context reveals key limits: without local taxes or permanent inspectors, town clean-ups faded once plague passed, and the writ ignores much cleaner monastic systems like Canterbury Priory (1165). Overall, Source E accurately exposes both civic effort and medieval limits.</p>",
-          "scaffolding": {
-            "acronym": "Content + Own Knowledge + Provenance (at Date) + Verdict • 10 mins",
-            "button_label": "Starters & Connectives",
-            "sentence_starters": [
-              "This source is highly useful for studying... because its content reveals...",
-              "From my contextual knowledge of this period, this accurately reflects...",
-              "Evaluating its provenance at its exact date, the author’s purpose was..."
-            ],
-            "connectives_label": "Analytical Connectives",
-            "connectives_bank": [
-              "Specifically",
-              "From contextual knowledge",
-              "Regarding provenance",
-              "However, at its date",
-              "Overall"
-            ],
-            "vocab_bank": [
-              "Monastic hygiene",
-              "Rere-dorter",
-              "Lavatorium",
-              "Cesspits",
-              "Rakers",
-              "Gong farmers",
-              "Leper houses",
-              "King’s ordinances"
-            ]
           },
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Simple Description",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Basic Surface Detail)",
-              "text": "<p>Source E is useful because King Edward III says London streets are full of dung and filth that corrupt the air, so he orders the Mayor and Sheriffs to clean the streets immediately or pay a heavy penalty.</p>",
-              "verdict": "Level 1 (2/8) — Describes basic details on the surface without linking provenance or detailed contextual knowledge."
+          {
+            "id": "aqa_health_people_l3_q3",
+            "tariff": "8 marks",
+            "type": "aqa_compare_8",
+            "question_type": "AQA Paper 2A Q3: Cross-Period Comparison (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/A)",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Era Workbook • Part 1 (p. 15 Closed-Book Check)",
+            "provenance_pill": "AQA 8145/2A/A Style",
+            "question": "Q3. Explain two ways in which public health in medieval monasteries and medieval towns were different. [8 marks]",
+            "prompt": "Write TWO developed paragraphs identifying distinct contrasts between monastic and urban public health, anchored in the broader context of both settings.",
+            "examiner_tip": "AQA Paper 2A Q3 (8m) Top Band (~230–270w): Compare BOTH periods side-by-side inside thematic paragraphs (causes, cures, government action, public reaction)—never write two chronological lists!",
+            "model": "<p>One major difference between public health in medieval monasteries and towns lay in <strong>water engineering and layout</strong>. Isolated beside fast-flowing rivers, wealthy abbeys such as Christ Church Priory, Canterbury (1165) built lead pipes, silt settling tanks, <em>lavatorium</em> basins, and flushing <em>rere-dorters</em> downstream—keeping clean supplies separate. Conversely, cramped towns like London and York dug stone cesspits beside shallow drinking wells while butchers dumped offal into gutters, silently poisoning residents in the era before Germ Theory.</p><p>A second clear difference lay in <strong>wealth and permanent enforcement</strong>. Monasteries used vast land revenues to hire engineers and enforced strict monastic rules linking cleanliness to godliness. By contrast, medieval town councils lacked regular local taxation or permanent sanitary police, meaning hired rakers, gong farmers, Edward III’s 1349 clean-up writ, and the 1388 Statute of Cambridge produced only patchy, short-lived improvements after epidemics.</p>",
+            "scaffolding": {
+              "acronym": "2 Developed Direct Comparisons • Named Evidence From Both Eras • 10 mins",
+              "button_label": "Starters & Connectives",
+              "sentence_starters": [
+                "One clear comparison between both periods lay in..., shown in the earlier era by...",
+                "In the later period, similarly (or by contrast), evidence shows...",
+                "In the broader historical context of both periods, this mattered because..."
+              ],
+              "connectives_label": "Comparison Connectives",
+              "connectives_bank": [
+                "By contrast",
+                "Similarly",
+                "Whereas",
+                "In the wider context of",
+                "Both eras shared"
+              ],
+              "vocab_bank": [
+                "Monastic hygiene",
+                "Rere-dorter",
+                "Lavatorium",
+                "Cesspits",
+                "Rakers",
+                "Gong farmers",
+                "Leper houses",
+                "King’s ordinances"
+              ]
             },
-            "tier_5m": {
-              "title": "5/8 Developed Utility",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Developed Content & Context)",
-              "text": "<p>Source E is useful because it reveals both severe filth in medieval London—dung piling up in streets—and the king’s belief that \"corrupted\" air spread disease through miasma. Contextual knowledge confirms towns struggled with butchers’ offal and leaking cesspits, while Parliament later passed the 1388 Statute of Cambridge.</p><p>As an official Royal Writ issued in 1349 during the Black Death, its purpose was to force urgent clean-ups, though without permanent inspectors or local taxes it cannot prove rules lasted once plague eased.</p>",
-              "verdict": "Level 3 (5/8) — Evaluates content with accurate own knowledge and touches provenance, needing sharper date-anchored judgement."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 Exam ★",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (AQA 8/8 Benchmark)",
-              "badge": "Printed Workbook WAGOLL",
-              "text": "<p>Source E is very useful because it challenges claims that medieval rulers ignored dirty towns while exposing their limited medical understanding. Edward III condemns \"dung and other filth\" corrupting London’s air, matching contextual knowledge of overflowing gutters, roaming animals, and butchers’ offal. Crucially, blaming \"infected\" air proves medieval authorities fought <strong>miasma</strong> rather than invisible germs seeping from cesspits into wells.</p><p>Issued as a Royal Writ to London’s Mayor and Sheriffs during the <strong>1349 Black Death</strong>, its purpose was emergency enforcement under royal penalty, anticipating the <strong>1388 Statute of Cambridge</strong>. Yet its 1349 context reveals key limits: without local taxes or permanent inspectors, town clean-ups faded once plague passed, and the writ ignores much cleaner monastic systems like Canterbury Priory (1165). Overall, Source E accurately exposes both civic effort and medieval limits.</p>",
-              "verdict": "Level 4 (8/8) — Complex, date-anchored evaluation combining specific source content, rich own knowledge, nuanced provenance, and a sustained verdict."
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Comparison",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Comparison)",
+                "text": "<p>Public health in medieval monasteries and medieval towns was different because monasteries had clean piped water and flushing toilets built beside fast-flowing rivers. Towns were far dirtier because overflowing cesspits leaked raw sewage into drinking wells and animals wandered narrow unpaved streets.</p>",
+                "verdict": "Level 1 (2/8) — Spots one simple surface comparison without specific historical detail or wider context."
+              },
+              "tier_5m": {
+                "title": "5/8 Developed Comparison",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Two Developed Comparisons)",
+                "text": "<p>Firstly, monasteries and towns differed sharply in sanitation engineering. Wealthy abbeys like Christ Church Priory, Canterbury (1165) sat away from cities beside fast rivers and used lead pipes, silt settling tanks, and flushing <em>rere-dorters</em> to keep sewage away from drinking water, whereas cramped towns dug cesspits right beside shallow wells.</p><p>Secondly, wealth and enforcement differed. Monasteries used farmland incomes and strict religious rules linking cleanliness to godliness to keep systems maintained, whereas cash-strapped town councils lacked regular local taxes or permanent inspectors to enforce street-cleaning laws.</p>",
+                "verdict": "Level 3 (5/8) — Develops two clear cross-period comparisons with named evidence, needing broader contextual framing."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (AQA 8/8 Benchmark)",
+                "badge": "Printed Workbook WAGOLL",
+                "text": "<p>One major difference between public health in medieval monasteries and towns lay in <strong>water engineering and layout</strong>. Isolated beside fast-flowing rivers, wealthy abbeys such as Christ Church Priory, Canterbury (1165) built lead pipes, silt settling tanks, <em>lavatorium</em> basins, and flushing <em>rere-dorters</em> downstream—keeping clean supplies separate. Conversely, cramped towns like London and York dug stone cesspits beside shallow drinking wells while butchers dumped offal into gutters, silently poisoning residents in the era before Germ Theory.</p><p>A second clear difference lay in <strong>wealth and permanent enforcement</strong>. Monasteries used vast land revenues to hire engineers and enforced strict monastic rules linking cleanliness to godliness. By contrast, medieval town councils lacked regular local taxation or permanent sanitary police, meaning hired rakers, gong farmers, Edward III’s 1349 clean-up writ, and the 1388 Statute of Cambridge produced only patchy, short-lived improvements after epidemics.</p>",
+                "verdict": "Level 4 (8/8) — Two complex cross-period comparisons anchored in exact named evidence and broader historical context."
+              }
             }
           }
-        },
-        {
-          "id": "aqa_health_people_l3_q3",
-          "tariff": "8 marks",
-          "type": "aqa_compare_8",
-          "question_type": "AQA Paper 2A Q3: Cross-Period Comparison (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/A)",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Era Workbook • Part 1 (p. 15 Closed-Book Check)",
-          "provenance_pill": "AQA 8145/2A/A Style",
-          "question": "Q3. Explain two ways in which public health in medieval monasteries and medieval towns were different. [8 marks]",
-          "prompt": "Write TWO developed paragraphs identifying distinct contrasts between monastic and urban public health, anchored in the broader context of both settings.",
-          "examiner_tip": "AQA Paper 2A Q3 (8m) Top Band (~230–270w): Compare BOTH periods side-by-side inside thematic paragraphs (causes, cures, government action, public reaction)—never write two chronological lists!",
-          "model": "<p>One major difference between public health in medieval monasteries and towns lay in <strong>water engineering and layout</strong>. Isolated beside fast-flowing rivers, wealthy abbeys such as Christ Church Priory, Canterbury (1165) built lead pipes, silt settling tanks, <em>lavatorium</em> basins, and flushing <em>rere-dorters</em> downstream—keeping clean supplies separate. Conversely, cramped towns like London and York dug stone cesspits beside shallow drinking wells while butchers dumped offal into gutters, silently poisoning residents in the era before Germ Theory.</p><p>A second clear difference lay in <strong>wealth and permanent enforcement</strong>. Monasteries used vast land revenues to hire engineers and enforced strict monastic rules linking cleanliness to godliness. By contrast, medieval town councils lacked regular local taxation or permanent sanitary police, meaning hired rakers, gong farmers, Edward III’s 1349 clean-up writ, and the 1388 Statute of Cambridge produced only patchy, short-lived improvements after epidemics.</p>",
-          "scaffolding": {
-            "acronym": "2 Developed Direct Comparisons • Named Evidence From Both Eras • 10 mins",
-            "button_label": "Starters & Connectives",
-            "sentence_starters": [
-              "One clear comparison between both periods lay in..., shown in the earlier era by...",
-              "In the later period, similarly (or by contrast), evidence shows...",
-              "In the broader historical context of both periods, this mattered because..."
-            ],
-            "connectives_label": "Comparison Connectives",
-            "connectives_bank": [
-              "By contrast",
-              "Similarly",
-              "Whereas",
-              "In the wider context of",
-              "Both eras shared"
-            ],
-            "vocab_bank": [
-              "Monastic hygiene",
-              "Rere-dorter",
-              "Lavatorium",
-              "Cesspits",
-              "Rakers",
-              "Gong farmers",
-              "Leper houses",
-              "King’s ordinances"
-            ]
-          },
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Simple Comparison",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Simple Comparison)",
-              "text": "<p>Public health in medieval monasteries and medieval towns was different because monasteries had clean piped water and flushing toilets built beside fast-flowing rivers. Towns were far dirtier because overflowing cesspits leaked raw sewage into drinking wells and animals wandered narrow unpaved streets.</p>",
-              "verdict": "Level 1 (2/8) — Spots one simple surface comparison without specific historical detail or wider context."
-            },
-            "tier_5m": {
-              "title": "5/8 Developed Comparison",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Two Developed Comparisons)",
-              "text": "<p>Firstly, monasteries and towns differed sharply in sanitation engineering. Wealthy abbeys like Christ Church Priory, Canterbury (1165) sat away from cities beside fast rivers and used lead pipes, silt settling tanks, and flushing <em>rere-dorters</em> to keep sewage away from drinking water, whereas cramped towns dug cesspits right beside shallow wells.</p><p>Secondly, wealth and enforcement differed. Monasteries used farmland incomes and strict religious rules linking cleanliness to godliness to keep systems maintained, whereas cash-strapped town councils lacked regular local taxes or permanent inspectors to enforce street-cleaning laws.</p>",
-              "verdict": "Level 3 (5/8) — Develops two clear cross-period comparisons with named evidence, needing broader contextual framing."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 Exam ★",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (AQA 8/8 Benchmark)",
-              "badge": "Printed Workbook WAGOLL",
-              "text": "<p>One major difference between public health in medieval monasteries and towns lay in <strong>water engineering and layout</strong>. Isolated beside fast-flowing rivers, wealthy abbeys such as Christ Church Priory, Canterbury (1165) built lead pipes, silt settling tanks, <em>lavatorium</em> basins, and flushing <em>rere-dorters</em> downstream—keeping clean supplies separate. Conversely, cramped towns like London and York dug stone cesspits beside shallow drinking wells while butchers dumped offal into gutters, silently poisoning residents in the era before Germ Theory.</p><p>A second clear difference lay in <strong>wealth and permanent enforcement</strong>. Monasteries used vast land revenues to hire engineers and enforced strict monastic rules linking cleanliness to godliness. By contrast, medieval town councils lacked regular local taxation or permanent sanitary police, meaning hired rakers, gong farmers, Edward III’s 1349 clean-up writ, and the 1388 Statute of Cambridge produced only patchy, short-lived improvements after epidemics.</p>",
-              "verdict": "Level 4 (8/8) — Two complex cross-period comparisons anchored in exact named evidence and broader historical context."
-            }
-          }
-        }
-      ],
+        ]
+      },
       "teacher_notes": {
         "primer": "In KT 1.3, pupils compare Christian hospitals and monastic hygiene systems with sanitation, water supplies, cesspits, rakers, and the limits of town councils and king’s ordinances in medieval English towns.",
         "curriculum_link": "1.3 Public health & Christianity: Contribution of Christianity to medical progress and hospitals; Towns and monasteries: sanitation, water supplies, cesspits, rakers, and monastic hygiene systems; Limits of medieval town councils and king’s ordinances on street cleanliness. (AQA Paper 2 Sec A 8145/2A/A: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
@@ -5522,155 +5537,160 @@ const unitData = {
           "explanation": "Demographic collapse gave surviving workers lasting economic leverage, even though medical ideas stayed trapped in dogma."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "aqa_health_people_l4_q1",
-          "tariff": "8 marks",
-          "type": "aqa_utility_8",
-          "question_type": "AQA Paper 2A Q1: Source Utility (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/A)",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Era Workbook • Part 1 (p. 11)",
-          "provenance_pill": "AQA 8145/2A/A Style",
-          "question": "Q1. How useful is Source B to a historian studying the consequences of the Black Death in England? Explain your answer using Source B and your contextual knowledge. [8 marks]",
-          "source_stimuli": [
-            {
-              "label": "Source B",
-              "title": "Henry Knighton’s Chronicle on the Black Death in England (1349)",
-              "provenance": "Adapted from the Chronicle of Henry Knighton, an Augustinian canon living at Leicester Abbey, written c. 1350–1390.",
-              "type": "text",
-              "image": null,
-              "caption": null,
-              "quote": "In the same year there was a great mortality of men throughout the whole world. Scarcely anyone cared for riches or anything else. In Leicester, more than three hundred and eighty died in one parish alone. Sheep and cattle wandered straying through fields and corn with no one left to drive or herd them, and labourers became so proud and stubborn that they refused to serve except for double wages."
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2A (8145/2A/A) Exam Practice",
+        "tariff": "8 marks + 16 marks + 4 SPaG",
+        "paper_code": "8145/2A/A",
+        "questions": [
+          {
+            "id": "aqa_health_people_l4_q1",
+            "tariff": "8 marks",
+            "type": "aqa_utility_8",
+            "question_type": "AQA Paper 2A Q1: Source Utility (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/A)",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Era Workbook • Part 1 (p. 11)",
+            "provenance_pill": "AQA 8145/2A/A Style",
+            "question": "Q1. How useful is Source B to a historian studying the consequences of the Black Death in England? Explain your answer using Source B and your contextual knowledge. [8 marks]",
+            "source_stimuli": [
+              {
+                "label": "Source B",
+                "title": "Henry Knighton’s Chronicle on the Black Death in England (1349)",
+                "provenance": "Adapted from the Chronicle of Henry Knighton, an Augustinian canon living at Leicester Abbey, written c. 1350–1390.",
+                "type": "text",
+                "image": null,
+                "caption": null,
+                "quote": "In the same year there was a great mortality of men throughout the whole world. Scarcely anyone cared for riches or anything else. In Leicester, more than three hundred and eighty died in one parish alone. Sheep and cattle wandered straying through fields and corn with no one left to drive or herd them, and labourers became so proud and stubborn that they refused to serve except for double wages."
+              }
+            ],
+            "prompt": "Evaluate Content + Own Contextual Knowledge + Provenance (purpose/audience at the exact date of the source) + overall verdict.",
+            "examiner_tip": "AQA Paper 2A Q1 (8m) Top Band (~230–275w): Anchor strictly at the source’s exact date, explain satirical motive (never take cartoons like Gillray 1802 or Beveridge 1942 literally or merely describe them), and weave in own knowledge!",
+            "model": "<p>Source B is very useful for showing both the demographic shock and social upheaval caused by the Black Death. Knighton records over 380 deaths in one Leicester parish, straying livestock, and labourers demanding \"double wages.\" Contextual knowledge confirms 30–40% of England—up to two million people—perished in 1348–50, creating acute labour shortages that weakened feudal serfdom, prompted Parliament’s <strong>1351 Statute of Labourers</strong> to freeze pay, and fuelled the <strong>1381 Peasants’ Revolt</strong>.</p><p>Written by Henry Knighton, an Augustinian canon at wealthy Leicester Abbey, the extract provides authentic Midlands eyewitness testimony. Even his biased outrage calling workers \"proud and stubborn\" increases its utility by exposing panicked landlords’ resentment. At its date, this monastic chronicle ignores poorer peasants’ grief and royal clean-up writs, yet overall it offers vivid proof of post-plague economic change.</p>",
+            "scaffolding": {
+              "acronym": "Content + Own Knowledge + Provenance (at Date) + Verdict • 10 mins",
+              "button_label": "Starters & Connectives",
+              "sentence_starters": [
+                "This source is highly useful for studying... because its content reveals...",
+                "From my contextual knowledge of this period, this accurately reflects...",
+                "Evaluating its provenance at its exact date, the author’s purpose was..."
+              ],
+              "connectives_label": "Analytical Connectives",
+              "connectives_bank": [
+                "Specifically",
+                "From contextual knowledge",
+                "Regarding provenance",
+                "However, at its date",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Black Death",
+                "Buboes",
+                "Pneumonic plague",
+                "Flagellants",
+                "Herbal posies",
+                "Quarantine",
+                "Statute of Labourers",
+                "Peasants’ Revolt"
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Description",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Basic Surface Detail)",
+                "text": "<p>Source B is useful because Henry Knighton writes about how deadly the Black Death was in 1349. He explains that over 380 people died in one Leicester parish, animals strayed in the fields, and surviving workers demanded double wages.</p>",
+                "verdict": "Level 1 (2/8) — Describes basic details on the surface without linking provenance or detailed contextual knowledge."
+              },
+              "tier_5m": {
+                "title": "5/8 Developed Utility",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Developed Content & Context)",
+                "text": "<p>Source B is useful because Knighton gives eyewitness proof of massive mortality—over 380 deaths in one Leicester parish—alongside untended livestock and surviving labourers refusing work \"except for double wages.\" Contextual knowledge confirms 30–40% of England died, sparking the 1351 Statute of Labourers and contributing to the 1381 Peasants’ Revolt.</p><p>Written by a Leicester Abbey canon, his angry tone calling workers \"proud and stubborn\" reflects elite landlord alarm at feudal decline, though it omits peasant suffering and public health rules.</p>",
+                "verdict": "Level 3 (5/8) — Evaluates content with accurate own knowledge and touches provenance, needing sharper date-anchored judgement."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (AQA 8/8 Benchmark)",
+                "badge": "Printed Workbook WAGOLL",
+                "text": "<p>Source B is very useful for showing both the demographic shock and social upheaval caused by the Black Death. Knighton records over 380 deaths in one Leicester parish, straying livestock, and labourers demanding \"double wages.\" Contextual knowledge confirms 30–40% of England—up to two million people—perished in 1348–50, creating acute labour shortages that weakened feudal serfdom, prompted Parliament’s <strong>1351 Statute of Labourers</strong> to freeze pay, and fuelled the <strong>1381 Peasants’ Revolt</strong>.</p><p>Written by Henry Knighton, an Augustinian canon at wealthy Leicester Abbey, the extract provides authentic Midlands eyewitness testimony. Even his biased outrage calling workers \"proud and stubborn\" increases its utility by exposing panicked landlords’ resentment. At its date, this monastic chronicle ignores poorer peasants’ grief and royal clean-up writs, yet overall it offers vivid proof of post-plague economic change.</p>",
+                "verdict": "Level 4 (8/8) — Complex, date-anchored evaluation combining specific source content, rich own knowledge, nuanced provenance, and a sustained verdict."
+              }
             }
-          ],
-          "prompt": "Evaluate Content + Own Contextual Knowledge + Provenance (purpose/audience at the exact date of the source) + overall verdict.",
-          "examiner_tip": "AQA Paper 2A Q1 (8m) Top Band (~230–275w): Anchor strictly at the source’s exact date, explain satirical motive (never take cartoons like Gillray 1802 or Beveridge 1942 literally or merely describe them), and weave in own knowledge!",
-          "model": "<p>Source B is very useful for showing both the demographic shock and social upheaval caused by the Black Death. Knighton records over 380 deaths in one Leicester parish, straying livestock, and labourers demanding \"double wages.\" Contextual knowledge confirms 30–40% of England—up to two million people—perished in 1348–50, creating acute labour shortages that weakened feudal serfdom, prompted Parliament’s <strong>1351 Statute of Labourers</strong> to freeze pay, and fuelled the <strong>1381 Peasants’ Revolt</strong>.</p><p>Written by Henry Knighton, an Augustinian canon at wealthy Leicester Abbey, the extract provides authentic Midlands eyewitness testimony. Even his biased outrage calling workers \"proud and stubborn\" increases its utility by exposing panicked landlords’ resentment. At its date, this monastic chronicle ignores poorer peasants’ grief and royal clean-up writs, yet overall it offers vivid proof of post-plague economic change.</p>",
-          "scaffolding": {
-            "acronym": "Content + Own Knowledge + Provenance (at Date) + Verdict • 10 mins",
-            "button_label": "Starters & Connectives",
-            "sentence_starters": [
-              "This source is highly useful for studying... because its content reveals...",
-              "From my contextual knowledge of this period, this accurately reflects...",
-              "Evaluating its provenance at its exact date, the author’s purpose was..."
-            ],
-            "connectives_label": "Analytical Connectives",
-            "connectives_bank": [
-              "Specifically",
-              "From contextual knowledge",
-              "Regarding provenance",
-              "However, at its date",
-              "Overall"
-            ],
-            "vocab_bank": [
-              "Black Death",
-              "Buboes",
-              "Pneumonic plague",
-              "Flagellants",
-              "Herbal posies",
-              "Quarantine",
-              "Statute of Labourers",
-              "Peasants’ Revolt"
-            ]
           },
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Simple Description",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Basic Surface Detail)",
-              "text": "<p>Source B is useful because Henry Knighton writes about how deadly the Black Death was in 1349. He explains that over 380 people died in one Leicester parish, animals strayed in the fields, and surviving workers demanded double wages.</p>",
-              "verdict": "Level 1 (2/8) — Describes basic details on the surface without linking provenance or detailed contextual knowledge."
+          {
+            "id": "aqa_health_people_l4_q4",
+            "tariff": "16 marks + 4 SPaG",
+            "type": "aqa_factors_16_spag",
+            "question_type": "AQA Paper 2A Q4: Factor Evaluation Essay (16m + 4 SPaG)",
+            "marks": 16,
+            "spag_marks": 4,
+            "time_minutes": 25,
+            "paperCode": "AQA Paper 2A (8145/2A/A)",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Era Workbook • Part 1 (pp. 13–14 Dedicated Essay Spread)",
+            "provenance_pill": "★ High-Yield Forecast",
+            "question": "Q4. Has religion been the main factor in the development of medicine in Britain since c1000? Explain your answer with reference to religion and other factors. [16 marks + 4 SPaG]",
+            "prompt": "Evaluate the named factor + alternative AQA factor(s) in depth across 2+ chronological eras (c1000–Present), showing how factors interacted + sustained verdict (+4 SPaG).",
+            "examiner_tip": "AQA Paper 2A Q4 (16+4m) Top Band (~460–560w): Keep public health essays strictly on public health (penicillin/plastic surgery score 0 marks there!), skip zero-mark introductions, span 2+ eras, and link factors directly!",
+            "model": "<p>Religion was a dominant force in medieval Britain (c1000–c1500), yet across the entire millennium since c1000 it was neither consistently progressive nor the main driver of medical change. In the Middle Ages, religion was double-edged. Christian charity founded over 1,100 English hospitals such as St Bartholomew’s (1123), monastic libraries copied ancient texts, and abbeys like Canterbury (1165) built clean lead conduits and flushing <em>rere-dorters</em>, while Islamic duty inspired Baghdad’s <em>bimaristans</em>, Rhazes, and Avicenna. Yet Christian orthodoxy froze theory for centuries: because Galen praised one Creator, universities taught his animal-anatomy errors as sacred truth, restricted human dissection, imprisoned critic Roger Bacon (1260s), and met the 1348 Black Death with prayer and flagellants rather than investigation.</p><p>From the Renaissance onwards, <strong>Science and Technology</strong>—closely partnered with <strong>Role of the Individual</strong>—overtook religion as the decisive engine of discovery. Gutenberg’s printing press broke Church control over books, spreading Andreas Vesalius’s human dissections (1543) and William Harvey’s blood circulation proof (1628). In the nineteenth century, high-powered microscopes and chemical dyes enabled Louis Pasteur’s <strong>Germ Theory (1861)</strong> and Robert Koch’s isolation of anthrax, tuberculosis, and cholera bacteria (1876–83). Science directly unlocked Joseph Lister’s carbolic antiseptics (1865), Paul Ehrlich’s Salvarsan 606 (1909), DNA genetics (1953), and CT/MRI scanners, even as individuals like Edward Jenner (1796) and James Simpson (1847) defeated religious opposition.</p><p>Yet scientific breakthroughs still depended on <strong>Government</strong> and <strong>War</strong> to deliver nationwide survival. Snow’s 1854 cholera map changed little until the 1858 Great Stink and 1867 Reform Act prompted Disraeli’s compulsory <strong>1875 Public Health Act</strong> and Bazalgette’s sewers, ending <em>laissez-faire</em>. Similarly, Alexander Fleming’s 1928 penicillin remained unused until Second World War urgency and $80 million in US government loans helped Florey and Chain deliver 2.3 million D-Day doses (1944), while wartime solidarity produced the 1942 Beveridge Report and Bevan’s free <strong>NHS (1948)</strong>.</p><p>In conclusion, religion defined medieval care and preservation while restricting anatomical inquiry, so it has not been the main factor since c1000. Instead, Science and Technology supplied the breakthroughs in understanding and curing disease, while Government—spurred by War and Individuals—turned laboratory science into nationwide health.</p>",
+            "scaffolding": {
+              "acronym": "Named Factor + Alternative AQA Factor(s) • 2+ Eras • Factor Interaction + Verdict • 25 mins",
+              "button_label": "Starters & Connectives",
+              "sentence_starters": [
+                "The named factor played a major role across British medical history, seen clearly when...",
+                "Crucially, however, this factor depended on [Science / Government / War / Individuals] to...",
+                "In conclusion, while [Factor A] acted as a vital catalyst, [Factor B] proved the main factor overall because..."
+              ],
+              "connectives_label": "Evaluative Connectives",
+              "connectives_bank": [
+                "Crucially, however",
+                "Interlocking with this",
+                "Across these eras",
+                "Without this foundation",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Black Death",
+                "Buboes",
+                "Pneumonic plague",
+                "Flagellants",
+                "Herbal posies",
+                "Quarantine",
+                "Statute of Labourers",
+                "Peasants’ Revolt"
+              ]
             },
-            "tier_5m": {
-              "title": "5/8 Developed Utility",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Developed Content & Context)",
-              "text": "<p>Source B is useful because Knighton gives eyewitness proof of massive mortality—over 380 deaths in one Leicester parish—alongside untended livestock and surviving labourers refusing work \"except for double wages.\" Contextual knowledge confirms 30–40% of England died, sparking the 1351 Statute of Labourers and contributing to the 1381 Peasants’ Revolt.</p><p>Written by a Leicester Abbey canon, his angry tone calling workers \"proud and stubborn\" reflects elite landlord alarm at feudal decline, though it omits peasant suffering and public health rules.</p>",
-              "verdict": "Level 3 (5/8) — Evaluates content with accurate own knowledge and touches provenance, needing sharper date-anchored judgement."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 Exam ★",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (AQA 8/8 Benchmark)",
-              "badge": "Printed Workbook WAGOLL",
-              "text": "<p>Source B is very useful for showing both the demographic shock and social upheaval caused by the Black Death. Knighton records over 380 deaths in one Leicester parish, straying livestock, and labourers demanding \"double wages.\" Contextual knowledge confirms 30–40% of England—up to two million people—perished in 1348–50, creating acute labour shortages that weakened feudal serfdom, prompted Parliament’s <strong>1351 Statute of Labourers</strong> to freeze pay, and fuelled the <strong>1381 Peasants’ Revolt</strong>.</p><p>Written by Henry Knighton, an Augustinian canon at wealthy Leicester Abbey, the extract provides authentic Midlands eyewitness testimony. Even his biased outrage calling workers \"proud and stubborn\" increases its utility by exposing panicked landlords’ resentment. At its date, this monastic chronicle ignores poorer peasants’ grief and royal clean-up writs, yet overall it offers vivid proof of post-plague economic change.</p>",
-              "verdict": "Level 4 (8/8) — Complex, date-anchored evaluation combining specific source content, rich own knowledge, nuanced provenance, and a sustained verdict."
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4/16 Basic Factor List",
+                "score": "4 / 16 + 1 SPaG",
+                "level": "Level 1 (Simple Assertions)",
+                "text": "<p>Religion was very important in medieval medicine because the Christian Church ran over 1,100 hospitals like St Bartholomew’s and monks copied ancient medical books by hand. However, religion also slowed medicine down because the Church supported Galen’s ideas, banned human dissection, and imprisoned Roger Bacon when he called for experiments. During the 1348 Black Death, people prayed and whipped themselves instead of looking for real medical causes.</p><p>Later on, other factors mattered much more than religion. Science and technology brought the printing press, microscopes, Louis Pasteur’s Germ Theory in 1861, and penicillin in the twentieth century. Also, the British government passed the 1875 Public Health Act and created the NHS in 1948, which did far more to improve health than religion.</p>",
+                "verdict": "Level 1 (4/16) — Mentions factors briefly without chronological depth, specific evidence, or factor interaction."
+              },
+              "tier_10m": {
+                "title": "10/16 Multi-Factor Analysis",
+                "score": "10 / 16 + 3 SPaG",
+                "level": "Level 3 (Developed Evaluation)",
+                "text": "<p>Religion was a major force in medieval Britain, acting both positively and negatively. Christian teachings inspired over 1,100 English hospitals offering \"care, not cure\" alongside clean monastic waterworks like Canterbury Priory (1165), while monks copied Greek and Arabic manuscripts. Islamic faith similarly encouraged Baghdad’s <em>bimaristans</em> and scholars like Rhazes and Avicenna. However, the Christian Church also hindered progress by endorsing Galen’s flawed animal anatomy, restricting human dissection, and imprisoning Roger Bacon in the 1260s, while driving 1348 flagellants rather than scientific investigation.</p><p>From 1500 onwards, Science and Technology and Individuals overtook religion. Gutenberg’s printing press spread Vesalius’s 1543 dissections and Harvey’s 1628 circulation proof outside Church control. In the nineteenth century, improved microscopes allowed Louis Pasteur to prove Germ Theory (1861) and Robert Koch to isolate anthrax, tuberculosis, and cholera microbes (1876–83), unlocking Lister’s carbolic surgery (1865) and Ehrlich’s Salvarsan 606 (1909). Pioneers like Jenner (1796) and Simpson (1847) also overcame religious objections.</p><p>Meanwhile, Government and War scaled science across Britain. After laissez-faire delayed action, the 1858 Great Stink and 1867 Reform Act led to the compulsory 1875 Public Health Act and Bazalgette’s London sewers. Later, Second World War urgency funded US penicillin mass production (1944) and paved the way for Beveridge (1942) and the 1948 NHS. Overall, religion shaped medieval care, but Science and Government drove modern progress.</p>",
+                "verdict": "Level 3 (10/16) — Evaluates multiple factors across eras with named evidence, needing sharper analysis of how factors enabled each other."
+              },
+              "tier_16m": {
+                "title": "16/16 + 4 SPaG Grade 9 ★",
+                "score": "16 / 16 + 4 SPaG",
+                "level": "Level 4 (AQA 16+4 Benchmark)",
+                "badge": "Printed Workbook WAGOLL",
+                "text": "<p>Religion was a dominant force in medieval Britain (c1000–c1500), yet across the entire millennium since c1000 it was neither consistently progressive nor the main driver of medical change. In the Middle Ages, religion was double-edged. Christian charity founded over 1,100 English hospitals such as St Bartholomew’s (1123), monastic libraries copied ancient texts, and abbeys like Canterbury (1165) built clean lead conduits and flushing <em>rere-dorters</em>, while Islamic duty inspired Baghdad’s <em>bimaristans</em>, Rhazes, and Avicenna. Yet Christian orthodoxy froze theory for centuries: because Galen praised one Creator, universities taught his animal-anatomy errors as sacred truth, restricted human dissection, imprisoned critic Roger Bacon (1260s), and met the 1348 Black Death with prayer and flagellants rather than investigation.</p><p>From the Renaissance onwards, <strong>Science and Technology</strong>—closely partnered with <strong>Role of the Individual</strong>—overtook religion as the decisive engine of discovery. Gutenberg’s printing press broke Church control over books, spreading Andreas Vesalius’s human dissections (1543) and William Harvey’s blood circulation proof (1628). In the nineteenth century, high-powered microscopes and chemical dyes enabled Louis Pasteur’s <strong>Germ Theory (1861)</strong> and Robert Koch’s isolation of anthrax, tuberculosis, and cholera bacteria (1876–83). Science directly unlocked Joseph Lister’s carbolic antiseptics (1865), Paul Ehrlich’s Salvarsan 606 (1909), DNA genetics (1953), and CT/MRI scanners, even as individuals like Edward Jenner (1796) and James Simpson (1847) defeated religious opposition.</p><p>Yet scientific breakthroughs still depended on <strong>Government</strong> and <strong>War</strong> to deliver nationwide survival. Snow’s 1854 cholera map changed little until the 1858 Great Stink and 1867 Reform Act prompted Disraeli’s compulsory <strong>1875 Public Health Act</strong> and Bazalgette’s sewers, ending <em>laissez-faire</em>. Similarly, Alexander Fleming’s 1928 penicillin remained unused until Second World War urgency and $80 million in US government loans helped Florey and Chain deliver 2.3 million D-Day doses (1944), while wartime solidarity produced the 1942 Beveridge Report and Bevan’s free <strong>NHS (1948)</strong>.</p><p>In conclusion, religion defined medieval care and preservation while restricting anatomical inquiry, so it has not been the main factor since c1000. Instead, Science and Technology supplied the breakthroughs in understanding and curing disease, while Government—spurred by War and Individuals—turned laboratory science into nationwide health.</p>",
+                "verdict": "Level 4 (16/16 + 4 SPaG) — Complex, sustained evaluation across 2+ chronological eras demonstrating factor interaction and a decisive, precisely written verdict."
+              }
             }
           }
-        },
-        {
-          "id": "aqa_health_people_l4_q4",
-          "tariff": "16 marks + 4 SPaG",
-          "type": "aqa_factors_16_spag",
-          "question_type": "AQA Paper 2A Q4: Factor Evaluation Essay (16m + 4 SPaG)",
-          "marks": 16,
-          "spag_marks": 4,
-          "time_minutes": 25,
-          "paperCode": "AQA Paper 2A (8145/2A/A)",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Era Workbook • Part 1 (pp. 13–14 Dedicated Essay Spread)",
-          "provenance_pill": "★ High-Yield Forecast",
-          "question": "Q4. Has religion been the main factor in the development of medicine in Britain since c1000? Explain your answer with reference to religion and other factors. [16 marks + 4 SPaG]",
-          "prompt": "Evaluate the named factor + alternative AQA factor(s) in depth across 2+ chronological eras (c1000–Present), showing how factors interacted + sustained verdict (+4 SPaG).",
-          "examiner_tip": "AQA Paper 2A Q4 (16+4m) Top Band (~460–560w): Keep public health essays strictly on public health (penicillin/plastic surgery score 0 marks there!), skip zero-mark introductions, span 2+ eras, and link factors directly!",
-          "model": "<p>Religion was a dominant force in medieval Britain (c1000–c1500), yet across the entire millennium since c1000 it was neither consistently progressive nor the main driver of medical change. In the Middle Ages, religion was double-edged. Christian charity founded over 1,100 English hospitals such as St Bartholomew’s (1123), monastic libraries copied ancient texts, and abbeys like Canterbury (1165) built clean lead conduits and flushing <em>rere-dorters</em>, while Islamic duty inspired Baghdad’s <em>bimaristans</em>, Rhazes, and Avicenna. Yet Christian orthodoxy froze theory for centuries: because Galen praised one Creator, universities taught his animal-anatomy errors as sacred truth, restricted human dissection, imprisoned critic Roger Bacon (1260s), and met the 1348 Black Death with prayer and flagellants rather than investigation.</p><p>From the Renaissance onwards, <strong>Science and Technology</strong>—closely partnered with <strong>Role of the Individual</strong>—overtook religion as the decisive engine of discovery. Gutenberg’s printing press broke Church control over books, spreading Andreas Vesalius’s human dissections (1543) and William Harvey’s blood circulation proof (1628). In the nineteenth century, high-powered microscopes and chemical dyes enabled Louis Pasteur’s <strong>Germ Theory (1861)</strong> and Robert Koch’s isolation of anthrax, tuberculosis, and cholera bacteria (1876–83). Science directly unlocked Joseph Lister’s carbolic antiseptics (1865), Paul Ehrlich’s Salvarsan 606 (1909), DNA genetics (1953), and CT/MRI scanners, even as individuals like Edward Jenner (1796) and James Simpson (1847) defeated religious opposition.</p><p>Yet scientific breakthroughs still depended on <strong>Government</strong> and <strong>War</strong> to deliver nationwide survival. Snow’s 1854 cholera map changed little until the 1858 Great Stink and 1867 Reform Act prompted Disraeli’s compulsory <strong>1875 Public Health Act</strong> and Bazalgette’s sewers, ending <em>laissez-faire</em>. Similarly, Alexander Fleming’s 1928 penicillin remained unused until Second World War urgency and $80 million in US government loans helped Florey and Chain deliver 2.3 million D-Day doses (1944), while wartime solidarity produced the 1942 Beveridge Report and Bevan’s free <strong>NHS (1948)</strong>.</p><p>In conclusion, religion defined medieval care and preservation while restricting anatomical inquiry, so it has not been the main factor since c1000. Instead, Science and Technology supplied the breakthroughs in understanding and curing disease, while Government—spurred by War and Individuals—turned laboratory science into nationwide health.</p>",
-          "scaffolding": {
-            "acronym": "Named Factor + Alternative AQA Factor(s) • 2+ Eras • Factor Interaction + Verdict • 25 mins",
-            "button_label": "Starters & Connectives",
-            "sentence_starters": [
-              "The named factor played a major role across British medical history, seen clearly when...",
-              "Crucially, however, this factor depended on [Science / Government / War / Individuals] to...",
-              "In conclusion, while [Factor A] acted as a vital catalyst, [Factor B] proved the main factor overall because..."
-            ],
-            "connectives_label": "Evaluative Connectives",
-            "connectives_bank": [
-              "Crucially, however",
-              "Interlocking with this",
-              "Across these eras",
-              "Without this foundation",
-              "In conclusion"
-            ],
-            "vocab_bank": [
-              "Black Death",
-              "Buboes",
-              "Pneumonic plague",
-              "Flagellants",
-              "Herbal posies",
-              "Quarantine",
-              "Statute of Labourers",
-              "Peasants’ Revolt"
-            ]
-          },
-          "model_tiers": {
-            "tier_4m": {
-              "title": "4/16 Basic Factor List",
-              "score": "4 / 16 + 1 SPaG",
-              "level": "Level 1 (Simple Assertions)",
-              "text": "<p>Religion was very important in medieval medicine because the Christian Church ran over 1,100 hospitals like St Bartholomew’s and monks copied ancient medical books by hand. However, religion also slowed medicine down because the Church supported Galen’s ideas, banned human dissection, and imprisoned Roger Bacon when he called for experiments. During the 1348 Black Death, people prayed and whipped themselves instead of looking for real medical causes.</p><p>Later on, other factors mattered much more than religion. Science and technology brought the printing press, microscopes, Louis Pasteur’s Germ Theory in 1861, and penicillin in the twentieth century. Also, the British government passed the 1875 Public Health Act and created the NHS in 1948, which did far more to improve health than religion.</p>",
-              "verdict": "Level 1 (4/16) — Mentions factors briefly without chronological depth, specific evidence, or factor interaction."
-            },
-            "tier_10m": {
-              "title": "10/16 Multi-Factor Analysis",
-              "score": "10 / 16 + 3 SPaG",
-              "level": "Level 3 (Developed Evaluation)",
-              "text": "<p>Religion was a major force in medieval Britain, acting both positively and negatively. Christian teachings inspired over 1,100 English hospitals offering \"care, not cure\" alongside clean monastic waterworks like Canterbury Priory (1165), while monks copied Greek and Arabic manuscripts. Islamic faith similarly encouraged Baghdad’s <em>bimaristans</em> and scholars like Rhazes and Avicenna. However, the Christian Church also hindered progress by endorsing Galen’s flawed animal anatomy, restricting human dissection, and imprisoning Roger Bacon in the 1260s, while driving 1348 flagellants rather than scientific investigation.</p><p>From 1500 onwards, Science and Technology and Individuals overtook religion. Gutenberg’s printing press spread Vesalius’s 1543 dissections and Harvey’s 1628 circulation proof outside Church control. In the nineteenth century, improved microscopes allowed Louis Pasteur to prove Germ Theory (1861) and Robert Koch to isolate anthrax, tuberculosis, and cholera microbes (1876–83), unlocking Lister’s carbolic surgery (1865) and Ehrlich’s Salvarsan 606 (1909). Pioneers like Jenner (1796) and Simpson (1847) also overcame religious objections.</p><p>Meanwhile, Government and War scaled science across Britain. After laissez-faire delayed action, the 1858 Great Stink and 1867 Reform Act led to the compulsory 1875 Public Health Act and Bazalgette’s London sewers. Later, Second World War urgency funded US penicillin mass production (1944) and paved the way for Beveridge (1942) and the 1948 NHS. Overall, religion shaped medieval care, but Science and Government drove modern progress.</p>",
-              "verdict": "Level 3 (10/16) — Evaluates multiple factors across eras with named evidence, needing sharper analysis of how factors enabled each other."
-            },
-            "tier_16m": {
-              "title": "16/16 + 4 SPaG Grade 9 ★",
-              "score": "16 / 16 + 4 SPaG",
-              "level": "Level 4 (AQA 16+4 Benchmark)",
-              "badge": "Printed Workbook WAGOLL",
-              "text": "<p>Religion was a dominant force in medieval Britain (c1000–c1500), yet across the entire millennium since c1000 it was neither consistently progressive nor the main driver of medical change. In the Middle Ages, religion was double-edged. Christian charity founded over 1,100 English hospitals such as St Bartholomew’s (1123), monastic libraries copied ancient texts, and abbeys like Canterbury (1165) built clean lead conduits and flushing <em>rere-dorters</em>, while Islamic duty inspired Baghdad’s <em>bimaristans</em>, Rhazes, and Avicenna. Yet Christian orthodoxy froze theory for centuries: because Galen praised one Creator, universities taught his animal-anatomy errors as sacred truth, restricted human dissection, imprisoned critic Roger Bacon (1260s), and met the 1348 Black Death with prayer and flagellants rather than investigation.</p><p>From the Renaissance onwards, <strong>Science and Technology</strong>—closely partnered with <strong>Role of the Individual</strong>—overtook religion as the decisive engine of discovery. Gutenberg’s printing press broke Church control over books, spreading Andreas Vesalius’s human dissections (1543) and William Harvey’s blood circulation proof (1628). In the nineteenth century, high-powered microscopes and chemical dyes enabled Louis Pasteur’s <strong>Germ Theory (1861)</strong> and Robert Koch’s isolation of anthrax, tuberculosis, and cholera bacteria (1876–83). Science directly unlocked Joseph Lister’s carbolic antiseptics (1865), Paul Ehrlich’s Salvarsan 606 (1909), DNA genetics (1953), and CT/MRI scanners, even as individuals like Edward Jenner (1796) and James Simpson (1847) defeated religious opposition.</p><p>Yet scientific breakthroughs still depended on <strong>Government</strong> and <strong>War</strong> to deliver nationwide survival. Snow’s 1854 cholera map changed little until the 1858 Great Stink and 1867 Reform Act prompted Disraeli’s compulsory <strong>1875 Public Health Act</strong> and Bazalgette’s sewers, ending <em>laissez-faire</em>. Similarly, Alexander Fleming’s 1928 penicillin remained unused until Second World War urgency and $80 million in US government loans helped Florey and Chain deliver 2.3 million D-Day doses (1944), while wartime solidarity produced the 1942 Beveridge Report and Bevan’s free <strong>NHS (1948)</strong>.</p><p>In conclusion, religion defined medieval care and preservation while restricting anatomical inquiry, so it has not been the main factor since c1000. Instead, Science and Technology supplied the breakthroughs in understanding and curing disease, while Government—spurred by War and Individuals—turned laboratory science into nationwide health.</p>",
-              "verdict": "Level 4 (16/16 + 4 SPaG) — Complex, sustained evaluation across 2+ chronological eras demonstrating factor interaction and a decisive, precisely written verdict."
-            }
-          }
-        }
-      ],
+        ]
+      },
       "teacher_notes": {
         "primer": "In KT 1.4, pupils explain medieval beliefs about the causes of the Black Death (1348–1349), religious and medical treatments and prevention attempts, and its profound social, economic, and public health consequences.",
         "curriculum_link": "1.4 The Black Death in Britain, 1348–1349: Beliefs about causes of the Black Death (God, planets, miasma, humours); Treatments, prevention attempts (flagellants, quarantine, herbal posies), and social/public health impact. (AQA Paper 2 Sec A 8145/2A/A: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
@@ -6888,144 +6908,149 @@ const unitData = {
           "explanation": "Better knowledge of body structure could not prevent disease or sepsis while infection causes remained unknown."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "aqa_health_people_l5_q2",
-          "tariff": "8 marks",
-          "type": "aqa_significance_8",
-          "question_type": "AQA Paper 2A Q2: Significance Over Time (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/A)",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Era Workbook • Part 2 (p. 5)",
-          "provenance_pill": "★ High-Yield Forecast",
-          "question": "Q2. Explain the significance of William Harvey’s work in the development of medicine in Britain. [8 marks]",
-          "prompt": "Explain at least TWO aspects of significance: short-term impact at the time AND long-term impact across later centuries.",
-          "examiner_tip": "AQA Paper 2A Q2 (8m) Top Band (~240–280w): Significance is NOT biography—analyse both immediate short-term limits and long-term impact across later centuries!",
-          "model": "<p>In the short term, William Harvey was profoundly significant for disproving fourteen centuries of Galenic physiology. By dissecting cold-blooded lizards, measuring heart output, and demonstrating one-way forearm vein valves in <em>De Motu Cordis</em> (1628), he proved the heart pumped one fixed blood supply around a closed loop—shattering Galen’s claim that the liver constantly made blood. Immediate clinical impact stayed limited, however: conservative doctors mocked him as \"crack-brained,\" capillaries remained unseen until Marcello Malpighi (1661), and physicians still bled Charles II in 1685.</p><p>Over the longer term, Harvey reshaped medical method and emergency care. His repeatable experimental tests inspired the Royal Society (1660) and John Hunter’s scientific surgery. Without knowing closed circulation existed, Karl Landsteiner’s ABO blood groups (1901), Oswald Robertson’s 1917 blood banks, and Christiaan Barnard’s 1967 heart transplant could never have worked.</p>",
-          "scaffolding": {
-            "acronym": "Short-Term Impact (At Time) + Long-Term Legacy (Later Centuries) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "sentence_starters": [
-              "In the short term, this breakthrough was significant because...",
-              "However, its immediate impact remained limited because...",
-              "Over the longer term, its significance grew dramatically as..."
-            ],
-            "connectives_label": "Significance Connectives",
-            "connectives_bank": [
-              "In the short term",
-              "Over later centuries",
-              "This unlocked",
-              "Consequently",
-              "Long-term legacy"
-            ],
-            "vocab_bank": [
-              "Renaissance",
-              "Printing press",
-              "Royal Society",
-              "Scientific method",
-              "Andreas Vesalius",
-              "Ambroise Paré",
-              "William Harvey",
-              "Ligatures"
-            ]
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2A (8145/2A/A) Exam Practice",
+        "tariff": "8 marks + 8 marks",
+        "paper_code": "8145/2A/A",
+        "questions": [
+          {
+            "id": "aqa_health_people_l5_q2",
+            "tariff": "8 marks",
+            "type": "aqa_significance_8",
+            "question_type": "AQA Paper 2A Q2: Significance Over Time (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/A)",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Era Workbook • Part 2 (p. 5)",
+            "provenance_pill": "★ High-Yield Forecast",
+            "question": "Q2. Explain the significance of William Harvey’s work in the development of medicine in Britain. [8 marks]",
+            "prompt": "Explain at least TWO aspects of significance: short-term impact at the time AND long-term impact across later centuries.",
+            "examiner_tip": "AQA Paper 2A Q2 (8m) Top Band (~240–280w): Significance is NOT biography—analyse both immediate short-term limits and long-term impact across later centuries!",
+            "model": "<p>In the short term, William Harvey was profoundly significant for disproving fourteen centuries of Galenic physiology. By dissecting cold-blooded lizards, measuring heart output, and demonstrating one-way forearm vein valves in <em>De Motu Cordis</em> (1628), he proved the heart pumped one fixed blood supply around a closed loop—shattering Galen’s claim that the liver constantly made blood. Immediate clinical impact stayed limited, however: conservative doctors mocked him as \"crack-brained,\" capillaries remained unseen until Marcello Malpighi (1661), and physicians still bled Charles II in 1685.</p><p>Over the longer term, Harvey reshaped medical method and emergency care. His repeatable experimental tests inspired the Royal Society (1660) and John Hunter’s scientific surgery. Without knowing closed circulation existed, Karl Landsteiner’s ABO blood groups (1901), Oswald Robertson’s 1917 blood banks, and Christiaan Barnard’s 1967 heart transplant could never have worked.</p>",
+            "scaffolding": {
+              "acronym": "Short-Term Impact (At Time) + Long-Term Legacy (Later Centuries) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "sentence_starters": [
+                "In the short term, this breakthrough was significant because...",
+                "However, its immediate impact remained limited because...",
+                "Over the longer term, its significance grew dramatically as..."
+              ],
+              "connectives_label": "Significance Connectives",
+              "connectives_bank": [
+                "In the short term",
+                "Over later centuries",
+                "This unlocked",
+                "Consequently",
+                "Long-term legacy"
+              ],
+              "vocab_bank": [
+                "Renaissance",
+                "Printing press",
+                "Royal Society",
+                "Scientific method",
+                "Andreas Vesalius",
+                "Ambroise Paré",
+                "William Harvey",
+                "Ligatures"
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic Narrative",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Assertion)",
+                "text": "<p>William Harvey was significant because he published a book in 1628 proving that the heart pumps blood around the body in one circuit. This proved Galen was wrong when he claimed the liver constantly made new blood, although ordinary doctors mocked Harvey at first.</p>",
+                "verdict": "Level 1 (2/8) — Lists basic facts without analysing short-term vs long-term significance."
+              },
+              "tier_5m": {
+                "title": "5/8 Developed Significance",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Developed Explanation)",
+                "text": "<p>In the short term, William Harvey’s 1628 book <em>De Motu Cordis</em> was significant because he used cold-blooded animal tests and forearm vein-valve experiments to prove the heart pumped one fixed blood supply, shattering Galen’s 1,400-year physiology. However, conservative doctors called him \"crack-brained,\" capillaries remained unseen until 1661, and bloodletting continued on Charles II in 1685.</p><p>In the long term, Harvey’s repeatable scientific method shaped the Royal Society (1660) and John Hunter’s surgical experiments, while understanding blood circulation later made modern blood transfusions and heart transplants possible.</p>",
+                "verdict": "Level 3 (5/8) — Explains both short-term and long-term impact accurately, needing deeper connection across centuries."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (AQA 8/8 Benchmark)",
+                "badge": "Printed Workbook WAGOLL",
+                "text": "<p>In the short term, William Harvey was profoundly significant for disproving fourteen centuries of Galenic physiology. By dissecting cold-blooded lizards, measuring heart output, and demonstrating one-way forearm vein valves in <em>De Motu Cordis</em> (1628), he proved the heart pumped one fixed blood supply around a closed loop—shattering Galen’s claim that the liver constantly made blood. Immediate clinical impact stayed limited, however: conservative doctors mocked him as \"crack-brained,\" capillaries remained unseen until Marcello Malpighi (1661), and physicians still bled Charles II in 1685.</p><p>Over the longer term, Harvey reshaped medical method and emergency care. His repeatable experimental tests inspired the Royal Society (1660) and John Hunter’s scientific surgery. Without knowing closed circulation existed, Karl Landsteiner’s ABO blood groups (1901), Oswald Robertson’s 1917 blood banks, and Christiaan Barnard’s 1967 heart transplant could never have worked.</p>",
+                "verdict": "Level 4 (8/8) — Complex analysis tracing both immediate impact/limits and long-term legacy across later medical eras."
+              }
+            }
           },
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic Narrative",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Simple Assertion)",
-              "text": "<p>William Harvey was significant because he published a book in 1628 proving that the heart pumps blood around the body in one circuit. This proved Galen was wrong when he claimed the liver constantly made new blood, although ordinary doctors mocked Harvey at first.</p>",
-              "verdict": "Level 1 (2/8) — Lists basic facts without analysing short-term vs long-term significance."
+          {
+            "id": "aqa_health_people_l5_q3",
+            "tariff": "8 marks",
+            "type": "aqa_compare_8",
+            "question_type": "AQA Paper 2A Q3: Cross-Period Comparison (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/A)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "provenance_pill": "AQA 8145/2A/A Style",
+            "question": "Q3. Compare medieval surgery and Renaissance surgery under Ambroise Paré. In what ways were they similar? [8 marks]",
+            "prompt": "Develop TWO clear comparisons anchored in named evidence from BOTH eras and placed in wider historical context.",
+            "examiner_tip": "AQA Paper 2A Q3 (8m) Top Band (~230–270w): Compare BOTH periods side-by-side inside thematic paragraphs (causes, cures, government action, public reaction)—never write two chronological lists!",
+            "model": "<p>One key similarity between medieval surgery and Renaissance surgery under Ambroise Paré was how <strong>battlefield trauma drove practical innovation faster than university theory</strong>. English surgeons like John of Arderne learned real wound care during the Hundred Years’ War—recording cleanliness and painkilling ointments in <em>Practica</em> (1376)—just as French army surgeon Paré improvised egg-yolk, rose-oil, and turpentine ointment at the 1536 Siege of Turin before printing <em>Works on Surgery</em> (1575). Urgent wartime injuries forced practical skill ahead of Latin textbooks.</p><p>A second clear similarity lay in the <strong>unconquered barriers of pain, shock, and infection</strong>. Even though Paré replaced red-hot cautery with silk ligatures and designed prosthetic limbs, neither era possessed safe anaesthetics or knowledge of germs. Operations in 1575 remained agonising speed races, and unwashed silk ligatures carried deadly sepsis until chloroform (1847) and Lister’s antiseptics (1865).</p>",
+            "scaffolding": {
+              "acronym": "2 Developed Direct Comparisons • Named Evidence From Both Eras • 10 mins",
+              "button_label": "Starters & Connectives",
+              "sentence_starters": [
+                "One clear comparison between both periods lay in..., shown in the earlier era by...",
+                "In the later period, similarly (or by contrast), evidence shows...",
+                "In the broader historical context of both periods, this mattered because..."
+              ],
+              "connectives_label": "Comparison Connectives",
+              "connectives_bank": [
+                "By contrast",
+                "Similarly",
+                "Whereas",
+                "In the wider context of",
+                "Both eras shared"
+              ],
+              "vocab_bank": [
+                "Renaissance",
+                "Printing press",
+                "Royal Society",
+                "Scientific method",
+                "Andreas Vesalius",
+                "Ambroise Paré",
+                "William Harvey",
+                "Ligatures"
+              ]
             },
-            "tier_5m": {
-              "title": "5/8 Developed Significance",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Developed Explanation)",
-              "text": "<p>In the short term, William Harvey’s 1628 book <em>De Motu Cordis</em> was significant because he used cold-blooded animal tests and forearm vein-valve experiments to prove the heart pumped one fixed blood supply, shattering Galen’s 1,400-year physiology. However, conservative doctors called him \"crack-brained,\" capillaries remained unseen until 1661, and bloodletting continued on Charles II in 1685.</p><p>In the long term, Harvey’s repeatable scientific method shaped the Royal Society (1660) and John Hunter’s surgical experiments, while understanding blood circulation later made modern blood transfusions and heart transplants possible.</p>",
-              "verdict": "Level 3 (5/8) — Explains both short-term and long-term impact accurately, needing deeper connection across centuries."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 Exam ★",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (AQA 8/8 Benchmark)",
-              "badge": "Printed Workbook WAGOLL",
-              "text": "<p>In the short term, William Harvey was profoundly significant for disproving fourteen centuries of Galenic physiology. By dissecting cold-blooded lizards, measuring heart output, and demonstrating one-way forearm vein valves in <em>De Motu Cordis</em> (1628), he proved the heart pumped one fixed blood supply around a closed loop—shattering Galen’s claim that the liver constantly made blood. Immediate clinical impact stayed limited, however: conservative doctors mocked him as \"crack-brained,\" capillaries remained unseen until Marcello Malpighi (1661), and physicians still bled Charles II in 1685.</p><p>Over the longer term, Harvey reshaped medical method and emergency care. His repeatable experimental tests inspired the Royal Society (1660) and John Hunter’s scientific surgery. Without knowing closed circulation existed, Karl Landsteiner’s ABO blood groups (1901), Oswald Robertson’s 1917 blood banks, and Christiaan Barnard’s 1967 heart transplant could never have worked.</p>",
-              "verdict": "Level 4 (8/8) — Complex analysis tracing both immediate impact/limits and long-term legacy across later medical eras."
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Comparison",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Comparison)",
+                "text": "<p>Medieval surgery and Renaissance surgery under Ambroise Paré were similar because warfare forced surgeons to learn practical skills treating battlefield wounds. Also, neither medieval surgeons nor Paré had safe anaesthetics or knew about germs, so patients still died from pain and infection.</p>",
+                "verdict": "Level 1 (2/8) — Spots one simple surface comparison without specific historical detail or wider context."
+              },
+              "tier_5m": {
+                "title": "5/8 Developed Comparison",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Two Developed Comparisons)",
+                "text": "<p>Firstly, both medieval surgeons like John of Arderne in the Hundred Years’ War and Renaissance surgeon Ambroise Paré at the 1536 Siege of Turin developed practical wound treatments on battlefields faster than university lectures. Medieval healers tried wine and opium sponges, while Paré improvised egg-yolk ointment, silk ligatures, and mechanical prosthetics.</p><p>Secondly, despite Paré ending boiling oil and cauterisation, both eras still faced the same deadly surgical barriers: patients screamed without safe general anaesthetics, and unwashed tools or silk threads carried fatal bacteria into deep wounds.</p>",
+                "verdict": "Level 3 (5/8) — Develops two clear cross-period comparisons with named evidence, needing broader contextual framing."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (AQA 8/8 Benchmark)",
+                "badge": "Printed Workbook WAGOLL",
+                "text": "<p>One key similarity between medieval surgery and Renaissance surgery under Ambroise Paré was how <strong>battlefield trauma drove practical innovation faster than university theory</strong>. English surgeons like John of Arderne learned real wound care during the Hundred Years’ War—recording cleanliness and painkilling ointments in <em>Practica</em> (1376)—just as French army surgeon Paré improvised egg-yolk, rose-oil, and turpentine ointment at the 1536 Siege of Turin before printing <em>Works on Surgery</em> (1575). Urgent wartime injuries forced practical skill ahead of Latin textbooks.</p><p>A second clear similarity lay in the <strong>unconquered barriers of pain, shock, and infection</strong>. Even though Paré replaced red-hot cautery with silk ligatures and designed prosthetic limbs, neither era possessed safe anaesthetics or knowledge of germs. Operations in 1575 remained agonising speed races, and unwashed silk ligatures carried deadly sepsis until chloroform (1847) and Lister’s antiseptics (1865).</p>",
+                "verdict": "Level 4 (8/8) — Two complex cross-period comparisons anchored in exact named evidence and broader historical context."
+              }
             }
           }
-        },
-        {
-          "id": "aqa_health_people_l5_q3",
-          "tariff": "8 marks",
-          "type": "aqa_compare_8",
-          "question_type": "AQA Paper 2A Q3: Cross-Period Comparison (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/A)",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "provenance_pill": "AQA 8145/2A/A Style",
-          "question": "Q3. Compare medieval surgery and Renaissance surgery under Ambroise Paré. In what ways were they similar? [8 marks]",
-          "prompt": "Develop TWO clear comparisons anchored in named evidence from BOTH eras and placed in wider historical context.",
-          "examiner_tip": "AQA Paper 2A Q3 (8m) Top Band (~230–270w): Compare BOTH periods side-by-side inside thematic paragraphs (causes, cures, government action, public reaction)—never write two chronological lists!",
-          "model": "<p>One key similarity between medieval surgery and Renaissance surgery under Ambroise Paré was how <strong>battlefield trauma drove practical innovation faster than university theory</strong>. English surgeons like John of Arderne learned real wound care during the Hundred Years’ War—recording cleanliness and painkilling ointments in <em>Practica</em> (1376)—just as French army surgeon Paré improvised egg-yolk, rose-oil, and turpentine ointment at the 1536 Siege of Turin before printing <em>Works on Surgery</em> (1575). Urgent wartime injuries forced practical skill ahead of Latin textbooks.</p><p>A second clear similarity lay in the <strong>unconquered barriers of pain, shock, and infection</strong>. Even though Paré replaced red-hot cautery with silk ligatures and designed prosthetic limbs, neither era possessed safe anaesthetics or knowledge of germs. Operations in 1575 remained agonising speed races, and unwashed silk ligatures carried deadly sepsis until chloroform (1847) and Lister’s antiseptics (1865).</p>",
-          "scaffolding": {
-            "acronym": "2 Developed Direct Comparisons • Named Evidence From Both Eras • 10 mins",
-            "button_label": "Starters & Connectives",
-            "sentence_starters": [
-              "One clear comparison between both periods lay in..., shown in the earlier era by...",
-              "In the later period, similarly (or by contrast), evidence shows...",
-              "In the broader historical context of both periods, this mattered because..."
-            ],
-            "connectives_label": "Comparison Connectives",
-            "connectives_bank": [
-              "By contrast",
-              "Similarly",
-              "Whereas",
-              "In the wider context of",
-              "Both eras shared"
-            ],
-            "vocab_bank": [
-              "Renaissance",
-              "Printing press",
-              "Royal Society",
-              "Scientific method",
-              "Andreas Vesalius",
-              "Ambroise Paré",
-              "William Harvey",
-              "Ligatures"
-            ]
-          },
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Simple Comparison",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Simple Comparison)",
-              "text": "<p>Medieval surgery and Renaissance surgery under Ambroise Paré were similar because warfare forced surgeons to learn practical skills treating battlefield wounds. Also, neither medieval surgeons nor Paré had safe anaesthetics or knew about germs, so patients still died from pain and infection.</p>",
-              "verdict": "Level 1 (2/8) — Spots one simple surface comparison without specific historical detail or wider context."
-            },
-            "tier_5m": {
-              "title": "5/8 Developed Comparison",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Two Developed Comparisons)",
-              "text": "<p>Firstly, both medieval surgeons like John of Arderne in the Hundred Years’ War and Renaissance surgeon Ambroise Paré at the 1536 Siege of Turin developed practical wound treatments on battlefields faster than university lectures. Medieval healers tried wine and opium sponges, while Paré improvised egg-yolk ointment, silk ligatures, and mechanical prosthetics.</p><p>Secondly, despite Paré ending boiling oil and cauterisation, both eras still faced the same deadly surgical barriers: patients screamed without safe general anaesthetics, and unwashed tools or silk threads carried fatal bacteria into deep wounds.</p>",
-              "verdict": "Level 3 (5/8) — Develops two clear cross-period comparisons with named evidence, needing broader contextual framing."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 Exam ★",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (AQA 8/8 Benchmark)",
-              "badge": "Printed Workbook WAGOLL",
-              "text": "<p>One key similarity between medieval surgery and Renaissance surgery under Ambroise Paré was how <strong>battlefield trauma drove practical innovation faster than university theory</strong>. English surgeons like John of Arderne learned real wound care during the Hundred Years’ War—recording cleanliness and painkilling ointments in <em>Practica</em> (1376)—just as French army surgeon Paré improvised egg-yolk, rose-oil, and turpentine ointment at the 1536 Siege of Turin before printing <em>Works on Surgery</em> (1575). Urgent wartime injuries forced practical skill ahead of Latin textbooks.</p><p>A second clear similarity lay in the <strong>unconquered barriers of pain, shock, and infection</strong>. Even though Paré replaced red-hot cautery with silk ligatures and designed prosthetic limbs, neither era possessed safe anaesthetics or knowledge of germs. Operations in 1575 remained agonising speed races, and unwashed silk ligatures carried deadly sepsis until chloroform (1847) and Lister’s antiseptics (1865).</p>",
-              "verdict": "Level 4 (8/8) — Two complex cross-period comparisons anchored in exact named evidence and broader historical context."
-            }
-          }
-        }
-      ],
+        ]
+      },
       "teacher_notes": {
         "primer": "In KT 2.1, pupils explain how the printing press, Royal Society, scientific method, Andreas Vesalius, Ambroise Paré, and William Harvey challenged Galenic authority in anatomy, surgery, and physiology.",
         "curriculum_link": "2.1 The impact of the Renaissance on Britain: Challenge to medical authority in anatomy, physiology, and surgery: Andreas Vesalius, Ambroise Paré, and William Harvey; Role of the printing press, Royal Society, and scientific method in spreading ideas. (AQA Paper 2 Sec A 8145/2A/A: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
@@ -8231,155 +8256,160 @@ const unitData = {
           "explanation": "Philanthropic hospitals shifted institutional care from religious shelter towards active clinical treatment and medical education."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "aqa_health_people_l6_q1",
-          "tariff": "8 marks",
-          "type": "aqa_utility_8",
-          "question_type": "AQA Paper 2A Q1: Source Utility (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/A)",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Era Workbook • Part 2 (p. 7)",
-          "provenance_pill": "AQA 8145/2A/A Style",
-          "question": "Q1. How useful is Source A to a historian studying responses to the Great Plague of London in 1665? Explain your answer using Source A and your contextual knowledge. [8 marks]",
-          "source_stimuli": [
-            {
-              "label": "Source A",
-              "title": "Multi-Scene Illustrated Broadside of the Great Plague of London (1665)",
-              "provenance": "Printed broadside sheet (\"Lord Have Mercy Upon Us\"), London, 1665.",
-              "type": "image",
-              "image": "/images/aqa_health_people/l06_s1_great_plague_broadside.jpg",
-              "caption": "Contemporary 1665 London broadside showing citizens fleeing the capital, dead carts rolling at night, and mass plague burials (Public Domain).",
-              "quote": null
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2A (8145/2A/A) Exam Practice",
+        "tariff": "8 marks + 8 marks",
+        "paper_code": "8145/2A/A",
+        "questions": [
+          {
+            "id": "aqa_health_people_l6_q1",
+            "tariff": "8 marks",
+            "type": "aqa_utility_8",
+            "question_type": "AQA Paper 2A Q1: Source Utility (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/A)",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Era Workbook • Part 2 (p. 7)",
+            "provenance_pill": "AQA 8145/2A/A Style",
+            "question": "Q1. How useful is Source A to a historian studying responses to the Great Plague of London in 1665? Explain your answer using Source A and your contextual knowledge. [8 marks]",
+            "source_stimuli": [
+              {
+                "label": "Source A",
+                "title": "Multi-Scene Illustrated Broadside of the Great Plague of London (1665)",
+                "provenance": "Printed broadside sheet (\"Lord Have Mercy Upon Us\"), London, 1665.",
+                "type": "image",
+                "image": "/images/aqa_health_people/l06_s1_great_plague_broadside.jpg",
+                "caption": "Contemporary 1665 London broadside showing citizens fleeing the capital, dead carts rolling at night, and mass plague burials (Public Domain).",
+                "quote": null
+              }
+            ],
+            "prompt": "Evaluate Content + Own Contextual Knowledge + Provenance (purpose/audience at the exact date of the source) + overall verdict.",
+            "examiner_tip": "AQA Paper 2A Q1 (8m) Top Band (~230–275w): Anchor strictly at the source’s exact date, explain satirical motive (never take cartoons like Gillray 1802 or Beveridge 1942 literally or merely describe them), and weave in own knowledge!",
+            "model": "<p>Source A is very useful for showing both social division and civic crisis management during the 1665 Great Plague. Its nine panels show sickrooms, Thames riverboats, and coaches fleeing London alongside night dead carts, coffin bearers, and mass burial trenches. Contextual knowledge confirms Charles II and rich citizens fled while the poor remained trapped—suffering 70,000 to 100,000 deaths tallied in weekly <em>Bills of Mortality</em>—and reflects the Lord Mayor’s ban on daytime funerals.</p><p>Printed in London in 1665 as a cheap broadside (\"Lord Have Mercy Upon Us\"), its purpose was warning against sin and recording the unfolding emergency. At its 1665 date, outdoor street scenes omit miasma beliefs, herb-stuffed beak masks, 40-day red-cross house quarantine, and the fatal slaughter of 40,000 dogs and 200,000 cats, yet overall it provides vivid eyewitness evidence.</p>",
+            "scaffolding": {
+              "acronym": "Content + Own Knowledge + Provenance (at Date) + Verdict • 10 mins",
+              "button_label": "Starters & Connectives",
+              "sentence_starters": [
+                "This source is highly useful for studying... because its content reveals...",
+                "From my contextual knowledge of this period, this accurately reflects...",
+                "Evaluating its provenance at its exact date, the author’s purpose was..."
+              ],
+              "connectives_label": "Analytical Connectives",
+              "connectives_bank": [
+                "Specifically",
+                "From contextual knowledge",
+                "Regarding provenance",
+                "However, at its date",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Cinchona bark",
+                "Thomas Sydenham",
+                "Quackery",
+                "Patent medicines",
+                "Plague doctors",
+                "Lord Mayor’s orders",
+                "Voluntary hospitals",
+                "Foundling Hospital"
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Description",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Basic Surface Detail)",
+                "text": "<p>Source A is useful because the pictures show people fleeing London in 1665 by boats on the River Thames and in horse-drawn coaches. Other scenes show dead carts carrying bodies and men digging mass burial trenches because so many Londoners died of plague.</p>",
+                "verdict": "Level 1 (2/8) — Describes basic details on the surface without linking provenance or detailed contextual knowledge."
+              },
+              "tier_5m": {
+                "title": "5/8 Developed Utility",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Developed Content & Context)",
+                "text": "<p>Source A is useful because its nine panels show wealthy citizens escaping London by boat and carriage while night-time dead carts and mass pits dealt with soaring plague burials. Contextual knowledge confirms 70,000 to 100,000 died in 1665—recorded in weekly <em>Bills of Mortality</em>—while Charles II fled and the Lord Mayor banned daytime funerals.</p><p>Printed in London in 1665, this illustrated broadside captures genuine civic panic at the time, though it omits miasma beak masks, 40-day red-cross house lock-ins, and the killing of dogs and cats.</p>",
+                "verdict": "Level 3 (5/8) — Evaluates content with accurate own knowledge and touches provenance, needing sharper date-anchored judgement."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (AQA 8/8 Benchmark)",
+                "badge": "Printed Workbook WAGOLL",
+                "text": "<p>Source A is very useful for showing both social division and civic crisis management during the 1665 Great Plague. Its nine panels show sickrooms, Thames riverboats, and coaches fleeing London alongside night dead carts, coffin bearers, and mass burial trenches. Contextual knowledge confirms Charles II and rich citizens fled while the poor remained trapped—suffering 70,000 to 100,000 deaths tallied in weekly <em>Bills of Mortality</em>—and reflects the Lord Mayor’s ban on daytime funerals.</p><p>Printed in London in 1665 as a cheap broadside (\"Lord Have Mercy Upon Us\"), its purpose was warning against sin and recording the unfolding emergency. At its 1665 date, outdoor street scenes omit miasma beliefs, herb-stuffed beak masks, 40-day red-cross house quarantine, and the fatal slaughter of 40,000 dogs and 200,000 cats, yet overall it provides vivid eyewitness evidence.</p>",
+                "verdict": "Level 4 (8/8) — Complex, date-anchored evaluation combining specific source content, rich own knowledge, nuanced provenance, and a sustained verdict."
+              }
             }
-          ],
-          "prompt": "Evaluate Content + Own Contextual Knowledge + Provenance (purpose/audience at the exact date of the source) + overall verdict.",
-          "examiner_tip": "AQA Paper 2A Q1 (8m) Top Band (~230–275w): Anchor strictly at the source’s exact date, explain satirical motive (never take cartoons like Gillray 1802 or Beveridge 1942 literally or merely describe them), and weave in own knowledge!",
-          "model": "<p>Source A is very useful for showing both social division and civic crisis management during the 1665 Great Plague. Its nine panels show sickrooms, Thames riverboats, and coaches fleeing London alongside night dead carts, coffin bearers, and mass burial trenches. Contextual knowledge confirms Charles II and rich citizens fled while the poor remained trapped—suffering 70,000 to 100,000 deaths tallied in weekly <em>Bills of Mortality</em>—and reflects the Lord Mayor’s ban on daytime funerals.</p><p>Printed in London in 1665 as a cheap broadside (\"Lord Have Mercy Upon Us\"), its purpose was warning against sin and recording the unfolding emergency. At its 1665 date, outdoor street scenes omit miasma beliefs, herb-stuffed beak masks, 40-day red-cross house quarantine, and the fatal slaughter of 40,000 dogs and 200,000 cats, yet overall it provides vivid eyewitness evidence.</p>",
-          "scaffolding": {
-            "acronym": "Content + Own Knowledge + Provenance (at Date) + Verdict • 10 mins",
-            "button_label": "Starters & Connectives",
-            "sentence_starters": [
-              "This source is highly useful for studying... because its content reveals...",
-              "From my contextual knowledge of this period, this accurately reflects...",
-              "Evaluating its provenance at its exact date, the author’s purpose was..."
-            ],
-            "connectives_label": "Analytical Connectives",
-            "connectives_bank": [
-              "Specifically",
-              "From contextual knowledge",
-              "Regarding provenance",
-              "However, at its date",
-              "Overall"
-            ],
-            "vocab_bank": [
-              "Cinchona bark",
-              "Thomas Sydenham",
-              "Quackery",
-              "Patent medicines",
-              "Plague doctors",
-              "Lord Mayor’s orders",
-              "Voluntary hospitals",
-              "Foundling Hospital"
-            ]
           },
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Simple Description",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Basic Surface Detail)",
-              "text": "<p>Source A is useful because the pictures show people fleeing London in 1665 by boats on the River Thames and in horse-drawn coaches. Other scenes show dead carts carrying bodies and men digging mass burial trenches because so many Londoners died of plague.</p>",
-              "verdict": "Level 1 (2/8) — Describes basic details on the surface without linking provenance or detailed contextual knowledge."
+          {
+            "id": "aqa_health_people_l6_q3",
+            "tariff": "8 marks",
+            "type": "aqa_compare_8",
+            "question_type": "AQA Paper 2A Q3: Cross-Period Comparison (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/A)",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Era Workbook • Part 2 (p. 15 Closed-Book Check)",
+            "provenance_pill": "AQA 8145/2A/A Style",
+            "question": "Q3. Compare reactions to the Black Death (1348) and the Great Plague of London (1665). In what ways were they similar? [8 marks]",
+            "prompt": "Develop TWO clear comparisons anchored in named evidence from BOTH eras and placed in wider historical context.",
+            "examiner_tip": "AQA Paper 2A Q3 (8m) Top Band (~230–270w): Compare BOTH periods side-by-side inside thematic paragraphs (causes, cures, government action, public reaction)—never write two chronological lists!",
+            "model": "<p>One major similarity between reactions to the 1348 Black Death and the 1665 Great Plague was <strong>continuity in beliefs about causes and personal protection</strong>. Despite three centuries and Renaissance anatomical discoveries, neither era understood rat fleas or bacteria. In 1348 bishops blamed God’s wrath, Paris professors cited a 1345 planetary alignment, and people carried herbal posies against <em>miasma</em>; likewise, in 1665 Londoners painted \"Lord have mercy upon us\" on doors, blamed comets, chewed tobacco, and hired beak-masked plague doctors stuffed with herbs.</p><p>A second similarity lay in <strong>flight and reactive containment</strong>. In both crises, wealthy elites fled to the countryside (landowners in 1348; Charles II and merchants in 1665) while poor families stayed trapped. Both periods shut infected homes indoors for forty days, lit smoky street fires, and swept alleys (1349 writ; 1665 Lord Mayor’s orders), showing how little pre-germ prevention changed.</p>",
+            "scaffolding": {
+              "acronym": "2 Developed Direct Comparisons • Named Evidence From Both Eras • 10 mins",
+              "button_label": "Starters & Connectives",
+              "sentence_starters": [
+                "One clear comparison between both periods lay in..., shown in the earlier era by...",
+                "In the later period, similarly (or by contrast), evidence shows...",
+                "In the broader historical context of both periods, this mattered because..."
+              ],
+              "connectives_label": "Comparison Connectives",
+              "connectives_bank": [
+                "By contrast",
+                "Similarly",
+                "Whereas",
+                "In the wider context of",
+                "Both eras shared"
+              ],
+              "vocab_bank": [
+                "Cinchona bark",
+                "Thomas Sydenham",
+                "Quackery",
+                "Patent medicines",
+                "Plague doctors",
+                "Lord Mayor’s orders",
+                "Voluntary hospitals",
+                "Foundling Hospital"
+              ]
             },
-            "tier_5m": {
-              "title": "5/8 Developed Utility",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Developed Content & Context)",
-              "text": "<p>Source A is useful because its nine panels show wealthy citizens escaping London by boat and carriage while night-time dead carts and mass pits dealt with soaring plague burials. Contextual knowledge confirms 70,000 to 100,000 died in 1665—recorded in weekly <em>Bills of Mortality</em>—while Charles II fled and the Lord Mayor banned daytime funerals.</p><p>Printed in London in 1665, this illustrated broadside captures genuine civic panic at the time, though it omits miasma beak masks, 40-day red-cross house lock-ins, and the killing of dogs and cats.</p>",
-              "verdict": "Level 3 (5/8) — Evaluates content with accurate own knowledge and touches provenance, needing sharper date-anchored judgement."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 Exam ★",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (AQA 8/8 Benchmark)",
-              "badge": "Printed Workbook WAGOLL",
-              "text": "<p>Source A is very useful for showing both social division and civic crisis management during the 1665 Great Plague. Its nine panels show sickrooms, Thames riverboats, and coaches fleeing London alongside night dead carts, coffin bearers, and mass burial trenches. Contextual knowledge confirms Charles II and rich citizens fled while the poor remained trapped—suffering 70,000 to 100,000 deaths tallied in weekly <em>Bills of Mortality</em>—and reflects the Lord Mayor’s ban on daytime funerals.</p><p>Printed in London in 1665 as a cheap broadside (\"Lord Have Mercy Upon Us\"), its purpose was warning against sin and recording the unfolding emergency. At its 1665 date, outdoor street scenes omit miasma beliefs, herb-stuffed beak masks, 40-day red-cross house quarantine, and the fatal slaughter of 40,000 dogs and 200,000 cats, yet overall it provides vivid eyewitness evidence.</p>",
-              "verdict": "Level 4 (8/8) — Complex, date-anchored evaluation combining specific source content, rich own knowledge, nuanced provenance, and a sustained verdict."
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Comparison",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Comparison)",
+                "text": "<p>Reactions to the Black Death in 1348 and the Great Plague in 1665 were similar because people in both outbreaks blamed God and bad smells for the disease. Also, rich people fled the towns and councils tried locking sick families indoors for forty days.</p>",
+                "verdict": "Level 1 (2/8) — Spots one simple surface comparison without specific historical detail or wider context."
+              },
+              "tier_5m": {
+                "title": "5/8 Developed Comparison",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Two Developed Comparisons)",
+                "text": "<p>Firstly, beliefs about causes were remarkably similar: in both 1348 and 1665, people had no knowledge of bacteria or rat fleas and instead blamed God’s anger at sin, unusual skies (1345 planets or 1665 comets), and poisonous <em>miasma</em>, using sweet herbs or tobacco to filter foul air.</p><p>Secondly, practical prevention methods stayed closely alike. In both outbreaks, wealthy landowners or King Charles II fled into the countryside while town authorities shut infected households inside for forty days, lit smoky street fires, and swept filthy lanes.</p>",
+                "verdict": "Level 3 (5/8) — Develops two clear cross-period comparisons with named evidence, needing broader contextual framing."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (AQA 8/8 Benchmark)",
+                "badge": "Printed Workbook WAGOLL",
+                "text": "<p>One major similarity between reactions to the 1348 Black Death and the 1665 Great Plague was <strong>continuity in beliefs about causes and personal protection</strong>. Despite three centuries and Renaissance anatomical discoveries, neither era understood rat fleas or bacteria. In 1348 bishops blamed God’s wrath, Paris professors cited a 1345 planetary alignment, and people carried herbal posies against <em>miasma</em>; likewise, in 1665 Londoners painted \"Lord have mercy upon us\" on doors, blamed comets, chewed tobacco, and hired beak-masked plague doctors stuffed with herbs.</p><p>A second similarity lay in <strong>flight and reactive containment</strong>. In both crises, wealthy elites fled to the countryside (landowners in 1348; Charles II and merchants in 1665) while poor families stayed trapped. Both periods shut infected homes indoors for forty days, lit smoky street fires, and swept alleys (1349 writ; 1665 Lord Mayor’s orders), showing how little pre-germ prevention changed.</p>",
+                "verdict": "Level 4 (8/8) — Two complex cross-period comparisons anchored in exact named evidence and broader historical context."
+              }
             }
           }
-        },
-        {
-          "id": "aqa_health_people_l6_q3",
-          "tariff": "8 marks",
-          "type": "aqa_compare_8",
-          "question_type": "AQA Paper 2A Q3: Cross-Period Comparison (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/A)",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Era Workbook • Part 2 (p. 15 Closed-Book Check)",
-          "provenance_pill": "AQA 8145/2A/A Style",
-          "question": "Q3. Compare reactions to the Black Death (1348) and the Great Plague of London (1665). In what ways were they similar? [8 marks]",
-          "prompt": "Develop TWO clear comparisons anchored in named evidence from BOTH eras and placed in wider historical context.",
-          "examiner_tip": "AQA Paper 2A Q3 (8m) Top Band (~230–270w): Compare BOTH periods side-by-side inside thematic paragraphs (causes, cures, government action, public reaction)—never write two chronological lists!",
-          "model": "<p>One major similarity between reactions to the 1348 Black Death and the 1665 Great Plague was <strong>continuity in beliefs about causes and personal protection</strong>. Despite three centuries and Renaissance anatomical discoveries, neither era understood rat fleas or bacteria. In 1348 bishops blamed God’s wrath, Paris professors cited a 1345 planetary alignment, and people carried herbal posies against <em>miasma</em>; likewise, in 1665 Londoners painted \"Lord have mercy upon us\" on doors, blamed comets, chewed tobacco, and hired beak-masked plague doctors stuffed with herbs.</p><p>A second similarity lay in <strong>flight and reactive containment</strong>. In both crises, wealthy elites fled to the countryside (landowners in 1348; Charles II and merchants in 1665) while poor families stayed trapped. Both periods shut infected homes indoors for forty days, lit smoky street fires, and swept alleys (1349 writ; 1665 Lord Mayor’s orders), showing how little pre-germ prevention changed.</p>",
-          "scaffolding": {
-            "acronym": "2 Developed Direct Comparisons • Named Evidence From Both Eras • 10 mins",
-            "button_label": "Starters & Connectives",
-            "sentence_starters": [
-              "One clear comparison between both periods lay in..., shown in the earlier era by...",
-              "In the later period, similarly (or by contrast), evidence shows...",
-              "In the broader historical context of both periods, this mattered because..."
-            ],
-            "connectives_label": "Comparison Connectives",
-            "connectives_bank": [
-              "By contrast",
-              "Similarly",
-              "Whereas",
-              "In the wider context of",
-              "Both eras shared"
-            ],
-            "vocab_bank": [
-              "Cinchona bark",
-              "Thomas Sydenham",
-              "Quackery",
-              "Patent medicines",
-              "Plague doctors",
-              "Lord Mayor’s orders",
-              "Voluntary hospitals",
-              "Foundling Hospital"
-            ]
-          },
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Simple Comparison",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Simple Comparison)",
-              "text": "<p>Reactions to the Black Death in 1348 and the Great Plague in 1665 were similar because people in both outbreaks blamed God and bad smells for the disease. Also, rich people fled the towns and councils tried locking sick families indoors for forty days.</p>",
-              "verdict": "Level 1 (2/8) — Spots one simple surface comparison without specific historical detail or wider context."
-            },
-            "tier_5m": {
-              "title": "5/8 Developed Comparison",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Two Developed Comparisons)",
-              "text": "<p>Firstly, beliefs about causes were remarkably similar: in both 1348 and 1665, people had no knowledge of bacteria or rat fleas and instead blamed God’s anger at sin, unusual skies (1345 planets or 1665 comets), and poisonous <em>miasma</em>, using sweet herbs or tobacco to filter foul air.</p><p>Secondly, practical prevention methods stayed closely alike. In both outbreaks, wealthy landowners or King Charles II fled into the countryside while town authorities shut infected households inside for forty days, lit smoky street fires, and swept filthy lanes.</p>",
-              "verdict": "Level 3 (5/8) — Develops two clear cross-period comparisons with named evidence, needing broader contextual framing."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 Exam ★",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (AQA 8/8 Benchmark)",
-              "badge": "Printed Workbook WAGOLL",
-              "text": "<p>One major similarity between reactions to the 1348 Black Death and the 1665 Great Plague was <strong>continuity in beliefs about causes and personal protection</strong>. Despite three centuries and Renaissance anatomical discoveries, neither era understood rat fleas or bacteria. In 1348 bishops blamed God’s wrath, Paris professors cited a 1345 planetary alignment, and people carried herbal posies against <em>miasma</em>; likewise, in 1665 Londoners painted \"Lord have mercy upon us\" on doors, blamed comets, chewed tobacco, and hired beak-masked plague doctors stuffed with herbs.</p><p>A second similarity lay in <strong>flight and reactive containment</strong>. In both crises, wealthy elites fled to the countryside (landowners in 1348; Charles II and merchants in 1665) while poor families stayed trapped. Both periods shut infected homes indoors for forty days, lit smoky street fires, and swept alleys (1349 writ; 1665 Lord Mayor’s orders), showing how little pre-germ prevention changed.</p>",
-              "verdict": "Level 4 (8/8) — Two complex cross-period comparisons anchored in exact named evidence and broader historical context."
-            }
-          }
-        }
-      ],
+        ]
+      },
       "teacher_notes": {
         "primer": "In KT 2.2, pupils compare traditional and new treatments, quackery, and the Great Plague of London (1665) with the 1348 Black Death, and explain how 18th-century voluntary hospitals such as Guy’s and Thomas Coram’s Foundling Hospital changed care.",
         "curriculum_link": "2.2 Dealing with disease & hospitals: Traditional and new methods of treatments; quackery and patent medicines; The Great Plague of London (1665): beliefs about causes, plague doctors, and Lord Mayor’s orders; Founding of voluntary hospitals (e.g. Guy’s, Foundling Hospital). (AQA Paper 2 Sec A 8145/2A/A: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
@@ -9599,155 +9629,160 @@ const unitData = {
           "explanation": "Male accoucheurs used steel obstetric forceps, criticised by experienced female midwives like Elizabeth Nihell."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "aqa_health_people_l7_q1",
-          "tariff": "8 marks",
-          "type": "aqa_utility_8",
-          "question_type": "AQA Paper 2A Q1: Source Utility (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/A)",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Era Workbook • Part 2 (p. 9)",
-          "provenance_pill": "★ High-Yield Forecast",
-          "question": "Q1. How useful is Source A to a historian studying changes in eighteenth-century medical thinking? Explain your answer using Source A and your contextual knowledge. [8 marks]",
-          "source_stimuli": [
-            {
-              "label": "Source A",
-              "title": "John Hunter’s Letter to His Former Pupil Edward Jenner (2 August 1775)",
-              "provenance": "Adapted from a private letter written by John Hunter in London to his former student Edward Jenner in Gloucestershire, 2 August 1775.",
-              "type": "text",
-              "image": null,
-              "caption": null,
-              "quote": "I thank you for your experiment on the hedgehog; but why do you ask me a question by way of solving it? I think your solution is just; but why think? Why not try the experiment? Repeat all the experiments upon a hedgehog as soon as you receive this, and they will give you the solution."
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2A (8145/2A/A) Exam Practice",
+        "tariff": "8 marks + 8 marks",
+        "paper_code": "8145/2A/A",
+        "questions": [
+          {
+            "id": "aqa_health_people_l7_q1",
+            "tariff": "8 marks",
+            "type": "aqa_utility_8",
+            "question_type": "AQA Paper 2A Q1: Source Utility (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/A)",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Era Workbook • Part 2 (p. 9)",
+            "provenance_pill": "★ High-Yield Forecast",
+            "question": "Q1. How useful is Source A to a historian studying changes in eighteenth-century medical thinking? Explain your answer using Source A and your contextual knowledge. [8 marks]",
+            "source_stimuli": [
+              {
+                "label": "Source A",
+                "title": "John Hunter’s Letter to His Former Pupil Edward Jenner (2 August 1775)",
+                "provenance": "Adapted from a private letter written by John Hunter in London to his former student Edward Jenner in Gloucestershire, 2 August 1775.",
+                "type": "text",
+                "image": null,
+                "caption": null,
+                "quote": "I thank you for your experiment on the hedgehog; but why do you ask me a question by way of solving it? I think your solution is just; but why think? Why not try the experiment? Repeat all the experiments upon a hedgehog as soon as you receive this, and they will give you the solution."
+              }
+            ],
+            "prompt": "Evaluate Content + Own Contextual Knowledge + Provenance (purpose/audience at the exact date of the source) + overall verdict.",
+            "examiner_tip": "AQA Paper 2A Q1 (8m) Top Band (~230–275w): Anchor strictly at the source’s exact date, explain satirical motive (never take cartoons like Gillray 1802 or Beveridge 1942 literally or merely describe them), and weave in own knowledge!",
+            "model": "<p>Source A is highly useful for capturing the Enlightenment shift towards practical experiment in eighteenth-century medicine. Surgeon <strong>John Hunter</strong> writes to his former pupil: \"why think? Why not try the experiment?\" and urges him to \"repeat all the experiments\" on hedgehogs for proof. Contextual knowledge confirms this mindset defined Hunter’s scientific surgery—using deer-antler blood-flow tests before tying a coachman’s thigh artery in 1785—and directly inspired <strong>Edward Jenner’s</strong> 1796 cowpox experiment on James Phipps.</p><p>Written as an unguarded private letter in August 1775 from London to Jenner in Gloucestershire, it proves experimental testing guided Britain’s leading doctors rather than being mere rhetoric. At its 1775 date, however, this elite Royal Society circle omits unregulated quackery, agonising surgery without anaesthetics, dirty surgical coats, and the exclusion of women from medical schools.</p>",
+            "scaffolding": {
+              "acronym": "Content + Own Knowledge + Provenance (at Date) + Verdict • 10 mins",
+              "button_label": "Starters & Connectives",
+              "sentence_starters": [
+                "This source is highly useful for studying... because its content reveals...",
+                "From my contextual knowledge of this period, this accurately reflects...",
+                "Evaluating its provenance at its exact date, the author’s purpose was..."
+              ],
+              "connectives_label": "Analytical Connectives",
+              "connectives_bank": [
+                "Specifically",
+                "From contextual knowledge",
+                "Regarding provenance",
+                "However, at its date",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Company of Surgeons",
+                "John Hunter",
+                "Scientific surgery",
+                "Popliteal aneurysm",
+                "Hunterian Museum",
+                "Resurrection men",
+                "Anatomy Act",
+                "Man-midwives"
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Description",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Basic Surface Detail)",
+                "text": "<p>Source A is useful because John Hunter writes to Edward Jenner in 1775 telling him not to just think about an experiment on a hedgehog, but to actually repeat the experiment himself to discover the true scientific answer.</p>",
+                "verdict": "Level 1 (2/8) — Describes basic details on the surface without linking provenance or detailed contextual knowledge."
+              },
+              "tier_5m": {
+                "title": "5/8 Developed Utility",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Developed Content & Context)",
+                "text": "<p>Source A is useful because John Hunter tells Edward Jenner \"why think? Why not try the experiment?\", directly capturing the Enlightenment scientific method replacing blind book learning. Contextual knowledge shows Hunter applied animal and anatomical experiments to cure a coachman’s popliteal aneurysm in 1785 and inspired Jenner’s famous 1796 smallpox vaccination test on James Phipps.</p><p>As a genuine private letter from London to Gloucestershire in August 1775, it gives candid proof of how leading surgeons worked, though it does not show booming quackery or painful, unsterilised operations.</p>",
+                "verdict": "Level 3 (5/8) — Evaluates content with accurate own knowledge and touches provenance, needing sharper date-anchored judgement."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (AQA 8/8 Benchmark)",
+                "badge": "Printed Workbook WAGOLL",
+                "text": "<p>Source A is highly useful for capturing the Enlightenment shift towards practical experiment in eighteenth-century medicine. Surgeon <strong>John Hunter</strong> writes to his former pupil: \"why think? Why not try the experiment?\" and urges him to \"repeat all the experiments\" on hedgehogs for proof. Contextual knowledge confirms this mindset defined Hunter’s scientific surgery—using deer-antler blood-flow tests before tying a coachman’s thigh artery in 1785—and directly inspired <strong>Edward Jenner’s</strong> 1796 cowpox experiment on James Phipps.</p><p>Written as an unguarded private letter in August 1775 from London to Jenner in Gloucestershire, it proves experimental testing guided Britain’s leading doctors rather than being mere rhetoric. At its 1775 date, however, this elite Royal Society circle omits unregulated quackery, agonising surgery without anaesthetics, dirty surgical coats, and the exclusion of women from medical schools.</p>",
+                "verdict": "Level 4 (8/8) — Complex, date-anchored evaluation combining specific source content, rich own knowledge, nuanced provenance, and a sustained verdict."
+              }
             }
-          ],
-          "prompt": "Evaluate Content + Own Contextual Knowledge + Provenance (purpose/audience at the exact date of the source) + overall verdict.",
-          "examiner_tip": "AQA Paper 2A Q1 (8m) Top Band (~230–275w): Anchor strictly at the source’s exact date, explain satirical motive (never take cartoons like Gillray 1802 or Beveridge 1942 literally or merely describe them), and weave in own knowledge!",
-          "model": "<p>Source A is highly useful for capturing the Enlightenment shift towards practical experiment in eighteenth-century medicine. Surgeon <strong>John Hunter</strong> writes to his former pupil: \"why think? Why not try the experiment?\" and urges him to \"repeat all the experiments\" on hedgehogs for proof. Contextual knowledge confirms this mindset defined Hunter’s scientific surgery—using deer-antler blood-flow tests before tying a coachman’s thigh artery in 1785—and directly inspired <strong>Edward Jenner’s</strong> 1796 cowpox experiment on James Phipps.</p><p>Written as an unguarded private letter in August 1775 from London to Jenner in Gloucestershire, it proves experimental testing guided Britain’s leading doctors rather than being mere rhetoric. At its 1775 date, however, this elite Royal Society circle omits unregulated quackery, agonising surgery without anaesthetics, dirty surgical coats, and the exclusion of women from medical schools.</p>",
-          "scaffolding": {
-            "acronym": "Content + Own Knowledge + Provenance (at Date) + Verdict • 10 mins",
-            "button_label": "Starters & Connectives",
-            "sentence_starters": [
-              "This source is highly useful for studying... because its content reveals...",
-              "From my contextual knowledge of this period, this accurately reflects...",
-              "Evaluating its provenance at its exact date, the author’s purpose was..."
-            ],
-            "connectives_label": "Analytical Connectives",
-            "connectives_bank": [
-              "Specifically",
-              "From contextual knowledge",
-              "Regarding provenance",
-              "However, at its date",
-              "Overall"
-            ],
-            "vocab_bank": [
-              "Company of Surgeons",
-              "John Hunter",
-              "Scientific surgery",
-              "Popliteal aneurysm",
-              "Hunterian Museum",
-              "Resurrection men",
-              "Anatomy Act",
-              "Man-midwives"
-            ]
           },
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Simple Description",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Basic Surface Detail)",
-              "text": "<p>Source A is useful because John Hunter writes to Edward Jenner in 1775 telling him not to just think about an experiment on a hedgehog, but to actually repeat the experiment himself to discover the true scientific answer.</p>",
-              "verdict": "Level 1 (2/8) — Describes basic details on the surface without linking provenance or detailed contextual knowledge."
+          {
+            "id": "aqa_health_people_l7_q2",
+            "tariff": "8 marks",
+            "type": "aqa_significance_8",
+            "question_type": "AQA Paper 2A Q2: Significance Over Time (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/A)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "provenance_pill": "★ High-Yield Forecast",
+            "question": "Q2. Explain the significance of John Hunter in the development of British surgery. [8 marks]",
+            "prompt": "Explain at least TWO aspects of significance: short-term impact at the time AND long-term impact across later centuries.",
+            "examiner_tip": "AQA Paper 2A Q2 (8m) Top Band (~240–280w): Significance is NOT biography—analyse both immediate short-term limits and long-term impact across later centuries!",
+            "model": "<p>In the short term (1748–1793), John Hunter was significant for turning British surgery from rough craft into evidence-based science. Drawing on Seven Years’ War wounds and hundreds of dissections, he advised against probing deep bullets and in 1785 saved a coachman’s leg from a popliteal aneurysm by tying the thigh artery after deer-antler blood-flow tests. He also collected nearly 14,000 healthy and diseased specimens. Even so, immediate survival remained limited without anaesthetics or germ control.</p><p>Over the longer term, Hunter reshaped surgical status and education. Following the 1745 split from barbers, his Royal Society election, royal appointment, and English textbooks paved the way for the <strong>Royal College of Surgeons (1800)</strong> and Parliament buying his Hunterian Museum. Training hundreds at St George’s Hospital—urging Edward Jenner to \"try the experiment\"—inspired vaccination and nineteenth-century surgical science.</p>",
+            "scaffolding": {
+              "acronym": "Short-Term Impact (At Time) + Long-Term Legacy (Later Centuries) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "sentence_starters": [
+                "In the short term, this breakthrough was significant because...",
+                "However, its immediate impact remained limited because...",
+                "Over the longer term, its significance grew dramatically as..."
+              ],
+              "connectives_label": "Significance Connectives",
+              "connectives_bank": [
+                "In the short term",
+                "Over later centuries",
+                "This unlocked",
+                "Consequently",
+                "Long-term legacy"
+              ],
+              "vocab_bank": [
+                "Company of Surgeons",
+                "John Hunter",
+                "Scientific surgery",
+                "Popliteal aneurysm",
+                "Hunterian Museum",
+                "Resurrection men",
+                "Anatomy Act",
+                "Man-midwives"
+              ]
             },
-            "tier_5m": {
-              "title": "5/8 Developed Utility",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Developed Content & Context)",
-              "text": "<p>Source A is useful because John Hunter tells Edward Jenner \"why think? Why not try the experiment?\", directly capturing the Enlightenment scientific method replacing blind book learning. Contextual knowledge shows Hunter applied animal and anatomical experiments to cure a coachman’s popliteal aneurysm in 1785 and inspired Jenner’s famous 1796 smallpox vaccination test on James Phipps.</p><p>As a genuine private letter from London to Gloucestershire in August 1775, it gives candid proof of how leading surgeons worked, though it does not show booming quackery or painful, unsterilised operations.</p>",
-              "verdict": "Level 3 (5/8) — Evaluates content with accurate own knowledge and touches provenance, needing sharper date-anchored judgement."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 Exam ★",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (AQA 8/8 Benchmark)",
-              "badge": "Printed Workbook WAGOLL",
-              "text": "<p>Source A is highly useful for capturing the Enlightenment shift towards practical experiment in eighteenth-century medicine. Surgeon <strong>John Hunter</strong> writes to his former pupil: \"why think? Why not try the experiment?\" and urges him to \"repeat all the experiments\" on hedgehogs for proof. Contextual knowledge confirms this mindset defined Hunter’s scientific surgery—using deer-antler blood-flow tests before tying a coachman’s thigh artery in 1785—and directly inspired <strong>Edward Jenner’s</strong> 1796 cowpox experiment on James Phipps.</p><p>Written as an unguarded private letter in August 1775 from London to Jenner in Gloucestershire, it proves experimental testing guided Britain’s leading doctors rather than being mere rhetoric. At its 1775 date, however, this elite Royal Society circle omits unregulated quackery, agonising surgery without anaesthetics, dirty surgical coats, and the exclusion of women from medical schools.</p>",
-              "verdict": "Level 4 (8/8) — Complex, date-anchored evaluation combining specific source content, rich own knowledge, nuanced provenance, and a sustained verdict."
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic Narrative",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Assertion)",
+                "text": "<p>John Hunter was significant because he carried out careful scientific experiments and saved a coachman’s leg from an aneurysm in 1785 without amputating it. He also built a museum with nearly 14,000 medical specimens and taught hundreds of surgical students including Edward Jenner.</p>",
+                "verdict": "Level 1 (2/8) — Lists basic facts without analysing short-term vs long-term significance."
+              },
+              "tier_5m": {
+                "title": "5/8 Developed Significance",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Developed Explanation)",
+                "text": "<p>In the short term, John Hunter was significant because he applied scientific experiment to surgery—advising against probing deep gunshot wounds after the Seven Years’ War, curing a coachman’s 1785 popliteal aneurysm by tying the thigh artery, and collecting nearly 14,000 anatomical specimens—though lack of anaesthetics and antiseptics still caused high hospital death rates.</p><p>In the long term, Hunter raised surgeons’ status equal to physicians—paving the way for the Royal College of Surgeons (1800)—and trained hundreds of students at St George’s Hospital, notably inspiring Edward Jenner’s 1796 vaccine.</p>",
+                "verdict": "Level 3 (5/8) — Explains both short-term and long-term impact accurately, needing deeper connection across centuries."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (AQA 8/8 Benchmark)",
+                "badge": "Printed Workbook WAGOLL",
+                "text": "<p>In the short term (1748–1793), John Hunter was significant for turning British surgery from rough craft into evidence-based science. Drawing on Seven Years’ War wounds and hundreds of dissections, he advised against probing deep bullets and in 1785 saved a coachman’s leg from a popliteal aneurysm by tying the thigh artery after deer-antler blood-flow tests. He also collected nearly 14,000 healthy and diseased specimens. Even so, immediate survival remained limited without anaesthetics or germ control.</p><p>Over the longer term, Hunter reshaped surgical status and education. Following the 1745 split from barbers, his Royal Society election, royal appointment, and English textbooks paved the way for the <strong>Royal College of Surgeons (1800)</strong> and Parliament buying his Hunterian Museum. Training hundreds at St George’s Hospital—urging Edward Jenner to \"try the experiment\"—inspired vaccination and nineteenth-century surgical science.</p>",
+                "verdict": "Level 4 (8/8) — Complex analysis tracing both immediate impact/limits and long-term legacy across later medical eras."
+              }
             }
           }
-        },
-        {
-          "id": "aqa_health_people_l7_q2",
-          "tariff": "8 marks",
-          "type": "aqa_significance_8",
-          "question_type": "AQA Paper 2A Q2: Significance Over Time (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/A)",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "provenance_pill": "★ High-Yield Forecast",
-          "question": "Q2. Explain the significance of John Hunter in the development of British surgery. [8 marks]",
-          "prompt": "Explain at least TWO aspects of significance: short-term impact at the time AND long-term impact across later centuries.",
-          "examiner_tip": "AQA Paper 2A Q2 (8m) Top Band (~240–280w): Significance is NOT biography—analyse both immediate short-term limits and long-term impact across later centuries!",
-          "model": "<p>In the short term (1748–1793), John Hunter was significant for turning British surgery from rough craft into evidence-based science. Drawing on Seven Years’ War wounds and hundreds of dissections, he advised against probing deep bullets and in 1785 saved a coachman’s leg from a popliteal aneurysm by tying the thigh artery after deer-antler blood-flow tests. He also collected nearly 14,000 healthy and diseased specimens. Even so, immediate survival remained limited without anaesthetics or germ control.</p><p>Over the longer term, Hunter reshaped surgical status and education. Following the 1745 split from barbers, his Royal Society election, royal appointment, and English textbooks paved the way for the <strong>Royal College of Surgeons (1800)</strong> and Parliament buying his Hunterian Museum. Training hundreds at St George’s Hospital—urging Edward Jenner to \"try the experiment\"—inspired vaccination and nineteenth-century surgical science.</p>",
-          "scaffolding": {
-            "acronym": "Short-Term Impact (At Time) + Long-Term Legacy (Later Centuries) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "sentence_starters": [
-              "In the short term, this breakthrough was significant because...",
-              "However, its immediate impact remained limited because...",
-              "Over the longer term, its significance grew dramatically as..."
-            ],
-            "connectives_label": "Significance Connectives",
-            "connectives_bank": [
-              "In the short term",
-              "Over later centuries",
-              "This unlocked",
-              "Consequently",
-              "Long-term legacy"
-            ],
-            "vocab_bank": [
-              "Company of Surgeons",
-              "John Hunter",
-              "Scientific surgery",
-              "Popliteal aneurysm",
-              "Hunterian Museum",
-              "Resurrection men",
-              "Anatomy Act",
-              "Man-midwives"
-            ]
-          },
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic Narrative",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Simple Assertion)",
-              "text": "<p>John Hunter was significant because he carried out careful scientific experiments and saved a coachman’s leg from an aneurysm in 1785 without amputating it. He also built a museum with nearly 14,000 medical specimens and taught hundreds of surgical students including Edward Jenner.</p>",
-              "verdict": "Level 1 (2/8) — Lists basic facts without analysing short-term vs long-term significance."
-            },
-            "tier_5m": {
-              "title": "5/8 Developed Significance",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Developed Explanation)",
-              "text": "<p>In the short term, John Hunter was significant because he applied scientific experiment to surgery—advising against probing deep gunshot wounds after the Seven Years’ War, curing a coachman’s 1785 popliteal aneurysm by tying the thigh artery, and collecting nearly 14,000 anatomical specimens—though lack of anaesthetics and antiseptics still caused high hospital death rates.</p><p>In the long term, Hunter raised surgeons’ status equal to physicians—paving the way for the Royal College of Surgeons (1800)—and trained hundreds of students at St George’s Hospital, notably inspiring Edward Jenner’s 1796 vaccine.</p>",
-              "verdict": "Level 3 (5/8) — Explains both short-term and long-term impact accurately, needing deeper connection across centuries."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 Exam ★",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (AQA 8/8 Benchmark)",
-              "badge": "Printed Workbook WAGOLL",
-              "text": "<p>In the short term (1748–1793), John Hunter was significant for turning British surgery from rough craft into evidence-based science. Drawing on Seven Years’ War wounds and hundreds of dissections, he advised against probing deep bullets and in 1785 saved a coachman’s leg from a popliteal aneurysm by tying the thigh artery after deer-antler blood-flow tests. He also collected nearly 14,000 healthy and diseased specimens. Even so, immediate survival remained limited without anaesthetics or germ control.</p><p>Over the longer term, Hunter reshaped surgical status and education. Following the 1745 split from barbers, his Royal Society election, royal appointment, and English textbooks paved the way for the <strong>Royal College of Surgeons (1800)</strong> and Parliament buying his Hunterian Museum. Training hundreds at St George’s Hospital—urging Edward Jenner to \"try the experiment\"—inspired vaccination and nineteenth-century surgical science.</p>",
-              "verdict": "Level 4 (8/8) — Complex analysis tracing both immediate impact/limits and long-term legacy across later medical eras."
-            }
-          }
-        }
-      ],
+        ]
+      },
       "teacher_notes": {
         "primer": "In KT 2.3, pupils explain how medical training and status changed in the 1700s, evaluate John Hunter’s scientific surgery, anatomical collections, and training of British surgeons, and assess the limits of 18th-century surgery.",
         "curriculum_link": "2.3 Growth of hospitals and John Hunter: Changes to the training and status of surgeons and physicians; Work of John Hunter: scientific surgery, anatomical collections, and training British surgeons. (AQA Paper 2 Sec A 8145/2A/A: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
@@ -10946,155 +10981,160 @@ const unitData = {
           "explanation": "Step-by-step legislation moved Britain from grants and free provision to enforced compulsory infant vaccination."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "aqa_health_people_l8_q1",
-          "tariff": "8 marks",
-          "type": "aqa_utility_8",
-          "question_type": "AQA Paper 2A Q1: Source Utility (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/A)",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Era Workbook • Part 2 (p. 11)",
-          "provenance_pill": "AQA 8145/2A/A Style",
-          "question": "Q1. How useful is Source C to a historian studying public reactions to Edward Jenner’s vaccination in the early 1800s? Explain your answer using Source C and your contextual knowledge. [8 marks]",
-          "source_stimuli": [
-            {
-              "label": "Source C",
-              "title": "Satirical Print: Jenner & Colleagues Driving Away Three Anti-Vaccinators (1808)",
-              "provenance": "Hand-coloured satirical etching by Isaac Cruikshank, London, 1808.",
-              "type": "image",
-              "image": "/images/aqa_health_people/l08_s3_antivax_satire.jpg",
-              "caption": "Isaac Cruikshank’s 1808 print \"Vaccination against Small-Pox\", showing Jenner and two allies defeating rival anti-vaccination inoculators (Wellcome Collection, Public Domain).",
-              "quote": null
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2A (8145/2A/A) Exam Practice",
+        "tariff": "8 marks + 16 marks + 4 SPaG",
+        "paper_code": "8145/2A/A",
+        "questions": [
+          {
+            "id": "aqa_health_people_l8_q1",
+            "tariff": "8 marks",
+            "type": "aqa_utility_8",
+            "question_type": "AQA Paper 2A Q1: Source Utility (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/A)",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Era Workbook • Part 2 (p. 11)",
+            "provenance_pill": "AQA 8145/2A/A Style",
+            "question": "Q1. How useful is Source C to a historian studying public reactions to Edward Jenner’s vaccination in the early 1800s? Explain your answer using Source C and your contextual knowledge. [8 marks]",
+            "source_stimuli": [
+              {
+                "label": "Source C",
+                "title": "Satirical Print: Jenner & Colleagues Driving Away Three Anti-Vaccinators (1808)",
+                "provenance": "Hand-coloured satirical etching by Isaac Cruikshank, London, 1808.",
+                "type": "image",
+                "image": "/images/aqa_health_people/l08_s3_antivax_satire.jpg",
+                "caption": "Isaac Cruikshank’s 1808 print \"Vaccination against Small-Pox\", showing Jenner and two allies defeating rival anti-vaccination inoculators (Wellcome Collection, Public Domain).",
+                "quote": null
+              }
+            ],
+            "prompt": "Evaluate Content + Own Contextual Knowledge + Provenance (purpose/audience at the exact date of the source) + overall verdict.",
+            "examiner_tip": "AQA Paper 2A Q1 (8m) Top Band (~230–275w): Anchor strictly at the source’s exact date, explain satirical motive (never take cartoons like Gillray 1802 or Beveridge 1942 literally or merely describe them), and weave in own knowledge!",
+            "model": "<p>Source C is very useful for revealing vested medical opposition to Jenner and growing backing by 1808. The print depicts Jenner and two allies driving off three panicked anti-vaccinators wielding bloody lancets (\"The curse of human kind\"), crying \"we shall all be starved,\" above smallpox victims. Contextual knowledge confirms London smallpox inoculators fought cowpox vaccination to protect lucrative fees, joining religious critics and satirist James Gillray (1802).</p><p>Published in London in June 1808 by <strong>Isaac Cruikshank</strong>, this print was purposeful pro-vaccination campaigning rather than mere humour—reflecting Parliament’s £30,000 grants (1802, 1807) and the <strong>Royal Jennerian Society</strong> (1803) slashing London deaths by two-thirds. Yet at its 1808 date, its triumphant tone understates lingering public doubts before Germ Theory explained immunity, and later 1853 Anti-Vaccination League protests.</p>",
+            "scaffolding": {
+              "acronym": "Content + Own Knowledge + Provenance (at Date) + Verdict • 10 mins",
+              "button_label": "Starters & Connectives",
+              "sentence_starters": [
+                "This source is highly useful for studying... because its content reveals...",
+                "From my contextual knowledge of this period, this accurately reflects...",
+                "Evaluating its provenance at its exact date, the author’s purpose was..."
+              ],
+              "connectives_label": "Analytical Connectives",
+              "connectives_bank": [
+                "Specifically",
+                "From contextual knowledge",
+                "Regarding provenance",
+                "However, at its date",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Smallpox",
+                "Inoculation",
+                "Lady Mary Wortley Montagu",
+                "Edward Jenner",
+                "Vaccination",
+                "Royal Jennerian Society",
+                "Compulsory Vaccination Act",
+                "Anti-Vaccination League"
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Description",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Basic Surface Detail)",
+                "text": "<p>Source C is useful because it shows Edward Jenner and two supporters chasing away three angry anti-vaccination doctors holding bloody lancets while dead smallpox victims lie on the ground, showing doctors argued fiercely over vaccination in 1808.</p>",
+                "verdict": "Level 1 (2/8) — Describes basic details on the surface without linking provenance or detailed contextual knowledge."
+              },
+              "tier_5m": {
+                "title": "5/8 Developed Utility",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Developed Content & Context)",
+                "text": "<p>Source C is useful because it shows Jenner and two allies driving away three panicked rival doctors complaining \"we shall all be starved,\" proving opposition came heavily from smallpox inoculators losing business. Contextual knowledge confirms inoculators attacked Jenner alongside religious critics and James Gillray’s 1802 cowpox cartoon.</p><p>Published as a London satirical print by Isaac Cruikshank in June 1808, it champions Jenner after Parliament’s £30,000 grants and the Royal Jennerian Society’s success, though its victorious tone exaggerates because public opposition lasted past 1853.</p>",
+                "verdict": "Level 3 (5/8) — Evaluates content with accurate own knowledge and touches provenance, needing sharper date-anchored judgement."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (AQA 8/8 Benchmark)",
+                "badge": "Printed Workbook WAGOLL",
+                "text": "<p>Source C is very useful for revealing vested medical opposition to Jenner and growing backing by 1808. The print depicts Jenner and two allies driving off three panicked anti-vaccinators wielding bloody lancets (\"The curse of human kind\"), crying \"we shall all be starved,\" above smallpox victims. Contextual knowledge confirms London smallpox inoculators fought cowpox vaccination to protect lucrative fees, joining religious critics and satirist James Gillray (1802).</p><p>Published in London in June 1808 by <strong>Isaac Cruikshank</strong>, this print was purposeful pro-vaccination campaigning rather than mere humour—reflecting Parliament’s £30,000 grants (1802, 1807) and the <strong>Royal Jennerian Society</strong> (1803) slashing London deaths by two-thirds. Yet at its 1808 date, its triumphant tone understates lingering public doubts before Germ Theory explained immunity, and later 1853 Anti-Vaccination League protests.</p>",
+                "verdict": "Level 4 (8/8) — Complex, date-anchored evaluation combining specific source content, rich own knowledge, nuanced provenance, and a sustained verdict."
+              }
             }
-          ],
-          "prompt": "Evaluate Content + Own Contextual Knowledge + Provenance (purpose/audience at the exact date of the source) + overall verdict.",
-          "examiner_tip": "AQA Paper 2A Q1 (8m) Top Band (~230–275w): Anchor strictly at the source’s exact date, explain satirical motive (never take cartoons like Gillray 1802 or Beveridge 1942 literally or merely describe them), and weave in own knowledge!",
-          "model": "<p>Source C is very useful for revealing vested medical opposition to Jenner and growing backing by 1808. The print depicts Jenner and two allies driving off three panicked anti-vaccinators wielding bloody lancets (\"The curse of human kind\"), crying \"we shall all be starved,\" above smallpox victims. Contextual knowledge confirms London smallpox inoculators fought cowpox vaccination to protect lucrative fees, joining religious critics and satirist James Gillray (1802).</p><p>Published in London in June 1808 by <strong>Isaac Cruikshank</strong>, this print was purposeful pro-vaccination campaigning rather than mere humour—reflecting Parliament’s £30,000 grants (1802, 1807) and the <strong>Royal Jennerian Society</strong> (1803) slashing London deaths by two-thirds. Yet at its 1808 date, its triumphant tone understates lingering public doubts before Germ Theory explained immunity, and later 1853 Anti-Vaccination League protests.</p>",
-          "scaffolding": {
-            "acronym": "Content + Own Knowledge + Provenance (at Date) + Verdict • 10 mins",
-            "button_label": "Starters & Connectives",
-            "sentence_starters": [
-              "This source is highly useful for studying... because its content reveals...",
-              "From my contextual knowledge of this period, this accurately reflects...",
-              "Evaluating its provenance at its exact date, the author’s purpose was..."
-            ],
-            "connectives_label": "Analytical Connectives",
-            "connectives_bank": [
-              "Specifically",
-              "From contextual knowledge",
-              "Regarding provenance",
-              "However, at its date",
-              "Overall"
-            ],
-            "vocab_bank": [
-              "Smallpox",
-              "Inoculation",
-              "Lady Mary Wortley Montagu",
-              "Edward Jenner",
-              "Vaccination",
-              "Royal Jennerian Society",
-              "Compulsory Vaccination Act",
-              "Anti-Vaccination League"
-            ]
           },
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Simple Description",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Basic Surface Detail)",
-              "text": "<p>Source C is useful because it shows Edward Jenner and two supporters chasing away three angry anti-vaccination doctors holding bloody lancets while dead smallpox victims lie on the ground, showing doctors argued fiercely over vaccination in 1808.</p>",
-              "verdict": "Level 1 (2/8) — Describes basic details on the surface without linking provenance or detailed contextual knowledge."
+          {
+            "id": "aqa_health_people_l8_q4",
+            "tariff": "16 marks + 4 SPaG",
+            "type": "aqa_factors_16_spag",
+            "question_type": "AQA Paper 2A Q4: Factor Evaluation Essay (16m + 4 SPaG)",
+            "marks": 16,
+            "spag_marks": 4,
+            "time_minutes": 25,
+            "paperCode": "AQA Paper 2A (8145/2A/A)",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Era Workbook • Part 2 (pp. 13–14 Dedicated Essay Spread)",
+            "provenance_pill": "★ High-Yield Forecast",
+            "question": "Q4. Has the role of the individual been the main factor in the development of medicine in Britain since c1000? Explain your answer with reference to the role of the individual and other factors. [16 marks + 4 SPaG]",
+            "prompt": "Evaluate the named factor + alternative AQA factor(s) in depth across 2+ chronological eras (c1000–Present), showing how factors interacted + sustained verdict (+4 SPaG).",
+            "examiner_tip": "AQA Paper 2A Q4 (16+4m) Top Band (~460–560w): Keep public health essays strictly on public health (penicillin/plastic surgery score 0 marks there!), skip zero-mark introductions, span 2+ eras, and link factors directly!",
+            "model": "<p>The <strong>Role of the Individual</strong> repeatedly provided the creative spark behind Britain’s medical breakthroughs since c1000, yet individuals rarely transformed national health without <strong>Science and Technology</strong>, <strong>Government</strong>, and <strong>War</strong> scaling their discoveries. Across every era, determined individuals challenged dogma. In the Middle Ages, Rhazes questioned Galen and English surgeon John of Arderne relied on bedside skill. During the Renaissance and 1700s, Andreas Vesalius (1543), William Harvey (1628), and John Hunter (1785) overturned ancient errors through dissection and experiment. Above all, country doctor <strong>Edward Jenner</strong> proved cowpox vaccination in 1796 despite intense opposition, followed by nineteenth-century pioneers John Snow (1854), James Simpson (1847), Joseph Lister (1865), Louis Pasteur (1861), and Robert Koch (1876–83), alongside Alexander Fleming (1928) and Aneurin Bevan (1948).</p><p>Nevertheless, individual genius repeatedly stalled until <strong>Science and Technology</strong> supplied vital tools and explanations. Harvey could not prove how arteries met veins until stronger lenses let Malpighi see capillaries in 1661. Jenner’s 1796 vaccine remained an unexplained one-off for eighty years because microbes were invisible; only after better microscopes unlocked Pasteur’s <strong>Germ Theory (1861)</strong> and Koch’s agar plates and chemical dyes could scientists build systematic vaccines, Paul Ehrlich’s Salvarsan 606 (1909), DNA screening (1953), and CT/MRI scanners (1971).</p><p>Equally decisive, <strong>Government</strong> and <strong>War</strong> turned laboratory proofs into survival for millions. Jenner’s vaccine only crushed smallpox once Parliament awarded £30,000, banned inoculation (1840), and passed the <strong>1853 compulsory Vaccination Act</strong>. John Snow’s 1854 Broad Street pump proof was ignored until the 1858 Great Stink, 1867 Reform Act, and Disraeli’s compulsory <strong>1875 Public Health Act</strong> ended <em>laissez-faire</em> and funded Bazalgette’s sewers. Likewise, Fleming’s 1928 mould sat unused until WWII urgency and $80 million in US government loans helped Florey and Chain mass-produce 2.3 million penicillin doses for D-Day (1944), while wartime solidarity led to the free <strong>NHS (1948)</strong>.</p><p>In conclusion, the Role of the Individual was indispensable as the catalyst questioning orthodoxy—from Vesalius and Jenner to Bevan—yet it was not the sole main factor since c1000. Progress depended on an interlocking chain where Individuals harnessed Science and Technology, while Government and War delivered nationwide change.</p>",
+            "scaffolding": {
+              "acronym": "Named Factor + Alternative AQA Factor(s) • 2+ Eras • Factor Interaction + Verdict • 25 mins",
+              "button_label": "Starters & Connectives",
+              "sentence_starters": [
+                "The named factor played a major role across British medical history, seen clearly when...",
+                "Crucially, however, this factor depended on [Science / Government / War / Individuals] to...",
+                "In conclusion, while [Factor A] acted as a vital catalyst, [Factor B] proved the main factor overall because..."
+              ],
+              "connectives_label": "Evaluative Connectives",
+              "connectives_bank": [
+                "Crucially, however",
+                "Interlocking with this",
+                "Across these eras",
+                "Without this foundation",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Smallpox",
+                "Inoculation",
+                "Lady Mary Wortley Montagu",
+                "Edward Jenner",
+                "Vaccination",
+                "Royal Jennerian Society",
+                "Compulsory Vaccination Act",
+                "Anti-Vaccination League"
+              ]
             },
-            "tier_5m": {
-              "title": "5/8 Developed Utility",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Developed Content & Context)",
-              "text": "<p>Source C is useful because it shows Jenner and two allies driving away three panicked rival doctors complaining \"we shall all be starved,\" proving opposition came heavily from smallpox inoculators losing business. Contextual knowledge confirms inoculators attacked Jenner alongside religious critics and James Gillray’s 1802 cowpox cartoon.</p><p>Published as a London satirical print by Isaac Cruikshank in June 1808, it champions Jenner after Parliament’s £30,000 grants and the Royal Jennerian Society’s success, though its victorious tone exaggerates because public opposition lasted past 1853.</p>",
-              "verdict": "Level 3 (5/8) — Evaluates content with accurate own knowledge and touches provenance, needing sharper date-anchored judgement."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 Exam ★",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (AQA 8/8 Benchmark)",
-              "badge": "Printed Workbook WAGOLL",
-              "text": "<p>Source C is very useful for revealing vested medical opposition to Jenner and growing backing by 1808. The print depicts Jenner and two allies driving off three panicked anti-vaccinators wielding bloody lancets (\"The curse of human kind\"), crying \"we shall all be starved,\" above smallpox victims. Contextual knowledge confirms London smallpox inoculators fought cowpox vaccination to protect lucrative fees, joining religious critics and satirist James Gillray (1802).</p><p>Published in London in June 1808 by <strong>Isaac Cruikshank</strong>, this print was purposeful pro-vaccination campaigning rather than mere humour—reflecting Parliament’s £30,000 grants (1802, 1807) and the <strong>Royal Jennerian Society</strong> (1803) slashing London deaths by two-thirds. Yet at its 1808 date, its triumphant tone understates lingering public doubts before Germ Theory explained immunity, and later 1853 Anti-Vaccination League protests.</p>",
-              "verdict": "Level 4 (8/8) — Complex, date-anchored evaluation combining specific source content, rich own knowledge, nuanced provenance, and a sustained verdict."
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4/16 Basic Factor List",
+                "score": "4 / 16 + 1 SPaG",
+                "level": "Level 1 (Simple Assertions)",
+                "text": "<p>The role of the individual was very important in the development of medicine in Britain because brave doctors challenged old beliefs and made key discoveries. In the Renaissance, Andreas Vesalius proved Galen wrong about anatomy and William Harvey discovered blood circulation in 1628. Later, Edward Jenner discovered the smallpox vaccine in 1796, and in the twentieth century Alexander Fleming noticed penicillin mould in 1928.</p><p>However, individuals were not the only factor. Science and technology provided the printing press and microscopes that helped Louis Pasteur discover Germ Theory in 1861. Also, government laws like the 1875 Public Health Act and the 1948 NHS, plus wars like World War Two, were essential to put new discoveries into action across the country.</p>",
+                "verdict": "Level 1 (4/16) — Mentions factors briefly without chronological depth, specific evidence, or factor interaction."
+              },
+              "tier_10m": {
+                "title": "10/16 Multi-Factor Analysis",
+                "score": "10 / 16 + 3 SPaG",
+                "level": "Level 3 (Developed Evaluation)",
+                "text": "<p>The role of the individual repeatedly sparked major breakthroughs across every era. In the Middle Ages, Islamic doctor Rhazes dared to question Galen and English surgeon John of Arderne improved battlefield wound care through bedside experience. During the Renaissance and eighteenth century, Andreas Vesalius (1543), William Harvey (1628), and John Hunter (1785) replaced ancient dogma with direct dissection and experiment, while country doctor Edward Jenner proved cowpox vaccination in 1796 despite fierce ridicule. In modern Britain, Simpson (1847), Snow (1854), Lister (1865), Pasteur (1861), Koch (1876–83), Fleming (1928), and Bevan (1948) drove huge medical leaps.</p><p>However, individuals consistently hit barriers without Science and Technology. Harvey could not see blood capillaries until stronger lenses arrived in 1661, and Jenner’s vaccine remained unexplained for eighty years until Victorian microscopes allowed Louis Pasteur’s Germ Theory and Robert Koch’s agar plates and staining dyes—which later enabled Paul Ehrlich’s Salvarsan 606 (1909), the 1953 DNA double helix, and Godfrey Hounsfield’s 1971 CT scanners.</p><p>Equally, Government and War turned individual breakthroughs into national impact. Parliament granted Jenner £30,000, banned inoculation (1840), and passed the 1853 compulsory Vaccination Act; after the 1858 Great Stink, the compulsory 1875 Public Health Act funded Bazalgette’s London sewers; and Second World War loans scaled Florey and Chain’s penicillin (1944). Overall, individuals sparked discoveries, while Science and Government scaled them nationwide.</p>",
+                "verdict": "Level 3 (10/16) — Evaluates multiple factors across eras with named evidence, needing sharper analysis of how factors enabled each other."
+              },
+              "tier_16m": {
+                "title": "16/16 + 4 SPaG Grade 9 ★",
+                "score": "16 / 16 + 4 SPaG",
+                "level": "Level 4 (AQA 16+4 Benchmark)",
+                "badge": "Printed Workbook WAGOLL",
+                "text": "<p>The <strong>Role of the Individual</strong> repeatedly provided the creative spark behind Britain’s medical breakthroughs since c1000, yet individuals rarely transformed national health without <strong>Science and Technology</strong>, <strong>Government</strong>, and <strong>War</strong> scaling their discoveries. Across every era, determined individuals challenged dogma. In the Middle Ages, Rhazes questioned Galen and English surgeon John of Arderne relied on bedside skill. During the Renaissance and 1700s, Andreas Vesalius (1543), William Harvey (1628), and John Hunter (1785) overturned ancient errors through dissection and experiment. Above all, country doctor <strong>Edward Jenner</strong> proved cowpox vaccination in 1796 despite intense opposition, followed by nineteenth-century pioneers John Snow (1854), James Simpson (1847), Joseph Lister (1865), Louis Pasteur (1861), and Robert Koch (1876–83), alongside Alexander Fleming (1928) and Aneurin Bevan (1948).</p><p>Nevertheless, individual genius repeatedly stalled until <strong>Science and Technology</strong> supplied vital tools and explanations. Harvey could not prove how arteries met veins until stronger lenses let Malpighi see capillaries in 1661. Jenner’s 1796 vaccine remained an unexplained one-off for eighty years because microbes were invisible; only after better microscopes unlocked Pasteur’s <strong>Germ Theory (1861)</strong> and Koch’s agar plates and chemical dyes could scientists build systematic vaccines, Paul Ehrlich’s Salvarsan 606 (1909), DNA screening (1953), and CT/MRI scanners (1971).</p><p>Equally decisive, <strong>Government</strong> and <strong>War</strong> turned laboratory proofs into survival for millions. Jenner’s vaccine only crushed smallpox once Parliament awarded £30,000, banned inoculation (1840), and passed the <strong>1853 compulsory Vaccination Act</strong>. John Snow’s 1854 Broad Street pump proof was ignored until the 1858 Great Stink, 1867 Reform Act, and Disraeli’s compulsory <strong>1875 Public Health Act</strong> ended <em>laissez-faire</em> and funded Bazalgette’s sewers. Likewise, Fleming’s 1928 mould sat unused until WWII urgency and $80 million in US government loans helped Florey and Chain mass-produce 2.3 million penicillin doses for D-Day (1944), while wartime solidarity led to the free <strong>NHS (1948)</strong>.</p><p>In conclusion, the Role of the Individual was indispensable as the catalyst questioning orthodoxy—from Vesalius and Jenner to Bevan—yet it was not the sole main factor since c1000. Progress depended on an interlocking chain where Individuals harnessed Science and Technology, while Government and War delivered nationwide change.</p>",
+                "verdict": "Level 4 (16/16 + 4 SPaG) — Complex, sustained evaluation across 2+ chronological eras demonstrating factor interaction and a decisive, precisely written verdict."
+              }
             }
           }
-        },
-        {
-          "id": "aqa_health_people_l8_q4",
-          "tariff": "16 marks + 4 SPaG",
-          "type": "aqa_factors_16_spag",
-          "question_type": "AQA Paper 2A Q4: Factor Evaluation Essay (16m + 4 SPaG)",
-          "marks": 16,
-          "spag_marks": 4,
-          "time_minutes": 25,
-          "paperCode": "AQA Paper 2A (8145/2A/A)",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Era Workbook • Part 2 (pp. 13–14 Dedicated Essay Spread)",
-          "provenance_pill": "★ High-Yield Forecast",
-          "question": "Q4. Has the role of the individual been the main factor in the development of medicine in Britain since c1000? Explain your answer with reference to the role of the individual and other factors. [16 marks + 4 SPaG]",
-          "prompt": "Evaluate the named factor + alternative AQA factor(s) in depth across 2+ chronological eras (c1000–Present), showing how factors interacted + sustained verdict (+4 SPaG).",
-          "examiner_tip": "AQA Paper 2A Q4 (16+4m) Top Band (~460–560w): Keep public health essays strictly on public health (penicillin/plastic surgery score 0 marks there!), skip zero-mark introductions, span 2+ eras, and link factors directly!",
-          "model": "<p>The <strong>Role of the Individual</strong> repeatedly provided the creative spark behind Britain’s medical breakthroughs since c1000, yet individuals rarely transformed national health without <strong>Science and Technology</strong>, <strong>Government</strong>, and <strong>War</strong> scaling their discoveries. Across every era, determined individuals challenged dogma. In the Middle Ages, Rhazes questioned Galen and English surgeon John of Arderne relied on bedside skill. During the Renaissance and 1700s, Andreas Vesalius (1543), William Harvey (1628), and John Hunter (1785) overturned ancient errors through dissection and experiment. Above all, country doctor <strong>Edward Jenner</strong> proved cowpox vaccination in 1796 despite intense opposition, followed by nineteenth-century pioneers John Snow (1854), James Simpson (1847), Joseph Lister (1865), Louis Pasteur (1861), and Robert Koch (1876–83), alongside Alexander Fleming (1928) and Aneurin Bevan (1948).</p><p>Nevertheless, individual genius repeatedly stalled until <strong>Science and Technology</strong> supplied vital tools and explanations. Harvey could not prove how arteries met veins until stronger lenses let Malpighi see capillaries in 1661. Jenner’s 1796 vaccine remained an unexplained one-off for eighty years because microbes were invisible; only after better microscopes unlocked Pasteur’s <strong>Germ Theory (1861)</strong> and Koch’s agar plates and chemical dyes could scientists build systematic vaccines, Paul Ehrlich’s Salvarsan 606 (1909), DNA screening (1953), and CT/MRI scanners (1971).</p><p>Equally decisive, <strong>Government</strong> and <strong>War</strong> turned laboratory proofs into survival for millions. Jenner’s vaccine only crushed smallpox once Parliament awarded £30,000, banned inoculation (1840), and passed the <strong>1853 compulsory Vaccination Act</strong>. John Snow’s 1854 Broad Street pump proof was ignored until the 1858 Great Stink, 1867 Reform Act, and Disraeli’s compulsory <strong>1875 Public Health Act</strong> ended <em>laissez-faire</em> and funded Bazalgette’s sewers. Likewise, Fleming’s 1928 mould sat unused until WWII urgency and $80 million in US government loans helped Florey and Chain mass-produce 2.3 million penicillin doses for D-Day (1944), while wartime solidarity led to the free <strong>NHS (1948)</strong>.</p><p>In conclusion, the Role of the Individual was indispensable as the catalyst questioning orthodoxy—from Vesalius and Jenner to Bevan—yet it was not the sole main factor since c1000. Progress depended on an interlocking chain where Individuals harnessed Science and Technology, while Government and War delivered nationwide change.</p>",
-          "scaffolding": {
-            "acronym": "Named Factor + Alternative AQA Factor(s) • 2+ Eras • Factor Interaction + Verdict • 25 mins",
-            "button_label": "Starters & Connectives",
-            "sentence_starters": [
-              "The named factor played a major role across British medical history, seen clearly when...",
-              "Crucially, however, this factor depended on [Science / Government / War / Individuals] to...",
-              "In conclusion, while [Factor A] acted as a vital catalyst, [Factor B] proved the main factor overall because..."
-            ],
-            "connectives_label": "Evaluative Connectives",
-            "connectives_bank": [
-              "Crucially, however",
-              "Interlocking with this",
-              "Across these eras",
-              "Without this foundation",
-              "In conclusion"
-            ],
-            "vocab_bank": [
-              "Smallpox",
-              "Inoculation",
-              "Lady Mary Wortley Montagu",
-              "Edward Jenner",
-              "Vaccination",
-              "Royal Jennerian Society",
-              "Compulsory Vaccination Act",
-              "Anti-Vaccination League"
-            ]
-          },
-          "model_tiers": {
-            "tier_4m": {
-              "title": "4/16 Basic Factor List",
-              "score": "4 / 16 + 1 SPaG",
-              "level": "Level 1 (Simple Assertions)",
-              "text": "<p>The role of the individual was very important in the development of medicine in Britain because brave doctors challenged old beliefs and made key discoveries. In the Renaissance, Andreas Vesalius proved Galen wrong about anatomy and William Harvey discovered blood circulation in 1628. Later, Edward Jenner discovered the smallpox vaccine in 1796, and in the twentieth century Alexander Fleming noticed penicillin mould in 1928.</p><p>However, individuals were not the only factor. Science and technology provided the printing press and microscopes that helped Louis Pasteur discover Germ Theory in 1861. Also, government laws like the 1875 Public Health Act and the 1948 NHS, plus wars like World War Two, were essential to put new discoveries into action across the country.</p>",
-              "verdict": "Level 1 (4/16) — Mentions factors briefly without chronological depth, specific evidence, or factor interaction."
-            },
-            "tier_10m": {
-              "title": "10/16 Multi-Factor Analysis",
-              "score": "10 / 16 + 3 SPaG",
-              "level": "Level 3 (Developed Evaluation)",
-              "text": "<p>The role of the individual repeatedly sparked major breakthroughs across every era. In the Middle Ages, Islamic doctor Rhazes dared to question Galen and English surgeon John of Arderne improved battlefield wound care through bedside experience. During the Renaissance and eighteenth century, Andreas Vesalius (1543), William Harvey (1628), and John Hunter (1785) replaced ancient dogma with direct dissection and experiment, while country doctor Edward Jenner proved cowpox vaccination in 1796 despite fierce ridicule. In modern Britain, Simpson (1847), Snow (1854), Lister (1865), Pasteur (1861), Koch (1876–83), Fleming (1928), and Bevan (1948) drove huge medical leaps.</p><p>However, individuals consistently hit barriers without Science and Technology. Harvey could not see blood capillaries until stronger lenses arrived in 1661, and Jenner’s vaccine remained unexplained for eighty years until Victorian microscopes allowed Louis Pasteur’s Germ Theory and Robert Koch’s agar plates and staining dyes—which later enabled Paul Ehrlich’s Salvarsan 606 (1909), the 1953 DNA double helix, and Godfrey Hounsfield’s 1971 CT scanners.</p><p>Equally, Government and War turned individual breakthroughs into national impact. Parliament granted Jenner £30,000, banned inoculation (1840), and passed the 1853 compulsory Vaccination Act; after the 1858 Great Stink, the compulsory 1875 Public Health Act funded Bazalgette’s London sewers; and Second World War loans scaled Florey and Chain’s penicillin (1944). Overall, individuals sparked discoveries, while Science and Government scaled them nationwide.</p>",
-              "verdict": "Level 3 (10/16) — Evaluates multiple factors across eras with named evidence, needing sharper analysis of how factors enabled each other."
-            },
-            "tier_16m": {
-              "title": "16/16 + 4 SPaG Grade 9 ★",
-              "score": "16 / 16 + 4 SPaG",
-              "level": "Level 4 (AQA 16+4 Benchmark)",
-              "badge": "Printed Workbook WAGOLL",
-              "text": "<p>The <strong>Role of the Individual</strong> repeatedly provided the creative spark behind Britain’s medical breakthroughs since c1000, yet individuals rarely transformed national health without <strong>Science and Technology</strong>, <strong>Government</strong>, and <strong>War</strong> scaling their discoveries. Across every era, determined individuals challenged dogma. In the Middle Ages, Rhazes questioned Galen and English surgeon John of Arderne relied on bedside skill. During the Renaissance and 1700s, Andreas Vesalius (1543), William Harvey (1628), and John Hunter (1785) overturned ancient errors through dissection and experiment. Above all, country doctor <strong>Edward Jenner</strong> proved cowpox vaccination in 1796 despite intense opposition, followed by nineteenth-century pioneers John Snow (1854), James Simpson (1847), Joseph Lister (1865), Louis Pasteur (1861), and Robert Koch (1876–83), alongside Alexander Fleming (1928) and Aneurin Bevan (1948).</p><p>Nevertheless, individual genius repeatedly stalled until <strong>Science and Technology</strong> supplied vital tools and explanations. Harvey could not prove how arteries met veins until stronger lenses let Malpighi see capillaries in 1661. Jenner’s 1796 vaccine remained an unexplained one-off for eighty years because microbes were invisible; only after better microscopes unlocked Pasteur’s <strong>Germ Theory (1861)</strong> and Koch’s agar plates and chemical dyes could scientists build systematic vaccines, Paul Ehrlich’s Salvarsan 606 (1909), DNA screening (1953), and CT/MRI scanners (1971).</p><p>Equally decisive, <strong>Government</strong> and <strong>War</strong> turned laboratory proofs into survival for millions. Jenner’s vaccine only crushed smallpox once Parliament awarded £30,000, banned inoculation (1840), and passed the <strong>1853 compulsory Vaccination Act</strong>. John Snow’s 1854 Broad Street pump proof was ignored until the 1858 Great Stink, 1867 Reform Act, and Disraeli’s compulsory <strong>1875 Public Health Act</strong> ended <em>laissez-faire</em> and funded Bazalgette’s sewers. Likewise, Fleming’s 1928 mould sat unused until WWII urgency and $80 million in US government loans helped Florey and Chain mass-produce 2.3 million penicillin doses for D-Day (1944), while wartime solidarity led to the free <strong>NHS (1948)</strong>.</p><p>In conclusion, the Role of the Individual was indispensable as the catalyst questioning orthodoxy—from Vesalius and Jenner to Bevan—yet it was not the sole main factor since c1000. Progress depended on an interlocking chain where Individuals harnessed Science and Technology, while Government and War delivered nationwide change.</p>",
-              "verdict": "Level 4 (16/16 + 4 SPaG) — Complex, sustained evaluation across 2+ chronological eras demonstrating factor interaction and a decisive, precisely written verdict."
-            }
-          }
-        }
-      ],
+        ]
+      },
       "teacher_notes": {
         "primer": "In KT 2.4, pupils explain the shift from Lady Mary Wortley Montagu’s smallpox inoculation to Edward Jenner’s 1796 cowpox vaccination, evaluate opposition to vaccination, and explain the impact of the Royal Jennerian Society and the 1853 compulsory Vaccination Act.",
         "curriculum_link": "2.4 Prevention of disease: Smallpox inoculation (Lady Mary Wortley Montagu) and Edward Jenner’s 1796 cowpox vaccination; Opposition to vaccination, Royal Jennerian Society, and the 1853 compulsory Vaccination Act. (AQA Paper 2 Sec A 8145/2A/A: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
@@ -12288,155 +12328,160 @@ const unitData = {
           "explanation": "Elizabeth Garrett Anderson qualified via the Society of Apothecaries in 1865 and founded the New Hospital for Women."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "aqa_health_people_l9_q1",
-          "tariff": "8 marks",
-          "type": "aqa_utility_8",
-          "question_type": "AQA Paper 2A Q1: Source Utility (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/A)",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Era Workbook • Part 3 (p. 5)",
-          "provenance_pill": "★ High-Yield Forecast",
-          "question": "Q1. How useful is Source C to a historian studying why surgery changed so dramatically after 1865? Explain your answer using Source C and your contextual knowledge. [8 marks]",
-          "source_stimuli": [
-            {
-              "label": "Source C",
-              "title": "Joseph Lister Reports His First Carbolic Acid Breakthrough in The Lancet (1867)",
-              "provenance": "Adapted from Joseph Lister’s landmark article \"On a New Method of Treating Compound Fracture\", published in The Lancet, 16 March 1867.",
-              "type": "text",
-              "image": null,
-              "caption": null,
-              "quote": "It appears that all the local inflammatory mischief and general febrile disturbance which follow severe compound fractures are due to the decomposing influence of the atmosphere, caused not by oxygen, as was formerly supposed, but by minute organisms suspended in the air, as demonstrated by the remarkable researches of M. Pasteur."
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2A (8145/2A/A) Exam Practice",
+        "tariff": "8 marks + 8 marks",
+        "paper_code": "8145/2A/A",
+        "questions": [
+          {
+            "id": "aqa_health_people_l9_q1",
+            "tariff": "8 marks",
+            "type": "aqa_utility_8",
+            "question_type": "AQA Paper 2A Q1: Source Utility (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/A)",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Era Workbook • Part 3 (p. 5)",
+            "provenance_pill": "★ High-Yield Forecast",
+            "question": "Q1. How useful is Source C to a historian studying why surgery changed so dramatically after 1865? Explain your answer using Source C and your contextual knowledge. [8 marks]",
+            "source_stimuli": [
+              {
+                "label": "Source C",
+                "title": "Joseph Lister Reports His First Carbolic Acid Breakthrough in The Lancet (1867)",
+                "provenance": "Adapted from Joseph Lister’s landmark article \"On a New Method of Treating Compound Fracture\", published in The Lancet, 16 March 1867.",
+                "type": "text",
+                "image": null,
+                "caption": null,
+                "quote": "It appears that all the local inflammatory mischief and general febrile disturbance which follow severe compound fractures are due to the decomposing influence of the atmosphere, caused not by oxygen, as was formerly supposed, but by minute organisms suspended in the air, as demonstrated by the remarkable researches of M. Pasteur."
+              }
+            ],
+            "prompt": "Evaluate Content + Own Contextual Knowledge + Provenance (purpose/audience at the exact date of the source) + overall verdict.",
+            "examiner_tip": "AQA Paper 2A Q1 (8m) Top Band (~230–275w): Anchor strictly at the source’s exact date, explain satirical motive (never take cartoons like Gillray 1802 or Beveridge 1942 literally or merely describe them), and weave in own knowledge!",
+            "model": "<p>Source C is highly useful for proving how laboratory science triggered Britain’s post-1865 surgical revolution. <strong>Joseph Lister</strong> rejects the old belief that oxygen rotted wounds and blames \"minute organisms suspended in the air,\" crediting \"the remarkable researches of M. Pasteur.\" Contextual knowledge confirms Lister read Pasteur’s 1861 Germ Theory and tested sewage-clearing <strong>carbolic acid</strong> on Jamie Greenlees in August 1865—cutting Glasgow amputation deaths from 46% to 15% and ending the \"Black Period of Surgery.\"</p><p>Published by Lister in <em>The Lancet</em> on 16 March 1867, its purpose was persuading sceptical British surgeons with clinical proof. At its 1867 date, Lister naturally omits the stubborn 1870s opposition from conservative doctors—overcome only after Koch proved wound bacteria (1878) and 1880s–90s steam-sterilised aseptic theatres arrived. Overall, it directly links Germ Theory to safe surgery.</p>",
+            "scaffolding": {
+              "acronym": "Content + Own Knowledge + Provenance (at Date) + Verdict • 10 mins",
+              "button_label": "Starters & Connectives",
+              "sentence_starters": [
+                "This source is highly useful for studying... because its content reveals...",
+                "From my contextual knowledge of this period, this accurately reflects...",
+                "Evaluating its provenance at its exact date, the author’s purpose was..."
+              ],
+              "connectives_label": "Analytical Connectives",
+              "connectives_bank": [
+                "Specifically",
+                "From contextual knowledge",
+                "Regarding provenance",
+                "However, at its date",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Anaesthetics",
+                "Chloroform",
+                "Black Period of Surgery",
+                "Antiseptic surgery",
+                "Carbolic acid",
+                "Aseptic surgery",
+                "Autoclave",
+                "Elizabeth Garrett Anderson"
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Description",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Basic Surface Detail)",
+                "text": "<p>Source C is useful because Joseph Lister wrote in 1867 that serious infections in compound fractures were caused by tiny organisms floating in the air discovered by Louis Pasteur, rather than by oxygen as doctors previously thought.</p>",
+                "verdict": "Level 1 (2/8) — Describes basic details on the surface without linking provenance or detailed contextual knowledge."
+              },
+              "tier_5m": {
+                "title": "5/8 Developed Utility",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Developed Content & Context)",
+                "text": "<p>Source C is useful because Joseph Lister explicitly credits \"the remarkable researches of M. Pasteur\" for proving \"minute organisms suspended in the air\" infected compound fractures, showing science drove antiseptic surgery. Contextual knowledge confirms Lister used carbolic acid in 1865 to save Jamie Greenlees and cut Glasgow amputation deaths from 46% to 15%.</p><p>Published in <em>The Lancet</em> in March 1867, its purpose was to persuade British surgeons nationwide, though at 1867 it omits fierce 1870s opposition to carbolic spray and later aseptic theatres.</p>",
+                "verdict": "Level 3 (5/8) — Evaluates content with accurate own knowledge and touches provenance, needing sharper date-anchored judgement."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (AQA 8/8 Benchmark)",
+                "badge": "Printed Workbook WAGOLL",
+                "text": "<p>Source C is highly useful for proving how laboratory science triggered Britain’s post-1865 surgical revolution. <strong>Joseph Lister</strong> rejects the old belief that oxygen rotted wounds and blames \"minute organisms suspended in the air,\" crediting \"the remarkable researches of M. Pasteur.\" Contextual knowledge confirms Lister read Pasteur’s 1861 Germ Theory and tested sewage-clearing <strong>carbolic acid</strong> on Jamie Greenlees in August 1865—cutting Glasgow amputation deaths from 46% to 15% and ending the \"Black Period of Surgery.\"</p><p>Published by Lister in <em>The Lancet</em> on 16 March 1867, its purpose was persuading sceptical British surgeons with clinical proof. At its 1867 date, Lister naturally omits the stubborn 1870s opposition from conservative doctors—overcome only after Koch proved wound bacteria (1878) and 1880s–90s steam-sterilised aseptic theatres arrived. Overall, it directly links Germ Theory to safe surgery.</p>",
+                "verdict": "Level 4 (8/8) — Complex, date-anchored evaluation combining specific source content, rich own knowledge, nuanced provenance, and a sustained verdict."
+              }
             }
-          ],
-          "prompt": "Evaluate Content + Own Contextual Knowledge + Provenance (purpose/audience at the exact date of the source) + overall verdict.",
-          "examiner_tip": "AQA Paper 2A Q1 (8m) Top Band (~230–275w): Anchor strictly at the source’s exact date, explain satirical motive (never take cartoons like Gillray 1802 or Beveridge 1942 literally or merely describe them), and weave in own knowledge!",
-          "model": "<p>Source C is highly useful for proving how laboratory science triggered Britain’s post-1865 surgical revolution. <strong>Joseph Lister</strong> rejects the old belief that oxygen rotted wounds and blames \"minute organisms suspended in the air,\" crediting \"the remarkable researches of M. Pasteur.\" Contextual knowledge confirms Lister read Pasteur’s 1861 Germ Theory and tested sewage-clearing <strong>carbolic acid</strong> on Jamie Greenlees in August 1865—cutting Glasgow amputation deaths from 46% to 15% and ending the \"Black Period of Surgery.\"</p><p>Published by Lister in <em>The Lancet</em> on 16 March 1867, its purpose was persuading sceptical British surgeons with clinical proof. At its 1867 date, Lister naturally omits the stubborn 1870s opposition from conservative doctors—overcome only after Koch proved wound bacteria (1878) and 1880s–90s steam-sterilised aseptic theatres arrived. Overall, it directly links Germ Theory to safe surgery.</p>",
-          "scaffolding": {
-            "acronym": "Content + Own Knowledge + Provenance (at Date) + Verdict • 10 mins",
-            "button_label": "Starters & Connectives",
-            "sentence_starters": [
-              "This source is highly useful for studying... because its content reveals...",
-              "From my contextual knowledge of this period, this accurately reflects...",
-              "Evaluating its provenance at its exact date, the author’s purpose was..."
-            ],
-            "connectives_label": "Analytical Connectives",
-            "connectives_bank": [
-              "Specifically",
-              "From contextual knowledge",
-              "Regarding provenance",
-              "However, at its date",
-              "Overall"
-            ],
-            "vocab_bank": [
-              "Anaesthetics",
-              "Chloroform",
-              "Black Period of Surgery",
-              "Antiseptic surgery",
-              "Carbolic acid",
-              "Aseptic surgery",
-              "Autoclave",
-              "Elizabeth Garrett Anderson"
-            ]
           },
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Simple Description",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Basic Surface Detail)",
-              "text": "<p>Source C is useful because Joseph Lister wrote in 1867 that serious infections in compound fractures were caused by tiny organisms floating in the air discovered by Louis Pasteur, rather than by oxygen as doctors previously thought.</p>",
-              "verdict": "Level 1 (2/8) — Describes basic details on the surface without linking provenance or detailed contextual knowledge."
+          {
+            "id": "aqa_health_people_l9_q2",
+            "tariff": "8 marks",
+            "type": "aqa_significance_8",
+            "question_type": "AQA Paper 2A Q2: Significance Over Time (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/A)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "provenance_pill": "★ High-Yield Forecast",
+            "question": "Q2. Explain the significance of anaesthetics and antiseptics in the development of nineteenth-century British surgery. [8 marks]",
+            "prompt": "Explain at least TWO aspects of significance: short-term impact at the time AND long-term impact across later centuries.",
+            "examiner_tip": "AQA Paper 2A Q2 (8m) Top Band (~240–280w): Significance is NOT biography—analyse both immediate short-term limits and long-term impact across later centuries!",
+            "model": "<p>In the short term, anaesthetics and antiseptics conquered two of surgery’s three historic killers—pain and infection—transforming nineteenth-century survival. After flammable ether (1846), <strong>James Simpson’s chloroform (1847)</strong>—regulated by John Snow’s inhaler after Hannah Greener’s 1848 overdose and legitimised by Queen Victoria in 1853—ended agonising speed-amputations. Paradoxically, conquering pain alone sparked the 1850s–60s \"Black Period of Surgery\" as surgeons probed deeper with blood-caked coats and unwashed hands, worsening sepsis until <strong>Joseph Lister</strong> applied Pasteur’s Germ Theory with carbolic acid (1865), cutting Glasgow amputation deaths from 46% to 15%.</p><p>Over the longer term, despite stubborn 1870s disbelief in microbes, Robert Koch’s 1878 sepsis proof confirmed Lister’s work. By 1900 carbolic mist evolved into germ-free <strong>aseptic operating theatres</strong> using Ernst von Bergmann’s steam autoclaves (1886), white gowns, and William Halsted’s rubber gloves (1889)—opening the way for safe abdominal, heart, and transplant surgery.</p>",
+            "scaffolding": {
+              "acronym": "Short-Term Impact (At Time) + Long-Term Legacy (Later Centuries) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "sentence_starters": [
+                "In the short term, this breakthrough was significant because...",
+                "However, its immediate impact remained limited because...",
+                "Over the longer term, its significance grew dramatically as..."
+              ],
+              "connectives_label": "Significance Connectives",
+              "connectives_bank": [
+                "In the short term",
+                "Over later centuries",
+                "This unlocked",
+                "Consequently",
+                "Long-term legacy"
+              ],
+              "vocab_bank": [
+                "Anaesthetics",
+                "Chloroform",
+                "Black Period of Surgery",
+                "Antiseptic surgery",
+                "Carbolic acid",
+                "Aseptic surgery",
+                "Autoclave",
+                "Elizabeth Garrett Anderson"
+              ]
             },
-            "tier_5m": {
-              "title": "5/8 Developed Utility",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Developed Content & Context)",
-              "text": "<p>Source C is useful because Joseph Lister explicitly credits \"the remarkable researches of M. Pasteur\" for proving \"minute organisms suspended in the air\" infected compound fractures, showing science drove antiseptic surgery. Contextual knowledge confirms Lister used carbolic acid in 1865 to save Jamie Greenlees and cut Glasgow amputation deaths from 46% to 15%.</p><p>Published in <em>The Lancet</em> in March 1867, its purpose was to persuade British surgeons nationwide, though at 1867 it omits fierce 1870s opposition to carbolic spray and later aseptic theatres.</p>",
-              "verdict": "Level 3 (5/8) — Evaluates content with accurate own knowledge and touches provenance, needing sharper date-anchored judgement."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 Exam ★",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (AQA 8/8 Benchmark)",
-              "badge": "Printed Workbook WAGOLL",
-              "text": "<p>Source C is highly useful for proving how laboratory science triggered Britain’s post-1865 surgical revolution. <strong>Joseph Lister</strong> rejects the old belief that oxygen rotted wounds and blames \"minute organisms suspended in the air,\" crediting \"the remarkable researches of M. Pasteur.\" Contextual knowledge confirms Lister read Pasteur’s 1861 Germ Theory and tested sewage-clearing <strong>carbolic acid</strong> on Jamie Greenlees in August 1865—cutting Glasgow amputation deaths from 46% to 15% and ending the \"Black Period of Surgery.\"</p><p>Published by Lister in <em>The Lancet</em> on 16 March 1867, its purpose was persuading sceptical British surgeons with clinical proof. At its 1867 date, Lister naturally omits the stubborn 1870s opposition from conservative doctors—overcome only after Koch proved wound bacteria (1878) and 1880s–90s steam-sterilised aseptic theatres arrived. Overall, it directly links Germ Theory to safe surgery.</p>",
-              "verdict": "Level 4 (8/8) — Complex, date-anchored evaluation combining specific source content, rich own knowledge, nuanced provenance, and a sustained verdict."
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic Narrative",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Assertion)",
+                "text": "<p>Anaesthetics and antiseptics were very significant in nineteenth-century British surgery because James Simpson discovered chloroform in 1847 to stop agonising pain during operations, and Joseph Lister used carbolic acid spray in 1865 to stop wounds getting infected, making surgery much safer.</p>",
+                "verdict": "Level 1 (2/8) — Lists basic facts without analysing short-term vs long-term significance."
+              },
+              "tier_5m": {
+                "title": "5/8 Developed Significance",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Developed Explanation)",
+                "text": "<p>In the short term, James Simpson’s chloroform (1847)—made safer by John Snow’s inhaler after Hannah Greener’s 1848 death and respectable after Queen Victoria (1853)—conquered surgical pain. Paradoxically, this caused the 1850s–60s \"Black Period of Surgery\" because surgeons cut deeper with dirty hands and increased sepsis deaths until Lister’s carbolic acid (1865) cut Glasgow mortality from 46% to 15%.</p><p>In the long term, once Robert Koch proved wound bacteria in 1878, Lister’s antiseptics evolved into germ-free aseptic operating theatres by 1900, making modern internal surgery possible.</p>",
+                "verdict": "Level 3 (5/8) — Explains both short-term and long-term impact accurately, needing deeper connection across centuries."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (AQA 8/8 Benchmark)",
+                "badge": "Printed Workbook WAGOLL",
+                "text": "<p>In the short term, anaesthetics and antiseptics conquered two of surgery’s three historic killers—pain and infection—transforming nineteenth-century survival. After flammable ether (1846), <strong>James Simpson’s chloroform (1847)</strong>—regulated by John Snow’s inhaler after Hannah Greener’s 1848 overdose and legitimised by Queen Victoria in 1853—ended agonising speed-amputations. Paradoxically, conquering pain alone sparked the 1850s–60s \"Black Period of Surgery\" as surgeons probed deeper with blood-caked coats and unwashed hands, worsening sepsis until <strong>Joseph Lister</strong> applied Pasteur’s Germ Theory with carbolic acid (1865), cutting Glasgow amputation deaths from 46% to 15%.</p><p>Over the longer term, despite stubborn 1870s disbelief in microbes, Robert Koch’s 1878 sepsis proof confirmed Lister’s work. By 1900 carbolic mist evolved into germ-free <strong>aseptic operating theatres</strong> using Ernst von Bergmann’s steam autoclaves (1886), white gowns, and William Halsted’s rubber gloves (1889)—opening the way for safe abdominal, heart, and transplant surgery.</p>",
+                "verdict": "Level 4 (8/8) — Complex analysis tracing both immediate impact/limits and long-term legacy across later medical eras."
+              }
             }
           }
-        },
-        {
-          "id": "aqa_health_people_l9_q2",
-          "tariff": "8 marks",
-          "type": "aqa_significance_8",
-          "question_type": "AQA Paper 2A Q2: Significance Over Time (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/A)",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "provenance_pill": "★ High-Yield Forecast",
-          "question": "Q2. Explain the significance of anaesthetics and antiseptics in the development of nineteenth-century British surgery. [8 marks]",
-          "prompt": "Explain at least TWO aspects of significance: short-term impact at the time AND long-term impact across later centuries.",
-          "examiner_tip": "AQA Paper 2A Q2 (8m) Top Band (~240–280w): Significance is NOT biography—analyse both immediate short-term limits and long-term impact across later centuries!",
-          "model": "<p>In the short term, anaesthetics and antiseptics conquered two of surgery’s three historic killers—pain and infection—transforming nineteenth-century survival. After flammable ether (1846), <strong>James Simpson’s chloroform (1847)</strong>—regulated by John Snow’s inhaler after Hannah Greener’s 1848 overdose and legitimised by Queen Victoria in 1853—ended agonising speed-amputations. Paradoxically, conquering pain alone sparked the 1850s–60s \"Black Period of Surgery\" as surgeons probed deeper with blood-caked coats and unwashed hands, worsening sepsis until <strong>Joseph Lister</strong> applied Pasteur’s Germ Theory with carbolic acid (1865), cutting Glasgow amputation deaths from 46% to 15%.</p><p>Over the longer term, despite stubborn 1870s disbelief in microbes, Robert Koch’s 1878 sepsis proof confirmed Lister’s work. By 1900 carbolic mist evolved into germ-free <strong>aseptic operating theatres</strong> using Ernst von Bergmann’s steam autoclaves (1886), white gowns, and William Halsted’s rubber gloves (1889)—opening the way for safe abdominal, heart, and transplant surgery.</p>",
-          "scaffolding": {
-            "acronym": "Short-Term Impact (At Time) + Long-Term Legacy (Later Centuries) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "sentence_starters": [
-              "In the short term, this breakthrough was significant because...",
-              "However, its immediate impact remained limited because...",
-              "Over the longer term, its significance grew dramatically as..."
-            ],
-            "connectives_label": "Significance Connectives",
-            "connectives_bank": [
-              "In the short term",
-              "Over later centuries",
-              "This unlocked",
-              "Consequently",
-              "Long-term legacy"
-            ],
-            "vocab_bank": [
-              "Anaesthetics",
-              "Chloroform",
-              "Black Period of Surgery",
-              "Antiseptic surgery",
-              "Carbolic acid",
-              "Aseptic surgery",
-              "Autoclave",
-              "Elizabeth Garrett Anderson"
-            ]
-          },
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic Narrative",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Simple Assertion)",
-              "text": "<p>Anaesthetics and antiseptics were very significant in nineteenth-century British surgery because James Simpson discovered chloroform in 1847 to stop agonising pain during operations, and Joseph Lister used carbolic acid spray in 1865 to stop wounds getting infected, making surgery much safer.</p>",
-              "verdict": "Level 1 (2/8) — Lists basic facts without analysing short-term vs long-term significance."
-            },
-            "tier_5m": {
-              "title": "5/8 Developed Significance",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Developed Explanation)",
-              "text": "<p>In the short term, James Simpson’s chloroform (1847)—made safer by John Snow’s inhaler after Hannah Greener’s 1848 death and respectable after Queen Victoria (1853)—conquered surgical pain. Paradoxically, this caused the 1850s–60s \"Black Period of Surgery\" because surgeons cut deeper with dirty hands and increased sepsis deaths until Lister’s carbolic acid (1865) cut Glasgow mortality from 46% to 15%.</p><p>In the long term, once Robert Koch proved wound bacteria in 1878, Lister’s antiseptics evolved into germ-free aseptic operating theatres by 1900, making modern internal surgery possible.</p>",
-              "verdict": "Level 3 (5/8) — Explains both short-term and long-term impact accurately, needing deeper connection across centuries."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 Exam ★",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (AQA 8/8 Benchmark)",
-              "badge": "Printed Workbook WAGOLL",
-              "text": "<p>In the short term, anaesthetics and antiseptics conquered two of surgery’s three historic killers—pain and infection—transforming nineteenth-century survival. After flammable ether (1846), <strong>James Simpson’s chloroform (1847)</strong>—regulated by John Snow’s inhaler after Hannah Greener’s 1848 overdose and legitimised by Queen Victoria in 1853—ended agonising speed-amputations. Paradoxically, conquering pain alone sparked the 1850s–60s \"Black Period of Surgery\" as surgeons probed deeper with blood-caked coats and unwashed hands, worsening sepsis until <strong>Joseph Lister</strong> applied Pasteur’s Germ Theory with carbolic acid (1865), cutting Glasgow amputation deaths from 46% to 15%.</p><p>Over the longer term, despite stubborn 1870s disbelief in microbes, Robert Koch’s 1878 sepsis proof confirmed Lister’s work. By 1900 carbolic mist evolved into germ-free <strong>aseptic operating theatres</strong> using Ernst von Bergmann’s steam autoclaves (1886), white gowns, and William Halsted’s rubber gloves (1889)—opening the way for safe abdominal, heart, and transplant surgery.</p>",
-              "verdict": "Level 4 (8/8) — Complex analysis tracing both immediate impact/limits and long-term legacy across later medical eras."
-            }
-          }
-        }
-      ],
+        ]
+      },
       "teacher_notes": {
         "primer": "In KT 3.1, pupils explain how James Simpson’s chloroform (1847), John Snow’s inhaler, Queen Victoria, Joseph Lister’s carbolic acid (1865), and aseptic operating theatres overcame pain and surgical infection in nineteenth-century Britain.",
         "curriculum_link": "3.2 A revolution in surgery: Anaesthetics: James Simpson and chloroform (1847), Hannah Greener, Queen Victoria, and John Snow’s inhaler; Antiseptics and aseptic surgery: Joseph Lister (carbolic acid, 1865), opposition to Lister, and aseptic operating theatres. (AQA Paper 2 Sec A 8145/2A/A: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
@@ -13658,144 +13703,149 @@ const unitData = {
           "explanation": "Despite proving targeted chemical cures worked, safe broad antibiotics like penicillin remained decades away."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "aqa_health_people_l10_q2",
-          "tariff": "8 marks",
-          "type": "aqa_significance_8",
-          "question_type": "AQA Paper 2A Q2: Significance Over Time (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/A)",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Era Workbook • Part 3 (p. 7)",
-          "provenance_pill": "★ High-Yield Forecast",
-          "question": "Q2. Explain the significance of Louis Pasteur and Robert Koch in the development of medicine in Britain. [8 marks]",
-          "prompt": "Explain at least TWO aspects of significance: short-term impact at the time AND long-term impact across later centuries.",
-          "examiner_tip": "AQA Paper 2A Q2 (8m) Top Band (~240–280w): Significance is NOT biography—analyse both immediate short-term limits and long-term impact across later centuries!",
-          "model": "<p>In the short term (1861–1885), Louis Pasteur and Robert Koch overturned two millennia of false disease theory. Using curved swan-neck flasks, <strong>Pasteur’s Germ Theory (1861)</strong> disproved spontaneous generation and miasma by proving invisible airborne microbes caused decay. Driven by Franco-Prussian rivalry, German doctor <strong>Robert Koch</strong> then pioneered solid agar cultures and chemical dye-staining to isolate exact germs causing anthrax (1876), wound sepsis (1878), tuberculosis (1882), and cholera (1883). Despite resistance from Dr Henry Bastian, their proofs directly unlocked Lister’s antiseptics (1865) and vindicated John Snow’s 1854 water evidence.</p><p>Over the longer term, their rivalry transformed prevention and targeted drugs. Pasteur’s chance 1879 chicken-cholera attenuation explained Jenner’s vaccine and produced anthrax (1881), rabies (1885), and Almroth Wright’s British typhoid vaccine (1896), while Koch’s dye methods inspired <strong>Paul Ehrlich and Sahachiro Hata’s Salvarsan 606 (1909)</strong>—launching twentieth-century antibiotics and grounding modern public health.</p>",
-          "scaffolding": {
-            "acronym": "Short-Term Impact (At Time) + Long-Term Legacy (Later Centuries) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "sentence_starters": [
-              "In the short term, this breakthrough was significant because...",
-              "However, its immediate impact remained limited because...",
-              "Over the longer term, its significance grew dramatically as..."
-            ],
-            "connectives_label": "Significance Connectives",
-            "connectives_bank": [
-              "In the short term",
-              "Over later centuries",
-              "This unlocked",
-              "Consequently",
-              "Long-term legacy"
-            ],
-            "vocab_bank": [
-              "Germ Theory",
-              "Spontaneous generation",
-              "Swan-neck flask",
-              "Robert Koch",
-              "Agar",
-              "Paul Ehrlich",
-              "Magic bullets",
-              "Salvarsan 606"
-            ]
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2A (8145/2A/A) Exam Practice",
+        "tariff": "8 marks + 8 marks",
+        "paper_code": "8145/2A/A",
+        "questions": [
+          {
+            "id": "aqa_health_people_l10_q2",
+            "tariff": "8 marks",
+            "type": "aqa_significance_8",
+            "question_type": "AQA Paper 2A Q2: Significance Over Time (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/A)",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Era Workbook • Part 3 (p. 7)",
+            "provenance_pill": "★ High-Yield Forecast",
+            "question": "Q2. Explain the significance of Louis Pasteur and Robert Koch in the development of medicine in Britain. [8 marks]",
+            "prompt": "Explain at least TWO aspects of significance: short-term impact at the time AND long-term impact across later centuries.",
+            "examiner_tip": "AQA Paper 2A Q2 (8m) Top Band (~240–280w): Significance is NOT biography—analyse both immediate short-term limits and long-term impact across later centuries!",
+            "model": "<p>In the short term (1861–1885), Louis Pasteur and Robert Koch overturned two millennia of false disease theory. Using curved swan-neck flasks, <strong>Pasteur’s Germ Theory (1861)</strong> disproved spontaneous generation and miasma by proving invisible airborne microbes caused decay. Driven by Franco-Prussian rivalry, German doctor <strong>Robert Koch</strong> then pioneered solid agar cultures and chemical dye-staining to isolate exact germs causing anthrax (1876), wound sepsis (1878), tuberculosis (1882), and cholera (1883). Despite resistance from Dr Henry Bastian, their proofs directly unlocked Lister’s antiseptics (1865) and vindicated John Snow’s 1854 water evidence.</p><p>Over the longer term, their rivalry transformed prevention and targeted drugs. Pasteur’s chance 1879 chicken-cholera attenuation explained Jenner’s vaccine and produced anthrax (1881), rabies (1885), and Almroth Wright’s British typhoid vaccine (1896), while Koch’s dye methods inspired <strong>Paul Ehrlich and Sahachiro Hata’s Salvarsan 606 (1909)</strong>—launching twentieth-century antibiotics and grounding modern public health.</p>",
+            "scaffolding": {
+              "acronym": "Short-Term Impact (At Time) + Long-Term Legacy (Later Centuries) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "sentence_starters": [
+                "In the short term, this breakthrough was significant because...",
+                "However, its immediate impact remained limited because...",
+                "Over the longer term, its significance grew dramatically as..."
+              ],
+              "connectives_label": "Significance Connectives",
+              "connectives_bank": [
+                "In the short term",
+                "Over later centuries",
+                "This unlocked",
+                "Consequently",
+                "Long-term legacy"
+              ],
+              "vocab_bank": [
+                "Germ Theory",
+                "Spontaneous generation",
+                "Swan-neck flask",
+                "Robert Koch",
+                "Agar",
+                "Paul Ehrlich",
+                "Magic bullets",
+                "Salvarsan 606"
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic Narrative",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Assertion)",
+                "text": "<p>Louis Pasteur and Robert Koch were significant because Pasteur proved Germ Theory in 1861 and disproved spontaneous generation. Robert Koch then discovered the exact bacteria causing anthrax, tuberculosis, and cholera in the 1870s and 1880s, helping doctors prevent and cure deadly illnesses.</p>",
+                "verdict": "Level 1 (2/8) — Lists basic facts without analysing short-term vs long-term significance."
+              },
+              "tier_5m": {
+                "title": "5/8 Developed Significance",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Developed Explanation)",
+                "text": "<p>In the short term, Louis Pasteur’s Germ Theory (1861) used swan-neck flasks to disprove spontaneous generation and miasma, inspiring Joseph Lister’s carbolic surgery (1865). Driven by Franco-Prussian rivalry, Robert Koch used solid agar plates and chemical dyes to prove exact microbes caused anthrax (1876), wound sepsis (1878), TB (1882), and cholera (1883), converting sceptical British doctors.</p><p>In the long term, Pasteur’s 1879 chicken cholera discovery yielded weakened vaccines (rabies, anthrax, British typhoid), while Koch’s staining inspired Paul Ehrlich’s Salvarsan 606 (1909) and modern antibiotics.</p>",
+                "verdict": "Level 3 (5/8) — Explains both short-term and long-term impact accurately, needing deeper connection across centuries."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (AQA 8/8 Benchmark)",
+                "badge": "Printed Workbook WAGOLL",
+                "text": "<p>In the short term (1861–1885), Louis Pasteur and Robert Koch overturned two millennia of false disease theory. Using curved swan-neck flasks, <strong>Pasteur’s Germ Theory (1861)</strong> disproved spontaneous generation and miasma by proving invisible airborne microbes caused decay. Driven by Franco-Prussian rivalry, German doctor <strong>Robert Koch</strong> then pioneered solid agar cultures and chemical dye-staining to isolate exact germs causing anthrax (1876), wound sepsis (1878), tuberculosis (1882), and cholera (1883). Despite resistance from Dr Henry Bastian, their proofs directly unlocked Lister’s antiseptics (1865) and vindicated John Snow’s 1854 water evidence.</p><p>Over the longer term, their rivalry transformed prevention and targeted drugs. Pasteur’s chance 1879 chicken-cholera attenuation explained Jenner’s vaccine and produced anthrax (1881), rabies (1885), and Almroth Wright’s British typhoid vaccine (1896), while Koch’s dye methods inspired <strong>Paul Ehrlich and Sahachiro Hata’s Salvarsan 606 (1909)</strong>—launching twentieth-century antibiotics and grounding modern public health.</p>",
+                "verdict": "Level 4 (8/8) — Complex analysis tracing both immediate impact/limits and long-term legacy across later medical eras."
+              }
+            }
           },
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic Narrative",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Simple Assertion)",
-              "text": "<p>Louis Pasteur and Robert Koch were significant because Pasteur proved Germ Theory in 1861 and disproved spontaneous generation. Robert Koch then discovered the exact bacteria causing anthrax, tuberculosis, and cholera in the 1870s and 1880s, helping doctors prevent and cure deadly illnesses.</p>",
-              "verdict": "Level 1 (2/8) — Lists basic facts without analysing short-term vs long-term significance."
+          {
+            "id": "aqa_health_people_l10_q3",
+            "tariff": "8 marks",
+            "type": "aqa_compare_8",
+            "question_type": "AQA Paper 2A Q3: Cross-Period Comparison (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/A)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "provenance_pill": "AQA 8145/2A/A Style",
+            "question": "Q3. Compare medieval ideas and early nineteenth-century ideas about the causes of disease before 1861. In what ways were they similar? [8 marks]",
+            "prompt": "Develop TWO clear comparisons anchored in named evidence from BOTH eras and placed in wider historical context.",
+            "examiner_tip": "AQA Paper 2A Q3 (8m) Top Band (~230–270w): Compare BOTH periods side-by-side inside thematic paragraphs (causes, cures, government action, public reaction)—never write two chronological lists!",
+            "model": "<p>One major similarity between medieval and early nineteenth-century ideas before 1861 was the <strong>continued dominance of miasma theory</strong>. During the 1348 Black Death, medieval doctors and Edward III’s 1349 writ blamed rotting dung for corrupting the air into deadly miasma. Over five centuries later, during Britain’s 1831–54 cholera epidemics, leading Victorian reformers including <strong>Edwin Chadwick</strong> (1842 Sanitary Report) and the General Board of Health still insisted sewer smells caused fever rather than invisible waterborne germs.</p><p>A second similarity was <strong>institutional resistance to challengers before microscope proof existed</strong>. Just as medieval universities defended Galen and imprisoned Roger Bacon (1260s) for urging observation, Britain’s 1854 Board of Health rejected <strong>Dr John Snow’s Broad Street pump proof</strong> because he could not yet display cholera bacteria—delaying change until Pasteur’s Germ Theory (1861) and Koch’s staining methods (1883).</p>",
+            "scaffolding": {
+              "acronym": "2 Developed Direct Comparisons • Named Evidence From Both Eras • 10 mins",
+              "button_label": "Starters & Connectives",
+              "sentence_starters": [
+                "One clear comparison between both periods lay in..., shown in the earlier era by...",
+                "In the later period, similarly (or by contrast), evidence shows...",
+                "In the broader historical context of both periods, this mattered because..."
+              ],
+              "connectives_label": "Comparison Connectives",
+              "connectives_bank": [
+                "By contrast",
+                "Similarly",
+                "Whereas",
+                "In the wider context of",
+                "Both eras shared"
+              ],
+              "vocab_bank": [
+                "Germ Theory",
+                "Spontaneous generation",
+                "Swan-neck flask",
+                "Robert Koch",
+                "Agar",
+                "Paul Ehrlich",
+                "Magic bullets",
+                "Salvarsan 606"
+              ]
             },
-            "tier_5m": {
-              "title": "5/8 Developed Significance",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Developed Explanation)",
-              "text": "<p>In the short term, Louis Pasteur’s Germ Theory (1861) used swan-neck flasks to disprove spontaneous generation and miasma, inspiring Joseph Lister’s carbolic surgery (1865). Driven by Franco-Prussian rivalry, Robert Koch used solid agar plates and chemical dyes to prove exact microbes caused anthrax (1876), wound sepsis (1878), TB (1882), and cholera (1883), converting sceptical British doctors.</p><p>In the long term, Pasteur’s 1879 chicken cholera discovery yielded weakened vaccines (rabies, anthrax, British typhoid), while Koch’s staining inspired Paul Ehrlich’s Salvarsan 606 (1909) and modern antibiotics.</p>",
-              "verdict": "Level 3 (5/8) — Explains both short-term and long-term impact accurately, needing deeper connection across centuries."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 Exam ★",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (AQA 8/8 Benchmark)",
-              "badge": "Printed Workbook WAGOLL",
-              "text": "<p>In the short term (1861–1885), Louis Pasteur and Robert Koch overturned two millennia of false disease theory. Using curved swan-neck flasks, <strong>Pasteur’s Germ Theory (1861)</strong> disproved spontaneous generation and miasma by proving invisible airborne microbes caused decay. Driven by Franco-Prussian rivalry, German doctor <strong>Robert Koch</strong> then pioneered solid agar cultures and chemical dye-staining to isolate exact germs causing anthrax (1876), wound sepsis (1878), tuberculosis (1882), and cholera (1883). Despite resistance from Dr Henry Bastian, their proofs directly unlocked Lister’s antiseptics (1865) and vindicated John Snow’s 1854 water evidence.</p><p>Over the longer term, their rivalry transformed prevention and targeted drugs. Pasteur’s chance 1879 chicken-cholera attenuation explained Jenner’s vaccine and produced anthrax (1881), rabies (1885), and Almroth Wright’s British typhoid vaccine (1896), while Koch’s dye methods inspired <strong>Paul Ehrlich and Sahachiro Hata’s Salvarsan 606 (1909)</strong>—launching twentieth-century antibiotics and grounding modern public health.</p>",
-              "verdict": "Level 4 (8/8) — Complex analysis tracing both immediate impact/limits and long-term legacy across later medical eras."
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Comparison",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Comparison)",
+                "text": "<p>Medieval ideas and early nineteenth-century ideas about disease before 1861 were similar because people in both eras blamed foul smells called miasma for spreading epidemics. Also, neither period had strong enough microscopes to see germs, so established doctors rejected unfamiliar new explanations.</p>",
+                "verdict": "Level 1 (2/8) — Spots one simple surface comparison without specific historical detail or wider context."
+              },
+              "tier_5m": {
+                "title": "5/8 Developed Comparison",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Two Developed Comparisons)",
+                "text": "<p>Firstly, both medieval physicians and early nineteenth-century reformers blamed poisonous bad smells (<em>miasma</em>) for deadly outbreaks. In 1348–49 Edward III ordered London cleared because dung corrupted the air, while during 1831–54 cholera outbreaks Edwin Chadwick’s 1842 Sanitary Report still blamed foul sewer air rather than waterborne germs.</p><p>Secondly, medical authorities in both eras resisted unfamiliar evidence before laboratory proof existed—just as medieval universities silenced Roger Bacon, Britain’s 1854 Board of Health dismissed John Snow’s Broad Street pump proof before Pasteur’s 1861 Germ Theory.</p>",
+                "verdict": "Level 3 (5/8) — Develops two clear cross-period comparisons with named evidence, needing broader contextual framing."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (AQA 8/8 Benchmark)",
+                "badge": "Printed Workbook WAGOLL",
+                "text": "<p>One major similarity between medieval and early nineteenth-century ideas before 1861 was the <strong>continued dominance of miasma theory</strong>. During the 1348 Black Death, medieval doctors and Edward III’s 1349 writ blamed rotting dung for corrupting the air into deadly miasma. Over five centuries later, during Britain’s 1831–54 cholera epidemics, leading Victorian reformers including <strong>Edwin Chadwick</strong> (1842 Sanitary Report) and the General Board of Health still insisted sewer smells caused fever rather than invisible waterborne germs.</p><p>A second similarity was <strong>institutional resistance to challengers before microscope proof existed</strong>. Just as medieval universities defended Galen and imprisoned Roger Bacon (1260s) for urging observation, Britain’s 1854 Board of Health rejected <strong>Dr John Snow’s Broad Street pump proof</strong> because he could not yet display cholera bacteria—delaying change until Pasteur’s Germ Theory (1861) and Koch’s staining methods (1883).</p>",
+                "verdict": "Level 4 (8/8) — Two complex cross-period comparisons anchored in exact named evidence and broader historical context."
+              }
             }
           }
-        },
-        {
-          "id": "aqa_health_people_l10_q3",
-          "tariff": "8 marks",
-          "type": "aqa_compare_8",
-          "question_type": "AQA Paper 2A Q3: Cross-Period Comparison (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/A)",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "provenance_pill": "AQA 8145/2A/A Style",
-          "question": "Q3. Compare medieval ideas and early nineteenth-century ideas about the causes of disease before 1861. In what ways were they similar? [8 marks]",
-          "prompt": "Develop TWO clear comparisons anchored in named evidence from BOTH eras and placed in wider historical context.",
-          "examiner_tip": "AQA Paper 2A Q3 (8m) Top Band (~230–270w): Compare BOTH periods side-by-side inside thematic paragraphs (causes, cures, government action, public reaction)—never write two chronological lists!",
-          "model": "<p>One major similarity between medieval and early nineteenth-century ideas before 1861 was the <strong>continued dominance of miasma theory</strong>. During the 1348 Black Death, medieval doctors and Edward III’s 1349 writ blamed rotting dung for corrupting the air into deadly miasma. Over five centuries later, during Britain’s 1831–54 cholera epidemics, leading Victorian reformers including <strong>Edwin Chadwick</strong> (1842 Sanitary Report) and the General Board of Health still insisted sewer smells caused fever rather than invisible waterborne germs.</p><p>A second similarity was <strong>institutional resistance to challengers before microscope proof existed</strong>. Just as medieval universities defended Galen and imprisoned Roger Bacon (1260s) for urging observation, Britain’s 1854 Board of Health rejected <strong>Dr John Snow’s Broad Street pump proof</strong> because he could not yet display cholera bacteria—delaying change until Pasteur’s Germ Theory (1861) and Koch’s staining methods (1883).</p>",
-          "scaffolding": {
-            "acronym": "2 Developed Direct Comparisons • Named Evidence From Both Eras • 10 mins",
-            "button_label": "Starters & Connectives",
-            "sentence_starters": [
-              "One clear comparison between both periods lay in..., shown in the earlier era by...",
-              "In the later period, similarly (or by contrast), evidence shows...",
-              "In the broader historical context of both periods, this mattered because..."
-            ],
-            "connectives_label": "Comparison Connectives",
-            "connectives_bank": [
-              "By contrast",
-              "Similarly",
-              "Whereas",
-              "In the wider context of",
-              "Both eras shared"
-            ],
-            "vocab_bank": [
-              "Germ Theory",
-              "Spontaneous generation",
-              "Swan-neck flask",
-              "Robert Koch",
-              "Agar",
-              "Paul Ehrlich",
-              "Magic bullets",
-              "Salvarsan 606"
-            ]
-          },
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Simple Comparison",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Simple Comparison)",
-              "text": "<p>Medieval ideas and early nineteenth-century ideas about disease before 1861 were similar because people in both eras blamed foul smells called miasma for spreading epidemics. Also, neither period had strong enough microscopes to see germs, so established doctors rejected unfamiliar new explanations.</p>",
-              "verdict": "Level 1 (2/8) — Spots one simple surface comparison without specific historical detail or wider context."
-            },
-            "tier_5m": {
-              "title": "5/8 Developed Comparison",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Two Developed Comparisons)",
-              "text": "<p>Firstly, both medieval physicians and early nineteenth-century reformers blamed poisonous bad smells (<em>miasma</em>) for deadly outbreaks. In 1348–49 Edward III ordered London cleared because dung corrupted the air, while during 1831–54 cholera outbreaks Edwin Chadwick’s 1842 Sanitary Report still blamed foul sewer air rather than waterborne germs.</p><p>Secondly, medical authorities in both eras resisted unfamiliar evidence before laboratory proof existed—just as medieval universities silenced Roger Bacon, Britain’s 1854 Board of Health dismissed John Snow’s Broad Street pump proof before Pasteur’s 1861 Germ Theory.</p>",
-              "verdict": "Level 3 (5/8) — Develops two clear cross-period comparisons with named evidence, needing broader contextual framing."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 Exam ★",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (AQA 8/8 Benchmark)",
-              "badge": "Printed Workbook WAGOLL",
-              "text": "<p>One major similarity between medieval and early nineteenth-century ideas before 1861 was the <strong>continued dominance of miasma theory</strong>. During the 1348 Black Death, medieval doctors and Edward III’s 1349 writ blamed rotting dung for corrupting the air into deadly miasma. Over five centuries later, during Britain’s 1831–54 cholera epidemics, leading Victorian reformers including <strong>Edwin Chadwick</strong> (1842 Sanitary Report) and the General Board of Health still insisted sewer smells caused fever rather than invisible waterborne germs.</p><p>A second similarity was <strong>institutional resistance to challengers before microscope proof existed</strong>. Just as medieval universities defended Galen and imprisoned Roger Bacon (1260s) for urging observation, Britain’s 1854 Board of Health rejected <strong>Dr John Snow’s Broad Street pump proof</strong> because he could not yet display cholera bacteria—delaying change until Pasteur’s Germ Theory (1861) and Koch’s staining methods (1883).</p>",
-              "verdict": "Level 4 (8/8) — Two complex cross-period comparisons anchored in exact named evidence and broader historical context."
-            }
-          }
-        }
-      ],
+        ]
+      },
       "teacher_notes": {
         "primer": "In KT 3.2, pupils explain Louis Pasteur’s Germ Theory (1861), Robert Koch’s microbe hunting (anthrax, TB, cholera), the rise of British vaccines, and Paul Ehrlich’s chemical magic bullets (Salvarsan 606).",
         "curriculum_link": "3.1 The development of Germ Theory and its impact on Britain: Louis Pasteur’s Germ Theory (1861) and its challenge to spontaneous generation and miasma; Robert Koch’s microbe hunting (anthrax, TB, cholera), Paul Ehrlich’s magic bullets, and British vaccines. (AQA Paper 2 Sec A 8145/2A/A: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
@@ -15000,155 +15050,160 @@ const unitData = {
           "explanation": "Without visual microbial proof, the medical establishment dismissed epidemiological evidence until Pasteur and Koch."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "aqa_health_people_l11_q1",
-          "tariff": "8 marks",
-          "type": "aqa_utility_8",
-          "question_type": "AQA Paper 2A Q1: Source Utility (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/A)",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Era Workbook • Part 3 (p. 9)",
-          "provenance_pill": "★ High-Yield Forecast",
-          "question": "Q1. How useful is Source D to a historian studying Dr John Snow’s investigation into cholera in 1854–1855? Explain your answer using Source D and your contextual knowledge. [8 marks]",
-          "source_stimuli": [
-            {
-              "label": "Source D",
-              "title": "Dr John Snow’s \"Grand Experiment\" Water Company Table (1855)",
-              "provenance": "Statistical table from Dr John Snow, On the Mode of Communication of Cholera (2nd edition, 1855).",
-              "type": "image",
-              "image": "/images/aqa_health_people/l11_s4_snow_grand_experiment.jpg",
-              "caption": "Dr John Snow’s 1855 statistical table proving Southwark & Vauxhall customers suffered 315 cholera deaths per 10,000 houses compared with just 37 for Lambeth Water (Wellcome Collection, Public Domain).",
-              "quote": null
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2A (8145/2A/A) Exam Practice",
+        "tariff": "8 marks + 8 marks",
+        "paper_code": "8145/2A/A",
+        "questions": [
+          {
+            "id": "aqa_health_people_l11_q1",
+            "tariff": "8 marks",
+            "type": "aqa_utility_8",
+            "question_type": "AQA Paper 2A Q1: Source Utility (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/A)",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Era Workbook • Part 3 (p. 9)",
+            "provenance_pill": "★ High-Yield Forecast",
+            "question": "Q1. How useful is Source D to a historian studying Dr John Snow’s investigation into cholera in 1854–1855? Explain your answer using Source D and your contextual knowledge. [8 marks]",
+            "source_stimuli": [
+              {
+                "label": "Source D",
+                "title": "Dr John Snow’s \"Grand Experiment\" Water Company Table (1855)",
+                "provenance": "Statistical table from Dr John Snow, On the Mode of Communication of Cholera (2nd edition, 1855).",
+                "type": "image",
+                "image": "/images/aqa_health_people/l11_s4_snow_grand_experiment.jpg",
+                "caption": "Dr John Snow’s 1855 statistical table proving Southwark & Vauxhall customers suffered 315 cholera deaths per 10,000 houses compared with just 37 for Lambeth Water (Wellcome Collection, Public Domain).",
+                "quote": null
+              }
+            ],
+            "prompt": "Evaluate Content + Own Contextual Knowledge + Provenance (purpose/audience at the exact date of the source) + overall verdict.",
+            "examiner_tip": "AQA Paper 2A Q1 (8m) Top Band (~230–275w): Anchor strictly at the source’s exact date, explain satirical motive (never take cartoons like Gillray 1802 or Beveridge 1942 literally or merely describe them), and weave in own knowledge!",
+            "model": "<p>Source D is extraordinarily useful for proving the scientific rigour of Dr John Snow’s 1854–55 cholera investigation beyond Soho. Table IX compares South London households sharing identical streets and air: Southwark & Vauxhall customers suffered 315 deaths per 10,000 houses versus just 37 for Lambeth Water (and 59 across the rest of London). Contextual knowledge confirms Lambeth had shifted its intake upstream above sewage, reinforcing Snow’s 1854 spot map and Broad Street pump handle removal near a leaking cesspit.</p><p>Published in Snow’s <em>On the Mode of Communication of Cholera</em> (1855), its purpose was convincing sceptical miasma-believing doctors with hard data. At its 1855 date, Source D also exposes why Snow initially failed: statistics could not show the invisible germ, so MPs rejected him until Pasteur (1861) and Koch (1883).</p>",
+            "scaffolding": {
+              "acronym": "Content + Own Knowledge + Provenance (at Date) + Verdict • 10 mins",
+              "button_label": "Starters & Connectives",
+              "sentence_starters": [
+                "This source is highly useful for studying... because its content reveals...",
+                "From my contextual knowledge of this period, this accurately reflects...",
+                "Evaluating its provenance at its exact date, the author’s purpose was..."
+              ],
+              "connectives_label": "Analytical Connectives",
+              "connectives_bank": [
+                "Specifically",
+                "From contextual knowledge",
+                "Regarding provenance",
+                "However, at its date",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Back-to-back housing",
+                "Cholera",
+                "Laissez-faire",
+                "Edwin Chadwick",
+                "1848 Public Health Act",
+                "Dirty Party",
+                "John Snow",
+                "Broad Street pump"
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Description",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Basic Surface Detail)",
+                "text": "<p>Source D is useful because John Snow’s 1855 table compares cholera deaths across two London water companies and proves far more customers died with Southwark and Vauxhall water (315 per 10,000 houses) than with Lambeth water (only 37).</p>",
+                "verdict": "Level 1 (2/8) — Describes basic details on the surface without linking provenance or detailed contextual knowledge."
+              },
+              "tier_5m": {
+                "title": "5/8 Developed Utility",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Developed Content & Context)",
+                "text": "<p>Source D is useful because Table IX proves Southwark & Vauxhall customers suffered 315 cholera deaths per 10,000 houses compared with just 37 for Lambeth Water—showing Snow tested identical South London streets breathing identical air. Contextual knowledge confirms Lambeth drew clean upstream water while Southwark & Vauxhall pumped sewage-filled tidal Thames water, matching Snow’s 1854 Broad Street pump proof.</p><p>Published in his 1855 book to persuade sceptical doctors, it cannot explain why the Board of Health rejected his data until Koch found the microbe in 1883.</p>",
+                "verdict": "Level 3 (5/8) — Evaluates content with accurate own knowledge and touches provenance, needing sharper date-anchored judgement."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (AQA 8/8 Benchmark)",
+                "badge": "Printed Workbook WAGOLL",
+                "text": "<p>Source D is extraordinarily useful for proving the scientific rigour of Dr John Snow’s 1854–55 cholera investigation beyond Soho. Table IX compares South London households sharing identical streets and air: Southwark & Vauxhall customers suffered 315 deaths per 10,000 houses versus just 37 for Lambeth Water (and 59 across the rest of London). Contextual knowledge confirms Lambeth had shifted its intake upstream above sewage, reinforcing Snow’s 1854 spot map and Broad Street pump handle removal near a leaking cesspit.</p><p>Published in Snow’s <em>On the Mode of Communication of Cholera</em> (1855), its purpose was convincing sceptical miasma-believing doctors with hard data. At its 1855 date, Source D also exposes why Snow initially failed: statistics could not show the invisible germ, so MPs rejected him until Pasteur (1861) and Koch (1883).</p>",
+                "verdict": "Level 4 (8/8) — Complex, date-anchored evaluation combining specific source content, rich own knowledge, nuanced provenance, and a sustained verdict."
+              }
             }
-          ],
-          "prompt": "Evaluate Content + Own Contextual Knowledge + Provenance (purpose/audience at the exact date of the source) + overall verdict.",
-          "examiner_tip": "AQA Paper 2A Q1 (8m) Top Band (~230–275w): Anchor strictly at the source’s exact date, explain satirical motive (never take cartoons like Gillray 1802 or Beveridge 1942 literally or merely describe them), and weave in own knowledge!",
-          "model": "<p>Source D is extraordinarily useful for proving the scientific rigour of Dr John Snow’s 1854–55 cholera investigation beyond Soho. Table IX compares South London households sharing identical streets and air: Southwark & Vauxhall customers suffered 315 deaths per 10,000 houses versus just 37 for Lambeth Water (and 59 across the rest of London). Contextual knowledge confirms Lambeth had shifted its intake upstream above sewage, reinforcing Snow’s 1854 spot map and Broad Street pump handle removal near a leaking cesspit.</p><p>Published in Snow’s <em>On the Mode of Communication of Cholera</em> (1855), its purpose was convincing sceptical miasma-believing doctors with hard data. At its 1855 date, Source D also exposes why Snow initially failed: statistics could not show the invisible germ, so MPs rejected him until Pasteur (1861) and Koch (1883).</p>",
-          "scaffolding": {
-            "acronym": "Content + Own Knowledge + Provenance (at Date) + Verdict • 10 mins",
-            "button_label": "Starters & Connectives",
-            "sentence_starters": [
-              "This source is highly useful for studying... because its content reveals...",
-              "From my contextual knowledge of this period, this accurately reflects...",
-              "Evaluating its provenance at its exact date, the author’s purpose was..."
-            ],
-            "connectives_label": "Analytical Connectives",
-            "connectives_bank": [
-              "Specifically",
-              "From contextual knowledge",
-              "Regarding provenance",
-              "However, at its date",
-              "Overall"
-            ],
-            "vocab_bank": [
-              "Back-to-back housing",
-              "Cholera",
-              "Laissez-faire",
-              "Edwin Chadwick",
-              "1848 Public Health Act",
-              "Dirty Party",
-              "John Snow",
-              "Broad Street pump"
-            ]
           },
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Simple Description",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Basic Surface Detail)",
-              "text": "<p>Source D is useful because John Snow’s 1855 table compares cholera deaths across two London water companies and proves far more customers died with Southwark and Vauxhall water (315 per 10,000 houses) than with Lambeth water (only 37).</p>",
-              "verdict": "Level 1 (2/8) — Describes basic details on the surface without linking provenance or detailed contextual knowledge."
+          {
+            "id": "aqa_health_people_l11_q2",
+            "tariff": "8 marks",
+            "type": "aqa_significance_8",
+            "question_type": "AQA Paper 2A Q2: Significance Over Time (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/A)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "provenance_pill": "★ High-Yield Forecast",
+            "question": "Q2. Explain the significance of Dr John Snow in the development of public health in Britain. [8 marks]",
+            "prompt": "Explain at least TWO aspects of significance: short-term impact at the time AND long-term impact across later centuries.",
+            "examiner_tip": "AQA Paper 2A Q2 (8m) Top Band (~240–280w): Significance is NOT biography—analyse both immediate short-term limits and long-term impact across later centuries!",
+            "model": "<p>In the short term (1854–1858), Dr John Snow was significant as the pioneer who challenged Victorian <em>miasma</em> dogma using systematic evidence, despite failing to persuade Parliament at the time. In August 1854, Snow mapped over 500 Soho cholera deaths around the <strong>Broad Street pump</strong>, investigated spared Lion Brewery workers and workhouse inmates, removed the pump handle, and uncovered a leaking cesspit beside the well—backed by his 1855 South London water-company comparison. Without 1860s microscopes to show the germ, however, the Board of Health rejected his proof and Snow died in 1858 unrecognised.</p><p>Over the longer term, Snow transformed British public health. Once Pasteur’s Germ Theory (1861) and Koch’s cholera bacillus (1883) proved him right, clean-water reform became undeniable—underpinning Bazalgette’s sewers and the compulsory <strong>1875 Public Health Act</strong>, ending British cholera and founding modern epidemiology.</p>",
+            "scaffolding": {
+              "acronym": "Short-Term Impact (At Time) + Long-Term Legacy (Later Centuries) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "sentence_starters": [
+                "In the short term, this breakthrough was significant because...",
+                "However, its immediate impact remained limited because...",
+                "Over the longer term, its significance grew dramatically as..."
+              ],
+              "connectives_label": "Significance Connectives",
+              "connectives_bank": [
+                "In the short term",
+                "Over later centuries",
+                "This unlocked",
+                "Consequently",
+                "Long-term legacy"
+              ],
+              "vocab_bank": [
+                "Back-to-back housing",
+                "Cholera",
+                "Laissez-faire",
+                "Edwin Chadwick",
+                "1848 Public Health Act",
+                "Dirty Party",
+                "John Snow",
+                "Broad Street pump"
+              ]
             },
-            "tier_5m": {
-              "title": "5/8 Developed Utility",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Developed Content & Context)",
-              "text": "<p>Source D is useful because Table IX proves Southwark & Vauxhall customers suffered 315 cholera deaths per 10,000 houses compared with just 37 for Lambeth Water—showing Snow tested identical South London streets breathing identical air. Contextual knowledge confirms Lambeth drew clean upstream water while Southwark & Vauxhall pumped sewage-filled tidal Thames water, matching Snow’s 1854 Broad Street pump proof.</p><p>Published in his 1855 book to persuade sceptical doctors, it cannot explain why the Board of Health rejected his data until Koch found the microbe in 1883.</p>",
-              "verdict": "Level 3 (5/8) — Evaluates content with accurate own knowledge and touches provenance, needing sharper date-anchored judgement."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 Exam ★",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (AQA 8/8 Benchmark)",
-              "badge": "Printed Workbook WAGOLL",
-              "text": "<p>Source D is extraordinarily useful for proving the scientific rigour of Dr John Snow’s 1854–55 cholera investigation beyond Soho. Table IX compares South London households sharing identical streets and air: Southwark & Vauxhall customers suffered 315 deaths per 10,000 houses versus just 37 for Lambeth Water (and 59 across the rest of London). Contextual knowledge confirms Lambeth had shifted its intake upstream above sewage, reinforcing Snow’s 1854 spot map and Broad Street pump handle removal near a leaking cesspit.</p><p>Published in Snow’s <em>On the Mode of Communication of Cholera</em> (1855), its purpose was convincing sceptical miasma-believing doctors with hard data. At its 1855 date, Source D also exposes why Snow initially failed: statistics could not show the invisible germ, so MPs rejected him until Pasteur (1861) and Koch (1883).</p>",
-              "verdict": "Level 4 (8/8) — Complex, date-anchored evaluation combining specific source content, rich own knowledge, nuanced provenance, and a sustained verdict."
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic Narrative",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Assertion)",
+                "text": "<p>Dr John Snow was significant because in 1854 he mapped cholera deaths in Soho and had the handle removed from the Broad Street water pump, stopping deaths in that street and showing cholera came from dirty water rather than bad smells.</p>",
+                "verdict": "Level 1 (2/8) — Lists basic facts without analysing short-term vs long-term significance."
+              },
+              "tier_5m": {
+                "title": "5/8 Developed Significance",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Developed Explanation)",
+                "text": "<p>In the short term, Dr John Snow was significant for challenging miasma through careful evidence: during the 1854 Soho epidemic he mapped over 500 deaths around the Broad Street pump, noted healthy Lion Brewery workers, removed the pump handle, and backed this with his 1855 South London water-company comparison. Yet Parliament and the Board of Health rejected his report because he lacked microscopic proof, and Snow died in 1858 unrecognised.</p><p>In the long term, Pasteur (1861) and Koch (1883) proved Snow right, inspiring Bazalgette’s sewers, the 1875 Public Health Act, and modern epidemiology.</p>",
+                "verdict": "Level 3 (5/8) — Explains both short-term and long-term impact accurately, needing deeper connection across centuries."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (AQA 8/8 Benchmark)",
+                "badge": "Printed Workbook WAGOLL",
+                "text": "<p>In the short term (1854–1858), Dr John Snow was significant as the pioneer who challenged Victorian <em>miasma</em> dogma using systematic evidence, despite failing to persuade Parliament at the time. In August 1854, Snow mapped over 500 Soho cholera deaths around the <strong>Broad Street pump</strong>, investigated spared Lion Brewery workers and workhouse inmates, removed the pump handle, and uncovered a leaking cesspit beside the well—backed by his 1855 South London water-company comparison. Without 1860s microscopes to show the germ, however, the Board of Health rejected his proof and Snow died in 1858 unrecognised.</p><p>Over the longer term, Snow transformed British public health. Once Pasteur’s Germ Theory (1861) and Koch’s cholera bacillus (1883) proved him right, clean-water reform became undeniable—underpinning Bazalgette’s sewers and the compulsory <strong>1875 Public Health Act</strong>, ending British cholera and founding modern epidemiology.</p>",
+                "verdict": "Level 4 (8/8) — Complex analysis tracing both immediate impact/limits and long-term legacy across later medical eras."
+              }
             }
           }
-        },
-        {
-          "id": "aqa_health_people_l11_q2",
-          "tariff": "8 marks",
-          "type": "aqa_significance_8",
-          "question_type": "AQA Paper 2A Q2: Significance Over Time (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/A)",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "provenance_pill": "★ High-Yield Forecast",
-          "question": "Q2. Explain the significance of Dr John Snow in the development of public health in Britain. [8 marks]",
-          "prompt": "Explain at least TWO aspects of significance: short-term impact at the time AND long-term impact across later centuries.",
-          "examiner_tip": "AQA Paper 2A Q2 (8m) Top Band (~240–280w): Significance is NOT biography—analyse both immediate short-term limits and long-term impact across later centuries!",
-          "model": "<p>In the short term (1854–1858), Dr John Snow was significant as the pioneer who challenged Victorian <em>miasma</em> dogma using systematic evidence, despite failing to persuade Parliament at the time. In August 1854, Snow mapped over 500 Soho cholera deaths around the <strong>Broad Street pump</strong>, investigated spared Lion Brewery workers and workhouse inmates, removed the pump handle, and uncovered a leaking cesspit beside the well—backed by his 1855 South London water-company comparison. Without 1860s microscopes to show the germ, however, the Board of Health rejected his proof and Snow died in 1858 unrecognised.</p><p>Over the longer term, Snow transformed British public health. Once Pasteur’s Germ Theory (1861) and Koch’s cholera bacillus (1883) proved him right, clean-water reform became undeniable—underpinning Bazalgette’s sewers and the compulsory <strong>1875 Public Health Act</strong>, ending British cholera and founding modern epidemiology.</p>",
-          "scaffolding": {
-            "acronym": "Short-Term Impact (At Time) + Long-Term Legacy (Later Centuries) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "sentence_starters": [
-              "In the short term, this breakthrough was significant because...",
-              "However, its immediate impact remained limited because...",
-              "Over the longer term, its significance grew dramatically as..."
-            ],
-            "connectives_label": "Significance Connectives",
-            "connectives_bank": [
-              "In the short term",
-              "Over later centuries",
-              "This unlocked",
-              "Consequently",
-              "Long-term legacy"
-            ],
-            "vocab_bank": [
-              "Back-to-back housing",
-              "Cholera",
-              "Laissez-faire",
-              "Edwin Chadwick",
-              "1848 Public Health Act",
-              "Dirty Party",
-              "John Snow",
-              "Broad Street pump"
-            ]
-          },
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic Narrative",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Simple Assertion)",
-              "text": "<p>Dr John Snow was significant because in 1854 he mapped cholera deaths in Soho and had the handle removed from the Broad Street water pump, stopping deaths in that street and showing cholera came from dirty water rather than bad smells.</p>",
-              "verdict": "Level 1 (2/8) — Lists basic facts without analysing short-term vs long-term significance."
-            },
-            "tier_5m": {
-              "title": "5/8 Developed Significance",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Developed Explanation)",
-              "text": "<p>In the short term, Dr John Snow was significant for challenging miasma through careful evidence: during the 1854 Soho epidemic he mapped over 500 deaths around the Broad Street pump, noted healthy Lion Brewery workers, removed the pump handle, and backed this with his 1855 South London water-company comparison. Yet Parliament and the Board of Health rejected his report because he lacked microscopic proof, and Snow died in 1858 unrecognised.</p><p>In the long term, Pasteur (1861) and Koch (1883) proved Snow right, inspiring Bazalgette’s sewers, the 1875 Public Health Act, and modern epidemiology.</p>",
-              "verdict": "Level 3 (5/8) — Explains both short-term and long-term impact accurately, needing deeper connection across centuries."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 Exam ★",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (AQA 8/8 Benchmark)",
-              "badge": "Printed Workbook WAGOLL",
-              "text": "<p>In the short term (1854–1858), Dr John Snow was significant as the pioneer who challenged Victorian <em>miasma</em> dogma using systematic evidence, despite failing to persuade Parliament at the time. In August 1854, Snow mapped over 500 Soho cholera deaths around the <strong>Broad Street pump</strong>, investigated spared Lion Brewery workers and workhouse inmates, removed the pump handle, and uncovered a leaking cesspit beside the well—backed by his 1855 South London water-company comparison. Without 1860s microscopes to show the germ, however, the Board of Health rejected his proof and Snow died in 1858 unrecognised.</p><p>Over the longer term, Snow transformed British public health. Once Pasteur’s Germ Theory (1861) and Koch’s cholera bacillus (1883) proved him right, clean-water reform became undeniable—underpinning Bazalgette’s sewers and the compulsory <strong>1875 Public Health Act</strong>, ending British cholera and founding modern epidemiology.</p>",
-              "verdict": "Level 4 (8/8) — Complex analysis tracing both immediate impact/limits and long-term legacy across later medical eras."
-            }
-          }
-        }
-      ],
+        ]
+      },
       "teacher_notes": {
         "primer": "In KT 3.3, pupils explain industrial public health problems (overcrowding, back-to-back housing, cholera epidemics, laissez-faire attitudes), evaluate Edwin Chadwick’s 1842 Report and the 1848 Public Health Act, and explain John Snow’s 1854 Broad Street pump discovery.",
         "curriculum_link": "3.3 Industrial cities, cholera, and Edwin Chadwick: Public health problems in industrial Britain: overcrowding, back-to-back housing, cholera epidemics, and laissez-faire attitudes; Edwin Chadwick’s 1842 Report, the 1848 Public Health Act, and John Snow’s 1854 Broad Street pump discovery. (AQA Paper 2 Sec A 8145/2A/A: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
@@ -15334,7 +15389,7 @@ const unitData = {
             "heading": "Cholera & Laissez-Faire (1831–54)",
             "img": "/images/aqa_health_people/l11_b2_king_cholera_punch_1852.jpg",
             "mode": "contain",
-            "stat": "1831, 1848, 1854 • 100,000+ Dead",
+            "stat": "1831 (30k+) & 1848–49 (53k Dead)",
             "html": "Deadly <strong>cholera epidemics</strong> terrified Britain, yet <strong>laissez-faire attitudes</strong> stopped Parliament raising taxes or regulating slum landlords.",
             "spoken": "1831–1854. Cholera & Laissez-Faire (1831–54). Deadly cholera epidemics terrified Britain, yet laissez-faire attitudes stopped Parliament raising taxes or regulating slum landlords.",
             "question": "Why did laissez-faire attitudes block action against Britain’s cholera epidemics?",
@@ -16382,232 +16437,237 @@ const unitData = {
           "explanation": "Municipal engineering conquered waterborne disease, leaving economic poverty and healthcare access for twentieth-century welfare."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "aqa_health_people_l12_q1",
-          "tariff": "8 marks",
-          "type": "aqa_utility_8",
-          "question_type": "AQA Paper 2A Q1: Source Utility (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/A)",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Era Workbook • Part 3 (p. 11)",
-          "provenance_pill": "AQA 8145/2A/A Style",
-          "question": "Q1. How useful is Source A to a historian studying public health problems in London during the 1850s? Explain your answer using Source A and your contextual knowledge. [8 marks]",
-          "source_stimuli": [
-            {
-              "label": "Source A",
-              "title": "Punch Cartoon: \"Faraday Giving His Card to Father Thames\" (21 July 1855)",
-              "provenance": "Political cartoon published in Punch magazine, 21 July 1855, after physicist Michael Faraday wrote to The Times about his Thames water test.",
-              "type": "image",
-              "image": "/images/aqa_health_people/l12_s1_faraday_thames_1855.jpg",
-              "caption": "Punch cartoon (21 July 1855) depicting scientist Michael Faraday pinching his nose as he drops white cards into the opaque sewage of the River Thames (Public Domain).",
-              "quote": null
-            }
-          ],
-          "prompt": "Evaluate Content + Own Contextual Knowledge + Provenance (purpose/audience at the exact date of the source) + overall verdict.",
-          "examiner_tip": "AQA Paper 2A Q1 (8m) Top Band (~230–275w): Anchor strictly at the source’s exact date, explain satirical motive (never take cartoons like Gillray 1802 or Beveridge 1942 literally or merely describe them), and weave in own knowledge!",
-          "model": "<p>Source A is very useful for capturing London’s 1850s river pollution crisis and scientific pressure on Parliament. The cartoon shows top-hatted physicist <strong>Michael Faraday</strong> pinching his nose from a boat, offering a white card to filthy Father Thames beside dead floating animals and factory chimneys. Contextual knowledge confirms this cites Faraday’s July 1855 <em>Times</em> letter warning cards vanished inside the sewage-filled river—after flushing toilets and river-pumping firms fuelled deadly <strong>cholera epidemics</strong> (1848–49, 1853–54) alongside Snow’s 1854 proof.</p><p>Published in satirical magazine <em>Punch</em> on 21 July 1855, its serious purpose was shaming middle-class readers and \"Dirty Party\" MPs into building drainage. Crucially, at its 1855 date—just after Chadwick’s 1854 dismissal—even Faraday and <em>Punch</em> failed to break <strong>laissez-faire</strong> until the <strong>1858 Great Stink</strong> forced £3 million for Bazalgette’s sewers.</p>",
-          "scaffolding": {
-            "acronym": "Content + Own Knowledge + Provenance (at Date) + Verdict • 10 mins",
-            "button_label": "Starters & Connectives",
-            "sentence_starters": [
-              "This source is highly useful for studying... because its content reveals...",
-              "From my contextual knowledge of this period, this accurately reflects...",
-              "Evaluating its provenance at its exact date, the author’s purpose was..."
-            ],
-            "connectives_label": "Analytical Connectives",
-            "connectives_bank": [
-              "Specifically",
-              "From contextual knowledge",
-              "Regarding provenance",
-              "However, at its date",
-              "Overall"
-            ],
-            "vocab_bank": [
-              "Great Stink",
-              "Joseph Bazalgette",
-              "Interceptor sewers",
-              "1867 Reform Act",
-              "1875 Public Health Act",
-              "Medical Officer of Health",
-              "Artisans’ Dwellings Act",
-              "End of laissez-faire"
-            ]
-          },
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Simple Description",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Basic Surface Detail)",
-              "text": "<p>Source A is useful because the Punch cartoon shows scientist Michael Faraday holding his nose from a boat and handing a white card to a filthy Father Thames surrounded by dead animals, showing how polluted London’s river was in 1855.</p>",
-              "verdict": "Level 1 (2/8) — Describes basic details on the surface without linking provenance or detailed contextual knowledge."
-            },
-            "tier_5m": {
-              "title": "5/8 Developed Utility",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Developed Content & Context)",
-              "text": "<p>Source A is useful because it shows physicist Michael Faraday pinching his nose while offering a white visiting card to filthy, weed-covered Father Thames amid dead animals and factory smoke. Contextual knowledge confirms this reflects Faraday’s July 1855 <em>Times</em> letter warning white cards vanished in the sewage-choked river as flushing toilets fuelled deadly cholera (1848–49, 1853–54).</p><p>Published in <em>Punch</em> on 21 July 1855, this serious political satire aimed to shame lazy MPs into acting, though Parliament ignored warnings under laissez-faire until the 1858 Great Stink.</p>",
-              "verdict": "Level 3 (5/8) — Evaluates content with accurate own knowledge and touches provenance, needing sharper date-anchored judgement."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 Exam ★",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (AQA 8/8 Benchmark)",
-              "badge": "Printed Workbook WAGOLL",
-              "text": "<p>Source A is very useful for capturing London’s 1850s river pollution crisis and scientific pressure on Parliament. The cartoon shows top-hatted physicist <strong>Michael Faraday</strong> pinching his nose from a boat, offering a white card to filthy Father Thames beside dead floating animals and factory chimneys. Contextual knowledge confirms this cites Faraday’s July 1855 <em>Times</em> letter warning cards vanished inside the sewage-filled river—after flushing toilets and river-pumping firms fuelled deadly <strong>cholera epidemics</strong> (1848–49, 1853–54) alongside Snow’s 1854 proof.</p><p>Published in satirical magazine <em>Punch</em> on 21 July 1855, its serious purpose was shaming middle-class readers and \"Dirty Party\" MPs into building drainage. Crucially, at its 1855 date—just after Chadwick’s 1854 dismissal—even Faraday and <em>Punch</em> failed to break <strong>laissez-faire</strong> until the <strong>1858 Great Stink</strong> forced £3 million for Bazalgette’s sewers.</p>",
-              "verdict": "Level 4 (8/8) — Complex, date-anchored evaluation combining specific source content, rich own knowledge, nuanced provenance, and a sustained verdict."
-            }
-          }
-        },
-        {
-          "id": "aqa_health_people_l12_q4",
-          "tariff": "16 marks + 4 SPaG",
-          "type": "aqa_factors_16_spag",
-          "question_type": "AQA Paper 2A Q4: Factor Evaluation Essay (16m + 4 SPaG)",
-          "marks": 16,
-          "spag_marks": 4,
-          "time_minutes": 25,
-          "paperCode": "AQA Paper 2A (8145/2A/A)",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Era Workbook • Part 3 (pp. 13–14 Dedicated Essay Spread)",
-          "provenance_pill": "★ High-Yield Forecast",
-          "question": "Q4. Has government been the main factor in improving public health in Britain since c1000? Explain your answer with reference to government and other factors. [16 marks + 4 SPaG]",
-          "prompt": "Evaluate the named factor + alternative AQA factor(s) in depth across 2+ chronological eras (c1000–Present), showing how factors interacted + sustained verdict (+4 SPaG).",
-          "examiner_tip": "AQA Paper 2A Q4 (16+4m) Top Band (~460–560w): Keep public health essays strictly on public health (penicillin/plastic surgery score 0 marks there!), skip zero-mark introductions, span 2+ eras, and link factors directly!",
-          "model": "<p><strong>Government</strong> has ultimately been the most decisive factor in improving public health in Britain since c1000 because only the state held the tax revenue and legal compulsion to transform cities and deliver universal care—yet across a millennium government rarely acted until forced by <strong>Science and Technology</strong>, <strong>Individuals</strong>, and <strong>War</strong>. In medieval and early modern Britain, weak state power left towns dirty compared with wealthy abbeys like Canterbury Priory (1165). Councils lacked taxes or inspectors to enforce Edward III’s 1349 writ or the 1388 Statute of Cambridge. While London’s Lord Mayor enforced stricter 1665 plague quarantine, early Victorian MPs defended <em>laissez-faire</em>, passing only the voluntary 1848 Public Health Act and sacking Edwin Chadwick in 1854.</p><p>Only when government broke with <em>laissez-faire</em> did national public health transform. Choked by the <strong>1858 Great Stink</strong>, Parliament granted £3 million for Joseph Bazalgette’s London interceptor sewers. Following the <strong>1867 Reform Act</strong> giving urban working-class men the vote, Benjamin Disraeli passed the compulsory <strong>1875 Public Health Act</strong> (alongside the Artisans’ Dwellings and Food and Drugs Acts), legally forcing every council to provide clean water, sewers, rubbish collection, and Medical Officers—eliminating British cholera permanently. Later governments expanded into personal health through the Liberal Social Reforms (1906–11), Aneurin Bevan’s free <strong>NHS (1948)</strong>, and modern smoking bans (2007).</p><p>Crucially, however, other AQA factors forced and enabled state action. Without <strong>Individuals</strong>—Chadwick’s 1842 Sanitary Report, Dr John Snow’s 1854 Broad Street pump proof, and Charles Booth and Seebohm Rowntree’s poverty surveys—MPs lacked evidence linking filth and low wages to death. Without <strong>Science and Technology</strong>—Pasteur’s <strong>Germ Theory (1861)</strong>, Robert Koch’s cholera microbe (1883), Portland cement, and steam pumping stations—governments fought miasma blindly. Equally, <strong>War</strong> shattered complacency: 40% of Boer War recruits failing medicals triggered the 1906–11 Liberal Reforms, while WWII evacuation and the Emergency Medical Service drove public demand for the 1942 Beveridge Report and 1948 NHS.</p><p>In conclusion, while Individuals exposed crises, Science proved causes, and War jolted politics, <strong>Government</strong> was the main factor in improving public health since c1000 because Snow’s 1854 map saved one street until state funds and compulsory laws protected every British citizen.</p>",
-          "scaffolding": {
-            "acronym": "Named Factor + Alternative AQA Factor(s) • 2+ Eras • Factor Interaction + Verdict • 25 mins",
-            "button_label": "Starters & Connectives",
-            "sentence_starters": [
-              "The named factor played a major role across British medical history, seen clearly when...",
-              "Crucially, however, this factor depended on [Science / Government / War / Individuals] to...",
-              "In conclusion, while [Factor A] acted as a vital catalyst, [Factor B] proved the main factor overall because..."
-            ],
-            "connectives_label": "Evaluative Connectives",
-            "connectives_bank": [
-              "Crucially, however",
-              "Interlocking with this",
-              "Across these eras",
-              "Without this foundation",
-              "In conclusion"
-            ],
-            "vocab_bank": [
-              "Great Stink",
-              "Joseph Bazalgette",
-              "Interceptor sewers",
-              "1867 Reform Act",
-              "1875 Public Health Act",
-              "Medical Officer of Health",
-              "Artisans’ Dwellings Act",
-              "End of laissez-faire"
-            ]
-          },
-          "model_tiers": {
-            "tier_4m": {
-              "title": "4/16 Basic Factor List",
-              "score": "4 / 16 + 1 SPaG",
-              "level": "Level 1 (Simple Assertions)",
-              "text": "<p>Government was very important in improving public health in Britain because only Parliament could pass compulsory laws and spend money on clean water and sewers. After the Great Stink of 1858, MPs paid £3 million for Joseph Bazalgette to build London’s sewers, and in 1875 Benjamin Disraeli passed the compulsory Public Health Act forcing councils to clean towns. Later, the Liberal government introduced pensions and National Insurance, and Labour created the NHS in 1948.</p><p>However, other factors also helped improve public health. Individuals like Edwin Chadwick and John Snow proved dirty water and poverty caused disease, and Louis Pasteur proved Germ Theory in 1861 so councils knew what caused cholera. Wars like the Boer War and World War Two also pushed governments to help people’s health.</p>",
-              "verdict": "Level 1 (4/16) — Mentions factors briefly without chronological depth, specific evidence, or factor interaction."
-            },
-            "tier_10m": {
-              "title": "10/16 Multi-Factor Analysis",
-              "score": "10 / 16 + 3 SPaG",
-              "level": "Level 3 (Developed Evaluation)",
-              "text": "<p>Government has been central to public health because only state laws and taxes could clean entire cities, though for centuries rulers failed to act. Medieval town councils lacked local taxes or inspectors to enforce Edward III’s 1349 writ or the 1388 Statute of Cambridge, contrasting sharply with wealthy abbeys like Canterbury Priory (1165). Although London’s 1665 Lord Mayor enforced stricter plague quarantine, early Victorian MPs clung to laissez-faire, passing only the voluntary 1848 Public Health Act and sacking Edwin Chadwick in 1854.</p><p>Once government abandoned laissez-faire, public health transformed rapidly. Panicked by the 1858 Great Stink, Parliament funded £3 million for Joseph Bazalgette’s London interceptor sewers; after the 1867 Reform Act enfranchised urban working-class men, Disraeli’s compulsory 1875 Public Health Act—alongside the Artisans’ Dwellings and Food and Drugs Acts—forced councils to supply clean water, sewers, and Medical Officers, eliminating cholera. In the twentieth century, the Liberal Social Reforms (1906–11) and Bevan’s free NHS (1948) extended care to personal welfare and anti-smoking bans (2007).</p><p>Yet government acted only when pushed by Individuals (Chadwick’s 1842 Report, Snow’s 1854 Soho map, Booth and Rowntree’s poverty surveys), Science and Technology (Pasteur’s 1861 Germ Theory, Koch’s 1883 cholera microbe, Portland cement), and War (Boer War fitness failures and WWII evacuation/Beveridge). Overall, government enforced nationwide reform.</p>",
-              "verdict": "Level 3 (10/16) — Evaluates multiple factors across eras with named evidence, needing sharper analysis of how factors enabled each other."
-            },
-            "tier_16m": {
-              "title": "16/16 + 4 SPaG Grade 9 ★",
-              "score": "16 / 16 + 4 SPaG",
-              "level": "Level 4 (AQA 16+4 Benchmark)",
-              "badge": "Printed Workbook WAGOLL",
-              "text": "<p><strong>Government</strong> has ultimately been the most decisive factor in improving public health in Britain since c1000 because only the state held the tax revenue and legal compulsion to transform cities and deliver universal care—yet across a millennium government rarely acted until forced by <strong>Science and Technology</strong>, <strong>Individuals</strong>, and <strong>War</strong>. In medieval and early modern Britain, weak state power left towns dirty compared with wealthy abbeys like Canterbury Priory (1165). Councils lacked taxes or inspectors to enforce Edward III’s 1349 writ or the 1388 Statute of Cambridge. While London’s Lord Mayor enforced stricter 1665 plague quarantine, early Victorian MPs defended <em>laissez-faire</em>, passing only the voluntary 1848 Public Health Act and sacking Edwin Chadwick in 1854.</p><p>Only when government broke with <em>laissez-faire</em> did national public health transform. Choked by the <strong>1858 Great Stink</strong>, Parliament granted £3 million for Joseph Bazalgette’s London interceptor sewers. Following the <strong>1867 Reform Act</strong> giving urban working-class men the vote, Benjamin Disraeli passed the compulsory <strong>1875 Public Health Act</strong> (alongside the Artisans’ Dwellings and Food and Drugs Acts), legally forcing every council to provide clean water, sewers, rubbish collection, and Medical Officers—eliminating British cholera permanently. Later governments expanded into personal health through the Liberal Social Reforms (1906–11), Aneurin Bevan’s free <strong>NHS (1948)</strong>, and modern smoking bans (2007).</p><p>Crucially, however, other AQA factors forced and enabled state action. Without <strong>Individuals</strong>—Chadwick’s 1842 Sanitary Report, Dr John Snow’s 1854 Broad Street pump proof, and Charles Booth and Seebohm Rowntree’s poverty surveys—MPs lacked evidence linking filth and low wages to death. Without <strong>Science and Technology</strong>—Pasteur’s <strong>Germ Theory (1861)</strong>, Robert Koch’s cholera microbe (1883), Portland cement, and steam pumping stations—governments fought miasma blindly. Equally, <strong>War</strong> shattered complacency: 40% of Boer War recruits failing medicals triggered the 1906–11 Liberal Reforms, while WWII evacuation and the Emergency Medical Service drove public demand for the 1942 Beveridge Report and 1948 NHS.</p><p>In conclusion, while Individuals exposed crises, Science proved causes, and War jolted politics, <strong>Government</strong> was the main factor in improving public health since c1000 because Snow’s 1854 map saved one street until state funds and compulsory laws protected every British citizen.</p>",
-              "verdict": "Level 4 (16/16 + 4 SPaG) — Complex, sustained evaluation across 2+ chronological eras demonstrating factor interaction and a decisive, precisely written verdict."
-            }
-          }
-        },
-        {
-          "id": "aqa_health_people_l12_q3",
-          "question": "Q3. Compare medieval urban public health and industrial nineteenth-century public health before 1875. In what ways were they similar? [8 marks]",
-          "marks": 8,
-          "tariff": "8 marks",
-          "type": "aqa_compare_8",
-          "question_type": "AQA Paper 2A Q3: Cross-Era Comparison (8m)",
-          "paperCode": "AQA Paper 2A (8145/2A/A)",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Era Workbook • Part 3 (p. 15 Closed-Book Check)",
-          "prompt": "Write two developed comparison paragraphs explaining explicit similarities and anchoring each in wider historical context before 1875.",
-          "model": "<p>One major similarity between medieval urban public health and industrial public health before 1875 lay in <strong>overcrowded slums, sewage-polluted wells, and false miasma beliefs</strong>. In both cramped medieval towns (London, York) and Victorian factory cities (Manchester, 1854 Soho), rapid growth overwhelmed drains so cesspits seeped straight into drinking wells. Both eras lacked accepted Germ Theory and blamed foul smells (<em>miasma</em>)—seen in Edward III’s 1349 writ, Edwin Chadwick’s 1842 Sanitary Report, and the Board of Health rejecting John Snow’s 1854 proof.</p><p>A second clear similarity was <strong>weak national enforcement and resistance to sanitary taxes</strong>. Medieval councils lacked regular local taxes or inspectors, so laws like the 1388 Statute of Cambridge faded; likewise, Victorian MPs defended <em>laissez-faire</em>, leaving the 1848 Act voluntary and sacking Chadwick in 1854 when \"Dirty Party\" ratepayers resisted taxes until after 1867 and 1875.</p>",
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Simple Comparison",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Simple Comparison)",
-              "verdict": "Level 1 (2/8) — Spots one simple surface comparison without specific historical detail or wider context.",
-              "text": "<p>Medieval towns and early nineteenth-century towns before 1875 were similar because both had filthy streets, leaking cesspits near drinking wells, and no sewers. Also, people in both periods still blamed bad smells (miasma) for spreading deadly diseases like plague and cholera.</p>"
-            },
-            "tier_5m": {
-              "title": "5/8 Developed Comparison",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Two Developed Comparisons)",
-              "verdict": "Level 3 (5/8) — Develops two clear cross-period comparisons with named evidence, needing broader contextual framing.",
-              "text": "<p>Firstly, both medieval towns like London and industrial nineteenth-century cities like Manchester before 1875 suffered severe overcrowding and polluted water supplies. In both periods, raw human waste from cesspits seeped into shallow wells while leaders blamed bad smells (<em>miasma</em>)—from Edward III’s 1349 writ to Edwin Chadwick’s 1842 Sanitary Report—before Germ Theory was accepted.</p><p>Secondly, both eras lacked strong compulsory laws and tax funding. Medieval councils lacked local taxes or inspectors, just as early Victorian MPs clung to <em>laissez-faire</em> and made the 1848 Public Health Act mostly voluntary.</p>"
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 Exam ★",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (AQA 8/8 Benchmark)",
-              "badge": "Printed Workbook WAGOLL",
-              "verdict": "Level 4 (8/8) — Two complex cross-period comparisons anchored in exact named evidence and broader historical context.",
-              "text": "<p>One major similarity between medieval urban public health and industrial public health before 1875 lay in <strong>overcrowded slums, sewage-polluted wells, and false miasma beliefs</strong>. In both cramped medieval towns (London, York) and Victorian factory cities (Manchester, 1854 Soho), rapid growth overwhelmed drains so cesspits seeped straight into drinking wells. Both eras lacked accepted Germ Theory and blamed foul smells (<em>miasma</em>)—seen in Edward III’s 1349 writ, Edwin Chadwick’s 1842 Sanitary Report, and the Board of Health rejecting John Snow’s 1854 proof.</p><p>A second clear similarity was <strong>weak national enforcement and resistance to sanitary taxes</strong>. Medieval councils lacked regular local taxes or inspectors, so laws like the 1388 Statute of Cambridge faded; likewise, Victorian MPs defended <em>laissez-faire</em>, leaving the 1848 Act voluntary and sacking Chadwick in 1854 when \"Dirty Party\" ratepayers resisted taxes until after 1867 and 1875.</p>"
-            }
-          },
-          "spag_marks": 0,
-          "examiner_tip": "AQA Paper 2A Q3 (8m): Compare BOTH periods side-by-side inside thematic paragraphs on two distinct aspects (causes, action, or impact), tying each to broader historical context (target 120–150 words).",
-          "scaffolding": {
-            "acronym": "2 Developed Direct Comparisons (Similarities) • Both Eras • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2A (8145/2A/A) Exam Practice",
+        "tariff": "8 marks + 16 marks + 4 SPaG + 8 marks",
+        "paper_code": "8145/2A/A",
+        "questions": [
+          {
+            "id": "aqa_health_people_l12_q1",
+            "tariff": "8 marks",
+            "type": "aqa_utility_8",
+            "question_type": "AQA Paper 2A Q1: Source Utility (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/A)",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Era Workbook • Part 3 (p. 11)",
+            "provenance_pill": "AQA 8145/2A/A Style",
+            "question": "Q1. How useful is Source A to a historian studying public health problems in London during the 1850s? Explain your answer using Source A and your contextual knowledge. [8 marks]",
+            "source_stimuli": [
               {
-                "letter": "1",
-                "name": "First Paired Comparison (AO1 + AO2)",
-                "prompt": "Compare both periods directly inside Paragraph 1 on one clear similarity, using named evidence from both eras."
-              },
-              {
-                "letter": "2",
-                "name": "Second Paired Comparison & Context",
-                "prompt": "Develop a second distinct similarity pairing both periods side-by-side and link to wider historical context (target 120–150 words)."
+                "label": "Source A",
+                "title": "Punch Cartoon: \"Faraday Giving His Card to Father Thames\" (21 July 1855)",
+                "provenance": "Political cartoon published in Punch magazine, 21 July 1855, after physicist Michael Faraday wrote to The Times about his Thames water test.",
+                "type": "image",
+                "image": "/images/aqa_health_people/l12_s1_faraday_thames_1855.jpg",
+                "caption": "Punch cartoon (21 July 1855) depicting scientist Michael Faraday pinching his nose as he drops white cards into the opaque sewage of the River Thames (Public Domain).",
+                "quote": null
               }
             ],
-            "sentence_starters": [
-              "One clear similarity between both periods lay in..., shown in the earlier period by...",
-              "Similarly, in the later period evidence demonstrates that...",
-              "A second clear similarity across both periods was..., driven by..."
-            ],
-            "connectives_label": "Comparison Connectives",
-            "connectives_bank": [
-              "Similarly",
-              "Just as in the earlier period",
-              "Both eras shared",
-              "In the wider context of"
-            ],
-            "vocab_bank": [
-              "Great Stink",
-              "Joseph Bazalgette",
-              "Interceptor sewers",
-              "1867 Reform Act",
-              "1875 Public Health Act",
-              "Medical Officer of Health",
-              "Artisans’ Dwellings Act",
-              "End of laissez-faire"
-            ]
+            "prompt": "Evaluate Content + Own Contextual Knowledge + Provenance (purpose/audience at the exact date of the source) + overall verdict.",
+            "examiner_tip": "AQA Paper 2A Q1 (8m) Top Band (~230–275w): Anchor strictly at the source’s exact date, explain satirical motive (never take cartoons like Gillray 1802 or Beveridge 1942 literally or merely describe them), and weave in own knowledge!",
+            "model": "<p>Source A is very useful for capturing London’s 1850s river pollution crisis and scientific pressure on Parliament. The cartoon shows top-hatted physicist <strong>Michael Faraday</strong> pinching his nose from a boat, offering a white card to filthy Father Thames beside dead floating animals and factory chimneys. Contextual knowledge confirms this cites Faraday’s July 1855 <em>Times</em> letter warning cards vanished inside the sewage-filled river—after flushing toilets and river-pumping firms fuelled deadly <strong>cholera epidemics</strong> (1848–49, 1853–54) alongside Snow’s 1854 proof.</p><p>Published in satirical magazine <em>Punch</em> on 21 July 1855, its serious purpose was shaming middle-class readers and \"Dirty Party\" MPs into building drainage. Crucially, at its 1855 date—just after Chadwick’s 1854 dismissal—even Faraday and <em>Punch</em> failed to break <strong>laissez-faire</strong> until the <strong>1858 Great Stink</strong> forced £3 million for Bazalgette’s sewers.</p>",
+            "scaffolding": {
+              "acronym": "Content + Own Knowledge + Provenance (at Date) + Verdict • 10 mins",
+              "button_label": "Starters & Connectives",
+              "sentence_starters": [
+                "This source is highly useful for studying... because its content reveals...",
+                "From my contextual knowledge of this period, this accurately reflects...",
+                "Evaluating its provenance at its exact date, the author’s purpose was..."
+              ],
+              "connectives_label": "Analytical Connectives",
+              "connectives_bank": [
+                "Specifically",
+                "From contextual knowledge",
+                "Regarding provenance",
+                "However, at its date",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Great Stink",
+                "Joseph Bazalgette",
+                "Interceptor sewers",
+                "1867 Reform Act",
+                "1875 Public Health Act",
+                "Medical Officer of Health",
+                "Artisans’ Dwellings Act",
+                "End of laissez-faire"
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Description",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Basic Surface Detail)",
+                "text": "<p>Source A is useful because the Punch cartoon shows scientist Michael Faraday holding his nose from a boat and handing a white card to a filthy Father Thames surrounded by dead animals, showing how polluted London’s river was in 1855.</p>",
+                "verdict": "Level 1 (2/8) — Describes basic details on the surface without linking provenance or detailed contextual knowledge."
+              },
+              "tier_5m": {
+                "title": "5/8 Developed Utility",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Developed Content & Context)",
+                "text": "<p>Source A is useful because it shows physicist Michael Faraday pinching his nose while offering a white visiting card to filthy, weed-covered Father Thames amid dead animals and factory smoke. Contextual knowledge confirms this reflects Faraday’s July 1855 <em>Times</em> letter warning white cards vanished in the sewage-choked river as flushing toilets fuelled deadly cholera (1848–49, 1853–54).</p><p>Published in <em>Punch</em> on 21 July 1855, this serious political satire aimed to shame lazy MPs into acting, though Parliament ignored warnings under laissez-faire until the 1858 Great Stink.</p>",
+                "verdict": "Level 3 (5/8) — Evaluates content with accurate own knowledge and touches provenance, needing sharper date-anchored judgement."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (AQA 8/8 Benchmark)",
+                "badge": "Printed Workbook WAGOLL",
+                "text": "<p>Source A is very useful for capturing London’s 1850s river pollution crisis and scientific pressure on Parliament. The cartoon shows top-hatted physicist <strong>Michael Faraday</strong> pinching his nose from a boat, offering a white card to filthy Father Thames beside dead floating animals and factory chimneys. Contextual knowledge confirms this cites Faraday’s July 1855 <em>Times</em> letter warning cards vanished inside the sewage-filled river—after flushing toilets and river-pumping firms fuelled deadly <strong>cholera epidemics</strong> (1848–49, 1853–54) alongside Snow’s 1854 proof.</p><p>Published in satirical magazine <em>Punch</em> on 21 July 1855, its serious purpose was shaming middle-class readers and \"Dirty Party\" MPs into building drainage. Crucially, at its 1855 date—just after Chadwick’s 1854 dismissal—even Faraday and <em>Punch</em> failed to break <strong>laissez-faire</strong> until the <strong>1858 Great Stink</strong> forced £3 million for Bazalgette’s sewers.</p>",
+                "verdict": "Level 4 (8/8) — Complex, date-anchored evaluation combining specific source content, rich own knowledge, nuanced provenance, and a sustained verdict."
+              }
+            }
+          },
+          {
+            "id": "aqa_health_people_l12_q4",
+            "tariff": "16 marks + 4 SPaG",
+            "type": "aqa_factors_16_spag",
+            "question_type": "AQA Paper 2A Q4: Factor Evaluation Essay (16m + 4 SPaG)",
+            "marks": 16,
+            "spag_marks": 4,
+            "time_minutes": 25,
+            "paperCode": "AQA Paper 2A (8145/2A/A)",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Era Workbook • Part 3 (pp. 13–14 Dedicated Essay Spread)",
+            "provenance_pill": "★ High-Yield Forecast",
+            "question": "Q4. Has government been the main factor in improving public health in Britain since c1000? Explain your answer with reference to government and other factors. [16 marks + 4 SPaG]",
+            "prompt": "Evaluate the named factor + alternative AQA factor(s) in depth across 2+ chronological eras (c1000–Present), showing how factors interacted + sustained verdict (+4 SPaG).",
+            "examiner_tip": "AQA Paper 2A Q4 (16+4m) Top Band (~460–560w): Keep public health essays strictly on public health (penicillin/plastic surgery score 0 marks there!), skip zero-mark introductions, span 2+ eras, and link factors directly!",
+            "model": "<p><strong>Government</strong> has ultimately been the most decisive factor in improving public health in Britain since c1000 because only the state held the tax revenue and legal compulsion to transform cities and deliver universal care—yet across a millennium government rarely acted until forced by <strong>Science and Technology</strong>, <strong>Individuals</strong>, and <strong>War</strong>. In medieval and early modern Britain, weak state power left towns dirty compared with wealthy abbeys like Canterbury Priory (1165). Councils lacked taxes or inspectors to enforce Edward III’s 1349 writ or the 1388 Statute of Cambridge. While London’s Lord Mayor enforced stricter 1665 plague quarantine, early Victorian MPs defended <em>laissez-faire</em>, passing only the voluntary 1848 Public Health Act and sacking Edwin Chadwick in 1854.</p><p>Only when government broke with <em>laissez-faire</em> did national public health transform. Choked by the <strong>1858 Great Stink</strong>, Parliament granted £3 million for Joseph Bazalgette’s London interceptor sewers. Following the <strong>1867 Reform Act</strong> giving urban working-class men the vote, Benjamin Disraeli passed the compulsory <strong>1875 Public Health Act</strong> (alongside the Artisans’ Dwellings and Food and Drugs Acts), legally forcing every council to provide clean water, sewers, rubbish collection, and Medical Officers—eliminating British cholera permanently. Later governments expanded into personal health through the Liberal Social Reforms (1906–11), Aneurin Bevan’s free <strong>NHS (1948)</strong>, and modern smoking bans (2007).</p><p>Crucially, however, other AQA factors forced and enabled state action. Without <strong>Individuals</strong>—Chadwick’s 1842 Sanitary Report, Dr John Snow’s 1854 Broad Street pump proof, and Charles Booth and Seebohm Rowntree’s poverty surveys—MPs lacked evidence linking filth and low wages to death. Without <strong>Science and Technology</strong>—Pasteur’s <strong>Germ Theory (1861)</strong>, Robert Koch’s cholera microbe (1883), Portland cement, and steam pumping stations—governments fought miasma blindly. Equally, <strong>War</strong> shattered complacency: 40% of Boer War recruits failing medicals triggered the 1906–11 Liberal Reforms, while WWII evacuation and the Emergency Medical Service drove public demand for the 1942 Beveridge Report and 1948 NHS.</p><p>In conclusion, while Individuals exposed crises, Science proved causes, and War jolted politics, <strong>Government</strong> was the main factor in improving public health since c1000 because Snow’s 1854 map saved one street until state funds and compulsory laws protected every British citizen.</p>",
+            "scaffolding": {
+              "acronym": "Named Factor + Alternative AQA Factor(s) • 2+ Eras • Factor Interaction + Verdict • 25 mins",
+              "button_label": "Starters & Connectives",
+              "sentence_starters": [
+                "The named factor played a major role across British medical history, seen clearly when...",
+                "Crucially, however, this factor depended on [Science / Government / War / Individuals] to...",
+                "In conclusion, while [Factor A] acted as a vital catalyst, [Factor B] proved the main factor overall because..."
+              ],
+              "connectives_label": "Evaluative Connectives",
+              "connectives_bank": [
+                "Crucially, however",
+                "Interlocking with this",
+                "Across these eras",
+                "Without this foundation",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Great Stink",
+                "Joseph Bazalgette",
+                "Interceptor sewers",
+                "1867 Reform Act",
+                "1875 Public Health Act",
+                "Medical Officer of Health",
+                "Artisans’ Dwellings Act",
+                "End of laissez-faire"
+              ]
+            },
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4/16 Basic Factor List",
+                "score": "4 / 16 + 1 SPaG",
+                "level": "Level 1 (Simple Assertions)",
+                "text": "<p>Government was very important in improving public health in Britain because only Parliament could pass compulsory laws and spend money on clean water and sewers. After the Great Stink of 1858, MPs paid £3 million for Joseph Bazalgette to build London’s sewers, and in 1875 Benjamin Disraeli passed the compulsory Public Health Act forcing councils to clean towns. Later, the Liberal government introduced pensions and National Insurance, and Labour created the NHS in 1948.</p><p>However, other factors also helped improve public health. Individuals like Edwin Chadwick and John Snow proved dirty water and poverty caused disease, and Louis Pasteur proved Germ Theory in 1861 so councils knew what caused cholera. Wars like the Boer War and World War Two also pushed governments to help people’s health.</p>",
+                "verdict": "Level 1 (4/16) — Mentions factors briefly without chronological depth, specific evidence, or factor interaction."
+              },
+              "tier_10m": {
+                "title": "10/16 Multi-Factor Analysis",
+                "score": "10 / 16 + 3 SPaG",
+                "level": "Level 3 (Developed Evaluation)",
+                "text": "<p>Government has been central to public health because only state laws and taxes could clean entire cities, though for centuries rulers failed to act. Medieval town councils lacked local taxes or inspectors to enforce Edward III’s 1349 writ or the 1388 Statute of Cambridge, contrasting sharply with wealthy abbeys like Canterbury Priory (1165). Although London’s 1665 Lord Mayor enforced stricter plague quarantine, early Victorian MPs clung to laissez-faire, passing only the voluntary 1848 Public Health Act and sacking Edwin Chadwick in 1854.</p><p>Once government abandoned laissez-faire, public health transformed rapidly. Panicked by the 1858 Great Stink, Parliament funded £3 million for Joseph Bazalgette’s London interceptor sewers; after the 1867 Reform Act enfranchised urban working-class men, Disraeli’s compulsory 1875 Public Health Act—alongside the Artisans’ Dwellings and Food and Drugs Acts—forced councils to supply clean water, sewers, and Medical Officers, eliminating cholera. In the twentieth century, the Liberal Social Reforms (1906–11) and Bevan’s free NHS (1948) extended care to personal welfare and anti-smoking bans (2007).</p><p>Yet government acted only when pushed by Individuals (Chadwick’s 1842 Report, Snow’s 1854 Soho map, Booth and Rowntree’s poverty surveys), Science and Technology (Pasteur’s 1861 Germ Theory, Koch’s 1883 cholera microbe, Portland cement), and War (Boer War fitness failures and WWII evacuation/Beveridge). Overall, government enforced nationwide reform.</p>",
+                "verdict": "Level 3 (10/16) — Evaluates multiple factors across eras with named evidence, needing sharper analysis of how factors enabled each other."
+              },
+              "tier_16m": {
+                "title": "16/16 + 4 SPaG Grade 9 ★",
+                "score": "16 / 16 + 4 SPaG",
+                "level": "Level 4 (AQA 16+4 Benchmark)",
+                "badge": "Printed Workbook WAGOLL",
+                "text": "<p><strong>Government</strong> has ultimately been the most decisive factor in improving public health in Britain since c1000 because only the state held the tax revenue and legal compulsion to transform cities and deliver universal care—yet across a millennium government rarely acted until forced by <strong>Science and Technology</strong>, <strong>Individuals</strong>, and <strong>War</strong>. In medieval and early modern Britain, weak state power left towns dirty compared with wealthy abbeys like Canterbury Priory (1165). Councils lacked taxes or inspectors to enforce Edward III’s 1349 writ or the 1388 Statute of Cambridge. While London’s Lord Mayor enforced stricter 1665 plague quarantine, early Victorian MPs defended <em>laissez-faire</em>, passing only the voluntary 1848 Public Health Act and sacking Edwin Chadwick in 1854.</p><p>Only when government broke with <em>laissez-faire</em> did national public health transform. Choked by the <strong>1858 Great Stink</strong>, Parliament granted £3 million for Joseph Bazalgette’s London interceptor sewers. Following the <strong>1867 Reform Act</strong> giving urban working-class men the vote, Benjamin Disraeli passed the compulsory <strong>1875 Public Health Act</strong> (alongside the Artisans’ Dwellings and Food and Drugs Acts), legally forcing every council to provide clean water, sewers, rubbish collection, and Medical Officers—eliminating British cholera permanently. Later governments expanded into personal health through the Liberal Social Reforms (1906–11), Aneurin Bevan’s free <strong>NHS (1948)</strong>, and modern smoking bans (2007).</p><p>Crucially, however, other AQA factors forced and enabled state action. Without <strong>Individuals</strong>—Chadwick’s 1842 Sanitary Report, Dr John Snow’s 1854 Broad Street pump proof, and Charles Booth and Seebohm Rowntree’s poverty surveys—MPs lacked evidence linking filth and low wages to death. Without <strong>Science and Technology</strong>—Pasteur’s <strong>Germ Theory (1861)</strong>, Robert Koch’s cholera microbe (1883), Portland cement, and steam pumping stations—governments fought miasma blindly. Equally, <strong>War</strong> shattered complacency: 40% of Boer War recruits failing medicals triggered the 1906–11 Liberal Reforms, while WWII evacuation and the Emergency Medical Service drove public demand for the 1942 Beveridge Report and 1948 NHS.</p><p>In conclusion, while Individuals exposed crises, Science proved causes, and War jolted politics, <strong>Government</strong> was the main factor in improving public health since c1000 because Snow’s 1854 map saved one street until state funds and compulsory laws protected every British citizen.</p>",
+                "verdict": "Level 4 (16/16 + 4 SPaG) — Complex, sustained evaluation across 2+ chronological eras demonstrating factor interaction and a decisive, precisely written verdict."
+              }
+            }
+          },
+          {
+            "id": "aqa_health_people_l12_q3",
+            "question": "Q3. Compare medieval urban public health and industrial nineteenth-century public health before 1875. In what ways were they similar? [8 marks]",
+            "marks": 8,
+            "tariff": "8 marks",
+            "type": "aqa_compare_8",
+            "question_type": "AQA Paper 2A Q3: Cross-Era Comparison (8m)",
+            "paperCode": "AQA Paper 2A (8145/2A/A)",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Era Workbook • Part 3 (p. 15 Closed-Book Check)",
+            "prompt": "Write two developed comparison paragraphs explaining explicit similarities and anchoring each in wider historical context before 1875.",
+            "model": "<p>One major similarity between medieval urban public health and industrial public health before 1875 lay in <strong>overcrowded slums, sewage-polluted wells, and false miasma beliefs</strong>. In both cramped medieval towns (London, York) and Victorian factory cities (Manchester, 1854 Soho), rapid growth overwhelmed drains so cesspits seeped straight into drinking wells. Both eras lacked accepted Germ Theory and blamed foul smells (<em>miasma</em>)—seen in Edward III’s 1349 writ, Edwin Chadwick’s 1842 Sanitary Report, and the Board of Health rejecting John Snow’s 1854 proof.</p><p>A second clear similarity was <strong>weak national enforcement and resistance to sanitary taxes</strong>. Medieval councils lacked regular local taxes or inspectors, so laws like the 1388 Statute of Cambridge faded; likewise, Victorian MPs defended <em>laissez-faire</em>, leaving the 1848 Act voluntary and sacking Chadwick in 1854 when \"Dirty Party\" ratepayers resisted taxes until after 1867 and 1875.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Comparison",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Comparison)",
+                "verdict": "Level 1 (2/8) — Spots one simple surface comparison without specific historical detail or wider context.",
+                "text": "<p>Medieval towns and early nineteenth-century towns before 1875 were similar because both had filthy streets, leaking cesspits near drinking wells, and no sewers. Also, people in both periods still blamed bad smells (miasma) for spreading deadly diseases like plague and cholera.</p>"
+              },
+              "tier_5m": {
+                "title": "5/8 Developed Comparison",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Two Developed Comparisons)",
+                "verdict": "Level 3 (5/8) — Develops two clear cross-period comparisons with named evidence, needing broader contextual framing.",
+                "text": "<p>Firstly, both medieval towns like London and industrial nineteenth-century cities like Manchester before 1875 suffered severe overcrowding and polluted water supplies. In both periods, raw human waste from cesspits seeped into shallow wells while leaders blamed bad smells (<em>miasma</em>)—from Edward III’s 1349 writ to Edwin Chadwick’s 1842 Sanitary Report—before Germ Theory was accepted.</p><p>Secondly, both eras lacked strong compulsory laws and tax funding. Medieval councils lacked local taxes or inspectors, just as early Victorian MPs clung to <em>laissez-faire</em> and made the 1848 Public Health Act mostly voluntary.</p>"
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (AQA 8/8 Benchmark)",
+                "badge": "Printed Workbook WAGOLL",
+                "verdict": "Level 4 (8/8) — Two complex cross-period comparisons anchored in exact named evidence and broader historical context.",
+                "text": "<p>One major similarity between medieval urban public health and industrial public health before 1875 lay in <strong>overcrowded slums, sewage-polluted wells, and false miasma beliefs</strong>. In both cramped medieval towns (London, York) and Victorian factory cities (Manchester, 1854 Soho), rapid growth overwhelmed drains so cesspits seeped straight into drinking wells. Both eras lacked accepted Germ Theory and blamed foul smells (<em>miasma</em>)—seen in Edward III’s 1349 writ, Edwin Chadwick’s 1842 Sanitary Report, and the Board of Health rejecting John Snow’s 1854 proof.</p><p>A second clear similarity was <strong>weak national enforcement and resistance to sanitary taxes</strong>. Medieval councils lacked regular local taxes or inspectors, so laws like the 1388 Statute of Cambridge faded; likewise, Victorian MPs defended <em>laissez-faire</em>, leaving the 1848 Act voluntary and sacking Chadwick in 1854 when \"Dirty Party\" ratepayers resisted taxes until after 1867 and 1875.</p>"
+              }
+            },
+            "spag_marks": 0,
+            "examiner_tip": "AQA Paper 2A Q3 (8m): Compare BOTH periods side-by-side inside thematic paragraphs on two distinct aspects (causes, action, or impact), tying each to broader historical context (target 120–150 words).",
+            "scaffolding": {
+              "acronym": "2 Developed Direct Comparisons (Similarities) • Both Eras • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "First Paired Comparison (AO1 + AO2)",
+                  "prompt": "Compare both periods directly inside Paragraph 1 on one clear similarity, using named evidence from both eras."
+                },
+                {
+                  "letter": "2",
+                  "name": "Second Paired Comparison & Context",
+                  "prompt": "Develop a second distinct similarity pairing both periods side-by-side and link to wider historical context (target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "One clear similarity between both periods lay in..., shown in the earlier period by...",
+                "Similarly, in the later period evidence demonstrates that...",
+                "A second clear similarity across both periods was..., driven by..."
+              ],
+              "connectives_label": "Comparison Connectives",
+              "connectives_bank": [
+                "Similarly",
+                "Just as in the earlier period",
+                "Both eras shared",
+                "In the wider context of"
+              ],
+              "vocab_bank": [
+                "Great Stink",
+                "Joseph Bazalgette",
+                "Interceptor sewers",
+                "1867 Reform Act",
+                "1875 Public Health Act",
+                "Medical Officer of Health",
+                "Artisans’ Dwellings Act",
+                "End of laissez-faire"
+              ]
+            }
           }
-        }
-      ],
+        ]
+      },
       "teacher_notes": {
         "primer": "In KT 3.4, pupils explain how the Great Stink (1858), Joseph Bazalgette’s London sewer network, Germ Theory, and the 1867 Reform Act led to the compulsory 1875 Public Health Act and the end of laissez-faire.",
         "curriculum_link": "3.4 The Great Stink, Joseph Bazalgette, and the 1875 Public Health Act: The Great Stink (1858) and Joseph Bazalgette’s London sewer network; The 1867 Reform Act, the compulsory 1875 Public Health Act, and the end of laissez-faire. (AQA Paper 2 Sec A 8145/2A/A: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
@@ -17795,155 +17855,160 @@ const unitData = {
           "explanation": "Thalidomide exposed testing gaps, while careless antibiotic use drove Darwinian resistance in dangerous bacteria."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "aqa_health_people_l13_q1",
-          "tariff": "8 marks",
-          "type": "aqa_utility_8",
-          "question_type": "AQA Paper 2A Q1: Source Utility (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/A)",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Era Workbook • Part 4 (p. 5)",
-          "provenance_pill": "★ High-Yield Forecast",
-          "question": "Q1. How useful is Source B to a historian studying the development of penicillin between 1928 and 1945? Explain your answer using Source B and your contextual knowledge. [8 marks]",
-          "source_stimuli": [
-            {
-              "label": "Source B",
-              "title": "Oxford University Makeshift Penicillin Extraction Plant (1940)",
-              "provenance": "Photograph taken inside the Sir William Dunn School of Pathology, Oxford University, 1940.",
-              "type": "image",
-              "image": "/images/aqa_health_people/l13_s2_florey_chain_apparatus.jpg",
-              "caption": "Norman Heatley’s improvised 1940 Oxford penicillin extraction apparatus built from milk churns, glass jars, and bookshelves (Wellcome Collection, CC BY 4.0).",
-              "quote": null
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2A (8145/2A/A) Exam Practice",
+        "tariff": "8 marks + 8 marks",
+        "paper_code": "8145/2A/A",
+        "questions": [
+          {
+            "id": "aqa_health_people_l13_q1",
+            "tariff": "8 marks",
+            "type": "aqa_utility_8",
+            "question_type": "AQA Paper 2A Q1: Source Utility (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/A)",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Era Workbook • Part 4 (p. 5)",
+            "provenance_pill": "★ High-Yield Forecast",
+            "question": "Q1. How useful is Source B to a historian studying the development of penicillin between 1928 and 1945? Explain your answer using Source B and your contextual knowledge. [8 marks]",
+            "source_stimuli": [
+              {
+                "label": "Source B",
+                "title": "Oxford University Makeshift Penicillin Extraction Plant (1940)",
+                "provenance": "Photograph taken inside the Sir William Dunn School of Pathology, Oxford University, 1940.",
+                "type": "image",
+                "image": "/images/aqa_health_people/l13_s2_florey_chain_apparatus.jpg",
+                "caption": "Norman Heatley’s improvised 1940 Oxford penicillin extraction apparatus built from milk churns, glass jars, and bookshelves (Wellcome Collection, CC BY 4.0).",
+                "quote": null
+              }
+            ],
+            "prompt": "Evaluate Content + Own Contextual Knowledge + Provenance (purpose/audience at the exact date of the source) + overall verdict.",
+            "examiner_tip": "AQA Paper 2A Q1 (8m) Top Band (~230–275w): Anchor strictly at the source’s exact date, explain satirical motive (never take cartoons like Gillray 1802 or Beveridge 1942 literally or merely describe them), and weave in own knowledge!",
+            "model": "<p>Source B is very useful for overturning the myth that Alexander Fleming delivered penicillin alone, revealing the cramped Oxford purification struggle instead. The photograph shows a white-coated researcher inside Oxford’s Dunn School inspecting rows of flat glass culture flasks plugged with cotton wool on wooden shelves. Contextual knowledge confirms <strong>Howard Florey, Ernst Chain, and Norman Heatley</strong> rescued Fleming’s forgotten 1928 mould, improvising with bedpans and milk churns to cure mice (1940) before running out during policeman <strong>Albert Alexander’s</strong> 1941 trial—forcing Florey to secure $80 million US loans.</p><p>Taken as an authentic 1940 documentary photograph in wartime Britain, it captures Blitz-era resource limits. At its 1940 date, it omits Fleming’s 1928 dish and US deep-tank factories producing 2.3 million D-Day doses (1944), yet proves teamwork made penicillin work.</p>",
+            "scaffolding": {
+              "acronym": "Content + Own Knowledge + Provenance (at Date) + Verdict • 10 mins",
+              "button_label": "Starters & Connectives",
+              "sentence_starters": [
+                "This source is highly useful for studying... because its content reveals...",
+                "From my contextual knowledge of this period, this accurately reflects...",
+                "Evaluating its provenance at its exact date, the author’s purpose was..."
+              ],
+              "connectives_label": "Analytical Connectives",
+              "connectives_bank": [
+                "Specifically",
+                "From contextual knowledge",
+                "Regarding provenance",
+                "However, at its date",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Penicillin",
+                "Alexander Fleming",
+                "Howard Florey & Ernst Chain",
+                "Mass production",
+                "Pharmaceutical industry",
+                "Thalidomide",
+                "Antibiotic resistance",
+                "Alternative treatments"
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Description",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Basic Surface Detail)",
+                "text": "<p>Source B is useful because it shows an Oxford scientist inspecting rows of glass bottles stacked on tall wooden racks in 1940, showing how doctors tried to grow mould to make penicillin during the Second World War.</p>",
+                "verdict": "Level 1 (2/8) — Describes basic details on the surface without linking provenance or detailed contextual knowledge."
+              },
+              "tier_5m": {
+                "title": "5/8 Developed Utility",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Developed Content & Context)",
+                "text": "<p>Source B is useful because it visually proves how small-scale and improvised Oxford’s penicillin production was in 1940, showing a white-coated researcher checking stacked flat glass culture flasks plugged with cotton wool on wooden racks. Contextual knowledge confirms Howard Florey, Ernst Chain, and Norman Heatley rescued Fleming’s 1928 discovery—improvising with bedpans and milk churns—before supplies ran out during policeman Albert Alexander’s 1941 trial.</p><p>Taken inside Oxford’s Dunn School in 1940, this authentic photograph reflects Blitz-era limits, though it omits Fleming (1928) and US mass production (1944).</p>",
+                "verdict": "Level 3 (5/8) — Evaluates content with accurate own knowledge and touches provenance, needing sharper date-anchored judgement."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (AQA 8/8 Benchmark)",
+                "badge": "Printed Workbook WAGOLL",
+                "text": "<p>Source B is very useful for overturning the myth that Alexander Fleming delivered penicillin alone, revealing the cramped Oxford purification struggle instead. The photograph shows a white-coated researcher inside Oxford’s Dunn School inspecting rows of flat glass culture flasks plugged with cotton wool on wooden shelves. Contextual knowledge confirms <strong>Howard Florey, Ernst Chain, and Norman Heatley</strong> rescued Fleming’s forgotten 1928 mould, improvising with bedpans and milk churns to cure mice (1940) before running out during policeman <strong>Albert Alexander’s</strong> 1941 trial—forcing Florey to secure $80 million US loans.</p><p>Taken as an authentic 1940 documentary photograph in wartime Britain, it captures Blitz-era resource limits. At its 1940 date, it omits Fleming’s 1928 dish and US deep-tank factories producing 2.3 million D-Day doses (1944), yet proves teamwork made penicillin work.</p>",
+                "verdict": "Level 4 (8/8) — Complex, date-anchored evaluation combining specific source content, rich own knowledge, nuanced provenance, and a sustained verdict."
+              }
             }
-          ],
-          "prompt": "Evaluate Content + Own Contextual Knowledge + Provenance (purpose/audience at the exact date of the source) + overall verdict.",
-          "examiner_tip": "AQA Paper 2A Q1 (8m) Top Band (~230–275w): Anchor strictly at the source’s exact date, explain satirical motive (never take cartoons like Gillray 1802 or Beveridge 1942 literally or merely describe them), and weave in own knowledge!",
-          "model": "<p>Source B is very useful for overturning the myth that Alexander Fleming delivered penicillin alone, revealing the cramped Oxford purification struggle instead. The photograph shows a white-coated researcher inside Oxford’s Dunn School inspecting rows of flat glass culture flasks plugged with cotton wool on wooden shelves. Contextual knowledge confirms <strong>Howard Florey, Ernst Chain, and Norman Heatley</strong> rescued Fleming’s forgotten 1928 mould, improvising with bedpans and milk churns to cure mice (1940) before running out during policeman <strong>Albert Alexander’s</strong> 1941 trial—forcing Florey to secure $80 million US loans.</p><p>Taken as an authentic 1940 documentary photograph in wartime Britain, it captures Blitz-era resource limits. At its 1940 date, it omits Fleming’s 1928 dish and US deep-tank factories producing 2.3 million D-Day doses (1944), yet proves teamwork made penicillin work.</p>",
-          "scaffolding": {
-            "acronym": "Content + Own Knowledge + Provenance (at Date) + Verdict • 10 mins",
-            "button_label": "Starters & Connectives",
-            "sentence_starters": [
-              "This source is highly useful for studying... because its content reveals...",
-              "From my contextual knowledge of this period, this accurately reflects...",
-              "Evaluating its provenance at its exact date, the author’s purpose was..."
-            ],
-            "connectives_label": "Analytical Connectives",
-            "connectives_bank": [
-              "Specifically",
-              "From contextual knowledge",
-              "Regarding provenance",
-              "However, at its date",
-              "Overall"
-            ],
-            "vocab_bank": [
-              "Penicillin",
-              "Alexander Fleming",
-              "Howard Florey & Ernst Chain",
-              "Mass production",
-              "Pharmaceutical industry",
-              "Thalidomide",
-              "Antibiotic resistance",
-              "Alternative treatments"
-            ]
           },
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Simple Description",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Basic Surface Detail)",
-              "text": "<p>Source B is useful because it shows an Oxford scientist inspecting rows of glass bottles stacked on tall wooden racks in 1940, showing how doctors tried to grow mould to make penicillin during the Second World War.</p>",
-              "verdict": "Level 1 (2/8) — Describes basic details on the surface without linking provenance or detailed contextual knowledge."
+          {
+            "id": "aqa_health_people_l13_q2",
+            "tariff": "8 marks",
+            "type": "aqa_significance_8",
+            "question_type": "AQA Paper 2A Q2: Significance Over Time (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/A)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "provenance_pill": "★ High-Yield Forecast",
+            "question": "Q2. Explain the significance of penicillin in the development of modern medicine. [8 marks]",
+            "prompt": "Explain at least TWO aspects of significance: short-term impact at the time AND long-term impact across later centuries.",
+            "examiner_tip": "AQA Paper 2A Q2 (8m) Top Band (~240–280w): Significance is NOT biography—analyse both immediate short-term limits and long-term impact across later centuries!",
+            "model": "<p>In the short term (1940–1945), penicillin was profoundly significant because it solved the treatment gap left by nineteenth-century Germ Theory: doctors knew bacteria caused infection yet lacked a safe, broad-spectrum cure. Once Oxford scientists <strong>Howard Florey, Ernst Chain, and Norman Heatley</strong> purified Alexander Fleming’s forgotten 1928 mould and $80 million in US wartime loans delivered 2.3 million D-Day doses (June 1944), penicillin saved roughly 15% of wounded Allied troops from lethal gangrene and blood poisoning.</p><p>Over the longer term, penicillin transformed modern civilian medicine. Its wartime success triggered the global pharmaceutical industry, inspiring streptomycin (curing tuberculosis) and tetracycline, while free NHS access made routine cuts, pneumonia, and complex transplant surgery safe. Yet exactly as Fleming warned in his 1945 Nobel speech, overuse and unfinished prescriptions later bred resistant superbugs like <strong>MRSA</strong>, making careful antibiotic stewardship vital today.</p>",
+            "scaffolding": {
+              "acronym": "Short-Term Impact (At Time) + Long-Term Legacy (Later Centuries) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "sentence_starters": [
+                "In the short term, this breakthrough was significant because...",
+                "However, its immediate impact remained limited because...",
+                "Over the longer term, its significance grew dramatically as..."
+              ],
+              "connectives_label": "Significance Connectives",
+              "connectives_bank": [
+                "In the short term",
+                "Over later centuries",
+                "This unlocked",
+                "Consequently",
+                "Long-term legacy"
+              ],
+              "vocab_bank": [
+                "Penicillin",
+                "Alexander Fleming",
+                "Howard Florey & Ernst Chain",
+                "Mass production",
+                "Pharmaceutical industry",
+                "Thalidomide",
+                "Antibiotic resistance",
+                "Alternative treatments"
+              ]
             },
-            "tier_5m": {
-              "title": "5/8 Developed Utility",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Developed Content & Context)",
-              "text": "<p>Source B is useful because it visually proves how small-scale and improvised Oxford’s penicillin production was in 1940, showing a white-coated researcher checking stacked flat glass culture flasks plugged with cotton wool on wooden racks. Contextual knowledge confirms Howard Florey, Ernst Chain, and Norman Heatley rescued Fleming’s 1928 discovery—improvising with bedpans and milk churns—before supplies ran out during policeman Albert Alexander’s 1941 trial.</p><p>Taken inside Oxford’s Dunn School in 1940, this authentic photograph reflects Blitz-era limits, though it omits Fleming (1928) and US mass production (1944).</p>",
-              "verdict": "Level 3 (5/8) — Evaluates content with accurate own knowledge and touches provenance, needing sharper date-anchored judgement."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 Exam ★",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (AQA 8/8 Benchmark)",
-              "badge": "Printed Workbook WAGOLL",
-              "text": "<p>Source B is very useful for overturning the myth that Alexander Fleming delivered penicillin alone, revealing the cramped Oxford purification struggle instead. The photograph shows a white-coated researcher inside Oxford’s Dunn School inspecting rows of flat glass culture flasks plugged with cotton wool on wooden shelves. Contextual knowledge confirms <strong>Howard Florey, Ernst Chain, and Norman Heatley</strong> rescued Fleming’s forgotten 1928 mould, improvising with bedpans and milk churns to cure mice (1940) before running out during policeman <strong>Albert Alexander’s</strong> 1941 trial—forcing Florey to secure $80 million US loans.</p><p>Taken as an authentic 1940 documentary photograph in wartime Britain, it captures Blitz-era resource limits. At its 1940 date, it omits Fleming’s 1928 dish and US deep-tank factories producing 2.3 million D-Day doses (1944), yet proves teamwork made penicillin work.</p>",
-              "verdict": "Level 4 (8/8) — Complex, date-anchored evaluation combining specific source content, rich own knowledge, nuanced provenance, and a sustained verdict."
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic Narrative",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Assertion)",
+                "text": "<p>Penicillin was significant because Alexander Fleming discovered the mould by chance in 1928, and Howard Florey and Ernst Chain turned it into a working drug in 1940. It saved thousands of wounded soldiers during World War Two and still cures infections today.</p>",
+                "verdict": "Level 1 (2/8) — Lists basic facts without analysing short-term vs long-term significance."
+              },
+              "tier_5m": {
+                "title": "5/8 Developed Significance",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Developed Explanation)",
+                "text": "<p>In the short term, penicillin filled the huge treatment gap left by nineteenth-century Germ Theory: once Howard Florey, Ernst Chain, and Norman Heatley purified Fleming’s 1928 mould and US deep-tank factories brewed 2.3 million doses for D-Day (1944), penicillin saved around 15% of wounded Allied soldiers from deadly wound sepsis and gas gangrene.</p><p>In the long term, penicillin launched the global pharmaceutical industry and antibiotic era—leading to streptomycin for tuberculosis—making NHS childbirth, routine cuts, and complex organ transplants safe, though overuse later caused resistant superbugs like MRSA.</p>",
+                "verdict": "Level 3 (5/8) — Explains both short-term and long-term impact accurately, needing deeper connection across centuries."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (AQA 8/8 Benchmark)",
+                "badge": "Printed Workbook WAGOLL",
+                "text": "<p>In the short term (1940–1945), penicillin was profoundly significant because it solved the treatment gap left by nineteenth-century Germ Theory: doctors knew bacteria caused infection yet lacked a safe, broad-spectrum cure. Once Oxford scientists <strong>Howard Florey, Ernst Chain, and Norman Heatley</strong> purified Alexander Fleming’s forgotten 1928 mould and $80 million in US wartime loans delivered 2.3 million D-Day doses (June 1944), penicillin saved roughly 15% of wounded Allied troops from lethal gangrene and blood poisoning.</p><p>Over the longer term, penicillin transformed modern civilian medicine. Its wartime success triggered the global pharmaceutical industry, inspiring streptomycin (curing tuberculosis) and tetracycline, while free NHS access made routine cuts, pneumonia, and complex transplant surgery safe. Yet exactly as Fleming warned in his 1945 Nobel speech, overuse and unfinished prescriptions later bred resistant superbugs like <strong>MRSA</strong>, making careful antibiotic stewardship vital today.</p>",
+                "verdict": "Level 4 (8/8) — Complex analysis tracing both immediate impact/limits and long-term legacy across later medical eras."
+              }
             }
           }
-        },
-        {
-          "id": "aqa_health_people_l13_q2",
-          "tariff": "8 marks",
-          "type": "aqa_significance_8",
-          "question_type": "AQA Paper 2A Q2: Significance Over Time (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/A)",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "provenance_pill": "★ High-Yield Forecast",
-          "question": "Q2. Explain the significance of penicillin in the development of modern medicine. [8 marks]",
-          "prompt": "Explain at least TWO aspects of significance: short-term impact at the time AND long-term impact across later centuries.",
-          "examiner_tip": "AQA Paper 2A Q2 (8m) Top Band (~240–280w): Significance is NOT biography—analyse both immediate short-term limits and long-term impact across later centuries!",
-          "model": "<p>In the short term (1940–1945), penicillin was profoundly significant because it solved the treatment gap left by nineteenth-century Germ Theory: doctors knew bacteria caused infection yet lacked a safe, broad-spectrum cure. Once Oxford scientists <strong>Howard Florey, Ernst Chain, and Norman Heatley</strong> purified Alexander Fleming’s forgotten 1928 mould and $80 million in US wartime loans delivered 2.3 million D-Day doses (June 1944), penicillin saved roughly 15% of wounded Allied troops from lethal gangrene and blood poisoning.</p><p>Over the longer term, penicillin transformed modern civilian medicine. Its wartime success triggered the global pharmaceutical industry, inspiring streptomycin (curing tuberculosis) and tetracycline, while free NHS access made routine cuts, pneumonia, and complex transplant surgery safe. Yet exactly as Fleming warned in his 1945 Nobel speech, overuse and unfinished prescriptions later bred resistant superbugs like <strong>MRSA</strong>, making careful antibiotic stewardship vital today.</p>",
-          "scaffolding": {
-            "acronym": "Short-Term Impact (At Time) + Long-Term Legacy (Later Centuries) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "sentence_starters": [
-              "In the short term, this breakthrough was significant because...",
-              "However, its immediate impact remained limited because...",
-              "Over the longer term, its significance grew dramatically as..."
-            ],
-            "connectives_label": "Significance Connectives",
-            "connectives_bank": [
-              "In the short term",
-              "Over later centuries",
-              "This unlocked",
-              "Consequently",
-              "Long-term legacy"
-            ],
-            "vocab_bank": [
-              "Penicillin",
-              "Alexander Fleming",
-              "Howard Florey & Ernst Chain",
-              "Mass production",
-              "Pharmaceutical industry",
-              "Thalidomide",
-              "Antibiotic resistance",
-              "Alternative treatments"
-            ]
-          },
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic Narrative",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Simple Assertion)",
-              "text": "<p>Penicillin was significant because Alexander Fleming discovered the mould by chance in 1928, and Howard Florey and Ernst Chain turned it into a working drug in 1940. It saved thousands of wounded soldiers during World War Two and still cures infections today.</p>",
-              "verdict": "Level 1 (2/8) — Lists basic facts without analysing short-term vs long-term significance."
-            },
-            "tier_5m": {
-              "title": "5/8 Developed Significance",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Developed Explanation)",
-              "text": "<p>In the short term, penicillin filled the huge treatment gap left by nineteenth-century Germ Theory: once Howard Florey, Ernst Chain, and Norman Heatley purified Fleming’s 1928 mould and US deep-tank factories brewed 2.3 million doses for D-Day (1944), penicillin saved around 15% of wounded Allied soldiers from deadly wound sepsis and gas gangrene.</p><p>In the long term, penicillin launched the global pharmaceutical industry and antibiotic era—leading to streptomycin for tuberculosis—making NHS childbirth, routine cuts, and complex organ transplants safe, though overuse later caused resistant superbugs like MRSA.</p>",
-              "verdict": "Level 3 (5/8) — Explains both short-term and long-term impact accurately, needing deeper connection across centuries."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 Exam ★",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (AQA 8/8 Benchmark)",
-              "badge": "Printed Workbook WAGOLL",
-              "text": "<p>In the short term (1940–1945), penicillin was profoundly significant because it solved the treatment gap left by nineteenth-century Germ Theory: doctors knew bacteria caused infection yet lacked a safe, broad-spectrum cure. Once Oxford scientists <strong>Howard Florey, Ernst Chain, and Norman Heatley</strong> purified Alexander Fleming’s forgotten 1928 mould and $80 million in US wartime loans delivered 2.3 million D-Day doses (June 1944), penicillin saved roughly 15% of wounded Allied troops from lethal gangrene and blood poisoning.</p><p>Over the longer term, penicillin transformed modern civilian medicine. Its wartime success triggered the global pharmaceutical industry, inspiring streptomycin (curing tuberculosis) and tetracycline, while free NHS access made routine cuts, pneumonia, and complex transplant surgery safe. Yet exactly as Fleming warned in his 1945 Nobel speech, overuse and unfinished prescriptions later bred resistant superbugs like <strong>MRSA</strong>, making careful antibiotic stewardship vital today.</p>",
-              "verdict": "Level 4 (8/8) — Complex analysis tracing both immediate impact/limits and long-term legacy across later medical eras."
-            }
-          }
-        }
-      ],
+        ]
+      },
       "teacher_notes": {
         "primer": "In KT 4.1, pupils explain how Alexander Fleming (1928), Howard Florey, Ernst Chain, and US wartime mass production created penicillin, and evaluate the pharmaceutical industry, antibiotic resistance, and alternative treatments.",
         "curriculum_link": "4.1 Modern treatment of disease: Discovery and development of penicillin: Alexander Fleming (1928), Howard Florey, Ernst Chain, and US wartime mass production; Development of the pharmaceutical industry, antibiotic resistance, and alternative treatments. (AQA Paper 2 Sec A 8145/2A/A: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
@@ -19149,155 +19214,160 @@ const unitData = {
           "explanation": "Robotic consoles filter out tiny hand tremors so surgeons operate with extreme precision."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "aqa_health_people_l14_q1",
-          "tariff": "8 marks",
-          "type": "aqa_utility_8",
-          "question_type": "AQA Paper 2A Q1: Source Utility (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/A)",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Era Workbook • Part 4 (p. 7)",
-          "provenance_pill": "AQA 8145/2A/A Style",
-          "question": "Q1. How useful is Source C to a historian studying how the Second World War advanced British surgery? Explain your answer using Source C and your contextual knowledge. [8 marks]",
-          "source_stimuli": [
-            {
-              "label": "Source C",
-              "title": "Sir Archibald McIndoe Operating at East Grinstead (Anna Zinkeisen, 1944)",
-              "provenance": "Official British War Artist oil painting by Anna Zinkeisen commissioned in 1944 (Imperial War Museum, ART LD 6001).",
-              "type": "image",
-              "image": "/images/aqa_health_people/l14_s3_mcindoe_east_grinstead.jpg",
-              "caption": "Anna Zinkeisen, \"Archibald McIndoe Operating at Queen Victoria Plastic and Jaw Injury Centre, East Grinstead\" (1944; IWM ART LD 6001, Public Domain).",
-              "quote": null
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2A (8145/2A/A) Exam Practice",
+        "tariff": "8 marks + 16 marks + 4 SPaG",
+        "paper_code": "8145/2A/A",
+        "questions": [
+          {
+            "id": "aqa_health_people_l14_q1",
+            "tariff": "8 marks",
+            "type": "aqa_utility_8",
+            "question_type": "AQA Paper 2A Q1: Source Utility (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/A)",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Era Workbook • Part 4 (p. 7)",
+            "provenance_pill": "AQA 8145/2A/A Style",
+            "question": "Q1. How useful is Source C to a historian studying how the Second World War advanced British surgery? Explain your answer using Source C and your contextual knowledge. [8 marks]",
+            "source_stimuli": [
+              {
+                "label": "Source C",
+                "title": "Sir Archibald McIndoe Operating at East Grinstead (Anna Zinkeisen, 1944)",
+                "provenance": "Official British War Artist oil painting by Anna Zinkeisen commissioned in 1944 (Imperial War Museum, ART LD 6001).",
+                "type": "image",
+                "image": "/images/aqa_health_people/l14_s3_mcindoe_east_grinstead.jpg",
+                "caption": "Anna Zinkeisen, \"Archibald McIndoe Operating at Queen Victoria Plastic and Jaw Injury Centre, East Grinstead\" (1944; IWM ART LD 6001, Public Domain).",
+                "quote": null
+              }
+            ],
+            "prompt": "Evaluate Content + Own Contextual Knowledge + Provenance (purpose/audience at the exact date of the source) + overall verdict.",
+            "examiner_tip": "AQA Paper 2A Q1 (8m) Top Band (~230–275w): Anchor strictly at the source’s exact date, explain satirical motive (never take cartoons like Gillray 1802 or Beveridge 1942 literally or merely describe them), and weave in own knowledge!",
+            "model": "<p>Source C is very useful for showing how WWII advanced specialist aseptic surgery in Britain. Anna Zinkeisen’s painting depicts <strong>Sir Archibald McIndoe</strong> and his gowned, masked team operating under a shadowless lamp beside a gas-anaesthetic trolley while masked nurses watch through glass at Queen Victoria Hospital, East Grinstead. Contextual knowledge confirms cockpit fires forced new burns care: building on Harold Gillies’s WWI tubed pedicles, McIndoe replaced painful tannic acid with saline baths and eyelid and hand grafts, aided by blood banks and 1944 penicillin.</p><p>Commissioned in 1944 from official War Artist <strong>Anna Zinkeisen</strong> (also a wartime nurse), its clinical detail is accurate, though its morale purpose highlights calm teamwork over patients’ months of pain. At its 1944 date, it omits the psychological <strong>Guinea Pig Club</strong> and wider Emergency Medical Service hospitals.</p>",
+            "scaffolding": {
+              "acronym": "Content + Own Knowledge + Provenance (at Date) + Verdict • 10 mins",
+              "button_label": "Starters & Connectives",
+              "sentence_starters": [
+                "This source is highly useful for studying... because its content reveals...",
+                "From my contextual knowledge of this period, this accurately reflects...",
+                "Evaluating its provenance at its exact date, the author’s purpose was..."
+              ],
+              "connectives_label": "Analytical Connectives",
+              "connectives_bank": [
+                "Specifically",
+                "From contextual knowledge",
+                "Regarding provenance",
+                "However, at its date",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Blood transfusions",
+                "Shell shock",
+                "Harold Gillies",
+                "Archibald McIndoe",
+                "DNA double helix",
+                "CT & MRI scanners",
+                "Radiation therapy",
+                "Keyhole surgery"
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Description",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Basic Surface Detail)",
+                "text": "<p>Source C is useful because the painting shows surgeon Archibald McIndoe and his masked team operating under a bright overhead light beside an anaesthetic trolley in 1944, proving hospitals were clean and well equipped during World War Two.</p>",
+                "verdict": "Level 1 (2/8) — Describes basic details on the surface without linking provenance or detailed contextual knowledge."
+              },
+              "tier_5m": {
+                "title": "5/8 Developed Utility",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Developed Content & Context)",
+                "text": "<p>Source C is useful because it shows Archibald McIndoe and masked, gowned surgeons operating under a shadowless lamp beside a gas-anaesthetic trolley while nurses watch behind glass in 1944, proving wartime surgery used strict aseptic standards. Contextual knowledge confirms McIndoe pioneered saline baths and eyelid/hand skin grafts for burned RAF pilots at East Grinstead, aided by blood transfusions and 1944 penicillin.</p><p>Painted from life by official War Artist Anna Zinkeisen, its accurate clinical detail serves a patriotic morale purpose, omitting patients’ long agony and the Guinea Pig Club.</p>",
+                "verdict": "Level 3 (5/8) — Evaluates content with accurate own knowledge and touches provenance, needing sharper date-anchored judgement."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (AQA 8/8 Benchmark)",
+                "badge": "Printed Workbook WAGOLL",
+                "text": "<p>Source C is very useful for showing how WWII advanced specialist aseptic surgery in Britain. Anna Zinkeisen’s painting depicts <strong>Sir Archibald McIndoe</strong> and his gowned, masked team operating under a shadowless lamp beside a gas-anaesthetic trolley while masked nurses watch through glass at Queen Victoria Hospital, East Grinstead. Contextual knowledge confirms cockpit fires forced new burns care: building on Harold Gillies’s WWI tubed pedicles, McIndoe replaced painful tannic acid with saline baths and eyelid and hand grafts, aided by blood banks and 1944 penicillin.</p><p>Commissioned in 1944 from official War Artist <strong>Anna Zinkeisen</strong> (also a wartime nurse), its clinical detail is accurate, though its morale purpose highlights calm teamwork over patients’ months of pain. At its 1944 date, it omits the psychological <strong>Guinea Pig Club</strong> and wider Emergency Medical Service hospitals.</p>",
+                "verdict": "Level 4 (8/8) — Complex, date-anchored evaluation combining specific source content, rich own knowledge, nuanced provenance, and a sustained verdict."
+              }
             }
-          ],
-          "prompt": "Evaluate Content + Own Contextual Knowledge + Provenance (purpose/audience at the exact date of the source) + overall verdict.",
-          "examiner_tip": "AQA Paper 2A Q1 (8m) Top Band (~230–275w): Anchor strictly at the source’s exact date, explain satirical motive (never take cartoons like Gillray 1802 or Beveridge 1942 literally or merely describe them), and weave in own knowledge!",
-          "model": "<p>Source C is very useful for showing how WWII advanced specialist aseptic surgery in Britain. Anna Zinkeisen’s painting depicts <strong>Sir Archibald McIndoe</strong> and his gowned, masked team operating under a shadowless lamp beside a gas-anaesthetic trolley while masked nurses watch through glass at Queen Victoria Hospital, East Grinstead. Contextual knowledge confirms cockpit fires forced new burns care: building on Harold Gillies’s WWI tubed pedicles, McIndoe replaced painful tannic acid with saline baths and eyelid and hand grafts, aided by blood banks and 1944 penicillin.</p><p>Commissioned in 1944 from official War Artist <strong>Anna Zinkeisen</strong> (also a wartime nurse), its clinical detail is accurate, though its morale purpose highlights calm teamwork over patients’ months of pain. At its 1944 date, it omits the psychological <strong>Guinea Pig Club</strong> and wider Emergency Medical Service hospitals.</p>",
-          "scaffolding": {
-            "acronym": "Content + Own Knowledge + Provenance (at Date) + Verdict • 10 mins",
-            "button_label": "Starters & Connectives",
-            "sentence_starters": [
-              "This source is highly useful for studying... because its content reveals...",
-              "From my contextual knowledge of this period, this accurately reflects...",
-              "Evaluating its provenance at its exact date, the author’s purpose was..."
-            ],
-            "connectives_label": "Analytical Connectives",
-            "connectives_bank": [
-              "Specifically",
-              "From contextual knowledge",
-              "Regarding provenance",
-              "However, at its date",
-              "Overall"
-            ],
-            "vocab_bank": [
-              "Blood transfusions",
-              "Shell shock",
-              "Harold Gillies",
-              "Archibald McIndoe",
-              "DNA double helix",
-              "CT & MRI scanners",
-              "Radiation therapy",
-              "Keyhole surgery"
-            ]
           },
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Simple Description",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Basic Surface Detail)",
-              "text": "<p>Source C is useful because the painting shows surgeon Archibald McIndoe and his masked team operating under a bright overhead light beside an anaesthetic trolley in 1944, proving hospitals were clean and well equipped during World War Two.</p>",
-              "verdict": "Level 1 (2/8) — Describes basic details on the surface without linking provenance or detailed contextual knowledge."
+          {
+            "id": "aqa_health_people_l14_q4",
+            "tariff": "16 marks + 4 SPaG",
+            "type": "aqa_factors_16_spag",
+            "question_type": "AQA Paper 2A Q4: Factor Evaluation Essay (16m + 4 SPaG)",
+            "marks": 16,
+            "spag_marks": 4,
+            "time_minutes": 25,
+            "paperCode": "AQA Paper 2A (8145/2A/A)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "provenance_pill": "★ High-Yield Forecast",
+            "question": "Q4. Has war been the main factor in the development of surgery and treatment in Britain since c1000? Explain your answer with reference to war and other factors. [16 marks + 4 SPaG]",
+            "prompt": "Evaluate the named factor + alternative AQA factor(s) in depth across 2+ chronological eras (c1000–Present), showing how factors interacted + sustained verdict (+4 SPaG).",
+            "examiner_tip": "AQA Paper 2A Q4 (16+4m) Top Band (~460–560w): Keep public health essays strictly on public health (penicillin/plastic surgery score 0 marks there!), skip zero-mark introductions, span 2+ eras, and link factors directly!",
+            "model": "<p><strong>War</strong> repeatedly accelerated surgery and treatment in Britain since c1000—forcing rapid trauma adaptation and emergency spending—yet war rarely invented medical breakthroughs, depending instead on peacetime <strong>Science and Technology</strong>, <strong>Role of the Individual</strong>, and <strong>Government</strong>. Across every era, combat drove urgent improvisation. Medieval surgeons like John of Arderne learned on Hundred Years’ War battlefields, and in 1536 French army surgeon <strong>Ambroise Paré</strong> ran out of boiling oil at Turin, turning to soothing egg-yolk ointment and silk ligatures. In total war, the <strong>First World War</strong> scaled mobile X-rays, the Thomas Splint (slashing thigh-fracture mortality from 80% to 20%), Captain Oswald Robertson’s chilled 1917 blood banks, shell-shock care at Craiglockhart, and <strong>Harold Gillies’s</strong> tubed-pedicle facial reconstruction at Sidcup. In the <strong>Second World War</strong>, cockpit burns inspired <strong>Archibald McIndoe’s</strong> saline baths at East Grinstead, while wartime urgency unlocked $80 million in US loans to deliver 2.3 million penicillin doses for D-Day (1944).</p><p>Crucially, however, war almost always scaled discoveries already made by peacetime <strong>Science and Technology</strong> and <strong>Individuals</strong>. WWI X-rays and blood banks were impossible before Wilhelm Röntgen’s 1895 discovery and Karl Landsteiner’s 1901 ABO blood groups; similarly, WWII mass-produced penicillin only after Alexander Fleming spotted the mould in 1928 and Howard Florey and Ernst Chain purified it in 1940. Even more tellingly, Britain’s greatest surgical revolution—conquering pain and infection—occurred entirely in peacetime through James Simpson’s chloroform (1847), Louis Pasteur’s Germ Theory (1861), Joseph Lister’s carbolic acid (1865), and Bergmann and Halsted’s aseptic theatres (1886–89). Since 1945, peacetime science and computing have produced the 1953 DNA double helix, Godfrey Hounsfield’s 1971 CT scanner, MRI, radiotherapy, cyclosporine for transplants, and robotic keyhole surgery.</p><p>Furthermore, war destroyed hospitals and diverted Blitz resources; it took peacetime <strong>Government</strong> passing the 1968 Medicines Act and funding the free <strong>NHS (1948)</strong> to bring penicillin, blood transfusions, and scanners from soldiers to every British family.</p><p>In conclusion, War served as an extraordinary twentieth-century catalyst, yet it was not the main factor since c1000. <strong>Science and Technology</strong>—driven by pioneering Individuals and funded by Government—created the underlying breakthroughs war merely scaled.</p>",
+            "scaffolding": {
+              "acronym": "Named Factor + Alternative AQA Factor(s) • 2+ Eras • Factor Interaction + Verdict • 25 mins",
+              "button_label": "Starters & Connectives",
+              "sentence_starters": [
+                "The named factor played a major role across British medical history, seen clearly when...",
+                "Crucially, however, this factor depended on [Science / Government / War / Individuals] to...",
+                "In conclusion, while [Factor A] acted as a vital catalyst, [Factor B] proved the main factor overall because..."
+              ],
+              "connectives_label": "Evaluative Connectives",
+              "connectives_bank": [
+                "Crucially, however",
+                "Interlocking with this",
+                "Across these eras",
+                "Without this foundation",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Blood transfusions",
+                "Shell shock",
+                "Harold Gillies",
+                "Archibald McIndoe",
+                "DNA double helix",
+                "CT & MRI scanners",
+                "Radiation therapy",
+                "Keyhole surgery"
+              ]
             },
-            "tier_5m": {
-              "title": "5/8 Developed Utility",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Developed Content & Context)",
-              "text": "<p>Source C is useful because it shows Archibald McIndoe and masked, gowned surgeons operating under a shadowless lamp beside a gas-anaesthetic trolley while nurses watch behind glass in 1944, proving wartime surgery used strict aseptic standards. Contextual knowledge confirms McIndoe pioneered saline baths and eyelid/hand skin grafts for burned RAF pilots at East Grinstead, aided by blood transfusions and 1944 penicillin.</p><p>Painted from life by official War Artist Anna Zinkeisen, its accurate clinical detail serves a patriotic morale purpose, omitting patients’ long agony and the Guinea Pig Club.</p>",
-              "verdict": "Level 3 (5/8) — Evaluates content with accurate own knowledge and touches provenance, needing sharper date-anchored judgement."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 Exam ★",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (AQA 8/8 Benchmark)",
-              "badge": "Printed Workbook WAGOLL",
-              "text": "<p>Source C is very useful for showing how WWII advanced specialist aseptic surgery in Britain. Anna Zinkeisen’s painting depicts <strong>Sir Archibald McIndoe</strong> and his gowned, masked team operating under a shadowless lamp beside a gas-anaesthetic trolley while masked nurses watch through glass at Queen Victoria Hospital, East Grinstead. Contextual knowledge confirms cockpit fires forced new burns care: building on Harold Gillies’s WWI tubed pedicles, McIndoe replaced painful tannic acid with saline baths and eyelid and hand grafts, aided by blood banks and 1944 penicillin.</p><p>Commissioned in 1944 from official War Artist <strong>Anna Zinkeisen</strong> (also a wartime nurse), its clinical detail is accurate, though its morale purpose highlights calm teamwork over patients’ months of pain. At its 1944 date, it omits the psychological <strong>Guinea Pig Club</strong> and wider Emergency Medical Service hospitals.</p>",
-              "verdict": "Level 4 (8/8) — Complex, date-anchored evaluation combining specific source content, rich own knowledge, nuanced provenance, and a sustained verdict."
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4/16 Basic Factor List",
+                "score": "4 / 16 + 1 SPaG",
+                "level": "Level 1 (Simple Assertions)",
+                "text": "<p>War was a very important factor in the development of surgery and treatment because battlefields forced doctors to work quickly and try new methods. In the Renaissance, Ambroise Paré treated French soldiers with gentle ointment and silk ligatures in 1536. During the First World War, doctors used mobile X-rays, blood banks, and Harold Gillies’s plastic surgery, and in the Second World War America mass-produced penicillin.</p><p>However, other factors mattered even more. In peacetime, science and technology created chloroform in 1847, Pasteur’s Germ Theory in 1861, Lister’s antiseptics in 1865, and modern DNA and CT scanners. Also, the British government funded the NHS in 1948 so ordinary people could get these treatments.</p>",
+                "verdict": "Level 1 (4/16) — Mentions factors briefly without chronological depth, specific evidence, or factor interaction."
+              },
+              "tier_10m": {
+                "title": "10/16 Multi-Factor Analysis",
+                "score": "10 / 16 + 3 SPaG",
+                "level": "Level 3 (Developed Evaluation)",
+                "text": "<p>War repeatedly acted as a powerful accelerator of surgery and treatment across eras. In the Middle Ages, Hundred Years’ War combat trained John of Arderne in wound care, while in 1536 French army surgeon Ambroise Paré ran out of boiling oil at Turin and improvised soothing egg-yolk ointment, silk ligatures, and mechanical prosthetics. Industrial total war pushed surgical innovation furthest: WWI scaled mobile X-rays, the Thomas Splint (cutting thigh-fracture deaths from 80% to 20%), Robertson’s 1917 chilled blood bank, Craiglockhart shell-shock treatment, and Harold Gillies’s facial plastic surgery, while WWII spurred Archibald McIndoe’s burns reconstruction at East Grinstead and $80 million US penicillin mass production (1944).</p><p>However, war usually scaled breakthroughs already created in peacetime by Science and Technology and Individuals. WWI X-rays and blood banks relied on Wilhelm Röntgen (1895) and Karl Landsteiner’s 1901 blood groups, while WWII penicillin depended on Alexander Fleming (1928) and Oxford purification by Florey and Chain (1940). Britain’s decisive surgical revolution—James Simpson’s chloroform (1847), Pasteur’s Germ Theory (1861), Joseph Lister’s carbolic acid (1865), and aseptic operating theatres (1886–89)—happened completely in peacetime, as did DNA (1953), Godfrey Hounsfield’s CT scanner (1971), MRI, organ transplants (1967), and robotic keyhole surgery.</p><p>Equally, peacetime Government funding, the 1968 Medicines Act, and the 1948 NHS delivered wartime advances to ordinary British civilians. Overall, Science and Technology produced the core discoveries while War acted as a vital short-term catalyst.</p>",
+                "verdict": "Level 3 (10/16) — Evaluates multiple factors across eras with named evidence, needing sharper analysis of how factors enabled each other."
+              },
+              "tier_16m": {
+                "title": "16/16 + 4 SPaG Grade 9 ★",
+                "score": "16 / 16 + 4 SPaG",
+                "level": "Level 4 (AQA 16+4 Benchmark)",
+                "badge": "Printed Workbook WAGOLL",
+                "text": "<p><strong>War</strong> repeatedly accelerated surgery and treatment in Britain since c1000—forcing rapid trauma adaptation and emergency spending—yet war rarely invented medical breakthroughs, depending instead on peacetime <strong>Science and Technology</strong>, <strong>Role of the Individual</strong>, and <strong>Government</strong>. Across every era, combat drove urgent improvisation. Medieval surgeons like John of Arderne learned on Hundred Years’ War battlefields, and in 1536 French army surgeon <strong>Ambroise Paré</strong> ran out of boiling oil at Turin, turning to soothing egg-yolk ointment and silk ligatures. In total war, the <strong>First World War</strong> scaled mobile X-rays, the Thomas Splint (slashing thigh-fracture mortality from 80% to 20%), Captain Oswald Robertson’s chilled 1917 blood banks, shell-shock care at Craiglockhart, and <strong>Harold Gillies’s</strong> tubed-pedicle facial reconstruction at Sidcup. In the <strong>Second World War</strong>, cockpit burns inspired <strong>Archibald McIndoe’s</strong> saline baths at East Grinstead, while wartime urgency unlocked $80 million in US loans to deliver 2.3 million penicillin doses for D-Day (1944).</p><p>Crucially, however, war almost always scaled discoveries already made by peacetime <strong>Science and Technology</strong> and <strong>Individuals</strong>. WWI X-rays and blood banks were impossible before Wilhelm Röntgen’s 1895 discovery and Karl Landsteiner’s 1901 ABO blood groups; similarly, WWII mass-produced penicillin only after Alexander Fleming spotted the mould in 1928 and Howard Florey and Ernst Chain purified it in 1940. Even more tellingly, Britain’s greatest surgical revolution—conquering pain and infection—occurred entirely in peacetime through James Simpson’s chloroform (1847), Louis Pasteur’s Germ Theory (1861), Joseph Lister’s carbolic acid (1865), and Bergmann and Halsted’s aseptic theatres (1886–89). Since 1945, peacetime science and computing have produced the 1953 DNA double helix, Godfrey Hounsfield’s 1971 CT scanner, MRI, radiotherapy, cyclosporine for transplants, and robotic keyhole surgery.</p><p>Furthermore, war destroyed hospitals and diverted Blitz resources; it took peacetime <strong>Government</strong> passing the 1968 Medicines Act and funding the free <strong>NHS (1948)</strong> to bring penicillin, blood transfusions, and scanners from soldiers to every British family.</p><p>In conclusion, War served as an extraordinary twentieth-century catalyst, yet it was not the main factor since c1000. <strong>Science and Technology</strong>—driven by pioneering Individuals and funded by Government—created the underlying breakthroughs war merely scaled.</p>",
+                "verdict": "Level 4 (16/16 + 4 SPaG) — Complex, sustained evaluation across 2+ chronological eras demonstrating factor interaction and a decisive, precisely written verdict."
+              }
             }
           }
-        },
-        {
-          "id": "aqa_health_people_l14_q4",
-          "tariff": "16 marks + 4 SPaG",
-          "type": "aqa_factors_16_spag",
-          "question_type": "AQA Paper 2A Q4: Factor Evaluation Essay (16m + 4 SPaG)",
-          "marks": 16,
-          "spag_marks": 4,
-          "time_minutes": 25,
-          "paperCode": "AQA Paper 2A (8145/2A/A)",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "provenance_pill": "★ High-Yield Forecast",
-          "question": "Q4. Has war been the main factor in the development of surgery and treatment in Britain since c1000? Explain your answer with reference to war and other factors. [16 marks + 4 SPaG]",
-          "prompt": "Evaluate the named factor + alternative AQA factor(s) in depth across 2+ chronological eras (c1000–Present), showing how factors interacted + sustained verdict (+4 SPaG).",
-          "examiner_tip": "AQA Paper 2A Q4 (16+4m) Top Band (~460–560w): Keep public health essays strictly on public health (penicillin/plastic surgery score 0 marks there!), skip zero-mark introductions, span 2+ eras, and link factors directly!",
-          "model": "<p><strong>War</strong> repeatedly accelerated surgery and treatment in Britain since c1000—forcing rapid trauma adaptation and emergency spending—yet war rarely invented medical breakthroughs, depending instead on peacetime <strong>Science and Technology</strong>, <strong>Role of the Individual</strong>, and <strong>Government</strong>. Across every era, combat drove urgent improvisation. Medieval surgeons like John of Arderne learned on Hundred Years’ War battlefields, and in 1536 French army surgeon <strong>Ambroise Paré</strong> ran out of boiling oil at Turin, turning to soothing egg-yolk ointment and silk ligatures. In total war, the <strong>First World War</strong> scaled mobile X-rays, the Thomas Splint (slashing thigh-fracture mortality from 80% to 20%), Captain Oswald Robertson’s chilled 1917 blood banks, shell-shock care at Craiglockhart, and <strong>Harold Gillies’s</strong> tubed-pedicle facial reconstruction at Sidcup. In the <strong>Second World War</strong>, cockpit burns inspired <strong>Archibald McIndoe’s</strong> saline baths at East Grinstead, while wartime urgency unlocked $80 million in US loans to deliver 2.3 million penicillin doses for D-Day (1944).</p><p>Crucially, however, war almost always scaled discoveries already made by peacetime <strong>Science and Technology</strong> and <strong>Individuals</strong>. WWI X-rays and blood banks were impossible before Wilhelm Röntgen’s 1895 discovery and Karl Landsteiner’s 1901 ABO blood groups; similarly, WWII mass-produced penicillin only after Alexander Fleming spotted the mould in 1928 and Howard Florey and Ernst Chain purified it in 1940. Even more tellingly, Britain’s greatest surgical revolution—conquering pain and infection—occurred entirely in peacetime through James Simpson’s chloroform (1847), Louis Pasteur’s Germ Theory (1861), Joseph Lister’s carbolic acid (1865), and Bergmann and Halsted’s aseptic theatres (1886–89). Since 1945, peacetime science and computing have produced the 1953 DNA double helix, Godfrey Hounsfield’s 1971 CT scanner, MRI, radiotherapy, cyclosporine for transplants, and robotic keyhole surgery.</p><p>Furthermore, war destroyed hospitals and diverted Blitz resources; it took peacetime <strong>Government</strong> passing the 1968 Medicines Act and funding the free <strong>NHS (1948)</strong> to bring penicillin, blood transfusions, and scanners from soldiers to every British family.</p><p>In conclusion, War served as an extraordinary twentieth-century catalyst, yet it was not the main factor since c1000. <strong>Science and Technology</strong>—driven by pioneering Individuals and funded by Government—created the underlying breakthroughs war merely scaled.</p>",
-          "scaffolding": {
-            "acronym": "Named Factor + Alternative AQA Factor(s) • 2+ Eras • Factor Interaction + Verdict • 25 mins",
-            "button_label": "Starters & Connectives",
-            "sentence_starters": [
-              "The named factor played a major role across British medical history, seen clearly when...",
-              "Crucially, however, this factor depended on [Science / Government / War / Individuals] to...",
-              "In conclusion, while [Factor A] acted as a vital catalyst, [Factor B] proved the main factor overall because..."
-            ],
-            "connectives_label": "Evaluative Connectives",
-            "connectives_bank": [
-              "Crucially, however",
-              "Interlocking with this",
-              "Across these eras",
-              "Without this foundation",
-              "In conclusion"
-            ],
-            "vocab_bank": [
-              "Blood transfusions",
-              "Shell shock",
-              "Harold Gillies",
-              "Archibald McIndoe",
-              "DNA double helix",
-              "CT & MRI scanners",
-              "Radiation therapy",
-              "Keyhole surgery"
-            ]
-          },
-          "model_tiers": {
-            "tier_4m": {
-              "title": "4/16 Basic Factor List",
-              "score": "4 / 16 + 1 SPaG",
-              "level": "Level 1 (Simple Assertions)",
-              "text": "<p>War was a very important factor in the development of surgery and treatment because battlefields forced doctors to work quickly and try new methods. In the Renaissance, Ambroise Paré treated French soldiers with gentle ointment and silk ligatures in 1536. During the First World War, doctors used mobile X-rays, blood banks, and Harold Gillies’s plastic surgery, and in the Second World War America mass-produced penicillin.</p><p>However, other factors mattered even more. In peacetime, science and technology created chloroform in 1847, Pasteur’s Germ Theory in 1861, Lister’s antiseptics in 1865, and modern DNA and CT scanners. Also, the British government funded the NHS in 1948 so ordinary people could get these treatments.</p>",
-              "verdict": "Level 1 (4/16) — Mentions factors briefly without chronological depth, specific evidence, or factor interaction."
-            },
-            "tier_10m": {
-              "title": "10/16 Multi-Factor Analysis",
-              "score": "10 / 16 + 3 SPaG",
-              "level": "Level 3 (Developed Evaluation)",
-              "text": "<p>War repeatedly acted as a powerful accelerator of surgery and treatment across eras. In the Middle Ages, Hundred Years’ War combat trained John of Arderne in wound care, while in 1536 French army surgeon Ambroise Paré ran out of boiling oil at Turin and improvised soothing egg-yolk ointment, silk ligatures, and mechanical prosthetics. Industrial total war pushed surgical innovation furthest: WWI scaled mobile X-rays, the Thomas Splint (cutting thigh-fracture deaths from 80% to 20%), Robertson’s 1917 chilled blood bank, Craiglockhart shell-shock treatment, and Harold Gillies’s facial plastic surgery, while WWII spurred Archibald McIndoe’s burns reconstruction at East Grinstead and $80 million US penicillin mass production (1944).</p><p>However, war usually scaled breakthroughs already created in peacetime by Science and Technology and Individuals. WWI X-rays and blood banks relied on Wilhelm Röntgen (1895) and Karl Landsteiner’s 1901 blood groups, while WWII penicillin depended on Alexander Fleming (1928) and Oxford purification by Florey and Chain (1940). Britain’s decisive surgical revolution—James Simpson’s chloroform (1847), Pasteur’s Germ Theory (1861), Joseph Lister’s carbolic acid (1865), and aseptic operating theatres (1886–89)—happened completely in peacetime, as did DNA (1953), Godfrey Hounsfield’s CT scanner (1971), MRI, organ transplants (1967), and robotic keyhole surgery.</p><p>Equally, peacetime Government funding, the 1968 Medicines Act, and the 1948 NHS delivered wartime advances to ordinary British civilians. Overall, Science and Technology produced the core discoveries while War acted as a vital short-term catalyst.</p>",
-              "verdict": "Level 3 (10/16) — Evaluates multiple factors across eras with named evidence, needing sharper analysis of how factors enabled each other."
-            },
-            "tier_16m": {
-              "title": "16/16 + 4 SPaG Grade 9 ★",
-              "score": "16 / 16 + 4 SPaG",
-              "level": "Level 4 (AQA 16+4 Benchmark)",
-              "badge": "Printed Workbook WAGOLL",
-              "text": "<p><strong>War</strong> repeatedly accelerated surgery and treatment in Britain since c1000—forcing rapid trauma adaptation and emergency spending—yet war rarely invented medical breakthroughs, depending instead on peacetime <strong>Science and Technology</strong>, <strong>Role of the Individual</strong>, and <strong>Government</strong>. Across every era, combat drove urgent improvisation. Medieval surgeons like John of Arderne learned on Hundred Years’ War battlefields, and in 1536 French army surgeon <strong>Ambroise Paré</strong> ran out of boiling oil at Turin, turning to soothing egg-yolk ointment and silk ligatures. In total war, the <strong>First World War</strong> scaled mobile X-rays, the Thomas Splint (slashing thigh-fracture mortality from 80% to 20%), Captain Oswald Robertson’s chilled 1917 blood banks, shell-shock care at Craiglockhart, and <strong>Harold Gillies’s</strong> tubed-pedicle facial reconstruction at Sidcup. In the <strong>Second World War</strong>, cockpit burns inspired <strong>Archibald McIndoe’s</strong> saline baths at East Grinstead, while wartime urgency unlocked $80 million in US loans to deliver 2.3 million penicillin doses for D-Day (1944).</p><p>Crucially, however, war almost always scaled discoveries already made by peacetime <strong>Science and Technology</strong> and <strong>Individuals</strong>. WWI X-rays and blood banks were impossible before Wilhelm Röntgen’s 1895 discovery and Karl Landsteiner’s 1901 ABO blood groups; similarly, WWII mass-produced penicillin only after Alexander Fleming spotted the mould in 1928 and Howard Florey and Ernst Chain purified it in 1940. Even more tellingly, Britain’s greatest surgical revolution—conquering pain and infection—occurred entirely in peacetime through James Simpson’s chloroform (1847), Louis Pasteur’s Germ Theory (1861), Joseph Lister’s carbolic acid (1865), and Bergmann and Halsted’s aseptic theatres (1886–89). Since 1945, peacetime science and computing have produced the 1953 DNA double helix, Godfrey Hounsfield’s 1971 CT scanner, MRI, radiotherapy, cyclosporine for transplants, and robotic keyhole surgery.</p><p>Furthermore, war destroyed hospitals and diverted Blitz resources; it took peacetime <strong>Government</strong> passing the 1968 Medicines Act and funding the free <strong>NHS (1948)</strong> to bring penicillin, blood transfusions, and scanners from soldiers to every British family.</p><p>In conclusion, War served as an extraordinary twentieth-century catalyst, yet it was not the main factor since c1000. <strong>Science and Technology</strong>—driven by pioneering Individuals and funded by Government—created the underlying breakthroughs war merely scaled.</p>",
-              "verdict": "Level 4 (16/16 + 4 SPaG) — Complex, sustained evaluation across 2+ chronological eras demonstrating factor interaction and a decisive, precisely written verdict."
-            }
-          }
-        }
-      ],
+        ]
+      },
       "teacher_notes": {
         "primer": "In KT 4.2, pupils explain how the First and Second World Wars advanced plastic surgery (Harold Gillies, Archibald McIndoe), blood transfusions, X-rays, and shell shock care, and evaluate modern radiation therapy, keyhole surgery, transplants, CT/MRI scanners, and genetics.",
         "curriculum_link": "4.2 The impact of war and technology on surgery and health: First and Second World Wars: plastic surgery (Harold Gillies, Archibald McIndoe), blood transfusions, X-rays, and shell shock; Modern surgical and diagnostic technology: radiation therapy, keyhole surgery, transplants, CT/MRI scanners, and genetics. (AQA Paper 2 Sec A 8145/2A/A: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
@@ -20496,155 +20566,160 @@ const unitData = {
           "explanation": "Voters elected Clement Attlee’s Labour government in July 1945 to build the NHS and Welfare State."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "aqa_health_people_l15_q1",
-          "tariff": "8 marks",
-          "type": "aqa_utility_8",
-          "question_type": "AQA Paper 2A Q1: Source Utility (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/A)",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Era Workbook • Part 4 (p. 9)",
-          "provenance_pill": "★ High-Yield Forecast",
-          "question": "Q1. How useful is Source B to a historian studying why the Liberal government introduced social reforms between 1906 and 1911? Explain your answer using Source B and your contextual knowledge. [8 marks]",
-          "source_stimuli": [
-            {
-              "label": "Source B",
-              "title": "British Soldiers Awaiting Medical Aid During the Boer War (Lance Calkin, 1900)",
-              "provenance": "Contemporary monochrome wash illustration by Lance Calkin depicting British soldiers in the Second Boer War, 1900.",
-              "type": "image",
-              "image": "/images/aqa_health_people/l15_s2_boer_war_recruits.jpg",
-              "caption": "British soldiers during the Second Boer War (1899–1902)—when 40% of working-class British recruits failed army medicals, shocking Parliament into welfare reform (Wellcome Collection, CC BY 4.0).",
-              "quote": null
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2A (8145/2A/A) Exam Practice",
+        "tariff": "8 marks + 8 marks",
+        "paper_code": "8145/2A/A",
+        "questions": [
+          {
+            "id": "aqa_health_people_l15_q1",
+            "tariff": "8 marks",
+            "type": "aqa_utility_8",
+            "question_type": "AQA Paper 2A Q1: Source Utility (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/A)",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Era Workbook • Part 4 (p. 9)",
+            "provenance_pill": "★ High-Yield Forecast",
+            "question": "Q1. How useful is Source B to a historian studying why the Liberal government introduced social reforms between 1906 and 1911? Explain your answer using Source B and your contextual knowledge. [8 marks]",
+            "source_stimuli": [
+              {
+                "label": "Source B",
+                "title": "British Soldiers Awaiting Medical Aid During the Boer War (Lance Calkin, 1900)",
+                "provenance": "Contemporary monochrome wash illustration by Lance Calkin depicting British soldiers in the Second Boer War, 1900.",
+                "type": "image",
+                "image": "/images/aqa_health_people/l15_s2_boer_war_recruits.jpg",
+                "caption": "British soldiers during the Second Boer War (1899–1902)—when 40% of working-class British recruits failed army medicals, shocking Parliament into welfare reform (Wellcome Collection, CC BY 4.0).",
+                "quote": null
+              }
+            ],
+            "prompt": "Evaluate Content + Own Contextual Knowledge + Provenance (purpose/audience at the exact date of the source) + overall verdict.",
+            "examiner_tip": "AQA Paper 2A Q1 (8m) Top Band (~230–275w): Anchor strictly at the source’s exact date, explain satirical motive (never take cartoons like Gillray 1802 or Beveridge 1942 literally or merely describe them), and weave in own knowledge!",
+            "model": "<p>Source B is useful for grounding the <strong>Boer War fitness crisis</strong> in its 1900 imperial setting. Lance Calkin’s wash drawing depicts a British soldier tending a bandaged comrade beside a South African stream under circling vultures, reflecting Britain’s struggle against Boer farming republics (1899–1902). Contextual knowledge confirms army doctors rejected roughly 40% of British volunteers for rickets, bad teeth, and malnutrition—alarming MPs about defending the empire and prompting the <strong>1906 Free School Meals Act</strong> and <strong>1907 School Medical Inspections</strong>.</p><p>Drawn by Calkin in 1900 for British audiences, its purpose was portraying battlefield comradeship rather than investigating home slums. At its 1900 date, it omits the domestic triggers of the <strong>Liberal Reforms (1906–11)</strong>: Booth (1889) and Rowntree’s (1901) poverty surveys, New Liberal compassion, and Labour pressure behind 1908 pensions and 1911 National Insurance.</p>",
+            "scaffolding": {
+              "acronym": "Content + Own Knowledge + Provenance (at Date) + Verdict • 10 mins",
+              "button_label": "Starters & Connectives",
+              "sentence_starters": [
+                "This source is highly useful for studying... because its content reveals...",
+                "From my contextual knowledge of this period, this accurately reflects...",
+                "Evaluating its provenance at its exact date, the author’s purpose was..."
+              ],
+              "connectives_label": "Analytical Connectives",
+              "connectives_bank": [
+                "Specifically",
+                "From contextual knowledge",
+                "Regarding provenance",
+                "However, at its date",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Charles Booth",
+                "Seebohm Rowntree",
+                "Boer War fitness crisis",
+                "Liberal Social Reforms",
+                "Old Age Pensions Act",
+                "1911 National Insurance",
+                "Emergency Medical Service",
+                "Beveridge Report"
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Description",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Basic Surface Detail)",
+                "text": "<p>Source B is useful because it shows a British soldier helping a wounded comrade on a battlefield during the Boer War in 1900, reminding historians how difficult that war was when many British army recruits were too unhealthy to fight.</p>",
+                "verdict": "Level 1 (2/8) — Describes basic details on the surface without linking provenance or detailed contextual knowledge."
+              },
+              "tier_5m": {
+                "title": "5/8 Developed Utility",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Developed Content & Context)",
+                "text": "<p>Source B is useful because it illustrates British troops struggling on the South African veld during the Second Boer War (1899–1902), when army doctors rejected roughly 40% of working-class recruits as physically unfit from rickets and malnutrition. Contextual knowledge confirms this national efficiency alarm helped spark the 1906 Free School Meals Act and 1907 School Medical Inspections.</p><p>Drawn by Lance Calkin in 1900 to show heroic comradeship, it omits Charles Booth and Seebohm Rowntree’s poverty surveys and political fear of the rising Labour Party.</p>",
+                "verdict": "Level 3 (5/8) — Evaluates content with accurate own knowledge and touches provenance, needing sharper date-anchored judgement."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (AQA 8/8 Benchmark)",
+                "badge": "Printed Workbook WAGOLL",
+                "text": "<p>Source B is useful for grounding the <strong>Boer War fitness crisis</strong> in its 1900 imperial setting. Lance Calkin’s wash drawing depicts a British soldier tending a bandaged comrade beside a South African stream under circling vultures, reflecting Britain’s struggle against Boer farming republics (1899–1902). Contextual knowledge confirms army doctors rejected roughly 40% of British volunteers for rickets, bad teeth, and malnutrition—alarming MPs about defending the empire and prompting the <strong>1906 Free School Meals Act</strong> and <strong>1907 School Medical Inspections</strong>.</p><p>Drawn by Calkin in 1900 for British audiences, its purpose was portraying battlefield comradeship rather than investigating home slums. At its 1900 date, it omits the domestic triggers of the <strong>Liberal Reforms (1906–11)</strong>: Booth (1889) and Rowntree’s (1901) poverty surveys, New Liberal compassion, and Labour pressure behind 1908 pensions and 1911 National Insurance.</p>",
+                "verdict": "Level 4 (8/8) — Complex, date-anchored evaluation combining specific source content, rich own knowledge, nuanced provenance, and a sustained verdict."
+              }
             }
-          ],
-          "prompt": "Evaluate Content + Own Contextual Knowledge + Provenance (purpose/audience at the exact date of the source) + overall verdict.",
-          "examiner_tip": "AQA Paper 2A Q1 (8m) Top Band (~230–275w): Anchor strictly at the source’s exact date, explain satirical motive (never take cartoons like Gillray 1802 or Beveridge 1942 literally or merely describe them), and weave in own knowledge!",
-          "model": "<p>Source B is useful for grounding the <strong>Boer War fitness crisis</strong> in its 1900 imperial setting. Lance Calkin’s wash drawing depicts a British soldier tending a bandaged comrade beside a South African stream under circling vultures, reflecting Britain’s struggle against Boer farming republics (1899–1902). Contextual knowledge confirms army doctors rejected roughly 40% of British volunteers for rickets, bad teeth, and malnutrition—alarming MPs about defending the empire and prompting the <strong>1906 Free School Meals Act</strong> and <strong>1907 School Medical Inspections</strong>.</p><p>Drawn by Calkin in 1900 for British audiences, its purpose was portraying battlefield comradeship rather than investigating home slums. At its 1900 date, it omits the domestic triggers of the <strong>Liberal Reforms (1906–11)</strong>: Booth (1889) and Rowntree’s (1901) poverty surveys, New Liberal compassion, and Labour pressure behind 1908 pensions and 1911 National Insurance.</p>",
-          "scaffolding": {
-            "acronym": "Content + Own Knowledge + Provenance (at Date) + Verdict • 10 mins",
-            "button_label": "Starters & Connectives",
-            "sentence_starters": [
-              "This source is highly useful for studying... because its content reveals...",
-              "From my contextual knowledge of this period, this accurately reflects...",
-              "Evaluating its provenance at its exact date, the author’s purpose was..."
-            ],
-            "connectives_label": "Analytical Connectives",
-            "connectives_bank": [
-              "Specifically",
-              "From contextual knowledge",
-              "Regarding provenance",
-              "However, at its date",
-              "Overall"
-            ],
-            "vocab_bank": [
-              "Charles Booth",
-              "Seebohm Rowntree",
-              "Boer War fitness crisis",
-              "Liberal Social Reforms",
-              "Old Age Pensions Act",
-              "1911 National Insurance",
-              "Emergency Medical Service",
-              "Beveridge Report"
-            ]
           },
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Simple Description",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Basic Surface Detail)",
-              "text": "<p>Source B is useful because it shows a British soldier helping a wounded comrade on a battlefield during the Boer War in 1900, reminding historians how difficult that war was when many British army recruits were too unhealthy to fight.</p>",
-              "verdict": "Level 1 (2/8) — Describes basic details on the surface without linking provenance or detailed contextual knowledge."
+          {
+            "id": "aqa_health_people_l15_q3",
+            "tariff": "8 marks",
+            "type": "aqa_compare_8",
+            "question_type": "AQA Paper 2A Q3: Cross-Period Comparison (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/A)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "provenance_pill": "AQA 8145/2A/A Style",
+            "question": "Q3. Explain two ways in which the 1911 National Insurance Act and the 1942 Beveridge Report proposals were different. [8 marks]",
+            "prompt": "Develop TWO clear comparisons anchored in named evidence from BOTH eras and placed in wider historical context.",
+            "examiner_tip": "AQA Paper 2A Q3 (8m) Top Band (~230–270w): Compare BOTH periods side-by-side inside thematic paragraphs (causes, cures, government action, public reaction)—never write two chronological lists!",
+            "model": "<p>One key difference between the 1911 National Insurance Act and the 1942 Beveridge Report lay in <strong>who qualified for support</strong>. Passed amid lingering Victorian <em>laissez-faire</em> opposition, Lloyd George’s 1911 Act (\"ninepence for fourpence\") covered only insured workers earning under £160 a year—mostly working men—leaving wives, children, and elderly relatives paying doctors’ fees. By contrast, written during shared WWII sacrifice after evacuation exposed slum poverty, William Beveridge proposed universal <strong>\"cradle to the grave\"</strong> protection covering every British citizen.</p><p>A second difference lay in the <strong>scope of welfare and healthcare</strong>. The 1911 Act provided only local \"panel\" GP visits and ten shillings weekly sick pay for twenty-six weeks—excluding hospitals, dentists, glasses, and long-term unemployment. Conversely, after the Emergency Medical Service proved state hospitals worked, Beveridge aimed to slay all <strong>Five Giants</strong> via pensions, family allowances, and a free National Health Service.</p>",
+            "scaffolding": {
+              "acronym": "2 Developed Direct Comparisons • Named Evidence From Both Eras • 10 mins",
+              "button_label": "Starters & Connectives",
+              "sentence_starters": [
+                "One clear comparison between both periods lay in..., shown in the earlier era by...",
+                "In the later period, similarly (or by contrast), evidence shows...",
+                "In the broader historical context of both periods, this mattered because..."
+              ],
+              "connectives_label": "Comparison Connectives",
+              "connectives_bank": [
+                "By contrast",
+                "Similarly",
+                "Whereas",
+                "In the wider context of",
+                "Both eras shared"
+              ],
+              "vocab_bank": [
+                "Charles Booth",
+                "Seebohm Rowntree",
+                "Boer War fitness crisis",
+                "Liberal Social Reforms",
+                "Old Age Pensions Act",
+                "1911 National Insurance",
+                "Emergency Medical Service",
+                "Beveridge Report"
+              ]
             },
-            "tier_5m": {
-              "title": "5/8 Developed Utility",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Developed Content & Context)",
-              "text": "<p>Source B is useful because it illustrates British troops struggling on the South African veld during the Second Boer War (1899–1902), when army doctors rejected roughly 40% of working-class recruits as physically unfit from rickets and malnutrition. Contextual knowledge confirms this national efficiency alarm helped spark the 1906 Free School Meals Act and 1907 School Medical Inspections.</p><p>Drawn by Lance Calkin in 1900 to show heroic comradeship, it omits Charles Booth and Seebohm Rowntree’s poverty surveys and political fear of the rising Labour Party.</p>",
-              "verdict": "Level 3 (5/8) — Evaluates content with accurate own knowledge and touches provenance, needing sharper date-anchored judgement."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 Exam ★",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (AQA 8/8 Benchmark)",
-              "badge": "Printed Workbook WAGOLL",
-              "text": "<p>Source B is useful for grounding the <strong>Boer War fitness crisis</strong> in its 1900 imperial setting. Lance Calkin’s wash drawing depicts a British soldier tending a bandaged comrade beside a South African stream under circling vultures, reflecting Britain’s struggle against Boer farming republics (1899–1902). Contextual knowledge confirms army doctors rejected roughly 40% of British volunteers for rickets, bad teeth, and malnutrition—alarming MPs about defending the empire and prompting the <strong>1906 Free School Meals Act</strong> and <strong>1907 School Medical Inspections</strong>.</p><p>Drawn by Calkin in 1900 for British audiences, its purpose was portraying battlefield comradeship rather than investigating home slums. At its 1900 date, it omits the domestic triggers of the <strong>Liberal Reforms (1906–11)</strong>: Booth (1889) and Rowntree’s (1901) poverty surveys, New Liberal compassion, and Labour pressure behind 1908 pensions and 1911 National Insurance.</p>",
-              "verdict": "Level 4 (8/8) — Complex, date-anchored evaluation combining specific source content, rich own knowledge, nuanced provenance, and a sustained verdict."
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Comparison",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Comparison)",
+                "text": "<p>The 1911 National Insurance Act and the 1942 Beveridge Report were different because the 1911 Act mainly helped insured working men visit a doctor, whereas Beveridge wanted a free NHS for everyone. Also, 1911 did not cover hospital stays or dentists.</p>",
+                "verdict": "Level 1 (2/8) — Spots one simple surface comparison without specific historical detail or wider context."
+              },
+              "tier_5m": {
+                "title": "5/8 Developed Comparison",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Two Developed Comparisons)",
+                "text": "<p>Firstly, who qualified differed sharply: David Lloyd George’s 1911 National Insurance Act (\"ninepence for fourpence\") covered only insured low-paid workers under £160 a year—mostly men—leaving wives and children paying doctors’ fees, whereas the 1942 Beveridge Report proposed universal \"cradle to the grave\" protection for every citizen.</p><p>Secondly, the range of help differed: 1911 offered only panel GP visits and 26 weeks of sick pay without hospitals, dentists, or glasses, whereas Beveridge planned to slay all Five Giants with a free NHS.</p>",
+                "verdict": "Level 3 (5/8) — Develops two clear cross-period comparisons with named evidence, needing broader contextual framing."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (AQA 8/8 Benchmark)",
+                "badge": "Printed Workbook WAGOLL",
+                "text": "<p>One key difference between the 1911 National Insurance Act and the 1942 Beveridge Report lay in <strong>who qualified for support</strong>. Passed amid lingering Victorian <em>laissez-faire</em> opposition, Lloyd George’s 1911 Act (\"ninepence for fourpence\") covered only insured workers earning under £160 a year—mostly working men—leaving wives, children, and elderly relatives paying doctors’ fees. By contrast, written during shared WWII sacrifice after evacuation exposed slum poverty, William Beveridge proposed universal <strong>\"cradle to the grave\"</strong> protection covering every British citizen.</p><p>A second difference lay in the <strong>scope of welfare and healthcare</strong>. The 1911 Act provided only local \"panel\" GP visits and ten shillings weekly sick pay for twenty-six weeks—excluding hospitals, dentists, glasses, and long-term unemployment. Conversely, after the Emergency Medical Service proved state hospitals worked, Beveridge aimed to slay all <strong>Five Giants</strong> via pensions, family allowances, and a free National Health Service.</p>",
+                "verdict": "Level 4 (8/8) — Two complex cross-period comparisons anchored in exact named evidence and broader historical context."
+              }
             }
           }
-        },
-        {
-          "id": "aqa_health_people_l15_q3",
-          "tariff": "8 marks",
-          "type": "aqa_compare_8",
-          "question_type": "AQA Paper 2A Q3: Cross-Period Comparison (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/A)",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "provenance_pill": "AQA 8145/2A/A Style",
-          "question": "Q3. Explain two ways in which the 1911 National Insurance Act and the 1942 Beveridge Report proposals were different. [8 marks]",
-          "prompt": "Develop TWO clear comparisons anchored in named evidence from BOTH eras and placed in wider historical context.",
-          "examiner_tip": "AQA Paper 2A Q3 (8m) Top Band (~230–270w): Compare BOTH periods side-by-side inside thematic paragraphs (causes, cures, government action, public reaction)—never write two chronological lists!",
-          "model": "<p>One key difference between the 1911 National Insurance Act and the 1942 Beveridge Report lay in <strong>who qualified for support</strong>. Passed amid lingering Victorian <em>laissez-faire</em> opposition, Lloyd George’s 1911 Act (\"ninepence for fourpence\") covered only insured workers earning under £160 a year—mostly working men—leaving wives, children, and elderly relatives paying doctors’ fees. By contrast, written during shared WWII sacrifice after evacuation exposed slum poverty, William Beveridge proposed universal <strong>\"cradle to the grave\"</strong> protection covering every British citizen.</p><p>A second difference lay in the <strong>scope of welfare and healthcare</strong>. The 1911 Act provided only local \"panel\" GP visits and ten shillings weekly sick pay for twenty-six weeks—excluding hospitals, dentists, glasses, and long-term unemployment. Conversely, after the Emergency Medical Service proved state hospitals worked, Beveridge aimed to slay all <strong>Five Giants</strong> via pensions, family allowances, and a free National Health Service.</p>",
-          "scaffolding": {
-            "acronym": "2 Developed Direct Comparisons • Named Evidence From Both Eras • 10 mins",
-            "button_label": "Starters & Connectives",
-            "sentence_starters": [
-              "One clear comparison between both periods lay in..., shown in the earlier era by...",
-              "In the later period, similarly (or by contrast), evidence shows...",
-              "In the broader historical context of both periods, this mattered because..."
-            ],
-            "connectives_label": "Comparison Connectives",
-            "connectives_bank": [
-              "By contrast",
-              "Similarly",
-              "Whereas",
-              "In the wider context of",
-              "Both eras shared"
-            ],
-            "vocab_bank": [
-              "Charles Booth",
-              "Seebohm Rowntree",
-              "Boer War fitness crisis",
-              "Liberal Social Reforms",
-              "Old Age Pensions Act",
-              "1911 National Insurance",
-              "Emergency Medical Service",
-              "Beveridge Report"
-            ]
-          },
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Simple Comparison",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Simple Comparison)",
-              "text": "<p>The 1911 National Insurance Act and the 1942 Beveridge Report were different because the 1911 Act mainly helped insured working men visit a doctor, whereas Beveridge wanted a free NHS for everyone. Also, 1911 did not cover hospital stays or dentists.</p>",
-              "verdict": "Level 1 (2/8) — Spots one simple surface comparison without specific historical detail or wider context."
-            },
-            "tier_5m": {
-              "title": "5/8 Developed Comparison",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Two Developed Comparisons)",
-              "text": "<p>Firstly, who qualified differed sharply: David Lloyd George’s 1911 National Insurance Act (\"ninepence for fourpence\") covered only insured low-paid workers under £160 a year—mostly men—leaving wives and children paying doctors’ fees, whereas the 1942 Beveridge Report proposed universal \"cradle to the grave\" protection for every citizen.</p><p>Secondly, the range of help differed: 1911 offered only panel GP visits and 26 weeks of sick pay without hospitals, dentists, or glasses, whereas Beveridge planned to slay all Five Giants with a free NHS.</p>",
-              "verdict": "Level 3 (5/8) — Develops two clear cross-period comparisons with named evidence, needing broader contextual framing."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 Exam ★",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (AQA 8/8 Benchmark)",
-              "badge": "Printed Workbook WAGOLL",
-              "text": "<p>One key difference between the 1911 National Insurance Act and the 1942 Beveridge Report lay in <strong>who qualified for support</strong>. Passed amid lingering Victorian <em>laissez-faire</em> opposition, Lloyd George’s 1911 Act (\"ninepence for fourpence\") covered only insured workers earning under £160 a year—mostly working men—leaving wives, children, and elderly relatives paying doctors’ fees. By contrast, written during shared WWII sacrifice after evacuation exposed slum poverty, William Beveridge proposed universal <strong>\"cradle to the grave\"</strong> protection covering every British citizen.</p><p>A second difference lay in the <strong>scope of welfare and healthcare</strong>. The 1911 Act provided only local \"panel\" GP visits and ten shillings weekly sick pay for twenty-six weeks—excluding hospitals, dentists, glasses, and long-term unemployment. Conversely, after the Emergency Medical Service proved state hospitals worked, Beveridge aimed to slay all <strong>Five Giants</strong> via pensions, family allowances, and a free National Health Service.</p>",
-              "verdict": "Level 4 (8/8) — Two complex cross-period comparisons anchored in exact named evidence and broader historical context."
-            }
-          }
-        }
-      ],
+        ]
+      },
       "teacher_notes": {
         "primer": "In KT 4.3, pupils explain how Booth and Rowntree’s poverty surveys and the Boer War fitness crisis led to the Liberal Social Reforms (1906–11), and how the Second World War and 1942 Beveridge Report (Five Giants) transformed expectations of state welfare.",
         "curriculum_link": "4.3 Liberal Social Reforms and the Beveridge Report: Booth and Rowntree’s poverty surveys, Boer War fitness crisis, and the Liberal Social Reforms (1906–11: Free School Meals, Old Age Pensions, 1911 National Insurance); Impact of the Second World War, the 1942 Beveridge Report (Five Giants), and changing expectations of state welfare. (AQA Paper 2 Sec A 8145/2A/A: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
@@ -21872,232 +21947,237 @@ const unitData = {
           "explanation": "Scientific discovery, public communication, and compulsory state legislation interlocked to prevent modern disease."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "aqa_health_people_l16_q1",
-          "tariff": "8 marks",
-          "type": "aqa_utility_8",
-          "question_type": "AQA Paper 2A Q1: Source Utility (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/A)",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Era Workbook • Part 4 (p. 11)",
-          "provenance_pill": "AQA 8145/2A/A Style",
-          "question": "Q1. How useful is Source C to a historian studying modern public health challenges in Britain since 1948? Explain your answer using Source C and your contextual knowledge. [8 marks]",
-          "source_stimuli": [
-            {
-              "label": "Source C",
-              "title": "1948 Cigarette Advertisement: \"More Doctors Smoke Camels Than Any Other Cigarette\"",
-              "provenance": "Commercial magazine advertisement published by R. J. Reynolds Tobacco Company, 1948.",
-              "type": "image",
-              "image": "/images/aqa_health_people/l16_s3_cigarette_ad_1948.jpg",
-              "caption": "1948 tobacco advertisement invoking doctors’ authority to promote smoking—just two years before Sir Richard Doll linked cigarettes to lung cancer (Public Domain).",
-              "quote": null
-            }
-          ],
-          "prompt": "Evaluate Content + Own Contextual Knowledge + Provenance (purpose/audience at the exact date of the source) + overall verdict.",
-          "examiner_tip": "AQA Paper 2A Q1 (8m) Top Band (~230–275w): Anchor strictly at the source’s exact date, explain satirical motive (never take cartoons like Gillray 1802 or Beveridge 1942 literally or merely describe them), and weave in own knowledge!",
-          "model": "<p>Source C is highly useful for exposing the cultural respectability and commercial power of smoking as the NHS began in 1948. The advert depicts a smiling man in a suit holding a lit cigarette beside ballet star Kathryn Lee’s quote, backed by a bottom banner claiming a survey of 113,597 doctors proved \"More Doctors Smoke Camels Than Any Other Cigarette.\" Contextual knowledge confirms over 80% of British men smoked in 1948; even after <strong>Sir Richard Doll</strong> linked smoking to lung cancer in 1950, tobacco lobbying and cigarette taxes delayed advert bans (2003) and indoor smoking bans until 2007.</p><p>Published in 1948 by R. J. Reynolds to boost sales, its medical claims are biased yet priceless proof of commercial resistance. At its 1948 date, it omits later challenges like obesity (2018 sugar tax), an ageing population, and COVID-19.</p>",
-          "scaffolding": {
-            "acronym": "Content + Own Knowledge + Provenance (at Date) + Verdict • 10 mins",
-            "button_label": "Starters & Connectives",
-            "sentence_starters": [
-              "This source is highly useful for studying... because its content reveals...",
-              "From my contextual knowledge of this period, this accurately reflects...",
-              "Evaluating its provenance at its exact date, the author’s purpose was..."
-            ],
-            "connectives_label": "Analytical Connectives",
-            "connectives_bank": [
-              "Specifically",
-              "From contextual knowledge",
-              "Regarding provenance",
-              "However, at its date",
-              "Overall"
-            ],
-            "vocab_bank": [
-              "National Health Service",
-              "Aneurin Bevan",
-              "British Medical Association",
-              "Ageing population",
-              "Rising healthcare costs",
-              "Smoking ban",
-              "Sugar tax",
-              "Seven AQA factors"
-            ]
-          },
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Simple Description",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Basic Surface Detail)",
-              "text": "<p>Source C is useful because it is a 1948 Camel cigarette advert claiming a survey showed more doctors smoked Camels than any other brand, showing how ordinary people still trusted smoking before scientists proved cigarettes caused lung cancer.</p>",
-              "verdict": "Level 1 (2/8) — Describes basic details on the surface without linking provenance or detailed contextual knowledge."
-            },
-            "tier_5m": {
-              "title": "5/8 Developed Utility",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Developed Content & Context)",
-              "text": "<p>Source C is useful because this 1948 advert places a smiling man holding a cigarette next to the bold banner \"More Doctors Smoke Camels Than Any Other Cigarette,\" revealing how respectable smoking seemed when the NHS began. Contextual knowledge confirms over 80% of British men smoked in 1948, explaining why tobacco lobbying delayed indoor smoking bans until 2007 despite Sir Richard Doll’s 1950 cancer proof.</p><p>As a 1948 R. J. Reynolds advert designed to boost sales, it is biased medically yet proves industry resistance, though at 1948 it omits obesity and COVID-19.</p>",
-              "verdict": "Level 3 (5/8) — Evaluates content with accurate own knowledge and touches provenance, needing sharper date-anchored judgement."
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 Exam ★",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (AQA 8/8 Benchmark)",
-              "badge": "Printed Workbook WAGOLL",
-              "text": "<p>Source C is highly useful for exposing the cultural respectability and commercial power of smoking as the NHS began in 1948. The advert depicts a smiling man in a suit holding a lit cigarette beside ballet star Kathryn Lee’s quote, backed by a bottom banner claiming a survey of 113,597 doctors proved \"More Doctors Smoke Camels Than Any Other Cigarette.\" Contextual knowledge confirms over 80% of British men smoked in 1948; even after <strong>Sir Richard Doll</strong> linked smoking to lung cancer in 1950, tobacco lobbying and cigarette taxes delayed advert bans (2003) and indoor smoking bans until 2007.</p><p>Published in 1948 by R. J. Reynolds to boost sales, its medical claims are biased yet priceless proof of commercial resistance. At its 1948 date, it omits later challenges like obesity (2018 sugar tax), an ageing population, and COVID-19.</p>",
-              "verdict": "Level 4 (8/8) — Complex, date-anchored evaluation combining specific source content, rich own knowledge, nuanced provenance, and a sustained verdict."
-            }
-          }
-        },
-        {
-          "id": "aqa_health_people_l16_q4",
-          "tariff": "16 marks + 4 SPaG",
-          "type": "aqa_factors_16_spag",
-          "question_type": "AQA Paper 2A Q4: Factor Evaluation Essay (16m + 4 SPaG)",
-          "marks": 16,
-          "spag_marks": 4,
-          "time_minutes": 25,
-          "paperCode": "AQA Paper 2A (8145/2A/A)",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Era Workbook • Part 4 (pp. 13–14 Dedicated Essay Spread)",
-          "provenance_pill": "★ High-Yield Forecast",
-          "question": "Q4. Has science and technology been the main factor in the development of medicine in Britain since c1000? Explain your answer with reference to science and technology and other factors. [16 marks + 4 SPaG]",
-          "prompt": "Evaluate the named factor + alternative AQA factor(s) in depth across 2+ chronological eras (c1000–Present), showing how factors interacted + sustained verdict (+4 SPaG).",
-          "examiner_tip": "AQA Paper 2A Q4 (16+4m) Top Band (~460–560w): Keep public health essays strictly on public health (penicillin/plastic surgery score 0 marks there!), skip zero-mark introductions, span 2+ eras, and link factors directly!",
-          "model": "<p><strong>Science and Technology</strong> has been the single most decisive factor driving medical breakthroughs in Britain since c1000—turning blind guesswork into proven cures—yet scientific discoveries only transformed national survival when partnered with <strong>Government</strong>, <strong>Role of the Individual</strong>, and <strong>War</strong>. Whenever technology stood still, medicine stagnated: medieval Britons lacking printing presses or microscopes clung to Galen’s Four Humours, astrology, and miasma during the 1348 Black Death. Change began once Gutenberg’s <strong>printing press</strong> spread Andreas Vesalius’s human dissections (1543) and William Harvey’s blood circulation proof (1628), reinforced by the Royal Society’s experimental method (1660) and stronger lenses revealing capillaries (1661).</p><p>In the nineteenth and twentieth centuries, Science and Technology triggered a total revolution. High-powered microscopes and chemical dyes enabled <strong>Louis Pasteur’s Germ Theory (1861)</strong> and <strong>Robert Koch’s microbe hunting</strong> (anthrax 1876, TB 1882, cholera 1883), smashing miasma and unlocking Joseph Lister’s carbolic antiseptics (1865), Bergmann’s steam autoclaves (1886), Paul Ehrlich’s Salvarsan 606 (1909), and Portland cement for Bazalgette’s London sewers. Since 1900, physics, biochemistry, and computing transformed care completely: Röntgen’s X-rays, Karl Landsteiner’s 1901 blood groups, Franklin, Crick, and Watson’s 1953 DNA double helix, the Human Genome Project (2003), Godfrey Hounsfield’s 1971 CT scanner, MRI, radiotherapy, cyclosporine for organ transplants, and robotic keyhole surgery.</p><p>Crucially, however, Science depended on <strong>Individuals</strong>, <strong>Government</strong>, and <strong>War</strong> to reach ordinary citizens. Dr John Snow’s 1854 cholera map went ignored until the 1858 Great Stink, 1867 Reform Act, and Disraeli’s compulsory <strong>1875 Public Health Act</strong> ended <em>laissez-faire</em>. Similarly, Alexander Fleming’s chance 1928 penicillin mould sat unused until Oxford teamwork (Florey and Chain) met Second World War urgency and $80 million in US government loans to mass-produce 2.3 million D-Day doses (1944). War also accelerated WWI blood banks and Gillies and McIndoe’s plastic surgery, while WWII unity carried Aneurin Bevan’s free <strong>NHS (1948)</strong>—delivering vaccines, scans, and anti-smoking campaigns nationwide.</p><p>In conclusion, <strong>Science and Technology</strong> has been the main factor since c1000 because without microscopes, Germ Theory, genetics, and scanners, governments fought disease in the dark—yet science triumphed only because Individuals, War, and Government delivered it to every citizen.</p>",
-          "scaffolding": {
-            "acronym": "Named Factor + Alternative AQA Factor(s) • 2+ Eras • Factor Interaction + Verdict • 25 mins",
-            "button_label": "Starters & Connectives",
-            "sentence_starters": [
-              "The named factor played a major role across British medical history, seen clearly when...",
-              "Crucially, however, this factor depended on [Science / Government / War / Individuals] to...",
-              "In conclusion, while [Factor A] acted as a vital catalyst, [Factor B] proved the main factor overall because..."
-            ],
-            "connectives_label": "Evaluative Connectives",
-            "connectives_bank": [
-              "Crucially, however",
-              "Interlocking with this",
-              "Across these eras",
-              "Without this foundation",
-              "In conclusion"
-            ],
-            "vocab_bank": [
-              "National Health Service",
-              "Aneurin Bevan",
-              "British Medical Association",
-              "Ageing population",
-              "Rising healthcare costs",
-              "Smoking ban",
-              "Sugar tax",
-              "Seven AQA factors"
-            ]
-          },
-          "model_tiers": {
-            "tier_4m": {
-              "title": "4/16 Basic Factor List",
-              "score": "4 / 16 + 1 SPaG",
-              "level": "Level 1 (Simple Assertions)",
-              "text": "<p>Science and technology was a major factor in British medicine because new inventions helped doctors understand and cure diseases. In the Renaissance, the printing press spread Vesalius’s anatomy and Harvey’s blood discoveries. In the nineteenth century, better microscopes allowed Louis Pasteur to prove Germ Theory in 1861 and Robert Koch to find deadly bacteria, while in the twentieth century DNA, CT scanners, and keyhole surgery saved countless lives.</p><p>However, science and technology could not improve health by itself. Brave individuals like Edward Jenner and John Snow had to challenge old ideas, wars like World War Two helped mass-produce penicillin, and governments passed the 1875 Public Health Act and created the NHS in 1948 to bring modern medicine to everybody.</p>",
-              "verdict": "Level 1 (4/16) — Mentions factors briefly without chronological depth, specific evidence, or factor interaction."
-            },
-            "tier_10m": {
-              "title": "10/16 Multi-Factor Analysis",
-              "score": "10 / 16 + 3 SPaG",
-              "level": "Level 3 (Developed Evaluation)",
-              "text": "<p>Science and Technology repeatedly drove Britain’s biggest medical advances from c1000 to the present day. Throughout the Middle Ages, lacking printing presses or microscopes, doctors clung to Hippocrates, Galen’s Four Humours, astrology, and miasma during the 1348 Black Death. Change began when Gutenberg’s printing press spread Vesalius’s 1543 dissections and William Harvey’s 1628 circulation proof outside Church control, reinforced by the Royal Society (1660) and stronger microscope lenses revealing capillaries (1661).</p><p>In the nineteenth and twentieth centuries, Science triggered total transformation: Victorian microscopes and chemical dyes enabled Louis Pasteur’s Germ Theory (1861) and Robert Koch’s anthrax, tuberculosis, and cholera microbe proofs (1876–83), unlocking Joseph Lister’s carbolic antiseptics (1865), steam autoclaves (1886), Paul Ehrlich’s Salvarsan 606 (1909), and Bazalgette’s Portland cement sewers. Since 1900, Röntgen’s X-rays, Karl Landsteiner’s blood groups (1901), the 1953 DNA double helix, the Human Genome Project, Godfrey Hounsfield’s 1971 CT scanner, MRI, radiotherapy, cyclosporine for organ transplants, and robotic keyhole surgery transformed diagnosis and survival completely.</p><p>Yet Science depended heavily on other factors: Jenner’s 1796 vaccine needed Parliament’s 1853 compulsory Act; John Snow’s 1854 cholera map waited for the 1858 Great Stink and 1875 Public Health Act; WWII urgency funded Florey and Chain’s penicillin (1944); and Bevan’s 1948 NHS delivered science free to everyone. Overall, Science created the breakthroughs that Government scaled nationwide.</p>",
-              "verdict": "Level 3 (10/16) — Evaluates multiple factors across eras with named evidence, needing sharper analysis of how factors enabled each other."
-            },
-            "tier_16m": {
-              "title": "16/16 + 4 SPaG Grade 9 ★",
-              "score": "16 / 16 + 4 SPaG",
-              "level": "Level 4 (AQA 16+4 Benchmark)",
-              "badge": "Printed Workbook WAGOLL",
-              "text": "<p><strong>Science and Technology</strong> has been the single most decisive factor driving medical breakthroughs in Britain since c1000—turning blind guesswork into proven cures—yet scientific discoveries only transformed national survival when partnered with <strong>Government</strong>, <strong>Role of the Individual</strong>, and <strong>War</strong>. Whenever technology stood still, medicine stagnated: medieval Britons lacking printing presses or microscopes clung to Galen’s Four Humours, astrology, and miasma during the 1348 Black Death. Change began once Gutenberg’s <strong>printing press</strong> spread Andreas Vesalius’s human dissections (1543) and William Harvey’s blood circulation proof (1628), reinforced by the Royal Society’s experimental method (1660) and stronger lenses revealing capillaries (1661).</p><p>In the nineteenth and twentieth centuries, Science and Technology triggered a total revolution. High-powered microscopes and chemical dyes enabled <strong>Louis Pasteur’s Germ Theory (1861)</strong> and <strong>Robert Koch’s microbe hunting</strong> (anthrax 1876, TB 1882, cholera 1883), smashing miasma and unlocking Joseph Lister’s carbolic antiseptics (1865), Bergmann’s steam autoclaves (1886), Paul Ehrlich’s Salvarsan 606 (1909), and Portland cement for Bazalgette’s London sewers. Since 1900, physics, biochemistry, and computing transformed care completely: Röntgen’s X-rays, Karl Landsteiner’s 1901 blood groups, Franklin, Crick, and Watson’s 1953 DNA double helix, the Human Genome Project (2003), Godfrey Hounsfield’s 1971 CT scanner, MRI, radiotherapy, cyclosporine for organ transplants, and robotic keyhole surgery.</p><p>Crucially, however, Science depended on <strong>Individuals</strong>, <strong>Government</strong>, and <strong>War</strong> to reach ordinary citizens. Dr John Snow’s 1854 cholera map went ignored until the 1858 Great Stink, 1867 Reform Act, and Disraeli’s compulsory <strong>1875 Public Health Act</strong> ended <em>laissez-faire</em>. Similarly, Alexander Fleming’s chance 1928 penicillin mould sat unused until Oxford teamwork (Florey and Chain) met Second World War urgency and $80 million in US government loans to mass-produce 2.3 million D-Day doses (1944). War also accelerated WWI blood banks and Gillies and McIndoe’s plastic surgery, while WWII unity carried Aneurin Bevan’s free <strong>NHS (1948)</strong>—delivering vaccines, scans, and anti-smoking campaigns nationwide.</p><p>In conclusion, <strong>Science and Technology</strong> has been the main factor since c1000 because without microscopes, Germ Theory, genetics, and scanners, governments fought disease in the dark—yet science triumphed only because Individuals, War, and Government delivered it to every citizen.</p>",
-              "verdict": "Level 4 (16/16 + 4 SPaG) — Complex, sustained evaluation across 2+ chronological eras demonstrating factor interaction and a decisive, precisely written verdict."
-            }
-          }
-        },
-        {
-          "id": "aqa_health_people_l16_q3",
-          "question": "Q3. Explain two ways in which the 1911 National Insurance Act and the 1948 National Health Service were different. [8 marks]",
-          "marks": 8,
-          "tariff": "8 marks",
-          "type": "aqa_compare_8",
-          "question_type": "AQA Paper 2A Q3: Cross-Era Comparison (8m)",
-          "paperCode": "AQA Paper 2A (8145/2A/A)",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Era Workbook • Part 4 (p. 15 Closed-Book Check)",
-          "prompt": "Write two developed comparison paragraphs contrasting the 1911 National Insurance Act and the 1948 NHS in wider political and social context.",
-          "model": "<p>One fundamental difference between the 1911 National Insurance Act and the 1948 NHS lay in <strong>who was eligible for free care</strong>. Shaped by Victorian <em>laissez-faire</em> resistance, Lloyd George’s 1911 Act (\"ninepence for fourpence\": 4d worker, 3d employer, 2d state) covered only insured wage-earners under £160 a year—mostly working men—leaving wives, children, and elderly relatives paying doctors’ bills. By contrast, propelled by WWII unity and the 1942 Beveridge Report, Aneurin Bevan’s <strong>1948 NHS</strong> guaranteed universal care free at the point of use for everyone.</p><p>A second clear difference lay in <strong>hospital and specialist provision</strong>. Whereas 1911 funded only local \"panel\" GP visits and ten shillings weekly sick pay for twenty-six weeks—excluding hospitals, dentists, and glasses—the 1948 NHS nationalised over 2,600 hospitals and funded GPs, surgery, maternity care, dentistry, and over five million free pairs of spectacles in year one.</p>",
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Simple Comparison",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Simple Comparison)",
-              "verdict": "Level 1 (2/8) — Spots one simple surface comparison without specific historical detail or wider context.",
-              "text": "<p>The 1911 National Insurance Act and the 1948 NHS were different because the 1911 Act only covered insured workers who paid weekly contributions, whereas the 1948 NHS was completely free at the point of use for every British citizen, including women, children, and hospital patients.</p>"
-            },
-            "tier_5m": {
-              "title": "5/8 Developed Comparison",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Two Developed Comparisons)",
-              "verdict": "Level 3 (5/8) — Develops two clear cross-period comparisons with named evidence, needing broader contextual framing.",
-              "text": "<p>Firstly, coverage differed sharply: David Lloyd George’s 1911 National Insurance Act (\"ninepence for fourpence\") covered only insured low-paid workers under £160 a year—mainly working men—leaving wives, children, and elderly relatives paying doctors’ fees, whereas Aneurin Bevan’s 1948 NHS provided free universal care for every citizen.</p><p>Secondly, medical services differed widely: the 1911 Act covered only panel GP visits and 26 weeks of sick pay without hospitals, dentists, or glasses, whereas the 1948 NHS nationalised over 2,600 hospitals and funded free surgery, dentistry, and spectacles.</p>"
-            },
-            "tier_8m": {
-              "title": "8/8 Grade 9 Exam ★",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (AQA 8/8 Benchmark)",
-              "badge": "Printed Workbook WAGOLL",
-              "verdict": "Level 4 (8/8) — Two complex cross-period comparisons anchored in exact named evidence and broader historical context.",
-              "text": "<p>One fundamental difference between the 1911 National Insurance Act and the 1948 NHS lay in <strong>who was eligible for free care</strong>. Shaped by Victorian <em>laissez-faire</em> resistance, Lloyd George’s 1911 Act (\"ninepence for fourpence\": 4d worker, 3d employer, 2d state) covered only insured wage-earners under £160 a year—mostly working men—leaving wives, children, and elderly relatives paying doctors’ bills. By contrast, propelled by WWII unity and the 1942 Beveridge Report, Aneurin Bevan’s <strong>1948 NHS</strong> guaranteed universal care free at the point of use for everyone.</p><p>A second clear difference lay in <strong>hospital and specialist provision</strong>. Whereas 1911 funded only local \"panel\" GP visits and ten shillings weekly sick pay for twenty-six weeks—excluding hospitals, dentists, and glasses—the 1948 NHS nationalised over 2,600 hospitals and funded GPs, surgery, maternity care, dentistry, and over five million free pairs of spectacles in year one.</p>"
-            }
-          },
-          "spag_marks": 0,
-          "examiner_tip": "AQA Paper 2A Q3 (8m): Compare BOTH periods side-by-side inside thematic paragraphs on two distinct aspects (causes, action, or impact), tying each to broader historical context (target 120–150 words).",
-          "scaffolding": {
-            "acronym": "2 Developed Direct Comparisons (Differences) • Both Eras • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2A (8145/2A/A) Exam Practice",
+        "tariff": "8 marks + 16 marks + 4 SPaG + 8 marks",
+        "paper_code": "8145/2A/A",
+        "questions": [
+          {
+            "id": "aqa_health_people_l16_q1",
+            "tariff": "8 marks",
+            "type": "aqa_utility_8",
+            "question_type": "AQA Paper 2A Q1: Source Utility (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/A)",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Era Workbook • Part 4 (p. 11)",
+            "provenance_pill": "AQA 8145/2A/A Style",
+            "question": "Q1. How useful is Source C to a historian studying modern public health challenges in Britain since 1948? Explain your answer using Source C and your contextual knowledge. [8 marks]",
+            "source_stimuli": [
               {
-                "letter": "1",
-                "name": "First Paired Comparison (AO1 + AO2)",
-                "prompt": "Compare both periods directly inside Paragraph 1 on one clear difference, using named evidence from both eras."
-              },
-              {
-                "letter": "2",
-                "name": "Second Paired Comparison & Context",
-                "prompt": "Develop a second distinct difference pairing both periods side-by-side and link to wider historical context (target 120–150 words)."
+                "label": "Source C",
+                "title": "1948 Cigarette Advertisement: \"More Doctors Smoke Camels Than Any Other Cigarette\"",
+                "provenance": "Commercial magazine advertisement published by R. J. Reynolds Tobacco Company, 1948.",
+                "type": "image",
+                "image": "/images/aqa_health_people/l16_s3_cigarette_ad_1948.jpg",
+                "caption": "1948 tobacco advertisement invoking doctors’ authority to promote smoking—just two years before Sir Richard Doll linked cigarettes to lung cancer (Public Domain).",
+                "quote": null
               }
             ],
-            "sentence_starters": [
-              "One clear difference between the two periods lay in..., shown in the earlier period by...",
-              "By contrast, in the later period evidence shows that...",
-              "A second major difference was..., reflecting wider changes in..."
-            ],
-            "connectives_label": "Comparison Connectives",
-            "connectives_bank": [
-              "By contrast",
-              "Whereas",
-              "Unlike the earlier system",
-              "In the wider context of"
-            ],
-            "vocab_bank": [
-              "National Health Service",
-              "Aneurin Bevan",
-              "British Medical Association",
-              "Ageing population",
-              "Rising healthcare costs",
-              "Smoking ban",
-              "Sugar tax",
-              "Seven AQA factors"
-            ]
+            "prompt": "Evaluate Content + Own Contextual Knowledge + Provenance (purpose/audience at the exact date of the source) + overall verdict.",
+            "examiner_tip": "AQA Paper 2A Q1 (8m) Top Band (~230–275w): Anchor strictly at the source’s exact date, explain satirical motive (never take cartoons like Gillray 1802 or Beveridge 1942 literally or merely describe them), and weave in own knowledge!",
+            "model": "<p>Source C is highly useful for exposing the cultural respectability and commercial power of smoking as the NHS began in 1948. The advert depicts a smiling man in a suit holding a lit cigarette beside ballet star Kathryn Lee’s quote, backed by a bottom banner claiming a survey of 113,597 doctors proved \"More Doctors Smoke Camels Than Any Other Cigarette.\" Contextual knowledge confirms over 80% of British men smoked in 1948; even after <strong>Sir Richard Doll</strong> linked smoking to lung cancer in 1950, tobacco lobbying and cigarette taxes delayed advert bans (2003) and indoor smoking bans until 2007.</p><p>Published in 1948 by R. J. Reynolds to boost sales, its medical claims are biased yet priceless proof of commercial resistance. At its 1948 date, it omits later challenges like obesity (2018 sugar tax), an ageing population, and COVID-19.</p>",
+            "scaffolding": {
+              "acronym": "Content + Own Knowledge + Provenance (at Date) + Verdict • 10 mins",
+              "button_label": "Starters & Connectives",
+              "sentence_starters": [
+                "This source is highly useful for studying... because its content reveals...",
+                "From my contextual knowledge of this period, this accurately reflects...",
+                "Evaluating its provenance at its exact date, the author’s purpose was..."
+              ],
+              "connectives_label": "Analytical Connectives",
+              "connectives_bank": [
+                "Specifically",
+                "From contextual knowledge",
+                "Regarding provenance",
+                "However, at its date",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "National Health Service",
+                "Aneurin Bevan",
+                "British Medical Association",
+                "Ageing population",
+                "Rising healthcare costs",
+                "Smoking ban",
+                "Sugar tax",
+                "Seven AQA factors"
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Description",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Basic Surface Detail)",
+                "text": "<p>Source C is useful because it is a 1948 Camel cigarette advert claiming a survey showed more doctors smoked Camels than any other brand, showing how ordinary people still trusted smoking before scientists proved cigarettes caused lung cancer.</p>",
+                "verdict": "Level 1 (2/8) — Describes basic details on the surface without linking provenance or detailed contextual knowledge."
+              },
+              "tier_5m": {
+                "title": "5/8 Developed Utility",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Developed Content & Context)",
+                "text": "<p>Source C is useful because this 1948 advert places a smiling man holding a cigarette next to the bold banner \"More Doctors Smoke Camels Than Any Other Cigarette,\" revealing how respectable smoking seemed when the NHS began. Contextual knowledge confirms over 80% of British men smoked in 1948, explaining why tobacco lobbying delayed indoor smoking bans until 2007 despite Sir Richard Doll’s 1950 cancer proof.</p><p>As a 1948 R. J. Reynolds advert designed to boost sales, it is biased medically yet proves industry resistance, though at 1948 it omits obesity and COVID-19.</p>",
+                "verdict": "Level 3 (5/8) — Evaluates content with accurate own knowledge and touches provenance, needing sharper date-anchored judgement."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (AQA 8/8 Benchmark)",
+                "badge": "Printed Workbook WAGOLL",
+                "text": "<p>Source C is highly useful for exposing the cultural respectability and commercial power of smoking as the NHS began in 1948. The advert depicts a smiling man in a suit holding a lit cigarette beside ballet star Kathryn Lee’s quote, backed by a bottom banner claiming a survey of 113,597 doctors proved \"More Doctors Smoke Camels Than Any Other Cigarette.\" Contextual knowledge confirms over 80% of British men smoked in 1948; even after <strong>Sir Richard Doll</strong> linked smoking to lung cancer in 1950, tobacco lobbying and cigarette taxes delayed advert bans (2003) and indoor smoking bans until 2007.</p><p>Published in 1948 by R. J. Reynolds to boost sales, its medical claims are biased yet priceless proof of commercial resistance. At its 1948 date, it omits later challenges like obesity (2018 sugar tax), an ageing population, and COVID-19.</p>",
+                "verdict": "Level 4 (8/8) — Complex, date-anchored evaluation combining specific source content, rich own knowledge, nuanced provenance, and a sustained verdict."
+              }
+            }
+          },
+          {
+            "id": "aqa_health_people_l16_q4",
+            "tariff": "16 marks + 4 SPaG",
+            "type": "aqa_factors_16_spag",
+            "question_type": "AQA Paper 2A Q4: Factor Evaluation Essay (16m + 4 SPaG)",
+            "marks": 16,
+            "spag_marks": 4,
+            "time_minutes": 25,
+            "paperCode": "AQA Paper 2A (8145/2A/A)",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Era Workbook • Part 4 (pp. 13–14 Dedicated Essay Spread)",
+            "provenance_pill": "★ High-Yield Forecast",
+            "question": "Q4. Has science and technology been the main factor in the development of medicine in Britain since c1000? Explain your answer with reference to science and technology and other factors. [16 marks + 4 SPaG]",
+            "prompt": "Evaluate the named factor + alternative AQA factor(s) in depth across 2+ chronological eras (c1000–Present), showing how factors interacted + sustained verdict (+4 SPaG).",
+            "examiner_tip": "AQA Paper 2A Q4 (16+4m) Top Band (~460–560w): Keep public health essays strictly on public health (penicillin/plastic surgery score 0 marks there!), skip zero-mark introductions, span 2+ eras, and link factors directly!",
+            "model": "<p><strong>Science and Technology</strong> has been the single most decisive factor driving medical breakthroughs in Britain since c1000—turning blind guesswork into proven cures—yet scientific discoveries only transformed national survival when partnered with <strong>Government</strong>, <strong>Role of the Individual</strong>, and <strong>War</strong>. Whenever technology stood still, medicine stagnated: medieval Britons lacking printing presses or microscopes clung to Galen’s Four Humours, astrology, and miasma during the 1348 Black Death. Change began once Gutenberg’s <strong>printing press</strong> spread Andreas Vesalius’s human dissections (1543) and William Harvey’s blood circulation proof (1628), reinforced by the Royal Society’s experimental method (1660) and stronger lenses revealing capillaries (1661).</p><p>In the nineteenth and twentieth centuries, Science and Technology triggered a total revolution. High-powered microscopes and chemical dyes enabled <strong>Louis Pasteur’s Germ Theory (1861)</strong> and <strong>Robert Koch’s microbe hunting</strong> (anthrax 1876, TB 1882, cholera 1883), smashing miasma and unlocking Joseph Lister’s carbolic antiseptics (1865), Bergmann’s steam autoclaves (1886), Paul Ehrlich’s Salvarsan 606 (1909), and Portland cement for Bazalgette’s London sewers. Since 1900, physics, biochemistry, and computing transformed care completely: Röntgen’s X-rays, Karl Landsteiner’s 1901 blood groups, Franklin, Crick, and Watson’s 1953 DNA double helix, the Human Genome Project (2003), Godfrey Hounsfield’s 1971 CT scanner, MRI, radiotherapy, cyclosporine for organ transplants, and robotic keyhole surgery.</p><p>Crucially, however, Science depended on <strong>Individuals</strong>, <strong>Government</strong>, and <strong>War</strong> to reach ordinary citizens. Dr John Snow’s 1854 cholera map went ignored until the 1858 Great Stink, 1867 Reform Act, and Disraeli’s compulsory <strong>1875 Public Health Act</strong> ended <em>laissez-faire</em>. Similarly, Alexander Fleming’s chance 1928 penicillin mould sat unused until Oxford teamwork (Florey and Chain) met Second World War urgency and $80 million in US government loans to mass-produce 2.3 million D-Day doses (1944). War also accelerated WWI blood banks and Gillies and McIndoe’s plastic surgery, while WWII unity carried Aneurin Bevan’s free <strong>NHS (1948)</strong>—delivering vaccines, scans, and anti-smoking campaigns nationwide.</p><p>In conclusion, <strong>Science and Technology</strong> has been the main factor since c1000 because without microscopes, Germ Theory, genetics, and scanners, governments fought disease in the dark—yet science triumphed only because Individuals, War, and Government delivered it to every citizen.</p>",
+            "scaffolding": {
+              "acronym": "Named Factor + Alternative AQA Factor(s) • 2+ Eras • Factor Interaction + Verdict • 25 mins",
+              "button_label": "Starters & Connectives",
+              "sentence_starters": [
+                "The named factor played a major role across British medical history, seen clearly when...",
+                "Crucially, however, this factor depended on [Science / Government / War / Individuals] to...",
+                "In conclusion, while [Factor A] acted as a vital catalyst, [Factor B] proved the main factor overall because..."
+              ],
+              "connectives_label": "Evaluative Connectives",
+              "connectives_bank": [
+                "Crucially, however",
+                "Interlocking with this",
+                "Across these eras",
+                "Without this foundation",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "National Health Service",
+                "Aneurin Bevan",
+                "British Medical Association",
+                "Ageing population",
+                "Rising healthcare costs",
+                "Smoking ban",
+                "Sugar tax",
+                "Seven AQA factors"
+              ]
+            },
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4/16 Basic Factor List",
+                "score": "4 / 16 + 1 SPaG",
+                "level": "Level 1 (Simple Assertions)",
+                "text": "<p>Science and technology was a major factor in British medicine because new inventions helped doctors understand and cure diseases. In the Renaissance, the printing press spread Vesalius’s anatomy and Harvey’s blood discoveries. In the nineteenth century, better microscopes allowed Louis Pasteur to prove Germ Theory in 1861 and Robert Koch to find deadly bacteria, while in the twentieth century DNA, CT scanners, and keyhole surgery saved countless lives.</p><p>However, science and technology could not improve health by itself. Brave individuals like Edward Jenner and John Snow had to challenge old ideas, wars like World War Two helped mass-produce penicillin, and governments passed the 1875 Public Health Act and created the NHS in 1948 to bring modern medicine to everybody.</p>",
+                "verdict": "Level 1 (4/16) — Mentions factors briefly without chronological depth, specific evidence, or factor interaction."
+              },
+              "tier_10m": {
+                "title": "10/16 Multi-Factor Analysis",
+                "score": "10 / 16 + 3 SPaG",
+                "level": "Level 3 (Developed Evaluation)",
+                "text": "<p>Science and Technology repeatedly drove Britain’s biggest medical advances from c1000 to the present day. Throughout the Middle Ages, lacking printing presses or microscopes, doctors clung to Hippocrates, Galen’s Four Humours, astrology, and miasma during the 1348 Black Death. Change began when Gutenberg’s printing press spread Vesalius’s 1543 dissections and William Harvey’s 1628 circulation proof outside Church control, reinforced by the Royal Society (1660) and stronger microscope lenses revealing capillaries (1661).</p><p>In the nineteenth and twentieth centuries, Science triggered total transformation: Victorian microscopes and chemical dyes enabled Louis Pasteur’s Germ Theory (1861) and Robert Koch’s anthrax, tuberculosis, and cholera microbe proofs (1876–83), unlocking Joseph Lister’s carbolic antiseptics (1865), steam autoclaves (1886), Paul Ehrlich’s Salvarsan 606 (1909), and Bazalgette’s Portland cement sewers. Since 1900, Röntgen’s X-rays, Karl Landsteiner’s blood groups (1901), the 1953 DNA double helix, the Human Genome Project, Godfrey Hounsfield’s 1971 CT scanner, MRI, radiotherapy, cyclosporine for organ transplants, and robotic keyhole surgery transformed diagnosis and survival completely.</p><p>Yet Science depended heavily on other factors: Jenner’s 1796 vaccine needed Parliament’s 1853 compulsory Act; John Snow’s 1854 cholera map waited for the 1858 Great Stink and 1875 Public Health Act; WWII urgency funded Florey and Chain’s penicillin (1944); and Bevan’s 1948 NHS delivered science free to everyone. Overall, Science created the breakthroughs that Government scaled nationwide.</p>",
+                "verdict": "Level 3 (10/16) — Evaluates multiple factors across eras with named evidence, needing sharper analysis of how factors enabled each other."
+              },
+              "tier_16m": {
+                "title": "16/16 + 4 SPaG Grade 9 ★",
+                "score": "16 / 16 + 4 SPaG",
+                "level": "Level 4 (AQA 16+4 Benchmark)",
+                "badge": "Printed Workbook WAGOLL",
+                "text": "<p><strong>Science and Technology</strong> has been the single most decisive factor driving medical breakthroughs in Britain since c1000—turning blind guesswork into proven cures—yet scientific discoveries only transformed national survival when partnered with <strong>Government</strong>, <strong>Role of the Individual</strong>, and <strong>War</strong>. Whenever technology stood still, medicine stagnated: medieval Britons lacking printing presses or microscopes clung to Galen’s Four Humours, astrology, and miasma during the 1348 Black Death. Change began once Gutenberg’s <strong>printing press</strong> spread Andreas Vesalius’s human dissections (1543) and William Harvey’s blood circulation proof (1628), reinforced by the Royal Society’s experimental method (1660) and stronger lenses revealing capillaries (1661).</p><p>In the nineteenth and twentieth centuries, Science and Technology triggered a total revolution. High-powered microscopes and chemical dyes enabled <strong>Louis Pasteur’s Germ Theory (1861)</strong> and <strong>Robert Koch’s microbe hunting</strong> (anthrax 1876, TB 1882, cholera 1883), smashing miasma and unlocking Joseph Lister’s carbolic antiseptics (1865), Bergmann’s steam autoclaves (1886), Paul Ehrlich’s Salvarsan 606 (1909), and Portland cement for Bazalgette’s London sewers. Since 1900, physics, biochemistry, and computing transformed care completely: Röntgen’s X-rays, Karl Landsteiner’s 1901 blood groups, Franklin, Crick, and Watson’s 1953 DNA double helix, the Human Genome Project (2003), Godfrey Hounsfield’s 1971 CT scanner, MRI, radiotherapy, cyclosporine for organ transplants, and robotic keyhole surgery.</p><p>Crucially, however, Science depended on <strong>Individuals</strong>, <strong>Government</strong>, and <strong>War</strong> to reach ordinary citizens. Dr John Snow’s 1854 cholera map went ignored until the 1858 Great Stink, 1867 Reform Act, and Disraeli’s compulsory <strong>1875 Public Health Act</strong> ended <em>laissez-faire</em>. Similarly, Alexander Fleming’s chance 1928 penicillin mould sat unused until Oxford teamwork (Florey and Chain) met Second World War urgency and $80 million in US government loans to mass-produce 2.3 million D-Day doses (1944). War also accelerated WWI blood banks and Gillies and McIndoe’s plastic surgery, while WWII unity carried Aneurin Bevan’s free <strong>NHS (1948)</strong>—delivering vaccines, scans, and anti-smoking campaigns nationwide.</p><p>In conclusion, <strong>Science and Technology</strong> has been the main factor since c1000 because without microscopes, Germ Theory, genetics, and scanners, governments fought disease in the dark—yet science triumphed only because Individuals, War, and Government delivered it to every citizen.</p>",
+                "verdict": "Level 4 (16/16 + 4 SPaG) — Complex, sustained evaluation across 2+ chronological eras demonstrating factor interaction and a decisive, precisely written verdict."
+              }
+            }
+          },
+          {
+            "id": "aqa_health_people_l16_q3",
+            "question": "Q3. Explain two ways in which the 1911 National Insurance Act and the 1948 National Health Service were different. [8 marks]",
+            "marks": 8,
+            "tariff": "8 marks",
+            "type": "aqa_compare_8",
+            "question_type": "AQA Paper 2A Q3: Cross-Era Comparison (8m)",
+            "paperCode": "AQA Paper 2A (8145/2A/A)",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Era Workbook • Part 4 (p. 15 Closed-Book Check)",
+            "prompt": "Write two developed comparison paragraphs contrasting the 1911 National Insurance Act and the 1948 NHS in wider political and social context.",
+            "model": "<p>One fundamental difference between the 1911 National Insurance Act and the 1948 NHS lay in <strong>who was eligible for free care</strong>. Shaped by Victorian <em>laissez-faire</em> resistance, Lloyd George’s 1911 Act (\"ninepence for fourpence\": 4d worker, 3d employer, 2d state) covered only insured wage-earners under £160 a year—mostly working men—leaving wives, children, and elderly relatives paying doctors’ bills. By contrast, propelled by WWII unity and the 1942 Beveridge Report, Aneurin Bevan’s <strong>1948 NHS</strong> guaranteed universal care free at the point of use for everyone.</p><p>A second clear difference lay in <strong>hospital and specialist provision</strong>. Whereas 1911 funded only local \"panel\" GP visits and ten shillings weekly sick pay for twenty-six weeks—excluding hospitals, dentists, and glasses—the 1948 NHS nationalised over 2,600 hospitals and funded GPs, surgery, maternity care, dentistry, and over five million free pairs of spectacles in year one.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Comparison",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Comparison)",
+                "verdict": "Level 1 (2/8) — Spots one simple surface comparison without specific historical detail or wider context.",
+                "text": "<p>The 1911 National Insurance Act and the 1948 NHS were different because the 1911 Act only covered insured workers who paid weekly contributions, whereas the 1948 NHS was completely free at the point of use for every British citizen, including women, children, and hospital patients.</p>"
+              },
+              "tier_5m": {
+                "title": "5/8 Developed Comparison",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Two Developed Comparisons)",
+                "verdict": "Level 3 (5/8) — Develops two clear cross-period comparisons with named evidence, needing broader contextual framing.",
+                "text": "<p>Firstly, coverage differed sharply: David Lloyd George’s 1911 National Insurance Act (\"ninepence for fourpence\") covered only insured low-paid workers under £160 a year—mainly working men—leaving wives, children, and elderly relatives paying doctors’ fees, whereas Aneurin Bevan’s 1948 NHS provided free universal care for every citizen.</p><p>Secondly, medical services differed widely: the 1911 Act covered only panel GP visits and 26 weeks of sick pay without hospitals, dentists, or glasses, whereas the 1948 NHS nationalised over 2,600 hospitals and funded free surgery, dentistry, and spectacles.</p>"
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (AQA 8/8 Benchmark)",
+                "badge": "Printed Workbook WAGOLL",
+                "verdict": "Level 4 (8/8) — Two complex cross-period comparisons anchored in exact named evidence and broader historical context.",
+                "text": "<p>One fundamental difference between the 1911 National Insurance Act and the 1948 NHS lay in <strong>who was eligible for free care</strong>. Shaped by Victorian <em>laissez-faire</em> resistance, Lloyd George’s 1911 Act (\"ninepence for fourpence\": 4d worker, 3d employer, 2d state) covered only insured wage-earners under £160 a year—mostly working men—leaving wives, children, and elderly relatives paying doctors’ bills. By contrast, propelled by WWII unity and the 1942 Beveridge Report, Aneurin Bevan’s <strong>1948 NHS</strong> guaranteed universal care free at the point of use for everyone.</p><p>A second clear difference lay in <strong>hospital and specialist provision</strong>. Whereas 1911 funded only local \"panel\" GP visits and ten shillings weekly sick pay for twenty-six weeks—excluding hospitals, dentists, and glasses—the 1948 NHS nationalised over 2,600 hospitals and funded GPs, surgery, maternity care, dentistry, and over five million free pairs of spectacles in year one.</p>"
+              }
+            },
+            "spag_marks": 0,
+            "examiner_tip": "AQA Paper 2A Q3 (8m): Compare BOTH periods side-by-side inside thematic paragraphs on two distinct aspects (causes, action, or impact), tying each to broader historical context (target 120–150 words).",
+            "scaffolding": {
+              "acronym": "2 Developed Direct Comparisons (Differences) • Both Eras • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "First Paired Comparison (AO1 + AO2)",
+                  "prompt": "Compare both periods directly inside Paragraph 1 on one clear difference, using named evidence from both eras."
+                },
+                {
+                  "letter": "2",
+                  "name": "Second Paired Comparison & Context",
+                  "prompt": "Develop a second distinct difference pairing both periods side-by-side and link to wider historical context (target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "One clear difference between the two periods lay in..., shown in the earlier period by...",
+                "By contrast, in the later period evidence shows that...",
+                "A second major difference was..., reflecting wider changes in..."
+              ],
+              "connectives_label": "Comparison Connectives",
+              "connectives_bank": [
+                "By contrast",
+                "Whereas",
+                "Unlike the earlier system",
+                "In the wider context of"
+              ],
+              "vocab_bank": [
+                "National Health Service",
+                "Aneurin Bevan",
+                "British Medical Association",
+                "Ageing population",
+                "Rising healthcare costs",
+                "Smoking ban",
+                "Sugar tax",
+                "Seven AQA factors"
+              ]
+            }
           }
-        }
-      ],
+        ]
+      },
       "teacher_notes": {
         "primer": "In KT 4.4, pupils explain the creation of the NHS (1948) under Aneurin Bevan and BMA opposition, evaluate its impact alongside rising healthcare costs, an ageing population, and modern public health campaigns, and weigh AQA’s 7 Factors across c1000–Present.",
         "curriculum_link": "4.4 The NHS and modern public health challenges: Creation of the National Health Service (1948) under Aneurin Bevan and opposition from the BMA; Impact of the NHS, rising healthcare costs, ageing population, and modern public health campaigns (smoking, obesity, epidemics); Weighing AQA’s 7 Factors (War, Superstition & Religion, Chance, Government, Communication, Science & Technology, Role of the Individual). (AQA Paper 2 Sec A 8145/2A/A: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",

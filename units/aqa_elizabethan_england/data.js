@@ -1237,139 +1237,144 @@ const unitData = {
           "explanation": "Their complementary skills sustained royal stability before generational change in the 1590s."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "aqa_elizabethan_england_l1_q1",
-          "tariff": "8 marks",
-          "type": "aqa_interpretation_8",
-          "question_type": "AQA Paper 2B Q1: Convincing Interpretation (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2B (8145/2B/C)",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Workbook • Lesson 1 (p. 3)",
-          "provenance_pill": "AQA 8145/2B/C Style • Zero Provenance",
-          "question": "Q1. How convincing is Interpretation A about Queen Elizabeth I’s control over her court and ministers? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
-          "source_stimuli": [
-            {
-              "label": "Interpretation A",
-              "title": "Adapted from a modern Tudor political survey (2019)",
-              "provenance": "Adapted from a modern Tudor political survey (2019)",
-              "type": "interpretation",
-              "quote": "Elizabeth I was little more than a figurehead managed behind the scenes by William Cecil and Sir Francis Walsingham. Because Tudor society believed a woman lacked political judgement, her male Privy Councillors dictated royal policy, while court progresses and patronage merely kept restless nobles entertained away from real power."
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2B (8145/2B/C) Exam Practice",
+        "tariff": "8 marks + 8 marks",
+        "paper_code": "8145/2B/C",
+        "questions": [
+          {
+            "id": "aqa_elizabethan_england_l1_q1",
+            "tariff": "8 marks",
+            "type": "aqa_interpretation_8",
+            "question_type": "AQA Paper 2B Q1: Convincing Interpretation (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2B (8145/2B/C)",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Lesson 1 (p. 3)",
+            "provenance_pill": "AQA 8145/2B/C Style • Zero Provenance",
+            "question": "Q1. How convincing is Interpretation A about Queen Elizabeth I’s control over her court and ministers? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+            "source_stimuli": [
+              {
+                "label": "Interpretation A",
+                "title": "Adapted from a modern Tudor political survey (2019)",
+                "provenance": "Adapted from a modern Tudor political survey (2019)",
+                "type": "interpretation",
+                "quote": "Elizabeth I was little more than a figurehead managed behind the scenes by William Cecil and Sir Francis Walsingham. Because Tudor society believed a woman lacked political judgement, her male Privy Councillors dictated royal policy, while court progresses and patronage merely kept restless nobles entertained away from real power."
+              }
+            ],
+            "prompt": "Test specific claims inside Interpretation A against precise Elizabethan contextual knowledge—explain what IS convincing AND what exaggerates or omits, ending in a crisp judgement.",
+            "examiner_tip": "STRICT AQA RULE: Never evaluate author bias, date, or provenance on Paper 2B Q1! Only test the historical accuracy of what Interpretation A says using your own knowledge.",
+            "model": "<p>Interpretation A is convincing in recognising how heavily Elizabeth relied on capable Privy Councillors. William Cecil (Lord Burghley) served forty years as Secretary of State and Lord High Treasurer, while Sir Francis Walsingham built a European spy network from 1573—and Tudor men genuinely assumed a female monarch needed male guidance.</p><p>However, calling Elizabeth a managed figurehead is largely unconvincing. Retaining the final word on war, religion, and marriage, she balanced cautious advisers like Burghley and Sir Christopher Hatton against militant Protestants like Robert Dudley and Walsingham so no faction controlled her, even rebuking Dudley furiously in 1586 for disobeying orders in the Netherlands. Equally, patronage and summer progresses were not empty entertainment: controlling royal posts and hosting costs bound nobles personally to her authority. Overall, Interpretation A understates Elizabeth’s firm command.</p>",
+            "model_tiers": {
+              "tier_2m": "Interpretation A says William Cecil and Sir Francis Walsingham really controlled Elizabeth because she was a woman. This is partly true because Cecil worked for forty years as Secretary of State and Treasurer. However, Elizabeth spoke six languages, stayed in charge, and rebuked Robert Dudley when he disobeyed her.",
+              "tier_5m": "<p>Interpretation A is partly convincing because senior ministers carried huge responsibility. William Cecil (Lord Burghley) worked forty years auditing royal accounts and steering Parliament, while Sir Francis Walsingham ran a European spy network from 1573, and Tudor men doubted female judgement.</p><p>However, it exaggerates by calling Elizabeth a figurehead. She deliberately balanced cautious Burghley against militant Protestants like Walsingham and Robert Dudley, keeping the final decision on war, religion, and marriage, and furiously rebuking Dudley in 1586 when he accepted Dutch command without permission.</p>",
+              "tier_8m": "<p>Interpretation A is convincing in recognising how heavily Elizabeth relied on capable Privy Councillors. William Cecil (Lord Burghley) served forty years as Secretary of State and Lord High Treasurer, while Sir Francis Walsingham built a European spy network from 1573—and Tudor men genuinely assumed a female monarch needed male guidance.</p><p>However, calling Elizabeth a managed figurehead is largely unconvincing. Retaining the final word on war, religion, and marriage, she balanced cautious advisers like Burghley and Sir Christopher Hatton against militant Protestants like Robert Dudley and Walsingham so no faction controlled her, even rebuking Dudley furiously in 1586 for disobeying orders in the Netherlands. Equally, patronage and summer progresses were not empty entertainment: controlling royal posts and hosting costs bound nobles personally to her authority. Overall, Interpretation A understates Elizabeth’s firm command.</p>"
+            },
+            "mark_scheme": "Level 1 (1–2m): Basic agreement/disagreement using thin knowledge. Level 2 (3–4m): Simple knowledge supporting or challenging one point. Level 3 (5–6m): Developed two-sided evaluation testing Interpretation A against specific facts. Level 4 (7–8m): Complex judgement explaining both strengths and limits across the full period.",
+            "scaffolding": {
+              "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "C1",
+                  "name": "Test Convincing Claims (AO4)",
+                  "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
+                },
+                {
+                  "letter": "C2",
+                  "name": "Test Limits & Verdict (AO4)",
+                  "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
+                "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
+                "Overall, Interpretation A is partially/largely convincing because..."
+              ],
+              "connectives_label": "Evaluation Connectives",
+              "connectives_bank": [
+                "Tested against own knowledge",
+                "This is supported by",
+                "However, it exaggerates",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Patronage",
+                "Royal progress",
+                "Privy Council",
+                "Courtier",
+                "William Cecil",
+                "Francis Walsingham",
+                "Robert Dudley",
+                "Christopher Hatton"
+              ]
             }
-          ],
-          "prompt": "Test specific claims inside Interpretation A against precise Elizabethan contextual knowledge—explain what IS convincing AND what exaggerates or omits, ending in a crisp judgement.",
-          "examiner_tip": "STRICT AQA RULE: Never evaluate author bias, date, or provenance on Paper 2B Q1! Only test the historical accuracy of what Interpretation A says using your own knowledge.",
-          "model": "<p>Interpretation A is convincing in recognising how heavily Elizabeth relied on capable Privy Councillors. William Cecil (Lord Burghley) served forty years as Secretary of State and Lord High Treasurer, while Sir Francis Walsingham built a European spy network from 1573—and Tudor men genuinely assumed a female monarch needed male guidance.</p><p>However, calling Elizabeth a managed figurehead is largely unconvincing. Retaining the final word on war, religion, and marriage, she balanced cautious advisers like Burghley and Sir Christopher Hatton against militant Protestants like Robert Dudley and Walsingham so no faction controlled her, even rebuking Dudley furiously in 1586 for disobeying orders in the Netherlands. Equally, patronage and summer progresses were not empty entertainment: controlling royal posts and hosting costs bound nobles personally to her authority. Overall, Interpretation A understates Elizabeth’s firm command.</p>",
-          "model_tiers": {
-            "tier_2m": "Interpretation A says William Cecil and Sir Francis Walsingham really controlled Elizabeth because she was a woman. This is partly true because Cecil worked for forty years as Secretary of State and Treasurer. However, Elizabeth spoke six languages, stayed in charge, and rebuked Robert Dudley when he disobeyed her.",
-            "tier_5m": "<p>Interpretation A is partly convincing because senior ministers carried huge responsibility. William Cecil (Lord Burghley) worked forty years auditing royal accounts and steering Parliament, while Sir Francis Walsingham ran a European spy network from 1573, and Tudor men doubted female judgement.</p><p>However, it exaggerates by calling Elizabeth a figurehead. She deliberately balanced cautious Burghley against militant Protestants like Walsingham and Robert Dudley, keeping the final decision on war, religion, and marriage, and furiously rebuking Dudley in 1586 when he accepted Dutch command without permission.</p>",
-            "tier_8m": "<p>Interpretation A is convincing in recognising how heavily Elizabeth relied on capable Privy Councillors. William Cecil (Lord Burghley) served forty years as Secretary of State and Lord High Treasurer, while Sir Francis Walsingham built a European spy network from 1573—and Tudor men genuinely assumed a female monarch needed male guidance.</p><p>However, calling Elizabeth a managed figurehead is largely unconvincing. Retaining the final word on war, religion, and marriage, she balanced cautious advisers like Burghley and Sir Christopher Hatton against militant Protestants like Robert Dudley and Walsingham so no faction controlled her, even rebuking Dudley furiously in 1586 for disobeying orders in the Netherlands. Equally, patronage and summer progresses were not empty entertainment: controlling royal posts and hosting costs bound nobles personally to her authority. Overall, Interpretation A understates Elizabeth’s firm command.</p>"
           },
-          "mark_scheme": "Level 1 (1–2m): Basic agreement/disagreement using thin knowledge. Level 2 (3–4m): Simple knowledge supporting or challenging one point. Level 3 (5–6m): Developed two-sided evaluation testing Interpretation A against specific facts. Level 4 (7–8m): Complex judgement explaining both strengths and limits across the full period.",
-          "scaffolding": {
-            "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "C1",
-                "name": "Test Convincing Claims (AO4)",
-                "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
-              },
-              {
-                "letter": "C2",
-                "name": "Test Limits & Verdict (AO4)",
-                "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
-              }
-            ],
-            "sentence_starters": [
-              "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
-              "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
-              "Overall, Interpretation A is partially/largely convincing because..."
-            ],
-            "connectives_label": "Evaluation Connectives",
-            "connectives_bank": [
-              "Tested against own knowledge",
-              "This is supported by",
-              "However, it exaggerates",
-              "Overall"
-            ],
-            "vocab_bank": [
-              "Patronage",
-              "Royal progress",
-              "Privy Council",
-              "Courtier",
-              "William Cecil",
-              "Francis Walsingham",
-              "Robert Dudley",
-              "Christopher Hatton"
-            ]
+          {
+            "id": "aqa_elizabethan_england_l1_q2",
+            "tariff": "8 marks",
+            "type": "aqa_importance_8",
+            "question_type": "AQA Paper 2B Q2: Explaining Importance (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2B (8145/2B/C)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "provenance_pill": "★ High-Yield Forecast",
+            "question": "Q2. Explain what was important about patronage and royal progresses in Elizabethan England. [8 marks]",
+            "prompt": "Write two focused PEEL paragraphs explaining two distinct reasons WHY the event, person, or policy mattered to Elizabeth’s rule—showing immediate effects AND wider political/social consequences.",
+            "examiner_tip": "Avoid storytelling what happened: open every paragraph with \"First, [X] was important because...\" and trace real consequences on stability, economy, or power.",
+            "model": "<p>Royal patronage was crucial because Tudor England lacked a standing army or paid national civil service, forcing Elizabeth to govern through ambitious nobles. Controlling coveted Privy Council seats, bishoprics, land leases, and knighthoods gave wealthy families a direct stake in loyalty. By sharing patronage across rival circles around William Cecil, Christopher Hatton, and Robert Dudley, Elizabeth stopped any single faction dominating Whitehall or threatening her authority.</p><p>Equally important, summer royal progresses extended this royal control across the provinces. Travelling with up to a thousand courtiers through southern and Midland shires—staying at mansions like Kenilworth Castle—spared Elizabeth summer plague in London while draining noble hosts’ fortunes on lavish banquets. At the same time, riding visibly through cheering towns let a female monarch command personal awe and loyalty far beyond the capital.</p>",
+            "model_tiers": {
+              "tier_2m": "Patronage and royal progresses were important because Elizabeth gave valuable jobs, land grants, and knighthoods to nobles she trusted, which kept ambitious families happy. She also travelled round the countryside on summer progresses to visit big noble mansions like Kenilworth Castle so wealthy hosts paid for feeding her huge court.",
+              "tier_5m": "<p>Royal patronage was important because Elizabethan England had no standing army, so giving out offices, titles, and land grants made ambitious courtiers compete peacefully for Elizabeth’s favour rather than rebel. Distributing rewards between rivals like Burghley and Robert Dudley also prevented one faction from taking over.</p><p>Summer royal progresses were also important because travelling through southern and Midland counties let Elizabeth escape London plague while making rich hosts pay to entertain her court. Riding visibly through towns in open carriages also built personal loyalty among ordinary English subjects.</p>",
+              "tier_8m": "<p>Royal patronage was crucial because Tudor England lacked a standing army or paid national civil service, forcing Elizabeth to govern through ambitious nobles. Controlling coveted Privy Council seats, bishoprics, land leases, and knighthoods gave wealthy families a direct stake in loyalty. By sharing patronage across rival circles around William Cecil, Christopher Hatton, and Robert Dudley, Elizabeth stopped any single faction dominating Whitehall or threatening her authority.</p><p>Equally important, summer royal progresses extended this royal control across the provinces. Travelling with up to a thousand courtiers through southern and Midland shires—staying at mansions like Kenilworth Castle—spared Elizabeth summer plague in London while draining noble hosts’ fortunes on lavish banquets. At the same time, riding visibly through cheering towns let a female monarch command personal awe and loyalty far beyond the capital.</p>"
+            },
+            "mark_scheme": "Level 1 (1–2m): Simple narrative description. Level 2 (3–4m): Explains one basic reason for importance. Level 3 (5–6m): Explains two clear reasons with named Elizabethan details. Level 4 (7–8m): Analyses immediate and broader political/social significance clearly.",
+            "scaffolding": {
+              "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "First Consequence (AO1 + AO2)",
+                  "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
+                },
+                {
+                  "letter": "2",
+                  "name": "Second Consequence & Wider Context",
+                  "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, this was important because it immediately changed...",
+                "Second, it had wider consequences across the reign because...",
+                "Taken together, its overall importance lay in how it..."
+              ],
+              "connectives_label": "Consequence Connectives",
+              "connectives_bank": [
+                "This mattered because",
+                "As a direct result",
+                "More widely",
+                "Consequently"
+              ],
+              "vocab_bank": [
+                "Patronage",
+                "Royal progress",
+                "Privy Council",
+                "Courtier",
+                "William Cecil",
+                "Francis Walsingham",
+                "Robert Dudley",
+                "Christopher Hatton"
+              ]
+            }
           }
-        },
-        {
-          "id": "aqa_elizabethan_england_l1_q2",
-          "tariff": "8 marks",
-          "type": "aqa_importance_8",
-          "question_type": "AQA Paper 2B Q2: Explaining Importance (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2B (8145/2B/C)",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "provenance_pill": "★ High-Yield Forecast",
-          "question": "Q2. Explain what was important about patronage and royal progresses in Elizabethan England. [8 marks]",
-          "prompt": "Write two focused PEEL paragraphs explaining two distinct reasons WHY the event, person, or policy mattered to Elizabeth’s rule—showing immediate effects AND wider political/social consequences.",
-          "examiner_tip": "Avoid storytelling what happened: open every paragraph with \"First, [X] was important because...\" and trace real consequences on stability, economy, or power.",
-          "model": "<p>Royal patronage was crucial because Tudor England lacked a standing army or paid national civil service, forcing Elizabeth to govern through ambitious nobles. Controlling coveted Privy Council seats, bishoprics, land leases, and knighthoods gave wealthy families a direct stake in loyalty. By sharing patronage across rival circles around William Cecil, Christopher Hatton, and Robert Dudley, Elizabeth stopped any single faction dominating Whitehall or threatening her authority.</p><p>Equally important, summer royal progresses extended this royal control across the provinces. Travelling with up to a thousand courtiers through southern and Midland shires—staying at mansions like Kenilworth Castle—spared Elizabeth summer plague in London while draining noble hosts’ fortunes on lavish banquets. At the same time, riding visibly through cheering towns let a female monarch command personal awe and loyalty far beyond the capital.</p>",
-          "model_tiers": {
-            "tier_2m": "Patronage and royal progresses were important because Elizabeth gave valuable jobs, land grants, and knighthoods to nobles she trusted, which kept ambitious families happy. She also travelled round the countryside on summer progresses to visit big noble mansions like Kenilworth Castle so wealthy hosts paid for feeding her huge court.",
-            "tier_5m": "<p>Royal patronage was important because Elizabethan England had no standing army, so giving out offices, titles, and land grants made ambitious courtiers compete peacefully for Elizabeth’s favour rather than rebel. Distributing rewards between rivals like Burghley and Robert Dudley also prevented one faction from taking over.</p><p>Summer royal progresses were also important because travelling through southern and Midland counties let Elizabeth escape London plague while making rich hosts pay to entertain her court. Riding visibly through towns in open carriages also built personal loyalty among ordinary English subjects.</p>",
-            "tier_8m": "<p>Royal patronage was crucial because Tudor England lacked a standing army or paid national civil service, forcing Elizabeth to govern through ambitious nobles. Controlling coveted Privy Council seats, bishoprics, land leases, and knighthoods gave wealthy families a direct stake in loyalty. By sharing patronage across rival circles around William Cecil, Christopher Hatton, and Robert Dudley, Elizabeth stopped any single faction dominating Whitehall or threatening her authority.</p><p>Equally important, summer royal progresses extended this royal control across the provinces. Travelling with up to a thousand courtiers through southern and Midland shires—staying at mansions like Kenilworth Castle—spared Elizabeth summer plague in London while draining noble hosts’ fortunes on lavish banquets. At the same time, riding visibly through cheering towns let a female monarch command personal awe and loyalty far beyond the capital.</p>"
-          },
-          "mark_scheme": "Level 1 (1–2m): Simple narrative description. Level 2 (3–4m): Explains one basic reason for importance. Level 3 (5–6m): Explains two clear reasons with named Elizabethan details. Level 4 (7–8m): Analyses immediate and broader political/social significance clearly.",
-          "scaffolding": {
-            "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "1",
-                "name": "First Consequence (AO1 + AO2)",
-                "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
-              },
-              {
-                "letter": "2",
-                "name": "Second Consequence & Wider Context",
-                "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
-              }
-            ],
-            "sentence_starters": [
-              "First, this was important because it immediately changed...",
-              "Second, it had wider consequences across the reign because...",
-              "Taken together, its overall importance lay in how it..."
-            ],
-            "connectives_label": "Consequence Connectives",
-            "connectives_bank": [
-              "This mattered because",
-              "As a direct result",
-              "More widely",
-              "Consequently"
-            ],
-            "vocab_bank": [
-              "Patronage",
-              "Royal progress",
-              "Privy Council",
-              "Courtier",
-              "William Cecil",
-              "Francis Walsingham",
-              "Robert Dudley",
-              "Christopher Hatton"
-            ]
-          }
-        }
-      ],
+        ]
+      },
       "teacher_notes": {
         "primer": "Explain how Elizabeth I’s background, character, court life, patronage, royal progresses, and key ministers strengthened royal authority. Spec Anchor (KT 1.1): 1.1 Elizabeth I and her court: Elizabeth I’s background and character; court life including patronage and royal progresses; key ministers including William Cecil (Lord Burghley), Sir Francis Walsingham, Robert Dudley (Earl of Leicester), and Sir Christopher Hatton.",
         "objectives": [
@@ -2523,130 +2528,135 @@ const unitData = {
           "explanation": "Serving as a JP confirmed a gentleman’s standing at the top of local society."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "aqa_elizabethan_england_l2_q2",
-          "tariff": "8 marks",
-          "type": "aqa_importance_8",
-          "question_type": "AQA Paper 2B Q2: Explaining Importance (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2B (8145/2B/C)",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Workbook • Lesson 2 (p. 5)",
-          "provenance_pill": "★ High-Yield Forecast",
-          "question": "Q2. Explain what was important about the Privy Council and Justices of the Peace (JPs) in governing Elizabethan England. [8 marks]",
-          "prompt": "Write two focused PEEL paragraphs explaining two distinct reasons WHY the event, person, or policy mattered to Elizabeth’s rule—showing immediate effects AND wider political/social consequences.",
-          "examiner_tip": "Avoid storytelling what happened: open every paragraph with \"First, [X] was important because...\" and trace real consequences on stability, economy, or power.",
-          "model": "<p>The Privy Council was vital as the central engine of Elizabethan government. By trimming Mary I’s sprawling body to twelve to nineteen capable nobles and administrators meeting almost daily at Whitehall, Elizabeth ensured swift decisions on diplomacy, national security, and parliamentary subsidy bills. While ministers like Burghley, Hatton, and Walsingham debated fiercely and steered the Commons, Elizabeth kept supreme control by consulting or overruling councillors whenever her royal prerogative was touched.</p><p>However, London decrees meant little without Justices of the Peace (JPs). Lacking a salaried police force, Elizabeth relied on unpaid county gentlemen meeting four times yearly at Quarter Sessions courts. JPs judged thefts, regulated wages and grain prices during hardship, fined Catholic recusants, and supervised parish poor relief under noble Lords Lieutenant, binding regional elites loyally to the Crown.</p>",
-          "model_tiers": {
-            "tier_2m": "The Privy Council was important because twelve to nineteen ministers met almost every day at Whitehall to discuss foreign policy, security, and laws for the whole country. Justices of the Peace were also important because they worked in counties for free, judging thieves, fixing wages, and checking poor relief.",
-            "tier_5m": "<p>The Privy Council was important because Elizabeth cut its size to between twelve and nineteen trusted nobles and lawyers meeting almost daily at Whitehall. Councillors like Burghley and Walsingham managed diplomacy, defence, and parliamentary taxes while still letting Elizabeth protect her royal prerogative.</p><p>Justices of the Peace (JPs) were equally important locally because England had no paid national police force. Unpaid county gentlemen met four times yearly at Quarter Sessions to punish crimes, enforce recusancy fines, fix bread prices, and supervise poor relief, keeping county order loyal to London.</p>",
-            "tier_8m": "<p>The Privy Council was vital as the central engine of Elizabethan government. By trimming Mary I’s sprawling body to twelve to nineteen capable nobles and administrators meeting almost daily at Whitehall, Elizabeth ensured swift decisions on diplomacy, national security, and parliamentary subsidy bills. While ministers like Burghley, Hatton, and Walsingham debated fiercely and steered the Commons, Elizabeth kept supreme control by consulting or overruling councillors whenever her royal prerogative was touched.</p><p>However, London decrees meant little without Justices of the Peace (JPs). Lacking a salaried police force, Elizabeth relied on unpaid county gentlemen meeting four times yearly at Quarter Sessions courts. JPs judged thefts, regulated wages and grain prices during hardship, fined Catholic recusants, and supervised parish poor relief under noble Lords Lieutenant, binding regional elites loyally to the Crown.</p>"
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2B (8145/2B/C) Exam Practice",
+        "tariff": "8 marks + 8 marks",
+        "paper_code": "8145/2B/C",
+        "questions": [
+          {
+            "id": "aqa_elizabethan_england_l2_q2",
+            "tariff": "8 marks",
+            "type": "aqa_importance_8",
+            "question_type": "AQA Paper 2B Q2: Explaining Importance (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2B (8145/2B/C)",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Lesson 2 (p. 5)",
+            "provenance_pill": "★ High-Yield Forecast",
+            "question": "Q2. Explain what was important about the Privy Council and Justices of the Peace (JPs) in governing Elizabethan England. [8 marks]",
+            "prompt": "Write two focused PEEL paragraphs explaining two distinct reasons WHY the event, person, or policy mattered to Elizabeth’s rule—showing immediate effects AND wider political/social consequences.",
+            "examiner_tip": "Avoid storytelling what happened: open every paragraph with \"First, [X] was important because...\" and trace real consequences on stability, economy, or power.",
+            "model": "<p>The Privy Council was vital as the central engine of Elizabethan government. By trimming Mary I’s sprawling body to twelve to nineteen capable nobles and administrators meeting almost daily at Whitehall, Elizabeth ensured swift decisions on diplomacy, national security, and parliamentary subsidy bills. While ministers like Burghley, Hatton, and Walsingham debated fiercely and steered the Commons, Elizabeth kept supreme control by consulting or overruling councillors whenever her royal prerogative was touched.</p><p>However, London decrees meant little without Justices of the Peace (JPs). Lacking a salaried police force, Elizabeth relied on unpaid county gentlemen meeting four times yearly at Quarter Sessions courts. JPs judged thefts, regulated wages and grain prices during hardship, fined Catholic recusants, and supervised parish poor relief under noble Lords Lieutenant, binding regional elites loyally to the Crown.</p>",
+            "model_tiers": {
+              "tier_2m": "The Privy Council was important because twelve to nineteen ministers met almost every day at Whitehall to discuss foreign policy, security, and laws for the whole country. Justices of the Peace were also important because they worked in counties for free, judging thieves, fixing wages, and checking poor relief.",
+              "tier_5m": "<p>The Privy Council was important because Elizabeth cut its size to between twelve and nineteen trusted nobles and lawyers meeting almost daily at Whitehall. Councillors like Burghley and Walsingham managed diplomacy, defence, and parliamentary taxes while still letting Elizabeth protect her royal prerogative.</p><p>Justices of the Peace (JPs) were equally important locally because England had no paid national police force. Unpaid county gentlemen met four times yearly at Quarter Sessions to punish crimes, enforce recusancy fines, fix bread prices, and supervise poor relief, keeping county order loyal to London.</p>",
+              "tier_8m": "<p>The Privy Council was vital as the central engine of Elizabethan government. By trimming Mary I’s sprawling body to twelve to nineteen capable nobles and administrators meeting almost daily at Whitehall, Elizabeth ensured swift decisions on diplomacy, national security, and parliamentary subsidy bills. While ministers like Burghley, Hatton, and Walsingham debated fiercely and steered the Commons, Elizabeth kept supreme control by consulting or overruling councillors whenever her royal prerogative was touched.</p><p>However, London decrees meant little without Justices of the Peace (JPs). Lacking a salaried police force, Elizabeth relied on unpaid county gentlemen meeting four times yearly at Quarter Sessions courts. JPs judged thefts, regulated wages and grain prices during hardship, fined Catholic recusants, and supervised parish poor relief under noble Lords Lieutenant, binding regional elites loyally to the Crown.</p>"
+            },
+            "mark_scheme": "Level 1 (1–2m): Simple narrative description. Level 2 (3–4m): Explains one basic reason for importance. Level 3 (5–6m): Explains two clear reasons with named Elizabethan details. Level 4 (7–8m): Analyses immediate and broader political/social significance clearly.",
+            "scaffolding": {
+              "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "First Consequence (AO1 + AO2)",
+                  "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
+                },
+                {
+                  "letter": "2",
+                  "name": "Second Consequence & Wider Context",
+                  "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, this was important because it immediately changed...",
+                "Second, it had wider consequences across the reign because...",
+                "Taken together, its overall importance lay in how it..."
+              ],
+              "connectives_label": "Consequence Connectives",
+              "connectives_bank": [
+                "This mattered because",
+                "As a direct result",
+                "More widely",
+                "Consequently"
+              ],
+              "vocab_bank": [
+                "Royal prerogative",
+                "Subsidies",
+                "Freedom of speech",
+                "Monopolies",
+                "Peter Wentworth",
+                "Lord Lieutenant",
+                "Justice of the Peace",
+                "Quarter Sessions"
+              ]
+            }
           },
-          "mark_scheme": "Level 1 (1–2m): Simple narrative description. Level 2 (3–4m): Explains one basic reason for importance. Level 3 (5–6m): Explains two clear reasons with named Elizabethan details. Level 4 (7–8m): Analyses immediate and broader political/social significance clearly.",
-          "scaffolding": {
-            "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "1",
-                "name": "First Consequence (AO1 + AO2)",
-                "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
-              },
-              {
-                "letter": "2",
-                "name": "Second Consequence & Wider Context",
-                "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
-              }
-            ],
-            "sentence_starters": [
-              "First, this was important because it immediately changed...",
-              "Second, it had wider consequences across the reign because...",
-              "Taken together, its overall importance lay in how it..."
-            ],
-            "connectives_label": "Consequence Connectives",
-            "connectives_bank": [
-              "This mattered because",
-              "As a direct result",
-              "More widely",
-              "Consequently"
-            ],
-            "vocab_bank": [
-              "Royal prerogative",
-              "Subsidies",
-              "Freedom of speech",
-              "Monopolies",
-              "Peter Wentworth",
-              "Lord Lieutenant",
-              "Justice of the Peace",
-              "Quarter Sessions"
-            ]
+          {
+            "id": "aqa_elizabethan_england_l2_q3",
+            "tariff": "8 marks",
+            "type": "aqa_account_8",
+            "question_type": "AQA Paper 2B Q3: Narrative Account (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2B (8145/2B/C)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "provenance_pill": "Cause → Turning Point → Consequence",
+            "question": "Q3. Write an account of the ways in which relations between Elizabeth I and Parliament became strained over freedom of speech and monopolies. [8 marks]",
+            "prompt": "Trace chronological cause-and-effect links cleanly across two or three stages—using connectives like \"This triggered...\", \"Escalating tensions led to...\", and \"Consequently...\".",
+            "examiner_tip": "Q3 is NOT a story list of events: examiners reward causal analysis explaining how each stage drove the next shift or crisis.",
+            "model": "<p>Relations between Elizabeth I and Parliament strained whenever MPs challenged her royal prerogative over religion and succession or rebelled against wartime economic policies. In the 1560s and 1570s, Puritan MPs defied Elizabeth’s ban on debating marriage, the Prayer Book, and an heir. Consequently, when MP Peter Wentworth championed parliamentary freedom of speech in 1576—and later presented a 1593 succession petition—cautious MPs and royal anger combined to imprison him in the Tower until death.</p><p>By the late 1590s, grinding war in Ireland shifted tension toward royal monopolies. Unable to pay courtiers in cash, Elizabeth awarded exclusive licences over salt, starch, and glass, pushing up prices. Complaints in 1597 escalated into fierce Commons protests in November 1601 threatening war subsidies. Realising confrontation risked losing taxes, Elizabeth cancelled the worst monopolies and restored loyalty with her Golden Speech.</p>",
+            "model_tiers": {
+              "tier_2m": "Relations got strained because Elizabeth said MPs could not discuss her marriage, religion, or who would rule next. Puritan MP Peter Wentworth demanded freedom of speech in 1576 and 1593, so he was put in the Tower. Later in 1601 MPs complained about salt monopolies until she cancelled them.",
+              "tier_5m": "<p>Early strain developed over freedom of speech when Puritan MPs pushed beyond local matters to debate Elizabeth’s marriage, Prayer Book reform, and the succession in 1566 and 1571. When Peter Wentworth protested royal interference in 1576 and returned with a succession petition in 1593, Elizabeth defended her royal prerogative and jailed him in the Tower.</p><p>By the 1590s, war expenses shifted tension toward monopolies on everyday goods like salt and starch. Angry complaints in 1597 escalated into uproar in November 1601, forcing Elizabeth to cancel abusive patents and deliver her Golden Speech to save war taxes.</p>",
+              "tier_8m": "<p>Relations between Elizabeth I and Parliament strained whenever MPs challenged her royal prerogative over religion and succession or rebelled against wartime economic policies. In the 1560s and 1570s, Puritan MPs defied Elizabeth’s ban on debating marriage, the Prayer Book, and an heir. Consequently, when MP Peter Wentworth championed parliamentary freedom of speech in 1576—and later presented a 1593 succession petition—cautious MPs and royal anger combined to imprison him in the Tower until death.</p><p>By the late 1590s, grinding war in Ireland shifted tension toward royal monopolies. Unable to pay courtiers in cash, Elizabeth awarded exclusive licences over salt, starch, and glass, pushing up prices. Complaints in 1597 escalated into fierce Commons protests in November 1601 threatening war subsidies. Realising confrontation risked losing taxes, Elizabeth cancelled the worst monopolies and restored loyalty with her Golden Speech.</p>"
+            },
+            "mark_scheme": "Level 1 (1–2m): Basic chronological outline. Level 2 (3–4m): Pure chronological narrative capped at max 4/8 without causal links. Level 3 (5–6m): Developed analytical narrative showing cause and consequence. Level 4 (7–8m): Complex causal account tracing turning points and cumulative change.",
+            "scaffolding": {
+              "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Opening Cause / Stage 1 (AO1 + AO2)",
+                  "prompt": "Explain how the crisis or development began using precise names, dates, and events."
+                },
+                {
+                  "letter": "2",
+                  "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
+                  "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "This development began when... which created immediate pressure because...",
+                "As a direct consequence, this escalated into... forcing...",
+                "Ultimately, these connected stages reshaped the wider situation because..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "As a direct consequence",
+                "This triggered",
+                "Which in turn forced",
+                "Escalating into"
+              ],
+              "vocab_bank": [
+                "Royal prerogative",
+                "Subsidies",
+                "Freedom of speech",
+                "Monopolies",
+                "Peter Wentworth",
+                "Lord Lieutenant",
+                "Justice of the Peace",
+                "Quarter Sessions"
+              ]
+            }
           }
-        },
-        {
-          "id": "aqa_elizabethan_england_l2_q3",
-          "tariff": "8 marks",
-          "type": "aqa_account_8",
-          "question_type": "AQA Paper 2B Q3: Narrative Account (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2B (8145/2B/C)",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "provenance_pill": "Cause → Turning Point → Consequence",
-          "question": "Q3. Write an account of the ways in which relations between Elizabeth I and Parliament became strained over freedom of speech and monopolies. [8 marks]",
-          "prompt": "Trace chronological cause-and-effect links cleanly across two or three stages—using connectives like \"This triggered...\", \"Escalating tensions led to...\", and \"Consequently...\".",
-          "examiner_tip": "Q3 is NOT a story list of events: examiners reward causal analysis explaining how each stage drove the next shift or crisis.",
-          "model": "<p>Relations between Elizabeth I and Parliament strained whenever MPs challenged her royal prerogative over religion and succession or rebelled against wartime economic policies. In the 1560s and 1570s, Puritan MPs defied Elizabeth’s ban on debating marriage, the Prayer Book, and an heir. Consequently, when MP Peter Wentworth championed parliamentary freedom of speech in 1576—and later presented a 1593 succession petition—cautious MPs and royal anger combined to imprison him in the Tower until death.</p><p>By the late 1590s, grinding war in Ireland shifted tension toward royal monopolies. Unable to pay courtiers in cash, Elizabeth awarded exclusive licences over salt, starch, and glass, pushing up prices. Complaints in 1597 escalated into fierce Commons protests in November 1601 threatening war subsidies. Realising confrontation risked losing taxes, Elizabeth cancelled the worst monopolies and restored loyalty with her Golden Speech.</p>",
-          "model_tiers": {
-            "tier_2m": "Relations got strained because Elizabeth said MPs could not discuss her marriage, religion, or who would rule next. Puritan MP Peter Wentworth demanded freedom of speech in 1576 and 1593, so he was put in the Tower. Later in 1601 MPs complained about salt monopolies until she cancelled them.",
-            "tier_5m": "<p>Early strain developed over freedom of speech when Puritan MPs pushed beyond local matters to debate Elizabeth’s marriage, Prayer Book reform, and the succession in 1566 and 1571. When Peter Wentworth protested royal interference in 1576 and returned with a succession petition in 1593, Elizabeth defended her royal prerogative and jailed him in the Tower.</p><p>By the 1590s, war expenses shifted tension toward monopolies on everyday goods like salt and starch. Angry complaints in 1597 escalated into uproar in November 1601, forcing Elizabeth to cancel abusive patents and deliver her Golden Speech to save war taxes.</p>",
-            "tier_8m": "<p>Relations between Elizabeth I and Parliament strained whenever MPs challenged her royal prerogative over religion and succession or rebelled against wartime economic policies. In the 1560s and 1570s, Puritan MPs defied Elizabeth’s ban on debating marriage, the Prayer Book, and an heir. Consequently, when MP Peter Wentworth championed parliamentary freedom of speech in 1576—and later presented a 1593 succession petition—cautious MPs and royal anger combined to imprison him in the Tower until death.</p><p>By the late 1590s, grinding war in Ireland shifted tension toward royal monopolies. Unable to pay courtiers in cash, Elizabeth awarded exclusive licences over salt, starch, and glass, pushing up prices. Complaints in 1597 escalated into fierce Commons protests in November 1601 threatening war subsidies. Realising confrontation risked losing taxes, Elizabeth cancelled the worst monopolies and restored loyalty with her Golden Speech.</p>"
-          },
-          "mark_scheme": "Level 1 (1–2m): Basic chronological outline. Level 2 (3–4m): Pure chronological narrative capped at max 4/8 without causal links. Level 3 (5–6m): Developed analytical narrative showing cause and consequence. Level 4 (7–8m): Complex causal account tracing turning points and cumulative change.",
-          "scaffolding": {
-            "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "1",
-                "name": "Opening Cause / Stage 1 (AO1 + AO2)",
-                "prompt": "Explain how the crisis or development began using precise names, dates, and events."
-              },
-              {
-                "letter": "2",
-                "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
-                "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
-              }
-            ],
-            "sentence_starters": [
-              "This development began when... which created immediate pressure because...",
-              "As a direct consequence, this escalated into... forcing...",
-              "Ultimately, these connected stages reshaped the wider situation because..."
-            ],
-            "connectives_label": "Causal Connectives",
-            "connectives_bank": [
-              "As a direct consequence",
-              "This triggered",
-              "Which in turn forced",
-              "Escalating into"
-            ],
-            "vocab_bank": [
-              "Royal prerogative",
-              "Subsidies",
-              "Freedom of speech",
-              "Monopolies",
-              "Peter Wentworth",
-              "Lord Lieutenant",
-              "Justice of the Peace",
-              "Quarter Sessions"
-            ]
-          }
-        }
-      ],
+        ]
+      },
       "teacher_notes": {
         "primer": "Analyse relations between Elizabeth I, her Privy Council, and Parliament over taxation, monopolies, and freedom of speech, and explain how Lords Lieutenant and JPs ran local government. Spec Anchor (KT 1.2): 1.2 The Privy Council, Parliament, and local government: relations between Elizabeth I, the Privy Council, and Parliament (monopolies, taxation, freedom of speech); role of Lords Lieutenant and Justices of the Peace (JPs) in local government.",
         "objectives": [
@@ -3774,139 +3784,144 @@ const unitData = {
           "explanation": "Reigning from 1558 to 1603, Elizabeth proved a female monarch could rule with lasting strength."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "aqa_elizabethan_england_l3_q1",
-          "tariff": "8 marks",
-          "type": "aqa_interpretation_8",
-          "question_type": "AQA Paper 2B Q1: Convincing Interpretation (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2B (8145/2B/C)",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "provenance_pill": "AQA 8145/2B/C Style • Zero Provenance",
-          "question": "Q1. How convincing is Interpretation A about Elizabeth I’s handling of marriage and royal authority? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
-          "source_stimuli": [
-            {
-              "label": "Interpretation A",
-              "title": "Adapted from a twentieth-century constitutional essay (1974)",
-              "provenance": "Adapted from a twentieth-century constitutional essay (1974)",
-              "type": "interpretation",
-              "quote": "Elizabeth’s refusal to marry was a selfish gamble driven purely by childhood trauma. By rejecting sensible proposals from Philip II and the Duke of Anjou, she left England dangerously exposed without an heir, forcing MPs and Privy Councillors into constant panic while wasting court money on empty portrait flattery."
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2B (8145/2B/C) Exam Practice",
+        "tariff": "8 marks + 8 marks",
+        "paper_code": "8145/2B/C",
+        "questions": [
+          {
+            "id": "aqa_elizabethan_england_l3_q1",
+            "tariff": "8 marks",
+            "type": "aqa_interpretation_8",
+            "question_type": "AQA Paper 2B Q1: Convincing Interpretation (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2B (8145/2B/C)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "provenance_pill": "AQA 8145/2B/C Style • Zero Provenance",
+            "question": "Q1. How convincing is Interpretation A about Elizabeth I’s handling of marriage and royal authority? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+            "source_stimuli": [
+              {
+                "label": "Interpretation A",
+                "title": "Adapted from a twentieth-century constitutional essay (1974)",
+                "provenance": "Adapted from a twentieth-century constitutional essay (1974)",
+                "type": "interpretation",
+                "quote": "Elizabeth’s refusal to marry was a selfish gamble driven purely by childhood trauma. By rejecting sensible proposals from Philip II and the Duke of Anjou, she left England dangerously exposed without an heir, forcing MPs and Privy Councillors into constant panic while wasting court money on empty portrait flattery."
+              }
+            ],
+            "prompt": "Test specific claims inside Interpretation A against precise Elizabethan contextual knowledge—explain what IS convincing AND what exaggerates or omits, ending in a crisp judgement.",
+            "examiner_tip": "STRICT AQA RULE: Never evaluate author bias, date, or provenance on Paper 2B Q1! Only test the historical accuracy of what Interpretation A says using your own knowledge.",
+            "model": "<p>Interpretation A is convincing about the severe anxiety caused by Elizabeth’s unresolved succession. When twenty-nine-year-old Elizabeth nearly died of smallpox in October 1562, England had no agreed Protestant heir, giving Parliament genuine fear of Catholic Mary, Queen of Scots seizing the throne—an anxiety MPs raised again as late as 1593.</p><p>However, calling her refusal a \"selfish gamble\" and portraits \"empty flattery\" is unconvincing. Tudor law subordinated wives to husbands, so marrying Philip II in 1559 risked Spanish control, elevating Robert Dudley after Amy Robsart’s 1560 death threatened noble revolt, and courting France’s Catholic Duke of Anjou (1578–81) sparked bitter tracts from John Stubbs. Dangling suitors kept France and Spain divided, while censored Hilliard and Gheeraerts \"Virgin Queen\" portraits and Accession Day tilts cleverly turned female singleness into respected royal authority.</p>",
+            "model_tiers": {
+              "tier_2m": "Interpretation A says Elizabeth refused to marry because of childhood trauma and left England without an heir. This is partly true because smallpox nearly killed her in 1562 with no successor named. However, marrying Philip II or Anjou was risky, and Virgin Queen portraits kept subjects loyal.",
+              "tier_5m": "<p>Interpretation A is convincing in noting that Elizabeth’s unmarried state created real succession danger. When smallpox nearly killed her in October 1562, England lacked a Protestant heir, leaving Catholic Mary, Queen of Scots as a threat and worrying MPs like Peter Wentworth until 1593.</p><p>However, calling her refusal a selfish gamble is unconvincing. Marrying Philip II risked Spanish control, marrying Robert Dudley after Amy Robsart’s 1560 death risked rebellion, and courting the Duke of Anjou sparked Puritan outrage, while her Virgin Queen propaganda built strong national unity.</p>",
+              "tier_8m": "<p>Interpretation A is convincing about the severe anxiety caused by Elizabeth’s unresolved succession. When twenty-nine-year-old Elizabeth nearly died of smallpox in October 1562, England had no agreed Protestant heir, giving Parliament genuine fear of Catholic Mary, Queen of Scots seizing the throne—an anxiety MPs raised again as late as 1593.</p><p>However, calling her refusal a \"selfish gamble\" and portraits \"empty flattery\" is unconvincing. Tudor law subordinated wives to husbands, so marrying Philip II in 1559 risked Spanish control, elevating Robert Dudley after Amy Robsart’s 1560 death threatened noble revolt, and courting France’s Catholic Duke of Anjou (1578–81) sparked bitter tracts from John Stubbs. Dangling suitors kept France and Spain divided, while censored Hilliard and Gheeraerts \"Virgin Queen\" portraits and Accession Day tilts cleverly turned female singleness into respected royal authority.</p>"
+            },
+            "mark_scheme": "Level 1 (1–2m): Basic agreement/disagreement using thin knowledge. Level 2 (3–4m): Simple knowledge supporting or challenging one point. Level 3 (5–6m): Developed two-sided evaluation testing Interpretation A against specific facts. Level 4 (7–8m): Complex judgement explaining both strengths and limits across the full period.",
+            "scaffolding": {
+              "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "C1",
+                  "name": "Test Convincing Claims (AO4)",
+                  "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
+                },
+                {
+                  "letter": "C2",
+                  "name": "Test Limits & Verdict (AO4)",
+                  "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
+                "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
+                "Overall, Interpretation A is partially/largely convincing because..."
+              ],
+              "connectives_label": "Evaluation Connectives",
+              "connectives_bank": [
+                "Tested against own knowledge",
+                "This is supported by",
+                "However, it exaggerates",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Female ruler",
+                "Succession crisis",
+                "Suitors",
+                "Duke of Anjou",
+                "Virgin Queen",
+                "Royal propaganda",
+                "Accession Day",
+                "John Stubbs"
+              ]
             }
-          ],
-          "prompt": "Test specific claims inside Interpretation A against precise Elizabethan contextual knowledge—explain what IS convincing AND what exaggerates or omits, ending in a crisp judgement.",
-          "examiner_tip": "STRICT AQA RULE: Never evaluate author bias, date, or provenance on Paper 2B Q1! Only test the historical accuracy of what Interpretation A says using your own knowledge.",
-          "model": "<p>Interpretation A is convincing about the severe anxiety caused by Elizabeth’s unresolved succession. When twenty-nine-year-old Elizabeth nearly died of smallpox in October 1562, England had no agreed Protestant heir, giving Parliament genuine fear of Catholic Mary, Queen of Scots seizing the throne—an anxiety MPs raised again as late as 1593.</p><p>However, calling her refusal a \"selfish gamble\" and portraits \"empty flattery\" is unconvincing. Tudor law subordinated wives to husbands, so marrying Philip II in 1559 risked Spanish control, elevating Robert Dudley after Amy Robsart’s 1560 death threatened noble revolt, and courting France’s Catholic Duke of Anjou (1578–81) sparked bitter tracts from John Stubbs. Dangling suitors kept France and Spain divided, while censored Hilliard and Gheeraerts \"Virgin Queen\" portraits and Accession Day tilts cleverly turned female singleness into respected royal authority.</p>",
-          "model_tiers": {
-            "tier_2m": "Interpretation A says Elizabeth refused to marry because of childhood trauma and left England without an heir. This is partly true because smallpox nearly killed her in 1562 with no successor named. However, marrying Philip II or Anjou was risky, and Virgin Queen portraits kept subjects loyal.",
-            "tier_5m": "<p>Interpretation A is convincing in noting that Elizabeth’s unmarried state created real succession danger. When smallpox nearly killed her in October 1562, England lacked a Protestant heir, leaving Catholic Mary, Queen of Scots as a threat and worrying MPs like Peter Wentworth until 1593.</p><p>However, calling her refusal a selfish gamble is unconvincing. Marrying Philip II risked Spanish control, marrying Robert Dudley after Amy Robsart’s 1560 death risked rebellion, and courting the Duke of Anjou sparked Puritan outrage, while her Virgin Queen propaganda built strong national unity.</p>",
-            "tier_8m": "<p>Interpretation A is convincing about the severe anxiety caused by Elizabeth’s unresolved succession. When twenty-nine-year-old Elizabeth nearly died of smallpox in October 1562, England had no agreed Protestant heir, giving Parliament genuine fear of Catholic Mary, Queen of Scots seizing the throne—an anxiety MPs raised again as late as 1593.</p><p>However, calling her refusal a \"selfish gamble\" and portraits \"empty flattery\" is unconvincing. Tudor law subordinated wives to husbands, so marrying Philip II in 1559 risked Spanish control, elevating Robert Dudley after Amy Robsart’s 1560 death threatened noble revolt, and courting France’s Catholic Duke of Anjou (1578–81) sparked bitter tracts from John Stubbs. Dangling suitors kept France and Spain divided, while censored Hilliard and Gheeraerts \"Virgin Queen\" portraits and Accession Day tilts cleverly turned female singleness into respected royal authority.</p>"
           },
-          "mark_scheme": "Level 1 (1–2m): Basic agreement/disagreement using thin knowledge. Level 2 (3–4m): Simple knowledge supporting or challenging one point. Level 3 (5–6m): Developed two-sided evaluation testing Interpretation A against specific facts. Level 4 (7–8m): Complex judgement explaining both strengths and limits across the full period.",
-          "scaffolding": {
-            "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "C1",
-                "name": "Test Convincing Claims (AO4)",
-                "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
-              },
-              {
-                "letter": "C2",
-                "name": "Test Limits & Verdict (AO4)",
-                "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
-              }
-            ],
-            "sentence_starters": [
-              "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
-              "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
-              "Overall, Interpretation A is partially/largely convincing because..."
-            ],
-            "connectives_label": "Evaluation Connectives",
-            "connectives_bank": [
-              "Tested against own knowledge",
-              "This is supported by",
-              "However, it exaggerates",
-              "Overall"
-            ],
-            "vocab_bank": [
-              "Female ruler",
-              "Succession crisis",
-              "Suitors",
-              "Duke of Anjou",
-              "Virgin Queen",
-              "Royal propaganda",
-              "Accession Day",
-              "John Stubbs"
-            ]
+          {
+            "id": "aqa_elizabethan_england_l3_q3",
+            "tariff": "8 marks",
+            "type": "aqa_account_8",
+            "question_type": "AQA Paper 2B Q3: Narrative Account (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2B (8145/2B/C)",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Lesson 3 (p. 7)",
+            "provenance_pill": "Cause → Turning Point → Consequence",
+            "question": "Q3. Write an account of the ways in which Queen Elizabeth I dealt with the problem of marriage and the succession during her reign. [8 marks]",
+            "prompt": "Trace chronological cause-and-effect links cleanly across two or three stages—using connectives like \"This triggered...\", \"Escalating tensions led to...\", and \"Consequently...\".",
+            "examiner_tip": "Q3 is NOT a story list of events: examiners reward causal analysis explaining how each stage drove the next shift or crisis.",
+            "model": "<p>Elizabeth I managed marriage and succession pressure through calculated delay, foreign courtship, and strict control over Parliament and propaganda. In 1559 she gently stalled Philip II of Spain—securing breathing room for her Religious Settlement without surrendering English sovereignty—and kept favourite Robert Dudley unmarried after Amy Robsart’s 1560 death made elevating him politically explosive. When near-fatal smallpox in October 1562 prompted MPs to demand an heir, Elizabeth asserted her royal prerogative and silenced Commons debate.</p><p>Later Spanish strength in the Netherlands pushed her into strategic courtship with the French Catholic Duke of Anjou (1578–81), keeping France hostile to Spain. Yet fierce Protestant protests led by John Stubbs forced her to end talks in 1581. Thereafter, Elizabeth converted permanent singleness into strength—using Hilliard portraits and 17 November Accession Day tilts as the \"Virgin Queen\" until James VI succeeded peacefully in 1603.</p>",
+            "model_tiers": {
+              "tier_2m": "Elizabeth had major suitors including King Philip II of Spain, Robert Dudley, and the French Duke of Anjou, but she never married any of them. When she caught smallpox in 1562 and Parliament worried about an heir, she ordered MPs to stop talking and made Virgin Queen portraits.",
+              "tier_5m": "<p>Early in her reign, Elizabeth stalled suitors carefully to safeguard English independence. She politely delayed Catholic King Philip II in 1559 while passing her Religious Settlement, and refused Robert Dudley after Amy Robsart’s 1560 death risked noble rebellion. Following her 1562 smallpox scare, Elizabeth barred Parliament from debating the succession.</p><p>Later, growing Spanish threats led her into a final 1578–81 courtship with France’s Duke of Anjou to win French friendship. Facing Protestant anger from John Stubbs, she paid Anjou off and adopted the Virgin Queen image through censored portraits and Accession Day festivals until 1603.</p>",
+              "tier_8m": "<p>Elizabeth I managed marriage and succession pressure through calculated delay, foreign courtship, and strict control over Parliament and propaganda. In 1559 she gently stalled Philip II of Spain—securing breathing room for her Religious Settlement without surrendering English sovereignty—and kept favourite Robert Dudley unmarried after Amy Robsart’s 1560 death made elevating him politically explosive. When near-fatal smallpox in October 1562 prompted MPs to demand an heir, Elizabeth asserted her royal prerogative and silenced Commons debate.</p><p>Later Spanish strength in the Netherlands pushed her into strategic courtship with the French Catholic Duke of Anjou (1578–81), keeping France hostile to Spain. Yet fierce Protestant protests led by John Stubbs forced her to end talks in 1581. Thereafter, Elizabeth converted permanent singleness into strength—using Hilliard portraits and 17 November Accession Day tilts as the \"Virgin Queen\" until James VI succeeded peacefully in 1603.</p>"
+            },
+            "mark_scheme": "Level 1 (1–2m): Basic chronological outline. Level 2 (3–4m): Pure chronological narrative capped at max 4/8 without causal links. Level 3 (5–6m): Developed analytical narrative showing cause and consequence. Level 4 (7–8m): Complex causal account tracing turning points and cumulative change.",
+            "scaffolding": {
+              "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Opening Cause / Stage 1 (AO1 + AO2)",
+                  "prompt": "Explain how the crisis or development began using precise names, dates, and events."
+                },
+                {
+                  "letter": "2",
+                  "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
+                  "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "This development began when... which created immediate pressure because...",
+                "As a direct consequence, this escalated into... forcing...",
+                "Ultimately, these connected stages reshaped the wider situation because..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "As a direct consequence",
+                "This triggered",
+                "Which in turn forced",
+                "Escalating into"
+              ],
+              "vocab_bank": [
+                "Female ruler",
+                "Succession crisis",
+                "Suitors",
+                "Duke of Anjou",
+                "Virgin Queen",
+                "Royal propaganda",
+                "Accession Day",
+                "John Stubbs"
+              ]
+            }
           }
-        },
-        {
-          "id": "aqa_elizabethan_england_l3_q3",
-          "tariff": "8 marks",
-          "type": "aqa_account_8",
-          "question_type": "AQA Paper 2B Q3: Narrative Account (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2B (8145/2B/C)",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Workbook • Lesson 3 (p. 7)",
-          "provenance_pill": "Cause → Turning Point → Consequence",
-          "question": "Q3. Write an account of the ways in which Queen Elizabeth I dealt with the problem of marriage and the succession during her reign. [8 marks]",
-          "prompt": "Trace chronological cause-and-effect links cleanly across two or three stages—using connectives like \"This triggered...\", \"Escalating tensions led to...\", and \"Consequently...\".",
-          "examiner_tip": "Q3 is NOT a story list of events: examiners reward causal analysis explaining how each stage drove the next shift or crisis.",
-          "model": "<p>Elizabeth I managed marriage and succession pressure through calculated delay, foreign courtship, and strict control over Parliament and propaganda. In 1559 she gently stalled Philip II of Spain—securing breathing room for her Religious Settlement without surrendering English sovereignty—and kept favourite Robert Dudley unmarried after Amy Robsart’s 1560 death made elevating him politically explosive. When near-fatal smallpox in October 1562 prompted MPs to demand an heir, Elizabeth asserted her royal prerogative and silenced Commons debate.</p><p>Later Spanish strength in the Netherlands pushed her into strategic courtship with the French Catholic Duke of Anjou (1578–81), keeping France hostile to Spain. Yet fierce Protestant protests led by John Stubbs forced her to end talks in 1581. Thereafter, Elizabeth converted permanent singleness into strength—using Hilliard portraits and 17 November Accession Day tilts as the \"Virgin Queen\" until James VI succeeded peacefully in 1603.</p>",
-          "model_tiers": {
-            "tier_2m": "Elizabeth had major suitors including King Philip II of Spain, Robert Dudley, and the French Duke of Anjou, but she never married any of them. When she caught smallpox in 1562 and Parliament worried about an heir, she ordered MPs to stop talking and made Virgin Queen portraits.",
-            "tier_5m": "<p>Early in her reign, Elizabeth stalled suitors carefully to safeguard English independence. She politely delayed Catholic King Philip II in 1559 while passing her Religious Settlement, and refused Robert Dudley after Amy Robsart’s 1560 death risked noble rebellion. Following her 1562 smallpox scare, Elizabeth barred Parliament from debating the succession.</p><p>Later, growing Spanish threats led her into a final 1578–81 courtship with France’s Duke of Anjou to win French friendship. Facing Protestant anger from John Stubbs, she paid Anjou off and adopted the Virgin Queen image through censored portraits and Accession Day festivals until 1603.</p>",
-            "tier_8m": "<p>Elizabeth I managed marriage and succession pressure through calculated delay, foreign courtship, and strict control over Parliament and propaganda. In 1559 she gently stalled Philip II of Spain—securing breathing room for her Religious Settlement without surrendering English sovereignty—and kept favourite Robert Dudley unmarried after Amy Robsart’s 1560 death made elevating him politically explosive. When near-fatal smallpox in October 1562 prompted MPs to demand an heir, Elizabeth asserted her royal prerogative and silenced Commons debate.</p><p>Later Spanish strength in the Netherlands pushed her into strategic courtship with the French Catholic Duke of Anjou (1578–81), keeping France hostile to Spain. Yet fierce Protestant protests led by John Stubbs forced her to end talks in 1581. Thereafter, Elizabeth converted permanent singleness into strength—using Hilliard portraits and 17 November Accession Day tilts as the \"Virgin Queen\" until James VI succeeded peacefully in 1603.</p>"
-          },
-          "mark_scheme": "Level 1 (1–2m): Basic chronological outline. Level 2 (3–4m): Pure chronological narrative capped at max 4/8 without causal links. Level 3 (5–6m): Developed analytical narrative showing cause and consequence. Level 4 (7–8m): Complex causal account tracing turning points and cumulative change.",
-          "scaffolding": {
-            "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "1",
-                "name": "Opening Cause / Stage 1 (AO1 + AO2)",
-                "prompt": "Explain how the crisis or development began using precise names, dates, and events."
-              },
-              {
-                "letter": "2",
-                "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
-                "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
-              }
-            ],
-            "sentence_starters": [
-              "This development began when... which created immediate pressure because...",
-              "As a direct consequence, this escalated into... forcing...",
-              "Ultimately, these connected stages reshaped the wider situation because..."
-            ],
-            "connectives_label": "Causal Connectives",
-            "connectives_bank": [
-              "As a direct consequence",
-              "This triggered",
-              "Which in turn forced",
-              "Escalating into"
-            ],
-            "vocab_bank": [
-              "Female ruler",
-              "Succession crisis",
-              "Suitors",
-              "Duke of Anjou",
-              "Virgin Queen",
-              "Royal propaganda",
-              "Accession Day",
-              "John Stubbs"
-            ]
-          }
-        }
-      ],
+        ]
+      },
       "teacher_notes": {
         "primer": "Evaluate the difficulties of a female ruler, assess why Elizabeth rejected marriage suitors (Philip II, Robert Dudley, Duke of Anjou), and explain how royal propaganda projected the Virgin Queen. Spec Anchor (KT 1.3): 1.3 The difficulties of a female ruler: relations with Parliament, the problem of marriage and the succession (suitors including Philip II, Robert Dudley, and Duke of Anjou); the Virgin Queen image and royal propaganda.",
         "objectives": [
@@ -5053,139 +5068,144 @@ const unitData = {
           "explanation": "Despite grumbling at 1590s hardship, royal loyalty held firm against treason."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "aqa_elizabethan_england_l4_q1",
-          "tariff": "8 marks",
-          "type": "aqa_interpretation_8",
-          "question_type": "AQA Paper 2B Q1: Convincing Interpretation (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2B (8145/2B/C)",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Workbook • Lesson 4 (p. 9)",
-          "provenance_pill": "AQA 8145/2B/C Style • Zero Provenance",
-          "question": "Q1. How convincing is Interpretation A about the strength of Elizabeth I’s authority at the end of her reign? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
-          "source_stimuli": [
-            {
-              "label": "Interpretation A",
-              "title": "Adapted from a political commentary on late Tudor rule (2015)",
-              "provenance": "Adapted from a political commentary on late Tudor rule (2015)",
-              "type": "interpretation",
-              "quote": "By the late 1590s Elizabeth I had lost real control over her court and country. Bitter rivalry between Robert Cecil and the Earl of Essex paralysed the Privy Council, rising prices turned subjects against the Queen, and only Essex’s own stupidity prevented his 1601 rebellion from toppling an exhausted, unpopular monarch."
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2B (8145/2B/C) Exam Practice",
+        "tariff": "8 marks + 8 marks",
+        "paper_code": "8145/2B/C",
+        "questions": [
+          {
+            "id": "aqa_elizabethan_england_l4_q1",
+            "tariff": "8 marks",
+            "type": "aqa_interpretation_8",
+            "question_type": "AQA Paper 2B Q1: Convincing Interpretation (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2B (8145/2B/C)",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Lesson 4 (p. 9)",
+            "provenance_pill": "AQA 8145/2B/C Style • Zero Provenance",
+            "question": "Q1. How convincing is Interpretation A about the strength of Elizabeth I’s authority at the end of her reign? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+            "source_stimuli": [
+              {
+                "label": "Interpretation A",
+                "title": "Adapted from a political commentary on late Tudor rule (2015)",
+                "provenance": "Adapted from a political commentary on late Tudor rule (2015)",
+                "type": "interpretation",
+                "quote": "By the late 1590s Elizabeth I had lost real control over her court and country. Bitter rivalry between Robert Cecil and the Earl of Essex paralysed the Privy Council, rising prices turned subjects against the Queen, and only Essex’s own stupidity prevented his 1601 rebellion from toppling an exhausted, unpopular monarch."
+              }
+            ],
+            "prompt": "Test specific claims inside Interpretation A against precise Elizabethan contextual knowledge—explain what IS convincing AND what exaggerates or omits, ending in a crisp judgement.",
+            "examiner_tip": "STRICT AQA RULE: Never evaluate author bias, date, or provenance on Paper 2B Q1! Only test the historical accuracy of what Interpretation A says using your own knowledge.",
+            "model": "<p>Interpretation A is convincing in identifying real late-Elizabethan pressures. Following the deaths of veterans like Walsingham (1590) and Burghley (1598), bitter faction erupted between Robert Cecil and the fiery Earl of Essex. Simultaneously, four failed harvests (1594–97), war taxation, and inflated monopolies sparked fierce Commons anger in 1597 and 1601.</p><p>However, claiming Elizabeth \"lost real control\" or survived purely by Essex’s blunders is unconvincing. After Essex defied orders in Ireland in 1599, Elizabeth calmly stripped his posts and cancelled his sweet wines monopoly in 1600. When Essex marched two hundred armed men into London on 8 February 1601—having staged <em>Richard II</em>—zero citizens joined, and Cecil’s forces arrested him within hours. Combined with her 30 November 1601 Golden Speech cancelling hated patents, Elizabeth kept firm authority until her peaceful 1603 succession.</p>",
+            "model_tiers": {
+              "tier_2m": "Interpretation A says Elizabeth lost control in the 1590s because Robert Cecil and Essex argued and prices rose. This is partly true because four bad harvests caused hunger. However, zero Londoners supported Essex’s 1601 rebellion and MPs cheered her Golden Speech later that year.",
+              "tier_5m": "<p>Interpretation A is convincing about severe late-reign pressures. After old councillors like Burghley (1598) died, Robert Cecil and the Earl of Essex split the court, while four bad harvests (1594–97), Irish war costs, and unpopular monopolies stirred anger in the 1597 and 1601 Parliaments.</p><p>However, claiming Elizabeth lost real control is unconvincing. She broke Essex decisively by withholding his sweet wines monopoly in 1600, crushed his February 1601 rebellion when zero Londoners joined him, and regained Parliament’s loyalty through her November 1601 Golden Speech before a peaceful 1603 succession.</p>",
+              "tier_8m": "<p>Interpretation A is convincing in identifying real late-Elizabethan pressures. Following the deaths of veterans like Walsingham (1590) and Burghley (1598), bitter faction erupted between Robert Cecil and the fiery Earl of Essex. Simultaneously, four failed harvests (1594–97), war taxation, and inflated monopolies sparked fierce Commons anger in 1597 and 1601.</p><p>However, claiming Elizabeth \"lost real control\" or survived purely by Essex’s blunders is unconvincing. After Essex defied orders in Ireland in 1599, Elizabeth calmly stripped his posts and cancelled his sweet wines monopoly in 1600. When Essex marched two hundred armed men into London on 8 February 1601—having staged <em>Richard II</em>—zero citizens joined, and Cecil’s forces arrested him within hours. Combined with her 30 November 1601 Golden Speech cancelling hated patents, Elizabeth kept firm authority until her peaceful 1603 succession.</p>"
+            },
+            "mark_scheme": "Level 1 (1–2m): Basic agreement/disagreement using thin knowledge. Level 2 (3–4m): Simple knowledge supporting or challenging one point. Level 3 (5–6m): Developed two-sided evaluation testing Interpretation A against specific facts. Level 4 (7–8m): Complex judgement explaining both strengths and limits across the full period.",
+            "scaffolding": {
+              "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "C1",
+                  "name": "Test Convincing Claims (AO4)",
+                  "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
+                },
+                {
+                  "letter": "C2",
+                  "name": "Test Limits & Verdict (AO4)",
+                  "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
+                "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
+                "Overall, Interpretation A is partially/largely convincing because..."
+              ],
+              "connectives_label": "Evaluation Connectives",
+              "connectives_bank": [
+                "Tested against own knowledge",
+                "This is supported by",
+                "However, it exaggerates",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Factional rivalry",
+                "Robert Cecil",
+                "Earl of Essex",
+                "Declining prestige",
+                "Tyrone’s Rebellion",
+                "Essex’s Rebellion",
+                "Golden Speech",
+                "Richard II"
+              ]
             }
-          ],
-          "prompt": "Test specific claims inside Interpretation A against precise Elizabethan contextual knowledge—explain what IS convincing AND what exaggerates or omits, ending in a crisp judgement.",
-          "examiner_tip": "STRICT AQA RULE: Never evaluate author bias, date, or provenance on Paper 2B Q1! Only test the historical accuracy of what Interpretation A says using your own knowledge.",
-          "model": "<p>Interpretation A is convincing in identifying real late-Elizabethan pressures. Following the deaths of veterans like Walsingham (1590) and Burghley (1598), bitter faction erupted between Robert Cecil and the fiery Earl of Essex. Simultaneously, four failed harvests (1594–97), war taxation, and inflated monopolies sparked fierce Commons anger in 1597 and 1601.</p><p>However, claiming Elizabeth \"lost real control\" or survived purely by Essex’s blunders is unconvincing. After Essex defied orders in Ireland in 1599, Elizabeth calmly stripped his posts and cancelled his sweet wines monopoly in 1600. When Essex marched two hundred armed men into London on 8 February 1601—having staged <em>Richard II</em>—zero citizens joined, and Cecil’s forces arrested him within hours. Combined with her 30 November 1601 Golden Speech cancelling hated patents, Elizabeth kept firm authority until her peaceful 1603 succession.</p>",
-          "model_tiers": {
-            "tier_2m": "Interpretation A says Elizabeth lost control in the 1590s because Robert Cecil and Essex argued and prices rose. This is partly true because four bad harvests caused hunger. However, zero Londoners supported Essex’s 1601 rebellion and MPs cheered her Golden Speech later that year.",
-            "tier_5m": "<p>Interpretation A is convincing about severe late-reign pressures. After old councillors like Burghley (1598) died, Robert Cecil and the Earl of Essex split the court, while four bad harvests (1594–97), Irish war costs, and unpopular monopolies stirred anger in the 1597 and 1601 Parliaments.</p><p>However, claiming Elizabeth lost real control is unconvincing. She broke Essex decisively by withholding his sweet wines monopoly in 1600, crushed his February 1601 rebellion when zero Londoners joined him, and regained Parliament’s loyalty through her November 1601 Golden Speech before a peaceful 1603 succession.</p>",
-            "tier_8m": "<p>Interpretation A is convincing in identifying real late-Elizabethan pressures. Following the deaths of veterans like Walsingham (1590) and Burghley (1598), bitter faction erupted between Robert Cecil and the fiery Earl of Essex. Simultaneously, four failed harvests (1594–97), war taxation, and inflated monopolies sparked fierce Commons anger in 1597 and 1601.</p><p>However, claiming Elizabeth \"lost real control\" or survived purely by Essex’s blunders is unconvincing. After Essex defied orders in Ireland in 1599, Elizabeth calmly stripped his posts and cancelled his sweet wines monopoly in 1600. When Essex marched two hundred armed men into London on 8 February 1601—having staged <em>Richard II</em>—zero citizens joined, and Cecil’s forces arrested him within hours. Combined with her 30 November 1601 Golden Speech cancelling hated patents, Elizabeth kept firm authority until her peaceful 1603 succession.</p>"
           },
-          "mark_scheme": "Level 1 (1–2m): Basic agreement/disagreement using thin knowledge. Level 2 (3–4m): Simple knowledge supporting or challenging one point. Level 3 (5–6m): Developed two-sided evaluation testing Interpretation A against specific facts. Level 4 (7–8m): Complex judgement explaining both strengths and limits across the full period.",
-          "scaffolding": {
-            "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "C1",
-                "name": "Test Convincing Claims (AO4)",
-                "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
-              },
-              {
-                "letter": "C2",
-                "name": "Test Limits & Verdict (AO4)",
-                "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
-              }
-            ],
-            "sentence_starters": [
-              "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
-              "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
-              "Overall, Interpretation A is partially/largely convincing because..."
-            ],
-            "connectives_label": "Evaluation Connectives",
-            "connectives_bank": [
-              "Tested against own knowledge",
-              "This is supported by",
-              "However, it exaggerates",
-              "Overall"
-            ],
-            "vocab_bank": [
-              "Factional rivalry",
-              "Robert Cecil",
-              "Earl of Essex",
-              "Declining prestige",
-              "Tyrone’s Rebellion",
-              "Essex’s Rebellion",
-              "Golden Speech",
-              "Richard II"
-            ]
+          {
+            "id": "aqa_elizabethan_england_l4_q2",
+            "tariff": "8 marks",
+            "type": "aqa_importance_8",
+            "question_type": "AQA Paper 2B Q2: Explaining Importance (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2B (8145/2B/C)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "provenance_pill": "★ High-Yield Forecast",
+            "question": "Q2. Explain what was important about Essex’s Rebellion (1601) for Elizabeth I’s authority. [8 marks]",
+            "prompt": "Write two focused PEEL paragraphs explaining two distinct reasons WHY the event, person, or policy mattered to Elizabeth’s rule—showing immediate effects AND wider political/social consequences.",
+            "examiner_tip": "Avoid storytelling what happened: open every paragraph with \"First, [X] was important because...\" and trace real consequences on stability, economy, or power.",
+            "model": "<p>Essex’s Rebellion of February 1601 was important first because it exposed how unstable court politics had grown once Elizabeth’s veteran councillors died. With Robert Cecil monopolising Council business from 1596, proud favourite Robert Devereux, Earl of Essex grew desperate after disobeying orders in Ireland (1599) and losing his lucrative sweet wines monopoly in 1600. That a former royal favourite resorted to locking up councillors and marching two hundred armed men showed Elizabeth’s old art of balancing factions had cracked.</p><p>Yet the rising’s instant collapse was even more significant in proving the resilience of Elizabeth’s authority. Even after paying for <em>Richard II</em> at the Globe, Essex won not a single London citizen on 8 February 1601 and surrendered by nightfall. Executed on 25 February—and followed by Elizabeth’s masterly Golden Speech—his defeat confirmed public loyalty remained unbroken until 1603.</p>",
+            "model_tiers": {
+              "tier_2m": "Essex’s Rebellion in February 1601 was important because it showed how badly Robert Cecil and the Earl of Essex hated each other after Essex lost his sweet wines monopoly. When Essex marched into London, nobody helped him, he was executed, and Elizabeth proved she still held authority.",
+              "tier_5m": "<p>Essex’s Rebellion was important first because it exposed dangerous divisions inside late Elizabethan court politics. After old ministers died, Robert Cecil dominated offices from 1596 while the Earl of Essex lost trust after his 1599 Irish truce and lost his sweet wines monopoly in 1600, driving a favourite into armed treason.</p><p>Second, its rapid collapse proved Elizabeth’s underlying authority remained solid. Despite staging <em>Richard II</em>, Essex persuaded zero London citizens to join his two hundred followers on 8 February 1601, leading swiftly to his Tower execution and showing public loyalty endured.</p>",
+              "tier_8m": "<p>Essex’s Rebellion of February 1601 was important first because it exposed how unstable court politics had grown once Elizabeth’s veteran councillors died. With Robert Cecil monopolising Council business from 1596, proud favourite Robert Devereux, Earl of Essex grew desperate after disobeying orders in Ireland (1599) and losing his lucrative sweet wines monopoly in 1600. That a former royal favourite resorted to locking up councillors and marching two hundred armed men showed Elizabeth’s old art of balancing factions had cracked.</p><p>Yet the rising’s instant collapse was even more significant in proving the resilience of Elizabeth’s authority. Even after paying for <em>Richard II</em> at the Globe, Essex won not a single London citizen on 8 February 1601 and surrendered by nightfall. Executed on 25 February—and followed by Elizabeth’s masterly Golden Speech—his defeat confirmed public loyalty remained unbroken until 1603.</p>"
+            },
+            "mark_scheme": "Level 1 (1–2m): Simple narrative description. Level 2 (3–4m): Explains one basic reason for importance. Level 3 (5–6m): Explains two clear reasons with named Elizabethan details. Level 4 (7–8m): Analyses immediate and broader political/social significance clearly.",
+            "scaffolding": {
+              "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "First Consequence (AO1 + AO2)",
+                  "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
+                },
+                {
+                  "letter": "2",
+                  "name": "Second Consequence & Wider Context",
+                  "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, this was important because it immediately changed...",
+                "Second, it had wider consequences across the reign because...",
+                "Taken together, its overall importance lay in how it..."
+              ],
+              "connectives_label": "Consequence Connectives",
+              "connectives_bank": [
+                "This mattered because",
+                "As a direct result",
+                "More widely",
+                "Consequently"
+              ],
+              "vocab_bank": [
+                "Factional rivalry",
+                "Robert Cecil",
+                "Earl of Essex",
+                "Declining prestige",
+                "Tyrone’s Rebellion",
+                "Essex’s Rebellion",
+                "Golden Speech",
+                "Richard II"
+              ]
+            }
           }
-        },
-        {
-          "id": "aqa_elizabethan_england_l4_q2",
-          "tariff": "8 marks",
-          "type": "aqa_importance_8",
-          "question_type": "AQA Paper 2B Q2: Explaining Importance (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2B (8145/2B/C)",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "provenance_pill": "★ High-Yield Forecast",
-          "question": "Q2. Explain what was important about Essex’s Rebellion (1601) for Elizabeth I’s authority. [8 marks]",
-          "prompt": "Write two focused PEEL paragraphs explaining two distinct reasons WHY the event, person, or policy mattered to Elizabeth’s rule—showing immediate effects AND wider political/social consequences.",
-          "examiner_tip": "Avoid storytelling what happened: open every paragraph with \"First, [X] was important because...\" and trace real consequences on stability, economy, or power.",
-          "model": "<p>Essex’s Rebellion of February 1601 was important first because it exposed how unstable court politics had grown once Elizabeth’s veteran councillors died. With Robert Cecil monopolising Council business from 1596, proud favourite Robert Devereux, Earl of Essex grew desperate after disobeying orders in Ireland (1599) and losing his lucrative sweet wines monopoly in 1600. That a former royal favourite resorted to locking up councillors and marching two hundred armed men showed Elizabeth’s old art of balancing factions had cracked.</p><p>Yet the rising’s instant collapse was even more significant in proving the resilience of Elizabeth’s authority. Even after paying for <em>Richard II</em> at the Globe, Essex won not a single London citizen on 8 February 1601 and surrendered by nightfall. Executed on 25 February—and followed by Elizabeth’s masterly Golden Speech—his defeat confirmed public loyalty remained unbroken until 1603.</p>",
-          "model_tiers": {
-            "tier_2m": "Essex’s Rebellion in February 1601 was important because it showed how badly Robert Cecil and the Earl of Essex hated each other after Essex lost his sweet wines monopoly. When Essex marched into London, nobody helped him, he was executed, and Elizabeth proved she still held authority.",
-            "tier_5m": "<p>Essex’s Rebellion was important first because it exposed dangerous divisions inside late Elizabethan court politics. After old ministers died, Robert Cecil dominated offices from 1596 while the Earl of Essex lost trust after his 1599 Irish truce and lost his sweet wines monopoly in 1600, driving a favourite into armed treason.</p><p>Second, its rapid collapse proved Elizabeth’s underlying authority remained solid. Despite staging <em>Richard II</em>, Essex persuaded zero London citizens to join his two hundred followers on 8 February 1601, leading swiftly to his Tower execution and showing public loyalty endured.</p>",
-            "tier_8m": "<p>Essex’s Rebellion of February 1601 was important first because it exposed how unstable court politics had grown once Elizabeth’s veteran councillors died. With Robert Cecil monopolising Council business from 1596, proud favourite Robert Devereux, Earl of Essex grew desperate after disobeying orders in Ireland (1599) and losing his lucrative sweet wines monopoly in 1600. That a former royal favourite resorted to locking up councillors and marching two hundred armed men showed Elizabeth’s old art of balancing factions had cracked.</p><p>Yet the rising’s instant collapse was even more significant in proving the resilience of Elizabeth’s authority. Even after paying for <em>Richard II</em> at the Globe, Essex won not a single London citizen on 8 February 1601 and surrendered by nightfall. Executed on 25 February—and followed by Elizabeth’s masterly Golden Speech—his defeat confirmed public loyalty remained unbroken until 1603.</p>"
-          },
-          "mark_scheme": "Level 1 (1–2m): Simple narrative description. Level 2 (3–4m): Explains one basic reason for importance. Level 3 (5–6m): Explains two clear reasons with named Elizabethan details. Level 4 (7–8m): Analyses immediate and broader political/social significance clearly.",
-          "scaffolding": {
-            "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "1",
-                "name": "First Consequence (AO1 + AO2)",
-                "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
-              },
-              {
-                "letter": "2",
-                "name": "Second Consequence & Wider Context",
-                "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
-              }
-            ],
-            "sentence_starters": [
-              "First, this was important because it immediately changed...",
-              "Second, it had wider consequences across the reign because...",
-              "Taken together, its overall importance lay in how it..."
-            ],
-            "connectives_label": "Consequence Connectives",
-            "connectives_bank": [
-              "This mattered because",
-              "As a direct result",
-              "More widely",
-              "Consequently"
-            ],
-            "vocab_bank": [
-              "Factional rivalry",
-              "Robert Cecil",
-              "Earl of Essex",
-              "Declining prestige",
-              "Tyrone’s Rebellion",
-              "Essex’s Rebellion",
-              "Golden Speech",
-              "Richard II"
-            ]
-          }
-        }
-      ],
+        ]
+      },
       "teacher_notes": {
         "primer": "Explain how factional rivalry between Robert Cecil and the Earl of Essex led to Essex’s Rebellion (1601), evaluate Elizabeth’s declining prestige and Golden Speech, and judge her late authority. Spec Anchor (KT 1.4): 1.4 Factional rivalry and the late Elizabethan court: rivalry between Robert Cecil and Robert Devereux (Earl of Essex) in the 1590s; declining prestige, monopolies crisis, Essex’s Rebellion (1601), the Golden Speech, and strength of Elizabeth’s authority at the end of her reign.",
         "objectives": [
@@ -6381,200 +6401,205 @@ const unitData = {
           "a": "Falling spending power, deadly plague epidemics, and northern famine meant wealth bypassed labourers"
         }
       ],
-      "exam_practice": [
-        {
-          "id": "aqa_elizabethan_england_l5_q1",
-          "tariff": "8 marks",
-          "type": "aqa_interpretation_8",
-          "question_type": "AQA Paper 2B Q1: Convincing Interpretation (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2B (8145/2B/C)",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "provenance_pill": "AQA 8145/2B/C Style • Zero Provenance",
-          "question": "Q1. How convincing is Interpretation A about whether Elizabethan England was a ‘Golden Age’? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
-          "source_stimuli": [
-            {
-              "label": "Interpretation A",
-              "title": "Adapted from a cultural history of Tudor Britain (2018)",
-              "provenance": "Adapted from a cultural history of Tudor Britain (2018)",
-              "type": "interpretation",
-              "quote": "Elizabeth I’s reign truly deserves its fame as England’s Golden Age. Rising prosperity reshaped the entire nation, turning muddy cottages into glass-windowed homes, sending ordinary boys into thriving grammar schools, and filling every table with better food and finer clothes."
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2B (8145/2B/C) Exam Practice",
+        "tariff": "8 marks + 8 marks + 8 marks",
+        "paper_code": "8145/2B/C",
+        "questions": [
+          {
+            "id": "aqa_elizabethan_england_l5_q1",
+            "tariff": "8 marks",
+            "type": "aqa_interpretation_8",
+            "question_type": "AQA Paper 2B Q1: Convincing Interpretation (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2B (8145/2B/C)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "provenance_pill": "AQA 8145/2B/C Style • Zero Provenance",
+            "question": "Q1. How convincing is Interpretation A about whether Elizabethan England was a ‘Golden Age’? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+            "source_stimuli": [
+              {
+                "label": "Interpretation A",
+                "title": "Adapted from a cultural history of Tudor Britain (2018)",
+                "provenance": "Adapted from a cultural history of Tudor Britain (2018)",
+                "type": "interpretation",
+                "quote": "Elizabeth I’s reign truly deserves its fame as England’s Golden Age. Rising prosperity reshaped the entire nation, turning muddy cottages into glass-windowed homes, sending ordinary boys into thriving grammar schools, and filling every table with better food and finer clothes."
+              }
+            ],
+            "prompt": "Test specific claims inside Interpretation A against precise Elizabethan contextual knowledge—explain what IS convincing AND what exaggerates or omits, ending in a crisp judgement.",
+            "examiner_tip": "STRICT AQA RULE: Never evaluate author bias, date, or provenance on Paper 2B Q1! Only test the historical accuracy of what Interpretation A says using your own knowledge.",
+            "model": "<p>Interpretation A is convincing in recognising genuine cultural and economic growth among England’s upper and middling ranks. Buying ex-monastic estates and profiting from wool and grain fuelled the rise of the gentry and the Great Rebuilding, creating glass-filled mansions like Bess of Hardwick’s Hardwick Hall while over seventy new grammar schools and doubled Oxford and Cambridge admissions expanded opportunities for gentry and prosperous yeomen boys.</p><p>However, claiming this Golden Age lifted \"the entire nation\" is largely unconvincing. Under the Great Chain of Being, over half the population belonged to the labouring poor, whose real wages roughly halved amid food inflation between 1550 and 1600. Farm workers stayed in bare two-room cottages eating coarse rye bread and pottage, worked from age seven without grammar schooling, and suffered severe hunger during the 1594–97 bad harvests.</p>",
+            "model_tiers": {
+              "tier_2m": "Interpretation A says everyone in England got richer in a Golden Age with glass homes and grammar schools. This is partly true because gentry built Hardwick Hall and seventy grammar schools opened. However, poor labourers stayed in basic cottages, ate rye bread, and suffered 1590s famines.",
+              "tier_5m": "<p>Interpretation A is convincing about rising prosperity among landowners and merchants. Buying former monastery estates and farming wool funded the Great Rebuilding—seen in Robert Smythson’s Hardwick Hall—alongside starched ruffs and over seventy new grammar schools for gentry and richer yeomen boys.</p><p>However, claiming wealth reshaped \"the entire nation\" is unconvincing. Over half of England belonged to the labouring poor, whose wages halved in buying power between 1550 and 1600; farm labourers still lived in smoky two-room cottages, lacked schooling, and starved during 1594–97 harvest failures.</p>",
+              "tier_8m": "<p>Interpretation A is convincing in recognising genuine cultural and economic growth among England’s upper and middling ranks. Buying ex-monastic estates and profiting from wool and grain fuelled the rise of the gentry and the Great Rebuilding, creating glass-filled mansions like Bess of Hardwick’s Hardwick Hall while over seventy new grammar schools and doubled Oxford and Cambridge admissions expanded opportunities for gentry and prosperous yeomen boys.</p><p>However, claiming this Golden Age lifted \"the entire nation\" is largely unconvincing. Under the Great Chain of Being, over half the population belonged to the labouring poor, whose real wages roughly halved amid food inflation between 1550 and 1600. Farm workers stayed in bare two-room cottages eating coarse rye bread and pottage, worked from age seven without grammar schooling, and suffered severe hunger during the 1594–97 bad harvests.</p>"
+            },
+            "mark_scheme": "Level 1 (1–2m): Basic agreement/disagreement using thin knowledge. Level 2 (3–4m): Simple knowledge supporting or challenging one point. Level 3 (5–6m): Developed two-sided evaluation testing Interpretation A against specific facts. Level 4 (7–8m): Complex judgement explaining both strengths and limits across the full period.",
+            "scaffolding": {
+              "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "C1",
+                  "name": "Test Convincing Claims (AO4)",
+                  "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
+                },
+                {
+                  "letter": "C2",
+                  "name": "Test Limits & Verdict (AO4)",
+                  "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
+                "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
+                "Overall, Interpretation A is partially/largely convincing because..."
+              ],
+              "connectives_label": "Evaluation Connectives",
+              "connectives_bank": [
+                "Tested against own knowledge",
+                "This is supported by",
+                "However, it exaggerates",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Great Chain of Being",
+                "Gentry",
+                "Sumptuary laws",
+                "Great Rebuilding",
+                "Hardwick Hall",
+                "Bess of Hardwick",
+                "Robert Smythson",
+                "Grammar school"
+              ]
             }
-          ],
-          "prompt": "Test specific claims inside Interpretation A against precise Elizabethan contextual knowledge—explain what IS convincing AND what exaggerates or omits, ending in a crisp judgement.",
-          "examiner_tip": "STRICT AQA RULE: Never evaluate author bias, date, or provenance on Paper 2B Q1! Only test the historical accuracy of what Interpretation A says using your own knowledge.",
-          "model": "<p>Interpretation A is convincing in recognising genuine cultural and economic growth among England’s upper and middling ranks. Buying ex-monastic estates and profiting from wool and grain fuelled the rise of the gentry and the Great Rebuilding, creating glass-filled mansions like Bess of Hardwick’s Hardwick Hall while over seventy new grammar schools and doubled Oxford and Cambridge admissions expanded opportunities for gentry and prosperous yeomen boys.</p><p>However, claiming this Golden Age lifted \"the entire nation\" is largely unconvincing. Under the Great Chain of Being, over half the population belonged to the labouring poor, whose real wages roughly halved amid food inflation between 1550 and 1600. Farm workers stayed in bare two-room cottages eating coarse rye bread and pottage, worked from age seven without grammar schooling, and suffered severe hunger during the 1594–97 bad harvests.</p>",
-          "model_tiers": {
-            "tier_2m": "Interpretation A says everyone in England got richer in a Golden Age with glass homes and grammar schools. This is partly true because gentry built Hardwick Hall and seventy grammar schools opened. However, poor labourers stayed in basic cottages, ate rye bread, and suffered 1590s famines.",
-            "tier_5m": "<p>Interpretation A is convincing about rising prosperity among landowners and merchants. Buying former monastery estates and farming wool funded the Great Rebuilding—seen in Robert Smythson’s Hardwick Hall—alongside starched ruffs and over seventy new grammar schools for gentry and richer yeomen boys.</p><p>However, claiming wealth reshaped \"the entire nation\" is unconvincing. Over half of England belonged to the labouring poor, whose wages halved in buying power between 1550 and 1600; farm labourers still lived in smoky two-room cottages, lacked schooling, and starved during 1594–97 harvest failures.</p>",
-            "tier_8m": "<p>Interpretation A is convincing in recognising genuine cultural and economic growth among England’s upper and middling ranks. Buying ex-monastic estates and profiting from wool and grain fuelled the rise of the gentry and the Great Rebuilding, creating glass-filled mansions like Bess of Hardwick’s Hardwick Hall while over seventy new grammar schools and doubled Oxford and Cambridge admissions expanded opportunities for gentry and prosperous yeomen boys.</p><p>However, claiming this Golden Age lifted \"the entire nation\" is largely unconvincing. Under the Great Chain of Being, over half the population belonged to the labouring poor, whose real wages roughly halved amid food inflation between 1550 and 1600. Farm workers stayed in bare two-room cottages eating coarse rye bread and pottage, worked from age seven without grammar schooling, and suffered severe hunger during the 1594–97 bad harvests.</p>"
           },
-          "mark_scheme": "Level 1 (1–2m): Basic agreement/disagreement using thin knowledge. Level 2 (3–4m): Simple knowledge supporting or challenging one point. Level 3 (5–6m): Developed two-sided evaluation testing Interpretation A against specific facts. Level 4 (7–8m): Complex judgement explaining both strengths and limits across the full period.",
-          "scaffolding": {
-            "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "C1",
-                "name": "Test Convincing Claims (AO4)",
-                "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
-              },
-              {
-                "letter": "C2",
-                "name": "Test Limits & Verdict (AO4)",
-                "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
-              }
-            ],
-            "sentence_starters": [
-              "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
-              "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
-              "Overall, Interpretation A is partially/largely convincing because..."
-            ],
-            "connectives_label": "Evaluation Connectives",
-            "connectives_bank": [
-              "Tested against own knowledge",
-              "This is supported by",
-              "However, it exaggerates",
-              "Overall"
-            ],
-            "vocab_bank": [
-              "Great Chain of Being",
-              "Gentry",
-              "Sumptuary laws",
-              "Great Rebuilding",
-              "Hardwick Hall",
-              "Bess of Hardwick",
-              "Robert Smythson",
-              "Grammar school"
-            ]
-          }
-        },
-        {
-          "id": "aqa_elizabethan_england_l5_q2",
-          "tariff": "8 marks",
-          "type": "aqa_importance_8",
-          "question_type": "AQA Paper 2B Q2: Explaining Importance (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2B (8145/2B/C)",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Workbook • Lesson 5 (p. 11)",
-          "provenance_pill": "★ High-Yield Forecast",
-          "question": "Q2. Explain what was important about the rise of the gentry in Elizabethan England. [8 marks]",
-          "prompt": "Write two focused PEEL paragraphs explaining two distinct reasons WHY the event, person, or policy mattered to Elizabeth’s rule—showing immediate effects AND wider political/social consequences.",
-          "examiner_tip": "Avoid storytelling what happened: open every paragraph with \"First, [X] was important because...\" and trace real consequences on stability, economy, or power.",
-          "model": "<p>The rise of the gentry was politically vital because it transformed how Elizabethan England was governed. Enriched by purchasing former monastic lands and farming wool and grain efficiently, untitled country gentlemen filled the House of Commons and served unpaid as Justices of the Peace. By enforcing laws, setting local wages, and supervising poor relief at Quarter Sessions, the gentry anchored royal government across every county without requiring a salaried bureaucracy or standing army.</p><p>Socially and culturally, the gentry’s growing wealth also reshaped English life. Seeking to display status within the Great Chain of Being, gentry patrons drove the Great Rebuilding—exemplified by Bess of Hardwick and Robert Smythson’s glass-filled Hardwick Hall—and wore costly ruffs despite sumptuary laws. Furthermore, gentry ambition doubled student numbers at Oxford, Cambridge, and over seventy grammar schools, creating an educated ruling class.</p>",
-          "model_tiers": {
-            "tier_2m": "The rise of the gentry was important because wealthy country gentlemen who were not titled nobles bought old monastery land, grew rich from wool and grain, and built bright new houses like Hardwick Hall. They also helped Elizabeth run counties as unpaid Justices of the Peace and MPs.",
-            "tier_5m": "<p>The rise of the gentry was politically important because untitled gentlemen enriched by buying former monastic estates came to dominate the House of Commons and serve unpaid as Justices of the Peace. By running Quarter Sessions and local tax collection, they helped Elizabeth govern England stably without a paid civil service.</p><p>Socially and culturally, gentry prosperity reshaped England’s buildings and schools. Competing for status inside the Great Chain of Being, gentry families launched the Great Rebuilding—producing mansions like Hardwick Hall—and packed new grammar schools, Oxford, Cambridge, and London’s Inns of Court.</p>",
-            "tier_8m": "<p>The rise of the gentry was politically vital because it transformed how Elizabethan England was governed. Enriched by purchasing former monastic lands and farming wool and grain efficiently, untitled country gentlemen filled the House of Commons and served unpaid as Justices of the Peace. By enforcing laws, setting local wages, and supervising poor relief at Quarter Sessions, the gentry anchored royal government across every county without requiring a salaried bureaucracy or standing army.</p><p>Socially and culturally, the gentry’s growing wealth also reshaped English life. Seeking to display status within the Great Chain of Being, gentry patrons drove the Great Rebuilding—exemplified by Bess of Hardwick and Robert Smythson’s glass-filled Hardwick Hall—and wore costly ruffs despite sumptuary laws. Furthermore, gentry ambition doubled student numbers at Oxford, Cambridge, and over seventy grammar schools, creating an educated ruling class.</p>"
+          {
+            "id": "aqa_elizabethan_england_l5_q2",
+            "tariff": "8 marks",
+            "type": "aqa_importance_8",
+            "question_type": "AQA Paper 2B Q2: Explaining Importance (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2B (8145/2B/C)",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Lesson 5 (p. 11)",
+            "provenance_pill": "★ High-Yield Forecast",
+            "question": "Q2. Explain what was important about the rise of the gentry in Elizabethan England. [8 marks]",
+            "prompt": "Write two focused PEEL paragraphs explaining two distinct reasons WHY the event, person, or policy mattered to Elizabeth’s rule—showing immediate effects AND wider political/social consequences.",
+            "examiner_tip": "Avoid storytelling what happened: open every paragraph with \"First, [X] was important because...\" and trace real consequences on stability, economy, or power.",
+            "model": "<p>The rise of the gentry was politically vital because it transformed how Elizabethan England was governed. Enriched by purchasing former monastic lands and farming wool and grain efficiently, untitled country gentlemen filled the House of Commons and served unpaid as Justices of the Peace. By enforcing laws, setting local wages, and supervising poor relief at Quarter Sessions, the gentry anchored royal government across every county without requiring a salaried bureaucracy or standing army.</p><p>Socially and culturally, the gentry’s growing wealth also reshaped English life. Seeking to display status within the Great Chain of Being, gentry patrons drove the Great Rebuilding—exemplified by Bess of Hardwick and Robert Smythson’s glass-filled Hardwick Hall—and wore costly ruffs despite sumptuary laws. Furthermore, gentry ambition doubled student numbers at Oxford, Cambridge, and over seventy grammar schools, creating an educated ruling class.</p>",
+            "model_tiers": {
+              "tier_2m": "The rise of the gentry was important because wealthy country gentlemen who were not titled nobles bought old monastery land, grew rich from wool and grain, and built bright new houses like Hardwick Hall. They also helped Elizabeth run counties as unpaid Justices of the Peace and MPs.",
+              "tier_5m": "<p>The rise of the gentry was politically important because untitled gentlemen enriched by buying former monastic estates came to dominate the House of Commons and serve unpaid as Justices of the Peace. By running Quarter Sessions and local tax collection, they helped Elizabeth govern England stably without a paid civil service.</p><p>Socially and culturally, gentry prosperity reshaped England’s buildings and schools. Competing for status inside the Great Chain of Being, gentry families launched the Great Rebuilding—producing mansions like Hardwick Hall—and packed new grammar schools, Oxford, Cambridge, and London’s Inns of Court.</p>",
+              "tier_8m": "<p>The rise of the gentry was politically vital because it transformed how Elizabethan England was governed. Enriched by purchasing former monastic lands and farming wool and grain efficiently, untitled country gentlemen filled the House of Commons and served unpaid as Justices of the Peace. By enforcing laws, setting local wages, and supervising poor relief at Quarter Sessions, the gentry anchored royal government across every county without requiring a salaried bureaucracy or standing army.</p><p>Socially and culturally, the gentry’s growing wealth also reshaped English life. Seeking to display status within the Great Chain of Being, gentry patrons drove the Great Rebuilding—exemplified by Bess of Hardwick and Robert Smythson’s glass-filled Hardwick Hall—and wore costly ruffs despite sumptuary laws. Furthermore, gentry ambition doubled student numbers at Oxford, Cambridge, and over seventy grammar schools, creating an educated ruling class.</p>"
+            },
+            "mark_scheme": "Level 1 (1–2m): Simple narrative description. Level 2 (3–4m): Explains one basic reason for importance. Level 3 (5–6m): Explains two clear reasons with named Elizabethan details. Level 4 (7–8m): Analyses immediate and broader political/social significance clearly.",
+            "scaffolding": {
+              "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "First Consequence (AO1 + AO2)",
+                  "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
+                },
+                {
+                  "letter": "2",
+                  "name": "Second Consequence & Wider Context",
+                  "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, this was important because it immediately changed...",
+                "Second, it had wider consequences across the reign because...",
+                "Taken together, its overall importance lay in how it..."
+              ],
+              "connectives_label": "Consequence Connectives",
+              "connectives_bank": [
+                "This mattered because",
+                "As a direct result",
+                "More widely",
+                "Consequently"
+              ],
+              "vocab_bank": [
+                "Great Chain of Being",
+                "Gentry",
+                "Sumptuary laws",
+                "Great Rebuilding",
+                "Hardwick Hall",
+                "Bess of Hardwick",
+                "Robert Smythson",
+                "Grammar school"
+              ]
+            }
           },
-          "mark_scheme": "Level 1 (1–2m): Simple narrative description. Level 2 (3–4m): Explains one basic reason for importance. Level 3 (5–6m): Explains two clear reasons with named Elizabethan details. Level 4 (7–8m): Analyses immediate and broader political/social significance clearly.",
-          "scaffolding": {
-            "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "1",
-                "name": "First Consequence (AO1 + AO2)",
-                "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
-              },
-              {
-                "letter": "2",
-                "name": "Second Consequence & Wider Context",
-                "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
-              }
-            ],
-            "sentence_starters": [
-              "First, this was important because it immediately changed...",
-              "Second, it had wider consequences across the reign because...",
-              "Taken together, its overall importance lay in how it..."
-            ],
-            "connectives_label": "Consequence Connectives",
-            "connectives_bank": [
-              "This mattered because",
-              "As a direct result",
-              "More widely",
-              "Consequently"
-            ],
-            "vocab_bank": [
-              "Great Chain of Being",
-              "Gentry",
-              "Sumptuary laws",
-              "Great Rebuilding",
-              "Hardwick Hall",
-              "Bess of Hardwick",
-              "Robert Smythson",
-              "Grammar school"
-            ]
+          {
+            "id": "aqa_elizabethan_england_l5_q3",
+            "tariff": "8 marks",
+            "type": "aqa_account_8",
+            "question_type": "AQA Paper 2B Q3: Narrative Account (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2B (8145/2B/C)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "provenance_pill": "Cause → Turning Point → Consequence",
+            "question": "Q3. Write an account of how living standards changed during Elizabeth I’s reign. [8 marks]",
+            "prompt": "Trace chronological cause-and-effect links cleanly across two or three stages—using connectives like \"This triggered...\", \"Escalating tensions led to...\", and \"Consequently...\".",
+            "examiner_tip": "Q3 is NOT a story list of events: examiners reward causal analysis explaining how each stage drove the next shift or crisis.",
+            "model": "<p>Living standards diverged sharply along social lines during Elizabeth I’s reign, widening the gap between property owners and wage labourers. From the 1560s, rising wool and grain prices alongside domestic peace enabled gentry and prosperous yeomen to launch the Great Rebuilding. Families swapped smoky hearths and wooden shutters for brick chimneys, clear glass windows, and pewterware—reaching an extravagant peak in the 1590s at Hardwick Hall while elite boys entered seventy new grammar schools.</p><p>Yet for the labouring poor—over half the population—living standards moved steadily backward. Rapid population growth outpaced jobs, driving bread prices up while real farm wages roughly halved between 1550 and 1600. Labourers still inhabited bare two-room cottages eating rye bread and pea pottage. Ultimately, four failed harvests in 1594–97 plunged struggling families into acute crisis, forcing Parliament’s national 1601 Poor Law.</p>",
+            "model_tiers": {
+              "tier_2m": "Living standards improved a lot for rich nobles and gentry who built mansions like Hardwick Hall with brick chimneys, glass windows, and fine clothes like ruffs. However, for poor farm labourers living standards stayed low because prices rose, wages fell in value, and 1590s harvests failed.",
+              "tier_5m": "<p>During Elizabeth’s reign, living standards rose sharply for landowners and yeomen. High wool and grain profits funded the Great Rebuilding from the 1560s, replacing smoky open fires and shutters with brick chimneys, clear glass windows, pewter dishes, and grand homes like Hardwick Hall alongside expanding grammar schools.</p><p>By contrast, rising population and inflation squeezed the labouring poor as real farm wages halved between 1550 and 1600. Most labourers stayed in two-room cottages eating coarse rye bread and pottage, until four bad harvests in 1594–97 turned declining living standards into severe hunger.</p>",
+              "tier_8m": "<p>Living standards diverged sharply along social lines during Elizabeth I’s reign, widening the gap between property owners and wage labourers. From the 1560s, rising wool and grain prices alongside domestic peace enabled gentry and prosperous yeomen to launch the Great Rebuilding. Families swapped smoky hearths and wooden shutters for brick chimneys, clear glass windows, and pewterware—reaching an extravagant peak in the 1590s at Hardwick Hall while elite boys entered seventy new grammar schools.</p><p>Yet for the labouring poor—over half the population—living standards moved steadily backward. Rapid population growth outpaced jobs, driving bread prices up while real farm wages roughly halved between 1550 and 1600. Labourers still inhabited bare two-room cottages eating rye bread and pea pottage. Ultimately, four failed harvests in 1594–97 plunged struggling families into acute crisis, forcing Parliament’s national 1601 Poor Law.</p>"
+            },
+            "mark_scheme": "Level 1 (1–2m): Basic chronological outline. Level 2 (3–4m): Pure chronological narrative capped at max 4/8 without causal links. Level 3 (5–6m): Developed analytical narrative showing cause and consequence. Level 4 (7–8m): Complex causal account tracing turning points and cumulative change.",
+            "scaffolding": {
+              "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Opening Cause / Stage 1 (AO1 + AO2)",
+                  "prompt": "Explain how the crisis or development began using precise names, dates, and events."
+                },
+                {
+                  "letter": "2",
+                  "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
+                  "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "This development began when... which created immediate pressure because...",
+                "As a direct consequence, this escalated into... forcing...",
+                "Ultimately, these connected stages reshaped the wider situation because..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "As a direct consequence",
+                "This triggered",
+                "Which in turn forced",
+                "Escalating into"
+              ],
+              "vocab_bank": [
+                "Great Chain of Being",
+                "Gentry",
+                "Sumptuary laws",
+                "Great Rebuilding",
+                "Hardwick Hall",
+                "Bess of Hardwick",
+                "Robert Smythson",
+                "Grammar school"
+              ]
+            }
           }
-        },
-        {
-          "id": "aqa_elizabethan_england_l5_q3",
-          "tariff": "8 marks",
-          "type": "aqa_account_8",
-          "question_type": "AQA Paper 2B Q3: Narrative Account (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2B (8145/2B/C)",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "provenance_pill": "Cause → Turning Point → Consequence",
-          "question": "Q3. Write an account of how living standards changed during Elizabeth I’s reign. [8 marks]",
-          "prompt": "Trace chronological cause-and-effect links cleanly across two or three stages—using connectives like \"This triggered...\", \"Escalating tensions led to...\", and \"Consequently...\".",
-          "examiner_tip": "Q3 is NOT a story list of events: examiners reward causal analysis explaining how each stage drove the next shift or crisis.",
-          "model": "<p>Living standards diverged sharply along social lines during Elizabeth I’s reign, widening the gap between property owners and wage labourers. From the 1560s, rising wool and grain prices alongside domestic peace enabled gentry and prosperous yeomen to launch the Great Rebuilding. Families swapped smoky hearths and wooden shutters for brick chimneys, clear glass windows, and pewterware—reaching an extravagant peak in the 1590s at Hardwick Hall while elite boys entered seventy new grammar schools.</p><p>Yet for the labouring poor—over half the population—living standards moved steadily backward. Rapid population growth outpaced jobs, driving bread prices up while real farm wages roughly halved between 1550 and 1600. Labourers still inhabited bare two-room cottages eating rye bread and pea pottage. Ultimately, four failed harvests in 1594–97 plunged struggling families into acute crisis, forcing Parliament’s national 1601 Poor Law.</p>",
-          "model_tiers": {
-            "tier_2m": "Living standards improved a lot for rich nobles and gentry who built mansions like Hardwick Hall with brick chimneys, glass windows, and fine clothes like ruffs. However, for poor farm labourers living standards stayed low because prices rose, wages fell in value, and 1590s harvests failed.",
-            "tier_5m": "<p>During Elizabeth’s reign, living standards rose sharply for landowners and yeomen. High wool and grain profits funded the Great Rebuilding from the 1560s, replacing smoky open fires and shutters with brick chimneys, clear glass windows, pewter dishes, and grand homes like Hardwick Hall alongside expanding grammar schools.</p><p>By contrast, rising population and inflation squeezed the labouring poor as real farm wages halved between 1550 and 1600. Most labourers stayed in two-room cottages eating coarse rye bread and pottage, until four bad harvests in 1594–97 turned declining living standards into severe hunger.</p>",
-            "tier_8m": "<p>Living standards diverged sharply along social lines during Elizabeth I’s reign, widening the gap between property owners and wage labourers. From the 1560s, rising wool and grain prices alongside domestic peace enabled gentry and prosperous yeomen to launch the Great Rebuilding. Families swapped smoky hearths and wooden shutters for brick chimneys, clear glass windows, and pewterware—reaching an extravagant peak in the 1590s at Hardwick Hall while elite boys entered seventy new grammar schools.</p><p>Yet for the labouring poor—over half the population—living standards moved steadily backward. Rapid population growth outpaced jobs, driving bread prices up while real farm wages roughly halved between 1550 and 1600. Labourers still inhabited bare two-room cottages eating rye bread and pea pottage. Ultimately, four failed harvests in 1594–97 plunged struggling families into acute crisis, forcing Parliament’s national 1601 Poor Law.</p>"
-          },
-          "mark_scheme": "Level 1 (1–2m): Basic chronological outline. Level 2 (3–4m): Pure chronological narrative capped at max 4/8 without causal links. Level 3 (5–6m): Developed analytical narrative showing cause and consequence. Level 4 (7–8m): Complex causal account tracing turning points and cumulative change.",
-          "scaffolding": {
-            "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "1",
-                "name": "Opening Cause / Stage 1 (AO1 + AO2)",
-                "prompt": "Explain how the crisis or development began using precise names, dates, and events."
-              },
-              {
-                "letter": "2",
-                "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
-                "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
-              }
-            ],
-            "sentence_starters": [
-              "This development began when... which created immediate pressure because...",
-              "As a direct consequence, this escalated into... forcing...",
-              "Ultimately, these connected stages reshaped the wider situation because..."
-            ],
-            "connectives_label": "Causal Connectives",
-            "connectives_bank": [
-              "As a direct consequence",
-              "This triggered",
-              "Which in turn forced",
-              "Escalating into"
-            ],
-            "vocab_bank": [
-              "Great Chain of Being",
-              "Gentry",
-              "Sumptuary laws",
-              "Great Rebuilding",
-              "Hardwick Hall",
-              "Bess of Hardwick",
-              "Robert Smythson",
-              "Grammar school"
-            ]
-          }
-        }
-      ],
+        ]
+      },
       "teacher_notes": {
         "primer": "Evaluate how living standards, fashions, growing prosperity, the rise of the gentry, and the Great Rebuilding divided Elizabethan England between wealthy elites and the labouring poor. Spec Anchor (KT 2.1): 2.1 A ‘Golden Age’: living standards and fashions; growing prosperity and the rise of the gentry; the Elizabethan theatre and its achievements; attitudes to the theatre.",
         "objectives": [
@@ -7724,200 +7749,205 @@ const unitData = {
           "explanation": "Whenever London plague deaths spiked, the Privy Council paused plays."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "aqa_elizabethan_england_l6_q1",
-          "tariff": "8 marks",
-          "type": "aqa_interpretation_8",
-          "question_type": "AQA Paper 2B Q1: Convincing Interpretation (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2B (8145/2B/C)",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "provenance_pill": "AQA 8145/2B/C Style • Zero Provenance",
-          "question": "Q1. How convincing is Interpretation A about attitudes to the Elizabethan theatre? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
-          "source_stimuli": [
-            {
-              "label": "Interpretation A",
-              "title": "Adapted from an urban social study of Tudor London (2017)",
-              "provenance": "Adapted from an urban social study of Tudor London (2017)",
-              "type": "interpretation",
-              "quote": "Apart from a tiny circle of bored courtiers, Elizabethan society united in hating the theatre. Ordinary Londoners feared pickpockets, Puritan preachers condemned stages as dens of sin, and only ruthless bribery kept the Globe open against overwhelming public disgust."
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2B (8145/2B/C) Exam Practice",
+        "tariff": "8 marks + 8 marks + 8 marks",
+        "paper_code": "8145/2B/C",
+        "questions": [
+          {
+            "id": "aqa_elizabethan_england_l6_q1",
+            "tariff": "8 marks",
+            "type": "aqa_interpretation_8",
+            "question_type": "AQA Paper 2B Q1: Convincing Interpretation (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2B (8145/2B/C)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "provenance_pill": "AQA 8145/2B/C Style • Zero Provenance",
+            "question": "Q1. How convincing is Interpretation A about attitudes to the Elizabethan theatre? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+            "source_stimuli": [
+              {
+                "label": "Interpretation A",
+                "title": "Adapted from an urban social study of Tudor London (2017)",
+                "provenance": "Adapted from an urban social study of Tudor London (2017)",
+                "type": "interpretation",
+                "quote": "Apart from a tiny circle of bored courtiers, Elizabethan society united in hating the theatre. Ordinary Londoners feared pickpockets, Puritan preachers condemned stages as dens of sin, and only ruthless bribery kept the Globe open against overwhelming public disgust."
+              }
+            ],
+            "prompt": "Test specific claims inside Interpretation A against precise Elizabethan contextual knowledge—explain what IS convincing AND what exaggerates or omits, ending in a crisp judgement.",
+            "examiner_tip": "STRICT AQA RULE: Never evaluate author bias, date, or provenance on Paper 2B Q1! Only test the historical accuracy of what Interpretation A says using your own knowledge.",
+            "model": "<p>Interpretation A is convincing in recognising intense opposition from Puritans and London’s civic authorities. Puritan preachers attacked theatres as sinful dens promoting Sabbath-breaking and cross-dressing boy actors, while London’s Lord Mayor banned public inn-yard plays inside City walls in 1574 over fears of bubonic plague, pickpockets, and idling apprentices.</p><p>However, claiming \"overwhelming public disgust\" or \"bribery\" kept the Globe open is completely unconvincing. Up to three thousand spectators a day packed Southwark’s Globe—from labourers paying one penny to stand as groundlings to wealthy merchants in cushioned galleries—proving massive popular demand. Far from needing bribery, theatres survived through open royal and noble patronage: lords protected players from the 1572 Vagabonds Act, the Master of the Revels licensed scripts, and Elizabeth happily watched William Shakespeare’s Lord Chamberlain’s Men at Whitehall.</p>",
+            "model_tiers": {
+              "tier_2m": "Interpretation A says nearly everyone hated the theatre except a few courtiers and bribery kept the Globe open. This is partly true because Puritans hated theatres as sinful. However, thousands of ordinary penny groundlings loved watching Shakespeare’s plays and Queen Elizabeth supported companies openly.",
+              "tier_5m": "<p>Interpretation A is convincing about real hostility from Puritan preachers—who attacked playhouses as sinful Sabbath-breaking featuring cross-dressing boys—and London’s Lord Mayor, who feared plague, crime, and missing apprentices, leading to the 1574 City inn-yard ban.</p><p>However, claiming \"overwhelming public disgust\" or \"bribery\" kept theatres open is unconvincing. Up to three thousand Londoners, from one-penny groundlings to gallery gentlemen, packed the Globe daily, while Queen Elizabeth and noble patrons legally protected companies like the Lord Chamberlain’s Men.</p>",
+              "tier_8m": "<p>Interpretation A is convincing in recognising intense opposition from Puritans and London’s civic authorities. Puritan preachers attacked theatres as sinful dens promoting Sabbath-breaking and cross-dressing boy actors, while London’s Lord Mayor banned public inn-yard plays inside City walls in 1574 over fears of bubonic plague, pickpockets, and idling apprentices.</p><p>However, claiming \"overwhelming public disgust\" or \"bribery\" kept the Globe open is completely unconvincing. Up to three thousand spectators a day packed Southwark’s Globe—from labourers paying one penny to stand as groundlings to wealthy merchants in cushioned galleries—proving massive popular demand. Far from needing bribery, theatres survived through open royal and noble patronage: lords protected players from the 1572 Vagabonds Act, the Master of the Revels licensed scripts, and Elizabeth happily watched William Shakespeare’s Lord Chamberlain’s Men at Whitehall.</p>"
+            },
+            "mark_scheme": "Level 1 (1–2m): Basic agreement/disagreement using thin knowledge. Level 2 (3–4m): Simple knowledge supporting or challenging one point. Level 3 (5–6m): Developed two-sided evaluation testing Interpretation A against specific facts. Level 4 (7–8m): Complex judgement explaining both strengths and limits across the full period.",
+            "scaffolding": {
+              "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "C1",
+                  "name": "Test Convincing Claims (AO4)",
+                  "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
+                },
+                {
+                  "letter": "C2",
+                  "name": "Test Limits & Verdict (AO4)",
+                  "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
+                "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
+                "Overall, Interpretation A is partially/largely convincing because..."
+              ],
+              "connectives_label": "Evaluation Connectives",
+              "connectives_bank": [
+                "Tested against own knowledge",
+                "This is supported by",
+                "However, it exaggerates",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Blood sports",
+                "The Globe",
+                "Groundlings",
+                "Acting companies",
+                "Patron",
+                "William Shakespeare",
+                "Puritan opposition",
+                "Master of the Revels"
+              ]
             }
-          ],
-          "prompt": "Test specific claims inside Interpretation A against precise Elizabethan contextual knowledge—explain what IS convincing AND what exaggerates or omits, ending in a crisp judgement.",
-          "examiner_tip": "STRICT AQA RULE: Never evaluate author bias, date, or provenance on Paper 2B Q1! Only test the historical accuracy of what Interpretation A says using your own knowledge.",
-          "model": "<p>Interpretation A is convincing in recognising intense opposition from Puritans and London’s civic authorities. Puritan preachers attacked theatres as sinful dens promoting Sabbath-breaking and cross-dressing boy actors, while London’s Lord Mayor banned public inn-yard plays inside City walls in 1574 over fears of bubonic plague, pickpockets, and idling apprentices.</p><p>However, claiming \"overwhelming public disgust\" or \"bribery\" kept the Globe open is completely unconvincing. Up to three thousand spectators a day packed Southwark’s Globe—from labourers paying one penny to stand as groundlings to wealthy merchants in cushioned galleries—proving massive popular demand. Far from needing bribery, theatres survived through open royal and noble patronage: lords protected players from the 1572 Vagabonds Act, the Master of the Revels licensed scripts, and Elizabeth happily watched William Shakespeare’s Lord Chamberlain’s Men at Whitehall.</p>",
-          "model_tiers": {
-            "tier_2m": "Interpretation A says nearly everyone hated the theatre except a few courtiers and bribery kept the Globe open. This is partly true because Puritans hated theatres as sinful. However, thousands of ordinary penny groundlings loved watching Shakespeare’s plays and Queen Elizabeth supported companies openly.",
-            "tier_5m": "<p>Interpretation A is convincing about real hostility from Puritan preachers—who attacked playhouses as sinful Sabbath-breaking featuring cross-dressing boys—and London’s Lord Mayor, who feared plague, crime, and missing apprentices, leading to the 1574 City inn-yard ban.</p><p>However, claiming \"overwhelming public disgust\" or \"bribery\" kept theatres open is unconvincing. Up to three thousand Londoners, from one-penny groundlings to gallery gentlemen, packed the Globe daily, while Queen Elizabeth and noble patrons legally protected companies like the Lord Chamberlain’s Men.</p>",
-            "tier_8m": "<p>Interpretation A is convincing in recognising intense opposition from Puritans and London’s civic authorities. Puritan preachers attacked theatres as sinful dens promoting Sabbath-breaking and cross-dressing boy actors, while London’s Lord Mayor banned public inn-yard plays inside City walls in 1574 over fears of bubonic plague, pickpockets, and idling apprentices.</p><p>However, claiming \"overwhelming public disgust\" or \"bribery\" kept the Globe open is completely unconvincing. Up to three thousand spectators a day packed Southwark’s Globe—from labourers paying one penny to stand as groundlings to wealthy merchants in cushioned galleries—proving massive popular demand. Far from needing bribery, theatres survived through open royal and noble patronage: lords protected players from the 1572 Vagabonds Act, the Master of the Revels licensed scripts, and Elizabeth happily watched William Shakespeare’s Lord Chamberlain’s Men at Whitehall.</p>"
           },
-          "mark_scheme": "Level 1 (1–2m): Basic agreement/disagreement using thin knowledge. Level 2 (3–4m): Simple knowledge supporting or challenging one point. Level 3 (5–6m): Developed two-sided evaluation testing Interpretation A against specific facts. Level 4 (7–8m): Complex judgement explaining both strengths and limits across the full period.",
-          "scaffolding": {
-            "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "C1",
-                "name": "Test Convincing Claims (AO4)",
-                "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
-              },
-              {
-                "letter": "C2",
-                "name": "Test Limits & Verdict (AO4)",
-                "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
-              }
-            ],
-            "sentence_starters": [
-              "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
-              "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
-              "Overall, Interpretation A is partially/largely convincing because..."
-            ],
-            "connectives_label": "Evaluation Connectives",
-            "connectives_bank": [
-              "Tested against own knowledge",
-              "This is supported by",
-              "However, it exaggerates",
-              "Overall"
-            ],
-            "vocab_bank": [
-              "Blood sports",
-              "The Globe",
-              "Groundlings",
-              "Acting companies",
-              "Patron",
-              "William Shakespeare",
-              "Puritan opposition",
-              "Master of the Revels"
-            ]
-          }
-        },
-        {
-          "id": "aqa_elizabethan_england_l6_q2",
-          "tariff": "8 marks",
-          "type": "aqa_importance_8",
-          "question_type": "AQA Paper 2B Q2: Explaining Importance (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2B (8145/2B/C)",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "provenance_pill": "★ High-Yield Forecast",
-          "question": "Q2. Explain what was important about the Elizabethan theatre in England’s ‘Golden Age’. [8 marks]",
-          "prompt": "Write two focused PEEL paragraphs explaining two distinct reasons WHY the event, person, or policy mattered to Elizabeth’s rule—showing immediate effects AND wider political/social consequences.",
-          "examiner_tip": "Avoid storytelling what happened: open every paragraph with \"First, [X] was important because...\" and trace real consequences on stability, economy, or power.",
-          "model": "<p>The Elizabethan theatre was socially important because it created England’s first mass cultural venue bridging deep class divides. Starting with James Burbage’s The Theatre in 1576 and climaxing at Southwark’s Globe in 1599, permanent playhouses welcomed up to three thousand spectators daily. Charging one penny for pit groundlings alongside cushioned gallery seats let apprentices, merchants, and gentry share William Shakespeare’s histories, comedies, and tragedies side by side.</p><p>Equally important, theatre achievements reflected both royal propaganda and sharp religious tensions. Backed by noble patrons who shielded actors from the 1572 Vagabonds Act—and licensed by Elizabeth’s Master of the Revels—companies like the Lord Chamberlain’s Men entertained Whitehall at Christmas and stirred patriotism in plays such as <em>Henry V</em>, while fierce Puritan attacks and plague closures showed how fiercely leisure remained contested.</p>",
-          "model_tiers": {
-            "tier_2m": "The Elizabethan theatre was important because James Burbage built The Theatre in 1576 and later actors built the Globe in 1599. Poor people could pay just one penny to stand as groundlings while rich nobles sat in galleries watching famous plays written by William Shakespeare.",
-            "tier_5m": "<p>The Elizabethan theatre was socially important because permanent playhouses like James Burbage’s The Theatre (1576) and Southwark’s Globe (1599) brought up to three thousand rich and poor spectators together each afternoon. Paying just one penny let servants and apprentices watch alongside gallery gentry.</p><p>Culturally and politically, noble patronage shielded leading companies like William Shakespeare’s Lord Chamberlain’s Men from strict vagrancy laws. Plays like <em>Henry V</em> stirred national pride and entertained Queen Elizabeth at Whitehall, shaping lasting English drama despite strong Puritan and civic opposition.</p>",
-            "tier_8m": "<p>The Elizabethan theatre was socially important because it created England’s first mass cultural venue bridging deep class divides. Starting with James Burbage’s The Theatre in 1576 and climaxing at Southwark’s Globe in 1599, permanent playhouses welcomed up to three thousand spectators daily. Charging one penny for pit groundlings alongside cushioned gallery seats let apprentices, merchants, and gentry share William Shakespeare’s histories, comedies, and tragedies side by side.</p><p>Equally important, theatre achievements reflected both royal propaganda and sharp religious tensions. Backed by noble patrons who shielded actors from the 1572 Vagabonds Act—and licensed by Elizabeth’s Master of the Revels—companies like the Lord Chamberlain’s Men entertained Whitehall at Christmas and stirred patriotism in plays such as <em>Henry V</em>, while fierce Puritan attacks and plague closures showed how fiercely leisure remained contested.</p>"
+          {
+            "id": "aqa_elizabethan_england_l6_q2",
+            "tariff": "8 marks",
+            "type": "aqa_importance_8",
+            "question_type": "AQA Paper 2B Q2: Explaining Importance (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2B (8145/2B/C)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "provenance_pill": "★ High-Yield Forecast",
+            "question": "Q2. Explain what was important about the Elizabethan theatre in England’s ‘Golden Age’. [8 marks]",
+            "prompt": "Write two focused PEEL paragraphs explaining two distinct reasons WHY the event, person, or policy mattered to Elizabeth’s rule—showing immediate effects AND wider political/social consequences.",
+            "examiner_tip": "Avoid storytelling what happened: open every paragraph with \"First, [X] was important because...\" and trace real consequences on stability, economy, or power.",
+            "model": "<p>The Elizabethan theatre was socially important because it created England’s first mass cultural venue bridging deep class divides. Starting with James Burbage’s The Theatre in 1576 and climaxing at Southwark’s Globe in 1599, permanent playhouses welcomed up to three thousand spectators daily. Charging one penny for pit groundlings alongside cushioned gallery seats let apprentices, merchants, and gentry share William Shakespeare’s histories, comedies, and tragedies side by side.</p><p>Equally important, theatre achievements reflected both royal propaganda and sharp religious tensions. Backed by noble patrons who shielded actors from the 1572 Vagabonds Act—and licensed by Elizabeth’s Master of the Revels—companies like the Lord Chamberlain’s Men entertained Whitehall at Christmas and stirred patriotism in plays such as <em>Henry V</em>, while fierce Puritan attacks and plague closures showed how fiercely leisure remained contested.</p>",
+            "model_tiers": {
+              "tier_2m": "The Elizabethan theatre was important because James Burbage built The Theatre in 1576 and later actors built the Globe in 1599. Poor people could pay just one penny to stand as groundlings while rich nobles sat in galleries watching famous plays written by William Shakespeare.",
+              "tier_5m": "<p>The Elizabethan theatre was socially important because permanent playhouses like James Burbage’s The Theatre (1576) and Southwark’s Globe (1599) brought up to three thousand rich and poor spectators together each afternoon. Paying just one penny let servants and apprentices watch alongside gallery gentry.</p><p>Culturally and politically, noble patronage shielded leading companies like William Shakespeare’s Lord Chamberlain’s Men from strict vagrancy laws. Plays like <em>Henry V</em> stirred national pride and entertained Queen Elizabeth at Whitehall, shaping lasting English drama despite strong Puritan and civic opposition.</p>",
+              "tier_8m": "<p>The Elizabethan theatre was socially important because it created England’s first mass cultural venue bridging deep class divides. Starting with James Burbage’s The Theatre in 1576 and climaxing at Southwark’s Globe in 1599, permanent playhouses welcomed up to three thousand spectators daily. Charging one penny for pit groundlings alongside cushioned gallery seats let apprentices, merchants, and gentry share William Shakespeare’s histories, comedies, and tragedies side by side.</p><p>Equally important, theatre achievements reflected both royal propaganda and sharp religious tensions. Backed by noble patrons who shielded actors from the 1572 Vagabonds Act—and licensed by Elizabeth’s Master of the Revels—companies like the Lord Chamberlain’s Men entertained Whitehall at Christmas and stirred patriotism in plays such as <em>Henry V</em>, while fierce Puritan attacks and plague closures showed how fiercely leisure remained contested.</p>"
+            },
+            "mark_scheme": "Level 1 (1–2m): Simple narrative description. Level 2 (3–4m): Explains one basic reason for importance. Level 3 (5–6m): Explains two clear reasons with named Elizabethan details. Level 4 (7–8m): Analyses immediate and broader political/social significance clearly.",
+            "scaffolding": {
+              "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "First Consequence (AO1 + AO2)",
+                  "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
+                },
+                {
+                  "letter": "2",
+                  "name": "Second Consequence & Wider Context",
+                  "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, this was important because it immediately changed...",
+                "Second, it had wider consequences across the reign because...",
+                "Taken together, its overall importance lay in how it..."
+              ],
+              "connectives_label": "Consequence Connectives",
+              "connectives_bank": [
+                "This mattered because",
+                "As a direct result",
+                "More widely",
+                "Consequently"
+              ],
+              "vocab_bank": [
+                "Blood sports",
+                "The Globe",
+                "Groundlings",
+                "Acting companies",
+                "Patron",
+                "William Shakespeare",
+                "Puritan opposition",
+                "Master of the Revels"
+              ]
+            }
           },
-          "mark_scheme": "Level 1 (1–2m): Simple narrative description. Level 2 (3–4m): Explains one basic reason for importance. Level 3 (5–6m): Explains two clear reasons with named Elizabethan details. Level 4 (7–8m): Analyses immediate and broader political/social significance clearly.",
-          "scaffolding": {
-            "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "1",
-                "name": "First Consequence (AO1 + AO2)",
-                "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
-              },
-              {
-                "letter": "2",
-                "name": "Second Consequence & Wider Context",
-                "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
-              }
-            ],
-            "sentence_starters": [
-              "First, this was important because it immediately changed...",
-              "Second, it had wider consequences across the reign because...",
-              "Taken together, its overall importance lay in how it..."
-            ],
-            "connectives_label": "Consequence Connectives",
-            "connectives_bank": [
-              "This mattered because",
-              "As a direct result",
-              "More widely",
-              "Consequently"
-            ],
-            "vocab_bank": [
-              "Blood sports",
-              "The Globe",
-              "Groundlings",
-              "Acting companies",
-              "Patron",
-              "William Shakespeare",
-              "Puritan opposition",
-              "Master of the Revels"
-            ]
+          {
+            "id": "aqa_elizabethan_england_l6_q3",
+            "tariff": "8 marks",
+            "type": "aqa_account_8",
+            "question_type": "AQA Paper 2B Q3: Narrative Account (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2B (8145/2B/C)",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Lesson 6 (p. 13)",
+            "provenance_pill": "Cause → Turning Point → Consequence",
+            "question": "Q3. Write an account of how the Elizabethan theatre developed between 1574 and 1603. [8 marks]",
+            "prompt": "Trace chronological cause-and-effect links cleanly across two or three stages—using connectives like \"This triggered...\", \"Escalating tensions led to...\", and \"Consequently...\".",
+            "examiner_tip": "Q3 is NOT a story list of events: examiners reward causal analysis explaining how each stage drove the next shift or crisis.",
+            "model": "<p>The Elizabethan theatre developed rapidly from wandering inn-yard players into a permanent commercial industry between 1574 and 1603. Vulnerable after the 1572 Vagabonds Act threatened unlicensed actors with whipping—and forced out when London’s City Council banned noisy inn-yard plays inside City walls in 1574 over plague and crime fears—companies secured noble patrons like Robert Dudley for legal safety. In direct response, actor-manager James Burbage leased land just outside City jurisdiction in Shoreditch, opening England’s first purpose-built playhouse, The Theatre, in 1576.</p><p>Its huge box-office profits fuelled rival Southwark arenas like the Rose and the Swan, culminating in 1599 when Burbage’s sons rebuilt The Theatre’s oak frame across the Thames as the Globe. Backed by Queen Elizabeth and her Master of the Revels, William Shakespeare’s Lord Chamberlain’s Men drew three thousand spectators daily until 1603.</p>",
+            "model_tiers": {
+              "tier_2m": "In 1574 the City of London banned plays in inn yards because of plague and rowdy crowds. So James Burbage built The Theatre outside London in 1576. Later actors built more playhouses in Southwark, including the Globe in 1599 where William Shakespeare wrote plays.",
+              "tier_5m": "<p>Early actors performed in coaching-inn yards until the 1572 Vagabonds Act forced players to find noble patrons and London’s City Council banned inn-yard plays inside City walls in 1574. In response, James Burbage moved outside City limits to open London’s first permanent playhouse, The Theatre, in Shoreditch in 1576.</p><p>Its success sparked rival playhouses across Southwark’s Bankside, culminating in 1599 when Burbage’s sons floated The Theatre’s timbers across the Thames to build the Globe. Protected by Queen Elizabeth’s Master of the Revels, William Shakespeare’s Lord Chamberlain’s Men drew thousands daily despite ongoing Puritan hostility.</p>",
+              "tier_8m": "<p>The Elizabethan theatre developed rapidly from wandering inn-yard players into a permanent commercial industry between 1574 and 1603. Vulnerable after the 1572 Vagabonds Act threatened unlicensed actors with whipping—and forced out when London’s City Council banned noisy inn-yard plays inside City walls in 1574 over plague and crime fears—companies secured noble patrons like Robert Dudley for legal safety. In direct response, actor-manager James Burbage leased land just outside City jurisdiction in Shoreditch, opening England’s first purpose-built playhouse, The Theatre, in 1576.</p><p>Its huge box-office profits fuelled rival Southwark arenas like the Rose and the Swan, culminating in 1599 when Burbage’s sons rebuilt The Theatre’s oak frame across the Thames as the Globe. Backed by Queen Elizabeth and her Master of the Revels, William Shakespeare’s Lord Chamberlain’s Men drew three thousand spectators daily until 1603.</p>"
+            },
+            "mark_scheme": "Level 1 (1–2m): Basic chronological outline. Level 2 (3–4m): Pure chronological narrative capped at max 4/8 without causal links. Level 3 (5–6m): Developed analytical narrative showing cause and consequence. Level 4 (7–8m): Complex causal account tracing turning points and cumulative change.",
+            "scaffolding": {
+              "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Opening Cause / Stage 1 (AO1 + AO2)",
+                  "prompt": "Explain how the crisis or development began using precise names, dates, and events."
+                },
+                {
+                  "letter": "2",
+                  "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
+                  "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "This development began when... which created immediate pressure because...",
+                "As a direct consequence, this escalated into... forcing...",
+                "Ultimately, these connected stages reshaped the wider situation because..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "As a direct consequence",
+                "This triggered",
+                "Which in turn forced",
+                "Escalating into"
+              ],
+              "vocab_bank": [
+                "Blood sports",
+                "The Globe",
+                "Groundlings",
+                "Acting companies",
+                "Patron",
+                "William Shakespeare",
+                "Puritan opposition",
+                "Master of the Revels"
+              ]
+            }
           }
-        },
-        {
-          "id": "aqa_elizabethan_england_l6_q3",
-          "tariff": "8 marks",
-          "type": "aqa_account_8",
-          "question_type": "AQA Paper 2B Q3: Narrative Account (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2B (8145/2B/C)",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Workbook • Lesson 6 (p. 13)",
-          "provenance_pill": "Cause → Turning Point → Consequence",
-          "question": "Q3. Write an account of how the Elizabethan theatre developed between 1574 and 1603. [8 marks]",
-          "prompt": "Trace chronological cause-and-effect links cleanly across two or three stages—using connectives like \"This triggered...\", \"Escalating tensions led to...\", and \"Consequently...\".",
-          "examiner_tip": "Q3 is NOT a story list of events: examiners reward causal analysis explaining how each stage drove the next shift or crisis.",
-          "model": "<p>The Elizabethan theatre developed rapidly from wandering inn-yard players into a permanent commercial industry between 1574 and 1603. Vulnerable after the 1572 Vagabonds Act threatened unlicensed actors with whipping—and forced out when London’s City Council banned noisy inn-yard plays inside City walls in 1574 over plague and crime fears—companies secured noble patrons like Robert Dudley for legal safety. In direct response, actor-manager James Burbage leased land just outside City jurisdiction in Shoreditch, opening England’s first purpose-built playhouse, The Theatre, in 1576.</p><p>Its huge box-office profits fuelled rival Southwark arenas like the Rose and the Swan, culminating in 1599 when Burbage’s sons rebuilt The Theatre’s oak frame across the Thames as the Globe. Backed by Queen Elizabeth and her Master of the Revels, William Shakespeare’s Lord Chamberlain’s Men drew three thousand spectators daily until 1603.</p>",
-          "model_tiers": {
-            "tier_2m": "In 1574 the City of London banned plays in inn yards because of plague and rowdy crowds. So James Burbage built The Theatre outside London in 1576. Later actors built more playhouses in Southwark, including the Globe in 1599 where William Shakespeare wrote plays.",
-            "tier_5m": "<p>Early actors performed in coaching-inn yards until the 1572 Vagabonds Act forced players to find noble patrons and London’s City Council banned inn-yard plays inside City walls in 1574. In response, James Burbage moved outside City limits to open London’s first permanent playhouse, The Theatre, in Shoreditch in 1576.</p><p>Its success sparked rival playhouses across Southwark’s Bankside, culminating in 1599 when Burbage’s sons floated The Theatre’s timbers across the Thames to build the Globe. Protected by Queen Elizabeth’s Master of the Revels, William Shakespeare’s Lord Chamberlain’s Men drew thousands daily despite ongoing Puritan hostility.</p>",
-            "tier_8m": "<p>The Elizabethan theatre developed rapidly from wandering inn-yard players into a permanent commercial industry between 1574 and 1603. Vulnerable after the 1572 Vagabonds Act threatened unlicensed actors with whipping—and forced out when London’s City Council banned noisy inn-yard plays inside City walls in 1574 over plague and crime fears—companies secured noble patrons like Robert Dudley for legal safety. In direct response, actor-manager James Burbage leased land just outside City jurisdiction in Shoreditch, opening England’s first purpose-built playhouse, The Theatre, in 1576.</p><p>Its huge box-office profits fuelled rival Southwark arenas like the Rose and the Swan, culminating in 1599 when Burbage’s sons rebuilt The Theatre’s oak frame across the Thames as the Globe. Backed by Queen Elizabeth and her Master of the Revels, William Shakespeare’s Lord Chamberlain’s Men drew three thousand spectators daily until 1603.</p>"
-          },
-          "mark_scheme": "Level 1 (1–2m): Basic chronological outline. Level 2 (3–4m): Pure chronological narrative capped at max 4/8 without causal links. Level 3 (5–6m): Developed analytical narrative showing cause and consequence. Level 4 (7–8m): Complex causal account tracing turning points and cumulative change.",
-          "scaffolding": {
-            "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "1",
-                "name": "Opening Cause / Stage 1 (AO1 + AO2)",
-                "prompt": "Explain how the crisis or development began using precise names, dates, and events."
-              },
-              {
-                "letter": "2",
-                "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
-                "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
-              }
-            ],
-            "sentence_starters": [
-              "This development began when... which created immediate pressure because...",
-              "As a direct consequence, this escalated into... forcing...",
-              "Ultimately, these connected stages reshaped the wider situation because..."
-            ],
-            "connectives_label": "Causal Connectives",
-            "connectives_bank": [
-              "As a direct consequence",
-              "This triggered",
-              "Which in turn forced",
-              "Escalating into"
-            ],
-            "vocab_bank": [
-              "Blood sports",
-              "The Globe",
-              "Groundlings",
-              "Acting companies",
-              "Patron",
-              "William Shakespeare",
-              "Puritan opposition",
-              "Master of the Revels"
-            ]
-          }
-        }
-      ],
+        ]
+      },
       "teacher_notes": {
         "primer": "Explain the achievements of the Elizabethan theatre, including the Globe and William Shakespeare, and analyse why it attracted both strong court support and fierce Puritan and civic opposition. Spec Anchor (KT 2.2): 2.1 A ‘Golden Age’: living standards and fashions; growing prosperity and the rise of the gentry; the Elizabethan theatre and its achievements; attitudes to the theatre.",
         "objectives": [
@@ -9089,200 +9119,205 @@ const unitData = {
           "explanation": "Tough deterrence still targeted those refusing available labour."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "aqa_elizabethan_england_l7_q1",
-          "tariff": "8 marks",
-          "type": "aqa_interpretation_8",
-          "question_type": "AQA Paper 2B Q1: Convincing Interpretation (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2B (8145/2B/C)",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Workbook • Lesson 7 (p. 15)",
-          "provenance_pill": "AQA 8145/2B/C Style • Zero Provenance",
-          "question": "Q1. How convincing is Interpretation A about Elizabeth I’s government’s response to poverty? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
-          "source_stimuli": [
-            {
-              "label": "Interpretation A",
-              "title": "Adapted from a history of Tudor social policy (2016)",
-              "provenance": "Adapted from a history of Tudor social policy (2016)",
-              "type": "interpretation",
-              "quote": "Elizabethan governments showed zero compassion toward the poor. Obsessed with Thomas Harman’s scare stories, ministers treated every unemployed person as a dangerous criminal to be whipped and branded, changing nothing of importance before Elizabeth died in 1603."
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2B (8145/2B/C) Exam Practice",
+        "tariff": "8 marks + 8 marks + 8 marks",
+        "paper_code": "8145/2B/C",
+        "questions": [
+          {
+            "id": "aqa_elizabethan_england_l7_q1",
+            "tariff": "8 marks",
+            "type": "aqa_interpretation_8",
+            "question_type": "AQA Paper 2B Q1: Convincing Interpretation (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2B (8145/2B/C)",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Lesson 7 (p. 15)",
+            "provenance_pill": "AQA 8145/2B/C Style • Zero Provenance",
+            "question": "Q1. How convincing is Interpretation A about Elizabeth I’s government’s response to poverty? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+            "source_stimuli": [
+              {
+                "label": "Interpretation A",
+                "title": "Adapted from a history of Tudor social policy (2016)",
+                "provenance": "Adapted from a history of Tudor social policy (2016)",
+                "type": "interpretation",
+                "quote": "Elizabethan governments showed zero compassion toward the poor. Obsessed with Thomas Harman’s scare stories, ministers treated every unemployed person as a dangerous criminal to be whipped and branded, changing nothing of importance before Elizabeth died in 1603."
+              }
+            ],
+            "prompt": "Test specific claims inside Interpretation A against precise Elizabethan contextual knowledge—explain what IS convincing AND what exaggerates or omits, ending in a crisp judgement.",
+            "examiner_tip": "STRICT AQA RULE: Never evaluate author bias, date, or provenance on Paper 2B Q1! Only test the historical accuracy of what Interpretation A says using your own knowledge.",
+            "model": "<p>Interpretation A is convincing about the harsh fear driving early Elizabethan vagrancy laws. Alarmed by sensational pamphlets like Thomas Harman’s 1567 warning book and memories of Kett’s Rebellion, magistrates feared roaming \"sturdy beggars\" brought crime and plague—producing the brutal 1572 Vagabonds Act, which whipped and ear-bored vagrants and executed repeat offenders.</p><p>However, claiming government showed \"zero compassion\" and changed nothing before 1603 is deeply unconvincing. Progressive towns like Norwich—whose 1570 Census proved most needy citizens were honest female spinners and widows—and Ipswich pioneered compulsory local taxes and work stocks. Responding to 1594–97 famine and 1596 Oxfordshire riots, Parliament adopted these reforms in the landmark 1601 Elizabethan Poor Law, forcing parishes to feed the deserving poor, supply wool or flax to unemployed workers, and reserve Houses of Correction only for refusers.</p>",
+            "model_tiers": {
+              "tier_2m": "Interpretation A says the government only whipped poor people and changed nothing before 1603. This is partly true because the 1572 Vagabonds Act ordered whipping and ear-boring. However, cities like Norwich helped poor residents and Parliament passed the helpful 1601 Elizabethan Poor Law.",
+              "tier_5m": "<p>Interpretation A is convincing about harsh early Tudor fear of wandering beggars. Influenced by alarming books like Thomas Harman’s 1567 pamphlet, Parliament passed the 1572 Vagabonds Act ordering able-bodied vagrants whipped, bored through the ear, and hanged for repeat offences.</p><p>However, claiming ministers showed \"zero compassion\" and changed nothing is unconvincing. Guided by Norwich’s 1570 Census and work schemes, the 1601 Elizabethan Poor Law forced every parish to collect poor rates, feed the elderly deserving poor, and supply jobless adults with work.</p>",
+              "tier_8m": "<p>Interpretation A is convincing about the harsh fear driving early Elizabethan vagrancy laws. Alarmed by sensational pamphlets like Thomas Harman’s 1567 warning book and memories of Kett’s Rebellion, magistrates feared roaming \"sturdy beggars\" brought crime and plague—producing the brutal 1572 Vagabonds Act, which whipped and ear-bored vagrants and executed repeat offenders.</p><p>However, claiming government showed \"zero compassion\" and changed nothing before 1603 is deeply unconvincing. Progressive towns like Norwich—whose 1570 Census proved most needy citizens were honest female spinners and widows—and Ipswich pioneered compulsory local taxes and work stocks. Responding to 1594–97 famine and 1596 Oxfordshire riots, Parliament adopted these reforms in the landmark 1601 Elizabethan Poor Law, forcing parishes to feed the deserving poor, supply wool or flax to unemployed workers, and reserve Houses of Correction only for refusers.</p>"
+            },
+            "mark_scheme": "Level 1 (1–2m): Basic agreement/disagreement using thin knowledge. Level 2 (3–4m): Simple knowledge supporting or challenging one point. Level 3 (5–6m): Developed two-sided evaluation testing Interpretation A against specific facts. Level 4 (7–8m): Complex judgement explaining both strengths and limits across the full period.",
+            "scaffolding": {
+              "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "C1",
+                  "name": "Test Convincing Claims (AO4)",
+                  "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
+                },
+                {
+                  "letter": "C2",
+                  "name": "Test Limits & Verdict (AO4)",
+                  "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
+                "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
+                "Overall, Interpretation A is partially/largely convincing because..."
+              ],
+              "connectives_label": "Evaluation Connectives",
+              "connectives_bank": [
+                "Tested against own knowledge",
+                "This is supported by",
+                "However, it exaggerates",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Inflation",
+                "Enclosure",
+                "Vagabondage",
+                "Deserving poor",
+                "Idle poor",
+                "Norwich Census",
+                "Overseers of the Poor",
+                "1601 Poor Law"
+              ]
             }
-          ],
-          "prompt": "Test specific claims inside Interpretation A against precise Elizabethan contextual knowledge—explain what IS convincing AND what exaggerates or omits, ending in a crisp judgement.",
-          "examiner_tip": "STRICT AQA RULE: Never evaluate author bias, date, or provenance on Paper 2B Q1! Only test the historical accuracy of what Interpretation A says using your own knowledge.",
-          "model": "<p>Interpretation A is convincing about the harsh fear driving early Elizabethan vagrancy laws. Alarmed by sensational pamphlets like Thomas Harman’s 1567 warning book and memories of Kett’s Rebellion, magistrates feared roaming \"sturdy beggars\" brought crime and plague—producing the brutal 1572 Vagabonds Act, which whipped and ear-bored vagrants and executed repeat offenders.</p><p>However, claiming government showed \"zero compassion\" and changed nothing before 1603 is deeply unconvincing. Progressive towns like Norwich—whose 1570 Census proved most needy citizens were honest female spinners and widows—and Ipswich pioneered compulsory local taxes and work stocks. Responding to 1594–97 famine and 1596 Oxfordshire riots, Parliament adopted these reforms in the landmark 1601 Elizabethan Poor Law, forcing parishes to feed the deserving poor, supply wool or flax to unemployed workers, and reserve Houses of Correction only for refusers.</p>",
-          "model_tiers": {
-            "tier_2m": "Interpretation A says the government only whipped poor people and changed nothing before 1603. This is partly true because the 1572 Vagabonds Act ordered whipping and ear-boring. However, cities like Norwich helped poor residents and Parliament passed the helpful 1601 Elizabethan Poor Law.",
-            "tier_5m": "<p>Interpretation A is convincing about harsh early Tudor fear of wandering beggars. Influenced by alarming books like Thomas Harman’s 1567 pamphlet, Parliament passed the 1572 Vagabonds Act ordering able-bodied vagrants whipped, bored through the ear, and hanged for repeat offences.</p><p>However, claiming ministers showed \"zero compassion\" and changed nothing is unconvincing. Guided by Norwich’s 1570 Census and work schemes, the 1601 Elizabethan Poor Law forced every parish to collect poor rates, feed the elderly deserving poor, and supply jobless adults with work.</p>",
-            "tier_8m": "<p>Interpretation A is convincing about the harsh fear driving early Elizabethan vagrancy laws. Alarmed by sensational pamphlets like Thomas Harman’s 1567 warning book and memories of Kett’s Rebellion, magistrates feared roaming \"sturdy beggars\" brought crime and plague—producing the brutal 1572 Vagabonds Act, which whipped and ear-bored vagrants and executed repeat offenders.</p><p>However, claiming government showed \"zero compassion\" and changed nothing before 1603 is deeply unconvincing. Progressive towns like Norwich—whose 1570 Census proved most needy citizens were honest female spinners and widows—and Ipswich pioneered compulsory local taxes and work stocks. Responding to 1594–97 famine and 1596 Oxfordshire riots, Parliament adopted these reforms in the landmark 1601 Elizabethan Poor Law, forcing parishes to feed the deserving poor, supply wool or flax to unemployed workers, and reserve Houses of Correction only for refusers.</p>"
           },
-          "mark_scheme": "Level 1 (1–2m): Basic agreement/disagreement using thin knowledge. Level 2 (3–4m): Simple knowledge supporting or challenging one point. Level 3 (5–6m): Developed two-sided evaluation testing Interpretation A against specific facts. Level 4 (7–8m): Complex judgement explaining both strengths and limits across the full period.",
-          "scaffolding": {
-            "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "C1",
-                "name": "Test Convincing Claims (AO4)",
-                "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
-              },
-              {
-                "letter": "C2",
-                "name": "Test Limits & Verdict (AO4)",
-                "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
-              }
-            ],
-            "sentence_starters": [
-              "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
-              "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
-              "Overall, Interpretation A is partially/largely convincing because..."
-            ],
-            "connectives_label": "Evaluation Connectives",
-            "connectives_bank": [
-              "Tested against own knowledge",
-              "This is supported by",
-              "However, it exaggerates",
-              "Overall"
-            ],
-            "vocab_bank": [
-              "Inflation",
-              "Enclosure",
-              "Vagabondage",
-              "Deserving poor",
-              "Idle poor",
-              "Norwich Census",
-              "Overseers of the Poor",
-              "1601 Poor Law"
-            ]
-          }
-        },
-        {
-          "id": "aqa_elizabethan_england_l7_q2",
-          "tariff": "8 marks",
-          "type": "aqa_importance_8",
-          "question_type": "AQA Paper 2B Q2: Explaining Importance (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2B (8145/2B/C)",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "provenance_pill": "★ High-Yield Forecast",
-          "question": "Q2. Explain what was important about the 1601 Elizabethan Poor Law. [8 marks]",
-          "prompt": "Write two focused PEEL paragraphs explaining two distinct reasons WHY the event, person, or policy mattered to Elizabeth’s rule—showing immediate effects AND wider political/social consequences.",
-          "examiner_tip": "Avoid storytelling what happened: open every paragraph with \"First, [X] was important because...\" and trace real consequences on stability, economy, or power.",
-          "model": "<p>The 1601 Elizabethan Poor Law was a major turning point because it created England’s first permanent, nationwide welfare system funded by compulsory taxation. With medieval monasteries dissolved in the 1530s and voluntary charity overwhelmed by population growth, inflation, and four failed harvests (1594–97), Parliament required every parish to appoint Overseers under JPs to levy mandatory poor rates. This established lasting local state responsibility that survived until 1834.</p><p>Equally important, the 1601 Act replaced blanket cruelty with a practical three-way system copied from Norwich and Ipswich. Helpless \"deserving poor\" such as widows and orphans received food or shelter; unemployed adults were given parish wool or flax to earn honest wages while youths became apprentices; and only persistent refusers faced Houses of Correction—preserving social stability during severe crisis.</p>",
-          "model_tiers": {
-            "tier_2m": "The 1601 Elizabethan Poor Law was important because it made rich people in every parish pay a poor rate tax. Unpaid Overseers used this money to give food to old and sick people and wool or flax so jobless adults could earn wages.",
-            "tier_5m": "<p>The 1601 Poor Law was important first because it created England’s first permanent nationwide welfare system funded by compulsory taxes. After Henry VIII closed monasteries and 1594–97 harvests failed, ordering parish Overseers under JPs to collect poor rates replaced unreliable voluntary charity until 1834.</p><p>Second, it importantly separated different kinds of poverty following Norwich’s 1570 model. Elderly and sick deserving poor received shelter and food, able-bodied unemployed adults received wool or flax to work, and only idle refusers faced Houses of Correction.</p>",
-            "tier_8m": "<p>The 1601 Elizabethan Poor Law was a major turning point because it created England’s first permanent, nationwide welfare system funded by compulsory taxation. With medieval monasteries dissolved in the 1530s and voluntary charity overwhelmed by population growth, inflation, and four failed harvests (1594–97), Parliament required every parish to appoint Overseers under JPs to levy mandatory poor rates. This established lasting local state responsibility that survived until 1834.</p><p>Equally important, the 1601 Act replaced blanket cruelty with a practical three-way system copied from Norwich and Ipswich. Helpless \"deserving poor\" such as widows and orphans received food or shelter; unemployed adults were given parish wool or flax to earn honest wages while youths became apprentices; and only persistent refusers faced Houses of Correction—preserving social stability during severe crisis.</p>"
+          {
+            "id": "aqa_elizabethan_england_l7_q2",
+            "tariff": "8 marks",
+            "type": "aqa_importance_8",
+            "question_type": "AQA Paper 2B Q2: Explaining Importance (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2B (8145/2B/C)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "provenance_pill": "★ High-Yield Forecast",
+            "question": "Q2. Explain what was important about the 1601 Elizabethan Poor Law. [8 marks]",
+            "prompt": "Write two focused PEEL paragraphs explaining two distinct reasons WHY the event, person, or policy mattered to Elizabeth’s rule—showing immediate effects AND wider political/social consequences.",
+            "examiner_tip": "Avoid storytelling what happened: open every paragraph with \"First, [X] was important because...\" and trace real consequences on stability, economy, or power.",
+            "model": "<p>The 1601 Elizabethan Poor Law was a major turning point because it created England’s first permanent, nationwide welfare system funded by compulsory taxation. With medieval monasteries dissolved in the 1530s and voluntary charity overwhelmed by population growth, inflation, and four failed harvests (1594–97), Parliament required every parish to appoint Overseers under JPs to levy mandatory poor rates. This established lasting local state responsibility that survived until 1834.</p><p>Equally important, the 1601 Act replaced blanket cruelty with a practical three-way system copied from Norwich and Ipswich. Helpless \"deserving poor\" such as widows and orphans received food or shelter; unemployed adults were given parish wool or flax to earn honest wages while youths became apprentices; and only persistent refusers faced Houses of Correction—preserving social stability during severe crisis.</p>",
+            "model_tiers": {
+              "tier_2m": "The 1601 Elizabethan Poor Law was important because it made rich people in every parish pay a poor rate tax. Unpaid Overseers used this money to give food to old and sick people and wool or flax so jobless adults could earn wages.",
+              "tier_5m": "<p>The 1601 Poor Law was important first because it created England’s first permanent nationwide welfare system funded by compulsory taxes. After Henry VIII closed monasteries and 1594–97 harvests failed, ordering parish Overseers under JPs to collect poor rates replaced unreliable voluntary charity until 1834.</p><p>Second, it importantly separated different kinds of poverty following Norwich’s 1570 model. Elderly and sick deserving poor received shelter and food, able-bodied unemployed adults received wool or flax to work, and only idle refusers faced Houses of Correction.</p>",
+              "tier_8m": "<p>The 1601 Elizabethan Poor Law was a major turning point because it created England’s first permanent, nationwide welfare system funded by compulsory taxation. With medieval monasteries dissolved in the 1530s and voluntary charity overwhelmed by population growth, inflation, and four failed harvests (1594–97), Parliament required every parish to appoint Overseers under JPs to levy mandatory poor rates. This established lasting local state responsibility that survived until 1834.</p><p>Equally important, the 1601 Act replaced blanket cruelty with a practical three-way system copied from Norwich and Ipswich. Helpless \"deserving poor\" such as widows and orphans received food or shelter; unemployed adults were given parish wool or flax to earn honest wages while youths became apprentices; and only persistent refusers faced Houses of Correction—preserving social stability during severe crisis.</p>"
+            },
+            "mark_scheme": "Level 1 (1–2m): Simple narrative description. Level 2 (3–4m): Explains one basic reason for importance. Level 3 (5–6m): Explains two clear reasons with named Elizabethan details. Level 4 (7–8m): Analyses immediate and broader political/social significance clearly.",
+            "scaffolding": {
+              "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "First Consequence (AO1 + AO2)",
+                  "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
+                },
+                {
+                  "letter": "2",
+                  "name": "Second Consequence & Wider Context",
+                  "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, this was important because it immediately changed...",
+                "Second, it had wider consequences across the reign because...",
+                "Taken together, its overall importance lay in how it..."
+              ],
+              "connectives_label": "Consequence Connectives",
+              "connectives_bank": [
+                "This mattered because",
+                "As a direct result",
+                "More widely",
+                "Consequently"
+              ],
+              "vocab_bank": [
+                "Inflation",
+                "Enclosure",
+                "Vagabondage",
+                "Deserving poor",
+                "Idle poor",
+                "Norwich Census",
+                "Overseers of the Poor",
+                "1601 Poor Law"
+              ]
+            }
           },
-          "mark_scheme": "Level 1 (1–2m): Simple narrative description. Level 2 (3–4m): Explains one basic reason for importance. Level 3 (5–6m): Explains two clear reasons with named Elizabethan details. Level 4 (7–8m): Analyses immediate and broader political/social significance clearly.",
-          "scaffolding": {
-            "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "1",
-                "name": "First Consequence (AO1 + AO2)",
-                "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
-              },
-              {
-                "letter": "2",
-                "name": "Second Consequence & Wider Context",
-                "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
-              }
-            ],
-            "sentence_starters": [
-              "First, this was important because it immediately changed...",
-              "Second, it had wider consequences across the reign because...",
-              "Taken together, its overall importance lay in how it..."
-            ],
-            "connectives_label": "Consequence Connectives",
-            "connectives_bank": [
-              "This mattered because",
-              "As a direct result",
-              "More widely",
-              "Consequently"
-            ],
-            "vocab_bank": [
-              "Inflation",
-              "Enclosure",
-              "Vagabondage",
-              "Deserving poor",
-              "Idle poor",
-              "Norwich Census",
-              "Overseers of the Poor",
-              "1601 Poor Law"
-            ]
+          {
+            "id": "aqa_elizabethan_england_l7_q3",
+            "tariff": "8 marks",
+            "type": "aqa_account_8",
+            "question_type": "AQA Paper 2B Q3: Narrative Account (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2B (8145/2B/C)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "provenance_pill": "Cause → Turning Point → Consequence",
+            "question": "Q3. Write an account of the ways in which poverty increased and attitudes to the poor changed during Elizabeth I’s reign. [8 marks]",
+            "prompt": "Trace chronological cause-and-effect links cleanly across two or three stages—using connectives like \"This triggered...\", \"Escalating tensions led to...\", and \"Consequently...\".",
+            "examiner_tip": "Q3 is NOT a story list of events: examiners reward causal analysis explaining how each stage drove the next shift or crisis.",
+            "model": "<p>Poverty surged across Elizabeth’s reign through interlocking demographic and economic pressures. England’s population grew past four million while relentless inflation pushed wheat prices four times higher, slashing labourers’ real wages in half. Simultaneously, sheep enclosure evicted village ploughmen, Spanish disputes disrupted cloth spinning, the earlier dissolution of monasteries removed abbey relief, and four consecutive failed harvests (1594–97) left families facing starvation.</p><p>Escalating crisis gradually shifted Tudor attitudes from pure punishment toward regulated relief. In the 1560s and 1570s, sensational tracts like Thomas Harman’s fuelled fear of \"sturdy beggars\", producing whipping and ear-boring under the 1572 Vagabonds Act. Yet Norwich’s 1570 Census proved most poor were struggling spinners and widows rather than rogues. Fearing riots like Oxfordshire’s in 1596, Parliament unified urban experiments in the 1601 Poor Law—taxing parishes to support the helpless and employ the jobless while punishing only idleness.</p>",
+            "model_tiers": {
+              "tier_2m": "Poverty increased under Elizabeth because the population grew past four million, bread prices quadrupled, and landowners enclosed fields for sheep. At first people feared vagabonds and whipped them under the 1572 Vagabonds Act, until bad harvests in the 1590s led to the 1601 Poor Law.",
+              "tier_5m": "<p>Poverty rose rapidly because England’s population climbed past four million while inflation quadrupled wheat prices, cutting farm wages in half. Enclosure of open fields for sheep farming, Antwerp cloth slumps, the loss of monastic relief, and four failed harvests in 1594–97 pushed thousands into desperation.</p><p>These pressures gradually transformed attitudes and government policy. Early panic stirred by Thomas Harman’s 1567 book produced harsh whipping under the 1572 Vagabonds Act. However, Norwich’s 1570 Census and 1590s food riots proved many poor genuinely lacked work, prompting Parliament’s 1601 Poor Law.</p>",
+              "tier_8m": "<p>Poverty surged across Elizabeth’s reign through interlocking demographic and economic pressures. England’s population grew past four million while relentless inflation pushed wheat prices four times higher, slashing labourers’ real wages in half. Simultaneously, sheep enclosure evicted village ploughmen, Spanish disputes disrupted cloth spinning, the earlier dissolution of monasteries removed abbey relief, and four consecutive failed harvests (1594–97) left families facing starvation.</p><p>Escalating crisis gradually shifted Tudor attitudes from pure punishment toward regulated relief. In the 1560s and 1570s, sensational tracts like Thomas Harman’s fuelled fear of \"sturdy beggars\", producing whipping and ear-boring under the 1572 Vagabonds Act. Yet Norwich’s 1570 Census proved most poor were struggling spinners and widows rather than rogues. Fearing riots like Oxfordshire’s in 1596, Parliament unified urban experiments in the 1601 Poor Law—taxing parishes to support the helpless and employ the jobless while punishing only idleness.</p>"
+            },
+            "mark_scheme": "Level 1 (1–2m): Basic chronological outline. Level 2 (3–4m): Pure chronological narrative capped at max 4/8 without causal links. Level 3 (5–6m): Developed analytical narrative showing cause and consequence. Level 4 (7–8m): Complex causal account tracing turning points and cumulative change.",
+            "scaffolding": {
+              "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Opening Cause / Stage 1 (AO1 + AO2)",
+                  "prompt": "Explain how the crisis or development began using precise names, dates, and events."
+                },
+                {
+                  "letter": "2",
+                  "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
+                  "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "This development began when... which created immediate pressure because...",
+                "As a direct consequence, this escalated into... forcing...",
+                "Ultimately, these connected stages reshaped the wider situation because..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "As a direct consequence",
+                "This triggered",
+                "Which in turn forced",
+                "Escalating into"
+              ],
+              "vocab_bank": [
+                "Inflation",
+                "Enclosure",
+                "Vagabondage",
+                "Deserving poor",
+                "Idle poor",
+                "Norwich Census",
+                "Overseers of the Poor",
+                "1601 Poor Law"
+              ]
+            }
           }
-        },
-        {
-          "id": "aqa_elizabethan_england_l7_q3",
-          "tariff": "8 marks",
-          "type": "aqa_account_8",
-          "question_type": "AQA Paper 2B Q3: Narrative Account (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2B (8145/2B/C)",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "provenance_pill": "Cause → Turning Point → Consequence",
-          "question": "Q3. Write an account of the ways in which poverty increased and attitudes to the poor changed during Elizabeth I’s reign. [8 marks]",
-          "prompt": "Trace chronological cause-and-effect links cleanly across two or three stages—using connectives like \"This triggered...\", \"Escalating tensions led to...\", and \"Consequently...\".",
-          "examiner_tip": "Q3 is NOT a story list of events: examiners reward causal analysis explaining how each stage drove the next shift or crisis.",
-          "model": "<p>Poverty surged across Elizabeth’s reign through interlocking demographic and economic pressures. England’s population grew past four million while relentless inflation pushed wheat prices four times higher, slashing labourers’ real wages in half. Simultaneously, sheep enclosure evicted village ploughmen, Spanish disputes disrupted cloth spinning, the earlier dissolution of monasteries removed abbey relief, and four consecutive failed harvests (1594–97) left families facing starvation.</p><p>Escalating crisis gradually shifted Tudor attitudes from pure punishment toward regulated relief. In the 1560s and 1570s, sensational tracts like Thomas Harman’s fuelled fear of \"sturdy beggars\", producing whipping and ear-boring under the 1572 Vagabonds Act. Yet Norwich’s 1570 Census proved most poor were struggling spinners and widows rather than rogues. Fearing riots like Oxfordshire’s in 1596, Parliament unified urban experiments in the 1601 Poor Law—taxing parishes to support the helpless and employ the jobless while punishing only idleness.</p>",
-          "model_tiers": {
-            "tier_2m": "Poverty increased under Elizabeth because the population grew past four million, bread prices quadrupled, and landowners enclosed fields for sheep. At first people feared vagabonds and whipped them under the 1572 Vagabonds Act, until bad harvests in the 1590s led to the 1601 Poor Law.",
-            "tier_5m": "<p>Poverty rose rapidly because England’s population climbed past four million while inflation quadrupled wheat prices, cutting farm wages in half. Enclosure of open fields for sheep farming, Antwerp cloth slumps, the loss of monastic relief, and four failed harvests in 1594–97 pushed thousands into desperation.</p><p>These pressures gradually transformed attitudes and government policy. Early panic stirred by Thomas Harman’s 1567 book produced harsh whipping under the 1572 Vagabonds Act. However, Norwich’s 1570 Census and 1590s food riots proved many poor genuinely lacked work, prompting Parliament’s 1601 Poor Law.</p>",
-            "tier_8m": "<p>Poverty surged across Elizabeth’s reign through interlocking demographic and economic pressures. England’s population grew past four million while relentless inflation pushed wheat prices four times higher, slashing labourers’ real wages in half. Simultaneously, sheep enclosure evicted village ploughmen, Spanish disputes disrupted cloth spinning, the earlier dissolution of monasteries removed abbey relief, and four consecutive failed harvests (1594–97) left families facing starvation.</p><p>Escalating crisis gradually shifted Tudor attitudes from pure punishment toward regulated relief. In the 1560s and 1570s, sensational tracts like Thomas Harman’s fuelled fear of \"sturdy beggars\", producing whipping and ear-boring under the 1572 Vagabonds Act. Yet Norwich’s 1570 Census proved most poor were struggling spinners and widows rather than rogues. Fearing riots like Oxfordshire’s in 1596, Parliament unified urban experiments in the 1601 Poor Law—taxing parishes to support the helpless and employ the jobless while punishing only idleness.</p>"
-          },
-          "mark_scheme": "Level 1 (1–2m): Basic chronological outline. Level 2 (3–4m): Pure chronological narrative capped at max 4/8 without causal links. Level 3 (5–6m): Developed analytical narrative showing cause and consequence. Level 4 (7–8m): Complex causal account tracing turning points and cumulative change.",
-          "scaffolding": {
-            "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "1",
-                "name": "Opening Cause / Stage 1 (AO1 + AO2)",
-                "prompt": "Explain how the crisis or development began using precise names, dates, and events."
-              },
-              {
-                "letter": "2",
-                "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
-                "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
-              }
-            ],
-            "sentence_starters": [
-              "This development began when... which created immediate pressure because...",
-              "As a direct consequence, this escalated into... forcing...",
-              "Ultimately, these connected stages reshaped the wider situation because..."
-            ],
-            "connectives_label": "Causal Connectives",
-            "connectives_bank": [
-              "As a direct consequence",
-              "This triggered",
-              "Which in turn forced",
-              "Escalating into"
-            ],
-            "vocab_bank": [
-              "Inflation",
-              "Enclosure",
-              "Vagabondage",
-              "Deserving poor",
-              "Idle poor",
-              "Norwich Census",
-              "Overseers of the Poor",
-              "1601 Poor Law"
-            ]
-          }
-        }
-      ],
+        ]
+      },
       "teacher_notes": {
         "primer": "Explain the causes of rising Elizabethan poverty, evaluate shifting local and national attitudes toward the deserving and idle poor, and assess the impact of the 1601 Elizabethan Poor Law. Spec Anchor (KT 2.3): 2.2 Poverty: the reasons for the increase in poverty; attitudes and responses to poverty; the reasons for government action and the seriousness of the problem.",
         "objectives": [
@@ -10437,200 +10472,205 @@ const unitData = {
           "explanation": "Joint-stock companies, ocean ships, and trade links transformed England’s place in the world."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "aqa_elizabethan_england_l8_q1",
-          "tariff": "8 marks",
-          "type": "aqa_interpretation_8",
-          "question_type": "AQA Paper 2B Q1: Convincing Interpretation (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2B (8145/2B/C)",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "provenance_pill": "AQA 8145/2B/C Style • Zero Provenance",
-          "question": "Q1. How convincing is Interpretation A about the achievements of English sailors under Elizabeth I? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
-          "source_stimuli": [
-            {
-              "label": "Interpretation A",
-              "title": "Adapted from a maritime history textbook (2014)",
-              "provenance": "Adapted from a maritime history textbook (2014)",
-              "type": "interpretation",
-              "quote": "Elizabethan sailors like Francis Drake and Walter Raleigh were fearless empire-builders who sailed purely to plant peaceful British settlements across North America, returning unstained wealth to London while defeating Spanish tyranny without moral blame."
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2B (8145/2B/C) Exam Practice",
+        "tariff": "8 marks + 8 marks + 8 marks",
+        "paper_code": "8145/2B/C",
+        "questions": [
+          {
+            "id": "aqa_elizabethan_england_l8_q1",
+            "tariff": "8 marks",
+            "type": "aqa_interpretation_8",
+            "question_type": "AQA Paper 2B Q1: Convincing Interpretation (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2B (8145/2B/C)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "provenance_pill": "AQA 8145/2B/C Style • Zero Provenance",
+            "question": "Q1. How convincing is Interpretation A about the achievements of English sailors under Elizabeth I? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+            "source_stimuli": [
+              {
+                "label": "Interpretation A",
+                "title": "Adapted from a maritime history textbook (2014)",
+                "provenance": "Adapted from a maritime history textbook (2014)",
+                "type": "interpretation",
+                "quote": "Elizabethan sailors like Francis Drake and Walter Raleigh were fearless empire-builders who sailed purely to plant peaceful British settlements across North America, returning unstained wealth to London while defeating Spanish tyranny without moral blame."
+              }
+            ],
+            "prompt": "Test specific claims inside Interpretation A against precise Elizabethan contextual knowledge—explain what IS convincing AND what exaggerates or omits, ending in a crisp judgement.",
+            "examiner_tip": "STRICT AQA RULE: Never evaluate author bias, date, or provenance on Paper 2B Q1! Only test the historical accuracy of what Interpretation A says using your own knowledge.",
+            "model": "<p>Interpretation A is convincing in praising Elizabethan seamanship and commercial enterprise. Aided by Ortelius maps, brass astrolabes, and Matthew Baker’s fast race-built galleons, Francis Drake completed England’s first circumnavigation (1577–80) and returned a 4,700 per cent profit, while merchant companies established new routes through the Muscovy, Levant (1581), and East India (1600) charters.</p><p>However, portraying mariners as peaceful colonists bringing home \"unstained wealth\" is completely unconvincing. Sir Walter Raleigh’s 1585 and 1587 colonies at Roanoke Island failed completely amid starvation, stolen grain, and the murder of Secotan chief Wingina, leaving zero permanent American settlements by 1603. Equally, English fortunes relied heavily on violence: Drake’s knighthood rewarded state-backed privateering plunder from ships like the <em>Cacafuego</em>, while John Hawkins launched England’s bloody transatlantic slave trade in 1562–68, kidnapping over twelve hundred West Africans.</p>",
+            "model_tiers": {
+              "tier_2m": "Interpretation A says Drake and Raleigh were spotless heroes who planted peaceful American colonies. This is partly true because Drake sailed round the world in 1577–80. However, Raleigh’s Roanoke colonies failed completely, Drake stole Spanish silver, and John Hawkins kidnapped African people into slavery.",
+              "tier_5m": "<p>Interpretation A is convincing about the seamanship and ambition of Elizabethan sailors. Using Ortelius atlases, astrolabes, and race-built galleons, Francis Drake completed England’s first circumnavigation (1577–80) and earned 4,700 per cent profits, while merchants founded the Levant (1581) and East India (1600) companies.</p><p>However, claiming they built peaceful North American colonies and returned \"unstained\" wealth is unconvincing. Raleigh’s Roanoke settlements (1585 and 1587) collapsed after violent clashes with Secotan peoples, Drake’s fortune came from privateering theft, and John Hawkins started England’s brutal transatlantic slave trade.</p>",
+              "tier_8m": "<p>Interpretation A is convincing in praising Elizabethan seamanship and commercial enterprise. Aided by Ortelius maps, brass astrolabes, and Matthew Baker’s fast race-built galleons, Francis Drake completed England’s first circumnavigation (1577–80) and returned a 4,700 per cent profit, while merchant companies established new routes through the Muscovy, Levant (1581), and East India (1600) charters.</p><p>However, portraying mariners as peaceful colonists bringing home \"unstained wealth\" is completely unconvincing. Sir Walter Raleigh’s 1585 and 1587 colonies at Roanoke Island failed completely amid starvation, stolen grain, and the murder of Secotan chief Wingina, leaving zero permanent American settlements by 1603. Equally, English fortunes relied heavily on violence: Drake’s knighthood rewarded state-backed privateering plunder from ships like the <em>Cacafuego</em>, while John Hawkins launched England’s bloody transatlantic slave trade in 1562–68, kidnapping over twelve hundred West Africans.</p>"
+            },
+            "mark_scheme": "Level 1 (1–2m): Basic agreement/disagreement using thin knowledge. Level 2 (3–4m): Simple knowledge supporting or challenging one point. Level 3 (5–6m): Developed two-sided evaluation testing Interpretation A against specific facts. Level 4 (7–8m): Complex judgement explaining both strengths and limits across the full period.",
+            "scaffolding": {
+              "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "C1",
+                  "name": "Test Convincing Claims (AO4)",
+                  "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
+                },
+                {
+                  "letter": "C2",
+                  "name": "Test Limits & Verdict (AO4)",
+                  "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
+                "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
+                "Overall, Interpretation A is partially/largely convincing because..."
+              ],
+              "connectives_label": "Evaluation Connectives",
+              "connectives_bank": [
+                "Tested against own knowledge",
+                "This is supported by",
+                "However, it exaggerates",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Race-built galleon",
+                "Transatlantic slave trade",
+                "Privateering",
+                "Circumnavigation",
+                "Golden Hind",
+                "Walter Raleigh",
+                "Roanoke",
+                "East India Company"
+              ]
             }
-          ],
-          "prompt": "Test specific claims inside Interpretation A against precise Elizabethan contextual knowledge—explain what IS convincing AND what exaggerates or omits, ending in a crisp judgement.",
-          "examiner_tip": "STRICT AQA RULE: Never evaluate author bias, date, or provenance on Paper 2B Q1! Only test the historical accuracy of what Interpretation A says using your own knowledge.",
-          "model": "<p>Interpretation A is convincing in praising Elizabethan seamanship and commercial enterprise. Aided by Ortelius maps, brass astrolabes, and Matthew Baker’s fast race-built galleons, Francis Drake completed England’s first circumnavigation (1577–80) and returned a 4,700 per cent profit, while merchant companies established new routes through the Muscovy, Levant (1581), and East India (1600) charters.</p><p>However, portraying mariners as peaceful colonists bringing home \"unstained wealth\" is completely unconvincing. Sir Walter Raleigh’s 1585 and 1587 colonies at Roanoke Island failed completely amid starvation, stolen grain, and the murder of Secotan chief Wingina, leaving zero permanent American settlements by 1603. Equally, English fortunes relied heavily on violence: Drake’s knighthood rewarded state-backed privateering plunder from ships like the <em>Cacafuego</em>, while John Hawkins launched England’s bloody transatlantic slave trade in 1562–68, kidnapping over twelve hundred West Africans.</p>",
-          "model_tiers": {
-            "tier_2m": "Interpretation A says Drake and Raleigh were spotless heroes who planted peaceful American colonies. This is partly true because Drake sailed round the world in 1577–80. However, Raleigh’s Roanoke colonies failed completely, Drake stole Spanish silver, and John Hawkins kidnapped African people into slavery.",
-            "tier_5m": "<p>Interpretation A is convincing about the seamanship and ambition of Elizabethan sailors. Using Ortelius atlases, astrolabes, and race-built galleons, Francis Drake completed England’s first circumnavigation (1577–80) and earned 4,700 per cent profits, while merchants founded the Levant (1581) and East India (1600) companies.</p><p>However, claiming they built peaceful North American colonies and returned \"unstained\" wealth is unconvincing. Raleigh’s Roanoke settlements (1585 and 1587) collapsed after violent clashes with Secotan peoples, Drake’s fortune came from privateering theft, and John Hawkins started England’s brutal transatlantic slave trade.</p>",
-            "tier_8m": "<p>Interpretation A is convincing in praising Elizabethan seamanship and commercial enterprise. Aided by Ortelius maps, brass astrolabes, and Matthew Baker’s fast race-built galleons, Francis Drake completed England’s first circumnavigation (1577–80) and returned a 4,700 per cent profit, while merchant companies established new routes through the Muscovy, Levant (1581), and East India (1600) charters.</p><p>However, portraying mariners as peaceful colonists bringing home \"unstained wealth\" is completely unconvincing. Sir Walter Raleigh’s 1585 and 1587 colonies at Roanoke Island failed completely amid starvation, stolen grain, and the murder of Secotan chief Wingina, leaving zero permanent American settlements by 1603. Equally, English fortunes relied heavily on violence: Drake’s knighthood rewarded state-backed privateering plunder from ships like the <em>Cacafuego</em>, while John Hawkins launched England’s bloody transatlantic slave trade in 1562–68, kidnapping over twelve hundred West Africans.</p>"
           },
-          "mark_scheme": "Level 1 (1–2m): Basic agreement/disagreement using thin knowledge. Level 2 (3–4m): Simple knowledge supporting or challenging one point. Level 3 (5–6m): Developed two-sided evaluation testing Interpretation A against specific facts. Level 4 (7–8m): Complex judgement explaining both strengths and limits across the full period.",
-          "scaffolding": {
-            "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "C1",
-                "name": "Test Convincing Claims (AO4)",
-                "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
-              },
-              {
-                "letter": "C2",
-                "name": "Test Limits & Verdict (AO4)",
-                "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
-              }
-            ],
-            "sentence_starters": [
-              "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
-              "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
-              "Overall, Interpretation A is partially/largely convincing because..."
-            ],
-            "connectives_label": "Evaluation Connectives",
-            "connectives_bank": [
-              "Tested against own knowledge",
-              "This is supported by",
-              "However, it exaggerates",
-              "Overall"
-            ],
-            "vocab_bank": [
-              "Race-built galleon",
-              "Transatlantic slave trade",
-              "Privateering",
-              "Circumnavigation",
-              "Golden Hind",
-              "Walter Raleigh",
-              "Roanoke",
-              "East India Company"
-            ]
-          }
-        },
-        {
-          "id": "aqa_elizabethan_england_l8_q2",
-          "tariff": "8 marks",
-          "type": "aqa_importance_8",
-          "question_type": "AQA Paper 2B Q2: Explaining Importance (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2B (8145/2B/C)",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Workbook • Lesson 8 (p. 17)",
-          "provenance_pill": "★ High-Yield Forecast",
-          "question": "Q2. Explain what was important about Sir Francis Drake’s voyages for Elizabethan England. [8 marks]",
-          "prompt": "Write two focused PEEL paragraphs explaining two distinct reasons WHY the event, person, or policy mattered to Elizabeth’s rule—showing immediate effects AND wider political/social consequences.",
-          "examiner_tip": "Avoid storytelling what happened: open every paragraph with \"First, [X] was important because...\" and trace real consequences on stability, economy, or power.",
-          "model": "<p>Francis Drake’s 1577–80 circumnavigation aboard the <em>Golden Hind</em> was economically vital for Elizabethan England. When Spanish disputes disrupted traditional Antwerp wool exports, Drake’s surprise raids on Peruvian ports and the silver galleon <em>Cacafuego</em> brought home roughly £400,000 in treasure. Delivering a 4,700 per cent profit to Queen Elizabeth and London backers strengthened royal finances and showed privateers could break Spain’s New World monopoly.</p><p>Equally important, Drake’s voyages reshaped English confidence and foreign relations. Proving Matthew Baker’s race-built galleons and English navigators could cross the Pacific, reach Coast Miwok lands, and buy spices inspired global trading ventures culminating in the 1600 East India Company. However, when Elizabeth publicly knighted Drake in 1581 despite Spanish protests, she humiliated King Philip II—turning Atlantic raiding into a major cause of open war in 1585.</p>",
-          "model_tiers": {
-            "tier_2m": "Francis Drake’s voyages were important because he became the first Englishman to sail round the world in the Golden Hind from 1577 to 1580. He stole huge amounts of Spanish silver, paid back investors with massive profits, and Elizabeth made him a knight.",
-            "tier_5m": "<p>Francis Drake’s 1577–80 circumnavigation aboard the <em>Golden Hind</em> was economically important because plundering unguarded Pacific ports and the treasure ship <em>Cacafuego</em> brought enormous silver wealth home. Returning a 4,700 per cent profit helped boost royal finances and encouraged merchants to back risky long-distance voyages.</p><p>Strategically, Drake’s voyage was important because crossing the Pacific and buying Moluccan spices proved English ships could challenge Spain globally, inspiring later ventures like the 1600 East India Company. Yet knighting Drake in 1581 enraged Philip II and worsened tensions toward war.</p>",
-            "tier_8m": "<p>Francis Drake’s 1577–80 circumnavigation aboard the <em>Golden Hind</em> was economically vital for Elizabethan England. When Spanish disputes disrupted traditional Antwerp wool exports, Drake’s surprise raids on Peruvian ports and the silver galleon <em>Cacafuego</em> brought home roughly £400,000 in treasure. Delivering a 4,700 per cent profit to Queen Elizabeth and London backers strengthened royal finances and showed privateers could break Spain’s New World monopoly.</p><p>Equally important, Drake’s voyages reshaped English confidence and foreign relations. Proving Matthew Baker’s race-built galleons and English navigators could cross the Pacific, reach Coast Miwok lands, and buy spices inspired global trading ventures culminating in the 1600 East India Company. However, when Elizabeth publicly knighted Drake in 1581 despite Spanish protests, she humiliated King Philip II—turning Atlantic raiding into a major cause of open war in 1585.</p>"
+          {
+            "id": "aqa_elizabethan_england_l8_q2",
+            "tariff": "8 marks",
+            "type": "aqa_importance_8",
+            "question_type": "AQA Paper 2B Q2: Explaining Importance (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2B (8145/2B/C)",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Lesson 8 (p. 17)",
+            "provenance_pill": "★ High-Yield Forecast",
+            "question": "Q2. Explain what was important about Sir Francis Drake’s voyages for Elizabethan England. [8 marks]",
+            "prompt": "Write two focused PEEL paragraphs explaining two distinct reasons WHY the event, person, or policy mattered to Elizabeth’s rule—showing immediate effects AND wider political/social consequences.",
+            "examiner_tip": "Avoid storytelling what happened: open every paragraph with \"First, [X] was important because...\" and trace real consequences on stability, economy, or power.",
+            "model": "<p>Francis Drake’s 1577–80 circumnavigation aboard the <em>Golden Hind</em> was economically vital for Elizabethan England. When Spanish disputes disrupted traditional Antwerp wool exports, Drake’s surprise raids on Peruvian ports and the silver galleon <em>Cacafuego</em> brought home roughly £400,000 in treasure. Delivering a 4,700 per cent profit to Queen Elizabeth and London backers strengthened royal finances and showed privateers could break Spain’s New World monopoly.</p><p>Equally important, Drake’s voyages reshaped English confidence and foreign relations. Proving Matthew Baker’s race-built galleons and English navigators could cross the Pacific, reach Coast Miwok lands, and buy spices inspired global trading ventures culminating in the 1600 East India Company. However, when Elizabeth publicly knighted Drake in 1581 despite Spanish protests, she humiliated King Philip II—turning Atlantic raiding into a major cause of open war in 1585.</p>",
+            "model_tiers": {
+              "tier_2m": "Francis Drake’s voyages were important because he became the first Englishman to sail round the world in the Golden Hind from 1577 to 1580. He stole huge amounts of Spanish silver, paid back investors with massive profits, and Elizabeth made him a knight.",
+              "tier_5m": "<p>Francis Drake’s 1577–80 circumnavigation aboard the <em>Golden Hind</em> was economically important because plundering unguarded Pacific ports and the treasure ship <em>Cacafuego</em> brought enormous silver wealth home. Returning a 4,700 per cent profit helped boost royal finances and encouraged merchants to back risky long-distance voyages.</p><p>Strategically, Drake’s voyage was important because crossing the Pacific and buying Moluccan spices proved English ships could challenge Spain globally, inspiring later ventures like the 1600 East India Company. Yet knighting Drake in 1581 enraged Philip II and worsened tensions toward war.</p>",
+              "tier_8m": "<p>Francis Drake’s 1577–80 circumnavigation aboard the <em>Golden Hind</em> was economically vital for Elizabethan England. When Spanish disputes disrupted traditional Antwerp wool exports, Drake’s surprise raids on Peruvian ports and the silver galleon <em>Cacafuego</em> brought home roughly £400,000 in treasure. Delivering a 4,700 per cent profit to Queen Elizabeth and London backers strengthened royal finances and showed privateers could break Spain’s New World monopoly.</p><p>Equally important, Drake’s voyages reshaped English confidence and foreign relations. Proving Matthew Baker’s race-built galleons and English navigators could cross the Pacific, reach Coast Miwok lands, and buy spices inspired global trading ventures culminating in the 1600 East India Company. However, when Elizabeth publicly knighted Drake in 1581 despite Spanish protests, she humiliated King Philip II—turning Atlantic raiding into a major cause of open war in 1585.</p>"
+            },
+            "mark_scheme": "Level 1 (1–2m): Simple narrative description. Level 2 (3–4m): Explains one basic reason for importance. Level 3 (5–6m): Explains two clear reasons with named Elizabethan details. Level 4 (7–8m): Analyses immediate and broader political/social significance clearly.",
+            "scaffolding": {
+              "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "First Consequence (AO1 + AO2)",
+                  "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
+                },
+                {
+                  "letter": "2",
+                  "name": "Second Consequence & Wider Context",
+                  "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, this was important because it immediately changed...",
+                "Second, it had wider consequences across the reign because...",
+                "Taken together, its overall importance lay in how it..."
+              ],
+              "connectives_label": "Consequence Connectives",
+              "connectives_bank": [
+                "This mattered because",
+                "As a direct result",
+                "More widely",
+                "Consequently"
+              ],
+              "vocab_bank": [
+                "Race-built galleon",
+                "Transatlantic slave trade",
+                "Privateering",
+                "Circumnavigation",
+                "Golden Hind",
+                "Walter Raleigh",
+                "Roanoke",
+                "East India Company"
+              ]
+            }
           },
-          "mark_scheme": "Level 1 (1–2m): Simple narrative description. Level 2 (3–4m): Explains one basic reason for importance. Level 3 (5–6m): Explains two clear reasons with named Elizabethan details. Level 4 (7–8m): Analyses immediate and broader political/social significance clearly.",
-          "scaffolding": {
-            "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "1",
-                "name": "First Consequence (AO1 + AO2)",
-                "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
-              },
-              {
-                "letter": "2",
-                "name": "Second Consequence & Wider Context",
-                "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
-              }
-            ],
-            "sentence_starters": [
-              "First, this was important because it immediately changed...",
-              "Second, it had wider consequences across the reign because...",
-              "Taken together, its overall importance lay in how it..."
-            ],
-            "connectives_label": "Consequence Connectives",
-            "connectives_bank": [
-              "This mattered because",
-              "As a direct result",
-              "More widely",
-              "Consequently"
-            ],
-            "vocab_bank": [
-              "Race-built galleon",
-              "Transatlantic slave trade",
-              "Privateering",
-              "Circumnavigation",
-              "Golden Hind",
-              "Walter Raleigh",
-              "Roanoke",
-              "East India Company"
-            ]
+          {
+            "id": "aqa_elizabethan_england_l8_q3",
+            "tariff": "8 marks",
+            "type": "aqa_account_8",
+            "question_type": "AQA Paper 2B Q3: Narrative Account (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2B (8145/2B/C)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "provenance_pill": "Cause → Turning Point → Consequence",
+            "question": "Q3. Write an account of how English voyages of exploration and trade developed between 1562 and 1600. [8 marks]",
+            "prompt": "Trace chronological cause-and-effect links cleanly across two or three stages—using connectives like \"This triggered...\", \"Escalating tensions led to...\", and \"Consequently...\".",
+            "examiner_tip": "Q3 is NOT a story list of events: examiners reward causal analysis explaining how each stage drove the next shift or crisis.",
+            "model": "<p>English oceanic enterprise shifted between 1562 and 1600 from violent Caribbean raiding toward permanent global joint-stock trading companies. When disputes with Spain disrupted Antwerp wool markets, John Hawkins launched England’s transatlantic slave trade in 1562–68—kidnapping over twelve hundred Africans for illegal sale in Spanish ports until Spain’s 1568 ambush at San Juan de Ulúa ignited bitter hostility. Aided by Ortelius maps, astrolabes, and Matthew Baker’s race-built galleons, Hawkins’s cousin Francis Drake escalated retaliation globally during his 1577–80 circumnavigation, plundering Pacific silver and earning a 1581 knighthood.</p><p>From the 1580s, ambition broadened beyond piracy. Sir Walter Raleigh funded two settlement attempts at Roanoke Island (1585–87), which failed through late planting, violent theft of Secotan grain, and 1588 Armada delays. Ultimately, lasting breakthroughs came through organised merchant charters—expanding the 1581 Levant Company into Elizabeth’s December 1600 East India Company.</p>",
+            "model_tiers": {
+              "tier_2m": "In 1562 John Hawkins started violent slave trading raids in West Africa until Spain ambushed him in 1568. Next Francis Drake sailed around the world in 1577–80 and raided Spanish silver. Then Walter Raleigh tried planting Roanoke in the 1580s, and the East India Company began in 1600.",
+              "tier_5m": "<p>When tensions with Spain disrupted Antwerp cloth markets in the 1560s, Plymouth captain John Hawkins broke forcibly into Caribbean trade by kidnapping West Africans in 1562–68 until Spain ambushed his fleet at San Juan de Ulúa. Seeking revenge and treasure, Francis Drake used printed maps and fast galleons to complete his 1577–80 privateering circumnavigation.</p><p>From 1584, Sir Walter Raleigh shifted toward colonisation at Roanoke Island, though both 1585 and 1587 settlements failed. Ultimately, London merchants built lasting global trade through joint-stock charters, expanding from the 1581 Levant Company to the 1600 East India Company.</p>",
+              "tier_8m": "<p>English oceanic enterprise shifted between 1562 and 1600 from violent Caribbean raiding toward permanent global joint-stock trading companies. When disputes with Spain disrupted Antwerp wool markets, John Hawkins launched England’s transatlantic slave trade in 1562–68—kidnapping over twelve hundred Africans for illegal sale in Spanish ports until Spain’s 1568 ambush at San Juan de Ulúa ignited bitter hostility. Aided by Ortelius maps, astrolabes, and Matthew Baker’s race-built galleons, Hawkins’s cousin Francis Drake escalated retaliation globally during his 1577–80 circumnavigation, plundering Pacific silver and earning a 1581 knighthood.</p><p>From the 1580s, ambition broadened beyond piracy. Sir Walter Raleigh funded two settlement attempts at Roanoke Island (1585–87), which failed through late planting, violent theft of Secotan grain, and 1588 Armada delays. Ultimately, lasting breakthroughs came through organised merchant charters—expanding the 1581 Levant Company into Elizabeth’s December 1600 East India Company.</p>"
+            },
+            "mark_scheme": "Level 1 (1–2m): Basic chronological outline. Level 2 (3–4m): Pure chronological narrative capped at max 4/8 without causal links. Level 3 (5–6m): Developed analytical narrative showing cause and consequence. Level 4 (7–8m): Complex causal account tracing turning points and cumulative change.",
+            "scaffolding": {
+              "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Opening Cause / Stage 1 (AO1 + AO2)",
+                  "prompt": "Explain how the crisis or development began using precise names, dates, and events."
+                },
+                {
+                  "letter": "2",
+                  "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
+                  "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "This development began when... which created immediate pressure because...",
+                "As a direct consequence, this escalated into... forcing...",
+                "Ultimately, these connected stages reshaped the wider situation because..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "As a direct consequence",
+                "This triggered",
+                "Which in turn forced",
+                "Escalating into"
+              ],
+              "vocab_bank": [
+                "Race-built galleon",
+                "Transatlantic slave trade",
+                "Privateering",
+                "Circumnavigation",
+                "Golden Hind",
+                "Walter Raleigh",
+                "Roanoke",
+                "East India Company"
+              ]
+            }
           }
-        },
-        {
-          "id": "aqa_elizabethan_england_l8_q3",
-          "tariff": "8 marks",
-          "type": "aqa_account_8",
-          "question_type": "AQA Paper 2B Q3: Narrative Account (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2B (8145/2B/C)",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "provenance_pill": "Cause → Turning Point → Consequence",
-          "question": "Q3. Write an account of how English voyages of exploration and trade developed between 1562 and 1600. [8 marks]",
-          "prompt": "Trace chronological cause-and-effect links cleanly across two or three stages—using connectives like \"This triggered...\", \"Escalating tensions led to...\", and \"Consequently...\".",
-          "examiner_tip": "Q3 is NOT a story list of events: examiners reward causal analysis explaining how each stage drove the next shift or crisis.",
-          "model": "<p>English oceanic enterprise shifted between 1562 and 1600 from violent Caribbean raiding toward permanent global joint-stock trading companies. When disputes with Spain disrupted Antwerp wool markets, John Hawkins launched England’s transatlantic slave trade in 1562–68—kidnapping over twelve hundred Africans for illegal sale in Spanish ports until Spain’s 1568 ambush at San Juan de Ulúa ignited bitter hostility. Aided by Ortelius maps, astrolabes, and Matthew Baker’s race-built galleons, Hawkins’s cousin Francis Drake escalated retaliation globally during his 1577–80 circumnavigation, plundering Pacific silver and earning a 1581 knighthood.</p><p>From the 1580s, ambition broadened beyond piracy. Sir Walter Raleigh funded two settlement attempts at Roanoke Island (1585–87), which failed through late planting, violent theft of Secotan grain, and 1588 Armada delays. Ultimately, lasting breakthroughs came through organised merchant charters—expanding the 1581 Levant Company into Elizabeth’s December 1600 East India Company.</p>",
-          "model_tiers": {
-            "tier_2m": "In 1562 John Hawkins started violent slave trading raids in West Africa until Spain ambushed him in 1568. Next Francis Drake sailed around the world in 1577–80 and raided Spanish silver. Then Walter Raleigh tried planting Roanoke in the 1580s, and the East India Company began in 1600.",
-            "tier_5m": "<p>When tensions with Spain disrupted Antwerp cloth markets in the 1560s, Plymouth captain John Hawkins broke forcibly into Caribbean trade by kidnapping West Africans in 1562–68 until Spain ambushed his fleet at San Juan de Ulúa. Seeking revenge and treasure, Francis Drake used printed maps and fast galleons to complete his 1577–80 privateering circumnavigation.</p><p>From 1584, Sir Walter Raleigh shifted toward colonisation at Roanoke Island, though both 1585 and 1587 settlements failed. Ultimately, London merchants built lasting global trade through joint-stock charters, expanding from the 1581 Levant Company to the 1600 East India Company.</p>",
-            "tier_8m": "<p>English oceanic enterprise shifted between 1562 and 1600 from violent Caribbean raiding toward permanent global joint-stock trading companies. When disputes with Spain disrupted Antwerp wool markets, John Hawkins launched England’s transatlantic slave trade in 1562–68—kidnapping over twelve hundred Africans for illegal sale in Spanish ports until Spain’s 1568 ambush at San Juan de Ulúa ignited bitter hostility. Aided by Ortelius maps, astrolabes, and Matthew Baker’s race-built galleons, Hawkins’s cousin Francis Drake escalated retaliation globally during his 1577–80 circumnavigation, plundering Pacific silver and earning a 1581 knighthood.</p><p>From the 1580s, ambition broadened beyond piracy. Sir Walter Raleigh funded two settlement attempts at Roanoke Island (1585–87), which failed through late planting, violent theft of Secotan grain, and 1588 Armada delays. Ultimately, lasting breakthroughs came through organised merchant charters—expanding the 1581 Levant Company into Elizabeth’s December 1600 East India Company.</p>"
-          },
-          "mark_scheme": "Level 1 (1–2m): Basic chronological outline. Level 2 (3–4m): Pure chronological narrative capped at max 4/8 without causal links. Level 3 (5–6m): Developed analytical narrative showing cause and consequence. Level 4 (7–8m): Complex causal account tracing turning points and cumulative change.",
-          "scaffolding": {
-            "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "1",
-                "name": "Opening Cause / Stage 1 (AO1 + AO2)",
-                "prompt": "Explain how the crisis or development began using precise names, dates, and events."
-              },
-              {
-                "letter": "2",
-                "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
-                "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
-              }
-            ],
-            "sentence_starters": [
-              "This development began when... which created immediate pressure because...",
-              "As a direct consequence, this escalated into... forcing...",
-              "Ultimately, these connected stages reshaped the wider situation because..."
-            ],
-            "connectives_label": "Causal Connectives",
-            "connectives_bank": [
-              "As a direct consequence",
-              "This triggered",
-              "Which in turn forced",
-              "Escalating into"
-            ],
-            "vocab_bank": [
-              "Race-built galleon",
-              "Transatlantic slave trade",
-              "Privateering",
-              "Circumnavigation",
-              "Golden Hind",
-              "Walter Raleigh",
-              "Roanoke",
-              "East India Company"
-            ]
-          }
-        }
-      ],
+        ]
+      },
       "teacher_notes": {
         "primer": "Assess the achievements and human consequences of English sailors including John Hawkins, Francis Drake’s 1577–80 circumnavigation, Walter Raleigh’s Roanoke colony, and the 1600 East India Company. Spec Anchor (KT 2.4): 2.3 English sailors: Hawkins and Drake; circumnavigation 1577–1580, voyages and trade; the role of Raleigh.",
         "objectives": [
@@ -11772,200 +11812,205 @@ const unitData = {
           "a": "Heavy fines and treason statutes broke open defiance while most Catholics stayed loyal"
         }
       ],
-      "exam_practice": [
-        {
-          "id": "aqa_elizabethan_england_l9_q1",
-          "tariff": "8 marks",
-          "type": "aqa_interpretation_8",
-          "question_type": "AQA Paper 2B Q1: Convincing Interpretation (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2B (8145/2B/C)",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "provenance_pill": "AQA 8145/2B/C Style • Zero Provenance",
-          "question": "Q1. How convincing is Interpretation A about the threat English Catholics posed to Queen Elizabeth I? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
-          "source_stimuli": [
-            {
-              "label": "Interpretation A",
-              "title": "Adapted from a study of Reformation England (2018)",
-              "provenance": "Adapted from a study of Reformation England (2018)",
-              "type": "interpretation",
-              "quote": "From 1569 until Elizabeth’s death, English Catholics formed a united underground army eager to kill the Queen. The 1570 Papal Bull turned every Catholic household into an active Spanish outpost, and only mass hangings prevented civil war."
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2B (8145/2B/C) Exam Practice",
+        "tariff": "8 marks + 8 marks + 8 marks",
+        "paper_code": "8145/2B/C",
+        "questions": [
+          {
+            "id": "aqa_elizabethan_england_l9_q1",
+            "tariff": "8 marks",
+            "type": "aqa_interpretation_8",
+            "question_type": "AQA Paper 2B Q1: Convincing Interpretation (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2B (8145/2B/C)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "provenance_pill": "AQA 8145/2B/C Style • Zero Provenance",
+            "question": "Q1. How convincing is Interpretation A about the threat English Catholics posed to Queen Elizabeth I? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+            "source_stimuli": [
+              {
+                "label": "Interpretation A",
+                "title": "Adapted from a study of Reformation England (2018)",
+                "provenance": "Adapted from a study of Reformation England (2018)",
+                "type": "interpretation",
+                "quote": "From 1569 until Elizabeth’s death, English Catholics formed a united underground army eager to kill the Queen. The 1570 Papal Bull turned every Catholic household into an active Spanish outpost, and only mass hangings prevented civil war."
+              }
+            ],
+            "prompt": "Test specific claims inside Interpretation A against precise Elizabethan contextual knowledge—explain what IS convincing AND what exaggerates or omits, ending in a crisp judgement.",
+            "examiner_tip": "STRICT AQA RULE: Never evaluate author bias, date, or provenance on Paper 2B Q1! Only test the historical accuracy of what Interpretation A says using your own knowledge.",
+            "model": "<p>Interpretation A is convincing in showing why Elizabeth’s Privy Council feared real Catholic danger. In 1569 Catholic earls marched into Durham Cathedral in the Northern Rebellion; in 1570 Pope Pius V issued <em>Regnans in Excelsis</em> freeing subjects from obedience; and from 1574–80 Douai seminary priests and Jesuits like Edmund Campion toured gentry priest holes while exiles urged invasion—provoking £20 monthly recusancy fines (1581) and the 1585 Priests Act.</p><p>However, describing English Catholics as a \"united underground army\" is deeply unconvincing. Southern Catholics ignored the 1569 rebellion completely, while missionaries themselves divided between plotters and spiritual priests like Campion, who insisted he prayed for his Queen. Facing heavy fines and the 1593 Five Mile Act, under two per cent remained open recusants, while most quiet \"church papists\" backed Elizabeth loyally during the 1588 Armada.</p>",
+            "model_tiers": {
+              "tier_2m": "Interpretation A says all English Catholics wanted to kill Elizabeth and backed Spain after 1570. This is partly true because northern earls led the 1569 Northern Rebellion and Jesuits came in 1580. However, most Catholics refused to rebel and stayed loyal against the 1588 Spanish Armada.",
+              "tier_5m": "<p>Interpretation A is convincing about real security threats that alarmed Elizabeth’s government. In 1569 northern Catholic earls seized Durham Cathedral, Pope Pius V’s 1570 Papal Bull excommunicated Elizabeth, and Douai and Jesuit missionaries like Edmund Campion secretly toured gentry houses, prompting £20 monthly recusancy fines (1581) and the 1585 Priests Act.</p><p>However, claiming Catholics formed a \"united underground army\" is unconvincing. Southern Catholics ignored the 1569 rising, Campion denied plotting treason, fewer than two per cent stayed open recusants by 1600, and most rallied loyally in 1588.</p>",
+              "tier_8m": "<p>Interpretation A is convincing in showing why Elizabeth’s Privy Council feared real Catholic danger. In 1569 Catholic earls marched into Durham Cathedral in the Northern Rebellion; in 1570 Pope Pius V issued <em>Regnans in Excelsis</em> freeing subjects from obedience; and from 1574–80 Douai seminary priests and Jesuits like Edmund Campion toured gentry priest holes while exiles urged invasion—provoking £20 monthly recusancy fines (1581) and the 1585 Priests Act.</p><p>However, describing English Catholics as a \"united underground army\" is deeply unconvincing. Southern Catholics ignored the 1569 rebellion completely, while missionaries themselves divided between plotters and spiritual priests like Campion, who insisted he prayed for his Queen. Facing heavy fines and the 1593 Five Mile Act, under two per cent remained open recusants, while most quiet \"church papists\" backed Elizabeth loyally during the 1588 Armada.</p>"
+            },
+            "mark_scheme": "Level 1 (1–2m): Basic agreement/disagreement using thin knowledge. Level 2 (3–4m): Simple knowledge supporting or challenging one point. Level 3 (5–6m): Developed two-sided evaluation testing Interpretation A against specific facts. Level 4 (7–8m): Complex judgement explaining both strengths and limits across the full period.",
+            "scaffolding": {
+              "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "C1",
+                  "name": "Test Convincing Claims (AO4)",
+                  "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
+                },
+                {
+                  "letter": "C2",
+                  "name": "Test Limits & Verdict (AO4)",
+                  "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
+                "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
+                "Overall, Interpretation A is partially/largely convincing because..."
+              ],
+              "connectives_label": "Evaluation Connectives",
+              "connectives_bank": [
+                "Tested against own knowledge",
+                "This is supported by",
+                "However, it exaggerates",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Middle Way",
+                "Northern Rebellion",
+                "Excommunication",
+                "Douai seminary",
+                "Jesuits",
+                "Edmund Campion",
+                "Recusancy",
+                "Priest hole"
+              ]
             }
-          ],
-          "prompt": "Test specific claims inside Interpretation A against precise Elizabethan contextual knowledge—explain what IS convincing AND what exaggerates or omits, ending in a crisp judgement.",
-          "examiner_tip": "STRICT AQA RULE: Never evaluate author bias, date, or provenance on Paper 2B Q1! Only test the historical accuracy of what Interpretation A says using your own knowledge.",
-          "model": "<p>Interpretation A is convincing in showing why Elizabeth’s Privy Council feared real Catholic danger. In 1569 Catholic earls marched into Durham Cathedral in the Northern Rebellion; in 1570 Pope Pius V issued <em>Regnans in Excelsis</em> freeing subjects from obedience; and from 1574–80 Douai seminary priests and Jesuits like Edmund Campion toured gentry priest holes while exiles urged invasion—provoking £20 monthly recusancy fines (1581) and the 1585 Priests Act.</p><p>However, describing English Catholics as a \"united underground army\" is deeply unconvincing. Southern Catholics ignored the 1569 rebellion completely, while missionaries themselves divided between plotters and spiritual priests like Campion, who insisted he prayed for his Queen. Facing heavy fines and the 1593 Five Mile Act, under two per cent remained open recusants, while most quiet \"church papists\" backed Elizabeth loyally during the 1588 Armada.</p>",
-          "model_tiers": {
-            "tier_2m": "Interpretation A says all English Catholics wanted to kill Elizabeth and backed Spain after 1570. This is partly true because northern earls led the 1569 Northern Rebellion and Jesuits came in 1580. However, most Catholics refused to rebel and stayed loyal against the 1588 Spanish Armada.",
-            "tier_5m": "<p>Interpretation A is convincing about real security threats that alarmed Elizabeth’s government. In 1569 northern Catholic earls seized Durham Cathedral, Pope Pius V’s 1570 Papal Bull excommunicated Elizabeth, and Douai and Jesuit missionaries like Edmund Campion secretly toured gentry houses, prompting £20 monthly recusancy fines (1581) and the 1585 Priests Act.</p><p>However, claiming Catholics formed a \"united underground army\" is unconvincing. Southern Catholics ignored the 1569 rising, Campion denied plotting treason, fewer than two per cent stayed open recusants by 1600, and most rallied loyally in 1588.</p>",
-            "tier_8m": "<p>Interpretation A is convincing in showing why Elizabeth’s Privy Council feared real Catholic danger. In 1569 Catholic earls marched into Durham Cathedral in the Northern Rebellion; in 1570 Pope Pius V issued <em>Regnans in Excelsis</em> freeing subjects from obedience; and from 1574–80 Douai seminary priests and Jesuits like Edmund Campion toured gentry priest holes while exiles urged invasion—provoking £20 monthly recusancy fines (1581) and the 1585 Priests Act.</p><p>However, describing English Catholics as a \"united underground army\" is deeply unconvincing. Southern Catholics ignored the 1569 rebellion completely, while missionaries themselves divided between plotters and spiritual priests like Campion, who insisted he prayed for his Queen. Facing heavy fines and the 1593 Five Mile Act, under two per cent remained open recusants, while most quiet \"church papists\" backed Elizabeth loyally during the 1588 Armada.</p>"
           },
-          "mark_scheme": "Level 1 (1–2m): Basic agreement/disagreement using thin knowledge. Level 2 (3–4m): Simple knowledge supporting or challenging one point. Level 3 (5–6m): Developed two-sided evaluation testing Interpretation A against specific facts. Level 4 (7–8m): Complex judgement explaining both strengths and limits across the full period.",
-          "scaffolding": {
-            "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "C1",
-                "name": "Test Convincing Claims (AO4)",
-                "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
-              },
-              {
-                "letter": "C2",
-                "name": "Test Limits & Verdict (AO4)",
-                "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
-              }
-            ],
-            "sentence_starters": [
-              "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
-              "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
-              "Overall, Interpretation A is partially/largely convincing because..."
-            ],
-            "connectives_label": "Evaluation Connectives",
-            "connectives_bank": [
-              "Tested against own knowledge",
-              "This is supported by",
-              "However, it exaggerates",
-              "Overall"
-            ],
-            "vocab_bank": [
-              "Middle Way",
-              "Northern Rebellion",
-              "Excommunication",
-              "Douai seminary",
-              "Jesuits",
-              "Edmund Campion",
-              "Recusancy",
-              "Priest hole"
-            ]
-          }
-        },
-        {
-          "id": "aqa_elizabethan_england_l9_q2",
-          "tariff": "8 marks",
-          "type": "aqa_importance_8",
-          "question_type": "AQA Paper 2B Q2: Explaining Importance (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2B (8145/2B/C)",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "provenance_pill": "★ High-Yield Forecast",
-          "question": "Q2. Explain what was important about the 1570 Papal Bull and Catholic missionaries for Elizabethan England. [8 marks]",
-          "prompt": "Write two focused PEEL paragraphs explaining two distinct reasons WHY the event, person, or policy mattered to Elizabeth’s rule—showing immediate effects AND wider political/social consequences.",
-          "examiner_tip": "Avoid storytelling what happened: open every paragraph with \"First, [X] was important because...\" and trace real consequences on stability, economy, or power.",
-          "model": "<p>Pope Pius V’s February 1570 Papal Bull <em>Regnans in Excelsis</em> permanently shattered the quiet tolerance of Elizabeth’s 1559 Middle Way. During the 1560s, most Catholics had conformed outwardly for a one-shilling fine. By pronouncing Elizabeth’s excommunication and ordering subjects to disobey her laws, Rome forced loyal Catholics to choose between Crown and faith while convincing Burghley and Walsingham that Catholicism meant treason—immediately triggering the 1571 Treason Act.</p><p>Following that crisis, Douai seminary priests (1574) and Jesuit missionaries led by Edmund Campion (1580) stopped old Catholicism fading peacefully. Disguised inside Nicholas Owen’s manor priest holes, they revived secret Mass while exiled founder William Allen backed foreign invasion. In response, Parliament raised recusancy fines to £20 monthly (1581) and passed the 1585 Priests Act, executing over 180 priests and helpers like Margaret Clitherow.</p>",
-          "model_tiers": {
-            "tier_2m": "The 1570 Papal Bull was important because Pope Pius V excommunicated Elizabeth and told English Catholics not to obey her. Later, Douai priests and Jesuit missionaries like Edmund Campion came secretly in 1580, making Elizabeth’s government pass harsh treason laws and heavy fines.",
-            "tier_5m": "<p>Pope Pius V’s 1570 Papal Bull <em>Regnans in Excelsis</em> was important because excommunicating Elizabeth ended the quiet compromise of her 1559 Middle Way. By ordering Catholics to disobey royal laws, it convinced Burghley and Walsingham that every Catholic was a potential traitor, triggering the 1571 Treason Act.</p><p>Douai seminary priests (from 1574) and Jesuits led by Edmund Campion (1580) were also important because hiding in gentry priest holes kept Catholicism alive instead of dying out—prompting £20 monthly recusancy fines (1581) and the 1585 Priests Act.</p>",
-            "tier_8m": "<p>Pope Pius V’s February 1570 Papal Bull <em>Regnans in Excelsis</em> permanently shattered the quiet tolerance of Elizabeth’s 1559 Middle Way. During the 1560s, most Catholics had conformed outwardly for a one-shilling fine. By pronouncing Elizabeth’s excommunication and ordering subjects to disobey her laws, Rome forced loyal Catholics to choose between Crown and faith while convincing Burghley and Walsingham that Catholicism meant treason—immediately triggering the 1571 Treason Act.</p><p>Following that crisis, Douai seminary priests (1574) and Jesuit missionaries led by Edmund Campion (1580) stopped old Catholicism fading peacefully. Disguised inside Nicholas Owen’s manor priest holes, they revived secret Mass while exiled founder William Allen backed foreign invasion. In response, Parliament raised recusancy fines to £20 monthly (1581) and passed the 1585 Priests Act, executing over 180 priests and helpers like Margaret Clitherow.</p>"
+          {
+            "id": "aqa_elizabethan_england_l9_q2",
+            "tariff": "8 marks",
+            "type": "aqa_importance_8",
+            "question_type": "AQA Paper 2B Q2: Explaining Importance (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2B (8145/2B/C)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "provenance_pill": "★ High-Yield Forecast",
+            "question": "Q2. Explain what was important about the 1570 Papal Bull and Catholic missionaries for Elizabethan England. [8 marks]",
+            "prompt": "Write two focused PEEL paragraphs explaining two distinct reasons WHY the event, person, or policy mattered to Elizabeth’s rule—showing immediate effects AND wider political/social consequences.",
+            "examiner_tip": "Avoid storytelling what happened: open every paragraph with \"First, [X] was important because...\" and trace real consequences on stability, economy, or power.",
+            "model": "<p>Pope Pius V’s February 1570 Papal Bull <em>Regnans in Excelsis</em> permanently shattered the quiet tolerance of Elizabeth’s 1559 Middle Way. During the 1560s, most Catholics had conformed outwardly for a one-shilling fine. By pronouncing Elizabeth’s excommunication and ordering subjects to disobey her laws, Rome forced loyal Catholics to choose between Crown and faith while convincing Burghley and Walsingham that Catholicism meant treason—immediately triggering the 1571 Treason Act.</p><p>Following that crisis, Douai seminary priests (1574) and Jesuit missionaries led by Edmund Campion (1580) stopped old Catholicism fading peacefully. Disguised inside Nicholas Owen’s manor priest holes, they revived secret Mass while exiled founder William Allen backed foreign invasion. In response, Parliament raised recusancy fines to £20 monthly (1581) and passed the 1585 Priests Act, executing over 180 priests and helpers like Margaret Clitherow.</p>",
+            "model_tiers": {
+              "tier_2m": "The 1570 Papal Bull was important because Pope Pius V excommunicated Elizabeth and told English Catholics not to obey her. Later, Douai priests and Jesuit missionaries like Edmund Campion came secretly in 1580, making Elizabeth’s government pass harsh treason laws and heavy fines.",
+              "tier_5m": "<p>Pope Pius V’s 1570 Papal Bull <em>Regnans in Excelsis</em> was important because excommunicating Elizabeth ended the quiet compromise of her 1559 Middle Way. By ordering Catholics to disobey royal laws, it convinced Burghley and Walsingham that every Catholic was a potential traitor, triggering the 1571 Treason Act.</p><p>Douai seminary priests (from 1574) and Jesuits led by Edmund Campion (1580) were also important because hiding in gentry priest holes kept Catholicism alive instead of dying out—prompting £20 monthly recusancy fines (1581) and the 1585 Priests Act.</p>",
+              "tier_8m": "<p>Pope Pius V’s February 1570 Papal Bull <em>Regnans in Excelsis</em> permanently shattered the quiet tolerance of Elizabeth’s 1559 Middle Way. During the 1560s, most Catholics had conformed outwardly for a one-shilling fine. By pronouncing Elizabeth’s excommunication and ordering subjects to disobey her laws, Rome forced loyal Catholics to choose between Crown and faith while convincing Burghley and Walsingham that Catholicism meant treason—immediately triggering the 1571 Treason Act.</p><p>Following that crisis, Douai seminary priests (1574) and Jesuit missionaries led by Edmund Campion (1580) stopped old Catholicism fading peacefully. Disguised inside Nicholas Owen’s manor priest holes, they revived secret Mass while exiled founder William Allen backed foreign invasion. In response, Parliament raised recusancy fines to £20 monthly (1581) and passed the 1585 Priests Act, executing over 180 priests and helpers like Margaret Clitherow.</p>"
+            },
+            "mark_scheme": "Level 1 (1–2m): Simple narrative description. Level 2 (3–4m): Explains one basic reason for importance. Level 3 (5–6m): Explains two clear reasons with named Elizabethan details. Level 4 (7–8m): Analyses immediate and broader political/social significance clearly.",
+            "scaffolding": {
+              "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "First Consequence (AO1 + AO2)",
+                  "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
+                },
+                {
+                  "letter": "2",
+                  "name": "Second Consequence & Wider Context",
+                  "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, this was important because it immediately changed...",
+                "Second, it had wider consequences across the reign because...",
+                "Taken together, its overall importance lay in how it..."
+              ],
+              "connectives_label": "Consequence Connectives",
+              "connectives_bank": [
+                "This mattered because",
+                "As a direct result",
+                "More widely",
+                "Consequently"
+              ],
+              "vocab_bank": [
+                "Middle Way",
+                "Northern Rebellion",
+                "Excommunication",
+                "Douai seminary",
+                "Jesuits",
+                "Edmund Campion",
+                "Recusancy",
+                "Priest hole"
+              ]
+            }
           },
-          "mark_scheme": "Level 1 (1–2m): Simple narrative description. Level 2 (3–4m): Explains one basic reason for importance. Level 3 (5–6m): Explains two clear reasons with named Elizabethan details. Level 4 (7–8m): Analyses immediate and broader political/social significance clearly.",
-          "scaffolding": {
-            "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "1",
-                "name": "First Consequence (AO1 + AO2)",
-                "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
-              },
-              {
-                "letter": "2",
-                "name": "Second Consequence & Wider Context",
-                "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
-              }
-            ],
-            "sentence_starters": [
-              "First, this was important because it immediately changed...",
-              "Second, it had wider consequences across the reign because...",
-              "Taken together, its overall importance lay in how it..."
-            ],
-            "connectives_label": "Consequence Connectives",
-            "connectives_bank": [
-              "This mattered because",
-              "As a direct result",
-              "More widely",
-              "Consequently"
-            ],
-            "vocab_bank": [
-              "Middle Way",
-              "Northern Rebellion",
-              "Excommunication",
-              "Douai seminary",
-              "Jesuits",
-              "Edmund Campion",
-              "Recusancy",
-              "Priest hole"
-            ]
+          {
+            "id": "aqa_elizabethan_england_l9_q3",
+            "tariff": "8 marks",
+            "type": "aqa_account_8",
+            "question_type": "AQA Paper 2B Q3: Narrative Account (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2B (8145/2B/C)",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Lesson 9 (p. 19)",
+            "provenance_pill": "Cause → Turning Point → Consequence",
+            "question": "Q3. Write an account of how Elizabeth I’s government dealt with the Catholic challenge between 1559 and 1593. [8 marks]",
+            "prompt": "Trace chronological cause-and-effect links cleanly across two or three stages—using connectives like \"This triggered...\", \"Escalating tensions led to...\", and \"Consequently...\".",
+            "examiner_tip": "Q3 is NOT a story list of events: examiners reward causal analysis explaining how each stage drove the next shift or crisis.",
+            "model": "<p>Government policy toward Catholics escalated from cautious compromise in 1559 to ruthless legal containment by 1593. Initially, Elizabeth’s Middle Way Acts of Supremacy and Uniformity kept cathedrals, vestments, and a mild one-shilling absence fine so quiet Catholics conformed. That calm ended when northern earls sparked the 1569 Northern Rebellion—crushed with 450 hangings—and Pope Pius V’s 1570 Papal Bull excommunicated Elizabeth, causing Parliament’s 1571 Treason Act banning papal decrees.</p><p>When Douai seminary priests (1574) and Jesuits led by Edmund Campion (1580) strengthened gentry faith inside priest holes, Walsingham’s spies tracked and executed Campion in 1581 while Parliament hiked recusancy fines to £20 a month. Amid rising war danger, the 1585 Priests Act made overseas-trained priesthood high treason, and the 1593 Five Mile Act restricted recusants’ movement—cutting open recusancy below two per cent.</p>",
+            "model_tiers": {
+              "tier_2m": "In 1559 Elizabeth started with a gentle Middle Way settlement charging one shilling for missing church. After northern earls rebelled in 1569 and the Pope sent a Papal Bull in 1570, Parliament passed £20 recusancy fines in 1581, the 1585 Priests Act, and the 1593 Five Mile Act.",
+              "tier_5m": "<p>Initially Elizabeth adopted a careful Middle Way in 1559, keeping bishops and robes while charging just one shilling for missing Anglican services. That peace broke in 1569 when northern earls seized Durham Cathedral and Pope Pius V issued the 1570 Papal Bull, prompting harsh executions and 1571 treason laws.</p><p>As Douai priests (1574) and Jesuits led by Edmund Campion (1580) revived manor worship in priest holes, Walsingham captured Campion in 1581 and Parliament raised recusancy fines to £20 monthly. By 1585 priesthood became high treason, before the 1593 Five Mile Act pinned down remaining recusants.</p>",
+              "tier_8m": "<p>Government policy toward Catholics escalated from cautious compromise in 1559 to ruthless legal containment by 1593. Initially, Elizabeth’s Middle Way Acts of Supremacy and Uniformity kept cathedrals, vestments, and a mild one-shilling absence fine so quiet Catholics conformed. That calm ended when northern earls sparked the 1569 Northern Rebellion—crushed with 450 hangings—and Pope Pius V’s 1570 Papal Bull excommunicated Elizabeth, causing Parliament’s 1571 Treason Act banning papal decrees.</p><p>When Douai seminary priests (1574) and Jesuits led by Edmund Campion (1580) strengthened gentry faith inside priest holes, Walsingham’s spies tracked and executed Campion in 1581 while Parliament hiked recusancy fines to £20 a month. Amid rising war danger, the 1585 Priests Act made overseas-trained priesthood high treason, and the 1593 Five Mile Act restricted recusants’ movement—cutting open recusancy below two per cent.</p>"
+            },
+            "mark_scheme": "Level 1 (1–2m): Basic chronological outline. Level 2 (3–4m): Pure chronological narrative capped at max 4/8 without causal links. Level 3 (5–6m): Developed analytical narrative showing cause and consequence. Level 4 (7–8m): Complex causal account tracing turning points and cumulative change.",
+            "scaffolding": {
+              "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Opening Cause / Stage 1 (AO1 + AO2)",
+                  "prompt": "Explain how the crisis or development began using precise names, dates, and events."
+                },
+                {
+                  "letter": "2",
+                  "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
+                  "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "This development began when... which created immediate pressure because...",
+                "As a direct consequence, this escalated into... forcing...",
+                "Ultimately, these connected stages reshaped the wider situation because..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "As a direct consequence",
+                "This triggered",
+                "Which in turn forced",
+                "Escalating into"
+              ],
+              "vocab_bank": [
+                "Middle Way",
+                "Northern Rebellion",
+                "Excommunication",
+                "Douai seminary",
+                "Jesuits",
+                "Edmund Campion",
+                "Recusancy",
+                "Priest hole"
+              ]
+            }
           }
-        },
-        {
-          "id": "aqa_elizabethan_england_l9_q3",
-          "tariff": "8 marks",
-          "type": "aqa_account_8",
-          "question_type": "AQA Paper 2B Q3: Narrative Account (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2B (8145/2B/C)",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Workbook • Lesson 9 (p. 19)",
-          "provenance_pill": "Cause → Turning Point → Consequence",
-          "question": "Q3. Write an account of how Elizabeth I’s government dealt with the Catholic challenge between 1559 and 1593. [8 marks]",
-          "prompt": "Trace chronological cause-and-effect links cleanly across two or three stages—using connectives like \"This triggered...\", \"Escalating tensions led to...\", and \"Consequently...\".",
-          "examiner_tip": "Q3 is NOT a story list of events: examiners reward causal analysis explaining how each stage drove the next shift or crisis.",
-          "model": "<p>Government policy toward Catholics escalated from cautious compromise in 1559 to ruthless legal containment by 1593. Initially, Elizabeth’s Middle Way Acts of Supremacy and Uniformity kept cathedrals, vestments, and a mild one-shilling absence fine so quiet Catholics conformed. That calm ended when northern earls sparked the 1569 Northern Rebellion—crushed with 450 hangings—and Pope Pius V’s 1570 Papal Bull excommunicated Elizabeth, causing Parliament’s 1571 Treason Act banning papal decrees.</p><p>When Douai seminary priests (1574) and Jesuits led by Edmund Campion (1580) strengthened gentry faith inside priest holes, Walsingham’s spies tracked and executed Campion in 1581 while Parliament hiked recusancy fines to £20 a month. Amid rising war danger, the 1585 Priests Act made overseas-trained priesthood high treason, and the 1593 Five Mile Act restricted recusants’ movement—cutting open recusancy below two per cent.</p>",
-          "model_tiers": {
-            "tier_2m": "In 1559 Elizabeth started with a gentle Middle Way settlement charging one shilling for missing church. After northern earls rebelled in 1569 and the Pope sent a Papal Bull in 1570, Parliament passed £20 recusancy fines in 1581, the 1585 Priests Act, and the 1593 Five Mile Act.",
-            "tier_5m": "<p>Initially Elizabeth adopted a careful Middle Way in 1559, keeping bishops and robes while charging just one shilling for missing Anglican services. That peace broke in 1569 when northern earls seized Durham Cathedral and Pope Pius V issued the 1570 Papal Bull, prompting harsh executions and 1571 treason laws.</p><p>As Douai priests (1574) and Jesuits led by Edmund Campion (1580) revived manor worship in priest holes, Walsingham captured Campion in 1581 and Parliament raised recusancy fines to £20 monthly. By 1585 priesthood became high treason, before the 1593 Five Mile Act pinned down remaining recusants.</p>",
-            "tier_8m": "<p>Government policy toward Catholics escalated from cautious compromise in 1559 to ruthless legal containment by 1593. Initially, Elizabeth’s Middle Way Acts of Supremacy and Uniformity kept cathedrals, vestments, and a mild one-shilling absence fine so quiet Catholics conformed. That calm ended when northern earls sparked the 1569 Northern Rebellion—crushed with 450 hangings—and Pope Pius V’s 1570 Papal Bull excommunicated Elizabeth, causing Parliament’s 1571 Treason Act banning papal decrees.</p><p>When Douai seminary priests (1574) and Jesuits led by Edmund Campion (1580) strengthened gentry faith inside priest holes, Walsingham’s spies tracked and executed Campion in 1581 while Parliament hiked recusancy fines to £20 a month. Amid rising war danger, the 1585 Priests Act made overseas-trained priesthood high treason, and the 1593 Five Mile Act restricted recusants’ movement—cutting open recusancy below two per cent.</p>"
-          },
-          "mark_scheme": "Level 1 (1–2m): Basic chronological outline. Level 2 (3–4m): Pure chronological narrative capped at max 4/8 without causal links. Level 3 (5–6m): Developed analytical narrative showing cause and consequence. Level 4 (7–8m): Complex causal account tracing turning points and cumulative change.",
-          "scaffolding": {
-            "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "1",
-                "name": "Opening Cause / Stage 1 (AO1 + AO2)",
-                "prompt": "Explain how the crisis or development began using precise names, dates, and events."
-              },
-              {
-                "letter": "2",
-                "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
-                "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
-              }
-            ],
-            "sentence_starters": [
-              "This development began when... which created immediate pressure because...",
-              "As a direct consequence, this escalated into... forcing...",
-              "Ultimately, these connected stages reshaped the wider situation because..."
-            ],
-            "connectives_label": "Causal Connectives",
-            "connectives_bank": [
-              "As a direct consequence",
-              "This triggered",
-              "Which in turn forced",
-              "Escalating into"
-            ],
-            "vocab_bank": [
-              "Middle Way",
-              "Northern Rebellion",
-              "Excommunication",
-              "Douai seminary",
-              "Jesuits",
-              "Edmund Campion",
-              "Recusancy",
-              "Priest hole"
-            ]
-          }
-        }
-      ],
+        ]
+      },
       "teacher_notes": {
         "primer": "Evaluate how far Elizabeth I’s Middle Way religious settlement survived Catholic resistance from the 1569 Northern Rebellion, the 1570 Papal Bull, Jesuit missionaries like Edmund Campion, and strict recusancy laws. Spec Anchor (KT 3.1): 3.1 Religious matters: the question of religion, English Catholicism and Protestantism; the Northern Rebellion; Elizabeth’s excommunication; the missionaries; Catholic plots and the threat to the Elizabethan settlement.",
         "objectives": [
@@ -13103,200 +13148,205 @@ const unitData = {
           "a": "Vulgar tracts alienated moderates, council protectors died, and 1593 laws crushed separatists"
         }
       ],
-      "exam_practice": [
-        {
-          "id": "aqa_elizabethan_england_l10_q1",
-          "tariff": "8 marks",
-          "type": "aqa_interpretation_8",
-          "question_type": "AQA Paper 2B Q1: Convincing Interpretation (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2B (8145/2B/C)",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Workbook • Lesson 10 (p. 21)",
-          "provenance_pill": "AQA 8145/2B/C Style • Zero Provenance",
-          "question": "Q1. How convincing is Interpretation A about the Puritan threat to Elizabeth I? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
-          "source_stimuli": [
-            {
-              "label": "Interpretation A",
-              "title": "Adapted from an ecclesiastical history of Tudor England (2016)",
-              "provenance": "Adapted from an ecclesiastical history of Tudor England (2016)",
-              "type": "interpretation",
-              "quote": "Puritanism was a relentless revolutionary force that threatened to overthrow Queen Elizabeth I’s Crown just as much as Catholic plots did. From Archbishop Grindal’s open rebellion to the Marprelate presses, unified Puritan radicals kept Elizabeth’s Church on the brink of collapse."
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2B (8145/2B/C) Exam Practice",
+        "tariff": "8 marks + 8 marks + 8 marks",
+        "paper_code": "8145/2B/C",
+        "questions": [
+          {
+            "id": "aqa_elizabethan_england_l10_q1",
+            "tariff": "8 marks",
+            "type": "aqa_interpretation_8",
+            "question_type": "AQA Paper 2B Q1: Convincing Interpretation (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2B (8145/2B/C)",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Lesson 10 (p. 21)",
+            "provenance_pill": "AQA 8145/2B/C Style • Zero Provenance",
+            "question": "Q1. How convincing is Interpretation A about the Puritan threat to Elizabeth I? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+            "source_stimuli": [
+              {
+                "label": "Interpretation A",
+                "title": "Adapted from an ecclesiastical history of Tudor England (2016)",
+                "provenance": "Adapted from an ecclesiastical history of Tudor England (2016)",
+                "type": "interpretation",
+                "quote": "Puritanism was a relentless revolutionary force that threatened to overthrow Queen Elizabeth I’s Crown just as much as Catholic plots did. From Archbishop Grindal’s open rebellion to the Marprelate presses, unified Puritan radicals kept Elizabeth’s Church on the brink of collapse."
+              }
+            ],
+            "prompt": "Test specific claims inside Interpretation A against precise Elizabethan contextual knowledge—explain what IS convincing AND what exaggerates or omits, ending in a crisp judgement.",
+            "examiner_tip": "STRICT AQA RULE: Never evaluate author bias, date, or provenance on Paper 2B Q1! Only test the historical accuracy of what Interpretation A says using your own knowledge.",
+            "model": "<p>Interpretation A is convincing in noting genuine friction between Puritan reformers and Elizabeth’s 1559 settlement. Thirty-seven London clergy refused white surplice vestments under Matthew Parker in 1566; MPs pushed Prayer Book reform in 1571; Archbishop Edmund Grindal endured house arrest from 1576 after refusing to ban clergy prophesyings; and Presbyterians under Thomas Cartwright wanted bishops abolished.</p><p>However, claiming unified Puritan revolutionaries put Elizabeth’s Crown \"on the brink of collapse\" like Catholic plots is deeply unconvincing. Unlike papal plotters, Puritans stayed fiercely loyal to Elizabeth against Spain. Puritans were also divided: moderate gentlemen disgusted by the vulgar 1588–89 Marprelate Tracts abandoned radicals. Once Council patrons Leicester (1588) and Walsingham (1590) died, Archbishop John Whitgift’s 1583 Three Articles, High Commission oaths, and the 1593 Act against Seditious Sectaries crushed dissent without shaking the throne.</p>",
+            "model_tiers": {
+              "tier_2m": "Interpretation A says Puritans nearly overthrew Elizabeth like Catholic plotters did. This is partly true because Puritans protested vestments in 1566 and Archbishop Grindal defied Elizabeth over prophesyings. However, Puritans were loyal to Elizabeth against Spain, and Archbishop John Whitgift defeated their challenge cleanly.",
+              "tier_5m": "<p>Interpretation A is convincing about real religious friction inside England. Clergy clashed with Archbishop Matthew Parker over white surplices in 1566, Archbishop Edmund Grindal was suspended after defending prophesyings in 1576, and radical Presbyterians and Marprelate pamphlets attacked bishops directly.</p><p>However, calling Puritans a unified revolutionary threat like Catholic plotters is unconvincing. Loyal Puritans prayed for Elizabeth against Spain and moderates hated the 1588–89 Marprelate Tracts, while Archbishop John Whitgift’s 1583 Three Articles and the 1593 Act cleanly broke organised dissent.</p>",
+              "tier_8m": "<p>Interpretation A is convincing in noting genuine friction between Puritan reformers and Elizabeth’s 1559 settlement. Thirty-seven London clergy refused white surplice vestments under Matthew Parker in 1566; MPs pushed Prayer Book reform in 1571; Archbishop Edmund Grindal endured house arrest from 1576 after refusing to ban clergy prophesyings; and Presbyterians under Thomas Cartwright wanted bishops abolished.</p><p>However, claiming unified Puritan revolutionaries put Elizabeth’s Crown \"on the brink of collapse\" like Catholic plots is deeply unconvincing. Unlike papal plotters, Puritans stayed fiercely loyal to Elizabeth against Spain. Puritans were also divided: moderate gentlemen disgusted by the vulgar 1588–89 Marprelate Tracts abandoned radicals. Once Council patrons Leicester (1588) and Walsingham (1590) died, Archbishop John Whitgift’s 1583 Three Articles, High Commission oaths, and the 1593 Act against Seditious Sectaries crushed dissent without shaking the throne.</p>"
+            },
+            "mark_scheme": "Level 1 (1–2m): Basic agreement/disagreement using thin knowledge. Level 2 (3–4m): Simple knowledge supporting or challenging one point. Level 3 (5–6m): Developed two-sided evaluation testing Interpretation A against specific facts. Level 4 (7–8m): Complex judgement explaining both strengths and limits across the full period.",
+            "scaffolding": {
+              "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "C1",
+                  "name": "Test Convincing Claims (AO4)",
+                  "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
+                },
+                {
+                  "letter": "C2",
+                  "name": "Test Limits & Verdict (AO4)",
+                  "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
+                "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
+                "Overall, Interpretation A is partially/largely convincing because..."
+              ],
+              "connectives_label": "Evaluation Connectives",
+              "connectives_bank": [
+                "Tested against own knowledge",
+                "This is supported by",
+                "However, it exaggerates",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Puritans",
+                "Presbyterians",
+                "Vestments",
+                "Matthew Parker",
+                "Prophesyings",
+                "Edmund Grindal",
+                "John Whitgift",
+                "Separatists"
+              ]
             }
-          ],
-          "prompt": "Test specific claims inside Interpretation A against precise Elizabethan contextual knowledge—explain what IS convincing AND what exaggerates or omits, ending in a crisp judgement.",
-          "examiner_tip": "STRICT AQA RULE: Never evaluate author bias, date, or provenance on Paper 2B Q1! Only test the historical accuracy of what Interpretation A says using your own knowledge.",
-          "model": "<p>Interpretation A is convincing in noting genuine friction between Puritan reformers and Elizabeth’s 1559 settlement. Thirty-seven London clergy refused white surplice vestments under Matthew Parker in 1566; MPs pushed Prayer Book reform in 1571; Archbishop Edmund Grindal endured house arrest from 1576 after refusing to ban clergy prophesyings; and Presbyterians under Thomas Cartwright wanted bishops abolished.</p><p>However, claiming unified Puritan revolutionaries put Elizabeth’s Crown \"on the brink of collapse\" like Catholic plots is deeply unconvincing. Unlike papal plotters, Puritans stayed fiercely loyal to Elizabeth against Spain. Puritans were also divided: moderate gentlemen disgusted by the vulgar 1588–89 Marprelate Tracts abandoned radicals. Once Council patrons Leicester (1588) and Walsingham (1590) died, Archbishop John Whitgift’s 1583 Three Articles, High Commission oaths, and the 1593 Act against Seditious Sectaries crushed dissent without shaking the throne.</p>",
-          "model_tiers": {
-            "tier_2m": "Interpretation A says Puritans nearly overthrew Elizabeth like Catholic plotters did. This is partly true because Puritans protested vestments in 1566 and Archbishop Grindal defied Elizabeth over prophesyings. However, Puritans were loyal to Elizabeth against Spain, and Archbishop John Whitgift defeated their challenge cleanly.",
-            "tier_5m": "<p>Interpretation A is convincing about real religious friction inside England. Clergy clashed with Archbishop Matthew Parker over white surplices in 1566, Archbishop Edmund Grindal was suspended after defending prophesyings in 1576, and radical Presbyterians and Marprelate pamphlets attacked bishops directly.</p><p>However, calling Puritans a unified revolutionary threat like Catholic plotters is unconvincing. Loyal Puritans prayed for Elizabeth against Spain and moderates hated the 1588–89 Marprelate Tracts, while Archbishop John Whitgift’s 1583 Three Articles and the 1593 Act cleanly broke organised dissent.</p>",
-            "tier_8m": "<p>Interpretation A is convincing in noting genuine friction between Puritan reformers and Elizabeth’s 1559 settlement. Thirty-seven London clergy refused white surplice vestments under Matthew Parker in 1566; MPs pushed Prayer Book reform in 1571; Archbishop Edmund Grindal endured house arrest from 1576 after refusing to ban clergy prophesyings; and Presbyterians under Thomas Cartwright wanted bishops abolished.</p><p>However, claiming unified Puritan revolutionaries put Elizabeth’s Crown \"on the brink of collapse\" like Catholic plots is deeply unconvincing. Unlike papal plotters, Puritans stayed fiercely loyal to Elizabeth against Spain. Puritans were also divided: moderate gentlemen disgusted by the vulgar 1588–89 Marprelate Tracts abandoned radicals. Once Council patrons Leicester (1588) and Walsingham (1590) died, Archbishop John Whitgift’s 1583 Three Articles, High Commission oaths, and the 1593 Act against Seditious Sectaries crushed dissent without shaking the throne.</p>"
           },
-          "mark_scheme": "Level 1 (1–2m): Basic agreement/disagreement using thin knowledge. Level 2 (3–4m): Simple knowledge supporting or challenging one point. Level 3 (5–6m): Developed two-sided evaluation testing Interpretation A against specific facts. Level 4 (7–8m): Complex judgement explaining both strengths and limits across the full period.",
-          "scaffolding": {
-            "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "C1",
-                "name": "Test Convincing Claims (AO4)",
-                "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
-              },
-              {
-                "letter": "C2",
-                "name": "Test Limits & Verdict (AO4)",
-                "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
-              }
-            ],
-            "sentence_starters": [
-              "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
-              "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
-              "Overall, Interpretation A is partially/largely convincing because..."
-            ],
-            "connectives_label": "Evaluation Connectives",
-            "connectives_bank": [
-              "Tested against own knowledge",
-              "This is supported by",
-              "However, it exaggerates",
-              "Overall"
-            ],
-            "vocab_bank": [
-              "Puritans",
-              "Presbyterians",
-              "Vestments",
-              "Matthew Parker",
-              "Prophesyings",
-              "Edmund Grindal",
-              "John Whitgift",
-              "Separatists"
-            ]
-          }
-        },
-        {
-          "id": "aqa_elizabethan_england_l10_q2",
-          "tariff": "8 marks",
-          "type": "aqa_importance_8",
-          "question_type": "AQA Paper 2B Q2: Explaining Importance (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2B (8145/2B/C)",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "provenance_pill": "★ High-Yield Forecast",
-          "question": "Q2. Explain what was important about Archbishop John Whitgift in preserving Elizabeth I’s Religious Settlement. [8 marks]",
-          "prompt": "Write two focused PEEL paragraphs explaining two distinct reasons WHY the event, person, or policy mattered to Elizabeth’s rule—showing immediate effects AND wider political/social consequences.",
-          "examiner_tip": "Avoid storytelling what happened: open every paragraph with \"First, [X] was important because...\" and trace real consequences on stability, economy, or power.",
-          "model": "<p>Archbishop John Whitgift’s appointment in 1583 was decisive because it replaced Archbishop Grindal’s years of deadlock with relentless enforcement backed fully by Queen Elizabeth. Issuing his strict Three Articles at once, Whitgift forced every clergyman to swear obedience to royal supremacy, the Book of Common Prayer, and the Thirty-Nine Articles. Suspending three to four hundred defiant ministers swiftly deprived Puritan activists of safe official pulpits.</p><p>Just as important, Whitgift used the expanded Court of High Commission to interrogate suspected clergy under oath, dismantling secret Midland Presbyterian networks even when Lord Burghley worried it looked like an inquisition. Aided by public revulsion at the 1588–89 Marprelate Tracts and the deaths of Puritan patrons Leicester and Walsingham, Whitgift backed Parliament’s 1593 Act against Seditious Sectaries—crushing Separatism and keeping Elizabeth’s 1559 Settlement intact until 1603.</p>",
-          "model_tiers": {
-            "tier_2m": "Archbishop John Whitgift was important because Elizabeth appointed him in 1583 after suspending Archbishop Edmund Grindal. Whitgift banned preaching prophesyings immediately, forced every clergyman to sign his strict Three Articles agreeing with the Prayer Book and royal supremacy, and stopped Puritans and Separatists from changing the Church.",
-            "tier_5m": "<p>Archbishop John Whitgift was important first because his 1583 appointment ended years of weak discipline under suspended Archbishop Edmund Grindal. Issuing his strict Three Articles immediately forced every English minister to swear full obedience to royal supremacy, the Book of Common Prayer, and the Thirty-Nine Articles, suspending hundreds who refused.</p><p>Second, Whitgift expanded the Court of High Commission to interrogate suspects under oath and break underground Presbyterian networks across counties. Combined with the 1593 Act against Seditious Sectaries, he kept Elizabeth’s 1559 Middle Way intact until 1603.</p>",
-            "tier_8m": "<p>Archbishop John Whitgift’s appointment in 1583 was decisive because it replaced Archbishop Grindal’s years of deadlock with relentless enforcement backed fully by Queen Elizabeth. Issuing his strict Three Articles at once, Whitgift forced every clergyman to swear obedience to royal supremacy, the Book of Common Prayer, and the Thirty-Nine Articles. Suspending three to four hundred defiant ministers swiftly deprived Puritan activists of safe official pulpits.</p><p>Just as important, Whitgift used the expanded Court of High Commission to interrogate suspected clergy under oath, dismantling secret Midland Presbyterian networks even when Lord Burghley worried it looked like an inquisition. Aided by public revulsion at the 1588–89 Marprelate Tracts and the deaths of Puritan patrons Leicester and Walsingham, Whitgift backed Parliament’s 1593 Act against Seditious Sectaries—crushing Separatism and keeping Elizabeth’s 1559 Settlement intact until 1603.</p>"
+          {
+            "id": "aqa_elizabethan_england_l10_q2",
+            "tariff": "8 marks",
+            "type": "aqa_importance_8",
+            "question_type": "AQA Paper 2B Q2: Explaining Importance (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2B (8145/2B/C)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "provenance_pill": "★ High-Yield Forecast",
+            "question": "Q2. Explain what was important about Archbishop John Whitgift in preserving Elizabeth I’s Religious Settlement. [8 marks]",
+            "prompt": "Write two focused PEEL paragraphs explaining two distinct reasons WHY the event, person, or policy mattered to Elizabeth’s rule—showing immediate effects AND wider political/social consequences.",
+            "examiner_tip": "Avoid storytelling what happened: open every paragraph with \"First, [X] was important because...\" and trace real consequences on stability, economy, or power.",
+            "model": "<p>Archbishop John Whitgift’s appointment in 1583 was decisive because it replaced Archbishop Grindal’s years of deadlock with relentless enforcement backed fully by Queen Elizabeth. Issuing his strict Three Articles at once, Whitgift forced every clergyman to swear obedience to royal supremacy, the Book of Common Prayer, and the Thirty-Nine Articles. Suspending three to four hundred defiant ministers swiftly deprived Puritan activists of safe official pulpits.</p><p>Just as important, Whitgift used the expanded Court of High Commission to interrogate suspected clergy under oath, dismantling secret Midland Presbyterian networks even when Lord Burghley worried it looked like an inquisition. Aided by public revulsion at the 1588–89 Marprelate Tracts and the deaths of Puritan patrons Leicester and Walsingham, Whitgift backed Parliament’s 1593 Act against Seditious Sectaries—crushing Separatism and keeping Elizabeth’s 1559 Settlement intact until 1603.</p>",
+            "model_tiers": {
+              "tier_2m": "Archbishop John Whitgift was important because Elizabeth appointed him in 1583 after suspending Archbishop Edmund Grindal. Whitgift banned preaching prophesyings immediately, forced every clergyman to sign his strict Three Articles agreeing with the Prayer Book and royal supremacy, and stopped Puritans and Separatists from changing the Church.",
+              "tier_5m": "<p>Archbishop John Whitgift was important first because his 1583 appointment ended years of weak discipline under suspended Archbishop Edmund Grindal. Issuing his strict Three Articles immediately forced every English minister to swear full obedience to royal supremacy, the Book of Common Prayer, and the Thirty-Nine Articles, suspending hundreds who refused.</p><p>Second, Whitgift expanded the Court of High Commission to interrogate suspects under oath and break underground Presbyterian networks across counties. Combined with the 1593 Act against Seditious Sectaries, he kept Elizabeth’s 1559 Middle Way intact until 1603.</p>",
+              "tier_8m": "<p>Archbishop John Whitgift’s appointment in 1583 was decisive because it replaced Archbishop Grindal’s years of deadlock with relentless enforcement backed fully by Queen Elizabeth. Issuing his strict Three Articles at once, Whitgift forced every clergyman to swear obedience to royal supremacy, the Book of Common Prayer, and the Thirty-Nine Articles. Suspending three to four hundred defiant ministers swiftly deprived Puritan activists of safe official pulpits.</p><p>Just as important, Whitgift used the expanded Court of High Commission to interrogate suspected clergy under oath, dismantling secret Midland Presbyterian networks even when Lord Burghley worried it looked like an inquisition. Aided by public revulsion at the 1588–89 Marprelate Tracts and the deaths of Puritan patrons Leicester and Walsingham, Whitgift backed Parliament’s 1593 Act against Seditious Sectaries—crushing Separatism and keeping Elizabeth’s 1559 Settlement intact until 1603.</p>"
+            },
+            "mark_scheme": "Level 1 (1–2m): Simple narrative description. Level 2 (3–4m): Explains one basic reason for importance. Level 3 (5–6m): Explains two clear reasons with named Elizabethan details. Level 4 (7–8m): Analyses immediate and broader political/social significance clearly.",
+            "scaffolding": {
+              "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "First Consequence (AO1 + AO2)",
+                  "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
+                },
+                {
+                  "letter": "2",
+                  "name": "Second Consequence & Wider Context",
+                  "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, this was important because it immediately changed...",
+                "Second, it had wider consequences across the reign because...",
+                "Taken together, its overall importance lay in how it..."
+              ],
+              "connectives_label": "Consequence Connectives",
+              "connectives_bank": [
+                "This mattered because",
+                "As a direct result",
+                "More widely",
+                "Consequently"
+              ],
+              "vocab_bank": [
+                "Puritans",
+                "Presbyterians",
+                "Vestments",
+                "Matthew Parker",
+                "Prophesyings",
+                "Edmund Grindal",
+                "John Whitgift",
+                "Separatists"
+              ]
+            }
           },
-          "mark_scheme": "Level 1 (1–2m): Simple narrative description. Level 2 (3–4m): Explains one basic reason for importance. Level 3 (5–6m): Explains two clear reasons with named Elizabethan details. Level 4 (7–8m): Analyses immediate and broader political/social significance clearly.",
-          "scaffolding": {
-            "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "1",
-                "name": "First Consequence (AO1 + AO2)",
-                "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
-              },
-              {
-                "letter": "2",
-                "name": "Second Consequence & Wider Context",
-                "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
-              }
-            ],
-            "sentence_starters": [
-              "First, this was important because it immediately changed...",
-              "Second, it had wider consequences across the reign because...",
-              "Taken together, its overall importance lay in how it..."
-            ],
-            "connectives_label": "Consequence Connectives",
-            "connectives_bank": [
-              "This mattered because",
-              "As a direct result",
-              "More widely",
-              "Consequently"
-            ],
-            "vocab_bank": [
-              "Puritans",
-              "Presbyterians",
-              "Vestments",
-              "Matthew Parker",
-              "Prophesyings",
-              "Edmund Grindal",
-              "John Whitgift",
-              "Separatists"
-            ]
+          {
+            "id": "aqa_elizabethan_england_l10_q3",
+            "tariff": "8 marks",
+            "type": "aqa_account_8",
+            "question_type": "AQA Paper 2B Q3: Narrative Account (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2B (8145/2B/C)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "provenance_pill": "Cause → Turning Point → Consequence",
+            "question": "Q3. Write an account of how the Puritan challenge developed and declined during Elizabeth I’s reign. [8 marks]",
+            "prompt": "Trace chronological cause-and-effect links cleanly across two or three stages—using connectives like \"This triggered...\", \"Escalating tensions led to...\", and \"Consequently...\".",
+            "examiner_tip": "Q3 is NOT a story list of events: examiners reward causal analysis explaining how each stage drove the next shift or crisis.",
+            "model": "<p>The Puritan challenge escalated from early disputes over robes into organised theological pressure before declining decisively after 1583. Returning from Calvin’s Geneva dissatisfied with Elizabeth’s 1559 Middle Way, thirty-seven London clergy refused white surplices under Matthew Parker’s 1566 Advertisements while Puritan MPs sought Prayer Book bills in 1571. Confrontation reached the top of the Church in 1576 when Archbishop Edmund Grindal defended clergy prophesyings as vital preaching training—leading Elizabeth to suspend him until 1583 while Thomas Cartwright’s Presbyterian ideas spread.</p><p>Yet Elizabeth’s 1583 appointment of Archbishop John Whitgift turned the tide permanently. Enforcing his Three Articles through High Commission oaths broke Presbyterian cells. When vulgar 1588–89 Marprelate Tracts alienated moderate gentry—and patrons Leicester (1588) and Walsingham (1590) died—Parliament’s 1593 Act executed Separatists Henry Barrow and John Greenwood, containing Puritanism cleanly.</p>",
+            "model_tiers": {
+              "tier_2m": "At first Puritans objected to white vestments under Archbishop Parker in 1566 and tried changing the Prayer Book in 1571. Tensions grew when Elizabeth suspended Archbishop Grindal in 1576 over prophesyings. Finally Archbishop John Whitgift forced his Three Articles in 1583 and the 1593 Act ended the challenge.",
+              "tier_5m": "<p>Returning from Calvin’s Geneva hoping to purify Elizabeth’s 1559 Middle Way, Puritan clergy clashed with Archbishop Matthew Parker over white surplices in 1566 while Puritan MPs demanded Prayer Book reform in 1571. Pressure deepened when Archbishop Edmund Grindal refused Elizabeth’s 1576 order banning clergy prophesyings and suffered house arrest until 1583.</p><p>However, appointing hardliner John Whitgift in 1583 reversed Puritan momentum. His Three Articles and High Commission broke Presbyterian groups, while the 1588–89 Marprelate Tracts, deaths of Leicester and Walsingham, and the 1593 Act defeated Separatism.</p>",
+              "tier_8m": "<p>The Puritan challenge escalated from early disputes over robes into organised theological pressure before declining decisively after 1583. Returning from Calvin’s Geneva dissatisfied with Elizabeth’s 1559 Middle Way, thirty-seven London clergy refused white surplices under Matthew Parker’s 1566 Advertisements while Puritan MPs sought Prayer Book bills in 1571. Confrontation reached the top of the Church in 1576 when Archbishop Edmund Grindal defended clergy prophesyings as vital preaching training—leading Elizabeth to suspend him until 1583 while Thomas Cartwright’s Presbyterian ideas spread.</p><p>Yet Elizabeth’s 1583 appointment of Archbishop John Whitgift turned the tide permanently. Enforcing his Three Articles through High Commission oaths broke Presbyterian cells. When vulgar 1588–89 Marprelate Tracts alienated moderate gentry—and patrons Leicester (1588) and Walsingham (1590) died—Parliament’s 1593 Act executed Separatists Henry Barrow and John Greenwood, containing Puritanism cleanly.</p>"
+            },
+            "mark_scheme": "Level 1 (1–2m): Basic chronological outline. Level 2 (3–4m): Pure chronological narrative capped at max 4/8 without causal links. Level 3 (5–6m): Developed analytical narrative showing cause and consequence. Level 4 (7–8m): Complex causal account tracing turning points and cumulative change.",
+            "scaffolding": {
+              "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Opening Cause / Stage 1 (AO1 + AO2)",
+                  "prompt": "Explain how the crisis or development began using precise names, dates, and events."
+                },
+                {
+                  "letter": "2",
+                  "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
+                  "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "This development began when... which created immediate pressure because...",
+                "As a direct consequence, this escalated into... forcing...",
+                "Ultimately, these connected stages reshaped the wider situation because..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "As a direct consequence",
+                "This triggered",
+                "Which in turn forced",
+                "Escalating into"
+              ],
+              "vocab_bank": [
+                "Puritans",
+                "Presbyterians",
+                "Vestments",
+                "Matthew Parker",
+                "Prophesyings",
+                "Edmund Grindal",
+                "John Whitgift",
+                "Separatists"
+              ]
+            }
           }
-        },
-        {
-          "id": "aqa_elizabethan_england_l10_q3",
-          "tariff": "8 marks",
-          "type": "aqa_account_8",
-          "question_type": "AQA Paper 2B Q3: Narrative Account (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2B (8145/2B/C)",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "provenance_pill": "Cause → Turning Point → Consequence",
-          "question": "Q3. Write an account of how the Puritan challenge developed and declined during Elizabeth I’s reign. [8 marks]",
-          "prompt": "Trace chronological cause-and-effect links cleanly across two or three stages—using connectives like \"This triggered...\", \"Escalating tensions led to...\", and \"Consequently...\".",
-          "examiner_tip": "Q3 is NOT a story list of events: examiners reward causal analysis explaining how each stage drove the next shift or crisis.",
-          "model": "<p>The Puritan challenge escalated from early disputes over robes into organised theological pressure before declining decisively after 1583. Returning from Calvin’s Geneva dissatisfied with Elizabeth’s 1559 Middle Way, thirty-seven London clergy refused white surplices under Matthew Parker’s 1566 Advertisements while Puritan MPs sought Prayer Book bills in 1571. Confrontation reached the top of the Church in 1576 when Archbishop Edmund Grindal defended clergy prophesyings as vital preaching training—leading Elizabeth to suspend him until 1583 while Thomas Cartwright’s Presbyterian ideas spread.</p><p>Yet Elizabeth’s 1583 appointment of Archbishop John Whitgift turned the tide permanently. Enforcing his Three Articles through High Commission oaths broke Presbyterian cells. When vulgar 1588–89 Marprelate Tracts alienated moderate gentry—and patrons Leicester (1588) and Walsingham (1590) died—Parliament’s 1593 Act executed Separatists Henry Barrow and John Greenwood, containing Puritanism cleanly.</p>",
-          "model_tiers": {
-            "tier_2m": "At first Puritans objected to white vestments under Archbishop Parker in 1566 and tried changing the Prayer Book in 1571. Tensions grew when Elizabeth suspended Archbishop Grindal in 1576 over prophesyings. Finally Archbishop John Whitgift forced his Three Articles in 1583 and the 1593 Act ended the challenge.",
-            "tier_5m": "<p>Returning from Calvin’s Geneva hoping to purify Elizabeth’s 1559 Middle Way, Puritan clergy clashed with Archbishop Matthew Parker over white surplices in 1566 while Puritan MPs demanded Prayer Book reform in 1571. Pressure deepened when Archbishop Edmund Grindal refused Elizabeth’s 1576 order banning clergy prophesyings and suffered house arrest until 1583.</p><p>However, appointing hardliner John Whitgift in 1583 reversed Puritan momentum. His Three Articles and High Commission broke Presbyterian groups, while the 1588–89 Marprelate Tracts, deaths of Leicester and Walsingham, and the 1593 Act defeated Separatism.</p>",
-            "tier_8m": "<p>The Puritan challenge escalated from early disputes over robes into organised theological pressure before declining decisively after 1583. Returning from Calvin’s Geneva dissatisfied with Elizabeth’s 1559 Middle Way, thirty-seven London clergy refused white surplices under Matthew Parker’s 1566 Advertisements while Puritan MPs sought Prayer Book bills in 1571. Confrontation reached the top of the Church in 1576 when Archbishop Edmund Grindal defended clergy prophesyings as vital preaching training—leading Elizabeth to suspend him until 1583 while Thomas Cartwright’s Presbyterian ideas spread.</p><p>Yet Elizabeth’s 1583 appointment of Archbishop John Whitgift turned the tide permanently. Enforcing his Three Articles through High Commission oaths broke Presbyterian cells. When vulgar 1588–89 Marprelate Tracts alienated moderate gentry—and patrons Leicester (1588) and Walsingham (1590) died—Parliament’s 1593 Act executed Separatists Henry Barrow and John Greenwood, containing Puritanism cleanly.</p>"
-          },
-          "mark_scheme": "Level 1 (1–2m): Basic chronological outline. Level 2 (3–4m): Pure chronological narrative capped at max 4/8 without causal links. Level 3 (5–6m): Developed analytical narrative showing cause and consequence. Level 4 (7–8m): Complex causal account tracing turning points and cumulative change.",
-          "scaffolding": {
-            "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "1",
-                "name": "Opening Cause / Stage 1 (AO1 + AO2)",
-                "prompt": "Explain how the crisis or development began using precise names, dates, and events."
-              },
-              {
-                "letter": "2",
-                "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
-                "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
-              }
-            ],
-            "sentence_starters": [
-              "This development began when... which created immediate pressure because...",
-              "As a direct consequence, this escalated into... forcing...",
-              "Ultimately, these connected stages reshaped the wider situation because..."
-            ],
-            "connectives_label": "Causal Connectives",
-            "connectives_bank": [
-              "As a direct consequence",
-              "This triggered",
-              "Which in turn forced",
-              "Escalating into"
-            ],
-            "vocab_bank": [
-              "Puritans",
-              "Presbyterians",
-              "Vestments",
-              "Matthew Parker",
-              "Prophesyings",
-              "Edmund Grindal",
-              "John Whitgift",
-              "Separatists"
-            ]
-          }
-        }
-      ],
+        ]
+      },
       "teacher_notes": {
         "primer": "Explain Puritan beliefs and clashes over vestments and prophesyings under Archbishops Parker, Grindal, and Whitgift, and evaluate why the Puritan threat remained limited. Spec Anchor (KT 3.2): 3.1 Religious matters: the question of religion, English Catholicism and Protestantism; Puritanism and the Elizabethan settlement.",
         "objectives": [
@@ -14410,200 +14460,205 @@ const unitData = {
           "explanation": "Mary willed her claim to foreign Philip II, calming home plots while triggering Spain’s 1588 fleet."
         }
       ],
-      "exam_practice": [
-        {
-          "id": "aqa_elizabethan_england_l11_q1",
-          "tariff": "8 marks",
-          "type": "aqa_interpretation_8",
-          "question_type": "AQA Paper 2B Q1: Convincing Interpretation (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2B (8145/2B/C)",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "provenance_pill": "AQA 8145/2B/C Style • Zero Provenance",
-          "question": "Q1. How convincing is Interpretation A about why Mary, Queen of Scots was executed in 1587? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
-          "source_stimuli": [
-            {
-              "label": "Interpretation A",
-              "title": "Adapted from a biographical history of Tudor queens (2019)",
-              "provenance": "Adapted from a biographical history of Tudor queens (2019)",
-              "type": "interpretation",
-              "quote": "Queen Elizabeth I always planned to execute her rival Mary Stuart from the moment Mary entered England in 1568. Jealous of Mary’s beauty and strong blood claim, Elizabeth only pretended to hesitate while Parliament happily carried out her secret wish in 1587."
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2B (8145/2B/C) Exam Practice",
+        "tariff": "8 marks + 8 marks + 8 marks",
+        "paper_code": "8145/2B/C",
+        "questions": [
+          {
+            "id": "aqa_elizabethan_england_l11_q1",
+            "tariff": "8 marks",
+            "type": "aqa_interpretation_8",
+            "question_type": "AQA Paper 2B Q1: Convincing Interpretation (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2B (8145/2B/C)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "provenance_pill": "AQA 8145/2B/C Style • Zero Provenance",
+            "question": "Q1. How convincing is Interpretation A about why Mary, Queen of Scots was executed in 1587? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+            "source_stimuli": [
+              {
+                "label": "Interpretation A",
+                "title": "Adapted from a biographical history of Tudor queens (2019)",
+                "provenance": "Adapted from a biographical history of Tudor queens (2019)",
+                "type": "interpretation",
+                "quote": "Queen Elizabeth I always planned to execute her rival Mary Stuart from the moment Mary entered England in 1568. Jealous of Mary’s beauty and strong blood claim, Elizabeth only pretended to hesitate while Parliament happily carried out her secret wish in 1587."
+              }
+            ],
+            "prompt": "Test specific claims inside Interpretation A against precise Elizabethan contextual knowledge—explain what IS convincing AND what exaggerates or omits, ending in a crisp judgement.",
+            "examiner_tip": "STRICT AQA RULE: Never evaluate author bias, date, or provenance on Paper 2B Q1! Only test the historical accuracy of what Interpretation A says using your own knowledge.",
+            "model": "<p>Interpretation A is convincing in recognising the dynastic threat Henry VII’s great-granddaughter Mary brought in May 1568 and Parliament’s relentless pressure for her death. Because captive Mary inspired the 1569 Northern Rebellion and foreign Catholic schemes, MPs and Privy Councillors pushed hard for execution in 1572 and 1586.</p><p>However, claiming Elizabeth \"always planned\" Mary’s death and merely \"pretended to hesitate\" is deeply unconvincing. Elizabeth delayed for nineteen years because she feared killing an anointed monarch would endanger kingship everywhere and spark French or Scottish war. After the 1571 Ridolfi Plot, she executed Norfolk yet vetoed Mary’s death bill. Even after the 1583 Throckmorton Plot, the 1584–85 Bond of Association, and Walsingham’s beer-barrel trap catching Mary’s coded approval in the 1586 Babington Plot, Elizabeth stalled four months before weeping and jailing clerk William Davison.</p>",
+            "model_tiers": {
+              "tier_2m": "Interpretation A says Elizabeth always wanted to execute Mary since 1568 out of jealousy. This is partly true because Mary had a strong blood claim and MPs wanted her dead. However, Elizabeth kept Mary alive nineteen years, spared her after the Ridolfi Plot, and jailed clerk Davison.",
+              "tier_5m": "<p>Interpretation A is convincing in noting that Mary’s strong Catholic blood claim threatened Elizabeth from May 1568, turning her into the focus of plots and pushing Parliament and councillors to demand her execution repeatedly.</p><p>However, claiming Elizabeth \"always planned\" her death and \"pretended to hesitate\" is unconvincing. Elizabeth waited nineteen years because she dreaded killing an anointed queen, vetoed execution bills after the 1571 Ridolfi Plot, and acted only when Walsingham’s 1586 Babington sting proved Mary approved assassination in writing, still weeping and jailing William Davison.</p>",
+              "tier_8m": "<p>Interpretation A is convincing in recognising the dynastic threat Henry VII’s great-granddaughter Mary brought in May 1568 and Parliament’s relentless pressure for her death. Because captive Mary inspired the 1569 Northern Rebellion and foreign Catholic schemes, MPs and Privy Councillors pushed hard for execution in 1572 and 1586.</p><p>However, claiming Elizabeth \"always planned\" Mary’s death and merely \"pretended to hesitate\" is deeply unconvincing. Elizabeth delayed for nineteen years because she feared killing an anointed monarch would endanger kingship everywhere and spark French or Scottish war. After the 1571 Ridolfi Plot, she executed Norfolk yet vetoed Mary’s death bill. Even after the 1583 Throckmorton Plot, the 1584–85 Bond of Association, and Walsingham’s beer-barrel trap catching Mary’s coded approval in the 1586 Babington Plot, Elizabeth stalled four months before weeping and jailing clerk William Davison.</p>"
+            },
+            "mark_scheme": "Level 1 (1–2m): Basic agreement/disagreement using thin knowledge. Level 2 (3–4m): Simple knowledge supporting or challenging one point. Level 3 (5–6m): Developed two-sided evaluation testing Interpretation A against specific facts. Level 4 (7–8m): Complex judgement explaining both strengths and limits across the full period.",
+            "scaffolding": {
+              "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "C1",
+                  "name": "Test Convincing Claims (AO4)",
+                  "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
+                },
+                {
+                  "letter": "C2",
+                  "name": "Test Limits & Verdict (AO4)",
+                  "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
+                "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
+                "Overall, Interpretation A is partially/largely convincing because..."
+              ],
+              "connectives_label": "Evaluation Connectives",
+              "connectives_bank": [
+                "Tested against own knowledge",
+                "This is supported by",
+                "However, it exaggerates",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Mary, Queen of Scots",
+                "Ridolfi Plot",
+                "Throckmorton Plot",
+                "Bond of Association",
+                "Babington Plot",
+                "Thomas Phelippes",
+                "Fotheringhay Castle",
+                "William Davison"
+              ]
             }
-          ],
-          "prompt": "Test specific claims inside Interpretation A against precise Elizabethan contextual knowledge—explain what IS convincing AND what exaggerates or omits, ending in a crisp judgement.",
-          "examiner_tip": "STRICT AQA RULE: Never evaluate author bias, date, or provenance on Paper 2B Q1! Only test the historical accuracy of what Interpretation A says using your own knowledge.",
-          "model": "<p>Interpretation A is convincing in recognising the dynastic threat Henry VII’s great-granddaughter Mary brought in May 1568 and Parliament’s relentless pressure for her death. Because captive Mary inspired the 1569 Northern Rebellion and foreign Catholic schemes, MPs and Privy Councillors pushed hard for execution in 1572 and 1586.</p><p>However, claiming Elizabeth \"always planned\" Mary’s death and merely \"pretended to hesitate\" is deeply unconvincing. Elizabeth delayed for nineteen years because she feared killing an anointed monarch would endanger kingship everywhere and spark French or Scottish war. After the 1571 Ridolfi Plot, she executed Norfolk yet vetoed Mary’s death bill. Even after the 1583 Throckmorton Plot, the 1584–85 Bond of Association, and Walsingham’s beer-barrel trap catching Mary’s coded approval in the 1586 Babington Plot, Elizabeth stalled four months before weeping and jailing clerk William Davison.</p>",
-          "model_tiers": {
-            "tier_2m": "Interpretation A says Elizabeth always wanted to execute Mary since 1568 out of jealousy. This is partly true because Mary had a strong blood claim and MPs wanted her dead. However, Elizabeth kept Mary alive nineteen years, spared her after the Ridolfi Plot, and jailed clerk Davison.",
-            "tier_5m": "<p>Interpretation A is convincing in noting that Mary’s strong Catholic blood claim threatened Elizabeth from May 1568, turning her into the focus of plots and pushing Parliament and councillors to demand her execution repeatedly.</p><p>However, claiming Elizabeth \"always planned\" her death and \"pretended to hesitate\" is unconvincing. Elizabeth waited nineteen years because she dreaded killing an anointed queen, vetoed execution bills after the 1571 Ridolfi Plot, and acted only when Walsingham’s 1586 Babington sting proved Mary approved assassination in writing, still weeping and jailing William Davison.</p>",
-            "tier_8m": "<p>Interpretation A is convincing in recognising the dynastic threat Henry VII’s great-granddaughter Mary brought in May 1568 and Parliament’s relentless pressure for her death. Because captive Mary inspired the 1569 Northern Rebellion and foreign Catholic schemes, MPs and Privy Councillors pushed hard for execution in 1572 and 1586.</p><p>However, claiming Elizabeth \"always planned\" Mary’s death and merely \"pretended to hesitate\" is deeply unconvincing. Elizabeth delayed for nineteen years because she feared killing an anointed monarch would endanger kingship everywhere and spark French or Scottish war. After the 1571 Ridolfi Plot, she executed Norfolk yet vetoed Mary’s death bill. Even after the 1583 Throckmorton Plot, the 1584–85 Bond of Association, and Walsingham’s beer-barrel trap catching Mary’s coded approval in the 1586 Babington Plot, Elizabeth stalled four months before weeping and jailing clerk William Davison.</p>"
           },
-          "mark_scheme": "Level 1 (1–2m): Basic agreement/disagreement using thin knowledge. Level 2 (3–4m): Simple knowledge supporting or challenging one point. Level 3 (5–6m): Developed two-sided evaluation testing Interpretation A against specific facts. Level 4 (7–8m): Complex judgement explaining both strengths and limits across the full period.",
-          "scaffolding": {
-            "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "C1",
-                "name": "Test Convincing Claims (AO4)",
-                "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
-              },
-              {
-                "letter": "C2",
-                "name": "Test Limits & Verdict (AO4)",
-                "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
-              }
-            ],
-            "sentence_starters": [
-              "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
-              "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
-              "Overall, Interpretation A is partially/largely convincing because..."
-            ],
-            "connectives_label": "Evaluation Connectives",
-            "connectives_bank": [
-              "Tested against own knowledge",
-              "This is supported by",
-              "However, it exaggerates",
-              "Overall"
-            ],
-            "vocab_bank": [
-              "Mary, Queen of Scots",
-              "Ridolfi Plot",
-              "Throckmorton Plot",
-              "Bond of Association",
-              "Babington Plot",
-              "Thomas Phelippes",
-              "Fotheringhay Castle",
-              "William Davison"
-            ]
-          }
-        },
-        {
-          "id": "aqa_elizabethan_england_l11_q2",
-          "tariff": "8 marks",
-          "type": "aqa_importance_8",
-          "question_type": "AQA Paper 2B Q2: Explaining Importance (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2B (8145/2B/C)",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Workbook • Lesson 11 (p. 23)",
-          "provenance_pill": "★ High-Yield Forecast",
-          "question": "Q2. Explain what was important about Mary, Queen of Scots’s execution in 1587 for Elizabeth I. [8 marks]",
-          "prompt": "Write two focused PEEL paragraphs explaining two distinct reasons WHY the event, person, or policy mattered to Elizabeth’s rule—showing immediate effects AND wider political/social consequences.",
-          "examiner_tip": "Avoid storytelling what happened: open every paragraph with \"First, [X] was important because...\" and trace real consequences on stability, economy, or power.",
-          "model": "<p>Domestically, Mary, Queen of Scots’s execution at Fotheringhay Castle on 8 February 1587 proved hugely important for Elizabeth’s personal security. For nineteen years, every major threat—the 1569 Northern Rebellion, 1571 Ridolfi Plot, 1583 Throckmorton Plot, and 1586 Babington Plot—revolved around replacing Protestant Elizabeth with her legitimate Catholic cousin. Removing Mary destroyed native Catholic plotters’ hopes, especially since she bequeathed her throne claim to foreign Philip II of Spain rather than her Protestant son James VI.</p><p>Internationally, the execution created sharp diplomatic consequences that Elizabeth deftly contained. By blaming clerk William Davison for dispatching the warrant, Elizabeth cushioned shock abroad and kept Scotland’s James VI peacefully loyal with pensions. Conversely, Pope Sixtus V and Philip II treated Mary’s death as Catholic martyrdom—giving Spain final crusading momentum to launch the 1588 Spanish Armada.</p>",
-          "model_tiers": {
-            "tier_2m": "Mary, Queen of Scots’s execution at Fotheringhay in February 1587 was important because it stopped English Catholics from plotting to put Mary on the throne instead of Elizabeth. However, King Philip II of Spain grew very angry about her death and launched the Spanish Armada in 1588.",
-            "tier_5m": "<p>Mary’s 1587 execution at Fotheringhay was important at home because it removed the Catholic claimant behind every major conspiracy since 1569, including the Ridolfi, Throckmorton, and Babington plots. Because Mary willed her English claim to foreign Philip II, native English Catholics lost enthusiasm for rebellion.</p><p>Abroad, her death carried major diplomatic consequences. Although Elizabeth blamed clerk William Davison and kept Mary’s Protestant son James VI peaceful in Scotland, Pope Sixtus V and King Philip II used Mary’s execution as religious justification for launching the 1588 Spanish Armada.</p>",
-            "tier_8m": "<p>Domestically, Mary, Queen of Scots’s execution at Fotheringhay Castle on 8 February 1587 proved hugely important for Elizabeth’s personal security. For nineteen years, every major threat—the 1569 Northern Rebellion, 1571 Ridolfi Plot, 1583 Throckmorton Plot, and 1586 Babington Plot—revolved around replacing Protestant Elizabeth with her legitimate Catholic cousin. Removing Mary destroyed native Catholic plotters’ hopes, especially since she bequeathed her throne claim to foreign Philip II of Spain rather than her Protestant son James VI.</p><p>Internationally, the execution created sharp diplomatic consequences that Elizabeth deftly contained. By blaming clerk William Davison for dispatching the warrant, Elizabeth cushioned shock abroad and kept Scotland’s James VI peacefully loyal with pensions. Conversely, Pope Sixtus V and Philip II treated Mary’s death as Catholic martyrdom—giving Spain final crusading momentum to launch the 1588 Spanish Armada.</p>"
+          {
+            "id": "aqa_elizabethan_england_l11_q2",
+            "tariff": "8 marks",
+            "type": "aqa_importance_8",
+            "question_type": "AQA Paper 2B Q2: Explaining Importance (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2B (8145/2B/C)",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Lesson 11 (p. 23)",
+            "provenance_pill": "★ High-Yield Forecast",
+            "question": "Q2. Explain what was important about Mary, Queen of Scots’s execution in 1587 for Elizabeth I. [8 marks]",
+            "prompt": "Write two focused PEEL paragraphs explaining two distinct reasons WHY the event, person, or policy mattered to Elizabeth’s rule—showing immediate effects AND wider political/social consequences.",
+            "examiner_tip": "Avoid storytelling what happened: open every paragraph with \"First, [X] was important because...\" and trace real consequences on stability, economy, or power.",
+            "model": "<p>Domestically, Mary, Queen of Scots’s execution at Fotheringhay Castle on 8 February 1587 proved hugely important for Elizabeth’s personal security. For nineteen years, every major threat—the 1569 Northern Rebellion, 1571 Ridolfi Plot, 1583 Throckmorton Plot, and 1586 Babington Plot—revolved around replacing Protestant Elizabeth with her legitimate Catholic cousin. Removing Mary destroyed native Catholic plotters’ hopes, especially since she bequeathed her throne claim to foreign Philip II of Spain rather than her Protestant son James VI.</p><p>Internationally, the execution created sharp diplomatic consequences that Elizabeth deftly contained. By blaming clerk William Davison for dispatching the warrant, Elizabeth cushioned shock abroad and kept Scotland’s James VI peacefully loyal with pensions. Conversely, Pope Sixtus V and Philip II treated Mary’s death as Catholic martyrdom—giving Spain final crusading momentum to launch the 1588 Spanish Armada.</p>",
+            "model_tiers": {
+              "tier_2m": "Mary, Queen of Scots’s execution at Fotheringhay in February 1587 was important because it stopped English Catholics from plotting to put Mary on the throne instead of Elizabeth. However, King Philip II of Spain grew very angry about her death and launched the Spanish Armada in 1588.",
+              "tier_5m": "<p>Mary’s 1587 execution at Fotheringhay was important at home because it removed the Catholic claimant behind every major conspiracy since 1569, including the Ridolfi, Throckmorton, and Babington plots. Because Mary willed her English claim to foreign Philip II, native English Catholics lost enthusiasm for rebellion.</p><p>Abroad, her death carried major diplomatic consequences. Although Elizabeth blamed clerk William Davison and kept Mary’s Protestant son James VI peaceful in Scotland, Pope Sixtus V and King Philip II used Mary’s execution as religious justification for launching the 1588 Spanish Armada.</p>",
+              "tier_8m": "<p>Domestically, Mary, Queen of Scots’s execution at Fotheringhay Castle on 8 February 1587 proved hugely important for Elizabeth’s personal security. For nineteen years, every major threat—the 1569 Northern Rebellion, 1571 Ridolfi Plot, 1583 Throckmorton Plot, and 1586 Babington Plot—revolved around replacing Protestant Elizabeth with her legitimate Catholic cousin. Removing Mary destroyed native Catholic plotters’ hopes, especially since she bequeathed her throne claim to foreign Philip II of Spain rather than her Protestant son James VI.</p><p>Internationally, the execution created sharp diplomatic consequences that Elizabeth deftly contained. By blaming clerk William Davison for dispatching the warrant, Elizabeth cushioned shock abroad and kept Scotland’s James VI peacefully loyal with pensions. Conversely, Pope Sixtus V and Philip II treated Mary’s death as Catholic martyrdom—giving Spain final crusading momentum to launch the 1588 Spanish Armada.</p>"
+            },
+            "mark_scheme": "Level 1 (1–2m): Simple narrative description. Level 2 (3–4m): Explains one basic reason for importance. Level 3 (5–6m): Explains two clear reasons with named Elizabethan details. Level 4 (7–8m): Analyses immediate and broader political/social significance clearly.",
+            "scaffolding": {
+              "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "First Consequence (AO1 + AO2)",
+                  "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
+                },
+                {
+                  "letter": "2",
+                  "name": "Second Consequence & Wider Context",
+                  "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, this was important because it immediately changed...",
+                "Second, it had wider consequences across the reign because...",
+                "Taken together, its overall importance lay in how it..."
+              ],
+              "connectives_label": "Consequence Connectives",
+              "connectives_bank": [
+                "This mattered because",
+                "As a direct result",
+                "More widely",
+                "Consequently"
+              ],
+              "vocab_bank": [
+                "Mary, Queen of Scots",
+                "Ridolfi Plot",
+                "Throckmorton Plot",
+                "Bond of Association",
+                "Babington Plot",
+                "Thomas Phelippes",
+                "Fotheringhay Castle",
+                "William Davison"
+              ]
+            }
           },
-          "mark_scheme": "Level 1 (1–2m): Simple narrative description. Level 2 (3–4m): Explains one basic reason for importance. Level 3 (5–6m): Explains two clear reasons with named Elizabethan details. Level 4 (7–8m): Analyses immediate and broader political/social significance clearly.",
-          "scaffolding": {
-            "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "1",
-                "name": "First Consequence (AO1 + AO2)",
-                "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
-              },
-              {
-                "letter": "2",
-                "name": "Second Consequence & Wider Context",
-                "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
-              }
-            ],
-            "sentence_starters": [
-              "First, this was important because it immediately changed...",
-              "Second, it had wider consequences across the reign because...",
-              "Taken together, its overall importance lay in how it..."
-            ],
-            "connectives_label": "Consequence Connectives",
-            "connectives_bank": [
-              "This mattered because",
-              "As a direct result",
-              "More widely",
-              "Consequently"
-            ],
-            "vocab_bank": [
-              "Mary, Queen of Scots",
-              "Ridolfi Plot",
-              "Throckmorton Plot",
-              "Bond of Association",
-              "Babington Plot",
-              "Thomas Phelippes",
-              "Fotheringhay Castle",
-              "William Davison"
-            ]
+          {
+            "id": "aqa_elizabethan_england_l11_q3",
+            "tariff": "8 marks",
+            "type": "aqa_account_8",
+            "question_type": "AQA Paper 2B Q3: Narrative Account (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2B (8145/2B/C)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "provenance_pill": "Cause → Turning Point → Consequence",
+            "question": "Q3. Write an account of how plots involving Mary, Queen of Scots developed between 1568 and 1587. [8 marks]",
+            "prompt": "Trace chronological cause-and-effect links cleanly across two or three stages—using connectives like \"This triggered...\", \"Escalating tensions led to...\", and \"Consequently...\".",
+            "examiner_tip": "Q3 is NOT a story list of events: examiners reward causal analysis explaining how each stage drove the next shift or crisis.",
+            "model": "<p>Between 1568 and 1587, plots around Mary, Queen of Scots escalated in foreign backing until spymaster Francis Walsingham dismantled them. Fleeing Scotland in May 1568, Catholic heir Mary was confined in Midlands castles while Elizabeth rejected MPs’ execution calls. Within three years, the 1571 Ridolfi Plot merged Spanish invasion plans with Norfolk’s marriage scheme, ending in Norfolk’s 1572 execution. Tensions sharpened in 1583 when Francis Throckmorton linked Mary to French Duke of Guise invasion hopes and Spanish Ambassador Mendoza—prompting panicked councillors after William of Orange’s murder to enact the 1584–85 Bond of Association stripping Mary’s legal immunity.</p><p>The final trap snapped shut in 1586 at Chartley Hall. Using double agent Gilbert Gifford’s beer-barrel smuggling sting and decoder Thomas Phelippes, Walsingham caught Mary’s July coded approval of Anthony Babington’s six assassins, ensuring her Fotheringhay trial and 8 February 1587 execution.</p>",
+            "model_tiers": {
+              "tier_2m": "Mary came to England in 1568 and Elizabeth locked her up in castles. Soon Catholics organised the 1571 Ridolfi Plot and the 1583 Throckmorton Plot to free Mary. Finally Walsingham trapped Mary with beer-barrel letters in the 1586 Babington Plot, leading to her execution in 1587.",
+              "tier_5m": "<p>Arriving in May 1568 as Elizabeth’s closest Catholic heir, captive Mary rapidly drew plots. The 1571 Ridolfi Plot aimed to wed Mary to the Duke of Norfolk with Spanish troops, ending in Norfolk’s 1572 execution, while the 1583 Throckmorton Plot linked Spanish money to a French Guise invasion—prompting the 1584–85 Bond of Association.</p><p>In 1586 spymaster Sir Francis Walsingham sprung a decisive trap at Chartley Hall using Gilbert Gifford’s beer-barrel mail and codebreaker Thomas Phelippes. Catching Mary’s coded approval of the Babington Plot brought her Fotheringhay trial and execution in February 1587.</p>",
+              "tier_8m": "<p>Between 1568 and 1587, plots around Mary, Queen of Scots escalated in foreign backing until spymaster Francis Walsingham dismantled them. Fleeing Scotland in May 1568, Catholic heir Mary was confined in Midlands castles while Elizabeth rejected MPs’ execution calls. Within three years, the 1571 Ridolfi Plot merged Spanish invasion plans with Norfolk’s marriage scheme, ending in Norfolk’s 1572 execution. Tensions sharpened in 1583 when Francis Throckmorton linked Mary to French Duke of Guise invasion hopes and Spanish Ambassador Mendoza—prompting panicked councillors after William of Orange’s murder to enact the 1584–85 Bond of Association stripping Mary’s legal immunity.</p><p>The final trap snapped shut in 1586 at Chartley Hall. Using double agent Gilbert Gifford’s beer-barrel smuggling sting and decoder Thomas Phelippes, Walsingham caught Mary’s July coded approval of Anthony Babington’s six assassins, ensuring her Fotheringhay trial and 8 February 1587 execution.</p>"
+            },
+            "mark_scheme": "Level 1 (1–2m): Basic chronological outline. Level 2 (3–4m): Pure chronological narrative capped at max 4/8 without causal links. Level 3 (5–6m): Developed analytical narrative showing cause and consequence. Level 4 (7–8m): Complex causal account tracing turning points and cumulative change.",
+            "scaffolding": {
+              "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Opening Cause / Stage 1 (AO1 + AO2)",
+                  "prompt": "Explain how the crisis or development began using precise names, dates, and events."
+                },
+                {
+                  "letter": "2",
+                  "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
+                  "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "This development began when... which created immediate pressure because...",
+                "As a direct consequence, this escalated into... forcing...",
+                "Ultimately, these connected stages reshaped the wider situation because..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "As a direct consequence",
+                "This triggered",
+                "Which in turn forced",
+                "Escalating into"
+              ],
+              "vocab_bank": [
+                "Mary, Queen of Scots",
+                "Ridolfi Plot",
+                "Throckmorton Plot",
+                "Bond of Association",
+                "Babington Plot",
+                "Thomas Phelippes",
+                "Fotheringhay Castle",
+                "William Davison"
+              ]
+            }
           }
-        },
-        {
-          "id": "aqa_elizabethan_england_l11_q3",
-          "tariff": "8 marks",
-          "type": "aqa_account_8",
-          "question_type": "AQA Paper 2B Q3: Narrative Account (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2B (8145/2B/C)",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "provenance_pill": "Cause → Turning Point → Consequence",
-          "question": "Q3. Write an account of how plots involving Mary, Queen of Scots developed between 1568 and 1587. [8 marks]",
-          "prompt": "Trace chronological cause-and-effect links cleanly across two or three stages—using connectives like \"This triggered...\", \"Escalating tensions led to...\", and \"Consequently...\".",
-          "examiner_tip": "Q3 is NOT a story list of events: examiners reward causal analysis explaining how each stage drove the next shift or crisis.",
-          "model": "<p>Between 1568 and 1587, plots around Mary, Queen of Scots escalated in foreign backing until spymaster Francis Walsingham dismantled them. Fleeing Scotland in May 1568, Catholic heir Mary was confined in Midlands castles while Elizabeth rejected MPs’ execution calls. Within three years, the 1571 Ridolfi Plot merged Spanish invasion plans with Norfolk’s marriage scheme, ending in Norfolk’s 1572 execution. Tensions sharpened in 1583 when Francis Throckmorton linked Mary to French Duke of Guise invasion hopes and Spanish Ambassador Mendoza—prompting panicked councillors after William of Orange’s murder to enact the 1584–85 Bond of Association stripping Mary’s legal immunity.</p><p>The final trap snapped shut in 1586 at Chartley Hall. Using double agent Gilbert Gifford’s beer-barrel smuggling sting and decoder Thomas Phelippes, Walsingham caught Mary’s July coded approval of Anthony Babington’s six assassins, ensuring her Fotheringhay trial and 8 February 1587 execution.</p>",
-          "model_tiers": {
-            "tier_2m": "Mary came to England in 1568 and Elizabeth locked her up in castles. Soon Catholics organised the 1571 Ridolfi Plot and the 1583 Throckmorton Plot to free Mary. Finally Walsingham trapped Mary with beer-barrel letters in the 1586 Babington Plot, leading to her execution in 1587.",
-            "tier_5m": "<p>Arriving in May 1568 as Elizabeth’s closest Catholic heir, captive Mary rapidly drew plots. The 1571 Ridolfi Plot aimed to wed Mary to the Duke of Norfolk with Spanish troops, ending in Norfolk’s 1572 execution, while the 1583 Throckmorton Plot linked Spanish money to a French Guise invasion—prompting the 1584–85 Bond of Association.</p><p>In 1586 spymaster Sir Francis Walsingham sprung a decisive trap at Chartley Hall using Gilbert Gifford’s beer-barrel mail and codebreaker Thomas Phelippes. Catching Mary’s coded approval of the Babington Plot brought her Fotheringhay trial and execution in February 1587.</p>",
-            "tier_8m": "<p>Between 1568 and 1587, plots around Mary, Queen of Scots escalated in foreign backing until spymaster Francis Walsingham dismantled them. Fleeing Scotland in May 1568, Catholic heir Mary was confined in Midlands castles while Elizabeth rejected MPs’ execution calls. Within three years, the 1571 Ridolfi Plot merged Spanish invasion plans with Norfolk’s marriage scheme, ending in Norfolk’s 1572 execution. Tensions sharpened in 1583 when Francis Throckmorton linked Mary to French Duke of Guise invasion hopes and Spanish Ambassador Mendoza—prompting panicked councillors after William of Orange’s murder to enact the 1584–85 Bond of Association stripping Mary’s legal immunity.</p><p>The final trap snapped shut in 1586 at Chartley Hall. Using double agent Gilbert Gifford’s beer-barrel smuggling sting and decoder Thomas Phelippes, Walsingham caught Mary’s July coded approval of Anthony Babington’s six assassins, ensuring her Fotheringhay trial and 8 February 1587 execution.</p>"
-          },
-          "mark_scheme": "Level 1 (1–2m): Basic chronological outline. Level 2 (3–4m): Pure chronological narrative capped at max 4/8 without causal links. Level 3 (5–6m): Developed analytical narrative showing cause and consequence. Level 4 (7–8m): Complex causal account tracing turning points and cumulative change.",
-          "scaffolding": {
-            "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "1",
-                "name": "Opening Cause / Stage 1 (AO1 + AO2)",
-                "prompt": "Explain how the crisis or development began using precise names, dates, and events."
-              },
-              {
-                "letter": "2",
-                "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
-                "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
-              }
-            ],
-            "sentence_starters": [
-              "This development began when... which created immediate pressure because...",
-              "As a direct consequence, this escalated into... forcing...",
-              "Ultimately, these connected stages reshaped the wider situation because..."
-            ],
-            "connectives_label": "Causal Connectives",
-            "connectives_bank": [
-              "As a direct consequence",
-              "This triggered",
-              "Which in turn forced",
-              "Escalating into"
-            ],
-            "vocab_bank": [
-              "Mary, Queen of Scots",
-              "Ridolfi Plot",
-              "Throckmorton Plot",
-              "Bond of Association",
-              "Babington Plot",
-              "Thomas Phelippes",
-              "Fotheringhay Castle",
-              "William Davison"
-            ]
-          }
-        }
-      ],
+        ]
+      },
       "teacher_notes": {
         "primer": "Trace Mary, Queen of Scots’s 1568 arrival, Elizabeth’s nineteen-year dilemma, the Ridolfi, Throckmorton, and Babington plots uncovered by Walsingham, and the domestic and foreign impact of Mary’s 1587 execution. Spec Anchor (KT 3.3): 3.2 Foreign and domestic troubles: Mary Queen of Scots: background, Elizabeth and Parliament’s treatment of Mary; the challenge posed by Mary; plots; execution and its impact.",
         "objectives": [
@@ -15725,200 +15780,205 @@ const unitData = {
           "a": "Repelling invasion cemented Protestant pride and sea confidence while costly conflict continued"
         }
       ],
-      "exam_practice": [
-        {
-          "id": "aqa_elizabethan_england_l12_q1",
-          "tariff": "8 marks",
-          "type": "aqa_interpretation_8",
-          "question_type": "AQA Paper 2B Q1: Convincing Interpretation (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2B (8145/2B/C)",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "provenance_pill": "AQA 8145/2B/C Style • Zero Provenance",
-          "question": "Q1. How convincing is Interpretation A about why the Spanish Armada was defeated in 1588? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
-          "source_stimuli": [
-            {
-              "label": "Interpretation A",
-              "title": "Adapted from a European naval history essay (2017)",
-              "provenance": "Adapted from a European naval history essay (2017)",
-              "type": "interpretation",
-              "quote": "The English navy had very little to do with defeating Spain’s 1588 Armada. England’s captains ran out of gunpowder without sinking Spain’s crescent fleet, and only violent Atlantic gales off Scotland and Ireland rescued Queen Elizabeth from inevitable Spanish conquest."
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2B (8145/2B/C) Exam Practice",
+        "tariff": "8 marks + 8 marks + 8 marks",
+        "paper_code": "8145/2B/C",
+        "questions": [
+          {
+            "id": "aqa_elizabethan_england_l12_q1",
+            "tariff": "8 marks",
+            "type": "aqa_interpretation_8",
+            "question_type": "AQA Paper 2B Q1: Convincing Interpretation (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2B (8145/2B/C)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "provenance_pill": "AQA 8145/2B/C Style • Zero Provenance",
+            "question": "Q1. How convincing is Interpretation A about why the Spanish Armada was defeated in 1588? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+            "source_stimuli": [
+              {
+                "label": "Interpretation A",
+                "title": "Adapted from a European naval history essay (2017)",
+                "provenance": "Adapted from a European naval history essay (2017)",
+                "type": "interpretation",
+                "quote": "The English navy had very little to do with defeating Spain’s 1588 Armada. England’s captains ran out of gunpowder without sinking Spain’s crescent fleet, and only violent Atlantic gales off Scotland and Ireland rescued Queen Elizabeth from inevitable Spanish conquest."
+              }
+            ],
+            "prompt": "Test specific claims inside Interpretation A against precise Elizabethan contextual knowledge—explain what IS convincing AND what exaggerates or omits, ending in a crisp judgement.",
+            "examiner_tip": "STRICT AQA RULE: Never evaluate author bias, date, or provenance on Paper 2B Q1! Only test the historical accuracy of what Interpretation A says using your own knowledge.",
+            "model": "<p>Interpretation A is convincing in noting real limits to English gunfire in the Channel and the immense toll of Atlantic storms. Medina Sidonia held his tight seven-mile crescent from Plymouth to Calais for a week—losing only two stragglers while Howard and Drake ran desperately low on gunpowder—and September gales off Scotland and western Ireland sank far more ships than English artillery.</p><p>However, claiming England’s navy had \"very little to do\" with victory is completely unconvincing. Drake’s April 1587 Cadiz raid burned thirty ships and seasoned barrel timber, leaving Spain with rotten provisions. Then Howard and Drake’s 7 August Calais fireships panicked captains into cutting vital anchors while Dutch flyboats trapped Parma in Dunkirk. Finally, Matthew Baker’s fast race-built galleons fired rapid four-wheeled broadsides at Gravelines on 8 August, driving crippled, anchorless Spanish ships northward into lethal storms.</p>",
+            "model_tiers": {
+              "tier_2m": "Interpretation A says the English navy did very little and Atlantic storms rescued England. This is partly true because storms sank dozens of ships off Ireland and English gunpowder ran low. However, English fireships at Calais and rapid broadsides at Gravelines actually broke the Spanish fleet.",
+              "tier_5m": "<p>Interpretation A is convincing about Spanish crescent resilience in the Channel—losing only two stragglers while English ships ran short of gunpowder—and about violent autumn gales off Scotland and Ireland destroying far more Spanish galleons than English cannon alone.</p><p>However, claiming the navy did \"very little\" is unconvincing. Drake’s 1587 Cadiz raid ruined Spanish barrel wood, Howard and Drake’s midnight Calais fireships panicked captains into cutting anchors, and nimble race-built galleons using four-wheeled carriages battered scattered Spanish ships at Gravelines into fatal storms.</p>",
+              "tier_8m": "<p>Interpretation A is convincing in noting real limits to English gunfire in the Channel and the immense toll of Atlantic storms. Medina Sidonia held his tight seven-mile crescent from Plymouth to Calais for a week—losing only two stragglers while Howard and Drake ran desperately low on gunpowder—and September gales off Scotland and western Ireland sank far more ships than English artillery.</p><p>However, claiming England’s navy had \"very little to do\" with victory is completely unconvincing. Drake’s April 1587 Cadiz raid burned thirty ships and seasoned barrel timber, leaving Spain with rotten provisions. Then Howard and Drake’s 7 August Calais fireships panicked captains into cutting vital anchors while Dutch flyboats trapped Parma in Dunkirk. Finally, Matthew Baker’s fast race-built galleons fired rapid four-wheeled broadsides at Gravelines on 8 August, driving crippled, anchorless Spanish ships northward into lethal storms.</p>"
+            },
+            "mark_scheme": "Level 1 (1–2m): Basic agreement/disagreement using thin knowledge. Level 2 (3–4m): Simple knowledge supporting or challenging one point. Level 3 (5–6m): Developed two-sided evaluation testing Interpretation A against specific facts. Level 4 (7–8m): Complex judgement explaining both strengths and limits across the full period.",
+            "scaffolding": {
+              "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "C1",
+                  "name": "Test Convincing Claims (AO4)",
+                  "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
+                },
+                {
+                  "letter": "C2",
+                  "name": "Test Limits & Verdict (AO4)",
+                  "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
+                "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
+                "Overall, Interpretation A is partially/largely convincing because..."
+              ],
+              "connectives_label": "Evaluation Connectives",
+              "connectives_bank": [
+                "Tested against own knowledge",
+                "This is supported by",
+                "However, it exaggerates",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Treaty of Nonsuch",
+                "Cadiz raid",
+                "Medina Sidonia",
+                "Channel crescent",
+                "Calais fireships",
+                "Battle of Gravelines",
+                "Tilbury speech",
+                "Lord Charles Howard"
+              ]
             }
-          ],
-          "prompt": "Test specific claims inside Interpretation A against precise Elizabethan contextual knowledge—explain what IS convincing AND what exaggerates or omits, ending in a crisp judgement.",
-          "examiner_tip": "STRICT AQA RULE: Never evaluate author bias, date, or provenance on Paper 2B Q1! Only test the historical accuracy of what Interpretation A says using your own knowledge.",
-          "model": "<p>Interpretation A is convincing in noting real limits to English gunfire in the Channel and the immense toll of Atlantic storms. Medina Sidonia held his tight seven-mile crescent from Plymouth to Calais for a week—losing only two stragglers while Howard and Drake ran desperately low on gunpowder—and September gales off Scotland and western Ireland sank far more ships than English artillery.</p><p>However, claiming England’s navy had \"very little to do\" with victory is completely unconvincing. Drake’s April 1587 Cadiz raid burned thirty ships and seasoned barrel timber, leaving Spain with rotten provisions. Then Howard and Drake’s 7 August Calais fireships panicked captains into cutting vital anchors while Dutch flyboats trapped Parma in Dunkirk. Finally, Matthew Baker’s fast race-built galleons fired rapid four-wheeled broadsides at Gravelines on 8 August, driving crippled, anchorless Spanish ships northward into lethal storms.</p>",
-          "model_tiers": {
-            "tier_2m": "Interpretation A says the English navy did very little and Atlantic storms rescued England. This is partly true because storms sank dozens of ships off Ireland and English gunpowder ran low. However, English fireships at Calais and rapid broadsides at Gravelines actually broke the Spanish fleet.",
-            "tier_5m": "<p>Interpretation A is convincing about Spanish crescent resilience in the Channel—losing only two stragglers while English ships ran short of gunpowder—and about violent autumn gales off Scotland and Ireland destroying far more Spanish galleons than English cannon alone.</p><p>However, claiming the navy did \"very little\" is unconvincing. Drake’s 1587 Cadiz raid ruined Spanish barrel wood, Howard and Drake’s midnight Calais fireships panicked captains into cutting anchors, and nimble race-built galleons using four-wheeled carriages battered scattered Spanish ships at Gravelines into fatal storms.</p>",
-            "tier_8m": "<p>Interpretation A is convincing in noting real limits to English gunfire in the Channel and the immense toll of Atlantic storms. Medina Sidonia held his tight seven-mile crescent from Plymouth to Calais for a week—losing only two stragglers while Howard and Drake ran desperately low on gunpowder—and September gales off Scotland and western Ireland sank far more ships than English artillery.</p><p>However, claiming England’s navy had \"very little to do\" with victory is completely unconvincing. Drake’s April 1587 Cadiz raid burned thirty ships and seasoned barrel timber, leaving Spain with rotten provisions. Then Howard and Drake’s 7 August Calais fireships panicked captains into cutting vital anchors while Dutch flyboats trapped Parma in Dunkirk. Finally, Matthew Baker’s fast race-built galleons fired rapid four-wheeled broadsides at Gravelines on 8 August, driving crippled, anchorless Spanish ships northward into lethal storms.</p>"
           },
-          "mark_scheme": "Level 1 (1–2m): Basic agreement/disagreement using thin knowledge. Level 2 (3–4m): Simple knowledge supporting or challenging one point. Level 3 (5–6m): Developed two-sided evaluation testing Interpretation A against specific facts. Level 4 (7–8m): Complex judgement explaining both strengths and limits across the full period.",
-          "scaffolding": {
-            "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "C1",
-                "name": "Test Convincing Claims (AO4)",
-                "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
-              },
-              {
-                "letter": "C2",
-                "name": "Test Limits & Verdict (AO4)",
-                "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
-              }
-            ],
-            "sentence_starters": [
-              "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
-              "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
-              "Overall, Interpretation A is partially/largely convincing because..."
-            ],
-            "connectives_label": "Evaluation Connectives",
-            "connectives_bank": [
-              "Tested against own knowledge",
-              "This is supported by",
-              "However, it exaggerates",
-              "Overall"
-            ],
-            "vocab_bank": [
-              "Treaty of Nonsuch",
-              "Cadiz raid",
-              "Medina Sidonia",
-              "Channel crescent",
-              "Calais fireships",
-              "Battle of Gravelines",
-              "Tilbury speech",
-              "Lord Charles Howard"
-            ]
-          }
-        },
-        {
-          "id": "aqa_elizabethan_england_l12_q2",
-          "tariff": "8 marks",
-          "type": "aqa_importance_8",
-          "question_type": "AQA Paper 2B Q2: Explaining Importance (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2B (8145/2B/C)",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-          "provenance_pill": "★ High-Yield Forecast",
-          "question": "Q2. Explain what was important about naval tactics and technology in the defeat of the Spanish Armada (1588). [8 marks]",
-          "prompt": "Write two focused PEEL paragraphs explaining two distinct reasons WHY the event, person, or policy mattered to Elizabeth’s rule—showing immediate effects AND wider political/social consequences.",
-          "examiner_tip": "Avoid storytelling what happened: open every paragraph with \"First, [X] was important because...\" and trace real consequences on stability, economy, or power.",
-          "model": "<p>English naval technology was decisive because it multiplied English strengths while neutralising Spain’s boarding tactics. Redesigned by shipwright Matthew Baker, sleek race-built galleons rode lower with longer keels than tall Spanish transports. That agility allowed Howard and Drake to seize the upwind weather gauge off Plymouth and stay safely outside grappling range up the Channel. Inside gun decks, compact four-wheeled naval carriages recoiled neatly for fast reloading, letting English crews at Gravelines deliver crushing broadsides far faster than Spanish two-wheeled siege carts.</p><p>Equally important were bold tactical blows turning Channel stalemate into collapse. When a week of gunfire barely scratched Spain’s seven-mile crescent, Howard and Drake drifted eight tar-soaked fireships into Calais Roads on 7 August. Panicked captains cut priceless storm anchors, exposing scattered galleons to Gravelines cannon and leaving them defenceless in Scottish and Irish gales.</p>",
-          "model_tiers": {
-            "tier_2m": "English naval tactics and technology were important because Matthew Baker built fast race-built galleons that dodged Spanish boarding. Also, English four-wheeled cannons reloaded much quicker than Spanish guns at Gravelines, and sending eight blazing fireships into Calais forced Spanish captains to cut their anchor cables.",
-            "tier_5m": "<p>English ship technology was important because Matthew Baker’s sleek race-built galleons had longer keels and lower castles than towering Spanish troop ships, letting Howard and Drake sail faster upwind and keep outside Spanish boarding range. Compact four-wheeled gun carriages also allowed vastly faster reloading at Gravelines.</p><p>Aggressive tactics were equally important because English gunfire initially failed to break Spain’s crescent. Sending eight blazing fireships downwind at Calais on 7 August panicked Spanish captains into hacking anchor cables, leaving scattered ships vulnerable to Gravelines broadsides and storms.</p>",
-            "tier_8m": "<p>English naval technology was decisive because it multiplied English strengths while neutralising Spain’s boarding tactics. Redesigned by shipwright Matthew Baker, sleek race-built galleons rode lower with longer keels than tall Spanish transports. That agility allowed Howard and Drake to seize the upwind weather gauge off Plymouth and stay safely outside grappling range up the Channel. Inside gun decks, compact four-wheeled naval carriages recoiled neatly for fast reloading, letting English crews at Gravelines deliver crushing broadsides far faster than Spanish two-wheeled siege carts.</p><p>Equally important were bold tactical blows turning Channel stalemate into collapse. When a week of gunfire barely scratched Spain’s seven-mile crescent, Howard and Drake drifted eight tar-soaked fireships into Calais Roads on 7 August. Panicked captains cut priceless storm anchors, exposing scattered galleons to Gravelines cannon and leaving them defenceless in Scottish and Irish gales.</p>"
+          {
+            "id": "aqa_elizabethan_england_l12_q2",
+            "tariff": "8 marks",
+            "type": "aqa_importance_8",
+            "question_type": "AQA Paper 2B Q2: Explaining Importance (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2B (8145/2B/C)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "provenance_pill": "★ High-Yield Forecast",
+            "question": "Q2. Explain what was important about naval tactics and technology in the defeat of the Spanish Armada (1588). [8 marks]",
+            "prompt": "Write two focused PEEL paragraphs explaining two distinct reasons WHY the event, person, or policy mattered to Elizabeth’s rule—showing immediate effects AND wider political/social consequences.",
+            "examiner_tip": "Avoid storytelling what happened: open every paragraph with \"First, [X] was important because...\" and trace real consequences on stability, economy, or power.",
+            "model": "<p>English naval technology was decisive because it multiplied English strengths while neutralising Spain’s boarding tactics. Redesigned by shipwright Matthew Baker, sleek race-built galleons rode lower with longer keels than tall Spanish transports. That agility allowed Howard and Drake to seize the upwind weather gauge off Plymouth and stay safely outside grappling range up the Channel. Inside gun decks, compact four-wheeled naval carriages recoiled neatly for fast reloading, letting English crews at Gravelines deliver crushing broadsides far faster than Spanish two-wheeled siege carts.</p><p>Equally important were bold tactical blows turning Channel stalemate into collapse. When a week of gunfire barely scratched Spain’s seven-mile crescent, Howard and Drake drifted eight tar-soaked fireships into Calais Roads on 7 August. Panicked captains cut priceless storm anchors, exposing scattered galleons to Gravelines cannon and leaving them defenceless in Scottish and Irish gales.</p>",
+            "model_tiers": {
+              "tier_2m": "English naval tactics and technology were important because Matthew Baker built fast race-built galleons that dodged Spanish boarding. Also, English four-wheeled cannons reloaded much quicker than Spanish guns at Gravelines, and sending eight blazing fireships into Calais forced Spanish captains to cut their anchor cables.",
+              "tier_5m": "<p>English ship technology was important because Matthew Baker’s sleek race-built galleons had longer keels and lower castles than towering Spanish troop ships, letting Howard and Drake sail faster upwind and keep outside Spanish boarding range. Compact four-wheeled gun carriages also allowed vastly faster reloading at Gravelines.</p><p>Aggressive tactics were equally important because English gunfire initially failed to break Spain’s crescent. Sending eight blazing fireships downwind at Calais on 7 August panicked Spanish captains into hacking anchor cables, leaving scattered ships vulnerable to Gravelines broadsides and storms.</p>",
+              "tier_8m": "<p>English naval technology was decisive because it multiplied English strengths while neutralising Spain’s boarding tactics. Redesigned by shipwright Matthew Baker, sleek race-built galleons rode lower with longer keels than tall Spanish transports. That agility allowed Howard and Drake to seize the upwind weather gauge off Plymouth and stay safely outside grappling range up the Channel. Inside gun decks, compact four-wheeled naval carriages recoiled neatly for fast reloading, letting English crews at Gravelines deliver crushing broadsides far faster than Spanish two-wheeled siege carts.</p><p>Equally important were bold tactical blows turning Channel stalemate into collapse. When a week of gunfire barely scratched Spain’s seven-mile crescent, Howard and Drake drifted eight tar-soaked fireships into Calais Roads on 7 August. Panicked captains cut priceless storm anchors, exposing scattered galleons to Gravelines cannon and leaving them defenceless in Scottish and Irish gales.</p>"
+            },
+            "mark_scheme": "Level 1 (1–2m): Simple narrative description. Level 2 (3–4m): Explains one basic reason for importance. Level 3 (5–6m): Explains two clear reasons with named Elizabethan details. Level 4 (7–8m): Analyses immediate and broader political/social significance clearly.",
+            "scaffolding": {
+              "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "First Consequence (AO1 + AO2)",
+                  "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
+                },
+                {
+                  "letter": "2",
+                  "name": "Second Consequence & Wider Context",
+                  "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, this was important because it immediately changed...",
+                "Second, it had wider consequences across the reign because...",
+                "Taken together, its overall importance lay in how it..."
+              ],
+              "connectives_label": "Consequence Connectives",
+              "connectives_bank": [
+                "This mattered because",
+                "As a direct result",
+                "More widely",
+                "Consequently"
+              ],
+              "vocab_bank": [
+                "Treaty of Nonsuch",
+                "Cadiz raid",
+                "Medina Sidonia",
+                "Channel crescent",
+                "Calais fireships",
+                "Battle of Gravelines",
+                "Tilbury speech",
+                "Lord Charles Howard"
+              ]
+            }
           },
-          "mark_scheme": "Level 1 (1–2m): Simple narrative description. Level 2 (3–4m): Explains one basic reason for importance. Level 3 (5–6m): Explains two clear reasons with named Elizabethan details. Level 4 (7–8m): Analyses immediate and broader political/social significance clearly.",
-          "scaffolding": {
-            "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "1",
-                "name": "First Consequence (AO1 + AO2)",
-                "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
-              },
-              {
-                "letter": "2",
-                "name": "Second Consequence & Wider Context",
-                "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
-              }
-            ],
-            "sentence_starters": [
-              "First, this was important because it immediately changed...",
-              "Second, it had wider consequences across the reign because...",
-              "Taken together, its overall importance lay in how it..."
-            ],
-            "connectives_label": "Consequence Connectives",
-            "connectives_bank": [
-              "This mattered because",
-              "As a direct result",
-              "More widely",
-              "Consequently"
-            ],
-            "vocab_bank": [
-              "Treaty of Nonsuch",
-              "Cadiz raid",
-              "Medina Sidonia",
-              "Channel crescent",
-              "Calais fireships",
-              "Battle of Gravelines",
-              "Tilbury speech",
-              "Lord Charles Howard"
-            ]
+          {
+            "id": "aqa_elizabethan_england_l12_q3",
+            "tariff": "8 marks",
+            "type": "aqa_account_8",
+            "question_type": "AQA Paper 2B Q3: Narrative Account (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2B (8145/2B/C)",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Lesson 12 (p. 25)",
+            "provenance_pill": "Cause → Turning Point → Consequence",
+            "question": "Q3. Write an account of the causes and events of the Spanish Armada campaign (1585–1588). [8 marks]",
+            "prompt": "Trace chronological cause-and-effect links cleanly across two or three stages—using connectives like \"This triggered...\", \"Escalating tensions led to...\", and \"Consequently...\".",
+            "examiner_tip": "Q3 is NOT a story list of events: examiners reward causal analysis explaining how each stage drove the next shift or crisis.",
+            "model": "<p>Anglo-Spanish rivalry over New World raiding and religion erupted into open war when Elizabeth signed the August 1585 Treaty of Nonsuch sending Robert Dudley’s army to support Dutch rebels. Outraged by Mary, Queen of Scots’s 1587 execution, Philip II ordered a 130-ship Armada under Medina Sidonia to escort Parma’s Flanders army across the Channel, even after Francis Drake’s April 1587 Cadiz raid burned thirty ships and seasoned barrel wood.</p><p>Entering the Channel on 29 July 1588, Medina Sidonia’s seven-mile crescent held firm past Plymouth until anchoring off Calais on 6 August, where Dutch flyboats trapped Parma behind shallow sandbanks. At midnight on 7 August, Howard and Drake drifted eight fireships into Calais Roads, forcing captains to cut anchors. Rapid English broadsides at Gravelines on 8 August then drove crippled vessels northward into Atlantic gales off Scotland and Ireland, destroying roughly half the fleet.</p>",
+            "model_tiers": {
+              "tier_2m": "Open war started after Elizabeth signed the 1585 Treaty of Nonsuch helping Dutch Protestants. Drake delayed Spain by raiding Cadiz in 1587, then in July 1588 the Armada sailed up the Channel until Calais fireships, the Battle of Gravelines, and terrible Atlantic storms destroyed half the Spanish fleet.",
+              "tier_5m": "<p>Long-running hostility over Drake’s piracy and religion turned into open war through Elizabeth’s 1585 Treaty of Nonsuch aiding Dutch rebels against Philip II. Enraged further by Mary, Queen of Scots’s 1587 execution, Philip prepared 130 ships to ferry Parma’s army from Flanders despite Drake’s April 1587 Cadiz raid destroying Spanish barrel timber.</p><p>Entering the Channel in July 1588, Medina Sidonia’s crescent reached Calais on 6 August without Parma, whose barges lay blocked by Dutch gunboats. Midnight Calais fireships scattered Spain for Gravelines’ broadsides and fatal Scottish and Irish storms.</p>",
+              "tier_8m": "<p>Anglo-Spanish rivalry over New World raiding and religion erupted into open war when Elizabeth signed the August 1585 Treaty of Nonsuch sending Robert Dudley’s army to support Dutch rebels. Outraged by Mary, Queen of Scots’s 1587 execution, Philip II ordered a 130-ship Armada under Medina Sidonia to escort Parma’s Flanders army across the Channel, even after Francis Drake’s April 1587 Cadiz raid burned thirty ships and seasoned barrel wood.</p><p>Entering the Channel on 29 July 1588, Medina Sidonia’s seven-mile crescent held firm past Plymouth until anchoring off Calais on 6 August, where Dutch flyboats trapped Parma behind shallow sandbanks. At midnight on 7 August, Howard and Drake drifted eight fireships into Calais Roads, forcing captains to cut anchors. Rapid English broadsides at Gravelines on 8 August then drove crippled vessels northward into Atlantic gales off Scotland and Ireland, destroying roughly half the fleet.</p>"
+            },
+            "mark_scheme": "Level 1 (1–2m): Basic chronological outline. Level 2 (3–4m): Pure chronological narrative capped at max 4/8 without causal links. Level 3 (5–6m): Developed analytical narrative showing cause and consequence. Level 4 (7–8m): Complex causal account tracing turning points and cumulative change.",
+            "scaffolding": {
+              "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Opening Cause / Stage 1 (AO1 + AO2)",
+                  "prompt": "Explain how the crisis or development began using precise names, dates, and events."
+                },
+                {
+                  "letter": "2",
+                  "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
+                  "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "This development began when... which created immediate pressure because...",
+                "As a direct consequence, this escalated into... forcing...",
+                "Ultimately, these connected stages reshaped the wider situation because..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "As a direct consequence",
+                "This triggered",
+                "Which in turn forced",
+                "Escalating into"
+              ],
+              "vocab_bank": [
+                "Treaty of Nonsuch",
+                "Cadiz raid",
+                "Medina Sidonia",
+                "Channel crescent",
+                "Calais fireships",
+                "Battle of Gravelines",
+                "Tilbury speech",
+                "Lord Charles Howard"
+              ]
+            }
           }
-        },
-        {
-          "id": "aqa_elizabethan_england_l12_q3",
-          "tariff": "8 marks",
-          "type": "aqa_account_8",
-          "question_type": "AQA Paper 2B Q3: Narrative Account (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2B (8145/2B/C)",
-          "inWorkbook": true,
-          "workbook_badge": "In Printed Workbook • Lesson 12 (p. 25)",
-          "provenance_pill": "Cause → Turning Point → Consequence",
-          "question": "Q3. Write an account of the causes and events of the Spanish Armada campaign (1585–1588). [8 marks]",
-          "prompt": "Trace chronological cause-and-effect links cleanly across two or three stages—using connectives like \"This triggered...\", \"Escalating tensions led to...\", and \"Consequently...\".",
-          "examiner_tip": "Q3 is NOT a story list of events: examiners reward causal analysis explaining how each stage drove the next shift or crisis.",
-          "model": "<p>Anglo-Spanish rivalry over New World raiding and religion erupted into open war when Elizabeth signed the August 1585 Treaty of Nonsuch sending Robert Dudley’s army to support Dutch rebels. Outraged by Mary, Queen of Scots’s 1587 execution, Philip II ordered a 130-ship Armada under Medina Sidonia to escort Parma’s Flanders army across the Channel, even after Francis Drake’s April 1587 Cadiz raid burned thirty ships and seasoned barrel wood.</p><p>Entering the Channel on 29 July 1588, Medina Sidonia’s seven-mile crescent held firm past Plymouth until anchoring off Calais on 6 August, where Dutch flyboats trapped Parma behind shallow sandbanks. At midnight on 7 August, Howard and Drake drifted eight fireships into Calais Roads, forcing captains to cut anchors. Rapid English broadsides at Gravelines on 8 August then drove crippled vessels northward into Atlantic gales off Scotland and Ireland, destroying roughly half the fleet.</p>",
-          "model_tiers": {
-            "tier_2m": "Open war started after Elizabeth signed the 1585 Treaty of Nonsuch helping Dutch Protestants. Drake delayed Spain by raiding Cadiz in 1587, then in July 1588 the Armada sailed up the Channel until Calais fireships, the Battle of Gravelines, and terrible Atlantic storms destroyed half the Spanish fleet.",
-            "tier_5m": "<p>Long-running hostility over Drake’s piracy and religion turned into open war through Elizabeth’s 1585 Treaty of Nonsuch aiding Dutch rebels against Philip II. Enraged further by Mary, Queen of Scots’s 1587 execution, Philip prepared 130 ships to ferry Parma’s army from Flanders despite Drake’s April 1587 Cadiz raid destroying Spanish barrel timber.</p><p>Entering the Channel in July 1588, Medina Sidonia’s crescent reached Calais on 6 August without Parma, whose barges lay blocked by Dutch gunboats. Midnight Calais fireships scattered Spain for Gravelines’ broadsides and fatal Scottish and Irish storms.</p>",
-            "tier_8m": "<p>Anglo-Spanish rivalry over New World raiding and religion erupted into open war when Elizabeth signed the August 1585 Treaty of Nonsuch sending Robert Dudley’s army to support Dutch rebels. Outraged by Mary, Queen of Scots’s 1587 execution, Philip II ordered a 130-ship Armada under Medina Sidonia to escort Parma’s Flanders army across the Channel, even after Francis Drake’s April 1587 Cadiz raid burned thirty ships and seasoned barrel wood.</p><p>Entering the Channel on 29 July 1588, Medina Sidonia’s seven-mile crescent held firm past Plymouth until anchoring off Calais on 6 August, where Dutch flyboats trapped Parma behind shallow sandbanks. At midnight on 7 August, Howard and Drake drifted eight fireships into Calais Roads, forcing captains to cut anchors. Rapid English broadsides at Gravelines on 8 August then drove crippled vessels northward into Atlantic gales off Scotland and Ireland, destroying roughly half the fleet.</p>"
-          },
-          "mark_scheme": "Level 1 (1–2m): Basic chronological outline. Level 2 (3–4m): Pure chronological narrative capped at max 4/8 without causal links. Level 3 (5–6m): Developed analytical narrative showing cause and consequence. Level 4 (7–8m): Complex causal account tracing turning points and cumulative change.",
-          "scaffolding": {
-            "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "1",
-                "name": "Opening Cause / Stage 1 (AO1 + AO2)",
-                "prompt": "Explain how the crisis or development began using precise names, dates, and events."
-              },
-              {
-                "letter": "2",
-                "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
-                "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
-              }
-            ],
-            "sentence_starters": [
-              "This development began when... which created immediate pressure because...",
-              "As a direct consequence, this escalated into... forcing...",
-              "Ultimately, these connected stages reshaped the wider situation because..."
-            ],
-            "connectives_label": "Causal Connectives",
-            "connectives_bank": [
-              "As a direct consequence",
-              "This triggered",
-              "Which in turn forced",
-              "Escalating into"
-            ],
-            "vocab_bank": [
-              "Treaty of Nonsuch",
-              "Cadiz raid",
-              "Medina Sidonia",
-              "Channel crescent",
-              "Calais fireships",
-              "Battle of Gravelines",
-              "Tilbury speech",
-              "Lord Charles Howard"
-            ]
-          }
-        }
-      ],
+        ]
+      },
       "teacher_notes": {
         "primer": "Explain why Anglo-Spanish rivalry turned into open war in 1585, trace the 1587 Cadiz raid and 1588 Armada campaign from Plymouth to Gravelines, and evaluate the tactics, technology, leadership, and weather behind English victory. Spec Anchor (KT 3.4): 3.2 Foreign and domestic troubles: conflict with Spain: reasons; events; naval warfare, including tactics and technology; the defeat of the Spanish Armada.",
         "objectives": [
@@ -17066,221 +17126,226 @@ const unitData = {
           "a": "Evaluating stated factors with physical evidence against alternatives tests real historical importance"
         }
       ],
-      "exam_practice": [
-        {
-          "id": "aqa_elizabethan_england_l13_q1",
-          "tariff": "16 marks",
-          "type": "aqa_historic_env_16",
-          "question_type": "AQA Paper 2B Q4 (2027 Historic Environment · 16m, 0 SPaG)",
-          "marks": 16,
-          "spag_marks": 0,
-          "time_minutes": 20,
-          "paperCode": "AQA Paper 2B (8145/2B/C)",
-          "inWorkbook": false,
-          "workbook_badge": "2027 Prescribed Site • 8p Pack Available",
-          "provenance_pill": "2027 Exam Year Forecast",
-          "question": "Q4 (2027). 2027 Historic Environment (Q4): \"The main reason for the defeat of the Spanish Armada was superior English tactics and technology.\" How far does a study of the Spanish Armada support this statement? [16 marks]",
-          "prompt": "Test the named causal factor deeply with concrete site location, function, and physical structure details; compare two alternative factors fairly; conclude with a clear judgement.",
-          "examiner_tip": "AQA Paper 2B Q4 awards 0 SPaG marks. Never write a generic tour-guide description—link specific site details directly to wider Elizabethan politics, values, and culture.",
-          "model": "<p>A study of the 1588 Spanish Armada strongly supports the claim that superior English tactics and naval technology were the decisive catalyst behind defeat. Guided by John Hawkins and shipwright Matthew Baker, sleek low-lying race-built galleons like <em>Ark Royal</em> and <em>Revenge</em> rode lower with longer keels than Spain’s tall floating fortresses. Warping out of Plymouth against the tide on 30 July to seize the upwind weather gauge, Howard and Drake dictated range past Portland Bill and the Isle of Wight. Inside gun decks, compact four-wheeled truck carriages let gunners haul, swab, and fire roughly three times faster than Spanish crews using heavy two-wheeled siege carts. When eight days of Channel gunfire failed to crack Medina Sidonia’s seven-mile crescent, Howard and Drake’s midnight 7 August Calais fireships panicked captains into cutting irreplaceable storm anchors—delivering scattered galleons into crushing close-range English broadsides at Gravelines on 8 August.</p><p>Nevertheless, English brilliance succeeded within fatal strategic and geographical traps built into Philip II’s plan. Deprived of a single friendly deep-water harbour between Lisbon and Antwerp, Medina Sidonia could never shelter to repair damage or fetch fresh shot. Meanwhile, shallow Flemish sandbanks off Dunkirk blocked deep Spanish hulls from closing with Parma’s army, while Justin of Nassau’s flat-bottomed Dutch flyboats—secured through Elizabeth’s 1585 Treaty of Nonsuch—penned Parma’s invasion barges inside port. Earlier, Drake’s 1587 Cadiz raid had burned seasoned barrel staves, leaving Spanish provisions putrid before sailing.</p><p>Finally, Atlantic storms completed the ruin combat began. Forced north around Scotland by opposing winds and stripped of Calais anchors and reliable charts, over twenty-four leaking galleons smashed onto rocky western Irish shores in September gales, killing half Spain’s 30,000 men and inspiring Elizabeth’s <em>Flavit Jehovah</em> medals while Tilbury’s militia stood ready.</p><p>In conclusion, although September gales destroyed the greatest number of vessels and Dutch shallow-water geography ruined Spain’s invasion rendezvous, English tactics and ship technology were the main reason for defeat because they actively shattered the intact crescent at Calais and crippled anchorless hulls at Gravelines so the storms finished Spain off.</p>",
-          "model_tiers": {
-            "tier_4m": "English tactics and technology were a big reason why the Spanish Armada lost in 1588. England had sleek race-built galleons like the Ark Royal designed by Matthew Baker, which were much faster than heavy Spanish ships in the English Channel. English sailors also used smaller four-wheeled gun carriages so they could reload cannon quicker at the Battle of Gravelines on 8 August. On the night of 7 August, Lord Howard and Francis Drake sent eight burning fireships into Calais harbour, making Spanish captains panic and cut their anchor ropes. However, other things also mattered, especially fierce September storms around Scotland and Ireland that smashed over twenty-four Spanish ships onto rocks, plus the Dutch blocking Parma at Dunkirk.",
-            "tier_10m": "<p>A study of the Spanish Armada strongly supports the view that superior English tactics and technology played a central part in victory. Shipwright Matthew Baker and John Hawkins created sleek low-lying race-built galleons such as <em>Ark Royal</em> and <em>Revenge</em>, which seized the upwind weather gauge off Plymouth on 30 July and stayed clear of Spanish boarding hooks up the English Channel. Inside gun decks, compact four-wheeled truck carriages let English gunners reload rapid broadsides far faster than heavy Spanish two-wheeled siege carriages. Crucially, when Channel gunfire barely dented Spain’s seven-mile crescent off Portland Bill and the Isle of Wight, Howard and Drake floated eight tar-soaked fireships into crowded Calais Roads at midnight on 7 August, forcing Spanish captains to cut vital anchors before being battered at Gravelines.</p><p>However, English skill was matched by serious Spanish mistakes and allied geography. Philip II’s rigid plan gave Medina Sidonia no deep-water northern port and poor links with Parma’s Flanders army, which lay trapped behind shallow Flemish sandbanks by Justin of Nassau’s flat-bottomed Dutch flyboats under the 1585 Treaty of Nonsuch. Drake’s 1587 Cadiz raid had also destroyed barrel staves, rotting Spanish food. Finally, fierce September Atlantic gales wrecked dozens of anchorless galleons off western Ireland. Overall, English tactics, technology, Dutch allies, and storms all combined to defeat Spain.</p>",
-            "tier_16m": "<p>A study of the 1588 Spanish Armada strongly supports the claim that superior English tactics and naval technology were the decisive catalyst behind defeat. Guided by John Hawkins and shipwright Matthew Baker, sleek low-lying race-built galleons like <em>Ark Royal</em> and <em>Revenge</em> rode lower with longer keels than Spain’s tall floating fortresses. Warping out of Plymouth against the tide on 30 July to seize the upwind weather gauge, Howard and Drake dictated range past Portland Bill and the Isle of Wight. Inside gun decks, compact four-wheeled truck carriages let gunners haul, swab, and fire roughly three times faster than Spanish crews using heavy two-wheeled siege carts. When eight days of Channel gunfire failed to crack Medina Sidonia’s seven-mile crescent, Howard and Drake’s midnight 7 August Calais fireships panicked captains into cutting irreplaceable storm anchors—delivering scattered galleons into crushing close-range English broadsides at Gravelines on 8 August.</p><p>Nevertheless, English brilliance succeeded within fatal strategic and geographical traps built into Philip II’s plan. Deprived of a single friendly deep-water harbour between Lisbon and Antwerp, Medina Sidonia could never shelter to repair damage or fetch fresh shot. Meanwhile, shallow Flemish sandbanks off Dunkirk blocked deep Spanish hulls from closing with Parma’s army, while Justin of Nassau’s flat-bottomed Dutch flyboats—secured through Elizabeth’s 1585 Treaty of Nonsuch—penned Parma’s invasion barges inside port. Earlier, Drake’s 1587 Cadiz raid had burned seasoned barrel staves, leaving Spanish provisions putrid before sailing.</p><p>Finally, Atlantic storms completed the ruin combat began. Forced north around Scotland by opposing winds and stripped of Calais anchors and reliable charts, over twenty-four leaking galleons smashed onto rocky western Irish shores in September gales, killing half Spain’s 30,000 men and inspiring Elizabeth’s <em>Flavit Jehovah</em> medals while Tilbury’s militia stood ready.</p><p>In conclusion, although September gales destroyed the greatest number of vessels and Dutch shallow-water geography ruined Spain’s invasion rendezvous, English tactics and ship technology were the main reason for defeat because they actively shattered the intact crescent at Calais and crippled anchorless hulls at Gravelines so the storms finished Spain off.</p>"
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2B (8145/2B/C) Exam Practice",
+        "tariff": "16 marks + 16 marks + 16 marks",
+        "paper_code": "8145/2B/C",
+        "questions": [
+          {
+            "id": "aqa_elizabethan_england_l13_q1",
+            "tariff": "16 marks",
+            "type": "aqa_historic_env_16",
+            "question_type": "AQA Paper 2B Q4 (2027 Historic Environment · 16m, 0 SPaG)",
+            "marks": 16,
+            "spag_marks": 0,
+            "time_minutes": 20,
+            "paperCode": "AQA Paper 2B (8145/2B/C)",
+            "inWorkbook": false,
+            "workbook_badge": "2027 Prescribed Site • 8p Pack Available",
+            "provenance_pill": "2027 Exam Year Forecast",
+            "question": "Q4 (2027). 2027 Historic Environment (Q4): \"The main reason for the defeat of the Spanish Armada was superior English tactics and technology.\" How far does a study of the Spanish Armada support this statement? [16 marks]",
+            "prompt": "Test the named causal factor deeply with concrete site location, function, and physical structure details; compare two alternative factors fairly; conclude with a clear judgement.",
+            "examiner_tip": "AQA Paper 2B Q4 awards 0 SPaG marks. Never write a generic tour-guide description—link specific site details directly to wider Elizabethan politics, values, and culture.",
+            "model": "<p>A study of the 1588 Spanish Armada strongly supports the claim that superior English tactics and naval technology were the decisive catalyst behind defeat. Guided by John Hawkins and shipwright Matthew Baker, sleek low-lying race-built galleons like <em>Ark Royal</em> and <em>Revenge</em> rode lower with longer keels than Spain’s tall floating fortresses. Warping out of Plymouth against the tide on 30 July to seize the upwind weather gauge, Howard and Drake dictated range past Portland Bill and the Isle of Wight. Inside gun decks, compact four-wheeled truck carriages let gunners haul, swab, and fire roughly three times faster than Spanish crews using heavy two-wheeled siege carts. When eight days of Channel gunfire failed to crack Medina Sidonia’s seven-mile crescent, Howard and Drake’s midnight 7 August Calais fireships panicked captains into cutting irreplaceable storm anchors—delivering scattered galleons into crushing close-range English broadsides at Gravelines on 8 August.</p><p>Nevertheless, English brilliance succeeded within fatal strategic and geographical traps built into Philip II’s plan. Deprived of a single friendly deep-water harbour between Lisbon and Antwerp, Medina Sidonia could never shelter to repair damage or fetch fresh shot. Meanwhile, shallow Flemish sandbanks off Dunkirk blocked deep Spanish hulls from closing with Parma’s army, while Justin of Nassau’s flat-bottomed Dutch flyboats—secured through Elizabeth’s 1585 Treaty of Nonsuch—penned Parma’s invasion barges inside port. Earlier, Drake’s 1587 Cadiz raid had burned seasoned barrel staves, leaving Spanish provisions putrid before sailing.</p><p>Finally, Atlantic storms completed the ruin combat began. Forced north around Scotland by opposing winds and stripped of Calais anchors and reliable charts, over twenty-four leaking galleons smashed onto rocky western Irish shores in September gales, killing half Spain’s 30,000 men and inspiring Elizabeth’s <em>Flavit Jehovah</em> medals while Tilbury’s militia stood ready.</p><p>In conclusion, although September gales destroyed the greatest number of vessels and Dutch shallow-water geography ruined Spain’s invasion rendezvous, English tactics and ship technology were the main reason for defeat because they actively shattered the intact crescent at Calais and crippled anchorless hulls at Gravelines so the storms finished Spain off.</p>",
+            "model_tiers": {
+              "tier_4m": "English tactics and technology were a big reason why the Spanish Armada lost in 1588. England had sleek race-built galleons like the Ark Royal designed by Matthew Baker, which were much faster than heavy Spanish ships in the English Channel. English sailors also used smaller four-wheeled gun carriages so they could reload cannon quicker at the Battle of Gravelines on 8 August. On the night of 7 August, Lord Howard and Francis Drake sent eight burning fireships into Calais harbour, making Spanish captains panic and cut their anchor ropes. However, other things also mattered, especially fierce September storms around Scotland and Ireland that smashed over twenty-four Spanish ships onto rocks, plus the Dutch blocking Parma at Dunkirk.",
+              "tier_10m": "<p>A study of the Spanish Armada strongly supports the view that superior English tactics and technology played a central part in victory. Shipwright Matthew Baker and John Hawkins created sleek low-lying race-built galleons such as <em>Ark Royal</em> and <em>Revenge</em>, which seized the upwind weather gauge off Plymouth on 30 July and stayed clear of Spanish boarding hooks up the English Channel. Inside gun decks, compact four-wheeled truck carriages let English gunners reload rapid broadsides far faster than heavy Spanish two-wheeled siege carriages. Crucially, when Channel gunfire barely dented Spain’s seven-mile crescent off Portland Bill and the Isle of Wight, Howard and Drake floated eight tar-soaked fireships into crowded Calais Roads at midnight on 7 August, forcing Spanish captains to cut vital anchors before being battered at Gravelines.</p><p>However, English skill was matched by serious Spanish mistakes and allied geography. Philip II’s rigid plan gave Medina Sidonia no deep-water northern port and poor links with Parma’s Flanders army, which lay trapped behind shallow Flemish sandbanks by Justin of Nassau’s flat-bottomed Dutch flyboats under the 1585 Treaty of Nonsuch. Drake’s 1587 Cadiz raid had also destroyed barrel staves, rotting Spanish food. Finally, fierce September Atlantic gales wrecked dozens of anchorless galleons off western Ireland. Overall, English tactics, technology, Dutch allies, and storms all combined to defeat Spain.</p>",
+              "tier_16m": "<p>A study of the 1588 Spanish Armada strongly supports the claim that superior English tactics and naval technology were the decisive catalyst behind defeat. Guided by John Hawkins and shipwright Matthew Baker, sleek low-lying race-built galleons like <em>Ark Royal</em> and <em>Revenge</em> rode lower with longer keels than Spain’s tall floating fortresses. Warping out of Plymouth against the tide on 30 July to seize the upwind weather gauge, Howard and Drake dictated range past Portland Bill and the Isle of Wight. Inside gun decks, compact four-wheeled truck carriages let gunners haul, swab, and fire roughly three times faster than Spanish crews using heavy two-wheeled siege carts. When eight days of Channel gunfire failed to crack Medina Sidonia’s seven-mile crescent, Howard and Drake’s midnight 7 August Calais fireships panicked captains into cutting irreplaceable storm anchors—delivering scattered galleons into crushing close-range English broadsides at Gravelines on 8 August.</p><p>Nevertheless, English brilliance succeeded within fatal strategic and geographical traps built into Philip II’s plan. Deprived of a single friendly deep-water harbour between Lisbon and Antwerp, Medina Sidonia could never shelter to repair damage or fetch fresh shot. Meanwhile, shallow Flemish sandbanks off Dunkirk blocked deep Spanish hulls from closing with Parma’s army, while Justin of Nassau’s flat-bottomed Dutch flyboats—secured through Elizabeth’s 1585 Treaty of Nonsuch—penned Parma’s invasion barges inside port. Earlier, Drake’s 1587 Cadiz raid had burned seasoned barrel staves, leaving Spanish provisions putrid before sailing.</p><p>Finally, Atlantic storms completed the ruin combat began. Forced north around Scotland by opposing winds and stripped of Calais anchors and reliable charts, over twenty-four leaking galleons smashed onto rocky western Irish shores in September gales, killing half Spain’s 30,000 men and inspiring Elizabeth’s <em>Flavit Jehovah</em> medals while Tilbury’s militia stood ready.</p><p>In conclusion, although September gales destroyed the greatest number of vessels and Dutch shallow-water geography ruined Spain’s invasion rendezvous, English tactics and ship technology were the main reason for defeat because they actively shattered the intact crescent at Calais and crippled anchorless hulls at Gravelines so the storms finished Spain off.</p>"
+            },
+            "mark_scheme": "Level 1 (1–4m): Basic general comments about the site. Level 2 (5–8m): Simple factual explanation linked to stated factor or alternatives. Level 3 (9–12m): Developed evaluation of stated factor plus one other factor using concrete physical details. Level 4 (13–16m): Complex, sustained comparative evaluation weighing how location, structure, people, and wider Elizabethan context interacted.",
+            "scaffolding": {
+              "acronym": "Site Features + Named Factor + 2 Rival Factors + Verdict (0 SPaG) • 24 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "S1",
+                  "name": "Named Factor + Site Evidence",
+                  "prompt": "Test the named factor directly against specific physical features of the site (design, location, function, or people)."
+                },
+                {
+                  "letter": "S2",
+                  "name": "Rival Factor 1 + Site Evidence",
+                  "prompt": "Analyse a second key factor revealed by the site’s physical layout, events, or patronage."
+                },
+                {
+                  "letter": "S3",
+                  "name": "Rival Factor 2 + Wider Context",
+                  "prompt": "Examine a third factor linking physical evidence directly to wider politics, religion, or culture."
+                },
+                {
+                  "letter": "V",
+                  "name": "Substantiated Verdict (0 SPaG)",
+                  "prompt": "Reach a balanced judgement growing directly out of your site-integrated points (target 290–370 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Physical features at the site strongly support the statement because...",
+                "However, other aspects of the site’s design and history reveal that... was equally important because...",
+                "Overall, while the named factor shaped..., the site as a whole demonstrates that..."
+              ],
+              "connectives_label": "Site-Analysis Connectives",
+              "connectives_bank": [
+                "Reflected physically by",
+                "Beyond this single purpose",
+                "Combined with wider context",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Historic environment",
+                "Spanish Armada (2027)",
+                "Kenilworth Castle (2028)",
+                "Leicester’s Building",
+                "William Spicer",
+                "Burghley’s Almshouses (2029)",
+                "Bedesmen",
+                "Paper 2B Question 4"
+              ]
+            }
           },
-          "mark_scheme": "Level 1 (1–4m): Basic general comments about the site. Level 2 (5–8m): Simple factual explanation linked to stated factor or alternatives. Level 3 (9–12m): Developed evaluation of stated factor plus one other factor using concrete physical details. Level 4 (13–16m): Complex, sustained comparative evaluation weighing how location, structure, people, and wider Elizabethan context interacted.",
-          "scaffolding": {
-            "acronym": "Site Features + Named Factor + 2 Rival Factors + Verdict (0 SPaG) • 24 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "S1",
-                "name": "Named Factor + Site Evidence",
-                "prompt": "Test the named factor directly against specific physical features of the site (design, location, function, or people)."
-              },
-              {
-                "letter": "S2",
-                "name": "Rival Factor 1 + Site Evidence",
-                "prompt": "Analyse a second key factor revealed by the site’s physical layout, events, or patronage."
-              },
-              {
-                "letter": "S3",
-                "name": "Rival Factor 2 + Wider Context",
-                "prompt": "Examine a third factor linking physical evidence directly to wider politics, religion, or culture."
-              },
-              {
-                "letter": "V",
-                "name": "Substantiated Verdict (0 SPaG)",
-                "prompt": "Reach a balanced judgement growing directly out of your site-integrated points (target 290–370 words)."
-              }
-            ],
-            "sentence_starters": [
-              "Physical features at the site strongly support the statement because...",
-              "However, other aspects of the site’s design and history reveal that... was equally important because...",
-              "Overall, while the named factor shaped..., the site as a whole demonstrates that..."
-            ],
-            "connectives_label": "Site-Analysis Connectives",
-            "connectives_bank": [
-              "Reflected physically by",
-              "Beyond this single purpose",
-              "Combined with wider context",
-              "Overall"
-            ],
-            "vocab_bank": [
-              "Historic environment",
-              "Spanish Armada (2027)",
-              "Kenilworth Castle (2028)",
-              "Leicester’s Building",
-              "William Spicer",
-              "Burghley’s Almshouses (2029)",
-              "Bedesmen",
-              "Paper 2B Question 4"
-            ]
-          }
-        },
-        {
-          "id": "aqa_elizabethan_england_l13_q2",
-          "tariff": "16 marks",
-          "type": "aqa_historic_env_16",
-          "question_type": "AQA Paper 2B Q4 (2028 Historic Environment · 16m, 0 SPaG)",
-          "marks": 16,
-          "spag_marks": 0,
-          "time_minutes": 20,
-          "paperCode": "AQA Paper 2B (8145/2B/C)",
-          "inWorkbook": false,
-          "workbook_badge": "2028 Prescribed Site • 8p Pack Available",
-          "provenance_pill": "2028 Exam Year Forecast",
-          "question": "Q4 (2028). 2028 Historic Environment (Q4): \"The main reason for building changes at Kenilworth Castle was to display Robert Dudley’s wealth and ambition as a royal favourite.\" How far does a study of Kenilworth Castle support this statement? [16 marks]",
-          "prompt": "Test the named causal factor deeply with concrete site location, function, and physical structure details; compare two alternative factors fairly; conclude with a clear judgement.",
-          "examiner_tip": "AQA Paper 2B Q4 awards 0 SPaG marks. Never write a generic tour-guide description—link specific site details directly to wider Elizabethan politics, values, and culture.",
-          "model": "<p>A study of Kenilworth Castle in Warwickshire strongly supports the view that displaying Robert Dudley’s immense wealth and soaring ambition as royal favourite was the primary driver of its 1563–75 transformation. Gifted the royal stronghold in 1563 and created Earl of Leicester in 1564, Dudley spent roughly £60,000 with master mason William Spicer converting a rugged castle into a courtly theatre. Nowhere was his ambition clearer than Leicester’s Building (1571): a four-storey red-sandstone tower pierced by dazzling grids of luxury clear-glass bay windows built explicitly for Queen Elizabeth’s private rooms. Reversing the entrance through a twin-turreted northern Gatehouse carved with his ragged-staff badge—and crowning a terrace below with a geometric Privy Garden, marble fountain, and gilded aviary—Dudley aimed to outshine rival Privy Councillor William Cecil and press his royal courtship through floating Arthurian water pageants on the half-mile Great Mere during Elizabeth’s nineteen-day July 1575 Royal Progress.</p><p>Yet reducing Kenilworth purely to courtier vanity overlooks how its stonework reflected growing internal peace and the nationwide Great Rebuilding. Gutting thick defences and piercing Caesar’s Tower—the 12th-century Norman Keep—with wide Tudor stone-mullioned windows was only possible because Tudor rule had ended baronial civil wars. Like Bess of Hardwick at Hardwick Hall, Dudley replaced arrow slits with fragile glass and comfort because luxury display now mattered more than siege survival. Preserving the massive Norman Keep alongside John of Gaunt’s vaulted Great Hall also helped Dudley, whose father and grandfather were executed for treason, project ancient chivalric legitimacy.</p><p>Furthermore, Kenilworth served Queen Elizabeth’s own political governance. Sitting on the Midlands progress corridor near Coventry away from London summer plague, it allowed Elizabeth to stay cheaply at Dudley’s expense—allegedly £1,000 daily—while holding Privy Council business and binding Warwickshire gentry directly to the Crown.</p><p>In conclusion, while Tudor domestic peace and the wider Great Rebuilding made unfortified glass architecture possible, and Elizabeth exploited the site for cheap Midlands governance, Dudley’s urgent hunger to win royal intimacy and outdistance court rivals remains the decisive explanation behind Kenilworth’s extraordinary buildings.</p>",
-          "model_tiers": {
-            "tier_4m": "Robert Dudley’s wealth and ambition were a very important reason why Kenilworth Castle changed. Queen Elizabeth I gave him the medieval castle in Warwickshire in 1563, and he spent roughly £60,000 turning it into a Renaissance palace. He built Leicester’s Building with four storeys of huge clear glass windows for the Queen’s rooms, plus a tall new twin-turreted Gatehouse with his ragged-staff badge and a terraced Privy Garden. He wanted to dazzle Elizabeth during her nineteen-day July 1575 Royal Progress with water pageants on the Great Mere so she might marry him. However, other nobles were also upgrading castles during the Great Rebuilding because England was peaceful.",
-            "tier_10m": "<p>A study of Kenilworth Castle strongly supports the statement that displaying Robert Dudley’s wealth and court ambition drove his building changes between 1563 and 1575. Granted the medieval Warwickshire fortress by Queen Elizabeth in 1563 and made Earl of Leicester in 1564, Dudley hired master mason William Spicer and spent roughly £60,000 turning a warlike stronghold into a dazzling Renaissance showcase. He erected towering four-storey Leicester’s Building in warm red sandstone with huge clear-glass mullioned windows solely to house Elizabeth’s private apartments, added a grand northern Gatehouse stamped with his ragged-staff crest, and laid out a symmetrical Privy Garden with a marble fountain. During the nineteen-day July 1575 Royal Progress—costing up to £1,000 daily—Dudley staged Arthurian water pageants across the half-mile Great Mere and 140-metre Tiltyard causeway to win favour against rivals like William Cecil and press one final theatrical marriage suit.</p><p>However, wider Elizabethan trends and practical politics also explain Kenilworth’s redesign. Replacing defensive arrow slits in the ancient Norman Keep and walls with brittle luxury glass reflected internal peace after Tudor rule stabilised England, matching the nationwide Great Rebuilding seen at Hardwick Hall. Keeping the 12th-century Norman Keep beside John of Gaunt’s Great Hall also helped Dudley—whose father and grandfather died for treason—claim ancestral chivalry while letting Elizabeth host Midlands gentry cleanly away from London plague. Overall, Dudley’s personal ambition drove Kenilworth’s lavish design, supported by peaceful Tudor stability.</p>",
-            "tier_16m": "<p>A study of Kenilworth Castle in Warwickshire strongly supports the view that displaying Robert Dudley’s immense wealth and soaring ambition as royal favourite was the primary driver of its 1563–75 transformation. Gifted the royal stronghold in 1563 and created Earl of Leicester in 1564, Dudley spent roughly £60,000 with master mason William Spicer converting a rugged castle into a courtly theatre. Nowhere was his ambition clearer than Leicester’s Building (1571): a four-storey red-sandstone tower pierced by dazzling grids of luxury clear-glass bay windows built explicitly for Queen Elizabeth’s private rooms. Reversing the entrance through a twin-turreted northern Gatehouse carved with his ragged-staff badge—and crowning a terrace below with a geometric Privy Garden, marble fountain, and gilded aviary—Dudley aimed to outshine rival Privy Councillor William Cecil and press his royal courtship through floating Arthurian water pageants on the half-mile Great Mere during Elizabeth’s nineteen-day July 1575 Royal Progress.</p><p>Yet reducing Kenilworth purely to courtier vanity overlooks how its stonework reflected growing internal peace and the nationwide Great Rebuilding. Gutting thick defences and piercing Caesar’s Tower—the 12th-century Norman Keep—with wide Tudor stone-mullioned windows was only possible because Tudor rule had ended baronial civil wars. Like Bess of Hardwick at Hardwick Hall, Dudley replaced arrow slits with fragile glass and comfort because luxury display now mattered more than siege survival. Preserving the massive Norman Keep alongside John of Gaunt’s vaulted Great Hall also helped Dudley, whose father and grandfather were executed for treason, project ancient chivalric legitimacy.</p><p>Furthermore, Kenilworth served Queen Elizabeth’s own political governance. Sitting on the Midlands progress corridor near Coventry away from London summer plague, it allowed Elizabeth to stay cheaply at Dudley’s expense—allegedly £1,000 daily—while holding Privy Council business and binding Warwickshire gentry directly to the Crown.</p><p>In conclusion, while Tudor domestic peace and the wider Great Rebuilding made unfortified glass architecture possible, and Elizabeth exploited the site for cheap Midlands governance, Dudley’s urgent hunger to win royal intimacy and outdistance court rivals remains the decisive explanation behind Kenilworth’s extraordinary buildings.</p>"
+          {
+            "id": "aqa_elizabethan_england_l13_q2",
+            "tariff": "16 marks",
+            "type": "aqa_historic_env_16",
+            "question_type": "AQA Paper 2B Q4 (2028 Historic Environment · 16m, 0 SPaG)",
+            "marks": 16,
+            "spag_marks": 0,
+            "time_minutes": 20,
+            "paperCode": "AQA Paper 2B (8145/2B/C)",
+            "inWorkbook": false,
+            "workbook_badge": "2028 Prescribed Site • 8p Pack Available",
+            "provenance_pill": "2028 Exam Year Forecast",
+            "question": "Q4 (2028). 2028 Historic Environment (Q4): \"The main reason for building changes at Kenilworth Castle was to display Robert Dudley’s wealth and ambition as a royal favourite.\" How far does a study of Kenilworth Castle support this statement? [16 marks]",
+            "prompt": "Test the named causal factor deeply with concrete site location, function, and physical structure details; compare two alternative factors fairly; conclude with a clear judgement.",
+            "examiner_tip": "AQA Paper 2B Q4 awards 0 SPaG marks. Never write a generic tour-guide description—link specific site details directly to wider Elizabethan politics, values, and culture.",
+            "model": "<p>A study of Kenilworth Castle in Warwickshire strongly supports the view that displaying Robert Dudley’s immense wealth and soaring ambition as royal favourite was the primary driver of its 1563–75 transformation. Gifted the royal stronghold in 1563 and created Earl of Leicester in 1564, Dudley spent roughly £60,000 with master mason William Spicer converting a rugged castle into a courtly theatre. Nowhere was his ambition clearer than Leicester’s Building (1571): a four-storey red-sandstone tower pierced by dazzling grids of luxury clear-glass bay windows built explicitly for Queen Elizabeth’s private rooms. Reversing the entrance through a twin-turreted northern Gatehouse carved with his ragged-staff badge—and crowning a terrace below with a geometric Privy Garden, marble fountain, and gilded aviary—Dudley aimed to outshine rival Privy Councillor William Cecil and press his royal courtship through floating Arthurian water pageants on the half-mile Great Mere during Elizabeth’s nineteen-day July 1575 Royal Progress.</p><p>Yet reducing Kenilworth purely to courtier vanity overlooks how its stonework reflected growing internal peace and the nationwide Great Rebuilding. Gutting thick defences and piercing Caesar’s Tower—the 12th-century Norman Keep—with wide Tudor stone-mullioned windows was only possible because Tudor rule had ended baronial civil wars. Like Bess of Hardwick at Hardwick Hall, Dudley replaced arrow slits with fragile glass and comfort because luxury display now mattered more than siege survival. Preserving the massive Norman Keep alongside John of Gaunt’s vaulted Great Hall also helped Dudley, whose father and grandfather were executed for treason, project ancient chivalric legitimacy.</p><p>Furthermore, Kenilworth served Queen Elizabeth’s own political governance. Sitting on the Midlands progress corridor near Coventry away from London summer plague, it allowed Elizabeth to stay cheaply at Dudley’s expense—allegedly £1,000 daily—while holding Privy Council business and binding Warwickshire gentry directly to the Crown.</p><p>In conclusion, while Tudor domestic peace and the wider Great Rebuilding made unfortified glass architecture possible, and Elizabeth exploited the site for cheap Midlands governance, Dudley’s urgent hunger to win royal intimacy and outdistance court rivals remains the decisive explanation behind Kenilworth’s extraordinary buildings.</p>",
+            "model_tiers": {
+              "tier_4m": "Robert Dudley’s wealth and ambition were a very important reason why Kenilworth Castle changed. Queen Elizabeth I gave him the medieval castle in Warwickshire in 1563, and he spent roughly £60,000 turning it into a Renaissance palace. He built Leicester’s Building with four storeys of huge clear glass windows for the Queen’s rooms, plus a tall new twin-turreted Gatehouse with his ragged-staff badge and a terraced Privy Garden. He wanted to dazzle Elizabeth during her nineteen-day July 1575 Royal Progress with water pageants on the Great Mere so she might marry him. However, other nobles were also upgrading castles during the Great Rebuilding because England was peaceful.",
+              "tier_10m": "<p>A study of Kenilworth Castle strongly supports the statement that displaying Robert Dudley’s wealth and court ambition drove his building changes between 1563 and 1575. Granted the medieval Warwickshire fortress by Queen Elizabeth in 1563 and made Earl of Leicester in 1564, Dudley hired master mason William Spicer and spent roughly £60,000 turning a warlike stronghold into a dazzling Renaissance showcase. He erected towering four-storey Leicester’s Building in warm red sandstone with huge clear-glass mullioned windows solely to house Elizabeth’s private apartments, added a grand northern Gatehouse stamped with his ragged-staff crest, and laid out a symmetrical Privy Garden with a marble fountain. During the nineteen-day July 1575 Royal Progress—costing up to £1,000 daily—Dudley staged Arthurian water pageants across the half-mile Great Mere and 140-metre Tiltyard causeway to win favour against rivals like William Cecil and press one final theatrical marriage suit.</p><p>However, wider Elizabethan trends and practical politics also explain Kenilworth’s redesign. Replacing defensive arrow slits in the ancient Norman Keep and walls with brittle luxury glass reflected internal peace after Tudor rule stabilised England, matching the nationwide Great Rebuilding seen at Hardwick Hall. Keeping the 12th-century Norman Keep beside John of Gaunt’s Great Hall also helped Dudley—whose father and grandfather died for treason—claim ancestral chivalry while letting Elizabeth host Midlands gentry cleanly away from London plague. Overall, Dudley’s personal ambition drove Kenilworth’s lavish design, supported by peaceful Tudor stability.</p>",
+              "tier_16m": "<p>A study of Kenilworth Castle in Warwickshire strongly supports the view that displaying Robert Dudley’s immense wealth and soaring ambition as royal favourite was the primary driver of its 1563–75 transformation. Gifted the royal stronghold in 1563 and created Earl of Leicester in 1564, Dudley spent roughly £60,000 with master mason William Spicer converting a rugged castle into a courtly theatre. Nowhere was his ambition clearer than Leicester’s Building (1571): a four-storey red-sandstone tower pierced by dazzling grids of luxury clear-glass bay windows built explicitly for Queen Elizabeth’s private rooms. Reversing the entrance through a twin-turreted northern Gatehouse carved with his ragged-staff badge—and crowning a terrace below with a geometric Privy Garden, marble fountain, and gilded aviary—Dudley aimed to outshine rival Privy Councillor William Cecil and press his royal courtship through floating Arthurian water pageants on the half-mile Great Mere during Elizabeth’s nineteen-day July 1575 Royal Progress.</p><p>Yet reducing Kenilworth purely to courtier vanity overlooks how its stonework reflected growing internal peace and the nationwide Great Rebuilding. Gutting thick defences and piercing Caesar’s Tower—the 12th-century Norman Keep—with wide Tudor stone-mullioned windows was only possible because Tudor rule had ended baronial civil wars. Like Bess of Hardwick at Hardwick Hall, Dudley replaced arrow slits with fragile glass and comfort because luxury display now mattered more than siege survival. Preserving the massive Norman Keep alongside John of Gaunt’s vaulted Great Hall also helped Dudley, whose father and grandfather were executed for treason, project ancient chivalric legitimacy.</p><p>Furthermore, Kenilworth served Queen Elizabeth’s own political governance. Sitting on the Midlands progress corridor near Coventry away from London summer plague, it allowed Elizabeth to stay cheaply at Dudley’s expense—allegedly £1,000 daily—while holding Privy Council business and binding Warwickshire gentry directly to the Crown.</p><p>In conclusion, while Tudor domestic peace and the wider Great Rebuilding made unfortified glass architecture possible, and Elizabeth exploited the site for cheap Midlands governance, Dudley’s urgent hunger to win royal intimacy and outdistance court rivals remains the decisive explanation behind Kenilworth’s extraordinary buildings.</p>"
+            },
+            "mark_scheme": "Level 1 (1–4m): Basic general comments about the site. Level 2 (5–8m): Simple factual explanation linked to stated factor or alternatives. Level 3 (9–12m): Developed evaluation of stated factor plus one other factor using concrete physical details. Level 4 (13–16m): Complex, sustained comparative evaluation weighing how location, structure, people, and wider Elizabethan context interacted.",
+            "scaffolding": {
+              "acronym": "Site Features + Named Factor + 2 Rival Factors + Verdict (0 SPaG) • 24 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "S1",
+                  "name": "Named Factor + Site Evidence",
+                  "prompt": "Test the named factor directly against specific physical features of the site (design, location, function, or people)."
+                },
+                {
+                  "letter": "S2",
+                  "name": "Rival Factor 1 + Site Evidence",
+                  "prompt": "Analyse a second key factor revealed by the site’s physical layout, events, or patronage."
+                },
+                {
+                  "letter": "S3",
+                  "name": "Rival Factor 2 + Wider Context",
+                  "prompt": "Examine a third factor linking physical evidence directly to wider politics, religion, or culture."
+                },
+                {
+                  "letter": "V",
+                  "name": "Substantiated Verdict (0 SPaG)",
+                  "prompt": "Reach a balanced judgement growing directly out of your site-integrated points (target 290–370 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Physical features at the site strongly support the statement because...",
+                "However, other aspects of the site’s design and history reveal that... was equally important because...",
+                "Overall, while the named factor shaped..., the site as a whole demonstrates that..."
+              ],
+              "connectives_label": "Site-Analysis Connectives",
+              "connectives_bank": [
+                "Reflected physically by",
+                "Beyond this single purpose",
+                "Combined with wider context",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Historic environment",
+                "Spanish Armada (2027)",
+                "Kenilworth Castle (2028)",
+                "Leicester’s Building",
+                "William Spicer",
+                "Burghley’s Almshouses (2029)",
+                "Bedesmen",
+                "Paper 2B Question 4"
+              ]
+            }
           },
-          "mark_scheme": "Level 1 (1–4m): Basic general comments about the site. Level 2 (5–8m): Simple factual explanation linked to stated factor or alternatives. Level 3 (9–12m): Developed evaluation of stated factor plus one other factor using concrete physical details. Level 4 (13–16m): Complex, sustained comparative evaluation weighing how location, structure, people, and wider Elizabethan context interacted.",
-          "scaffolding": {
-            "acronym": "Site Features + Named Factor + 2 Rival Factors + Verdict (0 SPaG) • 24 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "S1",
-                "name": "Named Factor + Site Evidence",
-                "prompt": "Test the named factor directly against specific physical features of the site (design, location, function, or people)."
-              },
-              {
-                "letter": "S2",
-                "name": "Rival Factor 1 + Site Evidence",
-                "prompt": "Analyse a second key factor revealed by the site’s physical layout, events, or patronage."
-              },
-              {
-                "letter": "S3",
-                "name": "Rival Factor 2 + Wider Context",
-                "prompt": "Examine a third factor linking physical evidence directly to wider politics, religion, or culture."
-              },
-              {
-                "letter": "V",
-                "name": "Substantiated Verdict (0 SPaG)",
-                "prompt": "Reach a balanced judgement growing directly out of your site-integrated points (target 290–370 words)."
-              }
-            ],
-            "sentence_starters": [
-              "Physical features at the site strongly support the statement because...",
-              "However, other aspects of the site’s design and history reveal that... was equally important because...",
-              "Overall, while the named factor shaped..., the site as a whole demonstrates that..."
-            ],
-            "connectives_label": "Site-Analysis Connectives",
-            "connectives_bank": [
-              "Reflected physically by",
-              "Beyond this single purpose",
-              "Combined with wider context",
-              "Overall"
-            ],
-            "vocab_bank": [
-              "Historic environment",
-              "Spanish Armada (2027)",
-              "Kenilworth Castle (2028)",
-              "Leicester’s Building",
-              "William Spicer",
-              "Burghley’s Almshouses (2029)",
-              "Bedesmen",
-              "Paper 2B Question 4"
-            ]
+          {
+            "id": "aqa_elizabethan_england_l13_q3",
+            "tariff": "16 marks",
+            "type": "aqa_historic_env_16",
+            "question_type": "AQA Paper 2B Q4 (2029 Historic Environment · 16m, 0 SPaG)",
+            "marks": 16,
+            "spag_marks": 0,
+            "time_minutes": 20,
+            "paperCode": "AQA Paper 2B (8145/2B/C)",
+            "inWorkbook": false,
+            "workbook_badge": "2029 Prescribed Site • 8p Pack Available",
+            "provenance_pill": "2029 Exam Year Forecast",
+            "question": "Q4 (2029). 2029 Historic Environment (Q4): \"Lord Burghley’s Almshouses were built mainly out of genuine religious concern for the deserving poor.\" How far does a study of Lord Burghley’s Almshouses support this statement? [16 marks]",
+            "prompt": "Test the named causal factor deeply with concrete site location, function, and physical structure details; compare two alternative factors fairly; conclude with a clear judgement.",
+            "examiner_tip": "AQA Paper 2B Q4 awards 0 SPaG marks. Never write a generic tour-guide description—link specific site details directly to wider Elizabethan politics, values, and culture.",
+            "model": "<p>A study of Lord Burghley’s Almshouses (St Martin’s Hospital) in Stamford strongly supports the view that genuine Protestant charity for the deserving poor drove its construction, though never in isolation from social order and Cecil family prestige. Founded in 1597 amid four devastating harvest failures (1594–97) and trebled wheat prices, dying chief minister William Cecil rebuilt over a vanished medieval hospital lost after Henry VIII’s 1530s Dissolution of the Monasteries. Rooted in Christian symbolism—twelve aged local bedsmen over sixty plus one Warden echoing the Last Supper—Burghley’s durable Barnack limestone range offered remarkable human dignity. Six tall stone chimneys gave every man a private hearth, bright stone-mullioned windows and Collyweston slates brought Great Rebuilding comfort, and permanent estate endowments supplied courtyard gardens, blue woollen gowns, firewood, and guaranteed 2s 4d weekly pensions.</p><p>Equally, however, the hospital reveals acute elite anxiety over social disorder and moral obedience during the hungry 1590s. Rising on a gabled end wing, a salaried Warden guarded the street entrance, policed curfews, banned drunkenness, and enforced compulsory Anglican prayers. Above all, Burghley’s 1597 charter screened out wandering \"sturdy beggars\" and younger unemployed migrants, accepting only settled, respectable Stamford elders. Created in the exact year Parliament debated poor relief bills after Oxfordshire unrest (1596), Stamford served Burghley—who steered Crown welfare legislation—as a working model separating deserving impotent poor from idle vagrants ahead of the 1601 Elizabethan Poor Law.</p><p>Finally, physical location and stone detail advertised Cecil dynasty prestige. Standing visibly beside Stamford Bridge over the River Welland along the busy Great North Road—and crafted from the same Northamptonshire limestone as grand Burghley House a mile away, complete with silver Cecil crests on bedsmen’s blue sleeves—the almshouses reminded travellers of the Lord High Treasurer’s lifelong civic paternalism.</p><p>In conclusion, sincere Protestant compassion for Stamford’s elderly workers clearly inspired the generous private comforts and permanent endowments inside, yet it fused inseparably with Tudor determination to preserve religious conformity, social order, and Cecil family honour on the eve of the 1601 Poor Law.</p>",
+            "model_tiers": {
+              "tier_4m": "Lord Burghley’s Almshouses in Stamford do show genuine religious concern for the deserving poor. William Cecil built the limestone almshouses beside Stamford Bridge in 1597 when four bad harvests made wheat very expensive and old people struggled to survive. He paid for twelve poor elderly local men over sixty plus a Warden, which matched the thirteen people at Jesus’s Last Supper. Each man got his own room with six tall chimneys for warmth, a blue coat, and two shillings and fourpence a week, and had to attend church prayers. However, Burghley also banned wandering beggars to keep order, and placed the building near Burghley House on the Great North Road to show off his family pride.",
+              "tier_10m": "<p>A study of Lord Burghley’s Almshouses in Stamford provides strong evidence of sincere Protestant concern for the deserving poor. Rebuilt in solid Lincolnshire limestone in 1597 during four catastrophic harvests (1594–97) when bread prices trebled, William Cecil’s hospital replaced a decayed medieval monastic foundation lost during the 1530s Dissolution. Honouring Christian duty through twelve local bedsmen over sixty plus one Warden—symbolising the Last Supper—Burghley funded private rooms warmed by six tall stone chimneys, stone-mullioned windows, courtyard gardens, blue woollen livery gowns, and permanent land endowments paying 2s 4d weekly pensions. Treating elderly retired labourers with real dignity far exceeded basic parish doles.</p><p>However, strict moral discipline and noble status also shaped the foundation powerfully. A salaried Warden lived in the gabled wing to police curfews, expel swearing or drunkenness, and enforce mandatory Church of England prayers at St Martin’s, while strict statutes barred wandering vagabonds—mirroring the 1597–1601 Poor Laws separating settled deserving elders from idle rogues amid 1590s food riots. Moreover, placing fine Barnack stone matching nearby Burghley House directly beside Stamford Bridge on the Great North Road advertised Cecil family wealth and generosity to every northern traveller. Overall, genuine Protestant charity worked hand in hand with maintaining social order and aristocratic prestige.</p>",
+              "tier_16m": "<p>A study of Lord Burghley’s Almshouses (St Martin’s Hospital) in Stamford strongly supports the view that genuine Protestant charity for the deserving poor drove its construction, though never in isolation from social order and Cecil family prestige. Founded in 1597 amid four devastating harvest failures (1594–97) and trebled wheat prices, dying chief minister William Cecil rebuilt over a vanished medieval hospital lost after Henry VIII’s 1530s Dissolution of the Monasteries. Rooted in Christian symbolism—twelve aged local bedsmen over sixty plus one Warden echoing the Last Supper—Burghley’s durable Barnack limestone range offered remarkable human dignity. Six tall stone chimneys gave every man a private hearth, bright stone-mullioned windows and Collyweston slates brought Great Rebuilding comfort, and permanent estate endowments supplied courtyard gardens, blue woollen gowns, firewood, and guaranteed 2s 4d weekly pensions.</p><p>Equally, however, the hospital reveals acute elite anxiety over social disorder and moral obedience during the hungry 1590s. Rising on a gabled end wing, a salaried Warden guarded the street entrance, policed curfews, banned drunkenness, and enforced compulsory Anglican prayers. Above all, Burghley’s 1597 charter screened out wandering \"sturdy beggars\" and younger unemployed migrants, accepting only settled, respectable Stamford elders. Created in the exact year Parliament debated poor relief bills after Oxfordshire unrest (1596), Stamford served Burghley—who steered Crown welfare legislation—as a working model separating deserving impotent poor from idle vagrants ahead of the 1601 Elizabethan Poor Law.</p><p>Finally, physical location and stone detail advertised Cecil dynasty prestige. Standing visibly beside Stamford Bridge over the River Welland along the busy Great North Road—and crafted from the same Northamptonshire limestone as grand Burghley House a mile away, complete with silver Cecil crests on bedsmen’s blue sleeves—the almshouses reminded travellers of the Lord High Treasurer’s lifelong civic paternalism.</p><p>In conclusion, sincere Protestant compassion for Stamford’s elderly workers clearly inspired the generous private comforts and permanent endowments inside, yet it fused inseparably with Tudor determination to preserve religious conformity, social order, and Cecil family honour on the eve of the 1601 Poor Law.</p>"
+            },
+            "mark_scheme": "Level 1 (1–4m): Basic general comments about the site. Level 2 (5–8m): Simple factual explanation linked to stated factor or alternatives. Level 3 (9–12m): Developed evaluation of stated factor plus one other factor using concrete physical details. Level 4 (13–16m): Complex, sustained comparative evaluation weighing how location, structure, people, and wider Elizabethan context interacted.",
+            "scaffolding": {
+              "acronym": "Site Features + Named Factor + 2 Rival Factors + Verdict (0 SPaG) • 24 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "S1",
+                  "name": "Named Factor + Site Evidence",
+                  "prompt": "Test the named factor directly against specific physical features of the site (design, location, function, or people)."
+                },
+                {
+                  "letter": "S2",
+                  "name": "Rival Factor 1 + Site Evidence",
+                  "prompt": "Analyse a second key factor revealed by the site’s physical layout, events, or patronage."
+                },
+                {
+                  "letter": "S3",
+                  "name": "Rival Factor 2 + Wider Context",
+                  "prompt": "Examine a third factor linking physical evidence directly to wider politics, religion, or culture."
+                },
+                {
+                  "letter": "V",
+                  "name": "Substantiated Verdict (0 SPaG)",
+                  "prompt": "Reach a balanced judgement growing directly out of your site-integrated points (target 290–370 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Physical features at the site strongly support the statement because...",
+                "However, other aspects of the site’s design and history reveal that... was equally important because...",
+                "Overall, while the named factor shaped..., the site as a whole demonstrates that..."
+              ],
+              "connectives_label": "Site-Analysis Connectives",
+              "connectives_bank": [
+                "Reflected physically by",
+                "Beyond this single purpose",
+                "Combined with wider context",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Historic environment",
+                "Spanish Armada (2027)",
+                "Kenilworth Castle (2028)",
+                "Leicester’s Building",
+                "William Spicer",
+                "Burghley’s Almshouses (2029)",
+                "Bedesmen",
+                "Paper 2B Question 4"
+              ]
+            }
           }
-        },
-        {
-          "id": "aqa_elizabethan_england_l13_q3",
-          "tariff": "16 marks",
-          "type": "aqa_historic_env_16",
-          "question_type": "AQA Paper 2B Q4 (2029 Historic Environment · 16m, 0 SPaG)",
-          "marks": 16,
-          "spag_marks": 0,
-          "time_minutes": 20,
-          "paperCode": "AQA Paper 2B (8145/2B/C)",
-          "inWorkbook": false,
-          "workbook_badge": "2029 Prescribed Site • 8p Pack Available",
-          "provenance_pill": "2029 Exam Year Forecast",
-          "question": "Q4 (2029). 2029 Historic Environment (Q4): \"Lord Burghley’s Almshouses were built mainly out of genuine religious concern for the deserving poor.\" How far does a study of Lord Burghley’s Almshouses support this statement? [16 marks]",
-          "prompt": "Test the named causal factor deeply with concrete site location, function, and physical structure details; compare two alternative factors fairly; conclude with a clear judgement.",
-          "examiner_tip": "AQA Paper 2B Q4 awards 0 SPaG marks. Never write a generic tour-guide description—link specific site details directly to wider Elizabethan politics, values, and culture.",
-          "model": "<p>A study of Lord Burghley’s Almshouses (St Martin’s Hospital) in Stamford strongly supports the view that genuine Protestant charity for the deserving poor drove its construction, though never in isolation from social order and Cecil family prestige. Founded in 1597 amid four devastating harvest failures (1594–97) and trebled wheat prices, dying chief minister William Cecil rebuilt over a vanished medieval hospital lost after Henry VIII’s 1530s Dissolution of the Monasteries. Rooted in Christian symbolism—twelve aged local bedsmen over sixty plus one Warden echoing the Last Supper—Burghley’s durable Barnack limestone range offered remarkable human dignity. Six tall stone chimneys gave every man a private hearth, bright stone-mullioned windows and Collyweston slates brought Great Rebuilding comfort, and permanent estate endowments supplied courtyard gardens, blue woollen gowns, firewood, and guaranteed 2s 4d weekly pensions.</p><p>Equally, however, the hospital reveals acute elite anxiety over social disorder and moral obedience during the hungry 1590s. Rising on a gabled end wing, a salaried Warden guarded the street entrance, policed curfews, banned drunkenness, and enforced compulsory Anglican prayers. Above all, Burghley’s 1597 charter screened out wandering \"sturdy beggars\" and younger unemployed migrants, accepting only settled, respectable Stamford elders. Created in the exact year Parliament debated poor relief bills after Oxfordshire unrest (1596), Stamford served Burghley—who steered Crown welfare legislation—as a working model separating deserving impotent poor from idle vagrants ahead of the 1601 Elizabethan Poor Law.</p><p>Finally, physical location and stone detail advertised Cecil dynasty prestige. Standing visibly beside Stamford Bridge over the River Welland along the busy Great North Road—and crafted from the same Northamptonshire limestone as grand Burghley House a mile away, complete with silver Cecil crests on bedsmen’s blue sleeves—the almshouses reminded travellers of the Lord High Treasurer’s lifelong civic paternalism.</p><p>In conclusion, sincere Protestant compassion for Stamford’s elderly workers clearly inspired the generous private comforts and permanent endowments inside, yet it fused inseparably with Tudor determination to preserve religious conformity, social order, and Cecil family honour on the eve of the 1601 Poor Law.</p>",
-          "model_tiers": {
-            "tier_4m": "Lord Burghley’s Almshouses in Stamford do show genuine religious concern for the deserving poor. William Cecil built the limestone almshouses beside Stamford Bridge in 1597 when four bad harvests made wheat very expensive and old people struggled to survive. He paid for twelve poor elderly local men over sixty plus a Warden, which matched the thirteen people at Jesus’s Last Supper. Each man got his own room with six tall chimneys for warmth, a blue coat, and two shillings and fourpence a week, and had to attend church prayers. However, Burghley also banned wandering beggars to keep order, and placed the building near Burghley House on the Great North Road to show off his family pride.",
-            "tier_10m": "<p>A study of Lord Burghley’s Almshouses in Stamford provides strong evidence of sincere Protestant concern for the deserving poor. Rebuilt in solid Lincolnshire limestone in 1597 during four catastrophic harvests (1594–97) when bread prices trebled, William Cecil’s hospital replaced a decayed medieval monastic foundation lost during the 1530s Dissolution. Honouring Christian duty through twelve local bedsmen over sixty plus one Warden—symbolising the Last Supper—Burghley funded private rooms warmed by six tall stone chimneys, stone-mullioned windows, courtyard gardens, blue woollen livery gowns, and permanent land endowments paying 2s 4d weekly pensions. Treating elderly retired labourers with real dignity far exceeded basic parish doles.</p><p>However, strict moral discipline and noble status also shaped the foundation powerfully. A salaried Warden lived in the gabled wing to police curfews, expel swearing or drunkenness, and enforce mandatory Church of England prayers at St Martin’s, while strict statutes barred wandering vagabonds—mirroring the 1597–1601 Poor Laws separating settled deserving elders from idle rogues amid 1590s food riots. Moreover, placing fine Barnack stone matching nearby Burghley House directly beside Stamford Bridge on the Great North Road advertised Cecil family wealth and generosity to every northern traveller. Overall, genuine Protestant charity worked hand in hand with maintaining social order and aristocratic prestige.</p>",
-            "tier_16m": "<p>A study of Lord Burghley’s Almshouses (St Martin’s Hospital) in Stamford strongly supports the view that genuine Protestant charity for the deserving poor drove its construction, though never in isolation from social order and Cecil family prestige. Founded in 1597 amid four devastating harvest failures (1594–97) and trebled wheat prices, dying chief minister William Cecil rebuilt over a vanished medieval hospital lost after Henry VIII’s 1530s Dissolution of the Monasteries. Rooted in Christian symbolism—twelve aged local bedsmen over sixty plus one Warden echoing the Last Supper—Burghley’s durable Barnack limestone range offered remarkable human dignity. Six tall stone chimneys gave every man a private hearth, bright stone-mullioned windows and Collyweston slates brought Great Rebuilding comfort, and permanent estate endowments supplied courtyard gardens, blue woollen gowns, firewood, and guaranteed 2s 4d weekly pensions.</p><p>Equally, however, the hospital reveals acute elite anxiety over social disorder and moral obedience during the hungry 1590s. Rising on a gabled end wing, a salaried Warden guarded the street entrance, policed curfews, banned drunkenness, and enforced compulsory Anglican prayers. Above all, Burghley’s 1597 charter screened out wandering \"sturdy beggars\" and younger unemployed migrants, accepting only settled, respectable Stamford elders. Created in the exact year Parliament debated poor relief bills after Oxfordshire unrest (1596), Stamford served Burghley—who steered Crown welfare legislation—as a working model separating deserving impotent poor from idle vagrants ahead of the 1601 Elizabethan Poor Law.</p><p>Finally, physical location and stone detail advertised Cecil dynasty prestige. Standing visibly beside Stamford Bridge over the River Welland along the busy Great North Road—and crafted from the same Northamptonshire limestone as grand Burghley House a mile away, complete with silver Cecil crests on bedsmen’s blue sleeves—the almshouses reminded travellers of the Lord High Treasurer’s lifelong civic paternalism.</p><p>In conclusion, sincere Protestant compassion for Stamford’s elderly workers clearly inspired the generous private comforts and permanent endowments inside, yet it fused inseparably with Tudor determination to preserve religious conformity, social order, and Cecil family honour on the eve of the 1601 Poor Law.</p>"
-          },
-          "mark_scheme": "Level 1 (1–4m): Basic general comments about the site. Level 2 (5–8m): Simple factual explanation linked to stated factor or alternatives. Level 3 (9–12m): Developed evaluation of stated factor plus one other factor using concrete physical details. Level 4 (13–16m): Complex, sustained comparative evaluation weighing how location, structure, people, and wider Elizabethan context interacted.",
-          "scaffolding": {
-            "acronym": "Site Features + Named Factor + 2 Rival Factors + Verdict (0 SPaG) • 24 mins",
-            "button_label": "Starters & Connectives",
-            "steps": [
-              {
-                "letter": "S1",
-                "name": "Named Factor + Site Evidence",
-                "prompt": "Test the named factor directly against specific physical features of the site (design, location, function, or people)."
-              },
-              {
-                "letter": "S2",
-                "name": "Rival Factor 1 + Site Evidence",
-                "prompt": "Analyse a second key factor revealed by the site’s physical layout, events, or patronage."
-              },
-              {
-                "letter": "S3",
-                "name": "Rival Factor 2 + Wider Context",
-                "prompt": "Examine a third factor linking physical evidence directly to wider politics, religion, or culture."
-              },
-              {
-                "letter": "V",
-                "name": "Substantiated Verdict (0 SPaG)",
-                "prompt": "Reach a balanced judgement growing directly out of your site-integrated points (target 290–370 words)."
-              }
-            ],
-            "sentence_starters": [
-              "Physical features at the site strongly support the statement because...",
-              "However, other aspects of the site’s design and history reveal that... was equally important because...",
-              "Overall, while the named factor shaped..., the site as a whole demonstrates that..."
-            ],
-            "connectives_label": "Site-Analysis Connectives",
-            "connectives_bank": [
-              "Reflected physically by",
-              "Beyond this single purpose",
-              "Combined with wider context",
-              "Overall"
-            ],
-            "vocab_bank": [
-              "Historic environment",
-              "Spanish Armada (2027)",
-              "Kenilworth Castle (2028)",
-              "Leicester’s Building",
-              "William Spicer",
-              "Burghley’s Almshouses (2029)",
-              "Bedesmen",
-              "Paper 2B Question 4"
-            ]
-          }
-        }
-      ],
+        ]
+      },
       "teacher_notes": {
         "primer": "Master AQA Paper 2B Question 4 (16 marks) by analysing location, function, structure, people connected with the site, and how the 2027 Spanish Armada, 2028 Kenilworth Castle, and 2029 Burghley’s Almshouses reflect wider Elizabethan society. Spec Anchor (KT 4.1): 4.1 The historic environment of Elizabethan England: location, function, structure, design, people connected with the site, how the site reflects the culture, values and fashions of the time, and how the site connects to wider Elizabethan England (2027 The Spanish Armada; 2028 Kenilworth Castle; 2029 Burghley’s Almshouses).",
         "objectives": [

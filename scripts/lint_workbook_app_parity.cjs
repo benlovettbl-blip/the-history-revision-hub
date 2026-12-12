@@ -217,7 +217,10 @@ for (const unitId of gcseUnits) {
     }
     const hasExam = !!(
       l.exam_practice &&
-      (l.exam_practice.questions || l.exam_practice.question || l.exam_practice.part_a)
+      ((Array.isArray(l.exam_practice) && l.exam_practice.length > 0) ||
+        l.exam_practice.questions ||
+        l.exam_practice.question ||
+        l.exam_practice.part_a)
     );
     if (!hasExam) {
       console.log(`  ❌ [${unitId}] Lesson ${idx + 1} (${l.id || 'no-id'}): Missing exam_practice companion!`);

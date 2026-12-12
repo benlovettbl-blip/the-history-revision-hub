@@ -21,7 +21,10 @@ units.forEach(u => {
       else if (Array.isArray(l.writing_tasks) && l.writing_tasks.length > 0) { tasks = l.writing_tasks; sourceField = 'writing_tasks'; }
       else { tasks = [l.extended_writing || {}]; sourceField = 'extended_writing'; }
     } else {
-      if (l.exam_practice?.questions && Array.isArray(l.exam_practice.questions) && l.exam_practice.questions.length > 0) {
+      if (Array.isArray(l.exam_practice) && l.exam_practice.length > 0) {
+        tasks = l.exam_practice;
+        sourceField = 'exam_practice';
+      } else if (l.exam_practice?.questions && Array.isArray(l.exam_practice.questions) && l.exam_practice.questions.length > 0) {
         tasks = l.exam_practice.questions;
         sourceField = 'exam_practice.questions';
       } else if (Array.isArray(l.tasks) && l.tasks.length > 0) {

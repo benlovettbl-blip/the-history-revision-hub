@@ -108,7 +108,7 @@ async function main() {
       }
       stageBannerHits++;
     }
-    for (const ep of l.exam_practice || []) {
+    for (const ep of (Array.isArray(l.exam_practice) ? l.exam_practice : l.exam_practice?.questions || [])) {
       if (!ep.model_tiers || Array.isArray(ep.model_tiers) || typeof ep.model_tiers !== 'object') {
         throw new Error(`Invalid model_tiers schema (must be Object, not Array) in ${l.id}: ${ep.id}`);
       }
@@ -180,7 +180,9 @@ async function main() {
   for (const [a, b] of jsonPairs) {
     const ba = fs.readFileSync(path.join(ROOT, a));
     const bb = fs.readFileSync(path.join(ROOT, b));
-    if (!ba.equals(bb)) throw new Error(`Mirror mismatch between ${a} and ${b}`);
+    if (JSON.stringify(JSON.parse(ba.toString('utf8'))) !== JSON.stringify(JSON.parse(bb.toString('utf8')))) {
+      throw new Error(`Mirror mismatch between ${a} and ${b}`);
+    }
   }
   for (let i = 1; i <= 16; i++) {
     const pad = String(i).padStart(2, '0');

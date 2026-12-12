@@ -6297,7 +6297,7 @@ window.UNIT_DATA = {
                 {
                   "label": "Grief",
                   "sub1": "Angry voters",
-                  "sub2": "10m+ war dead"
+                  "sub2": "Millions of war dead"
                 },
                 {
                   "label": "Chaos",

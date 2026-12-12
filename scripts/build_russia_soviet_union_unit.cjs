@@ -393,7 +393,7 @@ function buildLesson(raw) {
     const clean = stripTags(s || '').replace(/\band\b/gi, '&').replace(/\s+/g, ' ').trim();
     if (clean.length <= max) return stripTrailingStop(clean) || clean;
     const cut = stripTrailingStop(clean.slice(0, max).replace(/\s+\S*$/, '').trim());
-    return cut.length >= 4 ? cut : clean.slice(0, max - 1).trim() + '…';
+    return cut.length >= 4 ? cut : clean.slice(0, max);
   };
 
   const splitTwoLines = (s, max = 14) => {
@@ -409,7 +409,7 @@ function buildLesson(raw) {
       i++;
     }
     if (!l1 && words[0]) {
-      l1 = words[0].slice(0, max - 1) + '…';
+      l1 = words[0];
       i = 1;
     }
     const rest = words.slice(i).join(' ');
@@ -424,9 +424,9 @@ function buildLesson(raw) {
         type: 'flow',
         kicker: shortCell(`${st.date} • ${cw.eyebrow || st.title}`, 40).toUpperCase(),
         steps: cw.steps.slice(0, 3).map((step, i) => {
-          const [sub1, sub2] = splitTwoLines(step.heading || '', 14);
+          const [sub1, sub2] = splitTwoLines(step.heading || '', 15);
           return {
-            label: shortCell(step.kicker || `Step ${i + 1}`, 13),
+            label: shortCell(String(step.kicker || `Step ${i + 1}`).replace(/^\d+\s*[•·]\s*/, ''), 16),
             sub1,
             sub2,
             fill: i === 2 ? '#eff6ff' : '#ffffff',
@@ -665,18 +665,6 @@ function buildLesson(raw) {
     bridges: raw.bridges,
     sources,
     quiz,
-    tasks: [
-      {
-        id: `${cid}_task_1`,
-        title: 'Verso 5-Stage Chronological Spine',
-        instruction: 'Complete the 5-stage causal table using paragraphs from Blocks 1–5.',
-      },
-      {
-        id: `${cid}_task_2`,
-        title: 'Recto Topic-Led Deep Thinking Task',
-        instruction: `Answer all 5 Cornell Stage Questions and complete the Paper 3 written practice on ${raw.title}.`,
-      },
-    ],
     exam_practice,
     teacher_notes,
     visual_story_sheet,

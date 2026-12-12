@@ -1150,7 +1150,7 @@ function assignQuestionNumbers(lesson, targetUnitId) {
   }
 
   // 5. Standard Tasks
-  if (lesson.tasks) {
+  if (lesson.tasks && !hasLessonExamPractice(lesson)) {
     lesson.tasks.forEach((task) => {
       if (typeof task === 'object' && task !== null) {
         if (
@@ -1173,7 +1173,7 @@ function assignQuestionNumbers(lesson, targetUnitId) {
   }
 
   // 7. Exam Practice Tasks
-  if (lesson.tasks) {
+  if (lesson.tasks && !hasLessonExamPractice(lesson)) {
     lesson.tasks.forEach((task) => {
       if (typeof task === 'object' && task !== null) {
         if (task.type === 'gcse_exam_practice' || task.type === 'exam_practice') {

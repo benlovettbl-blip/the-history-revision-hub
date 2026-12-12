@@ -18208,7 +18208,7 @@ export default {
               "rightItems": [
                 {
                   "title": "US Entry (1917)",
-                  "sub": "$7bn loans + 2m doughboys"
+                  "sub": "US loans + 2m doughboys"
                 },
                 {
                   "title": "1918 Combined Arms",

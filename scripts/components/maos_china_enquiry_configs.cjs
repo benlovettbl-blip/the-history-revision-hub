@@ -30,7 +30,7 @@ function buildConfigs() {
     const ktId = `KT${ktNum}`;
     const canonId = `lesson_${ktNum}_${localNum}`;
 
-    const epArr = Array.isArray(lesson.exam_practice) ? lesson.exam_practice : [];
+    const epArr = Array.isArray(lesson.exam_practice) ? lesson.exam_practice : lesson.exam_practice?.questions || [];
     const q1Obj = epArr.find((q) => parseInt(q.marks, 10) === 4) || epArr[0] || {};
     const q2Obj = epArr.find((q) => parseInt(q.marks, 10) === 12) || epArr[1] || {};
 

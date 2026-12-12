@@ -1318,143 +1318,148 @@ const UNIT_DATA = {
           }
         ]
       },
-      "exam_practice": [
-        {
-          "id": "aqa_pp_l1_exam_q1",
-          "tariff": "8 marks · 10 mins (AQA Paper 2A Q1)",
-          "type": "aqa_utility_8",
-          "question_type": "AQA Paper 2A Q1 Source Utility (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/B)",
-          "inWorkbook": true,
-          "workbook_badge": "Workbook Task A · Q1 Source Utility (8m)",
-          "provenance_pill": "Source A · Great Seal of King John (c.1200)",
-          "question": "How useful is Source A to a historian studying King John’s authority and relationship with his barons?",
-          "source_stimuli": [
-            {
-              "label": "Source A",
-              "image": "/images/aqa_power_people/l01_s1_john_great_seal.jpg",
-              "caption": "King John’s Great Seal showing the monarch enthroned with sword and orb (Public Domain)."
-            }
-          ],
-          "prompt": "Evaluate BOTH what Source A reveals visually about royal authority AND how its official purpose limits it when set beside Bouvines (1214) and Runnymede (1215).",
-          "examiner_tip": "Level 4 (7–8/8) needs BOTH detailed visual content AND explicit provenance (why a royal seal hides opposition) backed by historical context like Normandy (1204) or Bouvines (1214).",
-          "scaffolding": [
-            "Paragraph 1 — Content Utility: Note John enthroned with sword and orb + mounted warrior reverse, projecting unchecked royal justice and war leadership.",
-            "Paragraph 2 — Provenance & Knowledge: Explain that a royal Chancery seal was royal propaganda; it hides baronial anger over 11 scutages, losing Normandy (1204), Bouvines (1214), and losing London (May 1215)."
-          ],
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Simple Description",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Basic Surface Detail)",
-              "text": "<p>Source A is useful because it shows King John sitting on a throne holding a sword and orb. This shows he wanted people to see him as a strong king who ruled over all of England.</p>",
-              "verdict": "Level 1 (2/8) — Simple surface description without provenance evaluation or specific contextual knowledge."
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2A (8145/2A/B) Exam Practice",
+        "tariff": "8 marks · 10 mins (AQA Paper 2A Q1) + 8 marks · 10 mins (AQA Paper 2A Q2) + 8 marks · 10 mins (AQA Paper 2A Q3)",
+        "paper_code": "8145/2A/B",
+        "questions": [
+          {
+            "id": "aqa_pp_l1_exam_q1",
+            "tariff": "8 marks · 10 mins (AQA Paper 2A Q1)",
+            "type": "aqa_utility_8",
+            "question_type": "AQA Paper 2A Q1 Source Utility (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/B)",
+            "inWorkbook": true,
+            "workbook_badge": "Workbook Task A · Q1 Source Utility (8m)",
+            "provenance_pill": "Source A · Great Seal of King John (c.1200)",
+            "question": "How useful is Source A to a historian studying King John’s authority and relationship with his barons?",
+            "source_stimuli": [
+              {
+                "label": "Source A",
+                "image": "/images/aqa_power_people/l01_s1_john_great_seal.jpg",
+                "caption": "King John’s Great Seal showing the monarch enthroned with sword and orb (Public Domain)."
+              }
+            ],
+            "prompt": "Evaluate BOTH what Source A reveals visually about royal authority AND how its official purpose limits it when set beside Bouvines (1214) and Runnymede (1215).",
+            "examiner_tip": "Level 4 (7–8/8) needs BOTH detailed visual content AND explicit provenance (why a royal seal hides opposition) backed by historical context like Normandy (1204) or Bouvines (1214).",
+            "scaffolding": [
+              "Paragraph 1 — Content Utility: Note John enthroned with sword and orb + mounted warrior reverse, projecting unchecked royal justice and war leadership.",
+              "Paragraph 2 — Provenance & Knowledge: Explain that a royal Chancery seal was royal propaganda; it hides baronial anger over 11 scutages, losing Normandy (1204), Bouvines (1214), and losing London (May 1215)."
+            ],
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Description",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Basic Surface Detail)",
+                "text": "<p>Source A is useful because it shows King John sitting on a throne holding a sword and orb. This shows he wanted people to see him as a strong king who ruled over all of England.</p>",
+                "verdict": "Level 1 (2/8) — Simple surface description without provenance evaluation or specific contextual knowledge."
+              },
+              "tier_5m": {
+                "title": "5/8 Clear Content & Knowledge",
+                "score": "5 / 8 Marks",
+                "level": "Level 2–3 (Content + Context)",
+                "text": "<p>Source A is useful because it displays the symbols of medieval kingship. Showing John with a sword of justice and royal orb proves he claimed supreme authority over law and war, authenticating charters with royal beeswax. However, contextual knowledge shows John struggled to match this image after losing Normandy in 1204, levying eleven steep scutage taxes, and losing defeat at Bouvines in July 1214. Even as his Chancery stamped documents, northern barons rejected his rule and seized London in May 1215.</p>",
+                "verdict": "Level 3 (5/8) — Strong content analysis and accurate factual context, though provenance needs sharper evaluation."
+              },
+              "tier_8m": {
+                "title": "8/8 Sustained Utility Analysis",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (Content + Provenance + Context)",
+                "text": "<p>Source A is useful because it reveals the high ideal of kingship that John tried to enforce. Presenting the monarch enthroned with drawn sword and royal orb on the obverse, and as an armed knight on the reverse, shows that every English charter depended on personal royal authority. This helps explain why John outraged nobles when he ignored customary limits through arbitrary inheritance fines and eleven scutages.</p><p>However, the provenance limits Source A as evidence of John’s real standing. Because the Great Seal was royal Chancery propaganda designed to command obedience, it conceals how Normandy’s loss (1204), the papal Interdict (1208), and defeat at Bouvines (1214) destroyed baronial trust—leaving the same seal to ratify Magna Carta’s limits at Runnymede in June 1215.</p>",
+                "verdict": "Level 4 (8/8) — Balanced assessment weighing content, official royal provenance, and historical turning points (1204–15)."
+              }
             },
-            "tier_5m": {
-              "title": "5/8 Clear Content & Knowledge",
-              "score": "5 / 8 Marks",
-              "level": "Level 2–3 (Content + Context)",
-              "text": "<p>Source A is useful because it displays the symbols of medieval kingship. Showing John with a sword of justice and royal orb proves he claimed supreme authority over law and war, authenticating charters with royal beeswax. However, contextual knowledge shows John struggled to match this image after losing Normandy in 1204, levying eleven steep scutage taxes, and losing defeat at Bouvines in July 1214. Even as his Chancery stamped documents, northern barons rejected his rule and seized London in May 1215.</p>",
-              "verdict": "Level 3 (5/8) — Strong content analysis and accurate factual context, though provenance needs sharper evaluation."
-            },
-            "tier_8m": {
-              "title": "8/8 Sustained Utility Analysis",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (Content + Provenance + Context)",
-              "text": "<p>Source A is useful because it reveals the high ideal of kingship that John tried to enforce. Presenting the monarch enthroned with drawn sword and royal orb on the obverse, and as an armed knight on the reverse, shows that every English charter depended on personal royal authority. This helps explain why John outraged nobles when he ignored customary limits through arbitrary inheritance fines and eleven scutages.</p><p>However, the provenance limits Source A as evidence of John’s real standing. Because the Great Seal was royal Chancery propaganda designed to command obedience, it conceals how Normandy’s loss (1204), the papal Interdict (1208), and defeat at Bouvines (1214) destroyed baronial trust—leaving the same seal to ratify Magna Carta’s limits at Runnymede in June 1215.</p>",
-              "verdict": "Level 4 (8/8) — Balanced assessment weighing content, official royal provenance, and historical turning points (1204–15)."
-            }
+            "model": "<p>Source A is useful because it reveals the high ideal of kingship that John tried to enforce. Presenting the monarch enthroned with drawn sword and royal orb on the obverse, and as an armed knight on the reverse, shows that every English charter depended on personal royal authority. This helps explain why John outraged nobles when he ignored customary limits through arbitrary inheritance fines and eleven scutages.</p><p>However, the provenance limits Source A as evidence of John’s real standing. Because the Great Seal was royal Chancery propaganda designed to command obedience, it conceals how Normandy’s loss (1204), the papal Interdict (1208), and defeat at Bouvines (1214) destroyed baronial trust—leaving the same seal to ratify Magna Carta’s limits at Runnymede in June 1215.</p>"
           },
-          "model": "<p>Source A is useful because it reveals the high ideal of kingship that John tried to enforce. Presenting the monarch enthroned with drawn sword and royal orb on the obverse, and as an armed knight on the reverse, shows that every English charter depended on personal royal authority. This helps explain why John outraged nobles when he ignored customary limits through arbitrary inheritance fines and eleven scutages.</p><p>However, the provenance limits Source A as evidence of John’s real standing. Because the Great Seal was royal Chancery propaganda designed to command obedience, it conceals how Normandy’s loss (1204), the papal Interdict (1208), and defeat at Bouvines (1214) destroyed baronial trust—leaving the same seal to ratify Magna Carta’s limits at Runnymede in June 1215.</p>"
-        },
-        {
-          "id": "aqa_pp_l1_exam_q2",
-          "tariff": "8 marks · 10 mins (AQA Paper 2A Q2)",
-          "type": "aqa_significance_8",
-          "question_type": "AQA Paper 2A Q2 Significance (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/B)",
-          "inWorkbook": false,
-          "question": "Explain the significance of the barons’ dissatisfaction with King John (1214–1215) in the challenge to royal authority.",
-          "prompt": "Explain BOTH the immediate significance (July 1214–June 1215) AND the wider constitutional significance of John’s defeat.",
-          "examiner_tip": "Avoid storytelling the battle itself. Focus 75% (AO2) on short-term tax refusal and long-term weakening of unchecked royal power.",
-          "scaffolding": [
-            "Short-Term (1214–15): Bouvines ended John’s hopes of reconquering Normandy, left his treasury broke, and led northern barons to refuse another scutage.",
-            "Longer Constitutional Consequence: Weakened militarily, John could not resist the Army of God capturing London and was forced to negotiate written constraints at Runnymede."
-          ],
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Narrative Recall",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Basic Description)",
-              "text": "<p>The Battle of Bouvines happened in July 1214 in northern France. King Philip II crushed King John’s coalition allies in battle, so John failed to win back lost Normandy and had to sail home to England empty-handed without victory or treasure.</p>",
-              "verdict": "Level 1 (2/8) — Simple narrative summary without explaining short- or long-term significance."
+          {
+            "id": "aqa_pp_l1_exam_q2",
+            "tariff": "8 marks · 10 mins (AQA Paper 2A Q2)",
+            "type": "aqa_significance_8",
+            "question_type": "AQA Paper 2A Q2 Significance (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/B)",
+            "inWorkbook": false,
+            "question": "Explain the significance of the barons’ dissatisfaction with King John (1214–1215) in the challenge to royal authority.",
+            "prompt": "Explain BOTH the immediate significance (July 1214–June 1215) AND the wider constitutional significance of John’s defeat.",
+            "examiner_tip": "Avoid storytelling the battle itself. Focus 75% (AO2) on short-term tax refusal and long-term weakening of unchecked royal power.",
+            "scaffolding": [
+              "Short-Term (1214–15): Bouvines ended John’s hopes of reconquering Normandy, left his treasury broke, and led northern barons to refuse another scutage.",
+              "Longer Constitutional Consequence: Weakened militarily, John could not resist the Army of God capturing London and was forced to negotiate written constraints at Runnymede."
+            ],
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Narrative Recall",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Basic Description)",
+                "text": "<p>The Battle of Bouvines happened in July 1214 in northern France. King Philip II crushed King John’s coalition allies in battle, so John failed to win back lost Normandy and had to sail home to England empty-handed without victory or treasure.</p>",
+                "verdict": "Level 1 (2/8) — Simple narrative summary without explaining short- or long-term significance."
+              },
+              "tier_5m": {
+                "title": "5/8 Clear Short-Term Impact",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Developed Significance)",
+                "text": "<p>The barons’ dissatisfaction reached breaking point immediately after Philip II crushed John’s alliance at the Battle of Bouvines in July 1214, permanently ending hopes of regaining Normandy and Anjou. This destroyed the purpose behind eleven years of heavy scutage taxes and shattered John’s military prestige among Anglo-Norman barons. When John returned to England and demanded yet another three-mark scutage, northern nobles refused to pay and organised armed resistance with Archbishop Stephen Langton. Without defeat at Bouvines, John could probably have used mercenary troops to crush domestic opposition before it spread to London.</p>",
+                "verdict": "Level 3 (5/8) — Clear explanation of immediate political impact; adding longer constitutional shift secures Level 4."
+              },
+              "tier_8m": {
+                "title": "8/8 Dual-Timeframe Significance",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (Short & Long-Term Significance)",
+                "text": "<p>In the short term, defeat at Bouvines in July 1214 made baronial dissatisfaction decisive because it bankrupted King John’s strategy for reconquering Normandy. Barons had tolerated eleven scutage demands, steep feudal reliefs, and arbitrary forest fines while victory seemed possible. Once Philip II triumphed, northern barons refused to fund further foreign failures, converting simmering resentment into the organised Army of God.</p><p>In the longer term, the 1215 crisis tilted England’s constitutional balance away from personal monarchy toward negotiated consent. Stripped of continental wealth and military prestige, John lost London in May 1215 and had to seal Magna Carta at Runnymede in June. Across later centuries, that collapse established the lasting principle that war failure could force English rulers to concede written legal limits on taxation.</p>",
+                "verdict": "Level 4 (8/8) — Crisp short-term catalyst analysis paired with long-term constitutional shift (AO1 2m / AO2 6m)."
+              }
             },
-            "tier_5m": {
-              "title": "5/8 Clear Short-Term Impact",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Developed Significance)",
-              "text": "<p>The barons’ dissatisfaction reached breaking point immediately after Philip II crushed John’s alliance at the Battle of Bouvines in July 1214, permanently ending hopes of regaining Normandy and Anjou. This destroyed the purpose behind eleven years of heavy scutage taxes and shattered John’s military prestige among Anglo-Norman barons. When John returned to England and demanded yet another three-mark scutage, northern nobles refused to pay and organised armed resistance with Archbishop Stephen Langton. Without defeat at Bouvines, John could probably have used mercenary troops to crush domestic opposition before it spread to London.</p>",
-              "verdict": "Level 3 (5/8) — Clear explanation of immediate political impact; adding longer constitutional shift secures Level 4."
-            },
-            "tier_8m": {
-              "title": "8/8 Dual-Timeframe Significance",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (Short & Long-Term Significance)",
-              "text": "<p>In the short term, defeat at Bouvines in July 1214 made baronial dissatisfaction decisive because it bankrupted King John’s strategy for reconquering Normandy. Barons had tolerated eleven scutage demands, steep feudal reliefs, and arbitrary forest fines while victory seemed possible. Once Philip II triumphed, northern barons refused to fund further foreign failures, converting simmering resentment into the organised Army of God.</p><p>In the longer term, the 1215 crisis tilted England’s constitutional balance away from personal monarchy toward negotiated consent. Stripped of continental wealth and military prestige, John lost London in May 1215 and had to seal Magna Carta at Runnymede in June. Across later centuries, that collapse established the lasting principle that war failure could force English rulers to concede written legal limits on taxation.</p>",
-              "verdict": "Level 4 (8/8) — Crisp short-term catalyst analysis paired with long-term constitutional shift (AO1 2m / AO2 6m)."
-            }
+            "model": "<p>In the short term, defeat at Bouvines in July 1214 made baronial dissatisfaction decisive because it bankrupted King John’s strategy for reconquering Normandy. Barons had tolerated eleven scutage demands, steep feudal reliefs, and arbitrary forest fines while victory seemed possible. Once Philip II triumphed, northern barons refused to fund further foreign failures, converting simmering resentment into the organised Army of God.</p><p>In the longer term, the 1215 crisis tilted England’s constitutional balance away from personal monarchy toward negotiated consent. Stripped of continental wealth and military prestige, John lost London in May 1215 and had to seal Magna Carta at Runnymede in June. Across later centuries, that collapse established the lasting principle that war failure could force English rulers to concede written legal limits on taxation.</p>"
           },
-          "model": "<p>In the short term, defeat at Bouvines in July 1214 made baronial dissatisfaction decisive because it bankrupted King John’s strategy for reconquering Normandy. Barons had tolerated eleven scutage demands, steep feudal reliefs, and arbitrary forest fines while victory seemed possible. Once Philip II triumphed, northern barons refused to fund further foreign failures, converting simmering resentment into the organised Army of God.</p><p>In the longer term, the 1215 crisis tilted England’s constitutional balance away from personal monarchy toward negotiated consent. Stripped of continental wealth and military prestige, John lost London in May 1215 and had to seal Magna Carta at Runnymede in June. Across later centuries, that collapse established the lasting principle that war failure could force English rulers to concede written legal limits on taxation.</p>"
-        },
-        {
-          "id": "aqa_pp_l1_exam_q3",
-          "tariff": "8 marks · 10 mins (AQA Paper 2A Q3)",
-          "type": "aqa_compare_8",
-          "question_type": "AQA Paper 2A Q3 Compare Events (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/B)",
-          "inWorkbook": false,
-          "question": "Explain two ways in which the challenges to Henry II (c1170) and King John (1215) were similar.",
-          "prompt": "Write two focused paragraphs identifying an explicit similarity in each (e.g. Church opposition AND resistance to unchecked royal authority) supported by named evidence.",
-          "examiner_tip": "Do not write one paragraph on Henry II and one on John; compare BOTH monarchs directly inside every paragraph.",
-          "scaffolding": [
-            "Similarity 1 — Church Conflict: Compare Henry II’s clash with Becket (1170) over courts with John’s Interdict clash with Innocent III & Langton (1208–15).",
-            "Similarity 2 — Limits Forced on Crown: Compare Henry II’s public penance at Canterbury with John kneeling before Pandulf (1213) and sealing Magna Carta at Runnymede (1215)."
-          ],
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Separate Identification",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Simple Similarity)",
-              "text": "<p>Henry II and King John were similar because both medieval English monarchs argued bitterly with leaders of the Catholic Church. King Henry II clashed with Archbishop Thomas Becket around 1170 and King John later clashed with Pope Innocent III over Archbishop Stephen Langton.</p>",
-              "verdict": "Level 1 (2/8) — Identifies one similarity simply without developing two explicit points with context."
+          {
+            "id": "aqa_pp_l1_exam_q3",
+            "tariff": "8 marks · 10 mins (AQA Paper 2A Q3)",
+            "type": "aqa_compare_8",
+            "question_type": "AQA Paper 2A Q3 Compare Events (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/B)",
+            "inWorkbook": false,
+            "question": "Explain two ways in which the challenges to Henry II (c1170) and King John (1215) were similar.",
+            "prompt": "Write two focused paragraphs identifying an explicit similarity in each (e.g. Church opposition AND resistance to unchecked royal authority) supported by named evidence.",
+            "examiner_tip": "Do not write one paragraph on Henry II and one on John; compare BOTH monarchs directly inside every paragraph.",
+            "scaffolding": [
+              "Similarity 1 — Church Conflict: Compare Henry II’s clash with Becket (1170) over courts with John’s Interdict clash with Innocent III & Langton (1208–15).",
+              "Similarity 2 — Limits Forced on Crown: Compare Henry II’s public penance at Canterbury with John kneeling before Pandulf (1213) and sealing Magna Carta at Runnymede (1215)."
+            ],
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Separate Identification",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Similarity)",
+                "text": "<p>Henry II and King John were similar because both medieval English monarchs argued bitterly with leaders of the Catholic Church. King Henry II clashed with Archbishop Thomas Becket around 1170 and King John later clashed with Pope Innocent III over Archbishop Stephen Langton.</p>",
+                "verdict": "Level 1 (2/8) — Identifies one similarity simply without developing two explicit points with context."
+              },
+              "tier_5m": {
+                "title": "5/8 Explained Similarity + Context",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Two Developed Comparisons)",
+                "text": "<p>First, both kings faced intense opposition from senior Church leaders when they claimed unchecked authority. Around 1170, Henry II tried to bring priests under royal courts against Archbishop Thomas Becket, whereas John rejected Pope Innocent III’s choice of Stephen Langton, sparking a six-year Interdict from 1208.</p><p>Second, both monarchs suffered dramatic humiliation that exposed limits on kingship. After knights murdered Becket in Canterbury Cathedral, Henry walked barefoot to accept public penance in 1174, just as John surrendered his crown to papal legate Pandulf in 1213 and later sealed baronial terms at Runnymede in June 1215.</p>",
+                "verdict": "Level 3 (5/8) — Two direct comparisons with accurate evidence; sharper causal explanation elevates to Level 4."
+              },
+              "tier_8m": {
+                "title": "8/8 Analytical Second-Order Comparison",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (Dual Substained Similarity)",
+                "text": "<p>First, both challenges grew directly out of royal attempts to override traditional Church autonomy. Around c1170, Henry II provoked Archbishop Thomas Becket by asserting crown jurisdiction over clergy courts, sparking Becket’s fatal murder. Similarly, John sparked Pope Innocent III’s 1208 Interdict by blocking Archbishop Stephen Langton and seizing monastery revenues, uniting spiritual authority with baronial resistance.</p><p>Second, neither king could uphold absolute personal rule when powerful institutions combined against him. Public revulsion forced Henry II into humiliating barefoot penance at Canterbury to retain political stability, just as invasion fears and baronial revolt forced John to become a papal vassal in 1213 and seal Magna Carta at Runnymede in 1215. In both crises, moral authority and elite defiance compelled the Crown to concede visible limits.</p>",
+                "verdict": "Level 4 (8/8) — Two sharply argued second-order similarities directly analysing both reigns."
+              }
             },
-            "tier_5m": {
-              "title": "5/8 Explained Similarity + Context",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Two Developed Comparisons)",
-              "text": "<p>First, both kings faced intense opposition from senior Church leaders when they claimed unchecked authority. Around 1170, Henry II tried to bring priests under royal courts against Archbishop Thomas Becket, whereas John rejected Pope Innocent III’s choice of Stephen Langton, sparking a six-year Interdict from 1208.</p><p>Second, both monarchs suffered dramatic humiliation that exposed limits on kingship. After knights murdered Becket in Canterbury Cathedral, Henry walked barefoot to accept public penance in 1174, just as John surrendered his crown to papal legate Pandulf in 1213 and later sealed baronial terms at Runnymede in June 1215.</p>",
-              "verdict": "Level 3 (5/8) — Two direct comparisons with accurate evidence; sharper causal explanation elevates to Level 4."
-            },
-            "tier_8m": {
-              "title": "8/8 Analytical Second-Order Comparison",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (Dual Substained Similarity)",
-              "text": "<p>First, both challenges grew directly out of royal attempts to override traditional Church autonomy. Around c1170, Henry II provoked Archbishop Thomas Becket by asserting crown jurisdiction over clergy courts, sparking Becket’s fatal murder. Similarly, John sparked Pope Innocent III’s 1208 Interdict by blocking Archbishop Stephen Langton and seizing monastery revenues, uniting spiritual authority with baronial resistance.</p><p>Second, neither king could uphold absolute personal rule when powerful institutions combined against him. Public revulsion forced Henry II into humiliating barefoot penance at Canterbury to retain political stability, just as invasion fears and baronial revolt forced John to become a papal vassal in 1213 and seal Magna Carta at Runnymede in 1215. In both crises, moral authority and elite defiance compelled the Crown to concede visible limits.</p>",
-              "verdict": "Level 4 (8/8) — Two sharply argued second-order similarities directly analysing both reigns."
-            }
-          },
-          "model": "<p>First, both challenges grew directly out of royal attempts to override traditional Church autonomy. Around c1170, Henry II provoked Archbishop Thomas Becket by asserting crown jurisdiction over clergy courts, sparking Becket’s fatal murder. Similarly, John sparked Pope Innocent III’s 1208 Interdict by blocking Archbishop Stephen Langton and seizing monastery revenues, uniting spiritual authority with baronial resistance.</p><p>Second, neither king could uphold absolute personal rule when powerful institutions combined against him. Public revulsion forced Henry II into humiliating barefoot penance at Canterbury to retain political stability, just as invasion fears and baronial revolt forced John to become a papal vassal in 1213 and seal Magna Carta at Runnymede in 1215. In both crises, moral authority and elite defiance compelled the Crown to concede visible limits.</p>"
-        }
-      ],
+            "model": "<p>First, both challenges grew directly out of royal attempts to override traditional Church autonomy. Around c1170, Henry II provoked Archbishop Thomas Becket by asserting crown jurisdiction over clergy courts, sparking Becket’s fatal murder. Similarly, John sparked Pope Innocent III’s 1208 Interdict by blocking Archbishop Stephen Langton and seizing monastery revenues, uniting spiritual authority with baronial resistance.</p><p>Second, neither king could uphold absolute personal rule when powerful institutions combined against him. Public revulsion forced Henry II into humiliating barefoot penance at Canterbury to retain political stability, just as invasion fears and baronial revolt forced John to become a papal vassal in 1213 and seal Magna Carta at Runnymede in 1215. In both crises, moral authority and elite defiance compelled the Crown to concede visible limits.</p>"
+          }
+        ]
+      },
       "teacher_notes": {
         "primer": "In KT 1.1, pupils connect medieval feudalism and Henry II’s Church crisis (c1170) to the short- and long-term causes of baronial dissatisfaction with King John—loss of Normandy (1204), eleven scutages, the 1208–13 Interdict, and defeat at Bouvines (1214)—culminating in London’s seizure and Runnymede (June 1215).",
         "curriculum_link": "Part 1: Challenging authority and feudalism — Constraints on kingship: the barons’ dissatisfaction with King John’s rule and its resolution (c1170–1215).",
@@ -1550,19 +1555,19 @@ const UNIT_DATA = {
               "kicker": "KT 1.1 • JOHN’S RULE & SCUTAGE",
               "steps": [
                 {
-                  "label": "John’s Rule &…",
+                  "label": "John & Scutage",
                   "sub1": "1199–1209",
-                  "sub2": "1204 loss of Norm…"
+                  "sub2": "1204 Normandy lost"
                 },
                 {
                   "label": "Key Trigger",
-                  "sub1": "King John & Anglo…",
-                  "sub2": "11 Scutages in 16…"
+                  "sub1": "King John & Barons",
+                  "sub2": "11 Scutages in 16y"
                 },
                 {
                   "label": "Shift / Impact",
                   "sub1": "Worse still",
-                  "sub2": "The barons’ dissa…"
+                  "sub2": "Barons’ anger grows"
                 }
               ]
             }
@@ -1606,12 +1611,12 @@ const UNIT_DATA = {
               "rightHeader": "✗ CROWN / STATE RESPONSE",
               "leftItems": [
                 {
-                  "title": "Robert Fitzwalter &…",
+                  "title": "Fitzwalter & Langton",
                   "sub": "17 May 1215 London"
                 },
                 {
                   "title": "Core Demand",
-                  "sub": "Written Articles demand…"
+                  "sub": "London seized 17 May 1215"
                 }
               ],
               "rightItems": [
@@ -2507,144 +2512,149 @@ const UNIT_DATA = {
           }
         ]
       },
-      "exam_practice": [
-        {
-          "id": "aqa_pp_l2_exam_q1",
-          "tariff": "8 marks · 10 mins (AQA Paper 2A Q2)",
-          "type": "aqa_significance_8",
-          "question_type": "AQA Paper 2A Q2 Significance (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/B)",
-          "inWorkbook": true,
-          "workbook_badge": "Workbook Task B · Q2 Significance (8m)",
-          "provenance_pill": "Focus · Magna Carta (1215–Present)",
-          "question": "Explain the significance of Magna Carta (1215) in the development of British rights and governance.",
-          "prompt": "Compare its immediate collapse in 1215–17 (short-term) with its survival through 1225 reissues and global rule-of-law legacy (long-term).",
-          "examiner_tip": "Do NOT simply list Magna Carta’s 1215 clauses! Explain short-term limits (First Barons’ War, serf exclusion) and long-term impact (1225 law, 1628 Petition of Right, 1776, 1948).",
-          "scaffolding": [
-            "Paragraph 1 — Short-Term Significance (1215–25): Collapsed after 9 weeks into First Barons’ War, ignored unfree serfs, yet Marshal’s 1216–25 reissues fixed rule-of-law clauses into English statute.",
-            "Paragraph 2 — Long-Term Significance (17th–20th Centuries): Clause 39 inspired Edward Coke (1628) against Charles I, American colonists on tax & trial, Chartists, and the 1948 Universal Declaration."
-          ],
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Clause Summary",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Simple Description)",
-              "text": "<p>Magna Carta was sealed by King John in June 1215 at Runnymede after armed barons took London. It contained sixty-three clauses including rules for fair trials and limiting arbitrary royal taxes. Today people worldwide still respect Magna Carta as a very famous early charter of human rights.</p>",
-              "verdict": "Level 1 (2/8) — Descriptive facts about 1215 without analysing short-term failure or long-term constitutional significance."
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2A (8145/2A/B) Exam Practice",
+        "tariff": "8 marks · 10 mins (AQA Paper 2A Q2) + 8 marks · 10 mins (AQA Paper 2A Q1) + 8 marks · 10 mins (AQA Paper 2A Q3)",
+        "paper_code": "8145/2A/B",
+        "questions": [
+          {
+            "id": "aqa_pp_l2_exam_q1",
+            "tariff": "8 marks · 10 mins (AQA Paper 2A Q2)",
+            "type": "aqa_significance_8",
+            "question_type": "AQA Paper 2A Q2 Significance (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/B)",
+            "inWorkbook": true,
+            "workbook_badge": "Workbook Task B · Q2 Significance (8m)",
+            "provenance_pill": "Focus · Magna Carta (1215–Present)",
+            "question": "Explain the significance of Magna Carta (1215) in the development of British rights and governance.",
+            "prompt": "Compare its immediate collapse in 1215–17 (short-term) with its survival through 1225 reissues and global rule-of-law legacy (long-term).",
+            "examiner_tip": "Do NOT simply list Magna Carta’s 1215 clauses! Explain short-term limits (First Barons’ War, serf exclusion) and long-term impact (1225 law, 1628 Petition of Right, 1776, 1948).",
+            "scaffolding": [
+              "Paragraph 1 — Short-Term Significance (1215–25): Collapsed after 9 weeks into First Barons’ War, ignored unfree serfs, yet Marshal’s 1216–25 reissues fixed rule-of-law clauses into English statute.",
+              "Paragraph 2 — Long-Term Significance (17th–20th Centuries): Clause 39 inspired Edward Coke (1628) against Charles I, American colonists on tax & trial, Chartists, and the 1948 Universal Declaration."
+            ],
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Clause Summary",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Description)",
+                "text": "<p>Magna Carta was sealed by King John in June 1215 at Runnymede after armed barons took London. It contained sixty-three clauses including rules for fair trials and limiting arbitrary royal taxes. Today people worldwide still respect Magna Carta as a very famous early charter of human rights.</p>",
+                "verdict": "Level 1 (2/8) — Descriptive facts about 1215 without analysing short-term failure or long-term constitutional significance."
+              },
+              "tier_5m": {
+                "title": "5/8 Short vs Long Impact",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Developed Significance)",
+                "text": "<p>In the short term, Magna Carta had limited practical effect because Pope Innocent III annulled it after nine weeks and Clause 61 helped spark the First Barons’ War. Most ordinary English villeins remained under serfdom without Clause 39’s protection. However, William Marshal reissued it under Henry III in 1216–17 and 1225 without Clause 61, preserving the principle that monarchs faced legal limits.</p><p>In the long term, Magna Carta grew far more significant across later struggles for freedom. Seventeenth-century parliamentarians like Sir Edward Coke cited Clause 39 against Charles I’s arbitrary taxation, and later democratic reformers built on its ideal that even rulers must obey the law.</p>",
+                "verdict": "Level 3 (5/8) — Clear dual-timeframe reasoning; tighter linkage of Clause 12/39 to 1628, 1776, and 1948 hits Level 4."
+              },
+              "tier_8m": {
+                "title": "8/8 Sustained Historical Significance",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (Analytical Short & Long-Term)",
+                "text": "<p>In the short term, Magna Carta’s practical impact appeared narrow and fragile. Sealed by John in June 1215 to pause baronial revolt, Clause 39 protected only free men while three-quarters of English people remained serfs, and Clause 61 led Pope Innocent III to annul it within nine weeks—igniting civil war. Yet William Marshal’s 1216–17 and Henry III’s 1225 reissues turned an aborted peace treaty into permanent English statute law.</p><p>Its true significance lies in its extraordinary long-term afterlife across seven centuries of protest. Seventeenth-century lawyer Edward Coke invoked Clauses 12 and 39 to curb Charles I’s forced loans in 1628; American colonists cited it in opposing taxes without representation in 1776; and the 1948 Universal Declaration of Human Rights drew directly on its core principle that rulers sit beneath the law.</p>",
+                "verdict": "Level 4 (8/8) — Sharp contrast between 1215 short-term failure/serf exclusion and multi-era constitutional evolution."
+              }
             },
-            "tier_5m": {
-              "title": "5/8 Short vs Long Impact",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Developed Significance)",
-              "text": "<p>In the short term, Magna Carta had limited practical effect because Pope Innocent III annulled it after nine weeks and Clause 61 helped spark the First Barons’ War. Most ordinary English villeins remained under serfdom without Clause 39’s protection. However, William Marshal reissued it under Henry III in 1216–17 and 1225 without Clause 61, preserving the principle that monarchs faced legal limits.</p><p>In the long term, Magna Carta grew far more significant across later struggles for freedom. Seventeenth-century parliamentarians like Sir Edward Coke cited Clause 39 against Charles I’s arbitrary taxation, and later democratic reformers built on its ideal that even rulers must obey the law.</p>",
-              "verdict": "Level 3 (5/8) — Clear dual-timeframe reasoning; tighter linkage of Clause 12/39 to 1628, 1776, and 1948 hits Level 4."
-            },
-            "tier_8m": {
-              "title": "8/8 Sustained Historical Significance",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (Analytical Short & Long-Term)",
-              "text": "<p>In the short term, Magna Carta’s practical impact appeared narrow and fragile. Sealed by John in June 1215 to pause baronial revolt, Clause 39 protected only free men while three-quarters of English people remained serfs, and Clause 61 led Pope Innocent III to annul it within nine weeks—igniting civil war. Yet William Marshal’s 1216–17 and Henry III’s 1225 reissues turned an aborted peace treaty into permanent English statute law.</p><p>Its true significance lies in its extraordinary long-term afterlife across seven centuries of protest. Seventeenth-century lawyer Edward Coke invoked Clauses 12 and 39 to curb Charles I’s forced loans in 1628; American colonists cited it in opposing taxes without representation in 1776; and the 1948 Universal Declaration of Human Rights drew directly on its core principle that rulers sit beneath the law.</p>",
-              "verdict": "Level 4 (8/8) — Sharp contrast between 1215 short-term failure/serf exclusion and multi-era constitutional evolution."
-            }
+            "model": "<p>In the short term, Magna Carta’s practical impact appeared narrow and fragile. Sealed by John in June 1215 to pause baronial revolt, Clause 39 protected only free men while three-quarters of English people remained serfs, and Clause 61 led Pope Innocent III to annul it within nine weeks—igniting civil war. Yet William Marshal’s 1216–17 and Henry III’s 1225 reissues turned an aborted peace treaty into permanent English statute law.</p><p>Its true significance lies in its extraordinary long-term afterlife across seven centuries of protest. Seventeenth-century lawyer Edward Coke invoked Clauses 12 and 39 to curb Charles I’s forced loans in 1628; American colonists cited it in opposing taxes without representation in 1776; and the 1948 Universal Declaration of Human Rights drew directly on its core principle that rulers sit beneath the law.</p>"
           },
-          "model": "<p>In the short term, Magna Carta’s practical impact appeared narrow and fragile. Sealed by John in June 1215 to pause baronial revolt, Clause 39 protected only free men while three-quarters of English people remained serfs, and Clause 61 led Pope Innocent III to annul it within nine weeks—igniting civil war. Yet William Marshal’s 1216–17 and Henry III’s 1225 reissues turned an aborted peace treaty into permanent English statute law.</p><p>Its true significance lies in its extraordinary long-term afterlife across seven centuries of protest. Seventeenth-century lawyer Edward Coke invoked Clauses 12 and 39 to curb Charles I’s forced loans in 1628; American colonists cited it in opposing taxes without representation in 1776; and the 1948 Universal Declaration of Human Rights drew directly on its core principle that rulers sit beneath the law.</p>"
-        },
-        {
-          "id": "aqa_pp_l2_exam_q2",
-          "tariff": "8 marks · 10 mins (AQA Paper 2A Q1)",
-          "type": "aqa_utility_8",
-          "question_type": "AQA Paper 2A Q1 Source Utility (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/B)",
-          "inWorkbook": false,
-          "provenance_pill": "Source C · Matthew Paris Battle of Lincoln (c.1245)",
-          "question": "How useful is Source C to a historian studying why Magna Carta survived after 1215?",
-          "source_stimuli": [
-            {
-              "label": "Source C",
-              "image": "/images/aqa_power_people/l02_s2_battle_lincoln_ms.jpg",
-              "caption": "Matthew Paris’s St Albans chronicle illustration of the Battle of Lincoln (May 1217)."
-            }
-          ],
-          "prompt": "Assess visual details of the 1217 battle alongside Matthew Paris’s monastic provenance and William Marshal’s 1216–25 reissues.",
-          "examiner_tip": "Balance visual usefulness against St Albans Abbey provenance (~25 years after events) and political context.",
-          "scaffolding": [
-            "Content: Fierce knight combat inside Lincoln’s streets showing royalist victory over French & rebel forces in 1217.",
-            "Provenance & Context: Matthew Paris painted decades later (~1245) at St Albans from elite reports; confirms Marshal’s military win let 1216/1225 reissues stick."
-          ],
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Surface Observation",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Simple Detail)",
-              "text": "<p>Source C is useful because it depicts medieval knights on horseback fighting fiercely with swords and shields at the Battle of Lincoln in 1217. It shows that fighting decided whether royalists or rebel barons controlled England after King John died during the Barons’ War.</p>",
-              "verdict": "Level 1 (2/8) — Simple surface description lacking provenance or causal link to Magna Carta."
+          {
+            "id": "aqa_pp_l2_exam_q2",
+            "tariff": "8 marks · 10 mins (AQA Paper 2A Q1)",
+            "type": "aqa_utility_8",
+            "question_type": "AQA Paper 2A Q1 Source Utility (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/B)",
+            "inWorkbook": false,
+            "provenance_pill": "Source C · Matthew Paris Battle of Lincoln (c.1245)",
+            "question": "How useful is Source C to a historian studying why Magna Carta survived after 1215?",
+            "source_stimuli": [
+              {
+                "label": "Source C",
+                "image": "/images/aqa_power_people/l02_s2_battle_lincoln_ms.jpg",
+                "caption": "Matthew Paris’s St Albans chronicle illustration of the Battle of Lincoln (May 1217)."
+              }
+            ],
+            "prompt": "Assess visual details of the 1217 battle alongside Matthew Paris’s monastic provenance and William Marshal’s 1216–25 reissues.",
+            "examiner_tip": "Balance visual usefulness against St Albans Abbey provenance (~25 years after events) and political context.",
+            "scaffolding": [
+              "Content: Fierce knight combat inside Lincoln’s streets showing royalist victory over French & rebel forces in 1217.",
+              "Provenance & Context: Matthew Paris painted decades later (~1245) at St Albans from elite reports; confirms Marshal’s military win let 1216/1225 reissues stick."
+            ],
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Surface Observation",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Detail)",
+                "text": "<p>Source C is useful because it depicts medieval knights on horseback fighting fiercely with swords and shields at the Battle of Lincoln in 1217. It shows that fighting decided whether royalists or rebel barons controlled England after King John died during the Barons’ War.</p>",
+                "verdict": "Level 1 (2/8) — Simple surface description lacking provenance or causal link to Magna Carta."
+              },
+              "tier_5m": {
+                "title": "5/8 Military Context Linked",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Content + Context)",
+                "text": "<p>Source C is useful because Matthew Paris illustrates the fierce street fighting at the Battle of Lincoln in May 1217, where royalist knights supporting young Henry III defeated rebel barons and Prince Louis’s French army. This directly explains why Magna Carta survived: had Prince Louis won, Henry III’s November 1216 and 1217 reissues might have vanished. Because Paris wrote at St Albans Abbey around 1245 with aristocratic contacts, his drawing preserves reliable political memory even though he was not an eyewitness himself.</p>",
+                "verdict": "Level 3 (5/8) — Good linkage between 1217 combat and Magna Carta survival, noting retrospective monastic authorship."
+              },
+              "tier_8m": {
+                "title": "8/8 Full Source Utility Evaluation",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (Content + Provenance + Context)",
+                "text": "<p>Source C is highly useful for showing that military force decided Magna Carta’s survival as much as parchment law. Matthew Paris depicts English royalist knights under William Marshal smashing French and rebel forces inside Lincoln in May 1217. That decisive triumph ensured Henry III’s trimmed 1216 and 1217 reissues—dropping Clause 61—outlived Prince Louis’s invasion.</p><p>In terms of provenance, Matthew Paris drew this chronicle around 1245 at St Albans Abbey rather than witnessing the 1217 clash firsthand, and his abbey guests tended to favour noble reform alongside legitimate kingship. Nonetheless, Paris drew on living veterans’ accounts, making Source C reliable proof that Marshal’s battlefield victory turned an annulled 1215 compromise into durable 1225 English statute law.</p>",
+                "verdict": "Level 4 (8/8) — Integrates battle imagery, St Albans provenance caveats, and 1216–25 reissue context cleanly."
+              }
             },
-            "tier_5m": {
-              "title": "5/8 Military Context Linked",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Content + Context)",
-              "text": "<p>Source C is useful because Matthew Paris illustrates the fierce street fighting at the Battle of Lincoln in May 1217, where royalist knights supporting young Henry III defeated rebel barons and Prince Louis’s French army. This directly explains why Magna Carta survived: had Prince Louis won, Henry III’s November 1216 and 1217 reissues might have vanished. Because Paris wrote at St Albans Abbey around 1245 with aristocratic contacts, his drawing preserves reliable political memory even though he was not an eyewitness himself.</p>",
-              "verdict": "Level 3 (5/8) — Good linkage between 1217 combat and Magna Carta survival, noting retrospective monastic authorship."
-            },
-            "tier_8m": {
-              "title": "8/8 Full Source Utility Evaluation",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (Content + Provenance + Context)",
-              "text": "<p>Source C is highly useful for showing that military force decided Magna Carta’s survival as much as parchment law. Matthew Paris depicts English royalist knights under William Marshal smashing French and rebel forces inside Lincoln in May 1217. That decisive triumph ensured Henry III’s trimmed 1216 and 1217 reissues—dropping Clause 61—outlived Prince Louis’s invasion.</p><p>In terms of provenance, Matthew Paris drew this chronicle around 1245 at St Albans Abbey rather than witnessing the 1217 clash firsthand, and his abbey guests tended to favour noble reform alongside legitimate kingship. Nonetheless, Paris drew on living veterans’ accounts, making Source C reliable proof that Marshal’s battlefield victory turned an annulled 1215 compromise into durable 1225 English statute law.</p>",
-              "verdict": "Level 4 (8/8) — Integrates battle imagery, St Albans provenance caveats, and 1216–25 reissue context cleanly."
-            }
+            "model": "<p>Source C is highly useful for showing that military force decided Magna Carta’s survival as much as parchment law. Matthew Paris depicts English royalist knights under William Marshal smashing French and rebel forces inside Lincoln in May 1217. That decisive triumph ensured Henry III’s trimmed 1216 and 1217 reissues—dropping Clause 61—outlived Prince Louis’s invasion.</p><p>In terms of provenance, Matthew Paris drew this chronicle around 1245 at St Albans Abbey rather than witnessing the 1217 clash firsthand, and his abbey guests tended to favour noble reform alongside legitimate kingship. Nonetheless, Paris drew on living veterans’ accounts, making Source C reliable proof that Marshal’s battlefield victory turned an annulled 1215 compromise into durable 1225 English statute law.</p>"
           },
-          "model": "<p>Source C is highly useful for showing that military force decided Magna Carta’s survival as much as parchment law. Matthew Paris depicts English royalist knights under William Marshal smashing French and rebel forces inside Lincoln in May 1217. That decisive triumph ensured Henry III’s trimmed 1216 and 1217 reissues—dropping Clause 61—outlived Prince Louis’s invasion.</p><p>In terms of provenance, Matthew Paris drew this chronicle around 1245 at St Albans Abbey rather than witnessing the 1217 clash firsthand, and his abbey guests tended to favour noble reform alongside legitimate kingship. Nonetheless, Paris drew on living veterans’ accounts, making Source C reliable proof that Marshal’s battlefield victory turned an annulled 1215 compromise into durable 1225 English statute law.</p>"
-        },
-        {
-          "id": "aqa_pp_l2_exam_q3",
-          "tariff": "8 marks · 10 mins (AQA Paper 2A Q3)",
-          "type": "aqa_compare_8",
-          "question_type": "AQA Paper 2A Q3 Compare Events (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/B)",
-          "inWorkbook": false,
-          "question": "Explain two ways in which Magna Carta (1215) and Henry III’s reissued charters (1217–1225) were different.",
-          "prompt": "Explain two distinct differences directly—for example enforcement (Clause 61 vs royal goodwill) and social scope (Charter of the Forest 1217).",
-          "examiner_tip": "Avoid generic dates only; compare specific clauses and constitutional authority between 1215 and 1217–25.",
-          "scaffolding": [
-            "Difference 1 — Enforcement Power: 1215 relied on armed compulsion via Clause 61’s 25 barons; 1216–25 dropped Clause 61 so Henry III confirmed clauses voluntarily for tax.",
-            "Difference 2 — Popular Scope & Durability: 1215 lasted 9 weeks before papal annulment; 1217 paired with the Charter of the Forest protecting villagers and 1225 entered permanent statute."
-          ],
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Simple Contrast",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Basic Difference)",
-              "text": "<p>Magna Carta in 1215 and Henry III’s 1225 charter were clearly different because King John sealed the original settlement under force, whereas young Henry III granted the later reissue willingly. Also the 1215 parchment was far longer with sixty-three clauses while 1225 had thirty-seven clauses.</p>",
-              "verdict": "Level 1 (2/8) — Basic surface difference without explained legal or political comparison."
+          {
+            "id": "aqa_pp_l2_exam_q3",
+            "tariff": "8 marks · 10 mins (AQA Paper 2A Q3)",
+            "type": "aqa_compare_8",
+            "question_type": "AQA Paper 2A Q3 Compare Events (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/B)",
+            "inWorkbook": false,
+            "question": "Explain two ways in which Magna Carta (1215) and Henry III’s reissued charters (1217–1225) were different.",
+            "prompt": "Explain two distinct differences directly—for example enforcement (Clause 61 vs royal goodwill) and social scope (Charter of the Forest 1217).",
+            "examiner_tip": "Avoid generic dates only; compare specific clauses and constitutional authority between 1215 and 1217–25.",
+            "scaffolding": [
+              "Difference 1 — Enforcement Power: 1215 relied on armed compulsion via Clause 61’s 25 barons; 1216–25 dropped Clause 61 so Henry III confirmed clauses voluntarily for tax.",
+              "Difference 2 — Popular Scope & Durability: 1215 lasted 9 weeks before papal annulment; 1217 paired with the Charter of the Forest protecting villagers and 1225 entered permanent statute."
+            ],
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Contrast",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Basic Difference)",
+                "text": "<p>Magna Carta in 1215 and Henry III’s 1225 charter were clearly different because King John sealed the original settlement under force, whereas young Henry III granted the later reissue willingly. Also the 1215 parchment was far longer with sixty-three clauses while 1225 had thirty-seven clauses.</p>",
+                "verdict": "Level 1 (2/8) — Basic surface difference without explained legal or political comparison."
+              },
+              "tier_5m": {
+                "title": "5/8 Clear Legal Contrasts",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Two Developed Contrasts)",
+                "text": "<p>First, the 1215 and 1217–25 charters differed sharply over enforcement. In 1215, barons forced John to accept Clause 61’s twenty-five enforcers to seize royal castles, whereas William Marshal permanently cut Clause 61 from 1216 onward, turning the 1225 reissue into a voluntary bargain for tax.</p><p>Second, their practical survival and social reach differed greatly. John’s 1215 charter was annulled by Pope Innocent III within nine weeks and ignored forest peasants, while Henry III’s 1217 settlement added the Charter of the Forest sparing villagers harsh penalties and cemented 1225 into permanent English law.</p>",
+                "verdict": "Level 3 (5/8) — Clear side-by-side contrasts on Clause 61 and the 1217 Forest Charter."
+              },
+              "tier_8m": {
+                "title": "8/8 Sustained Second-Order Contrast",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (Two Analytical Differences)",
+                "text": "<p>First, the 1215 Magna Carta and the 1217–25 reissues differed fundamentally in how they policed royal power. In June 1215, Clause 61 armed twenty-five barons to seize royal castles—humiliating John and ensuring papal annulment—while Clause 12 demanded council approval for scutage. By contrast, William Marshal’s 1216–17 regency and Henry III in 1225 dropped Clause 61, trading baronial coercion for cooperative taxation in return for lawful guarantees.</p><p>Second, they differed dramatically in durability and social reach. John’s 1215 charter collapsed after nine weeks into the First Barons’ War and focused on free landowners. Conversely, pairing Magna Carta with the 1217 Charter of the Forest ended execution for royal forest poaching for ordinary villagers and enabled Henry III’s 1225 text to enter enduring English statute law.</p>",
+                "verdict": "Level 4 (8/8) — Analyses structural differences in coercion vs consent and short-term collapse vs statute longevity."
+              }
             },
-            "tier_5m": {
-              "title": "5/8 Clear Legal Contrasts",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Two Developed Contrasts)",
-              "text": "<p>First, the 1215 and 1217–25 charters differed sharply over enforcement. In 1215, barons forced John to accept Clause 61’s twenty-five enforcers to seize royal castles, whereas William Marshal permanently cut Clause 61 from 1216 onward, turning the 1225 reissue into a voluntary bargain for tax.</p><p>Second, their practical survival and social reach differed greatly. John’s 1215 charter was annulled by Pope Innocent III within nine weeks and ignored forest peasants, while Henry III’s 1217 settlement added the Charter of the Forest sparing villagers harsh penalties and cemented 1225 into permanent English law.</p>",
-              "verdict": "Level 3 (5/8) — Clear side-by-side contrasts on Clause 61 and the 1217 Forest Charter."
-            },
-            "tier_8m": {
-              "title": "8/8 Sustained Second-Order Contrast",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (Two Analytical Differences)",
-              "text": "<p>First, the 1215 Magna Carta and the 1217–25 reissues differed fundamentally in how they policed royal power. In June 1215, Clause 61 armed twenty-five barons to seize royal castles—humiliating John and ensuring papal annulment—while Clause 12 demanded council approval for scutage. By contrast, William Marshal’s 1216–17 regency and Henry III in 1225 dropped Clause 61, trading baronial coercion for cooperative taxation in return for lawful guarantees.</p><p>Second, they differed dramatically in durability and social reach. John’s 1215 charter collapsed after nine weeks into the First Barons’ War and focused on free landowners. Conversely, pairing Magna Carta with the 1217 Charter of the Forest ended execution for royal forest poaching for ordinary villagers and enabled Henry III’s 1225 text to enter enduring English statute law.</p>",
-              "verdict": "Level 4 (8/8) — Analyses structural differences in coercion vs consent and short-term collapse vs statute longevity."
-            }
-          },
-          "model": "<p>First, the 1215 Magna Carta and the 1217–25 reissues differed fundamentally in how they policed royal power. In June 1215, Clause 61 armed twenty-five barons to seize royal castles—humiliating John and ensuring papal annulment—while Clause 12 demanded council approval for scutage. By contrast, William Marshal’s 1216–17 regency and Henry III in 1225 dropped Clause 61, trading baronial coercion for cooperative taxation in return for lawful guarantees.</p><p>Second, they differed dramatically in durability and social reach. John’s 1215 charter collapsed after nine weeks into the First Barons’ War and focused on free landowners. Conversely, pairing Magna Carta with the 1217 Charter of the Forest ended execution for royal forest poaching for ordinary villagers and enabled Henry III’s 1225 text to enter enduring English statute law.</p>"
-        }
-      ],
+            "model": "<p>First, the 1215 Magna Carta and the 1217–25 reissues differed fundamentally in how they policed royal power. In June 1215, Clause 61 armed twenty-five barons to seize royal castles—humiliating John and ensuring papal annulment—while Clause 12 demanded council approval for scutage. By contrast, William Marshal’s 1216–17 regency and Henry III in 1225 dropped Clause 61, trading baronial coercion for cooperative taxation in return for lawful guarantees.</p><p>Second, they differed dramatically in durability and social reach. John’s 1215 charter collapsed after nine weeks into the First Barons’ War and focused on free landowners. Conversely, pairing Magna Carta with the 1217 Charter of the Forest ended execution for royal forest poaching for ordinary villagers and enabled Henry III’s 1225 text to enter enduring English statute law.</p>"
+          }
+        ]
+      },
       "teacher_notes": {
         "primer": "In KT 1.2, pupils dissect the 63 clauses of Magna Carta (1215), spot who was excluded (villeins) and why Clause 61 triggered the First Barons’ War, and track how William Marshal’s 1216–25 reissues forged an enduring constitutional cornerstone.",
         "curriculum_link": "Part 1: Challenging authority and feudalism — Magna Carta, its terms and its short and long-term impact.",
@@ -2740,19 +2750,19 @@ const UNIT_DATA = {
               "kicker": "KT 1.2 • CLAUSE 61 & SERFS",
               "steps": [
                 {
-                  "label": "Clause 61 & S…",
+                  "label": "Clause 61 & Serfs",
                   "sub1": "Summer 1215",
-                  "sub2": "Serfs excluded fr…"
+                  "sub2": "Serfs left out of c.39"
                 },
                 {
                   "label": "Key Trigger",
-                  "sub1": "25 Barons & Unfre…",
-                  "sub2": "25 Barons · 75% U…"
+                  "sub1": "25 Barons & Villeins",
+                  "sub2": "25 Barons · 75% Serfs"
                 },
                 {
                   "label": "Shift / Impact",
-                  "sub1": "Furious at this c…",
-                  "sub2": "Limitations and e…"
+                  "sub1": "John enraged",
+                  "sub2": "Limits of 1215 rule"
                 }
               ]
             }
@@ -2796,12 +2806,12 @@ const UNIT_DATA = {
               "rightHeader": "✗ CROWN / STATE RESPONSE",
               "leftItems": [
                 {
-                  "title": "William Marshal & H…",
-                  "sub": "Lincoln 1217 · Statute…"
+                  "title": "Marshal & Henry III",
+                  "sub": "Lincoln 1217 · Statute 1225"
                 },
                 {
                   "title": "Core Demand",
-                  "sub": "1216/17 reissues droppi…"
+                  "sub": "1216–17 reissues cut cl.61"
                 }
               ],
               "rightItems": [
@@ -3696,144 +3706,149 @@ const UNIT_DATA = {
           }
         ]
       },
-      "exam_practice": [
-        {
-          "id": "aqa_pp_l3_exam_q1",
-          "tariff": "8 marks · 10 mins (AQA Paper 2A Q2)",
-          "type": "aqa_significance_8",
-          "question_type": "AQA Paper 2A Q2 Significance (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/B)",
-          "inWorkbook": true,
-          "workbook_badge": "Workbook Task C · Q2 Significance (8m)",
-          "provenance_pill": "Focus · Simon de Montfort & Parliament of 1265",
-          "question": "Explain the significance of Simon de Montfort and the Parliament of 1265 in the development of the British political system.",
-          "prompt": "Evaluate BOTH short-term failure at Evesham (1265) AND long-term adoption of knights and burgesses by Edward I (1295) into the House of Commons.",
-          "examiner_tip": "Do NOT narrate the battles of Lewes and Evesham in detail! Focus 75% on why bringing knights and burgesses together mattered immediately and across later centuries.",
-          "scaffolding": [
-            "Short-Term (1265): Summoned out of political desperation after Lewes; collapsed months later when Prince Edward killed Montfort at Evesham.",
-            "Long-Term (1295–Present): Proved monarchs needed non-noble towns and counties onside for taxes; copied in Edward I’s 1295 Model Parliament, creating the modern House of Commons."
-          ],
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Simple Description",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Basic Recall)",
-              "text": "<p>Simon de Montfort was an English earl who defeated King Henry III at the Battle of Lewes in May 1264. In January 1265 he called a Parliament including county knights and ordinary townspeople for the first time before Prince Edward killed him later at Evesham.</p>",
-              "verdict": "Level 1 (2/8) — Accurate basic narrative without evaluating short- or long-term significance."
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2A (8145/2A/B) Exam Practice",
+        "tariff": "8 marks · 10 mins (AQA Paper 2A Q2) + 8 marks · 10 mins (AQA Paper 2A Q1) + 8 marks · 10 mins (AQA Paper 2A Q3)",
+        "paper_code": "8145/2A/B",
+        "questions": [
+          {
+            "id": "aqa_pp_l3_exam_q1",
+            "tariff": "8 marks · 10 mins (AQA Paper 2A Q2)",
+            "type": "aqa_significance_8",
+            "question_type": "AQA Paper 2A Q2 Significance (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/B)",
+            "inWorkbook": true,
+            "workbook_badge": "Workbook Task C · Q2 Significance (8m)",
+            "provenance_pill": "Focus · Simon de Montfort & Parliament of 1265",
+            "question": "Explain the significance of Simon de Montfort and the Parliament of 1265 in the development of the British political system.",
+            "prompt": "Evaluate BOTH short-term failure at Evesham (1265) AND long-term adoption of knights and burgesses by Edward I (1295) into the House of Commons.",
+            "examiner_tip": "Do NOT narrate the battles of Lewes and Evesham in detail! Focus 75% on why bringing knights and burgesses together mattered immediately and across later centuries.",
+            "scaffolding": [
+              "Short-Term (1265): Summoned out of political desperation after Lewes; collapsed months later when Prince Edward killed Montfort at Evesham.",
+              "Long-Term (1295–Present): Proved monarchs needed non-noble towns and counties onside for taxes; copied in Edward I’s 1295 Model Parliament, creating the modern House of Commons."
+            ],
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Description",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Basic Recall)",
+                "text": "<p>Simon de Montfort was an English earl who defeated King Henry III at the Battle of Lewes in May 1264. In January 1265 he called a Parliament including county knights and ordinary townspeople for the first time before Prince Edward killed him later at Evesham.</p>",
+                "verdict": "Level 1 (2/8) — Accurate basic narrative without evaluating short- or long-term significance."
+              },
+              "tier_5m": {
+                "title": "5/8 Clear Short & Long Impact",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Developed Significance)",
+                "text": "<p>In the short term, Simon de Montfort’s Parliament of 1265 looked short-lived. Having captured Henry III at Lewes in 1264, Montfort invited two knights from each county and two urban burgesses mainly because most earls had abandoned him. Only months later, Prince Edward killed Montfort at Evesham in August 1265 and restored royal control.</p><p>In the long term, however, 1265 was a huge milestone in the origins of Parliament. Because English kings increasingly depended on taxing merchant cities as well as barons, King Edward I copied Montfort’s formula in the 1295 Model Parliament. Bringing county knights and town burgesses into Westminster laid the permanent foundations for Britain’s House of Commons.</p>",
+                "verdict": "Level 3 (5/8) — Well-structured dual-timeframe explanation; deeper political analysis of consent elevates to Level 4."
+              },
+              "tier_8m": {
+                "title": "8/8 Balanced Constitutional Evaluation",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (Short & Long-Term Significance)",
+                "text": "<p>In the short term, Montfort’s Parliament of 1265 achieved modest immediate survival. Following the 1258 Provisions of Oxford and victory at Lewes (1264), Montfort summoned two knights of each shire and—uniquely—two burgesses from loyal boroughs like York and Lincoln to shore up his fragile regime. His defeat and mutilation at Evesham in August 1265 restored Henry III, and only allies had been invited rather than modern elected MPs.</p><p>Longer term, however, Montfort transformed the origins of Parliament. By proving that ordinary wealthy commoners could sit inside Westminster to legitimate national decisions, 1265 showed future monarchs how to unlock tax consent across a changing commercial society. When Edward I summoned knights and burgesses permanently in the 1295 Model Parliament, he embedded Montfort’s experiment as the future House of Commons.</p>",
+                "verdict": "Level 4 (8/8) — Evaluates cynical immediate motive vs transformational long-term parliamentary evolution."
+              }
             },
-            "tier_5m": {
-              "title": "5/8 Clear Short & Long Impact",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Developed Significance)",
-              "text": "<p>In the short term, Simon de Montfort’s Parliament of 1265 looked short-lived. Having captured Henry III at Lewes in 1264, Montfort invited two knights from each county and two urban burgesses mainly because most earls had abandoned him. Only months later, Prince Edward killed Montfort at Evesham in August 1265 and restored royal control.</p><p>In the long term, however, 1265 was a huge milestone in the origins of Parliament. Because English kings increasingly depended on taxing merchant cities as well as barons, King Edward I copied Montfort’s formula in the 1295 Model Parliament. Bringing county knights and town burgesses into Westminster laid the permanent foundations for Britain’s House of Commons.</p>",
-              "verdict": "Level 3 (5/8) — Well-structured dual-timeframe explanation; deeper political analysis of consent elevates to Level 4."
-            },
-            "tier_8m": {
-              "title": "8/8 Balanced Constitutional Evaluation",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (Short & Long-Term Significance)",
-              "text": "<p>In the short term, Montfort’s Parliament of 1265 achieved modest immediate survival. Following the 1258 Provisions of Oxford and victory at Lewes (1264), Montfort summoned two knights of each shire and—uniquely—two burgesses from loyal boroughs like York and Lincoln to shore up his fragile regime. His defeat and mutilation at Evesham in August 1265 restored Henry III, and only allies had been invited rather than modern elected MPs.</p><p>Longer term, however, Montfort transformed the origins of Parliament. By proving that ordinary wealthy commoners could sit inside Westminster to legitimate national decisions, 1265 showed future monarchs how to unlock tax consent across a changing commercial society. When Edward I summoned knights and burgesses permanently in the 1295 Model Parliament, he embedded Montfort’s experiment as the future House of Commons.</p>",
-              "verdict": "Level 4 (8/8) — Evaluates cynical immediate motive vs transformational long-term parliamentary evolution."
-            }
+            "model": "<p>In the short term, Montfort’s Parliament of 1265 achieved modest immediate survival. Following the 1258 Provisions of Oxford and victory at Lewes (1264), Montfort summoned two knights of each shire and—uniquely—two burgesses from loyal boroughs like York and Lincoln to shore up his fragile regime. His defeat and mutilation at Evesham in August 1265 restored Henry III, and only allies had been invited rather than modern elected MPs.</p><p>Longer term, however, Montfort transformed the origins of Parliament. By proving that ordinary wealthy commoners could sit inside Westminster to legitimate national decisions, 1265 showed future monarchs how to unlock tax consent across a changing commercial society. When Edward I summoned knights and burgesses permanently in the 1295 Model Parliament, he embedded Montfort’s experiment as the future House of Commons.</p>"
           },
-          "model": "<p>In the short term, Montfort’s Parliament of 1265 achieved modest immediate survival. Following the 1258 Provisions of Oxford and victory at Lewes (1264), Montfort summoned two knights of each shire and—uniquely—two burgesses from loyal boroughs like York and Lincoln to shore up his fragile regime. His defeat and mutilation at Evesham in August 1265 restored Henry III, and only allies had been invited rather than modern elected MPs.</p><p>Longer term, however, Montfort transformed the origins of Parliament. By proving that ordinary wealthy commoners could sit inside Westminster to legitimate national decisions, 1265 showed future monarchs how to unlock tax consent across a changing commercial society. When Edward I summoned knights and burgesses permanently in the 1295 Model Parliament, he embedded Montfort’s experiment as the future House of Commons.</p>"
-        },
-        {
-          "id": "aqa_pp_l3_exam_q2",
-          "tariff": "8 marks · 10 mins (AQA Paper 2A Q1)",
-          "type": "aqa_utility_8",
-          "question_type": "AQA Paper 2A Q1 Source Utility (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/B)",
-          "inWorkbook": false,
-          "provenance_pill": "Source C · Evesham Chronicle Drawing (14th C.)",
-          "question": "How useful is Source C to a historian studying the collapse of Simon de Montfort’s rebellion in 1265?",
-          "source_stimuli": [
-            {
-              "label": "Source C",
-              "image": "/images/aqa_power_people/l03_s2_battle_of_evesham_ms.jpg",
-              "caption": "14th-century English chronicle illustration of Montfort’s killing at Evesham (4 August 1265)."
-            }
-          ],
-          "prompt": "Examine both what the drawing depicts about royal retaliation at Evesham and its provenance as a monastic chronicle.",
-          "examiner_tip": "Combine specific visual details (lion banner, severed limbs, outnumbered fight) with monastic chronicler bias & aftermath.",
-          "scaffolding": [
-            "Content: Armoured royalists killing and dismembering Montfort beneath his red lion shield banner.",
-            "Provenance & Context: Monastic chronicle reflects awe/horror toward Montfort’s \"martyrdom\"; confirms 4 August 1265 Evesham slaughter and Dictum of Kenilworth settlement."
-          ],
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Surface Observation",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Simple Detail)",
-              "text": "<p>Source C is useful because it shows Simon de Montfort being cut up in a medieval battle by royalist knights carrying swords at Evesham in August 1265. This chronicler image clearly proves how extremely brutal fighting became during England’s Second Barons’ War.</p>",
-              "verdict": "Level 1 (2/8) — Basic observation of violence without linking to provenance or royalist restoration."
+          {
+            "id": "aqa_pp_l3_exam_q2",
+            "tariff": "8 marks · 10 mins (AQA Paper 2A Q1)",
+            "type": "aqa_utility_8",
+            "question_type": "AQA Paper 2A Q1 Source Utility (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/B)",
+            "inWorkbook": false,
+            "provenance_pill": "Source C · Evesham Chronicle Drawing (14th C.)",
+            "question": "How useful is Source C to a historian studying the collapse of Simon de Montfort’s rebellion in 1265?",
+            "source_stimuli": [
+              {
+                "label": "Source C",
+                "image": "/images/aqa_power_people/l03_s2_battle_of_evesham_ms.jpg",
+                "caption": "14th-century English chronicle illustration of Montfort’s killing at Evesham (4 August 1265)."
+              }
+            ],
+            "prompt": "Examine both what the drawing depicts about royal retaliation at Evesham and its provenance as a monastic chronicle.",
+            "examiner_tip": "Combine specific visual details (lion banner, severed limbs, outnumbered fight) with monastic chronicler bias & aftermath.",
+            "scaffolding": [
+              "Content: Armoured royalists killing and dismembering Montfort beneath his red lion shield banner.",
+              "Provenance & Context: Monastic chronicle reflects awe/horror toward Montfort’s \"martyrdom\"; confirms 4 August 1265 Evesham slaughter and Dictum of Kenilworth settlement."
+            ],
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Surface Observation",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Detail)",
+                "text": "<p>Source C is useful because it shows Simon de Montfort being cut up in a medieval battle by royalist knights carrying swords at Evesham in August 1265. This chronicler image clearly proves how extremely brutal fighting became during England’s Second Barons’ War.</p>",
+                "verdict": "Level 1 (2/8) — Basic observation of violence without linking to provenance or royalist restoration."
+              },
+              "tier_5m": {
+                "title": "5/8 Clear Visual + Context",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Content + Context)",
+                "text": "<p>Source C is useful because it depicts the ruthless royalist slaughter of Montfort at the Battle of Evesham in August 1265, showing his severed head and limbs beside his lion shield. Context confirms Prince Edward’s squad deliberately targeted Montfort because no negotiated compromise remained possible after Henry III’s capture at Lewes. Since fourteenth-century monastic chronicles often admired Montfort as a reformer, the graphic brutality warns historians how fiercely royalism crushed the rebellion in the short term.</p>",
+                "verdict": "Level 3 (5/8) — Connects battle brutality to targeted royal retaliation and monastic sympathy."
+              },
+              "tier_8m": {
+                "title": "8/8 Sustained Utility Judgement",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (Content + Provenance + Context)",
+                "text": "<p>Source C is very useful for revealing the sheer brutality through which Crown forces broke Montfort’s challenge. Depicting armoured royalist knights hacking off Montfort’s head and limbs under his lion coat of arms accurately captures how Prince Edward formed a hit squad at Evesham on 4 August 1265 to ensure Montfort could never rally rebels again.</p><p>Provenance also adds insight: drawn decades later for a monastic chronicle sympathetic to Montfort’s reform legend, its horror underlines why rebels fought on briefly until the 1266 Dictum of Kenilworth offered amnesty. Although hindsight dramatises Montfort like a martyr, Source C helps prove how violently royal authority reasserted itself before Edward I later reused the 1265 Parliament model.</p>",
+                "verdict": "Level 4 (8/8) — Integrates graphic detail, sympathetic chronicle provenance, and immediate political aftermath."
+              }
             },
-            "tier_5m": {
-              "title": "5/8 Clear Visual + Context",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Content + Context)",
-              "text": "<p>Source C is useful because it depicts the ruthless royalist slaughter of Montfort at the Battle of Evesham in August 1265, showing his severed head and limbs beside his lion shield. Context confirms Prince Edward’s squad deliberately targeted Montfort because no negotiated compromise remained possible after Henry III’s capture at Lewes. Since fourteenth-century monastic chronicles often admired Montfort as a reformer, the graphic brutality warns historians how fiercely royalism crushed the rebellion in the short term.</p>",
-              "verdict": "Level 3 (5/8) — Connects battle brutality to targeted royal retaliation and monastic sympathy."
-            },
-            "tier_8m": {
-              "title": "8/8 Sustained Utility Judgement",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (Content + Provenance + Context)",
-              "text": "<p>Source C is very useful for revealing the sheer brutality through which Crown forces broke Montfort’s challenge. Depicting armoured royalist knights hacking off Montfort’s head and limbs under his lion coat of arms accurately captures how Prince Edward formed a hit squad at Evesham on 4 August 1265 to ensure Montfort could never rally rebels again.</p><p>Provenance also adds insight: drawn decades later for a monastic chronicle sympathetic to Montfort’s reform legend, its horror underlines why rebels fought on briefly until the 1266 Dictum of Kenilworth offered amnesty. Although hindsight dramatises Montfort like a martyr, Source C helps prove how violently royal authority reasserted itself before Edward I later reused the 1265 Parliament model.</p>",
-              "verdict": "Level 4 (8/8) — Integrates graphic detail, sympathetic chronicle provenance, and immediate political aftermath."
-            }
+            "model": "<p>Source C is very useful for revealing the sheer brutality through which Crown forces broke Montfort’s challenge. Depicting armoured royalist knights hacking off Montfort’s head and limbs under his lion coat of arms accurately captures how Prince Edward formed a hit squad at Evesham on 4 August 1265 to ensure Montfort could never rally rebels again.</p><p>Provenance also adds insight: drawn decades later for a monastic chronicle sympathetic to Montfort’s reform legend, its horror underlines why rebels fought on briefly until the 1266 Dictum of Kenilworth offered amnesty. Although hindsight dramatises Montfort like a martyr, Source C helps prove how violently royal authority reasserted itself before Edward I later reused the 1265 Parliament model.</p>"
           },
-          "model": "<p>Source C is very useful for revealing the sheer brutality through which Crown forces broke Montfort’s challenge. Depicting armoured royalist knights hacking off Montfort’s head and limbs under his lion coat of arms accurately captures how Prince Edward formed a hit squad at Evesham on 4 August 1265 to ensure Montfort could never rally rebels again.</p><p>Provenance also adds insight: drawn decades later for a monastic chronicle sympathetic to Montfort’s reform legend, its horror underlines why rebels fought on briefly until the 1266 Dictum of Kenilworth offered amnesty. Although hindsight dramatises Montfort like a martyr, Source C helps prove how violently royal authority reasserted itself before Edward I later reused the 1265 Parliament model.</p>"
-        },
-        {
-          "id": "aqa_pp_l3_exam_q3",
-          "tariff": "8 marks · 10 mins (AQA Paper 2A Q3)",
-          "type": "aqa_compare_8",
-          "question_type": "AQA Paper 2A Q3 Compare Events (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/B)",
-          "inWorkbook": false,
-          "question": "Explain two ways in which the barons’ challenge to King John (1215) and Simon de Montfort’s challenge to Henry III (1258–1265) were similar.",
-          "prompt": "Compare both movements across shared causes (royal misrule, taxation, foreign failure/favourites) and shared outcomes (written limits, civil war & lasting precedent).",
-          "examiner_tip": "Use direct comparison connectives (\"Both crises...\", \"Similarly...\") across two substantive paragraphs.",
-          "scaffolding": [
-            "Similarity 1 — Royal Taxes & Unpopular Counsel: Compare John’s lost Normandy & 11 scutages (1214) with Henry III’s Poitevin favourites & 1258 Sicilian tax demand.",
-            "Similarity 2 — Written Plans Replaced by Civil War Yet Long-Term Survival: Compare Magna Carta + Clause 61 -> First Barons’ War (1215) with Provisions of Oxford + Parliament 1265 -> Evesham (1265), yet both survived into law/Parliament."
-          ],
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic Similarity",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Basic Link)",
-              "text": "<p>King John and King Henry III both faced armed barons who were furious about heavy taxes and costly foreign wars. Both English kings were forced into signing written agreements promising reform before brutal civil fighting erupted across England again. Later, Simon de Montfort even summoned county knights and town representatives to strengthen resistance.</p>",
-              "verdict": "Level 1 (2/8) — True overview statement lacking two developed comparisons with specific evidence."
+          {
+            "id": "aqa_pp_l3_exam_q3",
+            "tariff": "8 marks · 10 mins (AQA Paper 2A Q3)",
+            "type": "aqa_compare_8",
+            "question_type": "AQA Paper 2A Q3 Compare Events (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/B)",
+            "inWorkbook": false,
+            "question": "Explain two ways in which the barons’ challenge to King John (1215) and Simon de Montfort’s challenge to Henry III (1258–1265) were similar.",
+            "prompt": "Compare both movements across shared causes (royal misrule, taxation, foreign failure/favourites) and shared outcomes (written limits, civil war & lasting precedent).",
+            "examiner_tip": "Use direct comparison connectives (\"Both crises...\", \"Similarly...\") across two substantive paragraphs.",
+            "scaffolding": [
+              "Similarity 1 — Royal Taxes & Unpopular Counsel: Compare John’s lost Normandy & 11 scutages (1214) with Henry III’s Poitevin favourites & 1258 Sicilian tax demand.",
+              "Similarity 2 — Written Plans Replaced by Civil War Yet Long-Term Survival: Compare Magna Carta + Clause 61 -> First Barons’ War (1215) with Provisions of Oxford + Parliament 1265 -> Evesham (1265), yet both survived into law/Parliament."
+            ],
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic Similarity",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Basic Link)",
+                "text": "<p>King John and King Henry III both faced armed barons who were furious about heavy taxes and costly foreign wars. Both English kings were forced into signing written agreements promising reform before brutal civil fighting erupted across England again. Later, Simon de Montfort even summoned county knights and town representatives to strengthen resistance.</p>",
+                "verdict": "Level 1 (2/8) — True overview statement lacking two developed comparisons with specific evidence."
+              },
+              "tier_5m": {
+                "title": "5/8 Clear Dual Comparison",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Two Developed Comparisons)",
+                "text": "<p>First, both rebellions were triggered by expensive foreign ambitions and royal refusal to take native baronial advice. John outraged nobles through eleven scutages after losing Normandy (1204) and Bouvines (1214), just as Henry III sparked baronial anger in 1258 by favouring French in-laws and demanding massive taxes for Sicily.</p><p>Second, both written reform settlements broke down into civil war after papal interference. Pope Innocent III annulled Magna Carta in 1215 leading to the First Barons’ War, just as Pope Alexander IV freed Henry III from the 1258 Provisions of Oxford in 1261, culminating at Lewes (1264) and Evesham (1265).</p>",
+                "verdict": "Level 3 (5/8) — Two sharp direct comparisons backed by accurate dates and named crises."
+              },
+              "tier_8m": {
+                "title": "8/8 Analytical Second-Order Comparison",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (Substained Similarities)",
+                "text": "<p>First, both challenges erupted when unchecked royal taxes for foreign schemes collided with resentment at royal favouritism. John alienated nobles through eleven scutage demands after losing Normandy (1204) and failing at Bouvines (1214). Similarly, Henry III sheltered French Poitevin kinsmen and demanded a third of English baronial wealth in 1258 for papal Sicilian debts.</p><p>Second, both movements drafted written constitutional checks that met rapid military backlash yet reshaped English government. Pope Innocent III annulled 1215 Magna Carta, triggering the First Barons’ War, just as Pope Alexander IV freed Henry from the 1258 Provisions of Oxford before Evesham (1265). Nevertheless, Henry’s 1225 reissue locked Magna Carta into law, while Simon de Montfort’s 1265 Parliament paved the way for Edward I’s 1295 Model Parliament.</p>",
+                "verdict": "Level 4 (8/8) — Traces parallel causal triggers, papal intervention, civil war, and long-term constitutional survival."
+              }
             },
-            "tier_5m": {
-              "title": "5/8 Clear Dual Comparison",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Two Developed Comparisons)",
-              "text": "<p>First, both rebellions were triggered by expensive foreign ambitions and royal refusal to take native baronial advice. John outraged nobles through eleven scutages after losing Normandy (1204) and Bouvines (1214), just as Henry III sparked baronial anger in 1258 by favouring French in-laws and demanding massive taxes for Sicily.</p><p>Second, both written reform settlements broke down into civil war after papal interference. Pope Innocent III annulled Magna Carta in 1215 leading to the First Barons’ War, just as Pope Alexander IV freed Henry III from the 1258 Provisions of Oxford in 1261, culminating at Lewes (1264) and Evesham (1265).</p>",
-              "verdict": "Level 3 (5/8) — Two sharp direct comparisons backed by accurate dates and named crises."
-            },
-            "tier_8m": {
-              "title": "8/8 Analytical Second-Order Comparison",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (Substained Similarities)",
-              "text": "<p>First, both challenges erupted when unchecked royal taxes for foreign schemes collided with resentment at royal favouritism. John alienated nobles through eleven scutage demands after losing Normandy (1204) and failing at Bouvines (1214). Similarly, Henry III sheltered French Poitevin kinsmen and demanded a third of English baronial wealth in 1258 for papal Sicilian debts.</p><p>Second, both movements drafted written constitutional checks that met rapid military backlash yet reshaped English government. Pope Innocent III annulled 1215 Magna Carta, triggering the First Barons’ War, just as Pope Alexander IV freed Henry from the 1258 Provisions of Oxford before Evesham (1265). Nevertheless, Henry’s 1225 reissue locked Magna Carta into law, while Simon de Montfort’s 1265 Parliament paved the way for Edward I’s 1295 Model Parliament.</p>",
-              "verdict": "Level 4 (8/8) — Traces parallel causal triggers, papal intervention, civil war, and long-term constitutional survival."
-            }
-          },
-          "model": "<p>First, both challenges erupted when unchecked royal taxes for foreign schemes collided with resentment at royal favouritism. John alienated nobles through eleven scutage demands after losing Normandy (1204) and failing at Bouvines (1214). Similarly, Henry III sheltered French Poitevin kinsmen and demanded a third of English baronial wealth in 1258 for papal Sicilian debts.</p><p>Second, both movements drafted written constitutional checks that met rapid military backlash yet reshaped English government. Pope Innocent III annulled 1215 Magna Carta, triggering the First Barons’ War, just as Pope Alexander IV freed Henry from the 1258 Provisions of Oxford before Evesham (1265). Nevertheless, Henry’s 1225 reissue locked Magna Carta into law, while Simon de Montfort’s 1265 Parliament paved the way for Edward I’s 1295 Model Parliament.</p>"
-        }
-      ],
+            "model": "<p>First, both challenges erupted when unchecked royal taxes for foreign schemes collided with resentment at royal favouritism. John alienated nobles through eleven scutage demands after losing Normandy (1204) and failing at Bouvines (1214). Similarly, Henry III sheltered French Poitevin kinsmen and demanded a third of English baronial wealth in 1258 for papal Sicilian debts.</p><p>Second, both movements drafted written constitutional checks that met rapid military backlash yet reshaped English government. Pope Innocent III annulled 1215 Magna Carta, triggering the First Barons’ War, just as Pope Alexander IV freed Henry from the 1258 Provisions of Oxford before Evesham (1265). Nevertheless, Henry’s 1225 reissue locked Magna Carta into law, while Simon de Montfort’s 1265 Parliament paved the way for Edward I’s 1295 Model Parliament.</p>"
+          }
+        ]
+      },
       "teacher_notes": {
         "primer": "In KT 1.3, pupils track why Henry III’s personal rule reignited baronial rebellion in 1258, analyse the Council of Fifteen under the Provisions of Oxford, and evaluate how Montfort’s desperate January 1265 Parliament laid foundations for the House of Commons despite his defeat at Evesham.",
         "curriculum_link": "Part 1: Challenging authority and feudalism — The origins of parliament: issues between King Henry III and his barons; the role of Simon de Montfort; the Provisions of Oxford and the Parliament of 1265 and their short and long-term impact.",
@@ -3929,19 +3944,19 @@ const UNIT_DATA = {
               "kicker": "KT 1.3 • PROVISIONS OF OXFORD",
               "steps": [
                 {
-                  "label": "Provisions of…",
+                  "label": "Oxford Provisions",
                   "sub1": "Jun 1258",
-                  "sub2": "Council of Fiftee…"
+                  "sub2": "Council of Fifteen"
                 },
                 {
                   "label": "Key Trigger",
-                  "sub1": "Simon de Montfort…",
-                  "sub2": "Council of 15 + 3…"
+                  "sub1": "Montfort & Council",
+                  "sub2": "Council of 15 Rules"
                 },
                 {
                   "label": "Shift / Impact",
                   "sub1": "As unity split",
-                  "sub2": "The Provisions of…"
+                  "sub2": "Provisions of Oxford"
                 }
               ]
             }
@@ -3985,12 +4000,12 @@ const UNIT_DATA = {
               "rightHeader": "✗ CROWN / STATE RESPONSE",
               "leftItems": [
                 {
-                  "title": "Knights of Shire &…",
+                  "title": "Knights & Burgesses",
                   "sub": "Knights + Burgesses"
                 },
                 {
                   "title": "Core Demand",
-                  "sub": "First summons of two kn…"
+                  "sub": "Knights & towns summoned"
                 }
               ],
               "rightItems": [
@@ -4890,147 +4905,152 @@ const UNIT_DATA = {
           }
         ]
       },
-      "exam_practice": [
-        {
-          "id": "aqa_pp_l4_exam_q1",
-          "tariff": "8 marks · 10 mins (AQA Paper 2A Q3)",
-          "type": "aqa_compare_8",
-          "question_type": "AQA Paper 2A Q3 Compare Events (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/B)",
-          "inWorkbook": true,
-          "workbook_badge": "Workbook Task D · Q3 Compare Events (8m)",
-          "provenance_pill": "Focus · Magna Carta (1215) vs Peasants’ Revolt (1381)",
-          "question": "Compare the barons’ rebellion against King John (1215) with the Peasants’ Revolt (1381). In what ways were they similar?",
-          "prompt": "Explain two clear similarities comparing BOTH rebellions directly inside every paragraph (e.g. financial grievances & temporary concessions followed by royal backlash).",
-          "examiner_tip": "AQA Q3 rewards comparing BOTH 1215 and 1381 side-by-side inside Paragraph 1 and Paragraph 2—never write separate essays!",
-          "scaffolding": [
-            "Similarity 1 — Resentment Over Royal Taxation & Unpopular Ministers: Compare John’s 11 scutages (1214) with Richard II’s 1381 third Poll Tax & John of Gaunt.",
-            "Similarity 2 — Concessions Under Duress Revoked by the Crown Yet Long-Term Limits: Compare John signing Runnymede (1215) then gaining papal annulment with Richard II granting Mile End charters then revoking them after Smithfield—yet both forced lasting change."
-          ],
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Simple Comparison",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Simple Similarity)",
-              "text": "<p>Both rebellions were similar because angry protesters marched into London over unfair royal taxes. King John faced rich barons furious over heavy scutage levies in 1215, while Richard II faced angry peasants and craftsmen furious over the flat Poll Tax in June 1381.</p>",
-              "verdict": "Level 1 (2/8) — Correctly spots London/taxation similarities simply without developing two structured comparisons."
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2A (8145/2A/B) Exam Practice",
+        "tariff": "8 marks · 10 mins (AQA Paper 2A Q3) + 8 marks · 10 mins (AQA Paper 2A Q1) + 16 marks + 4 SPaG · 25 mins (AQA Paper 2A Q4)",
+        "paper_code": "8145/2A/B",
+        "questions": [
+          {
+            "id": "aqa_pp_l4_exam_q1",
+            "tariff": "8 marks · 10 mins (AQA Paper 2A Q3)",
+            "type": "aqa_compare_8",
+            "question_type": "AQA Paper 2A Q3 Compare Events (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/B)",
+            "inWorkbook": true,
+            "workbook_badge": "Workbook Task D · Q3 Compare Events (8m)",
+            "provenance_pill": "Focus · Magna Carta (1215) vs Peasants’ Revolt (1381)",
+            "question": "Compare the barons’ rebellion against King John (1215) with the Peasants’ Revolt (1381). In what ways were they similar?",
+            "prompt": "Explain two clear similarities comparing BOTH rebellions directly inside every paragraph (e.g. financial grievances & temporary concessions followed by royal backlash).",
+            "examiner_tip": "AQA Q3 rewards comparing BOTH 1215 and 1381 side-by-side inside Paragraph 1 and Paragraph 2—never write separate essays!",
+            "scaffolding": [
+              "Similarity 1 — Resentment Over Royal Taxation & Unpopular Ministers: Compare John’s 11 scutages (1214) with Richard II’s 1381 third Poll Tax & John of Gaunt.",
+              "Similarity 2 — Concessions Under Duress Revoked by the Crown Yet Long-Term Limits: Compare John signing Runnymede (1215) then gaining papal annulment with Richard II granting Mile End charters then revoking them after Smithfield—yet both forced lasting change."
+            ],
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Comparison",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Similarity)",
+                "text": "<p>Both rebellions were similar because angry protesters marched into London over unfair royal taxes. King John faced rich barons furious over heavy scutage levies in 1215, while Richard II faced angry peasants and craftsmen furious over the flat Poll Tax in June 1381.</p>",
+                "verdict": "Level 1 (2/8) — Correctly spots London/taxation similarities simply without developing two structured comparisons."
+              },
+              "tier_5m": {
+                "title": "5/8 Clear Dual Comparison",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Two Developed Comparisons)",
+                "text": "<p>First, both uprisings were driven by explosive resentment at royal taxes for unsuccessful French wars. In 1215, barons rebelled against King John’s eleven scutage levies following Normandy’s loss and Bouvines, while in 1381 Essex and Kent villagers rose against three flat Poll Taxes linked to John of Gaunt’s failing campaigns.</p><p>Second, both rebellions briefly won written royal concessions in London before the Crown reneged. Just as Londoners let the Army of God inside the city in 1215 so John sealed Magna Carta before Pope Innocent III annulled it, sympathetic Londoners opened gates for Wat Tyler in 1381 so Richard II granted Mile End charters before tearing them up after Smithfield.</p>",
+                "verdict": "Level 3 (5/8) — Two direct, evidenced similarities comparing triggers and royal reversals."
+              },
+              "tier_8m": {
+                "title": "8/8 Sustained Analytical Comparison",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (Two Analytical Comparisons)",
+                "text": "<p>First, both 1215 and 1381 shared a powerful economic trigger in heavy royal taxes tied to failing war in France. English barons rejected King John after losing Normandy (1204), failing at Bouvines (1214), and paying eleven harsh scutage demands. Identically, Essex and Kent villagers erupted in 1381 when John of Gaunt’s regency government collected a flat Poll Tax atop wages frozen by the 1351 Statute of Labourers.</p><p>Second, both protests marched into London to secure royal promises that kings swiftly cancelled. Sympathetic citizens opened gates for Fitzwalter’s barons before Magna Carta (1215), and for Wat Tyler before Mile End charters (1381). Although both settlements were rapidly revoked after Smithfield and Runnymede, Magna Carta lasted in 1225 law and serfdom withered within seventy years.</p>",
+                "verdict": "Level 4 (8/8) — Pairs deep causation with parallel political dynamics (London leverage -> revoked concessions -> lasting checks)."
+              }
             },
-            "tier_5m": {
-              "title": "5/8 Clear Dual Comparison",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Two Developed Comparisons)",
-              "text": "<p>First, both uprisings were driven by explosive resentment at royal taxes for unsuccessful French wars. In 1215, barons rebelled against King John’s eleven scutage levies following Normandy’s loss and Bouvines, while in 1381 Essex and Kent villagers rose against three flat Poll Taxes linked to John of Gaunt’s failing campaigns.</p><p>Second, both rebellions briefly won written royal concessions in London before the Crown reneged. Just as Londoners let the Army of God inside the city in 1215 so John sealed Magna Carta before Pope Innocent III annulled it, sympathetic Londoners opened gates for Wat Tyler in 1381 so Richard II granted Mile End charters before tearing them up after Smithfield.</p>",
-              "verdict": "Level 3 (5/8) — Two direct, evidenced similarities comparing triggers and royal reversals."
-            },
-            "tier_8m": {
-              "title": "8/8 Sustained Analytical Comparison",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (Two Analytical Comparisons)",
-              "text": "<p>First, both 1215 and 1381 shared a powerful economic trigger in heavy royal taxes tied to failing war in France. English barons rejected King John after losing Normandy (1204), failing at Bouvines (1214), and paying eleven harsh scutage demands. Identically, Essex and Kent villagers erupted in 1381 when John of Gaunt’s regency government collected a flat Poll Tax atop wages frozen by the 1351 Statute of Labourers.</p><p>Second, both protests marched into London to secure royal promises that kings swiftly cancelled. Sympathetic citizens opened gates for Fitzwalter’s barons before Magna Carta (1215), and for Wat Tyler before Mile End charters (1381). Although both settlements were rapidly revoked after Smithfield and Runnymede, Magna Carta lasted in 1225 law and serfdom withered within seventy years.</p>",
-              "verdict": "Level 4 (8/8) — Pairs deep causation with parallel political dynamics (London leverage -> revoked concessions -> lasting checks)."
-            }
+            "model": "<p>First, both 1215 and 1381 shared a powerful economic trigger in heavy royal taxes tied to failing war in France. English barons rejected King John after losing Normandy (1204), failing at Bouvines (1214), and paying eleven harsh scutage demands. Identically, Essex and Kent villagers erupted in 1381 when John of Gaunt’s regency government collected a flat Poll Tax atop wages frozen by the 1351 Statute of Labourers.</p><p>Second, both protests marched into London to secure royal promises that kings swiftly cancelled. Sympathetic citizens opened gates for Fitzwalter’s barons before Magna Carta (1215), and for Wat Tyler before Mile End charters (1381). Although both settlements were rapidly revoked after Smithfield and Runnymede, Magna Carta lasted in 1225 law and serfdom withered within seventy years.</p>"
           },
-          "model": "<p>First, both 1215 and 1381 shared a powerful economic trigger in heavy royal taxes tied to failing war in France. English barons rejected King John after losing Normandy (1204), failing at Bouvines (1214), and paying eleven harsh scutage demands. Identically, Essex and Kent villagers erupted in 1381 when John of Gaunt’s regency government collected a flat Poll Tax atop wages frozen by the 1351 Statute of Labourers.</p><p>Second, both protests marched into London to secure royal promises that kings swiftly cancelled. Sympathetic citizens opened gates for Fitzwalter’s barons before Magna Carta (1215), and for Wat Tyler before Mile End charters (1381). Although both settlements were rapidly revoked after Smithfield and Runnymede, Magna Carta lasted in 1225 law and serfdom withered within seventy years.</p>"
-        },
-        {
-          "id": "aqa_pp_l4_exam_q2",
-          "tariff": "8 marks · 10 mins (AQA Paper 2A Q1)",
-          "type": "aqa_utility_8",
-          "question_type": "AQA Paper 2A Q1 Source Utility (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/B)",
-          "inWorkbook": false,
-          "provenance_pill": "Source A · Froissart Rotherhithe Miniature (15th C.)",
-          "question": "How useful is Source A to a historian studying the 1381 Peasants’ Revolt?",
-          "source_stimuli": [
-            {
-              "label": "Source A",
-              "image": "/images/aqa_power_people/l04_s1_richard_ii_mile_end.jpg",
-              "caption": "Froissart’s chronicle illustration of Richard II parleying from a royal barge with armed 1381 rebels."
-            }
-          ],
-          "prompt": "Evaluate BOTH what Source A depicts (royal caution, armed village banners, negotiations) AND how Froissart’s elite French provenance shapes its accuracy.",
-          "examiner_tip": "Spot anachronistic/chivalric bias (15th-century French court view) while proving genuine utility for negotiation scenes.",
-          "scaffolding": [
-            "Content: Shows Richard II arriving cautiously by river barge against armed, banner-carrying peasants along the Thames bank.",
-            "Provenance & Context: Jean Froissart wrote for nobles/kings; 15th-c illustrator romanticised chivalry yet confirms June 1381 Rotherhithe/Mile End negotiations."
-          ],
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Surface Observation",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Simple Detail)",
-              "text": "<p>Source A is useful because it shows King Richard II sailing on a boat towards lots of angry peasants carrying flags and weapons next to the river. It proves the peasants scared the king in 1381.</p>",
-              "verdict": "Level 1 (2/8) — Simple description without discussing chronicle bias or wider context."
+          {
+            "id": "aqa_pp_l4_exam_q2",
+            "tariff": "8 marks · 10 mins (AQA Paper 2A Q1)",
+            "type": "aqa_utility_8",
+            "question_type": "AQA Paper 2A Q1 Source Utility (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/B)",
+            "inWorkbook": false,
+            "provenance_pill": "Source A · Froissart Rotherhithe Miniature (15th C.)",
+            "question": "How useful is Source A to a historian studying the 1381 Peasants’ Revolt?",
+            "source_stimuli": [
+              {
+                "label": "Source A",
+                "image": "/images/aqa_power_people/l04_s1_richard_ii_mile_end.jpg",
+                "caption": "Froissart’s chronicle illustration of Richard II parleying from a royal barge with armed 1381 rebels."
+              }
+            ],
+            "prompt": "Evaluate BOTH what Source A depicts (royal caution, armed village banners, negotiations) AND how Froissart’s elite French provenance shapes its accuracy.",
+            "examiner_tip": "Spot anachronistic/chivalric bias (15th-century French court view) while proving genuine utility for negotiation scenes.",
+            "scaffolding": [
+              "Content: Shows Richard II arriving cautiously by river barge against armed, banner-carrying peasants along the Thames bank.",
+              "Provenance & Context: Jean Froissart wrote for nobles/kings; 15th-c illustrator romanticised chivalry yet confirms June 1381 Rotherhithe/Mile End negotiations."
+            ],
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Surface Observation",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Detail)",
+                "text": "<p>Source A is useful because it shows King Richard II sailing on a boat towards lots of angry peasants carrying flags and weapons next to the river. It proves the peasants scared the king in 1381.</p>",
+                "verdict": "Level 1 (2/8) — Simple description without discussing chronicle bias or wider context."
+              },
+              "tier_5m": {
+                "title": "5/8 Clear Content & Provenance",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Content + Provenance)",
+                "text": "<p>Source A is useful because it captures the genuine fear inside the royal court in June 1381, when fourteen-year-old Richard II stayed safely aboard a Thames barge at Rotherhithe rather than stepping among armed peasant crowds. Context confirms that rebels’ vast numbers forced courtiers into face-to-face talks at Mile End next day. However, because Jean Froissart wrote for aristocratic patrons across Europe and this painting comes from a later fifteenth-century copy, the illustrator dresses rebels rather neatly and views lower-class protest through a critical elite lens.</p>",
+                "verdict": "Level 3 (5/8) — Good integration of Rotherhithe context and retrospective French court provenance."
+              },
+              "tier_8m": {
+                "title": "8/8 Sustained Utility Analysis",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (Content + Provenance + Context)",
+                "text": "<p>Source A is highly useful for showing the balance of leverage on the eve of London’s capture in June 1381. Depicting young Richard II held safely aboard a royal barge opposite armed rebels bearing banners accurately reflects how intimidated royal advisers refused to let the king land at Rotherhithe, convincing Londoners and courtiers that villagers posed an existential military threat.</p><p>Nevertheless, provenance requires careful scrutiny. French chronicler Jean Froissart wrote for royal and noble courts, and this miniature was painted decades later in fifteenth-century Flanders; hence the artist depicts refined armour, tidy crowds, and a calm monarch overlooking disorderly inferiors. Cross-checked against Mile End and Essex assize rolls, Source A excels at showing royal fear and negotiation rather than ordinary peasants’ actual social grievances.</p>",
+                "verdict": "Level 4 (8/8) — Weighs visual power, later Flemish aristocratic provenance, and factual cross-checks thoroughly."
+              }
             },
-            "tier_5m": {
-              "title": "5/8 Clear Content & Provenance",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Content + Provenance)",
-              "text": "<p>Source A is useful because it captures the genuine fear inside the royal court in June 1381, when fourteen-year-old Richard II stayed safely aboard a Thames barge at Rotherhithe rather than stepping among armed peasant crowds. Context confirms that rebels’ vast numbers forced courtiers into face-to-face talks at Mile End next day. However, because Jean Froissart wrote for aristocratic patrons across Europe and this painting comes from a later fifteenth-century copy, the illustrator dresses rebels rather neatly and views lower-class protest through a critical elite lens.</p>",
-              "verdict": "Level 3 (5/8) — Good integration of Rotherhithe context and retrospective French court provenance."
-            },
-            "tier_8m": {
-              "title": "8/8 Sustained Utility Analysis",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (Content + Provenance + Context)",
-              "text": "<p>Source A is highly useful for showing the balance of leverage on the eve of London’s capture in June 1381. Depicting young Richard II held safely aboard a royal barge opposite armed rebels bearing banners accurately reflects how intimidated royal advisers refused to let the king land at Rotherhithe, convincing Londoners and courtiers that villagers posed an existential military threat.</p><p>Nevertheless, provenance requires careful scrutiny. French chronicler Jean Froissart wrote for royal and noble courts, and this miniature was painted decades later in fifteenth-century Flanders; hence the artist depicts refined armour, tidy crowds, and a calm monarch overlooking disorderly inferiors. Cross-checked against Mile End and Essex assize rolls, Source A excels at showing royal fear and negotiation rather than ordinary peasants’ actual social grievances.</p>",
-              "verdict": "Level 4 (8/8) — Weighs visual power, later Flemish aristocratic provenance, and factual cross-checks thoroughly."
-            }
+            "model": "<p>Source A is highly useful for showing the balance of leverage on the eve of London’s capture in June 1381. Depicting young Richard II held safely aboard a royal barge opposite armed rebels bearing banners accurately reflects how intimidated royal advisers refused to let the king land at Rotherhithe, convincing Londoners and courtiers that villagers posed an existential military threat.</p><p>Nevertheless, provenance requires careful scrutiny. French chronicler Jean Froissart wrote for royal and noble courts, and this miniature was painted decades later in fifteenth-century Flanders; hence the artist depicts refined armour, tidy crowds, and a calm monarch overlooking disorderly inferiors. Cross-checked against Mile End and Essex assize rolls, Source A excels at showing royal fear and negotiation rather than ordinary peasants’ actual social grievances.</p>"
           },
-          "model": "<p>Source A is highly useful for showing the balance of leverage on the eve of London’s capture in June 1381. Depicting young Richard II held safely aboard a royal barge opposite armed rebels bearing banners accurately reflects how intimidated royal advisers refused to let the king land at Rotherhithe, convincing Londoners and courtiers that villagers posed an existential military threat.</p><p>Nevertheless, provenance requires careful scrutiny. French chronicler Jean Froissart wrote for royal and noble courts, and this miniature was painted decades later in fifteenth-century Flanders; hence the artist depicts refined armour, tidy crowds, and a calm monarch overlooking disorderly inferiors. Cross-checked against Mile End and Essex assize rolls, Source A excels at showing royal fear and negotiation rather than ordinary peasants’ actual social grievances.</p>"
-        },
-        {
-          "id": "aqa_pp_l4_exam_q3",
-          "tariff": "16 marks + 4 SPaG · 25 mins (AQA Paper 2A Q4)",
-          "type": "aqa_factors_16_spag",
-          "question_type": "AQA Paper 2A Q4 Thematic Factors Essay (16m + 4 SPaG)",
-          "marks": 16,
-          "spag_marks": 4,
-          "time_minutes": 25,
-          "paperCode": "AQA Paper 2A (8145/2A/B)",
-          "inWorkbook": true,
-          "workbook_badge": "Part 1 Consolidation Spread · Q4 Essay (16m + 4 SPaG)",
-          "provenance_pill": "Part 1 Essay · Economy vs Religion & Ideas (c1170–1381)",
-          "question": "Has the economy been the main factor in causing medieval challenges to royal authority between c1170 and 1381? Explain your answer with reference to the economy and other factors.",
-          "prompt": "Analyse BOTH economic factors (King John’s scutages, Henry III’s 1258 Sicilian debts, 1351 Statute & 1381 Poll Tax) AND at least two other factors (War, Religion/Ideas, Individuals) across Part 1.",
-          "examiner_tip": "Do NOT write a quick summary conclusion! Sustain comparison throughout each paragraph: show how economic taxes interacted with war and ideas like Magna Carta or John Ball.",
-          "scaffolding": [
-            "Paragraph 1 — The Economy (Named Factor): Track eleven scutages (1199–1215), Henry III’s 1258 third-of-estate tax demand, 1351 wage freeze, and 1381 1s Poll Tax.",
-            "Paragraph 2 — War & Government Failure: Normandy lost (1204) & Bouvines defeat (1214) destroyed John’s authority; failed French wars under Gaunt triggered the 1381 tax.",
-            "Paragraph 3 — Religion, Ideas & Individuals + Verdict: Langton & Clause 39, Simon de Montfort’s Provisions & 1265 Parliament, and John Ball’s equality preaching shaped demands—weighing how economic triggers ignited deeper political/religious grievances."
-          ],
-          "model_tiers": {
-            "tier_4m": {
-              "title": "4/16 (+1 SPaG) Simple One-Factor Narrative",
-              "score": "4 / 16 + 1 SPaG",
-              "level": "Level 1 (Basic Description)",
-              "text": "<p>Money was a big reason why people challenged English kings during the Middle Ages. King John charged his barons eleven heavy scutage taxes to pay for wars in France, which angered nobles and helped force him to seal Magna Carta at Runnymede in 1215. Later under Henry III, debts owed to the Pope also upset rich lords.</p><p>In 1381, ordinary peasants got angry because the government made every adult pay a flat Poll Tax of one shilling while freezing farm wages. Leaders like Wat Tyler marched into London to end unfair taxes, although John Ball’s sermons also encouraged freedom.</p>",
-              "verdict": "Level 1 (4/16 + 1 SPaG) — Lists basic economic examples chronologically without sustained multi-factor comparison or Part 1 breadth."
+          {
+            "id": "aqa_pp_l4_exam_q3",
+            "tariff": "16 marks + 4 SPaG · 25 mins (AQA Paper 2A Q4)",
+            "type": "aqa_factors_16_spag",
+            "question_type": "AQA Paper 2A Q4 Thematic Factors Essay (16m + 4 SPaG)",
+            "marks": 16,
+            "spag_marks": 4,
+            "time_minutes": 25,
+            "paperCode": "AQA Paper 2A (8145/2A/B)",
+            "inWorkbook": true,
+            "workbook_badge": "Part 1 Consolidation Spread · Q4 Essay (16m + 4 SPaG)",
+            "provenance_pill": "Part 1 Essay · Economy vs Religion & Ideas (c1170–1381)",
+            "question": "Has the economy been the main factor in causing medieval challenges to royal authority between c1170 and 1381? Explain your answer with reference to the economy and other factors.",
+            "prompt": "Analyse BOTH economic factors (King John’s scutages, Henry III’s 1258 Sicilian debts, 1351 Statute & 1381 Poll Tax) AND at least two other factors (War, Religion/Ideas, Individuals) across Part 1.",
+            "examiner_tip": "Do NOT write a quick summary conclusion! Sustain comparison throughout each paragraph: show how economic taxes interacted with war and ideas like Magna Carta or John Ball.",
+            "scaffolding": [
+              "Paragraph 1 — The Economy (Named Factor): Track eleven scutages (1199–1215), Henry III’s 1258 third-of-estate tax demand, 1351 wage freeze, and 1381 1s Poll Tax.",
+              "Paragraph 2 — War & Government Failure: Normandy lost (1204) & Bouvines defeat (1214) destroyed John’s authority; failed French wars under Gaunt triggered the 1381 tax.",
+              "Paragraph 3 — Religion, Ideas & Individuals + Verdict: Langton & Clause 39, Simon de Montfort’s Provisions & 1265 Parliament, and John Ball’s equality preaching shaped demands—weighing how economic triggers ignited deeper political/religious grievances."
+            ],
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4/16 (+1 SPaG) Simple One-Factor Narrative",
+                "score": "4 / 16 + 1 SPaG",
+                "level": "Level 1 (Basic Description)",
+                "text": "<p>Money was a big reason why people challenged English kings during the Middle Ages. King John charged his barons eleven heavy scutage taxes to pay for wars in France, which angered nobles and helped force him to seal Magna Carta at Runnymede in 1215. Later under Henry III, debts owed to the Pope also upset rich lords.</p><p>In 1381, ordinary peasants got angry because the government made every adult pay a flat Poll Tax of one shilling while freezing farm wages. Leaders like Wat Tyler marched into London to end unfair taxes, although John Ball’s sermons also encouraged freedom.</p>",
+                "verdict": "Level 1 (4/16 + 1 SPaG) — Lists basic economic examples chronologically without sustained multi-factor comparison or Part 1 breadth."
+              },
+              "tier_10m": {
+                "title": "10/16 (+3 SPaG) Clear Multi-Factor Coverage",
+                "score": "10 / 16 + 3 SPaG",
+                "level": "Level 3 (Developed Multi-Factor Analysis)",
+                "text": "<p>The economy played a major role in sparking every medieval challenge between c1170 and 1381. Under King John, eleven steep scutage levies and extortionate inheritance fees drained Anglo-Norman barons until northern nobles refused payment in 1214. Likewise, Henry III provoked barons in April 1258 by demanding a third of their income to settle papal Sicilian debts during severe English shortages. Finally, the 1351 Statute of Labourers froze village pay after the Black Death before three flat Poll Taxes culminating in 1381 pushed poor labourers into armed revolt across southern England.</p><p>However, war failures turned financial tax pain into open political crisis. John’s barons paid taxes loyally until losing Normandy in 1204 and suffering defeat at Bouvines in July 1214 left no continental gains. Similarly, costly setbacks against France under John of Gaunt drained the royal treasury before 1381, convincing ordinary taxpayers that greedy advisers wasted their silver.</p><p>Furthermore, religion, ideas, and individuals shaped how protests challenged royal power. Archbishop Stephen Langton framed 1215 grievances into Clause 39 lawful trial, Simon de Montfort forged the 1258 Provisions of Oxford and invited knights and town burgesses in 1265, and priest John Ball preached equality in 1381. Overall, economic hardship lit the immediate spark, while war failures and bold ideas turned tax strikes into lasting constitutional landmarks.</p>",
+                "verdict": "Level 3 (10/16 + 3 SPaG) — Covers Economy, War, Religion, and Individuals across 1215, 1258–65, and 1381; deeper comparative evaluation secures Level 4."
+              },
+              "tier_16m": {
+                "title": "16/16 (+4 SPaG) Sustained Comparative Factor Essay",
+                "score": "16 / 16 + 4 SPaG",
+                "level": "Level 4 (Complex Multi-Factor Judgement)",
+                "text": "<p>Economic pressure repeatedly acted as the sharpest immediate trigger for medieval challenges to royal authority between c1170 and 1381. English barons endured customary feudal service until King John demanded eleven heavy scutage payments alongside extortionate inheritance reliefs, uniting northern nobles in open tax refusal by 1214. The exact same financial mechanism ignited 1258 when Henry III demanded an unprecedented third of baronial revenue to settle his Sicilian debts during famine, and drove 1381 when Parliament locked down post-Black Death wages under the 1351 Statute of Labourers before taxing every adult an identical one-shilling Poll Tax despite deepening rural poverty.</p><p>Yet economic taxation rarely caused rebellion on its own; war almost always converted financial pain into political crisis. Anglo-Norman barons tolerated royal levies while warfare delivered profitable French lands, only turning against John after losing Normandy in 1204 and suffering decisive defeat at Bouvines in July 1214 ruined royal prestige. Equally, Richard II’s 1381 Poll Tax became intolerable precisely because John of Gaunt’s failing war against France bred deep humiliation and widespread distrust, just as Henry III’s costly Sicilian and Welsh military failures exposed crown incompetence to armed nobles at Oxford in 1258.</p><p>Crucially, ideas, religion, and determined individuals decided what protesters demanded instead of money alone. Around c1170, Archbishop Thomas Becket’s murder proved religious limits constrained English kingship; in 1215 Archbishop Stephen Langton guided rebel barons toward Clause 39 lawful trial rather than personal baronial vengeance; in 1258–65 Simon de Montfort responded to Poitevin favouritism by introducing knights and urban burgesses into Westminster; and in 1381 John Ball fused biblical equality with Wat Tyler’s disciplined march to demand abolition of serfdom and manorial court rolls. Although baronial charters often met quick royal betrayal, Henry’s 1225 Magna Carta reissue entered permanent law and serfdom gradually vanished after 1381. Economic grievances therefore operated consistently as the vital immediate spark, while military defeat broke crown authority and reforming ideas plus individuals turned crisis into lasting constitutional growth.</p>",
+                "verdict": "Level 4 (16/16 + 4 SPaG) — Sustained interaction across Economy, War, Religion/Ideas, and Individuals across all four Part 1 milestones with precise SPaG."
+              }
             },
-            "tier_10m": {
-              "title": "10/16 (+3 SPaG) Clear Multi-Factor Coverage",
-              "score": "10 / 16 + 3 SPaG",
-              "level": "Level 3 (Developed Multi-Factor Analysis)",
-              "text": "<p>The economy played a major role in sparking every medieval challenge between c1170 and 1381. Under King John, eleven steep scutage levies and extortionate inheritance fees drained Anglo-Norman barons until northern nobles refused payment in 1214. Likewise, Henry III provoked barons in April 1258 by demanding a third of their income to settle papal Sicilian debts during severe English shortages. Finally, the 1351 Statute of Labourers froze village pay after the Black Death before three flat Poll Taxes culminating in 1381 pushed poor labourers into armed revolt across southern England.</p><p>However, war failures turned financial tax pain into open political crisis. John’s barons paid taxes loyally until losing Normandy in 1204 and suffering defeat at Bouvines in July 1214 left no continental gains. Similarly, costly setbacks against France under John of Gaunt drained the royal treasury before 1381, convincing ordinary taxpayers that greedy advisers wasted their silver.</p><p>Furthermore, religion, ideas, and individuals shaped how protests challenged royal power. Archbishop Stephen Langton framed 1215 grievances into Clause 39 lawful trial, Simon de Montfort forged the 1258 Provisions of Oxford and invited knights and town burgesses in 1265, and priest John Ball preached equality in 1381. Overall, economic hardship lit the immediate spark, while war failures and bold ideas turned tax strikes into lasting constitutional landmarks.</p>",
-              "verdict": "Level 3 (10/16 + 3 SPaG) — Covers Economy, War, Religion, and Individuals across 1215, 1258–65, and 1381; deeper comparative evaluation secures Level 4."
-            },
-            "tier_16m": {
-              "title": "16/16 (+4 SPaG) Sustained Comparative Factor Essay",
-              "score": "16 / 16 + 4 SPaG",
-              "level": "Level 4 (Complex Multi-Factor Judgement)",
-              "text": "<p>Economic pressure repeatedly acted as the sharpest immediate trigger for medieval challenges to royal authority between c1170 and 1381. English barons endured customary feudal service until King John demanded eleven heavy scutage payments alongside extortionate inheritance reliefs, uniting northern nobles in open tax refusal by 1214. The exact same financial mechanism ignited 1258 when Henry III demanded an unprecedented third of baronial revenue to settle his Sicilian debts during famine, and drove 1381 when Parliament locked down post-Black Death wages under the 1351 Statute of Labourers before taxing every adult an identical one-shilling Poll Tax despite deepening rural poverty.</p><p>Yet economic taxation rarely caused rebellion on its own; war almost always converted financial pain into political crisis. Anglo-Norman barons tolerated royal levies while warfare delivered profitable French lands, only turning against John after losing Normandy in 1204 and suffering decisive defeat at Bouvines in July 1214 ruined royal prestige. Equally, Richard II’s 1381 Poll Tax became intolerable precisely because John of Gaunt’s failing war against France bred deep humiliation and widespread distrust, just as Henry III’s costly Sicilian and Welsh military failures exposed crown incompetence to armed nobles at Oxford in 1258.</p><p>Crucially, ideas, religion, and determined individuals decided what protesters demanded instead of money alone. Around c1170, Archbishop Thomas Becket’s murder proved religious limits constrained English kingship; in 1215 Archbishop Stephen Langton guided rebel barons toward Clause 39 lawful trial rather than personal baronial vengeance; in 1258–65 Simon de Montfort responded to Poitevin favouritism by introducing knights and urban burgesses into Westminster; and in 1381 John Ball fused biblical equality with Wat Tyler’s disciplined march to demand abolition of serfdom and manorial court rolls. Although baronial charters often met quick royal betrayal, Henry’s 1225 Magna Carta reissue entered permanent law and serfdom gradually vanished after 1381. Economic grievances therefore operated consistently as the vital immediate spark, while military defeat broke crown authority and reforming ideas plus individuals turned crisis into lasting constitutional growth.</p>",
-              "verdict": "Level 4 (16/16 + 4 SPaG) — Sustained interaction across Economy, War, Religion/Ideas, and Individuals across all four Part 1 milestones with precise SPaG."
-            }
-          },
-          "model": "<p>Economic pressure repeatedly acted as the sharpest immediate trigger for medieval challenges to royal authority between c1170 and 1381. English barons endured customary feudal service until King John demanded eleven heavy scutage payments alongside extortionate inheritance reliefs, uniting northern nobles in open tax refusal by 1214. The exact same financial mechanism ignited 1258 when Henry III demanded an unprecedented third of baronial revenue to settle his Sicilian debts during famine, and drove 1381 when Parliament locked down post-Black Death wages under the 1351 Statute of Labourers before taxing every adult an identical one-shilling Poll Tax despite deepening rural poverty.</p><p>Yet economic taxation rarely caused rebellion on its own; war almost always converted financial pain into political crisis. Anglo-Norman barons tolerated royal levies while warfare delivered profitable French lands, only turning against John after losing Normandy in 1204 and suffering decisive defeat at Bouvines in July 1214 ruined royal prestige. Equally, Richard II’s 1381 Poll Tax became intolerable precisely because John of Gaunt’s failing war against France bred deep humiliation and widespread distrust, just as Henry III’s costly Sicilian and Welsh military failures exposed crown incompetence to armed nobles at Oxford in 1258.</p><p>Crucially, ideas, religion, and determined individuals decided what protesters demanded instead of money alone. Around c1170, Archbishop Thomas Becket’s murder proved religious limits constrained English kingship; in 1215 Archbishop Stephen Langton guided rebel barons toward Clause 39 lawful trial rather than personal baronial vengeance; in 1258–65 Simon de Montfort responded to Poitevin favouritism by introducing knights and urban burgesses into Westminster; and in 1381 John Ball fused biblical equality with Wat Tyler’s disciplined march to demand abolition of serfdom and manorial court rolls. Although baronial charters often met quick royal betrayal, Henry’s 1225 Magna Carta reissue entered permanent law and serfdom gradually vanished after 1381. Economic grievances therefore operated consistently as the vital immediate spark, while military defeat broke crown authority and reforming ideas plus individuals turned crisis into lasting constitutional growth.</p>"
-        }
-      ],
+            "model": "<p>Economic pressure repeatedly acted as the sharpest immediate trigger for medieval challenges to royal authority between c1170 and 1381. English barons endured customary feudal service until King John demanded eleven heavy scutage payments alongside extortionate inheritance reliefs, uniting northern nobles in open tax refusal by 1214. The exact same financial mechanism ignited 1258 when Henry III demanded an unprecedented third of baronial revenue to settle his Sicilian debts during famine, and drove 1381 when Parliament locked down post-Black Death wages under the 1351 Statute of Labourers before taxing every adult an identical one-shilling Poll Tax despite deepening rural poverty.</p><p>Yet economic taxation rarely caused rebellion on its own; war almost always converted financial pain into political crisis. Anglo-Norman barons tolerated royal levies while warfare delivered profitable French lands, only turning against John after losing Normandy in 1204 and suffering decisive defeat at Bouvines in July 1214 ruined royal prestige. Equally, Richard II’s 1381 Poll Tax became intolerable precisely because John of Gaunt’s failing war against France bred deep humiliation and widespread distrust, just as Henry III’s costly Sicilian and Welsh military failures exposed crown incompetence to armed nobles at Oxford in 1258.</p><p>Crucially, ideas, religion, and determined individuals decided what protesters demanded instead of money alone. Around c1170, Archbishop Thomas Becket’s murder proved religious limits constrained English kingship; in 1215 Archbishop Stephen Langton guided rebel barons toward Clause 39 lawful trial rather than personal baronial vengeance; in 1258–65 Simon de Montfort responded to Poitevin favouritism by introducing knights and urban burgesses into Westminster; and in 1381 John Ball fused biblical equality with Wat Tyler’s disciplined march to demand abolition of serfdom and manorial court rolls. Although baronial charters often met quick royal betrayal, Henry’s 1225 Magna Carta reissue entered permanent law and serfdom gradually vanished after 1381. Economic grievances therefore operated consistently as the vital immediate spark, while military defeat broke crown authority and reforming ideas plus individuals turned crisis into lasting constitutional growth.</p>"
+          }
+        ]
+      },
       "teacher_notes": {
         "primer": "In KT 1.4, pupils investigate how post-Black Death economic pressure (1351 Statute of Labourers), three Poll Taxes, and John Ball’s egalitarian preaching sparked the 1381 Peasants’ Revolt, comparing Mile End concessions with Smithfield’s sudden collapse and long-term abandonment of serfdom.",
         "curriculum_link": "Part 1: Challenging authority and feudalism — Medieval revolt and royal authority: the social, economic and political causes of the Peasants Revolt; actions by rebels and government; impact of the Peasants’ Revolt.",
@@ -5126,19 +5146,19 @@ const UNIT_DATA = {
               "kicker": "KT 1.4 • POLL TAX & JOHN BALL",
               "steps": [
                 {
-                  "label": "Poll Tax & Jo…",
+                  "label": "Poll Tax & Ball",
                   "sub1": "1377–1381",
-                  "sub2": "1381 flat 1s Poll…"
+                  "sub2": "1381 1s Poll Tax"
                 },
                 {
                   "label": "Key Trigger",
-                  "sub1": "John Ball, John o…",
-                  "sub2": "1s Flat Tax · Bal…"
+                  "sub1": "Ball, Gaunt & Essex",
+                  "sub2": "1s Tax · Ball Sermon"
                 },
                 {
                   "label": "Shift / Impact",
-                  "sub1": "Across Kent and E…",
-                  "sub2": "Social, economic…"
+                  "sub1": "Kent & Essex rose",
+                  "sub2": "Revolt causes mount"
                 }
               ]
             }
@@ -5182,7 +5202,7 @@ const UNIT_DATA = {
               "rightHeader": "✗ CROWN / STATE RESPONSE",
               "leftItems": [
                 {
-                  "title": "Wat Tyler, Walworth…",
+                  "title": "Tyler, Walworth & King",
                   "sub": "Walworth Strikes Tyler"
                 },
                 {
@@ -5193,7 +5213,7 @@ const UNIT_DATA = {
               "rightItems": [
                 {
                   "title": "Immediate Action",
-                  "sub": "Richard II deflects arc…"
+                  "sub": "Richard defused archers"
                 },
                 {
                   "title": "Wider Constraint",
@@ -6083,143 +6103,148 @@ const UNIT_DATA = {
           }
         ]
       },
-      "exam_practice": [
-        {
-          "id": "aqa_pp_l5_exam_q1",
-          "tariff": "8 marks · 10 mins (AQA Paper 2A Q1)",
-          "type": "aqa_utility_8",
-          "question_type": "AQA Paper 2A Q1 Source Utility (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/B)",
-          "inWorkbook": true,
-          "workbook_badge": "Workbook Task A · Q1 Source Utility (8m)",
-          "provenance_pill": "Source C · Pilgrimage of Grace Procession Plate (1536 Scene)",
-          "question": "How useful is Source C to a historian studying the nature and support of the 1536 Pilgrimage of Grace?",
-          "source_stimuli": [
-            {
-              "label": "Source C",
-              "image": "/images/aqa_power_people/l05_s3_pilgrimage_ricketts.jpg",
-              "caption": "Illustration of northern clergy, gentry, and commons carrying Five Wounds and IHS banners in 1536."
-            }
-          ],
-          "prompt": "Assess BOTH what the image reveals about religion and cross-class support AND how its late-Victorian date (not 1536) shapes provenance.",
-          "examiner_tip": "Spot immediately that Ricketts drew this centuries after 1536; explain why it helps show groups and banners yet lacks contemporary eyewitness authority.",
-          "scaffolding": [
-            "Content Utility: Shows monks/priests carrying Five Wounds & IHS banners alongside armed gentry and ordinary villagers—proving cross-class religious appeal.",
-            "Provenance & Context: Created by 19th-century illustrator Charles Ricketts (not a Tudor eyewitness); corroborates Pontefract Articles & 30,000-strong coalitional discipline, though misses economic tax gripes like Statute of Uses."
-          ],
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Simple Description",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Surface Content)",
-              "text": "<p>Source C is useful because it shows monks, priests, armed gentlemen, and ordinary villagers walking together carrying Christian flags during the 1536 Pilgrimage of Grace. This shows how shared religious faith united different northern groups against closing monasteries.</p>",
-              "verdict": "Level 1 (2/8) — Basic description of scene without addressing provenance or historical context."
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2A (8145/2A/B) Exam Practice",
+        "tariff": "8 marks · 10 mins (AQA Paper 2A Q1) + 8 marks · 10 mins (AQA Paper 2A Q2) + 8 marks · 10 mins (AQA Paper 2A Q3)",
+        "paper_code": "8145/2A/B",
+        "questions": [
+          {
+            "id": "aqa_pp_l5_exam_q1",
+            "tariff": "8 marks · 10 mins (AQA Paper 2A Q1)",
+            "type": "aqa_utility_8",
+            "question_type": "AQA Paper 2A Q1 Source Utility (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/B)",
+            "inWorkbook": true,
+            "workbook_badge": "Workbook Task A · Q1 Source Utility (8m)",
+            "provenance_pill": "Source C · Pilgrimage of Grace Procession Plate (1536 Scene)",
+            "question": "How useful is Source C to a historian studying the nature and support of the 1536 Pilgrimage of Grace?",
+            "source_stimuli": [
+              {
+                "label": "Source C",
+                "image": "/images/aqa_power_people/l05_s3_pilgrimage_ricketts.jpg",
+                "caption": "Illustration of northern clergy, gentry, and commons carrying Five Wounds and IHS banners in 1536."
+              }
+            ],
+            "prompt": "Assess BOTH what the image reveals about religion and cross-class support AND how its late-Victorian date (not 1536) shapes provenance.",
+            "examiner_tip": "Spot immediately that Ricketts drew this centuries after 1536; explain why it helps show groups and banners yet lacks contemporary eyewitness authority.",
+            "scaffolding": [
+              "Content Utility: Shows monks/priests carrying Five Wounds & IHS banners alongside armed gentry and ordinary villagers—proving cross-class religious appeal.",
+              "Provenance & Context: Created by 19th-century illustrator Charles Ricketts (not a Tudor eyewitness); corroborates Pontefract Articles & 30,000-strong coalitional discipline, though misses economic tax gripes like Statute of Uses."
+            ],
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Description",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Surface Content)",
+                "text": "<p>Source C is useful because it shows monks, priests, armed gentlemen, and ordinary villagers walking together carrying Christian flags during the 1536 Pilgrimage of Grace. This shows how shared religious faith united different northern groups against closing monasteries.</p>",
+                "verdict": "Level 1 (2/8) — Basic description of scene without addressing provenance or historical context."
+              },
+              "tier_5m": {
+                "title": "5/8 Clear Content + Provenance",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Content + Provenance)",
+                "text": "<p>Source C is useful because it illustrates the disciplined, cross-class nature of the 1536 northern rising. Showing priests holding crucifixes alongside Five Wounds banners, armed gentlemen on horseback, and barefoot commons accurately reflects how Robert Aske united local gentry and peasants around defending the Church after 376 smaller monasteries closed.</p><p>However, its provenance limits its weight as primary evidence because Charles Ricketts drew it in the nineteenth century, three centuries after 1536. While it faithfully portrays religious unity, it tells historians less about hidden economic causes like 1535–36 bad harvests or noble hatred of Cromwell’s Statute of Uses.</p>",
+                "verdict": "Level 3 (5/8) — Evaluates visual utility and Victorian provenance gap; sharper Tudor context hits Level 4."
+              },
+              "tier_8m": {
+                "title": "8/8 Sustained Utility Analysis",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (Content + Provenance + Context)",
+                "text": "<p>Source C is useful mainly for capturing how the 1536 Pilgrimage of Grace projected itself as an orderly sacred alliance across social classes. Depicting monks and parish priests bearing Five Wounds and IHS banners alongside armed horsemen and northern villagers reflects eyewitness records of Aske’s 30,000-strong disciplined host restoring expelled religious orders without looting across Yorkshire.</p><p>Yet provenance severely limits Source C as direct Tudor evidence. Created by illustrator Charles Ricketts over three hundred years after 1536, it offers Victorian hindsight rather than an original participant’s view and emphasises pious pageantry over messy political and economic tensions—such as gentry fury at Thomas Cromwell’s Statute of Uses, fears of enclosure, or Henry VIII’s tactical Doncaster deceit that led to 216 executions in 1537.</p>",
+                "verdict": "Level 4 (8/8) — Integrates religious symbolism, cross-class coalitional accuracy, hindsight provenance critique, and 1536–37 context."
+              }
             },
-            "tier_5m": {
-              "title": "5/8 Clear Content + Provenance",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Content + Provenance)",
-              "text": "<p>Source C is useful because it illustrates the disciplined, cross-class nature of the 1536 northern rising. Showing priests holding crucifixes alongside Five Wounds banners, armed gentlemen on horseback, and barefoot commons accurately reflects how Robert Aske united local gentry and peasants around defending the Church after 376 smaller monasteries closed.</p><p>However, its provenance limits its weight as primary evidence because Charles Ricketts drew it in the nineteenth century, three centuries after 1536. While it faithfully portrays religious unity, it tells historians less about hidden economic causes like 1535–36 bad harvests or noble hatred of Cromwell’s Statute of Uses.</p>",
-              "verdict": "Level 3 (5/8) — Evaluates visual utility and Victorian provenance gap; sharper Tudor context hits Level 4."
-            },
-            "tier_8m": {
-              "title": "8/8 Sustained Utility Analysis",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (Content + Provenance + Context)",
-              "text": "<p>Source C is useful mainly for capturing how the 1536 Pilgrimage of Grace projected itself as an orderly sacred alliance across social classes. Depicting monks and parish priests bearing Five Wounds and IHS banners alongside armed horsemen and northern villagers reflects eyewitness records of Aske’s 30,000-strong disciplined host restoring expelled religious orders without looting across Yorkshire.</p><p>Yet provenance severely limits Source C as direct Tudor evidence. Created by illustrator Charles Ricketts over three hundred years after 1536, it offers Victorian hindsight rather than an original participant’s view and emphasises pious pageantry over messy political and economic tensions—such as gentry fury at Thomas Cromwell’s Statute of Uses, fears of enclosure, or Henry VIII’s tactical Doncaster deceit that led to 216 executions in 1537.</p>",
-              "verdict": "Level 4 (8/8) — Integrates religious symbolism, cross-class coalitional accuracy, hindsight provenance critique, and 1536–37 context."
-            }
+            "model": "<p>Source C is useful mainly for capturing how the 1536 Pilgrimage of Grace projected itself as an orderly sacred alliance across social classes. Depicting monks and parish priests bearing Five Wounds and IHS banners alongside armed horsemen and northern villagers reflects eyewitness records of Aske’s 30,000-strong disciplined host restoring expelled religious orders without looting across Yorkshire.</p><p>Yet provenance severely limits Source C as direct Tudor evidence. Created by illustrator Charles Ricketts over three hundred years after 1536, it offers Victorian hindsight rather than an original participant’s view and emphasises pious pageantry over messy political and economic tensions—such as gentry fury at Thomas Cromwell’s Statute of Uses, fears of enclosure, or Henry VIII’s tactical Doncaster deceit that led to 216 executions in 1537.</p>"
           },
-          "model": "<p>Source C is useful mainly for capturing how the 1536 Pilgrimage of Grace projected itself as an orderly sacred alliance across social classes. Depicting monks and parish priests bearing Five Wounds and IHS banners alongside armed horsemen and northern villagers reflects eyewitness records of Aske’s 30,000-strong disciplined host restoring expelled religious orders without looting across Yorkshire.</p><p>Yet provenance severely limits Source C as direct Tudor evidence. Created by illustrator Charles Ricketts over three hundred years after 1536, it offers Victorian hindsight rather than an original participant’s view and emphasises pious pageantry over messy political and economic tensions—such as gentry fury at Thomas Cromwell’s Statute of Uses, fears of enclosure, or Henry VIII’s tactical Doncaster deceit that led to 216 executions in 1537.</p>"
-        },
-        {
-          "id": "aqa_pp_l5_exam_q2",
-          "tariff": "8 marks · 10 mins (AQA Paper 2A Q2)",
-          "type": "aqa_significance_8",
-          "question_type": "AQA Paper 2A Q2 Significance (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/B)",
-          "inWorkbook": false,
-          "question": "Explain the significance of the Pilgrimage of Grace (1536) for royal authority and the Crown.",
-          "prompt": "Explain short-term terror/weakness (30,000 vs 8,000 without standing army, Doncaster truce) AND long-term strengthening of royal control (216 hangings, Council of the North, total dissolution by 1540).",
-          "examiner_tip": "Do NOT narrate how the rising moved from Louth to Doncaster—focus 75% on what it proved about Tudor royal vulnerability and Henry’s response.",
-          "scaffolding": [
-            "Short-Term Implications (Oct–Dec 1536): Exposed Crown weakness (no standing army; Norfolk outnumbered 30,000 vs 8,000), forcing humiliating Doncaster talks.",
-            "Long-Term Royal Strengthening (1537–1540): Betrayal after Bigod’s revolt killed 216, built a stronger Council of the North, and accelerated final monastic closures by 1540."
-          ],
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Simple Narrative",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Basic Recall)",
-              "text": "<p>The Pilgrimage of Grace happened in October 1536 when Yorkshire lawyer Robert Aske led 30,000 northern people against King Henry VIII closing monasteries. Outnumbered, Henry deceived them into going home with a pardon before executing 216 rebels across northern towns.</p>",
-              "verdict": "Level 1 (2/8) — Basic story without analysing implications for royal authority."
+          {
+            "id": "aqa_pp_l5_exam_q2",
+            "tariff": "8 marks · 10 mins (AQA Paper 2A Q2)",
+            "type": "aqa_significance_8",
+            "question_type": "AQA Paper 2A Q2 Significance (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/B)",
+            "inWorkbook": false,
+            "question": "Explain the significance of the Pilgrimage of Grace (1536) for royal authority and the Crown.",
+            "prompt": "Explain short-term terror/weakness (30,000 vs 8,000 without standing army, Doncaster truce) AND long-term strengthening of royal control (216 hangings, Council of the North, total dissolution by 1540).",
+            "examiner_tip": "Do NOT narrate how the rising moved from Louth to Doncaster—focus 75% on what it proved about Tudor royal vulnerability and Henry’s response.",
+            "scaffolding": [
+              "Short-Term Implications (Oct–Dec 1536): Exposed Crown weakness (no standing army; Norfolk outnumbered 30,000 vs 8,000), forcing humiliating Doncaster talks.",
+              "Long-Term Royal Strengthening (1537–1540): Betrayal after Bigod’s revolt killed 216, built a stronger Council of the North, and accelerated final monastic closures by 1540."
+            ],
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Narrative",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Basic Recall)",
+                "text": "<p>The Pilgrimage of Grace happened in October 1536 when Yorkshire lawyer Robert Aske led 30,000 northern people against King Henry VIII closing monasteries. Outnumbered, Henry deceived them into going home with a pardon before executing 216 rebels across northern towns.</p>",
+                "verdict": "Level 1 (2/8) — Basic story without analysing implications for royal authority."
+              },
+              "tier_5m": {
+                "title": "5/8 Clear Dual Impact",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Short & Long-Term Implications)",
+                "text": "<p>In the short term, the Pilgrimage of Grace exposed serious weakness in Tudor royal authority. Because Henry VIII possessed no permanent army, the Duke of Norfolk’s 8,000 unpaid troops could not defeat 30,000 disciplined northern pilgrims, forcing the Crown to accept the Pontefract Articles temporarily and issue a pardon at Doncaster in December 1536.</p><p>In the long term, however, Henry’s brutal response left royal power stronger than ever across the North. Exploiting Sir Francis Bigod’s small 1537 rising, Henry hanged 216 rebels including Robert Aske, expanded the Council of the North to police the region, and dissolved every remaining great abbey by 1540.</p>",
+                "verdict": "Level 3 (5/8) — Explains both Crown vulnerability in 1536 and tighter regional control afterward."
+              },
+              "tier_8m": {
+                "title": "8/8 Sustained Political Evaluation",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (Short & Long-Term Significance)",
+                "text": "<p>In the short term, the Pilgrimage of Grace proved how fragile Tudor kingship remained whenever religious and economic outrage united northern gentry, clergy, and commons. Lacking any permanent standing army, Henry VIII watched 30,000 disciplined northern pilgrims outnumber Norfolk’s 8,000 unpaid royal soldiers almost four-to-one in October 1536, forcing Europe’s proudest monarch to negotiate over Aske’s twenty-four Pontefract Articles and concede temporary truce pledges.</p><p>Longer term, however, its consequence was ruthless consolidation of Tudor royal power across northern England. Once Bigod’s tiny 1537 rising gave Henry an excuse to tear up Doncaster pledges, 216 public executions—including Robert Aske hung in iron chains at York—terrified future dissenters. Far from halting reform, Henry expanded the Council of the North, broke noble independence, and dissolved all remaining abbeys by 1540.</p>",
+                "verdict": "Level 4 (8/8) — Evaluates both alarming short-term royal vulnerability and paradoxical long-term Tudor centralisation."
+              }
             },
-            "tier_5m": {
-              "title": "5/8 Clear Dual Impact",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Short & Long-Term Implications)",
-              "text": "<p>In the short term, the Pilgrimage of Grace exposed serious weakness in Tudor royal authority. Because Henry VIII possessed no permanent army, the Duke of Norfolk’s 8,000 unpaid troops could not defeat 30,000 disciplined northern pilgrims, forcing the Crown to accept the Pontefract Articles temporarily and issue a pardon at Doncaster in December 1536.</p><p>In the long term, however, Henry’s brutal response left royal power stronger than ever across the North. Exploiting Sir Francis Bigod’s small 1537 rising, Henry hanged 216 rebels including Robert Aske, expanded the Council of the North to police the region, and dissolved every remaining great abbey by 1540.</p>",
-              "verdict": "Level 3 (5/8) — Explains both Crown vulnerability in 1536 and tighter regional control afterward."
-            },
-            "tier_8m": {
-              "title": "8/8 Sustained Political Evaluation",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (Short & Long-Term Significance)",
-              "text": "<p>In the short term, the Pilgrimage of Grace proved how fragile Tudor kingship remained whenever religious and economic outrage united northern gentry, clergy, and commons. Lacking any permanent standing army, Henry VIII watched 30,000 disciplined northern pilgrims outnumber Norfolk’s 8,000 unpaid royal soldiers almost four-to-one in October 1536, forcing Europe’s proudest monarch to negotiate over Aske’s twenty-four Pontefract Articles and concede temporary truce pledges.</p><p>Longer term, however, its consequence was ruthless consolidation of Tudor royal power across northern England. Once Bigod’s tiny 1537 rising gave Henry an excuse to tear up Doncaster pledges, 216 public executions—including Robert Aske hung in iron chains at York—terrified future dissenters. Far from halting reform, Henry expanded the Council of the North, broke noble independence, and dissolved all remaining abbeys by 1540.</p>",
-              "verdict": "Level 4 (8/8) — Evaluates both alarming short-term royal vulnerability and paradoxical long-term Tudor centralisation."
-            }
+            "model": "<p>In the short term, the Pilgrimage of Grace proved how fragile Tudor kingship remained whenever religious and economic outrage united northern gentry, clergy, and commons. Lacking any permanent standing army, Henry VIII watched 30,000 disciplined northern pilgrims outnumber Norfolk’s 8,000 unpaid royal soldiers almost four-to-one in October 1536, forcing Europe’s proudest monarch to negotiate over Aske’s twenty-four Pontefract Articles and concede temporary truce pledges.</p><p>Longer term, however, its consequence was ruthless consolidation of Tudor royal power across northern England. Once Bigod’s tiny 1537 rising gave Henry an excuse to tear up Doncaster pledges, 216 public executions—including Robert Aske hung in iron chains at York—terrified future dissenters. Far from halting reform, Henry expanded the Council of the North, broke noble independence, and dissolved all remaining abbeys by 1540.</p>"
           },
-          "model": "<p>In the short term, the Pilgrimage of Grace proved how fragile Tudor kingship remained whenever religious and economic outrage united northern gentry, clergy, and commons. Lacking any permanent standing army, Henry VIII watched 30,000 disciplined northern pilgrims outnumber Norfolk’s 8,000 unpaid royal soldiers almost four-to-one in October 1536, forcing Europe’s proudest monarch to negotiate over Aske’s twenty-four Pontefract Articles and concede temporary truce pledges.</p><p>Longer term, however, its consequence was ruthless consolidation of Tudor royal power across northern England. Once Bigod’s tiny 1537 rising gave Henry an excuse to tear up Doncaster pledges, 216 public executions—including Robert Aske hung in iron chains at York—terrified future dissenters. Far from halting reform, Henry expanded the Council of the North, broke noble independence, and dissolved all remaining abbeys by 1540.</p>"
-        },
-        {
-          "id": "aqa_pp_l5_exam_q3",
-          "tariff": "8 marks · 10 mins (AQA Paper 2A Q3)",
-          "type": "aqa_compare_8",
-          "question_type": "AQA Paper 2A Q3 Compare Events (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/B)",
-          "inWorkbook": false,
-          "question": "Explain two ways in which the Peasants’ Revolt (1381) and the Pilgrimage of Grace (1536) were different.",
-          "prompt": "Write two developed comparison paragraphs focusing on social composition (serfs/villagers vs cross-class lords & commons) and core triggers/outcomes.",
-          "examiner_tip": "Do NOT write similarities—the question asks strictly how 1381 and 1536 were DIFFERENT.",
-          "scaffolding": [
-            "Difference 1 — Who Rebelled (Social Mix): 1381 pitted unfree villeins/peasants against lords and taxmen; 1536 united northern noblemen (Lord Darcy), gentry, monks, and villagers under lawyer Robert Aske.",
-            "Difference 2 — Religious Conservatism vs Radical Equality & Long-Term Outcomes: 1381 preached radical class equality (John Ball) and helped end serfdom long term; 1536 defended traditional Catholic abbeys and ended in stronger Crown control + 1540 total dissolution."
-          ],
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic Difference",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Simple Contrast)",
-              "text": "<p>The Peasants’ Revolt and Pilgrimage of Grace were quite different because 1381 was led by ordinary poor peasants and craftsmen marching over the Poll Tax, whereas 1536 united rich noble landowners and villagers in Yorkshire against Henry VIII’s closing of monasteries.</p>",
-              "verdict": "Level 1 (2/8) — Accurate simple contrast lacking developed explanation of social makeup and impact."
+          {
+            "id": "aqa_pp_l5_exam_q3",
+            "tariff": "8 marks · 10 mins (AQA Paper 2A Q3)",
+            "type": "aqa_compare_8",
+            "question_type": "AQA Paper 2A Q3 Compare Events (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/B)",
+            "inWorkbook": false,
+            "question": "Explain two ways in which the Peasants’ Revolt (1381) and the Pilgrimage of Grace (1536) were different.",
+            "prompt": "Write two developed comparison paragraphs focusing on social composition (serfs/villagers vs cross-class lords & commons) and core triggers/outcomes.",
+            "examiner_tip": "Do NOT write similarities—the question asks strictly how 1381 and 1536 were DIFFERENT.",
+            "scaffolding": [
+              "Difference 1 — Who Rebelled (Social Mix): 1381 pitted unfree villeins/peasants against lords and taxmen; 1536 united northern noblemen (Lord Darcy), gentry, monks, and villagers under lawyer Robert Aske.",
+              "Difference 2 — Religious Conservatism vs Radical Equality & Long-Term Outcomes: 1381 preached radical class equality (John Ball) and helped end serfdom long term; 1536 defended traditional Catholic abbeys and ended in stronger Crown control + 1540 total dissolution."
+            ],
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic Difference",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Contrast)",
+                "text": "<p>The Peasants’ Revolt and Pilgrimage of Grace were quite different because 1381 was led by ordinary poor peasants and craftsmen marching over the Poll Tax, whereas 1536 united rich noble landowners and villagers in Yorkshire against Henry VIII’s closing of monasteries.</p>",
+                "verdict": "Level 1 (2/8) — Accurate simple contrast lacking developed explanation of social makeup and impact."
+              },
+              "tier_5m": {
+                "title": "5/8 Clear Dual Differences",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Two Developed Differences)",
+                "text": "<p>First, the two rebellions differed sharply in their social leadership and unity. In 1381, unfree serfs and artisans under Wat Tyler marched to destroy lords’ manorial rolls and demanded an end to noble lordship. In contrast, the 1536 Pilgrimage of Grace forged a cross-class conservative alliance led by gentleman lawyer Robert Aske and northern nobles like Lord Darcy alongside ordinary villagers.</p><p>Second, their religious aims and long-term impact were quite opposite. Whereas 1381 preacher John Ball attacked Church wealth and bishops, 1536 pilgrims carried the Five Wounds banner specifically to restore dissolved abbeys—only to accelerate total dissolution by 1540, unlike 1381 which helped end Poll Taxes and serfdom.</p>",
+                "verdict": "Level 3 (5/8) — Clear contrasts on class alliances, Church aims, and outcomes."
+              },
+              "tier_8m": {
+                "title": "8/8 Sustained Analytical Differences",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (Dual Second-Order Contrasts)",
+                "text": "<p>First, the rebellions differed fundamentally in social alliances and attitude toward hierarchy. In 1381, Wat Tyler and John Ball challenged the entire feudal pyramid—murdering John of Gaunt’s ministers, burning court rolls, and asking \"who was then the gentleman?\" By contrast, Robert Aske’s 1536 Pilgrimage of Grace was a broad conservative coalition joining northern peers like Lord Darcy with monks and peasants, explicitly swearing to defend \"true\" nobility against Cromwell’s \"low-born\" policies.</p><p>Second, they differed starkly in geographical focus and long-term success. Whereas 1381 rebels stormed into London itself to extract Mile End charters—ultimately killing Poll Taxes and accelerating serfdom’s disappearance—Aske halted at Doncaster on royal promises, sparing London. That restraint let Henry VIII kill 216 northern rebels in 1537, strengthen the Council of the North, and shut every remaining monastery by 1540.</p>",
+                "verdict": "Level 4 (8/8) — Compares class-conflict vs cross-class conservatism alongside strategic London capture vs Doncaster halt & opposing legacies."
+              }
             },
-            "tier_5m": {
-              "title": "5/8 Clear Dual Differences",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Two Developed Differences)",
-              "text": "<p>First, the two rebellions differed sharply in their social leadership and unity. In 1381, unfree serfs and artisans under Wat Tyler marched to destroy lords’ manorial rolls and demanded an end to noble lordship. In contrast, the 1536 Pilgrimage of Grace forged a cross-class conservative alliance led by gentleman lawyer Robert Aske and northern nobles like Lord Darcy alongside ordinary villagers.</p><p>Second, their religious aims and long-term impact were quite opposite. Whereas 1381 preacher John Ball attacked Church wealth and bishops, 1536 pilgrims carried the Five Wounds banner specifically to restore dissolved abbeys—only to accelerate total dissolution by 1540, unlike 1381 which helped end Poll Taxes and serfdom.</p>",
-              "verdict": "Level 3 (5/8) — Clear contrasts on class alliances, Church aims, and outcomes."
-            },
-            "tier_8m": {
-              "title": "8/8 Sustained Analytical Differences",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (Dual Second-Order Contrasts)",
-              "text": "<p>First, the rebellions differed fundamentally in social alliances and attitude toward hierarchy. In 1381, Wat Tyler and John Ball challenged the entire feudal pyramid—murdering John of Gaunt’s ministers, burning court rolls, and asking \"who was then the gentleman?\" By contrast, Robert Aske’s 1536 Pilgrimage of Grace was a broad conservative coalition joining northern peers like Lord Darcy with monks and peasants, explicitly swearing to defend \"true\" nobility against Cromwell’s \"low-born\" policies.</p><p>Second, they differed starkly in geographical focus and long-term success. Whereas 1381 rebels stormed into London itself to extract Mile End charters—ultimately killing Poll Taxes and accelerating serfdom’s disappearance—Aske halted at Doncaster on royal promises, sparing London. That restraint let Henry VIII kill 216 northern rebels in 1537, strengthen the Council of the North, and shut every remaining monastery by 1540.</p>",
-              "verdict": "Level 4 (8/8) — Compares class-conflict vs cross-class conservatism alongside strategic London capture vs Doncaster halt & opposing legacies."
-            }
-          },
-          "model": "<p>First, the rebellions differed fundamentally in social alliances and attitude toward hierarchy. In 1381, Wat Tyler and John Ball challenged the entire feudal pyramid—murdering John of Gaunt’s ministers, burning court rolls, and asking \"who was then the gentleman?\" By contrast, Robert Aske’s 1536 Pilgrimage of Grace was a broad conservative coalition joining northern peers like Lord Darcy with monks and peasants, explicitly swearing to defend \"true\" nobility against Cromwell’s \"low-born\" policies.</p><p>Second, they differed starkly in geographical focus and long-term success. Whereas 1381 rebels stormed into London itself to extract Mile End charters—ultimately killing Poll Taxes and accelerating serfdom’s disappearance—Aske halted at Doncaster on royal promises, sparing London. That restraint let Henry VIII kill 216 northern rebels in 1537, strengthen the Council of the North, and shut every remaining monastery by 1540.</p>"
-        }
-      ],
+            "model": "<p>First, the rebellions differed fundamentally in social alliances and attitude toward hierarchy. In 1381, Wat Tyler and John Ball challenged the entire feudal pyramid—murdering John of Gaunt’s ministers, burning court rolls, and asking \"who was then the gentleman?\" By contrast, Robert Aske’s 1536 Pilgrimage of Grace was a broad conservative coalition joining northern peers like Lord Darcy with monks and peasants, explicitly swearing to defend \"true\" nobility against Cromwell’s \"low-born\" policies.</p><p>Second, they differed starkly in geographical focus and long-term success. Whereas 1381 rebels stormed into London itself to extract Mile End charters—ultimately killing Poll Taxes and accelerating serfdom’s disappearance—Aske halted at Doncaster on royal promises, sparing London. That restraint let Henry VIII kill 216 northern rebels in 1537, strengthen the Council of the North, and shut every remaining monastery by 1540.</p>"
+          }
+        ]
+      },
       "teacher_notes": {
         "primer": "In KT 2.1, pupils shift from medieval challenges to Tudor royal authority, examining why religious dissolution, bad harvests, enclosure fears, and Cromwell’s Statute of Uses sparked the 30,000-strong 1536 Pilgrimage of Grace before Henry’s tactical Doncaster deceit crushed northern independence.",
         "curriculum_link": "Part 2: Challenging royal authority — Popular uprisings against the Crown: the social, economic, religious and political causes of the Pilgrimage of Grace; the implications for royal authority; Henry VIII and his government’s reaction and the impact of the uprising.",
@@ -6315,19 +6340,19 @@ const UNIT_DATA = {
               "kicker": "KT 2.1 • FOUR CAUSE STRANDS",
               "steps": [
                 {
-                  "label": "Four Cause St…",
+                  "label": "4 Cause Strands",
                   "sub1": "Oct 1536",
-                  "sub2": "Harvests, enclosu…"
+                  "sub2": "Harvests & enclosure"
                 },
                 {
                   "label": "Key Trigger",
-                  "sub1": "Robert Aske & Nor…",
-                  "sub2": "Louth → Aske (30,…"
+                  "sub1": "Aske & North Lords",
+                  "sub2": "Louth → 30,000 Aske"
                 },
                 {
                   "label": "Shift / Impact",
-                  "sub1": "Marching under sa…",
-                  "sub2": "Social, economic,…"
+                  "sub1": "Sacred banners march",
+                  "sub2": "Four Pilgrimage causes"
                 }
               ]
             }
@@ -6371,12 +6396,12 @@ const UNIT_DATA = {
               "rightHeader": "✗ CROWN / STATE RESPONSE",
               "leftItems": [
                 {
-                  "title": "Henry VIII, Norfolk…",
+                  "title": "Henry, Norfolk & Aske",
                   "sub": "24 Pontefract Articles"
                 },
                 {
                   "title": "Core Demand",
-                  "sub": "Doncaster truce, 24 Pon…"
+                  "sub": "Doncaster truce & 24 Articles"
                 }
               ],
               "rightItems": [
@@ -7272,144 +7297,149 @@ const UNIT_DATA = {
           }
         ]
       },
-      "exam_practice": [
-        {
-          "id": "aqa_pp_l6_exam_q1",
-          "tariff": "8 marks · 10 mins (AQA Paper 2A Q2)",
-          "type": "aqa_significance_8",
-          "question_type": "AQA Paper 2A Q2 Significance (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/B)",
-          "inWorkbook": true,
-          "workbook_badge": "Workbook Task B · Q2 Significance (8m)",
-          "provenance_pill": "Focus · The New Model Army (1645–1650s)",
-          "question": "Explain the significance of the New Model Army in shifting the balance of power in Britain between 1645 and 1660.",
-          "prompt": "Explain BOTH its immediate military significance in winning the Civil War (Naseby 1645) AND its political/social significance (meritocracy, Putney Debates, trying Charles I).",
-          "examiner_tip": "Do NOT just describe battles! Link merit-based red-coat discipline at Naseby directly to soldiers demanding political votes and Pride’s Purge.",
-          "scaffolding": [
-            "Short-Term Military Impact (1645–46): Merit-promoted, regularly paid soldiers under Fairfax and Cromwell shattered Charles I’s Cavaliers at Naseby (1645) where amateur militias failed.",
-            "Longer Political Significance (1647–60): Ordinary artisans promoted as officers became political thinkers—challenging conservative MPs at the 1647 Putney Debates, purging Parliament, and trying Charles I in 1649."
-          ],
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Simple Description",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Basic Facts)",
-              "text": "<p>The New Model Army was Parliament’s new disciplined army in 1645 led by Oliver Cromwell and Captain-General Thomas Fairfax. The soldiers wore smart red coats, received regular taxpayers’ pay, banned looting, and decisively beat King Charles I’s Cavaliers at the Battle of Naseby.</p>",
-              "verdict": "Level 1 (2/8) — Simple descriptive narrative without explaining short- or long-term significance."
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2A (8145/2A/B) Exam Practice",
+        "tariff": "8 marks · 10 mins (AQA Paper 2A Q2) + 8 marks · 10 mins (AQA Paper 2A Q1) + 8 marks · 10 mins (AQA Paper 2A Q3)",
+        "paper_code": "8145/2A/B",
+        "questions": [
+          {
+            "id": "aqa_pp_l6_exam_q1",
+            "tariff": "8 marks · 10 mins (AQA Paper 2A Q2)",
+            "type": "aqa_significance_8",
+            "question_type": "AQA Paper 2A Q2 Significance (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/B)",
+            "inWorkbook": true,
+            "workbook_badge": "Workbook Task B · Q2 Significance (8m)",
+            "provenance_pill": "Focus · The New Model Army (1645–1650s)",
+            "question": "Explain the significance of the New Model Army in shifting the balance of power in Britain between 1645 and 1660.",
+            "prompt": "Explain BOTH its immediate military significance in winning the Civil War (Naseby 1645) AND its political/social significance (meritocracy, Putney Debates, trying Charles I).",
+            "examiner_tip": "Do NOT just describe battles! Link merit-based red-coat discipline at Naseby directly to soldiers demanding political votes and Pride’s Purge.",
+            "scaffolding": [
+              "Short-Term Military Impact (1645–46): Merit-promoted, regularly paid soldiers under Fairfax and Cromwell shattered Charles I’s Cavaliers at Naseby (1645) where amateur militias failed.",
+              "Longer Political Significance (1647–60): Ordinary artisans promoted as officers became political thinkers—challenging conservative MPs at the 1647 Putney Debates, purging Parliament, and trying Charles I in 1649."
+            ],
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Description",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Basic Facts)",
+                "text": "<p>The New Model Army was Parliament’s new disciplined army in 1645 led by Oliver Cromwell and Captain-General Thomas Fairfax. The soldiers wore smart red coats, received regular taxpayers’ pay, banned looting, and decisively beat King Charles I’s Cavaliers at the Battle of Naseby.</p>",
+                "verdict": "Level 1 (2/8) — Simple descriptive narrative without explaining short- or long-term significance."
+              },
+              "tier_5m": {
+                "title": "5/8 Military + Political Link",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Developed Significance)",
+                "text": "<p>In the short term, the New Model Army was militarily decisive because it finally allowed Parliament to defeat Charles I after years of deadlock. Created through the 1645 Self-Denying Ordinance under Thomas Fairfax and Oliver Cromwell, its 22,000 troops received regular red-coat pay, strict anti-looting rules, and promotion by merit rather than noble birth—routing Cavaliers at Naseby in June 1645.</p><p>In the longer term, the army proved politically transformative between 1646 and 1660. Because Cromwell promoted artisans and yeomen as \"russet-coated captains,\" ordinary soldiers discussed politics seriously—demanding manhood suffrage at Putney (1647), purging MPs in 1648, and putting Charles I on trial.</p>",
+                "verdict": "Level 3 (5/8) — Connects 1645 military innovation to 1647–49 political radicalism clearly."
+              },
+              "tier_8m": {
+                "title": "8/8 Sustained Analytical Significance",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (Short & Long-Term Significance)",
+                "text": "<p>In the short term, forging the New Model Army under February 1645’s Self-Denying Ordinance broke Parliament’s military stalemate by building Britain’s first national, disciplined standing army. Led by Captain-General Thomas Fairfax and Oliver Cromwell, 22,000 regularly paid red-coats enforced strict anti-looting discipline and ended timid noble command—decisively shattering Charles I’s Cavaliers at Naseby in June 1645 and forcing his eventual surrender.</p><p>Longer term, its deeper constitutional significance lay in tearing down traditional social deference. Promoting capable artisans and yeomen by talent created politicised citizen-soldiers who elected trooper Agitators, backed Leveller equality at the 1647 Putney Debates, removed moderate MPs in Pride’s Purge (1648), tried and executed King Charles I in 1649, and governed Britain throughout Cromwell’s 1650s Protectorate—proving armed ordinary subjects could remake government.</p>",
+                "verdict": "Level 4 (8/8) — Analyses military revolution alongside lasting social meritocracy and constitutional army intervention."
+              }
             },
-            "tier_5m": {
-              "title": "5/8 Military + Political Link",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Developed Significance)",
-              "text": "<p>In the short term, the New Model Army was militarily decisive because it finally allowed Parliament to defeat Charles I after years of deadlock. Created through the 1645 Self-Denying Ordinance under Thomas Fairfax and Oliver Cromwell, its 22,000 troops received regular red-coat pay, strict anti-looting rules, and promotion by merit rather than noble birth—routing Cavaliers at Naseby in June 1645.</p><p>In the longer term, the army proved politically transformative between 1646 and 1660. Because Cromwell promoted artisans and yeomen as \"russet-coated captains,\" ordinary soldiers discussed politics seriously—demanding manhood suffrage at Putney (1647), purging MPs in 1648, and putting Charles I on trial.</p>",
-              "verdict": "Level 3 (5/8) — Connects 1645 military innovation to 1647–49 political radicalism clearly."
-            },
-            "tier_8m": {
-              "title": "8/8 Sustained Analytical Significance",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (Short & Long-Term Significance)",
-              "text": "<p>In the short term, forging the New Model Army under February 1645’s Self-Denying Ordinance broke Parliament’s military stalemate by building Britain’s first national, disciplined standing army. Led by Captain-General Thomas Fairfax and Oliver Cromwell, 22,000 regularly paid red-coats enforced strict anti-looting discipline and ended timid noble command—decisively shattering Charles I’s Cavaliers at Naseby in June 1645 and forcing his eventual surrender.</p><p>Longer term, its deeper constitutional significance lay in tearing down traditional social deference. Promoting capable artisans and yeomen by talent created politicised citizen-soldiers who elected trooper Agitators, backed Leveller equality at the 1647 Putney Debates, removed moderate MPs in Pride’s Purge (1648), tried and executed King Charles I in 1649, and governed Britain throughout Cromwell’s 1650s Protectorate—proving armed ordinary subjects could remake government.</p>",
-              "verdict": "Level 4 (8/8) — Analyses military revolution alongside lasting social meritocracy and constitutional army intervention."
-            }
+            "model": "<p>In the short term, forging the New Model Army under February 1645’s Self-Denying Ordinance broke Parliament’s military stalemate by building Britain’s first national, disciplined standing army. Led by Captain-General Thomas Fairfax and Oliver Cromwell, 22,000 regularly paid red-coats enforced strict anti-looting discipline and ended timid noble command—decisively shattering Charles I’s Cavaliers at Naseby in June 1645 and forcing his eventual surrender.</p><p>Longer term, its deeper constitutional significance lay in tearing down traditional social deference. Promoting capable artisans and yeomen by talent created politicised citizen-soldiers who elected trooper Agitators, backed Leveller equality at the 1647 Putney Debates, removed moderate MPs in Pride’s Purge (1648), tried and executed King Charles I in 1649, and governed Britain throughout Cromwell’s 1650s Protectorate—proving armed ordinary subjects could remake government.</p>"
           },
-          "model": "<p>In the short term, forging the New Model Army under February 1645’s Self-Denying Ordinance broke Parliament’s military stalemate by building Britain’s first national, disciplined standing army. Led by Captain-General Thomas Fairfax and Oliver Cromwell, 22,000 regularly paid red-coats enforced strict anti-looting discipline and ended timid noble command—decisively shattering Charles I’s Cavaliers at Naseby in June 1645 and forcing his eventual surrender.</p><p>Longer term, its deeper constitutional significance lay in tearing down traditional social deference. Promoting capable artisans and yeomen by talent created politicised citizen-soldiers who elected trooper Agitators, backed Leveller equality at the 1647 Putney Debates, removed moderate MPs in Pride’s Purge (1648), tried and executed King Charles I in 1649, and governed Britain throughout Cromwell’s 1650s Protectorate—proving armed ordinary subjects could remake government.</p>"
-        },
-        {
-          "id": "aqa_pp_l6_exam_q2",
-          "tariff": "8 marks · 10 mins (AQA Paper 2A Q1)",
-          "type": "aqa_utility_8",
-          "question_type": "AQA Paper 2A Q1 Source Utility (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/B)",
-          "inWorkbook": false,
-          "provenance_pill": "Source A · Van Dyck Triple Portrait of Charles I (1635–36)",
-          "question": "How useful is Source A to a historian studying Charles I’s view of monarchy before 1642?",
-          "source_stimuli": [
-            {
-              "label": "Source A",
-              "image": "/images/aqa_power_people/l06_s1_charles_i_vandyck.jpg",
-              "caption": "Anthony van Dyck, Charles I in Three Positions (Royal Collection, 1635–36)."
-            }
-          ],
-          "prompt": "Evaluate BOTH what Source A reveals visually about Divine Right confidence AND how royal studio provenance hides public unrest.",
-          "examiner_tip": "Connect the 1635–36 date directly to Charles’s Eleven Years’ Personal Rule & Ship Money.",
-          "scaffolding": [
-            "Content: Three refined poses showing Order of the Garter robes, composed authority, and self-confident majesty.",
-            "Provenance & Context: Official van Dyck court study painted for Bernini bust during Eleven Years’ Tyranny (1635–36); reveals court self-image while concealing John Hampden’s Ship Money trial & Laud’s opposition."
-          ],
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Surface Observation",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Basic Detail)",
-              "text": "<p>Source A is useful because it shows King Charles I painted in three calm poses wearing formal royal clothes and a blue Order of the Garter star. It proves how confident, dignified, and wealthy Charles wanted people to view him during the 1630s.</p>",
-              "verdict": "Level 1 (2/8) — Basic visual observation without provenance or Personal Rule context."
+          {
+            "id": "aqa_pp_l6_exam_q2",
+            "tariff": "8 marks · 10 mins (AQA Paper 2A Q1)",
+            "type": "aqa_utility_8",
+            "question_type": "AQA Paper 2A Q1 Source Utility (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/B)",
+            "inWorkbook": false,
+            "provenance_pill": "Source A · Van Dyck Triple Portrait of Charles I (1635–36)",
+            "question": "How useful is Source A to a historian studying Charles I’s view of monarchy before 1642?",
+            "source_stimuli": [
+              {
+                "label": "Source A",
+                "image": "/images/aqa_power_people/l06_s1_charles_i_vandyck.jpg",
+                "caption": "Anthony van Dyck, Charles I in Three Positions (Royal Collection, 1635–36)."
+              }
+            ],
+            "prompt": "Evaluate BOTH what Source A reveals visually about Divine Right confidence AND how royal studio provenance hides public unrest.",
+            "examiner_tip": "Connect the 1635–36 date directly to Charles’s Eleven Years’ Personal Rule & Ship Money.",
+            "scaffolding": [
+              "Content: Three refined poses showing Order of the Garter robes, composed authority, and self-confident majesty.",
+              "Provenance & Context: Official van Dyck court study painted for Bernini bust during Eleven Years’ Tyranny (1635–36); reveals court self-image while concealing John Hampden’s Ship Money trial & Laud’s opposition."
+            ],
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Surface Observation",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Basic Detail)",
+                "text": "<p>Source A is useful because it shows King Charles I painted in three calm poses wearing formal royal clothes and a blue Order of the Garter star. It proves how confident, dignified, and wealthy Charles wanted people to view him during the 1630s.</p>",
+                "verdict": "Level 1 (2/8) — Basic visual observation without provenance or Personal Rule context."
+              },
+              "tier_5m": {
+                "title": "5/8 Content + Personal Rule Context",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Content + Context)",
+                "text": "<p>Source A is useful for revealing how Charles I saw himself at the height of his Eleven Years’ Personal Rule (1629–40). Painted with serene majesty, court lace, and his blue Garter ribbon, van Dyck shows a confident monarch convinced of his Divine Right to govern without MPs. However, because it was an official court commission sent to sculptor Bernini in Rome, it gives a heavily flattered royal perspective that completely hides inland fury over Ship Money—soon exposed by John Hampden in 1637—and Presbyterian resistance in Scotland.</p>",
+                "verdict": "Level 3 (5/8) — Links studio commission directly to 1635–37 Personal Rule context."
+              },
+              "tier_8m": {
+                "title": "8/8 Full Utility Judgement",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (Content + Provenance + Context)",
+                "text": "<p>Source A is highly useful as insight into the isolated court mindset that led Charles I into conflict. Painted around 1635–36 wearing the Order of the Garter in three poised angles, the canvas displays absolute calm and cultured Divine Right confidence—showing why Charles genuinely believed he did not need Westminster MPs after locking Parliament out in 1629.</p><p>However, its provenance as an elite court painting by royal artist Sir Anthony van Dyck limits its value for measuring England’s wider political mood. Commissioned as a sculpted bust template rather than political realism, it conceals growing tax resistance culminating in John Hampden’s 1637 Ship Money trial and Puritan fury at Archbishop Laud’s reforms—divisions that shattered Charles’s rule within six years.</p>",
+                "verdict": "Level 4 (8/8) — Explains why royal idealisation helps reveal Divine Right mentality while misrepresenting broader opposition."
+              }
             },
-            "tier_5m": {
-              "title": "5/8 Content + Personal Rule Context",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Content + Context)",
-              "text": "<p>Source A is useful for revealing how Charles I saw himself at the height of his Eleven Years’ Personal Rule (1629–40). Painted with serene majesty, court lace, and his blue Garter ribbon, van Dyck shows a confident monarch convinced of his Divine Right to govern without MPs. However, because it was an official court commission sent to sculptor Bernini in Rome, it gives a heavily flattered royal perspective that completely hides inland fury over Ship Money—soon exposed by John Hampden in 1637—and Presbyterian resistance in Scotland.</p>",
-              "verdict": "Level 3 (5/8) — Links studio commission directly to 1635–37 Personal Rule context."
-            },
-            "tier_8m": {
-              "title": "8/8 Full Utility Judgement",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (Content + Provenance + Context)",
-              "text": "<p>Source A is highly useful as insight into the isolated court mindset that led Charles I into conflict. Painted around 1635–36 wearing the Order of the Garter in three poised angles, the canvas displays absolute calm and cultured Divine Right confidence—showing why Charles genuinely believed he did not need Westminster MPs after locking Parliament out in 1629.</p><p>However, its provenance as an elite court painting by royal artist Sir Anthony van Dyck limits its value for measuring England’s wider political mood. Commissioned as a sculpted bust template rather than political realism, it conceals growing tax resistance culminating in John Hampden’s 1637 Ship Money trial and Puritan fury at Archbishop Laud’s reforms—divisions that shattered Charles’s rule within six years.</p>",
-              "verdict": "Level 4 (8/8) — Explains why royal idealisation helps reveal Divine Right mentality while misrepresenting broader opposition."
-            }
+            "model": "<p>Source A is highly useful as insight into the isolated court mindset that led Charles I into conflict. Painted around 1635–36 wearing the Order of the Garter in three poised angles, the canvas displays absolute calm and cultured Divine Right confidence—showing why Charles genuinely believed he did not need Westminster MPs after locking Parliament out in 1629.</p><p>However, its provenance as an elite court painting by royal artist Sir Anthony van Dyck limits its value for measuring England’s wider political mood. Commissioned as a sculpted bust template rather than political realism, it conceals growing tax resistance culminating in John Hampden’s 1637 Ship Money trial and Puritan fury at Archbishop Laud’s reforms—divisions that shattered Charles’s rule within six years.</p>"
           },
-          "model": "<p>Source A is highly useful as insight into the isolated court mindset that led Charles I into conflict. Painted around 1635–36 wearing the Order of the Garter in three poised angles, the canvas displays absolute calm and cultured Divine Right confidence—showing why Charles genuinely believed he did not need Westminster MPs after locking Parliament out in 1629.</p><p>However, its provenance as an elite court painting by royal artist Sir Anthony van Dyck limits its value for measuring England’s wider political mood. Commissioned as a sculpted bust template rather than political realism, it conceals growing tax resistance culminating in John Hampden’s 1637 Ship Money trial and Puritan fury at Archbishop Laud’s reforms—divisions that shattered Charles’s rule within six years.</p>"
-        },
-        {
-          "id": "aqa_pp_l6_exam_q3",
-          "tariff": "8 marks · 10 mins (AQA Paper 2A Q3)",
-          "type": "aqa_compare_8",
-          "question_type": "AQA Paper 2A Q3 Compare Events (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/B)",
-          "inWorkbook": false,
-          "question": "Explain two ways in which barons’ challenges to King John (1215) and Parliament’s challenge to Charles I (1642) were different.",
-          "prompt": "Compare 1215 and 1642 directly on WHO led resistance (feudal barons vs Commons MPs & gentry) and WHAT authority replaced/checked the king (feudal Magna Carta vs Commons control of army/New Model Army).",
-          "examiner_tip": "Avoid talking about 1215 and 1642 in separate halves—make explicit direct contrasts in both paragraphs.",
-          "scaffolding": [
-            "Difference 1 — Challengers & Ideas: 1215 involved 200 feudal barons defending customary estate privileges; 1642 centred on the elected House of Commons (Pym, Hampden) asserting parliamentary authority over Divine Right and church/tax law.",
-            "Difference 2 — Religion & Military Escalation: 1215 saw barons invite a foreign French prince and quickly reissue Magna Carta; 1642 erupted over Protestant/Puritan fears (Laud) and led Parliament to forge a permanent merit-promoted national New Model Army."
-          ],
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Simple Contrast",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Basic Difference)",
-              "text": "<p>In 1215 rich feudal barons carrying swords and controlling castles fought King John over estates and taxes, whereas in 1642 elected MPs in the House of Commons like John Pym stood up to King Charles I over taxes, the church, and parliamentary rule.</p>",
-              "verdict": "Level 1 (2/8) — True simple contrast lacking developed explanation of two full points."
+          {
+            "id": "aqa_pp_l6_exam_q3",
+            "tariff": "8 marks · 10 mins (AQA Paper 2A Q3)",
+            "type": "aqa_compare_8",
+            "question_type": "AQA Paper 2A Q3 Compare Events (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/B)",
+            "inWorkbook": false,
+            "question": "Explain two ways in which barons’ challenges to King John (1215) and Parliament’s challenge to Charles I (1642) were different.",
+            "prompt": "Compare 1215 and 1642 directly on WHO led resistance (feudal barons vs Commons MPs & gentry) and WHAT authority replaced/checked the king (feudal Magna Carta vs Commons control of army/New Model Army).",
+            "examiner_tip": "Avoid talking about 1215 and 1642 in separate halves—make explicit direct contrasts in both paragraphs.",
+            "scaffolding": [
+              "Difference 1 — Challengers & Ideas: 1215 involved 200 feudal barons defending customary estate privileges; 1642 centred on the elected House of Commons (Pym, Hampden) asserting parliamentary authority over Divine Right and church/tax law.",
+              "Difference 2 — Religion & Military Escalation: 1215 saw barons invite a foreign French prince and quickly reissue Magna Carta; 1642 erupted over Protestant/Puritan fears (Laud) and led Parliament to forge a permanent merit-promoted national New Model Army."
+            ],
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Contrast",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Basic Difference)",
+                "text": "<p>In 1215 rich feudal barons carrying swords and controlling castles fought King John over estates and taxes, whereas in 1642 elected MPs in the House of Commons like John Pym stood up to King Charles I over taxes, the church, and parliamentary rule.</p>",
+                "verdict": "Level 1 (2/8) — True simple contrast lacking developed explanation of two full points."
+              },
+              "tier_5m": {
+                "title": "5/8 Clear Dual Contrasts",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Two Developed Contrasts)",
+                "text": "<p>First, the social identity and constitutional claims of the challengers differed greatly. In 1215, roughly two hundred feudal barons sought Magna Carta mainly to protect inheritance reliefs and aristocratic courts under common counsel, leaving unfree serfs excluded. By 1642, however, the elected House of Commons under John Pym and John Hampden asserted sovereign parliamentary authority to audit taxes, abolish Star Chamber, and pass the Grand Remonstrance.</p><p>Second, how each conflict ended militarily was sharply different. Whereas barons invited Prince Louis of France in 1216 before settling around young Henry III’s reissued Magna Carta, Civil War after 1642 saw Parliament create a national, merit-promoted New Model Army that shattered royalist monarchy permanently.</p>",
+                "verdict": "Level 3 (5/8) — Compares feudal baronial aims vs elected Commons authority and military outcomes cleanly."
+              },
+              "tier_8m": {
+                "title": "8/8 Sustained Second-Order Contrasts",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (Analytical Differences)",
+                "text": "<p>First, 1215 and 1642 differed fundamentally in who claimed authority to check the Crown. In 1215, resistance came from hereditary feudal barons forcing John at Runnymede to honour traditional noble counsel and property liberties—while three-quarters of villagers remained unfree serfs. By contrast, Parliament’s 1642 challenge rested on elected Commons MPs like Hampden and Pym defending representative consent against Charles I’s Divine Right claims in the 1628 Petition of Right and 1641 Grand Remonstrance.</p><p>Second, the religious stakes and military innovations diverged completely. While John’s clash with Innocent III ended through kneeling as a papal vassal in 1213, Puritan outrage against Archbishop Laud’s ceremonial Church reforms convinced 1642 Parliamentarians to break royal control over army and church altogether—leading them to forge the meritocratic New Model Army in 1645 rather than merely trusting another royal promise.</p>",
+                "verdict": "Level 4 (8/8) — Sharp comparisons bridging representative Parliament vs feudal counsel and Puritan/New Model Army revolution."
+              }
             },
-            "tier_5m": {
-              "title": "5/8 Clear Dual Contrasts",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Two Developed Contrasts)",
-              "text": "<p>First, the social identity and constitutional claims of the challengers differed greatly. In 1215, roughly two hundred feudal barons sought Magna Carta mainly to protect inheritance reliefs and aristocratic courts under common counsel, leaving unfree serfs excluded. By 1642, however, the elected House of Commons under John Pym and John Hampden asserted sovereign parliamentary authority to audit taxes, abolish Star Chamber, and pass the Grand Remonstrance.</p><p>Second, how each conflict ended militarily was sharply different. Whereas barons invited Prince Louis of France in 1216 before settling around young Henry III’s reissued Magna Carta, Civil War after 1642 saw Parliament create a national, merit-promoted New Model Army that shattered royalist monarchy permanently.</p>",
-              "verdict": "Level 3 (5/8) — Compares feudal baronial aims vs elected Commons authority and military outcomes cleanly."
-            },
-            "tier_8m": {
-              "title": "8/8 Sustained Second-Order Contrasts",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (Analytical Differences)",
-              "text": "<p>First, 1215 and 1642 differed fundamentally in who claimed authority to check the Crown. In 1215, resistance came from hereditary feudal barons forcing John at Runnymede to honour traditional noble counsel and property liberties—while three-quarters of villagers remained unfree serfs. By contrast, Parliament’s 1642 challenge rested on elected Commons MPs like Hampden and Pym defending representative consent against Charles I’s Divine Right claims in the 1628 Petition of Right and 1641 Grand Remonstrance.</p><p>Second, the religious stakes and military innovations diverged completely. While John’s clash with Innocent III ended through kneeling as a papal vassal in 1213, Puritan outrage against Archbishop Laud’s ceremonial Church reforms convinced 1642 Parliamentarians to break royal control over army and church altogether—leading them to forge the meritocratic New Model Army in 1645 rather than merely trusting another royal promise.</p>",
-              "verdict": "Level 4 (8/8) — Sharp comparisons bridging representative Parliament vs feudal counsel and Puritan/New Model Army revolution."
-            }
-          },
-          "model": "<p>First, 1215 and 1642 differed fundamentally in who claimed authority to check the Crown. In 1215, resistance came from hereditary feudal barons forcing John at Runnymede to honour traditional noble counsel and property liberties—while three-quarters of villagers remained unfree serfs. By contrast, Parliament’s 1642 challenge rested on elected Commons MPs like Hampden and Pym defending representative consent against Charles I’s Divine Right claims in the 1628 Petition of Right and 1641 Grand Remonstrance.</p><p>Second, the religious stakes and military innovations diverged completely. While John’s clash with Innocent III ended through kneeling as a papal vassal in 1213, Puritan outrage against Archbishop Laud’s ceremonial Church reforms convinced 1642 Parliamentarians to break royal control over army and church altogether—leading them to forge the meritocratic New Model Army in 1645 rather than merely trusting another royal promise.</p>"
-        }
-      ],
+            "model": "<p>First, 1215 and 1642 differed fundamentally in who claimed authority to check the Crown. In 1215, resistance came from hereditary feudal barons forcing John at Runnymede to honour traditional noble counsel and property liberties—while three-quarters of villagers remained unfree serfs. By contrast, Parliament’s 1642 challenge rested on elected Commons MPs like Hampden and Pym defending representative consent against Charles I’s Divine Right claims in the 1628 Petition of Right and 1641 Grand Remonstrance.</p><p>Second, the religious stakes and military innovations diverged completely. While John’s clash with Innocent III ended through kneeling as a papal vassal in 1213, Puritan outrage against Archbishop Laud’s ceremonial Church reforms convinced 1642 Parliamentarians to break royal control over army and church altogether—leading them to forge the meritocratic New Model Army in 1645 rather than merely trusting another royal promise.</p>"
+          }
+        ]
+      },
       "teacher_notes": {
         "primer": "In KT 2.2, pupils move to early Stuart constitutional breakdown: why James I and Charles I’s Divine Right theory clashed with growing Commons expectations, how Ship Money and Laud’s Scottish war bankrupted Eleven Years’ Personal Rule, and how creating the meritocratic New Model Army won Naseby.",
         "curriculum_link": "Part 2: Challenging royal authority — Divine Right and parliamentary authority: the causes of the English Revolution; the New Model Army.",
@@ -7505,19 +7535,19 @@ const UNIT_DATA = {
               "kicker": "KT 2.2 • SHIP MONEY & LAUD",
               "steps": [
                 {
-                  "label": "Ship Money &…",
+                  "label": "Ship Money & Laud",
                   "sub1": "1629–1640",
-                  "sub2": "Inland Ship Money…"
+                  "sub2": "1637 Ship Money trial"
                 },
                 {
                   "label": "Key Trigger",
-                  "sub1": "John Hampden & Ar…",
-                  "sub2": "Hampden 1637 · Sc…"
+                  "sub1": "Hampden & Laud",
+                  "sub2": "Hampden · Scots War"
                 },
                 {
                   "label": "Shift / Impact",
-                  "sub1": "Cornered by bankr…",
-                  "sub2": "Long-term economi…"
+                  "sub1": "Crown bankrupted",
+                  "sub2": "Long-term crisis"
                 }
               ]
             }
@@ -7561,12 +7591,12 @@ const UNIT_DATA = {
               "rightHeader": "✗ CROWN / STATE RESPONSE",
               "leftItems": [
                 {
-                  "title": "Thomas Fairfax & Ol…",
-                  "sub": "22,000 Regulars · Merit…"
+                  "title": "Fairfax & Cromwell",
+                  "sub": "22,000 Regulars · Merit"
                 },
                 {
                   "title": "Core Demand",
-                  "sub": "Taxpayer-funded standin…"
+                  "sub": "Tax-funded merit army"
                 }
               ],
               "rightItems": [
@@ -8465,144 +8495,149 @@ const UNIT_DATA = {
           }
         ]
       },
-      "exam_practice": [
-        {
-          "id": "aqa_pp_l7_exam_q1",
-          "tariff": "8 marks · 10 mins (AQA Paper 2A Q2)",
-          "type": "aqa_significance_8",
-          "question_type": "AQA Paper 2A Q2 Significance (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/B)",
-          "inWorkbook": true,
-          "workbook_badge": "Workbook Task C · Q2 Significance (8m)",
-          "provenance_pill": "Focus · Trial & Execution of Charles I (1649)",
-          "question": "Explain the significance of the trial and execution of Charles I (1649) in the changing relationship between monarch and people.",
-          "prompt": "Explain BOTH short-term shock/republican instability (1649–60 Commonwealth & Restoration) AND long-term death of Divine Right leading to the 1689 Bill of Rights.",
-          "examiner_tip": "Explain what executing an anointed king actually meant politically in 1649 and across 1660–1689 rather than simply telling the story of the trial.",
-          "scaffolding": [
-            "Short-Term Shock (1649–60): First public judicial trial and execution of an English monarch abolished monarchy for the Commonwealth republic, yet Cromwell’s military Major-Generals triggered the 1660 Restoration.",
-            "Long-Term Constitutional Transformation (1660–Present): Destroyed absolute Divine Right forever; even restored Charles II and MPs knew monarchs governed by parliamentary consent—sealed by deposing James II in 1688 and passing the 1689 Bill of Rights."
-          ],
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Narrative Summary",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Basic Recall)",
-              "text": "<p>Charles I was put on public trial for treason inside Westminster Hall in January 1649. Fifty-nine judges signed his death warrant and he was beheaded at Whitehall. Afterward General Oliver Cromwell abolished kingship and took charge as Lord Protector until 1660.</p>",
-              "verdict": "Level 1 (2/8) — Basic facts about the execution without analysing short- or long-term significance."
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2A (8145/2A/B) Exam Practice",
+        "tariff": "8 marks · 10 mins (AQA Paper 2A Q2) + 8 marks · 10 mins (AQA Paper 2A Q1) + 8 marks · 10 mins (AQA Paper 2A Q3)",
+        "paper_code": "8145/2A/B",
+        "questions": [
+          {
+            "id": "aqa_pp_l7_exam_q1",
+            "tariff": "8 marks · 10 mins (AQA Paper 2A Q2)",
+            "type": "aqa_significance_8",
+            "question_type": "AQA Paper 2A Q2 Significance (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/B)",
+            "inWorkbook": true,
+            "workbook_badge": "Workbook Task C · Q2 Significance (8m)",
+            "provenance_pill": "Focus · Trial & Execution of Charles I (1649)",
+            "question": "Explain the significance of the trial and execution of Charles I (1649) in the changing relationship between monarch and people.",
+            "prompt": "Explain BOTH short-term shock/republican instability (1649–60 Commonwealth & Restoration) AND long-term death of Divine Right leading to the 1689 Bill of Rights.",
+            "examiner_tip": "Explain what executing an anointed king actually meant politically in 1649 and across 1660–1689 rather than simply telling the story of the trial.",
+            "scaffolding": [
+              "Short-Term Shock (1649–60): First public judicial trial and execution of an English monarch abolished monarchy for the Commonwealth republic, yet Cromwell’s military Major-Generals triggered the 1660 Restoration.",
+              "Long-Term Constitutional Transformation (1660–Present): Destroyed absolute Divine Right forever; even restored Charles II and MPs knew monarchs governed by parliamentary consent—sealed by deposing James II in 1688 and passing the 1689 Bill of Rights."
+            ],
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Narrative Summary",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Basic Recall)",
+                "text": "<p>Charles I was put on public trial for treason inside Westminster Hall in January 1649. Fifty-nine judges signed his death warrant and he was beheaded at Whitehall. Afterward General Oliver Cromwell abolished kingship and took charge as Lord Protector until 1660.</p>",
+                "verdict": "Level 1 (2/8) — Basic facts about the execution without analysing short- or long-term significance."
+              },
+              "tier_5m": {
+                "title": "5/8 Clear Dual-Timeframe Shift",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Short & Long-Term Impact)",
+                "text": "<p>In the short term, the trial and execution of Charles I in January 1649 was shocking because never before had English subjects tried and beheaded an anointed king publicly for treason. Monarchy and the House of Lords were abolished to form the republican Commonwealth under Oliver Cromwell, yet resentment at Cromwell’s Puritan Major-Generals led MPs to restore Charles II in 1660.</p><p>In the long term, however, 1649 transformed British monarchy forever. Never again could an English king rule convincingly by Divine Right without Parliament; when James II later defied MPs, they smoothly deposed him in 1688 and secured permanent parliamentary supremacy in the 1689 Bill of Rights.</p>",
+                "verdict": "Level 3 (5/8) — Balanced assessment linking 1649 shock/Commonwealth to long-term end of Divine Right."
+              },
+              "tier_8m": {
+                "title": "8/8 Sustained Constitutional Evaluation",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (Analytical Short & Long-Term)",
+                "text": "<p>In the short term, trying Charles I in Westminster Hall and executing him on 30 January 1649 produced profound constitutional shock without instant democratic stability. Pride’s Purge removed moderate MPs so fifty-nine regicides could abolish kingship and establish Oliver Cromwell’s Commonwealth, yet suppression of Levellers at Burford and rule by unpopular Major-Generals provoked the 1660 Restoration of Charles II.</p><p>Longer term, however, regicide irreversibly shifted sovereignty from Crown to Parliament. By proving a reigning monarch could be charged with \"treason against the people\" under law, 1649 killed absolute Divine Right across Britain. Even restored Stuarts dared not tax without MPs; when James II attempted Catholic autocracy, Parliament invoked 1649’s precedent peacefully in the 1688 Glorious Revolution and permanently guaranteed constitutional limits through the 1689 Bill of Rights.</p>",
+                "verdict": "Level 4 (8/8) — Evaluates immediate republican failure alongside decisive long-term victory of parliamentary accountability."
+              }
             },
-            "tier_5m": {
-              "title": "5/8 Clear Dual-Timeframe Shift",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Short & Long-Term Impact)",
-              "text": "<p>In the short term, the trial and execution of Charles I in January 1649 was shocking because never before had English subjects tried and beheaded an anointed king publicly for treason. Monarchy and the House of Lords were abolished to form the republican Commonwealth under Oliver Cromwell, yet resentment at Cromwell’s Puritan Major-Generals led MPs to restore Charles II in 1660.</p><p>In the long term, however, 1649 transformed British monarchy forever. Never again could an English king rule convincingly by Divine Right without Parliament; when James II later defied MPs, they smoothly deposed him in 1688 and secured permanent parliamentary supremacy in the 1689 Bill of Rights.</p>",
-              "verdict": "Level 3 (5/8) — Balanced assessment linking 1649 shock/Commonwealth to long-term end of Divine Right."
-            },
-            "tier_8m": {
-              "title": "8/8 Sustained Constitutional Evaluation",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (Analytical Short & Long-Term)",
-              "text": "<p>In the short term, trying Charles I in Westminster Hall and executing him on 30 January 1649 produced profound constitutional shock without instant democratic stability. Pride’s Purge removed moderate MPs so fifty-nine regicides could abolish kingship and establish Oliver Cromwell’s Commonwealth, yet suppression of Levellers at Burford and rule by unpopular Major-Generals provoked the 1660 Restoration of Charles II.</p><p>Longer term, however, regicide irreversibly shifted sovereignty from Crown to Parliament. By proving a reigning monarch could be charged with \"treason against the people\" under law, 1649 killed absolute Divine Right across Britain. Even restored Stuarts dared not tax without MPs; when James II attempted Catholic autocracy, Parliament invoked 1649’s precedent peacefully in the 1688 Glorious Revolution and permanently guaranteed constitutional limits through the 1689 Bill of Rights.</p>",
-              "verdict": "Level 4 (8/8) — Evaluates immediate republican failure alongside decisive long-term victory of parliamentary accountability."
-            }
+            "model": "<p>In the short term, trying Charles I in Westminster Hall and executing him on 30 January 1649 produced profound constitutional shock without instant democratic stability. Pride’s Purge removed moderate MPs so fifty-nine regicides could abolish kingship and establish Oliver Cromwell’s Commonwealth, yet suppression of Levellers at Burford and rule by unpopular Major-Generals provoked the 1660 Restoration of Charles II.</p><p>Longer term, however, regicide irreversibly shifted sovereignty from Crown to Parliament. By proving a reigning monarch could be charged with \"treason against the people\" under law, 1649 killed absolute Divine Right across Britain. Even restored Stuarts dared not tax without MPs; when James II attempted Catholic autocracy, Parliament invoked 1649’s precedent peacefully in the 1688 Glorious Revolution and permanently guaranteed constitutional limits through the 1689 Bill of Rights.</p>"
           },
-          "model": "<p>In the short term, trying Charles I in Westminster Hall and executing him on 30 January 1649 produced profound constitutional shock without instant democratic stability. Pride’s Purge removed moderate MPs so fifty-nine regicides could abolish kingship and establish Oliver Cromwell’s Commonwealth, yet suppression of Levellers at Burford and rule by unpopular Major-Generals provoked the 1660 Restoration of Charles II.</p><p>Longer term, however, regicide irreversibly shifted sovereignty from Crown to Parliament. By proving a reigning monarch could be charged with \"treason against the people\" under law, 1649 killed absolute Divine Right across Britain. Even restored Stuarts dared not tax without MPs; when James II attempted Catholic autocracy, Parliament invoked 1649’s precedent peacefully in the 1688 Glorious Revolution and permanently guaranteed constitutional limits through the 1689 Bill of Rights.</p>"
-        },
-        {
-          "id": "aqa_pp_l7_exam_q2",
-          "tariff": "8 marks · 10 mins (AQA Paper 2A Q1)",
-          "type": "aqa_utility_8",
-          "question_type": "AQA Paper 2A Q1 Source Utility (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/B)",
-          "inWorkbook": false,
-          "provenance_pill": "Source B · Death Warrant of Charles I (29 Jan 1649)",
-          "question": "How useful is Source B to a historian studying why and how Charles I lost his throne and life in 1649?",
-          "source_stimuli": [
-            {
-              "label": "Source B",
-              "image": "/images/aqa_power_people/l07_s2_death_warrant_1649.jpg",
-              "caption": "Original Death Warrant of Charles I bearing 59 commissioners’ signatures and wax seals (29 Jan 1649)."
-            }
-          ],
-          "prompt": "Analyse BOTH physical/written legal clues on the warrant AND how only 59/135 judges signing reflects political fear and Pride’s Purge.",
-          "examiner_tip": "Mention exact provenance (official High Court parchment warrant, smudges/erasures, only 59 signatures) alongside 1648–49 context.",
-          "scaffolding": [
-            "Content: Formal vellum death warrant ordering execution on 30 January 1649 with 59 red seals (including Bradshaw, Grey, Cromwell).",
-            "Provenance & Context: Official High Court order shows MPs insisted on public legality, yet erasures and 76 absent commissioners reveal fear and divisions after Pride’s Purge."
-          ],
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Surface Observation",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Simple Detail)",
-              "text": "<p>Source B is useful because it is the real paper death warrant for Charles I in January 1649. You can see all the wax seals and signatures of Oliver Cromwell and the judges at the bottom.</p>",
-              "verdict": "Level 1 (2/8) — Surface recognition of authenticity without provenance or division analysis."
+          {
+            "id": "aqa_pp_l7_exam_q2",
+            "tariff": "8 marks · 10 mins (AQA Paper 2A Q1)",
+            "type": "aqa_utility_8",
+            "question_type": "AQA Paper 2A Q1 Source Utility (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/B)",
+            "inWorkbook": false,
+            "provenance_pill": "Source B · Death Warrant of Charles I (29 Jan 1649)",
+            "question": "How useful is Source B to a historian studying why and how Charles I lost his throne and life in 1649?",
+            "source_stimuli": [
+              {
+                "label": "Source B",
+                "image": "/images/aqa_power_people/l07_s2_death_warrant_1649.jpg",
+                "caption": "Original Death Warrant of Charles I bearing 59 commissioners’ signatures and wax seals (29 Jan 1649)."
+              }
+            ],
+            "prompt": "Analyse BOTH physical/written legal clues on the warrant AND how only 59/135 judges signing reflects political fear and Pride’s Purge.",
+            "examiner_tip": "Mention exact provenance (official High Court parchment warrant, smudges/erasures, only 59 signatures) alongside 1648–49 context.",
+            "scaffolding": [
+              "Content: Formal vellum death warrant ordering execution on 30 January 1649 with 59 red seals (including Bradshaw, Grey, Cromwell).",
+              "Provenance & Context: Official High Court order shows MPs insisted on public legality, yet erasures and 76 absent commissioners reveal fear and divisions after Pride’s Purge."
+            ],
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Surface Observation",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Detail)",
+                "text": "<p>Source B is useful because it is the real paper death warrant for Charles I in January 1649. You can see all the wax seals and signatures of Oliver Cromwell and the judges at the bottom.</p>",
+                "verdict": "Level 1 (2/8) — Surface recognition of authenticity without provenance or division analysis."
+              },
+              "tier_5m": {
+                "title": "5/8 Clear Content & Reluctance Clue",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Content + Provenance)",
+                "text": "<p>Source B is extremely useful primary evidence proving the Rump Parliament insisted on legal paperwork rather than secret assassination when killing Charles I. Seeing the red wax seals and handwriting of judges like John Bradshaw and Oliver Cromwell shows they believed they acted lawfully against a traitor.</p><p>However, historians must also notice what the signatures reveal about political fear: only 59 out of 135 appointed judges signed, and erasures appear where men hesitated after Pride’s Purge had already forced moderate MPs out of Parliament.</p>",
+                "verdict": "Level 3 (5/8) — Combines legality insight with reluctant 59/135 signatures and Pride’s Purge."
+              },
+              "tier_8m": {
+                "title": "8/8 Sustained Utility Analysis",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (Content + Provenance + Context)",
+                "text": "<p>Source B is invaluable primary evidence of how English revolutionaries used formal legal machinery to overthrow kingship. Written on official Chancery parchment ordering Charles’s execution on 30 January 1649 under the seals of fifty-nine commissioners including Cromwell, the warrant proves judges framed regicide as lawful national justice following the 1648 Second Civil War.</p><p>Equally revealing is the provenance of hesitation embedded directly on the document: smudged erasures, scratched-out dates, and the conspicuous absence of seventy-six of the 135 court commissioners expose deep reluctance even after Colonel Pride purged moderate MPs in December 1648. Cross-checked with Whitehall crowds groaning on execution day, Source B proves executing the King remained a fragile minority coup rather than unanimous public will.</p>",
+                "verdict": "Level 4 (8/8) — Draws deep inference from parchment legality, physical erasures, 59/135 split, and Pride’s Purge."
+              }
             },
-            "tier_5m": {
-              "title": "5/8 Clear Content & Reluctance Clue",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Content + Provenance)",
-              "text": "<p>Source B is extremely useful primary evidence proving the Rump Parliament insisted on legal paperwork rather than secret assassination when killing Charles I. Seeing the red wax seals and handwriting of judges like John Bradshaw and Oliver Cromwell shows they believed they acted lawfully against a traitor.</p><p>However, historians must also notice what the signatures reveal about political fear: only 59 out of 135 appointed judges signed, and erasures appear where men hesitated after Pride’s Purge had already forced moderate MPs out of Parliament.</p>",
-              "verdict": "Level 3 (5/8) — Combines legality insight with reluctant 59/135 signatures and Pride’s Purge."
-            },
-            "tier_8m": {
-              "title": "8/8 Sustained Utility Analysis",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (Content + Provenance + Context)",
-              "text": "<p>Source B is invaluable primary evidence of how English revolutionaries used formal legal machinery to overthrow kingship. Written on official Chancery parchment ordering Charles’s execution on 30 January 1649 under the seals of fifty-nine commissioners including Cromwell, the warrant proves judges framed regicide as lawful national justice following the 1648 Second Civil War.</p><p>Equally revealing is the provenance of hesitation embedded directly on the document: smudged erasures, scratched-out dates, and the conspicuous absence of seventy-six of the 135 court commissioners expose deep reluctance even after Colonel Pride purged moderate MPs in December 1648. Cross-checked with Whitehall crowds groaning on execution day, Source B proves executing the King remained a fragile minority coup rather than unanimous public will.</p>",
-              "verdict": "Level 4 (8/8) — Draws deep inference from parchment legality, physical erasures, 59/135 split, and Pride’s Purge."
-            }
+            "model": "<p>Source B is invaluable primary evidence of how English revolutionaries used formal legal machinery to overthrow kingship. Written on official Chancery parchment ordering Charles’s execution on 30 January 1649 under the seals of fifty-nine commissioners including Cromwell, the warrant proves judges framed regicide as lawful national justice following the 1648 Second Civil War.</p><p>Equally revealing is the provenance of hesitation embedded directly on the document: smudged erasures, scratched-out dates, and the conspicuous absence of seventy-six of the 135 court commissioners expose deep reluctance even after Colonel Pride purged moderate MPs in December 1648. Cross-checked with Whitehall crowds groaning on execution day, Source B proves executing the King remained a fragile minority coup rather than unanimous public will.</p>"
           },
-          "model": "<p>Source B is invaluable primary evidence of how English revolutionaries used formal legal machinery to overthrow kingship. Written on official Chancery parchment ordering Charles’s execution on 30 January 1649 under the seals of fifty-nine commissioners including Cromwell, the warrant proves judges framed regicide as lawful national justice following the 1648 Second Civil War.</p><p>Equally revealing is the provenance of hesitation embedded directly on the document: smudged erasures, scratched-out dates, and the conspicuous absence of seventy-six of the 135 court commissioners expose deep reluctance even after Colonel Pride purged moderate MPs in December 1648. Cross-checked with Whitehall crowds groaning on execution day, Source B proves executing the King remained a fragile minority coup rather than unanimous public will.</p>"
-        },
-        {
-          "id": "aqa_pp_l7_exam_q3",
-          "tariff": "8 marks · 10 mins (AQA Paper 2A Q3)",
-          "type": "aqa_compare_8",
-          "question_type": "AQA Paper 2A Q3 Compare Events (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/B)",
-          "inWorkbook": false,
-          "question": "Explain two ways in which the Peasants’ Revolt (1381) and political radicalism during the Civil War era (1647–1649) were similar.",
-          "prompt": "Compare 1381 and 1647–49 directly on ordinary working people challenging social/land inequality AND how ruling authorities crushed both yet could not erase their ideas.",
-          "examiner_tip": "Pair John Ball & 1381 manor rolls explicitly with Lilburne/Rainborough/Winstanley in 1647–49 inside every paragraph.",
-          "scaffolding": [
-            "Similarity 1 — Equality Ideas From Below: Compare John Ball’s 1381 sermon questioning noble privilege and freeing serfs with Rainborough’s 1647 \"poorest he\" suffrage plea and Winstanley’s 1649 common land Digger ideals.",
-            "Similarity 2 — Crushed by Armed Elites Yet Enduring Legacy: Compare Walworth/Richard II executing ~1,500 after Smithfield with Cromwell’s senior officers executing Burford Levellers (1649) and clearing Diggers—yet both inspired later reformers."
-          ],
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Simple Link",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Simple Similarity)",
-              "text": "<p>The Peasants’ Revolt and the Levellers were clearly similar because ordinary working people bravely demanded political rights and equality from powerful rulers in England. Both radical movements were also ruthlessly stopped when armed elites defended noble property and law in 1381 and 1649.</p>",
-              "verdict": "Level 1 (2/8) — Valid simple point needing two developed comparisons with named evidence."
+          {
+            "id": "aqa_pp_l7_exam_q3",
+            "tariff": "8 marks · 10 mins (AQA Paper 2A Q3)",
+            "type": "aqa_compare_8",
+            "question_type": "AQA Paper 2A Q3 Compare Events (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/B)",
+            "inWorkbook": false,
+            "question": "Explain two ways in which the Peasants’ Revolt (1381) and political radicalism during the Civil War era (1647–1649) were similar.",
+            "prompt": "Compare 1381 and 1647–49 directly on ordinary working people challenging social/land inequality AND how ruling authorities crushed both yet could not erase their ideas.",
+            "examiner_tip": "Pair John Ball & 1381 manor rolls explicitly with Lilburne/Rainborough/Winstanley in 1647–49 inside every paragraph.",
+            "scaffolding": [
+              "Similarity 1 — Equality Ideas From Below: Compare John Ball’s 1381 sermon questioning noble privilege and freeing serfs with Rainborough’s 1647 \"poorest he\" suffrage plea and Winstanley’s 1649 common land Digger ideals.",
+              "Similarity 2 — Crushed by Armed Elites Yet Enduring Legacy: Compare Walworth/Richard II executing ~1,500 after Smithfield with Cromwell’s senior officers executing Burford Levellers (1649) and clearing Diggers—yet both inspired later reformers."
+            ],
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Link",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Similarity)",
+                "text": "<p>The Peasants’ Revolt and the Levellers were clearly similar because ordinary working people bravely demanded political rights and equality from powerful rulers in England. Both radical movements were also ruthlessly stopped when armed elites defended noble property and law in 1381 and 1649.</p>",
+                "verdict": "Level 1 (2/8) — Valid simple point needing two developed comparisons with named evidence."
+              },
+              "tier_5m": {
+                "title": "5/8 Clear Dual Similarities",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Two Developed Similarities)",
+                "text": "<p>First, both 1381 rebels and 1647–49 radicals challenged deep social and legal inequality in the name of ordinary working people. Just as John Ball in 1381 questioned gentlemen’s birthright and urged abolishing serfdom, Leveller Thomas Rainborough at Putney (1647) claimed \"the poorest he\" deserved a vote while Gerrard Winstanley’s Diggers farmed common Surrey land for the poor.</p><p>Second, both movements were suppressed ruthlessly when elite property felt threatened. Richard II revoked Mile End charters and executed ~1,500 rebels after Smithfield, just as Oliver Cromwell’s army officers shot Leveller mutineers at Burford in 1649 and landlords drove Diggers off St George’s Hill.</p>",
+                "verdict": "Level 3 (5/8) — Compares ideology from below and suppression by armed property holders clearly."
+              },
+              "tier_8m": {
+                "title": "8/8 Sustained Second-Order Comparison",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (Two Analytical Similarities)",
+                "text": "<p>First, both 1381 and 1647–49 saw ordinary working Britons articulate radical arguments that political and economic rights belonged to all citizens, not wealthy landowners alone. In 1381, priest John Ball challenged lordship itself (\"When Adam delved and Eve span\") alongside Wat Tyler’s call to end serfdom; nearly three centuries later, soldier-citizens like Thomas Rainborough, John Lilburne, and Gerrard Winstanley invoked natural and Christian equality in the Agreement of the People and Digger communes to demand manhood suffrage and shared commons.</p><p>Second, ruling elites—even reform-minded ones—reacted identically with armed force once social hierarchy came under threat. After tearing up Mile End promises, Richard II hanged roughly 1,500 villagers; similarly, though Cromwell executed Charles I, his propertied army generals shot Leveller mutineers at Burford in May 1649 and let Surrey gentry smash Digger huts. Yet both suppressed movements planted enduring egalitarian ideals picked up later by Chartists.</p>",
+                "verdict": "Level 4 (8/8) — Analyses parallel working-class natural-rights philosophy, elite property fear, and long-term radical continuity."
+              }
             },
-            "tier_5m": {
-              "title": "5/8 Clear Dual Similarities",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Two Developed Similarities)",
-              "text": "<p>First, both 1381 rebels and 1647–49 radicals challenged deep social and legal inequality in the name of ordinary working people. Just as John Ball in 1381 questioned gentlemen’s birthright and urged abolishing serfdom, Leveller Thomas Rainborough at Putney (1647) claimed \"the poorest he\" deserved a vote while Gerrard Winstanley’s Diggers farmed common Surrey land for the poor.</p><p>Second, both movements were suppressed ruthlessly when elite property felt threatened. Richard II revoked Mile End charters and executed ~1,500 rebels after Smithfield, just as Oliver Cromwell’s army officers shot Leveller mutineers at Burford in 1649 and landlords drove Diggers off St George’s Hill.</p>",
-              "verdict": "Level 3 (5/8) — Compares ideology from below and suppression by armed property holders clearly."
-            },
-            "tier_8m": {
-              "title": "8/8 Sustained Second-Order Comparison",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (Two Analytical Similarities)",
-              "text": "<p>First, both 1381 and 1647–49 saw ordinary working Britons articulate radical arguments that political and economic rights belonged to all citizens, not wealthy landowners alone. In 1381, priest John Ball challenged lordship itself (\"When Adam delved and Eve span\") alongside Wat Tyler’s call to end serfdom; nearly three centuries later, soldier-citizens like Thomas Rainborough, John Lilburne, and Gerrard Winstanley invoked natural and Christian equality in the Agreement of the People and Digger communes to demand manhood suffrage and shared commons.</p><p>Second, ruling elites—even reform-minded ones—reacted identically with armed force once social hierarchy came under threat. After tearing up Mile End promises, Richard II hanged roughly 1,500 villagers; similarly, though Cromwell executed Charles I, his propertied army generals shot Leveller mutineers at Burford in May 1649 and let Surrey gentry smash Digger huts. Yet both suppressed movements planted enduring egalitarian ideals picked up later by Chartists.</p>",
-              "verdict": "Level 4 (8/8) — Analyses parallel working-class natural-rights philosophy, elite property fear, and long-term radical continuity."
-            }
-          },
-          "model": "<p>First, both 1381 and 1647–49 saw ordinary working Britons articulate radical arguments that political and economic rights belonged to all citizens, not wealthy landowners alone. In 1381, priest John Ball challenged lordship itself (\"When Adam delved and Eve span\") alongside Wat Tyler’s call to end serfdom; nearly three centuries later, soldier-citizens like Thomas Rainborough, John Lilburne, and Gerrard Winstanley invoked natural and Christian equality in the Agreement of the People and Digger communes to demand manhood suffrage and shared commons.</p><p>Second, ruling elites—even reform-minded ones—reacted identically with armed force once social hierarchy came under threat. After tearing up Mile End promises, Richard II hanged roughly 1,500 villagers; similarly, though Cromwell executed Charles I, his propertied army generals shot Leveller mutineers at Burford in May 1649 and let Surrey gentry smash Digger huts. Yet both suppressed movements planted enduring egalitarian ideals picked up later by Chartists.</p>"
-        }
-      ],
+            "model": "<p>First, both 1381 and 1647–49 saw ordinary working Britons articulate radical arguments that political and economic rights belonged to all citizens, not wealthy landowners alone. In 1381, priest John Ball challenged lordship itself (\"When Adam delved and Eve span\") alongside Wat Tyler’s call to end serfdom; nearly three centuries later, soldier-citizens like Thomas Rainborough, John Lilburne, and Gerrard Winstanley invoked natural and Christian equality in the Agreement of the People and Digger communes to demand manhood suffrage and shared commons.</p><p>Second, ruling elites—even reform-minded ones—reacted identically with armed force once social hierarchy came under threat. After tearing up Mile End promises, Richard II hanged roughly 1,500 villagers; similarly, though Cromwell executed Charles I, his propertied army generals shot Leveller mutineers at Burford in May 1649 and let Surrey gentry smash Digger huts. Yet both suppressed movements planted enduring egalitarian ideals picked up later by Chartists.</p>"
+          }
+        ]
+      },
       "teacher_notes": {
         "primer": "In KT 2.3, pupils trace the explosion of democratic and social radicalism within the New Model Army (Levellers, Putney Debates, Diggers, Quakers), analyse Pride’s Purge and Charles I’s 1649 execution, and weigh Cromwell’s military Commonwealth against the 1660 Restoration and 1689 Bill of Rights.",
         "curriculum_link": "Part 2: Challenging royal authority — The New Model Army and the development of political radicalism during the Civil War era; the short and long-term impact of the English Revolution, including the significance of trial and execution of Charles I and Oliver Cromwell and the Commonwealth.",
@@ -8698,19 +8733,19 @@ const UNIT_DATA = {
               "kicker": "KT 2.3 • DIGGERS & SUPPRESSION",
               "steps": [
                 {
-                  "label": "Diggers & Sup…",
+                  "label": "Diggers & Crackdown",
                   "sub1": "1648–1649",
-                  "sub2": "St George’s Hill…"
+                  "sub2": "St George’s Hill"
                 },
                 {
                   "label": "Key Trigger",
                   "sub1": "Gerrard Winstanley",
-                  "sub2": "Diggers · Burford…"
+                  "sub2": "Diggers & Burford"
                 },
                 {
                   "label": "Shift / Impact",
-                  "sub1": "Meanwhile with th…",
-                  "sub2": "Diggers, Quakers,…"
+                  "sub1": "Meanwhile with King",
+                  "sub2": "Radicals suppressed"
                 }
               ]
             }
@@ -8754,12 +8789,12 @@ const UNIT_DATA = {
               "rightHeader": "✗ CROWN / STATE RESPONSE",
               "leftItems": [
                 {
-                  "title": "Oliver Cromwell & M…",
-                  "sub": "Commonwealth · Protecto…"
+                  "title": "Cromwell & Generals",
+                  "sub": "Commonwealth Rule"
                 },
                 {
                   "title": "Core Demand",
-                  "sub": "Monarchy abolished (164…"
+                  "sub": "Monarchy abolished (1649)"
                 }
               ],
               "rightItems": [
@@ -9651,147 +9686,152 @@ const UNIT_DATA = {
           }
         ]
       },
-      "exam_practice": [
-        {
-          "id": "aqa_pp_l8_exam_q1",
-          "tariff": "8 marks · 10 mins (AQA Paper 2A Q3)",
-          "type": "aqa_compare_8",
-          "question_type": "AQA Paper 2A Q3 Compare Events (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/B)",
-          "inWorkbook": true,
-          "workbook_badge": "Workbook Task D · Q3 Compare Events (8m)",
-          "provenance_pill": "Focus · English Revolution (1642–49) vs American Revolution (1765–83)",
-          "question": "Explain two ways in which the causes of the English Revolution (1642) and the American Revolution (1776) were similar.",
-          "prompt": "Compare BOTH revolutions side-by-side in two developed paragraphs—focusing on unrepresented taxation AND escalation when rulers used armed coercion instead of compromise.",
-          "examiner_tip": "Do NOT write separate paragraphs for England and America! Compare BOTH inside Paragraph 1 (taxation/consent) and Paragraph 2 (armed crackdowns breaking trust).",
-          "scaffolding": [
-            "Similarity 1 — Taxation Without Representative Consent: Compare Charles I’s inland Ship Money (John Hampden, 1637) without MPs with George III’s 1765 Stamp Act & Tea tariffs without American MPs (\"no taxation without representation\").",
-            "Similarity 2 — Coercive Overreach Triggering War: Compare Charles’s armed Five Members raid (1642) destroying Commons trust with 1770 Boston Massacre & 1774 Intolerable Acts closing Boston harbour."
-          ],
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic Similarity",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Simple Similarity)",
-              "text": "<p>The English Revolution and the American Revolution were similar because both rebellions began over bitter quarrels about unfair royal taxes. People in England hated paying Ship Money to Charles I without MPs agreeing, while American colonists hated paying the Stamp Act to King George III without elected MPs.</p>",
-              "verdict": "Level 1 (2/8) — Spots tax grievance accurately yet lacks two structured, explained second-order comparisons."
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2A (8145/2A/B) Exam Practice",
+        "tariff": "8 marks · 10 mins (AQA Paper 2A Q3) + 8 marks · 10 mins (AQA Paper 2A Q1) + 16 marks + 4 SPaG · 25 mins (AQA Paper 2A Q4)",
+        "paper_code": "8145/2A/B",
+        "questions": [
+          {
+            "id": "aqa_pp_l8_exam_q1",
+            "tariff": "8 marks · 10 mins (AQA Paper 2A Q3)",
+            "type": "aqa_compare_8",
+            "question_type": "AQA Paper 2A Q3 Compare Events (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/B)",
+            "inWorkbook": true,
+            "workbook_badge": "Workbook Task D · Q3 Compare Events (8m)",
+            "provenance_pill": "Focus · English Revolution (1642–49) vs American Revolution (1765–83)",
+            "question": "Explain two ways in which the causes of the English Revolution (1642) and the American Revolution (1776) were similar.",
+            "prompt": "Compare BOTH revolutions side-by-side in two developed paragraphs—focusing on unrepresented taxation AND escalation when rulers used armed coercion instead of compromise.",
+            "examiner_tip": "Do NOT write separate paragraphs for England and America! Compare BOTH inside Paragraph 1 (taxation/consent) and Paragraph 2 (armed crackdowns breaking trust).",
+            "scaffolding": [
+              "Similarity 1 — Taxation Without Representative Consent: Compare Charles I’s inland Ship Money (John Hampden, 1637) without MPs with George III’s 1765 Stamp Act & Tea tariffs without American MPs (\"no taxation without representation\").",
+              "Similarity 2 — Coercive Overreach Triggering War: Compare Charles’s armed Five Members raid (1642) destroying Commons trust with 1770 Boston Massacre & 1774 Intolerable Acts closing Boston harbour."
+            ],
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic Similarity",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Similarity)",
+                "text": "<p>The English Revolution and the American Revolution were similar because both rebellions began over bitter quarrels about unfair royal taxes. People in England hated paying Ship Money to Charles I without MPs agreeing, while American colonists hated paying the Stamp Act to King George III without elected MPs.</p>",
+                "verdict": "Level 1 (2/8) — Spots tax grievance accurately yet lacks two structured, explained second-order comparisons."
+              },
+              "tier_5m": {
+                "title": "5/8 Clear Dual Comparison",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Two Developed Comparisons)",
+                "text": "<p>First, both revolutions broke out over governments taxing citizens without proper elected representation. In 1635–37, Charles I demanded inland Ship Money during his eleven-year lock-out without MPs’ consent, provoking John Hampden’s court stand. Identically, Parliament’s 1765 Stamp Act and tea tariffs sparked American resistance under \"no taxation without representation\" because thirteen colonies elected zero MPs to Westminster.</p><p>Second, heavy-handed government force destroyed political trust and pushed protests into armed revolt. Just as Charles’s failed 1642 Five Members raid proved to MPs that negotiation was dead, the 1770 Boston Massacre and 1774 Intolerable Acts convinced American colonies to fight at Lexington in 1775.</p>",
+                "verdict": "Level 3 (5/8) — Two direct, balanced comparisons supported by accurate evidence from both events."
+              },
+              "tier_8m": {
+                "title": "8/8 Sustained Analytical Comparison",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (Two Analytical Comparisons)",
+                "text": "<p>First, both revolutions stemmed fundamentally from disputes over financial consent and the constitutional right to representation. During Charles I’s eleven-year personal rule, extending inland Ship Money without parliamentary backing triggered John Hampden’s 1637 challenge—echoed directly when George III’s ministers imposed the 1765 Stamp Act and tea tariffs on American assemblies who elected zero Westminster MPs, uniting Patriots behind \"no taxation without representation.\"</p><p>Second, both disputes might have ended in peaceful compromise had rulers not resorted to coercive crackdowns that alienated moderates. Charles I’s armed 4 January 1642 raid on the Five Members broke parliamentary privilege and triggered Civil War; identically, shooting five Bostonians in 1770 and punishing Massachusetts via the 1774 Intolerable Acts convinced cautious colonists to embrace Thomas Paine’s Common Sense and declare independence in 1776.</p>",
+                "verdict": "Level 4 (8/8) — Connects constitutional representation philosophy and coercive backlash across both sides of the Atlantic."
+              }
             },
-            "tier_5m": {
-              "title": "5/8 Clear Dual Comparison",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Two Developed Comparisons)",
-              "text": "<p>First, both revolutions broke out over governments taxing citizens without proper elected representation. In 1635–37, Charles I demanded inland Ship Money during his eleven-year lock-out without MPs’ consent, provoking John Hampden’s court stand. Identically, Parliament’s 1765 Stamp Act and tea tariffs sparked American resistance under \"no taxation without representation\" because thirteen colonies elected zero MPs to Westminster.</p><p>Second, heavy-handed government force destroyed political trust and pushed protests into armed revolt. Just as Charles’s failed 1642 Five Members raid proved to MPs that negotiation was dead, the 1770 Boston Massacre and 1774 Intolerable Acts convinced American colonies to fight at Lexington in 1775.</p>",
-              "verdict": "Level 3 (5/8) — Two direct, balanced comparisons supported by accurate evidence from both events."
-            },
-            "tier_8m": {
-              "title": "8/8 Sustained Analytical Comparison",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (Two Analytical Comparisons)",
-              "text": "<p>First, both revolutions stemmed fundamentally from disputes over financial consent and the constitutional right to representation. During Charles I’s eleven-year personal rule, extending inland Ship Money without parliamentary backing triggered John Hampden’s 1637 challenge—echoed directly when George III’s ministers imposed the 1765 Stamp Act and tea tariffs on American assemblies who elected zero Westminster MPs, uniting Patriots behind \"no taxation without representation.\"</p><p>Second, both disputes might have ended in peaceful compromise had rulers not resorted to coercive crackdowns that alienated moderates. Charles I’s armed 4 January 1642 raid on the Five Members broke parliamentary privilege and triggered Civil War; identically, shooting five Bostonians in 1770 and punishing Massachusetts via the 1774 Intolerable Acts convinced cautious colonists to embrace Thomas Paine’s Common Sense and declare independence in 1776.</p>",
-              "verdict": "Level 4 (8/8) — Connects constitutional representation philosophy and coercive backlash across both sides of the Atlantic."
-            }
+            "model": "<p>First, both revolutions stemmed fundamentally from disputes over financial consent and the constitutional right to representation. During Charles I’s eleven-year personal rule, extending inland Ship Money without parliamentary backing triggered John Hampden’s 1637 challenge—echoed directly when George III’s ministers imposed the 1765 Stamp Act and tea tariffs on American assemblies who elected zero Westminster MPs, uniting Patriots behind \"no taxation without representation.\"</p><p>Second, both disputes might have ended in peaceful compromise had rulers not resorted to coercive crackdowns that alienated moderates. Charles I’s armed 4 January 1642 raid on the Five Members broke parliamentary privilege and triggered Civil War; identically, shooting five Bostonians in 1770 and punishing Massachusetts via the 1774 Intolerable Acts convinced cautious colonists to embrace Thomas Paine’s Common Sense and declare independence in 1776.</p>"
           },
-          "model": "<p>First, both revolutions stemmed fundamentally from disputes over financial consent and the constitutional right to representation. During Charles I’s eleven-year personal rule, extending inland Ship Money without parliamentary backing triggered John Hampden’s 1637 challenge—echoed directly when George III’s ministers imposed the 1765 Stamp Act and tea tariffs on American assemblies who elected zero Westminster MPs, uniting Patriots behind \"no taxation without representation.\"</p><p>Second, both disputes might have ended in peaceful compromise had rulers not resorted to coercive crackdowns that alienated moderates. Charles I’s armed 4 January 1642 raid on the Five Members broke parliamentary privilege and triggered Civil War; identically, shooting five Bostonians in 1770 and punishing Massachusetts via the 1774 Intolerable Acts convinced cautious colonists to embrace Thomas Paine’s Common Sense and declare independence in 1776.</p>"
-        },
-        {
-          "id": "aqa_pp_l8_exam_q2",
-          "tariff": "8 marks · 10 mins (AQA Paper 2A Q1)",
-          "type": "aqa_utility_8",
-          "question_type": "AQA Paper 2A Q1 Source Utility (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/B)",
-          "inWorkbook": false,
-          "provenance_pill": "Source B · \"The Able Doctor\" London Print (May 1774)",
-          "question": "How useful is Source B to a historian studying relationships between Britain and its American colonies in 1774?",
-          "source_stimuli": [
-            {
-              "label": "Source B",
-              "image": "/images/aqa_power_people/l08_s2_able_doctor_1774.jpg",
-              "caption": "London satirical print condemning Lord North’s 1774 Coercive/Intolerable Acts against Boston."
-            }
-          ],
-          "prompt": "Assess BOTH visual satire details (force-fed tea, torn Boston Petition, watching France, weeping Britannia) AND London Whig press provenance.",
-          "examiner_tip": "Spot that this cartoon was printed in LONDON (May 1774) before Paul Revere copied it in Boston—proving opposition existed inside Britain itself!",
-          "scaffolding": [
-            "Content: PM Lord North pours tea down bound female America while Mansfield holds Military Law over torn \"Boston Petition\" and France watches.",
-            "Provenance & Context: Printed in The London Magazine (May 1774) to attack Lord North’s Intolerable Acts; captures pro-colonial Whig criticism in London while exaggerating brute assault."
-          ],
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Surface Observation",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Simple Detail)",
-              "text": "<p>Source B is useful because it shows British cabinet ministers holding a woman representing America down and pouring tea into her mouth while another woman hides her face weeping. This satire clearly proves many London critics hated how Britain treated American colonies in 1774.</p>",
-              "verdict": "Level 1 (2/8) — Simple surface description missing provenance and 1774 Intolerable Acts context."
+          {
+            "id": "aqa_pp_l8_exam_q2",
+            "tariff": "8 marks · 10 mins (AQA Paper 2A Q1)",
+            "type": "aqa_utility_8",
+            "question_type": "AQA Paper 2A Q1 Source Utility (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/B)",
+            "inWorkbook": false,
+            "provenance_pill": "Source B · \"The Able Doctor\" London Print (May 1774)",
+            "question": "How useful is Source B to a historian studying relationships between Britain and its American colonies in 1774?",
+            "source_stimuli": [
+              {
+                "label": "Source B",
+                "image": "/images/aqa_power_people/l08_s2_able_doctor_1774.jpg",
+                "caption": "London satirical print condemning Lord North’s 1774 Coercive/Intolerable Acts against Boston."
+              }
+            ],
+            "prompt": "Assess BOTH visual satire details (force-fed tea, torn Boston Petition, watching France, weeping Britannia) AND London Whig press provenance.",
+            "examiner_tip": "Spot that this cartoon was printed in LONDON (May 1774) before Paul Revere copied it in Boston—proving opposition existed inside Britain itself!",
+            "scaffolding": [
+              "Content: PM Lord North pours tea down bound female America while Mansfield holds Military Law over torn \"Boston Petition\" and France watches.",
+              "Provenance & Context: Printed in The London Magazine (May 1774) to attack Lord North’s Intolerable Acts; captures pro-colonial Whig criticism in London while exaggerating brute assault."
+            ],
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Surface Observation",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Detail)",
+                "text": "<p>Source B is useful because it shows British cabinet ministers holding a woman representing America down and pouring tea into her mouth while another woman hides her face weeping. This satire clearly proves many London critics hated how Britain treated American colonies in 1774.</p>",
+                "verdict": "Level 1 (2/8) — Simple surface description missing provenance and 1774 Intolerable Acts context."
+              },
+              "tier_5m": {
+                "title": "5/8 Content + London Provenance",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Content + Provenance)",
+                "text": "<p>Source B is useful because it reveals sharp British opposition to Lord North’s 1774 Intolerable Acts following the Boston Tea Party. Showing judges trampling a torn \"Boston Petition\" with \"Military Law\" while pouring tea onto captive America illustrates critics’ fear that closing Boston Harbour violated English liberties and invited French interference.</p><p>Its provenance is crucial: originally published in The London Magazine in May 1774, it reflects parliamentary Whig sympathy inside Britain rather than government support, though satire deliberately exaggerates physical violence to shame North’s cabinet.</p>",
+                "verdict": "Level 3 (5/8) — Uses London Magazine provenance and Intolerable Acts context cleanly."
+              },
+              "tier_8m": {
+                "title": "8/8 Sustained Utility Evaluation",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (Content + Provenance + Context)",
+                "text": "<p>Source B is richly useful for showing how the 1774 Boston crisis split opinion inside Britain itself rather than merely uniting London against colonial rebels. Portraying Prime Minister Lord North force-feeding tea to pinned America over a torn \"Boston Petition\" while French diplomats look on eagerly exposes deep fear among parliamentary critics that military coercion would wreck trade and spark European war—predictions fulfilled when France allied with Washington after 1777.</p><p>In provenance terms, publishing inside London’s opposition press (The London Magazine, May 1774) explains why the artist presents Britain’s colonies as an innocent victim and omits Boston patriots’ own property destruction during the 1773 Tea Party. Cross-checked against Westminster debates, Source B brilliantly captures how North’s hardline policies alienated moderates across both continents.</p>",
+                "verdict": "Level 4 (8/8) — Weighs Whig satire details, London Magazine bias, omitted Patriot violence, and 1774–78 context."
+              }
             },
-            "tier_5m": {
-              "title": "5/8 Content + London Provenance",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Content + Provenance)",
-              "text": "<p>Source B is useful because it reveals sharp British opposition to Lord North’s 1774 Intolerable Acts following the Boston Tea Party. Showing judges trampling a torn \"Boston Petition\" with \"Military Law\" while pouring tea onto captive America illustrates critics’ fear that closing Boston Harbour violated English liberties and invited French interference.</p><p>Its provenance is crucial: originally published in The London Magazine in May 1774, it reflects parliamentary Whig sympathy inside Britain rather than government support, though satire deliberately exaggerates physical violence to shame North’s cabinet.</p>",
-              "verdict": "Level 3 (5/8) — Uses London Magazine provenance and Intolerable Acts context cleanly."
-            },
-            "tier_8m": {
-              "title": "8/8 Sustained Utility Evaluation",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (Content + Provenance + Context)",
-              "text": "<p>Source B is richly useful for showing how the 1774 Boston crisis split opinion inside Britain itself rather than merely uniting London against colonial rebels. Portraying Prime Minister Lord North force-feeding tea to pinned America over a torn \"Boston Petition\" while French diplomats look on eagerly exposes deep fear among parliamentary critics that military coercion would wreck trade and spark European war—predictions fulfilled when France allied with Washington after 1777.</p><p>In provenance terms, publishing inside London’s opposition press (The London Magazine, May 1774) explains why the artist presents Britain’s colonies as an innocent victim and omits Boston patriots’ own property destruction during the 1773 Tea Party. Cross-checked against Westminster debates, Source B brilliantly captures how North’s hardline policies alienated moderates across both continents.</p>",
-              "verdict": "Level 4 (8/8) — Weighs Whig satire details, London Magazine bias, omitted Patriot violence, and 1774–78 context."
-            }
+            "model": "<p>Source B is richly useful for showing how the 1774 Boston crisis split opinion inside Britain itself rather than merely uniting London against colonial rebels. Portraying Prime Minister Lord North force-feeding tea to pinned America over a torn \"Boston Petition\" while French diplomats look on eagerly exposes deep fear among parliamentary critics that military coercion would wreck trade and spark European war—predictions fulfilled when France allied with Washington after 1777.</p><p>In provenance terms, publishing inside London’s opposition press (The London Magazine, May 1774) explains why the artist presents Britain’s colonies as an innocent victim and omits Boston patriots’ own property destruction during the 1773 Tea Party. Cross-checked against Westminster debates, Source B brilliantly captures how North’s hardline policies alienated moderates across both continents.</p>"
           },
-          "model": "<p>Source B is richly useful for showing how the 1774 Boston crisis split opinion inside Britain itself rather than merely uniting London against colonial rebels. Portraying Prime Minister Lord North force-feeding tea to pinned America over a torn \"Boston Petition\" while French diplomats look on eagerly exposes deep fear among parliamentary critics that military coercion would wreck trade and spark European war—predictions fulfilled when France allied with Washington after 1777.</p><p>In provenance terms, publishing inside London’s opposition press (The London Magazine, May 1774) explains why the artist presents Britain’s colonies as an innocent victim and omits Boston patriots’ own property destruction during the 1773 Tea Party. Cross-checked against Westminster debates, Source B brilliantly captures how North’s hardline policies alienated moderates across both continents.</p>"
-        },
-        {
-          "id": "aqa_pp_l8_exam_q3",
-          "tariff": "16 marks + 4 SPaG · 25 mins (AQA Paper 2A Q4)",
-          "type": "aqa_factors_16_spag",
-          "question_type": "AQA Paper 2A Q4 Thematic Factors Essay (16m + 4 SPaG)",
-          "marks": 16,
-          "spag_marks": 4,
-          "time_minutes": 25,
-          "paperCode": "AQA Paper 2A (8145/2A/B)",
-          "inWorkbook": true,
-          "workbook_badge": "Part 2 Consolidation Spread · Q4 Essay (16m + 4 SPaG)",
-          "provenance_pill": "Part 2 Essay · Ideas & Representation vs War, Religion & Individuals",
-          "question": "Has the factor of ideas, including equality, democracy and representation, been the main factor in challenging royal authority between c1170 and 1783? Explain your answer with reference to ideas and other factors.",
-          "prompt": "Evaluate BOTH ideas (Magna Carta law, Simon de Montfort’s Commons, John Ball, Putney Levellers, Thomas Paine’s Common Sense & representation) AND at least two other factors (Religion, Economy/Taxation, War) across Part 1 and Part 2.",
-          "examiner_tip": "AQA Q4 REQUIRES examples from AT LEAST TWO historical parts (e.g. Part 1 Medieval AND Part 2 Early Modern)! Sustain comparison inside every paragraph—never tack on a short recap conclusion.",
-          "scaffolding": [
-            "Paragraph 1 — Ideas (Named Factor across Parts 1 & 2): Trace Clause 39 lawful rule (1215), Montfort’s Commons (1265), John Ball’s equality (1381), Rainborough & Levellers’ manhood suffrage (1647), and Paine’s \"No taxation without representation\" (1776).",
-            "Paragraph 2 — Religion & War (Competing Factors): Becket/Langton & 1536 Pilgrimage of Grace Five Wounds Catholic anger; Puritan fury at Laud (1637); defeated French/Scottish wars (Bouvines 1214, Bishops’ War 1640) & Seven Years’ War debt triggering 1765 Stamp Act.",
-            "Paragraph 3 — Economy/Taxation & Individuals + Comparative Judgement: Scutage (1215), Poll Tax (1381), Ship Money (1637), and Stamp Act (1765) lit immediate fuses—yet ideas supplied the revolutionary blueprint turning tax strikes into permanent democracy."
-          ],
-          "model_tiers": {
-            "tier_4m": {
-              "title": "4/16 (+1 SPaG) Simple Narrative",
-              "score": "4 / 16 + 1 SPaG",
-              "level": "Level 1 (Basic Recall)",
-              "text": "<p>Ideas were very important in challenging British kings because ordinary people increasingly demanded legal fairness and an elected vote across centuries. In 1215 English barons wrote Magna Carta to stop King John abusing royal power, and later in 1647 the Levellers debated at Putney Church about giving ordinary men a vote in Parliament after fighting the Civil War.</p><p>Later in 1776 writer Thomas Paine wrote Common Sense so angry American colonists would reject King George III and declare full independence across thirteen colonies. Other major factors like expensive wars and unfair taxes such as the 1381 Poll Tax and 1765 Stamp Act also made people protest strongly against English monarchs across both periods.</p>",
-              "verdict": "Level 1 (4/16 + 1 SPaG) — Lists basic examples from two parts without comparing factors or sustained argument."
+          {
+            "id": "aqa_pp_l8_exam_q3",
+            "tariff": "16 marks + 4 SPaG · 25 mins (AQA Paper 2A Q4)",
+            "type": "aqa_factors_16_spag",
+            "question_type": "AQA Paper 2A Q4 Thematic Factors Essay (16m + 4 SPaG)",
+            "marks": 16,
+            "spag_marks": 4,
+            "time_minutes": 25,
+            "paperCode": "AQA Paper 2A (8145/2A/B)",
+            "inWorkbook": true,
+            "workbook_badge": "Part 2 Consolidation Spread · Q4 Essay (16m + 4 SPaG)",
+            "provenance_pill": "Part 2 Essay · Ideas & Representation vs War, Religion & Individuals",
+            "question": "Has the factor of ideas, including equality, democracy and representation, been the main factor in challenging royal authority between c1170 and 1783? Explain your answer with reference to ideas and other factors.",
+            "prompt": "Evaluate BOTH ideas (Magna Carta law, Simon de Montfort’s Commons, John Ball, Putney Levellers, Thomas Paine’s Common Sense & representation) AND at least two other factors (Religion, Economy/Taxation, War) across Part 1 and Part 2.",
+            "examiner_tip": "AQA Q4 REQUIRES examples from AT LEAST TWO historical parts (e.g. Part 1 Medieval AND Part 2 Early Modern)! Sustain comparison inside every paragraph—never tack on a short recap conclusion.",
+            "scaffolding": [
+              "Paragraph 1 — Ideas (Named Factor across Parts 1 & 2): Trace Clause 39 lawful rule (1215), Montfort’s Commons (1265), John Ball’s equality (1381), Rainborough & Levellers’ manhood suffrage (1647), and Paine’s \"No taxation without representation\" (1776).",
+              "Paragraph 2 — Religion & War (Competing Factors): Becket/Langton & 1536 Pilgrimage of Grace Five Wounds Catholic anger; Puritan fury at Laud (1637); defeated French/Scottish wars (Bouvines 1214, Bishops’ War 1640) & Seven Years’ War debt triggering 1765 Stamp Act.",
+              "Paragraph 3 — Economy/Taxation & Individuals + Comparative Judgement: Scutage (1215), Poll Tax (1381), Ship Money (1637), and Stamp Act (1765) lit immediate fuses—yet ideas supplied the revolutionary blueprint turning tax strikes into permanent democracy."
+            ],
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4/16 (+1 SPaG) Simple Narrative",
+                "score": "4 / 16 + 1 SPaG",
+                "level": "Level 1 (Basic Recall)",
+                "text": "<p>Ideas were very important in challenging British kings because ordinary people increasingly demanded legal fairness and an elected vote across centuries. In 1215 English barons wrote Magna Carta to stop King John abusing royal power, and later in 1647 the Levellers debated at Putney Church about giving ordinary men a vote in Parliament after fighting the Civil War.</p><p>Later in 1776 writer Thomas Paine wrote Common Sense so angry American colonists would reject King George III and declare full independence across thirteen colonies. Other major factors like expensive wars and unfair taxes such as the 1381 Poll Tax and 1765 Stamp Act also made people protest strongly against English monarchs across both periods.</p>",
+                "verdict": "Level 1 (4/16 + 1 SPaG) — Lists basic examples from two parts without comparing factors or sustained argument."
+              },
+              "tier_10m": {
+                "title": "10/16 (+3 SPaG) Clear Cross-Era Multi-Factor Essay",
+                "score": "10 / 16 + 3 SPaG",
+                "level": "Level 3 (Developed Multi-Factor Analysis)",
+                "text": "<p>Ideas of equality, democracy, and representation played a vital role in shaping challenges across both the medieval and early modern periods. In 1215, Magna Carta Clause 39 established the lasting constitutional principle that monarchs stood beneath the law, while Simon de Montfort’s 1265 Parliament brought knights and town burgesses together inside Westminster. In 1381 preacher John Ball argued for human equality, before Levellers at the 1647 Putney Debates demanded manhood suffrage and Thomas Paine’s 1776 Common Sense turned \"no taxation without representation\" into revolutionary American independence.</p><p>However, economic taxation and military defeat often acted as the sharper immediate triggers turning resentment into armed crisis. King John’s barons rebelled over eleven heavy scutage demands only after losing Normandy (1204) and Bouvines (1214); peasants exploded over the 1381 Poll Tax after 1351 wage caps; John Hampden resisted Charles I’s inland Ship Money (1637); and colonists protested the 1765 Stamp Act passed to pay Seven Years’ War debts.</p><p>Religion also mobilised huge popular resistance where political ideas alone struggled. Catholic loyalty to northern monasteries drove 30,000 gentry and villagers into the 1536 Pilgrimage of Grace, just as Puritan hatred of Archbishop Laud sparked Scottish war and the 1642 English Civil War. Overall, taxation and war repeatedly ignited immediate crises, while ideas determined what new government protesters sought instead.</p>",
+                "verdict": "Level 3 (10/16 + 3 SPaG) — Covers Ideas, Economy, War, and Religion across Part 1 and Part 2 clearly."
+              },
+              "tier_16m": {
+                "title": "16/16 (+4 SPaG) Sustained Comparative Synthesis",
+                "score": "16 / 16 + 4 SPaG",
+                "level": "Level 4 (Sustained Multi-Part Evaluation)",
+                "text": "<p>Across the six centuries from c1170 to 1783, ideas of equality, law, and representation repeatedly transformed local tax rebellions into enduring constitutional milestones. When Archbishop Stephen Langton framed baronial grievances into Magna Carta Clause 39 (1215), and Simon de Montfort summoned county knights and town burgesses in 1265, they established vital benchmarks of lawful rule and consent. Equally, John Ball’s egalitarian sermons in 1381, Rainborough and Lilburne’s manhood-suffrage claims at Putney (1647), and Thomas Paine’s bestselling Common Sense (1776) supplied the sharp ideological fuel turning armed resistance into democratic revolution—permanently breaking royal Divine Right between 1649, the 1689 Bill of Rights, and American independence across both Britain and North America.</p><p>Yet political ideas rarely toppled monarchs until economic taxation and military failure shattered royal authority first. Barons tolerated strong kingship until humiliating defeat at Bouvines (1214) combined with King John’s eleven heavy scutages; villagers endured feudal serfdom until 1351 wage caps and three flat Poll Taxes bit sharply in 1381; Buckinghamshire gentry rallied behind John Hampden only when Charles I stretched Ship Money inland (1637) and lost the Scottish Bishops’ Wars (1640); and loyal American colonial assemblies turned revolutionary only when Britain’s £140 million Seven Years’ War debt triggered Parliament’s 1765 Stamp Act and the 1773 Tea monopoly.</p><p>Moreover, religious conviction repeatedly matched secular ideas as a mass mobiliser across both the medieval and early modern eras. Devout Catholic loyalty to northern parish abbeys united 30,000 Yorkshire gentry and peasants beneath Five Wounds banners during the 1536 Pilgrimage of Grace, while Puritan opposition to Archbishop Laud’s altar reforms motivated Oliver Cromwell’s New Model Army far more immediately than abstract Leveller theory. Finally, determined leaders like Langton, Aske, Pym, Cromwell, and George Washington converted popular anger into decisive turning points. Therefore, while economic grievances and military humiliation consistently weakened royal control, ideas of representation, lawful trial, and equality proved decisive in deciding what replaced absolute monarchy—turning temporary revolts into parliamentary sovereignty, written constitutions, and modern democracy.</p>",
+                "verdict": "Level 4 (16/16 + 4 SPaG) — Evaluates dynamic interplay of Ideas vs Economy/War/Religion across Parts 1 & 2 with flawless SPaG."
+              }
             },
-            "tier_10m": {
-              "title": "10/16 (+3 SPaG) Clear Cross-Era Multi-Factor Essay",
-              "score": "10 / 16 + 3 SPaG",
-              "level": "Level 3 (Developed Multi-Factor Analysis)",
-              "text": "<p>Ideas of equality, democracy, and representation played a vital role in shaping challenges across both the medieval and early modern periods. In 1215, Magna Carta Clause 39 established the lasting constitutional principle that monarchs stood beneath the law, while Simon de Montfort’s 1265 Parliament brought knights and town burgesses together inside Westminster. In 1381 preacher John Ball argued for human equality, before Levellers at the 1647 Putney Debates demanded manhood suffrage and Thomas Paine’s 1776 Common Sense turned \"no taxation without representation\" into revolutionary American independence.</p><p>However, economic taxation and military defeat often acted as the sharper immediate triggers turning resentment into armed crisis. King John’s barons rebelled over eleven heavy scutage demands only after losing Normandy (1204) and Bouvines (1214); peasants exploded over the 1381 Poll Tax after 1351 wage caps; John Hampden resisted Charles I’s inland Ship Money (1637); and colonists protested the 1765 Stamp Act passed to pay Seven Years’ War debts.</p><p>Religion also mobilised huge popular resistance where political ideas alone struggled. Catholic loyalty to northern monasteries drove 30,000 gentry and villagers into the 1536 Pilgrimage of Grace, just as Puritan hatred of Archbishop Laud sparked Scottish war and the 1642 English Civil War. Overall, taxation and war repeatedly ignited immediate crises, while ideas determined what new government protesters sought instead.</p>",
-              "verdict": "Level 3 (10/16 + 3 SPaG) — Covers Ideas, Economy, War, and Religion across Part 1 and Part 2 clearly."
-            },
-            "tier_16m": {
-              "title": "16/16 (+4 SPaG) Sustained Comparative Synthesis",
-              "score": "16 / 16 + 4 SPaG",
-              "level": "Level 4 (Sustained Multi-Part Evaluation)",
-              "text": "<p>Across the six centuries from c1170 to 1783, ideas of equality, law, and representation repeatedly transformed local tax rebellions into enduring constitutional milestones. When Archbishop Stephen Langton framed baronial grievances into Magna Carta Clause 39 (1215), and Simon de Montfort summoned county knights and town burgesses in 1265, they established vital benchmarks of lawful rule and consent. Equally, John Ball’s egalitarian sermons in 1381, Rainborough and Lilburne’s manhood-suffrage claims at Putney (1647), and Thomas Paine’s bestselling Common Sense (1776) supplied the sharp ideological fuel turning armed resistance into democratic revolution—permanently breaking royal Divine Right between 1649, the 1689 Bill of Rights, and American independence across both Britain and North America.</p><p>Yet political ideas rarely toppled monarchs until economic taxation and military failure shattered royal authority first. Barons tolerated strong kingship until humiliating defeat at Bouvines (1214) combined with King John’s eleven heavy scutages; villagers endured feudal serfdom until 1351 wage caps and three flat Poll Taxes bit sharply in 1381; Buckinghamshire gentry rallied behind John Hampden only when Charles I stretched Ship Money inland (1637) and lost the Scottish Bishops’ Wars (1640); and loyal American colonial assemblies turned revolutionary only when Britain’s £140 million Seven Years’ War debt triggered Parliament’s 1765 Stamp Act and the 1773 Tea monopoly.</p><p>Moreover, religious conviction repeatedly matched secular ideas as a mass mobiliser across both the medieval and early modern eras. Devout Catholic loyalty to northern parish abbeys united 30,000 Yorkshire gentry and peasants beneath Five Wounds banners during the 1536 Pilgrimage of Grace, while Puritan opposition to Archbishop Laud’s altar reforms motivated Oliver Cromwell’s New Model Army far more immediately than abstract Leveller theory. Finally, determined leaders like Langton, Aske, Pym, Cromwell, and George Washington converted popular anger into decisive turning points. Therefore, while economic grievances and military humiliation consistently weakened royal control, ideas of representation, lawful trial, and equality proved decisive in deciding what replaced absolute monarchy—turning temporary revolts into parliamentary sovereignty, written constitutions, and modern democracy.</p>",
-              "verdict": "Level 4 (16/16 + 4 SPaG) — Evaluates dynamic interplay of Ideas vs Economy/War/Religion across Parts 1 & 2 with flawless SPaG."
-            }
-          },
-          "model": "<p>Across the six centuries from c1170 to 1783, ideas of equality, law, and representation repeatedly transformed local tax rebellions into enduring constitutional milestones. When Archbishop Stephen Langton framed baronial grievances into Magna Carta Clause 39 (1215), and Simon de Montfort summoned county knights and town burgesses in 1265, they established vital benchmarks of lawful rule and consent. Equally, John Ball’s egalitarian sermons in 1381, Rainborough and Lilburne’s manhood-suffrage claims at Putney (1647), and Thomas Paine’s bestselling Common Sense (1776) supplied the sharp ideological fuel turning armed resistance into democratic revolution—permanently breaking royal Divine Right between 1649, the 1689 Bill of Rights, and American independence across both Britain and North America.</p><p>Yet political ideas rarely toppled monarchs until economic taxation and military failure shattered royal authority first. Barons tolerated strong kingship until humiliating defeat at Bouvines (1214) combined with King John’s eleven heavy scutages; villagers endured feudal serfdom until 1351 wage caps and three flat Poll Taxes bit sharply in 1381; Buckinghamshire gentry rallied behind John Hampden only when Charles I stretched Ship Money inland (1637) and lost the Scottish Bishops’ Wars (1640); and loyal American colonial assemblies turned revolutionary only when Britain’s £140 million Seven Years’ War debt triggered Parliament’s 1765 Stamp Act and the 1773 Tea monopoly.</p><p>Moreover, religious conviction repeatedly matched secular ideas as a mass mobiliser across both the medieval and early modern eras. Devout Catholic loyalty to northern parish abbeys united 30,000 Yorkshire gentry and peasants beneath Five Wounds banners during the 1536 Pilgrimage of Grace, while Puritan opposition to Archbishop Laud’s altar reforms motivated Oliver Cromwell’s New Model Army far more immediately than abstract Leveller theory. Finally, determined leaders like Langton, Aske, Pym, Cromwell, and George Washington converted popular anger into decisive turning points. Therefore, while economic grievances and military humiliation consistently weakened royal control, ideas of representation, lawful trial, and equality proved decisive in deciding what replaced absolute monarchy—turning temporary revolts into parliamentary sovereignty, written constitutions, and modern democracy.</p>"
-        }
-      ],
+            "model": "<p>Across the six centuries from c1170 to 1783, ideas of equality, law, and representation repeatedly transformed local tax rebellions into enduring constitutional milestones. When Archbishop Stephen Langton framed baronial grievances into Magna Carta Clause 39 (1215), and Simon de Montfort summoned county knights and town burgesses in 1265, they established vital benchmarks of lawful rule and consent. Equally, John Ball’s egalitarian sermons in 1381, Rainborough and Lilburne’s manhood-suffrage claims at Putney (1647), and Thomas Paine’s bestselling Common Sense (1776) supplied the sharp ideological fuel turning armed resistance into democratic revolution—permanently breaking royal Divine Right between 1649, the 1689 Bill of Rights, and American independence across both Britain and North America.</p><p>Yet political ideas rarely toppled monarchs until economic taxation and military failure shattered royal authority first. Barons tolerated strong kingship until humiliating defeat at Bouvines (1214) combined with King John’s eleven heavy scutages; villagers endured feudal serfdom until 1351 wage caps and three flat Poll Taxes bit sharply in 1381; Buckinghamshire gentry rallied behind John Hampden only when Charles I stretched Ship Money inland (1637) and lost the Scottish Bishops’ Wars (1640); and loyal American colonial assemblies turned revolutionary only when Britain’s £140 million Seven Years’ War debt triggered Parliament’s 1765 Stamp Act and the 1773 Tea monopoly.</p><p>Moreover, religious conviction repeatedly matched secular ideas as a mass mobiliser across both the medieval and early modern eras. Devout Catholic loyalty to northern parish abbeys united 30,000 Yorkshire gentry and peasants beneath Five Wounds banners during the 1536 Pilgrimage of Grace, while Puritan opposition to Archbishop Laud’s altar reforms motivated Oliver Cromwell’s New Model Army far more immediately than abstract Leveller theory. Finally, determined leaders like Langton, Aske, Pym, Cromwell, and George Washington converted popular anger into decisive turning points. Therefore, while economic grievances and military humiliation consistently weakened royal control, ideas of representation, lawful trial, and equality proved decisive in deciding what replaced absolute monarchy—turning temporary revolts into parliamentary sovereignty, written constitutions, and modern democracy.</p>"
+          }
+        ]
+      },
       "teacher_notes": {
         "primer": "In KT 2.4, pupils close Part 2 by examining how Seven Years’ War debt sparked the American Stamp Act crisis over representation (\"No taxation without representation!\"), how Thomas Paine’s Common Sense and French war allies secured the 1783 Treaty of Paris, and why losing America curbed George III and boosted reform inside Britain.",
         "curriculum_link": "Part 2: Challenging royal authority — Royal authority and the right to representation: the causes of the American Revolution including the relationship between the government and people; impact and significance of the American Revolution.",
@@ -9889,17 +9929,17 @@ const UNIT_DATA = {
                 {
                   "label": "Boston Clashes",
                   "sub1": "1767–1774",
-                  "sub2": "Declaratory Act,…"
+                  "sub2": "Declaratory Act"
                 },
                 {
                   "label": "Key Trigger",
-                  "sub1": "Crispus Attucks,…",
-                  "sub2": "1770 Massacre · 1…"
+                  "sub1": "Attucks & Patriots",
+                  "sub2": "1770 Massacre · Tea"
                 },
                 {
                   "label": "Shift / Impact",
                   "sub1": "By spring 1775",
-                  "sub2": "Relationship betw…"
+                  "sub2": "Britain vs colonies"
                 }
               ]
             }
@@ -9943,12 +9983,12 @@ const UNIT_DATA = {
               "rightHeader": "✗ CROWN / STATE RESPONSE",
               "leftItems": [
                 {
-                  "title": "Jefferson, Washingt…",
-                  "sub": "4 Jul 1776 · 1781 Yorkt…"
+                  "title": "Jefferson & Washington",
+                  "sub": "1776 Act · 1781 Yorktown"
                 },
                 {
                   "title": "Core Demand",
-                  "sub": "4 July 1776 Declaration…"
+                  "sub": "4 July 1776 Declaration"
                 }
               ],
               "rightItems": [
@@ -10849,144 +10889,149 @@ const UNIT_DATA = {
           }
         ]
       },
-      "exam_practice": [
-        {
-          "id": "aqa_pp_l9_exam_q1",
-          "tariff": "8 marks · 10 mins (AQA Paper 2A Q2)",
-          "type": "aqa_significance_8",
-          "question_type": "AQA Paper 2A Q2 Significance (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/B)",
-          "inWorkbook": true,
-          "workbook_badge": "Workbook Task B · Q2 Significance (8m)",
-          "provenance_pill": "Focus · Great Reform Act (1832–1867)",
-          "question": "Explain the significance of the Great Reform Act (1832) in the development of parliamentary democracy in Britain.",
-          "prompt": "Explain BOTH short-term impact/limits in 1832 (56 rotten boroughs cut, Manchester/Birmingham gain MPs vs £10 betrayal & \"male\" ban) AND long-term significance (precedent for 1867 & Chartism).",
-          "examiner_tip": "Do NOT just list seats added or cut—explain why 1832 both frustrated workers in the short term and unlocked 1867–1928 further reform.",
-          "scaffolding": [
-            "Short-Term (1832): Ended notorious rotten boroughs like Old Sarum and enfranchised Manchester & Birmingham—yet £10 property rules excluded working-class men, barred women legally, and kept open voting.",
-            "Long-Term Significance (1832–1867+): Shattered the old aristocratic constitution’s permanence; worker anger sparked Chartism (1838), paving directly toward Disraeli’s 1867 Second Reform Act."
-          ],
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Simple Description",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Basic Facts)",
-              "text": "<p>The Great Reform Act passed in June 1832 under Whig leader Earl Grey. It got rid of fifty-six rotten boroughs like Old Sarum and gave MPs to big industrial towns like Manchester and Birmingham, yet ordinary poor workers and women still were not allowed to vote.</p>",
-              "verdict": "Level 1 (2/8) — Basic facts about 1832 without explaining short- or long-term significance."
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2A (8145/2A/B) Exam Practice",
+        "tariff": "8 marks · 10 mins (AQA Paper 2A Q2) + 8 marks · 10 mins (AQA Paper 2A Q1) + 8 marks · 10 mins (AQA Paper 2A Q3)",
+        "paper_code": "8145/2A/B",
+        "questions": [
+          {
+            "id": "aqa_pp_l9_exam_q1",
+            "tariff": "8 marks · 10 mins (AQA Paper 2A Q2)",
+            "type": "aqa_significance_8",
+            "question_type": "AQA Paper 2A Q2 Significance (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/B)",
+            "inWorkbook": true,
+            "workbook_badge": "Workbook Task B · Q2 Significance (8m)",
+            "provenance_pill": "Focus · Great Reform Act (1832–1867)",
+            "question": "Explain the significance of the Great Reform Act (1832) in the development of parliamentary democracy in Britain.",
+            "prompt": "Explain BOTH short-term impact/limits in 1832 (56 rotten boroughs cut, Manchester/Birmingham gain MPs vs £10 betrayal & \"male\" ban) AND long-term significance (precedent for 1867 & Chartism).",
+            "examiner_tip": "Do NOT just list seats added or cut—explain why 1832 both frustrated workers in the short term and unlocked 1867–1928 further reform.",
+            "scaffolding": [
+              "Short-Term (1832): Ended notorious rotten boroughs like Old Sarum and enfranchised Manchester & Birmingham—yet £10 property rules excluded working-class men, barred women legally, and kept open voting.",
+              "Long-Term Significance (1832–1867+): Shattered the old aristocratic constitution’s permanence; worker anger sparked Chartism (1838), paving directly toward Disraeli’s 1867 Second Reform Act."
+            ],
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Description",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Basic Facts)",
+                "text": "<p>The Great Reform Act passed in June 1832 under Whig leader Earl Grey. It got rid of fifty-six rotten boroughs like Old Sarum and gave MPs to big industrial towns like Manchester and Birmingham, yet ordinary poor workers and women still were not allowed to vote.</p>",
+                "verdict": "Level 1 (2/8) — Basic facts about 1832 without explaining short- or long-term significance."
+              },
+              "tier_5m": {
+                "title": "5/8 Clear Dual Timeframes",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Short & Long-Term Impact)",
+                "text": "<p>In the short term, the 1832 Great Reform Act had mixed impact on democracy. Positively, it abolished fifty-six tiny rotten boroughs such as Old Sarum and gave new MPs to bustling industrial towns like Manchester and Birmingham. However, its £10 property threshold limited voting to ~650,000 middle-class men (18% of adult males), explicitly wrote \"male\" into voting law to exclude women, and kept open public voting.</p><p>In the long term, 1832 was vastly significant because it broke the myth that Britain’s aristocratic system could never change. Working-class anger at betrayal ignited Chartism, forcing Parliament toward further extension of the franchise in the 1867 Second Reform Act.</p>",
+                "verdict": "Level 3 (5/8) — Evaluates 1832 limits alongside long-term precedent clearly."
+              },
+              "tier_8m": {
+                "title": "8/8 Sustained Constitutional Significance",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (Analytical Short & Long-Term)",
+                "text": "<p>In the short term, the Great Reform Act of June 1832 achieved partial modernisation rather than genuine democracy. Pressed by the Birmingham Political Union, the 1831 Bristol Riots, and \"Go for gold!\" bank runs, Earl Grey dismantled fifty-six rotten boroughs like Old Sarum and transferred seats to industrial powerhouses including Manchester, Birmingham, and Sheffield. Yet its £10 rental bar kept 82% of adult men voteless, legally barred women by specifying \"male\" voters, and left open polling ripe for landlord intimidation.</p><p>Longer term, however, 1832 transformed Britain’s democratic trajectory. First, it broke landed Tory monopoly by proving mass extra-parliamentary pressure could force structural change. Second, workers’ furious sense of \"betrayal\" fuelled the 1838 People’s Charter, compelling cautious governments to grant further reform—culminating in Disraeli’s 1867 Second Reform Act (2.5m voters) and paving straight toward 1918–28 universal suffrage.</p>",
+                "verdict": "Level 4 (8/8) — Balanced assessment weighing narrow 1832 terms against unstoppable long-term franchise extension."
+              }
             },
-            "tier_5m": {
-              "title": "5/8 Clear Dual Timeframes",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Short & Long-Term Impact)",
-              "text": "<p>In the short term, the 1832 Great Reform Act had mixed impact on democracy. Positively, it abolished fifty-six tiny rotten boroughs such as Old Sarum and gave new MPs to bustling industrial towns like Manchester and Birmingham. However, its £10 property threshold limited voting to ~650,000 middle-class men (18% of adult males), explicitly wrote \"male\" into voting law to exclude women, and kept open public voting.</p><p>In the long term, 1832 was vastly significant because it broke the myth that Britain’s aristocratic system could never change. Working-class anger at betrayal ignited Chartism, forcing Parliament toward further extension of the franchise in the 1867 Second Reform Act.</p>",
-              "verdict": "Level 3 (5/8) — Evaluates 1832 limits alongside long-term precedent clearly."
-            },
-            "tier_8m": {
-              "title": "8/8 Sustained Constitutional Significance",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (Analytical Short & Long-Term)",
-              "text": "<p>In the short term, the Great Reform Act of June 1832 achieved partial modernisation rather than genuine democracy. Pressed by the Birmingham Political Union, the 1831 Bristol Riots, and \"Go for gold!\" bank runs, Earl Grey dismantled fifty-six rotten boroughs like Old Sarum and transferred seats to industrial powerhouses including Manchester, Birmingham, and Sheffield. Yet its £10 rental bar kept 82% of adult men voteless, legally barred women by specifying \"male\" voters, and left open polling ripe for landlord intimidation.</p><p>Longer term, however, 1832 transformed Britain’s democratic trajectory. First, it broke landed Tory monopoly by proving mass extra-parliamentary pressure could force structural change. Second, workers’ furious sense of \"betrayal\" fuelled the 1838 People’s Charter, compelling cautious governments to grant further reform—culminating in Disraeli’s 1867 Second Reform Act (2.5m voters) and paving straight toward 1918–28 universal suffrage.</p>",
-              "verdict": "Level 4 (8/8) — Balanced assessment weighing narrow 1832 terms against unstoppable long-term franchise extension."
-            }
+            "model": "<p>In the short term, the Great Reform Act of June 1832 achieved partial modernisation rather than genuine democracy. Pressed by the Birmingham Political Union, the 1831 Bristol Riots, and \"Go for gold!\" bank runs, Earl Grey dismantled fifty-six rotten boroughs like Old Sarum and transferred seats to industrial powerhouses including Manchester, Birmingham, and Sheffield. Yet its £10 rental bar kept 82% of adult men voteless, legally barred women by specifying \"male\" voters, and left open polling ripe for landlord intimidation.</p><p>Longer term, however, 1832 transformed Britain’s democratic trajectory. First, it broke landed Tory monopoly by proving mass extra-parliamentary pressure could force structural change. Second, workers’ furious sense of \"betrayal\" fuelled the 1838 People’s Charter, compelling cautious governments to grant further reform—culminating in Disraeli’s 1867 Second Reform Act (2.5m voters) and paving straight toward 1918–28 universal suffrage.</p>"
           },
-          "model": "<p>In the short term, the Great Reform Act of June 1832 achieved partial modernisation rather than genuine democracy. Pressed by the Birmingham Political Union, the 1831 Bristol Riots, and \"Go for gold!\" bank runs, Earl Grey dismantled fifty-six rotten boroughs like Old Sarum and transferred seats to industrial powerhouses including Manchester, Birmingham, and Sheffield. Yet its £10 rental bar kept 82% of adult men voteless, legally barred women by specifying \"male\" voters, and left open polling ripe for landlord intimidation.</p><p>Longer term, however, 1832 transformed Britain’s democratic trajectory. First, it broke landed Tory monopoly by proving mass extra-parliamentary pressure could force structural change. Second, workers’ furious sense of \"betrayal\" fuelled the 1838 People’s Charter, compelling cautious governments to grant further reform—culminating in Disraeli’s 1867 Second Reform Act (2.5m voters) and paving straight toward 1918–28 universal suffrage.</p>"
-        },
-        {
-          "id": "aqa_pp_l9_exam_q2",
-          "tariff": "8 marks · 10 mins (AQA Paper 2A Q1)",
-          "type": "aqa_utility_8",
-          "question_type": "AQA Paper 2A Q1 Source Utility (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/B)",
-          "inWorkbook": false,
-          "provenance_pill": "Source A · \"Dreadful Scene at Manchester\" (1819 Print)",
-          "question": "How useful is Source A to a historian studying radical protest and government reactions in 1819?",
-          "source_stimuli": [
-            {
-              "label": "Source A",
-              "image": "/images/aqa_power_people/l09_s1_peterloo_dreadful_scene.jpg",
-              "caption": "1819 broadside engraving of the Peterloo Massacre at St Peter’s Field, Manchester."
-            }
-          ],
-          "prompt": "Evaluate BOTH what the print reveals visually (women protesters, banners, yeomanry charge) AND how its 1819 London pro-reform provenance shapes reliability.",
-          "examiner_tip": "Connect the printed scene directly to Henry Hunt’s peaceful discipline, female reformers (Mary Fildes), and the Tory Six Acts.",
-          "scaffolding": [
-            "Content: Armed yeomanry charging women, children, and banners around Henry Hunt’s hustings at St Peter’s Field.",
-            "Provenance & Context: Printed in 1819 to stir sympathy for reformers (heightens drama) yet truthfully mirrors 18 deaths, 600 wounded, and Liverpool’s Six Acts."
-          ],
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Simple Detail",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Surface Detail)",
-              "text": "<p>Source A is useful because it shows armed yeomanry cavalry soldiers riding on horses and cutting peaceful ordinary men, women, and children at Peterloo Field in Manchester on 16 August 1819. It proves families got attacked while holding peaceful flags.</p>",
-              "verdict": "Level 1 (2/8) — Basic surface description without provenance or historical context."
+          {
+            "id": "aqa_pp_l9_exam_q2",
+            "tariff": "8 marks · 10 mins (AQA Paper 2A Q1)",
+            "type": "aqa_utility_8",
+            "question_type": "AQA Paper 2A Q1 Source Utility (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/B)",
+            "inWorkbook": false,
+            "provenance_pill": "Source A · \"Dreadful Scene at Manchester\" (1819 Print)",
+            "question": "How useful is Source A to a historian studying radical protest and government reactions in 1819?",
+            "source_stimuli": [
+              {
+                "label": "Source A",
+                "image": "/images/aqa_power_people/l09_s1_peterloo_dreadful_scene.jpg",
+                "caption": "1819 broadside engraving of the Peterloo Massacre at St Peter’s Field, Manchester."
+              }
+            ],
+            "prompt": "Evaluate BOTH what the print reveals visually (women protesters, banners, yeomanry charge) AND how its 1819 London pro-reform provenance shapes reliability.",
+            "examiner_tip": "Connect the printed scene directly to Henry Hunt’s peaceful discipline, female reformers (Mary Fildes), and the Tory Six Acts.",
+            "scaffolding": [
+              "Content: Armed yeomanry charging women, children, and banners around Henry Hunt’s hustings at St Peter’s Field.",
+              "Provenance & Context: Printed in 1819 to stir sympathy for reformers (heightens drama) yet truthfully mirrors 18 deaths, 600 wounded, and Liverpool’s Six Acts."
+            ],
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Detail",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Surface Detail)",
+                "text": "<p>Source A is useful because it shows armed yeomanry cavalry soldiers riding on horses and cutting peaceful ordinary men, women, and children at Peterloo Field in Manchester on 16 August 1819. It proves families got attacked while holding peaceful flags.</p>",
+                "verdict": "Level 1 (2/8) — Basic surface description without provenance or historical context."
+              },
+              "tier_5m": {
+                "title": "5/8 Clear Content & Provenance",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Content + Provenance)",
+                "text": "<p>Source A is useful for revealing the peaceful makeup of the 60,000-strong Manchester crowd on 16 August 1819 and the brutality of the authorities’ response. Showing well-dressed women bearing suffrage banners felled beneath cavalry swords captures eyewitness claims by leaders like Mary Fildes and Henry Hunt, countering government excuses that rioters attacked first.</p><p>However, because this broadside print was sold immediately to outraged pro-reform audiences in 1819, the artist deliberately focuses on helpless victims rather than magistrate panic following the 1789 French Revolution—which later led Liverpool to pass the Six Acts.</p>",
+                "verdict": "Level 3 (5/8) — Connects visual accuracy on peaceful women protesters to pro-reform broadside bias."
+              },
+              "tier_8m": {
+                "title": "8/8 Full Utility Judgement",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (Content + Provenance + Context)",
+                "text": "<p>Source A is deeply useful because it preserves both the peaceful intent of 1819 Manchester protesters and the shock caused nationwide by armed suppression. Showing women in white Sunday dresses carrying reform banners around Henry Hunt’s platform accurately reflects eyewitness records that 60,000 families assembled peaceably for Corn Law repeal and votes, making the 18 deaths and 600 wounded a national scandal dubbed \"Peterloo.\"</p><p>In terms of provenance, published immediately in 1819 by radical sympathisers in London, the engraving exaggerates theatrical melodrama to whip up outrage against Lord Liverpool’s Tories and omit local magistrates’ genuine terror of French-style insurrection. Even with radical bias, Source A accurately captures why Peterloo exposed the gap between industrial towns and an unyielding Tory regime before the Six Acts temporarily silenced rallies.</p>",
+                "verdict": "Level 4 (8/8) — Balanced assessment integrating peaceful female crowd detail, 1819 radical press provenance, and Six Acts context."
+              }
             },
-            "tier_5m": {
-              "title": "5/8 Clear Content & Provenance",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Content + Provenance)",
-              "text": "<p>Source A is useful for revealing the peaceful makeup of the 60,000-strong Manchester crowd on 16 August 1819 and the brutality of the authorities’ response. Showing well-dressed women bearing suffrage banners felled beneath cavalry swords captures eyewitness claims by leaders like Mary Fildes and Henry Hunt, countering government excuses that rioters attacked first.</p><p>However, because this broadside print was sold immediately to outraged pro-reform audiences in 1819, the artist deliberately focuses on helpless victims rather than magistrate panic following the 1789 French Revolution—which later led Liverpool to pass the Six Acts.</p>",
-              "verdict": "Level 3 (5/8) — Connects visual accuracy on peaceful women protesters to pro-reform broadside bias."
-            },
-            "tier_8m": {
-              "title": "8/8 Full Utility Judgement",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (Content + Provenance + Context)",
-              "text": "<p>Source A is deeply useful because it preserves both the peaceful intent of 1819 Manchester protesters and the shock caused nationwide by armed suppression. Showing women in white Sunday dresses carrying reform banners around Henry Hunt’s platform accurately reflects eyewitness records that 60,000 families assembled peaceably for Corn Law repeal and votes, making the 18 deaths and 600 wounded a national scandal dubbed \"Peterloo.\"</p><p>In terms of provenance, published immediately in 1819 by radical sympathisers in London, the engraving exaggerates theatrical melodrama to whip up outrage against Lord Liverpool’s Tories and omit local magistrates’ genuine terror of French-style insurrection. Even with radical bias, Source A accurately captures why Peterloo exposed the gap between industrial towns and an unyielding Tory regime before the Six Acts temporarily silenced rallies.</p>",
-              "verdict": "Level 4 (8/8) — Balanced assessment integrating peaceful female crowd detail, 1819 radical press provenance, and Six Acts context."
-            }
+            "model": "<p>Source A is deeply useful because it preserves both the peaceful intent of 1819 Manchester protesters and the shock caused nationwide by armed suppression. Showing women in white Sunday dresses carrying reform banners around Henry Hunt’s platform accurately reflects eyewitness records that 60,000 families assembled peaceably for Corn Law repeal and votes, making the 18 deaths and 600 wounded a national scandal dubbed \"Peterloo.\"</p><p>In terms of provenance, published immediately in 1819 by radical sympathisers in London, the engraving exaggerates theatrical melodrama to whip up outrage against Lord Liverpool’s Tories and omit local magistrates’ genuine terror of French-style insurrection. Even with radical bias, Source A accurately captures why Peterloo exposed the gap between industrial towns and an unyielding Tory regime before the Six Acts temporarily silenced rallies.</p>"
           },
-          "model": "<p>Source A is deeply useful because it preserves both the peaceful intent of 1819 Manchester protesters and the shock caused nationwide by armed suppression. Showing women in white Sunday dresses carrying reform banners around Henry Hunt’s platform accurately reflects eyewitness records that 60,000 families assembled peaceably for Corn Law repeal and votes, making the 18 deaths and 600 wounded a national scandal dubbed \"Peterloo.\"</p><p>In terms of provenance, published immediately in 1819 by radical sympathisers in London, the engraving exaggerates theatrical melodrama to whip up outrage against Lord Liverpool’s Tories and omit local magistrates’ genuine terror of French-style insurrection. Even with radical bias, Source A accurately captures why Peterloo exposed the gap between industrial towns and an unyielding Tory regime before the Six Acts temporarily silenced rallies.</p>"
-        },
-        {
-          "id": "aqa_pp_l9_exam_q3",
-          "tariff": "8 marks · 10 mins (AQA Paper 2A Q3)",
-          "type": "aqa_compare_8",
-          "question_type": "AQA Paper 2A Q3 Compare Events (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/B)",
-          "inWorkbook": false,
-          "question": "Explain two ways in which radical protest before the Great Reform Act (1832) and the Peasants’ Revolt (1381) were similar.",
-          "prompt": "Compare 1381 and 1819–32 directly across shared causes (economic hardship & unfair government) AND tactics/elite fear of disorder.",
-          "examiner_tip": "Anchor every comparison clearly in specific evidence from BOTH periods (1381 Poll Tax/Mile End vs 1815 Corn Laws/Peterloo/Bristol Riots).",
-          "scaffolding": [
-            "Similarity 1 — Economic Bread & Tax Pain Tied to Political Reform: Compare 1351 wage freeze + 1381 Poll Tax with 1815 Corn Laws + postwar distress driving demands for fairer government.",
-            "Similarity 2 — Authorities Reacting With Armed Force Out of Revolution Fear: Compare Mayor Walworth & 1,500 hangings in 1381 with Manchester Yeomanry sabring Peterloo (1819) & Six Acts / cavalry at Bristol (1831)."
-          ],
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic Similarity",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Simple Comparison)",
-              "text": "<p>The Peasants’ Revolt and 1819–32 protests were similar because poor working families protested when food and taxes became unbearable. In both eras frightened authorities used armed soldiers to kill protesters and protect the old social order before eventually granting limited reform.</p>",
-              "verdict": "Level 1 (2/8) — Simple generalisation needing two developed, named comparisons."
+          {
+            "id": "aqa_pp_l9_exam_q3",
+            "tariff": "8 marks · 10 mins (AQA Paper 2A Q3)",
+            "type": "aqa_compare_8",
+            "question_type": "AQA Paper 2A Q3 Compare Events (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/B)",
+            "inWorkbook": false,
+            "question": "Explain two ways in which radical protest before the Great Reform Act (1832) and the Peasants’ Revolt (1381) were similar.",
+            "prompt": "Compare 1381 and 1819–32 directly across shared causes (economic hardship & unfair government) AND tactics/elite fear of disorder.",
+            "examiner_tip": "Anchor every comparison clearly in specific evidence from BOTH periods (1381 Poll Tax/Mile End vs 1815 Corn Laws/Peterloo/Bristol Riots).",
+            "scaffolding": [
+              "Similarity 1 — Economic Bread & Tax Pain Tied to Political Reform: Compare 1351 wage freeze + 1381 Poll Tax with 1815 Corn Laws + postwar distress driving demands for fairer government.",
+              "Similarity 2 — Authorities Reacting With Armed Force Out of Revolution Fear: Compare Mayor Walworth & 1,500 hangings in 1381 with Manchester Yeomanry sabring Peterloo (1819) & Six Acts / cavalry at Bristol (1831)."
+            ],
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic Similarity",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Comparison)",
+                "text": "<p>The Peasants’ Revolt and 1819–32 protests were similar because poor working families protested when food and taxes became unbearable. In both eras frightened authorities used armed soldiers to kill protesters and protect the old social order before eventually granting limited reform.</p>",
+                "verdict": "Level 1 (2/8) — Simple generalisation needing two developed, named comparisons."
+              },
+              "tier_5m": {
+                "title": "5/8 Clear Dual Comparisons",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Two Developed Similarities)",
+                "text": "<p>First, both 1381 villagers and 1819–32 radicals protested when economic misery mixed with exclusion from political power. Just as 1351 wage locks and the 1381 Poll Tax drove peasants behind Wat Tyler and John Ball, expensive bread under the 1815 Corn Laws combined with zero industrial MPs to drive 60,000 families to Peterloo behind Henry Hunt.</p><p>Second, panicked rulers responded violently in both eras to protect social order. Richard II’s forces slew Wat Tyler at Smithfield and hanged 1,500 villagers, mirrored when Manchester magistrates loosed yeomanry cavalry onto Peterloo (killing 18) before Tory ministers enacted the Six Acts and crushed 1831 Bristol rioters.</p>",
+                "verdict": "Level 3 (5/8) — Two sharp direct comparisons backed by accurate dates and figures."
+              },
+              "tier_8m": {
+                "title": "8/8 Sustained Second-Order Similarity",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (Two Analytical Similarities)",
+                "text": "<p>First, both 1381 villagers and 1819–32 radicals protested when acute economic misery collided with total exclusion from political power. In 1381, post-plague wage locks and a flat Poll Tax fused with John Ball’s call to end serfdom. Identically, expensive Corn Law bread and post-war joblessness after 1815 fuelled Henry Hunt and William Cobbett’s campaign against Old Sarum to extend the franchise.</p><p>Second, ruling elites panicked at mass crowds threatening social hierarchy and answered first with armed force. Mayor Walworth killed Wat Tyler at Smithfield and royal judges hanged roughly 1,500 villagers. Similarly, panicked Tory magistrates unleashed cavalry onto Manchester families at Peterloo (1819) and troops onto Bristol rioters (1831) before revolution fears finally forced Earl Grey into passing the 1832 Great Reform Act.</p>",
+                "verdict": "Level 4 (8/8) — Analyses economic/political fusion and elite fear responses across medieval and nineteenth-century eras."
+              }
             },
-            "tier_5m": {
-              "title": "5/8 Clear Dual Comparisons",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Two Developed Similarities)",
-              "text": "<p>First, both 1381 villagers and 1819–32 radicals protested when economic misery mixed with exclusion from political power. Just as 1351 wage locks and the 1381 Poll Tax drove peasants behind Wat Tyler and John Ball, expensive bread under the 1815 Corn Laws combined with zero industrial MPs to drive 60,000 families to Peterloo behind Henry Hunt.</p><p>Second, panicked rulers responded violently in both eras to protect social order. Richard II’s forces slew Wat Tyler at Smithfield and hanged 1,500 villagers, mirrored when Manchester magistrates loosed yeomanry cavalry onto Peterloo (killing 18) before Tory ministers enacted the Six Acts and crushed 1831 Bristol rioters.</p>",
-              "verdict": "Level 3 (5/8) — Two sharp direct comparisons backed by accurate dates and figures."
-            },
-            "tier_8m": {
-              "title": "8/8 Sustained Second-Order Similarity",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (Two Analytical Similarities)",
-              "text": "<p>First, both 1381 villagers and 1819–32 radicals protested when acute economic misery collided with total exclusion from political power. In 1381, post-plague wage locks and a flat Poll Tax fused with John Ball’s call to end serfdom. Identically, expensive Corn Law bread and post-war joblessness after 1815 fuelled Henry Hunt and William Cobbett’s campaign against Old Sarum to extend the franchise.</p><p>Second, ruling elites panicked at mass crowds threatening social hierarchy and answered first with armed force. Mayor Walworth killed Wat Tyler at Smithfield and royal judges hanged roughly 1,500 villagers. Similarly, panicked Tory magistrates unleashed cavalry onto Manchester families at Peterloo (1819) and troops onto Bristol rioters (1831) before revolution fears finally forced Earl Grey into passing the 1832 Great Reform Act.</p>",
-              "verdict": "Level 4 (8/8) — Analyses economic/political fusion and elite fear responses across medieval and nineteenth-century eras."
-            }
-          },
-          "model": "<p>First, both 1381 villagers and 1819–32 radicals protested when acute economic misery collided with total exclusion from political power. In 1381, post-plague wage locks and a flat Poll Tax fused with John Ball’s call to end serfdom. Identically, expensive Corn Law bread and post-war joblessness after 1815 fuelled Henry Hunt and William Cobbett’s campaign against Old Sarum to extend the franchise.</p><p>Second, ruling elites panicked at mass crowds threatening social hierarchy and answered first with armed force. Mayor Walworth killed Wat Tyler at Smithfield and royal judges hanged roughly 1,500 villagers. Similarly, panicked Tory magistrates unleashed cavalry onto Manchester families at Peterloo (1819) and troops onto Bristol rioters (1831) before revolution fears finally forced Earl Grey into passing the 1832 Great Reform Act.</p>"
-        }
-      ],
+            "model": "<p>First, both 1381 villagers and 1819–32 radicals protested when acute economic misery collided with total exclusion from political power. In 1381, post-plague wage locks and a flat Poll Tax fused with John Ball’s call to end serfdom. Identically, expensive Corn Law bread and post-war joblessness after 1815 fuelled Henry Hunt and William Cobbett’s campaign against Old Sarum to extend the franchise.</p><p>Second, ruling elites panicked at mass crowds threatening social hierarchy and answered first with armed force. Mayor Walworth killed Wat Tyler at Smithfield and royal judges hanged roughly 1,500 villagers. Similarly, panicked Tory magistrates unleashed cavalry onto Manchester families at Peterloo (1819) and troops onto Bristol rioters (1831) before revolution fears finally forced Earl Grey into passing the 1832 Great Reform Act.</p>"
+          }
+        ]
+      },
       "teacher_notes": {
         "primer": "In KT 3.1, pupils move into industrial Britain (1789–1867), diagnosing why tiny rotten boroughs like Old Sarum outvoted Manchester, how cheap radical journalism and Peterloo (1819) pressured Tories into the Six Acts, why 1831 Political Unions and Bristol Riots forced the 1832 Great Reform Act, and how workers’ betrayal laid track toward 1867.",
         "curriculum_link": "Part 3: Reform and reformers — The extension of the franchise: radical protest; the Great Reform Act, causes and impact, including further reform.",
@@ -11082,19 +11127,19 @@ const UNIT_DATA = {
               "kicker": "KT 3.1 • PETERLOO RADICAL PROTEST",
               "steps": [
                 {
-                  "label": "Peterloo Radi…",
+                  "label": "Peterloo Protest",
                   "sub1": "16 Aug 1819",
-                  "sub2": "60,000 peaceful p…"
+                  "sub2": "60,000 charged"
                 },
                 {
                   "label": "Key Trigger",
-                  "sub1": "Henry Hunt, Cobbe…",
-                  "sub2": "18 Killed · Six A…"
+                  "sub1": "Hunt, Cobbett & PM",
+                  "sub2": "18 Killed · Six Acts"
                 },
                 {
                   "label": "Shift / Impact",
                   "sub1": "Eleven years later",
-                  "sub2": "Radical protest a…"
+                  "sub2": "Protest & crackdown"
                 }
               ]
             }
@@ -11138,12 +11183,12 @@ const UNIT_DATA = {
               "rightHeader": "✗ CROWN / STATE RESPONSE",
               "leftItems": [
                 {
-                  "title": "£10 Property Men vs…",
+                  "title": "£10 Men vs Workers",
                   "sub": "56 Cut · £10 Rule"
                 },
                 {
                   "title": "Core Demand",
-                  "sub": "56 rotten boroughs cut…"
+                  "sub": "56 rotten boroughs cut"
                 }
               ],
               "rightItems": [
@@ -11153,7 +11198,7 @@ const UNIT_DATA = {
                 },
                 {
                   "title": "Wider Constraint",
-                  "sub": "Because workers felt be…"
+                  "sub": "Workers felt betrayed"
                 }
               ]
             }
@@ -12039,143 +12084,148 @@ const UNIT_DATA = {
           }
         ]
       },
-      "exam_practice": [
-        {
-          "id": "aqa_pp_l10_exam_q1",
-          "tariff": "8 marks · 10 mins (AQA Paper 2A Q1)",
-          "type": "aqa_utility_8",
-          "question_type": "AQA Paper 2A Q1 Source Utility (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/B)",
-          "inWorkbook": true,
-          "workbook_badge": "Workbook Task A · Q1 Source Utility (8m)",
-          "provenance_pill": "Source B · Kennington Common Daguerreotype (10 Apr 1848)",
-          "question": "How useful is Source B to a historian studying the nature and scale of Chartism in 1848?",
-          "source_stimuli": [
-            {
-              "label": "Source B",
-              "image": "/images/aqa_power_people/l10_s2_kennington_daguerreotype.jpg",
-              "caption": "William Kilburn’s 10 April 1848 daguerreotype photograph of the Chartist meeting on Kennington Common."
-            }
-          ],
-          "prompt": "Assess BOTH what the authentic 1848 photograph shows (peaceful crowd scale, speakers’ wagons, London urban setting) AND how camera framing/commission by Queen Victoria shapes provenance.",
-          "examiner_tip": "Spot that this is a genuine 1848 photograph (unlike Victorian engravings!) while also noting slow shutter lens scope and conflicting crowd estimates (20k vs 150k).",
-          "scaffolding": [
-            "Content Utility: Live photograph confirms a huge, orderly, peaceful assembly gathered calmly around banner-draped speaker wagons rather than rioting with weapons.",
-            "Provenance & Context: Taken live on 10 April 1848 by William Kilburn for Queen Victoria’s royal curiosity; captures only part of the field cleanly and misses Wellington’s 85,000 constables sealing Westminster Bridge and the mocked 1848 petition rejection."
-          ],
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Simple Description",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Basic Observation)",
-              "text": "<p>Source B is useful because it is a genuine live photograph taken of the Chartists standing peacefully together in a huge crowd at Kennington Common in April 1848 beside carts and Charter banners, showing how many working people backed them.</p>",
-              "verdict": "Level 1 (2/8) — Recognises photo authenticity simply without provenance depth or 1848 context."
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2A (8145/2A/B) Exam Practice",
+        "tariff": "8 marks · 10 mins (AQA Paper 2A Q1) + 8 marks · 10 mins (AQA Paper 2A Q2) + 8 marks · 10 mins (AQA Paper 2A Q3)",
+        "paper_code": "8145/2A/B",
+        "questions": [
+          {
+            "id": "aqa_pp_l10_exam_q1",
+            "tariff": "8 marks · 10 mins (AQA Paper 2A Q1)",
+            "type": "aqa_utility_8",
+            "question_type": "AQA Paper 2A Q1 Source Utility (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/B)",
+            "inWorkbook": true,
+            "workbook_badge": "Workbook Task A · Q1 Source Utility (8m)",
+            "provenance_pill": "Source B · Kennington Common Daguerreotype (10 Apr 1848)",
+            "question": "How useful is Source B to a historian studying the nature and scale of Chartism in 1848?",
+            "source_stimuli": [
+              {
+                "label": "Source B",
+                "image": "/images/aqa_power_people/l10_s2_kennington_daguerreotype.jpg",
+                "caption": "William Kilburn’s 10 April 1848 daguerreotype photograph of the Chartist meeting on Kennington Common."
+              }
+            ],
+            "prompt": "Assess BOTH what the authentic 1848 photograph shows (peaceful crowd scale, speakers’ wagons, London urban setting) AND how camera framing/commission by Queen Victoria shapes provenance.",
+            "examiner_tip": "Spot that this is a genuine 1848 photograph (unlike Victorian engravings!) while also noting slow shutter lens scope and conflicting crowd estimates (20k vs 150k).",
+            "scaffolding": [
+              "Content Utility: Live photograph confirms a huge, orderly, peaceful assembly gathered calmly around banner-draped speaker wagons rather than rioting with weapons.",
+              "Provenance & Context: Taken live on 10 April 1848 by William Kilburn for Queen Victoria’s royal curiosity; captures only part of the field cleanly and misses Wellington’s 85,000 constables sealing Westminster Bridge and the mocked 1848 petition rejection."
+            ],
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Description",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Basic Observation)",
+                "text": "<p>Source B is useful because it is a genuine live photograph taken of the Chartists standing peacefully together in a huge crowd at Kennington Common in April 1848 beside carts and Charter banners, showing how many working people backed them.</p>",
+                "verdict": "Level 1 (2/8) — Recognises photo authenticity simply without provenance depth or 1848 context."
+              },
+              "tier_5m": {
+                "title": "5/8 Authentic Photo + Context",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Content + Provenance)",
+                "text": "<p>Source B is extremely useful because William Kilburn captured the 10 April 1848 Kennington Common meeting on the spot rather than inventing scenes later like painters. Showing packed rows of men standing calmly around speaker carts (\"Charter\") counters panicked Tory rumours of a violent armed mob ready to mimic Europe’s 1848 revolutions.</p><p>However, early photographic framing limits exact numbers (historians debate between 20,000 and 150,000 attendees), and the photo omits Wellington’s 85,000 special constables guarding Westminster Bridge—forcing Feargus O’Connor to send the third petition by cab instead of marching.</p>",
+                "verdict": "Level 3 (5/8) — Evaluates photography vs contemporary rumour alongside 1848 police containment context."
+              },
+              "tier_8m": {
+                "title": "8/8 Full Source Utility Evaluation",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (Content + Provenance + Context)",
+                "text": "<p>Source B is uniquely useful primary evidence for judging Chartism’s peaceful mass discipline in April 1848. Unlike partisan cartoons or speeches, Kilburn’s live daguerreotype fixes an unvarnished scene of tens of thousands standing quietly around horse-drawn Charter banners on Kennington Common, proving O’Connor’s rally was orderly rather than an armed revolutionary barricade.</p><p>Nevertheless, its provenance creates technical and political boundaries: commissioned by an anxious Queen Victoria and facing away from police lines, the slow-exposure lens captures only one slice of the common—leaving disputed crowd figures (20,000 police estimates vs 150,000 Chartist claims) unresolved. Crucially, the peaceful frame also misses why Chartism collapsed weeks later: Wellington’s 85,000 special constables sealed Thames bridges while clerks exposed forged signatures inside the third petition, leading to William Cuffay’s autumn transportation.</p>",
+                "verdict": "Level 4 (8/8) — Balances photographic immediacy against technical framing limits, royal commission, and 1848 aftermath."
+              }
             },
-            "tier_5m": {
-              "title": "5/8 Authentic Photo + Context",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Content + Provenance)",
-              "text": "<p>Source B is extremely useful because William Kilburn captured the 10 April 1848 Kennington Common meeting on the spot rather than inventing scenes later like painters. Showing packed rows of men standing calmly around speaker carts (\"Charter\") counters panicked Tory rumours of a violent armed mob ready to mimic Europe’s 1848 revolutions.</p><p>However, early photographic framing limits exact numbers (historians debate between 20,000 and 150,000 attendees), and the photo omits Wellington’s 85,000 special constables guarding Westminster Bridge—forcing Feargus O’Connor to send the third petition by cab instead of marching.</p>",
-              "verdict": "Level 3 (5/8) — Evaluates photography vs contemporary rumour alongside 1848 police containment context."
-            },
-            "tier_8m": {
-              "title": "8/8 Full Source Utility Evaluation",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (Content + Provenance + Context)",
-              "text": "<p>Source B is uniquely useful primary evidence for judging Chartism’s peaceful mass discipline in April 1848. Unlike partisan cartoons or speeches, Kilburn’s live daguerreotype fixes an unvarnished scene of tens of thousands standing quietly around horse-drawn Charter banners on Kennington Common, proving O’Connor’s rally was orderly rather than an armed revolutionary barricade.</p><p>Nevertheless, its provenance creates technical and political boundaries: commissioned by an anxious Queen Victoria and facing away from police lines, the slow-exposure lens captures only one slice of the common—leaving disputed crowd figures (20,000 police estimates vs 150,000 Chartist claims) unresolved. Crucially, the peaceful frame also misses why Chartism collapsed weeks later: Wellington’s 85,000 special constables sealed Thames bridges while clerks exposed forged signatures inside the third petition, leading to William Cuffay’s autumn transportation.</p>",
-              "verdict": "Level 4 (8/8) — Balances photographic immediacy against technical framing limits, royal commission, and 1848 aftermath."
-            }
+            "model": "<p>Source B is uniquely useful primary evidence for judging Chartism’s peaceful mass discipline in April 1848. Unlike partisan cartoons or speeches, Kilburn’s live daguerreotype fixes an unvarnished scene of tens of thousands standing quietly around horse-drawn Charter banners on Kennington Common, proving O’Connor’s rally was orderly rather than an armed revolutionary barricade.</p><p>Nevertheless, its provenance creates technical and political boundaries: commissioned by an anxious Queen Victoria and facing away from police lines, the slow-exposure lens captures only one slice of the common—leaving disputed crowd figures (20,000 police estimates vs 150,000 Chartist claims) unresolved. Crucially, the peaceful frame also misses why Chartism collapsed weeks later: Wellington’s 85,000 special constables sealed Thames bridges while clerks exposed forged signatures inside the third petition, leading to William Cuffay’s autumn transportation.</p>"
           },
-          "model": "<p>Source B is uniquely useful primary evidence for judging Chartism’s peaceful mass discipline in April 1848. Unlike partisan cartoons or speeches, Kilburn’s live daguerreotype fixes an unvarnished scene of tens of thousands standing quietly around horse-drawn Charter banners on Kennington Common, proving O’Connor’s rally was orderly rather than an armed revolutionary barricade.</p><p>Nevertheless, its provenance creates technical and political boundaries: commissioned by an anxious Queen Victoria and facing away from police lines, the slow-exposure lens captures only one slice of the common—leaving disputed crowd figures (20,000 police estimates vs 150,000 Chartist claims) unresolved. Crucially, the peaceful frame also misses why Chartism collapsed weeks later: Wellington’s 85,000 special constables sealed Thames bridges while clerks exposed forged signatures inside the third petition, leading to William Cuffay’s autumn transportation.</p>"
-        },
-        {
-          "id": "aqa_pp_l10_exam_q2",
-          "tariff": "8 marks · 10 mins (AQA Paper 2A Q2)",
-          "type": "aqa_significance_8",
-          "question_type": "AQA Paper 2A Q2 Significance (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/B)",
-          "inWorkbook": false,
-          "question": "Explain the significance of Chartism in the development of democracy in Britain.",
-          "prompt": "Contrast short-term 1840s failure (3 petitions rejected, Newport 1839, Kennington 1848) with long-term transformation (five of Six Points passed 1858–1918, national worker organising).",
-          "examiner_tip": "Do NOT narrate all three petitions separately! Focus 75% on WHY failure in 1848 gave way to passing 5/6 points by 1918.",
-          "scaffolding": [
-            "Short-Term Failure (1838–48): Zero points passed in the 1840s due to tactical Moral/Physical splits, 1848 forged signatures, Newport crackdown, and Peel’s railways.",
-            "Long-Term Significance (1858–1918+): Five of the Six Points became British law (1858 Property abolished, 1872 Secret Ballot, 1911 MP Pay, 1918 Manhood Suffrage/Equal Seats), leaving lasting working-class press and democratic organisation."
-          ],
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Simple Narrative",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Basic Recall)",
-              "text": "<p>Chartism was led by William Lovett and Feargus O’Connor across Britain during the 1830s and 1840s. They sent three huge national petitions asking for six democratic points like secret ballots and universal male votes, yet Parliament rejected all three petitions without passing any laws.</p>",
-              "verdict": "Level 1 (2/8) — Basic facts about the 1840s petitions without judging short- or long-term significance."
+          {
+            "id": "aqa_pp_l10_exam_q2",
+            "tariff": "8 marks · 10 mins (AQA Paper 2A Q2)",
+            "type": "aqa_significance_8",
+            "question_type": "AQA Paper 2A Q2 Significance (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/B)",
+            "inWorkbook": false,
+            "question": "Explain the significance of Chartism in the development of democracy in Britain.",
+            "prompt": "Contrast short-term 1840s failure (3 petitions rejected, Newport 1839, Kennington 1848) with long-term transformation (five of Six Points passed 1858–1918, national worker organising).",
+            "examiner_tip": "Do NOT narrate all three petitions separately! Focus 75% on WHY failure in 1848 gave way to passing 5/6 points by 1918.",
+            "scaffolding": [
+              "Short-Term Failure (1838–48): Zero points passed in the 1840s due to tactical Moral/Physical splits, 1848 forged signatures, Newport crackdown, and Peel’s railways.",
+              "Long-Term Significance (1858–1918+): Five of the Six Points became British law (1858 Property abolished, 1872 Secret Ballot, 1911 MP Pay, 1918 Manhood Suffrage/Equal Seats), leaving lasting working-class press and democratic organisation."
+            ],
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Narrative",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Basic Recall)",
+                "text": "<p>Chartism was led by William Lovett and Feargus O’Connor across Britain during the 1830s and 1840s. They sent three huge national petitions asking for six democratic points like secret ballots and universal male votes, yet Parliament rejected all three petitions without passing any laws.</p>",
+                "verdict": "Level 1 (2/8) — Basic facts about the 1840s petitions without judging short- or long-term significance."
+              },
+              "tier_5m": {
+                "title": "5/8 Failure vs Long-Term Success",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Short & Long-Term Impact)",
+                "text": "<p>In the short term, Chartism failed completely to move Parliament. Three huge petitions in 1839, 1842, and 1848 were rejected outright by MPs, twenty-two protesters died at Newport (1839), William Cuffay was exiled, and not one of the Six Points became law in the 1840s because leaders split between Moral and Physical Force.</p><p>In the long term, however, Chartism laid the democratic blueprint of modern Britain. Between 1858 and 1918, Parliament steadily enacted five of the Six Points—ending MP property limits (1858), introducing the secret ballot (1872), paying MPs (1911), and passing full manhood suffrage (1918)—proving Chartist ideas outlived their 1848 collapse.</p>",
+                "verdict": "Level 3 (5/8) — Strong balance of 1840s failure against 1858–1918 statutory adoption."
+              },
+              "tier_8m": {
+                "title": "8/8 Sustained Democratic Significance",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (Analytical Short & Long-Term)",
+                "text": "<p>In the short term, Chartism appeared an emphatic defeat. Between 1838 and 1848, propertied MPs swept aside 1.28-million and 3.3-million petitions, railway-deployed police suppressed 1842 strikes, and Kennington Common (1848) ended with mocked forged names and William Cuffay’s transportation—failing to pass a single point while economic prosperity quietened protests by 1850.</p><p>Yet longer term, Chartism proved arguably the most significant grassroots democratic movement in British history. Firstly, it taught millions of artisans, miners, and female associations how to organise national newspapers like The Northern Star and cross-city petitions without noble patrons. Secondly, five of its Six Points passed between 1858 and 1918 (culminating in 1872 Secret Ballots, 1911 MP Salaries, and 1918 Universal Manhood Votes), turning the rejected 1838 People’s Charter into the constitutional furniture of modern Britain.</p>",
+                "verdict": "Level 4 (8/8) — Explains both 1840s defeat and lasting organisational + 5/6 legislative victory cleanly."
+              }
             },
-            "tier_5m": {
-              "title": "5/8 Failure vs Long-Term Success",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Short & Long-Term Impact)",
-              "text": "<p>In the short term, Chartism failed completely to move Parliament. Three huge petitions in 1839, 1842, and 1848 were rejected outright by MPs, twenty-two protesters died at Newport (1839), William Cuffay was exiled, and not one of the Six Points became law in the 1840s because leaders split between Moral and Physical Force.</p><p>In the long term, however, Chartism laid the democratic blueprint of modern Britain. Between 1858 and 1918, Parliament steadily enacted five of the Six Points—ending MP property limits (1858), introducing the secret ballot (1872), paying MPs (1911), and passing full manhood suffrage (1918)—proving Chartist ideas outlived their 1848 collapse.</p>",
-              "verdict": "Level 3 (5/8) — Strong balance of 1840s failure against 1858–1918 statutory adoption."
-            },
-            "tier_8m": {
-              "title": "8/8 Sustained Democratic Significance",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (Analytical Short & Long-Term)",
-              "text": "<p>In the short term, Chartism appeared an emphatic defeat. Between 1838 and 1848, propertied MPs swept aside 1.28-million and 3.3-million petitions, railway-deployed police suppressed 1842 strikes, and Kennington Common (1848) ended with mocked forged names and William Cuffay’s transportation—failing to pass a single point while economic prosperity quietened protests by 1850.</p><p>Yet longer term, Chartism proved arguably the most significant grassroots democratic movement in British history. Firstly, it taught millions of artisans, miners, and female associations how to organise national newspapers like The Northern Star and cross-city petitions without noble patrons. Secondly, five of its Six Points passed between 1858 and 1918 (culminating in 1872 Secret Ballots, 1911 MP Salaries, and 1918 Universal Manhood Votes), turning the rejected 1838 People’s Charter into the constitutional furniture of modern Britain.</p>",
-              "verdict": "Level 4 (8/8) — Explains both 1840s defeat and lasting organisational + 5/6 legislative victory cleanly."
-            }
+            "model": "<p>In the short term, Chartism appeared an emphatic defeat. Between 1838 and 1848, propertied MPs swept aside 1.28-million and 3.3-million petitions, railway-deployed police suppressed 1842 strikes, and Kennington Common (1848) ended with mocked forged names and William Cuffay’s transportation—failing to pass a single point while economic prosperity quietened protests by 1850.</p><p>Yet longer term, Chartism proved arguably the most significant grassroots democratic movement in British history. Firstly, it taught millions of artisans, miners, and female associations how to organise national newspapers like The Northern Star and cross-city petitions without noble patrons. Secondly, five of its Six Points passed between 1858 and 1918 (culminating in 1872 Secret Ballots, 1911 MP Salaries, and 1918 Universal Manhood Votes), turning the rejected 1838 People’s Charter into the constitutional furniture of modern Britain.</p>"
           },
-          "model": "<p>In the short term, Chartism appeared an emphatic defeat. Between 1838 and 1848, propertied MPs swept aside 1.28-million and 3.3-million petitions, railway-deployed police suppressed 1842 strikes, and Kennington Common (1848) ended with mocked forged names and William Cuffay’s transportation—failing to pass a single point while economic prosperity quietened protests by 1850.</p><p>Yet longer term, Chartism proved arguably the most significant grassroots democratic movement in British history. Firstly, it taught millions of artisans, miners, and female associations how to organise national newspapers like The Northern Star and cross-city petitions without noble patrons. Secondly, five of its Six Points passed between 1858 and 1918 (culminating in 1872 Secret Ballots, 1911 MP Salaries, and 1918 Universal Manhood Votes), turning the rejected 1838 People’s Charter into the constitutional furniture of modern Britain.</p>"
-        },
-        {
-          "id": "aqa_pp_l10_exam_q3",
-          "tariff": "8 marks · 10 mins (AQA Paper 2A Q3)",
-          "type": "aqa_compare_8",
-          "question_type": "AQA Paper 2A Q3 Compare Events (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/B)",
-          "inWorkbook": false,
-          "question": "Explain two ways in which the Peasants’ Revolt (1381) and Chartism (1838–1848) were similar.",
-          "prompt": "Compare 1381 and Chartism directly in two focused paragraphs—highlighting lower-class economic triggers & failed short-term protest followed by long-term reform.",
-          "examiner_tip": "Do NOT write half an essay on 1381 and half on 1838; weave explicit comparisons inside both paragraphs!",
-          "scaffolding": [
-            "Similarity 1 — Working People’s Economic Misery Driving Political Demands: Compare 1351 Statute + 1381 Poll Tax triggering Wat Tyler’s Mile End demands with 1834 Poor Law workhouses + slumps driving William Lovett’s People’s Charter.",
-            "Similarity 2 — Short-Term Suppression & Elite Ridicule vs Long-Term Gains: Compare Walworth/Smithfield + 1,500 executions with Newport shootings + Cuffay exile & mocked 1848 petition—yet Poll Taxes/serfdom ended and 5/6 Chartist points passed."
-          ],
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Simple Similarity",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Simple Comparison)",
-              "text": "<p>The Peasants’ Revolt and Chartism were very similar because ordinary working people protested peacefully or marched when rulers treated them unfairly over living standards and rights, and in both eras the government used armed soldiers and police to crush protesters.</p>",
-              "verdict": "Level 1 (2/8) — True simple similarity lacking named evidence and dual explanation."
+          {
+            "id": "aqa_pp_l10_exam_q3",
+            "tariff": "8 marks · 10 mins (AQA Paper 2A Q3)",
+            "type": "aqa_compare_8",
+            "question_type": "AQA Paper 2A Q3 Compare Events (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/B)",
+            "inWorkbook": false,
+            "question": "Explain two ways in which the Peasants’ Revolt (1381) and Chartism (1838–1848) were similar.",
+            "prompt": "Compare 1381 and Chartism directly in two focused paragraphs—highlighting lower-class economic triggers & failed short-term protest followed by long-term reform.",
+            "examiner_tip": "Do NOT write half an essay on 1381 and half on 1838; weave explicit comparisons inside both paragraphs!",
+            "scaffolding": [
+              "Similarity 1 — Working People’s Economic Misery Driving Political Demands: Compare 1351 Statute + 1381 Poll Tax triggering Wat Tyler’s Mile End demands with 1834 Poor Law workhouses + slumps driving William Lovett’s People’s Charter.",
+              "Similarity 2 — Short-Term Suppression & Elite Ridicule vs Long-Term Gains: Compare Walworth/Smithfield + 1,500 executions with Newport shootings + Cuffay exile & mocked 1848 petition—yet Poll Taxes/serfdom ended and 5/6 Chartist points passed."
+            ],
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Similarity",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Comparison)",
+                "text": "<p>The Peasants’ Revolt and Chartism were very similar because ordinary working people protested peacefully or marched when rulers treated them unfairly over living standards and rights, and in both eras the government used armed soldiers and police to crush protesters.</p>",
+                "verdict": "Level 1 (2/8) — True simple similarity lacking named evidence and dual explanation."
+              },
+              "tier_5m": {
+                "title": "5/8 Clear Dual Similarities",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Two Developed Comparisons)",
+                "text": "<p>First, both movements turned ordinary people’s economic suffering into bold demands for political fairness. In 1381, frozen wages under the 1351 Statute of Labourers and a flat one-shilling Poll Tax pushed villagers to demand freedom from serfdom under Wat Tyler. Similarly, hated workhouses under the 1834 Poor Law and industrial slumps led William Lovett and working artisans to demand the Six Points Charter in 1838.</p><p>Second, both movements faced violent short-term suppression yet reshaped rights long term. Troops killed Wat Tyler and hanged ~1,500 in 1381 just as soldiers shot 22 at Newport (1839) and exiled William Cuffay (1848)—yet serfdom quietly disappeared after 1381 and five of six Chartist points passed into law by 1918.</p>",
+                "verdict": "Level 3 (5/8) — Two direct, balanced comparisons supported by specific named facts."
+              },
+              "tier_8m": {
+                "title": "8/8 Sustained Analytical Similarity",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (Two Analytical Similarities)",
+                "text": "<p>First, both 1381 and 1838–48 connected urgent economic survival directly to wider demands for political reform. After 1348, the 1351 wage freeze and 1381 Poll Tax drove villagers behind John Ball and Wat Tyler to burn manor court rolls and demand freedom. Four centuries later, factory wage slumps and prison-like 1834 Poor Law workhouses mobilised millions behind William Lovett, Feargus O’Connor, and William Cuffay to demand parliamentary democracy.</p><p>Second, both movements suffered bitter short-term defeat while winning decisive long-term victory. King Richard II executed ~1,500 villagers after Smithfield, just as Westminster soldiers shot twenty-two protesters at Newport (1839) and massed 85,000 special constables at Kennington Common (1848). Yet both reshaped Britain permanently: feudal serfdom vanished inside seventy years after 1381, while five of Chartism’s Six Points entered British law by 1918.</p>",
+                "verdict": "Level 4 (8/8) — Traces structural parallel between material-to-political demands and delayed legislative victory across five centuries."
+              }
             },
-            "tier_5m": {
-              "title": "5/8 Clear Dual Similarities",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Two Developed Comparisons)",
-              "text": "<p>First, both movements turned ordinary people’s economic suffering into bold demands for political fairness. In 1381, frozen wages under the 1351 Statute of Labourers and a flat one-shilling Poll Tax pushed villagers to demand freedom from serfdom under Wat Tyler. Similarly, hated workhouses under the 1834 Poor Law and industrial slumps led William Lovett and working artisans to demand the Six Points Charter in 1838.</p><p>Second, both movements faced violent short-term suppression yet reshaped rights long term. Troops killed Wat Tyler and hanged ~1,500 in 1381 just as soldiers shot 22 at Newport (1839) and exiled William Cuffay (1848)—yet serfdom quietly disappeared after 1381 and five of six Chartist points passed into law by 1918.</p>",
-              "verdict": "Level 3 (5/8) — Two direct, balanced comparisons supported by specific named facts."
-            },
-            "tier_8m": {
-              "title": "8/8 Sustained Analytical Similarity",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (Two Analytical Similarities)",
-              "text": "<p>First, both 1381 and 1838–48 connected urgent economic survival directly to wider demands for political reform. After 1348, the 1351 wage freeze and 1381 Poll Tax drove villagers behind John Ball and Wat Tyler to burn manor court rolls and demand freedom. Four centuries later, factory wage slumps and prison-like 1834 Poor Law workhouses mobilised millions behind William Lovett, Feargus O’Connor, and William Cuffay to demand parliamentary democracy.</p><p>Second, both movements suffered bitter short-term defeat while winning decisive long-term victory. King Richard II executed ~1,500 villagers after Smithfield, just as Westminster soldiers shot twenty-two protesters at Newport (1839) and massed 85,000 special constables at Kennington Common (1848). Yet both reshaped Britain permanently: feudal serfdom vanished inside seventy years after 1381, while five of Chartism’s Six Points entered British law by 1918.</p>",
-              "verdict": "Level 4 (8/8) — Traces structural parallel between material-to-political demands and delayed legislative victory across five centuries."
-            }
-          },
-          "model": "<p>First, both 1381 and 1838–48 connected urgent economic survival directly to wider demands for political reform. After 1348, the 1351 wage freeze and 1381 Poll Tax drove villagers behind John Ball and Wat Tyler to burn manor court rolls and demand freedom. Four centuries later, factory wage slumps and prison-like 1834 Poor Law workhouses mobilised millions behind William Lovett, Feargus O’Connor, and William Cuffay to demand parliamentary democracy.</p><p>Second, both movements suffered bitter short-term defeat while winning decisive long-term victory. King Richard II executed ~1,500 villagers after Smithfield, just as Westminster soldiers shot twenty-two protesters at Newport (1839) and massed 85,000 special constables at Kennington Common (1848). Yet both reshaped Britain permanently: feudal serfdom vanished inside seventy years after 1381, while five of Chartism’s Six Points entered British law by 1918.</p>"
-        }
-      ],
+            "model": "<p>First, both 1381 and 1838–48 connected urgent economic survival directly to wider demands for political reform. After 1348, the 1351 wage freeze and 1381 Poll Tax drove villagers behind John Ball and Wat Tyler to burn manor court rolls and demand freedom. Four centuries later, factory wage slumps and prison-like 1834 Poor Law workhouses mobilised millions behind William Lovett, Feargus O’Connor, and William Cuffay to demand parliamentary democracy.</p><p>Second, both movements suffered bitter short-term defeat while winning decisive long-term victory. King Richard II executed ~1,500 villagers after Smithfield, just as Westminster soldiers shot twenty-two protesters at Newport (1839) and massed 85,000 special constables at Kennington Common (1848). Yet both reshaped Britain permanently: feudal serfdom vanished inside seventy years after 1381, while five of Chartism’s Six Points entered British law by 1918.</p>"
+          }
+        ]
+      },
       "teacher_notes": {
         "primer": "In KT 3.2, pupils trace Britain’s first mass working-class democratic movement—Chartism (1836–48)—connecting 1832 betrayal and 1834 Poor Law workhouses to the Six Points People’s Charter, dissecting the destructive Moral Force vs Physical Force split, and weighing 1840s rejection against five of Six Points becoming statute law by 1918.",
         "curriculum_link": "Part 3: Reform and reformers — Chartism, causes, actions and impact.",
@@ -12271,19 +12321,19 @@ const UNIT_DATA = {
               "kicker": "KT 3.2 • SIX POINTS & TACTICS SPLIT",
               "steps": [
                 {
-                  "label": "Six Points &…",
+                  "label": "Six Points Split",
                   "sub1": "1838–1842",
-                  "sub2": "Six democratic de…"
+                  "sub2": "Six Chartist demands"
                 },
                 {
                   "label": "Key Trigger",
-                  "sub1": "William Lovett (M…",
-                  "sub2": "Moral vs Physical…"
+                  "sub1": "Lovett vs O’Connor",
+                  "sub2": "Moral vs Physical"
                 },
                 {
                   "label": "Shift / Impact",
-                  "sub1": "When petitions me…",
-                  "sub2": "Chartist aims and…"
+                  "sub1": "Petitions mocked",
+                  "sub2": "Aims & tactics split"
                 }
               ]
             }
@@ -12327,12 +12377,12 @@ const UNIT_DATA = {
               "rightHeader": "✗ CROWN / STATE RESPONSE",
               "leftItems": [
                 {
-                  "title": "O’Connor, Wellingto…",
-                  "sub": "85k Constables · Cuffay…"
+                  "title": "O’Connor & Cuffay",
+                  "sub": "85k Constables · Exile"
                 },
                 {
                   "title": "Core Demand",
-                  "sub": "85k special constables,…"
+                  "sub": "85k special constables"
                 }
               ],
               "rightItems": [
@@ -13230,144 +13280,149 @@ const UNIT_DATA = {
           }
         ]
       },
-      "exam_practice": [
-        {
-          "id": "aqa_pp_l11_exam_q1",
-          "tariff": "8 marks · 10 mins (AQA Paper 2A Q3)",
-          "type": "aqa_compare_8",
-          "question_type": "AQA Paper 2A Q3 Compare Events (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/B)",
-          "inWorkbook": true,
-          "workbook_badge": "Workbook Task D · Q3 Compare Events (8m)",
-          "provenance_pill": "Focus · Anti-Slavery Movement vs Anti-Corn Law League",
-          "question": "Explain two ways in which the Anti-Slavery movement (1787–1833) and the Anti-Corn Law League (1838–1846) were similar.",
-          "prompt": "Compare BOTH campaigning groups side-by-side inside each paragraph on methods (mass communication/petitions & parliamentary champions) and peaceful economic pressure.",
-          "examiner_tip": "Do NOT write separate mini-essays on Equiano and Cobden—directly pair their parallel tactics inside Paragraph 1 and Paragraph 2!",
-          "scaffolding": [
-            "Similarity 1 — Mass Persuasion & Parliamentary Champions: Compare Equiano/Mary Prince memoirs, Wedgwood cameos + Wilberforce MPs with Cobden’s Penny Post pamphlets, Exeter Hall rallies + Peel’s repeal.",
-            "Similarity 2 — Economic/Consumer Arguments & Single-Issue Focus: Compare Anti-Slavery 300,000 sugar boycott hitting plantation profits with Anti-Corn Law uniting factory owners & workers on cheap untaxed bread—winning statutory success peacefully."
-          ],
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic Similarity",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Simple Comparison)",
-              "text": "<p>The Anti-Slavery movement and Anti-Corn Law League were remarkably similar because both peaceful pressure groups used printed pamphlets, railway speaking tours, giant petitions, and consumer campaigns rather than armed violence. Crucially, both organised campaigns also built public backing that successfully got historic reform laws passed inside the Westminster Parliament.</p>",
-              "verdict": "Level 1 (2/8) — True simple similarity missing specific evidence for both groups."
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2A (8145/2A/B) Exam Practice",
+        "tariff": "8 marks · 10 mins (AQA Paper 2A Q3) + 8 marks · 10 mins (AQA Paper 2A Q1) + 8 marks · 10 mins (AQA Paper 2A Q2)",
+        "paper_code": "8145/2A/B",
+        "questions": [
+          {
+            "id": "aqa_pp_l11_exam_q1",
+            "tariff": "8 marks · 10 mins (AQA Paper 2A Q3)",
+            "type": "aqa_compare_8",
+            "question_type": "AQA Paper 2A Q3 Compare Events (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/B)",
+            "inWorkbook": true,
+            "workbook_badge": "Workbook Task D · Q3 Compare Events (8m)",
+            "provenance_pill": "Focus · Anti-Slavery Movement vs Anti-Corn Law League",
+            "question": "Explain two ways in which the Anti-Slavery movement (1787–1833) and the Anti-Corn Law League (1838–1846) were similar.",
+            "prompt": "Compare BOTH campaigning groups side-by-side inside each paragraph on methods (mass communication/petitions & parliamentary champions) and peaceful economic pressure.",
+            "examiner_tip": "Do NOT write separate mini-essays on Equiano and Cobden—directly pair their parallel tactics inside Paragraph 1 and Paragraph 2!",
+            "scaffolding": [
+              "Similarity 1 — Mass Persuasion & Parliamentary Champions: Compare Equiano/Mary Prince memoirs, Wedgwood cameos + Wilberforce MPs with Cobden’s Penny Post pamphlets, Exeter Hall rallies + Peel’s repeal.",
+              "Similarity 2 — Economic/Consumer Arguments & Single-Issue Focus: Compare Anti-Slavery 300,000 sugar boycott hitting plantation profits with Anti-Corn Law uniting factory owners & workers on cheap untaxed bread—winning statutory success peacefully."
+            ],
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic Similarity",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Comparison)",
+                "text": "<p>The Anti-Slavery movement and Anti-Corn Law League were remarkably similar because both peaceful pressure groups used printed pamphlets, railway speaking tours, giant petitions, and consumer campaigns rather than armed violence. Crucially, both organised campaigns also built public backing that successfully got historic reform laws passed inside the Westminster Parliament.</p>",
+                "verdict": "Level 1 (2/8) — True simple similarity missing specific evidence for both groups."
+              },
+              "tier_5m": {
+                "title": "5/8 Clear Method Comparisons",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Two Developed Comparisons)",
+                "text": "<p>First, both groups combined nationwide public communication with strong parliamentary champions. The Anti-Slavery movement used Olaudah Equiano’s book tours, Mary Prince’s narrative, and Wedgwood medallions alongside William Wilberforce’s speeches inside Westminster, just as Cobden and Bright used Penny Post leaflets and Exeter Hall rallies alongside lobbying Sir Robert Peel.</p><p>Second, both campaigns focused tightly on a clear single issue without threatening parliamentary democracy itself. By avoiding Physical Force rioting—using Elizabeth Heyrick’s sugar boycott or uniting mill bosses and workers behind cheap bread—both movements persuaded MPs to pass historic statutes in 1807/1833 and 1846.</p>",
+                "verdict": "Level 3 (5/8) — Two direct, balanced comparisons supported by named campaigners and dates."
+              },
+              "tier_8m": {
+                "title": "8/8 Sustained Analytical Comparison",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (Two Analytical Similarities)",
+                "text": "<p>First, both campaigns pioneered disciplined national pressure-group propaganda linking grass-roots communication directly with Westminster legislation. Abolitionists deployed Olaudah Equiano and Mary Prince’s testimonies alongside Josiah Wedgwood’s cameos and 300,000-home petitions to arm William Wilberforce inside Parliament; identifiably, Richard Cobden and John Bright exploited the 1840 Penny Post, railway lecture tours, and massive Exeter Hall meetings until crisis forced Sir Robert Peel to act in 1846.</p><p>Second, both succeeded peacefully where Chartism stalled because they used consumer and economic leverage around a single clear demand rather than challenging MPs’ political monopoly. Elizabeth Heyrick’s sugar boycott hit West Indian plantation profits while reassuring loyalists of peaceful reform, just as Manchester industrialists bankrolled the Anti-Corn Law League and forged temporary unity with hungry workers—turning moral and economic pressure into lasting Acts of Parliament (1807/1833 and 1846).</p>",
+                "verdict": "Level 4 (8/8) — Compares media innovation, insider-outsider links, single-issue discipline, and economic leverage cleanly."
+              }
             },
-            "tier_5m": {
-              "title": "5/8 Clear Method Comparisons",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Two Developed Comparisons)",
-              "text": "<p>First, both groups combined nationwide public communication with strong parliamentary champions. The Anti-Slavery movement used Olaudah Equiano’s book tours, Mary Prince’s narrative, and Wedgwood medallions alongside William Wilberforce’s speeches inside Westminster, just as Cobden and Bright used Penny Post leaflets and Exeter Hall rallies alongside lobbying Sir Robert Peel.</p><p>Second, both campaigns focused tightly on a clear single issue without threatening parliamentary democracy itself. By avoiding Physical Force rioting—using Elizabeth Heyrick’s sugar boycott or uniting mill bosses and workers behind cheap bread—both movements persuaded MPs to pass historic statutes in 1807/1833 and 1846.</p>",
-              "verdict": "Level 3 (5/8) — Two direct, balanced comparisons supported by named campaigners and dates."
-            },
-            "tier_8m": {
-              "title": "8/8 Sustained Analytical Comparison",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (Two Analytical Similarities)",
-              "text": "<p>First, both campaigns pioneered disciplined national pressure-group propaganda linking grass-roots communication directly with Westminster legislation. Abolitionists deployed Olaudah Equiano and Mary Prince’s testimonies alongside Josiah Wedgwood’s cameos and 300,000-home petitions to arm William Wilberforce inside Parliament; identifiably, Richard Cobden and John Bright exploited the 1840 Penny Post, railway lecture tours, and massive Exeter Hall meetings until crisis forced Sir Robert Peel to act in 1846.</p><p>Second, both succeeded peacefully where Chartism stalled because they used consumer and economic leverage around a single clear demand rather than challenging MPs’ political monopoly. Elizabeth Heyrick’s sugar boycott hit West Indian plantation profits while reassuring loyalists of peaceful reform, just as Manchester industrialists bankrolled the Anti-Corn Law League and forged temporary unity with hungry workers—turning moral and economic pressure into lasting Acts of Parliament (1807/1833 and 1846).</p>",
-              "verdict": "Level 4 (8/8) — Compares media innovation, insider-outsider links, single-issue discipline, and economic leverage cleanly."
-            }
+            "model": "<p>First, both campaigns pioneered disciplined national pressure-group propaganda linking grass-roots communication directly with Westminster legislation. Abolitionists deployed Olaudah Equiano and Mary Prince’s testimonies alongside Josiah Wedgwood’s cameos and 300,000-home petitions to arm William Wilberforce inside Parliament; identifiably, Richard Cobden and John Bright exploited the 1840 Penny Post, railway lecture tours, and massive Exeter Hall meetings until crisis forced Sir Robert Peel to act in 1846.</p><p>Second, both succeeded peacefully where Chartism stalled because they used consumer and economic leverage around a single clear demand rather than challenging MPs’ political monopoly. Elizabeth Heyrick’s sugar boycott hit West Indian plantation profits while reassuring loyalists of peaceful reform, just as Manchester industrialists bankrolled the Anti-Corn Law League and forged temporary unity with hungry workers—turning moral and economic pressure into lasting Acts of Parliament (1807/1833 and 1846).</p>"
           },
-          "model": "<p>First, both campaigns pioneered disciplined national pressure-group propaganda linking grass-roots communication directly with Westminster legislation. Abolitionists deployed Olaudah Equiano and Mary Prince’s testimonies alongside Josiah Wedgwood’s cameos and 300,000-home petitions to arm William Wilberforce inside Parliament; identifiably, Richard Cobden and John Bright exploited the 1840 Penny Post, railway lecture tours, and massive Exeter Hall meetings until crisis forced Sir Robert Peel to act in 1846.</p><p>Second, both succeeded peacefully where Chartism stalled because they used consumer and economic leverage around a single clear demand rather than challenging MPs’ political monopoly. Elizabeth Heyrick’s sugar boycott hit West Indian plantation profits while reassuring loyalists of peaceful reform, just as Manchester industrialists bankrolled the Anti-Corn Law League and forged temporary unity with hungry workers—turning moral and economic pressure into lasting Acts of Parliament (1807/1833 and 1846).</p>"
-        },
-        {
-          "id": "aqa_pp_l11_exam_q2",
-          "tariff": "8 marks · 10 mins (AQA Paper 2A Q1)",
-          "type": "aqa_utility_8",
-          "question_type": "AQA Paper 2A Q1 Source Utility (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/B)",
-          "inWorkbook": false,
-          "provenance_pill": "Source A · Gillray Anti-Saccharrites Cartoon (1792)",
-          "question": "How useful is Source A to a historian studying the methods and public impact of the Anti-Slavery movement?",
-          "source_stimuli": [
-            {
-              "label": "Source A",
-              "image": "/images/aqa_power_people/l11_s1_sugar_boycott_1792.jpg",
-              "caption": "James Gillray, Anti-Saccharrites, or John Bull and his Family leaving off Sugar (1792)."
-            }
-          ],
-          "prompt": "Evaluate BOTH what Gillray’s cartoon reveals about household sugar boycotts & women consumers AND how satirical caricature limits it.",
-          "examiner_tip": "Spot WHY a cynical royal satire is actually brilliant proof that the 1791–92 sugar boycott reached every dining table in Britain!",
-          "scaffolding": [
-            "Content: Shows George III and Queen Charlotte praising bitter unsweetened tea while grimacing princesses represent households giving up Caribbean slave sugar.",
-            "Provenance & Context: Printed by Tory satirist James Gillray in 1792 to mock royal penny-pinching; exaggerates royal enthusiasm yet corroborates 300,000 families boycotting slave sugar alongside Equiano & Wedgwood."
-          ],
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Surface Observation",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Simple Detail)",
-              "text": "<p>Source A is useful because James Gillray depicts King George III and Queen Charlotte drinking bitter tea without sugar while their young princesses pull unhappy faces. This confirms British abolitionists urged households across Britain to stop buying slave-grown sugar in 1792.</p>",
-              "verdict": "Level 1 (2/8) — Basic observation missing provenance, satire irony, and wider 1790s abolition context."
+          {
+            "id": "aqa_pp_l11_exam_q2",
+            "tariff": "8 marks · 10 mins (AQA Paper 2A Q1)",
+            "type": "aqa_utility_8",
+            "question_type": "AQA Paper 2A Q1 Source Utility (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/B)",
+            "inWorkbook": false,
+            "provenance_pill": "Source A · Gillray Anti-Saccharrites Cartoon (1792)",
+            "question": "How useful is Source A to a historian studying the methods and public impact of the Anti-Slavery movement?",
+            "source_stimuli": [
+              {
+                "label": "Source A",
+                "image": "/images/aqa_power_people/l11_s1_sugar_boycott_1792.jpg",
+                "caption": "James Gillray, Anti-Saccharrites, or John Bull and his Family leaving off Sugar (1792)."
+              }
+            ],
+            "prompt": "Evaluate BOTH what Gillray’s cartoon reveals about household sugar boycotts & women consumers AND how satirical caricature limits it.",
+            "examiner_tip": "Spot WHY a cynical royal satire is actually brilliant proof that the 1791–92 sugar boycott reached every dining table in Britain!",
+            "scaffolding": [
+              "Content: Shows George III and Queen Charlotte praising bitter unsweetened tea while grimacing princesses represent households giving up Caribbean slave sugar.",
+              "Provenance & Context: Printed by Tory satirist James Gillray in 1792 to mock royal penny-pinching; exaggerates royal enthusiasm yet corroborates 300,000 families boycotting slave sugar alongside Equiano & Wedgwood."
+            ],
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Surface Observation",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Detail)",
+                "text": "<p>Source A is useful because James Gillray depicts King George III and Queen Charlotte drinking bitter tea without sugar while their young princesses pull unhappy faces. This confirms British abolitionists urged households across Britain to stop buying slave-grown sugar in 1792.</p>",
+                "verdict": "Level 1 (2/8) — Basic observation missing provenance, satire irony, and wider 1790s abolition context."
+              },
+              "tier_5m": {
+                "title": "5/8 Clear Content & Satire Context",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Content + Provenance)",
+                "text": "<p>Source A is very useful because, even though James Gillray drew it in 1792 to mock King George III’s notorious stinginess, a joke only worked if British audiences immediately recognised the nationwide sugar boycott. Knowing over 300,000 families—especially women buying groceries—refused slave-grown sugar confirms ordinary consumers transformed abolition into an everyday moral boycott.</p><p>However, satirical exaggeration limits Source A because George III himself did not actively lead abolitionism; in reality, campaigners like Olaudah Equiano, Elizabeth Heyrick later in 1824, and William Wilberforce drove Parliament toward 1807 abolition.</p>",
+                "verdict": "Level 3 (5/8) — Uses satire logic (\"the joke proves the boycott was household news\") and royal caveat cleanly."
+              },
+              "tier_8m": {
+                "title": "8/8 Full Utility Judgement",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (Content + Provenance + Context)",
+                "text": "<p>Source A is unexpectedly rich evidence for the grass-roots consumer power of Britain’s 1790s Anti-Slavery movement. By depicting Queen Charlotte enthusiastically serving bitter, unsweetened tea to grimacing princesses (\"O delicious!\"), Gillray highlights how domestic women’s purchasing choices stood at the centre of the 1791–92 sugar boycott—a boycott joined by roughly 300,000 British households that slashed Caribbean sugar sales by a third.</p><p>Critically, provenance strengthens rather than weakens its value: Gillray was a cynical London caricaturist poking fun at royal miserliness rather than an abolitionist campaign writer. That a mainstream comic print expected London buyers to laugh instantly at abstaining from sugar proves abolition had moved far beyond Parliament into national culture—even if Gillray wrongly implies royal support while ignoring key voices like Olaudah Equiano, Wedgwood cameos, and later women activists under Elizabeth Heyrick.</p>",
+                "verdict": "Level 4 (8/8) — Evaluates consumer/gender detail, unintentional satire confirmation, and 1790s–1833 context."
+              }
             },
-            "tier_5m": {
-              "title": "5/8 Clear Content & Satire Context",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Content + Provenance)",
-              "text": "<p>Source A is very useful because, even though James Gillray drew it in 1792 to mock King George III’s notorious stinginess, a joke only worked if British audiences immediately recognised the nationwide sugar boycott. Knowing over 300,000 families—especially women buying groceries—refused slave-grown sugar confirms ordinary consumers transformed abolition into an everyday moral boycott.</p><p>However, satirical exaggeration limits Source A because George III himself did not actively lead abolitionism; in reality, campaigners like Olaudah Equiano, Elizabeth Heyrick later in 1824, and William Wilberforce drove Parliament toward 1807 abolition.</p>",
-              "verdict": "Level 3 (5/8) — Uses satire logic (\"the joke proves the boycott was household news\") and royal caveat cleanly."
-            },
-            "tier_8m": {
-              "title": "8/8 Full Utility Judgement",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (Content + Provenance + Context)",
-              "text": "<p>Source A is unexpectedly rich evidence for the grass-roots consumer power of Britain’s 1790s Anti-Slavery movement. By depicting Queen Charlotte enthusiastically serving bitter, unsweetened tea to grimacing princesses (\"O delicious!\"), Gillray highlights how domestic women’s purchasing choices stood at the centre of the 1791–92 sugar boycott—a boycott joined by roughly 300,000 British households that slashed Caribbean sugar sales by a third.</p><p>Critically, provenance strengthens rather than weakens its value: Gillray was a cynical London caricaturist poking fun at royal miserliness rather than an abolitionist campaign writer. That a mainstream comic print expected London buyers to laugh instantly at abstaining from sugar proves abolition had moved far beyond Parliament into national culture—even if Gillray wrongly implies royal support while ignoring key voices like Olaudah Equiano, Wedgwood cameos, and later women activists under Elizabeth Heyrick.</p>",
-              "verdict": "Level 4 (8/8) — Evaluates consumer/gender detail, unintentional satire confirmation, and 1790s–1833 context."
-            }
+            "model": "<p>Source A is unexpectedly rich evidence for the grass-roots consumer power of Britain’s 1790s Anti-Slavery movement. By depicting Queen Charlotte enthusiastically serving bitter, unsweetened tea to grimacing princesses (\"O delicious!\"), Gillray highlights how domestic women’s purchasing choices stood at the centre of the 1791–92 sugar boycott—a boycott joined by roughly 300,000 British households that slashed Caribbean sugar sales by a third.</p><p>Critically, provenance strengthens rather than weakens its value: Gillray was a cynical London caricaturist poking fun at royal miserliness rather than an abolitionist campaign writer. That a mainstream comic print expected London buyers to laugh instantly at abstaining from sugar proves abolition had moved far beyond Parliament into national culture—even if Gillray wrongly implies royal support while ignoring key voices like Olaudah Equiano, Wedgwood cameos, and later women activists under Elizabeth Heyrick.</p>"
           },
-          "model": "<p>Source A is unexpectedly rich evidence for the grass-roots consumer power of Britain’s 1790s Anti-Slavery movement. By depicting Queen Charlotte enthusiastically serving bitter, unsweetened tea to grimacing princesses (\"O delicious!\"), Gillray highlights how domestic women’s purchasing choices stood at the centre of the 1791–92 sugar boycott—a boycott joined by roughly 300,000 British households that slashed Caribbean sugar sales by a third.</p><p>Critically, provenance strengthens rather than weakens its value: Gillray was a cynical London caricaturist poking fun at royal miserliness rather than an abolitionist campaign writer. That a mainstream comic print expected London buyers to laugh instantly at abstaining from sugar proves abolition had moved far beyond Parliament into national culture—even if Gillray wrongly implies royal support while ignoring key voices like Olaudah Equiano, Wedgwood cameos, and later women activists under Elizabeth Heyrick.</p>"
-        },
-        {
-          "id": "aqa_pp_l11_exam_q3",
-          "tariff": "8 marks · 10 mins (AQA Paper 2A Q2)",
-          "type": "aqa_significance_8",
-          "question_type": "AQA Paper 2A Q2 Significance (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/B)",
-          "inWorkbook": false,
-          "question": "Explain the significance of the factory reformers in improving working conditions in Britain.",
-          "prompt": "Explain short-term limits/enforcement struggles (only 4 inspectors in 1833, mill evasion) AND long-term shift away from laissez-faire state indifference (1842 Mines, 1847 Ten Hours, worker rights precedent).",
-          "examiner_tip": "Focus on the principle of STATE INTERVENTION (\"end of pure laissez-faire\") as the long-term constitutional breakthrough!",
-          "scaffolding": [
-            "Short-Term (1833–47): 1833 Factory Act banned child labour under nine and created four paid inspectors, yet bosses faked age notes until Shaftesbury pushed the 1842 Mines Act and 1847 Ten Hours Act.",
-            "Long-Term Significance: Ended pure laissez-faire dogma by establishing Parliament’s permanent duty to inspect private workplaces and protect vulnerable workers."
-          ],
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Simple Facts",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Basic Recall)",
-              "text": "<p>Lord Shaftesbury helped steer the 1833 Factory Act and the 1842 Mines Act through Westminster Parliament alongside Richard Oastler. These laws stopped young children under nine working inside dangerous cotton mills and barred women and boys from working underground down coal mines.</p>",
-              "verdict": "Level 1 (2/8) — Simple factual recall missing short-term inspector limits and long-term shift from laissez-faire."
+          {
+            "id": "aqa_pp_l11_exam_q3",
+            "tariff": "8 marks · 10 mins (AQA Paper 2A Q2)",
+            "type": "aqa_significance_8",
+            "question_type": "AQA Paper 2A Q2 Significance (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/B)",
+            "inWorkbook": false,
+            "question": "Explain the significance of the factory reformers in improving working conditions in Britain.",
+            "prompt": "Explain short-term limits/enforcement struggles (only 4 inspectors in 1833, mill evasion) AND long-term shift away from laissez-faire state indifference (1842 Mines, 1847 Ten Hours, worker rights precedent).",
+            "examiner_tip": "Focus on the principle of STATE INTERVENTION (\"end of pure laissez-faire\") as the long-term constitutional breakthrough!",
+            "scaffolding": [
+              "Short-Term (1833–47): 1833 Factory Act banned child labour under nine and created four paid inspectors, yet bosses faked age notes until Shaftesbury pushed the 1842 Mines Act and 1847 Ten Hours Act.",
+              "Long-Term Significance: Ended pure laissez-faire dogma by establishing Parliament’s permanent duty to inspect private workplaces and protect vulnerable workers."
+            ],
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Facts",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Basic Recall)",
+                "text": "<p>Lord Shaftesbury helped steer the 1833 Factory Act and the 1842 Mines Act through Westminster Parliament alongside Richard Oastler. These laws stopped young children under nine working inside dangerous cotton mills and barred women and boys from working underground down coal mines.</p>",
+                "verdict": "Level 1 (2/8) — Simple factual recall missing short-term inspector limits and long-term shift from laissez-faire."
+              },
+              "tier_5m": {
+                "title": "5/8 Clear Enforcement & Laissez-Faire Shift",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Short & Long-Term Impact)",
+                "text": "<p>In the short term, factory reformers faced steep limits when passing early laws. Although Richard Oastler’s speeches, Sadler’s 1832 committee, and Lord Shaftesbury won the 1833 Factory Act banning under-nines and hiring four government inspectors, four inspectors could barely police over 3,000 mills, allowing greedy bosses to evade age rules. Further pressure was needed to pass the 1842 Mines Act and 1847 Ten Hours Act.</p><p>In the long term, Shaftesbury’s campaigns shattered laissez-faire beliefs that governments should never interfere inside private factories—setting the lasting principle of independent workplace inspection and legal safety protection.</p>",
+                "verdict": "Level 3 (5/8) — Evaluates practical inspector limits and ideological break with laissez-faire."
+              },
+              "tier_8m": {
+                "title": "8/8 Sustained Regulatory Significance",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (Analytical Short & Long-Term)",
+                "text": "<p>In the short term, Lord Shaftesbury, Richard Oastler, and northern Short Time Committees won genuine yet uneven relief for working families. Armed with harrowing child testimony from Sadler’s 1832 Report, the 1833 Factory Act finally appointed four salaried inspectors—unlike ignored earlier laws—yet four officials could not police thousands of mills, leaving forged age certificates and twelve-hour shifts widespread until Shaftesbury’s 1842 Mines Act and 1847 Ten Hours Act closed loopholes.</p><p>Longer term, however, factory reform transformed the relationship between state and citizen in Britain. By proving that Parliament could inspect private workshops, set legal age/hour caps, and restrict employer profit to protect human welfare, Shaftesbury broke laissez-faire orthodoxy—paving the direct constitutional path toward Edwin Chadwick’s sanitary laws (1875), modern health-and-safety rules, and twentieth-century employment equality.</p>",
+                "verdict": "Level 4 (8/8) — Integrates short-term inspection limits with monumental ideological break from laissez-faire."
+              }
             },
-            "tier_5m": {
-              "title": "5/8 Clear Enforcement & Laissez-Faire Shift",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Short & Long-Term Impact)",
-              "text": "<p>In the short term, factory reformers faced steep limits when passing early laws. Although Richard Oastler’s speeches, Sadler’s 1832 committee, and Lord Shaftesbury won the 1833 Factory Act banning under-nines and hiring four government inspectors, four inspectors could barely police over 3,000 mills, allowing greedy bosses to evade age rules. Further pressure was needed to pass the 1842 Mines Act and 1847 Ten Hours Act.</p><p>In the long term, Shaftesbury’s campaigns shattered laissez-faire beliefs that governments should never interfere inside private factories—setting the lasting principle of independent workplace inspection and legal safety protection.</p>",
-              "verdict": "Level 3 (5/8) — Evaluates practical inspector limits and ideological break with laissez-faire."
-            },
-            "tier_8m": {
-              "title": "8/8 Sustained Regulatory Significance",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (Analytical Short & Long-Term)",
-              "text": "<p>In the short term, Lord Shaftesbury, Richard Oastler, and northern Short Time Committees won genuine yet uneven relief for working families. Armed with harrowing child testimony from Sadler’s 1832 Report, the 1833 Factory Act finally appointed four salaried inspectors—unlike ignored earlier laws—yet four officials could not police thousands of mills, leaving forged age certificates and twelve-hour shifts widespread until Shaftesbury’s 1842 Mines Act and 1847 Ten Hours Act closed loopholes.</p><p>Longer term, however, factory reform transformed the relationship between state and citizen in Britain. By proving that Parliament could inspect private workshops, set legal age/hour caps, and restrict employer profit to protect human welfare, Shaftesbury broke laissez-faire orthodoxy—paving the direct constitutional path toward Edwin Chadwick’s sanitary laws (1875), modern health-and-safety rules, and twentieth-century employment equality.</p>",
-              "verdict": "Level 4 (8/8) — Integrates short-term inspection limits with monumental ideological break from laissez-faire."
-            }
-          },
-          "model": "<p>In the short term, Lord Shaftesbury, Richard Oastler, and northern Short Time Committees won genuine yet uneven relief for working families. Armed with harrowing child testimony from Sadler’s 1832 Report, the 1833 Factory Act finally appointed four salaried inspectors—unlike ignored earlier laws—yet four officials could not police thousands of mills, leaving forged age certificates and twelve-hour shifts widespread until Shaftesbury’s 1842 Mines Act and 1847 Ten Hours Act closed loopholes.</p><p>Longer term, however, factory reform transformed the relationship between state and citizen in Britain. By proving that Parliament could inspect private workshops, set legal age/hour caps, and restrict employer profit to protect human welfare, Shaftesbury broke laissez-faire orthodoxy—paving the direct constitutional path toward Edwin Chadwick’s sanitary laws (1875), modern health-and-safety rules, and twentieth-century employment equality.</p>"
-        }
-      ],
+            "model": "<p>In the short term, Lord Shaftesbury, Richard Oastler, and northern Short Time Committees won genuine yet uneven relief for working families. Armed with harrowing child testimony from Sadler’s 1832 Report, the 1833 Factory Act finally appointed four salaried inspectors—unlike ignored earlier laws—yet four officials could not police thousands of mills, leaving forged age certificates and twelve-hour shifts widespread until Shaftesbury’s 1842 Mines Act and 1847 Ten Hours Act closed loopholes.</p><p>Longer term, however, factory reform transformed the relationship between state and citizen in Britain. By proving that Parliament could inspect private workshops, set legal age/hour caps, and restrict employer profit to protect human welfare, Shaftesbury broke laissez-faire orthodoxy—paving the direct constitutional path toward Edwin Chadwick’s sanitary laws (1875), modern health-and-safety rules, and twentieth-century employment equality.</p>"
+          }
+        ]
+      },
       "teacher_notes": {
         "primer": "In KT 3.3, pupils compare how four overlapping Victorian campaigning groups—Anti-Slavery (Equiano, Mary Prince, Wedgwood, Heyrick, Wilberforce), Anti-Corn Law League (Cobden, Bright), Factory Reformers (Oastler, Sadler, Shaftesbury), and Social Reformers (Fry, Chadwick)—adapted peaceful communication, boycotts, and parliamentary champions to turn moral pressure into British statute law.",
         "curriculum_link": "Part 3: Reform and reformers — Protest and change: campaigning groups and their methods and impact, including the Anti-Slavery movement; the Anti-Corn Law League; factory reformers; social reformers.",
@@ -13463,19 +13518,19 @@ const UNIT_DATA = {
               "kicker": "KT 3.3 • ANTI-CORN LAW LEAGUE",
               "steps": [
                 {
-                  "label": "Anti-Corn Law…",
+                  "label": "Anti-Corn League",
                   "sub1": "1838–1846",
-                  "sub2": "Wealthy mill fund…"
+                  "sub2": "Mill owners’ funds"
                 },
                 {
                   "label": "Key Trigger",
-                  "sub1": "Richard Cobden, B…",
-                  "sub2": "Cobden & 1846 Rep…"
+                  "sub1": "Cobden, Bright & Peel",
+                  "sub2": "Cobden & 1846 Repeal"
                 },
                 {
                   "label": "Shift / Impact",
-                  "sub1": "While bosses want…",
-                  "sub2": "The Anti-Corn Law…"
+                  "sub1": "Bosses sought cheap",
+                  "sub2": "League & 1846 repeal"
                 }
               ]
             }
@@ -13519,12 +13574,12 @@ const UNIT_DATA = {
               "rightHeader": "✗ CROWN / STATE RESPONSE",
               "leftItems": [
                 {
-                  "title": "Elizabeth Fry & Edw…",
+                  "title": "Fry & Chadwick",
                   "sub": "1823 Gaols · 1875 Health"
                 },
                 {
                   "title": "Core Demand",
-                  "sub": "Newgate prison schools…"
+                  "sub": "Newgate school & 1875 Act"
                 }
               ],
               "rightItems": [
@@ -13534,7 +13589,7 @@ const UNIT_DATA = {
                 },
                 {
                   "title": "Wider Constraint",
-                  "sub": "Looking across all four…"
+                  "sub": "Comparing 4 campaigns"
                 }
               ]
             }
@@ -14421,147 +14476,152 @@ const UNIT_DATA = {
           }
         ]
       },
-      "exam_practice": [
-        {
-          "id": "aqa_pp_l12_exam_q1",
-          "tariff": "8 marks · 10 mins (AQA Paper 2A Q2)",
-          "type": "aqa_significance_8",
-          "question_type": "AQA Paper 2A Q2 Significance (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/B)",
-          "inWorkbook": true,
-          "workbook_badge": "Workbook Task C · Q2 Significance (8m)",
-          "provenance_pill": "Focus · 1888 Matchgirls & 1889 Dockers’ Strikes (New Unionism)",
-          "question": "Explain the significance of New Unionism, including the match girls’ and dockers’ strikes, in the development of workers’ rights.",
-          "prompt": "Explain BOTH short-term victories for East End unskilled workers (1888–89) AND long-term growth of mass unions plus creation of the 1900 Labour Party.",
-          "examiner_tip": "Do NOT narrate how matches or docks operated in isolation—focus on WHY winning these two strikes shifted unionism from elite skilled crafts to millions of ordinary workers!",
-          "scaffolding": [
-            "Short-Term Impact (1888–89): Proved low-paid unskilled women (Matchgirls, Sarah Chapman/Besant) and casual dockers (Ben Tillett’s 6d Tanner) could strike and win via public sympathy and cross-union funds.",
-            "Long-Term Significance (1890s–1900s): Doubled national union membership toward two million, sparked gasworkers/women’s unions, and drove unions to found the 1900 Labour Representation Committee."
-          ],
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Narrative Recall",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Basic Facts)",
-              "text": "<p>In July 1888 the match girls at Bryant and May went on strike led by Sarah Chapman against unfair fines and terrible phossy jaw. In 1889 London dockers struck for sixpence an hour. Both brave strikes won complete victories for low-paid workers.</p>",
-              "verdict": "Level 1 (2/8) — Accurate facts about 1888–89 strikes without analysing short- or long-term significance."
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2A (8145/2A/B) Exam Practice",
+        "tariff": "8 marks · 10 mins (AQA Paper 2A Q2) + 8 marks · 10 mins (AQA Paper 2A Q1) + 16 marks + 4 SPaG · 25 mins (AQA Paper 2A Q4)",
+        "paper_code": "8145/2A/B",
+        "questions": [
+          {
+            "id": "aqa_pp_l12_exam_q1",
+            "tariff": "8 marks · 10 mins (AQA Paper 2A Q2)",
+            "type": "aqa_significance_8",
+            "question_type": "AQA Paper 2A Q2 Significance (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/B)",
+            "inWorkbook": true,
+            "workbook_badge": "Workbook Task C · Q2 Significance (8m)",
+            "provenance_pill": "Focus · 1888 Matchgirls & 1889 Dockers’ Strikes (New Unionism)",
+            "question": "Explain the significance of New Unionism, including the match girls’ and dockers’ strikes, in the development of workers’ rights.",
+            "prompt": "Explain BOTH short-term victories for East End unskilled workers (1888–89) AND long-term growth of mass unions plus creation of the 1900 Labour Party.",
+            "examiner_tip": "Do NOT narrate how matches or docks operated in isolation—focus on WHY winning these two strikes shifted unionism from elite skilled crafts to millions of ordinary workers!",
+            "scaffolding": [
+              "Short-Term Impact (1888–89): Proved low-paid unskilled women (Matchgirls, Sarah Chapman/Besant) and casual dockers (Ben Tillett’s 6d Tanner) could strike and win via public sympathy and cross-union funds.",
+              "Long-Term Significance (1890s–1900s): Doubled national union membership toward two million, sparked gasworkers/women’s unions, and drove unions to found the 1900 Labour Representation Committee."
+            ],
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Narrative Recall",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Basic Facts)",
+                "text": "<p>In July 1888 the match girls at Bryant and May went on strike led by Sarah Chapman against unfair fines and terrible phossy jaw. In 1889 London dockers struck for sixpence an hour. Both brave strikes won complete victories for low-paid workers.</p>",
+                "verdict": "Level 1 (2/8) — Accurate facts about 1888–89 strikes without analysing short- or long-term significance."
+              },
+              "tier_5m": {
+                "title": "5/8 Short & Long Union Shift",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Short & Long-Term Impact)",
+                "text": "<p>In the short term, the 1888 match girls’ and 1889 dockers’ strikes were significant because they broke the monopoly of expensive New Model Unions like the ASE. Led by Sarah Chapman and Annie Besant, 1,400 young Bow women defeated Bryant & May over fines and \"phossy jaw,\" while Ben Tillett’s 1889 dockers won the sixpence \"Dockers’ Tanner\" using peaceful marches and £30,000 in Australian solidarity.</p><p>In the long term, New Unionism doubled British union membership toward two million within years by charging cheap 2d dues open to unskilled workers. Faced with employer backlash, TUC unions launched the Labour Representation Committee in 1900 to win political MPs inside Parliament.</p>",
+                "verdict": "Level 3 (5/8) — Clear explanation of contrast with ASE and long-term Labour Party trajectory."
+              },
+              "tier_8m": {
+                "title": "8/8 Sustained Analytical Significance",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (Short & Long-Term Significance)",
+                "text": "<p>In the short term, the 1888 Matchgirls’ and 1889 Dockers’ strikes proved for the first time that poorly paid, casually employed workers—including young East End women—could organise successfully without huge strike savings. Sarah Chapman and Annie Besant harnessed press outrage over \"phossy jaw\" to win complete concessions inside two weeks in July 1888, directly inspiring Ben Tillett, Tom Mann, and skilled stevedores to shut London’s port until dockers secured the sixpence \"Dockers’ Tanner\" in 1889.</p><p>Longer term, these victories transformed trade unionism from a cautious club for skilled craftsmen (New Model Unions) into a mass national movement. Affordable twopenny dues welcomed gasworkers, farm labourers, and women nationwide, doubling union numbers toward two million. Crucially, when employers retaliated through lockouts and the 1901 Taff Vale fine, newly unionised workers backed the 1900 Labour Representation Committee—channeling nineteenth-century industrial protest straight into Britain’s twentieth-century Labour Party.</p>",
+                "verdict": "Level 4 (8/8) — Connects gender/unskilled breakthrough in 1888–89 to mass membership and parliamentary Labour origins."
+              }
             },
-            "tier_5m": {
-              "title": "5/8 Short & Long Union Shift",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Short & Long-Term Impact)",
-              "text": "<p>In the short term, the 1888 match girls’ and 1889 dockers’ strikes were significant because they broke the monopoly of expensive New Model Unions like the ASE. Led by Sarah Chapman and Annie Besant, 1,400 young Bow women defeated Bryant & May over fines and \"phossy jaw,\" while Ben Tillett’s 1889 dockers won the sixpence \"Dockers’ Tanner\" using peaceful marches and £30,000 in Australian solidarity.</p><p>In the long term, New Unionism doubled British union membership toward two million within years by charging cheap 2d dues open to unskilled workers. Faced with employer backlash, TUC unions launched the Labour Representation Committee in 1900 to win political MPs inside Parliament.</p>",
-              "verdict": "Level 3 (5/8) — Clear explanation of contrast with ASE and long-term Labour Party trajectory."
-            },
-            "tier_8m": {
-              "title": "8/8 Sustained Analytical Significance",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (Short & Long-Term Significance)",
-              "text": "<p>In the short term, the 1888 Matchgirls’ and 1889 Dockers’ strikes proved for the first time that poorly paid, casually employed workers—including young East End women—could organise successfully without huge strike savings. Sarah Chapman and Annie Besant harnessed press outrage over \"phossy jaw\" to win complete concessions inside two weeks in July 1888, directly inspiring Ben Tillett, Tom Mann, and skilled stevedores to shut London’s port until dockers secured the sixpence \"Dockers’ Tanner\" in 1889.</p><p>Longer term, these victories transformed trade unionism from a cautious club for skilled craftsmen (New Model Unions) into a mass national movement. Affordable twopenny dues welcomed gasworkers, farm labourers, and women nationwide, doubling union numbers toward two million. Crucially, when employers retaliated through lockouts and the 1901 Taff Vale fine, newly unionised workers backed the 1900 Labour Representation Committee—channeling nineteenth-century industrial protest straight into Britain’s twentieth-century Labour Party.</p>",
-              "verdict": "Level 4 (8/8) — Connects gender/unskilled breakthrough in 1888–89 to mass membership and parliamentary Labour origins."
-            }
+            "model": "<p>In the short term, the 1888 Matchgirls’ and 1889 Dockers’ strikes proved for the first time that poorly paid, casually employed workers—including young East End women—could organise successfully without huge strike savings. Sarah Chapman and Annie Besant harnessed press outrage over \"phossy jaw\" to win complete concessions inside two weeks in July 1888, directly inspiring Ben Tillett, Tom Mann, and skilled stevedores to shut London’s port until dockers secured the sixpence \"Dockers’ Tanner\" in 1889.</p><p>Longer term, these victories transformed trade unionism from a cautious club for skilled craftsmen (New Model Unions) into a mass national movement. Affordable twopenny dues welcomed gasworkers, farm labourers, and women nationwide, doubling union numbers toward two million. Crucially, when employers retaliated through lockouts and the 1901 Taff Vale fine, newly unionised workers backed the 1900 Labour Representation Committee—channeling nineteenth-century industrial protest straight into Britain’s twentieth-century Labour Party.</p>"
           },
-          "model": "<p>In the short term, the 1888 Matchgirls’ and 1889 Dockers’ strikes proved for the first time that poorly paid, casually employed workers—including young East End women—could organise successfully without huge strike savings. Sarah Chapman and Annie Besant harnessed press outrage over \"phossy jaw\" to win complete concessions inside two weeks in July 1888, directly inspiring Ben Tillett, Tom Mann, and skilled stevedores to shut London’s port until dockers secured the sixpence \"Dockers’ Tanner\" in 1889.</p><p>Longer term, these victories transformed trade unionism from a cautious club for skilled craftsmen (New Model Unions) into a mass national movement. Affordable twopenny dues welcomed gasworkers, farm labourers, and women nationwide, doubling union numbers toward two million. Crucially, when employers retaliated through lockouts and the 1901 Taff Vale fine, newly unionised workers backed the 1900 Labour Representation Committee—channeling nineteenth-century industrial protest straight into Britain’s twentieth-century Labour Party.</p>"
-        },
-        {
-          "id": "aqa_pp_l12_exam_q2",
-          "tariff": "8 marks · 10 mins (AQA Paper 2A Q1)",
-          "type": "aqa_utility_8",
-          "question_type": "AQA Paper 2A Q1 Source Utility (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/B)",
-          "inWorkbook": false,
-          "provenance_pill": "Source E · London Dock Strike Manifesto (10 Sept 1889)",
-          "question": "How useful is Source E to a historian studying why the 1889 Great Dock Strike succeeded?",
-          "source_stimuli": [
-            {
-              "label": "Source E",
-              "image": "/images/aqa_power_people/l12_b4_dock_strike_committee_1889.jpg",
-              "caption": "South Side Central Strike Committee General Manifesto (10 Sept 1889), signed by Tillett, Burns & Mann."
-            }
-          ],
-          "prompt": "Evaluate BOTH detailed internal evidence (cross-trade unity, \"conceded\" edits, named New Unionist leaders, orderly wage demands) AND strike-committee provenance.",
-          "examiner_tip": "Spot the handwritten \"conceded\" note next to Stevedores and the multi-trade unity (porters, labourers, steam men, Tillett/Burns/Mann)!",
-          "scaffolding": [
-            "Content: Lists clear pay/meal-hour rates across twelve port trades, shows skilled stevedores striking in solidarity until \"conceded,\" signed by Tillett, Burns & Mann.",
-            "Provenance & Context: Printed 10 September 1889 by Deptford strike committee to win public & worker support after \"misrepresentation\"; excludes £30k Australian aid and employer lockout threats."
-          ],
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Surface Observation",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Simple Detail)",
-              "text": "<p>Source E is useful because it is a real September 1889 poster printed during the London Dock Strike and signed by Ben Tillett, Tom Mann, and John Burns showing workers uniting across port trades for fair meal-hours and sixpence an hour wages.</p>",
-              "verdict": "Level 1 (2/8) — Surface recognition of manifesto missing internal edits, solidarity, and provenance."
+          {
+            "id": "aqa_pp_l12_exam_q2",
+            "tariff": "8 marks · 10 mins (AQA Paper 2A Q1)",
+            "type": "aqa_utility_8",
+            "question_type": "AQA Paper 2A Q1 Source Utility (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/B)",
+            "inWorkbook": false,
+            "provenance_pill": "Source E · London Dock Strike Manifesto (10 Sept 1889)",
+            "question": "How useful is Source E to a historian studying why the 1889 Great Dock Strike succeeded?",
+            "source_stimuli": [
+              {
+                "label": "Source E",
+                "image": "/images/aqa_power_people/l12_b4_dock_strike_committee_1889.jpg",
+                "caption": "South Side Central Strike Committee General Manifesto (10 Sept 1889), signed by Tillett, Burns & Mann."
+              }
+            ],
+            "prompt": "Evaluate BOTH detailed internal evidence (cross-trade unity, \"conceded\" edits, named New Unionist leaders, orderly wage demands) AND strike-committee provenance.",
+            "examiner_tip": "Spot the handwritten \"conceded\" note next to Stevedores and the multi-trade unity (porters, labourers, steam men, Tillett/Burns/Mann)!",
+            "scaffolding": [
+              "Content: Lists clear pay/meal-hour rates across twelve port trades, shows skilled stevedores striking in solidarity until \"conceded,\" signed by Tillett, Burns & Mann.",
+              "Provenance & Context: Printed 10 September 1889 by Deptford strike committee to win public & worker support after \"misrepresentation\"; excludes £30k Australian aid and employer lockout threats."
+            ],
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Surface Observation",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Detail)",
+                "text": "<p>Source E is useful because it is a real September 1889 poster printed during the London Dock Strike and signed by Ben Tillett, Tom Mann, and John Burns showing workers uniting across port trades for fair meal-hours and sixpence an hour wages.</p>",
+                "verdict": "Level 1 (2/8) — Surface recognition of manifesto missing internal edits, solidarity, and provenance."
+              },
+              "tier_5m": {
+                "title": "5/8 Clear Content & Provenance",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Content + Provenance)",
+                "text": "<p>Source E is very useful because it reveals the extraordinary unity and clear organisation behind New Unionism’s 1889 triumph. Listing specific pay and overtime rates for porters, trimmers, and general dockers—while skilled stevedores wrote \"conceded\" beside their demands yet stayed out in solidarity—explains how dock shutdowns crippled London trade until employers surrendered. Because Ben Tillett and Tom Mann issued this manifesto on 10 September 1889 to counter \"misrepresentation,\" it highlights peaceful discipline while leaving out external financial help such as £30,000 from Australian unions.</p>",
+                "verdict": "Level 3 (5/8) — Uses unity details, \"conceded\" clue, and propaganda purpose alongside Australian relief context."
+              },
+              "tier_8m": {
+                "title": "8/8 Sustained Source Utility Evaluation",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (Content + Provenance + Context)",
+                "text": "<p>Source E is vital primary evidence for why unskilled workers won the 1889 Great Dock Strike. The printed manifesto reveals cross-grade solidarity: skilled stevedores (annotated \"conceded\") stayed out beside casual porters fighting for sixpence an hour. Signed by Ben Tillett, John Burns, and Tom Mann, it convinced Londoners New Unionists were orderly bargainers rather than chaotic rioters.</p><p>Its provenance shows what it highlights and omits: issued by Deptford’s Strike Committee to rebut hostile press reports, it stresses calm unity while omitting how survival relied on £30,000 wired from Australian unions and Cardinal Manning’s mediation. Alongside 1888 Matchgirls’ victory, Source E confirms solidarity made New Unionism unstoppable.</p>",
+                "verdict": "Level 4 (8/8) — Extracts nuanced detail from the \"conceded\" annotation, cross-grade solidarity, publicity provenance, and Australian funding context."
+              }
             },
-            "tier_5m": {
-              "title": "5/8 Clear Content & Provenance",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Content + Provenance)",
-              "text": "<p>Source E is very useful because it reveals the extraordinary unity and clear organisation behind New Unionism’s 1889 triumph. Listing specific pay and overtime rates for porters, trimmers, and general dockers—while skilled stevedores wrote \"conceded\" beside their demands yet stayed out in solidarity—explains how dock shutdowns crippled London trade until employers surrendered. Because Ben Tillett and Tom Mann issued this manifesto on 10 September 1889 to counter \"misrepresentation,\" it highlights peaceful discipline while leaving out external financial help such as £30,000 from Australian unions.</p>",
-              "verdict": "Level 3 (5/8) — Uses unity details, \"conceded\" clue, and propaganda purpose alongside Australian relief context."
-            },
-            "tier_8m": {
-              "title": "8/8 Sustained Source Utility Evaluation",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (Content + Provenance + Context)",
-              "text": "<p>Source E is vital primary evidence for why unskilled workers won the 1889 Great Dock Strike. The printed manifesto reveals cross-grade solidarity: skilled stevedores (annotated \"conceded\") stayed out beside casual porters fighting for sixpence an hour. Signed by Ben Tillett, John Burns, and Tom Mann, it convinced Londoners New Unionists were orderly bargainers rather than chaotic rioters.</p><p>Its provenance shows what it highlights and omits: issued by Deptford’s Strike Committee to rebut hostile press reports, it stresses calm unity while omitting how survival relied on £30,000 wired from Australian unions and Cardinal Manning’s mediation. Alongside 1888 Matchgirls’ victory, Source E confirms solidarity made New Unionism unstoppable.</p>",
-              "verdict": "Level 4 (8/8) — Extracts nuanced detail from the \"conceded\" annotation, cross-grade solidarity, publicity provenance, and Australian funding context."
-            }
+            "model": "<p>Source E is vital primary evidence for why unskilled workers won the 1889 Great Dock Strike. The printed manifesto reveals cross-grade solidarity: skilled stevedores (annotated \"conceded\") stayed out beside casual porters fighting for sixpence an hour. Signed by Ben Tillett, John Burns, and Tom Mann, it convinced Londoners New Unionists were orderly bargainers rather than chaotic rioters.</p><p>Its provenance shows what it highlights and omits: issued by Deptford’s Strike Committee to rebut hostile press reports, it stresses calm unity while omitting how survival relied on £30,000 wired from Australian unions and Cardinal Manning’s mediation. Alongside 1888 Matchgirls’ victory, Source E confirms solidarity made New Unionism unstoppable.</p>"
           },
-          "model": "<p>Source E is vital primary evidence for why unskilled workers won the 1889 Great Dock Strike. The printed manifesto reveals cross-grade solidarity: skilled stevedores (annotated \"conceded\") stayed out beside casual porters fighting for sixpence an hour. Signed by Ben Tillett, John Burns, and Tom Mann, it convinced Londoners New Unionists were orderly bargainers rather than chaotic rioters.</p><p>Its provenance shows what it highlights and omits: issued by Deptford’s Strike Committee to rebut hostile press reports, it stresses calm unity while omitting how survival relied on £30,000 wired from Australian unions and Cardinal Manning’s mediation. Alongside 1888 Matchgirls’ victory, Source E confirms solidarity made New Unionism unstoppable.</p>"
-        },
-        {
-          "id": "aqa_pp_l12_exam_q3",
-          "tariff": "16 marks + 4 SPaG · 25 mins (AQA Paper 2A Q4)",
-          "type": "aqa_factors_16_spag",
-          "question_type": "AQA Paper 2A Q4 Thematic Factors Essay (16m + 4 SPaG)",
-          "marks": 16,
-          "spag_marks": 4,
-          "time_minutes": 25,
-          "paperCode": "AQA Paper 2A (8145/2A/B)",
-          "inWorkbook": true,
-          "workbook_badge": "Part 3 Consolidation Spread · Q4 Essay (16m + 4 SPaG)",
-          "provenance_pill": "Part 3 Essay · Communication vs Individuals, Economy & Government",
-          "question": "Has communication been the main factor in the development of protest and workers’ rights between c1789 and 1900? Explain your answer with reference to communication and other factors.",
-          "prompt": "Evaluate BOTH communication (Cobbett’s Political Register, Northern Star, Equiano/Mary Prince memoirs, Wedgwood cameos, Penny Post, Besant’s 1888 articles) AND competing factors (Role of Individuals, Economy, Government) across Part 3 (and Part 1/2 comparison where helpful).",
-          "examiner_tip": "Make sure every paragraph compares factors head-on rather than listing isolated stories! Use examples across multiple lessons/eras of Britain: Power and the people.",
-          "scaffolding": [
-            "Paragraph 1 — Communication (Named Factor): Track Cobbett’s 2d Political Register (1816), O’Connor’s 50k Northern Star, Equiano & Mary Prince memoirs, Heyrick pamphlets, 1840 Penny Post (Anti-Corn Law), Sadler Blue Books, and Annie Besant’s 1888 Matchgirls journalism.",
-            "Paragraph 2 — The Economy & War/Crisis: 1815 Corn Laws, 1834 Tolpuddle 9s->7s wage cuts & 1837–42 slumps lit protest; 1845 Irish famine triggered 1846 Corn Law repeal; industrial factory wealth backed Cobden & 1851 ASE dues.",
-            "Paragraph 3 — Individuals & Government Reaction + Judgement: Contrast Wilberforce, Shaftesbury, William Lovett, Sarah Chapman & Ben Tillett against Tory Six Acts / 1848 constables vs Peel/Disraeli concessions (1832, 1846, 1867, 1871–75 Acts)—concluding communication united local struggles into national campaigns, turning economic pain into statutory change."
-          ],
-          "model_tiers": {
-            "tier_4m": {
-              "title": "4/16 (+1 SPaG) Simple Factor List",
-              "score": "4 / 16 + 1 SPaG",
-              "level": "Level 1 (Simple Recall)",
-              "text": "<p>Communication was very important because reformers wrote cheap newspapers and printed pamphlets across Britain. William Cobbett wrote the twopenny Political Register and Feargus O’Connor wrote the weekly Northern Star so Chartist workers in northern mill towns could read all about the Six Points Charter. Equally, journalist Annie Besant wrote articles in 1888 helping the Bryant and May matchgirls win public sympathy during their East London strike.</p><p>However, other important factors mattered too. Unfair wages at Tolpuddle in 1834 and hunger under the Corn Laws pushed workers to protest first, while strong leaders like William Wilberforce and Lord Shaftesbury spoke inside Parliament to pass laws reforming slavery and factories.</p>",
-              "verdict": "Level 1 (4/16 + 1 SPaG) — Lists basic examples from Part 3 without cross-part breadth or comparative factor evaluation."
+          {
+            "id": "aqa_pp_l12_exam_q3",
+            "tariff": "16 marks + 4 SPaG · 25 mins (AQA Paper 2A Q4)",
+            "type": "aqa_factors_16_spag",
+            "question_type": "AQA Paper 2A Q4 Thematic Factors Essay (16m + 4 SPaG)",
+            "marks": 16,
+            "spag_marks": 4,
+            "time_minutes": 25,
+            "paperCode": "AQA Paper 2A (8145/2A/B)",
+            "inWorkbook": true,
+            "workbook_badge": "Part 3 Consolidation Spread · Q4 Essay (16m + 4 SPaG)",
+            "provenance_pill": "Part 3 Essay · Communication vs Individuals, Economy & Government",
+            "question": "Has communication been the main factor in the development of protest and workers’ rights between c1789 and 1900? Explain your answer with reference to communication and other factors.",
+            "prompt": "Evaluate BOTH communication (Cobbett’s Political Register, Northern Star, Equiano/Mary Prince memoirs, Wedgwood cameos, Penny Post, Besant’s 1888 articles) AND competing factors (Role of Individuals, Economy, Government) across Part 3 (and Part 1/2 comparison where helpful).",
+            "examiner_tip": "Make sure every paragraph compares factors head-on rather than listing isolated stories! Use examples across multiple lessons/eras of Britain: Power and the people.",
+            "scaffolding": [
+              "Paragraph 1 — Communication (Named Factor): Track Cobbett’s 2d Political Register (1816), O’Connor’s 50k Northern Star, Equiano & Mary Prince memoirs, Heyrick pamphlets, 1840 Penny Post (Anti-Corn Law), Sadler Blue Books, and Annie Besant’s 1888 Matchgirls journalism.",
+              "Paragraph 2 — The Economy & War/Crisis: 1815 Corn Laws, 1834 Tolpuddle 9s->7s wage cuts & 1837–42 slumps lit protest; 1845 Irish famine triggered 1846 Corn Law repeal; industrial factory wealth backed Cobden & 1851 ASE dues.",
+              "Paragraph 3 — Individuals & Government Reaction + Judgement: Contrast Wilberforce, Shaftesbury, William Lovett, Sarah Chapman & Ben Tillett against Tory Six Acts / 1848 constables vs Peel/Disraeli concessions (1832, 1846, 1867, 1871–75 Acts)—concluding communication united local struggles into national campaigns, turning economic pain into statutory change."
+            ],
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4/16 (+1 SPaG) Simple Factor List",
+                "score": "4 / 16 + 1 SPaG",
+                "level": "Level 1 (Simple Recall)",
+                "text": "<p>Communication was very important because reformers wrote cheap newspapers and printed pamphlets across Britain. William Cobbett wrote the twopenny Political Register and Feargus O’Connor wrote the weekly Northern Star so Chartist workers in northern mill towns could read all about the Six Points Charter. Equally, journalist Annie Besant wrote articles in 1888 helping the Bryant and May matchgirls win public sympathy during their East London strike.</p><p>However, other important factors mattered too. Unfair wages at Tolpuddle in 1834 and hunger under the Corn Laws pushed workers to protest first, while strong leaders like William Wilberforce and Lord Shaftesbury spoke inside Parliament to pass laws reforming slavery and factories.</p>",
+                "verdict": "Level 1 (4/16 + 1 SPaG) — Lists basic examples from Part 3 without cross-part breadth or comparative factor evaluation."
+              },
+              "tier_10m": {
+                "title": "10/16 (+3 SPaG) Clear Multi-Factor Essay",
+                "score": "10 / 16 + 3 SPaG",
+                "level": "Level 3 (Developed Multi-Factor Analysis)",
+                "text": "<p>Communication played an enormous role in spreading protest and workers’ rights between c1789 and 1900. Cheap radical journalism like William Cobbett’s 2d Political Register (1816) and Feargus O’Connor’s 50,000-copy Northern Star connected isolated mill towns behind parliamentary reform and Chartism. Equally, Olaudah Equiano (1789) and Mary Prince (1831) used printed memoirs alongside Wedgwood medallions to win Anti-Slavery backing, the Anti-Corn Law League exploited the 1840 Penny Post, and Annie Besant’s 1888 journalism won public sympathy for Bow matchgirls.</p><p>However, communication alone meant little without harsh economic triggers and earlier precedents. Post-1815 unemployment and high bread prices under the Corn Laws sparked Peterloo (1819), 1834 Poor Law workhouses pushed workers into Chartism, 7-shilling wages sparked Tolpuddle (1834), and the 1845 Irish famine forced Robert Peel to repeal Corn Laws in 1846—relying on the same economic grievance mechanics seen in the 1381 Poll Tax.</p><p>Furthermore, courageous individuals and responsive government shaped real outcomes. While Peel’s railways and Wellington’s 85,000 constables blocked Chartists in 1848, MPs like Wilberforce, Lord Shaftesbury, and Disraeli transformed pressure into lasting statutes (1833 Factory Act, 1867 Reform Act, 1871 Trade Union Act). Overall, economic hardship created grievances, yet modern print communication turned local misery into unbeatable national movements.</p>",
+                "verdict": "Level 3 (10/16 + 3 SPaG) — Covers Communication, Economy, Individuals, and Government across Parts 1 & 3 clearly."
+              },
+              "tier_16m": {
+                "title": "16/16 (+4 SPaG) Sustained Comparative Factor Synthesis",
+                "score": "16 / 16 + 4 SPaG",
+                "level": "Level 4 (Complex Multi-Part Evaluation)",
+                "text": "<p>Communication acted as the decisive force multiplier transforming fragmented nineteenth-century protests into coordinated national movements—echoing how Thomas Paine’s 1776 Common Sense earlier united thirteen American colonies. From 1816, William Cobbett’s two-penny Political Register bypassed the Six Acts’ taxes to teach artisans why Old Sarum mocked unrepresented Manchester. Similarly, the Anti-Slavery movement weaponised Olaudah Equiano and Mary Prince’s published narratives, Josiah Wedgwood’s cameos, and Elizabeth Heyrick’s 1824 boycotts; the Anti-Corn Law League saturated electors through the 1840 Penny Post; Chartists rallied nationwide through Feargus O’Connor’s 50,000-circulation Northern Star; and Annie Besant’s investigative journalism in 1888 shamed Bryant and May into yielding to Sarah Chapman’s matchgirls inside two weeks.</p><p>Even so, communication remained reactive without urgent economic grievances lighting public anger first. Just as 1381 peasants rose over the Poll Tax and 1765 colonists rebelled over Stamp Act debt, working Britons mobilised primarily around bread prices under the 1815 Corn Laws, 1834 Tolpuddle farm wage cuts down to seven shillings, 1834 Poor Law workhouses, and toxic \"phossy jaw\" conditions—while the 1845 Irish Potato Famine finally persuaded Sir Robert Peel to repeal the Corn Laws where pamphlets alone had stalled. Funding also proved vital: northern factory bosses financed Richard Cobden’s League into rapid 1846 victory while steep ASE dues bought 1871–75 trade-union laws years before poor casual dockers could sustain strikes.</p><p>Crucially, government choices and fearless individuals decided when protest translated into lasting law. When Conservative governments deployed railways and 85,000 special constables at Kennington Common (1848) or transported William Cuffay and the Tolpuddle Martyrs, mass protest stalled short term. Yet persistent campaigners inside and outside Westminster—including Lord Shaftesbury, Elizabeth Fry, Ben Tillett, and Benjamin Disraeli in 1867—converted printed exposure into lasting reform statutes. Therefore, while economic hardship sparked resistance and individuals plus government shaped its speed, mass communication remained the essential bridge turning local workplace injustice into national British reform.</p>",
+                "verdict": "Level 4 (16/16 + 4 SPaG) — Sustained comparative synthesis across Communication, Economy, Government & Individuals spanning Parts 1, 2 & 3 with precise SPaG."
+              }
             },
-            "tier_10m": {
-              "title": "10/16 (+3 SPaG) Clear Multi-Factor Essay",
-              "score": "10 / 16 + 3 SPaG",
-              "level": "Level 3 (Developed Multi-Factor Analysis)",
-              "text": "<p>Communication played an enormous role in spreading protest and workers’ rights between c1789 and 1900. Cheap radical journalism like William Cobbett’s 2d Political Register (1816) and Feargus O’Connor’s 50,000-copy Northern Star connected isolated mill towns behind parliamentary reform and Chartism. Equally, Olaudah Equiano (1789) and Mary Prince (1831) used printed memoirs alongside Wedgwood medallions to win Anti-Slavery backing, the Anti-Corn Law League exploited the 1840 Penny Post, and Annie Besant’s 1888 journalism won public sympathy for Bow matchgirls.</p><p>However, communication alone meant little without harsh economic triggers and earlier precedents. Post-1815 unemployment and high bread prices under the Corn Laws sparked Peterloo (1819), 1834 Poor Law workhouses pushed workers into Chartism, 7-shilling wages sparked Tolpuddle (1834), and the 1845 Irish famine forced Robert Peel to repeal Corn Laws in 1846—relying on the same economic grievance mechanics seen in the 1381 Poll Tax.</p><p>Furthermore, courageous individuals and responsive government shaped real outcomes. While Peel’s railways and Wellington’s 85,000 constables blocked Chartists in 1848, MPs like Wilberforce, Lord Shaftesbury, and Disraeli transformed pressure into lasting statutes (1833 Factory Act, 1867 Reform Act, 1871 Trade Union Act). Overall, economic hardship created grievances, yet modern print communication turned local misery into unbeatable national movements.</p>",
-              "verdict": "Level 3 (10/16 + 3 SPaG) — Covers Communication, Economy, Individuals, and Government across Parts 1 & 3 clearly."
-            },
-            "tier_16m": {
-              "title": "16/16 (+4 SPaG) Sustained Comparative Factor Synthesis",
-              "score": "16 / 16 + 4 SPaG",
-              "level": "Level 4 (Complex Multi-Part Evaluation)",
-              "text": "<p>Communication acted as the decisive force multiplier transforming fragmented nineteenth-century protests into coordinated national movements—echoing how Thomas Paine’s 1776 Common Sense earlier united thirteen American colonies. From 1816, William Cobbett’s two-penny Political Register bypassed the Six Acts’ taxes to teach artisans why Old Sarum mocked unrepresented Manchester. Similarly, the Anti-Slavery movement weaponised Olaudah Equiano and Mary Prince’s published narratives, Josiah Wedgwood’s cameos, and Elizabeth Heyrick’s 1824 boycotts; the Anti-Corn Law League saturated electors through the 1840 Penny Post; Chartists rallied nationwide through Feargus O’Connor’s 50,000-circulation Northern Star; and Annie Besant’s investigative journalism in 1888 shamed Bryant and May into yielding to Sarah Chapman’s matchgirls inside two weeks.</p><p>Even so, communication remained reactive without urgent economic grievances lighting public anger first. Just as 1381 peasants rose over the Poll Tax and 1765 colonists rebelled over Stamp Act debt, working Britons mobilised primarily around bread prices under the 1815 Corn Laws, 1834 Tolpuddle farm wage cuts down to seven shillings, 1834 Poor Law workhouses, and toxic \"phossy jaw\" conditions—while the 1845 Irish Potato Famine finally persuaded Sir Robert Peel to repeal the Corn Laws where pamphlets alone had stalled. Funding also proved vital: northern factory bosses financed Richard Cobden’s League into rapid 1846 victory while steep ASE dues bought 1871–75 trade-union laws years before poor casual dockers could sustain strikes.</p><p>Crucially, government choices and fearless individuals decided when protest translated into lasting law. When Conservative governments deployed railways and 85,000 special constables at Kennington Common (1848) or transported William Cuffay and the Tolpuddle Martyrs, mass protest stalled short term. Yet persistent campaigners inside and outside Westminster—including Lord Shaftesbury, Elizabeth Fry, Ben Tillett, and Benjamin Disraeli in 1867—converted printed exposure into lasting reform statutes. Therefore, while economic hardship sparked resistance and individuals plus government shaped its speed, mass communication remained the essential bridge turning local workplace injustice into national British reform.</p>",
-              "verdict": "Level 4 (16/16 + 4 SPaG) — Sustained comparative synthesis across Communication, Economy, Government & Individuals spanning Parts 1, 2 & 3 with precise SPaG."
-            }
-          },
-          "model": "<p>Communication acted as the decisive force multiplier transforming fragmented nineteenth-century protests into coordinated national movements—echoing how Thomas Paine’s 1776 Common Sense earlier united thirteen American colonies. From 1816, William Cobbett’s two-penny Political Register bypassed the Six Acts’ taxes to teach artisans why Old Sarum mocked unrepresented Manchester. Similarly, the Anti-Slavery movement weaponised Olaudah Equiano and Mary Prince’s published narratives, Josiah Wedgwood’s cameos, and Elizabeth Heyrick’s 1824 boycotts; the Anti-Corn Law League saturated electors through the 1840 Penny Post; Chartists rallied nationwide through Feargus O’Connor’s 50,000-circulation Northern Star; and Annie Besant’s investigative journalism in 1888 shamed Bryant and May into yielding to Sarah Chapman’s matchgirls inside two weeks.</p><p>Even so, communication remained reactive without urgent economic grievances lighting public anger first. Just as 1381 peasants rose over the Poll Tax and 1765 colonists rebelled over Stamp Act debt, working Britons mobilised primarily around bread prices under the 1815 Corn Laws, 1834 Tolpuddle farm wage cuts down to seven shillings, 1834 Poor Law workhouses, and toxic \"phossy jaw\" conditions—while the 1845 Irish Potato Famine finally persuaded Sir Robert Peel to repeal the Corn Laws where pamphlets alone had stalled. Funding also proved vital: northern factory bosses financed Richard Cobden’s League into rapid 1846 victory while steep ASE dues bought 1871–75 trade-union laws years before poor casual dockers could sustain strikes.</p><p>Crucially, government choices and fearless individuals decided when protest translated into lasting law. When Conservative governments deployed railways and 85,000 special constables at Kennington Common (1848) or transported William Cuffay and the Tolpuddle Martyrs, mass protest stalled short term. Yet persistent campaigners inside and outside Westminster—including Lord Shaftesbury, Elizabeth Fry, Ben Tillett, and Benjamin Disraeli in 1867—converted printed exposure into lasting reform statutes. Therefore, while economic hardship sparked resistance and individuals plus government shaped its speed, mass communication remained the essential bridge turning local workplace injustice into national British reform.</p>"
-        }
-      ],
+            "model": "<p>Communication acted as the decisive force multiplier transforming fragmented nineteenth-century protests into coordinated national movements—echoing how Thomas Paine’s 1776 Common Sense earlier united thirteen American colonies. From 1816, William Cobbett’s two-penny Political Register bypassed the Six Acts’ taxes to teach artisans why Old Sarum mocked unrepresented Manchester. Similarly, the Anti-Slavery movement weaponised Olaudah Equiano and Mary Prince’s published narratives, Josiah Wedgwood’s cameos, and Elizabeth Heyrick’s 1824 boycotts; the Anti-Corn Law League saturated electors through the 1840 Penny Post; Chartists rallied nationwide through Feargus O’Connor’s 50,000-circulation Northern Star; and Annie Besant’s investigative journalism in 1888 shamed Bryant and May into yielding to Sarah Chapman’s matchgirls inside two weeks.</p><p>Even so, communication remained reactive without urgent economic grievances lighting public anger first. Just as 1381 peasants rose over the Poll Tax and 1765 colonists rebelled over Stamp Act debt, working Britons mobilised primarily around bread prices under the 1815 Corn Laws, 1834 Tolpuddle farm wage cuts down to seven shillings, 1834 Poor Law workhouses, and toxic \"phossy jaw\" conditions—while the 1845 Irish Potato Famine finally persuaded Sir Robert Peel to repeal the Corn Laws where pamphlets alone had stalled. Funding also proved vital: northern factory bosses financed Richard Cobden’s League into rapid 1846 victory while steep ASE dues bought 1871–75 trade-union laws years before poor casual dockers could sustain strikes.</p><p>Crucially, government choices and fearless individuals decided when protest translated into lasting law. When Conservative governments deployed railways and 85,000 special constables at Kennington Common (1848) or transported William Cuffay and the Tolpuddle Martyrs, mass protest stalled short term. Yet persistent campaigners inside and outside Westminster—including Lord Shaftesbury, Elizabeth Fry, Ben Tillett, and Benjamin Disraeli in 1867—converted printed exposure into lasting reform statutes. Therefore, while economic hardship sparked resistance and individuals plus government shaped its speed, mass communication remained the essential bridge turning local workplace injustice into national British reform.</p>"
+          }
+        ]
+      },
       "teacher_notes": {
         "primer": "In KT 3.4, pupils close Part 3 by tracing collective workers’ movements from 1824 Combination Acts repeal, Owen’s 500,000-strong GNCTU, and the 1834 Tolpuddle Martyrs through respectable 1851–75 New Model Unions (ASE) to explosive 1888–89 New Unionism—the Bow Matchgirls and Great Dock Strike—culminating in the 1900 Labour Representation Committee.",
         "curriculum_link": "Part 3: Reform and reformers — Workers movements: the development of trade unionism and its impact, including Grand National Consolidation Trades Union (GNCTU), Tolpuddle Martyrs, New Model Unions and new unionism, including the match girls’ and dockers’ strikes.",
@@ -14657,19 +14717,19 @@ const UNIT_DATA = {
               "kicker": "KT 3.4 • TOLPUDDLE MARTYRS",
               "steps": [
                 {
-                  "label": "Tolpuddle Mar…",
+                  "label": "Tolpuddle Martyrs",
                   "sub1": "1834–1838",
                   "sub2": "Wage cut 9s->7s"
                 },
                 {
                   "label": "Key Trigger",
-                  "sub1": "George Loveless &…",
-                  "sub2": "6 Exiled · 800k P…"
+                  "sub1": "Loveless & 800k Aid",
+                  "sub2": "6 Exiled · 800k Sign"
                 },
                 {
                   "label": "Shift / Impact",
-                  "sub1": "After 1834 setbac…",
-                  "sub2": "The Tolpuddle Mar…"
+                  "sub1": "After 1834 setback",
+                  "sub2": "1834 Tolpuddle trial"
                 }
               ]
             }
@@ -14713,18 +14773,18 @@ const UNIT_DATA = {
               "rightHeader": "✗ CROWN / STATE RESPONSE",
               "leftItems": [
                 {
-                  "title": "Sarah Chapman, Besa…",
+                  "title": "Chapman & Besant",
                   "sub": "1,400 Girls · 6d Tanner"
                 },
                 {
                   "title": "Core Demand",
-                  "sub": "1,400 Matchgirls beat B…"
+                  "sub": "1,400 Matchgirls strike"
                 }
               ],
               "rightItems": [
                 {
                   "title": "Immediate Action",
-                  "sub": "Dockers win 6d Tanner (…"
+                  "sub": "Dockers win 6d Tanner"
                 },
                 {
                   "title": "Wider Constraint",
@@ -15615,96 +15675,101 @@ const UNIT_DATA = {
           }
         ]
       },
-      "exam_practice": [
-        {
-          "id": "aqa_pp_l13_exam_q1",
-          "tariff": "8 marks · 10 mins (AQA Paper 2A Q1)",
-          "type": "aqa_utility_8",
-          "question_type": "AQA Paper 2A Q1 Source Utility (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/B)",
-          "inWorkbook": true,
-          "workbook_badge": "Workbook Task C · Q1 Utility (8m)",
-          "provenance_pill": "Source · Punch Cartoon \"The Suffragette that Knew Jiu-Jitsu\" (6 July 1910)",
-          "question": "How useful is Source A to a historian studying opposition and reactions to the campaign for women’s suffrage before 1914?",
-          "prompt": "Judge BOTH content (what the cartoon shows about jiu-jitsu self-defence and mocked police) AND provenance (Punch 1910 anti-militant middle-class readership).",
-          "examiner_tip": "Do NOT simply label Punch \"biased so useless\"! Explain WHY conservative middle-class satire in 1910 accurately reveals establishment ridicule even while hiding later police violence.",
-          "scaffolding": [
-            "Content Utility: Shows WSPU training in defensive jiu-jitsu and calm defiance (\"Votes for Women\" sign) pitted against bewildered, clumsy police officers.",
-            "Provenance + Knowledge: Drawn by Arthur Wallis Mills for Punch (July 1910) for conservative readers; useful for mocking stereotypes, though concealing Black Friday assaults months later."
-          ],
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Content Description",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Simple Description)",
-              "text": "<p>Source A is useful because it shows an Edwardian Suffragette knocking over lots of policemen while standing beside a Votes for Women placard. Published in 1910, this cartoon clearly shows how Suffragettes clashed with London police before 1914.</p>",
-              "verdict": "Level 1 (2/8) — Simple surface description without evaluating provenance or historical context."
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2A (8145/2A/B) Exam Practice",
+        "tariff": "8 marks · 10 mins (AQA Paper 2A Q1) + 8 marks · 10 mins (AQA Paper 2A Q2)",
+        "paper_code": "8145/2A/B",
+        "questions": [
+          {
+            "id": "aqa_pp_l13_exam_q1",
+            "tariff": "8 marks · 10 mins (AQA Paper 2A Q1)",
+            "type": "aqa_utility_8",
+            "question_type": "AQA Paper 2A Q1 Source Utility (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/B)",
+            "inWorkbook": true,
+            "workbook_badge": "Workbook Task C · Q1 Utility (8m)",
+            "provenance_pill": "Source · Punch Cartoon \"The Suffragette that Knew Jiu-Jitsu\" (6 July 1910)",
+            "question": "How useful is Source A to a historian studying opposition and reactions to the campaign for women’s suffrage before 1914?",
+            "prompt": "Judge BOTH content (what the cartoon shows about jiu-jitsu self-defence and mocked police) AND provenance (Punch 1910 anti-militant middle-class readership).",
+            "examiner_tip": "Do NOT simply label Punch \"biased so useless\"! Explain WHY conservative middle-class satire in 1910 accurately reveals establishment ridicule even while hiding later police violence.",
+            "scaffolding": [
+              "Content Utility: Shows WSPU training in defensive jiu-jitsu and calm defiance (\"Votes for Women\" sign) pitted against bewildered, clumsy police officers.",
+              "Provenance + Knowledge: Drawn by Arthur Wallis Mills for Punch (July 1910) for conservative readers; useful for mocking stereotypes, though concealing Black Friday assaults months later."
+            ],
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Content Description",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Description)",
+                "text": "<p>Source A is useful because it shows an Edwardian Suffragette knocking over lots of policemen while standing beside a Votes for Women placard. Published in 1910, this cartoon clearly shows how Suffragettes clashed with London police before 1914.</p>",
+                "verdict": "Level 1 (2/8) — Simple surface description without evaluating provenance or historical context."
+              },
+              "tier_5m": {
+                "title": "5/8 Balanced Content & Provenance",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Content + Provenance Utility)",
+                "text": "<p>Source A is useful because its visual content shows how Suffragettes took defensive martial-arts (\"jiu-jitsu\") classes to protect speakers and resist arrest, mocked here by depicting huge policemen sprawling over park railings beside a woman’s \"Votes for Women\" sign.</p><p>Looking at provenance, this cartoon was published by conservative Punch magazine in July 1910 for wealthy middle-class gentlemen. Therefore, it exaggerates female aggression and leaves out real police assaults such as Black Friday in November 1910—making it genuinely useful as evidence of establishment hostility rather than unbiased street reporting.</p>",
+                "verdict": "Level 3 (5/8) — Sound analysis of Punch’s mockery and Black Friday context."
+              },
+              "tier_8m": {
+                "title": "8/8 Sustained Utility Evaluation",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (Complex Utility Judgement)",
+                "text": "<p>Source A is highly useful to a historian studying hostile public reactions to the WSPU before 1914. In its content, Arthur Wallis Mills’s drawing accurately reflects genuine WSPU self-defence lessons under Edith Garrud, showing a composed female protester surrounded by falling police helmets beside a \"Votes for Women\" sign—exaggerated into an \"unfeminine\" spectacle challenging male order.</p><p>Evaluating its provenance deepens its utility rather than undermining it. Published in Punch on 6 July 1910 for an overwhelmingly anti-militant, middle-class male readership just before Conciliation Bills stalled, the cartoon reveals how opponents weaponised mockery to portray Suffragettes as reckless bullies. Placed alongside Black Friday four months later (November 1910), when police beat unarmed demonstrators outside Parliament, Punch’s caricature exposes the sharp gap between establishment laughter and real state violence.</p>",
+                "verdict": "Level 4 (8/8) — Integrates specific content, 1910 Punch readership, and Black Friday cross-knowledge to explain high utility."
+              }
             },
-            "tier_5m": {
-              "title": "5/8 Balanced Content & Provenance",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Content + Provenance Utility)",
-              "text": "<p>Source A is useful because its visual content shows how Suffragettes took defensive martial-arts (\"jiu-jitsu\") classes to protect speakers and resist arrest, mocked here by depicting huge policemen sprawling over park railings beside a woman’s \"Votes for Women\" sign.</p><p>Looking at provenance, this cartoon was published by conservative Punch magazine in July 1910 for wealthy middle-class gentlemen. Therefore, it exaggerates female aggression and leaves out real police assaults such as Black Friday in November 1910—making it genuinely useful as evidence of establishment hostility rather than unbiased street reporting.</p>",
-              "verdict": "Level 3 (5/8) — Sound analysis of Punch’s mockery and Black Friday context."
-            },
-            "tier_8m": {
-              "title": "8/8 Sustained Utility Evaluation",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (Complex Utility Judgement)",
-              "text": "<p>Source A is highly useful to a historian studying hostile public reactions to the WSPU before 1914. In its content, Arthur Wallis Mills’s drawing accurately reflects genuine WSPU self-defence lessons under Edith Garrud, showing a composed female protester surrounded by falling police helmets beside a \"Votes for Women\" sign—exaggerated into an \"unfeminine\" spectacle challenging male order.</p><p>Evaluating its provenance deepens its utility rather than undermining it. Published in Punch on 6 July 1910 for an overwhelmingly anti-militant, middle-class male readership just before Conciliation Bills stalled, the cartoon reveals how opponents weaponised mockery to portray Suffragettes as reckless bullies. Placed alongside Black Friday four months later (November 1910), when police beat unarmed demonstrators outside Parliament, Punch’s caricature exposes the sharp gap between establishment laughter and real state violence.</p>",
-              "verdict": "Level 4 (8/8) — Integrates specific content, 1910 Punch readership, and Black Friday cross-knowledge to explain high utility."
-            }
+            "model": "<p>Source A is highly useful to a historian studying hostile public reactions to the WSPU before 1914. In its content, Arthur Wallis Mills’s drawing accurately reflects genuine WSPU self-defence lessons under Edith Garrud, showing a composed female protester surrounded by falling police helmets beside a \"Votes for Women\" sign—exaggerated into an \"unfeminine\" spectacle challenging male order.</p><p>Evaluating its provenance deepens its utility rather than undermining it. Published in Punch on 6 July 1910 for an overwhelmingly anti-militant, middle-class male readership just before Conciliation Bills stalled, the cartoon reveals how opponents weaponised mockery to portray Suffragettes as reckless bullies. Placed alongside Black Friday four months later (November 1910), when police beat unarmed demonstrators outside Parliament, Punch’s caricature exposes the sharp gap between establishment laughter and real state violence.</p>"
           },
-          "model": "<p>Source A is highly useful to a historian studying hostile public reactions to the WSPU before 1914. In its content, Arthur Wallis Mills’s drawing accurately reflects genuine WSPU self-defence lessons under Edith Garrud, showing a composed female protester surrounded by falling police helmets beside a \"Votes for Women\" sign—exaggerated into an \"unfeminine\" spectacle challenging male order.</p><p>Evaluating its provenance deepens its utility rather than undermining it. Published in Punch on 6 July 1910 for an overwhelmingly anti-militant, middle-class male readership just before Conciliation Bills stalled, the cartoon reveals how opponents weaponised mockery to portray Suffragettes as reckless bullies. Placed alongside Black Friday four months later (November 1910), when police beat unarmed demonstrators outside Parliament, Punch’s caricature exposes the sharp gap between establishment laughter and real state violence.</p>"
-        },
-        {
-          "id": "aqa_pp_l13_exam_q2",
-          "tariff": "8 marks · 10 mins (AQA Paper 2A Q2)",
-          "type": "aqa_significance_8",
-          "question_type": "AQA Paper 2A Q2 Significance (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/B)",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Extension · Q2 Significance (8m)",
-          "provenance_pill": "Focus · The Pankhursts and the WSPU (1903–1928)",
-          "question": "Explain the significance of the Pankhursts in the development of women’s rights in Britain.",
-          "prompt": "Evaluate BOTH short-term publicity/divisive impact (1903–14) AND long-term constitutional milestone through 1918–28.",
-          "examiner_tip": "Avoid listing Emmeline Pankhurst’s biography—weigh why her WSPU both energised headlines and alienated some MPs while Sylvia broadened East End grassroots protest!",
-          "scaffolding": [
-            "Short-Term Impact (1903–14): Broke 40 years of silence via \"Deeds, not words\" sashes, hunger strikes, and Cat & Mouse Act outrage, yet stiffened Conservative anti-militancy.",
-            "Long-Term Impact (1914–28): Wartime pause helped reconcile politicians to 1918/1928 franchise reforms, while Sylvia Pankhurst pioneered working-class social rights activism."
-          ],
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Simple Recall",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Narrative Facts)",
-              "text": "<p>Emmeline Pankhurst and her daughters started the militant WSPU in Manchester in 1903 with the famous motto Deeds, not words. Suffragettes heckled Liberal ministers, smashed West End windows, and went on prison hunger strike until wartime work helped win women the vote in 1918.</p>",
-              "verdict": "Level 1 (2/8) — Basic narrative facts without assessing impact over time."
+          {
+            "id": "aqa_pp_l13_exam_q2",
+            "tariff": "8 marks · 10 mins (AQA Paper 2A Q2)",
+            "type": "aqa_significance_8",
+            "question_type": "AQA Paper 2A Q2 Significance (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/B)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Extension · Q2 Significance (8m)",
+            "provenance_pill": "Focus · The Pankhursts and the WSPU (1903–1928)",
+            "question": "Explain the significance of the Pankhursts in the development of women’s rights in Britain.",
+            "prompt": "Evaluate BOTH short-term publicity/divisive impact (1903–14) AND long-term constitutional milestone through 1918–28.",
+            "examiner_tip": "Avoid listing Emmeline Pankhurst’s biography—weigh why her WSPU both energised headlines and alienated some MPs while Sylvia broadened East End grassroots protest!",
+            "scaffolding": [
+              "Short-Term Impact (1903–14): Broke 40 years of silence via \"Deeds, not words\" sashes, hunger strikes, and Cat & Mouse Act outrage, yet stiffened Conservative anti-militancy.",
+              "Long-Term Impact (1914–28): Wartime pause helped reconcile politicians to 1918/1928 franchise reforms, while Sylvia Pankhurst pioneered working-class social rights activism."
+            ],
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Recall",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Narrative Facts)",
+                "text": "<p>Emmeline Pankhurst and her daughters started the militant WSPU in Manchester in 1903 with the famous motto Deeds, not words. Suffragettes heckled Liberal ministers, smashed West End windows, and went on prison hunger strike until wartime work helped win women the vote in 1918.</p>",
+                "verdict": "Level 1 (2/8) — Basic narrative facts without assessing impact over time."
+              },
+              "tier_5m": {
+                "title": "5/8 Clear Dual-Period Evaluation",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Short & Long-Term Impact)",
+                "text": "<p>In the short term, the Pankhursts transformed women’s suffrage from polite parlor petitions into unavoidable national headlines. Forming the WSPU in 1903, Emmeline and Christabel’s rallies, prison hunger strikes, and outrage over the 1913 Cat and Mouse Act proved women refused to stay silent, though window-smashing and arson also hardened Asquith’s refusal to pass bills.</p><p>In the long term, calling a 1914 wartime truce allowed politicians to reward female munitions service via the 1918 Act without seeming to surrender to terrorism, while Sylvia Pankhurst’s East London Federation anchored equality around working mothers—culminating in the 1928 Equal Franchise Act.</p>",
+                "verdict": "Level 3 (5/8) — Analyses short-term double-edged publicity and long-term legislative path."
+              },
+              "tier_8m": {
+                "title": "8/8 Balanced Multi-Strand Significance",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (Complex Evaluation)",
+                "text": "<p>In the short term, the Pankhursts’ 1903 creation of the WSPU broke four decades of Westminster complacency. By deploying purple-white-and-green branding, heckling cabinet ministers, and turning prison force-feeding and the 1913 Cat and Mouse Act into moral crises, Emmeline and Christabel made denying women the vote politically exhausting. Yet historians note militancy was double-edged: violent arson alarmed moderate MPs and gave Prime Minister Asquith an excuse to shelve Conciliation Bills until 1914.</p><p>Longer term, however, their movement proved permanently transformative. Suspending militancy in August 1914 let wartime \"Canary Girls\" munitions work complement pre-war NUWSS lobbying to win the 1918 Representation of the People Act—and full parity at 21 in 1928. Just as importantly, Sylvia Pankhurst broke class boundaries inside East London docklands, ensuring twentieth-century feminism connected political voting to working-class welfare and equality.</p>",
+                "verdict": "Level 4 (8/8) — Weighs contradictory short-term effects alongside lasting political and class legacies across both Emmeline and Sylvia."
+              }
             },
-            "tier_5m": {
-              "title": "5/8 Clear Dual-Period Evaluation",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Short & Long-Term Impact)",
-              "text": "<p>In the short term, the Pankhursts transformed women’s suffrage from polite parlor petitions into unavoidable national headlines. Forming the WSPU in 1903, Emmeline and Christabel’s rallies, prison hunger strikes, and outrage over the 1913 Cat and Mouse Act proved women refused to stay silent, though window-smashing and arson also hardened Asquith’s refusal to pass bills.</p><p>In the long term, calling a 1914 wartime truce allowed politicians to reward female munitions service via the 1918 Act without seeming to surrender to terrorism, while Sylvia Pankhurst’s East London Federation anchored equality around working mothers—culminating in the 1928 Equal Franchise Act.</p>",
-              "verdict": "Level 3 (5/8) — Analyses short-term double-edged publicity and long-term legislative path."
-            },
-            "tier_8m": {
-              "title": "8/8 Balanced Multi-Strand Significance",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (Complex Evaluation)",
-              "text": "<p>In the short term, the Pankhursts’ 1903 creation of the WSPU broke four decades of Westminster complacency. By deploying purple-white-and-green branding, heckling cabinet ministers, and turning prison force-feeding and the 1913 Cat and Mouse Act into moral crises, Emmeline and Christabel made denying women the vote politically exhausting. Yet historians note militancy was double-edged: violent arson alarmed moderate MPs and gave Prime Minister Asquith an excuse to shelve Conciliation Bills until 1914.</p><p>Longer term, however, their movement proved permanently transformative. Suspending militancy in August 1914 let wartime \"Canary Girls\" munitions work complement pre-war NUWSS lobbying to win the 1918 Representation of the People Act—and full parity at 21 in 1928. Just as importantly, Sylvia Pankhurst broke class boundaries inside East London docklands, ensuring twentieth-century feminism connected political voting to working-class welfare and equality.</p>",
-              "verdict": "Level 4 (8/8) — Weighs contradictory short-term effects alongside lasting political and class legacies across both Emmeline and Sylvia."
-            }
-          },
-          "model": "<p>In the short term, the Pankhursts’ 1903 creation of the WSPU broke four decades of Westminster complacency. By deploying purple-white-and-green branding, heckling cabinet ministers, and turning prison force-feeding and the 1913 Cat and Mouse Act into moral crises, Emmeline and Christabel made denying women the vote politically exhausting. Yet historians note militancy was double-edged: violent arson alarmed moderate MPs and gave Prime Minister Asquith an excuse to shelve Conciliation Bills until 1914.</p><p>Longer term, however, their movement proved permanently transformative. Suspending militancy in August 1914 let wartime \"Canary Girls\" munitions work complement pre-war NUWSS lobbying to win the 1918 Representation of the People Act—and full parity at 21 in 1928. Just as importantly, Sylvia Pankhurst broke class boundaries inside East London docklands, ensuring twentieth-century feminism connected political voting to working-class welfare and equality.</p>"
-        }
-      ],
+            "model": "<p>In the short term, the Pankhursts’ 1903 creation of the WSPU broke four decades of Westminster complacency. By deploying purple-white-and-green branding, heckling cabinet ministers, and turning prison force-feeding and the 1913 Cat and Mouse Act into moral crises, Emmeline and Christabel made denying women the vote politically exhausting. Yet historians note militancy was double-edged: violent arson alarmed moderate MPs and gave Prime Minister Asquith an excuse to shelve Conciliation Bills until 1914.</p><p>Longer term, however, their movement proved permanently transformative. Suspending militancy in August 1914 let wartime \"Canary Girls\" munitions work complement pre-war NUWSS lobbying to win the 1918 Representation of the People Act—and full parity at 21 in 1928. Just as importantly, Sylvia Pankhurst broke class boundaries inside East London docklands, ensuring twentieth-century feminism connected political voting to working-class welfare and equality.</p>"
+          }
+        ]
+      },
       "teacher_notes": {
         "primer": "In KT 4.1, students evaluate how legal/economic inequalities drove women’s suffrage, compare NUWSS (Fawcett) constitutional tactics against WSPU (Pankhurst) militancy, examine force-feeding/Cat and Mouse Act repression, and assess 1918 and 1928 Acts.",
         "curriculum_link": "Part 4: Equality and rights — Women’s rights: the campaign for women’s suffrage, reasons, methods and responses; role of individuals, including the Pankhursts; the reasons for the extension of the franchise and its impact.",
@@ -15800,19 +15865,19 @@ const UNIT_DATA = {
               "kicker": "KT 4.1 • PEACEFUL NUWSS (FAWCETT)",
               "steps": [
                 {
-                  "label": "Peaceful NUWS…",
+                  "label": "Peaceful NUWSS",
                   "sub1": "1897–1914",
-                  "sub2": "Peaceful petition…"
+                  "sub2": "Peaceful petitions"
                 },
                 {
                   "label": "Key Trigger",
-                  "sub1": "Millicent Garrett…",
-                  "sub2": "50k Members · 191…"
+                  "sub1": "Millicent Fawcett",
+                  "sub2": "50k Members · 1913"
                 },
                 {
                   "label": "Shift / Impact",
-                  "sub1": "Yet patience wore…",
-                  "sub2": "Peaceful methods…"
+                  "sub1": "Patience wore thin",
+                  "sub2": "Suffragist methods"
                 }
               ]
             }
@@ -15856,12 +15921,12 @@ const UNIT_DATA = {
               "rightHeader": "✗ CROWN / STATE RESPONSE",
               "leftItems": [
                 {
-                  "title": "Asquith Cabinet, Ho…",
+                  "title": "Asquith & Strikers",
                   "sub": "Force-Feeding · East End"
                 },
                 {
                   "title": "Core Demand",
-                  "sub": "Black Friday violence,…"
+                  "sub": "Black Friday & 1913 Act"
                 }
               ],
               "rightItems": [
@@ -16755,96 +16820,101 @@ const UNIT_DATA = {
           }
         ]
       },
-      "exam_practice": [
-        {
-          "id": "aqa_pp_l14_exam_q1",
-          "tariff": "8 marks · 10 mins (AQA Paper 2A Q2)",
-          "type": "aqa_significance_8",
-          "question_type": "AQA Paper 2A Q2 Significance (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/B)",
-          "inWorkbook": true,
-          "workbook_badge": "Workbook Task C · Q2 Significance (8m)",
-          "provenance_pill": "Focus · Ford Dagenham Strike & 1970s Equality Legislation",
-          "question": "Explain the significance of the 1968 Ford strike in progress towards equality for women in Britain.",
-          "prompt": "Explain BOTH short-term impact on Ford workers and Barbara Castle (1968–70) AND long-term significance alongside 1975 equality laws and remaining limits.",
-          "examiner_tip": "Do NOT merely recount sewing seats in 1968—explain HOW 187 machinists directly catalysed the 1970 Equal Pay Act and reshaped trade-union attitudes toward women!",
-          "scaffolding": [
-            "Short-Term Catalyst (1968–70): Halted Ford output, won 92% parity via Barbara Castle, and forced Parliament to pass the 1970 Equal Pay Act.",
-            "Long-Term Significance & Limits (1970–90s): Paved way for 1975 Sex Discrimination Act and 1984 Grade C equal-value rule, though low-paid job segregation persisted."
-          ],
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Strike Summary",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Narrative Recall)",
-              "text": "<p>In June 1968 female sewing machinists at Ford Dagenham went on strike because managers downgraded them on less pay than male assembly workers. Minister Barbara Castle met their strike leaders and promised equal pay laws, leading to the 1970 Equal Pay Act.</p>",
-              "verdict": "Level 1 (2/8) — Simple narrative summary without weighing short- and long-term significance."
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2A (8145/2A/B) Exam Practice",
+        "tariff": "8 marks · 10 mins (AQA Paper 2A Q2) + 8 marks · 10 mins (AQA Paper 2A Q3)",
+        "paper_code": "8145/2A/B",
+        "questions": [
+          {
+            "id": "aqa_pp_l14_exam_q1",
+            "tariff": "8 marks · 10 mins (AQA Paper 2A Q2)",
+            "type": "aqa_significance_8",
+            "question_type": "AQA Paper 2A Q2 Significance (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/B)",
+            "inWorkbook": true,
+            "workbook_badge": "Workbook Task C · Q2 Significance (8m)",
+            "provenance_pill": "Focus · Ford Dagenham Strike & 1970s Equality Legislation",
+            "question": "Explain the significance of the 1968 Ford strike in progress towards equality for women in Britain.",
+            "prompt": "Explain BOTH short-term impact on Ford workers and Barbara Castle (1968–70) AND long-term significance alongside 1975 equality laws and remaining limits.",
+            "examiner_tip": "Do NOT merely recount sewing seats in 1968—explain HOW 187 machinists directly catalysed the 1970 Equal Pay Act and reshaped trade-union attitudes toward women!",
+            "scaffolding": [
+              "Short-Term Catalyst (1968–70): Halted Ford output, won 92% parity via Barbara Castle, and forced Parliament to pass the 1970 Equal Pay Act.",
+              "Long-Term Significance & Limits (1970–90s): Paved way for 1975 Sex Discrimination Act and 1984 Grade C equal-value rule, though low-paid job segregation persisted."
+            ],
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Strike Summary",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Narrative Recall)",
+                "text": "<p>In June 1968 female sewing machinists at Ford Dagenham went on strike because managers downgraded them on less pay than male assembly workers. Minister Barbara Castle met their strike leaders and promised equal pay laws, leading to the 1970 Equal Pay Act.</p>",
+                "verdict": "Level 1 (2/8) — Simple narrative summary without weighing short- and long-term significance."
+              },
+              "tier_5m": {
+                "title": "5/8 Catalyst to National Law",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Short & Long-Term Impact)",
+                "text": "<p>In the short term, the 1968 Ford Dagenham strike was significant because just 187 female sewing machinists brought Ford’s car production to a standstill, proving women’s industrial labour was vital. Meeting strike leaders like Rose Boland, Employment Secretary Barbara Castle granted them 92% of male rates and introduced the landmark 1970 Equal Pay Act.</p><p>In the long term, Dagenham transformed trade-union attitudes and encouraged wider reform such as the 1975 Sex Discrimination Act. Even though women still struck again in 1984 to win skilled Grade C status and national gender pay gaps lingered, Dagenham established equal pay as a legal right.</p>",
+                "verdict": "Level 3 (5/8) — Connects immediate 1968 leverage to 1970–75 laws and 1984 Grade C milestone."
+              },
+              "tier_8m": {
+                "title": "8/8 Sustained Analytical Significance",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (Complex Evaluation)",
+                "text": "<p>In the short term, the June 1968 Ford Dagenham strike acted as a decisive economic and legal catalyst. By halting vehicle upholstery production across Ford’s flagship export plant, just 187 skilled women sewing machinists under Rose Boland exposed how arbitrary job grading masked deliberate underpayment of 15% below men. Facing severe export losses, Employment Secretary Barbara Castle met strike delegates over tea, lifting female pay to 92% and steering the landmark 1970 Equal Pay Act onto Britain’s statute book to outlaw separate female pay rates.</p><p>Longer term, Dagenham transformed Westminster equality legislation and trade-union culture. It paved the way for the 1975 Sex Discrimination Act banning unfair hiring, promotion, and mortgage bias, and inspired a fresh 1984 strike winning full Grade C skill status. Even so, many private bosses kept re-grading traditionally female care and retail jobs lower across Britain.</p>",
+                "verdict": "Level 4 (8/8) — Balances short-term industrial leverage with long-term statutory cascade and workplace limits."
+              }
             },
-            "tier_5m": {
-              "title": "5/8 Catalyst to National Law",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Short & Long-Term Impact)",
-              "text": "<p>In the short term, the 1968 Ford Dagenham strike was significant because just 187 female sewing machinists brought Ford’s car production to a standstill, proving women’s industrial labour was vital. Meeting strike leaders like Rose Boland, Employment Secretary Barbara Castle granted them 92% of male rates and introduced the landmark 1970 Equal Pay Act.</p><p>In the long term, Dagenham transformed trade-union attitudes and encouraged wider reform such as the 1975 Sex Discrimination Act. Even though women still struck again in 1984 to win skilled Grade C status and national gender pay gaps lingered, Dagenham established equal pay as a legal right.</p>",
-              "verdict": "Level 3 (5/8) — Connects immediate 1968 leverage to 1970–75 laws and 1984 Grade C milestone."
-            },
-            "tier_8m": {
-              "title": "8/8 Sustained Analytical Significance",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (Complex Evaluation)",
-              "text": "<p>In the short term, the June 1968 Ford Dagenham strike acted as a decisive economic and legal catalyst. By halting vehicle upholstery production across Ford’s flagship export plant, just 187 skilled women sewing machinists under Rose Boland exposed how arbitrary job grading masked deliberate underpayment of 15% below men. Facing severe export losses, Employment Secretary Barbara Castle met strike delegates over tea, lifting female pay to 92% and steering the landmark 1970 Equal Pay Act onto Britain’s statute book to outlaw separate female pay rates.</p><p>Longer term, Dagenham transformed Westminster equality legislation and trade-union culture. It paved the way for the 1975 Sex Discrimination Act banning unfair hiring, promotion, and mortgage bias, and inspired a fresh 1984 strike winning full Grade C skill status. Even so, many private bosses kept re-grading traditionally female care and retail jobs lower across Britain.</p>",
-              "verdict": "Level 4 (8/8) — Balances short-term industrial leverage with long-term statutory cascade and workplace limits."
-            }
+            "model": "<p>In the short term, the June 1968 Ford Dagenham strike acted as a decisive economic and legal catalyst. By halting vehicle upholstery production across Ford’s flagship export plant, just 187 skilled women sewing machinists under Rose Boland exposed how arbitrary job grading masked deliberate underpayment of 15% below men. Facing severe export losses, Employment Secretary Barbara Castle met strike delegates over tea, lifting female pay to 92% and steering the landmark 1970 Equal Pay Act onto Britain’s statute book to outlaw separate female pay rates.</p><p>Longer term, Dagenham transformed Westminster equality legislation and trade-union culture. It paved the way for the 1975 Sex Discrimination Act banning unfair hiring, promotion, and mortgage bias, and inspired a fresh 1984 strike winning full Grade C skill status. Even so, many private bosses kept re-grading traditionally female care and retail jobs lower across Britain.</p>"
           },
-          "model": "<p>In the short term, the June 1968 Ford Dagenham strike acted as a decisive economic and legal catalyst. By halting vehicle upholstery production across Ford’s flagship export plant, just 187 skilled women sewing machinists under Rose Boland exposed how arbitrary job grading masked deliberate underpayment of 15% below men. Facing severe export losses, Employment Secretary Barbara Castle met strike delegates over tea, lifting female pay to 92% and steering the landmark 1970 Equal Pay Act onto Britain’s statute book to outlaw separate female pay rates.</p><p>Longer term, Dagenham transformed Westminster equality legislation and trade-union culture. It paved the way for the 1975 Sex Discrimination Act banning unfair hiring, promotion, and mortgage bias, and inspired a fresh 1984 strike winning full Grade C skill status. Even so, many private bosses kept re-grading traditionally female care and retail jobs lower across Britain.</p>"
-        },
-        {
-          "id": "aqa_pp_l14_exam_q2",
-          "tariff": "8 marks · 10 mins (AQA Paper 2A Q3)",
-          "type": "aqa_compare_8",
-          "question_type": "AQA Paper 2A Q3 Similarity/Difference (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/B)",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Extension · Q3 Compare (8m)",
-          "provenance_pill": "Cross-Era Comparison · Women’s Suffrage (1903–28) vs Women’s Equality (1968–90s)",
-          "question": "Compare the campaigns for women’s suffrage between 1897 and 1928 with the campaigns for women’s equality from the 1960s to the 1980s. In what ways were they similar?",
-          "prompt": "Compare TWO analytical similarities across methods/causes/impact—e.g. combining constitutional lobbying with direct protest, and facing entrenched cultural barriers.",
-          "examiner_tip": "Do NOT write two separate mini-essays! Every paragraph must explicitly compare BOTH movements side by side using specific named examples.",
-          "scaffolding": [
-            "Similarity 1 — Twin-Track Pressure (Grassroots Disruption + Westminster Reform): WSPU/1968 Dagenham/Greenham direct action forced urgent headlines alongside Fawcett/Castle statutory campaigning.",
-            "Similarity 2 — Partial Initial Victories Leaving Work Unfinished: 1918 Act excluded under-30s until 1928 just as 1970 Equal Pay Act needed 1975 Sex Discrimination Act and 1984 Dagenham."
-          ],
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic Comparison",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Simple Similarity)",
-              "text": "<p>Both campaigns fought tirelessly for women’s equal rights in Britain and used peaceful rallies, direct protests, and Westminster allies. Suffragettes marched and suffered hunger strikes for parliamentary votes before 1918, while Ford Dagenham machinists struck for equal pay in 1968.</p>",
-              "verdict": "Level 1 (2/8) — Identifies valid surface similarity without developed historical detail."
+          {
+            "id": "aqa_pp_l14_exam_q2",
+            "tariff": "8 marks · 10 mins (AQA Paper 2A Q3)",
+            "type": "aqa_compare_8",
+            "question_type": "AQA Paper 2A Q3 Similarity/Difference (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/B)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Extension · Q3 Compare (8m)",
+            "provenance_pill": "Cross-Era Comparison · Women’s Suffrage (1903–28) vs Women’s Equality (1968–90s)",
+            "question": "Compare the campaigns for women’s suffrage between 1897 and 1928 with the campaigns for women’s equality from the 1960s to the 1980s. In what ways were they similar?",
+            "prompt": "Compare TWO analytical similarities across methods/causes/impact—e.g. combining constitutional lobbying with direct protest, and facing entrenched cultural barriers.",
+            "examiner_tip": "Do NOT write two separate mini-essays! Every paragraph must explicitly compare BOTH movements side by side using specific named examples.",
+            "scaffolding": [
+              "Similarity 1 — Twin-Track Pressure (Grassroots Disruption + Westminster Reform): WSPU/1968 Dagenham/Greenham direct action forced urgent headlines alongside Fawcett/Castle statutory campaigning.",
+              "Similarity 2 — Partial Initial Victories Leaving Work Unfinished: 1918 Act excluded under-30s until 1928 just as 1970 Equal Pay Act needed 1975 Sex Discrimination Act and 1984 Dagenham."
+            ],
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic Comparison",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Similarity)",
+                "text": "<p>Both campaigns fought tirelessly for women’s equal rights in Britain and used peaceful rallies, direct protests, and Westminster allies. Suffragettes marched and suffered hunger strikes for parliamentary votes before 1918, while Ford Dagenham machinists struck for equal pay in 1968.</p>",
+                "verdict": "Level 1 (2/8) — Identifies valid surface similarity without developed historical detail."
+              },
+              "tier_5m": {
+                "title": "5/8 Developed Dual Similarity",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Two Developed Similarities)",
+                "text": "<p>Both movements were similar because they combined dramatic direct action with insider parliamentary campaigning. Before 1914, Emmeline Pankhurst’s WSPU disrupted public life with window-smashing and hunger strikes alongside Millicent Fawcett’s peaceful NUWSS lobbying. Similarly, in the second half of the 20th century, the 1968 Dagenham machinists and 1982 Greenham Common protesters worked outside Parliament while Barbara Castle pushed the 1970 Equal Pay Act inside Cabinet.</p><p>Secondly, both campaigns had to fight further battles after initial half-victories. Just as the 1918 Act left women under thirty waiting until 1928, the 1970 Equal Pay Act failed to stop hiring bias until the 1975 Sex Discrimination Act and 1984 Grade C strike.</p>",
+                "verdict": "Level 3 (5/8) — Clear paired comparisons across methods and staged victories."
+              },
+              "tier_8m": {
+                "title": "8/8 Sustained Analytical Comparison",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (Complex Comparative Analysis)",
+                "text": "<p>First, both pre-1928 suffrage campaigns and 1960s–80s equality struggles relied heavily on twin-track pressure combining grassroots direct protest with insider Westminster allies. Before 1914, Emmeline Pankhurst’s WSPU seized public headlines through marches and militancy while Millicent Fawcett’s NUWSS won Labour Party support. Likewise, in the second half of the 20th century, the 1968 Ford Dagenham strikers under Rose Boland, Erin Pizzey’s 1971 Chiswick refuges, and the 1982 Greenham Common Peace Camp backed Labour minister Barbara Castle in securing 1970–75 equality statutes.</p><p>Second, both campaigns progressed through incomplete legislative victories rather than a single instant triumph. Just as the 1918 Act excluded working women under thirty until the 1928 Equal Franchise Act, the 1970 Equal Pay Act still needed the 1975 Sex Discrimination Act and 1984 Ford Dagenham Grade C victory before formal workplace gaps narrowed.</p>",
+                "verdict": "Level 4 (8/8) — Analytical thematic synthesis comparing methods, class allies, and incomplete legal milestones in every paragraph."
+              }
             },
-            "tier_5m": {
-              "title": "5/8 Developed Dual Similarity",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Two Developed Similarities)",
-              "text": "<p>Both movements were similar because they combined dramatic direct action with insider parliamentary campaigning. Before 1914, Emmeline Pankhurst’s WSPU disrupted public life with window-smashing and hunger strikes alongside Millicent Fawcett’s peaceful NUWSS lobbying. Similarly, in the second half of the 20th century, the 1968 Dagenham machinists and 1982 Greenham Common protesters worked outside Parliament while Barbara Castle pushed the 1970 Equal Pay Act inside Cabinet.</p><p>Secondly, both campaigns had to fight further battles after initial half-victories. Just as the 1918 Act left women under thirty waiting until 1928, the 1970 Equal Pay Act failed to stop hiring bias until the 1975 Sex Discrimination Act and 1984 Grade C strike.</p>",
-              "verdict": "Level 3 (5/8) — Clear paired comparisons across methods and staged victories."
-            },
-            "tier_8m": {
-              "title": "8/8 Sustained Analytical Comparison",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (Complex Comparative Analysis)",
-              "text": "<p>First, both pre-1928 suffrage campaigns and 1960s–80s equality struggles relied heavily on twin-track pressure combining grassroots direct protest with insider Westminster allies. Before 1914, Emmeline Pankhurst’s WSPU seized public headlines through marches and militancy while Millicent Fawcett’s NUWSS won Labour Party support. Likewise, in the second half of the 20th century, the 1968 Ford Dagenham strikers under Rose Boland, Erin Pizzey’s 1971 Chiswick refuges, and the 1982 Greenham Common Peace Camp backed Labour minister Barbara Castle in securing 1970–75 equality statutes.</p><p>Second, both campaigns progressed through incomplete legislative victories rather than a single instant triumph. Just as the 1918 Act excluded working women under thirty until the 1928 Equal Franchise Act, the 1970 Equal Pay Act still needed the 1975 Sex Discrimination Act and 1984 Ford Dagenham Grade C victory before formal workplace gaps narrowed.</p>",
-              "verdict": "Level 4 (8/8) — Analytical thematic synthesis comparing methods, class allies, and incomplete legal milestones in every paragraph."
-            }
-          },
-          "model": "<p>First, both pre-1928 suffrage campaigns and 1960s–80s equality struggles relied heavily on twin-track pressure combining grassroots direct protest with insider Westminster allies. Before 1914, Emmeline Pankhurst’s WSPU seized public headlines through marches and militancy while Millicent Fawcett’s NUWSS won Labour Party support. Likewise, in the second half of the 20th century, the 1968 Ford Dagenham strikers under Rose Boland, Erin Pizzey’s 1971 Chiswick refuges, and the 1982 Greenham Common Peace Camp backed Labour minister Barbara Castle in securing 1970–75 equality statutes.</p><p>Second, both campaigns progressed through incomplete legislative victories rather than a single instant triumph. Just as the 1918 Act excluded working women under thirty until the 1928 Equal Franchise Act, the 1970 Equal Pay Act still needed the 1975 Sex Discrimination Act and 1984 Ford Dagenham Grade C victory before formal workplace gaps narrowed.</p>"
-        }
-      ],
+            "model": "<p>First, both pre-1928 suffrage campaigns and 1960s–80s equality struggles relied heavily on twin-track pressure combining grassroots direct protest with insider Westminster allies. Before 1914, Emmeline Pankhurst’s WSPU seized public headlines through marches and militancy while Millicent Fawcett’s NUWSS won Labour Party support. Likewise, in the second half of the 20th century, the 1968 Ford Dagenham strikers under Rose Boland, Erin Pizzey’s 1971 Chiswick refuges, and the 1982 Greenham Common Peace Camp backed Labour minister Barbara Castle in securing 1970–75 equality statutes.</p><p>Second, both campaigns progressed through incomplete legislative victories rather than a single instant triumph. Just as the 1918 Act excluded working women under thirty until the 1928 Equal Franchise Act, the 1970 Equal Pay Act still needed the 1975 Sex Discrimination Act and 1984 Ford Dagenham Grade C victory before formal workplace gaps narrowed.</p>"
+          }
+        ]
+      },
       "teacher_notes": {
         "primer": "In KT 4.2, pupils move beyond the 1928 vote to examine postwar workplace/credit gaps, the decisive 1968 Ford Dagenham machinists’ strike, Barbara Castle’s 1970 Equal Pay Act & 1975 Sex Discrimination Act, Women’s Liberation (refuges, Greenham Common), and limits by 2000.",
         "curriculum_link": "Part 4: Equality and rights — Women’s rights: progress towards equality in the second half of the 20th century.",
@@ -16940,19 +17010,19 @@ const UNIT_DATA = {
               "kicker": "KT 4.2 • 1968 FORD DAGENHAM STRIKE",
               "steps": [
                 {
-                  "label": "1968 Ford Dag…",
+                  "label": "1968 Ford Strike",
                   "sub1": "Jun 1968",
-                  "sub2": "Car-seat walkout…"
+                  "sub2": "Car-seat walkout"
                 },
                 {
                   "label": "Key Trigger",
-                  "sub1": "Rose Boland, Lili…",
-                  "sub2": "187 Machinists ·…"
+                  "sub1": "Boland & Castle",
+                  "sub2": "187 Women · Castle"
                 },
                 {
                   "label": "Shift / Impact",
-                  "sub1": "Following Castle’…",
-                  "sub2": "Role of trade uni…"
+                  "sub1": "After Castle pledge",
+                  "sub2": "Strikes & Equal Pay"
                 }
               ]
             }
@@ -16996,12 +17066,12 @@ const UNIT_DATA = {
               "rightHeader": "✗ CROWN / STATE RESPONSE",
               "leftItems": [
                 {
-                  "title": "Women’s Liberation…",
+                  "title": "Women’s Liberation",
                   "sub": "4 Demands · Refuges"
                 },
                 {
                   "title": "Core Demand",
-                  "sub": "4 Demands (1970), Chisw…"
+                  "sub": "4 Demands (1970) · Chiswick"
                 }
               ],
               "rightItems": [
@@ -17011,7 +17081,7 @@ const UNIT_DATA = {
                 },
                 {
                   "title": "Wider Constraint",
-                  "sub": "Into the late 20th cent…"
+                  "sub": "Late 20th-century shift"
                 }
               ]
             }
@@ -17893,96 +17963,101 @@ const UNIT_DATA = {
           }
         ]
       },
-      "exam_practice": [
-        {
-          "id": "aqa_pp_l15_exam_q1",
-          "tariff": "8 marks · 10 mins (AQA Paper 2A Q1)",
-          "type": "aqa_utility_8",
-          "question_type": "AQA Paper 2A Q1 Source Utility (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/B)",
-          "inWorkbook": true,
-          "workbook_badge": "Workbook Task C · Q1 Utility (8m)",
-          "provenance_pill": "Source · 1926 LMS Railway Volunteer Medallion (May 1926)",
-          "question": "How useful is Source A to a historian studying why the 1926 General Strike failed?",
-          "prompt": "Judge BOTH physical/textual content (company tribute to strikebreakers keeping LMS trains running) AND provenance (rail employer gift hiding strikers’ sacrifices).",
-          "examiner_tip": "Do NOT write \"this is biased employer propaganda so it lacks value\"! Explain WHY an employer medal handed out in May 1926 proves OMS volunteer logistics broke rail paralysis!",
-          "scaffolding": [
-            "Content Utility: Demonstrates LMS Railway kept essential locomotives and goods moving during May 1926 using middle-class volunteers.",
-            "Provenance + Knowledge: Struck by railway management to honour strikebreakers; omits police-guarded tension and miners’ six-month starvation yet confirms Baldwin’s OMS won logistics."
-          ],
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic Source Reading",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Surface Description)",
-              "text": "<p>Source A is useful because it is a real bronze medal given by the LMS Railway to middle-class volunteers who kept trains running in May 1926 during the General Strike. It confirms strikebreakers kept vital transport open.</p>",
-              "verdict": "Level 1 (2/8) — Basic observation without developed provenance or contextual reasoning."
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2A (8145/2A/B) Exam Practice",
+        "tariff": "8 marks · 10 mins (AQA Paper 2A Q1) + 8 marks · 10 mins (AQA Paper 2A Q3)",
+        "paper_code": "8145/2A/B",
+        "questions": [
+          {
+            "id": "aqa_pp_l15_exam_q1",
+            "tariff": "8 marks · 10 mins (AQA Paper 2A Q1)",
+            "type": "aqa_utility_8",
+            "question_type": "AQA Paper 2A Q1 Source Utility (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/B)",
+            "inWorkbook": true,
+            "workbook_badge": "Workbook Task C · Q1 Utility (8m)",
+            "provenance_pill": "Source · 1926 LMS Railway Volunteer Medallion (May 1926)",
+            "question": "How useful is Source A to a historian studying why the 1926 General Strike failed?",
+            "prompt": "Judge BOTH physical/textual content (company tribute to strikebreakers keeping LMS trains running) AND provenance (rail employer gift hiding strikers’ sacrifices).",
+            "examiner_tip": "Do NOT write \"this is biased employer propaganda so it lacks value\"! Explain WHY an employer medal handed out in May 1926 proves OMS volunteer logistics broke rail paralysis!",
+            "scaffolding": [
+              "Content Utility: Demonstrates LMS Railway kept essential locomotives and goods moving during May 1926 using middle-class volunteers.",
+              "Provenance + Knowledge: Struck by railway management to honour strikebreakers; omits police-guarded tension and miners’ six-month starvation yet confirms Baldwin’s OMS won logistics."
+            ],
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic Source Reading",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Surface Description)",
+                "text": "<p>Source A is useful because it is a real bronze medal given by the LMS Railway to middle-class volunteers who kept trains running in May 1926 during the General Strike. It confirms strikebreakers kept vital transport open.</p>",
+                "verdict": "Level 1 (2/8) — Basic observation without developed provenance or contextual reasoning."
+              },
+              "tier_5m": {
+                "title": "5/8 Clear Content & Provenance",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Content + Provenance Utility)",
+                "text": "<p>Source A is useful because its inscription commemorates volunteer service for the London, Midland and Scottish Railway in May 1926. This confirms that although 1.7 million workers struck, clerks and university students stepped in through Baldwin’s Organisation for the Maintenance of Supplies (OMS) to run freight trains and break union paralysis.</p><p>Considering its provenance, the medallion was awarded by private rail bosses to celebrate loyal strikebreakers. Consequently, it presents volunteering as heroic duty while hiding bitter picket confrontation and six hungry months suffered by miners afterwards—making it valuable evidence of middle-class and employer resistance.</p>",
+                "verdict": "Level 3 (5/8) — Connects OMS logistics and employer purpose to strike defeat."
+              },
+              "tier_8m": {
+                "title": "8/8 Sustained Utility Evaluation",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (Complex Utility Judgement)",
+                "text": "<p>Source A is strongly useful for explaining the logistical defeat of the 1926 General Strike. Commemorating volunteer rail crews on the LMS network in May 1926, the medal proves union picketing failed to halt Britain’s transport spine. Alongside students unloading London docks, keeping trains running confirmed Baldwin’s nine-month OMS preparations since July 1925 worked decisively, persuading TUC chiefs inside nine days to quit.</p><p>Evaluating provenance strengthens this utility: struck by railway directors to celebrate loyal strikebreakers after 12 May, the medal omits Churchill’s fierce British Gazette propaganda and miners starving six months before Baldwin’s 1927 Trade Disputes Act. Yet employer pride confirms pre-planned OMS supply lines doomed 1926.</p>",
+                "verdict": "Level 4 (8/8) — Synthesises physical artefact details, 1925 Red Friday OMS context, Churchill press tactics, and employer provenance."
+              }
             },
-            "tier_5m": {
-              "title": "5/8 Clear Content & Provenance",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Content + Provenance Utility)",
-              "text": "<p>Source A is useful because its inscription commemorates volunteer service for the London, Midland and Scottish Railway in May 1926. This confirms that although 1.7 million workers struck, clerks and university students stepped in through Baldwin’s Organisation for the Maintenance of Supplies (OMS) to run freight trains and break union paralysis.</p><p>Considering its provenance, the medallion was awarded by private rail bosses to celebrate loyal strikebreakers. Consequently, it presents volunteering as heroic duty while hiding bitter picket confrontation and six hungry months suffered by miners afterwards—making it valuable evidence of middle-class and employer resistance.</p>",
-              "verdict": "Level 3 (5/8) — Connects OMS logistics and employer purpose to strike defeat."
-            },
-            "tier_8m": {
-              "title": "8/8 Sustained Utility Evaluation",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (Complex Utility Judgement)",
-              "text": "<p>Source A is strongly useful for explaining the logistical defeat of the 1926 General Strike. Commemorating volunteer rail crews on the LMS network in May 1926, the medal proves union picketing failed to halt Britain’s transport spine. Alongside students unloading London docks, keeping trains running confirmed Baldwin’s nine-month OMS preparations since July 1925 worked decisively, persuading TUC chiefs inside nine days to quit.</p><p>Evaluating provenance strengthens this utility: struck by railway directors to celebrate loyal strikebreakers after 12 May, the medal omits Churchill’s fierce British Gazette propaganda and miners starving six months before Baldwin’s 1927 Trade Disputes Act. Yet employer pride confirms pre-planned OMS supply lines doomed 1926.</p>",
-              "verdict": "Level 4 (8/8) — Synthesises physical artefact details, 1925 Red Friday OMS context, Churchill press tactics, and employer provenance."
-            }
+            "model": "<p>Source A is strongly useful for explaining the logistical defeat of the 1926 General Strike. Commemorating volunteer rail crews on the LMS network in May 1926, the medal proves union picketing failed to halt Britain’s transport spine. Alongside students unloading London docks, keeping trains running confirmed Baldwin’s nine-month OMS preparations since July 1925 worked decisively, persuading TUC chiefs inside nine days to quit.</p><p>Evaluating provenance strengthens this utility: struck by railway directors to celebrate loyal strikebreakers after 12 May, the medal omits Churchill’s fierce British Gazette propaganda and miners starving six months before Baldwin’s 1927 Trade Disputes Act. Yet employer pride confirms pre-planned OMS supply lines doomed 1926.</p>"
           },
-          "model": "<p>Source A is strongly useful for explaining the logistical defeat of the 1926 General Strike. Commemorating volunteer rail crews on the LMS network in May 1926, the medal proves union picketing failed to halt Britain’s transport spine. Alongside students unloading London docks, keeping trains running confirmed Baldwin’s nine-month OMS preparations since July 1925 worked decisively, persuading TUC chiefs inside nine days to quit.</p><p>Evaluating provenance strengthens this utility: struck by railway directors to celebrate loyal strikebreakers after 12 May, the medal omits Churchill’s fierce British Gazette propaganda and miners starving six months before Baldwin’s 1927 Trade Disputes Act. Yet employer pride confirms pre-planned OMS supply lines doomed 1926.</p>"
-        },
-        {
-          "id": "aqa_pp_l15_exam_q2",
-          "tariff": "8 marks · 10 mins (AQA Paper 2A Q3)",
-          "type": "aqa_compare_8",
-          "question_type": "AQA Paper 2A Q3 Similarity/Difference (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/B)",
-          "inWorkbook": false,
-          "workbook_badge": "Digital Extension · Q3 Compare (8m)",
-          "provenance_pill": "Same-Era / Century Comparison · 1926 General Strike vs 1984–85 Miners’ Strike",
-          "question": "Compare the 1926 General Strike with late 20th-century trade union disputes. In what ways were they similar?",
-          "prompt": "Explain TWO comparative similarities across government preparation/media strategy and lasting statutory restrictions on workers’ rights.",
-          "examiner_tip": "Avoid narrating 1926 then 1984 separately—keep BOTH disputes paired inside every analytical paragraph!",
-          "scaffolding": [
-            "Similarity 1 — Deliberate State Preparation & Split Workers: Baldwin’s 1925 OMS vs Thatcher’s coal stockpiles/Ridley Plan and non-striking Nottinghamshire miners.",
-            "Similarity 2 — Media Hostility & Restrictive Trade Union Acts: 1927 Trade Disputes Act vs 1980–84 Employment Acts permanently curbing sympathy picketing."
-          ],
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Basic Comparison",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Simple Similarity)",
-              "text": "<p>The 1926 General Strike and 1984 Miners’ Strike were very similar because both major disputes involved coal miners fighting bravely to protect pay and jobs against prepared Conservative governments, and both strikes ended in bitter defeat and harsh anti-union laws.</p>",
-              "verdict": "Level 1 (2/8) — Identifies valid surface similarity without developed analysis."
+          {
+            "id": "aqa_pp_l15_exam_q2",
+            "tariff": "8 marks · 10 mins (AQA Paper 2A Q3)",
+            "type": "aqa_compare_8",
+            "question_type": "AQA Paper 2A Q3 Similarity/Difference (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/B)",
+            "inWorkbook": false,
+            "workbook_badge": "Digital Extension · Q3 Compare (8m)",
+            "provenance_pill": "Same-Era / Century Comparison · 1926 General Strike vs 1984–85 Miners’ Strike",
+            "question": "Compare the 1926 General Strike with late 20th-century trade union disputes. In what ways were they similar?",
+            "prompt": "Explain TWO comparative similarities across government preparation/media strategy and lasting statutory restrictions on workers’ rights.",
+            "examiner_tip": "Avoid narrating 1926 then 1984 separately—keep BOTH disputes paired inside every analytical paragraph!",
+            "scaffolding": [
+              "Similarity 1 — Deliberate State Preparation & Split Workers: Baldwin’s 1925 OMS vs Thatcher’s coal stockpiles/Ridley Plan and non-striking Nottinghamshire miners.",
+              "Similarity 2 — Media Hostility & Restrictive Trade Union Acts: 1927 Trade Disputes Act vs 1980–84 Employment Acts permanently curbing sympathy picketing."
+            ],
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Basic Comparison",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Similarity)",
+                "text": "<p>The 1926 General Strike and 1984 Miners’ Strike were very similar because both major disputes involved coal miners fighting bravely to protect pay and jobs against prepared Conservative governments, and both strikes ended in bitter defeat and harsh anti-union laws.</p>",
+                "verdict": "Level 1 (2/8) — Identifies valid surface similarity without developed analysis."
+              },
+              "tier_5m": {
+                "title": "5/8 Clear Paired Comparison",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Two Developed Similarities)",
+                "text": "<p>Both strikes were similar because Conservative Prime Ministers prepared coal reserves and logistics months in advance before challenging the unions. In 1925, Baldwin bought nine months via Red Friday to build the OMS volunteer corps; similarly, Margaret Thatcher built huge power-station coal stocks after 1979 so Arthur Scargill’s 1984 strike could not trigger blackouts.</p><p>Secondly, both defeats resulted in strict trade union laws reducing workers’ bargaining tools. Following 1926, the 1927 Trade Disputes Act outlawed sympathy strikes and Labour \"opt-outs\", just as Thatcher’s 1980–84 Employment Acts outlawed flying pickets and required secret ballots, shrinking union membership almost in half by 2000.</p>",
+                "verdict": "Level 3 (5/8) — Compares advance state planning and legal curbs cleanly across both periods."
+              },
+              "tier_8m": {
+                "title": "8/8 Sustained Analytical Comparison",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (Complex Comparative Analysis)",
+                "text": "<p>Firstly, both the 1926 General Strike and the 1984–85 Miners’ Strike were largely decided before picket lines formed because well-prepared Conservative cabinets neutralised union leverage well in advance. After 1925’s \"Red Friday\", Stanley Baldwin assembled the Organisation for the Maintenance of Supplies and recruited middle-class volunteers to keep docks, power, and railways moving, breaking the TUC inside nine days. Identically, Margaret Thatcher learned from Ted Heath’s 1974 defeat, stockpiling coal reserves so Arthur Scargill’s twelve-month stoppage never triggered blackouts.</p><p>Secondly, internal union division and harsh trade union reform sealed lasting industrial defeat. Just as TUC chiefs abandoned miners on 12 May 1926, Scargill’s refusal to hold a national secret ballot split Nottinghamshire miners from Yorkshire in 1984. Both strikes ended with strict laws: Baldwin’s 1927 Act held until 1946, while Thatcher’s 1980–84 Employment Acts permanently curbed picketing and secondary strikes.</p>",
+                "verdict": "Level 4 (8/8) — Integrated point-by-point synthesis linking state preparation, internal divisions, and lasting statutory restrictions."
+              }
             },
-            "tier_5m": {
-              "title": "5/8 Clear Paired Comparison",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Two Developed Similarities)",
-              "text": "<p>Both strikes were similar because Conservative Prime Ministers prepared coal reserves and logistics months in advance before challenging the unions. In 1925, Baldwin bought nine months via Red Friday to build the OMS volunteer corps; similarly, Margaret Thatcher built huge power-station coal stocks after 1979 so Arthur Scargill’s 1984 strike could not trigger blackouts.</p><p>Secondly, both defeats resulted in strict trade union laws reducing workers’ bargaining tools. Following 1926, the 1927 Trade Disputes Act outlawed sympathy strikes and Labour \"opt-outs\", just as Thatcher’s 1980–84 Employment Acts outlawed flying pickets and required secret ballots, shrinking union membership almost in half by 2000.</p>",
-              "verdict": "Level 3 (5/8) — Compares advance state planning and legal curbs cleanly across both periods."
-            },
-            "tier_8m": {
-              "title": "8/8 Sustained Analytical Comparison",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (Complex Comparative Analysis)",
-              "text": "<p>Firstly, both the 1926 General Strike and the 1984–85 Miners’ Strike were largely decided before picket lines formed because well-prepared Conservative cabinets neutralised union leverage well in advance. After 1925’s \"Red Friday\", Stanley Baldwin assembled the Organisation for the Maintenance of Supplies and recruited middle-class volunteers to keep docks, power, and railways moving, breaking the TUC inside nine days. Identically, Margaret Thatcher learned from Ted Heath’s 1974 defeat, stockpiling coal reserves so Arthur Scargill’s twelve-month stoppage never triggered blackouts.</p><p>Secondly, internal union division and harsh trade union reform sealed lasting industrial defeat. Just as TUC chiefs abandoned miners on 12 May 1926, Scargill’s refusal to hold a national secret ballot split Nottinghamshire miners from Yorkshire in 1984. Both strikes ended with strict laws: Baldwin’s 1927 Act held until 1946, while Thatcher’s 1980–84 Employment Acts permanently curbed picketing and secondary strikes.</p>",
-              "verdict": "Level 4 (8/8) — Integrated point-by-point synthesis linking state preparation, internal divisions, and lasting statutory restrictions."
-            }
-          },
-          "model": "<p>Firstly, both the 1926 General Strike and the 1984–85 Miners’ Strike were largely decided before picket lines formed because well-prepared Conservative cabinets neutralised union leverage well in advance. After 1925’s \"Red Friday\", Stanley Baldwin assembled the Organisation for the Maintenance of Supplies and recruited middle-class volunteers to keep docks, power, and railways moving, breaking the TUC inside nine days. Identically, Margaret Thatcher learned from Ted Heath’s 1974 defeat, stockpiling coal reserves so Arthur Scargill’s twelve-month stoppage never triggered blackouts.</p><p>Secondly, internal union division and harsh trade union reform sealed lasting industrial defeat. Just as TUC chiefs abandoned miners on 12 May 1926, Scargill’s refusal to hold a national secret ballot split Nottinghamshire miners from Yorkshire in 1984. Both strikes ended with strict laws: Baldwin’s 1927 Act held until 1946, while Thatcher’s 1980–84 Employment Acts permanently curbed picketing and secondary strikes.</p>"
-        }
-      ],
+            "model": "<p>Firstly, both the 1926 General Strike and the 1984–85 Miners’ Strike were largely decided before picket lines formed because well-prepared Conservative cabinets neutralised union leverage well in advance. After 1925’s \"Red Friday\", Stanley Baldwin assembled the Organisation for the Maintenance of Supplies and recruited middle-class volunteers to keep docks, power, and railways moving, breaking the TUC inside nine days. Identically, Margaret Thatcher learned from Ted Heath’s 1974 defeat, stockpiling coal reserves so Arthur Scargill’s twelve-month stoppage never triggered blackouts.</p><p>Secondly, internal union division and harsh trade union reform sealed lasting industrial defeat. Just as TUC chiefs abandoned miners on 12 May 1926, Scargill’s refusal to hold a national secret ballot split Nottinghamshire miners from Yorkshire in 1984. Both strikes ended with strict laws: Baldwin’s 1927 Act held until 1946, while Thatcher’s 1980–84 Employment Acts permanently curbed picketing and secondary strikes.</p>"
+          }
+        ]
+      },
       "teacher_notes": {
         "primer": "In KT 4.3, pupils compare two seismic 20th-century industrial confrontations: the May 1926 General Strike (causes, 9 days, OMS, British Gazette, 1927 Act) and late 20th-century trade union reform (1970s surge, Jayaben Desai’s Grunwick fight, Winter of Discontent, Thatcher’s Employment Acts & 1984–85 Miners’ Strike).",
         "curriculum_link": "Part 4: Equality and rights — Workers’ rights: the General Strike (1926), actions, reactions and impact; trade union reform in the late 20th century.",
@@ -18075,22 +18150,22 @@ const UNIT_DATA = {
             "caption": "TUC veteran leadership faced Baldwin",
             "svgConfig": {
               "type": "flow",
-              "kicker": "KT 4.3 • NINE DAYS OF GENERAL STRIK",
+              "kicker": "KT 4.3 • NINE DAYS OF GENERAL STRIKE",
               "steps": [
                 {
-                  "label": "Nine Days of…",
+                  "label": "1926 Strike",
                   "sub1": "4–12 May 1926",
-                  "sub2": "Trains, ports & p…"
+                  "sub2": "Trains & press halt"
                 },
                 {
                   "label": "Key Trigger",
-                  "sub1": "1.7m TUC Strikers…",
-                  "sub2": "1.7m Strikers · 9…"
+                  "sub1": "1.7m TUC vs OMS",
+                  "sub2": "1.7m Strikers · 9d"
                 },
                 {
                   "label": "Shift / Impact",
-                  "sub1": "Even worse for th…",
-                  "sub2": "Actions of strike…"
+                  "sub1": "Worse for miners",
+                  "sub2": "1926 Strike actions"
                 }
               ]
             }
@@ -18134,12 +18209,12 @@ const UNIT_DATA = {
               "rightHeader": "✗ CROWN / STATE RESPONSE",
               "leftItems": [
                 {
-                  "title": "13m Unionists, Edwa…",
+                  "title": "13m Unions vs Heath",
                   "sub": "13m Unionists · Grunwick"
                 },
                 {
                   "title": "Core Demand",
-                  "sub": "1974 miners topple Heat…"
+                  "sub": "1974 miners topple Heath"
                 }
               ],
               "rightItems": [
@@ -19056,97 +19131,102 @@ const UNIT_DATA = {
           }
         ]
       },
-      "exam_practice": [
-        {
-          "id": "aqa_pp_l16_exam_q1",
-          "tariff": "8 marks · 10 mins (AQA Paper 2A Q2)",
-          "type": "aqa_significance_8",
-          "question_type": "AQA Paper 2A Q2 Significance (8m)",
-          "marks": 8,
-          "spag_marks": 0,
-          "time_minutes": 10,
-          "paperCode": "AQA Paper 2A (8145/2A/B)",
-          "inWorkbook": true,
-          "workbook_badge": "Workbook Task C · Q2 Significance (8m)",
-          "provenance_pill": "Focus · 1981 Brixton Riots & Scarman Report",
-          "question": "Explain the significance of the 1981 Brixton Riots and Scarman Report in the development of minority rights in Britain.",
-          "prompt": "Explain BOTH immediate impact (Operation Swamp ’81 backlash, November 1981 Scarman inquiry & 1984 PACE) AND long-term limits up to the 1999 Macpherson Report.",
-          "examiner_tip": "Do NOT narrate three days of burning Railton Road—judge WHY Scarman reshaped policing rules immediately yet fell short of tackling institutional racism until 1999!",
-          "scaffolding": [
-            "Short-Term Turning Point (1981–84): Forced Thatcher’s government to acknowledge deprivation and Swamp ’81 bias, ending the Sus Law and passing PACE 1984 search safeguards.",
-            "Long-Term Limits (1981–2000s): Scarman rejected \"institutional racism\", leaving community policing struggles unfinished until the 1999 Macpherson Report and 2000 Race Relations Amendment Act."
-          ],
-          "model_tiers": {
-            "tier_2m": {
-              "title": "2/8 Narrative Summary",
-              "score": "2 / 8 Marks",
-              "level": "Level 1 (Basic Facts)",
-              "text": "<p>In April 1981 fierce riots erupted in Brixton after police used heavy stop-and-search sweeps on young Black people during high unemployment. Then Judge Lord Scarman wrote an official November 1981 report blaming poverty and insensitive policing, which led to new stop-and-search rules.</p>",
-              "verdict": "Level 1 (2/8) — Simple chronological summary without evaluating short- or long-term significance."
+      "exam_practice": {
+        "title": "AQA GCSE (9–1) Paper 2A (8145/2A/B) Exam Practice",
+        "tariff": "8 marks · 10 mins (AQA Paper 2A Q2) + 16 marks + 4 SPaG · 20 mins (AQA Paper 2A Q4)",
+        "paper_code": "8145/2A/B",
+        "questions": [
+          {
+            "id": "aqa_pp_l16_exam_q1",
+            "tariff": "8 marks · 10 mins (AQA Paper 2A Q2)",
+            "type": "aqa_significance_8",
+            "question_type": "AQA Paper 2A Q2 Significance (8m)",
+            "marks": 8,
+            "spag_marks": 0,
+            "time_minutes": 10,
+            "paperCode": "AQA Paper 2A (8145/2A/B)",
+            "inWorkbook": true,
+            "workbook_badge": "Workbook Task C · Q2 Significance (8m)",
+            "provenance_pill": "Focus · 1981 Brixton Riots & Scarman Report",
+            "question": "Explain the significance of the 1981 Brixton Riots and Scarman Report in the development of minority rights in Britain.",
+            "prompt": "Explain BOTH immediate impact (Operation Swamp ’81 backlash, November 1981 Scarman inquiry & 1984 PACE) AND long-term limits up to the 1999 Macpherson Report.",
+            "examiner_tip": "Do NOT narrate three days of burning Railton Road—judge WHY Scarman reshaped policing rules immediately yet fell short of tackling institutional racism until 1999!",
+            "scaffolding": [
+              "Short-Term Turning Point (1981–84): Forced Thatcher’s government to acknowledge deprivation and Swamp ’81 bias, ending the Sus Law and passing PACE 1984 search safeguards.",
+              "Long-Term Limits (1981–2000s): Scarman rejected \"institutional racism\", leaving community policing struggles unfinished until the 1999 Macpherson Report and 2000 Race Relations Amendment Act."
+            ],
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Narrative Summary",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Basic Facts)",
+                "text": "<p>In April 1981 fierce riots erupted in Brixton after police used heavy stop-and-search sweeps on young Black people during high unemployment. Then Judge Lord Scarman wrote an official November 1981 report blaming poverty and insensitive policing, which led to new stop-and-search rules.</p>",
+                "verdict": "Level 1 (2/8) — Simple chronological summary without evaluating short- or long-term significance."
+              },
+              "tier_5m": {
+                "title": "5/8 Clear Dual-Period Impact",
+                "score": "5 / 8 Marks",
+                "level": "Level 3 (Short & Long-Term Impact)",
+                "text": "<p>In the short term, the 1981 Brixton Riots were significant because they forced Westminster to listen directly to Black communities’ anger over 50% youth unemployment and Operation Swamp ’81 sweeps. Lord Scarman’s November 1981 Report condemned insensitive street stops, prompting the 1984 Police and Criminal Evidence Act (PACE) to regulate police searches and build community consultation.</p><p>However, in the long term Scarman’s significance was limited because he denied the Metropolitan Police were \"institutionally racist\". Genuine systemic police reform waited until teenager Stephen Lawrence’s murder and the 1999 Macpherson Report finally prompted the 2000 Race Relations Amendment Act.</p>",
+                "verdict": "Level 3 (5/8) — Connects 1981–84 policing reforms directly to post-1981 institutional limits."
+              },
+              "tier_8m": {
+                "title": "8/8 Sustained Analytical Significance",
+                "score": "8 / 8 Marks",
+                "level": "Level 4 (Complex Evaluation)",
+                "text": "<p>In the short term, the April 1981 Brixton Riots shattered comfortable official claims that the 1965–76 Race Relations Acts had resolved racial bias in Britain. Following heavy Metropolitan Police stop-and-search sweeps under Operation Swamp ’81 across over nine hundred youths amid fifty percent local Black youth unemployment, Lord Scarman’s November 1981 Report marked a major policy shift: acknowledging urban deprivation and insensitive policing, inspiring the 1984 Police and Criminal Evidence Act (PACE) safeguards, and establishing statutory community consultation panels.</p><p>Longer term, however, historians judge 1981 deeply incomplete as a turning point. Lord Scarman famously denied Britain’s police suffered from \"institutional racism\", blaming isolated bad officers instead. Deep mistrust persisted across British cities until teenager Stephen Lawrence’s racist murder led to the 1999 Macpherson Report and the 2000 Race Relations Amendment Act.</p>",
+                "verdict": "Level 4 (8/8) — Integrates pre-1981 Race Relations backdrop, 1984 PACE impact, and Scarman-to-Macpherson continuity."
+              }
             },
-            "tier_5m": {
-              "title": "5/8 Clear Dual-Period Impact",
-              "score": "5 / 8 Marks",
-              "level": "Level 3 (Short & Long-Term Impact)",
-              "text": "<p>In the short term, the 1981 Brixton Riots were significant because they forced Westminster to listen directly to Black communities’ anger over 50% youth unemployment and Operation Swamp ’81 sweeps. Lord Scarman’s November 1981 Report condemned insensitive street stops, prompting the 1984 Police and Criminal Evidence Act (PACE) to regulate police searches and build community consultation.</p><p>However, in the long term Scarman’s significance was limited because he denied the Metropolitan Police were \"institutionally racist\". Genuine systemic police reform waited until teenager Stephen Lawrence’s murder and the 1999 Macpherson Report finally prompted the 2000 Race Relations Amendment Act.</p>",
-              "verdict": "Level 3 (5/8) — Connects 1981–84 policing reforms directly to post-1981 institutional limits."
-            },
-            "tier_8m": {
-              "title": "8/8 Sustained Analytical Significance",
-              "score": "8 / 8 Marks",
-              "level": "Level 4 (Complex Evaluation)",
-              "text": "<p>In the short term, the April 1981 Brixton Riots shattered comfortable official claims that the 1965–76 Race Relations Acts had resolved racial bias in Britain. Following heavy Metropolitan Police stop-and-search sweeps under Operation Swamp ’81 across over nine hundred youths amid fifty percent local Black youth unemployment, Lord Scarman’s November 1981 Report marked a major policy shift: acknowledging urban deprivation and insensitive policing, inspiring the 1984 Police and Criminal Evidence Act (PACE) safeguards, and establishing statutory community consultation panels.</p><p>Longer term, however, historians judge 1981 deeply incomplete as a turning point. Lord Scarman famously denied Britain’s police suffered from \"institutional racism\", blaming isolated bad officers instead. Deep mistrust persisted across British cities until teenager Stephen Lawrence’s racist murder led to the 1999 Macpherson Report and the 2000 Race Relations Amendment Act.</p>",
-              "verdict": "Level 4 (8/8) — Integrates pre-1981 Race Relations backdrop, 1984 PACE impact, and Scarman-to-Macpherson continuity."
-            }
+            "model": "<p>In the short term, the April 1981 Brixton Riots shattered comfortable official claims that the 1965–76 Race Relations Acts had resolved racial bias in Britain. Following heavy Metropolitan Police stop-and-search sweeps under Operation Swamp ’81 across over nine hundred youths amid fifty percent local Black youth unemployment, Lord Scarman’s November 1981 Report marked a major policy shift: acknowledging urban deprivation and insensitive policing, inspiring the 1984 Police and Criminal Evidence Act (PACE) safeguards, and establishing statutory community consultation panels.</p><p>Longer term, however, historians judge 1981 deeply incomplete as a turning point. Lord Scarman famously denied Britain’s police suffered from \"institutional racism\", blaming isolated bad officers instead. Deep mistrust persisted across British cities until teenager Stephen Lawrence’s racist murder led to the 1999 Macpherson Report and the 2000 Race Relations Amendment Act.</p>"
           },
-          "model": "<p>In the short term, the April 1981 Brixton Riots shattered comfortable official claims that the 1965–76 Race Relations Acts had resolved racial bias in Britain. Following heavy Metropolitan Police stop-and-search sweeps under Operation Swamp ’81 across over nine hundred youths amid fifty percent local Black youth unemployment, Lord Scarman’s November 1981 Report marked a major policy shift: acknowledging urban deprivation and insensitive policing, inspiring the 1984 Police and Criminal Evidence Act (PACE) safeguards, and establishing statutory community consultation panels.</p><p>Longer term, however, historians judge 1981 deeply incomplete as a turning point. Lord Scarman famously denied Britain’s police suffered from \"institutional racism\", blaming isolated bad officers instead. Deep mistrust persisted across British cities until teenager Stephen Lawrence’s racist murder led to the 1999 Macpherson Report and the 2000 Race Relations Amendment Act.</p>"
-        },
-        {
-          "id": "aqa_pp_l16_exam_q2",
-          "tariff": "16 marks + 4 SPaG · 20 mins (AQA Paper 2A Q4)",
-          "type": "aqa_factor_essay_16",
-          "question_type": "AQA Paper 2A Q4 Factor Essay (16m + 4 SPaG)",
-          "marks": 16,
-          "spag_marks": 4,
-          "time_minutes": 20,
-          "paperCode": "AQA Paper 2A (8145/2A/B)",
-          "inWorkbook": true,
-          "workbook_badge": "Part 4 Synthesis Essay · Q4 Factors (16+4m)",
-          "provenance_pill": "Thematic Synthesis · Parts 1–4 (c1170 to Present)",
-          "question": "Has the role of the individual been the main factor in the development of democracy and rights in Britain since c1170? Explain your answer with reference to individuals and other factors.",
-          "prompt": "Analyse BOTH the named factor (role of individuals) AND at least two other thematic factors (e.g. ideas/equality, communication, protest/economy/government) across AT LEAST TWO historical parts (e.g. Parts 1, 2, 3, and 4).",
-          "examiner_tip": "This is the crowning 20-mark Paper 2A question! Weigh courageous individuals (Simon de Montfort, John Lilburne, Pankhursts, Jayaben Desai, Paul Stephenson) against Ideas, Communication, Economy, and Government across Medieval, Early Modern, Reform, and Equality eras!",
-          "scaffolding": [
-            "Paragraph 1 — Role of the Individual: Weigh Simon de Montfort (1265), Emmeline & Sylvia Pankhurst (1903–14), Barbara Castle (1970), and Dr Paul Stephenson (1963)—noting individuals sparked or steered movements.",
-            "Paragraph 2 — Communication & Ideas (Equality/Representation): Paine’s Common Sense (1776), Equiano & Cobbett’s print press, Northern Star (Chartists), Claudia Jones (1958), and Besant’s 1888 matchgirls’ expose scaled local grievances nationwide.",
-            "Paragraph 3 — Economic Grievances & Government/War Response + Verdict: 1381 Poll Tax, 1765 Stamp Act, 1845 Irish Famine (Corn Laws), WWI \"Canary Girls\", and Thatcher vs Baldwin—verdict on how individual agency needed structural catalysts."
-          ],
-          "model_tiers": {
-            "tier_4m": {
-              "title": "4/16 (+1 SPaG) Simple Individual List",
-              "score": "4 / 16 + 1 SPaG",
-              "level": "Level 1 (Basic Factor Recall)",
-              "text": "<p>Important individual campaigners repeatedly helped win democratic rights across Britain since c1170. In the Middle Ages Simon de Montfort summoned knights and burgesses in 1265, and centuries later Emmeline Pankhurst led the militant Suffragettes so women finally won parliamentary votes. Similarly in 1963, Dr Paul Stephenson organised the sixty-day Bristol Bus Boycott to end colour bars and advance minority civil rights.</p><p>However, many other historical factors mattered alongside individual courage. Harsh economic anger over taxes like the 1381 Poll Tax, devastating wars such as the First World War, and determined laws passed by governments—including the 1832 Great Reform Act and the 1970 Equal Pay Act—also pushed British rights forward.</p>",
-              "verdict": "Level 1 (4/16 + 1 SPaG) — Lists individuals and factors across eras without comparative analysis or balanced judgement."
+          {
+            "id": "aqa_pp_l16_exam_q2",
+            "tariff": "16 marks + 4 SPaG · 20 mins (AQA Paper 2A Q4)",
+            "type": "aqa_factor_essay_16",
+            "question_type": "AQA Paper 2A Q4 Factor Essay (16m + 4 SPaG)",
+            "marks": 16,
+            "spag_marks": 4,
+            "time_minutes": 20,
+            "paperCode": "AQA Paper 2A (8145/2A/B)",
+            "inWorkbook": true,
+            "workbook_badge": "Part 4 Synthesis Essay · Q4 Factors (16+4m)",
+            "provenance_pill": "Thematic Synthesis · Parts 1–4 (c1170 to Present)",
+            "question": "Has the role of the individual been the main factor in the development of democracy and rights in Britain since c1170? Explain your answer with reference to individuals and other factors.",
+            "prompt": "Analyse BOTH the named factor (role of individuals) AND at least two other thematic factors (e.g. ideas/equality, communication, protest/economy/government) across AT LEAST TWO historical parts (e.g. Parts 1, 2, 3, and 4).",
+            "examiner_tip": "This is the crowning 20-mark Paper 2A question! Weigh courageous individuals (Simon de Montfort, John Lilburne, Pankhursts, Jayaben Desai, Paul Stephenson) against Ideas, Communication, Economy, and Government across Medieval, Early Modern, Reform, and Equality eras!",
+            "scaffolding": [
+              "Paragraph 1 — Role of the Individual: Weigh Simon de Montfort (1265), Emmeline & Sylvia Pankhurst (1903–14), Barbara Castle (1970), and Dr Paul Stephenson (1963)—noting individuals sparked or steered movements.",
+              "Paragraph 2 — Communication & Ideas (Equality/Representation): Paine’s Common Sense (1776), Equiano & Cobbett’s print press, Northern Star (Chartists), Claudia Jones (1958), and Besant’s 1888 matchgirls’ expose scaled local grievances nationwide.",
+              "Paragraph 3 — Economic Grievances & Government/War Response + Verdict: 1381 Poll Tax, 1765 Stamp Act, 1845 Irish Famine (Corn Laws), WWI \"Canary Girls\", and Thatcher vs Baldwin—verdict on how individual agency needed structural catalysts."
+            ],
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4/16 (+1 SPaG) Simple Individual List",
+                "score": "4 / 16 + 1 SPaG",
+                "level": "Level 1 (Basic Factor Recall)",
+                "text": "<p>Important individual campaigners repeatedly helped win democratic rights across Britain since c1170. In the Middle Ages Simon de Montfort summoned knights and burgesses in 1265, and centuries later Emmeline Pankhurst led the militant Suffragettes so women finally won parliamentary votes. Similarly in 1963, Dr Paul Stephenson organised the sixty-day Bristol Bus Boycott to end colour bars and advance minority civil rights.</p><p>However, many other historical factors mattered alongside individual courage. Harsh economic anger over taxes like the 1381 Poll Tax, devastating wars such as the First World War, and determined laws passed by governments—including the 1832 Great Reform Act and the 1970 Equal Pay Act—also pushed British rights forward.</p>",
+                "verdict": "Level 1 (4/16 + 1 SPaG) — Lists individuals and factors across eras without comparative analysis or balanced judgement."
+              },
+              "tier_10m": {
+                "title": "10/16 (+3 SPaG) Developed Multi-Factor & Multi-Part Essay",
+                "score": "10 / 16 + 3 SPaG",
+                "level": "Level 3 (Developed Multi-Factor Essay)",
+                "text": "<p>The role of the individual was vital in driving British democracy and rights since c1170. In Part 1, Simon de Montfort summoned knights and burgesses in 1265, creating a Commons precedent. In Part 3, William Lovett drafted the 1838 People’s Charter while Sarah Chapman led 1,400 Matchgirls to victory in 1888. In Part 4, Emmeline Pankhurst’s WSPU kept suffrage on front pages, Barbara Castle steered the 1970 Equal Pay Act, and Dr Paul Stephenson broke Bristol’s colour bar in 1963.</p><p>However, individuals relied heavily on communication and economic triggers to win mass support. Without cheap radical newspapers like William Cobbett’s Political Register, Feargus O’Connor’s Northern Star, Thomas Paine’s 1776 Common Sense, and Claudia Jones’s West Indian Gazette, scattered protesters could never have united nationally. Equally, harsh economic crises—such as the 1381 Poll Tax, 1815 Corn Laws, 1968 Ford Dagenham pay gap, and 50% unemployment in 1981 Brixton—pushed ordinary communities onto streets before leaders spoke.</p><p>Finally, war and government decisions determined when pressure became statute. The First World War shattered excuses against women voting in 1918, while 1927 and 1980–84 union laws reversed union power whenever cabinets were ready. Overall, individuals lit sparks, yet economic crises, communication, and government willingness decided the outcome.</p>",
+                "verdict": "Level 3 (10/16 + 3 SPaG) — Strong cross-part breadth covering Parts 1–4 across Individuals, Communication, Economy, War, and Government."
+              },
+              "tier_16m": {
+                "title": "16/16 (+4 SPaG) Sustained Comparative Synthesis Across 800 Years",
+                "score": "16 / 16 + 4 SPaG",
+                "level": "Level 4 (Complex Multi-Part Evaluation)",
+                "text": "<p>Courageous individuals repeatedly acted as indispensable sparks accelerating democracy and rights between c1170 and the present, yet they rarely succeeded through solo heroism alone. In Part 1, Simon de Montfort’s defiance against Henry III in 1265 summoned shire knights and town burgesses into Westminster for the first time, setting an enduring representation benchmark. In Part 3, William Wilberforce inside Parliament and Sarah Chapman leading Bow’s 1888 Matchgirls’ committee proved leaders could bridge protest and law. Likewise in Part 4, Emmeline and Sylvia Pankhurst forced women’s suffrage onto every front page, Barbara Castle steered the 1970 Equal Pay Act after meeting Dagenham machinists, and Dr Paul Stephenson’s 1963 Bristol Bus Boycott paved the way for the 1965 Race Relations Act.</p><p>Even so, individual action remained powerless unless sustained by compelling ideas, modern communication, and collective movements. John Ball’s egalitarian radicalism in 1381 and John Lilburne’s Leveller \"Agreement of the People\" in 1647 failed instantly against swords, surviving only as printed ideas revived centuries later. Once printing presses and railways expanded in Parts 3 and 4, communication multiplied individual reach: Olaudah Equiano’s 1789 autobiography and Mary Prince’s 1831 narrative transformed abolitionism; Feargus O’Connor’s Northern Star united half a million Chartists; and Claudia Jones’s 1958 West Indian Gazette organised Black Britons amidst Notting Hill attacks.</p><p>Crucially, economic hardship, warfare, and government calculation decided when individual and collective pressure actually produced lasting law. Economic anger—whether Richard II’s 1381 Poll Tax, George III’s 1765 Stamp Act, the 1845 Irish Famine forcing Corn Law repeal, or 1981 Brixton unemployment—mobilised ordinary crowds far faster than pamphlets alone. Above all, war and state authority served as the ultimate gatekeeper: English Civil War victories created Putney, 1914–18 munitions work by \"Canary Girls\" unlocked the 1918 Representation of the People Act, and prepared state stockpiles under Baldwin (1926) and Thatcher (1984–85) crushed union leaders despite massive followings. Therefore, individuals were vital catalysts who articulated grievances and forged campaigns—yet lasting reform since c1170 resulted from the interaction between individual courage, mass communication, economic crisis, and shifting government calculation.</p>",
+                "verdict": "Level 4 (16/16 + 4 SPaG) — Masterful sustained evaluation weighing Individuals against Ideas, Communication, Economy, War, and Government across all 4 Parts of 8145/2A/B."
+              }
             },
-            "tier_10m": {
-              "title": "10/16 (+3 SPaG) Developed Multi-Factor & Multi-Part Essay",
-              "score": "10 / 16 + 3 SPaG",
-              "level": "Level 3 (Developed Multi-Factor Essay)",
-              "text": "<p>The role of the individual was vital in driving British democracy and rights since c1170. In Part 1, Simon de Montfort summoned knights and burgesses in 1265, creating a Commons precedent. In Part 3, William Lovett drafted the 1838 People’s Charter while Sarah Chapman led 1,400 Matchgirls to victory in 1888. In Part 4, Emmeline Pankhurst’s WSPU kept suffrage on front pages, Barbara Castle steered the 1970 Equal Pay Act, and Dr Paul Stephenson broke Bristol’s colour bar in 1963.</p><p>However, individuals relied heavily on communication and economic triggers to win mass support. Without cheap radical newspapers like William Cobbett’s Political Register, Feargus O’Connor’s Northern Star, Thomas Paine’s 1776 Common Sense, and Claudia Jones’s West Indian Gazette, scattered protesters could never have united nationally. Equally, harsh economic crises—such as the 1381 Poll Tax, 1815 Corn Laws, 1968 Ford Dagenham pay gap, and 50% unemployment in 1981 Brixton—pushed ordinary communities onto streets before leaders spoke.</p><p>Finally, war and government decisions determined when pressure became statute. The First World War shattered excuses against women voting in 1918, while 1927 and 1980–84 union laws reversed union power whenever cabinets were ready. Overall, individuals lit sparks, yet economic crises, communication, and government willingness decided the outcome.</p>",
-              "verdict": "Level 3 (10/16 + 3 SPaG) — Strong cross-part breadth covering Parts 1–4 across Individuals, Communication, Economy, War, and Government."
-            },
-            "tier_16m": {
-              "title": "16/16 (+4 SPaG) Sustained Comparative Synthesis Across 800 Years",
-              "score": "16 / 16 + 4 SPaG",
-              "level": "Level 4 (Complex Multi-Part Evaluation)",
-              "text": "<p>Courageous individuals repeatedly acted as indispensable sparks accelerating democracy and rights between c1170 and the present, yet they rarely succeeded through solo heroism alone. In Part 1, Simon de Montfort’s defiance against Henry III in 1265 summoned shire knights and town burgesses into Westminster for the first time, setting an enduring representation benchmark. In Part 3, William Wilberforce inside Parliament and Sarah Chapman leading Bow’s 1888 Matchgirls’ committee proved leaders could bridge protest and law. Likewise in Part 4, Emmeline and Sylvia Pankhurst forced women’s suffrage onto every front page, Barbara Castle steered the 1970 Equal Pay Act after meeting Dagenham machinists, and Dr Paul Stephenson’s 1963 Bristol Bus Boycott paved the way for the 1965 Race Relations Act.</p><p>Even so, individual action remained powerless unless sustained by compelling ideas, modern communication, and collective movements. John Ball’s egalitarian radicalism in 1381 and John Lilburne’s Leveller \"Agreement of the People\" in 1647 failed instantly against swords, surviving only as printed ideas revived centuries later. Once printing presses and railways expanded in Parts 3 and 4, communication multiplied individual reach: Olaudah Equiano’s 1789 autobiography and Mary Prince’s 1831 narrative transformed abolitionism; Feargus O’Connor’s Northern Star united half a million Chartists; and Claudia Jones’s 1958 West Indian Gazette organised Black Britons amidst Notting Hill attacks.</p><p>Crucially, economic hardship, warfare, and government calculation decided when individual and collective pressure actually produced lasting law. Economic anger—whether Richard II’s 1381 Poll Tax, George III’s 1765 Stamp Act, the 1845 Irish Famine forcing Corn Law repeal, or 1981 Brixton unemployment—mobilised ordinary crowds far faster than pamphlets alone. Above all, war and state authority served as the ultimate gatekeeper: English Civil War victories created Putney, 1914–18 munitions work by \"Canary Girls\" unlocked the 1918 Representation of the People Act, and prepared state stockpiles under Baldwin (1926) and Thatcher (1984–85) crushed union leaders despite massive followings. Therefore, individuals were vital catalysts who articulated grievances and forged campaigns—yet lasting reform since c1170 resulted from the interaction between individual courage, mass communication, economic crisis, and shifting government calculation.</p>",
-              "verdict": "Level 4 (16/16 + 4 SPaG) — Masterful sustained evaluation weighing Individuals against Ideas, Communication, Economy, War, and Government across all 4 Parts of 8145/2A/B."
-            }
-          },
-          "model": "<p>Courageous individuals repeatedly acted as indispensable sparks accelerating democracy and rights between c1170 and the present, yet they rarely succeeded through solo heroism alone. In Part 1, Simon de Montfort’s defiance against Henry III in 1265 summoned shire knights and town burgesses into Westminster for the first time, setting an enduring representation benchmark. In Part 3, William Wilberforce inside Parliament and Sarah Chapman leading Bow’s 1888 Matchgirls’ committee proved leaders could bridge protest and law. Likewise in Part 4, Emmeline and Sylvia Pankhurst forced women’s suffrage onto every front page, Barbara Castle steered the 1970 Equal Pay Act after meeting Dagenham machinists, and Dr Paul Stephenson’s 1963 Bristol Bus Boycott paved the way for the 1965 Race Relations Act.</p><p>Even so, individual action remained powerless unless sustained by compelling ideas, modern communication, and collective movements. John Ball’s egalitarian radicalism in 1381 and John Lilburne’s Leveller \"Agreement of the People\" in 1647 failed instantly against swords, surviving only as printed ideas revived centuries later. Once printing presses and railways expanded in Parts 3 and 4, communication multiplied individual reach: Olaudah Equiano’s 1789 autobiography and Mary Prince’s 1831 narrative transformed abolitionism; Feargus O’Connor’s Northern Star united half a million Chartists; and Claudia Jones’s 1958 West Indian Gazette organised Black Britons amidst Notting Hill attacks.</p><p>Crucially, economic hardship, warfare, and government calculation decided when individual and collective pressure actually produced lasting law. Economic anger—whether Richard II’s 1381 Poll Tax, George III’s 1765 Stamp Act, the 1845 Irish Famine forcing Corn Law repeal, or 1981 Brixton unemployment—mobilised ordinary crowds far faster than pamphlets alone. Above all, war and state authority served as the ultimate gatekeeper: English Civil War victories created Putney, 1914–18 munitions work by \"Canary Girls\" unlocked the 1918 Representation of the People Act, and prepared state stockpiles under Baldwin (1926) and Thatcher (1984–85) crushed union leaders despite massive followings. Therefore, individuals were vital catalysts who articulated grievances and forged campaigns—yet lasting reform since c1170 resulted from the interaction between individual courage, mass communication, economic crisis, and shifting government calculation.</p>"
-        }
-      ],
+            "model": "<p>Courageous individuals repeatedly acted as indispensable sparks accelerating democracy and rights between c1170 and the present, yet they rarely succeeded through solo heroism alone. In Part 1, Simon de Montfort’s defiance against Henry III in 1265 summoned shire knights and town burgesses into Westminster for the first time, setting an enduring representation benchmark. In Part 3, William Wilberforce inside Parliament and Sarah Chapman leading Bow’s 1888 Matchgirls’ committee proved leaders could bridge protest and law. Likewise in Part 4, Emmeline and Sylvia Pankhurst forced women’s suffrage onto every front page, Barbara Castle steered the 1970 Equal Pay Act after meeting Dagenham machinists, and Dr Paul Stephenson’s 1963 Bristol Bus Boycott paved the way for the 1965 Race Relations Act.</p><p>Even so, individual action remained powerless unless sustained by compelling ideas, modern communication, and collective movements. John Ball’s egalitarian radicalism in 1381 and John Lilburne’s Leveller \"Agreement of the People\" in 1647 failed instantly against swords, surviving only as printed ideas revived centuries later. Once printing presses and railways expanded in Parts 3 and 4, communication multiplied individual reach: Olaudah Equiano’s 1789 autobiography and Mary Prince’s 1831 narrative transformed abolitionism; Feargus O’Connor’s Northern Star united half a million Chartists; and Claudia Jones’s 1958 West Indian Gazette organised Black Britons amidst Notting Hill attacks.</p><p>Crucially, economic hardship, warfare, and government calculation decided when individual and collective pressure actually produced lasting law. Economic anger—whether Richard II’s 1381 Poll Tax, George III’s 1765 Stamp Act, the 1845 Irish Famine forcing Corn Law repeal, or 1981 Brixton unemployment—mobilised ordinary crowds far faster than pamphlets alone. Above all, war and state authority served as the ultimate gatekeeper: English Civil War victories created Putney, 1914–18 munitions work by \"Canary Girls\" unlocked the 1918 Representation of the People Act, and prepared state stockpiles under Baldwin (1926) and Thatcher (1984–85) crushed union leaders despite massive followings. Therefore, individuals were vital catalysts who articulated grievances and forged campaigns—yet lasting reform since c1170 resulted from the interaction between individual courage, mass communication, economic crisis, and shifting government calculation.</p>"
+          }
+        ]
+      },
       "teacher_notes": {
         "primer": "In KT 4.4, pupils bring the entire 800-year Power and the People story to the modern day: postwar Commonwealth Windrush arrivals, Claudia Jones, Dr Paul Stephenson’s 1963 Bristol Bus Boycott, 1965–76 Race Relations Acts, Olive Morris & 1971 Mangrove Nine, April 1981 Brixton Riots, and November 1981 Scarman Report—plus a crowning Q4 8-factor thematic essay.",
         "curriculum_link": "Part 4: Equality and rights — Minority rights: the development of multi-racial society since the Second World War; discrimination, protest and reform; the Brixton Riots, their impact, including the Scarman Report.",
@@ -19242,19 +19322,19 @@ const UNIT_DATA = {
               "kicker": "KT 4.4 • CLAUDIA JONES & PRIDE",
               "steps": [
                 {
-                  "label": "Claudia Jones…",
+                  "label": "Claudia Jones",
                   "sub1": "1963–1976",
-                  "sub2": "60-day Bristol bu…"
+                  "sub2": "Bristol bus boycott"
                 },
                 {
                   "label": "Key Trigger",
-                  "sub1": "Dr Paul Stephenso…",
-                  "sub2": "1958 Gazette · 19…"
+                  "sub1": "Stephenson & Hackett",
+                  "sub2": "1958 Gazette · 1959"
                 },
                 {
                   "label": "Shift / Impact",
-                  "sub1": "Yet despite writt…",
-                  "sub2": "Discrimination, p…"
+                  "sub1": "Despite new statutes",
+                  "sub2": "Reform Acts 1965–76"
                 }
               ]
             }
@@ -19298,12 +19378,12 @@ const UNIT_DATA = {
               "rightHeader": "✗ CROWN / STATE RESPONSE",
               "leftItems": [
                 {
-                  "title": "Brixton Black Youth…",
+                  "title": "Brixton Youth & Met",
                   "sub": "943 Stops · 10–12 Apr"
                 },
                 {
                   "title": "Core Demand",
-                  "sub": "50%+ youth unemployment…"
+                  "sub": "50%+ jobless · Swamp ’81"
                 }
               ],
               "rightItems": [
@@ -19313,7 +19393,7 @@ const UNIT_DATA = {
                 },
                 {
                   "title": "Wider Constraint",
-                  "sub": "Shocked by nationwide r…"
+                  "sub": "After nationwide riots"
                 }
               ]
             }
