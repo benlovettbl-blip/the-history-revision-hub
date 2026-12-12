@@ -7,7 +7,20 @@
 import { isKs2UnitId, extractKs2ShortHook } from './utils/ks2_mode.js';
 import { resolveAudioUrl } from './engine/assets.js';
 
-const HOME_HOOK_AUDIO_UNITS = new Set(['ks2_ww2']);
+const HOME_HOOK_AUDIO_UNITS = new Set([
+  'ks2_romans',
+  'ks2_ww2',
+  'ks2_stone_to_iron_age',
+  'ks2_anglo_saxons_vikings',
+  'ks2_ancient_egypt',
+  'ks2_ancient_greece',
+  'ks2_early_islamic_baghdad',
+  'ks2_maya_civilisation',
+  'ks2_crime_and_punishment',
+  'ks2_kingdom_of_benin',
+  'ks2_victorian_britain',
+  'ks2_local_history_detective',
+]);
 
 let activeHomeHookAudio = null;
 let activeHomeHookBtn = null;
