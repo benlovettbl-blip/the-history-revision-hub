@@ -22066,6 +22066,20 @@
         {
           "lesson_num": 0,
           "lesson_title": "Unit Cover: The Cold War & Global Flashpoints (1945–1991)",
+          "source_id": "Homepage Background",
+          "artifact_title": "The Berlin Wall at Bethaniendamm (Berlin-Kreuzberg), showing painted murals on the West Berlin face and East German border guards patrolling the death strip.",
+          "date": "1986",
+          "creator": "Thierry Noir (Wikimedia Commons: Noir)",
+          "repository": "Wikimedia Commons",
+          "accession_id": "Commons: File:Berlinermauer.jpg",
+          "rights_status": "Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Berlinermauer.jpg",
+          "asset_path": "/images/cold_war_cover.jpg"
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Unit Cover: The Cold War & Global Flashpoints (1945–1991)",
           "source_id": "Cover Plate (Left)",
           "artifact_title": "American M48 and Soviet T-54 tanks facing off across Friedrichstraße at Checkpoint Charlie in divided Berlin (October 1961).",
           "date": "October 1961",
@@ -23573,7 +23587,7 @@
           "asset_path": "/images/gcse_cold_war/kt2/cw_l6_b0_castro_havana_1959.jpg"
         }
       ],
-      "total_sources": 114
+      "total_sources": 118
     },
     "great_war": {
       "unit_id": "great_war",

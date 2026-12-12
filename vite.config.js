@@ -1473,6 +1473,7 @@ export default defineConfig({
       },
       output: {
         codeSplitting: {
+          includeDependenciesRecursively: false,
           groups: [
             {
               name: 'vendor',
@@ -1495,8 +1496,13 @@ export default defineConfig({
               priority: 97,
             },
             {
+              name: 'workbook-page-map',
+              test: /src[\\/]engine[\\/]workbook_page_map\.js/,
+              priority: 96,
+            },
+            {
               name: 'shared-runtime',
-              test: /(?:src[\\/]data[\\/](?:seo_routes|iconic_lesson_visuals|unit_titles)|src[\\/]engine[\\/](?:workbook_page_map|speech|video_utils|store|assets|share_utils|hero_launchpad|home_renderer)|src[\\/](?:data_parser|verified_pdf_manifest))\.js/,
+              test: /(?:src[\\/]data[\\/](?:seo_routes|iconic_lesson_visuals|unit_titles)|src[\\/]engine[\\/](?:speech|video_utils|store|assets|share_utils|hero_launchpad|home_renderer)|src[\\/](?:data_parser|verified_pdf_manifest))\.js/,
               priority: 95,
             },
             {
@@ -1630,8 +1636,13 @@ export default defineConfig({
               priority: 42,
             },
             {
+              name: 'lesson-glossary-figures',
+              test: /src[\\/](?:engine[\\/]disciplinary_glossary|key_individuals)\.js/,
+              priority: 41,
+            },
+            {
               name: 'lesson-helpers',
-              test: /src[\\/](engine[\\/](lesson_renderer_helpers|lesson_consolidate_station|disciplinary_glossary|narrative_annotator)|key_individuals)\.js/,
+              test: /src[\\/]engine[\\/](?:lesson_renderer_helpers|lesson_consolidate_station|narrative_annotator)\.js/,
               priority: 40,
             },
             {

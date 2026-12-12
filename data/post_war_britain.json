@@ -10927,7 +10927,8 @@
             "img": "/images/aqa_power_people/l14_b2_barbara_castle.jpg",
             "mode": "caviglioli_svg",
             "stat": "1968: 187 Women Machinists Halt Ford",
-            "html": "Dagenham women struck over 15% lower pay; <strong>Barbara Castle</strong> steered the <strong>Equal Pay Act 1970</strong>."
+            "html": "Dagenham women struck over 15% lower pay; <strong>Barbara Castle</strong> steered the <strong>Equal Pay Act 1970</strong>.",
+            "spoken": "How did grassroots protest reshape equal pay, LGBTQ plus rights, trade unions, and disability law between 1967 and 1995? <short pause> Dagenham women struck over 15 percent lower pay; Barbara Castle steered the Equal Pay Act 1970."
           },
           {
             "badge": "Stage 2",
@@ -10936,7 +10937,8 @@
             "img": "/images/aqa_power_people/l14_s1_ford_works_1973.jpg",
             "mode": "caviglioli_svg",
             "stat": "1 July 1972: 2,000 March at First UK Pride",
-            "html": "After partial 1967 reform, <strong>Pride 1972</strong> claimed open streets before protests against <strong>Section 28</strong> (1988)."
+            "html": "After partial 1967 reform, <strong>Pride 1972</strong> claimed open streets before protests against <strong>Section 28</strong> (1988).",
+            "spoken": "Equal pay campaigns ran alongside a struggle for LGBTQ plus visibility. <short pause> After partial 1967 reform, Pride 1972 claimed open streets before protests against Section 28 in 1988."
           },
           {
             "badge": "Stage 3",
@@ -10945,7 +10947,8 @@
             "img": "/images/aqa_power_people/l15_b3_jayaben_desai_grunwick.jpg",
             "mode": "caviglioli_svg",
             "stat": "1977: 20,000 Pickets Back “Strikers in Saris”",
-            "html": "<strong>Jayaben Desai</strong> rallied British unions behind low-paid Black and Asian women workers."
+            "html": "<strong>Jayaben Desai</strong> rallied British unions behind low-paid Black and Asian women workers.",
+            "spoken": "Street marches soon linked with migrant women workers demanding union recognition. <short pause> Jayaben Desai rallied British unions behind low-paid Black and Asian women workers."
           },
           {
             "badge": "Stage 4",
@@ -10954,7 +10957,8 @@
             "img": "/images/aqa_power_people/l15_b4_miners_strike_1984.jpg",
             "mode": "caviglioli_svg",
             "stat": "1984–85: 140,000 Strike; Orgreave Clashes",
-            "html": "Thatcher’s union laws crushed pit pickets, yet <strong>LGSM</strong> united LGBTQ+ Londoners with Welsh miners."
+            "html": "Thatcher’s union laws crushed pit pickets, yet <strong>LGSM</strong> united LGBTQ+ Londoners with Welsh miners.",
+            "spoken": "That spirit of solidarity was tested again in the 1984 to 85 Miners' Strike. <short pause> Thatcher's union laws crushed pit pickets, yet Lesbians and Gays Support the Miners united LGBTQ plus Londoners with Welsh miners."
           },
           {
             "badge": "Stage 5",
@@ -10963,7 +10967,8 @@
             "img": "/images/aqa_power_people/l15_s2_arthur_scargill.jpg",
             "mode": "caviglioli_svg",
             "stat": "1995: Disability Discrimination Act Passed",
-            "html": "<strong>DAN</strong> handcuffed wheelchairs to buses chanting <strong>“Rights not charity”</strong> until law changed in 1995."
+            "html": "<strong>DAN</strong> handcuffed wheelchairs to buses chanting <strong>“Rights not charity”</strong> until law changed in 1995.",
+            "spoken": "Soon after, disabled activists used direct action to demand legal equality. <short pause> The Direct Action Network handcuffed wheelchairs to buses chanting 'Rights not charity' until law changed in 1995."
           },
           {
             "badge": "⚡ Outcome",
@@ -10972,8 +10977,25 @@
             "img": "/images/aqa_power_people/l15_s3_miners_badge_1984.jpg",
             "mode": "caviglioli_svg",
             "stat": "Four Movements Reshape British Equality",
-            "html": "Ordinary protesters forced Westminster to write equal pay, solidarity, and disability access into law."
+            "html": "Ordinary protesters forced Westminster to write equal pay, solidarity, and disability access into law.",
+            "spoken": "Together, these campaigns turned street protest into statute. <short pause> Ordinary protesters forced Westminster to write equal pay, solidarity, and disability access into law."
           }
+        ],
+        "takeaway": "Between 1967 and 1995, grassroots strikers, LGBTQ+ marchers, union pickets, and disabled activists forced Westminster to turn protest into lasting equality law.",
+        "spokenTakeaway": "Here is the big story in one sentence. <short pause> Between 1967 and 1995, grassroots strikers, LGBTQ plus marchers, union pickets, and disabled activists forced Westminster to turn protest into lasting equality law.",
+        "vocab": [
+          [
+            "1. Equal Pay Act 1970",
+            "Law steered by Barbara Castle making unequal pay for the same work illegal."
+          ],
+          [
+            "2. Section 28",
+            "1988 clause banning councils from promoting homosexuality, sparking protest and Stonewall."
+          ],
+          [
+            "3. Social Model",
+            "View that physical barriers and unfair rules disable people, not their bodies."
+          ]
         ]
       },
       "teacher_notes": {
