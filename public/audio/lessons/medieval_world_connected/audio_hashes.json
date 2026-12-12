@@ -1,0 +1,258 @@
+{
+  "unitId": "medieval_world_connected",
+  "voiceKey": "edge_neural_mixed",
+  "blocks": {
+    "l1_baghdad_cairo_cordoba_b1": {
+      "hash": "0c2657bee53472b6",
+      "bytes": 200736,
+      "words": 69,
+      "voice": "en-GB-RyanNeural",
+      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
+    },
+    "l1_baghdad_cairo_cordoba_b2": {
+      "hash": "249a9b39a3b3df8a",
+      "bytes": 194544,
+      "words": 70,
+      "voice": "en-GB-RyanNeural",
+      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
+    },
+    "l1_baghdad_cairo_cordoba_prologue": {
+      "hash": "74f1f26b8fc35373",
+      "bytes": 111888,
+      "words": 36,
+      "voice": "en-GB-RyanNeural",
+      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
+    },
+    "l1_baghdad_cairo_cordoba_b4": {
+      "hash": "030c415c4bd815ef",
+      "bytes": 186624,
+      "words": 69,
+      "voice": "en-GB-RyanNeural",
+      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
+    },
+    "l1_baghdad_cairo_cordoba_b5": {
+      "hash": "cd850740f055818e",
+      "bytes": 185184,
+      "words": 66,
+      "voice": "en-GB-RyanNeural",
+      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
+    },
+    "l1_baghdad_cairo_cordoba_b3": {
+      "hash": "96915125283e3911",
+      "bytes": 191520,
+      "words": 73,
+      "voice": "en-GB-RyanNeural",
+      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
+    },
+    "l2_silk_roads_indian_ocean_b2": {
+      "hash": "e72bb86cd7a34676",
+      "bytes": 202032,
+      "words": 78,
+      "voice": "en-GB-SoniaNeural",
+      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
+    },
+    "l2_silk_roads_indian_ocean_prologue": {
+      "hash": "771c13316efed1ed",
+      "bytes": 103680,
+      "words": 41,
+      "voice": "en-GB-SoniaNeural",
+      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
+    },
+    "l3_first_crusade_1095_1099_prologue": {
+      "hash": "d26ab675a5085411",
+      "bytes": 106848,
+      "words": 38,
+      "voice": "en-GB-RyanNeural",
+      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
+    },
+    "l2_silk_roads_indian_ocean_b1": {
+      "hash": "cdf5bc549f2e9130",
+      "bytes": 192528,
+      "words": 71,
+      "voice": "en-GB-SoniaNeural",
+      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
+    },
+    "l3_first_crusade_1095_1099_b1": {
+      "hash": "992c47bf38b28eb2",
+      "bytes": 204048,
+      "words": 68,
+      "voice": "en-GB-RyanNeural",
+      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
+    },
+    "l2_silk_roads_indian_ocean_b3": {
+      "hash": "fa331b4fd0d1b2d8",
+      "bytes": 189360,
+      "words": 71,
+      "voice": "en-GB-SoniaNeural",
+      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
+    },
+    "l3_first_crusade_1095_1099_b2": {
+      "hash": "04007b881d3123c5",
+      "bytes": 183024,
+      "words": 70,
+      "voice": "en-GB-RyanNeural",
+      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
+    },
+    "l2_silk_roads_indian_ocean_b5": {
+      "hash": "c980964fbe921e31",
+      "bytes": 193104,
+      "words": 69,
+      "voice": "en-GB-SoniaNeural",
+      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
+    },
+    "l3_first_crusade_1095_1099_b3": {
+      "hash": "984286d119e6859b",
+      "bytes": 196272,
+      "words": 75,
+      "voice": "en-GB-RyanNeural",
+      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
+    },
+    "l3_first_crusade_1095_1099_b5": {
+      "hash": "6aaa49d4ee2481cf",
+      "bytes": 208656,
+      "words": 69,
+      "voice": "en-GB-RyanNeural",
+      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
+    },
+    "l3_first_crusade_1095_1099_b4": {
+      "hash": "b5570785bd324fb1",
+      "bytes": 187200,
+      "words": 65,
+      "voice": "en-GB-RyanNeural",
+      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
+    },
+    "l4_crusader_states_coexistence_prologue": {
+      "hash": "78cacca7837cfc7e",
+      "bytes": 118944,
+      "words": 39,
+      "voice": "en-GB-SoniaNeural",
+      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
+    },
+    "l2_silk_roads_indian_ocean_b4": {
+      "hash": "dad1573786bb19b1",
+      "bytes": 181296,
+      "words": 74,
+      "voice": "en-GB-SoniaNeural",
+      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
+    },
+    "l4_crusader_states_coexistence_b1": {
+      "hash": "2010a528c834914a",
+      "bytes": 212256,
+      "words": 69,
+      "voice": "en-GB-SoniaNeural",
+      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
+    },
+    "l4_crusader_states_coexistence_b2": {
+      "hash": "78a80e0cce6d622b",
+      "bytes": 195264,
+      "words": 71,
+      "voice": "en-GB-SoniaNeural",
+      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
+    },
+    "l4_crusader_states_coexistence_b5": {
+      "hash": "c4349ba734dfce8f",
+      "bytes": 179136,
+      "words": 70,
+      "voice": "en-GB-SoniaNeural",
+      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
+    },
+    "l5_mansa_musa_mali_timbuktu_prologue": {
+      "hash": "0baec2cea928624a",
+      "bytes": 112032,
+      "words": 36,
+      "voice": "en-GB-RyanNeural",
+      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
+    },
+    "l4_crusader_states_coexistence_b4": {
+      "hash": "47657bb013c779c9",
+      "bytes": 211968,
+      "words": 76,
+      "voice": "en-GB-SoniaNeural",
+      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
+    },
+    "l5_mansa_musa_mali_timbuktu_b1": {
+      "hash": "8fb9f9da84d1b9bc",
+      "bytes": 191232,
+      "words": 71,
+      "voice": "en-GB-RyanNeural",
+      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
+    },
+    "l5_mansa_musa_mali_timbuktu_b3": {
+      "hash": "c536fb00073f0941",
+      "bytes": 220464,
+      "words": 72,
+      "voice": "en-GB-RyanNeural",
+      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
+    },
+    "l5_mansa_musa_mali_timbuktu_b4": {
+      "hash": "2fd62ab46a978d7d",
+      "bytes": 219312,
+      "words": 76,
+      "voice": "en-GB-RyanNeural",
+      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
+    },
+    "l5_mansa_musa_mali_timbuktu_b2": {
+      "hash": "3f02caab6370c326",
+      "bytes": 175536,
+      "words": 64,
+      "voice": "en-GB-RyanNeural",
+      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
+    },
+    "l6_connected_worlds_before_1500_prologue": {
+      "hash": "f77a56134c62b58f",
+      "bytes": 102240,
+      "words": 40,
+      "voice": "en-GB-SoniaNeural",
+      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
+    },
+    "l5_mansa_musa_mali_timbuktu_b5": {
+      "hash": "f04319c93bbef895",
+      "bytes": 179424,
+      "words": 65,
+      "voice": "en-GB-RyanNeural",
+      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
+    },
+    "l4_crusader_states_coexistence_b3": {
+      "hash": "13f2b4e9115d83d0",
+      "bytes": 193392,
+      "words": 72,
+      "voice": "en-GB-SoniaNeural",
+      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
+    },
+    "l6_connected_worlds_before_1500_b1": {
+      "hash": "68c35ffad1098afd",
+      "bytes": 192816,
+      "words": 70,
+      "voice": "en-GB-SoniaNeural",
+      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
+    },
+    "l6_connected_worlds_before_1500_b3": {
+      "hash": "a5f623e7aaa80c00",
+      "bytes": 208224,
+      "words": 70,
+      "voice": "en-GB-SoniaNeural",
+      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
+    },
+    "l6_connected_worlds_before_1500_b2": {
+      "hash": "4b921f5fcd429967",
+      "bytes": 188640,
+      "words": 68,
+      "voice": "en-GB-SoniaNeural",
+      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
+    },
+    "l6_connected_worlds_before_1500_b5": {
+      "hash": "d99f6d7217a0ec04",
+      "bytes": 219456,
+      "words": 72,
+      "voice": "en-GB-SoniaNeural",
+      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
+    },
+    "l6_connected_worlds_before_1500_b4": {
+      "hash": "a9c19842089b6eb3",
+      "bytes": 185472,
+      "words": 67,
+      "voice": "en-GB-SoniaNeural",
+      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
+    }
+  }
+}

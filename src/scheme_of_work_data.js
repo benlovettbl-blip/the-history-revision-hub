@@ -427,7 +427,7 @@ export const SCHEMES_OF_WORK_DATA = {
           "Toussaint Louverture, Britain’s 40,000 casualties in Saint-Domingue & Haiti’s 1804 independence",
           "James Stephen’s 1806 bill, Wilberforce & the March 1807 Slave Trade Ban (700,000 still enslaved)"
         ],
-        "assessmentTask": "Workbook Thinking Lab: 6-Card Multi-Causal Priority Pyramid & 3-Sentence Verdict"
+        "assessmentTask": "Workbook Enquiry Task: 3-Arena Interaction Map (1807 Abolition) & Causal Analysis"
       },
       {
         "num": 7,
@@ -440,7 +440,7 @@ export const SCHEMES_OF_WORK_DATA = {
           "Elizabeth Heyrick’s women’s societies (1.3m petition signatures) & the 1832 Great Reform Act",
           "£20m compensation to 46,000 slaveholders, unpaid Apprenticeship, James Williams (1837) & 1 August 1838"
         ],
-        "assessmentTask": "Workbook Capstone Lab: 3-Row Myth vs Reality Refutation Grid & Final Unit Verdict"
+        "assessmentTask": "Workbook Capstone Task: Myth vs Evidence Refutation Grid, Agency Sort & Final Unit Verdict"
       }
     ]
   },
@@ -945,6 +945,150 @@ export const SCHEMES_OF_WORK_DATA = {
           "League of Nations",
           "Self-Determination"
         ]
+      }
+    ]
+  },
+  "interwar_ww2": {
+    "unitId": "interwar_ww2",
+    "yearGroup": "Key Stage 3",
+    "keyStage": "KS3",
+    "title": "Interwar Dictatorships & The Second World War (1919–1945)",
+    "subtitle": "Collapse of Democracy, Appeasement, 1940 Survival & The Blitz, Global Turning Points, Commonwealth Forces & Pacific 1945",
+    "overarchingEnquiry": "How did interwar dictatorships spark a global total war, and how did Britain, the Commonwealth, and Allied coalitions survive and shape the post-1945 world?",
+    "textbookPdf": "/pdfs/interwar_ww2_textbook.pdf",
+    "workbookPdf": "/pdfs/interwar_ww2_pupil_workbook.pdf",
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "Democracy vs Dictatorship in Interwar Europe (1919–1933)",
+        "enquiryQuestion": "Why did democracy collapse across much of Europe after 1919?",
+        "disciplinaryFocus": "Similarity & Difference / Comparison Matrix",
+        "sources": "March on Rome (1922); Wall Street Crash press; Enabling Act (1933); Stalin Five-Year Plan posters",
+        "keyFigure": "Benito Mussolini, Joseph Stalin & Adolf Hitler",
+        "figureRole": "Fascist, Communist & Nazi Dictators",
+        "vocabulary": ["Democracy", "Dictatorship", "Fascism", "Great Depression", "Totalitarianism", "Enabling Act"]
+      },
+      {
+        "num": 2,
+        "title": "Appeasement & The Road to War (1933–1939)",
+        "enquiryQuestion": "Was appeasement a fatal mistake or a desperate gamble for time?",
+        "disciplinaryFocus": "Historical Interpretations (Guilty Men vs Modern Archives)",
+        "sources": "Low cartoons; Munich Agreement (Sept 1938); Chamberlain ‘Peace for Our Time’ dispatch; Nazi–Soviet Pact (Aug 1939)",
+        "keyFigure": "Neville Chamberlain & Winston Churchill",
+        "figureRole": "British Prime Minister (1937–40) & Critic of Appeasement",
+        "vocabulary": ["Appeasement", "Anschluss", "Sudetenland", "Munich Agreement", "Nazi–Soviet Pact", "Rearmament"]
+      },
+      {
+        "num": 3,
+        "title": "1940 Survival, Battle of Britain & The Blitz (1940–1941)",
+        "enquiryQuestion": "How did Britain survive 1940—and did the “Blitz Spirit” really unite the nation?",
+        "disciplinaryFocus": "Evidential Enquiry (Official Press vs Mass Observation)",
+        "sources": "Dunkirk evacuation photographs; Battle of Britain radar ops; Daily Express Oct 1940 vs Mass Observation diaries; LCC Bomb Damage Map",
+        "keyFigure": "Hugh Dowding & Nella Last",
+        "figureRole": "Fighter Command Chief & Mass Observation Diarist",
+        "vocabulary": ["Blitzkrieg", "Dunkirk", "Dowding System", "The Blitz", "Mass Observation", "Evacuation"]
+      },
+      {
+        "num": 4,
+        "title": "Global Turning Points — Stalingrad, El Alamein & D-Day (1941–1944)",
+        "enquiryQuestion": "Why was the war decided at Stalingrad, El Alamein, and Normandy?",
+        "disciplinaryFocus": "Chronological Causal Web & Counterfactual Removal",
+        "sources": "Battle of the Atlantic convoy charts; El Alamein photographs; Stalingrad Soviet combat dispatches; Normandy June 1944 landing logs",
+        "keyFigure": "Georgy Zhukov, Bernard Montgomery & Dwight D. Eisenhower",
+        "figureRole": "Soviet, British & Supreme Allied Commanders",
+        "vocabulary": ["Operation Barbarossa", "Stalingrad", "El Alamein", "Enigma", "Operation Overlord", "Second Front"]
+      },
+      {
+        "num": 5,
+        "title": "Global Empire & Commonwealth Forces in WWII (1939–1945)",
+        "enquiryQuestion": "Why could Britain not have won without the Empire and Commonwealth?",
+        "disciplinaryFocus": "Global Significance & Colonial Voices",
+        "sources": "Squadron Leader Ulric Cross accounts; West/East African 81st & 14th Army Burma dispatches; 1943 Bengal Famine inquiry",
+        "keyFigure": "Ulric Cross DFC & Khudadad/14th Army",
+        "figureRole": "Trinidadian RAF Navigator & South Asian/African Allied Forces",
+        "vocabulary": ["Commonwealth", "14th Army", "Kohima & Imphal", "Bengal Famine", "Caribbean RAF", "Decolonisation"]
+      },
+      {
+        "num": 6,
+        "title": "The Pacific War, Hiroshima & 1945 Aftermath (1941–1945)",
+        "enquiryQuestion": "Did the atomic bomb end the Second World War—or trigger the Cold War?",
+        "disciplinaryFocus": "Consequence Shockwaves & Ethical Judgement",
+        "sources": "USS Arizona Pearl Harbor archive; Potsdam Conference records; Oct 1945 Hiroshima ruins; Setsuko Thurlow Hibakusha testimony",
+        "keyFigure": "Harry S. Truman & Setsuko Thurlow",
+        "figureRole": "US President & Hiroshima Survivor (Hibakusha)",
+        "vocabulary": ["Pearl Harbor", "Kamikaze", "Potsdam Conference", "Manhattan Project", "Hibakusha", "Cold War"]
+      }
+    ]
+  },
+  "medieval_world_connected": {
+    "unitId": "medieval_world_connected",
+    "yearGroup": "Key Stage 3",
+    "keyStage": "KS3",
+    "title": "The Medieval World Connected: Baghdad, Silk Roads, Crusades & Mali (c. 900–1500)",
+    "subtitle": "Baghdad, Cairo & Córdoba, Monsoon Silk Roads, First Crusade, Outremer, Mansa Musa’s Mali & Pre-1500 Africa",
+    "overarchingEnquiry": "Why was the medieval world far more connected—and less centred on Western Europe—than old textbooks claimed?",
+    "textbookPdf": "/pdfs/medieval_world_connected_textbook.pdf",
+    "workbookPdf": "/pdfs/medieval_world_connected_pupil_workbook.pdf",
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "Baghdad, Cairo and Córdoba (c. 900–1100)",
+        "enquiryQuestion": "Why did ideas and trade flourish across Baghdad, Cairo and Córdoba even as political power fractured?",
+        "disciplinaryFocus": "Similarity & Difference / 3-City Comparison Matrix",
+        "sources": "Al-Biruni Kitab al-Hind (c. 1030); Met Ivory Pyxis; Cairo Genizah letters (c. 1060); Ibn Bashkuwal on Lubna; Fatimid Eagle Bowl",
+        "keyFigure": "Lubna of Córdoba, Al-Biruni & Nahray ibn Nissim",
+        "figureRole": "Palace Scholar, Astronomer & Merchant-Scholar",
+        "vocabulary": ["Caliphate", "Dar al-Islam", "Al-Andalus", "Astrolabe", "Cairo Genizah", "Arabic Paper"]
+      },
+      {
+        "num": 2,
+        "title": "Highways of Silk, Silver and Ideas (c. 900–1350)",
+        "enquiryQuestion": "Does the medieval Eurasian and Indian Ocean network deserve the name “The Silk Road”?",
+        "disciplinaryFocus": "Consequence Shockwaves & Historians’ Contrast (Frankopan vs Hansen)",
+        "sources": "Al-Idrisi World Map (1154); Zhao Rugua (1225); Mongol Paiza (Met CC0); Rabban Bar Sauma (1288); Arabic Dioscorides (1224)",
+        "keyFigure": "Muhammad al-Idrisi, Zhao Rugua & Rabban Bar Sauma",
+        "figureRole": "Sicilian Geographer, Song Customs Official & Mongol Envoy",
+        "vocabulary": ["Monsoon Winds", "Caravanserai", "Pax Mongolica", "Paiza", "Relays", "Black Death"]
+      },
+      {
+        "num": 3,
+        "title": "The First Crusade (1095–1099)",
+        "enquiryQuestion": "Why did the First Crusade mean salvation to some and catastrophe to others?",
+        "disciplinaryFocus": "Causation Web & Multi-Perspective Check",
+        "sources": "Urban II at Clermont (1095); Alexios I & Anna Komnene; Solomon bar Simson (1096 Mainz); Ascalon Genizah Letter (1100); al-Sulami",
+        "keyFigure": "Anna Komnene, Kalonymos ben Meshullam & al-Sulami",
+        "figureRole": "Byzantine Historian, Mainz Leader & Damascene Jurist",
+        "vocabulary": ["Seljuk Turks", "Alexios I", "Remission of Sins", "Pogrom", "Mainz Resistance", "Ransom"]
+      },
+      {
+        "num": 4,
+        "title": "Coexistence, Diplomacy and Conflict in Outremer (1099–1291)",
+        "enquiryQuestion": "Was Outremer defined more by eternal holy war or by pragmatic coexistence and exchange?",
+        "disciplinaryFocus": "Historical Interpretations Audit (Runciman vs Cobb)",
+        "sources": "Usama ibn Munqidh; Ibn Jubayr Rihla (1184); Baha al-Din letters; Luttrell Psalter myth (c. 1330); Shajar al-Durr Dinar (1250)",
+        "keyFigure": "Queen Melisende, Usama ibn Munqidh & Shajar al-Durr",
+        "figureRole": "Jerusalem Queen, Syrian Nobleman & Mamluk Sultan",
+        "vocabulary": ["Outremer", "Melisende Psalter", "Hudna", "Hattin", "Jaffa Truce", "Mamluk"]
+      },
+      {
+        "num": 5,
+        "title": "Mansa Musa, Mali and Timbuktu (c. 1235–1450)",
+        "enquiryQuestion": "What does Mansa Musa’s Mali reveal about power, faith and connection in West Africa?",
+        "disciplinaryFocus": "Primary Extract Margin Audit & Myth-Busting",
+        "sources": "Al-Umari (1337–38); Ibn Battuta Rihla (1352–53); Sunjata Oral Epic; Timbuktu Folio; Great Mosque of Djenné",
+        "keyFigure": "Sundiata Keita, Mansa Musa & Ibn Battuta",
+        "figureRole": "Founder of Mali, Emperor & Maghribi Judge",
+        "vocabulary": ["Griot (Jeli)", "Bilad al-Sudan", "Banco Masonry", "Timbuktu", "Catalan Atlas", "Taghaza Salt"]
+      },
+      {
+        "num": 6,
+        "title": "Connected Worlds Before 1500: Songhai, Benin and Great Zimbabwe (c. 1350–1500)",
+        "enquiryQuestion": "How connected was the world before 1500—and was Western Europe really at its centre?",
+        "disciplinaryFocus": "Integrated GIS Afro-Eurasia Map & Significance Matrix",
+        "sources": "Great Zimbabwe Enclosure; Kilwa Coins; Benin Embassy to Lisbon (c. 1485–86); Songhai Records; Fra Mauro Map (c. 1450)",
+        "keyFigure": "Sultan al-Hasan ibn Sulaiman, Oba Ozolua & Askia Muhammad I",
+        "figureRole": "Kilwa Ruler, Oba of Benin & Songhai Emperor",
+        "vocabulary": ["Great Zimbabwe", "Kilwa", "Longquan Celadon", "Trade of Equals", "Eurocentrism", "Orientalism"]
       }
     ]
   },

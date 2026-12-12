@@ -16,10 +16,6 @@ function esc(s) {
     .replace(/'/g, '&#39;');
 }
 
-export function hasLiveThinkingLab(lesson) {
-  return Boolean(lesson?.workbook_recto && lesson.workbook_recto.live_lab === true);
-}
-
 const KS3_TLAB_PREVIEW_CSS = `
       .ks3-tlab-card {
         background: #ffffff;
@@ -280,8 +276,26 @@ function renderMapAndSourcePreview(r) {
       </div>
 
       ${
-        srcTask.extract
+        Array.isArray(srcTask.lines) && srcTask.lines.length
           ? `
+        <div class="ks3-tlab-source-box">
+          <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 6px; padding-bottom: 6px; border-bottom: 1px solid #e2e8f0;">
+            <span style="background: #0f284e; color: #ffffff; font-size: 0.68rem; font-weight: 800; padding: 2px 8px; border-radius: 4px; text-transform: uppercase; letter-spacing: 0.03em;">
+              ${esc(srcTask.badge || 'Primary Record')}
+            </span>
+            <span style="font-size: 0.74rem; font-weight: 700; color: #9a3412;">
+              <i class="fa-solid fa-highlighter"></i> ${esc(srcTask.marginPrompt || 'Annotate Two Phrases in Print')}
+            </span>
+          </div>
+          ${srcTask.attribution ? `<div style="font-size: 0.78rem; font-weight: 700; color: #475569; margin-bottom: 6px;">${esc(srcTask.attribution)}</div>` : ''}
+          <div style="background: #ffffff; padding: 10px 12px; border-radius: 6px; border: 1px solid #e2e8f0; display: grid; gap: 5px;">
+            ${srcTask.lines.map((ln) => `<div style="font-family: 'Georgia', serif; font-size: 0.92rem; line-height: 1.5; color: #0f172a;"><strong style="font-family: Inter, sans-serif; color: #9a3412; margin-right: 6px;">[${esc(ln.num)}]</strong>${esc(ln.text)}</div>`).join('')}
+          </div>
+          ${srcTask.attributionFooter ? `<div style="font-size: 0.75rem; color: #475569; font-style: italic; margin-top: 6px;">${esc(srcTask.attributionFooter)}</div>` : ''}
+        </div>
+      `
+          : srcTask.extract
+            ? `
         <div class="ks3-tlab-source-box">
           <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 6px; padding-bottom: 6px; border-bottom: 1px solid #e2e8f0;">
             <span style="background: #0f284e; color: #ffffff; font-size: 0.68rem; font-weight: 800; padding: 2px 8px; border-radius: 4px; text-transform: uppercase; letter-spacing: 0.03em;">
@@ -297,7 +311,7 @@ function renderMapAndSourcePreview(r) {
           </blockquote>
         </div>
       `
-          : ''
+            : ''
       }
     </div>
   `;
@@ -692,6 +706,384 @@ function renderSummitShiftMatrixPreview(r) {
   `;
 }
 
+function renderRegimeComparisonMatrixPreview(r) {
+  const cols = Array.isArray(r.columns) ? r.columns : ['Dimension', 'Regime 1', 'Regime 2', 'Regime 3'];
+  const rows = Array.isArray(r.rows) ? r.rows : [];
+  return `
+    <div>
+      <div style="overflow-x: auto; border: 1.2px solid #cbd5e1; border-radius: 8px; margin-bottom: 10px;">
+        <table style="width: 100%; border-collapse: collapse; font-size: 0.81rem; line-height: 1.4;">
+          <thead>
+            <tr style="background: #0f284e; color: #ffffff;">
+              ${cols.map((c) => `<th style="padding: 8px 10px; text-align: left; font-weight: 800; border-right: 1px solid rgba(255,255,255,0.2);">${esc(c)}</th>`).join('')}
+            </tr>
+          </thead>
+          <tbody>
+            ${rows
+              .map(
+                (row) => `
+              <tr style="border-top: 1px solid #cbd5e1;">
+                <td style="padding: 8px 10px; font-weight: 800; color: #0f284e; background: #f8fafc; border-right: 1px solid #cbd5e1;">${esc(row.label)}</td>
+                <td style="padding: 8px 10px; color: #0f172a; border-right: 1px solid #cbd5e1;">${row.c1 ? esc(row.c1) : '<span style="color:#64748b;font-style:italic;">Pupil completes from Lesson Notes</span>'}</td>
+                <td style="padding: 8px 10px; color: #0f172a; border-right: 1px solid #cbd5e1;">${row.c2 ? esc(row.c2) : '<span style="color:#64748b;font-style:italic;">Pupil completes from Lesson Notes</span>'}</td>
+                <td style="padding: 8px 10px; color: #0f172a;">${row.c3 ? esc(row.c3) : '<span style="color:#64748b;font-style:italic;">Pupil completes from Lesson Notes</span>'}</td>
+              </tr>`,
+              )
+              .join('')}
+          </tbody>
+        </table>
+      </div>
+      ${
+        r.extract
+          ? `<div class="ks3-tlab-source-box" style="margin-bottom: 10px;">
+               ${r.extractLabel ? `<div style="font-size: 0.76rem; font-weight: 800; color: #0f284e; margin-bottom: 4px;">${esc(r.extractLabel)}</div>` : ''}
+               <div style="font-family: 'Lora', Georgia, serif; font-size: 0.87rem; line-height: 1.48; color: #0f172a;">${esc(r.extract)}</div>
+               ${r.extractAttribution ? `<div style="font-size: 0.74rem; color: #475569; font-style: italic; margin-top: 4px;">${esc(r.extractAttribution)}</div>` : ''}
+             </div>`
+          : ''
+      }
+      ${r.question ? `<div style="font-size: 0.85rem; font-weight: 700; color: #0f172a; line-height: 1.45;">${esc(r.question)}</div>` : ''}
+    </div>
+  `;
+}
+
+function renderHistorianExtractAuditPreview(r) {
+  const extracts = Array.isArray(r.extracts) ? r.extracts : [];
+  const auditRows = Array.isArray(r.auditRows) ? r.auditRows : [];
+  const factorBar = r.factorBar || null;
+  return `
+    <div>
+      <div class="ks3-tlab-2col" style="margin-bottom: 10px;">
+        ${extracts
+          .map(
+            (ex) => `
+          <div class="ks3-tlab-source-box">
+            <div style="font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #9a3412;">${esc(ex.label)}</div>
+            <div style="font-size: 0.78rem; font-weight: 700; color: #0f284e; border-bottom: 1px solid #cbd5e1; padding-bottom: 4px; margin-bottom: 6px;">${esc(ex.author)}</div>
+            <div style="font-family: 'Lora', Georgia, serif; font-size: 0.88rem; line-height: 1.5; color: #0f172a;">${esc(ex.quote || ex.text || '')}</div>
+          </div>`,
+          )
+          .join('')}
+      </div>
+      ${
+        auditRows.length > 0
+          ? `<div style="display: grid; gap: 6px; margin-bottom: 10px;">
+               ${auditRows
+                 .map(
+                   (ar) => `<div style="border: 1px solid #cbd5e1; border-radius: 6px; padding: 7px 10px; background: #f8fafc; font-size: 0.81rem;">
+                     <strong style="color: #0f284e;">${esc(ar.dim)}:</strong> <span style="color: #334155;">${esc(ar.prompt)}</span>
+                   </div>`,
+                 )
+                 .join('')}
+             </div>`
+          : ''
+      }
+      ${
+        factorBar
+          ? `<div class="ks3-tlab-source-box" style="margin-bottom: 8px; font-size: 0.81rem;">
+               <div style="font-weight: 800; color: #0f284e; margin-bottom: 4px;">${esc(factorBar.prompt)}</div>
+               <div style="display: flex; flex-wrap: wrap; gap: 8px;">${(factorBar.options || []).map((opt) => `<span>&#9744; ${esc(opt)}</span>`).join('')}</div>
+             </div>`
+          : ''
+      }
+      ${r.dualLensPrompt ? `<div class="ks3-tlab-source-box" style="margin-bottom: 8px; font-size: 0.82rem; font-weight: 700; color: #0f284e;">${esc(r.dualLensPrompt)}</div>` : ''}
+      ${r.question ? `<div style="font-size: 0.85rem; font-weight: 700; color: #0f172a; line-height: 1.45;">${esc(r.question)}</div>` : ''}
+    </div>
+  `;
+}
+
+function renderPrimaryExtractMarginAuditPreview(r) {
+  const extracts = Array.isArray(r.extracts) ? r.extracts : [];
+  return `
+    <div>
+      ${extracts
+        .map(
+          (ex) => `
+        <div class="ks3-tlab-source-box" style="margin-bottom: 10px;">
+          <div style="font-size: 0.76rem; font-weight: 800; color: #0f284e; margin-bottom: 6px;">${esc(ex.label)}</div>
+          ${ex.image ? `<div style="margin-bottom: 8px;"><img src="${esc(ex.image)}" alt="${esc(ex.caption || ex.label)}" style="width: 100%; max-height: 240px; object-fit: contain; border-radius: 5px; border: 1px solid #cbd5e1; background: #ffffff;">${ex.caption ? `<div style="font-size: 0.74rem; color: #475569; font-style: italic; margin-top: 4px;">${esc(ex.caption)}</div>` : ''}</div>` : ''}
+          ${Array.isArray(ex.lines) && ex.lines.length ? `<pre style="margin: 0 0 6px 0; font-family: 'Lora', Georgia, serif; font-size: 0.86rem; line-height: 1.5; white-space: pre-wrap; color: #0f172a;">${esc(ex.lines.join('\n'))}</pre>` : ''}
+          ${ex.attribution ? `<div style="font-size: 0.74rem; color: #475569; font-style: italic; margin-bottom: 6px;">${esc(ex.attribution)}</div>` : ''}
+          ${ex.marginPrompt ? `<div style="border-top: 1px dashed #94a3b8; padding-top: 5px; font-size: 0.79rem; font-weight: 700; color: #334155;">${esc(ex.marginPrompt)}</div>` : ''}
+        </div>`,
+        )
+        .join('')}
+      ${r.corroborationHeading || r.corroborationPrompt ? `<div class="ks3-tlab-source-box" style="margin-bottom: 8px;">${r.corroborationHeading ? `<div style="font-size: 0.78rem; font-weight: 800; color: #0f284e; margin-bottom: 3px;">${esc(r.corroborationHeading)}</div>` : ''}${r.corroborationPrompt ? `<div style="font-size: 0.82rem; font-weight: 600; color: #1e293b;">${esc(r.corroborationPrompt)}</div>` : ''}</div>` : ''}
+      ${r.question ? `<div style="font-size: 0.85rem; font-weight: 700; color: #0f172a; line-height: 1.45;">${esc(r.question)}</div>` : ''}
+    </div>
+  `;
+}
+
+function renderChronologicalCausalWebPreview(r) {
+  const timeBands = Array.isArray(r.timeBands) ? r.timeBands : [];
+  const bands = Array.isArray(r.bands) ? r.bands : [];
+  const milestones = Array.isArray(r.milestones) ? r.milestones : [];
+  const cfText = r.counterfactualPrompt || r.counterfactual || '';
+  return `
+    <div>
+      ${timeBands
+        .map(
+          (b) => `
+        <div style="border: 1px dashed #94a3b8; border-radius: 7px; padding: 8px 10px; margin-bottom: 8px; background: #f8fafc;">
+          <div style="font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #0f284e; margin-bottom: 6px;">${esc(b.period)}</div>
+          <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+            ${(b.boxes || []).map((bx) => `<div style="flex: 1; min-width: 170px; background: #ffffff; border: 1.2px solid #0f284e; border-radius: 5px; padding: 7px 9px; font-size: 0.81rem; font-weight: 700; color: #0f172a; text-align: center;">${esc(bx)}</div>`).join('')}
+          </div>
+        </div>`,
+        )
+        .join('')}
+      ${
+        milestones.length > 0
+          ? `<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px;">
+               ${milestones.map((m) => `<div style="flex: 1; min-width: 170px; background: #ffffff; border: 1.4px solid #0f284e; border-radius: 6px; padding: 8px 10px; font-size: 0.82rem; font-weight: 800; color: #0f284e; text-align: center;">${esc(m)}</div>`).join('')}
+             </div>`
+          : ''
+      }
+      ${bands
+        .map(
+          (b) => `
+        <div style="border: 1px dashed #94a3b8; border-radius: 7px; padding: 8px 10px; margin-bottom: 8px; background: #f8fafc;">
+          <div style="font-size: 0.75rem; font-weight: 800; color: #0f284e; margin-bottom: 3px;">${esc(b.band)}</div>
+          <div style="font-size: 0.81rem; color: #334155;">${esc(b.prompt)}</div>
+        </div>`,
+        )
+        .join('')}
+      ${cfText ? `<div class="ks3-tlab-source-box" style="margin-bottom: 8px; font-size: 0.82rem; font-weight: 700; color: #0f284e;">${esc(cfText)}</div>` : ''}
+      ${r.question ? `<div style="font-size: 0.85rem; font-weight: 700; color: #0f172a; line-height: 1.45;">${esc(r.question)}</div>` : ''}
+    </div>
+  `;
+}
+
+function renderDualTrackLivingGraphPreview(r) {
+  const tracks = Array.isArray(r.tracks) ? r.tracks : [];
+  const events = Array.isArray(r.events) ? r.events : [];
+  const contrast = Array.isArray(r.contrastPoints) ? r.contrastPoints : [];
+  return `
+    <div>
+      ${
+        tracks.length
+          ? `<div style="display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 8px; font-size: 0.79rem; font-weight: 700; color: #0f284e;">
+               ${tracks.map((t) => `<span style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 5px; padding: 4px 8px;">${esc(t.name)}</span>`).join('')}
+             </div>`
+          : ''
+      }
+      <div class="ks3-tlab-3col" style="grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); margin-bottom: 10px;">
+        ${events
+          .map(
+            (ev) => `
+          <div style="border: 1px solid #cbd5e1; border-radius: 6px; padding: 7px 9px; background: #f8fafc;">
+            <div style="font-size: 0.72rem; font-weight: 800; color: #9a3412;">${esc(ev.stage)}</div>
+            <div style="font-size: 0.8rem; font-weight: 700; color: #0f284e; margin-top: 2px;">${esc(String(ev.label || '').replace(/\n/g, ' '))}</div>
+          </div>`,
+          )
+          .join('')}
+      </div>
+      ${contrast
+        .map(
+          (cp) => `<div class="ks3-tlab-source-box" style="margin-bottom: 7px; font-size: 0.81rem;">
+            <strong style="color: #0f284e;">${esc(cp.label)}</strong> <span style="color: #334155;">${esc(cp.prompt)}</span>
+          </div>`,
+        )
+        .join('')}
+      ${r.question ? `<div style="font-size: 0.85rem; font-weight: 700; color: #0f172a; line-height: 1.45;">${esc(r.question)}</div>` : ''}
+    </div>
+  `;
+}
+
+function renderParadoxComparisonMatrixPreview(r) {
+  const cols = Array.isArray(r.columns) ? r.columns : ['Group', 'Promise', 'Lived Reality'];
+  const rows = Array.isArray(r.rows) ? r.rows : [];
+  const sides = Array.isArray(r.debateSides) ? r.debateSides : [];
+  return `
+    <div>
+      <div style="overflow-x: auto; border: 1.2px solid #cbd5e1; border-radius: 8px; margin-bottom: 10px;">
+        <table style="width: 100%; border-collapse: collapse; font-size: 0.81rem; line-height: 1.4;">
+          <thead>
+            <tr style="background: #0f284e; color: #ffffff;">
+              ${cols.map((c) => `<th style="padding: 8px 10px; text-align: left; font-weight: 800;">${esc(c)}</th>`).join('')}
+            </tr>
+          </thead>
+          <tbody>
+            ${rows
+              .map(
+                (row) => `
+              <tr style="border-top: 1px solid #cbd5e1;">
+                <td style="padding: 8px 10px; font-weight: 800; color: #0f284e; background: #f8fafc;">${esc(row.label)}</td>
+                <td style="padding: 8px 10px; color: #0f172a;">${row.c1 ? esc(row.c1) : '<span style="color:#64748b;font-style:italic;">Pupil completes from Lesson Notes</span>'}</td>
+                <td style="padding: 8px 10px; color: #0f172a;">${row.c2 ? esc(row.c2) : '<span style="color:#64748b;font-style:italic;">Pupil completes from Lesson Notes</span>'}</td>
+              </tr>`,
+              )
+              .join('')}
+          </tbody>
+        </table>
+      </div>
+      ${
+        sides.length
+          ? `<div class="ks3-tlab-2col" style="margin-bottom: 10px;">
+               ${sides
+                 .map(
+                   (s) => `<div class="ks3-tlab-source-box">
+                     <div style="font-size: 0.79rem; font-weight: 800; color: #0f284e; margin-bottom: 3px;">${esc(s.heading)}</div>
+                     <div style="font-size: 0.8rem; color: #334155;">${esc(s.prompt)}</div>
+                   </div>`,
+                 )
+                 .join('')}
+             </div>`
+          : ''
+      }
+      ${r.question ? `<div style="font-size: 0.85rem; font-weight: 700; color: #0f172a; line-height: 1.45;">${esc(r.question)}</div>` : ''}
+    </div>
+  `;
+}
+
+function renderThreeArenaInteractionMapPreview(r) {
+  const arenas = Array.isArray(r.arenas) ? r.arenas : [];
+  const arenaRows = Array.isArray(r.arenaRows) ? r.arenaRows : [];
+  return `
+    <div>
+      <div class="ks3-tlab-3col" style="margin-bottom: 10px;">
+        ${arenas
+          .map(
+            (ar) => `<div class="ks3-tlab-source-box">
+              <div style="font-size: 0.72rem; font-weight: 800; color: #9a3412; text-transform: uppercase;">Arena ${esc(ar.num)}</div>
+              <div style="font-size: 0.83rem; font-weight: 800; color: #0f284e; margin: 2px 0;">${esc(ar.title)}</div>
+              <div style="font-size: 0.79rem; color: #334155;">${esc(ar.sub)}</div>
+            </div>`,
+          )
+          .join('')}
+      </div>
+      <div style="display: grid; gap: 6px; margin-bottom: 10px;">
+        ${arenaRows
+          .map(
+            (rw) => `<div style="border: 1px solid #cbd5e1; border-radius: 6px; padding: 7px 10px; background: #f8fafc; font-size: 0.81rem;">
+              <strong style="color: #0f284e;">${esc(rw.label)}:</strong> <span style="color: #334155;">${esc(rw.prompt)}</span>
+            </div>`,
+          )
+          .join('')}
+      </div>
+      ${r.question ? `<div style="font-size: 0.85rem; font-weight: 700; color: #0f172a; line-height: 1.45;">${esc(r.question)}</div>` : ''}
+    </div>
+  `;
+}
+
+function renderMythRealitySortPreview(r) {
+  const myths = Array.isArray(r.myths) ? r.myths : [];
+  const sort = r.agencySort || null;
+  const verbs = Array.isArray(r.precisionVerbs) ? r.precisionVerbs : [];
+  return `
+    <div>
+      <div style="display: grid; gap: 7px; margin-bottom: 10px;">
+        ${myths
+          .map(
+            (m) => `<div class="ks3-tlab-source-box" style="background: #f8fafc;">
+              <div style="font-size: 0.83rem; font-weight: 800; color: #0f284e; margin-bottom: 3px;">${esc(m.myth)}</div>
+              <div style="font-size: 0.79rem; color: #334155;">${esc(m.cue)}</div>
+            </div>`,
+          )
+          .join('')}
+      </div>
+      ${
+        sort
+          ? `<div class="ks3-tlab-2col" style="margin-bottom: 8px;">
+               <div class="ks3-tlab-source-box">
+                 <div style="font-size: 0.79rem; font-weight: 800; color: #0f284e; margin-bottom: 2px;">${esc(sort.belowLabel)}</div>
+                 <div style="font-size: 0.79rem; color: #334155;">${esc(sort.belowPrompt)}</div>
+               </div>
+               <div class="ks3-tlab-source-box">
+                 <div style="font-size: 0.79rem; font-weight: 800; color: #0f284e; margin-bottom: 2px;">${esc(sort.aboveLabel)}</div>
+                 <div style="font-size: 0.79rem; color: #334155;">${esc(sort.abovePrompt)}</div>
+               </div>
+             </div>`
+          : ''
+      }
+      ${
+        verbs.length
+          ? `<div style="font-size: 0.8rem; font-weight: 700; color: #0f284e; margin-bottom: 8px;">Precision Verb Check: ${verbs.map((v) => `&#9744; ${esc(v)}`).join(' &nbsp; ')}</div>`
+          : ''
+      }
+      ${r.question ? `<div style="font-size: 0.85rem; font-weight: 700; color: #0f172a; line-height: 1.45;">${esc(r.question)}</div>` : ''}
+    </div>
+  `;
+}
+
+function renderD3GeoSignificanceMatrixPreview(r, unitId) {
+  const mapSrc = unitId === 'interwar_ww2'
+    ? '/images/interwar_ww2/maps/iww2_enq5_commonwealth_theatres_mono.svg'
+    : unitId === 'medieval_world_connected'
+      ? (r.svg_url || r.map_svg_url || '/images/medieval_world_connected/maps/mwc_enq6_connected_worlds_mono.svg')
+      : r.svg_url || r.map_svg_url || '';
+  const rows = Array.isArray(r.significanceRows) ? r.significanceRows : [];
+  const voices = Array.isArray(r.pairedVoices) ? r.pairedVoices : [];
+  const voicesHtml = voices.length > 0
+    ? `<div class="ks3-tlab-2col" style="margin-bottom: 10px;">
+         ${voices.map((v) => `
+           <div class="ks3-tlab-source-box">
+             <div style="font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #9a3412;">${esc(v.label || '')}</div>
+             <div style="font-size: 0.76rem; font-weight: 700; color: #0f284e; border-bottom: 1px solid #cbd5e1; padding-bottom: 4px; margin-bottom: 5px;">${esc(v.attribution || '')}</div>
+             <div style="font-family: 'Lora', Georgia, serif; font-size: 0.84rem; line-height: 1.46; color: #0f172a;">${esc(v.quote || '')}</div>
+           </div>`).join('')}
+       </div>`
+    : '';
+  return `
+    <div>
+      ${mapSrc ? `<div style="margin-bottom: 10px;"><img src="${esc(mapSrc)}" alt="${esc(r.mapTitle || 'Global Theatre Map')}" style="width: 100%; max-height: 300px; object-fit: contain; border: 1.2px solid #cbd5e1; border-radius: 8px; background: #ffffff;"></div>` : ''}
+      ${voicesHtml}
+      <div style="overflow-x: auto; border: 1.2px solid #cbd5e1; border-radius: 8px; margin-bottom: 10px;">
+        <table style="width: 100%; border-collapse: collapse; font-size: 0.82rem; line-height: 1.4;">
+          <tbody>
+            ${rows
+              .map(
+                (sr) => `
+              <tr style="border-top: 1px solid #cbd5e1;">
+                <td style="width: 185px; padding: 8px 10px; font-weight: 800; color: #0f284e; background: #f8fafc; border-right: 1px solid #cbd5e1;">${esc(sr.criterion)}</td>
+                <td style="padding: 8px 10px; color: #334155;">${esc(sr.prompt)}</td>
+              </tr>`,
+              )
+              .join('')}
+          </tbody>
+        </table>
+      </div>
+      ${r.question ? `<div style="font-size: 0.85rem; font-weight: 700; color: #0f172a; line-height: 1.45;">${esc(r.question)}</div>` : ''}
+    </div>
+  `;
+}
+
+function renderConsequenceShockwaveAuditPreview(r) {
+  const rings = Array.isArray(r.rings) ? r.rings : [];
+  const intents = Array.isArray(r.intendedVsUnintended) ? r.intendedVsUnintended : [];
+  return `
+    <div>
+      <div style="display: grid; gap: 7px; margin-bottom: 10px;">
+        ${rings
+          .map(
+            (rg) => `
+          <div style="border: 1.2px solid #0f284e; border-radius: 6px; padding: 8px 10px; background: #f8fafc;">
+            <div style="font-size: 0.8rem; font-weight: 800; color: #0f284e;">${esc(rg.ring)}</div>
+            <div style="font-size: 0.79rem; color: #334155; margin-top: 2px;">${esc(rg.prompt)}</div>
+          </div>`,
+          )
+          .join('')}
+      </div>
+      ${
+        intents.length > 0
+          ? `<div class="ks3-tlab-2col" style="margin-bottom: 10px;">
+               ${intents
+                 .map(
+                   (it) => `
+                 <div class="ks3-tlab-source-box">
+                   <div style="font-size: 0.78rem; font-weight: 800; color: #0f284e; margin-bottom: 3px;">${esc(it.label)}</div>
+                   <div style="font-size: 0.79rem; color: #334155;">${esc(it.note)}</div>
+                 </div>`,
+                 )
+                 .join('')}
+             </div>`
+          : ''
+      }
+      ${r.question ? `<div style="font-size: 0.85rem; font-weight: 700; color: #0f172a; line-height: 1.45;">${esc(r.question)}</div>` : ''}
+    </div>
+  `;
+}
+
 function renderGenericThinkingLabFallback(r) {
   const svgUrl = r.svg_url || r.map_svg_url || r.graphic_url || '';
   const items = Array.isArray(r.items)
@@ -764,13 +1156,50 @@ export function renderKs3ThinkingLabWorkspaceHTML(lesson, unitId, lessonIndex, t
     case 'solemn_witness':
       bodyHtml = renderSolemnWitnessPreview(r);
       break;
+    case 'regime_comparison_matrix':
+      bodyHtml = renderRegimeComparisonMatrixPreview(r);
+      break;
+    case 'historian_extract_audit':
+      bodyHtml = renderHistorianExtractAuditPreview(r);
+      break;
+    case 'primary_extract_margin_audit':
+      bodyHtml = renderPrimaryExtractMarginAuditPreview(r);
+      break;
+    case 'chronological_causal_web':
+      bodyHtml = renderChronologicalCausalWebPreview(r);
+      break;
+    case 'd3_geo_significance_matrix':
+      bodyHtml = renderD3GeoSignificanceMatrixPreview(r, unitId);
+      break;
+    case 'consequence_shockwave_audit':
+      bodyHtml = renderConsequenceShockwaveAuditPreview(r);
+      break;
+    case 'dual_track_living_graph':
+      bodyHtml = renderDualTrackLivingGraphPreview(r);
+      break;
+    case 'paradox_comparison_matrix':
+      bodyHtml = renderParadoxComparisonMatrixPreview(r);
+      break;
+    case 'three_arena_interaction_map':
+      bodyHtml = renderThreeArenaInteractionMapPreview(r);
+      break;
+    case 'myth_reality_sort':
+      bodyHtml = renderMythRealitySortPreview(r);
+      break;
     default:
       bodyHtml = renderGenericThinkingLabFallback(r);
       break;
   }
 
-  const isSolemn = r.archetype === 'solemn_witness';
-  const showLiveLabCta = hasLiveThinkingLab(lesson);
+  const bridgeHtml = (r.evidentialFilter || r.partnerCheck || r.verdictPrompt)
+    ? `<div style="margin-top: 10px; border-top: 1.5px solid #e2e8f0; padding-top: 9px; display: grid; gap: 6px; font-size: 0.8rem; color: #1e293b;">
+         ${r.evidentialFilter ? `<div style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 6px; padding: 6px 9px;">${esc(r.evidentialFilter)}</div>` : ''}
+         ${r.partnerCheck ? `<div style="border-left: 3px solid #0f284e; padding-left: 9px; font-weight: 700;">${esc(r.partnerCheck)}</div>` : ''}
+         ${r.verdictPrompt ? `<div style="background: #fffbeb; border: 1px solid #fcd34d; border-radius: 6px; padding: 7px 10px; font-weight: 700;">${esc(r.verdictPrompt)}</div>` : ''}
+       </div>`
+    : '';
+
+  const isSolemn = r.archetype === 'solemn_witness' || Boolean(r.solemn);
   const hasPdfLinks = Boolean(anchor.lessonPdf || anchor.unitPdf);
   const spreadArg = esc(anchor.taskSpread);
   const pgCount = anchor.lessonPageCount || 4;
@@ -787,12 +1216,12 @@ export function renderKs3ThinkingLabWorkspaceHTML(lesson, unitId, lessonIndex, t
           <h4 class="ks3-tlab-title">${esc(r.title || 'Workbook Deep Thinking Task')}</h4>
           ${
             r.cornellBridge
-              ? `<div class="ks3-tlab-bridge"><i class="fa-solid fa-arrow-right" style="color: ${isSolemn ? '#0f284e' : '#9a3412'}; margin-right: 5px;"></i><strong>Bridge From Cornell Notes (${esc(anchor.notesPages)}):</strong> ${esc(r.cornellBridge)}</div>`
+              ? `<div class="ks3-tlab-bridge"><i class="fa-solid fa-arrow-right" style="color: ${isSolemn ? '#0f284e' : '#9a3412'}; margin-right: 5px;"></i><strong>From Your Notes (${esc(anchor.notesPages)}):</strong> ${esc(r.cornellBridge)}</div>`
               : ''
           }
         </div>
         ${
-          showLiveLabCta || hasPdfLinks
+          hasPdfLinks
             ? `<div class="ks3-tlab-live-actions no-print">
                  ${
                    anchor.lessonPdf
@@ -816,6 +1245,7 @@ export function renderKs3ThinkingLabWorkspaceHTML(lesson, unitId, lessonIndex, t
       </div>
       <div class="ks3-tlab-body">
         ${bodyHtml}
+        ${bridgeHtml}
       </div>
     </div>
   `;

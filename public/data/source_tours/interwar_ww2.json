@@ -1,0 +1,106 @@
+{
+  "unitId": "interwar_ww2",
+  "version": 1,
+  "tours": {
+    "iww2_cf_aldwych_blitz_1940": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Audio Guide (Aldwych 1940)",
+      "matchSourceIds": [
+        "iww2_cf_aldwych_blitz_1940"
+      ],
+      "title": "Aldwych Underground Station Used as an Air-Raid Shelter (October 1940)",
+      "eyebrow": "CENTREFOLD AUDIO GUIDE A • LONDON BLITZ, AUTUMN 1940",
+      "image": "/images/interwar_ww2/l03_banner_tube_shelter_1940.jpg",
+      "audio": "/audio/source_tours/iww2_cf_aldwych_blitz_1940.mp3",
+      "credit": "Imperial War Museums (D 1568) • Ministry of Information Official Photograph, October 1940 (Public Domain)",
+      "durationSec": 46.26,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Aldwych Platform",
+          "startSec": 0.0,
+          "scale": 1.65,
+          "originX": 88,
+          "originY": 32,
+          "subtitle": "Look at the bold Underground sign reading Aldwych on the right wall. By October 1940, London Transport closed this short branch line completely so families could shelter deep beneath London every night while German bombers roared overhead."
+        },
+        {
+          "id": "b2",
+          "label": "2. Home on the Tiled Wall",
+          "startSec": 15.24,
+          "scale": 1.9,
+          "originX": 14,
+          "originY": 58,
+          "subtitle": "Pan across to the left tiled wall. Dozens of winter coats, macintoshes, and dresses hang neatly from makeshift hooks while suitcases sit along the curb, showing how shelterers turned public tunnels into rough nightly bedrooms."
+        },
+        {
+          "id": "b3",
+          "label": "3. Survival vs Comfort",
+          "startSec": 30.08,
+          "scale": 1.8,
+          "originX": 48,
+          "originY": 76,
+          "subtitle": "Drop your eyes to the damp concrete platform below. Families lie packed head-to-foot beside blanketing and theatre posters, reminding us that Ministry cameras framed tidy order—even when nights underground were cramped, noisy, and exhausting."
+        }
+      ],
+      "matchImageSubstrings": [
+        "l03_banner_tube_shelter_1940.jpg"
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the Aldwych station sign, rows of coats hanging on the wall, and suitcases pressed beside sleepers.",
+        "question": "What details in this official 1940 photograph support the idea of calm endurance—and what hardships can you still spot?"
+      }
+    },
+    "iww2_cf_indian_african_1944": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Audio Guide (Burma Coalition 1944)",
+      "matchSourceIds": [
+        "iww2_cf_indian_african_1944"
+      ],
+      "title": "Indian Army Soldiers & 81st West African Division Troops in Training (India, 1944)",
+      "eyebrow": "CENTREFOLD AUDIO GUIDE B • BURMA CAMPAIGN, 1944",
+      "image": "/images/interwar_ww2/l05_b3_indian_west_african_training_1944.jpg",
+      "audio": "/audio/source_tours/iww2_cf_indian_african_1944.mp3",
+      "credit": "Imperial War Museums (IND 2864) • Indian & 81st West African Division Jungle Training, India 1944 (Crown Copyright Expired / Public Domain)",
+      "durationSec": 51.83,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Wide-Brimmed Slouch Hats",
+          "startSec": 0.0,
+          "scale": 1.65,
+          "originX": 52,
+          "originY": 68,
+          "subtitle": "Look first at the soldiers in the foreground wearing wide-brimmed khaki slouch hats. These men belong to the 81st West African Division—volunteers from Nigeria, the Gold Coast, Sierra Leone, and the Gambia preparing for brutal jungle fighting in Burma."
+        },
+        {
+          "id": "b2",
+          "label": "2. Standing Shoulder to Shoulder",
+          "startSec": 16.99,
+          "scale": 1.9,
+          "originX": 38,
+          "originY": 28,
+          "subtitle": "Shift just behind them to spot white turbans worn by Indian Army soldiers standing side by side at the same canteen counter. Two and a half million Indian volunteers and over half a million African soldiers formed the backbone of General Slim’s Fourteenth Army."
+        },
+        {
+          "id": "b3",
+          "label": "3. Victory & Independence",
+          "startSec": 33.43,
+          "scale": 1.75,
+          "originX": 74,
+          "originY": 26,
+          "subtitle": "Step back to take in slung rifles, worn uniforms, and shared smiles. After fighting side by side to defeat Imperial Japan at Kohima and Imphal in 1944, returning soldiers carried home fresh resolve to demand freedom from colonial rule itself."
+        }
+      ],
+      "matchImageSubstrings": [
+        "l05_b3_indian_west_african_training_1944.jpg"
+      ],
+      "watchQuestion": {
+        "watchCue": "Focus on the turbans beside the wide-brimmed bush hats, slung rifles, and the supply stall behind.",
+        "question": "Why does this 1944 photograph directly overturn the common claim that Britain fought the Second World War alone?"
+      }
+    }
+  }
+}

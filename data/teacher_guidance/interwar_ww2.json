@@ -1,0 +1,95 @@
+{
+  "unit_id": "interwar_ww2",
+  "unit_title": "Interwar Dictatorships & The Second World War (1919–1945)",
+  "unit_overview": {
+    "curriculum_focus": "KS3 National Curriculum: Challenges for Britain, Europe and the wider world 1901 to the present day (Interwar Dictatorships, Appeasement, 1940 Survival & Blitz, Global Turning Points, Empire & Commonwealth Contribution, and the Pacific Atomic End leading into 1945 Cold War).",
+    "disciplinary_threads": "Similarity & Difference, Historical Interpretations, Evidential Enquiry (Propaganda vs Private Diaries), Multi-Causal Turning Points, Historical Significance & Global Scale, and Consequence.",
+    "non_specialist_summary": "This six-enquiry Year 9 course bridges the gap between the 1919 Treaty of Versailles and the 1945 Cold War without duplicating either GCSE Weimar depth or The Shoah unit. Pupils move cleanly from European democracy’s collapse and the appeasement debate through 1940’s air/codebreaking shield, interlocking global fronts, 2.5 million Commonwealth volunteers, and the solemn human and superpower legacy of Hiroshima and Potsdam."
+  },
+  "lessons": {
+    "lesson_1": {
+      "curriculum_link": "Enquiry 1: Democracy vs Dictatorship in Interwar Europe (1919–1933)",
+      "hinge_question": "Why did dictatorships triumph—and tighten their grip—across interwar Europe?",
+      "hinge_guidance": "This opening Year 9 enquiry compares how democratic institutions buckled across post-1919 Europe—contrasting Fascist Italy, Stalin’s USSR, and Weimar’s collapse into Nazi dictatorship without duplicating full GCSE Weimar depth.",
+      "misconceptions": [
+        {
+          "misconception": "Pupils isolate single dramatic events instead of connecting economic, military, and diplomatic causes.",
+          "correction": "Use the facing Right-Page organiser to map how long-term pressures interacted with turning points."
+        }
+      ],
+      "send_adaptation": "Use the single-page Lesson Notes alongside the worked Stage 1 example on Enquiry 1, then use the facing Right-Page task and 1-line Partner Check before drafting on pp. 14–15 or in exercise books.",
+      "stretch_challenge": "Why did conservative ministers believe they could control Hitler on 30 January 1933?",
+      "safeguarding_impartiality": null
+    },
+    "lesson_2": {
+      "curriculum_link": "Enquiry 2: Appeasement & The Road to War (1933–1939)",
+      "hinge_question": "Was appeasement a fatal mistake or a desperate gamble for time?",
+      "hinge_guidance": "Enquiry 2 invites Year 9 pupils to interrogate the classic historiography of appeasement: comparing early “Guilty Men” condemnation against modern archival evidence of British military weakness and Dominion reluctance.",
+      "misconceptions": [
+        {
+          "misconception": "Pupils isolate single dramatic events instead of connecting economic, military, and diplomatic causes.",
+          "correction": "Use the facing Right-Page organiser to map how long-term pressures interacted with turning points."
+        }
+      ],
+      "send_adaptation": "Use the single-page Lesson Notes alongside the worked Stage 1 example on Enquiry 1, then use the facing Right-Page task and 1-line Partner Check before drafting on pp. 14–15 or in exercise books.",
+      "stretch_challenge": "Why did Stalin sign a non-aggression pact with Hitler in August 1939?",
+      "safeguarding_impartiality": null
+    },
+    "lesson_3": {
+      "curriculum_link": "Enquiry 3: 1940 Survival, Battle of Britain & The Blitz (1940–1941)",
+      "hinge_question": "How did Britain survive 1940—and did the \"Blitz Spirit\" really unite the nation?",
+      "hinge_guidance": "Steps sharply above KS2 Home Front coverage by evaluating how military technology (Chain Home radar, WAAF, Polish pilots), intelligence (Bletchley Park), and civilian society (Mass Observation vs MoI censorship) interacted in 1940–1941.",
+      "misconceptions": [
+        {
+          "misconception": "Pupils assume British civilians experienced uniform cheerful unity throughout the 1940 Blitz.",
+          "correction": "Pair Churchill’s 11 Sept 1940 broadcast with the Aldwych Tube photograph (Source 2) and Mass Observation diaries (Source D) to show resilience alongside sharp class divisions."
+        }
+      ],
+      "send_adaptation": "Use the single-page Lesson Notes alongside the worked Stage 1 example on Enquiry 1, then use the facing Right-Page task and 1-line Partner Check before drafting on pp. 14–15 or in exercise books.",
+      "stretch_challenge": "Why was Bletchley Park’s Enigma breakthrough kept secret until the 1970s?",
+      "safeguarding_impartiality": null
+    },
+    "lesson_4": {
+      "curriculum_link": "Enquiry 4: Global Turning Points — Stalingrad, El Alamein & D-Day (1941–1944)",
+      "hinge_question": "Why was the war decided at Stalingrad, El Alamein, and Normandy?",
+      "hinge_guidance": "Traces the interconnected global turning points of 1941–1945 (Barbarossa, El Alamein, Atlantic, Stalingrad, D-Day) while explicitly signposting The Shoah unit so pupils see the link without lesson duplication.",
+      "misconceptions": [
+        {
+          "misconception": "Pupils isolate single dramatic events instead of connecting economic, military, and diplomatic causes.",
+          "correction": "Use the facing Right-Page organiser to map how long-term pressures interacted with turning points."
+        }
+      ],
+      "send_adaptation": "Use the single-page Lesson Notes alongside the worked Stage 1 example on Enquiry 1, then use the facing Right-Page task and 1-line Partner Check before drafting on pp. 14–15 or in exercise books.",
+      "stretch_challenge": "If Stalingrad caused four-fifths of German army losses, why was D-Day still crucial in 1944?",
+      "safeguarding_impartiality": null
+    },
+    "lesson_5": {
+      "curriculum_link": "Enquiry 5: Global Empire & Commonwealth Forces in WWII (1939–1945)",
+      "hinge_question": "Why could Britain not have won without the Empire and Commonwealth?",
+      "hinge_guidance": "Decentres a purely Eurocentric WWII narrative by foregrounding Indian, West and East African, Caribbean, Canadian, and ANZAC service alongside wartime strain (Quit India, Bengal Famine) and 1947–1948 decolonisation.",
+      "misconceptions": [
+        {
+          "misconception": "Pupils believe Britain stood completely “alone” in 1940–1941 without global forces.",
+          "correction": "Highlight the 2.5 million Indian volunteers, 500,000 African soldiers, 1 million Canadians, ANZACs, and 10,000 Caribbean aircrew and workers."
+        }
+      ],
+      "send_adaptation": "Use the single-page Lesson Notes alongside the worked Stage 1 example on Enquiry 1, then use the facing Right-Page task and 1-line Partner Check before drafting on pp. 14–15 or in exercise books.",
+      "stretch_challenge": "How did wartime RAF service link Caribbean veterans directly to post-war British civil rights?",
+      "safeguarding_impartiality": null
+    },
+    "lesson_6": {
+      "curriculum_link": "Enquiry 6: The Pacific War, Hiroshima & 1945 Aftermath (1941–1945)",
+      "hinge_question": "Did the atomic bomb end the Second World War—or trigger the Cold War?",
+      "hinge_guidance": "Solemn concluding enquiry examining the Pacific War (1941–1945), the human reality of Hiroshima and Nagasaki through Hibakusha testimony, the historical debate on Japan’s surrender, and the 1945 handover into the Year 9 Cold War unit.",
+      "misconceptions": [
+        {
+          "misconception": "Pupils isolate single dramatic events instead of connecting economic, military, and diplomatic causes.",
+          "correction": "Use the facing Right-Page organiser to map how long-term pressures interacted with turning points."
+        }
+      ],
+      "send_adaptation": "Use the single-page Lesson Notes alongside the worked Stage 1 example on Enquiry 1, then use the facing Right-Page task and 1-line Partner Check before drafting on pp. 14–15 or in exercise books.",
+      "stretch_challenge": "Why did Truman’s Potsdam hint about a “new weapon” fail to force Stalin out of Eastern Europe?",
+      "safeguarding_impartiality": "Maintain a solemn, dignified classroom register when studying Hiroshima, Nagasaki, and Setsuko Thurlow’s testimony—no timers or competitive games on Enquiry 6."
+    }
+  }
+}

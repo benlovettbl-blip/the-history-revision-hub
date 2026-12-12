@@ -67,6 +67,9 @@ function checkUrl(url, sourceFile) {
       exists = true;
     }
   }
+  if (!exists && !path.extname(targetPath) && fs.existsSync(`${targetPath}.html`)) {
+    exists = true;
+  }
   if (!exists && cleanUrl === '/index.html' && fs.existsSync(path.join(ROOT_DIR, 'index.html'))) {
     exists = true;
   }

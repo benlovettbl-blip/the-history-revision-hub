@@ -126,6 +126,16 @@ export const UNIT_TITLE_REGISTRY = {
     shortTitle: 'The Great War',
     stage: 'ks3',
   },
+  interwar_ww2: {
+    title: 'Interwar Dictatorships & The Second World War (1919–1945)',
+    shortTitle: 'Interwar & WWII',
+    stage: 'ks3',
+  },
+  medieval_world_connected: {
+    title: 'The Medieval World Connected (c. 900–1500)',
+    shortTitle: 'The Medieval World Connected',
+    stage: 'ks3',
+  },
   the_shoah: {
     title: 'The Shoah (1933–1948)',
     shortTitle: 'The Shoah',

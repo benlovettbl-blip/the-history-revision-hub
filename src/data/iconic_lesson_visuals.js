@@ -633,6 +633,84 @@ export const ICONIC_LESSON_VISUALS = {
     },
   },
 
+  interwar_ww2: {
+    l1_collapse_of_democracy: {
+      cardImage: "/images/interwar_ww2/l01_banner_march_on_rome_1922.jpg",
+      cardPosition: "center 35%",
+      heroCameo: "/images/interwar_ww2/ki_mussolini.jpg",
+      cameoAlt: "Benito Mussolini (1883–1945), founder of Italian Fascism who seized power after the October 1922 March on Rome and ended multi-party democracy in Italy",
+    },
+    l2_appeasement_road_to_war: {
+      cardImage: "/images/interwar_ww2/l02_banner_anschluss_vienna_1938.jpg",
+      cardPosition: "center 35%",
+      heroCameo: "/images/interwar_ww2/ki_chamberlain.jpg",
+      cameoAlt: "Neville Chamberlain (1869–1940), British Prime Minister who signed the September 1938 Munich Agreement seeking peace while accelerating Radar and Spitfire production",
+    },
+    l3_1940_survival_and_blitz: {
+      cardImage: "/images/interwar_ww2/l03_b3_spitfire_raf.jpg",
+      cardPosition: "center 40%",
+      heroCameo: "/images/interwar_ww2/ki_churchill.jpg",
+      cameoAlt: "Winston Churchill (1874–1965), Prime Minister from May 1940 whose leadership forged an All-Party Coalition during Dunkirk, the Battle of Britain, and the Blitz",
+    },
+    l4_global_turning_points: {
+      cardImage: "/images/interwar_ww2/l04_b4_dday_normandy_1944.jpg",
+      cardPosition: "center 40%",
+      heroCameo: "/images/interwar_ww2/ki_alan_turing.jpg",
+      cameoAlt: "Alan Turing (1912–1954), Bletchley Park mathematician whose Bombe machines broke German Enigma ciphers and helped Allied convoys survive the 1943 Atlantic crisis",
+    },
+    l5_empire_commonwealth_victory: {
+      cardImage: "/images/interwar_ww2/l05_banner_indian_army_burma_1944.jpg",
+      cardPosition: "center 35%",
+      heroCameo: "/images/interwar_ww2/ki_haile_selassie.jpg",
+      cameoAlt: "Emperor Haile Selassie I of Ethiopia (1892–1975), whose country was liberated in 1941 alongside East African, West African, and Indian Allied troops",
+    },
+    l6_pacific_atomic_aftermath: {
+      cardImage: "/images/interwar_ww2/l06_b5_yalta_big_three_1945.jpg",
+      cardPosition: "center 30%",
+      heroCameo: "/images/interwar_ww2/ki_noor_inayat_khan.jpg",
+      cameoAlt: "Noor Inayat Khan GC (1914–1944), SOE radio operator and descendant of Tipu Sultan who served clandestinely in occupied Paris until her execution at Dachau",
+    },
+  },
+
+  medieval_world_connected: {
+    l1_baghdad_cairo_cordoba: {
+      cardImage: "/images/medieval_world_connected/l01_b1_hariri_baghdad_library.jpg",
+      cardPosition: "center 35%",
+      heroCameo: "/images/medieval_world_connected/l01_b4_astrolabe_met.jpg",
+      cameoAlt: "Brass Islamic planispheric astrolabe used across Baghdad, Cairo, and Al-Andalus to measure stars, time, and mathematical latitude (Met, CC0)",
+    },
+    l2_silk_roads_indian_ocean: {
+      cardImage: "/images/medieval_world_connected/l02_b3_hulagu_baghdad_1258.jpg",
+      cardPosition: "center 35%",
+      heroCameo: "/images/medieval_world_connected/l02_src_c_mongol_paiza_met.jpg",
+      cameoAlt: "Yuan dynasty iron-and-silver safe-conduct pass (paiza) inscribed in Phakpa script protecting travellers across the Pax Mongolica (Met 1993.256, CC0)",
+    },
+    l3_first_crusade_1095_1099: {
+      cardImage: "/images/medieval_world_connected/l03_b4_crusaders_embarking.jpg",
+      cardPosition: "center 40%",
+      heroCameo: "/images/medieval_world_connected/l03_src_b_alexios_komnenos.jpg",
+      cameoAlt: "Twelfth-century Vatican manuscript miniature of Byzantine Emperor Alexios I Komnenos, whose 1095 appeal triggered unforeseen consequences (Vat.gr.666, PD)",
+    },
+    l4_crusader_states_coexistence: {
+      cardImage: "/images/medieval_world_connected/l04_b1_melisende_psalter_bl.jpg",
+      cardPosition: "center 40%",
+      heroCameo: "/images/medieval_world_connected/l04_src_e_shajar_al_durr_dinar.jpg",
+      cameoAlt: "Gold dinar minted in Cairo in 1250 for Sultan Shajar al-Durr (‘Queen of the Muslims’), whose Mamluk forces defeated Louis IX and ended Outremer (PD)",
+    },
+    l5_mansa_musa_mali_timbuktu: {
+      cardImage: "/images/medieval_world_connected/l05_b4_djinguereber_mosque.jpg",
+      cardPosition: "center 40%",
+      heroCameo: "/images/medieval_world_connected/l05_src_e_catalan_musa_detail.jpg",
+      cameoAlt: "Detail of Mansa Musa crowned and enthroned with gold nugget on Abraham Cresques’s Catalan Atlas, c. 1375 (BnF, PD)",
+    },
+    l6_connected_worlds_before_1500: {
+      cardImage: "/images/medieval_world_connected/l06_b3_benin_oba_head_met.jpg",
+      cardPosition: "center 30%",
+      heroCameo: "/images/medieval_world_connected/l06_src_b_kilwa_coins.jpg",
+      cameoAlt: "Medieval Swahili Coast coins of the Kilwa Sultanate linking Great Zimbabwe gold to Red Sea, Indian, and Chinese trade routes (CC BY-SA 4.0)",
+    },
+  },
+
   first_british_empire: {
     lesson_1: {
       cardImage: "/images/ks3_fbe/fbe_l1_card_clive_mir_jafar_plassey_hayman.jpg",

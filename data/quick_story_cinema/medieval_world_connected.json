@@ -1,0 +1,2251 @@
+{
+  "unitId": "medieval_world_connected",
+  "version": 2,
+  "lessons": [
+    {
+      "lessonId": "l1_baghdad_cairo_cordoba",
+      "num": "01",
+      "shortTitle": "Baghdad, Cairo & Córdoba",
+      "takeaway": "Even as the Abbasid caliphate broke into rival courts in Baghdad, Fatimid Cairo, and Umayyad Córdoba, one Arabic scholarly tongue, cheap rag paper, and cross-faith merchant trust kept ideas and trade thriving.",
+      "cover": {
+        "title": "Why Did Ideas & Trade Flourish Across Three Rival Cities?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Why did ideas and trade flourish across Baghdad, Cairo and Córdoba even as political power fractured?",
+        "hookSub": "Press Play to step inside Baghdad’s thirteenth-century bookshops, Fatimid workshops in Cairo, and Córdoba’s palace library as rival caliphs unwittingly built one connected world.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Scholars seated beneath shelves of bound books in a 1237 Iraqi manuscript of al-Hariri’s Maqamat (BnF MS Arabe 5847, Public Domain).",
+        "image": "/images/medieval_world_connected/l01_b1_hariri_baghdad_library.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Political Split",
+          "date": "c. 900–969",
+          "top": {
+            "kicker": "ONE EMPIRE FRACTURES",
+            "title": "Abbasid Baghdad Weakens",
+            "sub": "Distant governors kept taxes; **Buyid generals took command in 945**",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "THREE RIVAL CALIPHATES",
+            "title": "Baghdad, Córdoba & Cairo",
+            "sub": "Umayyads in **929** and Fatimids in **969** claimed leadership",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Paper Revolution",
+          "date": "c. 950–1050",
+          "kicker": "RAG PAPER & BOOK MARKETS",
+          "num": "100+",
+          "sub": "Paper booksellers lining **one street in Baghdad**",
+          "tone": "blue",
+          "bullets": [
+            "Cheap rag paper replaced costly **animal parchment**",
+            "Arabic became a **shared written language** from Spain to Central Asia"
+          ]
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Fatimid Cairo",
+          "date": "Founded 969",
+          "kicker": "LUXURY TRADE & WORKSHOPS",
+          "num": "2 Engines",
+          "sub": "Cairo linked Red Sea spices to **Mediterranean ships**",
+          "tone": "gold",
+          "actions": [
+            {
+              "label": "1 · AL-AZHAR & BOOKS",
+              "title": "Grand Mosque & College",
+              "sub": "Rival Fatimid caliphs funded **law, astronomy, and silk robes**",
+              "tone": "blue"
+            },
+            {
+              "label": "2 · MIXED WORKSHOPS",
+              "title": "Lustreware & Tiraz Silk",
+              "sub": "Potters like **Muslim ibn al-Dahhan** signed luxury bowls for sale",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "clash",
+          "badge": "Al-Andalus",
+          "date": "929–1031",
+          "top": {
+            "kicker": "WESTERN EUROPE",
+            "title": "Small Towns & Feudal Courts",
+            "sub": "Most northern realms had **few paved streets or urban libraries**",
+            "tone": "blue"
+          },
+          "pill": "CONTRAST",
+          "bottom": {
+            "kicker": "UMAYYAD CÓRDOBA",
+            "title": "Library Metropolis",
+            "sub": "Paved streets, brass lamps, and **scholar Lubna of Córdoba**",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "Bridges Across Rivals",
+          "date": "c. 980–1060",
+          "rows": [
+            {
+              "kicker": "SHARED LANGUAGE",
+              "title": "Arabic Across Borders",
+              "sub": "Scholars carried **astrolabes and geometry** between rivals",
+              "tone": "blue"
+            },
+            {
+              "kicker": "CROSS-CULTURAL SCIENCE",
+              "title": "Al-Biruni in India (c. 1030)",
+              "sub": "Studied **Sanskrit astronomy** and tested Earth’s circumference",
+              "tone": "gold"
+            },
+            {
+              "kicker": "PAPER LETTERS",
+              "title": "Cairo Genizah Network",
+              "sub": "Jewish merchant **Nahray ibn Nissim** pooled ships with Muslims",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Historical Verdict",
+          "date": "c. 900–1100",
+          "cards": [
+            {
+              "kicker": "RIVAL PATRONAGE",
+              "title": "Competition Raised Standards",
+              "sub": "Three courts vied to hire the finest **poets and scientists**",
+              "stat": "3 COURTS",
+              "tone": "gold"
+            },
+            {
+              "kicker": "CHEAP PAPER + ARABIC",
+              "title": "Knowledge Travelled Fast",
+              "sub": "Ideas crossed borders through **rag paper and astrolabes**",
+              "stat": "SHARED TONGUE",
+              "tone": "blue"
+            },
+            {
+              "kicker": "VERDICT",
+              "title": "Fractured Power, United World",
+              "sub": "Political disunity did not stop **urban wealth and trust**",
+              "stat": "GENIZAH PROOF",
+              "tone": "blue",
+              "bullets": [
+                "Non-European cities set **medieval scientific standards**"
+              ]
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Baghdad’s Bookshops, c. 950",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "curatorial-close",
+          "image": "/images/medieval_world_connected/l01_b1_hariri_baghdad_library.jpg",
+          "caption": "Scholars seated beneath shelves of bound books in al-Hariri’s Maqamat (BnF MS Arabe 5847, Public Domain).",
+          "sourceTag": "ABBASID BAGHDAD · BOOK STREET",
+          "sourceMeta": "Arabic manuscripts & rag paper",
+          "graphicIdx": 0,
+          "scale": 1,
+          "originX": 50,
+          "originY": 44,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.65,
+          "pauseAfterSec": 0.35,
+          "text": "Baghdad, around 950. Regional generals have stripped the Abbasid caliph of army power—yet over a hundred booksellers pack this street, so why did ideas and trade flourish across three rival Islamic cities?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Shelves of Paper Books",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "curatorial-close",
+          "image": "/images/medieval_world_connected/l01_b1_hariri_baghdad_library.jpg",
+          "caption": "Close view of bound Arabic codices stacked neatly behind debating scholars.",
+          "sourceTag": "CLOSE EYE · RAG PAPER",
+          "sourceMeta": "Cheaper books multiply readers",
+          "graphicIdx": 1,
+          "scale": 1.6,
+          "originX": 52,
+          "originY": 30,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "Look up at those shelves. <short pause> Paper made from linen rags cost far less than animal skin. Even as Baghdad’s caliphs lost tax silver, scholars kept copying medicine, maths, and star charts."
+        },
+        {
+          "id": "b2",
+          "label": "3. Fatimid Cairo on the Nile",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "calm-historian",
+          "image": "/images/medieval_world_connected/l01_b2_al_azhar_cairo.jpg",
+          "caption": "Al-Azhar Mosque in Cairo, founded shortly after the Fatimid conquest of Egypt in 969.",
+          "sourceTag": "FATIMID CAIRO · FOUNDED 969",
+          "sourceMeta": "Rival Shia caliphate & Al-Azhar",
+          "graphicIdx": 2,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 46,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "In 969, Shia Fatimid rulers conquered Egypt and raised Cairo to rival Baghdad. Ships carried Red Sea spices into Fustat markets, where master potters signed gold-shine lustreware bowls and weavers stitched royal silk.",
+          "midImage": "/images/medieval_world_connected/l01_src_e_fatimid_eagle_bowl_met.jpg",
+          "midSourceTag": "FATIMID LUSTREWARE · c. 1000",
+          "midSourceMeta": "Signed ceramic craftsmanship, Cairo",
+          "midCaption": "Fatimid lustreware Bowl with Eagle signed by Muslim ibn al-Dahhan, c. 1000 CE (Met 63.178.1, CC0)."
+        },
+        {
+          "id": "b3",
+          "label": "4. Umayyad Córdoba’s Libraries",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "curatorial-close",
+          "image": "/images/medieval_world_connected/l01_banner_mezquita_cordoba.jpg",
+          "caption": "Horse-shoe arches of Córdoba’s Great Mosque built at the heart of Umayyad Al-Andalus.",
+          "sourceTag": "UMAYYAD CÓRDOBA · 929–1031",
+          "sourceMeta": "Caliphate of Al-Andalus",
+          "graphicIdx": 3,
+          "scale": 1.18,
+          "originX": 50,
+          "originY": 48,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "Meanwhile in Al-Andalus, Umayyad rulers declared a third caliphate in 929. Córdoba boasted paved roads, running baths, and vast royal libraries where freed palace scholar Lubna earned praise for poetry and maths."
+        },
+        {
+          "id": "b4",
+          "label": "5. Silk, Gold & Royal Courts",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "calm-historian",
+          "image": "/images/medieval_world_connected/l01_b3_tiraz_met.jpg",
+          "caption": "Eleventh-century Fatimid tiraz silk and linen textile woven in Egypt (Met 31.106.66, CC0).",
+          "sourceTag": "FATIMID TEXTILES · MET CC0",
+          "sourceMeta": "Silk & linen prestige cloth",
+          "graphicIdx": 2,
+          "scale": 1.32,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "Rivalry actually sharpened patronage. Each caliph wanted finer tiraz textiles, carved ivory pyxides, and illuminated manuscripts—like the gold-inked Blue Qur’an—to outshine rival capitals across the Mediterranean."
+        },
+        {
+          "id": "b5",
+          "label": "6. Pocket Instruments & Al-Biruni",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "curatorial-close",
+          "image": "/images/medieval_world_connected/l01_b4_astrolabe_met.jpg",
+          "caption": "Brass Islamic planispheric astrolabe used to measure star angles, time, and direction (Met, CC0).",
+          "sourceTag": "ARABIC SCIENCE · ASTROLABE",
+          "sourceMeta": "Shared geometry & astronomy",
+          "graphicIdx": 4,
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 45,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "Follow this brass astrolabe. <short pause> Around 1030, Persian scholar Al-Biruni travelled to northern India, learned Sanskrit star lore, and measured Earth’s size by testing real observations instead of copying old errors."
+        },
+        {
+          "id": "b6",
+          "label": "7. Paper Trust in Fustat",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "calm-historian",
+          "image": "/images/medieval_world_connected/l01_src_c_cairo_genizah.jpg",
+          "caption": "Medieval Judaeo-Arabic letter preserved in Cairo’s Ben Ezra Synagogue Genizah (Public Domain).",
+          "sourceTag": "CAIRO GENIZAH · c. 1060",
+          "sourceMeta": "Nahray ibn Nissim’s merchant network",
+          "graphicIdx": 4,
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 46,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "Merchants needed the same trust. Around 1060, Jewish scholar-trader Nahray ibn Nissim received letters from Sicily, Tunisia, and Jerusalem—showing Jewish, Muslim, and Christian partners sharing ships and Fatimid courts."
+        },
+        {
+          "id": "b7",
+          "label": "8. Luxury Trade From Afar",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "curatorial-close",
+          "image": "/images/medieval_world_connected/l01_src_b_pyxis_met.jpg",
+          "caption": "Carved elephant ivory pyxis from the Met Islamic collection (CC0).",
+          "sourceTag": "CARVED IVORY PYXIS · MET CC0",
+          "sourceMeta": "African ivory carved in Islamic workshops",
+          "graphicIdx": 4,
+          "scale": 1.3,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "Notice what sits inside those workshops: African elephant ivory carved into palace boxes and Tunisian indigo manuscripts. Political borders divided armies, never the flow of raw goods, skills, and craftspeople.",
+          "midImage": "/images/medieval_world_connected/l01_b5_blue_quran_met.jpg",
+          "midSourceTag": "BLUE QUR’AN FOLIO · MET CC0",
+          "midSourceMeta": "North African calligraphic art",
+          "midCaption": "Gold-on-indigo parchment folio from the Blue Qur’an tradition (Met 2004.88, CC0)."
+        },
+        {
+          "id": "b8",
+          "label": "9. Pulling Back Across Dar al-Islam",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "calm-historian",
+          "image": "/images/medieval_world_connected/l01_b1_hariri_baghdad_library.jpg",
+          "caption": "Full scene of medieval Baghdad scholarship anchored in shared Arabic paper culture.",
+          "sourceTag": "SYNTHESIS · THREE CAPITALS",
+          "sourceMeta": "Polycentric medieval world",
+          "graphicIdx": 5,
+          "scale": 1,
+          "originX": 50,
+          "originY": 44,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "Step back to Baghdad’s shelves. Neither Baghdad, Cairo, nor Córdoba ruled the world alone—instead, competition between rivals multiplied universities, bookshops, and merchant guilds from Spain to India."
+        },
+        {
+          "id": "b9",
+          "label": "10. Verdict: Connected Without One Ruler",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "curatorial-close",
+          "image": "/images/medieval_world_connected/l01_banner_mezquita_cordoba.jpg",
+          "caption": "Córdoba’s Great Mosque arches symbolising tenth-century Mediterranean cultural reach.",
+          "sourceTag": "HISTORICAL VERDICT",
+          "sourceMeta": "Ideas & trade outlasted unity",
+          "graphicIdx": 5,
+          "scale": 1,
+          "originX": 50,
+          "originY": 48,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "Between 900 and 1100, shared Arabic script, cheap rag paper, and multi-faith trading law held rivals together. <short pause> Next, we follow those ships and camel trails east toward Song China."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Why did books and science spread much faster across Baghdad, Cairo, and Córdoba than in earlier centuries?",
+          "opts": [
+            "Printing presses with metal type existed in every mosque",
+            "Cheap rag paper and one shared Arabic written tongue linked rival cities",
+            "All three cities obeyed a single king living in Jerusalem"
+          ],
+          "ans": 1,
+          "fb": "Rag paper cost far less than parchment, and Arabic acted as a common scientific and commercial script across rival courts."
+        },
+        {
+          "q": "What do the Cairo Genizah letters to Nahray ibn Nissim (c. 1060) prove?",
+          "opts": [
+            "Jewish, Muslim, and Christian merchants trusted one another across Mediterranean sea lanes",
+            "Fatimid Egypt banned foreign ships from entering the Nile Delta",
+            "Merchants traded only in gold coins and refused paper contracts"
+          ],
+          "ans": 0,
+          "fb": "The Genizah paper letters show cross-faith partnerships sharing Muslim ships, market news, and Fatimid legal courts."
+        },
+        {
+          "q": "Who praised Lubna of Córdoba for mathematics, grammar, and poetry in the Umayyad palace?",
+          "opts": [
+            "Twelfth-century Andalusi biographer Ibn Bashkuwal",
+            "Venetian traveller Marco Polo",
+            "Byzantine princess Anna Komnene"
+          ],
+          "ans": 0,
+          "fb": "Ibn Bashkuwal’s biographical dictionary (Kitab al-Sila) records tenth-century traditions praising Lubna’s scholarship in the palace."
+        }
+      ]
+    },
+    {
+      "lessonId": "l2_silk_roads_indian_ocean",
+      "num": "02",
+      "shortTitle": "Highways of Silk, Silver & Ideas",
+      "takeaway": "Medieval Eurasian and Indian Ocean exchange was never one single silk highway—it ran on overland relays, monsoon sea lanes, Mongol paiza safety, Asian envoys like Rabban Bar Sauma, and unintended disease transmission.",
+      "cover": {
+        "title": "Does Medieval Eurasian Exchange Deserve the Name “The Silk Road”?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Does the medieval Eurasian and Indian Ocean network deserve the name “The Silk Road”?",
+        "hookSub": "Press Play to board an Indian Ocean dhow in 1237, examine a South-at-top world map, and test how Mongol terror and Mongol peace reshaped Eurasia.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Indian Ocean sailing vessel manned by sailors and captain in al-Hariri’s 1237 Maqamat manuscript (BnF MS Arabe 5847, Public Domain).",
+        "image": "/images/medieval_world_connected/l02_banner_maqamat_dhow_ship.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Testing the Name",
+          "date": "1877 vs 1000",
+          "top": {
+            "kicker": "MODERN LABEL (1877)",
+            "title": "One “Silk Road” Highway?",
+            "sub": "Pictures European caravans buying **luxury Chinese silk robes**",
+            "tone": "red"
+          },
+          "connector": "≠",
+          "bottom": {
+            "kicker": "MEDIEVAL REALITY",
+            "title": "Relays & Everyday Goods",
+            "sub": "Camels stopped at **caravanserais** carrying horses, paper & white silk cash",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Monsoon Oceans",
+          "date": "1154–1225",
+          "kicker": "SEA LANES OUTWEIGH CAMELS",
+          "num": "2 Witnesses",
+          "sub": "Ships moved heavier cargo across the **Indian Ocean**",
+          "tone": "blue",
+          "actions": [
+            {
+              "label": "1 · AL-IDRISI (1154)",
+              "title": "Tabula Rogeriana World Map",
+              "sub": "Muslim geographer mapped **African & Asian seas** for Sicily’s Norman king",
+              "tone": "gold"
+            },
+            {
+              "label": "2 · ZHAO RUGUA (1225)",
+              "title": "Song Maritime Customs",
+              "sub": "Listed **East African ivory, frankincense, and pearls** reaching China",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "clash",
+          "badge": "The Mongol Paradox",
+          "date": "1258–1320",
+          "top": {
+            "kicker": "DEVASTATION AT BAGHDAD",
+            "title": "1258 Siege & Massacre",
+            "sub": "Hulagu Khan shattered **Abbasid palaces, canals, and libraries**",
+            "tone": "red"
+          },
+          "pill": "YET",
+          "bottom": {
+            "kicker": "PAX MONGOLICA",
+            "title": "Paiza Safe-Conduct Law",
+            "sub": "Mongol iron-and-silver passes **guarded envoys from China to Europe**",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "Two-Way Envoys",
+          "date": "1271–1288",
+          "top": {
+            "kicker": "WEST TO EAST",
+            "title": "Marco Polo to Yuan China",
+            "sub": "Venetian merchant reached Kublai Khan’s court (**scholars debate details**)",
+            "tone": "gold"
+          },
+          "connector": "⇄",
+          "bottom": {
+            "kicker": "EAST TO WEST",
+            "title": "Rabban Bar Sauma (1287–88)",
+            "sub": "Beijing monk carried Mongol letters to **Rome, Paris, and Edward I**",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "Invisible Cargo",
+          "date": "1224–1350",
+          "rows": [
+            {
+              "kicker": "SCIENCE & MEDICINE",
+              "title": "Arabic Dioscorides (1224)",
+              "sub": "Classical Greek botany **translated and illustrated across Iraq**",
+              "tone": "blue"
+            },
+            {
+              "kicker": "CHINESE INVENTIONS",
+              "title": "Gunpowder, Paper & Compass",
+              "sub": "Eurasian technologies travelled west along **Mongol corridors**",
+              "tone": "gold"
+            },
+            {
+              "kicker": "DEADLY CONSEQUENCE",
+              "title": "The Black Death (1340s)",
+              "sub": "Plague germs rode caravans and **grain ships to Cairo and England**",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "evaluation",
+          "badge": "Historical Verdict",
+          "date": "c. 900–1350",
+          "cards": [
+            {
+              "kicker": "WHAT “SILK ROAD” HIDES",
+              "title": "Monsoon Seas & Local Relays",
+              "sub": "Ships carried **far more tonnage** than desert camels",
+              "stat": "SEA NETWORKS",
+              "tone": "blue"
+            },
+            {
+              "kicker": "TWO-WAY TRAFFIC",
+              "title": "Asian Eyes on England",
+              "sub": "Rabban Bar Sauma met **Edward I in Bordeaux** before 1300",
+              "stat": "1288 ENVOY",
+              "tone": "gold"
+            },
+            {
+              "kicker": "VERDICT",
+              "title": "Plural Web, Not One Road",
+              "sub": "Historian Valerie Hansen proves **network of paths and oceans** fits best",
+              "stat": "PLURAL WEB",
+              "tone": "blue",
+              "bullets": [
+                "Trade brought both **scientific leaps and the Black Death**"
+              ]
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Indian Ocean Dhow, 1237",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "curatorial-close",
+          "image": "/images/medieval_world_connected/l02_banner_maqamat_dhow_ship.jpg",
+          "caption": "Arab merchant sailing ship manned by sailors and captain in al-Hariri’s 1237 Maqamat (Public Domain).",
+          "sourceTag": "INDIAN OCEAN DHOW · 1237",
+          "sourceMeta": "Maritime highways beyond desert camels",
+          "graphicIdx": 0,
+          "scale": 1,
+          "originX": 50,
+          "originY": 45,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.65,
+          "pauseAfterSec": 0.35,
+          "text": "Indian Ocean, 1237. Sailors haul ropes aboard an Arab dhow loaded with spices and pottery—challenging every cliché that calls medieval trade “The Silk Road”, a phrase nobody used until 1877."
+        },
+        {
+          "id": "b1",
+          "label": "2. Relays & White-Silk Money",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "curatorial-close",
+          "image": "/images/medieval_world_connected/l02_b2_camel_traveller_hariri.jpg",
+          "caption": "Camel traveller crossing desert sands in al-Hariri’s 1237 Maqamat (BnF MS Arabe 5847, Public Domain).",
+          "sourceTag": "CLOSE EYE · OASIS RELAYS",
+          "sourceMeta": "Short hops between caravanserais",
+          "graphicIdx": 0,
+          "scale": 1.35,
+          "originX": 48,
+          "originY": 46,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "Look closely at overland caravans. <short pause> Few merchants walked all the way from China to Europe. Goods hopped between oasis towns—horses, jade, paper, and plain bolts of white silk used like cash."
+        },
+        {
+          "id": "b2",
+          "label": "3. Mapping Seas in 1154",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "calm-historian",
+          "image": "/images/medieval_world_connected/l02_src_a_al_idrisi_map_1154.jpg",
+          "caption": "Al-Idrisi’s 1154 Tabula Rogeriana world map drawn for Christian King Roger II of Sicily (Public Domain reconstruction).",
+          "sourceTag": "AL-IDRISI WORLD MAP · 1154",
+          "sourceMeta": "Cross-faith geography & Song ports",
+          "graphicIdx": 1,
+          "scale": 1.25,
+          "originX": 55,
+          "originY": 60,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "Heavy goods sailed by monsoon winds. In 1154, Andalusi Muslim geographer al-Idrisi drew this world chart for Christian King Roger II of Sicily, while Southern Song official Zhao Rugua tracked African ivory arriving by sea."
+        },
+        {
+          "id": "b3",
+          "label": "4. 1258: Baghdad Falls to Mongols",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "curatorial-close",
+          "image": "/images/medieval_world_connected/l02_b3_hulagu_baghdad_1258.jpg",
+          "caption": "Mongol siege of Baghdad under Hulagu Khan in 1258, from Rashid al-Din’s Jami al-Tawarikh (Public Domain).",
+          "sourceTag": "BAGHDAD BESIEGED · FEB 1258",
+          "sourceMeta": "Hulagu Khan ends the Abbasid caliphate",
+          "graphicIdx": 2,
+          "scale": 1.22,
+          "originX": 50,
+          "originY": 44,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "In 1258, Mongol armies shattered that urban balance. Hulagu Khan’s siege engines battered Baghdad’s walls, killing tens of thousands, ruining ancient canals, and ending over five centuries of Abbasid caliphs."
+        },
+        {
+          "id": "b4",
+          "label": "5. Silver Inlay & Mongol Peace",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "calm-historian",
+          "image": "/images/medieval_world_connected/l02_src_c_mongol_paiza_met.jpg",
+          "caption": "Yuan dynasty iron-and-silver safe-conduct pass (paiza) inscribed in Phakpa script (Met 1993.256, CC0).",
+          "sourceTag": "MONGOL PAIZA · MET CC0",
+          "sourceMeta": "Imperial passport of the Pax Mongolica",
+          "graphicIdx": 2,
+          "scale": 1.4,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "Yet here lies the Mongol paradox. Once conquests settled into the Pax Mongolica, an engraved metal paiza pass guaranteed travellers fresh horses, rations, and strict Mongol protection from Korea to the Black Sea."
+        },
+        {
+          "id": "b5",
+          "label": "6. Greenware Across the Sea",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "curatorial-close",
+          "image": "/images/medieval_world_connected/l02_b4_longquan_celadon_met.jpg",
+          "caption": "Yuan-dynasty Longquan celadon porcelain dish exported across Asian and African sea lanes (Met, CC0).",
+          "sourceTag": "CHINESE CELADON · MET CC0",
+          "sourceMeta": "Porcelain shipped to Egypt & Africa",
+          "graphicIdx": 3,
+          "scale": 1.3,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "Under that peace, Chinese celadon dishes travelled to Cairo and East Africa. <short pause> Historians still debate Marco Polo’s travels—yet in 1287 a Beijing-born monk travelled the opposite way.",
+          "midImage": "/images/medieval_world_connected/l02_b1_marco_polo_caravan.jpg",
+          "midSourceTag": "CATALAN ATLAS CARAVAN · 1375",
+          "midSourceMeta": "Marco Polo & Eurasian routes",
+          "midCaption": "Caravan painted in the 1375 Catalan Atlas illustrating Eurasian travel along Mongol roads (Public Domain)."
+        },
+        {
+          "id": "b6",
+          "label": "7. Beijing to Bordeaux in 1288",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "calm-historian",
+          "image": "/images/medieval_world_connected/l02_b1_marco_polo_caravan.jpg",
+          "caption": "Fourteenth-century Catalan Atlas caravan illustrating long-distance diplomatic and merchant journeys (Public Domain).",
+          "sourceTag": "RABBAN BAR SAUMA · 1287–88",
+          "sourceMeta": "Beijing monk meets England’s Edward I",
+          "graphicIdx": 3,
+          "scale": 1.35,
+          "originX": 50,
+          "originY": 48,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "Rabban Bar Sauma, an Uyghur Church of the East monk, rode west from Mongol lands. He met the Pope in Rome, King Philip in Paris, and England’s King Edward I in Bordeaux in 1288."
+        },
+        {
+          "id": "b7",
+          "label": "8. Plants, Gunpowder & Plague",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "curatorial-close",
+          "image": "/images/medieval_world_connected/l02_src_e_dioscorides_1224_met.jpg",
+          "caption": "Arabic medical manuscript folio from Dioscorides’ De Materia Medica, 1224 CE (Met 57.51.21, CC0).",
+          "sourceTag": "DIOSCORIDES FOLIO · 1224",
+          "sourceMeta": "Ideas & germs shared one network",
+          "graphicIdx": 4,
+          "scale": 1.35,
+          "originX": 50,
+          "originY": 45,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "Ideas and deadly cargo rode the same paths. Arab scribes translated Greek plant medicine like this 1224 Dioscorides folio, gunpowder moved west, and in the 1340s plague bacteria swept from Asian steppes to England."
+        },
+        {
+          "id": "b8",
+          "label": "9. Pulling Back Over Land & Ocean",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "calm-historian",
+          "image": "/images/medieval_world_connected/l02_src_a_al_idrisi_map_1154.jpg",
+          "caption": "Full view of al-Idrisi’s Afro-Eurasian landmass and surrounding maritime corridors (1154).",
+          "sourceTag": "SYNTHESIS · LAND & SEA WEBS",
+          "sourceMeta": "Why historians pluralise “Silk Roads”",
+          "graphicIdx": 5,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "Pull back across al-Idrisi’s oceans and oasis routes. Calling all this “The Silk Road” narrows our eyes onto one luxury thread, hiding the ships, horses, monks, and plagues that linked Afro-Eurasia."
+        },
+        {
+          "id": "b9",
+          "label": "10. Verdict: Plural Afro-Eurasian Web",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "curatorial-close",
+          "image": "/images/medieval_world_connected/l02_banner_maqamat_dhow_ship.jpg",
+          "caption": "Indian Ocean merchant dhow symbolising maritime exchange alongside Mongol overland corridors.",
+          "sourceTag": "HISTORICAL VERDICT",
+          "sourceMeta": "Plural webs reshaped medieval life",
+          "graphicIdx": 5,
+          "scale": 1,
+          "originX": 50,
+          "originY": 45,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "By 1350, land relays and monsoon dhows connected Europe’s edges to China and East Africa. <short pause> Next, we zoom into the eastern Mediterranean in 1095 to ask what collided when armies marched."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Why do historians like Valerie Hansen question the nineteenth-century label “The Silk Road”?",
+          "opts": [
+            "Silk was banned across every medieval Muslim and Chinese market",
+            "Exchange relied on shifting overland relays and monsoon sea lanes carrying everyday goods, horses, paper, and silver",
+            "Only Venetian sailors were allowed to sail across the Indian Ocean"
+          ],
+          "ans": 1,
+          "fb": "Coined in 1877, “Silk Road” masks plural land relays and maritime monsoon routes moving timber, spices, ceramics, horses, and paper."
+        },
+        {
+          "q": "Which Asian Christian envoy met King Edward I of England in Bordeaux in 1288?",
+          "opts": [
+            "Rabban Bar Sauma",
+            "Ibn Battuta",
+            "Zhao Rugua"
+          ],
+          "ans": 0,
+          "fb": "Born near Beijing, Rabban Bar Sauma carried Mongol Ilkhanid diplomatic proposals to Rome, Paris, and Edward I at Bordeaux."
+        },
+        {
+          "q": "What does a Mongol paiza tablet prove about the Pax Mongolica?",
+          "opts": [
+            "Mongol rulers destroyed every single road across Persia",
+            "Mongol imperial authority protected authorised merchants and envoys with horses and safe-conduct",
+            "Only monks were permitted to cross the Black Sea"
+          ],
+          "ans": 1,
+          "fb": "Inscribed with imperial authority, paiza passes demanded food, horses, and safety for approved travellers across Mongol domains."
+        }
+      ]
+    },
+    {
+      "lessonId": "l3_first_crusade_1095_1099",
+      "num": "03",
+      "shortTitle": "The First Crusade (1095–1099)",
+      "takeaway": "Triggered by Byzantine appeals and Pope Urban II’s 1095 call, the First Crusade meant spiritual promise for Latin knights yet brutal pogroms for Rhineland Jews, broken oaths for Byzantium, and shock in a split Islamic Levant.",
+      "cover": {
+        "title": "Why Did 1095–1099 Mean Salvation to Some & Catastrophe to Others?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Why did the First Crusade mean salvation to some and catastrophe to others?",
+        "hookSub": "Press Play to stand outside Constantinople’s Hagia Sophia in 1095 and trace why faith, fear, and broken bargains turned one expedition upside down across four communities.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Fifteenth-century illumination of Pope Urban II preaching the First Crusade at Clermont in 1095 (Public Domain).",
+        "image": "/images/medieval_world_connected/l03_banner_clermont_1095.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Fractured Levant",
+          "date": "1071–1095",
+          "top": {
+            "kicker": "SPLIT MUSLIM REALMS",
+            "title": "Seljuks vs Fatimids",
+            "sub": "Rival emirs in Damascus and **Shia Fatimids in Cairo** fought each other",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "BYZANTINE PLEA (1095)",
+            "title": "Alexios I Asks for Aid",
+            "sub": "Sought a small band of **Western knights**, never 60,000 pilgrims",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Clermont, Nov 1095",
+          "date": "Nov 1095",
+          "kicker": "POPE URBAN II’S MIXED APPEAL",
+          "num": "4 Motives",
+          "sub": "Knights heard both **spiritual promise** and earthly ambition",
+          "tone": "gold",
+          "bullets": [
+            "Promised full **forgiveness of sins** for violent knights who stopped raiding churches at home",
+            "Chroniclers years later **added sharper Jerusalem details** with hindsight"
+          ]
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Rhineland Crisis",
+          "date": "May 1096",
+          "kicker": "POGROMS BEFORE DEPARTURE",
+          "num": "May 1096",
+          "sub": "Rogue mobs led by **Count Emicho** attacked German Jewish towns",
+          "tone": "red",
+          "actions": [
+            {
+              "label": "1 · JEWISH RESISTANCE",
+              "title": "Kalonymos Armed Mainz",
+              "sub": "Bishops tried to shelter neighbours, while **Mainz Jews defended palace gates**",
+              "tone": "blue"
+            },
+            {
+              "label": "2 · IMPERIAL REVERSAL",
+              "title": "Emperor Henry IV",
+              "sub": "Condemned forced baptisms and let **survivors return to Judaism**",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "clash",
+          "badge": "Constantinople",
+          "date": "1097–1098",
+          "top": {
+            "kicker": "BYZANTINE VIEW (ANNA KOMNENE)",
+            "title": "Oaths Broken at Antioch",
+            "sub": "Alexios feared the **vast unruly hosts** pouring across Anatolia",
+            "tone": "blue"
+          },
+          "pill": "VERSUS",
+          "bottom": {
+            "kicker": "FRANKISH LEADERS (BOHEMOND)",
+            "title": "Seized Land for Themselves",
+            "sub": "Starved at **Antioch** (1098), beat divided emirs, and broke Byzantine vows",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "July 1099 Checked",
+          "date": "1099–1105",
+          "rows": [
+            {
+              "kicker": "EXAGGERATED NUMBERS",
+              "title": "Blood to Knees / 70,000 Claim",
+              "sub": "Latin echoes of **Revelation** & later Arab chronicler Ibn al-Athir clash",
+              "tone": "red"
+            },
+            {
+              "kicker": "CONTEMPORARY PROOF (1100)",
+              "title": "Ascalon Genizah Letter",
+              "sub": "Proves captives survived, **governor fled**, and Jewish elders ransomed kin",
+              "tone": "blue"
+            },
+            {
+              "kicker": "DAMASCUS SERMON (c. 1105)",
+              "title": "Al-Sulami Calls for Unity",
+              "sub": "Blamed Muslim division for **1099 defeat**—proving slow response",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Historical Verdict",
+          "date": "1095–1099",
+          "cards": [
+            {
+              "kicker": "LATIN CHRISTIANS",
+              "title": "“God’s Miracle” & Salvation",
+              "sub": "Mortgaged estates paid off in **Jerusalem shrines and new lordships**",
+              "stat": "SALVATION",
+              "tone": "gold"
+            },
+            {
+              "kicker": "JEWS, BYZANTINES & MUSLIMS",
+              "title": "Betrayal, Pogrom & Loss",
+              "sub": "Rhineland slaughter, broken **Antioch vows**, and Jerusalem’s sack",
+              "stat": "CATASTROPHE",
+              "tone": "red"
+            },
+            {
+              "kicker": "VERDICT",
+              "title": "Four Experiences, Not One Story",
+              "sub": "Testing chronicles with **Genizah letters** reveals every voice",
+              "stat": "MULTI-LENS",
+              "tone": "blue",
+              "bullets": [
+                "Next: how survivors **built daily life inside Outremer**"
+              ]
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Constantinople’s Great Church",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "curatorial-close",
+          "image": "/images/medieval_world_connected/l03_b1_constantinople_hagia_sophia.jpg",
+          "caption": "Hagia Sophia in Constantinople, heart of the Byzantine Empire in 1095 (CC BY-SA 4.0).",
+          "sourceTag": "CONSTANTINOPLE · 1095",
+          "sourceMeta": "Alexios I faces Seljuk expansion",
+          "graphicIdx": 0,
+          "scale": 1,
+          "originX": 50,
+          "originY": 44,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.65,
+          "pauseAfterSec": 0.35,
+          "text": "Constantinople, 1095. Inside Hagia Sophia’s dome, Emperor Alexios I begs Western knights to help push back Seljuk Turks—never guessing his plea will unleash why 1095 meant salvation to some and catastrophe to others."
+        },
+        {
+          "id": "b1",
+          "label": "2. Byzantine Diplomacy Up Close",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "curatorial-close",
+          "image": "/images/medieval_world_connected/l03_src_b_alexios_komnenos.jpg",
+          "caption": "Twelfth-century Vatican manuscript portrait of Byzantine Emperor Alexios I Komnenos (Public Domain).",
+          "sourceTag": "CLOSE EYE · ALEXIOS I",
+          "sourceMeta": "Vat.gr.666 imperial manuscript",
+          "graphicIdx": 0,
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 38,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "Look closely at Alexios in this imperial manuscript. <short pause> Muslim Damascus, Aleppo, and Cairo were locked in civil rivalries. Alexios wanted hired Western cavalry, not vast armed pilgrimages marching into Anatolia."
+        },
+        {
+          "id": "b2",
+          "label": "3. Clermont’s Urgent Call, 1095",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "calm-historian",
+          "image": "/images/medieval_world_connected/l03_banner_clermont_1095.jpg",
+          "caption": "Later French illumination of Pope Urban II preaching at Clermont in November 1095 (Public Domain).",
+          "sourceTag": "COUNCIL OF CLERMONT · NOV 1095",
+          "sourceMeta": "Pope Urban II addresses French knights",
+          "graphicIdx": 1,
+          "scale": 1.25,
+          "originX": 48,
+          "originY": 44,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "At Clermont in November 1095, Pope Urban II turned knightly guilt into crusading fire. He promised remission of sins if lords stopped fighting Christians at home, though later Latin writers polished his speech with hindsight."
+        },
+        {
+          "id": "b3",
+          "label": "4. Mainz & Worms, May 1096",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "curatorial-close",
+          "image": "/images/medieval_world_connected/l03_b3_worms_medieval_synagogue.jpg",
+          "caption": "Medieval Worms Synagogue stone walls on the Rhine, commemorating 1096 attacks (CC BY-SA 3.0).",
+          "sourceTag": "RHINELAND POGROMS · MAY 1096",
+          "sourceMeta": "Jewish self-defence at Mainz & Worms",
+          "graphicIdx": 2,
+          "scale": 1.22,
+          "originX": 50,
+          "originY": 48,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "Catastrophe struck in Europe first. <short pause> In May 1096, rogue mobs under Count Emicho broke past shelter offered by bishops at Worms and Mainz. Leader Kalonymos ben Meshullam armed guards before hundreds fell."
+        },
+        {
+          "id": "b4",
+          "label": "5. Knights Boarding Ships East",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "calm-historian",
+          "image": "/images/medieval_world_connected/l03_b4_crusaders_embarking.jpg",
+          "caption": "Medieval French chronicle miniature showing knights embarking for the Levant (Public Domain).",
+          "sourceTag": "MAIN EXPEDITION · 1096–1097",
+          "sourceMeta": "Mortgaged lands & oaths to Byzantium",
+          "graphicIdx": 3,
+          "scale": 1.22,
+          "originX": 50,
+          "originY": 46,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "Main knightly hosts followed in 1096, pledging lands for horses and swords. When tens of thousands of Franks hit Constantinople, princess Anna Komnene recalled shock as nobles swore loyalty—only to break vows at Antioch."
+        },
+        {
+          "id": "b5",
+          "label": "6. Siege of Jerusalem, July 1099",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "curatorial-close",
+          "image": "/images/medieval_world_connected/l03_src_f_siege_jerusalem_1099.jpg",
+          "caption": "Medieval illumination depicting crusader forces breaching the walls of Jerusalem in July 1099 (Public Domain).",
+          "sourceTag": "SIEGE OF JERUSALEM · JULY 1099",
+          "sourceMeta": "Clashing casualty accounts tested",
+          "graphicIdx": 4,
+          "scale": 1.28,
+          "originX": 50,
+          "originY": 42,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "On 15 July 1099, crusaders stormed Fatimid-held Jerusalem. Latin writers used biblical blood imagery, while Ibn al-Athir later wrote of 70,000 slain—yet historians test both claims against surviving eyewitness papers."
+        },
+        {
+          "id": "b6",
+          "label": "7. Walls & Ransom Letters",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "calm-historian",
+          "image": "/images/medieval_world_connected/l03_src_d_jerusalem_walls.jpg",
+          "caption": "Medieval stonework along Jerusalem’s walls, paired with the 1100 Ascalon ransom letter (Public Domain).",
+          "sourceTag": "ASCALON LETTER · 1100 CE",
+          "sourceMeta": "Genizah T-S 20.113 proves survival",
+          "graphicIdx": 4,
+          "scale": 1.28,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "Look at a real 1100 Cairo Genizah letter from Ascalon’s Jewish elders. It proves brutal killing happened alongside ransoms and safe evacuations—allowing historians like Benjamin Kedar to correct mythic casualty numbers."
+        },
+        {
+          "id": "b7",
+          "label": "8. Damascus Calls Slowly for Unity",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "curatorial-close",
+          "image": "/images/medieval_world_connected/l03_b1_constantinople_hagia_sophia.jpg",
+          "caption": "Eastern Mediterranean skyline recalling fractured Islamic and Byzantine borders after 1099 (CC BY-SA 4.0).",
+          "sourceTag": "AL-SULAMI · DAMASCUS c. 1105",
+          "sourceMeta": "Slow Muslim response to Outremer",
+          "graphicIdx": 4,
+          "scale": 1.32,
+          "originX": 52,
+          "originY": 40,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "Inside Damascus around 1105, scholar Ali ibn Tahir al-Sulami preached urgently to divided princes. <short pause> He warned that disunity handed Jerusalem to the Franks—proving no unified Muslim counter-crusade yet existed."
+        },
+        {
+          "id": "b8",
+          "label": "9. Pulling Back Across Four Worlds",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "calm-historian",
+          "image": "/images/medieval_world_connected/l03_banner_clermont_1095.jpg",
+          "caption": "Full scene of Pope Urban II at Clermont framing four colliding medieval communities.",
+          "sourceTag": "SYNTHESIS · FOUR PERSPECTIVES",
+          "sourceMeta": "Latin, Byzantine, Jewish & Muslim voices",
+          "graphicIdx": 5,
+          "scale": 1,
+          "originX": 50,
+          "originY": 44,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "Step back from Clermont to Jerusalem. One single year could look like God’s blessing to Frankish knights, broken faith to Byzantine Greeks, deadly terror in Mainz, and political division in Syria."
+        },
+        {
+          "id": "b9",
+          "label": "10. Verdict: After 1099 Came Neighbours",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "curatorial-close",
+          "image": "/images/medieval_world_connected/l03_src_d_jerusalem_walls.jpg",
+          "caption": "Jerusalem stone ramparts after 1099, where four new Crusader States settled alongside local communities.",
+          "sourceTag": "HISTORICAL VERDICT",
+          "sourceMeta": "Victory posed an unexpected problem",
+          "graphicIdx": 5,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "Most knights packed for home once vows ended, leaving tiny Frankish garrisons holding four states. <short pause> How did Christian rulers survive next door to Muslim neighbours for nearly two centuries?"
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "What did Byzantine Emperor Alexios I originally expect when he sent envoys to Pope Urban II in 1095?",
+          "opts": [
+            "A disciplined force of hired knights to help recover Anatolian towns from Seljuk Turks",
+            "A massive French kingdom replacing Constantinople forever",
+            "Mamluk cavalry marching out of Cairo"
+          ],
+          "ans": 0,
+          "fb": "Alexios sought limited military aid against Seljuks, not vast, unruly crusader armies or Bohemond breaking oaths at Antioch."
+        },
+        {
+          "q": "What do the 1100 Ascalon Cairo Genizah letters show historians about the 1099 Siege of Jerusalem?",
+          "opts": [
+            "Not a single resident survived inside the city walls",
+            "Heavy killing occurred, yet governor Iftikhar al-Dawla evacuated and Jewish captives were ransomed",
+            "Richard I personally negotiated Jerusalem’s surrender in 1099"
+          ],
+          "ans": 1,
+          "fb": "Contemporary Genizah ransom records prove large-scale slaughter existed alongside survival, ransoming, and Fatimid negotiations."
+        },
+        {
+          "q": "Why does Ali ibn Tahir al-Sulami’s sermon (c. 1105) surprise pupils expecting an instant Muslim counter-crusade?",
+          "opts": [
+            "It reveals Muslim rulers remained sharply divided and slow to unite after 1099",
+            "It was preached inside London after Saladin’s victory",
+            "It praised Bohemond for returning Antioch to Byzantium"
+          ],
+          "ans": 0,
+          "fb": "Writing in Damascus years after 1099, al-Sulami rebuked Muslim princes for quarrelling instead of uniting to face Outremer."
+        }
+      ]
+    },
+    {
+      "lessonId": "l4_crusader_states_coexistence",
+      "num": "04",
+      "shortTitle": "Outremer: Coexistence & Conflict",
+      "takeaway": "Life in the Crusader States (1099–1291) mixed sharp holy war with Queen Melisende’s multicultural court, Arabic-writing customs clerks, Richard I and Saladin’s 1192 truce, and Sultan Shajar al-Durr’s Mamluk rise.",
+      "cover": {
+        "title": "Was Life in Outremer Eternal Holy War or Pragmatic Coexistence?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Was Outremer defined more by eternal holy war or by pragmatic coexistence and exchange?",
+        "hookSub": "Press Play to climb Krak des Chevaliers and compare painted English myths against Queen Melisende’s Jerusalem psalter, Ibn Jubayr’s 1184 witness, and Shajar al-Durr’s gold coin.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Krak des Chevaliers fortress in Syria, built and expanded during the Crusader period (Public Domain / CC BY-SA).",
+        "image": "/images/medieval_world_connected/l04_banner_krak_des_chevaliers.jpg"
+      },
+      "graphics": [
+        {
+          "type": "hero_actions",
+          "badge": "Governing Outremer",
+          "date": "1099–1161",
+          "kicker": "MINORITY RULERS NEEDED LOCALS",
+          "num": "2 Realities",
+          "sub": "Too few European knights stayed to farm or staff ports",
+          "tone": "blue",
+          "actions": [
+            {
+              "label": "1 · QUEEN MELISENDE",
+              "title": "Multicultural Jerusalem Court",
+              "sub": "Armenian-Frankish queen patronised **Greek, Latin & Islamic art** (c. 1131–43)",
+              "tone": "gold"
+            },
+            {
+              "label": "2 · BORDERLAND WITNESSES",
+              "title": "Usama & Ibn Jubayr (1184)",
+              "sub": "Caravans crossed **war zones safely**; Christian clerks wrote customs in **Arabic**",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "Saladin’s Path",
+          "date": "1169–1187",
+          "top": {
+            "kicker": "MUSLIM RIVALS FIRST",
+            "title": "15 Years Uniting Syria & Egypt",
+            "sub": "Saladin spent years **fighting Muslim princes** before uniting jihad",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "HATTIN & JERUSALEM (1187)",
+            "title": "Victory With Mixed Mercy",
+            "sub": "Fixed ransoms **spared most lives**, though poor residents who could not pay were **enslaved**",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "clash",
+          "badge": "Myth vs Letters",
+          "date": "1191–1192",
+          "top": {
+            "kicker": "LATER ENGLISH LEGEND",
+            "title": "Richard & Saladin Jousting",
+            "sub": "1330s Luttrell Psalter invented a **duel—the rulers never met in person**",
+            "tone": "red"
+          },
+          "pill": "VERSUS",
+          "bottom": {
+            "kicker": "BAHA AL-DIN’S RECORD",
+            "title": "Acre Massacre & Jaffa Hudna",
+            "sub": "Richard killed ~2,700 prisoners, **yet Saladin sent ice** before the 1192 truce",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Mamluk Turn",
+          "date": "1250–1291",
+          "kicker": "SHajar AL-DURR & ACRE",
+          "num": "1250",
+          "sub": "Crowned Sultan of Egypt, striking gold as **“Queen of the Muslims”**",
+          "tone": "gold",
+          "bullets": [
+            "Formerly enslaved **Shajar al-Durr** helped defeat Louis IX and negotiate ransom",
+            "Mamluk armies halted Mongols and ended **Outremer at Acre in 1291**"
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "Auditing Historians",
+          "date": "1951 vs 2014",
+          "rows": [
+            {
+              "kicker": "TRADITIONAL VIEW (1951–54)",
+              "title": "Steven Runciman",
+              "sub": "Saw Crusades as a **clash between East and West** and tragic fanaticism",
+              "tone": "red"
+            },
+            {
+              "kicker": "MODERN VIEW (2010–14)",
+              "title": "Paul M. Cobb & Asbridge",
+              "sub": "Emphasise **intra-Muslim politics, everyday trade, and hudna truces**",
+              "tone": "blue"
+            },
+            {
+              "kicker": "SILENT EVIDENCE CHECK",
+              "title": "Melisende & Shajar al-Durr",
+              "sub": "Women rulers and **Arabic-keeping port clerks** overturn simple binaries",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "evaluation",
+          "badge": "Historical Verdict",
+          "date": "1099–1291",
+          "cards": [
+            {
+              "kicker": "REAL WARFARE",
+              "title": "Fierce Sieges & Enslavement",
+              "sub": "Hattin, Acre’s executions, and **fortress raids** scarred families",
+              "stat": "HIGH STAKES",
+              "tone": "red"
+            },
+            {
+              "kicker": "PRAGMATIC EXCHANGE",
+              "title": "Taxes, Medicine & Truces",
+              "sub": "Ports, Arabic ledgers, and **hudna deals** kept trade turning",
+              "stat": "DAILY TRADE",
+              "tone": "blue"
+            },
+            {
+              "kicker": "VERDICT",
+              "title": "Conflict & Coexistence Together",
+              "sub": "Two centuries ran on **changing balances**, never endless binary war",
+              "stat": "NUANCED PAST",
+              "tone": "gold",
+              "bullets": [
+                "Next: sailing south of Europe’s Sahara border to **Mansa Musa’s Mali**"
+              ]
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Stone Walls of Krak des Chevaliers",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "curatorial-close",
+          "image": "/images/medieval_world_connected/l04_banner_krak_des_chevaliers.jpg",
+          "caption": "Fortress of Krak des Chevaliers towering above Syrian valleys (Public Domain / CC BY-SA).",
+          "sourceTag": "OUTREMER · 1099–1291",
+          "sourceMeta": "Crusader castles & daily neighbours",
+          "graphicIdx": 0,
+          "scale": 1,
+          "originX": 50,
+          "originY": 45,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.65,
+          "pauseAfterSec": 0.35,
+          "text": "Syria, twelfth century. Towering stone castles like Krak des Chevaliers look built for endless holy war—yet merchants paid tolls down below, posing our question: did warfare or pragmatic coexistence define Outremer?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Queen Melisende’s Blended Psalter",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "curatorial-close",
+          "image": "/images/medieval_world_connected/l04_b1_melisende_psalter_bl.jpg",
+          "caption": "Illuminated page from the Melisende Psalter made in Jerusalem, c. 1131–1143 (British Library Egerton 1139, PD).",
+          "sourceTag": "CLOSE EYE · MELISENDE PSALTER",
+          "sourceMeta": "Latin text, Greek art & Islamic ivory",
+          "graphicIdx": 0,
+          "scale": 1.4,
+          "originX": 50,
+          "originY": 46,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "Look closely at Queen Melisende’s royal prayer book. <short pause> Daughter of a Frankish king and Armenian mother, Melisende ruled Jerusalem from 1131 to 1153—commissioning Latin script, Byzantine painting, and Islamic-style ivory."
+        },
+        {
+          "id": "b2",
+          "label": "3. Everyday Witnesses & Tombstones",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "calm-historian",
+          "image": "/images/medieval_world_connected/l04_src_f_double_tombstone_met.jpg",
+          "caption": "Carved Fatimid marble panel reused on the reverse as an Ayyubid tombstone in 1248–49 (Met 2010.225, CC0).",
+          "sourceTag": "SHARED ART & TRADE · 1140–1184",
+          "sourceMeta": "Usama ibn Munqidh & Ibn Jubayr",
+          "graphicIdx": 0,
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "Outremer’s knights needed Muslim and Jewish neighbours to farm and trade. Syrian noble Usama ibn Munqidh admired a Frankish vinegar cure, while hostile traveller Ibn Jubayr admitted Acre’s Christian clerks kept customs ledgers in Arabic."
+        },
+        {
+          "id": "b3",
+          "label": "4. Saladin Unites Princes & Wins Hattin",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "curatorial-close",
+          "image": "/images/medieval_world_connected/l04_b3_saladin_hattin.jpg",
+          "caption": "Thirteenth-century English manuscript by Matthew Paris depicting the 1187 Battle of Hattin (Public Domain).",
+          "sourceTag": "BATTLE OF HATTIN · JULY 1187",
+          "sourceMeta": "Saladin takes Jerusalem with ransoms",
+          "graphicIdx": 1,
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 44,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "Then Kurdish leader Saladin spent fifteen years fighting rival Muslim rulers before uniting Syria and Egypt. <short pause> Crushing Crusaders at Hattin in July 1187, he spared Jerusalem from a 1099 massacre through fixed ransoms—though poor captives were enslaved."
+        },
+        {
+          "id": "b4",
+          "label": "5. Acre 1191: War & Diplomacy Together",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "calm-historian",
+          "image": "/images/medieval_world_connected/l04_b4_siege_of_acre_ms.jpg",
+          "caption": "French illumination of the 1191 Siege of Acre during the Third Crusade (Public Domain).",
+          "sourceTag": "THIRD CRUSADE · ACRE 1191",
+          "sourceMeta": "Richard I & Saladin exchange envoys",
+          "graphicIdx": 2,
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 45,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "At Acre in 1191, King Richard I executed roughly 2,700 Muslim prisoners after stalled talks—yet brutal fighting ran right beside letters, fruit, and ice from Saladin, ending in the 1192 Jaffa hudna truce."
+        },
+        {
+          "id": "b5",
+          "label": "6. Catching a Medieval Storyteller’s Myth",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "curatorial-close",
+          "image": "/images/medieval_world_connected/l04_src_d_luttrell_richard_saladin.jpg",
+          "caption": "Imaginary joust between Richard I and Saladin painted in England’s Luttrell Psalter, c. 1325–1340 (PD).",
+          "sourceTag": "CLOSE EYE · LUTTRELL PSALTER",
+          "sourceMeta": "1330s myth vs real diplomacy",
+          "graphicIdx": 2,
+          "scale": 1.4,
+          "originX": 50,
+          "originY": 48,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "Inspect this famous English painting from around 1330. <short pause> It shows Richard I spear-jousting Saladin—completely fictional. Saladin’s judge Baha al-Din confirms the two rivals never even met face to face."
+        },
+        {
+          "id": "b6",
+          "label": "7. Shajar al-Durr’s Gold Dinar, 1250",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "calm-historian",
+          "image": "/images/medieval_world_connected/l04_src_e_shajar_al_durr_dinar.jpg",
+          "caption": "Gold dinar minted in Cairo in 1250 inscribed for Sultan Shajar al-Durr (Public Domain).",
+          "sourceTag": "SHAJAR AL-DURR · CAIRO 1250",
+          "sourceMeta": "Mamluk Sultan & Louis IX’s defeat",
+          "graphicIdx": 3,
+          "scale": 1.38,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "Meet Shajar al-Durr, once an enslaved palace woman, whose name stamped gold coins in May 1250. Hiding her husband’s death, she led Egypt’s freed Mamluk troops to defeat French King Louis IX before Acre finally fell in 1291."
+        },
+        {
+          "id": "b7",
+          "label": "8. Why Modern Historians Disagree",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "curatorial-close",
+          "image": "/images/medieval_world_connected/l04_b1_melisende_psalter_bl.jpg",
+          "caption": "Jerusalem’s Melisende Psalter highlighting cultural crossing ignored by simple war narratives (PD).",
+          "sourceTag": "INTERPRETATIONS · 1951 VS 2014",
+          "sourceMeta": "Runciman compared with Cobb & Asbridge",
+          "graphicIdx": 4,
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 48,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "Compare two historians. Mid-twentieth-century writer Steven Runciman cast Crusades as a clash of faiths, while Paul Cobb shows Muslim rulers fighting each other, Christians writing Arabic ledgers, and pragmatic truces binding neighbours."
+        },
+        {
+          "id": "b8",
+          "label": "9. Pulling Back Over Krak des Chevaliers",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "calm-historian",
+          "image": "/images/medieval_world_connected/l04_banner_krak_des_chevaliers.jpg",
+          "caption": "Wide view of Krak des Chevaliers standing at the crossroads of Levantine trade and warfare.",
+          "sourceTag": "SYNTHESIS · TWO CENTURIES",
+          "sourceMeta": "Coexistence & conflict intertwined",
+          "graphicIdx": 5,
+          "scale": 1,
+          "originX": 50,
+          "originY": 45,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "Step back over Syria’s stone hills. Outremer was neither one peaceful paradise nor two hundred years of blind hatred—wars, ransoms, shared orchards, Arabic customs books, and peace deals braided together."
+        },
+        {
+          "id": "b9",
+          "label": "10. Verdict: Looking West Across Africa",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "curatorial-close",
+          "image": "/images/medieval_world_connected/l04_src_e_shajar_al_durr_dinar.jpg",
+          "caption": "Cairo’s 1250 gold dinar pointing toward Egypt’s role on trans-Saharan gold routes.",
+          "sourceTag": "HISTORICAL VERDICT",
+          "sourceMeta": "Cairo gold & the road to Mali",
+          "graphicIdx": 5,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "By 1291, Mamluk Cairo stood at the crossroads of Mediterranean spice ships and Saharan caravans. <short pause> Thirty-three years later, a West African emperor marched into that same city and stunned Egypt."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "What makes Andalusi traveller Ibn Jubayr (1184) such valuable evidence for historians of Outremer?",
+          "opts": [
+            "He supported the Crusaders and praised every Frankish knight",
+            "As a hostile Muslim witness, he unwillingly admitted caravans moved safely and Christian clerks wrote customs in Arabic",
+            "He painted the Luttrell Psalter scene of Richard I and Saladin"
+          ],
+          "ans": 1,
+          "fb": "Because Ibn Jubayr hated Frankish rule, his admissions about safe trade, fair rural rents, and Arabic customs books carry strong weight."
+        },
+        {
+          "q": "What does Shajar al-Durr’s 1250 Cairo gold dinar prove?",
+          "opts": [
+            "A formerly enslaved woman could command Mamluk armies, defeat Louis IX, and rule Egypt as Sultan",
+            "Mamluk Egypt banned all female involvement in public politics",
+            "Gold coins ceased circulating across Cairo in the thirteenth century"
+          ],
+          "ans": 0,
+          "fb": "Struck as “Queen of the Muslims” in 1250, the dinar marks Shajar al-Durr’s sovereign rise at the birth of the Mamluk Sultanate."
+        },
+        {
+          "q": "How does modern historian Paul M. Cobb (2014) update Steven Runciman’s older picture of the Crusades?",
+          "opts": [
+            "Cobb argues Saladin never fought any Muslim rivals before Hattin",
+            "Cobb centres Islamic perspectives, intra-Muslim divisions, and routine hudna truces beside war",
+            "Cobb relies strictly on fictional duels from the Luttrell Psalter"
+          ],
+          "ans": 1,
+          "fb": "Cobb demonstrates that Saladin spent years fighting rival Muslim dynasties and negotiated frequent diplomatic truces alongside battle."
+        }
+      ]
+    },
+    {
+      "lessonId": "l5_mansa_musa_mali_timbuktu",
+      "num": "05",
+      "shortTitle": "Mansa Musa, Mali & Timbuktu",
+      "takeaway": "From Sundiata’s griot-preserved state to gold-salt taxation, Mansa Musa’s proud 1324 Cairo diplomacy, Timbuktu’s indigenous banco masons and libraries, and European gold reliance shown on the 1375 Catalan Atlas.",
+      "cover": {
+        "title": "What Does Mansa Musa’s Mali Reveal About Power, Faith & Connection?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "What does Mansa Musa’s Mali reveal about power, faith and connection in West Africa?",
+        "hookSub": "Press Play to inspect the 1375 Catalan Atlas beside Timbuktu’s banco mosques, middle-Niger sculptures, and Cairo eyewitnesses—testing modern clickbait against real sources.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Mansa Musa enthroned holding a gold nugget on Abraham Cresques’s Catalan Atlas, c. 1375 (BnF, Public Domain).",
+        "image": "/images/medieval_world_connected/l05_banner_catalan_atlas_mansa_musa.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Origins Before 1324",
+          "date": "c. 1235–1353",
+          "top": {
+            "kicker": "SUNDIATA KEITA (c. 1235)",
+            "title": "Oral Epics & Mande Law",
+            "sub": "Griots (jeli) preserved Mali’s **clan union** long before Musa’s Hajj",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "HOW MALI WORKED",
+            "title": "Salt, Copper, Gold & Justice",
+            "sub": "Taxed **Taghaza salt** and copper; **Ibn Battuta** praised strict security",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "clash",
+          "badge": "Cairo Gold Myth",
+          "date": "1324 vs Clickbait",
+          "top": {
+            "kicker": "MODERN BLOG CLAIM",
+            "title": "“$400 Billion Man” Crashed Egypt",
+            "sub": "Celebrity Net Worth guessed **$400bn**—zero medieval sources say this",
+            "tone": "red"
+          },
+          "pill": "VERSUS",
+          "bottom": {
+            "kicker": "AL-UMARI (1337–38)",
+            "title": "Pride & Bimetallic Dip",
+            "sub": "Refused to kiss ground; **lowered Cairo gold rate**, yet borrowed silver home",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Timbuktu Truths",
+          "date": "c. 1325–1450",
+          "kicker": "BUSTING THE ARCHITECT MYTH",
+          "num": "2 Corrections",
+          "sub": "African masons and scholars built **Timbuktu from within**",
+          "tone": "gold",
+          "actions": [
+            {
+              "label": "1 · BANCO MASONRY",
+              "title": "Indigenous Earth Building",
+              "sub": "West Africans built **banco pillars for centuries**; al-Saheli ran one hall",
+              "tone": "blue"
+            },
+            {
+              "label": "2 · FAMILY LIBRARIES",
+              "title": "Hundreds of Thousands of Books",
+              "sub": "Saved by Timbuktu families—oldest leaves date from the **11th century**",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Middle Niger Art",
+          "date": "13th–14th C.",
+          "kicker": "BEYOND MOSQUE WALLS",
+          "num": "Diversity",
+          "sub": "Djenné sculptures show living **local rituals & cavalry**",
+          "tone": "blue",
+          "bullets": [
+            "Copper-alloy horsemen proved **high African metallurgy** and cavalry might",
+            "Terracotta figures recorded **indigenous West African spirituality** beside Islam"
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "Inside & Outside Eyes",
+          "date": "1337–1375",
+          "rows": [
+            {
+              "kicker": "MAMLUK RECORD (1337–38)",
+              "title": "Al-Umari on Sovereignty",
+              "sub": "Recorded Musa saying **“I came for the Pilgrimage”** to Cairo’s Sultan",
+              "tone": "gold"
+            },
+            {
+              "kicker": "OUTSIDER BIAS (1352–53)",
+              "title": "Ibn Battuta’s Shock & Praise",
+              "sub": "Praised **fair courts**, yet disapproved of Malian women’s social freedom",
+              "tone": "red"
+            },
+            {
+              "kicker": "EUROPEAN ATLAS (1375)",
+              "title": "Catalan Atlas Gold Sovereign",
+              "sub": "Majorcan map crowned **Mansa Musa** because Europe relied on Mali’s gold",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "evaluation",
+          "badge": "Historical Verdict",
+          "date": "c. 1235–1450",
+          "cards": [
+            {
+              "kicker": "STATECRAFT FIRST",
+              "title": "Taxes, Salt & Griot Law",
+              "sub": "Gold alone never built Mali—**courts, copper & safe roads** held empire together",
+              "stat": "RULE OF LAW",
+              "tone": "gold"
+            },
+            {
+              "kicker": "AFRICAN SCHOLARSHIP",
+              "title": "Banco Masons & Books",
+              "sub": "Indigenous builders and **Timbuktu libraries** drove learning",
+              "stat": "LITERATE WEST AFRICA",
+              "tone": "blue"
+            },
+            {
+              "kicker": "VERDICT",
+              "title": "Sovereign Core of Saharan Trade",
+              "sub": "European maps looked south toward **West African wealth**",
+              "stat": "EQUAL POWER",
+              "tone": "blue",
+              "bullets": [
+                "Next: Southern Africa, Benin & Songhai on the **brink of 1500**"
+              ]
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Catalan Atlas Gold Portrait, 1375",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "curatorial-close",
+          "image": "/images/medieval_world_connected/l05_banner_catalan_atlas_mansa_musa.jpg",
+          "caption": "Majorcan Jewish mapmaker Abraham Cresques’s 1375 Catalan Atlas panel of Mali (BnF, Public Domain).",
+          "sourceTag": "CATALAN ATLAS · c. 1375",
+          "sourceMeta": "European gold dependence on Mali",
+          "graphicIdx": 0,
+          "scale": 1,
+          "originX": 50,
+          "originY": 46,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.65,
+          "pauseAfterSec": 0.35,
+          "text": "Majorca, 1375. Mapmaker Abraham Cresques paints a crowned African monarch raising a solid gold orb—yet what lies behind the clickbait to reveal real power, faith, and connection in Mansa Musa’s Mali?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Mansa Musa Enthroned Up Close",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "curatorial-close",
+          "image": "/images/medieval_world_connected/l05_src_e_catalan_musa_detail.jpg",
+          "caption": "Detail of Mansa Musa crowned and enthroned with gold nugget on the 1375 Catalan Atlas (Public Domain).",
+          "sourceTag": "CLOSE EYE · CROWNED SOVEREIGN",
+          "sourceMeta": "“Richest & most noble king”",
+          "graphicIdx": 0,
+          "scale": 1.5,
+          "originX": 50,
+          "originY": 45,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "Zoom onto the monarch himself. <short pause> Around 1235, Sundiata Keita first forged Mali’s federation, remembered for centuries by jeli griots—while European kings minted gold coins struck from trans-Saharan bullion."
+        },
+        {
+          "id": "b2",
+          "label": "3. Cavalry Power & Copper-Alloy Skill",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "calm-historian",
+          "image": "/images/medieval_world_connected/l05_b2_djenne_equestrian_met.jpg",
+          "caption": "Inland Niger Delta copper-alloy horseman figure, 12th–16th century (Met 1999.47.89, CC0).",
+          "sourceTag": "DJENNÉ HORSEMAN · MET CC0",
+          "sourceMeta": "Salt, copper & strict royal security",
+          "graphicIdx": 0,
+          "scale": 1.38,
+          "originX": 50,
+          "originY": 46,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "Look beyond gold. Mali taxed Saharan salt from Taghaza and copper bars from Takedda, fielding heavy horse patrols like this Niger Delta bronze. Traveller Ibn Battuta praised Mali’s rare justice and “complete security.”"
+        },
+        {
+          "id": "b3",
+          "label": "4. Testing the 1324 Cairo Story",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "curatorial-close",
+          "image": "/images/medieval_world_connected/l05_src_e_catalan_musa_detail.jpg",
+          "caption": "Catalan Atlas gold detail paired with Cairo eyewitness testimony recorded by al-Umari (1337–38).",
+          "sourceTag": "CAIRO HAJJ · 1324–1325",
+          "sourceMeta": "Al-Umari vs “$400bn” internet myth",
+          "graphicIdx": 1,
+          "scale": 1.32,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "Websites invent a fake “$400-billion” fortune. <short pause> Historian Warren Schultz checks real Cairo sources like al-Umari: Musa proudly refused to bow to Egypt’s Sultan, shifted Cairo’s silver-gold rate, and even borrowed silver returning."
+        },
+        {
+          "id": "b4",
+          "label": "5. Djinguereber’s Sun-Dried Earth",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "calm-historian",
+          "image": "/images/medieval_world_connected/l05_b4_djinguereber_mosque.jpg",
+          "caption": "Djinguereber Mosque in Timbuktu, founded c. 1325–27 using indigenous banco masonry (CC BY-SA 4.0).",
+          "sourceTag": "DJINGUEREBER MOSQUE · c. 1325",
+          "sourceMeta": "Busting the al-Saheli architect myth",
+          "graphicIdx": 2,
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 48,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "Older European textbooks credited Spanish poet Abu Ishaq al-Saheli with inventing Timbuktu’s mudbrick mosques. Archaeological digs refute that myth: West African masons perfected sun-dried banco earth walls centuries earlier.",
+          "midImage": "/images/medieval_world_connected/l05_src_f_great_mosque_djenne.jpg",
+          "midSourceTag": "SUDANO-SAHELIAN BANCO · DJENNÉ",
+          "midSourceMeta": "Indigenous earthen craftsmanship",
+          "midCaption": "Great Mosque of Djenné using Sudano-Sahelian timber-and-earth banco methods (CC BY-SA 3.0)."
+        },
+        {
+          "id": "b5",
+          "label": "6. Timbuktu’s Paper Libraries",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "curatorial-close",
+          "image": "/images/medieval_world_connected/l05_src_d_mamma_haidara_ms.jpg",
+          "caption": "Maghrebi-script manuscript folio preserved in Timbuktu’s Mamma Haidara Memorial Library (Public Domain).",
+          "sourceTag": "TIMBUKTU MANUSCRIPTS",
+          "sourceMeta": "400,000–500,000 family manuscripts",
+          "graphicIdx": 2,
+          "scale": 1.32,
+          "originX": 50,
+          "originY": 46,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "Nor was medieval Mali solely oral. <short pause> Private Timbuktu family libraries protected hundreds of thousands of paper manuscripts on medicine, stars, and law—with the earliest leaves dating back to the eleventh century."
+        },
+        {
+          "id": "b6",
+          "label": "7. Terracotta Faiths Beside Islam",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "calm-historian",
+          "image": "/images/medieval_world_connected/l05_b5_djenne_terracotta_met.jpg",
+          "caption": "Middle Niger seated terracotta figure from Djenné, 13th century (Met 1981.218, CC0).",
+          "sourceTag": "MIDDLE NIGER ART · MET CC0",
+          "sourceMeta": "Religious diversity inside Mali",
+          "graphicIdx": 3,
+          "scale": 1.38,
+          "originX": 50,
+          "originY": 46,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "While royal towns hosted Muslim scholars, village communities practised enduring ancestral faiths. This expressive thirteenth-century terracotta figure from Djenné warns historians never to flatten Mali’s peoples into one single uniform culture."
+        },
+        {
+          "id": "b7",
+          "label": "8. Reading Ibn Battuta’s Travelogue Carefully",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "curatorial-close",
+          "image": "/images/medieval_world_connected/l05_src_d_mamma_haidara_ms.jpg",
+          "caption": "West African manuscript tradition paired with Maghribi traveller Ibn Battuta’s 1352–53 visit.",
+          "sourceTag": "IBN BATTUTA · 1352–1353",
+          "sourceMeta": "Praising courts while revealing bias",
+          "graphicIdx": 4,
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 45,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "Travelling across Mali in 1352, Moroccan judge Ibn Battuta admired honest officials and safe highways—yet bristled that Malian women kept open friendships outside marriage, proving historians must read every eyewitness critically."
+        },
+        {
+          "id": "b8",
+          "label": "9. Pulling Back Across the Sahara",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "calm-historian",
+          "image": "/images/medieval_world_connected/l05_banner_catalan_atlas_mansa_musa.jpg",
+          "caption": "Full 1375 Catalan Atlas showing desert caravans approaching Mansa Musa’s court.",
+          "sourceTag": "SYNTHESIS · SAHARAN CROSSROADS",
+          "sourceMeta": "Law, salt, literacy & global fame",
+          "graphicIdx": 5,
+          "scale": 1,
+          "originX": 50,
+          "originY": 46,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "Pull back to the Catalan Atlas. Salt slabs from Taghaza, Mande griots, Timbuktu’s libraries, and Mediterranean buyers met inside Mali—turning West Africa into an essential hinge of medieval commerce."
+        },
+        {
+          "id": "b9",
+          "label": "10. Verdict: Looking Toward Songhai & Benin",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "curatorial-close",
+          "image": "/images/medieval_world_connected/l05_b4_djinguereber_mosque.jpg",
+          "caption": "Djinguereber Mosque earthen minarets pointing to Timbuktu’s rising Songhai golden age.",
+          "sourceTag": "HISTORICAL VERDICT",
+          "sourceMeta": "West Africa’s strength before 1500",
+          "graphicIdx": 5,
+          "scale": 1,
+          "originX": 50,
+          "originY": 48,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "Mansa Musa was neither an isolated legend nor an internet billionaire—he was a sharp state-builder linking Saharan faith to Mediterranean trade. <short pause> Next, we zoom out to Southern Africa, Benin, and Europe in 1485."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Why do historians reject the claim that Granadan poet Abu Ishaq al-Saheli invented West African mudbrick architecture?",
+          "opts": [
+            "Archaeology proves West Africans built sun-dried banco earth buildings centuries earlier, and al-Saheli only organised one royal hall",
+            "Timbuktu banned earth buildings and imported European marble instead",
+            "Mansa Musa demolished Djinguereber Mosque in 1327"
+          ],
+          "ans": 0,
+          "fb": "Work by Susan Aradeon and J. O. Hunwick shows Sudano-Sahelian earthen architecture grew indigenously in West Africa centuries before 1325."
+        },
+        {
+          "q": "What does Warren Schultz’s research show about the “$400 billion Mansa Musa” claim?",
+          "opts": [
+            "Mansa Musa used bank notes worth $400 billion in modern Cairo banks",
+            "The $400 billion number is a modern internet invention; al-Umari shows a real Cairo gold-silver shift plus Musa borrowing silver to get home",
+            "Cairo merchants refused to accept Malian gold in 1324"
+          ],
+          "ans": 1,
+          "fb": "Real Cairo sources document lavish diplomacy and a temporary gold-rate shift—never a modern dollar fortune or total collapse."
+        },
+        {
+          "q": "Why did Abraham Cresques put Mansa Musa on his 1375 Catalan Atlas in Majorca?",
+          "opts": [
+            "Catalan mapmakers mocked African kings as weak and isolated",
+            "Mediterranean economies depended on West African gold reaching North African ports",
+            "Mansa Musa conquered Barcelona in 1375"
+          ],
+          "ans": 1,
+          "fb": "European gold coinage relied directly on trans-Saharan supply, leading Cresques to depict Mansa Musa as an equal sovereign king."
+        }
+      ]
+    },
+    {
+      "lessonId": "l6_connected_worlds_before_1500",
+      "num": "06",
+      "shortTitle": "Connected Worlds Before 1500",
+      "takeaway": "Before 1500, granite Great Zimbabwe, Swahili Kilwa, Songhai, and Benin traded on sovereign “equal terms”, while Fra Mauro’s Venetian map revealed Western Europe still looking outward from the periphery.",
+      "cover": {
+        "title": "How Connected Was the World Before 1500—And Was Europe Central?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How connected was the world before 1500—and was Western Europe really at its centre?",
+        "hookSub": "Press Play to walk Great Zimbabwe’s mortarless stone walls, compare thin-walled Benin brasses, inspect Kilwa gold coins, and see why Europe still sat on the edge in 1485.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Great Enclosure dry-stone granite walls at Great Zimbabwe, Masvingo, c. 13th–15th centuries (CC BY-SA).",
+        "image": "/images/medieval_world_connected/l06_banner_great_zimbabwe_enclosure.jpg"
+      },
+      "graphics": [
+        {
+          "type": "hero_actions",
+          "badge": "Southern & East Africa",
+          "date": "c. 1250–1450",
+          "kicker": "INDIAN OCEAN GOLD CIRCUIT",
+          "num": "2 Pillars",
+          "sub": "Inland granite cities fed **Swahili maritime towns**",
+          "tone": "gold",
+          "actions": [
+            {
+              "label": "1 · GREAT ZIMBABWE",
+              "title": "Houses of Stone (10k–18k People)",
+              "sub": "Nearly a million **mortarless granite blocks**; wealth from **cattle & gold**",
+              "tone": "blue"
+            },
+            {
+              "label": "2 · KILWA KISIWANI",
+              "title": "Sultan’s Minted Gold Coins",
+              "sub": "Traded **reef gold for Indian glass beads & Chinese green celadon**",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "pair",
+          "badge": "Songhai Succession",
+          "date": "1464–1500",
+          "top": {
+            "kicker": "SONNI ALI (r. 1464–92)",
+            "title": "Niger Canoe Fleet",
+            "sub": "Captured **Timbuktu (1468)** and **Djenné (1475)** with Hi-koi navy",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "ASKIA MUHAMMAD (1493)",
+            "title": "Weights, Scholars & 1490s Hajj",
+            "sub": "Backed Timbuktu scholars and carried **300,000 gold coins** to Cairo",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "KS3 Step-Up: Benin",
+          "date": "c. 1440–1486",
+          "kicker": "SOVEREIGN DIPLOMACY & METALLURGY",
+          "num": "c. 1485–86",
+          "sub": "Oba Ozolua sent an **ambassador from Gwato to Lisbon**",
+          "tone": "blue",
+          "bullets": [
+            "Early thin-walled brass altar heads (**Met 1979.206.86**) predate heavy European imports",
+            "Benin set port rules as **Portuguese sailors arrived as traders, not rulers**"
+          ]
+        },
+        {
+          "type": "clash",
+          "badge": "Trade of Equals",
+          "date": "c. 1485",
+          "top": {
+            "kicker": "LATER MYTH",
+            "title": "Europe Instantly Dominated",
+            "sub": "Projects nineteenth-century colonial power **400 years backwards**",
+            "tone": "red"
+          },
+          "pill": "VERSUS",
+          "bottom": {
+            "kicker": "TOBY GREEN’S EVIDENCE",
+            "title": "Sovereign African Terms",
+            "sub": "West African kingdoms controlled ports using **gold, cowries, copper & cloth**",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "strip3",
+          "badge": "Challenging Eurocentrism",
+          "date": "c. 1450–1500",
+          "rows": [
+            {
+              "kicker": "VENETIAN MAP (c. 1450–59)",
+              "title": "Fra Mauro’s Mappa Mundi",
+              "sub": "Moved **Jerusalem off-centre** and showed ships could round Africa to Asia",
+              "tone": "gold"
+            },
+            {
+              "kicker": "NO SINGLE CENTRE",
+              "title": "Holmes & Standen (2018)",
+              "sub": "Medieval millennia ran on **multiple Asian, Islamic & African centres**",
+              "tone": "blue"
+            },
+            {
+              "kicker": "WHAT SHIFTED AFTER 1500",
+              "title": "1492 Americas & 1498 Sea Route",
+              "sub": "Only later **oceanic silver and Atlantic slavery** tilted global power",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "variant": "causation",
+          "badge": "Synoptic Capstone Verdict",
+          "date": "c. 900–1500",
+          "cards": [
+            {
+              "kicker": "DEEP CONNECTIONS",
+              "title": "Afro-Eurasian Arteries",
+              "sub": "Paper, coins, spices, celadon, and diplomacy linked **four continents**",
+              "stat": "CONNECTED",
+              "tone": "blue"
+            },
+            {
+              "kicker": "EUROPE’S PLACE BEFORE 1500",
+              "title": "Curious Edge, Not Centre",
+              "sub": "From Edward I meeting Bar Sauma to **Oba Ozolua’s envoy in Lisbon**",
+              "stat": "ON THE EDGE",
+              "tone": "gold"
+            },
+            {
+              "kicker": "YEAR 8 BRIDGE",
+              "title": "Ready for Post-1500 Change",
+              "sub": "Next, Year 8 asks how **Atlantic empires** broke that equal balance",
+              "stat": "1500 → Y8",
+              "tone": "blue",
+              "bullets": [
+                "Reject **Eurocentrism** and **Orientalism** with real evidence"
+              ]
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Great Zimbabwe’s Granite Walls",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "curatorial-close",
+          "image": "/images/medieval_world_connected/l06_banner_great_zimbabwe_enclosure.jpg",
+          "caption": "Dry-stone granite outer walls of Great Zimbabwe’s Great Enclosure, Masvingo (CC BY-SA).",
+          "sourceTag": "GREAT ZIMBABWE · c. 1250–1450",
+          "sourceMeta": "Shona “houses of stone” & reef gold",
+          "graphicIdx": 0,
+          "scale": 1,
+          "originX": 50,
+          "originY": 46,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.65,
+          "pauseAfterSec": 0.35,
+          "text": "Masvingo, southern Africa, around 1400. Masons stacked nearly a million granite blocks without mortar into eleven-metre walls—anchoring our final question: how connected was the world before 1500, and was Europe its centre?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Inside the Great Enclosure",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "curatorial-close",
+          "image": "/images/medieval_world_connected/l06_src_a_great_zimbabwe_wall.jpg",
+          "caption": "Curved granite stonework of Great Zimbabwe’s Western Entrance, housing 10,000–18,000 people (CC BY-SA 2.0).",
+          "sourceTag": "CLOSE EYE · GRANITE ENGINEERING",
+          "sourceMeta": "Shadreck Chirikure’s archaeology",
+          "graphicIdx": 0,
+          "scale": 1.38,
+          "originX": 50,
+          "originY": 48,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "Examine those fitted stones closely. <short pause> For 10,000 to 18,000 citizens, wealth grew from managed cattle herds and reef gold—and digs uncovered Indian glass beads and green Chinese celadon porcelain inside."
+        },
+        {
+          "id": "b2",
+          "label": "3. Swahili Coins on the Coast",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "calm-historian",
+          "image": "/images/medieval_world_connected/l06_b1_kilwa_kisiwani_ruins.jpg",
+          "caption": "Coral-stone harbour ruins at Kilwa Kisiwani on Tanzania’s Swahili Coast (CC BY-SA 3.0).",
+          "sourceTag": "KILWA KISIWANI · c. 1310–1450",
+          "sourceMeta": "Harbour linking inland gold to Asia",
+          "graphicIdx": 0,
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 48,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "That gold sailed north via Swahili ports like Kilwa Kisiwani. Sultan al-Hasan ibn Sulaiman minted his own gold coins in Arabic script, linking inland Zimbabwe miners straight to Persian, Indian, and Chinese ships.",
+          "midImage": "/images/medieval_world_connected/l06_src_b_kilwa_coins.jpg",
+          "midSourceTag": "KILWA SULTANATE COINS",
+          "midSourceMeta": "Arabic-inscribed Swahili currency",
+          "midCaption": "Medieval coins of the Kilwa Sultanate minted on the Swahili Coast (CC BY-SA 4.0)."
+        },
+        {
+          "id": "b3",
+          "label": "4. Songhai’s River Navy & Weights",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "curatorial-close",
+          "image": "/images/medieval_world_connected/l06_b2_tarikh_al_fattash_ms.jpg",
+          "caption": "Folio from Timbuktu’s Tarikh al-Fattash chronicle preserving Songhai imperial memory (Public Domain).",
+          "sourceTag": "SONGHAI EMPIRE · 1464–1500",
+          "sourceMeta": "Sonni Ali & Askia Muhammad I",
+          "graphicIdx": 1,
+          "scale": 1.28,
+          "originX": 50,
+          "originY": 46,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "Across West Africa after 1464, the Songhai Empire outgrew Mali. War ruler Sonni Ali captured Timbuktu and Djenné using a river canoe fleet, before Askia Muhammad standardised market weights and backed Timbuktu scholars from 1493."
+        },
+        {
+          "id": "b4",
+          "label": "5. Thin-Walled Benin Brasswork",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "calm-historian",
+          "image": "/images/medieval_world_connected/l06_b3_benin_oba_head_met.jpg",
+          "caption": "Early-period lost-wax brass commemorative head of an Oba of Benin (Met 1979.206.86, CC0).",
+          "sourceTag": "KINGDOM OF BENIN · MET CC0",
+          "sourceMeta": "Early thin-walled royal shrine casting",
+          "graphicIdx": 2,
+          "scale": 1.38,
+          "originX": 50,
+          "originY": 44,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "Further south in rainforest Benin, casters created thin-walled brass royal heads like this Met masterwork decades before heavy European brass imports arrived—confirming indigenous metal mastery under builder-king Oba Ewuare."
+        },
+        {
+          "id": "b5",
+          "label": "6. Benin’s Envoy to Lisbon, c. 1485",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "curatorial-close",
+          "image": "/images/medieval_world_connected/l06_b3_benin_oba_head_met.jpg",
+          "caption": "Early royal Benin casting evoking sovereign diplomacy under Oba Ozolua around 1485–1486.",
+          "sourceTag": "TRADE OF EQUALS · c. 1485–86",
+          "sourceMeta": "Oba Ozolua sends an ambassador to Portugal",
+          "graphicIdx": 3,
+          "scale": 1.5,
+          "originX": 50,
+          "originY": 36,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "When Portuguese ships reached Benin’s port of Gwato around 1485, they traded as equals, never conquerors. <short pause> Oba Ozolua dispatched his own ambassador to King João II in Lisbon to gather intelligence on Europe."
+        },
+        {
+          "id": "b6",
+          "label": "7. Fra Mauro Maps Europe’s Edge",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "calm-historian",
+          "image": "/images/medieval_world_connected/l06_src_f_fra_mauro_map.jpg",
+          "caption": "Venetian monk Fra Mauro’s mid-15th-century Mappa Mundi showing Afro-Eurasian sea horizons (Public Domain).",
+          "sourceTag": "FRA MAURO MAP · c. 1450–59",
+          "sourceMeta": "Venice charts a route round Africa",
+          "graphicIdx": 4,
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "Even Venetian mapmakers knew Europe did not sit at the world’s rich heart. Around 1450, monk Fra Mauro drew a vast South-up Mappa Mundi showing African coastlines open to sailors hunting Asian pepper."
+        },
+        {
+          "id": "b7",
+          "label": "8. Why 1492 & 1498 Changed Everything",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "curatorial-close",
+          "image": "/images/medieval_world_connected/l06_src_f_fra_mauro_map.jpg",
+          "caption": "Fra Mauro’s Indian Ocean and Atlantic edge on the threshold of 1492 and 1498.",
+          "sourceTag": "BEFORE 1500 · MULTIPLE CENTRES",
+          "sourceMeta": "Rejecting Eurocentrism & Orientalism",
+          "graphicIdx": 4,
+          "scale": 1.45,
+          "originX": 36,
+          "originY": 64,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "Hold both lessons firmly: avoid Eurocentrism, which makes Europe the star before 1500, and Orientalism, which reduces distant kingdoms to stereotypes. <short pause> Oceanic balance shifted only after 1492 and 1498."
+        },
+        {
+          "id": "b8",
+          "label": "9. Pulling Back Across Six Centuries",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "calm-historian",
+          "image": "/images/medieval_world_connected/l06_banner_great_zimbabwe_enclosure.jpg",
+          "caption": "Great Zimbabwe’s curved granite wall anchoring Africa inside medieval world history.",
+          "sourceTag": "SYNTHESIS · c. 900–1500",
+          "sourceMeta": "Baghdad to Benin connected before Europe",
+          "graphicIdx": 5,
+          "scale": 1,
+          "originX": 50,
+          "originY": 46,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "Step back across six hundred years—from Baghdad’s paper shops and Al-Idrisi’s Sicily, through Outremer and Timbuktu, to Great Zimbabwe and Benin. Before 1500, global gravity pulled toward Asia, the Islamic Mediterranean, and Africa."
+        },
+        {
+          "id": "b9",
+          "label": "10. Verdict: Ready for Year 8 Empires",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "curatorial-close",
+          "image": "/images/medieval_world_connected/l06_src_b_kilwa_coins.jpg",
+          "caption": "Kilwa’s gold and copper coins reminding pupils of thriving African sovereignty before 1500.",
+          "sourceTag": "HISTORICAL VERDICT",
+          "sourceMeta": "Equal states before Atlantic slavery",
+          "graphicIdx": 5,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.35,
+          "text": "In 1485, Western Europe still bargained as an outsider along African ports. <short pause> Remembering that sovereign, connected world equips you to ask how post-1500 oceanic empires and slavery shattered that balance in Year 8."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "What does archaeologist Shadreck Chirikure show rested at the heart of Great Zimbabwe’s wealth alongside reef gold?",
+          "opts": [
+            "Managed cattle herds and Indian Ocean trade links bringing beads and Chinese celadon",
+            "Portuguese silver mines opened inside Masvingo in 1485",
+            "Viking timber ships crossing the Zambezi"
+          ],
+          "ans": 0,
+          "fb": "Great Zimbabwe combined cattle wealth and reef gold exported via Kilwa and Sofala for Indian beads and Chinese porcelain."
+        },
+        {
+          "q": "How does Benin’s brass artwork around 1450–1500 give Year 7/8 pupils a sharper chronological clue?",
+          "opts": [
+            "Early thin-walled royal shrine heads show indigenous skill predating later heavy European brass imports",
+            "Portuguese sailors taught Benin guilds how to melt metal in 1485",
+            "Benin never used lost-wax casting before 1897"
+          ],
+          "ans": 0,
+          "fb": "Thin-walled early heads like Met 1979.206.86 show Benin’s master casters predated later thick, wide-flanged heads made after heavier coastal imports."
+        },
+        {
+          "q": "What does Oba Ozolua’s c. 1485–1486 embassy from Gwato to Lisbon prove?",
+          "opts": [
+            "Portugal conquered Benin immediately upon landing in 1485",
+            "Benin bargained on equal diplomatic terms, sending an envoy to learn about Europe",
+            "Songhai kings ruled Lisbon during the 1480s"
+          ],
+          "ans": 1,
+          "fb": "Following Toby Green’s “trade of equals”, Benin controlled coastal customs and sent an envoy from Gwato to King João II."
+        }
+      ]
+    }
+  ]
+}

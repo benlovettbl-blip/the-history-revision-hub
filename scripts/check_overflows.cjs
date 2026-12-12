@@ -142,6 +142,8 @@ const { auditPageBudget, printSpaceAuditReport } = require('./audit_page_budget.
       );
       const cardVoidPages = audit.results.filter((r) => r.isVoidCardInternal);
       const jargonPages = audit.results.filter((r) => r.hasPrintedJargon);
+      const coreFontPages = audit.results.filter((r) => r.isCoreFontTooSmall);
+      const coreCraftPages = audit.results.filter((r) => r.hasCoreCraftViolation);
       const linePitchPages = audit.results.filter(
         (r) => r.isLinePitchDistorted || r.isLinePitchMismatched,
       );
@@ -153,6 +155,8 @@ const { auditPageBudget, printSpaceAuditReport } = require('./audit_page_budget.
           r.isCroppedSource ||
           r.isLinePitchDistorted ||
           r.isLinePitchMismatched ||
+          r.isCoreFontTooSmall ||
+          r.hasCoreCraftViolation ||
           (isStrict &&
             (r.isVoidSection ||
               r.isVoidInternalProse ||
@@ -218,6 +222,22 @@ const { auditPageBudget, printSpaceAuditReport } = require('./audit_page_budget.
         jargonPages.forEach((p) => {
           console.error(
             `  ❌ Printed Copy Hygiene Gate: ${p.pageId} contains [${(p.printedJargonHits || []).join(', ')}]`,
+          );
+        });
+      }
+
+      if (coreFontPages.length > 0) {
+        coreFontPages.forEach((p) => {
+          console.error(
+            `  ❌ Core v2 Readability Floor (<9.0pt): ${p.pageId} [${(p.coreSmallFonts || []).map((f) => `${f.pt}pt "${f.text}"`).join('; ')}]`,
+          );
+        });
+      }
+
+      if (coreCraftPages.length > 0) {
+        coreCraftPages.forEach((p) => {
+          console.error(
+            `  ❌ Core v2 Craft Gate: ${p.pageId} [${(p.coreCraftViolations || []).join(', ')}]`,
           );
         });
       }

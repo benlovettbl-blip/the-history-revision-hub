@@ -73,6 +73,7 @@ const CANONICAL_ALL_THROUGH_UNITS = [
   // Key Stage 3 (12 Courses)
   { unitId: 'water_and_sanitation', phase: 'KS3', cohort: 'Year 7', displayTitle: 'Water & Sanitation Through Time (1250–Present)' },
   { unitId: 'medieval_england', phase: 'KS3', cohort: 'Year 7', displayTitle: 'Medieval England (1066–1485)' },
+  { unitId: 'medieval_world_connected', phase: 'KS3', cohort: 'Year 7/8', displayTitle: 'The Medieval World Connected (c. 900–1500)' },
   { unitId: 'monarchy_religion_power', phase: 'KS3', cohort: 'Year 8', displayTitle: 'Crown, Church & Parliament (1517–1689)' },
   { unitId: 'first_british_empire', phase: 'KS3', cohort: 'Year 8', displayTitle: 'The First British Empire (1600–1838)' },
   { unitId: 'industrialisation_and_empire', phase: 'KS3', cohort: 'Year 8', displayTitle: 'Industrialisation, Empire & Power (1750–1900)' },
@@ -80,6 +81,7 @@ const CANONICAL_ALL_THROUGH_UNITS = [
   { unitId: 'australia', phase: 'KS3', cohort: 'Year 8', displayTitle: 'Invasion & Survival in Australia (1770–1901)' },
   { unitId: 'great_war', phase: 'KS3', cohort: 'Year 9', displayTitle: 'Causes of the Great War (1870–1914)' },
   { unitId: 'great_war_part2', phase: 'KS3', cohort: 'Year 9', displayTitle: 'The Great War: Western Front & Aftermath (1914–1919)' },
+  { unitId: 'interwar_ww2', phase: 'KS3', cohort: 'Year 9', displayTitle: 'Interwar Dictatorships & The Second World War (1919–1945)' },
   { unitId: 'the_shoah', phase: 'KS3', cohort: 'Year 9', displayTitle: 'The Shoah (1933–1948)' },
   { unitId: 'cold_war', phase: 'KS3', cohort: 'Year 9', displayTitle: 'The Cold War (1945–1991)' },
   { unitId: 'post_war_britain', phase: 'KS3', cohort: 'Year 9', displayTitle: 'Rights, Protest & Post-War Britain (1945–1990s)' },
@@ -757,6 +759,68 @@ const UNIT_THEMATIC_STRANDS = {
       color: '#15803d',
       trajectory: 'Indian, Caribbean & Dominion soldiers → Female munitions workers & 1918 suffrage → Conscientious objectors (L3, L4)',
       lessonsCovered: [3, 4],
+    },
+  ],
+
+  interwar_ww2: [
+    {
+      id: 'sovereignty_state_power',
+      title: 'Dictatorships, Appeasement & Total War State',
+      color: '#1e3a8a',
+      trajectory: '1922–33 collapse of democracy → 1938 Munich & 1940 Emergency Powers → 1945 UN & Nuremberg settlement (L1, L2, L3, L6)',
+      lessonsCovered: [1, 2, 3, 6],
+    },
+    {
+      id: 'trade_technology_empire',
+      title: 'Blitzkrieg, Logistics & Commonwealth Sinews',
+      color: '#0369a1',
+      trajectory: 'Radar & Spitfires → 1943 Atlantic convoys, Stalingrad & D-Day → 2.5M Indian Army & Bengal Famine crisis (L3, L4, L5)',
+      lessonsCovered: [3, 4, 5],
+    },
+    {
+      id: 'ideology_faith_causation',
+      title: 'Fascism, Appeasement Myths & Atomic Dawn',
+      color: '#b91c1c',
+      trajectory: 'Interwar fascism vs Stalinism → “Guilty Men” vs archive defence → “Blitz Spirit” myth & atomic dilemma (L1, L2, L3, L6)',
+      lessonsCovered: [1, 2, 3, 6],
+    },
+    {
+      id: 'resistance_agency_rights',
+      title: 'Home Front Resilience, Colonial Agency & Hibakusha',
+      color: '#15803d',
+      trajectory: 'Shelterers & Mass Observation → Ulric Cross, East African & Indian voices demanding freedom → Hibakusha memory (L3, L5, L6)',
+      lessonsCovered: [3, 5, 6],
+    },
+  ],
+
+  medieval_world_connected: [
+    {
+      id: 'sovereignty_state_power',
+      title: 'Rival Caliphates, Outremer & African Kingdoms',
+      color: '#1e3a8a',
+      trajectory: 'Divided caliphs (929–969) → Queen Melisende & Sultan Shajar al-Durr → Sundiata, Askia Muhammad & Benin’s Lisbon embassy (L1, L4, L5, L6)',
+      lessonsCovered: [1, 4, 5, 6],
+    },
+    {
+      id: 'trade_technology_empire',
+      title: 'Paper, Monsoon Dhows, Gold & Porcelain Webs',
+      color: '#0369a1',
+      trajectory: 'Rag paper & astrolabes → Song sea lanes & Mongol paiza → Saharan salt–gold & Kilwa coins for Chinese celadon (L1, L2, L5, L6)',
+      lessonsCovered: [1, 2, 5, 6],
+    },
+    {
+      id: 'ideology_faith_causation',
+      title: 'Faith, Cosmology & Cross-Faith Trust',
+      color: '#b91c1c',
+      trajectory: 'Genizah inter-faith letters → Urban II, Mainz & 1099 siege → Psalter Map vs Al-Idrisi & Ibn Battuta scrutiny (L1, L2, L3, L4, L5, L6)',
+      lessonsCovered: [1, 2, 3, 4, 5, 6],
+    },
+    {
+      id: 'resistance_agency_rights',
+      title: 'Scholars, Women Rulers & African Diplomacy',
+      color: '#15803d',
+      trajectory: 'Lubna of Córdoba & Kalonymos at Mainz → Usama & Shajar al-Durr → Griots, Timbuktu families & Oba Ozolua’s “trade of equals” (L1, L3, L4, L5, L6)',
+      lessonsCovered: [1, 3, 4, 5, 6],
     },
   ],
 

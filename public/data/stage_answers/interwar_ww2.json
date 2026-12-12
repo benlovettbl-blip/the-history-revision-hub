@@ -1,0 +1,982 @@
+{
+  "unit_id": "interwar_ww2",
+  "lessons": {
+    "l1_collapse_of_democracy": [
+      {
+        "stage": 1,
+        "prose_hash": "65420e3c44",
+        "question_hash": "d3845d6810",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Yet war debts, border anger, and food shortages soon split voters"
+          }
+        ],
+        "context": [],
+        "stems": [
+          {
+            "badge": "UNDERLYING MOTIVE",
+            "stem": "Seeking to secure ____________ without provoking ____________, ..."
+          },
+          {
+            "badge": "IMMEDIATE TRIGGER",
+            "stem": "Once ____________ occurred, ____________ became unavoidable because..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Given contemporary fears over ____________, this mattered because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Mussolini’s triumph showed frightened elites across Europe that violent street movements could win legal power.",
+        "prose_fp": "92ca82fc"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "db79032128",
+        "question_hash": "f1857e7db1",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "In October 1929, the Wall Street Crash smashed New York share prices and wrecked world trade"
+          }
+        ],
+        "context": [],
+        "stems": [
+          {
+            "badge": "STRATEGIC BALANCE",
+            "stem": "Combining ____________ with ____________ made it possible to..."
+          },
+          {
+            "badge": "OVERCOMING OBSTACLES",
+            "stem": "Despite resistance from ____________, ____________ succeeded in..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Economic despair pushed desperate voters away from moderate coalitions toward leaders promising quick action.",
+        "prose_fp": "860ef158"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "d1cb7494fe",
+        "question_hash": "70fdd75e49",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "From 1928, his Five-Year Plans built giant steelworks, dams, and tank plants fast"
+          }
+        ],
+        "context": [],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________, control over ____________ transformed daily life by..."
+          },
+          {
+            "badge": "LIMITS & REACH",
+            "stem": "While ____________ changed rapidly, ____________ remained difficult to..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Linking this to earlier developments in ____________ shows how..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: While Stalin built a war economy, Nazi propaganda exploited middle-class fear of communism across Germany.",
+        "prose_fp": "ead29366"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "2a74f3134f",
+        "question_hash": "17c3d6999e",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "In sharp speeches, Hitler blamed the 1919 Treaty of Versailles, elected leaders, and Jewish citizens for defeat and slump"
+          }
+        ],
+        "context": [],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of hitler’s nazi movement & propaganda machine was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Combined mass rallies and Stormtrooper fear made the Nazis Germany’s largest party in the Reichstag by July 1932.",
+        "prose_fp": "f97e78cb"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "b452884b9a",
+        "question_hash": "d61d5ed217",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Yet right-wing politicians urged ageing President Hindenburg to name Hitler Chancellor on 30 January 1933"
+          }
+        ],
+        "context": [],
+        "stems": [
+          {
+            "badge": "PRACTICAL ENFORCEMENT",
+            "stem": "Enforcing ____________ across ____________ allowed authorities to..."
+          },
+          {
+            "badge": "SCALE OF IMPACT",
+            "stem": "As a result of ____________, ____________ shifted while limiting opposition."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Drawing on wider conditions such as ____________, this worked because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: By summer 1933, democracies had fallen across Italy, the USSR, and Germany, leaving rival dictatorships ready to reshape Europe.",
+        "prose_fp": "68e4b975"
+      }
+    ],
+    "l2_appeasement_road_to_war": [
+      {
+        "stage": 1,
+        "prose_hash": "8192d56ffd",
+        "question_hash": "9d10329af3",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Emperor Haile Selassie warned the League of Nations that ignoring aggression would doom Europe"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Fragile Democracies & Mussolini’s Italy",
+            "bullet": "Fragile Democracies & Mussolini’s Italy → Mussolini’s triumph showed frightened elites across Europe that violent street movements could win legal power"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "REGIONAL OR SOCIAL DIVIDE",
+            "stem": "While ____________ favoured ____________, rival groups demanded..."
+          },
+          {
+            "badge": "AVOIDING CRISIS",
+            "stem": "Without careful action over ____________, the threat of ____________ would have..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Combined with earlier challenges over ____________, this meant..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Seeing western powers hesitate taught Hitler that bold treaty-breaking met only paper protests.",
+        "prose_fp": "f87fa599"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "f9d8720c48",
+        "question_hash": "a249620c4d",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "In April 1937, German aircraft flattened the market town of Guernica, horrifying British voters who feared London would burn next"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Fragile Democracies & Mussolini’s Italy",
+            "bullet": "Fragile Democracies & Mussolini’s Italy → Mussolini’s triumph showed frightened elites across Europe that violent street movements could win legal power"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________, control over ____________ transformed daily life by..."
+          },
+          {
+            "badge": "LIMITS & REACH",
+            "stem": "While ____________ changed rapidly, ____________ remained difficult to..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Linking this to earlier developments in ____________ shows how..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Union with Austria surrounded Czechoslovakia on three sides, setting up the 1938 Munich crisis.",
+        "prose_fp": "466d8ccc"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "65730e7708",
+        "question_hash": "0d85a14be8",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Czech border forts and thirty-five army divisions stood ready to fight"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Fragile Democracies & Mussolini’s Italy",
+            "bullet": "Fragile Democracies & Mussolini’s Italy → Mussolini’s triumph showed frightened elites across Europe that violent street movements could win legal power"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of the munich conference & “peace for our time” was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Though London crowds cheered Chamberlain’s paper pledge, critics warned handing over Czech forts weakened the Allies.",
+        "prose_fp": "5517054f"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "4ad0f80e1c",
+        "question_hash": "56661c08f1",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "In March 1939, German troops occupied Prague and seized the rest of non-German Czechoslovakia"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Fragile Democracies & Mussolini’s Italy",
+            "bullet": "Fragile Democracies & Mussolini’s Italy → Mussolini’s triumph showed frightened elites across Europe that violent street movements could win legal power"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "UNDERLYING MOTIVE",
+            "stem": "Seeking to secure ____________ without provoking ____________, ..."
+          },
+          {
+            "badge": "IMMEDIATE TRIGGER",
+            "stem": "Once ____________ occurred, ____________ became unavoidable because..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Given contemporary fears over ____________, this mattered because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: With Soviet neutrality secured and a secret carve-up of Poland agreed, Hitler felt free to strike west.",
+        "prose_fp": "bd74ecc5"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "acdeecdad8",
+        "question_hash": "2617e73304",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Chamberlain waited two tense days hoping Mussolini might arrange talks, while MPs in Westminster demanded action"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Fragile Democracies & Mussolini’s Italy",
+            "bullet": "Fragile Democracies & Mussolini’s Italy → Mussolini’s triumph showed frightened elites across Europe that violent street movements could win legal power"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of the invasion of poland & britain’s declaration of war was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Debate continues today over whether appeasement delayed disaster until Britain stood ready—or made war harder to win.",
+        "prose_fp": "7b036c34"
+      }
+    ],
+    "l3_1940_survival_and_blitz": [
+      {
+        "stage": 1,
+        "prose_hash": "5492985a91",
+        "question_hash": "ed09870668",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Fast tank columns punched through the Ardennes forest, trapping Allied armies against the French coast while France surrendered in June"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Abyssinia & Rhineland Crises",
+            "bullet": "Abyssinia & Rhineland Crises → Seeing western powers hesitate taught Hitler that bold treaty-breaking met only paper protests"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________, control over ____________ transformed daily life by..."
+          },
+          {
+            "badge": "LIMITS & REACH",
+            "stem": "While ____________ changed rapidly, ____________ remained difficult to..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Linking this to earlier developments in ____________ shows how..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Churchill warned wars are not won by evacuations, yet saving trained soldiers meant Britain could still resist.",
+        "prose_fp": "de87ba28"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "5e014a5e7b",
+        "question_hash": "db8d5c1114",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Throughout summer 1940, German bombers hit airfields and ports"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Abyssinia & Rhineland Crises",
+            "bullet": "Abyssinia & Rhineland Crises → Seeing western powers hesitate taught Hitler that bold treaty-breaking met only paper protests"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "COMPETING PRESSURES",
+            "stem": "Pressured by ____________ on one side and ____________ on the other, ..."
+          },
+          {
+            "badge": "DECISIVE FACTOR",
+            "stem": "The crucial reason was ____________, which meant that ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Alongside wider pressures such as ____________, this forced..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Failing to destroy Fighter Command forced Hitler to cancel his planned cross-Channel invasion.",
+        "prose_fp": "d394f378"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "997575b256",
+        "question_hash": "cc0c558d1f",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Neighbours pulled strangers from rubble"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Abyssinia & Rhineland Crises",
+            "bullet": "Abyssinia & Rhineland Crises → Seeing western powers hesitate taught Hitler that bold treaty-breaking met only paper protests"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PRACTICAL ENFORCEMENT",
+            "stem": "Enforcing ____________ across ____________ allowed authorities to..."
+          },
+          {
+            "badge": "SCALE OF IMPACT",
+            "stem": "As a result of ____________, ____________ shifted while limiting opposition."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Drawing on wider conditions such as ____________, this worked because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Comparing official posters against private diaries forces historians to question easy myths of cheerful unity.",
+        "prose_fp": "72dc2ef1"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "296a503e12",
+        "question_hash": "3e8a6fa375",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Parliament brought in strict rationing of butter, meat, sugar, and petrol so families ate fairly while shops ran low"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Abyssinia & Rhineland Crises",
+            "bullet": "Abyssinia & Rhineland Crises → Seeing western powers hesitate taught Hitler that bold treaty-breaking met only paper protests"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC BALANCE",
+            "stem": "Combining ____________ with ____________ made it possible to..."
+          },
+          {
+            "badge": "OVERCOMING OBSTACLES",
+            "stem": "Despite resistance from ____________, ____________ succeeded in..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Behind the Home Front, secret mathematicians quietly gave Allied commanders a decisive invisible edge.",
+        "prose_fp": "51f6c626"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "2981217faf",
+        "question_hash": "eec558906a",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Mathematicians Alan Turing and Joan Clarke led teams racing to decode encrypted German Enigma radio orders that changed daily"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Abyssinia & Rhineland Crises",
+            "bullet": "Abyssinia & Rhineland Crises → Seeing western powers hesitate taught Hitler that bold treaty-breaking met only paper protests"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE PROBLEM",
+            "stem": "Faced with serious challenges over ____________, leaders could not ignore..."
+          },
+          {
+            "badge": "CHAIN OF CONSEQUENCE",
+            "stem": "Allowing ____________ to continue threatened to spark ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the backdrop of ____________, this problem grew even sharper because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Breaking enemy signals let Britain protect vital Atlantic supply convoys and turn survival into global counter-attack.",
+        "prose_fp": "e1f27ec5"
+      }
+    ],
+    "l4_global_turning_points": [
+      {
+        "stage": 1,
+        "prose_hash": "693f1ed591",
+        "question_hash": "2840113e8d",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Behind front lines, Nazi squads murdered civilians and Jewish towns—examined in full in The Shoah unit"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Blitzkrieg & Dunkirk Rescue",
+            "bullet": "Blitzkrieg & Dunkirk Rescue → Churchill warned wars are not won by evacuations, yet saving trained soldiers meant Britain could still resist"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "By introducing ____________ alongside ____________, this ensured that..."
+          },
+          {
+            "badge": "CHANGE & CONTINUITY",
+            "stem": "Although ____________ banned ____________, retaining ____________ reassured..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the wider backdrop of ____________, these steps strengthened..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Stretched supply lines and winter resistance trapped Germany inside attrition before the USA joined in December.",
+        "prose_fp": "b086ce42"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "8cf83c7e77",
+        "question_hash": "fb0be2f5e2",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Losing Suez would have cut Britain’s sea lifeline to India, Australia, and Middle Eastern oilfields"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Blitzkrieg & Dunkirk Rescue",
+            "bullet": "Blitzkrieg & Dunkirk Rescue → Churchill warned wars are not won by evacuations, yet saving trained soldiers meant Britain could still resist"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "UNDERLYING MOTIVE",
+            "stem": "Seeking to secure ____________ without provoking ____________, ..."
+          },
+          {
+            "badge": "IMMEDIATE TRIGGER",
+            "stem": "Once ____________ occurred, ____________ became unavoidable because..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Given contemporary fears over ____________, this mattered because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Securing Egypt kept Middle Eastern oil and Indian Ocean supply lanes open while opening a road toward southern Italy.",
+        "prose_fp": "8002aff6"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "ca4c9987e5",
+        "question_hash": "727acde4b8",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "German U-boat wolfpacks hunted Atlantic merchant convoys carrying wheat, steel, and oil from Canada and the USA"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Blitzkrieg & Dunkirk Rescue",
+            "bullet": "Blitzkrieg & Dunkirk Rescue → Churchill warned wars are not won by evacuations, yet saving trained soldiers meant Britain could still resist"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC BALANCE",
+            "stem": "Combining ____________ with ____________ made it possible to..."
+          },
+          {
+            "badge": "OVERCOMING OBSTACLES",
+            "stem": "Despite resistance from ____________, ____________ succeeded in..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Winning the Atlantic let millions of tonnes of American food, fuel, and troops reach Britain for D-Day.",
+        "prose_fp": "54b3201f"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "fd87652c0d",
+        "question_hash": "ce1a33b814",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "German bombers reduced the city to rubble, yet Soviet soldiers and factory workers fought room by room across ruined steelworks"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Blitzkrieg & Dunkirk Rescue",
+            "bullet": "Blitzkrieg & Dunkirk Rescue → Churchill warned wars are not won by evacuations, yet saving trained soldiers meant Britain could still resist"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE PROBLEM",
+            "stem": "Faced with serious challenges over ____________, leaders could not ignore..."
+          },
+          {
+            "badge": "CHAIN OF CONSEQUENCE",
+            "stem": "Allowing ____________ to continue threatened to spark ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the backdrop of ____________, this problem grew even sharper because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Four-fifths of German military casualties occurred on the Eastern Front, clearing the way for Western landings.",
+        "prose_fp": "1b565c01"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "ed2fab5910",
+        "question_hash": "9d34d8ba7e",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "On 6 June 1944, seven thousand ships carried 156,000 British, US, and Canadian troops onto Normandy beaches"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Blitzkrieg & Dunkirk Rescue",
+            "bullet": "Blitzkrieg & Dunkirk Rescue → Churchill warned wars are not won by evacuations, yet saving trained soldiers meant Britain could still resist"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "By introducing ____________ alongside ____________, this ensured that..."
+          },
+          {
+            "badge": "CHANGE & CONTINUITY",
+            "stem": "Although ____________ banned ____________, retaining ____________ reassured..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the wider backdrop of ____________, these steps strengthened..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Soviet and Western soldiers met in Berlin in May 1945, ending Europe’s war while Asia fought on.",
+        "prose_fp": "6fa4899e"
+      }
+    ],
+    "l5_empire_commonwealth_victory": [
+      {
+        "stage": 1,
+        "prose_hash": "6c22d1058e",
+        "question_hash": "a60f5b6f73",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "” Between 1939 and 1945, 2"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Barbarossa & Global Shift",
+            "bullet": "Barbarossa & Global Shift → Stretched supply lines and Soviet winter resistance trapped Germany inside a giant war of attrition before the USA joined in December"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "UNDERLYING MOTIVE",
+            "stem": "Seeking to secure ____________ without provoking ____________, ..."
+          },
+          {
+            "badge": "IMMEDIATE TRIGGER",
+            "stem": "Once ____________ occurred, ____________ became unavoidable because..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Given contemporary fears over ____________, this mattered because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Indian troops earned over thirty Victoria Crosses while Indian factories supplied millions of uniforms, shells, and boots.",
+        "prose_fp": "48941008"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "9145f6f145",
+        "question_hash": "e05b61fea3",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "In 1941, African and Indian troops drove Italian armies out of Ethiopia, restoring Emperor Haile Selassie"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Barbarossa & Global Shift",
+            "bullet": "Barbarossa & Global Shift → Stretched supply lines and Soviet winter resistance trapped Germany inside a giant war of attrition before the USA joined in December"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of african soldiers & supplies: east africa to the chindwin was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Shared service across oceans exposed racial double standards inside colonial regiments and stirred post-war calls for self-rule.",
+        "prose_fp": "3f50c404"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "c1d2d41a84",
+        "question_hash": "131112172b",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Trinidadian navigator Ulric Cross flew eighty raids over Germany, while Lilian Bader became a pioneering Black WAAF instrument fixer"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Barbarossa & Global Shift",
+            "bullet": "Barbarossa & Global Shift → Stretched supply lines and Soviet winter resistance trapped Germany inside a giant war of attrition before the USA joined in December"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________, control over ____________ transformed daily life by..."
+          },
+          {
+            "badge": "LIMITS & REACH",
+            "stem": "While ____________ changed rapidly, ____________ remained difficult to..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Linking this to earlier developments in ____________ shows how..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: At home in Britain, West Indian pioneers met both warm comradeship and stinging colour-bar prejudice.",
+        "prose_fp": "ef3db54a"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "e572fc8be3",
+        "question_hash": "00856a9b55",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "In August 1942, Mahatma Gandhi led the Quit India Movement, urging Britain to grant Indian freedom first"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Barbarossa & Global Shift",
+            "bullet": "Barbarossa & Global Shift → Stretched supply lines and Soviet winter resistance trapped Germany inside a giant war of attrition before the USA joined in December"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of the cost of empire: strain, famine & anti-colonial protest was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Suffering under imperial rule convinced millions of colonised subjects that Britain could no longer rule them after 1945.",
+        "prose_fp": "6b9abee7"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "d20c817492",
+        "question_hash": "7bd1fdfcd6",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Britain sat deep in debt"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Barbarossa & Global Shift",
+            "bullet": "Barbarossa & Global Shift → Stretched supply lines and Soviet winter resistance trapped Germany inside a giant war of attrition before the USA joined in December"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PRACTICAL ENFORCEMENT",
+            "stem": "Enforcing ____________ across ____________ allowed authorities to..."
+          },
+          {
+            "badge": "SCALE OF IMPACT",
+            "stem": "As a result of ____________, ____________ shifted while limiting opposition."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Drawing on wider conditions such as ____________, this worked because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Wartime promises of freedom outlived the war itself, ending old empires within a single generation.",
+        "prose_fp": "9de796dc"
+      }
+    ],
+    "l6_pacific_atomic_aftermath": [
+      {
+        "stage": 1,
+        "prose_hash": "40754ca98c",
+        "question_hash": "68494ac4a4",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Within weeks, Japanese forces swept across Malaya, Hong Kong, the Philippines, and Burma"
+          }
+        ],
+        "context": [
+          {
+            "hint": "The 2.5M Indian Volunteer Army",
+            "bullet": "The 2.5M Indian Volunteer Army → Indian troops earned over thirty Victoria Crosses while Indian factories supplied millions of uniforms, shells, and boots"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "REGIONAL OR SOCIAL DIVIDE",
+            "stem": "While ____________ favoured ____________, rival groups demanded..."
+          },
+          {
+            "badge": "AVOIDING CRISIS",
+            "stem": "Without careful action over ____________, the threat of ____________ would have..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Combined with earlier challenges over ____________, this meant..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Churchill called Singapore’s loss Britain’s worst military disaster, shattering European imperial prestige across Asia.",
+        "prose_fp": "38a7c13c"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "cfd2591bb9",
+        "question_hash": "ac5e99cc2f",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Slowly, Allied forces began island-hopping —skipping isolated Japanese garrisons and seizing key airstrips moving closer to Tokyo"
+          }
+        ],
+        "context": [
+          {
+            "hint": "The 2.5M Indian Volunteer Army",
+            "bullet": "The 2.5M Indian Volunteer Army → Indian troops earned over thirty Victoria Crosses while Indian factories supplied millions of uniforms, shells, and boots"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________, control over ____________ transformed daily life by..."
+          },
+          {
+            "badge": "LIMITS & REACH",
+            "stem": "While ____________ changed rapidly, ____________ remained difficult to..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Linking this to earlier developments in ____________ shows how..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Meanwhile, American codebreakers intercepted Tokyo debates showing deep resistance to unconditional surrender.",
+        "prose_fp": "308c2a43"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "f27a504598",
+        "question_hash": "de53e0070c",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Rejecting a harmless warning blast, President Truman ordered nuclear strikes to force rapid surrender"
+          }
+        ],
+        "context": [
+          {
+            "hint": "The 2.5M Indian Volunteer Army",
+            "bullet": "The 2.5M Indian Volunteer Army → Indian troops earned over thirty Victoria Crosses while Indian factories supplied millions of uniforms, shells, and boots"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of hiroshima & nagasaki: the atomic dawn was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: On 8 August, Soviet armies also declared war on Japan, crushing Tokyo’s last diplomatic hope.",
+        "prose_fp": "3e077ab4"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "6dbeddfdaa",
+        "question_hash": "e2236a2a2d",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Defenders of Truman’s choice argued the bombs spared troops from a bloody 1946 mainland invasion"
+          }
+        ],
+        "context": [
+          {
+            "hint": "The 2.5M Indian Volunteer Army",
+            "bullet": "The 2.5M Indian Volunteer Army → Indian troops earned over thirty Victoria Crosses while Indian factories supplied millions of uniforms, shells, and boots"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "UNDERLYING MOTIVE",
+            "stem": "Seeking to secure ____________ without provoking ____________, ..."
+          },
+          {
+            "badge": "IMMEDIATE TRIGGER",
+            "stem": "Once ____________ occurred, ____________ became unavoidable because..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Given contemporary fears over ____________, this mattered because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Whether meant to save lives or warn Moscow, nuclear weapons instantly changed world politics.",
+        "prose_fp": "adfae4ca"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "4b65870809",
+        "question_hash": "307d430d7e",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "At Yalta in February 1945, leaders agreed to split Germany and hold “free votes” across Eastern Europe"
+          }
+        ],
+        "context": [
+          {
+            "hint": "The 2.5M Indian Volunteer Army",
+            "bullet": "The 2.5M Indian Volunteer Army → Indian troops earned over thirty Victoria Crosses while Indian factories supplied millions of uniforms, shells, and boots"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC BALANCE",
+            "stem": "Combining ____________ with ____________ made it possible to..."
+          },
+          {
+            "badge": "OVERCOMING OBSTACLES",
+            "stem": "Despite resistance from ____________, ____________ succeeded in..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: As the Second World War ended in September 1945, nuclear fear and rival superpowers opened the Cold War era.",
+        "prose_fp": "d4a5671f"
+      }
+    ]
+  }
+}

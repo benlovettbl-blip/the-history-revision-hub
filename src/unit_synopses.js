@@ -198,6 +198,32 @@ export const unitSynopses = {
       'Treaty of Versailles & The League of Nations (1919)',
     ],
   },
+  interwar_ww2: {
+    period: '1919 – 1945',
+    synopsis:
+      "After the Great War ended in 1918, fragile democracies collapsed into dictatorship across Italy, the Soviet Union, and Germany—driving Europe toward appeasement and total war. Witness the desperate summers of 1940—from Dunkirk and the Battle of Britain to civilian nights under the Blitz—before tracing how interconnected turning points at El Alamein, Stalingrad, the Atlantic, and Normandy broke Axis power. Discover why Britain could never have survived without millions of soldiers and workers across India, Africa, the Caribbean, and the Dominions, and weigh the human tragedy and atomic dawn of Hiroshima and Nagasaki in 1945.",
+    tags: [
+      'Collapse of European Democracy (1919–1933)',
+      'Appeasement, Munich & Road to War (1933–1939)',
+      '1940 Survival, Battle of Britain & The Blitz',
+      'Stalingrad, El Alamein, Atlantic & D-Day',
+      'Global Empire & Commonwealth Forces',
+      'Pacific War, Hiroshima & 1945 Aftermath',
+    ],
+  },
+  medieval_world_connected: {
+    period: 'c. 900 – 1500',
+    synopsis:
+      "Before 1500, global wealth, science, and trade pulsed across multiple vibrant centres beyond Western Europe. Follow cheap rag paper and Arabic scholarship linking rival caliphates in Baghdad, Fatimid Cairo, and Umayyad Córdoba, trace monsoon dhows and Mongol paiza passes carrying ideas, diplomats like Rabban Bar Sauma, and plague from China to England’s King Edward I, and test the First Crusade and Outremer through Latin, Byzantine, Jewish, and Islamic witnesses. Journey south across the Sahara to examine Sundiata, Mansa Musa’s proud Cairo diplomacy, Timbuktu’s banco architecture and manuscript libraries, Great Zimbabwe’s granite towers, Kilwa’s Swahili gold coins, and Benin’s late-fifteenth-century “trade of equals” with Lisbon.",
+    tags: [
+      'Baghdad, Cairo & Córdoba (c. 900–1100)',
+      'Silk Roads, Monsoon Seas & Mongol Pax',
+      'First Crusade Multi-Perspective Study',
+      'Outremer: Queen Melisende & Shajar al-Durr',
+      'Mansa Musa, Mali & Timbuktu Manuscripts',
+      'Songhai, Benin & Great Zimbabwe Before 1500',
+    ],
+  },
   the_shoah: {
     period: '1933 – 1945',
     synopsis:
@@ -804,6 +830,10 @@ export const UNIT_HOME_HOOKS = {
     'Trace how German unification, imperial rivalry, the Dreadnought arms race, and rival alliances turned Europe into a powder keg. Follow the thirty-day July Crisis after Sarajevo that pulled the continent into total war.',
   great_war_part2:
     'Follow the Great War from 1914 enlistment to industrial trench warfare on the Western Front and the Somme. Examine the global sacrifice of Empire troops, life on the Home Front, and the bitter 1919 peace at Versailles.',
+  interwar_ww2:
+    'Trace the rise of Mussolini, Stalin, and Hitler out of 1920s crisis, the fierce debate over appeasement, and Britain’s 1940 survival in the skies and Blitz shelters. Connect El Alamein, Stalingrad, the Atlantic, and D-Day alongside millions of Commonwealth soldiers and the solemn 1945 atomic aftermath.',
+  medieval_world_connected:
+    'Journey from Abbasid Baghdad, Fatimid Cairo, and Umayyad Córdoba across monsoon Indian Ocean sea lanes and Mongol highways to Mansa Musa’s Mali, Great Zimbabwe, and Benin—testing chronicles against manuscripts, coins, and maps to see why Western Europe sat on the outer edge before 1500.',
   the_shoah:
     'Begin with vibrant pre-war European Jewish life before tracing how Nazi racial laws stripped citizens of rights and led to industrial mass murder. Confront the Warsaw Ghetto, Auschwitz-Birkenau, armed resistance, rescue, and post-war justice.',
   cold_war:

@@ -10,7 +10,7 @@ Activate this skill whenever creating, updating, refactoring, or syncing a Key S
 
 ## Delegation to Companion Skills
 - **KS3 Companion Textbooks:** Must strictly follow `ks3-classroom-textbook-engine` (**100% pure narrative reading anthologies**—zero primary source boxes, zero vocabulary ribbons, zero exam rubrics, zero in-prose `para-ref` pills).
-- **KS3 Pupil Workbooks:** Must strictly follow `pupil-workbook-engine` (**16-Page or 20-Page Gold Standard A3 Saddle-Stitch Double-Page Workbooks** via `scripts/render_<unit_id>_workbook.cjs`—never the retired `generate_pupil_workbooks.cjs` monolith).
+- **KS3 Pupil Workbooks:** Must strictly follow `pupil-workbook-engine` (**28-Page, 32-Page, or 36-Page Gold Standard 4-Pages-Per-Enquiry A3 Saddle-Stitch Workbooks** via `scripts/render_<unit_id>_workbook.cjs`—2-page Open Cornell spread via `render_ks3_cornell_spread.cjs`, content-led `P+2` Deep Thinking Lab, non-tariff `P+3` KS3 Extended Writing via `render_ks3_extended_writing_recto.cjs` with zero GCSE questions/mark codes, Contrasting Artworks Centrefold, Mind-Map Spine, Synthesis Notes, and v3 Home Read-Aloud Passport Back Cover; never the legacy 16p–20p 2-pages-per-enquiry layout or retired `generate_pupil_workbooks.cjs` monolith).
 - **KS3 Quiz Packs:** Must strictly follow `retrieval-companion-engine` (**8-Page Zero-Spillover Retrieval Companion**).
 
 ---

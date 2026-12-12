@@ -127,6 +127,9 @@
 /medieval-england*
   Cache-Control: no-cache, must-revalidate, max-age=0
 
+/medieval-world-connected-baghdad-silk-roads-crusades-mali-900-1500*
+  Cache-Control: no-cache, must-revalidate, max-age=0
+
 /tudors-stuarts-parliament*
   Cache-Control: no-cache, must-revalidate, max-age=0
 
@@ -149,6 +152,9 @@
   Cache-Control: no-cache, must-revalidate, max-age=0
 
 /first-world-war-1914-1919*
+  Cache-Control: no-cache, must-revalidate, max-age=0
+
+/interwar-dictatorships-second-world-war-1919-1945*
   Cache-Control: no-cache, must-revalidate, max-age=0
 
 /the-holocaust-shoah*

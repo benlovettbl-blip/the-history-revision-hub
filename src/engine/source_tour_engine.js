@@ -26,6 +26,8 @@ export const UNITS_WITH_SOURCE_TOURS = new Set([
   'post_war_britain',
   'great_war',
   'great_war_part2',
+  'interwar_ww2',
+  'medieval_world_connected',
   'the_shoah',
   'eee',
   'anglo_saxon_norman',

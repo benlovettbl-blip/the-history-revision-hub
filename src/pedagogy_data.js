@@ -1199,4 +1199,65 @@ export const PEDAGOGY_RESEARCH_BANK = [
       },
     ],
   },
+  {
+    id: 'counsell_fiorella_ks3_workbook_bridge_tasks',
+    author: 'Christine Counsell, Michael Riley, Arthur Chapman, Logan Fiorella, Richard Mayer & EEF',
+    affiliation: 'The Historical Association (Teaching History) / Education Endowment Foundation / Ofsted (2023) / BDA (2023)',
+    category: 'KS3 Enquiry Workbooks',
+    categoryBadge: 'badge-indigo',
+    title: 'Content-Led KS3 Bridge Tasks & SOI Transfer From Notes to Extended Writing',
+    subtitle:
+      'Replacing Mechanical 5-Template Carousels With an 8-Family Monochrome Repertoire, Scaffold Fading & Verdict Strips',
+    overview:
+      'In HistoryStep’s 4-page KS3 enquiry sequence, Spread 1 (Pages 1–2 Open Cornell notes) operationalises the Select phase of Fiorella and Mayer’s Select–Organize–Integrate (SOI) generative learning framework, while facing Spread 2 (Pages 3–4) executes Organize on Page 3 ("Deep Thinking Lab") and Integrate on Page 4 with zero page-flipping split-attention. UK History pedagogy and cognitive science establish that forcing enquiries through a fixed 5-template carousel induces epistemic distortion and template fatigue; Page 3 must be content-led across an 8-family monochrome repertoire.',
+    analysisHeading: 'The Fixed-Rotation & Premature-Formula Trap',
+    analysisText:
+      'Mechanical graphic rotation triggers additive fallacies in Causal Pies, temporal erasure in static Diamond 9 grids, spurious quantification in single-line Living Graphs, split-attention in incidental Map + Source boxes, and 1D flattening of historiographical method. Simultaneously, Ofsted (2023) found premature GCSE exam backwash weakening substantive knowledge in over a third of inspected schools, while Foster & Gadd (2013) show rigid PEEL acronyms distort argument construction.',
+    evidenceHeading: 'Disciplinary, Generative & Cognitive Load Grounding',
+    evidenceText:
+      'Fiorella & Mayer (2015, 2016) demonstrate strong transfer gains from learner-generated explanations (g = 0.35), self-explaining (median d = 0.61), and articulating explanations to peers (median d = 0.71). EEF (2021) confirms graphic organisers succeed only insofar as pupils self-generate relationships rather than filling templates passively. Riley (2000), Fordham (2016), Dawson, and Caviglioli anchor a bounded 8-family repertoire where routine familiarity builds across Years 7–9 while each enquiry question selects the exact spatial or textual tool required, fading scaffolds from Year 7 to Year 9 under Sweller’s expertise reversal effect.',
+    applicationHeading: 'Departmental & Workbook Implementation',
+    implementation: [
+      '4-Page SOI Architecture: Pages 1–2 Open Cornell Spread (Select) turns onto facing Pages 3–4 (Organize → Integrate) with zero split-attention page flips.',
+      '8-Family Content-Led Repertoire & Decision Boundary: Combines 4 spatial diagrams (Chunk, Compare, Dual-Track Sequence, Causal Web/Shockwave Ripple) with 4 textual disciplinary tasks (Wide-Margin Numbered Source Extracts, Multi-Row Comparison Matrices, Contrasting Historians’ Claim/Tone/Evidence Audits, and Sentence-Level/Counterfactual Sorting).',
+      'Zero-Giveaway P+2 → P+3 Transfer Mechanics: Integrates diagram labels directly inside shapes, embeds an Evidential Selection Filter ("select sharpest facts, discard weaker ones"), a 1-line Partner Check oral rehearsal cue, and a ~25mm "My Core Argument (Before Writing)" Verdict Synthesis Strip.',
+      'Year 7 → Year 9 Scaffold Fading & Zero GCSE Backwash: Shifts from worked examples and pre-labelled categories in Year 7 to pupil-generated criteria and methodological historiography in Year 9—retiring GCSE mark tariffs and rigid PEEL labels.',
+      'BDA (2023) Commercial Stock & 10-Point Audit Rubric: Specifies uncoated matte off-white/cream opaque stock under #000000 ink with clean 12–14pt sans-serif typography where layout permits, and applies a 10-point surgical audit rubric to existing KS3 booklets.',
+    ],
+    protocolHeading: 'Classroom Protocol for History Teachers',
+    teacherProtocols: [
+      'Model one row or causal link live under the visualiser in Year 7 or when introducing a new Page 3 task family, then fade guidance in Years 8–9.',
+      'Keep Pages 3 and 4 open side-by-side (or place loose sheets adjacent) and enforce the 60-second Partner Check before pupils write their Verdict Strip.',
+      'Use the Page 3 Evidential Selection Filter to prune 2 weaker facts before pupils draft on Page 4 so prose stays analytical rather than chronological fact-dumping.',
+    ],
+    citations: [
+      'Counsell, C. (2023/2024). Teaching History, 193; Riley, M. (2000). "Into the Key Stage 3 history garden", Teaching History, 99.',
+      'Chapman, A. (2003). Teaching History, 112; Woodcock, J. (2005). Teaching History, 119; Foster, R. & Gadd, S. (2013). Teaching History, 152.',
+      'Fiorella, L. & Mayer, R. E. (2015/2016). Learning as a Generative Activity / Educational Psychology Review.',
+      'Education Endowment Foundation (EEF) (2020/2021). Special Educational Needs in Mainstream Schools & Cognitive Science Approaches in the Classroom.',
+      'Ofsted (2023). Rich Encounters with the Past: History Subject Report; British Dyslexia Association (BDA) (2023). Dyslexia Friendly Style Guide.',
+    ],
+    links: [
+      {
+        title: 'Historical Association: Teaching History Journal',
+        url: 'https://www.history.org.uk/secondary/categories/436/module/8702/teaching-history',
+        displayText: 'www.history.org.uk/secondary/categories/436/module/8702/teaching-history',
+      },
+      {
+        title: 'EEF: Cognitive Science Approaches in the Classroom Review',
+        url: 'https://educationendowmentfoundation.org.uk/education-evidence/evidence-reviews/cognitive-science-approaches-in-the-classroom',
+        displayText: 'educationendowmentfoundation.org.uk (Cognitive Science Review)',
+      },
+      {
+        title: 'Ofsted (2023): Rich Encounters with the Past — History Subject Report',
+        url: 'https://www.gov.uk/government/publications/subject-report-series-history/rich-encounters-with-the-past-history-subject-report',
+        displayText: 'gov.uk (Ofsted History Subject Report 2023)',
+      },
+      {
+        title: 'British Dyslexia Association: Dyslexia Friendly Style Guide',
+        url: 'https://www.bdadyslexia.org.uk/advice/employers/creating-a-dyslexia-friendly-workplace/dyslexia-friendly-style-guide',
+        displayText: 'www.bdadyslexia.org.uk (Dyslexia Style Guide)',
+      },
+    ],
+  },
 ];

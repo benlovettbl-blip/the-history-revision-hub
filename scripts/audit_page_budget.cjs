@@ -329,6 +329,7 @@ async function auditPageBudget(page, options = {}) {
           }
 
           // 4. Inter-Task Void Audit (Measure vertical distance between consecutive task blocks)
+          const isCoreV2 = p.getAttribute('data-core-ks3-engine') === 'v2';
           let maxInterTaskGap = 0;
           const isCover =
             p.classList.contains('cover-page') ||
@@ -359,6 +360,23 @@ async function auditPageBudget(page, options = {}) {
               const rNext = next.getBoundingClientRect();
               const vGap = Math.max(0, Math.round(rNext.top - rCurrent.bottom));
               maxInterTaskGap = Math.max(maxInterTaskGap, vGap);
+            }
+
+            if (isCoreV2) {
+              const rectoBody = p.querySelector('[data-recto-body]');
+              if (rectoBody) {
+                const rectoKids = Array.from(rectoBody.children).filter((el) => {
+                  if (['SCRIPT', 'STYLE', 'LINK'].includes(el.tagName)) return false;
+                  const r = el.getBoundingClientRect();
+                  return r.width > 0 && r.height > 0;
+                });
+                for (let i = 0; i < rectoKids.length - 1; i++) {
+                  const rCur = rectoKids[i].getBoundingClientRect();
+                  const rNxt = rectoKids[i + 1].getBoundingClientRect();
+                  const vGap = Math.max(0, Math.round(rNxt.top - rCur.bottom));
+                  maxInterTaskGap = Math.max(maxInterTaskGap, vGap);
+                }
+              }
             }
           }
 
@@ -643,6 +661,73 @@ async function auditPageBudget(page, options = {}) {
           }
           const hasPrintedJargon = printedJargonHits.length > 0;
 
+          // 11. Core KS3 v2 Automated Craft Gates (only on pages tagged data-core-ks3-engine="v2")
+          const coreSmallFonts = [];
+          const coreCraftViolations = [];
+          const isBackCoverV2 =
+            Boolean(p.querySelector('.back-body-content')) ||
+            Boolean(p.querySelector('[data-backcover-readable]'));
+          if (isCoreV2 && !isCover && !isBackCoverV2) {
+            // 11a. Interior pupil text >= 9.0pt
+            const pEls = Array.from(
+              p.querySelectorAll('[data-pupil-text], .recto-task-stem, .kew-connectives, .kew-selfcheck, .core-table td, .core-table th'),
+            );
+            for (const el of pEls) {
+              if (coreSmallFonts.length >= 6) break;
+              if (el.closest('.page-footer-strip, svg, [data-caption]')) continue;
+              const txt = (el.innerText || el.textContent || '').replace(/\s+/g, ' ').trim();
+              if (txt.length < 18) continue;
+              const pt = (parseFloat(window.getComputedStyle(el).fontSize) || 0) * 0.75;
+              if (pt < 8.95) {
+                coreSmallFonts.push({ pt: Number(pt.toFixed(2)), text: txt.slice(0, 40) });
+              }
+            }
+
+            // 11b. Zero outer borders on <svg> elements
+            Array.from(p.querySelectorAll('svg')).forEach((svgEl) => {
+              const cs = window.getComputedStyle(svgEl);
+              if (parseFloat(cs.borderTopWidth) > 0 || parseFloat(cs.borderLeftWidth) > 0) {
+                if (!coreCraftViolations.includes('svg-outer-box')) {
+                  coreCraftViolations.push('svg-outer-box');
+                }
+              }
+            });
+
+            // 11c. Zero dangling vertical table dividers (final row missing bottom rule)
+            Array.from(p.querySelectorAll('table')).forEach((tbl) => {
+              const lastTr = tbl.querySelector('tbody tr:last-child');
+              if (!lastTr) return;
+              const trCs = window.getComputedStyle(lastTr);
+              const hasRightDivider = Array.from(lastTr.querySelectorAll('td')).some(
+                (td) => parseFloat(window.getComputedStyle(td).borderRightWidth) > 0.3,
+              );
+              if (hasRightDivider && parseFloat(trCs.borderBottomWidth) < 0.5) {
+                if (!coreCraftViolations.includes('dangling-table-border')) {
+                  coreCraftViolations.push('dangling-table-border');
+                }
+              }
+            });
+
+            // 11d. Zero spoiler subheadings on Recto pages
+            const spoilerPatterns = [
+              /\bCausal Verb\s*\(/i,
+              /\bCargo shipped south\b/i,
+              /\bCaptives\s*&\s*conditions\b/i,
+              /\bPlantation cargo home\b/i,
+              /\bRefute using\b/i,
+              /\bList Demerara\b/i,
+              /\bList 1832 Reform\b/i,
+            ];
+            for (const srx of spoilerPatterns) {
+              const sm = pageVisibleText.match(srx);
+              if (sm) {
+                coreCraftViolations.push(`spoiler-prompt:"${sm[0]}"`);
+              }
+            }
+          }
+          const isCoreFontTooSmall = coreSmallFonts.length > 0;
+          const hasCoreCraftViolation = coreCraftViolations.length > 0;
+
           const utilizationPct =
             clientH > 0
               ? Math.min(100, Math.max(0, Math.round(((clientH - unusedBottom) / clientH) * 100)))
@@ -671,6 +756,8 @@ async function auditPageBudget(page, options = {}) {
             isVoidSection ||
             isVoidCardInternal ||
             hasPrintedJargon ||
+            isCoreFontTooSmall ||
+            hasCoreCraftViolation ||
             isVoidBackCover ||
             isTextClipped ||
             isCroppedSource ||
@@ -735,6 +822,10 @@ async function auditPageBudget(page, options = {}) {
             coverBlurbVoidPx,
             isChecklistTruncated,
             truncatedChecklistItems,
+            isCoreFontTooSmall,
+            coreSmallFonts,
+            hasCoreCraftViolation,
+            coreCraftViolations,
             pageId: p.id || `Page ${pageNum}`,
           });
         });
@@ -851,6 +942,13 @@ function printSpaceAuditReport(audit, title = 'DOCUMENT') {
     }
     if (res.hasPrintedJargon) {
       issues.push(`❌ PRINTED JARGON [${(res.printedJargonHits || []).join(', ')}]`);
+    }
+    if (res.isCoreFontTooSmall) {
+      const fSample = (res.coreSmallFonts || []).slice(0, 2).map((f) => `${f.pt}pt "${f.text}"`).join('; ');
+      issues.push(`❌ CORE TEXT <9pt [${fSample}]`);
+    }
+    if (res.hasCoreCraftViolation) {
+      issues.push(`❌ CORE CRAFT [${(res.coreCraftViolations || []).join(', ')}]`);
     }
     if (res.isVoidBackCover) {
       issues.push(`❌ BACK COVER BOTTOM VOID (${res.backCoverBottomVoid}px > 35px max)`);

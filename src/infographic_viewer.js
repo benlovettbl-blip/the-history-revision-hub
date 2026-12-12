@@ -2456,11 +2456,13 @@ function extractTopicExamQuestions(lesson, unitId, item) {
   // KS3 & Depth Units (extract tasks and clues instead of GCSE tariffs)
   const isKS3Unit = [
     'medieval_england',
+    'medieval_world_connected',
     'monarchy_religion_power',
     'the_shoah',
     'cold_war',
     'great_war',
     'great_war_part2',
+    'interwar_ww2',
     'industrialisation_and_empire',
     'first_british_empire',
     'second_british_empire',

@@ -101,6 +101,7 @@ export function refreshSidebarUnits() {
     const ks3Units = getOrderedUnits([
       'water_and_sanitation',
       'medieval_england',
+      'medieval_world_connected',
       'monarchy_religion_power',
       'first_british_empire',
       'industrialisation_and_empire',
@@ -108,6 +109,7 @@ export function refreshSidebarUnits() {
       'australia',
       'great_war',
       'great_war_part2',
+      'interwar_ww2',
       'the_shoah',
       'cold_war',
       'post_war_britain',

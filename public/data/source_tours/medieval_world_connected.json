@@ -1,0 +1,100 @@
+{
+  "unitId": "medieval_world_connected",
+  "version": 1,
+  "tours": {
+    "mwc_cf_psalter_map_1265": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Audio Guide (Psalter Map 1265)",
+      "matchSourceIds": [
+        "l6_connected_worlds_before_1500_src_e"
+      ],
+      "title": "The London Psalter World Map (c. 1265)",
+      "eyebrow": "Cartographic Contrast · England, c. 1265",
+      "image": "/images/medieval_world_connected/tour_london_psalter_map_1265.jpg",
+      "audio": "/audio/source_tours/mwc_cf_psalter_map_1265.mp3",
+      "credit": "Miniature mappa mundi painted in England inside a Latin prayer book (British Library Add MS 28681, fol. 9r, c. 1265, Public Domain).",
+      "durationSec": 51.58,
+      "beats": [
+        {
+          "id": "b0",
+          "label": "East at the Top: Christ & Eden",
+          "startSec": 0.0,
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 22,
+          "subtitle": "Look up at the crown of this thirteenth-century English prayer-book map. Instead of placing North at the top, medieval Christian mapmakers placed East upward toward Paradise—where Christ rises in majesty flanked by swinging incense-bearing angels above the circular Garden of Eden."
+        },
+        {
+          "id": "b1",
+          "label": "Exact Bullseye Centre: Jerusalem",
+          "startSec": 17.28,
+          "scale": 2.35,
+          "originX": 50,
+          "originY": 54,
+          "subtitle": "Follow your eye straight to the golden bullseye dead in the middle of the earth disc. Jerusalem sits at the spiritual centre of the cosmos, with the Mediterranean Sea running downward and Europe pushed into the lower left corner."
+        },
+        {
+          "id": "b2",
+          "label": "Southern Rim & Imagined Peoples",
+          "startSec": 31.16,
+          "scale": 2.2,
+          "originX": 76,
+          "originY": 68,
+          "subtitle": "Now inspect the narrow boxes painted down the right-hand rim, south of the bright red strip marking the Red Sea. Because English monks knew almost nothing firsthand beyond the Mediterranean, they filled distant southern lands with fourteen imagined marvels—before later travellers and al-Idrisi’s maps challenged those boundaries."
+        }
+      ],
+      "matchImageSubstrings": [
+        "tour_london_psalter_map_1265"
+      ],
+      "watchQuestion": "Look closely at the top, exact centre, and outer rim: how does this English Psalter map show medieval Christian priorities rather than modern compass geography?"
+    },
+    "mwc_cf_al_idrisi_1154": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Audio Guide (Al-Idrisi 1154)",
+      "matchSourceIds": [
+        "l2_silk_roads_indian_ocean_src_a"
+      ],
+      "title": "Muhammad al-Idrisi’s World Map (Tabula Rogeriana, 1154)",
+      "eyebrow": "Cartographic Contrast · Palermo, 1154",
+      "image": "/images/medieval_world_connected/l02_src_a_al_idrisi_map_1154.jpg",
+      "audio": "/audio/source_tours/mwc_cf_al_idrisi_1154.mp3",
+      "credit": "Modern North-up edition (Konrad Miller, 1929) of Andalusi geographer Muhammad al-Idrisi’s 1154 Tabula Rogeriana created for King Roger II of Sicily (Public Domain).",
+      "durationSec": 59.41,
+      "beats": [
+        {
+          "id": "b0",
+          "label": "Inverted Orientation & Royal Commission",
+          "startSec": 0.0,
+          "scale": 1.35,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Notice the upside-down German title along the top edge—a clue that Konrad Miller flipped al-Idrisi’s 1154 Arabic chart to match modern European North-up habits. Originally drawn South-at-top for Christian King Roger II of Sicily, it proves Muslim and Christian scholars collaborated openly to chart real ports and distances."
+        },
+        {
+          "id": "b1",
+          "label": "Seven Climate Bands & Mediterranean Spine",
+          "startSec": 21.03,
+          "scale": 2.05,
+          "originX": 28,
+          "originY": 56,
+          "subtitle": "Zoom onto the western half around Sicily, Spain, and North Africa. Instead of placing one holy city at a religious centre, al-Idrisi ruled the earth into seven horizontal climate belts and ten vertical panels, interviewing sailors and merchants to map harbours, islands, and mountain passes."
+        },
+        {
+          "id": "b2",
+          "label": "Indian Ocean & Afro-Eurasian Seas",
+          "startSec": 40.1,
+          "scale": 2.05,
+          "originX": 72,
+          "originY": 74,
+          "subtitle": "Sweep east across the blue-painted Red Sea, Arabian coast, and island-filled Indian Ocean toward India and China. Long before European oceanic empires, al-Idrisi pictured Afro-Eurasian seas as practical trading highways linking East Africa, the Middle East, and East Asia."
+        }
+      ],
+      "matchImageSubstrings": [
+        "l02_src_a_al_idrisi_map_1154"
+      ],
+      "watchQuestion": "Why did an Andalusi Muslim geographer and a Christian king build a map ordered by climate zones and shipping seas rather than angels and religious symbols?"
+    }
+  }
+}

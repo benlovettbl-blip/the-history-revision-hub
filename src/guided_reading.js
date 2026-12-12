@@ -22,6 +22,7 @@ import {
 
 const COMFORT_STORAGE_KEY = 'hh_literary_comfort_v1';
 const UPPER_KS3_UNITS = new Set([
+  'medieval_world_connected',
   'monarchy_religion_power',
   'first_british_empire',
   'industrialisation_and_empire',
@@ -29,6 +30,7 @@ const UPPER_KS3_UNITS = new Set([
   'australia',
   'great_war',
   'great_war_part2',
+  'interwar_ww2',
   'the_shoah',
   'cold_war',
   'post_war_britain',

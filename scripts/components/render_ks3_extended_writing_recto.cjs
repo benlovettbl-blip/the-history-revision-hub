@@ -170,7 +170,7 @@ function renderKs3ExtendedWritingRecto({
   unitId = '',
   lessonIndex = null,
   museumExhibit = null,
-  includeMuseumFieldFind = true,
+  includeMuseumFieldFind = false,
   tariff = 'Extended Disciplinary Writing • KS3',
   question = '',
   notesPages = '',

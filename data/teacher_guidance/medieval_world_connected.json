@@ -1,0 +1,175 @@
+{
+  "unit_id": "medieval_world_connected",
+  "title": "The Medieval World Connected: Baghdad, Silk Roads, Crusades & Mali (c. 900–1500)",
+  "year_group": "KS3 (Year 7 / Early Year 8)",
+  "overview": "Fulfills the DfE KS3 National Curriculum statutory world-history requirement and non-statutory Crusades requirement while stepping clearly above KS2 Baghdad and KS2 Benin and building an accurate pre-1500 baseline ahead of Year 8 Empire and Transatlantic Slavery.",
+  "safeguarding_and_impartiality": [
+    "Enquiry 3 (1096 Rhineland Pogroms & 1099 Jerusalem): Uphold DfE statutory impartiality and moral clarity without gratuitous trauma. Emphasise Count Emicho’s rogue mob defiance of Church shelter and Emperor Henry IV, highlight Mainz Jewish self-defence led by Kalonymos ben Meshullam, and teach 1099 casualties evidentially via the 1100 Genizah ransom letter rather than projecting modern Middle Eastern politics backwards.",
+    "Medieval Enslavement (Enquiries 1, 2, 4, 5): Distinguish non-racialised medieval captivity—where palace scribes like Lubna and freed Mamluk queen Shajar al-Durr could rise to high office—from post-1500 racialised Atlantic chattel slavery taught in Year 8, without minimising unfreedom or loss of natal identity.",
+    "Plain-English Decolonisation: Define Eurocentrism and Orientalism clearly in Lesson 6 without university jargon."
+  ],
+  "teacher_guide_extensions": [
+    {
+      "enquiry": 4,
+      "family": "Spatial Family #3: Dual-Track Living Graph (Optional Extension)",
+      "prompt": "Provide two parallel horizontal tracks across 1099–1291 (Upper track: Warfare Intensity; Lower track: Coexistence, Trade & Diplomacy) plotting Melisende, Ibn Jubayr 1184, Hattin 1187, Jaffa Hudna 1192, and Shajar al-Durr 1250 side by side."
+    },
+    {
+      "enquiry": 6,
+      "family": "Textual Family #8: Evidence vs Modern Myth Starter Sort (Optional Extension)",
+      "prompt": "Sort 8 crisp statements into \"Supported by Pre-1500 Evidence\" vs \"Modern Myth or Post-1500 Anachronism\" (e.g., Oba Ozolua’s 1485 Lisbon embassy vs Europeans conquering Benin in 1485; Al-Umari’s Cairo borrowing vs \"$400B\" web claims)."
+    }
+  ],
+  "lessons": [
+    {
+      "lesson_number": 1,
+      "id": "l1_baghdad_cairo_cordoba",
+      "title": "Enquiry 1: Baghdad, Cairo and Córdoba (c. 900–1100)",
+      "enquiry": "Why did ideas and trade flourish across Baghdad, Cairo and Córdoba even as political power fractured?",
+      "primer": "Delivers a clear KS3 step-up above KS2 Early Islamic Baghdad: rather than isolating Baghdad’s Round City in c. 900, pupils solve a real causal puzzle across rival Baghdad, Fatimid Cairo (969), and Umayyad Córdoba (929–1031).",
+      "objectives": [
+        {
+          "objective": "Contrast political fragmentation across Baghdad, Cairo, and Córdoba with their shared scholarly and commercial growth.",
+          "primer": "Use Blocks [1.1]–[1.3] and the Page 3 Comparison Matrix.",
+          "question": "Why did competition between three rival caliphs help scholars and potters instead of hurting them?"
+        },
+        {
+          "objective": "Explain how cheap rag paper and Arabic connected science from Al-Biruni in Central Asia to Spain.",
+          "primer": "Pair Source A (Al-Biruni) and Source D (Lubna of Córdoba) to model careful source discipline.",
+          "question": "Why must historians stick closely to what Ibn Bashkuwal actually wrote about Lubna rather than inventing extra tales?"
+        },
+        {
+          "objective": "Use Cairo Genizah evidence to evaluate everyday trust across Jewish, Muslim, and Christian communities.",
+          "primer": "Examine Source C alongside Block [1.5].",
+          "question": "What does Nahray ibn Nissim’s correspondence prove about how merchants lowered risk across borders?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 1A covers Do Now spaced recall from KS3 Medieval England, shared reading of Blocks [1.1]–[1.5] onto Lesson Notes (with Example [1.1] modelled on p. 2 lines 1–3), and Sources A–C. Lesson 1B completes Sources D–E, the 3-City Comparison Matrix + Partner Check on Page 3, and optional Extended Write-Up."
+    },
+    {
+      "lesson_number": 2,
+      "id": "l2_silk_roads_indian_ocean",
+      "title": "Enquiry 2: Highways of Silk, Silver and Ideas (c. 900–1350)",
+      "enquiry": "Does the medieval Eurasian and Indian Ocean network deserve the name “The Silk Road”?",
+      "primer": "Balances Peter Frankopan’s broad Afro-Eurasian connections against Valerie Hansen’s site-level oasis archaeology, linking directly to Year 7 Medieval England (Edward I and the 1348 Black Death).",
+      "objectives": [
+        {
+          "objective": "Challenge the 1877 “Silk Road” label using relay trade, white silk currency, and Indian Ocean monsoon routes.",
+          "primer": "Use Blocks [2.1]–[2.2] alongside Sources A and B.",
+          "question": "Why does Zhao Rugua’s 1225 customs record change how we picture medieval Asian trade?"
+        },
+        {
+          "objective": "Evaluate the Mongol paradox of urban destruction in 1258 alongside Pax Mongolica integration.",
+          "primer": "Pair Block [2.3] with the Met CC0 Paiza pass (Source C).",
+          "question": "How could the same empire shatter Baghdad yet make travel from Beijing to Bordeaux safer?"
+        },
+        {
+          "objective": "Invert Eurocentric travel stories by comparing Rabban Bar Sauma (1288) with Marco Polo and tracing unintended biological shocks.",
+          "primer": "Use Source D and Block [2.5] to connect trade corridors directly to the 1348 Black Death.",
+          "question": "What does Rabban Bar Sauma’s meeting with Edward I reveal about thirteenth-century Eurasian diplomacy?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 2A runs spaced Do Now recall from Enquiry 1, shared reading of Blocks [2.1]–[2.5] onto Page 4 Lesson Notes, and Sources A–C. Lesson 2B covers Sources D–E, the Concentric Shockwave Ripple + Frankopan vs Hansen check on Page 5, and Partner Check."
+    },
+    {
+      "lesson_number": 3,
+      "id": "l3_first_crusade_1095_1099",
+      "title": "Enquiry 3: The First Crusade (1095–1099)",
+      "enquiry": "Why did the First Crusade mean salvation to some and catastrophe to others?",
+      "primer": "Meets the DfE KS3 topic on Christendom and the Crusades with four distinct voices (Western Latin, Byzantine Greek, Ashkenazi Jewish, Islamic Levantine) and handles 1096/1099 with strict statutory impartiality and age-11–13 moral dignity.",
+      "objectives": [
+        {
+          "objective": "Compare Byzantine strategic requests with Pope Urban II’s 1095 Clermont message and knightly motives.",
+          "primer": "Pair Block [3.1]–[3.2] with Source A (hindsight check) and Source B (Anna Komnene).",
+          "question": "Why was Anna Komnene alarmed by the arrival of Western crusaders in 1097?"
+        },
+        {
+          "objective": "Address the 1096 Rhineland pogroms with historical precision, highlighting bishops’ shelter and Mainz Jewish self-defence.",
+          "primer": "Read Block [3.3] and Source C carefully; avoid gratuitous trauma while distinguishing rogue mobs from imperial law.",
+          "question": "What does Kalonymos’s stand at Mainz show about Jewish agency in 1096?"
+        },
+        {
+          "objective": "Cross-reference 1099 Jerusalem chronicles against the 1100 Cairo Genizah letter and al-Sulami’s Damascus sermon.",
+          "primer": "Pair Source D and Source E in Block [3.5].",
+          "question": "Why do modern historians trust the 1100 Genizah ransom letter over Ibn al-Athir’s 70,000 claim?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 3A covers Do Now recall from Enquiry 2, shared reading of Blocks [3.1]–[3.5] onto Page 6 Lesson Notes, and Sources A–C. Lesson 3B analyses Sources D–E, maps the Chronological Causal Web + What If Check on Page 7, and rehearses the Partner Check."
+    },
+    {
+      "lesson_number": 4,
+      "id": "l4_crusader_states_coexistence",
+      "title": "Enquiry 4: Coexistence, Diplomacy and Conflict in Outremer (1099–1291)",
+      "enquiry": "Was Outremer defined more by eternal holy war or by pragmatic coexistence and exchange?",
+      "primer": "Widened to 1099–1291 per Deep Research so Queen Melisende, Usama ibn Munqidh, and Ibn Jubayr’s 1184 travelogue anchor Outremer coexistence before Hattin (1187), Richard & Saladin (1191–92), and Shajar al-Durr (1250).",
+      "objectives": [
+        {
+          "objective": "Analyse blended royal and everyday life in Outremer using Queen Melisende, Usama ibn Munqidh, and Ibn Jubayr.",
+          "primer": "Model how to read Ibn Jubayr as a “reluctant witness” in Source B.",
+          "question": "Why is Ibn Jubayr’s 1184 description of Acre so valuable when testing the “eternal holy war” myth?"
+        },
+        {
+          "objective": "Deconstruct romantic legends about Richard I and Saladin using Baha al-Din’s letters and the Luttrell Psalter.",
+          "primer": "Contrast Source C (1191 letters) with Source D (c. 1330 imaginary joust).",
+          "question": "Why did later medieval English artists invent a personal joust between Richard I and Saladin?"
+        },
+        {
+          "objective": "Contrast Steven Runciman’s traditional view with Paul M. Cobb’s modern interpretation on Page 9.",
+          "primer": "Use the Claim, Tone & Omitted-Evidence Audit table on Page 9.",
+          "question": "Which pieces of Outremer evidence from this enquiry does Runciman’s quote leave out?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 4A handles Do Now recall from Enquiry 3, shared reading of Blocks [4.1]–[4.5] onto Page 8 Notes, and Sources A–C. Lesson 4B explores Sources D–E, runs the Runciman vs Cobb Historians Audit + Partner Check on Page 9, and prepares the evaluative essay."
+    },
+    {
+      "lesson_number": 5,
+      "id": "l5_mansa_musa_mali_timbuktu",
+      "title": "Enquiry 5: Mansa Musa, Mali and Timbuktu (c. 1235–1450)",
+      "enquiry": "What does Mansa Musa’s Mali reveal about power, faith and connection in West Africa?",
+      "primer": "Replaces “Mansa Musa the $400B billionaire” clickbait with scholarly depth: Sundiata Keita’s constitutional foundation, Taghaza salt and Takedda copper, Warren Schultz on Cairo’s bimetallic shift, Susan Aradeon on indigenous banco architecture, and critical reading of Ibn Battuta.",
+      "objectives": [
+        {
+          "objective": "Explain how Mali’s wealth rested on Sundiata’s federation, caravan taxation, salt, copper, and legal safety.",
+          "primer": "Pair Block [5.1]–[5.2] with Source C (Sunjata epic).",
+          "question": "Why is griot oral memory treated seriously alongside written Arabic chronicles?"
+        },
+        {
+          "objective": "Scrutinise al-Umari and Ibn Battuta to separate proven facts from modern clickbait and outsider bias.",
+          "primer": "Use the Wide-Margin Primary Annotation task on Page 11 alongside Sources A and B.",
+          "question": "What is the difference between a useful eyewitness observation and a traveller’s personal prejudice in Ibn Battuta?"
+        },
+        {
+          "objective": "Refute the colonial-era al-Saheli mosque myth using Djinguereber, Timbuktu’s family libraries, and Djenné art.",
+          "primer": "Connect Block [5.4]–[5.5] with Sources D and E.",
+          "question": "How do Djenné sculptures and Timbuktu manuscripts together paint a fuller portrait of Mali than Cairo stories alone?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 5A covers Do Now recall from Enquiry 4, shared reading of Blocks [5.1]–[5.5] onto Page 10 Notes, and Sources A–C. Lesson 5B examines Sources D–E, runs the Wide-Margin Primary Annotation + Partner Check on Page 11, and closes with “Beyond the Gold”."
+    },
+    {
+      "lesson_number": 6,
+      "id": "l6_connected_worlds_before_1500",
+      "title": "Enquiry 6: Connected Worlds Before 1500: Songhai, Benin and Great Zimbabwe (c. 1350–1500)",
+      "enquiry": "How connected was the world before 1500—and was Western Europe really at its centre?",
+      "primer": "Completes the KS3 step-up above KS2 Benin and directly prepares Year 8 First British Empire without projecting 19th-century colonialism back into 1485. Anchored in Holmes & Standen, Toby Green, and Shadreck Chirikure.",
+      "objectives": [
+        {
+          "objective": "Use Great Zimbabwe and Kilwa archaeology to trace inland southern African wealth into Indian Ocean networks.",
+          "primer": "Pair Block [6.1] with Sources A and B.",
+          "question": "How do Kilwa coins and Longquan celadon defeat colonial claims that Great Zimbabwe was “isolated”?"
+        },
+        {
+          "objective": "Distinguish early thin-walled Benin brass artistry and Oba Ozolua’s 1485 Lisbon embassy from post-1500 European dominance.",
+          "primer": "Use Met 1979.206.86 alongside Source C and Toby Green’s “trade of equals”.",
+          "question": "Why is sending an ambassador to Lisbon in 1485 strong proof of Benin’s power and agency?"
+        },
+        {
+          "objective": "Synthesise Enquiries 1–6 on Page 13 using the d3-geo Afro-Eurasian map and Significance Grid, defining Eurocentrism and Orientalism in plain English.",
+          "primer": "Compare Fra Mauro (1450s, Source E) against the London Psalter Map (1265).",
+          "question": "Why did Western Europeans still feel they were on the edge of richer African and Asian markets in 1485?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 6A covers Do Now recall from Enquiry 5, shared reading of Blocks [6.1]–[6.5] onto Page 12 Notes, and Sources A–C. Lesson 6B examines Sources D–E, completes the d3-geo Map + Significance Grid on Page 13, and culminates in the optional Synoptic Capstone Write-Up on pp. 14–15."
+    }
+  ]
+}

@@ -598,6 +598,28 @@
       "minQuestionPt": 10,
       "minAnswerPt": 9.8
     },
+    "interwar_ww2": {
+      "unit": "interwar_ww2",
+      "variant": "main",
+      "stage": "ks3",
+      "title": "Interwar Dictatorships & The Second World War",
+      "pdf": "pdfs/interwar_ww2_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/interwar_ww2_retrieval_answer_key.pdf",
+      "html": [
+        "public/units/interwar_ww2/quiz_pack.html",
+        "public/units/interwar_ww2/interwar_ww2_retrieval_companion.html"
+      ],
+      "answerKeyWebHtml": "public/units/interwar_ww2/retrieval_answers.html",
+      "pages": 8,
+      "answerKeyPages": 3,
+      "lessons": 6,
+      "questions": 70,
+      "throwbacks": 10,
+      "schemaQuestions": 0,
+      "answerBankLessonsPerPage": 2,
+      "minQuestionPt": 10.4,
+      "minAnswerPt": 9.8
+    },
     "ks2_ancient_egypt": {
       "unit": "ks2_ancient_egypt",
       "variant": "main",
@@ -901,6 +923,28 @@
       "schemaQuestions": 15,
       "answerBankLessonsPerPage": 2,
       "minQuestionPt": 10,
+      "minAnswerPt": 9.8
+    },
+    "medieval_world_connected": {
+      "unit": "medieval_world_connected",
+      "variant": "main",
+      "stage": "ks3",
+      "title": "The Medieval World Connected: Baghdad, Silk Roads, Crusades & Mali",
+      "pdf": "pdfs/medieval_world_connected_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/medieval_world_connected_retrieval_answer_key.pdf",
+      "html": [
+        "public/units/medieval_world_connected/quiz_pack.html",
+        "public/units/medieval_world_connected/medieval_world_connected_retrieval_companion.html"
+      ],
+      "answerKeyWebHtml": "public/units/medieval_world_connected/retrieval_answers.html",
+      "pages": 8,
+      "answerKeyPages": 3,
+      "lessons": 6,
+      "questions": 70,
+      "throwbacks": 10,
+      "schemaQuestions": 0,
+      "answerBankLessonsPerPage": 2,
+      "minQuestionPt": 10.4,
       "minAnswerPt": 9.8
     },
     "migrants_britain": {
@@ -1285,5 +1329,5 @@
       "minAnswerPt": 9.8
     }
   },
-  "generatedAt": "2026-12-12T13:51:40.780Z"
+  "generatedAt": "2026-12-12T17:42:49.516Z"
 }

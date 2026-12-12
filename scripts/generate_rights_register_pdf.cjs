@@ -1928,6 +1928,8 @@ async function renderRegister() {
     'russia_soviet_union',
     'maos_china',
     'aqa_migration_empires',
+    'interwar_ww2',
+    'medieval_world_connected',
   ]) {
     if (db.units && db.units[extraUnitId]) {
       console.log(`🖨️ Rendering Standalone ${extraUnitId} Unit Source Bibliography...`);

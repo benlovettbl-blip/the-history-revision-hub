@@ -89,8 +89,10 @@ function extractGenuineExamStems(html) {
     const pNum = idx + 1;
     // Skip cover (1) and back cover (last page)
     if (pNum === 1 || pNum === pages.length) return;
-    // Strip Plan & Technique scaffold guidance boxes so examiner-tip advice is not misread as an exam stem
-    const pWithoutPlanBoxes = p.replace(/<div[^>]*>\s*<strong>Plan\s*&amp;\s*Technique:<\/strong>[\s\S]*?<\/div>/gi, ' ');
+    // Strip Plan & Technique scaffold guidance boxes and P+2 single-sentence Verdict Strips so they are not misread as exam stems
+    const pWithoutPlanBoxes = p
+      .replace(/<div[^>]*>\s*<strong>Plan\s*&amp;\s*Technique:<\/strong>[\s\S]*?<\/div>/gi, ' ')
+      .replace(/In one (?:short )?(?:sentence|paragraph),\s*explain why\s+[^.]+?\./gi, ' ');
     const text = stripHtml(pWithoutPlanBoxes);
 
     // Skip Key Topic Chronology & Causation table pages (contain historical summary statements, not exam stems)

@@ -36,6 +36,7 @@ const WORKBOOK_PAGE_MAP = loadWorkbookPageMap();
 const ALL_KS3_UNITS = [
   { id: 'water_and_sanitation', year: 'Year 7', accent: '#0369a1', light: '#f0f9ff', border: '#bae6fd', label: 'Water & Sanitation Through Time' },
   { id: 'medieval_england', year: 'Year 7', accent: '#7c2d12', light: '#fff7ed', border: '#fed7aa', label: 'Medieval England, 1066–1485' },
+  { id: 'medieval_world_connected', year: 'KS3', accent: '#163a5f', light: '#f8fafc', border: '#cbd5e1', label: 'The Medieval World Connected (c. 900–1500)' },
   { id: 'monarchy_religion_power', year: 'Year 8', accent: '#6d28d9', light: '#f5f3ff', border: '#ddd6fe', label: 'Crown, Church, or Parliament?' },
   { id: 'first_british_empire', year: 'Year 8', accent: '#991b1b', light: '#fef2f2', border: '#fecaca', label: 'The First British Empire (1600–1838)' },
   { id: 'industrialisation_and_empire', year: 'Year 8', accent: '#b45309', light: '#fffbeb', border: '#fde68a', label: 'The Industrial Revolution (1750–1872)' },
@@ -43,6 +44,7 @@ const ALL_KS3_UNITS = [
   { id: 'australia', year: 'Year 8', accent: '#047857', light: '#ecfdf5', border: '#a7f3d0', label: 'The History of Australia (1770–1901)' },
   { id: 'great_war', year: 'Year 9', accent: '#475569', light: '#f8fafc', border: '#cbd5e1', label: 'Causes of the Great War (1871–1914)' },
   { id: 'great_war_part2', year: 'Year 9', accent: '#334155', light: '#f8fafc', border: '#cbd5e1', label: 'The Great War: Western Front & Aftermath' },
+  { id: 'interwar_ww2', year: 'Year 9', accent: '#1e3a5f', light: '#f8fafc', border: '#cbd5e1', label: 'Interwar Dictatorships & The Second World War (1919–1945)' },
   { id: 'the_shoah', year: 'Year 9', accent: '#1e293b', light: '#f8fafc', border: '#cbd5e1', label: 'The Shoah (1933–1948)', solemn: true },
   { id: 'post_war_britain', year: 'Year 9', accent: '#1d4ed8', light: '#eff6ff', border: '#bfdbfe', label: 'Rights, Protest & Post-War Britain' },
   { id: 'cold_war', year: 'Year 9', accent: '#0f766e', light: '#f0fdfa', border: '#99f6e4', label: 'The Cold War & Global Flashpoints' },
@@ -253,10 +255,10 @@ function renderRectoGuide(lesson, unitMeta, rectoPageLabel) {
   const isSolemn = Boolean(unitMeta.solemn || r.archetype === 'solemn_witness');
   const sectionHeader = isSolemn
     ? `Solemn Witness &amp; Primary Testimony Guide`
-    : `Right-Page Thinking Lab Guide &bull; ${esc(stripTags(r.title || r.kicker || 'Enquiry Task'))}`;
+    : `Right-Page Enquiry Task Guide &bull; ${esc(stripTags(r.title || r.kicker || 'Enquiry Task'))}`;
   const chipLabel = isSolemn
     ? stripTags(r.phaseLabel || 'Primary Testimony')
-    : stripTags(String(r.archetype || 'Thinking Lab').replace(/_/g, ' ').toUpperCase());
+    : stripTags(String(r.kicker || r.archetype || 'Enquiry Task').replace(/_/g, ' ').toUpperCase());
 
   let detailHtml = '';
   const a = r.archetype;
@@ -291,7 +293,8 @@ function renderRectoGuide(lesson, unitMeta, rectoPageLabel) {
     detailHtml = `
       ${r.mapTask ? `<div class="stem-line">${esc(stripTags(r.mapTask.prompt || ''))}</div>` : ''}
       ${boxRows ? `<table class="level-table" style="margin-bottom: 8px;"><thead><tr><th>Map Callout</th><th>Pupil Focus</th></tr></thead><tbody>${boxRows}</tbody></table>` : ''}
-      ${st.question ? `<div class="clue-box" style="margin-bottom: 0;"><strong>${esc(stripTags(st.badge || 'Primary Record'))}:</strong> ${esc(stripTags(st.question))}</div>` : ''}`;
+      ${st.question ? `<div class="clue-box" style="margin-bottom: 0;"><strong>${esc(stripTags(st.badge || 'Primary Record'))}:</strong> ${esc(stripTags(st.question))}</div>` : ''}
+      ${!st.question && Array.isArray(st.lines) ? `<div class="clue-box" style="margin-bottom: 0;"><strong>${esc(stripTags(st.badge || 'Primary Record'))}:</strong> ${esc(stripTags(st.marginPrompt || 'Annotate dehumanising phrases across lines 1–4.'))}<div style="font-style: italic; margin-top: 3px;">${esc(stripTags(st.lines.map((ln) => `[${ln.num}] ${ln.text}`).join(' ')))}</div></div>` : ''}`;
   } else if (a === 'living_graph' && Array.isArray(r.events)) {
     const rows = r.events
       .map((ev) => `<tr><td style="width: 24%; font-weight: 800;">${esc(stripTags(ev.stage || ''))}</td><td>${esc(stripTags(ev.label || ''))}</td></tr>`)
@@ -328,6 +331,102 @@ function renderRectoGuide(lesson, unitMeta, rectoPageLabel) {
     detailHtml = `
       <div class="stem-line">${esc(stripTags(r.question || r.title || ''))}</div>
       <table class="level-table"><thead><tr><th>Dimension</th><th>Earlier Position (Yalta)</th><th>Later Shift (Potsdam)</th></tr></thead><tbody>${rows}</tbody></table>`;
+  } else if (a === 'regime_comparison_matrix' && Array.isArray(r.rows)) {
+    const cols = Array.isArray(r.columns) ? r.columns : ['Dimension', 'Regime 1', 'Regime 2', 'Regime 3'];
+    const rows = r.rows
+      .map(
+        (row) => `<tr><td style="font-weight: 700;">${esc(stripTags(row.label || ''))}</td><td>${esc(stripTags(row.c1 || 'Pupil completes from notes'))}</td><td>${esc(stripTags(row.c2 || 'Pupil completes from notes'))}</td><td>${esc(stripTags(row.c3 || 'Pupil completes from notes'))}</td></tr>`,
+      )
+      .join('\n');
+    detailHtml = `
+      <div class="stem-line">${esc(stripTags(r.question || r.title || ''))}</div>
+      <table class="level-table"><thead><tr>${cols.map((c) => `<th>${esc(stripTags(c))}</th>`).join('')}</tr></thead><tbody>${rows}</tbody></table>`;
+  } else if (a === 'historian_extract_audit' && Array.isArray(r.extracts)) {
+    const rows = r.extracts
+      .map(
+        (ex) => `<tr><td style="width: 30%; font-weight: 700;">${esc(stripTags(ex.label || ''))}<div style="font-weight: 600; color: #475569; margin-top: 2px;">${esc(stripTags(ex.author || ''))}</div></td><td>${esc(stripTags(ex.quote || ex.text || ''))}</td></tr>`,
+      )
+      .join('\n');
+    detailHtml = `
+      <div class="stem-line">${esc(stripTags(r.question || r.title || ''))}</div>
+      <table class="level-table"><thead><tr><th>Historical Interpretation</th><th>Audit Passage (Claim, Tone &amp; Omissions)</th></tr></thead><tbody>${rows}</tbody></table>`;
+  } else if (a === 'primary_extract_margin_audit' && Array.isArray(r.extracts)) {
+    const rows = r.extracts
+      .map(
+        (ex) => `<tr><td style="width: 32%; font-weight: 700;">${esc(stripTags(ex.label || ''))}</td><td>${esc(stripTags(ex.marginPrompt || ''))}<div style="font-style: italic; color: #334155; margin-top: 3px;">${esc(stripTags((ex.lines || [ex.caption || '']).join(' ')))}</div></td></tr>`,
+      )
+      .join('\n');
+    detailHtml = `
+      <div class="stem-line">${esc(stripTags(r.question || r.title || ''))}</div>
+      <table class="level-table"><thead><tr><th>Primary Source Extract</th><th>Wide-Margin Teacher Focus</th></tr></thead><tbody>${rows}</tbody></table>`;
+  } else if (a === 'chronological_causal_web' && (Array.isArray(r.timeBands) || Array.isArray(r.bands) || Array.isArray(r.milestones))) {
+    const rows = Array.isArray(r.timeBands)
+      ? r.timeBands
+          .map(
+            (tb) => `<tr><td style="width: 28%; font-weight: 800;">${esc(stripTags(tb.period || ''))}</td><td>${(tb.boxes || []).map((b) => `<strong>${esc(stripTags(b))}</strong>`).join(' &bull; ')}</td></tr>`,
+          )
+          .join('\n')
+      : Array.isArray(r.milestones)
+        ? r.milestones
+            .map(
+              (ms, mIdx) => `<tr><td style="width: 34%; font-weight: 800;">Turning Point ${mIdx + 1}</td><td>${esc(stripTags(ms))}</td></tr>`,
+            )
+            .join('\n')
+        : r.bands
+            .map(
+              (b) => `<tr><td style="width: 34%; font-weight: 800;">${esc(stripTags(b.band || ''))}</td><td>${esc(stripTags(b.prompt || ''))}</td></tr>`,
+            )
+            .join('\n');
+    const cf = r.counterfactualPrompt || r.counterfactual || '';
+    detailHtml = `
+      <div class="stem-line">${esc(stripTags(r.question || r.title || ''))}</div>
+      <table class="level-table" style="margin-bottom: 6px;"><thead><tr><th>Chronological Band</th><th>Key Turning-Point Focus</th></tr></thead><tbody>${rows}</tbody></table>
+      ${cf ? `<div class="clue-box" style="margin-bottom: 0;">${esc(stripTags(cf))}</div>` : ''}`;
+  } else if (a === 'd3_geo_significance_matrix' && Array.isArray(r.significanceRows)) {
+    const rows = r.significanceRows
+      .map((sr) => `<tr><td style="width: 26%; font-weight: 800;">${esc(stripTags(sr.criterion || ''))}</td><td>${esc(stripTags(sr.prompt || ''))}</td></tr>`)
+      .join('\n');
+    detailHtml = `
+      <div class="stem-line">${esc(stripTags(r.question || r.title || ''))}</div>
+      <table class="level-table"><thead><tr><th>Counsell Criterion</th><th>Regional &amp; Evidence Proof Focus</th></tr></thead><tbody>${rows}</tbody></table>`;
+  } else if (a === 'consequence_shockwave_audit' && Array.isArray(r.rings)) {
+    const rows = r.rings
+      .map((rg) => `<tr><td style="width: 34%; font-weight: 800;">${esc(stripTags(rg.ring || ''))}</td><td>${esc(stripTags(rg.prompt || ''))}</td></tr>`)
+      .join('\n');
+    detailHtml = `
+      <div class="stem-line">${esc(stripTags(r.question || r.title || ''))}</div>
+      <table class="level-table"><thead><tr><th>Concentric Ring</th><th>Expected Historical Fallout</th></tr></thead><tbody>${rows}</tbody></table>`;
+  } else if (a === 'dual_track_living_graph' && Array.isArray(r.events)) {
+    const rows = r.events
+      .map((ev) => `<tr><td style="width: 24%; font-weight: 800;">${esc(stripTags(ev.stage || ''))}</td><td>${esc(stripTags(String(ev.label || '').replace(/\n/g, ' ')))}</td></tr>`)
+      .join('\n');
+    const cp = (r.contrastPoints || []).map((c) => `<li><strong>${esc(stripTags(c.label || ''))}</strong> ${esc(stripTags(c.prompt || ''))}</li>`).join('');
+    detailHtml = `
+      <div class="stem-line">${esc(stripTags(r.question || r.title || ''))}</div>
+      <table class="level-table" style="margin-bottom: 6px;"><thead><tr><th>Stage Anchor</th><th>Dual-Track Turning Point (Control vs Defiance)</th></tr></thead><tbody>${rows}</tbody></table>
+      ${cp ? `<div class="clue-box" style="margin-bottom: 0;"><ul style="margin: 2px 0 0 0; padding-left: 18px;">${cp}</ul></div>` : ''}`;
+  } else if (a === 'paradox_comparison_matrix' && Array.isArray(r.rows)) {
+    const cols = Array.isArray(r.columns) ? r.columns : ['Group', 'Claimed Principle', 'Lived Reality'];
+    const rows = r.rows
+      .map((rw) => `<tr><td style="font-weight: 700;">${esc(stripTags(rw.label || ''))}</td><td>${esc(stripTags(rw.c1 || 'Pupil completes from notes'))}</td><td>${esc(stripTags(rw.c2 || 'Pupil completes from notes'))}</td></tr>`)
+      .join('\n');
+    detailHtml = `
+      <div class="stem-line">${esc(stripTags(r.question || r.title || ''))}</div>
+      <table class="level-table"><thead><tr>${cols.map((c) => `<th>${esc(stripTags(c))}</th>`).join('')}</tr></thead><tbody>${rows}</tbody></table>`;
+  } else if (a === 'three_arena_interaction_map' && Array.isArray(r.arenaRows)) {
+    const rows = r.arenaRows
+      .map((rw) => `<tr><td style="width: 30%; font-weight: 800;">${esc(stripTags(rw.label || ''))}</td><td>${esc(stripTags(rw.prompt || ''))}</td></tr>`)
+      .join('\n');
+    detailHtml = `
+      <div class="stem-line">${esc(stripTags(r.question || r.title || ''))}</div>
+      <table class="level-table"><thead><tr><th>Arena</th><th>Causal Interaction With 1807 Act</th></tr></thead><tbody>${rows}</tbody></table>`;
+  } else if (a === 'myth_reality_sort' && Array.isArray(r.myths)) {
+    const rows = r.myths
+      .map((m) => `<tr><td style="width: 52%; font-weight: 700;">${esc(stripTags(m.myth || ''))}</td><td>${esc(stripTags(m.cue || 'Pupil refutes from Lesson Notes [7.1–7.5]'))}</td></tr>`)
+      .join('\n');
+    detailHtml = `
+      <div class="stem-line">${esc(stripTags(r.question || r.title || ''))}</div>
+      <table class="level-table"><thead><tr><th>Public Myth</th><th>Open Evidence Refutation Focus</th></tr></thead><tbody>${rows}</tbody></table>`;
   } else if (isSolemn) {
     const exRows = (r.primaryExtracts || [])
       .map(
@@ -347,6 +446,10 @@ function renderRectoGuide(lesson, unitMeta, rectoPageLabel) {
     detailHtml = `<div class="stem-line">${esc(stripTags(r.question || r.cornellBridge || r.title || ''))}</div>`;
   }
 
+  const bridgeHtml = (r.evidentialFilter || r.verdictPrompt)
+    ? `<div style="margin-top: 7px; font-size: 0.78rem; color: #334155;">${r.evidentialFilter ? `<div><strong>${esc(stripTags(r.evidentialFilter))}</strong></div>` : ''}${r.verdictPrompt ? `<div style="margin-top: 3px;">${esc(stripTags(r.verdictPrompt))}</div>` : ''}</div>`
+    : '';
+
   return `
     <div class="sub-q-block">
       <div class="sub-q-header">
@@ -354,6 +457,7 @@ function renderRectoGuide(lesson, unitMeta, rectoPageLabel) {
         <span class="tariff-chip">${esc(chipLabel)}</span>
       </div>
       ${detailHtml}
+      ${bridgeHtml}
     </div>`;
 }
 
@@ -445,7 +549,7 @@ function buildUnitTeacherHtml(unitMeta, unitData, stageAnswers) {
         ${esc(stripTags(unitTitle))} — ${isSolemn ? 'Solemn Witness Teacher Copy' : 'Pupil Workbook Teacher Copy'}
       </h1>
       <div style="font-size: 0.88rem; color: #f8fafc;">
-        Matches Printed Key Stage 3 Pupil Workbook Page-for-Page &bull; 5-Stage Chronological Cribs, ${isSolemn ? 'Primary Testimony Keys' : 'Thinking Lab Guides'} &amp; Tiered Models
+        Matches Printed Key Stage 3 Pupil Workbook Page-for-Page &bull; 5-Stage Chronological Cribs, ${isSolemn ? 'Primary Testimony Keys' : 'Enquiry Task Guides'} &amp; Tiered Models
       </div>
     </div>
 
@@ -455,19 +559,21 @@ function buildUnitTeacherHtml(unitMeta, unitData, stageAnswers) {
         <span class="spec-pill">${esc(unitMeta.year)} &bull; ${lessons.length} Enquiries</span>
       </div>
       <div style="font-size: 0.84rem; line-height: 1.52; color: #334155;">
-        <strong>How to Use This Teacher Copy:</strong> Each enquiry card matches the pupil workbook spread numbers, provides the 5-Stage factual crib table for live Cornell note checking, outlines the facing-page task, and presents the <strong>multi-paragraph Top-Band WAGOLL</strong> alongside Building / Developing / Mastery assessment indicators.
+        <strong>How to Use This Teacher Copy:</strong> Each enquiry card matches the pupil workbook spread numbers, provides the 5-Stage factual crib table for live Lesson Notes checking, outlines the facing-page task, and presents the <strong>multi-paragraph Top-Band WAGOLL</strong> alongside Building / Developing / Mastery assessment indicators.
       </div>
     </div>`;
 
   for (let idx = 0; idx < lessons.length; idx++) {
     const lesson = lessons[idx];
-    const pInfo = pm[lesson.id] || {};
+    const pInfo = pm[lesson.id] || Object.values(pm).find((e) => e.lessonIndex === idx) || {};
     const spreadText = pInfo.spread || `Enquiry ${idx + 1}`;
     const pStart = pInfo.page || null;
     const pEnd = pInfo.endPage || null;
     const isFourPageSpread = pStart && pEnd && pEnd - pStart >= 3;
     const rectoPageLabel = pEnd ? (isFourPageSpread ? `Pages ${pStart + 2}–${pEnd}` : `Page ${pEnd}`) : '';
-    const taskPageLabel = pEnd ? `Page ${pEnd}` : '';
+    const taskPageLabel = pInfo.writingPage
+      ? (pInfo.lessonPageCount === 2 ? `Pages ${pInfo.writingPage}–${pInfo.writingPage + 1}` : `Page ${pInfo.writingPage}`)
+      : (pEnd ? `Page ${pEnd}` : '');
 
     const subTitle = stripTags(lesson.title || '').replace(/^Enquiry\s+\d+\s*[:–-]\s*/i, '');
     const eq = stripTags(lesson.enquiry_question || lesson.enquiryQuestion || '');
@@ -498,7 +604,7 @@ function buildUnitTeacherHtml(unitMeta, unitData, stageAnswers) {
   // Centrefold / Timeline Overview Card
   const timelineRows = lessons
     .map((l, idx) => {
-      const pInfo = pm[l.id] || {};
+      const pInfo = pm[l.id] || Object.values(pm).find((e) => e.lessonIndex === idx) || {};
       const saArr = (stageAnswers.lessons && stageAnswers.lessons[l.id]) || [];
       const anchor = stripTags(saArr[0]?.passage?.[0]?.bullet || '');
       return `

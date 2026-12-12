@@ -541,6 +541,32 @@ export const SEO_UNIT_ROUTES = [
     priority: '0.85',
   },
   {
+    unitId: 'interwar_ww2',
+    slug: 'interwar-dictatorships-second-world-war-1919-1945',
+    aliases: ['ks3-ww2', 'interwar-and-ww2'],
+    keyStage: 'Key Stage 3',
+    examBoard: 'UK National Curriculum Key Stage 3 History',
+    heading: 'Interwar Dictatorships & The Second World War (1919–1945)',
+    seoTitle:
+      'Interwar Dictatorships & WWII (1919–1945) | KS3 History Lessons, Sources & Revision | HistoryStep',
+    metaDescription:
+      'Interactive UK Key Stage 3 History lessons, primary sources, audio read-alouds, and retrieval quizzes on Interwar Dictatorships and the Second World War (1919–1945): collapse of democracy, appeasement, 1940 survival, Stalingrad, El Alamein, D-Day, Commonwealth forces, and Pacific 1945.',
+    priority: '0.85',
+  },
+  {
+    unitId: 'medieval_world_connected',
+    slug: 'medieval-world-connected-baghdad-silk-roads-crusades-mali-900-1500',
+    aliases: ['ks3-medieval-world', 'mansa-musa-mali-silk-roads'],
+    keyStage: 'Key Stage 3',
+    examBoard: 'UK National Curriculum Key Stage 3 History',
+    heading: 'The Medieval World Connected: Baghdad, Silk Roads, Crusades & Mali (c. 900–1500)',
+    seoTitle:
+      'The Medieval World Connected (c. 900–1500) | KS3 History Lessons & Sources | HistoryStep',
+    metaDescription:
+      'Interactive UK Key Stage 3 History enquiries, primary sources, audio read-alouds, and Core KS3 workbooks on Baghdad, Cairo & Córdoba, Silk Roads & Monsoon Seas, the Crusades & Outremer, Mansa Musa’s Mali, Songhai, Benin, and Great Zimbabwe.',
+    priority: '0.85',
+  },
+  {
     unitId: 'the_shoah',
     slug: 'the-holocaust-shoah',
     aliases: ['the-shoah'],

@@ -1,0 +1,529 @@
+{
+  "unit_id": "medieval_world_connected",
+  "generated_at": "2026-12-12T17:05:51.621Z",
+  "local_copies": [
+    {
+      "asset_path": "/images/medieval_world_connected/ki_saladin.jpg",
+      "copied_from": "/images/richard_and_john/ki_saladin_portrait.jpg",
+      "master_meta": {
+        "lesson_num": 0,
+        "lesson_title": "Unit Key Individuals",
+        "source_id": "Dossier: Sultan Saladin (Salah al-Din Yusuf)",
+        "artifact_title": "Medieval Manuscript Miniature Depicting Sultan Saladin Seated Before Christian Prisoners",
+        "date": "14th–15th century (BNF Français 22495)",
+        "creator": "Anonymous French Chronicle Illuminator",
+        "repository": "Bibliothèque nationale de France / Wikimedia Commons",
+        "accession_id": "BNF Français 22495",
+        "rights_status": "Public Domain (Medieval Manuscript Miniature — Term Expired)",
+        "commercial_use_permitted": true,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Saladin_et_prisonniers_chr%C3%A9tiens_-_Fran%C3%A7ais_22495.jpg",
+        "asset_path": "/images/richard_and_john/ki_saladin_portrait.jpg"
+      }
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/ki_richard_i.jpg",
+      "copied_from": "/images/richard_and_john/ki_richard_i_effigy.jpg",
+      "master_meta": {
+        "lesson_num": 0,
+        "lesson_title": "Unit Key Individuals",
+        "source_id": "Dossier: King Richard I (‘Lionheart’)",
+        "artifact_title": "Limestone Tomb Effigy (Gisant) of King Richard I at Fontevraud Abbey",
+        "date": "c. 1199–1204 (photographed 2010)",
+        "creator": "ElanorGamgee / Wikimedia Commons",
+        "repository": "Abbaye Royale de Fontevraud / Wikimedia Commons",
+        "accession_id": "File:Gisant richard coeur de lion.jpg",
+        "rights_status": "CC BY-SA 3.0 (Commercial Use Permitted)",
+        "commercial_use_permitted": true,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Gisant_richard_coeur_de_lion.jpg",
+        "asset_path": "/images/richard_and_john/ki_richard_i_effigy.jpg"
+      }
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/l03_b4_crusaders_embarking.jpg",
+      "copied_from": "/images/richard_and_john/l05_b3_crusaders_embarking_ms.jpg",
+      "master_meta": {
+        "lesson_num": 5,
+        "lesson_title": "KT 2.1: The Concept of Crusade & England’s Crusading Army, 1187–90",
+        "source_id": "Plate 5.3",
+        "artifact_title": "Medieval Manuscript Miniature of Crusaders Embarking on Timber Warships with Banners",
+        "date": "c. 1330–1340",
+        "creator": "Guillaume de Saint-Pathus Workshop",
+        "repository": "Bibliothèque nationale de France / Wikimedia Commons",
+        "accession_id": "BNF Français 5716",
+        "rights_status": "Public Domain (14th-Century Illuminated Manuscript — Term Expired)",
+        "commercial_use_permitted": true,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Seventh_crusade.jpg",
+        "asset_path": "/images/richard_and_john/l05_b3_crusaders_embarking_ms.jpg"
+      }
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/l03_src_d_jerusalem_walls.jpg",
+      "copied_from": "/images/richard_and_john/l06_src_a_jerusalem_medieval_walls.jpg",
+      "master_meta": {
+        "lesson_num": 6,
+        "lesson_title": "KT 2.2: Richard I, Saladin & the Third Crusade, 1189–92",
+        "source_id": "Source A",
+        "artifact_title": "Ashlar Stone Ramparts and Citadel Tower of Jerusalem Along the Western Skyline",
+        "date": "Medieval & Ottoman foundations (photographed 2016)",
+        "creator": "Bukvoed / Wikimedia Commons",
+        "repository": "Jerusalem Citadel / Wikimedia Commons",
+        "accession_id": "File:Jerusalem-Tower-of-David-KC-933.jpg",
+        "rights_status": "CC BY 4.0 (Commercial Use Permitted)",
+        "commercial_use_permitted": true,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jerusalem-Tower-of-David-KC-933.jpg",
+        "asset_path": "/images/richard_and_john/l06_src_a_jerusalem_medieval_walls.jpg"
+      }
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/l04_b4_siege_of_acre_ms.jpg",
+      "copied_from": "/images/richard_and_john/l06_b2_siege_of_acre_ms.jpg",
+      "master_meta": {
+        "lesson_num": 6,
+        "lesson_title": "KT 2.2: Richard I, Saladin & the Third Crusade, 1189–92",
+        "source_id": "Plate 6.2",
+        "artifact_title": "Illuminated Miniature Depicting Kings Philip II and Richard I Commanding the Siege of Acre",
+        "date": "14th century (Grandes Chroniques de France)",
+        "creator": "French Royal Workshop",
+        "repository": "Bibliothèque nationale de France / Wikimedia Commons",
+        "accession_id": "File:Philippe Auguste et Richard Acre.jpg",
+        "rights_status": "Public Domain (14th-Century Manuscript — Term Expired)",
+        "commercial_use_permitted": true,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Philippe_Auguste_et_Richard_Acre.jpg",
+        "asset_path": "/images/richard_and_john/l06_b2_siege_of_acre_ms.jpg"
+      }
+    }
+  ],
+  "wikimedia_downloads": [
+    {
+      "asset_path": "/images/medieval_world_connected/l01_banner_mezquita_cordoba.jpg",
+      "commons_title": "File:Mezquita cordoba arco interior.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Mezquita_cordoba_arco_interior.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Alvaro.vinuela.carnicero",
+      "date": "2011-06-01 20:08:11",
+      "desc": "Arabic arch inside Cordoba's Mosque (Mezquita)",
+      "bytes": 382872
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/l02_b2_camel_traveller_hariri.jpg",
+      "commons_title": "File:Harîrî Schefer - BNF Ar5847 f.51.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Har%C3%AEr%C3%AE_Schefer_-_BNF_Ar5847_f.51.jpg",
+      "license": "Public domain",
+      "artist": "Yahya ibn Mahmud al-Wasiti",
+      "date": "1237",
+      "desc": "The image comes from an illuminated manuscript of the Maqamat by Al-Hariri (1054-1122), painted in Iraq in the style of the Baghdad School by Yahya ibn Mahmud al-Wasiti. The manuscript was completed in 1237. Note that th",
+      "bytes": 374145
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/l01_b2_al_azhar_cairo.jpg",
+      "commons_title": "File:Cairo - Islamic district - Al Azhar Mosque and University.JPG",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Cairo_-_Islamic_district_-_Al_Azhar_Mosque_and_University.JPG",
+      "license": "CC BY-SA 4.0",
+      "artist": "Daniel Mayer",
+      "date": "2008-07",
+      "desc": "Cairo - Islamic district - Al Azhar Mosque and University",
+      "bytes": 270021
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/l01_b4_astrolabe_met.jpg",
+      "commons_title": "File:Planispheric Astrolabe MET DP105325.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Planispheric_Astrolabe_MET_DP105325.jpg",
+      "license": "CC0",
+      "artist": "Muhammad Zaman al-Munajjim al-Asturlabi",
+      "date": "dated A.H. 1065/ A.D. 1654–55",
+      "desc": "Astrolabe; Metal",
+      "bytes": 305908
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/l01_src_b_pyxis_met.jpg",
+      "commons_title": "File:Cylindrical Box (Pyxis) MET DP217219.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Cylindrical_Box_(Pyxis)_MET_DP217219.jpg",
+      "license": "CC0",
+      "artist": "Historical / Archival Creator",
+      "date": "10th centurydate QS:P571,+950-00-00T00:00:00Z/7",
+      "desc": "Box; Ivories and Bone",
+      "bytes": 215198
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/l01_src_c_cairo_genizah.jpg",
+      "commons_title": "File:Fragment of the Cairo Genizah - Legal document T-S 8J5.5.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Fragment_of_the_Cairo_Genizah_-_Legal_document_T-S_8J5.5.jpg",
+      "license": "Public domain",
+      "artist": "scribe: Ḥalfon b. Manasseh; translation: S.D. Goitein",
+      "date": "30 June 1104date QS:P571,+1104-06-30T00:00:00Z/11",
+      "desc": "Legal document in the hand of Ḥalfon b. Manasseh, concerning a dispute between al-Wuḥša and Joseph Lebdi arising from a partnership between al-Wuḥša’s deceased brother Abū Naṣr and Lebdi",
+      "bytes": 418580
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/l01_src_e_fatimid_eagle_bowl_met.jpg",
+      "commons_title": "File:Bowl with Eagle MET DP221332.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Bowl_with_Eagle_MET_DP221332.jpg",
+      "license": "CC0",
+      "artist": "Creator:Muslim Ibn al-Dahhan",
+      "date": "circa 1000date QS:P571,+1000-00-00T00:00:00Z/9,P1480,Q5727902",
+      "desc": "Bowl; Ceramics",
+      "bytes": 169885
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/l01_b5_blue_quran_met.jpg",
+      "commons_title": "File:Folio Blue Quran Met 2004.88.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Folio_Blue_Quran_Met_2004.88.jpg",
+      "license": "CC BY 2.5",
+      "artist": "Unknown authorUnknown author",
+      "date": "9th centurydate QS:P571,+850-00-00T00:00:00Z/7–10th centurydate QS:P571,+950-00-",
+      "desc": "Folio from the so-called Blue Qur'an (sura 30:28-32), Fatimid artwork.",
+      "bytes": 398481
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/l01_b3_tiraz_met.jpg",
+      "commons_title": "File:Tiraz Fragment MET 31.106.66.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Tiraz_Fragment_MET_31.106.66.jpg",
+      "license": "CC0",
+      "artist": "Historical / Archival Creator",
+      "date": "11th centurydate QS:P571,+1050-00-00T00:00:00Z/7",
+      "desc": "Tiraz fragment; Textiles-Woven",
+      "bytes": 279338
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/l02_banner_maqamat_dhow_ship.jpg",
+      "commons_title": "File:Maqamat 5847, f.119v- maqama 39 Abu Zayd and al-Harith sailing.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Maqamat_5847,_f.119v-_maqama_39_Abu_Zayd_and_al-Harith_sailing.jpg",
+      "license": "Public domain",
+      "artist": "13th century artist",
+      "date": "2024-01-17",
+      "desc": "Maqamat 5847, f.119v- maqama 39 Abu Zayd and al-Harith sailing.\n\nSome aspects of the image which can be certain:\nthe stitching which can be seen joining the planks; the stern-rudder; the grapnel anchor; the sailors baili",
+      "bytes": 400974
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/l02_b1_marco_polo_caravan.jpg",
+      "commons_title": "File:Marco Polo, Livre des merveilles, Fr. 2810, Tav. 88.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Marco_Polo,_Livre_des_merveilles,_Fr._2810,_Tav._88.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Bibliothéque nationale de France",
+      "date": "2013-10-30 11:23:19",
+      "desc": "\"I grifoni (condor) del Madagascar\" (CLXVII)\n\"Diconmi certi mercanti, che vi sono iti, che v'ha uccelli grifoni, e questi uccelli (...) non sono così fatti come si dice di qua, cioè mezzo uccello e mezzo leone, ma sono f",
+      "bytes": 344716
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/l02_b3_hulagu_baghdad_1258.jpg",
+      "commons_title": "File:India del nord, periodo mogul, la presa di baghdad da parte di hulagu kahn, da un manoscritto di jami' al tawarikh, 1596, 01.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:India_del_nord,_periodo_mogul,_la_presa_di_baghdad_da_parte_di_hulagu_kahn,_da_un_manoscritto_di_jami%27_al_tawarikh,_1596,_01.jpg",
+      "license": "CC BY 3.0",
+      "artist": "Sailko",
+      "date": "2016-11-04 00:04:56",
+      "desc": "Islamic art in the Cincinnati Art Museum",
+      "bytes": 947745
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/l02_b4_longquan_celadon_met.jpg",
+      "commons_title": "File:MET DP335590.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:MET_DP335590.jpg",
+      "license": "CC0",
+      "artist": "Historical / Archival Creator",
+      "date": "10th–11th century",
+      "desc": "China; Urn; Ceramics",
+      "bytes": 162353
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/l02_src_a_al_idrisi_map_1154.jpg",
+      "commons_title": "File:TabulaRogeriana upside-down.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:TabulaRogeriana_upside-down.jpg",
+      "license": "Public domain",
+      "artist": "TabulaRogeriana.jpg: Al-Idrisi (original map), Konrad Miller (current map) *derivative work: PHGCOM (talk) (rotation)",
+      "date": "2009-09-14 17:10",
+      "desc": "A 1929 copy with names translittered into Latin script of the 1154 Arabic Tabula Rogeriana, upside-down with north oriented up",
+      "bytes": 336634
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/l02_src_c_mongol_paiza_met.jpg",
+      "commons_title": "File:八思巴文鐡牌-Safe Conduct Pass (Paiza) with Inscription in Phakpa Script MET DT7052.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:%E5%85%AB%E6%80%9D%E5%B7%B4%E6%96%87%E9%90%A1%E7%89%8C-Safe_Conduct_Pass_(Paiza)_with_Inscription_in_Phakpa_Script_MET_DT7052.jpg",
+      "license": "CC0",
+      "artist": "Historical / Archival Creator",
+      "date": "late 13th century",
+      "desc": "China; Pass; Metalwork",
+      "bytes": 326971
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/l02_src_e_dioscorides_1224_met.jpg",
+      "commons_title": "File:\"Men Treading Grapes\", Folio from a Materia Medica of Dioscorides MET 177579.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:%22Men_Treading_Grapes%22,_Folio_from_a_Materia_Medica_of_Dioscorides_MET_177579.jpg",
+      "license": "CC0",
+      "artist": "Historical / Archival Creator",
+      "date": "dated A.H. 621/ A.D. 1224",
+      "desc": "Folio from an illustrated manuscript; Codices",
+      "bytes": 243424
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/l03_banner_clermont_1095.jpg",
+      "commons_title": "File:Passages d'outremer Fr5594, fol. 19r, Concile de Clermont.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Passages_d%27outremer_Fr5594,_fol._19r,_Concile_de_Clermont.jpg",
+      "license": "Public domain",
+      "artist": "Jean Colombe",
+      "date": "circa 1474date QS:P571,+1474-00-00T00:00:00Z/9,P1480,Q5727902",
+      "desc": "Miniature: Pope Urban II preaching at the Council of Clermont. Sébastien Mamerot, Les passages d'outremer",
+      "bytes": 979629
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/l03_src_b_alexios_komnenos.jpg",
+      "commons_title": "File:Alexius I.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Alexius_I.jpg",
+      "license": "Public domain",
+      "artist": "AnonymousUnknown author",
+      "date": "12th centurydate QS:P571,+1150-00-00T00:00:00Z/7",
+      "desc": "Painting of Alexius I, from a Greek manuscript in the Vatican library\nEspañol:  Retrat de Alejo I Comneno procedente de un manuscrito griego de la biblioteca del Vaticano",
+      "bytes": 168963
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/l03_b3_worms_medieval_synagogue.jpg",
+      "commons_title": "File:Worms-Synagoge-Gartenansicht.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Worms-Synagoge-Gartenansicht.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Ilsemarie",
+      "date": "2005-03-19",
+      "desc": "Outer view of the Men's Synagogue in Worms (Germany), the Raschi-Schul, a former yeshiva, is the appendix of the Men's Synagogue",
+      "bytes": 363389
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/l03_src_f_siege_jerusalem_1099.jpg",
+      "commons_title": "File:Siege of Jerusalem 1099 BNF.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Siege_of_Jerusalem_1099_BNF.jpg",
+      "license": "Public domain",
+      "artist": "AnonymousUnknown author",
+      "date": "13th centurydate QS:P,+1250-00-00T00:00:00Z/7",
+      "desc": "Siège de Jérusalem (1099). BnF, Département des manuscrits, Français 9081 f.77.",
+      "bytes": 222365
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/l04_banner_krak_des_chevaliers.jpg",
+      "commons_title": "File:Krak des Chevaliers landscape (cropped).jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Krak_des_Chevaliers_landscape_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "artist": "Krak_des_Chevaliers_landscape.jpg: (Ergo)\nderivative work: Nev1 (talk)",
+      "date": "2011-10-11 16:47",
+      "desc": "حصن الأكراد أو قلعة الحصن كاشفةً مُروج وتلال بلاد حِمص وأعمالها",
+      "bytes": 253581
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/l04_b1_melisende_psalter_bl.jpg",
+      "commons_title": "File:Presentation of Christ in the Temple - Psalter of Queen Melisende (1131-1143), f.3 - BL Egerton MS 1139.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Presentation_of_Christ_in_the_Temple_-_Psalter_of_Queen_Melisende_(1131-1143),_f.3_-_BL_Egerton_MS_1139.jpg",
+      "license": "CC0",
+      "artist": "Creator:Basilius",
+      "date": "between 1131 and 1143date QS:P571,+1150-00-00T00:00:00Z/7,P1319,+1131-00-00T00:0",
+      "desc": "The Presentation of Christ in the Temple. Christ is held by Simeon; the Prophetess Anna holds an open scroll",
+      "bytes": 555564
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/l04_b3_saladin_hattin.jpg",
+      "commons_title": "File:Saladin Guy.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Saladin_Guy.jpg",
+      "license": "Public domain",
+      "artist": "Matthew Paris",
+      "date": "13th centurydate QS:P,+1250-00-00T00:00:00Z/7",
+      "desc": "Saladin a spol",
+      "bytes": 230265
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/l04_src_d_luttrell_richard_saladin.jpg",
+      "commons_title": "File:Richard-Saladin legendaerer Kampf vor Jaffa.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Richard-Saladin_legendaerer_Kampf_vor_Jaffa.jpg",
+      "license": "Public domain",
+      "artist": "unknown Painter",
+      "date": "between 1325 and 1335date QS:P,+1350-00-00T00:00:00Z/7,P1319,+1325-00-00T00:00:0",
+      "desc": "Psalter ('The Luttrell Psalter') 1325, British Library, MS 42130, fol. 82r, Detail: Richard I of England vs. Saladin at Jaffa",
+      "bytes": 93489
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/l04_src_e_shajar_al_durr_dinar.jpg",
+      "commons_title": "File:Dinar sheger ed durr.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Dinar_sheger_ed_durr.jpg",
+      "license": "Public domain",
+      "artist": "Stanley Lane Poole",
+      "date": "1901",
+      "desc": "coin of Sheger de-durr Cairo 1250 British museum collection",
+      "bytes": 163922
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/l04_src_f_double_tombstone_met.jpg",
+      "commons_title": "File:Double-Sided Tombstone MET DP271449.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Double-Sided_Tombstone_MET_DP271449.jpg",
+      "license": "CC0",
+      "artist": "Historical / Archival Creator",
+      "date": "10th century and dated A.H. 646/ A.D. 1248–49",
+      "desc": "Tombstone; Stone",
+      "bytes": 527155
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/l05_banner_catalan_atlas_mansa_musa.jpg",
+      "commons_title": "File:Catalan Atlas BNF Sheet 6 Mansa Musa.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Catalan_Atlas_BNF_Sheet_6_Mansa_Musa.jpg",
+      "license": "Public domain",
+      "artist": "attributed to Abraham Cresques",
+      "date": "1375 AD",
+      "desc": "Sheet 6 out of 12. Detail showing Mansa Musa sitting on a throne and holding a gold coin",
+      "bytes": 337583
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/l05_b2_djenne_equestrian_met.jpg",
+      "commons_title": "File:Figure- Equestrian MET vs1999 47 89a.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Figure-_Equestrian_MET_vs1999_47_89a.jpg",
+      "license": "CC0",
+      "artist": "Historical / Archival Creator",
+      "date": "12th–16th century",
+      "desc": "Djenné peoples; Figure; Metal-Sculpture",
+      "bytes": 187795
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/l05_b4_djinguereber_mosque.jpg",
+      "commons_title": "File:Djinguereber Mosque, Timbuktu, Mali.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Djinguereber_Mosque,_Timbuktu,_Mali.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Dr. Ondřej Havelka (cestovatel)",
+      "date": "2020-01-24 16:27:29",
+      "desc": "Djinguereber Mosque is one of three ancient centers of learning located in Timbuktu, Mali, Africa. It is part of the ancient University of Timbuktu.",
+      "bytes": 594059
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/l05_b5_djenne_terracotta_met.jpg",
+      "commons_title": "File:Seated Figure MET DT1213.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Seated_Figure_MET_DT1213.jpg",
+      "license": "CC0",
+      "artist": "Historical / Archival Creator",
+      "date": "13th centurydate QS:P571,+1250-00-00T00:00:00Z/7",
+      "desc": "Djenné peoples; Figure; Ceramics-Sculpture",
+      "bytes": 196850
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/l05_src_d_mamma_haidara_ms.jpg",
+      "commons_title": "File:Folio Quran Maghrebi script Mamma Haidara Library 34119.jpeg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Folio_Quran_Maghrebi_script_Mamma_Haidara_Library_34119.jpeg",
+      "license": "Public domain",
+      "artist": "Marie-Lan Nguyen",
+      "date": "2017-07-01",
+      "desc": "File:Folio Quran Maghrebi script Mamma Haidara Library 34119.jpeg",
+      "bytes": 177026
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/l05_src_e_catalan_musa_detail.jpg",
+      "commons_title": "File:Catalan Atlas BNF Sheet 6 Mansa Musa (cropped).jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Catalan_Atlas_BNF_Sheet_6_Mansa_Musa_(cropped).jpg",
+      "license": "Public domain",
+      "artist": "attributed to Abraham Cresques",
+      "date": "1375date QS:P571,+1375-00-00T00:00:00Z/9",
+      "desc": "Sheet 6 out of 12. Detail showing Mansa Musa sitting on a throne and holding a gold coin",
+      "bytes": 526592
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/l05_src_f_great_mosque_djenne.jpg",
+      "commons_title": "File:Great Mosque of Djenné 1.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Djenn%C3%A9_1.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Andy Gilham",
+      "date": "11 September 2003 (according to Exif data)",
+      "desc": "w:Great Mosque of Djenné",
+      "bytes": 117850
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/l06_banner_great_zimbabwe_enclosure.jpg",
+      "commons_title": "File:Great-zim-aerial-looking-West.JPG",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Great-zim-aerial-looking-West.JPG",
+      "license": "CC BY-SA 4.0",
+      "artist": "Janice Bell",
+      "date": "2015-07-17",
+      "desc": "Aerial view of Great Zimbabwe's Great Enclosure (circumference 250 m, maximum height 11 m)[1] and adjacent ruins looking southeast from the Hill Fort.",
+      "bytes": 268232
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/l06_b1_kilwa_kisiwani_ruins.jpg",
+      "commons_title": "File:Ruins of Kilwa Kisiwani and Ruins of Songo Mnara-127035.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Ruins_of_Kilwa_Kisiwani_and_Ruins_of_Songo_Mnara-127035.jpg",
+      "license": "CC BY-SA 3.0 igo",
+      "artist": "Karalyn Monteil",
+      "date": "2017-04-19 11:46:57",
+      "desc": "Ruins of Kilwa Kisiwani and Ruins of Songo Mnara",
+      "bytes": 312317
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/l06_b2_tarikh_al_fattash_ms.jpg",
+      "commons_title": "File:Ta'rikh al-Fattash Mamma Haidara Library 34122 n02.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Ta%27rikh_al-Fattash_Mamma_Haidara_Library_34122_n02.jpg",
+      "license": "Public domain",
+      "artist": "Marie-Lan Nguyen",
+      "date": "2017-07-01",
+      "desc": "File:Ta'rikh al-Fattash Mamma Haidara Library 34122 n02.jpg",
+      "bytes": 354074
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/l06_b3_benin_oba_head_met.jpg",
+      "commons_title": "File:Head of an Oba MET DP234628.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Head_of_an_Oba_MET_DP234628.jpg",
+      "license": "CC0",
+      "artist": "Historical / Archival Creator",
+      "date": "16th centurydate QS:P571,+1550-00-00T00:00:00Z/7",
+      "desc": "Edo peoples; Head; Metal-Sculpture",
+      "bytes": 286631
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/l06_src_a_great_zimbabwe_wall.jpg",
+      "commons_title": "File:Western Entrance to the Great Enclosure - Great Zimbabwe I.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Western_Entrance_to_the_Great_Enclosure_-_Great_Zimbabwe_I.jpg",
+      "license": "CC BY-SA 2.0",
+      "artist": "andryn2006",
+      "date": "2019-03-26 17:03:03",
+      "desc": "Great Zimbabwe",
+      "bytes": 904197
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/l06_src_b_kilwa_coins.jpg",
+      "commons_title": "File:Pesa ya sarafu.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Pesa_ya_sarafu.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Jacobgijjah",
+      "date": "2024-10-15 12:13:38",
+      "desc": "Pesa ya sarafu iliotumika wakati wa utawala wa Sultani Ali b'al Hassan; alietengeneza sarafu nyingi Kilwa; Karne ya 12",
+      "bytes": 479606
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/l06_src_f_fra_mauro_map.jpg",
+      "commons_title": "File:The Carlo Naya Facsimile of the Fra Mauro Mappa Mundi.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:The_Carlo_Naya_Facsimile_of_the_Fra_Mauro_Mappa_Mundi.jpg",
+      "license": "Public domain",
+      "artist": "Carlo Naya",
+      "date": "circa 1873date QS:P,+1873-00-00T00:00:00Z/9,P1480,Q5727902 (photograph). The map",
+      "desc": "The Carlo Naya Facsimile of the Fra Mauro Mappa Mundi. Life-Size 1873 Photograph of the Fra Mauro Map of the World. Seven-foot by seven-foot hand-colored photograph of the ca. 1450 Fra Mauro Mappamundi, the greatest medi",
+      "bytes": 733586
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/tour_london_psalter_map_1265.jpg",
+      "commons_title": "File:Psalter world map.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Psalter_world_map.jpg",
+      "license": "Public domain",
+      "artist": "Unknown authorUnknown author",
+      "date": "between 1200 and 1250date QS:P,+1250-00-00T00:00:00Z/7,P1319,+1200-00-00T00:00:0",
+      "desc": "Psalter map (Londoner Psalterkarte): A map of the world, with Jerusalem at the centre and the monstrous races on the outermost edge. London BL: Additional Ms. 28681 fol-9r detail.",
+      "bytes": 984382
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/l01_b1_hariri_baghdad_library.jpg",
+      "commons_title": "File:Maqamat hariri.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Maqamat_hariri.jpg",
+      "license": "Public domain",
+      "artist": "Zereshk",
+      "date": "13th centurydate QS:P,+1250-00-00T00:00:00Z/7",
+      "desc": "Manuscript with depiction by Yahya ibn Vaseti found in the Maqama of Hariri located at the Bibliotheque Nationale de France. Image depicts a library with pupils in it.",
+      "bytes": 251417
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/l03_b1_constantinople_hagia_sophia.jpg",
+      "commons_title": "File:Interior of Hagia Sophia (9) - Istanbul (2022).jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Interior_of_Hagia_Sophia_(9)_-_Istanbul_(2022).jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "ImanFakhri",
+      "date": "2022-05-29 14:27:18",
+      "desc": "Interior of Hagia Sophia - Istanbul",
+      "bytes": 819185
+    }
+  ],
+  "failures": []
+}

@@ -951,78 +951,310 @@ export const UNIT_RELIC_COLLECTIONS = {
     title: 'The First British Empire',
     era: '1600–1838',
     keyStage: 'KS3',
+    curatorDebate: {
+      title: 'Settle the Historian’s Debate: Who Really Built—and Broke—the First British Empire?',
+      prompt:
+        'Using the six physical objects across this unit rather than official charters alone, pair one object that supports each claim below—then write your own Curator’s Plaque.',
+      claimA: {
+        label: 'Claim A · Crown, Parliament & Company Power',
+        text: 'The First British Empire was driven mainly from the top down—by royal charters, trading monopolies, tax laws, and Westminster statutes.',
+      },
+      claimB: {
+        label: 'Claim B · Everyday Consumers, Workers & Resistance',
+        text: 'Ordinary people shaped and broke the empire from below—through boycotts, household shopping choices, colonial defiance, and enslaved resistance.',
+      },
+      synthesis:
+        'Charters and parliamentary laws built the framework of empire, yet everyday objects tell a wider story. Crown-stamped gold guineas and Company cottons depended on millions of buyers, while American “Stamp Act Repeal’d” teapots, Continental chain-link banknotes, and cobalt-blue abolitionist sugar bowls show how boycotts, wartime resistance, and kitchen-table protest reshaped the Atlantic world.',
+    },
     exhibits: [
       {
         id: 'fbe_01',
         tier: 1,
-        name: 'View of East-India House, Leadenhall Street',
-        date: '1802',
-        image: 'images/east_india_house.jpg',
-        archive: 'Yale Center for British Art / British Library',
+        lessonIndex: 0,
+        name: 'Indian Painted Cotton Palampore (Tree of Life Chintz)',
+        date: '18th century',
+        lessonLink: 'Enquiry 1 · Bengal & East India Company',
+        accreditationCue: 'Complete Enquiry 1 Quick Check (60%+) or Gap Fill',
+        image: 'images/first_british_empire/museum_01_indian_palampore_chintz_met.jpg',
+        archive: 'Metropolitan Museum of Art, New York (Accession 17.98)',
+        mysteryClues: [
+          { label: 'Material', value: 'Hand-painted & resist-dyed Indian cotton' },
+          { label: 'Design', value: 'Flowering crimson & indigo Tree of Life with corner vases' },
+          { label: 'Rule', value: 'British Calico Acts tried to ban imports in 1700 & 1721' },
+        ],
+        mysteryPrompt:
+          'English weavers hated patterned Indian cotton cloths like this so much that Parliament passed laws banning British shoppers from wearing them. What made Indian chintz so desirable—and so threatening to Britain?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'Woven as cheap woollen blankets to keep sailors warm at sea',
+            isMatch: false,
+            note: 'Look closely at the crisp crimson blossoms and indigo leaves—this is fine, feather-light Indian cotton, not rough sea wool.',
+          },
+          {
+            id: 'b',
+            text: 'Colourfast hand-painted cotton that outshone heavy British wool and drove East India trade',
+            isMatch: true,
+            note: 'Spot on — Indian weavers mastered vivid natural dyes that stayed bright after washing, sparking huge British demand and East India Company fortunes.',
+          },
+          {
+            id: 'c',
+            text: 'A royal treaty flag signed by Mughal emperors in Delhi',
+            isMatch: false,
+            note: 'It uses luxury Coromandel Coast textile art rather than official state script—hanging in prosperous homes across Europe and India.',
+          },
+        ],
         placard:
-          'This hand-coloured London print depicts the grand neoclassical headquarters of the East India Company on Leadenhall Street, with South Asian visitors conversing in the street foreground. From chartered trading halls like this, a private merchant company grew into the territorial ruler of Bengal.',
+          'Hand-painted and resist-dyed by Coromandel Coast artisans in crimson, indigo, and cream, large cotton palampores like this hung in wealthy parlours and bedrooms across Europe. Because Indian weavers produced washable, vivid textiles that British mills could not yet copy, East India Company ships sailed straight into Bengal and coastal trading ports to feed global demand.',
+        revealHeading: 'What Company Battle Treaties Miss',
+        revealsWhatChroniclesMiss:
+          'Before Clive ever fought at Plassey, Indian textile craftsmen led the world in cotton dyeing—and Britain seized Bengal’s trade partly to dominate and undercut superior Asian cloth.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A luxury hanging preserved in a museum rarely records the names, wages, or working conditions of the Indian weavers and dyers whose skill created it.',
         whyItMatters:
-          'Shows how commercial charters, joint-stock finance, and armed trade laid the foundations of British rule in India.',
+          'Shows that skilled Asian textile craftsmanship—not British factory supremacy—first pulled English merchants into India.',
       },
       {
         id: 'fbe_02',
         tier: 2,
-        name: 'Royal African Company Gold Guinea Coin',
+        lessonIndex: 1,
+        name: 'James II Gold Guinea Coin (Elephant & Castle Mark)',
         date: '1686',
+        lessonLink: 'Enquiry 2 · Transatlantic Slave Trade',
+        accreditationCue: 'Complete Enquiry 2 Quick Check (60%+) or Gap Fill',
         image: 'images/ks3_fbe/fbe_l2_s2_rac_elephant_castle_guinea_1686.jpg',
-        archive: 'Numismatic Archive (James II Gold Guinea)',
+        archive: 'Royal Mint / Numismatic Archive (1686)',
+        mysteryClues: [
+          { label: 'Metal', value: 'Struck in London from 22-carat gold' },
+          { label: 'Detail', value: 'Tiny elephant carrying a castle under the King’s chin' },
+          { label: 'Date', value: 'Struck in 1686 under King James II' },
+        ],
+        mysteryPrompt:
+          'Stamped right beneath the British King’s portrait sits a tiny elephant with a castle on its back. Why did the Royal Mint put a trading company’s African emblem onto an everyday British gold coin?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'A souvenir coin struck only for zoo visitors in London',
+            isMatch: false,
+            note: 'This was full legal tender worth 21 shillings, circulating in shops, banks, and pockets across Britain.',
+          },
+          {
+            id: 'b',
+            text: 'Minted from West African gold shipped by the Royal African Company, which held a royal slave-trade monopoly',
+            isMatch: true,
+            note: 'Spot on — James II chaired the Royal African Company himself, so coins struck from its gold carried the company’s elephant-and-castle badge (and even gave us the word “guinea”).',
+          },
+          {
+            id: 'c',
+            text: 'French pirate treasure captured off the coast of Jamaica',
+            isMatch: false,
+            note: 'The Latin inscription names King James II, and the Tower of London Royal Mint struck it legally for Crown merchants.',
+          },
+        ],
         placard:
-          'Minted in London from West African gold, this 1686 coin carries King James II’s profile above a tiny elephant-and-castle emblem—the official mark of the Royal African Company. The crown-chartered company traded both gold and enslaved Africans across the Atlantic world.',
+          'Struck at the Tower of London in 1686, this gold coin pairs King James II’s Latin title (“IACOBVS II DEI GRATIA”) with a miniature elephant-and-castle stamp beneath his bust. That emblem belonged to the Royal African Company, which mined West African gold and trafficked tens of thousands of captive Africans under royal protection—giving the British “guinea” coin its very name.',
+        revealHeading: 'What Courtroom Law Books Miss',
+        revealsWhatChroniclesMiss:
+          'British slavery was no distant private scandal—its wealth flowed straight through the monarchy, the Royal Mint, and everyday gold coins spent on London streets.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A gold coin stamped with royal coats of arms erases the violence of the forts along the Gold Coast and the lives of captives sold alongside bullion.',
         whyItMatters:
-          'Demonstrates how royal institutions and everyday British coinage were directly entangled with the transatlantic slave trade.',
+          'Demonstrates how royal institutions and ordinary British money were directly built upon the transatlantic trade.',
       },
       {
         id: 'fbe_03',
         tier: 3,
-        name: 'Colonial Boycott Creamware Teapot (“Stamp Act Repeal’d”)',
-        date: '1766',
-        image: 'images/first_british_empire/stamp_act_repeal_teapot_1766.jpg',
-        archive: 'Peabody Essex Museum, Salem, Massachusetts',
+        lessonIndex: 2,
+        name: 'Georgian Silver Scissor Sugar Tongs',
+        date: 'Mid-18th century',
+        lessonLink: 'Enquiry 3 · Plantations & Resistance',
+        accreditationCue: 'Complete Enquiry 3 Quick Check (60%+) or Gap Fill',
+        image: 'images/first_british_empire/museum_03_georgian_sugar_tongs_lacma.jpg',
+        archive: 'Los Angeles County Museum of Art (LACMA M.62.46.13)',
+        mysteryClues: [
+          { label: 'Metal', value: 'Hallmarked English sterling silver' },
+          { label: 'Design', value: 'Scissor rings leading to fluted shell-shaped nippers' },
+          { label: 'Setting', value: 'Used beside teacups in 1750s British drawing rooms' },
+        ],
+        mysteryPrompt:
+          'Eighteenth-century British shops did not sell loose granulated sugar in paper bags—sugar came in rock-hard cones called loaves. Why did gentle silver table tongs like these depend on deadly armed repression in Jamaica?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'Surgical forceps packed inside British army medicine chests',
+            isMatch: false,
+            note: 'Notice the decorative shell bowls at the tip—these were polished table tools, not battlefield instruments.',
+          },
+          {
+            id: 'b',
+            text: 'Dining-table tongs built to grip sugar lumps cut from Caribbean estates powered by enslaved labour',
+            isMatch: true,
+            note: 'Spot on — Britain’s boom in sweet tea filled drawing rooms with silver sugar tongs while planters in Jamaica forced enslaved gangs—and battled Maroon fighters—to feed that appetite.',
+          },
+          {
+            id: 'c',
+            text: 'Spinning scissors used in Yorkshire woollen cottages',
+            isMatch: false,
+            note: 'The fluted shell tips clamp and lift lumps rather than slicing thread—made specifically for Georgian tea tables.',
+          },
+        ],
         placard:
-          'Potted in English creamware for the North American market and hand-painted in crimson lettering inside a floral wreath, this teapot celebrates Parliament’s 1766 repeal of the hated Stamp Act. Even ordinary household objects became political statements in the battle over “no taxation without representation”.',
+          'Fashioned from sterling silver in mid-eighteenth-century England with twin ring handles and shell-shaped jaws, scissor tongs like these sat neatly beside porcelain teacups. As British sugar consumption soared fivefold, refined loaves from Jamaican estates turned an elite spice into a daily British habit—directly financing harsh slave codes against plantation workers and Queen Nanny’s Maroons.',
+        revealHeading: 'What Plantation Ledgers Miss',
+        revealsWhatChroniclesMiss:
+          'Polite tea-table manners in Britain were inseparable from forced sugar labour in the Caribbean: every silver nip of sugar in a British parlour came from contested Jamaican cane fields.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'Gleaming Georgian silver reflects polite British consumers’ tastes—it leaves zero physical trace of cane-hole digging, boiling-house burns, or Maroon treaties in the Blue Mountains.',
         whyItMatters:
-          'Captures how colonial consumer boycotts forced Britain to retreat—yet deepened the constitutional rift before 1776.',
+          'Connects everyday British domestic habits straight to the violence and resistance of eighteenth-century Jamaican sugar estates.',
       },
       {
         id: 'fbe_04',
         tier: 4,
-        name: 'Black Loyalist Freedom Certificate for Cato Ramsay',
-        date: '21 April 1783',
-        image: 'images/first_british_empire/book_of_negroes_inspection_1783.png',
-        archive: 'The National Archives, Kew (Carleton Papers)',
+        lessonIndex: 3,
+        name: 'Colonial Boycott Creamware Teapot (“Stamp Act Repeal’d”)',
+        date: 'c. 1766',
+        lessonLink: 'Enquiry 4 · Thirteen Colonies & Taxation',
+        accreditationCue: 'Complete Enquiry 4 Quick Check (60%+) or Gap Fill',
+        image: 'images/first_british_empire/stamp_act_repeal_teapot_1766.jpg',
+        archive: 'Peabody Essex Museum, Salem, Massachusetts (PEM 121493)',
+        mysteryClues: [
+          { label: 'Material', value: 'Cream-glazed earthenware with crimson enamel' },
+          { label: 'Words', value: 'Hand-painted floral wreath framing a 1766 tax victory' },
+          { label: 'Maker', value: 'Potted in England, shipped across the Atlantic to sell' },
+        ],
+        mysteryPrompt:
+          'Oddly enough, this anti-tax protest teapot was NOT made in Boston—it was potted in English factories and shipped across the ocean to sell to Americans! Why would British potters celebrate an American victory over Parliament’s tax?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'English potters wanted to sell more goods by pleasing angry colonial boycotters once Parliament backed down',
+            isMatch: true,
+            note: 'Spot on — American non-importation boycotts hit British factory owners’ wallets so hard that merchants lobbied Parliament to repeal the Stamp Act—and immediately rushed “Repeal’d” teapots to port.',
+          },
+          {
+            id: 'b',
+            text: 'Sent as an official royal gift from King George III to Boston harbour',
+            isMatch: false,
+            note: 'King George III resented bowing to colonial rioters; this was commercial consumer ware chasing North American customers.',
+          },
+          {
+            id: 'c',
+            text: 'Used by tax collectors to brew tea inside British customs houses',
+            isMatch: false,
+            note: 'No British tax official would serve tea from a pot cheering the defeat of Parliament’s own tax!',
+          },
+        ],
         placard:
-          'Issued in New York by order of Brigadier General Samuel Birch and recorded alongside the Book of Negroes, this certificate confirms that Cato Ramsay had escaped to British lines under wartime proclamations and held Sir Guy Carleton’s permission to sail to Nova Scotia as a free man.',
+          'Potted in English creamware for the North American market and hand-painted in crimson inside a wreath, this teapot cheers Parliament’s 1766 repeal of the Stamp Act. Before a single shot was fired at Lexington, ordinary household shoppers on both sides of the Atlantic turned teapots, ribbons, and boycotts into weapons over “no taxation without representation”.',
+        revealHeading: 'What Parliamentary Debates Miss',
+        revealsWhatChroniclesMiss:
+          'Before tea was dumped in Boston Harbour, tea-tables across America and workshops in Derbyshire fought a battle of pockets and consumer power.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A celebratory 1766 teapot shows brief hope that Britain and the colonies had made peace—it cannot explain why compromise shattered seven years later in 1773–1774.',
         whyItMatters:
-          'Preserves direct evidence of how thousands of enslaved people seized the American Revolutionary War to claim their own freedom.',
+          'Captures how everyday trade boycotts forced Britain into an early U-turn—yet could not heal the deeper dispute over who ruled.',
       },
       {
         id: 'fbe_05',
         tier: 5,
-        name: 'Treaty of Paris Signatures and Wax Seals Page',
-        date: '3 September 1783',
-        image: 'images/first_british_empire/treaty_of_paris_signatures_1783.jpg',
-        archive: 'U.S. National Archives and Records Administration, Washington, D.C.',
+        lessonIndex: 4,
+        name: 'Continental Currency Half-Dollar Note (“We Are One”)',
+        date: '1776',
+        lessonLink: 'Enquiry 5 · American Independence',
+        accreditationCue: 'Complete Enquiry 5 Quick Check (60%+) or Gap Fill',
+        image: 'images/first_british_empire/museum_05_continental_currency_1776.jpg',
+        archive: 'Missouri History Museum, St. Louis (Resource 187435)',
+        mysteryClues: [
+          { label: 'Medium', value: 'Pocket-sized rag paper printed in Philadelphia (1776)' },
+          { label: 'Motif', value: '13 interlocking chain links encircling “WE ARE ONE”' },
+          { label: 'Printers', value: 'Hall & Sellers for the American Congress' },
+        ],
+        mysteryPrompt:
+          'Look closely at the 13 linked rings around the sunburst reading “WE ARE ONE”. In 1776, why was persuading ordinary farmers and soldiers to accept paper slips printed by rebel leaders almost as hard as fighting Redcoats?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'A ration ticket issued by British generals inside besieged New York',
+            isMatch: false,
+            note: 'Look at the thirteen colony names inked into each chain link—British army notes never celebrated “AMERICAN CONGRESS”.',
+          },
+          {
+            id: 'b',
+            text: 'Emergency rebel money with no gold backing—built to hold 13 shaky states together in war',
+            isMatch: true,
+            note: 'Spot on — Congress lacked King George III’s gold reserves, so Hall & Sellers printed unity slogans onto paper dollars to keep rebel armies fed until French aid arrived (though runaway inflation still made “not worth a Continental” a catchphrase).',
+          },
+          {
+            id: 'c',
+            text: 'A French naval pass handed to Admiral de Grasse in 1781',
+            isMatch: false,
+            note: 'Dated 1776 in English by Philadelphia printers, two full years before France officially entered the war.',
+          },
+        ],
         placard:
-          'Sealed in crimson wax over a blue ribbon beneath the signatures of British negotiator David Hartley and American envoys John Adams, Benjamin Franklin, and John Jay, this final page of the 1783 Treaty of Paris formally recognised the independence of the thirteen United States.',
+          'Printed by Hall & Sellers in Philadelphia in 1776 for “HALF A DOLLAR”, this pocket-sized Continental Currency slip binds thirteen named colony links around an “AMERICAN CONGRESS / WE ARE ONE” sunburst. Without King George III’s gold coins or British credit, rebels gambled their survival on paper unity and wartime endurance until Saratoga brought France into the war.',
+        revealHeading: 'What Victory Paintings Miss',
+        revealsWhatChroniclesMiss:
+          'Winning independence was no effortless parade—behind famous battles lay fragile finances, soaring prices, and a desperate gamble to keep thirteen rival colonies united.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A celebratory slogan saying “WE ARE ONE” hides deep divisions: Loyalists refused rebel money, and thousands of enslaved Black Loyalists backed Britain instead to win freedom in 1783.',
         whyItMatters:
-          'Marks the dramatic end of the First British Empire in North America and Britain’s pivot eastwards towards India and the Pacific.',
+          'Reveals both the fragile home-front struggle to fund rebel survival and the gap between “all united for liberty” slogans and divided wartime loyalties.',
       },
       {
         id: 'fbe_06',
         tier: 6,
-        name: 'Jubilee Emancipation Commemorative Medallion',
-        date: '1 August 1834',
-        image: 'images/ks3_fbe/fbe_l7_b5_emancipation_medal_jubilee_1834.jpg',
-        archive: 'Rijksmuseum, Amsterdam',
+        lessonIndex: null,
+        isSynthesisExhibit: true,
+        name: 'Cobalt-Blue Glass Boycott Sugar Bowl (“East India Sugar Not Made by Slaves”)',
+        date: 'c. 1820–1830',
+        lessonLink: 'Hidden History · Kitchen-Table Abolition',
+        accreditationCue: 'Settle the Curator’s Debate or finish a unit retrieval round',
+        image: 'images/first_british_empire/museum_06_east_india_sugar_bowl_bm.jpg',
+        archive: 'The British Museum, London (2002,0904.1)',
+        mysteryClues: [
+          { label: 'Material', value: 'Deep cobalt-blue blown glass (11 cm tall)' },
+          { label: 'Detail', value: 'Bold gilt slogan painted across a dining-table bowl' },
+          { label: 'Origin', value: 'Probably Bristol glassworks, 1820s' },
+        ],
+        mysteryPrompt:
+          'Crafted in a famous British slave-trading port yet designed for an ordinary family dining table—how did a blue glass sugar bowl turn everyday tea-drinking into a political protest against Caribbean slavery?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'A navy rum glass distributed by Royal Navy anti-slavery cruisers',
+            isMatch: false,
+            note: 'Its wide rounded profile with no stem was shaped to hold sugar lumps beside family teacups, not shipboard rum.',
+          },
+          {
+            id: 'b',
+            text: 'A consumer boycott bowl signalling the household bought Indian sugar instead of slave-grown Caribbean cane',
+            isMatch: true,
+            note: 'Spot on — painted in gold “EAST INDIA SUGAR / not made by / SLAVES”, bowls like this let British women and families—barred from voting or sitting in Parliament—wage a public moral boycott at every meal.',
+          },
+          {
+            id: 'c',
+            text: 'An advertisement made by Jamaican sugar planters to boost sales',
+            isMatch: false,
+            note: 'West Indian plantation owners fought fiercely against rival Indian sugar tariffs; this slogan directly targeted their estates.',
+          },
+        ],
         placard:
-          'Struck to mark 1 August 1834—the day the Slavery Abolition Act took effect across most of the British Empire—this pewter medallion portrays a freed man standing upright beneath rays of light, holding broken shackles aloft above the inscription “JUBILEE AUG. 1 1834”.',
+          'Probably blown in Bristol in the 1820s—just decades after Bristol ships dominated the Atlantic trade—this deep cobalt-blue glass bowl bears bold gold-leaf lettering: “EAST INDIA SUGAR / not made by / SLAVES”. As 300,000+ households boycotted slave-grown Caribbean sugar and Caribbean fighters like Sam Sharpe shook the estates, kitchen-table politics kept pressure squarely on Westminster until 1833–1838.',
+        revealHeading: 'What Westminster Speeches Miss',
+        revealsWhatChroniclesMiss:
+          'Long before women could vote in Britain, abolitionist households turned sugar bowls, teapots, and daily shopping lists into engines of mass political protest.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'Even Indian sugar had harsh conditions of its own—and a Bristol boycott bowl cannot tell us how enslaved workers in Jamaica forced Westminster’s hand directly through strikes and arson, nor explain the £20 million compensation paid to enslavers in 1833.',
         whyItMatters:
-          'Commemorates the culmination of decades of enslaved resistance—including Jamaica’s 1831–32 Baptist War—and mass abolitionist campaigning.',
+          'Unites Enquiries 1–7 into one object: East India Company sugar used by ordinary British families to challenge plantation slavery in the Caribbean.',
       },
     ],
   },

@@ -274,6 +274,8 @@ async function runSync(preferDataJs = false) {
   // Step 1d: KS3 Workbook Stage Synchronization & Paragraph Anchor Guardrail
   const KS3_UNITS = [
     'great_war_part2',
+    'interwar_ww2',
+    'medieval_world_connected',
     'great_war',
     'industrialisation_and_empire',
     'medieval_england',
@@ -661,7 +663,7 @@ async function runSync(preferDataJs = false) {
         });
       }
       if (unitId === 'first_british_empire') {
-        console.log(`\n📚 Compiling 32-page pupil workbook for [first_british_empire]...`);
+        console.log(`\n📚 Compiling 20-page Core KS3 pupil workbook for [first_british_empire]...`);
         execSync(`node scripts/render_first_british_empire_workbook.cjs`, {
           stdio: 'inherit',
           cwd: ROOT_DIR,
@@ -698,6 +700,20 @@ async function runSync(preferDataJs = false) {
       if (unitId === 'post_war_britain') {
         console.log(`\n📚 Compiling pupil workbook for [post_war_britain]...`);
         execSync(`node scripts/render_post_war_britain_twopage_workbook.cjs`, {
+          stdio: 'inherit',
+          cwd: ROOT_DIR,
+        });
+      }
+      if (unitId === 'interwar_ww2') {
+        console.log(`\n📚 Compiling pupil workbook for [interwar_ww2]...`);
+        execSync(`node scripts/render_interwar_ww2_workbook.cjs`, {
+          stdio: 'inherit',
+          cwd: ROOT_DIR,
+        });
+      }
+      if (unitId === 'medieval_world_connected') {
+        console.log(`\n📚 Compiling pupil workbook for [medieval_world_connected]...`);
+        execSync(`node scripts/render_medieval_world_connected_workbook.cjs`, {
           stdio: 'inherit',
           cwd: ROOT_DIR,
         });

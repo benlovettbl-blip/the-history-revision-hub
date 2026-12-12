@@ -1,0 +1,982 @@
+{
+  "unit_id": "medieval_world_connected",
+  "lessons": {
+    "l1_baghdad_cairo_cordoba": [
+      {
+        "stage": 1,
+        "prose_hash": "09fb5cc3be",
+        "question_hash": "206a08fcdc",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Distant governors kept tax silver"
+          }
+        ],
+        "context": [],
+        "stems": [
+          {
+            "badge": "UNDERLYING MOTIVE",
+            "stem": "Seeking to secure ____________ without provoking ____________, ..."
+          },
+          {
+            "badge": "IMMEDIATE TRIGGER",
+            "stem": "Once ____________ occurred, ____________ became unavoidable because..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Given contemporary fears over ____________, this mattered because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Meanwhile, rival Islamic dynasties in Cairo and Córdoba raced to outshine Baghdad.",
+        "prose_fp": "3c0c077f"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "6d68dee855",
+        "question_hash": "8b0acb11f7",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Calling themselves rival caliphs to Baghdad, they raised the grand Al-Azhar mosque and college"
+          }
+        ],
+        "context": [],
+        "stems": [
+          {
+            "badge": "STRATEGIC BALANCE",
+            "stem": "Combining ____________ with ____________ made it possible to..."
+          },
+          {
+            "badge": "OVERCOMING OBSTACLES",
+            "stem": "Despite resistance from ____________, ____________ succeeded in..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Across the western Mediterranean, a third rival caliphate arose in Muslim Spain.",
+        "prose_fp": "474a2fa9"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "51e1d904a0",
+        "question_hash": "cb2a87ed16",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "While northern European towns stayed small, Córdoba had paved streets, baths, and a vast Great Mosque lit by brass lamps"
+          }
+        ],
+        "context": [],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of umayyad córdoba: library city of al-andalus was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Though Córdoba’s caliphate collapsed in 1031, its books and scientists travelled across Dar al-Islam.",
+        "prose_fp": "29525b9b"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "9abac5f6da",
+        "question_hash": "c05229b175",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "One written tongue, Arabic, and cheap rag paper linked every city"
+          }
+        ],
+        "context": [],
+        "stems": [
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "By introducing ____________ alongside ____________, this ensured that..."
+          },
+          {
+            "badge": "CHANGE & CONTINUITY",
+            "stem": "Although ____________ banned ____________, retaining ____________ reassured..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the wider backdrop of ____________, these steps strengthened..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Along the same routes moved merchants carrying letters written on identical paper sheets.",
+        "prose_fp": "5088591c"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "e1e8859f44",
+        "question_hash": "782b2353f3",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Inside Cairo’s Ben Ezra Synagogue, Jewish worshippers stored worn papers in a sealed room called the Cairo Genizah"
+          }
+        ],
+        "context": [],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of trust across faiths: letters of the cairo genizah was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Beyond the Mediterranean, overland caravans and monsoon ships tied this network straight to China.",
+        "prose_fp": "7d3a86e2"
+      }
+    ],
+    "l2_silk_roads_indian_ocean": [
+      {
+        "stage": 1,
+        "prose_hash": "9b1bd55fcc",
+        "question_hash": "4f24703e0a",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Medieval traders never marched down one paved road from China to Rome"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Baghdad After 900",
+            "bullet": "Baghdad After 900 → Meanwhile, rival Islamic dynasties in Cairo and Córdoba raced to outshine Baghdad"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "REGIONAL OR SOCIAL DIVIDE",
+            "stem": "While ____________ favoured ____________, rival groups demanded..."
+          },
+          {
+            "badge": "AVOIDING CRISIS",
+            "stem": "Without careful action over ____________, the threat of ____________ would have..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Combined with earlier challenges over ____________, this meant..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: At the same time, huge cargo ships moved far heavier goods across the Indian Ocean.",
+        "prose_fp": "46f7adfb"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "78781a41b7",
+        "question_hash": "4568af8a54",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Driven by monsoon winds, Arab dhows and Chinese junks linked African ivory ports, Indian spice towns, and Chinese coasts"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Baghdad After 900",
+            "bullet": "Baghdad After 900 → Meanwhile, rival Islamic dynasties in Cairo and Córdoba raced to outshine Baghdad"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________, control over ____________ transformed daily life by..."
+          },
+          {
+            "badge": "LIMITS & REACH",
+            "stem": "While ____________ changed rapidly, ____________ remained difficult to..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Linking this to earlier developments in ____________ shows how..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Then, in the 1200s, a dramatic new empire swept across both steppe and cities.",
+        "prose_fp": "cff4d614"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "e3ce645603",
+        "question_hash": "8d1fdbc53d",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "They killed tens of thousands, ended the Abbasid caliphate, and smashed canals"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Baghdad After 900",
+            "bullet": "Baghdad After 900 → Meanwhile, rival Islamic dynasties in Cairo and Córdoba raced to outshine Baghdad"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "By introducing ____________ alongside ____________, this ensured that..."
+          },
+          {
+            "badge": "CHANGE & CONTINUITY",
+            "stem": "Although ____________ banned ____________, retaining ____________ reassured..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the wider backdrop of ____________, these steps strengthened..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Safe Mongol roads even carried travellers from China straight to English kings.",
+        "prose_fp": "15ef35d7"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "a078b2de2e",
+        "question_hash": "3bef46d73e",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Scholars still debate how much he saw himself"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Baghdad After 900",
+            "bullet": "Baghdad After 900 → Meanwhile, rival Islamic dynasties in Cairo and Córdoba raced to outshine Baghdad"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PRACTICAL ENFORCEMENT",
+            "stem": "Enforcing ____________ across ____________ allowed authorities to..."
+          },
+          {
+            "badge": "SCALE OF IMPACT",
+            "stem": "As a result of ____________, ____________ shifted while limiting opposition."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Drawing on wider conditions such as ____________, this worked because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Trade roads carried far more than diplomats and bowls: ideas and deadly germs travelled too.",
+        "prose_fp": "e086fb6a"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "4142c18f69",
+        "question_hash": "fa127f390c",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Arab scribes copied Greek plant medicine by Dioscorides in 1224"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Baghdad After 900",
+            "bullet": "Baghdad After 900 → Meanwhile, rival Islamic dynasties in Cairo and Córdoba raced to outshine Baghdad"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of unintended cargo: science, gunpowder & the black death was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: As Mongol unity cracked after 1340, religious and military clashes around the Mediterranean had already reshaped East–West ties.",
+        "prose_fp": "3f00cb3c"
+      }
+    ],
+    "l3_first_crusade_1095_1099": [
+      {
+        "stage": 1,
+        "prose_hash": "578fe69d45",
+        "question_hash": "3cb8f824ad",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Seljuk Turks from Central Asia held Jerusalem and Anatolia"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Relay Trade & Plain Silk",
+            "bullet": "Relay Trade & Plain Silk → At the same time, huge cargo ships moved far heavier goods across the Indian Ocean"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE PROBLEM",
+            "stem": "Faced with serious challenges over ____________, leaders could not ignore..."
+          },
+          {
+            "badge": "CHAIN OF CONSEQUENCE",
+            "stem": "Allowing ____________ to continue threatened to spark ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the backdrop of ____________, this problem grew even sharper because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Pope Urban II turned this Byzantine plea for help into a much larger holy war.",
+        "prose_fp": "da3de68f"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "1da9576ae9",
+        "question_hash": "609b65a6a0",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "He urged violent lords to stop robbing churches at home"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Relay Trade & Plain Silk",
+            "bullet": "Relay Trade & Plain Silk → At the same time, huge cargo ships moved far heavier goods across the Indian Ocean"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of clermont: faith, land & forgiveness of sins was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Yet months before knights reached Constantinople, unofficial mobs turned violence inward along the Rhine.",
+        "prose_fp": "dcaec8f9"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "f06746876c",
+        "question_hash": "7bae832a8c",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Mobs used crusade zeal to excuse theft and murder against Jewish neighbours"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Relay Trade & Plain Silk",
+            "bullet": "Relay Trade & Plain Silk → At the same time, huge cargo ships moved far heavier goods across the Indian Ocean"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "UNDERLYING MOTIVE",
+            "stem": "Seeking to secure ____________ without provoking ____________, ..."
+          },
+          {
+            "badge": "IMMEDIATE TRIGGER",
+            "stem": "Once ____________ occurred, ____________ became unavoidable because..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Given contemporary fears over ____________, this mattered because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Meanwhile, when main knightly armies reached Constantinople, suspicion flared between allies.",
+        "prose_fp": "1371471c"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "c0bd24c313",
+        "question_hash": "a2d996f1cd",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Young princess Anna Komnene wrote in shock of the whole West bursting into Asia"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Relay Trade & Plain Silk",
+            "bullet": "Relay Trade & Plain Silk → At the same time, huge cargo ships moved far heavier goods across the Indian Ocean"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "REGIONAL OR SOCIAL DIVIDE",
+            "stem": "While ____________ favoured ____________, rival groups demanded..."
+          },
+          {
+            "badge": "AVOIDING CRISIS",
+            "stem": "Without careful action over ____________, the threat of ____________ would have..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Combined with earlier challenges over ____________, this meant..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Only split Muslim leadership allowed the ragged Frankish army to reach Jerusalem in 1099.",
+        "prose_fp": "63e7169c"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "af78aba624",
+        "question_hash": "246155f1ba",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Chroniclers wrote clashing claims"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Relay Trade & Plain Silk",
+            "bullet": "Relay Trade & Plain Silk → At the same time, huge cargo ships moved far heavier goods across the Indian Ocean"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of july 1099: the sack of jerusalem & slow muslim response was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Four new Frankish states now had to govern—or compromise with—their Muslim, Christian, and Jewish neighbours.",
+        "prose_fp": "96bbe678"
+      }
+    ],
+    "l4_crusader_states_coexistence": [
+      {
+        "stage": 1,
+        "prose_hash": "c78e2bd470",
+        "question_hash": "091f415d0a",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "The four Crusader States, called Outremer in French, relied on local Muslim, Jewish, and Eastern Christian residents to keep farms and ports alive"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Fractured Levant & Alexios’s Plea",
+            "bullet": "Fractured Levant & Alexios’s Plea → Pope Urban II turned this Byzantine plea for help into a much larger holy war"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "By introducing ____________ alongside ____________, this ensured that..."
+          },
+          {
+            "badge": "CHANGE & CONTINUITY",
+            "stem": "Although ____________ banned ____________, retaining ____________ reassured..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the wider backdrop of ____________, these steps strengthened..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Outside royal palaces, Arab nobles and travellers recorded daily borderland life up close.",
+        "prose_fp": "1fc2d6df"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "327ba4f5fc",
+        "question_hash": "5b48b62775",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Yet he also hunted beside them, swapped jokes, and admired a Frankish doctor who healed leg cuts cleanly with strong vinegar"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Fractured Levant & Alexios’s Plea",
+            "bullet": "Fractured Levant & Alexios’s Plea → Pope Urban II turned this Byzantine plea for help into a much larger holy war"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of everyday borderlands: usama ibn munqidh & ibn jubayr was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Yet outside those trading ports, a fierce new leader was uniting Syria and Egypt.",
+        "prose_fp": "0daeaf03"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "a150d1d7e5",
+        "question_hash": "1adc26e0d4",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "He spent most of the next fifteen years fighting rival Muslim rulers in Syria and Iraq to build one strong state"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Fractured Levant & Alexios’s Plea",
+            "bullet": "Fractured Levant & Alexios’s Plea → Pope Urban II turned this Byzantine plea for help into a much larger holy war"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC BALANCE",
+            "stem": "Combining ____________ with ____________ made it possible to..."
+          },
+          {
+            "badge": "OVERCOMING OBSTACLES",
+            "stem": "Despite resistance from ____________, ____________ succeeded in..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: News of Jerusalem’s fall sparked Europe’s Third Crusade, led by King Richard I of England.",
+        "prose_fp": "2786cce0"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "1b414698c5",
+        "question_hash": "0e8a2217c4",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "In truth, the two leaders never met face to face"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Fractured Levant & Alexios’s Plea",
+            "bullet": "Fractured Levant & Alexios’s Plea → Pope Urban II turned this Byzantine plea for help into a much larger holy war"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of richard i & saladin: brutality, letters & the 1192 truce was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Outremer survived another century until formerly enslaved Mamluk rulers swept the coast.",
+        "prose_fp": "6bfc5617"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "4678aedeff",
+        "question_hash": "11c7f5e193",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "When Cairo’s Sultan died, his formerly enslaved widow Shajar al-Durr hid his death"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Fractured Levant & Alexios’s Plea",
+            "bullet": "Fractured Levant & Alexios’s Plea → Pope Urban II turned this Byzantine plea for help into a much larger holy war"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of shajar al-durr, the mamluks & end of outremer was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Across the Sahara far from Egypt, a golden African empire was rising to global fame.",
+        "prose_fp": "af788ff2"
+      }
+    ],
+    "l5_mansa_musa_mali_timbuktu": [
+      {
+        "stage": 1,
+        "prose_hash": "2fd9541875",
+        "question_hash": "d9cfae8029",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Around 1235, prince Sundiata Keita united allied clans in the Manden homeland by the upper Niger River to overthrow rival Susu kings"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Queen Melisende & Outremer",
+            "bullet": "Queen Melisende & Outremer → Outside royal palaces, Arab nobles and travellers recorded daily borderland life up close"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PRACTICAL ENFORCEMENT",
+            "stem": "Enforcing ____________ across ____________ allowed authorities to..."
+          },
+          {
+            "badge": "SCALE OF IMPACT",
+            "stem": "As a result of ____________, ____________ shifted while limiting opposition."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Drawing on wider conditions such as ____________, this worked because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Over the next century, Mali turned desert trade routes into steady royal income.",
+        "prose_fp": "e91a4475"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "69d50828b7",
+        "question_hash": "9dcaa72fd1",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Instead, they claimed pure gold nuggets while leaving gold dust for miners"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Queen Melisende & Outremer",
+            "bullet": "Queen Melisende & Outremer → Outside royal palaces, Arab nobles and travellers recorded daily borderland life up close"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "REGIONAL OR SOCIAL DIVIDE",
+            "stem": "While ____________ favoured ____________, rival groups demanded..."
+          },
+          {
+            "badge": "AVOIDING CRISIS",
+            "stem": "Without careful action over ____________, the threat of ____________ would have..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Combined with earlier challenges over ____________, this meant..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Backed by that rich tax system, Mansa Musa set off across the Sahara in 1324.",
+        "prose_fp": "5870c61e"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "f0d13dbb4f",
+        "question_hash": "9562893113",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Yet Cairo witnesses quoted by al-Umari tell a far richer true story"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Queen Melisende & Outremer",
+            "bullet": "Queen Melisende & Outremer → Outside royal palaces, Arab nobles and travellers recorded daily borderland life up close"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of the 1324–25 hajj: pride, cairo diplomacy & testing the gold myth was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Returning home, Musa poured trade ties and wealth into the Saharan crossroads of Timbuktu.",
+        "prose_fp": "db0fbf9a"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "ba8b19afe8",
+        "question_hash": "be2ac4313b",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Modern digs prove that false: West Africans built sun-dried banco earthen walls centuries earlier, and al-Saheli only ran one royal hall"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Queen Melisende & Outremer",
+            "bullet": "Queen Melisende & Outremer → Outside royal palaces, Arab nobles and travellers recorded daily borderland life up close"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of timbuktu, mosques & manuscripts: busting the architect myth was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Together, Mali’s sculptures, mosques, and European maps capture Mali from both inside and outside.",
+        "prose_fp": "6c985402"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "b86e463a92",
+        "question_hash": "756d383ba1",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Bold clay figures from Djenné and Mali’s Niger Delta show local rituals, beads, and faiths thriving beside Muslim courts"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Queen Melisende & Outremer",
+            "bullet": "Queen Melisende & Outremer → Outside royal palaces, Arab nobles and travellers recorded daily borderland life up close"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of mali through inside & outside eyes was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Yet by 1400–1500, Mali’s power was passing to Songhai, Benin, and Great Zimbabwe.",
+        "prose_fp": "25b5ffb5"
+      }
+    ],
+    "l6_connected_worlds_before_1500": [
+      {
+        "stage": 1,
+        "prose_hash": "b3edc15bd5",
+        "question_hash": "f567d9dc65",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Masons laid nearly a million granite blocks without mortar into 11-metre walls for 10,000 to 18,000 people"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Sundiata Keita Founds Mali",
+            "bullet": "Sundiata Keita Founds Mali → Over the next century, Mali turned desert trade routes into steady royal income"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of great zimbabwe & kilwa: stone cities on the indian ocean was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Across West Africa, two new African powers expanded Mali’s legacy right up to 1500.",
+        "prose_fp": "ebcff5b1"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "70f7c6984f",
+        "question_hash": "844c41dc83",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "From 1464, war leader Sonni Ali used a swift canoe fleet to take Timbuktu in 1468 and Djenné in 1475"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Sundiata Keita Founds Mali",
+            "bullet": "Sundiata Keita Founds Mali → Over the next century, Mali turned desert trade routes into steady royal income"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________, control over ____________ transformed daily life by..."
+          },
+          {
+            "badge": "LIMITS & REACH",
+            "stem": "While ____________ changed rapidly, ____________ remained difficult to..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Linking this to earlier developments in ____________ shows how..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: South in the rainforest belt, the Kingdom of Benin dealt directly with Europe on its own terms.",
+        "prose_fp": "f3ff6c9f"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "7dcf803a00",
+        "question_hash": "20a83e1f46",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Skilled local casters forged thin-walled brass altar heads long before later heavy European copper imports arrived"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Sundiata Keita Founds Mali",
+            "bullet": "Sundiata Keita Founds Mali → Over the next century, Mali turned desert trade routes into steady royal income"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of kingdom of benin: thin-walled brasses & the lisbon embassy was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Across Africa and Asia before 1500, European newcomers had to accept local royal rules.",
+        "prose_fp": "2066f6e8"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "a60f07809e",
+        "question_hash": "e0248a1029",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "West African kings set port fees and used rich money systems: cowrie shells, gold dust, cloth, and copper"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Sundiata Keita Founds Mali",
+            "bullet": "Sundiata Keita Founds Mali → Over the next century, Mali turned desert trade routes into steady royal income"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "UNDERLYING MOTIVE",
+            "stem": "Seeking to secure ____________ without provoking ____________, ..."
+          },
+          {
+            "badge": "IMMEDIATE TRIGGER",
+            "stem": "Once ____________ occurred, ____________ became unavoidable because..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Given contemporary fears over ____________, this mattered because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Understanding this balanced medieval world explains why oceanic shifts after 1492–1498 changed everything.",
+        "prose_fp": "7ae434f4"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "dba4a63768",
+        "question_hash": "ba52eb56a9",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "From 900 to 1500, global wealth thrived across Baghdad, China, Mali, Songhai, and Great Zimbabwe"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Sundiata Keita Founds Mali",
+            "bullet": "Sundiata Keita Founds Mali → Over the next century, Mali turned desert trade routes into steady royal income"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "REGIONAL OR SOCIAL DIVIDE",
+            "stem": "While ____________ favoured ____________, rival groups demanded..."
+          },
+          {
+            "badge": "AVOIDING CRISIS",
+            "stem": "Without careful action over ____________, the threat of ____________ would have..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Combined with earlier challenges over ____________, this meant..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: In Year 8, you will trace how those post-1500 sea empires later tipped global power toward Europe.",
+        "prose_fp": "4dfde481"
+      }
+    ]
+  }
+}

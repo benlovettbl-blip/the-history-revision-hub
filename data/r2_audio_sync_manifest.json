@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-12T12:51:16.842Z",
+  "updatedAt": "2026-12-12T17:43:07.181Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -178894,6 +178894,1105 @@
       "bytes": 126720,
       "mtimeMs": 1797074525622,
       "uploadedAt": "2026-12-12T11:25:26.409Z"
+    },
+    "audio/lessons/interwar_ww2/l1_collapse_of_democracy_b5.mp3": {
+      "sha256": "8d040e7b086adfdb56371ba13deca37b9055e65d3b7737daf7c3245025e58814",
+      "md5": "b14f20327146356f695bd7669e6f1fc4",
+      "bytes": 212256,
+      "mtimeMs": 1797088637139,
+      "uploadedAt": "2026-12-12T15:35:31.447Z"
+    },
+    "audio/lessons/interwar_ww2/l2_appeasement_road_to_war_prologue.mp3": {
+      "sha256": "98a1e6ce6ab1551d79d650cd4b0177e82f8d95281c272cdd8b347297a1a2d73c",
+      "md5": "f846a869c5b31416f9549fac1953e3cd",
+      "bytes": 97488,
+      "mtimeMs": 1797089519674,
+      "uploadedAt": "2026-12-12T15:35:31.451Z"
+    },
+    "audio/lessons/interwar_ww2/l1_collapse_of_democracy_b3.mp3": {
+      "sha256": "676a76fe6dc0c6a470e726aa387e3fe5caaf1a30fa8b4af5a612bb4cc4b7ef7b",
+      "md5": "45ce78dff901ef7dadd60c3608eb6941",
+      "bytes": 235584,
+      "mtimeMs": 1797088643231,
+      "uploadedAt": "2026-12-12T15:35:31.455Z"
+    },
+    "audio/lessons/interwar_ww2/l2_appeasement_road_to_war_b4.mp3": {
+      "sha256": "8026a40aa84d6180e492396518b86ecdf0f1a2f478f73a727ac38ba8afec20d7",
+      "md5": "a1ac4b484bb47312d7bee4000e6c1b48",
+      "bytes": 233568,
+      "mtimeMs": 1797088660564,
+      "uploadedAt": "2026-12-12T15:35:31.467Z"
+    },
+    "audio/lessons/interwar_ww2/l3_1940_survival_and_blitz_b3.mp3": {
+      "sha256": "3025ff5b3df308bfc74f07bde824bdf5beff7c07d641bb8b266ba74f2bf8036c",
+      "md5": "a1d188e0267faed6653d9a001578155e",
+      "bytes": 241344,
+      "mtimeMs": 1797088670045,
+      "uploadedAt": "2026-12-12T15:35:31.482Z"
+    },
+    "audio/lessons/interwar_ww2/l3_1940_survival_and_blitz_b1.mp3": {
+      "sha256": "ad5c501cfaabf1e4a98222a107d7d6bbb88bd51c005396fcc9eb23ff7abd3bf0",
+      "md5": "63b2da7d813365188df7276379a61cb0",
+      "bytes": 252144,
+      "mtimeMs": 1797088662087,
+      "uploadedAt": "2026-12-12T15:35:31.487Z"
+    },
+    "audio/lessons/interwar_ww2/l1_collapse_of_democracy_prologue.mp3": {
+      "sha256": "fd35a823be831e178192217080bdc877e9af9942ade4c6a893555494701d65ed",
+      "md5": "dc0b2aad9b51e07109544d0f3e4a5e7d",
+      "bytes": 102240,
+      "mtimeMs": 1797089513296,
+      "uploadedAt": "2026-12-12T15:35:31.514Z"
+    },
+    "audio/lessons/interwar_ww2/l2_appeasement_road_to_war_b2.mp3": {
+      "sha256": "615b7e80b03bf2864438e1bb724d27e984a570ef21705baa38cdd304157ad0e3",
+      "md5": "678cb1c42026293cbfbf77f029bf0e0b",
+      "bytes": 257616,
+      "mtimeMs": 1797088662779,
+      "uploadedAt": "2026-12-12T15:35:31.519Z"
+    },
+    "audio/lessons/interwar_ww2/l3_1940_survival_and_blitz_b2.mp3": {
+      "sha256": "51501b031c81fd6a5230b2e214d7d98ded8df5d696e44b3783a854912d2e5c55",
+      "md5": "0af98eed374af0a8858341a03acba4f6",
+      "bytes": 252432,
+      "mtimeMs": 1797088665314,
+      "uploadedAt": "2026-12-12T15:35:31.522Z"
+    },
+    "audio/lessons/interwar_ww2/l2_appeasement_road_to_war_b1.mp3": {
+      "sha256": "9410b6adebf9719a8dbecc140a4603b235e2b4d815d2b2301d1f94570252c149",
+      "md5": "96f6ac275f542ae24ef0db382554d6c1",
+      "bytes": 245952,
+      "mtimeMs": 1797088649511,
+      "uploadedAt": "2026-12-12T15:35:31.543Z"
+    },
+    "audio/lessons/interwar_ww2/l1_collapse_of_democracy_b4.mp3": {
+      "sha256": "9fdfd7c5f39ae3097782d72167f88c6350ea0868f9a6e0148dbe24fb23eade30",
+      "md5": "7d09f3fd85311df78aaee28360d925e5",
+      "bytes": 221328,
+      "mtimeMs": 1797088636216,
+      "uploadedAt": "2026-12-12T15:35:31.547Z"
+    },
+    "audio/lessons/interwar_ww2/l3_1940_survival_and_blitz_b4.mp3": {
+      "sha256": "669e95a4d3cdcb515d5bcf192c2bb54f5afe801acd21dbf5f764ad1fca6c81ca",
+      "md5": "ed39aa18be757229841d584449979aa1",
+      "bytes": 209664,
+      "mtimeMs": 1797088665997,
+      "uploadedAt": "2026-12-12T15:35:31.557Z"
+    },
+    "audio/lessons/interwar_ww2/l2_appeasement_road_to_war_b5.mp3": {
+      "sha256": "bd5535081d5e5e4d2600ae0d4536a48fcc40ba5db246a0cbac3bfaa8ae2f56fb",
+      "md5": "15dbad6b5d537b6da1c7f73f11a7abeb",
+      "bytes": 255168,
+      "mtimeMs": 1797088659811,
+      "uploadedAt": "2026-12-12T15:35:31.581Z"
+    },
+    "audio/lessons/interwar_ww2/l2_appeasement_road_to_war_b3.mp3": {
+      "sha256": "43b94563ccad399b892394230edad2a87926a9fb752b4f40cb338ee53150b61a",
+      "md5": "f7a075dd5e3636ff6acb6e6fa9117c3b",
+      "bytes": 252000,
+      "mtimeMs": 1797088664757,
+      "uploadedAt": "2026-12-12T15:35:31.586Z"
+    },
+    "audio/lessons/interwar_ww2/l4_global_turning_points_b2.mp3": {
+      "sha256": "6177f9788af7a15fb4594cc6c2b034be6787a26c2131b933cfd86be6e10ed567",
+      "md5": "7d2aa08edeb92d69da3cc400178e4153",
+      "bytes": 226368,
+      "mtimeMs": 1797088693045,
+      "uploadedAt": "2026-12-12T15:35:31.624Z"
+    },
+    "audio/lessons/interwar_ww2/l4_global_turning_points_b1.mp3": {
+      "sha256": "644b7606a509aef697b07654e5a33239ad1ec626cb5d15865ea6cc1d26e9c4fb",
+      "md5": "164135d1f8b6b111653b26e203e342d0",
+      "bytes": 223632,
+      "mtimeMs": 1797088678543,
+      "uploadedAt": "2026-12-12T15:35:31.640Z"
+    },
+    "audio/lessons/interwar_ww2/l4_global_turning_points_b3.mp3": {
+      "sha256": "834338ab3f9553c62900b208b4e852cf6e220759e00a7ede93f3c8422ffa8ca1",
+      "md5": "b4e0e82899131608e05e57e5cf27930d",
+      "bytes": 244944,
+      "mtimeMs": 1797088698784,
+      "uploadedAt": "2026-12-12T15:35:31.652Z"
+    },
+    "audio/lessons/interwar_ww2/l4_global_turning_points_b4.mp3": {
+      "sha256": "f923bddc9c1be05d52d75d0f4065228876b2c21ae9f08f668bf6b320fed62232",
+      "md5": "440e8738e6cfeaa28a9c3c8cd7a70033",
+      "bytes": 232992,
+      "mtimeMs": 1797088692340,
+      "uploadedAt": "2026-12-12T15:35:31.656Z"
+    },
+    "audio/lessons/interwar_ww2/l1_collapse_of_democracy_b2.mp3": {
+      "sha256": "f34262d250eccb5b4606deca7f65f0398c26c8b14e31af2db1f3e277c97a6b24",
+      "md5": "d9d1017bb3100c179ad49e7e1f3d5ea7",
+      "bytes": 222336,
+      "mtimeMs": 1797088636952,
+      "uploadedAt": "2026-12-12T15:35:31.660Z"
+    },
+    "audio/lessons/interwar_ww2/l4_global_turning_points_b5.mp3": {
+      "sha256": "6acef43ca666c7057e73589027373d726544342c0683e9bed025b05548e6808a",
+      "md5": "815b8a62132b33d37e4f5f036ea47f72",
+      "bytes": 248112,
+      "mtimeMs": 1797088682864,
+      "uploadedAt": "2026-12-12T15:35:31.678Z"
+    },
+    "audio/lessons/interwar_ww2/l3_1940_survival_and_blitz_b5.mp3": {
+      "sha256": "d1af2193c44e839969e5ae94f0d1d6749741e12d6a3b78294bd5465b4395ad24",
+      "md5": "fbc964f7c4440b1f084153d5ca19cc24",
+      "bytes": 203328,
+      "mtimeMs": 1797088672183,
+      "uploadedAt": "2026-12-12T15:35:31.682Z"
+    },
+    "audio/lessons/interwar_ww2/l4_global_turning_points_prologue.mp3": {
+      "sha256": "8dff52e47c2a131bc9b56a91646d65310abe56378c12e8ee10bb401e5704a1b0",
+      "md5": "fc7d146408eb4c4f219552098b13318e",
+      "bytes": 101088,
+      "mtimeMs": 1797088670214,
+      "uploadedAt": "2026-12-12T15:35:31.709Z"
+    },
+    "audio/lessons/interwar_ww2/l3_1940_survival_and_blitz_prologue.mp3": {
+      "sha256": "10c36381a8c9707782da8c6377403068415854cacd2a9a40c5d2c3beabbfc2a9",
+      "md5": "88cf6a7961c22dba9af3ef16acc9e8b0",
+      "bytes": 119952,
+      "mtimeMs": 1797089525042,
+      "uploadedAt": "2026-12-12T15:35:31.716Z"
+    },
+    "audio/lessons/interwar_ww2/l5_empire_commonwealth_victory_b2.mp3": {
+      "sha256": "a0a6b75e0603eb66645ca144f42eec1cea55521b4f3e9e7b0c6d4071d895f3d0",
+      "md5": "cd60417827745bf806bf3c347d3a6b72",
+      "bytes": 226512,
+      "mtimeMs": 1797088697301,
+      "uploadedAt": "2026-12-12T15:35:31.738Z"
+    },
+    "audio/lessons/interwar_ww2/l5_empire_commonwealth_victory_b4.mp3": {
+      "sha256": "316081b98ca9ca1b686115e87d277583817005c38ba2f81a99e7c80c66886fbb",
+      "md5": "d89c022e14320cce01e7ce88990999bc",
+      "bytes": 216144,
+      "mtimeMs": 1797088696034,
+      "uploadedAt": "2026-12-12T15:35:31.743Z"
+    },
+    "audio/lessons/interwar_ww2/l5_empire_commonwealth_victory_prologue.mp3": {
+      "sha256": "0e3249423578fcd44d9b76ac7a32cc898eb677c2a99c860d3d06689c8b5a2b01",
+      "md5": "87651b1fa59b4fccab69b4e352a6a555",
+      "bytes": 118944,
+      "mtimeMs": 1797089528984,
+      "uploadedAt": "2026-12-12T15:35:31.767Z"
+    },
+    "audio/lessons/interwar_ww2/l5_empire_commonwealth_victory_b1.mp3": {
+      "sha256": "46f6fbe80285245a72b970af4464e2c4b4254723c7b50c4d0cfff1b3f65f60e0",
+      "md5": "af80defcc8e209430e6f057c30a6da08",
+      "bytes": 255456,
+      "mtimeMs": 1797088686936,
+      "uploadedAt": "2026-12-12T15:35:31.770Z"
+    },
+    "audio/lessons/interwar_ww2/l5_empire_commonwealth_victory_b3.mp3": {
+      "sha256": "e3afda74d409bb53b5b3f465c1ad4b8da30c19ee2232a93055b012606ebc3bcc",
+      "md5": "6f6f6fb93c56332eebf112676343d136",
+      "bytes": 216720,
+      "mtimeMs": 1797088703064,
+      "uploadedAt": "2026-12-12T15:35:31.773Z"
+    },
+    "audio/lessons/interwar_ww2/l1_collapse_of_democracy_b1.mp3": {
+      "sha256": "db91494d20b95e8b50f0b9e4eb81caa4bdea5bd8c730b5e1f5bf867e9c9fe070",
+      "md5": "545f7e65ed15740473daf631fe9deba8",
+      "bytes": 228528,
+      "mtimeMs": 1797088639587,
+      "uploadedAt": "2026-12-12T15:35:31.776Z"
+    },
+    "audio/lessons/interwar_ww2/l5_empire_commonwealth_victory_b5.mp3": {
+      "sha256": "78698f24654f04ab1de41a4e0363fcc83d4d737c48dccf6690fabfbbb041d1de",
+      "md5": "69d41b590334dbeef147544ba33e7b77",
+      "bytes": 224640,
+      "mtimeMs": 1797088698353,
+      "uploadedAt": "2026-12-12T15:35:31.780Z"
+    },
+    "audio/lessons/interwar_ww2/l6_pacific_atomic_aftermath_b1.mp3": {
+      "sha256": "4e0b75041b95df7d707029cf46ab6162787098801c71b5f02fbc848881d56041",
+      "md5": "95f9d3f6962ad97d03d4a75b763da67f",
+      "bytes": 214128,
+      "mtimeMs": 1797088708078,
+      "uploadedAt": "2026-12-12T15:35:31.798Z"
+    },
+    "audio/lessons/interwar_ww2/l6_pacific_atomic_aftermath_b4.mp3": {
+      "sha256": "11f0e692698fbf8579ae8d75080216cf4ee4cdd868f92e462bf03bd7627512f4",
+      "md5": "8d43e0fca473fff3c97cddaa07489ea4",
+      "bytes": 214128,
+      "mtimeMs": 1797088716811,
+      "uploadedAt": "2026-12-12T15:35:31.813Z"
+    },
+    "audio/lessons/interwar_ww2/l6_pacific_atomic_aftermath_b2.mp3": {
+      "sha256": "549b443b4424d7c01fc0263fd2a2841a0379679ff914d6dfc8a4d5bf9725647e",
+      "md5": "498fc5a1a45413231ee3e96918056cd7",
+      "bytes": 253872,
+      "mtimeMs": 1797088719262,
+      "uploadedAt": "2026-12-12T15:35:31.823Z"
+    },
+    "audio/lessons/interwar_ww2/l6_pacific_atomic_aftermath_b3.mp3": {
+      "sha256": "d463d9147cb2f01cf349403ef06b6f7233d9fb5959d7b1c51c4be0e2465032ed",
+      "md5": "524d0e4b724ac69fd56760ce91690848",
+      "bytes": 226368,
+      "mtimeMs": 1797088725804,
+      "uploadedAt": "2026-12-12T15:35:31.829Z"
+    },
+    "audio/lessons/interwar_ww2/timings.json": {
+      "sha256": "42bc8439c1e945a0bf91a2bc8301fad53e0630d4d4583093c9f58b342f8982ef",
+      "md5": "2c1ae28cce2d6e8c273731d3a54fa1c9",
+      "bytes": 12184,
+      "mtimeMs": 1797089529063,
+      "uploadedAt": "2026-12-12T15:35:31.864Z"
+    },
+    "audio/lessons/interwar_ww2/l6_pacific_atomic_aftermath_prologue.mp3": {
+      "sha256": "98b680a73bb533a1a1eedd4bc11a4ff1a6396b540acdc97cf2a94388d3e0ed49",
+      "md5": "a779127d6fbe19c33250fc2096493d4e",
+      "bytes": 110016,
+      "mtimeMs": 1797088701426,
+      "uploadedAt": "2026-12-12T15:35:31.868Z"
+    },
+    "audio/lessons/interwar_ww2/l6_pacific_atomic_aftermath_b5.mp3": {
+      "sha256": "a17ede247c40b149630b480cd4ec29c49bf29bb0ad625b6487fbf9f7ad1ccd04",
+      "md5": "b0eb15fc004ddbc43718d71b99992b30",
+      "bytes": 229104,
+      "mtimeMs": 1797088726714,
+      "uploadedAt": "2026-12-12T15:35:31.871Z"
+    },
+    "audio/sources/interwar_ww2/l1_collapse_of_democracy_sA.mp3": {
+      "sha256": "d31fa42fd9cc5e0ba2942ec281405d4ebf321c4994a9bd3304f2ef8b6833e352",
+      "md5": "4bd8a3a8355cc801166d4254ba6f7f8a",
+      "bytes": 124848,
+      "mtimeMs": 1797088715708,
+      "uploadedAt": "2026-12-12T15:35:31.876Z"
+    },
+    "audio/source_tours/iww2_cf_aldwych_blitz_1940.mp3": {
+      "sha256": "201c001d608e7de2f55216c3747b56221fdcc35ff92fa982293b77eb47e3c2ff",
+      "md5": "6dd4ff34905a909ea003a0e751714a81",
+      "bytes": 370796,
+      "mtimeMs": 1797088790741,
+      "uploadedAt": "2026-12-12T15:35:31.887Z"
+    },
+    "audio/sources/interwar_ww2/l1_collapse_of_democracy_sC.mp3": {
+      "sha256": "c385432959f3da794451dbbfba07eb5998a5631f568b1792bf675e2f50974a9e",
+      "md5": "966f8d3b0146755e966c62f6adad0cb9",
+      "bytes": 73584,
+      "mtimeMs": 1797088722458,
+      "uploadedAt": "2026-12-12T15:35:31.919Z"
+    },
+    "audio/sources/interwar_ww2/l1_collapse_of_democracy_sD.mp3": {
+      "sha256": "dea580f426156612480cb14ebe9b49730891c5ff55c555ff964839b95ec1f0de",
+      "md5": "3fda1754af54b5384ef600cad676e5ae",
+      "bytes": 72288,
+      "mtimeMs": 1797088722877,
+      "uploadedAt": "2026-12-12T15:35:31.935Z"
+    },
+    "audio/sources/interwar_ww2/l1_collapse_of_democracy_sB.mp3": {
+      "sha256": "cb3f76174b913a74ec465941e890e6f8a54fd356c4e70b54540845e1fe730d4f",
+      "md5": "1f715dd8cf16f68d83c913b23bb4dcf7",
+      "bytes": 132048,
+      "mtimeMs": 1797088721929,
+      "uploadedAt": "2026-12-12T15:35:31.939Z"
+    },
+    "audio/sources/interwar_ww2/l2_appeasement_road_to_war_sB.mp3": {
+      "sha256": "59bfd8784448523cb23dc0f9bae2d980a7ca7708212d88774a5c6b622523551e",
+      "md5": "2a85f3549d095bb707d259260cb6c351",
+      "bytes": 73008,
+      "mtimeMs": 1797088726161,
+      "uploadedAt": "2026-12-12T15:35:31.977Z"
+    },
+    "audio/sources/interwar_ww2/l2_appeasement_road_to_war_sA.mp3": {
+      "sha256": "a6a5b76ed8ba602552bf226f599defa44a254f00c78b39ccd196315c7e1b1c53",
+      "md5": "04a93f279eb24a2e0f5981401c9d3676",
+      "bytes": 127728,
+      "mtimeMs": 1797088731733,
+      "uploadedAt": "2026-12-12T15:35:31.981Z"
+    },
+    "audio/sources/interwar_ww2/l2_appeasement_road_to_war_sE.mp3": {
+      "sha256": "0b0a762efe85782983392b3494e7c8636630988f1c1d5fd5894bcaa68a7ac8d8",
+      "md5": "6965294c311f2475925d787b3c86c6f4",
+      "bytes": 67968,
+      "mtimeMs": 1797088730974,
+      "uploadedAt": "2026-12-12T15:35:31.984Z"
+    },
+    "audio/source_tours/iww2_cf_indian_african_1944.mp3": {
+      "sha256": "1c33f8de65fd67b03a0421e245f2a7ade1179bee9682920397b1a39df9e9bd76",
+      "md5": "4cd0cfd0dfb6aa9ee0c5f6578ebedfae",
+      "bytes": 415340,
+      "mtimeMs": 1797088802966,
+      "uploadedAt": "2026-12-12T15:35:32.001Z"
+    },
+    "audio/sources/interwar_ww2/l3_1940_survival_and_blitz_sE.mp3": {
+      "sha256": "5be075b49189125203b7d16d2423ebc1f31657e56899fd2a667f6f570dc7d83a",
+      "md5": "898e6a17d6b884153039442bb7db5146",
+      "bytes": 64080,
+      "mtimeMs": 1797088737918,
+      "uploadedAt": "2026-12-12T15:35:32.003Z"
+    },
+    "audio/sources/interwar_ww2/l2_appeasement_road_to_war_sC.mp3": {
+      "sha256": "d1c71ec6cb09e823768100d899ea9969e30b846af08950a4c5d763385c6ec9e2",
+      "md5": "2c88ea2fe400ae29a9233fe4cdce5f7a",
+      "bytes": 116640,
+      "mtimeMs": 1797088729542,
+      "uploadedAt": "2026-12-12T15:35:32.006Z"
+    },
+    "audio/sources/interwar_ww2/l3_1940_survival_and_blitz_sB.mp3": {
+      "sha256": "a5f3831332c5ebd2da9de0b05b6c3bb9afe52e39be5ba58b2cdd2addfe6a4a82",
+      "md5": "cb41bbe7a5eca39c9225173a9a009978",
+      "bytes": 77040,
+      "mtimeMs": 1797088734017,
+      "uploadedAt": "2026-12-12T15:35:32.016Z"
+    },
+    "audio/sources/interwar_ww2/l1_collapse_of_democracy_sE.mp3": {
+      "sha256": "502911ea14b2ef8ff3dc0fef0be788d199104352c2554f8a9e95fa83ceaa1c30",
+      "md5": "2fd66f1d3a4d0bf4e50900ef836c5b41",
+      "bytes": 213552,
+      "mtimeMs": 1797088747127,
+      "uploadedAt": "2026-12-12T15:35:32.020Z"
+    },
+    "audio/sources/interwar_ww2/l2_appeasement_road_to_war_sD.mp3": {
+      "sha256": "6083f0c27b0b0f8eff3187385c701a1f7a40afbce4b916620bff00b216898758",
+      "md5": "47003a28d9bdaaa504f63066a8076885",
+      "bytes": 67392,
+      "mtimeMs": 1797088733639,
+      "uploadedAt": "2026-12-12T15:35:32.023Z"
+    },
+    "audio/sources/interwar_ww2/l4_global_turning_points_sA.mp3": {
+      "sha256": "011508a71b01dda9651eeb5c477b023103d1b65c3c55e90ce888439a292f7c69",
+      "md5": "7b3c4bc76f4613741056f75f8ddfd90f",
+      "bytes": 93456,
+      "mtimeMs": 1797088743551,
+      "uploadedAt": "2026-12-12T15:35:32.031Z"
+    },
+    "audio/sources/interwar_ww2/l3_1940_survival_and_blitz_sA.mp3": {
+      "sha256": "40253492e9a2a6714945b73586c500c90a30e8fa5d77dca9794441008917c77f",
+      "md5": "6da210f91d3480169b314d096c3b93ca",
+      "bytes": 114912,
+      "mtimeMs": 1797088737398,
+      "uploadedAt": "2026-12-12T15:35:32.071Z"
+    },
+    "audio/sources/interwar_ww2/l4_global_turning_points_sC.mp3": {
+      "sha256": "62c011a831cc7d05a6e6a5c512ada85d14b5b1cb36f99df14927cfaea9f9918b",
+      "md5": "ebd2c91801b9c4a7c4123d0a592503ca",
+      "bytes": 117360,
+      "mtimeMs": 1797088742231,
+      "uploadedAt": "2026-12-12T15:35:32.082Z"
+    },
+    "audio/sources/interwar_ww2/l4_global_turning_points_sB.mp3": {
+      "sha256": "e534b3c8c4c6a41effd71c08ba01a89446061e6aab791f0284a843d820858938",
+      "md5": "d120009bcae0156085356cecf797db09",
+      "bytes": 80064,
+      "mtimeMs": 1797088748647,
+      "uploadedAt": "2026-12-12T15:35:32.100Z"
+    },
+    "audio/sources/interwar_ww2/l3_1940_survival_and_blitz_sC.mp3": {
+      "sha256": "d0e08e0c45a5bc5bef4740f11d541edd4be0b1f53ba57be700abcb8b2e5c53a4",
+      "md5": "de23382d596236325ab80298b0915e10",
+      "bytes": 71568,
+      "mtimeMs": 1797088740016,
+      "uploadedAt": "2026-12-12T15:35:32.127Z"
+    },
+    "audio/sources/interwar_ww2/l4_global_turning_points_sD.mp3": {
+      "sha256": "380989c46b0f35f67de52ed8d4f06926112b048c166f364050ede073cd49d384",
+      "md5": "bc3ac9385bbe0ac5c842ba1098716c78",
+      "bytes": 57312,
+      "mtimeMs": 1797088745379,
+      "uploadedAt": "2026-12-12T15:35:32.151Z"
+    },
+    "audio/sources/interwar_ww2/l4_global_turning_points_sE.mp3": {
+      "sha256": "68560971723fef6f2a7548adc872ab339c0c2b0dceb2b6d3f57ffdcd66bd6647",
+      "md5": "38dbe05bcedd234e09928f4bdca12c40",
+      "bytes": 122400,
+      "mtimeMs": 1797088749516,
+      "uploadedAt": "2026-12-12T15:35:32.172Z"
+    },
+    "audio/sources/interwar_ww2/l3_1940_survival_and_blitz_sD.mp3": {
+      "sha256": "62e6ccedb89d41e98e6457d5f684192a4fd14e4347ae80112cfea98f3fba389d",
+      "md5": "1d83f07e699f51e2e20f55f395fd1be7",
+      "bytes": 162000,
+      "mtimeMs": 1797088738845,
+      "uploadedAt": "2026-12-12T15:35:32.199Z"
+    },
+    "audio/sources/interwar_ww2/l5_empire_commonwealth_victory_sB.mp3": {
+      "sha256": "3bd3259fea58631abc1e4e4d835204c69b4fefa0b0e790d6f0905ef100b82734",
+      "md5": "7e8d486528f3ebf04b241876b7dcd922",
+      "bytes": 99072,
+      "mtimeMs": 1797088748571,
+      "uploadedAt": "2026-12-12T15:35:32.222Z"
+    },
+    "audio/sources/interwar_ww2/l5_empire_commonwealth_victory_sA.mp3": {
+      "sha256": "4f04c840ddb66bc3286c77cfc5977af32399362b77660e97cba8a51af201a581",
+      "md5": "07e542315f02fd4406fcb6e28d0aeacc",
+      "bytes": 140544,
+      "mtimeMs": 1797088750469,
+      "uploadedAt": "2026-12-12T15:35:32.222Z"
+    },
+    "audio/sources/interwar_ww2/l5_empire_commonwealth_victory_sC.mp3": {
+      "sha256": "6893c3af201c4f0d9ca76c61d1e4aeb6313e9dcf5a07ae87897cfab937dc17dc",
+      "md5": "7ff6341f8345e729db1633621714b15d",
+      "bytes": 65520,
+      "mtimeMs": 1797088751893,
+      "uploadedAt": "2026-12-12T15:35:32.222Z"
+    },
+    "audio/sources/interwar_ww2/l6_pacific_atomic_aftermath_sB.mp3": {
+      "sha256": "e7ce5a96b8aaa7af761737758a302d05e07efb5a175c8105caff092a92e704c0",
+      "md5": "67867dbc478bf80f2a8167742f87989d",
+      "bytes": 129744,
+      "mtimeMs": 1797088763804,
+      "uploadedAt": "2026-12-12T15:35:32.222Z"
+    },
+    "audio/sources/interwar_ww2/l6_pacific_atomic_aftermath_sD.mp3": {
+      "sha256": "a8d3e704b1d0f5cdf8dc5daac3da9617a31112f00c199321b5448d1ad0bb41a3",
+      "md5": "50a346a1f3931da96383d93a9de114e9",
+      "bytes": 83808,
+      "mtimeMs": 1797088760729,
+      "uploadedAt": "2026-12-12T15:35:32.230Z"
+    },
+    "audio/sources/interwar_ww2/l5_empire_commonwealth_victory_sD.mp3": {
+      "sha256": "3137606ef2955071f355aa3080c5344ce3db7f9bf230e7f689c93de4326b16df",
+      "md5": "9b54f58419be634d71d5d791829e0282",
+      "bytes": 127872,
+      "mtimeMs": 1797088754682,
+      "uploadedAt": "2026-12-12T15:35:32.230Z"
+    },
+    "audio/sources/interwar_ww2/l5_empire_commonwealth_victory_sE.mp3": {
+      "sha256": "2d144c645f176bb7b2d66a1339b3515910be81328680d9a2e035671fd9ed94be",
+      "md5": "dd84f90784535d8c7b1ec2a0e9642284",
+      "bytes": 166752,
+      "mtimeMs": 1797088763183,
+      "uploadedAt": "2026-12-12T15:35:32.230Z"
+    },
+    "audio/sources/interwar_ww2/l6_pacific_atomic_aftermath_sE.mp3": {
+      "sha256": "bb9867331dd53ea846cc93f32836593122c31c9545de5335399886e02b38c02a",
+      "md5": "30d77c6ce4fc8a1ac6eeb98fb9728922",
+      "bytes": 160848,
+      "mtimeMs": 1797088763892,
+      "uploadedAt": "2026-12-12T15:35:32.233Z"
+    },
+    "audio/sources/interwar_ww2/l6_pacific_atomic_aftermath_sA.mp3": {
+      "sha256": "d6419c81e2800d78344ce7da6905b4f815aa82dc7a89f5a89215d29adbbf9bcb",
+      "md5": "eabc00debbb75fd6f21bd4a92628f15c",
+      "bytes": 87840,
+      "mtimeMs": 1797088753908,
+      "uploadedAt": "2026-12-12T15:35:32.242Z"
+    },
+    "audio/visual_sheets/interwar_ww2/l01_cinema.mp3": {
+      "sha256": "56b33a79fa73cb7c25bbf63853d0ceaf456259f639556dec8b9dcaf127eb8dbe",
+      "md5": "b04e28ce386192a63a8bd5a044a2e917",
+      "bytes": 1206380,
+      "mtimeMs": 1797088860635,
+      "uploadedAt": "2026-12-12T15:35:32.262Z"
+    },
+    "audio/sources/interwar_ww2/l6_pacific_atomic_aftermath_sC.mp3": {
+      "sha256": "b70d6b1a583123dafdab08378617f0bdb9d5fcd034a192c6ea00210ddc403fe9",
+      "md5": "06aa0f5268fba8c00b5ad262861ff99b",
+      "bytes": 124416,
+      "mtimeMs": 1797088758598,
+      "uploadedAt": "2026-12-12T15:35:32.268Z"
+    },
+    "audio/visual_sheets/interwar_ww2/l03_cinema.mp3": {
+      "sha256": "14438b7a9828eb6d7dca8058dd80d6e45bdddd40e4d8e7d1eafa55cdd198e6db",
+      "md5": "d0f676014e55d93683ece09150295852",
+      "bytes": 1234412,
+      "mtimeMs": 1797088985289,
+      "uploadedAt": "2026-12-12T15:35:32.380Z"
+    },
+    "audio/visual_sheets/interwar_ww2/l05_cinema.mp3": {
+      "sha256": "d3068ee8bec67837367816165f7d0ca05b1e6191c2ccfe5c7427dc1d8d891185",
+      "md5": "08f68182b7dc2a6531a227584f607bd7",
+      "bytes": 1325996,
+      "mtimeMs": 1797089120241,
+      "uploadedAt": "2026-12-12T15:35:32.422Z"
+    },
+    "audio/visual_sheets/interwar_ww2/l02_cinema.mp3": {
+      "sha256": "7bcafe5911cc41846f9c28b4bc08bdfd6d262b382e38580b148a23d72d3f7d49",
+      "md5": "5565de50d99e79467c372d36dffe4591",
+      "bytes": 1213484,
+      "mtimeMs": 1797088926400,
+      "uploadedAt": "2026-12-12T15:35:32.473Z"
+    },
+    "audio/visual_sheets/interwar_ww2/l06_cinema.mp3": {
+      "sha256": "2b72876fd417f92c7f6ac43d82d7a4b9e9fd958080d4e4064834aa18fb17ab47",
+      "md5": "367f79f85b257a12d1d16b7aad06e4be",
+      "bytes": 1395308,
+      "mtimeMs": 1797089182189,
+      "uploadedAt": "2026-12-12T15:35:32.502Z"
+    },
+    "audio/visual_sheets/interwar_ww2/l04_cinema.mp3": {
+      "sha256": "a238da9f72e58ed8333d93e47bd943711a322b5ecf8158011d9dfede4119dc00",
+      "md5": "eb4a7bc81fb99630ff58f2c051502a6e",
+      "bytes": 1273388,
+      "mtimeMs": 1797089053562,
+      "uploadedAt": "2026-12-12T15:35:32.577Z"
+    },
+    "audio/visual_sheets/post_war_britain/l06_s2.mp3": {
+      "sha256": "96de600dd96430bedb77b307ca5a29b914f60c63e588bd2cd3e423fa785d4faa",
+      "md5": "cc5a649ce1f5e0549d9edd8ba4120862",
+      "bytes": 91872,
+      "mtimeMs": 1797092742418,
+      "uploadedAt": "2026-12-12T16:28:57.947Z"
+    },
+    "audio/visual_sheets/post_war_britain/l06_s3.mp3": {
+      "sha256": "a8c99609f9f170514bdcda7ecf6fe1017158dbb30c61b1c7333dd36cf45744f3",
+      "md5": "019b928038a5095fcb8fb903d72125ca",
+      "bytes": 69840,
+      "mtimeMs": 1797092748155,
+      "uploadedAt": "2026-12-12T16:28:57.958Z"
+    },
+    "audio/visual_sheets/post_war_britain/l06_s4.mp3": {
+      "sha256": "c4bee0075a732b6f417b8bd72151b4059d38dc0ac32d27a33e5446055f166c4d",
+      "md5": "6dca6dc3542be39388a080114287663d",
+      "bytes": 91872,
+      "mtimeMs": 1797092756270,
+      "uploadedAt": "2026-12-12T16:28:57.959Z"
+    },
+    "audio/visual_sheets/post_war_britain/l06_takeaway.mp3": {
+      "sha256": "eb09fbb1a06bf4f4833154b938be4f46028d887edcb2b06685feadd9294ee586",
+      "md5": "073f59e7c1639506a584c6e29e2cd997",
+      "bytes": 99216,
+      "mtimeMs": 1797092785308,
+      "uploadedAt": "2026-12-12T16:28:57.960Z"
+    },
+    "audio/visual_sheets/post_war_britain/l06_s6.mp3": {
+      "sha256": "e185382890b3d3afac417a06bb4e8ce95e722ed19fee4c1dda08b8589c545b52",
+      "md5": "92cf4a93ec484d144ef3dfa7f6a22ec6",
+      "bytes": 72576,
+      "mtimeMs": 1797092777086,
+      "uploadedAt": "2026-12-12T16:28:57.991Z"
+    },
+    "audio/visual_sheets/post_war_britain/l06_s1.mp3": {
+      "sha256": "7e37409495cf340d62dbee2a60e0b84aaae7338980276b53ac5aa80b340d2a29",
+      "md5": "051fc764a722325d9670408923e99d36",
+      "bytes": 108144,
+      "mtimeMs": 1797092735837,
+      "uploadedAt": "2026-12-12T16:28:57.991Z"
+    },
+    "audio/visual_sheets/post_war_britain/l06_s5.mp3": {
+      "sha256": "6d868f4bd17c7b963ee08301c2c22d20e921e8fa2e3e03e6088dc77c8a304a68",
+      "md5": "9e4aa3e8caa28d060c289c66bf89f295",
+      "bytes": 81072,
+      "mtimeMs": 1797092764723,
+      "uploadedAt": "2026-12-12T16:28:58.020Z"
+    },
+    "audio/lessons/medieval_world_connected/l1_baghdad_cairo_cordoba_b5.mp3": {
+      "sha256": "01b72fcf2b6895911b6e36e6f6ca0a75d1366a7570d97c6ceab9a0b439bfd65a",
+      "md5": "34242e6426f8ef870a7cb3de12774139",
+      "bytes": 185184,
+      "mtimeMs": 1797096513064,
+      "uploadedAt": "2026-12-12T17:43:06.202Z"
+    },
+    "audio/lessons/medieval_world_connected/l3_first_crusade_1095_1099_b3.mp3": {
+      "sha256": "cdbc90a8ffa39dafc98984e978f84f0c7fd6584e7cdba0cba2315743f6848145",
+      "md5": "15241addee45c52b3b532aa55887d2b4",
+      "bytes": 196272,
+      "mtimeMs": 1797096539161,
+      "uploadedAt": "2026-12-12T17:43:06.209Z"
+    },
+    "audio/lessons/medieval_world_connected/l2_silk_roads_indian_ocean_b3.mp3": {
+      "sha256": "903f4144ec0137e4661525835381d59cc3b23cdee713f0674ba1cc0423d381a5",
+      "md5": "c39b407dbe878db6cb400baa1757b483",
+      "bytes": 189360,
+      "mtimeMs": 1797096532102,
+      "uploadedAt": "2026-12-12T17:43:06.213Z"
+    },
+    "audio/lessons/medieval_world_connected/l3_first_crusade_1095_1099_b2.mp3": {
+      "sha256": "63ad56b4566b2d6e7f98fc1532ed4c4a5c4fc6d387f5d10acf3429fd55c208c9",
+      "md5": "2d44699093287db09fa34448845c3893",
+      "bytes": 183024,
+      "mtimeMs": 1797096534171,
+      "uploadedAt": "2026-12-12T17:43:06.218Z"
+    },
+    "audio/lessons/medieval_world_connected/l1_baghdad_cairo_cordoba_prologue.mp3": {
+      "sha256": "d1d493ada9ae0c4cff9eec541e2b3babd75a81f8650b0b544949c373e6189b77",
+      "md5": "aedc8c3825716f2f19e6e846dc9ef5e1",
+      "bytes": 111888,
+      "mtimeMs": 1797096507778,
+      "uploadedAt": "2026-12-12T17:43:06.220Z"
+    },
+    "audio/lessons/medieval_world_connected/l2_silk_roads_indian_ocean_b1.mp3": {
+      "sha256": "c084fa07ce0eeb6397157c2d3370ca8ad27b960b6162103d46daab16ecdb12e8",
+      "md5": "aaa7d56a36fc7e2bccbe40f16898bc91",
+      "bytes": 192528,
+      "mtimeMs": 1797096530118,
+      "uploadedAt": "2026-12-12T17:43:06.224Z"
+    },
+    "audio/lessons/medieval_world_connected/l1_baghdad_cairo_cordoba_b1.mp3": {
+      "sha256": "ea085ab9b6057f96147a1ff0b4ae6338c9753b826da1e2b674482a701c027441",
+      "md5": "cbfb493700a31bd40d8505338db44170",
+      "bytes": 200736,
+      "mtimeMs": 1797096506526,
+      "uploadedAt": "2026-12-12T17:43:06.234Z"
+    },
+    "audio/lessons/medieval_world_connected/l1_baghdad_cairo_cordoba_b2.mp3": {
+      "sha256": "025048cdfa014e9650ba02036fd06d5bde8fac59005f715827326cf7e04176a7",
+      "md5": "c4fddb2786e7865e11eea2620125cb09",
+      "bytes": 194544,
+      "mtimeMs": 1797096507684,
+      "uploadedAt": "2026-12-12T17:43:06.241Z"
+    },
+    "audio/lessons/medieval_world_connected/l2_silk_roads_indian_ocean_b2.mp3": {
+      "sha256": "530e0bc5b38df38e0748b47096f72fdac6ea9cc8528413aa65451bd9052b85ab",
+      "md5": "9710bc55d18815f3c1f6fd0ab7949af7",
+      "bytes": 202032,
+      "mtimeMs": 1797096519611,
+      "uploadedAt": "2026-12-12T17:43:06.246Z"
+    },
+    "audio/lessons/medieval_world_connected/l1_baghdad_cairo_cordoba_b4.mp3": {
+      "sha256": "6bea6658cfc0556520d0ffdc0d7e0566ffb423d56d9b19590e1efcdc59222c76",
+      "md5": "c4617959dae5c606a69f4807d43e7e46",
+      "bytes": 186624,
+      "mtimeMs": 1797096507901,
+      "uploadedAt": "2026-12-12T17:43:06.256Z"
+    },
+    "audio/lessons/medieval_world_connected/l2_silk_roads_indian_ocean_b4.mp3": {
+      "sha256": "51d4e956ecabf08e1751d7180265be03edef51ef43bac49c28348009b6ae5f21",
+      "md5": "237254e7148d014d07210bb8c08e759b",
+      "bytes": 181296,
+      "mtimeMs": 1797096544741,
+      "uploadedAt": "2026-12-12T17:43:06.260Z"
+    },
+    "audio/lessons/medieval_world_connected/l2_silk_roads_indian_ocean_prologue.mp3": {
+      "sha256": "858b7ff0789ffba75dc07a21b3b1ac1424982807a35f59285b2214e0071ef063",
+      "md5": "3ec1d3e3f742384e0867e1533206d326",
+      "bytes": 103680,
+      "mtimeMs": 1797096520385,
+      "uploadedAt": "2026-12-12T17:43:06.270Z"
+    },
+    "audio/lessons/medieval_world_connected/l3_first_crusade_1095_1099_b4.mp3": {
+      "sha256": "de1e17757ef28635c5604c0f5e0b61959b5a2d764af0fbba79e7fdf3702ac644",
+      "md5": "d15e71037563fcc0f8ffe21715ea3799",
+      "bytes": 187200,
+      "mtimeMs": 1797096540572,
+      "uploadedAt": "2026-12-12T17:43:06.277Z"
+    },
+    "audio/lessons/medieval_world_connected/l2_silk_roads_indian_ocean_b5.mp3": {
+      "sha256": "6ef6b74021d755927c07d1475c7b6b0137f36221247f9c0f4b67bd830f3418c8",
+      "md5": "61552e3e3c446592677afaaf7e356c9f",
+      "bytes": 193104,
+      "mtimeMs": 1797096537672,
+      "uploadedAt": "2026-12-12T17:43:06.281Z"
+    },
+    "audio/lessons/medieval_world_connected/l1_baghdad_cairo_cordoba_b3.mp3": {
+      "sha256": "ceaf25c073f14c3778c294aeb188a7a62106c93312bcbd94613aa9f7c82954b1",
+      "md5": "9b04b7fc40989102affde0e7892c4524",
+      "bytes": 191520,
+      "mtimeMs": 1797096517986,
+      "uploadedAt": "2026-12-12T17:43:06.284Z"
+    },
+    "audio/lessons/medieval_world_connected/l3_first_crusade_1095_1099_b1.mp3": {
+      "sha256": "02da29db0dcea857501fe054284d907a2a27d9bcf2ccc8301eb5a45d435f71c4",
+      "md5": "9cd3c1d359b5bc71d074b63746c548e3",
+      "bytes": 204048,
+      "mtimeMs": 1797096530738,
+      "uploadedAt": "2026-12-12T17:43:06.288Z"
+    },
+    "audio/lessons/medieval_world_connected/l3_first_crusade_1095_1099_prologue.mp3": {
+      "sha256": "f63c7fc71bed562d0f58218062e34a94564889e6e7f070fd958a538a59ae3ec0",
+      "md5": "b9a031545c6d744b863272b623df97b6",
+      "bytes": 106848,
+      "mtimeMs": 1797096523747,
+      "uploadedAt": "2026-12-12T17:43:06.358Z"
+    },
+    "audio/lessons/medieval_world_connected/l4_crusader_states_coexistence_prologue.mp3": {
+      "sha256": "004099873956151a8d5c16a55f27277602b591abd4c7ca0021c68b125c4085d4",
+      "md5": "fa390cdf0fa247949e1e58414cf25cde",
+      "bytes": 118944,
+      "mtimeMs": 1797096544152,
+      "uploadedAt": "2026-12-12T17:43:06.384Z"
+    },
+    "audio/lessons/medieval_world_connected/l4_crusader_states_coexistence_b4.mp3": {
+      "sha256": "a37ff8bb81f7cfdf4dc885632914df0c30c31c9f6deec17d49caeb9336ab6d98",
+      "md5": "6ad52cb48860a01919101425aaa07666",
+      "bytes": 211968,
+      "mtimeMs": 1797096556322,
+      "uploadedAt": "2026-12-12T17:43:06.402Z"
+    },
+    "audio/lessons/medieval_world_connected/l4_crusader_states_coexistence_b5.mp3": {
+      "sha256": "f593f8cfb16d7b05f7f8cc9094d3c6466a376ef7151998639f08c7e41441e44c",
+      "md5": "f1dd1afc1553296e184d75920f250650",
+      "bytes": 179136,
+      "mtimeMs": 1797096552564,
+      "uploadedAt": "2026-12-12T17:43:06.414Z"
+    },
+    "audio/lessons/medieval_world_connected/l5_mansa_musa_mali_timbuktu_b3.mp3": {
+      "sha256": "42f1827874ef81bc82499f6b9835f7e4e61e6b737294f2622ed0c93aa01d6a14",
+      "md5": "3bd40b601b19141d355b648b6b0553ca",
+      "bytes": 220464,
+      "mtimeMs": 1797096560118,
+      "uploadedAt": "2026-12-12T17:43:06.425Z"
+    },
+    "audio/lessons/medieval_world_connected/l4_crusader_states_coexistence_b3.mp3": {
+      "sha256": "2732778192472d455031d5f383965c5487ddd39cfdd5e770965bc388ee54e4a7",
+      "md5": "9faa93dce6ce8e722e65ae4d21e87b19",
+      "bytes": 193392,
+      "mtimeMs": 1797096570424,
+      "uploadedAt": "2026-12-12T17:43:06.429Z"
+    },
+    "audio/lessons/medieval_world_connected/l4_crusader_states_coexistence_b1.mp3": {
+      "sha256": "aad401c58c66c78f59069119e0433468ef754c5d407fd8002e179383b17f8cc4",
+      "md5": "8ddb5aec993c89d97734bcdf43652de1",
+      "bytes": 212256,
+      "mtimeMs": 1797096547405,
+      "uploadedAt": "2026-12-12T17:43:06.440Z"
+    },
+    "audio/lessons/medieval_world_connected/l5_mansa_musa_mali_timbuktu_prologue.mp3": {
+      "sha256": "c0aa742975d9349b0f7101bfc686c9270ca8cc4c2c83c0a2ce14f8c40609f4b3",
+      "md5": "477af9edc5994e2772820d24032259e6",
+      "bytes": 112032,
+      "mtimeMs": 1797096553037,
+      "uploadedAt": "2026-12-12T17:43:06.447Z"
+    },
+    "audio/lessons/medieval_world_connected/l6_connected_worlds_before_1500_b2.mp3": {
+      "sha256": "478c4dcc0dfa456999b258bab94e4de16dcb3a6bbfcb25e666e0568291ec8afa",
+      "md5": "8fef201d1b32ba359a0843232a55fd92",
+      "bytes": 188640,
+      "mtimeMs": 1797096586523,
+      "uploadedAt": "2026-12-12T17:43:06.450Z"
+    },
+    "audio/lessons/medieval_world_connected/l5_mansa_musa_mali_timbuktu_b1.mp3": {
+      "sha256": "a3d2bd554d4570f11db2f996cac3c00cb1d853a77792ea5b7b773c6aad8cfe07",
+      "md5": "20e64754b27b81f97a2e854f1e040b90",
+      "bytes": 191232,
+      "mtimeMs": 1797096559599,
+      "uploadedAt": "2026-12-12T17:43:06.452Z"
+    },
+    "audio/lessons/medieval_world_connected/l5_mansa_musa_mali_timbuktu_b4.mp3": {
+      "sha256": "faa42463b7de94887322ff925dd859815f632e32727fc6689046263ceacfc756",
+      "md5": "da85e6d8b422b9ee7ef62f0aacb6760c",
+      "bytes": 219312,
+      "mtimeMs": 1797096563741,
+      "uploadedAt": "2026-12-12T17:43:06.454Z"
+    },
+    "audio/lessons/medieval_world_connected/l4_crusader_states_coexistence_b2.mp3": {
+      "sha256": "845ad8f9e72462d04388acc330af2a634880abac0602faee8e8c3cf751802e81",
+      "md5": "d5c3f0ff49ea23bfcef13827c63ee2ff",
+      "bytes": 195264,
+      "mtimeMs": 1797096552377,
+      "uploadedAt": "2026-12-12T17:43:06.455Z"
+    },
+    "audio/lessons/medieval_world_connected/l3_first_crusade_1095_1099_b5.mp3": {
+      "sha256": "3a4a9c28d39f1fa511d99fe1fdcc16f20c2a879c506d102fb388b5c3381eed4f",
+      "md5": "83f699d4f311b1396bff4aeaaaa0393e",
+      "bytes": 208656,
+      "mtimeMs": 1797096540307,
+      "uploadedAt": "2026-12-12T17:43:06.457Z"
+    },
+    "audio/lessons/medieval_world_connected/l5_mansa_musa_mali_timbuktu_b2.mp3": {
+      "sha256": "a0635065d5672242cf9b2b88b777d8072f5dcca391f1a6aef2c29cc24f514ff3",
+      "md5": "ea739397efa418dbd894d93cb18f18fb",
+      "bytes": 175536,
+      "mtimeMs": 1797096563933,
+      "uploadedAt": "2026-12-12T17:43:06.459Z"
+    },
+    "audio/lessons/medieval_world_connected/l6_connected_worlds_before_1500_b1.mp3": {
+      "sha256": "da60587b7e824458e1266333e19388cd3141125bbcef9897c163be054e190796",
+      "md5": "927e55d7adeb27e13f1accc12fee3ffe",
+      "bytes": 192816,
+      "mtimeMs": 1797096578938,
+      "uploadedAt": "2026-12-12T17:43:06.461Z"
+    },
+    "audio/lessons/medieval_world_connected/l5_mansa_musa_mali_timbuktu_b5.mp3": {
+      "sha256": "6a8079c69ff8c1651220a79d587762c47ef7f5a4671fd1b3fd1bfe898c8d9840",
+      "md5": "fd56dd6f74070949068b1800b5c7d6b8",
+      "bytes": 179424,
+      "mtimeMs": 1797096570054,
+      "uploadedAt": "2026-12-12T17:43:06.463Z"
+    },
+    "audio/lessons/medieval_world_connected/l6_connected_worlds_before_1500_b5.mp3": {
+      "sha256": "4237ae1285ead17097fef2546575598f2a1149e8d4df2df90bc3de1772dc53d6",
+      "md5": "337cb07096e9d67f41f29e19ea07a4b7",
+      "bytes": 219456,
+      "mtimeMs": 1797096592456,
+      "uploadedAt": "2026-12-12T17:43:06.555Z"
+    },
+    "audio/lessons/medieval_world_connected/l6_connected_worlds_before_1500_b4.mp3": {
+      "sha256": "6c334f27a0da23eb7f7f3fe000e2054fce03ccba2ec63cd477ce217d57438756",
+      "md5": "1938a8ab938ae2f41282659cc343ad63",
+      "bytes": 185472,
+      "mtimeMs": 1797096594896,
+      "uploadedAt": "2026-12-12T17:43:06.558Z"
+    },
+    "audio/lessons/medieval_world_connected/timings.json": {
+      "sha256": "37563fad4aef6009a6dc2e6bc529532f6df9078de0ad2a5cd7956ce99dfa0ef6",
+      "md5": "de275242b4c681896112b285a87f6bc9",
+      "bytes": 11402,
+      "mtimeMs": 1797096622699,
+      "uploadedAt": "2026-12-12T17:43:06.571Z"
+    },
+    "audio/lessons/medieval_world_connected/l6_connected_worlds_before_1500_b3.mp3": {
+      "sha256": "c1d98dd47a00df6ae91eae79173334bc0d1472f4e974f9d814ad051a5915687a",
+      "md5": "1b345bbd3d64b5c8f5433c14747eb4c8",
+      "bytes": 208224,
+      "mtimeMs": 1797096579161,
+      "uploadedAt": "2026-12-12T17:43:06.574Z"
+    },
+    "audio/sources/medieval_world_connected/l1_baghdad_cairo_cordoba_sB.mp3": {
+      "sha256": "20130ccb201398a90ca75cc966e08fe7077fefb9e28e93ee0bf29792b2186268",
+      "md5": "5244eb7a8bb98689d46803aa10e8cdb7",
+      "bytes": 75888,
+      "mtimeMs": 1797096581298,
+      "uploadedAt": "2026-12-12T17:43:06.591Z"
+    },
+    "audio/source_tours/mwc_cf_psalter_map_1265.mp3": {
+      "sha256": "0db43d0d7915dd302241de6cc9282a9ff87a425e72b784c8c2563d902b52ac94",
+      "md5": "25f2c936c6eef19c61e71c7a8726813f",
+      "bytes": 413420,
+      "mtimeMs": 1797096657740,
+      "uploadedAt": "2026-12-12T17:43:06.594Z"
+    },
+    "audio/source_tours/mwc_cf_al_idrisi_1154.mp3": {
+      "sha256": "5331534a12300177c860ff7cc8bbce38644fb1f709d670868618ee57b3d33071",
+      "md5": "e8b6f36d490ea552ce9c3833fe5a84fa",
+      "bytes": 476012,
+      "mtimeMs": 1797096675250,
+      "uploadedAt": "2026-12-12T17:43:06.608Z"
+    },
+    "audio/sources/medieval_world_connected/l1_baghdad_cairo_cordoba_sA.mp3": {
+      "sha256": "54306c365c13e38ba046275bc43a4aa9c21eac87da758002cd791d8a702e89ad",
+      "md5": "8d01b87aa792a112da9875b7df04516a",
+      "bytes": 89280,
+      "mtimeMs": 1797096589354,
+      "uploadedAt": "2026-12-12T17:43:06.611Z"
+    },
+    "audio/sources/medieval_world_connected/l2_silk_roads_indian_ocean_sC.mp3": {
+      "sha256": "197e0e8cd5e59a4cfcd660f59c18f84b5412a565fbadd43494218269cd55b8fa",
+      "md5": "2fe7dd65be7df57599f490a5f0d056e7",
+      "bytes": 70560,
+      "mtimeMs": 1797096593996,
+      "uploadedAt": "2026-12-12T17:43:06.615Z"
+    },
+    "audio/sources/medieval_world_connected/l1_baghdad_cairo_cordoba_sE.mp3": {
+      "sha256": "a16d01c757d56ad76ab7fc4136b3847c74fce4d4fcec5920d211ef2102ac4be8",
+      "md5": "abd527e0da9015cf8ade06671019a6e4",
+      "bytes": 63648,
+      "mtimeMs": 1797096591672,
+      "uploadedAt": "2026-12-12T17:43:06.619Z"
+    },
+    "audio/sources/medieval_world_connected/l2_silk_roads_indian_ocean_sD.mp3": {
+      "sha256": "a681ed14bb560a001eca4d3b5a8199cfd4950c7abf46e42619766144a9ad0eb3",
+      "md5": "55091575a45178edebf4ba26165b8872",
+      "bytes": 73008,
+      "mtimeMs": 1797096596229,
+      "uploadedAt": "2026-12-12T17:43:06.621Z"
+    },
+    "audio/lessons/medieval_world_connected/l6_connected_worlds_before_1500_prologue.mp3": {
+      "sha256": "ee0e672163d0e2571d691a7fe3c58da2323d95839a09a4f57c143512a76218da",
+      "md5": "65e261300d2bacacb7c3c2a18787d6b6",
+      "bytes": 102240,
+      "mtimeMs": 1797096565749,
+      "uploadedAt": "2026-12-12T17:43:06.623Z"
+    },
+    "audio/sources/medieval_world_connected/l2_silk_roads_indian_ocean_sA.mp3": {
+      "sha256": "b57160dce984cbaa204f52508e4384f3242b5c5443b3ed15ffc28f6d3ae2167e",
+      "md5": "dfd6da8ed843bab9263a2151e37a0f95",
+      "bytes": 83520,
+      "mtimeMs": 1797096591020,
+      "uploadedAt": "2026-12-12T17:43:06.626Z"
+    },
+    "audio/sources/medieval_world_connected/l2_silk_roads_indian_ocean_sB.mp3": {
+      "sha256": "a63569b1f4426b3cef85b124dc58ce8100efaf251a0fa4f7838b0bcc2c453af8",
+      "md5": "87e2f13c5a1bc4a70eaaea7070a63475",
+      "bytes": 70560,
+      "mtimeMs": 1797096597999,
+      "uploadedAt": "2026-12-12T17:43:06.635Z"
+    },
+    "audio/sources/medieval_world_connected/l1_baghdad_cairo_cordoba_sD.mp3": {
+      "sha256": "3afb8757ae31b35a549082e9dd073fa2b2e5c775c82c3f5553934b56e2168119",
+      "md5": "0fd7edfc5f219306c9ef8c1a97da1dd0",
+      "bytes": 79200,
+      "mtimeMs": 1797096587944,
+      "uploadedAt": "2026-12-12T17:43:06.665Z"
+    },
+    "audio/sources/medieval_world_connected/l1_baghdad_cairo_cordoba_sC.mp3": {
+      "sha256": "d7930e931e3b47a5867b27e61aa39725f05946f5933ae43c2c957259b5f071ba",
+      "md5": "0a3968748405dbe0f17452ca85c4f8a9",
+      "bytes": 75456,
+      "mtimeMs": 1797096584915,
+      "uploadedAt": "2026-12-12T17:43:06.668Z"
+    },
+    "audio/sources/medieval_world_connected/l3_first_crusade_1095_1099_sC.mp3": {
+      "sha256": "9c95319c9f2079a3f0097ff22a170d60a32f3ef74076806792ea969fa225e11d",
+      "md5": "86333014e48e1b6355b3c31be42a0dfa",
+      "bytes": 88560,
+      "mtimeMs": 1797096600025,
+      "uploadedAt": "2026-12-12T17:43:06.720Z"
+    },
+    "audio/sources/medieval_world_connected/l3_first_crusade_1095_1099_sB.mp3": {
+      "sha256": "0a47a9b56ae7d80ed582c41becfa092e0f5eaac1eafce97c1a079e9e19cd8502",
+      "md5": "cb6d60e34abcda20fbc446f7c9815042",
+      "bytes": 119232,
+      "mtimeMs": 1797096602048,
+      "uploadedAt": "2026-12-12T17:43:06.745Z"
+    },
+    "audio/sources/medieval_world_connected/l3_first_crusade_1095_1099_sA.mp3": {
+      "sha256": "e60c09c29368867003e916dde7c564562fd3c4ea96991cceb11069a4681a7472",
+      "md5": "9df9bbaec90356500e21f58cb61e0b7e",
+      "bytes": 114480,
+      "mtimeMs": 1797096610824,
+      "uploadedAt": "2026-12-12T17:43:06.748Z"
+    },
+    "audio/sources/medieval_world_connected/l4_crusader_states_coexistence_sA.mp3": {
+      "sha256": "e5606f64e6637b117840ada5cb4d8c13edac52245626c027655b5fda9d7569f6",
+      "md5": "6dd409d0d45722d5581064104c2bd95a",
+      "bytes": 112320,
+      "mtimeMs": 1797096603885,
+      "uploadedAt": "2026-12-12T17:43:06.751Z"
+    },
+    "audio/sources/medieval_world_connected/l3_first_crusade_1095_1099_sD.mp3": {
+      "sha256": "191f7ad278145f8b2380b97f9edcd46970d7f16b03542a6a60d8d7048d57b8ae",
+      "md5": "867f22a6ce6177dfbbfcab15762ca1fe",
+      "bytes": 99648,
+      "mtimeMs": 1797096601638,
+      "uploadedAt": "2026-12-12T17:43:06.755Z"
+    },
+    "audio/sources/medieval_world_connected/l4_crusader_states_coexistence_sB.mp3": {
+      "sha256": "194e67d681d3b81c2eace109f6e8cace30949c761e21851df2ce30b11af35cfa",
+      "md5": "8b1feecc21d1c1dbcec03276c6df423d",
+      "bytes": 115344,
+      "mtimeMs": 1797096612378,
+      "uploadedAt": "2026-12-12T17:43:06.758Z"
+    },
+    "audio/sources/medieval_world_connected/l4_crusader_states_coexistence_sC.mp3": {
+      "sha256": "8dff624e61dd60c9513d0b1b3e683564294b64a06bc8a01f7bfe2b3000868b3c",
+      "md5": "415b50a07da0622db7965757e8f73179",
+      "bytes": 146016,
+      "mtimeMs": 1797096605608,
+      "uploadedAt": "2026-12-12T17:43:06.785Z"
+    },
+    "audio/sources/medieval_world_connected/l4_crusader_states_coexistence_sE.mp3": {
+      "sha256": "801766dc53db0c169975144d45112d0e1135d0216a9894798d54eab20216113b",
+      "md5": "b3792a88ad79de5a4328d6c2e144a210",
+      "bytes": 78048,
+      "mtimeMs": 1797096606893,
+      "uploadedAt": "2026-12-12T17:43:06.804Z"
+    },
+    "audio/sources/medieval_world_connected/l2_silk_roads_indian_ocean_sE.mp3": {
+      "sha256": "f257bdc53d9824d1909d7baf23b2f8cf8ca99983def74e5ae6f5613b9fa05941",
+      "md5": "41161d4a708b42ffbd62fff4c6897037",
+      "bytes": 77472,
+      "mtimeMs": 1797096596319,
+      "uploadedAt": "2026-12-12T17:43:06.828Z"
+    },
+    "audio/sources/medieval_world_connected/l3_first_crusade_1095_1099_sE.mp3": {
+      "sha256": "9cd82fb898e1e825e381dbdaeacc2312f0fa5a238598de6a2ba998ba3ffc60e2",
+      "md5": "f6c4a9c6592c75a30f3d6c951ed9d308",
+      "bytes": 85248,
+      "mtimeMs": 1797096605017,
+      "uploadedAt": "2026-12-12T17:43:06.847Z"
+    },
+    "audio/sources/medieval_world_connected/l5_mansa_musa_mali_timbuktu_sB.mp3": {
+      "sha256": "b5cc5ec0c9ff117b3a2581d1299b8df0602f071317a8972e7ba3f56c85fcfaf6",
+      "md5": "0f3046ae6e88673209236c9019d1f820",
+      "bytes": 148032,
+      "mtimeMs": 1797096611059,
+      "uploadedAt": "2026-12-12T17:43:06.873Z"
+    },
+    "audio/sources/medieval_world_connected/l5_mansa_musa_mali_timbuktu_sC.mp3": {
+      "sha256": "0ca40f29b2cd1eb9a016676b7ff8845d568672e802d182ff5f4b09f69157e5f2",
+      "md5": "5b670fe40762d17a2a9f3ea88f51becb",
+      "bytes": 108432,
+      "mtimeMs": 1797096615995,
+      "uploadedAt": "2026-12-12T17:43:06.881Z"
+    },
+    "audio/sources/medieval_world_connected/l4_crusader_states_coexistence_sD.mp3": {
+      "sha256": "ddb472d0769d3870d18890790847f7a70a9650e5a4e5a0167a0642da55ffb9f8",
+      "md5": "684a128df17832ded9119e67d5853bb1",
+      "bytes": 76320,
+      "mtimeMs": 1797096613076,
+      "uploadedAt": "2026-12-12T17:43:06.881Z"
+    },
+    "audio/sources/medieval_world_connected/l5_mansa_musa_mali_timbuktu_sA.mp3": {
+      "sha256": "e5c958c3634be73ab5851aaec46030a173aa0deac49d485c970f220dd2bf4cbc",
+      "md5": "57c29f70fad2b48c6740658cfc385721",
+      "bytes": 155232,
+      "mtimeMs": 1797096621769,
+      "uploadedAt": "2026-12-12T17:43:06.881Z"
+    },
+    "audio/sources/medieval_world_connected/l5_mansa_musa_mali_timbuktu_sE.mp3": {
+      "sha256": "3c83861b2ce72e39454845d55e5d22746b921fb88ef114e1062742177b1498e4",
+      "md5": "302686c0f0f52b31c6d1597c49b6e82e",
+      "bytes": 78912,
+      "mtimeMs": 1797096619024,
+      "uploadedAt": "2026-12-12T17:43:06.881Z"
+    },
+    "audio/sources/medieval_world_connected/l5_mansa_musa_mali_timbuktu_sD.mp3": {
+      "sha256": "fc95acfdf43639f0ecfc40beda49f268ed1490a9804c104a5e0d5763e47293e8",
+      "md5": "21b3535b3da2dbde628d70546c0a9824",
+      "bytes": 87408,
+      "mtimeMs": 1797096613704,
+      "uploadedAt": "2026-12-12T17:43:06.882Z"
+    },
+    "audio/sources/medieval_world_connected/l6_connected_worlds_before_1500_sA.mp3": {
+      "sha256": "6bb9d24e63bc4d360cfeb28e4c19328ffa3c761dd55c80340e0dadec4103609d",
+      "md5": "05a223d54c486dcab9d8b45cf67bf1dd",
+      "bytes": 74304,
+      "mtimeMs": 1797096615519,
+      "uploadedAt": "2026-12-12T17:43:06.882Z"
+    },
+    "audio/sources/medieval_world_connected/l6_connected_worlds_before_1500_sE.mp3": {
+      "sha256": "3d05006f5e76e7d50e51794f1c5b9a685a6dd6824b369ac6f55268621baccb3c",
+      "md5": "c224d66ff3230ced6bfe58980d45d393",
+      "bytes": 82800,
+      "mtimeMs": 1797096622599,
+      "uploadedAt": "2026-12-12T17:43:06.886Z"
+    },
+    "audio/sources/medieval_world_connected/l6_connected_worlds_before_1500_sC.mp3": {
+      "sha256": "ce2e645939134678c2105e3727f60787f401a2dd88547d316ed9e5093dd07d0c",
+      "md5": "30eb19a8eddd0347b325ac4559ac386d",
+      "bytes": 63648,
+      "mtimeMs": 1797096618317,
+      "uploadedAt": "2026-12-12T17:43:06.889Z"
+    },
+    "audio/sources/medieval_world_connected/l6_connected_worlds_before_1500_sB.mp3": {
+      "sha256": "9cb00a00abf6ab61271d0cc1cbc1465f1120e054ecf7b7714c11585a901b3ede",
+      "md5": "45d3eca1d35c89257b6b0d674126927e",
+      "bytes": 87552,
+      "mtimeMs": 1797096617700,
+      "uploadedAt": "2026-12-12T17:43:06.895Z"
+    },
+    "audio/sources/medieval_world_connected/l6_connected_worlds_before_1500_sD.mp3": {
+      "sha256": "eb98d71596a1765a6da736e76dd5b875a46525e614642835aeb6a1363cbb60ac",
+      "md5": "55dd434ea5a2146519c7de479d9dc0c5",
+      "bytes": 105264,
+      "mtimeMs": 1797096621060,
+      "uploadedAt": "2026-12-12T17:43:06.903Z"
+    },
+    "audio/visual_sheets/medieval_world_connected/l02_cinema.mp3": {
+      "sha256": "3f583236959462e8d1511380f062eb4dc833a0970cb84192d159496cf38012d9",
+      "md5": "51344bd309f76931b551501127fbf8d2",
+      "bytes": 1174124,
+      "mtimeMs": 1797096794950,
+      "uploadedAt": "2026-12-12T17:43:06.990Z"
+    },
+    "audio/visual_sheets/medieval_world_connected/l03_cinema.mp3": {
+      "sha256": "5c03fb98a5e5bad450499a79a6ce15e164d1f03a15f19bb94f6c9155e76d54a0",
+      "md5": "648551bcde40a95190150487214c7c05",
+      "bytes": 1255532,
+      "mtimeMs": 1797096868287,
+      "uploadedAt": "2026-12-12T17:43:07.012Z"
+    },
+    "audio/visual_sheets/medieval_world_connected/l04_cinema.mp3": {
+      "sha256": "bb9b346bf8482db700f5a51ff16781ffded12e19b3c005b2355885d4cbcfe31a",
+      "md5": "291e92035507ce2caa6c26a3c776c21a",
+      "bytes": 1262636,
+      "mtimeMs": 1797096930356,
+      "uploadedAt": "2026-12-12T17:43:07.045Z"
+    },
+    "audio/visual_sheets/medieval_world_connected/l05_cinema.mp3": {
+      "sha256": "a7aa441caf57e8d637c8a52c887f5492ee248b3ff91889aeadda4de224202cda",
+      "md5": "29aa07ee362226e2a6e353a5181f8d99",
+      "bytes": 1224428,
+      "mtimeMs": 1797096981262,
+      "uploadedAt": "2026-12-12T17:43:07.087Z"
+    },
+    "audio/visual_sheets/medieval_world_connected/l06_cinema.mp3": {
+      "sha256": "b17f48a7e4a468babab41a6ae8009b96bdd84013966b1bc05a2b43c2be010a30",
+      "md5": "18a2ed3e4f865ff9ad2e049986033bd6",
+      "bytes": 1257068,
+      "mtimeMs": 1797097040456,
+      "uploadedAt": "2026-12-12T17:43:07.173Z"
+    },
+    "audio/visual_sheets/medieval_world_connected/l01_cinema.mp3": {
+      "sha256": "1bd72b6b889c4906e42d1f9d0c11952b80aa588dd22f7edee6ca80f248d8c7df",
+      "md5": "2559e8301953c8470ac534a66ce518a5",
+      "bytes": 1195628,
+      "mtimeMs": 1797096738568,
+      "uploadedAt": "2026-12-12T17:43:07.180Z"
     }
   }
 }

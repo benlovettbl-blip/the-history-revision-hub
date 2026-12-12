@@ -1,0 +1,258 @@
+{
+  "unitId": "interwar_ww2",
+  "voiceKey": "edge_neural_mixed",
+  "blocks": {
+    "l1_collapse_of_democracy_prologue": {
+      "hash": "9a4e9c64cc733d53",
+      "bytes": 102240,
+      "words": 37,
+      "voice": "en-GB-RyanNeural",
+      "updatedAt": "2026-12-12T15:31:49.349639+00:00"
+    },
+    "l1_collapse_of_democracy_b4": {
+      "hash": "8ceddf6c236eb300",
+      "bytes": 221328,
+      "words": 78,
+      "voice": "en-GB-RyanNeural",
+      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
+    },
+    "l1_collapse_of_democracy_b2": {
+      "hash": "b2edb985eaf5323b",
+      "bytes": 222336,
+      "words": 78,
+      "voice": "en-GB-RyanNeural",
+      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
+    },
+    "l1_collapse_of_democracy_b5": {
+      "hash": "e57d6439d4936a0b",
+      "bytes": 212256,
+      "words": 77,
+      "voice": "en-GB-RyanNeural",
+      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
+    },
+    "l1_collapse_of_democracy_b1": {
+      "hash": "b6ae25bbde53697f",
+      "bytes": 228528,
+      "words": 78,
+      "voice": "en-GB-RyanNeural",
+      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
+    },
+    "l1_collapse_of_democracy_b3": {
+      "hash": "6dd1c754c584000a",
+      "bytes": 235584,
+      "words": 81,
+      "voice": "en-GB-RyanNeural",
+      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
+    },
+    "l2_appeasement_road_to_war_prologue": {
+      "hash": "177da91f61191386",
+      "bytes": 97488,
+      "words": 37,
+      "voice": "en-GB-SoniaNeural",
+      "updatedAt": "2026-12-12T15:31:49.349639+00:00"
+    },
+    "l2_appeasement_road_to_war_b1": {
+      "hash": "83663a0a5d189aae",
+      "bytes": 245952,
+      "words": 88,
+      "voice": "en-GB-SoniaNeural",
+      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
+    },
+    "l3_1940_survival_and_blitz_prologue": {
+      "hash": "5258917b76741a35",
+      "bytes": 119952,
+      "words": 39,
+      "voice": "en-GB-RyanNeural",
+      "updatedAt": "2026-12-12T15:31:49.349639+00:00"
+    },
+    "l2_appeasement_road_to_war_b5": {
+      "hash": "78dc400c969441cc",
+      "bytes": 255168,
+      "words": 87,
+      "voice": "en-GB-SoniaNeural",
+      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
+    },
+    "l2_appeasement_road_to_war_b4": {
+      "hash": "d9e53c5269cb8acc",
+      "bytes": 233568,
+      "words": 82,
+      "voice": "en-GB-SoniaNeural",
+      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
+    },
+    "l3_1940_survival_and_blitz_b1": {
+      "hash": "c44dff2ce56bba5f",
+      "bytes": 252144,
+      "words": 94,
+      "voice": "en-GB-RyanNeural",
+      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
+    },
+    "l2_appeasement_road_to_war_b2": {
+      "hash": "9fd9f191407fe5d2",
+      "bytes": 257616,
+      "words": 92,
+      "voice": "en-GB-SoniaNeural",
+      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
+    },
+    "l2_appeasement_road_to_war_b3": {
+      "hash": "a898f72ebf286fd5",
+      "bytes": 252000,
+      "words": 88,
+      "voice": "en-GB-SoniaNeural",
+      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
+    },
+    "l3_1940_survival_and_blitz_b2": {
+      "hash": "ab3d5480a793473e",
+      "bytes": 252432,
+      "words": 91,
+      "voice": "en-GB-RyanNeural",
+      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
+    },
+    "l3_1940_survival_and_blitz_b4": {
+      "hash": "4a42e2533cb65dd8",
+      "bytes": 209664,
+      "words": 84,
+      "voice": "en-GB-RyanNeural",
+      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
+    },
+    "l3_1940_survival_and_blitz_b3": {
+      "hash": "a445823c821c5d1f",
+      "bytes": 241344,
+      "words": 83,
+      "voice": "en-GB-RyanNeural",
+      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
+    },
+    "l4_global_turning_points_prologue": {
+      "hash": "8182126c4a542192",
+      "bytes": 101088,
+      "words": 39,
+      "voice": "en-GB-SoniaNeural",
+      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
+    },
+    "l3_1940_survival_and_blitz_b5": {
+      "hash": "1a1b9f8b91d324bc",
+      "bytes": 203328,
+      "words": 80,
+      "voice": "en-GB-RyanNeural",
+      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
+    },
+    "l4_global_turning_points_b1": {
+      "hash": "8b3c1303b69cfcc8",
+      "bytes": 223632,
+      "words": 83,
+      "voice": "en-GB-SoniaNeural",
+      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
+    },
+    "l4_global_turning_points_b5": {
+      "hash": "3d10d9c28ed6c03d",
+      "bytes": 248112,
+      "words": 84,
+      "voice": "en-GB-SoniaNeural",
+      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
+    },
+    "l5_empire_commonwealth_victory_b1": {
+      "hash": "fcd9c92ed907495f",
+      "bytes": 255456,
+      "words": 85,
+      "voice": "en-GB-RyanNeural",
+      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
+    },
+    "l5_empire_commonwealth_victory_prologue": {
+      "hash": "f8e8223bd1229169",
+      "bytes": 118944,
+      "words": 39,
+      "voice": "en-GB-RyanNeural",
+      "updatedAt": "2026-12-12T15:31:49.349639+00:00"
+    },
+    "l4_global_turning_points_b4": {
+      "hash": "eb3688fde591f101",
+      "bytes": 232992,
+      "words": 86,
+      "voice": "en-GB-SoniaNeural",
+      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
+    },
+    "l4_global_turning_points_b2": {
+      "hash": "2363c1e9b8a75446",
+      "bytes": 226368,
+      "words": 82,
+      "voice": "en-GB-SoniaNeural",
+      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
+    },
+    "l5_empire_commonwealth_victory_b4": {
+      "hash": "19aa8aa3540628d6",
+      "bytes": 216144,
+      "words": 79,
+      "voice": "en-GB-RyanNeural",
+      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
+    },
+    "l5_empire_commonwealth_victory_b2": {
+      "hash": "cffa6b18bb715556",
+      "bytes": 226512,
+      "words": 82,
+      "voice": "en-GB-RyanNeural",
+      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
+    },
+    "l5_empire_commonwealth_victory_b5": {
+      "hash": "691c8f630b5b5d4e",
+      "bytes": 224640,
+      "words": 77,
+      "voice": "en-GB-RyanNeural",
+      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
+    },
+    "l4_global_turning_points_b3": {
+      "hash": "b10f1b1acafc8776",
+      "bytes": 244944,
+      "words": 85,
+      "voice": "en-GB-SoniaNeural",
+      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
+    },
+    "l6_pacific_atomic_aftermath_prologue": {
+      "hash": "ab56671125cf0adf",
+      "bytes": 110016,
+      "words": 39,
+      "voice": "en-GB-SoniaNeural",
+      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
+    },
+    "l5_empire_commonwealth_victory_b3": {
+      "hash": "67031492b48f79e6",
+      "bytes": 216720,
+      "words": 77,
+      "voice": "en-GB-RyanNeural",
+      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
+    },
+    "l6_pacific_atomic_aftermath_b1": {
+      "hash": "47b09582431884bf",
+      "bytes": 214128,
+      "words": 69,
+      "voice": "en-GB-SoniaNeural",
+      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
+    },
+    "l6_pacific_atomic_aftermath_b4": {
+      "hash": "c223b405d44f9503",
+      "bytes": 214128,
+      "words": 73,
+      "voice": "en-GB-SoniaNeural",
+      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
+    },
+    "l6_pacific_atomic_aftermath_b2": {
+      "hash": "cdd06665a99f84fa",
+      "bytes": 253872,
+      "words": 85,
+      "voice": "en-GB-SoniaNeural",
+      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
+    },
+    "l6_pacific_atomic_aftermath_b3": {
+      "hash": "88056f3c7e9c4dd2",
+      "bytes": 226368,
+      "words": 78,
+      "voice": "en-GB-SoniaNeural",
+      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
+    },
+    "l6_pacific_atomic_aftermath_b5": {
+      "hash": "7e2bcf04a460ab1e",
+      "bytes": 229104,
+      "words": 83,
+      "voice": "en-GB-SoniaNeural",
+      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
+    }
+  }
+}
