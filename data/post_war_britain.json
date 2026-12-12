@@ -838,52 +838,70 @@
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • 50 mins)",
+            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • pp. 4–5) (50 mins)",
+            "focus": "The Constitutional Campaign: Millicent Fawcett & The NUWSS, 'Deeds, Not Words': Emmeline Pankhurst & WSPU Direct Action, Prison Brutality, Hunger Strikes & The Cat and Mouse Act • Open Cornell Notes (pp. 4–5)",
             "phases": [
               {
-                "time": "00–08m",
+                "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
+                "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "instruction": "Complete the 5-question Do Now starter retrieving foundational prior knowledge (nineteenth-century parliamentary reform (1832–1884), Victorian separate-spheres gender expectations, and industrial campaigning—strictly zero self-testing of today's new content)."
+                "instruction": "Complete the 5-question spaced Do Now retrieving Nineteenth-century Reform Acts (1832–1884), Victorian separate spheres, and popular protest (strictly zero pre-testing of today’s new content).",
+                "activity": "Complete the 5-question spaced Do Now retrieving Nineteenth-century Reform Acts (1832–1884), Victorian separate spheres, and popular protest (strictly zero pre-testing of today’s new content)."
               },
               {
-                "time": "08–28m",
-                "label": "Modelled Shared Reading & Verso Spine (Stages 1–3)",
-                "instruction": "Read Stages 1–3 (\"The Constitutional Campaign: Millicent Fawcett & The NUWSS\", \"'Deeds, Not Words': Emmeline Pankhurst & WSPU Direct Action\", and \"Prison Brutality, Hunger Strikes & The Cat and Mouse Act\") aloud or with 1.0x studio audio, guiding pupils to summarise each stage on their Verso Pupil Workbook spine."
+                "phase": "Phase 2: Shared Reading & Open Cornell Notes (pp. 4–5) (20 mins)",
+                "time": "20m",
+                "label": "Shared Reading & Cornell (pp. 4–5)",
+                "instruction": "Open Workbook pp. 4–5 and read Stages 1–3 (The Constitutional Campaign: Millicent Fawcett & The NUWSS, 'Deeds, Not Words': Emmeline Pankhurst & WSPU Direct Action, Prison Brutality, Hunger Strikes & The Cat and Mouse Act) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 4–5.",
+                "activity": "Open Workbook pp. 4–5 and read Stages 1–3 (The Constitutional Campaign: Millicent Fawcett & The NUWSS, 'Deeds, Not Words': Emmeline Pankhurst & WSPU Direct Action, Prison Brutality, Hunger Strikes & The Cat and Mouse Act) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 4–5."
               },
               {
-                "time": "28–44m",
-                "label": "Primary Source Investigation (Sources A–B)",
-                "instruction": "Unpack Source A (Millicent Garrett Fawcett Reflects on Constitutional…) and Source B (The Arrest of Emmeline Pankhurst Outside Buckingham…), cross-referencing contemporary details and provenance against Stages 1–3."
+                "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
+                "time": "14m",
+                "label": "Sources A–B Investigation",
+                "instruction": "Interrogate Source A (Millicent Garrett Fawcett Reflects on Constitutional Suffrage Campaigning (1918)) and Source B (The Arrest of Emmeline Pankhurst Outside Buckingham Palace (May 1914)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source A (Millicent Garrett Fawcett Reflects on Constitutional Suffrage Campaigning (1918)) and Source B (The Arrest of Emmeline Pankhurst Outside Buckingham Palace (May 1914)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
-                "time": "44–50m",
-                "label": "Formative Hinge Plenary",
-                "instruction": "Check whole-class understanding before Lesson 2 using the Hinge Question: \"Why did Fawcett emphasise women's wartime industrial sacrifice rather than pre-war campaigning when explaining their victory in 1918?\""
+                "phase": "Phase 4: Class Discussion Check (8 mins)",
+                "time": "8m",
+                "label": "Class Discussion Check",
+                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Did militant Suffragette direct action bring votes for women closer before 1914, or was wartime work combined with fifty years of peaceful Suffragist campaigning the real breakthrough in 1918?\"",
+                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Did militant Suffragette direct action bring votes for women closer before 1914, or was wartime work combined with fifty years of peaceful Suffragist campaigning the real breakthrough in 1918?\""
               }
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Turning Points, Disciplinary Sources & Extended Writing (Stages 4–5 • 50 mins)",
+            "title": "Lesson 2: Stages 4–5, Thinking Lab (p. 6) & Extended Writing (p. 7) (50 mins)",
+            "focus": "Stages 4–5 (The Suffragette Bodyguard: Edith Garrud & The Jiu-Jitsu Defence & Total War Mobilisation, Munitions Work & The 1918 Victory), Deep Thinking Lab: Causal Pie Weighting — Winning the Vote in 1918 (p. 6) & Writing (p. 7)",
             "phases": [
               {
-                "time": "00–08m",
-                "label": "Part 1 Retrieval & Vocabulary Anchor",
-                "instruction": "Rapid recall of Lesson 1 Stages 1–3 (\"The Constitutional Campaign: Millicent Fawcett & The NUWSS\" → \"Prison Brutality, Hunger Strikes & The Cat and Mouse Act\") and core lesson vocabulary before completing the enquiry."
+                "phase": "Phase 1: Cornell Fold Check & Vocabulary Anchor (8 mins)",
+                "time": "8m",
+                "label": "Cornell Fold & Vocab Check",
+                "instruction": "Run a 2-minute fold-margin recall check on Workbook pp. 4–5 covering Stages 1–3 (The Constitutional Campaign: Millicent Fawcett & The NUWSS, 'Deeds, Not Words': Emmeline Pankhurst & WSPU Direct Action, Prison Brutality, Hunger Strikes & The Cat and Mouse Act) and core Tier-3 terms before finishing the enquiry.",
+                "activity": "Run a 2-minute fold-margin recall check on Workbook pp. 4–5 covering Stages 1–3 (The Constitutional Campaign: Millicent Fawcett & The NUWSS, 'Deeds, Not Words': Emmeline Pankhurst & WSPU Direct Action, Prison Brutality, Hunger Strikes & The Cat and Mouse Act) and core Tier-3 terms before finishing the enquiry."
               },
               {
-                "time": "08–24m",
-                "label": "Stages 4–5 & Sources C–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 (\"The Suffragette Bodyguard: Edith Garrud & The Jiu-Jitsu Defence\" and \"Total War Mobilisation, Munitions Work & The 1918 Victory\") to complete the Verso spine, then interrogate Source C (Silver WSPU Hunger Strike Medal Awarded to Helen…), Source D (Arthur Wallis Mills, \"The Suffragette That Knew…), Source E (The Representation of the People Act 1918 (7 & 8 Geo.…) to weigh competing perspectives."
+                "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
+                "time": "14m",
+                "label": "Stages 4–5 & Sources C–E",
+                "instruction": "Read Stages 4–5 (The Suffragette Bodyguard: Edith Garrud & The Jiu-Jitsu Defence & Total War Mobilisation, Munitions Work & The 1918 Victory) to complete Workbook pp. 4–5 plus the summary lines and unpack the \"How Women Won the Vote by 1918\" visual organiser, then compare Source C (Silver WSPU Hunger Strike Medal Awarded to Helen MacRae (1912)), Source D (Princess Sophia Duleep Singh on Women’s Tax Resistance (30 December 1913)), Source E (The Representation of the People Act 1918 (7 & 8 Geo. 5, c. 64)).",
+                "activity": "Read Stages 4–5 (The Suffragette Bodyguard: Edith Garrud & The Jiu-Jitsu Defence & Total War Mobilisation, Munitions Work & The 1918 Victory) to complete Workbook pp. 4–5 plus the summary lines and unpack the \"How Women Won the Vote by 1918\" visual organiser, then compare Source C (Silver WSPU Hunger Strike Medal Awarded to Helen MacRae (1912)), Source D (Princess Sophia Duleep Singh on Women’s Tax Resistance (30 December 1913)), Source E (The Representation of the People Act 1918 (7 & 8 Geo. 5, c. 64))."
               },
               {
-                "time": "24–44m",
-                "label": "Recto Workbook Extended Writing",
-                "instruction": "Model using the Word Bank and Analytical Connectives, then have pupils complete their Recto writing task (Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins))."
+                "phase": "Phase 3: Deep Thinking Lab: Causal Pie Weighting — Winning the Vote in 1918 (p. 6) (10 mins)",
+                "time": "10m",
+                "label": "Thinking Lab (p. 6)",
+                "instruction": "Complete Deep Thinking Lab: Causal Pie Weighting — Winning the Vote in 1918 (p. 6) facing pp. 4–5, weighing causal drivers and primary evidence directly on the worksheet before drafting.",
+                "activity": "Complete Deep Thinking Lab: Causal Pie Weighting — Winning the Vote in 1918 (p. 6) facing pp. 4–5, weighing causal drivers and primary evidence directly on the worksheet before drafting."
               },
               {
-                "time": "44–50m",
-                "label": "Tap-Tile Consolidation & Live Critique",
-                "instruction": "Review one pupil paragraph under the visualiser against the model answer and complete the end-of-lesson Tap-Tile Summary Cloze."
+                "phase": "Phase 4: Extended Writing (p. 7) & Consolidation (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 7)",
+                "instruction": "Write 2 PEEL paragraphs explaining why women over thirty won the vote in 1918 on Workbook p. 7 using notes from pp. 4–5 and p. 6, review one model answer under the visualiser, and set the p. 32 Home Read-Aloud QR (Mind-Map Spine (pp. 2–3) & Whole-Unit Synthesis Spread (pp. 30–31)).",
+                "activity": "Write 2 PEEL paragraphs explaining why women over thirty won the vote in 1918 on Workbook p. 7 using notes from pp. 4–5 and p. 6, review one model answer under the visualiser, and set the p. 32 Home Read-Aloud QR (Mind-Map Spine (pp. 2–3) & Whole-Unit Synthesis Spread (pp. 30–31))."
               }
             ]
           }
@@ -2734,52 +2752,70 @@
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • 50 mins)",
+            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • pp. 8–9) (50 mins)",
+            "focus": "Total War, Evacuation & Shared Social Transformation, Slaying the Five Giants: William Beveridge & The Blueprint for Welfare, The 1945 Labour Landslide: Clement Attlee & 'The New Jerusalem' • Open Cornell Notes (pp. 8–9)",
             "phases": [
               {
-                "time": "00–08m",
+                "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
+                "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "instruction": "Complete the 5-question Do Now starter retrieving last lesson (\"Votes for Women: Were the Suffragists or Suffragettes more effective in securing the vote?\": The Constitutional Campaign: Millicent Fawcett & The NUWSS, 'Deeds, Not Words': Emmeline Pankhurst & WSPU Direct Action, Prison Brutality, Hunger Strikes & The Cat and Mouse Act) alongside earlier unit recall."
+                "instruction": "Complete the 5-question spaced Do Now retrieving Enquiry 1 (NUWSS Suffragists, WSPU Suffragettes, Cat and Mouse Act, WWI munitions, and 1918 Act) (strictly zero pre-testing of today’s new content).",
+                "activity": "Complete the 5-question spaced Do Now retrieving Enquiry 1 (NUWSS Suffragists, WSPU Suffragettes, Cat and Mouse Act, WWI munitions, and 1918 Act) (strictly zero pre-testing of today’s new content)."
               },
               {
-                "time": "08–28m",
-                "label": "Modelled Shared Reading & Verso Spine (Stages 1–3)",
-                "instruction": "Read Stages 1–3 (\"Total War, Evacuation & Shared Social Transformation\", \"Slaying the Five Giants: William Beveridge & The Blueprint for Welfare\", and \"The 1945 Labour Landslide: Clement Attlee & 'The New Jerusalem'\") aloud or with 1.0x studio audio, guiding pupils to summarise each stage on their Verso Pupil Workbook spine."
+                "phase": "Phase 2: Shared Reading & Open Cornell Notes (pp. 8–9) (20 mins)",
+                "time": "20m",
+                "label": "Shared Reading & Cornell (pp. 8–9)",
+                "instruction": "Open Workbook pp. 8–9 and read Stages 1–3 (Total War, Evacuation & Shared Social Transformation, Slaying the Five Giants: William Beveridge & The Blueprint for Welfare, The 1945 Labour Landslide: Clement Attlee & 'The New Jerusalem') aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 8–9.",
+                "activity": "Open Workbook pp. 8–9 and read Stages 1–3 (Total War, Evacuation & Shared Social Transformation, Slaying the Five Giants: William Beveridge & The Blueprint for Welfare, The 1945 Labour Landslide: Clement Attlee & 'The New Jerusalem') aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 8–9."
               },
               {
-                "time": "28–44m",
-                "label": "Primary Source Investigation (Sources A–B)",
-                "instruction": "Unpack Source A (Ministry of Health Circular on Operation Pied Piper &…) and Source B (Title Page of the Landmark Beveridge Report (November…), cross-referencing contemporary details and provenance against Stages 1–3."
+                "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
+                "time": "14m",
+                "label": "Sources A–B Investigation",
+                "instruction": "Interrogate Source A (Vernesta Camilla Cyril OBE, Windrush Cymru NHS Midwife Interview (27 June 2019)) and Source B (Sylvia Diggory, First NHS Patient, Remembering 5 July 1948), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source A (Vernesta Camilla Cyril OBE, Windrush Cymru NHS Midwife Interview (27 June 2019)) and Source B (Sylvia Diggory, First NHS Patient, Remembering 5 July 1948), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
-                "time": "44–50m",
-                "label": "Formative Hinge Plenary",
-                "instruction": "Check whole-class understanding before Lesson 2 using the Hinge Question: \"How did the shared suffering of total war create the political consensus needed to build a universal welfare state?\""
+                "phase": "Phase 4: Class Discussion Check (8 mins)",
+                "time": "8m",
+                "label": "Class Discussion Check",
+                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why did British voters cheer Winston Churchill as the hero of VE Day in May 1945, yet hand Clement Attlee's Labour Party a 146-seat landslide just two months later?\"",
+                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why did British voters cheer Winston Churchill as the hero of VE Day in May 1945, yet hand Clement Attlee's Labour Party a 146-seat landslide just two months later?\""
               }
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Turning Points, Disciplinary Sources & Extended Writing (Stages 4–5 • 50 mins)",
+            "title": "Lesson 2: Stages 4–5, Thinking Lab (p. 10) & Extended Writing (p. 11) (50 mins)",
+            "focus": "Stages 4–5 (National Insurance and Abolishing Poor Law Workhouses & 'The Appointed Day': Overcoming the BMA & The Reality of Free Care), Deep Thinking Lab: Causal Priority Pyramid — Building the Welfare State & NHS (p. 10) & Writing (p. 11)",
             "phases": [
               {
-                "time": "00–08m",
-                "label": "Part 1 Retrieval & Vocabulary Anchor",
-                "instruction": "Rapid recall of Lesson 1 Stages 1–3 (\"Total War, Evacuation & Shared Social Transformation\" → \"The 1945 Labour Landslide: Clement Attlee & 'The New Jerusalem'\") and core lesson vocabulary before completing the enquiry."
+                "phase": "Phase 1: Cornell Fold Check & Vocabulary Anchor (8 mins)",
+                "time": "8m",
+                "label": "Cornell Fold & Vocab Check",
+                "instruction": "Run a 2-minute fold-margin recall check on Workbook pp. 8–9 covering Stages 1–3 (Total War, Evacuation & Shared Social Transformation, Slaying the Five Giants: William Beveridge & The Blueprint for Welfare, The 1945 Labour Landslide: Clement Attlee & 'The New Jerusalem') and core Tier-3 terms before finishing the enquiry.",
+                "activity": "Run a 2-minute fold-margin recall check on Workbook pp. 8–9 covering Stages 1–3 (Total War, Evacuation & Shared Social Transformation, Slaying the Five Giants: William Beveridge & The Blueprint for Welfare, The 1945 Labour Landslide: Clement Attlee & 'The New Jerusalem') and core Tier-3 terms before finishing the enquiry."
               },
               {
-                "time": "08–24m",
-                "label": "Stages 4–5 & Sources C–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 (\"Aneurin Bevan & The NHS Act: Healthcare as a Human Right\" and \"'The Appointed Day': Overcoming the BMA & The Reality of Free Care\") to complete the Verso spine, then interrogate Source C (Prime Minister Clement Attlee Following the 1945…), Source D (Aneurin Bevan on the Moral Foundation of the NHS (1946)), Source E (Free NHS Cellulose Acetate Spectacles (1948)) to weigh competing perspectives."
+                "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
+                "time": "14m",
+                "label": "Stages 4–5 & Sources C–E",
+                "instruction": "Read Stages 4–5 (National Insurance and Abolishing Poor Law Workhouses & 'The Appointed Day': Overcoming the BMA & The Reality of Free Care) to complete Workbook pp. 8–9 plus the summary lines and unpack the \"Beveridge’s Five Giants and Labour’s Reforms\" visual organiser, then compare Source C (Prime Minister Clement Attlee Following the 1945 Landslide), Source D (Aneurin Bevan on the Moral Foundation of the NHS (1946)), Source E (Free NHS Cellulose Acetate Spectacles (1948)).",
+                "activity": "Read Stages 4–5 (National Insurance and Abolishing Poor Law Workhouses & 'The Appointed Day': Overcoming the BMA & The Reality of Free Care) to complete Workbook pp. 8–9 plus the summary lines and unpack the \"Beveridge’s Five Giants and Labour’s Reforms\" visual organiser, then compare Source C (Prime Minister Clement Attlee Following the 1945 Landslide), Source D (Aneurin Bevan on the Moral Foundation of the NHS (1946)), Source E (Free NHS Cellulose Acetate Spectacles (1948))."
               },
               {
-                "time": "24–44m",
-                "label": "Recto Workbook Extended Writing",
-                "instruction": "Model using the Word Bank and Analytical Connectives, then have pupils complete their Recto writing task (Short Historical Focus • Two Key Features (2 Sentences • 5 mins))."
+                "phase": "Phase 3: Deep Thinking Lab: Causal Priority Pyramid — Building the Welfare State & NHS (p. 10) (10 mins)",
+                "time": "10m",
+                "label": "Thinking Lab (p. 10)",
+                "instruction": "Complete Deep Thinking Lab: Causal Priority Pyramid — Building the Welfare State & NHS (p. 10) facing pp. 8–9, weighing causal drivers and primary evidence directly on the worksheet before drafting.",
+                "activity": "Complete Deep Thinking Lab: Causal Priority Pyramid — Building the Welfare State & NHS (p. 10) facing pp. 8–9, weighing causal drivers and primary evidence directly on the worksheet before drafting."
               },
               {
-                "time": "44–50m",
-                "label": "Tap-Tile Consolidation & Live Critique",
-                "instruction": "Review one pupil paragraph under the visualiser against the model answer and complete the end-of-lesson Tap-Tile Summary Cloze."
+                "phase": "Phase 4: Extended Writing (p. 11) & Consolidation (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 11)",
+                "instruction": "Write 2 PEEL paragraphs explaining the importance of WWII and Labour’s 1945 victory on Workbook p. 11 using notes from pp. 8–9 and p. 10, review one model answer under the visualiser, and set the p. 32 Home Read-Aloud QR (Mind-Map Spine (pp. 2–3) & Whole-Unit Synthesis Spread (pp. 30–31)).",
+                "activity": "Write 2 PEEL paragraphs explaining the importance of WWII and Labour’s 1945 victory on Workbook p. 11 using notes from pp. 8–9 and p. 10, review one model answer under the visualiser, and set the p. 32 Home Read-Aloud QR (Mind-Map Spine (pp. 2–3) & Whole-Unit Synthesis Spread (pp. 30–31))."
               }
             ]
           }
@@ -4777,52 +4813,70 @@
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • 50 mins)",
+            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • pp. 12–13) (50 mins)",
+            "focus": "Post-War Reconstruction & Industrial Labour Shortages, Imperial Citizens: The British Nationality Act 1948 & Statutory Rights, 22 June 1948: HMT Empire Windrush Docks at Tilbury • Open Cornell Notes (pp. 12–13) & Centrefold Bridge",
             "phases": [
               {
-                "time": "00–08m",
+                "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
+                "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "instruction": "Complete the 5-question Do Now starter retrieving last lesson (\"1945: How did the aftermath of total war build the Welfare State and the NHS?\": Total War, Evacuation & Shared Social Transformation, Slaying the Five Giants: William Beveridge & The Blueprint for Welfare, The 1945 Labour Landslide: Clement Attlee & 'The New Jerusalem') alongside earlier unit recall."
+                "instruction": "Complete the 5-question spaced Do Now retrieving Enquiry 2 (1942 Beveridge Report, 1945 Attlee landslide, National Insurance, and 5 July 1948 NHS) (strictly zero pre-testing of today’s new content).",
+                "activity": "Complete the 5-question spaced Do Now retrieving Enquiry 2 (1942 Beveridge Report, 1945 Attlee landslide, National Insurance, and 5 July 1948 NHS) (strictly zero pre-testing of today’s new content)."
               },
               {
-                "time": "08–28m",
-                "label": "Modelled Shared Reading & Verso Spine (Stages 1–3)",
-                "instruction": "Read Stages 1–3 (\"Post-War Reconstruction & Industrial Labour Shortages\", \"Imperial Citizens: The British Nationality Act 1948 & Statutory Rights\", and \"22 June 1948: HMT Empire Windrush Docks at Tilbury\") aloud or with 1.0x studio audio, guiding pupils to summarise each stage on their Verso Pupil Workbook spine."
+                "phase": "Phase 2: Shared Reading & Open Cornell Notes (pp. 12–13) (20 mins)",
+                "time": "20m",
+                "label": "Shared Reading & Cornell (pp. 12–13)",
+                "instruction": "Open Workbook pp. 12–13 and read Stages 1–3 (Post-War Reconstruction & Industrial Labour Shortages, Imperial Citizens: The British Nationality Act 1948 & Statutory Rights, 22 June 1948: HMT Empire Windrush Docks at Tilbury) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 12–13. Introduce or consolidate Sheet 8 Centrefold (pp. 16–17) contrasting Abram Games’s Festival of Britain Cover (1951) with the Bristol Boycott March (May 1963) alongside the lesson narrative.",
+                "activity": "Open Workbook pp. 12–13 and read Stages 1–3 (Post-War Reconstruction & Industrial Labour Shortages, Imperial Citizens: The British Nationality Act 1948 & Statutory Rights, 22 June 1948: HMT Empire Windrush Docks at Tilbury) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 12–13. Introduce or consolidate Sheet 8 Centrefold (pp. 16–17) contrasting Abram Games’s Festival of Britain Cover (1951) with the Bristol Boycott March (May 1963) alongside the lesson narrative."
               },
               {
-                "time": "28–44m",
-                "label": "Primary Source Investigation (Sources A–B)",
-                "instruction": "Unpack Source A (The British Nationality Act 1948 (11 & 12 Geo. 6, c. 56)) and Source B (Passenger Manifest for HMT Empire Windrush (22 June…), cross-referencing contemporary details and provenance against Stages 1–3."
+                "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
+                "time": "14m",
+                "label": "Sources A–B Investigation",
+                "instruction": "Interrogate Source A (The British Nationality Act 1948 (11 & 12 Geo. 6, c. 56)) and Source B (Passenger Manifest for HMT Empire Windrush (22 June 1948)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source A (The British Nationality Act 1948 (11 & 12 Geo. 6, c. 56)) and Source B (Passenger Manifest for HMT Empire Windrush (22 June 1948)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
-                "time": "44–50m",
-                "label": "Formative Hinge Plenary",
-                "instruction": "Check whole-class understanding before Lesson 2 using the Hinge Question: \"Why did British politicians celebrate imperial citizenship in theory, yet express private alarm when non-white citizens actually arrived to live in Britain?\""
+                "phase": "Phase 4: Class Discussion Check (8 mins)",
+                "time": "8m",
+                "label": "Class Discussion Check",
+                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why was there such a stark gap between Caribbean arrivals' legal status under the 1948 British Nationality Act (Source A) and their lived experience on British streets in the 1950s (Source D)?\"",
+                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why was there such a stark gap between Caribbean arrivals' legal status under the 1948 British Nationality Act (Source A) and their lived experience on British streets in the 1950s (Source D)?\""
               }
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Turning Points, Disciplinary Sources & Extended Writing (Stages 4–5 • 50 mins)",
+            "title": "Lesson 2: Stages 4–5, Thinking Lab (p. 14) & Extended Writing (p. 15) (50 mins)",
+            "focus": "Stages 4–5 ('No Blacks, No Irish, No Dogs': The Informal Colour Bar & Exploitation & The 1958 Notting Hill Riots, Claudia Jones & The Caribbean Carnival), Deep Thinking Lab: Historians’ Spectrum — Windrush Hostility vs Integration (p. 14) & Writing (p. 15)",
             "phases": [
               {
-                "time": "00–08m",
-                "label": "Part 1 Retrieval & Vocabulary Anchor",
-                "instruction": "Rapid recall of Lesson 1 Stages 1–3 (\"Post-War Reconstruction & Industrial Labour Shortages\" → \"22 June 1948: HMT Empire Windrush Docks at Tilbury\") and core lesson vocabulary before completing the enquiry."
+                "phase": "Phase 1: Cornell Fold Check & Vocabulary Anchor (8 mins)",
+                "time": "8m",
+                "label": "Cornell Fold & Vocab Check",
+                "instruction": "Run a 2-minute fold-margin recall check on Workbook pp. 12–13 covering Stages 1–3 (Post-War Reconstruction & Industrial Labour Shortages, Imperial Citizens: The British Nationality Act 1948 & Statutory Rights, 22 June 1948: HMT Empire Windrush Docks at Tilbury) and core Tier-3 terms before finishing the enquiry.",
+                "activity": "Run a 2-minute fold-margin recall check on Workbook pp. 12–13 covering Stages 1–3 (Post-War Reconstruction & Industrial Labour Shortages, Imperial Citizens: The British Nationality Act 1948 & Statutory Rights, 22 June 1948: HMT Empire Windrush Docks at Tilbury) and core Tier-3 terms before finishing the enquiry."
               },
               {
-                "time": "08–24m",
-                "label": "Stages 4–5 & Sources C–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 (\"'No Blacks, No Irish, No Dogs': The Informal Colour Bar & Exploitation\" and \"The 1958 Notting Hill Riots, Claudia Jones & The Caribbean Carnival\") to complete the Verso spine, then interrogate Source C (Calypsonian Lord Kitchener (Aldwyn Roberts) at…), Source D (Firsthand Account of the \"Colour Bar\" in 1950s…), Source E (Claudia Jones Launches the Caribbean Carnival in…) to weigh competing perspectives."
+                "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
+                "time": "14m",
+                "label": "Stages 4–5 & Sources C–E",
+                "instruction": "Read Stages 4–5 ('No Blacks, No Irish, No Dogs': The Informal Colour Bar & Exploitation & The 1958 Notting Hill Riots, Claudia Jones & The Caribbean Carnival) to complete Workbook pp. 12–13 plus the summary lines and unpack the \"Windrush Welcome vs the British Colour Bar\" visual organiser, then compare Source C (Calypsonian Lord Kitchener (Aldwyn Roberts) at Tilbury Docks (June 1948)), Source D (Firsthand Account of the \"Colour Bar\" in 1950s British Housing), Source E (Claudia Jones Launches the Caribbean Carnival in London (January 1959)).",
+                "activity": "Read Stages 4–5 ('No Blacks, No Irish, No Dogs': The Informal Colour Bar & Exploitation & The 1958 Notting Hill Riots, Claudia Jones & The Caribbean Carnival) to complete Workbook pp. 12–13 plus the summary lines and unpack the \"Windrush Welcome vs the British Colour Bar\" visual organiser, then compare Source C (Calypsonian Lord Kitchener (Aldwyn Roberts) at Tilbury Docks (June 1948)), Source D (Firsthand Account of the \"Colour Bar\" in 1950s British Housing), Source E (Claudia Jones Launches the Caribbean Carnival in London (January 1959))."
               },
               {
-                "time": "24–44m",
-                "label": "Recto Workbook Extended Writing",
-                "instruction": "Model using the Word Bank and Analytical Connectives, then have pupils complete their Recto writing task (Comparing Historical Interpretations • Contrasting Views (2 Paragraphs • 10 mins))."
+                "phase": "Phase 3: Deep Thinking Lab: Historians’ Spectrum — Windrush Hostility vs Integration (p. 14) (10 mins)",
+                "time": "10m",
+                "label": "Thinking Lab (p. 14)",
+                "instruction": "Complete Deep Thinking Lab: Historians’ Spectrum — Windrush Hostility vs Integration (p. 14) facing pp. 12–13, weighing causal drivers and primary evidence directly on the worksheet before drafting.",
+                "activity": "Complete Deep Thinking Lab: Historians’ Spectrum — Windrush Hostility vs Integration (p. 14) facing pp. 12–13, weighing causal drivers and primary evidence directly on the worksheet before drafting."
               },
               {
-                "time": "44–50m",
-                "label": "Tap-Tile Consolidation & Live Critique",
-                "instruction": "Review one pupil paragraph under the visualiser against the model answer and complete the end-of-lesson Tap-Tile Summary Cloze."
+                "phase": "Phase 4: Extended Writing (p. 15) & Consolidation (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 15)",
+                "instruction": "Write Evaluating Historical Interpretations on the 1950s Windrush experience on Workbook p. 15 using notes from pp. 12–13 and p. 14, review one model answer under the visualiser, and set the p. 32 Home Read-Aloud QR (Mind-Map Spine (pp. 2–3) & Whole-Unit Synthesis Spread (pp. 30–31)).",
+                "activity": "Write Evaluating Historical Interpretations on the 1950s Windrush experience on Workbook p. 15 using notes from pp. 12–13 and p. 14, review one model answer under the visualiser, and set the p. 32 Home Read-Aloud QR (Mind-Map Spine (pp. 2–3) & Whole-Unit Synthesis Spread (pp. 30–31))."
               }
             ]
           }
@@ -6659,54 +6713,72 @@
           "Source E": "The statutory text of the Race Relations Act 1965, the first legislation in British history addressing racial discrimination. **Class Discussion:** Why did the British Parliament choose conciliation rather than criminal penalties when enforcing the 1965 Act?"
         },
         "delivery_plan": {
-          "format": "2-Lesson Enquiry Sequence (2x 50 mins) or 100-min Double Period",
+          "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "title": "Lesson 1: The Bristol Colour Bar, Guy Bailey & The Boycott Launch (50 mins)",
+            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • pp. 18–19) (50 mins)",
+            "focus": "The Bristol 'Colour Bar': The Omnibus Company & Trade Union Discrimination, The Rejection of Guy Bailey & The West Indian Development Council, Students, Churches & Community Solidarity: The Citywide Boycott • Open Cornell Notes (pp. 18–19) & Centrefold Bridge",
             "phases": [
               {
-                "time": "00–10m",
-                "label": "Hook & Prior Retrieval",
-                "instruction": "Display Source A and connect American civil rights protests with Bristol 1963."
+                "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
+                "time": "8m",
+                "label": "Spaced Retrieval Starter",
+                "instruction": "Complete the 5-question spaced Do Now retrieving Enquiry 3 (1948 British Nationality Act, Empire Windrush, housing colour bar, and Claudia Jones) (strictly zero pre-testing of today’s new content).",
+                "activity": "Complete the 5-question spaced Do Now retrieving Enquiry 3 (1948 British Nationality Act, Empire Windrush, housing colour bar, and Claudia Jones) (strictly zero pre-testing of today’s new content)."
               },
               {
-                "time": "10–30m",
-                "label": "Modelled Shared Reading",
-                "instruction": "Read Blocks 1 & 2 together, investigating Guy Bailey's test case and Stephenson's strategy."
+                "phase": "Phase 2: Shared Reading & Open Cornell Notes (pp. 18–19) (20 mins)",
+                "time": "20m",
+                "label": "Shared Reading & Cornell (pp. 18–19)",
+                "instruction": "Open Workbook pp. 18–19 and read Stages 1–3 (The Bristol 'Colour Bar': The Omnibus Company & Trade Union Discrimination, The Rejection of Guy Bailey & The West Indian Development Council, Students, Churches & Community Solidarity: The Citywide Boycott) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 18–19. Introduce or consolidate Sheet 8 Centrefold (pp. 16–17) contrasting Abram Games’s Festival of Britain Cover (1951) with the Bristol Boycott March (May 1963) alongside the lesson narrative.",
+                "activity": "Open Workbook pp. 18–19 and read Stages 1–3 (The Bristol 'Colour Bar': The Omnibus Company & Trade Union Discrimination, The Rejection of Guy Bailey & The West Indian Development Council, Students, Churches & Community Solidarity: The Citywide Boycott) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 18–19. Introduce or consolidate Sheet 8 Centrefold (pp. 16–17) contrasting Abram Games’s Festival of Britain Cover (1951) with the Bristol Boycott March (May 1963) alongside the lesson narrative."
               },
               {
-                "time": "30–45m",
-                "label": "Source & Video Analysis",
-                "instruction": "Analyse Source D (company defence) and Source B (Tony Benn's parliamentary support)."
+                "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
+                "time": "14m",
+                "label": "Sources A–B Investigation",
+                "instruction": "Interrogate Source A (The Bristol Omnibus Company Justifies the Colour Bar (May 1963)) and Source B (Paul Stephenson on Launching the Bristol Bus Boycott (1 May 1963)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source A (The Bristol Omnibus Company Justifies the Colour Bar (May 1963)) and Source B (Paul Stephenson on Launching the Bristol Bus Boycott (1 May 1963)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
-                "time": "45–50m",
-                "label": "Formative Hinge Plenary",
-                "instruction": "Check for understanding on how economic boycott tactics created political leverage."
+                "phase": "Phase 4: Class Discussion Check (8 mins)",
+                "time": "8m",
+                "label": "Class Discussion Check",
+                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why was racial refusal to hire Guy Bailey completely legal in Bristol in April 1963—and how did a four-month local bus boycott help change the law across the whole of Britain?\"",
+                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why was racial refusal to hire Guy Bailey completely legal in Bristol in April 1963—and how did a four-month local bus boycott help change the law across the whole of Britain?\""
               }
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Victory, Raghbir Singh & The Race Relations Acts (50 mins)",
+            "title": "Lesson 2: Stages 4–5, Thinking Lab (p. 20) & Extended Writing (p. 21) (50 mins)",
+            "focus": "Stages 4–5 (High-Level Political Intervention: Tony Benn & The Company's Surrender & Harold Wilson, The Race Relations Acts & British Civil Rights Legacy), Deep Thinking Lab: Protest Map & Primary Source — Bristol Boycott to Whitehall Law (p. 20) & Writing (p. 21)",
             "phases": [
               {
-                "time": "00–10m",
-                "label": "Spaced Retrieval Check",
-                "instruction": "Complete retrieval practice in workbook on Stephenson, Hackett, and Bailey."
+                "phase": "Phase 1: Cornell Fold Check & Vocabulary Anchor (8 mins)",
+                "time": "8m",
+                "label": "Cornell Fold & Vocab Check",
+                "instruction": "Run a 2-minute fold-margin recall check on Workbook pp. 18–19 covering Stages 1–3 (The Bristol 'Colour Bar': The Omnibus Company & Trade Union Discrimination, The Rejection of Guy Bailey & The West Indian Development Council, Students, Churches & Community Solidarity: The Citywide Boycott) and core Tier-3 terms before finishing the enquiry.",
+                "activity": "Run a 2-minute fold-margin recall check on Workbook pp. 18–19 covering Stages 1–3 (The Bristol 'Colour Bar': The Omnibus Company & Trade Union Discrimination, The Rejection of Guy Bailey & The West Indian Development Council, Students, Churches & Community Solidarity: The Citywide Boycott) and core Tier-3 terms before finishing the enquiry."
               },
               {
-                "time": "10–25m",
-                "label": "Shared Reading & Legal Analysis",
-                "instruction": "Read Block 3. Contrast the 1965 Act (Source E) with the expanded 1968 protections."
+                "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
+                "time": "14m",
+                "label": "Stages 4–5 & Sources C–E",
+                "instruction": "Read Stages 4–5 (High-Level Political Intervention: Tony Benn & The Company's Surrender & Harold Wilson, The Race Relations Acts & British Civil Rights Legacy) to complete Workbook pp. 18–19 plus the summary lines and unpack the \"How the 1963 Bristol Bus Boycott Changed Law\" visual organiser, then compare Source C (University of Bristol Students Marching in Support of the Boycott (May 1963)), Source D (Roy Hackett Confronts the Bristol Omnibus Company (1963)), Source E (The Race Relations Act 1965 (1965 c. 73)).",
+                "activity": "Read Stages 4–5 (High-Level Political Intervention: Tony Benn & The Company's Surrender & Harold Wilson, The Race Relations Acts & British Civil Rights Legacy) to complete Workbook pp. 18–19 plus the summary lines and unpack the \"How the 1963 Bristol Bus Boycott Changed Law\" visual organiser, then compare Source C (University of Bristol Students Marching in Support of the Boycott (May 1963)), Source D (Roy Hackett Confronts the Bristol Omnibus Company (1963)), Source E (The Race Relations Act 1965 (1965 c. 73))."
               },
               {
-                "time": "25–45m",
-                "label": "Disciplinary Writing Practice",
-                "instruction": "Pupils complete extended analytical paragraph on the significance of the boycott."
+                "phase": "Phase 3: Deep Thinking Lab: Protest Map & Primary Source — Bristol Boycott to Whitehall Law (p. 20) (10 mins)",
+                "time": "10m",
+                "label": "Thinking Lab (p. 20)",
+                "instruction": "Complete Deep Thinking Lab: Protest Map & Primary Source — Bristol Boycott to Whitehall Law (p. 20) facing pp. 18–19, weighing causal drivers and primary evidence directly on the worksheet before drafting.",
+                "activity": "Complete Deep Thinking Lab: Protest Map & Primary Source — Bristol Boycott to Whitehall Law (p. 20) facing pp. 18–19, weighing causal drivers and primary evidence directly on the worksheet before drafting."
               },
               {
-                "time": "45–50m",
-                "label": "Live Exemplar Debrief",
-                "instruction": "Peer review of student evaluations of British civil rights legislation."
+                "phase": "Phase 4: Extended Writing (p. 21) & Consolidation (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 21)",
+                "instruction": "Write 2 PEEL paragraphs explaining the importance of the 1963 Bristol Bus Boycott on Workbook p. 21 using notes from pp. 18–19 and p. 20, review one model answer under the visualiser, and set the p. 32 Home Read-Aloud QR (Mind-Map Spine (pp. 2–3) & Whole-Unit Synthesis Spread (pp. 30–31)).",
+                "activity": "Write 2 PEEL paragraphs explaining the importance of the 1963 Bristol Bus Boycott on Workbook p. 21 using notes from pp. 18–19 and p. 20, review one model answer under the visualiser, and set the p. 32 Home Read-Aloud QR (Mind-Map Spine (pp. 2–3) & Whole-Unit Synthesis Spread (pp. 30–31))."
               }
             ]
           }
@@ -8673,52 +8745,70 @@
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • 50 mins)",
+            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • pp. 22–23) (50 mins)",
+            "focus": "Under the Mushroom Cloud: British Deterrence & The Hydrogen Bomb, The Peace Movement: Gerald Holtom, CND & The Aldermaston Marches, The 52-Mile Aldermaston March and Youth Counter-Culture • Open Cornell Notes (pp. 22–23)",
             "phases": [
               {
-                "time": "00–08m",
+                "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
+                "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "instruction": "Complete the 5-question Do Now starter retrieving last lesson (\"The 1963 Bristol Bus Boycott & the fight for British civil rights.\": The Bristol 'Colour Bar': The Omnibus Company & Trade Union Discrimination, The Rejection of Guy Bailey & The West Indian Development Council, Students, Churches & Community Solidarity: The Citywide Boycott) alongside earlier unit recall."
+                "instruction": "Complete the 5-question spaced Do Now retrieving Enquiry 4 (Guy Bailey’s test, Paul Stephenson, Bristol boycott victory, and 1965–68 Race Relations Acts) (strictly zero pre-testing of today’s new content).",
+                "activity": "Complete the 5-question spaced Do Now retrieving Enquiry 4 (Guy Bailey’s test, Paul Stephenson, Bristol boycott victory, and 1965–68 Race Relations Acts) (strictly zero pre-testing of today’s new content)."
               },
               {
-                "time": "08–28m",
-                "label": "Modelled Shared Reading & Verso Spine (Stages 1–3)",
-                "instruction": "Read Stages 1–3 (\"Under the Mushroom Cloud: British Deterrence & The Hydrogen Bomb\", \"The Peace Movement: Gerald Holtom, CND & The Aldermaston Marches\", and \"Secret Bunkers & Subterranean Watch: The Royal Observer Corps at York\") aloud or with 1.0x studio audio, guiding pupils to summarise each stage on their Verso Pupil Workbook spine."
+                "phase": "Phase 2: Shared Reading & Open Cornell Notes (pp. 22–23) (20 mins)",
+                "time": "20m",
+                "label": "Shared Reading & Cornell (pp. 22–23)",
+                "instruction": "Open Workbook pp. 22–23 and read Stages 1–3 (Under the Mushroom Cloud: British Deterrence & The Hydrogen Bomb, The Peace Movement: Gerald Holtom, CND & The Aldermaston Marches, The 52-Mile Aldermaston March and Youth Counter-Culture) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 22–23.",
+                "activity": "Open Workbook pp. 22–23 and read Stages 1–3 (Under the Mushroom Cloud: British Deterrence & The Hydrogen Bomb, The Peace Movement: Gerald Holtom, CND & The Aldermaston Marches, The 52-Mile Aldermaston March and Youth Counter-Culture) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 22–23."
               },
               {
-                "time": "28–44m",
-                "label": "Primary Source Investigation (Sources A–B)",
-                "instruction": "Unpack Source A (Prime Minister Winston Churchill on the First British…) and Source B (Gerald Holtom’s Original CND Semaphore Symbol Design…), cross-referencing contemporary details and provenance against Stages 1–3."
+                "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
+                "time": "14m",
+                "label": "Sources A–B Investigation",
+                "instruction": "Interrogate Source A (Sui Kiritome, Eyewitness to Operation Grapple Y (28 April 1958)) and Source B (Ann Pettitt, Walking to Greenham (Recollection of 1981)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source A (Sui Kiritome, Eyewitness to Operation Grapple Y (28 April 1958)) and Source B (Ann Pettitt, Walking to Greenham (Recollection of 1981)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
-                "time": "44–50m",
-                "label": "Formative Hinge Plenary",
-                "instruction": "Check whole-class understanding before Lesson 2 using the Hinge Question: \"Why did postwar British governments prioritise developing an independent nuclear deterrent despite severe domestic economic rationing?\""
+                "phase": "Phase 4: Class Discussion Check (8 mins)",
+                "time": "8m",
+                "label": "Class Discussion Check",
+                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"When we compare the blast-proof 1961 York Cold War Bunker (Source C) with the 1980 'Protect and Survive' household pamphlet (Source D), how credible was E. P. Thompson's accusation that British civil defence was a political illusion?\"",
+                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"When we compare the blast-proof 1961 York Cold War Bunker (Source C) with the 1980 'Protect and Survive' household pamphlet (Source D), how credible was E. P. Thompson's accusation that British civil defence was a political illusion?\""
               }
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Turning Points, Disciplinary Sources & Extended Writing (Stages 4–5 • 50 mins)",
+            "title": "Lesson 2: Stages 4–5, Thinking Lab (p. 24) & Extended Writing (p. 25) (50 mins)",
+            "focus": "Stages 4–5 (Secret State Bunkers: The Royal Observer Corps at York & 'Protest and Survive': E. P. Thompson, Nuclear Satire & Greenham Common), Deep Thinking Lab: Living Anxiety & Protest Graph — Nuclear Fear 1952–1983 (p. 24) & Writing (p. 25)",
             "phases": [
               {
-                "time": "00–08m",
-                "label": "Part 1 Retrieval & Vocabulary Anchor",
-                "instruction": "Rapid recall of Lesson 1 Stages 1–3 (\"Under the Mushroom Cloud: British Deterrence & The Hydrogen Bomb\" → \"Secret Bunkers & Subterranean Watch: The Royal Observer Corps at York\") and core lesson vocabulary before completing the enquiry."
+                "phase": "Phase 1: Cornell Fold Check & Vocabulary Anchor (8 mins)",
+                "time": "8m",
+                "label": "Cornell Fold & Vocab Check",
+                "instruction": "Run a 2-minute fold-margin recall check on Workbook pp. 22–23 covering Stages 1–3 (Under the Mushroom Cloud: British Deterrence & The Hydrogen Bomb, The Peace Movement: Gerald Holtom, CND & The Aldermaston Marches, The 52-Mile Aldermaston March and Youth Counter-Culture) and core Tier-3 terms before finishing the enquiry.",
+                "activity": "Run a 2-minute fold-margin recall check on Workbook pp. 22–23 covering Stages 1–3 (Under the Mushroom Cloud: British Deterrence & The Hydrogen Bomb, The Peace Movement: Gerald Holtom, CND & The Aldermaston Marches, The 52-Mile Aldermaston March and Youth Counter-Culture) and core Tier-3 terms before finishing the enquiry."
               },
               {
-                "time": "08–24m",
-                "label": "Stages 4–5 & Sources C–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 (\"'Protect and Survive': The Home Office Whitewash & The Inner Core Shelter\" and \"'Protest and Survive': E. P. Thompson, Nuclear Satire & Greenham Common\") to complete the Verso spine, then interrogate Source D (The Royal Observer Corps Semi-Subterranean Bunker at…), Source C (UK Home Office \"Protect and Survive\" Civil Defence…), Source E (E. P. Thompson, \"Protest and Survive\" (1980)) to weigh competing perspectives."
+                "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
+                "time": "14m",
+                "label": "Stages 4–5 & Sources C–E",
+                "instruction": "Read Stages 4–5 (Secret State Bunkers: The Royal Observer Corps at York & 'Protest and Survive': E. P. Thompson, Nuclear Satire & Greenham Common) to complete Workbook pp. 22–23 plus the summary lines and unpack the \"Protect and Survive vs CND and Greenham Common\" visual organiser, then compare Source C (The Royal Observer Corps Bunker at York (1961)), Source D (UK Home Office \"Protect and Survive\" Civil Defence Booklet (1980)), Source E (E. P. Thompson, \"Protest and Survive\" (1980)).",
+                "activity": "Read Stages 4–5 (Secret State Bunkers: The Royal Observer Corps at York & 'Protest and Survive': E. P. Thompson, Nuclear Satire & Greenham Common) to complete Workbook pp. 22–23 plus the summary lines and unpack the \"Protect and Survive vs CND and Greenham Common\" visual organiser, then compare Source C (The Royal Observer Corps Bunker at York (1961)), Source D (UK Home Office \"Protect and Survive\" Civil Defence Booklet (1980)), Source E (E. P. Thompson, \"Protest and Survive\" (1980))."
               },
               {
-                "time": "24–44m",
-                "label": "Recto Workbook Extended Writing",
-                "instruction": "Model using the Word Bank and Analytical Connectives, then have pupils complete their Recto writing task (Evaluative Historical Essay • Balanced Judgement (3 Paragraphs • 15 mins))."
+                "phase": "Phase 3: Deep Thinking Lab: Living Anxiety & Protest Graph — Nuclear Fear 1952–1983 (p. 24) (10 mins)",
+                "time": "10m",
+                "label": "Thinking Lab (p. 24)",
+                "instruction": "Complete Deep Thinking Lab: Living Anxiety & Protest Graph — Nuclear Fear 1952–1983 (p. 24) facing pp. 22–23, weighing causal drivers and primary evidence directly on the worksheet before drafting.",
+                "activity": "Complete Deep Thinking Lab: Living Anxiety & Protest Graph — Nuclear Fear 1952–1983 (p. 24) facing pp. 22–23, weighing causal drivers and primary evidence directly on the worksheet before drafting."
               },
               {
-                "time": "44–50m",
-                "label": "Tap-Tile Consolidation & Live Critique",
-                "instruction": "Review one pupil paragraph under the visualiser against the model answer and complete the end-of-lesson Tap-Tile Summary Cloze."
+                "phase": "Phase 4: Extended Writing (p. 25) & Consolidation (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 25)",
+                "instruction": "Write Balanced Judgement Essay on nuclear fear in British domestic life and culture on Workbook p. 25 using notes from pp. 22–23 and p. 24, review one model answer under the visualiser, and set the p. 32 Home Read-Aloud QR (Mind-Map Spine (pp. 2–3) & Whole-Unit Synthesis Spread (pp. 30–31)).",
+                "activity": "Write Balanced Judgement Essay on nuclear fear in British domestic life and culture on Workbook p. 25 using notes from pp. 22–23 and p. 24, review one model answer under the visualiser, and set the p. 32 Home Read-Aloud QR (Mind-Map Spine (pp. 2–3) & Whole-Unit Synthesis Spread (pp. 30–31))."
               }
             ]
           }
@@ -10912,7 +11002,77 @@
           "Source D": "Color photograph from Islington Town Hall showing urban print and public-sector unions supporting Welsh and northern miners in 1984. **Class Discussion:** How did cross-community links such as NGA/NUPE and Mark Ashton’s LGSM change British solidarity even after the miners lost in 1985?",
           "Source E": "Long title of the Disability Discrimination Act 1995 paired with DAN’s direct-action slogans (“Rights not charity” / “Piss on pity”). **Class Discussion:** Why did wheelchair bus blockades succeed where decades of polite charity petitions had failed?"
         },
-        "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson A — Phases 1–3: Spaced Do Now retrieval (L1–L5) -> Story reading [6.1–6.5] & All-5-at-Top Open Cornell notes (pp. 26–27). Lesson B — Phases 4–5: Sources A–E inspection -> Unit Capstone Myth-vs-Reality Lab (p. 28) -> Synoptic Year 9 essay (p. 29).",
+        "delivery_plan": {
+          "format": "2-Lesson Sequence (50 mins each)",
+          "lesson_1": {
+            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • pp. 26–27) (50 mins)",
+            "focus": "Stage 1 (1968–1970): Ford Dagenham & Equal Pay, Stage 2 (1967–1988): Pride, Equality & Section 28, Stage 3 (1976–1978): Jayaben Desai & Grunwick • Open Cornell Notes (pp. 26–27)",
+            "phases": [
+              {
+                "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
+                "time": "8m",
+                "label": "Spaced Retrieval Starter",
+                "instruction": "Complete the 5-question spaced Do Now retrieving Enquiries 1–5 (Suffrage, NHS, Windrush, Bristol Bus Boycott, and CND / Greenham Common) (strictly zero pre-testing of today’s new content).",
+                "activity": "Complete the 5-question spaced Do Now retrieving Enquiries 1–5 (Suffrage, NHS, Windrush, Bristol Bus Boycott, and CND / Greenham Common) (strictly zero pre-testing of today’s new content)."
+              },
+              {
+                "phase": "Phase 2: Shared Reading & Open Cornell Notes (pp. 26–27) (20 mins)",
+                "time": "20m",
+                "label": "Shared Reading & Cornell (pp. 26–27)",
+                "instruction": "Open Workbook pp. 26–27 and read Stages 1–3 (Stage 1 (1968–1970): Ford Dagenham & Equal Pay, Stage 2 (1967–1988): Pride, Equality & Section 28, Stage 3 (1976–1978): Jayaben Desai & Grunwick) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 26–27.",
+                "activity": "Open Workbook pp. 26–27 and read Stages 1–3 (Stage 1 (1968–1970): Ford Dagenham & Equal Pay, Stage 2 (1967–1988): Pride, Equality & Section 28, Stage 3 (1976–1978): Jayaben Desai & Grunwick) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 26–27."
+              },
+              {
+                "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
+                "time": "14m",
+                "label": "Sources A–B Investigation",
+                "instruction": "Interrogate Source A (Ford Motor Company Works Exterior, Dagenham (May 1973)) and Source B (The Sexual Offences Act 1967 (1967 c. 60, Section 1)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source A (Ford Motor Company Works Exterior, Dagenham (May 1973)) and Source B (The Sexual Offences Act 1967 (1967 c. 60, Section 1)), cross-referencing provenance and specific evidence against Stages 1–3."
+              },
+              {
+                "phase": "Phase 4: Class Discussion Check (8 mins)",
+                "time": "8m",
+                "label": "Class Discussion Check",
+                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Did equality laws between 1967 and 1995 come mainly from generous MPs in Whitehall or relentless disruption from below?\"",
+                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Did equality laws between 1967 and 1995 come mainly from generous MPs in Whitehall or relentless disruption from below?\""
+              }
+            ]
+          },
+          "lesson_2": {
+            "title": "Lesson 2: Stages 4–5, Thinking Lab (p. 28) & Extended Writing (p. 29) (50 mins)",
+            "focus": "Stages 4–5 (Stage 4 (1984–1985): Miners’ Strike & LGSM & Stage 5 (1990–1995): ‘Rights Not Charity’ & Disability Law), Deep Thinking Lab: Unit Capstone — Myth vs Archival Reality (p. 28) & Writing (p. 29)",
+            "phases": [
+              {
+                "phase": "Phase 1: Cornell Fold Check & Vocabulary Anchor (8 mins)",
+                "time": "8m",
+                "label": "Cornell Fold & Vocab Check",
+                "instruction": "Run a 2-minute fold-margin recall check on Workbook pp. 26–27 covering Stages 1–3 (Stage 1 (1968–1970): Ford Dagenham & Equal Pay, Stage 2 (1967–1988): Pride, Equality & Section 28, Stage 3 (1976–1978): Jayaben Desai & Grunwick) and core Tier-3 terms before finishing the enquiry.",
+                "activity": "Run a 2-minute fold-margin recall check on Workbook pp. 26–27 covering Stages 1–3 (Stage 1 (1968–1970): Ford Dagenham & Equal Pay, Stage 2 (1967–1988): Pride, Equality & Section 28, Stage 3 (1976–1978): Jayaben Desai & Grunwick) and core Tier-3 terms before finishing the enquiry."
+              },
+              {
+                "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
+                "time": "14m",
+                "label": "Stages 4–5 & Sources C–E",
+                "instruction": "Read Stages 4–5 (Stage 4 (1984–1985): Miners’ Strike & LGSM & Stage 5 (1990–1995): ‘Rights Not Charity’ & Disability Law) to complete Workbook pp. 26–27 plus the summary lines and unpack the \"Four Movements That Redrew British Equality Law\" visual organiser, then compare Source C (Jayaben Desai Confronts Grunwick Management (August 1976)), Source D (Trade Union “Coal Not Dole” Miners’ Support Rally, Islington (1984)), Source E (The Disability Discrimination Act 1995 (c. 50) & DAN).",
+                "activity": "Read Stages 4–5 (Stage 4 (1984–1985): Miners’ Strike & LGSM & Stage 5 (1990–1995): ‘Rights Not Charity’ & Disability Law) to complete Workbook pp. 26–27 plus the summary lines and unpack the \"Four Movements That Redrew British Equality Law\" visual organiser, then compare Source C (Jayaben Desai Confronts Grunwick Management (August 1976)), Source D (Trade Union “Coal Not Dole” Miners’ Support Rally, Islington (1984)), Source E (The Disability Discrimination Act 1995 (c. 50) & DAN)."
+              },
+              {
+                "phase": "Phase 3: Deep Thinking Lab: Unit Capstone — Myth vs Archival Reality (p. 28) (10 mins)",
+                "time": "10m",
+                "label": "Thinking Lab (p. 28)",
+                "instruction": "Complete Deep Thinking Lab: Unit Capstone — Myth vs Archival Reality (p. 28) facing pp. 26–27, weighing causal drivers and primary evidence directly on the worksheet before drafting.",
+                "activity": "Complete Deep Thinking Lab: Unit Capstone — Myth vs Archival Reality (p. 28) facing pp. 26–27, weighing causal drivers and primary evidence directly on the worksheet before drafting."
+              },
+              {
+                "phase": "Phase 4: Extended Writing (p. 29) & Consolidation (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 29)",
+                "instruction": "Write Synoptic Capstone Judgement Essay (1897–1995) on grassroots protest vs parliamentary reform on Workbook p. 29 using notes from pp. 26–27 and p. 28, review one model answer under the visualiser, and set the p. 32 Home Read-Aloud QR (Mind-Map Spine (pp. 2–3) & Whole-Unit Synthesis Spread (pp. 30–31)).",
+                "activity": "Write Synoptic Capstone Judgement Essay (1897–1995) on grassroots protest vs parliamentary reform on Workbook p. 29 using notes from pp. 26–27 and p. 28, review one model answer under the visualiser, and set the p. 32 Home Read-Aloud QR (Mind-Map Spine (pp. 2–3) & Whole-Unit Synthesis Spread (pp. 30–31))."
+              }
+            ]
+          }
+        },
         "curriculum_link": "KS3 National Curriculum: Challenges for Britain, Europe and the wider world 1901 to the present day (Social, cultural and technological change in post-war British society).",
         "hinge_question": "Did equality laws between 1967 and 1995 come mainly from generous MPs in Whitehall or relentless disruption from below?",
         "hinge_guidance": "Push pupils past single-cause answers: ordinary strikers and direct-action groups forced issues onto agendas, while allies like Barbara Castle wrote statutes.",

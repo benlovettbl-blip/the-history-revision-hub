@@ -338,12 +338,16 @@ function renderKs2VocabPageHtml(cfg, lessons, pageNum, totalPages, isKs2 = true)
     )
     .join('\n');
 
-  const headingTxt = isKs2
-    ? 'Key Historical Words &amp; Meanings'
-    : 'Specification Terminology &amp; Core Concepts Bank';
-  const instTxt = isKs2
-    ? `<b>Reading &amp; Speaking Like a Historian:</b> Use these ${terms.length} key historical terms when discussing the stories in class or answering retrieval questions with your partner.`
-    : `<b>Precision Exam Vocabulary:</b> Deploy these ${terms.length} high-tariff historical concepts accurately in classroom discussion and extended analytical writing.`;
+  const headingTxt = cfg.vocabPageHeading
+    ? cfg.vocabPageHeading
+    : isKs2
+      ? 'Key Historical Words &amp; Meanings'
+      : 'Specification Terminology &amp; Core Concepts Bank';
+  const instTxt = cfg.vocabPageIntro
+    ? cfg.vocabPageIntro.replace(/\{count\}/g, String(terms.length))
+    : isKs2
+      ? `<b>Reading &amp; Speaking Like a Historian:</b> Use these ${terms.length} key historical terms when discussing the stories in class or answering retrieval questions with your partner.`
+      : `<b>Precision Exam Vocabulary:</b> Deploy these ${terms.length} high-tariff historical concepts accurately in classroom discussion and extended analytical writing.`;
 
   return `
   <section class="page textbook-page page-vocab" id="page-${pageNum}" data-page="${pageNum}">
@@ -700,7 +704,7 @@ function renderTwoPageSpreadLessonHtml(cfg, lesson, lIdx, versoPageNum, totalPag
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">${esc(cfg.unitKicker)}</div>
-          <h2 class="hdr-h2">${esc(dispTitle)} — Escalation &amp; Consequences</h2>
+          <h2 class="hdr-h2">${esc(dispTitle)} — ${esc(cfg.spreadRectoSuffix || 'Continued (Stages 3–5)')}</h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">${esc(rectoDate || 'Continued')}</div>
       </div>
@@ -2748,12 +2752,10 @@ async function compileUnit(registryKey, browserInstance = null) {
       margin: { top: 0, right: 0, bottom: 0, left: 0 },
     });
 
-    // Also keep KS2 nested subfolder PDF and any *_PUBLISHER.pdf mirror synced if present
-    if (registryKey === 'ks2_ww2') {
-      const nestedKs2 = path.join(PUBLIC_DIR, 'pdfs', 'ks2_ww2', 'ks2_ww2_textbook.pdf');
-      if (fs.existsSync(path.dirname(nestedKs2))) {
-        fs.copyFileSync(pdfOutPath, nestedKs2);
-      }
+    // Also keep nested subfolder PDF and any *_PUBLISHER.pdf mirror synced if present
+    const nestedUnitPdf = path.join(PUBLIC_DIR, 'pdfs', targetUnitId, pdfFileName);
+    if (fs.existsSync(nestedUnitPdf) || (registryKey === 'ks2_ww2' && fs.existsSync(path.dirname(nestedUnitPdf)))) {
+      fs.copyFileSync(pdfOutPath, nestedUnitPdf);
     }
     const pubMirrorPdf = pdfOutPath.replace(/\.pdf$/, '_PUBLISHER.pdf');
     if (fs.existsSync(pubMirrorPdf)) {

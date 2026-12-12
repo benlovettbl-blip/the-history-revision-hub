@@ -201,52 +201,70 @@
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • 50 mins)",
+            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • pp. 2–3) (50 mins)",
+            "focus": "The Fragmented Chessboard, Zollverein & Prussian Power, The Sedan Debacle & Proclamation at Versailles, The Treaty of Frankfurt & Annexation of Alsace-Lorraine • Open Cornell Notes (pp. 2–3)",
             "phases": [
               {
-                "time": "00–08m",
+                "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
+                "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "instruction": "Complete the 5-question Do Now starter retrieving foundational prior knowledge (nineteenth-century European industrialisation, Napoleon’s defeat, and why fragmented German states lacked a single ruler before 1871—strictly zero self-testing of today's new content)."
+                "instruction": "Complete the 5-question spaced Do Now retrieving Nineteenth-century European industrialisation, Napoleon’s defeat, and German state fragmentation (strictly zero pre-testing of today’s new content).",
+                "activity": "Complete the 5-question spaced Do Now retrieving Nineteenth-century European industrialisation, Napoleon’s defeat, and German state fragmentation (strictly zero pre-testing of today’s new content)."
               },
               {
-                "time": "08–28m",
-                "label": "Modelled Shared Reading & Verso Spine (Stages 1–3)",
-                "instruction": "Read Stages 1–3 (\"The Fragmented Chessboard, Zollverein & Prussian Power\", \"The Sedan Debacle & Proclamation at Versailles\", and \"The Treaty of Frankfurt & Annexation of Alsace-Lorraine\") aloud or with 1.0x studio audio, guiding pupils to summarise each stage on their Verso Pupil Workbook spine."
+                "phase": "Phase 2: Shared Reading & Open Cornell Notes (pp. 2–3) (20 mins)",
+                "time": "20m",
+                "label": "Shared Reading & Cornell (pp. 2–3)",
+                "instruction": "Open Workbook pp. 2–3 and model Stage 1 worked shorthand lines 1–3 on the board; read Stages 1–3 (The Fragmented Chessboard, Zollverein & Prussian Power, The Sedan Debacle & Proclamation at Versailles, The Treaty of Frankfurt & Annexation of Alsace-Lorraine) aloud, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 2–3.",
+                "activity": "Open Workbook pp. 2–3 and model Stage 1 worked shorthand lines 1–3 on the board; read Stages 1–3 (The Fragmented Chessboard, Zollverein & Prussian Power, The Sedan Debacle & Proclamation at Versailles, The Treaty of Frankfurt & Annexation of Alsace-Lorraine) aloud, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 2–3."
               },
               {
-                "time": "28–44m",
-                "label": "Primary Source Investigation (Sources A–B)",
-                "instruction": "Unpack Source A (The German Empire in Central Europe (1871)) and Source B (Anton von Werner, The Proclamation of the German…), cross-referencing contemporary details and provenance against Stages 1–3."
+                "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
+                "time": "14m",
+                "label": "Sources A–B Investigation",
+                "instruction": "Interrogate Source A (The German Empire in Central Europe (1871)) and Source B (Protest of the Deputies of Alsace and Lorraine (1 March 1871)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source A (The German Empire in Central Europe (1871)) and Source B (Protest of the Deputies of Alsace and Lorraine (1 March 1871)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
-                "time": "44–50m",
-                "label": "Formative Hinge Plenary",
-                "instruction": "Check whole-class understanding before Lesson 2 using the Hinge Question: \"Why did the sudden creation of a unified, industrialised Germany in Central Europe inherently threaten the strategic security of both France and Russia?\""
+                "phase": "Phase 4: Class Discussion Check (8 mins)",
+                "time": "8m",
+                "label": "Class Discussion Check",
+                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why did annexing Alsace-Lorraine in May 1871 prove far more dangerous to long-term European peace than forcing France to pay 5 billion gold francs?\"",
+                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why did annexing Alsace-Lorraine in May 1871 prove far more dangerous to long-term European peace than forcing France to pay 5 billion gold francs?\""
               }
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Turning Points, Disciplinary Sources & Extended Writing (Stages 4–5 • 50 mins)",
+            "title": "Lesson 2: Stages 4–5, Thinking Lab (p. 4) & Extended Writing (p. 5) (50 mins)",
+            "focus": "Stages 4–5 (French Revanche & The Cult of the Lost Provinces & Bismarckian Isolation, The Reinsurance Treaty & Two-Front Dread), 100% Causal Pie: Why Did 1871 Unsettle Europe? (p. 4) & Writing (p. 5)",
             "phases": [
               {
-                "time": "00–08m",
-                "label": "Part 1 Retrieval & Vocabulary Anchor",
-                "instruction": "Rapid recall of Lesson 1 Stages 1–3 (\"The Fragmented Chessboard, Zollverein & Prussian Power\" → \"The Treaty of Frankfurt & Annexation of Alsace-Lorraine\") and core lesson vocabulary before completing the enquiry."
+                "phase": "Phase 1: Cornell Fold Check & Vocabulary Anchor (8 mins)",
+                "time": "8m",
+                "label": "Cornell Fold & Vocab Check",
+                "instruction": "Run a 2-minute fold-margin recall check on Workbook pp. 2–3 covering Stages 1–3 (The Fragmented Chessboard, Zollverein & Prussian Power, The Sedan Debacle & Proclamation at Versailles, The Treaty of Frankfurt & Annexation of Alsace-Lorraine) and core Tier-3 terms before finishing the enquiry.",
+                "activity": "Run a 2-minute fold-margin recall check on Workbook pp. 2–3 covering Stages 1–3 (The Fragmented Chessboard, Zollverein & Prussian Power, The Sedan Debacle & Proclamation at Versailles, The Treaty of Frankfurt & Annexation of Alsace-Lorraine) and core Tier-3 terms before finishing the enquiry."
               },
               {
-                "time": "08–24m",
-                "label": "Stages 4–5 & Sources C–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 (\"French Revanche & The Cult of the Lost Provinces\" and \"Bismarckian Isolation, The Reinsurance Treaty & Two-Front Dread\") to complete the Verso spine, then interrogate Source C (The Treaty of Frankfurt, Articles I & VII (10 May 1871)), Source D (Albert Bettannier, La Tache Noire (The Black Spot, 1887)), Source E (The Reinsurance Treaty Between Germany and Russia (18…) to weigh competing perspectives."
+                "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
+                "time": "14m",
+                "label": "Stages 4–5 & Sources C–E",
+                "instruction": "Read Stages 4–5 (French Revanche & The Cult of the Lost Provinces & Bismarckian Isolation, The Reinsurance Treaty & Two-Front Dread) to complete Workbook pp. 2–3 plus the summary lines and unpack the \"How Bismarck Built Germany’s Protective Alliance Web\" visual organiser, then compare Source C (The Treaty of Frankfurt, Articles I & VII (10 May 1871)), Source D (Albert Bettannier, La Tache Noire (The Black Spot, 1887)), Source E (The Reinsurance Treaty Between Germany and Russia (18 June 1887)).",
+                "activity": "Read Stages 4–5 (French Revanche & The Cult of the Lost Provinces & Bismarckian Isolation, The Reinsurance Treaty & Two-Front Dread) to complete Workbook pp. 2–3 plus the summary lines and unpack the \"How Bismarck Built Germany’s Protective Alliance Web\" visual organiser, then compare Source C (The Treaty of Frankfurt, Articles I & VII (10 May 1871)), Source D (Albert Bettannier, La Tache Noire (The Black Spot, 1887)), Source E (The Reinsurance Treaty Between Germany and Russia (18 June 1887))."
               },
               {
-                "time": "24–44m",
-                "label": "Recto Workbook Extended Writing",
-                "instruction": "Model using the Word Bank and Analytical Connectives, then have pupils complete their Recto writing task (Explain why the creation of the German Empire in 1871 created long-term instability…)."
+                "phase": "Phase 3: 100% Causal Pie: Why Did 1871 Unsettle Europe? (p. 4) (10 mins)",
+                "time": "10m",
+                "label": "Thinking Lab (p. 4)",
+                "instruction": "Complete 100% Causal Pie: Why Did 1871 Unsettle Europe? (p. 4) facing pp. 2–3, weighing causal drivers and primary evidence directly on the worksheet before drafting.",
+                "activity": "Complete 100% Causal Pie: Why Did 1871 Unsettle Europe? (p. 4) facing pp. 2–3, weighing causal drivers and primary evidence directly on the worksheet before drafting."
               },
               {
-                "time": "44–50m",
-                "label": "Tap-Tile Consolidation & Live Critique",
-                "instruction": "Review one pupil paragraph under the visualiser against the model answer and complete the end-of-lesson Tap-Tile Summary Cloze."
+                "phase": "Phase 4: Extended Writing (p. 5) & Consolidation (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 5)",
+                "instruction": "Write 2 PEEL paragraphs explaining post-1871 European instability on Workbook p. 5 using notes from pp. 2–3 and p. 4, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Enquiry 6 Summative Canvas (pp. 26–27)).",
+                "activity": "Write 2 PEEL paragraphs explaining post-1871 European instability on Workbook p. 5 using notes from pp. 2–3 and p. 4, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Enquiry 6 Summative Canvas (pp. 26–27))."
               }
             ]
           }
@@ -1867,52 +1885,70 @@
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • 50 mins)",
+            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • pp. 6–7) (50 mins)",
+            "focus": "The Scramble for Africa & The Berlin Conference, Kaiser Wilhelm II,\"Weltpolitik\" & \"A Place in the Sun\", The First Moroccan Crisis & The Landing at Tangier • Open Cornell Notes (pp. 6–7)",
             "phases": [
               {
-                "time": "00–08m",
+                "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
+                "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "instruction": "Complete the 5-question Do Now starter retrieving last lesson (\"German Unification, Franco-Prussian War & Bismarck (1871–1890)\": The Fragmented Chessboard, Zollverein & Prussian Power, The Sedan Debacle & Proclamation at Versailles, The Treaty of Frankfurt & Annexation of Alsace-Lorraine) alongside earlier unit recall."
+                "instruction": "Complete the 5-question spaced Do Now retrieving Enquiry 1 (Sedan 1870, Versailles 1871, Alsace-Lorraine, French revanche, and Bismarck’s diplomacy) (strictly zero pre-testing of today’s new content).",
+                "activity": "Complete the 5-question spaced Do Now retrieving Enquiry 1 (Sedan 1870, Versailles 1871, Alsace-Lorraine, French revanche, and Bismarck’s diplomacy) (strictly zero pre-testing of today’s new content)."
               },
               {
-                "time": "08–28m",
-                "label": "Modelled Shared Reading & Verso Spine (Stages 1–3)",
-                "instruction": "Read Stages 1–3 (\"The Scramble for Africa & The Berlin Conference\", \"Kaiser Wilhelm II,\"Weltpolitik\" & \"A Place in the Sun\"\", and \"The First Moroccan Crisis & The Landing at Tangier\") aloud or with 1.0x studio audio, guiding pupils to summarise each stage on their Verso Pupil Workbook spine."
+                "phase": "Phase 2: Shared Reading & Open Cornell Notes (pp. 6–7) (20 mins)",
+                "time": "20m",
+                "label": "Shared Reading & Cornell (pp. 6–7)",
+                "instruction": "Open Workbook pp. 6–7 and read Stages 1–3 (The Scramble for Africa & The Berlin Conference, Kaiser Wilhelm II,\"Weltpolitik\" & \"A Place in the Sun\", The First Moroccan Crisis & The Landing at Tangier) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 6–7.",
+                "activity": "Open Workbook pp. 6–7 and read Stages 1–3 (The Scramble for Africa & The Berlin Conference, Kaiser Wilhelm II,\"Weltpolitik\" & \"A Place in the Sun\", The First Moroccan Crisis & The Landing at Tangier) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 6–7."
               },
               {
-                "time": "28–44m",
-                "label": "Primary Source Investigation (Sources A–B)",
-                "instruction": "Unpack Source A (John Tenniel, \"The Greedy Boy\" (Punch, 10 January 1885)) and Source B (Bernhard von Bülow, Speech on Germany's \"Place in the…), cross-referencing contemporary details and provenance against Stages 1–3."
+                "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
+                "time": "14m",
+                "label": "Sources A–B Investigation",
+                "instruction": "Interrogate Source A (John Tenniel, \"The Greedy Boy\" (Punch, 10 January 1885)) and Source B (Bernhard von Bülow, Speech on Germany's \"Place in the Sun\" (1897)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source A (John Tenniel, \"The Greedy Boy\" (Punch, 10 January 1885)) and Source B (Bernhard von Bülow, Speech on Germany's \"Place in the Sun\" (1897)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
-                "time": "44–50m",
-                "label": "Formative Hinge Plenary",
-                "instruction": "Check whole-class understanding before Lesson 2 using the Hinge Question: \"How does Tenniel's depiction of Bismarck taking 'Angra Pequena' reveal Britain's resentment when other European powers claimed colonial territory?\""
+                "phase": "Phase 4: Class Discussion Check (8 mins)",
+                "time": "8m",
+                "label": "Class Discussion Check",
+                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why did Kaiser Wilhelm II's theatrical interventions in Morocco at Tangier (1905) and Agadir (1911) achieve the exact opposite of what Berlin intended?\"",
+                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why did Kaiser Wilhelm II's theatrical interventions in Morocco at Tangier (1905) and Agadir (1911) achieve the exact opposite of what Berlin intended?\""
               }
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Turning Points, Disciplinary Sources & Extended Writing (Stages 4–5 • 50 mins)",
+            "title": "Lesson 2: Stages 4–5, Thinking Lab (p. 8) & Extended Writing (p. 9) (50 mins)",
+            "focus": "Stages 4–5 (The Algeciras Conference & German Diplomatic Isolation & The Second Moroccan Crisis: The Panther at Agadir & Mansion House), Imperial Crisis Living Graph: Africa & Morocco (p. 8) & Writing (p. 9)",
             "phases": [
               {
-                "time": "00–08m",
-                "label": "Part 1 Retrieval & Vocabulary Anchor",
-                "instruction": "Rapid recall of Lesson 1 Stages 1–3 (\"The Scramble for Africa & The Berlin Conference\" → \"The First Moroccan Crisis & The Landing at Tangier\") and core lesson vocabulary before completing the enquiry."
+                "phase": "Phase 1: Cornell Fold Check & Vocabulary Anchor (8 mins)",
+                "time": "8m",
+                "label": "Cornell Fold & Vocab Check",
+                "instruction": "Run a 2-minute fold-margin recall check on Workbook pp. 6–7 covering Stages 1–3 (The Scramble for Africa & The Berlin Conference, Kaiser Wilhelm II,\"Weltpolitik\" & \"A Place in the Sun\", The First Moroccan Crisis & The Landing at Tangier) and core Tier-3 terms before finishing the enquiry.",
+                "activity": "Run a 2-minute fold-margin recall check on Workbook pp. 6–7 covering Stages 1–3 (The Scramble for Africa & The Berlin Conference, Kaiser Wilhelm II,\"Weltpolitik\" & \"A Place in the Sun\", The First Moroccan Crisis & The Landing at Tangier) and core Tier-3 terms before finishing the enquiry."
               },
               {
-                "time": "08–24m",
-                "label": "Stages 4–5 & Sources C–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 (\"The Algeciras Conference & German Diplomatic Isolation\" and \"The Second Moroccan Crisis: The Panther at Agadir & Mansion House\") to complete the Verso spine, then interrogate Source C (Walter Crane, Imperial Federation Map of the World…), Source D (Kaiser Wilhelm II, Telegram from Tangier to…), Source E (David Lloyd George, The Mansion House Speech (21 July…) to weigh competing perspectives."
+                "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
+                "time": "14m",
+                "label": "Stages 4–5 & Sources C–E",
+                "instruction": "Read Stages 4–5 (The Algeciras Conference & German Diplomatic Isolation & The Second Moroccan Crisis: The Panther at Agadir & Mansion House) to complete Workbook pp. 6–7 plus the summary lines and unpack the \"Bismarck’s Caution vs Kaiser Wilhelm II’s Weltpolitik\" visual organiser, then compare Source C (Letter from Samuel Maharero to Hendrik Witbooi (1904)), Source D (Kaiser Wilhelm II, Telegram from Tangier to Chancellor Bülow (1905)), Source E (David Lloyd George, The Mansion House Speech (21 July 1911)).",
+                "activity": "Read Stages 4–5 (The Algeciras Conference & German Diplomatic Isolation & The Second Moroccan Crisis: The Panther at Agadir & Mansion House) to complete Workbook pp. 6–7 plus the summary lines and unpack the \"Bismarck’s Caution vs Kaiser Wilhelm II’s Weltpolitik\" visual organiser, then compare Source C (Letter from Samuel Maharero to Hendrik Witbooi (1904)), Source D (Kaiser Wilhelm II, Telegram from Tangier to Chancellor Bülow (1905)), Source E (David Lloyd George, The Mansion House Speech (21 July 1911))."
               },
               {
-                "time": "24–44m",
-                "label": "Recto Workbook Extended Writing",
-                "instruction": "Model using the Word Bank and Analytical Connectives, then have pupils complete their Recto writing task (Describe two features of the 1911 Agadir Crisis (Second Moroccan Crisis).)."
+                "phase": "Phase 3: Imperial Crisis Living Graph: Africa & Morocco (p. 8) (10 mins)",
+                "time": "10m",
+                "label": "Thinking Lab (p. 8)",
+                "instruction": "Complete Imperial Crisis Living Graph: Africa & Morocco (p. 8) facing pp. 6–7, weighing causal drivers and primary evidence directly on the worksheet before drafting.",
+                "activity": "Complete Imperial Crisis Living Graph: Africa & Morocco (p. 8) facing pp. 6–7, weighing causal drivers and primary evidence directly on the worksheet before drafting."
               },
               {
-                "time": "44–50m",
-                "label": "Tap-Tile Consolidation & Live Critique",
-                "instruction": "Review one pupil paragraph under the visualiser against the model answer and complete the end-of-lesson Tap-Tile Summary Cloze."
+                "phase": "Phase 4: Extended Writing (p. 9) & Consolidation (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 9)",
+                "instruction": "Write 2 PEEL paragraphs explaining how Weltpolitik and Moroccan Crises united Britain and France on Workbook p. 9 using notes from pp. 6–7 and p. 8, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Enquiry 6 Summative Canvas (pp. 26–27)).",
+                "activity": "Write 2 PEEL paragraphs explaining how Weltpolitik and Moroccan Crises united Britain and France on Workbook p. 9 using notes from pp. 6–7 and p. 8, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Enquiry 6 Summative Canvas (pp. 26–27))."
               }
             ]
           }
@@ -3547,52 +3583,70 @@
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • 50 mins)",
+            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • pp. 10–11) (50 mins)",
+            "focus": "The Two-Power Standard & British Maritime Survival, Admiral von Tirpitz, German Naval Laws & \"Risk Theory\", The Dreadnought Revolution: All-Big-Gun Technology • Open Cornell Notes (pp. 10–11) & Centrefold Bridge",
             "phases": [
               {
-                "time": "00–08m",
+                "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
+                "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "instruction": "Complete the 5-question Do Now starter retrieving last lesson (\"Imperial Rivalry, the Scramble for Africa & the Moroccan Crises (1884–1911)\": The Scramble for Africa & The Berlin Conference, Kaiser Wilhelm II,\"Weltpolitik\" & \"A Place in the Sun\", The First Moroccan Crisis & The Landing at Tangier) alongside earlier unit recall."
+                "instruction": "Complete the 5-question spaced Do Now retrieving Enquiry 2 (1884 Berlin Conference, Tangier 1905, Algeciras 1906, and Agadir 1911) (strictly zero pre-testing of today’s new content).",
+                "activity": "Complete the 5-question spaced Do Now retrieving Enquiry 2 (1884 Berlin Conference, Tangier 1905, Algeciras 1906, and Agadir 1911) (strictly zero pre-testing of today’s new content)."
               },
               {
-                "time": "08–28m",
-                "label": "Modelled Shared Reading & Verso Spine (Stages 1–3)",
-                "instruction": "Read Stages 1–3 (\"The Two-Power Standard & British Maritime Survival\", \"Admiral von Tirpitz, German Naval Laws & \"Risk Theory\"\", and \"The Dreadnought Revolution: All-Big-Gun Technology\") aloud or with 1.0x studio audio, guiding pupils to summarise each stage on their Verso Pupil Workbook spine."
+                "phase": "Phase 2: Shared Reading & Open Cornell Notes (pp. 10–11) (20 mins)",
+                "time": "20m",
+                "label": "Shared Reading & Cornell (pp. 10–11)",
+                "instruction": "Open Workbook pp. 10–11 and read Stages 1–3 (The Two-Power Standard & British Maritime Survival, Admiral von Tirpitz, German Naval Laws & \"Risk Theory\", The Dreadnought Revolution: All-Big-Gun Technology) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 10–11. Introduce or consolidate Sheet Centrefold (pp. 14–15) contrasting Anton von Werner’s Proclamation of the German Empire (1871) with Albert Bettannier’s La Tache Noire (1887) alongside the lesson narrative.",
+                "activity": "Open Workbook pp. 10–11 and read Stages 1–3 (The Two-Power Standard & British Maritime Survival, Admiral von Tirpitz, German Naval Laws & \"Risk Theory\", The Dreadnought Revolution: All-Big-Gun Technology) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 10–11. Introduce or consolidate Sheet Centrefold (pp. 14–15) contrasting Anton von Werner’s Proclamation of the German Empire (1871) with Albert Bettannier’s La Tache Noire (1887) alongside the lesson narrative."
               },
               {
-                "time": "28–44m",
-                "label": "Primary Source Investigation (Sources A–B)",
-                "instruction": "Unpack Source A (The Naval Defence Act 1889 (The Two-Power Standard,…) and Source B (The Second German Naval Law (Flottengesetz), Preamble…), cross-referencing contemporary details and provenance against Stages 1–3."
+                "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
+                "time": "14m",
+                "label": "Sources A–B Investigation",
+                "instruction": "Interrogate Source A (Rosa Luxemburg at Fechenheim, Frankfurt (September 1913)) and Source B (The Second German Naval Law (Flottengesetz), Preamble (1900)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source A (Rosa Luxemburg at Fechenheim, Frankfurt (September 1913)) and Source B (The Second German Naval Law (Flottengesetz), Preamble (1900)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
-                "time": "44–50m",
-                "label": "Formative Hinge Plenary",
-                "instruction": "Check whole-class understanding before Lesson 2 using the Hinge Question: \"Why did Great Britain consider maintaining a battlefleet twice the size of rival nations to be an existential necessity rather than an act of aggression?\""
+                "phase": "Phase 4: Class Discussion Check (8 mins)",
+                "time": "8m",
+                "label": "Class Discussion Check",
+                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why was launching HMS Dreadnought in February 1906 both a technological triumph and a strategic gamble that wiped out Britain's own numerical lead?\"",
+                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why was launching HMS Dreadnought in February 1906 both a technological triumph and a strategic gamble that wiped out Britain's own numerical lead?\""
               }
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Turning Points, Disciplinary Sources & Extended Writing (Stages 4–5 • 50 mins)",
+            "title": "Lesson 2: Stages 4–5, Thinking Lab (p. 12) & Extended Writing (p. 13) (50 mins)",
+            "focus": "Stages 4–5 (The 1909 Naval Panic: \"We Want Eight and We Won't Wait!\" & The Haldane Mission Failure & Strategic Redeployment), Clash of Historians (0–10 Judgement Bar): Who Drove the Naval Race? (p. 12) & Writing (p. 13)",
             "phases": [
               {
-                "time": "00–08m",
-                "label": "Part 1 Retrieval & Vocabulary Anchor",
-                "instruction": "Rapid recall of Lesson 1 Stages 1–3 (\"The Two-Power Standard & British Maritime Survival\" → \"The Dreadnought Revolution: All-Big-Gun Technology\") and core lesson vocabulary before completing the enquiry."
+                "phase": "Phase 1: Cornell Fold Check & Vocabulary Anchor (8 mins)",
+                "time": "8m",
+                "label": "Cornell Fold & Vocab Check",
+                "instruction": "Run a 2-minute fold-margin recall check on Workbook pp. 10–11 covering Stages 1–3 (The Two-Power Standard & British Maritime Survival, Admiral von Tirpitz, German Naval Laws & \"Risk Theory\", The Dreadnought Revolution: All-Big-Gun Technology) and core Tier-3 terms before finishing the enquiry.",
+                "activity": "Run a 2-minute fold-margin recall check on Workbook pp. 10–11 covering Stages 1–3 (The Two-Power Standard & British Maritime Survival, Admiral von Tirpitz, German Naval Laws & \"Risk Theory\", The Dreadnought Revolution: All-Big-Gun Technology) and core Tier-3 terms before finishing the enquiry."
               },
               {
-                "time": "08–24m",
-                "label": "Stages 4–5 & Sources C–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 (\"The 1909 Naval Panic: \"We Want Eight and We Won't Wait!\"\" and \"The Haldane Mission Failure & Strategic Redeployment\") to complete the Verso spine, then interrogate Source C (Admiral Sir John Fisher, Memorandum to the Admiralty…), Source D (L. M. Glackens, \"No Limit: A 1909 Cartoon on the…), Source E (British vs German Dreadnought Capital Ship Deliveries…) to weigh competing perspectives."
+                "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
+                "time": "14m",
+                "label": "Stages 4–5 & Sources C–E",
+                "instruction": "Read Stages 4–5 (The 1909 Naval Panic: \"We Want Eight and We Won't Wait!\" & The Haldane Mission Failure & Strategic Redeployment) to complete Workbook pp. 10–11 plus the summary lines and unpack the \"How the Anglo-German Naval Race Spiralled\" visual organiser, then compare Source C (Admiral Sir John Fisher, Memorandum to the Admiralty Board (1904)), Source D (L. M. Glackens, \"No Limit: A 1909 Cartoon on the Naval Race\" (Puck, 1909)), Source E (British vs German Dreadnought Capital Ship Deliveries (1906–1914)).",
+                "activity": "Read Stages 4–5 (The 1909 Naval Panic: \"We Want Eight and We Won't Wait!\" & The Haldane Mission Failure & Strategic Redeployment) to complete Workbook pp. 10–11 plus the summary lines and unpack the \"How the Anglo-German Naval Race Spiralled\" visual organiser, then compare Source C (Admiral Sir John Fisher, Memorandum to the Admiralty Board (1904)), Source D (L. M. Glackens, \"No Limit: A 1909 Cartoon on the Naval Race\" (Puck, 1909)), Source E (British vs German Dreadnought Capital Ship Deliveries (1906–1914))."
               },
               {
-                "time": "24–44m",
-                "label": "Recto Workbook Extended Writing",
-                "instruction": "Model using the Word Bank and Analytical Connectives, then have pupils complete their Recto writing task (Historical Interpretation: The Impact of the Naval Arms Race)."
+                "phase": "Phase 3: Clash of Historians (0–10 Judgement Bar): Who Drove the Naval Race? (p. 12) (10 mins)",
+                "time": "10m",
+                "label": "Thinking Lab (p. 12)",
+                "instruction": "Complete Clash of Historians (0–10 Judgement Bar): Who Drove the Naval Race? (p. 12) facing pp. 10–11, weighing causal drivers and primary evidence directly on the worksheet before drafting.",
+                "activity": "Complete Clash of Historians (0–10 Judgement Bar): Who Drove the Naval Race? (p. 12) facing pp. 10–11, weighing causal drivers and primary evidence directly on the worksheet before drafting."
               },
               {
-                "time": "44–50m",
-                "label": "Tap-Tile Consolidation & Live Critique",
-                "instruction": "Review one pupil paragraph under the visualiser against the model answer and complete the end-of-lesson Tap-Tile Summary Cloze."
+                "phase": "Phase 4: Extended Writing (p. 13) & Consolidation (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 13)",
+                "instruction": "Write 3-paragraph Judgement Essay on German Naval Laws vs British panic on Workbook p. 13 using notes from pp. 10–11 and p. 12, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Enquiry 6 Summative Canvas (pp. 26–27)).",
+                "activity": "Write 3-paragraph Judgement Essay on German Naval Laws vs British panic on Workbook p. 13 using notes from pp. 10–11 and p. 12, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Enquiry 6 Summative Canvas (pp. 26–27))."
               }
             ]
           }
@@ -5095,52 +5149,70 @@
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • 50 mins)",
+            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • pp. 16–17) (50 mins)",
+            "focus": "The Central European Bloc: Dual Alliance & Triple Alliance, The Counter-Alliance: Franco-Russian Alliance & Triple Entente, The \"Balkan Powder Keg\", Ottoman Decline & Pan-Slavism • Open Cornell Notes (pp. 16–17) & Centrefold Bridge",
             "phases": [
               {
-                "time": "00–08m",
+                "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
+                "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "instruction": "Complete the 5-question Do Now starter retrieving last lesson (\"The Anglo-German Naval Arms Race & HMS Dreadnought (1898–1914)\": The Two-Power Standard & British Maritime Survival, Admiral von Tirpitz, German Naval Laws & \"Risk Theory\", The Dreadnought Revolution: All-Big-Gun Technology) alongside earlier unit recall."
+                "instruction": "Complete the 5-question spaced Do Now retrieving Enquiry 3 (1889 Two-Power Standard, Tirpitz’s Navy Laws, 1906 HMS Dreadnought, and 1909 Naval Panic) (strictly zero pre-testing of today’s new content).",
+                "activity": "Complete the 5-question spaced Do Now retrieving Enquiry 3 (1889 Two-Power Standard, Tirpitz’s Navy Laws, 1906 HMS Dreadnought, and 1909 Naval Panic) (strictly zero pre-testing of today’s new content)."
               },
               {
-                "time": "08–28m",
-                "label": "Modelled Shared Reading & Verso Spine (Stages 1–3)",
-                "instruction": "Read Stages 1–3 (\"The Central European Bloc: Dual Alliance & Triple Alliance\", \"The Counter-Alliance: Franco-Russian Alliance & Triple Entente\", and \"The \"Balkan Powder Keg\", Ottoman Decline & Pan-Slavism\") aloud or with 1.0x studio audio, guiding pupils to summarise each stage on their Verso Pupil Workbook spine."
+                "phase": "Phase 2: Shared Reading & Open Cornell Notes (pp. 16–17) (20 mins)",
+                "time": "20m",
+                "label": "Shared Reading & Cornell (pp. 16–17)",
+                "instruction": "Open Workbook pp. 16–17 and read Stages 1–3 (The Central European Bloc: Dual Alliance & Triple Alliance, The Counter-Alliance: Franco-Russian Alliance & Triple Entente, The \"Balkan Powder Keg\", Ottoman Decline & Pan-Slavism) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 16–17. Introduce or consolidate Sheet Centrefold (pp. 14–15) contrasting Anton von Werner’s Proclamation of the German Empire (1871) with Albert Bettannier’s La Tache Noire (1887) alongside the lesson narrative.",
+                "activity": "Open Workbook pp. 16–17 and read Stages 1–3 (The Central European Bloc: Dual Alliance & Triple Alliance, The Counter-Alliance: Franco-Russian Alliance & Triple Entente, The \"Balkan Powder Keg\", Ottoman Decline & Pan-Slavism) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 16–17. Introduce or consolidate Sheet Centrefold (pp. 14–15) contrasting Anton von Werner’s Proclamation of the German Empire (1871) with Albert Bettannier’s La Tache Noire (1887) alongside the lesson narrative."
               },
               {
-                "time": "28–44m",
-                "label": "Primary Source Investigation (Sources A–B)",
-                "instruction": "Unpack Source A (The Dual Alliance Between Germany and Austria-Hungary…) and Source B (The Franco-Russian Military Convention (1892/1894)), cross-referencing contemporary details and provenance against Stages 1–3."
+                "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
+                "time": "14m",
+                "label": "Sources A–B Investigation",
+                "instruction": "Interrogate Source A (The Dual Alliance Between Germany and Austria-Hungary (1879)) and Source B (The Franco-Russian Military Convention (1892/1894)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source A (The Dual Alliance Between Germany and Austria-Hungary (1879)) and Source B (The Franco-Russian Military Convention (1892/1894)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
-                "time": "44–50m",
-                "label": "Formative Hinge Plenary",
-                "instruction": "Check whole-class understanding before Lesson 2 using the Hinge Question: \"Why did the Dual Alliance become dangerous to European peace once German chancellors stopped restraining Austrian foreign policy?\""
+                "phase": "Phase 4: Class Discussion Check (8 mins)",
+                "time": "8m",
+                "label": "Class Discussion Check",
+                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why did Russia's humiliating forced retreat during the 1908 Bosnian Annexation Crisis make general European war far more likely in July 1914?\"",
+                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why did Russia's humiliating forced retreat during the 1908 Bosnian Annexation Crisis make general European war far more likely in July 1914?\""
               }
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Turning Points, Disciplinary Sources & Extended Writing (Stages 4–5 • 50 mins)",
+            "title": "Lesson 2: Stages 4–5, Thinking Lab (p. 18) & Extended Writing (p. 19) (50 mins)",
+            "focus": "Stages 4–5 (The 1908 Bosnian Annexation Crisis & Russian Humiliation & The 1912–1913 Balkan Wars & The Pre-emptive War Urge), GIS Atlas & Primary Evidence Lab: Rival Alliance Blocs & Balkan Powder Keg (p. 18) & Writing (p. 19)",
             "phases": [
               {
-                "time": "00–08m",
-                "label": "Part 1 Retrieval & Vocabulary Anchor",
-                "instruction": "Rapid recall of Lesson 1 Stages 1–3 (\"The Central European Bloc: Dual Alliance & Triple Alliance\" → \"The \"Balkan Powder Keg\", Ottoman Decline & Pan-Slavism\") and core lesson vocabulary before completing the enquiry."
+                "phase": "Phase 1: Cornell Fold Check & Vocabulary Anchor (8 mins)",
+                "time": "8m",
+                "label": "Cornell Fold & Vocab Check",
+                "instruction": "Run a 2-minute fold-margin recall check on Workbook pp. 16–17 covering Stages 1–3 (The Central European Bloc: Dual Alliance & Triple Alliance, The Counter-Alliance: Franco-Russian Alliance & Triple Entente, The \"Balkan Powder Keg\", Ottoman Decline & Pan-Slavism) and core Tier-3 terms before finishing the enquiry.",
+                "activity": "Run a 2-minute fold-margin recall check on Workbook pp. 16–17 covering Stages 1–3 (The Central European Bloc: Dual Alliance & Triple Alliance, The Counter-Alliance: Franco-Russian Alliance & Triple Entente, The \"Balkan Powder Keg\", Ottoman Decline & Pan-Slavism) and core Tier-3 terms before finishing the enquiry."
               },
               {
-                "time": "08–24m",
-                "label": "Stages 4–5 & Sources C–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 (\"The 1908 Bosnian Annexation Crisis & Russian Humiliation\" and \"The 1912–1913 Balkan Wars & The Pre-emptive War Urge\") to complete the Verso spine, then interrogate Source C (Emperor Franz Joseph, Proclamation on the Annexation…), Source D (\"The Boiling Point\" (Punch, October 1912)), Source E (The German Schlieffen Plan (1905–1914)) to weigh competing perspectives."
+                "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
+                "time": "14m",
+                "label": "Stages 4–5 & Sources C–E",
+                "instruction": "Read Stages 4–5 (The 1908 Bosnian Annexation Crisis & Russian Humiliation & The 1912–1913 Balkan Wars & The Pre-emptive War Urge) to complete Workbook pp. 16–17 plus the summary lines and unpack the \"Triple Alliance vs Triple Entente\" visual organiser, then compare Source C (M. Edith Durham, The Struggle for Scutari (1914)), Source D (\"The Boiling Point\" (Punch, October 1912)), Source E (The German Schlieffen Plan (1905–1914)).",
+                "activity": "Read Stages 4–5 (The 1908 Bosnian Annexation Crisis & Russian Humiliation & The 1912–1913 Balkan Wars & The Pre-emptive War Urge) to complete Workbook pp. 16–17 plus the summary lines and unpack the \"Triple Alliance vs Triple Entente\" visual organiser, then compare Source C (M. Edith Durham, The Struggle for Scutari (1914)), Source D (\"The Boiling Point\" (Punch, October 1912)), Source E (The German Schlieffen Plan (1905–1914))."
               },
               {
-                "time": "24–44m",
-                "label": "Recto Workbook Extended Writing",
-                "instruction": "Model using the Word Bank and Analytical Connectives, then have pupils complete their Recto writing task (Write a narrative account analysing how crises in the Balkans between 1908 and 1913…)."
+                "phase": "Phase 3: GIS Atlas & Primary Evidence Lab: Rival Alliance Blocs & Balkan Powder Keg (p. 18) (10 mins)",
+                "time": "10m",
+                "label": "Thinking Lab (p. 18)",
+                "instruction": "Complete GIS Atlas & Primary Evidence Lab: Rival Alliance Blocs & Balkan Powder Keg (p. 18) facing pp. 16–17, weighing causal drivers and primary evidence directly on the worksheet before drafting.",
+                "activity": "Complete GIS Atlas & Primary Evidence Lab: Rival Alliance Blocs & Balkan Powder Keg (p. 18) facing pp. 16–17, weighing causal drivers and primary evidence directly on the worksheet before drafting."
               },
               {
-                "time": "44–50m",
-                "label": "Tap-Tile Consolidation & Live Critique",
-                "instruction": "Review one pupil paragraph under the visualiser against the model answer and complete the end-of-lesson Tap-Tile Summary Cloze."
+                "phase": "Phase 4: Extended Writing (p. 19) & Consolidation (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 19)",
+                "instruction": "Write 2 PEEL paragraphs explaining how alliances and Balkan crises made war more likely on Workbook p. 19 using notes from pp. 16–17 and p. 18, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Enquiry 6 Summative Canvas (pp. 26–27)).",
+                "activity": "Write 2 PEEL paragraphs explaining how alliances and Balkan crises made war more likely on Workbook p. 19 using notes from pp. 16–17 and p. 18, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Enquiry 6 Summative Canvas (pp. 26–27))."
               }
             ]
           }
@@ -5530,7 +5602,37 @@
               "studio_voice_label": "Franco-Russian Pact (1894)"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> At Russia’s Kronstadt harbour, French officers listened as a Tsarist band played the French national anthem, sealing the exact partnership Bismarck had feared. After Kaiser Wilhelm II dropped Germany’s Russian treaty, Paris sent huge loans east, financing Russian industrialisation and strategic military railways. In 1894, both powers signed the formal Franco-Russian Military Alliance.</p><p class=\"prose-p\">Meanwhile, German naval expansion persuaded Great Britain to end its traditional policy of Splendid Isolation, or staying clear of foreign pledges. Britain settled colonial disputes with France in the 1904 Entente Cordiale. A similar 1907 agreement with Russia over Asia united Britain, France, and Russia in the rival Triple Entente.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> At Russia’s Kronstadt harbour, French officers listened as a Tsarist band played the French national anthem, sealing the exact partnership Bismarck had feared. After Kaiser Wilhelm II dropped Germany’s Russian treaty, Paris sent huge loans east, financing Russian industrialisation and strategic military railways. In 1894, both powers signed the formal Franco-Russian Military Alliance.</p><p class=\"prose-p\">Meanwhile, German naval expansion persuaded Great Britain to end its traditional policy of Splendid Isolation, or staying clear of foreign pledges. Britain settled colonial disputes with France in the 1904 Entente Cordiale. A similar 1907 agreement with Russia over Asia united Britain, France, and Russia in the rival Triple Entente.</p>",
+          "concept_widget": {
+            "layout": "clash",
+            "placement": "stage",
+            "eyebrow": "Armed Blocs • 1879–1907",
+            "title": "Triple Alliance vs Triple Entente",
+            "sides": {
+              "a": "Triple Alliance (1879–1882)",
+              "b": "Triple Entente (1894–1907)"
+            },
+            "rows": [
+              {
+                "criterion": "Key Members",
+                "a": "Germany, Austria-Hungary, and Italy joined in the secret 1879 Dual Alliance and 1882 Triple Alliance.",
+                "b": "France, Russia, and Britain linked via the 1894 Franco-Russian Pact, 1904 Entente Cordiale, and 1907 Entente."
+              },
+              {
+                "criterion": "Core Purpose",
+                "a": "Bismarck sought mutual defence against Russia and security against a two-front European war.",
+                "b": "French loans built Russian military railways while German warships ended Britain’s Splendid Isolation."
+              },
+              {
+                "criterion": "Weak Links",
+                "a": "Italy wanted Austrian borderlands and switched sides to join the Allies in 1915.",
+                "b": "Britain signed colonial understandings rather than strict war treaties, creating doubt over whether London would fight."
+              }
+            ],
+            "outcome": "Two rival armed camps turned local clashes in the 1908 Bosnian Crisis and 1912–13 Balkan Wars into continental triggers.",
+            "discussion_prompt": "Did Britain’s vague diplomatic ententes help preserve peace or encourage risky gambles in Berlin and Vienna?",
+            "prose_hash": "ab8e8dee2a45"
+          }
         },
         {
           "act": 3,
@@ -6726,52 +6828,70 @@
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • 50 mins)",
+            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • pp. 20–21) (50 mins)",
+            "focus": "The Assassination of Franz Ferdinand in Sarajevo, The \"Blank Cheque\" & The Escalation of the Crisis, The Ten-Point Ultimatum & Declaration of War on Serbia • Open Cornell Notes (pp. 20–21)",
             "phases": [
               {
-                "time": "00–08m",
+                "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
+                "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "instruction": "Complete the 5-question Do Now starter retrieving last lesson (\"The Alliance Systems & the Balkan Powder Keg (1879–1913)\": The Central European Bloc: Dual Alliance & Triple Alliance, The Counter-Alliance: Franco-Russian Alliance & Triple Entente, The \"Balkan Powder Keg\", Ottoman Decline & Pan-Slavism) alongside earlier unit recall."
+                "instruction": "Complete the 5-question spaced Do Now retrieving Enquiry 4 (Triple Alliance vs Triple Entente, 1908 Bosnian Crisis, and 1912–13 Balkan Wars) (strictly zero pre-testing of today’s new content).",
+                "activity": "Complete the 5-question spaced Do Now retrieving Enquiry 4 (Triple Alliance vs Triple Entente, 1908 Bosnian Crisis, and 1912–13 Balkan Wars) (strictly zero pre-testing of today’s new content)."
               },
               {
-                "time": "08–28m",
-                "label": "Modelled Shared Reading & Verso Spine (Stages 1–3)",
-                "instruction": "Read Stages 1–3 (\"The Assassination of Franz Ferdinand in Sarajevo\", \"The \"Blank Cheque\" & The Escalation of the Crisis\", and \"The Ten-Point Ultimatum & Declaration of War on Serbia\") aloud or with 1.0x studio audio, guiding pupils to summarise each stage on their Verso Pupil Workbook spine."
+                "phase": "Phase 2: Shared Reading & Open Cornell Notes (pp. 20–21) (20 mins)",
+                "time": "20m",
+                "label": "Shared Reading & Cornell (pp. 20–21)",
+                "instruction": "Open Workbook pp. 20–21 and read Stages 1–3 (The Assassination of Franz Ferdinand in Sarajevo, The \"Blank Cheque\" & The Escalation of the Crisis, The Ten-Point Ultimatum & Declaration of War on Serbia) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 20–21.",
+                "activity": "Open Workbook pp. 20–21 and read Stages 1–3 (The Assassination of Franz Ferdinand in Sarajevo, The \"Blank Cheque\" & The Escalation of the Crisis, The Ten-Point Ultimatum & Declaration of War on Serbia) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 20–21."
               },
               {
-                "time": "28–44m",
-                "label": "Primary Source Investigation (Sources A–B)",
-                "instruction": "Unpack Source A (Motorcade Route and Assassination Site at the Latin…) and Source B (The German \"Blank Cheque\" to Austria-Hungary (6 July…), cross-referencing contemporary details and provenance against Stages 1–3."
+                "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
+                "time": "14m",
+                "label": "Sources A–B Investigation",
+                "instruction": "Interrogate Source A (Motorcade Route and Assassination Site at the Latin Bridge, Sarajevo (28 June 1914)) and Source B (The German \"Blank Cheque\" to Austria-Hungary (6 July 1914)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source A (Motorcade Route and Assassination Site at the Latin Bridge, Sarajevo (28 June 1914)) and Source B (The German \"Blank Cheque\" to Austria-Hungary (6 July 1914)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
-                "time": "44–50m",
-                "label": "Formative Hinge Plenary",
-                "instruction": "Check whole-class understanding before Lesson 2 using the Hinge Question: \"How did a series of administrative blunders and a wrong turn transform a bungled assassination plot into the catalyst for world war?\""
+                "phase": "Phase 4: Class Discussion Check (8 mins)",
+                "time": "8m",
+                "label": "Class Discussion Check",
+                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"At which point between 28 June and 4 August 1914 did a local Austro-Serbian clash turn into an unstoppable continental war—and why?\"",
+                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"At which point between 28 June and 4 August 1914 did a local Austro-Serbian clash turn into an unstoppable continental war—and why?\""
               }
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Turning Points, Disciplinary Sources & Extended Writing (Stages 4–5 • 50 mins)",
+            "title": "Lesson 2: Stages 4–5, Thinking Lab (p. 22) & Extended Writing (p. 23) (50 mins)",
+            "focus": "Stages 4–5 (Railway Mobilisation Schedules & The Domino Effect & The Schlieffen Plan, Belgian Neutrality & British Entry), 3-Tier Priority Pyramid: Why Did War Break Out in August 1914? (p. 22) & Writing (p. 23)",
             "phases": [
               {
-                "time": "00–08m",
-                "label": "Part 1 Retrieval & Vocabulary Anchor",
-                "instruction": "Rapid recall of Lesson 1 Stages 1–3 (\"The Assassination of Franz Ferdinand in Sarajevo\" → \"The Ten-Point Ultimatum & Declaration of War on Serbia\") and core lesson vocabulary before completing the enquiry."
+                "phase": "Phase 1: Cornell Fold Check & Vocabulary Anchor (8 mins)",
+                "time": "8m",
+                "label": "Cornell Fold & Vocab Check",
+                "instruction": "Run a 2-minute fold-margin recall check on Workbook pp. 20–21 covering Stages 1–3 (The Assassination of Franz Ferdinand in Sarajevo, The \"Blank Cheque\" & The Escalation of the Crisis, The Ten-Point Ultimatum & Declaration of War on Serbia) and core Tier-3 terms before finishing the enquiry.",
+                "activity": "Run a 2-minute fold-margin recall check on Workbook pp. 20–21 covering Stages 1–3 (The Assassination of Franz Ferdinand in Sarajevo, The \"Blank Cheque\" & The Escalation of the Crisis, The Ten-Point Ultimatum & Declaration of War on Serbia) and core Tier-3 terms before finishing the enquiry."
               },
               {
-                "time": "08–24m",
-                "label": "Stages 4–5 & Sources C–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 (\"Railway Mobilisation Schedules & The Domino Effect\" and \"The Schlieffen Plan, Belgian Neutrality & British Entry\") to complete the Verso spine, then interrogate Source C (The Austro-Hungarian Ultimatum to Serbia (23 July 1914)), Source D (Tsar Nicholas II, Imperial Ukase on Russian General…), Source E (Austro-Hungarian Police Mugshot of Gavrilo Princip…) to weigh competing perspectives."
+                "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
+                "time": "14m",
+                "label": "Stages 4–5 & Sources C–E",
+                "instruction": "Read Stages 4–5 (Railway Mobilisation Schedules & The Domino Effect & The Schlieffen Plan, Belgian Neutrality & British Entry) to complete Workbook pp. 20–21 plus the summary lines and unpack the \"Five Weeks from Sarajevo to World War\" visual organiser, then compare Source C (The Austro-Hungarian Ultimatum to Serbia (23 July 1914)), Source D (Jean Jaurès at Lyon-Vaise (25 July 1914)), Source E (Austro-Hungarian Police Mugshot of Gavrilo Princip (July 1914)).",
+                "activity": "Read Stages 4–5 (Railway Mobilisation Schedules & The Domino Effect & The Schlieffen Plan, Belgian Neutrality & British Entry) to complete Workbook pp. 20–21 plus the summary lines and unpack the \"Five Weeks from Sarajevo to World War\" visual organiser, then compare Source C (The Austro-Hungarian Ultimatum to Serbia (23 July 1914)), Source D (Jean Jaurès at Lyon-Vaise (25 July 1914)), Source E (Austro-Hungarian Police Mugshot of Gavrilo Princip (July 1914))."
               },
               {
-                "time": "24–44m",
-                "label": "Recto Workbook Extended Writing",
-                "instruction": "Model using the Word Bank and Analytical Connectives, then have pupils complete their Recto writing task (“The main cause of the First World War was alliance rivalries.” How far do you agre…)."
+                "phase": "Phase 3: 3-Tier Priority Pyramid: Why Did War Break Out in August 1914? (p. 22) (10 mins)",
+                "time": "10m",
+                "label": "Thinking Lab (p. 22)",
+                "instruction": "Complete 3-Tier Priority Pyramid: Why Did War Break Out in August 1914? (p. 22) facing pp. 20–21, weighing causal drivers and primary evidence directly on the worksheet before drafting.",
+                "activity": "Complete 3-Tier Priority Pyramid: Why Did War Break Out in August 1914? (p. 22) facing pp. 20–21, weighing causal drivers and primary evidence directly on the worksheet before drafting."
               },
               {
-                "time": "44–50m",
-                "label": "Tap-Tile Consolidation & Live Critique",
-                "instruction": "Review one pupil paragraph under the visualiser against the model answer and complete the end-of-lesson Tap-Tile Summary Cloze."
+                "phase": "Phase 4: Extended Writing (p. 23) & Consolidation (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 23)",
+                "instruction": "Write Balanced Judgement Essay weighing alliance rivalries vs July 1914 decisions on Workbook p. 23 using notes from pp. 20–21 and p. 22, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Enquiry 6 Summative Canvas (pp. 26–27)).",
+                "activity": "Write Balanced Judgement Essay weighing alliance rivalries vs July 1914 decisions on Workbook p. 23 using notes from pp. 20–21 and p. 22, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Enquiry 6 Summative Canvas (pp. 26–27))."
               }
             ]
           }
@@ -8199,52 +8319,70 @@
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • 50 mins)",
+            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • pp. 26–27) (50 mins)",
+            "focus": "Deconstructing the Question: \"Why Did War Break Out in 1914?\", Reason 1: German Unification, Bismarck & French Revanche, Reason 2: Imperial Rivalry & The Scramble for Africa • Open Cornell Notes (pp. 26–27)",
             "phases": [
               {
-                "time": "00–08m",
+                "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
+                "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "instruction": "Complete the 5-question Do Now starter retrieving last lesson (\"The July Crisis: Sarajevo to the Outbreak of War (June–August 1914)\": The Assassination of Franz Ferdinand in Sarajevo, The \"Blank Cheque\" & The Escalation of the Crisis, The Ten-Point Ultimatum & Declaration of War on Serbia) alongside earlier unit recall."
+                "instruction": "Complete the 5-question spaced Do Now retrieving Enquiries 1–5 (1871–1914 M-A-I-N causes and the 28 June–4 August 1914 July Crisis) (strictly zero pre-testing of today’s new content).",
+                "activity": "Complete the 5-question spaced Do Now retrieving Enquiries 1–5 (1871–1914 M-A-I-N causes and the 28 June–4 August 1914 July Crisis) (strictly zero pre-testing of today’s new content)."
               },
               {
-                "time": "08–28m",
-                "label": "Modelled Shared Reading & Verso Spine (Stages 1–3)",
-                "instruction": "Read Stages 1–3 (\"Deconstructing the Question: \"Why Did War Break Out in 1914?\"\", \"Reason 1: German Unification, Bismarck & French Revanche\", and \"Reason 2: Imperial Rivalry & The Scramble for Africa\") aloud or with 1.0x studio audio, guiding pupils to summarise each stage on their Verso Pupil Workbook spine."
+                "phase": "Phase 2: Shared Reading & Open Cornell Notes (pp. 26–27) (20 mins)",
+                "time": "20m",
+                "label": "Shared Reading & Cornell (pp. 26–27)",
+                "instruction": "Open Workbook pp. 26–27 and read Stages 1–3 (Deconstructing the Question: \"Why Did War Break Out in 1914?\", Reason 1: German Unification, Bismarck & French Revanche, Reason 2: Imperial Rivalry & The Scramble for Africa) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 26–27.",
+                "activity": "Open Workbook pp. 26–27 and read Stages 1–3 (Deconstructing the Question: \"Why Did War Break Out in 1914?\", Reason 1: German Unification, Bismarck & French Revanche, Reason 2: Imperial Rivalry & The Scramble for Africa) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 26–27."
               },
               {
-                "time": "28–44m",
-                "label": "Primary Source Investigation (Sources A–B)",
-                "instruction": "Unpack Source A (Admiral Georg Alexander von Müller, The Imperial War…) and Source B (Christopher Clark, The Sleepwalkers: How Europe Went…), cross-referencing contemporary details and provenance against Stages 1–3."
+                "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
+                "time": "14m",
+                "label": "Sources A–B Investigation",
+                "instruction": "Interrogate Source A (Admiral Georg Alexander von Müller, The Imperial War Council (8 December 1912)) and Source B (Christopher Clark, The Sleepwalkers: How Europe Went to War in 1914 (2012)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source A (Admiral Georg Alexander von Müller, The Imperial War Council (8 December 1912)) and Source B (Christopher Clark, The Sleepwalkers: How Europe Went to War in 1914 (2012)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
-                "time": "44–50m",
-                "label": "Formative Hinge Plenary",
-                "instruction": "Check whole-class understanding before Lesson 2 using the Hinge Question: \"How does Müller's diary support the argument that German military leaders welcomed the July 1914 crisis as the ideal opportunity for a pre-emptive strike?\""
+                "phase": "Phase 4: Class Discussion Check (8 mins)",
+                "time": "8m",
+                "label": "Class Discussion Check",
+                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"In a PEEL paragraph on why war broke out in 1914, what is the difference between listing facts from 1871–1914 and explaining the causal mechanism ('because / therefore')?\"",
+                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"In a PEEL paragraph on why war broke out in 1914, what is the difference between listing facts from 1871–1914 and explaining the causal mechanism ('because / therefore')?\""
               }
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Turning Points, Disciplinary Sources & Extended Writing (Stages 4–5 • 50 mins)",
+            "title": "Lesson 2: Stages 4–5, Thinking Lab (p. 26) & Extended Writing (p. 27) (50 mins)",
+            "focus": "Stages 4–5 (Reason 3: The Anglo-German Naval Arms Race & HMS Dreadnought & Reason 4: Rival Alliances & The Sarajevo Assassination), Enquiry 6 Assessment Prep: Three-PEEL Essay Plan (p. 26) & Writing (p. 27)",
             "phases": [
               {
-                "time": "00–08m",
-                "label": "Part 1 Retrieval & Vocabulary Anchor",
-                "instruction": "Rapid recall of Lesson 1 Stages 1–3 (\"Deconstructing the Question: \"Why Did War Break Out in 1914?\"\" → \"Reason 2: Imperial Rivalry & The Scramble for Africa\") and core lesson vocabulary before completing the enquiry."
+                "phase": "Phase 1: Cornell Fold Check & Vocabulary Anchor (8 mins)",
+                "time": "8m",
+                "label": "Cornell Fold & Vocab Check",
+                "instruction": "Run a 2-minute fold-margin recall check on Workbook pp. 26–27 covering Stages 1–3 (Deconstructing the Question: \"Why Did War Break Out in 1914?\", Reason 1: German Unification, Bismarck & French Revanche, Reason 2: Imperial Rivalry & The Scramble for Africa) and core Tier-3 terms before finishing the enquiry.",
+                "activity": "Run a 2-minute fold-margin recall check on Workbook pp. 26–27 covering Stages 1–3 (Deconstructing the Question: \"Why Did War Break Out in 1914?\", Reason 1: German Unification, Bismarck & French Revanche, Reason 2: Imperial Rivalry & The Scramble for Africa) and core Tier-3 terms before finishing the enquiry."
               },
               {
-                "time": "08–24m",
-                "label": "Stages 4–5 & Sources C–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 (\"Reason 3: The Anglo-German Naval Arms Race & HMS Dreadnought\" and \"Reason 4: Rival Alliances & The Sarajevo Assassination\") to complete the Verso spine, then interrogate Source C (Fritz Fischer, Germany's Aims in the First World War…), Source D (Prime Minister H. H. Asquith, Letter to Venetia…), Source E (The Causal Chain of the July Crisis (28 June – 4…) to weigh competing perspectives."
+                "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
+                "time": "14m",
+                "label": "Stages 4–5 & Sources C–E",
+                "instruction": "Read Stages 4–5 (Reason 3: The Anglo-German Naval Arms Race & HMS Dreadnought & Reason 4: Rival Alliances & The Sarajevo Assassination) to complete Workbook pp. 26–27 plus the summary lines and unpack the \"How M-A-I-N Forces Combined in 1914\" visual organiser, then compare Source C (Fritz Fischer, Germany's Aims in the First World War (1961)), Source D (Bertha von Suttner, Nobel Peace Prize Lecture (18 April 1906)), Source E (The Causal Chain of the July Crisis (28 June – 4 August 1914)).",
+                "activity": "Read Stages 4–5 (Reason 3: The Anglo-German Naval Arms Race & HMS Dreadnought & Reason 4: Rival Alliances & The Sarajevo Assassination) to complete Workbook pp. 26–27 plus the summary lines and unpack the \"How M-A-I-N Forces Combined in 1914\" visual organiser, then compare Source C (Fritz Fischer, Germany's Aims in the First World War (1961)), Source D (Bertha von Suttner, Nobel Peace Prize Lecture (18 April 1906)), Source E (The Causal Chain of the July Crisis (28 June – 4 August 1914))."
               },
               {
-                "time": "24–44m",
-                "label": "Recto Workbook Extended Writing",
-                "instruction": "Model using the Word Bank and Analytical Connectives, then have pupils complete their Recto writing task (Extended Enquiry Essay • Causal Explanation (3 Paragraphs • 30 mins))."
+                "phase": "Phase 3: Enquiry 6 Assessment Prep: Three-PEEL Essay Plan (p. 26) (10 mins)",
+                "time": "10m",
+                "label": "Thinking Lab (p. 26)",
+                "instruction": "Complete Enquiry 6 Assessment Prep: Three-PEEL Essay Plan (p. 26) facing pp. 26–27, weighing causal drivers and primary evidence directly on the worksheet before drafting.",
+                "activity": "Complete Enquiry 6 Assessment Prep: Three-PEEL Essay Plan (p. 26) facing pp. 26–27, weighing causal drivers and primary evidence directly on the worksheet before drafting."
               },
               {
-                "time": "44–50m",
-                "label": "Tap-Tile Consolidation & Live Critique",
-                "instruction": "Review one pupil paragraph under the visualiser against the model answer and complete the end-of-lesson Tap-Tile Summary Cloze."
+                "phase": "Phase 4: Extended Writing (p. 27) & Consolidation (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 27)",
+                "instruction": "Write Extended Summative Draft & Teacher Marking Canvas (p. 27) on Workbook p. 27 using notes from pp. 26–27 and p. 26, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Enquiry 6 Summative Canvas (pp. 26–27)).",
+                "activity": "Write Extended Summative Draft & Teacher Marking Canvas (p. 27) on Workbook p. 27 using notes from pp. 26–27 and p. 26, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Enquiry 6 Summative Canvas (pp. 26–27))."
               }
             ]
           }

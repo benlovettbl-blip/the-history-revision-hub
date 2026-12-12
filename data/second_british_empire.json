@@ -217,54 +217,72 @@
       "teacher_notes": {
         "primer": "This lesson investigates the dual engines of British imperial supremacy in the 19th century: commercial mercantilism (driven by corporate chartered monopolies like the East India Company) and state industrial naval power (centred at Portsmouth Royal Dockyard). Challenges pupils to evaluate whether the British Empire was built primarily on technological and commercial enterprise or on military force, gunboat diplomacy, and the deliberate de-industrialisation of colonised economies like India.",
         "delivery_plan": {
-          "format": "2-Lesson Enquiry Sequence (2x 50 mins) or 100-min Double Period",
+          "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "title": "Lesson 1: Immersion, Maritime Power & Imperial Expansion (50 mins)",
+            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • pp. 2–3) (50 mins)",
+            "focus": "Mercantilism & The Closed Imperial Economy, The Battle of Trafalgar & Ocean Dominance, Portsmouth Royal Dockyard: Industrial Engine of Empire • Open Cornell Notes (pp. 2–3)",
             "phases": [
               {
-                "time": "00–10m",
-                "label": "Hook & Prior Retrieval",
-                "instruction": "Display Source A (Walter Crane’s 1886 Imperial Federation Map). Connect imperial trade networks with prior recall of industrial raw materials (cotton, coal, iron)."
+                "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
+                "time": "8m",
+                "label": "Spaced Retrieval Starter",
+                "instruction": "Complete the 5-question spaced Do Now retrieving First British Empire maritime trade, loss of the Thirteen Colonies (1783), and iron/steam breakthroughs (strictly zero pre-testing of today’s new content).",
+                "activity": "Complete the 5-question spaced Do Now retrieving First British Empire maritime trade, loss of the Thirteen Colonies (1783), and iron/steam breakthroughs (strictly zero pre-testing of today’s new content)."
               },
               {
-                "time": "10–30m",
-                "label": "Modelled Shared Reading",
-                "instruction": "Read Blocks 1 & 2 together with prosody tracking. Pause at Block 1 to interrogate mercantilist triangular trade and corporate monopoly governance under the East India Company."
+                "phase": "Phase 2: Shared Reading & Open Cornell Notes (pp. 2–3) (20 mins)",
+                "time": "20m",
+                "label": "Shared Reading & Cornell (pp. 2–3)",
+                "instruction": "Open Workbook pp. 2–3 and model Stage 1 worked shorthand lines 1–3 on the board; read Stages 1–3 (Mercantilism & The Closed Imperial Economy, The Battle of Trafalgar & Ocean Dominance, Portsmouth Royal Dockyard: Industrial Engine of Empire) aloud, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 2–3.",
+                "activity": "Open Workbook pp. 2–3 and model Stage 1 worked shorthand lines 1–3 on the board; read Stages 1–3 (Mercantilism & The Closed Imperial Economy, The Battle of Trafalgar & Ocean Dominance, Portsmouth Royal Dockyard: Industrial Engine of Empire) aloud, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 2–3."
               },
               {
-                "time": "30–45m",
-                "label": "Archival & Technological Analysis",
-                "instruction": "Study Source B (Portsmouth Dockyard and HMS Warrior). Analyse how Marc Brunel’s automated block mills and steam ironclads enforced global gunboat diplomacy and enforced global naval supremacy while Source E reveals the harsh discipline endured by ordinary sailors below decks."
+                "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
+                "time": "14m",
+                "label": "Sources A–B Investigation",
+                "instruction": "Interrogate Source A (Walter Crane, Imperial Federation Map of the World (1886)) and Source B (HMS Warrior at Portsmouth Royal Dockyard (1860)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source A (Walter Crane, Imperial Federation Map of the World (1886)) and Source B (HMS Warrior at Portsmouth Royal Dockyard (1860)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
-                "time": "45–50m",
-                "label": "Formative Hinge Plenary",
-                "instruction": "Conduct check for understanding on Hinge Question 2: How did Portsmouth Dockyard’s industrial automation transform Britain from an island kingdom into a global naval hegemon?"
+                "phase": "Phase 4: Class Discussion Check (8 mins)",
+                "time": "8m",
+                "label": "Class Discussion Check",
+                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why couldn't Britain maintain a global trading empire after 1805 with wooden sailing ships alone—and how did Portsmouth Royal Dockyard keep the Royal Navy ahead of every rival?\"",
+                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why couldn't Britain maintain a global trading empire after 1805 with wooden sailing ships alone—and how did Portsmouth Royal Dockyard keep the Royal Navy ahead of every rival?\""
               }
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Corporate Conquest, Historical Balance & Extended Writing (50 mins)",
+            "title": "Lesson 2: Stages 4–5, Thinking Lab (p. 4) & Extended Writing (p. 5) (50 mins)",
+            "focus": "Stages 4–5 (HMS Warrior & The Ironclad Revolution & The Two-Power Standard & Victorian Naval Deterrence), Causal Weighing Pie: What Powered the Second British Empire? (p. 4) & Writing (p. 5)",
             "phases": [
               {
-                "time": "00–10m",
-                "label": "Spaced Retrieval & Vocab Anchor",
-                "instruction": "Complete retrieval Do Now in printed workbook. Review vocabulary: Mercantilism vs. Free-Trade Imperialism."
+                "phase": "Phase 1: Cornell Fold Check & Vocabulary Anchor (8 mins)",
+                "time": "8m",
+                "label": "Cornell Fold & Vocab Check",
+                "instruction": "Run a 2-minute fold-margin recall check on Workbook pp. 2–3 covering Stages 1–3 (Mercantilism & The Closed Imperial Economy, The Battle of Trafalgar & Ocean Dominance, Portsmouth Royal Dockyard: Industrial Engine of Empire) and core Tier-3 terms before finishing the enquiry.",
+                "activity": "Run a 2-minute fold-margin recall check on Workbook pp. 2–3 covering Stages 1–3 (Mercantilism & The Closed Imperial Economy, The Battle of Trafalgar & Ocean Dominance, Portsmouth Royal Dockyard: Industrial Engine of Empire) and core Tier-3 terms before finishing the enquiry."
               },
               {
-                "time": "10–25m",
-                "label": "Shared Reading & Historical Debate",
-                "instruction": "Read Acts 3 & 4. Debate the competing historical interpretations: Was the British Empire built on commercial enterprise or coercive military violence and colonial de-industrialisation?"
+                "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
+                "time": "14m",
+                "label": "Stages 4–5 & Sources C–E",
+                "instruction": "Read Stages 4–5 (HMS Warrior & The Ironclad Revolution & The Two-Power Standard & Victorian Naval Deterrence) to complete Workbook pp. 2–3 plus the summary lines and unpack the \"How Mercantilism and the Navigation Acts Worked\" visual organiser, then compare Source C (The Navigation Act (1660)), Source D (Vice-Admiral Cuthbert Collingwood’s Trafalgar Dispatch (22 October 1805)), Source E (William Robinson (\"Jack Nastyface\"), Nautical Economy (1836)).",
+                "activity": "Read Stages 4–5 (HMS Warrior & The Ironclad Revolution & The Two-Power Standard & Victorian Naval Deterrence) to complete Workbook pp. 2–3 plus the summary lines and unpack the \"How Mercantilism and the Navigation Acts Worked\" visual organiser, then compare Source C (The Navigation Act (1660)), Source D (Vice-Admiral Cuthbert Collingwood’s Trafalgar Dispatch (22 October 1805)), Source E (William Robinson (\"Jack Nastyface\"), Nautical Economy (1836))."
               },
               {
-                "time": "25–45m",
-                "label": "Workbook Application (Pages 10–11)",
-                "instruction": "Pupils complete the Imperial Power Dual-Mechanism Matrix (Task 4) and 18-line PEEL extended writing evaluation using the Gold Criteria Strip on Page 11."
+                "phase": "Phase 3: Causal Weighing Pie: What Powered the Second British Empire? (p. 4) (10 mins)",
+                "time": "10m",
+                "label": "Thinking Lab (p. 4)",
+                "instruction": "Complete Causal Weighing Pie: What Powered the Second British Empire? (p. 4) facing pp. 2–3, weighing causal drivers and primary evidence directly on the worksheet before drafting.",
+                "activity": "Complete Causal Weighing Pie: What Powered the Second British Empire? (p. 4) facing pp. 2–3, weighing causal drivers and primary evidence directly on the worksheet before drafting."
               },
               {
-                "time": "45–50m",
-                "label": "Live Exemplar Debrief",
-                "instruction": "Visualiser critique of student writing evaluating the relative roles of technological innovation versus military conquest in sustaining the empire."
+                "phase": "Phase 4: Extended Writing (p. 5) & Consolidation (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 5)",
+                "instruction": "Write KS3 PEEL explanation on naval supremacy and Portsmouth Dockyard on Workbook p. 5 using notes from pp. 2–3 and p. 4, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Synthesis Canvas (pp. 26–27)).",
+                "activity": "Write KS3 PEEL explanation on naval supremacy and Portsmouth Dockyard on Workbook p. 5 using notes from pp. 2–3 and p. 4, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Synthesis Canvas (pp. 26–27))."
               }
             ]
           }
@@ -1561,52 +1579,70 @@
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "title": "Lesson 1: From Plassey & the Diwani to the Lancashire Cotton Reversal (50 mins)",
+            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • pp. 6–7) (50 mins)",
+            "focus": "Mughal India: The World’s Textile Workshop, The Protectionist Calico Acts, The 1765 Diwani of Bengal: Tax Extraction Reverses the Flow • Open Cornell Notes (pp. 6–7)",
             "phases": [
               {
-                "time": "00–08m",
+                "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
+                "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "instruction": "Retrieve Enquiry 1 prior knowledge (mercantilism, Portsmouth Dockyard block mills, HMS Warrior, and Royal Navy trade protection—zero testing of new Bengal terms)."
+                "instruction": "Complete the 5-question spaced Do Now retrieving Enquiry 1 (Mercantilism, Trafalgar 1805, Portsmouth block mills, and HMS Warrior) (strictly zero pre-testing of today’s new content).",
+                "activity": "Complete the 5-question spaced Do Now retrieving Enquiry 1 (Mercantilism, Trafalgar 1805, Portsmouth block mills, and HMS Warrior) (strictly zero pre-testing of today’s new content)."
               },
               {
-                "time": "08–28m",
-                "label": "Shared Reading & Chronology Spine (Stages 1–3)",
-                "instruction": "Read Stages 1–3 together, tracing Mughal Bengal’s pre-1757 textile wealth, Plassey & the 1765 Diwani tax grant, and how British tariffs plus spinning mules reversed the cotton trade."
+                "phase": "Phase 2: Shared Reading & Open Cornell Notes (pp. 6–7) (20 mins)",
+                "time": "20m",
+                "label": "Shared Reading & Cornell (pp. 6–7)",
+                "instruction": "Open Workbook pp. 6–7 and read Stages 1–3 (Mughal India: The World’s Textile Workshop, The Protectionist Calico Acts, The 1765 Diwani of Bengal: Tax Extraction Reverses the Flow) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 6–7.",
+                "activity": "Open Workbook pp. 6–7 and read Stages 1–3 (Mughal India: The World’s Textile Workshop, The Protectionist Calico Acts, The 1765 Diwani of Bengal: Tax Extraction Reverses the Flow) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 6–7."
               },
               {
-                "time": "28–44m",
-                "label": "Primary Source Investigation (Sources A–C)",
-                "instruction": "Interrogate Benjamin West’s 1795 Diwani painting (Source A), a surviving Dhaka muslin jamdani sari (Source B), and the 1721 Calico Act (Source C)."
+                "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
+                "time": "14m",
+                "label": "Sources A–B Investigation",
+                "instruction": "Interrogate Source A (Benjamin West, Shah Alam Conveying the Grant of the Diwani to Lord Clive (1795)) and Source B (Dhaka Muslin Jamdani Sari (19th–Early 20th Century, Met Museum)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source A (Benjamin West, Shah Alam Conveying the Grant of the Diwani to Lord Clive (1795)) and Source B (Dhaka Muslin Jamdani Sari (19th–Early 20th Century, Met Museum)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
-                "time": "44–50m",
-                "label": "Formative Hinge Check",
-                "instruction": "Oral check using Source C’s Hinge Question: Why does the 1721 Calico Act challenge the claim that Lancashire won through free competition alone?"
+                "phase": "Phase 4: Class Discussion Check (8 mins)",
+                "time": "8m",
+                "label": "Class Discussion Check",
+                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"In 1700 India produced over a quarter of the world's textiles—so how did British laws and Lancashire steam mills turn Bengal from the world's cloth workshop into a raw-cotton supplier by 1840?\"",
+                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"In 1700 India produced over a quarter of the world's textiles—so how did British laws and Lancashire steam mills turn Bengal from the world's cloth workshop into a raw-cotton supplier by 1840?\""
               }
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Dhaka’s Collapse, Economic Drain & Extended Writing (50 mins)",
+            "title": "Lesson 2: Stages 4–5, Thinking Lab (p. 8) & Extended Writing (p. 9) (50 mins)",
+            "focus": "Stages 4–5 (Lancashire Steam Mills & Unequal Tariffs & The Devastation of Handloom Weavers & Bentinck’s Lament), Cause Ranking Pyramid: Why Did India’s Handloom Industry Collapse? (p. 8) & Writing (p. 9)",
             "phases": [
               {
-                "time": "00–08m",
-                "label": "Spaced Retrieval & Vocabulary Check",
-                "instruction": "Retrieve Part 1 concepts (Nawab Siraj ud-Daulah, 1765 Diwani, Calico Acts) alongside synoptic First British Empire trade links."
+                "phase": "Phase 1: Cornell Fold Check & Vocabulary Anchor (8 mins)",
+                "time": "8m",
+                "label": "Cornell Fold & Vocab Check",
+                "instruction": "Run a 2-minute fold-margin recall check on Workbook pp. 6–7 covering Stages 1–3 (Mughal India: The World’s Textile Workshop, The Protectionist Calico Acts, The 1765 Diwani of Bengal: Tax Extraction Reverses the Flow) and core Tier-3 terms before finishing the enquiry.",
+                "activity": "Run a 2-minute fold-margin recall check on Workbook pp. 6–7 covering Stages 1–3 (Mughal India: The World’s Textile Workshop, The Protectionist Calico Acts, The 1765 Diwani of Bengal: Tax Extraction Reverses the Flow) and core Tier-3 terms before finishing the enquiry."
               },
               {
-                "time": "08–22m",
-                "label": "Stages 4–5 & Sources D–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 on the collapse of Dhaka muslin and raw-cotton dependency, comparing the 1775 Bengali weavers’ petition (Source D) with Bentinck’s 1834 minute (Source E)."
+                "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
+                "time": "14m",
+                "label": "Stages 4–5 & Sources C–E",
+                "instruction": "Read Stages 4–5 (Lancashire Steam Mills & Unequal Tariffs & The Devastation of Handloom Weavers & Bentinck’s Lament) to complete Workbook pp. 6–7 plus the summary lines and unpack the \"How Bengal’s Textile Crown Was Broken\" visual organiser, then compare Source C (The British Calico Act (1721)), Source D (Petition from the Weavers of Dacca and Santipore to the East India Company (1775)), Source E (Governor-General Lord William Bentinck's Minute (1834)).",
+                "activity": "Read Stages 4–5 (Lancashire Steam Mills & Unequal Tariffs & The Devastation of Handloom Weavers & Bentinck’s Lament) to complete Workbook pp. 6–7 plus the summary lines and unpack the \"How Bengal’s Textile Crown Was Broken\" visual organiser, then compare Source C (The British Calico Act (1721)), Source D (Petition from the Weavers of Dacca and Santipore to the East India Company (1775)), Source E (Governor-General Lord William Bentinck's Minute (1834))."
               },
               {
-                "time": "22–44m",
-                "label": "Pupil Workbook Extended Writing",
-                "instruction": "Complete the Verso 5-Stage Chronology Spine and Recto causal explanation analysing how East India Company rule and British industrial policy transformed India’s economy."
+                "phase": "Phase 3: Cause Ranking Pyramid: Why Did India’s Handloom Industry Collapse? (p. 8) (10 mins)",
+                "time": "10m",
+                "label": "Thinking Lab (p. 8)",
+                "instruction": "Complete Cause Ranking Pyramid: Why Did India’s Handloom Industry Collapse? (p. 8) facing pp. 6–7, weighing causal drivers and primary evidence directly on the worksheet before drafting.",
+                "activity": "Complete Cause Ranking Pyramid: Why Did India’s Handloom Industry Collapse? (p. 8) facing pp. 6–7, weighing causal drivers and primary evidence directly on the worksheet before drafting."
               },
               {
-                "time": "44–50m",
-                "label": "Live Exemplar & Plenary Review",
-                "instruction": "Project one pupil paragraph under the visualiser to check explicit causal links between political control (the Diwani), unequal tariffs, and weaver unemployment."
+                "phase": "Phase 4: Extended Writing (p. 9) & Consolidation (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 9)",
+                "instruction": "Write KS3 PEEL explanation on Indian de-industrialisation (1757–1850) on Workbook p. 9 using notes from pp. 6–7 and p. 8, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Synthesis Canvas (pp. 26–27)).",
+                "activity": "Write KS3 PEEL explanation on Indian de-industrialisation (1757–1850) on Workbook p. 9 using notes from pp. 6–7 and p. 8, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Synthesis Canvas (pp. 26–27))."
               }
             ]
           }
@@ -2912,52 +2948,70 @@
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "title": "Lesson 1: Doctrine of Lapse, Enfield Cartridges & Rebellion Across Northern India (50 mins)",
+            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • pp. 10–11) (50 mins)",
+            "focus": "The Doctrine of Lapse & Territorial Annexations, The Greased Enfield Cartridges & Religious Alarm, The Meerut Mutiny & The March on Delhi • Open Cornell Notes (pp. 10–11) & Centrefold Bridge",
             "phases": [
               {
-                "time": "00–08m",
+                "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
+                "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "instruction": "Retrieve Enquiry 2 prior knowledge (1757 Plassey, 1765 Bengal Diwani, Calico Acts, and collapse of Dhaka handloom weaving—zero testing of 1857 events)."
+                "instruction": "Complete the 5-question spaced Do Now retrieving Enquiry 2 (1765 Bengal Diwani, 1721 Calico Act, 70% tariffs, and Dhaka weaving collapse) (strictly zero pre-testing of today’s new content).",
+                "activity": "Complete the 5-question spaced Do Now retrieving Enquiry 2 (1765 Bengal Diwani, 1721 Calico Act, 70% tariffs, and Dhaka weaving collapse) (strictly zero pre-testing of today’s new content)."
               },
               {
-                "time": "08–28m",
-                "label": "Shared Reading & Chronology Spine (Stages 1–3)",
-                "instruction": "Read Stages 1–3 together, linking Dalhousie’s Doctrine of Lapse and Awadh’s annexation to the Meerut outbreak (10 May 1857), the march on Bahadur Shah Zafar’s Delhi, and Rani Lakshmibai’s defence of Jhansi."
+                "phase": "Phase 2: Shared Reading & Open Cornell Notes (pp. 10–11) (20 mins)",
+                "time": "20m",
+                "label": "Shared Reading & Cornell (pp. 10–11)",
+                "instruction": "Open Workbook pp. 10–11 and read Stages 1–3 (The Doctrine of Lapse & Territorial Annexations, The Greased Enfield Cartridges & Religious Alarm, The Meerut Mutiny & The March on Delhi) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 10–11. Introduce or consolidate Sheet Centrefold (pp. 14–15) contrasting Spiridione Roma’s The East Offering its Riches to Britannia (1778) with Illustrated London News Famine Relief at Bellary, Madras (1877) alongside the lesson narrative.",
+                "activity": "Open Workbook pp. 10–11 and read Stages 1–3 (The Doctrine of Lapse & Territorial Annexations, The Greased Enfield Cartridges & Religious Alarm, The Meerut Mutiny & The March on Delhi) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 10–11. Introduce or consolidate Sheet Centrefold (pp. 14–15) contrasting Spiridione Roma’s The East Offering its Riches to Britannia (1778) with Illustrated London News Famine Relief at Bellary, Madras (1877) alongside the lesson narrative."
               },
               {
-                "time": "28–44m",
-                "label": "Primary Source Investigation (Sources A–C)",
-                "instruction": "Interrogate the March 1857 Barrackpore cartridge deposition (Source A), the warrior portrait of Rani Lakshmibai (Source B), and the cross-community appeals of the Azamgarh Proclamation (Source C)."
+                "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
+                "time": "14m",
+                "label": "Sources A–B Investigation",
+                "instruction": "Interrogate Source A (Sepoy Grievance over the Greased Enfield Cartridges (Barrackpore, March 1857)) and Source B (Contemporary Portrait of Rani Lakshmibai of Jhansi (c. 1857)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source A (Sepoy Grievance over the Greased Enfield Cartridges (Barrackpore, March 1857)) and Source B (Contemporary Portrait of Rani Lakshmibai of Jhansi (c. 1857)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
-                "time": "44–50m",
-                "label": "Formative Hinge Check",
-                "instruction": "Check understanding via Source C’s Hinge Question: How does the Azamgarh Proclamation challenge the British label of a purely military \"Sepoy Mutiny\"?"
+                "phase": "Phase 4: Class Discussion Check (8 mins)",
+                "time": "8m",
+                "label": "Class Discussion Check",
+                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Were the greased Pattern 1853 Enfield rifle cartridges the REAL cause of the 1857 Indian Rebellion, or merely the spark that lit a barrel of gunpowder stacked up by Lord Dalhousie?\"",
+                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Were the greased Pattern 1853 Enfield rifle cartridges the REAL cause of the 1857 Indian Rebellion, or merely the spark that lit a barrel of gunpowder stacked up by Lord Dalhousie?\""
               }
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Suppression, Abolition of the Company & Birth of the British Raj (50 mins)",
+            "title": "Lesson 2: Stages 4–5, Thinking Lab (p. 12) & Extended Writing (p. 13) (50 mins)",
+            "focus": "Stages 4–5 (Rani Lakshmibai & The Heroic Stand at Jhansi & The Government of India Act 1858: The British Raj), Living Tension Graph: Escalation to the 1857 Indian Rebellion (p. 12) & Writing (p. 13)",
             "phases": [
               {
-                "time": "00–08m",
-                "label": "Spaced Retrieval & Vocabulary Check",
-                "instruction": "Retrieve Part 1 concepts (Sepoy, Doctrine of Lapse, Enfield rifle cartridges, Rani Lakshmibai) plus synoptic naval/trade links from Enquiry 1."
+                "phase": "Phase 1: Cornell Fold Check & Vocabulary Anchor (8 mins)",
+                "time": "8m",
+                "label": "Cornell Fold & Vocab Check",
+                "instruction": "Run a 2-minute fold-margin recall check on Workbook pp. 10–11 covering Stages 1–3 (The Doctrine of Lapse & Territorial Annexations, The Greased Enfield Cartridges & Religious Alarm, The Meerut Mutiny & The March on Delhi) and core Tier-3 terms before finishing the enquiry.",
+                "activity": "Run a 2-minute fold-margin recall check on Workbook pp. 10–11 covering Stages 1–3 (The Doctrine of Lapse & Territorial Annexations, The Greased Enfield Cartridges & Religious Alarm, The Meerut Mutiny & The March on Delhi) and core Tier-3 terms before finishing the enquiry."
               },
               {
-                "time": "08–22m",
-                "label": "Stages 4–5 & Sources D–E Analysis",
-                "instruction": "Read Stages 4–5 on British military reconquest and the 1858 Government of India Act, pairing the Northern India campaign map (Source D) with Begum Hazrat Mahal’s December 1858 Counter-Proclamation (Source E)."
+                "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
+                "time": "14m",
+                "label": "Stages 4–5 & Sources C–E",
+                "instruction": "Read Stages 4–5 (Rani Lakshmibai & The Heroic Stand at Jhansi & The Government of India Act 1858: The British Raj) to complete Workbook pp. 10–11 plus the summary lines and unpack the \"Why the 1857 Indian Uprising Exploded\" visual organiser, then compare Source C (The Azamgarh Proclamation (August 1857)), Source D (Reference Map: Northern India & the 1857 Indian Rebellion — Centres, Railways & Grand Trunk Road), Source E (Begum Hazrat Mahal’s Reply to Queen Victoria’s Proclamation (December 1858)).",
+                "activity": "Read Stages 4–5 (Rani Lakshmibai & The Heroic Stand at Jhansi & The Government of India Act 1858: The British Raj) to complete Workbook pp. 10–11 plus the summary lines and unpack the \"Why the 1857 Indian Uprising Exploded\" visual organiser, then compare Source C (The Azamgarh Proclamation (August 1857)), Source D (Reference Map: Northern India & the 1857 Indian Rebellion — Centres, Railways & Grand Trunk Road), Source E (Begum Hazrat Mahal’s Reply to Queen Victoria’s Proclamation (December 1858))."
               },
               {
-                "time": "22–44m",
-                "label": "Pupil Workbook Extended Writing",
-                "instruction": "Complete the Verso 5-Stage Chronology Spine and Recto causal/interpretative writing task explaining why rebellion broke out in 1857 and how it transformed British rule in India."
+                "phase": "Phase 3: Living Tension Graph: Escalation to the 1857 Indian Rebellion (p. 12) (10 mins)",
+                "time": "10m",
+                "label": "Thinking Lab (p. 12)",
+                "instruction": "Complete Living Tension Graph: Escalation to the 1857 Indian Rebellion (p. 12) facing pp. 10–11, weighing causal drivers and primary evidence directly on the worksheet before drafting.",
+                "activity": "Complete Living Tension Graph: Escalation to the 1857 Indian Rebellion (p. 12) facing pp. 10–11, weighing causal drivers and primary evidence directly on the worksheet before drafting."
               },
               {
-                "time": "44–50m",
-                "label": "Live Exemplar & Plenary Review",
-                "instruction": "Review a pupil paragraph under the visualiser, checking that long-term causes (Doctrine of Lapse, Awadh, economic ruin) are explicitly linked to the 1857 cartridge trigger and 1858 Crown takeover."
+                "phase": "Phase 4: Extended Writing (p. 13) & Consolidation (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 13)",
+                "instruction": "Write Balanced Judgement Essay on the 1857 Rebellion on Workbook p. 13 using notes from pp. 10–11 and p. 12, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Synthesis Canvas (pp. 26–27)).",
+                "activity": "Write Balanced Judgement Essay on the 1857 Rebellion on Workbook p. 13 using notes from pp. 10–11 and p. 12, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Synthesis Canvas (pp. 26–27))."
               }
             ]
           }
@@ -4421,54 +4475,72 @@
       "teacher_notes": {
         "primer": "This lesson investigates the colossal imperial expansion between 1884 and 1914 known as the \"Scramble for Africa\". Explores the 1884–85 Berlin Conference where European powers partitioned the African continent without consulting African leaders. Analyses technological drivers (the Maxim gun, quinine, steam gunboats), economic motives (rubber, gold, diamonds, palm oil), and the conflicting ideological perspectives of Rudyard Kipling (\"The White Man's Burden\") and radical critic E.D. Morel (\"The Black Man's Burden\").",
         "delivery_plan": {
-          "format": "2-Lesson Enquiry Sequence (2x 50 mins) or 100-min Double Period",
+          "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "title": "Lesson 1: Immersion, The Berlin Conference & Technological Conquest (50 mins)",
+            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • pp. 16–17) (50 mins)",
+            "focus": "The Berlin West Africa Conference 1884–1885, The Principle of Effective Occupation, The Maxim Gun & Quinine: Military Asymmetry • Open Cornell Notes (pp. 16–17) & Centrefold Bridge",
             "phases": [
               {
-                "time": "00–10m",
-                "label": "Hook & Prior Retrieval",
-                "instruction": "Display Source A (1885 Berlin Conference caricature). Connect European imperial rivalry with prior recall of the British Raj in India."
+                "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
+                "time": "8m",
+                "label": "Spaced Retrieval Starter",
+                "instruction": "Complete the 5-question spaced Do Now retrieving Enquiry 3 (Doctrine of Lapse, 1857 Meerut outbreak, Rani Lakshmibai, and the 1858 British Raj) (strictly zero pre-testing of today’s new content).",
+                "activity": "Complete the 5-question spaced Do Now retrieving Enquiry 3 (Doctrine of Lapse, 1857 Meerut outbreak, Rani Lakshmibai, and the 1858 British Raj) (strictly zero pre-testing of today’s new content)."
               },
               {
-                "time": "10–30m",
-                "label": "Modelled Shared Reading",
-                "instruction": "Read Blocks 1 & 2 together. Pause at Block 1 to interrogate the principle of \"Effective Occupation\" and the arbitrary drawing of colonial borders."
+                "phase": "Phase 2: Shared Reading & Open Cornell Notes (pp. 16–17) (20 mins)",
+                "time": "20m",
+                "label": "Shared Reading & Cornell (pp. 16–17)",
+                "instruction": "Open Workbook pp. 16–17 and read Stages 1–3 (The Berlin West Africa Conference 1884–1885, The Principle of Effective Occupation, The Maxim Gun & Quinine: Military Asymmetry) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 16–17. Introduce or consolidate Sheet Centrefold (pp. 14–15) contrasting Spiridione Roma’s The East Offering its Riches to Britannia (1778) with Illustrated London News Famine Relief at Bellary, Madras (1877) alongside the lesson narrative.",
+                "activity": "Open Workbook pp. 16–17 and read Stages 1–3 (The Berlin West Africa Conference 1884–1885, The Principle of Effective Occupation, The Maxim Gun & Quinine: Military Asymmetry) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 16–17. Introduce or consolidate Sheet Centrefold (pp. 14–15) contrasting Spiridione Roma’s The East Offering its Riches to Britannia (1778) with Illustrated London News Famine Relief at Bellary, Madras (1877) alongside the lesson narrative."
               },
               {
-                "time": "30–45m",
-                "label": "Military & Forensic Analysis",
-                "instruction": "Examine Source B (The Maxim Machine Gun, 1884). Analyse how rapid-firing artillery made anti-colonial resistance nearly impossible."
+                "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
+                "time": "14m",
+                "label": "Sources A–B Investigation",
+                "instruction": "Interrogate Source A (Adalbert von Rößler: The Berlin Conference (1884)) and Source B (The Maxim Machine Gun (Invented 1884; 1895 Photograph)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source A (Adalbert von Rößler: The Berlin Conference (1884)) and Source B (The Maxim Machine Gun (Invented 1884; 1895 Photograph)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
-                "time": "45–50m",
-                "label": "Formative Hinge Plenary",
-                "instruction": "Conduct check for understanding on Hinge Question 1: How did the Maxim gun transform colonial conquest from military diplomacy into industrialised slaughter?"
+                "phase": "Phase 4: Class Discussion Check (8 mins)",
+                "time": "8m",
+                "label": "Class Discussion Check",
+                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"In 1870 Europeans controlled barely 10% of Africa along the coast, yet by 1914 they controlled 90%—what changed technologically and diplomatically in the 1880s, and how did writers like Kipling disguise plunder as 'duty'?\"",
+                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"In 1870 Europeans controlled barely 10% of Africa along the coast, yet by 1914 they controlled 90%—what changed technologically and diplomatically in the 1880s, and how did writers like Kipling disguise plunder as 'duty'?\""
               }
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Ideological Clashes: Kipling vs. Epondo’s Testimony & Extended Writing (50 mins)",
+            "title": "Lesson 2: Stages 4–5, Thinking Lab (p. 18) & Extended Writing (p. 19) (50 mins)",
+            "focus": "Stages 4–5 (Rudyard Kipling & The Myth of \"The White Man's Burden\" & Resource Extraction and Terror in the Congo), GIS Map & African Voice Lab: Partition on Paper vs Sovereignty on the Ground (p. 18) & Writing (p. 19)",
             "phases": [
               {
-                "time": "00–10m",
-                "label": "Spaced Retrieval & Vocab Anchor",
-                "instruction": "Complete retrieval Do Now in printed workbook. Review vocabulary: Paternalism vs. Exploitation."
+                "phase": "Phase 1: Cornell Fold Check & Vocabulary Anchor (8 mins)",
+                "time": "8m",
+                "label": "Cornell Fold & Vocab Check",
+                "instruction": "Run a 2-minute fold-margin recall check on Workbook pp. 16–17 covering Stages 1–3 (The Berlin West Africa Conference 1884–1885, The Principle of Effective Occupation, The Maxim Gun & Quinine: Military Asymmetry) and core Tier-3 terms before finishing the enquiry.",
+                "activity": "Run a 2-minute fold-margin recall check on Workbook pp. 16–17 covering Stages 1–3 (The Berlin West Africa Conference 1884–1885, The Principle of Effective Occupation, The Maxim Gun & Quinine: Military Asymmetry) and core Tier-3 terms before finishing the enquiry."
               },
               {
-                "time": "10–25m",
-                "label": "Shared Reading & Primary Source Debate",
-                "instruction": "Read Acts 3 & 4. Interrogate Kipling’s \"White Man’s Burden\" (Source C) alongside Morel’s \"Black Man’s Burden\" (Source D)."
+                "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
+                "time": "14m",
+                "label": "Stages 4–5 & Sources C–E",
+                "instruction": "Read Stages 4–5 (Rudyard Kipling & The Myth of \"The White Man's Burden\" & Resource Extraction and Terror in the Congo) to complete Workbook pp. 16–17 plus the summary lines and unpack the \"Four Forces Behind the Scramble for Africa\" visual organiser, then compare Source C (Rudyard Kipling, The White Man’s Burden (1899)), Source D (Testimony of Epondo in the Casement Report (Congo Free State, 1904)), Source E (King Lobengula of Matabeleland, Letter of Protest to Queen Victoria (November 1888)).",
+                "activity": "Read Stages 4–5 (Rudyard Kipling & The Myth of \"The White Man's Burden\" & Resource Extraction and Terror in the Congo) to complete Workbook pp. 16–17 plus the summary lines and unpack the \"Four Forces Behind the Scramble for Africa\" visual organiser, then compare Source C (Rudyard Kipling, The White Man’s Burden (1899)), Source D (Testimony of Epondo in the Casement Report (Congo Free State, 1904)), Source E (King Lobengula of Matabeleland, Letter of Protest to Queen Victoria (November 1888))."
               },
               {
-                "time": "25–45m",
-                "label": "Workbook Application",
-                "instruction": "Pupils complete the Imperial Motives Matrix (Task 4) and 18-line PEEL extended writing evaluation."
+                "phase": "Phase 3: GIS Map & African Voice Lab: Partition on Paper vs Sovereignty on the Ground (p. 18) (10 mins)",
+                "time": "10m",
+                "label": "Thinking Lab (p. 18)",
+                "instruction": "Complete GIS Map & African Voice Lab: Partition on Paper vs Sovereignty on the Ground (p. 18) facing pp. 16–17, weighing causal drivers and primary evidence directly on the worksheet before drafting.",
+                "activity": "Complete GIS Map & African Voice Lab: Partition on Paper vs Sovereignty on the Ground (p. 18) facing pp. 16–17, weighing causal drivers and primary evidence directly on the worksheet before drafting."
               },
               {
-                "time": "45–50m",
-                "label": "Live Exemplar Debrief",
-                "instruction": "Visualiser debrief evaluating student responses on the moral justifications versus economic realities of late Victorian imperialism."
+                "phase": "Phase 4: Extended Writing (p. 19) & Consolidation (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 19)",
+                "instruction": "Write KS3 PEEL explanation on the Scramble for Africa (1884–1914) on Workbook p. 19 using notes from pp. 16–17 and p. 18, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Synthesis Canvas (pp. 26–27)).",
+                "activity": "Write KS3 PEEL explanation on the Scramble for Africa (1884–1914) on Workbook p. 19 using notes from pp. 16–17 and p. 18, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Synthesis Canvas (pp. 26–27))."
               }
             ]
           }
@@ -4931,7 +5003,37 @@
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Around 1900 on Belgium’s Antwerp docks, shipping clerk E. D. Morel spotted a grim clue in cargo ledgers. Ships from Belgian King Leopold II’s Congo Free State unloaded ivory and rubber, yet sailed back carrying only guns and chains. Across Africa, colonial companies grew rich seizing wild rubber and palm oil alongside copper and diamonds.</p>\n<p class=\"prose-p\">In Leopold’s Congo, armed guards burned villages and took hostages to enforce brutal wild-rubber quotas. Soldiers cut off and collected severed hands in the Congo to prove bullets were not wasted. Behind Europe’s proud talk of civilisation, forced labour and terror killed an estimated ten million Congolese people.</p>",
           "image": "/images/cetshwayo_king_of_zulus.jpg",
           "caption": "King Cetshwayo kaMpande of the Zulu Kingdom (photographed by Alexander Bassano, 1882): Cetshwayo’s disciplined regiments defeated invading British troops at Isandlwana in January 1879 before colonial artillery and rapid-fire rifles overwhelmed Zululand.",
-          "image_alt": "Alexander Bassano’s 1882 studio portrait photograph of King Cetshwayo kaMpande of the Zulu Kingdom wearing the traditional Zulu headring (isicoco) above a dark European double-breasted suit"
+          "image_alt": "Alexander Bassano’s 1882 studio portrait photograph of King Cetshwayo kaMpande of the Zulu Kingdom wearing the traditional Zulu headring (isicoco) above a dark European double-breasted suit",
+          "concept_widget": {
+            "layout": "matrix",
+            "placement": "post_stage_5",
+            "eyebrow": "Partition & Ideology • 1884–1908",
+            "title": "Four Forces Behind the Scramble for Africa",
+            "cards": [
+              {
+                "badge": "1884–1885",
+                "title": "Berlin Conference Rules",
+                "summary": "Fourteen Western powers carved borders on a wall map with zero Africans invited; Effective Occupation forced inland conquest."
+              },
+              {
+                "badge": "1885–1898",
+                "title": "Quinine & The Maxim Gun",
+                "summary": "Quinine fought malaria while the 600-round Maxim gun slaughtered 10,000+ Sudanese warriors at Omdurman for 48 British dead."
+              },
+              {
+                "badge": "1899",
+                "title": "Kipling’s Moral Excuse",
+                "summary": "Rudyard Kipling’s poem \"The White Man’s Burden\" disguised violent conquest and monopolies as patient Christian duty."
+              },
+              {
+                "badge": "1900–1908",
+                "title": "Congo Rubber & E. D. Morel",
+                "summary": "Antwerp ledgers proved Belgian ships unloaded ivory and rubber while returning only guns and chains; terror killed ~10 million."
+              }
+            ],
+            "discussion_prompt": "Which mattered more in colonising 90% of Africa by 1914: the Maxim gun and quinine, or European treaty rules at Berlin?",
+            "prose_hash": "2a5782214cee"
+          }
         }
       ],
       "quiz": [
@@ -5880,54 +5982,72 @@
       "teacher_notes": {
         "primer": "The capstone synoptic enquiry of the Second British Empire unit. Pupils bring together the entire nineteenth-century imperial arc—from Portsmouth Royal Dockyard and gunboat diplomacy, through the Bengal Diwani, Indian de-industrialisation, and the 1857 Rebellion, to the Berlin Conference and Scramble for Africa—engaging directly with Dadabhai Naoroji’s 'Drain of Wealth' critique alongside Victorian imperial apologists to reach a balanced, evidence-grounded historical verdict.",
         "delivery_plan": {
-          "format": "2-Lesson Enquiry Sequence (2x 50 mins) or 100-min Double Period",
+          "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "title": "Lesson 1: Immersion, Divergent Experiences & Balance Sheet Analysis (50 mins)",
+            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • pp. 20–21) (50 mins)",
+            "focus": "The 1851 Great Exhibition: Workshop of the World, Colonial Infrastructure: Railways, Canals & Telegraphs, The Great Famines & Strict Laissez-Faire Dogma • Open Cornell Notes (pp. 20–21)",
             "phases": [
               {
-                "time": "00–10m",
-                "label": "Hook & Prior Retrieval",
-                "instruction": "Display Source D (John Leech’s 1843 \"Capital and Labour\" Punch cartoon). Connect vertical inequality with prior recall of factory owners vs. slum dwellers."
+                "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
+                "time": "8m",
+                "label": "Spaced Retrieval Starter",
+                "instruction": "Complete the 5-question spaced Do Now retrieving Enquiry 4 (1884–85 Berlin Conference, Effective Occupation, Maxim gun, Kipling, and King Lobengula) (strictly zero pre-testing of today’s new content).",
+                "activity": "Complete the 5-question spaced Do Now retrieving Enquiry 4 (1884–85 Berlin Conference, Effective Occupation, Maxim gun, Kipling, and King Lobengula) (strictly zero pre-testing of today’s new content)."
               },
               {
-                "time": "10–30m",
-                "label": "Modelled Shared Reading",
-                "instruction": "Read Blocks 1 & 2 together with prosody tracking. Pause at Block 1 to contrast the capitalist fortunes of mill barons and railway magnates with working-class life expectancy in industrial cities."
+                "phase": "Phase 2: Shared Reading & Open Cornell Notes (pp. 20–21) (20 mins)",
+                "time": "20m",
+                "label": "Shared Reading & Cornell (pp. 20–21)",
+                "instruction": "Open Workbook pp. 20–21 and read Stages 1–3 (The 1851 Great Exhibition: Workshop of the World, Colonial Infrastructure: Railways, Canals & Telegraphs, The Great Famines & Strict Laissez-Faire Dogma) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 20–21.",
+                "activity": "Open Workbook pp. 20–21 and read Stages 1–3 (The 1851 Great Exhibition: Workshop of the World, Colonial Infrastructure: Railways, Canals & Telegraphs, The Great Famines & Strict Laissez-Faire Dogma) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 20–21."
               },
               {
-                "time": "30–45m",
-                "label": "Statistical & Imperial Analysis",
-                "instruction": "Interrogate Source A (1850–1900 real wages chart), Source B (the 1888 Bryant & May Matchgirls’ letter to Annie Besant), and Source C (Dadabhai Naoroji’s imperial Drain Theory calculation)."
+                "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
+                "time": "14m",
+                "label": "Sources A–B Investigation",
+                "instruction": "Interrogate Source A (Historical Data on Real Wages & Consumption in Britain (1815–1880)) and Source B (Letter from the Bryant & May Matchgirls to Annie Besant (14 July 1888)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source A (Historical Data on Real Wages & Consumption in Britain (1815–1880)) and Source B (Letter from the Bryant & May Matchgirls to Annie Besant (14 July 1888)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
-                "time": "45–50m",
-                "label": "Formative Hinge Plenary",
-                "instruction": "Conduct check for understanding on Hinge Question 3: Can the industrial success of Victorian Britain be morally separated from the colonisation and de-industrialisation of India?"
+                "phase": "Phase 4: Class Discussion Check (8 mins)",
+                "time": "8m",
+                "label": "Class Discussion Check",
+                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"British engineers built 25,000 miles of railways across India—why do historians like Niall Ferguson and Shashi Tharoor look at those exact same railway tracks and reach completely opposite verdicts?\"",
+                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"British engineers built 25,000 miles of railways across India—why do historians like Niall Ferguson and Shashi Tharoor look at those exact same railway tracks and reach completely opposite verdicts?\""
               }
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Comparative Synthesis, Master Historical Verdict & Extended Writing (50 mins)",
+            "title": "Lesson 2: Stages 4–5, Thinking Lab (p. 22) & Extended Writing (p. 23) (50 mins)",
+            "focus": "Stages 4–5 (Dadabhai Naoroji & The \"Drain of Wealth\" Theory & The 1911 Delhi Durbar and Swadeshi Resistance), Clash of Historians Lab: Curzon vs Naoroji (p. 22) & Writing (p. 23)",
             "phases": [
               {
-                "time": "00–10m",
-                "label": "Spaced Retrieval & Vocab Anchor",
-                "instruction": "Complete retrieval Do Now in printed workbook. Review foundational historical schools: Optimists (Ashton/Hartwell) vs. Pessimists (Thompson/Hobsbawm)."
+                "phase": "Phase 1: Cornell Fold Check & Vocabulary Anchor (8 mins)",
+                "time": "8m",
+                "label": "Cornell Fold & Vocab Check",
+                "instruction": "Run a 2-minute fold-margin recall check on Workbook pp. 20–21 covering Stages 1–3 (The 1851 Great Exhibition: Workshop of the World, Colonial Infrastructure: Railways, Canals & Telegraphs, The Great Famines & Strict Laissez-Faire Dogma) and core Tier-3 terms before finishing the enquiry.",
+                "activity": "Run a 2-minute fold-margin recall check on Workbook pp. 20–21 covering Stages 1–3 (The 1851 Great Exhibition: Workshop of the World, Colonial Infrastructure: Railways, Canals & Telegraphs, The Great Famines & Strict Laissez-Faire Dogma) and core Tier-3 terms before finishing the enquiry."
               },
               {
-                "time": "10–25m",
-                "label": "Shared Reading & Historical Debate",
-                "instruction": "Read Acts 3 & 4. Debate the capstone historical verdict: Was 19th-century transformation a universal tide of progress or an imperial pyramid of structural inequality?"
+                "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
+                "time": "14m",
+                "label": "Stages 4–5 & Sources C–E",
+                "instruction": "Read Stages 4–5 (Dadabhai Naoroji & The \"Drain of Wealth\" Theory & The 1911 Delhi Durbar and Swadeshi Resistance) to complete Workbook pp. 20–21 plus the summary lines and unpack the \"1911 Delhi Durbar vs Swadeshi and Swaraj\" visual organiser, then compare Source C (Capital and Labour; or, The Two Faces of Victorian Britain (Punch, 1843)), Source D (Dadabhai Naoroji, Poverty and Un-British Rule in India (1901)), Source E (Lord Curzon, Speech on the Moral Purpose of the British Empire (1901)).",
+                "activity": "Read Stages 4–5 (Dadabhai Naoroji & The \"Drain of Wealth\" Theory & The 1911 Delhi Durbar and Swadeshi Resistance) to complete Workbook pp. 20–21 plus the summary lines and unpack the \"1911 Delhi Durbar vs Swadeshi and Swaraj\" visual organiser, then compare Source C (Capital and Labour; or, The Two Faces of Victorian Britain (Punch, 1843)), Source D (Dadabhai Naoroji, Poverty and Un-British Rule in India (1901)), Source E (Lord Curzon, Speech on the Moral Purpose of the British Empire (1901))."
               },
               {
-                "time": "25–45m",
-                "label": "Workbook Application (Pages 18–19)",
-                "instruction": "Pupils complete the Synoptic Balance Sheet and 18-line PEEL extended writing evaluation using the Gold Criteria Strip on Page 19."
+                "phase": "Phase 3: Clash of Historians Lab: Curzon vs Naoroji (p. 22) (10 mins)",
+                "time": "10m",
+                "label": "Thinking Lab (p. 22)",
+                "instruction": "Complete Clash of Historians Lab: Curzon vs Naoroji (p. 22) facing pp. 20–21, weighing causal drivers and primary evidence directly on the worksheet before drafting.",
+                "activity": "Complete Clash of Historians Lab: Curzon vs Naoroji (p. 22) facing pp. 20–21, weighing causal drivers and primary evidence directly on the worksheet before drafting."
               },
               {
-                "time": "45–50m",
-                "label": "Live Exemplar Debrief",
-                "instruction": "Showcase high-attaining exemplar responses demonstrating mature multi-perspectival synthesis across industrial, working-class, and imperial domains."
+                "phase": "Phase 4: Extended Writing (p. 23) & Consolidation (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 23)",
+                "instruction": "Write Balanced Judgement Essay on the Victorian Empire (1851–1914) on Workbook p. 23 using notes from pp. 20–21 and p. 22, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Synthesis Canvas (pp. 26–27)).",
+                "activity": "Write Balanced Judgement Essay on the Victorian Empire (1851–1914) on Workbook p. 23 using notes from pp. 20–21 and p. 22, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Synthesis Canvas (pp. 26–27))."
               }
             ]
           }

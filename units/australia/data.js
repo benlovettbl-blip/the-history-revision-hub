@@ -710,52 +710,70 @@ export default {
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • 50 mins)",
+            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • pp. 2–3) (50 mins)",
+            "focus": "The Secret Admiralty Orders, Tupaia and Polynesian Star Navigation, The Gweagal Encounter at Botany Bay • Open Cornell Notes (pp. 2–3)",
             "phases": [
               {
-                "time": "00–08m",
+                "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
+                "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "instruction": "Complete the 5-question Do Now starter retrieving foundational prior knowledge (eighteenth-century European maritime navigation, loss of Britain’s Thirteen American Colonies, and First Nations custodianship—strictly zero self-testing of today's new content)."
+                "instruction": "Complete the 5-question spaced Do Now retrieving Eighteenth-century British maritime voyages, First Nations stewardship, and colonial competition (strictly zero pre-testing of today’s new content).",
+                "activity": "Complete the 5-question spaced Do Now retrieving Eighteenth-century British maritime voyages, First Nations stewardship, and colonial competition (strictly zero pre-testing of today’s new content)."
               },
               {
-                "time": "08–28m",
-                "label": "Modelled Shared Reading & Verso Spine (Stages 1–3)",
-                "instruction": "Read Stages 1–3 (\"The Secret Admiralty Orders\", \"Tupaia and Polynesian Star Navigation\", and \"The Gweagal Encounter at Botany Bay\") aloud or with 1.0x studio audio, guiding pupils to summarise each stage on their Verso Pupil Workbook spine."
+                "phase": "Phase 2: Shared Reading & Open Cornell Notes (pp. 2–3) (20 mins)",
+                "time": "20m",
+                "label": "Shared Reading & Cornell (pp. 2–3)",
+                "instruction": "Open Workbook pp. 2–3 and model Stage 1 worked shorthand lines 1–3 on the board; read Stages 1–3 (The Secret Admiralty Orders, Tupaia and Polynesian Star Navigation, The Gweagal Encounter at Botany Bay) aloud, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 2–3.",
+                "activity": "Open Workbook pp. 2–3 and model Stage 1 worked shorthand lines 1–3 on the board; read Stages 1–3 (The Secret Admiralty Orders, Tupaia and Polynesian Star Navigation, The Gweagal Encounter at Botany Bay) aloud, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 2–3."
               },
               {
-                "time": "28–44m",
-                "label": "Primary Source Investigation (Sources A–B)",
-                "instruction": "Unpack Source A (Secret Instructions from the British Admiralty to…) and Source B (Tupaia's Chart of the Pacific Ocean (c. 1769)), cross-referencing contemporary details and provenance against Stages 1–3."
+                "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
+                "time": "14m",
+                "label": "Sources A–B Investigation",
+                "instruction": "Interrogate Source A (Secret Instructions from the British Admiralty to Lieutenant James Cook (30 July 1768)) and Source B (Tupaia's Chart of the Pacific Ocean (c. 1769)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source A (Secret Instructions from the British Admiralty to Lieutenant James Cook (30 July 1768)) and Source B (Tupaia's Chart of the Pacific Ocean (c. 1769)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
-                "time": "44–50m",
-                "label": "Formative Hinge Plenary",
-                "instruction": "Check whole-class understanding before Lesson 2 using the Hinge Question: \"Why did the British Admiralty include a requirement for native consent in their secret orders, yet Cook claimed the entire eastern coast without it?\""
+                "phase": "Phase 4: Class Discussion Check (8 mins)",
+                "time": "8m",
+                "label": "Class Discussion Check",
+                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"How do Cook's locked 1768 Admiralty orders and Sydney Parkinson's 1770 sketches together expose the contradiction behind Britain's claim of terra nullius?\"",
+                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"How do Cook's locked 1768 Admiralty orders and Sydney Parkinson's 1770 sketches together expose the contradiction behind Britain's claim of terra nullius?\""
               }
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Turning Points, Disciplinary Sources & Extended Writing (Stages 4–5 • 50 mins)",
+            "title": "Lesson 2: Stages 4–5, Thinking Lab (p. 4) & Extended Writing (p. 5) (50 mins)",
+            "focus": "Stages 4–5 (Possession Island & The Royal Claim & The Legal Fiction of Terra Nullius), Causal Weighing Lab: Why Did Britain Claim Eastern Australia? (p. 4) & Writing (p. 5)",
             "phases": [
               {
-                "time": "00–08m",
-                "label": "Part 1 Retrieval & Vocabulary Anchor",
-                "instruction": "Rapid recall of Lesson 1 Stages 1–3 (\"The Secret Admiralty Orders\" → \"The Gweagal Encounter at Botany Bay\") and core lesson vocabulary before completing the enquiry."
+                "phase": "Phase 1: Cornell Fold Check & Vocabulary Anchor (8 mins)",
+                "time": "8m",
+                "label": "Cornell Fold & Vocab Check",
+                "instruction": "Run a 2-minute fold-margin recall check on Workbook pp. 2–3 covering Stages 1–3 (The Secret Admiralty Orders, Tupaia and Polynesian Star Navigation, The Gweagal Encounter at Botany Bay) and core Tier-3 terms before finishing the enquiry.",
+                "activity": "Run a 2-minute fold-margin recall check on Workbook pp. 2–3 covering Stages 1–3 (The Secret Admiralty Orders, Tupaia and Polynesian Star Navigation, The Gweagal Encounter at Botany Bay) and core Tier-3 terms before finishing the enquiry."
               },
               {
-                "time": "08–24m",
-                "label": "Stages 4–5 & Sources C–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 (\"Possession Island & The Royal Claim\" and \"The Legal Fiction of Terra Nullius\") to complete the Verso spine, then interrogate Source C (Sydney Parkinson, Eyewitness Sketches of Gweagal…), Source D (Manuscript Journal of Lieutenant James Cook Claiming…), Source E (Dharawal Oral History of the 1770 Endeavour Arrival by Dr Shayne Williams) to weigh competing perspectives."
+                "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
+                "time": "14m",
+                "label": "Stages 4–5 & Sources C–E",
+                "instruction": "Read Stages 4–5 (Possession Island & The Royal Claim & The Legal Fiction of Terra Nullius) to complete Workbook pp. 2–3 plus the summary lines and unpack the \"First Nations Stewardship vs Terra Nullius\" visual organiser, then compare Source C (Sydney Parkinson, Eyewitness Sketches of Gweagal Warriors and Material Culture at Botany Bay (April 1770)), Source D (Lieutenant James Cook’s Endeavour Journal on the Peoples of New Holland (August 1770)), Source E (Dharawal Oral History of the 1770 Endeavour Arrival, recounted by Dr Shayne Williams (2020)).",
+                "activity": "Read Stages 4–5 (Possession Island & The Royal Claim & The Legal Fiction of Terra Nullius) to complete Workbook pp. 2–3 plus the summary lines and unpack the \"First Nations Stewardship vs Terra Nullius\" visual organiser, then compare Source C (Sydney Parkinson, Eyewitness Sketches of Gweagal Warriors and Material Culture at Botany Bay (April 1770)), Source D (Lieutenant James Cook’s Endeavour Journal on the Peoples of New Holland (August 1770)), Source E (Dharawal Oral History of the 1770 Endeavour Arrival, recounted by Dr Shayne Williams (2020))."
               },
               {
-                "time": "24–44m",
-                "label": "Recto Workbook Extended Writing",
-                "instruction": "Model using the Word Bank and Analytical Connectives, then have pupils complete their Recto writing task (Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins))."
+                "phase": "Phase 3: Causal Weighing Lab: Why Did Britain Claim Eastern Australia? (p. 4) (10 mins)",
+                "time": "10m",
+                "label": "Thinking Lab (p. 4)",
+                "instruction": "Complete Causal Weighing Lab: Why Did Britain Claim Eastern Australia? (p. 4) facing pp. 2–3, weighing causal drivers and primary evidence directly on the worksheet before drafting.",
+                "activity": "Complete Causal Weighing Lab: Why Did Britain Claim Eastern Australia? (p. 4) facing pp. 2–3, weighing causal drivers and primary evidence directly on the worksheet before drafting."
               },
               {
-                "time": "44–50m",
-                "label": "Tap-Tile Consolidation & Live Critique",
-                "instruction": "Review one pupil paragraph under the visualiser against the model answer and complete the end-of-lesson Tap-Tile Summary Cloze."
+                "phase": "Phase 4: Extended Writing (p. 5) & Consolidation (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 5)",
+                "instruction": "Write KS3 PEEL explanation on Britain’s claim and terra nullius (1768–1788) on Workbook p. 5 using notes from pp. 2–3 and p. 4, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Synthesis Canvas (pp. 26–27)).",
+                "activity": "Write KS3 PEEL explanation on Britain’s claim and terra nullius (1768–1788) on Workbook p. 5 using notes from pp. 2–3 and p. 4, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Synthesis Canvas (pp. 26–27))."
               }
             ]
           }
@@ -2594,52 +2612,70 @@ export default {
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • 50 mins)",
+            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • pp. 6–7) (50 mins)",
+            "focus": "The American Crisis & The Thames Prison Hulks, Outfitting the First Fleet, Founding Sydney Cove • Open Cornell Notes (pp. 6–7)",
             "phases": [
               {
-                "time": "00–08m",
+                "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
+                "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "instruction": "Complete the 5-question Do Now starter retrieving last lesson (\"Claiming Australia: Captain Cook, Tupaia & The Myth of Terra Nullius (1768–1770)\": The Secret Admiralty Orders, Tupaia and Polynesian Star Navigation, The Gweagal Encounter at Botany Bay) alongside earlier unit recall."
+                "instruction": "Complete the 5-question spaced Do Now retrieving Enquiry 1 (1768 Admiralty orders, Polynesian navigator Tupaia, Botany Bay 1770, and terra nullius) (strictly zero pre-testing of today’s new content).",
+                "activity": "Complete the 5-question spaced Do Now retrieving Enquiry 1 (1768 Admiralty orders, Polynesian navigator Tupaia, Botany Bay 1770, and terra nullius) (strictly zero pre-testing of today’s new content)."
               },
               {
-                "time": "08–28m",
-                "label": "Modelled Shared Reading & Verso Spine (Stages 1–3)",
-                "instruction": "Read Stages 1–3 (\"The American Crisis & The Thames Prison Hulks\", \"Outfitting the First Fleet\", and \"Founding Sydney Cove\") aloud or with 1.0x studio audio, guiding pupils to summarise each stage on their Verso Pupil Workbook spine."
+                "phase": "Phase 2: Shared Reading & Open Cornell Notes (pp. 6–7) (20 mins)",
+                "time": "20m",
+                "label": "Shared Reading & Cornell (pp. 6–7)",
+                "instruction": "Open Workbook pp. 6–7 and read Stages 1–3 (The American Crisis & The Thames Prison Hulks, Outfitting the First Fleet, Founding Sydney Cove) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 6–7.",
+                "activity": "Open Workbook pp. 6–7 and read Stages 1–3 (The American Crisis & The Thames Prison Hulks, Outfitting the First Fleet, Founding Sydney Cove) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 6–7."
               },
               {
-                "time": "28–44m",
-                "label": "Primary Source Investigation (Sources A–B)",
-                "instruction": "Unpack Source A (Louis Garneray, British Prison Hulks Moored in…) and Source B (Journal of Surgeon Arthur Bowes Smyth aboard the Lady…), cross-referencing contemporary details and provenance against Stages 1–3."
+                "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
+                "time": "14m",
+                "label": "Sources A–B Investigation",
+                "instruction": "Interrogate Source A (Louis Garneray, British Prison Hulks Moored in Portsmouth Harbour (c. 1780s)) and Source B (Journal of Surgeon Arthur Bowes Smyth aboard the Lady Penrhyn (1787–1788)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source A (Louis Garneray, British Prison Hulks Moored in Portsmouth Harbour (c. 1780s)) and Source B (Journal of Surgeon Arthur Bowes Smyth aboard the Lady Penrhyn (1787–1788)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
-                "time": "44–50m",
-                "label": "Formative Hinge Plenary",
-                "instruction": "Check whole-class understanding before Lesson 2 using the Hinge Question: \"Why did the British government choose an expensive 15,000-mile voyage to Australia rather than constructing permanent prisons in Britain?\""
+                "phase": "Phase 4: Class Discussion Check (8 mins)",
+                "time": "8m",
+                "label": "Class Discussion Check",
+                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why did losing the American War of Independence in 1783 trigger a domestic crisis on the River Thames that ended with eleven ships landing at Sydney Cove in 1788?\"",
+                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why did losing the American War of Independence in 1783 trigger a domestic crisis on the River Thames that ended with eleven ships landing at Sydney Cove in 1788?\""
               }
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Turning Points, Disciplinary Sources & Extended Writing (Stages 4–5 • 50 mins)",
+            "title": "Lesson 2: Stages 4–5, Thinking Lab (p. 8) & Extended Writing (p. 9) (50 mins)",
+            "focus": "Stages 4–5 (The Starvation Years & Convict Labour, The Lash & Emancipists), GIS Route Atlas & Convict Voice Lab: Imperial Plan vs Reality (p. 8) & Writing (p. 9)",
             "phases": [
               {
-                "time": "00–08m",
-                "label": "Part 1 Retrieval & Vocabulary Anchor",
-                "instruction": "Rapid recall of Lesson 1 Stages 1–3 (\"The American Crisis & The Thames Prison Hulks\" → \"Founding Sydney Cove\") and core lesson vocabulary before completing the enquiry."
+                "phase": "Phase 1: Cornell Fold Check & Vocabulary Anchor (8 mins)",
+                "time": "8m",
+                "label": "Cornell Fold & Vocab Check",
+                "instruction": "Run a 2-minute fold-margin recall check on Workbook pp. 6–7 covering Stages 1–3 (The American Crisis & The Thames Prison Hulks, Outfitting the First Fleet, Founding Sydney Cove) and core Tier-3 terms before finishing the enquiry.",
+                "activity": "Run a 2-minute fold-margin recall check on Workbook pp. 6–7 covering Stages 1–3 (The American Crisis & The Thames Prison Hulks, Outfitting the First Fleet, Founding Sydney Cove) and core Tier-3 terms before finishing the enquiry."
               },
               {
-                "time": "08–24m",
-                "label": "Stages 4–5 & Sources C–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 (\"The Starvation Years\" and \"Convict Labour, The Lash & Emancipists\") to complete the Verso spine, then interrogate Source C (Francis Fowkes, Convict Sketch and Plan of Sydney…), Source D (Anonymous Letter from a Female Convict at Port Jackson, 1788), Source E (Thomas Watling, Letters from an Exile at Botany-Bay, 1794) to weigh competing perspectives."
+                "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
+                "time": "14m",
+                "label": "Stages 4–5 & Sources C–E",
+                "instruction": "Read Stages 4–5 (The Starvation Years & Convict Labour, The Lash & Emancipists) to complete Workbook pp. 6–7 plus the summary lines and unpack the \"Why Britain Sent Convicts to Botany Bay\" visual organiser, then compare Source C (Francis Fowkes, Convict Sketch and Plan of Sydney Cove (16 April 1788)), Source D (Anonymous Letter from a Female Convict at Port Jackson (14 November 1788)), Source E (Thomas Watling, Letters from an Exile at Botany-Bay (1794)).",
+                "activity": "Read Stages 4–5 (The Starvation Years & Convict Labour, The Lash & Emancipists) to complete Workbook pp. 6–7 plus the summary lines and unpack the \"Why Britain Sent Convicts to Botany Bay\" visual organiser, then compare Source C (Francis Fowkes, Convict Sketch and Plan of Sydney Cove (16 April 1788)), Source D (Anonymous Letter from a Female Convict at Port Jackson (14 November 1788)), Source E (Thomas Watling, Letters from an Exile at Botany-Bay (1794))."
               },
               {
-                "time": "24–44m",
-                "label": "Recto Workbook Extended Writing",
-                "instruction": "Model using the Word Bank and Analytical Connectives, then have pupils complete their Recto writing task (Short Historical Focus • Two Key Features (2 Sentences • 5 mins))."
+                "phase": "Phase 3: GIS Route Atlas & Convict Voice Lab: Imperial Plan vs Reality (p. 8) (10 mins)",
+                "time": "10m",
+                "label": "Thinking Lab (p. 8)",
+                "instruction": "Complete GIS Route Atlas & Convict Voice Lab: Imperial Plan vs Reality (p. 8) facing pp. 6–7, weighing causal drivers and primary evidence directly on the worksheet before drafting.",
+                "activity": "Complete GIS Route Atlas & Convict Voice Lab: Imperial Plan vs Reality (p. 8) facing pp. 6–7, weighing causal drivers and primary evidence directly on the worksheet before drafting."
               },
               {
-                "time": "44–50m",
-                "label": "Tap-Tile Consolidation & Live Critique",
-                "instruction": "Review one pupil paragraph under the visualiser against the model answer and complete the end-of-lesson Tap-Tile Summary Cloze."
+                "phase": "Phase 4: Extended Writing (p. 9) & Consolidation (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 9)",
+                "instruction": "Write KS3 PEEL explanation on launching the First Fleet and Sydney Cove survival on Workbook p. 9 using notes from pp. 6–7 and p. 8, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Synthesis Canvas (pp. 26–27)).",
+                "activity": "Write KS3 PEEL explanation on launching the First Fleet and Sydney Cove survival on Workbook p. 9 using notes from pp. 6–7 and p. 8, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Synthesis Canvas (pp. 26–27))."
               }
             ]
           }
@@ -4627,52 +4663,70 @@ export default {
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • 50 mins)",
+            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • pp. 10–11) (50 mins)",
+            "focus": "First Nations Custodianship, The 1789 Smallpox Catastrophe, Bennelong: The Tragic Intermediary • Open Cornell Notes (pp. 10–11) & Centrefold Bridge",
             "phases": [
               {
-                "time": "00–08m",
+                "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
+                "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "instruction": "Complete the 5-question Do Now starter retrieving last lesson (\"The First Fleet & The Convict Penal Colony (1783–1792)\": The American Crisis & The Thames Prison Hulks, Outfitting the First Fleet, Founding Sydney Cove) alongside earlier unit recall."
+                "instruction": "Complete the 5-question spaced Do Now retrieving Enquiry 2 (1783 loss of America, Thames/Portsmouth hulks, First Fleet 1788, and starvation years) (strictly zero pre-testing of today’s new content).",
+                "activity": "Complete the 5-question spaced Do Now retrieving Enquiry 2 (1783 loss of America, Thames/Portsmouth hulks, First Fleet 1788, and starvation years) (strictly zero pre-testing of today’s new content)."
               },
               {
-                "time": "08–28m",
-                "label": "Modelled Shared Reading & Verso Spine (Stages 1–3)",
-                "instruction": "Read Stages 1–3 (\"First Nations Custodianship\", \"The 1789 Smallpox Catastrophe\", and \"Bennelong: The Tragic Intermediary\") aloud or with 1.0x studio audio, guiding pupils to summarise each stage on their Verso Pupil Workbook spine."
+                "phase": "Phase 2: Shared Reading & Open Cornell Notes (pp. 10–11) (20 mins)",
+                "time": "20m",
+                "label": "Shared Reading & Cornell (pp. 10–11)",
+                "instruction": "Open Workbook pp. 10–11 and read Stages 1–3 (First Nations Custodianship, The 1789 Smallpox Catastrophe, Bennelong: The Tragic Intermediary) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 10–11. Introduce or consolidate Sheet Centrefold (pp. 14–15) contrasting Joseph Lycett’s John Macarthur’s Estate, Parramatta (c. 1824) with Benjamin Duterrau’s The Conciliation (1840) alongside the lesson narrative.",
+                "activity": "Open Workbook pp. 10–11 and read Stages 1–3 (First Nations Custodianship, The 1789 Smallpox Catastrophe, Bennelong: The Tragic Intermediary) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 10–11. Introduce or consolidate Sheet Centrefold (pp. 14–15) contrasting Joseph Lycett’s John Macarthur’s Estate, Parramatta (c. 1824) with Benjamin Duterrau’s The Conciliation (1840) alongside the lesson narrative."
               },
               {
-                "time": "28–44m",
-                "label": "Primary Source Investigation (Sources A–B)",
-                "instruction": "Unpack Source A (Woollarawarre Bennelong’s 1796 Letter to Mr Phillips) and Source B (Surgeon John White's Journal on the 1789 Smallpox…), cross-referencing contemporary details and provenance against Stages 1–3."
+                "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
+                "time": "14m",
+                "label": "Sources A–B Investigation",
+                "instruction": "Interrogate Source A (Woollarawarre Bennelong’s Letter to Mr Phillips (29 August 1796)) and Source B (Surgeon John White's Journal on the 1789 Smallpox Epidemic (April 1789)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source A (Woollarawarre Bennelong’s Letter to Mr Phillips (29 August 1796)) and Source B (Surgeon John White's Journal on the 1789 Smallpox Epidemic (April 1789)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
-                "time": "44–50m",
-                "label": "Formative Hinge Plenary",
-                "instruction": "Check whole-class understanding before Lesson 2 using the Hinge Question: \"How does Bennelong’s 1796 letter show both diplomatic engagement with the British and his refusal to abandon his own Country?\""
+                "phase": "Phase 4: Class Discussion Check (8 mins)",
+                "time": "8m",
+                "label": "Class Discussion Check",
+                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why were Woollarawarre Bennelong's diplomacy and Pemulwuy's guerrilla raids two contrasting yet rational responses to the same post-1788 crisis?\"",
+                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why were Woollarawarre Bennelong's diplomacy and Pemulwuy's guerrilla raids two contrasting yet rational responses to the same post-1788 crisis?\""
               }
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Turning Points, Disciplinary Sources & Extended Writing (Stages 4–5 • 50 mins)",
+            "title": "Lesson 2: Stages 4–5, Thinking Lab (p. 12) & Extended Writing (p. 13) (50 mins)",
+            "focus": "Stages 4–5 (Pemulwuy: The Rainbow Warrior & The Hawkesbury River Frontier War), Living Conflict Graph: First Contact to Frontier Warfare (p. 12) & Writing (p. 13)",
             "phases": [
               {
-                "time": "00–08m",
-                "label": "Part 1 Retrieval & Vocabulary Anchor",
-                "instruction": "Rapid recall of Lesson 1 Stages 1–3 (\"First Nations Custodianship\" → \"Bennelong: The Tragic Intermediary\") and core lesson vocabulary before completing the enquiry."
+                "phase": "Phase 1: Cornell Fold Check & Vocabulary Anchor (8 mins)",
+                "time": "8m",
+                "label": "Cornell Fold & Vocab Check",
+                "instruction": "Run a 2-minute fold-margin recall check on Workbook pp. 10–11 covering Stages 1–3 (First Nations Custodianship, The 1789 Smallpox Catastrophe, Bennelong: The Tragic Intermediary) and core Tier-3 terms before finishing the enquiry.",
+                "activity": "Run a 2-minute fold-margin recall check on Workbook pp. 10–11 covering Stages 1–3 (First Nations Custodianship, The 1789 Smallpox Catastrophe, Bennelong: The Tragic Intermediary) and core Tier-3 terms before finishing the enquiry."
               },
               {
-                "time": "08–24m",
-                "label": "Stages 4–5 & Sources C–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 (\"Pemulwuy: The Rainbow Warrior\" and \"The Hawkesbury River Frontier War\") to complete the Verso spine, then interrogate Source C (Portrait of Woollarawarre Bennelong in European Dress…), Source D (Patyegarang’s Dialogue in William Dawes’s Notebooks, 1790–1791), Source E (Governor Philip Gidley King's Government Proclamation…) to weigh competing perspectives."
+                "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
+                "time": "14m",
+                "label": "Stages 4–5 & Sources C–E",
+                "instruction": "Read Stages 4–5 (Pemulwuy: The Rainbow Warrior & The Hawkesbury River Frontier War) to complete Workbook pp. 10–11 plus the summary lines and unpack the \"Diplomacy vs Armed Resistance in Sydney\" visual organiser, then compare Source C (Portrait of Woollarawarre Bennelong in European Dress (c. 1798)), Source D (Patyegarang’s Words in William Dawes’s Sydney Language Notebooks (1790–1791)), Source E (Governor Philip Gidley King's Government Proclamation Outlawing Pemulwuy (1 May 1801)).",
+                "activity": "Read Stages 4–5 (Pemulwuy: The Rainbow Warrior & The Hawkesbury River Frontier War) to complete Workbook pp. 10–11 plus the summary lines and unpack the \"Diplomacy vs Armed Resistance in Sydney\" visual organiser, then compare Source C (Portrait of Woollarawarre Bennelong in European Dress (c. 1798)), Source D (Patyegarang’s Words in William Dawes’s Sydney Language Notebooks (1790–1791)), Source E (Governor Philip Gidley King's Government Proclamation Outlawing Pemulwuy (1 May 1801))."
               },
               {
-                "time": "24–44m",
-                "label": "Recto Workbook Extended Writing",
-                "instruction": "Model using the Word Bank and Analytical Connectives, then have pupils complete their Recto writing task (Chronological Historical Narrative • Analytical Account (3 Paragraphs • 10 mins))."
+                "phase": "Phase 3: Living Conflict Graph: First Contact to Frontier Warfare (p. 12) (10 mins)",
+                "time": "10m",
+                "label": "Thinking Lab (p. 12)",
+                "instruction": "Complete Living Conflict Graph: First Contact to Frontier Warfare (p. 12) facing pp. 10–11, weighing causal drivers and primary evidence directly on the worksheet before drafting.",
+                "activity": "Complete Living Conflict Graph: First Contact to Frontier Warfare (p. 12) facing pp. 10–11, weighing causal drivers and primary evidence directly on the worksheet before drafting."
               },
               {
-                "time": "44–50m",
-                "label": "Tap-Tile Consolidation & Live Critique",
-                "instruction": "Review one pupil paragraph under the visualiser against the model answer and complete the end-of-lesson Tap-Tile Summary Cloze."
+                "phase": "Phase 4: Extended Writing (p. 13) & Consolidation (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 13)",
+                "instruction": "Write Chronological Narrative on Indigenous resistance and frontier conflict (1788–1802) on Workbook p. 13 using notes from pp. 10–11 and p. 12, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Synthesis Canvas (pp. 26–27)).",
+                "activity": "Write Chronological Narrative on Indigenous resistance and frontier conflict (1788–1802) on Workbook p. 13 using notes from pp. 10–11 and p. 12, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Synthesis Canvas (pp. 26–27))."
               }
             ]
           }
@@ -6535,52 +6589,70 @@ export default {
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • 50 mins)",
+            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • pp. 16–17) (50 mins)",
+            "focus": "The Invasion of Van Diemen’s Land, The Black War & Governor Arthur’s Martial Law, Truganini and the Exile to Wybalenna • Open Cornell Notes (pp. 16–17) & Centrefold Bridge",
             "phases": [
               {
-                "time": "00–08m",
+                "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
+                "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "instruction": "Complete the 5-question Do Now starter retrieving last lesson (\"Frontier Warfare: Smallpox, Bennelong & Pemulwuy’s Resistance (1788–1802)\": First Nations Custodianship, The 1789 Smallpox Catastrophe, Bennelong: The Tragic Intermediary) alongside earlier unit recall."
+                "instruction": "Complete the 5-question spaced Do Now retrieving Enquiry 3 (1789 smallpox outbreak, Bennelong’s diplomacy, and Pemulwuy’s 12-year resistance) (strictly zero pre-testing of today’s new content).",
+                "activity": "Complete the 5-question spaced Do Now retrieving Enquiry 3 (1789 smallpox outbreak, Bennelong’s diplomacy, and Pemulwuy’s 12-year resistance) (strictly zero pre-testing of today’s new content)."
               },
               {
-                "time": "08–28m",
-                "label": "Modelled Shared Reading & Verso Spine (Stages 1–3)",
-                "instruction": "Read Stages 1–3 (\"The Invasion of Van Diemen’s Land\", \"The Black War & Governor Arthur’s Martial Law\", and \"Truganini and the Exile to Wybalenna\") aloud or with 1.0x studio audio, guiding pupils to summarise each stage on their Verso Pupil Workbook spine."
+                "phase": "Phase 2: Shared Reading & Open Cornell Notes (pp. 16–17) (20 mins)",
+                "time": "20m",
+                "label": "Shared Reading & Cornell (pp. 16–17)",
+                "instruction": "Open Workbook pp. 16–17 and read Stages 1–3 (The Invasion of Van Diemen’s Land, The Black War & Governor Arthur’s Martial Law, Truganini and the Exile to Wybalenna) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 16–17. Introduce or consolidate Sheet Centrefold (pp. 14–15) contrasting Joseph Lycett’s John Macarthur’s Estate, Parramatta (c. 1824) with Benjamin Duterrau’s The Conciliation (1840) alongside the lesson narrative.",
+                "activity": "Open Workbook pp. 16–17 and read Stages 1–3 (The Invasion of Van Diemen’s Land, The Black War & Governor Arthur’s Martial Law, Truganini and the Exile to Wybalenna) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 16–17. Introduce or consolidate Sheet Centrefold (pp. 14–15) contrasting Joseph Lycett’s John Macarthur’s Estate, Parramatta (c. 1824) with Benjamin Duterrau’s The Conciliation (1840) alongside the lesson narrative."
               },
               {
-                "time": "28–44m",
-                "label": "Primary Source Investigation (Sources A–B)",
-                "instruction": "Unpack Source A (Deposition of Convict Edward White on the Risdon Cove…) and Source B (Governor George Arthur's Pictorial Proclamation Board…), cross-referencing contemporary details and provenance against Stages 1–3."
+                "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
+                "time": "14m",
+                "label": "Sources A–B Investigation",
+                "instruction": "Interrogate Source A (Deposition of Convict Edward White on the Risdon Cove Massacre (3 May 1804)) and Source B (Governor George Arthur's Pictorial Proclamation Board (c. 1829)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source A (Deposition of Convict Edward White on the Risdon Cove Massacre (3 May 1804)) and Source B (Governor George Arthur's Pictorial Proclamation Board (c. 1829)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
-                "time": "44–50m",
-                "label": "Formative Hinge Plenary",
-                "instruction": "Check whole-class understanding before Lesson 2 using the Hinge Question: \"Why did the British military respond to an Indigenous kangaroo hunt with lethal artillery fire?\""
+                "phase": "Phase 4: Class Discussion Check (8 mins)",
+                "time": "8m",
+                "label": "Class Discussion Check",
+                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why did the hanging of seven white stockmen after the 1838 Myall Creek Massacre fail to stop violence across the Australian pastoral frontier?\"",
+                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why did the hanging of seven white stockmen after the 1838 Myall Creek Massacre fail to stop violence across the Australian pastoral frontier?\""
               }
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Turning Points, Disciplinary Sources & Extended Writing (Stages 4–5 • 50 mins)",
+            "title": "Lesson 2: Stages 4–5, Thinking Lab (p. 18) & Extended Writing (p. 19) (50 mins)",
+            "focus": "Stages 4–5 (Squatters and the Great Merino Land Grab & The Myall Creek Reckoning), Historians’ Debate Lab: Reynolds vs Windschuttle (p. 18) & Writing (p. 19)",
             "phases": [
               {
-                "time": "00–08m",
-                "label": "Part 1 Retrieval & Vocabulary Anchor",
-                "instruction": "Rapid recall of Lesson 1 Stages 1–3 (\"The Invasion of Van Diemen’s Land\" → \"Truganini and the Exile to Wybalenna\") and core lesson vocabulary before completing the enquiry."
+                "phase": "Phase 1: Cornell Fold Check & Vocabulary Anchor (8 mins)",
+                "time": "8m",
+                "label": "Cornell Fold & Vocab Check",
+                "instruction": "Run a 2-minute fold-margin recall check on Workbook pp. 16–17 covering Stages 1–3 (The Invasion of Van Diemen’s Land, The Black War & Governor Arthur’s Martial Law, Truganini and the Exile to Wybalenna) and core Tier-3 terms before finishing the enquiry.",
+                "activity": "Run a 2-minute fold-margin recall check on Workbook pp. 16–17 covering Stages 1–3 (The Invasion of Van Diemen’s Land, The Black War & Governor Arthur’s Martial Law, Truganini and the Exile to Wybalenna) and core Tier-3 terms before finishing the enquiry."
               },
               {
-                "time": "08–24m",
-                "label": "Stages 4–5 & Sources C–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 (\"Squatters and the Great Merino Land Grab\" and \"The Myall Creek Reckoning\") to complete the Verso spine, then interrogate Source C (The 1846 Wybalenna Petition to Queen Victoria), Source D (Report of the British Parliamentary Select Committee…), Source E (Deposition of William Hobbs on the Myall Creek…) to weigh competing perspectives."
+                "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
+                "time": "14m",
+                "label": "Stages 4–5 & Sources C–E",
+                "instruction": "Read Stages 4–5 (Squatters and the Great Merino Land Grab & The Myall Creek Reckoning) to complete Workbook pp. 16–17 plus the summary lines and unpack the \"How Pastoral Expansion Reshaped Colonial Australia\" visual organiser, then compare Source C (The Wybalenna (Flinders Island) Petition to Queen Victoria (17 February 1846)), Source D (Report of the British Parliamentary Select Committee on Aborigines (1837)), Source E (Deposition of William Hobbs on the Myall Creek Massacre (9 July 1838)).",
+                "activity": "Read Stages 4–5 (Squatters and the Great Merino Land Grab & The Myall Creek Reckoning) to complete Workbook pp. 16–17 plus the summary lines and unpack the \"How Pastoral Expansion Reshaped Colonial Australia\" visual organiser, then compare Source C (The Wybalenna (Flinders Island) Petition to Queen Victoria (17 February 1846)), Source D (Report of the British Parliamentary Select Committee on Aborigines (1837)), Source E (Deposition of William Hobbs on the Myall Creek Massacre (9 July 1838))."
               },
               {
-                "time": "24–44m",
-                "label": "Recto Workbook Extended Writing",
-                "instruction": "Model using the Word Bank and Analytical Connectives, then have pupils complete their Recto writing task (Comparing Historical Interpretations • Contrasting Views (2 Paragraphs • 10 mins))."
+                "phase": "Phase 3: Historians’ Debate Lab: Reynolds vs Windschuttle (p. 18) (10 mins)",
+                "time": "10m",
+                "label": "Thinking Lab (p. 18)",
+                "instruction": "Complete Historians’ Debate Lab: Reynolds vs Windschuttle (p. 18) facing pp. 16–17, weighing causal drivers and primary evidence directly on the worksheet before drafting.",
+                "activity": "Complete Historians’ Debate Lab: Reynolds vs Windschuttle (p. 18) facing pp. 16–17, weighing causal drivers and primary evidence directly on the worksheet before drafting."
               },
               {
-                "time": "44–50m",
-                "label": "Tap-Tile Consolidation & Live Critique",
-                "instruction": "Review one pupil paragraph under the visualiser against the model answer and complete the end-of-lesson Tap-Tile Summary Cloze."
+                "phase": "Phase 4: Extended Writing (p. 19) & Consolidation (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 19)",
+                "instruction": "Write Balanced Judgement Essay on peaceful settlement vs frontier warfare (1803–1840) on Workbook p. 19 using notes from pp. 16–17 and p. 18, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Synthesis Canvas (pp. 26–27)).",
+                "activity": "Write Balanced Judgement Essay on peaceful settlement vs frontier warfare (1803–1840) on Workbook p. 19 using notes from pp. 16–17 and p. 18, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Synthesis Canvas (pp. 26–27))."
               }
             ]
           }
@@ -7090,7 +7162,32 @@ export default {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> On 10 June 1838 at Myall Creek station in New South Wales, eleven armed white stockmen rode into a peaceful camp. Tying up unarmed elders, women, and children, the gang murdered 28 Wirrayaraay people before burning their bodies to hide the crime. When the station manager reported the remains, Governor George Gipps ordered the killers arrested.</p>\n<p class=\"prose-p\">After a first Sydney jury cleared the men, Gipps ordered a second trial in which 7 white stockmen were hanged for murder. Never before had a colonial court executed white settlers for killing Aboriginal people. Yet furious squatter outrage drove future frontier violence underground, as settlers turned to poison and secrecy to escape the law.</p>",
           "image": "/images/ks3_aus/aus_l4_b4_myall_creek_massacre_1838_engraving.jpg",
           "image_alt": "1841 steel engraving signed Phiz from The Chronicles of Crime showing armed mounted stockmen with swords and pistols driving tethered Wirrayaraay women, children, and elders during the June 1838 Myall Creek Massacre.",
-          "caption": "The 1841 engraving by Hablot Knight Browne (\"Phiz\") in The Chronicles of Crime depicting mounted white stockmen roping unarmed Wirrayaraay families during the June 1838 Myall Creek Massacre: Governor Gipps prosecuted the killers and hanged seven men, sparking furious squatter outrage and frontier secrecy."
+          "caption": "The 1841 engraving by Hablot Knight Browne (\"Phiz\") in The Chronicles of Crime depicting mounted white stockmen roping unarmed Wirrayaraay families during the June 1838 Myall Creek Massacre: Governor Gipps prosecuted the killers and hanged seven men, sparking furious squatter outrage and frontier secrecy.",
+          "concept_widget": {
+            "layout": "ripple",
+            "placement": "post_stage_5",
+            "eyebrow": "Frontier Conflict • 1803–1840",
+            "title": "How Pastoral Expansion Reshaped Colonial Australia",
+            "bands": [
+              {
+                "horizon": "Immediate • 1803–1830",
+                "title": "Van Diemen’s Land & The Black War",
+                "detail": "After the 1804 Risdon Cove shooting and Midland sheep grants, Governor Arthur declared martial law and launched the failed 2,200-man Black Line."
+              },
+              {
+                "horizon": "Medium-Term • 1830–1838",
+                "title": "Wybalenna Exile & Merino Land Grab",
+                "detail": "Truganini and ~200 Palawa were locked on windy Flinders Island, while Yorkshire wool demand drove squatters whose sheep destroyed yam daisies."
+              },
+              {
+                "horizon": "Long-Term • 1838 Onwards",
+                "title": "Myall Creek & Secret Violence",
+                "detail": "Hanging seven stockmen for murdering 28 Wirrayaraay people marked a legal first, yet settler anger pushed frontier killings toward poison and secrecy."
+              }
+            ],
+            "discussion_prompt": "How did wool mills in Yorkshire directly affect Aboriginal food sources and frontier conflict twelve thousand miles away?",
+            "prose_hash": "1173e5ade258"
+          }
         }
       ],
       "quick_quiz": [
@@ -8536,52 +8633,70 @@ export default {
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • 50 mins)",
+            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • pp. 20–21) (50 mins)",
+            "focus": "Gold Fever: Ballarat & Bendigo, The Gold Commission & Licence Hunts, The Eureka Stockade • Open Cornell Notes (pp. 20–21)",
             "phases": [
               {
-                "time": "00–08m",
+                "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
+                "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "instruction": "Complete the 5-question Do Now starter retrieving last lesson (\"The Frontier Wars, Pastoral Expansion & The Black War (1803–1840)\": The Invasion of Van Diemen’s Land, The Black War & Governor Arthur’s Martial Law, Truganini and the Exile to Wybalenna) alongside earlier unit recall."
+                "instruction": "Complete the 5-question spaced Do Now retrieving Enquiry 4 (Risdon Cove 1804, Governor Arthur’s Black Line, Wybalenna, and 1838 Myall Creek trial) (strictly zero pre-testing of today’s new content).",
+                "activity": "Complete the 5-question spaced Do Now retrieving Enquiry 4 (Risdon Cove 1804, Governor Arthur’s Black Line, Wybalenna, and 1838 Myall Creek trial) (strictly zero pre-testing of today’s new content)."
               },
               {
-                "time": "08–28m",
-                "label": "Modelled Shared Reading & Verso Spine (Stages 1–3)",
-                "instruction": "Read Stages 1–3 (\"Gold Fever: Ballarat & Bendigo\", \"The Gold Commission & Licence Hunts\", and \"The Eureka Stockade\") aloud or with 1.0x studio audio, guiding pupils to summarise each stage on their Verso Pupil Workbook spine."
+                "phase": "Phase 2: Shared Reading & Open Cornell Notes (pp. 20–21) (20 mins)",
+                "time": "20m",
+                "label": "Shared Reading & Cornell (pp. 20–21)",
+                "instruction": "Open Workbook pp. 20–21 and read Stages 1–3 (Gold Fever: Ballarat & Bendigo, The Gold Commission & Licence Hunts, The Eureka Stockade) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 20–21.",
+                "activity": "Open Workbook pp. 20–21 and read Stages 1–3 (Gold Fever: Ballarat & Bendigo, The Gold Commission & Licence Hunts, The Eureka Stockade) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 20–21."
               },
               {
-                "time": "28–44m",
-                "label": "Primary Source Investigation (Sources A–B)",
-                "instruction": "Unpack Source A (Ellen Clacy, A Lady’s Visit to the Gold Diggings of Australia in 1852–53) and Source B (Colony of Victoria Gold Mining Licence Issued to…), cross-referencing contemporary details and provenance against Stages 1–3."
+                "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
+                "time": "14m",
+                "label": "Sources A–B Investigation",
+                "instruction": "Interrogate Source A (Ellen Clacy, A Lady’s Visit to the Gold Diggings of Australia in 1852–53 (1853)) and Source B (Colony of Victoria Gold Mining Licence Issued to Raffaello Carboni (17 October 1854)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source A (Ellen Clacy, A Lady’s Visit to the Gold Diggings of Australia in 1852–53 (1853)) and Source B (Colony of Victoria Gold Mining Licence Issued to Raffaello Carboni (17 October 1854)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
-                "time": "44–50m",
-                "label": "Formative Hinge Plenary",
-                "instruction": "Check whole-class understanding before Lesson 2 using the Hinge Question: \"How did women’s daily labour on the Victorian goldfields differ from the myth of instant fortune?\""
+                "phase": "Phase 4: Class Discussion Check (8 mins)",
+                "time": "8m",
+                "label": "Class Discussion Check",
+                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why did the birth of Australian democracy between Eureka (1854) and Federation (1901) expand voting rights for white working men while deepening legal exclusion for First Nations and Chinese people?\"",
+                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why did the birth of Australian democracy between Eureka (1854) and Federation (1901) expand voting rights for white working men while deepening legal exclusion for First Nations and Chinese people?\""
               }
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Turning Points, Disciplinary Sources & Extended Writing (Stages 4–5 • 50 mins)",
+            "title": "Lesson 2: Stages 4–5, Thinking Lab (p. 22) & Extended Writing (p. 23) (50 mins)",
+            "focus": "Stages 4–5 (Chinese Miners & The White Australia Policy & First Nations Survival & The Mabo Legacy), Significance Pyramid: What Reshaped Australia Most (1851–1992)? (p. 22) & Writing (p. 23)",
             "phases": [
               {
-                "time": "00–08m",
-                "label": "Part 1 Retrieval & Vocabulary Anchor",
-                "instruction": "Rapid recall of Lesson 1 Stages 1–3 (\"Gold Fever: Ballarat & Bendigo\" → \"The Eureka Stockade\") and core lesson vocabulary before completing the enquiry."
+                "phase": "Phase 1: Cornell Fold Check & Vocabulary Anchor (8 mins)",
+                "time": "8m",
+                "label": "Cornell Fold & Vocab Check",
+                "instruction": "Run a 2-minute fold-margin recall check on Workbook pp. 20–21 covering Stages 1–3 (Gold Fever: Ballarat & Bendigo, The Gold Commission & Licence Hunts, The Eureka Stockade) and core Tier-3 terms before finishing the enquiry.",
+                "activity": "Run a 2-minute fold-margin recall check on Workbook pp. 20–21 covering Stages 1–3 (Gold Fever: Ballarat & Bendigo, The Gold Commission & Licence Hunts, The Eureka Stockade) and core Tier-3 terms before finishing the enquiry."
               },
               {
-                "time": "08–24m",
-                "label": "Stages 4–5 & Sources C–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 (\"Chinese Miners & The White Australia Policy\" and \"First Nations Survival & The Mabo Legacy\") to complete the Verso spine, then interrogate Source C (Charles Doudiet, Swearing Allegiance to the Southern…), Source D (Commonwealth of Australia Immigration Restriction Act…), Source E (Aborigines Progressive Association, Day of Mourning &…) to weigh competing perspectives."
+                "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
+                "time": "14m",
+                "label": "Stages 4–5 & Sources C–E",
+                "instruction": "Read Stages 4–5 (Chinese Miners & The White Australia Policy & First Nations Survival & The Mabo Legacy) to complete Workbook pp. 20–21 plus the summary lines and unpack the \"From Exclusion to the Mabo Ruling\" visual organiser, then compare Source C (Charles Doudiet, Swearing Allegiance to the Southern Cross at Eureka (1854)), Source D (Commonwealth of Australia Immigration Restriction Act (The Dictation Test, 1901)), Source E (Aborigines Progressive Association, Day of Mourning & Protest at the Australian Hall (26 January 1938)).",
+                "activity": "Read Stages 4–5 (Chinese Miners & The White Australia Policy & First Nations Survival & The Mabo Legacy) to complete Workbook pp. 20–21 plus the summary lines and unpack the \"From Exclusion to the Mabo Ruling\" visual organiser, then compare Source C (Charles Doudiet, Swearing Allegiance to the Southern Cross at Eureka (1854)), Source D (Commonwealth of Australia Immigration Restriction Act (The Dictation Test, 1901)), Source E (Aborigines Progressive Association, Day of Mourning & Protest at the Australian Hall (26 January 1938))."
               },
               {
-                "time": "24–44m",
-                "label": "Recto Workbook Extended Writing",
-                "instruction": "Model using the Word Bank and Analytical Connectives, then have pupils complete their Recto writing task (Evaluative Historical Essay • Balanced Judgement (3 Paragraphs • 15 mins))."
+                "phase": "Phase 3: Significance Pyramid: What Reshaped Australia Most (1851–1992)? (p. 22) (10 mins)",
+                "time": "10m",
+                "label": "Thinking Lab (p. 22)",
+                "instruction": "Complete Significance Pyramid: What Reshaped Australia Most (1851–1992)? (p. 22) facing pp. 20–21, weighing causal drivers and primary evidence directly on the worksheet before drafting.",
+                "activity": "Complete Significance Pyramid: What Reshaped Australia Most (1851–1992)? (p. 22) facing pp. 20–21, weighing causal drivers and primary evidence directly on the worksheet before drafting."
               },
               {
-                "time": "44–50m",
-                "label": "Tap-Tile Consolidation & Live Critique",
-                "instruction": "Review one pupil paragraph under the visualiser against the model answer and complete the end-of-lesson Tap-Tile Summary Cloze."
+                "phase": "Phase 4: Extended Writing (p. 23) & Consolidation (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 23)",
+                "instruction": "Write Balanced Judgement Essay on Gold Rush, Eureka Stockade & Federation legacy on Workbook p. 23 using notes from pp. 20–21 and p. 22, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Synthesis Canvas (pp. 26–27)).",
+                "activity": "Write Balanced Judgement Essay on Gold Rush, Eureka Stockade & Federation legacy on Workbook p. 23 using notes from pp. 20–21 and p. 22, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Synthesis Canvas (pp. 26–27))."
               }
             ]
           }

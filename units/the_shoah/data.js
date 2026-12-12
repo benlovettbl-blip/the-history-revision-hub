@@ -330,52 +330,70 @@ export default {
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • 50 mins)",
+            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • pp. 2–3) (50 mins)",
+            "focus": "The European Mosaic: 9.5 Million Lives, Yiddishland: The Cultural Heartland of Eastern Europe, Integration, Patriotism, and Civic Life in Central Europe • Open Cornell Notes (pp. 2–3)",
             "phases": [
               {
-                "time": "00–08m",
+                "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
+                "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "instruction": "Complete the 5-question Do Now starter retrieving foundational prior knowledge (interwar European geography after 1918, democratic citizenship in Weimar Germany, and centuries-old Jewish communities across Europe—strictly zero self-testing of today's new content)."
+                "instruction": "Complete the 5-question spaced Do Now retrieving Interwar European geography after 1918, Weimar citizenship, and Europe’s historic Jewish communities (strictly zero pre-testing of today’s new content).",
+                "activity": "Complete the 5-question spaced Do Now retrieving Interwar European geography after 1918, Weimar citizenship, and Europe’s historic Jewish communities (strictly zero pre-testing of today’s new content)."
               },
               {
-                "time": "08–28m",
-                "label": "Modelled Shared Reading & Verso Spine (Stages 1–3)",
-                "instruction": "Read Stages 1–3 (\"The European Mosaic: 9.5 Million Lives\", \"Yiddishland: The Cultural Heartland of Eastern Europe\", and \"Integration, Patriotism, and Civic Life in Central Europe\") aloud or with 1.0x studio audio, guiding pupils to summarise each stage on their Verso Pupil Workbook spine."
+                "phase": "Phase 2: Shared Reading & Open Cornell Notes (pp. 2–3) (20 mins)",
+                "time": "20m",
+                "label": "Shared Reading & Cornell (pp. 2–3)",
+                "instruction": "Open Workbook pp. 2–3 and model Stage 1 worked shorthand lines 1–3 on the board; read Stages 1–3 (The European Mosaic: 9.5 Million Lives, Yiddishland: The Cultural Heartland of Eastern Europe, Integration, Patriotism, and Civic Life in Central Europe) aloud, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 2–3.",
+                "activity": "Open Workbook pp. 2–3 and model Stage 1 worked shorthand lines 1–3 on the board; read Stages 1–3 (The European Mosaic: 9.5 Million Lives, Yiddishland: The Cultural Heartland of Eastern Europe, Integration, Patriotism, and Civic Life in Central Europe) aloud, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 2–3."
               },
               {
-                "time": "28–44m",
-                "label": "Primary Source Investigation (Sources A–B)",
-                "instruction": "Unpack Source A (Pre-War Jewish Population Distribution Across Europe…) and Source B (Nalewki Street Bookstore and Yiddish Publishing Hub,…), cross-referencing contemporary details and provenance against Stages 1–3."
+                "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
+                "time": "14m",
+                "label": "Sources A–B Investigation",
+                "instruction": "Interrogate Source A (Pauline Wengeroff, Memoirs of a Grandmother (1910)) and Source B (Esther Gitlin at E. Gitlin’s Bookstore on Nalewki Street, Warsaw (1930s)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source A (Pauline Wengeroff, Memoirs of a Grandmother (1910)) and Source B (Esther Gitlin at E. Gitlin’s Bookstore on Nalewki Street, Warsaw (1930s)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
-                "time": "44–50m",
-                "label": "Formative Hinge Plenary",
-                "instruction": "Check whole-class understanding before Lesson 2 using the Hinge Question: \"Why did the immense geographic concentration of Jewish populations in Poland and the western USSR make Nazi eastward military conquest after 1939 immediately catastrophic for European Jewry?\""
+                "phase": "Phase 4: Class Discussion Check (8 mins)",
+                "time": "8m",
+                "label": "Class Discussion Check",
+                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why did nineteenth-century racial theorists like Wilhelm Marr make modern antisemitism far more inescapable than medieval religious anti-Judaism?\"",
+                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why did nineteenth-century racial theorists like Wilhelm Marr make modern antisemitism far more inescapable than medieval religious anti-Judaism?\""
               }
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Turning Points, Disciplinary Sources & Extended Writing (Stages 4–5 • 50 mins)",
+            "title": "Lesson 2: Stages 4–5, Primary Witness (p. 4) & Extended Writing (p. 5) (50 mins)",
+            "focus": "Stages 4–5 (The Sephardic World: Heritage of Southern Europe & From Religious Anti-Judaism to Racial Antisemitism), Primary Witness Spread (Phase 1 • p. 4) & Writing (p. 5)",
             "phases": [
               {
-                "time": "00–08m",
-                "label": "Part 1 Retrieval & Vocabulary Anchor",
-                "instruction": "Rapid recall of Lesson 1 Stages 1–3 (\"The European Mosaic: 9.5 Million Lives\" → \"Integration, Patriotism, and Civic Life in Central Europe\") and core lesson vocabulary before completing the enquiry."
+                "phase": "Phase 1: Cornell Fold Check & Vocabulary Anchor (8 mins)",
+                "time": "8m",
+                "label": "Cornell Fold & Vocab Check",
+                "instruction": "Run a 2-minute fold-margin recall check on Workbook pp. 2–3 covering Stages 1–3 (The European Mosaic: 9.5 Million Lives, Yiddishland: The Cultural Heartland of Eastern Europe, Integration, Patriotism, and Civic Life in Central Europe) and core Tier-3 terms before finishing the enquiry.",
+                "activity": "Run a 2-minute fold-margin recall check on Workbook pp. 2–3 covering Stages 1–3 (The European Mosaic: 9.5 Million Lives, Yiddishland: The Cultural Heartland of Eastern Europe, Integration, Patriotism, and Civic Life in Central Europe) and core Tier-3 terms before finishing the enquiry."
               },
               {
-                "time": "08–24m",
-                "label": "Stages 4–5 & Sources C–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 (\"The Sephardic World: Heritage of Southern Europe\" and \"The Dark Shift: From Religious Anti-Judaism to Racial Antisemitism\") to complete the Verso spine, then interrogate Source C (German Jewish Soldiers Celebrating Hanukkah on the…), Source D (Sephardic Jewish Trade Guild Marching in Salonica (c.…), Source E (Cover of Wilhelm Marr’s 'Der Sieg des Judenthums über…) to weigh competing perspectives."
+                "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
+                "time": "14m",
+                "label": "Stages 4–5 & Sources C–E",
+                "instruction": "Read Stages 4–5 (The Sephardic World: Heritage of Southern Europe & From Religious Anti-Judaism to Racial Antisemitism) to complete Workbook pp. 2–3 plus the summary lines and unpack the \"From Religious Anti-Judaism to Nazi Racial Lie\" visual organiser, then compare Source C (German Jewish Soldiers Celebrating Hanukkah on the Western Front (December 1916)), Source D (Sephardic Jewish Trade Guild Marching in Salonica (c. 1908–1912)), Source E (Cover of Wilhelm Marr’s 'Der Sieg des Judenthums über das Germanenthum' (1879)).",
+                "activity": "Read Stages 4–5 (The Sephardic World: Heritage of Southern Europe & From Religious Anti-Judaism to Racial Antisemitism) to complete Workbook pp. 2–3 plus the summary lines and unpack the \"From Religious Anti-Judaism to Nazi Racial Lie\" visual organiser, then compare Source C (German Jewish Soldiers Celebrating Hanukkah on the Western Front (December 1916)), Source D (Sephardic Jewish Trade Guild Marching in Salonica (c. 1908–1912)), Source E (Cover of Wilhelm Marr’s 'Der Sieg des Judenthums über das Germanenthum' (1879))."
               },
               {
-                "time": "24–44m",
-                "label": "Recto Workbook Extended Writing",
-                "instruction": "Model using the Word Bank and Analytical Connectives, then have pupils complete their Recto writing task (Short Historical Focus • Two Key Features (2 Sentences • 5 mins))."
+                "phase": "Phase 3: Primary Witness Spread (Phase 1 • p. 4) (10 mins)",
+                "time": "10m",
+                "label": "Primary Witness (p. 4)",
+                "instruction": "Guide pupils through the solemn Primary Witness Spread (Phase 1 • p. 4) facing pp. 2–3, anchoring human testimony and historical accuracy ahead of writing.",
+                "activity": "Guide pupils through the solemn Primary Witness Spread (Phase 1 • p. 4) facing pp. 2–3, anchoring human testimony and historical accuracy ahead of writing."
               },
               {
-                "time": "44–50m",
-                "label": "Tap-Tile Consolidation & Live Critique",
-                "instruction": "Review one pupil paragraph under the visualiser against the model answer and complete the end-of-lesson Tap-Tile Summary Cloze."
+                "phase": "Phase 4: Extended Writing (p. 5) & Consolidation (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 5)",
+                "instruction": "Write Written Synthesis: Two Key Features on pre-war diversity and antisemitism (p. 5) on Workbook p. 5 using notes from pp. 2–3 and p. 4, review one model answer under the visualiser, and set the p. 36 Home Read-Aloud QR (1933 Europe Atlas (p. 32), Four-Phase Chronology Spine (p. 33) & Closing Reflection (pp. 34–35)).",
+                "activity": "Write Written Synthesis: Two Key Features on pre-war diversity and antisemitism (p. 5) on Workbook p. 5 using notes from pp. 2–3 and p. 4, review one model answer under the visualiser, and set the p. 36 Home Read-Aloud QR (1933 Europe Atlas (p. 32), Four-Phase Chronology Spine (p. 33) & Closing Reflection (pp. 34–35))."
               }
             ]
           }
@@ -2171,52 +2189,70 @@ export default {
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • 50 mins)",
+            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • pp. 6–7) (50 mins)",
+            "focus": "The April Boycott and the Civil Service Purge, The 1935 Nuremberg Laws: Redefining Citizenship, Daily Exclusion and Social Death • Open Cornell Notes (pp. 6–7)",
             "phases": [
               {
-                "time": "00–08m",
+                "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
+                "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "instruction": "Complete the 5-question Do Now starter retrieving last lesson (\"Pre-War Diversity & Antisemitism\": The European Mosaic: 9.5 Million Lives, Yiddishland: The Cultural Heartland of Eastern Europe, Integration, Patriotism, and Civic Life in Central Europe) alongside earlier unit recall."
+                "instruction": "Complete the 5-question spaced Do Now retrieving Enquiry 1 (9.5 million European Jews, Yiddishland, German Jewish integration, and racial antisemitism) (strictly zero pre-testing of today’s new content).",
+                "activity": "Complete the 5-question spaced Do Now retrieving Enquiry 1 (9.5 million European Jews, Yiddishland, German Jewish integration, and racial antisemitism) (strictly zero pre-testing of today’s new content)."
               },
               {
-                "time": "08–28m",
-                "label": "Modelled Shared Reading & Verso Spine (Stages 1–3)",
-                "instruction": "Read Stages 1–3 (\"The Boycott and the Civil Service Purge\", \"The 1935 Nuremberg Laws: Redefining Citizenship\", and \"Daily Exclusion and \"Social Death\"\") aloud or with 1.0x studio audio, guiding pupils to summarise each stage on their Verso Pupil Workbook spine."
+                "phase": "Phase 2: Shared Reading & Open Cornell Notes (pp. 6–7) (20 mins)",
+                "time": "20m",
+                "label": "Shared Reading & Cornell (pp. 6–7)",
+                "instruction": "Open Workbook pp. 6–7 and read Stages 1–3 (The April Boycott and the Civil Service Purge, The 1935 Nuremberg Laws: Redefining Citizenship, Daily Exclusion and Social Death) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 6–7.",
+                "activity": "Open Workbook pp. 6–7 and read Stages 1–3 (The April Boycott and the Civil Service Purge, The 1935 Nuremberg Laws: Redefining Citizenship, Daily Exclusion and Social Death) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 6–7."
               },
               {
-                "time": "28–44m",
-                "label": "Primary Source Investigation (Sources A–B)",
-                "instruction": "Unpack Source A (SA Stormtroopers Enforcing the Anti-Jewish Boycott in…) and Source B (The Nuremberg Laws Racial Classification Diagram…), cross-referencing contemporary details and provenance against Stages 1–3."
+                "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
+                "time": "14m",
+                "label": "Sources A–B Investigation",
+                "instruction": "Interrogate Source A (Armed SA Stormtrooper Enforcing the Anti-Jewish Boycott in Berlin (1 April 1933)) and Source B (The Nuremberg Laws Racial Classification Diagram (September 1935)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source A (Armed SA Stormtrooper Enforcing the Anti-Jewish Boycott in Berlin (1 April 1933)) and Source B (The Nuremberg Laws Racial Classification Diagram (September 1935)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
-                "time": "44–50m",
-                "label": "Formative Hinge Plenary",
-                "instruction": "Check whole-class understanding before Lesson 2 using the Hinge Question: \"Why did the Nazi leadership orchestrate a public, visible boycott before passing legislation to purge the civil service?\""
+                "phase": "Phase 4: Class Discussion Check (8 mins)",
+                "time": "8m",
+                "label": "Class Discussion Check",
+                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"How do Professor Victor Klemperer's Dresden diary (Source C) and the Frankfurt firefighter orders on 10 November 1938 (Source D) prove that Kristallnacht was a major turning point rather than a random street riot?\"",
+                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"How do Professor Victor Klemperer's Dresden diary (Source C) and the Frankfurt firefighter orders on 10 November 1938 (Source D) prove that Kristallnacht was a major turning point rather than a random street riot?\""
               }
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Turning Points, Disciplinary Sources & Extended Writing (Stages 4–5 • 50 mins)",
+            "title": "Lesson 2: Stages 4–5, Primary Witness (p. 8) & Extended Writing (p. 9) (50 mins)",
+            "focus": "Stages 4–5 (The November Pogrom: Kristallnacht & Closed Borders and the Kindertransport), Primary Witness Spread (Phase 2: Cumulative Exclusion & Closed Borders • p. 8) & Writing (p. 9)",
             "phases": [
               {
-                "time": "00–08m",
-                "label": "Part 1 Retrieval & Vocabulary Anchor",
-                "instruction": "Rapid recall of Lesson 1 Stages 1–3 (\"The Boycott and the Civil Service Purge\" → \"Daily Exclusion and \"Social Death\"\") and core lesson vocabulary before completing the enquiry."
+                "phase": "Phase 1: Cornell Fold Check & Vocabulary Anchor (8 mins)",
+                "time": "8m",
+                "label": "Cornell Fold & Vocab Check",
+                "instruction": "Run a 2-minute fold-margin recall check on Workbook pp. 6–7 covering Stages 1–3 (The April Boycott and the Civil Service Purge, The 1935 Nuremberg Laws: Redefining Citizenship, Daily Exclusion and Social Death) and core Tier-3 terms before finishing the enquiry.",
+                "activity": "Run a 2-minute fold-margin recall check on Workbook pp. 6–7 covering Stages 1–3 (The April Boycott and the Civil Service Purge, The 1935 Nuremberg Laws: Redefining Citizenship, Daily Exclusion and Social Death) and core Tier-3 terms before finishing the enquiry."
               },
               {
-                "time": "08–24m",
-                "label": "Stages 4–5 & Sources C–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 (\"The November Pogrom\" and \"The Refugee Crisis: Closed Doors and the Kindertransport\") to complete the Verso spine, then interrogate Source C (Professor Victor Klemperer in Dresden (1930s)), Source D (Spectators Watching the Boerneplatz Synagogue Burning…), Source E (Delegates at the Évian Conference on Jewish Refugees…) to weigh competing perspectives."
+                "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
+                "time": "14m",
+                "label": "Stages 4–5 & Sources C–E",
+                "instruction": "Read Stages 4–5 (The November Pogrom: Kristallnacht & Closed Borders and the Kindertransport) to complete Workbook pp. 6–7 plus the summary lines and unpack the \"Step-by-Step Exclusion Before the War\" visual organiser, then compare Source C (Professor Victor Klemperer in Dresden (1930s)), Source D (Spectators Watching the Boerneplatz Synagogue Burning in Frankfurt am Main (10 November 1938)), Source E (Lore Segal, Other People’s Houses (Kindertransport, December 1938)).",
+                "activity": "Read Stages 4–5 (The November Pogrom: Kristallnacht & Closed Borders and the Kindertransport) to complete Workbook pp. 6–7 plus the summary lines and unpack the \"Step-by-Step Exclusion Before the War\" visual organiser, then compare Source C (Professor Victor Klemperer in Dresden (1930s)), Source D (Spectators Watching the Boerneplatz Synagogue Burning in Frankfurt am Main (10 November 1938)), Source E (Lore Segal, Other People’s Houses (Kindertransport, December 1938))."
               },
               {
-                "time": "24–44m",
-                "label": "Recto Workbook Extended Writing",
-                "instruction": "Model using the Word Bank and Analytical Connectives, then have pupils complete their Recto writing task (Chronological Historical Narrative • Analytical Account (3 Paragraphs • 12 mins))."
+                "phase": "Phase 3: Primary Witness Spread (Phase 2: Cumulative Exclusion & Closed Borders • p. 8) (10 mins)",
+                "time": "10m",
+                "label": "Primary Witness (p. 8)",
+                "instruction": "Guide pupils through the solemn Primary Witness Spread (Phase 2: Cumulative Exclusion & Closed Borders • p. 8) facing pp. 6–7, anchoring human testimony and historical accuracy ahead of writing.",
+                "activity": "Guide pupils through the solemn Primary Witness Spread (Phase 2: Cumulative Exclusion & Closed Borders • p. 8) facing pp. 6–7, anchoring human testimony and historical accuracy ahead of writing."
               },
               {
-                "time": "44–50m",
-                "label": "Tap-Tile Consolidation & Live Critique",
-                "instruction": "Review one pupil paragraph under the visualiser against the model answer and complete the end-of-lesson Tap-Tile Summary Cloze."
+                "phase": "Phase 4: Extended Writing (p. 9) & Consolidation (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 9)",
+                "instruction": "Write Chronological Narrative (3 short paragraphs) from 1933 boycott to Kristallnacht (p. 9) on Workbook p. 9 using notes from pp. 6–7 and p. 8, review one model answer under the visualiser, and set the p. 36 Home Read-Aloud QR (1933 Europe Atlas (p. 32), Four-Phase Chronology Spine (p. 33) & Closing Reflection (pp. 34–35)).",
+                "activity": "Write Chronological Narrative (3 short paragraphs) from 1933 boycott to Kristallnacht (p. 9) on Workbook p. 9 using notes from pp. 6–7 and p. 8, review one model answer under the visualiser, and set the p. 36 Home Read-Aloud QR (1933 Europe Atlas (p. 32), Four-Phase Chronology Spine (p. 33) & Closing Reflection (pp. 34–35))."
               }
             ]
           }
@@ -3806,52 +3842,70 @@ export default {
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • 50 mins)",
+            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • pp. 10–11) (50 mins)",
+            "focus": "The Conquest of Poland and Heydrich’s Schnellbrief, Armbands, Plunder, and Forced Labour in Occupied Poland, Sealed Behind Brick Walls: The Łódź and Warsaw Ghettos • Open Cornell Notes (pp. 10–11) & Centrefold Bridge",
             "phases": [
               {
-                "time": "00–08m",
+                "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
+                "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "instruction": "Complete the 5-question Do Now starter retrieving last lesson (\"Stripping Rights & Kristallnacht (1933–1939)\": The Boycott and the Civil Service Purge, The 1935 Nuremberg Laws: Redefining Citizenship, Daily Exclusion and \"Social Death\") alongside earlier unit recall."
+                "instruction": "Complete the 5-question spaced Do Now retrieving Enquiry 2 (April 1933 boycott, 1935 Nuremberg Laws, 400+ decrees, Nov 1938 Kristallnacht, and Kindertransport) (strictly zero pre-testing of today’s new content).",
+                "activity": "Complete the 5-question spaced Do Now retrieving Enquiry 2 (April 1933 boycott, 1935 Nuremberg Laws, 400+ decrees, Nov 1938 Kristallnacht, and Kindertransport) (strictly zero pre-testing of today’s new content)."
               },
               {
-                "time": "08–28m",
-                "label": "Modelled Shared Reading & Verso Spine (Stages 1–3)",
-                "instruction": "Read Stages 1–3 (\"The Conquest of Poland and Heydrich’s Plan\", \"Stigmatisation, Forced Labour, and the Yellow Star\", and \"The Walls Go Up: The Warsaw and Łódź Ghettos\") aloud or with 1.0x studio audio, guiding pupils to summarise each stage on their Verso Pupil Workbook spine."
+                "phase": "Phase 2: Shared Reading & Open Cornell Notes (pp. 10–11) (20 mins)",
+                "time": "20m",
+                "label": "Shared Reading & Cornell (pp. 10–11)",
+                "instruction": "Open Workbook pp. 10–11 and read Stages 1–3 (The Conquest of Poland and Heydrich’s Schnellbrief, Armbands, Plunder, and Forced Labour in Occupied Poland, Sealed Behind Brick Walls: The Łódź and Warsaw Ghettos) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 10–11. Introduce or consolidate Six Lives Micro-Histories Centrefold (pp. 18–19) alongside the lesson narrative.",
+                "activity": "Open Workbook pp. 10–11 and read Stages 1–3 (The Conquest of Poland and Heydrich’s Schnellbrief, Armbands, Plunder, and Forced Labour in Occupied Poland, Sealed Behind Brick Walls: The Łódź and Warsaw Ghettos) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 10–11. Introduce or consolidate Six Lives Micro-Histories Centrefold (pp. 18–19) alongside the lesson narrative."
               },
               {
-                "time": "28–44m",
-                "label": "Primary Source Investigation (Sources A–B)",
-                "instruction": "Unpack Source A (Reinhard Heydrich and the Schnellbrief on…) and Source B (Star of David Armband Mandated in Occupied Poland…), cross-referencing contemporary details and provenance against Stages 1–3."
+                "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
+                "time": "14m",
+                "label": "Sources A–B Investigation",
+                "instruction": "Interrogate Source A (Reinhard Heydrich and the Schnellbrief on Concentration of Jews (21 September 1939)) and Source B (Star of David Armband Mandated in Occupied Poland (November 1939)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source A (Reinhard Heydrich and the Schnellbrief on Concentration of Jews (21 September 1939)) and Source B (Star of David Armband Mandated in Occupied Poland (November 1939)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
-                "time": "44–50m",
-                "label": "Formative Hinge Plenary",
-                "instruction": "Check whole-class understanding before Lesson 2 using the Hinge Question: \"Why is the distinction Heydrich draws between \"short-term stages\" and the \"final aim\" central to historical debates on the development of the Holocaust?\""
+                "phase": "Phase 4: Class Discussion Check (8 mins)",
+                "time": "8m",
+                "label": "Class Discussion Check",
+                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why did historian Emanuel Ringelblum and nineteen-year-old David Graber risk execution to bury diaries and German decrees inside metal milk cans beneath the Warsaw Ghetto?\"",
+                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why did historian Emanuel Ringelblum and nineteen-year-old David Graber risk execution to bury diaries and German decrees inside metal milk cans beneath the Warsaw Ghetto?\""
               }
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Turning Points, Disciplinary Sources & Extended Writing (Stages 4–5 • 50 mins)",
+            "title": "Lesson 2: Stages 4–5, Primary Witness (p. 12) & Extended Writing (p. 13) (50 mins)",
+            "focus": "Stages 4–5 (Calculated Starvation, Typhus, and the Child Smugglers & Spiritual Resistance: Emanuel Ringelblum and the Milk Cans), Primary Witness Spread (Phase 3: Amidah & Spiritual Resistance • p. 12) & Writing (p. 13)",
             "phases": [
               {
-                "time": "00–08m",
-                "label": "Part 1 Retrieval & Vocabulary Anchor",
-                "instruction": "Rapid recall of Lesson 1 Stages 1–3 (\"The Conquest of Poland and Heydrich’s Plan\" → \"The Walls Go Up: The Warsaw and Łódź Ghettos\") and core lesson vocabulary before completing the enquiry."
+                "phase": "Phase 1: Cornell Fold Check & Vocabulary Anchor (8 mins)",
+                "time": "8m",
+                "label": "Cornell Fold & Vocab Check",
+                "instruction": "Run a 2-minute fold-margin recall check on Workbook pp. 10–11 covering Stages 1–3 (The Conquest of Poland and Heydrich’s Schnellbrief, Armbands, Plunder, and Forced Labour in Occupied Poland, Sealed Behind Brick Walls: The Łódź and Warsaw Ghettos) and core Tier-3 terms before finishing the enquiry.",
+                "activity": "Run a 2-minute fold-margin recall check on Workbook pp. 10–11 covering Stages 1–3 (The Conquest of Poland and Heydrich’s Schnellbrief, Armbands, Plunder, and Forced Labour in Occupied Poland, Sealed Behind Brick Walls: The Łódź and Warsaw Ghettos) and core Tier-3 terms before finishing the enquiry."
               },
               {
-                "time": "08–24m",
-                "label": "Stages 4–5 & Sources C–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 (\"Starvation, Typhus, and the Child Smugglers\" and \"Spiritual Resistance: The Secret Oneg Shabbat Archive\") to complete the Verso spine, then interrogate Source C (Official Plan of the Warsaw Ghetto Enclosure (15…), Source D (Polish Jewish Child Smuggler Squeezing Through Ghetto…), Source E (Aluminium Milk Can and David Graber’s Testament…) to weigh competing perspectives."
+                "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
+                "time": "14m",
+                "label": "Stages 4–5 & Sources C–E",
+                "instruction": "Read Stages 4–5 (Calculated Starvation, Typhus, and the Child Smugglers & Spiritual Resistance: Emanuel Ringelblum and the Milk Cans) to complete Workbook pp. 10–11 plus the summary lines and unpack the \"Spiritual and Cultural Resistance Inside Warsaw\" visual organiser, then compare Source C (Official Plan of the Warsaw Ghetto Enclosure (15 October 1940)), Source D (Forced Labour and Survival Inside the Warsaw Ghetto (1941)), Source E (Aluminium Milk Can and David Graber’s Testament (Warsaw Ghetto, 1942)).",
+                "activity": "Read Stages 4–5 (Calculated Starvation, Typhus, and the Child Smugglers & Spiritual Resistance: Emanuel Ringelblum and the Milk Cans) to complete Workbook pp. 10–11 plus the summary lines and unpack the \"Spiritual and Cultural Resistance Inside Warsaw\" visual organiser, then compare Source C (Official Plan of the Warsaw Ghetto Enclosure (15 October 1940)), Source D (Forced Labour and Survival Inside the Warsaw Ghetto (1941)), Source E (Aluminium Milk Can and David Graber’s Testament (Warsaw Ghetto, 1942))."
               },
               {
-                "time": "24–44m",
-                "label": "Recto Workbook Extended Writing",
-                "instruction": "Model using the Word Bank and Analytical Connectives, then have pupils complete their Recto writing task (Primary Source Enquiry • Content & Provenance (2 Paragraphs • 12 mins))."
+                "phase": "Phase 3: Primary Witness Spread (Phase 3: Amidah & Spiritual Resistance • p. 12) (10 mins)",
+                "time": "10m",
+                "label": "Primary Witness (p. 12)",
+                "instruction": "Guide pupils through the solemn Primary Witness Spread (Phase 3: Amidah & Spiritual Resistance • p. 12) facing pp. 10–11, anchoring human testimony and historical accuracy ahead of writing.",
+                "activity": "Guide pupils through the solemn Primary Witness Spread (Phase 3: Amidah & Spiritual Resistance • p. 12) facing pp. 10–11, anchoring human testimony and historical accuracy ahead of writing."
               },
               {
-                "time": "44–50m",
-                "label": "Tap-Tile Consolidation & Live Critique",
-                "instruction": "Review one pupil paragraph under the visualiser against the model answer and complete the end-of-lesson Tap-Tile Summary Cloze."
+                "phase": "Phase 4: Extended Writing (p. 13) & Consolidation (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 13)",
+                "instruction": "Write Primary Source Enquiry (Content, Context & Provenance) on Warsaw Ghetto sources (p. 13) on Workbook p. 13 using notes from pp. 10–11 and p. 12, review one model answer under the visualiser, and set the p. 36 Home Read-Aloud QR (1933 Europe Atlas (p. 32), Four-Phase Chronology Spine (p. 33) & Closing Reflection (pp. 34–35)).",
+                "activity": "Write Primary Source Enquiry (Content, Context & Provenance) on Warsaw Ghetto sources (p. 13) on Workbook p. 13 using notes from pp. 10–11 and p. 12, review one model answer under the visualiser, and set the p. 36 Home Read-Aloud QR (1933 Europe Atlas (p. 32), Four-Phase Chronology Spine (p. 33) & Closing Reflection (pp. 34–35))."
               }
             ]
           }
@@ -5482,52 +5536,70 @@ export default {
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • 50 mins)",
+            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • pp. 14–15) (50 mins)",
+            "focus": "Operation Barbarossa: A War of Annihilation, The Einsatzgruppen and Order Police Battalions, The Massacre at Babyn Yar Outside Kyiv • Open Cornell Notes (pp. 14–15) & Centrefold Bridge",
             "phases": [
               {
-                "time": "00–08m",
+                "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
+                "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "instruction": "Complete the 5-question Do Now starter retrieving last lesson (\"WWII Outbreak & Ghettoisation (1939–1941)\": The Conquest of Poland and Heydrich’s Plan, Stigmatisation, Forced Labour, and the Yellow Star, The Walls Go Up: The Warsaw and Łódź Ghettos) alongside earlier unit recall."
+                "instruction": "Complete the 5-question spaced Do Now retrieving Enquiry 3 (1939 Schnellbrief, Yellow Star, Warsaw & Łódź ghettos, and Ringelblum’s Oyneg Shabbat) (strictly zero pre-testing of today’s new content).",
+                "activity": "Complete the 5-question spaced Do Now retrieving Enquiry 3 (1939 Schnellbrief, Yellow Star, Warsaw & Łódź ghettos, and Ringelblum’s Oyneg Shabbat) (strictly zero pre-testing of today’s new content)."
               },
               {
-                "time": "08–28m",
-                "label": "Modelled Shared Reading & Verso Spine (Stages 1–3)",
-                "instruction": "Read Stages 1–3 (\"Operation Barbarossa: Ideological Annihilation\", \"The Einsatzgruppen and Order Police Battalions\", and \"The Massacre at Babi Yar\") aloud or with 1.0x studio audio, guiding pupils to summarise each stage on their Verso Pupil Workbook spine."
+                "phase": "Phase 2: Shared Reading & Open Cornell Notes (pp. 14–15) (20 mins)",
+                "time": "20m",
+                "label": "Shared Reading & Cornell (pp. 14–15)",
+                "instruction": "Open Workbook pp. 14–15 and read Stages 1–3 (Operation Barbarossa: A War of Annihilation, The Einsatzgruppen and Order Police Battalions, The Massacre at Babyn Yar Outside Kyiv) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 14–15. Introduce or consolidate Six Lives Micro-Histories Centrefold (pp. 18–19) alongside the lesson narrative.",
+                "activity": "Open Workbook pp. 14–15 and read Stages 1–3 (Operation Barbarossa: A War of Annihilation, The Einsatzgruppen and Order Police Battalions, The Massacre at Babyn Yar Outside Kyiv) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 14–15. Introduce or consolidate Six Lives Micro-Histories Centrefold (pp. 18–19) alongside the lesson narrative."
               },
               {
-                "time": "28–44m",
-                "label": "Primary Source Investigation (Sources A–B)",
-                "instruction": "Unpack Source A (Facsimile of the OKW Guidelines / Commissar Order…) and Source B (The Stahlecker Report Execution Map (January 1942)), cross-referencing contemporary details and provenance against Stages 1–3."
+                "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
+                "time": "14m",
+                "label": "Sources A–B Investigation",
+                "instruction": "Interrogate Source A (Facsimile of the OKW Guidelines / Commissar Order (Kommissarbefehl, June 1941)) and Source B (The Stahlecker Report Execution Map (January 1942)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source A (Facsimile of the OKW Guidelines / Commissar Order (Kommissarbefehl, June 1941)) and Source B (The Stahlecker Report Execution Map (January 1942)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
-                "time": "44–50m",
-                "label": "Formative Hinge Plenary",
-                "instruction": "Check whole-class understanding before Lesson 2 using the Hinge Question: \"How did the German High Command’s official orders prepare ordinary soldiers to accept and facilitate mass atrocities against civilian populations?\""
+                "phase": "Phase 4: Class Discussion Check (8 mins)",
+                "time": "8m",
+                "label": "Class Discussion Check",
+                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why does studying Operation Barbarossa in summer 1941 overturn the common belief that the Holocaust happened entirely behind barbed wire inside gas chambers?\"",
+                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why does studying Operation Barbarossa in summer 1941 overturn the common belief that the Holocaust happened entirely behind barbed wire inside gas chambers?\""
               }
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Turning Points, Disciplinary Sources & Extended Writing (Stages 4–5 • 50 mins)",
+            "title": "Lesson 2: Stages 4–5, Primary Witness (p. 16) & Extended Writing (p. 17) (50 mins)",
+            "focus": "Stages 4–5 (Ponary Forest and Collaboration Across the Baltics & Minsk, Perpetrator Strain, and Chełmno Gas Vans), Primary Witness Spread (Phase 4: Holocaust by Bullets & \"Ordinary Men\" • p. 16) & Writing (p. 17)",
             "phases": [
               {
-                "time": "00–08m",
-                "label": "Part 1 Retrieval & Vocabulary Anchor",
-                "instruction": "Rapid recall of Lesson 1 Stages 1–3 (\"Operation Barbarossa: Ideological Annihilation\" → \"The Massacre at Babi Yar\") and core lesson vocabulary before completing the enquiry."
+                "phase": "Phase 1: Cornell Fold Check & Vocabulary Anchor (8 mins)",
+                "time": "8m",
+                "label": "Cornell Fold & Vocab Check",
+                "instruction": "Run a 2-minute fold-margin recall check on Workbook pp. 14–15 covering Stages 1–3 (Operation Barbarossa: A War of Annihilation, The Einsatzgruppen and Order Police Battalions, The Massacre at Babyn Yar Outside Kyiv) and core Tier-3 terms before finishing the enquiry.",
+                "activity": "Run a 2-minute fold-margin recall check on Workbook pp. 14–15 covering Stages 1–3 (Operation Barbarossa: A War of Annihilation, The Einsatzgruppen and Order Police Battalions, The Massacre at Babyn Yar Outside Kyiv) and core Tier-3 terms before finishing the enquiry."
               },
               {
-                "time": "08–24m",
-                "label": "Stages 4–5 & Sources C–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 (\"Massacres Across the Baltics and Local Collaboration\" and \"Perpetrator Strain and the Shift toward Industrial Murder\") to complete the Verso spine, then interrogate Source C (The Ravine at Babi Yar Near Kyiv (September–October…), Source D (Execution Pits in the Ponary (Paneriai) Forest Near…), Source E (Magirus-Deutz Gas Van Recovered at Chełmno…) to weigh competing perspectives."
+                "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
+                "time": "14m",
+                "label": "Stages 4–5 & Sources C–E",
+                "instruction": "Read Stages 4–5 (Ponary Forest and Collaboration Across the Baltics & Minsk, Perpetrator Strain, and Chełmno Gas Vans) to complete Workbook pp. 14–15 plus the summary lines and unpack the \"From Operation Barbarossa to Mobile Gas Vans\" visual organiser, then compare Source C (Witness Statement of Dina Pronicheva on Babi Yar (24 January 1946)), Source D (Execution Pits in the Ponary (Paneriai) Forest Near Vilna (1941–1944)), Source E (Magirus-Deutz Gas Van Recovered at Chełmno Extermination Camp (1945)).",
+                "activity": "Read Stages 4–5 (Ponary Forest and Collaboration Across the Baltics & Minsk, Perpetrator Strain, and Chełmno Gas Vans) to complete Workbook pp. 14–15 plus the summary lines and unpack the \"From Operation Barbarossa to Mobile Gas Vans\" visual organiser, then compare Source C (Witness Statement of Dina Pronicheva on Babi Yar (24 January 1946)), Source D (Execution Pits in the Ponary (Paneriai) Forest Near Vilna (1941–1944)), Source E (Magirus-Deutz Gas Van Recovered at Chełmno Extermination Camp (1945))."
               },
               {
-                "time": "24–44m",
-                "label": "Recto Workbook Extended Writing",
-                "instruction": "Model using the Word Bank and Analytical Connectives, then have pupils complete their Recto writing task (Comparing Historical Interpretations • Contrasting Views (2 Paragraphs • 12 mins))."
+                "phase": "Phase 3: Primary Witness Spread (Phase 4: Holocaust by Bullets & \"Ordinary Men\" • p. 16) (10 mins)",
+                "time": "10m",
+                "label": "Primary Witness (p. 16)",
+                "instruction": "Guide pupils through the solemn Primary Witness Spread (Phase 4: Holocaust by Bullets & \"Ordinary Men\" • p. 16) facing pp. 14–15, anchoring human testimony and historical accuracy ahead of writing.",
+                "activity": "Guide pupils through the solemn Primary Witness Spread (Phase 4: Holocaust by Bullets & \"Ordinary Men\" • p. 16) facing pp. 14–15, anchoring human testimony and historical accuracy ahead of writing."
               },
               {
-                "time": "44–50m",
-                "label": "Tap-Tile Consolidation & Live Critique",
-                "instruction": "Review one pupil paragraph under the visualiser against the model answer and complete the end-of-lesson Tap-Tile Summary Cloze."
+                "phase": "Phase 4: Extended Writing (p. 17) & Consolidation (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 17)",
+                "instruction": "Write Comparing Interpretations on why ordinary police killers murdered civilians (p. 17) on Workbook p. 17 using notes from pp. 14–15 and p. 16, review one model answer under the visualiser, and set the p. 36 Home Read-Aloud QR (1933 Europe Atlas (p. 32), Four-Phase Chronology Spine (p. 33) & Closing Reflection (pp. 34–35)).",
+                "activity": "Write Comparing Interpretations on why ordinary police killers murdered civilians (p. 17) on Workbook p. 17 using notes from pp. 14–15 and p. 16, review one model answer under the visualiser, and set the p. 36 Home Read-Aloud QR (1933 Europe Atlas (p. 32), Four-Phase Chronology Spine (p. 33) & Closing Reflection (pp. 34–35))."
               }
             ]
           }
@@ -5959,7 +6031,40 @@ export default {
             "studio_voice_label": "Forensic Evidence · 1942 Memo",
             "image_alt": "Postwar forensic investigators in coats inspecting a captured Magirus-Deutz box van used at Chełmno extermination camp to asphyxiate victims with carbon monoxide exhaust"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> By late 1941, German squads had shot over 500,000 people across the east. In August 1941, SS chief Heinrich Himmler grew physically sick while watching a mass shooting near Minsk. Soon officers reported shooter nervous breakdowns and heavy drinking among execution squads.</p><p class=\"prose-p\">Concerned only for his killers, Himmler ordered technicians to distance men from the act of murder. In December 1941 at Chełmno in Poland, SS guards suffocated victims inside sealed vans using engine exhaust. Those mobile gas vans marked the chilling step from open-air pits to stationary death camps.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> By late 1941, German squads had shot over 500,000 people across the east. In August 1941, SS chief Heinrich Himmler grew physically sick while watching a mass shooting near Minsk. Soon officers reported shooter nervous breakdowns and heavy drinking among execution squads.</p><p class=\"prose-p\">Concerned only for his killers, Himmler ordered technicians to distance men from the act of murder. In December 1941 at Chełmno in Poland, SS guards suffocated victims inside sealed vans using engine exhaust. Those mobile gas vans marked the chilling step from open-air pits to stationary death camps.</p>",
+          "concept_widget": {
+            "layout": "domino",
+            "placement": "post_stage_5",
+            "eyebrow": "Escalation to Mass Murder • 1941",
+            "title": "From Operation Barbarossa to Mobile Gas Vans",
+            "nodes": [
+              {
+                "date": "22 June 1941",
+                "title": "War of Extermination",
+                "detail": "Three million German troops invaded the USSR under the Commissar Order and Nazi lies.",
+                "hinge": "Invasion removed all legal restraints."
+              },
+              {
+                "date": "June–Aug 1941",
+                "title": "Einsatzgruppen & Police",
+                "detail": "SS squads and Order Police Battalion 101 widened shootings to whole Jewish families.",
+                "hinge": "Mass shootings became systematic policy."
+              },
+              {
+                "date": "Sept–Late 1941",
+                "title": "Babyn Yar & Ponary",
+                "detail": "Killers shot 33,771 Kyiv Jews in 36 hours at Babyn Yar and 70,000+ near Vilna.",
+                "hinge": "Over 1.5 million victims were murdered across the East."
+              },
+              {
+                "date": "Dec 1941",
+                "title": "Chełmno Gas Vans",
+                "detail": "After Himmler watched Minsk shootings, SS units began gassing victims in sealed Chełmno vans."
+              }
+            ],
+            "discussion_prompt": "How do the 1941 shootings at Babyn Yar and Ponary challenge the myth that the Shoah began in gas chambers?",
+            "prose_hash": "954aca9681d6"
+          }
         }
       ],
       "pair_share": {
@@ -7272,52 +7377,70 @@ export default {
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • 50 mins)",
+            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • pp. 20–21) (50 mins)",
+            "focus": "The Wannsee Conference: Coordinating Murder, Operation Reinhard: The Pure Extermination Camps, Auschwitz-Birkenau: Ramp Selection and Zyklon B • Open Cornell Notes (pp. 20–21)",
             "phases": [
               {
-                "time": "00–08m",
+                "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
+                "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "instruction": "Complete the 5-question Do Now starter retrieving last lesson (\"Barbarossa & The Holocaust by Bullets (1941–1942)\": Operation Barbarossa: Ideological Annihilation, The Einsatzgruppen and Order Police Battalions, The Massacre at Babi Yar) alongside earlier unit recall."
+                "instruction": "Complete the 5-question spaced Do Now retrieving Enquiry 4 (June 1941 Barbarossa, Einsatzgruppen, Babyn Yar, Ponary, and Chełmno gas vans) (strictly zero pre-testing of today’s new content).",
+                "activity": "Complete the 5-question spaced Do Now retrieving Enquiry 4 (June 1941 Barbarossa, Einsatzgruppen, Babyn Yar, Ponary, and Chełmno gas vans) (strictly zero pre-testing of today’s new content)."
               },
               {
-                "time": "08–28m",
-                "label": "Modelled Shared Reading & Verso Spine (Stages 1–3)",
-                "instruction": "Read Stages 1–3 (\"The Wannsee Conference: The Bureaucracy of Murder\", \"Operation Reinhard: The Pure Death Camps\", and \"Auschwitz-Birkenau: The Factory of Industrial Death\") aloud or with 1.0x studio audio, guiding pupils to summarise each stage on their Verso Pupil Workbook spine."
+                "phase": "Phase 2: Shared Reading & Open Cornell Notes (pp. 20–21) (20 mins)",
+                "time": "20m",
+                "label": "Shared Reading & Cornell (pp. 20–21)",
+                "instruction": "Open Workbook pp. 20–21 and read Stages 1–3 (The Wannsee Conference: Coordinating Murder, Operation Reinhard: The Pure Extermination Camps, Auschwitz-Birkenau: Ramp Selection and Zyklon B) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 20–21.",
+                "activity": "Open Workbook pp. 20–21 and read Stages 1–3 (The Wannsee Conference: Coordinating Murder, Operation Reinhard: The Pure Extermination Camps, Auschwitz-Birkenau: Ramp Selection and Zyklon B) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 20–21."
               },
               {
-                "time": "28–44m",
-                "label": "Primary Source Investigation (Sources A–B)",
-                "instruction": "Unpack Source A (Hermann Göring’s Endlösung Authorisation Directive to…) and Source B (The Höfle Telegram (11 January 1943, Bletchley Park…), cross-referencing contemporary details and provenance against Stages 1–3."
+                "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
+                "time": "14m",
+                "label": "Sources A–B Investigation",
+                "instruction": "Interrogate Source A (Reinhard Heydrich’s Wannsee Conference Protocol & Transmittal to Martin Luther (Jan–Feb 1942)) and Source B (The Höfle Telegram (11 January 1943, Bletchley Park Intercept)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source A (Reinhard Heydrich’s Wannsee Conference Protocol & Transmittal to Martin Luther (Jan–Feb 1942)) and Source B (The Höfle Telegram (11 January 1943, Bletchley Park Intercept)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
-                "time": "44–50m",
-                "label": "Formative Hinge Plenary",
-                "instruction": "Check whole-class understanding before Lesson 2 using the Hinge Question: \"How does the Wannsee Protocol prove that the \"Final Solution\" was an enterprise of the entire German civil service, not merely rogue SS fanatics?\""
+                "phase": "Phase 4: Class Discussion Check (8 mins)",
+                "time": "8m",
+                "label": "Class Discussion Check",
+                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"What made Operation Reinhard camps (Belzec, Sobibor, Treblinka) fundamentally different from pre-war concentration camps—and how do the 1943–1944 uprisings shatter the myth of passive victimhood?\"",
+                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"What made Operation Reinhard camps (Belzec, Sobibor, Treblinka) fundamentally different from pre-war concentration camps—and how do the 1943–1944 uprisings shatter the myth of passive victimhood?\""
               }
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Turning Points, Disciplinary Sources & Extended Writing (Stages 4–5 • 50 mins)",
+            "title": "Lesson 2: Stages 4–5, Primary Witness (p. 22) & Extended Writing (p. 23) (50 mins)",
+            "focus": "Stages 4–5 (The Warsaw Ghetto Uprising & Uprisings Inside Treblinka, Sobibór, and Birkenau), Primary Witness Spread (Phase 4: Death-Camp Logistics & Armed Uprisings • p. 22) & Writing (p. 23)",
             "phases": [
               {
-                "time": "00–08m",
-                "label": "Part 1 Retrieval & Vocabulary Anchor",
-                "instruction": "Rapid recall of Lesson 1 Stages 1–3 (\"The Wannsee Conference: The Bureaucracy of Murder\" → \"Auschwitz-Birkenau: The Factory of Industrial Death\") and core lesson vocabulary before completing the enquiry."
+                "phase": "Phase 1: Cornell Fold Check & Vocabulary Anchor (8 mins)",
+                "time": "8m",
+                "label": "Cornell Fold & Vocab Check",
+                "instruction": "Run a 2-minute fold-margin recall check on Workbook pp. 20–21 covering Stages 1–3 (The Wannsee Conference: Coordinating Murder, Operation Reinhard: The Pure Extermination Camps, Auschwitz-Birkenau: Ramp Selection and Zyklon B) and core Tier-3 terms before finishing the enquiry.",
+                "activity": "Run a 2-minute fold-margin recall check on Workbook pp. 20–21 covering Stages 1–3 (The Wannsee Conference: Coordinating Murder, Operation Reinhard: The Pure Extermination Camps, Auschwitz-Birkenau: Ramp Selection and Zyklon B) and core Tier-3 terms before finishing the enquiry."
               },
               {
-                "time": "08–24m",
-                "label": "Stages 4–5 & Sources C–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 (\"The Warsaw Ghetto Uprising\" and \"Revolts in the Death Camps and the Partisans\") to complete the Verso spine, then interrogate Source C (Continental Rail Logistics & SS Blueprint of…), Source D (Captured ŻOB Fighters in the Warsaw Ghetto (May 1943)), Source E (Roza Robota and the Sonderkommando Revolt at…) to weigh competing perspectives."
+                "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
+                "time": "14m",
+                "label": "Stages 4–5 & Sources C–E",
+                "instruction": "Read Stages 4–5 (The Warsaw Ghetto Uprising & Uprisings Inside Treblinka, Sobibór, and Birkenau) to complete Workbook pp. 20–21 plus the summary lines and unpack the \"Nazi Killing Machinery and Jewish Armed Resistance\" visual organiser, then compare Source C (Continental Rail Logistics & SS Blueprint of Crematorium II, Birkenau (1942–1944)), Source D (Captured ŻOB Fighters in the Warsaw Ghetto (May 1943)), Source E (Roza Robota and the Sonderkommando Revolt at Crematorium IV (Auschwitz-Birkenau, October 1944)).",
+                "activity": "Read Stages 4–5 (The Warsaw Ghetto Uprising & Uprisings Inside Treblinka, Sobibór, and Birkenau) to complete Workbook pp. 20–21 plus the summary lines and unpack the \"Nazi Killing Machinery and Jewish Armed Resistance\" visual organiser, then compare Source C (Continental Rail Logistics & SS Blueprint of Crematorium II, Birkenau (1942–1944)), Source D (Captured ŻOB Fighters in the Warsaw Ghetto (May 1943)), Source E (Roza Robota and the Sonderkommando Revolt at Crematorium IV (Auschwitz-Birkenau, October 1944))."
               },
               {
-                "time": "24–44m",
-                "label": "Recto Workbook Extended Writing",
-                "instruction": "Model using the Word Bank and Analytical Connectives, then have pupils complete their Recto writing task (Short Historical Focus • Two Key Features (2 Sentences • 5 mins))."
+                "phase": "Phase 3: Primary Witness Spread (Phase 4: Death-Camp Logistics & Armed Uprisings • p. 22) (10 mins)",
+                "time": "10m",
+                "label": "Primary Witness (p. 22)",
+                "instruction": "Guide pupils through the solemn Primary Witness Spread (Phase 4: Death-Camp Logistics & Armed Uprisings • p. 22) facing pp. 20–21, anchoring human testimony and historical accuracy ahead of writing.",
+                "activity": "Guide pupils through the solemn Primary Witness Spread (Phase 4: Death-Camp Logistics & Armed Uprisings • p. 22) facing pp. 20–21, anchoring human testimony and historical accuracy ahead of writing."
               },
               {
-                "time": "44–50m",
-                "label": "Tap-Tile Consolidation & Live Critique",
-                "instruction": "Review one pupil paragraph under the visualiser against the model answer and complete the end-of-lesson Tap-Tile Summary Cloze."
+                "phase": "Phase 4: Extended Writing (p. 23) & Consolidation (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 23)",
+                "instruction": "Write Written Synthesis: Two Key Features on the \"Final Solution\" and Jewish uprisings (p. 23) on Workbook p. 23 using notes from pp. 20–21 and p. 22, review one model answer under the visualiser, and set the p. 36 Home Read-Aloud QR (1933 Europe Atlas (p. 32), Four-Phase Chronology Spine (p. 33) & Closing Reflection (pp. 34–35)).",
+                "activity": "Write Written Synthesis: Two Key Features on the \"Final Solution\" and Jewish uprisings (p. 23) on Workbook p. 23 using notes from pp. 20–21 and p. 22, review one model answer under the visualiser, and set the p. 36 Home Read-Aloud QR (1933 Europe Atlas (p. 32), Four-Phase Chronology Spine (p. 33) & Closing Reflection (pp. 34–35))."
               }
             ]
           }
@@ -7769,7 +7892,37 @@ export default {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> Courageous prisoners fought back even inside heavily guarded death camps. At Treblinka in August 1943, inmates seized weapons from the camp armoury, burned buildings, and launched a breakout of 300 prisoners. Two months later, in October 1943 at Sobibór, an underground prisoner committee ambushed SS guards and helped 300 inmates escape.</p><p class=\"prose-p\">At Auschwitz-Birkenau, young Jewish women led by Roza Robota smuggled tiny pinches of gunpowder inside their clothing from a factory. Using that powder in October 1944, prisoners forced to work in the Jewish Sonderkommando rose up and blew up Crematorium IV. Most died in the fighting, defending human dignity inside the darkest places on earth.</p>",
           "image": "/images/the_shoah/shoah_l5_b4_stanislaw_szmajzner_sobibor.jpg",
           "image_alt": "Wartime photograph of teenage Sobibór extermination camp uprising fighter Stanisław \"Shlomo\" Szmajzner standing in a forest wearing a cap and carrying a Soviet PPSh-41 drum submachine gun after escaping to join the partisans",
-          "caption": "From death camp breakout to forest partisan: Teenage Polish-Jewish goldsmith Stanisław \"Shlomo\" Szmajzner, who smuggled rifles out of the SS armoury during the 14 October 1943 Sobibór mass breakout of 300 prisoners and fought on with partisan units in the forests."
+          "caption": "From death camp breakout to forest partisan: Teenage Polish-Jewish goldsmith Stanisław \"Shlomo\" Szmajzner, who smuggled rifles out of the SS armoury during the 14 October 1943 Sobibór mass breakout of 300 prisoners and fought on with partisan units in the forests.",
+          "concept_widget": {
+            "layout": "matrix",
+            "placement": "post_stage_5",
+            "eyebrow": "Industrial Murder & Defiance • 1942–1944",
+            "title": "Nazi Killing Machinery and Jewish Armed Resistance",
+            "cards": [
+              {
+                "badge": "20 Jan 1942",
+                "title": "The Wannsee Conference",
+                "summary": "Fifteen senior officials chaired by Heydrich with Eichmann coordinated railways to murder 11 million European Jews."
+              },
+              {
+                "badge": "1942–1943",
+                "title": "Operation Reinhard Camps",
+                "summary": "Bełżec, Sobibór, and Treblinka had zero labour selection; gas chambers murdered ~1.7 million victims within hours of arrival."
+              },
+              {
+                "badge": "1942–1944",
+                "title": "Auschwitz-Birkenau",
+                "summary": "Served as both slave-labour camp and killing centre; SS doctors conducted ramp selections using Zyklon B, murdering 1.1m+."
+              },
+              {
+                "badge": "1943–1944",
+                "title": "Armed Jewish Resistance",
+                "summary": "Anielewicz’s ŻOB fought 27 days in Warsaw; inmates broke out of Treblinka and Sobibór; Roza Robota aided the Birkenau revolt."
+              }
+            ],
+            "discussion_prompt": "Why is it vital for historians to study both Nazi railway bureaucracy and the uprisings led by Anielewicz and Roza Robota together?",
+            "prose_hash": "b19f32832a4f"
+          }
         }
       ],
       "pair_share": {
@@ -9131,52 +9284,70 @@ export default {
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • 50 mins)",
+            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • pp. 24–25) (50 mins)",
+            "focus": "Desk Murderers and Reichsbahn Timetables, European Collaboration: Vichy France and Hungary, Silent Bystanders, Public Auctions, and Indifference • Open Cornell Notes (pp. 24–25)",
             "phases": [
               {
-                "time": "00–08m",
+                "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
+                "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "instruction": "Complete the 5-question Do Now starter retrieving last lesson (\"The \"Final Solution\" & Armed Resistance (1942–1944)\": The Wannsee Conference: The Bureaucracy of Murder, Operation Reinhard: The Pure Death Camps, Auschwitz-Birkenau: The Factory of Industrial Death) alongside earlier unit recall."
+                "instruction": "Complete the 5-question spaced Do Now retrieving Enquiry 5 (Jan 1942 Wannsee, Operation Reinhard, Auschwitz-Birkenau, Warsaw Uprising, and Roza Robota) (strictly zero pre-testing of today’s new content).",
+                "activity": "Complete the 5-question spaced Do Now retrieving Enquiry 5 (Jan 1942 Wannsee, Operation Reinhard, Auschwitz-Birkenau, Warsaw Uprising, and Roza Robota) (strictly zero pre-testing of today’s new content)."
               },
               {
-                "time": "08–28m",
-                "label": "Modelled Shared Reading & Verso Spine (Stages 1–3)",
-                "instruction": "Read Stages 1–3 (\"The Bureaucracy of Destruction: Ordinary Professionals\", \"European Collaboration: An All-European Catastrophe\", and \"The Bystanders: Silence, Fear, and Complicity\") aloud or with 1.0x studio audio, guiding pupils to summarise each stage on their Verso Pupil Workbook spine."
+                "phase": "Phase 2: Shared Reading & Open Cornell Notes (pp. 24–25) (20 mins)",
+                "time": "20m",
+                "label": "Shared Reading & Cornell (pp. 24–25)",
+                "instruction": "Open Workbook pp. 24–25 and read Stages 1–3 (Desk Murderers and Reichsbahn Timetables, European Collaboration: Vichy France and Hungary, Silent Bystanders, Public Auctions, and Indifference) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 24–25.",
+                "activity": "Open Workbook pp. 24–25 and read Stages 1–3 (Desk Murderers and Reichsbahn Timetables, European Collaboration: Vichy France and Hungary, Silent Bystanders, Public Auctions, and Indifference) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 24–25."
               },
               {
-                "time": "28–44m",
-                "label": "Primary Source Investigation (Sources A–B)",
-                "instruction": "Unpack Source A (Selection on the Birkenau Railway Ramp (Auschwitz…) and Source B (Arrested Jewish Families at Pithiviers Transit Camp…), cross-referencing contemporary details and provenance against Stages 1–3."
+                "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
+                "time": "14m",
+                "label": "Sources A–B Investigation",
+                "instruction": "Interrogate Source A (Deutsche Reichsbahn Deportation Order (1942) & Birkenau Railway Ramp (1944)) and Source B (Arrested Jewish Families at Pithiviers Transit Camp Following the Vél d’Hiv Roundup (July 1942)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source A (Deutsche Reichsbahn Deportation Order (1942) & Birkenau Railway Ramp (1944)) and Source B (Arrested Jewish Families at Pithiviers Transit Camp Following the Vél d’Hiv Roundup (July 1942)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
-                "time": "44–50m",
-                "label": "Formative Hinge Plenary",
-                "instruction": "Check whole-class understanding before Lesson 2 using the Hinge Question: \"How does an ordinary railway timetable illustrate the concept of the \"banality of evil\" formulated by philosopher Hannah Arendt?\""
+                "phase": "Phase 4: Class Discussion Check (8 mins)",
+                "time": "8m",
+                "label": "Class Discussion Check",
+                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why does comparing Paris in July 1942 (Source B) with Denmark in October 1943 (Source E) prove that local citizens and authorities held real power to determine whether Jewish neighbours lived or died?\"",
+                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why does comparing Paris in July 1942 (Source B) with Denmark in October 1943 (Source E) prove that local citizens and authorities held real power to determine whether Jewish neighbours lived or died?\""
               }
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Turning Points, Disciplinary Sources & Extended Writing (Stages 4–5 • 50 mins)",
+            "title": "Lesson 2: Stages 4–5, Primary Witness (p. 26) & Extended Writing (p. 27) (50 mins)",
+            "focus": "Stages 4–5 (Righteous Among the Nations: Denmark and Le Chambon & Jan Karski’s Testimony and the Allied Dilemma), Primary Witness Spread (Phase 4: Perpetrators, Collaborators, Bystanders & Rescuers • p. 26) & Writing (p. 27)",
             "phases": [
               {
-                "time": "00–08m",
-                "label": "Part 1 Retrieval & Vocabulary Anchor",
-                "instruction": "Rapid recall of Lesson 1 Stages 1–3 (\"The Bureaucracy of Destruction: Ordinary Professionals\" → \"The Bystanders: Silence, Fear, and Complicity\") and core lesson vocabulary before completing the enquiry."
+                "phase": "Phase 1: Cornell Fold Check & Vocabulary Anchor (8 mins)",
+                "time": "8m",
+                "label": "Cornell Fold & Vocab Check",
+                "instruction": "Run a 2-minute fold-margin recall check on Workbook pp. 24–25 covering Stages 1–3 (Desk Murderers and Reichsbahn Timetables, European Collaboration: Vichy France and Hungary, Silent Bystanders, Public Auctions, and Indifference) and core Tier-3 terms before finishing the enquiry.",
+                "activity": "Run a 2-minute fold-margin recall check on Workbook pp. 24–25 covering Stages 1–3 (Desk Murderers and Reichsbahn Timetables, European Collaboration: Vichy France and Hungary, Silent Bystanders, Public Auctions, and Indifference) and core Tier-3 terms before finishing the enquiry."
               },
               {
-                "time": "08–24m",
-                "label": "Stages 4–5 & Sources C–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 (\"Righteous Among the Nations: Courage Defying Death\" and \"Allied Knowledge, Dilemmas, and the Question of Action\") to complete the Verso spine, then interrogate Source C (The Sixth Leaflet of the White Rose Resistance…), Source D (Japanese Transit Visa Hand-Written by Chiune Sugihara…), Source E (Fishing Boats Used to Rescue Danish Jews to Neutral…) to weigh competing perspectives."
+                "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
+                "time": "14m",
+                "label": "Stages 4–5 & Sources C–E",
+                "instruction": "Read Stages 4–5 (Righteous Among the Nations: Denmark and Le Chambon & Jan Karski’s Testimony and the Allied Dilemma) to complete Workbook pp. 24–25 plus the summary lines and unpack the \"Roles Across Nazi-Occupied Europe\" visual organiser, then compare Source C (Otto Rosenberg, A Gypsy in Auschwitz (1999)), Source D (Japanese Transit Visa Hand-Written by Chiune Sugihara (Kaunas, 1940)), Source E (Fishing Boats Used to Rescue Danish Jews to Neutral Sweden (October 1943)).",
+                "activity": "Read Stages 4–5 (Righteous Among the Nations: Denmark and Le Chambon & Jan Karski’s Testimony and the Allied Dilemma) to complete Workbook pp. 24–25 plus the summary lines and unpack the \"Roles Across Nazi-Occupied Europe\" visual organiser, then compare Source C (Otto Rosenberg, A Gypsy in Auschwitz (1999)), Source D (Japanese Transit Visa Hand-Written by Chiune Sugihara (Kaunas, 1940)), Source E (Fishing Boats Used to Rescue Danish Jews to Neutral Sweden (October 1943))."
               },
               {
-                "time": "24–44m",
-                "label": "Recto Workbook Extended Writing",
-                "instruction": "Model using the Word Bank and Analytical Connectives, then have pupils complete their Recto writing task (Primary Source Enquiry • Content & Provenance (2 Paragraphs • 12 mins))."
+                "phase": "Phase 3: Primary Witness Spread (Phase 4: Perpetrators, Collaborators, Bystanders & Rescuers • p. 26) (10 mins)",
+                "time": "10m",
+                "label": "Primary Witness (p. 26)",
+                "instruction": "Guide pupils through the solemn Primary Witness Spread (Phase 4: Perpetrators, Collaborators, Bystanders & Rescuers • p. 26) facing pp. 24–25, anchoring human testimony and historical accuracy ahead of writing.",
+                "activity": "Guide pupils through the solemn Primary Witness Spread (Phase 4: Perpetrators, Collaborators, Bystanders & Rescuers • p. 26) facing pp. 24–25, anchoring human testimony and historical accuracy ahead of writing."
               },
               {
-                "time": "44–50m",
-                "label": "Tap-Tile Consolidation & Live Critique",
-                "instruction": "Review one pupil paragraph under the visualiser against the model answer and complete the end-of-lesson Tap-Tile Summary Cloze."
+                "phase": "Phase 4: Extended Writing (p. 27) & Consolidation (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 27)",
+                "instruction": "Write Primary Source Enquiry (Content, Context & Provenance) on deportation & rescue evidence (p. 27) on Workbook p. 27 using notes from pp. 24–25 and p. 26, review one model answer under the visualiser, and set the p. 36 Home Read-Aloud QR (1933 Europe Atlas (p. 32), Four-Phase Chronology Spine (p. 33) & Closing Reflection (pp. 34–35)).",
+                "activity": "Write Primary Source Enquiry (Content, Context & Provenance) on deportation & rescue evidence (p. 27) on Workbook p. 27 using notes from pp. 24–25 and p. 26, review one model answer under the visualiser, and set the p. 36 Home Read-Aloud QR (1933 Europe Atlas (p. 32), Four-Phase Chronology Spine (p. 33) & Closing Reflection (pp. 34–35))."
               }
             ]
           }
@@ -10808,52 +10979,70 @@ export default {
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • 50 mins)",
+            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • pp. 28–29) (50 mins)",
+            "focus": "The Death Marches: Winter Evacuations, Liberation: Auschwitz, Bergen-Belsen, and Bearing Witness, Stateless Survivors, the Windermere Children, and 1948 • Open Cornell Notes (pp. 28–29)",
             "phases": [
               {
-                "time": "00–08m",
+                "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
+                "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "instruction": "Complete the 5-question Do Now starter retrieving last lesson (\"Responsibility, Complicity & Rescue across Europe\": The Bureaucracy of Destruction: Ordinary Professionals, European Collaboration: An All-European Catastrophe, The Bystanders: Silence, Fear, and Complicity) alongside earlier unit recall."
+                "instruction": "Complete the 5-question spaced Do Now retrieving Enquiry 6 (Reichsbahn timetables, Vichy & Hungarian collaboration, Danish rescue, and Jan Karski) (strictly zero pre-testing of today’s new content).",
+                "activity": "Complete the 5-question spaced Do Now retrieving Enquiry 6 (Reichsbahn timetables, Vichy & Hungarian collaboration, Danish rescue, and Jan Karski) (strictly zero pre-testing of today’s new content)."
               },
               {
-                "time": "08–28m",
-                "label": "Modelled Shared Reading & Verso Spine (Stages 1–3)",
-                "instruction": "Read Stages 1–3 (\"The Death Marches: The Final Spasm of Terror\", \"Liberation: The World Confronts the Unimaginable\", and \"The Painful Aftermath: Displaced Persons and Windermere\") aloud or with 1.0x studio audio, guiding pupils to summarise each stage on their Verso Pupil Workbook spine."
+                "phase": "Phase 2: Shared Reading & Open Cornell Notes (pp. 28–29) (20 mins)",
+                "time": "20m",
+                "label": "Shared Reading & Cornell (pp. 28–29)",
+                "instruction": "Open Workbook pp. 28–29 and read Stages 1–3 (The Death Marches: Winter Evacuations, Liberation: Auschwitz, Bergen-Belsen, and Bearing Witness, Stateless Survivors, the Windermere Children, and 1948) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 28–29.",
+                "activity": "Open Workbook pp. 28–29 and read Stages 1–3 (The Death Marches: Winter Evacuations, Liberation: Auschwitz, Bergen-Belsen, and Bearing Witness, Stateless Survivors, the Windermere Children, and 1948) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 28–29."
               },
               {
-                "time": "28–44m",
-                "label": "Primary Source Investigation (Sources A–B)",
-                "instruction": "Unpack Source A (Elie Wiesel, Night (1958) & The Dachau Death March…) and Source B (British Army Medical Unit at Bergen-Belsen (15 April…), cross-referencing contemporary details and provenance against Stages 1–3."
+                "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
+                "time": "14m",
+                "label": "Sources A–B Investigation",
+                "instruction": "Interrogate Source A (Elie Wiesel, Night (1958) & The Dachau Death March (1945)) and Source B (Anita Lasker-Wallfisch, Address to the German Bundestag (31 January 2018)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source A (Elie Wiesel, Night (1958) & The Dachau Death March (1945)) and Source B (Anita Lasker-Wallfisch, Address to the German Bundestag (31 January 2018)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
-                "time": "44–50m",
-                "label": "Formative Hinge Plenary",
-                "instruction": "Check whole-class understanding before Lesson 2 using the Hinge Question: \"Why did the Nazi regime expend military resources to march dying prisoners into the interior of Germany when the war was already decisively lost?\""
+                "phase": "Phase 4: Class Discussion Check (8 mins)",
+                "time": "8m",
+                "label": "Class Discussion Check",
+                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why did Allied liberation of camps like Bergen-Belsen in April 1945 mark the end of Nazi murder yet the beginning of an agonising new struggle for surviving Jewish people?\"",
+                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why did Allied liberation of camps like Bergen-Belsen in April 1945 mark the end of Nazi murder yet the beginning of an agonising new struggle for surviving Jewish people?\""
               }
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Turning Points, Disciplinary Sources & Extended Writing (Stages 4–5 • 50 mins)",
+            "title": "Lesson 2: Stages 4–5, Primary Witness (p. 30) & Extended Writing (p. 31) (50 mins)",
+            "focus": "Stages 4–5 (The Nuremberg Trials and Raphael Lemkin’s Genocide Convention & What Was Lost: Survivor Testimony and the Duty of Memory), Primary Witness Spread (Aftermath: Displacement, Justice & Duty of Memory • p. 30) & Writing (p. 31)",
             "phases": [
               {
-                "time": "00–08m",
-                "label": "Part 1 Retrieval & Vocabulary Anchor",
-                "instruction": "Rapid recall of Lesson 1 Stages 1–3 (\"The Death Marches: The Final Spasm of Terror\" → \"The Painful Aftermath: Displaced Persons and Windermere\") and core lesson vocabulary before completing the enquiry."
+                "phase": "Phase 1: Cornell Fold Check & Vocabulary Anchor (8 mins)",
+                "time": "8m",
+                "label": "Cornell Fold & Vocab Check",
+                "instruction": "Run a 2-minute fold-margin recall check on Workbook pp. 28–29 covering Stages 1–3 (The Death Marches: Winter Evacuations, Liberation: Auschwitz, Bergen-Belsen, and Bearing Witness, Stateless Survivors, the Windermere Children, and 1948) and core Tier-3 terms before finishing the enquiry.",
+                "activity": "Run a 2-minute fold-margin recall check on Workbook pp. 28–29 covering Stages 1–3 (The Death Marches: Winter Evacuations, Liberation: Auschwitz, Bergen-Belsen, and Bearing Witness, Stateless Survivors, the Windermere Children, and 1948) and core Tier-3 terms before finishing the enquiry."
               },
               {
-                "time": "08–24m",
-                "label": "Stages 4–5 & Sources C–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 (\"Justice and International Law: Nuremberg and Lemkin\" and \"What Was Lost? The Imperative of Memory\") to complete the Verso spine, then interrogate Source C (The Refugee Steamer SS Exodus 1947 and Displaced…), Source D (The Defendants in the Dock at Nuremberg and Raphael…), Source E (Primo Levi and the Testament of 'Se questo è un uomo'…) to weigh competing perspectives."
+                "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
+                "time": "14m",
+                "label": "Stages 4–5 & Sources C–E",
+                "instruction": "Read Stages 4–5 (The Nuremberg Trials and Raphael Lemkin’s Genocide Convention & What Was Lost: Survivor Testimony and the Duty of Memory) to complete Workbook pp. 28–29 plus the summary lines and unpack the \"How the Shoah Changed International Law\" visual organiser, then compare Source C (The Refugee Steamer SS Exodus 1947 and Displaced Persons Crisis (July 1947)), Source D (The Defendants in the Dock at Nuremberg and Raphael Lemkin's Concept of 'Genocide' (1945)), Source E (Primo Levi on Bearing Witness After Auschwitz (If This Is a Man, 1947 / 1976)).",
+                "activity": "Read Stages 4–5 (The Nuremberg Trials and Raphael Lemkin’s Genocide Convention & What Was Lost: Survivor Testimony and the Duty of Memory) to complete Workbook pp. 28–29 plus the summary lines and unpack the \"How the Shoah Changed International Law\" visual organiser, then compare Source C (The Refugee Steamer SS Exodus 1947 and Displaced Persons Crisis (July 1947)), Source D (The Defendants in the Dock at Nuremberg and Raphael Lemkin's Concept of 'Genocide' (1945)), Source E (Primo Levi on Bearing Witness After Auschwitz (If This Is a Man, 1947 / 1976))."
               },
               {
-                "time": "24–44m",
-                "label": "Recto Workbook Extended Writing",
-                "instruction": "Model using the Word Bank and Analytical Connectives, then have pupils complete their Recto writing task (Evaluative Historical Essay • Balanced Judgement (3 Paragraphs • 15 mins))."
+                "phase": "Phase 3: Primary Witness Spread (Aftermath: Displacement, Justice & Duty of Memory • p. 30) (10 mins)",
+                "time": "10m",
+                "label": "Primary Witness (p. 30)",
+                "instruction": "Guide pupils through the solemn Primary Witness Spread (Aftermath: Displacement, Justice & Duty of Memory • p. 30) facing pp. 28–29, anchoring human testimony and historical accuracy ahead of writing.",
+                "activity": "Guide pupils through the solemn Primary Witness Spread (Aftermath: Displacement, Justice & Duty of Memory • p. 30) facing pp. 28–29, anchoring human testimony and historical accuracy ahead of writing."
               },
               {
-                "time": "44–50m",
-                "label": "Tap-Tile Consolidation & Live Critique",
-                "instruction": "Review one pupil paragraph under the visualiser against the model answer and complete the end-of-lesson Tap-Tile Summary Cloze."
+                "phase": "Phase 4: Extended Writing (p. 31) & Consolidation (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 31)",
+                "instruction": "Write Balanced Judgement Essay on liberation, justice, and testimony (p. 31) on Workbook p. 31 using notes from pp. 28–29 and p. 30, review one model answer under the visualiser, and set the p. 36 Home Read-Aloud QR (1933 Europe Atlas (p. 32), Four-Phase Chronology Spine (p. 33) & Closing Reflection (pp. 34–35)).",
+                "activity": "Write Balanced Judgement Essay on liberation, justice, and testimony (p. 31) on Workbook p. 31 using notes from pp. 28–29 and p. 30, review one model answer under the visualiser, and set the p. 36 Home Read-Aloud QR (1933 Europe Atlas (p. 32), Four-Phase Chronology Spine (p. 33) & Closing Reflection (pp. 34–35))."
               }
             ]
           }

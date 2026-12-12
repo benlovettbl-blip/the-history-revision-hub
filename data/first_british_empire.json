@@ -1233,52 +1233,70 @@
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • 50 mins)",
+            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • pp. 2–3) (50 mins)",
+            "focus": "The London Charter & Elizabethan Monopoly, Coastal Fortresses & Mughal Factories, The Storm at Calcutta & The Black Hole Myth • Open Cornell Notes (pp. 2–3)",
             "phases": [
               {
-                "time": "00–08m",
+                "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
+                "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "instruction": "Complete the 5-question Do Now starter retrieving foundational prior knowledge (Tudor maritime exploration, Elizabeth I’s defeat of the Spanish Armada (1588), and European spice trade rivalries—strictly zero self-testing of today's new content)."
+                "instruction": "Complete the 5-question spaced Do Now retrieving Tudor maritime trade, the 1588 Spanish Armada, and early European spice rivalries (strictly zero pre-testing of today’s new content).",
+                "activity": "Complete the 5-question spaced Do Now retrieving Tudor maritime trade, the 1588 Spanish Armada, and early European spice rivalries (strictly zero pre-testing of today’s new content)."
               },
               {
-                "time": "08–28m",
-                "label": "Modelled Shared Reading & Verso Spine (Stages 1–3)",
-                "instruction": "Read Stages 1–3 (\"The London Charter & Elizabethan Monopoly\", \"Coastal Fortresses & Mughal Factories\", and \"The Storm at Calcutta & The Black Hole Myth\") aloud or with 1.0x studio audio, guiding pupils to summarise each stage on their Verso Pupil Workbook spine."
+                "phase": "Phase 2: Shared Reading & Open Cornell Notes (pp. 2–3) (20 mins)",
+                "time": "20m",
+                "label": "Shared Reading & Cornell (pp. 2–3)",
+                "instruction": "Open Workbook pp. 2–3 and model Stage 1 worked shorthand lines 1–3 on the board; read Stages 1–3 (The London Charter & Elizabethan Monopoly, Coastal Fortresses & Mughal Factories, The Storm at Calcutta & The Black Hole Myth) aloud, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 2–3.",
+                "activity": "Open Workbook pp. 2–3 and model Stage 1 worked shorthand lines 1–3 on the board; read Stages 1–3 (The London Charter & Elizabethan Monopoly, Coastal Fortresses & Mughal Factories, The Storm at Calcutta & The Black Hole Myth) aloud, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 2–3."
               },
               {
-                "time": "28–44m",
-                "label": "Primary Source Investigation (Sources A–B)",
-                "instruction": "Unpack Source A (Governor Warren Hastings’s 1772 Dispatch on the Bengal Famine) and Source B (Silver Rupee of the Bengal Presidency Struck in the…), cross-referencing contemporary details and provenance against Stages 1–3."
+                "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
+                "time": "14m",
+                "label": "Sources A–B Investigation",
+                "instruction": "Interrogate Source A (Governor Warren Hastings on the 1770 Bengal Famine (3 November 1772)) and Source B (Silver Rupee of the Bengal Presidency Struck in the Name of Shah 'Alam II (1770s)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source A (Governor Warren Hastings on the 1770 Bengal Famine (3 November 1772)) and Source B (Silver Rupee of the Bengal Presidency Struck in the Name of Shah 'Alam II (1770s)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
-                "time": "44–50m",
-                "label": "Formative Hinge Plenary",
-                "instruction": "Check whole-class understanding before Lesson 2 using the Hinge Question: \"Why does Warren Hastings’s own 1772 letter provide such revealing evidence of the human cost of Company tax rule in Bengal?\""
+                "phase": "Phase 4: Class Discussion Check (8 mins)",
+                "time": "8m",
+                "label": "Class Discussion Check",
+                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"How did a private London merchant company founded to buy spices in 1600 end up collecting taxes from twenty million people across Bengal by 1765?\"",
+                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"How did a private London merchant company founded to buy spices in 1600 end up collecting taxes from twenty million people across Bengal by 1765?\""
               }
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Turning Points, Disciplinary Sources & Extended Writing (Stages 4–5 • 50 mins)",
+            "title": "Lesson 2: Stages 4–5, Thinking Lab (p. 4) & Extended Writing (p. 5) (50 mins)",
+            "focus": "Stages 4–5 (Treachery at Plassey & Mir Jafar's Betrayal & The Treaty of Allahabad & Corporate Plunder), Weighing Causes Thinking Lab (p. 4) & Writing (p. 5)",
             "phases": [
               {
-                "time": "00–08m",
-                "label": "Part 1 Retrieval & Vocabulary Anchor",
-                "instruction": "Rapid recall of Lesson 1 Stages 1–3 (\"The London Charter & Elizabethan Monopoly\" → \"The Storm at Calcutta & The Black Hole Myth\") and core lesson vocabulary before completing the enquiry."
+                "phase": "Phase 1: Cornell Fold Check & Vocabulary Anchor (8 mins)",
+                "time": "8m",
+                "label": "Cornell Fold & Vocab Check",
+                "instruction": "Run a 2-minute fold-margin recall check on Workbook pp. 2–3 covering Stages 1–3 (The London Charter & Elizabethan Monopoly, Coastal Fortresses & Mughal Factories, The Storm at Calcutta & The Black Hole Myth) and core Tier-3 terms before finishing the enquiry.",
+                "activity": "Run a 2-minute fold-margin recall check on Workbook pp. 2–3 covering Stages 1–3 (The London Charter & Elizabethan Monopoly, Coastal Fortresses & Mughal Factories, The Storm at Calcutta & The Black Hole Myth) and core Tier-3 terms before finishing the enquiry."
               },
               {
-                "time": "08–24m",
-                "label": "Stages 4–5 & Sources C–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 (\"Treachery at Plassey & Mir Jafar's Betrayal\" and \"The Treaty of Allahabad & Corporate Plunder\") to complete the Verso spine, then interrogate Source C (Major-General Robert Clive, 1st Baron Clive of…), Source D (Tactical Survey Plan of the Battle of Plassey (23…), Source E (Shah 'Alam II Conveying the Diwani of Bengal to Lord…) to weigh competing perspectives."
+                "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
+                "time": "14m",
+                "label": "Stages 4–5 & Sources C–E",
+                "instruction": "Read Stages 4–5 (Treachery at Plassey & Mir Jafar's Betrayal & The Treaty of Allahabad & Corporate Plunder) to complete Workbook pp. 2–3 plus the summary lines and unpack the \"From Trading Ships to Ruler in Bengal\" visual organiser, then compare Source C (Ghulam Husain Khan Tabatabai on Company Rule in Bengal (Seir Mutaqherin, 1781)), Source D (Tactical Survey Plan of the Battle of Plassey (23 June 1757)), Source E (Benjamin West’s Painting of the 1765 Diwani vs. Edward Said’s Orientalism (1978)).",
+                "activity": "Read Stages 4–5 (Treachery at Plassey & Mir Jafar's Betrayal & The Treaty of Allahabad & Corporate Plunder) to complete Workbook pp. 2–3 plus the summary lines and unpack the \"From Trading Ships to Ruler in Bengal\" visual organiser, then compare Source C (Ghulam Husain Khan Tabatabai on Company Rule in Bengal (Seir Mutaqherin, 1781)), Source D (Tactical Survey Plan of the Battle of Plassey (23 June 1757)), Source E (Benjamin West’s Painting of the 1765 Diwani vs. Edward Said’s Orientalism (1978))."
               },
               {
-                "time": "24–44m",
-                "label": "Recto Workbook Extended Writing",
-                "instruction": "Model using the Word Bank and Analytical Connectives, then have pupils complete their Recto writing task (Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins))."
+                "phase": "Phase 3: Weighing Causes Thinking Lab (p. 4) (10 mins)",
+                "time": "10m",
+                "label": "Thinking Lab (p. 4)",
+                "instruction": "Complete Weighing Causes Thinking Lab (p. 4) facing pp. 2–3, weighing causal drivers and primary evidence directly on the worksheet before drafting.",
+                "activity": "Complete Weighing Causes Thinking Lab (p. 4) facing pp. 2–3, weighing causal drivers and primary evidence directly on the worksheet before drafting."
               },
               {
-                "time": "44–50m",
-                "label": "Tap-Tile Consolidation & Live Critique",
-                "instruction": "Review one pupil paragraph under the visualiser against the model answer and complete the end-of-lesson Tap-Tile Summary Cloze."
+                "phase": "Phase 4: Extended Writing (p. 5) & Consolidation (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 5)",
+                "instruction": "Write Causal Explanation (2–3 PEEL paragraphs) on Workbook p. 5 using notes from pp. 2–3 and p. 4, review one model answer under the visualiser, and set the p. 36 Home Read-Aloud QR (Mind-Map Spine (pp. 32–33) & Synthesis Canvas (pp. 34–35)).",
+                "activity": "Write Causal Explanation (2–3 PEEL paragraphs) on Workbook p. 5 using notes from pp. 2–3 and p. 4, review one model answer under the visualiser, and set the p. 36 Home Read-Aloud QR (Mind-Map Spine (pp. 32–33) & Synthesis Canvas (pp. 34–35))."
               }
             ]
           }
@@ -3315,52 +3333,70 @@
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • 50 mins)",
+            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • pp. 6–7) (50 mins)",
+            "focus": "The Triangular Engine & Commercial Capital, Capture, Barracoons & The Royal African Company, The Agony of the Middle Passage • Open Cornell Notes (pp. 6–7)",
             "phases": [
               {
-                "time": "00–08m",
+                "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
+                "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "instruction": "Complete the 5-question Do Now starter retrieving last lesson (\"The East India Company & Mughal Bengal (1600–1757)\": The London Charter & Elizabethan Monopoly, Coastal Fortresses & Mughal Factories, The Storm at Calcutta & The Black Hole Myth) alongside earlier unit recall."
+                "instruction": "Complete the 5-question spaced Do Now retrieving Enquiry 1 (1600 EIC charter, Plassey 1757, and the 1765 Bengal Diwani) (strictly zero pre-testing of today’s new content).",
+                "activity": "Complete the 5-question spaced Do Now retrieving Enquiry 1 (1600 EIC charter, Plassey 1757, and the 1765 Bengal Diwani) (strictly zero pre-testing of today’s new content)."
               },
               {
-                "time": "08–28m",
-                "label": "Modelled Shared Reading & Verso Spine (Stages 1–3)",
-                "instruction": "Read Stages 1–3 (\"The Triangular Engine & Commercial Capital\", \"Capture, Barracoons & The Royal African Company\", and \"The Agony of the Middle Passage\") aloud or with 1.0x studio audio, guiding pupils to summarise each stage on their Verso Pupil Workbook spine."
+                "phase": "Phase 2: Shared Reading & Open Cornell Notes (pp. 6–7) (20 mins)",
+                "time": "20m",
+                "label": "Shared Reading & Cornell (pp. 6–7)",
+                "instruction": "Open Workbook pp. 6–7 and read Stages 1–3 (The Triangular Engine & Commercial Capital, Capture, Barracoons & The Royal African Company, The Agony of the Middle Passage) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 6–7.",
+                "activity": "Open Workbook pp. 6–7 and read Stages 1–3 (The Triangular Engine & Commercial Capital, Capture, Barracoons & The Royal African Company, The Agony of the Middle Passage) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 6–7."
               },
               {
-                "time": "28–44m",
-                "label": "Primary Source Investigation (Sources A–B)",
-                "instruction": "Unpack Source A (Eighteenth-Century Iron Leg Shackles and Handcuffs…) and Source B (Charleston Slave Auction Broadside: Cargo of 94 Prime…), cross-referencing contemporary details and provenance against Stages 1–3."
+                "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
+                "time": "14m",
+                "label": "Sources A–B Investigation",
+                "instruction": "Interrogate Source A (Eighteenth-Century Iron Leg Shackles and Handcuffs (West Africa to Caribbean)) and Source B (Charleston Slave Auction Broadside: Cargo of 94 Prime Negroes (July 1769)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source A (Eighteenth-Century Iron Leg Shackles and Handcuffs (West Africa to Caribbean)) and Source B (Charleston Slave Auction Broadside: Cargo of 94 Prime Negroes (July 1769)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
-                "time": "44–50m",
-                "label": "Formative Hinge Plenary",
-                "instruction": "Check whole-class understanding before Lesson 2 using the Hinge Question: \"How did British manufacturing industries in northern England profit directly from the infrastructure of human enslavement?\""
+                "phase": "Phase 4: Class Discussion Check (8 mins)",
+                "time": "8m",
+                "label": "Class Discussion Check",
+                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"How do both the 1781 Zong insurance court case and the 1788 Brookes ship diagram expose the exact legal meaning of 'chattel slavery'—and how did abolitionists turn that evidence against the trade?\"",
+                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"How do both the 1781 Zong insurance court case and the 1788 Brookes ship diagram expose the exact legal meaning of 'chattel slavery'—and how did abolitionists turn that evidence against the trade?\""
               }
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Turning Points, Disciplinary Sources & Extended Writing (Stages 4–5 • 50 mins)",
+            "title": "Lesson 2: Stages 4–5, Thinking Lab (p. 8) & Extended Writing (p. 9) (50 mins)",
+            "focus": "Stages 4–5 (Slavery and Runaway Notices Inside Britain & The Zong Massacre and the 1783 Insurance Trial), Spatial Geography & Forensic Law Lab: Triangular Engine & 1783 Zong Ruling (p. 8) & Writing (p. 9)",
             "phases": [
               {
-                "time": "00–08m",
-                "label": "Part 1 Retrieval & Vocabulary Anchor",
-                "instruction": "Rapid recall of Lesson 1 Stages 1–3 (\"The Triangular Engine & Commercial Capital\" → \"The Agony of the Middle Passage\") and core lesson vocabulary before completing the enquiry."
+                "phase": "Phase 1: Cornell Fold Check & Vocabulary Anchor (8 mins)",
+                "time": "8m",
+                "label": "Cornell Fold & Vocab Check",
+                "instruction": "Run a 2-minute fold-margin recall check on Workbook pp. 6–7 covering Stages 1–3 (The Triangular Engine & Commercial Capital, Capture, Barracoons & The Royal African Company, The Agony of the Middle Passage) and core Tier-3 terms before finishing the enquiry.",
+                "activity": "Run a 2-minute fold-margin recall check on Workbook pp. 6–7 covering Stages 1–3 (The Triangular Engine & Commercial Capital, Capture, Barracoons & The Royal African Company, The Agony of the Middle Passage) and core Tier-3 terms before finishing the enquiry."
               },
               {
-                "time": "08–24m",
-                "label": "Stages 4–5 & Sources C–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 (\"The Zong Massacre & Chattel Slavery\" and \"Olaudah Equiano & The Awakening Conscience\") to complete the Verso spine, then interrogate Source C (Plan and Sections of the Slave Ship Brookes (1788)), Source D (Portrait Frontispiece of Olaudah Equiano, or Gustavus…), Source E (Josiah Wedgwood's Anti-Slavery Medallion: 'Am I Not a…) to weigh competing perspectives."
+                "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
+                "time": "14m",
+                "label": "Stages 4–5 & Sources C–E",
+                "instruction": "Read Stages 4–5 (Slavery and Runaway Notices Inside Britain & The Zong Massacre and the 1783 Insurance Trial) to complete Workbook pp. 6–7 plus the summary lines and unpack the \"Runaway Notices and Legal Resistance in Britain\" visual organiser, then compare Source C (Olaudah Equiano Describes Below Decks on the Middle Passage (1789)), Source D (Ottobah Cugoano Condemns Chattel Ownership & Slave-Ship Massacres (1787)), Source E (Lord Chief Justice Mansfield, Presiding Judge in the Zong Appeal (Gregson v. Gilbert, May 1783)).",
+                "activity": "Read Stages 4–5 (Slavery and Runaway Notices Inside Britain & The Zong Massacre and the 1783 Insurance Trial) to complete Workbook pp. 6–7 plus the summary lines and unpack the \"Runaway Notices and Legal Resistance in Britain\" visual organiser, then compare Source C (Olaudah Equiano Describes Below Decks on the Middle Passage (1789)), Source D (Ottobah Cugoano Condemns Chattel Ownership & Slave-Ship Massacres (1787)), Source E (Lord Chief Justice Mansfield, Presiding Judge in the Zong Appeal (Gregson v. Gilbert, May 1783))."
               },
               {
-                "time": "24–44m",
-                "label": "Recto Workbook Extended Writing",
-                "instruction": "Model using the Word Bank and Analytical Connectives, then have pupils complete their Recto writing task (Short Historical Focus • Two Key Features (2 Sentences • 5 mins))."
+                "phase": "Phase 3: Spatial Geography & Forensic Law Lab: Triangular Engine & 1783 Zong Ruling (p. 8) (10 mins)",
+                "time": "10m",
+                "label": "Thinking Lab (p. 8)",
+                "instruction": "Complete Spatial Geography & Forensic Law Lab: Triangular Engine & 1783 Zong Ruling (p. 8) facing pp. 6–7, weighing causal drivers and primary evidence directly on the worksheet before drafting.",
+                "activity": "Complete Spatial Geography & Forensic Law Lab: Triangular Engine & 1783 Zong Ruling (p. 8) facing pp. 6–7, weighing causal drivers and primary evidence directly on the worksheet before drafting."
               },
               {
-                "time": "44–50m",
-                "label": "Tap-Tile Consolidation & Live Critique",
-                "instruction": "Review one pupil paragraph under the visualiser against the model answer and complete the end-of-lesson Tap-Tile Summary Cloze."
+                "phase": "Phase 4: Extended Writing (p. 9) & Consolidation (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 9)",
+                "instruction": "Write Forensic Source Detective & Short Focus writing on Workbook p. 9 using notes from pp. 6–7 and p. 8, review one model answer under the visualiser, and set the p. 36 Home Read-Aloud QR (Mind-Map Spine (pp. 32–33) & Synthesis Canvas (pp. 34–35)).",
+                "activity": "Write Forensic Source Detective & Short Focus writing on Workbook p. 9 using notes from pp. 6–7 and p. 8, review one model answer under the visualiser, and set the p. 36 Home Read-Aloud QR (Mind-Map Spine (pp. 32–33) & Synthesis Canvas (pp. 34–35))."
               }
             ]
           }
@@ -5313,52 +5349,70 @@
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • 50 mins)",
+            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • pp. 10–11) (50 mins)",
+            "focus": "Cromwell’s Western Design & Seizure of Jamaica, The Sugar Industrial Complex & The Gang System, Daily Sabotage, Boiling Houses & Cultural Survival • Open Cornell Notes (pp. 10–11) & Centrefold Bridge",
             "phases": [
               {
-                "time": "00–08m",
+                "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
+                "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "instruction": "Complete the 5-question Do Now starter retrieving last lesson (\"The Transatlantic Slave Trade & The Middle Passage (1619–1807)\": The Triangular Engine & Commercial Capital, Capture, Barracoons & The Royal African Company, The Agony of the Middle Passage & Slave Ship Brookes) alongside earlier unit recall."
+                "instruction": "Complete the 5-question spaced Do Now retrieving Enquiries 1–2 (Middle Passage, Royal African Company, and the 1783 Zong Trial) (strictly zero pre-testing of today’s new content).",
+                "activity": "Complete the 5-question spaced Do Now retrieving Enquiries 1–2 (Middle Passage, Royal African Company, and the 1783 Zong Trial) (strictly zero pre-testing of today’s new content)."
               },
               {
-                "time": "08–28m",
-                "label": "Modelled Shared Reading & Verso Spine (Stages 1–3)",
-                "instruction": "Read Stages 1–3 (\"Cromwell’s Western Design & Seizure of Jamaica\", \"The Sugar Industrial Complex & The Gang System\", and \"Daily Sabotage, Boiling Houses & Cultural Survival\") aloud or with 1.0x studio audio, guiding pupils to summarise each stage on their Verso Pupil Workbook spine."
+                "phase": "Phase 2: Shared Reading & Open Cornell Notes (pp. 10–11) (20 mins)",
+                "time": "20m",
+                "label": "Shared Reading & Cornell (pp. 10–11)",
+                "instruction": "Open Workbook pp. 10–11 and read Stages 1–3 (Cromwell’s Western Design & Seizure of Jamaica, The Sugar Industrial Complex & The Gang System, Daily Sabotage, Boiling Houses & Cultural Survival) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 10–11. Introduce or consolidate Sheet Centrefold (pp. 18–19) comparing Roaring River Estate, Jamaica (1778) with Destruction of Roehampton Estate (1832) alongside the lesson narrative.",
+                "activity": "Open Workbook pp. 10–11 and read Stages 1–3 (Cromwell’s Western Design & Seizure of Jamaica, The Sugar Industrial Complex & The Gang System, Daily Sabotage, Boiling Houses & Cultural Survival) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 10–11. Introduce or consolidate Sheet Centrefold (pp. 18–19) comparing Roaring River Estate, Jamaica (1778) with Destruction of Roehampton Estate (1832) alongside the lesson narrative."
               },
               {
-                "time": "28–44m",
-                "label": "Primary Source Investigation (Sources A–B)",
-                "instruction": "Unpack Source A (Slaves Cutting the Sugar Cane in Antigua (William…) and Source B (Digging the Cane-Holes (William Clark, Ten Views in…), cross-referencing contemporary details and provenance against Stages 1–3."
+                "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
+                "time": "14m",
+                "label": "Sources A–B Investigation",
+                "instruction": "Interrogate Source A (Slaves Cutting the Sugar Cane in Antigua (William Clark, 1823)) and Source B (Mary Prince Rebukes Claims That Enslaved Workers Were Content (1831)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source A (Slaves Cutting the Sugar Cane in Antigua (William Clark, 1823)) and Source B (Mary Prince Rebukes Claims That Enslaved Workers Were Content (1831)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
-                "time": "44–50m",
-                "label": "Formative Hinge Plenary",
-                "instruction": "Check whole-class understanding before Lesson 2 using the Hinge Question: \"Why did Caribbean sugar plantations operate more like dangerous modern factories than traditional agricultural farms?\""
+                "phase": "Phase 4: Class Discussion Check (8 mins)",
+                "time": "8m",
+                "label": "Class Discussion Check",
+                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why were covert boiling-house sabotage on sugar estates and Queen Nanny's guerrilla ambushes in the Blue Mountains BOTH forms of active resistance—and why did the 1739 Maroon Peace Treaty require a painful compromise?\"",
+                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why were covert boiling-house sabotage on sugar estates and Queen Nanny's guerrilla ambushes in the Blue Mountains BOTH forms of active resistance—and why did the 1739 Maroon Peace Treaty require a painful compromise?\""
               }
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Turning Points, Disciplinary Sources & Extended Writing (Stages 4–5 • 50 mins)",
+            "title": "Lesson 2: Stages 4–5, Thinking Lab (p. 12) & Extended Writing (p. 13) (50 mins)",
+            "focus": "Stages 4–5 (Queen Nanny & The Windward Guerrillas & The 1739 Peace Treaty: Triumph and Compromise), Clash of Historians & Judgement Bar: Ragatz vs Beckles (p. 12) & Writing (p. 13)",
             "phases": [
               {
-                "time": "00–08m",
-                "label": "Part 1 Retrieval & Vocabulary Anchor",
-                "instruction": "Rapid recall of Lesson 1 Stages 1–3 (\"Cromwell’s Western Design & Seizure of Jamaica\" → \"Daily Sabotage, Boiling Houses & Cultural Survival\") and core lesson vocabulary before completing the enquiry."
+                "phase": "Phase 1: Cornell Fold Check & Vocabulary Anchor (8 mins)",
+                "time": "8m",
+                "label": "Cornell Fold & Vocab Check",
+                "instruction": "Run a 2-minute fold-margin recall check on Workbook pp. 10–11 covering Stages 1–3 (Cromwell’s Western Design & Seizure of Jamaica, The Sugar Industrial Complex & The Gang System, Daily Sabotage, Boiling Houses & Cultural Survival) and core Tier-3 terms before finishing the enquiry.",
+                "activity": "Run a 2-minute fold-margin recall check on Workbook pp. 10–11 covering Stages 1–3 (Cromwell’s Western Design & Seizure of Jamaica, The Sugar Industrial Complex & The Gang System, Daily Sabotage, Boiling Houses & Cultural Survival) and core Tier-3 terms before finishing the enquiry."
               },
               {
-                "time": "08–24m",
-                "label": "Stages 4–5 & Sources C–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 (\"Queen Nanny & The Windward Guerrillas\" and \"The 1739 Peace Treaty: Triumph and Compromise\") to complete the Verso spine, then interrogate Source C (Leonard Parkinson, A Captain of the Maroons; Taken…), Source D (Memorial Monument Bust of National Hero Queen Nanny…), Source E (Old Cudjoe Making Peace (1739 Maroon Peace Treaty…) to weigh competing perspectives."
+                "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
+                "time": "14m",
+                "label": "Stages 4–5 & Sources C–E",
+                "instruction": "Read Stages 4–5 (Queen Nanny & The Windward Guerrillas & The 1739 Peace Treaty: Triumph and Compromise) to complete Workbook pp. 10–11 plus the summary lines and unpack the \"The 1739 Maroon Treaty: Victory or Compromise?\" visual organiser, then compare Source C (Leonard Parkinson, A Captain of the Maroons; Taken from the Life (1796)), Source D (Memorial Monument Bust of National Hero Queen Nanny of the Maroons), Source E (Old Cudjoe Making Peace (1739 Maroon Peace Treaty Engraving)).",
+                "activity": "Read Stages 4–5 (Queen Nanny & The Windward Guerrillas & The 1739 Peace Treaty: Triumph and Compromise) to complete Workbook pp. 10–11 plus the summary lines and unpack the \"The 1739 Maroon Treaty: Victory or Compromise?\" visual organiser, then compare Source C (Leonard Parkinson, A Captain of the Maroons; Taken from the Life (1796)), Source D (Memorial Monument Bust of National Hero Queen Nanny of the Maroons), Source E (Old Cudjoe Making Peace (1739 Maroon Peace Treaty Engraving))."
               },
               {
-                "time": "24–44m",
-                "label": "Recto Workbook Extended Writing",
-                "instruction": "Model using the Word Bank and Analytical Connectives, then have pupils complete their Recto writing task (Comparing Historical Interpretations • Contrasting Views (2 Paragraphs • 10 mins))."
+                "phase": "Phase 3: Clash of Historians & Judgement Bar: Ragatz vs Beckles (p. 12) (10 mins)",
+                "time": "10m",
+                "label": "Thinking Lab (p. 12)",
+                "instruction": "Complete Clash of Historians & Judgement Bar: Ragatz vs Beckles (p. 12) facing pp. 10–11, weighing causal drivers and primary evidence directly on the worksheet before drafting.",
+                "activity": "Complete Clash of Historians & Judgement Bar: Ragatz vs Beckles (p. 12) facing pp. 10–11, weighing causal drivers and primary evidence directly on the worksheet before drafting."
               },
               {
-                "time": "44–50m",
-                "label": "Tap-Tile Consolidation & Live Critique",
-                "instruction": "Review one pupil paragraph under the visualiser against the model answer and complete the end-of-lesson Tap-Tile Summary Cloze."
+                "phase": "Phase 4: Extended Writing (p. 13) & Consolidation (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 13)",
+                "instruction": "Write Contrasting Historical Interpretations writing on Workbook p. 13 using notes from pp. 10–11 and p. 12, review one model answer under the visualiser, and set the p. 36 Home Read-Aloud QR (Mind-Map Spine (pp. 32–33) & Synthesis Canvas (pp. 34–35)).",
+                "activity": "Write Contrasting Historical Interpretations writing on Workbook p. 13 using notes from pp. 10–11 and p. 12, review one model answer under the visualiser, and set the p. 36 Home Read-Aloud QR (Mind-Map Spine (pp. 32–33) & Synthesis Canvas (pp. 34–35))."
               }
             ]
           }
@@ -7288,52 +7342,70 @@
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • 50 mins)",
+            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • pp. 14–15) (50 mins)",
+            "focus": "Victory & The Debt Trap: The 1763 Proclamation, The Stamp Act & \"No Taxation Without Representation\", Blood on King Street: The Boston Massacre • Open Cornell Notes (pp. 14–15) & Centrefold Bridge",
             "phases": [
               {
-                "time": "00–08m",
+                "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
+                "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "instruction": "Complete the 5-question Do Now starter retrieving last lesson (\"Plantation Reality, Queen Nanny & Maroon Resistance (1655–1740)\": Cromwell’s Western Design & Seizure of Jamaica, The Sugar Industrial Complex & The Gang System, Daily Sabotage, Boiling Houses & Cultural Survival) alongside earlier unit recall."
+                "instruction": "Complete the 5-question spaced Do Now retrieving Enquiries 2–3 (Caribbean sugar complex, Queen Nanny, and the 1739 Maroon Peace Treaty) (strictly zero pre-testing of today’s new content).",
+                "activity": "Complete the 5-question spaced Do Now retrieving Enquiries 2–3 (Caribbean sugar complex, Queen Nanny, and the 1739 Maroon Peace Treaty) (strictly zero pre-testing of today’s new content)."
               },
               {
-                "time": "08–28m",
-                "label": "Modelled Shared Reading & Verso Spine (Stages 1–3)",
-                "instruction": "Read Stages 1–3 (\"Victory & The Debt Trap: The 1763 Proclamation\", \"The Stamp Act & \"No Taxation Without Representation\"\", and \"Blood on King Street: The Boston Massacre\") aloud or with 1.0x studio audio, guiding pupils to summarise each stage on their Verso Pupil Workbook spine."
+                "phase": "Phase 2: Shared Reading & Open Cornell Notes (pp. 14–15) (20 mins)",
+                "time": "20m",
+                "label": "Shared Reading & Cornell (pp. 14–15)",
+                "instruction": "Open Workbook pp. 14–15 and read Stages 1–3 (Victory & The Debt Trap: The 1763 Proclamation, The Stamp Act & \"No Taxation Without Representation\", Blood on King Street: The Boston Massacre) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 14–15. Introduce or consolidate Sheet Centrefold (pp. 18–19) comparing Roaring River Estate, Jamaica (1778) with Destruction of Roehampton Estate (1832) alongside the lesson narrative.",
+                "activity": "Open Workbook pp. 14–15 and read Stages 1–3 (Victory & The Debt Trap: The 1763 Proclamation, The Stamp Act & \"No Taxation Without Representation\", Blood on King Street: The Boston Massacre) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 14–15. Introduce or consolidate Sheet Centrefold (pp. 18–19) comparing Roaring River Estate, Jamaica (1778) with Destruction of Roehampton Estate (1832) alongside the lesson narrative."
               },
               {
-                "time": "28–44m",
-                "label": "Primary Source Investigation (Sources A–B)",
-                "instruction": "Unpack Source A (King George III's Royal Proclamation of 1763 Broadside) and Source B (Colonial Boycott Creamware Teapot: 'Stamp Act…), cross-referencing contemporary details and provenance against Stages 1–3."
+                "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
+                "time": "14m",
+                "label": "Sources A–B Investigation",
+                "instruction": "Interrogate Source A (King George III's Royal Proclamation of 1763 Broadside) and Source B (Ojibwe Chief Minavavana Confronts British Takeover in the Great Lakes (1761)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source A (King George III's Royal Proclamation of 1763 Broadside) and Source B (Ojibwe Chief Minavavana Confronts British Takeover in the Great Lakes (1761)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
-                "time": "44–50m",
-                "label": "Formative Hinge Plenary",
-                "instruction": "Check whole-class understanding before Lesson 2 using the Hinge Question: \"Did King George III draw the Proclamation Line to protect Native American sovereignty or simply to keep British colonists contained along the coast?\""
+                "phase": "Phase 4: Class Discussion Check (8 mins)",
+                "time": "8m",
+                "label": "Class Discussion Check",
+                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"If the May 1773 Tea Act actually made legal tea CHEAPER for American shoppers than smuggled Dutch tea, why did the Sons of Liberty smash and dump 342 chests into Boston Harbour in December 1773?\"",
+                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"If the May 1773 Tea Act actually made legal tea CHEAPER for American shoppers than smuggled Dutch tea, why did the Sons of Liberty smash and dump 342 chests into Boston Harbour in December 1773?\""
               }
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Turning Points, Disciplinary Sources & Extended Writing (Stages 4–5 • 50 mins)",
+            "title": "Lesson 2: Stages 4–5, Thinking Lab (p. 16) & Extended Writing (p. 17) (50 mins)",
+            "focus": "Stages 4–5 (The 1773 Tea Act & The Monopoly Threat & 342 Chests in the Harbour: The Boston Tea Party), Escalation & Turning Points Graph: 1763–1773 (p. 16) & Writing (p. 17)",
             "phases": [
               {
-                "time": "00–08m",
-                "label": "Part 1 Retrieval & Vocabulary Anchor",
-                "instruction": "Rapid recall of Lesson 1 Stages 1–3 (\"Victory & The Debt Trap: The 1763 Proclamation\" → \"Blood on King Street: The Boston Massacre\") and core lesson vocabulary before completing the enquiry."
+                "phase": "Phase 1: Cornell Fold Check & Vocabulary Anchor (8 mins)",
+                "time": "8m",
+                "label": "Cornell Fold & Vocab Check",
+                "instruction": "Run a 2-minute fold-margin recall check on Workbook pp. 14–15 covering Stages 1–3 (Victory & The Debt Trap: The 1763 Proclamation, The Stamp Act & \"No Taxation Without Representation\", Blood on King Street: The Boston Massacre) and core Tier-3 terms before finishing the enquiry.",
+                "activity": "Run a 2-minute fold-margin recall check on Workbook pp. 14–15 covering Stages 1–3 (Victory & The Debt Trap: The 1763 Proclamation, The Stamp Act & \"No Taxation Without Representation\", Blood on King Street: The Boston Massacre) and core Tier-3 terms before finishing the enquiry."
               },
               {
-                "time": "08–24m",
-                "label": "Stages 4–5 & Sources C–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 (\"The 1773 Tea Act & The Monopoly Threat\" and \"342 Chests in the Harbour: The Boston Tea Party\") to complete the Verso spine, then interrogate Source C (The Bloody Massacre Perpetrated in King-Street,…), Source D (The Destruction of Tea at Boston Harbor (16 December…), Source E ('The Able Doctor, or America Swallowing the Bitter…) to weigh competing perspectives."
+                "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
+                "time": "14m",
+                "label": "Stages 4–5 & Sources C–E",
+                "instruction": "Read Stages 4–5 (The 1773 Tea Act & The Monopoly Threat & 342 Chests in the Harbour: The Boston Tea Party) to complete Workbook pp. 14–15 plus the summary lines and unpack the \"How Imperial Taxes Triggered Colonial Rebellion\" visual organiser, then compare Source C (The Bloody Massacre Perpetrated in King-Street, Boston (Paul Revere, 1770)), Source D (Phillis Wheatley Writes to Mohegan Minister Samson Occom on Patriot Hypocrisy (February 1774)), Source E ('The Able Doctor, or America Swallowing the Bitter Draught' (London Magazine, May 1774)).",
+                "activity": "Read Stages 4–5 (The 1773 Tea Act & The Monopoly Threat & 342 Chests in the Harbour: The Boston Tea Party) to complete Workbook pp. 14–15 plus the summary lines and unpack the \"How Imperial Taxes Triggered Colonial Rebellion\" visual organiser, then compare Source C (The Bloody Massacre Perpetrated in King-Street, Boston (Paul Revere, 1770)), Source D (Phillis Wheatley Writes to Mohegan Minister Samson Occom on Patriot Hypocrisy (February 1774)), Source E ('The Able Doctor, or America Swallowing the Bitter Draught' (London Magazine, May 1774))."
               },
               {
-                "time": "24–44m",
-                "label": "Recto Workbook Extended Writing",
-                "instruction": "Model using the Word Bank and Analytical Connectives, then have pupils complete their Recto writing task (Chronological Historical Narrative • Analytical Account (3 Paragraphs • 10 mins))."
+                "phase": "Phase 3: Escalation & Turning Points Graph: 1763–1773 (p. 16) (10 mins)",
+                "time": "10m",
+                "label": "Thinking Lab (p. 16)",
+                "instruction": "Complete Escalation & Turning Points Graph: 1763–1773 (p. 16) facing pp. 14–15, weighing causal drivers and primary evidence directly on the worksheet before drafting.",
+                "activity": "Complete Escalation & Turning Points Graph: 1763–1773 (p. 16) facing pp. 14–15, weighing causal drivers and primary evidence directly on the worksheet before drafting."
               },
               {
-                "time": "44–50m",
-                "label": "Tap-Tile Consolidation & Live Critique",
-                "instruction": "Review one pupil paragraph under the visualiser against the model answer and complete the end-of-lesson Tap-Tile Summary Cloze."
+                "phase": "Phase 4: Extended Writing (p. 17) & Consolidation (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 17)",
+                "instruction": "Write Analytical Account of the Road to Rebellion on Workbook p. 17 using notes from pp. 14–15 and p. 16, review one model answer under the visualiser, and set the p. 36 Home Read-Aloud QR (Mind-Map Spine (pp. 32–33) & Synthesis Canvas (pp. 34–35)).",
+                "activity": "Write Analytical Account of the Road to Rebellion on Workbook p. 17 using notes from pp. 14–15 and p. 16, review one model answer under the visualiser, and set the p. 36 Home Read-Aloud QR (Mind-Map Spine (pp. 32–33) & Synthesis Canvas (pp. 34–35))."
               }
             ]
           }
@@ -9203,52 +9275,70 @@
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • 50 mins)",
+            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • pp. 20–21) (50 mins)",
+            "focus": "The Shot Heard ’Round the World: Lexington & Concord, The 1776 Declaration & The Paradox of Liberty, Thomas Paine’s Common Sense & The Global Alliance • Open Cornell Notes (pp. 20–21)",
             "phases": [
               {
-                "time": "00–08m",
+                "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
+                "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "instruction": "Complete the 5-question Do Now starter retrieving last lesson (\"The Thirteen Colonies, The Proclamation of 1763 & The Boston Tea Party (1763–1773)\": Victory & The Debt Trap: The 1763 Proclamation, The Stamp Act & \"No Taxation Without Representation\", Blood on King Street: The Boston Massacre) alongside earlier unit recall."
+                "instruction": "Complete the 5-question spaced Do Now retrieving Enquiry 4 (1763 Proclamation, Stamp Act, Boston Massacre, and 1773 Boston Tea Party) (strictly zero pre-testing of today’s new content).",
+                "activity": "Complete the 5-question spaced Do Now retrieving Enquiry 4 (1763 Proclamation, Stamp Act, Boston Massacre, and 1773 Boston Tea Party) (strictly zero pre-testing of today’s new content)."
               },
               {
-                "time": "08–28m",
-                "label": "Modelled Shared Reading & Verso Spine (Stages 1–3)",
-                "instruction": "Read Stages 1–3 (\"The Shot Heard ’Round the World: Lexington & Concord\", \"The 1776 Declaration & The Paradox of Liberty\", and \"Thomas Paine’s Common Sense & The Global Alliance\") aloud or with 1.0x studio audio, guiding pupils to summarise each stage on their Verso Pupil Workbook spine."
+                "phase": "Phase 2: Shared Reading & Open Cornell Notes (pp. 20–21) (20 mins)",
+                "time": "20m",
+                "label": "Shared Reading & Cornell (pp. 20–21)",
+                "instruction": "Open Workbook pp. 20–21 and read Stages 1–3 (The Shot Heard ’Round the World: Lexington & Concord, The 1776 Declaration & The Paradox of Liberty, Thomas Paine’s Common Sense & The Global Alliance) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 20–21.",
+                "activity": "Open Workbook pp. 20–21 and read Stages 1–3 (The Shot Heard ’Round the World: Lexington & Concord, The 1776 Declaration & The Paradox of Liberty, Thomas Paine’s Common Sense & The Global Alliance) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 20–21."
               },
               {
-                "time": "28–44m",
-                "label": "Primary Source Investigation (Sources A–B)",
-                "instruction": "Unpack Source A (Lord Dunmore's Proclamation of Freedom to Enslaved…) and Source C (Speech of Thayendanegea / Joseph Brant to Lord George Germain, 1776), cross-referencing contemporary details and provenance against Stages 1–3."
+                "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
+                "time": "14m",
+                "label": "Sources A–B Investigation",
+                "instruction": "Interrogate Source A (Lord Dunmore's Proclamation of Freedom to Enslaved Persons (November 1775)) and Source B (Declaration of Independence (John Trumbull, 4 July 1776)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source A (Lord Dunmore's Proclamation of Freedom to Enslaved Persons (November 1775)) and Source B (Declaration of Independence (John Trumbull, 4 July 1776)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
-                "time": "44–50m",
-                "label": "Formative Hinge Plenary",
-                "instruction": "Check whole-class understanding before Lesson 2 using the Hinge Question: \"Did Lord Dunmore issue his proclamation out of genuine humanitarian concern for enslaved Africans or as a cynical military weapon?\""
+                "phase": "Phase 4: Class Discussion Check (8 mins)",
+                "time": "8m",
+                "label": "Class Discussion Check",
+                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why did thousands of enslaved African Americans risk their lives to fight FOR King George III against George Washington's Patriots when Thomas Jefferson's 1776 Declaration proclaimed 'all men are created equal'?\"",
+                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why did thousands of enslaved African Americans risk their lives to fight FOR King George III against George Washington's Patriots when Thomas Jefferson's 1776 Declaration proclaimed 'all men are created equal'?\""
               }
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Turning Points, Disciplinary Sources & Extended Writing (Stages 4–5 • 50 mins)",
+            "title": "Lesson 2: Stages 4–5, Thinking Lab (p. 22) & Extended Writing (p. 23) (50 mins)",
+            "focus": "Stages 4–5 (Siege of Yorktown & British Surrender & The 1783 Book of Negroes and Black Loyalist Exodus), Causation & Revolutionary Paradox Milestone Plan (p. 22) & Writing (p. 23)",
             "phases": [
               {
-                "time": "00–08m",
-                "label": "Part 1 Retrieval & Vocabulary Anchor",
-                "instruction": "Rapid recall of Lesson 1 Stages 1–3 (\"The Shot Heard ’Round the World: Lexington & Concord\" → \"Thomas Paine’s Common Sense & The Global Alliance\") and core lesson vocabulary before completing the enquiry."
+                "phase": "Phase 1: Cornell Fold Check & Vocabulary Anchor (8 mins)",
+                "time": "8m",
+                "label": "Cornell Fold & Vocab Check",
+                "instruction": "Run a 2-minute fold-margin recall check on Workbook pp. 20–21 covering Stages 1–3 (The Shot Heard ’Round the World: Lexington & Concord, The 1776 Declaration & The Paradox of Liberty, Thomas Paine’s Common Sense & The Global Alliance) and core Tier-3 terms before finishing the enquiry.",
+                "activity": "Run a 2-minute fold-margin recall check on Workbook pp. 20–21 covering Stages 1–3 (The Shot Heard ’Round the World: Lexington & Concord, The 1776 Declaration & The Paradox of Liberty, Thomas Paine’s Common Sense & The Global Alliance) and core Tier-3 terms before finishing the enquiry."
               },
               {
-                "time": "08–24m",
-                "label": "Stages 4–5 & Sources C–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 (\"Siege of Yorktown & British Surrender\" and \"The Treaty of Paris & The Black Loyalists\") to complete the Verso spine, then interrogate Source B (Declaration of Independence (John Trumbull, 4 July 1776)), Source D (The Book of Negroes: Inspection Certificate Signed by…), Source E (The Treaty of Paris: Signatures and Wax Seals Page (3…) to weigh competing perspectives."
+                "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
+                "time": "14m",
+                "label": "Stages 4–5 & Sources C–E",
+                "instruction": "Read Stages 4–5 (Siege of Yorktown & British Surrender & The 1783 Book of Negroes and Black Loyalist Exodus) to complete Workbook pp. 20–21 plus the summary lines and unpack the \"The Paradox of Liberty in 1776\" visual organiser, then compare Source C (Speech of Thayendanegea (Joseph Brant) to Lord George Germain (14 March 1776)), Source D (The Book of Negroes: Inspection Certificate Signed by Samuel Birch (1783)), Source E (Boston King Recalls the Terror of the 1783 Peace Treaty in New York (1798)).",
+                "activity": "Read Stages 4–5 (Siege of Yorktown & British Surrender & The 1783 Book of Negroes and Black Loyalist Exodus) to complete Workbook pp. 20–21 plus the summary lines and unpack the \"The Paradox of Liberty in 1776\" visual organiser, then compare Source C (Speech of Thayendanegea (Joseph Brant) to Lord George Germain (14 March 1776)), Source D (The Book of Negroes: Inspection Certificate Signed by Samuel Birch (1783)), Source E (Boston King Recalls the Terror of the 1783 Peace Treaty in New York (1798))."
               },
               {
-                "time": "24–44m",
-                "label": "Recto Workbook Extended Writing",
-                "instruction": "Model using the Word Bank and Analytical Connectives, then have pupils complete their Recto writing task (Evaluative Historical Essay • Balanced Judgement (3 Paragraphs • 15 mins))."
+                "phase": "Phase 3: Causation & Revolutionary Paradox Milestone Plan (p. 22) (10 mins)",
+                "time": "10m",
+                "label": "Thinking Lab (p. 22)",
+                "instruction": "Complete Causation & Revolutionary Paradox Milestone Plan (p. 22) facing pp. 20–21, weighing causal drivers and primary evidence directly on the worksheet before drafting.",
+                "activity": "Complete Causation & Revolutionary Paradox Milestone Plan (p. 22) facing pp. 20–21, weighing causal drivers and primary evidence directly on the worksheet before drafting."
               },
               {
-                "time": "44–50m",
-                "label": "Tap-Tile Consolidation & Live Critique",
-                "instruction": "Review one pupil paragraph under the visualiser against the model answer and complete the end-of-lesson Tap-Tile Summary Cloze."
+                "phase": "Phase 4: Extended Writing (p. 23) & Consolidation (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 23)",
+                "instruction": "Write Milestone Judgement Essay on American Independence & Black Loyalists on Workbook p. 23 using notes from pp. 20–21 and p. 22, review one model answer under the visualiser, and set the p. 36 Home Read-Aloud QR (Mind-Map Spine (pp. 32–33) & Synthesis Canvas (pp. 34–35)).",
+                "activity": "Write Milestone Judgement Essay on American Independence & Black Loyalists on Workbook p. 23 using notes from pp. 20–21 and p. 22, review one model answer under the visualiser, and set the p. 36 Home Read-Aloud QR (Mind-Map Spine (pp. 32–33) & Synthesis Canvas (pp. 34–35))."
               }
             ]
           }
@@ -11464,20 +11554,71 @@
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "title": "Lesson 1: Clarkson, Equiano, Boycotts & Saint-Domingue (50 mins)",
+            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • pp. 24–25) (50 mins)",
+            "focus": "Twelve Men in a Print Shop and Clarkson’s Chest, Equiano’s Voice and the Women’s Sugar Boycott, Night of Fire in Saint-Domingue and Toussaint Louverture • Open Cornell Notes (pp. 24–25)",
             "phases": [
-              "0–8 mins (Spaced Do Now): Retrieve 1783 Treaty of Paris, Black Loyalists, Dunmore, Sharp, and Queen Nanny.",
-              "8–28 mins (Shared Reading [6.1]–[6.3]): Read aloud Clarkson’s chest, Equiano’s 1789 tour, the 1791 sugar boycott, and Toussaint Louverture’s uprising; discuss Sources A–C.",
-              "28–42 mins (Cornell Notes [1]–[3]): Pupils record concise Stage 1–3 notes on the Verso canvas and jot left-margin recall cues.",
-              "42–50 mins (Plenary Check): Cold-call comparison between Wedgwood’s kneeling medallion (Source B) and Louverture’s cavalry command."
+              {
+                "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
+                "time": "8m",
+                "label": "Spaced Retrieval Starter",
+                "instruction": "Complete the 5-question spaced Do Now retrieving Enquiry 5 (1776 Declaration paradox, Yorktown, and the 1783 Book of Negroes) (strictly zero pre-testing of today’s new content).",
+                "activity": "Complete the 5-question spaced Do Now retrieving Enquiry 5 (1776 Declaration paradox, Yorktown, and the 1783 Book of Negroes) (strictly zero pre-testing of today’s new content)."
+              },
+              {
+                "phase": "Phase 2: Shared Reading & Open Cornell Notes (pp. 24–25) (20 mins)",
+                "time": "20m",
+                "label": "Shared Reading & Cornell (pp. 24–25)",
+                "instruction": "Open Workbook pp. 24–25 and read Stages 1–3 (Twelve Men in a Print Shop and Clarkson’s Chest, Equiano’s Voice and the Women’s Sugar Boycott, Night of Fire in Saint-Domingue and Toussaint Louverture) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 24–25.",
+                "activity": "Open Workbook pp. 24–25 and read Stages 1–3 (Twelve Men in a Print Shop and Clarkson’s Chest, Equiano’s Voice and the Women’s Sugar Boycott, Night of Fire in Saint-Domingue and Toussaint Louverture) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 24–25."
+              },
+              {
+                "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
+                "time": "14m",
+                "label": "Sources A–B Investigation",
+                "instruction": "Interrogate Source A (Description of a Slave Ship — The Stowage Plan of the Brookes (1788)) and Source B (Josiah Wedgwood’s Jasperware Medallion — \"Am I Not a Man and a Brother?\" (1787)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source A (Description of a Slave Ship — The Stowage Plan of the Brookes (1788)) and Source B (Josiah Wedgwood’s Jasperware Medallion — \"Am I Not a Man and a Brother?\" (1787)), cross-referencing provenance and specific evidence against Stages 1–3."
+              },
+              {
+                "phase": "Phase 4: Class Discussion Check (8 mins)",
+                "time": "8m",
+                "label": "Class Discussion Check",
+                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Was the 1807 Abolition Act won in Westminster, British homes, or revolutionary Haiti?\"",
+                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Was the 1807 Abolition Act won in Westminster, British homes, or revolutionary Haiti?\""
+              }
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Birth of Haiti, 1807 Act & Factor Weighing Scales (50 mins)",
+            "title": "Lesson 2: Stages 4–5, Thinking Lab (p. 26) & Extended Writing (p. 27) (50 mins)",
+            "focus": "Stages 4–5 (Shattering Britain’s Invasion and the Birth of Haiti & Wilberforce, Caribbean Fear and the 1807 Abolition Act), Multi-Causal Agency Priority Pyramid (p. 26) & Writing (p. 27)",
             "phases": [
-              "0–15 mins (Shared Reading [6.4]–[6.5]): Unpack Britain’s 1798 evacuation, Haiti’s 1804 independence, and Stephen/Wilberforce’s 1806–1807 bills; complete Cornell Stages [4]–[5] + 3-line Summary.",
-              "15–38 mins (Recto Thinking Lab): Pupils complete the Multi-Causal Weighing Scales / Priority Pyramid on the Recto page and write their 3-sentence causal verdict.",
-              "38–50 mins (Consolidate Station): Run the Tap-Tile Summary Cloze and quick-fire MCQ check."
+              {
+                "phase": "Phase 1: Cornell Fold Check & Vocabulary Anchor (8 mins)",
+                "time": "8m",
+                "label": "Cornell Fold & Vocab Check",
+                "instruction": "Run a 2-minute fold-margin recall check on Workbook pp. 24–25 covering Stages 1–3 (Twelve Men in a Print Shop and Clarkson’s Chest, Equiano’s Voice and the Women’s Sugar Boycott, Night of Fire in Saint-Domingue and Toussaint Louverture) and core Tier-3 terms before finishing the enquiry.",
+                "activity": "Run a 2-minute fold-margin recall check on Workbook pp. 24–25 covering Stages 1–3 (Twelve Men in a Print Shop and Clarkson’s Chest, Equiano’s Voice and the Women’s Sugar Boycott, Night of Fire in Saint-Domingue and Toussaint Louverture) and core Tier-3 terms before finishing the enquiry."
+              },
+              {
+                "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
+                "time": "14m",
+                "label": "Stages 4–5 & Sources C–E",
+                "instruction": "Read Stages 4–5 (Shattering Britain’s Invasion and the Birth of Haiti & Wilberforce, Caribbean Fear and the 1807 Abolition Act) to complete Workbook pp. 24–25 plus the summary lines and unpack the \"How Enslaved Rebels Created Free Haiti\" visual organiser, then compare Source C (Frontispiece of The Interesting Narrative of Olaudah Equiano (1789)), Source D (General Toussaint Louverture’s Camp Turel Proclamation in Saint-Domingue (29 August 1793)), Source E (Britannia Trampling Chains Beside a Bust of William Wilberforce (1807)).",
+                "activity": "Read Stages 4–5 (Shattering Britain’s Invasion and the Birth of Haiti & Wilberforce, Caribbean Fear and the 1807 Abolition Act) to complete Workbook pp. 24–25 plus the summary lines and unpack the \"How Enslaved Rebels Created Free Haiti\" visual organiser, then compare Source C (Frontispiece of The Interesting Narrative of Olaudah Equiano (1789)), Source D (General Toussaint Louverture’s Camp Turel Proclamation in Saint-Domingue (29 August 1793)), Source E (Britannia Trampling Chains Beside a Bust of William Wilberforce (1807))."
+              },
+              {
+                "phase": "Phase 3: Multi-Causal Agency Priority Pyramid (p. 26) (10 mins)",
+                "time": "10m",
+                "label": "Thinking Lab (p. 26)",
+                "instruction": "Complete Multi-Causal Agency Priority Pyramid (p. 26) facing pp. 24–25, weighing causal drivers and primary evidence directly on the worksheet before drafting.",
+                "activity": "Complete Multi-Causal Agency Priority Pyramid (p. 26) facing pp. 24–25, weighing causal drivers and primary evidence directly on the worksheet before drafting."
+              },
+              {
+                "phase": "Phase 4: Extended Writing (p. 27) & Consolidation (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 27)",
+                "instruction": "Write Causal Judgement on Haiti, Boycotts & the 1807 Act on Workbook p. 27 using notes from pp. 24–25 and p. 26, review one model answer under the visualiser, and set the p. 36 Home Read-Aloud QR (Mind-Map Spine (pp. 32–33) & Synthesis Canvas (pp. 34–35)).",
+                "activity": "Write Causal Judgement on Haiti, Boycotts & the 1807 Act on Workbook p. 27 using notes from pp. 24–25 and p. 26, review one model answer under the visualiser, and set the p. 36 Home Read-Aloud QR (Mind-Map Spine (pp. 32–33) & Synthesis Canvas (pp. 34–35))."
+              }
             ]
           }
         }
@@ -12936,20 +13077,71 @@
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "title": "Lesson 1: Naval Patrols, Sam Sharpe’s Baptist War & The 1833 Act (50 mins)",
+            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • pp. 28–29) (50 mins)",
+            "focus": "Why 1807 Freed Nobody: Naval Patrols and Demerara, Sam Sharpe and the Jamaican Baptist War, Monster Petitions and the 1833 Slavery Abolition Act • Open Cornell Notes (pp. 28–29)",
             "phases": [
-              "0–8 mins (Spaced Do Now): Retrieve Haiti 1804, the 1807 trade ban limitation, 300k sugar boycotts, Boston Tea Party, and the Zong.",
-              "8–30 mins (Shared Reading [7.1]–[7.3]): Read aloud West Africa Squadron patrols, Demerara 1823, Sam Sharpe’s 1831 Baptist War, and the 1832–1833 petition wave; discuss Sources A–C.",
-              "30–45 mins (Cornell Notes [1]–[3]): Pupils complete Stages [1]–[3] on the Verso canvas and add recall cues in the left column.",
-              "45–50 mins (Quick Check): Why could Buxton pass abolition in 1833 when Wilberforce could not in 1791?"
+              {
+                "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
+                "time": "8m",
+                "label": "Spaced Retrieval Starter",
+                "instruction": "Complete the 5-question spaced Do Now retrieving Enquiry 6 (Equiano, the 1791 sugar boycott, Toussaint Louverture, Haiti 1804, and 1807 Act) (strictly zero pre-testing of today’s new content).",
+                "activity": "Complete the 5-question spaced Do Now retrieving Enquiry 6 (Equiano, the 1791 sugar boycott, Toussaint Louverture, Haiti 1804, and 1807 Act) (strictly zero pre-testing of today’s new content)."
+              },
+              {
+                "phase": "Phase 2: Shared Reading & Open Cornell Notes (pp. 28–29) (20 mins)",
+                "time": "20m",
+                "label": "Shared Reading & Cornell (pp. 28–29)",
+                "instruction": "Open Workbook pp. 28–29 and read Stages 1–3 (Why 1807 Freed Nobody: Naval Patrols and Demerara, Sam Sharpe and the Jamaican Baptist War, Monster Petitions and the 1833 Slavery Abolition Act) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 28–29.",
+                "activity": "Open Workbook pp. 28–29 and read Stages 1–3 (Why 1807 Freed Nobody: Naval Patrols and Demerara, Sam Sharpe and the Jamaican Baptist War, Monster Petitions and the 1833 Slavery Abolition Act) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 28–29."
+              },
+              {
+                "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
+                "time": "14m",
+                "label": "Sources A–B Investigation",
+                "instruction": "Interrogate Source A (Ladies’ Anti-Slavery Society Copper Token — \"Am I Not a Woman & a Sister\" (1838)) and Source B (Reference Map: East Coast Demerara Plantations During the August 1823 Uprising (Joshua Bryant, October 1823)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source A (Ladies’ Anti-Slavery Society Copper Token — \"Am I Not a Woman & a Sister\" (1838)) and Source B (Reference Map: East Coast Demerara Plantations During the August 1823 Uprising (Joshua Bryant, October 1823)), cross-referencing provenance and specific evidence against Stages 1–3."
+              },
+              {
+                "phase": "Phase 4: Class Discussion Check (8 mins)",
+                "time": "8m",
+                "label": "Class Discussion Check",
+                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Was emancipation in 1833–1838 granted by Parliament, or forced from below at a £20m price?\"",
+                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Was emancipation in 1833–1838 granted by Parliament, or forced from below at a £20m price?\""
+              }
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: £20 Million Compensation, Apprenticeship & 1838 Verdict (50 mins)",
+            "title": "Lesson 2: Stages 4–5, Thinking Lab (p. 30) & Extended Writing (p. 31) (50 mins)",
+            "focus": "Stages 4–5 (UCL T71 Records: The £20 Million Payout and Apprenticeship & Midnight Bells of Full Emancipation and Imperial Legacy), Capstone Lab: Dismantling Myths & Final Verdict (p. 30) & Writing (p. 31)",
             "phases": [
-              "0–15 mins (Shared Reading [7.4]–[7.5]): Unpack the £20m slaveholder loan, prison treadmills, James Williams (1837), and 1 August 1838 midnight bells; finish Cornell Stages [4]–[5] + Summary.",
-              "15–38 mins (Recto Thinking Lab): Pupils complete the 3-Row Myth vs Reality Grid and write their Capstone Verdict on the Recto page.",
-              "38–50 mins (Consolidate Station): Run the Tap-Tile Summary Cloze and 20-Question Retrieval Quiz."
+              {
+                "phase": "Phase 1: Cornell Fold Check & Vocabulary Anchor (8 mins)",
+                "time": "8m",
+                "label": "Cornell Fold & Vocab Check",
+                "instruction": "Run a 2-minute fold-margin recall check on Workbook pp. 28–29 covering Stages 1–3 (Why 1807 Freed Nobody: Naval Patrols and Demerara, Sam Sharpe and the Jamaican Baptist War, Monster Petitions and the 1833 Slavery Abolition Act) and core Tier-3 terms before finishing the enquiry.",
+                "activity": "Run a 2-minute fold-margin recall check on Workbook pp. 28–29 covering Stages 1–3 (Why 1807 Freed Nobody: Naval Patrols and Demerara, Sam Sharpe and the Jamaican Baptist War, Monster Petitions and the 1833 Slavery Abolition Act) and core Tier-3 terms before finishing the enquiry."
+              },
+              {
+                "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
+                "time": "14m",
+                "label": "Stages 4–5 & Sources C–E",
+                "instruction": "Read Stages 4–5 (UCL T71 Records: The £20 Million Payout and Apprenticeship & Midnight Bells of Full Emancipation and Imperial Legacy) to complete Workbook pp. 28–29 plus the summary lines and unpack the \"How Planter Resistance Was Broken in Parliament\" visual organiser, then compare Source C (Deacon Samuel Sharpe’s Final Words in Montego Bay Gaol Before Execution (May 1832)), Source D (Eighteen-Year-Old Apprentice James Williams Describes the Jamaica Penal Treadmill (1837)), Source E (Birmingham Pewter Medal Proclaiming the \"Extinction of Colonial Slavery, Aug. 1 1834\").",
+                "activity": "Read Stages 4–5 (UCL T71 Records: The £20 Million Payout and Apprenticeship & Midnight Bells of Full Emancipation and Imperial Legacy) to complete Workbook pp. 28–29 plus the summary lines and unpack the \"How Planter Resistance Was Broken in Parliament\" visual organiser, then compare Source C (Deacon Samuel Sharpe’s Final Words in Montego Bay Gaol Before Execution (May 1832)), Source D (Eighteen-Year-Old Apprentice James Williams Describes the Jamaica Penal Treadmill (1837)), Source E (Birmingham Pewter Medal Proclaiming the \"Extinction of Colonial Slavery, Aug. 1 1834\")."
+              },
+              {
+                "phase": "Phase 3: Capstone Lab: Dismantling Myths & Final Verdict (p. 30) (10 mins)",
+                "time": "10m",
+                "label": "Thinking Lab (p. 30)",
+                "instruction": "Complete Capstone Lab: Dismantling Myths & Final Verdict (p. 30) facing pp. 28–29, weighing causal drivers and primary evidence directly on the worksheet before drafting.",
+                "activity": "Complete Capstone Lab: Dismantling Myths & Final Verdict (p. 30) facing pp. 28–29, weighing causal drivers and primary evidence directly on the worksheet before drafting."
+              },
+              {
+                "phase": "Phase 4: Extended Writing (p. 31) & Consolidation (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 31)",
+                "instruction": "Write Capstone Verdict Essay (1600–1838) on Workbook p. 31 using notes from pp. 28–29 and p. 30, review one model answer under the visualiser, and set the p. 36 Home Read-Aloud QR (Mind-Map Spine (pp. 32–33) & Synthesis Canvas (pp. 34–35)).",
+                "activity": "Write Capstone Verdict Essay (1600–1838) on Workbook p. 31 using notes from pp. 28–29 and p. 30, review one model answer under the visualiser, and set the p. 36 Home Read-Aloud QR (Mind-Map Spine (pp. 32–33) & Synthesis Canvas (pp. 34–35))."
+              }
             ]
           }
         }

@@ -117,54 +117,72 @@ export default {
       "teacher_notes": {
         "primer": "This enquiry introduces the transition from the domestic system to mechanized industrial production, anchored in the energy shift from wood and water to coal and steam. The lesson centres on a world-class local history study of Fareham ironmaster Henry Cort at the Funtley Ironworks (1775–1784) and the decisive 1787 Portsmouth Royal Navy Dockyard trials. Pupils investigate how local Hampshire metallurgical innovation liberated the Royal Navy from foreign import dependency on the eve of the French Revolutionary Wars, while engaging with historical debates surrounding geographical proximity versus technological genius, and the global Atlantic networks that financed industrial capital.",
         "delivery_plan": {
-          "format": "2-Lesson Enquiry Sequence (2x 50 mins) or 100-min Double Period",
+          "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "title": "Lesson 1: Immersion, Shared Reading & Hampshire Archaeology (50 mins)",
+            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • pp. 2–3) (50 mins)",
+            "focus": "The Charcoal Bottleneck & Pig Iron Crisis, James Watt & The Rotary Steam Revolution, Henry Cort’s Puddling Breakthrough at Funtley • Open Cornell Notes (pp. 2–3)",
             "phases": [
               {
-                "time": "00–10m",
-                "label": "Hook & Prior Retrieval",
-                "instruction": "Display Source A (Coalbrookdale by Night). Connect the shift to concentrated coal power with prior recall of the domestic system and waterwheels."
+                "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
+                "time": "8m",
+                "label": "Spaced Retrieval Starter",
+                "instruction": "Complete the 5-question spaced Do Now retrieving Pre-industrial cottage industry, waterwheels, and charcoal limits on ironmaking (strictly zero pre-testing of today’s new content).",
+                "activity": "Complete the 5-question spaced Do Now retrieving Pre-industrial cottage industry, waterwheels, and charcoal limits on ironmaking (strictly zero pre-testing of today’s new content)."
               },
               {
-                "time": "10–30m",
-                "label": "Modelled Shared Reading",
-                "instruction": "Read Blocks 1 & 2 together (or project web app with natural UK audio at 1.0x). Pause at Block 1 to interrogate the Baltic naval import crisis."
+                "phase": "Phase 2: Shared Reading & Open Cornell Notes (pp. 2–3) (20 mins)",
+                "time": "20m",
+                "label": "Shared Reading & Cornell (pp. 2–3)",
+                "instruction": "Open Workbook pp. 2–3 and model Stage 1 worked shorthand lines 1–3 on the board; read Stages 1–3 (The Charcoal Bottleneck & Pig Iron Crisis, James Watt & The Rotary Steam Revolution, Henry Cort’s Puddling Breakthrough at Funtley) aloud, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 2–3.",
+                "activity": "Open Workbook pp. 2–3 and model Stage 1 worked shorthand lines 1–3 on the board; read Stages 1–3 (The Charcoal Bottleneck & Pig Iron Crisis, James Watt & The Rotary Steam Revolution, Henry Cort’s Puddling Breakthrough at Funtley) aloud, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 2–3."
               },
               {
-                "time": "30–45m",
-                "label": "Archival & Fieldwork Analysis",
-                "instruction": "Study Source B and the Funtley Fieldwork Dossier. Contrast the 1784 watercolour with surviving River Meon weir and Hampshire’s only puddling slag wall."
+                "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
+                "time": "14m",
+                "label": "Sources A–B Investigation",
+                "instruction": "Interrogate Source A (Philipp Jakob de Loutherbourg, Coalbrookdale by Night (1801)) and Source B (Carl Frederik von Breda, Portrait of James Watt with Steam Engine Drafting Plans (1792)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source A (Philipp Jakob de Loutherbourg, Coalbrookdale by Night (1801)) and Source B (Carl Frederik von Breda, Portrait of James Watt with Steam Engine Drafting Plans (1792)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
-                "time": "45–50m",
-                "label": "Formative Hinge Plenary",
-                "instruction": "Conduct check for understanding on Hinge Question 2: How does an iron slag dry-stone wall prove Cort’s chemical puddling process succeeded?"
+                "phase": "Phase 4: Class Discussion Check (8 mins)",
+                "time": "8m",
+                "label": "Class Discussion Check",
+                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why couldn't Britain build its Industrial Revolution or Royal Navy anchors using ordinary coal-smelted pig iron before 1783—and how did Henry Cort solve BOTH quality and speed at Funtley?\"",
+                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why couldn't Britain build its Industrial Revolution or Royal Navy anchors using ordinary coal-smelted pig iron before 1783—and how did Henry Cort solve BOTH quality and speed at Funtley?\""
               }
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: The Portsmouth Trials, Historical debate & Extended Writing (50 mins)",
+            "title": "Lesson 2: Stages 4–5, Thinking Lab (p. 4) & Extended Writing (p. 5) (50 mins)",
+            "focus": "Stages 4–5 (Grooved Rollers & The Hampshire Archaeology & The Portsmouth Dockyard Trials & Naval Supremacy), Causal Pie Judgement: Why Did Cort’s 1784 Funtley Breakthrough Succeed? (p. 4) & Writing (p. 5)",
             "phases": [
               {
-                "time": "00–10m",
-                "label": "Spaced Retrieval & Vocab Anchor",
-                "instruction": "Complete retrieval check in printed workbook. Review crucial distinction: Brittle Pig Iron vs. Tough Naval Wrought Iron."
+                "phase": "Phase 1: Cornell Fold Check & Vocabulary Anchor (8 mins)",
+                "time": "8m",
+                "label": "Cornell Fold & Vocab Check",
+                "instruction": "Run a 2-minute fold-margin recall check on Workbook pp. 2–3 covering Stages 1–3 (The Charcoal Bottleneck & Pig Iron Crisis, James Watt & The Rotary Steam Revolution, Henry Cort’s Puddling Breakthrough at Funtley) and core Tier-3 terms before finishing the enquiry.",
+                "activity": "Run a 2-minute fold-margin recall check on Workbook pp. 2–3 covering Stages 1–3 (The Charcoal Bottleneck & Pig Iron Crisis, James Watt & The Rotary Steam Revolution, Henry Cort’s Puddling Breakthrough at Funtley) and core Tier-3 terms before finishing the enquiry."
               },
               {
-                "time": "10–25m",
-                "label": "Shared Reading & Historical Debate",
-                "instruction": "Read Acts 3 & 4. Debate competing historical verdicts: Was Cort’s triumph driven by geographical proximity to Portsmouth Dockyard or metallurgical genius?"
+                "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
+                "time": "14m",
+                "label": "Stages 4–5 & Sources C–E",
+                "instruction": "Read Stages 4–5 (Grooved Rollers & The Hampshire Archaeology & The Portsmouth Dockyard Trials & Naval Supremacy) to complete Workbook pp. 2–3 plus the summary lines and unpack the \"How Henry Cort Solved Britain’s Iron Crisis\" visual organiser, then compare Source C (Reverberatory Puddling Furnace (after Cort’s Feb 1784 Funtley Design)), Source D (Henry Cort, Patent Specification No. 1351 for Grooved Rollers (1783)), Source E (Thomas Wilson, The Pitman’s Pay (1826 / 1843)).",
+                "activity": "Read Stages 4–5 (Grooved Rollers & The Hampshire Archaeology & The Portsmouth Dockyard Trials & Naval Supremacy) to complete Workbook pp. 2–3 plus the summary lines and unpack the \"How Henry Cort Solved Britain’s Iron Crisis\" visual organiser, then compare Source C (Reverberatory Puddling Furnace (after Cort’s Feb 1784 Funtley Design)), Source D (Henry Cort, Patent Specification No. 1351 for Grooved Rollers (1783)), Source E (Thomas Wilson, The Pitman’s Pay (1826 / 1843))."
               },
               {
-                "time": "25–45m",
-                "label": "Workbook Application (Pages 4–5)",
-                "instruction": "Pupils complete the reverberatory furnace annotation, Admiralty trial evaluation, and 18-line PEEL extended writing using the Gold Criteria Strip."
+                "phase": "Phase 3: Causal Pie Judgement: Why Did Cort’s 1784 Funtley Breakthrough Succeed? (p. 4) (10 mins)",
+                "time": "10m",
+                "label": "Thinking Lab (p. 4)",
+                "instruction": "Complete Causal Pie Judgement: Why Did Cort’s 1784 Funtley Breakthrough Succeed? (p. 4) facing pp. 2–3, weighing causal drivers and primary evidence directly on the worksheet before drafting.",
+                "activity": "Complete Causal Pie Judgement: Why Did Cort’s 1784 Funtley Breakthrough Succeed? (p. 4) facing pp. 2–3, weighing causal drivers and primary evidence directly on the worksheet before drafting."
               },
               {
-                "time": "45–50m",
-                "label": "Live Exemplar Debrief",
-                "instruction": "Peer assessment or live visualiser critique of high-level student responses against the departmental evaluative criteria."
+                "phase": "Phase 4: Extended Writing (p. 5) & Consolidation (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 5)",
+                "instruction": "Write 2 PEEL paragraphs explaining Henry Cort’s 1784 iron breakthrough on Workbook p. 5 using notes from pp. 2–3 and p. 4, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Synthesis Notes (pp. 26–27)).",
+                "activity": "Write 2 PEEL paragraphs explaining Henry Cort’s 1784 iron breakthrough on Workbook p. 5 using notes from pp. 2–3 and p. 4, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Synthesis Notes (pp. 26–27))."
               }
             ]
           }
@@ -1833,54 +1851,72 @@ export default {
       "teacher_notes": {
         "primer": "This enquiry investigates the human and social impact of industrialisation, moving beyond simplistic narratives by contrasting northern steam-powered textile mills with the local Hampshire industrial economy of the Fareham Red Brick Boom. Pupils examine the shift from task-oriented domestic handcraft to the relentless machine-clock discipline of the factory system. In Block 3, students contrast qualitative national parliamentary testimony (the 1832 Sadler Committee) with quantitative local parish census data (1881 Fareham and Funtley clay pits), discovering that child labour was not an isolated northern phenomenon but a direct reality in rural Hampshire. Block 4 introduces the central historical debate of modern British social history: the Optimist vs. Pessimist clash over the working-class standard of living.",
         "delivery_plan": {
-          "format": "2-Lesson Enquiry Sequence (2x 50 mins) or 100-min Double Period",
+          "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "title": "Lesson 1: Immersion, Shared Reading & Factory Realities (50 mins)",
+            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • pp. 6–7) (50 mins)",
+            "focus": "The Death of Domestic Crafts & Rise of the Mill, The Tyranny of the Factory Clock & Draconian Fines, Pauper Apprentices & Northern Textile Exploitation • Open Cornell Notes (pp. 6–7)",
             "phases": [
               {
-                "time": "00–10m",
-                "label": "Hook & Prior Retrieval",
-                "instruction": "Display Source A (Thomas Allom, Powerloom Weaving). Connect the shift from human muscle to steam power with prior recall of Henry Cort’s Funtley puddling furnace and Watt’s steam engine."
+                "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
+                "time": "8m",
+                "label": "Spaced Retrieval Starter",
+                "instruction": "Complete the 5-question spaced Do Now retrieving Enquiry 1 (James Watt’s rotary steam engine, Henry Cort’s Funtley puddling, and 1787 Portsmouth trials) (strictly zero pre-testing of today’s new content).",
+                "activity": "Complete the 5-question spaced Do Now retrieving Enquiry 1 (James Watt’s rotary steam engine, Henry Cort’s Funtley puddling, and 1787 Portsmouth trials) (strictly zero pre-testing of today’s new content)."
               },
               {
-                "time": "10–30m",
-                "label": "Modelled Shared Reading",
-                "instruction": "Read Blocks 1 & 2 together with prosody tracking. Pause at Block 1 to interrogate the loss of \"Saint Monday\" and the tyrannical discipline of the factory clock."
+                "phase": "Phase 2: Shared Reading & Open Cornell Notes (pp. 6–7) (20 mins)",
+                "time": "20m",
+                "label": "Shared Reading & Cornell (pp. 6–7)",
+                "instruction": "Open Workbook pp. 6–7 and read Stages 1–3 (The Death of Domestic Crafts & Rise of the Mill, The Tyranny of the Factory Clock & Draconian Fines, Pauper Apprentices & Northern Textile Exploitation) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 6–7.",
+                "activity": "Open Workbook pp. 6–7 and read Stages 1–3 (The Death of Domestic Crafts & Rise of the Mill, The Tyranny of the Factory Clock & Draconian Fines, Pauper Apprentices & Northern Textile Exploitation) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 6–7."
               },
               {
-                "time": "30–45m",
-                "label": "Archival & Local Analysis",
-                "instruction": "Study Source D (Elizabeth Bentley’s 1832 Sadler Committee testimony) and Source D (1881 Fareham Census). Compare northern textile child scavengers with local Hampshire 10-year-old \"pug boys\" in the Funtley clay pits."
+                "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
+                "time": "14m",
+                "label": "Sources A–B Investigation",
+                "instruction": "Interrogate Source A (Powerloom Weaving in a Lancashire Cotton Mill (1835)) and Source B (Tyldesley Cotton Mill Factory Rulebook & Fines Ledger (1823)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source A (Powerloom Weaving in a Lancashire Cotton Mill (1835)) and Source B (Tyldesley Cotton Mill Factory Rulebook & Fines Ledger (1823)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
-                "time": "45–50m",
-                "label": "Formative Hinge Plenary",
-                "instruction": "Conduct check for understanding on Hinge Question 2: How does the fact that 6 million Fareham Red bricks built the Royal Albert Hall prove that Victorian architectural splendour was built upon local child labour?"
+                "phase": "Phase 4: Class Discussion Check (8 mins)",
+                "time": "8m",
+                "label": "Class Discussion Check",
+                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why did rural weaving families lose control over their daily lives when production moved into steam mills—and why was the appointment of four factory inspectors in the 1833 Act just as important as banning under-nines?\"",
+                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why did rural weaving families lose control over their daily lives when production moved into steam mills—and why was the appointment of four factory inspectors in the 1833 Act just as important as banning under-nines?\""
               }
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Historical Debate, Standard of Living & Extended Writing (50 mins)",
+            "title": "Lesson 2: Stages 4–5, Thinking Lab (p. 8) & Extended Writing (p. 9) (50 mins)",
+            "focus": "Stages 4–5 (The Sadler Committee & Matthew Crabtree’s Testimony & Lord Shaftesbury & The 1833 Factory Act), Priority Pyramid & Mill Contrasts: What Forced the 1833 Factory Act? (p. 8) & Writing (p. 9)",
             "phases": [
               {
-                "time": "00–10m",
-                "label": "Spaced Retrieval & Vocab Anchor",
-                "instruction": "Complete retrieval Do Now in printed workbook. Review vocabulary mapping: connecting the mechanised pug mill to mass-produced Fareham Red bricks."
+                "phase": "Phase 1: Cornell Fold Check & Vocabulary Anchor (8 mins)",
+                "time": "8m",
+                "label": "Cornell Fold & Vocab Check",
+                "instruction": "Run a 2-minute fold-margin recall check on Workbook pp. 6–7 covering Stages 1–3 (The Death of Domestic Crafts & Rise of the Mill, The Tyranny of the Factory Clock & Draconian Fines, Pauper Apprentices & Northern Textile Exploitation) and core Tier-3 terms before finishing the enquiry.",
+                "activity": "Run a 2-minute fold-margin recall check on Workbook pp. 6–7 covering Stages 1–3 (The Death of Domestic Crafts & Rise of the Mill, The Tyranny of the Factory Clock & Draconian Fines, Pauper Apprentices & Northern Textile Exploitation) and core Tier-3 terms before finishing the enquiry."
               },
               {
-                "time": "10–25m",
-                "label": "Shared Reading & Historical Debate",
-                "instruction": "Read Acts 3 & 4. Debate the central historical controversy: The Optimists (Hartwell: rising real wages, consumer goods) vs. The Pessimists (Thompson: discipline, alienation, physical destruction)."
+                "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
+                "time": "14m",
+                "label": "Stages 4–5 & Sources C–E",
+                "instruction": "Read Stages 4–5 (The Sadler Committee & Matthew Crabtree’s Testimony & Lord Shaftesbury & The 1833 Factory Act) to complete Workbook pp. 6–7 plus the summary lines and unpack the \"Factory Masters vs Child Testimony (Sadler Report)\" visual organiser, then compare Source C (Contemporary Engraving of Factory Child Labour (1840)), Source D (Evidence of Elizabeth Bentley to the Sadler Committee (4 June 1832)), Source E (The Factory Act 1833 (3 & 4 Will. IV, c. 103)).",
+                "activity": "Read Stages 4–5 (The Sadler Committee & Matthew Crabtree’s Testimony & Lord Shaftesbury & The 1833 Factory Act) to complete Workbook pp. 6–7 plus the summary lines and unpack the \"Factory Masters vs Child Testimony (Sadler Report)\" visual organiser, then compare Source C (Contemporary Engraving of Factory Child Labour (1840)), Source D (Evidence of Elizabeth Bentley to the Sadler Committee (4 June 1832)), Source E (The Factory Act 1833 (3 & 4 Will. IV, c. 103))."
               },
               {
-                "time": "25–45m",
-                "label": "Workbook Application (Pages 6–7)",
-                "instruction": "Pupils complete the Analytical Conflict Ledger (Task 4) and 18-line PEEL extended writing enquiry using the Gold Criteria Strip on Page 7."
+                "phase": "Phase 3: Priority Pyramid & Mill Contrasts: What Forced the 1833 Factory Act? (p. 8) (10 mins)",
+                "time": "10m",
+                "label": "Thinking Lab (p. 8)",
+                "instruction": "Complete Priority Pyramid & Mill Contrasts: What Forced the 1833 Factory Act? (p. 8) facing pp. 6–7, weighing causal drivers and primary evidence directly on the worksheet before drafting.",
+                "activity": "Complete Priority Pyramid & Mill Contrasts: What Forced the 1833 Factory Act? (p. 8) facing pp. 6–7, weighing causal drivers and primary evidence directly on the worksheet before drafting."
               },
               {
-                "time": "45–50m",
-                "label": "Live Exemplar Debrief",
-                "instruction": "Visualiser showcase and live critique of pupil responses evaluating whether industrialisation was primarily human punishment or societal progress."
+                "phase": "Phase 4: Extended Writing (p. 9) & Consolidation (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 9)",
+                "instruction": "Write 2 PEEL paragraphs explaining passage of the 1833 Factory Act on Workbook p. 9 using notes from pp. 6–7 and p. 8, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Synthesis Notes (pp. 26–27)).",
+                "activity": "Write 2 PEEL paragraphs explaining passage of the 1833 Factory Act on Workbook p. 9 using notes from pp. 6–7 and p. 8, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Synthesis Notes (pp. 26–27))."
               }
             ]
           }
@@ -3366,54 +3402,72 @@ export default {
       "teacher_notes": {
         "primer": "This lesson explores the public health crisis triggered by explosive, unregulated urbanisation between 1800 and 1875. It juxtaposes the immense imperial wealth generated by British manufacturing against the squalid reality of working-class cellar dwellings, overflowing cesspools, and repeated cholera epidemics. Guides pupils through the shift from laissez-faire apathy to state intervention via Edwin Chadwick's 1842 report, the 1858 Great Stink, and Joseph Bazalgette's intercepting sewers.",
         "delivery_plan": {
-          "format": "2-Lesson Enquiry Sequence (2x 50 mins) or 100-min Double Period",
+          "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "title": "Lesson 1: Immersion, Epidemic Tracking & The Sanitary Crisis (50 mins)",
+            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • pp. 10–11) (50 mins)",
+            "focus": "The Slum Explosion: Back-to-Back Courts & Cellars, Cesspools, Privies & Contaminated Pumps, The Blue Terror: Cholera & The Collapse of Laissez-Faire • Open Cornell Notes (pp. 10–11) & Centrefold Bridge",
             "phases": [
               {
-                "time": "00–10m",
-                "label": "Hook & Prior Retrieval",
-                "instruction": "Display Source A (John Leech, \"A Court for King Cholera\", 1852). Connect slum overcrowding with prior recall of the domestic-to-factory migration."
+                "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
+                "time": "8m",
+                "label": "Spaced Retrieval Starter",
+                "instruction": "Complete the 5-question spaced Do Now retrieving Enquiry 2 (Factory clock discipline, pauper apprentices, Sadler Committee, and 1833 Factory Act) (strictly zero pre-testing of today’s new content).",
+                "activity": "Complete the 5-question spaced Do Now retrieving Enquiry 2 (Factory clock discipline, pauper apprentices, Sadler Committee, and 1833 Factory Act) (strictly zero pre-testing of today’s new content)."
               },
               {
-                "time": "10–30m",
-                "label": "Modelled Shared Reading",
-                "instruction": "Read Blocks 1 & 2 together. Pause at Block 1 to interrogate back-to-back construction, cellar dwellings, and overflowing shared cesspools."
+                "phase": "Phase 2: Shared Reading & Open Cornell Notes (pp. 10–11) (20 mins)",
+                "time": "20m",
+                "label": "Shared Reading & Cornell (pp. 10–11)",
+                "instruction": "Open Workbook pp. 10–11 and read Stages 1–3 (The Slum Explosion: Back-to-Back Courts & Cellars, Cesspools, Privies & Contaminated Pumps, The Blue Terror: Cholera & The Collapse of Laissez-Faire) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 10–11. Introduce or consolidate Sheet Centrefold (pp. 14–15) contrasting William Wyld’s Manchester from Kersal Moor (1852) with Gustave Doré’s Over London by Rail (1872) alongside the lesson narrative.",
+                "activity": "Open Workbook pp. 10–11 and read Stages 1–3 (The Slum Explosion: Back-to-Back Courts & Cellars, Cesspools, Privies & Contaminated Pumps, The Blue Terror: Cholera & The Collapse of Laissez-Faire) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 10–11. Introduce or consolidate Sheet Centrefold (pp. 14–15) contrasting William Wyld’s Manchester from Kersal Moor (1852) with Gustave Doré’s Over London by Rail (1872) alongside the lesson narrative."
               },
               {
-                "time": "30–45m",
-                "label": "Archival & Forensic Investigation",
-                "instruction": "Interrogate Source C (Edwin Chadwick’s 1842 Sanitary Report) and Dr John Snow’s 1854 Broad Street cholera spot map. Contrast miasma dogma with waterborne bacterial contagion."
+                "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
+                "time": "14m",
+                "label": "Sources A–B Investigation",
+                "instruction": "Interrogate Source A (Gustave Doré, Over London by Rail (1872)) and Source B (\"A Sanitary Remonstrance\" by 54 Residents of St Giles, London (5 July 1849)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source A (Gustave Doré, Over London by Rail (1872)) and Source B (\"A Sanitary Remonstrance\" by 54 Residents of St Giles, London (5 July 1849)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
-                "time": "45–50m",
-                "label": "Formative Hinge Plenary",
-                "instruction": "Conduct check for understanding on Hinge Question 1: Why did the lack of municipal planning inevitably turn urban water pumps into vectors for waterborne disease?"
+                "phase": "Phase 4: Class Discussion Check (8 mins)",
+                "time": "8m",
+                "label": "Class Discussion Check",
+                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why did wealthy Victorian ratepayers and MPs abandon 'laissez-faire' ('leave housing and drains alone') between the 1831 cholera epidemic and the 1858 Great Stink?\"",
+                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why did wealthy Victorian ratepayers and MPs abandon 'laissez-faire' ('leave housing and drains alone') between the 1831 cholera epidemic and the 1858 Great Stink?\""
               }
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: The Great Stink, Engineering Salvation & Extended Writing (50 mins)",
+            "title": "Lesson 2: Stages 4–5, Thinking Lab (p. 12) & Extended Writing (p. 13) (50 mins)",
+            "focus": "Stages 4–5 (Edwin Chadwick & The 1842 Sanitary Report & The Great Stink & Bazalgette’s Sewer Triumph), Living Crisis Graph & Court Design: Industrial Slums to Reform (p. 12) & Writing (p. 13)",
             "phases": [
               {
-                "time": "00–10m",
-                "label": "Spaced Retrieval & Vocab Anchor",
-                "instruction": "Complete retrieval Do Now in printed workbook. Review core disciplinary distinction: Miasma Theory vs. Waterborne Germ Theory."
+                "phase": "Phase 1: Cornell Fold Check & Vocabulary Anchor (8 mins)",
+                "time": "8m",
+                "label": "Cornell Fold & Vocab Check",
+                "instruction": "Run a 2-minute fold-margin recall check on Workbook pp. 10–11 covering Stages 1–3 (The Slum Explosion: Back-to-Back Courts & Cellars, Cesspools, Privies & Contaminated Pumps, The Blue Terror: Cholera & The Collapse of Laissez-Faire) and core Tier-3 terms before finishing the enquiry.",
+                "activity": "Run a 2-minute fold-margin recall check on Workbook pp. 10–11 covering Stages 1–3 (The Slum Explosion: Back-to-Back Courts & Cellars, Cesspools, Privies & Contaminated Pumps, The Blue Terror: Cholera & The Collapse of Laissez-Faire) and core Tier-3 terms before finishing the enquiry."
               },
               {
-                "time": "10–25m",
-                "label": "Shared Reading & Engineering Analysis",
-                "instruction": "Read Acts 3 & 4. Examine how the 1858 Great Stink forced Parliament to abandon laissez-faire dogma and fund Joseph Bazalgette’s 1,100-mile subterranean intercepting sewer network."
+                "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
+                "time": "14m",
+                "label": "Stages 4–5 & Sources C–E",
+                "instruction": "Read Stages 4–5 (Edwin Chadwick & The 1842 Sanitary Report & The Great Stink & Bazalgette’s Sewer Triumph) to complete Workbook pp. 10–11 plus the summary lines and unpack the \"From Poisoned Slums to Bazalgette’s Sewers\" visual organiser, then compare Source C (Edwin Chadwick, Report on the Sanitary Condition of the Labouring Population (1842)), Source D (Father Thames Introducing his Offspring to the Fair City of London (Punch, 1858)), Source E (Sir Joseph Bazalgette’s London Interceptor Sewer Network Under Construction (1862)).",
+                "activity": "Read Stages 4–5 (Edwin Chadwick & The 1842 Sanitary Report & The Great Stink & Bazalgette’s Sewer Triumph) to complete Workbook pp. 10–11 plus the summary lines and unpack the \"From Poisoned Slums to Bazalgette’s Sewers\" visual organiser, then compare Source C (Edwin Chadwick, Report on the Sanitary Condition of the Labouring Population (1842)), Source D (Father Thames Introducing his Offspring to the Fair City of London (Punch, 1858)), Source E (Sir Joseph Bazalgette’s London Interceptor Sewer Network Under Construction (1862))."
               },
               {
-                "time": "25–45m",
-                "label": "Workbook Application (Pages 8–9)",
-                "instruction": "Pupils complete the Sanitary Reform Timeline Domino, causal flow diagram, and 18-line PEEL extended writing evaluation on Page 9."
+                "phase": "Phase 3: Living Crisis Graph & Court Design: Industrial Slums to Reform (p. 12) (10 mins)",
+                "time": "10m",
+                "label": "Thinking Lab (p. 12)",
+                "instruction": "Complete Living Crisis Graph & Court Design: Industrial Slums to Reform (p. 12) facing pp. 10–11, weighing causal drivers and primary evidence directly on the worksheet before drafting.",
+                "activity": "Complete Living Crisis Graph & Court Design: Industrial Slums to Reform (p. 12) facing pp. 10–11, weighing causal drivers and primary evidence directly on the worksheet before drafting."
               },
               {
-                "time": "45–50m",
-                "label": "Live Exemplar Debrief",
-                "instruction": "Live visualiser critique comparing pupil answers evaluating whether technology alone or state intervention made industrial cities livable."
+                "phase": "Phase 4: Extended Writing (p. 13) & Consolidation (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 13)",
+                "instruction": "Write 2 PEEL paragraphs explaining why MPs abandoned laissez-faire (1831–1865) on Workbook p. 13 using notes from pp. 10–11 and p. 12, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Synthesis Notes (pp. 26–27)).",
+                "activity": "Write 2 PEEL paragraphs explaining why MPs abandoned laissez-faire (1831–1865) on Workbook p. 13 using notes from pp. 10–11 and p. 12, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Synthesis Notes (pp. 26–27))."
               }
             ]
           }
@@ -4942,54 +4996,72 @@ export default {
       "teacher_notes": {
         "primer": "This lesson explores the turbulent, often bloody struggles of the British working class to gain political representation, living wages, and trade union rights between 1815 and 1848. Tracks the arc of popular resistance: from the post-Napoleonic economic depression that provoked the 1819 Peterloo Massacre to the rural machine-breaking of the 1830 Captain Swing Riots across Hampshire, the transportation of the 1834 Tolpuddle Martyrs, and the rise of Chartism—Britain’s first mass working-class democratic movement.",
         "delivery_plan": {
-          "format": "2-Lesson Enquiry Sequence (2x 50 mins) or 100-min Double Period",
+          "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "title": "Lesson 1: Immersion, Radical Protest & The Crackdown (50 mins)",
+            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • pp. 16–17) (50 mins)",
+            "focus": "The Sledgehammer of General Ludd, The Peterloo Massacre: Sabres at St Peter’s Field, Captain Swing & The Hampshire Harvest Riots • Open Cornell Notes (pp. 16–17) & Centrefold Bridge",
             "phases": [
               {
-                "time": "00–10m",
-                "label": "Hook & Prior Retrieval",
-                "instruction": "Display Source A (George Cruikshank’s Peterloo Massacre caricature). Connect post-war economic distress with prior recall of unrepresented industrial workers."
+                "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
+                "time": "8m",
+                "label": "Spaced Retrieval Starter",
+                "instruction": "Complete the 5-question spaced Do Now retrieving Enquiry 3 (Back-to-back slums, 1831 cholera, Chadwick 1842, and the 1858 Great Stink) (strictly zero pre-testing of today’s new content).",
+                "activity": "Complete the 5-question spaced Do Now retrieving Enquiry 3 (Back-to-back slums, 1831 cholera, Chadwick 1842, and the 1858 Great Stink) (strictly zero pre-testing of today’s new content)."
               },
               {
-                "time": "10–30m",
-                "label": "Modelled Shared Reading",
-                "instruction": "Read Blocks 1 & 2 together with prosody tracking. Pause at Block 1 to interrogate the St Peter’s Field cavalry charge and the draconian 1819 Six Acts."
+                "phase": "Phase 2: Shared Reading & Open Cornell Notes (pp. 16–17) (20 mins)",
+                "time": "20m",
+                "label": "Shared Reading & Cornell (pp. 16–17)",
+                "instruction": "Open Workbook pp. 16–17 and read Stages 1–3 (The Sledgehammer of General Ludd, The Peterloo Massacre: Sabres at St Peter’s Field, Captain Swing & The Hampshire Harvest Riots) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 16–17. Introduce or consolidate Sheet Centrefold (pp. 14–15) contrasting William Wyld’s Manchester from Kersal Moor (1852) with Gustave Doré’s Over London by Rail (1872) alongside the lesson narrative.",
+                "activity": "Open Workbook pp. 16–17 and read Stages 1–3 (The Sledgehammer of General Ludd, The Peterloo Massacre: Sabres at St Peter’s Field, Captain Swing & The Hampshire Harvest Riots) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 16–17. Introduce or consolidate Sheet Centrefold (pp. 14–15) contrasting William Wyld’s Manchester from Kersal Moor (1852) with Gustave Doré’s Over London by Rail (1872) alongside the lesson narrative."
               },
               {
-                "time": "30–45m",
-                "label": "Local & Archival Investigation",
-                "instruction": "Study Source B (Anonymous 1830 \"Captain Swing\" threatening letter to Hampshire magistrates) and the 1834 Tolpuddle Martyrs trial dispatches."
+                "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
+                "time": "14m",
+                "label": "Sources A–B Investigation",
+                "instruction": "Interrogate Source A (Declaration of General Ned Ludd to the Framework Knitters (1811)) and Source B (George Cruikshank, The Massacre of Peterloo (1819)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source A (Declaration of General Ned Ludd to the Framework Knitters (1811)) and Source B (George Cruikshank, The Massacre of Peterloo (1819)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
-                "time": "45–50m",
-                "label": "Formative Hinge Plenary",
-                "instruction": "Conduct check for understanding on Hinge Question 2: How did the mythical pseudonym of \"Captain Swing\" become a weapon of psychological warfare against wealthy landowners?"
+                "phase": "Phase 4: Class Discussion Check (8 mins)",
+                "time": "8m",
+                "label": "Class Discussion Check",
+                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why did northern Luddites (1811) and Hampshire 'Captain Swing' farmworkers (1830) smash machines while Manchester families at Peterloo (1819) and Tolpuddle labourers (1834) protested peacefully—and how did the state treat BOTH?\"",
+                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why did northern Luddites (1811) and Hampshire 'Captain Swing' farmworkers (1830) smash machines while Manchester families at Peterloo (1819) and Tolpuddle labourers (1834) protested peacefully—and how did the state treat BOTH?\""
               }
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Chartism, Causal Mechanics & Extended Writing (50 mins)",
+            "title": "Lesson 2: Stages 4–5, Thinking Lab (p. 18) & Extended Writing (p. 19) (50 mins)",
+            "focus": "Stages 4–5 (The Winchester Special Assizes & State Vengeance & The Tolpuddle Martyrs & The Right to Combine), Protest Geography & Dorchester Record Lab (p. 18) & Writing (p. 19)",
             "phases": [
               {
-                "time": "00–10m",
-                "label": "Spaced Retrieval & Vocab Anchor",
-                "instruction": "Complete retrieval Do Now in printed workbook. Review vocabulary: Moral Force vs. Physical Force Chartism."
+                "phase": "Phase 1: Cornell Fold Check & Vocabulary Anchor (8 mins)",
+                "time": "8m",
+                "label": "Cornell Fold & Vocab Check",
+                "instruction": "Run a 2-minute fold-margin recall check on Workbook pp. 16–17 covering Stages 1–3 (The Sledgehammer of General Ludd, The Peterloo Massacre: Sabres at St Peter’s Field, Captain Swing & The Hampshire Harvest Riots) and core Tier-3 terms before finishing the enquiry.",
+                "activity": "Run a 2-minute fold-margin recall check on Workbook pp. 16–17 covering Stages 1–3 (The Sledgehammer of General Ludd, The Peterloo Massacre: Sabres at St Peter’s Field, Captain Swing & The Hampshire Harvest Riots) and core Tier-3 terms before finishing the enquiry."
               },
               {
-                "time": "10–25m",
-                "label": "Shared Reading & Historical Debate",
-                "instruction": "Read Acts 3 & 4. Interrogate the Six Points of the People’s Charter and debate: Why did Parliament reject three massive petitions signed by millions?"
+                "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
+                "time": "14m",
+                "label": "Stages 4–5 & Sources C–E",
+                "instruction": "Read Stages 4–5 (The Winchester Special Assizes & State Vengeance & The Tolpuddle Martyrs & The Right to Combine) to complete Workbook pp. 16–17 plus the summary lines and unpack the \"How the State Met Worker Protest\" visual organiser, then compare Source C (The Threat of Captain Swing (National Archives HO 52/6, 1830)), Source D (Address of the Manchester Female Reform Society (July 1819)), Source E (George Loveless, Statement upon Sentencing at Dorchester Assizes (1834)).",
+                "activity": "Read Stages 4–5 (The Winchester Special Assizes & State Vengeance & The Tolpuddle Martyrs & The Right to Combine) to complete Workbook pp. 16–17 plus the summary lines and unpack the \"How the State Met Worker Protest\" visual organiser, then compare Source C (The Threat of Captain Swing (National Archives HO 52/6, 1830)), Source D (Address of the Manchester Female Reform Society (July 1819)), Source E (George Loveless, Statement upon Sentencing at Dorchester Assizes (1834))."
               },
               {
-                "time": "25–45m",
-                "label": "Workbook Application (Pages 14–15)",
-                "instruction": "Pupils complete the Working-Class Resistance Strategy Matrix (Task 4) and 18-line PEEL extended writing evaluation on Page 15."
+                "phase": "Phase 3: Protest Geography & Dorchester Record Lab (p. 18) (10 mins)",
+                "time": "10m",
+                "label": "Thinking Lab (p. 18)",
+                "instruction": "Complete Protest Geography & Dorchester Record Lab (p. 18) facing pp. 16–17, weighing causal drivers and primary evidence directly on the worksheet before drafting.",
+                "activity": "Complete Protest Geography & Dorchester Record Lab (p. 18) facing pp. 16–17, weighing causal drivers and primary evidence directly on the worksheet before drafting."
               },
               {
-                "time": "45–50m",
-                "label": "Live Exemplar Debrief",
-                "instruction": "Visualiser debrief evaluating pupil arguments on whether peaceful petitioning or armed resistance was more effective in advancing democracy."
+                "phase": "Phase 4: Extended Writing (p. 19) & Consolidation (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 19)",
+                "instruction": "Write Chronological Narrative (3 short paragraphs) on Peterloo, Swing & Tolpuddle on Workbook p. 19 using notes from pp. 16–17 and p. 18, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Synthesis Notes (pp. 26–27)).",
+                "activity": "Write Chronological Narrative (3 short paragraphs) on Peterloo, Swing & Tolpuddle on Workbook p. 19 using notes from pp. 16–17 and p. 18, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Synthesis Notes (pp. 26–27))."
               }
             ]
           }
@@ -6553,54 +6625,72 @@ export default {
       "teacher_notes": {
         "primer": "This lesson examines the constitutional evolution of British parliamentary democracy from the notoriously corrupt 'Old Sarum' electoral system to the mass franchise reforms of the late 19th century. Analyses the landmark 1832 Great Reform Act (which enfranchised the industrial middle class while deliberately excluding workers), the 1872 Secret Ballot Act (which destroyed landlord force and open-air bribery), and the 1867/1884 Reform Acts. Challenges pupils to debate whether democracy was granted as an elite concession to avert revolution or won through popular struggle.",
         "delivery_plan": {
-          "format": "2-Lesson Enquiry Sequence (2x 50 mins) or 100-min Double Period",
+          "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "title": "Lesson 1: Immersion, Rotten Boroughs & Parliamentary Clashes (50 mins)",
+            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • pp. 20–21) (50 mins)",
+            "focus": "The Rotten Oligarchy: Old Sarum & The Unrepresented Cities, Bristol in Flames & The Days of May, The 1832 Great Reform Act: Triumph or \"Great Betrayal\"? • Open Cornell Notes (pp. 20–21)",
             "phases": [
               {
-                "time": "00–10m",
-                "label": "Hook & Prior Retrieval",
-                "instruction": "Display Source A (Old Sarum electoral mound engraving). Connect parliamentary corruption with prior recall of the Peterloo reform demands."
+                "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
+                "time": "8m",
+                "label": "Spaced Retrieval Starter",
+                "instruction": "Complete the 5-question spaced Do Now retrieving Enquiry 4 (Luddites 1811, Peterloo 1819, Hampshire Swing Riots 1830, and Tolpuddle Martyrs 1834) (strictly zero pre-testing of today’s new content).",
+                "activity": "Complete the 5-question spaced Do Now retrieving Enquiry 4 (Luddites 1811, Peterloo 1819, Hampshire Swing Riots 1830, and Tolpuddle Martyrs 1834) (strictly zero pre-testing of today’s new content)."
               },
               {
-                "time": "10–30m",
-                "label": "Modelled Shared Reading",
-                "instruction": "Read Blocks 1 & 2 together. Pause at Block 1 to contrast rotten boroughs returning two MPs with zero representation for industrial Birmingham and Manchester."
+                "phase": "Phase 2: Shared Reading & Open Cornell Notes (pp. 20–21) (20 mins)",
+                "time": "20m",
+                "label": "Shared Reading & Cornell (pp. 20–21)",
+                "instruction": "Open Workbook pp. 20–21 and read Stages 1–3 (The Rotten Oligarchy: Old Sarum & The Unrepresented Cities, Bristol in Flames & The Days of May, The 1832 Great Reform Act: Triumph or \"Great Betrayal\"?) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 20–21.",
+                "activity": "Open Workbook pp. 20–21 and read Stages 1–3 (The Rotten Oligarchy: Old Sarum & The Unrepresented Cities, Bristol in Flames & The Days of May, The 1832 Great Reform Act: Triumph or \"Great Betrayal\"?) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 20–21."
               },
               {
-                "time": "30–45m",
-                "label": "Archival & Strategic Analysis",
-                "instruction": "Study Source B (1832 \"To Stop the Duke, Go for Gold\" bank run placard). Analyse how middle-class economic warfare and threats of revolution forced the King and Lords to yield."
+                "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
+                "time": "14m",
+                "label": "Sources A–B Investigation",
+                "instruction": "Interrogate Source A (Parliamentary Representation Map of Rotten Boroughs (1832)) and Source B (Address of the Female Political Union of Newcastle-upon-Tyne (9 February 1839)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source A (Parliamentary Representation Map of Rotten Boroughs (1832)) and Source B (Address of the Female Political Union of Newcastle-upon-Tyne (9 February 1839)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
-                "time": "45–50m",
-                "label": "Formative Hinge Plenary",
-                "instruction": "Conduct check for understanding on Hinge Question 2: Did Earl Grey pass the 1832 Reform Act to advance democracy or to preserve aristocratic power?"
+                "phase": "Phase 4: Class Discussion Check (8 mins)",
+                "time": "8m",
+                "label": "Class Discussion Check",
+                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why did working-class Chartists call the 1832 Great Reform Act a 'Great Betrayal'—and how much of the Chartists' 'failed' 1838 People's Charter actually became British law within a lifetime?\"",
+                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why did working-class Chartists call the 1832 Great Reform Act a 'Great Betrayal'—and how much of the Chartists' 'failed' 1838 People's Charter actually became British law within a lifetime?\""
               }
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: The Democratic Cascade, Historical Models & Extended Writing (50 mins)",
+            "title": "Lesson 2: Stages 4–5, Thinking Lab (p. 22) & Extended Writing (p. 23) (50 mins)",
+            "focus": "Stages 4–5 (The People’s Charter: Six Points for Working-Class Power & The Secret Ballot Act: The End of Landlord Intimidation), Historiography Spectrum: Bottom-Up Protest vs Top-Down Fear (p. 22) & Writing (p. 23)",
             "phases": [
               {
-                "time": "00–10m",
-                "label": "Spaced Retrieval & Vocab Anchor",
-                "instruction": "Complete retrieval Do Now in printed workbook. Review vocabulary: Rotten Borough vs. Secret Ballot."
+                "phase": "Phase 1: Cornell Fold Check & Vocabulary Anchor (8 mins)",
+                "time": "8m",
+                "label": "Cornell Fold & Vocab Check",
+                "instruction": "Run a 2-minute fold-margin recall check on Workbook pp. 20–21 covering Stages 1–3 (The Rotten Oligarchy: Old Sarum & The Unrepresented Cities, Bristol in Flames & The Days of May, The 1832 Great Reform Act: Triumph or \"Great Betrayal\"?) and core Tier-3 terms before finishing the enquiry.",
+                "activity": "Run a 2-minute fold-margin recall check on Workbook pp. 20–21 covering Stages 1–3 (The Rotten Oligarchy: Old Sarum & The Unrepresented Cities, Bristol in Flames & The Days of May, The 1832 Great Reform Act: Triumph or \"Great Betrayal\"?) and core Tier-3 terms before finishing the enquiry."
               },
               {
-                "time": "10–25m",
-                "label": "Shared Reading & Historical Debate",
-                "instruction": "Read Acts 3 & 4. Interrogate the 1872 Pontefract liquorice ballot box (Source E) and debate: Was democracy conceded from above by fearful elites or won from below by popular agitation?"
+                "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
+                "time": "14m",
+                "label": "Stages 4–5 & Sources C–E",
+                "instruction": "Read Stages 4–5 (The People’s Charter: Six Points for Working-Class Power & The Secret Ballot Act: The End of Landlord Intimidation) to complete Workbook pp. 20–21 plus the summary lines and unpack the \"From Rotten Boroughs to the Secret Ballot\" visual organiser, then compare Source C (William Cuffay’s Speech from the Dock at the Old Bailey (September 1848)), Source D (The Chartist Mass Demonstration at Kennington Common (1848)), Source E (The First Secret Ballot in the United Kingdom, Pontefract By-Election (1872)).",
+                "activity": "Read Stages 4–5 (The People’s Charter: Six Points for Working-Class Power & The Secret Ballot Act: The End of Landlord Intimidation) to complete Workbook pp. 20–21 plus the summary lines and unpack the \"From Rotten Boroughs to the Secret Ballot\" visual organiser, then compare Source C (William Cuffay’s Speech from the Dock at the Old Bailey (September 1848)), Source D (The Chartist Mass Demonstration at Kennington Common (1848)), Source E (The First Secret Ballot in the United Kingdom, Pontefract By-Election (1872))."
               },
               {
-                "time": "25–45m",
-                "label": "Workbook Application (Pages 16–17)",
-                "instruction": "Pupils complete the Reform Acts Comparative Progression Table (Task 4) and 18-line PEEL extended writing evaluation on Page 17."
+                "phase": "Phase 3: Historiography Spectrum: Bottom-Up Protest vs Top-Down Fear (p. 22) (10 mins)",
+                "time": "10m",
+                "label": "Thinking Lab (p. 22)",
+                "instruction": "Complete Historiography Spectrum: Bottom-Up Protest vs Top-Down Fear (p. 22) facing pp. 20–21, weighing causal drivers and primary evidence directly on the worksheet before drafting.",
+                "activity": "Complete Historiography Spectrum: Bottom-Up Protest vs Top-Down Fear (p. 22) facing pp. 20–21, weighing causal drivers and primary evidence directly on the worksheet before drafting."
               },
               {
-                "time": "45–50m",
-                "label": "Live Exemplar Debrief",
-                "instruction": "Live visualiser analysis of student judgements on the relative importance of the 1832, 1867, and 1884 Acts in forging modern democracy."
+                "phase": "Phase 4: Extended Writing (p. 23) & Consolidation (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 23)",
+                "instruction": "Write Balanced Judgement Essay on the 1832 Reform Act, Chartism & 1872 Ballot on Workbook p. 23 using notes from pp. 20–21 and p. 22, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Synthesis Notes (pp. 26–27)).",
+                "activity": "Write Balanced Judgement Essay on the 1832 Reform Act, Chartism & 1872 Ballot on Workbook p. 23 using notes from pp. 20–21 and p. 22, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Synthesis Notes (pp. 26–27))."
               }
             ]
           }
@@ -7439,7 +7529,38 @@ export default {
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> Winning the vote meant little while bosses and landowners watched every worker declare his choice aloud. Until 1872, elections took place on open wooden platforms called public hustings. Voters had to shout their choice publicly before estate agents holding rent books and tavern keepers pouring free beer.</p>\n<p class=\"prose-p\">Liberal Prime Minister William Gladstone’s government completed the abolition of public hustings through the 1872 Ballot Act. Tested first at the 1872 Pontefract by-election in Yorkshire, voters marked confidential paper ballots using private booths and liquorice wax seals. Guaranteed freedom from landlord eviction and dismissal, working voters could finally cast a quiet cross in secret.</p>",
           "image": "/images/ks3_ind/ind_l5_b4_hogarth_open_polling_hustings.jpg",
           "image_alt": "William Hogarth’s 1758 engraving THE POLLING, Plate III showing rival party agents crowding a raised open wooden hustings booth to intimidate, bribe, and coach voters swearing oaths in full public view of landlords and clerks",
-          "caption": "William Hogarth, The Polling, Plate III (1758, Yale Centre for British Art B1981.25.1450): Open wooden hustings forced electors to declare their votes aloud in front of landlords, employers, and party agents—exposing the bribery and eviction threats finally abolished by Gladstone’s 1872 Secret Ballot Act."
+          "caption": "William Hogarth, The Polling, Plate III (1758, Yale Centre for British Art B1981.25.1450): Open wooden hustings forced electors to declare their votes aloud in front of landlords, employers, and party agents—exposing the bribery and eviction threats finally abolished by Gladstone’s 1872 Secret Ballot Act.",
+          "concept_widget": {
+            "layout": "continuity",
+            "placement": "post_stage_5",
+            "eyebrow": "Expanding the Vote • 1800–1872",
+            "title": "From Rotten Boroughs to the Secret Ballot",
+            "shift_nodes": [
+              {
+                "date": "1800–1830",
+                "title": "Rotten Boroughs",
+                "detail": "Under 5% of adults voted; empty Old Sarum sent two MPs while booming Manchester, Birmingham, and Leeds had zero."
+              },
+              {
+                "date": "1832",
+                "title": "The \"Great Betrayal\"",
+                "detail": "After Bristol riots and a run for gold, the 1832 Act cut 56 rotten boroughs yet kept a £10 property bar."
+              },
+              {
+                "date": "1838–1848",
+                "title": "The People’s Charter",
+                "detail": "William Lovett’s six democratic points drew millions of signatures on three petitions, though MPs rejected every roll."
+              },
+              {
+                "date": "1872",
+                "title": "The Secret Ballot Act",
+                "detail": "Tested at Pontefract with private booths and wax seals, secret ballots ended landlord eviction threats at open hustings."
+              }
+            ],
+            "continuity_anchor": "Property rules kept working families shut out for decades until organised petitions and secret voting broke landlord control.",
+            "discussion_prompt": "Why did winning a secret ballot in 1872 matter almost as much to working voters as winning the vote itself?",
+            "prose_hash": "a308fa593d20"
+          }
         }
       ],
       "quiz": [

@@ -65,6 +65,70 @@ function makeKs3EightPageBook(unitId, shortTitle, title, yearLabel, period, enqu
   };
 }
 
+function makeKs3SixteenPageFiveSpreadsBook(unitId, shortTitle, title, yearLabel, period, enquiryTitles) {
+  return {
+    unitTitle: title,
+    shortTitle,
+    unitCode: `Key Stage 3 • ${yearLabel}`,
+    badgeColor: '#0284c7',
+    lessonPageType: 'ks3_16p_5spreads',
+    keyTopics: {
+      MAIN: {
+        id: 'MAIN',
+        title: `${shortTitle} (${period})`,
+        shortTitle,
+        period,
+        htmlUrl: `/units/${unitId}/textbook.html`,
+        pdfUrl: `/pdfs/${unitId}_textbook.pdf`,
+        spreads: [
+          { index: 0, pages: [1], label: 'Front Cover', subtitle: 'Overview & Canonical TOC', isCover: true },
+          { index: 1, pages: [2, 3], label: 'Dossier & Spine', subtitle: 'Key Figures & 12 Pivotal Flashpoints' },
+          { index: 2, pages: [4, 5], label: 'Enquiry 01', subtitle: enquiryTitles[0] },
+          { index: 3, pages: [6, 7], label: 'Enquiry 02', subtitle: enquiryTitles[1] },
+          { index: 4, pages: [8, 9], label: 'Enquiry 03', subtitle: enquiryTitles[2] },
+          { index: 5, pages: [10, 11], label: 'Enquiry 04', subtitle: enquiryTitles[3] },
+          { index: 6, pages: [12, 13], label: 'Enquiry 05', subtitle: enquiryTitles[4] },
+          { index: 7, pages: [14, 15], label: 'Glossary & Quiz I', subtitle: 'Core Terminology & Retrieval Qs 1–12' },
+          { index: 8, pages: [16], label: 'Back Cover', subtitle: 'Retrieval Quiz Part II (Qs 13–30)', isBackCover: true },
+        ],
+      },
+    },
+  };
+}
+
+function makeKs3TwentyPageSevenSpreadsBook(unitId, shortTitle, title, yearLabel, period, enquiryTitles, opts = {}) {
+  return {
+    unitTitle: title,
+    shortTitle,
+    unitCode: `Key Stage 3 • ${yearLabel}`,
+    badgeColor: '#0284c7',
+    lessonPageType: 'ks3_20p_7spreads',
+    keyTopics: {
+      MAIN: {
+        id: 'MAIN',
+        title: `${shortTitle} (${period})`,
+        shortTitle,
+        period,
+        htmlUrl: `/units/${unitId}/textbook.html`,
+        pdfUrl: `/pdfs/${unitId}_textbook.pdf`,
+        spreads: [
+          { index: 0, pages: [1], label: 'Front Cover', subtitle: 'Overview & 7-Enquiry Directory', isCover: true },
+          { index: 1, pages: [2, 3], label: 'Dossier & Spine', subtitle: 'Key Actors & 12 Defining Turning Points' },
+          { index: 2, pages: [4, 5], label: 'Enquiry 01', subtitle: enquiryTitles[0] },
+          { index: 3, pages: [6, 7], label: 'Enquiry 02', subtitle: enquiryTitles[1] },
+          { index: 4, pages: [8, 9], label: 'Enquiry 03', subtitle: enquiryTitles[2] },
+          { index: 5, pages: [10, 11], label: 'Enquiry 04', subtitle: enquiryTitles[3] },
+          { index: 6, pages: [12, 13], label: 'Enquiry 05', subtitle: enquiryTitles[4] },
+          { index: 7, pages: [14, 15], label: 'Enquiry 06', subtitle: enquiryTitles[5] },
+          { index: 8, pages: [16, 17], label: 'Enquiry 07', subtitle: enquiryTitles[6] },
+          { index: 9, pages: [18, 19], label: opts.glossaryLabel || 'Glossary & Quiz I', subtitle: opts.glossarySub || 'Core Terminology & Retrieval Qs 1–20' },
+          { index: 10, pages: [20], label: 'Back Cover', subtitle: 'Master Retrieval Quiz Part II (Qs 21–35)', isBackCover: true },
+        ],
+      },
+    },
+  };
+}
+
 function makeGcseFourEnquiryKtEdition(unitId, ktId, shortTitle, title, period, enquiryTitles) {
   return {
     id: ktId,
@@ -278,7 +342,7 @@ export const TEXTBOOK_CATALOG = {
   // =========================================================================
   // KEY STAGE 3 (12 UNITS)
   // =========================================================================
-  water_and_sanitation: makeKs3EightPageBook(
+  water_and_sanitation: makeKs3SixteenPageFiveSpreadsBook(
     'water_and_sanitation',
     'Water & Sanitation',
     'Water & Sanitation Through Time (AD 43–1900)',
@@ -320,33 +384,23 @@ export const TEXTBOOK_CATALOG = {
       'Shifting Power: Crown & Parliament',
     ],
   ),
-  first_british_empire: {
-    unitTitle: 'The First British Empire (1600–1838)',
-    shortTitle: 'First British Empire',
-    unitCode: 'Key Stage 3 • Year 8',
-    badgeColor: '#0284c7',
-    lessonPageType: 'ks3_12p',
-    keyTopics: {
-      MAIN: {
-        id: 'MAIN',
-        title: 'The First British Empire (1600–1838)',
-        shortTitle: 'First British Empire',
-        period: '1600–1838',
-        htmlUrl: '/units/first_british_empire/textbook.html',
-        pdfUrl: '/pdfs/first_british_empire_textbook.pdf',
-        spreads: [
-          { index: 0, pages: [1], label: 'Front Cover', subtitle: 'Overview & 7-Enquiry Directory', isCover: true },
-          { index: 1, pages: [2, 3], label: 'Spine & Enq 01', subtitle: 'Turning Points • East India Company & Bengal' },
-          { index: 2, pages: [4, 5], label: 'Enquiries 02–03', subtitle: 'Slave Trade & Zong Trial • Plantations & Maroons' },
-          { index: 3, pages: [6, 7], label: 'Enquiries 04–05', subtitle: 'Thirteen Colonies • 1776 & Black Loyalists' },
-          { index: 4, pages: [8, 9], label: 'Enquiries 06–07', subtitle: 'Haiti & 1807 Ban • Baptist War, £20m & 1838' },
-          { index: 5, pages: [10, 11], label: 'Dossier & Quiz I', subtitle: 'Key Figures & Retrieval Qs 1–20' },
-          { index: 6, pages: [12], label: 'Back Cover', subtitle: 'Retrieval Quiz Part II (Qs 21–35)', isBackCover: true },
-        ],
-      },
-    },
-  },
-  industrialisation_and_empire: makeKs3EightPageBook(
+  first_british_empire: makeKs3TwentyPageSevenSpreadsBook(
+    'first_british_empire',
+    'First British Empire',
+    'The First British Empire (1600–1838)',
+    'Year 8',
+    '1600–1838',
+    [
+      'East India Company & Mughal Bengal (1600–1757)',
+      'Slave Trade, Middle Passage & Zong Trial',
+      'Plantation Reality, Queen Nanny & Maroons',
+      'Thirteen Colonies, 1763 & Boston Tea Party',
+      'American Revolution, 1776 & Black Loyalists',
+      'Haitian Revolution & 1807 Abolition Act',
+      'Baptist War, £20m & Emancipation (1833–1838)',
+    ],
+  ),
+  industrialisation_and_empire: makeKs3SixteenPageFiveSpreadsBook(
     'industrialisation_and_empire',
     'Industrialisation & Protest',
     'Industrialisation, Power & Protest (1750–1872)',
@@ -360,7 +414,7 @@ export const TEXTBOOK_CATALOG = {
       'Rotten Boroughs & Chartism',
     ],
   ),
-  second_british_empire: makeKs3EightPageBook(
+  second_british_empire: makeKs3SixteenPageFiveSpreadsBook(
     'second_british_empire',
     'Second British Empire',
     'The Second British Empire (1783–1914)',
@@ -374,7 +428,7 @@ export const TEXTBOOK_CATALOG = {
       'The Imperial Verdict',
     ],
   ),
-  australia: makeKs3EightPageBook(
+  australia: makeKs3SixteenPageFiveSpreadsBook(
     'australia',
     'History of Australia',
     'Invasion & Survival in Australia (1768–1901)',
@@ -388,7 +442,7 @@ export const TEXTBOOK_CATALOG = {
       'Gold Rush, Eureka & Legacy',
     ],
   ),
-  great_war: makeKs3EightPageBook(
+  great_war: makeKs3SixteenPageFiveSpreadsBook(
     'great_war',
     'Causes of the Great War',
     'Causes of the Great War (1871–1914)',
@@ -416,32 +470,22 @@ export const TEXTBOOK_CATALOG = {
       'Treaty of Versailles (1919)',
     ],
   ),
-  the_shoah: {
-    unitTitle: 'The Shoah / The Holocaust (1933–1948)',
-    shortTitle: 'The Shoah (1933–1948)',
-    unitCode: 'Key Stage 3 • Year 9',
-    badgeColor: '#0284c7',
-    lessonPageType: 'ks3_12p',
-    keyTopics: {
-      MAIN: {
-        id: 'MAIN',
-        title: 'The Shoah / The Holocaust (1933–1948)',
-        shortTitle: 'The Shoah (1933–48)',
-        period: '1933–1948',
-        htmlUrl: '/units/the_shoah/textbook.html',
-        pdfUrl: '/pdfs/the_shoah_textbook.pdf',
-        spreads: [
-          { index: 0, pages: [1], label: 'Front Cover', subtitle: 'Overview & 7-Enquiry Directory', isCover: true },
-          { index: 1, pages: [2, 3], label: 'Spine & Enq 01', subtitle: 'Turning Points • Pre-War Jewish Life' },
-          { index: 2, pages: [4, 5], label: 'Enquiries 02–03', subtitle: 'Kristallnacht • WWII & Ghettoisation' },
-          { index: 3, pages: [6, 7], label: 'Enquiries 04–05', subtitle: 'Holocaust by Bullets • Resistance' },
-          { index: 4, pages: [8, 9], label: 'Enquiries 06–07', subtitle: 'Complicity & Rescue • Liberation & Memory' },
-          { index: 5, pages: [10, 11], label: 'Dossier & Quiz I', subtitle: 'Key Figures & Retrieval Qs 1–20' },
-          { index: 6, pages: [12], label: 'Back Cover', subtitle: 'Retrieval Quiz Part II (Qs 21–35)', isBackCover: true },
-        ],
-      },
-    },
-  },
+  the_shoah: makeKs3TwentyPageSevenSpreadsBook(
+    'the_shoah',
+    'The Shoah (1933–1948)',
+    'The Shoah / The Holocaust (1933–1948)',
+    'Year 9',
+    '1933–1948',
+    [
+      'Pre-War Jewish Diversity & Antisemitism',
+      'Stripping Rights & Kristallnacht (1933–1939)',
+      'WWII Outbreak & Ghettoisation (1939–1941)',
+      'Barbarossa & The Holocaust by Bullets',
+      'The "Final Solution" & Armed Resistance',
+      'Complicity, Bystanders & Rescue',
+      'Liberation, Aftermath & Memory (1945–1948)',
+    ],
+  ),
   cold_war: {
     unitTitle: 'The Cold War: Superpower Relations (1945–1991)',
     shortTitle: 'The Cold War (KS3)',
@@ -470,20 +514,34 @@ export const TEXTBOOK_CATALOG = {
       },
     },
   },
-  post_war_britain: makeKs3EightPageBook(
-    'post_war_britain',
-    'Post-War Britain',
-    'Rights, Protest & Post-War Britain (1900–Present)',
-    'Year 9',
-    '1900–Present',
-    [
-      'Votes for Women: Suffragettes & 1918',
-      '1945: Welfare State & Birth of NHS',
-      'Empire Windrush & Pioneers',
-      'Bristol Bus Boycott & Race Laws',
-      'Nuclear Fear, CND & Cold War Britain',
-    ],
-  ),
+  post_war_britain: {
+    unitTitle: 'Rights, Protest & Post-War Britain (1900–Present)',
+    shortTitle: 'Post-War Britain',
+    unitCode: 'Key Stage 3 • Year 9',
+    badgeColor: '#0284c7',
+    lessonPageType: 'ks3_16p_spreads',
+    keyTopics: {
+      MAIN: {
+        id: 'MAIN',
+        title: 'Rights, Protest & Post-War Britain (1900–Present)',
+        shortTitle: 'Post-War Britain',
+        period: '1900–Present',
+        htmlUrl: '/units/post_war_britain/textbook.html',
+        pdfUrl: '/pdfs/post_war_britain_textbook.pdf',
+        spreads: [
+          { index: 0, pages: [1], label: 'Front Cover', subtitle: 'Overview & 6-Enquiry Directory', isCover: true },
+          { index: 1, pages: [2, 3], label: 'Dossier & Spine', subtitle: 'Key Campaigners & 12 Pivotal Flashpoints' },
+          { index: 2, pages: [4, 5], label: 'Enquiry 01', subtitle: 'Votes for Women: Suffragettes & 1918' },
+          { index: 3, pages: [6, 7], label: 'Enquiry 02', subtitle: '1945: Welfare State & Birth of NHS' },
+          { index: 4, pages: [8, 9], label: 'Enquiry 03', subtitle: 'Empire Windrush & Pioneers' },
+          { index: 5, pages: [10, 11], label: 'Enquiry 04', subtitle: 'Bristol Bus Boycott & Race Laws' },
+          { index: 6, pages: [12, 13], label: 'Enquiry 05', subtitle: 'Nuclear Fear, CND & Cold War Britain' },
+          { index: 7, pages: [14, 15], label: 'Enquiry 06', subtitle: 'Equal Pay, LGBTQ+, Unions & Disability' },
+          { index: 8, pages: [16], label: 'Back Cover', subtitle: '30-Question Master Retrieval Quiz', isBackCover: true },
+        ],
+      },
+    },
+  },
 
   // =========================================================================
   // GCSE / KEY STAGE 4 (COURSES & BOOKLETS)
@@ -1797,6 +1855,22 @@ export function getLessonTextbookLocator(unitId, lessonIndex = 0, lesson = null)
   if (type === 'ks3_16p_spreads') {
     if (idx >= 6 || /synoptic\s+assessment/i.test(lesson?.title || '')) {
       return buildResult('MAIN', 16, 16, 8, 'Textbook Quiz');
+    }
+    const page = 4 + idx * 2;
+    return buildResult('MAIN', page, page + 1, 2 + idx, 'Textbook');
+  }
+
+  if (type === 'ks3_16p_5spreads') {
+    if (idx >= 5 || /assessment|masterclass/i.test(lesson?.title || '')) {
+      return buildResult('MAIN', 16, 16, 8, 'Textbook Quiz');
+    }
+    const page = 4 + idx * 2;
+    return buildResult('MAIN', page, page + 1, 2 + idx, 'Textbook');
+  }
+
+  if (type === 'ks3_20p_7spreads') {
+    if (idx >= 7 || /assessment|masterclass/i.test(lesson?.title || '')) {
+      return buildResult('MAIN', 20, 20, 10, 'Textbook Quiz');
     }
     const page = 4 + idx * 2;
     return buildResult('MAIN', page, page + 1, 2 + idx, 'Textbook');

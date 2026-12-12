@@ -13,7 +13,7 @@ const TEXTBOOK_UNIT_REGISTRY = {
   // =========================================================================
   great_war: {
     unitId: 'great_war',
-    template: '8p_ks3',
+    template: '16p_5spreads',
     seriesKicker: 'KEY STAGE 3 · YEAR 9 CLASSROOM TEXTBOOK',
     unitKicker: 'YEAR 9 HISTORY · CAUSES OF THE GREAT WAR, 1871–1914',
     coverTitle: 'Causes of the Great War',
@@ -50,6 +50,28 @@ const TEXTBOOK_UNIT_REGISTRY = {
       { date: '1908–1913', stage: 'Enquiry 2 & 4', title: 'Bosnian Crisis, Agadir & The Balkan Wars', desc: 'Austria annexes Bosnia (1908), SMS Panther sparks the 1911 Agadir crisis, and Serbia doubles in size during the 1912–13 Balkan Wars.' },
       { date: 'Jun–Aug 1914', stage: 'Enquiry 5', title: 'Sarajevo, Blank Cheque & Invasion of Belgium', desc: 'Princip assassinates Franz Ferdinand (28 June); Germany’s Blank Cheque, railway mobilisation, and the Schlieffen invasion bring Britain into war (4 Aug).' },
     ],
+    referencePage: {
+      kicker: 'REFERENCE DOSSIER · KEY LEADERS, ALLIANCES & MILITARY TERMINOLOGY',
+      heading: 'Key Figures & Strategic Concepts of Pre-1914 Europe (1871–1914)',
+      figures: [
+        { name: 'Otto von Bismarck (1815–1898)', role: 'German Chancellor', detail: 'Unified Germany in 1871 and wove complex alliances to isolate France and keep Russia friendly until 1890.' },
+        { name: 'Kaiser Wilhelm II (1859–1941)', role: 'German Emperor', detail: 'Dismissed Bismarck in 1890, backed Tirpitz’s navy, and pursued Weltpolitik to win Germany a "place in the sun".' },
+        { name: 'Admiral Alfred von Tirpitz (1849–1930)', role: 'German Naval Minister', detail: 'Drafted the 1898 and 1900 Navy Laws aiming to build a battle fleet capable of challenging Britain’s Royal Navy.' },
+        { name: 'Admiral Sir John Fisher (1841–1920)', role: 'British First Sea Lord', detail: 'Modernised the Royal Navy and launched HMS Dreadnought in 1906, rendering all earlier wooden and iron battleships obsolete.' },
+        { name: 'Archduke Franz Ferdinand (1863–1914)', role: 'Austro-Hungarian Heir', detail: 'Assassinated with Sophie Chotek in Sarajevo on 28 June 1914 by Gavrilo Princip, triggering the five-week July Crisis.' },
+        { name: 'Sir Edward Grey (1862–1933)', role: 'British Foreign Secretary', detail: 'Guided Britain through the Moroccan crises and steered Parliament into war on 4 August 1914 after Germany invaded neutral Belgium.' },
+      ],
+      terms: [
+        { term: 'Revanche', def: 'French desire after 1871 to win back the lost border provinces of Alsace and Lorraine from Germany.' },
+        { term: 'Weltpolitik', def: 'Kaiser Wilhelm II’s ambitious "world policy" seeking a large overseas colonial empire and global navy.' },
+        { term: 'Two-Power Standard', def: 'Britain’s 1889 rule that the Royal Navy must stay at least as strong as the next two largest navies combined.' },
+        { term: 'HMS Dreadnought (1906)', def: 'Fast, turbine-powered British battleship armed with ten heavy twelve-inch guns, sparking an intense shipbuilding race.' },
+        { term: 'Triple Alliance (1882)', def: 'Secret military pact uniting Germany, Austria-Hungary, and Italy in central Europe.' },
+        { term: 'Triple Entente (1907)', def: 'Diplomatic friendship linking Britain, France, and Russia after the 1904 Entente Cordiale.' },
+        { term: 'Blank Cheque (5 July 1914)', def: 'Germany’s unconditional promise to back Austria-Hungary in punishing Serbia regardless of Russian reaction.' },
+        { term: 'Schlieffen Plan', def: 'Germany’s war plan to knock out France quickly by marching through neutral Belgium before fighting Russia.' },
+      ],
+    },
   },
 
   great_war_part2: {
@@ -139,7 +161,7 @@ const TEXTBOOK_UNIT_REGISTRY = {
 
   water_and_sanitation: {
     unitId: 'water_and_sanitation',
-    template: '8p_ks3',
+    template: '16p_5spreads',
     seriesKicker: 'KEY STAGE 3 · YEAR 7 THEMATIC CLASSROOM TEXTBOOK',
     unitKicker: 'YEAR 7 HISTORY · WATER, SANITATION & PUBLIC HEALTH (AD 43–1900)',
     coverTitle: 'Water & Sanitation',
@@ -166,12 +188,14 @@ const TEXTBOOK_UNIT_REGISTRY = {
         'Whose 1842 sanitary report proved that industrial labourers had far lower life expectancy than rural workers?',
         'Why was Edwin Chadwick’s 1848 Public Health Act ineffective in forcing town councils to build sewers?',
         'What summer 1858 crisis along the River Thames finally forced Parliament to fund London’s modern sewer system?',
+        'Why did the "Dirty Party" of local ratepayers block early clean-water projects?',
       ],
       5: [
         'Which Soho street pump handle did Dr John Snow remove in September 1854 after mapping local cholera deaths?',
         'Why did many doctors and officials initially reject John Snow’s water-borne explanation for cholera?',
         'Which French scientist published Germ Theory in 1861, disproving miasma and spontaneous generation?',
-        'Which chief engineer designed 1,100 miles of brick sewers and embankments across London after 1858?',
+        'Which German scientist identified the comma-shaped cholera microbe under a microscope in 1884?',
+        'Which chief engineer designed brick intercepting sewers and embankments across London after 1858?',
         'How did the 1875 Public Health Act differ decisively from the earlier 1848 Public Health Act?',
       ],
     },
@@ -191,6 +215,28 @@ const TEXTBOOK_UNIT_REGISTRY = {
       { date: '1858–1865', stage: 'Enquiry 4 & 5', title: 'The Great Stink & Bazalgette’s Sewers', desc: 'Scorching summer heat turns the Thames into an unbearable open sewer outside Parliament, unlocking £3m for Joseph Bazalgette’s intercepting sewers.' },
       { date: '1861 & 1875', stage: 'Enquiry 5', title: 'Pasteur’s Germ Theory & 1875 Public Health Act', desc: 'Louis Pasteur proves microbes cause disease (1861), and Disraeli’s compulsory 1875 Act forces every council to provide clean water and sewerage.' },
     ],
+    referencePage: {
+      kicker: 'REFERENCE DOSSIER · ENGINEERS, REFORMERS, SCIENTISTS & TERMINOLOGY',
+      heading: 'Key Figures & Public Health Concepts (AD 43–1900)',
+      figures: [
+        { name: 'Hugh Myddelton (1560–1631)', role: 'Jacobean Water Engineer', detail: 'Engineered the 38-mile New River channel in 1609–1613 bringing fresh Hertfordshire spring water to fee-paying London homes.' },
+        { name: 'Samuel Pepys (1633–1703)', role: 'Diarist & Naval Official', detail: 'Recorded how cracked brick cesspits seeped into London cellars and documented the 1665 Great Plague.' },
+        { name: 'Edwin Chadwick (1800–1890)', role: 'Sanitary Reformer', detail: 'Published the 1842 Sanitary Report linking filth to poverty, inspiring the permissive 1848 Public Health Act.' },
+        { name: 'Dr John Snow (1813–1858)', role: 'Pioneer Epidemiologist', detail: 'Mapped 500 Soho cholera deaths in August 1854 and had the Broad Street pump handle removed on 8 September.' },
+        { name: 'Joseph Bazalgette (1819–1891)', role: 'Chief London Engineer', detail: 'Built 82 miles of giant egg-shaped brick intercepting sewers and Thames embankments after the 1858 Great Stink.' },
+        { name: 'Louis Pasteur & Robert Koch', role: 'Microbiologists (1861 & 1884)', detail: 'Pasteur proved Germ Theory with swan-neck flasks; Koch later isolated the comma-shaped cholera microbe.' },
+      ],
+      terms: [
+        { term: 'Aqueduct', def: 'Gravity-fed stone channel or bridge built by Roman engineers to carry fresh spring water into cities.' },
+        { term: 'Miasma', def: 'Ancient medical belief that deadly "bad air" rising from rotting filth caused plague and cholera.' },
+        { term: 'Rakers & Gong Fermors', def: 'Medieval street cleaners and night-soil carters paid to clear dung and empty overflowing town cesspits.' },
+        { term: 'Cesspit', def: 'Underground brick or earth pit for household sewage, which often leaked into nearby shallow drinking wells.' },
+        { term: 'Laissez-Faire', def: '"Leave alone" government attitude arguing councils should not spend taxpayers’ money on clean water or housing.' },
+        { term: 'Spot Map (1854)', def: 'Dr John Snow’s map marking every Soho cholera death around the Broad Street pump to prove water contamination.' },
+        { term: 'Germ Theory (1861)', def: 'Louis Pasteur’s proof that invisible microbes—not bad smells—cause infectious disease.' },
+        { term: '1875 Public Health Act', def: 'Compulsory Act under Disraeli forcing every town council to supply clean piped water, refuse carts, and covered sewers.' },
+      ],
+    },
   },
 
   monarchy_religion_power: {
@@ -234,7 +280,7 @@ const TEXTBOOK_UNIT_REGISTRY = {
 
   first_british_empire: {
     unitId: 'first_british_empire',
-    template: '12p_extended',
+    template: '20p_7spreads',
     stageQuestionAtBottom: true,
     seriesKicker: 'KEY STAGE 3 · YEAR 8 CLASSROOM TEXTBOOK',
     unitKicker: 'YEAR 8 HISTORY · THE FIRST BRITISH EMPIRE (1600–1838)',
@@ -320,7 +366,7 @@ const TEXTBOOK_UNIT_REGISTRY = {
 
   industrialisation_and_empire: {
     unitId: 'industrialisation_and_empire',
-    template: '8p_ks3',
+    template: '16p_5spreads',
     seriesKicker: 'KEY STAGE 3 · YEAR 8 CLASSROOM TEXTBOOK',
     unitKicker: 'YEAR 8 HISTORY · INDUSTRIALISATION, POWER & PROTEST (1750–1872)',
     coverTitle: 'Industrialisation & Protest',
@@ -356,11 +402,33 @@ const TEXTBOOK_UNIT_REGISTRY = {
       { date: '1842 & 1858', stage: 'Enquiry 3', title: 'Chadwick’s Report, Great Stink & Bazalgette', desc: 'Chadwick exposes Manchester’s 19-year labourer lifespan, and the 1858 Great Stink pushes MPs to fund Bazalgette’s 82 miles of brick sewers.' },
       { date: '1872', stage: 'Enquiry 5', title: 'Gladstone’s Secret Ballot Act', desc: 'Parliament abolishes open wooden hustings in favour of private booths and wax-sealed ballot boxes, ending landlord eviction threats.' },
     ],
+    referencePage: {
+      kicker: 'REFERENCE DOSSIER · INVENTORS, REFORMERS, PROTESTERS & TERMINOLOGY',
+      heading: 'Key Figures & Concepts of Industrial Britain (1750–1872)',
+      figures: [
+        { name: 'James Watt (1736–1819)', role: 'Steam Engineer', detail: 'Invented the separate condenser (1769) and teamed with Matthew Boulton to power rotary factory shafts away from fast rivers.' },
+        { name: 'Henry Cort (1740–1800)', role: 'Ironmaster at Funtley', detail: 'Patented puddling furnaces (1784) and grooved rollers near Fareham, helping Britain produce wrought iron fifteen times faster.' },
+        { name: 'Lord Shaftesbury & Matthew Crabtree', role: 'Factory Reformers (1832–33)', detail: 'Crabtree’s testimony on 14-hour beatings helped Shaftesbury pass the 1833 Factory Act banning mill work under nine.' },
+        { name: 'Edwin Chadwick & Joseph Bazalgette', role: 'Sanitary Reformers', detail: 'Chadwick exposed northern slum deaths (1842); Bazalgette built London’s brick intercepting sewers after the 1858 Great Stink.' },
+        { name: 'George Loveless (1797–1874)', role: 'Tolpuddle Martyr', detail: 'Led six Dorset farmhands transported to Australia in 1834 for swearing a secret trade-union oath; pardoned in 1836.' },
+        { name: 'William Lovett & Fergus O’Connor', role: 'Chartist Leaders (1838–1848)', detail: 'Drafted the People’s Charter and led giant petitions demanding six democratic reforms after 1832 excluded working men.' },
+      ],
+      terms: [
+        { term: 'Rotary Steam Engine', def: 'Watt and Boulton’s engine turning vertical piston strokes into circular wheel motion for mills and ironworks.' },
+        { term: 'Puddling Furnace', def: 'Henry Cort’s coal-fired furnace that stirred molten pig iron to burn away impurities into tough wrought iron.' },
+        { term: '1833 Factory Act', def: 'Law barring children under nine from textile mills and appointing four inspectors, though children 9–13 still worked long shifts.' },
+        { term: 'Back-to-Back Terraces', def: 'Cheap brick housing built sharing rear and side walls with zero damp-proofing and one shared street privy.' },
+        { term: 'Luddites (1811–1816)', def: 'Skilled textile workers who smashed wage-cutting knitting frames and power looms under the name "General Ned Ludd".' },
+        { term: 'Peterloo Massacre (1819)', def: 'Cavalry charge on 60,000 peaceful reform campaigners at St Peter’s Field, Manchester, killing 18.' },
+        { term: 'Chartism (1838–1848)', def: 'Working-class movement campaigning for six reforms, including votes for all adult men and equal constituencies.' },
+        { term: 'Secret Ballot Act (1872)', def: 'Law replacing open spoken voting on hustings with private paper ballots so landlords could no longer punish tenants.' },
+      ],
+    },
   },
 
   second_british_empire: {
     unitId: 'second_british_empire',
-    template: '8p_ks3',
+    template: '16p_5spreads',
     seriesKicker: 'KEY STAGE 3 · YEAR 8 CLASSROOM TEXTBOOK',
     unitKicker: 'YEAR 8 HISTORY · THE SECOND BRITISH EMPIRE (1783–1914)',
     coverTitle: 'The Second British Empire',
@@ -395,11 +463,33 @@ const TEXTBOOK_UNIT_REGISTRY = {
       { date: '2 Sept 1898', stage: 'Enquiry 4', title: 'Battle of Omdurman & Maxim Gun Firepower', desc: 'Kitchener’s Anglo-Egyptian army uses Maxim machine guns and artillery in Sudan, killing over 11,000 Mahdist warriors for 48 Allied dead.' },
       { date: '1899–1902', stage: 'Enquiry 5', title: 'Second Boer War & Imperial Questioning', desc: 'Costly guerrilla war and civilian concentration camps in South Africa spark fierce domestic debate over the morality of British imperialism.' },
     ],
+    referencePage: {
+      kicker: 'REFERENCE DOSSIER · LEADERS, RESISTERS, CRITICS & TERMINOLOGY',
+      heading: 'Key Figures & Concepts of the Second British Empire (1783–1914)',
+      figures: [
+        { name: 'Admiral Horatio Nelson (1758–1805)', role: 'Naval Commander', detail: 'Won the 1805 Battle of Trafalgar, securing a century of Royal Navy mastery backed by Portsmouth’s industrial dockyards.' },
+        { name: 'Rani Lakshmibai of Jhansi (1828–1858)', role: '1857 Rebellion Leader', detail: 'Refused Dalhousie’s annexation of Jhansi, trained troops, and died fighting British forces in June 1858.' },
+        { name: 'Bahadur Shah Zafar (1775–1862)', role: 'Last Mughal Emperor', detail: 'Proclaimed figurehead of the 1857 uprising in Delhi; later tried by the British and exiled to Rangoon in Burma.' },
+        { name: 'Cecil Rhodes (1853–1902)', role: 'Imperialist & Financier', detail: 'Monopolised southern African diamond and gold mines and dreamed of a "Cape-to-Cairo" British railway.' },
+        { name: 'Oba Ovonramwen of Benin (d. 1914)', role: 'Ruler of Benin', detail: 'Deported in 1897 after British troops invaded Benin City, burned the royal palace, and looted thousands of bronze plaques.' },
+        { name: 'Dadabhai Naoroji (1825–1917)', role: 'MP & Economist', detail: 'Elected Britain’s first Indian MP in 1892; proved through his "Drain of Wealth" thesis that taxes drained Indian wealth to London.' },
+      ],
+      terms: [
+        { term: 'Royal Navy Supremacy', def: 'Global sea control after Trafalgar (1805), safeguarding trade lanes, coaling stations, and the 1869 Suez Canal route.' },
+        { term: 'De-industrialisation', def: 'Collapse of Indian muslin and handloom weaving after duty-free Lancashire cotton flooded India under unequal tariffs.' },
+        { term: 'Doctrine of Lapse', def: 'East India Company policy letting officials seize Indian states such as Jhansi when a ruler died without a male heir.' },
+        { term: 'The British Raj (1858–1947)', def: 'Direct British Crown rule over India replacing the East India Company after the 1857–58 Rebellion.' },
+        { term: 'Berlin Conference (1884–85)', def: 'Meeting of European powers—with zero African leaders invited—setting rules to claim and partition African territory.' },
+        { term: 'Maxim Gun', def: 'Early water-cooled machine gun capable of firing 600 rounds a minute, used at the 1898 Battle of Omdurman.' },
+        { term: 'Orientalism', def: 'Biased imperial storytelling portraying colonised societies as backward or chaotic to justify British rule.' },
+        { term: 'Drain of Wealth', def: 'Dadabhai Naoroji’s evidence that India paid high British salaries, military bills, and interest while enduring deadly famines.' },
+      ],
+    },
   },
 
   australia: {
     unitId: 'australia',
-    template: '8p_ks3',
+    template: '16p_5spreads',
     seriesKicker: 'KEY STAGE 3 · YEAR 8 CLASSROOM TEXTBOOK',
     unitKicker: 'YEAR 8 HISTORY · INVASION & SURVIVAL IN AUSTRALIA (1768–1901)',
     coverTitle: 'History of Australia',
@@ -435,6 +525,28 @@ const TEXTBOOK_UNIT_REGISTRY = {
       { date: '1868', stage: 'Enquiry 2', title: 'End of Convict Transportation to Australia', desc: 'The Hougoumont delivers the final shipment to Western Australia, concluding eighty years in which 162,000 convicts were transported.' },
       { date: '1 Jan 1901', stage: 'Enquiry 5', title: 'Federation & Immigration Restriction Act', desc: 'Six colonies unite as the Commonwealth of Australia, enacting the "White Australia Policy" while excluding First Nations people from the census.' },
     ],
+    referencePage: {
+      kicker: 'REFERENCE DOSSIER · NAVIGATORS, RESISTERS, REBELS & TERMINOLOGY',
+      heading: 'Key Figures & Concepts of Colonial & First Nations Australia (1768–1901)',
+      figures: [
+        { name: 'Tupaia (c. 1725–1770)', role: 'Ra’iatean Navigator & Translator', detail: 'Guided HMS Endeavour across 4,000 miles of Pacific Ocean and drew a landmark chart of 74 Polynesian islands.' },
+        { name: 'Captain Arthur Phillip (1738–1814)', role: 'First Fleet Governor', detail: 'Sailed 11 ships to Warrane (Sydney Cove) on 26 January 1788, raising the Union Flag on Gadigal Country without treaty.' },
+        { name: 'Bennelong (c. 1764–1813)', role: 'Wangal Elder & Diplomat', detail: 'Captured in 1789 yet negotiated across cultures with Phillip and became the first Aboriginal man to visit London in 1793.' },
+        { name: 'Pemulwuy (c. 1750–1802)', role: 'Bidjigal Resistance Leader', detail: 'Led twelve years of Eora guerrilla raids against expanding settler farms around Parramatta until shot dead in 1802.' },
+        { name: 'Truganini (c. 1812–1876)', role: 'Nuennone Palawa Survivor', detail: 'Guided George Robinson believing peace was promised, only to witness exile to Wybalenna during Tasmania’s Black War.' },
+        { name: 'Peter Lalor (1827–1889)', role: 'Eureka Stockade Leader', detail: 'Swore the Southern Cross oath with Ballarat gold diggers in December 1854 before the dawn assault on the stockade.' },
+      ],
+      terms: [
+        { term: 'Fire-Stick Farming', def: 'Planned cool burning used across tens of thousands of years to clear undergrowth, attract kangaroos, and prevent mega-fires.' },
+        { term: 'Terra Nullius', def: 'False British legal fiction claiming Australia was "nobody’s land", erasing over 250 First Nations sovereign peoples.' },
+        { term: 'Prison Hulks', def: 'Rotting, decommissioned Royal Navy warships moored at Portsmouth and London holding convicts after America won independence.' },
+        { term: 'Gal-galla (1789 Smallpox)', def: 'Introduced smallpox outbreak that swept Sydney Cove, killing an estimated 50–70% of surrounding Eora clans.' },
+        { term: 'The Black Line (1830)', def: 'Governor Arthur’s human chain of 2,200 soldiers, settlers, and convicts sweeping across Tasmania to seize Palawa people.' },
+        { term: 'Myall Creek Trial (1838)', def: 'Rare landmark trial where seven stockmen were convicted and hanged for murdering 28 Wirrayaraay people.' },
+        { term: 'Eureka Stockade (1854)', def: 'Armed Ballarat protest against harsh mining licence hunts; crushed in 15 minutes yet led to male voting rights.' },
+        { term: '1901 Federation', def: 'Union of six colonies forming the Commonwealth of Australia, enacting the White Australia Policy and census exclusion.' },
+      ],
+    },
   },
 
   post_war_britain: {
@@ -504,7 +616,10 @@ const TEXTBOOK_UNIT_REGISTRY = {
   // =========================================================================
   the_shoah: {
     unitId: 'the_shoah',
-    template: '12p_extended',
+    template: '20p_7spreads',
+    spreadRectoSuffix: 'Continued (Stages 3–5)',
+    vocabPageHeading: 'Key Historical Terms &amp; Precision Vocabulary',
+    vocabPageIntro: '<b>Language of Historical Care:</b> Use these {count} key historical terms accurately and respectfully in classroom discussion and extended historical writing.',
     seriesKicker: 'KEY STAGE 3 · YEAR 9 CLASSROOM TEXTBOOK',
     unitKicker: 'YEAR 9 HISTORY · THE SHOAH / THE HOLOCAUST (1933–1948)',
     coverTitle: 'The Shoah',
