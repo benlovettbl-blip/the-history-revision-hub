@@ -700,6 +700,10 @@ export async function launchGuidedRevisionSession(
 
     if (action === 'exit') {
       closeOverlay({ save: !sessionState.ratingSaved });
+      if (typeof window !== 'undefined' && typeof window.hhRefreshGcseRevisePill === 'function') {
+        window.hhRefreshGcseRevisePill();
+      }
+      if (typeof onComplete === 'function') await onComplete();
       return;
     }
 
@@ -808,12 +812,18 @@ export async function launchGuidedRevisionSession(
         source: 'guided_revision_session',
         unitId,
       });
+      if (typeof window !== 'undefined' && typeof window.hhRefreshGcseRevisePill === 'function') {
+        window.hhRefreshGcseRevisePill();
+      }
       renderTunnel();
       return;
     }
 
     if (action === 'done-close') {
       closeOverlay({ save: false });
+      if (typeof window !== 'undefined' && typeof window.hhRefreshGcseRevisePill === 'function') {
+        window.hhRefreshGcseRevisePill();
+      }
       if (typeof onComplete === 'function') await onComplete();
       return;
     }

@@ -1744,10 +1744,15 @@ function extractSpecTargets(qInfo, lesson) {
 
   const addTarget = (label, category, hint = '') => {
     const clean = String(label || '')
+      .replace(/[*_]+/g, '')
       .replace(/\s*\([^)]*\)\s*/g, ' ')
+      .replace(/:+$/g, '')
       .replace(/\s+/g, ' ')
       .trim();
     if (!clean || clean.length < 3 || clean.length > 36) return;
+    if (/\[\s*\d+(?:\s*\/\s*\d+)?\s*(?:m|marks?)?\s*\]/i.test(clean)) return;
+    if (/^(?:q?\d+[a-z]?|part\s*[a-z0-9]|feature\s*\d|source\s*[a-z]|paragraph\s*\d|step\s*\d|point\s*\d|stage\s*\d)\b/i.test(clean)) return;
+    if (!/[a-z]{3,}|\b(?:1\d{3}|20\d{2})\b/i.test(clean)) return;
     const low = clean.toLowerCase();
     if (seenLower.has(low)) return;
     seenLower.add(low);

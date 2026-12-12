@@ -21,6 +21,10 @@ function stripHtml(raw) {
     .replace(/&rdquo;/gi, '”')
     .replace(/&ndash;/gi, '–')
     .replace(/&mdash;/gi, '—')
+    .replace(/\[\d+\.\d+\]\s*/g, '')
+    .replace(/\*\*([^*]+)\*\*/g, '$1')
+    .replace(/__([^_]+)__/g, '$1')
+    .replace(/\*([^*]+)\*/g, '$1')
     .replace(/\s+/g, ' ')
     .trim();
 }
