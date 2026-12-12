@@ -3,7 +3,7 @@
  * Cloudflare R2 PDF Sync Script (`scripts/sync_pdfs_to_r2.mjs`)
  *
  * Syncs static PDF assets (`public/pdfs/` — `.pdf` files only)
- * to Cloudflare R2 (`hrh-media` -> `https://media.historyrevisionhub.co.uk/pdfs/...`).
+ * to Cloudflare R2 (`hrh-media` -> `https://media.historystep.co.uk/pdfs/...`).
  *
  * Features:
  *  - Zero external npm dependencies (uses Node.js built-in `node:crypto` + native `fetch`).

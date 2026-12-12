@@ -279,7 +279,7 @@ export default {
       "title": "Votes for Women: Suffragists, Suffragettes & 1918",
       "card_image": "/images/post_war_britain/canary_girls_chilwell_1917.jpg",
       "card_position": "center 20%",
-      "prologue": "In early twentieth-century Britain, women were denied the parliamentary vote. While Millicent Fawcett’s peaceful Suffragists used patient lobbying and petitions, Emmeline Pankhurst’s militant Suffragettes turned to direct action, smashing windows, hunger strikes, and civil disobedience. Were peaceful arguments or militant headlines more effective in securing female emancipation?",
+      "prologue": "At the dawn of the twentieth century, British women remained barred from voting in parliamentary elections despite decades of polite petitions. While Millicent Fawcett’s Suffragists pressed calmly through lawful lobbying, Emmeline Pankhurst’s Suffragettes turned to dramatic direct action to force Westminster to listen.",
       "do_now": {
         "type": "questions",
         "is_baseline": true,
@@ -2135,7 +2135,7 @@ export default {
       "enquiryQuestion": "How did women’s campaigning and wartime work win the vote in 1918?",
       "banner_caption": "Women’s Coronation Suffrage Procession Through London (17 June 1911, LSE Women’s Library): Marching behind a banner recording '690 Imprisonments to Win Freedom for Women', over 40,000 suffragists and suffragettes united ahead of King George V’s coronation.",
       "prologue_audio": "/audio/lessons/post_war_britain/lesson_1_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "causal_pie",
         "live_lab": true,
@@ -2173,7 +2173,7 @@ export default {
       "title": "1945: Building the Welfare State & The NHS",
       "card_image": "/images/bevan_first_day_nhs_1948.jpg",
       "card_position": "center 30%",
-      "prologue": "In July 1945, having survived the Blitz and total war, British voters stunned the world by voting out Winston Churchill and electing Clement Attlee’s Labour government. Based on William Beveridge's report, Labour launched the National Health Service and the Welfare State. How did wartime suffering inspire a postwar social revolution?",
+      "prologue": "In July 1945, after surviving Blitz bombings and shared rationing, British voters stunned the world by electing Clement Attlee’s Labour government. Guided by William Beveridge’s wartime blueprint, ministers prepared to sweep away pre-war hardship with a cradle-to-grave Welfare State.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
@@ -4062,7 +4062,7 @@ export default {
       "enquiryQuestion": "Why and how did post-war Britain create the Welfare State and free NHS?",
       "banner_caption": "VE Day Crowds Packed Across Whitehall, London (8 May 1945, Ministry of Information): Shared sacrifice through six years of total war forged a popular determination never to return to 1930s poverty—powering the creation of Britain’s Welfare State and NHS.",
       "prologue_audio": "/audio/lessons/post_war_britain/lesson_2_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "weighing_pyramid",
         "live_lab": false,
@@ -4084,7 +4084,7 @@ export default {
       "title": "The Empire Windrush & Caribbean Pioneers (1948–1959)",
       "card_image": "/images/empire_windrush_1948.jpg",
       "card_position": "center 40%",
-      "prologue": "In June 1948, the Empire Windrush docked at Tilbury, carrying hundreds of Caribbean passengers invited to help rebuild war-torn Britain. Arriving as proud British subjects, Caribbean nurses, bus drivers, and railway workers faced cold weather, poor housing, and colour bars. What challenges and prejudice did the Windrush generation overcome?",
+      "prologue": "In June 1948, the Empire Windrush docked at Tilbury, bringing hundreds of Caribbean British citizens invited to help rebuild war-torn towns, railways, and the new NHS. Arriving full of hope, these Windrush pioneers soon encountered biting winters, housing barriers, and unexpected prejudice.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
@@ -6106,7 +6106,7 @@ export default {
       "enquiryQuestion": "Why did the Windrush generation come to Britain, and what hostility did they face?",
       "banner_caption": "Tate Central Library and Civic Plaza at Windrush Square, Brixton, South London: Heart of Britain’s post-war Caribbean community, where Windrush pioneers settled from June 1948 despite the informal housing colour bar.",
       "prologue_audio": "/audio/lessons/post_war_britain/lesson_3_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "historiography_spectrum",
         "live_lab": true,
@@ -6142,7 +6142,7 @@ export default {
       "title": "The 1963 Bristol Bus Boycott & Race Relations Laws",
       "card_image": "/images/bristol_bus_boycott_mural.jpg",
       "card_position": "center 30%",
-      "prologue": "In 1963, the Bristol Omnibus Company refused to employ Black or Asian bus conductors, enforcing an open 'colour bar'. Inspired by Martin Luther King and Rosa Parks, local youth activists Paul Stephenson and Roy Hackett organised a citywide passenger boycott. How did community direct action force Britain’s first Race Relations Act?",
+      "prologue": "In 1963, the Bristol Omnibus Company refused to hire Black or Asian bus crews despite a chronic shortage of two hundred workers. Inspired by American civil rights campaigns, local activists Paul Stephenson and Guy Bailey helped launch a boycott that shook Westminster.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
@@ -7994,7 +7994,7 @@ export default {
       "enquiryQuestion": "How did the 1963 Bristol Bus Boycott help win Britain’s first Race Relations laws?",
       "banner_caption": "1960s Green-and-Cream Bristol Omnibus Company Bus 2934 ('City Centre Circle — Temple Meads'): State-owned operator whose refusal to employ Black or Asian drivers and conductors sparked the landmark four-month 1963 Bristol Bus Boycott.",
       "prologue_audio": "/audio/lessons/post_war_britain/lesson_4_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "map_and_source",
         "live_lab": false,
@@ -8029,7 +8029,7 @@ export default {
       "title": "Nuclear Fear, CND & Cold War Culture in Britain (1952–1983)",
       "card_image": "/images/post_war_britain/aldermaston_cnd_demo.jpg",
       "card_position": "center center",
-      "prologue": "During the Cold War, nuclear anxiety penetrated everyday British life. Schoolchildren learned to 'Duck and Cover', television broadcast chilling government survival films, and underground bunkers were dug for politicians in the Chilterns. How did the ever-present shadow of the atomic bomb transform British popular culture, protest, and domestic life?",
+      "prologue": "After Britain tested its own atomic and hydrogen bombs in the 1950s, nuclear anxiety reached deep into everyday British life. While government planners prepared secret bunkers and survival pamphlets, thousands rallied behind Gerald Holtom’s stark peace symbol to demand nuclear disarmament.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
@@ -10028,7 +10028,7 @@ export default {
       "enquiryQuestion": "How did the threat of nuclear war spark protest and shape British life?",
       "banner_caption": "Royal Air Force Avro Vulcan B.2 Strategic Nuclear V-Bomber (XL426): Backbone of Britain’s airborne nuclear deterrent during the Cold War, kept on four-minute readiness while CND campaigners marched for nuclear disarmament.",
       "prologue_audio": "/audio/lessons/post_war_britain/lesson_5_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "living_graph",
         "live_lab": true,
@@ -10089,9 +10089,9 @@ export default {
       "enquiry": "How did grassroots protest win equal pay, LGBTQ+, union, and disability rights (1967–1995)?",
       "enquiry_question": "How did grassroots protest win equal pay, LGBTQ+, union, and disability rights (1967–1995)?",
       "enquiryQuestion": "How did grassroots protest win equal pay, LGBTQ+, union, and disability rights (1967–1995)?",
-      "prologue": "Between 1967 and 1995, waves of ordinary Britons refused to wait quietly for Westminster to grant equality. Sewing machinists halted Ford Dagenham, gay liberationists marched in London, South Asian women stood firm at Grunwick, LGBTQ+ activists teamed up with striking miners, and disabled campaigners chained wheelchairs to London buses until laws finally changed.",
+      "prologue": "Between 1967 and 1995, waves of ordinary Britons refused to wait quietly for Westminster to grant equal rights. From sewing machinists walking out at Ford Dagenham to Pride marchers and disabled campaigners blocking London buses, grassroots protest forced historic changes in the law.",
       "prologue_audio": "/audio/lessons/post_war_britain/lesson_6_prologue.mp3",
-      "prologue_voice_label": "British Female Historian (Edge Neural)",
+      "prologue_voice_label": "Cold-Open · Historian",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,

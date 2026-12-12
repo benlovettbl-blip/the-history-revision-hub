@@ -1456,7 +1456,7 @@
         ],
         "model_answer": "A primary reason why Britain claimed eastern Australia was imperial rivalry and strategic naval ambition. Following the Seven Years’ War, the British Admiralty was determined to pre-empt French expansion in the Pacific. Cook’s secret orders explicitly directed him to locate the Great Southern Land and claim sovereign territory. Furthermore, Joseph Banks’s glowing reports of fertile soil at Botany Bay persuaded government ministers that the territory could provide timber, flax, and naval bases. Crucially, the British Crown justified claiming this vast territory without a treaty by invoking terra nullius. Because First Nations peoples managed country through fire-stick burning and seasonal movement rather than European-style permanent settlements, British jurists dismissed Indigenous sovereignty. Consequently, Britain claimed two million square kilometres of land as an imperial possession, laying the legal foundation for colonisation."
       },
-      "prologue": "In April 1770, Captain James Cook sailed HMS Endeavour into Botany Bay, guided by the Polynesian navigator Tupaia. Observing Aboriginal people on shore, Cook ignored Indigenous ownership, declared the continent 'Terra Nullius', and claimed it for King George III. What is the true historical significance of Cook's voyage for the story of colonisation?",
+      "prologue": "In April 1770, Captain James Cook sailed HMS Endeavour into Botany Bay, guided across uncharted Pacific waters by the Polynesian navigator Tupaia. Seeing Aboriginal people on shore, Cook nonetheless ignored Indigenous ownership and claimed the entire eastern coast for King George III.",
       "video": [
         {
           "id": "8IfqSS8kpLA",
@@ -2206,7 +2206,7 @@
       "enquiryQuestion": "Why did Britain claim eastern Australia and declare the land ‘terra nullius’?",
       "banner_caption": "The 29 April 1770 landing of Lieutenant James Cook at Kamay (Botany Bay), painted by E. Phillips Fox (1902, National Gallery of Victoria): Armed marines advance up the shore as two Gweagal warriors raise spears in defence of Country.",
       "prologue_audio": "/audio/lessons/australia/lesson_1_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "causal_pie",
         "live_lab": true,
@@ -3509,7 +3509,7 @@
         ],
         "model_answer": "Source A is highly useful for understanding the desperate penal conditions that drove the First Fleet expedition. As an eyewitness French captive, Garneray captures the squalor, disease, and heavy iron chains aboard the Thames hulks. This corroborates historical knowledge of typhus outbreaks and severe overcrowding following the American Revolution. However, Garneray’s perspective is limited because it depicts conditions in England prior to departure, rather than life in Australia. In contrast, Source B is exceptionally useful for analysing the physical reality of the early settlement. Fowkes’s contemporary map shows the vulnerable, isolated nature of the camp at Sydney Cove, where canvas tents and crude timber storehouses were pitched between the ocean and dense forest. This accurately reflects the logistical crisis of 1788–1790, when the colony faced starvation due to poor soil and broken tools. Together, both sources are valuable because they trace the trajectory of convicts from floating prison hulks to the harsh frontier of New South Wales."
       },
-      "prologue": "In January 1788, eleven wooden ships carrying 750 British convicts arrived at Sydney Cove after an eight-month voyage. Facing starvation on unfamiliar soil, Governor Arthur Phillip struggled to build an empire out of thieves and outcasts. Whose story should we tell about the founding of Britain's first penal colony in Australia?",
+      "prologue": "In January 1788, eleven wooden ships carrying around 750 British convicts anchored at Sydney Cove after an eight-month voyage from Portsmouth. Stranded on unfamiliar soil with dwindling supplies, Governor Arthur Phillip faced the daunting task of building a colony out of outcasts and marines.",
       "video": [
         {
           "id": "MnUNEkMsjfY",
@@ -4256,7 +4256,7 @@
       "enquiryQuestion": "Whose story do we tell about the founding of the first British penal colony in Australia?",
       "banner_caption": "The 26 January 1788 arrival of the First Fleet at the entrance of Port Jackson (Sydney Heads), painted in watercolour by HMS Sirius officer Lieutenant William Bradley (Mitchell Library, State Library of New South Wales).",
       "prologue_audio": "/audio/lessons/australia/lesson_2_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "map_and_source",
         "live_lab": false,
@@ -5410,7 +5410,7 @@
         ],
         "model_answer": "The initial arrival of the First Fleet in January 1788 was met with immediate territorial tension, as British convicts and marines cleared hunting grounds and depleted local fish supplies. While Governor Phillip had official orders to maintain 'amity and kindness', relations rapidly deteriorated. A decisive turning point occurred in April 1789 when a catastrophic smallpox epidemic broke out, killing up to 70% of the Sydney Eora population and weakening tribal resistance. Following this, the British attempted to enforce control by kidnapping Indigenous men like Bennelong to serve as intermediaries. However, violent clashes intensified as settlers expanded into Bidjigal and Dharug lands. In December 1790, Bidjigal warrior Pemulwuy speared Governor Phillip’s gamekeeper John McIntyre, launching twelve years of organised guerrilla warfare. Pemulwuy united different clans, ambushing supply carts and burning colonial wheat crops. Conflict reached a peak in March 1797 at the Battle of Parramatta, where Pemulwuy led 100 warriors in a direct daytime assault on redcoat soldiers. Although wounded, Pemulwuy escaped, and fighting spread to the fertile Hawkesbury River. In response, Governor King issued an 1801 proclamation authorising soldiers to shoot Aboriginal people on sight. This culminated in June 1802 with Pemulwuy being ambushed and shot, concluding a brutal phase of frontier warfare that permanently dispossessed the Sydney clans."
       },
-      "prologue": "Within months of British arrival, a devastating smallpox epidemic decimated Sydney's Aboriginal clans. While Governor Phillip kidnapped the diplomat Bennelong to learn their language, the warrior Pemulwuy led a fierce twelve-year guerrilla campaign, spearing redcoats and burning settler farms. Was the early colonisation of Australia a story of friendship, or violent frontier war?",
+      "prologue": "Within months of British arrival at Sydney Harbour, a catastrophic smallpox outbreak devastated local Eora clans who had cared for the land for millennia. While Governor Phillip seized Bennelong, warrior Pemulwuy launched a twelve-year resistance campaign that shattered any illusion of peaceful settlement.",
       "video": [
         {
           "id": "Yaxdmq9tEuU",
@@ -6160,7 +6160,7 @@
       "enquiryQuestion": "Was the colonisation of Australia a story of ‘amity and kindness’ or violent frontier resistance?",
       "banner_caption": "The Nepean-Hawkesbury River valley in Dharug Country (Joseph Lycett, Views in Australia, 1825, National Library of Australia): Fertile riverbanks cleared by armed colonists became a major flashpoint of the Sydney Basin Frontier Wars.",
       "prologue_audio": "/audio/lessons/australia/lesson_3_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "living_graph",
         "live_lab": true,
@@ -7484,7 +7484,7 @@
         ],
         "model_answer": "Interpretations 1 and 2 present fundamentally contrasting perspectives on the nature and scale of the Australian Frontier Wars. Historian Henry Reynolds argues that colonisation was characterised by protracted, violent warfare in which over 20,000 Indigenous people and 2,500 settlers were killed. Reynolds demonstrates that First Nations warriors engaged in coordinated guerrilla campaigns—such as Pemulwuy's resistance in Sydney and the Black War in Tasmania—to defend sovereign land. This interpretation is supported by extensive archival evidence, including Governor Arthur’s 1828 declaration of martial law, military shoot-on-sight orders, and court depositions from the 1838 Myall Creek massacre. In stark contrast, revisionist historian Keith Windschuttle contends that the concept of a widespread 'frontier war' is a political myth fabricated by modern academics. Windschuttle asserts that conflict was limited to isolated criminal clashes over stolen livestock and claims that documented massacre casualties have been drastically exaggerated. The fundamental reason these interpretations differ is their treatment of colonial evidence: Reynolds interrogates oral histories, missionary letters, and settler diaries that recorded widespread violence, whereas Windschuttle relies strictly on official government ledgers that deliberately downplayed frontier bloodshed. Ultimately, Reynolds’s view is far more historically convincing, as military cordons like the 1830 Black Line prove that British authorities treated frontier conflict not as minor crime, but as full-scale warfare."
       },
-      "prologue": "As wealthy sheep graziers pushed inland, millions of fine-wool sheep seized Aboriginal grasslands, fencing off sacred waterholes and hunting grounds. In Van Diemen's Land (Tasmania), the conflict escalated into the brutal 'Black War', resulting in catastrophic dispossession. How did pastoral expansion and violent frontier clashes reshape the continent between 1803 and 1840?",
+      "prologue": "From 1803, British sheep graziers pushed inland across Van Diemen’s Land, overrunning sacred Palawa hunting grounds and fencing off vital waterholes. As desperate clans fought back against dispossession, Governor George Arthur declared martial law and launched the brutal conflict known as the Black War.",
       "video": [
         {
           "id": "qzae5dqfOnE",
@@ -8229,7 +8229,7 @@
       "enquiryQuestion": "How did pastoral expansion and frontier conflict transform colonial Australia?",
       "banner_caption": "The River Nile, Van Diemen's Land, from Mr Glover's Farm (John Glover, 1837, National Gallery of Victoria): Painted shortly after Tasmanian Palawa clans were dispossessed of these ancestral hunting grounds during the Black War.",
       "prologue_audio": "/audio/lessons/australia/lesson_4_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "historiography_spectrum",
         "live_lab": true,
@@ -9373,7 +9373,7 @@
         ],
         "model_answer": "A compelling argument supporting this statement is that the 1851 Gold Rush and the 1854 Eureka Stockade transformed Australian society, economy, and governance more rapidly than any other event. In the decade following 1851, the discovery of gold tripled Australia’s population from 400,000 to over 1.2 million, injecting immense wealth and permanently dismantling the stigma of a convict penal colony. Furthermore, the Eureka Stockade of December 1854, in which diggers took up arms under the Southern Cross against authoritarian licence fees, directly accelerated political reform. The subsequent abolition of the licence and the introduction of manhood suffrage and the secret ballot established the institutional foundations of Australian democracy. On the other hand, an alternative perspective is that the pastoral wool boom and the frontier wars between 1820 and 1840 were even more structurally transformative. The expansion of squatter pastoralism across millions of acres established Merino wool as Australia’s dominant economic engine for over a century. More critically, this pastoral land grab drove the systematic, violent dispossession of First Nations peoples from ancestral waterways and hunting grounds, culminating in atrocities like the Black War in Tasmania and the 1838 Myall Creek massacre. In conclusion, while the gold rush and Eureka radically democratised colonial political life for free settlers, the pastoral expansion and frontier dispossession had a more permanent, tragic historical significance, because they established the racialised land ownership and social inequality that continues to define Australian history today."
       },
-      "prologue": "In 1851, the discovery of gold transformed Australia from an obscure convict outpost into a magnet for fortune-seekers from Britain, America, and China. At Ballarat in 1854, oppressed diggers built the Eureka Stockade and fought armed troops beneath the Southern Cross flag. How did gold and rebellion forge modern Australian democracy?",
+      "prologue": "In 1851, gold strikes at Ballarat and Bendigo drew half a million fortune-seekers from Europe, America, and China to Australia’s muddy diggings. When armed police hunted miners over a steep monthly licence fee, angry diggers raised the Southern Cross flag behind the Eureka Stockade.",
       "video": [
         {
           "id": "OCXCmzdjf6M",
@@ -10133,7 +10133,7 @@
       "enquiryQuestion": "How did the 1851 Gold Rush and the Eureka Stockade transform Australian society and democracy?",
       "banner_caption": "The 3 December 1854 dawn assault on the Eureka Stockade at Ballarat (watercolour by eyewitness artist John Black Henderson, Mitchell Library, State Library of New South Wales).",
       "prologue_audio": "/audio/lessons/australia/lesson_5_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "weighing_pyramid",
         "live_lab": false,

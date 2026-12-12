@@ -2,7 +2,7 @@
 /**
  * scripts/upload_youtube_api.mjs
  *
- * Official zero-dependency YouTube Data API v3 uploader for The History Revision Hub.
+ * Official zero-dependency YouTube Data API v3 uploader for HistoryStep.
  * Credentials stay strictly local in gitignored `.youtube_oauth/`.
  *
  * Usage:
@@ -13,7 +13,12 @@
  *   node scripts/upload_youtube_api.mjs --get-video <videoId>
  *   node scripts/upload_youtube_api.mjs --update-metadata <videoId> [--title "..."] [--description-file path] [--dry-run]
  *   node scripts/upload_youtube_api.mjs --set-thumbnail <videoId> <imagePath>
+ *   node scripts/upload_youtube_api.mjs --set-privacy <videoId> <public|unlisted|private>
+ *   node scripts/upload_youtube_api.mjs --set-schedule <videoId> <YYYY-MM-DDTHH:MM:SSZ>
+ *   node scripts/upload_youtube_api.mjs --list-captions <videoId>
+ *   node scripts/upload_youtube_api.mjs --upload-captions <videoId> <srtPath> [--language en-GB] [--name "English (UK)"]
  *   node scripts/upload_youtube_api.mjs --upload-lesson <unit_id> <lessonFolder> [--start-date YYYY-MM-DD] [--time 16:00] [--privacy scheduled|unlisted|private] [--dry-run]
+ *   node scripts/upload_youtube_api.mjs --upload-v4-shorts [--ids=id1,id2] [--schedule-dates=YYYY-MM-DD,...] [--time=16:00] [--privacy=scheduled] [--dry-run]
  */
 
 import fs from 'node:fs';
@@ -21,6 +26,7 @@ import path from 'node:path';
 import http from 'node:http';
 import { exec } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import { SHORTS_CATALOG } from './youtube_shorts_v4_catalog.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -30,6 +36,7 @@ const TOKEN_PATH = path.join(OAUTH_DIR, 'token.json');
 const REDIRECT_URI = 'http://127.0.0.1:3456/oauth2callback';
 const SCOPES = [
   'https://www.googleapis.com/auth/youtube',
+  'https://www.googleapis.com/auth/youtube.force-ssl',
   'https://www.googleapis.com/auth/yt-analytics.readonly',
 ].join(' ');
 
@@ -39,13 +46,19 @@ function parseArgs(argv) {
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
     if (a.startsWith('--')) {
-      const key = a.slice(2);
-      const next = argv[i + 1];
-      if (!next || next.startsWith('--')) {
-        flags[key] = true;
+      const eqIdx = a.indexOf('=');
+      if (eqIdx !== -1) {
+        const key = a.slice(2, eqIdx);
+        flags[key] = a.slice(eqIdx + 1);
       } else {
-        flags[key] = next;
-        i++;
+        const key = a.slice(2);
+        const next = argv[i + 1];
+        if (!next || next.startsWith('--')) {
+          flags[key] = true;
+        } else {
+          flags[key] = next;
+          i++;
+        }
       }
     } else {
       positional.push(a);
@@ -189,7 +202,7 @@ async function ensurePlaylist(accessToken, title, cache) {
       'Content-Type': 'application/json',
     },
     body: JSON.stringify({
-      snippet: { title, description: `${title} — The History Revision Hub` },
+      snippet: { title, description: `${title} — HistoryStep` },
       status: { privacyStatus: 'public' },
     }),
   });
@@ -226,18 +239,30 @@ async function listChannelVideos(accessToken, maxResults = 50) {
     'https://www.googleapis.com/youtube/v3/channels?part=contentDetails&mine=true',
     { headers: { Authorization: `Bearer ${accessToken}` } }
   );
-  const chData = await chRes.json();
-  if (!chRes.ok || !chData.items?.length) {
+  const chData = await resJsonOrThrow(chRes, 'Failed to load channel uploads playlist');
+  if (!chData.items?.length) {
     throw new Error(`Failed to load channel uploads playlist: ${JSON.stringify(chData)}`);
   }
   const uploadsId = chData.items[0].contentDetails.relatedPlaylists.uploads;
-  const plRes = await fetch(
-    `https://www.googleapis.com/youtube/v3/playlistItems?part=snippet,status,contentDetails&playlistId=${encodeURIComponent(uploadsId)}&maxResults=${maxResults}`,
-    { headers: { Authorization: `Bearer ${accessToken}` } }
-  );
-  const plData = await plRes.json();
-  if (!plRes.ok) throw new Error(`Failed to list uploads: ${JSON.stringify(plData)}`);
-  return plData.items || [];
+  const items = [];
+  let pageToken = '';
+  while (items.length < maxResults) {
+    const pageLimit = Math.min(50, maxResults - items.length);
+    const url = `https://www.googleapis.com/youtube/v3/playlistItems?part=snippet,status,contentDetails&playlistId=${encodeURIComponent(uploadsId)}&maxResults=${pageLimit}${pageToken ? `&pageToken=${encodeURIComponent(pageToken)}` : ''}`;
+    const plRes = await fetch(url, { headers: { Authorization: `Bearer ${accessToken}` } });
+    const plData = await plRes.json();
+    if (!plRes.ok) throw new Error(`Failed to list uploads: ${JSON.stringify(plData)}`);
+    items.push(...(plData.items || []));
+    pageToken = plData.nextPageToken || '';
+    if (!pageToken) break;
+  }
+  return items;
+}
+
+async function resJsonOrThrow(res, label) {
+  const data = await res.json();
+  if (!res.ok) throw new Error(`${label}: ${JSON.stringify(data)}`);
+  return data;
 }
 
 async function getVideoDetails(accessToken, videoId) {
@@ -286,6 +311,167 @@ async function updateVideoMetadata(accessToken, videoId, { title, description, c
   if (!res.ok) throw new Error(`Failed to update ${videoId}: ${JSON.stringify(updated)}`);
   console.log(`✅ Updated https://youtu.be/${videoId} -> "${updated.snippet.title}"`);
   return updated;
+}
+
+async function setVideoPrivacy(accessToken, videoId, privacyStatus) {
+  if (!['public', 'unlisted', 'private'].includes(privacyStatus)) {
+    throw new Error(`Invalid privacyStatus "${privacyStatus}". Expected public, unlisted, or private.`);
+  }
+  const current = await getVideoDetails(accessToken, videoId);
+  const nextStatus = {
+    privacyStatus,
+    selfDeclaredMadeForKids: false,
+  };
+  if (current.status?.embeddable !== undefined) nextStatus.embeddable = current.status.embeddable;
+  if (current.status?.license !== undefined) nextStatus.license = current.status.license;
+
+  const res = await fetch(
+    'https://www.googleapis.com/youtube/v3/videos?part=status',
+    {
+      method: 'PUT',
+      headers: {
+        Authorization: `Bearer ${accessToken}`,
+        'Content-Type': 'application/json; charset=UTF-8',
+      },
+      body: JSON.stringify({ id: videoId, status: nextStatus }),
+    }
+  );
+  const updated = await res.json();
+  if (!res.ok) throw new Error(`Failed to set privacy for ${videoId}: ${JSON.stringify(updated)}`);
+  console.log(`✅ Updated privacy for https://youtu.be/${videoId} -> ${updated.status?.privacyStatus}`);
+  return updated;
+}
+
+async function setVideoSchedule(accessToken, videoId, publishAtIso) {
+  if (!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?Z$/.test(publishAtIso)) {
+    throw new Error(`Invalid ISO UTC timestamp "${publishAtIso}". Expected YYYY-MM-DDTHH:MM:SSZ.`);
+  }
+  const current = await getVideoDetails(accessToken, videoId);
+  const nextStatus = {
+    privacyStatus: 'private',
+    publishAt: publishAtIso,
+    selfDeclaredMadeForKids: false,
+  };
+  if (current.status?.embeddable !== undefined) nextStatus.embeddable = current.status.embeddable;
+  if (current.status?.license !== undefined) nextStatus.license = current.status.license;
+
+  const res = await fetch(
+    'https://www.googleapis.com/youtube/v3/videos?part=status',
+    {
+      method: 'PUT',
+      headers: {
+        Authorization: `Bearer ${accessToken}`,
+        'Content-Type': 'application/json; charset=UTF-8',
+      },
+      body: JSON.stringify({ id: videoId, status: nextStatus }),
+    }
+  );
+  const updated = await res.json();
+  if (!res.ok) throw new Error(`Failed to set schedule for ${videoId}: ${JSON.stringify(updated)}`);
+  console.log(`✅ Rescheduled https://youtu.be/${videoId} -> ${updated.status?.publishAt} (${updated.status?.privacyStatus})`);
+  return updated;
+}
+
+async function removeVideoFromAllPlaylists(accessToken, videoId) {
+  const playlists = await listPlaylists(accessToken);
+  let removedCount = 0;
+  for (const pl of playlists) {
+    const res = await fetch(
+      `https://www.googleapis.com/youtube/v3/playlistItems?part=id,snippet&playlistId=${encodeURIComponent(pl.id)}&videoId=${encodeURIComponent(videoId)}&maxResults=50`,
+      { headers: { Authorization: `Bearer ${accessToken}` } }
+    );
+    const data = await res.json();
+    if (!res.ok) {
+      throw new Error(`Failed to scan playlist ${pl.id} for ${videoId}: ${JSON.stringify(data)}`);
+    }
+    for (const item of data.items || []) {
+      const delRes = await fetch(
+        `https://www.googleapis.com/youtube/v3/playlistItems?id=${encodeURIComponent(item.id)}`,
+        { method: 'DELETE', headers: { Authorization: `Bearer ${accessToken}` } }
+      );
+      if (!delRes.ok) {
+        const errText = await delRes.text();
+        throw new Error(`Failed to delete playlistItem ${item.id}: ${errText}`);
+      }
+      removedCount++;
+      console.log(`🧹 Removed ${videoId} from playlist "${pl.snippet?.title}" (item ${item.id})`);
+    }
+  }
+  return removedCount;
+}
+
+async function archiveReplacedVideo(accessToken, videoId) {
+  const removed = await removeVideoFromAllPlaylists(accessToken, videoId);
+  const current = await getVideoDetails(accessToken, videoId);
+  const curTitle = String(current.snippet?.title || '');
+  const prefix = '[ARCHIVED — REPLACED] ';
+  if (!curTitle.startsWith(prefix)) {
+    const nextTitle = (prefix + curTitle).slice(0, 100);
+    await updateVideoMetadata(accessToken, videoId, { title: nextTitle });
+  }
+  if (current.status?.privacyStatus !== 'private') {
+    await setVideoPrivacy(accessToken, videoId, 'private');
+  } else {
+    console.log(`ℹ️  https://youtu.be/${videoId} is already private.`);
+  }
+  console.log(`📦 Archived replaced video ${videoId} (removed from ${removed} playlist(s), prefixed title, set private).`);
+}
+
+async function listCaptions(accessToken, videoId) {
+  const res = await fetch(
+    `https://www.googleapis.com/youtube/v3/captions?part=snippet&videoId=${encodeURIComponent(videoId)}`,
+    { headers: { Authorization: `Bearer ${accessToken}` } }
+  );
+  const data = await res.json();
+  if (!res.ok) throw new Error(`Failed to list captions for ${videoId}: ${JSON.stringify(data)}`);
+  return data.items || [];
+}
+
+async function uploadCaptionTrack(
+  accessToken,
+  { videoId, srtPath, language = 'en-GB', name = 'English (UK)', isDraft = false }
+) {
+  const abs = path.resolve(srtPath);
+  if (!fs.existsSync(abs)) throw new Error(`Caption file not found: ${abs}`);
+  const srtBuf = fs.readFileSync(abs);
+
+  const existingTracks = await listCaptions(accessToken, videoId);
+  const existing = existingTracks.find(
+    (t) =>
+      t.snippet?.trackKind !== 'ASR' &&
+      t.snippet?.language === language &&
+      String(t.snippet?.name || '') === String(name)
+  );
+
+  const payload = existing
+    ? { id: existing.id, snippet: { videoId, language, name, isDraft } }
+    : { snippet: { videoId, language, name, isDraft } };
+
+  const boundary = `----HRHCaptionBoundary${Date.now()}`;
+  const part1 = Buffer.from(
+    `--${boundary}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n${JSON.stringify(payload)}\r\n` +
+      `--${boundary}\r\nContent-Type: application/octet-stream\r\n\r\n`,
+    'utf8'
+  );
+  const part3 = Buffer.from(`\r\n--${boundary}--\r\n`, 'utf8');
+  const body = Buffer.concat([part1, srtBuf, part3]);
+
+  const res = await fetch(
+    'https://www.googleapis.com/upload/youtube/v3/captions?part=snippet&uploadType=multipart',
+    {
+      method: existing ? 'PUT' : 'POST',
+      headers: {
+        Authorization: `Bearer ${accessToken}`,
+        'Content-Type': `multipart/related; boundary=${boundary}`,
+        'Content-Length': String(body.length),
+      },
+      body,
+    }
+  );
+  const data = await res.json();
+  if (!res.ok) throw new Error(`Caption upload failed for ${videoId}: ${JSON.stringify(data)}`);
+  console.log(`💬 Uploaded captions (${language} "${name}") to ${videoId}: ${path.basename(abs)} (captionId=${data.id})`);
+  return data;
 }
 
 async function setThumbnail(accessToken, videoId, imagePath) {
@@ -393,6 +579,7 @@ function parseUploadGuide(guidePath) {
     const fileMatch = block.match(/\*\*File:\*\*\s*`([^`]+)`/);
     if (!fileMatch) continue;
     const thumbMatch = block.match(/\*\*Thumbnail:\*\*\s*`([^`]+)`/);
+    const captionsMatch = block.match(/\*\*Captions \(\.SRT\):\*\*\s*`([^`]+)`/);
     const playlistMatch = block.match(/\*\*Playlist:\*\*\s*`([^`]+)`/);
     const titleMatch = block.match(/\*\*Title:\*\*\s*\r?\n```text\r?\n([\s\S]*?)\r?\n```/);
     const descMatch = block.match(/\*\*(?:Description|Caption \/ Description):\*\*\s*\r?\n```text\r?\n([\s\S]*?)\r?\n```/);
@@ -401,6 +588,7 @@ function parseUploadGuide(guidePath) {
       kind: isShort ? 'short' : 'quick_story',
       file: fileMatch[1].trim(),
       thumbnail: thumbMatch ? thumbMatch[1].trim() : null,
+      captions: captionsMatch ? captionsMatch[1].trim() : null,
       playlist: playlistMatch ? playlistMatch[1].trim() : null,
       title: titleMatch ? titleMatch[1].trim() : fileMatch[1].trim(),
       description: descMatch ? descMatch[1].trim() : '',
@@ -543,8 +731,186 @@ async function fetchChannelAnalytics(accessToken, days = 28) {
   }
 }
 
+const V4_UNIT_PLAYLISTS = {
+  aqa_elizabethan_england: 'AQA GCSE History (8145): Elizabethan England c1568–1603',
+  anglo_saxon_norman: 'AQA GCSE History (8145): Norman England c1066–c1100',
+  gcse_cold_war: 'GCSE History (Edexcel, AQA & OCR): Superpower Relations & Cold War',
+  edexcel_medicine: 'GCSE History (Edexcel & AQA): Medicine in Britain c1250–Present',
+  weimar_nazi_germany: 'GCSE History (Edexcel & AQA): Weimar & Nazi Germany',
+  crime_punishment: 'GCSE History (Edexcel 1HI0): Crime & Punishment in Britain c1000–Present',
+  aqa_america_opportunity: 'AQA GCSE History (8145): America 1920–1973 Opportunity & Inequality',
+};
+
+async function handleUploadV4Shorts(flags) {
+  const defaultIds = SHORTS_CATALOG.filter((s) => s.id !== 'weimar_hitler_1921').map((s) => s.id);
+  const ids = typeof flags.ids === 'string'
+    ? flags.ids.split(',').map((s) => s.trim()).filter(Boolean)
+    : defaultIds;
+  const targets = ids.map((id) => {
+    const found = SHORTS_CATALOG.find((s) => s.id === id);
+    if (!found) throw new Error(`Unknown V4 Short ID "${id}"`);
+    return found;
+  });
+
+  const privacy = typeof flags.privacy === 'string' ? flags.privacy.trim() : 'scheduled';
+  if (!['scheduled', 'unlisted', 'private'].includes(privacy)) {
+    throw new Error(`Invalid --privacy "${privacy}". Use scheduled, unlisted, or private.`);
+  }
+  const timeStr = typeof flags.time === 'string' ? flags.time.trim() : '16:00';
+  const scheduleDates = typeof flags['schedule-dates'] === 'string'
+    ? flags['schedule-dates'].split(',').map((s) => s.trim()).filter(Boolean)
+    : [];
+  if (privacy === 'scheduled') {
+    if (scheduleDates.length !== targets.length) {
+      throw new Error(
+        `--schedule-dates count (${scheduleDates.length}) must match --ids count (${targets.length}) for scheduled uploads.`
+      );
+    }
+    for (const d of scheduleDates) {
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(d)) throw new Error(`Invalid schedule date "${d}" (expected YYYY-MM-DD).`);
+    }
+  }
+
+  const jobs = targets.map((s, idx) => {
+    const outDir = path.join(ROOT, 'exports', 'youtube', s.unitId, s.outFolder);
+    const mp4Path = path.join(outDir, `${s.outFolder}.mp4`);
+    if (!fs.existsSync(mp4Path)) {
+      throw new Error(`Missing compiled V4 Short MP4: ${mp4Path}`);
+    }
+    const publishAt = privacy === 'scheduled' ? buildIsoSchedule(scheduleDates[idx], 0, timeStr) : null;
+    const playlist = V4_UNIT_PLAYLISTS[s.unitId] || null;
+    return { short: s, outDir, mp4Path, publishAt, playlist };
+  });
+
+  console.log(`\n🚀 V4 Shorts Upload Plan (${jobs.length} items, privacy=${privacy}, time=${timeStr} UTC):`);
+  for (const job of jobs) {
+    const mb = (fs.statSync(job.mp4Path).size / (1024 * 1024)).toFixed(1);
+    console.log(
+      `  - ${job.short.id.padEnd(28)} | "${job.short.title}" (${job.short.title.length}c) | ${mb} MiB | ${job.publishAt || privacy} | Playlist: ${job.playlist || 'none'}`
+    );
+  }
+
+  if (flags['dry-run']) {
+    console.log('\n[DRY RUN] No files were uploaded.');
+    return;
+  }
+
+  const token = await getAccessToken();
+  const existingVideos = await listChannelVideos(token, 150);
+  const existingTitles = new Map(
+    existingVideos.map((v) => [String(v.snippet?.title || '').trim().toLowerCase(), v.contentDetails?.videoId || v.snippet?.resourceId?.videoId])
+  );
+  const existingPlaylists = await listPlaylists(token);
+  const playlistCache = new Map(existingPlaylists.map((p) => [p.snippet.title, p.id]));
+
+  const batchReceiptPath = path.join(ROOT, 'exports', 'youtube', 'V4_SHORTS_UPLOAD_RECEIPT.json');
+  const existingReceipt = fs.existsSync(batchReceiptPath)
+    ? JSON.parse(fs.readFileSync(batchReceiptPath, 'utf8'))
+    : { items: [] };
+  const mergedMap = new Map((existingReceipt.items || []).map((x) => [x.id, x]));
+  const writeMergedReceipt = (extra = {}) => {
+    fs.writeFileSync(
+      batchReceiptPath,
+      JSON.stringify(
+        {
+          generatedAt: new Date().toISOString(),
+          engine: 'gcp_chirp3',
+          ...extra,
+          items: [...mergedMap.values()],
+        },
+        null,
+        2
+      ),
+      'utf8'
+    );
+  };
+  let newBatchCount = 0;
+
+  try {
+    for (const job of jobs) {
+      const s = job.short;
+      const dupId = existingTitles.get(s.title.trim().toLowerCase());
+      if (dupId) {
+        console.warn(`⚠️  Skipping "${s.title}" — already uploaded on channel as https://youtu.be/${dupId}`);
+        if (!mergedMap.has(s.id)) {
+          mergedMap.set(s.id, {
+            id: s.id,
+            unitId: s.unitId,
+            format: s.format,
+            videoId: dupId,
+            url: `https://youtu.be/${dupId}`,
+            studioUrl: `https://studio.youtube.com/video/${dupId}/edit`,
+            title: s.title,
+            publishAt: job.publishAt,
+            privacyStatus: 'already_uploaded',
+            playlist: job.playlist,
+            pinnedComment: s.pinnedComment,
+            relatedVideo: s.relatedVideo,
+            mp4File: path.relative(ROOT, job.mp4Path),
+          });
+        }
+        continue;
+      }
+
+      const uploaded = await uploadVideoResumable(token, {
+        filePath: job.mp4Path,
+        title: s.title,
+        description: s.description,
+        privacy,
+        publishAt: job.publishAt,
+      });
+
+      let playlistId = null;
+      if (job.playlist) {
+        playlistId = await ensurePlaylist(token, job.playlist, playlistCache);
+        if (playlistId) await addVideoToPlaylist(token, playlistId, uploaded.id);
+      }
+
+      const entry = {
+        id: s.id,
+        unitId: s.unitId,
+        format: s.format,
+        videoId: uploaded.id,
+        url: `https://youtu.be/${uploaded.id}`,
+        studioUrl: `https://studio.youtube.com/video/${uploaded.id}/edit`,
+        title: s.title,
+        publishAt: job.publishAt,
+        privacyStatus: privacy === 'scheduled' ? 'private' : privacy,
+        playlist: job.playlist,
+        playlistId,
+        pinnedComment: s.pinnedComment,
+        relatedVideo: s.relatedVideo,
+        mp4File: path.relative(ROOT, job.mp4Path),
+      };
+      mergedMap.set(s.id, entry);
+      newBatchCount++;
+
+      fs.writeFileSync(
+        path.join(job.outDir, 'UPLOAD_RECEIPT.json'),
+        JSON.stringify(entry, null, 2),
+        'utf8'
+      );
+      writeMergedReceipt();
+    }
+  } catch (err) {
+    if (newBatchCount > 0 || mergedMap.size > 0) {
+      writeMergedReceipt({ partialError: String(err.message || err) });
+      console.error(`⚠️  Saved partial merged V4 Shorts receipt (${mergedMap.size} items) to ${batchReceiptPath}`);
+    }
+    throw err;
+  }
+
+  writeMergedReceipt();
+  console.log(`\n🎉 V4 Shorts batch upload complete (${newBatchCount} uploaded, ${mergedMap.size} total in receipt)! Receipt -> ${path.relative(ROOT, batchReceiptPath)}`);
+}
+
 async function main() {
   const { flags, positional } = parseArgs(process.argv.slice(2));
+
+  if (flags['upload-v4-shorts']) {
+    await handleUploadV4Shorts(flags);
+    return;
+  }
 
   if (flags.auth) {
     await runAuthFlow();
@@ -619,6 +985,66 @@ async function main() {
     return;
   }
 
+  if (flags['set-privacy']) {
+    const videoId = flags['set-privacy'];
+    const privacy = positional[0];
+    if (!videoId || !privacy) {
+      throw new Error('Usage: node scripts/upload_youtube_api.mjs --set-privacy <videoId> <public|unlisted|private>');
+    }
+    const token = await getAccessToken();
+    await setVideoPrivacy(token, videoId, privacy);
+    return;
+  }
+
+  if (flags['set-schedule']) {
+    const videoId = flags['set-schedule'];
+    const publishAtIso = positional[0];
+    if (!videoId || !publishAtIso || typeof videoId !== 'string') {
+      throw new Error('Usage: node scripts/upload_youtube_api.mjs --set-schedule <videoId> <YYYY-MM-DDTHH:MM:SSZ>');
+    }
+    const token = await getAccessToken();
+    await setVideoSchedule(token, videoId, publishAtIso);
+    return;
+  }
+
+  if (flags['archive-replaced']) {
+    const videoId = flags['archive-replaced'];
+    if (!videoId || typeof videoId !== 'string') {
+      throw new Error('Usage: node scripts/upload_youtube_api.mjs --archive-replaced <videoId>');
+    }
+    const token = await getAccessToken();
+    await archiveReplacedVideo(token, videoId);
+    return;
+  }
+
+  if (flags['list-captions']) {
+    const videoId = flags['list-captions'];
+    if (!videoId || typeof videoId !== 'string') {
+      throw new Error('Usage: node scripts/upload_youtube_api.mjs --list-captions <videoId>');
+    }
+    const token = await getAccessToken();
+    const tracks = await listCaptions(token, videoId);
+    console.log(`\n💬 Caption Tracks for ${videoId} (${tracks.length}):`);
+    for (const t of tracks) {
+      const s = t.snippet || {};
+      console.log(`  - [${t.id}] lang=${s.language} | kind=${s.trackKind} | name="${s.name || ''}" | status=${s.status} | draft=${s.isDraft}`);
+    }
+    return;
+  }
+
+  if (flags['upload-captions']) {
+    const videoId = flags['upload-captions'];
+    const srtPath = positional[0];
+    if (!videoId || typeof videoId !== 'string' || !srtPath) {
+      throw new Error('Usage: node scripts/upload_youtube_api.mjs --upload-captions <videoId> <srtPath> [--language en-GB] [--name "English (UK)"]');
+    }
+    const language = typeof flags.language === 'string' ? flags.language : 'en-GB';
+    const name = typeof flags.name === 'string' ? flags.name : 'English (UK)';
+    const token = await getAccessToken();
+    await uploadCaptionTrack(token, { videoId, srtPath, language, name, isDraft: false });
+    return;
+  }
+
   if (flags['upload-lesson']) {
     const unitId = flags['upload-lesson'];
     const lessonFolder = positional[0];
@@ -666,6 +1092,16 @@ async function main() {
       if (item.thumbnail) {
         await setThumbnail(token, uploaded.id, path.join(lessonDir, item.thumbnail));
       }
+      if (item.captions) {
+        const capPath = path.join(lessonDir, item.captions);
+        if (fs.existsSync(capPath)) {
+          try {
+            await uploadCaptionTrack(token, { videoId: uploaded.id, srtPath: capPath });
+          } catch (capErr) {
+            console.warn(`⚠️  Caption upload skipped for ${uploaded.id} (${capErr.message})`);
+          }
+        }
+      }
       if (item.playlist) {
         const plId = await ensurePlaylist(token, item.playlist, playlistCache);
         if (plId) await addVideoToPlaylist(token, plId, uploaded.id);
@@ -690,6 +1126,9 @@ async function main() {
   node scripts/upload_youtube_api.mjs --auth
   node scripts/upload_youtube_api.mjs --list-playlists
   node scripts/upload_youtube_api.mjs --set-thumbnail <videoId> <imagePath>
+  node scripts/upload_youtube_api.mjs --set-privacy <videoId> <public|unlisted|private>
+  node scripts/upload_youtube_api.mjs --list-captions <videoId>
+  node scripts/upload_youtube_api.mjs --upload-captions <videoId> <srtPath> [--language en-GB] [--name "English (UK)"]
   node scripts/upload_youtube_api.mjs --upload-lesson <unit_id> <lessonFolder> [--start-date YYYY-MM-DD] [--time 16:00] [--privacy scheduled|unlisted|private] [--dry-run]`);
 }
 

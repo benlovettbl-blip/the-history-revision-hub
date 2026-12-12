@@ -1054,7 +1054,7 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
       <style>body{font-family:Georgia,serif;max-width:860px;margin:20px auto;padding:0 16px;color:#181411;}@media print{.no-print{display:none!important;}}</style>
       </head><body>
       <div class="no-print" style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;padding:10px 14px;background:#1c1713;color:#fff;border-radius:8px;font-family:sans-serif;">
-        <span><strong>The History Revision Hub</strong> · GCSE Conflict in the Middle East (1914–1995) Dual-Perspective Chronicle</span>
+        <span><strong>HistoryStep</strong> · GCSE Conflict in the Middle East (1914–1995) Dual-Perspective Chronicle</span>
         <button onclick="window.print()" style="padding:6px 14px;background:#d9a05b;border:none;border-radius:6px;font-weight:800;cursor:pointer;">Print / Save PDF</button>
       </div>
       <h1 style="margin:0 0 4px 0;font-size:18pt;">Courtyard of Two Keys: Dual-Perspective Chronicle (1914–1995)</h1>
@@ -2128,7 +2128,7 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
             <div class="cme-ct-chronicle-brand">
               <span class="cme-ct-chronicle-emblem" aria-hidden="true">📖</span>
               <div class="cme-ct-chronicle-titles">
-                <span class="cme-ct-chronicle-hub">The History Revision Hub</span>
+                <span class="cme-ct-chronicle-hub">HistoryStep</span>
                 <span class="cme-ct-chronicle-sub">Dual-Perspective Historical Chronicle</span>
               </div>
             </div>
@@ -2470,7 +2470,7 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
                 ? `
                 <!-- Dual-Mode Chronicle Cover Screen -->
                 <div class="cme-ct-cover-overlay cc-cover">
-                  <div class="cme-ct-cover-seal">📖 THE HISTORY REVISION HUB • DUAL-PERSPECTIVE HISTORICAL CHRONICLE</div>
+                  <div class="cme-ct-cover-seal">📖 HISTORYSTEP • DUAL-PERSPECTIVE HISTORICAL CHRONICLE</div>
                   <div class="cme-ct-cover-kicker">🕰️ 12 Post-Instruction Chapter Sprints · 10–15 Mins Each · 1914–1995</div>
                   <h2 class="cme-ct-cover-title">Courtyard of Two Keys:<br/>Two Families, One Land</h2>
                   <p class="cme-ct-cover-blurb">
@@ -3806,7 +3806,7 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
       const dbData = PAPER2_CHAPTER_DEBRIEFS[epIdx]?.debrief;
       if (!dbData) return;
       const summaryText = [
-        `The History Revision Hub · Chapter ${ep.chapterNum}: ${ep.title}`,
+        `HistoryStep · Chapter ${ep.chapterNum}: ${ep.title}`,
         `Exam-Safe AO1: ${dbData.examSafeAO1.join(' · ')}`,
         `Do Not Cite (Composite Fiction): ${dbData.doNotCite.join(' · ')}`,
         `Palestinian Lens: ${dbData.divergence.palestinian}`,

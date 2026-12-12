@@ -1,5 +1,5 @@
 /**
- * History Revision Hub — GCSE Weimar and Nazi Germany Master Textbook Engine
+ * HistoryStep — GCSE Weimar and Nazi Germany Master Textbook Engine
  *
  * Compiles companion dual-column Master Revision Guides & Textbooks
  * for Key Topics 1 to 4 using Christine Counsell 4-Act enquiries.
@@ -2125,7 +2125,7 @@ async function buildPublisherTextbookHtml(targetKt = 'kt1') {
 
       <!-- 5. COVER FOOTER (Strict Institutional Neutrality) -->
       <div class="cover-footer">
-        <span>The History Revision Hub &bull; GCSE History Department</span>
+        <span>HistoryStep &bull; GCSE History Department</span>
         <span>Key Topic ${coverConfig.topicNumber} Master Textbook &bull; Page 1</span>
       </div>
 
@@ -2262,7 +2262,7 @@ async function buildPublisherTextbookHtml(targetKt = 'kt1') {
       </div>
 
       <div class="cover-footer" style="margin-top: 4px;">
-        <span>The History Revision Hub &bull; GCSE History Department</span>
+        <span>HistoryStep &bull; GCSE History Department</span>
         <span>Key Topic ${coverConfig.topicNumber} Master Textbook Complete &bull; Page 10</span>
       </div>
 

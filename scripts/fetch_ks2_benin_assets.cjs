@@ -22,7 +22,7 @@ const UNIT_DIR = path.join(ROOT, 'units', 'ks2_kingdom_of_benin', 'assets');
 fs.mkdirSync(PUB_DIR, { recursive: true });
 fs.mkdirSync(UNIT_DIR, { recursive: true });
 
-const UA = 'TheHistoryRevisionHub/1.0 (https://historyrevisionhub.co.uk; contact@historyrevisionhub.co.uk)';
+const UA = 'TheHistoryRevisionHub/1.0 (https://historystep.co.uk; contact@historystep.co.uk)';
 
 // [targetFile, candidateTitlesOrQueries, minWidth, requireLandscape]
 const ASSET_PLAN = [
@@ -723,12 +723,12 @@ const cleanHtml = (s) =>
     'benin_west_africa_edo_map_ks2.png': {
       title: 'Map of the Kingdom of Benin (Edo), Iya Earthworks, Rainforest Belt, Ife, Gwato Port and Trade Routes (c. AD 900–1897)',
       date: '2026 (Historical Map: c. AD 900–1897)',
-      creator: 'The History Revision Hub Cartography Studio',
-      repository: 'The History Revision Hub Original Digital Cartography',
+      creator: 'HistoryStep Cartography Studio',
+      repository: 'HistoryStep Original Digital Cartography',
       accession_id: 'HRH-MAP-KS2-BENIN-01',
       rights_status: 'Original In-House Studio Creation — 100% Commercial Copyright Cleared',
       commercial_use_permitted: true,
-      source_url: 'https://historyrevisionhub.co.uk',
+      source_url: 'https://historystep.co.uk',
     },
   };
 

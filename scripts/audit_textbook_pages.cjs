@@ -1,5 +1,5 @@
 /**
- * History Revision Hub — Automated Course Textbook Page & Gap Audit Engine
+ * HistoryStep — Automated Course Textbook Page & Gap Audit Engine
  *
  * Automatically inspects publisher-standard 12-page course textbooks (KT1, KT2, KT3)
  * for page budget compliance:
@@ -244,7 +244,7 @@ async function runAudit() {
   const doSnap = process.argv.includes('--snap') ? 'all' : false;
 
   console.log('\n===============================================================');
-  console.log('📚 History Revision Hub — Automated Textbook Page & Gap Auditor');
+  console.log('📚 HistoryStep — Automated Textbook Page & Gap Auditor');
   console.log(`   Target: [${target.toUpperCase()}] | Strict: ${isStrict}`);
   console.log('===============================================================\n');
 

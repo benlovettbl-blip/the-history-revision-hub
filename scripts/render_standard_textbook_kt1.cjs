@@ -1,5 +1,5 @@
 /**
- * History Revision Hub — Publisher-Level Standard Textbook Engine
+ * HistoryStep — Publisher-Level Standard Textbook Engine
  *
  * Target: units/cme_new (Key Topic 1: The Creation of the State of Israel, 1945–1956)
  * Output: public/pdfs/cme_new_textbook_KT1.pdf
@@ -160,7 +160,7 @@ async function buildPublisherTextbookHtmlKT1() {
   const coverBase64 = getBase64Image('images/cme_bengurion_declaration_1948.jpg');
 
   // Generate high-contrast QR Code for Key Topic 1 interactive quiz & flashcards
-  const quizUrl = 'https://historyrevisionhub.co.uk/?unit=cme_new&quiz=true&lesson=1';
+  const quizUrl = 'https://historystep.co.uk/?unit=cme_new&quiz=true&lesson=1';
   const qrDataUrl = await QRCode.toDataURL(quizUrl, {
     width: 140,
     margin: 1,
@@ -804,7 +804,7 @@ async function buildPublisherTextbookHtmlKT1() {
       <div style="border-bottom: 2px solid #000000; padding-bottom: 2px; margin-bottom: 4px;" data-department-name="The History Department">
         <div style="display: flex; justify-content: space-between; align-items: baseline;">
           <span class="school-brand-target" style="font-family: 'Inter', sans-serif; font-size: 11pt; font-weight: 900; letter-spacing: 2px; text-transform: uppercase;">The History Department</span>
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; letter-spacing: 1px; text-transform: uppercase;">GCSE History Revision Hub &bull; Course Textbook</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; letter-spacing: 1px; text-transform: uppercase;">GCSE HistoryStep &bull; Course Textbook</span>
         </div>
         <div style="display: flex; justify-content: space-between; align-items: baseline; margin-top: 1px; border-top: 1px solid #000; padding-top: 2px;">
           <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 800; letter-spacing: 0.5px; text-transform: uppercase; color: #222;">
@@ -1134,7 +1134,7 @@ async function buildPublisherTextbookHtmlKT1() {
     </div>
 
     <div class="running-footer">
-      <span>The History Revision Hub &bull; GCSE History Student Textbook</span>
+      <span>HistoryStep &bull; GCSE History Student Textbook</span>
       <span>Page 2 of 12</span>
     </div>
   </div>
@@ -1274,7 +1274,7 @@ async function buildPublisherTextbookHtmlKT1() {
     </div>
 
     <div class="running-footer">
-      <span>The History Revision Hub &bull; GCSE History Student Textbook</span>
+      <span>HistoryStep &bull; GCSE History Student Textbook</span>
       <span>Page 3 of 12</span>
     </div>
   </div>
@@ -1378,7 +1378,7 @@ async function buildPublisherTextbookHtmlKT1() {
     </div>
 
     <div class="running-footer">
-      <span>The History Revision Hub &bull; GCSE History Student Textbook</span>
+      <span>HistoryStep &bull; GCSE History Student Textbook</span>
       <span>Page 4 of 12</span>
     </div>
   </div>
@@ -1518,7 +1518,7 @@ async function buildPublisherTextbookHtmlKT1() {
     </div>
 
     <div class="running-footer">
-      <span>The History Revision Hub &bull; GCSE History Student Textbook</span>
+      <span>HistoryStep &bull; GCSE History Student Textbook</span>
       <span>Page 5 of 12</span>
     </div>
   </div>
@@ -1632,7 +1632,7 @@ async function buildPublisherTextbookHtmlKT1() {
     </div>
 
     <div class="running-footer">
-      <span>The History Revision Hub &bull; GCSE History Student Textbook</span>
+      <span>HistoryStep &bull; GCSE History Student Textbook</span>
       <span>Page 6 of 12</span>
     </div>
   </div>
@@ -1753,7 +1753,7 @@ async function buildPublisherTextbookHtmlKT1() {
     </div>
 
     <div class="running-footer">
-      <span>The History Revision Hub &bull; GCSE History Student Textbook</span>
+      <span>HistoryStep &bull; GCSE History Student Textbook</span>
       <span>Page 7 of 12</span>
     </div>
   </div>
@@ -1867,7 +1867,7 @@ async function buildPublisherTextbookHtmlKT1() {
     </div>
 
     <div class="running-footer">
-      <span>The History Revision Hub &bull; GCSE History Student Textbook</span>
+      <span>HistoryStep &bull; GCSE History Student Textbook</span>
       <span>Page 8 of 12</span>
     </div>
   </div>
@@ -2007,7 +2007,7 @@ async function buildPublisherTextbookHtmlKT1() {
     </div>
 
     <div class="running-footer">
-      <span>The History Revision Hub &bull; GCSE History Student Textbook</span>
+      <span>HistoryStep &bull; GCSE History Student Textbook</span>
       <span>Page 9 of 12</span>
     </div>
   </div>
@@ -2121,7 +2121,7 @@ async function buildPublisherTextbookHtmlKT1() {
     </div>
 
     <div class="running-footer">
-      <span>The History Revision Hub &bull; GCSE History Student Textbook</span>
+      <span>HistoryStep &bull; GCSE History Student Textbook</span>
       <span>Page 10 of 12</span>
     </div>
   </div>
@@ -2261,7 +2261,7 @@ async function buildPublisherTextbookHtmlKT1() {
     </div>
 
     <div class="running-footer">
-      <span>The History Revision Hub &bull; GCSE History Student Textbook</span>
+      <span>HistoryStep &bull; GCSE History Student Textbook</span>
       <span>Page 11 of 12</span>
     </div>
   </div>
@@ -2276,7 +2276,7 @@ async function buildPublisherTextbookHtmlKT1() {
       <div style="border-bottom: 2px solid #000000; padding-bottom: 2px; margin-bottom: 4px;" data-department-name="The History Department">
         <div style="display: flex; justify-content: space-between; align-items: baseline;">
           <span class="school-brand-target" style="font-family: 'Inter', sans-serif; font-size: 11pt; font-weight: 900; letter-spacing: 2px; text-transform: uppercase;">The History Department</span>
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; letter-spacing: 1px; text-transform: uppercase;">GCSE History Revision Hub &bull; Specification Review</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; letter-spacing: 1px; text-transform: uppercase;">GCSE HistoryStep &bull; Specification Review</span>
         </div>
         <div style="display: flex; justify-content: space-between; align-items: baseline; margin-top: 1px; border-top: 1px solid #000; padding-top: 2px;">
           <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 800; letter-spacing: 0.5px; text-transform: uppercase; color: #222;">

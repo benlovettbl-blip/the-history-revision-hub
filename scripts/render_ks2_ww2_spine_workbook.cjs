@@ -479,7 +479,7 @@ function renderPrimaryWideNotesPage(pageNum, title, quip) {
 function buildSpineWorkbookHtml(unitData) {
   const lessons = unitData.lessons || [];
   const heroB64 = getBase64Image('/units/ks2_ww2/assets/banner_unit_hero.jpg');
-  const hubQrSvg = generateQrSvg('https://historyrevisionhub.co.uk/?view=lessons&unit=ks2_ww2');
+  const hubQrSvg = generateQrSvg('https://historystep.co.uk/?view=lessons&unit=ks2_ww2');
 
   // Build 2-column 11-Enquiry PLC table rows (6 rows: L1|L7, L2|L8, L3|L9, L4|L10, L5|L11, L6|Summary)
   const leftLessons = lessons.slice(0, 6);
@@ -1002,7 +1002,7 @@ function buildSpineWorkbookHtml(unitData) {
         </table>
       </div>
 
-      ${renderFooterStrip(1, 'The History Revision Hub • Independent Primary & KS3-Bridge Curriculum Publication')}
+      ${renderFooterStrip(1, 'HistoryStep • Independent Primary & KS3-Bridge Curriculum Publication')}
     </div>
   </div>
 `;
@@ -1099,7 +1099,7 @@ function buildSpineWorkbookHtml(unitData) {
     keyStageBadge: 'KEY STAGE 2 HISTORY &bull; YEARS 5–6',
     pagePadding: '9mm 11mm 8.5mm 11mm',
     checkpoints: markingCheckpoints,
-    footerQuip: 'The History Revision Hub • KS2 World War II Structured Spine Workbook • Independent Curriculum Resource',
+    footerQuip: 'HistoryStep • KS2 World War II Structured Spine Workbook • Independent Curriculum Resource',
     renderFooterStrip: (p, q) => renderFooterStrip(p, q),
   });
   html += '\n</body>\n</html>';

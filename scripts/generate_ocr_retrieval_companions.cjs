@@ -21,7 +21,7 @@ if (require.main === module && !process.env.ALLOW_LEGACY_COMPANION) {
  *   - Strict 16-page physical PDF output verified via `pdf-parse` (`numpages === 16`).
  *   - 120 questions per course (10 per lesson, 2 per Stage 1–5) pulled directly from `data/<unit>.json`.
  *   - 3-Tier Cognitive Progression pips (▸ Core, ▸▸ Causal, ▸▸▸ Synoptic).
- *   - 100% Institutional Neutrality (`data-department-name`, `historyrevisionhub.co.uk` QR codes, OCR Non-Endorsement Notice).
+ *   - 100% Institutional Neutrality (`data-department-name`, `historystep.co.uk` QR codes, OCR Non-Endorsement Notice).
  */
 
 const fs = require('fs');
@@ -211,7 +211,7 @@ function buildQuizData(cfg) {
 }
 
 function renderLessonQuestionPage(cfg, lesson, pageNum) {
-  const qrUrl = `https://historyrevisionhub.co.uk/?view=lessons&unit=${cfg.unitId}&lesson=${encodeURIComponent(lesson.slug)}`;
+  const qrUrl = `https://historystep.co.uk/?view=lessons&unit=${cfg.unitId}&lesson=${encodeURIComponent(lesson.slug)}`;
   const qrSvg = generateQrSvg(qrUrl);
 
   const questionsHtml = lesson.questions
@@ -497,7 +497,7 @@ function generateCompanionHtml(cfg, quizData) {
 <body>
   <div class="a4-page page-container cover-page" id="page-1">
     <div class="cover-top-banner" data-department-name="The History Department">
-      <span class="school-brand-target">The History Department</span> &bull; THE HISTORY REVISION HUB
+      <span class="school-brand-target">The History Department</span> &bull; HISTORYSTEP
     </div>
     <h1 class="cover-title">${esc(cfg.title)}</h1>
     <div class="cover-subtitle">${esc(cfg.specSubtitle)}</div>

@@ -116,11 +116,11 @@ const repoLookup = {
     rights_tier: "Public Domain (Martyrology Woodcut)"
   },
   "/images/eee/kt1/eee_map_l3_catholic_strongholds_mary_scots_1569_87.svg": {
-    creator: "The History Revision Hub Cartographic Studio (d3-geo / Natural Earth 1:10m)",
+    creator: "HistoryStep Cartographic Studio (d3-geo / Natural Earth 1:10m)",
     date: "2026",
-    archive: "The History Revision Hub Archival Cartography Series",
+    archive: "HistoryStep Archival Cartography Series",
     catalog_id: "HUB-GIS-EEE-L3C",
-    catalog_url: "https://historyrevisionhub.co.uk",
+    catalog_url: "https://historystep.co.uk",
     rights_tier: "Platform Exclusive Archival Asset (Original d3-geo / Natural Earth Public Domain Vector Cartography)"
   },
   "/units/eee/assets/portraits/campion.jpg": {
@@ -316,11 +316,11 @@ const repoLookup = {
     rights_tier: "Public Domain"
   },
   "/images/spanish_armada_1588_route_battle_map.jpg": {
-    creator: "The History Revision Hub Cartographic Studio",
+    creator: "HistoryStep Cartographic Studio",
     date: "2026",
-    archive: "The History Revision Hub Archival Cartography Series",
+    archive: "HistoryStep Archival Cartography Series",
     catalog_id: "ARC-MAP-1588",
-    catalog_url: "https://historyrevisionhub.co.uk",
+    catalog_url: "https://historystep.co.uk",
     rights_tier: "Platform Exclusive Archival Asset"
   },
   "/images/the_duke_of_medina_sidonia.jpg": {

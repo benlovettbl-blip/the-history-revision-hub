@@ -148,7 +148,7 @@ function buildMarkSchemeHtml(era) {
     </div>
     <div style="text-align: right;">
       <div style="font-size: 8.8pt; font-weight: 900; color: #0f284e; text-transform: uppercase;"><span class="school-brand-target">The History Department</span></div>
-      <div style="font-size: 7.0pt; color: #475569; font-weight: 700;">The History Revision Hub</div>
+      <div style="font-size: 7.0pt; color: #475569; font-weight: 700;">HistoryStep</div>
     </div>
   </div>
 
@@ -242,7 +242,7 @@ async function main() {
         printBackground: true,
         displayHeaderFooter: true,
         headerTemplate: '<div></div>',
-        footerTemplate: `<div style="width:100%; font-family:Inter,sans-serif; font-size:7pt; color:#64748b; padding:0 11mm; display:flex; justify-content:space-between;"><span>The History Revision Hub &bull; Part ${era.partNum} Teacher Mark Scheme (Independent Practice Resource &bull; Not endorsed by AQA)</span><span>Page <span class="pageNumber"></span> of <span class="totalPages"></span></span></div>`,
+        footerTemplate: `<div style="width:100%; font-family:Inter,sans-serif; font-size:7pt; color:#64748b; padding:0 11mm; display:flex; justify-content:space-between;"><span>HistoryStep &bull; Part ${era.partNum} Teacher Mark Scheme (Independent Practice Resource &bull; Not endorsed by AQA)</span><span>Page <span class="pageNumber"></span> of <span class="totalPages"></span></span></div>`,
         margin: { top: '12mm', right: '11mm', bottom: '15mm', left: '11mm' },
       });
       await page.close();

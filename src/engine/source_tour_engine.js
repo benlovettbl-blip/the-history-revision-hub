@@ -1,5 +1,5 @@
 /**
- * Guided Documentary Source Tour Engine — The History Revision Hub
+ * Guided Documentary Source Tour Engine — HistoryStep
  *
  * Brings iconic primary sources, lesson banners, and cameo portraits to life with
  * 100% authentic museum photography, smooth GPU-accelerated camera panning/zooming,

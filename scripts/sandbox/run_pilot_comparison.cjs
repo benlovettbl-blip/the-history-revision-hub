@@ -1,5 +1,5 @@
 /**
- * History Revision Hub — Sandbox Pilot Comparison Runner
+ * HistoryStep — Sandbox Pilot Comparison Runner
  *
  * Runs the universal KS3 engine on Year 8 Early Modern World data and compares
  * the output against the frozen production gold standard.
@@ -141,7 +141,7 @@ const pilotConfig = {
       trajectory: 'Triangular Trade → The Brookes → Maroons & Nanny (L7, L8)',
     },
   ],
-  hubUrl: 'https://historyrevisionhub.co.uk/?unit=early_modern_world',
+  hubUrl: 'https://historystep.co.uk/?unit=early_modern_world',
   milestones: timelineMilestones,
   lessons: lessonConfigs.map((cfg, i) => {
     const subLabels = [

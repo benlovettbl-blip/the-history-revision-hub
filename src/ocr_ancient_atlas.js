@@ -815,7 +815,7 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all') {
 
     // Esri World Physical Map: gorgeous ancient-world physical geography with ZERO modern political borders/cities!
     L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Physical_Map/MapServer/tile/{z}/{y}/{x}', {
-      attribution: 'Terrain: Esri World Physical • Classical overlays: The History Revision Hub',
+      attribution: 'Terrain: Esri World Physical • Classical overlays: HistoryStep',
       maxZoom: 8,
       minZoom: 3,
     }).addTo(map);

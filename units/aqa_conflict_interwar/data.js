@@ -1881,7 +1881,10 @@ window.UNIT_DATA = {
             "summary": "Home electorates and ruined Europe made easy peace impossible."
           }
         ]
-      }
+      },
+      "prologue": "At eleven on the morning of 11 November 1918, the guns fell silent across a shattered Europe mourning ten million dead soldiers. Two months later, three victorious leaders met in Paris with clashing ideas on whether Germany should be punished, rebuilt, or forgiven.",
+      "prologue_audio": "/audio/lessons/aqa_conflict_interwar/lesson_1_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_2",
@@ -3419,7 +3422,10 @@ window.UNIT_DATA = {
           "publish_at": "2026-12-27T18:00:00Z",
           "channel": "The History Revision Hub"
         }
-      ]
+      ],
+      "prologue": "On 28 June 1919, two German ministers stepped inside the glittering Hall of Mirrors where France had been humiliated forty-eight years earlier. Shut out of negotiations, Berlin’s delegates were handed 440 finished clauses that would test whether a forced settlement could buy lasting peace.",
+      "prologue_audio": "/audio/lessons/aqa_conflict_interwar/lesson_2_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_3",
@@ -4918,7 +4924,10 @@ window.UNIT_DATA = {
             "summary": "Left 3m Sudeten Germans and Hungarians under foreign rule."
           }
         ]
-      }
+      },
+      "prologue": "Across Germany, news of the 1919 settlement ignited street protests, naval scuttling at Scapa Flow, and venomous legends blaming democratic leaders for betrayal. Far from calming Europe, bitter arguments over unpaid bills and disputed borders soon pushed the fragile peace toward fresh upheaval.",
+      "prologue_audio": "/audio/lessons/aqa_conflict_interwar/lesson_3_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_4",
@@ -6441,7 +6450,10 @@ window.UNIT_DATA = {
             "summary": "Dawes and Locarno proved peace worked until the Crash."
           }
         ]
-      }
+      },
+      "prologue": "Before the ink on the 1919 settlement had even dried, economists and politicians were fiercely arguing over whether the peacemakers had saved Europe or doomed it. Comparing Treasury warnings of economic ruin with Germany’s own harsh wartime treaties exposes a debate that still divides opinion.",
+      "prologue_audio": "/audio/lessons/aqa_conflict_interwar/lesson_4_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_5",
@@ -7944,7 +7956,10 @@ window.UNIT_DATA = {
             "summary": "Made Geneva look like a biased Anglo-French victors’ club."
           }
         ]
-      }
+      },
+      "prologue": "In January 1920, diplomats from forty-two nations gathered beside Lake Geneva to launch an unprecedented experiment in world peace. Built around collective security and open law rather than secret alliances, this bold new institution faced immediate tests of whether noble promises could command real power.",
+      "prologue_audio": "/audio/lessons/aqa_conflict_interwar/lesson_5_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_6",
@@ -9468,7 +9483,10 @@ window.UNIT_DATA = {
             "summary": "Swift triumph—yet exposed double standards after Corfu."
           }
         ]
-      }
+      },
+      "prologue": "Entering the 1920s, Geneva’s new peacekeepers hoped international law could settle border quarrels before guns spoke. Whenever rival states accepted calm arbitration, diplomacy worked remarkably well, yet major powers soon tested whether the Council dared defend justice against its own allies.",
+      "prologue_audio": "/audio/lessons/aqa_conflict_interwar/lesson_6_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_7",
@@ -10943,7 +10961,10 @@ window.UNIT_DATA = {
             "summary": "Great powers solved deals privately instead of strengthening Geneva."
           }
         ]
-      }
+      },
+      "prologue": "By 1925, bitter wartime rivalries across Western Europe appeared to soften as diplomats forged landmark border agreements outside Geneva. Yet when global economic collapse struck four years later, Europe quickly discovered whether those hopeful pledges rested on solid trust or thin illusions.",
+      "prologue_audio": "/audio/lessons/aqa_conflict_interwar/lesson_7_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_8",
@@ -12460,7 +12481,10 @@ window.UNIT_DATA = {
             "summary": "Underlying flaws guaranteed sanctions would always fail."
           }
         ]
-      }
+      },
+      "prologue": "In September 1931, depression-hit Japan staged a railway explosion in north-east China to justify seizing the rich province of Manchuria. Far from Geneva and lacking an army, the world’s peacekeepers faced an open challenge by a great power that could break collective security.",
+      "prologue_audio": "/audio/lessons/aqa_conflict_interwar/lesson_8_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_9",
@@ -13947,7 +13971,10 @@ window.UNIT_DATA = {
             "summary": "90% legal vote gave Hitler coal and massive momentum."
           }
         ]
-      }
+      },
+      "prologue": "When Adolf Hitler became German Chancellor in January 1933, his ambitions to shatter Versailles and expand eastward were already printed in Mein Kampf. Commanding only a tiny, restricted army at first, he began testing how far cautious neighbours would let him dismantle Europe’s borders.",
+      "prologue_audio": "/audio/lessons/aqa_conflict_interwar/lesson_9_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_10",
@@ -15444,7 +15471,10 @@ window.UNIT_DATA = {
             "summary": "Targeted a democracy allied to France and the USSR."
           }
         ]
-      }
+      },
+      "prologue": "When civil war tore Spain apart in July 1936, Britain and France stood cautiously aside while Europe’s fascist dictators poured tanks and bombers into the fight. Forged in Spanish skies, new authoritarian alliances soon turned their sights toward redrawing the map of Central Europe.",
+      "prologue_audio": "/audio/lessons/aqa_conflict_interwar/lesson_10_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_11",
@@ -16928,7 +16958,10 @@ window.UNIT_DATA = {
             "summary": "Reasonable amid WWI grief, until Prague proved Hitler lied."
           }
         ]
-      }
+      },
+      "prologue": "Becoming British Prime Minister in May 1937, Neville Chamberlain faced an unready military, reluctant Dominions, and public dread of bombers flattening cities. Convinced limited concessions could still preserve peace, he staked Europe’s future on trusting a dictator whose critics warned he would never stop.",
+      "prologue_audio": "/audio/lessons/aqa_conflict_interwar/lesson_11_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_12",
@@ -18444,7 +18477,10 @@ window.UNIT_DATA = {
             "summary": "Unfair 1919 Polish Corridor + dead collective security."
           }
         ]
-      }
+      },
+      "prologue": "In March 1939, Britain and France finally drew a red line by promising to fight if Hitler attacked Poland. Separated from Warsaw by hundreds of miles, London and Paris raced against Berlin to woo Moscow’s decisive Red Army before Europe plunged over the brink.",
+      "prologue_audio": "/audio/lessons/aqa_conflict_interwar/lesson_12_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     }
   ]
 };

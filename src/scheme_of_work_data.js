@@ -1,5 +1,5 @@
 /**
- * History Revision Hub — Schemes of Work Data Manifest
+ * HistoryStep — Schemes of Work Data Manifest
  *
  * Provides structured syllabus matrices and enquiry data for the interactive
  * Department Portal & Disciplinary Operations Command Center.
@@ -6003,6 +6003,242 @@ export const SCHEMES_OF_WORK_DATA = {
           "Scarman Report & Later Reform"
         ],
         "examFocus": "AQA Paper 2A AQA Paper 2A Q2 Significance (8m) • AQA Paper 2A AQA Paper 2A Q4 Factor Essay (16m + 4 SPaG)"
+      }
+    ]
+  },
+  "aqa_migration_empires": {
+    "unitId": "aqa_migration_empires",
+    "yearGroup": "GCSE (9–1)",
+    "keyStage": "GCSE",
+    "unitTitle": "Britain: Migration, empires and the people: c790 to the present day",
+    "specCode": "AQA Paper 2 Sec A (8145/2A/C)",
+    "overarchingEnquiry": "How and why did migration, empires, and Britain’s global identity change across 1,200 years from c790 to the present day?",
+    "textbookPdf": "/pdfs/aqa_migration_empires_textbook_part1.pdf",
+    "workbookPdf": "/pdfs/aqa_migration_empires_pupil_workbook_part1.pdf",
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "Invasion: Vikings, Danelaw and Alfred’s Wessex (c790–954)",
+        "enquiryQuestion": "Why did Viking raids turn into permanent settlement, and how did Alfred’s Wessex reshape England?",
+        "keyTopic": "Part 1: Conquered and conquerors",
+        "stages": [
+          "Coastal Raids and Longships",
+          "Land Hunger and Conquest",
+          "Alfred Survives the Crisis",
+          "The Danelaw and Burhs",
+          "Jorvik and English Unity"
+        ],
+        "examFocus": "AQA Paper 2A Q1: AO3 (8 marks): Utility of content + provenance/context. • AQA Paper 2A Q2: AO1 (2 marks) + AO2 (6 marks): Short-term and long-term significance."
+      },
+      {
+        "num": 2,
+        "title": "North Sea Empire & Norman Kingdom: Cnut, Emma and 1066 (1002–1087)",
+        "enquiryQuestion": "Why was eleventh-century England pulled between a Scandinavian North Sea Empire and a Norman Kingdom?",
+        "keyTopic": "Part 1: Conquered and conquerors",
+        "stages": [
+          "Cnut and North Sea Empire",
+          "Emma of Normandy’s Bridge",
+          "1066: Stamford Bridge to Hastings",
+          "Norman Conquest and French Ties",
+          "Domesday and New Migrants"
+        ],
+        "examFocus": "AQA Paper 2A Q1: AO3 (8 marks): Content + provenance + contextual knowledge. • AQA Paper 2A Q3: AO1 (4 marks) + AO2 (4 marks): Two explicit second-order comparisons."
+      },
+      {
+        "num": 3,
+        "title": "The Angevin Empire, Ireland and Losses Under King John (1154–1216)",
+        "enquiryQuestion": "How did the Angevin Empire stretch from Scotland to Spain, and why did losing it transform Britain?",
+        "keyTopic": "Part 1: Conquered and conquerors",
+        "stages": [
+          "Henry II and Angevin Reach",
+          "Cross-Channel Trade and Finance",
+          "Anglo-Norman Invasion of Ireland",
+          "Loss of Normandy and Bouvines",
+          "Magna Carta and Looking Inward"
+        ],
+        "examFocus": "AQA Paper 2A Q1: AO3 (8 marks): Content + provenance + contextual knowledge. • AQA Paper 2A Q2: AO1 (2 marks) + AO2 (6 marks): Short-term and long-term impact."
+      },
+      {
+        "num": 4,
+        "title": "The Birth of English Identity: The Hundred Years’ War (1337–1453)",
+        "enquiryQuestion": "Why did England fight the Hundred Years’ War, and how did defeat spark the birth of English identity?",
+        "keyTopic": "Part 1: Conquered and conquerors",
+        "stages": [
+          "Wool Trade, Crécy and Calais",
+          "Henry V and Agincourt (1415)",
+          "Joan of Arc and 1453 Defeat",
+          "Parliament and English Cloth",
+          "Language and English Nationhood"
+        ],
+        "examFocus": "AQA Paper 2A Q4: AO1 (8m) + AO2 (8m) + SPaG (4m): Weighing 7 spec factors across multiple Part 1 topics."
+      },
+      {
+        "num": 5,
+        "title": "Sugar and the Caribbean: Piracy, John Hawkins and the Slave Trade (c1550–1750)",
+        "enquiryQuestion": "How did Tudor piracy turn into the Barbados sugar economy and Britain’s slave trade?",
+        "keyTopic": "Part 2: Looking west",
+        "stages": [
+          "Piracy and John Hawkins (1562)",
+          "Sugar Settlements in Barbados",
+          "Middle Passage and Resistance",
+          "Economic Impact on British Ports",
+          "Sugar, Diet and Black Britain"
+        ],
+        "examFocus": "AQA Paper 2A Q1: AO3 (8 marks): Content + provenance + contextual knowledge. • AQA Paper 2A Q2: AO1 (2 marks) + AO2 (6 marks): Short-term and long-term impact."
+      },
+      {
+        "num": 6,
+        "title": "Colonisation in North America: Raleigh, Jamestown and the Pilgrim Fathers (1584–c1750)",
+        "enquiryQuestion": "Why did early North American colonies nearly fail, and how did commodities and migrants make them thrive?",
+        "keyTopic": "Part 2: Looking west",
+        "stages": [
+          "Raleigh and Roanoke’s Failure",
+          "Jamestown and Chief Powhatan",
+          "Tobacco and Trade Commodities",
+          "Pilgrim Fathers and Massachusetts",
+          "Indentured Servants to Slavery"
+        ],
+        "examFocus": "AQA Paper 2A Q1: AO3 (8 marks): Content + provenance + contextual knowledge. • AQA Paper 2A Q3: AO1 (4 marks) + AO2 (4 marks): Two explicit second-order comparisons."
+      },
+      {
+        "num": 7,
+        "title": "The War of Independence and Loss of the American Colonies (1754–1783)",
+        "enquiryQuestion": "Why did Britain lose the American War of Independence, and did 1783 destroy British imperial power?",
+        "keyTopic": "Part 2: Looking west",
+        "stages": [
+          "Debt, Stamp Act and Proclamation",
+          "Boston Outrage and Thomas Paine",
+          "Saratoga Brings In France (1777)",
+          "Loyalists and Yorktown Defeat (1781)",
+          "1783 Peace and Empire’s Second Act"
+        ],
+        "examFocus": "AQA Paper 2A Q1: AO3 (8 marks): Content + provenance + contextual knowledge. • AQA Paper 2A Q2: AO1 (2 marks) + AO2 (6 marks): Short-term and long-term impact."
+      },
+      {
+        "num": 8,
+        "title": "Migrants to and from Britain: Huguenots, Ulster Plantations and Highland Clearances (c1600–c1815)",
+        "enquiryQuestion": "Why did early modern migrants enter Britain, settle Ulster, and leave the Scottish Highlands?",
+        "keyTopic": "Part 2: Looking west",
+        "stages": [
+          "1685 Huguenot Flight to Britain",
+          "Spitalfields Silk and Finance",
+          "The Ulster Plantations (1609)",
+          "Culloden Breaks Highland Clans",
+          "Highland Clearances and Sheep"
+        ],
+        "examFocus": "AQA Paper 2A Q4: AO1 (8m) + AO2 (8m) + SPaG (4m): Cross-era thematic essay comparing >= 2 Parts."
+      },
+      {
+        "num": 9,
+        "title": "Expansion in India: The East India Company, Robert Clive and Warren Hastings (1600–1856)",
+        "enquiryQuestion": "How did the East India Company build an Indian empire under Robert Clive and Warren Hastings?",
+        "keyTopic": "Part 3: Expansion and empire",
+        "stages": [
+          "East India Company Forts & Sepoys",
+          "Robert Clive and Plassey (1757)",
+          "Warren Hastings and Nabob Scandals",
+          "India Act and Subsidiary Alliances",
+          "Economic Shift: Dhaka to Lancashire"
+        ],
+        "examFocus": "AQA Paper 2A Q1: AO3 (8 marks): Content + provenance + contextual knowledge. • AQA Paper 2A Q3: AO1 (4 marks) + AO2 (4 marks): Two explicit second-order comparisons."
+      },
+      {
+        "num": 10,
+        "title": "The Indian Rebellion (1857): Causes, Impact and the British Raj (1848–1900)",
+        "enquiryQuestion": "What caused the 1857 Indian Rebellion, and how did crushing it transform British rule in India?",
+        "keyTopic": "Part 3: Expansion and empire",
+        "stages": [
+          "Dalhousie and Deep Grievances",
+          "Enfield Cartridges and Meerut (1857)",
+          "Rani Lakshmibai and Bloody War",
+          "Queen Victoria’s 1858 British Raj",
+          "Railways, Famines and 1885 Congress"
+        ],
+        "examFocus": "AQA Paper 2A Q1: AO3 (8 marks): Content + provenance + contextual knowledge. • AQA Paper 2A Q2: AO1 (2 marks) + AO2 (6 marks): Short-term and long-term impact."
+      },
+      {
+        "num": 11,
+        "title": "Expansion in Africa: Scramble, Cecil Rhodes, the Boer War and Propaganda (c1800–1902)",
+        "enquiryQuestion": "Why did Britain join the Scramble for Africa, and how did the Boer War shatter imperial confidence?",
+        "keyTopic": "Part 3: Expansion and empire",
+        "stages": [
+          "Trade, Egypt and Suez (1869–82)",
+          "Berlin Conference & Scramble (1884)",
+          "Cecil Rhodes and South African Gold",
+          "The Boer War (1899–1902) Crisis",
+          "Social Darwinism & Propaganda"
+        ],
+        "examFocus": "AQA Paper 2A Q1: AO3 (8 marks): Content + provenance + contextual knowledge. • AQA Paper 2A Q3: AO1 (4 marks) + AO2 (4 marks): Two explicit second-order comparisons."
+      },
+      {
+        "num": 12,
+        "title": "Victorian Migration: Irish, Jewish, Convict Transportation and Asians in Africa (c1800–1905)",
+        "enquiryQuestion": "Why did millions migrate within Britain, flood into Victorian cities, or sail across the Empire after 1800?",
+        "keyTopic": "Part 3: Expansion and empire",
+        "stages": [
+          "Rural-to-Urban Shift Inside Britain",
+          "Irish Famine Migration to Ports",
+          "Jewish Refugees and the 1905 Aliens Act",
+          "Transportation to Botany Bay (1788)",
+          "Indentured Indians in East & South Africa"
+        ],
+        "examFocus": "AQA Paper 2A Q4: AO1 (8m) + AO2 (8m) + SPaG (4m): Cross-era essay across Parts 2 & 3 weighing all 7 factors."
+      },
+      {
+        "num": 13,
+        "title": "The End of Empire: World Wars, Suez, Gandhi, Nkrumah and Kenyatta (1914–1965)",
+        "enquiryQuestion": "Why did Britain’s global empire collapse so rapidly between 1945 and 1965?",
+        "keyTopic": "Part 4: Britain in the 20th century",
+        "stages": [
+          "Two World Wars Bankrupt Empire",
+          "Gandhi and 1947 Indian Partition",
+          "The 1956 Suez Humiliation",
+          "Kwame Nkrumah Wins Freedom in Ghana",
+          "Jomo Kenyatta and Kenya (1963)"
+        ],
+        "examFocus": "AQA Paper 2A Q1: AO3 (8 marks): Content + provenance + contextual knowledge. • AQA Paper 2A Q2: AO1 (2 marks) + AO2 (6 marks): Short-term and long-term impact."
+      },
+      {
+        "num": 14,
+        "title": "Legacy of Empire: Windrush, Claudia Jones and Migration from Asia and Africa (1948–1979)",
+        "enquiryQuestion": "Why did Commonwealth citizens migrate to post-war Britain, and how did they reshape British life despite racism?",
+        "keyTopic": "Part 4: Britain in the 20th century",
+        "stages": [
+          "Windrush and the 1948 Nationality Act",
+          "Colour Bar and Claudia Jones",
+          "Bristol Boycott and Race Laws",
+          "South Asians & Idi Amin’s Uganda (1972)",
+          "Jayaben Desai and Equal Status"
+        ],
+        "examFocus": "AQA Paper 2A Q1: AO3 (8 marks): Content + provenance + contextual knowledge. • AQA Paper 2A Q3: AO1 (4 marks) + AO2 (4 marks): Two explicit second-order comparisons."
+      },
+      {
+        "num": 15,
+        "title": "Legacy of Empire: The Commonwealth and the Falklands War (1949–1999)",
+        "enquiryQuestion": "Why did Empire become the Commonwealth, and how did the 1982 Falklands War shape Britain?",
+        "keyTopic": "Part 4: Britain in the 20th century",
+        "stages": [
+          "1949 Declaration Launches Commonwealth",
+          "Apartheid Disputes and Post-Colonial Voice",
+          "Argentina Invades Falklands (April 1982)",
+          "High-Cost Victory at Sea and Stanley",
+          "1983 Election Bounce and 1997 Handover"
+        ],
+        "examFocus": "AQA Paper 2A Q1: AO3 (8 marks): Content + provenance + contextual knowledge. • AQA Paper 2A Q2: AO1 (2 marks) + AO2 (6 marks): Short-term and long-term impact."
+      },
+      {
+        "num": 16,
+        "title": "Britain and Europe: Cold War, EU Membership and Modern Migration (1945–Present)",
+        "enquiryQuestion": "How did Britain’s relationship with Europe evolve from 1945 to Brexit, and how has modern migration reshaped Britain?",
+        "keyTopic": "Part 4: Britain in the 20th century",
+        "stages": [
+          "WWII Poles to 1973 EEC Entry",
+          "Fall of Berlin Wall and Maastricht EU",
+          "Post-2004 European Workers in Britain",
+          "Non-European Migrants and Global Crisis",
+          "The 2016 Brexit Pivot and Full Arc"
+        ],
+        "examFocus": "AQA Paper 2A Q4: AO1 (8m) + AO2 (8m) + SPaG (4m): Full synoptic essay comparing at least two (ideally three–four) historical parts."
       }
     ]
   },

@@ -3,7 +3,7 @@
  * scripts/sync_lesson_narrative_audio.mjs
  *
  * Dedicated 50%-Off Gemini Batch-TTS Lesson Narrative Block Synthesizer + Acoustic
- * `timings.json` Synchronizer for The History Revision Hub.
+ * `timings.json` Synchronizer for HistoryStep.
  *
  * - Synthesizes ONLY missing or SHA-256 hash-stale narrative blocks (`public/audio/lessons/<unit>/<lessonId>_bN.mp3`).
  * - 100% resumable: writes each MP3 + `audio_hashes.json` immediately after every chunk.

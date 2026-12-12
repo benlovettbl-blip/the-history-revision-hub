@@ -1747,7 +1747,7 @@ export function renderExamPracticeZone(container, unitData, initialQuestion = nu
             Printable Mock Examination Papers
           </h2>
         </div>
-        <p style="color: #111827; font-size: 1rem; margin-bottom: 24px; line-height: 1.5;">Original exam-style practice papers authored by The History Revision Hub, featuring source booklets, question papers, and teacher mark schemes for timed conditions. Independent material — not affiliated with or endorsed by Pearson Education Ltd, AQA, or OCR.</p>
+        <p style="color: #111827; font-size: 1rem; margin-bottom: 24px; line-height: 1.5;">Original exam-style practice papers authored by HistoryStep, featuring source booklets, question papers, and teacher mark schemes for timed conditions. Independent material — not affiliated with or endorsed by Pearson Education Ltd, AQA, or OCR.</p>
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;">
           ${unitData.mock_exams
         .map(

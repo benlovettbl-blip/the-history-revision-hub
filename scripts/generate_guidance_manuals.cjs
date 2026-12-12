@@ -1,5 +1,5 @@
 /**
- * History Revision Hub — Guidance Manuals Generator (Dec 2026 Museum-Editorial Edition)
+ * HistoryStep — Guidance Manuals Generator (Dec 2026 Museum-Editorial Edition)
  *
  * Compiles 5 archival-grade A4 PDF standard operating procedures into
  * public/history_revision_hub_guidance/ with local self-hosted fonts,
@@ -39,7 +39,7 @@ const guides = [
     category: 'CURRICULUM ARCHITECTURE & SYSTEM DESIGN',
     content: `
       <div class="ed-callout">
-        <strong>Executive Summary:</strong> The History Revision Hub separates reading, writing, spaced retrieval, and multimedia enquiry into four synchronized resources. Every lesson shares an identical <strong>5-Stage Chronological Spine (<code>Stage 1</code>–<code>Stage 5</code>)</strong> across screen and print—eliminating split-attention, preventing numbering drift, and cutting reprographics waste.
+        <strong>Executive Summary:</strong> HistoryStep separates reading, writing, spaced retrieval, and multimedia enquiry into four synchronized resources. Every lesson shares an identical <strong>5-Stage Chronological Spine (<code>Stage 1</code>–<code>Stage 5</code>)</strong> across screen and print—eliminating split-attention, preventing numbering drift, and cutting reprographics waste.
       </div>
 
       <div class="ed-grid-2">
@@ -386,7 +386,7 @@ const guides = [
           'Part I: Foundational Pillars — Counsell, Quigley, Hochman & Wexler, Coe & Cognitive Load',
         content: `
           <div class="ed-callout">
-            <strong>Academic Rationale:</strong> Every live feature in The History Revision Hub is grounded in peer-reviewed cognitive science and history education scholarship—combining <strong>authentic disciplinary enquiry</strong> with <strong>low-extraneous-load scaffolding</strong> across Key Stage 2, Key Stage 3, and GCSE (Edexcel, AQA &amp; OCR).
+            <strong>Academic Rationale:</strong> Every live feature in HistoryStep is grounded in peer-reviewed cognitive science and history education scholarship—combining <strong>authentic disciplinary enquiry</strong> with <strong>low-extraneous-load scaffolding</strong> across Key Stage 2, Key Stage 3, and GCSE (Edexcel, AQA &amp; OCR).
           </div>
 
           <div class="ed-grid-2">
@@ -676,7 +676,7 @@ const guides = [
           'Part I: Spaced Retrieval Science, 3-Mode Do Now Matrix & Quality Gates',
         content: `
           <div class="ed-callout">
-            <strong>Executive Summary:</strong> The History Revision Hub unifies classroom retrieval across screen and print. Digital starters operate as an <strong>active diagnostic feedback loop</strong> pairing 10-question spaced retrieval with micro-context drawers and multi-tab narrative deep-links, while printed <strong>Gen-2 Slim Retrieval Companions</strong> link every lesson by QR code to an interactive Web Answer Key and separate printable staff Answer Key PDF.
+            <strong>Executive Summary:</strong> HistoryStep unifies classroom retrieval across screen and print. Digital starters operate as an <strong>active diagnostic feedback loop</strong> pairing 10-question spaced retrieval with micro-context drawers and multi-tab narrative deep-links, while printed <strong>Gen-2 Slim Retrieval Companions</strong> link every lesson by QR code to an interactive Web Answer Key and separate printable staff Answer Key PDF.
           </div>
 
           <div class="ed-section-title">
@@ -812,8 +812,8 @@ const guides = [
           </div>
           <div class="ed-code-box">
             // Standard Lesson Deep-Link &amp; Retrieval Answer Key Routing:<br>
-            https://historyrevisionhub.co.uk/?view=lessons&amp;unit=cme_new&amp;lesson=9&amp;stage=4<br>
-            https://historyrevisionhub.co.uk/units/&lt;unit_id&gt;/retrieval_answers.html#lesson-N<br>
+            https://historystep.co.uk/?view=lessons&amp;unit=cme_new&amp;lesson=9&amp;stage=4<br>
+            https://historystep.co.uk/units/&lt;unit_id&gt;/retrieval_answers.html#lesson-N<br>
             &bull; <strong>unit / lesson / stage:</strong> Targets exact <code>#para-[stage]</code> container centered with highlight pulse.<br>
             &bull; <strong>retrieval_answers.html:</strong> Public BDA-cream Web Answer Key linked via per-lesson QR; Staff PDF key stays staff-gated.
           </div>
@@ -875,7 +875,7 @@ function generateGuideHtml(guide, defaultSchool) {
     <div class="ed-page">
       <div class="ed-page-body">
         <div class="ed-masthead" data-department-name="${escapeHtml(defaultSchool)}">
-          <span class="ed-masthead-brand">THE HISTORY REVISION HUB &bull; <span class="school-brand-target">${escapeHtml(defaultSchool)}</span></span>
+          <span class="ed-masthead-brand">HISTORYSTEP &bull; <span class="school-brand-target">${escapeHtml(defaultSchool)}</span></span>
           <span class="ed-masthead-meta">Departmental Operations &bull; Standard Operating Procedure</span>
         </div>
 
@@ -892,7 +892,7 @@ function generateGuideHtml(guide, defaultSchool) {
       </div>
 
       <div class="ed-footer">
-        <span>The History Revision Hub &bull; Official Department Documentation</span>
+        <span>HistoryStep &bull; Official Department Documentation</span>
         <span>Strict Institutional Neutrality &bull; <span class="ed-page-pill">Page ${idx + 1} of ${totalPages}</span></span>
       </div>
     </div>`,
@@ -916,7 +916,7 @@ function generateGuideHtml(guide, defaultSchool) {
 }
 
 (async () => {
-  console.log('Compiling History Revision Hub Guidance Manuals (Dec 2026 Editorial Theme)...');
+  console.log('Compiling HistoryStep Guidance Manuals (Dec 2026 Editorial Theme)...');
   const defaultSchool = getDefaultSchoolName();
   const staticServer = await startLocalStaticServer(PUBLIC_DIR);
   const browser = await puppeteer.launch({

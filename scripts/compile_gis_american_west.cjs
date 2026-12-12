@@ -305,7 +305,7 @@ function buildEra1Svg(W = 1400, H = 840) {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">
     ${renderBaseGeography(proj, W, H, mapTop, mapBot)}
     ${overlays}
-    ${renderHeaderAndFooter(W, H, 'ERA 1 • KT 1 (c1835–1862)', 'Indigenous Plains Homelands, Early Trails & The 1851 Fort Laramie Treaty', 'Respectful Dual-Naming: Sovereign Plains Nations Alongside the 1834 Frontier Line, Oregon/Mormon/California Trails & Gold Rush', 'THE HISTORY REVISION HUB • NATURAL EARTH 10m & US CENSUS 20m CONIC EQUAL-AREA PROJECTION (EDEXCEL 1HI0/P3)', legend)}
+    ${renderHeaderAndFooter(W, H, 'ERA 1 • KT 1 (c1835–1862)', 'Indigenous Plains Homelands, Early Trails & The 1851 Fort Laramie Treaty', 'Respectful Dual-Naming: Sovereign Plains Nations Alongside the 1834 Frontier Line, Oregon/Mormon/California Trails & Gold Rush', 'HISTORYSTEP • NATURAL EARTH 10m & US CENSUS 20m CONIC EQUAL-AREA PROJECTION (EDEXCEL 1HI0/P3)', legend)}
   </svg>`;
 }
 
@@ -351,7 +351,7 @@ function buildEra2Svg(W = 1400, H = 840) {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">
     ${renderBaseGeography(proj, W, H, mapTop, mapBot)}
     ${overlays}
-    ${renderHeaderAndFooter(W, H, 'ERA 2 • KT 2 (1862–1876)', 'Development of the Plains: Railroads, Homesteaders, Cattle Trails & Plains Wars', 'How the 1862 Homestead & Pacific Railroad Acts Simultaneously Drove Ranching, Cow Towns & Indigenous Dispossession', 'THE HISTORY REVISION HUB • NATURAL EARTH 10m & US CENSUS 20m CONIC EQUAL-AREA PROJECTION (EDEXCEL 1HI0/P3)', legend)}
+    ${renderHeaderAndFooter(W, H, 'ERA 2 • KT 2 (1862–1876)', 'Development of the Plains: Railroads, Homesteaders, Cattle Trails & Plains Wars', 'How the 1862 Homestead & Pacific Railroad Acts Simultaneously Drove Ranching, Cow Towns & Indigenous Dispossession', 'HISTORYSTEP • NATURAL EARTH 10m & US CENSUS 20m CONIC EQUAL-AREA PROJECTION (EDEXCEL 1HI0/P3)', legend)}
   </svg>`;
 }
 
@@ -393,7 +393,7 @@ function buildEra3Svg(W = 1400, H = 840) {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">
     ${renderBaseGeography(proj, W, H, mapTop, mapBot)}
     ${overlays}
-    ${renderHeaderAndFooter(W, H, 'ERA 3 • KT 3 (1876–1895)', 'Later Developments: Little Bighorn to Wounded Knee, Exodusters & Frontier Closure', 'Buffalo Extermination, the 1886–87 Big Die-Up, Range Wars, the 1887 Dawes Act & 1890 Closure of the Census Frontier', 'THE HISTORY REVISION HUB • NATURAL EARTH 10m & US CENSUS 20m CONIC EQUAL-AREA PROJECTION (EDEXCEL 1HI0/P3)', legend)}
+    ${renderHeaderAndFooter(W, H, 'ERA 3 • KT 3 (1876–1895)', 'Later Developments: Little Bighorn to Wounded Knee, Exodusters & Frontier Closure', 'Buffalo Extermination, the 1886–87 Big Die-Up, Range Wars, the 1887 Dawes Act & 1890 Closure of the Census Frontier', 'HISTORYSTEP • NATURAL EARTH 10m & US CENSUS 20m CONIC EQUAL-AREA PROJECTION (EDEXCEL 1HI0/P3)', legend)}
   </svg>`;
 }
 

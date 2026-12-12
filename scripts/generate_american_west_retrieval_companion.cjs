@@ -19,7 +19,7 @@ if (require.main === module && !process.env.ALLOW_LEGACY_COMPANION) {
  * - 120 questions (10 per lesson, 2 per Stage 1–5) pulled directly from `data/american_west.json`.
  * - 3-Tier Cognitive Progression pips (▸ Core, ▸▸ Causal, ▸▸▸ Synoptic).
  * - Worst-Case Marking Bank Typography Budgeting (`padding <= 1.2px`, `line-height <= 1.15`, core answer `<= 6.8pt`, explanation `<= 6.3pt`).
- * - 100% Institutional Neutrality (`data-department-name` customizer, `historyrevisionhub.co.uk` QR codes).
+ * - 100% Institutional Neutrality (`data-department-name` customizer, `historystep.co.uk` QR codes).
  */
 
 const fs = require('fs');
@@ -118,7 +118,7 @@ function buildQuizData() {
 }
 
 function renderLessonQuestionPage(lesson, pageNum) {
-  const qrUrl = `https://historyrevisionhub.co.uk/?view=lessons&unit=american_west&lesson=${encodeURIComponent(lesson.slug)}`;
+  const qrUrl = `https://historystep.co.uk/?view=lessons&unit=american_west&lesson=${encodeURIComponent(lesson.slug)}`;
   const qrSvg = generateQrSvg(qrUrl);
 
   const questionsHtml = lesson.questions
@@ -404,7 +404,7 @@ function generateHtml(quizData) {
 <body>
   <div class="a4-page page-container cover-page" id="page-1">
     <div class="cover-top-banner" data-department-name="The History Department">
-      <span class="school-brand-target">The History Department</span> &bull; GCSE (9–1) HISTORY REVISION HUB
+      <span class="school-brand-target">The History Department</span> &bull; GCSE (9–1) HISTORYSTEP
     </div>
     <h1 class="cover-title">The American West, c1835–c1895</h1>
     <div class="cover-subtitle">Pearson Edexcel GCSE Paper 2 (Option P3) &bull; Master Knowledge Retrieval Companion</div>

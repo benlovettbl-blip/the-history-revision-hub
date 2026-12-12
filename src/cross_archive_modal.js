@@ -1239,7 +1239,7 @@ function syncModalUrlAndTitle(anchor, fromLesson, replaceOnly = false) {
   if (!anchor) return;
   const titleClean = cleanSourceTitle(anchor.t) || anchor.t;
   if (typeof document !== 'undefined') {
-    document.title = `${titleClean} — Cross-Archive Explorer | The History Revision Hub`;
+    document.title = `${titleClean} — Cross-Archive Explorer | HistoryStep`;
   }
   if (fromLesson || typeof window === 'undefined' || !window.history) return;
   try {

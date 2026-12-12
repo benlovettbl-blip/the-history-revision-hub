@@ -2,7 +2,7 @@
 /**
  * scripts/publish_upload_post.mjs
  *
- * Zero-click multi-platform video publisher & scheduler for The History Revision Hub
+ * Zero-click multi-platform video publisher & scheduler for HistoryStep
  * via Upload-Post API (https://api.upload-post.com/api/upload).
  *
  * Reads credentials from gitignored `.env.uploadpost`:

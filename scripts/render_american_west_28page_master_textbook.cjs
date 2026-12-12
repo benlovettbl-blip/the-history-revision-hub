@@ -1317,7 +1317,7 @@ function buildAwTextbookHtml() {
 <body>
   <div class="a4-page front-cover" id="page-1" data-page="1">
     <header class="cover-top-masthead">
-      <span class="masthead-title">THE HISTORY REVISION HUB &bull; MASTER CURRICULUM SERIES</span>
+      <span class="masthead-title">HISTORYSTEP &bull; MASTER CURRICULUM SERIES</span>
       <span class="masthead-badge">KEY STAGE 4 &bull; PEARSON EDEXCEL GCSE OPTION P3</span>
     </header>
     <div class="cover-title-group">
@@ -1354,14 +1354,14 @@ function buildAwTextbookHtml() {
     </div>
     <footer class="cover-footer-meta">
       <span>Page 1 &bull; Master Cover</span>
-      <span>The History Revision Hub &bull; GCSE Master Textbook Standard</span>
+      <span>HistoryStep &bull; GCSE Master Textbook Standard</span>
       <span>Course Specification &amp; Disciplinary Directory &bull; Inside Front Cover (p. 2)</span>
     </footer>
   </div>
 
   <div class="a4-page inside-cover-page" id="page-2" data-page="2">
     <header class="page-running-header">
-      <span class="header-left">THE HISTORY REVISION HUB &bull; MASTER CURRICULUM SERIES</span>
+      <span class="header-left">HISTORYSTEP &bull; MASTER CURRICULUM SERIES</span>
       <span class="header-center">PEARSON EDEXCEL GCSE (9–1) HISTORY &bull; OPTION P3</span>
       <span class="header-right">INSIDE FRONT COVER &bull; PAGE 2</span>
     </header>
@@ -1381,7 +1381,7 @@ function buildAwTextbookHtml() {
 
   <div class="a4-page spine-page" id="page-3" data-page="3">
     <header class="page-running-header">
-      <span class="header-left">THE HISTORY REVISION HUB &bull; MASTER CURRICULUM SERIES</span>
+      <span class="header-left">HISTORYSTEP &bull; MASTER CURRICULUM SERIES</span>
       <span class="header-center">PEARSON EDEXCEL GCSE (9–1) HISTORY &bull; OPTION P3</span>
       <span class="header-right">CHRONOLOGICAL SPINE &bull; PAGE 3</span>
     </header>

@@ -1,5 +1,5 @@
 /**
- * Studio Historian Voice Registry — The History Revision Hub
+ * Studio Historian Voice Registry — HistoryStep
  *
  * Defines the two permanent British Documentary Historian voices ("House Voices")
  * and deterministic per-unit voice assignments across all 18 canonical units.

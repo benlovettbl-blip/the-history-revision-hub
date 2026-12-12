@@ -1059,7 +1059,7 @@ export async function openCatchTheAiCase(
     }
 
     if (typeof document !== 'undefined') {
-      document.title = `${caseObj.title} — Evidence Audit | The History Revision Hub`;
+      document.title = `${caseObj.title} — Evidence Audit | HistoryStep`;
     }
 
     if (typeof window !== 'undefined' && window.history) {

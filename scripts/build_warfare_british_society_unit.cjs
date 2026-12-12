@@ -1245,8 +1245,8 @@ function buildRightsSidecar(lessons) {
     '/images/warfare_british_society/atlas/wb_atlas_era_1_2_medieval_early_modern.svg': {
       artifact_title: 'Reference Map: Medieval & Early Modern Battlefields & Logistics (c1250–c1700)',
       date: '2026 (Historical Era: c1250–c1700)',
-      creator: 'The History Revision Hub Cartographic Studio (d3-geo / Natural Earth 1:10m Public Domain Vectors)',
-      repository: 'The History Revision Hub Original IP',
+      creator: 'HistoryStep Cartographic Studio (d3-geo / Natural Earth 1:10m Public Domain Vectors)',
+      repository: 'HistoryStep Original IP',
       accession_id: 'wb_atlas_era_1_2_medieval_early_modern.svg',
       rights_status: 'Original Hub Cartographic IP / Natural Earth Public Domain Vectors (Commercial Use Permitted)',
       source_url: 'https://www.naturalearthdata.com/about/terms-of-use/',
@@ -1254,8 +1254,8 @@ function buildRightsSidecar(lessons) {
     '/images/warfare_british_society/atlas/wb_atlas_era_3_industrial_1700_1900.svg': {
       artifact_title: 'Reference Map: Industrial Arsenals, Waterloo & Crimean War Theatre (c1700–c1900)',
       date: '2026 (Historical Era: c1700–c1900)',
-      creator: 'The History Revision Hub Cartographic Studio (d3-geo / Natural Earth 1:10m & 1:50m Public Domain Vectors)',
-      repository: 'The History Revision Hub Original IP',
+      creator: 'HistoryStep Cartographic Studio (d3-geo / Natural Earth 1:10m & 1:50m Public Domain Vectors)',
+      repository: 'HistoryStep Original IP',
       accession_id: 'wb_atlas_era_3_industrial_1700_1900.svg',
       rights_status: 'Original Hub Cartographic IP / Natural Earth Public Domain Vectors (Commercial Use Permitted)',
       source_url: 'https://www.naturalearthdata.com/about/terms-of-use/',
@@ -1263,8 +1263,8 @@ function buildRightsSidecar(lessons) {
     '/images/warfare_british_society/atlas/wb_atlas_era_4_modern_1900_present.svg': {
       artifact_title: 'Reference Map: Western Front (1916) & Iraq High-Tech Campaign (2003)',
       date: '2026 (Historical Era: c1900–present)',
-      creator: 'The History Revision Hub Cartographic Studio (d3-geo / Natural Earth Public Domain Vectors)',
-      repository: 'The History Revision Hub Original IP',
+      creator: 'HistoryStep Cartographic Studio (d3-geo / Natural Earth Public Domain Vectors)',
+      repository: 'HistoryStep Original IP',
       accession_id: 'wb_atlas_era_4_modern_1900_present.svg',
       rights_status: 'Original Hub Cartographic IP / Natural Earth Public Domain Vectors (Commercial Use Permitted)',
       source_url: 'https://www.naturalearthdata.com/about/terms-of-use/',
@@ -1272,8 +1272,8 @@ function buildRightsSidecar(lessons) {
     '/images/warfare_british_society/atlas/wb_atlas_era_5_london_ww2_1939_45.svg': {
       artifact_title: 'Reference Map: Target London (1939–45) — Docks, Shelters, Disasters & V2 Sites',
       date: '2026 (Historical Era: 1939–1945)',
-      creator: 'The History Revision Hub Cartographic Studio (London Borough GIS & Natural Earth Vectors)',
-      repository: 'The History Revision Hub Original IP',
+      creator: 'HistoryStep Cartographic Studio (London Borough GIS & Natural Earth Vectors)',
+      repository: 'HistoryStep Original IP',
       accession_id: 'wb_atlas_era_5_london_ww2_1939_45.svg',
       rights_status: 'Original Hub Cartographic IP (Commercial Use Permitted)',
       source_url: 'https://www.naturalearthdata.com/about/terms-of-use/',
@@ -1364,7 +1364,7 @@ function buildRightsSidecar(lessons) {
     key_stage: 'GCSE (Key Stage 4)',
     exam_board: 'Pearson Edexcel GCSE (9–1) History Paper 1 Option 12 (1HI0/12)',
     legal_notice:
-      'Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Ltd. Independent educational resource authored by The History Revision Hub — not endorsed by Pearson. 100% cleared for commercial multi-school licensing.',
+      'Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Ltd. Independent educational resource authored by HistoryStep — not endorsed by Pearson. 100% cleared for commercial multi-school licensing.',
     total_lessons: 22,
     total_sources: sourcesOut.length,
     sources: sourcesOut,

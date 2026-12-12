@@ -2,7 +2,7 @@
  * Inside Funtley Ironworks, 1784 — Reconstruction Film & Interactive Cutaway Lab
  *
  * Paired directly with Source C in `industrialisation_and_empire` Lesson 1.
- * Tab 1: 5-chapter BBC-style documentary film hosted on Cloudflare R2 (`media.historyrevisionhub.co.uk`)
+ * Tab 1: 5-chapter BBC-style documentary film hosted on Cloudflare R2 (`media.historystep.co.uk`)
  *        with Pause-After-Step whiteboard mode, synced subtitles, and real Funtley photo comparisons.
  * Tab 2: 60 fps canvas-rendered engineering cutaway of Cort's Feb 1784 reverberatory puddling
  *        furnace, River Meon 9 cwt waterwheel tilt hammer, and Jan 1783 grooved rollers + 1787

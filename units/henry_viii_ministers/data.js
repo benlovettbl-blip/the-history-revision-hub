@@ -1687,7 +1687,10 @@ export default {
             "def": "A sixteenth-century ideal ruler combining classical scholarship, music, and patronage of."
           }
         ]
-      }
+      },
+      "prologue": "In April 1509, England counted barely two million three hundred thousand people, nine in ten living in rural parishes under a strict social ladder. Inheriting a peaceful treasury at seventeen, young King Henry VIII preferred tournaments and glory to daily paperwork at court.",
+      "prologue_audio": "/audio/lessons/henry_viii_ministers/lesson_1_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_2",
@@ -3043,7 +3046,10 @@ export default {
             "def": "The Pope’s personal representative in England (legatus a latere), empowering Wolsey from."
           }
         ]
-      }
+      },
+      "prologue": "Born to an Ipswich butcher around 1473, Thomas Wolsey won royal favour in 1513 by supplying thirty thousand soldiers for France while Henry despised desk work. Accumulating church offices and vast wealth, this tireless chancellor soon faced the perilous test of paying for royal ambition.",
+      "prologue_audio": "/audio/lessons/henry_viii_ministers/lesson_2_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_3",
@@ -4380,7 +4386,10 @@ export default {
             "def": "Lavish eighteen-day Anglo-French summit near Calais in June 1520 displaying Renaissance."
           }
         ]
-      }
+      },
+      "prologue": "England’s modest tax base dwarfed both Valois France and the sprawling Holy Roman Empire, while a single 1513 campaign burned nine hundred thousand pounds. Seeing glory lay in peacemaking rather than costly wars, Cardinal Wolsey schemed to place London at the centre of Europe.",
+      "prologue_audio": "/audio/lessons/henry_viii_ministers/lesson_3_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_4",
@@ -5883,7 +5892,10 @@ export default {
             "def": "Court term from 1527 for Henry VIII’s urgent campaign to annul his marriage to Catherine."
           }
         ]
-      }
+      },
+      "prologue": "After fifteen loyal years and six royal pregnancies, Catherine of Aragon left King Henry VIII with only Princess Mary to secure a fragile Tudor crown. Falling for witty Anne Boleyn, who refused to become a mistress, Henry demanded a papal annulment that trapped Cardinal Wolsey.",
+      "prologue_audio": "/audio/lessons/henry_viii_ministers/lesson_4_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_5",
@@ -7220,7 +7232,10 @@ export default {
             "def": "15 May 1532 surrender by English bishops agreeing never to pass new Church laws without."
           }
         ]
-      }
+      },
+      "prologue": "Born to a Putney blacksmith around 1485, Thomas Cromwell honed sharp legal and financial instincts as an Italian bank clerk and Antwerp merchant before serving Cardinal Wolsey. When Wolsey collapsed in 1529, Cromwell seemed doomed to ruin—yet spotted a bolder route to Henry’s trust.",
+      "prologue_audio": "/audio/lessons/henry_viii_ministers/lesson_5_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_6",
@@ -8572,7 +8587,10 @@ export default {
           "publish_at": "2027-01-28T18:00:00Z",
           "channel": "The History Revision Hub"
         }
-      ]
+      ],
+      "prologue": "Three years after breaking with Rome to marry Anne Boleyn, Henry VIII soured on his queen while courting demure Jane Seymour. When Catherine of Aragon died in January 1536, royal impatience and rival court factions closed rapidly around Anne’s throne.",
+      "prologue_audio": "/audio/lessons/henry_viii_ministers/lesson_6_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_7",
@@ -9930,7 +9948,10 @@ export default {
             "def": "Bureaucratic revenue department created in April 1536 under Sir Richard Rich to administ."
           }
         ]
-      }
+      },
+      "prologue": "Before 1534, ordinary Crown revenues lingered near one hundred thousand pounds a year, squeezed inside informal royal household chambers. Once new church taxes and dissolved monastery estates flooded Westminster, Chief Minister Thomas Cromwell faced the task of turning Tudor finance and counsel upside down.",
+      "prologue_audio": "/audio/lessons/henry_viii_ministers/lesson_7_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_8",
@@ -11434,7 +11455,10 @@ export default {
             "def": "Core Catholic belief—upheld under pain of burning in 1539—that bread and wine become Chr."
           }
         ]
-      }
+      },
+      "prologue": "In 1538, a ten-year truce between France and Spain plus a papal call for crusade left excommunicated England exposed along the Channel. Seeking German Protestant protection while conservative rivals gained Henry’s ear, Thomas Cromwell staked his survival on an untested foreign marriage.",
+      "prologue_audio": "/audio/lessons/henry_viii_ministers/lesson_8_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_9",
@@ -12833,7 +12857,10 @@ export default {
           "model_answer": "The snapped lute string symbolises discord between Catholics and Protestants, while the half-hidden silver crucifix behind the curtain hints at the fragile place of the old faith as Henry VIII broke with Rome.",
           "channel": "The History Revision Hub"
         }
-      ]
+      ],
+      "prologue": "In 1521, devout King Henry VIII wrote a Latin book defending Catholic sacraments against Martin Luther and won Rome’s title ‘Defender of the Faith’. Yet within a decade, personal crisis and parliamentary hostility drove that loyal Catholic king to smash papal authority forever.",
+      "prologue_audio": "/audio/lessons/henry_viii_ministers/lesson_9_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_10",
@@ -14186,7 +14213,10 @@ export default {
           "publish_at": "2027-02-14T18:00:00Z",
           "channel": "The History Revision Hub"
         }
-      ]
+      ],
+      "prologue": "In 1533–34, visionary nun Elizabeth Barton warned Henry that divorcing Catherine would cost his crown, while respected scholar Sir Thomas More quietly resigned rather than endorse religious schism. Facing conscience-driven resistance at home, the Crown demanded sworn obedience that spared neither nuns nor chancellors.",
+      "prologue_audio": "/audio/lessons/henry_viii_ministers/lesson_10_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_11",
@@ -15553,7 +15583,10 @@ export default {
             "def": "Ancient legal privilege allowing fugitives or debtors who reached sacred monastic precin."
           }
         ]
-      }
+      },
+      "prologue": "In 1535, over eight hundred religious houses owned nearly a quarter of England’s farmland while feeding beggars, nursing the sick, and singing Masses. Within five short years, royal commissioners swept those centuries-old houses away, reshaping local charity and landed wealth forever.",
+      "prologue_audio": "/audio/lessons/henry_viii_ministers/lesson_11_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_12",
@@ -17057,7 +17090,10 @@ export default {
             "def": "Charismatic one-eyed Yorkshire lawyer elected Chief Captain of the Pilgrimage of Grace w."
           }
         ]
-      }
+      },
+      "prologue": "In October 1536, closing lesser abbeys, cancelled saint’s days, and wild tax rumours drove angry northerners to seize Louth and march across Yorkshire. Gathering forty thousand armed followers under Robert Aske, the northern rising confronted Henry VIII with his gravest domestic crisis.",
+      "prologue_audio": "/audio/lessons/henry_viii_ministers/lesson_12_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     }
   ]
 }

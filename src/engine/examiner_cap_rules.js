@@ -45,6 +45,7 @@ export const EXAMINER_CAP_ENABLED_UNITS = new Set([
   // AQA 8145 Paper 2A: Thematic Study (44m incl. +4 SPaG)
   'aqa_health_people',
   'aqa_power_people',
+  'aqa_migration_empires',
 
   // AQA 8145 Paper 2B: British Depth Study + Historic Environment (40m, 0 SPaG)
   'aqa_elizabethan_england',
@@ -86,7 +87,7 @@ const EDEXCEL_P2_DEPTH_UNITS = new Set([
 const EDEXCEL_P3_UNITS = new Set(['russia_soviet_union', 'maos_china', 'weimar_nazi_germany', 'usa']);
 const AQA_1A_UNITS = new Set(['aqa_germany', 'aqa_america_opportunity']);
 const AQA_1B_UNITS = new Set(['aqa_conflict_ww1', 'aqa_conflict_interwar', 'aqa_cold_war', 'aqa_conflict_asia']);
-const AQA_2A_UNITS = new Set(['aqa_health_people', 'aqa_power_people']);
+const AQA_2A_UNITS = new Set(['aqa_health_people', 'aqa_power_people', 'aqa_migration_empires']);
 const AQA_2B_UNITS = new Set(['aqa_elizabethan_england', 'aqa_norman_england']);
 const OCR_PERIOD_UNITS = new Set(['ocr_persian_empire', 'ocr_foundations_of_rome']);
 const OCR_DEPTH_UNITS = new Set(['ocr_alexander', 'ocr_cleopatra']);
@@ -960,6 +961,135 @@ const AQA_RULES = {
   },
 };
 
+function buildAqaPaper2ARules(unitId) {
+  const isHealth = unitId === 'aqa_health_people';
+  const isPower = unitId === 'aqa_power_people';
+
+  const knowledgeType = isHealth ? 'own medical knowledge' : 'own historical knowledge';
+  const topicSubject = isHealth
+    ? 'person/discovery'
+    : isPower
+      ? 'protest, reform, or individual'
+      : 'event, movement, or individual';
+  const sigNoun = isHealth
+    ? 'long-term medical significance'
+    : isPower
+      ? 'long-term constitutional and social significance'
+      : 'long-term historical significance';
+  const sigAltVerb = isHealth
+    ? 'why the breakthrough or individual was significant at the time and over the longer term'
+    : 'why the event, movement, or individual mattered both immediately and across the longer term';
+  const discoveryLabel = isHealth ? 'discovery' : 'development';
+  const sharedThemes = isHealth
+    ? 'shared medical themes'
+    : isPower
+      ? 'shared political and protest themes'
+      : 'shared migration and imperial themes';
+  const eraExamples = isHealth
+    ? '(Medieval, Renaissance, 19th Century, Modern)'
+    : isPower
+      ? '(Parts 1–4: c1170–Present)'
+      : '(Parts 1–4: c790–Present)';
+
+  return {
+    aqa_utility_8: {
+      capScore: 4,
+      cappedLine: `Capped at 4/8 (Level 2): described content or dismissed the source as ‘biased’ without linking specific provenance and ${knowledgeType} at its exact date.`,
+      watchLine: `Generic ‘bias’ comments or missing provenance caps you at 4/8 (Level 2); connect Content + Provenance + ${isHealth ? 'Own Medical Knowledge' : 'Own Historical Knowledge'} at that exact date for 7–8/8.`,
+      drillOptions: [
+        {
+          id: 'cap_aqa_2a_q1',
+          label: `Described content or dismissed the source as ‘biased’ without linking specific provenance and ${knowledgeType} at its exact date (caps at 4/8)`,
+          isCorrect: true,
+        },
+        {
+          id: 'trap_aqa_2a_q1_two',
+          label: 'Forgot to compare Source A against Sources B and C',
+          isCorrect: false,
+        },
+        {
+          id: 'trap_aqa_2a_q1_spag',
+          label: 'Lost 4 SPaG marks on Question 1',
+          isCorrect: false,
+        },
+      ],
+      drillVerdict: `Capped at 4/8 (Level 2): AQA 2A Q1 rewards combining what the source shows with its specific provenance (who made it, when, why) and ${knowledgeType} from that exact period.`,
+    },
+
+    aqa_significance_8: {
+      capScore: 4,
+      cappedLine: `Capped at 4/8 (Level 2): described what the ${topicSubject} did without explaining its short-term impact and ${sigNoun}.`,
+      watchLine: 'Storytelling without explaining significance caps you at 4/8 (Level 2); analyse both immediate impact and longer-term legacy for 7–8/8.',
+      drillOptions: [
+        {
+          id: 'cap_aqa_2a_q2',
+          label: `Described the ${discoveryLabel} chronologically without explaining both its immediate impact and ${sigNoun} (caps at 4/8)`,
+          isCorrect: true,
+        },
+        {
+          id: 'trap_aqa_2a_q2_prov',
+          label: 'Forgot to evaluate the reliability of a primary source',
+          isCorrect: false,
+        },
+        {
+          id: 'trap_aqa_2a_q2_spag',
+          label: 'Lost 4 SPaG marks on Question 2',
+          isCorrect: false,
+        },
+      ],
+      drillVerdict: `Capped at 4/8 (Level 2): AQA 2A Q2 caps description at 4/8. Explain ${sigAltVerb}.`,
+    },
+
+    aqa_compare_8: {
+      capScore: 4,
+      cappedLine: `Capped at 4/8 (Level 2): wrote about the two periods separately instead of directly comparing them side-by-side on ${sharedThemes}.`,
+      watchLine: 'Describing two periods separately caps you at 4/8 (Level 2); compare both periods directly on shared themes (causes, methods, impact) for 7–8/8.',
+      drillOptions: [
+        {
+          id: 'cap_aqa_2a_q3',
+          label: 'Described the two eras in separate paragraphs instead of directly comparing them side-by-side on shared themes (caps at 4/8)',
+          isCorrect: true,
+        },
+        {
+          id: 'trap_aqa_2a_q3_four',
+          label: 'Forgot to cover all four historical eras in an 8-mark comparison',
+          isCorrect: false,
+        },
+        {
+          id: 'trap_aqa_2a_q3_spag',
+          label: 'Lost 4 SPaG marks on Question 3',
+          isCorrect: false,
+        },
+      ],
+      drillVerdict: 'Capped at 4/8 (Level 2): AQA 2A Q3 caps two separate mini-essays at Level 2. Explicitly compare similarities/differences between the two named developments on shared themes.',
+    },
+
+    aqa_factors_16_spag: {
+      capScore: 8,
+      cappedLine: 'Capped at 8/16 (Level 2): covered only the named factor or stayed inside one era — weigh alternative factor(s) across 2+ chronological eras (+4 SPaG).',
+      watchLine: 'Covering only one factor or one era caps you at 8/16 (Level 2); link alternative factor(s) across 2+ chronological eras in a sustained judgement (+4 SPaG).',
+      drillOptions: [
+        {
+          id: 'cap_aqa_2a_q4',
+          label: 'Covered only the named factor or a single era instead of weighing alternative factor(s) across 2+ chronological eras (caps at 8/16)',
+          isCorrect: true,
+        },
+        {
+          id: 'trap_aqa_2a_q4_prov',
+          label: 'Forgot to evaluate Source A’s provenance inside Question 4',
+          isCorrect: false,
+        },
+        {
+          id: 'trap_aqa_2a_q4_zero_spag',
+          label: 'Question 4 carries 0 SPaG marks',
+          isCorrect: false,
+        },
+      ],
+      drillVerdict: `Capped at 8/16 (Level 2): AQA 2A Q4 requires weighing the named factor against alternative factor(s) across 2+ chronological parts ${eraExamples} with sustained judgement (+4 SPaG).`,
+    },
+  };
+}
+
 function buildAqaPaper2BRules(unitId) {
   const isEliz = unitId === 'aqa_elizabethan_england';
   const periodFacts = isEliz ? 'exact Elizabethan facts (c1568–1603)' : 'exact Norman facts';
@@ -1595,8 +1725,11 @@ function getCapRuleForUnitAndFamily(unitId, capFamily) {
   if (EDEXCEL_P2_PERIOD_UNITS.has(unitId) || EDEXCEL_P2_DEPTH_UNITS.has(unitId) || EDEXCEL_P3_UNITS.has(unitId)) {
     return EDEXCEL_SHARED_RULES[capFamily] || null;
   }
-  if (AQA_1A_UNITS.has(unitId) || AQA_2A_UNITS.has(unitId)) {
+  if (AQA_1A_UNITS.has(unitId)) {
     return AQA_RULES[capFamily] || null;
+  }
+  if (AQA_2A_UNITS.has(unitId)) {
+    return buildAqaPaper2ARules(unitId)[capFamily] || null;
   }
   if (AQA_1B_UNITS.has(unitId)) {
     if (capFamily === 'aqa_account_8') return buildAqa1BAccountRule();

@@ -803,7 +803,7 @@ const KT2_LESSONS = [
         caption:
           'Reference Map: Berkhamsted (1066), Marcher Earldoms, Exeter (1068), Harrying of the North (1069–70), Ely (1070–71) & 1075 Revolt.',
         provenance:
-          'The History Revision Hub Cartographic Studio (Natural Earth 1:10m GIS vectors).',
+          'HistoryStep Cartographic Studio (Natural Earth 1:10m GIS vectors).',
         question_badge: 'Geographical Synthesis',
         question:
           'Using Reference Map Source E, explain why the autumn 1069 crisis posed a far greater geographical danger than Exeter in 1068.',

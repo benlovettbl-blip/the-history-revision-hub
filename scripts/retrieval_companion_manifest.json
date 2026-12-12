@@ -91,6 +91,27 @@
       "minQuestionPt": 9.8,
       "minAnswerPt": 9.5
     },
+    "aqa_conflict_asia": {
+      "unit": "aqa_conflict_asia",
+      "variant": "main",
+      "stage": "gcse",
+      "title": "Conflict & Tension in Asia, 1950–1975",
+      "pdf": "pdfs/aqa_conflict_asia_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/aqa_conflict_asia_retrieval_answer_key.pdf",
+      "html": [
+        "public/units/aqa_conflict_asia/quiz_pack.html"
+      ],
+      "answerKeyWebHtml": "public/units/aqa_conflict_asia/retrieval_answers.html",
+      "pages": 16,
+      "answerKeyPages": 6,
+      "lessons": 12,
+      "questions": 142,
+      "throwbacks": 22,
+      "schemaQuestions": 29,
+      "answerBankLessonsPerPage": 2,
+      "minQuestionPt": 10.4,
+      "minAnswerPt": 9.8
+    },
     "aqa_conflict_interwar": {
       "unit": "aqa_conflict_interwar",
       "variant": "main",
@@ -199,6 +220,27 @@
       "schemaQuestions": 48,
       "answerBankLessonsPerPage": 2,
       "minQuestionPt": 10,
+      "minAnswerPt": 9.8
+    },
+    "aqa_migration_empires": {
+      "unit": "aqa_migration_empires",
+      "variant": "main",
+      "stage": "gcse",
+      "title": "Britain: Migration, empires and the people: c790 to the present day",
+      "pdf": "pdfs/aqa_migration_empires_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/aqa_migration_empires_retrieval_answer_key.pdf",
+      "html": [
+        "public/units/aqa_migration_empires/quiz_pack.html"
+      ],
+      "answerKeyWebHtml": "public/units/aqa_migration_empires/retrieval_answers.html",
+      "pages": 20,
+      "answerKeyPages": 8,
+      "lessons": 16,
+      "questions": 190,
+      "throwbacks": 30,
+      "schemaQuestions": 0,
+      "answerBankLessonsPerPage": 2,
+      "minQuestionPt": 10.4,
       "minAnswerPt": 9.8
     },
     "aqa_norman_england": {
@@ -1241,28 +1283,7 @@
       "answerBankLessonsPerPage": 2,
       "minQuestionPt": 10,
       "minAnswerPt": 9.8
-    },
-    "aqa_conflict_asia": {
-      "unit": "aqa_conflict_asia",
-      "variant": "main",
-      "stage": "gcse",
-      "title": "Conflict & Tension in Asia, 1950–1975",
-      "pdf": "pdfs/aqa_conflict_asia_retrieval_companion.pdf",
-      "answerKeyPdf": "pdfs/aqa_conflict_asia_retrieval_answer_key.pdf",
-      "html": [
-        "public/units/aqa_conflict_asia/quiz_pack.html"
-      ],
-      "answerKeyWebHtml": "public/units/aqa_conflict_asia/retrieval_answers.html",
-      "pages": 16,
-      "answerKeyPages": 6,
-      "lessons": 12,
-      "questions": 142,
-      "throwbacks": 22,
-      "schemaQuestions": 29,
-      "answerBankLessonsPerPage": 2,
-      "minQuestionPt": 10.4,
-      "minAnswerPt": 9.8
     }
   },
-  "generatedAt": "2026-12-11T23:53:37.985Z"
+  "generatedAt": "2026-12-12T11:55:44.001Z"
 }

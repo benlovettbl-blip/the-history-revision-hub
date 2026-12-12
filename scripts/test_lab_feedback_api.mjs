@@ -20,7 +20,7 @@ async function main() {
   // 1. Public GET returns aggregate counts without verdict breakdown
   {
     const res = await onRequest({
-      request: new Request('https://historyrevisionhub.co.uk/api/lab_feedback', { method: 'GET' }),
+      request: new Request('https://historystep.co.uk/api/lab_feedback', { method: 'GET' }),
       env,
     });
     assert.equal(res.status, 200);
@@ -33,7 +33,7 @@ async function main() {
   // 2. POST feedback + POST votes (new & legacy proposal IDs) + invalid field rejection
   {
     const fbRes = await onRequest({
-      request: new Request('https://historyrevisionhub.co.uk/api/lab_feedback', {
+      request: new Request('https://historystep.co.uk/api/lab_feedback', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -52,7 +52,7 @@ async function main() {
     assert.equal((await fbRes.json()).ok, true);
 
     const voteNewRes = await onRequest({
-      request: new Request('https://historyrevisionhub.co.uk/api/lab_feedback', {
+      request: new Request('https://historystep.co.uk/api/lab_feedback', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -66,7 +66,7 @@ async function main() {
     assert.equal((await voteNewRes.json()).votes.examiner_marking_bench, 1);
 
     const voteLegacyRes = await onRequest({
-      request: new Request('https://historyrevisionhub.co.uk/api/lab_feedback', {
+      request: new Request('https://historystep.co.uk/api/lab_feedback', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -80,7 +80,7 @@ async function main() {
     assert.equal((await voteLegacyRes.json()).votes.oral_viva_examiner, 1);
 
     const badTagRes = await onRequest({
-      request: new Request('https://historyrevisionhub.co.uk/api/lab_feedback', {
+      request: new Request('https://historystep.co.uk/api/lab_feedback', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -98,7 +98,7 @@ async function main() {
   // 3. Unauthenticated staff summary MUST return 401
   {
     const res = await onRequest({
-      request: new Request('https://historyrevisionhub.co.uk/api/lab_feedback?summary=staff', {
+      request: new Request('https://historystep.co.uk/api/lab_feedback?summary=staff', {
         method: 'GET',
       }),
       env,
@@ -109,7 +109,7 @@ async function main() {
   // 4. Forged digest: header MUST return 401
   {
     const res = await onRequest({
-      request: new Request('https://historyrevisionhub.co.uk/api/lab_feedback?summary=staff', {
+      request: new Request('https://historystep.co.uk/api/lab_feedback?summary=staff', {
         method: 'GET',
         headers: { 'X-Staff-Auth': `digest:${testDigest}` },
       }),
@@ -121,7 +121,7 @@ async function main() {
   // 5. Valid staff passkey returns 200 with zero-PII aggregate summary
   {
     const res = await onRequest({
-      request: new Request('https://historyrevisionhub.co.uk/api/lab_feedback?summary=staff', {
+      request: new Request('https://historystep.co.uk/api/lab_feedback?summary=staff', {
         method: 'GET',
         headers: { 'X-Staff-Auth': testPasskey },
       }),

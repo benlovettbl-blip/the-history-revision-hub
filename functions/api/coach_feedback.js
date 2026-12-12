@@ -52,6 +52,10 @@ function isAllowedOrigin(origin) {
     const u = new URL(origin);
     const host = u.hostname.toLowerCase();
     if (u.protocol === 'https:') {
+      if (host === 'historystep.co.uk' || host === 'www.historystep.co.uk') return true;
+      if (host.endsWith('.historystep.co.uk')) return true;
+      if (host === 'historystep.com' || host === 'www.historystep.com') return true;
+      if (host.endsWith('.historystep.com')) return true;
       if (host === 'historyrevisionhub.co.uk' || host === 'www.historyrevisionhub.co.uk') return true;
       if (host.endsWith('.historyrevisionhub.co.uk')) return true;
       if (host === 'historyrevisionhub.com' || host === 'www.historyrevisionhub.com') return true;
@@ -80,7 +84,7 @@ function corsHeaders(request, extra = {}) {
   if (isAllowedOrigin(origin)) {
     headers['Access-Control-Allow-Origin'] = origin;
   } else if (!origin) {
-    headers['Access-Control-Allow-Origin'] = 'https://historyrevisionhub.co.uk';
+    headers['Access-Control-Allow-Origin'] = 'https://historystep.co.uk';
   }
   return headers;
 }

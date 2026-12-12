@@ -1,7 +1,7 @@
 /**
  * Mobile Gamification & Zero-Account Progress Backup Engine
  * 100% Local Storage ('hh_gamification_v1') — Zero Accounts, Zero Cloud Sync, Zero PII.
- * The History Revision Hub (historyrevisionhub.co.uk)
+ * HistoryStep (historystep.co.uk)
  */
 
 import { state } from './state.js';
@@ -22,7 +22,7 @@ const STORAGE_KEY_PINNED = 'hh_pinned_units';
 const STORAGE_KEY_WEAK_SPOTS = 'history_weak_spots';
 const STORAGE_KEY_LAST_LESSON = 'hh_last_lesson';
 const BACKUP_PREFIX = 'HRH1:';
-const LIVE_HUB_URL = 'https://historyrevisionhub.co.uk';
+const LIVE_HUB_URL = 'https://historystep.co.uk';
 
 const RANK_TIERS = [
   { min: 0, max: 149, title: 'History Novice', nextXp: 150 },
@@ -831,7 +831,7 @@ export function getLessonMasteryShield(unitId, lessonId) {
 }
 
 async function shareRevisionSummaryPayload(encodedPayload, btnEl) {
-  let shareText = 'Just completed a History revision round on The History Revision Hub!';
+  let shareText = 'Just completed a History revision round on HistoryStep!';
   try {
     const parsed = JSON.parse(decodeURIComponent(encodedPayload));
     const pct = parsed.total > 0 ? Math.round((parsed.score / parsed.total) * 100) : 100;
@@ -843,7 +843,7 @@ async function shareRevisionSummaryPayload(encodedPayload, btnEl) {
   if (typeof navigator !== 'undefined' && typeof navigator.share === 'function') {
     try {
       await navigator.share({
-        title: 'The History Revision Hub — Progress Receipt',
+        title: 'HistoryStep — Progress Receipt',
         text: shareText,
         url: LIVE_HUB_URL,
       });
@@ -872,7 +872,7 @@ async function shareRevisionSummaryPayload(encodedPayload, btnEl) {
  */
 export function renderShareableReceiptHTML({
   title = 'Round Complete!',
-  subtitle = 'The History Revision Hub',
+  subtitle = 'HistoryStep',
   score = 0,
   total = 10,
   xpEarned = 15,

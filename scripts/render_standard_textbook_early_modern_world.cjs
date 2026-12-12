@@ -1,5 +1,5 @@
 /**
- * History Revision Hub — Publisher-Level Master Textbook Engine
+ * HistoryStep — Publisher-Level Master Textbook Engine
  *
  * Target: units/early_modern_world (KS3 Year 8: The Early Modern World, 1450–1750)
  * Output: public/pdfs/early_modern_world_textbook.pdf

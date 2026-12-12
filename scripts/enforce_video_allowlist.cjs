@@ -213,7 +213,7 @@ async function main() {
     const sched = scheduledYT[ytId];
     const schedMs = sched ? Date.parse(sched) : NaN;
     if (!Number.isNaN(schedMs) && nowMs < schedMs) {
-      ytLookup.set(ytId, { ok: true, scheduled: true, author: 'The History Revision Hub' });
+      ytLookup.set(ytId, { ok: true, scheduled: true, author: 'HistoryStep' });
     } else {
       toFetch.push(ytId);
     }
@@ -291,8 +291,8 @@ async function main() {
 
       if (isScheduledHub) {
         const clone = { ...v };
-        if (clone.channel !== 'The History Revision Hub') {
-          clone.channel = 'The History Revision Hub';
+        if (clone.channel !== 'HistoryStep') {
+          clone.channel = 'HistoryStep';
           changed = true;
           if (recordStats) totalBackfilled++;
         }

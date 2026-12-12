@@ -15,7 +15,7 @@ const sharp = require('sharp');
 const ROOT = path.resolve(__dirname, '..');
 const OUT_DIR = path.join(ROOT, 'public', 'images', 'aqa_america_opportunity');
 const MANIFEST_PATH = path.join(ROOT, 'scripts', 'aqa_america_opportunity_commons_manifest.json');
-const UA = 'TheHistoryRevisionHub/2.0 (https://historyrevisionhub.co.uk; educational archival curation)';
+const UA = 'TheHistoryRevisionHub/2.0 (https://historystep.co.uk; educational archival curation)';
 
 function fetchJson(url) {
   return new Promise((resolve, reject) => {

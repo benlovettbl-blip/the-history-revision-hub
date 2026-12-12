@@ -121,6 +121,7 @@ const TEXTBOOK_MAP = {
   },
   aqa_norman_england: { mode: 'spec_only', files: [] },
   aqa_power_people: { mode: 'spec_only', files: [] },
+  aqa_migration_empires: { mode: 'spec_only', files: [] },
   aqa_america_opportunity: { mode: 'spec_only', files: [] },
   cme_new: { mode: 'spec_only', files: [] },
   migrants_britain: { mode: 'spec_only', files: [] },

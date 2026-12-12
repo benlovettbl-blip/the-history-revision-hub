@@ -46,6 +46,7 @@ const AQA_SPAG_16_UNITS = new Set([
   'aqa_conflict_asia',
   'aqa_health_people',
   'aqa_power_people',
+  'aqa_migration_empires',
 ]);
 
 const OCR_PERIOD_STUDY_UNITS = new Set([

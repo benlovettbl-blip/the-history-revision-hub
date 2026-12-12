@@ -1,6 +1,6 @@
 /**
  * Shared Museum-Editorial Design System & Verified PDF Compiler
- * for Official Department Documentation (The History Revision Hub).
+ * for Official Department Documentation (HistoryStep).
  *
  * Enforces:
  *  - Self-hosted local fonts (/fonts/editorial-fonts.css via 127.0.0.1 HTTP server)

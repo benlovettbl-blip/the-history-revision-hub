@@ -158,8 +158,8 @@ export function buildCurrentPageShareUrl() {
   const current = new URL(window.location.href);
   const isLocal = current.hostname === 'localhost' || current.hostname === '127.0.0.1';
   const isHubHost =
-    current.hostname === 'historyrevisionhub.co.uk' ||
-    current.hostname.endsWith('.historyrevisionhub.co.uk');
+    current.hostname === 'historystep.co.uk' ||
+    current.hostname.endsWith('.historystep.co.uk');
   const baseOrigin = isLocal || isHubHost ? current.origin : SITE_ORIGIN;
   const shareUrl = new URL(current.pathname + current.search + current.hash, baseOrigin);
   ['s', 'access', 'staff', 'teacher', 'passkey', 'preview', 'portal', '_v'].forEach((p) =>
@@ -311,8 +311,8 @@ export function shareResearchLabCase({
           : 'Evidence Audit';
   const url = buildResearchLabShareUrl(normLab, caseId);
   const shareTitle = title
-    ? `${title} — ${labTitle} | The History Revision Hub`
-    : `${labTitle} | The History Revision Hub`;
+    ? `${title} — ${labTitle} | HistoryStep`
+    : `${labTitle} | HistoryStep`;
   return triggerShareOrCopy({
     title: shareTitle,
     text: '',
@@ -327,7 +327,7 @@ export function shareResearchLabCase({
 export function shareCurrentPage(btnEl = null) {
   const url = buildCurrentPageShareUrl();
   const title =
-    (typeof document !== 'undefined' && document.title) || 'The History Revision Hub';
+    (typeof document !== 'undefined' && document.title) || 'HistoryStep';
   return triggerShareOrCopy({
     title,
     text: '',
@@ -342,7 +342,7 @@ export function shareHubLesson(btnEl, explicitUnitId = null, explicitLessonIndex
   const ctx = getActiveLessonContext(explicitUnitId, explicitLessonIndex);
   const url = buildPublicShareUrl({ unitId: ctx.unitId, lessonIndex: ctx.lessonIndex });
   return triggerShareOrCopy({
-    title: `${ctx.cleanTitle} | The History Revision Hub`,
+    title: `${ctx.cleanTitle} | HistoryStep`,
     text: '',
     url,
     btnEl,

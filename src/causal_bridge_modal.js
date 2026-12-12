@@ -388,7 +388,7 @@ export async function openCausalBridgeRound(roundIdOrUnitId, options = {}) {
     syncDialogClasses(round);
 
     if (typeof document !== 'undefined') {
-      document.title = `${round.courseTitle} (${round.eraCode}) — Causal Bridge Lab | The History Revision Hub`;
+      document.title = `${round.courseTitle} (${round.eraCode}) — Causal Bridge Lab | HistoryStep`;
     }
 
     const showDatesInStep1 = activeRung === 1 && !(isIwbMode && hideDatesIwb);

@@ -31,6 +31,7 @@ const CANONICAL_UNITS = [
   'aqa_conflict_ww1',
   'aqa_conflict_asia',
   'aqa_power_people',
+  'aqa_migration_empires',
   'aqa_norman_england',
   'australia',
   'cme_new',

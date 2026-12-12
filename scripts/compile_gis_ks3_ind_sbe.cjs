@@ -993,8 +993,8 @@ function buildIndMapL1() {
       artifact_title:
         'Reference Map: Britain’s Industrial Revolution — Coalfields, Steam, Cotton & Iron, 1750–1830 (KS3 Historical GIS Atlas)',
       date: '1750–1830 (2026 Digital GIS Edition)',
-      creator: 'The History Revision Hub Cartographic Studio (d3-geo / Natural Earth 1:10m GIS Vectors)',
-      repository: 'The History Revision Hub Original Cartographic Archive',
+      creator: 'HistoryStep Cartographic Studio (d3-geo / Natural Earth 1:10m GIS Vectors)',
+      repository: 'HistoryStep Original Cartographic Archive',
       accession_id: 'HRH-GIS-KS3IND-L1-1787',
       rights_status: 'Original Hub Cartographic IP (Public Domain Natural Earth GIS Vectors)',
       rights_tier: 'Original Hub Cartographic IP (Public Domain Natural Earth GIS Vectors)',
@@ -1369,8 +1369,8 @@ function buildIndMapL5() {
       artifact_title:
         'Reference Map: Protest, Rotten Boroughs & The Road to Democracy in Great Britain, 1819–1872 (KS3 Historical GIS Atlas)',
       date: '1819–1872 (2026 Digital GIS Edition)',
-      creator: 'The History Revision Hub Cartographic Studio (d3-geo / Natural Earth 1:10m GIS Vectors)',
-      repository: 'The History Revision Hub Original Cartographic Archive',
+      creator: 'HistoryStep Cartographic Studio (d3-geo / Natural Earth 1:10m GIS Vectors)',
+      repository: 'HistoryStep Original Cartographic Archive',
       accession_id: 'HRH-GIS-KS3IND-L5-1832',
       rights_status: 'Original Hub Cartographic IP (Public Domain Natural Earth GIS Vectors)',
       rights_tier: 'Original Hub Cartographic IP (Public Domain Natural Earth GIS Vectors)',
@@ -1792,8 +1792,8 @@ function buildSbeMapL3() {
       artifact_title:
         'Reference Map: Company Rule, Annexation & The 1857 Indian Rebellion Across Undivided India, 1765–1858 (KS3 Historical GIS Atlas)',
       date: '1765–1858 (2026 Digital GIS Edition)',
-      creator: 'The History Revision Hub Cartographic Studio (d3-geo / Historical Pre-Partition Merged GIS Vectors)',
-      repository: 'The History Revision Hub Original Cartographic Archive',
+      creator: 'HistoryStep Cartographic Studio (d3-geo / Historical Pre-Partition Merged GIS Vectors)',
+      repository: 'HistoryStep Original Cartographic Archive',
       accession_id: 'HRH-GIS-KS3SBE-L3-1857',
       rights_status: 'Original Hub Cartographic IP (Public Domain Natural Earth GIS Vectors)',
       rights_tier: 'Original Hub Cartographic IP (Public Domain Natural Earth GIS Vectors)',
@@ -2266,8 +2266,8 @@ function buildSbeMapL4() {
       artifact_title:
         'Reference Map: The Scramble for Africa — Imperial Partition, Maxim Guns & Resistance, 1879–1914 (KS3 Historical GIS Atlas)',
       date: '1879–1914 (2026 Digital GIS Edition)',
-      creator: 'The History Revision Hub Cartographic Studio (d3-geo / 1914 Historical & Natural Earth GIS Vectors)',
-      repository: 'The History Revision Hub Original Cartographic Archive',
+      creator: 'HistoryStep Cartographic Studio (d3-geo / 1914 Historical & Natural Earth GIS Vectors)',
+      repository: 'HistoryStep Original Cartographic Archive',
       accession_id: 'HRH-GIS-KS3SBE-L4-1884',
       rights_status: 'Original Hub Cartographic IP (Public Domain Natural Earth & Historical GIS Vectors)',
       rights_tier: 'Original Hub Cartographic IP (Public Domain Natural Earth & Historical GIS Vectors)',

@@ -1,5 +1,5 @@
 /**
- * History Revision Hub — Publisher-Level Standard Textbook Engine
+ * HistoryStep — Publisher-Level Standard Textbook Engine
  *
  * Target: units/cme_new (Key Topic 2: The Escalating Conflict, 1964–1973)
  * Output: public/pdfs/cme_new_textbook_KT2.pdf
@@ -388,7 +388,7 @@ async function buildPublisherTextbookHtmlKT2() {
   const coverBase64 = getBase64Image('/units/cme_new/assets/kt2_cover.jpg');
 
   // Generate high-contrast QR Code for Key Topic 2 interactive quiz & flashcards
-  const quizUrl = 'https://historyrevisionhub.co.uk/?unit=cme_new&quiz=true&lesson=4';
+  const quizUrl = 'https://historystep.co.uk/?unit=cme_new&quiz=true&lesson=4';
   const qrDataUrl = await QRCode.toDataURL(quizUrl, {
     width: 140,
     margin: 1,
@@ -1186,7 +1186,7 @@ async function buildPublisherTextbookHtmlKT2() {
       <div style="border-bottom: 2px solid #000000; padding-bottom: 2px; margin-bottom: 4px;" data-department-name="The History Department">
         <div style="display: flex; justify-content: space-between; align-items: baseline;">
           <span class="school-brand-target" style="font-family: 'Inter', sans-serif; font-size: 11pt; font-weight: 900; letter-spacing: 2px; text-transform: uppercase;">The History Department</span>
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; letter-spacing: 1px; text-transform: uppercase;">GCSE History Revision Hub &bull; Course Textbook</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; letter-spacing: 1px; text-transform: uppercase;">GCSE HistoryStep &bull; Course Textbook</span>
         </div>
         <div style="display: flex; justify-content: space-between; align-items: baseline; margin-top: 1px; border-top: 1px solid #000; padding-top: 2px;">
           <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 800; letter-spacing: 0.5px; text-transform: uppercase; color: #222;">
@@ -1638,7 +1638,7 @@ async function buildPublisherTextbookHtmlKT2() {
 
         <!-- Running Footer -->
         <div class="running-footer">
-          <span>The History Revision Hub &bull; GCSE History Student Textbook</span>
+          <span>HistoryStep &bull; GCSE History Student Textbook</span>
           <span>Page ${leftPageNum} of 12</span>
         </div>
       </div>
@@ -1671,7 +1671,7 @@ async function buildPublisherTextbookHtmlKT2() {
 
         <!-- Running Footer -->
         <div class="running-footer">
-          <span>The History Revision Hub &bull; GCSE History Student Textbook</span>
+          <span>HistoryStep &bull; GCSE History Student Textbook</span>
           <span>Page ${rightPageNum} of 12</span>
         </div>
       </div>
@@ -1689,7 +1689,7 @@ async function buildPublisherTextbookHtmlKT2() {
       <div style="border-bottom: 2px solid #000000; padding-bottom: 2px; margin-bottom: 4px;" data-department-name="The History Department">
         <div style="display: flex; justify-content: space-between; align-items: baseline;">
           <span class="school-brand-target" style="font-family: 'Inter', sans-serif; font-size: 11pt; font-weight: 900; letter-spacing: 2px; text-transform: uppercase;">The History Department</span>
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; letter-spacing: 1px; text-transform: uppercase;">GCSE History Revision Hub &bull; Specification Review</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; letter-spacing: 1px; text-transform: uppercase;">GCSE HistoryStep &bull; Specification Review</span>
         </div>
         <div style="display: flex; justify-content: space-between; align-items: baseline; margin-top: 1px; border-top: 1px solid #000; padding-top: 2px;">
           <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 800; letter-spacing: 0.5px; text-transform: uppercase; color: #222;">

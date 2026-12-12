@@ -43,7 +43,7 @@ function renderKs2Ks3BackCover({
   extraPageClass = '',
   checkpoints = [],
   qrSpots = null,
-  footerQuip = 'The History Revision Hub &bull; Independent Curriculum Workbook &bull; Retain for Progress Review',
+  footerQuip = 'HistoryStep &bull; Independent Curriculum Workbook &bull; Retain for Progress Review',
   renderFooterStrip = null,
 }) {
   const isDense8Row = checkpoints.length >= 8;
@@ -112,32 +112,32 @@ function renderKs2Ks3BackCover({
     {
       label: mode === 'ks2' ? 'All Lessons' : 'All Enquiries',
       sub: 'Unit Hub & Audio',
-      url: `https://historyrevisionhub.co.uk/?view=lessons&unit=${unitId}`,
+      url: `https://historystep.co.uk/?view=lessons&unit=${unitId}`,
     },
     {
       label: 'Mind-Map Hub',
       sub: 'Interactive Map',
-      url: `https://historyrevisionhub.co.uk/?view=mindmap&unit=${unitId}`,
+      url: `https://historystep.co.uk/?view=mindmap&unit=${unitId}`,
     },
     {
       label: 'Living Timeline',
       sub: 'Milestones Slider',
-      url: `https://historyrevisionhub.co.uk/?view=timeline&unit=${unitId}`,
+      url: `https://historystep.co.uk/?view=timeline&unit=${unitId}`,
     },
     {
       label: 'Quizzes & Cards',
       sub: 'Self-Marking Recall',
-      url: `https://historyrevisionhub.co.uk/?view=quiz&unit=${unitId}`,
+      url: `https://historystep.co.uk/?view=quiz&unit=${unitId}`,
     },
     {
       label: 'Revision Arcade',
       sub: 'History Games',
-      url: `https://historyrevisionhub.co.uk/?view=arcade&unit=${unitId}`,
+      url: `https://historystep.co.uk/?view=arcade&unit=${unitId}`,
     },
     {
       label: 'Story Companion',
       sub: 'Read-Aloud Audio',
-      url: `https://historyrevisionhub.co.uk/?view=reading&unit=${unitId}`,
+      url: `https://historystep.co.uk/?view=reading&unit=${unitId}`,
     },
   ];
 

@@ -18,7 +18,7 @@ const ROOT_DIR = path.resolve(__dirname, '..');
 const UNITS_DIR = path.join(ROOT_DIR, 'units');
 
 console.log('='.repeat(70));
-console.log('👀 THE HISTORY REVISION HUB — REAL-TIME TEXTBOOK COMPILATION WATCHER');
+console.log('👀 HISTORYSTEP — REAL-TIME TEXTBOOK COMPILATION WATCHER');
 console.log('='.repeat(70));
 console.log(`Watching curriculum files in: ${UNITS_DIR}\n`);
 

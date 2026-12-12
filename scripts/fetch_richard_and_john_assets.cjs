@@ -19,7 +19,7 @@ const ROOT = path.resolve(__dirname, '..');
 const OUT_DIR = path.join(ROOT, 'public', 'images', 'richard_and_john');
 fs.mkdirSync(OUT_DIR, { recursive: true });
 
-const UA = 'TheHistoryRevisionHub/2.0 (https://historyrevisionhub.co.uk; educational archival curation)';
+const UA = 'TheHistoryRevisionHub/2.0 (https://historystep.co.uk; educational archival curation)';
 
 function fetchJson(url) {
   return new Promise((resolve, reject) => {

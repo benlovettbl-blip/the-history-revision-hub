@@ -203,7 +203,7 @@
       "skill": "Historical Significance: Humanisation & Cultural Context",
       "card_image": "/images/upgraded/ks3-modern/shoah_l1_block1_tarbut_school_poland_1933.jpg",
       "card_position": "center 20%",
-      "prologue": "Before the outbreak of the Second World War, approximately 9.5 million Jewish people lived across Europe. They did not form a single, uniform community; rather, European Jewry was an extraordinarily rich and diverse tapestry of languages, traditions, occupations, and beliefs. Why is it impossible to grasp what was destroyed during the Holocaust without first discovering how European Jews lived, worked, and thrived before Nazi tyranny began?",
+      "prologue": "In the early 1930s, around 9.5 million Jewish people lived across Europe, speaking varied languages and pursuing every kind of trade and faith. From Warsaw printing shops to quiet market towns, families built vibrant communities before Nazi persecution shattered their world.",
       "causal_domino_spine": {
         "title": "5-Stage Enquiry Roadmap",
         "subtitle": "Diversity, Assimilation, and the Shift to Racial Antisemitism",
@@ -1956,7 +1956,7 @@
       },
       "vocab_cloze_text": "Before 1933, over nine million Jewish people enriched European life, from [Yiddish]-speaking communities and small Eastern European [Shtetl] towns to integrated citizens experiencing [Assimilation] in Germany and [Sephardic Jews] in bustling ports like Salonika. Unlike older religious prejudice, modern [Racial Antisemitism] falsely claimed Jewish identity was fixed in blood, laying ideological foundations for Nazi persecution.",
       "prologue_audio": "/audio/lessons/the_shoah/lesson_1_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "banner": {
         "image": "/images/upgraded/ks3-modern/shoah_l1_banner_warsaw_jewish_quarter_1934.jpg",
         "alt": "Two young Hasidic Jewish men in caps and long coats walking across the cobbled tramway junction of Nalewki Street in Warsaw’s bustling Jewish quarter while tram No. 1 and pedestrians pass behind them (photographed by Willem van de Poll, 1934)",
@@ -2054,7 +2054,7 @@
       "skill": "Causation & Consequence: Escalation of State Persecution",
       "card_image": "/images/the_shoah/shoah_l2_b0_sa_boycott_shop_window_1933.jpg",
       "card_position": "center 35%",
-      "prologue": "When Adolf Hitler was appointed Chancellor in January 1933, roughly 500,000 Jews lived in Germany. Over the next six years, the Nazi regime did not immediately begin mass murder; instead, it orchestrated a systematic, legal, and economic campaign to isolate, impoverish, and humiliate German Jews. How did gradual bureaucratic decrees, the Nuremberg Laws, and the violent terror of the November Pogrom transform proud German citizens into stateless refugees?",
+      "prologue": "Within weeks of Adolf Hitler becoming Chancellor in 1933, stormtroopers picketed Jewish shops while new decrees barred Jewish judges and teachers from office. Step by step, German law began stripping ordinary citizens of their livelihoods, neighbours, and belonging.",
       "causal_domino_spine": {
         "title": "Escalation of Persecution 1933–1939: Chronology Spine",
         "subtitle": "From the April Boycott to the Eve of World War II",
@@ -3628,7 +3628,7 @@
       },
       "vocab_cloze_text": "Between 1933 and 1938, hundreds of decrees imposed [Social Death] on German Jews, culminating in the September 1935 [Nuremberg Laws] stripping them of Reich citizenship. Terror escalated openly during [Kristallnacht (November Pogrom)] in November 1938 as synagogues burned and 30,000 Jewish men were sent to camps. Although 32 nations failed refugees at the 1938 [Evian Conference], Britain admitted nearly 10,000 children via the [Kindertransport].",
       "prologue_audio": "/audio/lessons/the_shoah/lesson_2_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "banner": {
         "image": "/images/upgraded/ks3-modern/shoah_l2_banner_aachen_synagogue_kristallnacht_1938.jpg",
         "alt": "Scorched masonry arches, peeling plaster, and charred roof timbers inside the burned-out Aachen Synagogue after SA and SS arson squads torched synagogues across Germany during the Kristallnacht pogrom of 9–10 November 1938",
@@ -3720,7 +3720,7 @@
       "skill": "Source Utility & Historical Empathy: Ghetto Life & The Ringelblum Archive",
       "card_image": "/images/the_shoah/shoah_l3_b3_krochmalna_street_warsaw_ghetto.jpg",
       "card_position": "center 45%",
-      "prologue": "On 1 September 1939, Nazi Germany invaded Poland, unleashing the Second World War. Overnight, over two million Polish Jews fell under brutal Nazi military control. The regime rapidly abandoned plans for voluntary emigration and embarked on violent segregation. Confining families behind towering brick walls in overcrowded ghettos like Warsaw and Łódź, the Nazis attempted to break the human spirit through starvation, typhus, and forced labour. How did imprisoned Jewish communities fight to preserve their humanity, culture, and truth?",
+      "prologue": "When Germany invaded Poland on 1 September 1939, more than two million Polish Jews suddenly fell under brutal Nazi occupation. Within three weeks, SS orders forced rural families toward crowded railway cities—marking a grim turn from expulsion toward enclosed confinement.",
       "causal_domino_spine": {
         "title": "War & Ghettoisation 1939–1941: Chronology Spine",
         "subtitle": "From the Conquest of Poland to the Creation of Sealed Ghettos",
@@ -5291,7 +5291,7 @@
       },
       "vocab_cloze_text": "Following the 1939 invasion of Poland and Reinhard Heydrich’s secret [Schnellbrief], German occupiers sealed millions of Jews inside overcrowded urban [Ghetto] districts where a [Judenrat] was forced to administer daily German orders. Amid deliberate starvation and typhus, families practised [Spiritual Resistance] through secret schools, prayer, and Emanuel Ringelblum’s buried [Oneg Shabbat] archive beneath Warsaw.",
       "prologue_audio": "/audio/lessons/the_shoah/lesson_3_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "banner": {
         "image": "/images/upgraded/ks3-modern/shoah_l3_banner_warsaw_ghetto_footbridge_1942.jpg",
         "alt": "Elevated wooden pedestrian footbridge spanning Chłodna Street in 1942 to link the Small Ghetto and Large Ghetto in Nazi-occupied Warsaw while non-Jewish street traffic and guards pass along the fenced avenue underneath",
@@ -5403,7 +5403,7 @@
       "skill": "Causation & Turning Points: The \"Holocaust by Bullets\"",
       "card_image": "/images/the_shoah/shoah_l4_b2_babi_yar_clothes_haehle_1941.jpg",
       "card_position": "center 30%",
-      "prologue": "On 22 June 1941, Nazi Germany launched Operation Barbarossa, invading the Soviet Union with over three million troops. This was not a conventional war; Hitler explicitly ordered an ideological war of total extermination against \"Judeo-Bolshevism\". Marching directly behind the Wehrmacht combat units were four paramilitary death squads known as the Einsatzgruppen, supported by Order Police battalions and local collaborators. In open ravines, forests, and pits across Ukraine, Belarus, and the Baltic States, over 1.5 million Jewish people were murdered by mass shooting. Why was this \"Holocaust by Bullets\" the decisive turning point into total genocide?",
+      "prologue": "At dawn on 22 June 1941, over three million German and allied troops invaded the Soviet Union in an explicit war of annihilation. Behind the advancing army marched mobile killing squads, turning Nazi persecution into systematic mass shooting.",
       "causal_domino_spine": {
         "title": "The Shift to Mass Murder 1941–1942: Chronology Spine",
         "subtitle": "From Operation Barbarossa to the Killings at Babi Yar",
@@ -7149,7 +7149,7 @@
       },
       "vocab_cloze_text": "When Hitler launched [Operation Barbarossa] against the Soviet Union in June 1941, four mobile SS [Einsatzgruppen] squads followed the army east to carry out the [Holocaust by Bullets]. At the [Babi Yar] ravine outside Kyiv in September 1941, over 33,771 Jews were shot in two days, while ordinary German conscripts in units like [Reserve Police Battalion 101] also took part in mass shootings.",
       "prologue_audio": "/audio/lessons/the_shoah/lesson_4_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "banner": {
         "image": "/images/upgraded/ks3-modern/shoah_l4_banner_barbarossa_eastern_front_1941.jpg",
         "alt": "German Wehrmacht soldiers inspecting a disabled Soviet KV-2 heavy tank beside an open grain field during the opening weeks of Operation Barbarossa on the Eastern Front in summer 1941",
@@ -7242,7 +7242,7 @@
       "skill": "Historical Evidence & Agency: Industrialised Murder vs Armed Resistance",
       "card_image": "/images/the_shoah/shoah_l5_b3_warsaw_ghetto_uprising_burning_1943.jpg",
       "card_position": "center 25%",
-      "prologue": "By early 1942, Nazi policy shifted from mass shootings in open pits to the full-scale industrial extermination of every Jewish person within German reach. At a lakeside villa in Wannsee, senior civil servants coordinated the logistics of state-sponsored murder. Dedicated death camps like Treblinka and the vast complex of Auschwitz-Birkenau transformed modern technology, railways, and chemical pesticides into an assembly line of death. Yet even in the face of this overwhelming machinery, Jewish victims fought back with extraordinary heroism. How did industrial murder operate, and how did armed resistance shatter the myth of passive victimhood?",
+      "prologue": "On 20 January 1942, fifteen senior Nazi officials and civil servants—over half holding doctorates—met in Berlin to coordinate the murder of Europe’s Jews. State railways and dedicated camps soon scaled up killing, even as trapped communities refused to surrender silently.",
       "causal_domino_spine": {
         "title": "The Industrial \"Final Solution\" 1942–1944: Chronology Spine",
         "subtitle": "From the Wannsee Conference to the Death Camp Uprisings",
@@ -9050,7 +9050,7 @@
       },
       "vocab_cloze_text": "In January 1942, senior officials at the [Wannsee Conference] coordinated continental deportations as [Operation Reinhard] built Bełżec, Sobibór, and Treblinka—each a pure [Extermination Camp] alongside Auschwitz-Birkenau. Defying impossible odds, Mordechai Anielewicz’s [ŻOB (Jewish Combat Organisation)] fought German troops for four weeks in the 1943 Warsaw Ghetto Uprising, while [Sonderkommando] prisoners revolted at Treblinka, Sobibór, and Birkenau.",
       "prologue_audio": "/audio/lessons/the_shoah/lesson_5_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "banner": {
         "image": "/images/upgraded/ks3-modern/shoah_l5_banner_birkenau_gatehouse_tracks.jpg",
         "alt": "Railway tracks converging straight toward the red-brick main guardhouse entrance tower and timber watchtowers of Auschwitz II-Birkenau extermination camp in occupied Poland",
@@ -9157,7 +9157,7 @@
       "skill": "Historical Interpretation: Complicity, Collaboration & The Righteous",
       "card_image": "/images/the_shoah/shoah_l6_b4_auschwitz_birkenau_aerial_1944_nara.jpg",
       "card_position": "center 20%",
-      "prologue": "The destruction of six million European Jews could never have been accomplished by Adolf Hitler or the SS alone. It required the active collaboration, administrative diligence, or passive silence of hundreds of thousands of people across the European continent—from German railway clerks scheduling deportation trains to foreign puppet governments rounding up their own citizens. Yet amidst widespread complicity and moral collapse, a courageous minority risked their lives to rescue their Jewish neighbours. Who bore responsibility for the genocide, and what drove the few who chose to act?",
+      "prologue": "Genocide across Europe never rested on armed SS guards alone; quiet ministry lawyers and railway clerks billed cattle-train journeys like routine passenger tickets. Facing vast state machinery and local collaboration, ordinary Europeans everywhere faced stark moral choices between indifference, complicity, and dangerous rescue.",
       "causal_domino_spine": {
         "title": "5-Stage Enquiry Roadmap",
         "subtitle": "The Spectrum of Complicity and the Courage of Rescue",
@@ -10738,7 +10738,7 @@
       },
       "vocab_cloze_text": "Across occupied Europe, genocide relied on bureaucratic [Complicity] and active [Collaboration], exemplified when French police arrested 13,000 Jews during Paris’s July 1942 [Vel’ d’Hiv Roundup]. Yet courageous rescuers honoured as [Righteous Among the Nations]—including Danish citizens and villagers at Le Chambon—saved thousands, even as Polish courier [Jan Karski] risked his life to warn Allied leaders in 1942.",
       "prologue_audio": "/audio/lessons/the_shoah/lesson_6_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "banner": {
         "image": "/images/upgraded/ks3-modern/shoah_l6_banner_righteous_among_nations_yad_vashem.jpg",
         "alt": "Inscribed stone marker reading Garden of the Righteous in Hebrew, English, and French set beneath carob trees alongside a memorial sculpture in the Garden of the Righteous Among the Nations at Yad Vashem, Jerusalem",
@@ -10833,7 +10833,7 @@
       "skill": "Historical Significance & Legacy: Bearing Witness & Genocide Law",
       "card_image": "/images/the_shoah/shoah_l7_b2_bergen_belsen_dp_camp_1946.jpg",
       "card_position": "center 30%",
-      "prologue": "In the final months of the Second World War, as Allied forces closed in on Germany, the Nazi regime forced hundreds of thousands of starving camp inmates onto brutal \"death marches\". When Allied soldiers liberated camps like Majdanek, Auschwitz, and Bergen-Belsen in 1944 and 1945, they encountered an unimaginable scene of horror. For surviving victims, liberation was not an instant return to normal life; it was the beginning of an agonising realisation that entire families, communities, and centuries of European Jewish culture had been wiped from the face of the earth. What was lost in the Shoah, and what does survivor testimony demand of future generations?",
+      "prologue": "In winter 1944–45, as Allied armies advanced, SS guards forced starving prisoners onto freezing death marches where over two hundred thousand perished. When troops finally entered the camps, liberation ended the killing yet confronted survivors with the scale of what had been destroyed.",
       "causal_domino_spine": {
         "title": "Liberation, Aftermath & Legacy 1944–1948: Chronology Spine",
         "subtitle": "From the Death Marches to the UN Genocide Convention",
@@ -12434,7 +12434,7 @@
       },
       "vocab_cloze_text": "As Allied armies closed in during 1944–45, SS guards forced starving prisoners onto brutal winter [Death Marches] before liberation exposed Nazi crimes. Survivors rebuilt shattered lives inside [Displaced Persons (DP) Camps] or in Britain among the 300 [Windermere Children]. Between 1945 and 1948, Allied judges held the [Nuremberg Trials] and international law adopted Raphael Lemkin’s legal concept of [Genocide].",
       "prologue_audio": "/audio/lessons/the_shoah/lesson_7_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "banner": {
         "image": "/images/upgraded/ks3-modern/shoah_l7_banner_nuremberg_courtroom_600.jpg",
         "alt": "Wood-panelled Courtroom 600 inside the Palace of Justice at Nuremberg where the Allied International Military Tribunal tried senior Nazi leaders for War Crimes and Crimes Against Humanity in 1945–1946",

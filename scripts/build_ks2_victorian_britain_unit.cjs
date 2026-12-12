@@ -3119,7 +3119,7 @@ const MINDMAP_JSON = {
   paperLabel: 'Key Stage 2 History',
   courseTitle: 'Victorian Britain — Steam Railways, Factories, Workhouses and Classrooms (1837–1901)',
   examDateBoundary: '1837–1901',
-  disclaimer: 'The History Revision Hub — Key Stage 2 Primary History Mind Map.',
+  disclaimer: 'HistoryStep — Key Stage 2 Primary History Mind Map.',
   root: {
     id: 'root',
     tier: 0,

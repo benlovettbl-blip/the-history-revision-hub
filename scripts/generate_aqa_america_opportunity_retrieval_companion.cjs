@@ -18,7 +18,7 @@ if (require.main === module && !process.env.ALLOW_LEGACY_COMPANION) {
  * - Exact 16-page physical PDF output verified via `pdf-parse` (Zero Skia Spillover).
  * - 120 questions (10 per lesson, 2 per Stage 1–5) pulled directly from `data/aqa_america_opportunity.json`.
  * - 3-Tier Cognitive Progression pips (▸ Core, ▸▸ Causal, ▸▸▸ Synoptic).
- * - 100% Institutional Neutrality (`data-department-name` customizer, `historyrevisionhub.co.uk` QR codes).
+ * - 100% Institutional Neutrality (`data-department-name` customizer, `historystep.co.uk` QR codes).
  */
 
 const fs = require('fs');
@@ -119,7 +119,7 @@ function buildQuizData() {
 }
 
 function renderLessonQuestionPage(lesson, pageNum) {
-  const qrUrl = `https://historyrevisionhub.co.uk/?view=lessons&unit=aqa_america_opportunity&lesson=${encodeURIComponent(lesson.lessonId)}`;
+  const qrUrl = `https://historystep.co.uk/?view=lessons&unit=aqa_america_opportunity&lesson=${encodeURIComponent(lesson.lessonId)}`;
   const qrSvg = generateQrSvg(qrUrl);
 
   const questionsHtml = lesson.questions
@@ -363,7 +363,7 @@ function generateHtml(quizData) {
 <body>
   <div class="a4-page page-container cover-page" id="page-1">
     <div class="cover-top-banner" data-department-name="The History Department">
-      <span class="school-brand-target">The History Department</span> &bull; THE HISTORY REVISION HUB
+      <span class="school-brand-target">The History Department</span> &bull; HISTORYSTEP
     </div>
     <h1 class="cover-title">America, 1920–1973: Opportunity &amp; Inequality</h1>
     <div class="cover-subtitle">AQA GCSE (9–1) History Paper 1 Section A (8145/1A/D) &bull; Master Knowledge Retrieval Companion</div>
@@ -393,7 +393,7 @@ function generateHtml(quizData) {
       </table>
     </div>
     <div class="page-footer">
-      <div class="footer-left">AQA is a registered trademark of AQA Education. The History Revision Hub is an independent publisher; not endorsed by AQA.</div>
+      <div class="footer-left">AQA is a registered trademark of AQA Education. HistoryStep is an independent publisher; not endorsed by AQA.</div>
       <div class="footer-right">Page 1 of 16</div>
     </div>
   </div>

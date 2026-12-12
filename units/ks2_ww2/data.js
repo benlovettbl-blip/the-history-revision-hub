@@ -615,8 +615,7 @@ window.UNIT_DATA = {
           }
         ]
       },
-      "prologue": "On a sunny Sunday morning in September 1939, millions of British families gathered around their radios to hear that Britain was at war. Within minutes, air raid sirens wailed across London, and every person — even babies — had a gas mask to carry. Why did ordinary families have to cover every window and paint street kerbs white?",
-      "blurb": "On a sunny Sunday morning in September 1939, millions of British families gathered around their radios to hear that Britain was at war. Within minutes, air raid sirens wailed across London, and every person — even babies — had a gas mask to carry. Why did ordinary families have to cover every window and paint street kerbs white?",
+      "prologue": "On Sunday morning, 3 September 1939, families across Britain gathered quietly beside their wireless radios as war was announced. Within days, everyone carried a boxed gas mask on a string, and ordinary neighbourhoods prepared for dramatic changes at home.",
       "sources": [
         {
           "id": "ks2_ww2_l1_src_a",
@@ -885,7 +884,7 @@ window.UNIT_DATA = {
       },
       "vocab_cloze_text": "When Britain entered the Second World War on 3 September 1939, families prepared for enemy air raids. Every child carried a boxed [Gas Mask] on a shoulder string, and houses covered windows at night to obey the [Blackout]. Out in the dark streets, volunteer patrols led by each local [ARP Warden] checked for chinks of light while listening for the wailing [Air Raid Siren].",
       "prologue_audio": "/audio/lessons/ks2_ww2/lesson_1_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "banner": {
         "image": "/images/upgraded/ks2-ww2/l01_banner_chelsea_searchlight_h1291.jpg",
         "caption": "Anti-Aircraft Searchlight and Sandbagged Emplacement at Royal Hospital Chelsea, London (17 April 1940)",
@@ -1490,7 +1489,6 @@ window.UNIT_DATA = {
         ]
       },
       "prologue": "Starting on 1 September 1939, 1.5 million children marched to city railway stations with cardboard name labels pinned to their coats and gas mask boxes over their shoulders. Sent away to stay with strangers in the countryside, some found kindness and green fields, while others felt deeply homesick.",
-      "blurb": "Starting on 1 September 1939, 1.5 million children marched to city railway stations with cardboard name labels pinned to their coats and gas mask boxes over their shoulders. Sent away to stay with strangers in the countryside, some found kindness and green fields, while others felt deeply homesick.",
       "sources": [
         {
           "id": "ks2_ww2_l2_src_a",
@@ -2400,8 +2398,7 @@ window.UNIT_DATA = {
           }
         ]
       },
-      "prologue": "Before World War II, millions of Jewish children across Europe played in football teams, went on seaside holidays, and carried sweet cones on their first day of school. After 1933, Nazi laws in Germany took away their everyday rights step by step — until Jewish children were even banned from their own classrooms.",
-      "blurb": "Before World War II, millions of Jewish children across Europe played in football teams, went on seaside holidays, and carried sweet cones on their first day of school. After 1933, Nazi laws in Germany took away their everyday rights step by step — until Jewish children were even banned from their own classrooms.",
+      "prologue": "Before the Second World War, Jewish children across Europe played in football teams, rode bicycles, and carried bright sweet cones on their first day of school. After 1933, unfair Nazi laws in Germany began taking those everyday freedoms away step by step.",
       "sources": [
         {
           "id": "ks2_ww2_l3_src_a",
@@ -2692,7 +2689,7 @@ window.UNIT_DATA = {
       },
       "vocab_cloze_text": "Before 1933, Jewish children in Germany enjoyed ordinary schooldays and carried a sweet-filled [Schultüte] cone on their first morning at school. Once Adolf Hitler took power, cruel [Discrimination] spread across daily life and stripped Jewish families of their equal [Civil Rights]. By November 1938, state-backed [Persecution] banned Jewish pupils from German schools altogether.",
       "prologue_audio": "/audio/lessons/ks2_ww2/lesson_3_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "banner": {
         "image": "/images/upgraded/ks2-ww2/l03_banner_prewar_jewish_warsaw_1934.jpg",
         "caption": "Pre-War Everyday Street Life on Nalewki Street in Warsaw's Jewish Quarter (1934)",
@@ -3294,7 +3291,6 @@ window.UNIT_DATA = {
         ]
       },
       "prologue": "After the violent attacks of November 1938, Britain agreed to welcome nearly 10,000 unaccompanied refugee children on rescue trains and ferries called the Kindertransport. Nine-year-old Vera Löwyová left Prague with one small suitcase, her diary, and her porcelain doll to begin a new life in England.",
-      "blurb": "After the violent attacks of November 1938, Britain agreed to welcome nearly 10,000 unaccompanied refugee children on rescue trains and ferries called the Kindertransport. Nine-year-old Vera Löwyová left Prague with one small suitcase, her diary, and her porcelain doll to begin a new life in England.",
       "sources": [
         {
           "id": "ks2_ww2_l4_src_a",
@@ -4166,8 +4162,7 @@ window.UNIT_DATA = {
           }
         ]
       },
-      "prologue": "In December 1938, a young London stockbroker named Nicholas Winton cancelled his skiing holiday to join brave volunteers in Prague. Working in a race against time before war broke out, their team organised eight trains that rescued 669 children — and Winton kept his scrapbook secret in his attic for nearly fifty years.",
-      "blurb": "In December 1938, a young London stockbroker named Nicholas Winton cancelled his skiing holiday to join brave volunteers in Prague. Working in a race against time before war broke out, their team organised eight trains that rescued 669 children — and Winton kept his scrapbook secret in his attic for nearly fifty years.",
+      "prologue": "In December 1938, young Londoner Nicholas Winton cancelled his winter skiing holiday after an urgent phone call from Prague. Working quickly beside brave volunteers, he helped organise eight rescue trains that carried 669 children safely away from danger.",
       "sources": [
         {
           "id": "ks2_ww2_l5_src_a",
@@ -4433,7 +4428,7 @@ window.UNIT_DATA = {
       },
       "vocab_cloze_text": "In December 1938, stockbroker Nicholas Winton refused to be a silent [Bystander] when he saw families in danger in Prague. Choosing to act as a determined [Upstander], he worked with volunteers in Prague and London to build a life-saving [Rescue Chain]. Together they arranged foster homes and every official [Visa] needed to bring 669 children safely to Britain.",
       "prologue_audio": "/audio/lessons/ks2_ww2/lesson_5_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "banner": {
         "image": "/images/upgraded/ks2-ww2/l05_banner_winton_train_locomotive_cc0.jpg",
         "caption": "Commemorative 'The Winton Train (1939–2009): Prague – London' Steam Locomotive at Liverpool Street Station",
@@ -5078,7 +5073,6 @@ window.UNIT_DATA = {
         ]
       },
       "prologue": "From September 1940, German bombers attacked London for 57 nights in a row and bombed ports and factory cities across Britain. Families sheltered in garden Anderson shelters, indoor steel Morrison cages, and deep Underground stations while firefighters and volunteers risked their lives above ground.",
-      "blurb": "From September 1940, German bombers attacked London for 57 nights in a row and bombed ports and factory cities across Britain. Families sheltered in garden Anderson shelters, indoor steel Morrison cages, and deep Underground stations while firefighters and volunteers risked their lives above ground.",
       "sources": [
         {
           "id": "ks2_ww2_l6_src_a",
@@ -6008,7 +6002,6 @@ window.UNIT_DATA = {
         ]
       },
       "prologue": "Before 1939, island Britain brought in over 70% of its food by ship. When German submarines attacked food convoys in the Atlantic Ocean, Britain introduced ration books so rich and poor received fair shares — and turned flower gardens, school fields, and parks into vegetable allotments!",
-      "blurb": "Before 1939, island Britain brought in over 70% of its food by ship. When German submarines attacked food convoys in the Atlantic Ocean, Britain introduced ration books so rich and poor received fair shares — and turned flower gardens, school fields, and parks into vegetable allotments!",
       "sources": [
         {
           "id": "ks2_ww2_l7_src_a",
@@ -6901,8 +6894,7 @@ window.UNIT_DATA = {
           }
         ]
       },
-      "prologue": "With millions of men away in the armed forces, Britain became the first country in the world to call up women by law for war work in December 1941. Women drove farm tractors, felled forest timber, filled explosive shells, welded bombers, and even flew brand-new Spitfires to RAF airfields!",
-      "blurb": "With millions of men away in the armed forces, Britain became the first country in the world to call up women by law for war work in December 1941. Women drove farm tractors, felled forest timber, filled explosive shells, welded bombers, and even flew brand-new Spitfires to RAF airfields!",
+      "prologue": "In December 1941, Britain became the first nation to call up women by law for vital wartime work while millions of men served overseas. Across muddy fields, timber woods, and bustling workshops, women stepped into new roles that kept the country running.",
       "sources": [
         {
           "id": "ks2_ww2_l8_src_a",
@@ -7187,7 +7179,7 @@ window.UNIT_DATA = {
       },
       "vocab_cloze_text": "In December 1941, Parliament passed [Conscription] calling unmarried women up for vital wartime service. Over 80,000 Land Girls joined the [Women's Land Army] to plough fields and harvest crops, while hardy [Lumberjills] felled timber in British forests. Hundreds of thousands more worked inside dangerous factories making [Munitions] such as shells, bullets, and aircraft parts.",
       "prologue_audio": "/audio/lessons/ks2_ww2/lesson_8_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "banner": {
         "image": "/images/upgraded/ks2-ww2/l08_banner_land_girls_flax_harvest_d9617.jpg",
         "caption": "Three Women's Land Army 'Land Girls' Harvesting Flax by Tractor in Huntingdonshire (1942)",
@@ -7818,7 +7810,6 @@ window.UNIT_DATA = {
         ]
       },
       "prologue": "Deep in the Buckinghamshire countryside at a Victorian house codenamed \"Station X\", 10,000 mathematicians, puzzle-solvers, and Wrens worked in total secrecy. By building clever machines to crack Nazi Germany's Enigma codes, they saved countless ships and shortened World War II by at least two years.",
-      "blurb": "Deep in the Buckinghamshire countryside at a Victorian house codenamed \"Station X\", 10,000 mathematicians, puzzle-solvers, and Wrens worked in total secrecy. By building clever machines to crack Nazi Germany's Enigma codes, they saved countless ships and shortened World War II by at least two years.",
       "sources": [
         {
           "id": "ks2_ww2_l9_src_a",
@@ -8713,8 +8704,7 @@ window.UNIT_DATA = {
           }
         ]
       },
-      "prologue": "On 8 May 1945 — Victory in Europe (VE) Day — church bells rang out, blackout curtains came down, and children sat at long street-party tables decked in bunting. Yet with bombed homes to rebuild and loved ones lost across Britain and the Commonwealth, peace also brought a lasting duty to remember.",
-      "blurb": "On 8 May 1945 — Victory in Europe (VE) Day — church bells rang out, blackout curtains came down, and children sat at long street-party tables decked in bunting. Yet with bombed homes to rebuild and loved ones lost across Britain and the Commonwealth, peace also brought a lasting duty to remember.",
+      "prologue": "On 8 May 1945, church bells rang out, blackout curtains came down, and neighbours shared cakes at street-party tables draped in bright bunting. Yet as towns began rebuilding and rationing stayed on, peace also brought quiet sadness and a duty to remember.",
       "sources": [
         {
           "id": "ks2_ww2_l10_src_a",
@@ -8992,7 +8982,7 @@ window.UNIT_DATA = {
       },
       "vocab_cloze_text": "Street parties filled Britain on 8 May 1945 as crowds celebrated [VE Day] and the end of war in Europe. Victory depended on millions of men and women from across the [Commonwealth], including India, Canada, Australia, and the Caribbean. Every November, wreaths of red poppies are laid at [The Cenotaph] in Whitehall in quiet [Remembrance] of all who served.",
       "prologue_audio": "/audio/lessons/ks2_ww2/lesson_10_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "banner": {
         "image": "/images/upgraded/ks2-ww2/l10_banner_ve_day_whitehall_colour_tr2876.jpg",
         "caption": "VE Day Crowds Gathered Around the Flag-Draped Cenotaph on Whitehall, London (8 May 1945)",
@@ -9614,7 +9604,6 @@ window.UNIT_DATA = {
         ]
       },
       "prologue": "In August 1945, ten converted Royal Air Force bombers flew 300 orphaned Jewish child survivors out of war-torn Europe to wooden chalets beside Lake Windermere in Cumbria. Surrounded by mountain air, patient teachers, and shiny red bicycles, they slowly healed and built remarkable lives in Britain.",
-      "blurb": "In August 1945, ten converted Royal Air Force bombers flew 300 orphaned Jewish child survivors out of war-torn Europe to wooden chalets beside Lake Windermere in Cumbria. Surrounded by mountain air, patient teachers, and shiny red bicycles, they slowly healed and built remarkable lives in Britain.",
       "sources": [
         {
           "id": "ks2_ww2_l11_src_a",

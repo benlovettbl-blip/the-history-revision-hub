@@ -45,7 +45,7 @@ function esc(s) {
 
 const BARCODE_SVG = `
   <div style="font-size: 7pt; font-weight: 700; color: #52525b; letter-spacing: 0.4px; text-align: center;">
-    The History Revision Hub &bull; Independent Practice Paper &bull; Not endorsed by Pearson Education Ltd
+    HistoryStep &bull; Independent Practice Paper &bull; Not endorsed by Pearson Education Ltd
   </div>`;
 
 const MOCK_PAPERS = [
@@ -504,7 +504,7 @@ function buildMockQuestionBookletHtml(mock) {
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>${esc(mock.seriesLabel)}: Migrants in Britain, c800–present &amp; Notting Hill | The History Revision Hub</title>
+  <title>${esc(mock.seriesLabel)}: Migrants in Britain, c800–present &amp; Notting Hill | HistoryStep</title>
   <style>
     * { box-sizing: border-box; }
     body {
@@ -550,7 +550,7 @@ function buildMockQuestionBookletHtml(mock) {
   <div class="page cover-page" style="justify-content: space-between; padding: 10mm 15mm 12mm 15mm;">
     <div>
       <div style="font-size: 8pt; font-weight: 700; text-align: center; margin-bottom: 4px; color: #27272a;" data-department-name="The History Department">
-        <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub &bull; Independent Classroom Practice Paper
+        <span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Independent Classroom Practice Paper
       </div>
       <table style="width: 100%; border-collapse: collapse; margin-bottom: 12px; font-size: 9pt; background: #fff;">
         <tr>
@@ -560,7 +560,7 @@ function buildMockQuestionBookletHtml(mock) {
         </tr>
       </table>
 
-      <div style="font-size: 17.5pt; font-weight: 800; letter-spacing: -0.4px; margin-bottom: 8px;">The History Revision Hub &bull; GCSE (9–1) Practice</div>
+      <div style="font-size: 17.5pt; font-weight: 800; letter-spacing: -0.4px; margin-bottom: 8px;">HistoryStep &bull; GCSE (9–1) Practice</div>
 
       <div style="border: 2px solid #000; border-radius: 10px; padding: 12px 14px; margin-bottom: 10px; background: #fff;">
         <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 8px;">
@@ -623,7 +623,7 @@ function buildMockQuestionBookletHtml(mock) {
 
     <div style="display: flex; justify-content: space-between; align-items: flex-end; padding-top: 8px;">
       <div style="font-size: 7.4pt; color: #52525b; line-height: 1.3;">
-        The History Revision Hub &bull; Independent Practice Paper<br>Not endorsed by Pearson Education Ltd
+        HistoryStep &bull; Independent Practice Paper<br>Not endorsed by Pearson Education Ltd
       </div>
       <div>${BARCODE_SVG}</div>
       <div style="font-size: 9pt; font-weight: 800; font-style: italic;">Turn over &#9654;</div>
@@ -750,7 +750,7 @@ function buildMockMarkSchemeHtml(mock) {
   </div>
 
   <footer style="margin-top: 14px; border-top: 1px solid #cbd5e1; padding-top: 6px; font-size: 7.4pt; color: #64748b; text-align: center;">
-    Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. Independent commercial publication by The History Revision Hub; not endorsed by Pearson.
+    Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. Independent commercial publication by HistoryStep; not endorsed by Pearson.
   </footer>
 </body>
 </html>`;

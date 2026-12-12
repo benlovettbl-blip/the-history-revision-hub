@@ -3123,7 +3123,7 @@ const MINDMAP_JSON = {
   paperLabel: 'Key Stage 2 History',
   courseTitle: 'History on Our Doorstep — Local History Detective Toolkit (Roman Towns to Living Memory)',
   examDateBoundary: 'AD 43–Present',
-  disclaimer: 'The History Revision Hub — Key Stage 2 Primary History Mind Map.',
+  disclaimer: 'HistoryStep — Key Stage 2 Primary History Mind Map.',
   root: {
     id: 'root',
     tier: 0,

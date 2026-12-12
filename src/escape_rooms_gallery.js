@@ -1,6 +1,6 @@
 /**
  * Dedicated "Escape Rooms & Missions" Branded Front-Cover Gallery
- * Commercial-ready showcase with verified archival front covers, official History Revision Hub
+ * Commercial-ready showcase with verified archival front covers, official HistoryStep
  * brand seal, multi-board GCSE/KS3/KS2 topic search & filters, and 1-click Share Links.
  */
 
@@ -33,7 +33,7 @@ export function buildEscapeRoomShareUrl(item, unitIdOverride = '') {
   const origin =
     typeof window !== 'undefined' && window.location?.origin
       ? window.location.origin
-      : 'https://historyrevisionhub.co.uk';
+      : 'https://historystep.co.uk';
   const cleanPath = getEscapeRoomCleanPath(item);
   const query =
     unitIdOverride &&
@@ -48,8 +48,8 @@ export function buildEscapeRoomShareUrl(item, unitIdOverride = '') {
 export async function copyEscapeRoomShareLink(item, unitIdOverride = '', triggerBtn = null) {
   const url = buildEscapeRoomShareUrl(item, unitIdOverride);
   const title = item?.title
-    ? `${item.title} — Escape Room | The History Revision Hub`
-    : 'Escape Room | The History Revision Hub';
+    ? `${item.title} — Escape Room | HistoryStep`
+    : 'Escape Room | HistoryStep';
   return triggerShareOrCopy({
     title,
     text: '',
@@ -179,7 +179,7 @@ export function renderEscapeRoomsGallery(options = {}) {
             <div class="er-cover-top-bar">
               <span class="er-cover-brand">
                 <i class="fa-solid fa-graduation-cap"></i>
-                <span>The History Revision Hub</span>
+                <span>HistoryStep</span>
               </span>
               <span class="er-cover-era">${escHtml(item.categoryLabel)} &bull; ${escHtml(item.era)}</span>
             </div>
@@ -274,7 +274,7 @@ export function renderEscapeRoomsGallery(options = {}) {
         <div class="er-hero-copy">
           <div class="er-brand-seal">
             <i class="fa-solid fa-graduation-cap"></i>
-            <span>The History Revision Hub &bull; Official Collection</span>
+            <span>HistoryStep &bull; Official Collection</span>
           </div>
           <h1>${isKs2Fenced ? 'Primary History Escape Rooms &amp; Archaeology Labs' : 'History Escape Rooms &amp; Archival Missions'}</h1>
           <p>

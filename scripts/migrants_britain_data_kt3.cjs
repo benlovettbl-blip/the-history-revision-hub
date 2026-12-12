@@ -294,7 +294,7 @@ const KT3_LESSONS = [
         title: 'Reference Map: Industrial Britain, Imperial Shipping Lanes & Migrant Settlement Hubs (c1700–c1900)',
         type: 'Reference Cartography',
         provenance:
-          'The History Revision Hub Cartographic Studio (WGS84 / Natural Earth vectors mapped to 1851–1901 Census & Port Records).',
+          'HistoryStep Cartographic Studio (WGS84 / Natural Earth vectors mapped to 1851–1901 Census & Port Records).',
         image: '/images/migrants_britain/atlas/mb_atlas_era_3_industrial_empire_1700_1900.svg',
         image_alt:
           'Reference map of industrial Britain showing Irish Sea crossings to Liverpool and Glasgow, European crossings to London and Hull, and global shipping connections to Cardiff and Limehouse',
@@ -1745,7 +1745,7 @@ const KT3_LESSONS = [
         title: 'Reference Map: Liverpool’s Irish Sea, Atlantic & Imperial Maritime Network (c1700–c1900)',
         type: 'Reference Cartography',
         provenance:
-          'The History Revision Hub Cartographic Studio (WGS84 / Natural Earth vectors).',
+          'HistoryStep Cartographic Studio (WGS84 / Natural Earth vectors).',
         image: '/images/migrants_britain/atlas/mb_atlas_era_3_industrial_empire_1700_1900.svg',
         image_alt:
           'Reference map highlighting Liverpool on the Mersey at the hub of Irish Sea crossings from Dublin and Cork and global shipping lanes',

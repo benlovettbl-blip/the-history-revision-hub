@@ -16,6 +16,8 @@ const MAX_CACHED_PDFS = 8;
 
 const DEFAULT_IGNORED_SCHOOL_NAMES = new Set([
   'the history department',
+  'historystep — full catalogue demo',
+  'historystep - full catalogue demo',
   'the history revision hub — full catalogue demo',
   'the history revision hub - full catalogue demo',
 ]);
@@ -183,7 +185,7 @@ export async function sliceAndStampPdfBytes(sourceBytes, info, schoolName = '') 
 
   if (shouldStamp) {
     const font = await outDoc.embedFont(StandardFonts.HelveticaBold);
-    const stampText = `${cleanSchool.toUpperCase()}  |  HISTORY REVISION HUB`;
+    const stampText = `${cleanSchool.toUpperCase()}  |  HISTORYSTEP`;
     const fontSize = 7.2;
 
     outDoc.getPages().forEach((page) => {

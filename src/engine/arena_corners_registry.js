@@ -2,7 +2,7 @@
  * ARENA CORNERS REGISTRY
  * Dedicated Master Registry of Four Corners Evaluative Historical Debates.
  * 
- * 100% Hand-Curated Across All 18 Units (159 Lessons) in The History Revision Hub.
+ * 100% Hand-Curated Across All 18 Units (159 Lessons) in HistoryStep.
  * 
  * DESIGN PRINCIPLES:
  * 1. True Evaluative Enquiry Questions:
@@ -64,6 +64,7 @@ import { AQA_COLD_WAR_CORNERS } from './arena_corners/aqa_cold_war.js';
 import { AQA_CONFLICT_ASIA_CORNERS } from './arena_corners/aqa_conflict_asia.js';
 import { AQA_HEALTH_PEOPLE_CORNERS } from './arena_corners/aqa_health_people.js';
 import { AQA_POWER_PEOPLE_CORNERS } from './arena_corners/aqa_power_people.js';
+import { AQA_MIGRATION_EMPIRES_CORNERS } from './arena_corners/aqa_migration_empires.js';
 import { AQA_ELIZABETHAN_ENGLAND_CORNERS } from './arena_corners/aqa_elizabethan_england.js';
 import { AQA_NORMAN_ENGLAND_CORNERS } from './arena_corners/aqa_norman_england.js';
 
@@ -116,9 +117,10 @@ export const ARENA_CORNERS_REGISTRY = {
   aqa_conflict_ww1: AQA_CONFLICT_WW1_CORNERS,
   aqa_conflict_interwar: AQA_CONFLICT_INTERWAR_CORNERS,
   aqa_cold_war: AQA_COLD_WAR_CORNERS,
-  aqa_health_people: AQA_HEALTH_PEOPLE_CORNERS,
   aqa_conflict_asia: AQA_CONFLICT_ASIA_CORNERS,
+  aqa_health_people: AQA_HEALTH_PEOPLE_CORNERS,
   aqa_power_people: AQA_POWER_PEOPLE_CORNERS,
+  aqa_migration_empires: AQA_MIGRATION_EMPIRES_CORNERS,
   aqa_elizabethan_england: AQA_ELIZABETHAN_ENGLAND_CORNERS,
   aqa_norman_england: AQA_NORMAN_ENGLAND_CORNERS,
 };

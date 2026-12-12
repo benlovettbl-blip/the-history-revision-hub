@@ -938,9 +938,9 @@ const svgAssets = [
 for (const [assetUrl, title] of svgAssets) {
   rightsDb[assetUrl] = {
     title,
-    creator: 'The History Revision Hub Cartographic Studio (d3-geo / Natural Earth 10m & 50m Public Domain GIS)',
+    creator: 'HistoryStep Cartographic Studio (d3-geo / Natural Earth 10m & 50m Public Domain GIS)',
     date: '2026',
-    repository: 'The History Revision Hub Original Vector Cartography & Natural Earth Data',
+    repository: 'HistoryStep Original Vector Cartography & Natural Earth Data',
     accession_id: 'NE-10M-50M-PD / HRH-FBE-ATLAS',
     url: 'https://www.naturalearthdata.com/about/terms-of-use/',
     rights_tier: 'Public Domain / Original Hub IP',

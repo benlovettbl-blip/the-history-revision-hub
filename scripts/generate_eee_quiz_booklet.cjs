@@ -1506,7 +1506,7 @@ function generateBookletHtml() {
   <!-- PAGE 1: FRONT COVER & TRACKING LEDGER -->
   <div class="a4-page cover-page" id="page-1">
     <div class="cover-top-banner" data-department-name="The History Department">
-      <span class="school-brand-target">The History Department</span> &bull; GCSE (9–1) HISTORY REVISION HUB
+      <span class="school-brand-target">The History Department</span> &bull; GCSE (9–1) HISTORYSTEP
     </div>
 
     <h1 class="cover-title">Early Elizabethan England, 1558–1588</h1>

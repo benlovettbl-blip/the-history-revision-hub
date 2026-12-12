@@ -12,7 +12,7 @@
  * - Pages 4–10: Seven Canonical Enquiries (1 dense, beautifully formatted full page per enquiry)
  * - Page 11: Disciplinary Historiography & Core Conceptual Architecture (4 Scholarly Debates & 8 Core Concepts)
  * - Page 12: Master 35-Question Knowledge Retrieval Quiz Back Cover (7 Enquiry Cards, 5 questions each = Qs 1–35)
- * - 100% Institutional Neutrality (strictly "The History Revision Hub", zero school names)
+ * - 100% Institutional Neutrality (strictly "HistoryStep", zero school names)
  */
 
 const fs = require('fs');
@@ -1371,7 +1371,7 @@ function buildHtml() {
   <div class="page cover-page" id="page-1">
     
     <div class="cover-top-masthead">
-      <span class="cover-series">THE HISTORY REVISION HUB &bull; MASTER CURRICULUM SERIES</span>
+      <span class="cover-series">HISTORYSTEP &bull; MASTER CURRICULUM SERIES</span>
       <span class="cover-sub-series">KEY STAGE 4 &bull; PEARSON EDEXCEL GCSE OPTION 26/27</span>
     </div>
 
@@ -1458,7 +1458,7 @@ function buildHtml() {
 
     <div class="running-footer">
       <span>Page 1 &bull; Master Cover &amp; Course Directory</span>
-      <span>The History Revision Hub &bull; GCSE Master Textbook Standard</span>
+      <span>HistoryStep &bull; GCSE Master Textbook Standard</span>
       <span class="page-pill">Option 26/27</span>
     </div>
 
@@ -1470,7 +1470,7 @@ function buildHtml() {
   <div class="page" id="page-2">
     
     <div class="running-header">
-      <span>THE HISTORY REVISION HUB &bull; MASTER CURRICULUM SERIES</span>
+      <span>HISTORYSTEP &bull; MASTER CURRICULUM SERIES</span>
       <span class="sub-badge">CHRONOLOGICAL MILESTONE SPINE &bull; 1945–1991</span>
       <span>PAGE 2</span>
     </div>
@@ -1500,7 +1500,7 @@ function buildHtml() {
 
     <div class="running-footer">
       <span>Page 2 &bull; Master Chronological Spine</span>
-      <span>The History Revision Hub &bull; GCSE Master Textbook Standard</span>
+      <span>HistoryStep &bull; GCSE Master Textbook Standard</span>
       <span class="page-pill">1945–1991</span>
     </div>
 
@@ -1512,7 +1512,7 @@ function buildHtml() {
   <div class="page" id="page-3">
     
     <div class="running-header">
-      <span>THE HISTORY REVISION HUB &bull; MASTER CURRICULUM SERIES</span>
+      <span>HISTORYSTEP &bull; MASTER CURRICULUM SERIES</span>
       <span class="sub-badge">GEOPOLITICAL THEATER &amp; STRATEGIC FLASHPOINTS</span>
       <span>PAGE 3</span>
     </div>
@@ -1692,7 +1692,7 @@ function buildHtml() {
 
     <div class="running-footer">
       <span>Page 3 &bull; Geopolitical Theater Atlas</span>
-      <span>The History Revision Hub &bull; GCSE Master Textbook Standard</span>
+      <span>HistoryStep &bull; GCSE Master Textbook Standard</span>
       <span class="page-pill">Page 3 / 12</span>
     </div>
 
@@ -1730,7 +1730,7 @@ function buildHtml() {
     <div class="page page-lesson page-lesson-${lIdx + 1}" id="page-${pageNum}">
       
       <div class="running-header">
-        <span>THE HISTORY REVISION HUB &bull; MASTER CURRICULUM SERIES</span>
+        <span>HISTORYSTEP &bull; MASTER CURRICULUM SERIES</span>
         <span class="sub-badge">${runningHeaderTag}</span>
         <span>PAGE ${pageNum}</span>
       </div>
@@ -1767,7 +1767,7 @@ function buildHtml() {
 
       <div class="running-footer">
         <span>Page ${pageNum} &bull; Superpower Relations and the Cold War</span>
-        <span>The History Revision Hub &bull; GCSE Master Textbook Standard</span>
+        <span>HistoryStep &bull; GCSE Master Textbook Standard</span>
         <span class="page-pill">Ref [${lIdx + 1}.1]&ndash;[${lIdx + 1}.${(lesson.narrative_blocks || []).length}]</span>
       </div>
 
@@ -1781,7 +1781,7 @@ function buildHtml() {
   <div class="page" id="page-11">
     
     <div class="running-header">
-      <span>THE HISTORY REVISION HUB &bull; MASTER CURRICULUM SERIES</span>
+      <span>HISTORYSTEP &bull; MASTER CURRICULUM SERIES</span>
       <span class="sub-badge">DISCIPLINARY HISTORIOGRAPHY &amp; THEORETICAL FRAMEWORKS</span>
       <span>PAGE 11</span>
     </div>
@@ -1860,7 +1860,7 @@ function buildHtml() {
 
     <div class="running-footer">
       <span>Page 11 &bull; Historiography, Theory &amp; Concepts</span>
-      <span>The History Revision Hub &bull; GCSE Master Textbook Standard</span>
+      <span>HistoryStep &bull; GCSE Master Textbook Standard</span>
       <span class="page-pill">Page 11 / 12</span>
     </div>
 
@@ -1899,7 +1899,7 @@ function buildHtml() {
 
     <div class="running-footer">
       <span>Page 12 &bull; Master Knowledge Retrieval Quiz</span>
-      <span>The History Revision Hub &bull; GCSE Master Textbook Standard</span>
+      <span>HistoryStep &bull; GCSE Master Textbook Standard</span>
       <span class="page-pill">35 Recall Questions</span>
     </div>
 

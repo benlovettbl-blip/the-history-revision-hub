@@ -248,7 +248,7 @@ function footer(pageNum, kt, label) {
   const even = pageNum % 2 === 0;
   return even
     ? `<div class="footer"><span style="font-weight:900;color:#0f172a;">${pageNum} / ${TOTAL_PAGES}</span><span><em>${esc(label)}</em> &bull; Independent Resource (Not endorsed by Pearson)</span></div>`
-    : `<div class="footer"><span><em>${esc(label)}</em> &bull; The History Revision Hub</span><span style="font-weight:900;color:#0f172a;">${pageNum} / ${TOTAL_PAGES}</span></div>`;
+    : `<div class="footer"><span><em>${esc(label)}</em> &bull; HistoryStep</span><span style="font-weight:900;color:#0f172a;">${pageNum} / ${TOTAL_PAGES}</span></div>`;
 }
 
 function renderCoverPage(kt) {
@@ -275,7 +275,7 @@ function renderCoverPage(kt) {
     <div class="page-body">
       <div style="display:flex;justify-content:space-between;align-items:center;border-bottom:2.2px solid #0f284e;padding-bottom:4px;font-family:'Inter',sans-serif;">
         <span style="font-size:8.4pt;font-weight:900;letter-spacing:0.6px;text-transform:uppercase;color:#0f284e;">
-          <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep
         </span>
         <span style="background:#991b1b;color:#ffffff;font-size:7.8pt;font-weight:900;padding:2px 8px;border-radius:3px;">
           EDEXCEL GCSE 1HI0/32 &bull; ${esc(kt.period)}

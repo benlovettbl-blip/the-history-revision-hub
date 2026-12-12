@@ -39,7 +39,7 @@ const {
 
 const ROOT = path.resolve(__dirname, '..');
 const UNIT_ID = 'aqa_power_people';
-const HUB_BASE = 'https://historyrevisionhub.co.uk';
+const HUB_BASE = 'https://historystep.co.uk';
 const TOTAL_PAGES = 16;
 const SCRATCH_PREVIEWS =
   'C:\\Users\\fives\\.gemini\\antigravity\\brain\\36c20233-117b-4fb5-9529-edc74c43b6e0\\scratch\\app_previews';
@@ -311,8 +311,8 @@ function renderFooterStrip(pageNum, era, isColourCover = false) {
   const cls = isColourCover ? 'wb-footer-cover' : 'wb-footer';
   const even = pageNum % 2 === 0;
   return even
-    ? `<div class="${cls}"><span style="font-weight:900;">${pageNum} / ${TOTAL_PAGES}</span><span>${esc(era.workbookQuip)} &bull; The History Revision Hub</span></div>`
-    : `<div class="${cls}"><span>${esc(era.workbookQuip)} &bull; The History Revision Hub</span><span style="font-weight:900;">${pageNum} / ${TOTAL_PAGES}</span></div>`;
+    ? `<div class="${cls}"><span style="font-weight:900;">${pageNum} / ${TOTAL_PAGES}</span><span>${esc(era.workbookQuip)} &bull; HistoryStep</span></div>`
+    : `<div class="${cls}"><span>${esc(era.workbookQuip)} &bull; HistoryStep</span><span style="font-weight:900;">${pageNum} / ${TOTAL_PAGES}</span></div>`;
 }
 
 function renderPage1Cover(era) {
@@ -340,7 +340,7 @@ function renderPage1Cover(era) {
       <div>
         <div style="display:flex;justify-content:space-between;align-items:center;border-bottom:2.4px solid #0f284e;padding-bottom:4px;font-family:'Inter',sans-serif;">
           <span style="font-size:8.4pt;font-weight:900;letter-spacing:0.6px;text-transform:uppercase;color:#0f284e;">
-            <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub
+            <span class="school-brand-target">The History Department</span> &bull; HistoryStep
           </span>
           <span style="background:#b91c1c;color:#ffffff;font-size:7.9pt;font-weight:900;padding:2px 8px;border-radius:3px;">
             For AQA GCSE 8145/2A/B &bull; PART ${era.partNum} OF 4

@@ -19,11 +19,14 @@ export const WAVE1_ANCHOR_LESSONS = {
   wave1_armada_1588: {
     id: 'wave1_armada_1588',
     unitId: 'aqa_elizabethan_england',
+    boardMode: 'shared_enquiry',
+    mastheadBadge: 'GCSE HISTORY • ELIZABETHAN ENGLAND',
+    hookBadge: 'GCSE KEY ENQUIRY  •  AQA & EDEXCEL',
     outFolder: 'V3_2_AQA_2027_Spanish_Armada_1588',
     scoreFile: 'eee_unit_cover_score.mp3',
     playlistOverride: 'AQA GCSE History (8145): Elizabethan England c1568–1603',
     headerTitle: 'Spanish Armada (1588): Why Philip’s Fleet Failed',
-    examQuestion: 'Explain why the Spanish Armada was defeated in 1588. [12/16 marks]',
+    examQuestion: 'Why was the Spanish Armada defeated in 1588?',
     breadcrumbs: [
       { id: 1, label: '1. CAUSES' },
       { id: 2, label: '2. CRESCENT' },
@@ -36,9 +39,13 @@ export const WAVE1_ANCHOR_LESSONS = {
     endcardBoard: 'AQA 8145 (2027 Site) & Edexcel 1HI0',
     youtubeTitle: 'Why Did the Spanish Armada Fail? (1588) | AQA 2027 Historic Environment & Edexcel GCSE',
     youtubeDescriptionLead:
-      'Master the 12/16-mark GCSE exam question "Explain why the Spanish Armada was defeated in 1588" in under 3 minutes — Philip II’s invasion triggers, the Channel crescent, Calais fireships, four-wheeled gun carriages at Gravelines, and North Sea storms (AQA 8145/2B/C 2027 Historic Environment & Pearson Edexcel 1HI0/B4).',
+      'Master the key GCSE Elizabethan enquiry "Why was the Spanish Armada defeated in 1588?" in under 3 minutes — Philip II’s invasion triggers, the Channel crescent, Calais fireships, four-wheeled gun carriages at Gravelines, and North Sea storms.',
+    examBoardMapping: [
+      '• AQA 8145/2B/C (Elizabethan England — 2027 Historic Environment): Q4 16m Historic Environment essay',
+      '• Pearson Edexcel 1HI0/B4 (Early Elizabethan England): Q2 12m "Explain why..." & Q3/4 16m "How far do you agree?"',
+    ],
     pinnedComment:
-      'Quick GCSE Recall Check: Why were English 4-wheeled gun carriages AND the Calais fireships BOTH needed to defeat the 1588 Armada? Write your 2-sentence answer below, then test yourself at https://historyrevisionhub.co.uk/aqa-gcse-elizabethan-england-c1568-1603/',
+      'Quick GCSE Recall Check: Why were English 4-wheeled gun carriages AND the Calais fireships BOTH needed to defeat the 1588 Armada? Write your 2-sentence answer below, then test yourself at https://historystep.co.uk/aqa-gcse-elizabethan-england-c1568-1603/',
     thumb: {
       image: '/images/eee/iconic/elizabeth_i_armada_portrait_woburn_hires.jpg',
       position: 'top',
@@ -78,8 +85,8 @@ export const WAVE1_ANCHOR_LESSONS = {
         insetPosition: 'top',
         credit: 'Elizabeth I Armada Portrait (c. 1588), Woburn Abbey • Public Domain',
         tag: 'START YOUR NOTES HERE',
-        heading: 'Today’s Exam Target',
-        preMythBannerText: '3 NOTE-TAKING HEADINGS TO ANSWER THIS 12/16-MARK QUESTION',
+        heading: 'Today’s Key Enquiry',
+        preMythBannerText: '3 NOTE-TAKING HEADINGS TO ANSWER THIS ENQUIRY',
         mythBannerText: 'COMMON MISTAKE: CREDITING ONLY CANNONS OR STORMS ALONE',
         pillars: [
           { num: '1', title: 'PLAN FLAWS', sub: 'Delay & fragile Parma rendezvous', col: '#FBBF24', bg: '#251E10' },
@@ -88,9 +95,9 @@ export const WAVE1_ANCHOR_LESSONS = {
         ],
         clauses: [
           {
-            bullet: '12/16-mark goal: explain WHY Armada failed',
+            bullet: 'Enquiry: explain WHY Armada failed',
             spoken:
-              'Look at this twelve or sixteen-mark exam question: explain why the Spanish Armada was defeated in fifteen-eighty-eight.',
+              'Look at today’s key GCSE enquiry: why was the Spanish Armada defeated in fifteen-eighty-eight?',
           },
           {
             bullet: 'Avoid crediting only cannons or storms',
@@ -121,7 +128,7 @@ export const WAVE1_ANCHOR_LESSONS = {
         diagramTitle: 'Religious Clash, Cadiz Delay & Parma Trap',
         insetTitle: 'Philip II of Spain',
         insetMeta: '130 ships • 30,000 men (est.)',
-        linkHeading: 'LINK TO EXAM QUESTION',
+        linkHeading: 'LINK TO KEY ENQUIRY',
         linkLines: ['Cadiz burned staves', 'so food & water rotted', 'before Parma even', 'reached Calais.'],
         dominoSteps: [
           {
@@ -353,16 +360,16 @@ export const WAVE1_ANCHOR_LESSONS = {
         noteSectionLabel: 'EXAMINER MARK-SCHEME UPGRADE • PAUSE TO SCREENSHOT',
         chapter: '5. Examiner Trap: Grade 4 vs Grade 9 Model Answer',
         voiceKey: 'yt_examiner',
-        credit: 'Examiner Mark-Scheme Diagnostic • 12/16-Mark Causation',
-        tag: 'EXAMINER TRAP • AQA & EDEXCEL',
+        credit: 'Examiner Diagnostic • Grade 4 vs Grade 9 Causation',
+        tag: 'EXAMINER TRAP • GRADE 4 VS GRADE 9',
         heading: 'Link Tactics to Storms',
         pureSilence: true,
-        examStem: 'Explain why the Spanish Armada was defeated in 1588. [12/16 marks]',
+        examStem: 'Why was the Spanish Armada defeated in 1588?',
         grade4Text: 'English cannons and Drake’s fireships sank the Armada, and bad storms wrecked the remaining ships near Ireland.',
-        grade4Verdict: 'LISTS SEPARATE FACTORS — CAPS IN LEVEL 2 (5/12)',
+        grade4Verdict: 'LISTS SEPARATE FACTORS — STUCK AT GRADE 4',
         grade9Part1: 'Calais fireships severed anchor cables and broke the crescent so fast English guns damaged hulls,',
         grade9Part2: 'ensuring Atlantic gales wrecked anchorless ships off Scotland & Ireland.',
-        grade9Verdict: 'PROVES CAUSAL INTERDEPENDENCE → LEVEL 4 (11–12/12)',
+        grade9Verdict: 'PROVES CAUSAL INTERDEPENDENCE → GRADE 9',
         clauses: [
           {
             bullet: 'Trap: listing cannons, fireships & storms',
@@ -401,11 +408,14 @@ export const WAVE1_ANCHOR_LESSONS = {
   wave1_harrying_1069: {
     id: 'wave1_harrying_1069',
     unitId: 'anglo_saxon_norman',
+    boardMode: 'shared_enquiry',
+    mastheadBadge: 'GCSE HISTORY • NORMAN ENGLAND',
+    hookBadge: 'GCSE KEY ENQUIRY  •  EDEXCEL & AQA',
     outFolder: 'V3_2_Norman_Harrying_of_the_North_1069-86',
     scoreFile: 'anglo_saxon_norman_unit_cover_score.mp3',
     playlistOverride: 'AQA GCSE History (8145): Norman England c1066–c1100',
     headerTitle: 'Harrying of the North (1069–86): Rebellion to Domesday',
-    examQuestion: 'Explain why William I carried out the Harrying of the North (1069–70) and its impact. [12 marks]',
+    examQuestion: 'Why did William I carry out the Harrying of the North (1069–70) — and what was its impact?',
     breadcrumbs: [
       { id: 1, label: '1. REVOLT' },
       { id: 2, label: '2. SCORCHED' },
@@ -418,9 +428,13 @@ export const WAVE1_ANCHOR_LESSONS = {
     endcardBoard: 'Edexcel 1HI0/B1 & AQA 8145',
     youtubeTitle: 'Harrying of the North (1069–70): Why 60% of Yorkshire Was Waste | Edexcel & AQA GCSE (2027)',
     youtubeDescriptionLead:
-      'Master the 12-mark GCSE exam question "Explain why William I carried out the Harrying of the North (1069–70) and its impact" in under 3 minutes — Cumin’s murder at Durham, Edgar Aethling & Sweyn’s Danish fleet at York, winter scorched-earth terror, Orderic Vitalis, and 1086 Domesday Book "wasta" evidence (Edexcel 1HI0/B1 & AQA 8145/2B/A).',
+      'Master the key GCSE Norman enquiry "Why did William I carry out the Harrying of the North (1069–70) — and what was its impact?" in under 3 minutes — Cumin’s murder at Durham, Edgar Aethling & Sweyn’s Danish fleet at York, winter scorched-earth terror, Orderic Vitalis, and 1086 Domesday Book "wasta" evidence.',
+    examBoardMapping: [
+      '• Pearson Edexcel 1HI0/B1 (Anglo-Saxon & Norman England): Q2 12m "Explain why..." & Q3/4 16m "How far do you agree?"',
+      '• AQA 8145/2B/A (Norman England c1066–c1100): Q2 8m "Explain what was important about..." & Q3 8m "Write an account..."',
+    ],
     pinnedComment:
-      'Quick GCSE Recall Check: Why does Domesday Book marking 60% of Yorkshire holdings as "wasta" in 1086 prove William’s campaign went far beyond normal warfare? Drop your 2-sentence answer below, then revise at https://historyrevisionhub.co.uk/gcse-anglo-saxon-norman-england-1060-1088/',
+      'Quick GCSE Recall Check: Why does Domesday Book marking 60% of Yorkshire holdings as "wasta" in 1086 prove William’s campaign went far beyond normal warfare? Drop your 2-sentence answer below, then revise at https://historystep.co.uk/gcse-anglo-saxon-norman-england-1060-1088/',
     thumb: {
       image: '/images/anglo_saxon_norman/ki_william_conqueror_bayeux.jpg',
       line1: 'HARRYING',
@@ -458,8 +472,8 @@ export const WAVE1_ANCHOR_LESSONS = {
         image: '/images/anglo_saxon_norman/ki_william_conqueror_bayeux.jpg',
         credit: 'William I on the Bayeux Tapestry (11th Century) • Public Domain',
         tag: 'START YOUR NOTES HERE',
-        heading: 'Today’s Exam Target',
-        preMythBannerText: '3 NOTE-TAKING HEADINGS TO ANSWER THIS 12-MARK QUESTION',
+        heading: 'Today’s Key Enquiry',
+        preMythBannerText: '3 NOTE-TAKING HEADINGS TO ANSWER THIS ENQUIRY',
         mythBannerText: 'COMMON MISTAKE: TREATING IT AS BLIND ANGER — EXPLAIN STRATEGY',
         pillars: [
           { num: '1', title: '1069 REVOLT', sub: 'Cumin, York & Danish invasion', col: '#FBBF24', bg: '#251E10' },
@@ -468,9 +482,9 @@ export const WAVE1_ANCHOR_LESSONS = {
         ],
         clauses: [
           {
-            bullet: '12-mark goal: explain causes & impact',
+            bullet: 'Enquiry: explain causes & long-term impact',
             spoken:
-              'Look at this twelve-mark exam question: explain why William the First carried out the Harrying of the North and its long-term impact.',
+              'Look at today’s key GCSE enquiry: why did William the First carry out the Harrying of the North—and what was its long-term impact?',
           },
           {
             bullet: 'Avoid treating Harrying as pure rage',
@@ -737,16 +751,16 @@ export const WAVE1_ANCHOR_LESSONS = {
         noteSectionLabel: 'EXAMINER MARK-SCHEME UPGRADE • PAUSE TO SCREENSHOT',
         chapter: '5. Examiner Trap: Grade 4 vs Grade 9 Model Answer',
         voiceKey: 'yt_examiner',
-        credit: 'Examiner Mark-Scheme Diagnostic • Answering Today’s 12-Mark Question',
-        tag: 'EXAMINER TRAP • EDEXCEL & AQA',
+        credit: 'Examiner Diagnostic • Grade 4 vs Grade 9 Analysis',
+        tag: 'EXAMINER TRAP • GRADE 4 VS GRADE 9',
         heading: 'Prove Impact With Data',
         pureSilence: true,
-        examStem: 'Explain why William I carried out the Harrying of the North (1069–70) and its impact. [12 marks]',
+        examStem: 'Why did William I carry out the Harrying of the North (1069–70) — and what was its impact?',
         grade4Text: 'William was angry about rebellions in York so his army burned houses and crops in the North and lots of people starved.',
-        grade4Verdict: 'RETELLING ONLY — NO STRATEGY OR 1086 DATA (5/12)',
+        grade4Verdict: 'RETELLING ONLY — NO STRATEGY OR 1086 DATA',
         grade9Part1: 'Scorched-earth famine starved hidden guerrillas and blocked future Danish landings after York,',
         grade9Part2: 'crushing northern revolts—proven by 60% Yorkshire wasta in 1086 Domesday.',
-        grade9Verdict: 'LINKS STRATEGY + DOMESDAY EVIDENCE → LEVEL 4 (11–12/12)',
+        grade9Verdict: 'LINKS STRATEGY + DOMESDAY EVIDENCE → GRADE 9',
         clauses: [
           {
             bullet: 'Trap: retelling cruelty without strategic aim',
@@ -754,7 +768,7 @@ export const WAVE1_ANCHOR_LESSONS = {
           },
           {
             bullet: 'Explain anti-guerrilla & anti-Danish denial',
-            spoken: 'To unlock Level Four, link winter crop destruction to starving guerrillas and blocking future Danish invasions,',
+            spoken: 'To reach Grade Nine, link winter crop destruction to starving guerrillas and blocking future Danish invasions,',
           },
           {
             bullet: 'Cite 60% Domesday waste as proof',
@@ -785,11 +799,14 @@ export const WAVE1_ANCHOR_LESSONS = {
   wave1_berlin_airlift_1948: {
     id: 'wave1_berlin_airlift_1948',
     unitId: 'gcse_cold_war',
+    boardMode: 'shared_enquiry',
+    mastheadBadge: 'GCSE HISTORY • COLD WAR',
+    hookBadge: 'GCSE KEY ENQUIRY  •  EDEXCEL & AQA',
     outFolder: 'V3_2_Cold_War_Berlin_Blockade_Airlift_1948-49',
     scoreFile: 'aqacw_unit_cover_score.mp3',
-    playlistOverride: 'GCSE History (Edexcel, AQA & OCR): Superpower Relations & Cold War',
+    playlistOverride: 'GCSE History (Edexcel & AQA): Superpower Relations & Cold War',
     headerTitle: 'Berlin Blockade & Airlift (1948–49): First Hot Brink',
-    examQuestion: 'Explain the causes and consequences of the Berlin Crisis of 1948–49. [8/12 marks]',
+    examQuestion: 'What caused the Berlin Blockade (1948–49) — and how did the Airlift reshape the Cold War?',
     breadcrumbs: [
       { id: 1, label: '1. CAUSES' },
       { id: 2, label: '2. CORRIDORS' },
@@ -799,12 +816,16 @@ export const WAVE1_ANCHOR_LESSONS = {
     nextCardTitle: 'NEXT: JOHN SNOW',
     nextCardSub: '1854 Cholera & Broad Street Pump',
     endcardSub: 'Full Cold War quizzes, maps & printable workbooks',
-    endcardBoard: 'Edexcel 1HI0/P4, AQA 8145 & OCR',
+    endcardBoard: 'Edexcel 1HI0/P4 & AQA 8145/1B/B',
     youtubeTitle: 'Berlin Blockade & Airlift (1948–49): Causes, 62s Tempo & NATO | GCSE Cold War (2027)',
     youtubeDescriptionLead:
-      'Master the GCSE Cold War exam question "Explain the causes and consequences of the Berlin Crisis of 1948–49" in under 3 minutes — Bizonia, Marshall Aid, the June 1948 Deutschmark, Truman’s three unarmed air corridors, 62-second peak landings, NATO (Apr 1949), and Germany’s permanent FRG/GDR split (Edexcel 1HI0/P4, AQA 8145/1B/B & OCR).',
+      'Master the key GCSE Cold War enquiry "What caused the Berlin Blockade (1948–49) — and how did the Airlift reshape the Cold War?" in under 3 minutes — Bizonia, Marshall Aid, the June 1948 Deutschmark, Truman’s three unarmed air corridors, 62-second peak landings, NATO (Apr 1949), and Germany’s permanent FRG/GDR split.',
+    examBoardMapping: [
+      '• Pearson Edexcel 1HI0/P4 (Superpower Relations & Cold War): Q1 4m Consequence, Q2 8m Narrative Account & Q3 8m Importance',
+      '• AQA 8145/1B/B (Conflict & Tension 1945–72): Q3 8m "Write an account..." & Q4 16+4 SPaG Essay',
+    ],
     pinnedComment:
-      'Quick GCSE Recall Check: Why did Truman send unarmed cargo planes instead of armed tanks through the Soviet zone in June 1948—and what two 1949 outcomes did it lock in? Write your 2-sentence answer below, then revise at https://historyrevisionhub.co.uk/gcse-cold-war-1941-1991/',
+      'Quick GCSE Recall Check: Why did Truman send unarmed cargo planes instead of armed tanks through the Soviet zone in June 1948—and what two 1949 outcomes did it lock in? Write your 2-sentence answer below, then revise at https://historystep.co.uk/gcse-cold-war-1941-1991/',
     thumb: {
       image: '/images/upgraded/gcse-cw-cme/cw_l3_berlin_airlift_tempelhof_runway_1948.jpg',
       line1: 'BERLIN',
@@ -842,8 +863,8 @@ export const WAVE1_ANCHOR_LESSONS = {
         image: '/images/ks3_cold_war/cw_gr2_c54_candy_drop_berlin_1949.jpg',
         credit: 'USAF C-54 Skymaster Over Tempelhof (Operation Vittles, 1948–49) • Public Domain',
         tag: 'START YOUR NOTES HERE',
-        heading: 'Today’s Exam Target',
-        preMythBannerText: '3 NOTE-TAKING HEADINGS TO ANSWER THIS COLD WAR QUESTION',
+        heading: 'Today’s Key Enquiry',
+        preMythBannerText: '3 NOTE-TAKING HEADINGS TO ANSWER THIS ENQUIRY',
         mythBannerText: 'COMMON MISTAKE: CONFUSING 1948 AIRLIFT WITH 1961 BERLIN WALL',
         pillars: [
           { num: '1', title: 'DEUTSCHMARK', sub: 'Trizonia, Marshall Aid & blockade', col: '#FBBF24', bg: '#251E10' },
@@ -852,9 +873,9 @@ export const WAVE1_ANCHOR_LESSONS = {
         ],
         clauses: [
           {
-            bullet: 'Exam goal: causes & consequences of 1948–49',
+            bullet: 'Enquiry: causes & fallout of 1948–49',
             spoken:
-              'Look at this GCSE Cold War exam question: explain the causes and consequences of the Berlin Crisis of nineteen-forty-eight to forty-nine.',
+              'Look at today’s key GCSE Cold War enquiry: what caused the Berlin Blockade of nineteen-forty-eight—and how did the Airlift reshape Europe?',
           },
           {
             bullet: 'Never confuse 1948 Blockade with 1961 Wall',
@@ -1120,16 +1141,16 @@ export const WAVE1_ANCHOR_LESSONS = {
         noteSectionLabel: 'EXAMINER MARK-SCHEME UPGRADE • PAUSE TO SCREENSHOT',
         chapter: '5. Examiner Trap: Grade 4 vs Grade 9 Model Answer',
         voiceKey: 'yt_examiner',
-        credit: 'Examiner Mark-Scheme Diagnostic • Cold War Causation & Consequence',
-        tag: 'EXAMINER TRAP • EDEXCEL, AQA & OCR',
+        credit: 'Examiner Diagnostic • Grade 4 vs Grade 9 Causation & Consequence',
+        tag: 'EXAMINER TRAP • GRADE 4 VS GRADE 9',
         heading: 'Explain Political Fallout',
         pureSilence: true,
-        examStem: 'Explain the causes and consequences of the Berlin Crisis of 1948–49. [8/12 marks]',
+        examStem: 'What caused the Berlin Blockade (1948–49) — and how did the Airlift reshape the Cold War?',
         grade4Text: 'Stalin blocked Berlin roads in 1948 so America and Britain flew planes carrying food until Stalin stopped.',
-        grade4Verdict: 'DESCRIBES AIRLIFT ONLY — MISSES CURRENCY & 1949 SPLIT (3/8)',
+        grade4Verdict: 'DESCRIBES AIRLIFT ONLY — MISSES CURRENCY & 1949 SPLIT',
         grade9Part1: 'Sparked by the 1948 Deutschmark, unarmed air corridors defeated Stalin’s siege without war,',
         grade9Part2: 'driving NATO’s creation in April 1949 and splitting Germany into FRG & GDR.',
-        grade9Verdict: 'LINKS TRIGGER → CONTAINMENT → PERMANENT BLOC SPLIT (8/8)',
+        grade9Verdict: 'LINKS TRIGGER → CONTAINMENT → PERMANENT BLOC SPLIT',
         clauses: [
           {
             bullet: 'Trap: narrating planes without 1949 fallout',
@@ -1168,11 +1189,14 @@ export const WAVE1_ANCHOR_LESSONS = {
   wave1_john_snow_1854: {
     id: 'wave1_john_snow_1854',
     unitId: 'edexcel_medicine',
+    boardMode: 'shared_enquiry',
+    mastheadBadge: 'GCSE HISTORY • MEDICINE & HEALTH',
+    hookBadge: 'GCSE KEY ENQUIRY  •  EDEXCEL & AQA',
     outFolder: 'V3_2_Medicine_John_Snow_Cholera_1854',
     scoreFile: 'edexcel_medicine_unit_cover_score.mp3',
     playlistOverride: 'GCSE History (Edexcel & AQA): Medicine in Britain c1250–Present',
     headerTitle: 'John Snow & 1854 Cholera: Pump, Brewery & Limits',
-    examQuestion: 'Explain why John Snow’s work on cholera in 1854 was a turning point — and why change was slow. [12 marks]',
+    examQuestion: 'Why was John Snow’s 1854 cholera study a turning point — and why was change still slow?',
     breadcrumbs: [
       { id: 1, label: '1. MIASMA' },
       { id: 2, label: '2. SPOT MAP' },
@@ -1185,9 +1209,13 @@ export const WAVE1_ANCHOR_LESSONS = {
     endcardBoard: 'Edexcel 1HI0/11 & AQA 8145/2A/A',
     youtubeTitle: 'John Snow & 1854 Cholera: Broad Street Pump, Brewery Clue & Limits | GCSE Medicine (2027)',
     youtubeDescriptionLead:
-      'Master the 12-mark GCSE Medicine exam question "Explain why John Snow’s work on cholera in 1854 was a turning point — and why change was slow" in under 3 minutes — miasma orthodoxy, Broad Street Spot Map, the 0/70 Lion Brewery anomaly, Grand Experiment water companies, missing Germ Theory (1861), and the 1875 Public Health Act (Edexcel 1HI0/11 & AQA 8145/2A/A).',
+      'Master the key GCSE Medicine enquiry "Why was John Snow’s 1854 cholera study a turning point — and why was change still slow?" in under 3 minutes — miasma orthodoxy, Broad Street Spot Map, the 0/70 Lion Brewery anomaly, Grand Experiment water companies, missing Germ Theory (1861), and the 1875 Public Health Act.',
+    examBoardMapping: [
+      '• Pearson Edexcel 1HI0/11 (Medicine in Britain): Q4 12m "Explain why..." & Q5/6 16+4 SPaG "How far do you agree?"',
+      '• AQA 8145/2A/A (Britain: Health and the People): Q2 8m "Explain the significance of..." & Q4 16+4 SPaG Factors essay',
+    ],
     pinnedComment:
-      'Quick GCSE Recall Check: Explain how BOTH the Broad Street spot map AND the 0/70 Lion Brewery clue proved cholera spread by water—and why officials still delayed national sewers until after 1858–75. Write your 2-sentence answer below, then revise at https://historyrevisionhub.co.uk/edexcel-medicine/',
+      'Quick GCSE Recall Check: Explain how BOTH the Broad Street spot map AND the 0/70 Lion Brewery clue proved cholera spread by water—and why officials still delayed national sewers until after 1858–75. Write your 2-sentence answer below, then revise at https://historystep.co.uk/edexcel-medicine/',
     thumb: {
       image: '/images/edexcel_medicine/kt3/med_kt3_l5_cameo_john_snow_1856.jpg',
       position: 'top',
@@ -1227,8 +1255,8 @@ export const WAVE1_ANCHOR_LESSONS = {
         insetPosition: 'top',
         credit: 'Dr John Snow Photograph (c. 1856) • Public Domain',
         tag: 'START YOUR NOTES HERE',
-        heading: 'Today’s Exam Target',
-        preMythBannerText: '3 NOTE-TAKING HEADINGS TO ANSWER THIS 12-MARK QUESTION',
+        heading: 'Today’s Key Enquiry',
+        preMythBannerText: '3 NOTE-TAKING HEADINGS TO ANSWER THIS ENQUIRY',
         mythBannerText: 'COMMON MISTAKE: THINKING THE PUMP HANDLE CONVERTED LONDON',
         pillars: [
           { num: '1', title: 'MIASMA GRIP', sub: '500 dead & bad-air orthodoxy', col: '#FBBF24', bg: '#251E10' },
@@ -1237,9 +1265,9 @@ export const WAVE1_ANCHOR_LESSONS = {
         ],
         clauses: [
           {
-            bullet: '12-mark goal: turning point vs slow change',
+            bullet: 'Enquiry: turning point vs slow change',
             spoken:
-              'Look at this twelve-mark GCSE Medicine question: explain why John Snow’s work in eighteen-fifty-four was a turning point—and why change remained slow.',
+              'Look at today’s key GCSE Medicine enquiry: why was John Snow’s work in eighteen-fifty-four a turning point—and why did change remain slow?',
           },
           {
             bullet: 'Pump handle alone didn’t transform Britain',
@@ -1504,16 +1532,16 @@ export const WAVE1_ANCHOR_LESSONS = {
         noteSectionLabel: 'EXAMINER MARK-SCHEME UPGRADE • PAUSE TO SCREENSHOT',
         chapter: '5. Examiner Trap: Grade 4 vs Grade 9 Model Answer',
         voiceKey: 'yt_examiner',
-        credit: 'Examiner Mark-Scheme Diagnostic • Medical Breakthroughs & Limits',
-        tag: 'EXAMINER TRAP • EDEXCEL & AQA',
+        credit: 'Examiner Diagnostic • Medical Breakthroughs & Limits',
+        tag: 'EXAMINER TRAP • GRADE 4 VS GRADE 9',
         heading: 'Balance Breakthrough & Limits',
         pureSilence: true,
-        examStem: 'Explain why John Snow’s work on cholera in 1854 was a turning point — and why change was slow. [12 marks]',
+        examStem: 'Why was John Snow’s 1854 cholera study a turning point — and why was change still slow?',
         grade4Text: 'John Snow drew a map of Soho and took the handle off the Broad Street pump so people stopped dying of cholera.',
-        grade4Verdict: 'ONE ANECDOTE ONLY — IGNORES BREWERY & LIMITS (5/12)',
+        grade4Verdict: 'ONE ANECDOTE ONLY — IGNORES BREWERY & LIMITS',
         grade9Part1: 'Snow’s spot map, 0/70 brewery clue, and Grand Experiment disproved miasma locally,',
         grade9Part2: 'yet reform waited until Germ Theory (1861), new sewers & the 1875 Act.',
-        grade9Verdict: 'WEIGHS METHODOLOGICAL TURNING POINT VS BARRIERS (11–12/12)',
+        grade9Verdict: 'WEIGHS METHODOLOGICAL TURNING POINT VS BARRIERS',
         clauses: [
           {
             bullet: 'Trap: stopping at the Broad Street handle',

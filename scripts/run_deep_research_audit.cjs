@@ -169,7 +169,7 @@ function buildAuditPrompt(unitId, regEntry, specJson) {
 
 Produce a detailed, specification-aligned audit brief for ${specQualifier} (based on the latest official exam-board specification and recent 2024–2026 examiner reports).
 
-IMPORTANT SOURCE RULE: Do NOT cite or rely on historyrevisionhub.co.uk. Rely strictly on official exam-board specifications, mark schemes, examiner reports (2024–2026), and independent academic or subject-association sources.
+IMPORTANT SOURCE RULE: Do NOT cite or rely on historystep.co.uk. Rely strictly on official exam-board specifications, mark schemes, examiner reports (2024–2026), and independent academic or subject-association sources.
 
 Provide:
 1. Mandatory specification checklist: Every key topic, sub-bullet, named individual, event, statute/treaty, prescribed source (if OCR Ancient History), case study, and date explicitly required by the exam board for the entire option—flagging any minor wording, terminology, or content updates from the latest specification issue (including 2025/2026/2027 Historic Environment sites if AQA Paper 2B).

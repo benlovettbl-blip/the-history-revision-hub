@@ -1317,7 +1317,7 @@ function printBlankSkeletonBlurtMap(tree) {
 <body>
   <div class="head">
     <div>
-      <div style="font-size:7.2pt;font-weight:800;text-transform:uppercase;" data-department-name="The History Department"><span class="school-brand-target">The History Revision Hub</span> &bull; Skeleton Specification Blurt Map</div>
+      <div style="font-size:7.2pt;font-weight:800;text-transform:uppercase;" data-department-name="The History Department"><span class="school-brand-target">HistoryStep</span> &bull; Skeleton Specification Blurt Map</div>
       <h1>${escapeHtml(tree.courseTitle)} (${escapeHtml(tree.optionCode)})</h1>
     </div>
     <div style="font-size:8pt;">Name: _______________________ &nbsp; Date: __________</div>

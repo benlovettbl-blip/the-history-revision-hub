@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Automated Staff & Zero-Server Security Gate
- * The History Revision Hub (historyrevisionhub.co.uk)
+ * HistoryStep (historystep.co.uk)
  *
  * Runs on pre-commit and CI to guarantee:
  * 1. Unauthenticated school_config mutations and forged `digest:` headers return 403.
@@ -63,7 +63,7 @@ async function runApiSecurityChecks() {
   };
 
   for (const action of ['save_config', 'list_schools', 'create_school', 'delete_school']) {
-    const unauthReq = new Request('https://historyrevisionhub.co.uk/api/school_config', {
+    const unauthReq = new Request('https://historystep.co.uk/api/school_config', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ action, slug: 'default', patch: { gamesHubEnabled: false } }),
@@ -71,7 +71,7 @@ async function runApiSecurityChecks() {
     const unauthRes = await handleSchoolConfigRequest(unauthReq, env);
     assert.equal(unauthRes.status, 403, `Unauthenticated school_config "${action}" must return 403`);
 
-    const forgedReq = new Request('https://historyrevisionhub.co.uk/api/school_config', {
+    const forgedReq = new Request('https://historystep.co.uk/api/school_config', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
@@ -83,7 +83,7 @@ async function runApiSecurityChecks() {
     assert.equal(forgedRes.status, 403, `Forged digest: header on school_config "${action}" must return 403`);
   }
 
-  const badVerifyReq = new Request('https://historyrevisionhub.co.uk/api/school_config', {
+  const badVerifyReq = new Request('https://historystep.co.uk/api/school_config', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ action: 'verify_staff', slug: 'default', staffKey: 'wrong-passkey' }),
@@ -91,7 +91,7 @@ async function runApiSecurityChecks() {
   const badVerifyRes = await handleSchoolConfigRequest(badVerifyReq, env);
   assert.equal(badVerifyRes.status, 401, 'Wrong passkey on verify_staff must return 401');
 
-  const verifyReq = new Request('https://historyrevisionhub.co.uk/api/school_config', {
+  const verifyReq = new Request('https://historystep.co.uk/api/school_config', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ action: 'verify_staff', slug: 'default', staffKey: testPasskey }),
@@ -102,7 +102,7 @@ async function runApiSecurityChecks() {
   assert.equal(verifyData.ok, true);
   assert.equal('digest' in verifyData, false, 'school_config verify_staff must never return raw digest');
 
-  const getReq = new Request('https://historyrevisionhub.co.uk/api/school_config?slug=default', {
+  const getReq = new Request('https://historystep.co.uk/api/school_config?slug=default', {
     method: 'GET',
   });
   const getRes = await handleSchoolConfigRequest(getReq, env);

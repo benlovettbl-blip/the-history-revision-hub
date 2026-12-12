@@ -20,7 +20,7 @@
  *  - 100% Pearson Edexcel 1HI0/P5 specification-legal stems; zero AI corporate jargon; 100% answerable from narrative prose.
  */
 
-const HUB_BASE = 'https://historyrevisionhub.co.uk';
+const HUB_BASE = 'https://historystep.co.uk';
 
 const CME_BOOKLETS = {
   KT1: {
@@ -1089,7 +1089,7 @@ const CME_BOOKLETS = {
     "dateRange": "1974–1995",
     "title": "Attempts at a Solution, 1974–95",
     "subtitle": "Shuttle Diplomacy, Camp David, Lebanon, the First Intifada & the Oslo Accords",
-    "runningFooterLeft": "The History Revision Hub • GCSE Paper 2: Conflict in the Middle East, 1945–95",
+    "runningFooterLeft": "HistoryStep • GCSE Paper 2: Conflict in the Middle East, 1945–95",
     "runningFooterRight": "Key Topic 3: Attempts at a Solution, 1974–95",
     "cover": {
       "assetFile": "kt3_cover.png",
@@ -1114,13 +1114,13 @@ const CME_BOOKLETS = {
         "Elsewhere, peace proved far harder to reach: Israel’s 1982 invasion of Lebanon, the stone-throwing First Intifada (1987–93), and the secret 1993–95 Oslo Accords brought historic recognition—yet extremist violence and Rabin’s 1995 murder left final peace unresolved."
       ],
       "overviewQuestion": "Why did diplomacy succeed with Egypt in 1979 yet stall over Palestinian statehood by 1995?",
-      "hubUrl": "https://historyrevisionhub.co.uk/?view=lessons&unit=cme_new&lesson=kt3.1-shuttle-camp-david"
+      "hubUrl": "https://historystep.co.uk/?view=lessons&unit=cme_new&lesson=kt3.1-shuttle-camp-david"
     },
     "centrefold": {
       "titleLeft": "Egypt–Israel Peace & War in Lebanon (1974–85)",
       "titleRight": "First Intifada, 1988 UN Speech & Oslo (1987–95)",
       "subtitle": "KEY TOPIC 3 MASTER TIMELINE (1974–1995)",
-      "qrUrl": "https://historyrevisionhub.co.uk/?view=timeline&unit=cme_new&kt=3",
+      "qrUrl": "https://historystep.co.uk/?view=timeline&unit=cme_new&kt=3",
       "instructions": "REVISION MIND-MAP CANVAS: At the end of each lesson, use the Consolidate Station to retrieve your keywords and branch out your mind-map across the open page.",
       "leftBoxes": [
         {
@@ -1617,7 +1617,7 @@ const CME_BOOKLETS = {
         "pages": "pp. 2–3",
         "title": "Shuttle Diplomacy, Camp David & 1979 Treaty",
         "enquiryQuestion": "How did US diplomacy, Sadat’s 1977 visit, and Camp David achieve peace with Egypt?",
-        "qrUrl": "https://historyrevisionhub.co.uk/?view=quiz&unit=cme_new&lesson=kt3.1-shuttle-camp-david&start=quiz",
+        "qrUrl": "https://historystep.co.uk/?view=quiz&unit=cme_new&lesson=kt3.1-shuttle-camp-david&start=quiz",
         "doNowMarks": 10,
         "q1aMarks": 4,
         "extType": "Q3",
@@ -1630,7 +1630,7 @@ const CME_BOOKLETS = {
         "pages": "pp. 4–5",
         "title": "PLO in Lebanon & The 1982 Invasion",
         "enquiryQuestion": "Did Israel’s 1982 invasion of Lebanon solve its northern security problem or create a deeper crisis?",
-        "qrUrl": "https://historyrevisionhub.co.uk/?view=quiz&unit=cme_new&lesson=kt3.2-plo-in-lebanon-1982-invasion&start=quiz",
+        "qrUrl": "https://historystep.co.uk/?view=quiz&unit=cme_new&lesson=kt3.2-plo-in-lebanon-1982-invasion&start=quiz",
         "doNowMarks": 10,
         "q1aMarks": 4,
         "extType": "Q3",
@@ -1643,7 +1643,7 @@ const CME_BOOKLETS = {
         "pages": "pp. 6–7",
         "title": "Occupied Territories, First Intifada & 1988 Speech",
         "enquiryQuestion": "How did a stone-throwing uprising in Gaza and Arafat’s 1988 UN speech transform the search for peace?",
-        "qrUrl": "https://historyrevisionhub.co.uk/?view=quiz&unit=cme_new&lesson=kt3.3-first-intifada-arafat-1988&start=quiz",
+        "qrUrl": "https://historystep.co.uk/?view=quiz&unit=cme_new&lesson=kt3.3-first-intifada-arafat-1988&start=quiz",
         "doNowMarks": 10,
         "q1aMarks": 4,
         "extType": "Q3",
@@ -1656,7 +1656,7 @@ const CME_BOOKLETS = {
         "pages": "pp. 10–11",
         "title": "Madrid, Oslo Accords, Jordan & Oslo II",
         "enquiryQuestion": "Why did the Oslo Accords achieve a historic breakthrough in 1993, yet stall by November 1995?",
-        "qrUrl": "https://historyrevisionhub.co.uk/?view=quiz&unit=cme_new&lesson=kt3.4-oslo&start=quiz",
+        "qrUrl": "https://historystep.co.uk/?view=quiz&unit=cme_new&lesson=kt3.4-oslo&start=quiz",
         "doNowMarks": 10,
         "q1aMarks": 4,
         "extType": "Q2",

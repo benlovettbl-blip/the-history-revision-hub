@@ -30,7 +30,7 @@ const QRCode = require('qrcode');
 
 const ROOT = path.resolve(__dirname, '..');
 const UNIT_ID = 'aqa_power_people';
-const HUB_BASE = 'https://historyrevisionhub.co.uk';
+const HUB_BASE = 'https://historystep.co.uk';
 const TARGET_PAGES = 24;
 const UNIT_DATA = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', `${UNIT_ID}.json`), 'utf8'));
 const SCRATCH_PREVIEWS =
@@ -86,7 +86,7 @@ const CSS = `
 `;
 
 function rcFooter(pNum, rightTxt) {
-  return `<div class="rc-footer"><span>The History Revision Hub &bull; AQA 8145/2A/B &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">${esc(rightTxt)} &bull; p.${pNum}/${TARGET_PAGES}</span></div>`;
+  return `<div class="rc-footer"><span>HistoryStep &bull; AQA 8145/2A/B &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">${esc(rightTxt)} &bull; p.${pNum}/${TARGET_PAGES}</span></div>`;
 }
 
 function renderCoverPage() {

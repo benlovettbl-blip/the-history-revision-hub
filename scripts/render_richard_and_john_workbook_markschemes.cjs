@@ -256,7 +256,7 @@ function renderBookletMarkSchemeBody(booklet) {
   let out = `
     <div class="banner" data-department-name="The History Department">
       <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub Page-Matched Teacher Mark Scheme &amp; Grade 9 WAGOLLs
+        <span class="school-brand-target">The History Department</span> &bull; HistoryStep Page-Matched Teacher Mark Scheme &amp; Grade 9 WAGOLLs
       </div>
       <h1 style="margin: 5px 0 4px 0; font-size: 1.44rem;">
         Key Topic ${booklet.keyTopicNum}: ${booklet.title}
@@ -330,7 +330,7 @@ function wrapMarkSchemeHtml(docTitle, innerBodyHtml) {
   </div>
   ${innerBodyHtml}
   <footer style="margin-top: 24px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.74rem; color: #64748b; text-align: center; line-height: 1.5;">
-    Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. The History Revision Hub is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited. All practice questions, mark-scheme ladders, and model answers are original works authored by The History Revision Hub.
+    Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. HistoryStep is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited. All practice questions, mark-scheme ladders, and model answers are original works authored by HistoryStep.
   </footer>
 </body>
 </html>`;

@@ -309,6 +309,7 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
     currentUnitId === 'aqa_conflict_asia' ||
     currentUnitId === 'aqa_health_people' ||
     currentUnitId === 'aqa_power_people' ||
+    currentUnitId === 'aqa_migration_empires' ||
     currentUnitId === 'aqa_elizabethan_england' ||
     currentUnitId === 'aqa_norman_england' ||
     currentUnitId === 'ocr_persian_empire' ||
@@ -1294,7 +1295,6 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
           enquiry: 'How did the Berlin Wall, Cuba, Prague Spring, Soviet human rights dissidents, and Nixon–Brezhnev Détente lead to SALT I in May 1972?',
         },
       ];
-    } else if (currentUnitId === 'aqa_health_people') {
     } else if (currentUnitId === 'aqa_conflict_asia') {
       periods = [
         {
@@ -1328,6 +1328,7 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
           enquiry: 'Why did Nixon’s Vietnamisation, anti-war protest, Kent State, and the Paris Peace Accords end in the 1975 Fall of Saigon?',
         },
       ];
+    } else if (currentUnitId === 'aqa_health_people') {
       periods = [
         {
           id: 'KT1',
@@ -1411,6 +1412,49 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
           image: '/images/aqa_power_people/cover_era4_equality.jpg',
           bgPos: 'center 30%',
           enquiry: 'How did Suffragettes, the 1918–28 votes, Ford Dagenham, the 1926 General Strike, Bristol Bus Boycott, and 1981 Brixton Scarman reshape modern equality?',
+        },
+      ];
+    } else if (currentUnitId === 'aqa_migration_empires') {
+      periods = [
+        {
+          id: 'KT1',
+          title: 'Part 1: Conquered and conquerors (c790–c1500)',
+          prefix: 'KT 1',
+          gradient: 'linear-gradient(135deg, #78350f, #b45309)',
+          border: '#d97706',
+          image: '/images/aqa_migration_empires/l01_banner_viking_longship.jpg',
+          bgPos: 'center 35%',
+          enquiry: 'How did Viking raids, Cnut and Emma’s North Sea Empire, 1066, Ireland, and the Hundred Years’ War forge an English identity by 1453?',
+        },
+        {
+          id: 'KT2',
+          title: 'Part 2: Looking west (c1500–c1800)',
+          prefix: 'KT 2',
+          gradient: 'linear-gradient(135deg, #1e3a8a, #2563eb)',
+          border: '#3b82f6',
+          image: '/images/aqa_migration_empires/l06_banner_mayflower_plymouth_harbor.jpg',
+          bgPos: 'center 35%',
+          enquiry: 'How did Atlantic slavery, sugar, North American colonies, US independence, Huguenots, and the Clearances transform Britain and empire?',
+        },
+        {
+          id: 'KT3',
+          title: 'Part 3: Expansion and empire (c1800–c1900)',
+          prefix: 'KT 3',
+          gradient: 'linear-gradient(135deg, #065f46, #0d9488)',
+          border: '#14b8a6',
+          image: '/images/aqa_migration_empires/l11_banner_suez_canal_1869.jpg',
+          bgPos: 'center 35%',
+          enquiry: 'How did British rule reshape India, fuel the Scramble for Africa, and trigger Victorian Irish, Jewish, and Australian migrations?',
+        },
+        {
+          id: 'KT4',
+          title: 'Part 4: Britain in the 20th century (c1900–Present)',
+          prefix: 'KT 4',
+          gradient: 'linear-gradient(135deg, #4c1d95, #7c3aed)',
+          border: '#8b5cf6',
+          image: '/images/aqa_migration_empires/l14_banner_windrush_arrival_1948.jpg',
+          bgPos: 'center 30%',
+          enquiry: 'How did colonial wars, decolonisation, Empire Windrush, Bristol and Grunwick, the Falklands, and Europe reshape modern Britain?',
         },
       ];
     } else if (currentUnitId === 'aqa_elizabethan_england') {

@@ -1918,7 +1918,10 @@
         }
       ],
       "banner_caption": "The Great Courtyard of Cecilienhof Palace in Potsdam, Germany — venue of the July–August 1945 Potsdam Conference, centred on the red floral Soviet star.",
-      "narrative_audio_pending": true
+      "narrative_audio_pending": true,
+      "prologue": "Hitler’s 1941 invasion of the Soviet Union forced capitalist Britain and America into a reluctant wartime partnership with Stalin’s communist state. Meeting at Tehran in 1943 and beyond, the Big Three had to decide Europe’s future while old suspicions lingered beneath every smile.",
+      "prologue_audio": "/audio/lessons/gcse_cold_war/lesson_1_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_2",
@@ -3432,7 +3435,10 @@
         }
       ],
       "banner_caption": "Panoramic view of the Moscow Kremlin walls, towers, and Moskva River — nerve centre of Soviet foreign policy during the 1946 telegram war and formation of Cominform (1947) and Comecon (1949).",
-      "narrative_audio_pending": true
+      "narrative_audio_pending": true,
+      "prologue": "Early in 1946, secret diplomatic cables from Moscow and Washington warned each superpower that the other meant aggression, while Churchill spoke of an Iron Curtain dividing Europe. Within two years, mutual fear hardened wartime allies into rival dollar and communist economic camps.",
+      "prologue_audio": "/audio/lessons/gcse_cold_war/lesson_2_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_3",
@@ -4933,7 +4939,10 @@
         }
       ],
       "banner_caption": "USAF Douglas C-54 Skymaster on final approach to Tempelhof Airport in West Berlin while construction crews expand the runway during the 1948–49 Berlin Airlift.",
-      "narrative_audio_pending": true
+      "narrative_audio_pending": true,
+      "prologue": "Germany’s 1945 occupation left four-power Berlin marooned a hundred miles inside the Soviet zone. When Western allies introduced a new currency in June 1948, Stalin severed every road and canal, forcing President Truman to choose between retreat, war, or an unproven skyway.",
+      "prologue_audio": "/audio/lessons/gcse_cold_war/lesson_3_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_4",
@@ -6529,7 +6538,10 @@
         }
       ],
       "banner_caption": "Demonstrators carrying Hungarian national flags gather outside the colonnade on Kossuth Lajos Square in Budapest during the October 1956 Hungarian Uprising.",
-      "narrative_audio_pending": true
+      "narrative_audio_pending": true,
+      "prologue": "After 1949, Hungarian ruler Mátyás Rákosi jailed hundreds of thousands through his secret police, until Khrushchev’s 1956 speech attacking Stalin sparked euphoria in Budapest. When student marches turned into armed revolt, Moscow had to weigh reform against the survival of its eastern empire.",
+      "prologue_audio": "/audio/lessons/gcse_cold_war/lesson_4_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_5",
@@ -8085,7 +8097,10 @@
         }
       ],
       "banner_caption": "West Berliners gathering before the newly sealed Brandenburg Gate shortly after East German forces closed the Berlin sector border on 13 August 1961 to halt refugee flight.",
-      "narrative_audio_pending": true
+      "narrative_audio_pending": true,
+      "prologue": "Through the 1950s, nearly three million East Germans rode cheap trains into prosperous West Berlin and never came back, draining doctors and engineers from the state. Giving Western troops six months to quit in 1958, Khrushchev triggered dangerous diplomacy that ended in concrete.",
+      "prologue_audio": "/audio/lessons/gcse_cold_war/lesson_5_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_6",
@@ -9645,7 +9660,10 @@
         }
       ],
       "banner_caption": "United States Navy destroyers steaming on patrol in Caribbean waters to enforce President John F. Kennedy’s naval quarantine around Cuba during the October 1962 Cuban Missile Crisis.",
-      "narrative_audio_pending": true
+      "narrative_audio_pending": true,
+      "prologue": "Ninety miles off Florida, Fidel Castro’s 1959 revolution toppled a US-backed dictator and began trading Cuban sugar for Soviet oil and weapons. After Washington’s trade embargo and a failed exile landing at the Bay of Pigs, both superpowers drifted toward nuclear collision.",
+      "prologue_audio": "/audio/lessons/gcse_cold_war/lesson_6_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_7",
@@ -11150,7 +11168,10 @@
         }
       ],
       "banner_caption": "Panoramic view across the River Vltava toward Charles Bridge and Prague Castle (Hradčany), political heart of Czechoslovakia during Alexander Dubček’s 1968 Prague Spring reforms.",
-      "narrative_audio_pending": true
+      "narrative_audio_pending": true,
+      "prologue": "By 1967, twenty years of Stalinist censorship, StB spying, and heavy-industry shortages drove dark-street Prague students to protest until police beat them back. Hoping a gentler face would calm the country, Leonid Brezhnev watched reformer Alexander Dubček take power—only to unleash sweeping change.",
+      "prologue_audio": "/audio/lessons/gcse_cold_war/lesson_7_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_8",
@@ -12973,7 +12994,10 @@
         }
       ],
       "banner_caption": "Wenceslas Square looking toward the National Museum in central Prague, epicentre of Czechoslovak civic resistance to the August 1968 Warsaw Pact invasion that enforced the Brezhnev Doctrine.",
-      "narrative_audio_pending": true
+      "narrative_audio_pending": true,
+      "prologue": "Inside Moscow’s Politburo in August 1968, patience with Prague’s uncensored press and bold reforms finally snapped. Voting for armed force, Soviet leaders sent half a million Warsaw Pact troops across Czechoslovakia’s borders, testing whether peaceful defiance could resist tanks—and what price Moscow would pay.",
+      "prologue_audio": "/audio/lessons/gcse_cold_war/lesson_8_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_9",
@@ -14541,7 +14565,10 @@
         }
       ],
       "banner_caption": "Plenary Session of the 35-Nation Conference on Security and Cooperation in Europe (CSCE) Inside Alvar Aalto’s Finlandia Hall, Helsinki (July–August 1975)",
-      "narrative_audio_pending": true
+      "narrative_audio_pending": true,
+      "prologue": "By 1970, Vietnam’s staggering bill weighed heavily on Richard Nixon while Leonid Brezhnev faced empty Soviet shops and a dangerous split with China. Dread of nuclear annihilation finally drew both rivals to Kremlin talks, yet deep mistrust kept testing every signed treaty.",
+      "prologue_audio": "/audio/lessons/gcse_cold_war/lesson_9_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_10",
@@ -16102,7 +16129,10 @@
         }
       ],
       "banner_caption": "Snow-covered peaks of the Hindu Kush flanking the high-altitude Salang Tunnel highway linking the Soviet border to Kabul, vital supply artery during the 1979–1989 Soviet war in Afghanistan.",
-      "narrative_audio_pending": true
+      "narrative_audio_pending": true,
+      "prologue": "In December 1979, fearing an unstable Kabul leader might turn toward America, Soviet paratroopers stormed Afghanistan to protect Moscow’s southern border. Expecting a swift police sweep, the Kremlin instead triggered an outraged US response that buried cooperation and plunged superpowers into fresh hostility.",
+      "prologue_audio": "/audio/lessons/gcse_cold_war/lesson_10_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_11",
@@ -17600,7 +17630,10 @@
         }
       ],
       "banner_caption": "Waterfront view of Höfði House in Reykjavik, Iceland, where Ronald Reagan and Mikhail Gorbachev came close to sweeping nuclear abolition during their dramatic October 1986 superpower summit.",
-      "narrative_audio_pending": true
+      "narrative_audio_pending": true,
+      "prologue": "Three Kremlin funerals in three years left 54-year-old Mikhail Gorbachev inheriting a bankrupt superpower in 1985, bled dry by Afghanistan and Star Wars spending. Determined to save communism rather than scrap it, Gorbachev launched domestic reforms that required daring nuclear deals with Washington.",
+      "prologue_audio": "/audio/lessons/gcse_cold_war/lesson_11_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_12",
@@ -19365,7 +19398,10 @@
         }
       ],
       "banner_caption": "East German border guards and onlookers watching a mobile crane lift out a graffiti-covered concrete slab of the Berlin Wall before the illuminated Brandenburg Gate in December 1989.",
-      "narrative_audio_pending": true
+      "narrative_audio_pending": true,
+      "prologue": "On May Day 1989, Hungarian border guards snipped open the barbed-wire fence along Austria while Moscow’s troops stayed silently in barracks. Once allies realised Red Army tanks would no longer rescue hardline regimes, forty years of Soviet rule across Eastern Europe began unravelling.",
+      "prologue_audio": "/audio/lessons/gcse_cold_war/lesson_12_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     }
   ],
   "teacher_guidance_overview": {

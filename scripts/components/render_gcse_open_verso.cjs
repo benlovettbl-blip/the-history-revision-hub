@@ -80,7 +80,7 @@ function renderGcseOpenVerso({
 }) {
   const isThematic = spineMode === 'thematic';
   const resolvedHubUrl =
-    hubUrl || `https://historyrevisionhub.co.uk/?view=lessons&unit=${unitId}${lessonId ? `&lesson=${lessonId}` : ''}`;
+    hubUrl || `https://historystep.co.uk/?view=lessons&unit=${unitId}${lessonId ? `&lesson=${lessonId}` : ''}`;
 
   const roadmapRowsHtml = (stages || [])
     .slice(0, 5)

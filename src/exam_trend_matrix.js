@@ -2,7 +2,7 @@
  * exam_trend_matrix.js
  *
  * Facts-Only Syllabus Topic Frequency Heatmap & Overdue Topic Radar
- * for The History Revision Hub.
+ * for HistoryStep.
  *
  * Contains zero past-paper question wording, source extracts, or official mark schemes.
  */
@@ -411,13 +411,13 @@ function buildTrendMatrixUI(container, trendData, unitId, cfg) {
         <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 14px;">
           <div style="flex: 1; min-width: 280px;">
             <div style="font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 1.2px; color: #475569; margin-bottom: 4px;">
-              The History Revision Hub &bull; Factual Syllabus Coverage Tracker (${cfg.code})
+              HistoryStep &bull; Factual Syllabus Coverage Tracker (${cfg.code})
             </div>
             <h1 style="margin: 0; font-size: 1.55rem; font-weight: 800; line-height: 1.25; color: #0f172a; font-family: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;">
               Syllabus Topic Frequency Heatmap &amp; Overdue Radar
             </h1>
             <p style="margin: 6px 0 0 0; font-size: 0.86rem; color: #475569; max-width: 860px; line-height: 1.45;">
-              ${escapeHtml(cfg.name)} &mdash; Factual syllabus topic frequency tracker compiled by The History Revision Hub — zero past-paper questions, source extracts, or official mark schemes. Not affiliated with or endorsed by Pearson Education Ltd.
+              ${escapeHtml(cfg.name)} &mdash; Factual syllabus topic frequency tracker compiled by HistoryStep — zero past-paper questions, source extracts, or official mark schemes. Not affiliated with or endorsed by Pearson Education Ltd.
             </p>
             <div style="margin-top: 10px;">
               <a href="${PEARSON_PAST_PAPERS_URL}" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 6px; font-size: 0.78rem; font-weight: 800; color: #0f172a; background: #f8fafc; border: 1.5px solid #0f172a; border-radius: 5px; padding: 5px 11px; text-decoration: none;">

@@ -1029,8 +1029,8 @@ function buildMap1() {
       artifact_title:
         'Reference Map: The East India Company & Mughal Bengal, 1600–1765 (KS3 Historical GIS Atlas)',
       date: '1600–1765 (2026 Digital GIS Edition)',
-      creator: 'The History Revision Hub Cartographic Studio (d3-geo / Natural Earth Undivided Historical GIS Vectors)',
-      repository: 'The History Revision Hub Original Cartographic Archive',
+      creator: 'HistoryStep Cartographic Studio (d3-geo / Natural Earth Undivided Historical GIS Vectors)',
+      repository: 'HistoryStep Original Cartographic Archive',
       accession_id: 'HRH-GIS-KS3FBE-L1-1765',
       rights_status: 'Original Hub Cartographic IP (Public Domain Natural Earth GIS Vectors)',
       rights_tier: 'Original Hub Cartographic IP (Public Domain Natural Earth GIS Vectors)',
@@ -1505,8 +1505,8 @@ function buildMap2() {
       artifact_title:
         'Reference Map: The Transatlantic Slave Trade & The Middle Passage, 1619–1807 (KS3 Historical GIS Atlas)',
       date: '1619–1807 (2026 Digital GIS Edition)',
-      creator: 'The History Revision Hub Cartographic Studio (d3-geo / Natural Earth Historical GIS Vectors)',
-      repository: 'The History Revision Hub Original Cartographic Archive',
+      creator: 'HistoryStep Cartographic Studio (d3-geo / Natural Earth Historical GIS Vectors)',
+      repository: 'HistoryStep Original Cartographic Archive',
       accession_id: 'HRH-GIS-KS3FBE-L2-1807',
       rights_status: 'Original Hub Cartographic IP (Public Domain Natural Earth GIS Vectors)',
       rights_tier: 'Original Hub Cartographic IP (Public Domain Natural Earth GIS Vectors)',
@@ -1966,8 +1966,8 @@ function buildMap3() {
       artifact_title:
         'Reference Map: The Thirteen Colonies, 1763 Proclamation Line & American Crisis, 1763–1783 (KS3 Historical GIS Atlas)',
       date: '1763–1783 (2026 Digital GIS Edition)',
-      creator: 'The History Revision Hub Cartographic Studio (d3-geo / Natural Earth & US Historical GIS Vectors)',
-      repository: 'The History Revision Hub Original Cartographic Archive',
+      creator: 'HistoryStep Cartographic Studio (d3-geo / Natural Earth & US Historical GIS Vectors)',
+      repository: 'HistoryStep Original Cartographic Archive',
       accession_id: 'HRH-GIS-KS3FBE-L4-1783',
       rights_status: 'Original Hub Cartographic IP (Public Domain Natural Earth & US Census GIS Vectors)',
       rights_tier: 'Original Hub Cartographic IP (Public Domain Natural Earth & US Census GIS Vectors)',

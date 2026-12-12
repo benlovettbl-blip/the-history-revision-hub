@@ -26,8 +26,8 @@ const PROVENANCE_BY_ASSET = JSON.parse(
 PROVENANCE_BY_ASSET['/images/aqa_conflict_interwar/atlas/aqa_conflict_interwar_era_1_versailles_1919.svg'] = {
   artifact_title: 'Reference Map: Treaty of Versailles & the Wider Paris Peace Settlement (1919–1920)',
   date: '2026 (Historical Era: 1918–1920)',
-  creator: 'The History Revision Hub Cartographic Studio (d3-geo / Natural Earth 1:10m Public Domain Vectors)',
-  repository: 'The History Revision Hub Original IP',
+  creator: 'HistoryStep Cartographic Studio (d3-geo / Natural Earth 1:10m Public Domain Vectors)',
+  repository: 'HistoryStep Original IP',
   accession_id: 'aqa_conflict_interwar_era_1_versailles_1919.svg',
   rights_status: 'Original Hub Cartographic IP / Natural Earth Public Domain Vectors (Commercial Use Permitted)',
   source_url: 'https://www.naturalearthdata.com/about/terms-of-use/',
@@ -35,8 +35,8 @@ PROVENANCE_BY_ASSET['/images/aqa_conflict_interwar/atlas/aqa_conflict_interwar_e
 PROVENANCE_BY_ASSET['/images/aqa_conflict_interwar/atlas/aqa_conflict_interwar_era_2_league_crises_1920_1936.svg'] = {
   artifact_title: 'Reference Map: League of Nations Diplomacy, Manchuria & Abyssinia Crises (1920–1936)',
   date: '2026 (Historical Era: 1920–1936)',
-  creator: 'The History Revision Hub Cartographic Studio (d3-geo / Natural Earth 1:10m Public Domain Vectors)',
-  repository: 'The History Revision Hub Original IP',
+  creator: 'HistoryStep Cartographic Studio (d3-geo / Natural Earth 1:10m Public Domain Vectors)',
+  repository: 'HistoryStep Original IP',
   accession_id: 'aqa_conflict_interwar_era_2_league_crises_1920_1936.svg',
   rights_status: 'Original Hub Cartographic IP / Natural Earth Public Domain Vectors (Commercial Use Permitted)',
   source_url: 'https://www.naturalearthdata.com/about/terms-of-use/',
@@ -44,8 +44,8 @@ PROVENANCE_BY_ASSET['/images/aqa_conflict_interwar/atlas/aqa_conflict_interwar_e
 PROVENANCE_BY_ASSET['/images/aqa_conflict_interwar/atlas/aqa_conflict_interwar_era_3_road_to_war_1935_1939.svg'] = {
   artifact_title: 'Reference Map: Hitler’s Step-by-Step Expansion, Appeasement & the Road to War (1935–1939)',
   date: '2026 (Historical Era: 1935–1939)',
-  creator: 'The History Revision Hub Cartographic Studio (d3-geo / Natural Earth 1:10m Public Domain Vectors)',
-  repository: 'The History Revision Hub Original IP',
+  creator: 'HistoryStep Cartographic Studio (d3-geo / Natural Earth 1:10m Public Domain Vectors)',
+  repository: 'HistoryStep Original IP',
   accession_id: 'aqa_conflict_interwar_era_3_road_to_war_1935_1939.svg',
   rights_status: 'Original Hub Cartographic IP / Natural Earth Public Domain Vectors (Commercial Use Permitted)',
   source_url: 'https://www.naturalearthdata.com/about/terms-of-use/',
@@ -972,7 +972,7 @@ function buildRightsSidecar(lessons) {
     key_stage: 'GCSE (Key Stage 4)',
     exam_board: 'AQA GCSE (9–1) History Paper 1 Section B Option BB (8145/1B/B)',
     legal_notice:
-      'AQA is a registered trademark of AQA Education. Independent educational resource authored by The History Revision Hub — not endorsed by AQA. 100% cleared for commercial multi-school licensing.',
+      'AQA is a registered trademark of AQA Education. Independent educational resource authored by HistoryStep — not endorsed by AQA. 100% cleared for commercial multi-school licensing.',
     total_lessons: 12,
     total_sources: sourcesOut.length,
     sources: sourcesOut,
@@ -999,7 +999,7 @@ function main() {
     exam_board: 'AQA GCSE (9–1) History (8145/1B/B)',
     specification_file: 'aqa_8145_conflict_interwar.json',
     non_endorsement_notice:
-      'AQA is a registered trademark of AQA Education. Independent commercial educational resource authored by The History Revision Hub — not endorsed by AQA.',
+      'AQA is a registered trademark of AQA Education. Independent commercial educational resource authored by HistoryStep — not endorsed by AQA.',
     desc: 'From the Paris Peace Conference, Treaty of Versailles, and League of Nations to Locarno, Manchuria, Abyssinia, Rearmament, Anschluss, Munich Appeasement, the Nazi-Soviet Pact, and the outbreak of the Second World War.',
     icon: 'fa-globe-europe',
     color: '#1e3a8a',

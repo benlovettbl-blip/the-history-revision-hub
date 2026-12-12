@@ -1,5 +1,5 @@
 /**
- * Single Source of Truth for Unit Display Titles across The History Revision Hub.
+ * Single Source of Truth for Unit Display Titles across HistoryStep.
  * Enforces 100% uniform naming across the left sidebar, dashboard course cards,
  * active unit card, breadcrumbs, document.title, Mobile App Shell, Revision Arcade,
  * Keyword Search, Curriculum Strands, and Department Portal.
@@ -307,6 +307,13 @@ export const UNIT_TITLE_REGISTRY = {
     paperPrefix: 'Paper 2A',
     title: 'Britain: Power & the People (c1170–Present)',
     shortTitle: 'Britain: Power & the People',
+    stage: 'aqa-gcse',
+    board: 'AQA',
+  },
+  aqa_migration_empires: {
+    paperPrefix: 'Paper 2A',
+    title: 'Britain: Migration, Empires & the People (c790–Present)',
+    shortTitle: 'Britain: Migration, Empires & the People',
     stage: 'aqa-gcse',
     board: 'AQA',
   },

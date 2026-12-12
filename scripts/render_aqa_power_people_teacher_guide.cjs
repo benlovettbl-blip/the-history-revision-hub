@@ -50,7 +50,7 @@ const CSS = `
 `;
 
 function renderFooter(p) {
-  return `<div class="tg-footer"><span>The History Revision Hub &bull; Walk-In Teacher Guide &amp; SOW (AQA 8145/2A/B) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page ${p} / ${TARGET_PAGES}</span></div>`;
+  return `<div class="tg-footer"><span>HistoryStep &bull; Walk-In Teacher Guide &amp; SOW (AQA 8145/2A/B) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page ${p} / ${TARGET_PAGES}</span></div>`;
 }
 
 function renderCover() {

@@ -1,6 +1,6 @@
 /**
  * Unit Museum Exhibition Archive Engine & Placard Lightbox
- * The History Revision Hub (historyrevisionhub.co.uk)
+ * HistoryStep (historystep.co.uk)
  *
  * - Per-unit 6-object archival museum cabinets (`hh_unit_museum_v1`).
  * - Open-View Gallery: all 6 exhibits are open to inspect anytime on-device.

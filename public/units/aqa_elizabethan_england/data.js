@@ -1725,7 +1725,10 @@ const unitData = {
             "summary": "Delaying risky wars and keeping final royal decisions strictly in her own hands."
           }
         ]
-      }
+      },
+      "prologue": "Taking the English throne in 1558, twenty-five-year-old Elizabeth I had already survived her mother’s execution and eight weeks inside the Tower of London. Inheriting a fragile, suspicious kingdom, she had to turn royal court spectacle and carefully rationed favours into lasting authority.",
+      "prologue_audio": "/audio/lessons/aqa_elizabethan_england/lesson_1_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_2",
@@ -3002,7 +3005,10 @@ const unitData = {
             "summary": "Readying county trained-band militias and beacons during invasion scares."
           }
         ]
-      }
+      },
+      "prologue": "While Elizabeth’s royal court dazzled foreign guests, daily governance fell to a slimmed-down council of nineteen ministers meeting almost daily at Whitehall. Balancing ambitious advisers against occasional parliaments and distant county magistrates tested how smoothly one queen could command an entire realm.",
+      "prologue_audio": "/audio/lessons/aqa_elizabethan_england/lesson_2_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_3",
@@ -4291,7 +4297,10 @@ const unitData = {
             "summary": "Preserved total female independence at the cost of an unsettled heir."
           }
         ]
-      }
+      },
+      "prologue": "In sixteenth-century England, ruling as an unmarried queen defied law, custom, and preachers who doubted a woman could command soldiers or outwit kings. Pressured to wed before sudden illness left the crown heirless, Elizabeth faced a choice that risked losing royal sovereignty itself.",
+      "prologue_audio": "/audio/lessons/aqa_elizabethan_england/lesson_3_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_4",
@@ -5557,7 +5566,10 @@ const unitData = {
             "summary": "Ageing queen relied heavily on Cecil preparing quietly for James VI."
           }
         ]
-      }
+      },
+      "prologue": "By the late 1590s, death had stripped an ageing, childless Elizabeth of her closest lifelong advisers while war and four failed harvests strained the realm. Inside Whitehall, bitter rivals scrambled for royal favour, pushing late Tudor stability toward an explosive crisis at court.",
+      "prologue_audio": "/audio/lessons/aqa_elizabethan_england/lesson_4_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_5",
@@ -6943,7 +6955,10 @@ const unitData = {
             "summary": "1590s plague, famine & war costs tarnished early Elizabethan optimism."
           }
         ]
-      }
+      },
+      "prologue": "Elizabethan society held that God fixed every person inside a strict ladder, from velvet-clad nobles dining on spiced venison down to smoky two-room cottages. Yet as ambitious landowners bought former monastery estates, rising fortunes tested whether prosperity truly reached across the kingdom.",
+      "prologue_audio": "/audio/lessons/aqa_elizabethan_england/lesson_5_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_6",
@@ -8278,7 +8293,10 @@ const unitData = {
             "summary": "Shakespeare & Marlowe wrote gripping drama appealing across all ranks."
           }
         ]
-      }
+      },
+      "prologue": "In early Elizabethan London, wandering players performed inside noisy inn yards while city authorities worried fiercely about rowdy apprentices and spreading plague. When officials banned public plays inside the walls in 1574, ingenious actor-managers faced an unexpected chance to reinvent English entertainment.",
+      "prologue_audio": "/audio/lessons/aqa_elizabethan_england/lesson_6_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_7",
@@ -9666,7 +9684,10 @@ const unitData = {
             "summary": "Closing 1530s abbeys left villages with no parish safety net."
           }
         ]
-      }
+      },
+      "prologue": "Between 1540 and 1600, England’s population surged past four million while food prices quadrupled and landowners fenced open fields for profitable sheep. Driven onto dusty roads without work or parish shelter, wandering families forced Tudor lawmakers to rethink why poverty was spreading.",
+      "prologue_audio": "/audio/lessons/aqa_elizabethan_england/lesson_7_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_8",
@@ -11001,7 +11022,10 @@ const unitData = {
             "summary": "Elizabeth backed syndicates, knighted Drake & chartered the 1600 East India Co."
           }
         ]
-      }
+      },
+      "prologue": "When disputes with Catholic Spain closed vital wool markets in the Netherlands during the 1560s, London merchants urgently sought new ocean routes. Armed with printed atlases, brass astrolabes, and sleeker warships, daring English captains launched voyages that blended trade, plunder, and human exploitation.",
+      "prologue_audio": "/audio/lessons/aqa_elizabethan_england/lesson_8_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_9",
@@ -12341,7 +12365,10 @@ const unitData = {
             "summary": "Peaceful believers like Campion & Clitherow were treated as political assassins."
           }
         ]
-      }
+      },
+      "prologue": "Inheriting a realm bruised by violent religious swings under Edward VI and Mary I, Elizabeth crafted a careful Protestant settlement in 1559. For a decade most subjects conformed quietly, yet lingering Catholic loyalties and foreign schemes threatened whether compromise could survive.",
+      "prologue_audio": "/audio/lessons/aqa_elizabethan_england/lesson_9_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_10",
@@ -13677,7 +13704,10 @@ const unitData = {
             "summary": "Marprelate Tracts disgusted allies just as Leicester & Walsingham died (1588–90)."
           }
         ]
-      }
+      },
+      "prologue": "Returning from Geneva after Mary I’s burnings, zealous English reformers insisted Elizabeth’s new Church had stopped halfway toward true scripture. From plain clerical gowns to demands for sweeping church reform, stubborn disputes soon tested how much dissent the Queen would tolerate.",
+      "prologue_audio": "/audio/lessons/aqa_elizabethan_england/lesson_10_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_11",
@@ -14971,7 +15001,10 @@ const unitData = {
             "summary": "Agreeing in July 1586 to Babington’s six assassins sealed her own trial fate."
           }
         ]
-      }
+      },
+      "prologue": "In May 1568, a deposed Scottish queen slipped across the English border seeking protection from her royal cousin Elizabeth. Carrying a strong claim to England’s throne and fierce Catholic backing, this unwelcome guest confronted Whitehall with a nineteen-year dilemma of custody, loyalty, and treason.",
+      "prologue_audio": "/audio/lessons/aqa_elizabethan_england/lesson_11_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_12",
@@ -16309,7 +16342,10 @@ const unitData = {
             "summary": "Atlantic gales smashed leaking anchorless galleons onto Scottish & Irish rocks."
           }
         ]
-      }
+      },
+      "prologue": "By 1585, decades of maritime raids, religious hatred, and Spanish victories across the nearby Netherlands had pushed England and King Philip II to open war. Gathering 130 warships to ferry an invasion army across the Channel, Madrid staked everything on toppling Elizabeth’s Protestant crown.",
+      "prologue_audio": "/audio/lessons/aqa_elizabethan_england/lesson_12_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_13",
@@ -17700,7 +17736,10 @@ const unitData = {
             "shortLabel": "Burghley’s Almshouses"
           }
         ]
-      }
+      },
+      "prologue": "Elizabethan stone halls, garden castles, and coastal battlefields offer far more than scenic backdrops; they preserve Tudor power, faith, and ambition in physical form. Examining location, design, and key figures across these historic sites reveals how terrain and architecture shaped an entire age.",
+      "prologue_audio": "/audio/lessons/aqa_elizabethan_england/lesson_13_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     }
   ]
 }

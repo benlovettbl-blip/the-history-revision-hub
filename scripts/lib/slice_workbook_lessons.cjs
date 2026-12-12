@@ -29,7 +29,7 @@ async function sliceWorkbookLessons({
   masterPdfPath,
   unitId,
   outDir,
-  titlePrefix = 'The History Revision Hub',
+  titlePrefix = 'HistoryStep',
   lessons = [],
 }) {
   if (!masterPdfPath || !fs.existsSync(masterPdfPath)) {
@@ -87,8 +87,8 @@ async function sliceWorkbookLessons({
       ? `${titlePrefix} — Enquiry ${lessonNum}: ${item.title}`
       : `${titlePrefix} — Enquiry ${lessonNum} Workbook`;
     sliceDoc.setTitle(cleanTitle);
-    sliceDoc.setAuthor('The History Revision Hub');
-    sliceDoc.setCreator('The History Revision Hub');
+    sliceDoc.setAuthor('HistoryStep');
+    sliceDoc.setCreator('HistoryStep');
     sliceDoc.setSubject(`Pupil Workbook (Pages ${startPage}-${endPage})`);
 
     const sliceBytes = await sliceDoc.save();

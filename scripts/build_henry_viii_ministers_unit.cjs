@@ -1496,8 +1496,8 @@ const PROVENANCE_BY_ASSET = {
   '/images/henry_viii_ministers/atlas/h8_atlas_era_1_wolsey_europe_1509_29.svg': {
     artifact_title: 'Reference Map: Wolsey’s Diplomacy — France, the Holy Roman Empire, Amicable Grant & Rome (1509–29)',
     date: '2026 (Historical Era: 1509–1529)',
-    creator: 'The History Revision Hub Cartographic Studio (d3-geo / Natural Earth 1:10m Public Domain Vectors)',
-    repository: 'The History Revision Hub Original IP',
+    creator: 'HistoryStep Cartographic Studio (d3-geo / Natural Earth 1:10m Public Domain Vectors)',
+    repository: 'HistoryStep Original IP',
     accession_id: 'h8_atlas_era_1_wolsey_europe_1509_29.svg',
     rights_status: 'Original Hub Cartographic IP / Natural Earth Public Domain Vectors (Commercial Use Permitted)',
     source_url: 'https://www.naturalearthdata.com/about/terms-of-use/',
@@ -1505,8 +1505,8 @@ const PROVENANCE_BY_ASSET = {
   '/images/henry_viii_ministers/atlas/h8_atlas_era_2_break_with_rome_1529_36.svg': {
     artifact_title: 'Reference Map: Power Centres of the Break with Rome, Kentish Dissent & the Cleves Marriage (1529–40)',
     date: '2026 (Historical Era: 1529–1540)',
-    creator: 'The History Revision Hub Cartographic Studio (d3-geo / Natural Earth 1:10m Public Domain Vectors)',
-    repository: 'The History Revision Hub Original IP',
+    creator: 'HistoryStep Cartographic Studio (d3-geo / Natural Earth 1:10m Public Domain Vectors)',
+    repository: 'HistoryStep Original IP',
     accession_id: 'h8_atlas_era_2_break_with_rome_1529_36.svg',
     rights_status: 'Original Hub Cartographic IP / Natural Earth Public Domain Vectors (Commercial Use Permitted)',
     source_url: 'https://www.naturalearthdata.com/about/terms-of-use/',
@@ -1514,8 +1514,8 @@ const PROVENANCE_BY_ASSET = {
   '/images/henry_viii_ministers/atlas/h8_atlas_era_3_monasteries_pilgrimage_1536_40.svg': {
     artifact_title: 'Reference Map: Dissolved Monasteries & the 1536 Lincolnshire and Yorkshire Uprisings (1535–40)',
     date: '2026 (Historical Era: 1535–1540)',
-    creator: 'The History Revision Hub Cartographic Studio (d3-geo / Natural Earth 1:10m Public Domain Vectors)',
-    repository: 'The History Revision Hub Original IP',
+    creator: 'HistoryStep Cartographic Studio (d3-geo / Natural Earth 1:10m Public Domain Vectors)',
+    repository: 'HistoryStep Original IP',
     accession_id: 'h8_atlas_era_3_monasteries_pilgrimage_1536_40.svg',
     rights_status: 'Original Hub Cartographic IP / Natural Earth Public Domain Vectors (Commercial Use Permitted)',
     source_url: 'https://www.naturalearthdata.com/about/terms-of-use/',
@@ -1594,7 +1594,7 @@ function buildRightsSidecar(lessons) {
     key_stage: 'GCSE (Key Stage 4)',
     exam_board: 'Pearson Edexcel GCSE (9–1) History Paper 2 Option B3 (1HI0/B3)',
     legal_notice:
-      'Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Ltd. Independent educational resource authored by The History Revision Hub — not endorsed by Pearson. 100% cleared for commercial multi-school licensing.',
+      'Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Ltd. Independent educational resource authored by HistoryStep — not endorsed by Pearson. 100% cleared for commercial multi-school licensing.',
     total_lessons: 12,
     total_sources: sourcesOut.length,
     sources: sourcesOut,

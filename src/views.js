@@ -227,6 +227,12 @@ export function renderDashboard() {
       paperBadge: 'Paper 2A • Thematic',
       stageLabel: 'AQA Paper 2 (Sec A)',
     },
+    aqa_migration_empires: {
+      paper: '8145/2A/C',
+      stage: 'aqa-gcse',
+      paperBadge: 'Paper 2A • Thematic',
+      stageLabel: 'AQA Paper 2 (Sec A)',
+    },
     aqa_elizabethan_england: {
       paper: '8145/2B/C',
       stage: 'aqa-gcse',
@@ -331,7 +337,7 @@ export function renderDashboard() {
       ${schoolBannerHtml}
       <div class="hh-dash-layout">
         <div class="hh-dash-main">
-          <h1 class="visually-hidden">The History Revision Hub — UK KS2, KS3 &amp; GCSE History Courses</h1>
+          <h1 class="visually-hidden">HistoryStep — UK KS2, KS3 &amp; GCSE History Courses</h1>
           <h2 class="visually-hidden">Browse History Courses by Key Stage and Exam Board</h2>
           ${!isLockedKs2Dash ? parts.utilityStripHtml : ''}
           ${!isLockedKs2Dash ? parts.resumeStripHtml : ''}
@@ -2361,7 +2367,7 @@ export async function renderLessonsView() {
     if (typeof document !== 'undefined') {
       const cleanUnitName = data.title
         ? data.title.replace(/^(?:Paper \d+:?|KS3:?|GCSE[^:]*:?)\s*/i, '').trim()
-        : 'The History Revision Hub';
+        : 'HistoryStep';
       const cleanLessonTitle = (sub.title || `Lesson ${index + 1}`).trim();
       document.title = `${cleanLessonTitle} — ${cleanUnitName}`;
     }
@@ -3470,20 +3476,25 @@ const AQA_PORTAL_UNITS = {
     paperName: 'Paper 1 Section B (BC): Conflict and tension between East and West, 1945–1972',
     searchHint: 'Select GCSE History (8145) → Paper 1 Section B (BC: East and West, 1945–1972) for Question Papers, Sources Booklets, and Mark Schemes.',
   },
+  aqa_conflict_asia: {
+    paperCode: '8145/1B/D',
+    paperName: 'Paper 1 Section B (BD): Conflict and tension in Asia, 1950–1975',
+    searchHint: 'Select GCSE History (8145) → Paper 1 Section B (BD: Conflict and tension in Asia, 1950–1975) for Question Papers, Sources Booklets, and Mark Schemes.',
+  },
   aqa_health_people: {
     paperCode: '8145/2A/A',
     paperName: 'Paper 2 Section A (AA): Britain: Health and the people: c1000 to the present day',
     searchHint: 'Select GCSE History (8145) → Paper 2 Section A (AA: Health and the people) for Question Papers, Sources Booklets, and Mark Schemes.',
   },
   aqa_power_people: {
-  aqa_conflict_asia: {
-    paperCode: '8145/1B/D',
-    paperName: 'Paper 1 Section B (BD): Conflict and tension in Asia, 1950–1975',
-    searchHint: 'Select GCSE History (8145) → Paper 1 Section B (BD: Conflict and tension in Asia, 1950–1975) for Question Papers, Sources Booklets, and Mark Schemes.',
-  },
     paperCode: '8145/2A/B',
     paperName: 'Paper 2 Section A (AB): Britain: Power and the people: c1170 to the present day',
     searchHint: 'Select GCSE History (8145) → Paper 2 Section A (AB: Power and the people) for Question Papers, Sources Booklets, and Mark Schemes.',
+  },
+  aqa_migration_empires: {
+    paperCode: '8145/2A/C',
+    paperName: 'Paper 2 Section A (AC): Britain: Migration, empires and the people: c790 to the present day',
+    searchHint: 'Select GCSE History (8145) → Paper 2 Section A (AC: Migration, empires and the people) for Question Papers, Sources Booklets, and Mark Schemes.',
   },
   aqa_elizabethan_england: {
     paperCode: '8145/2B/C',
@@ -3535,7 +3546,7 @@ function renderOfficialPastPapers(container, unitId) {
               OCR Ancient History (J198) Past Papers Portal
             </h2>
             <p style="margin: 0; font-size: 0.9rem; color: #374151; max-width: 820px; line-height: 1.5;">
-              Official OCR GCSE (9–1) Ancient History (J198) question papers and mark schemes are hosted directly by OCR. Independent Practice Papers above are authored by The History Revision Hub and are not endorsed by OCR.
+              Official OCR GCSE (9–1) Ancient History (J198) question papers and mark schemes are hosted directly by OCR. Independent Practice Papers above are authored by HistoryStep and are not endorsed by OCR.
             </p>
           </div>
           <div>
@@ -3569,7 +3580,7 @@ function renderOfficialPastPapers(container, unitId) {
               AQA Assessment Resources &amp; Past Papers Portal
             </h2>
             <p style="margin: 0; font-size: 0.9rem; color: #374151; max-width: 820px; line-height: 1.5;">
-              Official AQA GCSE History (8145) question papers, interpretations/sources inserts, and mark schemes are hosted directly by AQA. Independent Practice Papers above are authored by The History Revision Hub and are not endorsed by AQA.
+              Official AQA GCSE History (8145) question papers, interpretations/sources inserts, and mark schemes are hosted directly by AQA. Independent Practice Papers above are authored by HistoryStep and are not endorsed by AQA.
             </p>
           </div>
           <div>
@@ -3601,7 +3612,7 @@ function renderOfficialPastPapers(container, unitId) {
         <div style="font-size: 2.2rem; margin-bottom: 10px;">📦</div>
         <h3 style="margin: 0 0 8px 0; font-family: 'Outfit', sans-serif; font-size: 1.3rem;">External Past Papers Portal</h3>
         <p style="color: #4b5563; font-size: 0.92rem; max-width: 650px; margin: 0 auto 18px auto; line-height: 1.5;">
-          GCSE past examination series are published externally on Pearson Qualifications for Key Stage 4 units. For KS3 units, use The History Revision Hub's Pupil Workbooks, Master Textbooks, and Retrieval Companions.
+          GCSE past examination series are published externally on Pearson Qualifications for Key Stage 4 units. For KS3 units, use HistoryStep's Pupil Workbooks, Master Textbooks, and Retrieval Companions.
         </p>
         <a href="${pastPapersPortalUrl}" target="_blank" rel="noopener noreferrer" style="text-decoration: none; background: #000000; color: #ffffff; border: 2px solid #000000; padding: 10px 18px; border-radius: 4px; font-size: 0.85rem; font-weight: 800; display: inline-flex; align-items: center; gap: 8px;">
           <i class="fa-solid fa-arrow-up-right-from-square"></i> Visit Pearson Past Papers Portal
@@ -3828,7 +3839,7 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
     defaultMarks = '40 Marks + 4 SPaG';
     pacingSummary =
       'Section B Duration: 60 mins &bull; Q1 Source A (4m) &bull; Q2 Sources B &amp; C Utility (12m) &bull; Q3 Write an Account (8m) &bull; Q4 Essay (16m + 4 SPaG)';
-  } else if (unitId === 'aqa_health_people' || unitId === 'aqa_power_people' || unitId === 'aqa_elizabethan_england' || unitId === 'aqa_norman_england') {
+  } else if (unitId === 'aqa_health_people' || unitId === 'aqa_power_people' || unitId === 'aqa_migration_empires' || unitId === 'aqa_elizabethan_england' || unitId === 'aqa_norman_england') {
     if (unitId === 'aqa_health_people') {
       specTitle = 'AQA Paper 2 Sec A (AA): Britain: Health and the people: c1000 to the present day';
       specPaperRef = '8145/2A/A';
@@ -3836,6 +3847,10 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
     } else if (unitId === 'aqa_power_people') {
       specTitle = 'AQA Paper 2 Sec A (AB): Britain: Power and the people: c1170 to the present day';
       specPaperRef = '8145/2A/B';
+      defaultMarks = '40 Marks + 4 SPaG';
+    } else if (unitId === 'aqa_migration_empires') {
+      specTitle = 'AQA Paper 2 Sec A (AC): Britain: Migration, empires and the people: c790 to the present day';
+      specPaperRef = '8145/2A/C';
       defaultMarks = '40 Marks + 4 SPaG';
     } else if (unitId === 'aqa_norman_england') {
       specTitle = 'AQA Paper 2 Sec B (BA): Norman England, c1066–c1100';
@@ -4007,7 +4022,7 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
         <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1.5px solid #e2e8f0; padding-bottom: 10px; margin-bottom: 10px; flex-wrap: wrap; gap: 10px;">
           <div>
             <div style="font-size: 0.72rem; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase; color: #334155;">
-              THE HISTORY REVISION HUB &bull; INDEPENDENT PRACTICE FOR ${specTitle}
+              HISTORYSTEP &bull; INDEPENDENT PRACTICE FOR ${specTitle}
             </div>
             <h2 style="margin: 2px 0 0 0; font-size: 1.45rem; font-weight: 900; line-height: 1.2; font-family: 'Outfit', sans-serif; color: #000000;">
               Mastery &amp; Mock Examination Papers

@@ -356,7 +356,7 @@ ${wsLines}
     examBoard: 'UK National Curriculum Key Stage 2 Primary History',
     heading: 'The Kingdom of Benin — Rainforest Earthworks, Royal Oba Court & Master Bronzes (c. AD 900–1897)',
     seoTitle:
-      'KS2 Kingdom of Benin (c. AD 900–1897) | Oba Ewuare, Benin Bronzes & Queen Idia | The History Revision Hub',
+      'KS2 Kingdom of Benin (c. AD 900–1897) | Oba Ewuare, Benin Bronzes & Queen Idia | HistoryStep',
     metaDescription:
       'Complete UK Key Stage 2 Primary History lessons, classroom textbook, pupil workbook, and retrieval quizzes for the Kingdom of Benin (southern Nigeria): Ogiso earthworks, Oba Ewuare, Igun lost-wax brass plaques, Queen Mother Idia, Portuguese trade, 1897 invasion, and modern restitution.',
     priority: '0.85',
@@ -369,7 +369,7 @@ ${wsLines}
     examBoard: 'UK National Curriculum Key Stage 2 Primary History',
     heading: 'Victorian Britain — Steam Railways, Factories, Workhouses & Classrooms (1837–1901)',
     seoTitle:
-      'KS2 Victorian Britain (1837–1901) | Railways, Child Labour, Workhouses & Schools | The History Revision Hub',
+      'KS2 Victorian Britain (1837–1901) | Railways, Child Labour, Workhouses & Schools | HistoryStep',
     metaDescription:
       'Complete UK Key Stage 2 Primary History lessons, classroom textbook, pupil workbook, and retrieval quizzes for Victorian Britain (1837–1901): Queen Victoria, Brunel’s railways, Penny Black, cotton mills, coal mines, Workhouses, Lord Shaftesbury, Dr Barnardo, Board Schools, and the 1851 Great Exhibition.',
     priority: '0.85',
@@ -382,7 +382,7 @@ ${wsLines}
     examBoard: 'UK National Curriculum Key Stage 2 Primary History',
     heading: 'History on Our Doorstep — Local History Detective Toolkit (Roman Towns to Living Memory)',
     seoTitle:
-      'KS2 Local History Study | Place-Names, OS Maps, High Streets, Census & War Memorials | The History Revision Hub',
+      'KS2 Local History Study | Place-Names, OS Maps, High Streets, Census & War Memorials | HistoryStep',
     metaDescription:
       'Complete UK Key Stage 2 Primary Local History Toolkit, classroom textbook, pupil workbook, and retrieval quizzes: Roman, Saxon & Viking place-names, 1880s Ordnance Survey maps, Tudor to Victorian High Streets, 1881 Census & School Logbooks, canals & stations, CWGC War Memorials, and oral history.',
     priority: '0.85',

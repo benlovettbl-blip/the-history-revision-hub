@@ -363,7 +363,7 @@ function buildWhitechapelStreetAtlasSvg(W = 1400, H = 840) {
       <text x="${dockLblX.toFixed(1)}" y="${dockLblY.toFixed(1)}" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="9.5" font-weight="900" fill="#1e40af" fill-opacity="0.68" letter-spacing="1.6">LONDON DOCKS</text>
     </g>
     ${renderCallouts(proj, pins)}
-    ${renderHeaderAndFooter(W, H, 'SECTION A • WHITECHAPEL (c1870–c1900)', '#4338ca', 'Historic Environment Street Atlas: Whitechapel, H Division & The City Boundary', 'Rookery Alleys, 4d Lodging Houses, Peabody Estate (1881), Workhouse, Migrant Quarter, Leman St HQ & 1888 Jurisdiction Border', 'THE HISTORY REVISION HUB • LONDON BOROUGH GIS & HISTORIC STREET GRID (EDEXCEL PAPER 1 • 1HI0/10)', legend)}
+    ${renderHeaderAndFooter(W, H, 'SECTION A • WHITECHAPEL (c1870–c1900)', '#4338ca', 'Historic Environment Street Atlas: Whitechapel, H Division & The City Boundary', 'Rookery Alleys, 4d Lodging Houses, Peabody Estate (1881), Workhouse, Migrant Quarter, Leman St HQ & 1888 Jurisdiction Border', 'HISTORYSTEP • LONDON BOROUGH GIS & HISTORIC STREET GRID (EDEXCEL PAPER 1 • 1HI0/10)', legend)}
   </svg>`;
 }
 

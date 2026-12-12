@@ -403,7 +403,7 @@ function run() {
   const gpWithTextCount = pupils.filter((p) => String(p.data?.greenPenFix?.response || '').trim().length > 0).length;
 
   console.log('\n============================================================');
-  console.log('  THE HISTORY REVISION HUB — WHOLE-CLASS THERAPY REPORT');
+  console.log('  HISTORYSTEP — WHOLE-CLASS THERAPY REPORT');
   console.log('============================================================');
   console.log(`Pupils parsed: ${pupils.length}${errors.length ? ` (${errors.length} skipped)` : ''}`);
   console.log(`Class Mean: ${meanOverall} marks (${meanPct}%) | Median: ${medianOverall} marks`);

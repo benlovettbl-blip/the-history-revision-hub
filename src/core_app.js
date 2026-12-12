@@ -887,7 +887,7 @@ export function initializeApp(unitData) {
           }
         }
         if (typeof document !== 'undefined') {
-          const cleanUnitName = (unitData.title || 'The History Revision Hub')
+          const cleanUnitName = (unitData.title || 'HistoryStep')
             .replace(/^(?:Paper \d+:?|KS3:?|GCSE[^:]*:?)\s*/i, '')
             .trim();
           document.title = `${(activeLes.title || `Lesson ${index + 1}`).trim()} — ${cleanUnitName}`;

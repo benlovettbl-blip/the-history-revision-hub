@@ -3,7 +3,7 @@
  * scripts/build_mock_review_question_index.cjs
  *
  * Builds `public/data/mock_review_question_index.json` covering all 11 full Edexcel (1HI0)
- * GCSE units on The History Revision Hub.
+ * GCSE units on HistoryStep.
  *
  * Aggregates questions strictly from original Hub-authored banks:
  *  1. Canonical lesson `exam_practice` (`data/<unit_id>.json`)
@@ -531,7 +531,7 @@ function parseSummativeMockHtml(filePath, unitMeta) {
   const titleMatch = rawHtml.match(/<title>([^<]+)<\/title>/i);
   let paperTitle = stripHtml(titleMatch ? titleMatch[1] : path.basename(filePath, '.html'));
   paperTitle = paperTitle
-    .replace(/\s*\|\s*The History Revision Hub.*$/i, '')
+    .replace(/\s*\|\s*HistoryStep.*$/i, '')
     .replace(/\s*[—-]\s*Complete Exam Pack.*$/i, '')
     .replace(/\s*[—-]\s*Collated Exam Pack.*$/i, '')
     .trim();

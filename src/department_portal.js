@@ -1,10 +1,10 @@
 /**
  * Department Portal & Disciplinary Operations Command Center
- * The History Revision Hub
+ * HistoryStep
  *
  * Houses:
  * 1. Masterplan & Unit Health Tracker Table (Visual Green/Amber/Red status)
- * 2. History Revision Hub Field Manuals (Searchable SOPs with direct PDF links)
+ * 2. HistoryStep Field Manuals (Searchable SOPs with direct PDF links)
  * 3. Pedagogical Research & Evidence Hub (Counsell, Quigley, TWR, Sweller/SEND with external links)
  * 4. Curriculum Sequences & Disciplinary Skills Progression Matrix
  * 5. Department Policies & SOWs (Marking, Feedback, Fieldwork)
@@ -192,7 +192,7 @@ const DEPARTMENT_POLICIES = [
     category: 'Public Showcase',
     badgeClass: 'badge-emerald',
     summary:
-      'Museum-editorial A3 Landscape exhibition board presenting KS3, GCSE, Fieldwork & Careers, and interactive QR codes to The History Revision Hub across 50+ units.',
+      'Museum-editorial A3 Landscape exhibition board presenting KS3, GCSE, Fieldwork & Careers, and interactive QR codes to HistoryStep across 50+ units.',
     pdfUrl: '/pdfs/history_department_open_evening_a3.pdf',
     keyPoints: [
       'Print-ready 420mm x 297mm A3 landscape exhibition poster.',
@@ -658,6 +658,19 @@ const UNIT_HEALTH_DATA = [
     mapText: '4-Era Magna Carta, Reformers & Rights GIS Atlas',
     workbookPdf: '/pdfs/aqa_power_people_pupil_workbook_part1.pdf',
     textbookPdf: '/pdfs/aqa_power_people_textbook_part1.pdf',
+  },
+  {
+    year: 'GCSE (9–1)',
+    ks: 'AQA Paper 2A',
+    uid: 'aqa_migration_empires',
+    name: 'Britain: Migration, Empires & the People (c790–Present)',
+    enquiries: '16 Lessons',
+    hours: '32 Hours',
+    workbookText: '4 × 16p Era Workbooks + 4 Mark Schemes',
+    textbookText: '4 × 12p Pure Narrative Era Textbooks',
+    mapText: '4-Era Viking, Atlantic, Imperial & Windrush GIS Atlas',
+    workbookPdf: '/pdfs/aqa_migration_empires_pupil_workbook_part1.pdf',
+    textbookPdf: '/pdfs/aqa_migration_empires_textbook_part1.pdf',
   },
   {
     year: 'GCSE (9–1)',

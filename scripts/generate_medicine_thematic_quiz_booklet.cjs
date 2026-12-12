@@ -15,7 +15,7 @@ if (require.main === module && !process.env.ALLOW_LEGACY_COMPANION) {
  * Medicine in Britain, c1250–present: Thematic Study.
  *
  * Strict Compliance:
- * - Institutional neutrality (The History Department / GCSE History Revision Hub)
+ * - Institutional neutrality (The History Department / GCSE HistoryStep)
  * - Zero AI educational jargon / authentic classroom examiner standard
  * - 100% uniformity across all 20 lessons (10 Pearson Revision Guide questions per lesson = 200 questions)
  * - Exact multiple of 4 (28 pages) for commercial A4 saddle-stitch booklet printing
@@ -393,16 +393,16 @@ const LEDGER_ENTRIES = [
 
 function buildHtml() {
   const qrMed = generateQrSvg(
-    'https://historyrevisionhub.co.uk/?unit=edexcel_medicine#lesson_1_1',
+    'https://historystep.co.uk/?unit=edexcel_medicine#lesson_1_1',
   );
   const qrRen = generateQrSvg(
-    'https://historyrevisionhub.co.uk/?unit=edexcel_medicine#lesson_2_1',
+    'https://historystep.co.uk/?unit=edexcel_medicine#lesson_2_1',
   );
   const qrInd = generateQrSvg(
-    'https://historyrevisionhub.co.uk/?unit=edexcel_medicine#lesson_3_1',
+    'https://historystep.co.uk/?unit=edexcel_medicine#lesson_3_1',
   );
   const qrHub = generateQrSvg(
-    'https://historyrevisionhub.co.uk/?unit=edexcel_medicine',
+    'https://historystep.co.uk/?unit=edexcel_medicine',
   );
 
   let html = `<!DOCTYPE html>
@@ -2034,7 +2034,7 @@ function buildHtml() {
         <div class="back-hub-grid-wrap">
           <div class="back-hub-header-bar">
             <span class="back-hub-banner-title">DIGITAL REVISION HUB &bull; DIRECT ERA QR REVISION GATEWAYS</span>
-            <span class="back-hub-banner-sub">historyrevisionhub.co.uk/?unit=edexcel_medicine &bull; Scan with smartphone camera</span>
+            <span class="back-hub-banner-sub">historystep.co.uk/?unit=edexcel_medicine &bull; Scan with smartphone camera</span>
           </div>
           <div class="back-hub-gateways-grid">
             <!-- Gateway 1: Medieval -->

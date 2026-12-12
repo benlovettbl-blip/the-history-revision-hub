@@ -7,7 +7,7 @@
  * - Common primary misconceptions & hinge discussion questions
  * - Complete worksheet answer keys corresponding 1:1 with Tasks 1–5 on the A4 worksheets & Pupil Workbook
  *
- * Strict School Anonymity & Institutional Neutrality under 'The History Revision Hub'.
+ * Strict School Anonymity & Institutional Neutrality under 'HistoryStep'.
  */
 
 import {
@@ -1108,7 +1108,7 @@ export function openKs2WorksheetModal(lessonId, lessonIndex, explicitUnitId) {
           <span>&bull;</span>
           <span><i class="fa-solid fa-scissors" style="color: #60a5fa; margin-right: 4px;"></i> Exercise Book Trim Guide</span>
           <span>&bull;</span>
-          <span><i class="fa-solid fa-shield-halved" style="color: #f59e0b; margin-right: 4px;"></i> The History Revision Hub</span>
+          <span><i class="fa-solid fa-shield-halved" style="color: #f59e0b; margin-right: 4px;"></i> HistoryStep</span>
         </div>
         <div style="display: flex; gap: 10px;">
           <button id="launchTeacherGuidanceFromWorksheet" style="background: #fdf2f8; color: #9d174d; border: 1px solid #fbcfe8; font-weight: 700; padding: 4px 10px; border-radius: 4px; font-size: 0.75rem; cursor: pointer; display: inline-flex; align-items: center; gap: 5px;">
@@ -1556,7 +1556,7 @@ export function openKs2TeacherGuidanceModal(lessonId, lessonIndex) {
       <!-- Footer Bar -->
       <div style="background: #f8fafc; border-top: 1px solid #e2e8f0; padding: 12px 24px; display: flex; align-items: center; justify-content: space-between; font-size: 0.8rem; color: #64748b;">
         <div>
-          <strong>The History Revision Hub:</strong> Key Stage 2 Primary History Teacher Companion.
+          <strong>HistoryStep:</strong> Key Stage 2 Primary History Teacher Companion.
         </div>
         <button id="guidanceModalBottomClose" style="background: #0f172a; color: #ffffff; border: none; font-weight: 700; font-size: 0.78rem; padding: 6px 14px; border-radius: 5px; cursor: pointer;">
           Close Guide

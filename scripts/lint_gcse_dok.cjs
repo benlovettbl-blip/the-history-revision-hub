@@ -48,6 +48,7 @@ const STRICT_EXAM_STEM_UNITS = new Set([
   'aqa_america_opportunity',
   'aqa_norman_england',
   'aqa_power_people',
+  'aqa_migration_empires',
   'ocr_persian_empire',
   'ocr_alexander',
   'ocr_foundations_of_rome',

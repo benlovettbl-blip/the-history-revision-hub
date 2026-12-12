@@ -17,7 +17,7 @@
  * Enforces:
  *  - Pure #000000 monochrome interior (Pages 2–31)
  *  - Uniform 8.5mm handwriting line pitch across Verso & Recto
- *  - Zero school identifiers (strictly The History Revision Hub / school-brand-target)
+ *  - Zero school identifiers (strictly HistoryStep / school-brand-target)
  *  - 0px overflow via check_overflows.cjs --strict + exact 32-page Skia pdf-parse gate
  */
 
@@ -35,7 +35,7 @@ const {
 const { renderGcseOpenVerso, getGcseOpenVersoScript } = require('./components/render_gcse_open_verso.cjs');
 
 const ROOT = path.resolve(__dirname, '..');
-const HUB_BASE = 'https://historyrevisionhub.co.uk';
+const HUB_BASE = 'https://historystep.co.uk';
 const TOTAL_PAGES = 32;
 const SCRATCH_PREVIEWS =
   'C:\\Users\\fives\\.gemini\\antigravity\\brain\\2d8e810b-9545-4e6c-bda0-73ffc9339b60\\scratch\\print_previews';
@@ -327,7 +327,7 @@ function renderClassicFooter(pageNum) {
   }
   return `
       <div class="page-footer-strip">
-        <span class="footer-quip" style="text-align: left;">The History Revision Hub &bull; GCSE Pupil Workbook (Parts 1–3)</span>
+        <span class="footer-quip" style="text-align: left;">HistoryStep &bull; GCSE Pupil Workbook (Parts 1–3)</span>
         <span class="footer-page-num">Page ${pageNum} of ${TOTAL_PAGES}</span>
       </div>`;
 }
@@ -404,7 +404,7 @@ function renderFrontCover() {
       <!-- 1. Department & Exam Board Masthead -->
       <div data-department-name="The History Department" style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2.5px solid #1e3a5f; padding-bottom: 2.5px; flex-shrink: 0;">
         <div style="font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 900; color: #1e3a5f; text-transform: uppercase; letter-spacing: 0.5px;">
-          <span class="school-brand-target">The History Department</span> &bull; THE HISTORY REVISION HUB
+          <span class="school-brand-target">The History Department</span> &bull; HISTORYSTEP
         </div>
         <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; color: #ffffff; background: #1e3a5f; padding: 1.5px 8px; border-radius: 2px; text-transform: uppercase;">
           For AQA GCSE (9–1) History &bull; Paper 1A (8145/1A/B)

@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Automated UK GDPR, PECR & Zero-Ping Privacy Compliance Gate
- * The History Revision Hub (historyrevisionhub.co.uk)
+ * HistoryStep (historystep.co.uk)
  *
  * Runs in `npm run audit:privacy`, `npm run audit:security`, and `.husky/pre-commit`
  * so the site can NEVER silently drift back into privacy or compliance regressions.
@@ -62,7 +62,7 @@ if (termsHtml) {
 
 const copyrightHtml = readText('public/copyright.html');
 if (copyrightHtml) {
-  for (const token of ['Master Rights Register', 'contact@historyrevisionhub.co.uk']) {
+  for (const token of ['Master Rights Register', 'contact@historystep.co.uk']) {
     if (!copyrightHtml.includes(token)) {
       failures.push(`public/copyright.html missing required clause: "${token}"`);
     }

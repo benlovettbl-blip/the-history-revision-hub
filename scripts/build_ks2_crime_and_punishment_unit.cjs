@@ -3096,7 +3096,7 @@ const MINDMAP_JSON = {
   paperLabel: 'Key Stage 2 History',
   courseTitle: 'Crime and Punishment Through Time — Roman Courts to Modern Forensics (AD 43–Present)',
   examDateBoundary: 'AD 43–Present',
-  disclaimer: 'The History Revision Hub — Key Stage 2 Primary History Mind Map.',
+  disclaimer: 'HistoryStep — Key Stage 2 Primary History Mind Map.',
   root: {
     id: 'root',
     tier: 0,

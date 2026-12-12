@@ -20,7 +20,7 @@ const UNIT_DIR = path.join(ROOT, 'units', 'ks2_victorian_britain', 'assets');
 fs.mkdirSync(PUB_DIR, { recursive: true });
 fs.mkdirSync(UNIT_DIR, { recursive: true });
 
-const UA = 'TheHistoryRevisionHub/1.0 (https://historyrevisionhub.co.uk; contact@historyrevisionhub.co.uk)';
+const UA = 'TheHistoryRevisionHub/1.0 (https://historystep.co.uk; contact@historystep.co.uk)';
 
 // [targetFile, queries[], minWidth, mustBeLandscape]
 const SEARCH_PLAN = [
@@ -552,12 +552,12 @@ function cleanMeta(s) {
     'victorian_britain_railways_industry_map_ks2.png': {
       title: 'Map of Victorian Britain: Steam Railways, Industrial Heartland and Reform Landmarks (1837–1901)',
       date: '2026 (Historical Map: 1837–1901)',
-      creator: 'The History Revision Hub Cartography Studio',
-      repository: 'The History Revision Hub Original Digital Cartography',
+      creator: 'HistoryStep Cartography Studio',
+      repository: 'HistoryStep Original Digital Cartography',
       accession_id: 'HRH-MAP-KS2-VICTORIAN-01',
       rights_status: 'Original In-House Studio Creation — 100% Commercial Copyright Cleared',
       commercial_use_permitted: true,
-      source_url: 'https://historyrevisionhub.co.uk',
+      source_url: 'https://historystep.co.uk',
     },
   };
 

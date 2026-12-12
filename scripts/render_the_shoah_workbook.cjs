@@ -166,14 +166,14 @@ function renderFooterStrip(pageNum, quip, totalPages = TOTAL_PAGES) {
   if (isEven) {
     return `
       <div class="page-footer-strip">
-        <span class="footer-page-num" style="margin-right: 8px;">Page ${pageNum} of ${totalPages} &bull; The History Revision Hub</span>
+        <span class="footer-page-num" style="margin-right: 8px;">Page ${pageNum} of ${totalPages} &bull; HistoryStep</span>
         <span class="footer-quip" style="text-align: right; flex: 1;">${esc(quip)}</span>
       </div>`;
   }
   return `
       <div class="page-footer-strip">
         <span class="footer-quip" style="text-align: left; flex: 1; margin-right: 8px;">${esc(quip)}</span>
-        <span class="footer-page-num">The History Revision Hub &bull; Page ${pageNum} of ${totalPages}</span>
+        <span class="footer-page-num">HistoryStep &bull; Page ${pageNum} of ${totalPages}</span>
       </div>`;
 }
 
@@ -234,7 +234,7 @@ function renderCoverPage(configs) {
       <!-- Neutral Department Masthead -->
       <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #0f284e; padding-bottom: 2px; flex-shrink: 0;">
         <div data-department-name="The History Department" style="font-size: 9pt; font-weight: 900; color: #0f284e; text-transform: uppercase; letter-spacing: 0.5px;">
-          <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep
         </div>
         <div style="font-size: 7.7pt; font-weight: 800; color: #0f284e;">
           KEY STAGE 3 HISTORICAL STUDIES &bull; YEAR 9
@@ -342,7 +342,7 @@ function renderCoverPage(configs) {
         <strong>Glossary &amp; Synthesis Notes:</strong> pp. 34–35
       </div>
 
-      ${renderFooterStrip(1, 'The History Revision Hub • Key Stage 3 Pupil Enquiry Workbook (1933–1948)')}
+      ${renderFooterStrip(1, 'HistoryStep • Key Stage 3 Pupil Enquiry Workbook (1933–1948)')}
     </div>
   </div>`;
 }
@@ -911,7 +911,7 @@ function renderCentrefold(pLeftNum = 18, pRightNum = 19, totalPages = TOTAL_PAGE
             <strong style="text-transform: uppercase;">Disciplinary Anchor:</strong> Six million is not a statistic; it was six million individual human lives. Scan the QR code to explore the interactive Unit Mind-Map alongside these six lives.
           </div>
         </div>
-        ${renderVersoLessonQr({ hubUrl: 'https://historyrevisionhub.co.uk/?view=mindmap&unit=the_shoah', label: 'Mind-Map', sizeMm: 13.5 })}
+        ${renderVersoLessonQr({ hubUrl: 'https://historystep.co.uk/?view=mindmap&unit=the_shoah', label: 'Mind-Map', sizeMm: 13.5 })}
       </div>
 
       <div style="flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-height: 0; gap: 4px; margin-bottom: 2px;">
@@ -972,7 +972,7 @@ function renderCentrefold(pLeftNum = 18, pRightNum = 19, totalPages = TOTAL_PAGE
             <strong style="text-transform: uppercase;">Disciplinary Anchor:</strong> Across ghettos, camps, and post-war Europe, individuals asserted agency through revolt, witness, and rebuilding life. Scan the QR code for the Living Timeline.
           </div>
         </div>
-        ${renderVersoLessonQr({ hubUrl: 'https://historyrevisionhub.co.uk/?view=timeline&unit=the_shoah', label: 'Timeline', sizeMm: 13.5 })}
+        ${renderVersoLessonQr({ hubUrl: 'https://historystep.co.uk/?view=timeline&unit=the_shoah', label: 'Timeline', sizeMm: 13.5 })}
       </div>
 
       <div style="flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-height: 0; gap: 4px; margin-bottom: 2px;">
@@ -1059,7 +1059,7 @@ function renderOrientationAndGlossarySpread() {
             </div>
             <h1 class="wb-h1" style="font-size: 12.2pt;">Pre-War European Jewish Life: 9.5 Million Lives &amp; Diversity (c. 1933)</h1>
           </div>
-          ${renderVersoLessonQr({ hubUrl: 'https://historyrevisionhub.co.uk/?view=mindmap&unit=the_shoah', label: 'Mind-Map', sizeMm: 12.5 })}
+          ${renderVersoLessonQr({ hubUrl: 'https://historystep.co.uk/?view=mindmap&unit=the_shoah', label: 'Mind-Map', sizeMm: 12.5 })}
         </div>
 
         <div style="flex: 1; min-height: 0; border: 1.3px solid #000000; background: #ffffff; display: flex; align-items: center; justify-content: center; overflow: hidden; padding: 2mm;">
@@ -1206,7 +1206,7 @@ function renderExerciseBookSpread() {
         </div>
         ${renderRuledLines(28, true, true)}
       </div>
-      ${renderFooterStrip(35, 'The History Revision Hub • Key Stage 3 Pupil Enquiry Workbook.', TOTAL_PAGES)}
+      ${renderFooterStrip(35, 'HistoryStep • Key Stage 3 Pupil Enquiry Workbook.', TOTAL_PAGES)}
     </div>
   </div>`;
 }
@@ -1239,7 +1239,7 @@ function renderBackCover(configs) {
     totalPages: TOTAL_PAGES,
     yearLabel: 'YEAR 9 DEPTH STUDY',
     unitTitle: 'The Shoah (1933–1948)',
-    keyStageSub: 'The History Revision Hub &bull; Key Stage 3',
+    keyStageSub: 'HistoryStep &bull; Key Stage 3',
     enquiries,
     kickerOverride: 'YEAR 9 DEPTH STUDY &bull; ENQUIRY PROGRESS &amp; VOLUNTARY FAMILY LISTENING',
     sectionTitle: 'ENQUIRY PROGRESS &amp; HOME TESTIMONY READINGS',
@@ -1261,7 +1261,7 @@ function renderBackCover(configs) {
       { date: '20 Jan 1942', event: 'Wannsee Conference coordinates genocide' },
       { date: '19 Apr 1943 / 1945', event: 'Warsaw Uprising / Camp Liberation' },
     ],
-    footerRight: 'Voluntary audio transcripts & pastoral care info inside (p. 34) • historyrevisionhub.co.uk',
+    footerRight: 'Voluntary audio transcripts & pastoral care info inside (p. 34) • historystep.co.uk',
   });
 }
 

@@ -804,7 +804,7 @@ function auditCrossUnitBleed() {
 
 // Execute Audit
 console.log('=========================================================================');
-console.log('🛡️  THE HISTORY REVISION HUB — QUIZ INTEGRITY & CROSS-UNIT BLEED AUDIT');
+console.log('🛡️  HISTORYSTEP — QUIZ INTEGRITY & CROSS-UNIT BLEED AUDIT');
 console.log('=========================================================================\n');
 
 const unitAudit = auditAllUnits();

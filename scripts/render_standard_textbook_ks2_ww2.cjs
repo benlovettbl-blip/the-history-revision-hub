@@ -1,7 +1,7 @@
 /**
  * scripts/render_standard_textbook_ks2_ww2.cjs
  *
- * THE HISTORY REVISION HUB — KEY STAGE 2 MASTER CLASSROOM TEXTBOOK COMPILER
+ * HISTORYSTEP — KEY STAGE 2 MASTER CLASSROOM TEXTBOOK COMPILER
  * Unit: World War II & The Home Front (1933–1945) [ks2_ww2]
  *
  * Reprographic Architecture (20-Page A4 / 5 Folded A3 Saddle-Stitch Sheets):
@@ -1082,7 +1082,7 @@ function buildHtml() {
   <!-- PAGE 1: MASTER FRONT COVER -->
   <div class="page" id="page-1">
     <div class="cover-masthead">
-      <span>THE HISTORY REVISION HUB • KEY STAGE 2 CLASSROOM TEXTBOOK</span>
+      <span>HISTORYSTEP • KEY STAGE 2 CLASSROOM TEXTBOOK</span>
       <span class="cover-date-pill">1933 – 1945</span>
     </div>
 
@@ -1138,7 +1138,7 @@ function buildHtml() {
     </div>
 
     <div class="running-footer">
-      <span>The History Revision Hub • Key Stage 2 Classroom Reader</span>
+      <span>HistoryStep • Key Stage 2 Classroom Reader</span>
       <span class="page-pill">Page 1</span>
     </div>
   </div>
@@ -1146,7 +1146,7 @@ function buildHtml() {
   <!-- PAGE 2: YOUR LEARNING JOURNEY -->
   <div class="page" id="page-2">
     <div class="running-header">
-      <span>THE HISTORY REVISION HUB • KEY STAGE 2 TEXTBOOK</span>
+      <span>HISTORYSTEP • KEY STAGE 2 TEXTBOOK</span>
       <span>YOUR LEARNING JOURNEY (LESSONS 1–11)</span>
     </div>
 
@@ -1187,7 +1187,7 @@ function buildHtml() {
     </div>
 
     <div class="running-footer">
-      <span>The History Revision Hub • Key Stage 2 History • Eleven-Lesson Overview</span>
+      <span>HistoryStep • Key Stage 2 History • Eleven-Lesson Overview</span>
       <span class="page-pill">Page 2</span>
     </div>
   </div>
@@ -1195,7 +1195,7 @@ function buildHtml() {
   <!-- PAGE 3: MASTER CHRONOLOGICAL TURNING POINTS -->
   <div class="page" id="page-3">
     <div class="running-header">
-      <span>THE HISTORY REVISION HUB • KEY STAGE 2 TIMELINE</span>
+      <span>HISTORYSTEP • KEY STAGE 2 TIMELINE</span>
       <span>KEY DATES &amp; TURNING POINTS (1933–1954)</span>
     </div>
 
@@ -1219,7 +1219,7 @@ function buildHtml() {
     </div>
 
     <div class="running-footer">
-      <span>The History Revision Hub • Key Stage 2 Timeline (1933–1954)</span>
+      <span>HistoryStep • Key Stage 2 Timeline (1933–1954)</span>
       <span class="page-pill">Page 3</span>
     </div>
   </div>
@@ -1234,7 +1234,7 @@ function buildHtml() {
       return `
   <div class="page lesson-page" id="page-${pageNum}">
     <div class="running-header">
-      <span>THE HISTORY REVISION HUB • KEY STAGE 2 HISTORY</span>
+      <span>HISTORYSTEP • KEY STAGE 2 HISTORY</span>
       <span>Lesson ${idx + 1} of 11 &nbsp;|&nbsp; Page ${pageNum}</span>
     </div>
 
@@ -1277,7 +1277,7 @@ function buildHtml() {
     </div>
 
     <div class="running-footer">
-      <span>The History Revision Hub • KS2 History • Lesson ${idx + 1}: ${cleanTitle}</span>
+      <span>HistoryStep • KS2 History • Lesson ${idx + 1}: ${cleanTitle}</span>
       <span class="page-pill">Page ${pageNum}</span>
     </div>
   </div>`;
@@ -1287,7 +1287,7 @@ function buildHtml() {
   <!-- PAGE 15: MASTER KNOWLEDGE RETRIEVAL QUIZ — PART I (LESSONS 1–6) -->
   <div class="page" id="page-15">
     <div class="running-header">
-      <span>THE HISTORY REVISION HUB • MEMORY CHECK</span>
+      <span>HISTORYSTEP • MEMORY CHECK</span>
       <span>PART I: LESSONS 1 TO 6 &nbsp;|&nbsp; QUESTIONS 1–30</span>
     </div>
 
@@ -1331,7 +1331,7 @@ function buildHtml() {
     </div>
 
     <div class="running-footer">
-      <span>The History Revision Hub • Master Knowledge Check • Questions 1–30</span>
+      <span>HistoryStep • Master Knowledge Check • Questions 1–30</span>
       <span class="page-pill">Page 15</span>
     </div>
   </div>
@@ -1339,7 +1339,7 @@ function buildHtml() {
   <!-- PAGE 16: MASTER KNOWLEDGE RETRIEVAL QUIZ — PART II (LESSONS 7–11 + BIG PICTURE) -->
   <div class="page" id="page-16">
     <div class="running-header">
-      <span>THE HISTORY REVISION HUB • MEMORY CHECK</span>
+      <span>HISTORYSTEP • MEMORY CHECK</span>
       <span>PART II: LESSONS 7 TO 11 &amp; BIG PICTURE &nbsp;|&nbsp; QUESTIONS 31–60</span>
     </div>
 
@@ -1398,7 +1398,7 @@ function buildHtml() {
     </div>
 
     <div class="running-footer">
-      <span>The History Revision Hub • Master Knowledge Check • Questions 31–60</span>
+      <span>HistoryStep • Master Knowledge Check • Questions 31–60</span>
       <span class="page-pill">Page 16</span>
     </div>
   </div>
@@ -1406,7 +1406,7 @@ function buildHtml() {
   <!-- PAGE 17: HISTORICAL VOCABULARY BANK — PART I (LESSONS 1–6) -->
   <div class="page" id="page-17">
     <div class="running-header">
-      <span>THE HISTORY REVISION HUB • KEY STAGE 2 GLOSSARY</span>
+      <span>HISTORYSTEP • KEY STAGE 2 GLOSSARY</span>
       <span>HISTORICAL VOCABULARY BANK (LESSONS 1–6)</span>
     </div>
 
@@ -1444,7 +1444,7 @@ function buildHtml() {
     </div>
 
     <div class="running-footer">
-      <span>The History Revision Hub • Key Stage 2 Vocabulary Bank (Words 1–24)</span>
+      <span>HistoryStep • Key Stage 2 Vocabulary Bank (Words 1–24)</span>
       <span class="page-pill">Page 17</span>
     </div>
   </div>
@@ -1452,7 +1452,7 @@ function buildHtml() {
   <!-- PAGE 18: HISTORICAL VOCABULARY BANK — PART II (LESSONS 7–11 + HISTORIAN'S TOOLKIT) -->
   <div class="page" id="page-18">
     <div class="running-header">
-      <span>THE HISTORY REVISION HUB • KEY STAGE 2 GLOSSARY</span>
+      <span>HISTORYSTEP • KEY STAGE 2 GLOSSARY</span>
       <span>HISTORICAL VOCABULARY BANK (LESSONS 7–11 &amp; TOOLKIT)</span>
     </div>
 
@@ -1520,7 +1520,7 @@ function buildHtml() {
     </div>
 
     <div class="running-footer">
-      <span>The History Revision Hub • Key Stage 2 Vocabulary Bank (All 48 Words Complete)</span>
+      <span>HistoryStep • Key Stage 2 Vocabulary Bank (All 48 Words Complete)</span>
       <span class="page-pill">Page 18</span>
     </div>
   </div>
@@ -1528,7 +1528,7 @@ function buildHtml() {
   <!-- PAGE 19: HISTORICAL ATLAS & COMPARING CHILDREN'S WARTIME JOURNEYS -->
   <div class="page" id="page-19">
     <div class="running-header">
-      <span>THE HISTORY REVISION HUB • HISTORICAL ATLAS</span>
+      <span>HISTORYSTEP • HISTORICAL ATLAS</span>
       <span>FOUR MAPS &amp; COMPARING CHILDREN’S JOURNEYS (1938–1945)</span>
     </div>
 
@@ -1596,7 +1596,7 @@ function buildHtml() {
     </div>
 
     <div class="running-footer">
-      <span>The History Revision Hub • Historical Atlas &amp; Comparative Synthesis</span>
+      <span>HistoryStep • Historical Atlas &amp; Comparative Synthesis</span>
       <span class="page-pill">Page 19</span>
     </div>
   </div>
@@ -1604,7 +1604,7 @@ function buildHtml() {
   <!-- PAGE 20: BACK COVER — PRIMARY SOURCE GALLERY & REMEMBERING TODAY -->
   <div class="page" id="page-20">
     <div class="running-header">
-      <span>THE HISTORY REVISION HUB • KEY STAGE 2 BACK COVER</span>
+      <span>HISTORYSTEP • KEY STAGE 2 BACK COVER</span>
       <span>PRIMARY SOURCE GALLERY &amp; REMEMBRANCE TODAY</span>
     </div>
 
@@ -1666,7 +1666,7 @@ function buildHtml() {
     </div>
 
     <div class="running-footer">
-      <span>The History Revision Hub • Key Stage 2 Primary Classroom Edition</span>
+      <span>HistoryStep • Key Stage 2 Primary Classroom Edition</span>
       <span class="page-pill">Page 20</span>
     </div>
   </div>

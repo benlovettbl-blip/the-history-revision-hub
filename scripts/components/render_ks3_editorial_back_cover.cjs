@@ -31,7 +31,7 @@ const QRCode = require('qrcode');
 const { loadUnitDataSync, resolveLessonEnquiry } = require('./resolve_unit_enquiries.cjs');
 
 const ROOT_DIR = path.resolve(__dirname, '..', '..');
-const HUB_BASE = 'https://historyrevisionhub.co.uk';
+const HUB_BASE = 'https://historystep.co.uk';
 
 const GRADING_PRESETS = {
   '5-band': {
@@ -693,11 +693,11 @@ function getKs3BackCoverCustomizerScript() {
  * @param {number} opts.totalPages - Total pages in booklet
  * @param {string} opts.yearLabel - e.g. 'YEAR 7 DEPTH STUDY'
  * @param {string} opts.unitTitle - Full editorial title + dates
- * @param {string} [opts.keyStageSub='The History Revision Hub &bull; Key Stage 3']
+ * @param {string} [opts.keyStageSub='HistoryStep &bull; Key Stage 3']
  * @param {Array}  opts.enquiries - [{ lessonIndex, lessonNum, spreadLabel, title?, enquiry?, storyTitle?, storyUrl? }]
  * @param {Array}  opts.anchorDates - 6 items [{ date, event }]
  * @param {string} [opts.gradingMode='5-band'] - Default '5-band' (Em..GD) or process.env.KS3_GRADING
- * @param {string} [opts.footerRight='Lesson quizzes & audio live on the QR codes inside each enquiry • historyrevisionhub.co.uk']
+ * @param {string} [opts.footerRight='Lesson quizzes & audio live on the QR codes inside each enquiry • historystep.co.uk']
  */
 function renderKs3EditorialBackCover({
   unitId,
@@ -705,11 +705,11 @@ function renderKs3EditorialBackCover({
   totalPages,
   yearLabel = 'KEY STAGE 3 DEPTH STUDY',
   unitTitle,
-  keyStageSub = 'The History Revision Hub &bull; Key Stage 3',
+  keyStageSub = 'HistoryStep &bull; Key Stage 3',
   enquiries = [],
   anchorDates = [],
   gradingMode = process.env.KS3_GRADING || '5-band',
-  footerRight = 'Lesson quizzes & audio live on the QR codes inside each enquiry • historyrevisionhub.co.uk',
+  footerRight = 'Lesson quizzes & audio live on the QR codes inside each enquiry • historystep.co.uk',
   kickerOverride = null,
   sectionTitle = 'ENQUIRY PROGRESS &amp; HOME READ-ALOUD PASSPORT',
   sectionHint = 'Scan Story QR at home (no login) &bull; Tick working band on right',
@@ -925,7 +925,7 @@ function renderKs3EditorialBackCover({
 
       <!-- 6. Footer Strip -->
       <div class="page-footer-strip" style="border-top: 1.1px solid #0f284e; padding-top: 1.1mm; margin-top: 0; font-size: 7.55pt; color: #334155;">
-        <span class="footer-page-num" style="font-size: 7.55pt; color: #0f284e;">Page ${pageNum} of ${totalPages} &bull; The History Revision Hub</span>
+        <span class="footer-page-num" style="font-size: 7.55pt; color: #0f284e;">Page ${pageNum} of ${totalPages} &bull; HistoryStep</span>
         <span class="footer-quip" style="font-size: 7.55pt; color: #334155;">${esc(footerRight)}</span>
       </div>
     </div>

@@ -356,8 +356,7 @@ window.UNIT_DATA = {
       "learning_objectives": [
         "Analyse how First World War defeats, economic hardship, and political mismanagement eroded Tsar Nicholas II’s autocratic authority by early 1917."
       ],
-      "hook_text": "Analyse how First World War defeats, economic hardship, and political mismanagement eroded Tsar Nicholas II’s autocratic authority by early 1917.",
-      "prologue": "Enquiry 1 (1914–FEBRUARY 1917): Why was Tsarist Russia close to collapse by February 1917?",
+      "prologue": "When war began in August 1914, patriotic crowds cheered Tsar Nicholas II outside Petrograd’s Winter Palace. Within two brutal winters, shattering defeats, five million casualties, and shortages of boots and shells turned early loyalty into deepening fury against the crown.",
       "banner_image": "/images/russia_soviet_union/cover_kt1_1917_revolution.jpg",
       "banner": "/images/russia_soviet_union/cover_kt1_1917_revolution.jpg",
       "hero_image": "/images/russia_soviet_union/cover_kt1_1917_revolution.jpg",
@@ -1799,7 +1798,7 @@ window.UNIT_DATA = {
       "guided_reading": true,
       "edition": "GCSE Edexcel Paper 3 Option 30",
       "prologue_audio": "/audio/lessons/russia_soviet_union/lesson_1_1_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_1_2",
@@ -1817,8 +1816,7 @@ window.UNIT_DATA = {
       "learning_objectives": [
         "Trace the eight-day escalation in Petrograd from Putilov lockouts and Women’s Day marches to the garrison mutiny and Nicholas II’s abdication."
       ],
-      "hook_text": "Trace the eight-day escalation in Petrograd from Putilov lockouts and Women’s Day marches to the garrison mutiny and Nicholas II’s abdication.",
-      "prologue": "Enquiry 2 (23 FEB–3 MAR 1917): How did eight days of street protests topple three centuries of Romanov rule?",
+      "prologue": "Bitter winter frosts gripped Petrograd in February 1917, stalling supply locomotives and emptying city bakeries of flour. When locked-out steelworkers joined women textile marchers demanding bread on frozen streets, a centuries-old monarchy faced a sudden test of survival.",
       "banner_image": "/images/russia_soviet_union/l01_b2_womens_day_petrograd.jpg",
       "banner": "/images/russia_soviet_union/l01_b2_womens_day_petrograd.jpg",
       "hero_image": "/images/russia_soviet_union/l01_b2_womens_day_petrograd.jpg",
@@ -3185,7 +3183,7 @@ window.UNIT_DATA = {
       "guided_reading": true,
       "edition": "GCSE Edexcel Paper 3 Option 30",
       "prologue_audio": "/audio/lessons/russia_soviet_union/lesson_1_2_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_1_3",
@@ -3203,8 +3201,7 @@ window.UNIT_DATA = {
       "learning_objectives": [
         "Evaluate how Dual Control, Soviet Order Number 1, the decision to continue WWI, and the Kornilov Revolt destroyed the Provisional Government’s authority."
       ],
-      "hook_text": "Evaluate how Dual Control, Soviet Order Number 1, the decision to continue WWI, and the Kornilov Revolt destroyed the Provisional Government’s authority.",
-      "prologue": "Enquiry 3 (MAR–SEP 1917): Why did the Provisional Government fail to keep control between March and September 1917?",
+      "prologue": "On 2 March 1917, twelve unelected Duma deputies formed a temporary Provisional Government to bridge Russia toward nationwide Constituent Assembly elections. Yet privileged ministers shared uneasy authority with the workers’ and soldiers’ Petrograd Soviet, leaving an anxious country unsure who truly ruled.",
       "banner_image": "/images/russia_soviet_union/l02_b1_provisional_govt_cabinet.jpg",
       "banner": "/images/russia_soviet_union/l02_b1_provisional_govt_cabinet.jpg",
       "hero_image": "/images/russia_soviet_union/l02_b1_provisional_govt_cabinet.jpg",
@@ -4574,7 +4571,7 @@ window.UNIT_DATA = {
       "guided_reading": true,
       "edition": "GCSE Edexcel Paper 3 Option 30",
       "prologue_audio": "/audio/lessons/russia_soviet_union/lesson_1_3_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_1_4",
@@ -4592,8 +4589,7 @@ window.UNIT_DATA = {
       "learning_objectives": [
         "Explain how Lenin’s April Theses, recovery after the July Days, and Trotsky’s Military Revolutionary Committee enabled the Bolshevik seizure of power in October 1917."
       ],
-      "hook_text": "Explain how Lenin’s April Theses, recovery after the July Days, and Trotsky’s Military Revolutionary Committee enabled the Bolshevik seizure of power in October 1917.",
-      "prologue": "Enquiry 4 (APR–OCT 1917): How did the Bolsheviks seize power so swiftly in October 1917?",
+      "prologue": "In early April 1917, exiled Bolshevik leader Vladimir Lenin stepped off a sealed train at Petrograd’s Finland Station into glaring searchlights. Rejecting cautious compromise with Russia’s temporary ministers, Lenin’s bold call for peace, bread, and land stunned rivals and allies alike.",
       "banner_image": "/images/russia_soviet_union/l03_b2_july_days_shooting.jpg",
       "banner": "/images/russia_soviet_union/l03_b2_july_days_shooting.jpg",
       "hero_image": "/images/russia_soviet_union/l03_b2_july_days_shooting.jpg",
@@ -6362,7 +6358,7 @@ window.UNIT_DATA = {
       "guided_reading": true,
       "edition": "GCSE Edexcel Paper 3 Option 30",
       "prologue_audio": "/audio/lessons/russia_soviet_union/lesson_1_4_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_2_1",
@@ -6380,8 +6376,7 @@ window.UNIT_DATA = {
       "learning_objectives": [
         "Explain how early Bolshevik decrees built support, why Lenin shut down the Constituent Assembly, and why the Treaty of Brest-Litovsk divided Russia."
       ],
-      "hook_text": "Explain how early Bolshevik decrees built support, why Lenin shut down the Constituent Assembly, and why the Treaty of Brest-Litovsk divided Russia.",
-      "prologue": "Enquiry 5 (Oct 1917 – Mar 1918): How did Lenin secure Bolshevik power and end Russia’s First World War?",
+      "prologue": "Taking office on 26 October 1917, Lenin’s Sovnarkom cabinet won swift support with decrees promising exhausted soldiers peace and peasants noble land. Yet alongside popular reforms came press bans and outlawed rivals, testing how far Bolshevik rule would go.",
       "banner_image": "/images/russia_soviet_union/l05_b1_constituent_assembly_jan1918.jpg",
       "banner": "/images/russia_soviet_union/l05_b1_constituent_assembly_jan1918.jpg",
       "hero_image": "/images/russia_soviet_union/l05_b1_constituent_assembly_jan1918.jpg",
@@ -7805,7 +7800,7 @@ window.UNIT_DATA = {
       "guided_reading": true,
       "edition": "GCSE Edexcel Paper 3 Option 30",
       "prologue_audio": "/audio/lessons/russia_soviet_union/lesson_2_1_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_2_2",
@@ -7823,8 +7818,7 @@ window.UNIT_DATA = {
       "learning_objectives": [
         "Analyse the causes and nature of the Civil War, evaluate Trotsky’s Red Army leadership and foreign intervention, and explain why the Reds defeated the Whites."
       ],
-      "hook_text": "Analyse the causes and nature of the Civil War, evaluate Trotsky’s Red Army leadership and foreign intervention, and explain why the Reds defeated the Whites.",
-      "prologue": "Enquiry 6 (1918 – 1921): Why did the Reds win the Russian Civil War against the Whites and foreign powers?",
+      "prologue": "By May 1918, anger over peace terms, grain seizures, and a closed parliament erupted when armed Czech troops seized the Trans-Siberian Railway. Soon Red forces faced White generals, rebellious peasant armies, and foreign troops in a brutal struggle across Russia’s vast rail network.",
       "banner_image": "/images/russia_soviet_union/cover_kt2_bolsheviks_1917_24.jpg",
       "banner": "/images/russia_soviet_union/cover_kt2_bolsheviks_1917_24.jpg",
       "hero_image": "/images/russia_soviet_union/cover_kt2_bolsheviks_1917_24.jpg",
@@ -9280,7 +9274,7 @@ window.UNIT_DATA = {
       "guided_reading": true,
       "edition": "GCSE Edexcel Paper 3 Option 30",
       "prologue_audio": "/audio/lessons/russia_soviet_union/lesson_2_2_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_2_3",
@@ -9298,8 +9292,7 @@ window.UNIT_DATA = {
       "learning_objectives": [
         "Explain the Red Terror and execution of the Romanovs, analyse War Communism’s effects and unpopularity, and evaluate why the Kronstadt Mutiny and Politburo centralisation reshaped Soviet power."
       ],
-      "hook_text": "Explain the Red Terror and execution of the Romanovs, analyse War Communism’s effects and unpopularity, and evaluate why the Kronstadt Mutiny and Politburo centralisation reshaped Soviet power.",
-      "prologue": "Enquiry 7 (1918 – 1922): How did terror, War Communism and the Kronstadt Mutiny transform Soviet government by 1921?",
+      "prologue": "In summer 1918, advancing enemy forces, an attempt on Lenin’s life, and lost Ukrainian grain pushed Bolshevik survival to the edge. Turning to Cheka executions and harsh state control, Moscow risked breaking the loyalty of workers and soldiers alike.",
       "banner_image": "/images/russia_soviet_union/l07_b3_kronstadt_ice_attack.jpg",
       "banner": "/images/russia_soviet_union/l07_b3_kronstadt_ice_attack.jpg",
       "hero_image": "/images/russia_soviet_union/l07_b3_kronstadt_ice_attack.jpg",
@@ -10746,7 +10739,7 @@ window.UNIT_DATA = {
       "guided_reading": true,
       "edition": "GCSE Edexcel Paper 3 Option 30",
       "prologue_audio": "/audio/lessons/russia_soviet_union/lesson_2_3_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_2_4",
@@ -10764,8 +10757,7 @@ window.UNIT_DATA = {
       "learning_objectives": [
         "Evaluate the reasons for and effects of the New Economic Policy, and assess how far Bolshevik policies transformed the lives of women, education and culture by 1924."
       ],
-      "hook_text": "Evaluate the reasons for and effects of the New Economic Policy, and assess how far Bolshevik policies transformed the lives of women, education and culture by 1924.",
-      "prologue": "Enquiry 8 (1921 – 1924): Did Lenin’s New Economic Policy and social reforms transform or betray the revolution?",
+      "prologue": "By March 1921, peasant revolts, city strikes, and the Kronstadt Mutiny proved War Communism had wrecked output and alienated ordinary Russians. Calling his New Economic Policy \"one step backward to take two steps forward\", Lenin permitted private trade—sparking fierce debate over revolutionary ideals.",
       "banner_image": "/images/russia_soviet_union/l08_b2_goelro_electrification.jpg",
       "banner": "/images/russia_soviet_union/l08_b2_goelro_electrification.jpg",
       "hero_image": "/images/russia_soviet_union/l08_b2_goelro_electrification.jpg",
@@ -12602,7 +12594,7 @@ window.UNIT_DATA = {
       "guided_reading": true,
       "edition": "GCSE Edexcel Paper 3 Option 30",
       "prologue_audio": "/audio/lessons/russia_soviet_union/lesson_2_4_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_3_1",
@@ -12620,8 +12612,7 @@ window.UNIT_DATA = {
       "learning_objectives": [
         "Compare the strengths and weaknesses of Stalin, Trotsky, Kamenev, Zinoviev and Bukharin, and explain how Stalin outmanoeuvred every rival to emerge as sole leader by 1929."
       ],
-      "hook_text": "Compare the strengths and weaknesses of Stalin, Trotsky, Kamenev, Zinoviev and Bukharin, and explain how Stalin outmanoeuvred every rival to emerge as sole leader by 1929.",
-      "prologue": "Enquiry 9 (1924 – 1929): Why did Joseph Stalin outmanoeuvre all his rivals to win power by 1929?",
+      "prologue": "When Vladimir Lenin died in January 1924 without a named heir, senior Bolsheviks hid his secret Testament warning against Joseph Stalin’s \"unlimited authority\". With charismatic rivals underestimating the quiet General Secretary, a fierce contest opened for Soviet leadership.",
       "banner_image": "/images/russia_soviet_union/l09_b1_lenin_funeral_1924.jpg",
       "banner": "/images/russia_soviet_union/l09_b1_lenin_funeral_1924.jpg",
       "hero_image": "/images/russia_soviet_union/l09_b1_lenin_funeral_1924.jpg",
@@ -14051,7 +14042,7 @@ window.UNIT_DATA = {
       "guided_reading": true,
       "edition": "GCSE Edexcel Paper 3 Option 30",
       "prologue_audio": "/audio/lessons/russia_soviet_union/lesson_3_1_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_3_2",
@@ -14069,8 +14060,7 @@ window.UNIT_DATA = {
       "learning_objectives": [
         "Explain the reasons for and nature of the 1930s purges, analyse the NKVD, Gulag labour camps, show trials and purges of the armed forces, and evaluate their devastating consequences."
       ],
-      "hook_text": "Explain the reasons for and nature of the 1930s purges, analyse the NKVD, Gulag labour camps, show trials and purges of the armed forces, and evaluate their devastating consequences.",
-      "prologue": "Enquiry 10 (1934 – 1939): Why did Stalin unleash the Great Terror, and how did the NKVD enforce a police state?",
+      "prologue": "By late 1934, harsh Soviet policies stirred quiet unease inside the Communist Party, surfacing when Leningrad chief Sergei Kirov outpolled Stalin at congress. After an assassin shot Kirov dead that December, Stalin used emergency arrest decrees to turn suspicion into nationwide fear.",
       "banner_image": "/images/russia_soviet_union/l10_b1_kirov_funeral_1934.jpg",
       "banner": "/images/russia_soviet_union/l10_b1_kirov_funeral_1934.jpg",
       "hero_image": "/images/russia_soviet_union/l10_b1_kirov_funeral_1934.jpg",
@@ -15485,7 +15475,7 @@ window.UNIT_DATA = {
       "guided_reading": true,
       "edition": "GCSE Edexcel Paper 3 Option 30",
       "prologue_audio": "/audio/lessons/russia_soviet_union/lesson_3_2_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_3_3",
@@ -15503,8 +15493,7 @@ window.UNIT_DATA = {
       "learning_objectives": [
         "Examine how Stalin’s regime controlled media, arts and religion via censorship and socialist realism, analyse the New Constitution of 1936, and assess the Cult of Stalin."
       ],
-      "hook_text": "Examine how Stalin’s regime controlled media, arts and religion via censorship and socialist realism, analyse the New Constitution of 1936, and assess the Cult of Stalin.",
-      "prologue": "Enquiry 11 (1929 – 1941): How did Stalin use propaganda, socialist realism, anti-religious persecution and the 1936 Constitution to control hearts and minds?",
+      "prologue": "Across 1930s Soviet cities and farms, wired loudspeakers and state newspapers broadcast glowing boasts while concealing famine and industrial breakdowns. Alongside secret-police fear, Stalin’s regime harnessed art, faith, and law to capture every citizen’s mind.",
       "banner_image": "/images/russia_soviet_union/l11_b1_cult_of_stalin_parade.jpg",
       "banner": "/images/russia_soviet_union/l11_b1_cult_of_stalin_parade.jpg",
       "hero_image": "/images/russia_soviet_union/l11_b1_cult_of_stalin_parade.jpg",
@@ -16944,7 +16933,7 @@ window.UNIT_DATA = {
       "guided_reading": true,
       "edition": "GCSE Edexcel Paper 3 Option 30",
       "prologue_audio": "/audio/lessons/russia_soviet_union/lesson_3_3_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_3_4",
@@ -16962,8 +16951,7 @@ window.UNIT_DATA = {
       "learning_objectives": [
         "Explain how 1930s schools returned to strict discipline and state propaganda, assess youth groups like Pioneers and Komsomol, and examine how Stalin rewrote Soviet history."
       ],
-      "hook_text": "Explain how 1930s schools returned to strict discipline and state propaganda, assess youth groups like Pioneers and Komsomol, and examine how Stalin rewrote Soviet history.",
-      "prologue": "Enquiry 12 (1931 – 1941): How did Stalin’s dictatorship reshape schools, youth movements and Soviet history itself by 1941?",
+      "prologue": "Between 1931 and 1935, Soviet schools swapped relaxed classrooms for strict uniforms, exams, and posters thanking Comrade Stalin for a happy childhood. Spreading literacy while dictating belief, the state aimed to mould loyal young minds across every republic.",
       "banner_image": "/images/russia_soviet_union/l12_b1_soviet_schoolroom_1930s.jpg",
       "banner": "/images/russia_soviet_union/l12_b1_soviet_schoolroom_1930s.jpg",
       "hero_image": "/images/russia_soviet_union/l12_b1_soviet_schoolroom_1930s.jpg",
@@ -18792,7 +18780,7 @@ window.UNIT_DATA = {
       "guided_reading": true,
       "edition": "GCSE Edexcel Paper 3 Option 30",
       "prologue_audio": "/audio/lessons/russia_soviet_union/lesson_3_4_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_4_1",
@@ -18810,8 +18798,7 @@ window.UNIT_DATA = {
       "learning_objectives": [
         "Explain why Stalin ended the NEP for collectivisation and mechanisation, analyse the brutal war on kulaks, and evaluate the 1932–33 Famine in Ukraine."
       ],
-      "hook_text": "Explain why Stalin ended the NEP for collectivisation and mechanisation, analyse the brutal war on kulaks, and evaluate the 1932–33 Famine in Ukraine.",
-      "prologue": "Enquiry 13 (1928 – 1934): Why did Stalin destroy private peasant farming, and at what human cost?",
+      "prologue": "Between 1928 and 1929, Stalin abruptly ended Lenin’s New Economic Policy to feed growing factory cities and export grain for foreign machinery. Forcing peasants to merge family strips into state collectives soon met fierce resistance across the countryside.",
       "banner_image": "/images/russia_soviet_union/l13_b1_kolkhoz_tractors_1930s.jpg",
       "banner": "/images/russia_soviet_union/l13_b1_kolkhoz_tractors_1930s.jpg",
       "hero_image": "/images/russia_soviet_union/l13_b1_kolkhoz_tractors_1930s.jpg",
@@ -20234,7 +20221,7 @@ window.UNIT_DATA = {
       "guided_reading": true,
       "edition": "GCSE Edexcel Paper 3 Option 30",
       "prologue_audio": "/audio/lessons/russia_soviet_union/lesson_4_1_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_4_2",
@@ -20252,8 +20239,7 @@ window.UNIT_DATA = {
       "learning_objectives": [
         "Analyse the reasons for rapid industrialisation, explain how Gosplan directed three Five-Year Plans, weigh genuine successes against serious failures, and evaluate the Stakhanovite Movement."
       ],
-      "hook_text": "Analyse the reasons for rapid industrialisation, explain how Gosplan directed three Five-Year Plans, weigh genuine successes against serious failures, and evaluate the Stakhanovite Movement.",
-      "prologue": "Enquiry 14 (1928 – 1941): How far did Stalin’s Five-Year Plans transform the USSR into an industrial superpower by 1941?",
+      "prologue": "In 1928, Soviet iron and coal lagged far behind Western powers, prompting Stalin to warn the USSR risked being crushed within ten years. Turning to central Gosplan quotas, Moscow launched a relentless industrial drive that pushed workers to the limit.",
       "banner_image": "/images/russia_soviet_union/l14_b2_dnieproges_hydro_dam.jpg",
       "banner": "/images/russia_soviet_union/l14_b2_dnieproges_hydro_dam.jpg",
       "hero_image": "/images/russia_soviet_union/l14_b2_dnieproges_hydro_dam.jpg",
@@ -21659,7 +21645,7 @@ window.UNIT_DATA = {
       "guided_reading": true,
       "edition": "GCSE Edexcel Paper 3 Option 30",
       "prologue_audio": "/audio/lessons/russia_soviet_union/lesson_4_2_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_4_3",
@@ -21677,8 +21663,7 @@ window.UNIT_DATA = {
       "learning_objectives": [
         "Compare living and working conditions in rapidly growing Soviet towns and collective-farm countryside, and evaluate how Stalinist policies affected distinct social groups."
       ],
-      "hook_text": "Compare living and working conditions in rapidly growing Soviet towns and collective-farm countryside, and evaluate how Stalinist policies affected distinct social groups.",
-      "prologue": "Enquiry 15 (1928 – 1941): Did living and working conditions improve or worsen for different social groups between 1928 and 1941?",
+      "prologue": "From 1926, millions of peasants flooded booming Soviet cities, squeezing into shared kommunalki flats or freezing barracks beside new steelworks. While planners prioritised blast furnaces over housing, citizens faced strict rationing, queues, and tightening rules at work and home.",
       "banner_image": "/images/russia_soviet_union/l15_b1_urban_barracks_magnitogorsk.jpg",
       "banner": "/images/russia_soviet_union/l15_b1_urban_barracks_magnitogorsk.jpg",
       "hero_image": "/images/russia_soviet_union/l15_b1_urban_barracks_magnitogorsk.jpg",
@@ -23130,7 +23115,7 @@ window.UNIT_DATA = {
       "guided_reading": true,
       "edition": "GCSE Edexcel Paper 3 Option 30",
       "prologue_audio": "/audio/lessons/russia_soviet_union/lesson_4_3_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_4_4",
@@ -23148,8 +23133,7 @@ window.UNIT_DATA = {
       "learning_objectives": [
         "Explain why Stalin reversed 1920s radical policies via the 1936 Family Code, evaluate changes in women’s employment and political position, and examine persecution of ethnic minorities up to 1941."
       ],
-      "hook_text": "Explain why Stalin reversed 1920s radical policies via the 1936 Family Code, evaluate changes in women’s employment and political position, and examine persecution of ethnic minorities up to 1941.",
-      "prologue": "Enquiry 16 (1928 – 1941): Why did Stalin retreat to traditional family life while expanding women’s work and persecuting ethnic minorities by 1941?",
+      "prologue": "By the early 1930s, crowded flats, easy divorces, and famine had left homeless orphans roaming Soviet streets as birth rates plunged. Abolishing the women’s department and turning back toward traditional motherhood, Stalin’s regime still demanded millions more female hands in factories and fields.",
       "banner_image": "/images/russia_soviet_union/l16_b1_soviet_women_factory_1930s.jpg",
       "banner": "/images/russia_soviet_union/l16_b1_soviet_women_factory_1930s.jpg",
       "hero_image": "/images/russia_soviet_union/l16_b1_soviet_women_factory_1930s.jpg",
@@ -25037,7 +25021,7 @@ window.UNIT_DATA = {
       "guided_reading": true,
       "edition": "GCSE Edexcel Paper 3 Option 30",
       "prologue_audio": "/audio/lessons/russia_soviet_union/lesson_4_4_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Cold-Open · Historian"
     }
   ],
   "key_individuals": [

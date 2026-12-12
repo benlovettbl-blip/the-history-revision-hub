@@ -25,7 +25,7 @@ if (require.main === module && !process.env.ALLOW_LEGACY_COMPANION) {
  * - 3-Tier Cognitive Progression pips (▸ #047857 Core, ▸▸ #b45309 Causal, ▸▸▸ #b91c1c Synoptic).
  * - Synchronized Rear Department Marking Banks with [✓][✗] DIRT self-assessment checkboxes.
  * - Worst-case Marking Bank typography budgeting (padding <= 1.2px, line-height <= 1.15, core <= 6.8pt, exp <= 6.3pt).
- * - 100% Institutional Neutrality (The History Revision Hub / The History Department customizer).
+ * - 100% Institutional Neutrality (HistoryStep / The History Department customizer).
  */
 
 const fs = require('fs');
@@ -368,7 +368,7 @@ const THEMATIC_TIMELINE = [
 
 function renderThematicSpreadPage(lessonLeft, lessonRight, pageNum, ktTitle) {
   const renderCol = (lesson) => {
-    const qrSvg = generateQrSvg(`https://historyrevisionhub.co.uk/?view=lessons&unit=crime_punishment&lesson=${encodeURIComponent(lesson.lessonId)}`);
+    const qrSvg = generateQrSvg(`https://historystep.co.uk/?view=lessons&unit=crime_punishment&lesson=${encodeURIComponent(lesson.lessonId)}`);
     const qsHtml = lesson.questions
       .map(
         (item, idx) => `
@@ -476,7 +476,7 @@ function renderThematicMarkingBankPage(ktHeader, lessonsFour, pageNum) {
     <div class="th-mb-grid">${cardsHtml}</div>
 
     <div class="page-footer">
-      <div>The History Revision Hub &bull; Crime &amp; Punishment Department Marking Bank</div>
+      <div>HistoryStep &bull; Crime &amp; Punishment Department Marking Bank</div>
       <div>Page ${pageNum} of 16</div>
     </div>
   </div>`;
@@ -602,7 +602,7 @@ function buildThematicCompanionHtml(thematicLessons) {
   <div class="a4-page page-container cover-page" id="page-1">
     <div>
       <div class="cover-top-banner" data-department-name="The History Department">
-        <span><span class="school-brand-target">The History Department</span> &bull; THE HISTORY REVISION HUB</span>
+        <span><span class="school-brand-target">The History Department</span> &bull; HISTORYSTEP</span>
         <span>PAPER 1 OPTION 10 (1HI0/10)</span>
       </div>
       <h1 class="cover-title">Crime and Punishment in Britain, c1000–present</h1>
@@ -697,7 +697,7 @@ function buildThematicCompanionHtml(thematicLessons) {
     </div>
 
     <div class="page-footer">
-      <div>The History Revision Hub &bull; Master Chronology &amp; Thematic Matrix</div>
+      <div>HistoryStep &bull; Master Chronology &amp; Thematic Matrix</div>
       <div>Page 2 of 16</div>
     </div>
   </div>
@@ -754,7 +754,7 @@ function buildThematicCompanionHtml(thematicLessons) {
     </div>
 
     <div class="page-footer">
-      <div>The History Revision Hub &bull; 6-Factor Analytical Synthesis</div>
+      <div>HistoryStep &bull; 6-Factor Analytical Synthesis</div>
       <div>Page 11 of 16</div>
     </div>
   </div>
@@ -834,7 +834,7 @@ function buildThematicCompanionHtml(thematicLessons) {
     </div>
 
     <div class="page-footer">
-      <div>The History Revision Hub &bull; Prescribed Case Studies &amp; Section B Strategy</div>
+      <div>HistoryStep &bull; Prescribed Case Studies &amp; Section B Strategy</div>
       <div>Page 12 of 16</div>
     </div>
   </div>
@@ -849,7 +849,7 @@ function buildThematicCompanionHtml(thematicLessons) {
 // BOOKLET 2: 8-PAGE SECTION A WHITECHAPEL RETRIEVAL COMPANION (40 QUESTIONS)
 // ============================================================================
 function renderWhitechapelQuestionPage(lesson, pageNum) {
-  const qrUrl = `https://historyrevisionhub.co.uk/?view=lessons&unit=crime_punishment&lesson=${encodeURIComponent(lesson.lessonId)}`;
+  const qrUrl = `https://historystep.co.uk/?view=lessons&unit=crime_punishment&lesson=${encodeURIComponent(lesson.lessonId)}`;
   const qrSvg = generateQrSvg(qrUrl);
 
   const questionsHtml = lesson.questions
@@ -964,7 +964,7 @@ function renderWhitechapelMarkingBankPage(partLabel, twoLessons, pageNum, includ
     </div>
 
     <div class="page-footer">
-      <div>The History Revision Hub &bull; Whitechapel Historic Environment Marking Bank</div>
+      <div>HistoryStep &bull; Whitechapel Historic Environment Marking Bank</div>
       <div>Page ${pageNum} of 8</div>
     </div>
   </div>`;
@@ -1026,7 +1026,7 @@ function buildWhitechapelCompanionHtml(wcLessons) {
   <div class="a4-page page-container cover-page" id="page-1">
     <div>
       <div class="cover-top-banner" data-department-name="The History Department">
-        <span><span class="school-brand-target">The History Department</span> &bull; THE HISTORY REVISION HUB</span>
+        <span><span class="school-brand-target">The History Department</span> &bull; HISTORYSTEP</span>
         <span>PAPER 1 SECTION A (1HI0/10)</span>
       </div>
       <h1 class="cover-title">Whitechapel, c1870–c1900: Crime, Policing &amp; the Inner City</h1>
@@ -1186,7 +1186,7 @@ function buildWhitechapelCompanionHtml(wcLessons) {
     </div>
 
     <div class="page-footer">
-      <div>The History Revision Hub &bull; Whitechapel Chronology &amp; Primary Source Typology</div>
+      <div>HistoryStep &bull; Whitechapel Chronology &amp; Primary Source Typology</div>
       <div>Page 2 of 8</div>
     </div>
   </div>

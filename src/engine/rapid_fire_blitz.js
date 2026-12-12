@@ -1,6 +1,6 @@
 /**
  * Rapid-Fire Solo Blitz — Gizmo-Style Active Recall & Local Historical Relic Cabinet
- * The History Revision Hub (historyrevisionhub.co.uk)
+ * HistoryStep (historystep.co.uk)
  *
  * - 100% Deterministic ($0.00 AI runtime cost): mines cloze blanks & plausible distractors directly
  *   from the active Do Now scope + prior taught lessons in the current unit.

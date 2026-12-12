@@ -39,7 +39,7 @@ const DRIVE_TARGETS = [
   'G:\\My Drive\\AAMX\\Dep File\\01_Curriculum_and_Key_Stages\\GCSE (Years 10-11)\\Paper 2 - Conflict in the Middle East\\Conflict in the Middle East Visual Revision & Exam Guide.pdf',
 ];
 const TOTAL_PAGES = 14;
-const FOOTER_BRAND = 'The History Revision Hub · GCSE History · Conflict in the Middle East, 1945–1995 · Condensed Revision Guide';
+const FOOTER_BRAND = 'HistoryStep · GCSE History · Conflict in the Middle East, 1945–1995 · Condensed Revision Guide';
 const KT_COL = { 1: '#0f766e', 2: '#b91c1c', 3: '#1d4ed8' };
 const BANNED = /pearson|edexcel|model answer|exam practice|\[\d+ marks?\]/i;
 

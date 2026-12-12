@@ -1,5 +1,5 @@
 /**
- * The History Revision Hub Chess Club — Verified Puzzle & Mini-Challenge Bank
+ * HistoryStep Chess Club — Verified Puzzle & Mini-Challenge Bank
  * - 90 Verified Tactical / Mate-in-1 / Blunder / Mate-in-2 Puzzles (4 Tiers)
  * - 20 Verified Solo Chess ("Last Piece Standing") Levels
  * - 15 Verified Pawn Breakout Endgame Micro-Duels

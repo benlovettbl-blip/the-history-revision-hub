@@ -1,0 +1,1318 @@
+{
+  "unitId": "aqa_migration_empires",
+  "audioPending": true,
+  "tours": [
+    {
+      "id": "aqame_l01_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_migration_empires_lesson_1_banner"
+      ],
+      "title": "Invasion: Vikings, Danelaw and Alfred’s Wessex (c790–954)",
+      "eyebrow": "LESSON SCENE SETTER • KT 1.1 (c790–954)",
+      "image": "/images/aqa_migration_empires/l01_banner_viking_longship.jpg",
+      "credit": "Full-scale clinker-built Viking longship Draken Harald Hårfagre sailing under a blazing crimson woollen square sail with carved dragon prow (CC BY-SA 4.0, Odd Roar Aalborg). • Wikimedia Commons",
+      "styleSuffix": "speaking with atmospheric historical clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Coastal Raids and Longships",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 42,
+          "text": "Step into the opening world of Invasion. In June 793, Scandinavian raiders struck the rich monastery of Lindisfarne on the Northumberland coast."
+        },
+        {
+          "id": "b2",
+          "label": "2. Alfred Survives the Crisis",
+          "scale": 1.85,
+          "originX": 62,
+          "originY": 56,
+          "text": "Only Wessex survived the first storm, yet in January 878 Danish leader Guthrum staged a surprise winter raid on Chippenham."
+        },
+        {
+          "id": "b3",
+          "label": "3. Key Enquiry: Jorvik and English Unity",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Why did Viking raids turn into permanent settlement, and how did Alfred’s Wessex reshape England?"
+        }
+      ]
+    },
+    {
+      "id": "aqame_l01_src_a",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "aqa_me_l1_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l01_s1_lindisfarne_raider_stone.jpg"
+      ],
+      "title": "The Carved \"Viking Raider\" Stone, Lindisfarne",
+      "eyebrow": "GUIDED SOURCE TOUR • MATERIAL STONE RELIEF",
+      "image": "/images/aqa_migration_empires/l01_s1_lindisfarne_raider_stone.jpg",
+      "credit": "Lindisfarne Priory Collection, English Heritage (Public Domain).",
+      "styleSuffix": "speaking with crisp analytical precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Observe the Evidence",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Look closely at the physical details of The Carved \"Viking Raider\" Stone, Lindisfarne. 9th-century carved sandstone grave marker from Lindisfarne Priory showing seven armed warriors advancing in tight rank with raised swords and axes."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.7,
+          "originX": 64,
+          "originY": 55,
+          "text": "In June 793, Scandinavian raiders struck the rich monastery of Lindisfarne on the Northumberland coast."
+        },
+        {
+          "id": "b3",
+          "label": "3. Provenance Verdict",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "The stone depicts coordinated raiders brandishing axes beneath Christian symbols, showing monks viewed the attack as a terrifying judgement on England. Surviving on Holy Island itself, it also confirms monastic memory endured after the raid."
+        }
+      ]
+    },
+    {
+      "id": "aqame_l02_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_migration_empires_lesson_2_banner"
+      ],
+      "title": "North Sea Empire & Norman Kingdom: Cnut, Emma and 1066 (1002–1087)",
+      "eyebrow": "LESSON SCENE SETTER • KT 1.2 (1002–1087)",
+      "image": "/images/aqa_migration_empires/l02_banner_bayeux_hastings.jpg",
+      "credit": "Bayeux Tapestry Scene 52: Norman Knights Charging at Hastings (c1070s) • Musée de la Tapisserie de Bayeux",
+      "styleSuffix": "speaking with atmospheric historical clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Cnut and North Sea Empire",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 42,
+          "text": "Step into the opening world of North Sea Empire & Norman Kingdom. Fresh Danish raids in the 990s exposed King Æthelred II’s weakness."
+        },
+        {
+          "id": "b2",
+          "label": "2. 1066: Stamford Bridge to Hastings",
+          "scale": 1.85,
+          "originX": 62,
+          "originY": 56,
+          "text": "Edward the Confessor died childless in January 1066, triggering twin invasions across opposite seas."
+        },
+        {
+          "id": "b3",
+          "label": "3. Key Enquiry: Domesday and New Migrants",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Why was eleventh-century England pulled between a Scandinavian North Sea Empire and a Norman Kingdom?"
+        }
+      ]
+    },
+    {
+      "id": "aqame_l02_src_a",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "aqa_me_l2_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l02_s1_cnut_silver_penny.jpg"
+      ],
+      "title": "Silver Penny of King Cnut, York Mint (c1020)",
+      "eyebrow": "GUIDED SOURCE TOUR • ROYAL SILVER COINAGE",
+      "image": "/images/aqa_migration_empires/l02_s1_cnut_silver_penny.jpg",
+      "credit": "British Museum / Portable Antiquities Scheme (Public Domain).",
+      "styleSuffix": "speaking with crisp analytical precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Observe the Evidence",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Look closely at the physical details of Silver Penny of King Cnut, York Mint (c1020). Silver penny struck in England showing King Cnut in a pointed Anglo-Saxon crown with the Latin legend CNVT REX ANGLORVM."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.7,
+          "originX": 64,
+          "originY": 55,
+          "text": "Fresh Danish raids in the 990s exposed King Æthelred II’s weakness."
+        },
+        {
+          "id": "b3",
+          "label": "3. Provenance Verdict",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Cnut chose familiar English royal portraiture, the Latin title \"King of the English\", and reliable silver weight instead of imposing foreign runes. This reassured merchants and villagers that he ruled as a lawful Christian successor to Wessex kings."
+        }
+      ]
+    },
+    {
+      "id": "aqame_l03_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_migration_empires_lesson_3_banner"
+      ],
+      "title": "The Angevin Empire, Ireland and Losses Under King John (1154–1216)",
+      "eyebrow": "LESSON SCENE SETTER • KT 1.3 (1154–1216)",
+      "image": "/images/aqa_migration_empires/l03_banner_chateau_gaillard.jpg",
+      "credit": "Limestone Cliff Ruin of Chateau Gaillard Overlooking the River Seine at Les Andelys • Les Andelys, Normandy / Wikimedia Commons",
+      "styleSuffix": "speaking with atmospheric historical clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Henry II and Angevin Reach",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 42,
+          "text": "Step into the opening world of The Angevin Empire, Ireland and Losses Under King John (1154–1216). In 1154, Count Henry of Anjou inherited England as King Henry II , forging the huge Angevin Empire ."
+        },
+        {
+          "id": "b2",
+          "label": "2. Anglo-Norman Invasion of Ireland",
+          "scale": 1.85,
+          "originX": 62,
+          "originY": 56,
+          "text": "English overseas rule expanded west in 1169 when Anglo-Norman knights joined exiled Irish king Dermot MacMurrough in an invasion of Ireland ."
+        },
+        {
+          "id": "b3",
+          "label": "3. Key Enquiry: Magna Carta and Looking Inward",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "How did the Angevin Empire stretch from Scotland to Spain, and why did losing it transform Britain?"
+        }
+      ]
+    },
+    {
+      "id": "aqame_l03_src_a",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "aqa_me_l3_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l03_s1_richard_i_silver_penny.jpg"
+      ],
+      "title": "Silver Short Cross Penny of Richard I (c1190)",
+      "eyebrow": "GUIDED SOURCE TOUR • ROYAL SILVER COINAGE",
+      "image": "/images/aqa_migration_empires/l03_s1_richard_i_silver_penny.jpg",
+      "credit": "Portable Antiquities Scheme / Fitzwilliam Collection (CC BY-SA 4.0).",
+      "styleSuffix": "speaking with crisp analytical precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Observe the Evidence",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Look closely at the physical details of Silver Short Cross Penny of Richard I (c1190). Silver penny struck in England under Richard I to pay French fortress wages, ransom costs, and the building of Château Gaillard on the Seine."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.7,
+          "originX": 64,
+          "originY": 55,
+          "text": "In 1154, Count Henry of Anjou inherited England as King Henry II , forging the huge Angevin Empire ."
+        },
+        {
+          "id": "b3",
+          "label": "3. Provenance Verdict",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Standardised English silver pennies gave Angevin kings reliable cash to hire mercenaries and raise vast French forts like Château Gaillard. However, constant silver drain left English taxpayers bitter over foreign wars."
+        }
+      ]
+    },
+    {
+      "id": "aqame_l04_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_migration_empires_lesson_4_banner"
+      ],
+      "title": "The Birth of English Identity: The Hundred Years’ War (1337–1453)",
+      "eyebrow": "LESSON SCENE SETTER • KT 1.4 (1337–1453)",
+      "image": "/images/aqa_migration_empires/l04_banner_agincourt_battle.jpg",
+      "credit": "Fifteenth-century French illumination from Vigiles du roi Charles VII showing English archers and dismounted men-at-arms engaging French knights at Agincourt (BNF, Public Domain). • Wikimedia Commons / Imperial War Museums / The National Archives",
+      "styleSuffix": "speaking with atmospheric historical clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Wool Trade, Crécy and Calais",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 42,
+          "text": "Step into the opening world of The Birth of English Identity. In 1337 King Edward III began the Hundred Years’ War when French King Philip VI seized Aquitaine and threatened England’s vital wool trade with Flanders."
+        },
+        {
+          "id": "b2",
+          "label": "2. Joan of Arc and 1453 Defeat",
+          "scale": 1.85,
+          "originX": 62,
+          "originY": 56,
+          "text": "French fortunes turned sharply in 1429 when peasant teenager Joan of Arc inspired French troops to rescue besieged Orléans."
+        },
+        {
+          "id": "b3",
+          "label": "3. Key Enquiry: Language and English Nationhood",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Why did England fight the Hundred Years’ War, and how did defeat spark the birth of English identity?"
+        }
+      ]
+    },
+    {
+      "id": "aqame_l04_src_a",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "aqa_me_l4_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l04_s1_agincourt_archers.jpg"
+      ],
+      "title": "15th-Century Miniature of English Archers at Agincourt (1415)",
+      "eyebrow": "GUIDED SOURCE TOUR • ILLUMINATED BATTLE CHRONICLE",
+      "image": "/images/aqa_migration_empires/l04_s1_agincourt_archers.jpg",
+      "credit": "Chronicle of Enguerrand de Monstrelet / St Alban’s Chronicle tradition (Public Domain).",
+      "styleSuffix": "speaking with crisp analytical precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Observe the Evidence",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Look closely at the physical details of 15th-Century Miniature of English Archers at Agincourt (1415). Fifteenth-century painting depicting unarmoured English yeomen archers firing volleys beside knights holding royal banners at Agincourt."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.7,
+          "originX": 64,
+          "originY": 55,
+          "text": "In 1337 King Edward III began the Hundred Years’ War when French King Philip VI seized Aquitaine and threatened England’s vital wool trade with Flanders."
+        },
+        {
+          "id": "b3",
+          "label": "3. Provenance Verdict",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Source A puts humble yeoman archers at the front of battle rather than noble knights alone, mirroring how longbowmen won Crécy and Agincourt. Because ordinary soldiers gained pride and pay, war helped unite commoners and lords behind one English cause."
+        }
+      ]
+    },
+    {
+      "id": "aqame_l05_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_migration_empires_lesson_5_banner"
+      ],
+      "title": "Sugar and the Caribbean: Piracy, John Hawkins and the Slave Trade (c1550–1750)",
+      "eyebrow": "LESSON SCENE SETTER • KT 2.1 (c1550–1750)",
+      "image": "/images/aqa_migration_empires/l05_banner_slave_trade_biard.jpg",
+      "credit": "The Slave Trade (Slaves on the West Coast of Africa) • Wilberforce House Museum, Hull / Wikimedia Commons",
+      "styleSuffix": "speaking with atmospheric historical clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Piracy and John Hawkins (1562)",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 42,
+          "text": "Step into the opening world of Sugar and the Caribbean. Shut out of Spanish gold mines, Tudor sailors turned to piracy and plunder across the Atlantic."
+        },
+        {
+          "id": "b2",
+          "label": "2. Middle Passage and Resistance",
+          "scale": 1.85,
+          "originX": 62,
+          "originY": 56,
+          "text": "Hunger for field hands powered the Royal African Company , started by King Charles II in 1672."
+        },
+        {
+          "id": "b3",
+          "label": "3. Key Enquiry: Sugar, Diet and Black Britain",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "How did Tudor piracy turn into the Barbados sugar economy and Britain’s slave trade?"
+        }
+      ]
+    },
+    {
+      "id": "aqame_l05_src_a",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "aqa_me_l5_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l05_s1_elmina_castle_coast.jpg"
+      ],
+      "title": "Elmina Castle Coastal Slave Fort, Gold Coast",
+      "eyebrow": "GUIDED SOURCE TOUR • COLONIAL FORTIFICATION PHOTOGRAPH",
+      "image": "/images/aqa_migration_empires/l05_s1_elmina_castle_coast.jpg",
+      "credit": "UNESCO Heritage Site Photographic Archive (CC BY-SA 4.0).",
+      "styleSuffix": "speaking with crisp analytical precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Observe the Evidence",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Look closely at the physical details of Elmina Castle Coastal Slave Fort, Gold Coast. Whitewashed stone bastions and dungeons at Elmina Castle overlooking the Atlantic surf in modern Ghana, where traders imprisoned captives before boarding ships."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.7,
+          "originX": 64,
+          "originY": 55,
+          "text": "Shut out of Spanish gold mines, Tudor sailors turned to piracy and plunder across the Atlantic."
+        },
+        {
+          "id": "b3",
+          "label": "3. Provenance Verdict",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Massive stone forts like Elmina show that slave trading was an organised European business rather than casual kidnapping. Dark stone dungeons held hundreds of captives securely until British or Dutch vessels dropped anchor offshore."
+        }
+      ]
+    },
+    {
+      "id": "aqame_l06_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_migration_empires_lesson_6_banner"
+      ],
+      "title": "Colonisation in North America: Raleigh, Jamestown and the Pilgrim Fathers (1584–c1750)",
+      "eyebrow": "LESSON SCENE SETTER • KT 2.2 (1584–c1750)",
+      "image": "/images/aqa_migration_empires/l06_banner_mayflower_plymouth_harbor.jpg",
+      "credit": "William Halsall, The Mayflower in Plymouth Harbor (1882) • Wikimedia Commons (File:Mayflower in Plymouth Harbor, by William Halsall.jpg)",
+      "styleSuffix": "speaking with atmospheric historical clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Raleigh and Roanoke’s Failure",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 42,
+          "text": "Step into the opening world of Colonisation in North America. Elizabethan courtier Sir Walter Raleigh backed the first English attempts at colonisation in North America in the 1580s."
+        },
+        {
+          "id": "b2",
+          "label": "2. Tobacco and Trade Commodities",
+          "scale": 1.85,
+          "originX": 62,
+          "originY": 56,
+          "text": "Jamestown survived through valuable commodities rather than silver mines."
+        },
+        {
+          "id": "b3",
+          "label": "3. Key Enquiry: Indentured Servants to Slavery",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Why did early North American colonies nearly fail, and how did commodities and migrants make them thrive?"
+        }
+      ]
+    },
+    {
+      "id": "aqame_l06_src_a",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "aqa_me_l6_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l06_s1_pocahontas_engraving_1616.jpg"
+      ],
+      "title": "Portrait Engraving of Matoaka / Pocahontas by Simon van de Passe (1616)",
+      "eyebrow": "GUIDED SOURCE TOUR • CONTEMPORARY PORTRAIT ENGRAVING",
+      "image": "/images/aqa_migration_empires/l06_s1_pocahontas_engraving_1616.jpg",
+      "credit": "Simon van de Passe, National Portrait Gallery / British Museum, 1616 (Public Domain).",
+      "styleSuffix": "speaking with crisp analytical precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Observe the Evidence",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Look closely at the physical details of Portrait Engraving of Matoaka / Pocahontas by Simon van de Passe (1616). Engraved in London during her 1616 visit, inscribed in Latin: \"Matoaka als Rebecca filia potentiss. Princ: Powhatani Imp. Virginiae\" (Daughter of Prince Powhatan, Emperor of Virginia)."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.7,
+          "originX": 64,
+          "originY": 55,
+          "text": "Elizabethan courtier Sir Walter Raleigh backed the first English attempts at colonisation in North America in the 1580s."
+        },
+        {
+          "id": "b3",
+          "label": "3. Provenance Verdict",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Dressing Matoaka (Pocahontas) in fine English lace and calling her \"Rebecca\" pictured Powhatan’s daughter welcoming English rule, reassuring wary investors. Yet calling Powhatan \"Emperor\" still quietly admits Jamestown relied on Indigenous strength."
+        }
+      ]
+    },
+    {
+      "id": "aqame_l07_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_migration_empires_lesson_7_banner"
+      ],
+      "title": "The War of Independence and Loss of the American Colonies (1754–1783)",
+      "eyebrow": "LESSON SCENE SETTER • KT 2.3 (1754–1783)",
+      "image": "/images/aqa_migration_empires/l07_banner_boston_tea_party.jpg",
+      "credit": "Americans Throwing the Cargoes of the Tea Ships into the River, at Boston • Library of Congress Rare Book and Special Collections Division / Wikimedia Commons",
+      "styleSuffix": "speaking with atmospheric historical clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Debt, Stamp Act and Proclamation",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 42,
+          "text": "Step into the opening world of The War of Independence and Loss of the American Colonies (1754–1783). Ironically, Britain’s crisis grew straight out of victory."
+        },
+        {
+          "id": "b2",
+          "label": "2. Saratoga Brings In France (1777)",
+          "scale": 1.85,
+          "originX": 62,
+          "originY": 56,
+          "text": "War broke out at Lexington in April 1775, before Congress signed the Declaration of Independence in July 1776."
+        },
+        {
+          "id": "b3",
+          "label": "3. Key Enquiry: 1783 Peace and Empire’s Second Act",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Why did Britain lose the American War of Independence, and did 1783 destroy British imperial power?"
+        }
+      ]
+    },
+    {
+      "id": "aqame_l07_src_a",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "aqa_me_l7_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l07_s1_stamp_act_skull_1765.jpg"
+      ],
+      "title": "Pennsylvania Journal \"Skull & Crossbones\" Anti-Stamp Act Protest (1765)",
+      "eyebrow": "GUIDED SOURCE TOUR • COLONIAL NEWSPAPER WOODCUT",
+      "image": "/images/aqa_migration_empires/l07_s1_stamp_act_skull_1765.jpg",
+      "credit": "Pennsylvania Journal and Weekly Advertiser, 31 October 1765 (LOC Public Domain).",
+      "styleSuffix": "speaking with crisp analytical precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Observe the Evidence",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Look closely at the physical details of Pennsylvania Journal \"Skull & Crossbones\" Anti-Stamp Act Protest (1765). October 1765 newspaper page printing a skull and crossbones in place of the British tax stamp: \"An Emblem of the Effects of the STAMP — O! the fatal STAMP.\""
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.7,
+          "originX": 64,
+          "originY": 55,
+          "text": "Ironically, Britain’s crisis grew straight out of victory."
+        },
+        {
+          "id": "b3",
+          "label": "3. Provenance Verdict",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Placing a death skull right where London’s tax stamp went turned a minor paper duty into an urgent threat to press liberty. Because printers and lawyers were taxed most, newspapers spread unified outrage quickly."
+        }
+      ]
+    },
+    {
+      "id": "aqame_l08_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_migration_empires_lesson_8_banner"
+      ],
+      "title": "Migrants to and from Britain: Huguenots, Ulster Plantations and Highland Clearances (c1600–c1815)",
+      "eyebrow": "LESSON SCENE SETTER • KT 2.4 (c1600–c1815)",
+      "image": "/images/aqa_migration_empires/l08_banner_christ_church_spitalfields.jpg",
+      "credit": "View of Christ Church Spitalfields from Fournier Street - geograph.org.uk - 4658472 • Wikimedia Commons (File:View of Christ Church Spitalfields from Fournier Street - geograph.org.uk - 4658472.jpg)",
+      "styleSuffix": "speaking with atmospheric historical clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. 1685 Huguenot Flight to Britain",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 42,
+          "text": "Step into the opening world of Migrants to and from Britain. In October 1685, French king Louis XIV tore up the Edict of Nantes ."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Ulster Plantations (1609)",
+          "scale": 1.85,
+          "originX": 62,
+          "originY": 56,
+          "text": "While exiles entered England, the Crown enforced harsh Ulster plantations in Ireland."
+        },
+        {
+          "id": "b3",
+          "label": "3. Key Enquiry: Highland Clearances and Sheep",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Why did early modern migrants enter Britain, settle Ulster, and leave the Scottish Highlands?"
+        }
+      ]
+    },
+    {
+      "id": "aqame_l08_src_a",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "aqa_me_l8_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l08_s1_huguenot_persecution_1686.jpg"
+      ],
+      "title": "Persecution of French Protestants After 1685 (1686 Dutch Print)",
+      "eyebrow": "GUIDED SOURCE TOUR • CONTEMPORARY POLITICAL ETCHING",
+      "image": "/images/aqa_migration_empires/l08_s1_huguenot_persecution_1686.jpg",
+      "credit": "Rijksmuseum Amsterdam RP-P-OB-79.327A (CC0 Public Domain).",
+      "styleSuffix": "speaking with crisp analytical precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Observe the Evidence",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Look closely at the physical details of Persecution of French Protestants After 1685 (1686 Dutch Print). 1686 Amsterdam etching showing French dragoons bursting into Huguenot homes, seizing children and burning Protestant Bibles after 1685."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.7,
+          "originX": 64,
+          "originY": 55,
+          "text": "In October 1685, French king Louis XIV tore up the Edict of Nantes ."
+        },
+        {
+          "id": "b3",
+          "label": "3. Provenance Verdict",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Showing armed soldiers invading homes and tearing families apart proves Huguenots fled mortal terror rather than simple job hunting. Drawn by Dutch Protestants in 1686 to denounce Louis XIV, its scenes nonetheless capture real cruelty driving 50,000 skilled migrants west."
+        }
+      ]
+    },
+    {
+      "id": "aqame_l09_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_migration_empires_lesson_9_banner"
+      ],
+      "title": "Expansion in India: The East India Company, Robert Clive and Warren Hastings (1600–1856)",
+      "eyebrow": "LESSON SCENE SETTER • KT 3.1 (1600–1856)",
+      "image": "/images/aqa_migration_empires/l09_banner_fort_william_calcutta.jpg",
+      "credit": "Fort William in the Kingdom of Bengal, Belonging to the East India Company of England • Rijksmuseum, Amsterdam",
+      "styleSuffix": "speaking with atmospheric historical clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. East India Company Forts & Sepoys",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 42,
+          "text": "Step into the opening world of Expansion in India. Founded in 1600 to buy Asian pepper and cotton, the East India Company (EIC) worked only by permission of Mughal emperors."
+        },
+        {
+          "id": "b2",
+          "label": "2. Warren Hastings and Nabob Scandals",
+          "scale": 1.85,
+          "originX": 62,
+          "originY": 56,
+          "text": "Greedy Company men known as nabobs taxed Bengal peasants hard, worsening the deadly 1770 Bengal Famine that killed millions."
+        },
+        {
+          "id": "b3",
+          "label": "3. Key Enquiry: Economic Shift: Dhaka to Lancashire",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "How did the East India Company turn trading posts into an Indian empire under Robert Clive and Warren Hastings?"
+        }
+      ]
+    },
+    {
+      "id": "aqame_l09_src_a",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "aqa_me_l9_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l09_s1_siraj_ud_daulah.jpg"
+      ],
+      "title": "Contemporary Indian Portrait of Nawab Siraj ud-Daulah (c1756)",
+      "eyebrow": "GUIDED SOURCE TOUR • MUGHAL-TRADITION COURT PAINTING",
+      "image": "/images/aqa_migration_empires/l09_s1_siraj_ud_daulah.jpg",
+      "credit": "18th-Century Murshidabad School Miniature / V&A Archive (Public Domain).",
+      "styleSuffix": "speaking with crisp analytical precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Observe the Evidence",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Look closely at the physical details of Contemporary Indian Portrait of Nawab Siraj ud-Daulah (c1756). Indian court portrait of Siraj ud-Daulah, young Nawab of Bengal who challenged Fort William’s illegal gun walls and tax dodging in 1756 before betrayal at Plassey."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.7,
+          "originX": 64,
+          "originY": 55,
+          "text": "Founded in 1600 to buy Asian pepper and cotton, the East India Company (EIC) worked only by permission of Mughal emperors."
+        },
+        {
+          "id": "b3",
+          "label": "3. Provenance Verdict",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Seeing Siraj ud-Daulah as a lawful Bengali ruler challenges Victorian tales of the \"Black Hole of Calcutta\": he marched on Fort William because East India Company merchants fortified walls unlawfully and dodged Bengal customs taxes."
+        }
+      ]
+    },
+    {
+      "id": "aqame_l10_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_migration_empires_lesson_10_banner"
+      ],
+      "title": "The Indian Rebellion (1857): Causes, Impact and the British Raj (1848–1900)",
+      "eyebrow": "LESSON SCENE SETTER • KT 3.2 (1848–1900)",
+      "image": "/images/aqa_migration_empires/l10_banner_relief_of_lucknow_1857.jpg",
+      "credit": "The Relief of Lucknow, 1857 • National Portrait Gallery, London",
+      "styleSuffix": "speaking with atmospheric historical clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Dalhousie and Deep Grievances",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 42,
+          "text": "Step into the opening world of The Indian Rebellion (1857). Beneath calm appearances, anger against East India Company arrogance ran deep long before 1857."
+        },
+        {
+          "id": "b2",
+          "label": "2. Rani Lakshmibai and Bloody War",
+          "scale": 1.85,
+          "originX": 62,
+          "originY": 56,
+          "text": "Far from a small barracks mutiny, fighting widened into a popular war across north-central India in 1857."
+        },
+        {
+          "id": "b3",
+          "label": "3. Key Enquiry: Railways, Famines and 1885 Congress",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "What caused the 1857 Indian Rebellion, and how did crushing it transform British rule in India?"
+        }
+      ]
+    },
+    {
+      "id": "aqame_l10_src_a",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "aqa_me_l10_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l10_s1_cashmere_gate_delhi_1858.jpg"
+      ],
+      "title": "Felice Beato, The Cashmere Gate, Delhi After the Assault (1858)",
+      "eyebrow": "GUIDED SOURCE TOUR • EARLY WAR PHOTOGRAPHY",
+      "image": "/images/aqa_migration_empires/l10_s1_cashmere_gate_delhi_1858.jpg",
+      "credit": "Felice Beato Photographic Album, 1858 (Public Domain).",
+      "styleSuffix": "speaking with crisp analytical precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Observe the Evidence",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Look closely at the physical details of Felice Beato, The Cashmere Gate, Delhi After the Assault (1858). Archival 1858 photo by Felice Beato showing shattered stone arches and cannon-blasted masonry at Delhi’s Kashmir Gate after British troops stormed the city."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.7,
+          "originX": 64,
+          "originY": 55,
+          "text": "Beneath calm appearances, anger against East India Company arrogance ran deep long before 1857."
+        },
+        {
+          "id": "b3",
+          "label": "3. Provenance Verdict",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Blown-out stone gates prove retaking Delhi took heavy artillery battering rather than quick policing, revealing wide sepoy and civilian resistance. Taken after conquest by war photographer Beato, it skips cleared corpses yet shows the brutal scale of suppression."
+        }
+      ]
+    },
+    {
+      "id": "aqame_l11_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_migration_empires_lesson_11_banner"
+      ],
+      "title": "Expansion in Africa: Scramble, Cecil Rhodes, the Boer War and Propaganda (c1800–1902)",
+      "eyebrow": "LESSON SCENE SETTER • KT 3.3 (c1800–1902)",
+      "image": "/images/aqa_migration_empires/l11_banner_suez_canal_1869.jpg",
+      "credit": "Inauguration of the Suez Canal at Port Said, 17 November 1869 • Voyage pittoresque à travers l'Isthme de Suez (Paris, 1869) / Musée d'Orsay",
+      "styleSuffix": "speaking with atmospheric historical clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Trade, Egypt and Suez (1869–82)",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 42,
+          "text": "Step into the opening world of Expansion in Africa. Before 1870, Britain mainly guarded sea ports in West Africa and the southern Cape taken from Dutch rule in 1806."
+        },
+        {
+          "id": "b2",
+          "label": "2. Cecil Rhodes and South African Gold",
+          "scale": 1.85,
+          "originX": 62,
+          "originY": 56,
+          "text": "In South Africa , finds of Kimberley diamonds (1867) and Witwatersrand gold (1886) made ruthless mining boss Cecil Rhodes rich."
+        },
+        {
+          "id": "b3",
+          "label": "3. Key Enquiry: Social Darwinism & Propaganda",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Why did Britain join the Scramble for Africa, and how did the Boer War shatter imperial confidence?"
+        }
+      ]
+    },
+    {
+      "id": "aqame_l11_src_a",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "aqa_me_l11_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l11_s1_pears_soap_advert_1899.jpg"
+      ],
+      "title": "Pears’ Soap Advertisement: \"The White Man’s Burden\" (1899)",
+      "eyebrow": "GUIDED SOURCE TOUR • COMMERCIAL PRINT ADVERTISEMENT",
+      "image": "/images/aqa_migration_empires/l11_s1_pears_soap_advert_1899.jpg",
+      "credit": "McClure’s Magazine / Graphic Advert, 1899 (Public Domain).",
+      "styleSuffix": "speaking with crisp analytical precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Observe the Evidence",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Look closely at the physical details of Pears’ Soap Advertisement: \"The White Man’s Burden\" (1899). 1899 magazine advert showing a white naval admiral washing his hands: \"The first step towards lightening The White Man’s Burden is teaching cleanliness. Pears’ Soap is potent in brightening the dark corners of the earth.\""
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.7,
+          "originX": 64,
+          "originY": 55,
+          "text": "Before 1870, Britain mainly guarded sea ports in West Africa and the southern Cape taken from Dutch rule in 1806."
+        },
+        {
+          "id": "b3",
+          "label": "3. Provenance Verdict",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Source A is extraordinarily useful because it links household soap sales directly to racist Social Darwinist slogans about \"dark corners of the earth\". Printed in popular 1899 magazines, it shows companies eagerly sold empire as a noble mission, though it omits critics like Emily Hobhouse."
+        }
+      ]
+    },
+    {
+      "id": "aqame_l12_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_migration_empires_lesson_12_banner"
+      ],
+      "title": "Victorian Migration: Irish, Jewish, Convict Transportation and Asians in Africa (c1800–1905)",
+      "eyebrow": "LESSON SCENE SETTER • KT 3.4 (c1800–1905)",
+      "image": "/images/aqa_migration_empires/l12_banner_albert_dock_liverpool.jpg",
+      "credit": "Oil Painting of Vessels Entering Newly Opened Albert Dock, Liverpool (1846) • National Museums Liverpool / Wikimedia Commons",
+      "styleSuffix": "speaking with atmospheric historical clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Rural-to-Urban Shift Inside Britain",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 42,
+          "text": "Step into the opening world of Victorian Migration. Inside Britain after 1800, mass migration from rural to urban settings turned a farming land into the world’s first town workshop."
+        },
+        {
+          "id": "b2",
+          "label": "2. Jewish Refugees and the 1905 Aliens Act",
+          "scale": 1.85,
+          "originX": 62,
+          "originY": 56,
+          "text": "Between 1881 and 1905, anti-Jewish riots called pogroms in Russia drove 120,000 Russian Jews west in a wave of Jewish migration to Britain ."
+        },
+        {
+          "id": "b3",
+          "label": "3. Key Enquiry: Indentured Indians in East & South Africa",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Why did millions migrate within Britain, flood into Victorian cities, or sail across the Empire after 1800?"
+        }
+      ]
+    },
+    {
+      "id": "aqame_l12_src_a",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "aqa_me_l12_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l12_s1_tring_railway_navvies.jpg"
+      ],
+      "title": "Railway Navvies Excavating the Tring Cutting (1839)",
+      "eyebrow": "GUIDED SOURCE TOUR • VICTORIAN ENGINEERING LITHOGRAPH",
+      "image": "/images/aqa_migration_empires/l12_s1_tring_railway_navvies.jpg",
+      "credit": "John Cooke Bourne, Drawings of the London and Birmingham Railway, 1839 (Public Domain).",
+      "styleSuffix": "speaking with crisp analytical precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Observe the Evidence",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Look closely at the physical details of Railway Navvies Excavating the Tring Cutting (1839). 1839 drawing showing teams of migrant navvies pushing heavy barrows up narrow wooden planks on the London & Birmingham Railway."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.7,
+          "originX": 64,
+          "originY": 55,
+          "text": "Inside Britain after 1800, mass migration from rural to urban settings turned a farming land into the world’s first town workshop."
+        },
+        {
+          "id": "b3",
+          "label": "3. Provenance Verdict",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Steep dangerous plank runs show Britain’s railway boom depended directly on mobile gangs of British and Irish navvies digging huge earth cuts by muscle power despite constant risks of cave-ins and poverty."
+        }
+      ]
+    },
+    {
+      "id": "aqame_l13_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_migration_empires_lesson_13_banner"
+      ],
+      "title": "The End of Empire: World Wars, Suez, Gandhi, Nkrumah and Kenyatta (1914–1965)",
+      "eyebrow": "LESSON SCENE SETTER • KT 4.1 (1914–1965)",
+      "image": "/images/aqa_migration_empires/l13_banner_gandhi_salt_march_1930.jpg",
+      "credit": "Mahatma Gandhi Leading the Salt March to Dandi (March–April 1930) • Wikimedia Commons (File:Salt March.jpg)",
+      "styleSuffix": "speaking with atmospheric historical clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Two World Wars Bankrupt Empire",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 42,
+          "text": "Step into the opening world of The End of Empire. To trace the end of Empire , start with the impact of the First and Second World Wars ."
+        },
+        {
+          "id": "b2",
+          "label": "2. The 1956 Suez Humiliation",
+          "scale": 1.85,
+          "originX": 62,
+          "originY": 56,
+          "text": "Nine years later, the impact of Suez exposed Britain’s weak post-war rank to the whole world."
+        },
+        {
+          "id": "b3",
+          "label": "3. Key Enquiry: Jomo Kenyatta and Kenya (1963)",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Why did Britain’s global empire collapse so rapidly between 1945 and 1965?"
+        }
+      ]
+    },
+    {
+      "id": "aqame_l13_src_a",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "aqa_me_l13_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l13_s1_indian_soldiers_brighton_1915.jpg"
+      ],
+      "title": "Wounded Indian Soldiers at Brighton Pavilion Hospital (1915)",
+      "eyebrow": "GUIDED SOURCE TOUR • FIRST WORLD WAR HOSPITAL PHOTOGRAPH",
+      "image": "/images/aqa_migration_empires/l13_s1_indian_soldiers_brighton_1915.jpg",
+      "credit": "British Library / Brighton Royal Pavilion Archive Photo 24-20 (Public Domain).",
+      "styleSuffix": "speaking with crisp analytical precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Observe the Evidence",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Look closely at the physical details of Wounded Indian Soldiers at Brighton Pavilion Hospital (1915). 1915 photo showing wounded Indian Army soldiers playing cards inside Brighton’s Royal Pavilion garden while recovering from the Western Front."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.7,
+          "originX": 64,
+          "originY": 55,
+          "text": "To trace the end of Empire , start with the impact of the First and Second World Wars ."
+        },
+        {
+          "id": "b3",
+          "label": "3. Provenance Verdict",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Over a million Indian troops fought beside Britons in Flanders and Gallipoli, bringing colonial soldiers onto English soil at Brighton. That loyalty bred fierce hopes for self-rule after 1918—making broken British promises deeply bitter."
+        }
+      ]
+    },
+    {
+      "id": "aqame_l14_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_migration_empires_lesson_14_banner"
+      ],
+      "title": "Legacy of Empire: Windrush, Claudia Jones and Migration from Asia and Africa (1948–1979)",
+      "eyebrow": "LESSON SCENE SETTER • KT 4.2 (1948–1979)",
+      "image": "/images/aqa_migration_empires/l14_banner_windrush_arrival_1948.jpg",
+      "credit": "Arrival of Passengers Aboard HMT Empire Windrush at Tilbury Docks (22 June 1948) • Science Museum Group / National Science and Media Museum",
+      "styleSuffix": "speaking with atmospheric historical clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Windrush and the 1948 Nationality Act",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 42,
+          "text": "Step into the opening world of Legacy of Empire. Facing bombed towns and deep worker shortages in 1948, Britain passed the British Nationality Act ."
+        },
+        {
+          "id": "b2",
+          "label": "2. Bristol Boycott and Race Laws",
+          "scale": 1.85,
+          "originX": 62,
+          "originY": 56,
+          "text": "Facing rising public prejudice, MPs narrowed open Commonwealth entry through the 1962, 1968, and 1971 Commonwealth Immigrants Acts ."
+        },
+        {
+          "id": "b3",
+          "label": "3. Key Enquiry: Jayaben Desai and Equal Status",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Why did Commonwealth citizens migrate to post-war Britain, and how did they reshape British life despite racism?"
+        }
+      ]
+    },
+    {
+      "id": "aqame_l14_src_a",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "aqa_me_l14_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l14_s1_claudia_jones_portrait.jpg"
+      ],
+      "title": "Archival Press Portrait of Claudia Jones (Founder of West Indian Gazette)",
+      "eyebrow": "GUIDED SOURCE TOUR • PRESS & EDITORIAL PORTRAIT",
+      "image": "/images/aqa_migration_empires/l14_s1_claudia_jones_portrait.jpg",
+      "credit": "Archival Press Collection (Public Domain).",
+      "styleSuffix": "speaking with crisp analytical precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Observe the Evidence",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Look closely at the physical details of Archival Press Portrait of Claudia Jones (Founder of West Indian Gazette). Archival portrait of Trinidadian journalist and activist Claudia Jones (1915–1964), editor of the West Indian Gazette in Brixton and founder of the 1959 St Pancras Caribbean Carnival."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.7,
+          "originX": 64,
+          "originY": 55,
+          "text": "Facing bombed towns and deep worker shortages in 1948, Britain passed the British Nationality Act ."
+        },
+        {
+          "id": "b3",
+          "label": "3. Provenance Verdict",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Refusing to let the 1958 Notting Hill attacks silence Caribbean people, Claudia Jones paired print journalism with festive joy—giving Black Britons an independent newspaper voice and founding London’s Carnival tradition."
+        }
+      ]
+    },
+    {
+      "id": "aqame_l15_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_migration_empires_lesson_15_banner"
+      ],
+      "title": "Legacy of Empire: The Commonwealth and the Falklands War (1949–1999)",
+      "eyebrow": "LESSON SCENE SETTER • KT 4.3 (1949–1999)",
+      "image": "/images/aqa_migration_empires/l15_banner_falklands_san_carlos_1982.jpg",
+      "credit": "HMS Antelope Burning in San Carlos Water During the Falklands War (24 May 1982) • Wikimedia Commons (File:HMS Antelope 1982.jpg)",
+      "styleSuffix": "speaking with atmospheric historical clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. 1949 Declaration Launches Commonwealth",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 42,
+          "text": "Step into the opening world of Legacy of Empire. To keep trade, goodwill, and shared law alive, Britain reshaped its empire via the 1949 London Declaration ."
+        },
+        {
+          "id": "b2",
+          "label": "2. Argentina Invades Falklands (April 1982)",
+          "scale": 1.85,
+          "originX": 62,
+          "originY": 56,
+          "text": "Still, Britain’s old naval habits shocked the world in April 1982 when Argentina’s military junta under General Galtieri seized the Falkland Islands ( Islas Malvinas / Falklands ) 8,000 miles south."
+        },
+        {
+          "id": "b3",
+          "label": "3. Key Enquiry: 1983 Election Bounce and 1997 Handover",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Why did Britain reshape Empire into the Commonwealth, and what did the 1982 Falklands War reveal about national identity?"
+        }
+      ]
+    },
+    {
+      "id": "aqame_l15_src_b",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "aqa_me_l15_source_b"
+      ],
+      "matchImageSubstrings": [
+        "l15_s2_margaret_thatcher_portrait.jpg"
+      ],
+      "title": "Prime Minister Margaret Thatcher (Official Portrait)",
+      "eyebrow": "GUIDED SOURCE TOUR • POLITICAL LEADERSHIP PORTRAIT",
+      "image": "/images/aqa_migration_empires/l15_s2_margaret_thatcher_portrait.jpg",
+      "credit": "Library of Congress / Downing Street Press Archive (Public Domain).",
+      "styleSuffix": "speaking with crisp analytical precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Observe the Evidence",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Look closely at the physical details of Prime Minister Margaret Thatcher (Official Portrait). Portrait of Prime Minister Margaret Thatcher (1979–1990), who claimed in July 1982: \"We have ceased to be a nation in retreat. We have instead a newfound confidence.\""
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.7,
+          "originX": 64,
+          "originY": 55,
+          "text": "To keep trade, goodwill, and shared law alive, Britain reshaped its empire via the 1949 London Declaration ."
+        },
+        {
+          "id": "b3",
+          "label": "3. Provenance Verdict",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Thatcher framed liberating distant South Atlantic islands as ending \"a nation in retreat\"—a clear echo of 1956 Suez humiliation—proving how deeply imperial memory still moved British politics and won her 1983 election."
+        }
+      ]
+    },
+    {
+      "id": "aqame_l16_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_migration_empires_lesson_16_banner"
+      ],
+      "title": "Britain and Europe: Cold War, EU Membership and Modern Migration (1945–Present)",
+      "eyebrow": "LESSON SCENE SETTER • KT 4.4 (1945–Present)",
+      "image": "/images/aqa_migration_empires/l16_banner_edward_heath_eec.jpg",
+      "credit": "Prime Minister Edward Heath, Architect of Britain’s 1973 Entry into the EEC • Wikimedia Commons (File:Edward Heath (cropped).jpg)",
+      "styleSuffix": "speaking with atmospheric historical clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. WWII Poles to 1973 EEC Entry",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 42,
+          "text": "Step into the opening world of Britain and Europe. Even before joining Europe formally, war pushed mainland refugees into British towns."
+        },
+        {
+          "id": "b2",
+          "label": "2. Post-2004 European Workers in Britain",
+          "scale": 1.85,
+          "originX": 62,
+          "originY": 56,
+          "text": "Large-scale European and non-European migration soon reshaped daily towns."
+        },
+        {
+          "id": "b3",
+          "label": "3. Key Enquiry: The 2016 Brexit Pivot and Full Arc",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "How did Britain’s relationship with Europe evolve from 1945 to Brexit, and how has modern migration reshaped Britain?"
+        }
+      ]
+    },
+    {
+      "id": "aqame_l16_src_a",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "aqa_me_l16_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l16_s1_kindertransport_harwich_1938.jpg"
+      ],
+      "title": "Jewish Refugee Children Arriving at Harwich on the Kindertransport (December 1938)",
+      "eyebrow": "GUIDED SOURCE TOUR • PRESS REFUGEE PHOTOGRAPH",
+      "image": "/images/aqa_migration_empires/l16_s1_kindertransport_harwich_1938.jpg",
+      "credit": "Library of Congress Archival Press Photo (Public Domain).",
+      "styleSuffix": "speaking with crisp analytical precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Observe the Evidence",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Look closely at the physical details of Jewish Refugee Children Arriving at Harwich on the Kindertransport (December 1938). December 1938 press photo showing Jewish children landing at Harwich from Nazi Germany under Britain’s Kindertransport rescue scheme."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.7,
+          "originX": 64,
+          "originY": 55,
+          "text": "Even before joining Europe formally, war pushed mainland refugees into British towns."
+        },
+        {
+          "id": "b3",
+          "label": "3. Provenance Verdict",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Admitting nearly 10,000 lone children after Kristallnacht showed real British compassion despite tough 1905/1919 immigration limits—yet adult parents mostly failed to obtain visas, showing sanctuary always stayed strictly rationed."
+        }
+      ]
+    }
+  ]
+}

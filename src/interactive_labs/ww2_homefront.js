@@ -85,7 +85,7 @@ const STEPS = [
 const WW2_PROLOGUE_SLIDES = [
   {
     voClip: 'ww2_pro_1',
-    credit: 'THE HISTORY REVISION HUB PRESENTS • 1 SEPTEMBER 1939',
+    credit: 'HISTORYSTEP PRESENTS • 1 SEPTEMBER 1939',
     heading: 'Operation Pied Piper',
     img: '/units/ks2_ww2/assets/evacuees_railway_1939.jpg',
     alt: 'Imperial War Museums photograph of British evacuee children carrying suitcases and gas-mask boxes on a railway platform in September 1939',
@@ -642,7 +642,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
         @media print { .no-print { display: none; } body { background: #fff; padding: 0; } }
       </style></head><body>
       <div class="cert">
-        <div class="kicker">The History Revision Hub • Key Stage 2 British Home Front (1939–1945)</div>
+        <div class="kicker">HistoryStep • Key Stage 2 British Home Front (1939–1945)</div>
         <div class="medal">🏅</div>
         <h1>Junior Home Front Historian Medal</h1>
         <p class="sub">Awarded for completing <em>The Suitcase on Platform Four</em> &amp; verifying primary records in the Imperial War Museums Archive</p>
@@ -804,7 +804,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
 
           <div class="ww2-cover-info-col">
             <div>
-              ${renderEscapeCoverSealHTML('THE HISTORY REVISION HUB • OFFICIAL ESCAPE ROOM')}
+              ${renderEscapeCoverSealHTML('HISTORYSTEP • OFFICIAL ESCAPE ROOM')}
               <div class="ww2-cover-kicker">🔐 VOICED 4-LOCK HOME FRONT ESCAPE ROOM • BRITAIN 1939–1945</div>
               <h2 class="ww2-cover-title">THE HOME FRONT ESCAPE (1939–1945)</h2>
               <p class="ww2-cover-sub">
@@ -852,7 +852,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
     const slide = WW2_PROLOGUE_SLIDES[state.prologueIdx] || WW2_PROLOGUE_SLIDES[0];
     const isLast = state.prologueIdx >= WW2_PROLOGUE_SLIDES.length - 1;
     return renderAtmosphericCinemaHTML({
-      topLeftLabel: 'THE HISTORY REVISION HUB • 1939 HOME FRONT ARCHIVE CINEMA',
+      topLeftLabel: 'HISTORYSTEP • 1939 HOME FRONT ARCHIVE CINEMA',
       topRightLabel: `SCENE ${state.prologueIdx + 1} OF ${WW2_PROLOGUE_SLIDES.length} • 🎙️ STUDIO VOICEOVER`,
       slideIndex: state.prologueIdx,
       totalSlides: WW2_PROLOGUE_SLIDES.length,
@@ -881,7 +881,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
     const slide = WW2_EPILOGUE_SLIDES[state.epilogueIdx] || WW2_EPILOGUE_SLIDES[0];
     const isLast = state.epilogueIdx >= WW2_EPILOGUE_SLIDES.length - 1;
     return renderAtmosphericCinemaHTML({
-      topLeftLabel: 'THE HISTORY REVISION HUB • 8 MAY 1945 VE DAY CINEMATIC ENDING',
+      topLeftLabel: 'HISTORYSTEP • 8 MAY 1945 VE DAY CINEMATIC ENDING',
       topRightLabel: `FINALE ${state.epilogueIdx + 1} OF ${WW2_EPILOGUE_SLIDES.length} • 🎙️ STUDIO VOICEOVER`,
       slideIndex: state.epilogueIdx,
       totalSlides: WW2_EPILOGUE_SLIDES.length,

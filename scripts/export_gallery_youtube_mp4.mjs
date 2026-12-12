@@ -219,7 +219,7 @@ async function renderThumbnail({ tourId, tour, imgDataUrl, outThumbPath }) {
       // Subtle site mark at bottom-left
       ctx.fillStyle = '#38bdf8';
       ctx.font = '700 21px Inter, "Segoe UI", sans-serif';
-      ctx.fillText('historyrevisionhub.co.uk', 64, H - 52);
+      ctx.fillText('historystep.co.uk', 64, H - 52);
 
       return canvas.toDataURL('image/jpeg', 0.92).split(',')[1];
     }, tour, imgDataUrl, cfg);
@@ -379,7 +379,7 @@ window.__INIT_EXPORT__ = async (tour, imgDataUrl, introSec, outroSec) => {
       ctx.textAlign = 'center';
       ctx.fillStyle = '#fbbf24';
       ctx.font = '700 22px Inter, "Segoe UI", sans-serif';
-      ctx.fillText('THE HISTORY REVISION HUB  •  THE GALLERY', W / 2, H / 2 - 74);
+      ctx.fillText('HISTORYSTEP  •  THE GALLERY', W / 2, H / 2 - 74);
 
       ctx.fillStyle = '#f8fafc';
       let titlePx = 68;
@@ -421,7 +421,7 @@ window.__INIT_EXPORT__ = async (tour, imgDataUrl, introSec, outroSec) => {
 
       ctx.fillStyle = '#38bdf8';
       ctx.font = '700 32px Inter, "Segoe UI", sans-serif';
-      ctx.fillText('historyrevisionhub.co.uk', W / 2, H / 2 + 72);
+      ctx.fillText('historystep.co.uk', W / 2, H / 2 + 72);
       ctx.restore();
       return canvas.toDataURL('image/jpeg', 0.9).split(',')[1];
     }

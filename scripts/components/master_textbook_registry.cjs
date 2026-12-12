@@ -32,7 +32,7 @@ const TEXTBOOK_UNIT_REGISTRY = {
     desktopSandboxName: 'Year_9_WW1_Part_1_Causes_Sandbox_Textbook.pdf',
     driveTargets: [
       'G:\\My Drive\\AAMX\\Dep File\\01_Curriculum_and_Key_Stages\\KS3 (Years 7-9)\\Year 8 - Causes of the Great War (Part 1)\\Causes of the Great War Master Textbook.pdf',
-      'G:\\My Drive\\TEXTBOOKS\\The History Revision Hub - Master Textbooks\\Year 8 - The Great War (Part 1 - 1914-1916) Master Textbook.pdf',
+      'G:\\My Drive\\TEXTBOOKS\\HistoryStep - Master Textbooks\\Year 8 - The Great War (Part 1 - 1914-1916) Master Textbook.pdf',
     ],
     milestonesHeading: 'Twelve Turning Points That Shattered European Peace (1862–1914)',
     milestonesSub: 'Trace the causal chain from Prussian unification and the seizure of Alsace-Lorraine to Sarajevo and the invasion of Belgium.',
@@ -96,7 +96,7 @@ const TEXTBOOK_UNIT_REGISTRY = {
     desktopSandboxName: 'Year_9_WW1_Part_2_Course_Sandbox_Textbook.pdf',
     driveTargets: [
       'G:\\My Drive\\AAMX\\Dep File\\01_Curriculum_and_Key_Stages\\KS3 (Years 7-9)\\Year 8 - The Course of the Great War (Part 2)\\The Course of the Great War Master Textbook.pdf',
-      'G:\\My Drive\\TEXTBOOKS\\The History Revision Hub - Master Textbooks\\Year 8 - The Great War (Part 2 - 1917-1918) Master Textbook.pdf',
+      'G:\\My Drive\\TEXTBOOKS\\HistoryStep - Master Textbooks\\Year 8 - The Great War (Part 2 - 1917-1918) Master Textbook.pdf',
     ],
     milestonesHeading: 'Twelve Defining Turning Points of the First World War (1914–1919)',
     milestonesSub: 'Follow the war from Kitchener’s 1914 volunteer appeal and Ypres to the Somme, imperial mobilisation, munitions factories, and Versailles.',
@@ -139,7 +139,7 @@ const TEXTBOOK_UNIT_REGISTRY = {
     synopsis: 'From the bloody shield-wall on Senlac Hill in 1066 to the burning manor houses of the 1381 Peasants’ Revolt, medieval England was forged through fierce struggles over royal power, religious authority, and human freedom. Follow how Norman castles and the Domesday survey conquered a kingdom, why Thomas Becket’s murder shook Christendom, how rebellious barons forced King John to seal Magna Carta, and how the Black Death shattered feudal serfdom.',
     driveTargets: [
       'G:\\My Drive\\AAMX\\Dep File\\01_Curriculum_and_Key_Stages\\KS3 (Years 7-9)\\Year 7 - Medieval England\\Medieval England Master Textbook.pdf',
-      'G:\\My Drive\\TEXTBOOKS\\The History Revision Hub - Master Textbooks\\Year 7 - Medieval England Master Textbook.pdf',
+      'G:\\My Drive\\TEXTBOOKS\\HistoryStep - Master Textbooks\\Year 7 - Medieval England Master Textbook.pdf',
     ],
     milestonesHeading: 'Twelve Defining Turning Points of Medieval England (1066–1381)',
     milestonesSub: 'Trace how Norman conquest, Church rivalry, baronial rebellion, plague, and popular uprising reshaped royal power.',
@@ -179,7 +179,7 @@ const TEXTBOOK_UNIT_REGISTRY = {
     synopsis: 'For nearly two thousand years, human survival in British towns depended on securing clean water and removing deadly waste. Trace the dramatic arc of public health across four eras: from monumental Roman aqueducts and bathhouses, through medieval cesspits and early-modern plague orders, to industrial cholera epidemics, the 1858 Great Stink, Dr John Snow’s epidemiology, and Joseph Bazalgette’s Victorian sewer network.',
     driveTargets: [
       'G:\\My Drive\\AAMX\\Dep File\\01_Curriculum_and_Key_Stages\\KS3 (Years 7-9)\\Year 7 - Water and Sanitation\\Water and Sanitation Master Textbook.pdf',
-      'G:\\My Drive\\TEXTBOOKS\\The History Revision Hub - Master Textbooks\\Year 7 - Water and Sanitation Master Textbook.pdf',
+      'G:\\My Drive\\TEXTBOOKS\\HistoryStep - Master Textbooks\\Year 7 - Water and Sanitation Master Textbook.pdf',
     ],
     quizFallbacks: {
       4: [
@@ -384,7 +384,7 @@ const TEXTBOOK_UNIT_REGISTRY = {
     synopsis: 'Between 1750 and 1872, coal-fired steam engines, wrought-iron puddling furnaces, and mechanised cotton mills transformed Britain from a rural society into the "Workshop of the World". Yet vast industrial wealth came alongside child labour, cholera-ridden tenements, and political exclusion—driving Luddites, Peterloo reformers, Chartists, and trade unions to fight for factory reform, clean water, and the secret ballot.',
     driveTargets: [
       'G:\\My Drive\\AAMX\\Dep File\\01_Curriculum_and_Key_Stages\\KS3 (Years 7-9)\\Year 7 - Industrialisation and Empire\\Industrialisation and Empire Master Textbook.pdf',
-      'G:\\My Drive\\TEXTBOOKS\\The History Revision Hub - Master Textbooks\\Year 7 - Industrialisation and Empire Master Textbook.pdf',
+      'G:\\My Drive\\TEXTBOOKS\\HistoryStep - Master Textbooks\\Year 7 - Industrialisation and Empire Master Textbook.pdf',
     ],
     milestonesHeading: 'Twelve Turning Points of Industrial Britain & Reform (1750–1872)',
     milestonesSub: 'From Watt’s rotary steam engine and Cort’s puddling furnace to Peterloo, Chartism, Bazalgette’s sewers, and the 1872 Secret Ballot.',
@@ -507,7 +507,7 @@ const TEXTBOOK_UNIT_REGISTRY = {
     synopsis: 'For over 65,000 years, Aboriginal and Torres Strait Islander peoples cared for Country across Australia through sophisticated law, agriculture, and kinship. Trace what happened after 1770 when Britain falsely claimed the continent under Terra Nullius, shipped 162,000 convicts to build a penal colony, waged devastating Frontier Wars against First Nations resistance leaders like Pemulwuy, and federated in 1901.',
     driveTargets: [
       'G:\\My Drive\\AAMX\\Dep File\\01_Curriculum_and_Key_Stages\\KS3 (Years 7-9)\\Year 8 - The History of Australia\\The History of Australia Master Textbook.pdf',
-      'G:\\My Drive\\TEXTBOOKS\\The History Revision Hub - Master Textbooks\\Year 8 - The History of Australia Master Textbook.pdf',
+      'G:\\My Drive\\TEXTBOOKS\\HistoryStep - Master Textbooks\\Year 8 - The History of Australia Master Textbook.pdf',
     ],
     milestonesHeading: 'Twelve Turning Points in Colonial & First Nations Australia (1768–1901)',
     milestonesSub: 'From 65,000 years of First Nations custodianship and Cook’s Endeavour voyage to Frontier resistance and 1901 Federation.',
@@ -569,7 +569,7 @@ const TEXTBOOK_UNIT_REGISTRY = {
     synopsis: 'Across the twentieth century, ordinary campaigners, wartime sacrifice, and Commonwealth migration reshaped what it meant to be a British citizen. Trace how Suffragists and Suffragettes won the vote, why 1945 voters built the NHS "from cradle to grave", how the Windrush Generation and 1963 Bristol Bus Boycott fought racial discrimination, how Cold War nuclear fear gripped British homes, and how Dagenham, Pride, Grunwick, and DAN drove equality laws from 1967 to 1995.',
     driveTargets: [
       'G:\\My Drive\\AAMX\\Dep File\\01_Curriculum_and_Key_Stages\\KS3 (Years 7-9)\\Year 9 - Post-War Britain\\Post-War Britain Master Textbook.pdf',
-      'G:\\My Drive\\TEXTBOOKS\\The History Revision Hub - Master Textbooks\\Year 9 - Post-War Britain Master Textbook.pdf',
+      'G:\\My Drive\\TEXTBOOKS\\HistoryStep - Master Textbooks\\Year 9 - Post-War Britain Master Textbook.pdf',
     ],
     milestonesHeading: 'Twelve Turning Points of Modern British Rights & Society (1897–1995)',
     milestonesSub: 'From women’s suffrage and the birth of the NHS to Empire Windrush, Bristol civil rights, CND protest, Equal Pay, and the 1995 Disability Act.',
@@ -638,7 +638,7 @@ const TEXTBOOK_UNIT_REGISTRY = {
     synopsis: 'Before 1933, over nine million Jewish men, women, and children lived diverse, deeply rooted lives across Europe. Trace how Nazi racial ideology escalated step-by-step from legal exclusion and Kristallnacht to sealed ghettos, mobile killing squads, and industrialised extermination camps—alongside courageous Jewish armed resistance, righteous rescue, and the post-war struggle for justice.',
     driveTargets: [
       'G:\\My Drive\\AAMX\\Dep File\\01_Curriculum_and_Key_Stages\\KS3 (Years 7-9)\\Year 9 - The Shoah (Holocaust)\\The Shoah (Holocaust) Master Textbook.pdf',
-      'G:\\My Drive\\TEXTBOOKS\\The History Revision Hub - Master Textbooks\\Year 9 - The Shoah (Holocaust) Master Textbook.pdf',
+      'G:\\My Drive\\TEXTBOOKS\\HistoryStep - Master Textbooks\\Year 9 - The Shoah (Holocaust) Master Textbook.pdf',
     ],
     milestonesHeading: 'Twelve Defining Turning Points of the Shoah (1933–1948)',
     milestonesSub: 'Chronological progression from vibrant pre-war Jewish life and 1933 anti-Jewish decrees to liberation and Nuremberg.',
@@ -701,7 +701,7 @@ const TEXTBOOK_UNIT_REGISTRY = {
     synopsis: 'Emerging from the ruins of the Second World War, two nuclear-armed superpowers—the capitalist United States and communist Soviet Union—locked the globe in a forty-six-year confrontation. Across spacious two-page enquiry spreads, trace how wartime alliance fractured at Yalta and Potsdam, why Berlin was blockaded and walled, how thirteen days over Cuba brought humanity to the brink of nuclear annihilation, why proxy wars raged in Korea and Vietnam, and how 1989 shattered the Iron Curtain.',
     driveTargets: [
       'G:\\My Drive\\AAMX\\Dep File\\01_Curriculum_and_Key_Stages\\KS3 (Years 7-9)\\Year 9 - Superpower Relations & Cold War\\Superpower Relations & Cold War Master Textbook.pdf',
-      'G:\\My Drive\\TEXTBOOKS\\The History Revision Hub - Master Textbooks\\Year 9 - Superpower Relations & Cold War Master Textbook.pdf',
+      'G:\\My Drive\\TEXTBOOKS\\HistoryStep - Master Textbooks\\Year 9 - Superpower Relations & Cold War Master Textbook.pdf',
     ],
     milestonesHeading: 'Twelve Pivotal Flashpoints of the Cold War (1945–1991)',
     milestonesSub: 'From the atomic shadow at Potsdam and the Berlin Airlift to Cuba, Vietnam, and the fall of the Berlin Wall.',

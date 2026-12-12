@@ -14,7 +14,7 @@
  * - Pages 4–10: Seven Canonical Enquiries (1 dense, beautifully formatted full page per enquiry)
  * - Page 11: Disciplinary Historiography & Conceptual Architecture (4 Scholarly Debates & 8 Core Concepts)
  * - Page 12: Master 35-Question Knowledge Retrieval Quiz Back Cover (7 Enquiry Cards x 5 questions = Qs 1–35)
- * - 100% Institutional Neutrality (strictly "The History Revision Hub", zero school names)
+ * - 100% Institutional Neutrality (strictly "HistoryStep", zero school names)
  * - In-browser auto-calibration + auditPageBudget (0px overflow, < 25px footer void, >= 95% utilization)
  */
 
@@ -534,7 +534,7 @@ function generateTextbookHtml(unitData) {
       <div class="page page-lesson page-lesson-${config.num}" id="page-${pageNum}" data-page="${pageNum}">
         <div class="page-inner">
           <header class="running-header">
-            <span>THE HISTORY REVISION HUB &bull; MASTER CURRICULUM SERIES</span>
+            <span>HISTORYSTEP &bull; MASTER CURRICULUM SERIES</span>
             <span class="sub-badge">${runningHeaderTag}</span>
             <span>PAGE ${pageNum}</span>
           </header>
@@ -559,7 +559,7 @@ function generateTextbookHtml(unitData) {
 
           <footer class="running-footer">
             <span>Page ${pageNum} &bull; Water and Sanitation Through Time</span>
-            <span>The History Revision Hub &bull; KS3 Disciplinary Textbook Standard</span>
+            <span>HistoryStep &bull; KS3 Disciplinary Textbook Standard</span>
             <span class="page-pill">Page ${pageNum} / 12</span>
           </footer>
         </div>
@@ -1534,7 +1534,7 @@ function generateTextbookHtml(unitData) {
   <div class="page cover-page" id="page-1" data-page="1">
     <div class="page-inner">
       <div class="cover-top-masthead">
-        <span class="cover-series">THE HISTORY REVISION HUB &bull; MASTER CURRICULUM SERIES</span>
+        <span class="cover-series">HISTORYSTEP &bull; MASTER CURRICULUM SERIES</span>
         <span class="cover-sub-series">KEY STAGE 3 &bull; THEMATIC CURRICULUM ANTHOLOGY</span>
       </div>
 
@@ -1614,7 +1614,7 @@ function generateTextbookHtml(unitData) {
       </div>
 
       <footer class="running-footer">
-        <span>The History Revision Hub &bull; Master Curriculum Series</span>
+        <span>HistoryStep &bull; Master Curriculum Series</span>
         <span>Key Stage 3 Thematic Curriculum Standard</span>
         <span class="page-pill">Page 1 / 12</span>
       </footer>
@@ -1627,7 +1627,7 @@ function generateTextbookHtml(unitData) {
   <div class="page spine-page" id="page-2" data-page="2">
     <div class="page-inner">
       <header class="running-header">
-        <span>THE HISTORY REVISION HUB &bull; MASTER CURRICULUM SERIES</span>
+        <span>HISTORYSTEP &bull; MASTER CURRICULUM SERIES</span>
         <span class="sub-badge">KEY CHRONOLOGY &bull; DEFINING CAUSAL TURNING POINTS</span>
         <span>PAGE 2</span>
       </header>
@@ -1644,7 +1644,7 @@ function generateTextbookHtml(unitData) {
 
       <footer class="running-footer">
         <span>Page 2 &bull; Chronological Milestone Spine</span>
-        <span>The History Revision Hub &bull; KS3 Disciplinary Textbook Standard</span>
+        <span>HistoryStep &bull; KS3 Disciplinary Textbook Standard</span>
         <span class="page-pill">Page 2 / 12</span>
       </footer>
     </div>
@@ -1656,7 +1656,7 @@ function generateTextbookHtml(unitData) {
   <div class="page carto-page" id="page-3" data-page="3">
     <div class="page-inner">
       <header class="running-header">
-        <span>THE HISTORY REVISION HUB &bull; MASTER CURRICULUM SERIES</span>
+        <span>HISTORYSTEP &bull; MASTER CURRICULUM SERIES</span>
         <span class="sub-badge">HISTORICAL GEOGRAPHY &bull; HAMPSHIRE FIELDWORK &bull; FOUR FLASHPOINTS</span>
         <span>PAGE 3</span>
       </header>
@@ -1745,7 +1745,7 @@ function generateTextbookHtml(unitData) {
 
       <footer class="running-footer">
         <span>Page 3 &bull; Historical Geography &amp; Fieldwork</span>
-        <span>The History Revision Hub &bull; KS3 Disciplinary Textbook Standard</span>
+        <span>HistoryStep &bull; KS3 Disciplinary Textbook Standard</span>
         <span class="page-pill">Page 3 / 12</span>
       </footer>
     </div>
@@ -1762,7 +1762,7 @@ function generateTextbookHtml(unitData) {
   <div class="page histo-page" id="page-11" data-page="11">
     <div class="page-inner">
       <header class="running-header">
-        <span>THE HISTORY REVISION HUB &bull; MASTER CURRICULUM SERIES</span>
+        <span>HISTORYSTEP &bull; MASTER CURRICULUM SERIES</span>
         <span class="sub-badge">HISTORIOGRAPHY &bull; SCHOLARLY DEBATES &bull; CORE CONCEPTS</span>
         <span>PAGE 11</span>
       </header>
@@ -1849,7 +1849,7 @@ function generateTextbookHtml(unitData) {
 
       <footer class="running-footer">
         <span>Page 11 &bull; Historiography &amp; Core Concepts</span>
-        <span>The History Revision Hub &bull; KS3 Disciplinary Textbook Standard</span>
+        <span>HistoryStep &bull; KS3 Disciplinary Textbook Standard</span>
         <span class="page-pill">Page 11 / 12</span>
       </footer>
     </div>
@@ -1886,7 +1886,7 @@ function generateTextbookHtml(unitData) {
       </div>
 
       <footer class="running-footer">
-        <span>The History Revision Hub &bull; Master Retrieval Engine</span>
+        <span>HistoryStep &bull; Master Retrieval Engine</span>
         <span>35 Core Disciplinary Questions &bull; End of Companion Textbook</span>
         <span class="page-pill">Page 12 / 12</span>
       </footer>

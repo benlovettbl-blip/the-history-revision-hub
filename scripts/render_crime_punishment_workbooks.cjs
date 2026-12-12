@@ -43,7 +43,7 @@ const {
 } = require('./components/render_gcse_editorial_back_cover.cjs');
 
 const ROOT = path.resolve(__dirname, '..');
-const HUB_BASE = 'https://historyrevisionhub.co.uk';
+const HUB_BASE = 'https://historystep.co.uk';
 
 const CP_SPEC_JSON = JSON.parse(
   fs.readFileSync(path.join(ROOT, 'public', 'data', 'specifications', 'paper1_10_crime_punishment.json'), 'utf8'),
@@ -871,7 +871,7 @@ function renderCpFrontCover(booklet, imgMap) {
       <!-- Top Department & Specification Header Strip -->
       <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #0f284e; padding-bottom: 3px; flex-shrink: 0;">
         <span data-department-name="The History Department" style="font-family: 'Inter', sans-serif; font-size: 8.6pt; font-weight: 900; letter-spacing: 0.5px; text-transform: uppercase; color: #0f284e;">
-          <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep
         </span>
         <span style="font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 800; text-transform: uppercase; color: #0f284e;">
           For Edexcel GCSE (1HI0/10) &bull; ${paperSec}

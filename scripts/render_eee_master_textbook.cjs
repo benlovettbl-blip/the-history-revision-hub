@@ -1,5 +1,5 @@
 /**
- * History Revision Hub — Early Elizabethan England Master Textbook Runner
+ * HistoryStep — Early Elizabethan England Master Textbook Runner
  *
  * Unified CLI runner for compiling Early Elizabethan England (1558–1588) Master Textbooks
  * (Key Topics 1, 2, and 3) using the standard balanced layout engine, in-memory auto-calibration,

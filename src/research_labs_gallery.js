@@ -1876,7 +1876,7 @@ export async function renderResearchLabsGallery(options = {}) {
         if (canonicalEl) {
           canonicalEl.setAttribute(
             'href',
-            `https://historyrevisionhub.co.uk${getResearchLabCleanPath(labSlug)}`,
+            `https://historystep.co.uk${getResearchLabCleanPath(labSlug)}`,
           );
         }
       }

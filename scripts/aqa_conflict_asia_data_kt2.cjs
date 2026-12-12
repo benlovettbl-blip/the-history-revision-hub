@@ -183,7 +183,7 @@ const KT2_LESSONS = [
         type: 'Reference Atlas',
         badge: 'Reliability & Provenance',
         title: 'Reference Map: Dien Bien Phu, the 17th Parallel & Early Supply Corridors (1954–1960)',
-        provenance: 'The History Revision Hub GIS Atlas using Natural Earth borders and 1954 Geneva lines.',
+        provenance: 'HistoryStep GIS Atlas using Natural Earth borders and 1954 Geneva lines.',
         image: '/images/aqa_conflict_asia/atlas/era_2_vietnam_escalation_1954_1968.svg',
         excerpt: 'Map showing Dien Bien Phu, Hanoi, the 17th parallel DMZ, the Ho Chi Minh Trail through Laos and Cambodia, and Saigon.',
         question: 'How useful is Source E to an historian studying why fighting resumed in South Vietnam despite the 17th parallel border?',

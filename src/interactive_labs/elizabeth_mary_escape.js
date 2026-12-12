@@ -57,7 +57,7 @@ const VERDICT_PHRASE = 'WALSINGHAM’S CIPHER TRAP SEALED FOTHERINGHAY';
 const PROLOGUE_SLIDES = [
   {
     voClip: 'prologue_1',
-    credit: 'THE HISTORY REVISION HUB PRESENTS • ENGLAND, 1558',
+    credit: 'HISTORYSTEP PRESENTS • ENGLAND, 1558',
     heading: 'A Divided Realm',
     narration:
       'In 1558, Protestant Queen Elizabeth I inherited a fractured kingdom. To Catholic Europe—and to many English nobles—she was illegitimate, and her throne sat on a knife-edge.',
@@ -1241,7 +1241,7 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <title>The History Revision Hub — Archival Investigation Certificate (1568–1587)</title>
+  <title>HistoryStep — Archival Investigation Certificate (1568–1587)</title>
   <style>
     body { font-family: Arial, sans-serif; background: #0f172a; color: #1e293b; padding: 28px; margin: 0; }
     .cert { max-width: 740px; margin: 0 auto; background: #fdfbf4; border: 8px double #b45309; padding: 34px 40px; }
@@ -1257,7 +1257,7 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
 </head>
 <body>
   <div class="cert">
-    <div class="kicker">THE HISTORY REVISION HUB • OFFICIAL ARCHIVAL INVESTIGATION</div>
+    <div class="kicker">HISTORYSTEP • OFFICIAL ARCHIVAL INVESTIGATION</div>
     <h1>The Cipher of Fotheringhay (1568–1587)</h1>
     <div class="sub">${rank}</div>
     <p style="text-align:center;font-size:16px;font-weight:bold;margin:14px 0;">Investigator Name: ______________________________ &nbsp;&nbsp; Mode: ${state.stageMode.toUpperCase()}</p>
@@ -1269,7 +1269,7 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
     </div>
     <div class="code">HISTORICAL VERDICT PHRASE: “${VERDICT_PHRASE}”</div>
     <div class="footer">
-      <span>The History Revision Hub (historyrevisionhub.co.uk)</span>
+      <span>HistoryStep (historystep.co.uk)</span>
       <span>Evidence Files Audited: ${countLocksCracked()}/4 • Verified Archive Edition</span>
     </div>
   </div>
@@ -1822,7 +1822,7 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
 
           <div class="elz-cover-info">
             <div>
-              ${renderEscapeCoverSealHTML('THE HISTORY REVISION HUB • OFFICIAL ESCAPE ROOM')}
+              ${renderEscapeCoverSealHTML('HISTORYSTEP • OFFICIAL ESCAPE ROOM')}
               <div class="elz-kicker">🎬 ARCHIVAL INVESTIGATION • ELIZABETH I &amp; MARY, QUEEN OF SCOTS</div>
               <h2 class="elz-title">THE CIPHER OF FOTHERINGHAY</h2>
               <p class="elz-sub">
@@ -1879,7 +1879,7 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
     const slide = PROLOGUE_SLIDES[state.prologueIdx] || PROLOGUE_SLIDES[0];
     const isLast = state.prologueIdx >= PROLOGUE_SLIDES.length - 1;
     return renderMontageCinemaStageHTML({
-      topLeftLabel: 'THE HISTORY REVISION HUB • TUDOR ARCHIVE CINEMA',
+      topLeftLabel: 'HISTORYSTEP • TUDOR ARCHIVE CINEMA',
       topRightLabel: `SCENE ${state.prologueIdx + 1} OF ${PROLOGUE_SLIDES.length} • 🎙️ STUDIO VOICEOVER`,
       slideIndex: state.prologueIdx,
       totalSlides: PROLOGUE_SLIDES.length,

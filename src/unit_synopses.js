@@ -409,6 +409,18 @@ export const unitSynopses = {
       'AQA 7-Factor Thematic Evaluation (Q1–Q4)',
     ],
   },
+  aqa_migration_empires: {
+    period: 'c790 – Present (AQA 8145/2A/C)',
+    synopsis:
+      'Trace twelve centuries of invasion, empire, and migration across AQA’s seven factors—from Viking raids, Danelaw, Cnut, 1066, Ireland, and the Hundred Years’ War through Caribbean sugar, enslaved resistance, North America, US independence, Huguenots, Ulster, and the Highland Clearances to East India Company Bengal, 1857 Indian Rebellion, Scramble for Africa, Irish and Jewish migration, Decolonisation, Empire Windrush, Bristol Bus Boycott, Grunwick, Falklands, and EU migration to 2016.',
+    tags: [
+      'Part 1: Conquered & Conquerors (c790–c1500)',
+      'Part 2: Looking West (c1500–c1800)',
+      'Part 3: Expansion & Empire (c1800–c1900)',
+      'Part 4: Britain in the 20th Century (c1900–Present)',
+      'AQA 7-Factor Thematic Evaluation (Q1–Q4)',
+    ],
+  },
   aqa_elizabethan_england: {
     period: 'c1568 – 1603 (AQA 8145/2B/C)',
     synopsis:
@@ -822,10 +834,14 @@ export const UNIT_HOME_HOOKS = {
     'Explore the twenty-one years between the 1918 Armistice and the outbreak of World War Two. Test the Treaty of Versailles, the League of Nations’ 1930s collapse, Hitler’s aggressive foreign policy, appeasement, and the Nazi-Soviet Pact.',
   aqa_cold_war:
     'Trace twenty-seven years from Yalta, Potsdam, Hiroshima, and the Berlin Airlift through China 1949, Korea, Vietnam, the Space Race, Hungary, the U-2 Crisis, the Berlin Wall, Cuba, Prague 1968, Soviet dissidents, and May 1972 SALT I Détente.',
+  aqa_conflict_asia:
+    'Trace twenty-five years of Cold War conflict across Korea and Vietnam—from the 38th parallel, Inchon, Chinese intervention, MacArthur’s dismissal, and Panmunjom through Dien Bien Phu, the Gulf of Tonkin, Vietcong guerrilla war, the Tet Offensive, My Lai, Vietnamisation, Kent State, the Paris Accords, and the 1975 Fall of Saigon.',
   aqa_health_people:
     'Trace a thousand years of British medicine, surgery, and public health—from medieval humours, Islamic scholarship, and the Black Death through Jenner’s vaccine, Germ Theory, and John Snow to penicillin and the 1948 NHS.',
   aqa_power_people:
     'Trace 850 years of British democracy, protest, and rights—from Magna Carta, Simon de Montfort, and the 1381 Peasants’ Revolt through the English Civil War, Chartism, Tolpuddle, and the Suffragettes to Dagenham Equal Pay and Brixton 1981.',
+  aqa_migration_empires:
+    'Trace 1,200 years of migration, empire, and British identity—from Viking raids, Cnut, 1066, and the Hundred Years’ War through sugar plantations, US independence, Huguenots, India 1857, and Africa to Decolonisation, Empire Windrush, Grunwick, and Europe.',
   aqa_elizabethan_england:
     'Examine Elizabeth I’s court, Parliament, gentry ‘Golden Age’, Shakespeare’s theatre, 1601 Poor Law, voyages, Catholic plots, Mary Stuart, and the 1588 Armada—plus full interactive 2027, 2028 & 2029 Historic Environment site packs.',
   aqa_norman_england:
@@ -834,8 +850,6 @@ export const UNIT_HOME_HOOKS = {
     'Trace twelve centuries of migration shaping Britain’s cities, economy, and identity—from Viking York and Huguenot Spitalfields to Irish Liverpool and Bristol’s Bus Boycott. Includes a Historic Environment study of post-war Notting Hill (c1948–c1970).',
   warfare_british_society:
     'Trace eight centuries of war and society—from Falkirk and Agincourt longbows, Cromwell’s New Model Army, Waterloo, Balaclava, and Cardwell’s reforms to the Somme, Conscientious Objectors, and Iraq (2003)—alongside London in the Second World War (1939–45).',
-  aqa_conflict_asia:
-    'Trace twenty-five years of Cold War conflict across Korea and Vietnam—from the 38th parallel, Inchon, Chinese intervention, MacArthur’s dismissal, and Panmunjom through Dien Bien Phu, the Gulf of Tonkin, Vietcong guerrilla war, the Tet Offensive, My Lai, Vietnamisation, Kent State, the Paris Accords, and the 1975 Fall of Saigon.',
   henry_viii_ministers:
     'Investigate how Henry VIII and two common-born chief ministers—Cardinal Wolsey and Thomas Cromwell—rebuilt the English state. Track the Great Matter, the Break with Rome, the Dissolution of the Monasteries, and the Pilgrimage of Grace.',
   richard_and_john:

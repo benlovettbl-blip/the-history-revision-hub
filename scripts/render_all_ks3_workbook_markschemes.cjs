@@ -439,7 +439,7 @@ function buildUnitTeacherHtml(unitMeta, unitData, stageAnswers) {
   let body = `
     <div class="banner">
       <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #e2e8f0; font-weight: 800;">
-        The History Revision Hub &bull; Page-Matched ${esc(unitMeta.year)} Teacher Copy &amp; Tiered WAGOLLs
+        HistoryStep &bull; Page-Matched ${esc(unitMeta.year)} Teacher Copy &amp; Tiered WAGOLLs
       </div>
       <h1 style="margin: 5px 0 4px 0; font-size: 1.40rem;">
         ${esc(stripTags(unitTitle))} — ${isSolemn ? 'Solemn Witness Teacher Copy' : 'Pupil Workbook Teacher Copy'}
@@ -590,7 +590,7 @@ function buildUnitTeacherHtml(unitMeta, unitData, stageAnswers) {
   </div>
   ${body}
   <footer style="margin-top: 22px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.73rem; color: #64748b; text-align: center; line-height: 1.5;">
-    The History Revision Hub &bull; ${esc(unitMeta.label)} Teacher Copy &bull; Independent Key Stage 3 Curriculum Resource
+    HistoryStep &bull; ${esc(unitMeta.label)} Teacher Copy &bull; Independent Key Stage 3 Curriculum Resource
   </footer>
 </body>
 </html>`;

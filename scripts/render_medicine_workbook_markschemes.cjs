@@ -301,7 +301,7 @@ function renderEraBookletBody(eraMeta) {
   let out = `
     <div class="banner">
       <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #fecaca; font-weight: 800;">
-        The History Revision Hub &bull; Page-Matched Teacher Mark Scheme, Stage Cribs &amp; Grade 9 WAGOLLs
+        HistoryStep &bull; Page-Matched Teacher Mark Scheme, Stage Cribs &amp; Grade 9 WAGOLLs
       </div>
       <h1 style="margin: 5px 0 4px 0; font-size: 1.42rem;">
         Key Topic ${booklet.keyTopicNum}: ${esc(stripTags(booklet.title))}
@@ -371,7 +371,7 @@ function renderWesternFrontBody() {
   let out = `
     <div class="banner">
       <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #fecaca; font-weight: 800;">
-        The History Revision Hub &bull; Page-Matched Teacher Mark Scheme, Stage Cribs &amp; Grade 9 WAGOLLs
+        HistoryStep &bull; Page-Matched Teacher Mark Scheme, Stage Cribs &amp; Grade 9 WAGOLLs
       </div>
       <h1 style="margin: 5px 0 4px 0; font-size: 1.42rem;">
         Key Topic 5 (Section A): The British Sector of the Western Front, 1914–18
@@ -529,7 +529,7 @@ function wrapMarkSchemeHtml(docTitle, innerBodyHtml) {
   </div>
   ${innerBodyHtml}
   <footer style="margin-top: 22px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.73rem; color: #64748b; text-align: center; line-height: 1.5;">
-    Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. The History Revision Hub is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited. All practice questions, stage cribs, mark-scheme ladders, and model answers are original works authored by The History Revision Hub.
+    Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. HistoryStep is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited. All practice questions, stage cribs, mark-scheme ladders, and model answers are original works authored by HistoryStep.
   </footer>
 </body>
 </html>`;

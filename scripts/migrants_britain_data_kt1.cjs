@@ -894,7 +894,7 @@ const KT1_LESSONS = [
         image_alt:
           'Cartographic reference map showing Viking Danelaw, Rouen-to-England Norman and Jewish routes, Flemish Low Countries cloth routes, and London Steelyard',
         caption:
-          'Reference Map: Scandinavian Danelaw, Norman and Rouen links, Lincoln, Norwich, and London’s Steelyard (The History Revision Hub / Natural Earth Public Domain).',
+          'Reference Map: Scandinavian Danelaw, Norman and Rouen links, Lincoln, Norwich, and London’s Steelyard (HistoryStep / Natural Earth Public Domain).',
         provenance:
           'Cartographic Reference Map compiled from Natural Earth 1:10m vectors mapping medieval and early modern migration corridors into England.',
         question_badge: 'Geographic Context',
@@ -1491,7 +1491,7 @@ const KT1_LESSONS = [
         image_alt:
           'Cartographic reference map highlighting the Danelaw, York, Lincoln, Norwich, London Steelyard, Sandwich, and Rouen routes',
         caption:
-          'Reference Map: The Danelaw, York, Lincoln, Norwich, and London’s Steelyard (The History Revision Hub / Natural Earth Public Domain).',
+          'Reference Map: The Danelaw, York, Lincoln, Norwich, and London’s Steelyard (HistoryStep / Natural Earth Public Domain).',
         provenance:
           'Cartographic Reference Map showing medieval Scandinavian Danelaw boundaries alongside urban Jewish, Flemish, Lombard, and Hanseatic hubs.',
         question_badge: 'Synoptic Pattern',

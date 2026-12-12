@@ -25,7 +25,7 @@ const SCRATCH_PREVIEWS =
   'C:\\Users\\fives\\.gemini\\antigravity\\brain\\696a1b13-cefc-4888-ba93-7eddd2d0f21f\\scratch\\print_previews_aqa_eliz';
 
 const TOTAL_PAGES = 32;
-const HUB_BASE = 'https://historyrevisionhub.co.uk';
+const HUB_BASE = 'https://historystep.co.uk';
 
 const UNIT_DATA = JSON.parse(
   fs.readFileSync(path.join(ROOT, 'data', 'aqa_elizabethan_england.json'), 'utf8'),
@@ -357,7 +357,7 @@ function renderFrontCover() {
       <!-- 1. Masthead -->
       <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #6b1d2f; padding-bottom: 2.5px; flex-shrink: 0;">
         <span style="font-family: 'Inter', sans-serif; font-size: 8.1pt; font-weight: 900; letter-spacing: 0.4px; text-transform: uppercase; color: #6b1d2f;">
-          <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep
         </span>
         <span style="font-family: 'Inter', sans-serif; font-size: 7.9pt; font-weight: 800; text-transform: uppercase; color: #ffffff; background: #6b1d2f; padding: 1.5px 8px; border-radius: 2px;">
           For AQA GCSE (9&ndash;1) &bull; Paper 2B (8145/2B/C)
@@ -468,7 +468,7 @@ function renderFrontCover() {
         </div>
       </div>
 
-      ${renderFooterStrip(1, 'Independent Publication • Not endorsed by AQA • History Revision Hub', true)}
+      ${renderFooterStrip(1, 'Independent Publication • Not endorsed by AQA • HistoryStep', true)}
     </div>
   </div>`;
 }

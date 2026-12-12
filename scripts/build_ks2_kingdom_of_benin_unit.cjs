@@ -3128,7 +3128,7 @@ const MINDMAP_JSON = {
   paperLabel: 'Key Stage 2 History',
   courseTitle: 'The Kingdom of Benin — Rainforest Earthworks, Royal Oba Court and Master Bronzes (c. AD 900–1897)',
   examDateBoundary: 'c. AD 900–Present',
-  disclaimer: 'The History Revision Hub — Key Stage 2 Primary History Mind Map.',
+  disclaimer: 'HistoryStep — Key Stage 2 Primary History Mind Map.',
   root: {
     id: 'root',
     tier: 0,

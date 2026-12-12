@@ -1,5 +1,5 @@
 /**
- * History Revision Hub — Publisher-Level Standard Textbook Engine
+ * HistoryStep — Publisher-Level Standard Textbook Engine
  *
  * Target: Early Elizabethan England, 1558–1588 (Key Topic 3)
  * Output: public/pdfs/eee_textbook_KT3.pdf
@@ -81,7 +81,7 @@ async function buildPublisherTextbookHtmlKT3() {
   const ktData = getKt3Data({ getBase64Image });
   const { coverConfig, componentBank, leftSources, leftVocab } = ktData;
 
-  const quizUrl = 'https://historyrevisionhub.co.uk/?unit=eee&quiz=true&lesson=3';
+  const quizUrl = 'https://historystep.co.uk/?unit=eee&quiz=true&lesson=3';
   const qrDataUrl = await QRCode.toDataURL(quizUrl, {
     width: 140,
     margin: 1,
@@ -1213,7 +1213,7 @@ async function buildPublisherTextbookHtmlKT3() {
       <div class="cover-header-bar" data-department-name="The History Department">
         <div class="cover-top-meta">
           <span class="school-brand-target">The History Department</span>
-          <span class="cover-sub-brand">GCSE History Revision Hub &bull; Course Textbook</span>
+          <span class="cover-sub-brand">GCSE HistoryStep &bull; Course Textbook</span>
         </div>
         <div class="cover-spec-code">
           <span>EDEXCEL GCSE (9–1) HISTORY &bull; PAPER 2: EARLY ELIZABETHAN ENGLAND, 1558–1588</span>
@@ -1375,7 +1375,7 @@ async function buildPublisherTextbookHtmlKT3() {
 
       <!-- Cover Running Footer -->
       <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #000; padding-top: 2px; font-family: 'Inter', sans-serif; font-size: 6.8pt; color: #333; font-weight: 700;">
-        <span>The History Department &bull; GCSE History Revision Hub</span>
+        <span>The History Department &bull; GCSE HistoryStep</span>
         <span>Key Topic 3 &bull; 12-Page Complete Master Volume</span>
       </div>
 
@@ -2016,7 +2016,7 @@ async function buildPublisherTextbookHtmlKT3() {
       <div style="border-bottom: 2px solid #000000; padding-bottom: 2px; margin-bottom: 2px;" data-department-name="The History Department">
         <div style="display: flex; justify-content: space-between; align-items: baseline;">
           <span class="school-brand-target" style="font-family: 'Inter', sans-serif; font-size: 11pt; font-weight: 900; letter-spacing: 2px; text-transform: uppercase;">The History Department</span>
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; letter-spacing: 1px; text-transform: uppercase;">GCSE History Revision Hub &bull; Course Textbook</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; letter-spacing: 1px; text-transform: uppercase;">GCSE HistoryStep &bull; Course Textbook</span>
         </div>
         <div style="display: flex; justify-content: space-between; align-items: baseline; margin-top: 1px; border-top: 1px solid #000; padding-top: 2px;">
           <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 800; letter-spacing: 0.5px; text-transform: uppercase; color: #222;">

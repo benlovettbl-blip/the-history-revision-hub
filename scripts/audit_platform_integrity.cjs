@@ -13,7 +13,7 @@ const db = JSON.parse(fs.readFileSync(dbPath, 'utf8'));
 const unitKeys = Object.keys(db);
 
 console.log('================================================================');
-console.log('🏛️  THE HISTORY REVISION HUB — GLOBAL PLATFORM INTEGRITY AUDIT');
+console.log('🏛️  HISTORYSTEP — GLOBAL PLATFORM INTEGRITY AUDIT');
 console.log('================================================================\n');
 console.log(
   `🔍 Deep-auditing all ${unitKeys.length} curriculum units across all 160 lessons in 1 swoop...\n`,

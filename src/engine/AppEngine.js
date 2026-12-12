@@ -29,7 +29,7 @@ export default class AppEngine {
         badgeEl.style.display = 'inline-block';
       }
 
-      document.title = `The History Revision Hub - ${this.unitData.title}`;
+      document.title = `HistoryStep - ${this.unitData.title}`;
 
       // Render Tabs
       const tabsContainer = document.getElementById('engine-tabs-container');

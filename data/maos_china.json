@@ -1397,7 +1397,7 @@
       "num": 1,
       "date_badge": "1945–1949",
       "enquiry_question": "Why did Mao and the CCP defeat the Guomindang by October 1949?",
-      "prologue": "Enquiry 1 (1945–1949): Why did Mao and the CCP defeat the Guomindang by October 1949?",
+      "prologue": "When Japan surrendered in August 1945, China stood exhausted as Chiang Kai-shek’s Guomindang and Mao Zedong’s Communists resumed their bitter rivalry. On paper, Chiang commanded nearly three million troops, American weapons, and every major city, yet deep corruption threatened his grip on power.",
       "banner": "/images/maos_china/l01_banner_civil_war_nanjing.jpg",
       "hero_image": "/images/maos_china/l01_banner_civil_war_nanjing.jpg",
       "banner_position": "center 25%",
@@ -1522,7 +1522,9 @@
       },
       "video": null,
       "guided_reading": true,
-      "edition": "GCSE Edexcel Paper 3 Option 32"
+      "edition": "GCSE Edexcel Paper 3 Option 32",
+      "prologue_audio": "/audio/lessons/maos_china/lesson_1_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_2",
@@ -2506,7 +2508,7 @@
       "num": 2,
       "date_badge": "1949–1954",
       "enquiry_question": "How did Mao Zedong and the CCP organise government and secure control by 1954?",
-      "prologue": "Enquiry 2 (1949–1954): How did Mao Zedong and the CCP organise government and secure control by 1954?",
+      "prologue": "By 1949, Chairman Mao Zedong stood at the head of a vast, war-torn China with unmatched prestige across Party and state. While Premier Zhou Enlai managed daily ministries, the new regime faced the daunting test of turning peasant revolution into lasting national authority.",
       "banner": "/images/maos_china/l02_banner_cppcc_1949.jpg",
       "hero_image": "/images/maos_china/l02_banner_cppcc_1949.jpg",
       "banner_position": "center 25%",
@@ -2700,7 +2702,9 @@
             "explanation": "Exhausted by hyperinflation and Guomindang street executions, city residents welcomed disciplined PLA soldiers who refused to loot and slept on pavements."
           }
         ]
-      }
+      },
+      "prologue_audio": "/audio/lessons/maos_china/lesson_2_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_3",
@@ -3679,7 +3683,7 @@
       "num": 3,
       "date_badge": "1951–1952",
       "enquiry_question": "How did terror and the Three Antis and Five Antis movements tighten CCP control in 1951–52?",
-      "prologue": "Enquiry 3 (1951–1952): How did terror and the Three Antis and Five Antis movements tighten CCP control in 1951–52?",
+      "prologue": "Although Communist armies held China’s major cities by 1950, over a million Nationalist stragglers, rural bandits, and secret societies still defied Beijing. Entering the Korean War that October sharpened Mao’s fear of betrayal, pushing the regime from cautious persuasion toward ruthless internal repression.",
       "banner": "/images/maos_china/l03_banner_three_antis_trial_1952.jpg",
       "hero_image": "/images/maos_china/l03_banner_three_antis_trial_1952.jpg",
       "banner_position": "center 25%",
@@ -3873,7 +3877,9 @@
             "explanation": "Combining surveillance through danwei units and street committees with Leninist democratic centralism enforced absolute top-down compliance from Beijing down to alleys."
           }
         ]
-      }
+      },
+      "prologue_audio": "/audio/lessons/maos_china/lesson_3_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_4",
@@ -5308,7 +5314,7 @@
       "num": 4,
       "date_badge": "1956–1957",
       "enquiry_question": "Why did Mao launch the Hundred Flowers campaign—and crush its critics within weeks?",
-      "prologue": "Enquiry 4 (1956–1957): Why did Mao launch the Hundred Flowers campaign—and crush its critics within weeks?",
+      "prologue": "In 1956, shaken by Soviet denunciations of Stalin and unrest in Hungary, Mao feared rigid Party bureaucrats were losing touch with China’s citizens. Inviting teachers and writers to voice honest criticism looked like sudden openness, yet nobody knew where Mao’s tolerance would end.",
       "banner": "/images/maos_china/l04_banner_mao_speaking_1957.jpg",
       "hero_image": "/images/maos_china/l04_banner_mao_speaking_1957.jpg",
       "banner_position": "center 25%",
@@ -5502,7 +5508,9 @@
             "explanation": "Investigating over 450,000 firms raised huge Korean War revenue, reduced owners to salaried managers, and paired with hukou permits to keep cities compliant."
           }
         ]
-      }
+      },
+      "prologue_audio": "/audio/lessons/maos_china/lesson_4_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_5",
@@ -6486,7 +6494,7 @@
       "num": 5,
       "date_badge": "1949–1957",
       "enquiry_question": "Why did Mao move Chinese farming from private land redistribution to enforced collectivisation by 1957?",
-      "prologue": "Enquiry 5 (1949–1957): Why did Mao move Chinese farming from private land redistribution to enforced collectivisation by 1957?",
+      "prologue": "Before 1949, fewer than ten per cent of rural families owned nearly seventy per cent of China’s farmland. Breaking landlord power promised relief to struggling peasants, yet Beijing soon faced a harder question over who should control the land.",
       "banner": "/images/maos_china/l05_banner_land_reform_law_1950.jpg",
       "hero_image": "/images/maos_china/l05_banner_land_reform_law_1950.jpg",
       "banner_position": "center 25%",
@@ -6680,7 +6688,9 @@
             "explanation": "Persecuting 500,000 thinkers taught scientists and economists to stay silent rather than warn Mao against disastrous Great Leap targets in 1958."
           }
         ]
-      }
+      },
+      "prologue_audio": "/audio/lessons/maos_china/lesson_5_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_6",
@@ -7668,7 +7678,7 @@
       "num": 6,
       "date_badge": "1953–1957",
       "enquiry_question": "How successful was China’s First Five-Year Plan between 1953 and 1957?",
-      "prologue": "Enquiry 6 (1953–1957): How successful was China’s First Five-Year Plan between 1953 and 1957?",
+      "prologue": "By 1952, China’s currency had stabilised after years of inflation, yet its factories remained tiny beside Western industrial rivals. With war raging in Korea and foreign blockades squeezing trade, Beijing gambled on Stalin’s rigid command planning to build steel and arms fast.",
       "banner": "/images/maos_china/l06_banner_anshan_steel_1953.jpg",
       "hero_image": "/images/maos_china/l06_banner_anshan_steel_1953.jpg",
       "banner_position": "center 25%",
@@ -7862,7 +7872,9 @@
             "explanation": "Although 95% of households entered Higher-Stage APCs peacefully, farmers resented surrendering the private plots they had fought to win in 1950."
           }
         ]
-      }
+      },
+      "prologue_audio": "/audio/lessons/maos_china/lesson_6_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_7",
@@ -8846,7 +8858,7 @@
       "num": 7,
       "date_badge": "1958–1962",
       "enquiry_question": "Why did Mao’s Great Leap Forward turn from utopian ambition into the catastrophic Great Famine?",
-      "prologue": "Enquiry 7 (1958–1962): Why did Mao’s Great Leap Forward turn from utopian ambition into the catastrophic Great Famine?",
+      "prologue": "In 1958, impatient with cautious Soviet-style planning, Mao promised China would overtake Britain’s steel output within fifteen years through sheer human labour. Hoping to leap straight into pure communism by walking on \"two legs\", his bold campaign instead tested rural society to breaking point.",
       "banner": "/images/maos_china/l07_banner_commune_canteen_1958.jpg",
       "hero_image": "/images/maos_china/l07_banner_commune_canteen_1958.jpg",
       "banner_position": "center 25%",
@@ -9040,7 +9052,9 @@
             "explanation": "Farming lagged at 4% growth against 40m new city mouths, while loan burdens and bureaucratic caution convinced Mao China needed a bolder leap."
           }
         ]
-      }
+      },
+      "prologue_audio": "/audio/lessons/maos_china/lesson_7_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_8",
@@ -10472,7 +10486,7 @@
       "num": 8,
       "date_badge": "1961–1965",
       "enquiry_question": "How did Liu Shaoqi and Deng Xiaoping rescue China’s economy—and why did their success alarm Mao?",
-      "prologue": "Enquiry 8 (1961–1965): How did Liu Shaoqi and Deng Xiaoping rescue China’s economy—and why did their success alarm Mao?",
+      "prologue": "By 1961, famine devastation and plummeting grain harvests had left China’s economy near collapse and its factory floors eerily quiet. Forced onto the sidelines while Liu Shaoqi and Deng Xiaoping took charge of recovery, Mao watched pragmatists revive the very habits he despised.",
       "banner": "/images/maos_china/l08_banner_liu_deng_factory.jpg",
       "hero_image": "/images/maos_china/l08_banner_liu_deng_factory.jpg",
       "banner_position": "center 25%",
@@ -10666,7 +10680,9 @@
             "explanation": "Droughts and floods worsened the crisis, yet man-made seizures of seed grain, continued Russian exports, and militia cordons caused mass starvation."
           }
         ]
-      }
+      },
+      "prologue_audio": "/audio/lessons/maos_china/lesson_8_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_9",
@@ -11650,7 +11666,7 @@
       "num": 9,
       "date_badge": "1962–1966",
       "enquiry_question": "Why did Mao Zedong launch the Cultural Revolution in 1966?",
-      "prologue": "Enquiry 9 (1962–1966): Why did Mao Zedong launch the Cultural Revolution in 1966?",
+      "prologue": "By 1965, Chairman Mao complained that Party leaders Liu Shaoqi and Deng Xiaoping treated him like a \"dead ancestor\" at Beijing meetings. Sidelined by pragmatic economic reforms he saw as treasonable capitalism, an ageing Mao prepared a dramatic upheaval to reclaim absolute control.",
       "banner": "/images/maos_china/l09_banner_mao_yangtze_swim_1966.jpg",
       "hero_image": "/images/maos_china/l09_banner_mao_yangtze_swim_1966.jpg",
       "banner_position": "center 25%",
@@ -11844,7 +11860,9 @@
             "explanation": "Although pragmatists restored harvests and oil self-sufficiency, Mao saw private markets and wage bonuses as a capitalist betrayal sparking 1966's purge."
           }
         ]
-      }
+      },
+      "prologue_audio": "/audio/lessons/maos_china/lesson_9_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_10",
@@ -12826,7 +12844,7 @@
       "num": 10,
       "date_badge": "1966–1967",
       "enquiry_question": "How did Mao unleash the Red Guards—and why did the movement spiral into anarchy and Red Terror?",
-      "prologue": "Enquiry 10 (1966–1967): How did Mao unleash the Red Guards—and why did the movement spiral into anarchy and Red Terror?",
+      "prologue": "In summer 1966, schools and universities across China shut down as millions of teenagers boarded free trains bound for Tiananmen Square. Waving crimson Little Red Books under Mao’s thrilling cry that \"to rebel is justified\", young students soon held frightening power over adult society.",
       "banner": "/images/maos_china/l10_banner_red_guards_smashing_1966.jpg",
       "hero_image": "/images/maos_china/l10_banner_red_guards_smashing_1966.jpg",
       "banner_position": "center 25%",
@@ -13020,7 +13038,9 @@
             "explanation": "Using Wu Han's play to pass the May Sixteenth Circular under PLA protection, Mao returned to post 'Bombard the Headquarters' and demote Liu."
           }
         ]
-      }
+      },
+      "prologue_audio": "/audio/lessons/maos_china/lesson_10_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_11",
@@ -14011,7 +14031,7 @@
       "num": 11,
       "date_badge": "1966–1971",
       "enquiry_question": "What were the political, social, and economic effects of the Cultural Revolution?",
-      "prologue": "Enquiry 11 (1966–1971): What were the political, social, and economic effects of the Cultural Revolution?",
+      "prologue": "From 1966, political purges swept aside more than sixty per cent of China’s senior Communist officials and shattered provincial governments. With veteran leaders toppled and army-backed committees taking hold, the upheaval was poised to scar China’s politics, classrooms, and factories for years.",
       "banner": "/images/maos_china/l11_banner_struggle_session_1967.jpg",
       "hero_image": "/images/maos_china/l11_banner_struggle_session_1967.jpg",
       "banner_position": "center 25%",
@@ -14205,7 +14225,9 @@
             "explanation": "With Party bosses and 'black elements' broken, class-split student factions turned guns looted from PLA depots on each other, plunging cities into anarchy."
           }
         ]
-      }
+      },
+      "prologue_audio": "/audio/lessons/maos_china/lesson_11_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_12",
@@ -15643,7 +15665,7 @@
       "num": 12,
       "date_badge": "1968–1976",
       "enquiry_question": "How did the PLA restore order—and who won the succession battle after Mao’s death in 1976?",
-      "prologue": "Enquiry 12 (1968–1976): How did the PLA restore order—and who won the succession battle after Mao’s death in 1976?",
+      "prologue": "By mid-1968, armed clashes between rival youths had stalled railways and coal mines while Soviet tensions flared along the northern border. Having unleashed turmoil to break his Party opponents, an ageing Mao now faced the harder problem of restoring discipline before his death.",
       "banner": "/images/maos_china/l12_banner_gang_of_four_notice_1976.jpg",
       "hero_image": "/images/maos_china/l12_banner_gang_of_four_notice_1976.jpg",
       "banner_position": "center 25%",
@@ -15837,7 +15859,9 @@
             "explanation": "Though sent-down youths strained rations and bans kept incomes flat, keeping 1962 production teams protected China from 1958-style famine."
           }
         ]
-      }
+      },
+      "prologue_audio": "/audio/lessons/maos_china/lesson_12_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_13",
@@ -16825,7 +16849,7 @@
       "num": 13,
       "date_badge": "1949–1976",
       "enquiry_question": "How did the Chinese Communist Party control citizens’ minds, speech, and freedom between 1949 and 1976?",
-      "prologue": "Enquiry 13 (1949–1976): How did the Chinese Communist Party control citizens’ minds, speech, and freedom between 1949 and 1976?",
+      "prologue": "From 1949, state slogans greeted Chinese citizens from waking until sleep through village blackboards, factory posters, and street-corner loudspeakers. Yet behind bright murals praising heroic workers, Beijing built a far darker machinery of censorship and fear to police every private thought.",
       "banner": "/images/maos_china/l13_banner_little_red_book.jpg",
       "hero_image": "/images/maos_china/l13_banner_little_red_book.jpg",
       "banner_position": "center 25%",
@@ -17019,7 +17043,9 @@
             "explanation": "Backed by veteran marshals, Hua ended ten years of Cultural Revolution chaos by arresting the Gang of Four on 6 October, paving the way for Deng by 1978."
           }
         ]
-      }
+      },
+      "prologue_audio": "/audio/lessons/maos_china/lesson_13_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_14",
@@ -18029,7 +18055,7 @@
       "num": 14,
       "date_badge": "1949–1976",
       "enquiry_question": "How far did Mao’s rule transform Chinese family life and liberate women between 1949 and 1976?",
-      "prologue": "Enquiry 14 (1949–1976): How far did Mao’s rule transform Chinese family life and liberate women between 1949 and 1976?",
+      "prologue": "Before 1949, Confucian custom subordinated Chinese women to fathers, husbands, and sons through child betrothals and painful foot binding. Proclaiming that \"women hold up half the sky\", Mao’s new regime promised legal equality, yet ancient traditions and heavy workloads proved hard to uproot.",
       "banner": "/images/maos_china/l14_banner_women_voters_1953.jpg",
       "hero_image": "/images/maos_china/l14_banner_women_voters_1953.jpg",
       "banner_position": "center 25%",
@@ -18223,7 +18249,9 @@
             "explanation": "Where persuasion failed, the Laogai broke targeted 'rightists' and dissidents through starvation labour and confessions while supplying cheap state coal and goods."
           }
         ]
-      }
+      },
+      "prologue_audio": "/audio/lessons/maos_china/lesson_14_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_15",
@@ -19247,7 +19275,7 @@
       "num": 15,
       "date_badge": "1949–1976",
       "enquiry_question": "Why did literacy and life expectancy rise sharply under Mao—yet why did education collapse after 1966?",
-      "prologue": "Enquiry 15 (1949–1976): Why did literacy and life expectancy rise sharply under Mao—yet why did education collapse after 1966?",
+      "prologue": "In 1949, more than eighty per cent of Chinese peasants could not read their own names, hindering factory plans and Party campaigns alike. Driven to build a modern, loyal workforce, Mao’s government launched sweeping classroom and health drives that later collided with political upheaval.",
       "banner": "/images/maos_china/l15_banner_barefoot_doctor.jpg",
       "hero_image": "/images/maos_china/l15_banner_barefoot_doctor.jpg",
       "banner_position": "center 25%",
@@ -19441,7 +19469,9 @@
             "explanation": "Despite legal bans on foot binding and surging female work outside the home, women received unequal work-points, few Party posts, and a heavy double burden."
           }
         ]
-      }
+      },
+      "prologue_audio": "/audio/lessons/maos_china/lesson_15_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_16",
@@ -20904,7 +20934,7 @@
       "num": 16,
       "date_badge": "1949–1976",
       "enquiry_question": "Why did Mao’s regime attack traditional culture and religion—and impose Jiang Qing’s revolutionary art across China?",
-      "prologue": "Enquiry 16 (1949–1976): Why did Mao’s regime attack traditional culture and religion—and impose Jiang Qing’s revolutionary art across China?",
+      "prologue": "From 1949, Marxist doctrine branded ancient Peking operas, ancestral shrines, and clan customs as landlord tools keeping peasants obedient. Determined to clear old memories from citizens’ minds, the Party soon targeted faith and heritage across town and countryside.",
       "banner": "/images/maos_china/l16_banner_red_detachment_ballet.jpg",
       "hero_image": "/images/maos_china/l16_banner_red_detachment_ballet.jpg",
       "banner_position": "center 25%",
@@ -21098,7 +21128,9 @@
             "explanation": "Cultural Revolution hostility toward 'bourgeois experts' shut universities, degraded surgeons, and left rural medics unable to handle complex surgical emergencies."
           }
         ]
-      }
+      },
+      "prologue_audio": "/audio/lessons/maos_china/lesson_16_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     }
   ],
   "key_individuals": [

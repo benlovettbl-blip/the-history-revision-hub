@@ -48,7 +48,6 @@
       "enquiryQuestion": "How did Stone Age hunters survive—and how did Britain become an island?",
       "enquiry_question": "How did Stone Age hunters survive—and how did Britain become an island?",
       "prologue": "Over 800,000 years ago, barefoot families pressed footprints into Norfolk mud while woolly mammoths roamed icy plains! Step inside caves at Creswell Crags and Gough’s Cave, try flint knapping, and watch melting ice drown Doggerland to turn Britain into an island.",
-      "blurb": "Over 800,000 years ago, barefoot families pressed footprints into Norfolk mud while woolly mammoths roamed icy plains! Step inside caves at Creswell Crags and Gough’s Cave, try flint knapping, and watch melting ice drown Doggerland to turn Britain into an island.",
       "hero_image": "/units/ks2_stone_to_iron_age/assets/woolly_mammoth_reconstruction.jpg",
       "card_image": "/units/ks2_stone_to_iron_age/assets/woolly_mammoth_reconstruction.jpg",
       "banner_position": "center 35%",
@@ -1045,7 +1044,6 @@
       "enquiryQuestion": "How did farming and stone villages change Stone Age life?",
       "enquiry_question": "How did farming and stone villages change Stone Age life?",
       "prologue": "Around 4000 BC, wooden boats landed on British beaches carrying sheep, cattle, and precious wheat seeds — changing Stone Age life forever! Clear forests with polished stone axes, peer inside Skara Brae’s 5,000-year-old stone bedrooms in Orkney, and explore West Kennet Long Barrow.",
-      "blurb": "Around 4000 BC, wooden boats landed on British beaches carrying sheep, cattle, and precious wheat seeds — changing Stone Age life forever! Clear forests with polished stone axes, peer inside Skara Brae’s 5,000-year-old stone bedrooms in Orkney, and explore West Kennet Long Barrow.",
       "hero_image": "/units/ks2_stone_to_iron_age/assets/skara_brae_stone_dresser_hero.jpg",
       "card_image": "/units/ks2_stone_to_iron_age/assets/skara_brae_stone_dresser_hero.jpg",
       "banner_position": "center 48%",
@@ -2064,7 +2062,6 @@
       "enquiryQuestion": "How and why did Stone Age people build giant Stonehenge?",
       "enquiry_question": "How and why did Stone Age people build giant Stonehenge?",
       "prologue": "Imagine dragging 25-tonne boulders across Wiltshire on wooden rollers and hauling spotted bluestones 140 miles from Wales — with zero wheels, cranes, or metal tools! Discover how Neolithic builders locked giant trilithons together, feasted at Durrington Walls, and lined Stonehenge up with the sun.",
-      "blurb": "Imagine dragging 25-tonne boulders across Wiltshire on wooden rollers and hauling spotted bluestones 140 miles from Wales — with zero wheels, cranes, or metal tools! Discover how Neolithic builders locked giant trilithons together, feasted at Durrington Walls, and lined Stonehenge up with the sun.",
       "hero_image": "/units/ks2_stone_to_iron_age/assets/stonehenge_sarsen_trilithons.jpg",
       "card_image": "/units/ks2_stone_to_iron_age/assets/stonehenge_sarsen_trilithons.jpg",
       "banner_position": "center 48%",
@@ -3038,8 +3035,7 @@
       "subtitle": "Bell Beaker Newcomers, Great Orme Copper, Cornish Tin, Bronze Moulds & The Amesbury Archer",
       "enquiryQuestion": "How did Beaker newcomers and bronze metal change life in Britain?",
       "enquiry_question": "How did Beaker newcomers and bronze metal change life in Britain?",
-      "prologue": "Around 2400 BC, travellers crossed the sea from Europe bringing patterned bell-shaped clay drinking pots and a dazzling secret: melting rock in roaring fires to pour liquid metal! How did mixing Welsh copper with Cornish tin create tough bronze tools, golden capes, and rich burials like the Amesbury Archer near Stonehenge?",
-      "blurb": "Around 2400 BC, travellers crossed the sea from Europe bringing patterned bell-shaped clay drinking pots and a dazzling secret: melting rock in roaring fires to pour liquid metal! How did mixing Welsh copper with Cornish tin create tough bronze tools, golden capes, and rich burials like the Amesbury Archer near Stonehenge?",
+      "prologue": "Around 2400 BC, newcomers crossed the sea from Europe carrying patterned clay beakers and a dazzling secret: melting rock in roaring fires to pour shining metal! Follow the trail from the Amesbury Archer’s grave to discover how copper and tin transformed Britain.",
       "hero_image": "/images/upgraded/ks2-world/stone_l4_banner_king_barrows.jpg",
       "banner_position": "center 45%",
       "card_position": "center 45%",
@@ -3910,7 +3906,7 @@
       },
       "banner_caption": "Bronze Age round barrow burial mounds on the chalk landscape near Stonehenge in Wiltshire (New King Barrows).",
       "prologue_audio": "/audio/lessons/ks2_stone_to_iron_age/lesson_4_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "extra_videos": [
         {
           "type": "youtube",
@@ -3943,8 +3939,7 @@
       "subtitle": "Stilt Roundhouses in Wet Mud, Charred Porridge, Woven Cloth, Britain's Oldest Wheel & The Dover Boat",
       "enquiryQuestion": "What did the sunken village at Must Farm reveal about Bronze Age homes?",
       "enquiry_question": "What did the sunken village at Must Farm reveal about Bronze Age homes?",
-      "prologue": "Imagine stepping inside a 3,000-year-old wooden house where bowls still hold burnt porridge, wooden spoons rest inside pots, willow traps wait for eels, and Britain's oldest complete wheel lies beside the wall! Discover how a sudden fire and wet Cambridgeshire river mud froze Must Farm in time — and how sewn-plank oak boats crossed the Channel!",
-      "blurb": "Imagine stepping inside a 3,000-year-old wooden house where bowls still hold burnt porridge, wooden spoons rest inside pots, willow traps wait for eels, and Britain's oldest complete wheel lies beside the wall! Discover how a sudden fire and wet Cambridgeshire river mud froze Must Farm in time — and how sewn-plank oak boats crossed the Channel!",
+      "prologue": "Imagine stepping inside a 3,000-year-old stilt roundhouse where clay bowls still hold burnt porridge, wooden spoons rest inside pots, and wicker eel traps wait by the river! A sudden fire and wet Cambridgeshire mud froze Must Farm’s Bronze Age world in time.",
       "hero_image": "/units/ks2_stone_to_iron_age/assets/flag_fen_bronze_age_roundhouse.jpg",
       "card_image": "/units/ks2_stone_to_iron_age/assets/flag_fen_bronze_age_roundhouse.jpg",
       "banner_position": "center 48%",
@@ -4890,7 +4885,7 @@
         "caption": "A reconstructed Bronze Age family home at Flag Fen in Cambridgeshire, built with woven wattle-and-daub walls, stacked logs, and a thick turf-and-thatch roof."
       },
       "prologue_audio": "/audio/lessons/ks2_stone_to_iron_age/lesson_5_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "spine_mode": "thematic",
       "extra_videos": [
         {
@@ -4924,8 +4919,7 @@
       "subtitle": "Blacksmith Furnaces, Rotary Querns, Wattle-and-Daub Roundhouses, Maiden Castle & Gold Torcs",
       "enquiryQuestion": "How did iron tools and giant hillforts shape Celtic Britain?",
       "enquiry_question": "How did iron tools and giant hillforts shape Celtic Britain?",
-      "prologue": "Around 800 BC, blacksmiths learned to hammer common reddish iron rock into razor-sharp ploughs and swords! Discover how booming Celtic tribes ground flour on spinning quern stones, lived in cosy thatched roundhouses, ringed hilltops with giant earth ramparts like Maiden Castle, wore twisted gold torcs, and minted gold coins right before Rome invaded in AD 43!",
-      "blurb": "Around 800 BC, blacksmiths learned to hammer common reddish iron rock into razor-sharp ploughs and swords! Discover how booming Celtic tribes ground flour on spinning quern stones, lived in cosy thatched roundhouses, ringed hilltops with giant earth ramparts like Maiden Castle, wore twisted gold torcs, and minted gold coins right before Rome invaded in AD 43!",
+      "prologue": "Around 800 BC, blacksmiths hammered glowing reddish iron rock into sharp ploughs and sturdy blades inside Britain’s smoking clay furnaces. Step inside cosy thatched roundhouses and climb the towering chalk ramparts of Maiden Castle to meet the Iron Age Celts.",
       "hero_image": "/units/ks2_stone_to_iron_age/assets/butser_iron_age_roundhouse_village.jpg",
       "card_image": "/units/ks2_stone_to_iron_age/assets/butser_iron_age_roundhouse_village.jpg",
       "banner_position": "center 50%",
@@ -5917,7 +5911,7 @@
         "caption": "Reconstructed Iron Age roundhouses with steep cone-shaped thatched roofs behind woven hazel fences and a timber gateway at Butser Ancient Farm in Hampshire."
       },
       "prologue_audio": "/audio/lessons/ks2_stone_to_iron_age/lesson_6_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "extra_videos": [
         {
           "type": "youtube",

@@ -2078,7 +2078,7 @@ function renderBookletHtml(ktKey, meta) {
     <div class="page">
       <div class="page-main">
         <div class="cover-top-bar">
-          <span class="cover-board">The History Revision Hub &middot; Independent Practice (for Edexcel 1HI0/P5)</span>
+          <span class="cover-board">HistoryStep &middot; Independent Practice (for Edexcel 1HI0/P5)</span>
           <span class="cover-ref">Option P5</span>
         </div>
 
@@ -2184,7 +2184,7 @@ function renderBookletHtml(ktKey, meta) {
       </div>
 
       <div class="cover-footer">
-        <span>The History Revision Hub &middot; Independent Practice &middot; Not endorsed by Pearson Education Ltd</span>
+        <span>HistoryStep &middot; Independent Practice &middot; Not endorsed by Pearson Education Ltd</span>
         <span class="turn-over">Turn over for Section A &rarr;</span>
         <span>Page 1 of 12</span>
       </div>
@@ -2366,7 +2366,7 @@ function renderBookletHtml(ktKey, meta) {
       </div>
 
       <div class="page-footer">
-        <span>The History Revision Hub &middot; Conflict in the Middle East, 1945–95 &middot; Not endorsed by Pearson</span>
+        <span>HistoryStep &middot; Conflict in the Middle East, 1945–95 &middot; Not endorsed by Pearson</span>
         <span class="turn-over">End of Key Topic ${meta.number} Practice Booklet</span>
         <span>Page 12 of 12</span>
       </div>

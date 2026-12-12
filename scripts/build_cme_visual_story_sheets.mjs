@@ -112,7 +112,7 @@ function renderSheetHtml(sheet) {
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>${escHtml(sheet.ktBadge)}: ${escHtml(sheet.title)} | The History Revision Hub</title>
+  <title>${escHtml(sheet.ktBadge)}: ${escHtml(sheet.title)} | HistoryStep</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&family=Lora:ital,wght@0,700;1,600&display=swap" rel="stylesheet">
@@ -874,7 +874,7 @@ function renderSheetHtml(sheet) {
     </section>
 
     <footer class="sheet-footer">
-      <span>The History Revision Hub • GCSE Conflict in the Middle East, 1945–1995 (${escHtml(sheet.ktBadge)})</span>
+      <span>HistoryStep • GCSE Conflict in the Middle East, 1945–1995 (${escHtml(sheet.ktBadge)})</span>
       <span>Authentic Archival Sources: ${escHtml(sheet.provenanceNote)}</span>
     </footer>
   </main>
@@ -983,7 +983,7 @@ function renderSheetHtml(sheet) {
       player.onerror = () => stopAllAudio();
       const _rawSrc = String(AUDIO_STEPS[idx].src || '');
       const _isLocalHost = typeof location !== 'undefined' && (location.hostname === 'localhost' || location.hostname === '127.0.0.1');
-      player.src = !_isLocalHost && _rawSrc.startsWith('/audio/') ? 'https://media.historyrevisionhub.co.uk' + _rawSrc : _rawSrc;
+      player.src = !_isLocalHost && _rawSrc.startsWith('/audio/') ? 'https://media.historystep.co.uk' + _rawSrc : _rawSrc;
       player.play().catch(() => stopAllAudio());
     }
 

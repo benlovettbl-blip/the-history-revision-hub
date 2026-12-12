@@ -14,7 +14,7 @@ if (require.main === module && !process.env.ALLOW_LEGACY_COMPANION) {
  * for Pearson Edexcel GCSE History Paper 2 (1HI0/2B / Option P5): Conflict in the Middle East, 1945–1995.
  *
  * Strict Compliance:
- * - Institutional neutrality (The History Department / GCSE History Revision Hub)
+ * - Institutional neutrality (The History Department / GCSE HistoryStep)
  * - Zero AI educational jargon / authentic classroom examiner standard
  * - 100% uniformity across all 16 enquiries (8 tiered questions per enquiry = 128 questions)
  * - Two-Line Dual Retrieval Format (Line 1: Core Fact / Line 2: The Explanation)
@@ -190,10 +190,10 @@ const LEDGER_ENTRIES = [
 // HTML BUILDER: 24-PAGE A4 SADDLE-STITCH BOOKLET
 // --------------------------------------------------------------------------
 function buildHtml() {
-  const qrHub = generateQrSvg('https://historyrevisionhub.co.uk/?unit=cme_new');
-  const qrKt1 = generateQrSvg('https://historyrevisionhub.co.uk/?unit=cme_new#kt1');
-  const qrKt2 = generateQrSvg('https://historyrevisionhub.co.uk/?unit=cme_new#kt2');
-  const qrKt3 = generateQrSvg('https://historyrevisionhub.co.uk/?unit=cme_new#kt3');
+  const qrHub = generateQrSvg('https://historystep.co.uk/?unit=cme_new');
+  const qrKt1 = generateQrSvg('https://historystep.co.uk/?unit=cme_new#kt1');
+  const qrKt2 = generateQrSvg('https://historystep.co.uk/?unit=cme_new#kt2');
+  const qrKt3 = generateQrSvg('https://historystep.co.uk/?unit=cme_new#kt3');
 
   let html = `<!DOCTYPE html>
 <html lang="en">
@@ -1977,7 +1977,7 @@ function buildHtml() {
       <div class="back-hub-grid-wrap">
         <div class="back-hub-banner">
           <span class="back-hub-banner-title">DIGITAL REVISION HUB • DIRECT TOPIC QR REVISION GATEWAYS</span>
-          <span class="back-hub-banner-sub">historyrevisionhub.co.uk/?unit=cme_new • Scan with smartphone camera</span>
+          <span class="back-hub-banner-sub">historystep.co.uk/?unit=cme_new • Scan with smartphone camera</span>
         </div>
         <div class="back-hub-gateways-grid">
           <div class="hub-gw-card">
@@ -2017,7 +2017,7 @@ function buildHtml() {
 
       <!-- COMMERCIAL SCHOOL COVER CUSTOMIZER STANDARD STRIP -->
       <div class="back-brand-strip" data-department-name="The History Department">
-        <span class="school-brand-target">The History Department</span> • GCSE History Revision Hub • Independent Commercial Edition
+        <span class="school-brand-target">The History Department</span> • GCSE HistoryStep • Independent Commercial Edition
       </div>
     </div>
 

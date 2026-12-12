@@ -12,7 +12,7 @@
  * - Pages 4–10: Seven Canonical Enquiries (1 dense, beautifully formatted full page per enquiry)
  * - Page 11: Disciplinary Historiography & The Architecture of Memory (4 Scholarly Debates & Conceptual Architecture)
  * - Page 12: Master 35-Question Knowledge Retrieval Quiz Back Cover (7 Enquiry Cards, 5 questions each = Qs 1–35)
- * - 100% Institutional Neutrality (strictly "The History Revision Hub", zero school names)
+ * - 100% Institutional Neutrality (strictly "HistoryStep", zero school names)
  */
 
 const fs = require('fs');
@@ -1361,7 +1361,7 @@ function buildHtml() {
   <div class="page cover-page" id="page-1">
     
     <div class="cover-top-masthead">
-      <div class="cover-series">The History Revision Hub &bull; Disciplinary Classroom Textbook</div>
+      <div class="cover-series">HistoryStep &bull; Disciplinary Classroom Textbook</div>
       <div class="cover-sub-series">Key Stage 3 Disciplinary Series &bull; Year 9 Master Edition &bull; Reprographic Saddle-Stitch</div>
     </div>
 
@@ -1453,7 +1453,7 @@ function buildHtml() {
     </div>
 
     <div class="running-footer">
-      <span>The History Revision Hub &bull; Single-Source Disciplinary Architecture</span>
+      <span>HistoryStep &bull; Single-Source Disciplinary Architecture</span>
       <span>Institutional Neutrality &bull; Reprographic Master Edition</span>
       <span class="page-pill">Page 1 / 12</span>
     </div>
@@ -1466,7 +1466,7 @@ function buildHtml() {
   <div class="page" id="page-2">
     
     <div class="running-header">
-      <span>THE HISTORY REVISION HUB &bull; KS3 HISTORY</span>
+      <span>HISTORYSTEP &bull; KS3 HISTORY</span>
       <span class="sub-badge">MASTER CHRONOLOGICAL MILESTONE SPINE &bull; 1933–1948</span>
       <span>PAGE 2</span>
     </div>
@@ -1496,7 +1496,7 @@ function buildHtml() {
     </div>
 
     <div class="running-footer">
-      <span>The History Revision Hub &bull; Master Chronological Spine</span>
+      <span>HistoryStep &bull; Master Chronological Spine</span>
       <span>Cross-Referenced to Narrative Sections [1.1]&ndash;[7.5]</span>
       <span class="page-pill">Page 2 / 12</span>
     </div>
@@ -1509,7 +1509,7 @@ function buildHtml() {
   <div class="page" id="page-3">
     
     <div class="running-header">
-      <span>THE HISTORY REVISION HUB &bull; KS3 HISTORY</span>
+      <span>HISTORYSTEP &bull; KS3 HISTORY</span>
       <span class="sub-badge">CARTOGRAPHIC THEATER &amp; GEOPOLITICAL CONTEXT</span>
       <span>PAGE 3</span>
     </div>
@@ -1694,7 +1694,7 @@ function buildHtml() {
     </div>
 
     <div class="running-footer">
-      <span>The History Revision Hub &bull; Cartographic &amp; Demographic Foundations</span>
+      <span>HistoryStep &bull; Cartographic &amp; Demographic Foundations</span>
       <span>Regional Overview &bull; Pages 4&ndash;10 Canonical Enquiries</span>
       <span class="page-pill">Page 3 / 12</span>
     </div>
@@ -1714,7 +1714,7 @@ function buildHtml() {
   <div class="page page-lesson-${enquiryNum}" id="page-${pageNum}">
     
     <div class="running-header">
-      <span>THE HISTORY REVISION HUB &bull; KS3 HISTORY</span>
+      <span>HISTORYSTEP &bull; KS3 HISTORY</span>
       <span class="sub-badge">ENQUIRY 0${enquiryNum} &bull; PAGE ${pageNum}</span>
       <span>DISCIPLINARY TEXTBOOK</span>
     </div>
@@ -1756,7 +1756,7 @@ function buildHtml() {
     </div>
 
     <div class="running-footer">
-      <span>The History Revision Hub &bull; Disciplinary Classroom Textbook</span>
+      <span>HistoryStep &bull; Disciplinary Classroom Textbook</span>
       <span>Enquiry 0${enquiryNum} &bull; Paragraph Anchors [${enquiryNum}.1]&ndash;[${enquiryNum}.5]</span>
       <span class="page-pill">Page ${pageNum} / 12</span>
     </div>
@@ -1771,7 +1771,7 @@ function buildHtml() {
   <div class="page" id="page-11">
     
     <div class="running-header">
-      <span>THE HISTORY REVISION HUB &bull; KS3 HISTORY</span>
+      <span>HISTORYSTEP &bull; KS3 HISTORY</span>
       <span class="sub-badge">DISCIPLINARY HISTORIOGRAPHY &amp; THE ARCHITECTURE OF MEMORY</span>
       <span>PAGE 11</span>
     </div>
@@ -1849,7 +1849,7 @@ function buildHtml() {
     </div>
 
     <div class="running-footer">
-      <span>The History Revision Hub &bull; Historiography, Theory &amp; Concepts</span>
+      <span>HistoryStep &bull; Historiography, Theory &amp; Concepts</span>
       <span>Disciplinary Historiography &bull; Page 11 / 12</span>
       <span class="page-pill">Page 11 / 12</span>
     </div>
@@ -1888,7 +1888,7 @@ function buildHtml() {
     </div>
 
     <div class="running-footer">
-      <span>The History Revision Hub &bull; Master Retrieval Engine</span>
+      <span>HistoryStep &bull; Master Retrieval Engine</span>
       <span>35 Core Disciplinary Questions &bull; End of Companion Textbook</span>
       <span class="page-pill">Page 12 / 12</span>
     </div>

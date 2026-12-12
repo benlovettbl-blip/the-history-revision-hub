@@ -1588,7 +1588,7 @@ const KT3_LESSONS = [
         caption:
           'Reference Map: Geographic spread of the October–December 1536 Lincolnshire and Yorkshire uprisings, Doncaster parley line, and major dissolved monasteries (Hub Cartographic IP / Natural Earth).',
         provenance:
-          'The History Revision Hub Cartographic Studio, Era 3 GIS Atlas (1535–40).',
+          'HistoryStep Cartographic Studio, Era 3 GIS Atlas (1535–40).',
         question_badge: 'Strategic Geography',
         question:
           'Using Source A, explain why Robert Aske halting at Doncaster on the River Don (Pin 3) rather than marching south toward London was a fatal strategic mistake.',

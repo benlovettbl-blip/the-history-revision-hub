@@ -10,7 +10,7 @@
  *   Shift 5: 1948–Present Modern NHS Ward (Bevan Free Care, Florey & Chain Penicillin, MRSA Superbug -> 3/3 Saved!)
  *
  * Includes:
- *   - Unified History Revision Hub Escape Room Brand Bar & Cover Launchpad
+ *   - Unified HistoryStep Escape Room Brand Bar & Cover Launchpad
  *   - 2-Scene Voiced Atmospheric 1348–1948 Cinematic Opening (`quacks_pro_1..2`)
  *   - Interactive 2.4× Brass Magnifying Loupe + Hotspot Clues + Explicit Task Directive Banners
  *   - Grounded 5-Era Medical Case File + Mistake Suspicion / Gold Surgeon-General Seal
@@ -32,7 +32,7 @@ import {
 const QUACKS_PROLOGUE = [
   {
     voClip: 'quacks_pro_1',
-    credit: 'THE HISTORY REVISION HUB PRESENTS • LONDON, 1348',
+    credit: 'HISTORYSTEP PRESENTS • LONDON, 1348',
     heading: 'Blind to the Invisible Enemy',
     img: '/images/medieval_physician_bedside.jpg',
     alt: 'Medieval woodcut (Silvaticus No. 300) showing three robed physicians examining a patient’s pulse and holding a glass urine flask',
@@ -1516,8 +1516,8 @@ export function mountQuacksAndCures(stageEl, pools, ctx = {}) {
 
     return renderAtmosphericCinemaHTML({
       topLeftLabel: isEnding
-        ? 'THE HISTORY REVISION HUB • 800-YEAR MEDICAL FINALE CINEMA'
-        : 'THE HISTORY REVISION HUB • MEDICINE ARCHIVE CINEMA (1348–1948)',
+        ? 'HISTORYSTEP • 800-YEAR MEDICAL FINALE CINEMA'
+        : 'HISTORYSTEP • MEDICINE ARCHIVE CINEMA (1348–1948)',
       topRightLabel: `SCENE ${cinemaIdx + 1} OF ${slides.length} • 🎙️ STUDIO VOICEOVER`,
       slideIndex: cinemaIdx,
       totalSlides: slides.length,

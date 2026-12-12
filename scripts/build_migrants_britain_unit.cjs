@@ -1229,8 +1229,8 @@ function buildRightsSidecar(lessons) {
       artifact_title:
         'Reference Map: Medieval & Early Modern Migration Routes & Settlement Hubs (c800–c1700)',
       date: '2026 (Historical Era: c800–c1700)',
-      creator: 'The History Revision Hub Cartographic Studio (d3-geo / Natural Earth 1:10m Public Domain Vectors)',
-      repository: 'The History Revision Hub Original IP',
+      creator: 'HistoryStep Cartographic Studio (d3-geo / Natural Earth 1:10m Public Domain Vectors)',
+      repository: 'HistoryStep Original IP',
       accession_id: 'mb_atlas_era_1_2_medieval_early_modern.svg',
       rights_status: 'Original Hub Cartographic IP / Natural Earth Public Domain Vectors (Commercial Use Permitted)',
       source_url: 'https://www.naturalearthdata.com/about/terms-of-use/',
@@ -1239,8 +1239,8 @@ function buildRightsSidecar(lessons) {
       artifact_title:
         'Reference Map: Industrial Britain, Imperial Shipping Lanes & Migrant Settlement Hubs (c1700–c1900)',
       date: '2026 (Historical Era: c1700–c1900)',
-      creator: 'The History Revision Hub Cartographic Studio (d3-geo / Natural Earth 1:10m Public Domain Vectors)',
-      repository: 'The History Revision Hub Original IP',
+      creator: 'HistoryStep Cartographic Studio (d3-geo / Natural Earth 1:10m Public Domain Vectors)',
+      repository: 'HistoryStep Original IP',
       accession_id: 'mb_atlas_era_3_industrial_empire_1700_1900.svg',
       rights_status: 'Original Hub Cartographic IP / Natural Earth Public Domain Vectors (Commercial Use Permitted)',
       source_url: 'https://www.naturalearthdata.com/about/terms-of-use/',
@@ -1249,8 +1249,8 @@ function buildRightsSidecar(lessons) {
       artifact_title:
         'Reference Map: Global Commonwealth, Wartime & European Migration to Modern Britain (c1900–present)',
       date: '2026 (Historical Era: c1900–present)',
-      creator: 'The History Revision Hub Cartographic Studio (d3-geo / Natural Earth 1:50m & 1:10m Public Domain Vectors)',
-      repository: 'The History Revision Hub Original IP',
+      creator: 'HistoryStep Cartographic Studio (d3-geo / Natural Earth 1:50m & 1:10m Public Domain Vectors)',
+      repository: 'HistoryStep Original IP',
       accession_id: 'mb_atlas_era_4_modern_commonwealth_1900_present.svg',
       rights_status: 'Original Hub Cartographic IP / Natural Earth Public Domain Vectors (Commercial Use Permitted)',
       source_url: 'https://www.naturalearthdata.com/about/terms-of-use/',
@@ -1259,8 +1259,8 @@ function buildRightsSidecar(lessons) {
       artifact_title:
         'Reference Map: Street-Level Historic Environment Plan of Notting Hill (W11 / W10, c1948–c1970)',
       date: '2026 (Historical Era: c1948–c1970)',
-      creator: 'The History Revision Hub Cartographic Studio (WGS84 Street Vector Cartography)',
-      repository: 'The History Revision Hub Original IP',
+      creator: 'HistoryStep Cartographic Studio (WGS84 Street Vector Cartography)',
+      repository: 'HistoryStep Original IP',
       accession_id: 'mb_atlas_era_5_notting_hill_1948_70.svg',
       rights_status: 'Original Hub Cartographic IP (Commercial Use Permitted)',
       source_url: 'https://www.naturalearthdata.com/about/terms-of-use/',
@@ -1364,7 +1364,7 @@ function buildRightsSidecar(lessons) {
     key_stage: 'GCSE (Key Stage 4)',
     exam_board: 'Pearson Edexcel GCSE (9–1) History Paper 1 Option 13 (1HI0/13)',
     legal_notice:
-      'Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Ltd. Independent educational resource authored by The History Revision Hub — not endorsed by Pearson. 100% cleared for commercial multi-school licensing.',
+      'Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Ltd. Independent educational resource authored by HistoryStep — not endorsed by Pearson. 100% cleared for commercial multi-school licensing.',
     total_lessons: 20,
     total_sources: sourcesOut.length,
     sources: sourcesOut,

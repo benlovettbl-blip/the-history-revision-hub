@@ -15,7 +15,7 @@ if (require.main === module && !process.env.ALLOW_LEGACY_COMPANION) {
  * The British Sector of the Western Front, 1914–1918: Injuries, Treatment and the Trenches.
  *
  * Strict Compliance:
- * - Institutional neutrality (The History Department / GCSE History Revision Hub)
+ * - Institutional neutrality (The History Department / GCSE HistoryStep)
  * - Zero AI educational jargon / authentic classroom standard
  * - 100% uniformity across all 6 lessons (12 Pearson Revision Guide questions per lesson = 72 questions)
  * - Publisher-grade typography & 0px dead space underflow budget
@@ -183,7 +183,7 @@ const { WESTERN_FRONT_QUIZ_BANK } = require('./western_front_pearson_quiz_bank.c
 
 function buildHtml() {
   const qrSvg = generateQrSvg(
-    'https://historyrevisionhub.co.uk/?unit=edexcel_medicine',
+    'https://historystep.co.uk/?unit=edexcel_medicine',
   );
 
   let html = `<!DOCTYPE html>

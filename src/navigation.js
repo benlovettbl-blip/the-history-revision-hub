@@ -104,7 +104,7 @@ export async function jumpToKeyIndividual(...args) {
 }
 
 const DEFAULT_DOCUMENT_TITLE =
-  'The History Revision Hub | UK KS2, KS3 & GCSE History Revision';
+  'HistoryStep | UK KS2, KS3 & GCSE History Revision';
 const DEFAULT_META_DESCRIPTION =
   'Interactive UK History learning and revision platform for Key Stage 2, Key Stage 3, and GCSE History (Edexcel, AQA & OCR)—featuring primary sources, studio audio read-alouds, retrieval quizzes, and revision games.';
 
@@ -2488,7 +2488,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
         ? getCanonicalUnitTitle(activeId, state.activeUnitData && state.activeUnitData.title)
         : '';
       if (viewName === 'dashboard') {
-        document.title = 'The History Revision Hub';
+        document.title = 'HistoryStep';
       } else if (viewName === 'schools') {
         document.title = SCHOOLS_SEO_PAGE.seoTitle;
       } else if (viewName === 'escape-rooms') {
@@ -2502,15 +2502,15 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
       } else if (viewName === 'mock-exams' || viewName === 'exam-practice') {
         document.title = unitTitleClean
           ? `Mock Exams & Mark Schemes — ${unitTitleClean}`
-          : 'Mock Exams & Mark Schemes — The History Revision Hub';
+          : 'Mock Exams & Mark Schemes — HistoryStep';
       } else if (viewName === 'timeline') {
         document.title = unitTitleClean
           ? `Chronological Timeline — ${unitTitleClean}`
-          : 'Chronological Timeline — The History Revision Hub';
+          : 'Chronological Timeline — HistoryStep';
       } else if (viewName === 'mindmap') {
         document.title = unitTitleClean
           ? `Mind Map Studio — ${unitTitleClean}`
-          : 'Mind Map Studio — The History Revision Hub';
+          : 'Mind Map Studio — HistoryStep';
       } else if (viewName === 'reading' || viewName === 'guided-reading') {
         const grList =
           state.activeUnitData && Array.isArray(state.activeUnitData.guided_reading)
@@ -2525,24 +2525,24 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
       } else if (viewName === 'interactive') {
         document.title = unitTitleClean
           ? `Quizzing & Flashcards — ${unitTitleClean}`
-          : 'Quizzing & Flashcards — The History Revision Hub';
+          : 'Quizzing & Flashcards — HistoryStep';
       } else if (viewName === 'arcade') {
         document.title = unitTitleClean
           ? `Games Hub — ${unitTitleClean}`
-          : 'Games Hub — The History Revision Hub';
+          : 'Games Hub — HistoryStep';
       } else if (viewName === 'marking') {
         document.title = unitTitleClean
           ? `Marking Bank & Answers — ${unitTitleClean}`
-          : 'Marking Bank & Answers — The History Revision Hub';
+          : 'Marking Bank & Answers — HistoryStep';
       } else if (viewName === 'museum') {
         document.title =
           unitTitleClean && param && param !== 'ALL'
             ? `Museum Archive — ${unitTitleClean}`
-            : 'Museum Archive — The History Revision Hub';
+            : 'Museum Archive — HistoryStep';
       } else if (viewName === 'homework-studio') {
-        document.title = 'Homework Studio & Diary — The History Revision Hub';
+        document.title = 'Homework Studio & Diary — HistoryStep';
       } else if (viewName === 'lessons' && unitTitleClean) {
-        document.title = `${unitTitleClean} — The History Revision Hub`;
+        document.title = `${unitTitleClean} — HistoryStep`;
       }
     }
   }

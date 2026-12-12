@@ -12,7 +12,7 @@
  * - Page 28: Master 60-Question Knowledge Retrieval Quiz Back Cover
  * - 100% Pure narrative text (zero primary sources, zero vocab boxes, zero exam rubrics)
  * - Body font >= 11.5pt Lora serif, 1.58 line-height
- * - 100% Institutional Neutrality (strictly "The History Revision Hub", zero school names)
+ * - 100% Institutional Neutrality (strictly "HistoryStep", zero school names)
  *
  * Usage:
  *   node scripts/render_gcse_textbook_engine.cjs --unit=cme_new
@@ -1329,7 +1329,7 @@ function buildHtml() {
     <!-- PAGE 1: MASTER FRONT COVER -->
     <div class="a4-page front-cover cover-page textbook-page" data-page="1" id="page-1">
       <div class="cover-top-masthead">
-        <span>The History Revision Hub &bull; Master Curriculum Series</span>
+        <span>HistoryStep &bull; Master Curriculum Series</span>
         <span>Key Stage 4 &bull; GCSE Master Anthology</span>
       </div>
 
@@ -1360,7 +1360,7 @@ function buildHtml() {
       </div>
 
       <div class="cover-footer-meta">
-        <span>The History Revision Hub &bull; Commercial Educational Publishing</span>
+        <span>HistoryStep &bull; Commercial Educational Publishing</span>
         <span>Classroom Reading Edition &bull; 100% Pure Disciplinary Narrative Architecture</span>
       </div>
     </div>
@@ -1478,7 +1478,7 @@ function buildHtml() {
       </div>
 
       <footer class="back-colophon page-footer">
-        <span>The History Revision Hub &bull; Master Curriculum Series</span>
+        <span>HistoryStep &bull; Master Curriculum Series</span>
         <span>Classroom Retrieval Edition &bull; Page 28 of 28</span>
       </footer>
 

@@ -10,7 +10,7 @@
  * - Page 2: Master Chronological Milestone Spine (12 defining turning points & causal dominoes)
  * - Pages 3–7: 5 Canonical Enquiries (1 dense, beautifully formatted full page per enquiry)
  * - Page 8: Master 25-Question Knowledge Retrieval Quiz Back Cover (Partner Quiz / Solo Practice)
- * - 100% Institutional Neutrality (strictly "The History Revision Hub", zero school names)
+ * - 100% Institutional Neutrality (strictly "HistoryStep", zero school names)
  */
 
 const fs = require('fs');
@@ -973,7 +973,7 @@ function buildHtml() {
   <!-- PAGE 1: MASTER FRONT COVER -->
   <div class="page cover-page" id="page-1" data-page="1">
     <div class="cover-top-masthead">
-      <div class="cover-series">The History Revision Hub</div>
+      <div class="cover-series">HistoryStep</div>
       <div class="cover-sub-series">Key Stage 3 Disciplinary Classroom Textbook &bull; Year 7 Master Edition</div>
     </div>
     <div class="cover-title-block">
@@ -1048,7 +1048,7 @@ function buildHtml() {
     </div>
 
     <div class="running-footer">
-      <span>The History Revision Hub &bull; Independent Educational Publishing Standard</span>
+      <span>HistoryStep &bull; Independent Educational Publishing Standard</span>
       <span class="page-pill">Page 1</span>
     </div>
   </div>
@@ -1057,7 +1057,7 @@ function buildHtml() {
   <div class="page" id="page-2" data-page="2">
     <div>
       <div class="running-header">
-        <span>THE HISTORY REVISION HUB</span>
+        <span>HISTORYSTEP</span>
         <span class="sub-badge">Master Chronology Spine &bull; 1066&ndash;1485</span>
       </div>
       <div class="spine-header-block">
@@ -1103,7 +1103,7 @@ function buildHtml() {
   <div class="page page-lesson page-lesson-${lessonNum}" id="page-${pageNum}" data-page="${pageNum}">
     <div>
       <div class="running-header">
-        <span>THE HISTORY REVISION HUB &bull; KS3 HISTORY</span>
+        <span>HISTORYSTEP &bull; KS3 HISTORY</span>
         <span class="sub-badge">Enquiry 0${lessonNum} &bull; Page ${pageNum}</span>
       </div>
       <div class="enquiry-banner">
@@ -1152,7 +1152,7 @@ function buildHtml() {
       </div>
     </div>
     <div class="running-footer">
-      <span>The History Revision Hub &bull; Medieval England: 1066&ndash;1485</span>
+      <span>HistoryStep &bull; Medieval England: 1066&ndash;1485</span>
       <span class="page-pill">Page ${pageNum}</span>
     </div>
   </div>
@@ -1189,7 +1189,7 @@ function buildHtml() {
         .join('')}
     </div>
     <div class="running-footer quiz-colophon">
-      <span class="colophon-hub">The History Revision Hub</span>
+      <span class="colophon-hub">HistoryStep</span>
       <span>Printed Reprographics Edition &bull; 8 Pages (2 Sheets A3 Saddle-Stitch)</span>
       <span class="page-pill">Page 8</span>
     </div>

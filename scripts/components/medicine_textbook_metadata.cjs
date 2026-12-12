@@ -1,5 +1,5 @@
 /**
- * History Revision Hub — Edexcel GCSE History Paper 1: Medicine Through Time Metadata
+ * HistoryStep — Edexcel GCSE History Paper 1: Medicine Through Time Metadata
  *
  * Provides specification-accurate curriculum anchors, chronological sequences,
  * key figure dossiers, concept spotlights, and Edexcel examination strategies

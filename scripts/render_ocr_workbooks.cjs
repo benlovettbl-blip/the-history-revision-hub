@@ -47,7 +47,7 @@ const ROOT = path.resolve(__dirname, '..');
 const PUBLIC_DIR = path.join(ROOT, 'public');
 const PDFS_DIR = path.join(PUBLIC_DIR, 'pdfs');
 const SHOTS_ROOT = path.join(ROOT, 'scratch', 'qa_shots_ocr_workbooks');
-const HUB_BASE = 'https://historyrevisionhub.co.uk';
+const HUB_BASE = 'https://historystep.co.uk';
 const CHROME_PATH =
   process.env.PUPPETEER_EXECUTABLE_PATH ||
   'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe';
@@ -693,7 +693,7 @@ function renderFooter(pageNum, booklet, totalPages = 12) {
       </div>`
     : `
       <div class="page-footer-strip">
-        <span class="footer-quip">The History Revision Hub &bull; ${esc(booklet.uCfg.paperHeaderRight)}</span>
+        <span class="footer-quip">HistoryStep &bull; ${esc(booklet.uCfg.paperHeaderRight)}</span>
         <span class="footer-page-num">Page ${pageNum} of ${totalPages}</span>
       </div>`;
 }
@@ -791,7 +791,7 @@ function renderFrontCover(booklet) {
       <div style="border-bottom: 2px solid #000000; padding-bottom: 2px;" data-department-name="The History Department">
         <div style="display: flex; justify-content: space-between; align-items: baseline;">
           <span class="school-brand-target" style="font-size: 10.5pt; font-weight: 900; letter-spacing: 1.5px; text-transform: uppercase; color: #000000;">The History Department</span>
-          <span style="font-size: 7.6pt; font-weight: 800; letter-spacing: 0.4px; text-transform: uppercase; color: #0f172a;">The History Revision Hub &bull; GCSE Pupil Workbook</span>
+          <span style="font-size: 7.6pt; font-weight: 800; letter-spacing: 0.4px; text-transform: uppercase; color: #0f172a;">HistoryStep &bull; GCSE Pupil Workbook</span>
         </div>
         <div style="display: flex; justify-content: space-between; align-items: baseline; margin-top: 1px; border-top: 1px solid #000000; padding-top: 1.5px;">
           <span style="font-size: 7.5pt; font-weight: 800; text-transform: uppercase; color: #1e293b;">${esc(uCfg.paperHeaderLeft)}</span>

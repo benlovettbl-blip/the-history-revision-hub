@@ -1,7 +1,7 @@
 /**
  * scripts/prepare_vacation_reprint_manifest.cjs
  *
- * The History Revision Hub — Commercial Reprographics & Vacation Reprint Manifest Compiler
+ * HistoryStep — Commercial Reprographics & Vacation Reprint Manifest Compiler
  *
  * Produces a cryptographically checksummed production manifest for all canonical
  * classroom textbooks, pupil workbooks, and knowledge retrieval companions.
@@ -696,11 +696,11 @@ const PRODUCTION_CATALOG = [
 
 async function compileManifest() {
   console.log('='.repeat(95));
-  console.log('📦 THE HISTORY REVISION HUB — VACATION REPRINT CYCLE PRE-FLIGHT COMPILER');
+  console.log('📦 HISTORYSTEP — VACATION REPRINT CYCLE PRE-FLIGHT COMPILER');
   console.log('='.repeat(95));
 
   const manifest = {
-    platform: 'The History Revision Hub',
+    platform: 'HistoryStep',
     generatedAt: new Date().toISOString(),
     totalPublications: 0,
     totalPages: 0,
@@ -788,7 +788,7 @@ async function compileManifest() {
   console.log(`📄 Saved JSON manifest to: ${jsonPath}`);
 
   // Write Markdown specification
-  let md = `# The History Revision Hub: Commercial Vacation Reprint & Procurement Specification (2026–2027)\n\n`;
+  let md = `# HistoryStep: Commercial Vacation Reprint & Procurement Specification (2026–2027)\n\n`;
   md += `**Single Source of Truth Commercial Reprographics Manifest for Print Shops & Purchasing Institutions**  \n`;
   md += `*Generated: ${manifest.generatedAt} • 100% Institutional Neutrality Verified • Zero School Identifiers*\n\n`;
   md += `---\n\n`;
@@ -813,7 +813,7 @@ async function compileManifest() {
     md += `| **${p.tier}** | ${p.pillar} | ${p.title} | \`${p.filename}\` | ${p.pages}p | ${p.foldedA3Sheets} sh | \`${p.sha256.slice(0, 16)}...\` |\n`;
   });
 
-  md += `\n---\n*The History Revision Hub • Commercial Educational Products • 100% Institutional Neutrality Guaranteed.*\n`;
+  md += `\n---\n*HistoryStep • Commercial Educational Products • 100% Institutional Neutrality Guaranteed.*\n`;
 
   const mdPath = path.join(ROOT_DIR, 'VACATION_REPRINT_SPECIFICATION.md');
   fs.writeFileSync(mdPath, md, 'utf8');

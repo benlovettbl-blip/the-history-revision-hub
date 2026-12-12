@@ -36,7 +36,7 @@ const GCSE_TEXTBOOK_REGISTRY = {
     synopsis: 'Trace how contradictory British wartime promises, post-Holocaust Jewish immigration, and Zionist insurgency ended the British Mandate in Palestine. Follow UN Partition Resolution 181, the 1948–49 Arab-Israeli War, the displacement of over 700,000 Palestinian refugees (the Nakba), Nasser’s rise in Egypt, and the 1956 Suez Crisis.',
     driveTargets: [
       'G:\\My Drive\\AAMX\\Dep File\\01_Curriculum_and_Key_Stages\\GCSE (Years 10-11)\\Paper 2 - Conflict in the Middle East\\Conflict in the Middle East Master Textbook (KT1).pdf',
-      'G:\\My Drive\\TEXTBOOKS\\The History Revision Hub - Master Textbooks\\GCSE Paper 2 - Conflict in the Middle East Master Textbook (KT1).pdf',
+      'G:\\My Drive\\TEXTBOOKS\\HistoryStep - Master Textbooks\\GCSE Paper 2 - Conflict in the Middle East Master Textbook (KT1).pdf',
     ],
     milestonesHeading: 'Ten Defining Turning Points of Key Topic 1 (1915–1957)',
     milestonesSub: 'From British wartime promises and UN Partition to the 1948–49 War, the Nakba, and Suez.',
@@ -101,7 +101,7 @@ const GCSE_TEXTBOOK_REGISTRY = {
     synopsis: 'Examine the decade that redrew the modern Middle East. Trace how water disputes, Syrian border clashes, and false Soviet intelligence triggered the June 1967 Six-Day War; why UN Resolution 242 and Khartoum’s "Three Noes" deadlocked diplomacy; how Arafat’s PLO, Black September, and Munich internationalised Palestinian resistance; and why Sadat launched the October 1973 Yom Kippur War.',
     driveTargets: [
       'G:\\My Drive\\AAMX\\Dep File\\01_Curriculum_and_Key_Stages\\GCSE (Years 10-11)\\Paper 2 - Conflict in the Middle East\\Conflict in the Middle East Master Textbook (KT2).pdf',
-      'G:\\My Drive\\TEXTBOOKS\\The History Revision Hub - Master Textbooks\\GCSE Paper 2 - Conflict in the Middle East Master Textbook (KT2).pdf',
+      'G:\\My Drive\\TEXTBOOKS\\HistoryStep - Master Textbooks\\GCSE Paper 2 - Conflict in the Middle East Master Textbook (KT2).pdf',
     ],
     milestonesHeading: 'Ten Defining Turning Points of Key Topic 2 (1964–1973)',
     milestonesSub: 'From the founding of the PLO and the Six-Day War to Black September, Munich, and Yom Kippur.',
@@ -157,7 +157,7 @@ const GCSE_TEXTBOOK_REGISTRY = {
       "textbook_KT3.html"
     ],
     "pdfName": "cme_new_textbook_KT3.pdf",
-    "seriesKicker": "THE HISTORY REVISION HUB · GCSE PAPER 2 PERIOD STUDY · KEY TOPIC 3",
+    "seriesKicker": "HISTORYSTEP · GCSE PAPER 2 PERIOD STUDY · KEY TOPIC 3",
     "unitKicker": "CONFLICT IN THE MIDDLE EAST · KT3: ATTEMPTS AT A SOLUTION (1974–1995)",
     "coverTitle": "Attempts at a Solution",
     "coverSubtitle": "Shuttle Diplomacy, Camp David, 1982 Lebanon War, First Intifada, 1988 UN Speech & Oslo",
@@ -175,7 +175,7 @@ const GCSE_TEXTBOOK_REGISTRY = {
     "synopsis": "Follow the turbulent twenty-year search for peace after Yom Kippur. Trace Kissinger’s shuttle diplomacy, Sadat’s historic flight to Jerusalem, and the 1978–79 Camp David treaty; examine why unresolved Palestinian statehood erupted in the 1982 Lebanon War and the 1987 First Intifada; and evaluate the breakthrough and fragile limits of the 1993–95 Oslo Accords up to Rabin’s assassination.",
     "driveTargets": [
       "G:\\My Drive\\AAMX\\Dep File\\01_Curriculum_and_Key_Stages\\GCSE (Years 10-11)\\Paper 2 - Conflict in the Middle East\\Conflict in the Middle East Master Textbook (KT3).pdf",
-      "G:\\My Drive\\TEXTBOOKS\\The History Revision Hub - Master Textbooks\\GCSE Paper 2 - Conflict in the Middle East Master Textbook (KT3).pdf"
+      "G:\\My Drive\\TEXTBOOKS\\HistoryStep - Master Textbooks\\GCSE Paper 2 - Conflict in the Middle East Master Textbook (KT3).pdf"
     ],
     "milestonesHeading": "Ten Defining Turning Points of Key Topic 3 (1974–1995)",
     "milestonesSub": "From Kissinger’s shuttle diplomacy and Camp David to Lebanon, the First Intifada, and Oslo.",
@@ -342,7 +342,7 @@ const GCSE_TEXTBOOK_REGISTRY = {
     synopsis: 'When twenty-five-year-old Elizabeth Tudor inherited the throne in November 1558, England was bankrupt, religiously torn, and at war with France. Examine how Elizabeth and William Cecil governed Crown, Court, and Parliament, crafted the 1559 "Middle Way" Religious Settlement, confronted Puritan vestments disputes and Catholic recusancy, and faced crisis when Mary, Queen of Scots fled to England in 1568.',
     driveTargets: [
       'G:\\My Drive\\AAMX\\Dep File\\01_Curriculum_and_Key_Stages\\GCSE (Years 10-11)\\Paper 2 - Early Elizabethan England\\Early Elizabethan England Master Textbook (KT1).pdf',
-      'G:\\My Drive\\TEXTBOOKS\\The History Revision Hub - Master Textbooks\\GCSE Paper 2 - Early Elizabethan England Master Textbook (KT1).pdf',
+      'G:\\My Drive\\TEXTBOOKS\\HistoryStep - Master Textbooks\\GCSE Paper 2 - Early Elizabethan England Master Textbook (KT1).pdf',
     ],
     milestonesHeading: 'Ten Defining Turning Points of Key Topic 1 (1558–1569)',
     milestonesSub: 'From Elizabeth’s accession and the 1559 Settlement to Puritan protests and Mary Stuart’s arrival.',
@@ -408,7 +408,7 @@ const GCSE_TEXTBOOK_REGISTRY = {
     synopsis: 'Trace how domestic Catholic rebellion and Anglo-Spanish commercial rivalry escalated into existential war. Follow the 1569 Revolt of the Northern Earls, the 1570 Papal Bull, and the Ridolfi, Throckmorton, and Babington Plots; examine Drake’s privateering and the 1585 Treaty of Nonsuch; and analyse why Philip II’s "Enterprise of England" failed in the Channel and Gravelines in 1588.',
     driveTargets: [
       'G:\\My Drive\\AAMX\\Dep File\\01_Curriculum_and_Key_Stages\\GCSE (Years 10-11)\\Paper 2 - Early Elizabethan England\\Early Elizabethan England Master Textbook (KT2).pdf',
-      'G:\\My Drive\\TEXTBOOKS\\The History Revision Hub - Master Textbooks\\GCSE Paper 2 - Early Elizabethan England Master Textbook (KT2).pdf',
+      'G:\\My Drive\\TEXTBOOKS\\HistoryStep - Master Textbooks\\GCSE Paper 2 - Early Elizabethan England Master Textbook (KT2).pdf',
     ],
     milestonesHeading: 'Ten Defining Turning Points of Key Topic 2 (1569–1588)',
     milestonesSub: 'From the Revolt of the Northern Earls and Papal Excommunication to Mary Stuart’s execution and the Armada.',
@@ -473,7 +473,7 @@ const GCSE_TEXTBOOK_REGISTRY = {
     synopsis: 'Explore everyday life, social tension, and oceanic ambition across Elizabethan England. Compare Humanist grammar schools and booming London playhouses with rising inflation, enclosure, and the 1572–76 Poor Laws; trace how astrolabes, Mercator charts, and galleons propelled Drake around the world; and examine why Sir Walter Raleigh’s 1585 and 1587 Roanoke settlements in Virginia failed.',
     driveTargets: [
       'G:\\My Drive\\AAMX\\Dep File\\01_Curriculum_and_Key_Stages\\GCSE (Years 10-11)\\Paper 2 - Early Elizabethan England\\Early Elizabethan England Master Textbook (KT3).pdf',
-      'G:\\My Drive\\TEXTBOOKS\\The History Revision Hub - Master Textbooks\\GCSE Paper 2 - Early Elizabethan England Master Textbook (KT3).pdf',
+      'G:\\My Drive\\TEXTBOOKS\\HistoryStep - Master Textbooks\\GCSE Paper 2 - Early Elizabethan England Master Textbook (KT3).pdf',
     ],
     milestonesHeading: 'Ten Defining Developments of Key Topic 3 (1558–1590)',
     milestonesSub: 'Education, theatre, Tudor poor relief, navigational science, and the Lost Colony of Roanoke.',
@@ -542,7 +542,7 @@ const GCSE_TEXTBOOK_REGISTRY = {
     synopsis: 'Born amid military collapse and hunger in November 1918, Germany’s new Weimar Republic faced immediate "stab-in-the-back" myths, the hated Treaty of Versailles, armed uprisings from Left and Right, and the 1923 Ruhr invasion and hyperinflation. Assess how Gustav Stresemann stabilised currency and foreign relations (1924–29) and how far Weimar’s cultural "Golden Age" masked fragile foundations.',
     driveTargets: [
       'G:\\My Drive\\AAMX\\Dep File\\01_Curriculum_and_Key_Stages\\GCSE (Years 10-11)\\Paper 3 - Weimar and Nazi Germany\\Weimar and Nazi Germany Master Textbook (KT1).pdf',
-      'G:\\My Drive\\TEXTBOOKS\\The History Revision Hub - Master Textbooks\\GCSE Paper 3 - Weimar and Nazi Germany Master Textbook (KT1).pdf',
+      'G:\\My Drive\\TEXTBOOKS\\HistoryStep - Master Textbooks\\GCSE Paper 3 - Weimar and Nazi Germany Master Textbook (KT1).pdf',
     ],
     milestonesHeading: 'Ten Defining Turning Points of Key Topic 1 (1918–1929)',
     milestonesSub: 'From the Kaiser’s abdication and Versailles to 1923 hyperinflation and Stresemann’s recovery.',
@@ -607,7 +607,7 @@ const GCSE_TEXTBOOK_REGISTRY = {
     synopsis: 'Trace how Adolf Hitler transformed a tiny Munich fringe group into Germany’s largest party. Follow the 1920 Twenty-Five Point Programme, the failed 1923 Munich Putsch, and party reorganisation during the "Lean Years" (1924–28); analyse how 6 million unemployed after the 1929 Wall Street Crash fuelled SA street power and Goebbels’ propaganda; and explain why Hindenburg and von Papen appointed Hitler Chancellor on 30 January 1933.',
     driveTargets: [
       'G:\\My Drive\\AAMX\\Dep File\\01_Curriculum_and_Key_Stages\\GCSE (Years 10-11)\\Paper 3 - Weimar and Nazi Germany\\Weimar and Nazi Germany Master Textbook (KT2).pdf',
-      'G:\\My Drive\\TEXTBOOKS\\The History Revision Hub - Master Textbooks\\GCSE Paper 3 - Weimar and Nazi Germany Master Textbook (KT2).pdf',
+      'G:\\My Drive\\TEXTBOOKS\\HistoryStep - Master Textbooks\\GCSE Paper 3 - Weimar and Nazi Germany Master Textbook (KT2).pdf',
     ],
     milestonesHeading: 'Ten Defining Turning Points of Key Topic 2 (1919–1933)',
     milestonesSub: 'From the DAP and Munich Putsch to the Wall Street Crash and 30 January 1933.',
@@ -673,7 +673,7 @@ const GCSE_TEXTBOOK_REGISTRY = {
     synopsis: 'In just eighteen months between January 1933 and August 1934, Hitler dismantled Weimar democracy and made himself absolute Führer. Analyse the Reichstag Fire, Enabling Act, Gleichschaltung, and Night of the Long Knives; examine how Himmler’s SS, Gestapo, concentration camps, and Goebbels’ censorship enforced compliance; and assess opposition from Pastor Niemöller, Bishop Galen, and the Edelweiss Pirates.',
     driveTargets: [
       'G:\\My Drive\\AAMX\\Dep File\\01_Curriculum_and_Key_Stages\\GCSE (Years 10-11)\\Paper 3 - Weimar and Nazi Germany\\Weimar and Nazi Germany Master Textbook (KT3).pdf',
-      'G:\\My Drive\\TEXTBOOKS\\The History Revision Hub - Master Textbooks\\GCSE Paper 3 - Weimar and Nazi Germany Master Textbook (KT3).pdf',
+      'G:\\My Drive\\TEXTBOOKS\\HistoryStep - Master Textbooks\\GCSE Paper 3 - Weimar and Nazi Germany Master Textbook (KT3).pdf',
     ],
     milestonesHeading: 'Ten Defining Turning Points of Key Topic 3 (1933–1939)',
     milestonesSub: 'From the Reichstag Fire and Enabling Act to the Police State, Berlin Olympics, and Church struggle.',
@@ -738,7 +738,7 @@ const GCSE_TEXTBOOK_REGISTRY = {
     synopsis: 'Examine how Nazi Volksgemeinschaft ("People’s Community") reshaped daily life inside every home, classroom, factory, and street between 1933 and 1939. Assess Kinder, Küche, Kirche policies toward women, compulsory Hitler Youth and eugenic school curricula, RAD/Autobahn job creation and "Strength Through Joy" living standards, and the escalating persecution of Jews, Roma, disabled people, and minorities culminating in Kristallnacht.',
     driveTargets: [
       'G:\\My Drive\\AAMX\\Dep File\\01_Curriculum_and_Key_Stages\\GCSE (Years 10-11)\\Paper 3 - Weimar and Nazi Germany\\Weimar and Nazi Germany Master Textbook (KT4).pdf',
-      'G:\\My Drive\\TEXTBOOKS\\The History Revision Hub - Master Textbooks\\GCSE Paper 3 - Weimar and Nazi Germany Master Textbook (KT4).pdf',
+      'G:\\My Drive\\TEXTBOOKS\\HistoryStep - Master Textbooks\\GCSE Paper 3 - Weimar and Nazi Germany Master Textbook (KT4).pdf',
     ],
     milestonesHeading: 'Ten Defining Developments of Key Topic 4 (1933–1939)',
     milestonesSub: 'From marriage loans and Hitler Youth to rearmament, KDF leisure, the Nuremberg Laws, and Kristallnacht.',
@@ -807,7 +807,7 @@ const GCSE_TEXTBOOK_REGISTRY = {
     synopsis: 'In the early 1950s, Southern Black Americans faced violent Jim Crow segregation, literacy tests, and KKK terror, while Northern cities enforced de facto housing and job discrimination. Trace NAACP courtroom victories in Brown v. Topeka (1954), the murder of Emmett Till (1955), Rosa Parks and Martin Luther King Jr.’s 381-day Montgomery Bus Boycott, Federal troops at Little Rock (1957), and Southern "Massive Resistance".',
     driveTargets: [
       'G:\\My Drive\\AAMX\\Dep File\\01_Curriculum_and_Key_Stages\\GCSE (Years 10-11)\\Paper 3 - USA 1954-75\\USA 1954-75 Master Textbook (KT1).pdf',
-      'G:\\My Drive\\TEXTBOOKS\\The History Revision Hub - Master Textbooks\\GCSE Paper 3 - The USA 1954-1975 Master Textbook (KT1).pdf',
+      'G:\\My Drive\\TEXTBOOKS\\HistoryStep - Master Textbooks\\GCSE Paper 3 - The USA 1954-1975 Master Textbook (KT1).pdf',
     ],
     milestonesHeading: 'Ten Defining Turning Points of Key Topic 1 (1954–1960)',
     milestonesSub: 'From Jim Crow and Brown v. Topeka to Emmett Till, Montgomery, and Little Rock High School.',
@@ -872,7 +872,7 @@ const GCSE_TEXTBOOK_REGISTRY = {
     synopsis: 'Follow the dramatic crest and fracturing of the Civil Rights Movement across the 1960s. Trace how Greensboro sit-ins, SNCC, Freedom Rides, Birmingham’s Children’s Crusade, the 1963 March on Washington, and Selma’s "Bloody Sunday" compelled LBJ to sign the 1964 Civil Rights Act and 1965 Voting Rights Act—and examine why Northern poverty sparked Watts/Detroit riots, Malcolm X, Stokely Carmichael’s Black Power, and the Black Panthers.',
     driveTargets: [
       'G:\\My Drive\\AAMX\\Dep File\\01_Curriculum_and_Key_Stages\\GCSE (Years 10-11)\\Paper 3 - USA 1954-75\\USA 1954-75 Master Textbook (KT2).pdf',
-      'G:\\My Drive\\TEXTBOOKS\\The History Revision Hub - Master Textbooks\\GCSE Paper 3 - The USA 1954-1975 Master Textbook (KT2).pdf',
+      'G:\\My Drive\\TEXTBOOKS\\HistoryStep - Master Textbooks\\GCSE Paper 3 - The USA 1954-1975 Master Textbook (KT2).pdf',
     ],
     milestonesHeading: 'Ten Defining Turning Points of Key Topic 2 (1960–1968)',
     milestonesSub: 'From Greensboro and the Freedom Rides to the 1964–65 Acts, Black Power, and King’s assassination.',
@@ -937,7 +937,7 @@ const GCSE_TEXTBOOK_REGISTRY = {
     synopsis: 'Trace how Cold War "Domino Theory" pulled the United States step-by-step from funding French colonial war into deploying over 536,000 American troops to South Vietnam. Examine Diem’s corrupt Saigon regime, the Strategic Hamlet Programme, the 1964 Gulf of Tonkin Resolution, why Operation Rolling Thunder, Agent Orange, and "Search and Destroy" failed against Vietcong guerrilla tactics, the shock of the 1968 Tet Offensive, and Nixon’s Vietnamisation.',
     driveTargets: [
       'G:\\My Drive\\AAMX\\Dep File\\01_Curriculum_and_Key_Stages\\GCSE (Years 10-11)\\Paper 3 - USA 1954-75\\USA 1954-75 Master Textbook (KT3).pdf',
-      'G:\\My Drive\\TEXTBOOKS\\The History Revision Hub - Master Textbooks\\GCSE Paper 3 - The USA 1954-1975 Master Textbook (KT3).pdf',
+      'G:\\My Drive\\TEXTBOOKS\\HistoryStep - Master Textbooks\\GCSE Paper 3 - The USA 1954-1975 Master Textbook (KT3).pdf',
     ],
     milestonesHeading: 'Ten Defining Turning Points of Key Topic 3 (1954–1972)',
     milestonesSub: 'From Dien Bien Phu and Geneva to Gulf of Tonkin, Rolling Thunder, Tet, and Vietnamisation.',
@@ -1002,7 +1002,7 @@ const GCSE_TEXTBOOK_REGISTRY = {
     synopsis: 'Examine why the first "television war" tore American society apart between anti-war "Doves" and pro-war "Hawks". Analyse draft-card burnings, Muhammad Ali, the My Lai Massacre revelations, Kent State shootings, Pentagon Papers, and Nixon’s "Silent Majority" & Hard Hat Riot; follow Kissinger’s 1973 Paris Peace Accords, Watergate, and the 1975 Fall of Saigon; and weigh the military, political, and social reasons for US failure.',
     driveTargets: [
       'G:\\My Drive\\AAMX\\Dep File\\01_Curriculum_and_Key_Stages\\GCSE (Years 10-11)\\Paper 3 - USA 1954-75\\USA 1954-75 Master Textbook (KT4).pdf',
-      'G:\\My Drive\\TEXTBOOKS\\The History Revision Hub - Master Textbooks\\GCSE Paper 3 - The USA 1954-1975 Master Textbook (KT4).pdf',
+      'G:\\My Drive\\TEXTBOOKS\\HistoryStep - Master Textbooks\\GCSE Paper 3 - The USA 1954-1975 Master Textbook (KT4).pdf',
     ],
     milestonesHeading: 'Ten Defining Turning Points of Key Topic 4 (1967–1975)',
     milestonesSub: 'From draft protests, My Lai, and Kent State to the Paris Peace Accords and the Fall of Saigon.',
@@ -1070,7 +1070,7 @@ const GCSE_TEXTBOOK_REGISTRY = {
     synopsis: 'Why did medical ideas and treatments barely change across 250 years of Medieval England? Explore how Catholic Church authority, respect for tradition, and the absence of scientific equipment entrenched supernatural beliefs alongside Hippocrates’ Four Humours and Galen’s Theory of Opposites; compare university physicians, barber-surgeons, apothecaries, wise women, and monastic hospitals; and examine helpless responses to the 1348–49 Black Death.',
     driveTargets: [
       'G:\\My Drive\\AAMX\\Dep File\\01_Curriculum_and_Key_Stages\\GCSE (Years 10-11)\\Paper 1 - Medicine Through Time\\Medicine Master Textbook (1. Medieval).pdf',
-      'G:\\My Drive\\TEXTBOOKS\\The History Revision Hub - Master Textbooks\\GCSE Paper 1 - Medicine Through Time Master Textbook (1. Medieval).pdf',
+      'G:\\My Drive\\TEXTBOOKS\\HistoryStep - Master Textbooks\\GCSE Paper 1 - Medicine Through Time Master Textbook (1. Medieval).pdf',
     ],
     milestonesHeading: 'Ten Defining Features & Events of Medieval Medicine (c1250–c1500)',
     milestonesSub: 'Classical humoral orthodoxy, Church control of universities, monastic hospitality, and the Black Death.',
@@ -1135,7 +1135,7 @@ const GCSE_TEXTBOOK_REGISTRY = {
     synopsis: 'Between 1500 and 1700, Humanism, Gutenberg’s printing press, Reformation decline in Church censorship, and the Royal Society sparked an intellectual revolution in anatomy and physiology. Trace how Andreas Vesalius corrected 300+ Galenic errors, William Harvey proved blood circulates like a pump, and Thomas Sydenham classified diseases at the bedside—yet explain why everyday treatment and 1665 Great Plague cures changed so little.',
     driveTargets: [
       'G:\\My Drive\\AAMX\\Dep File\\01_Curriculum_and_Key_Stages\\GCSE (Years 10-11)\\Paper 1 - Medicine Through Time\\Medicine Master Textbook (2. Renaissance).pdf',
-      'G:\\My Drive\\TEXTBOOKS\\The History Revision Hub - Master Textbooks\\GCSE Paper 1 - Medicine Through Time Master Textbook (2. Renaissance).pdf',
+      'G:\\My Drive\\TEXTBOOKS\\HistoryStep - Master Textbooks\\GCSE Paper 1 - Medicine Through Time Master Textbook (2. Renaissance).pdf',
     ],
     milestonesHeading: 'Ten Defining Turning Points of the Medical Renaissance (c1500–c1700)',
     milestonesSub: 'Printing, Vesalius, Dissolution of the Monasteries, Harvey, Sydenham, and the 1665 Great Plague.',
@@ -1200,7 +1200,7 @@ const GCSE_TEXTBOOK_REGISTRY = {
     synopsis: 'Industrialisation packed millions into smoky Victorian slums while science shattered two millennia of humoral medicine. Trace Jenner’s 1796 smallpox vaccine, Pasteur’s 1861 Germ Theory, and Koch’s staining of specific bacteria; follow Nightingale’s pavilion hospitals, Simpson’s chloroform, and Lister’s carbolic antiseptics; and explain how John Snow’s 1854 Broad Street map, Bazalgette’s sewers, and working-class votes ended laissez-faire in the 1875 Public Health Act.',
     driveTargets: [
       'G:\\My Drive\\AAMX\\Dep File\\01_Curriculum_and_Key_Stages\\GCSE (Years 10-11)\\Paper 1 - Medicine Through Time\\Medicine Master Textbook (3. 18th & 19th Century).pdf',
-      'G:\\My Drive\\TEXTBOOKS\\The History Revision Hub - Master Textbooks\\GCSE Paper 1 - Medicine Through Time Master Textbook (3. 18th & 19th Century).pdf',
+      'G:\\My Drive\\TEXTBOOKS\\HistoryStep - Master Textbooks\\GCSE Paper 1 - Medicine Through Time Master Textbook (3. 18th & 19th Century).pdf',
     ],
     milestonesHeading: 'Ten Defining Breakthroughs of 18th–19th Century Medicine (1796–1890)',
     milestonesSub: 'Vaccination, anaesthetics, cholera mapping, Nightingale’s wards, Germ Theory, antiseptics, and the 1875 Act.',
@@ -1265,7 +1265,7 @@ const GCSE_TEXTBOOK_REGISTRY = {
     synopsis: 'Since 1900, big-science teamwork, WWII government funding, and universal state healthcare have doubled British life expectancy. Trace Watson, Crick, Franklin, and Wilkins’s 1953 DNA double helix, lifestyle epidemiology, and CT/MRI diagnostics; follow Ehrlich’s Salvarsan 606, Domagk’s Prontosil, and Fleming, Florey & Chain’s mass-produced Penicillin; and examine Bevan’s 1948 NHS alongside modern surgery and government campaigns against lung cancer.',
     driveTargets: [
       'G:\\My Drive\\AAMX\\Dep File\\01_Curriculum_and_Key_Stages\\GCSE (Years 10-11)\\Paper 1 - Medicine Through Time\\Medicine Master Textbook (4. Modern).pdf',
-      'G:\\My Drive\\TEXTBOOKS\\The History Revision Hub - Master Textbooks\\GCSE Paper 1 - Medicine Through Time Master Textbook (4. Modern).pdf',
+      'G:\\My Drive\\TEXTBOOKS\\HistoryStep - Master Textbooks\\GCSE Paper 1 - Medicine Through Time Master Textbook (4. Modern).pdf',
     ],
     milestonesHeading: 'Ten Defining Breakthroughs of Modern Medicine (1900–Present)',
     milestonesSub: 'Magic bullets, Liberals, Penicillin, the NHS, DNA double helix, keyhole surgery, and lung cancer campaigns.',
@@ -1330,7 +1330,7 @@ const GCSE_TEXTBOOK_REGISTRY = {
     synopsis: 'Anchor your Paper 1 Section A Historic Environment study across all six canonical enquiries. Examine the terrain of Ypres, the Somme, Arras, and Cambrai; mud, lice, trench foot, and trench fever; shrapnel, Brodie helmets, chlorine/phosgene/mustard gas, and gas gangrene; the four-stage RAMC/FANY Chain of Evacuation; the Thomas splint, Carrel-Dakin solution, and Marie Curie’s mobile X-rays; and blood depots at Cambrai, Harvey Cushing’s brain surgery, and Harold Gillies’s plastic reconstruction.',
     driveTargets: [
       'G:\\My Drive\\AAMX\\Dep File\\01_Curriculum_and_Key_Stages\\GCSE (Years 10-11)\\Paper 1 - Medicine Through Time\\Medicine Master Textbook (5. Western Front).pdf',
-      'G:\\My Drive\\TEXTBOOKS\\The History Revision Hub - Master Textbooks\\GCSE Paper 1 - Medicine Through Time Master Textbook (5. Western Front).pdf',
+      'G:\\My Drive\\TEXTBOOKS\\HistoryStep - Master Textbooks\\GCSE Paper 1 - Medicine Through Time Master Textbook (5. Western Front).pdf',
     ],
     milestonesHeading: 'Twelve Defining Developments on the British Western Front (1914–1918)',
     milestonesSub: 'From pre-war X-rays and blood groups to Ypres gas attacks, the Somme, Arras tunnels, and Cambrai’s blood bank.',
@@ -2101,7 +2101,7 @@ const GCSE_TEXTBOOK_REGISTRY = {
     synopsis: 'By early 1917, over five million Russian war casualties, 300% price inflation, and freezing Petrograd bread queues exhausted Romanov autocracy. Trace the eight-day February Revolution and Nicholas II’s abdication, evaluate why the Provisional Government failed alongside the Petrograd Soviet under Dual Control, and examine how Lenin and Trotsky turned the Kornilov Revolt into the October Bolshevik seizure of power.',
     driveTargets: [
       'G:\\My Drive\\AAMX\\Dep File\\01_Curriculum_and_Key_Stages\\GCSE (Years 10-11)\\Paper 3 - Russia and the Soviet Union\\Russia and the Soviet Union Master Textbook (KT1).pdf',
-      'G:\\My Drive\\TEXTBOOKS\\The History Revision Hub - Master Textbooks\\GCSE Paper 3 - Russia and the Soviet Union Master Textbook (KT1).pdf',
+      'G:\\My Drive\\TEXTBOOKS\\HistoryStep - Master Textbooks\\GCSE Paper 3 - Russia and the Soviet Union Master Textbook (KT1).pdf',
     ],
     milestonesHeading: 'Ten Defining Turning Points of Key Topic 1 (1914–1917)',
     milestonesSub: 'From Romanov wartime paralysis and International Women’s Day to Pskov abdication and October.',
@@ -2167,7 +2167,7 @@ const GCSE_TEXTBOOK_REGISTRY = {
     synopsis: 'How did a minority party survive four years of foreign intervention, civil war, and famine? Follow Sovnarkom’s first decrees, the January 1918 closure of the Constituent Assembly, and the punishing Treaty of Brest-Litovsk; examine why Trotsky’s unified Red Army defeated divided White armies amid Cheka Red Terror and War Communism; and evaluate why the 1921 Kronstadt Mutiny forced Lenin into the New Economic Policy alongside literacy campaigns and early social change.',
     driveTargets: [
       'G:\\My Drive\\AAMX\\Dep File\\01_Curriculum_and_Key_Stages\\GCSE (Years 10-11)\\Paper 3 - Russia and the Soviet Union\\Russia and the Soviet Union Master Textbook (KT2).pdf',
-      'G:\\My Drive\\TEXTBOOKS\\The History Revision Hub - Master Textbooks\\GCSE Paper 3 - Russia and the Soviet Union Master Textbook (KT2).pdf',
+      'G:\\My Drive\\TEXTBOOKS\\HistoryStep - Master Textbooks\\GCSE Paper 3 - Russia and the Soviet Union Master Textbook (KT2).pdf',
     ],
     milestonesHeading: 'Ten Defining Turning Points of Key Topic 2 (1917–1924)',
     milestonesSub: 'From Sovnarkom decrees and Civil War victory to Red Terror, Kronstadt, and the NEP.',
@@ -2233,7 +2233,7 @@ const GCSE_TEXTBOOK_REGISTRY = {
     synopsis: 'Trace how General Secretary Joseph Stalin outmanoeuvred Brilliant rivals Trotsky, Zinoviev, Kamenev, and Bukharin between 1924 and 1929—turning patronage, "Socialism in One Country", and the 1928 grain crisis into undisputed personal control. Then examine how Kirov’s 1934 murder unlocked the Great Purges, Moscow Show Trials, Yezhov’s NKVD quotas, Arctic Gulags, Glavlit censorship, Komsomol youth leagues, and the Cult of Stalin.',
     driveTargets: [
       'G:\\My Drive\\AAMX\\Dep File\\01_Curriculum_and_Key_Stages\\GCSE (Years 10-11)\\Paper 3 - Russia and the Soviet Union\\Russia and the Soviet Union Master Textbook (KT3).pdf',
-      'G:\\My Drive\\TEXTBOOKS\\The History Revision Hub - Master Textbooks\\GCSE Paper 3 - Russia and the Soviet Union Master Textbook (KT3).pdf',
+      'G:\\My Drive\\TEXTBOOKS\\HistoryStep - Master Textbooks\\GCSE Paper 3 - Russia and the Soviet Union Master Textbook (KT3).pdf',
     ],
     milestonesHeading: 'Ten Defining Turning Points of Key Topic 3 (1922–1941)',
     milestonesSub: 'From Lenin’s suppressed Testament and Party patronage to Kirov, Show Trials, Gulags, and Stalin’s Cult.',
@@ -2299,7 +2299,7 @@ const GCSE_TEXTBOOK_REGISTRY = {
     synopsis: 'Assess Stalin’s "Great Turn" that forged a heavy-industrial superpower by 1941 at staggering human cost. Follow forced collectivisation, dekulakisation, and the 1932–33 Ukrainian famine; analyse Gosplan’s Three Five-Year Plans, Magnitogorsk, and the Stakhanovite propaganda drive; and weigh clinics and literacy gains against kommunalki overcrowding, women’s "double burden", and ethnic deportations.',
     driveTargets: [
       'G:\\My Drive\\AAMX\\Dep File\\01_Curriculum_and_Key_Stages\\GCSE (Years 10-11)\\Paper 3 - Russia and the Soviet Union\\Russia and the Soviet Union Master Textbook (KT4).pdf',
-      'G:\\My Drive\\TEXTBOOKS\\The History Revision Hub - Master Textbooks\\GCSE Paper 3 - Russia and the Soviet Union Master Textbook (KT4).pdf',
+      'G:\\My Drive\\TEXTBOOKS\\HistoryStep - Master Textbooks\\GCSE Paper 3 - Russia and the Soviet Union Master Textbook (KT4).pdf',
     ],
     milestonesHeading: 'Ten Defining Turning Points of Key Topic 4 (1928–1941)',
     milestonesSub: 'From the Great Turn and Ukrainian Famine to Magnitogorsk, 1936 Family Code, and June 1940 decrees.',

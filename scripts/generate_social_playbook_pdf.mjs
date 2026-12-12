@@ -118,13 +118,13 @@ const html = `<!doctype html>
   <!-- HEADER -->
   <div class="header">
     <div>
-      <div class="sub">The History Revision Hub • Growth &amp; Publishing System</div>
+      <div class="sub">HistoryStep • Growth &amp; Publishing System</div>
       <h1>YouTube &amp; Social Media Rollout Playbook</h1>
     </div>
     <div class="handles">
-      <div><strong>Website:</strong> historyrevisionhub.co.uk</div>
-      <div><strong>YouTube / TikTok / IG / FB:</strong> @TheHistoryRevisionHub</div>
-      <div><strong>Contact:</strong> contact@historyrevisionhub.co.uk</div>
+      <div><strong>Website:</strong> historystep.co.uk</div>
+      <div><strong>YouTube / TikTok / IG / FB:</strong> @historystep</div>
+      <div><strong>Contact:</strong> contact@historystep.co.uk</div>
     </div>
   </div>
 
@@ -228,7 +228,7 @@ const html = `<!doctype html>
       </div>
       <div class="cadence-item">
         <span class="cadence-dot gold">FUNNEL</span>
-        <div>Every YouTube Short links to its matching Quick Story via <strong>Related video</strong>; every video drives to <strong>historyrevisionhub.co.uk</strong>.</div>
+        <div>Every YouTube Short links to its matching Quick Story via <strong>Related video</strong>; every video drives to <strong>historystep.co.uk</strong>.</div>
       </div>
       <div style="background:#fef3c7; border:1px solid #f59e0b; border-radius:7px; padding:7px 9px; margin-top:6px; font-size:8.8px; color:#78350f; line-height:1.4;">
         <strong>Commercial Rule (Already Built In):</strong> Never bake the word <em>"free"</em> into Lessons 2–12 video frames so videos stay evergreen when school licences launch.
@@ -240,7 +240,7 @@ const html = `<!doctype html>
   <div class="metricool">
     <div>
       <h3>One-Time Setup Before Batch 1: Metricool (Free)</h3>
-      <p>Go to <strong>metricool.com</strong> → create a free account → connect your 4 <strong>@TheHistoryRevisionHub</strong> channels (YouTube, TikTok, Instagram Business, Facebook Page). Takes ~5 mins once and unlocks automatic Public cross-posting.</p>
+      <p>Go to <strong>metricool.com</strong> → create a free account → connect your 4 <strong>@historystep</strong> channels (YouTube, TikTok, Instagram Business, Facebook Page). Takes ~5 mins once and unlocks automatic Public cross-posting.</p>
     </div>
     <div>
       <h3>Before Running Your Next Studio TTS Batch</h3>
@@ -260,7 +260,7 @@ const html = `<!doctype html>
     </div>
   </div>
 
-  <div class="footer">The History Revision Hub — Independent UK Educational Publisher • Generated 29 November 2026</div>
+  <div class="footer">HistoryStep — Independent UK Educational Publisher • Generated 29 November 2026</div>
 </body>
 </html>`;
 

@@ -69,7 +69,7 @@ const CSS = `
 `;
 
 function renderFooter(pNum, era) {
-  return `<div class="ms-footer"><span>The History Revision Hub &bull; Teacher Mark Scheme (AQA 8145/2A/B Part ${era.partNum}: ${esc(era.period)}) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page ${pNum} / ${TOTAL_PAGES}</span></div>`;
+  return `<div class="ms-footer"><span>HistoryStep &bull; Teacher Mark Scheme (AQA 8145/2A/B Part ${era.partNum}: ${esc(era.period)}) &bull; Not endorsed by AQA</span><span style="font-weight:900;color:#0f172a;">Page ${pNum} / ${TOTAL_PAGES}</span></div>`;
 }
 
 function renderPage1DiagnosticAndFactors(era) {

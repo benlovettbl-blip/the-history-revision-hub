@@ -11,6 +11,12 @@
  *     whiteboard projection and independent home support).
  */
 
+const {
+  getKs3MuseumExhibitForLesson,
+  getKs3MuseumFieldFindStripCss,
+  renderKs3MuseumFieldFindStrip,
+} = require('./render_ks3_museum_workbook.cjs');
+
 function esc(s) {
   return String(s || '')
     .replace(/&(?!(?:amp|lt|gt|quot|rsquo|ldquo|rdquo|lsquo|ndash|mdash|bull|rarr|#\d+|pound);)/g, '&amp;')
@@ -153,6 +159,7 @@ function getKs3ExtendedWritingRectoCss() {
       font-weight: 800;
       color: #000000;
     }
+    ${getKs3MuseumFieldFindStripCss()}
   `;
 }
 
@@ -160,6 +167,10 @@ function renderKs3ExtendedWritingRecto({
   pageNum,
   totalPages,
   lessonNum,
+  unitId = '',
+  lessonIndex = null,
+  museumExhibit = null,
+  includeMuseumFieldFind = true,
   tariff = 'Extended Disciplinary Writing • KS3',
   question = '',
   notesPages = '',
@@ -168,10 +179,29 @@ function renderKs3ExtendedWritingRecto({
   lineCount = null,
   footerQuip = null,
   renderFooterStrip = null,
+  hubBase = 'https://historystep.co.uk',
 }) {
   const connectives = selectKs3EssayConnectives(question, taskType);
+  const resolvedLessonIdx =
+    typeof lessonIndex === 'number' && Number.isInteger(lessonIndex)
+      ? lessonIndex
+      : Math.max(0, (Number(lessonNum) || 1) - 1);
+  const resolvedExhibit = includeMuseumFieldFind
+    ? museumExhibit || (unitId ? getKs3MuseumExhibitForLesson(unitId, resolvedLessonIdx) : null)
+    : null;
+  const fieldFindHtml = resolvedExhibit
+    ? renderKs3MuseumFieldFindStrip({
+        unitId: unitId || resolvedExhibit.unitId || '',
+        lessonIndex: resolvedLessonIdx,
+        exhibit: resolvedExhibit,
+        hubBase,
+      })
+    : '';
   const qLen = String(question || '').trim().length;
-  const autoLines = qLen <= 88 ? 29 : qLen <= 250 ? 28 : 27;
+  const promptLen = String(resolvedExhibit?.mysteryPrompt || '').trim().length;
+  const baseAutoLines = qLen <= 88 ? 29 : qLen <= 250 ? 28 : 27;
+  const trimForFind = promptLen > 165 ? 6 : 5;
+  const autoLines = fieldFindHtml ? Math.max(18, baseAutoLines - trimForFind) : baseAutoLines;
   const rows = typeof lineCount === 'number' ? lineCount : autoLines;
   const pillLabel = notesPages && labPage
     ? `Use ${notesPages} &amp; Lab p. ${labPage}`
@@ -214,10 +244,11 @@ function renderKs3ExtendedWritingRecto({
           <div class="kew-margin-rule"></div>
           ${linesHtml}
         </div>
+        ${fieldFindHtml}
       </div>
 
       <div>
-        <div class="kew-selfcheck">
+        <div class="kew-selfcheck"${fieldFindHtml ? ' style="border-top: none; padding-top: 2px;"' : ''}>
           <span>Self-Check: &#9744; Clear Opening Point</span>
           <span>&#9744; Precise Dates &amp; Evidence From Notes</span>
           <span>&#9744; Causal Link &amp; Clear Judgement</span>

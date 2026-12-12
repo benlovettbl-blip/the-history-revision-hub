@@ -363,7 +363,7 @@ function buildSowHtml(meta) {
         </div>
 
         <footer class="sow-ftr">
-          <span>The History Revision Hub &bull; ${esc(meta.title)} Teacher Guide &amp; SOW (Staff Copy)</span>
+          <span>HistoryStep &bull; ${esc(meta.title)} Teacher Guide &amp; SOW (Staff Copy)</span>
           <span>Page ${pageNum} of 13</span>
         </footer>
       </div>`;
@@ -403,7 +403,7 @@ function buildSowHtml(meta) {
   <div class="sow-page" data-page="1">
     <div style="background:${meta.accent};color:#ffffff;padding:12px 16px;border-radius:6px;">
       <div style="font-size:7.2pt;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;color:#cbd5e1;" data-department-name="The History Department">
-        <span class="school-brand-target">The History Department</span> &bull; THE HISTORY REVISION HUB &bull; STAFF DELIVERY MANUAL
+        <span class="school-brand-target">The History Department</span> &bull; HISTORYSTEP &bull; STAFF DELIVERY MANUAL
       </div>
       <h1 style="font-size:18pt;font-weight:900;margin:4px 0 2px 0;">${esc(meta.title)}</h1>
       <div style="font-size:9pt;color:#e2e8f0;">Walk-In GCSE Teacher Guide &amp; 12-Enquiry Scheme of Work &bull; ${esc(meta.paperCode)}</div>
@@ -490,7 +490,7 @@ function buildRevisionGuideHtml(meta) {
   const tot = meta.revPages;
 
   const ftr = (n) =>
-    `<footer class="rg-ftr"><span>The History Revision Hub &bull; ${esc(meta.title)} Visual Revision Guide (Independent; Not Endorsed by OCR)</span><span>Page ${n} of ${tot}</span></footer>`;
+    `<footer class="rg-ftr"><span>HistoryStep &bull; ${esc(meta.title)} Visual Revision Guide (Independent; Not Endorsed by OCR)</span><span>Page ${n} of ${tot}</span></footer>`;
 
   // Page 1: Cover + 12-Enquiry Quick Checklist + Exam Tariff Strip
   const p1Rows = lessons
@@ -854,7 +854,7 @@ function buildMasteryPackHtml(meta) {
   const rawUnit = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', `${meta.unitId}.json`), 'utf8'));
   const lessons = (rawUnit.data || rawUnit).lessons || [];
   const ftr = (n) =>
-    `<footer class="mp-ftr"><span>The History Revision Hub &bull; ${esc(meta.title)} Mastery Exam Pack (Independent; Not Endorsed by OCR)</span><span>Page ${n} of 24</span></footer>`;
+    `<footer class="mp-ftr"><span>HistoryStep &bull; ${esc(meta.title)} Mastery Exam Pack (Independent; Not Endorsed by OCR)</span><span>Page ${n} of 24</span></footer>`;
 
   // Assemble 3 distinct full 5-question OCR Section Mock Papers pulling across KT1–KT4
   const mockDefs = [

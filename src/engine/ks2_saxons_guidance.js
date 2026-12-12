@@ -3,7 +3,7 @@
  * Anglo-Saxons & Vikings: Struggle for the Kingdom of England (AD 410–1066) [ks2_anglo_saxons_vikings]
  *
  * Calibrated for Key Stage 2 Primary History with Universal Single-Tier Historian Scaffolding.
- * Strict Institutional Neutrality under 'The History Revision Hub'.
+ * Strict Institutional Neutrality under 'HistoryStep'.
  */
 
 export const KS2_SAXONS_WORKSHEETS_MAP = {

@@ -1,5 +1,5 @@
 /**
- * Standard Cover Engine for GCSE History Revision Hub Workbooks
+ * Standard Cover Engine for GCSE HistoryStep Workbooks
  *
  * Provides unified, mathematically calibrated Master Front & Back Covers
  * guaranteeing:
@@ -95,7 +95,7 @@ function renderStandardFrontCover({
     }
 
     const defaultHubUrl = isEee
-      ? `https://historyrevisionhub.co.uk/?view=lessons&unit=eee&lesson=${
+      ? `https://historystep.co.uk/?view=lessons&unit=eee&lesson=${
           keyTopicNum === 2
             ? 'kt2.1-plots-and-revolts'
             : keyTopicNum === 3
@@ -103,7 +103,7 @@ function renderStandardFrontCover({
               : 'kt1.1-accession-1558'
         }`
       : isGcseColdWar
-        ? `https://historyrevisionhub.co.uk/?view=lessons&unit=gcse_cold_war&lesson=${
+        ? `https://historystep.co.uk/?view=lessons&unit=gcse_cold_war&lesson=${
             keyTopicNum === 2
               ? 'kt2.1-berlin-ultimatum-wall'
               : keyTopicNum === 3
@@ -111,14 +111,14 @@ function renderStandardFrontCover({
                 : 'kt1.1-grand-alliance-conferences'
           }`
         : isAmericanWest
-          ? `https://historyrevisionhub.co.uk/?view=lessons&unit=american_west&lesson=${
+          ? `https://historystep.co.uk/?view=lessons&unit=american_west&lesson=${
               keyTopicNum === 2
                 ? 'lesson_5'
                 : keyTopicNum === 3
                   ? 'lesson_9'
                   : 'lesson_1'
             }`
-          : `https://historyrevisionhub.co.uk/?view=lessons&unit=cme_new&lesson=${
+          : `https://historystep.co.uk/?view=lessons&unit=cme_new&lesson=${
             keyTopicNum === 2
               ? 'kt2.1-water-wars'
               : keyTopicNum === 3
@@ -297,7 +297,7 @@ function renderStandardFrontCover({
       <div style="border-bottom: 2px solid #000000; padding-bottom: 2px;" data-department-name="The History Department">
         <div style="display: flex; justify-content: space-between; align-items: baseline;">
           <span class="school-brand-target" style="font-family: 'Inter', sans-serif; font-size: 10.8pt; font-weight: 900; letter-spacing: 1.8px; text-transform: uppercase; color: #000000;">The History Department</span>
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 800; letter-spacing: 0.4px; text-transform: uppercase; color: #0f172a;">The History Revision Hub &bull; GCSE Pupil Workbook</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 800; letter-spacing: 0.4px; text-transform: uppercase; color: #0f172a;">HistoryStep &bull; GCSE Pupil Workbook</span>
         </div>
         <div style="display: flex; justify-content: space-between; align-items: baseline; margin-top: 1px; border-top: 1px solid #000000; padding-top: 1.5px;">
           <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; letter-spacing: 0.1px; text-transform: uppercase; color: #1e293b;">${paperHeaderLeft}</span>
@@ -685,7 +685,7 @@ function renderStandardFrontCover({
       <div style="border-bottom: 2px solid #000000; padding-bottom: 2px; margin-bottom: 3px;" data-department-name="The History Department">
         <div style="display: flex; justify-content: space-between; align-items: baseline;">
           <span class="school-brand-target" style="font-family: 'Inter', sans-serif; font-size: 11pt; font-weight: 900; letter-spacing: 2px; text-transform: uppercase;">The History Department</span>
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 800; letter-spacing: 1px; text-transform: uppercase;">GCSE History Revision Hub &bull; Pupil Workbook</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 800; letter-spacing: 1px; text-transform: uppercase;">GCSE HistoryStep &bull; Pupil Workbook</span>
         </div>
         <div style="display: flex; justify-content: space-between; align-items: baseline; margin-top: 1px; border-top: 1px solid #000; padding-top: 2px;">
           <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; letter-spacing: 0.5px; text-transform: uppercase; color: #222;">${paperTitle}</span>
@@ -1151,7 +1151,7 @@ function renderStandardFrontCover({
       <div style="border-bottom: 2px solid #000000; padding-bottom: 2px; margin-bottom: 3px;" data-department-name="The History Department">
         <div style="display: flex; justify-content: space-between; align-items: baseline;">
           <span class="school-brand-target" style="font-family: 'Inter', sans-serif; font-size: 11pt; font-weight: 900; letter-spacing: 2px; text-transform: uppercase;">The History Department</span>
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; letter-spacing: 0.6px; text-transform: uppercase;">GCSE History Revision Hub &bull; Pupil Workbook</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; letter-spacing: 0.6px; text-transform: uppercase;">GCSE HistoryStep &bull; Pupil Workbook</span>
         </div>
         <div style="display: flex; justify-content: space-between; align-items: baseline; margin-top: 1px; border-top: 1px solid #000; padding-top: 2px;">
           <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; letter-spacing: 0.3px; text-transform: uppercase; color: #222;">${paperTitle}</span>
@@ -1929,7 +1929,7 @@ function renderKs3FrontCover({
   totalPageCount = 20,
   renderFooterStrip = null,
 }) {
-  const targetHubUrl = hubUrl || `https://historyrevisionhub.co.uk/?unit=${unitId}`;
+  const targetHubUrl = hubUrl || `https://historystep.co.uk/?unit=${unitId}`;
   const qrSvg = microQrSvg || generateQrSvg(targetHubUrl);
   const cleanRange =
     dateRange ||

@@ -1830,7 +1830,10 @@
           "publish_at": "2026-12-31T18:00:00Z",
           "channel": "The History Revision Hub"
         }
-      ]
+      ],
+      "prologue": "In 1890, young Kaiser Wilhelm II dismissed veteran Chancellor Otto von Bismarck to rule Europe’s fastest-growing industrial empire personally. Yet a rigid royal constitution and surging factory cities soon trapped his booming state between aristocratic power and working-class discontent.",
+      "prologue_audio": "/audio/lessons/aqa_germany/lesson_1_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_2",
@@ -3434,7 +3437,10 @@
             "summary": "Moderate SPD clashed violently with radical communists."
           }
         ]
-      }
+      },
+      "prologue": "Crowds cheered in August 1914, yet four years of trench slaughter and a British naval blockade soon left German families starving. By autumn 1918, defeat loomed on the Western Front while admirals secretly ordered one last suicidal fleet sortie.",
+      "prologue_audio": "/audio/lessons/aqa_germany/lesson_2_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_3",
@@ -4835,7 +4841,10 @@
           "publish_at": "2026-12-27T18:00:00Z",
           "channel": "The History Revision Hub"
         }
-      ]
+      ],
+      "prologue": "In August 1919, Germany adopted one of the world’s most democratic constitutions, granting equal votes to men and women over twenty. Born amid a dictated peace treaty and fatal parliamentary flaws, this young republic faced fierce enemies on both left and right.",
+      "prologue_audio": "/audio/lessons/aqa_germany/lesson_3_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_4",
@@ -6444,7 +6453,10 @@
             "summary": "Coalitions still fell often and monarchist Hindenburg sat as President."
           }
         ]
-      }
+      },
+      "prologue": "By late 1923, worthless paper marks and French troops in the Ruhr had pushed Germany to the brink of collapse. When Gustav Stresemann launched a new currency and struck foreign loan deals, lasting recovery still hung on fragile American credit.",
+      "prologue_audio": "/audio/lessons/aqa_germany/lesson_4_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_5",
@@ -7897,7 +7909,10 @@
             "summary": "66 decrees in 1932 taught Germans parliament no longer mattered."
           }
         ]
-      }
+      },
+      "prologue": "In October 1929, the Wall Street Crash triggered a global depression, giving German firms just ninety days to repay vital American loans. As factories shut and banks tottered, millions of desperate voters questioned whether Weimar’s bickering politicians could save them.",
+      "prologue_audio": "/audio/lessons/aqa_germany/lesson_5_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_6",
@@ -9502,7 +9517,10 @@
             "summary": "400,000 brownshirts smashed rivals while impressing anxious citizens."
           }
         ]
-      }
+      },
+      "prologue": "Amid mass joblessness in the early 1930s, Adolf Hitler’s Nazi Party offered angry Germans clear scapegoats and promises of national revival. Yet how an extreme fringe movement turned street intimidation and slick posters into millions of ballots divided the nation.",
+      "prologue_audio": "/audio/lessons/aqa_germany/lesson_6_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_7",
@@ -10920,7 +10938,10 @@
             "summary": "Refused to unite despite holding 221 seats in November 1932."
           }
         ]
-      }
+      },
+      "prologue": "By November 1932, Nazi seats had surged in the Reichstag, yet elderly President Hindenburg still refused to make Adolf Hitler Chancellor. With parliament deadlocked under Franz von Papen’s unpopular cabinet, backstairs intrigues inside Berlin’s elites would soon decide Germany’s fate.",
+      "prologue_audio": "/audio/lessons/aqa_germany/lesson_7_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_8",
@@ -12525,7 +12546,10 @@
             "summary": "Merged President + Chancellor and bound every soldier to the Führer."
           }
         ]
-      }
+      },
+      "prologue": "Six days before the March 1933 election, flames tore through Berlin’s Reichstag parliament building, giving Hitler an instant crisis. Still governing inside a fragile coalition, the new Chancellor seized on fear of a Communist rising to test democracy’s last safeguards.",
+      "prologue_audio": "/audio/lessons/aqa_germany/lesson_8_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_9",
@@ -13939,7 +13963,10 @@
             "summary": "Rationing, forced labour, bombing, and refugees shattered everything."
           }
         ]
-      }
+      },
+      "prologue": "Promising work and bread to six million jobless citizens in 1933, Hitler poured state funds into motorways, labour camps, and rearmament. Yet behind falling unemployment lay a sharp trade-off between workers’ everyday freedoms and preparations for total war.",
+      "prologue_audio": "/audio/lessons/aqa_germany/lesson_9_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_10",
@@ -15538,7 +15565,10 @@
             "summary": "Hitler Youth camps weakened parental authority and encouraged spying."
           }
         ]
-      }
+      },
+      "prologue": "From 1933, Nazi leaders drove women out of senior professions with marriage loans, urging mothers to serve home, kitchen, and church. Yet rapid rearmament soon drained male workers into uniform, threatening the regime’s own strict ideal of family life.",
+      "prologue_audio": "/audio/lessons/aqa_germany/lesson_10_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_11",
@@ -16952,7 +16982,10 @@
             "summary": "Coordinated ministries and railways for industrial extermination camps."
           }
         ]
-      }
+      },
+      "prologue": "Placing false ideas of an Aryan master race at the core of rule, the Nazi state first targeted disabled citizens and minorities from 1933. Soon, street boycotts and harsh racial laws against Germany’s small Jewish community set a far darker course in motion.",
+      "prologue_audio": "/audio/lessons/aqa_germany/lesson_11_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_12",
@@ -18781,7 +18814,10 @@
             "summary": "Edelweiss Pirates and Swing Youth proved indoctrination failed."
           }
         ]
-      }
+      },
+      "prologue": "After 1933, Heinrich Himmler’s black-uniformed SS and the Gestapo secret police turned protective custody and camps into daily dread across Germany. Yet with fewer than thirty thousand secret officers nationwide, terror alone could not silence a modern society without public cooperation.",
+      "prologue_audio": "/audio/lessons/aqa_germany/lesson_12_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     }
   ]
 }

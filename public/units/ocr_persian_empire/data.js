@@ -1728,7 +1728,10 @@ export default {
         "title": "Campaign Map & Tactical Callouts: Anshan to Sardis (559–c.546 BC)",
         "pupil_prompt": "On the unlabelled Near Eastern outline map, trace Cyrus’ path from Anshan to Ecbatana, the Halys River, Pteria, and Sardis. Underneath, write three concise explanations showing why winter speed and Thymbra’s camels defeated Croesus."
       },
-      "enquiry_question": "How did Cyrus overthrow Media and turn Croesus’ Delphic prophecy against Lydia?"
+      "enquiry_question": "How did Cyrus overthrow Media and turn Croesus’ Delphic prophecy against Lydia?",
+      "prologue": "In 559 BC, young Cyrus II inherited the rugged mountain kingdom of Anshan as a minor vassal paying annual tribute to Media’s king Astyages. Quietly uniting restless Persian hill-fighters soon set him on a collision course with both his overlord and wealthy Lydia.",
+      "prologue_audio": "/audio/lessons/ocr_persian_empire/lesson_1_1_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_1_2",
@@ -3124,7 +3127,10 @@ export default {
           }
         ]
       },
-      "enquiry_question": "Was Cyrus a genuine liberator at Babylon or master of royal propaganda?"
+      "enquiry_question": "Was Cyrus a genuine liberator at Babylon or master of royal propaganda?",
+      "prologue": "For ten years before 539 BC, Babylonian King Nabonidus stayed in distant Arabia, neglecting Marduk’s New Year rite and infuriating Esagila’s temple priests. As Cyrus’ Persian army marched toward Babylon’s glazed walls, discontent inside the city raised a lasting question of liberation versus propaganda.",
+      "prologue_audio": "/audio/lessons/ocr_persian_empire/lesson_1_2_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_1_3",
@@ -4515,7 +4521,10 @@ export default {
           }
         ]
       },
-      "enquiry_question": "What do Pasargadae’s gardens and Cyrus’ death reveal about his kingship?"
+      "enquiry_question": "What do Pasargadae’s gardens and Cyrus’ death reveal about his kingship?",
+      "prologue": "Around 546 BC, Greek and Lydian masons began raising airy stone palaces across the grassy plain of Pasargadae to proclaim Cyrus’ new empire. Blending conquered peoples’ styles inside lush gardens projected calm harmony even as frontier campaigns pulled the Great King toward one final battle.",
+      "prologue_audio": "/audio/lessons/ocr_persian_empire/lesson_1_3_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_2_1",
@@ -5863,7 +5872,10 @@ export default {
           }
         ]
       },
-      "enquiry_question": "How did Cambyses II cross the Sinai desert and conquer Egypt?"
+      "enquiry_question": "How did Cambyses II cross the Sinai desert and conquer Egypt?",
+      "prologue": "By 530 BC, Cyrus had absorbed Media, Lydia, and Babylon, leaving grain-rich Egypt under Pharaoh Amasis II as the last rival superpower standing. Invading across the waterless Sinai Desert meant four years of careful diplomacy, coastal fleets, and mercenary secrets before striking Pelusium.",
+      "prologue_audio": "/audio/lessons/ocr_persian_empire/lesson_2_1_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_2_2",
@@ -7287,7 +7299,10 @@ export default {
         ]
       },
       "spine_mode": "thematic",
-      "enquiry_question": "Did Cambyses stab Egypt’s Apis bull, or did priests slander him?"
+      "enquiry_question": "Did Cambyses stab Egypt’s Apis bull, or did priests slander him?",
+      "prologue": "Writing decades later, Herodotus painted Cambyses II in Egypt as a crazed tyrant who burned a pharaoh’s mummy and stabbed Memphis’ sacred Apis calf. Yet desert setbacks and priestly hostility raise sharp doubts over whether Cambyses ruled as a madman or a shrewd pharaoh.",
+      "prologue_audio": "/audio/lessons/ocr_persian_empire/lesson_2_2_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_2_3",
@@ -8680,7 +8695,10 @@ export default {
           }
         ]
       },
-      "enquiry_question": "Did Darius overthrow a Magian impostor in 522 BC or usurp Bardiya?"
+      "enquiry_question": "Did Darius overthrow a Magian impostor in 522 BC or usurp Bardiya?",
+      "prologue": "While Cambyses II lingered three years in Egypt, heralds in March 522 BC proclaimed his younger brother Bardiya Great King across Iran and Babylon. Claiming the real Bardiya had been secretly murdered years earlier sparked a deadly succession crisis whose truth remains fiercely disputed.",
+      "prologue_audio": "/audio/lessons/ocr_persian_empire/lesson_2_3_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_3_1",
@@ -10133,7 +10151,10 @@ export default {
         ]
       },
       "spine_mode": "thematic",
-      "enquiry_question": "How did Darius crush nine revolts and organise a tax-paying superpower?"
+      "enquiry_question": "How did Darius crush nine revolts and organise a tax-paying superpower?",
+      "prologue": "Darius’ palace coup in September 522 BC ignited nine simultaneous rebellions from Elam and Media to twice-revolting Babylon. Fighting nineteen battles in one year merely cleared the ground for turning shattered provinces into a disciplined, tax-paying empire.",
+      "prologue_audio": "/audio/lessons/ocr_persian_empire/lesson_3_1_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_3_2",
@@ -11516,7 +11537,10 @@ export default {
           }
         ]
       },
-      "enquiry_question": "Why did Darius’ empire reach the Danube, and why did Ionia revolt?"
+      "enquiry_question": "Why did Darius’ empire reach the Danube, and why did Ionia revolt?",
+      "prologue": "Having locked down twenty tax-paying satrapies, Darius sent Greek explorers down the Indus and bridge-builders toward the Bosporus and Danube. Yet stretching Persian power from India to Europe’s edge soon stirred fierce resistance among restless Ionian Greek cities.",
+      "prologue_audio": "/audio/lessons/ocr_persian_empire/lesson_3_2_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_3_3",
@@ -12937,7 +12961,10 @@ export default {
           }
         ]
       },
-      "enquiry_question": "Why did citizen hoplites defeat Darius’ expedition on the beach at Marathon?"
+      "enquiry_question": "Why did citizen hoplites defeat Darius’ expedition on the beach at Marathon?",
+      "prologue": "In 492 BC, Persian general Mardonius stunned Greeks by replacing hated Ionian tyrants with democracies before storm-wrecked cliffs off Mount Athos halted his fleet. Two years later, a safer Aegean crossing brought Darius’ expedition straight to the plain of Marathon and Athens’ hoplites.",
+      "prologue_audio": "/audio/lessons/ocr_persian_empire/lesson_3_3_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_4_1",
@@ -14334,7 +14361,10 @@ export default {
         ]
       },
       "spine_mode": "thematic",
-      "enquiry_question": "How did Xerxes secure his throne and assemble Persia’s vast invasion army?"
+      "enquiry_question": "How did Xerxes secure his throne and assemble Persia’s vast invasion army?",
+      "prologue": "Before Darius died in 486 BC, royal custom pitted elder half-brother Artobazanes against Xerxes, born in the purple to Cyrus’ daughter Atossa. Securing the throne first meant crushing furious revolts in Egypt and Babylon before launching a colossal invasion of Greece.",
+      "prologue_audio": "/audio/lessons/ocr_persian_empire/lesson_4_1_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_4_2",
@@ -15755,7 +15785,10 @@ export default {
           }
         ]
       },
-      "enquiry_question": "How did Xerxes bridge the Hellespont, break Thermopylae, and burn Athens?"
+      "enquiry_question": "How did Xerxes bridge the Hellespont, break Thermopylae, and burn Athens?",
+      "prologue": "Four years of canals through Mount Athos and twin ship-bridges across the Hellespont prepared Xerxes’ immense army for Greece in 480 BC. Yet even whipping the stormy straits could not spare Persian forces from determined Greek defenders along narrow mountain passes.",
+      "prologue_audio": "/audio/lessons/ocr_persian_empire/lesson_4_2_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_4_3",
@@ -17193,7 +17226,10 @@ export default {
           }
         ]
       },
-      "enquiry_question": "Did defeat at Salamis break Xerxes, or did Persepolis prove Persian strength?"
+      "enquiry_question": "Did defeat at Salamis break Xerxes, or did Persepolis prove Persian strength?",
+      "prologue": "Watching smoke rise from the Acropolis in September 480 BC, rival Greek captains argued whether to retreat while Queen Artemisia urged Xerxes to avoid battle at sea. One secret night message was about to lure Persia’s fleet into the narrow straits of Salamis.",
+      "prologue_audio": "/audio/lessons/ocr_persian_empire/lesson_4_3_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     }
   ],
   "mock_exams": [

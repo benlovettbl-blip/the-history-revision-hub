@@ -523,9 +523,9 @@ function inspectImage(imgPath, unitKey, unitTitle, lTitle, type, caption, requir
 
   if (!rightsRecord && normPath.endsWith('.svg')) {
     rightsRecord = {
-      artifact_title: 'Original Pedagogical Vector Diagram (The History Revision Hub)',
-      creator: 'The History Revision Hub Studio',
-      repository: 'The History Revision Hub Original IP',
+      artifact_title: 'Original Pedagogical Vector Diagram (HistoryStep)',
+      creator: 'HistoryStep Studio',
+      repository: 'HistoryStep Original IP',
       rights_status: 'Original Hub IP (100% Commercial Cleared)',
       commercial_use_permitted: true,
     };
@@ -621,7 +621,7 @@ function generateGalleryHTML(items) {
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The History Revision Hub • Master Visual Provenance &amp; Archival Audit Gallery</title>
+<title>HistoryStep • Master Visual Provenance &amp; Archival Audit Gallery</title>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 <style>
   :root {
@@ -790,7 +790,7 @@ function generateGalleryHTML(items) {
 <body>
 
 <div class="header-container">
-  <h1><i class="fa-solid fa-building-columns" style="color: var(--accent);"></i> The History Revision Hub • Archival Provenance &amp; AI Diagnostic Portal</h1>
+  <h1><i class="fa-solid fa-building-columns" style="color: var(--accent);"></i> HistoryStep • Archival Provenance &amp; AI Diagnostic Portal</h1>
   <p class="subtitle">Universal Photographic, Cartographic &amp; Primary Evidence Health Register • Standard CDPA 1988 Compliance</p>
 
   <div class="stats-bar">

@@ -1280,7 +1280,7 @@ const KT3_LESSONS = [
         caption:
           'Reference Map: White Tower, Lanfranc’s Cathedrals, New Forest (1079), Domesday Survey (1085–86) & Odo’s 1088 Defeat.',
         provenance:
-          'The History Revision Hub Cartographic Studio (Natural Earth 1:10m GIS vectors).',
+          'HistoryStep Cartographic Studio (Natural Earth 1:10m GIS vectors).',
         question_badge: 'Geographical Synthesis',
         question:
           'Using Reference Map Source E, explain why lands north of the River Tees were omitted from Domesday Book in 1086.',

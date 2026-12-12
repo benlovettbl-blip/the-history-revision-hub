@@ -651,7 +651,7 @@ const unitData = {
   year_group: 'GCSE',
   exam_board: 'AQA',
   specification_file: 'aqa_8145_power_people.json',
-  non_endorsement_notice: 'Independent curriculum materials produced by The History Revision Hub — Not endorsed by AQA.',
+  non_endorsement_notice: 'Independent curriculum materials produced by HistoryStep — Not endorsed by AQA.',
   desc: 'Trace 800 years of challenges to British authority—from Magna Carta, Simon de Montfort, and the Peasants’ Revolt through the English Civil War, American Revolution, Chartism, Abolition, Trade Unions, and Suffragettes to Ford Dagenham, the 1926 General Strike, and the 1981 Brixton Riots & Scarman Report.',
   icon: 'fas fa-landmark',
   color: '#0f172a',

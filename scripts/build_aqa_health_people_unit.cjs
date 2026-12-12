@@ -35,8 +35,8 @@ for (const [file, title, era] of ATLAS_META) {
   PROVENANCE_BY_ASSET[`/images/aqa_health_people/atlas/${file}`] = {
     artifact_title: title,
     date: `2026 (Historical Era: ${era})`,
-    creator: 'The History Revision Hub Cartographic Studio (d3-geo / Natural Earth 1:10m Public Domain Vectors)',
-    repository: 'The History Revision Hub Original IP',
+    creator: 'HistoryStep Cartographic Studio (d3-geo / Natural Earth 1:10m Public Domain Vectors)',
+    repository: 'HistoryStep Original IP',
     accession_id: file,
     rights_status: 'Original Hub Cartographic IP / Natural Earth Public Domain Vectors (Commercial Use Permitted)',
     source_url: 'https://www.naturalearthdata.com/about/terms-of-use/',
@@ -1099,7 +1099,7 @@ function main() {
     exam_board: 'AQA GCSE (9–1) History (8145/2A/A)',
     specification_file: 'aqa_8145_health_people.json',
     non_endorsement_notice:
-      'AQA is a registered trademark of AQA Education. Independent commercial educational resource authored by The History Revision Hub — not endorsed by AQA.',
+      'AQA is a registered trademark of AQA Education. Independent commercial educational resource authored by HistoryStep — not endorsed by AQA.',
     desc: 'From medieval humours, Islamic scholarship, John of Arderne, and the Black Death to Vesalius, Paré, Harvey, Coram, Hunter, Jenner, Simpson, Lister, Pasteur, Koch, Snow, Bazalgette, Fleming, WWII surgery, Beveridge, and the NHS.',
     icon: 'fa-notes-medical',
     color: '#0f284e',

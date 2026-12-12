@@ -100,7 +100,7 @@ function cleanFieldText(str) {
     .replace(/#(\d+)/g, '$1')
     .replace(/\s+#\s*/g, ' ')
     .replace(/Historical Note \d+:?\s*/gi, '')
-    .replace(new RegExp(['Meon', 'cross'].join(''), 'gi'), 'The History Revision Hub')
+    .replace(new RegExp(['Meon', 'cross'].join(''), 'gi'), 'HistoryStep')
     .replace(/\s+/g, ' ')
     .trim();
 }
@@ -368,7 +368,7 @@ async function callGeminiJson(apiKey, prompt, schema) {
 }
 
 async function rewriteArchetypeBatch(apiKey, batchItems) {
-  const prompt = `You are the Chief Historian and Senior Curriculum Editor for The History Revision Hub (a British school history platform for ages 10–16).
+  const prompt = `You are the Chief Historian and Senior Curriculum Editor for HistoryStep (a British school history platform for ages 10–16).
 
 Many Callsigns below are NOT a single anonymous person — some are historical roles, resistance movements, military units, inventions/breakthroughs, historical events, Greek deities, or famous nicknames of real people. Pupils noticed a few older bios felt odd because they read like an unnamed individual when the Callsign is actually a movement, ship, object, or myth.
 
@@ -397,7 +397,7 @@ ${JSON.stringify(batchItems, null, 2)}`;
 }
 
 async function authorPersonMicroBatch(apiKey, batchItems) {
-  const prompt = `You are the British Studio Historian for The History Revision Hub (ages 10–16).
+  const prompt = `You are the British Studio Historian for HistoryStep (ages 10–16).
 
 Write a crisp, engaging spoken \`microIntro\` for each of the following ${batchItems.length} Historical Callsigns.
 

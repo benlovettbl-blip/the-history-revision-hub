@@ -11,7 +11,7 @@
  * - Page 3:  Master Chronological Milestone Spine (10–12 defining causal turning points & historical dominoes with paragraph cross-references)
  * - Pages 4–11: 4 Canonical Enquiries across 4 flat double-page spreads (Verso Part I + Recto Part II: 100% pure narrative, 11.6pt–12.2pt Lora serif)
  * - Page 12: Master 40-Question Knowledge Retrieval Quiz Back Cover (4 enquiry cards x 10 recall questions, zero answers printed)
- * - 100% Institutional Neutrality (strictly "The History Revision Hub", zero school names)
+ * - 100% Institutional Neutrality (strictly "HistoryStep", zero school names)
  * - Automated in-browser auto-fit engines:
  *   * autoFitCoverBlurb()
  *   * autoFitCoverEnquiries()
@@ -2077,7 +2077,7 @@ async function buildPublisherTextbookHtml(targetKt = 'kt1') {
     <div class="a4-page front-cover textbook-page" data-page="1" id="page-1">
       
       <div class="cover-top-masthead">
-        <span>THE HISTORY REVISION HUB &bull; MASTER CURRICULUM SERIES</span>
+        <span>HISTORYSTEP &bull; MASTER CURRICULUM SERIES</span>
         <span>KEY STAGE 4 &bull; PEARSON EDEXCEL GCSE (9&ndash;1) OPTION 33</span>
       </div>
 
@@ -2123,7 +2123,7 @@ async function buildPublisherTextbookHtml(targetKt = 'kt1') {
       </div>
 
       <div class="cover-footer-meta">
-        <span>The History Revision Hub &bull; Disciplinary History Textbook Standard</span>
+        <span>HistoryStep &bull; Disciplinary History Textbook Standard</span>
         <span>Pearson Edexcel GCSE (9&ndash;1) Option 33 &bull; 12-Page Saddle-Stitch Edition</span>
       </div>
 
@@ -2194,7 +2194,7 @@ async function buildPublisherTextbookHtml(targetKt = 'kt1') {
       </div>
 
       <footer class="page-running-footer">
-        <span>The History Revision Hub &bull; Pearson Edexcel GCSE Option 33 &bull; Key Topic ${ktNum} Official Syllabus</span>
+        <span>HistoryStep &bull; Pearson Edexcel GCSE Option 33 &bull; Key Topic ${ktNum} Official Syllabus</span>
         <span class="page-num">2</span>
       </footer>
 
@@ -2258,7 +2258,7 @@ async function buildPublisherTextbookHtml(targetKt = 'kt1') {
       </div>
 
       <footer class="page-running-footer">
-        <span>The History Revision Hub &bull; GCSE Option 33: The USA, 1954&ndash;1975 &bull; Key Topic ${ktNum} Master Revision</span>
+        <span>HistoryStep &bull; GCSE Option 33: The USA, 1954&ndash;1975 &bull; Key Topic ${ktNum} Master Revision</span>
         <span class="page-num">12</span>
       </footer>
 

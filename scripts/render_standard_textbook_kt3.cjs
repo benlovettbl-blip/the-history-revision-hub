@@ -1,5 +1,5 @@
 /**
- * History Revision Hub — Publisher-Level Standard Textbook Engine
+ * HistoryStep — Publisher-Level Standard Textbook Engine
  *
  * Target: units/cme_new (Key Topic 3: The Search for Peace, 1974–1995)
  * Output: public/pdfs/cme_new_textbook_KT3.pdf
@@ -159,7 +159,7 @@ async function buildPublisherTextbookHtmlKT3() {
   const coverBase64 = getBase64Image('images/oslo_handshake.jpg');
 
   // Generate high-contrast QR Code for Key Topic 3 interactive quiz & flashcards
-  const quizUrl = 'https://historyrevisionhub.co.uk/?unit=cme_new&quiz=true&lesson=10';
+  const quizUrl = 'https://historystep.co.uk/?unit=cme_new&quiz=true&lesson=10';
   const qrDataUrl = await QRCode.toDataURL(quizUrl, {
     width: 140,
     margin: 1,
@@ -908,7 +908,7 @@ async function buildPublisherTextbookHtmlKT3() {
       <div style="border-bottom: 2px solid #000000; padding-bottom: 2px; margin-bottom: 4px;" data-department-name="The History Department">
         <div style="display: flex; justify-content: space-between; align-items: baseline;">
           <span class="school-brand-target" style="font-family: 'Inter', sans-serif; font-size: 11pt; font-weight: 900; letter-spacing: 2px; text-transform: uppercase;">The History Department</span>
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; letter-spacing: 1px; text-transform: uppercase;">GCSE History Revision Hub &bull; Course Textbook</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; letter-spacing: 1px; text-transform: uppercase;">GCSE HistoryStep &bull; Course Textbook</span>
         </div>
         <div style="display: flex; justify-content: space-between; align-items: baseline; margin-top: 1px; border-top: 1px solid #000; padding-top: 2px;">
           <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 800; letter-spacing: 0.5px; text-transform: uppercase; color: #222;">
@@ -1254,7 +1254,7 @@ async function buildPublisherTextbookHtmlKT3() {
     </div>
 
     <div class="running-footer">
-      <span>The History Revision Hub &bull; GCSE History Student Textbook</span>
+      <span>HistoryStep &bull; GCSE History Student Textbook</span>
       <span>Page 2 of 12</span>
     </div>
   </div>
@@ -1393,7 +1393,7 @@ async function buildPublisherTextbookHtmlKT3() {
     </div>
 
     <div class="running-footer">
-      <span>The History Revision Hub &bull; GCSE History Student Textbook</span>
+      <span>HistoryStep &bull; GCSE History Student Textbook</span>
       <span>Page 3 of 12</span>
     </div>
   </div>
@@ -1510,7 +1510,7 @@ async function buildPublisherTextbookHtmlKT3() {
     </div>
 
     <div class="running-footer">
-      <span>The History Revision Hub &bull; GCSE History Student Textbook</span>
+      <span>HistoryStep &bull; GCSE History Student Textbook</span>
       <span>Page 4 of 12</span>
     </div>
   </div>
@@ -1635,7 +1635,7 @@ async function buildPublisherTextbookHtmlKT3() {
     </div>
 
     <div class="running-footer">
-      <span>The History Revision Hub &bull; GCSE History Student Textbook</span>
+      <span>HistoryStep &bull; GCSE History Student Textbook</span>
       <span>Page 5 of 12</span>
     </div>
   </div>
@@ -1749,7 +1749,7 @@ async function buildPublisherTextbookHtmlKT3() {
     </div>
 
     <div class="running-footer">
-      <span>The History Revision Hub &bull; GCSE History Student Textbook</span>
+      <span>HistoryStep &bull; GCSE History Student Textbook</span>
       <span>Page 6 of 12</span>
     </div>
   </div>
@@ -1895,7 +1895,7 @@ async function buildPublisherTextbookHtmlKT3() {
     </div>
 
     <div class="running-footer">
-      <span>The History Revision Hub &bull; GCSE History Student Textbook</span>
+      <span>HistoryStep &bull; GCSE History Student Textbook</span>
       <span>Page 7 of 12</span>
     </div>
   </div>
@@ -1980,7 +1980,7 @@ async function buildPublisherTextbookHtmlKT3() {
           The cycle of grassroots civil disobedience, Israeli military retaliation, and shifting international public opinion forced both Israeli and Palestinian leaders toward the negotiating table.
         </div>
         <div class="archival-footer">
-          <span>The History Revision Hub Archival Diagrams</span>
+          <span>HistoryStep Archival Diagrams</span>
           <span>Middle East Peace Process Analysis</span>
         </div>
       </div>
@@ -2009,7 +2009,7 @@ async function buildPublisherTextbookHtmlKT3() {
     </div>
 
     <div class="running-footer">
-      <span>The History Revision Hub &bull; GCSE History Student Textbook</span>
+      <span>HistoryStep &bull; GCSE History Student Textbook</span>
       <span>Page 8 of 12</span>
     </div>
   </div>
@@ -2153,7 +2153,7 @@ async function buildPublisherTextbookHtmlKT3() {
     </div>
 
     <div class="running-footer">
-      <span>The History Revision Hub &bull; GCSE History Student Textbook</span>
+      <span>HistoryStep &bull; GCSE History Student Textbook</span>
       <span>Page 9 of 12</span>
     </div>
   </div>
@@ -2267,7 +2267,7 @@ async function buildPublisherTextbookHtmlKT3() {
     </div>
 
     <div class="running-footer">
-      <span>The History Revision Hub &bull; GCSE History Student Textbook</span>
+      <span>HistoryStep &bull; GCSE History Student Textbook</span>
       <span>Page 10 of 12</span>
     </div>
   </div>
@@ -2402,7 +2402,7 @@ async function buildPublisherTextbookHtmlKT3() {
     </div>
 
     <div class="running-footer">
-      <span>The History Revision Hub &bull; GCSE History Student Textbook</span>
+      <span>HistoryStep &bull; GCSE History Student Textbook</span>
       <span>Page 11 of 12</span>
     </div>
   </div>
@@ -2417,7 +2417,7 @@ async function buildPublisherTextbookHtmlKT3() {
       <div style="border-bottom: 2px solid #000000; padding-bottom: 2px; margin-bottom: 4px;" data-department-name="The History Department">
         <div style="display: flex; justify-content: space-between; align-items: baseline;">
           <span class="school-brand-target" style="font-family: 'Inter', sans-serif; font-size: 11pt; font-weight: 900; letter-spacing: 2px; text-transform: uppercase;">The History Department</span>
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; letter-spacing: 1px; text-transform: uppercase;">GCSE History Revision Hub &bull; Specification Review</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; letter-spacing: 1px; text-transform: uppercase;">GCSE HistoryStep &bull; Specification Review</span>
         </div>
         <div style="display: flex; justify-content: space-between; align-items: baseline; margin-top: 1px; border-top: 1px solid #000; padding-top: 2px;">
           <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 800; letter-spacing: 0.5px; text-transform: uppercase; color: #222;">

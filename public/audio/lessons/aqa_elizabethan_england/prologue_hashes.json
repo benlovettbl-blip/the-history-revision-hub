@@ -1,0 +1,135 @@
+{
+  "version": 1,
+  "clips": {
+    "lesson_1_prologue": {
+      "hash": "dfc94569dc05d0fe",
+      "textHash": "dfc94569dc05d0fe",
+      "bytes": 110016,
+      "voiceKey": "male_historian",
+      "voice": "en-GB-RyanNeural",
+      "badge": "Cold-Open · Historian",
+      "engine": "edge-neural",
+      "updatedAt": "2026-12-12T11:23:18.593Z"
+    },
+    "lesson_2_prologue": {
+      "hash": "dd5c4beb7a2892af",
+      "textHash": "dd5c4beb7a2892af",
+      "bytes": 109152,
+      "voiceKey": "male_historian",
+      "voice": "en-GB-RyanNeural",
+      "badge": "Cold-Open · Historian",
+      "engine": "edge-neural",
+      "updatedAt": "2026-12-12T11:23:18.593Z"
+    },
+    "lesson_3_prologue": {
+      "hash": "f3b84dd1d9d4e4ab",
+      "textHash": "f3b84dd1d9d4e4ab",
+      "bytes": 104544,
+      "voiceKey": "male_historian",
+      "voice": "en-GB-RyanNeural",
+      "badge": "Cold-Open · Historian",
+      "engine": "edge-neural",
+      "updatedAt": "2026-12-12T11:23:18.593Z"
+    },
+    "lesson_4_prologue": {
+      "hash": "e0604e18ab6c8068",
+      "textHash": "e0604e18ab6c8068",
+      "bytes": 111888,
+      "voiceKey": "male_historian",
+      "voice": "en-GB-RyanNeural",
+      "badge": "Cold-Open · Historian",
+      "engine": "edge-neural",
+      "updatedAt": "2026-12-12T11:23:18.594Z"
+    },
+    "lesson_5_prologue": {
+      "hash": "8a3f6834fc8be794",
+      "textHash": "8a3f6834fc8be794",
+      "bytes": 110160,
+      "voiceKey": "male_historian",
+      "voice": "en-GB-RyanNeural",
+      "badge": "Cold-Open · Historian",
+      "engine": "edge-neural",
+      "updatedAt": "2026-12-12T11:23:18.594Z"
+    },
+    "lesson_6_prologue": {
+      "hash": "c45102ee8c8d94ed",
+      "textHash": "c45102ee8c8d94ed",
+      "bytes": 118656,
+      "voiceKey": "male_historian",
+      "voice": "en-GB-RyanNeural",
+      "badge": "Cold-Open · Historian",
+      "engine": "edge-neural",
+      "updatedAt": "2026-12-12T11:23:18.594Z"
+    },
+    "lesson_7_prologue": {
+      "hash": "8432ed0395fa10cf",
+      "textHash": "8432ed0395fa10cf",
+      "bytes": 112752,
+      "voiceKey": "male_historian",
+      "voice": "en-GB-RyanNeural",
+      "badge": "Cold-Open · Historian",
+      "engine": "edge-neural",
+      "updatedAt": "2026-12-12T11:23:18.594Z"
+    },
+    "lesson_8_prologue": {
+      "hash": "eeaa4d1a38fc7c8c",
+      "textHash": "eeaa4d1a38fc7c8c",
+      "bytes": 120528,
+      "voiceKey": "male_historian",
+      "voice": "en-GB-RyanNeural",
+      "badge": "Cold-Open · Historian",
+      "engine": "edge-neural",
+      "updatedAt": "2026-12-12T11:23:18.594Z"
+    },
+    "lesson_9_prologue": {
+      "hash": "08e2803f6c7e085b",
+      "textHash": "08e2803f6c7e085b",
+      "bytes": 112752,
+      "voiceKey": "male_historian",
+      "voice": "en-GB-RyanNeural",
+      "badge": "Cold-Open · Historian",
+      "engine": "edge-neural",
+      "updatedAt": "2026-12-12T11:23:18.594Z"
+    },
+    "lesson_10_prologue": {
+      "hash": "078be6a569ba37af",
+      "textHash": "078be6a569ba37af",
+      "bytes": 104976,
+      "voiceKey": "male_historian",
+      "voice": "en-GB-RyanNeural",
+      "badge": "Cold-Open · Historian",
+      "engine": "edge-neural",
+      "updatedAt": "2026-12-12T11:23:18.594Z"
+    },
+    "lesson_11_prologue": {
+      "hash": "266f60c459a4c72d",
+      "textHash": "266f60c459a4c72d",
+      "bytes": 111312,
+      "voiceKey": "male_historian",
+      "voice": "en-GB-RyanNeural",
+      "badge": "Cold-Open · Historian",
+      "engine": "edge-neural",
+      "updatedAt": "2026-12-12T11:23:18.594Z"
+    },
+    "lesson_12_prologue": {
+      "hash": "0c4bc821fbb5945b",
+      "textHash": "0c4bc821fbb5945b",
+      "bytes": 118224,
+      "voiceKey": "male_historian",
+      "voice": "en-GB-RyanNeural",
+      "badge": "Cold-Open · Historian",
+      "engine": "edge-neural",
+      "updatedAt": "2026-12-12T11:23:18.594Z"
+    },
+    "lesson_13_prologue": {
+      "hash": "37c0581af62a1d7a",
+      "textHash": "37c0581af62a1d7a",
+      "bytes": 120672,
+      "voiceKey": "male_historian",
+      "voice": "en-GB-RyanNeural",
+      "badge": "Cold-Open · Historian",
+      "engine": "edge-neural",
+      "updatedAt": "2026-12-12T11:23:18.594Z"
+    }
+  }
+}

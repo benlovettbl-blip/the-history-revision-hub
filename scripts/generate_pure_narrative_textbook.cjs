@@ -12,7 +12,7 @@
  * - Explicit paragraph referencing [1.1] to [5.5] matching pupil workbook citations
  * - Front cover: Rich architectural layout (80x64mm hero plate, 2-para overview, 5-enquiry syllabus box with locators, core concepts strip)
  * - Back cover: 5-Card Master Knowledge Retrieval Quiz (Cards 1–4 for Enquiries 1–4, Card 5 full-width for compound Enquiry 5; 60 canonical questions, 0 answers)
- * - Strict institutional neutrality (strictly "The History Revision Hub")
+ * - Strict institutional neutrality (strictly "HistoryStep")
  * - Automated Puppeteer audit (0px overflow, < 25px footer void, >= 95% utilization)
  * - Turnkey PDF and HTML compilation
  *
@@ -311,7 +311,7 @@ async function main() {
   const target = args[0] || 'medieval_england';
 
   console.log('=============================================================');
-  console.log('📚 THE HISTORY REVISION HUB — TEXTBOOK AUTOMATION ENGINE');
+  console.log('📚 HISTORYSTEP — TEXTBOOK AUTOMATION ENGINE');
   console.log('=============================================================');
 
   if (target === 'all') {

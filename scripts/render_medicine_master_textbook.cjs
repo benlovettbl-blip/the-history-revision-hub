@@ -13,7 +13,7 @@
  *   * 18th & 19th Century (c1700–c1900) — 12 Pages (3 folded A3 sheets)
  *   * Modern Britain (c1900–present) — 12 Pages (3 folded A3 sheets)
  *   * The Western Front (1914–1918) — 16 Pages (4 folded A3 sheets)
- * - 100% Institutional Neutrality (strictly "The History Revision Hub", zero school names)
+ * - 100% Institutional Neutrality (strictly "HistoryStep", zero school names)
  * - In-browser typography calibration engine (0px overflow, < 25px footer void, >= 95% utilization)
  *
  * Usage:
@@ -298,7 +298,7 @@ function extractDateFromParen(title) {
     <!-- ENQUIRY ${lIdx + 1}: VERSO (PAGE ${versoPageNum}) -->
     <div class="page spread-page verso-page" id="page-${versoPageNum}" data-page="${versoPageNum}">
       <header class="running-header">
-        <span class="header-unit">The History Revision Hub &bull; GCSE Master Series &bull; ${eraMeta.title}</span>
+        <span class="header-unit">HistoryStep &bull; GCSE Master Series &bull; ${eraMeta.title}</span>
         <span class="header-enquiry">Enquiry 0${lIdx + 1} &bull; Part I</span>
       </header>
 
@@ -350,7 +350,7 @@ function extractDateFromParen(title) {
 
       <footer class="page-footer">
         <span class="footer-left">Page ${versoPageNum} &bull; Enquiry 0${lIdx + 1}: ${shortTitle}</span>
-        <span class="footer-mid">The History Revision Hub &bull; GCSE Master Textbook Standard</span>
+        <span class="footer-mid">HistoryStep &bull; GCSE Master Textbook Standard</span>
         <span class="footer-right">Paper 1 Option 11</span>
       </footer>
     </div>
@@ -358,7 +358,7 @@ function extractDateFromParen(title) {
     <!-- ENQUIRY ${lIdx + 1}: RECTO (PAGE ${rectoPageNum}) -->
     <div class="page spread-page recto-page" id="page-${rectoPageNum}" data-page="${rectoPageNum}">
       <header class="running-header">
-        <span class="header-unit">The History Revision Hub &bull; GCSE Master Series &bull; ${eraMeta.title}</span>
+        <span class="header-unit">HistoryStep &bull; GCSE Master Series &bull; ${eraMeta.title}</span>
         <span class="header-enquiry">Enquiry 0${lIdx + 1} &bull; Part II</span>
       </header>
 
@@ -413,7 +413,7 @@ function extractDateFromParen(title) {
 
       <footer class="page-footer">
         <span class="footer-left">Page ${rectoPageNum} &bull; Enquiry 0${lIdx + 1}: Turning Points &amp; Outcomes</span>
-        <span class="footer-mid">The History Revision Hub &bull; GCSE Master Textbook Standard</span>
+        <span class="footer-mid">HistoryStep &bull; GCSE Master Textbook Standard</span>
         <span class="footer-right">Paper 1 Option 11</span>
       </footer>
     </div>
@@ -450,7 +450,7 @@ function extractDateFromParen(title) {
     <!-- PAGE 2: MASTER CHRONOLOGICAL MILESTONE SPINE -->
     <div class="page spine-page" id="page-2" data-page="2">
       <header class="running-header">
-        <span class="header-unit">The History Revision Hub &bull; GCSE Master Series &bull; ${eraMeta.title}</span>
+        <span class="header-unit">HistoryStep &bull; GCSE Master Series &bull; ${eraMeta.title}</span>
         <span class="header-enquiry">Chronological Milestone Spine &bull; 1914–1918</span>
       </header>
 
@@ -466,7 +466,7 @@ function extractDateFromParen(title) {
 
       <footer class="page-footer">
         <span class="footer-left">Page 2 &bull; Chronological Milestone Spine</span>
-        <span class="footer-mid">The History Revision Hub &bull; GCSE Master Textbook Standard</span>
+        <span class="footer-mid">HistoryStep &bull; GCSE Master Textbook Standard</span>
         <span class="footer-right">1914–1918</span>
       </footer>
     </div>
@@ -479,7 +479,7 @@ function extractDateFromParen(title) {
     <!-- PAGE 15: HISTORIC ENVIRONMENT ANATOMY & EVACUATION ATLAS -->
     <div class="page atlas-page" id="page-15" data-page="15">
       <header class="running-header">
-        <span class="header-unit">The History Revision Hub &bull; GCSE Master Series &bull; ${eraMeta.title}</span>
+        <span class="header-unit">HistoryStep &bull; GCSE Master Series &bull; ${eraMeta.title}</span>
         <span class="header-enquiry">Historic Environment Anatomy &bull; Evacuation &amp; Terrain</span>
       </header>
 
@@ -531,7 +531,7 @@ function extractDateFromParen(title) {
 
       <footer class="page-footer">
         <span class="footer-left">Page 15 &bull; Historic Environment Anatomy &amp; Evacuation Atlas</span>
-        <span class="footer-mid">The History Revision Hub &bull; GCSE Master Textbook Standard</span>
+        <span class="footer-mid">HistoryStep &bull; GCSE Master Textbook Standard</span>
         <span class="footer-right">The Western Front</span>
       </footer>
     </div>
@@ -711,7 +711,7 @@ function extractDateFromParen(title) {
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>The History Revision Hub &bull; ${eraMeta.title} (${eraMeta.period}) Master Textbook</title>
+  <title>HistoryStep &bull; ${eraMeta.title} (${eraMeta.period}) Master Textbook</title>
   <link rel="stylesheet" href="/fonts/editorial-fonts.css">
   <style>
     *, *:before, *:after { box-sizing: border-box; }
@@ -1798,7 +1798,7 @@ function extractDateFromParen(title) {
   <div class="page cover-page" id="page-1" data-page="1">
     <div>
       <header class="cover-top-masthead">
-        <span class="masthead-title">The History Revision Hub</span>
+        <span class="masthead-title">HistoryStep</span>
         <span class="masthead-badge">Master Curriculum Series &bull; KS4 GCSE</span>
       </header>
 
@@ -1848,7 +1848,7 @@ function extractDateFromParen(title) {
 
     <footer class="cover-footer">
       <span>Page 1 &bull; Course Specification &amp; Enquiry Directory</span>
-      <span>The History Revision Hub &bull; GCSE Master Textbook Series</span>
+      <span>HistoryStep &bull; GCSE Master Textbook Series</span>
       <span>${totalPages} Pages &bull; Saddle-Stitch</span>
     </footer>
   </div>
@@ -1864,7 +1864,7 @@ function extractDateFromParen(title) {
   =========================================== -->
   <div class="page quiz-page" id="page-${totalPages}" data-page="${totalPages}">
     <header class="quiz-masthead">
-      <span class="masthead-title" style="font-size: 8.5pt;">The History Revision Hub</span>
+      <span class="masthead-title" style="font-size: 8.5pt;">HistoryStep</span>
       <span class="masthead-badge">Master Retrieval Engine</span>
     </header>
 
@@ -1883,7 +1883,7 @@ function extractDateFromParen(title) {
 
     <footer class="page-footer">
       <span class="footer-left">Page ${totalPages} &bull; Master Knowledge Retrieval Quiz</span>
-      <span class="footer-mid">The History Revision Hub &bull; GCSE Master Textbook Standard</span>
+      <span class="footer-mid">HistoryStep &bull; GCSE Master Textbook Standard</span>
       <span class="footer-right">Paper 1 Option 11</span>
     </footer>
   </div>

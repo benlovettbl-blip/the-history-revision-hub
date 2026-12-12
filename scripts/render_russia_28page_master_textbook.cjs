@@ -775,7 +775,7 @@ function buildRussiaTextbookHtml() {
 <body>
   <div class="a4-page front-cover" id="page-1" data-page="1" data-department-name="The History Department">
     <header class="cover-top-masthead">
-      <span class="masthead-title"><span class="school-brand-target">The History Department</span> &bull; THE HISTORY REVISION HUB</span>
+      <span class="masthead-title"><span class="school-brand-target">The History Department</span> &bull; HISTORYSTEP</span>
       <span class="masthead-badge">KEY STAGE 4 &bull; PEARSON EDEXCEL GCSE OPTION 30</span>
     </header>
     <div class="cover-title-group">
@@ -812,14 +812,14 @@ function buildRussiaTextbookHtml() {
     </div>
     <footer class="cover-footer-meta">
       <span>Page 1 &bull; Cover</span>
-      <span>The History Revision Hub &bull; Option 30</span>
+      <span>HistoryStep &bull; Option 30</span>
       <span>Spec Directory &bull; p. 2</span>
     </footer>
   </div>
 
   <div class="a4-page inside-cover-page" id="page-2" data-page="2">
     <header class="page-running-header">
-      <span class="header-left">THE HISTORY REVISION HUB &bull; MASTER CURRICULUM SERIES</span>
+      <span class="header-left">HISTORYSTEP &bull; MASTER CURRICULUM SERIES</span>
       <span class="header-center">PEARSON EDEXCEL GCSE (9–1) HISTORY &bull; OPTION 30</span>
       <span class="header-right">INSIDE FRONT COVER &bull; PAGE 2</span>
     </header>
@@ -839,7 +839,7 @@ function buildRussiaTextbookHtml() {
 
   <div class="a4-page spine-page" id="page-3" data-page="3">
     <header class="page-running-header">
-      <span class="header-left">THE HISTORY REVISION HUB &bull; MASTER CURRICULUM SERIES</span>
+      <span class="header-left">HISTORYSTEP &bull; MASTER CURRICULUM SERIES</span>
       <span class="header-center">PEARSON EDEXCEL GCSE (9–1) HISTORY &bull; OPTION 30</span>
       <span class="header-right">CHRONOLOGICAL SPINE &bull; PAGE 3</span>
     </header>

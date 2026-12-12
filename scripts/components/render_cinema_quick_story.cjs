@@ -269,7 +269,7 @@ function renderCinemaQuickStoryHtml(unitId, courseFooterTitle, sheet, cinemaLess
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="icon" type="image/svg+xml" href="/icon-192.svg" />
-  <title>${escHtml(sheet.ktBadge)}: ${escHtml(cleanTopicTitle)} | The History Revision Hub</title>
+  <title>${escHtml(sheet.ktBadge)}: ${escHtml(cleanTopicTitle)} | HistoryStep</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
@@ -932,7 +932,7 @@ function renderCinemaQuickStoryHtml(unitId, courseFooterTitle, sheet, cinemaLess
 
     const isLocalHost = typeof location !== 'undefined' && (location.hostname === 'localhost' || location.hostname === '127.0.0.1');
     const audioUrl = !isLocalHost && String(TOUR_DATA.audio || '').startsWith('/audio/')
-      ? 'https://media.historyrevisionhub.co.uk' + TOUR_DATA.audio
+      ? 'https://media.historystep.co.uk' + TOUR_DATA.audio
       : TOUR_DATA.audio;
 
     const audio = new Audio(audioUrl);

@@ -1,5 +1,5 @@
 /**
- * History Revision Hub — Publisher-Level Standard Textbook Engine
+ * HistoryStep — Publisher-Level Standard Textbook Engine
  *
  * Target: units/great_war (KS3: Causes of the Great War, 1871–1914)
  * Output: public/pdfs/great_war_textbook.pdf
@@ -1160,32 +1160,32 @@ async function buildPublisherTextbookHtmlGreatWar() {
     {
       num: 'Lesson 1',
       title: 'Imperial Rivalry & Alsace',
-      url: 'https://historyrevisionhub.co.uk/?unit=great_war&lesson=0',
+      url: 'https://historystep.co.uk/?unit=great_war&lesson=0',
     },
     {
       num: 'Lesson 2',
       title: 'The Alliance System',
-      url: 'https://historyrevisionhub.co.uk/?unit=great_war&lesson=1',
+      url: 'https://historystep.co.uk/?unit=great_war&lesson=1',
     },
     {
       num: 'Lesson 3',
       title: 'Naval Race & Arms Race',
-      url: 'https://historyrevisionhub.co.uk/?unit=great_war&lesson=2',
+      url: 'https://historystep.co.uk/?unit=great_war&lesson=2',
     },
     {
       num: 'Lesson 4',
       title: 'The Moroccan Crises',
-      url: 'https://historyrevisionhub.co.uk/?unit=great_war&lesson=3',
+      url: 'https://historystep.co.uk/?unit=great_war&lesson=3',
     },
     {
       num: 'Lesson 5',
       title: 'Balkan Powder Keg',
-      url: 'https://historyrevisionhub.co.uk/?unit=great_war&lesson=4',
+      url: 'https://historystep.co.uk/?unit=great_war&lesson=4',
     },
     {
       num: 'Lesson 6',
       title: 'July Crisis & Assassination',
-      url: 'https://historyrevisionhub.co.uk/?unit=great_war&lesson=5',
+      url: 'https://historystep.co.uk/?unit=great_war&lesson=5',
     },
   ];
 
@@ -2295,7 +2295,7 @@ async function buildPublisherTextbookHtmlGreatWar() {
       </table>
 
       <div class="cover-footer">
-        <span>The History Revision Hub &bull; Student Textbook Edition</span>
+        <span>HistoryStep &bull; Student Textbook Edition</span>
         <span>Verified Print Publication &bull; September 2026</span>
       </div>
     </div>

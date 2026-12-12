@@ -108,12 +108,12 @@ upsertSource('cme_new', {
   source_id: 'Source B',
   artifact_title: 'Strategic Causal Diagram: Syrian-Sponsored Fatah Cross-Border Infiltration and IDF Retaliatory Escalation',
   date: '1965–1967 (Compiled 2026)',
-  creator: 'The History Revision Hub Department Cartography & Research Team',
-  repository: 'The History Revision Hub Educational Archive',
+  creator: 'HistoryStep Department Cartography & Research Team',
+  repository: 'HistoryStep Educational Archive',
   accession_id: 'HRH-CME-SVG-05-B',
-  rights_status: 'Proprietary Commercial Asset / All Rights Reserved (The History Revision Hub)',
+  rights_status: 'Proprietary Commercial Asset / All Rights Reserved (HistoryStep)',
   commercial_use_permitted: true,
-  source_url: 'https://historyrevisionhub.co.uk',
+  source_url: 'https://historystep.co.uk',
   asset_path: '/units/cme_new/assets/syria_fatah.svg'
 });
 

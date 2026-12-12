@@ -44,7 +44,7 @@ const { sliceWorkbookLessons } = require('./lib/slice_workbook_lessons.cjs');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 const TOTAL_PAGES = 28;
-const HUB_BASE = 'https://historyrevisionhub.co.uk';
+const HUB_BASE = 'https://historystep.co.uk';
 
 const NEUTRAL_CONNECTIVES = {
   causal_pie:
@@ -96,11 +96,11 @@ function getBase64Image(relPath) {
 function renderFooterStrip(pageNum, quip, totalPages = TOTAL_PAGES) {
   const isEven = pageNum % 2 === 0;
   const left = isEven
-    ? `<span class="footer-page-num">Page ${pageNum} of ${totalPages} &bull; The History Revision Hub</span>`
+    ? `<span class="footer-page-num">Page ${pageNum} of ${totalPages} &bull; HistoryStep</span>`
     : `<span class="footer-quip">${esc(quip)}</span>`;
   const right = isEven
     ? `<span class="footer-quip">${esc(quip)}</span>`
-    : `<span class="footer-page-num">The History Revision Hub &bull; Page ${pageNum} of ${totalPages}</span>`;
+    : `<span class="footer-page-num">HistoryStep &bull; Page ${pageNum} of ${totalPages}</span>`;
   return `<div class="page-footer-strip">${left}${right}</div>`;
 }
 
@@ -736,7 +736,7 @@ function compileWorkbookHtml() {
 <html lang="en-GB">
 <head>
   <meta charset="UTF-8" />
-  <title>Pupil Workbook: Water &amp; Sanitation Through Time | The History Revision Hub</title>
+  <title>Pupil Workbook: Water &amp; Sanitation Through Time | HistoryStep</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700&display=swap" rel="stylesheet">
@@ -940,7 +940,7 @@ function compileWorkbookHtml() {
 
       <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #0f284e; padding-bottom: 3px; flex-shrink: 0;">
         <div data-department-name="The History Department" style="font-size: 9.2pt; font-weight: 900; color: #0f284e; text-transform: uppercase; letter-spacing: 0.6px;">
-          <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep
         </div>
         <div style="font-size: 7.8pt; font-weight: 800; color: #0f284e;">
           KEY STAGE 3 HISTORICAL STUDIES &bull; YEAR 7
@@ -1036,7 +1036,7 @@ function compileWorkbookHtml() {
         <strong>Synthesis Notes:</strong> pp. 26–27
       </div>
 
-      ${renderFooterStrip(1, 'The History Revision Hub • Independent Educational Publication (AD 43–1900)')}
+      ${renderFooterStrip(1, 'HistoryStep • Independent Educational Publication (AD 43–1900)')}
     </div>
   </div>`;
 

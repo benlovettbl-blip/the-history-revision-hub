@@ -1492,8 +1492,8 @@ const PROVENANCE_BY_ASSET = {
   '/images/richard_and_john/atlas/rj_atlas_era_1_angevin_england_1189_1216.svg': {
     artifact_title: 'Custom Geographic Era Atlas I: Angevin England, Wales & Continental Domains (1189–1216)',
     date: '2026 Digital Cartography',
-    creator: 'The History Revision Hub GIS Engine (d3-geo / Natural Earth)',
-    repository: 'The History Revision Hub Cartographic Archive',
+    creator: 'HistoryStep GIS Engine (d3-geo / Natural Earth)',
+    repository: 'HistoryStep Cartographic Archive',
     accession_id: 'RJ-GIS-ERA-01',
     rights_status: 'Public Domain Geographic Vectors / Hub IP Cartography (Commercial Use Permitted)',
     source_url: 'https://www.naturalearthdata.com/',
@@ -1501,8 +1501,8 @@ const PROVENANCE_BY_ASSET = {
   '/images/richard_and_john/atlas/rj_atlas_era_2_crusade_normandy_1189_1204.svg': {
     artifact_title: 'Custom Geographic Era Atlas II: Third Crusade, German Ransom & Loss of Normandy (1189–1204)',
     date: '2026 Digital Cartography',
-    creator: 'The History Revision Hub GIS Engine (d3-geo / Natural Earth)',
-    repository: 'The History Revision Hub Cartographic Archive',
+    creator: 'HistoryStep GIS Engine (d3-geo / Natural Earth)',
+    repository: 'HistoryStep Cartographic Archive',
     accession_id: 'RJ-GIS-ERA-02',
     rights_status: 'Public Domain Geographic Vectors / Hub IP Cartography (Commercial Use Permitted)',
     source_url: 'https://www.naturalearthdata.com/',
@@ -1510,8 +1510,8 @@ const PROVENANCE_BY_ASSET = {
   '/images/richard_and_john/atlas/rj_atlas_era_3_interdict_barons_war_1205_16.svg': {
     artifact_title: 'Custom Geographic Era Atlas III: Papal Interdict, Runnymede & First Barons’ War (1205–1216)',
     date: '2026 Digital Cartography',
-    creator: 'The History Revision Hub GIS Engine (d3-geo / Natural Earth)',
-    repository: 'The History Revision Hub Cartographic Archive',
+    creator: 'HistoryStep GIS Engine (d3-geo / Natural Earth)',
+    repository: 'HistoryStep Cartographic Archive',
     accession_id: 'RJ-GIS-ERA-03',
     rights_status: 'Public Domain Geographic Vectors / Hub IP Cartography (Commercial Use Permitted)',
     source_url: 'https://www.naturalearthdata.com/',
@@ -1593,7 +1593,7 @@ function buildRightsSidecar(lessons) {
     key_stage: 'GCSE (Key Stage 4)',
     exam_board: 'Pearson Edexcel GCSE (9–1) History Paper 2 Option B2 (1HI0/B2)',
     legal_notice:
-      'Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Ltd. Independent educational resource authored by The History Revision Hub — not endorsed by Pearson. 100% cleared for commercial multi-school licensing.',
+      'Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Ltd. Independent educational resource authored by HistoryStep — not endorsed by Pearson. 100% cleared for commercial multi-school licensing.',
     total_lessons: 12,
     total_sources: sourcesOut.length,
     sources: sourcesOut,

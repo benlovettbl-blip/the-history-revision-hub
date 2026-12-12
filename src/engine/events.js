@@ -1017,14 +1017,14 @@ export function initEventDelegation() {
                     <strong style="color: #cbd5e1; margin-right: 6px;"><i class="fa-solid fa-circle-info" style="color: #38bdf8;"></i> Overview:</strong> ${synopsis}
                   </div>
                   <div style="font-size: 0.72rem; color: #64748b; font-weight: 600; white-space: nowrap; display: flex; align-items: center; gap: 6px;">
-                    <i class="fa-solid fa-shield-halved" style="color: #10b981;"></i> The History Revision Hub
+                    <i class="fa-solid fa-shield-halved" style="color: #10b981;"></i> HistoryStep
                   </div>
                 </div>
               `
                   : `
                 <div class="video-cinema-footer" style="padding: 8px 18px; background: #0f172a; border-top: 1px solid rgba(255,255,255,0.08); display: flex; justify-content: flex-end; align-items: center;">
                   <div style="font-size: 0.72rem; color: #64748b; font-weight: 600; display: flex; align-items: center; gap: 6px;">
-                    <i class="fa-solid fa-shield-halved" style="color: #10b981;"></i> The History Revision Hub
+                    <i class="fa-solid fa-shield-halved" style="color: #10b981;"></i> HistoryStep
                   </div>
                 </div>
               `

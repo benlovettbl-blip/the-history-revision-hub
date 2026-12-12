@@ -1909,7 +1909,7 @@ export function openPrintableAnnotationMat(item, tour) {
 <html lang="en">
 <head>
 <meta charset="utf-8" />
-<title>${escapeHtml(title)} — Gallery Study Mat | The History Revision Hub</title>
+<title>${escapeHtml(title)} — Gallery Study Mat | HistoryStep</title>
 <style>
   @page {
     size: A4 landscape;
@@ -2234,7 +2234,7 @@ export function openPrintableAnnotationMat(item, tour) {
 </head>
 <body>
   <div class="toolbar no-print">
-    <span><strong>The History Revision Hub</strong> · Landscape A4 Gallery Annotation Mat (Calibrated for B&amp;W Photocopiers)</span>
+    <span><strong>HistoryStep</strong> · Landscape A4 Gallery Annotation Mat (Calibrated for B&amp;W Photocopiers)</span>
     <div class="toolbar-actions">
       <button type="button" class="tbtn" onclick="document.body.classList.toggle('is-colour'); this.textContent = document.body.classList.contains('is-colour') ? 'Switch to Photocopier B&W' : 'Toggle Photocopier B&W / Colour';">Toggle Photocopier B&amp;W / Colour</button>
       <button type="button" class="tbtn tbtn-primary" onclick="window.print()">Print / Save PDF</button>
@@ -2243,7 +2243,7 @@ export function openPrintableAnnotationMat(item, tour) {
   <main class="sheet">
     <header class="mat-header">
       <div>
-        <span class="mat-brand">The History Revision Hub · ${isDiptych ? 'Parallel Witness Study Mat' : 'Gallery Study Mat'}</span>
+        <span class="mat-brand">HistoryStep · ${isDiptych ? 'Parallel Witness Study Mat' : 'Gallery Study Mat'}</span>
         <h1 class="mat-title">${escapeHtml(title)}${isDiptych ? '' : ` — ${escapeHtml(artistLine)}`}</h1>
       </div>
       <div class="mat-sub">Name: ___________________________ &nbsp; Date: _____________</div>
@@ -3752,7 +3752,7 @@ export function getMasterpieceStudioHtml() {
       <div class="hrh-gal-inner">
         <header class="hrh-gal-topbar">
           <div>
-            <div class="hrh-gal-kicker">The History Revision Hub &middot; Two-Voice Art History</div>
+            <div class="hrh-gal-kicker">HistoryStep &middot; Two-Voice Art History</div>
             <h1 class="hrh-gal-wordmark">The Gallery<span class="hrh-gal-sub">Look closer. Every canvas hides an argument.</span></h1>
           </div>
           <nav class="hrh-gal-pills" aria-label="Gallery filters">

@@ -1,5 +1,5 @@
 /**
- * History Revision Hub — Automated Evidence Traceability Linter
+ * HistoryStep — Automated Evidence Traceability Linter
  *
  * Verifies that all factual points, proper nouns, and historical dates cited in
  * Task 3 (Dual-Column Planning Bridge) and Task 4 (Extended Writing) are explicitly

@@ -7,7 +7,7 @@
 ## 1. Strict School Anonymity & Commercial Neutrality Policy
 STRICT RULE: NEVER use the user's school name ("Meoncross", "Meoncross School") in ANY user-facing text, titles, headers, footers, meta tags, booklets, worksheets, PDFs, slides, mark schemes, teacher notes, audio scripts, or code.
 1. **Commercial Independence:** All software and publications are independent commercial products for multi-school adoption.
-2. **Approved Branding:** Use **"The History Revision Hub"** (`historyrevisionhub.co.uk`) or generic labels (`"The History Department"`, `"The History Portal"`, `"Fieldwork Primary Record"`, `"Fieldwork Archive"`).
+2. **Approved Branding:** Use **"HistoryStep"** (`historystep.co.uk` / `media.historystep.co.uk` / `contact@historystep.co.uk` / `@historystep`) or generic labels (`"The History Department"`, `"History Portal"`, `"Fieldwork Primary Record"`, `"Fieldwork Archive"`). Keep `historyrevisionhub.co.uk` strictly as a legacy 301 redirect alias only.
 3. **Zero School Identifiers:** Never include `@meoncross.co.uk`, school phone numbers, seals, teacher surname nameplates (use `<span class="line"></span>`), family links, or the retired legacy Netlify domain.
 4. **White-Label Cover & Grading Customizer:** Wrap `<span class="school-brand-target">The History Department</span>` inside `data-department-name="The History Department"` (`?school=` / `SCHOOL_NAME`) and tag KS3 back-cover band columns with `data-ks3-scale` (`?grading=5-band|9-1|mastery|blank`).
 5. **Sanitization & Staff Security Gate:** Run `npm run audit:security` and `node scripts/verify_sanitization.cjs` before finishing/committing. Never gate destructive controls (Rankings/Chess reset, delete, PIN unlock, config) on `staff-mode-active` or accept client `digest:` headers—require `hasVerifiedStaffSession()` (`sessionStorage`) + server-hashed passkey.
@@ -40,6 +40,7 @@ Read the matching `SKILL.md` in `.agents/skills/` before running specialized wor
 - **Exam Spec Word-Lock (`Edexcel/AQA/OCR/iGCSE/A-Level`):** `.agents/skills/exam-specification-word-lock-engine/SKILL.md`
 - **Workbooks, Retrieval & Literary Companions:** `.agents/skills/pupil-workbook-engine/SKILL.md`, `.agents/skills/retrieval-companion-engine/SKILL.md`, `.agents/skills/literary-companion-engine/SKILL.md`
 - **Guided Source Tours & 10-Beat Cinema Stories:** `.agents/skills/guided-source-tour-engine/SKILL.md` & `.agents/skills/cinema-quick-story-engine/SKILL.md`
+- **YouTube Channel Director (`"YouTube"` / `"YouTube update"`):** `.agents/skills/youtube-channel-director/SKILL.md`
 - **Quiz/Vocab & Pre-Production Release Gate:** `.agents/skills/auto-quiz-generator/SKILL.md`, `.agents/skills/auto-vocab-generator/SKILL.md`, `.agents/skills/production-release-gate/SKILL.md`
 
 ---

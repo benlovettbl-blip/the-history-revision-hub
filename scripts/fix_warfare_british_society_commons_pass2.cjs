@@ -15,7 +15,7 @@ const CONTACT_DIR = path.join(
 );
 fs.mkdirSync(CONTACT_DIR, { recursive: true });
 
-const UA = 'TheHistoryRevisionHub/2.0 (https://historyrevisionhub.co.uk; educational archival curation)';
+const UA = 'TheHistoryRevisionHub/2.0 (https://historystep.co.uk; educational archival curation)';
 
 function fetchJson(url) {
   return new Promise((resolve, reject) => {

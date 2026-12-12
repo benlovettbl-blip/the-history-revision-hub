@@ -3319,7 +3319,7 @@ export function buildPrintableMindMapDocumentHTML(
           <header class="sheet-head">
             <div>
               <div class="brand-line" data-department-name="The History Department">
-                <span class="school-brand-target">The History Revision Hub</span> &bull; ${escapeHtml(modeLabel)} &bull; ${escapeHtml(tierSummary)}
+                <span class="school-brand-target">HistoryStep</span> &bull; ${escapeHtml(modeLabel)} &bull; ${escapeHtml(tierSummary)}
               </div>
               <h1>${escapeHtml(sh.heading)}</h1>
             </div>
@@ -3341,7 +3341,7 @@ export function buildPrintableMindMapDocumentHTML(
                 ? '1. RETRIEVE: Fill each tagged branch from memory (blue/black pen).  2. CHECK: Open the Mind Map &amp; add missed facts in green pen.  3. WRITE (Map → Prose): Turn 1 Event &amp; its linking verbs into an analytical paragraph.'
                 : `${escapeHtml(disclaimer)} · BDA Tip: print on matt or cream/pastel stock to reduce glare &amp; show-through.`
             }</span>
-            <span>historyrevisionhub.co.uk</span>
+            <span>historystep.co.uk</span>
           </footer>
         </section>
       `,

@@ -1415,7 +1415,6 @@ export default {
           "explanation": "Blacksmiths forged massive shatter-resistant anchors and hull fittings, giving Britain naval iron independence."
         }
       ],
-      "hook_text": "In the late 1700s, Britain stood on the brink of an industrial transformation. Colossal Royal Navy warships and new factories demanded thousands of tons of tough wrought iron, but British blast furnaces produced only brittle pig iron. By mastering chemistry and steam power, inventors unlocked modern industry. How did iron reshape Britain’s global power?",
       "tasks": [
         {
           "id": "ie_l1_explain_why_cort",
@@ -1496,7 +1495,7 @@ export default {
           "model": "One key reason Henry Cort achieved his breakthrough in wrought iron production at Funtley in 1784 was urgent demand from the Royal Navy. Deforestation had used up England’s oak woods, while burning cheap pit coal made brittle pig iron poisoned by carbon and sulphur. Britain therefore bought 50,000 tons of costly Swedish iron each year for anchors. Consequently, nearby Portsmouth Dockyard needed tough British metal, pushing Cort toward his breakthrough in wrought iron production at Funtley in 1784.\n\nAnother crucial reason was how Cort combined his puddling furnace and grooved rollers. His 1784 arched furnace bounced pure heat onto molten iron without smoky coal touching it while puddlers stirred out impurities. His 1783 water-powered grooved rollers on the River Meon then squeezed out waste fifteen times faster than hammers. Therefore, these twin inventions produced Cort’s breakthrough in wrought iron production at Funtley in 1784."
         }
       ],
-      "prologue": "In the late 1700s, Britain stood on the brink of an industrial transformation. Colossal Royal Navy warships and new factories demanded thousands of tons of tough wrought iron, but British blast furnaces produced only brittle pig iron. By mastering chemistry and steam power, inventors unlocked modern industry. How did iron reshape Britain’s global power?",
+      "prologue": "In 1750, Britain’s dwindling oak forests could no longer feed charcoal furnaces, leaving ironmakers dependent on costly Swedish imports and brittle pig iron. By harnessing rotary steam power and new furnace chemistry, British inventors forged the metal backbone of global industry.",
       "sources": [
         {
           "letter": "A",
@@ -1812,7 +1811,7 @@ export default {
       "enquiryQuestion": "How did steam power and Hampshire ironmaking drive Britain’s Industrial Revolution?",
       "banner_caption": "Thomas Frederick Burney’s watercolour of The Iron Bridge at Coalbrookdale (c. 1780s), the world’s first major cast-iron arch bridge spanning the River Severn Gorge in Shropshire.",
       "prologue_audio": "/audio/lessons/industrialisation_and_empire/lesson_1_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "causal_pie",
         "live_lab": true,
@@ -2941,7 +2940,6 @@ export default {
           "tier": "2"
         }
       ],
-      "hook_text": "Dawn breaks over Leeds in 1830 as factory horns pierce the darkness. In cold attics, eight-year-old children hurry awake, terrified of arriving late and facing the overseer's leather strap. Once, families spun wool peacefully at home; now, deafening steam powerlooms rule their lives. How did the factory system transform everyday working life?",
       "tasks": [
         {
           "id": "ie_l2_explain_why_factory_act",
@@ -3021,7 +3019,7 @@ export default {
           }
         }
       ],
-      "prologue": "Dawn breaks over Leeds in 1830 as factory horns pierce the darkness. In cold attics, eight-year-old children hurry awake, terrified of arriving late and facing the overseer's leather strap. Once, families spun wool peacefully at home; now, deafening steam powerlooms rule their lives. How did the factory system transform everyday working life?",
+      "prologue": "At five each morning, factory bells pierced the darkness across Leeds and Manchester, summoning young children toward deafening steam powerlooms. Within a single lifetime, relentless fourteen-hour shifts and strict mill clocks replaced the older freedom of rural cottage weaving.",
       "video": [
         {
           "id": "1PmHBqtLFss",
@@ -3379,7 +3377,7 @@ export default {
       "enquiryQuestion": "How harsh was factory life, and why did Parliament pass the 1833 Act?",
       "banner_caption": "Quarry Bank Mill, Styal, Cheshire (founded by Samuel Greg in 1784): Preserved multi-storey red-brick textile factory where waterwheels, Boulton & Watt steam engines, and pauper apprentices drove relentless cotton production.",
       "prologue_audio": "/audio/lessons/industrialisation_and_empire/lesson_2_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "weighing_pyramid",
         "live_lab": false,
@@ -4488,7 +4486,6 @@ export default {
           "explanation": "When the 1858 heatwave filled Westminster Palace with raw sewage stench, politicians abandoned delay and approved £3 million within eighteen days."
         }
       ],
-      "hook_text": "In July 1858, a suffocating heatwave struck London. The River Thames, choked with raw sewage from three million residents, turned into a bubbling cesspool. The stench inside Parliament became so unbearable that MPs soaked curtains in lime to breathe. How did this environmental catastrophe force the greatest sewer engineering project in history?",
       "tasks": [
         {
           "id": "ie_l3_explain_why_sanitary_reform",
@@ -4568,7 +4565,7 @@ export default {
           }
         }
       ],
-      "prologue": "In July 1858, a suffocating heatwave struck London. The River Thames, choked with raw sewage from three million residents, turned into a bubbling cesspool. The stench inside Parliament became so unbearable that MPs soaked curtains in lime to breathe. How did this environmental catastrophe force the greatest sewer engineering project in history?",
+      "prologue": "Between 1800 and 1850, booming factory towns packed thousands of migrant families into airless back-to-back brick courts and flooded cellars. With raw sewage seeping from shared privies into drinking pumps, deadly outbreaks forced a dramatic rethink of Victorian public health.",
       "video": [
         {
           "id": "oHhqzoqFqew",
@@ -4947,7 +4944,7 @@ export default {
       "enquiryQuestion": "Did rapid industrial growth make Victorian cities unlivable—and how did they change?",
       "banner_caption": "William Wyld’s Manchester from Kersal Moor (1852), showing scores of coal-fired cotton-mill chimneys smoking across 'Cottonopolis' as rapid industrial urbanisation transformed northern England.",
       "prologue_audio": "/audio/lessons/industrialisation_and_empire/lesson_3_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "living_graph",
         "live_lab": true,
@@ -6153,7 +6150,6 @@ export default {
           "explanation": "Massive public solidarity marches of over 100,000 unionists compelled the Crown to pardon the men in 1836."
         }
       ],
-      "hook_text": "In 1830, threatening letters signed by the mysterious 'Captain Swing' arrived at manor houses across southern England. Starving farm labourers, displaced by mechanical threshing machines, assembled at midnight with hammers and firebrands. As burning hayricks lit the night sky, landowners panicked. Why did rural workers risk the gallows to smash farm machinery?",
       "tasks": [
         {
           "id": "ie_l4_narrative_account_protest",
@@ -6237,7 +6233,7 @@ export default {
           "model": "First, on 16 August 1819, sixty thousand unarmed reformers gathered at St Peter’s Field in Manchester to hear Henry Hunt call for votes and cheaper bread. Panicked magistrates sent mounted Manchester Yeomanry troopers charging in with sabres, killing eighteen and injuring over six hundred in the Peterloo Massacre, before ministers passed the Six Acts banning mass rallies.\n\nBecause open meetings were shut down, rural anger boiled over in the winter of 1830 when threshing machines cut farm wages. Sending warning letters signed \"Captain Swing\", desperate Hampshire labourers smashed machines and burned hayricks, leading Winchester judges to hang nineteen-year-old Henry Cook and transport over four hundred workers to Australia.\n\nSeeing violent protest crushed, six peaceful Dorset labourers under George Loveless formed a Tolpuddle union in 1834. Magistrates still transported them under an old 1797 secret oaths law, sparking a 100,000-strong London march and 800,000-signature petition that won royal pardons in 1836."
         }
       ],
-      "prologue": "In 1830, threatening letters signed by the mysterious 'Captain Swing' arrived at manor houses across southern England. Starving farm labourers, displaced by mechanical threshing machines, assembled at midnight with hammers and firebrands. As burning hayricks lit the night sky, landowners panicked. Why did rural workers risk the gallows to smash farm machinery?",
+      "prologue": "Between 1811 and 1830, desperate weavers and farmworkers struck back as new machines slashed wages and displaced rural livelihoods. Whether masked raiders swung sledgehammers by night or sixty thousand citizens marched peacefully in Manchester, panicked rulers answered with soldiers and the gallows.",
       "video": [
         {
           "id": "UMig-6w2gNM",
@@ -6585,7 +6581,7 @@ export default {
       "enquiryQuestion": "Why did working people protest between 1811 and 1834, and how did rulers respond?",
       "banner_caption": "Richard Carlile, St Peter’s Field, Manchester, 16 August 1819 (October 1819): Manchester Yeomanry cavalry charging with drawn sabres into 60,000 unarmed men, women, and children gathered around Henry Hunt’s hustings to demand parliamentary reform.",
       "prologue_audio": "/audio/lessons/industrialisation_and_empire/lesson_4_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "map_and_source",
         "live_lab": false,
@@ -7860,7 +7856,6 @@ export default {
           "explanation": "Secret voting freed tenant farmers and factory workers from threats of landlord eviction or employer dismissal."
         }
       ],
-      "hook_text": "In May 1832, posters appeared across London: 'To stop the Duke, go for gold!' Middle-class reformers and working-class crowds united, demanding the vote and threatening financial ruin if Parliament refused reform. Staring into the abyss of revolution, King and peers surrendered. How did popular protest finally break the medieval electoral system?",
       "tasks": [
         {
           "id": "ie_l5_evaluative_essay_reform_act",
@@ -7944,7 +7939,7 @@ export default {
           "model": "On the one hand, fear of violent revolution was the main force that broke the ruling elite’s resistance in 1832. After the Tory House of Lords rejected Earl Grey’s Reform Bill in October 1831, furious crowds burned the Bishop’s Palace and Queen Square in Bristol. In the May 1832 \"Days of May\" crisis, Francis Place’s posters urged savers to \"Stop the Duke, go for gold\", sparking a bank run that, alongside King William IV’s threat to create pro-reform peers, forced the Lords to surrender.\n\nOn the other hand, the Act was not only panic, because it fixed real unfairness in Parliament’s medieval map. By abolishing fifty-six corrupt rotten boroughs like empty Old Sarum and giving MPs to industrial cities such as Manchester, Birmingham, and Leeds, Earl Grey’s Whigs gave middle-class townsfolk a fair parliamentary voice for the first time.\n\nOverall, I strongly agree with the statement. Threat of riots and economic collapse forced the Lords to yield, and locking the vote behind a strict £10 property rule—leaving workers calling it the \"Great Betrayal\"—proves leaders acted to protect their own power rather than grant democratic justice."
         }
       ],
-      "prologue": "In May 1832, posters appeared across London: 'To stop the Duke, go for gold!' Middle-class reformers and working-class crowds united, demanding the vote and threatening financial ruin if Parliament refused reform. Staring into the abyss of revolution, King and peers surrendered. How did popular protest finally break the medieval electoral system?",
+      "prologue": "Across Britain in 1830, deserted medieval mounds like Old Sarum elected two MPs apiece while industrial giants like Manchester had none at all. When unelected lords blocked reform, angry crowds and middle-class campaigners pushed the old political order to the brink.",
       "video": [
         {
           "id": "3K2oMqYEGdY",
@@ -8322,7 +8317,7 @@ export default {
       "enquiryQuestion": "How did protest and reform gradually expand the right to vote by 1872?",
       "banner_caption": "Sir George Hayter’s The House of Commons, 1833, commemorating the opening session of Britain’s newly reformed Parliament at Westminster in February 1833 after the Great Reform Act.",
       "prologue_audio": "/audio/lessons/industrialisation_and_empire/lesson_5_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "historiography_spectrum",
         "live_lab": true,

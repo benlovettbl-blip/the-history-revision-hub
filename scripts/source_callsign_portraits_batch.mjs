@@ -22,7 +22,7 @@ const DOSSIERS_PATH = path.join(ROOT, 'public', 'data', 'callsign_dossiers.json'
 const OUT_DIR = path.join(ROOT, 'public', 'images', 'callsigns');
 const META_PATH = path.join(__dirname, '.callsign_portraits_batch1_meta.json');
 
-const USER_AGENT = 'HistoryRevisionHub/1.0 (https://historyrevisionhub.co.uk; educational portrait curation)';
+const USER_AGENT = 'HistoryRevisionHub/1.0 (https://historystep.co.uk; educational portrait curation)';
 
 // Already-existing verified local Hub files that fit unportraited Callsigns directly
 const LOCAL_HUB_MATCHES = {

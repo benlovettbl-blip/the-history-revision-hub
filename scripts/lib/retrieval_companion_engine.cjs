@@ -1,7 +1,7 @@
 /**
  * scripts/lib/retrieval_companion_engine.cjs
  *
- * THE HISTORY REVISION HUB — Unified Generation-2 Master Knowledge Retrieval Companion Engine
+ * HISTORYSTEP — Unified Generation-2 Master Knowledge Retrieval Companion Engine
  *
  * One engine for all 52 KS2 / KS3 / GCSE units + 4 Edexcel Historic Environment packs.
  *
@@ -34,8 +34,8 @@ try {
 }
 
 const ROOT = path.resolve(__dirname, '..', '..');
-const SITE = 'https://historyrevisionhub.co.uk';
-const BRAND = 'The History Revision Hub';
+const SITE = 'https://historystep.co.uk';
+const BRAND = 'HistoryStep';
 const DEPT = 'The History Department';
 
 // ---------------------------------------------------------------------------
@@ -583,7 +583,7 @@ function renderCover(meta, ctx) {
       <div class="cv-qr">${qrSvg(meta.unitUrl)}</div>
       <div class="cv-foot-txt">
         <div class="cv-issued">Issued by ${brandSpan()}</div>
-        <div class="cv-url">Scan for the interactive lessons, audio read-aloud &amp; online quizzes · historyrevisionhub.co.uk</div>
+        <div class="cv-url">Scan for the interactive lessons, audio read-aloud &amp; online quizzes · historystep.co.uk</div>
       </div>
       <div class="cv-ed">2026 Edition</div>
     </footer>
@@ -736,7 +736,7 @@ function renderLessonPage(meta, set, total, pageNo, side) {
       </div>
     </div>
     <div class="pg-body q-body">${qHtml}${tbHtml}</div>
-    ${foot(pageNo, 'Scan QR for answers · historyrevisionhub.co.uk', 'Answer from memory · mark in green')}
+    ${foot(pageNo, 'Scan QR for answers · historystep.co.uk', 'Answer from memory · mark in green')}
   </section>`;
 }
 
@@ -760,7 +760,7 @@ function renderKs2QuestionPage(meta, group, pageNo, side, { hasBack = false, isL
   const tiers = TIER_NAME.ks2;
   const showQrStrip = !hasBack && isLastQPage;
   const qrStripHtml = showQrStrip
-    ? `<div class="k2-qr-strip"><div class="k2-qr-box">${qrSvg(meta.answerWebUrl)}</div><div class="k2-qr-txt"><b>Grown-ups:</b> scan with a phone for the interactive Answer Key (tap each question to reveal) · historyrevisionhub.co.uk</div></div>`
+    ? `<div class="k2-qr-strip"><div class="k2-qr-box">${qrSvg(meta.answerWebUrl)}</div><div class="k2-qr-txt"><b>Grown-ups:</b> scan with a phone for the interactive Answer Key (tap each question to reveal) · historystep.co.uk</div></div>`
     : '';
   const footLeft = hasBack
     ? 'Scan QR on back cover for answers'
@@ -899,7 +899,7 @@ function renderBackCover(meta, ctx, pageNo, withLedger) {
       <div class="bk-txt">
         <div class="bk-brand">${BRAND}</div>
         <div class="bk-meta">${esc(meta.title)}${meta.board && meta.board.code ? ` · ${esc(meta.board.short)} ${esc(meta.board.code)}` : ''}</div>
-        <div class="bk-meta">Issued by ${brandSpan()} · Scan for the interactive Answer Key (tap-to-reveal &amp; board mode) · Printable Answer Key PDF on historyrevisionhub.co.uk</div>
+        <div class="bk-meta">Issued by ${brandSpan()} · Scan for the interactive Answer Key (tap-to-reveal &amp; board mode) · Printable Answer Key PDF on historystep.co.uk</div>
         ${meta.nonEndorsement ? `<div class="bk-fine">${esc(meta.nonEndorsement)}</div>` : ''}
       </div>
     </footer>

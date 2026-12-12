@@ -20,8 +20,8 @@ function loadAqaPatchedCompileUnit() {
   const src = fs
     .readFileSync(cmtPath, 'utf8')
     .replace(
-      'The History Revision Hub · Independent Publication for Pearson Edexcel GCSE (Not Endorsed by Pearson)',
-      'The History Revision Hub · Independent Publication for AQA GCSE 8145/1B/A (Not Endorsed by AQA)',
+      'HistoryStep · Independent Publication for Pearson Edexcel GCSE (Not Endorsed by Pearson)',
+      'HistoryStep · Independent Publication for AQA GCSE 8145/1B/A (Not Endorsed by AQA)',
     );
   const mod = { exports: {} };
   const fn = new Function('require', 'module', 'exports', '__dirname', '__filename', src);
@@ -367,7 +367,7 @@ function buildAqaConflictWw1TextbookHtml() {
 <body>
   <div class="a4-page front-cover" id="page-1" data-page="1">
     <header class="cover-top-masthead" data-department-name="The History Department">
-      <span class="masthead-title"><span class="school-brand-target">The History Department</span> &bull; THE HISTORY REVISION HUB</span>
+      <span class="masthead-title"><span class="school-brand-target">The History Department</span> &bull; HISTORYSTEP</span>
       <span class="masthead-badge">AQA 8145/1B/A &bull; KS4</span>
     </header>
     <div class="cover-title-group">
@@ -404,14 +404,14 @@ function buildAqaConflictWw1TextbookHtml() {
     </div>
     <footer class="cover-footer-meta">
       <span>Page 1 &bull; Master Cover</span>
-      <span>The History Revision Hub &bull; Independent Publication (Not Endorsed by AQA)</span>
+      <span>HistoryStep &bull; Independent Publication (Not Endorsed by AQA)</span>
       <span>Course Directory &bull; Inside Front Cover (p. 2)</span>
     </footer>
   </div>
 
   <div class="a4-page inside-cover-page" id="page-2" data-page="2">
     <header class="page-running-header">
-      <span class="header-left">THE HISTORY REVISION HUB &bull; MASTER CURRICULUM SERIES</span>
+      <span class="header-left">HISTORYSTEP &bull; MASTER CURRICULUM SERIES</span>
       <span class="header-center">AQA GCSE (9–1) HISTORY &bull; PAPER 1B (8145/1B/A)</span>
       <span class="header-right">INSIDE FRONT COVER &bull; PAGE 2</span>
     </header>
@@ -431,7 +431,7 @@ function buildAqaConflictWw1TextbookHtml() {
 
   <div class="a4-page spine-page" id="page-3" data-page="3">
     <header class="page-running-header">
-      <span class="header-left">THE HISTORY REVISION HUB &bull; MASTER CURRICULUM SERIES</span>
+      <span class="header-left">HISTORYSTEP &bull; MASTER CURRICULUM SERIES</span>
       <span class="header-center">AQA GCSE (9–1) HISTORY &bull; PAPER 1B (8145/1B/A)</span>
       <span class="header-right">CHRONOLOGICAL SPINE &bull; PAGE 3</span>
     </header>

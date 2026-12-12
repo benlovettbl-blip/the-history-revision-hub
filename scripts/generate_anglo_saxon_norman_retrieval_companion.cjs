@@ -19,7 +19,7 @@ if (require.main === module && !process.env.ALLOW_LEGACY_COMPANION) {
  * - 120 questions (10 per lesson, 2 per Stage 1–5) pulled directly from `data/anglo_saxon_norman.json`.
  * - 3-Tier Cognitive Progression pips (▸ Core, ▸▸ Causal, ▸▸▸ Synoptic).
  * - Worst-Case Marking Bank Typography Budgeting (`padding <= 1.2px`, `line-height <= 1.15`, core answer `<= 6.8pt`, explanation `<= 6.3pt`).
- * - 100% Institutional Neutrality (`data-department-name` customizer, `historyrevisionhub.co.uk` QR codes).
+ * - 100% Institutional Neutrality (`data-department-name` customizer, `historystep.co.uk` QR codes).
  */
 
 const fs = require('fs');
@@ -129,7 +129,7 @@ function buildQuizData() {
 }
 
 function renderLessonQuestionPage(lesson, pageNum) {
-  const qrUrl = `https://historyrevisionhub.co.uk/?view=lessons&unit=anglo_saxon_norman&lesson=${encodeURIComponent(lesson.lessonId)}`;
+  const qrUrl = `https://historystep.co.uk/?view=lessons&unit=anglo_saxon_norman&lesson=${encodeURIComponent(lesson.lessonId)}`;
   const qrSvg = generateQrSvg(qrUrl);
 
   const questionsHtml = lesson.questions
@@ -427,7 +427,7 @@ function generateHtml(quizData) {
 <body>
   <div class="a4-page page-container cover-page" id="page-1">
     <div class="cover-top-banner" data-department-name="The History Department">
-      <span class="school-brand-target">The History Department</span> &bull; GCSE (9–1) HISTORY REVISION HUB
+      <span class="school-brand-target">The History Department</span> &bull; GCSE (9–1) HISTORYSTEP
     </div>
     <h1 class="cover-title">Anglo-Saxon &amp; Norman England, c1060–88</h1>
     <div class="cover-subtitle">Pearson Edexcel GCSE Paper 2 (Option B1 / 1HI0/B1) &bull; Master Knowledge Retrieval Companion</div>

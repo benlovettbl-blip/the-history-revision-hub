@@ -1,6 +1,6 @@
 /**
  * Local Active Retrieval, Flashcard & Museum Archive Progress Tracker
- * The History Revision Hub (historyrevisionhub.co.uk)
+ * HistoryStep (historystep.co.uk)
  *
  * 100% local-device only (zero user accounts, zero callsigns, zero server sync).
  * Bridges active retrieval rounds into local XP (`awardXp`) and the Unit Museum Archive.
@@ -157,6 +157,7 @@ export async function recordRetrievalXp({
   maxCombo = 0,
   requestedPts = 0,
   unitId = '',
+  lessonIndex = null,
   alsoAwardLocalXp = false,
 } = {}) {
   const cleanAcc = Math.max(0, Math.min(100, Math.round(Number(accuracy) || 0)));
@@ -187,6 +188,7 @@ export async function recordRetrievalXp({
       maxCombo: safeCombo,
       totalCards: cleanTotal,
       source: resolvedMode,
+      lessonIndex,
     });
     if (Array.isArray(museumRes?.newlyUnlocked) && museumRes.newlyUnlocked.length > 0) {
       showExhibitUnlockToast(museumRes.newlyUnlocked);

@@ -14,7 +14,7 @@
  * - Page 8: Master 25-Question Knowledge Retrieval Quiz Back Cover (Partner Quiz / Solo Practice)
  * - Dynamic Auto-Balancing Typography: Automatically calibrates font-size and leading per page
  *   to ensure 0px overflow, positive clearance (>= +20px), and >= 95% space utilization
- * - 100% Institutional Neutrality (strictly "The History Revision Hub", zero school names)
+ * - 100% Institutional Neutrality (strictly "HistoryStep", zero school names)
  */
 
 const fs = require('fs');
@@ -362,7 +362,7 @@ function buildHtml() {
       <!-- PAGE ${pageNum}: ENQUIRY 0${enqNum} -->
       <div class="page page-lesson page-lesson-${enqNum}" id="page-${pageNum}" data-page="${pageNum}">
         <header class="running-header">
-          <span>THE HISTORY REVISION HUB &bull; KS3 MASTER CLASSROOM ANTHOLOGY</span>
+          <span>HISTORYSTEP &bull; KS3 MASTER CLASSROOM ANTHOLOGY</span>
           <span class="sub-badge">ENQUIRY 0${enqNum} &bull; PAGE 0${pageNum}</span>
         </header>
 
@@ -374,7 +374,7 @@ function buildHtml() {
           <h2 class="enquiry-title">${l.title}</h2>
           <div class="hinge-box">
             <span class="hinge-badge">KEY ENQUIRY QUESTION</span>
-            <span class="hinge-text">${l.prologue || l.enquiry || 'How did popular protest and political courage transform modern British society?'}</span>
+            <span class="hinge-text">${l.enquiry || l.enquiry_question || l.prologue || 'How did popular protest and political courage transform modern British society?'}</span>
           </div>
         </div>
 
@@ -1142,7 +1142,7 @@ function buildHtml() {
        ========================================================================= -->
   <div class="page cover-page" id="page-1" data-page="1">
     <div class="cover-top-masthead">
-      <div class="cover-series">The History Revision Hub</div>
+      <div class="cover-series">HistoryStep</div>
       <div class="cover-sub-series">Key Stage 3 Disciplinary Classroom Textbook &bull; Year 9 Master Edition</div>
     </div>
 
@@ -1198,7 +1198,7 @@ function buildHtml() {
     </div>
 
     <footer class="running-footer">
-      <span>The History Revision Hub &bull; Disciplinary History Textbook Series</span>
+      <span>HistoryStep &bull; Disciplinary History Textbook Series</span>
       <span class="page-pill">Page 1</span>
       <span>Year 9 Curriculum Companion &bull; Saddle-Stitch Model</span>
     </footer>
@@ -1209,7 +1209,7 @@ function buildHtml() {
        ========================================================================= -->
   <div class="page" id="page-2" data-page="2">
     <header class="running-header">
-      <span>THE HISTORY REVISION HUB &bull; ADVANCE ORGANIZER</span>
+      <span>HISTORYSTEP &bull; ADVANCE ORGANIZER</span>
       <span class="sub-badge">CHRONOLOGICAL SPINE &bull; PAGE 02</span>
     </header>
 
@@ -1238,7 +1238,7 @@ function buildHtml() {
        ========================================================================= -->
   <div class="page" id="page-8" data-page="8">
     <header class="running-header">
-      <span>THE HISTORY REVISION HUB &bull; DISCIPLINARY RETRIEVAL STANDARD</span>
+      <span>HISTORYSTEP &bull; DISCIPLINARY RETRIEVAL STANDARD</span>
       <span class="sub-badge">MASTER QUIZ &bull; PAGE 08</span>
     </header>
 

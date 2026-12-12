@@ -180,7 +180,7 @@ function renderFooter(pageNum, turnOver) {
     <div class="exam-page-footer">
       <div class="exam-page-num">${pageNum}</div>
       <div class="exam-disclaimer-block">
-        The History Revision Hub &bull; Independent Practice Paper &bull; Not endorsed by Pearson Education Ltd
+        HistoryStep &bull; Independent Practice Paper &bull; Not endorsed by Pearson Education Ltd
       </div>
       <div class="exam-footer-right">
         ${turnOver ? '<span class="exam-turn-over">Turn over &#9654;</span>' : ''}
@@ -191,7 +191,7 @@ function renderFooter(pageNum, turnOver) {
 function renderCoverHeader(meta, mock, isSourcesInsert) {
   return `
     <div style="font-size: 8pt; font-weight: 700; text-align: center; margin-bottom: 6px; color: #27272a;" data-department-name="The History Department">
-      <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub &bull; Independent Classroom Practice Paper
+      <span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Independent Classroom Practice Paper
     </div>
     ${
       isSourcesInsert
@@ -206,7 +206,7 @@ function renderCoverHeader(meta, mock, isSourcesInsert) {
     </table>`
     }
     <div style="font-size: 18pt; font-weight: 800; letter-spacing: -0.4px; margin-bottom: 8px;">
-      The History Revision Hub &bull; GCSE (9–1) Practice
+      HistoryStep &bull; GCSE (9–1) Practice
     </div>
     <div style="border: 2px solid #000; border-radius: 8px; padding: 12px 15px; margin-bottom: 12px; background: #fff;">
       <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 8px;">
@@ -283,11 +283,11 @@ function buildQuestionBookletPages(meta, mock) {
 
       <div style="display: flex; justify-content: space-between; align-items: flex-end; padding-top: 8px; border-top: 1px solid #d4d4d8;">
         <div style="font-size: 7.5pt; color: #52525b; line-height: 1.3;">
-          The History Revision Hub &bull; Independent Practice Paper<br>Not endorsed by Pearson Education Ltd
+          HistoryStep &bull; Independent Practice Paper<br>Not endorsed by Pearson Education Ltd
         </div>
         <div style="display: flex; align-items: center; gap: 14px;">
           <span class="exam-turn-over">Turn over &#9654;</span>
-          <span style="font-size: 14pt; font-weight: 900; font-family: Georgia, serif;">The History Revision Hub</span>
+          <span style="font-size: 14pt; font-weight: 900; font-family: Georgia, serif;">HistoryStep</span>
         </div>
       </div>
     </div>
@@ -561,11 +561,11 @@ function buildSourcesBookletPages(meta, mock) {
       </div>
       <div style="display: flex; justify-content: space-between; align-items: flex-end; padding-top: 10px; border-top: 1px solid #d4d4d8;">
         <div style="font-size: 7.5pt; color: #52525b; line-height: 1.3;">
-          The History Revision Hub &bull; Independent Practice Paper<br>Not endorsed by Pearson Education Ltd
+          HistoryStep &bull; Independent Practice Paper<br>Not endorsed by Pearson Education Ltd
         </div>
         <div style="display: flex; align-items: center; gap: 14px;">
           <span class="exam-turn-over">Turn over &#9654;</span>
-          <span style="font-size: 14pt; font-weight: 900; font-family: Georgia, serif;">The History Revision Hub</span>
+          <span style="font-size: 14pt; font-weight: 900; font-family: Georgia, serif;">HistoryStep</span>
         </div>
       </div>
     </div>
@@ -651,7 +651,7 @@ function buildMarkSchemeHtml(meta, mock) {
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>${esc(meta.optionTitle)} (${esc(mock.id)}) — Teacher Mark Scheme | The History Revision Hub</title>
+  <title>${esc(meta.optionTitle)} (${esc(mock.id)}) — Teacher Mark Scheme | HistoryStep</title>
   <style>
     * { box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
     body { margin: 0 auto; padding: 20px; background: #f8fafc; color: #0f172a; max-width: 920px; }
@@ -682,7 +682,7 @@ function buildMarkSchemeHtml(meta, mock) {
 
   <div class="banner" data-department-name="The History Department">
     <div style="font-size: 0.75rem; font-weight: 800; text-transform: uppercase; color: #fde68a; letter-spacing: 0.06em;">
-      <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub &bull; Independent Practice Paper (Not endorsed by Pearson Education Ltd)
+      <span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Independent Practice Paper (Not endorsed by Pearson Education Ltd)
     </div>
     <h1 style="margin: 4px 0; font-size: 1.32rem;">${esc(mock.title)} &mdash; Teacher Mark Scheme &amp; Grade 9 WAGOLLs</h1>
     <div style="font-size: 0.85rem; color: #e2e8f0;">
@@ -759,7 +759,7 @@ function buildMarkSchemeHtml(meta, mock) {
   </div>
 
   <footer style="text-align: center; font-size: 0.72rem; color: #475569; border-top: 1px solid #cbd5e1; padding-top: 8px; margin-top: 12px;">
-    <strong>The History Revision Hub</strong> &bull; Independent Practice Material (for Edexcel 1HI0 Paper 3) &bull; Not endorsed by Pearson Education Ltd.
+    <strong>HistoryStep</strong> &bull; Independent Practice Material (for Edexcel 1HI0 Paper 3) &bull; Not endorsed by Pearson Education Ltd.
   </footer>
 </body>
 </html>\n`;
@@ -859,9 +859,9 @@ async function compilePaper3MockSuite(meta, mocks, previewDir) {
       const qbPages = buildQuestionBookletPages(meta, mock);
       const sbPages = buildSourcesBookletPages(meta, mock);
 
-      const qbHtml = buildHtmlDocument(`${meta.optionTitle} (${mock.id}) - Question Booklet | The History Revision Hub`, qbPages);
-      const sbHtml = buildHtmlDocument(`${meta.optionTitle} (${mock.id}) - Sources Booklet | The History Revision Hub`, sbPages);
-      const fullHtml = buildHtmlDocument(`${meta.optionTitle} (${mock.id}) - Complete 20p Pack | The History Revision Hub`, qbPages + '\n' + sbPages);
+      const qbHtml = buildHtmlDocument(`${meta.optionTitle} (${mock.id}) - Question Booklet | HistoryStep`, qbPages);
+      const sbHtml = buildHtmlDocument(`${meta.optionTitle} (${mock.id}) - Sources Booklet | HistoryStep`, sbPages);
+      const fullHtml = buildHtmlDocument(`${meta.optionTitle} (${mock.id}) - Complete 20p Pack | HistoryStep`, qbPages + '\n' + sbPages);
       const msHtml = buildMarkSchemeHtml(meta, mock);
 
       const qbHtmlPath = path.join(pubUnitDir, `${mock.id}_question_booklet.html`);
@@ -932,7 +932,7 @@ async function compilePaper3MockSuite(meta, mocks, previewDir) {
         displayHeaderFooter: true,
         headerTemplate: '<div></div>',
         footerTemplate:
-          '<div style="width:100%;font-family:Arial,sans-serif;font-size:7pt;color:#475569;padding:0 12mm;display:flex;justify-content:space-between;align-items:center;"><span>The History Revision Hub &bull; Independent Practice Material &bull; Not endorsed by Pearson Education Ltd</span><span>Page <span class="pageNumber"></span> of <span class="totalPages"></span></span></div>',
+          '<div style="width:100%;font-family:Arial,sans-serif;font-size:7pt;color:#475569;padding:0 12mm;display:flex;justify-content:space-between;align-items:center;"><span>HistoryStep &bull; Independent Practice Material &bull; Not endorsed by Pearson Education Ltd</span><span>Page <span class="pageNumber"></span> of <span class="totalPages"></span></span></div>',
       });
       const msBuf = fs.readFileSync(msPdfPath);
       if (msBuf.length >= 24 * 1024 * 1024) {

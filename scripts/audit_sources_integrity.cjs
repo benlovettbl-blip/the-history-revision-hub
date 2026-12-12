@@ -34,7 +34,7 @@ const errors = [];
 const warnings = [];
 
 console.log('===================================================================');
-console.log('🏛️  THE HISTORY REVISION HUB — MASTER SOURCE INTEGRITY QUALITY GATE');
+console.log('🏛️  HISTORYSTEP — MASTER SOURCE INTEGRITY QUALITY GATE');
 console.log('===================================================================\n');
 
 for (const [unitId, unitObj] of Object.entries(db)) {

@@ -1,7 +1,7 @@
 /**
  * scripts/render_ks2_saxons_print_suite.cjs
  *
- * THE HISTORY REVISION HUB — COMPLETE PRINT REPROGRAPHICS COMPILER FOR KS2 ANGLO-SAXONS & VIKINGS
+ * HISTORYSTEP — COMPLETE PRINT REPROGRAPHICS COMPILER FOR KS2 ANGLO-SAXONS & VIKINGS
  * Dynamically compiles 100% synchronized HTML & PDF print editions from canonical data/ks2_anglo_saxons_vikings.json:
  *   1. 12-Page Master Classroom Textbook (Single Wide-Margin Column, 3 Folded A3 Sheets)
  *   2. 6 × 2-Page A4 Primary Enquiry Worksheets (L01–L06)
@@ -238,7 +238,7 @@ function buildTextbookHtml(unitData) {
           ${blocksHtml}
         </div>
         <div class="tb-foot">
-          <span>The History Revision Hub • Key Stage 2 Classroom Textbook</span>
+          <span>HistoryStep • Key Stage 2 Classroom Textbook</span>
           <span class="tb-pg-badge">Page ${pNum} of 12</span>
         </div>
       </div>`;
@@ -382,7 +382,7 @@ function buildTextbookHtml(unitData) {
       </div>
       <div style="display:flex; justify-content:space-between; align-items:flex-end; border-top:1px solid rgba(255,255,255,0.22); padding-top:4mm; font-size:8pt; color:#cbd5e1;">
         <div>
-          <strong style="color:#fff;">The History Revision Hub</strong> • Classroom Reading Anthology<br>
+          <strong style="color:#fff;">HistoryStep</strong> • Classroom Reading Anthology<br>
           6 Modular 3-Act Enquiries • Single-Column High-Readability Layout
         </div>
         <div style="background:#f59e0b; color:#0f172a; font-weight:900; padding:3px 10px; border-radius:4px;">12 PAGES</div>
@@ -423,7 +423,7 @@ function buildTextbookHtml(unitData) {
       <div style="background:#ecfdf5; border:1px solid #6ee7b7; padding:2mm; border-radius:4px;"><strong>Pages 11–12:</strong> Vocab &amp; Timeline</div>
     </div>
     <div class="tb-foot">
-      <span>The History Revision Hub • Key Stage 2 Classroom Textbook</span>
+      <span>HistoryStep • Key Stage 2 Classroom Textbook</span>
       <span class="tb-pg-badge">Page 2 of 12</span>
     </div>
   </div>
@@ -450,7 +450,7 @@ function buildTextbookHtml(unitData) {
       </div>
     </div>
     <div class="tb-foot">
-      <span>Original Cartography • The History Revision Hub Studio</span>
+      <span>Original Cartography • HistoryStep Studio</span>
       <span class="tb-pg-badge">Page 3 of 12</span>
     </div>
   </div>
@@ -471,7 +471,7 @@ function buildTextbookHtml(unitData) {
       ${quizCardsHtml}
     </div>
     <div class="tb-foot">
-      <span>The History Revision Hub • Key Stage 2 Classroom Textbook</span>
+      <span>HistoryStep • Key Stage 2 Classroom Textbook</span>
       <span class="tb-pg-badge">Page 10 of 12</span>
     </div>
   </div>
@@ -490,7 +490,7 @@ function buildTextbookHtml(unitData) {
       ${vocabHtml}
     </div>
     <div class="tb-foot">
-      <span>The History Revision Hub • Key Stage 2 Classroom Textbook</span>
+      <span>HistoryStep • Key Stage 2 Classroom Textbook</span>
       <span class="tb-pg-badge">Page 11 of 12</span>
     </div>
   </div>
@@ -521,7 +521,7 @@ function buildTextbookHtml(unitData) {
       </p>
     </div>
     <div class="tb-foot">
-      <span>The History Revision Hub • 100% Commercially Cleared Primary Curriculum</span>
+      <span>HistoryStep • 100% Commercially Cleared Primary Curriculum</span>
       <span class="tb-pg-badge">Page 12 of 12</span>
     </div>
   </div>
@@ -598,7 +598,7 @@ function buildMasterWorkbookHtml(unitData) {
   <!-- PAGE 1: WORKBOOK FRONT COVER -->
   <div class="wb-page">
     <div style="background:linear-gradient(135deg,#022c22 0%,#065f46 100%); color:#fff; padding:5mm 6mm; border-radius:8px; text-align:center; border:2px solid #f59e0b;">
-      <div style="font-size:7.5pt; font-weight:800; color:#fde68a; text-transform:uppercase; letter-spacing:0.1em;">The History Revision Hub • <span data-department-name="The History Department"><span class="school-brand-target">The History Department</span></span> • KS2 Pupil Workbook</div>
+      <div style="font-size:7.5pt; font-weight:800; color:#fde68a; text-transform:uppercase; letter-spacing:0.1em;">HistoryStep • <span data-department-name="The History Department"><span class="school-brand-target">The History Department</span></span> • KS2 Pupil Workbook</div>
       <h1 style="font-family:'Cinzel',serif; font-size:18.5pt; font-weight:900; margin:2mm 0;">ANGLO-SAXONS &amp; VIKINGS</h1>
       <div style="font-family:'Lora',serif; font-style:italic; font-size:9.8pt; color:#d1fae5;">“How did Anglo-Saxon kingdoms and Viking invaders struggle and unite to create England?”</div>
     </div>
@@ -639,7 +639,7 @@ function buildMasterWorkbookHtml(unitData) {
       <img src="${mapImg}" alt="Map of Anglo-Saxon Kingdoms and the Danelaw" style="max-height:192mm; max-width:100%; object-fit:contain;" />
     </div>
     <div class="ws-foot">
-      <span>The History Revision Hub • Key Stage 2 Master Pupil Workbook</span>
+      <span>HistoryStep • Key Stage 2 Master Pupil Workbook</span>
       <span class="ws-pg">Page 2 of 16</span>
     </div>
   </div>
@@ -675,7 +675,7 @@ function buildMasterWorkbookHtml(unitData) {
     </div>
 
     <div class="ws-foot">
-      <span>The History Revision Hub • Key Stage 2 Master Pupil Workbook</span>
+      <span>HistoryStep • Key Stage 2 Master Pupil Workbook</span>
       <span class="ws-pg">Page 15 of 16</span>
     </div>
   </div>
@@ -684,7 +684,7 @@ function buildMasterWorkbookHtml(unitData) {
   <div class="wb-page">
     <div style="flex:1; border:4px double #065f46; border-radius:10px; padding:10mm; background:#fdfbf7; display:flex; flex-direction:column; justify-content:space-between; text-align:center;">
       <div>
-        <div style="font-size:8.5pt; font-weight:800; color:#065f46; letter-spacing:0.12em; text-transform:uppercase;">The History Revision Hub • Key Stage 2 Primary History</div>
+        <div style="font-size:8.5pt; font-weight:800; color:#065f46; letter-spacing:0.12em; text-transform:uppercase;">HistoryStep • Key Stage 2 Primary History</div>
         <h1 style="font-family:'Cinzel',serif; font-size:22pt; color:#022c22; margin:4mm 0 2mm;">JUNIOR HISTORIAN AWARD</h1>
         <div style="font-family:'Lora',serif; font-style:italic; font-size:11pt; color:#047857;">Anglo-Saxons &amp; Vikings — Struggle for the Kingdom of England (AD 410–1066)</div>
       </div>
@@ -709,7 +709,7 @@ function buildMasterWorkbookHtml(unitData) {
       </div>
     </div>
     <div class="ws-foot" style="margin-top:3mm;">
-      <span>The History Revision Hub • Key Stage 2 Master Pupil Workbook</span>
+      <span>HistoryStep • Key Stage 2 Master Pupil Workbook</span>
       <span class="ws-pg">Page 16 of 16</span>
     </div>
   </div>
@@ -800,7 +800,7 @@ function buildRetrievalCompanionHtml(unitData) {
   <!-- PAGE 1: COVER & SCORE LEDGER -->
   <div class="rc-page">
     <div style="background:linear-gradient(135deg,#022c22 0%,#065f46 100%); color:#fff; padding:5mm 6mm; border-radius:8px; border-bottom:3px solid #f59e0b;">
-      <div style="font-size:7.4pt; font-weight:800; color:#fde68a; text-transform:uppercase;">The History Revision Hub • Spaced Retrieval &amp; Homework Companion</div>
+      <div style="font-size:7.4pt; font-weight:800; color:#fde68a; text-transform:uppercase;">HistoryStep • Spaced Retrieval &amp; Homework Companion</div>
       <h1 style="font-family:'Cinzel',serif; font-size:16.5pt; margin:1.5mm 0;">ANGLO-SAXONS &amp; VIKINGS (24 CORE QUESTIONS)</h1>
       <div style="font-family:'Lora',serif; font-style:italic; font-size:9.2pt; color:#d1fae5;">Low-Stakes Memory Practice Across Enquiries 1 to 6 • Key Stage 2</div>
     </div>
@@ -880,7 +880,7 @@ function buildRetrievalCompanionHtml(unitData) {
       </div>
     </div>
     <div class="rc-foot">
-      <span>The History Revision Hub • Key Stage 2 Retrieval Companion</span>
+      <span>HistoryStep • Key Stage 2 Retrieval Companion</span>
       <span>Page 4 of 4</span>
     </div>
   </div>
@@ -935,7 +935,7 @@ function buildSchemeOfWorkHtml(unitData) {
           .join('')}
       </div>
       <div class="sow-foot">
-        <span>The History Revision Hub • Walk-In Primary Teacher Guide</span>
+        <span>HistoryStep • Walk-In Primary Teacher Guide</span>
         <span class="sow-pill">Page ${pgNum} of 6</span>
       </div>
     </div>`;
@@ -1005,7 +1005,7 @@ function buildSchemeOfWorkHtml(unitData) {
     </div>
 
     <div class="sow-foot">
-      <span>The History Revision Hub • Walk-In Primary Teacher Guide</span>
+      <span>HistoryStep • Walk-In Primary Teacher Guide</span>
       <span class="sow-pill">Page 1 of 6</span>
     </div>
   </div>
@@ -1042,7 +1042,7 @@ function buildSchemeOfWorkHtml(unitData) {
       </tbody>
     </table>
     <div class="sow-foot">
-      <span>The History Revision Hub • Walk-In Primary Teacher Guide</span>
+      <span>HistoryStep • Walk-In Primary Teacher Guide</span>
       <span class="sow-pill">Page 2 of 6</span>
     </div>
   </div>
@@ -1075,11 +1075,11 @@ function buildSchemeOfWorkHtml(unitData) {
       </div>
       <div class="panel" style="border-left-color:#15803d; background:#f0fdf4;">
         <h3>Commercial Copyright &amp; Provenance Assurance</h3>
-        <p>Every visual plate and primary text extract in <em>Anglo-Saxons &amp; Vikings</em> has been audited against Wikimedia Commons metadata and UK CDPA 1988 rules (strictly Public Domain, CC0, CC BY, CC BY-SA with attribution, out-of-copyright translations, and original History Revision Hub Cartography). Full accession credits appear in <code>ks2_anglo_saxons_vikings_source_bibliography.pdf</code>.</p>
+        <p>Every visual plate and primary text extract in <em>Anglo-Saxons &amp; Vikings</em> has been audited against Wikimedia Commons metadata and UK CDPA 1988 rules (strictly Public Domain, CC0, CC BY, CC BY-SA with attribution, out-of-copyright translations, and original HistoryStep Cartography). Full accession credits appear in <code>ks2_anglo_saxons_vikings_source_bibliography.pdf</code>.</p>
       </div>
     </div>
     <div class="sow-foot">
-      <span>The History Revision Hub • Walk-In Primary Teacher Guide</span>
+      <span>HistoryStep • Walk-In Primary Teacher Guide</span>
       <span class="sow-pill">Page 6 of 6</span>
     </div>
   </div>
@@ -1122,7 +1122,7 @@ function buildBibliographyHtml(rightsUnit) {
 </head>
 <body>
   <div class="hdr">
-    <div style="font-size:7pt;font-weight:700;color:#fde68a;text-transform:uppercase;">The History Revision Hub • Commercial Rights &amp; Provenance Register</div>
+    <div style="font-size:7pt;font-weight:700;color:#fde68a;text-transform:uppercase;">HistoryStep • Commercial Rights &amp; Provenance Register</div>
     <h1>KS2: Anglo-Saxons &amp; Vikings (AD 410–1066) — Source &amp; Licence Bibliography</h1>
     <div style="font-size:8pt;color:#d1fae5;">100% Commercially Cleared Assets (Public Domain, CC0 1.0, CC BY, CC BY-SA &amp; Original Studio Cartography • Zero NC/ND Licences)</div>
   </div>

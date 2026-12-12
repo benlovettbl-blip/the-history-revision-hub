@@ -215,7 +215,7 @@ function renderBookletMarkSchemeBody(booklet) {
   return `
     <div class="banner">
       <div style="font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        The History Revision Hub &bull; Page-Matched Teacher Mark Scheme &amp; Green-Quoted WAGOLLs
+        HistoryStep &bull; Page-Matched Teacher Mark Scheme &amp; Green-Quoted WAGOLLs
       </div>
       <h1 style="margin: 4px 0; font-size: 1.42rem;">
         ${esc(booklet.uCfg.courseTitle)} — Key Topic ${booklet.ktMeta.ktNum}: ${esc(booklet.ktMeta.title)}
@@ -285,7 +285,7 @@ function wrapHtml(docTitle, unitId, bodyHtml) {
   </div>
   ${bodyHtml}
   <footer style="margin-top: 20px; padding-top: 8px; border-top: 1px solid #cbd5e1; font-size: 0.72rem; color: #64748b; text-align: center; line-height: 1.45;">
-    Aligned to Cambridge OCR GCSE (9–1) Ancient History (J198). The History Revision Hub is an independent educational publisher and is not affiliated with or endorsed by Cambridge OCR.
+    Aligned to Cambridge OCR GCSE (9–1) Ancient History (J198). HistoryStep is an independent educational publisher and is not affiliated with or endorsed by Cambridge OCR.
   </footer>
 </body>
 </html>`;

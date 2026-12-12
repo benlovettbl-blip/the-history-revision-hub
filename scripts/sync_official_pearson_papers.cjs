@@ -5,7 +5,7 @@
  *
  * Raw Pearson Edexcel past examination PDFs, mark schemes, and examiner reports
  * (including JCQ secure-series documents) must NEVER be copied into `public/`
- * or hosted/redistributed by The History Revision Hub.
+ * or hosted/redistributed by HistoryStep.
  *
  * Publicly released past papers are linked externally to Pearson's official portal:
  * https://qualifications.pearson.com/en/support/support-topics/exams/past-papers.html

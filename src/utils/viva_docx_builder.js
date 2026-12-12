@@ -51,7 +51,7 @@ export function normalizePlanPayload(raw = {}) {
     : [];
 
   return {
-    unitTitle: String(raw.unitTitle || 'History Revision Hub').trim(),
+    unitTitle: String(raw.unitTitle || 'HistoryStep').trim(),
     lessonTitle: String(raw.lessonTitle || 'Lesson Enquiry').trim(),
     questionText: String(raw.questionText || 'Essay Question').trim(),
     tariff: String(raw.tariff || '').trim(),
@@ -107,7 +107,7 @@ export function buildVivaEssayPlanDocxBytes(rawPayload = {}) {
   // Masthead
   bodyParts.push(
     wPara(
-      wRun("THE HISTORY REVISION HUB  •  90-SECOND HISTORIAN'S VIVA ESSAY PLAN", {
+      wRun("HISTORYSTEP  •  90-SECOND HISTORIAN'S VIVA ESSAY PLAN", {
         bold: true,
         sizeHalfPts: 16,
         color: '4338CA',
@@ -275,7 +275,7 @@ export function buildVivaEssayPlanDocxBytes(rawPayload = {}) {
   bodyParts.push(
     wPara(
       wRun(
-        "Prepared in The History Revision Hub 90-Second Historian's Viva • Bring this plan to your next lesson.",
+        "Prepared in HistoryStep 90-Second Historian's Viva • Bring this plan to your next lesson.",
         { italic: true, sizeHalfPts: 16, color: '64748B' },
       ),
       { spaceBefore: 120, spaceAfter: 0 },
@@ -337,14 +337,14 @@ export function buildVivaEssayPlanDocxBytes(rawPayload = {}) {
   const coreXml = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <cp:coreProperties xmlns:cp="http://schemas.openxmlformats.org/package/2006/metadata/core-properties" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <dc:title>${escapeXml(p.lessonTitle)} — Historian&apos;s Viva Essay Plan</dc:title>
-  <dc:creator>The History Revision Hub</dc:creator>
+  <dc:creator>HistoryStep</dc:creator>
   <dcterms:created xsi:type="dcterms:W3CDTF">${nowIso}</dcterms:created>
   <dcterms:modified xsi:type="dcterms:W3CDTF">${nowIso}</dcterms:modified>
 </cp:coreProperties>`;
 
   const appXml = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <Properties xmlns="http://schemas.openxmlformats.org/officeDocument/2006/extended-properties">
-  <Application>The History Revision Hub</Application>
+  <Application>HistoryStep</Application>
 </Properties>`;
 
   return createStoredZip([
@@ -420,7 +420,7 @@ export function buildVivaEssayPlanPrintHtml(rawPayload = {}) {
 <body>
   <div class="sheet">
     <div class="cut-note">Cut &amp; Stick in Exercise Book / Bring to Next Lesson</div>
-    <div class="brand">The History Revision Hub &bull; 90-Second Historian&rsquo;s Viva Essay Plan</div>
+    <div class="brand">HistoryStep &bull; 90-Second Historian&rsquo;s Viva Essay Plan</div>
     <h1>${escHtml(p.lessonTitle)}</h1>
     <div class="meta">
       <span><strong>Name:</strong> ${escHtml(p.pupilName || '______________________')}</span>
@@ -439,7 +439,7 @@ export function buildVivaEssayPlanPrintHtml(rawPayload = {}) {
     <div>${escHtml(p.sourceChallengeHandled)}</div>
     ${p.keyTermsUsed.length > 0 ? `<h2>4. Key Terms to Include</h2><div class="terms">${escHtml(p.keyTermsUsed.join('  •  '))}</div>` : ''}
     ${p.nextLessonChecklist.length > 0 ? `<h2>Next-Lesson Write-Up Checklist</h2><ul>${p.nextLessonChecklist.map((c) => `<li>[ &nbsp; ] ${escHtml(c)}</li>`).join('')}</ul>` : ''}
-    <div class="foot">Built from your own spoken ideas in The History Revision Hub &bull; Write up in full in your next lesson.</div>
+    <div class="foot">Built from your own spoken ideas in HistoryStep &bull; Write up in full in your next lesson.</div>
   </div>
 </body>
 </html>`;

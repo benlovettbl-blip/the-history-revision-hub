@@ -1,5 +1,5 @@
 /**
- * The History Revision Hub — Virtual Chess Set & Computer Coach Engine
+ * HistoryStep — Virtual Chess Set & Computer Coach Engine
  * Self-contained FIDE legal chess rules, crisp Staunton SVG pieces, algebraic move log,
  * chess clocks, 2-Player Pass-and-Play, and 3-level Computer Coach (Easy / Medium / Hard).
  */

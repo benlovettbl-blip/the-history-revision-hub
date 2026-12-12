@@ -16,9 +16,13 @@ export const WEIMAR_KT1_LESSONS = {
   kt1_1: {
     id: 'kt1_1',
     unitId: 'weimar_nazi_germany',
+    boardMode: 'shared_enquiry',
+    mastheadBadge: 'GCSE HISTORY • WEIMAR GERMANY',
+    hookBadge: 'GCSE KEY ENQUIRY  •  EDEXCEL & AQA',
+    endcardBoard: 'Edexcel 1HI0/31 & AQA 8145/1A/B',
     outFolder: 'V3_PILOT_KT1_1_Origins_1918-19',
     headerTitle: 'KT 1.1: Origins of the Weimar Republic (1918–19)',
-    examQuestion: 'Explain why the Weimar Republic faced instability in its early years (1919–23). [12 marks]',
+    examQuestion: 'Why did the Weimar Republic face severe instability from its birth (1918–19)?',
     breadcrumbs: [
       { id: 1, label: '1. BIRTH' },
       { id: 2, label: '2. ARMY PACT' },
@@ -29,9 +33,13 @@ export const WEIMAR_KT1_LESSONS = {
     nextCardSub: 'Coups & 1923 Hyperinflation',
     youtubeTitle: 'How the Weimar Republic Was Born (1918–19) & Its 2 Fatal Flaws | Edexcel & AQA GCSE (2027)',
     youtubeDescriptionLead:
-      'Answer the 12-mark GCSE exam question "Explain why the Weimar Republic faced instability in its early years (1919–23)" in under 3 minutes — structured note headings, Caviglioli causal diagrams, Grade 4 vs Grade 9 upgrade, and a 5-second blurt check (Updated for Edexcel 1HI0/31 Issue 6 & AQA 8145 2027).',
+      'Master the key GCSE Weimar enquiry "Why did the Weimar Republic face severe instability from its birth (1918–19)?" in under 3 minutes — structured note headings, Caviglioli causal diagrams, Grade 4 vs Grade 9 upgrade, and a 5-second blurt check.',
+    examBoardMapping: [
+      '• Pearson Edexcel 1HI0/31 (Weimar & Nazi Germany): Q2 12m "Explain why..." & Q3d 16+4 SPaG Interpretations',
+      '• AQA 8145/1A/B (Germany 1890–1945): Q4 4m Describe, Q5 8m "In what ways..." & Q6 12m Two-Bullet Evaluation',
+    ],
     pinnedComment:
-      'Quick GCSE Recall Check: How did Proportional Representation AND Article 48 weaken Weimar democracy? Write your 2-sentence answer below, then test yourself on all 20 questions at https://historyrevisionhub.co.uk/weimar-nazi-germany/',
+      'Quick GCSE Recall Check: How did Proportional Representation AND Article 48 weaken Weimar democracy? Write your 2-sentence answer below, then test yourself on all 20 questions at https://historystep.co.uk/weimar-nazi-germany/',
     thumb: {
       image: '/images/upgraded/gcse-p3/weimar_l01_banner_berlin_revolution_1918.jpg',
       line1: 'WEIMAR',
@@ -75,8 +83,8 @@ export const WEIMAR_KT1_LESSONS = {
         image: '/images/upgraded/gcse-p3/weimar_l01_banner_berlin_revolution_1918.jpg',
         credit: 'Berlin Pro-Government Lorry, Winter 1918–19 • U.S. NARA (Public Domain)',
         tag: 'START YOUR NOTES HERE',
-        heading: 'Today’s Exam Target',
-        preMythBannerText: '3 NOTE-TAKING HEADINGS TO ANSWER THIS 12-MARK QUESTION',
+        heading: 'Today’s Key Enquiry',
+        preMythBannerText: '3 NOTE-TAKING HEADINGS TO ANSWER THIS ENQUIRY',
         mythBannerText: 'COMMON MISTAKE: BLAMING VERSAILLES ALONE — FRACTURES BEGAN IN 1918',
         pillars: [
           { num: '1', title: 'VIOLENT BIRTH', sub: 'Blockade, Kiel & Kaiser’s flight', col: '#FBBF24', bg: '#251E10' },
@@ -85,9 +93,9 @@ export const WEIMAR_KT1_LESSONS = {
         ],
         clauses: [
           {
-            bullet: '12-mark goal: explain WHY Weimar was weak',
+            bullet: 'Enquiry: why Weimar was unstable in 1918–19',
             spoken:
-              'Look at this classic twelve-mark question: explain why the Weimar Republic faced instability in its early years.',
+              'Look at today’s key GCSE enquiry: why did the Weimar Republic face severe instability right from its birth?',
           },
           {
             bullet: 'Don’t blame Versailles alone — start in 1918',
@@ -151,7 +159,7 @@ export const WEIMAR_KT1_LESSONS = {
         ],
         insetTitle: 'Mutinying sailors at Kiel',
         insetMeta: 'Nov 1918 • Bundesarchiv',
-        linkHeading: 'LINK TO 12-MARK QUESTION',
+        linkHeading: 'LINK TO KEY ENQUIRY',
         linkLines: ['Weimar was born', 'from military defeat', 'and street chaos—', 'not peaceful consent.'],
         clauses: [
           {
@@ -313,16 +321,16 @@ export const WEIMAR_KT1_LESSONS = {
         noteSectionLabel: 'EXAMINER MARK-SCHEME UPGRADE • PAUSE TO SCREENSHOT',
         chapter: '4. Examiner Trap: Grade 4 vs Grade 9 Model Answer',
         voiceKey: 'yt_examiner',
-        credit: 'Examiner Mark-Scheme Diagnostic • Answering Today’s 12-Mark Exam Question',
-        tag: 'EXAMINER TRAP • EDEXCEL & AQA',
+        credit: 'Examiner Diagnostic • Grade 4 vs Grade 9 Analysis',
+        tag: 'EXAMINER TRAP • GRADE 4 VS GRADE 9',
         heading: 'Don’t Just Describe Laws',
         pureSilence: true,
-        examStem: 'Explain why the Weimar Republic faced instability in its early years (1919–23). [12 marks]',
+        examStem: 'Why did the Weimar Republic face severe instability from its birth (1918–19)?',
         grade4Text: 'The Weimar Constitution had Proportional Representation and Article 48, which let the President pass emergency laws.',
-        grade4Verdict: 'DESCRIBES LAWS ONLY — CAPS IN LEVEL 2 (5/12)',
+        grade4Verdict: 'DESCRIBES LAWS ONLY — STUCK AT GRADE 4',
         grade9Part1: 'Proportional Representation splintered the Reichstag into fragile coalitions that collapsed in crises,',
         grade9Part2: 'forcing presidents to overuse Article 48 decrees—normalising rule without parliament.',
-        grade9Verdict: 'LINKS MECHANISM → POLITICAL INSTABILITY (LEVEL 4: 11–12/12)',
+        grade9Verdict: 'LINKS MECHANISM → POLITICAL INSTABILITY → GRADE 9',
         clauses: [
           {
             bullet: 'Trap: describing laws without impact',
@@ -330,7 +338,7 @@ export const WEIMAR_KT1_LESSONS = {
           },
           {
             bullet: 'Link PR to collapsing coalitions',
-            spoken: 'To hit Level Four on today’s twelve-mark question, link Proportional Representation directly to weak, short-lived coalitions,',
+            spoken: 'To reach Grade Nine, link Proportional Representation directly to weak, short-lived coalitions,',
           },
           {
             bullet: 'Link Article 48 to bypassing democracy',
@@ -358,9 +366,13 @@ export const WEIMAR_KT1_LESSONS = {
   kt1_2: {
     id: 'kt1_2',
     unitId: 'weimar_nazi_germany',
+    boardMode: 'shared_enquiry',
+    mastheadBadge: 'GCSE HISTORY • WEIMAR GERMANY',
+    hookBadge: 'GCSE KEY ENQUIRY  •  EDEXCEL & AQA',
+    endcardBoard: 'Edexcel 1HI0/31 & AQA 8145/1A/B',
     outFolder: 'V3_2_KT1_2_Early_Challenges_1919-23',
     headerTitle: 'KT 1.2: Early Challenges to the Republic (1919–23)',
-    examQuestion: 'Explain why there were challenges to the Weimar Republic in the years 1919–23. [12 marks]',
+    examQuestion: 'Why did the Weimar Republic nearly collapse in the years 1919–23?',
     breadcrumbs: [
       { id: 1, label: '1. VERSAILLES' },
       { id: 2, label: '2. COUPS' },
@@ -371,9 +383,13 @@ export const WEIMAR_KT1_LESSONS = {
     nextCardSub: 'Stresemann & Golden Years',
     youtubeTitle: 'Why Weimar Nearly Collapsed (1919–23): Versailles, Coups & Hyperinflation | GCSE History (2027)',
     youtubeDescriptionLead:
-      'Master the 12-mark GCSE exam question "Explain why there were challenges to the Weimar Republic in the years 1919–23" in under 3 minutes — structured note headings covering Versailles, Spartacists vs Kapp Putsch, political assassinations, and the 1923 Ruhr hyperinflation crisis (Updated for Edexcel 1HI0/31 Issue 6 & AQA 8145 2027).',
+      'Master the key GCSE Weimar enquiry "Why did the Weimar Republic nearly collapse in the years 1919–23?" in under 3 minutes — structured note headings covering Versailles, Spartacists vs Kapp Putsch, political assassinations, and the 1923 Ruhr hyperinflation crisis.',
+    examBoardMapping: [
+      '• Pearson Edexcel 1HI0/31 (Weimar & Nazi Germany): Q2 12m "Explain why..." & Q3d 16+4 SPaG Interpretations',
+      '• AQA 8145/1A/B (Germany 1890–1945): Q4 4m Describe, Q5 8m "In what ways..." & Q6 12m Two-Bullet Evaluation',
+    ],
     pinnedComment:
-      'Quick GCSE Recall Check: Explain how the 1923 French occupation of the Ruhr triggered German hyperinflation AND which social class suffered worst. Write your 2-sentence answer below, then test yourself on all 20 questions at https://historyrevisionhub.co.uk/weimar-nazi-germany/',
+      'Quick GCSE Recall Check: Explain how the 1923 French occupation of the Ruhr triggered German hyperinflation AND which social class suffered worst. Write your 2-sentence answer below, then test yourself on all 20 questions at https://historystep.co.uk/weimar-nazi-germany/',
     thumb: {
       image: '/images/upgraded/gcse-p3/weimar_l02_banner_ruhr_occupation_dortmund_1923.jpg',
       line1: 'WEIMAR',
@@ -423,8 +439,8 @@ export const WEIMAR_KT1_LESSONS = {
         image: '/images/upgraded/gcse-p3/weimar_l02_banner_ruhr_occupation_dortmund_1923.jpg',
         credit: 'French Troops & Armoured Car in Dortmund, 1923 • Library of Congress (Public Domain)',
         tag: 'START YOUR NOTES HERE',
-        heading: 'Today’s Exam Target',
-        preMythBannerText: '3 NOTE-TAKING HEADINGS TO ANSWER THIS 12-MARK QUESTION',
+        heading: 'Today’s Key Enquiry',
+        preMythBannerText: '3 NOTE-TAKING HEADINGS TO ANSWER THIS ENQUIRY',
         mythBannerText: 'COMMON MISTAKE: LISTING CRISES — LINK VERSAILLES TO 1923 COLLAPSE',
         pillars: [
           { num: '1', title: 'VERSAILLES', sub: 'Diktat, £6.6bn & Dolchstoss myth', col: '#FBBF24', bg: '#251E10' },
@@ -433,9 +449,9 @@ export const WEIMAR_KT1_LESSONS = {
         ],
         clauses: [
           {
-            bullet: '12-mark goal: explain WHY Weimar faced threats',
+            bullet: 'Enquiry: why Weimar faced 1919–23 threats',
             spoken:
-              'Here is the classic twelve-mark exam question: explain why the Weimar Republic faced severe challenges between nineteen-nineteen and nineteen-twenty-three.',
+              'Look at today’s key GCSE enquiry: why did the Weimar Republic nearly collapse between nineteen-nineteen and nineteen-twenty-three?',
           },
           {
             bullet: 'Don’t just list events — link causes together',
@@ -652,7 +668,7 @@ export const WEIMAR_KT1_LESSONS = {
         ],
         insetTitle: 'Buying bread with notes',
         insetMeta: 'Berlin, 1923 • BnF Gallica',
-        linkHeading: 'LINK TO 12-MARK QUESTION',
+        linkHeading: 'LINK TO KEY ENQUIRY',
         linkLines: ['Middle-class savers', 'lost lifelong pensions', 'overnight—shattering', 'faith in democracy.'],
         clauses: [
           {
@@ -681,16 +697,16 @@ export const WEIMAR_KT1_LESSONS = {
         noteSectionLabel: 'EXAMINER MARK-SCHEME UPGRADE • PAUSE TO SCREENSHOT',
         chapter: '4. Examiner Trap: Grade 4 vs Grade 9 Model Answer',
         voiceKey: 'yt_examiner',
-        credit: 'Examiner Mark-Scheme Diagnostic • Answering Today’s 12-Mark Exam Question',
-        tag: 'EXAMINER TRAP • EDEXCEL & AQA',
+        credit: 'Examiner Diagnostic • Grade 4 vs Grade 9 Analysis',
+        tag: 'EXAMINER TRAP • GRADE 4 VS GRADE 9',
         heading: 'Connect Cause to Ruin',
         pureSilence: true,
-        examStem: 'Explain why there were challenges to the Weimar Republic in the years 1919–23. [12 marks]',
+        examStem: 'Why did the Weimar Republic nearly collapse in the years 1919–23?',
         grade4Text: 'In 1919 Germany signed the Treaty of Versailles, and in 1923 French troops invaded the Ruhr and bread cost billions.',
-        grade4Verdict: 'NARRATIVE LIST ONLY — CAPS IN LEVEL 2 (5/12)',
+        grade4Verdict: 'NARRATIVE LIST ONLY — STUCK AT GRADE 4',
         grade9Part1: 'Versailles reparations triggered the 1923 Ruhr occupation when Germany defaulted,',
         grade9Part2: 'forcing Weimar to print money for Passive Resistance—wiping out middle-class savings and trust.',
-        grade9Verdict: 'LINKS VERSAILLES → RUHR → INSTABILITY (LEVEL 4: 11–12/12)',
+        grade9Verdict: 'LINKS VERSAILLES → RUHR → INSTABILITY → GRADE 9',
         clauses: [
           {
             bullet: 'Trap: listing crises without causal links',
@@ -698,7 +714,7 @@ export const WEIMAR_KT1_LESSONS = {
           },
           {
             bullet: 'Link reparations directly to 1923 Ruhr',
-            spoken: 'To reach Level Four on this twelve-mark question, explain how Versailles reparations triggered the nineteen-twenty-three Ruhr occupation,',
+            spoken: 'To reach Grade Nine, explain how Versailles reparations triggered the nineteen-twenty-three Ruhr occupation,',
           },
           {
             bullet: 'Link money printing to middle-class anger',
@@ -726,9 +742,13 @@ export const WEIMAR_KT1_LESSONS = {
   kt1_3: {
     id: 'kt1_3',
     unitId: 'weimar_nazi_germany',
+    boardMode: 'shared_enquiry',
+    mastheadBadge: 'GCSE HISTORY • WEIMAR GERMANY',
+    hookBadge: 'GCSE KEY ENQUIRY  •  EDEXCEL & AQA',
+    endcardBoard: 'Edexcel 1HI0/31 & AQA 8145/1A/B',
     outFolder: 'V3_2_KT1_3_Recovery_1924-29',
     headerTitle: 'KT 1.3: The Recovery of the Republic (1924–29)',
-    examQuestion: 'Explain why the German economy and international standing recovered in the years 1924–29. [12 marks]',
+    examQuestion: 'How far did Stresemann’s policies truly rescue Weimar Germany (1924–29)?',
     breadcrumbs: [
       { id: 1, label: '1. CURRENCY' },
       { id: 2, label: '2. US LOANS' },
@@ -739,9 +759,13 @@ export const WEIMAR_KT1_LESSONS = {
     nextCardSub: 'Wages, Women & Weimar Culture',
     youtubeTitle: 'Did Stresemann Really Save Weimar? (1924–29) | Edexcel & AQA GCSE History (2027)',
     youtubeDescriptionLead:
-      'Master the 12-mark GCSE exam question "Explain why the German economy and international standing recovered in the years 1924–29" in under 3 minutes — Rentenmark, Dawes Plan, Locarno Pact, League of Nations, Young Plan, and Stresemann’s "dancing on a volcano" warning (Updated for Edexcel 1HI0/31 Issue 6 & AQA 8145 2027).',
+      'Master the key GCSE Weimar enquiry "How far did Stresemann’s policies truly rescue Weimar Germany (1924–29)?" in under 3 minutes — Rentenmark, Dawes Plan, Locarno Pact, League of Nations, Young Plan, and Stresemann’s "dancing on a volcano" warning.',
+    examBoardMapping: [
+      '• Pearson Edexcel 1HI0/31 (Weimar & Nazi Germany): Q2 12m "Explain why..." & Q3d 16+4 SPaG Interpretations',
+      '• AQA 8145/1A/B (Germany 1890–1945): Q4 4m Describe, Q5 8m "In what ways..." & Q6 12m Two-Bullet Evaluation',
+    ],
     pinnedComment:
-      'Quick GCSE Recall Check: Why did Gustav Stresemann warn in 1929 that Germany was "dancing on a volcano" despite the Dawes Plan and Locarno Pact? Drop your 2-sentence answer below, then revise all 20 questions at https://historyrevisionhub.co.uk/weimar-nazi-germany/',
+      'Quick GCSE Recall Check: Why did Gustav Stresemann warn in 1929 that Germany was "dancing on a volcano" despite the Dawes Plan and Locarno Pact? Drop your 2-sentence answer below, then revise all 20 questions at https://historystep.co.uk/weimar-nazi-germany/',
     thumb: {
       image: '/images/weimar_nazi_germany/kt1/wng_l03_b4_stresemann_kellogg_briand_1928.jpg',
       line1: 'WEIMAR',
@@ -791,8 +815,8 @@ export const WEIMAR_KT1_LESSONS = {
         image: '/images/upgraded/gcse-p3/weimar_l03_banner_locarno_treaties_1925.jpg',
         credit: 'Gustav Stresemann & Delegation at Locarno, Oct 1925 • Public Domain',
         tag: 'START YOUR NOTES HERE',
-        heading: 'Today’s Exam Target',
-        preMythBannerText: '3 NOTE-TAKING HEADINGS TO ANSWER THIS 12-MARK QUESTION',
+        heading: 'Today’s Key Enquiry',
+        preMythBannerText: '3 NOTE-TAKING HEADINGS TO ANSWER THIS ENQUIRY',
         mythBannerText: 'COMMON MISTAKE: TREATING RECOVERY AS PERMANENT — WEIGH ITS FRAGILITY',
         pillars: [
           { num: '1', title: 'CURRENCY', sub: 'Rentenmark & 1924 Reichsmark', col: '#FBBF24', bg: '#251E10' },
@@ -801,9 +825,9 @@ export const WEIMAR_KT1_LESSONS = {
         ],
         clauses: [
           {
-            bullet: '12-mark goal: explain WHY Weimar recovered',
+            bullet: 'Enquiry: how far Stresemann rescued Weimar',
             spoken:
-              'Look at this twelve-mark exam question: explain why Germany’s economy and international standing recovered between nineteen-twenty-four and nineteen-twenty-nine.',
+              'Look at today’s key GCSE enquiry: how far did Gustav Stresemann’s policies truly rescue Weimar Germany between nineteen-twenty-four and nineteen-twenty-nine?',
           },
           {
             bullet: 'Don’t miss the hidden weakness underneath',
@@ -867,7 +891,7 @@ export const WEIMAR_KT1_LESSONS = {
         ],
         insetTitle: 'Deutsche Rentenbank Board',
         insetMeta: '1923 • Library of Congress',
-        linkHeading: 'LINK TO 12-MARK QUESTION',
+        linkHeading: 'LINK TO KEY ENQUIRY',
         linkLines: ['Stable money restarted', 'wages, taxes, and', 'domestic confidence', 'within one year.'],
         clauses: [
           {
@@ -1049,16 +1073,16 @@ export const WEIMAR_KT1_LESSONS = {
         noteSectionLabel: 'EXAMINER MARK-SCHEME UPGRADE • PAUSE TO SCREENSHOT',
         chapter: '4. Examiner Trap: Grade 4 vs Grade 9 Model Answer',
         voiceKey: 'yt_examiner',
-        credit: 'Examiner Mark-Scheme Diagnostic • Answering Today’s 12-Mark Exam Question',
-        tag: 'EXAMINER TRAP • EDEXCEL & AQA',
+        credit: 'Examiner Diagnostic • Grade 4 vs Grade 9 Analysis',
+        tag: 'EXAMINER TRAP • GRADE 4 VS GRADE 9',
         heading: 'Link Loans to Trust',
         pureSilence: true,
-        examStem: 'Explain why the German economy and international standing recovered in the years 1924–29. [12 marks]',
+        examStem: 'How far did Stresemann’s policies truly rescue Weimar Germany (1924–29)?',
         grade4Text: 'Stresemann introduced the Rentenmark in 1923, agreed the Dawes Plan in 1924, and signed the Locarno Pact in 1925.',
-        grade4Verdict: 'LISTS POLICIES ONLY — CAPS IN LEVEL 2 (5/12)',
+        grade4Verdict: 'LISTS POLICIES ONLY — STUCK AT GRADE 4',
         grade9Part1: 'The Rentenmark and Dawes Plan restarted industry and reparations, proving Germany was a reliable partner',
         grade9Part2: 'and unlocking Locarno and League entry—though prosperity stayed vulnerable on short-term US loans.',
-        grade9Verdict: 'LINKS ECONOMY → DIPLOMACY + FRAGILITY (LEVEL 4: 11–12/12)',
+        grade9Verdict: 'LINKS ECONOMY → DIPLOMACY + FRAGILITY → GRADE 9',
         clauses: [
           {
             bullet: 'Trap: listing plans without linking them',
@@ -1066,7 +1090,7 @@ export const WEIMAR_KT1_LESSONS = {
           },
           {
             bullet: 'Link currency + Dawes to Allied trust',
-            spoken: 'For Level Four on this twelve-mark question, show how stable money and Dawes loans revived reparations and earned Allied trust at Locarno,',
+            spoken: 'To reach Grade Nine, show how stable money and Dawes loans revived reparations and earned Allied trust at Locarno,',
           },
           {
             bullet: 'Balance recovery with US credit risk',
@@ -1094,9 +1118,13 @@ export const WEIMAR_KT1_LESSONS = {
   kt1_4: {
     id: 'kt1_4',
     unitId: 'weimar_nazi_germany',
+    boardMode: 'shared_enquiry',
+    mastheadBadge: 'GCSE HISTORY • WEIMAR GERMANY',
+    hookBadge: 'GCSE KEY ENQUIRY  •  EDEXCEL & AQA',
+    endcardBoard: 'Edexcel 1HI0/31 & AQA 8145/1A/B',
     outFolder: 'V3_2_KT1_4_Changes_in_Society_1924-29',
     headerTitle: 'KT 1.4: Changes in Weimar Society (1924–29)',
-    examQuestion: 'Explain why there were significant social and cultural changes in Weimar Germany (1924–29). [12 marks]',
+    examQuestion: 'Why did Weimar society and culture change in 1924–29 — and why did it divide Germany?',
     breadcrumbs: [
       { id: 1, label: '1. LIVING' },
       { id: 2, label: '2. WOMEN' },
@@ -1107,9 +1135,13 @@ export const WEIMAR_KT1_LESSONS = {
     nextCardSub: 'DAP, 25-Point Programme & SA',
     youtubeTitle: 'Was Weimar’s “Golden Age” Real? Women, Bauhaus & Living Standards (1924–29) | GCSE History (2027)',
     youtubeDescriptionLead:
-      'Master the 12-mark GCSE exam question "Explain why there were significant social and cultural changes in Weimar Germany (1924–29)" in under 3 minutes — wages and welfare, the "New Woman" (Neue Frau), Bauhaus architecture, Otto Dix, Weimar cinema, and conservative backlash (Updated for Edexcel 1HI0/31 Issue 6 & AQA 8145 2027).',
+      'Master the key GCSE Weimar enquiry "Why did Weimar society and culture change in 1924–29 — and why did it divide Germany?" in under 3 minutes — wages and welfare, the "New Woman" (Neue Frau), Bauhaus architecture, Otto Dix, Weimar cinema, and conservative backlash.',
+    examBoardMapping: [
+      '• Pearson Edexcel 1HI0/31 (Weimar & Nazi Germany): Q2 12m "Explain why..." & Q3d 16+4 SPaG Interpretations',
+      '• AQA 8145/1A/B (Germany 1890–1945): Q4 4m Describe, Q5 8m "In what ways..." & Q6 12m Two-Bullet Evaluation',
+    ],
     pinnedComment:
-      'Quick GCSE Recall Check: Why did Weimar’s 1920s cultural boom ("New Woman", Bauhaus, Otto Dix) deepen divisions between Berlin and rural Germany? Write your 2-sentence answer below, then test yourself on all 20 questions at https://historyrevisionhub.co.uk/weimar-nazi-germany/',
+      'Quick GCSE Recall Check: Why did Weimar’s 1920s cultural boom ("New Woman", Bauhaus, Otto Dix) deepen divisions between Berlin and rural Germany? Write your 2-sentence answer below, then test yourself on all 20 questions at https://historystep.co.uk/weimar-nazi-germany/',
     thumb: {
       image: '/images/weimar_nazi_germany/kt1/wng_l04_b2_bauhaus_dessau_gropius.jpg',
       line1: 'WEIMAR',
@@ -1159,8 +1191,8 @@ export const WEIMAR_KT1_LESSONS = {
         image: '/images/weimar_nazi_germany/kt1/wng_l04_banner_potsdamer_platz_1920s.jpg',
         credit: 'Potsdamer Platz Street Life, Berlin, 1920s • Landesarchiv Berlin (CC BY 4.0)',
         tag: 'START YOUR NOTES HERE',
-        heading: 'Today’s Exam Target',
-        preMythBannerText: '3 NOTE-TAKING HEADINGS TO ANSWER THIS 12-MARK QUESTION',
+        heading: 'Today’s Key Enquiry',
+        preMythBannerText: '3 NOTE-TAKING HEADINGS TO ANSWER THIS ENQUIRY',
         mythBannerText: 'COMMON MISTAKE: ASSUMING ALL GERMANS SHARED BERLIN’S GOLDEN AGE',
         pillars: [
           { num: '1', title: 'LIVING', sub: 'Wages +25%, welfare & housing', col: '#FBBF24', bg: '#251E10' },
@@ -1169,9 +1201,9 @@ export const WEIMAR_KT1_LESSONS = {
         ],
         clauses: [
           {
-            bullet: '12-mark goal: explain WHY society changed',
+            bullet: 'Enquiry: why Weimar society changed & divided',
             spoken:
-              'Here is a classic twelve-mark question: explain why there were significant social and cultural changes in Weimar Germany between nineteen-twenty-four and nineteen-twenty-nine.',
+              'Look at today’s key GCSE enquiry: why did Weimar society and culture change in the nineteen-twenties—and why did it divide Germany?',
           },
           {
             bullet: 'Don’t forget limits and rural backlash',
@@ -1400,16 +1432,16 @@ export const WEIMAR_KT1_LESSONS = {
         noteSectionLabel: 'EXAMINER MARK-SCHEME UPGRADE • PAUSE TO SCREENSHOT',
         chapter: '4. Examiner Trap: Grade 4 vs Grade 9 Model Answer',
         voiceKey: 'yt_examiner',
-        credit: 'Examiner Mark-Scheme Diagnostic • Answering Today’s 12-Mark Exam Question',
-        tag: 'EXAMINER TRAP • EDEXCEL & AQA',
+        credit: 'Examiner Diagnostic • Grade 4 vs Grade 9 Analysis',
+        tag: 'EXAMINER TRAP • GRADE 4 VS GRADE 9',
         heading: 'Explain Why & Limits',
         pureSilence: true,
-        examStem: 'Explain why there were significant social and cultural changes in Weimar Germany (1924–29). [12 marks]',
+        examStem: 'Why did Weimar society and culture change in 1924–29 — and why did it divide Germany?',
         grade4Text: 'Women cut their hair in a Bubikopf bob, Bauhaus built glass buildings, and people watched films like Metropolis.',
-        grade4Verdict: 'DESCRIBES FASHIONS ONLY — CAPS IN LEVEL 2 (5/12)',
+        grade4Verdict: 'DESCRIBES FASHIONS ONLY — STUCK AT GRADE 4',
         grade9Part1: 'Abolishing imperial censorship and securing Dawes-era wages freed urban women, Bauhaus designers, and UFA filmmakers,',
         grade9Part2: 'though uneven pay and “Cultural Bolshevism” backlash sharpened divides outside Berlin.',
-        grade9Verdict: 'EXPLAINS CAUSES + SOCIAL LIMITS (LEVEL 4: 11–12/12)',
+        grade9Verdict: 'EXPLAINS CAUSES + SOCIAL LIMITS → GRADE 9',
         clauses: [
           {
             bullet: 'Trap: describing styles without causes',
@@ -1417,7 +1449,7 @@ export const WEIMAR_KT1_LESSONS = {
           },
           {
             bullet: 'Link end of censorship & Dawes recovery',
-            spoken: 'To unlock Level Four on this twelve-mark question, link constitutional freedoms and Dawes-era wages directly to the New Woman and modernism,',
+            spoken: 'To reach Grade Nine, link constitutional freedoms and Dawes-era wages directly to the New Woman and modernism,',
           },
           {
             bullet: 'Evaluate uneven impact & rural backlash',

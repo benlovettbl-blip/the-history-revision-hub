@@ -47,7 +47,7 @@ function inferMetadataFromUsedIn(asset) {
 
   let repository = 'Wikimedia Commons Public Domain / Open Archive';
   const url = String(asset.sourceUrl || asset.source_url || '');
-  if (url.includes('naturalearthdata')) repository = 'The History Revision Hub Original IP / Natural Earth Vectors';
+  if (url.includes('naturalearthdata')) repository = 'HistoryStep Original IP / Natural Earth Vectors';
   else if (url.includes('wikimedia.org')) repository = 'Wikimedia Commons Archival Repository';
 
   return { lessonNum, lessonTitle, sourceId, repository };
@@ -80,7 +80,7 @@ const rightsEntry = {
   key_stage: 'GCSE (Key Stage 4)',
   exam_board: 'Pearson Edexcel GCSE (9–1) History Paper 3 Option 32 (1HI0/32)',
   legal_notice:
-    'Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Ltd. Independent educational resource authored by The History Revision Hub — not endorsed by Pearson. 100% cleared for commercial multi-school licensing.',
+    'Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Ltd. Independent educational resource authored by HistoryStep — not endorsed by Pearson. 100% cleared for commercial multi-school licensing.',
   total_lessons: lessons.length,
   total_sources: normalizedSources.length,
   sources: normalizedSources,

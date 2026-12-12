@@ -14,7 +14,7 @@ const CONTACT_OUT = path.join(
   'contact_sheets',
   'contact_pass3.png',
 );
-const UA = 'TheHistoryRevisionHub/2.0 (https://historyrevisionhub.co.uk; educational archival curation)';
+const UA = 'TheHistoryRevisionHub/2.0 (https://historystep.co.uk; educational archival curation)';
 
 function fetchJson(url) {
   return new Promise((resolve, reject) => {

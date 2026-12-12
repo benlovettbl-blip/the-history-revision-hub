@@ -774,7 +774,7 @@ function generateMasterHtml() {
     <div class="page">
         <div style="flex: 1; display: flex; flex-direction: column; margin-bottom: 3px; justify-content: space-between;">
             <div>
-                <div class="edexcel-banner">The History Revision Hub · Independent Practice (for Edexcel 1HI0/11)</div>
+                <div class="edexcel-banner">HistoryStep · Independent Practice (for Edexcel 1HI0/11)</div>
 
                 <!-- Clean Exam Header Box with Time & Marks -->
                 <div class="exam-header-box" style="margin-bottom: 4px;">
@@ -1040,7 +1040,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
+            <span>HistoryStep · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Section B: Medieval Medicine (c1250–c1500)</span>
             <span>Page 1 of 32</span>
         </div>
@@ -1158,7 +1158,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
+            <span>HistoryStep · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Question 5/6 Statement Essay (Full Page)</span>
             <span>Page 2 of 32</span>
         </div>
@@ -1235,7 +1235,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
+            <span>HistoryStep · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Renaissance Medicine (c1500–c1700)</span>
             <span>Page 3 of 32</span>
         </div>
@@ -1350,7 +1350,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
+            <span>HistoryStep · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Question 5/6 Statement Essay (Full Page)</span>
             <span>Page 4 of 32</span>
         </div>
@@ -1427,7 +1427,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
+            <span>HistoryStep · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for 18th &amp; 19th Century Surgery (c1700–c1900)</span>
             <span>Page 5 of 32</span>
         </div>
@@ -1543,7 +1543,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
+            <span>HistoryStep · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Question 5/6 Statement Essay (Full Page)</span>
             <span>Page 6 of 32</span>
         </div>
@@ -1620,7 +1620,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
+            <span>HistoryStep · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for 18th &amp; 19th Century Public Health &amp; Cholera</span>
             <span>Page 7 of 32</span>
         </div>
@@ -1736,7 +1736,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
+            <span>HistoryStep · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Question 5/6 Statement Essay (Full Page)</span>
             <span>Page 8 of 32</span>
         </div>
@@ -1813,7 +1813,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
+            <span>HistoryStep · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Modern Britain: Penicillin &amp; NHS (Pages 10–11)</span>
             <span>Page 9 of 32</span>
         </div>
@@ -1929,7 +1929,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
+            <span>HistoryStep · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Question 5/6 Statement Essay (Full Page)</span>
             <span>Page 10 of 32</span>
         </div>
@@ -2006,7 +2006,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
+            <span>HistoryStep · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for 21st Century Science, Genetics &amp; Prevention (Pages 12–13)</span>
             <span>Page 11 of 32</span>
         </div>
@@ -2121,7 +2121,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
+            <span>HistoryStep · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Question 5/6 Statement Essay (Full Page)</span>
             <span>Page 12 of 32</span>
         </div>
@@ -2198,7 +2198,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
+            <span>HistoryStep · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Synoptic &amp; Cross-Period Thematic Mastery (Pages 14–15)</span>
             <span>Page 13 of 32</span>
         </div>
@@ -2313,7 +2313,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
+            <span>HistoryStep · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Question 5/6 Statement Essay (Full Page)</span>
             <span>Page 14 of 32</span>
         </div>
@@ -2390,7 +2390,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
+            <span>HistoryStep · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Comparison Lab &amp; Live Simulation (Pages 16–17)</span>
             <span>Page 15 of 32</span>
         </div>
@@ -2468,7 +2468,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
+            <span>HistoryStep · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Paired Choice Timed Live Simulation (Page 17)</span>
             <span>Page 16 of 32</span>
         </div>
@@ -2554,7 +2554,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
+            <span>HistoryStep · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Section A: The Western Front (Pages 18–29)</span>
             <span>Page 17 of 32</span>
         </div>
@@ -2677,7 +2677,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
+            <span>HistoryStep · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Question 2(a) Source Utility (Sources A &amp; B)</span>
             <span>Page 18 of 32</span>
         </div>
@@ -2785,7 +2785,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
+            <span>HistoryStep · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Paragraph 2 (Source B Analysis &amp; Synthesis)</span>
             <span>Page 19 of 32</span>
         </div>
@@ -2820,7 +2820,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
+            <span>HistoryStep · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Western Front Set 2: Ypres (Pages 21–23)</span>
             <span>Page 20 of 32</span>
         </div>
@@ -2943,7 +2943,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
+            <span>HistoryStep · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Question 2(a) Set 2 (Sources C &amp; D)</span>
             <span>Page 21 of 32</span>
         </div>
@@ -3051,7 +3051,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
+            <span>HistoryStep · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Paragraph 2 (Source D Analysis &amp; Synthesis)</span>
             <span>Page 22 of 32</span>
         </div>
@@ -3086,7 +3086,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
+            <span>HistoryStep · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Western Front Set 3: Arras (Pages 24–26)</span>
             <span>Page 23 of 32</span>
         </div>
@@ -3209,7 +3209,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
+            <span>HistoryStep · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Question 2(a) Set 3 (Sources E &amp; F)</span>
             <span>Page 24 of 32</span>
         </div>
@@ -3317,7 +3317,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
+            <span>HistoryStep · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Paragraph 2 (Source F Analysis &amp; Synthesis)</span>
             <span>Page 25 of 32</span>
         </div>
@@ -3352,7 +3352,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
+            <span>HistoryStep · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Western Front Set 4: Cambrai (Pages 27–29)</span>
             <span>Page 26 of 32</span>
         </div>
@@ -3475,7 +3475,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
+            <span>HistoryStep · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Question 2(a) Set 4 (Sources G &amp; H)</span>
             <span>Page 27 of 32</span>
         </div>
@@ -3583,7 +3583,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
+            <span>HistoryStep · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Paragraph 2 (Source H Analysis &amp; Synthesis)</span>
             <span>Page 28 of 32</span>
         </div>
@@ -3618,7 +3618,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
+            <span>HistoryStep · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Western Front Primary Source Typology &amp; Utility Matrix (Page 30)</span>
             <span>Page 29 of 32</span>
         </div>
@@ -3777,7 +3777,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
+            <span>HistoryStep · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Examiner Masterclass (Page 31)</span>
             <span>Page 30 of 32</span>
         </div>
@@ -3871,7 +3871,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
+            <span>HistoryStep · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">Turn Over for Specification Audit (Page 32)</span>
             <span>Page 31 of 32</span>
         </div>
@@ -4147,7 +4147,7 @@ function generateMasterHtml() {
         </div>
 
         <div class="page-footer">
-            <span>The History Revision Hub · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
+            <span>HistoryStep · Independent Practice (1HI0/11 · Not endorsed by Pearson)</span>
             <span class="turn-over">End of Option 11 Master Specification Audit</span>
             <span>Page 32 of 32</span>
         </div>

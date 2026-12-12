@@ -525,7 +525,7 @@ function renderSuitcaseCraftPage({ num, badgeTitle, subtitle, checklistHeading, 
       <div class="sheet-masthead">
         <div class="brand-left">
           <span class="brand-badge">KS2 CRAFT SHEET</span>
-          <span class="brand-text">THE HISTORY REVISION HUB • KS2 WORLD WAR II</span>
+          <span class="brand-text">HISTORYSTEP • KS2 WORLD WAR II</span>
         </div>
         <div class="student-fields">
           <div class="field-item">Name: <span class="field-line"></span></div>
@@ -595,7 +595,7 @@ function renderSuitcaseCraftPage({ num, badgeTitle, subtitle, checklistHeading, 
       </div>
 
       <div class="sheet-footer">
-        <span>The History Revision Hub • KS2 World War II Enquiry Series</span>
+        <span>HistoryStep • KS2 World War II Enquiry Series</span>
         <span>LESSON ${String(num).padStart(2, '0')} OF 11 • Sheet 3 of 3 (Optional Cut-Out Craft)</span>
       </div>
     </div>
@@ -1621,7 +1621,7 @@ ${stageCardsHtml}
       </div>
 
       <div class="sheet-footer">
-        <span>The History Revision Hub • KS2 World War II Enquiry Series</span>
+        <span>HistoryStep • KS2 World War II Enquiry Series</span>
         <span>LESSON ${pad} OF 11 • Sheet 1 of ${totalSheets}</span>
       </div>
     </div>
@@ -1726,7 +1726,7 @@ ${stageCardsHtml}
       </div>
 
       <div class="sheet-footer">
-        <span>The History Revision Hub • KS2 World War II Enquiry Series</span>
+        <span>HistoryStep • KS2 World War II Enquiry Series</span>
         <span>LESSON ${pad} OF 11 • Sheet 2 of ${totalSheets}</span>
       </div>
     </div>

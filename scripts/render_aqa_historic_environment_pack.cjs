@@ -15,7 +15,7 @@
  *   - Strict 8 physical pages via pdf-parse (0 Skia spillover)
  *   - Colour Page 1 cover + pure #000000 monochrome Pages 2–8 interior
  *   - Uniform 8.5mm ruled writing lines on Pages 5–6
- *   - 100% institutional neutrality ("The History Revision Hub" + dynamic ?school= target)
+ *   - 100% institutional neutrality ("HistoryStep" + dynamic ?school= target)
  *   - Cloudflare Pages < 25 MiB asset cap
  */
 
@@ -131,7 +131,7 @@ function generateBookletHtml(site) {
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>${esc(siteTitle)} (${esc(examYear)}) — AQA Historic Environment Site Booklet | The History Revision Hub</title>
+<title>${esc(siteTitle)} (${esc(examYear)}) — AQA Historic Environment Site Booklet | HistoryStep</title>
 <style>
   @page {
     size: A4 portrait;
@@ -424,7 +424,7 @@ function generateBookletHtml(site) {
   <!-- PAGE 1: MASTER COVER (COLOUR) -->
   <section class="a4-page cover-page" data-department-name="The History Department">
     <div class="cover-masthead">
-      <div class="cover-brand">The History Revision Hub &bull; <span class="school-brand-target">The History Department</span></div>
+      <div class="cover-brand">HistoryStep &bull; <span class="school-brand-target">The History Department</span></div>
       <div class="cover-year-pill">AQA ${esc(examYear)} SITE BOOKLET</div>
     </div>
 
@@ -511,7 +511,7 @@ function generateBookletHtml(site) {
     </table>
 
     <div class="page-footer">
-      <span>The History Revision Hub &bull; Independent Practice Pack &bull; Not endorsed by AQA</span>
+      <span>HistoryStep &bull; Independent Practice Pack &bull; Not endorsed by AQA</span>
       <span>Page 2 of 8</span>
     </div>
   </section>
@@ -544,7 +544,7 @@ function generateBookletHtml(site) {
     </div>
 
     <div class="page-footer">
-      <span>The History Revision Hub &bull; ${esc(siteTitle)} (${esc(examYear)})</span>
+      <span>HistoryStep &bull; ${esc(siteTitle)} (${esc(examYear)})</span>
       <span>Page 3 of 8</span>
     </div>
   </section>
@@ -613,7 +613,7 @@ function generateBookletHtml(site) {
     </table>
 
     <div class="page-footer">
-      <span>The History Revision Hub &bull; AQA GCSE History (8145)</span>
+      <span>HistoryStep &bull; AQA GCSE History (8145)</span>
       <span>Page 4 of 8</span>
     </div>
   </section>
@@ -664,7 +664,7 @@ function generateBookletHtml(site) {
     </div>
 
     <div class="page-footer">
-      <span>The History Revision Hub &bull; ${esc(siteTitle)} (${esc(examYear)})</span>
+      <span>HistoryStep &bull; ${esc(siteTitle)} (${esc(examYear)})</span>
       <span>Page 5 of 8</span>
     </div>
   </section>
@@ -681,7 +681,7 @@ function generateBookletHtml(site) {
     </div>
 
     <div class="page-footer">
-      <span>The History Revision Hub &bull; AQA GCSE History (8145)</span>
+      <span>HistoryStep &bull; AQA GCSE History (8145)</span>
       <span>Page 6 of 8</span>
     </div>
   </section>
@@ -725,7 +725,7 @@ function generateBookletHtml(site) {
     </div>
 
     <div class="page-footer">
-      <span>The History Revision Hub &bull; ${esc(siteTitle)} (${esc(examYear)})</span>
+      <span>HistoryStep &bull; ${esc(siteTitle)} (${esc(examYear)})</span>
       <span>Page 7 of 8</span>
     </div>
   </section>
@@ -794,7 +794,7 @@ function generateBookletHtml(site) {
     }
 
     <div class="page-footer">
-      <span>The History Revision Hub &bull; Independent Educational Publication &bull; Not endorsed by AQA</span>
+      <span>HistoryStep &bull; Independent Educational Publication &bull; Not endorsed by AQA</span>
       <span>Page 8 of 8</span>
     </div>
   </section>

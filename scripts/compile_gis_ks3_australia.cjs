@@ -1002,8 +1002,8 @@ function buildMap1() {
       artifact_title:
         'Reference Map: Cook’s Claim, The First Fleet Voyage & Founding of Sydney Cove, 1770–1792 (KS3 Historical GIS Atlas)',
       date: '1770–1792 (2026 Digital GIS Edition)',
-      creator: 'The History Revision Hub Cartographic Studio (d3-geo / Natural Earth 1:10m & 1:50m GIS Vectors)',
-      repository: 'The History Revision Hub Original Cartographic Archive',
+      creator: 'HistoryStep Cartographic Studio (d3-geo / Natural Earth 1:10m & 1:50m GIS Vectors)',
+      repository: 'HistoryStep Original Cartographic Archive',
       accession_id: 'HRH-GIS-KS3AUS-L2-1788',
       rights_status: 'Original Hub Cartographic IP (Public Domain Natural Earth GIS Vectors)',
       rights_tier: 'Original Hub Cartographic IP (Public Domain Natural Earth GIS Vectors)',
@@ -1574,8 +1574,8 @@ function buildMap2() {
       artifact_title:
         'Reference Map: Frontier Wars, Van Diemen’s Land & The Victorian Gold Rush, 1803–1854 (KS3 Historical GIS Atlas)',
       date: '1803–1854 (2026 Digital GIS Edition)',
-      creator: 'The History Revision Hub Cartographic Studio (d3-geo / Natural Earth 1:10m GIS Vectors)',
-      repository: 'The History Revision Hub Original Cartographic Archive',
+      creator: 'HistoryStep Cartographic Studio (d3-geo / Natural Earth 1:10m GIS Vectors)',
+      repository: 'HistoryStep Original Cartographic Archive',
       accession_id: 'HRH-GIS-KS3AUS-L4-1854',
       rights_status: 'Original Hub Cartographic IP (Public Domain Natural Earth GIS Vectors)',
       rights_tier: 'Original Hub Cartographic IP (Public Domain Natural Earth GIS Vectors)',

@@ -2958,7 +2958,7 @@ function renderBookletHtml(ktKey, meta) {
             <div class="page-header">
                 <div class="header-left">
                     <h2>Section C: High-Scoring Exemplar Responses · Section A</h2>
-                    <p>The History Revision Hub · Level 2 &amp; Level 4 continuous prose models with marking annotations.</p>
+                    <p>HistoryStep · Level 2 &amp; Level 4 continuous prose models with marking annotations.</p>
                 </div>
                 <span class="header-tag" style="background: #15803d;">Grade 8/9 Models: Q1 &amp; Q2</span>
             </div>
@@ -3009,7 +3009,7 @@ function renderBookletHtml(ktKey, meta) {
         </div>
 
         <div class="page-footer">
-            <span>The History Revision Hub · Option 33 · Exam Criteria &amp; Exemplars</span>
+            <span>HistoryStep · Option 33 · Exam Criteria &amp; Exemplars</span>
             <span class="turn-over">Turn over for Section B Models &amp; Traps &#9654;</span>
             <span>Page 11 of 12</span>
         </div>
@@ -3023,7 +3023,7 @@ function renderBookletHtml(ktKey, meta) {
             <div class="page-header">
                 <div class="header-left">
                     <h2>Section C: Section B Models &amp; Fatal Exam Traps</h2>
-                    <p>The History Revision Hub · Level 3 &amp; Level 4 continuous prose models and high-frequency pitfalls to avoid.</p>
+                    <p>HistoryStep · Level 3 &amp; Level 4 continuous prose models and high-frequency pitfalls to avoid.</p>
                 </div>
                 <span class="header-tag" style="background: #15803d;">Grade 8/9 Models: Q3 &amp; Traps</span>
             </div>

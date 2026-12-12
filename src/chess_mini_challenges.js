@@ -1,5 +1,5 @@
 /**
- * The History Revision Hub Chess Club — 8 Touch-TV Mini-Challenges Arcade
+ * HistoryStep Chess Club — 8 Touch-TV Mini-Challenges Arcade
  * + Shared Streak Combo Bonus & "NEW CLUB RECORD!" Confetti Celebration Banner
  */
 

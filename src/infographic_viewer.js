@@ -1,5 +1,5 @@
 /**
- * The History Revision Hub - Master Infographic & Visual Revision Mat Viewer
+ * HistoryStep - Master Infographic & Visual Revision Mat Viewer
  *
  * Provides a high-resolution, zoomable lightbox modal for NotebookLM and
  * syllabus infographics across Key Stages (CME, EEE, Medicine, USA).
@@ -467,7 +467,7 @@ function playMobileCarouselCurrentSlide(autoContinueAll = false) {
     if (typeof navigator !== 'undefined' && 'mediaSession' in navigator && typeof MediaMetadata !== 'undefined') {
       navigator.mediaSession.metadata = new MediaMetadata({
         title: `${slide.badge}: ${slide.heading}`,
-        artist: 'The History Revision Hub',
+        artist: 'HistoryStep',
         album: mobileCarouselState.sheet?.title || 'Visual Story Sheet',
         artwork: [
           { src: '/icon-192.png', sizes: '192x192', type: 'image/png' },

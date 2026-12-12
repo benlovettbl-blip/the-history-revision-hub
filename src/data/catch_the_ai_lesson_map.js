@@ -10,6 +10,7 @@ export const CATCH_THE_AI_UNIT_IDS = [
   "aqa_elizabethan_england",
   "aqa_germany",
   "aqa_health_people",
+  "aqa_migration_empires",
   "aqa_norman_england",
   "aqa_power_people",
   "australia",
@@ -1175,6 +1176,18 @@ export const CATCH_THE_AI_LESSON_MAP = {
   "maos_china::9": {
     "id": "mc_cultural_revolution_red_guards_1966_69",
     "label": "Evidence Audit: Were Red Guard Attacks Strictly Controlled, Peaceful Student Debates?"
+  },
+  "aqa_migration_empires::0": {
+    "id": "aqa_me_danelaw_878",
+    "label": "Evidence Audit: Were Vikings Purely Violent Monastery Looters After 793?"
+  },
+  "aqa_migration_empires::9": {
+    "id": "aqa_me_1857_india",
+    "label": "Evidence Audit: Was the 1857 Uprising Just a Tiny Mutiny Over Rifle Cartridges?"
+  },
+  "aqa_migration_empires::13": {
+    "id": "aqa_me_windrush_1948",
+    "label": "Evidence Audit: Did Post-1948 Commonwealth Migrants Receive Easy Welcome Without Protesting?"
   },
   "aqa_conflict_asia::0": {
     "id": "aqa_ca_korea_origins_1950",

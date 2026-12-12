@@ -337,7 +337,7 @@ function buildH8TextbookHtml() {
 <body>
   <div class="a4-page front-cover" id="page-1" data-page="1">
     <header class="cover-top-masthead" data-department-name="The History Department">
-      <span class="masthead-title"><span class="school-brand-target">The History Department</span> &bull; THE HISTORY REVISION HUB</span>
+      <span class="masthead-title"><span class="school-brand-target">The History Department</span> &bull; HISTORYSTEP</span>
       <span class="masthead-badge">KEY STAGE 4 &bull; PEARSON EDEXCEL GCSE OPTION B3</span>
     </header>
     <div class="cover-title-group">
@@ -374,14 +374,14 @@ function buildH8TextbookHtml() {
     </div>
     <footer class="cover-footer-meta">
       <span>Page 1 &bull; Master Cover</span>
-      <span>The History Revision Hub &bull; Independent Publication</span>
+      <span>HistoryStep &bull; Independent Publication</span>
       <span>Specification Directory &bull; Inside Cover (p. 2)</span>
     </footer>
   </div>
 
   <div class="a4-page inside-cover-page" id="page-2" data-page="2">
     <header class="page-running-header">
-      <span class="header-left">THE HISTORY REVISION HUB &bull; MASTER CURRICULUM SERIES</span>
+      <span class="header-left">HISTORYSTEP &bull; MASTER CURRICULUM SERIES</span>
       <span class="header-center">PEARSON EDEXCEL GCSE (9–1) HISTORY &bull; OPTION B3</span>
       <span class="header-right">INSIDE FRONT COVER &bull; PAGE 2</span>
     </header>
@@ -401,7 +401,7 @@ function buildH8TextbookHtml() {
 
   <div class="a4-page spine-page" id="page-3" data-page="3">
     <header class="page-running-header">
-      <span class="header-left">THE HISTORY REVISION HUB &bull; MASTER CURRICULUM SERIES</span>
+      <span class="header-left">HISTORYSTEP &bull; MASTER CURRICULUM SERIES</span>
       <span class="header-center">PEARSON EDEXCEL GCSE (9–1) HISTORY &bull; OPTION B3</span>
       <span class="header-right">CHRONOLOGICAL SPINE &bull; PAGE 3</span>
     </header>

@@ -19,7 +19,7 @@ const PAGE_W = 595.28; // A4 portrait width (pt)
 const PAGE_H = 841.89; // A4 portrait height (pt)
 const MX = 36;
 const CW = PAGE_W - MX * 2; // 523.28 pt
-const SITE_ORIGIN_FALLBACK = 'https://historyrevisionhub.co.uk';
+const SITE_ORIGIN_FALLBACK = 'https://historystep.co.uk';
 
 // Palette (RGB 0..1)
 const C = {
@@ -836,7 +836,7 @@ function drawFooter(page, fonts, pageNum, totalPages) {
   });
   drawTextTop(
     page,
-    'The History Revision Hub  •  Click any lesson row or button on laptop or tablet to jump straight to that Hub lesson, quiz, or Grade 9 model.',
+    'HistoryStep  •  Click any lesson row or button on laptop or tablet to jump straight to that Hub lesson, quiz, or Grade 9 model.',
     MX,
     yRule + 14,
     fonts.italic,
@@ -873,7 +873,7 @@ function renderExecutiveSummaryPage(pdfDoc, page, fonts, reviewPayload, totalPag
   drawRoundedCard(page, MX, 26, CW, 70, 9, { fill: C.navy });
   drawTextTop(
     page,
-    fitSingleLine('THE HISTORY REVISION HUB  •  GCSE HISTORY (1HI0) MOCK PROFILE', fonts.bold, 8.2, headerEyebrowMaxW),
+    fitSingleLine('HISTORYSTEP  •  GCSE HISTORY (1HI0) MOCK PROFILE', fonts.bold, 8.2, headerEyebrowMaxW),
     MX + 16,
     46,
     fonts.bold,
@@ -2017,9 +2017,9 @@ export async function buildMockReviewPdfBytes(reviewPayload = {}) {
   const totalPages = 1 + papers.length;
 
   pdfDoc.setTitle(sanitizeWinAnsi(`GCSE History Mock Review — ${pupil.name || 'Pupil'}`));
-  pdfDoc.setAuthor('The History Revision Hub');
+  pdfDoc.setAuthor('HistoryStep');
   pdfDoc.setSubject('GCSE Edexcel (1HI0) Mock Review & Personalised Revision Dossier');
-  pdfDoc.setCreator('The History Revision Hub');
+  pdfDoc.setCreator('HistoryStep');
 
   const p1 = pdfDoc.addPage([PAGE_W, PAGE_H]);
   renderExecutiveSummaryPage(pdfDoc, p1, fonts, reviewPayload, totalPages);

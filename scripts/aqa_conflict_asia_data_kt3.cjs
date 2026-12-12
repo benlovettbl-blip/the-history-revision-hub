@@ -197,7 +197,7 @@ const KT3_LESSONS = [
         type: 'Reference Atlas',
         badge: 'Reliability & Provenance',
         title: 'Reference Map: Cambodia, Laos, Linebacker II & the Endgame in Indochina (1969–1975)',
-        provenance: 'The History Revision Hub GIS Atlas using Natural Earth coastlines and 1969–1975 campaign records.',
+        provenance: 'HistoryStep GIS Atlas using Natural Earth coastlines and 1969–1975 campaign records.',
         image: '/images/aqa_conflict_asia/atlas/era_3_indochina_endgame_1969_1975.svg',
         excerpt: 'Map showing 1969–1970 Cambodia zones, 1971 Laos incursions along the Trail, 1972 Linebacker II raids, and 1975 collapse.',
         question: 'How useful is Source E for understanding why Nixon both widened the war geographically and still faced failure in Vietnamisation?',

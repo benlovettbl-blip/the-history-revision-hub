@@ -26,8 +26,8 @@ const PROVENANCE_BY_ASSET = JSON.parse(
 PROVENANCE_BY_ASSET['/images/aqa_conflict_ww1/atlas/aqa_conflict_ww1_era_1_alliances_balkans_1914.svg'] = {
   artifact_title: 'Reference Map: Europe Divided — The Alliance System, Morocco & Balkan Crises (1894–1914)',
   date: '2026 (Historical Era: 1894–1914)',
-  creator: 'The History Revision Hub Cartographic Studio (d3-geo / Natural Earth 1:10m Public Domain Vectors)',
-  repository: 'The History Revision Hub Original IP',
+  creator: 'HistoryStep Cartographic Studio (d3-geo / Natural Earth 1:10m Public Domain Vectors)',
+  repository: 'HistoryStep Original IP',
   accession_id: 'aqa_conflict_ww1_era_1_alliances_balkans_1914.svg',
   rights_status: 'Original Hub Cartographic IP / Natural Earth Public Domain Vectors (Commercial Use Permitted)',
   source_url: 'https://www.naturalearthdata.com/about/terms-of-use/',
@@ -35,8 +35,8 @@ PROVENANCE_BY_ASSET['/images/aqa_conflict_ww1/atlas/aqa_conflict_ww1_era_1_allia
 PROVENANCE_BY_ASSET['/images/aqa_conflict_ww1/atlas/aqa_conflict_ww1_era_2_western_front_gallipoli_1914_1917.svg'] = {
   artifact_title: 'Reference Map: Trench Stalemate, Attrition Battles, Gallipoli & the War at Sea (1914–1917)',
   date: '2026 (Historical Era: 1914–1917)',
-  creator: 'The History Revision Hub Cartographic Studio (d3-geo / Natural Earth 1:10m Public Domain Vectors)',
-  repository: 'The History Revision Hub Original IP',
+  creator: 'HistoryStep Cartographic Studio (d3-geo / Natural Earth 1:10m Public Domain Vectors)',
+  repository: 'HistoryStep Original IP',
   accession_id: 'aqa_conflict_ww1_era_2_western_front_gallipoli_1914_1917.svg',
   rights_status: 'Original Hub Cartographic IP / Natural Earth Public Domain Vectors (Commercial Use Permitted)',
   source_url: 'https://www.naturalearthdata.com/about/terms-of-use/',
@@ -44,8 +44,8 @@ PROVENANCE_BY_ASSET['/images/aqa_conflict_ww1/atlas/aqa_conflict_ww1_era_2_weste
 PROVENANCE_BY_ASSET['/images/aqa_conflict_ww1/atlas/aqa_conflict_ww1_era_3_1918_offensives_armistice.svg'] = {
   artifact_title: 'Reference Map: Spring Offensive, Allied Hundred Days, Naval Blockade & the Armistice (1917–1918)',
   date: '2026 (Historical Era: 1917–1918)',
-  creator: 'The History Revision Hub Cartographic Studio (d3-geo / Natural Earth 1:10m Public Domain Vectors)',
-  repository: 'The History Revision Hub Original IP',
+  creator: 'HistoryStep Cartographic Studio (d3-geo / Natural Earth 1:10m Public Domain Vectors)',
+  repository: 'HistoryStep Original IP',
   accession_id: 'aqa_conflict_ww1_era_3_1918_offensives_armistice.svg',
   rights_status: 'Original Hub Cartographic IP / Natural Earth Public Domain Vectors (Commercial Use Permitted)',
   source_url: 'https://www.naturalearthdata.com/about/terms-of-use/',
@@ -969,7 +969,7 @@ function buildRightsSidecar(lessons) {
     key_stage: 'GCSE (Key Stage 4)',
     exam_board: 'AQA GCSE (9–1) History Paper 1 Section B Option BA (8145/1B/A)',
     legal_notice:
-      'AQA is a registered trademark of AQA Education. Independent educational resource authored by The History Revision Hub — not endorsed by AQA. 100% cleared for commercial multi-school licensing.',
+      'AQA is a registered trademark of AQA Education. Independent educational resource authored by HistoryStep — not endorsed by AQA. 100% cleared for commercial multi-school licensing.',
     total_lessons: 12,
     total_sources: sourcesOut.length,
     sources: sourcesOut,
@@ -996,7 +996,7 @@ function main() {
     exam_board: 'AQA GCSE (9–1) History (8145/1B/A)',
     specification_file: 'aqa_8145_conflict_ww1.json',
     non_endorsement_notice:
-      'AQA is a registered trademark of AQA Education. Independent commercial educational resource authored by The History Revision Hub — not endorsed by AQA.',
+      'AQA is a registered trademark of AQA Education. Independent commercial educational resource authored by HistoryStep — not endorsed by AQA.',
     desc: 'From the Alliance System, Dreadnought naval race, Moroccan & Balkan Crises, and Sarajevo to the Schlieffen Plan, trench warfare, Verdun, Somme, Passchendaele, Gallipoli, the War at Sea, US entry, Spring Offensive, Hundred Days, and the Armistice.',
     icon: 'fa-shield-alt',
     color: '#7f1d1d',

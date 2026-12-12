@@ -38,7 +38,7 @@ const {
 } = require('./components/render_gcse_editorial_back_cover.cjs');
 
 const ROOT = path.resolve(__dirname, '..');
-const HUB_BASE = 'https://historyrevisionhub.co.uk';
+const HUB_BASE = 'https://historystep.co.uk';
 const TOTAL_PAGES = 16;
 const SCRATCH_PREVIEWS =
   'C:\\Users\\fives\\.gemini\\antigravity\\brain\\ea0aa66f-028e-4922-a94a-44855930614f\\scratch\\print_previews';
@@ -477,7 +477,7 @@ function renderPage1Cover(era) {
       <!-- Top Masthead -->
       <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #0f284e; padding-bottom: 3.5px; margin-bottom: 5px;">
         <span data-department-name="The History Department" style="font-family: 'Inter', sans-serif; font-size: 8.3pt; font-weight: 900; letter-spacing: 0.45px; text-transform: uppercase; color: #0f284e;">
-          <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep
         </span>
         <span style="font-family: 'Inter', sans-serif; font-size: 8.1pt; font-weight: 800; text-transform: uppercase; color: #0f284e;">
           For AQA GCSE (9&ndash;1) History &bull; Paper 2A (8145/2A/A)
@@ -612,7 +612,7 @@ function renderPage1Cover(era) {
         </table>
       </div>
 
-      ${renderFooterStrip(1, 'The History Revision Hub • Independent Publication aligned to AQA 8145/2A/A (Not endorsed by AQA)', true)}
+      ${renderFooterStrip(1, 'HistoryStep • Independent Publication aligned to AQA 8145/2A/A (Not endorsed by AQA)', true)}
     </div>
   </div>`;
 }

@@ -18,7 +18,7 @@ if (require.main === module && !process.env.ALLOW_LEGACY_COMPANION) {
  * - Exact 16-page physical PDF output verified via `pdf-parse` (Zero Skia Spillover).
  * - 120 questions (10 per lesson, 2 per Stage 1–5) pulled directly from `data/richard_and_john.json`.
  * - 3-Tier Cognitive Progression pips (▸ Core, ▸▸ Causal, ▸▸▸ Synoptic).
- * - 100% Institutional Neutrality (`data-department-name` customizer, `historyrevisionhub.co.uk` QR codes).
+ * - 100% Institutional Neutrality (`data-department-name` customizer, `historystep.co.uk` QR codes).
  */
 
 const fs = require('fs');
@@ -130,7 +130,7 @@ function buildQuizData() {
 }
 
 function renderLessonQuestionPage(lesson, pageNum) {
-  const qrUrl = `https://historyrevisionhub.co.uk/?view=lessons&unit=richard_and_john&lesson=${encodeURIComponent(lesson.lessonId)}`;
+  const qrUrl = `https://historystep.co.uk/?view=lessons&unit=richard_and_john&lesson=${encodeURIComponent(lesson.lessonId)}`;
   const qrSvg = generateQrSvg(qrUrl);
 
   const questionsHtml = lesson.questions
@@ -392,7 +392,7 @@ function generateHtml(quizData) {
 <body>
   <div class="a4-page page-container cover-page" id="page-1">
     <div class="cover-top-banner" data-department-name="The History Department">
-      <span class="school-brand-target">The History Department</span> &bull; GCSE (9–1) HISTORY REVISION HUB
+      <span class="school-brand-target">The History Department</span> &bull; GCSE (9–1) HISTORYSTEP
     </div>
     <h1 class="cover-title">King Richard I &amp; King John, 1189&ndash;1216</h1>
     <div class="cover-subtitle">Pearson Edexcel GCSE Paper 2 (Option B2 / 1HI0/B2) &bull; Master Knowledge Retrieval Companion</div>

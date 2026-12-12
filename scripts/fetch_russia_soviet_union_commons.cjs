@@ -17,7 +17,7 @@ const MANIFEST_PATH = path.join(__dirname, 'russia_commons_fetched_manifest.json
 
 fs.mkdirSync(OUT_DIR, { recursive: true });
 
-const USER_AGENT = 'TheHistoryRevisionHub/1.0 (https://historyrevisionhub.co.uk; curriculum@historyrevisionhub.co.uk)';
+const USER_AGENT = 'TheHistoryRevisionHub/1.0 (https://historystep.co.uk; curriculum@historystep.co.uk)';
 
 function fetchJson(url) {
   return new Promise((resolve, reject) => {

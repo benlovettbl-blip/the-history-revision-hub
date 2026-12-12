@@ -35,7 +35,7 @@ const { renderGcseOpenVerso, getGcseOpenVersoScript } = require('./components/re
 const { UNIT_SPEC_MAP } = require('./components/get_canonical_spec.cjs');
 
 const ROOT = path.resolve(__dirname, '..');
-const HUB_BASE = 'https://historyrevisionhub.co.uk';
+const HUB_BASE = 'https://historystep.co.uk';
 const SCRATCH_PREVIEWS =
   'C:\\Users\\fives\\.gemini\\antigravity\\brain\\3ff96914-9134-41e4-8ee7-63a48f4b1feb\\scratch\\print_previews';
 

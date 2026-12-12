@@ -1,7 +1,7 @@
 /**
  * scripts/audit_exam_board_ip.cjs
  *
- * Automated Exam-Board Copyright & Trademark Hygiene Gate for The History Revision Hub.
+ * Automated Exam-Board Copyright & Trademark Hygiene Gate for HistoryStep.
  * Enforces Phase 1 (past-paper JSONs, clones, trend files, UI wording),
  * Phase 2 (Mastery Packs, workbook helpers, and compiled Mastery PDFs), and
  * Phase 3 (mock HTML/generator trade dress, non-endorsement footers, and recompiled mock PDFs).

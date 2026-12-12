@@ -30,7 +30,7 @@ const {
 } = require('./components/render_gcse_editorial_back_cover.cjs');
 
 const ROOT = path.resolve(__dirname, '..');
-const HUB_BASE = 'https://historyrevisionhub.co.uk';
+const HUB_BASE = 'https://historystep.co.uk';
 const SCRATCH_PREVIEWS =
   'C:\\Users\\fives\\.gemini\\antigravity\\brain\\d89c1a44-38c2-4785-ba26-c6655f38c2fb\\scratch\\print_previews_rj';
 
@@ -723,7 +723,7 @@ function renderB2FrontCover(booklet, totalPages = 16) {
     <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%; gap: 4px;">
       <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #1b365d; padding-bottom: 2.5px; flex-shrink: 0;">
         <span style="font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 900; letter-spacing: 0.4px; text-transform: uppercase; color: #1b365d;">
-          <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep
         </span>
         <span style="font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 800; text-transform: uppercase; color: #ffffff; background: #1b365d; padding: 1.5px 8px; border-radius: 2px;">
           For Edexcel GCSE (9&ndash;1) &bull; Paper 2 Option B2 (1HI0/B2)

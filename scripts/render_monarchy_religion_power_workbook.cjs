@@ -2243,7 +2243,7 @@ function compileMonarchyWorkbook() {
                 "focus": "Synoptic Early Modern Assessment & Vocabulary Mastery"
           }
     ],
-    footerQuip: "The History Revision Hub • KS3 Crown, Church & Parliament Workbook • Independent Curriculum Resource",
+    footerQuip: "HistoryStep • KS3 Crown, Church & Parliament Workbook • Independent Curriculum Resource",
     renderFooterStrip,
   });
   html += `\n</body>\n</html>\n`;

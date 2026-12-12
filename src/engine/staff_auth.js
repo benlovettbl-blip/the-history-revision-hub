@@ -161,8 +161,8 @@ function resolveActiveSlugForAuth() {
       if (slug) return slug;
     }
     const host = (window.location.hostname || '').toLowerCase();
-    if (host.endsWith('.historyrevisionhub.co.uk')) {
-      const sub = host.slice(0, -'.historyrevisionhub.co.uk'.length).split('.')[0];
+    if (host.endsWith('.historystep.co.uk')) {
+      const sub = host.slice(0, -'.historystep.co.uk'.length).split('.')[0];
       if (sub && sub !== 'www' && sub !== 'demo' && sub !== 'pages') return sub;
     }
     const stored = sessionStorage.getItem('hh_session_school_slug') || localStorage.getItem('hh_active_school_slug') || '';

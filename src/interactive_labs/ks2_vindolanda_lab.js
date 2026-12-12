@@ -64,7 +64,7 @@ const STEPS = [
 const VINDOLANDA_PROLOGUE = [
   {
     voClip: 'vindolanda_pro_1',
-    credit: 'THE HISTORY REVISION HUB PRESENTS • NORTHERN BRITAIN, c. AD 100',
+    credit: 'HISTORYSTEP PRESENTS • NORTHERN BRITAIN, c. AD 100',
     heading: 'The Windy Roman Frontier',
     img: ASSETS.fortRuins,
     alt: 'Stone wall foundations of Vindolanda Roman Fort in Northumberland',
@@ -758,7 +758,7 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
   @media print { .no-print { display: none; } body { background: #fff; padding: 0; } }
 </style></head><body>
   <div class="cert">
-    <div class="kicker">The History Revision Hub • Key Stage 2 Roman Britain (c. AD 100–122)</div>
+    <div class="kicker">HistoryStep • Key Stage 2 Roman Britain (c. AD 100–122)</div>
     <div style="font-size:44px;margin:8px 0;">🪶</div>
     <h1>Roman Frontier Epigrapher Certificate</h1>
     <p class="sub">Awarded for decoding primary ink tablets and frontier archaeology in <em>Ink on the Frontier: The Vindolanda Roman Postbag Lab</em></p>
@@ -1065,7 +1065,7 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
 
           <div class="ks2lab-cover-info">
             <div>
-              ${renderEscapeCoverSealHTML('THE HISTORY REVISION HUB • OFFICIAL ESCAPE LAB')}
+              ${renderEscapeCoverSealHTML('HISTORYSTEP • OFFICIAL ESCAPE LAB')}
               <div class="ks2lab-kicker">🪶 VOICED KS2 FRONTIER ESCAPE LAB • ROMAN BRITAIN (c. AD 100)</div>
               <h2 class="ks2lab-hero-title">Ink on the Frontier: The Vindolanda Postbag Lab</h2>
               <p class="ks2lab-hero-sub">
@@ -1097,7 +1097,7 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
       const slide = VINDOLANDA_PROLOGUE[idx] || VINDOLANDA_PROLOGUE[0];
       const isLast = idx >= VINDOLANDA_PROLOGUE.length - 1;
       return renderAtmosphericCinemaHTML({
-        topLeftLabel: 'THE HISTORY REVISION HUB • ROMAN FRONTIER ARCHIVE CINEMA',
+        topLeftLabel: 'HISTORYSTEP • ROMAN FRONTIER ARCHIVE CINEMA',
         topRightLabel: `SCENE ${idx + 1} OF ${VINDOLANDA_PROLOGUE.length} • 🎙️ STUDIO VOICEOVER`,
         slideIndex: idx,
         totalSlides: VINDOLANDA_PROLOGUE.length,
@@ -1127,7 +1127,7 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
       const slide = VINDOLANDA_EPILOGUE[idx] || VINDOLANDA_EPILOGUE[0];
       const isLast = idx >= VINDOLANDA_EPILOGUE.length - 1;
       return renderAtmosphericCinemaHTML({
-        topLeftLabel: 'THE HISTORY REVISION HUB • VINDOLANDA CINEMATIC ENDING',
+        topLeftLabel: 'HISTORYSTEP • VINDOLANDA CINEMATIC ENDING',
         topRightLabel: `FINALE ${idx + 1} OF ${VINDOLANDA_EPILOGUE.length} • 🎙️ STUDIO VOICEOVER`,
         slideIndex: idx,
         totalSlides: VINDOLANDA_EPILOGUE.length,
@@ -1477,7 +1477,7 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
             ? `
           <div class="ks2lab-cert-banner">
             <div>
-              <div class="ks2lab-kicker" style="color:#fde047;">🏅 IMPERIAL FRONTIER ARCHIVE • THE HISTORY REVISION HUB</div>
+              <div class="ks2lab-kicker" style="color:#fde047;">🏅 IMPERIAL FRONTIER ARCHIVE • HISTORYSTEP</div>
               <h3 class="ks2lab-card-title" style="font-size:1.35rem;">Roman Frontier Epigrapher Certificate Unlocked!</h3>
               <div class="ks2lab-cert-pillars">
                 <span class="ks2lab-cert-pill">✓ Vindolanda Garrison Engineering</span>

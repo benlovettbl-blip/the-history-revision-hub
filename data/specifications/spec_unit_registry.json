@@ -51,9 +51,7 @@
       "code": "12",
       "specFile": "paper1_12_warfare_british_society.json",
       "skipLesson0": false,
-      "metaSkillTopics": [
-        "KT5:2"
-      ]
+      "metaSkillTopics": ["KT5:2"]
     },
     "migrants_britain": {
       "examBoard": "Pearson Edexcel GCSE (9-1) History (1HI0)",
@@ -190,6 +188,12 @@
       "specFile": "aqa_8145_cold_war.json",
       "skipLesson0": false
     },
+    "aqa_conflict_asia": {
+      "examBoard": "AQA GCSE (9-1) History (8145)",
+      "code": "8145/1B/D",
+      "specFile": "aqa_8145_conflict_asia.json",
+      "skipLesson0": false
+    },
     "aqa_health_people": {
       "examBoard": "AQA GCSE (9-1) History (8145)",
       "code": "8145/2A/A",
@@ -220,10 +224,10 @@
       "specFile": "aqa_8145_power_people.json",
       "skipLesson0": false
     },
-    "aqa_conflict_asia": {
+    "aqa_migration_empires": {
       "examBoard": "AQA GCSE (9-1) History (8145)",
-      "code": "8145/1B/D",
-      "specFile": "aqa_8145_conflict_asia.json",
+      "code": "8145/2A/C",
+      "specFile": "aqa_8145_migration_empires.json",
       "skipLesson0": false
     }
   }

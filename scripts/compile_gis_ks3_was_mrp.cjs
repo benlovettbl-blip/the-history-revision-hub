@@ -1174,8 +1174,8 @@ function buildWasMapL1() {
       artifact_title:
         'Reference Map: Roman Britain (Britannia): Aqueducts, Baths & Stone Sewers, AD 43–410 (KS3 Year 7 Historical GIS Atlas)',
       date: 'AD 43–410 (2026 Digital GIS Edition)',
-      creator: 'The History Revision Hub Cartographic Studio (d3-geo / Natural Earth GIS Vectors)',
-      repository: 'The History Revision Hub Original Cartographic Archive',
+      creator: 'HistoryStep Cartographic Studio (d3-geo / Natural Earth GIS Vectors)',
+      repository: 'HistoryStep Original Cartographic Archive',
       accession_id: 'HRH-GIS-KS3WAS-L1-AD43',
       rights_status: 'Original Hub Cartographic IP (Public Domain Natural Earth GIS Vectors)',
       rights_tier: 'Original Hub Cartographic IP (Public Domain Natural Earth GIS Vectors)',
@@ -1667,8 +1667,8 @@ function buildWasMapL5() {
       artifact_title:
         'Reference Map: Conquering Dirty Water — Dr John Snow’s Soho Pump & Bazalgette’s London Sewers, 1854–1875 (KS3 Year 7 Historical GIS Atlas)',
       date: '1854–1875 (2026 Digital GIS Edition)',
-      creator: 'The History Revision Hub Cartographic Studio (d3-geo / ONS Tidal Thames & WGS84 Soho GIS Vectors)',
-      repository: 'The History Revision Hub Original Cartographic Archive',
+      creator: 'HistoryStep Cartographic Studio (d3-geo / ONS Tidal Thames & WGS84 Soho GIS Vectors)',
+      repository: 'HistoryStep Original Cartographic Archive',
       accession_id: 'HRH-GIS-KS3WAS-L5-1854',
       rights_status: 'Original Hub Cartographic IP (Open Government Licence v3.0 / Public Domain GIS Vectors)',
       rights_tier: 'Original Hub Cartographic IP (Open Government Licence v3.0 / Public Domain GIS Vectors)',
@@ -2277,8 +2277,8 @@ function buildMrpMapL3() {
       artifact_title:
         'Reference Map: The 1588 Spanish Armada — Channel Battles, Calais Fireships & Atlantic Wrecks (KS3 Year 7 Historical GIS Atlas)',
       date: 'May–October 1588 (2026 Digital GIS Edition)',
-      creator: 'The History Revision Hub Cartographic Studio (d3-geo / Natural Earth GIS Vectors)',
-      repository: 'The History Revision Hub Original Cartographic Archive',
+      creator: 'HistoryStep Cartographic Studio (d3-geo / Natural Earth GIS Vectors)',
+      repository: 'HistoryStep Original Cartographic Archive',
       accession_id: 'HRH-GIS-KS3MRP-L3-1588',
       rights_status: 'Original Hub Cartographic IP (Public Domain Natural Earth GIS Vectors)',
       rights_tier: 'Original Hub Cartographic IP (Public Domain Natural Earth GIS Vectors)',

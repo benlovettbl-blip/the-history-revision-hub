@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * The History Revision Hub — Research Labs D1 Feedback & Ballot Report
+ * HistoryStep — Research Labs D1 Feedback & Ballot Report
  *
  * Usage:
  *   npm run labs:report            (queries remote D1 `hrh-lab-feedback-db`)

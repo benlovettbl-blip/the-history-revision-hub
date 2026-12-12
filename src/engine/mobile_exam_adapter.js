@@ -14,6 +14,7 @@ import {
 import { normalizeLessonExamPractice } from './exam_practice_adapter.js';
 import { buildBoardExaminerDrillOverride } from './examiner_cap_rules.js';
 import { formatMultiPartExamStemPlain } from './exam_stem_formatter.js';
+import { ensureAqaMockBank, ensureOcrMockBank } from './mock_exam_bank_data.js';
 
 const STORAGE_PINNED_UNITS = 'hh_pinned_units';
 
@@ -246,6 +247,15 @@ export const GCSE_EXAM_COURSES = [
     examBoard: 'AQA_8145',
   },
   {
+    id: 'aqa_migration_empires',
+    pillLabel: 'Migration & Empires',
+    shortTitle: 'Britain: Migration, Empires and the People, c790–Present',
+    fullTitle: 'Britain: Migration, empires and the people: c790 to the present day',
+    paperLabel: 'AQA 8145/2A/C · Paper 2 Sec A Thematic Study',
+    optionCode: '44m (inc. 4 SPaG · 60 mins)',
+    examBoard: 'AQA_8145',
+  },
+  {
     id: 'aqa_elizabethan_england',
     pillLabel: 'Elizabethan (AQA)',
     shortTitle: 'Elizabethan England, c1568–1603',
@@ -444,6 +454,11 @@ const CANONICAL_KT_TITLES = {
     KT2: 'Part 2: The development of the Cold War, 1949–1960',
     KT3: 'Part 3: Transformation of the Cold War, 1961–1972',
   },
+  aqa_conflict_asia: {
+    KT1: 'Part 1: Conflict in Korea, 1950–1953',
+    KT2: 'Part 2: Escalation of conflict in Vietnam, 1954–1968',
+    KT3: 'Part 3: The ending of conflict in Vietnam, 1969–1975',
+  },
   aqa_health_people: {
     KT1: 'Part 1: Medicine Stands Still (Medieval, c1000–c1500)',
     KT2: 'Part 2: The Beginnings of Change (Renaissance & 18th Century)',
@@ -453,13 +468,14 @@ const CANONICAL_KT_TITLES = {
   aqa_power_people: {
     KT1: 'Part 1: Challenging authority and feudalism (c1170–1381)',
     KT2: 'Part 2: Challenging royal authority (c1500–c1800)',
-  aqa_conflict_asia: {
-    KT1: 'Part 1: Conflict in Korea, 1950–1953',
-    KT2: 'Part 2: Escalation of conflict in Vietnam, 1954–1968',
-    KT3: 'Part 3: The ending of conflict in Vietnam, 1969–1975',
-  },
     KT3: 'Part 3: Reform and reformers (1789–1900)',
     KT4: 'Part 4: Equality and rights (c1900–Present)',
+  },
+  aqa_migration_empires: {
+    KT1: 'Part 1: Conquered and conquerors (c790–c1500)',
+    KT2: 'Part 2: Looking west (c1500–c1800)',
+    KT3: 'Part 3: Expansion and empire (c1800–c1900)',
+    KT4: 'Part 4: Britain in the 20th century (c1900–Present)',
   },
   aqa_elizabethan_england: {
     KT1: 'Part 1: Elizabeth’s Court and Parliament, c1568–1603',
@@ -2733,6 +2749,11 @@ export async function buildUnitExamDirectory(rawUnitId, { forceRefresh = false }
   }
 
   const unitData = (await ensureUnitLoaded(unitId)) || {};
+  if (unitId.startsWith('aqa_')) {
+    await ensureAqaMockBank(unitId);
+  } else if (unitId.startsWith('ocr_')) {
+    await ensureOcrMockBank();
+  }
   const directory = buildUnitExamDirectoryFromData(unitId, unitData);
   directoryCache.set(unitId, directory);
   return directory;

@@ -13,7 +13,7 @@
  *   - Exact 3-page A4 portrait geometry (Page 1: Year 7, Page 2: Year 8, Page 3: Year 9)
  *   - Year 7 teaching sequence: Autumn 1–2 Water & Sanitation Through Time -> Spring 1–Summer 2 Medieval England (1066–1485)
  *   - Official 5-band Progress Categories & GCSE Flight Paths (Emerging 1–3, Emerging+ 3–4, Expected 4–5, Expected+ 6–7, Greater depth 8–9)
- *   - 100% strict institutional neutrality ("The History Department" / "The History Revision Hub")
+ *   - 100% strict institutional neutrality ("The History Department" / "HistoryStep")
  */
 
 const fs = require('fs');
@@ -354,7 +354,7 @@ function renderYearPage(yp, totalPages, defaultSchool) {
   <div class="ed-page" id="page-${yp.pageNum}" style="padding: 7.5mm 9.5mm 7mm 9.5mm;">
     <div class="ed-page-body">
       <div class="ed-masthead" data-department-name="${escapeHtml(defaultSchool)}">
-        <span class="ed-masthead-brand">THE HISTORY REVISION HUB &bull; <span class="school-brand-target">${escapeHtml(defaultSchool)}</span></span>
+        <span class="ed-masthead-brand">HISTORYSTEP &bull; <span class="school-brand-target">${escapeHtml(defaultSchool)}</span></span>
         <span class="ed-masthead-meta">KS3 Curriculum Outline &amp; Progress Categories (Years 7–9)</span>
       </div>
 
@@ -411,7 +411,7 @@ function renderYearPage(yp, totalPages, defaultSchool) {
     </div>
 
     <div class="ed-footer" style="margin-top: 4px; padding-top: 3px;">
-      <span>The History Revision Hub &bull; Key Stage 3 Curriculum &amp; Assessment Guide (Years 7–9)</span>
+      <span>HistoryStep &bull; Key Stage 3 Curriculum &amp; Assessment Guide (Years 7–9)</span>
       <span>Strict Institutional Neutrality &bull; <span class="ed-page-pill">Page ${yp.pageNum} of ${totalPages}</span></span>
     </div>
   </div>`;

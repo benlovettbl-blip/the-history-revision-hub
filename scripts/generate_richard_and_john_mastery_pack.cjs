@@ -36,7 +36,7 @@ function esc(s) {
 
 const BARCODE_SVG = `
   <div style="font-size: 7pt; font-weight: 700; color: #52525b; letter-spacing: 0.4px; text-align: center;">
-    The History Revision Hub &bull; Independent Practice Paper &bull; Not endorsed by Pearson Education Ltd
+    HistoryStep &bull; Independent Practice Paper &bull; Not endorsed by Pearson Education Ltd
   </div>`;
 
 const MOCK_PAPERS = [
@@ -197,7 +197,7 @@ function buildMockQuestionBookletHtml(mock) {
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>${esc(mock.seriesLabel)}: The reigns of King Richard I and King John, 1189–1216 | The History Revision Hub</title>
+  <title>${esc(mock.seriesLabel)}: The reigns of King Richard I and King John, 1189–1216 | HistoryStep</title>
   <style>
     * { box-sizing: border-box; }
     body {
@@ -242,7 +242,7 @@ function buildMockQuestionBookletHtml(mock) {
   <div class="page cover-page" style="justify-content: space-between; padding: 10mm 15mm 12mm 15mm;">
     <div>
       <div style="font-size: 8pt; font-weight: 700; text-align: center; margin-bottom: 4px; color: #27272a;" data-department-name="The History Department">
-        <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub &bull; Independent Classroom Practice Paper
+        <span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Independent Classroom Practice Paper
       </div>
       <table style="width: 100%; border-collapse: collapse; margin-bottom: 12px; font-size: 9pt; background: #fff;">
         <tr>
@@ -252,7 +252,7 @@ function buildMockQuestionBookletHtml(mock) {
         </tr>
       </table>
 
-      <div style="font-size: 18pt; font-weight: 800; letter-spacing: -0.5px; margin-bottom: 8px;">The History Revision Hub &bull; GCSE (9&ndash;1) Practice</div>
+      <div style="font-size: 18pt; font-weight: 800; letter-spacing: -0.5px; margin-bottom: 8px;">HistoryStep &bull; GCSE (9&ndash;1) Practice</div>
 
       <div style="border: 2px solid #000; border-radius: 10px; padding: 12px 14px; margin-bottom: 10px; background: #fff;">
         <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 8px;">
@@ -315,7 +315,7 @@ function buildMockQuestionBookletHtml(mock) {
 
     <div style="display: flex; justify-content: space-between; align-items: flex-end; padding-top: 8px;">
       <div style="font-size: 7.5pt; color: #52525b; line-height: 1.3;">
-        The History Revision Hub &bull; Independent Practice Paper<br>Not endorsed by Pearson Education Ltd
+        HistoryStep &bull; Independent Practice Paper<br>Not endorsed by Pearson Education Ltd
       </div>
       <div>${BARCODE_SVG}</div>
       <div style="display: flex; align-items: center; gap: 14px;">
@@ -460,7 +460,7 @@ function buildMockMarkSchemeHtml(mock) {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Teacher Mark Scheme: ${esc(mock.seriesLabel)} — King Richard I &amp; King John | The History Revision Hub</title>
+  <title>Teacher Mark Scheme: ${esc(mock.seriesLabel)} — King Richard I &amp; King John | HistoryStep</title>
   <style>
     * { box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; }
     body { margin: 0 auto; padding: 24px; background: #f8fafc; color: #0f172a; max-width: 920px; }
@@ -484,7 +484,7 @@ function buildMockMarkSchemeHtml(mock) {
   </div>
 
   <div class="banner" data-department-name="The History Department">
-    <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #bfdbfe; font-weight: 700;"><span class="school-brand-target">The History Department</span> &bull; The History Revision Hub Teacher Mark Scheme</div>
+    <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #bfdbfe; font-weight: 700;"><span class="school-brand-target">The History Department</span> &bull; HistoryStep Teacher Mark Scheme</div>
     <h1 style="margin: 6px 0 0 0; font-size: 1.45rem;">${esc(mock.seriesLabel)}: King Richard I &amp; King John, 1189&ndash;1216</h1>
     <div style="margin-top: 6px; font-size: 0.9rem; color: #dbeafe;">Pearson Edexcel GCSE Paper 2 Option B2 (1HI0/B2) &bull; 32 Marks Total (Zero SPaG) &bull; ${esc(mock.subtitle)}</div>
   </div>
@@ -544,7 +544,7 @@ function buildMockMarkSchemeHtml(mock) {
   </div>
 
   <footer style="margin-top: 18px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.76rem; color: #64748b; text-align: center;">
-    Edexcel &amp; Pearson Edexcel are registered trademarks of Pearson Education Ltd. Independent publication authored by The History Revision Hub; not endorsed by Pearson.
+    Edexcel &amp; Pearson Edexcel are registered trademarks of Pearson Education Ltd. Independent publication authored by HistoryStep; not endorsed by Pearson.
   </footer>
 </body>
 </html>`;

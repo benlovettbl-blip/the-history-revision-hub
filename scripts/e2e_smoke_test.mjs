@@ -195,7 +195,7 @@ async function runSuite() {
         const hasSchoolsBridge = Boolean(document.querySelector('.lesson-schools-bridge'));
         const manifestLoaded = Boolean(window.__INFOGRAPHICS_MANIFEST__ && window.__INFOGRAPHICS_MANIFEST__.edexcel_medicine);
         const pdfLinks = Array.from(document.querySelectorAll('a[href*=".pdf"]')).map((a) => a.getAttribute('href') || '');
-        const r2PdfCount = pdfLinks.filter((h) => h.startsWith('https://media.historyrevisionhub.co.uk/pdfs/')).length;
+        const r2PdfCount = pdfLinks.filter((h) => h.startsWith('https://media.historystep.co.uk/pdfs/')).length;
         return { blocks, hasSchoolsBridge, manifestLoaded, totalPdfLinks: pdfLinks.length, r2PdfCount };
       });
 

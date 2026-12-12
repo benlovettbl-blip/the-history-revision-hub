@@ -1,7 +1,7 @@
 /**
  * scripts/render_ks2_world_units_print_suite.cjs
  *
- * THE HISTORY REVISION HUB — COMPLETE PRINT REPROGRAPHICS COMPILER FOR ALL 4 KS2 WORLD & ANCIENT CIVILISATION UNITS:
+ * HISTORYSTEP — COMPLETE PRINT REPROGRAPHICS COMPILER FOR ALL 4 KS2 WORLD & ANCIENT CIVILISATION UNITS:
  *   - ks2_ancient_egypt (11 PDFs)
  *   - ks2_ancient_greece (11 PDFs)
  *   - ks2_early_islamic_baghdad (11 PDFs)
@@ -1406,7 +1406,7 @@ function buildTextbookHtml(spec, unitData) {
           ${blocksHtml}
         </div>
         <div class="tb-foot">
-          <span>The History Revision Hub • Key Stage 2 Classroom Textbook</span>
+          <span>HistoryStep • Key Stage 2 Classroom Textbook</span>
           <span class="tb-pg-badge">Page ${pNum} of 12</span>
         </div>
       </div>`;
@@ -1550,7 +1550,7 @@ function buildTextbookHtml(spec, unitData) {
       </div>
       <div style="display:flex; justify-content:space-between; align-items:flex-end; border-top:1px solid rgba(255,255,255,0.22); padding-top:4mm; font-size:8pt; color:#e2e8f0;">
         <div>
-          <strong style="color:#fff;">The History Revision Hub</strong> • Classroom Reading Anthology<br>
+          <strong style="color:#fff;">HistoryStep</strong> • Classroom Reading Anthology<br>
           6 Modular 3-Act Enquiries • Single-Column High-Readability Layout
         </div>
         <div style="background:#f59e0b; color:#0f172a; font-weight:900; padding:3px 10px; border-radius:4px;">12 PAGES</div>
@@ -1591,7 +1591,7 @@ function buildTextbookHtml(spec, unitData) {
       <div style="background:#fffbeb; border:1px solid #fcd34d; padding:1.8mm; border-radius:4px;"><strong>Pages 11–12:</strong> Vocab &amp; Timeline</div>
     </div>
     <div class="tb-foot">
-      <span>The History Revision Hub • Key Stage 2 Classroom Textbook</span>
+      <span>HistoryStep • Key Stage 2 Classroom Textbook</span>
       <span class="tb-pg-badge">Page 2 of 12</span>
     </div>
   </div>
@@ -1618,7 +1618,7 @@ function buildTextbookHtml(spec, unitData) {
       </div>
     </div>
     <div class="tb-foot">
-      <span>Original Cartography • The History Revision Hub Studio</span>
+      <span>Original Cartography • HistoryStep Studio</span>
       <span class="tb-pg-badge">Page 3 of 12</span>
     </div>
   </div>
@@ -1639,7 +1639,7 @@ function buildTextbookHtml(spec, unitData) {
       ${quizCardsHtml}
     </div>
     <div class="tb-foot">
-      <span>The History Revision Hub • Key Stage 2 Classroom Textbook</span>
+      <span>HistoryStep • Key Stage 2 Classroom Textbook</span>
       <span class="tb-pg-badge">Page 10 of 12</span>
     </div>
   </div>
@@ -1658,7 +1658,7 @@ function buildTextbookHtml(spec, unitData) {
       ${vocabHtml}
     </div>
     <div class="tb-foot">
-      <span>The History Revision Hub • Key Stage 2 Classroom Textbook</span>
+      <span>HistoryStep • Key Stage 2 Classroom Textbook</span>
       <span class="tb-pg-badge">Page 11 of 12</span>
     </div>
   </div>
@@ -1691,7 +1691,7 @@ function buildTextbookHtml(spec, unitData) {
       </p>
     </div>
     <div class="tb-foot">
-      <span>The History Revision Hub • 100% Commercially Cleared Primary Curriculum</span>
+      <span>HistoryStep • 100% Commercially Cleared Primary Curriculum</span>
       <span class="tb-pg-badge">Page 12 of 12</span>
     </div>
   </div>
@@ -1775,7 +1775,7 @@ function buildMasterWorkbookHtml(spec, unitData) {
   <!-- PAGE 1: WORKBOOK FRONT COVER -->
   <div class="wb-page">
     <div style="background:linear-gradient(135deg,${spec.themeDark} 0%,${spec.themePrimary} 100%); color:#fff; padding:4.5mm 6mm; border-radius:8px; text-align:center; border:2px solid ${spec.themeAccent};">
-      <div style="font-size:7.3pt; font-weight:800; color:#fde68a; text-transform:uppercase; letter-spacing:0.1em;">The History Revision Hub • <span data-department-name="The History Department"><span class="school-brand-target">The History Department</span></span> • KS2 Pupil Workbook</div>
+      <div style="font-size:7.3pt; font-weight:800; color:#fde68a; text-transform:uppercase; letter-spacing:0.1em;">HistoryStep • <span data-department-name="The History Department"><span class="school-brand-target">The History Department</span></span> • KS2 Pupil Workbook</div>
       <h1 style="font-family:'Cinzel',serif; font-size:18pt; font-weight:900; margin:1.8mm 0;">${escapeHtml(spec.shortUpper)}</h1>
       <div style="font-family:'Lora',serif; font-style:italic; font-size:9.2pt; color:#fef3c7;">“${escapeHtml(unitData.enquiry)}”</div>
     </div>
@@ -1816,7 +1816,7 @@ function buildMasterWorkbookHtml(spec, unitData) {
       <img src="${mapImg}" alt="${escapeHtml(spec.mapTitle)}" style="max-height:190mm; max-width:100%; object-fit:contain;" />
     </div>
     <div class="ws-foot">
-      <span>The History Revision Hub • Key Stage 2 Master Pupil Workbook</span>
+      <span>HistoryStep • Key Stage 2 Master Pupil Workbook</span>
       <span class="ws-pg">Page 2 of 16</span>
     </div>
   </div>
@@ -1854,7 +1854,7 @@ function buildMasterWorkbookHtml(spec, unitData) {
     </div>
 
     <div class="ws-foot">
-      <span>The History Revision Hub • Key Stage 2 Master Pupil Workbook</span>
+      <span>HistoryStep • Key Stage 2 Master Pupil Workbook</span>
       <span class="ws-pg">Page 15 of 16</span>
     </div>
   </div>
@@ -1863,7 +1863,7 @@ function buildMasterWorkbookHtml(spec, unitData) {
   <div class="wb-page">
     <div style="flex:1; border:4px double ${spec.themePrimary}; border-radius:10px; padding:10mm; background:#fdfbf7; display:flex; flex-direction:column; justify-content:space-between; text-align:center;">
       <div>
-        <div style="font-size:8.5pt; font-weight:800; color:${spec.themePrimary}; letter-spacing:0.12em; text-transform:uppercase;">The History Revision Hub • Key Stage 2 Primary History</div>
+        <div style="font-size:8.5pt; font-weight:800; color:${spec.themePrimary}; letter-spacing:0.12em; text-transform:uppercase;">HistoryStep • Key Stage 2 Primary History</div>
         <h1 style="font-family:'Cinzel',serif; font-size:22pt; color:${spec.themeDark}; margin:4mm 0 2mm;">JUNIOR HISTORIAN AWARD</h1>
         <div style="font-family:'Lora',serif; font-style:italic; font-size:10.8pt; color:${spec.themePrimary};">${escapeHtml(spec.shortTitle)} — ${escapeHtml(spec.coverSubtitle)}</div>
       </div>
@@ -1888,7 +1888,7 @@ function buildMasterWorkbookHtml(spec, unitData) {
       </div>
     </div>
     <div class="ws-foot" style="margin-top:3mm;">
-      <span>The History Revision Hub • Key Stage 2 Master Pupil Workbook</span>
+      <span>HistoryStep • Key Stage 2 Master Pupil Workbook</span>
       <span class="ws-pg">Page 16 of 16</span>
     </div>
   </div>
@@ -1979,7 +1979,7 @@ function buildRetrievalCompanionHtml(spec, unitData) {
   <!-- PAGE 1: COVER & SCORE LEDGER -->
   <div class="rc-page">
     <div style="background:linear-gradient(135deg,${spec.themeDark} 0%,${spec.themePrimary} 100%); color:#fff; padding:4.8mm 6mm; border-radius:8px; border-bottom:3px solid ${spec.themeAccent};">
-      <div style="font-size:7.3pt; font-weight:800; color:#fde68a; text-transform:uppercase;">The History Revision Hub • Spaced Retrieval &amp; Homework Companion</div>
+      <div style="font-size:7.3pt; font-weight:800; color:#fde68a; text-transform:uppercase;">HistoryStep • Spaced Retrieval &amp; Homework Companion</div>
       <h1 style="font-family:'Cinzel',serif; font-size:16pt; margin:1.4mm 0;">${escapeHtml(spec.shortUpper)} (24 CORE QUESTIONS)</h1>
       <div style="font-family:'Lora',serif; font-style:italic; font-size:9pt; color:#fef3c7;">Low-Stakes Memory Practice Across Enquiries 1 to 6 • Key Stage 2</div>
     </div>
@@ -2059,7 +2059,7 @@ function buildRetrievalCompanionHtml(spec, unitData) {
       </div>
     </div>
     <div class="rc-foot">
-      <span>The History Revision Hub • Key Stage 2 Retrieval Companion</span>
+      <span>HistoryStep • Key Stage 2 Retrieval Companion</span>
       <span>Page 4 of 4</span>
     </div>
   </div>
@@ -2111,7 +2111,7 @@ function buildSchemeOfWorkHtml(spec, unitData) {
           .join('')}
       </div>
       <div class="sow-foot">
-        <span>The History Revision Hub • Walk-In Primary Teacher Guide</span>
+        <span>HistoryStep • Walk-In Primary Teacher Guide</span>
         <span class="sow-pill">Page ${pgNum} of 6</span>
       </div>
     </div>`;
@@ -2185,7 +2185,7 @@ function buildSchemeOfWorkHtml(spec, unitData) {
     </div>
 
     <div class="sow-foot">
-      <span>The History Revision Hub • Walk-In Primary Teacher Guide</span>
+      <span>HistoryStep • Walk-In Primary Teacher Guide</span>
       <span class="sow-pill">Page 1 of 6</span>
     </div>
   </div>
@@ -2222,7 +2222,7 @@ function buildSchemeOfWorkHtml(spec, unitData) {
       </tbody>
     </table>
     <div class="sow-foot">
-      <span>The History Revision Hub • Walk-In Primary Teacher Guide</span>
+      <span>HistoryStep • Walk-In Primary Teacher Guide</span>
       <span class="sow-pill">Page 2 of 6</span>
     </div>
   </div>
@@ -2250,11 +2250,11 @@ function buildSchemeOfWorkHtml(spec, unitData) {
       </div>
       <div class="panel" style="border-left-color:#15803d; background:#f0fdf4;">
         <h3>Commercial Copyright &amp; Provenance Assurance</h3>
-        <p>Every visual plate in <em>${escapeHtml(spec.shortTitle)}</em> has been audited against Wikimedia Commons metadata and UK CDPA 1988 rules (strictly Public Domain, CC0, CC BY, CC BY-SA with attribution, and original History Revision Hub Natural Earth Cartography). Full accession credits appear in <code>${spec.unitId}_source_bibliography.pdf</code>.</p>
+        <p>Every visual plate in <em>${escapeHtml(spec.shortTitle)}</em> has been audited against Wikimedia Commons metadata and UK CDPA 1988 rules (strictly Public Domain, CC0, CC BY, CC BY-SA with attribution, and original HistoryStep Natural Earth Cartography). Full accession credits appear in <code>${spec.unitId}_source_bibliography.pdf</code>.</p>
       </div>
     </div>
     <div class="sow-foot">
-      <span>The History Revision Hub • Walk-In Primary Teacher Guide</span>
+      <span>HistoryStep • Walk-In Primary Teacher Guide</span>
       <span class="sow-pill">Page 6 of 6</span>
     </div>
   </div>
@@ -2294,7 +2294,7 @@ function buildBibliographyHtml(spec, rightsUnit) {
 </head>
 <body>
   <div class="hdr">
-    <div style="font-size:7pt;font-weight:700;color:#fde68a;text-transform:uppercase;">The History Revision Hub • Commercial Rights &amp; Provenance Register</div>
+    <div style="font-size:7pt;font-weight:700;color:#fde68a;text-transform:uppercase;">HistoryStep • Commercial Rights &amp; Provenance Register</div>
     <h1>KS2: ${escapeHtml(spec.shortTitle)} — Source &amp; Licence Bibliography</h1>
     <div style="font-size:8pt;color:#fef3c7;">100% Commercially Cleared Assets (Public Domain, CC0 1.0, CC BY, CC BY-SA &amp; Original Studio Cartography • Zero NC/ND Licences)</div>
   </div>

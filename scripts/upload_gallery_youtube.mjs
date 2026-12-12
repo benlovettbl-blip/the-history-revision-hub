@@ -32,14 +32,14 @@ const GALLERY_RELEASES = [
     title: 'Why Did Holbein Hide a Giant Skull in a Royal Portrait? | The Ambassadors (1533) — GCSE History',
     description: `Two French diplomats in 1533 Tudor London, a snapped lute string, a half-hidden silver crucifix, and an impossible grey smear floating across the Westminster Abbey pavement. Why did Hans Holbein the Younger slash a giant anamorphic skull across a royal commission during Henry VIII’s Break with Rome?
 
-Explore the free interactive tour, Meet the Painter audio, and printable 1-page A4 Study Mat on The History Revision Hub:
-https://historyrevisionhub.co.uk/?view=masterpiece
+Explore the free interactive tour, Meet the Painter audio, and printable 1-page A4 Study Mat on HistoryStep:
+https://historystep.co.uk/?view=masterpiece
 
 Curriculum links: Henry VIII & His Ministers (1509–40) • Reformation & Religious Divide (KS3 / GCSE)
 Archival image credit: Hans Holbein the Younger, The Ambassadors (1533) — National Gallery, London (Public Domain).
 
-#GCSEHistory #TudorHistory #HansHolbein #ArtHistory #HistoryRevision #TheHistoryRevisionHub`,
-    tags: ['GCSE History', 'The Ambassadors', 'Hans Holbein', 'Tudor History', 'Henry VIII', 'Edexcel History', 'History Revision Hub'],
+#GCSEHistory #TudorHistory #HansHolbein #ArtHistory #HistoryRevision #HistoryStep`,
+    tags: ['GCSE History', 'The Ambassadors', 'Hans Holbein', 'Tudor History', 'Henry VIII', 'Edexcel History', 'HistoryStep'],
   },
   {
     tourId: 'masterpiece_armada_portrait',
@@ -48,14 +48,14 @@ Archival image credit: Hans Holbein the Younger, The Ambassadors (1533) — Nati
     title: 'How Elizabeth I Turned a Storm Into Royal Propaganda | The Armada Portrait (1588) — GCSE History',
     description: `In 1588, England survived Spain’s Great Armada partly thanks to brutal gales off Scotland and Ireland. Look at the twin windows behind Queen Elizabeth I: sunlit calm on the left, wreck-strewn tempest on the right — while her hand rests casually on the Americas. Spin-doctor masterpiece or forensic cover-up?
 
-Explore the free interactive tour, Meet the Painter audio, and printable 1-page A4 Study Mat on The History Revision Hub:
-https://historyrevisionhub.co.uk/?view=masterpiece
+Explore the free interactive tour, Meet the Painter audio, and printable 1-page A4 Study Mat on HistoryStep:
+https://historystep.co.uk/?view=masterpiece
 
 Exam specification links: Pearson Edexcel 1HI0/B4 (Early Elizabethan England) • AQA 8145/2B/C (Elizabethan England)
 Archival image credit: Attributed to George Gower, The Armada Portrait of Queen Elizabeth I (c. 1588) — Woburn Abbey Collection (Public Domain).
 
-#GCSEHistory #ElizabethanEngland #SpanishArmada #EdexcelHistory #AQAHistory #TheHistoryRevisionHub`,
-    tags: ['GCSE History', 'Armada Portrait', 'Elizabeth I', 'Spanish Armada', 'Edexcel 1HI0', 'AQA 8145', 'History Revision Hub'],
+#GCSEHistory #ElizabethanEngland #SpanishArmada #EdexcelHistory #AQAHistory #HistoryStep`,
+    tags: ['GCSE History', 'Armada Portrait', 'Elizabeth I', 'Spanish Armada', 'Edexcel 1HI0', 'AQA 8145', 'HistoryStep'],
   },
   {
     tourId: 'masterpiece_wright_air_pump',
@@ -64,14 +64,14 @@ Archival image credit: Attributed to George Gower, The Armada Portrait of Queen 
     title: 'Science or Cruelty in the Dark? Joseph Wright’s Air Pump (1768) | GCSE & KS3 History',
     description: `A traveling lecturer seals a rare white cockatoo inside a glass vacuum jar as a candlelit family watches: one child bursts into tears, a father calmly checks his pocket watch, and two boys stare in wonder. Why did Joseph Wright of Derby paint the Enlightenment and Industrial Revolution as a moral clash in the dark?
 
-Explore the free interactive tour, Meet the Painter audio, and printable 1-page A4 Study Mat on The History Revision Hub:
-https://historyrevisionhub.co.uk/?view=masterpiece
+Explore the free interactive tour, Meet the Painter audio, and printable 1-page A4 Study Mat on HistoryStep:
+https://historystep.co.uk/?view=masterpiece
 
 Curriculum links: Medicine Through Time (Edexcel 1HI0/11 & AQA 8145) • Industrial Revolution & The Enlightenment
 Archival image credit: Joseph Wright of Derby, An Experiment on a Bird in the Air Pump (1768) — National Gallery, London (Public Domain).
 
-#GCSEHistory #IndustrialRevolution #MedicineThroughTime #Enlightenment #ArtHistory #TheHistoryRevisionHub`,
-    tags: ['GCSE History', 'KS3 History', 'Joseph Wright of Derby', 'Air Pump', 'Enlightenment', 'Industrial Revolution', 'History Revision Hub'],
+#GCSEHistory #IndustrialRevolution #MedicineThroughTime #Enlightenment #ArtHistory #HistoryStep`,
+    tags: ['GCSE History', 'KS3 History', 'Joseph Wright of Derby', 'Air Pump', 'Enlightenment', 'Industrial Revolution', 'HistoryStep'],
   },
   {
     tourId: 'masterpiece_sargent_gassed',
@@ -80,14 +80,14 @@ Archival image credit: Joseph Wright of Derby, An Experiment on a Bird in the Ai
     title: "Look Past the Blindfolded Soldiers: What Sargent Hid in 'Gassed' (1919) | GCSE History",
     description: `Blindfolded soldiers stagger hand-to-shoulder after a mustard gas bombardment on the Western Front in August 1918 — yet look past the casualty line at the tiny background figures and the sunset sky above them. What did John Singer Sargent deliberately place in the corner of his monumental war canvas?
 
-Explore the free interactive tour, Meet the Painter audio, and printable 1-page A4 Study Mat on The History Revision Hub:
-https://historyrevisionhub.co.uk/?view=masterpiece
+Explore the free interactive tour, Meet the Painter audio, and printable 1-page A4 Study Mat on HistoryStep:
+https://historystep.co.uk/?view=masterpiece
 
 Exam specification links: Pearson Edexcel 1HI0/11 (British Sector of the Western Front, 1914–18) • First World War
 Archival image credit: John Singer Sargent, Gassed (1919) — Imperial War Museum ART 1460 (Public Domain).
 
-#GCSEHistory #WW1History #MedicineThroughTime #WesternFront #EdexcelHistory #TheHistoryRevisionHub`,
-    tags: ['GCSE History', 'John Singer Sargent', 'Gassed', 'Western Front', 'WW1 History', 'Medicine Through Time', 'History Revision Hub'],
+#GCSEHistory #WW1History #MedicineThroughTime #WesternFront #EdexcelHistory #HistoryStep`,
+    tags: ['GCSE History', 'John Singer Sargent', 'Gassed', 'Western Front', 'WW1 History', 'Medicine Through Time', 'HistoryStep'],
   },
   {
     tourId: 'masterpiece_bayeux_tapestry',
@@ -96,14 +96,14 @@ Archival image credit: John Singer Sargent, Gassed (1919) — Imperial War Museu
     title: 'Why Did William Rip Off His Helmet Mid-Battle? | The Bayeux Tapestry (1066) — GCSE & KS3 History',
     description: `Ripped straight from the crisis at Hastings: panic spreads down the Norman line on Senlac Hill until Duke William pushes back his iron nasal guard under the stitched letters HIC EST WILLELM. Why did Bishop Odo put this desperate split-second rescue at the centre of England’s greatest embroidered chronicle?
 
-Explore the free interactive tour, Meet the Stitchers audio, and printable 1-page A4 Study Mat on The History Revision Hub:
-https://historyrevisionhub.co.uk/?view=masterpiece
+Explore the free interactive tour, Meet the Stitchers audio, and printable 1-page A4 Study Mat on HistoryStep:
+https://historystep.co.uk/?view=masterpiece
 
 Curriculum links: Anglo-Saxon & Norman England (Edexcel 1HI0/B1) • 1066 & Medieval England (KS3 / KS2)
 Archival image credit: The Bayeux Tapestry, Scene 55 (c. 1070–1077) — Bayeux Museum, Normandy (Public Domain).
 
-#GCSEHistory #KS3History #BayeuxTapestry #BattleOfHastings #NormanConquest #TheHistoryRevisionHub`,
-    tags: ['GCSE History', 'KS3 History', 'Bayeux Tapestry', 'Battle of Hastings', '1066', 'William the Conqueror', 'History Revision Hub'],
+#GCSEHistory #KS3History #BayeuxTapestry #BattleOfHastings #NormanConquest #HistoryStep`,
+    tags: ['GCSE History', 'KS3 History', 'Bayeux Tapestry', 'Battle of Hastings', '1066', 'William the Conqueror', 'HistoryStep'],
   },
   {
     tourId: 'masterpiece_charles_i_execution',
@@ -112,14 +112,14 @@ Archival image credit: The Bayeux Tapestry, Scene 55 (c. 1070–1077) — Bayeux
     title: 'The Impossible Time-Glitch Hidden in King Charles I’s Execution Print (1649) | KS3 & GCSE History',
     description: `Look closely at the scaffold outside Whitehall’s Banqueting House on 30 January 1649: Charles I’s body kneels spurting blood at the block at the exact same instant a masked executioner holds his severed head aloft beside him. Why did continental engravers pack two moments into one impossible German news print?
 
-Explore the free interactive tour, Meet the Printers audio, and printable 1-page A4 Study Mat on The History Revision Hub:
-https://historyrevisionhub.co.uk/?view=masterpiece
+Explore the free interactive tour, Meet the Printers audio, and printable 1-page A4 Study Mat on HistoryStep:
+https://historystep.co.uk/?view=masterpiece
 
 Curriculum links: English Civil War, Regicide & Constitutional Power (KS3 Monarchy, Religion & Power)
 Archival image credit: Contemporary German broadside engraving of the Execution of King Charles I (1649) — British Museum / Public Domain.
 
-#HistoryRevision #EnglishCivilWar #CharlesI #KS3History #ArtHistory #TheHistoryRevisionHub`,
-    tags: ['KS3 History', 'Charles I', 'English Civil War', 'Whitehall', 'Regicide', '1649', 'History Revision Hub'],
+#HistoryRevision #EnglishCivilWar #CharlesI #KS3History #ArtHistory #HistoryStep`,
+    tags: ['KS3 History', 'Charles I', 'English Civil War', 'Whitehall', 'Regicide', '1649', 'HistoryStep'],
   },
   {
     tourId: 'masterpiece_hogarth_gin_lane',
@@ -128,14 +128,14 @@ Archival image credit: Contemporary German broadside engraving of the Execution 
     title: '“Drunk for a Penny”: What Hogarth Hid Inside Gin Lane (1751) | GCSE Crime & Punishment',
     description: `High above crumbling St Giles rises the crisp Georgian steeple of St George’s Bloomsbury — yet down on the cobblestones below, a pawnbroker named S. Gripe trades a carpenter’s saw and a mother’s kettle for gin money. Was William Hogarth attacking slum poverty or policing the working poor in 1751?
 
-Explore the free interactive tour, Meet Hogarth audio, and printable 1-page A4 Study Mat on The History Revision Hub:
-https://historyrevisionhub.co.uk/?view=masterpiece
+Explore the free interactive tour, Meet Hogarth audio, and printable 1-page A4 Study Mat on HistoryStep:
+https://historystep.co.uk/?view=masterpiece
 
 Curriculum links: Crime & Punishment in 18th-Century Britain (Edexcel 1HI0/10) • Industrial Britain & Reform (KS3)
 Archival image credit: William Hogarth, Gin Lane (1751) — British Museum / Public Domain.
 
-#GCSEHistory #CrimeAndPunishment #GinLane #WilliamHogarth #GeorgianLondon #TheHistoryRevisionHub`,
-    tags: ['GCSE History', 'Crime and Punishment', 'William Hogarth', 'Gin Lane', '18th Century Britain', 'Edexcel 1HI0', 'History Revision Hub'],
+#GCSEHistory #CrimeAndPunishment #GinLane #WilliamHogarth #GeorgianLondon #HistoryStep`,
+    tags: ['GCSE History', 'Crime and Punishment', 'William Hogarth', 'Gin Lane', '18th Century Britain', 'Edexcel 1HI0', 'HistoryStep'],
   },
   {
     tourId: 'masterpiece_versailles_1919',
@@ -144,14 +144,14 @@ Archival image credit: William Hogarth, Gin Lane (1751) — British Museum / Pub
     title: 'Why Are the Politicians So Tiny? The Brutal Insult Hidden in Versailles (1919) | GCSE History',
     description: `Paid £3,000 to paint the triumphant signing of the Treaty of Versailles in 1919, war artist Sir William Orpen pushed Clemenceau, Wilson, Lloyd George, and the German delegates into the bottom quarter of the frame — dwarfed beneath Louis XIV’s mocking golden boast: LE ROY GOUVERNE PAR LUI-MÊME.
 
-Explore the free interactive tour, Meet Orpen audio, and printable 1-page A4 Study Mat on The History Revision Hub:
-https://historyrevisionhub.co.uk/?view=masterpiece
+Explore the free interactive tour, Meet Orpen audio, and printable 1-page A4 Study Mat on HistoryStep:
+https://historystep.co.uk/?view=masterpiece
 
 Exam specification links: Conflict & Tension (AQA 8145/1B/B) • Weimar & Nazi Germany (Edexcel 1HI0/31) • First World War
 Archival image credit: Sir William Orpen, The Signing of Peace in the Hall of Mirrors, Versailles (1919) — Imperial War Museum ART 2856 (Public Domain).
 
-#GCSEHistory #TreatyOfVersailles #WW1History #WeimarGermany #WilliamOrpen #TheHistoryRevisionHub`,
-    tags: ['GCSE History', 'Treaty of Versailles', 'William Orpen', 'Weimar Germany', 'AQA 8145', 'Edexcel 1HI0', 'History Revision Hub'],
+#GCSEHistory #TreatyOfVersailles #WW1History #WeimarGermany #WilliamOrpen #HistoryStep`,
+    tags: ['GCSE History', 'Treaty of Versailles', 'William Orpen', 'Weimar Germany', 'AQA 8145', 'Edexcel 1HI0', 'HistoryStep'],
   },
   {
     tourId: 'masterpiece_werner_versailles_1871',
@@ -160,14 +160,14 @@ Archival image credit: Sir William Orpen, The Signing of Peace in the Hall of Mi
     title: 'Why Did Bismarck Wear White? The 1871 Hall of Mirrors Power Move | GCSE & KS3 History',
     description: `Spot the trick inside Germany’s most famous foundation painting: everyone points straight at Otto von Bismarck in gleaming white — yet on 18 January 1871 Bismarck was wearing dark Prussian blue. Why did painter Anton von Werner rewrite history for Bismarck’s 70th birthday, inside Louis XIV’s French palace?
 
-Explore the free interactive tour, Meet Werner audio, and printable 1-page A4 Study Mat on The History Revision Hub:
-https://historyrevisionhub.co.uk/?view=masterpiece
+Explore the free interactive tour, Meet Werner audio, and printable 1-page A4 Study Mat on HistoryStep:
+https://historystep.co.uk/?view=masterpiece
 
 Curriculum links: Origins of the First World War (KS3) • AQA GCSE Germany 1890–1945 (8145)
 Archival image credit: Anton von Werner, The Proclamation of the German Empire (1885 Friedrichsruh version) — Public Domain.
 
-#GCSEHistory #KS3History #Bismarck #GermanEmpire #WW1Origins #TheHistoryRevisionHub`,
-    tags: ['GCSE History', 'KS3 History', 'Otto von Bismarck', 'German Unification', '1871 Versailles', 'Anton von Werner', 'History Revision Hub'],
+#GCSEHistory #KS3History #Bismarck #GermanEmpire #WW1Origins #HistoryStep`,
+    tags: ['GCSE History', 'KS3 History', 'Otto von Bismarck', 'German Unification', '1871 Versailles', 'Anton von Werner', 'HistoryStep'],
   },
   {
     tourId: 'masterpiece_boston_massacre',
@@ -176,14 +176,14 @@ Archival image credit: Anton von Werner, The Proclamation of the German Empire (
     title: '5 Deliberate Lies Hidden in Paul Revere’s Boston Massacre Print (1770) | KS3 & GCSE History',
     description: `Clear night sky? Bare cobbles? A neat firing squad? A phantom musket barrel from an upstairs window — and ‘BUTCHER’S HALL’ hanging right over the British Custom House? Unpick five deliberate inventions in Paul Revere’s 1770 engraving, including how Crispus Attucks was whitewashed out of frame.
 
-Explore the free interactive tour, Meet Revere audio, and printable 1-page A4 Study Mat on The History Revision Hub:
-https://historyrevisionhub.co.uk/?view=masterpiece
+Explore the free interactive tour, Meet Revere audio, and printable 1-page A4 Study Mat on HistoryStep:
+https://historystep.co.uk/?view=masterpiece
 
 Curriculum links: First British Empire & American Revolution (1763–1783) • Source Propaganda (KS3)
 Archival image credit: Paul Revere, The Bloody Massacre Perpetrated in King-Street, Boston (1770) — Library of Congress (Public Domain).
 
-#KS3History #BostonMassacre #PaulRevere #AmericanRevolution #CrispusAttucks #TheHistoryRevisionHub`,
-    tags: ['KS3 History', 'Boston Massacre', 'Paul Revere', 'American Revolution', 'First British Empire', 'Fake News', 'History Revision Hub'],
+#KS3History #BostonMassacre #PaulRevere #AmericanRevolution #CrispusAttucks #HistoryStep`,
+    tags: ['KS3 History', 'Boston Massacre', 'Paul Revere', 'American Revolution', 'First British Empire', 'Fake News', 'HistoryStep'],
   },
   {
     tourId: 'masterpiece_grant_of_diwani',
@@ -192,14 +192,14 @@ Archival image credit: Paul Revere, The Bloody Massacre Perpetrated in King-Stre
     title: 'The Painting That Hid a Corporate Takeover: Clive & Mughal Bengal (1765) | KS3 Empire History',
     description: `Marble arches, crimson canopies, and war elephants: Benjamin West painted Mughal Emperor Shah Alam II handing Bengal’s tax revenues to Robert Clive like serene palace theatre — even though West never visited India, and the real 1765 treaty took place inside Clive’s cramped military tent.
 
-Explore the free interactive tour, Meet West audio, and printable 1-page A4 Study Mat on The History Revision Hub:
-https://historyrevisionhub.co.uk/?view=masterpiece
+Explore the free interactive tour, Meet West audio, and printable 1-page A4 Study Mat on HistoryStep:
+https://historystep.co.uk/?view=masterpiece
 
 Curriculum links: East India Company & Mughal Bengal (First British Empire, KS3) • Imperial Gaze & Orientalism
 Archival image credit: Benjamin West, Shah Alam II Conveying the Grant of the Diwani to Lord Clive (1795) — British Library (Public Domain).
 
-#KS3History #BritishEmpire #EastIndiaCompany #MughalEmpire #Bengal #TheHistoryRevisionHub`,
-    tags: ['KS3 History', 'East India Company', 'Robert Clive', 'Shah Alam II', 'Diwani 1765', 'British Empire', 'History Revision Hub'],
+#KS3History #BritishEmpire #EastIndiaCompany #MughalEmpire #Bengal #HistoryStep`,
+    tags: ['KS3 History', 'East India Company', 'Robert Clive', 'Shah Alam II', 'Diwani 1765', 'British Empire', 'HistoryStep'],
   },
   {
     tourId: 'masterpiece_kitchener_wants_you',
@@ -208,14 +208,14 @@ Archival image credit: Benjamin West, Shah Alam II Conveying the Grant of the Di
     title: 'The Secret Hidden at the Bottom of ‘Lord Kitchener Wants You’ (1914) | GCSE & KS3 History',
     description: `Read the tiny red print near the bottom right of the most famous war image in history: ‘Reproduced by permission of LONDON OPINION’. Alfred Leete didn’t draw this for Whitehall — it began as a penny humour magazine cover on 5 September 1914, packed with a clever optical trick still copied worldwide.
 
-Explore the free interactive tour, Meet Leete audio, and printable 1-page A4 Study Mat on The History Revision Hub:
-https://historyrevisionhub.co.uk/?view=masterpiece
+Explore the free interactive tour, Meet Leete audio, and printable 1-page A4 Study Mat on HistoryStep:
+https://historystep.co.uk/?view=masterpiece
 
 Curriculum links: 1914 Enlistment & First World War Propaganda (KS3 Great War) • History of Graphic Propaganda
 Archival image credit: Alfred Leete, Lord Kitchener Wants You (September 1914) — Imperial War Museum (Public Domain).
 
-#GCSEHistory #KS3History #WW1History #LordKitchener #Propaganda #TheHistoryRevisionHub`,
-    tags: ['KS3 History', 'GCSE History', 'Lord Kitchener', 'WW1 Propaganda', 'Alfred Leete', '1914 Enlistment', 'History Revision Hub'],
+#GCSEHistory #KS3History #WW1History #LordKitchener #Propaganda #HistoryStep`,
+    tags: ['KS3 History', 'GCSE History', 'Lord Kitchener', 'WW1 Propaganda', 'Alfred Leete', '1914 Enlistment', 'HistoryStep'],
   },
   {
     tourId: 'masterpiece_magna_carta_1215',
@@ -224,14 +224,14 @@ Archival image credit: Alfred Leete, Lord Kitchener Wants You (September 1914) �
     title: 'Why Does Magna Carta Look Like a Rush Job? Secrets of the 1215 Parchment | KS3 & GCSE History',
     description: `Solid Latin ink from top to bottom, zero gold leaf, no numbered clauses — and a frantic handwritten correction jammed outside the bottom margin! Inspect Cotton MS Augustus II.106 up close to bust the myths about Runnymede (King John never signed it with a pen!) and discover why Clause 39 outlived civil war.
 
-Explore the free interactive tour, Meet the Scribes audio, and printable 1-page A4 Study Mat on The History Revision Hub:
-https://historyrevisionhub.co.uk/?view=masterpiece
+Explore the free interactive tour, Meet the Scribes audio, and printable 1-page A4 Study Mat on HistoryStep:
+https://historystep.co.uk/?view=masterpiece
 
 Curriculum links: King John & Magna Carta (KS3 Medieval England) • Medieval Law & Constitutional History
 Archival image credit: Magna Carta, 15 June 1215 (Cotton MS Augustus II.106) — British Library (Public Domain).
 
-#KS3History #GCSEHistory #MagnaCarta #KingJohn #MedievalHistory #TheHistoryRevisionHub`,
-    tags: ['KS3 History', 'GCSE History', 'Magna Carta', '1215', 'King John', 'Runnymede', 'History Revision Hub'],
+#KS3History #GCSEHistory #MagnaCarta #KingJohn #MedievalHistory #HistoryStep`,
+    tags: ['KS3 History', 'GCSE History', 'Magna Carta', '1215', 'King John', 'Runnymede', 'HistoryStep'],
   },
   {
     tourId: 'masterpiece_declaration_of_rights_1689',
@@ -240,14 +240,14 @@ Archival image credit: Magna Carta, 15 June 1215 (Cotton MS Augustus II.106) —
     title: 'Why Parliament Held Back the Crown in 1689 | Glorious Revolution Explained — KS3 History',
     description: `Look down at the bottom-left cushion: Parliament literally parked England’s royal crown on velvet until a clerk finished reading out the rules! Zoom into Edward Matthew Ward’s dramatic Whitehall Banqueting House scene to read the contrasting faces of William of Orange and Mary II.
 
-Explore the free interactive tour, Meet Ward audio, and printable 1-page A4 Study Mat on The History Revision Hub:
-https://historyrevisionhub.co.uk/?view=masterpiece
+Explore the free interactive tour, Meet Ward audio, and printable 1-page A4 Study Mat on HistoryStep:
+https://historystep.co.uk/?view=masterpiece
 
 Curriculum links: Glorious Revolution & Bill of Rights 1689 (KS3 Monarchy, Religion & Power)
 Archival image credit: Edward Matthew Ward, William and Mary Receiving the Declaration of Rights (1858) — Parliamentary Art Collection (Public Domain).
 
-#KS3History #GloriousRevolution #BillOfRights1689 #WilliamAndMary #ParliamentaryHistory #TheHistoryRevisionHub`,
-    tags: ['KS3 History', 'Glorious Revolution', 'Bill of Rights', 'William and Mary', '1689', 'British Constitution', 'History Revision Hub'],
+#KS3History #GloriousRevolution #BillOfRights1689 #WilliamAndMary #ParliamentaryHistory #HistoryStep`,
+    tags: ['KS3 History', 'Glorious Revolution', 'Bill of Rights', 'William and Mary', '1689', 'British Constitution', 'HistoryStep'],
   },
   {
     tourId: 'masterpiece_death_of_marat',
@@ -256,14 +256,14 @@ Archival image credit: Edward Matthew Ward, William and Mary Receiving the Decla
     title: 'Murder in a Bathtub: How David Turned a Radical Into a Saint | Death of Marat (1793)',
     description: `One bloody kitchen knife on the floorboards, a deceptive French note signed 13 July 1793 by Charlotte Corday, and an empty chapel-quiet wall above Jean-Paul Marat’s tub. How did Jacques-Louis David wipe away Marat’s brutal skin disease and turn a ruthless journalist into a martyr of the French Revolution?
 
-Explore the free interactive tour, Meet David audio, and printable 1-page A4 Study Mat on The History Revision Hub:
-https://historyrevisionhub.co.uk/?view=masterpiece
+Explore the free interactive tour, Meet David audio, and printable 1-page A4 Study Mat on HistoryStep:
+https://historystep.co.uk/?view=masterpiece
 
 Curriculum links: French Revolution & Reign of Terror (European Revolution & Art History)
 Archival image credit: Jacques-Louis David, The Death of Marat (1793) — Royal Museums of Fine Arts of Belgium (Public Domain).
 
-#ArtHistory #FrenchRevolution #DeathOfMarat #JacquesLouisDavid #ReignOfTerror #TheHistoryRevisionHub`,
-    tags: ['Art History', 'French Revolution', 'Death of Marat', 'Jacques-Louis David', 'Charlotte Corday', 'Reign of Terror', 'History Revision Hub'],
+#ArtHistory #FrenchRevolution #DeathOfMarat #JacquesLouisDavid #ReignOfTerror #HistoryStep`,
+    tags: ['Art History', 'French Revolution', 'Death of Marat', 'Jacques-Louis David', 'Charlotte Corday', 'Reign of Terror', 'HistoryStep'],
   },
   {
     tourId: 'masterpiece_liberty_leading_people',
@@ -272,14 +272,14 @@ Archival image credit: Jacques-Louis David, The Death of Marat (1793) — Royal 
     title: 'Everyone Gets the Year Wrong! Secrets Inside ‘Liberty Leading the People’ (1830)',
     description: `Almost everyone points to Eugène Delacroix’s barricade painting and guesses 1789 — wrong revolution! Painted for the Three Glorious Days of July 1830, this canvas pairs a top-hatted gentleman, a factory labourer, and the teenage inspiration for Gavroche beneath a hidden Tricolour flying from Notre-Dame.
 
-Explore the free interactive tour, Meet Delacroix audio, and printable 1-page A4 Study Mat on The History Revision Hub:
-https://historyrevisionhub.co.uk/?view=masterpiece
+Explore the free interactive tour, Meet Delacroix audio, and printable 1-page A4 Study Mat on HistoryStep:
+https://historystep.co.uk/?view=masterpiece
 
 Curriculum links: European Revolutions (1830) • Political Art & Romanticism
 Archival image credit: Eugène Delacroix, Liberty Leading the People (1830) — Musée du Louvre, Paris (Public Domain).
 
-#ArtHistory #FrenchRevolution #Delacroix #LibertyLeadingThePeople #Louvre #TheHistoryRevisionHub`,
-    tags: ['Art History', 'Delacroix', 'Liberty Leading the People', '1830 Revolution', 'European History', 'Louvre', 'History Revision Hub'],
+#ArtHistory #FrenchRevolution #Delacroix #LibertyLeadingThePeople #Louvre #HistoryStep`,
+    tags: ['Art History', 'Delacroix', 'Liberty Leading the People', '1830 Revolution', 'European History', 'Louvre', 'HistoryStep'],
   },
   {
     tourId: 'masterpiece_family_of_henry_viii',
@@ -288,14 +288,14 @@ Archival image credit: Eugène Delacroix, Liberty Leading the People (1830) — 
     title: 'Why Did Henry VIII Paint His Dead Wife Into a Family Portrait? (c. 1545) | GCSE & KS3 History',
     description: `Painted around 1545 while Catherine Parr was Henry VIII’s living queen, this colossal Whitehall canvas erases five wives and paints dead Jane Seymour back onto the throne beside eight-year-old Prince Edward — while half-sisters Mary and Elizabeth stand sidelined behind marble pillars.
 
-Explore the free interactive tour, Meet the Workshop audio, and printable 1-page A4 Study Mat on The History Revision Hub:
-https://historyrevisionhub.co.uk/?view=masterpiece
+Explore the free interactive tour, Meet the Workshop audio, and printable 1-page A4 Study Mat on HistoryStep:
+https://historystep.co.uk/?view=masterpiece
 
 Curriculum links: Henry VIII & His Ministers (Edexcel 1HI0/B3) • Tudor Succession 1543–47
 Archival image credit: British School (c. 1545), The Family of Henry VIII — Royal Collection Trust (Public Domain).
 
-#GCSEHistory #HenryVIII #Tudors #EdexcelHistory #ArtHistory #TheHistoryRevisionHub`,
-    tags: ['GCSE History', 'Henry VIII', 'Tudor History', 'Jane Seymour', 'Edward VI', 'Edexcel 1HI0', 'History Revision Hub'],
+#GCSEHistory #HenryVIII #Tudors #EdexcelHistory #ArtHistory #HistoryStep`,
+    tags: ['GCSE History', 'Henry VIII', 'Tudor History', 'Jane Seymour', 'Edward VI', 'Edexcel 1HI0', 'HistoryStep'],
   },
   {
     tourId: 'masterpiece_brookes_slave_ship',
@@ -304,14 +304,14 @@ Archival image credit: British School (c. 1545), The Family of Henry VIII — Ro
     title: 'The Diagram That Shocked Parliament: Inside the Brookes Slave Ship Print (1788) | KS3 History',
     description: `At first glance it reads like a dry naval cargo blueprint — until you zoom into Figures 1–5 and read the fine print at top right: 454 was the ‘reformed’ legal 1788 limit, whereas merchants had crammed 609 West African people inside this hull before Abolitionists armed Britain with Royal Navy measurements.
 
-Explore the free interactive tour, Meet the Abolitionists audio, and printable 1-page A4 Study Mat on The History Revision Hub:
-https://historyrevisionhub.co.uk/?view=masterpiece
+Explore the free interactive tour, Meet the Abolitionists audio, and printable 1-page A4 Study Mat on HistoryStep:
+https://historystep.co.uk/?view=masterpiece
 
 Curriculum links: Transatlantic Slave Trade & Abolition (First British Empire, KS3) • Olaudah Equiano & 1807 Abolition Act
 Archival image credit: Stowage of the British Slave Ship Brookes (1788–89) — British Library (Public Domain).
 
-#KS3History #AbolitionOfSlavery #BrookesSlaveShip #MiddlePassage #BritishEmpire #TheHistoryRevisionHub`,
-    tags: ['KS3 History', 'Brookes Slave Ship', 'Transatlantic Slave Trade', 'Abolition', 'Olaudah Equiano', 'British Empire', 'History Revision Hub'],
+#KS3History #AbolitionOfSlavery #BrookesSlaveShip #MiddlePassage #BritishEmpire #HistoryStep`,
+    tags: ['KS3 History', 'Brookes Slave Ship', 'Transatlantic Slave Trade', 'Abolition', 'Olaudah Equiano', 'British Empire', 'HistoryStep'],
   },
   {
     tourId: 'masterpiece_goya_third_of_may',
@@ -320,14 +320,14 @@ Archival image credit: Stowage of the British Slave Ship Brookes (1788–89) —
     title: 'One White Shirt Against Faceless Rifles: How Goya Changed War Art Forever | Third of May 1808',
     description: `One giant square lantern sitting in the Madrid dirt lights a defiant white-shirted worker’s outstretched arms — while plunging Napoleon’s firing squad into faceless shadow. Why did Spain’s deaf former court painter shatter centuries of heroic war art in 1814?
 
-Explore the free interactive tour, Meet Goya audio, and printable 1-page A4 Study Mat on The History Revision Hub:
-https://historyrevisionhub.co.uk/?view=masterpiece
+Explore the free interactive tour, Meet Goya audio, and printable 1-page A4 Study Mat on HistoryStep:
+https://historystep.co.uk/?view=masterpiece
 
 Curriculum links: Napoleonic Wars & Birth of Modern Protest Art (European History & Art History)
 Archival image credit: Francisco de Goya, The Third of May 1808 (1814) — Museo del Prado, Madrid (Public Domain).
 
-#ArtHistory #FranciscoGoya #ThirdOfMay1808 #AntiWarArt #MuseoDelPrado #TheHistoryRevisionHub`,
-    tags: ['Art History', 'Francisco Goya', 'Third of May 1808', 'Napoleonic Wars', 'Museo del Prado', 'Modern Art', 'History Revision Hub'],
+#ArtHistory #FranciscoGoya #ThirdOfMay1808 #AntiWarArt #MuseoDelPrado #HistoryStep`,
+    tags: ['Art History', 'Francisco Goya', 'Third of May 1808', 'Napoleonic Wars', 'Museo del Prado', 'Modern Art', 'HistoryStep'],
   },
   {
     tourId: 'masterpiece_declaration_independence',
@@ -336,14 +336,14 @@ Archival image credit: Francisco de Goya, The Third of May 1808 (1814) — Museo
     title: 'Not 4 July! The Myths Hidden Inside America’s Declaration of Independence Painting (1819)',
     description: `Check the wall trophies, check Thomas Jefferson’s boots, and check the real date: John Trumbull’s famous Capitol Rotunda painting isn’t the 4 July signing at all, and the ‘stepping on John Adams’s foot’ internet myth isn’t even real. Yet one profound contradiction shaped the room itself.
 
-Explore the free interactive tour, Meet Trumbull audio, and printable 1-page A4 Study Mat on The History Revision Hub:
-https://historyrevisionhub.co.uk/?view=masterpiece
+Explore the free interactive tour, Meet Trumbull audio, and printable 1-page A4 Study Mat on HistoryStep:
+https://historystep.co.uk/?view=masterpiece
 
 Curriculum links: American Revolution & 1776 Declaration (First British Empire, KS3) • National Foundation Myths
 Archival image credit: John Trumbull, Declaration of Independence (1819) — US Capitol Rotunda (Public Domain).
 
-#HistoryRevision #DeclarationOfIndependence #1776 #JohnTrumbull #AmericanRevolution #TheHistoryRevisionHub`,
-    tags: ['History Revision', 'Declaration of Independence', 'John Trumbull', 'American Revolution', 'Thomas Jefferson', '1776', 'History Revision Hub'],
+#HistoryRevision #DeclarationOfIndependence #1776 #JohnTrumbull #AmericanRevolution #HistoryStep`,
+    tags: ['History Revision', 'Declaration of Independence', 'John Trumbull', 'American Revolution', 'Thomas Jefferson', '1776', 'HistoryStep'],
   },
   {
     tourId: 'masterpiece_van_eyck_arnolfini',
@@ -352,14 +352,14 @@ Archival image credit: John Trumbull, Declaration of Independence (1819) — US 
     title: 'Who Is Hidden Inside the Mirror? | The Arnolfini Portrait (1434) — GCSE & KS3 History',
     description: `Zoom past the fur robes and single lit candle straight into the tiny convex mirror on the back wall of Jan van Eyck’s 1434 Bruges bedchamber — two extra witnesses stand inside the doorway beneath legal Latin graffiti reading ‘Jan van Eyck was here’. Wealth flex, marriage oath, or medieval optical marvel?
 
-Explore the free interactive tour, Meet Van Eyck audio, and printable 1-page A4 Study Mat on The History Revision Hub:
-https://historyrevisionhub.co.uk/?view=masterpiece
+Explore the free interactive tour, Meet Van Eyck audio, and printable 1-page A4 Study Mat on HistoryStep:
+https://historystep.co.uk/?view=masterpiece
 
 Curriculum links: Medieval Trade & Migration (Edexcel 1HI0/13 Migrants in Britain) • Northern Renaissance
 Archival image credit: Jan van Eyck, The Arnolfini Portrait (1434) — National Gallery, London (Public Domain).
 
-#KS3History #GCSEHistory #ArnolfiniPortrait #JanVanEyck #MedievalHistory #ArtHistory #TheHistoryRevisionHub`,
-    tags: ['GCSE History', 'KS3 History', 'Arnolfini Portrait', 'Jan van Eyck', '1434', 'Northern Renaissance', 'History Revision Hub'],
+#KS3History #GCSEHistory #ArnolfiniPortrait #JanVanEyck #MedievalHistory #ArtHistory #HistoryStep`,
+    tags: ['GCSE History', 'KS3 History', 'Arnolfini Portrait', 'Jan van Eyck', '1434', 'Northern Renaissance', 'HistoryStep'],
   },
   {
     tourId: 'masterpiece_cranach_luther_1529',
@@ -368,14 +368,14 @@ Archival image credit: Jan van Eyck, The Arnolfini Portrait (1434) — National 
     title: 'Europe’s First Political Brand? | Cranach’s Martin Luther (1529) — GCSE History',
     description: `Look at the tiny pale winged dragon and ‘1529’ hidden beside Martin Luther’s black collar. Lucas Cranach’s Wittenberg workshop stripped away the monk’s tonsure and papal gold, mass-producing Luther’s steady scholar’s gaze on flat turquoise panels across Reformation Europe.
 
-Explore the free interactive tour, Meet Cranach audio, and printable 1-page A4 Study Mat on The History Revision Hub:
-https://historyrevisionhub.co.uk/?view=masterpiece
+Explore the free interactive tour, Meet Cranach audio, and printable 1-page A4 Study Mat on HistoryStep:
+https://historystep.co.uk/?view=masterpiece
 
 Curriculum links: Henry VIII & His Ministers (Edexcel 1HI0/B3) • Crime & Punishment (Heresy) • Reformation (KS3)
 Archival image credit: Lucas Cranach the Elder, Portrait of Martin Luther (1529) — Uffizi Galleries / Germanisches Nationalmuseum (Public Domain).
 
-#GCSEHistory #Reformation #MartinLuther #LucasCranach #TudorHistory #EdexcelHistory #TheHistoryRevisionHub`,
-    tags: ['GCSE History', 'Martin Luther', 'Lucas Cranach', 'Reformation', '1529', 'Tudor History', 'History Revision Hub'],
+#GCSEHistory #Reformation #MartinLuther #LucasCranach #TudorHistory #EdexcelHistory #HistoryStep`,
+    tags: ['GCSE History', 'Martin Luther', 'Lucas Cranach', 'Reformation', '1529', 'Tudor History', 'HistoryStep'],
   },
   {
     tourId: 'masterpiece_velazquez_meninas',
@@ -384,14 +384,14 @@ Archival image credit: Lucas Cranach the Elder, Portrait of Martin Luther (1529)
     title: 'Who Are They Really Looking At? | Velázquez’s Las Meninas (1656) — Art & History',
     description: `Look past five-year-old Princess Margaret Theresa straight to the glowing mirror on the back wall of Madrid’s Royal Alcázar: King Philip IV and Queen Mariana are standing exactly where YOU are — while Velázquez paints an impossible 1659 knighthood cross onto his 1656 chest.
 
-Explore the free interactive tour, Meet Velázquez audio, and printable 1-page A4 Study Mat on The History Revision Hub:
-https://historyrevisionhub.co.uk/?view=masterpiece
+Explore the free interactive tour, Meet Velázquez audio, and printable 1-page A4 Study Mat on HistoryStep:
+https://historystep.co.uk/?view=masterpiece
 
 Curriculum links: Habsburg Spain & Early Modern Monarchy • Art History & Royal Power
 Archival image credit: Diego Velázquez, Las Meninas (1656) — Museo del Prado, Madrid (Public Domain).
 
-#ArtHistory #LasMeninas #Velazquez #SpanishGoldenAge #MuseoDelPrado #TheHistoryRevisionHub`,
-    tags: ['Art History', 'Las Meninas', 'Diego Velazquez', '1656', 'Habsburg Spain', 'Museo del Prado', 'History Revision Hub'],
+#ArtHistory #LasMeninas #Velazquez #SpanishGoldenAge #MuseoDelPrado #HistoryStep`,
+    tags: ['Art History', 'Las Meninas', 'Diego Velazquez', '1656', 'Habsburg Spain', 'Museo del Prado', 'HistoryStep'],
   },
   {
     tourId: 'masterpiece_brueghel_village_lawyer',
@@ -400,14 +400,14 @@ Archival image credit: Diego Velázquez, Las Meninas (1656) — Museo del Prado,
     title: 'Bribes in the Tax Office: Brueghel’s The Village Lawyer (c. 1618) | History',
     description: `Dozens of tagged linen bags hang from the wooden rafters overhead while anxious villagers clutch dead poultry and baskets of white eggs before a desk buried in Latin deeds. Unpack the old Dutch proverb hidden in Pieter Brueghel the Younger’s razor-sharp satire of early modern bureaucracy.
 
-Explore the free interactive tour, Meet Brueghel audio, and printable 1-page A4 Study Mat on The History Revision Hub:
-https://historyrevisionhub.co.uk/?view=masterpiece
+Explore the free interactive tour, Meet Brueghel audio, and printable 1-page A4 Study Mat on HistoryStep:
+https://historystep.co.uk/?view=masterpiece
 
 Curriculum links: Early Modern Society, Literacy & Bureaucracy • Flemish Golden Age Art
 Archival image credit: Pieter Brueghel the Younger, The Village Lawyer (c. 1618–1620) — Museum of Fine Arts, Ghent (Public Domain).
 
-#ArtHistory #PieterBrueghel #EarlyModernHistory #SocialHistory #KS3History #TheHistoryRevisionHub`,
-    tags: ['Art History', 'Pieter Brueghel', 'The Village Lawyer', 'Early Modern History', 'Flemish Art', 'History Revision Hub'],
+#ArtHistory #PieterBrueghel #EarlyModernHistory #SocialHistory #KS3History #HistoryStep`,
+    tags: ['Art History', 'Pieter Brueghel', 'The Village Lawyer', 'Early Modern History', 'Flemish Art', 'HistoryStep'],
   },
   {
     tourId: 'masterpiece_peake_elizabeth_procession',
@@ -416,14 +416,14 @@ Archival image credit: Pieter Brueghel the Younger, The Village Lawyer (c. 1618�
     title: 'Why Was a 67-Year-Old Queen Painted Youthful? | Elizabeth I Procession (c. 1601)',
     description: `In 1600, Queen Elizabeth I was sixty-six, frail, and wearing a wig — yet Robert Peake’s glittering procession canvas portrays unblemished porcelain youth carried shoulder-high by Garter Knights. Discover the ‘Mask of Youth’ behind this royal Blackfriars wedding on the eve of the 1601 Essex Rebellion.
 
-Explore the free interactive tour, Meet Peake audio, and printable 1-page A4 Study Mat on The History Revision Hub:
-https://historyrevisionhub.co.uk/?view=masterpiece
+Explore the free interactive tour, Meet Peake audio, and printable 1-page A4 Study Mat on HistoryStep:
+https://historystep.co.uk/?view=masterpiece
 
 Exam specification links: AQA GCSE 8145/2B/C (Elizabethan England — Court Culture, Propaganda & Essex’s Rebellion 1601)
 Archival image credit: Attributed to Robert Peake the Elder, The Procession Portrait of Queen Elizabeth I (c. 1601) — Sherborne Castle Collection (Public Domain).
 
-#GCSEHistory #ElizabethI #AQAHistory #TudorHistory #MaskOfYouth #TheHistoryRevisionHub`,
-    tags: ['GCSE History', 'Elizabeth I', 'Robert Peake', 'AQA 8145', 'Essex Rebellion', 'Tudor Propaganda', 'History Revision Hub'],
+#GCSEHistory #ElizabethI #AQAHistory #TudorHistory #MaskOfYouth #HistoryStep`,
+    tags: ['GCSE History', 'Elizabeth I', 'Robert Peake', 'AQA 8145', 'Essex Rebellion', 'Tudor Propaganda', 'HistoryStep'],
   },
   {
     tourId: 'masterpiece_loutherbourg_gravelines_1588',
@@ -432,14 +432,14 @@ Archival image credit: Attributed to Robert Peake the Elder, The Procession Port
     title: '1588 Sea Battle Painted in 1796?! | Defeat of the Spanish Armada — GCSE History',
     description: `Blazing English fireships, papal banners in the gunsmoke, and a sunlit Tudor galleon roaring in from the right — until you spot the tiny green signature at bottom right: ‘P. J. de Loutherbourg R.A. 1796’. Why did London’s master stage-effects wizard re-stage 1588 two centuries later?
 
-Explore the free interactive tour, Meet Loutherbourg audio, and printable 1-page A4 Study Mat on The History Revision Hub:
-https://historyrevisionhub.co.uk/?view=masterpiece
+Explore the free interactive tour, Meet Loutherbourg audio, and printable 1-page A4 Study Mat on HistoryStep:
+https://historystep.co.uk/?view=masterpiece
 
 Exam specification links: Pearson Edexcel 1HI0/B4 (Early Elizabethan England) • AQA 8145/2B/C (Spanish Armada)
 Archival image credit: Philip James de Loutherbourg, The Defeat of the Spanish Armada (1796) — National Maritime Museum, Greenwich (Public Domain).
 
-#GCSEHistory #SpanishArmada #Gravelines #ElizabethanEngland #EdexcelHistory #AQAHistory #TheHistoryRevisionHub`,
-    tags: ['GCSE History', 'Spanish Armada', 'Battle of Gravelines', 'Loutherbourg', 'Edexcel 1HI0', 'AQA 8145', 'History Revision Hub'],
+#GCSEHistory #SpanishArmada #Gravelines #ElizabethanEngland #EdexcelHistory #AQAHistory #HistoryStep`,
+    tags: ['GCSE History', 'Spanish Armada', 'Battle of Gravelines', 'Loutherbourg', 'Edexcel 1HI0', 'AQA 8145', 'HistoryStep'],
   },
 ];
 
@@ -512,7 +512,7 @@ async function ensurePlaylist(accessToken, title, cache) {
     body: JSON.stringify({
       snippet: {
         title,
-        description: 'Two-voice dark-room art history stories built for KS3 & GCSE classrooms — The History Revision Hub (historyrevisionhub.co.uk).',
+        description: 'Two-voice dark-room art history stories built for KS3 & GCSE classrooms — HistoryStep (historystep.co.uk).',
       },
       status: { privacyStatus: 'public' },
     }),

@@ -73,7 +73,7 @@ async function main() {
         displayHeaderFooter: true,
         headerTemplate: '<div></div>',
         footerTemplate:
-          '<div style="width:100%;font-family:Arial,sans-serif;font-size:7pt;color:#475569;padding:0 12mm;display:flex;justify-content:space-between;align-items:center;"><span>The History Revision Hub &bull; Independent Practice Material &bull; Not endorsed by Pearson Education Ltd</span><span>Page <span class="pageNumber"></span> of <span class="totalPages"></span></span></div>',
+          '<div style="width:100%;font-family:Arial,sans-serif;font-size:7pt;color:#475569;padding:0 12mm;display:flex;justify-content:space-between;align-items:center;"><span>HistoryStep &bull; Independent Practice Material &bull; Not endorsed by Pearson Education Ltd</span><span>Page <span class="pageNumber"></span> of <span class="totalPages"></span></span></div>',
       });
 
       const buf = fs.readFileSync(pdfPath);

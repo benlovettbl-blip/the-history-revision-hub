@@ -192,14 +192,14 @@ function buildKtHtmlBody(ktId, imgMap) {
   const footerHtml = (pNum) => `
     <footer class="page-footer">
       <span>Edexcel GCSE (1HI0/32) &bull; Mao’s China, 1945–76 &bull; KT${ktNum} Mastery Exam Pack</span>
-      <span>The History Revision Hub &bull; Page ${pNum} of 12</span>
+      <span>HistoryStep &bull; Page ${pNum} of 12</span>
     </footer>`;
 
   // Page 1: Cover
   const p1 = `
   <div class="a4-page">
     <div class="masthead">
-      <span class="masthead-brand" data-department-name="The History Department"><span class="school-brand-target">The History Department</span> &bull; The History Revision Hub</span>
+      <span class="masthead-brand" data-department-name="The History Department"><span class="school-brand-target">The History Department</span> &bull; HistoryStep</span>
       <span class="masthead-code">Paper 3 &bull; Option 32 (1HI0/32) &bull; KT${ktNum} Mock</span>
     </div>
     <div class="cover-hero-band">
@@ -427,7 +427,7 @@ function buildKtHtmlBody(ktId, imgMap) {
       <div class="lines-wrap">${renderLines(7, 8.0)}</div>
     </div>
     <div style="font-size:6.7pt;color:#475569;text-align:center;margin-top:6px;line-height:1.35;">
-      Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. The History Revision Hub is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited.
+      Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. HistoryStep is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited.
     </div>
     ${footerHtml(12)}
   </div>`;

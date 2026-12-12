@@ -18,7 +18,7 @@ const DOSSIERS_PATH = path.join(ROOT, 'public', 'data', 'callsign_dossiers.json'
 const OUT_DIR = path.join(ROOT, 'public', 'images', 'callsigns');
 const META_PATH = path.join(__dirname, '.callsign_portraits_batch2_meta.json');
 
-const USER_AGENT = 'HistoryRevisionHub/1.0 (https://historyrevisionhub.co.uk; educational portrait curation)';
+const USER_AGENT = 'HistoryRevisionHub/1.0 (https://historystep.co.uk; educational portrait curation)';
 
 const LOCAL_HUB_BATCH2 = {
   'Howard Florey': '/images/edexcel_medicine/kt4/med_kt4_4_cameo_howard_florey_1960.jpg',

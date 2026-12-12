@@ -6,7 +6,7 @@
  *     node scripts/render_youtube_pilot.mjs weimar_nazi_germany 3-6
  *     node scripts/render_youtube_pilot.mjs weimar_nazi_germany all
  *
- * Automated YouTube / TikTok / Reels Video Factory v3 for The History Revision Hub:
+ * Automated YouTube / TikTok / Reels Video Factory v3 for HistoryStep:
  *   - Per-lesson subfolders under exports/youtube/<unit_id>/LXX_<Topic>/
  *   - 16:9 Quick Story (Caviglioli diagrams + blurred-backdrop zero-crop archival plates + 6.5s End-Screen-ready card + -14 LUFS)
  *   - Dynamic 1280x720 Custom YouTube Thumbnail per lesson (left-zone typography, bright right hero, zero crest collision)
@@ -40,8 +40,8 @@ const SEO = SEO_MAP[UNIT_ID] || {
   titleSuffix: 'UK History Revision',
   playlist: `UK History Revision: ${UNIT_ID}`,
   shortsPlaylist: '60-Second History Source Tours',
-  unitUrl: 'https://historyrevisionhub.co.uk/',
-  hashtags: '#UKHistory #HistoryRevision #TheHistoryRevisionHub',
+  unitUrl: 'https://historystep.co.uk/',
+  hashtags: '#UKHistory #HistoryRevision #HistoryStep',
   examCodes: 'UK National Curriculum',
 };
 
@@ -437,8 +437,8 @@ async function renderQuickStorySlide({ card, index, total, lessonTitle, outPath 
     ${bodySvg}
     ${progressSvg}
 
-    <text x="68" y="1028" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="600" fill="#94a3b8">The History Revision Hub  •  Interactive lessons, sources, quizzes &amp; workbooks</text>
-    <text x="1845" y="1028" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#fbbf24">historyrevisionhub.co.uk</text>
+    <text x="68" y="1028" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="600" fill="#94a3b8">HistoryStep  •  Interactive lessons, sources, quizzes &amp; workbooks</text>
+    <text x="1845" y="1028" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#fbbf24">historystep.co.uk</text>
   </svg>`;
 
   const isCaviglioli = card.mode === 'caviglioli_svg' && card.svgConfig;
@@ -501,7 +501,7 @@ async function renderTakeawaySlide({ takeaway, lessonTitle, outPath }) {
     <text x="960" y="248" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" letter-spacing="3" fill="#fef3c7">KEY EXAM TAKEAWAY</text>
     <text x="960" y="330" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="600" fill="#fbbf24">${escXml(lessonTitle)}</text>
     ${textSvg}
-    <text x="960" y="885" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#fbbf24">historyrevisionhub.co.uk</text>
+    <text x="960" y="885" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#fbbf24">historystep.co.uk</text>
   </svg>`;
   await sharp(Buffer.from(svg)).png({ compressionLevel: 6 }).toFile(outPath);
 }
@@ -521,10 +521,10 @@ async function renderEndCard16x9(outPath) {
 
     <!-- Top Half (y=140..520): Brand, Title & CTA -->
     ${crestMarkup(888, 136, 0.72)}
-    <text x="960" y="344" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="58" font-weight="700" fill="#ffffff">The History Revision Hub</text>
+    <text x="960" y="344" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="58" font-weight="700" fill="#ffffff">HistoryStep</text>
     <text x="960" y="402" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="600" fill="#e2e8f0">Interactive lessons, sources, quizzes &amp; workbooks</text>
     <rect x="640" y="434" width="640" height="74" rx="37" fill="#fbbf24"/>
-    <text x="960" y="483" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="800" fill="#0f172a">historyrevisionhub.co.uk</text>
+    <text x="960" y="483" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="800" fill="#0f172a">historystep.co.uk</text>
 
     <!-- Lower Half (y=560..890): YouTube End-Screen Element Safe Zones -->
     <rect x="230" y="564" width="600" height="320" rx="22" fill="#1e293b" fill-opacity="0.45" stroke="#fbbf24" stroke-width="2.5" stroke-dasharray="14 10" stroke-opacity="0.65"/>
@@ -576,7 +576,7 @@ async function renderThumbnail({ thumbImgPath, headlineTop, headlineBottom, font
     </g>
     <rect x="64" y="438" width="500" height="62" rx="31" fill="#fbbf24"/>
     <text x="314" y="479" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="800" fill="#0f172a">${escXml(datePill)}</text>
-    <text x="64" y="646" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#e2e8f0">THE HISTORY REVISION HUB  •  <tspan fill="#fbbf24">historyrevisionhub.co.uk</tspan></text>
+    <text x="64" y="646" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#e2e8f0">HISTORYSTEP  •  <tspan fill="#fbbf24">historystep.co.uk</tspan></text>
   </svg>`;
 
   await sharp(baseImg)
@@ -719,7 +719,7 @@ async function renderSourceTourShortV3({ tour, mp3Path, fallbackDates, outPath, 
       <text x="94" y="1178" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="800" fill="#0f172a">${escXml(labelText)}</text>
       ${beatProgSvg}
       ${capSvg}
-      <text x="72" y="1468" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="800" fill="#fbbf24">Full lesson &amp; quizzes → historyrevisionhub.co.uk</text>
+      <text x="72" y="1468" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="800" fill="#fbbf24">Full lesson &amp; quizzes → historystep.co.uk</text>
     </svg>`;
 
     const chromePng = path.join(tmpDir, `${tour.id}_chrome_${i + 1}.png`);

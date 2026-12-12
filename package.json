@@ -117,6 +117,7 @@
     "prepare": "husky",
     "audit:language": "node scripts/audit_gcse_language.cjs",
     "audit:readability": "node scripts/audit_readability.cjs",
+    "audit:blurbs": "node scripts/cold_open_engine.cjs --audit --strict",
     "audit:spec-lock": "node scripts/audit_gcse_spec_word_lock.cjs",
     "audit:spec-lock:strict": "node scripts/audit_gcse_spec_word_lock.cjs --strict",
     "audit:exam-trainer": "node scripts/audit_gcse_exam_trainer.cjs",

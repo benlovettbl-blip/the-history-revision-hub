@@ -157,7 +157,7 @@ async function runE2E() {
 
     await page.setViewport({ width: 390, height: 844, isMobile: true, hasTouch: true, deviceScaleFactor: 2 });
 
-    // Ensure localhost/127.0.0.1 runs as a real cold-stranger pupil (matching live historyrevisionhub.co.uk)
+    // Ensure localhost/127.0.0.1 runs as a real cold-stranger pupil (matching live historystep.co.uk)
     await page.evaluateOnNewDocument(() => {
       try {
         sessionStorage.setItem('hh_preview_as_pupil', 'true');

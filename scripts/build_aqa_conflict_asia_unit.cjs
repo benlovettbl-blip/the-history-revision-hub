@@ -27,8 +27,8 @@ for (const a of provJson.assets || []) {
 PROVENANCE_BY_ASSET['/images/aqa_conflict_asia/atlas/era_1_korea_1950_1953.svg'] = {
   artifact_title: 'Reference Map: Korean War Campaigns — 38th Parallel, Pusan, Inchon, Chosin & Panmunjom (1950–1953)',
   date: '2026 (Historical Era: 1950–1953)',
-  creator: 'The History Revision Hub Cartographic Studio (d3-geo / Natural Earth 1:10m Public Domain Vectors)',
-  repository: 'The History Revision Hub Original IP',
+  creator: 'HistoryStep Cartographic Studio (d3-geo / Natural Earth 1:10m Public Domain Vectors)',
+  repository: 'HistoryStep Original IP',
   accession_id: 'era_1_korea_1950_1953.svg',
   rights_status: 'Original Hub Cartographic IP / Natural Earth Public Domain Vectors (Commercial Use Permitted)',
   source_url: 'https://www.naturalearthdata.com/about/terms-of-use/',
@@ -37,8 +37,8 @@ PROVENANCE_BY_ASSET['/images/aqa_conflict_asia/atlas/era_1_korea_1950_1953.svg']
 PROVENANCE_BY_ASSET['/images/aqa_conflict_asia/atlas/era_2_vietnam_escalation_1954_1968.svg'] = {
   artifact_title: 'Reference Map: Escalation Across Divided Vietnam — Dien Bien Phu, 17th Parallel, Trail & Tet (1954–1968)',
   date: '2026 (Historical Era: 1954–1968)',
-  creator: 'The History Revision Hub Cartographic Studio (d3-geo / Natural Earth 1:10m Public Domain Vectors)',
-  repository: 'The History Revision Hub Original IP',
+  creator: 'HistoryStep Cartographic Studio (d3-geo / Natural Earth 1:10m Public Domain Vectors)',
+  repository: 'HistoryStep Original IP',
   accession_id: 'era_2_vietnam_escalation_1954_1968.svg',
   rights_status: 'Original Hub Cartographic IP / Natural Earth Public Domain Vectors (Commercial Use Permitted)',
   source_url: 'https://www.naturalearthdata.com/about/terms-of-use/',
@@ -47,8 +47,8 @@ PROVENANCE_BY_ASSET['/images/aqa_conflict_asia/atlas/era_2_vietnam_escalation_19
 PROVENANCE_BY_ASSET['/images/aqa_conflict_asia/atlas/era_3_indochina_endgame_1969_1975.svg'] = {
   artifact_title: 'Reference Map: Vietnamisation, Cambodia/Laos Incursions, Linebacker & Fall of Saigon (1969–1975)',
   date: '2026 (Historical Era: 1969–1975)',
-  creator: 'The History Revision Hub Cartographic Studio (d3-geo / Natural Earth 1:10m Public Domain Vectors)',
-  repository: 'The History Revision Hub Original IP',
+  creator: 'HistoryStep Cartographic Studio (d3-geo / Natural Earth 1:10m Public Domain Vectors)',
+  repository: 'HistoryStep Original IP',
   accession_id: 'era_3_indochina_endgame_1969_1975.svg',
   rights_status: 'Original Hub Cartographic IP / Natural Earth Public Domain Vectors (Commercial Use Permitted)',
   source_url: 'https://www.naturalearthdata.com/about/terms-of-use/',
@@ -923,7 +923,7 @@ function buildRightsSidecar(lessons) {
     key_stage: 'GCSE (Key Stage 4)',
     exam_board: 'AQA GCSE (9–1) History Paper 1 Section B Option 1B/D (8145/1B/D)',
     legal_notice:
-      'AQA is a registered trademark of AQA Education. Independent commercial educational resource authored by The History Revision Hub — not endorsed by AQA. 100% cleared for commercial sale.',
+      'AQA is a registered trademark of AQA Education. Independent commercial educational resource authored by HistoryStep — not endorsed by AQA. 100% cleared for commercial sale.',
     total_lessons: 12,
     total_sources: sourcesOut.length,
     sources: sourcesOut,
@@ -1035,7 +1035,7 @@ function main() {
     exam_board: 'AQA GCSE (9–1) History (8145/1B/D)',
     specification_file: 'aqa_8145_conflict_asia.json',
     non_endorsement_notice:
-      'AQA is a registered trademark of AQA Education. Independent commercial educational resource authored by The History Revision Hub — not endorsed by AQA.',
+      'AQA is a registered trademark of AQA Education. Independent commercial educational resource authored by HistoryStep — not endorsed by AQA.',
     desc: 'From the 38th parallel, Pusan, Inchon, Chinese entry and Panmunjom in Korea to Dien Bien Phu, Geneva, Diem, Gulf of Tonkin, guerrilla war, Tet 1968, My Lai, Vietnamisation, Kent State, the Paris Peace Accords and the Fall of Saigon.',
     icon: 'fa-dragon',
     color: '#991b1b',

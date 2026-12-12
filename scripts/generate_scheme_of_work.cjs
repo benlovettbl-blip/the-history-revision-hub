@@ -280,7 +280,7 @@ const unitCurriculumOutlines = {
   ],
 };
 
-function getCommonHead(titleText = 'The History Revision Hub') {
+function getCommonHead(titleText = 'HistoryStep') {
   return `
     <head>
         <meta charset="UTF-8">
@@ -836,7 +836,7 @@ function renderCoverPageHtml(defaultSchool, kicker, title, subtitle, footerRight
           </div>
         </div>
         <div style="border-top:1px solid #cbd5e1; padding-top:8px; display:flex; justify-content:space-between; align-items:center; font-size:7.4pt; color:#475569; font-weight:700;">
-          <span>THE HISTORY REVISION HUB &bull; OFFICIAL DEPARTMENT DOCUMENTATION</span>
+          <span>HISTORYSTEP &bull; OFFICIAL DEPARTMENT DOCUMENTATION</span>
           <span>${escapeHtml(footerRight)}</span>
         </div>
       </div>
@@ -940,7 +940,7 @@ function generateSOWHTML(db, yearGroup, unitIds, defaultSchool) {
             <div style="margin-bottom: 12px;">
                 <h2 style="color: #0f2440; border-bottom: 2px solid #c89b3c; padding-bottom: 4px; font-size: 12.5pt;">3. Adaptive Teaching, Dual Coding &amp; Inclusion</h2>
                 <p style="margin-top: 4px; font-size: 8.4pt; color: #334155; line-height: 1.42;">
-                    Pupils read from pure 2-column Classroom Textbooks and write in Open-Cornell 8.5mm Pupil Workbooks paired 1-to-1 with The History Revision Hub. Content-free connective banks, collapsed 7-layout Visual Organisers, Studio Historian audio, and Contrasting Artworks Centrefolds offload extraneous cognitive load so every learner accesses rigorous history.
+                    Pupils read from pure 2-column Classroom Textbooks and write in Open-Cornell 8.5mm Pupil Workbooks paired 1-to-1 with HistoryStep. Content-free connective banks, collapsed 7-layout Visual Organisers, Studio Historian audio, and Contrasting Artworks Centrefolds offload extraneous cognitive load so every learner accesses rigorous history.
                 </p>
             </div>
         </div>
@@ -1415,7 +1415,7 @@ function generateSOWHTML(db, yearGroup, unitIds, defaultSchool) {
           displayHeaderFooter: true,
           headerTemplate: '<div></div>',
           footerTemplate:
-            '<div style="font-size:7.2pt; width:100%; padding: 0 10mm; display:flex; justify-content:space-between; font-family: sans-serif; color: #64748b;"><span>The History Revision Hub &bull; Whole-School Curriculum Overview</span><span>Page <span class="pageNumber"></span> of <span class="totalPages"></span></span></div>',
+            '<div style="font-size:7.2pt; width:100%; padding: 0 10mm; display:flex; justify-content:space-between; font-family: sans-serif; color: #64748b;"><span>HistoryStep &bull; Whole-School Curriculum Overview</span><span>Page <span class="pageNumber"></span> of <span class="totalPages"></span></span></div>',
           margin: { top: '10mm', right: '10mm', bottom: '13mm', left: '10mm' },
         });
         const parsed = await pdfParse(fs.readFileSync(overviewPdfPath));
@@ -1457,7 +1457,7 @@ function generateSOWHTML(db, yearGroup, unitIds, defaultSchool) {
             printBackground: true,
             displayHeaderFooter: true,
             headerTemplate: '<div></div>',
-            footerTemplate: `<div style="font-size:7.2pt; width:100%; padding: 0 10mm; display:flex; justify-content:space-between; font-family: sans-serif; color: #64748b;"><span>The History Revision Hub &bull; ${yearGroup} Scheme of Work</span><span>Page <span class="pageNumber"></span> of <span class="totalPages"></span></span></div>`,
+            footerTemplate: `<div style="font-size:7.2pt; width:100%; padding: 0 10mm; display:flex; justify-content:space-between; font-family: sans-serif; color: #64748b;"><span>HistoryStep &bull; ${yearGroup} Scheme of Work</span><span>Page <span class="pageNumber"></span> of <span class="totalPages"></span></span></div>`,
             margin: { top: '10mm', right: '10mm', bottom: '13mm', left: '10mm' },
           });
           const parsed = await pdfParse(fs.readFileSync(pdfPath));

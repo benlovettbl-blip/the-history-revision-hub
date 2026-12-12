@@ -1,5 +1,5 @@
 /**
- * History Revision Hub — Department Curriculum Roadmap & RAG Audit Tool
+ * HistoryStep — Department Curriculum Roadmap & RAG Audit Tool
  *
  * Programmatically audits all 16 curriculum units across:
  * 1. 4-Act Christine Counsell Data Architecture (Live in data.js vs Staged in data_v2_4act.js vs Legacy)
@@ -110,7 +110,7 @@ function runAudit() {
   console.log(
     '\n====================================================================================================',
   );
-  console.log('🏛️  THE HISTORY REVISION HUB: CURRICULUM ARCHITECTURE & PUBLICATIONS AUDIT');
+  console.log('🏛️  HISTORYSTEP: CURRICULUM ARCHITECTURE & PUBLICATIONS AUDIT');
   console.log(
     '====================================================================================================\n',
   );

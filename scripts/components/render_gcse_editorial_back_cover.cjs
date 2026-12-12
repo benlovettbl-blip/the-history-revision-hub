@@ -16,7 +16,7 @@
 
 const QRCode = require('qrcode');
 
-const HUB_BASE = 'https://historyrevisionhub.co.uk';
+const HUB_BASE = 'https://historystep.co.uk';
 
 const GCSE_EXAM_GUIDES = {
   edexcel_p1_secB: {
@@ -1059,7 +1059,7 @@ function renderGcseEditorialBackCover(opts) {
             <img class="gbc-dept-logo" alt="School Crest" />
             <div>
               <div class="gbc-dept-name"><span class="school-brand-target">${schoolBrand}</span></div>
-              <div class="gbc-dept-sub">The History Revision Hub &bull; ${esc(examCodeDisplay)}</div>
+              <div class="gbc-dept-sub">HistoryStep &bull; ${esc(examCodeDisplay)}</div>
             </div>
           </div>
         </div>
@@ -1140,12 +1140,12 @@ function renderGcseEditorialBackCover(opts) {
             <div class="gbc-hub-copy">
               <strong>${resolvedHubLabel}</strong>
               Audio &bull; Maps &bull; Quiz
-              <div class="gbc-hub-url" data-qr-caption>historyrevisionhub.co.uk</div>
+              <div class="gbc-hub-url" data-qr-caption>historystep.co.uk</div>
             </div>
           </div>
         </div>
 
-        <footer class="gbc-trademark-notice">Independent educational resource by The History Revision Hub &mdash; not affiliated with, endorsed by, or approved by ${boardOwner}.</footer>
+        <footer class="gbc-trademark-notice">Independent educational resource by HistoryStep &mdash; not affiliated with, endorsed by, or approved by ${boardOwner}.</footer>
         ${footerHtml}
       </div>
 

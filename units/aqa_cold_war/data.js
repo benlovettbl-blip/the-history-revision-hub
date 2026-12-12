@@ -1845,7 +1845,10 @@ export default {
             "summary": "Once Hitler fell, rival ideologies could not coexist."
           }
         ]
-      }
+      },
+      "prologue": "In early 1945, British, American, and Soviet armies closed in on Berlin as wartime allies bound together by Hitler’s aggression. With Nazi Germany nearing collapse, deep ideological distrust between capitalism and communism threatened to tear their fragile partnership apart before peace even began.",
+      "prologue_audio": "/audio/lessons/aqa_cold_war/lesson_1_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_2",
@@ -3310,7 +3313,10 @@ export default {
             "summary": "Red Army presence left local democrats unable to resist."
           }
         ]
-      }
+      },
+      "prologue": "On 5 March 1946, Winston Churchill stepped onto a Missouri college stage as Soviet armies still occupied the ruined capitals of Eastern Europe. Warning that Moscow was sealing off half a continent, he forced a war-weary West to confront Stalin’s growing reach.",
+      "prologue_audio": "/audio/lessons/aqa_cold_war/lesson_2_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_3",
@@ -4755,7 +4761,10 @@ export default {
             "summary": "Closed Eastern Europe into a Moscow-run economic bloc."
           }
         ]
-      }
+      },
+      "prologue": "In February 1947, a bankrupt, snowbound Britain informed Washington it could no longer afford troops defending Greece and Turkey against communist pressure. Forced to abandon isolation, the United States faced an urgent choice over whether American money and power could hold back Soviet expansion.",
+      "prologue_audio": "/audio/lessons/aqa_cold_war/lesson_3_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_4",
@@ -6206,7 +6215,10 @@ export default {
             "summary": "Airlift heroism turned former enemies into trusted allies."
           }
         ]
-      }
+      },
+      "prologue": "In June 1948, Western allies launched a new currency across their German zones without consulting Moscow, leaving Berlin deep inside Soviet-held territory. When Stalin shut every road, railway, and canal into the western sectors, the West faced an agonising choice between retreat and war.",
+      "prologue_audio": "/audio/lessons/aqa_cold_war/lesson_4_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_5",
@@ -7538,7 +7550,10 @@ export default {
             "summary": "Tripled US defence spending worldwide after 1950."
           }
         ]
-      }
+      },
+      "prologue": "On 1 October 1949, Mao Zedong proclaimed a communist republic in Beijing, bringing a quarter of humanity into Moscow’s orbit alongside a newly tested Soviet bomb. Across the divided Korean peninsula nearby, two rival regimes stood ready to turn Cold War rivalry into open warfare.",
+      "prologue_audio": "/audio/lessons/aqa_cold_war/lesson_5_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_6",
@@ -8926,7 +8941,10 @@ export default {
             "summary": "Refusal to look weak after Cuba and Berlin crises."
           }
         ]
-      }
+      },
+      "prologue": "After 1945, French troops fought an exhausting guerrilla war to hold colonial rule in Indochina against Ho Chi Minh’s forces. Fearing a domino chain of communist victories across Asia, Washington edged closer to a distant conflict that neither Paris nor its allies could win.",
+      "prologue_audio": "/audio/lessons/aqa_cold_war/lesson_6_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_7",
@@ -10278,7 +10296,10 @@ export default {
             "summary": "Made nuclear war suicidal and stabilised superpower deterrence."
           }
         ]
-      }
+      },
+      "prologue": "When the Soviet Union tested its first atomic bomb in August 1949, America’s four-year nuclear monopoly vanished overnight. Locked in mutual terror, both superpowers soon raced to build deadlier weapons, rival alliances, and rockets that pushed rivalry from Europe’s borders into outer space.",
+      "prologue_audio": "/audio/lessons/aqa_cold_war/lesson_7_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_8",
@@ -11670,7 +11691,10 @@ export default {
             "summary": "Ended summit diplomacy and froze East-West ties for JFK."
           }
         ]
-      }
+      },
+      "prologue": "Stalin’s death in March 1953 raised hopes of a gentler Cold War as Nikita Khrushchev preached peaceful coexistence and denounced his predecessor’s crimes. Yet any promise of relaxed Soviet control soon collided with popular anger in Eastern Europe and suspicious skies above superpower diplomacy.",
+      "prologue_audio": "/audio/lessons/aqa_cold_war/lesson_8_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_9",
@@ -13089,7 +13113,10 @@ export default {
             "summary": "Proved communism needed guns to keep citizens inside."
           }
         ]
-      }
+      },
+      "prologue": "Throughout the 1950s, millions of skilled East Germans slipped through Berlin’s open subways and streets to escape shortages and secret-police rule. As this relentless exodus drained communist authority, Nikita Khrushchev issued ultimatums that pushed divided Berlin to the brink of a fresh superpower crisis.",
+      "prologue_audio": "/audio/lessons/aqa_cold_war/lesson_9_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_10",
@@ -14472,7 +14499,10 @@ export default {
             "summary": "Hotline and 1963 Test Ban Treaty curbed reckless risk."
           }
         ]
-      }
+      },
+      "prologue": "In January 1959, Fidel Castro toppled a pro-American dictator on the island of Cuba, just ninety miles from the Florida coast. As Washington cut trade ties and plotted covert revenge, Castro’s turn toward Moscow planted Cold War confrontation directly on America’s doorstep.",
+      "prologue_audio": "/audio/lessons/aqa_cold_war/lesson_10_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_11",
@@ -15886,7 +15916,10 @@ export default {
             "summary": "Brezhnev refused any precedent leaving Leninist rule."
           }
         ]
-      }
+      },
+      "prologue": "By late 1967, twenty years of rigid planning had left Czechoslovakia’s proud factories stagnating and Prague students marching against shortages. When loyal communist reformer Alexander Dubček promised socialism with a human face, Moscow had to decide how much freedom an ally could tolerate.",
+      "prologue_audio": "/audio/lessons/aqa_cold_war/lesson_11_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_12",
@@ -17315,7 +17348,10 @@ export default {
             "summary": "1971 Berlin Agreement settled Central European tension."
           }
         ]
-      }
+      },
+      "prologue": "By 1968, both superpowers possessed enough nuclear missiles to obliterate each other several times over, while proxy wars and border clashes raged from Vietnam to China. Caught between rising military costs and fierce human-rights criticism, rival leaders quietly began searching for safer rules of coexistence.",
+      "prologue_audio": "/audio/lessons/aqa_cold_war/lesson_12_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     }
   ]
 };

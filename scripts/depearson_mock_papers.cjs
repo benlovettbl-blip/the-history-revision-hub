@@ -37,21 +37,21 @@ function getBoardMeta(unitId) {
     return {
       boardLabel: 'AQA GCSE History (8145)',
       boardEntity: 'AQA',
-      shortStamp: 'The History Revision Hub &bull; Independent Practice Paper &bull; Not endorsed by AQA',
+      shortStamp: 'HistoryStep &bull; Independent Practice Paper &bull; Not endorsed by AQA',
     };
   }
   if (unitId.startsWith('ocr_')) {
     return {
       boardLabel: 'OCR GCSE Ancient History (J198)',
       boardEntity: 'OCR',
-      shortStamp: 'The History Revision Hub &bull; Independent Practice Paper &bull; Not endorsed by OCR',
+      shortStamp: 'HistoryStep &bull; Independent Practice Paper &bull; Not endorsed by OCR',
     };
   }
   return {
     boardLabel: 'Pearson Edexcel GCSE History (1HI0)',
     boardEntity: 'Pearson Education Ltd',
     shortStamp:
-      'The History Revision Hub &bull; Independent Practice Paper &bull; Not endorsed by Pearson Education Ltd',
+      'HistoryStep &bull; Independent Practice Paper &bull; Not endorsed by Pearson Education Ltd',
   };
 }
 
@@ -90,7 +90,7 @@ function cleanMockHtml(txt, unitId) {
   // 5. Replace Pearson cover boilerplate & reference labels
   out = out.replace(
     /Please check the examination details below before entering your candidate information/g,
-    'The History Revision Hub &bull; Independent Classroom Practice Paper',
+    'HistoryStep &bull; Independent Classroom Practice Paper',
   );
   out = out.replace(/(<div[^>]*>\s*)Paper reference(\s*<\/div>)/g, '$1Syllabus code$2');
   out = out.replace(
@@ -124,7 +124,7 @@ function cleanMockHtml(txt, unitId) {
 
   // 6. Stamp non-endorsement footer if missing
   if (!/not endorsed by|not affiliated with/i.test(out)) {
-    const footerHtml = `\n  <div style="margin-top: 20px; padding-top: 10px; border-top: 1.5px solid #cbd5e1; text-align: center; font-size: 8pt; color: #475569; line-height: 1.4;">\n    <strong>The History Revision Hub</strong> &bull; Independent Practice Material (for ${board.boardLabel}) &bull; Not affiliated with or endorsed by ${board.boardEntity}.\n  </div>\n`;
+    const footerHtml = `\n  <div style="margin-top: 20px; padding-top: 10px; border-top: 1.5px solid #cbd5e1; text-align: center; font-size: 8pt; color: #475569; line-height: 1.4;">\n    <strong>HistoryStep</strong> &bull; Independent Practice Material (for ${board.boardLabel}) &bull; Not affiliated with or endorsed by ${board.boardEntity}.\n  </div>\n`;
     if (/<\/body>/i.test(out)) {
       out = out.replace(/<\/body>/i, `${footerHtml}</body>`);
     } else {

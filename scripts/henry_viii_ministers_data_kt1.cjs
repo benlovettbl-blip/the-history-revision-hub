@@ -748,7 +748,7 @@ const KT1_LESSONS = [
         caption:
           'Reference Map: England, Suffolk’s 1525 Amicable Grant resistance, and the European battlegrounds that drove Wolsey’s tax demands (Hub Cartographic IP / Natural Earth).',
         provenance:
-          'The History Revision Hub Cartographic Studio, Era 1 GIS Atlas (Natural Earth 1:10m vectors, 1509–29).',
+          'HistoryStep Cartographic Studio, Era 1 GIS Atlas (Natural Earth 1:10m vectors, 1509–29).',
         question_badge: 'Cross-Referencing',
         question:
           'How does Source E illustrate the direct link between European events at Pavia and domestic unrest in Suffolk in 1525?',
@@ -1108,7 +1108,7 @@ const KT1_LESSONS = [
         caption:
           'Reference Map: Tudor England’s strategic dilemma between Valois France and Emperor Charles V’s Habsburg territories (Hub Cartographic IP / Natural Earth).',
         provenance:
-          'The History Revision Hub Cartographic Studio, Era 1 GIS Atlas (1509–29).',
+          'HistoryStep Cartographic Studio, Era 1 GIS Atlas (1509–29).',
         question_badge: 'Geographic Analysis',
         question:
           'What strategic reality shown on Source A explains why England struggled to dictate events in the 1520s?',

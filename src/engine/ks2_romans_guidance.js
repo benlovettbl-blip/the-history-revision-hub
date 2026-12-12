@@ -3,7 +3,7 @@
  * The Romans in Britain: Invasion, Resistance & Legacy (55 BC–AD 410) [ks2_romans]
  *
  * Calibrated for Key Stage 2 Primary History with Universal Single-Tier Historian Scaffolding.
- * Strict Institutional Neutrality under 'The History Revision Hub'.
+ * Strict Institutional Neutrality under 'HistoryStep'.
  */
 
 export const KS2_ROMANS_WORKSHEETS_MAP = {

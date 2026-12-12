@@ -2,7 +2,7 @@
 /**
  * scripts/render_secondary_teacher_guides.cjs
  *
- * THE HISTORY REVISION HUB — SECONDARY & GCSE WALK-IN TEACHER GUIDE & SCHEME OF WORK COMPILER
+ * HISTORYSTEP — SECONDARY & GCSE WALK-IN TEACHER GUIDE & SCHEME OF WORK COMPILER
  * Compiles Corner-Staple A4 Portrait Walk-In Teacher Guide & Scheme of Work HTMLs + PDFs
  * across all 18 KS3 & Pearson Edexcel GCSE (9–1) units (160 enquiries total).
  *
@@ -1088,7 +1088,7 @@ function renderOverviewPages(enriched, totalPages) {
   <section class="page sow-page" data-page="1" data-page-kind="overview">
     <div class="page-inner">
       <div class="sow-masthead">
-        <span>THE HISTORY REVISION HUB &bull; WALK-IN TEACHER GUIDE &amp; SCHEME OF WORK</span>
+        <span>HISTORYSTEP &bull; WALK-IN TEACHER GUIDE &amp; SCHEME OF WORK</span>
         <span class="school-brand-target" data-department-name="The History Department">The History Department</span>
       </div>
 
@@ -1129,7 +1129,7 @@ function renderOverviewPages(enriched, totalPages) {
     </div>
 
     <div class="sow-foot">
-      <span>The History Revision Hub &bull; Walk-In Teacher Guide &amp; SOW (${escapeHtml(meta.stage)})</span>
+      <span>HistoryStep &bull; Walk-In Teacher Guide &amp; SOW (${escapeHtml(meta.stage)})</span>
       <span class="sow-pill">Page 1 of ${totalPages}</span>
     </div>
   </section>`);
@@ -1230,7 +1230,7 @@ function renderOverviewPages(enriched, totalPages) {
     </div>
 
     <div class="sow-foot">
-      <span>The History Revision Hub &bull; Walk-In Teacher Guide &amp; SOW (${escapeHtml(meta.stage)})</span>
+      <span>HistoryStep &bull; Walk-In Teacher Guide &amp; SOW (${escapeHtml(meta.stage)})</span>
       <span class="sow-pill">Page 2 of ${totalPages}</span>
     </div>
   </section>`);
@@ -1390,7 +1390,7 @@ function renderEnquiryCribPage(enriched, lesson, idx, pageNum, totalPages) {
     </div>
 
     <div class="sow-foot">
-      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span>HistoryStep &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
       <span class="sow-pill">Page ${pageNum} of ${totalPages}</span>
     </div>
   </section>`;
@@ -1852,7 +1852,7 @@ function renderImpartialityAppendixPages(enriched, startPageNum, totalPages) {
     </div>
 
     <div class="sow-foot">
-      <span>The History Revision Hub &bull; Walk-In Teacher Guide &amp; SOW (${escapeHtml(meta.stage)})</span>
+      <span>HistoryStep &bull; Walk-In Teacher Guide &amp; SOW (${escapeHtml(meta.stage)})</span>
       <span class="sow-pill">Page ${startPageNum} of ${totalPages}</span>
     </div>
   </section>`);
@@ -1883,7 +1883,7 @@ function renderImpartialityAppendixPages(enriched, startPageNum, totalPages) {
     </div>
 
     <div class="sow-foot">
-      <span>The History Revision Hub &bull; Walk-In Teacher Guide &amp; SOW (${escapeHtml(meta.stage)})</span>
+      <span>HistoryStep &bull; Walk-In Teacher Guide &amp; SOW (${escapeHtml(meta.stage)})</span>
       <span class="sow-pill">Page ${startPageNum + 1} of ${totalPages}</span>
     </div>
   </section>`);
@@ -1914,7 +1914,7 @@ function renderImpartialityAppendixPages(enriched, startPageNum, totalPages) {
     </div>
 
     <div class="sow-foot">
-      <span>The History Revision Hub &bull; Walk-In Teacher Guide &amp; SOW (${escapeHtml(meta.stage)})</span>
+      <span>HistoryStep &bull; Walk-In Teacher Guide &amp; SOW (${escapeHtml(meta.stage)})</span>
       <span class="sow-pill">Page ${startPageNum + 2} of ${totalPages}</span>
     </div>
   </section>`);
@@ -1966,7 +1966,7 @@ function buildUnitGuideHtml(unitId) {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>${escapeHtml(unitTitle)} • Walk-In Teacher Guide &amp; Scheme of Work (${expectedPages} Pages) | The History Revision Hub</title>
+  <title>${escapeHtml(unitTitle)} • Walk-In Teacher Guide &amp; Scheme of Work (${expectedPages} Pages) | HistoryStep</title>
   <style>${buildCss(meta)}</style>
 </head>
 <body>

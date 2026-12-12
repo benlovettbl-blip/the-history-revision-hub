@@ -1259,7 +1259,7 @@ const KT1_LESSONS = [
         caption:
           'Reference Map: Anglo-Saxon Earldoms, Hardrada’s Humber Landing, Stamford Bridge (25 Sept) & Hastings (14 Oct 1066).',
         provenance:
-          'The History Revision Hub Cartographic Studio (Natural Earth 1:10m GIS vectors grounded in 1066 campaign chronology).',
+          'HistoryStep Cartographic Studio (Natural Earth 1:10m GIS vectors grounded in 1066 campaign chronology).',
         question_badge: 'Geographical Synthesis',
         question:
           'Using Reference Map Source E, explain how geography magnified the military challenge facing King Harold in autumn 1066.',

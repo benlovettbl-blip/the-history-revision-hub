@@ -2,7 +2,7 @@
  * universal_living_timeline.js
  *
  * CME-Modelled Dual-Mode Interactive Living Chronology (`Explorer View` + `Grid View`)
- * for all GCSE & KS3 units in The History Revision Hub.
+ * for all GCSE & KS3 units in HistoryStep.
  *
  * Strictly grounded in each unit's verified `unitData` (zero invented dates or facts):
  *  - Hydrates full unit JSON via `ensureUnitLoaded(unitId)` whenever stub/empty data is passed

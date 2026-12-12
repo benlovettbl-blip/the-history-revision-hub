@@ -17,7 +17,7 @@ module.exports = {
   heroAlt: 'Emperor Shah Alam II granting the Diwani to Lord Clive',
   heroCaption:
     'Mughal Emperor Shah Alam II granting the Diwani of Bengal to Robert Clive (1765) • From corporate charter to Atlantic revolutions and 1838 emancipation.',
-  qrUrl: 'https://historyrevisionhub.co.uk/?unit=first_british_empire&view=quizzes',
+  qrUrl: 'https://historystep.co.uk/?unit=first_british_empire&view=quizzes',
   glossaryConcepts: [
     {
       term: 'Mercantilism',

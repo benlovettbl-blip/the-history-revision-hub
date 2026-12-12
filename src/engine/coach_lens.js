@@ -102,7 +102,7 @@ export function resolveCoachEndpoint() {
   if (typeof window !== 'undefined') {
     const h = window.location.hostname;
     if (h === 'localhost' || h === '127.0.0.1') {
-      return 'https://historyrevisionhub.co.uk/api/coach_feedback';
+      return 'https://historystep.co.uk/api/coach_feedback';
     }
   }
   return '/api/coach_feedback';

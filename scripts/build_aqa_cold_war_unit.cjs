@@ -1182,7 +1182,7 @@ function buildRightsSidecar(lessons) {
     key_stage: 'GCSE (Key Stage 4)',
     exam_board: 'AQA GCSE (9–1) History Paper 1 Section B Option BC (8145/1B/C)',
     legal_notice:
-      'AQA is a registered trademark of AQA Education. Independent educational resource authored by The History Revision Hub — not endorsed by AQA. 100% cleared for commercial multi-school licensing.',
+      'AQA is a registered trademark of AQA Education. Independent educational resource authored by HistoryStep — not endorsed by AQA. 100% cleared for commercial multi-school licensing.',
     total_lessons: 12,
     total_sources: sourcesOut.length,
     sources: sourcesOut,
@@ -1209,7 +1209,7 @@ function main() {
     exam_board: 'AQA GCSE (9–1) History (8145/1B/C)',
     specification_file: 'aqa_8145_cold_war.json',
     non_endorsement_notice:
-      'AQA is a registered trademark of AQA Education. Independent commercial educational resource authored by The History Revision Hub — not endorsed by AQA.',
+      'AQA is a registered trademark of AQA Education. Independent commercial educational resource authored by HistoryStep — not endorsed by AQA.',
     desc: 'From Yalta, Potsdam, Hiroshima, Tito’s Yugoslavia, the Truman Doctrine, and the Berlin Airlift to China 1949, Korea, Vietnam, the Space Race, Hungary, the U-2 Crisis, the Berlin Wall, the Cuban Missile Crisis, the Prague Spring, Soviet human rights dissidents, and SALT I Détente in May 1972.',
     icon: 'fa-radiation',
     color: '#0f172a',

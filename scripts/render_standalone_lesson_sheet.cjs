@@ -106,17 +106,17 @@ function getStageMeta(unitData, unitId) {
     );
   const board = String(unitData.exam_board || unitData.subtitle || unitData.edition || '').trim();
   let badge = 'KEY STAGE 3 • LESSON SHEET';
-  let footerNotice = 'The History Revision Hub • Independent Educational Publication';
+  let footerNotice = 'HistoryStep • Independent Educational Publication';
   if (isGcse) {
     if (/aqa/i.test(board) || unitId.startsWith('aqa_')) {
       badge = 'AQA GCSE (9–1) • LESSON SHEET';
-      footerNotice = 'The History Revision Hub • Independent Publication (Not endorsed by AQA)';
+      footerNotice = 'HistoryStep • Independent Publication (Not endorsed by AQA)';
     } else if (/ocr/i.test(board) || unitId.startsWith('ocr_')) {
       badge = 'OCR GCSE ANCIENT HISTORY • LESSON SHEET';
-      footerNotice = 'The History Revision Hub • Independent Publication (Not endorsed by OCR)';
+      footerNotice = 'HistoryStep • Independent Publication (Not endorsed by OCR)';
     } else {
       badge = 'EDEXCEL GCSE (9–1) • LESSON SHEET';
-      footerNotice = 'The History Revision Hub • Independent Publication (Not endorsed by Pearson)';
+      footerNotice = 'HistoryStep • Independent Publication (Not endorsed by Pearson)';
     }
   } else if (unitData.year_group || unitData.yearGroup) {
     badge = `${String(unitData.year_group || unitData.yearGroup).toUpperCase()} • LESSON SHEET`;
@@ -423,7 +423,7 @@ function buildStandaloneLessonSheetHtml(unitData, unitId, lesson, lessonIndex) {
 <html lang="en-GB">
 <head>
   <meta charset="UTF-8" />
-  <title>${escHtml(lessonTitle)} — 2-Page Lesson Sheet | The History Revision Hub</title>
+  <title>${escHtml(lessonTitle)} — 2-Page Lesson Sheet | HistoryStep</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700&display=swap" rel="stylesheet">

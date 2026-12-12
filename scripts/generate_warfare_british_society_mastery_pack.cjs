@@ -46,7 +46,7 @@ function esc(s) {
 
 const BARCODE_SVG = `
   <div style="font-size: 7pt; font-weight: 700; color: #52525b; letter-spacing: 0.4px; text-align: center;">
-    The History Revision Hub &bull; Independent Practice Paper &bull; Not endorsed by Pearson Education Ltd
+    HistoryStep &bull; Independent Practice Paper &bull; Not endorsed by Pearson Education Ltd
   </div>`;
 
 const MOCK_PAPERS = [
@@ -501,7 +501,7 @@ function buildMockQuestionBookletHtml(mock) {
         TOTAL FOR SECTION B = 40 MARKS &nbsp;&bull;&nbsp; TOTAL FOR PAPER = 56 MARKS
       </div>
       <div style="margin-top: auto; font-size: 7.8pt; color: #52525b; text-align: center;">
-        Pearson Edexcel is a registered trademark of Pearson Education Ltd. Independent classroom mock created by The History Revision Hub; not endorsed by Pearson.
+        Pearson Edexcel is a registered trademark of Pearson Education Ltd. Independent classroom mock created by HistoryStep; not endorsed by Pearson.
       </div>
     `,
     false,
@@ -643,7 +643,7 @@ function buildMockQuestionBookletHtml(mock) {
       <div class="cover-header">
         <div>
           <div style="font-size: 9pt; font-weight: 800; letter-spacing: 0.6px; text-transform: uppercase;">
-            <span class="school-brand-target">The History Department</span> &bull; THE HISTORY REVISION HUB
+            <span class="school-brand-target">The History Department</span> &bull; HISTORYSTEP
           </div>
           <div class="pearson-title-black">History &mdash; Summative Assessment Booklet</div>
           <div class="hub-subtitle">${esc(mock.seriesLabel)}: ${esc(mock.subtitle)}</div>
@@ -707,7 +707,7 @@ function buildMockQuestionBookletHtml(mock) {
       </div>
 
       <div style="font-size: 7.4pt; color: #3f3f46; display: flex; justify-content: space-between; align-items: flex-end; border-top: 1px solid #d4d4d8; padding-top: 5px;">
-        <span>Edexcel &amp; Pearson Edexcel are registered trademarks of Pearson Education Limited. Independent commercial mock by The History Revision Hub.</span>
+        <span>Edexcel &amp; Pearson Edexcel are registered trademarks of Pearson Education Limited. Independent commercial mock by HistoryStep.</span>
         <span style="font-weight: 800;">Turn over &#9654;</span>
       </div>
     </div>
@@ -900,7 +900,7 @@ function buildMockMarkSchemeHtml(mock) {
   </div>
 
   <footer style="margin-top: 14px; border-top: 1px solid #cbd5e1; padding-top: 6px; font-size: 7.4pt; color: #64748b; text-align: center;">
-    Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. Independent commercial publication by The History Revision Hub; not endorsed by Pearson.
+    Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. Independent commercial publication by HistoryStep; not endorsed by Pearson.
   </footer>
 </body>
 </html>`;

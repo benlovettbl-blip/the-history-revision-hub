@@ -112,6 +112,7 @@ export const CAUSAL_BRIDGE_ALL_GCSE_UNITS = [
   { unitId: 'aqa_cold_war', title: 'Conflict and Tension between East and West, 1945–1972', board: 'AQA', examTag: 'Paper 1B Q3 Account' },
   { unitId: 'aqa_conflict_asia', title: 'Conflict and Tension in Asia, 1950–1975', board: 'AQA', examTag: 'Paper 1B Q3 Account' },
   { unitId: 'aqa_power_people', title: 'Britain: Power and the People, c1170–Present', board: 'AQA', examTag: 'Paper 2A Thematic' },
+  { unitId: 'aqa_migration_empires', title: 'Britain: Migration, Empires and the People, c790–Present', board: 'AQA', examTag: 'Paper 2A Thematic' },
   { unitId: 'aqa_norman_england', title: 'Norman England, c1066–c1100', board: 'AQA', examTag: 'Paper 2B Depth' },
   { unitId: 'aqa_elizabethan_england', title: 'Elizabethan England, c1568–1603', board: 'AQA', examTag: 'Paper 2B Depth' },
   { unitId: 'ocr_alexander', title: 'Alexander the Great, 356–323 BC', board: 'OCR Ancient', examTag: 'J198/01 Depth' },

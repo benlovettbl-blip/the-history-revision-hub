@@ -1,7 +1,7 @@
 /**
  * scripts/components/ks2_worksheet_engine.cjs
  *
- * THE HISTORY REVISION HUB — UNIFIED KS2 PRIMARY WORKSHEET ENGINE (`ks2-primary-v2`)
+ * HISTORYSTEP — UNIFIED KS2 PRIMARY WORKSHEET ENGINE (`ks2-primary-v2`)
  *
  * Single source of truth for ALL 12 KS2 units (77 worksheets: 66 standard + 11 WW2 bespoke):
  *  - Primary-calibrated Lexend typography (single-storey 'a', open counters, zero Cinzel all-caps, zero italic prompts)
@@ -529,7 +529,7 @@ function renderKs2TwoPageMissionHtml({
     </div>
 
     <div class="ws-foot">
-      <span>The History Revision Hub • Key Stage 2 Primary History</span>
+      <span>HistoryStep • Key Stage 2 Primary History</span>
       <span class="ws-pg">Page ${pageNumStart} of ${totalPages}</span>
     </div>`;
 
@@ -593,7 +593,7 @@ function renderKs2TwoPageMissionHtml({
     </div>
 
     <div class="ws-foot">
-      <span>The History Revision Hub • Key Stage 2 Primary History</span>
+      <span>HistoryStep • Key Stage 2 Primary History</span>
       <span class="ws-pg">Page ${pageNumStart + 1} of ${totalPages}</span>
     </div>`;
 

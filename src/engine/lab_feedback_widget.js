@@ -187,7 +187,7 @@ export function resolveLabFeedbackEndpoint() {
   if (typeof window !== 'undefined') {
     const h = window.location.hostname;
     if (h === 'localhost' || h === '127.0.0.1') {
-      return 'https://historyrevisionhub.co.uk/api/lab_feedback';
+      return 'https://historystep.co.uk/api/lab_feedback';
     }
   }
   return '/api/lab_feedback';

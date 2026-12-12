@@ -812,8 +812,8 @@ function buildRightsSidecar(lessons) {
     '/images/anglo_saxon_norman/atlas/asn_atlas_era_1_1066_invasions_hastings.svg': {
       artifact_title: 'Reference Map: The 1066 Crisis — Earldoms, Gate Fulford, Stamford Bridge & Hastings',
       date: '2026 (Historical Era: 1060–1066)',
-      creator: 'The History Revision Hub Cartographic Studio (d3-geo / Natural Earth 1:10m Public Domain Vectors)',
-      repository: 'The History Revision Hub Original IP',
+      creator: 'HistoryStep Cartographic Studio (d3-geo / Natural Earth 1:10m Public Domain Vectors)',
+      repository: 'HistoryStep Original IP',
       accession_id: 'asn_atlas_era_1_1066_invasions_hastings.svg',
       rights_status: 'Original Hub Cartographic IP / Natural Earth Public Domain Vectors (Commercial Use Permitted)',
       source_url: 'https://www.naturalearthdata.com/about/terms-of-use/',
@@ -821,8 +821,8 @@ function buildRightsSidecar(lessons) {
     '/images/anglo_saxon_norman/atlas/asn_atlas_era_2_rebellions_harrying_marches_1066_75.svg': {
       artifact_title: 'Reference Map: Submission, Marcher Earldoms, Rebellions & Harrying of the North (1066–75)',
       date: '2026 (Historical Era: 1066–1075)',
-      creator: 'The History Revision Hub Cartographic Studio (d3-geo / Natural Earth 1:10m Public Domain Vectors)',
-      repository: 'The History Revision Hub Original IP',
+      creator: 'HistoryStep Cartographic Studio (d3-geo / Natural Earth 1:10m Public Domain Vectors)',
+      repository: 'HistoryStep Original IP',
       accession_id: 'asn_atlas_era_2_rebellions_harrying_marches_1066_75.svg',
       rights_status: 'Original Hub Cartographic IP / Natural Earth Public Domain Vectors (Commercial Use Permitted)',
       source_url: 'https://www.naturalearthdata.com/about/terms-of-use/',
@@ -830,8 +830,8 @@ function buildRightsSidecar(lessons) {
     '/images/anglo_saxon_norman/atlas/asn_atlas_era_3_castles_cathedrals_domesday_1066_88.svg': {
       artifact_title: 'Reference Map: Norman Castles, Reformed Cathedrals, Royal Forest & Domesday Book (1066–88)',
       date: '2026 (Historical Era: 1066–1088)',
-      creator: 'The History Revision Hub Cartographic Studio (d3-geo / Natural Earth 1:10m Public Domain Vectors)',
-      repository: 'The History Revision Hub Original IP',
+      creator: 'HistoryStep Cartographic Studio (d3-geo / Natural Earth 1:10m Public Domain Vectors)',
+      repository: 'HistoryStep Original IP',
       accession_id: 'asn_atlas_era_3_castles_cathedrals_domesday_1066_88.svg',
       rights_status: 'Original Hub Cartographic IP / Natural Earth Public Domain Vectors (Commercial Use Permitted)',
       source_url: 'https://www.naturalearthdata.com/about/terms-of-use/',
@@ -901,7 +901,7 @@ function buildRightsSidecar(lessons) {
     key_stage: 'GCSE (Key Stage 4)',
     exam_board: 'Pearson Edexcel GCSE (9–1) History Paper 2 Option B1 (1HI0/B1)',
     legal_notice:
-      'Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Ltd. Independent educational resource authored by The History Revision Hub — not endorsed by Pearson. 100% cleared for commercial multi-school licensing.',
+      'Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Ltd. Independent educational resource authored by HistoryStep — not endorsed by Pearson. 100% cleared for commercial multi-school licensing.',
     total_lessons: 12,
     total_sources: sourcesOut.length,
     sources: sourcesOut,

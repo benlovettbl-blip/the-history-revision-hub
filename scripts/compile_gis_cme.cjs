@@ -661,7 +661,7 @@ function buildMapL4() {
   p.push(`
   <rect x="0" y="0" width="${W}" height="${MAP_TOP}" fill="#0f172a" />
   <line x1="0" y1="${MAP_TOP}" x2="${W}" y2="${MAP_TOP}" stroke="#f59e0b" stroke-width="2.5" />
-  <text x="22" y="21" class="hdr-eyebrow">THE HISTORY REVISION HUB • KEY TOPIC 2: ESCALATING CONFLICT</text>
+  <text x="22" y="21" class="hdr-eyebrow">HISTORYSTEP • KEY TOPIC 2: ESCALATING CONFLICT</text>
   <text x="22" y="45" class="hdr-title">Water Politics, Fatah Raids &amp; Escalation Before the Six-Day War</text>
   <rect x="${W - 160}" y="14" width="140" height="30" rx="6" fill="#1e293b" stroke="#475569" stroke-width="1" />
   <text x="${W - 90}" y="33" text-anchor="middle" class="hdr-pill">1964 – MAY 1967</text>
@@ -1158,7 +1158,7 @@ function buildMapL7() {
   p.push(`
   <rect x="0" y="0" width="${W}" height="${MAP_TOP}" fill="#0f172a" />
   <line x1="0" y1="${MAP_TOP}" x2="${W}" y2="${MAP_TOP}" stroke="#f59e0b" stroke-width="2.5" />
-  <text x="22" y="21" class="hdr-eyebrow">THE HISTORY REVISION HUB • KEY TOPIC 2: PALESTINIAN RESISTANCE</text>
+  <text x="22" y="21" class="hdr-eyebrow">HISTORYSTEP • KEY TOPIC 2: PALESTINIAN RESISTANCE</text>
   <text x="22" y="45" class="hdr-title">Karameh, Black September &amp; PLO Relocation to Lebanon</text>
   <rect x="${W - 146}" y="14" width="126" height="30" rx="6" fill="#1e293b" stroke="#475569" stroke-width="1" />
   <text x="${W - 83}" y="33" text-anchor="middle" class="hdr-pill">1968 – 1972</text>
@@ -1669,7 +1669,7 @@ function buildMapL9() {
   p.push(`
   <rect x="0" y="0" width="${W}" height="${MAP_TOP}" fill="#0f172a" />
   <line x1="0" y1="${MAP_TOP}" x2="${W}" y2="${MAP_TOP}" stroke="#f59e0b" stroke-width="2.5" />
-  <text x="22" y="21" class="hdr-eyebrow">THE HISTORY REVISION HUB • KEY TOPIC 3: ATTEMPTS AT A SOLUTION</text>
+  <text x="22" y="21" class="hdr-eyebrow">HISTORYSTEP • KEY TOPIC 3: ATTEMPTS AT A SOLUTION</text>
   <text x="22" y="45" class="hdr-title">The Egypt–Israel Peace Treaty, Sinai Return &amp; Arab League Boycott</text>
   <rect x="${W - 158}" y="14" width="138" height="30" rx="6" fill="#1e293b" stroke="#475569" stroke-width="1" />
   <text x="${W - 89}" y="33" text-anchor="middle" class="hdr-pill">1978 – APR 1982</text>

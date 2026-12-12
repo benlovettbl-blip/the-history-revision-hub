@@ -650,7 +650,7 @@ function buildMaster28PageHtml(unitData) {
     spreadsHtml += `
     <div class="a4-page verso textbook-page" data-page="${versoPage}" id="page-${versoPage}">
       <header class="page-running-header">
-        <span>THE HISTORY REVISION HUB &bull; ${esc(sp.ktGroup)}</span>
+        <span>HISTORYSTEP &bull; ${esc(sp.ktGroup)}</span>
         <span>${esc(sp.ktCode)} &bull; SPREAD ${String(sp.num).padStart(2, '0')} PART I</span>
       </header>
 
@@ -1655,7 +1655,7 @@ function buildMaster28PageHtml(unitData) {
   <!-- PAGE 1: MASTER FRONT COVER -->
   <div class="a4-page front-cover" id="page-1" data-page="1">
     <header class="cover-top-masthead">
-      <span class="masthead-title">THE HISTORY REVISION HUB &bull; MASTER CURRICULUM SERIES</span>
+      <span class="masthead-title">HISTORYSTEP &bull; MASTER CURRICULUM SERIES</span>
       <span class="masthead-badge">KEY STAGE 4 &bull; PEARSON EDEXCEL GCSE 1HI0/10</span>
     </header>
 
@@ -1703,14 +1703,14 @@ function buildMaster28PageHtml(unitData) {
 
     <footer class="cover-footer">
       <span>Page 1 &bull; Master Cover</span>
-      <span>The History Revision Hub &bull; Independent Publication for Pearson Edexcel GCSE 1HI0/10 (Not Endorsed by Pearson)</span>
+      <span>HistoryStep &bull; Independent Publication for Pearson Edexcel GCSE 1HI0/10 (Not Endorsed by Pearson)</span>
     </footer>
   </div>
 
   <!-- PAGE 2: INSIDE FRONT COVER SPECIFICATION DIRECTORY -->
   <div class="a4-page inside-cover-page" id="page-2" data-page="2">
     <header class="page-running-header">
-      <span>THE HISTORY REVISION HUB &bull; MASTER CURRICULUM SERIES</span>
+      <span>HISTORYSTEP &bull; MASTER CURRICULUM SERIES</span>
       <span>PEARSON EDEXCEL GCSE (9&ndash;1) HISTORY &bull; OPTION 10 (1HI0/10)</span>
       <span>INSIDE FRONT COVER &bull; PAGE 2</span>
     </header>
@@ -1736,7 +1736,7 @@ function buildMaster28PageHtml(unitData) {
   <!-- PAGE 3: MASTER CHRONOLOGICAL MILESTONE SPINE (STRICTLY ZERO MAPS) -->
   <div class="a4-page spine-page" id="page-3" data-page="3">
     <header class="page-running-header">
-      <span>THE HISTORY REVISION HUB &bull; MASTER CURRICULUM SERIES</span>
+      <span>HISTORYSTEP &bull; MASTER CURRICULUM SERIES</span>
       <span>PEARSON EDEXCEL GCSE (9&ndash;1) HISTORY &bull; OPTION 10 (1HI0/10)</span>
       <span>CHRONOLOGICAL SPINE &bull; PAGE 3</span>
     </header>
@@ -1781,7 +1781,7 @@ function buildMaster28PageHtml(unitData) {
     </div>
 
     <footer class="page-running-footer">
-      <span>The History Revision Hub &bull; Master Knowledge Retrieval Quiz (1HI0/10)</span>
+      <span>HistoryStep &bull; Master Knowledge Retrieval Quiz (1HI0/10)</span>
       <span class="page-num">28</span>
     </footer>
   </div>

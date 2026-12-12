@@ -47,8 +47,7 @@ window.UNIT_DATA = {
       "subtitle": "North Sea Boats, Timber Mead Halls, Seven Kingdoms & Everyday Old English Clues",
       "enquiryQuestion": "Why did Angles, Saxons, and Jutes cross the sea to settle in Britain?",
       "enquiry_question": "Why did Angles, Saxons, and Jutes cross the sea to settle in Britain?",
-      "prologue": "After the last Roman legions marched away in AD 410, long wooden rowing boats sliced through the grey North Sea mist carrying families, seeds, and iron tools. Discover why the Angles, Saxons, and Jutes crossed the sea — and how their timber villages gave England its name and our days of the week!",
-      "blurb": "After the last Roman legions marched away in AD 410, long wooden rowing boats sliced through the grey North Sea mist carrying families, seeds, and iron tools. Discover why the Angles, Saxons, and Jutes crossed the sea — and how their timber villages gave England its name and our days of the week!",
+      "prologue": "After Roman legions left in AD 410, wooden rowing boats sliced through North Sea mist carrying families, seeds, and iron tools. Discover why the Angles, Saxons, and Jutes crossed rough seas to build new thatched timber villages in Britain.",
       "hero_image": "/images/upgraded/ks2-ancient/asv_l1_banner_west_stow_village.jpg",
       "card_image": "/images/upgraded/ks2-ancient/asv_l1_banner_west_stow_village.jpg",
       "banner_position": "center 58%",
@@ -977,7 +976,7 @@ window.UNIT_DATA = {
       },
       "banner_caption": "Panoramic View of Reconstructed Early Anglo-Saxon Thatched Timber Houses at West Stow Village, Suffolk",
       "prologue_audio": "/audio/lessons/ks2_anglo_saxons_vikings/lesson_1_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "extra_videos": [
         {
           "type": "youtube",
@@ -1008,7 +1007,6 @@ window.UNIT_DATA = {
       "enquiryQuestion": "What do Sutton Hoo and early monasteries tell us about Saxon Britain?",
       "enquiry_question": "What do Sutton Hoo and early monasteries tell us about Saxon Britain?",
       "prologue": "In 1939, spades scraping sandy Suffolk soil uncovered rows of iron rivets tracing a 27-metre Anglo-Saxon ship packed with gold, Sri Lankan garnets, and a dragon-browed war helmet! Step from Sutton Hoo’s royal burial mound into candlelit monasteries to see how archaeology and Christian monks transformed Britain.",
-      "blurb": "In 1939, spades scraping sandy Suffolk soil uncovered rows of iron rivets tracing a 27-metre Anglo-Saxon ship packed with gold, Sri Lankan garnets, and a dragon-browed war helmet! Step from Sutton Hoo’s royal burial mound into candlelit monasteries to see how archaeology and Christian monks transformed Britain.",
       "hero_image": "/units/ks2_anglo_saxons_vikings/assets/sutton_hoo_gold_buckle.jpg",
       "card_image": "/units/ks2_anglo_saxons_vikings/assets/sutton_hoo_purse_lid.jpg",
       "banner_position": "center 50%",
@@ -1984,7 +1982,6 @@ window.UNIT_DATA = {
       "enquiryQuestion": "Why did Vikings raid Britain, and how did they conquer Saxon kingdoms?",
       "enquiry_question": "Why did Vikings raid Britain, and how did they conquer Saxon kingdoms?",
       "prologue": "On 8 June AD 793, dragon-prowed warships beached silently on Holy Island at Lindisfarne, shocking every kingdom in Europe! Uncover the clever ocean-and-river engineering behind the Viking longship — and trace how summer raiders returned in AD 865 as a Great Heathen Army determined to conquer all England.",
-      "blurb": "On 8 June AD 793, dragon-prowed warships beached silently on Holy Island at Lindisfarne, shocking every kingdom in Europe! Uncover the clever ocean-and-river engineering behind the Viking longship — and trace how summer raiders returned in AD 865 as a Great Heathen Army determined to conquer all England.",
       "hero_image": "/units/ks2_anglo_saxons_vikings/assets/viking_coastal_shield_wall.jpg",
       "card_image": "/units/ks2_anglo_saxons_vikings/assets/viking_coastal_shield_wall.jpg",
       "banner_position": "center 38%",
@@ -2963,8 +2960,7 @@ window.UNIT_DATA = {
       "subtitle": "Athelney Marshes, Victory at Edington, 33 Fortified Burhs & Schools of Learning",
       "enquiryQuestion": "How did King Alfred save Wessex from Viking conquest in AD 878?",
       "enquiry_question": "How did King Alfred save Wessex from Viking conquest in AD 878?",
-      "prologue": "In January AD 878, a surprise midwinter Viking attack forced King Alfred of Wessex to flee into the misty Somerset marshes at Athelney with only a tiny band of followers! How did Alfred turn near-defeat into triumph at Edington, agree the Danelaw border, ring Wessex with 33 walled burhs, and become the ONLY monarch in British history called \"the Great\"?",
-      "blurb": "In January AD 878, a surprise midwinter Viking attack forced King Alfred of Wessex to flee into the misty Somerset marshes at Athelney with only a tiny band of followers! How did Alfred turn near-defeat into triumph at Edington, agree the Danelaw border, ring Wessex with 33 walled burhs, and become the ONLY monarch in British history called \"the Great\"?",
+      "prologue": "In January AD 878, a surprise midwinter Viking attack forced King Alfred of Wessex to hide inside the misty Somerset marshes at Athelney. Follow his daring spring fightback at Edington to see how walled towns and a new border saved his kingdom.",
       "hero_image": "/units/ks2_anglo_saxons_vikings/assets/viking_palisade_shield_wall.jpg",
       "card_image": "/units/ks2_anglo_saxons_vikings/assets/viking_palisade_shield_wall.jpg",
       "banner_position": "center 42%",
@@ -3952,7 +3948,7 @@ window.UNIT_DATA = {
         "caption": "Warriors standing shoulder to shoulder in a tight shield wall of painted round shields and raised battle-axes in front of a tall wooden palisade."
       },
       "prologue_audio": "/audio/lessons/ks2_anglo_saxons_vikings/lesson_4_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "extra_videos": [
         {
           "type": "youtube",
@@ -3982,8 +3978,7 @@ window.UNIT_DATA = {
       "subtitle": "40,000 Finds Under Coppergate, Baghdad Silver Dirhams, Viking Women & Old Norse Words",
       "enquiryQuestion": "Were the Vikings only fierce raiders, or peaceful traders and settlers too?",
       "enquiry_question": "Were the Vikings only fierce raiders, or peaceful traders and settlers too?",
-      "prologue": "If we only read chronicles written by terrified monks at monasteries like Lindisfarne, we might think every Viking spent all day swinging a battle-axe! Yet when archaeologists dug into spongy, wet mud beneath Coppergate street in York — Viking Jorvik — they uncovered 40,000 everyday clues from combs and board games to silk from Byzantium and silver coins from Baghdad!",
-      "blurb": "If we only read chronicles written by terrified monks at monasteries like Lindisfarne, we might think every Viking spent all day swinging a battle-axe! Yet when archaeologists dug into spongy, wet mud beneath Coppergate street in York — Viking Jorvik — they uncovered 40,000 everyday clues from combs and board games to silk from Byzantium and silver coins from Baghdad!",
+      "prologue": "Deep in spongy mud beneath York’s Coppergate street, archaeologists uncovered 40,000 everyday treasures from Viking Jorvik, including antler combs and carved board games. Far from raiders alone, those buried clues reveal bustling workshops and merchants trading across distant seas.",
       "hero_image": "/units/ks2_anglo_saxons_vikings/assets/ribe_viking_longhouse.jpg",
       "card_image": "/units/ks2_anglo_saxons_vikings/assets/ribe_viking_longhouse.jpg",
       "banner_position": "center 52%",
@@ -4957,7 +4952,7 @@ window.UNIT_DATA = {
         "caption": "A reconstructed Viking townhouse and planked wooden walkway at Ribe in Denmark, built with whitewashed walls, sturdy oak posts, and a steep reed-thatched roof."
       },
       "prologue_audio": "/audio/lessons/ks2_anglo_saxons_vikings/lesson_5_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "extra_videos": [
         {
           "type": "youtube",
@@ -4988,8 +4983,7 @@ window.UNIT_DATA = {
       "subtitle": "Lady of the Mercians, First King of All England, Danegeld, Stamford Bridge & Hastings",
       "enquiryQuestion": "How was one Kingdom of England forged—and why did 1066 change everything?",
       "enquiry_question": "How was one Kingdom of England forged—and why did 1066 change everything?",
-      "prologue": "When Roman legions left in AD 410, Britain split into rival kingdoms. Five hundred years later, Alfred's bold daughter Aethelflaed and grandson Athelstan united one Kingdom of England, Danish King Cnut ruled a peaceful North Sea Empire, and then in 1066 three rival warriors fought two epic battles in nineteen days from Stamford Bridge to Hastings!",
-      "blurb": "When Roman legions left in AD 410, Britain split into rival kingdoms. Five hundred years later, Alfred's bold daughter Aethelflaed and grandson Athelstan united one Kingdom of England, Danish King Cnut ruled a peaceful North Sea Empire, and then in 1066 three rival warriors fought two epic battles in nineteen days from Stamford Bridge to Hastings!",
+      "prologue": "After King Alfred died in AD 899, his daughter Aethelflaed and grandson Athelstan fought to unite rival lands into one England. Over the century ahead, Danish fleets, silver Danegeld, and a dramatic crown struggle reshaped the whole realm.",
       "hero_image": "/units/ks2_anglo_saxons_vikings/assets/hastings_1066_shield_wall.jpg",
       "card_image": "/units/ks2_anglo_saxons_vikings/assets/hastings_1066_shield_wall.jpg",
       "banner_position": "center 35%",
@@ -5943,7 +5937,7 @@ window.UNIT_DATA = {
         "caption": "Re-enactors clashing with spears, swords, chainmail, and painted shields beneath battle banners to recreate the fierce struggle at the Battle of Hastings in October 1066."
       },
       "prologue_audio": "/audio/lessons/ks2_anglo_saxons_vikings/lesson_6_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "extra_videos": [
         {
           "type": "youtube",

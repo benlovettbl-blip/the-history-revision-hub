@@ -2,7 +2,7 @@
 /**
  * Unified Studio Audio & Visual Story Sheet Hash Engine (`sync_unit_studio_media.mjs`)
  *
- * Sustainable 1-Engine Synchronizer for The History Revision Hub:
+ * Sustainable 1-Engine Synchronizer for HistoryStep:
  *  1. Compiles 1-Page Visual Story Sheets (`lesson.visual_story_sheet`) directly from
  *     canonical `data/<unit_id>.json` -> `public/units/<unit_id>/visual_sheets/*.html`,
  *     `units/<unit_id>/visual_sheets/*.html`, and `public/data/infographics_manifest.json`.
@@ -186,7 +186,7 @@ function renderVisualStorySheetHtml(unitId, courseFooterTitle, sheet) {
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>${escHtml(sheet.ktBadge)}: ${escHtml(sheet.title)} | The History Revision Hub</title>
+  <title>${escHtml(sheet.ktBadge)}: ${escHtml(sheet.title)} | HistoryStep</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&family=Lora:ital,wght@0,700;1,600&display=swap" rel="stylesheet">
@@ -537,7 +537,7 @@ function renderVisualStorySheetHtml(unitId, courseFooterTitle, sheet) {
     </section>
 
     <footer class="sheet-footer">
-      <span>The History Revision Hub • ${escHtml(courseFooterTitle)} (${escHtml(sheet.ktBadge)})</span>
+      <span>HistoryStep • ${escHtml(courseFooterTitle)} (${escHtml(sheet.ktBadge)})</span>
       <span>Authentic Archival Sources: ${escHtml(sheet.provenanceNote)}</span>
     </footer>
   </main>
@@ -653,7 +653,7 @@ ${
       player.onerror = () => stopAllAudio();
       const _rawSrc = String(AUDIO_STEPS[idx].src || '');
       const _isLocalHost = typeof location !== 'undefined' && (location.hostname === 'localhost' || location.hostname === '127.0.0.1');
-      player.src = !_isLocalHost && _rawSrc.startsWith('/audio/') ? 'https://media.historyrevisionhub.co.uk' + _rawSrc : _rawSrc;
+      player.src = !_isLocalHost && _rawSrc.startsWith('/audio/') ? 'https://media.historystep.co.uk' + _rawSrc : _rawSrc;
       player.play().catch(() => stopAllAudio());
     }
 
@@ -1502,7 +1502,7 @@ function autoSyncAudioToR2IfConfigured(skipR2) {
     Boolean(process.env.R2_ACCESS_KEY_ID && process.env.R2_SECRET_ACCESS_KEY) ||
     Boolean(process.env.CLOUDFLARE_API_TOKEN);
   if (!fs.existsSync(r2Script) || !hasR2Creds) return;
-  console.log('\n☁️  [Auto R2 Sync] Delta-syncing any new/updated audio files to Cloudflare R2 (media.historyrevisionhub.co.uk)...');
+  console.log('\n☁️  [Auto R2 Sync] Delta-syncing any new/updated audio files to Cloudflare R2 (media.historystep.co.uk)...');
   const res = spawnSync(process.execPath, [r2Script], { cwd: ROOT, stdio: 'inherit' });
   if (res.status !== 0) {
     console.warn('⚠️  [Auto R2 Sync] R2 upload exited with non-zero status; re-run `npm run sync:audio:r2` when online.');

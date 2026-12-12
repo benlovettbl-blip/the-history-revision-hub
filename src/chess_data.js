@@ -1,5 +1,5 @@
 ﻿/**
- * The History Revision Hub — Chess Club Data Registry
+ * HistoryStep — Chess Club Data Registry
  * Neutral 4-Team League: Knights (Blue), Rooks (Red), Bishops (Green), Queens (Gold)
  * Year Groups: Years 6–11 (KS3 & KS4)
  */

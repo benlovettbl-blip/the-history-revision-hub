@@ -40,7 +40,7 @@ const {
 } = require('./components/render_gcse_editorial_back_cover.cjs');
 
 const ROOT = path.resolve(__dirname, '..');
-const HUB_BASE = 'https://historyrevisionhub.co.uk';
+const HUB_BASE = 'https://historystep.co.uk';
 const SPEC_JSON = JSON.parse(
   fs.readFileSync(path.join(ROOT, 'public', 'data', 'specifications', 'paper1_13_migrants_britain.json'), 'utf8'),
 );
@@ -973,7 +973,7 @@ function renderMbFrontCover(booklet, imgMap) {
 
       <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #0f284e; padding-bottom: 3px; flex-shrink: 0;">
         <span data-department-name="The History Department" style="font-family: 'Inter', sans-serif; font-size: 8.6pt; font-weight: 900; letter-spacing: 0.5px; text-transform: uppercase; color: #0f284e;">
-          <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep
         </span>
         <span style="font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 800; text-transform: uppercase; color: #0f284e;">
           For Edexcel GCSE (1HI0/13) &bull; ${paperSec}

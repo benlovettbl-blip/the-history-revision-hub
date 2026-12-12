@@ -1293,7 +1293,6 @@ export default {
         }
       ],
       "enquiry": "How did conflicting British promises make war in Palestine inevitable?",
-      "hook_text": "During the First World War, Britain made three contradictory deals over the future of Ottoman lands: promising Arab independence to Sharif Hussein, secretly carving up the region with France under Sykes-Picot, and pledging support for a Jewish national home in the 1917 Balfour Declaration. Over the next twenty years of British Mandate rule, rising Jewish immigration from Nazi Europe and Arab demands for independence turned Palestine into a powder keg.",
       "primary_source": {
         "title": "Source A: The Sykes-Picot Agreement Partition Map (8 May 1916)",
         "src": "/images/cme_sykes_picot_1916_map.jpg",
@@ -1669,7 +1668,8 @@ export default {
       "hero_image": "/images/cme_new/kt1/cme_l0_banner_damascus_gate_jerusalem.jpg",
       "banner_caption": "Pedestrians and street vendors outside Damascus Gate in the sixteenth-century Old City walls of Jerusalem during the British Mandate in Palestine (c. 1920–1936).",
       "prologue_audio": "/audio/lessons/cme_new/lesson_0_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue": "During the First World War, Britain made three incompatible deals over Ottoman lands—promising Arab independence to Sharif Hussein, secretly partitioning the region with France, and backing a Jewish national home. Across twenty years of Mandate rule, rival national demands turned Palestine into a tinderbox."
     },
     {
       "id": "lesson_1",
@@ -3069,7 +3069,6 @@ export default {
           }
         ]
       },
-      "hook_text": "In 1945, the world was reeling from the horrors of the Holocaust, creating immense international pressure for a Jewish homeland. Yet, for the Arab population of Palestine, this meant the terrifying prospect of losing their ancestral land. The British, exhausted and bankrupt from World War Two, were caught in the middle of an impossible situation.",
       "fun_facts": [
         "1917: The Balfour Declaration originally promised British support for a national home for the Jewish people.",
         "100,000: The number of Jewish Holocaust survivors US President Truman demanded Britain immediately allow into Palestine.",
@@ -3720,7 +3719,8 @@ export default {
       "hero_image": "/images/cme_new/kt1/cme_l1_banner_jerusalem_king_david_ymca.jpg",
       "banner_caption": "Aerial photograph of Jerusalem in 1931 showing the King David Hotel—later headquarters of the British Mandate administration bombed by the Irgun in July 1946—beside the YMCA tower.",
       "prologue_audio": "/audio/lessons/cme_new/lesson_1_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue": "In 1945, 250,000 Jewish Holocaust survivors languished in European camps while international pressure mounted for open entry to Palestine. Caught between Zionist demands, Palestinian Arab resistance to losing their homeland, and post-war exhaustion, Britain faced an unmanageable crisis across the Mandate."
     },
     {
       "id": "lesson_2",
@@ -4985,7 +4985,6 @@ export default {
           "studio_voice_label": "Jewish Immigrants Arrive at Haif…"
         }
       ],
-      "hook_text": "The moment Israel declared independence on 14 May 1948, five Arab armies invaded. What followed was a desperate fight for survival for the Israelis, and a catastrophic loss of land for the Palestinians—an event they remember as the 'Nakba' (Catastrophe). The map of the Middle East was forever redrawn.",
       "fun_facts": [
         "700,000: The approximate number of Palestinian Arabs who fled or were expelled from their homes during the war.",
         "78%: The amount of Mandatory Palestine that Israel controlled by the end of the war, far more than the UN Partition Plan.",
@@ -5755,7 +5754,8 @@ export default {
       "hero_image": "/images/cme_new/kt1/cme_l2_banner_jerusalem_judean_hills.jpg",
       "banner_caption": "Panoramic view across the Mount of Olives and the surrounding Judean Hills in Jerusalem, strategic high ground fiercely contested during the 1948–1949 Arab-Israeli War.",
       "prologue_audio": "/audio/lessons/cme_new/lesson_2_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue": "Hours after David Ben-Gurion proclaimed the State of Israel on 14 May 1948, regular armies from five Arab states crossed its borders. What followed was a desperate struggle for Israeli survival alongside a catastrophic Palestinian displacement remembered forever as the Nakba."
     },
     {
       "id": "lesson_3",
@@ -7054,7 +7054,6 @@ export default {
           }
         ]
       },
-      "hook_text": "By the 1950s, the Cold War had arrived in the Middle East. Egypt's charismatic new leader, Gamal Abdel Nasser, emerged as a hero of Arab nationalism, willing to stand up to the old European empires and Israel. When he nationalised the Suez Canal, it triggered a global crisis that almost sparked World War Three.",
       "fun_facts": [
         "1956: Nasser nationalised the Suez Canal, taking it back from British and French control.",
         "secret Sèvres agreement: A secret agreement where Israel, Britain, and France planned to invade Egypt together.",
@@ -7842,7 +7841,8 @@ export default {
       "hero_image": "/images/cme_new/kt1/cme_l3_banner_suez_canal_transit.jpg",
       "banner_caption": "Merchant cargo vessel Jalagouri and a pilot launch transiting the Suez Canal (1976), the strategic waterway whose July 1956 nationalisation by President Nasser sparked the Suez Crisis.",
       "prologue_audio": "/audio/lessons/cme_new/lesson_3_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue": "By 1955, Egypt’s charismatic president Gamal Abdel Nasser had emerged as the bold champion of Pan-Arabism, determined to shake off European control. When border clashes escalated and Nasser nationalised the Suez Canal, a regional standoff spiralled into a global Cold War crisis."
     },
     {
       "id": "lesson_4",
@@ -7876,7 +7876,6 @@ export default {
         "Describe how the River Jordan water dispute and Syrian border skirmishes increased military tension.",
         "Analyse how the Samu raid (1966) and the April 1967 Golan dogfight brought the Middle East to the brink of war."
       ],
-      "hook_text": "In January 1964, Arab leaders met in Cairo to resolve two crises: Israel was pumping water out of the River Jordan, and Palestinians demanded their own state. Within three years, artillery battles and aerial dogfights had made a full-scale war inevitable.",
       "teacher_notes": {
         "primer": "This lesson examines the underlying causes of the 1967 Six Day War from 1964 to May 1967. Pupils explore how the founding of the PLO, clashes over the River Jordan water supply, radical Syrian political hostility, and major Israeli retaliatory raids (Samu and the 7 April 1967 air clash) pushed the region towards war. Emphasise that the war did not begin out of nowhere in June 1967, but was the culmination of three years of escalating border friction.",
         "objectives": [
@@ -9790,7 +9789,8 @@ export default {
       "enquiry": "Why did border tensions spiral towards another war by 1967?",
       "banner_caption": "Looking west from the Golan Heights escarpment across the Sea of Galilee (Lake Kinneret), flashpoint of the 1964–1967 Jordan headwaters dispute and cross-border shelling before the Six-Day War.",
       "prologue_audio": "/audio/lessons/cme_new/lesson_4_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue": "In January 1964, Arab leaders met in Cairo to resolve two crises: Israel was pumping water out of the River Jordan, and Palestinians demanded their own state. Within three years, artillery battles and aerial dogfights had made a full-scale war inevitable."
     },
     {
       "id": "lesson_5",
@@ -9824,7 +9824,6 @@ export default {
         "Describe how Israel's pre-emptive dawn airstrike destroyed the Arab air forces on 5 June 1967.",
         "Analyse the key military campaigns across Sinai, the West Bank, and the Golan Heights that transformed the map of the Middle East."
       ],
-      "hook_text": "On the morning of 5 June 1967, nearly 200 Israeli fighter jets flew low beneath radar over the Mediterranean. Within three hours, over 300 Egyptian aircraft lay burning on the tarmac. By Saturday evening, the map of the Middle East had been changed forever.",
       "teacher_notes": {
         "primer": "This lesson covers the rapid descent into war in May 1967 and the six days of combat that radically redrew the Middle East. Pupils examine how Soviet false intelligence reports, Nasser's expulsion of UNEF peacekeepers, and the blockade of the Straits of Tiran led Israel to launch a decisive pre-emptive dawn air strike on 5 June 1967. They then study the rapid three-front campaign (Sinai, West Bank/Jerusalem, Golan Heights) that resulted in Israel quadrupling its territory in under a week.",
         "objectives": [
@@ -11632,7 +11631,8 @@ export default {
       "enquiry": "How did the May 1967 crisis end in a six-day Israeli victory?",
       "banner_caption": "Desert highway winding through the rugged southern Sinai mountains toward the Gulf of Aqaba, where Egypt’s May 1967 closure of the Straits of Tiran precipitated the Six-Day War.",
       "prologue_audio": "/audio/lessons/cme_new/lesson_5_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue": "At dawn on 5 June 1967, nearly two hundred Israeli jets skimmed low beneath radar over the Mediterranean after weeks of spiralling crisis. Within three hours, hundreds of Egyptian aircraft lay burning on the tarmac, opening a six-day war that transformed the Middle East."
     },
     {
       "id": "lesson_6",
@@ -11666,7 +11666,6 @@ export default {
         "Explain the Arab response at the Khartoum Conference and the policy of the \"Three Noes\".",
         "Analyse the key terms and diplomatic ambiguities of United Nations Resolution 242 (\"Land for Peace\")."
       ],
-      "hook_text": "In the summer of 1967, Israel found itself ruling over one million Palestinians. In September, Arab leaders declared the \"Three Noes\" in Khartoum. In November, the UN passed Resolution 242 promising \"Land for Peace\"—yet its ambiguous words locked the region in stalemate.",
       "teacher_notes": {
         "primer": "This lesson investigates the political and diplomatic aftermath of the 1967 Six Day War. Pupils explore how Israel administered five new territories (Sinai, Gaza, West Bank, East Jerusalem, Golan Heights) with over a million Palestinian inhabitants, sparking a second refugee crisis. They examine the hardline Arab response at the Khartoum Summit (\"Three Noes\") and dissect the core terms and deliberate linguistic ambiguities of UN Security Council Resolution 242 (\"Land for Peace\").",
         "objectives": [
@@ -13321,7 +13320,8 @@ export default {
       "enquiry": "Why did Israel’s 1967 victory make lasting peace even harder?",
       "banner_caption": "View from the Mount of Olives across East Jerusalem’s Old City walls and the Dome of the Rock on the Haram al-Sharif (Temple Mount), occupied in June 1967.",
       "prologue_audio": "/audio/lessons/cme_new/lesson_6_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue": "In the summer of 1967, Israel found itself ruling over vast newly captured territories and hundreds of thousands of displaced Palestinians. When Arab leaders declared their defiant \"Three Noes\" at Khartoum, the UN’s ambiguous Resolution 242 struggled to bridge an entrenched divide."
     },
     {
       "id": "lesson_7",
@@ -13355,7 +13355,6 @@ export default {
         "Describe the causes and consequences of the Dawson's Field airplane hijackings and the Black September crisis in Jordan (1970).",
         "Analyse the events of the 1972 Munich Olympics massacre and evaluate its impact on international attitudes towards the Palestinian cause."
       ],
-      "hook_text": "In September 1970, Palestinian militants blew up three hijacked airliners in the Jordanian desert. Two years later, hooded gunmen scaled an Olympic fence in Munich. Having lost faith in Arab armies, Palestinians took their fight to the global stage.",
       "teacher_notes": {
         "primer": "This lesson charts the dramatic emergence of the Palestinian national movement as an independent armed force following the 1967 defeat of Arab state armies. Pupils examine the symbolic turning point of the Battle of Karameh (1968) and Yasser Arafat's election to chairman of the PLO. They investigate how radical factions like the PFLP turned to airplane hijackings (Dawson's Field, 1970), prompting King Hussein to crush Palestinian militias during \"Black September\" and expel the PLO to Lebanon. Finally, pupils analyse the Munich Olympics massacre of September 1972 and evaluate whether terrorism advanced or damaged the Palestinian cause.",
         "objectives": [
@@ -15063,7 +15062,8 @@ export default {
       "enquiry": "Why did Palestinian groups turn to international violence, and did it work?",
       "banner_caption": "Sweeping tensile roof canopy of Munich’s Olympiapark, venue of the September 1972 Summer Olympics where the Black September hostage crisis thrust the Israeli-Palestinian conflict onto global television.",
       "prologue_audio": "/audio/lessons/cme_new/lesson_7_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue": "With Arab armies shattered after 1967, Palestinian guerrilla factions took their struggle directly onto the world stage—from desert airliner hijackings in Jordan to armed raids across borders. Within five years, escalating militancy drew worldwide shock at the 1972 Munich Olympics."
     },
     {
       "id": "lesson_8",
@@ -15097,7 +15097,6 @@ export default {
         "Describe how Egyptian and Syrian forces achieved complete tactical surprise on Yom Kippur (6 October 1973).",
         "Analyse the superpower involvement, the OPEC oil crisis, and why the war opened the door to diplomacy."
       ],
-      "hook_text": "On 6 October 1973, while Israel observed its holiest fast day, 80,000 Egyptian soldiers crossed the Suez Canal using high-pressure water hoses to wash away Israeli sand ramparts. It was a war that brought the superpowers to nuclear alert and changed Middle Eastern history.",
       "teacher_notes": {
         "primer": "This lesson examines the climactic conflict of Key Topic 2: the 1973 Yom Kippur War. Pupils investigate the static War of Attrition along the Suez Canal (1969–70) and Israel's construction of the Bar-Lev Line. They explore the accession of Anwar Sadat in Egypt and his daring strategy to wage a limited war to break the diplomatic stalemate. Students then study the surprise Egyptian and Syrian assault on 6 October 1973, the fierce tank battles, the Israeli counter-offensives across the canal, superpower intervention (airlifts and nuclear alert), the OPEC oil embargo, and why this war shattered Israeli complacency and paved the way for peace negotiations.",
         "objectives": [
@@ -16999,7 +16998,8 @@ export default {
       "enquiry": "How did war and oil in 1973 finally break the diplomatic deadlock?",
       "banner_caption": "Israeli tanks crossing a mobile roller pontoon bridge over the Suez Canal onto its Egyptian west bank during the decisive counter-offensive of the October 1973 Yom Kippur War.",
       "prologue_audio": "/audio/lessons/cme_new/lesson_8_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue": "On 6 October 1973, while Israel observed its holiest fast day, 80,000 Egyptian soldiers crossed the Suez Canal using high-pressure water hoses to wash away Israeli sand ramparts. It was a war that brought the superpowers to nuclear alert and changed Middle Eastern history."
     },
     {
       "id": "lesson_9",
@@ -18284,7 +18284,6 @@ export default {
           }
         ]
       },
-      "hook_text": "In an unprecedented move that stunned the world, Egyptian President Anwar Sadat travelled to Jerusalem in 1977, offering peace. This bold step shattered the Arab taboo of refusing to talk to Israel and paved the way for the historic Camp David Accords, fundamentally altering the Middle East peace process.",
       "fun_facts": [
         "Camp David Accords (1978): Brokered by US President Jimmy Carter, leading to the first peace treaty between Israel and an Arab nation.",
         "Sinai Return: Israel agreed to return the entire Sinai Peninsula to Egypt in exchange for full diplomatic recognition.",
@@ -19047,7 +19046,8 @@ export default {
       "hero_image": "/images/cme_new/kt3/cme_l9_banner_white_house_south_lawn.jpg",
       "banner_caption": "The South Portico and South Lawn of the White House in Washington, D.C., where Anwar Sadat and Menachem Begin signed the historic Egypt–Israel Peace Treaty on 26 March 1979.",
       "prologue_audio": "/audio/lessons/cme_new/lesson_9_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue": "In an unprecedented move that stunned the world, Egyptian President Anwar Sadat travelled to Jerusalem in 1977, offering peace. This bold step shattered the Arab taboo of refusing to talk to Israel and paved the way for the historic Camp David Accords, fundamentally altering the Middle East peace process."
     },
     {
       "id": "lesson_10",
@@ -19060,7 +19060,6 @@ export default {
       "specification_anchor": "Key Topic 3.2: Arafat’s speech to the UN (1974); PLO activities in Lebanon; Israeli reprisals, the invasion of Lebanon (1982) and the results.",
       "title": "KT 3.2: The PLO in Lebanon & The 1982 Invasion, 1974–1985",
       "enquiry": "Did Israel’s 1982 invasion of Lebanon solve its northern security problem or create a deeper crisis?",
-      "hook_text": "In November 1974, Yasser Arafat stood before the United Nations offering an olive branch in one hand and a freedom fighter’s gun in the other. Eight years later, Israeli tanks surrounded his Beirut headquarters to drive the PLO out of Lebanon forever—yet victory quickly turned into bitter controversy.",
       "learning_objectives": [
         "Explain the significance of Arafat’s 1974 UN speech and PLO activities in southern Lebanon.",
         "Trace how cross-border raids and the 1978 Coastal Road attack led to Israeli reprisals and the 1982 invasion of Lebanon.",
@@ -20580,7 +20579,8 @@ export default {
           "a": "Damaged Israel’s moral standing among Western allies",
           "explanation": "Heavy civilian suffering in Beirut and Sabra and Shatila damaged Israel’s moral standing among Western allies and divided Israeli society."
         }
-      ]
+      ],
+      "prologue": "In November 1974, Yasser Arafat stood before the United Nations offering an olive branch in one hand and a freedom fighter’s gun in the other. Eight years later, Israeli tanks surrounded his Beirut headquarters to drive the PLO out of Lebanon forever—yet victory quickly turned into bitter controversy."
     },
     {
       "id": "lesson_11",
@@ -20593,7 +20593,6 @@ export default {
       "specification_anchor": "Key Topic 3.2 & 3.3: The Israeli occupied territories and the First Palestinian Intifada (1987–93); Significance: Arafat’s renunciation of terrorism in a speech at the UN (1988).",
       "title": "KT 3.3: The Occupied Territories, First Intifada & 1988 UN Speech, 1987–1993",
       "enquiry": "How did a stone-throwing uprising in Gaza and Arafat’s 1988 UN speech transform the search for peace?",
-      "hook_text": "With PLO leaders stranded far away in Tunis, frustration inside Gaza and the West Bank boiled over after twenty years of checkpoints and expanding Jewish settlements. In December 1987, a fatal army lorry crash sparked a five-year grassroots uprising that reshaped global television news—and pushed Yasser Arafat to renounce terrorism before the United Nations.",
       "learning_objectives": [
         "Explain why tension over military rule and Jewish settlements grew inside the Israeli occupied territories by 1987.",
         "Analyse the outbreak, methods, and consequences of the First Palestinian Intifada (1987–93) for Palestinians, Israelis, and international opinion.",
@@ -20627,7 +20626,7 @@ export default {
       "card_image": "/images/cme_plate_jabalia_intifada_roadblock_1988.jpg",
       "card_position": "center 45%",
       "prologue_audio": "/audio/lessons/cme_new/lesson_11_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "contested_terms": [
         {
           "term_a": "Occupied Territories (West Bank & Gaza)",
@@ -22135,7 +22134,8 @@ export default {
           "a": "Continuing attacks made Israel distrust PLO promises",
           "explanation": "Continuing militant attacks made Israel’s government distrust PLO promises and reject talks until the peace talks of 1991–93."
         }
-      ]
+      ],
+      "prologue": "After twenty years of military checkpoints and expanding Jewish settlements in Gaza and the West Bank, frustration neared breaking point. In December 1987, a fatal army lorry crash sparked a five-year popular uprising that reshaped world television news and forced diplomatic upheaval."
     },
     {
       "id": "lesson_12",
@@ -23816,7 +23816,6 @@ export default {
           "question": "The podium sign reads 'Yes to peace, no to violence'. Why does this slogan make Rabin's murder that night so significant?"
         }
       ],
-      "hook_text": "The sheer exhaustion of the Intifada forced both sides to the negotiating table in secret. In 1993, the world watched in awe as PLO Chairman Yasser Arafat and Israeli Prime Minister Yitzhak Rabin shook hands on the White House lawn, signing the Oslo Accords. It seemed peace was finally possible, but extremists on both sides were determined to destroy it.",
       "fun_facts": [
         "Oslo Accords (1993): Created the Palestinian Authority with limited self-rule in parts of the West Bank and Gaza.",
         "Mutual Recognition: The PLO finally recognised Israel's right to exist, and Israel recognised the PLO as the representative of the Palestinians.",
@@ -24609,7 +24608,8 @@ export default {
       "hero_image": "/images/cme_new/kt3/cme_l11_banner_oslo_city_hall.jpg",
       "banner_caption": "Twin red-brick towers of Oslo City Hall in Norway, host city of the secret 1993 Oslo diplomatic channel and venue of the 1994 Nobel Peace Prize ceremony.",
       "prologue_audio": "/audio/lessons/cme_new/lesson_12_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue": "Exhausted by the Intifada and a shifting post-Cold War order, Israeli and Palestinian negotiators met secretly in Norway while public talks stalled. In 1993, Yitzhak Rabin and Yasser Arafat shook hands on the White House lawn, though bitter opposition threatened their fragile accord."
     }
   ],
   "exam_blocks": [

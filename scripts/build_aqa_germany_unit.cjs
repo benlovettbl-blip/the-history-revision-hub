@@ -25,8 +25,8 @@ const PROVENANCE_BY_ASSET = JSON.parse(
 PROVENANCE_BY_ASSET['/images/aqa_germany/atlas/aqa_germany_era_1_imperial_weimar_1890_1929.svg'] = {
   artifact_title: 'Reference Map: From Imperial Germany to the Weimar Republic (1890–1929)',
   date: '2026 (Historical Era: 1890–1929)',
-  creator: 'The History Revision Hub Cartographic Studio (d3-geo / Natural Earth 1:10m Public Domain Vectors)',
-  repository: 'The History Revision Hub Original IP',
+  creator: 'HistoryStep Cartographic Studio (d3-geo / Natural Earth 1:10m Public Domain Vectors)',
+  repository: 'HistoryStep Original IP',
   accession_id: 'aqa_germany_era_1_imperial_weimar_1890_1929.svg',
   rights_status: 'Original Hub Cartographic IP / Natural Earth Public Domain Vectors (Commercial Use Permitted)',
   source_url: 'https://www.naturalearthdata.com/about/terms-of-use/',
@@ -34,8 +34,8 @@ PROVENANCE_BY_ASSET['/images/aqa_germany/atlas/aqa_germany_era_1_imperial_weimar
 PROVENANCE_BY_ASSET['/images/aqa_germany/atlas/aqa_germany_era_2_depression_dictatorship_1929_1934.svg'] = {
   artifact_title: 'Reference Map: Collapse of Weimar Democracy & Hitler’s Consolidation of Dictatorship (1929–1934)',
   date: '2026 (Historical Era: 1929–1934)',
-  creator: 'The History Revision Hub Cartographic Studio (d3-geo / Natural Earth 1:10m Public Domain Vectors)',
-  repository: 'The History Revision Hub Original IP',
+  creator: 'HistoryStep Cartographic Studio (d3-geo / Natural Earth 1:10m Public Domain Vectors)',
+  repository: 'HistoryStep Original IP',
   accession_id: 'aqa_germany_era_2_depression_dictatorship_1929_1934.svg',
   rights_status: 'Original Hub Cartographic IP / Natural Earth Public Domain Vectors (Commercial Use Permitted)',
   source_url: 'https://www.naturalearthdata.com/about/terms-of-use/',
@@ -43,8 +43,8 @@ PROVENANCE_BY_ASSET['/images/aqa_germany/atlas/aqa_germany_era_2_depression_dict
 PROVENANCE_BY_ASSET['/images/aqa_germany/atlas/aqa_germany_era_3_nazi_germany_war_1933_1945.svg'] = {
   artifact_title: 'Reference Map: Police State, Racial Persecution, Total War & German Resistance (1933–1945)',
   date: '2026 (Historical Era: 1933–1945)',
-  creator: 'The History Revision Hub Cartographic Studio (d3-geo / Natural Earth 1:10m Public Domain Vectors)',
-  repository: 'The History Revision Hub Original IP',
+  creator: 'HistoryStep Cartographic Studio (d3-geo / Natural Earth 1:10m Public Domain Vectors)',
+  repository: 'HistoryStep Original IP',
   accession_id: 'aqa_germany_era_3_nazi_germany_war_1933_1945.svg',
   rights_status: 'Original Hub Cartographic IP / Natural Earth Public Domain Vectors (Commercial Use Permitted)',
   source_url: 'https://www.naturalearthdata.com/about/terms-of-use/',
@@ -1157,7 +1157,7 @@ function buildRightsSidecar(lessons) {
     key_stage: 'GCSE (Key Stage 4)',
     exam_board: 'AQA GCSE (9–1) History Paper 1 Section A Option AB (8145/1A/B)',
     legal_notice:
-      'AQA is a registered trademark of AQA Education. Independent educational resource authored by The History Revision Hub — not endorsed by AQA. 100% cleared for commercial multi-school licensing.',
+      'AQA is a registered trademark of AQA Education. Independent educational resource authored by HistoryStep — not endorsed by AQA. 100% cleared for commercial multi-school licensing.',
     total_lessons: 12,
     total_sources: sourcesOut.length,
     sources: sourcesOut,
@@ -1184,7 +1184,7 @@ function main() {
     exam_board: 'AQA GCSE (9–1) History (8145/1A/B)',
     specification_file: 'aqa_8145_germany.json',
     non_endorsement_notice:
-      'AQA is a registered trademark of AQA Education. Independent commercial educational resource authored by The History Revision Hub — not endorsed by AQA.',
+      'AQA is a registered trademark of AQA Education. Independent commercial educational resource authored by HistoryStep — not endorsed by AQA.',
     desc: 'From Kaiser Wilhelm II’s Navy Laws, the 1918 Kiel Mutiny, Weimar’s Constitution, Hyperinflation, and Stresemann’s recovery to the Great Depression, Backstairs Intrigue, Nazi dictatorship, wartime Total War, the Final Solution, and German resistance.',
     icon: 'fa-landmark',
     color: '#991b1b',

@@ -16,7 +16,7 @@
  *   * Key Topic 2: Challenges to Elizabeth at Home and Abroad, 1569–88 (Enquiries 5–8)
  *   * Key Topic 3: Elizabethan Society in the Age of Exploration, 1558–88 (Enquiries 9–12)
  * - Page 28: Master 60-Question Knowledge Retrieval Quiz Back Cover (6 topic cards x 10 questions)
- * - 100% Institutional Neutrality (strictly "The History Revision Hub", zero school names)
+ * - 100% Institutional Neutrality (strictly "HistoryStep", zero school names)
  * - Automated in-browser auto-fit engines:
  *   * autoFitCoverBlurb()
  *   * autoFitCoverEnquiries()
@@ -853,7 +853,7 @@ function buildTextbookHtml(unitData) {
 
           <footer class="page-footer">
             <span class="footer-left">Page ${versoPage} &bull; Early Elizabethan England, 1558–1588</span>
-            <span class="footer-mid">The History Revision Hub &bull; GCSE Master Textbook Standard</span>
+            <span class="footer-mid">HistoryStep &bull; GCSE Master Textbook Standard</span>
             <span class="footer-right">Ref [${num}.1]–[${num}.3]</span>
           </footer>
         </div>
@@ -888,7 +888,7 @@ function buildTextbookHtml(unitData) {
 
           <footer class="page-footer">
             <span class="footer-left">Ref [${num}.4]–[${num}.5]</span>
-            <span class="footer-mid">The History Revision Hub &bull; GCSE Master Textbook Standard</span>
+            <span class="footer-mid">HistoryStep &bull; GCSE Master Textbook Standard</span>
             <span class="footer-right">Early Elizabethan England, 1558–1588 &bull; Page ${rectoPage}</span>
           </footer>
         </div>
@@ -1937,7 +1937,7 @@ function buildTextbookHtml(unitData) {
   =========================================== -->
   <div class="page front-cover" id="page-1" data-page="1">
     <header class="cover-top-masthead">
-      <span class="masthead-title">THE HISTORY REVISION HUB &bull; MASTER CURRICULUM SERIES</span>
+      <span class="masthead-title">HISTORYSTEP &bull; MASTER CURRICULUM SERIES</span>
       <span class="masthead-badge">KEY STAGE 4 &bull; PEARSON EDEXCEL GCSE OPTION B4</span>
     </header>
 
@@ -1981,7 +1981,7 @@ function buildTextbookHtml(unitData) {
 
     <footer class="cover-footer-meta">
       <span>Page 1 &bull; Master Cover</span>
-      <span>The History Revision Hub &bull; GCSE Master Textbook Standard</span>
+      <span>HistoryStep &bull; GCSE Master Textbook Standard</span>
       <span>Directory: Inside Cover (p. 2)</span>
     </footer>
   </div>
@@ -1991,7 +1991,7 @@ function buildTextbookHtml(unitData) {
   =========================================== -->
   <div class="page inside-cover-page" id="page-2" data-page="2">
     <header class="page-running-header">
-      <span class="header-left">THE HISTORY REVISION HUB &bull; MASTER CURRICULUM SERIES</span>
+      <span class="header-left">HISTORYSTEP &bull; MASTER CURRICULUM SERIES</span>
       <span class="header-center">PEARSON EDEXCEL GCSE (9–1) HISTORY &bull; OPTION B4</span>
       <span class="header-right">INSIDE FRONT COVER &bull; PAGE 2</span>
     </header>
@@ -2020,7 +2020,7 @@ function buildTextbookHtml(unitData) {
   =========================================== -->
   <div class="page spine-page" id="page-3" data-page="3">
     <header class="page-running-header">
-      <span class="header-left">THE HISTORY REVISION HUB &bull; MASTER CURRICULUM</span>
+      <span class="header-left">HISTORYSTEP &bull; MASTER CURRICULUM</span>
       <span class="header-center">CHRONOLOGICAL MILESTONE SPINE &bull; 1558–1588</span>
       <span class="header-right">OPTION B4 &bull; PAGE 3</span>
     </header>
@@ -2070,7 +2070,7 @@ function buildTextbookHtml(unitData) {
 
       <footer class="page-footer">
         <span class="footer-left">Page 28 &bull; Master Knowledge Retrieval Quiz</span>
-        <span class="footer-mid">The History Revision Hub &bull; GCSE Master Textbook Standard</span>
+        <span class="footer-mid">HistoryStep &bull; GCSE Master Textbook Standard</span>
         <span class="footer-right">60 Essential Curriculum Questions</span>
       </footer>
     </div>

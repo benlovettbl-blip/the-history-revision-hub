@@ -53,6 +53,7 @@ export const ARCADE_COURSE_DIRECTORY = [
   { id: 'aqa_conflict_asia', title: 'AQA Paper 1B: Conflict & Tension in Asia (1950–1975)', group: 'GCSE', track: 'aqa_gcse' },
   { id: 'aqa_health_people', title: 'AQA Paper 2A: Britain: Health & the People (c1000–Present)', group: 'GCSE', track: 'aqa_gcse' },
   { id: 'aqa_power_people', title: 'AQA Paper 2A: Britain: Power & the People (c1170–Present)', group: 'GCSE', track: 'aqa_gcse' },
+  { id: 'aqa_migration_empires', title: 'AQA Paper 2A: Britain: Migration, Empires & the People (c790–Present)', group: 'GCSE', track: 'aqa_gcse' },
   { id: 'aqa_elizabethan_england', title: 'AQA Paper 2B: Elizabethan England (c1568–1603)', group: 'GCSE', track: 'aqa_gcse' },
   { id: 'aqa_norman_england', title: 'AQA Paper 2B: Norman England (c1066–c1100)', group: 'GCSE', track: 'aqa_gcse' },
   // KS3 Chronological Track

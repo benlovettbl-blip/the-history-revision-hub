@@ -7,7 +7,7 @@ const ROOT = path.resolve(__dirname, '..');
 const OUT_DIR = path.join(ROOT, 'public', 'images', 'aqa_conflict_ww1');
 const PROV_PATH = path.join(ROOT, 'scripts', 'aqa_conflict_ww1_provenance.json');
 const AQA_GERMANY_PROV = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts', 'aqa_germany_provenance.json'), 'utf8'));
-const UA = 'TheHistoryRevisionHub/2.0 (https://historyrevisionhub.co.uk; educational archival curation)';
+const UA = 'TheHistoryRevisionHub/2.0 (https://historystep.co.uk; educational archival curation)';
 
 function get(url) {
   return new Promise((resolve, reject) => {

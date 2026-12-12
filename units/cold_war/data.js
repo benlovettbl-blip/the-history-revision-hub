@@ -464,7 +464,7 @@ export default {
       "enquiryQuestion": "Why did rival ideas turn the USA and USSR into enemies after 1945?",
       "card_image": "/images/gcse_cold_war/tehran_conference_1943.jpg",
       "card_position": "center 25%",
-      "prologue": "In 1945, the defeat of Nazi Germany left two superpowers dominating the globe: capitalist America and communist Russia. Washington championed democracy, free markets, and individual liberty; Moscow demanded classless socialism and state control. Why was genuine, lasting peace between these two irreconcilable political ideologies impossible from the very beginning?",
+      "prologue": "In 1945, the defeat of Nazi Germany stripped away the shared enemy uniting Washington and Moscow, leaving two rival superpowers facing each other across Europe. Championing opposite beliefs in free-market democracy and one-party communism, the wartime partners stood poised for a bitter ideological clash.",
       "do_now": {
         "type": "questions",
         "is_baseline": true,
@@ -2163,7 +2163,7 @@ export default {
       "enquiry_question": "Why did rival ideas turn the USA and USSR into enemies after 1945?",
       "banner_caption": "American and Soviet Officers Embracing at Torgau on Elbe Day (\"East Meets West\", 25 April 1945, U.S. Army Signal Corps): Wartime allies meeting across ruined Germany on the eve of the Cold War ideological divide.",
       "prologue_audio": "/audio/lessons/cold_war/lesson_1_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "causal_pie",
         "live_lab": true,
@@ -2203,7 +2203,7 @@ export default {
       "enquiryQuestion": "Why did wartime allies turn into bitter rivals between Yalta and Potsdam?",
       "card_image": "/images/gcse_cold_war/kt1/cw_l1_banner_cecilienhof_potsdam.jpg",
       "card_position": "center 30%",
-      "prologue": "In early 1945, Churchill, Roosevelt, and Stalin met at Yalta, smiling for cameras as they carved up postwar Europe. But by the Potsdam conference in July, mistrust was toxic. With the American atomic bomb revealed and Soviet armies occupying Poland, the Grand Alliance fractured. How did wartime allies become bitter rivals?",
+      "prologue": "In February 1945, Churchill, Roosevelt, and Stalin posed together at Yalta as wartime allies planning post-war peace. Yet by the Potsdam summit in July, Soviet troops occupied Poland and America had tested the atomic bomb, leaving the Grand Alliance fatally fractured.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
@@ -3901,7 +3901,7 @@ export default {
       "enquiry_question": "Why did wartime allies turn into bitter rivals between Yalta and Potsdam?",
       "banner_caption": "Plenary Session Around the Round Table at Cecilienhof Palace, Potsdam (July 1945): Within five months of Yalta, clashes over Poland, German reparations, and America’s atomic monopoly fractured the Grand Alliance.",
       "prologue_audio": "/audio/lessons/cold_war/lesson_2_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "summit_shift_matrix",
         "live_lab": false,
@@ -3958,7 +3958,7 @@ export default {
       "enquiryQuestion": "How did containment and the Berlin Blockade divide Europe into rival blocs?",
       "card_image": "/images/ks3_cold_war/cw_l3_b4_eisenhower_shape_nato_nara.jpg",
       "card_position": "center center",
-      "prologue": "In 1946, Churchill warned that an 'Iron Curtain' had descended across Europe. In 1948, Stalin severed all road and rail access to West Berlin, attempting to starve the Allied outpost into submission. Western pilots responded with the heroic Berlin Airlift. How did divided Berlin become the Cold War’s dangerous frontline?",
+      "prologue": "In March 1946, Winston Churchill warned in Missouri that an \"iron curtain\" had fallen across Europe as Stalin tightened Soviet grip over the east. Two years later, Stalin severed road and rail routes into West Berlin, testing Western resolve in a dramatic standoff.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
@@ -5790,7 +5790,7 @@ export default {
       "enquiry_question": "How did containment and the Berlin Blockade divide Europe into rival blocs?",
       "banner_caption": "Expanding Tempelhof Runway Under Approaching USAF C-54 Skymaster During the Berlin Airlift (1948, U.S. Air Force): Western airpower supplied 2.5 million West Berliners for 324 days to defeat Stalin’s land blockade.",
       "prologue_audio": "/audio/lessons/cold_war/lesson_3_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "map_and_source",
         "live_lab": false,
@@ -5830,7 +5830,7 @@ export default {
       "enquiryQuestion": "How close did Cuba bring nuclear war in 1962—and how was it avoided?",
       "card_image": "/images/gcse_cold_war/kt2/cw_l6_banner_us_navy_quarantine_1962.jpg",
       "card_position": "center center",
-      "prologue": "In October 1962, American spy planes photographed Soviet nuclear missile sites under construction in Cuba, just ninety miles from Florida. For thirteen terrifying days, President Kennedy and Premier Khrushchev stood on the brink of global nuclear war. How close did humanity come to thermonuclear destruction during the Cuban Missile Crisis?",
+      "prologue": "In October 1962, American spy planes photographed Soviet nuclear missile sites under construction in Cuba, barely ninety miles from Florida. For thirteen tense days, President Kennedy and Premier Khrushchev stood eye to eye on the brink of global nuclear destruction.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
@@ -7670,7 +7670,7 @@ export default {
       "enquiry_question": "How close did Cuba bring nuclear war in 1962—and how was it avoided?",
       "banner_caption": "White House ExComm Deliberations During the Cuban Missile Crisis (29 October 1962, Cecil Stoughton, JFK Library): Thirteen days on the brink of nuclear war at DEFCON 2.",
       "prologue_audio": "/audio/lessons/cold_war/lesson_4_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "living_graph",
         "live_lab": true,
@@ -7719,7 +7719,7 @@ export default {
       "enquiryQuestion": "Why did the Cold War turn into deadly wars in Korea and Vietnam?",
       "card_image": "/images/usa/kt3/usa_l11_b3_ranch_hand_c123_agent_orange_run.jpg",
       "card_position": "center center",
-      "prologue": "Because direct war between nuclear-armed superpowers meant mutually assured destruction, the Cold War was fought through bloody proxy wars in Asia. From the frozen trenches of Korea to the dense jungles of Vietnam, millions of soldiers and civilians died in ideological conflicts. Why did the superpowers fight through Asian battlegrounds?",
+      "prologue": "With direct war between nuclear superpowers threatening mutual destruction, Cold War rivalry erupted through bloody proxy battlegrounds across Asia. From Korea’s frozen 38th Parallel to the jungles of Vietnam, millions of soldiers and civilians were drawn into bitter ideological conflict.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
@@ -9545,7 +9545,7 @@ export default {
       "enquiry_question": "Why did the Cold War turn into deadly wars in Korea and Vietnam?",
       "banner_caption": "U.S. Army UH-1 Huey Helicopters Lifting Off Over Lai Khe, South Vietnam (1967, U.S. Army): Superpower containment turned hot across Cold War battlefields in Korea and Vietnam.",
       "prologue_audio": "/audio/lessons/cold_war/lesson_5_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "map_and_source",
         "live_lab": false,
@@ -9585,7 +9585,7 @@ export default {
       "enquiryQuestion": "Why did Soviet rule in Eastern Europe—and the USSR itself—collapse by 1991?",
       "card_image": "/images/gcse_cold_war/kt3/cw_l12_banner_brandenburg_gate_wall_1989.jpg",
       "card_position": "center 25%",
-      "prologue": "By the 1980s, Soviet economic stagnation and citizen unrest undermined the Eastern Bloc. Soviet leader Mikhail Gorbachev introduced reforms of openness and restructuring, but in November 1989, ecstatic crowds dismantled the Berlin Wall. Within two years, the Soviet Union collapsed. Why did the mighty Soviet empire fall so rapidly?",
+      "prologue": "By the 1980s, empty Soviet shop shelves, a ruinous arms race, and rising citizen unrest had hollowed out Moscow’s Eastern Bloc empire. When Mikhail Gorbachev launched sweeping reforms, ecstatic crowds tore open the Berlin Wall in 1989 and the Soviet Union vanished within two years.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
@@ -11276,7 +11276,7 @@ export default {
       "enquiry_question": "Why did Soviet rule in Eastern Europe—and the USSR itself—collapse by 1991?",
       "banner_caption": "Crowds Gathered Beside the Breached Berlin Wall at Potsdamer Platz (November 1989, U.S. Department of Defense): People power and Gorbachev’s reforms brought down the Iron Curtain peacefully.",
       "prologue_audio": "/audio/lessons/cold_war/lesson_6_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "weighing_pyramid",
         "live_lab": true,
@@ -11300,7 +11300,7 @@ export default {
       "enquiryQuestion": "Why do historians argue the ‘Cold War’ was never truly cold outside Europe?",
       "card_image": "/images/gcse_cold_war/kt3/cw_l9_b2_apollo_soyuz_docked_1975.jpg",
       "card_position": "center 40%",
-      "prologue": "Between 1945 and 1991, the Cold War shaped global politics, espionage, nuclear weapons, and space exploration. While the superpowers never launched atomic missiles directly at each other, millions died in proxy conflicts and lived under authoritarian terror. Was the Cold War ever truly 'cold', or a global conflict in disguise?",
+      "prologue": "Between 1945 and 1991, nuclear deterrence kept rival tank crews from firing a single shot across Europe’s borders. Yet beyond Western capitals, superpower interference fuelled devastating proxy wars across four continents that left over twenty million people dead.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
@@ -13003,7 +13003,7 @@ export default {
       "enquiry_question": "Why do historians argue the ‘Cold War’ was never truly cold outside Europe?",
       "banner_caption": "Operation Crossroads \"Baker\" Atomic Detonation at Bikini Atoll (25 July 1946, Joint Task Force One): Nuclear terror kept Europe frozen in a \"Long Peace\" while proxy wars raged across four continents.",
       "prologue_audio": "/audio/lessons/cold_war/lesson_7_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "spine_mode": "thematic",
       "workbook_recto": {
         "archetype": "historiography_spectrum",

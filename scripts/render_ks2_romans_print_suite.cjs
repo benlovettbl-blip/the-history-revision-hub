@@ -1,7 +1,7 @@
 /**
  * scripts/render_ks2_romans_print_suite.cjs
  *
- * THE HISTORY REVISION HUB — COMPLETE PRINT REPROGRAPHICS COMPILER FOR KS2 ROMANS IN BRITAIN
+ * HISTORYSTEP — COMPLETE PRINT REPROGRAPHICS COMPILER FOR KS2 ROMANS IN BRITAIN
  * Dynamically compiles 100% synchronized HTML & PDF print editions from canonical data/ks2_romans.json:
  *   1. 12-Page Master Classroom Textbook (Single Wide-Margin Column, 3 Folded A3 Sheets)
  *   2. 6 × 2-Page A4 Primary Enquiry Worksheets (L01–L06)
@@ -220,7 +220,7 @@ function buildTextbookHtml(unitData) {
           ${blocksHtml}
         </div>
         <div class="tb-foot">
-          <span>The History Revision Hub • Key Stage 2 Classroom Textbook</span>
+          <span>HistoryStep • Key Stage 2 Classroom Textbook</span>
           <span class="tb-pg-badge">Page ${pNum} of 12</span>
         </div>
       </div>`;
@@ -348,7 +348,7 @@ function buildTextbookHtml(unitData) {
   <!-- PAGE 1: MASTER FRONT COVER -->
   <div class="tb-page" id="page-1">
     <div style="text-align:center; border-bottom:2px solid #7c2d12; padding-bottom:2.5mm;">
-      <div style="font-size:7.6pt; font-weight:800; letter-spacing:0.12em; color:#7c2d12; text-transform:uppercase;">The History Revision Hub • Key Stage 2 Disciplinary Classroom Textbook</div>
+      <div style="font-size:7.6pt; font-weight:800; letter-spacing:0.12em; color:#7c2d12; text-transform:uppercase;">HistoryStep • Key Stage 2 Disciplinary Classroom Textbook</div>
     </div>
     <div style="background:linear-gradient(135deg,#451a03 0%,#7c2d12 60%,#9a3412 100%); color:#fff; border-radius:8px; padding:5mm 6mm; text-align:center; border:2px solid #f59e0b;">
       <div style="display:inline-block; background:#f59e0b; color:#0f172a; font-size:7.5pt; font-weight:900; padding:2px 10px; border-radius:12px; text-transform:uppercase; letter-spacing:0.08em;">55 BC – AD 410 • Key Stage 2 Primary History</div>
@@ -379,7 +379,7 @@ function buildTextbookHtml(unitData) {
         .join('')}
     </div>
     <div class="tb-foot">
-      <span>The History Revision Hub • Institutional Neutrality Edition</span>
+      <span>HistoryStep • Institutional Neutrality Edition</span>
       <span class="tb-pg-badge">Page 1 of 12</span>
     </div>
   </div>
@@ -409,7 +409,7 @@ function buildTextbookHtml(unitData) {
         .join('')}
     </div>
     <div class="tb-foot">
-      <span>The History Revision Hub • Key Stage 2 Classroom Textbook</span>
+      <span>HistoryStep • Key Stage 2 Classroom Textbook</span>
       <span class="tb-pg-badge">Page 2 of 12</span>
     </div>
   </div>
@@ -438,7 +438,7 @@ function buildTextbookHtml(unitData) {
       ).join('')}
     </div>
     <div class="tb-foot">
-      <span>The History Revision Hub • Key Stage 2 Classroom Textbook</span>
+      <span>HistoryStep • Key Stage 2 Classroom Textbook</span>
       <span class="tb-pg-badge">Page 3 of 12</span>
     </div>
   </div>
@@ -459,7 +459,7 @@ function buildTextbookHtml(unitData) {
       ${quizCardsHtml}
     </div>
     <div class="tb-foot">
-      <span>The History Revision Hub • Key Stage 2 Classroom Textbook</span>
+      <span>HistoryStep • Key Stage 2 Classroom Textbook</span>
       <span class="tb-pg-badge">Page 10 of 12</span>
     </div>
   </div>
@@ -474,7 +474,7 @@ function buildTextbookHtml(unitData) {
       ${vocabHtml}
     </div>
     <div class="tb-foot">
-      <span>The History Revision Hub • Key Stage 2 Classroom Textbook</span>
+      <span>HistoryStep • Key Stage 2 Classroom Textbook</span>
       <span class="tb-pg-badge">Page 11 of 12</span>
     </div>
   </div>
@@ -498,7 +498,7 @@ function buildTextbookHtml(unitData) {
       </div>
     </div>
     <div class="tb-foot">
-      <span>The History Revision Hub • 100% Commercially Cleared Primary Curriculum</span>
+      <span>HistoryStep • 100% Commercially Cleared Primary Curriculum</span>
       <span class="tb-pg-badge">Page 12 of 12</span>
     </div>
   </div>
@@ -593,7 +593,7 @@ function buildMasterWorkbookHtml(unitData) {
   <!-- PAGE 1: WORKBOOK FRONT COVER -->
   <div class="wb-page">
     <div style="background:linear-gradient(135deg,#451a03 0%,#7c2d12 100%); color:#fff; padding:5mm 6mm; border-radius:8px; text-align:center; border:2px solid #f59e0b;">
-      <div style="font-size:7.5pt; font-weight:800; color:#fde68a; text-transform:uppercase; letter-spacing:0.1em;">The History Revision Hub • <span data-department-name="The History Department"><span class="school-brand-target">The History Department</span></span> • KS2 Pupil Workbook</div>
+      <div style="font-size:7.5pt; font-weight:800; color:#fde68a; text-transform:uppercase; letter-spacing:0.1em;">HistoryStep • <span data-department-name="The History Department"><span class="school-brand-target">The History Department</span></span> • KS2 Pupil Workbook</div>
       <h1 style="font-family:'Cinzel',serif; font-size:19pt; font-weight:900; margin:2mm 0;">THE ROMANS IN BRITAIN</h1>
       <div style="font-family:'Lora',serif; font-style:italic; font-size:10pt; color:#ffedd5;">“How did the Roman Empire conquer Britain and change life on our island forever?”</div>
     </div>
@@ -634,7 +634,7 @@ function buildMasterWorkbookHtml(unitData) {
       <img src="${mapImg}" alt="Map of Roman Britain" style="max-height:192mm; max-width:100%; object-fit:contain;" />
     </div>
     <div class="ws-foot">
-      <span>The History Revision Hub • Key Stage 2 Master Pupil Workbook</span>
+      <span>HistoryStep • Key Stage 2 Master Pupil Workbook</span>
       <span class="ws-pg">Page 2 of 16</span>
     </div>
   </div>
@@ -677,7 +677,7 @@ function buildMasterWorkbookHtml(unitData) {
     </div>
 
     <div class="ws-foot">
-      <span>The History Revision Hub • Key Stage 2 Master Pupil Workbook</span>
+      <span>HistoryStep • Key Stage 2 Master Pupil Workbook</span>
       <span class="ws-pg">Page 15 of 16</span>
     </div>
   </div>
@@ -686,7 +686,7 @@ function buildMasterWorkbookHtml(unitData) {
   <div class="wb-page">
     <div style="flex:1; border:4px double #b45309; border-radius:10px; padding:10mm; background:#fdfbf7; display:flex; flex-direction:column; justify-content:space-between; text-align:center;">
       <div>
-        <div style="font-size:8.5pt; font-weight:800; color:#7c2d12; letter-spacing:0.12em; text-transform:uppercase;">The History Revision Hub • Key Stage 2 Primary History</div>
+        <div style="font-size:8.5pt; font-weight:800; color:#7c2d12; letter-spacing:0.12em; text-transform:uppercase;">HistoryStep • Key Stage 2 Primary History</div>
         <h1 style="font-family:'Cinzel',serif; font-size:22pt; color:#451a03; margin:4mm 0 2mm;">JUNIOR HISTORIAN AWARD</h1>
         <div style="font-family:'Lora',serif; font-style:italic; font-size:11pt; color:#92400e;">The Romans in Britain (55 BC – AD 410)</div>
       </div>
@@ -711,7 +711,7 @@ function buildMasterWorkbookHtml(unitData) {
       </div>
     </div>
     <div class="ws-foot" style="margin-top:3mm;">
-      <span>The History Revision Hub • Key Stage 2 Master Pupil Workbook</span>
+      <span>HistoryStep • Key Stage 2 Master Pupil Workbook</span>
       <span class="ws-pg">Page 16 of 16</span>
     </div>
   </div>
@@ -802,7 +802,7 @@ function buildRetrievalCompanionHtml(unitData) {
   <!-- PAGE 1: COVER & SCORE LEDGER -->
   <div class="rc-page">
     <div style="background:linear-gradient(135deg,#451a03 0%,#7c2d12 100%); color:#fff; padding:5mm 6mm; border-radius:8px; border-bottom:3px solid #f59e0b;">
-      <div style="font-size:7.4pt; font-weight:800; color:#fde68a; text-transform:uppercase;">The History Revision Hub • Spaced Retrieval &amp; Homework Companion</div>
+      <div style="font-size:7.4pt; font-weight:800; color:#fde68a; text-transform:uppercase;">HistoryStep • Spaced Retrieval &amp; Homework Companion</div>
       <h1 style="font-family:'Cinzel',serif; font-size:17pt; margin:1.5mm 0;">THE ROMANS IN BRITAIN (24 CORE QUESTIONS)</h1>
       <div style="font-family:'Lora',serif; font-style:italic; font-size:9.2pt; color:#ffedd5;">Low-Stakes Memory Practice Across Enquiries 1 to 6 • Key Stage 2</div>
     </div>
@@ -882,7 +882,7 @@ function buildRetrievalCompanionHtml(unitData) {
       </div>
     </div>
     <div class="rc-foot">
-      <span>The History Revision Hub • Key Stage 2 Retrieval Companion</span>
+      <span>HistoryStep • Key Stage 2 Retrieval Companion</span>
       <span>Page 4 of 4</span>
     </div>
   </div>
@@ -937,7 +937,7 @@ function buildSchemeOfWorkHtml(unitData) {
           .join('')}
       </div>
       <div class="sow-foot">
-        <span>The History Revision Hub • Walk-In Primary Teacher Guide</span>
+        <span>HistoryStep • Walk-In Primary Teacher Guide</span>
         <span class="sow-pill">Page ${pgNum} of 6</span>
       </div>
     </div>`;
@@ -1007,7 +1007,7 @@ function buildSchemeOfWorkHtml(unitData) {
     </div>
 
     <div class="sow-foot">
-      <span>The History Revision Hub • Walk-In Primary Teacher Guide</span>
+      <span>HistoryStep • Walk-In Primary Teacher Guide</span>
       <span class="sow-pill">Page 1 of 6</span>
     </div>
   </div>
@@ -1044,7 +1044,7 @@ function buildSchemeOfWorkHtml(unitData) {
       </tbody>
     </table>
     <div class="sow-foot">
-      <span>The History Revision Hub • Walk-In Primary Teacher Guide</span>
+      <span>HistoryStep • Walk-In Primary Teacher Guide</span>
       <span class="sow-pill">Page 2 of 6</span>
     </div>
   </div>
@@ -1077,11 +1077,11 @@ function buildSchemeOfWorkHtml(unitData) {
       </div>
       <div class="panel" style="border-left-color:#15803d; background:#f0fdf4;">
         <h3>Commercial Copyright &amp; Provenance Assurance</h3>
-        <p>Every visual plate and primary text extract in <em>The Romans in Britain</em> has been audited against Wikimedia Commons metadata and UK CDPA 1988 rules (strictly Public Domain, CC0, CC BY, CC BY-SA with attribution, out-of-copyright translations, and original History Revision Hub Cartography). Full accession credits appear in <code>ks2_romans_source_bibliography.pdf</code>.</p>
+        <p>Every visual plate and primary text extract in <em>The Romans in Britain</em> has been audited against Wikimedia Commons metadata and UK CDPA 1988 rules (strictly Public Domain, CC0, CC BY, CC BY-SA with attribution, out-of-copyright translations, and original HistoryStep Cartography). Full accession credits appear in <code>ks2_romans_source_bibliography.pdf</code>.</p>
       </div>
     </div>
     <div class="sow-foot">
-      <span>The History Revision Hub • Walk-In Primary Teacher Guide</span>
+      <span>HistoryStep • Walk-In Primary Teacher Guide</span>
       <span class="sow-pill">Page 6 of 6</span>
     </div>
   </div>
@@ -1124,7 +1124,7 @@ function buildBibliographyHtml(rightsUnit) {
 </head>
 <body>
   <div class="hdr">
-    <div style="font-size:7pt;font-weight:700;color:#fde68a;text-transform:uppercase;">The History Revision Hub • Commercial Rights &amp; Provenance Register</div>
+    <div style="font-size:7pt;font-weight:700;color:#fde68a;text-transform:uppercase;">HistoryStep • Commercial Rights &amp; Provenance Register</div>
     <h1>KS2: The Romans in Britain (55 BC–AD 410) — Source &amp; Licence Bibliography</h1>
     <div style="font-size:8pt;color:#ffedd5;">100% Commercially Cleared Assets (Public Domain, CC0 1.0, CC BY, CC BY-SA &amp; Original Studio Cartography • Zero NC/ND Licences)</div>
   </div>

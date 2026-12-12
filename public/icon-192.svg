@@ -1,19 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
   <defs>
-    <linearGradient id="hubGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="hsBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#1e3a8a"/>
-      <stop offset="100%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#0b132b"/>
     </linearGradient>
-    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#fbbf24"/>
-      <stop offset="100%" stop-color="#d97706"/>
+    <linearGradient id="hsGold" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d97706"/>
+      <stop offset="55%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#fef08a"/>
     </linearGradient>
   </defs>
-  <rect width="192" height="192" rx="36" fill="url(#hubGrad)"/>
-  <rect x="6" y="6" width="180" height="180" rx="30" fill="none" stroke="url(#goldGrad)" stroke-width="3" opacity="0.6"/>
-  <!-- Graduation Cap / History Hub Icon -->
-  <path d="M96 42 L162 76 L96 110 L30 76 Z" fill="url(#goldGrad)"/>
-  <path d="M52 92 L52 126 C52 142 72 152 96 152 C120 152 140 142 140 126 L140 92 L96 114 Z" fill="#ffffff" opacity="0.92"/>
-  <path d="M162 76 L162 128 C162 131 159 133 156 133 C153 133 150 131 150 128 L150 82 Z" fill="#fbbf24"/>
-  <circle cx="150" cy="134" r="5" fill="#fbbf24"/>
+  <rect width="192" height="192" rx="40" fill="url(#hsBg)"/>
+  <!-- Open Study Book -->
+  <path d="M28 134 L28 60 C52 60 76 66 92 78 L92 150 C76 138 52 134 28 134 Z" fill="#ffffff"/>
+  <path d="M164 134 L164 60 C140 60 116 66 100 78 L100 150 C116 138 140 134 164 134 Z" fill="#e2e8f0"/>
+  <!-- Study Page Lines -->
+  <rect x="42" y="80" width="34" height="6" rx="3" fill="#94a3b8" opacity="0.58"/>
+  <rect x="42" y="96" width="28" height="6" rx="3" fill="#94a3b8" opacity="0.58"/>
+  <rect x="42" y="112" width="20" height="6" rx="3" fill="#94a3b8" opacity="0.58"/>
+  <!-- Book Spine Shadow -->
+  <rect x="92" y="78" width="8" height="72" fill="#0f172a" opacity="0.22"/>
+  <!-- 4 Ascending Gold Steps (Chronological Progression) -->
+  <path d="M62 128 L86 128 L86 108 L110 108 L110 88 L134 88 L134 68 L156 68 L156 84 L150 84 L150 104 L126 104 L126 124 L102 124 L102 144 L62 144 Z" fill="url(#hsGold)"/>
 </svg>

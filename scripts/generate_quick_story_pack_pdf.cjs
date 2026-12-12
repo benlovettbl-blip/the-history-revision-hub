@@ -229,7 +229,7 @@ function buildBookletHtml(unitId, unitTitle, dateRange, lessons) {
         </footer>
 
         <div class="page-folio">
-          <span>The History Revision Hub • ${escHtml(unitTitle)}</span>
+          <span>HistoryStep • ${escHtml(unitTitle)}</span>
           <span>Page ${pageNum}</span>
         </div>
       </section>`;
@@ -315,7 +315,7 @@ function buildBookletHtml(unitId, unitTitle, dateRange, lessons) {
             .join('')}
         </div>
         <div class="page-folio">
-          <span>The History Revision Hub • ${escHtml(unitTitle)}</span>
+          <span>HistoryStep • ${escHtml(unitTitle)}</span>
           <span>Page ${pageNum}</span>
         </div>
       </section>`;
@@ -337,7 +337,7 @@ function buildBookletHtml(unitId, unitTitle, dateRange, lessons) {
           ${Array.from({ length: 24 }, () => `<div style="border-bottom:1px solid #94a3b8; height:9.5mm;"></div>`).join('')}
         </div>
         <div class="page-folio">
-          <span>The History Revision Hub • ${escHtml(unitTitle)}</span>
+          <span>HistoryStep • ${escHtml(unitTitle)}</span>
           <span>Page ${pageNum}</span>
         </div>
       </section>`;
@@ -598,7 +598,7 @@ function buildBookletHtml(unitId, unitTitle, dateRange, lessons) {
   <section class="a4-page cover-page">
     <div style="display:flex; flex-direction:column; gap:${isMegaUnit ? '7px' : '13px'}; flex:1;">
       <div class="cover-top">
-        <div class="cover-brand">The History Revision Hub • <span class="school-brand-target">The History Department</span></div>
+        <div class="cover-brand">HistoryStep • <span class="school-brand-target">The History Department</span></div>
         <h1 class="cover-title"${unitTitle.length > 52 && !isMegaUnit ? ' style="font-size:21.5pt;"' : ''}>${escHtml(unitTitle)}</h1>
         <div class="cover-sub">Quick Story Revision Pack • Listen &amp; Fill-In Booklet</div>
       </div>
@@ -618,7 +618,7 @@ function buildBookletHtml(unitId, unitTitle, dateRange, lessons) {
         <div class="step-card-cover">
           <div class="step-num-pill">1</div>
           <h3>Listen</h3>
-          <p>Open <strong>Quick Story</strong> on <strong>historyrevisionhub.co.uk</strong> and press <strong>Listen</strong>.</p>
+          <p>Open <strong>Quick Story</strong> on <strong>historystep.co.uk</strong> and press <strong>Listen</strong>.</p>
         </div>
         <div class="step-card-cover">
           <div class="step-num-pill">2</div>
@@ -644,7 +644,7 @@ function buildBookletHtml(unitId, unitTitle, dateRange, lessons) {
       </div>
     </div>
     <div class="page-folio">
-      <span>The History Revision Hub • Saddle-Stitch A3 Folded Edition (${backCoverPageNum} Pages)</span>
+      <span>HistoryStep • Saddle-Stitch A3 Folded Edition (${backCoverPageNum} Pages)</span>
       <span>Page 1</span>
     </div>
   </section>
@@ -695,12 +695,12 @@ function buildBookletHtml(unitId, unitTitle, dateRange, lessons) {
       </table>
       <div class="back-footer-box">
         <strong>Free Studio Audio &amp; Interactive Step-by-Step Player:</strong><br/>
-        Scan or visit <strong>historyrevisionhub.co.uk</strong> → Open <strong>${escHtml(unitTitle)}</strong> → Tap <strong>Quick Story → Listen</strong>.<br/>
+        Scan or visit <strong>historystep.co.uk</strong> → Open <strong>${escHtml(unitTitle)}</strong> → Tap <strong>Quick Story → Listen</strong>.<br/>
         <span style="color:#475569; font-size:7.8pt;">Zero AI Imagery • Authentic Archival Sources &amp; Bare-Bones Word Diagrams</span>
       </div>
     </div>
     <div class="page-folio">
-      <span>The History Revision Hub • Independent Commercial Curriculum Resource</span>
+      <span>HistoryStep • Independent Commercial Curriculum Resource</span>
       <span>Page ${backCoverPageNum}</span>
     </div>
   </section>

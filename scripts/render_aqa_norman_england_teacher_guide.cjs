@@ -92,7 +92,7 @@ function buildBibliographyHtml(rightsData) {
       <h1><span class="school-brand-target">The History Department</span> &bull; Commercial Visual &amp; Source Provenance Register</h1>
       <div class="sub">AQA GCSE (9–1) History Paper 2 Section B (8145/2B/A): Norman England, c1066–c1100 &bull; ${rightsData.total_sources} Verified Assets (Zero AI Imagery)</div>
     </div>
-    <div style="text-align:right;font-size:7pt;font-weight:700;color:#334155;">The History Revision Hub<br>historyrevisionhub.co.uk</div>
+    <div style="text-align:right;font-size:7pt;font-weight:700;color:#334155;">HistoryStep<br>historystep.co.uk</div>
   </div>
   <table>
     <thead>

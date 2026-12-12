@@ -1,8 +1,8 @@
 {
   "id": "/?source=pwa",
-  "name": "The History Revision Hub",
-  "short_name": "History Hub",
-  "description": "Interactive KS2, KS3 & Pearson Edexcel GCSE History learning, studio audio read-alouds, primary source enquiries, and spaced-retrieval revision.",
+  "name": "HistoryStep",
+  "short_name": "HistoryStep",
+  "description": "Interactive UK KS2, KS3 & GCSE History learning (Edexcel, AQA & OCR), studio audio read-alouds, primary source enquiries, and spaced-retrieval revision.",
   "start_url": "/?source=pwa",
   "scope": "/",
   "display": "standalone",

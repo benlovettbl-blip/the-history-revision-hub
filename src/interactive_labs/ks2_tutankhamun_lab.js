@@ -64,7 +64,7 @@ const STEPS = [
 const KV62_PROLOGUE = [
   {
     voClip: 'kv62_pro_1',
-    credit: 'THE HISTORY REVISION HUB PRESENTS • VALLEY OF THE KINGS, 4 NOV 1922',
+    credit: 'HISTORYSTEP PRESENTS • VALLEY OF THE KINGS, 4 NOV 1922',
     heading: 'A Step Under the Desert Rubble',
     img: ASSETS.valleyCliffs,
     alt: 'Limestone cliffs of the Valley of the Kings near Luxor',
@@ -765,7 +765,7 @@ export function mountKs2TutankhamunLab(container, opts = {}, legacyCtx = {}) {
   @media print { .no-print { display: none; } body { background: #fff; padding: 0; } }
 </style></head><body>
   <div class="cert">
-    <div class="kicker">The History Revision Hub • Key Stage 2 Ancient Egypt (1323 BC and November 1922)</div>
+    <div class="kicker">HistoryStep • Key Stage 2 Ancient Egypt (1323 BC and November 1922)</div>
     <div style="font-size:44px;margin:8px 0;">☥</div>
     <h1>KV62 Field Egyptologist Certificate</h1>
     <p class="sub">Awarded for methodical archaeological conservation and hieroglyphic analysis in <em>Candlelight in the Valley: Opening Tomb KV62</em></p>
@@ -1068,7 +1068,7 @@ export function mountKs2TutankhamunLab(container, opts = {}, legacyCtx = {}) {
 
           <div class="ks2lab-cover-info">
             <div>
-              ${renderEscapeCoverSealHTML('THE HISTORY REVISION HUB • OFFICIAL ESCAPE LAB')}
+              ${renderEscapeCoverSealHTML('HISTORYSTEP • OFFICIAL ESCAPE LAB')}
               <div class="ks2lab-kicker">🕯️ VOICED KS2 EGYPTOLOGY ESCAPE LAB • NOVEMBER 1922</div>
               <h2 class="ks2lab-hero-title">Candlelight in the Valley: Opening Tomb KV62</h2>
               <p class="ks2lab-hero-sub">
@@ -1100,7 +1100,7 @@ export function mountKs2TutankhamunLab(container, opts = {}, legacyCtx = {}) {
       const slide = KV62_PROLOGUE[idx] || KV62_PROLOGUE[0];
       const isLast = idx >= KV62_PROLOGUE.length - 1;
       return renderAtmosphericCinemaHTML({
-        topLeftLabel: 'THE HISTORY REVISION HUB • VALLEY OF THE KINGS ARCHIVE CINEMA',
+        topLeftLabel: 'HISTORYSTEP • VALLEY OF THE KINGS ARCHIVE CINEMA',
         topRightLabel: `SCENE ${idx + 1} OF ${KV62_PROLOGUE.length} • 🎙️ STUDIO VOICEOVER`,
         slideIndex: idx,
         totalSlides: KV62_PROLOGUE.length,
@@ -1130,7 +1130,7 @@ export function mountKs2TutankhamunLab(container, opts = {}, legacyCtx = {}) {
       const slide = KV62_EPILOGUE[idx] || KV62_EPILOGUE[0];
       const isLast = idx >= KV62_EPILOGUE.length - 1;
       return renderAtmosphericCinemaHTML({
-        topLeftLabel: 'THE HISTORY REVISION HUB • TOMB KV62 CINEMATIC ENDING',
+        topLeftLabel: 'HISTORYSTEP • TOMB KV62 CINEMATIC ENDING',
         topRightLabel: `FINALE ${idx + 1} OF ${KV62_EPILOGUE.length} • 🎙️ STUDIO VOICEOVER`,
         slideIndex: idx,
         totalSlides: KV62_EPILOGUE.length,
@@ -1464,7 +1464,7 @@ export function mountKs2TutankhamunLab(container, opts = {}, legacyCtx = {}) {
             ? `
           <div class="ks2lab-cert-banner">
             <div>
-              <div class="ks2lab-kicker" style="color:#fde047;">🏅 VALLEY OF THE KINGS EXPEDITION • THE HISTORY REVISION HUB</div>
+              <div class="ks2lab-kicker" style="color:#fde047;">🏅 VALLEY OF THE KINGS EXPEDITION • HISTORYSTEP</div>
               <h3 class="ks2lab-card-title" style="font-size:1.35rem;">KV62 Field Egyptologist Certificate Unlocked!</h3>
               <div class="ks2lab-cert-pillars">
                 <span class="ks2lab-cert-pill">✓ 4 Nov 1922 Steps and Seal</span>

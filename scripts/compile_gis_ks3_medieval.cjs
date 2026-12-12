@@ -1005,8 +1005,8 @@ function buildMed7MapL1() {
       artifact_title:
         'Reference Map: The 1066 Crisis — Rival Invasions, Stamford Bridge & The Battle of Hastings, Sept–Oct 1066 (KS3 Historical GIS Atlas)',
       date: 'Sept–Oct 1066 (2026 Digital GIS Edition)',
-      creator: 'The History Revision Hub Cartographic Studio (d3-geo / Natural Earth GIS Vectors)',
-      repository: 'The History Revision Hub Original Cartographic Archive',
+      creator: 'HistoryStep Cartographic Studio (d3-geo / Natural Earth GIS Vectors)',
+      repository: 'HistoryStep Original Cartographic Archive',
       accession_id: 'HRH-GIS-KS3MED7-L1-1066',
       rights_status: 'Original Hub Cartographic IP (Public Domain Natural Earth GIS Vectors)',
       rights_tier: 'Original Hub Cartographic IP (Public Domain Natural Earth GIS Vectors)',
@@ -1382,8 +1382,8 @@ function buildMed7MapL2() {
       artifact_title:
         'Reference Map: Norman Control — Castles, The Harrying of the North & The Domesday Book, 1066–1086 (KS3 Historical GIS Atlas)',
       date: '1066–1086 (2026 Digital GIS Edition)',
-      creator: 'The History Revision Hub Cartographic Studio (d3-geo / Natural Earth GIS Vectors)',
-      repository: 'The History Revision Hub Original Cartographic Archive',
+      creator: 'HistoryStep Cartographic Studio (d3-geo / Natural Earth GIS Vectors)',
+      repository: 'HistoryStep Original Cartographic Archive',
       accession_id: 'HRH-GIS-KS3MED7-L2-1086',
       rights_status: 'Original Hub Cartographic IP (Public Domain Natural Earth GIS Vectors)',
       rights_tier: 'Original Hub Cartographic IP (Public Domain Natural Earth GIS Vectors)',
@@ -1870,8 +1870,8 @@ function buildMed7MapL5() {
       artifact_title:
         'Reference Map: Plague & Rebellion — Arrival of the Black Death (1348) & The Peasants’ Revolt (1381) (KS3 Historical GIS Atlas)',
       date: '1348–1381 (2026 Digital GIS Edition)',
-      creator: 'The History Revision Hub Cartographic Studio (d3-geo / Natural Earth GIS Vectors)',
-      repository: 'The History Revision Hub Original Cartographic Archive',
+      creator: 'HistoryStep Cartographic Studio (d3-geo / Natural Earth GIS Vectors)',
+      repository: 'HistoryStep Original Cartographic Archive',
       accession_id: 'HRH-GIS-KS3MED7-L5-1381',
       rights_status: 'Original Hub Cartographic IP (Public Domain Natural Earth GIS Vectors)',
       rights_tier: 'Original Hub Cartographic IP (Public Domain Natural Earth GIS Vectors)',

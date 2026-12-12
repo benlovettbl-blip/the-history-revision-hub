@@ -1,6 +1,6 @@
 /**
  * Unit-Specific Museum Exhibition Archives & Ethical Guardrails
- * The History Revision Hub (historyrevisionhub.co.uk)
+ * HistoryStep (historystep.co.uk)
  *
  * Active Exhibition Units:
  *  - medieval_england (Medieval Realms, KS3)

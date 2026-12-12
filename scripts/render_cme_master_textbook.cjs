@@ -1,5 +1,5 @@
 /**
- * History Revision Hub — Conflict in the Middle East Master Textbook Runner
+ * HistoryStep — Conflict in the Middle East Master Textbook Runner
  *
  * Unified CLI runner for compiling Conflict in the Middle East (1945–1995) Master Textbooks
  * (Key Topics 1, 2, and 3) using the standard balanced layout engine, in-memory auto-calibration,

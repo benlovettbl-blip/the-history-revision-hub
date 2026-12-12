@@ -1602,7 +1602,10 @@ window.UNIT_DATA = {
           }
         ]
       },
-      "extra_videos": []
+      "extra_videos": [],
+      "prologue": "As the 1920s opened, American cities hummed with cheap electricity, expanding factories, and an appetite for newly affordable goods. Yet beneath this surging industrial wealth, deep divisions quickly emerged over who shared the rewards and which communities were left behind.",
+      "prologue_audio": "/audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l01_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "aqa_america_opportunity_l02",
@@ -2941,7 +2944,10 @@ window.UNIT_DATA = {
           }
         ]
       },
-      "extra_videos": []
+      "extra_videos": [],
+      "prologue": "In post-war American cities, rising wages and shorter working hours gave millions of young people spare cash and free evenings for the first time. As jazz halls, radios, and Hollywood cinemas transformed daily leisure, fierce clashes erupted over freedom, race, and women’s changing lives.",
+      "prologue_audio": "/audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l02_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "aqa_america_opportunity_l03",
@@ -4166,7 +4172,10 @@ window.UNIT_DATA = {
           }
         ]
       },
-      "extra_videos": []
+      "extra_videos": [],
+      "prologue": "In January 1920, the 18th Amendment outlawed the manufacture, sale, and transport of alcohol across the entire United States. Moral campaigners hailed a triumphant new era of clean living, yet millions of defiant citizens soon tested whether federal law could ever govern private thirst.",
+      "prologue_audio": "/audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l03_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "aqa_america_opportunity_l04",
@@ -5499,7 +5508,10 @@ window.UNIT_DATA = {
           }
         ]
       },
-      "extra_videos": []
+      "extra_videos": [],
+      "prologue": "After 1917, wartime fears of foreign radicalism collided with strikes and anarchist parcel bombs across an unsettled United States. In a nation proud of welcoming newcomers, suspicion of outsiders and racial hatred threatened to close America’s open door from within.",
+      "prologue_audio": "/audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l04_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "aqa_america_opportunity_l05",
@@ -6842,7 +6854,10 @@ window.UNIT_DATA = {
           }
         ]
       },
-      "extra_videos": []
+      "extra_videos": [],
+      "prologue": "By autumn 1929, over a million Americans were chasing quick fortunes on New York’s booming Wall Street stock market with borrowed money. Beneath that glittering confidence lay fragile household debt and unsold goods, waiting for one spark of panic to topple the entire economy.",
+      "prologue_audio": "/audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l05_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "aqa_america_opportunity_l06",
@@ -8046,7 +8061,10 @@ window.UNIT_DATA = {
           }
         ]
       },
-      "extra_videos": []
+      "extra_videos": [],
+      "prologue": "On 4 March 1933, Franklin Roosevelt took the presidential oath over a paralysed nation of closed banks and desperate breadlines. Promising bold action where caution had failed, he gambled Washington’s power on an unprecedented emergency rescue that would test the limits of federal government.",
+      "prologue_audio": "/audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l06_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "aqa_america_opportunity_l07",
@@ -9371,7 +9389,10 @@ window.UNIT_DATA = {
           }
         ]
       },
-      "extra_videos": []
+      "extra_videos": [],
+      "prologue": "By the mid-1930s, millions of Americans relied on New Deal relief schemes, while newly protected factory unions fought for fair pay. Yet recovery remained patchy across race, gender, and region, provoking fierce battles over whether federal reform went too far or fell short.",
+      "prologue_audio": "/audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l07_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "aqa_america_opportunity_l08",
@@ -10610,7 +10631,10 @@ window.UNIT_DATA = {
           }
         ]
       },
-      "extra_videos": []
+      "extra_videos": [],
+      "prologue": "Even in the bleakest Depression winters, eighty-five million Americans scraped together twenty-five cents a week for cinema escapism, radio serials, and comic heroes. Before long, global war would shatter that fragile routine, demanding whether an exhausted economy could rearm and reshape daily life overnight.",
+      "prologue_audio": "/audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l08_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "aqa_america_opportunity_l09",
@@ -11816,7 +11840,10 @@ window.UNIT_DATA = {
           }
         ]
       },
-      "extra_videos": []
+      "extra_videos": [],
+      "prologue": "Emerging untouched from global war in 1945, American households held billions in unspent savings and new GI Bill benefits for college and homes. Yet as suburban driveways filled with chrome cars, Cold War dread and restless youth threatened the calm surface of post-war conformity.",
+      "prologue_audio": "/audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l09_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "aqa_america_opportunity_l10",
@@ -13152,7 +13179,10 @@ window.UNIT_DATA = {
           }
         ]
       },
-      "extra_videos": []
+      "extra_videos": [],
+      "prologue": "In May 1954, the Supreme Court declared segregated schools unconstitutional, yet southern politicians vowed massive resistance to protect Jim Crow. When legal victory failed to open classrooms, ordinary Black citizens faced a dangerous struggle to turn paper rights into reality.",
+      "prologue_audio": "/audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l10_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "aqa_america_opportunity_l11",
@@ -14388,7 +14418,10 @@ window.UNIT_DATA = {
           }
         ]
       },
-      "extra_videos": []
+      "extra_videos": [],
+      "prologue": "By 1965, federal laws had dismantled southern segregation on paper, yet northern Black neighbourhoods still endured grinding poverty, poor housing, and harsh policing. Growing impatience with slow, non-violent compromise soon raised urgent questions about self-defence, pride, and whether peaceful protest had reached its limit.",
+      "prologue_audio": "/audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l11_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "aqa_america_opportunity_l12",
@@ -15726,7 +15759,10 @@ window.UNIT_DATA = {
           }
         ]
       },
-      "extra_videos": []
+      "extra_videos": [],
+      "prologue": "Elected in 1960 as America’s youngest president, John Kennedy summoned a wealthy nation to confront stubborn poverty, failing schools, and entrenched inequality. Standing in his path lay a conservative Congress and deeper social divides that would test how far federal reform could truly reach.",
+      "prologue_audio": "/audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l12_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     }
   ]
 };

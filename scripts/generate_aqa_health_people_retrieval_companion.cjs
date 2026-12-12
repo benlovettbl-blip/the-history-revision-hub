@@ -121,7 +121,7 @@ function buildQuizData() {
 }
 
 function renderLessonQuestionPage(lesson, pageNum) {
-  const qrUrl = `https://historyrevisionhub.co.uk/?view=lessons&unit=aqa_health_people&lesson=${encodeURIComponent(lesson.lessonId)}`;
+  const qrUrl = `https://historystep.co.uk/?view=lessons&unit=aqa_health_people&lesson=${encodeURIComponent(lesson.lessonId)}`;
   const qrSvg = generateQrSvg(qrUrl);
 
   const questionsHtml = lesson.questions
@@ -354,7 +354,7 @@ function renderSynopticPages() {
     </div>
   </div>`;
 
-  const hubQr = generateQrSvg('https://historyrevisionhub.co.uk/?view=lessons&unit=aqa_health_people');
+  const hubQr = generateQrSvg('https://historystep.co.uk/?view=lessons&unit=aqa_health_people');
   const p24 = `
   <div class="a4-page page-container cover-page" id="page-24" style="text-align: left;">
     <div class="cover-top-banner" style="text-align: center;" data-department-name="The History Department">
@@ -398,7 +398,7 @@ function renderSynopticPages() {
     <div style="display: flex; align-items: center; justify-content: space-between; gap: 14px; border: 1.5px solid #1e3a5f; border-left: 5px solid #b91c1c; border-radius: 6px; padding: 10px 14px; background: #ffffff; margin-top: auto; margin-bottom: 8px;">
       <div>
         <div style="font-weight: 900; color: #1e3a5f; font-size: 9pt; text-transform: uppercase; margin-bottom: 3px;">Digital Revision Hub &amp; Interactive Flashcards</div>
-        <p style="font-size: 8pt; color: #334155; margin: 0; line-height: 1.4;">Scan the QR code to open <strong>Britain: Health and the People (AQA 8145/2A/A)</strong> on The History Revision Hub — featuring interactive Quick Story sheets, 320 MCQ practice quizzes, 5-Ring Mind Map, Living Timeline, and AQA Paper 2A WAGOLLs.</p>
+        <p style="font-size: 8pt; color: #334155; margin: 0; line-height: 1.4;">Scan the QR code to open <strong>Britain: Health and the People (AQA 8145/2A/A)</strong> on HistoryStep — featuring interactive Quick Story sheets, 320 MCQ practice quizzes, 5-Ring Mind Map, Living Timeline, and AQA Paper 2A WAGOLLs.</p>
       </div>
       <div style="width: 24mm; height: 24mm; flex-shrink: 0; border: 1.2px solid #1e3a5f; padding: 2px; background: #ffffff;">${hubQr}</div>
     </div>
@@ -545,7 +545,7 @@ function generateHtml(quizData) {
 <body>
   <div class="a4-page page-container cover-page" id="page-1">
     <div class="cover-top-banner" data-department-name="The History Department">
-      <span class="school-brand-target">The History Department</span> &bull; THE HISTORY REVISION HUB
+      <span class="school-brand-target">The History Department</span> &bull; HISTORYSTEP
     </div>
     <h1 class="cover-title">Britain: Health and the People, c1000–Present</h1>
     <div class="cover-subtitle">AQA GCSE (9–1) History Paper 2 Section A (8145/2A/A) &bull; Master Knowledge Retrieval Companion</div>
@@ -575,7 +575,7 @@ function generateHtml(quizData) {
       </table>
     </div>
     <div class="page-footer">
-      <div class="footer-left">AQA is a registered trademark of AQA Education. The History Revision Hub is an independent publisher; not endorsed by AQA.</div>
+      <div class="footer-left">AQA is a registered trademark of AQA Education. HistoryStep is an independent publisher; not endorsed by AQA.</div>
       <div class="footer-right">Page 1 of ${TOTAL_PAGES}</div>
     </div>
   </div>

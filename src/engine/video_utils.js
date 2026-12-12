@@ -1,5 +1,5 @@
 /**
- * Video Utilities for GCSE History Revision Hub
+ * Video Utilities for GCSE HistoryStep
  * - Duration parsing and formatting
  * - Duration-based sorting (shortest to longest)
  * - Scheduled YouTube release-date gating
@@ -261,7 +261,7 @@ export function formatShortChannelBadge(channel, isEra = false) {
     'Commonwealth War Graves Commission': 'CWGC',
     'Historic Environment Scotland': 'HES',
     'Holocaust Memorial Day Trust': 'HMDT',
-    'The History Revision Hub': 'Hub Original',
+    'HistoryStep': 'Hub Original',
     'BBC Two / ERA': 'ERA',
     'BBC / ERA': 'ERA',
     'Horniman Museum and Gardens': 'Horniman Museum',

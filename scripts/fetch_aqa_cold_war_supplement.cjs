@@ -11,7 +11,7 @@ const ROOT = path.resolve(__dirname, '..');
 const OUT_DIR = path.join(ROOT, 'public', 'images', 'aqa_cold_war');
 const PROV_PATH = path.join(ROOT, 'scripts', 'aqa_cold_war_provenance.json');
 const provenance = JSON.parse(fs.readFileSync(PROV_PATH, 'utf8'));
-const UA = 'TheHistoryRevisionHub/2.0 (https://historyrevisionhub.co.uk; educational archival curation)';
+const UA = 'TheHistoryRevisionHub/2.0 (https://historystep.co.uk; educational archival curation)';
 
 function fetchJson(url) {
   return new Promise((resolve, reject) => {

@@ -2,10 +2,10 @@
 /**
  * scripts/generate_youtube_branding.mjs
  *
- * Generates official channel branding assets for The History Revision Hub
+ * Generates official channel branding assets for HistoryStep (historystep.co.uk)
  * across YouTube, TikTok, Instagram, and Facebook:
- *   1. profile_icon_800x800.png       (YouTube / TikTok / Instagram / Facebook avatar — circle-crop safe)
- *   2. channel_banner_2560x1440.png   (YouTube Channel Banner — exact 1546x423 safe zone)
+ *   1. profile_icon_800x800.png       (Evergreen avatar — zero stage lock-in, crisp at 36px-800px)
+ *   2. channel_banner_2560x1440.png   (YouTube Channel Banner — balanced inside 1546x423 safe zone)
  *   3. facebook_cover_820x312.png     (Facebook Page Cover)
  *   4. video_watermark_150x150.png    (YouTube Video Watermark)
  */
@@ -21,7 +21,18 @@ const OUT_DIR = path.join(ROOT, 'exports', 'youtube', 'branding');
 
 fs.mkdirSync(OUT_DIR, { recursive: true });
 
-// 1. Profile Icon 800x800 (designed for circular crop on YouTube, TikTok, IG, FB)
+// Shared C1 Open Study Book & Rising Gold Steps symbol (192x192 coordinate space)
+const c1Symbol = (goldId) => `
+  <path d="M28 134 L28 60 C52 60 76 66 92 78 L92 150 C76 138 52 134 28 134 Z" fill="#ffffff"/>
+  <path d="M164 134 L164 60 C140 60 116 66 100 78 L100 150 C116 138 140 134 164 134 Z" fill="#e2e8f0"/>
+  <rect x="42" y="80" width="34" height="6" rx="3" fill="#94a3b8" opacity="0.58"/>
+  <rect x="42" y="96" width="28" height="6" rx="3" fill="#94a3b8" opacity="0.58"/>
+  <rect x="42" y="112" width="20" height="6" rx="3" fill="#94a3b8" opacity="0.58"/>
+  <rect x="92" y="78" width="8" height="72" fill="#0f172a" opacity="0.22"/>
+  <path d="M62 128 L86 128 L86 108 L110 108 L110 88 L134 88 L134 68 L156 68 L156 84 L150 84 L150 104 L126 104 L126 124 L102 124 L102 144 L62 144 Z" fill="url(#${goldId})"/>
+`;
+
+// 1. Profile Icon 800x800 (Future-proof: bold C1 emblem + HistoryStep wordmark only, zero stage lock-in)
 const profileIconSvg = `
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
   <defs>
@@ -30,42 +41,34 @@ const profileIconSvg = `
       <stop offset="65%" stop-color="#0f172a"/>
       <stop offset="100%" stop-color="#090e1c"/>
     </radialGradient>
-    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#fde68a"/>
-      <stop offset="45%" stop-color="#fbbf24"/>
-      <stop offset="100%" stop-color="#d97706"/>
+    <linearGradient id="goldGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d97706"/>
+      <stop offset="55%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#fef08a"/>
+    </linearGradient>
+    <linearGradient id="goldRule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d97706" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#fbbf24"/>
+      <stop offset="78%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#d97706" stop-opacity="0"/>
     </linearGradient>
     <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
       <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#000000" flood-opacity="0.5"/>
     </filter>
   </defs>
-
-  <!-- Full square royal-navy background (crops cleanly to circle or rounded square) -->
   <rect width="800" height="800" fill="url(#bgGrad)"/>
-
-  <!-- Subtle concentric archival rings inside the circular safe zone -->
-  <circle cx="400" cy="400" r="352" fill="none" stroke="url(#goldGrad)" stroke-width="10" opacity="0.85"/>
-  <circle cx="400" cy="400" r="332" fill="none" stroke="#fbbf24" stroke-width="2" opacity="0.35"/>
-
-  <!-- Official History Revision Hub Crest (scaled & centered for high impact at 36px-800px) -->
-  <g transform="translate(144, 118) scale(1.0)" filter="url(#softShadow)">
-    <!-- Graduation Cap Top -->
-    <path d="M256 68 L438 164 L256 260 L74 164 Z" fill="url(#goldGrad)"/>
-    <!-- Cap Base -->
-    <path d="M134 208 L134 298 C134 342 188 370 256 370 C324 370 378 342 378 298 L378 208 L256 270 Z" fill="#ffffff" opacity="0.96"/>
-    <!-- Gold Tassel -->
-    <path d="M438 164 L438 308 C438 317 430 323 422 323 C414 323 406 317 406 308 L406 181 Z" fill="#fbbf24"/>
-    <circle cx="422" cy="328" r="15" fill="#fbbf24"/>
+  <circle cx="400" cy="400" r="354" fill="none" stroke="url(#goldGrad)" stroke-width="10" opacity="0.82"/>
+  <circle cx="400" cy="400" r="334" fill="none" stroke="#fbbf24" stroke-width="2" opacity="0.32"/>
+  <!-- Larger, higher-impact C1 emblem (reads cleanly even at 36px comment avatar size) -->
+  <g transform="translate(136, 78) scale(2.75)" filter="url(#softShadow)">
+    ${c1Symbol('goldGrad')}
   </g>
-
-  <!-- Clean Bold Monogram / Brand Wordmark inside circular safe zone -->
-  <text x="400" y="575" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="68" font-weight="700" letter-spacing="5" fill="#ffffff">HISTORY</text>
-  <line x1="215" y1="600" x2="585" y2="600" stroke="url(#goldGrad)" stroke-width="4" stroke-linecap="round"/>
-  <text x="400" y="646" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" letter-spacing="7" fill="#fbbf24">REVISION HUB</text>
+  <text x="400" y="592" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="80" font-weight="700" letter-spacing="1" fill="#ffffff">History<tspan fill="#fbbf24">Step</tspan></text>
+  <rect x="235" y="618" width="330" height="5" rx="2.5" fill="url(#goldRule)"/>
 </svg>
 `;
 
-// 2. YouTube Channel Banner 2560x1440 (YouTube safe zone: 1546x423 centered at x=507..2053, y=508..931)
+// 2. YouTube Channel Banner 2560x1440 (Visually centered inside 1546x423 safe zone: x=507..2053, y=508..931)
 const channelBannerSvg = `
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2560 1440" width="2560" height="1440">
   <defs>
@@ -80,10 +83,15 @@ const channelBannerSvg = `
       <stop offset="80%" stop-color="#fbbf24" stop-opacity="0.9"/>
       <stop offset="100%" stop-color="#d97706" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="goldGradB" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#fde68a"/>
-      <stop offset="50%" stop-color="#fbbf24"/>
-      <stop offset="100%" stop-color="#d97706"/>
+    <linearGradient id="goldGradB" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d97706"/>
+      <stop offset="55%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#fef08a"/>
+    </linearGradient>
+    <linearGradient id="goldAccentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="75%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#d97706" stop-opacity="0"/>
     </linearGradient>
     <pattern id="gridPat" width="80" height="80" patternUnits="userSpaceOnUse">
       <path d="M 80 0 L 0 0 0 80" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.04"/>
@@ -97,62 +105,42 @@ const channelBannerSvg = `
       <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.45"/>
     </filter>
   </defs>
-
-  <!-- Full 2560x1440 TV canvas -->
   <rect width="2560" height="1440" fill="url(#bannerBg)"/>
   <rect width="2560" height="1440" fill="url(#gridPat)"/>
-
-  <!-- Soft radial architectural glow behind centre -->
   <ellipse cx="1280" cy="720" rx="1080" ry="520" fill="url(#centerGlow)"/>
-
-  <!-- Top & bottom decorative gold rules framing desktop/TV strip -->
   <rect x="0" y="504" width="2560" height="3" fill="url(#goldLine)" opacity="0.55"/>
   <rect x="0" y="933" width="2560" height="3" fill="url(#goldLine)" opacity="0.55"/>
 
-  <!-- === SAFE ZONE CONTENT (strictly inside x: 520..2040, y: 530..910) === -->
-
-  <!-- Left Crest Medallion -->
-  <g transform="translate(538, 575)" filter="url(#bannerShadow)">
-    <circle cx="145" cy="145" r="140" fill="#0f172a" stroke="url(#goldGradB)" stroke-width="6"/>
-    <circle cx="145" cy="145" r="126" fill="none" stroke="#fbbf24" stroke-width="1.5" opacity="0.4"/>
-    <g transform="translate(26, 32) scale(0.465)">
-      <path d="M256 80 L432 172 L256 264 L80 172 Z" fill="url(#goldGradB)"/>
-      <path d="M138 215 L138 305 C138 348 190 375 256 375 C322 375 374 348 374 305 L374 215 L256 274 Z" fill="#ffffff" opacity="0.96"/>
-      <path d="M432 172 L432 312 C432 320 424 326 416 326 C408 326 400 320 400 312 L400 188 Z" fill="#fbbf24"/>
-      <circle cx="416" cy="332" r="14" fill="#fbbf24"/>
+  <!-- Centered lockup group inside 1546px safe zone (total width ~1140px, centered at x=1280 -> starts x=710) -->
+  <!-- Left C1 Emblem Badge -->
+  <g transform="translate(690, 575)" filter="url(#bannerShadow)">
+    <rect x="0" y="0" width="290" height="290" rx="60" fill="#0f172a" stroke="url(#goldGradB)" stroke-width="6"/>
+    <g transform="translate(18, 18) scale(1.32)">
+      ${c1Symbol('goldGradB')}
     </g>
   </g>
 
-  <!-- Right Typography Stack -->
-  <g transform="translate(868, 570)" filter="url(#bannerShadow)">
-    <!-- Eyebrow tag -->
-    <text x="0" y="42" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" letter-spacing="5" fill="#fbbf24">UK HISTORY CLASSROOM &amp; REVISION</text>
-
-    <!-- Main Brand Title -->
-    <text x="0" y="128" font-family="Georgia, 'Times New Roman', serif" font-size="80" font-weight="700" letter-spacing="1" fill="#ffffff">The History Revision Hub</text>
-
-    <!-- Gold accent divider -->
-    <rect x="0" y="154" width="1120" height="4" rx="2" fill="url(#goldGradB)" opacity="0.9"/>
-
-    <!-- Key Stage & Exam Board Pills -->
-    <g transform="translate(0, 182)">
-      <rect x="0" y="0" width="146" height="46" rx="23" fill="#1e293b" stroke="#fbbf24" stroke-width="2"/>
-      <text x="73" y="30" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#ffffff">KS2</text>
-
-      <rect x="164" y="0" width="146" height="46" rx="23" fill="#1e293b" stroke="#fbbf24" stroke-width="2"/>
-      <text x="237" y="30" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#ffffff">KS3</text>
-
-      <rect x="328" y="0" width="444" height="46" rx="23" fill="#8b1e24" stroke="#fbbf24" stroke-width="2"/>
-      <text x="550" y="30" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#ffffff">GCSE  •  EDEXCEL · AQA · OCR</text>
+  <!-- Right Typography Stack (proportional 780px width — zero awkward line overhang) -->
+  <g transform="translate(1028, 568)" filter="url(#bannerShadow)">
+    <text x="0" y="40" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" letter-spacing="4.5" fill="#fbbf24">HISTORY LEARNING &amp; REVISION</text>
+    <text x="0" y="132" font-family="Georgia, 'Times New Roman', serif" font-size="102" font-weight="700" letter-spacing="1" fill="#ffffff">History<tspan fill="#fbbf24">Step</tspan></text>
+    <!-- Proportional gold accent rule matching the exact wordmark/pills block width (775px) with clean taper -->
+    <rect x="0" y="158" width="775" height="4" rx="2" fill="url(#goldAccentBar)"/>
+    <!-- Evergreen, price-agnostic pills (zero stage, length, or pricing lock-in) -->
+    <g transform="translate(0, 184)">
+      <rect x="0" y="0" width="254" height="46" rx="23" fill="#1e293b" stroke="#fbbf24" stroke-width="2"/>
+      <text x="127" y="30" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18.5" font-weight="700" fill="#ffffff">STORIES &amp; SOURCES</text>
+      <rect x="270" y="0" width="222" height="46" rx="23" fill="#1e293b" stroke="#fbbf24" stroke-width="2"/>
+      <text x="381" y="30" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18.5" font-weight="700" fill="#ffffff">VISUAL REVISION</text>
+      <rect x="508" y="0" width="267" height="46" rx="23" fill="#8b1e24" stroke="#fbbf24" stroke-width="2"/>
+      <text x="641.5" y="30" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18.5" font-weight="700" fill="#ffffff">COURSES &amp; WORKBOOKS</text>
     </g>
-
-    <!-- Bottom Domain & Tagline (comfortably inside mobile 1546px safe zone) -->
-    <text x="0" y="286" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="600" letter-spacing="0.5" fill="#e2e8f0">3-Minute Lesson Stories  •  Guided Source Tours  •  <tspan fill="#fbbf24" font-weight="700">historyrevisionhub.co.uk</tspan></text>
+    <text x="0" y="286" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="600" letter-spacing="0.3" fill="#e2e8f0">Interactive Lessons  •  Primary Sources  •  <tspan fill="#fbbf24" font-weight="700">historystep.co.uk</tspan></text>
   </g>
 </svg>
 `;
 
-// 3. Facebook Page Cover 820x312 (top-aligned composition — keeps bottom-centre 100% clear of Facebook's circular avatar on desktop & mobile)
+// 3. Facebook Page Cover 820x312 (Future-proof, proportional)
 const facebookCoverSvg = `
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 312" width="820" height="312">
   <defs>
@@ -170,12 +158,10 @@ const facebookCoverSvg = `
   </defs>
   <rect width="820" height="312" fill="url(#fbBg)"/>
   <rect x="14" y="14" width="792" height="284" rx="12" fill="none" stroke="#fbbf24" stroke-width="1.5" opacity="0.4"/>
-
-  <!-- Top-centred brand lockup (strictly above y=170 so bottom-centre circular avatar never overlaps) -->
-  <text x="410" y="54" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="4" fill="#fbbf24">UK HISTORY CLASSROOM &amp; REVISION</text>
-  <text x="410" y="106" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="44" font-weight="700" fill="#ffffff">The History Revision Hub</text>
-  <rect x="135" y="120" width="550" height="2.5" rx="1.25" fill="url(#fbGold)"/>
-  <text x="410" y="152" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15.5" font-weight="700" letter-spacing="0.8" fill="#e2e8f0">KS2  •  KS3  •  GCSE (All UK Exam Boards)  •  <tspan fill="#fbbf24">historyrevisionhub.co.uk</tspan></text>
+  <text x="410" y="54" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="4" fill="#fbbf24">HISTORY LEARNING &amp; REVISION</text>
+  <text x="410" y="108" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="700" fill="#ffffff">History<tspan fill="#fbbf24">Step</tspan></text>
+  <rect x="225" y="124" width="370" height="2.5" rx="1.25" fill="url(#fbGold)"/>
+  <text x="410" y="156" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15.5" font-weight="700" letter-spacing="0.8" fill="#e2e8f0">Interactive Lessons  •  Primary Sources  •  <tspan fill="#fbbf24">historystep.co.uk</tspan></text>
 </svg>
 `;
 
@@ -183,17 +169,15 @@ const facebookCoverSvg = `
 const watermarkSvg = `
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 150" width="150" height="150">
   <defs>
-    <linearGradient id="wmGold" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#fbbf24"/>
-      <stop offset="100%" stop-color="#d97706"/>
+    <linearGradient id="wmGold" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d97706"/>
+      <stop offset="55%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#fef08a"/>
     </linearGradient>
   </defs>
-  <rect x="6" y="6" width="138" height="138" rx="30" fill="#0f172a" fill-opacity="0.88" stroke="url(#wmGold)" stroke-width="4"/>
-  <g transform="translate(19, 20) scale(0.22)">
-    <path d="M256 80 L432 172 L256 264 L80 172 Z" fill="url(#wmGold)"/>
-    <path d="M138 215 L138 305 C138 348 190 375 256 375 C322 375 374 348 374 305 L374 215 L256 274 Z" fill="#ffffff"/>
-    <path d="M432 172 L432 312 C432 320 424 326 416 326 C408 326 400 320 400 312 L400 188 Z" fill="#fbbf24"/>
-    <circle cx="416" cy="332" r="14" fill="#fbbf24"/>
+  <rect x="6" y="6" width="138" height="138" rx="30" fill="#0f172a" fill-opacity="0.9" stroke="url(#wmGold)" stroke-width="4"/>
+  <g transform="translate(15, 13) scale(0.63)">
+    ${c1Symbol('wmGold')}
   </g>
 </svg>
 `;

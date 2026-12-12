@@ -858,7 +858,7 @@ const KT1_LESSONS = [
         type: 'Cartographic Map',
         badge: 'Cross-Referencing',
         title: 'Reference Map: Chosin Reservoir, the Yalu River & the Winter Retreat (1950–1951)',
-        provenance: 'The History Revision Hub GIS Atlas using Natural Earth coasts and 1950–1951 campaign fronts.',
+        provenance: 'HistoryStep GIS Atlas using Natural Earth coasts and 1950–1951 campaign fronts.',
         image: '/images/aqa_conflict_asia/atlas/era_1_korea_1950_1953.svg',
         excerpt: 'Reference map showing Korea’s mountain terrain between the Yalu River, Chosin Reservoir, Pyongyang and Seoul.',
         question: 'How does studying this reference map help explain why Chinese forces overwhelmed UN troops at the Chosin Reservoir in November 1950?',

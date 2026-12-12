@@ -10,7 +10,7 @@
  * - Explicit paragraph referencing [1.1] to [5.5] matching pupil workbook citations
  * - Minimalist, dignified front cover (Portchester Keep, clean title, zero clutter)
  * - Classical publisher book synopsis back cover (narrative blurb, 5-enquiry overview, colophon)
- * - 100% Institutional Neutrality (strictly "The History Revision Hub")
+ * - 100% Institutional Neutrality (strictly "HistoryStep")
  */
 
 const fs = require('fs');
@@ -1137,7 +1137,7 @@ function buildNarrativeTextbookHtml() {
   <!-- Screen Only Quick Control Bar -->
   <div class="screen-control-bar">
     <div style="display: flex; align-items: center; gap: 10px;">
-      <span class="badge-hub">The History Revision Hub</span>
+      <span class="badge-hub">HistoryStep</span>
       <span>Medieval England (1066&ndash;1381) &bull; Master Classroom Reading Anthology (12 Pages)</span>
     </div>
     <div style="display: flex; gap: 8px;">
@@ -1152,7 +1152,7 @@ function buildNarrativeTextbookHtml() {
          ========================================================= -->
     <div class="a4-page front-cover cover-page textbook-page" data-page="1" id="page-1">
       <div class="cover-top-masthead">
-        <span>The History Revision Hub &bull; Master Curriculum Series</span>
+        <span>HistoryStep &bull; Master Curriculum Series</span>
         <span>Key Stage 3 Disciplinary History</span>
       </div>
 
@@ -1171,7 +1171,7 @@ function buildNarrativeTextbookHtml() {
       </div>
 
       <div class="cover-footer-meta">
-        <span>The History Revision Hub &bull; Commercial Educational Publishing</span>
+        <span>HistoryStep &bull; Commercial Educational Publishing</span>
         <span>Classroom Reading Edition &bull; 12-Page Saddle-Stitch Format</span>
       </div>
     </div>
@@ -1264,7 +1264,7 @@ function buildNarrativeTextbookHtml() {
       </div>
 
       <footer class="back-colophon page-footer">
-        <span>&copy; The History Revision Hub &bull; Commercial Educational Publishing</span>
+        <span>&copy; HistoryStep &bull; Commercial Educational Publishing</span>
         <span>Institutional Neutrality &bull; Classroom Reference Edition &bull; Page 12 of 12</span>
       </footer>
 

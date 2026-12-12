@@ -674,12 +674,12 @@ async function compileCompanionHtml() {
       <img src="${qrDataUrl}" alt="Digital Portal QR" class="qr-code-img">
       <div class="qr-caption-text">
         <strong>Scan for Interactive Digital Quizzes &amp; Audio Lessons:</strong><br>
-        Access self-marking retrieval flashcards, diagnostic feedback, and audio narration across all 7 enquiries at <strong>historyrevisionhub.co.uk</strong>.
+        Access self-marking retrieval flashcards, diagnostic feedback, and audio narration across all 7 enquiries at <strong>historystep.co.uk</strong>.
       </div>
     </div>
 
     <div class="page-footer-strip">
-      <span><strong>The History Revision Hub</strong> &bull; ${esc(DATA.yearGroup)}</span>
+      <span><strong>HistoryStep</strong> &bull; ${esc(DATA.yearGroup)}</span>
       <span>Page 1 of 8</span>
     </div>
   </div>

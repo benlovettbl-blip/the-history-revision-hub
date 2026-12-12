@@ -503,7 +503,7 @@ export function buildMockReviewDocxBytes(reviewPayload = {}) {
   const bannerRow = wRow(
     wCell(
       wPara(
-        wRun('THE HISTORY REVISION HUB', { bold: true, sizeHalfPts: 22, color: 'FFFFFF' }),
+        wRun('HISTORYSTEP', { bold: true, sizeHalfPts: 22, color: 'FFFFFF' }),
         { spaceAfter: 0 },
       ),
       5640,
@@ -1251,7 +1251,7 @@ export function buildMockReviewDocxBytes(reviewPayload = {}) {
   bodyParts.push(
     wPara(
       wRun(
-        'The History Revision Hub  ·  Open this file on your laptop or tablet to click any blue link directly to your Hub lessons, quizzes, and Grade 9 WAGOLLs.',
+        'HistoryStep  ·  Open this file on your laptop or tablet to click any blue link directly to your Hub lessons, quizzes, and Grade 9 WAGOLLs.',
         { italic: true, sizeHalfPts: 15, color: '64748B' },
       ),
       { align: 'center', spaceBefore: 40, spaceAfter: 0 },
@@ -1328,14 +1328,14 @@ ${hyperlinks
   const coreXml = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <cp:coreProperties xmlns:cp="http://schemas.openxmlformats.org/package/2006/metadata/core-properties" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <dc:title>GCSE Edexcel History Mock Review</dc:title>
-  <dc:creator>The History Revision Hub</dc:creator>
+  <dc:creator>HistoryStep</dc:creator>
   <dcterms:created xsi:type="dcterms:W3CDTF">${nowIso}</dcterms:created>
   <dcterms:modified xsi:type="dcterms:W3CDTF">${nowIso}</dcterms:modified>
 </cp:coreProperties>`;
 
   const appXml = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <Properties xmlns="http://schemas.openxmlformats.org/officeDocument/2006/extended-properties">
-  <Application>The History Revision Hub</Application>
+  <Application>HistoryStep</Application>
 </Properties>`;
 
   const compactPayload = {

@@ -432,7 +432,7 @@ function wrapMarkSchemeHtml(unitMeta, docTitle, subtitle, accentHex, accentLight
   </div>
   ${innerBodyHtml}
   <footer style="margin-top: 22px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.73rem; color: #64748b; text-align: center; line-height: 1.5;">
-    The History Revision Hub &bull; ${esc(subtitle)} &bull; Independent Primary Curriculum Resource
+    HistoryStep &bull; ${esc(subtitle)} &bull; Independent Primary Curriculum Resource
   </footer>
 </body>
 </html>`;
@@ -450,7 +450,7 @@ function buildIllustratedHtml(unitMeta, unitData, tasksData, stageAnswers) {
   let body = `
     <div class="banner">
       <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #fde68a; font-weight: 800;">
-        The History Revision Hub &bull; Page-Matched KS2 Teacher Copy &amp; WAGOLLs
+        HistoryStep &bull; Page-Matched KS2 Teacher Copy &amp; WAGOLLs
       </div>
       <h1 style="margin: 5px 0 4px 0; font-size: 1.40rem;">
         ${esc(unitTitle)} — Illustrated Workbook Teacher Copy
@@ -653,7 +653,7 @@ function buildSpineHtml(unitMeta, unitData, tasksData, stageAnswers) {
   let body = `
     <div class="banner">
       <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #bae6fd; font-weight: 800;">
-        The History Revision Hub &bull; Page-Matched KS2 Teacher Copy &amp; WAGOLLs
+        HistoryStep &bull; Page-Matched KS2 Teacher Copy &amp; WAGOLLs
       </div>
       <h1 style="margin: 5px 0 4px 0; font-size: 1.40rem;">
         ${esc(unitTitle)} — Structured Spine Workbook Teacher Copy

@@ -48,6 +48,8 @@ import { initMobileAppShell } from './mobile_app_shell.js';
 import './mobile_app_shell.css';
 import './mobile_revision_tools.css';
 import './mobile_media_touch.css';
+import './engine/device_privacy_portability.css';
+import { initDevicePrivacyPortability } from './engine/device_privacy_portability.js';
 initShareUtilsGlobals();
 
 // Silent one-time cleanup of retired Callsign, PIN, Rankings & online-chess localStorage keys
@@ -533,6 +535,7 @@ const bootHistoryHubApp = async () => {
   window.highlightTargetKeywordInLesson = highlightTargetKeywordInLesson;
 
   bindEvents();
+  await initDevicePrivacyPortability();
 
   // Set default theme styling active button state
   const currentTheme = state.theme || 'desert';

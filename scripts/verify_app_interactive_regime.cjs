@@ -1,7 +1,7 @@
 /**
  * scripts/verify_app_interactive_regime.cjs
  *
- * Comprehensive Automated Testing Regime for The History Revision Hub.
+ * Comprehensive Automated Testing Regime for HistoryStep.
  *
  * Validates:
  * 1. Visual Sources Integrity: Primary images, disk existence, captions, provenance, and Hinge Questions.

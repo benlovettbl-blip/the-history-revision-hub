@@ -375,7 +375,7 @@ function renderFinalReferencePage() {
       </div>
 
       <footer class="page-footer">
-        <div class="footer-left">The History Revision Hub &bull; Edexcel GCSE Paper 3 Option 32 (1HI0/32)</div>
+        <div class="footer-left">HistoryStep &bull; Edexcel GCSE Paper 3 Option 32 (1HI0/32)</div>
         <div class="footer-right">Page ${EXPECTED_PAGES} of ${EXPECTED_PAGES}</div>
       </footer>
     </div>`;
@@ -563,7 +563,7 @@ async function generate() {
 <body>
   <div class="a4-page page-container cover-page" id="page-1">
     <div class="cover-top-banner" data-department-name="The History Department">
-      <span class="school-brand-target">The History Department</span> &bull; THE HISTORY REVISION HUB
+      <span class="school-brand-target">The History Department</span> &bull; HISTORYSTEP
     </div>
     <h1 class="cover-title">Mao’s China, 1945–76</h1>
     <div class="cover-subtitle">Pearson Edexcel GCSE (9–1) History Paper 3 Option 32 (1HI0/32) &bull; Master Knowledge Retrieval Companion</div>
@@ -593,7 +593,7 @@ async function generate() {
       </table>
     </div>
     <footer class="page-footer">
-      <div class="footer-left">The History Revision Hub &bull; Edexcel GCSE Option 32 (1HI0/32) Retrieval Companion</div>
+      <div class="footer-left">HistoryStep &bull; Edexcel GCSE Option 32 (1HI0/32) Retrieval Companion</div>
       <div class="footer-right">Page 1 of ${EXPECTED_PAGES}</div>
     </footer>
   </div>

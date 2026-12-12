@@ -338,7 +338,7 @@ function renderVisualStorySheetHtml(unitId, courseFooterTitle, sheet) {
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="icon" type="image/svg+xml" href="/icon-192.svg" />
-  <title>${escHtml(sheet.ktBadge)}: ${escHtml(sheet.title)} | The History Revision Hub</title>
+  <title>${escHtml(sheet.ktBadge)}: ${escHtml(sheet.title)} | HistoryStep</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&family=Lora:ital,wght@0,700;1,600&display=swap" rel="stylesheet">
@@ -824,7 +824,7 @@ function renderVisualStorySheetHtml(unitId, courseFooterTitle, sheet) {
     </section>
 
     <footer class="sheet-footer">
-      <span>The History Revision Hub • ${escHtml(courseFooterTitle)} (${escHtml(sheet.ktBadge)})</span>
+      <span>HistoryStep • ${escHtml(courseFooterTitle)} (${escHtml(sheet.ktBadge)})</span>
       <span>Authentic Archival Sources: ${escHtml(sheet.provenanceNote)}</span>
     </footer>
   </main>
@@ -975,7 +975,7 @@ ${
         (location.hostname === 'localhost' || location.hostname === '127.0.0.1');
       player.src =
         !isLocalHost && String(step.src || '').startsWith('/audio/')
-          ? 'https://media.historyrevisionhub.co.uk' + step.src
+          ? 'https://media.historystep.co.uk' + step.src
           : step.src;
       player.play().catch(() => speakFallbackStep(idx));
     }

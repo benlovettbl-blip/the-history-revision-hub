@@ -40,7 +40,9 @@
       "richard_and_john",
       "warfare_british_society",
       "aqa_america_opportunity",
-      "maos_china"
+      "maos_china",
+      "aqa_migration_empires",
+      "aqa_conflict_asia"
     ],
     "error_tags": {
       "fact_slip": {
@@ -8666,6 +8668,237 @@
           ],
           "historianNote": "Beyond the Archive! State photos (Sources A and C) mask intimidation, making persecuted teachers (Source D) and disillusioned Red Guards (Source E) vital to expose terror and anarchy.",
           "correctedSentence": "Official magazine images project orderly enthusiasm, whereas survivor schoolteacher accounts and former Red Guard memoirs uncover violent struggle sessions and armed urban anarchy."
+        }
+      ]
+    },
+    {
+      "id": "aqa_me_danelaw_878",
+      "unitId": "aqa_migration_empires",
+      "keyStage": "GCSE",
+      "unitLabel": "AQA Migration, Empires & the People, c790–Present",
+      "lessonIndex": 0,
+      "lessonId": "lesson_1",
+      "lessonLabel": "KT 1.1: Invasion: Vikings, Danelaw & Alfred’s Wessex",
+      "title": "Were Vikings Purely Violent Monastery Looters After 793?",
+      "examLink": "AQA Paper 2A Q1/Q2/Q3: Viking Settlement, Danelaw Coexistence & Trade",
+      "missingVoicesPrompt": "Monastic stones, royal treaties, and Viking hoards highlight raiders, kings, and rich traders while ordinary peasant women and enslaved captives taken in coastal raids leave far fewer personal records.",
+      "sourceUids": [
+        "aqa_migration_empires::0::A",
+        "aqa_migration_empires::0::B",
+        "aqa_migration_empires::0::C",
+        "aqa_migration_empires::0::D",
+        "aqa_migration_empires::0::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "The carved Lindisfarne Raider Stone commemorates armed Norse attackers wielding swords and axes beneath Christian symbols after the 793 coastal raid.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "aqa_migration_empires::0::A"
+          ],
+          "historianNote": "Supported! Source A (the 9th-century Lindisfarne Raider Stone) shows seven armed warriors in formation beneath Christian carved imagery."
+        },
+        {
+          "id": "s2",
+          "text": "After the 793 attack on Lindisfarne, Scandinavians refused all peaceful farming or commerce across England and avoided setting legal rules with Anglo-Saxons.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "acceptedTags": [
+            "fact_slip",
+            "too_sweeping"
+          ],
+          "validSourceUids": [
+            "aqa_migration_empires::0::B",
+            "aqa_migration_empires::0::C",
+            "aqa_migration_empires::0::D"
+          ],
+          "historianNote": "Contradicted! The Treaty of Alfred and Guthrum (Source B) set equal legal value for English and Danish settlers, Ohthere’s account (Source C) details farming and trade, and the Cuerdale Hoard (Source D) proves huge silver commerce.",
+          "correctedSentence": "Following military treaties like Alfred and Guthrum’s c886 Watling Street agreement, Norse and English communities farmed and traded extensively across Jorvik and the Danelaw."
+        },
+        {
+          "id": "s3",
+          "text": "Because the 40 kg Cuerdale Hoard mixes Islamic silver dirhams with Alfred’s pennies, every Viking villager living inside the Danelaw must have owned vast fortunes of Baghdad gold.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping"
+          ],
+          "validSourceUids": [
+            "aqa_migration_empires::0::D"
+          ],
+          "historianNote": "Overstated! The Cuerdale Hoard (Source D) reveals long-distance trade networks, yet a buried warlord or merchant hoard exaggerates ordinary rural farmers’ everyday wealth.",
+          "correctedSentence": "While the Cuerdale Hoard’s 8,600 silver pieces prove northern England plugged into Eurasian trade, such emergency hoards reflect rich leaders rather than ordinary village farmers."
+        },
+        {
+          "id": "s4",
+          "text": "Monastic chronicles, Bishop Asser’s court biography, and royal peace charters preserve the direct personal thoughts of captives enslaved in Viking raids.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "acceptedTags": [
+            "missing_voice"
+          ],
+          "validSourceUids": [
+            "aqa_migration_empires::0::A",
+            "aqa_migration_empires::0::B",
+            "aqa_migration_empires::0::E"
+          ],
+          "historianNote": "Beyond the Archive! Monastic stones (Source A), royal boundary charters (Source B), and Bishop Asser’s court writing (Source E) speak through elites rather than unnamed enslaved captives or village women.",
+          "correctedSentence": "Surviving treaties and court biographies speak largely through kings, merchants, and monks—leaving enslaved coastal captives’ own voices silent in written records."
+        }
+      ]
+    },
+    {
+      "id": "aqa_me_1857_india",
+      "unitId": "aqa_migration_empires",
+      "keyStage": "GCSE",
+      "unitLabel": "AQA Migration, Empires & the People, c790–Present",
+      "lessonIndex": 9,
+      "lessonId": "lesson_10",
+      "lessonLabel": "KT 3.2: The Indian Rebellion (1857): Causes, Impact & Raj",
+      "title": "Was the 1857 Uprising Just a Tiny Mutiny Over Rifle Cartridges?",
+      "examLink": "AQA Paper 2A Q1/Q2/Q3: Causes and Significance of the 1857 Rebellion",
+      "missingVoicesPrompt": "Official war photos, imperial railway maps, and printed proclamations centre military command and elite rebels while hiding many unnamed village weavers and low-caste labourers harmed by famines.",
+      "sourceUids": [
+        "aqa_migration_empires::9::A",
+        "aqa_migration_empires::9::B",
+        "aqa_migration_empires::9::C",
+        "aqa_migration_empires::9::D",
+        "aqa_migration_empires::9::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Felice Beato’s 1858 photograph of Delhi’s scarred Cashmere Gate records direct artillery destruction left after Britain stormed the rebel capital.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "aqa_migration_empires::9::A"
+          ],
+          "historianNote": "Supported! Source A (Felice Beato’s 1858 photograph) captures shattered masonry at Cashmere Gate following heavy British siege fire."
+        },
+        {
+          "id": "s2",
+          "text": "The 1857 rising was purely a short, isolated religious quarrel among a few sepoys over greased Enfield rifle cartridges, with zero support from Indian rulers or civilians.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "acceptedTags": [
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "aqa_migration_empires::9::B",
+            "aqa_migration_empires::9::C"
+          ],
+          "historianNote": "Contradicted! Sita Ram Pande (Source B) shows deeper sepoy anger over seized Oudh and broken pay trust, while the Azamgarh Proclamation (Source C) unites landlords, merchants, weavers, and Hindu and Muslim communities.",
+          "correctedSentence": "Alongside the greased Enfield cartridge spark, the 1857 Rebellion united sepoys, deposed rulers like Rani Lakshmibai, landlords, and ruined weavers angered by land seizures and tariffs."
+        },
+        {
+          "id": "s3",
+          "text": "Once Queen Victoria placed India under Crown Raj rule and built 25,000 miles of railways, British rule ended deadly famines permanently and won total Indian support.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "aqa_migration_empires::9::D",
+            "aqa_migration_empires::9::E"
+          ],
+          "historianNote": "Overstated! The 1877 Madras Famine photograph (Source D) exposes severe starvation even alongside new rail exports, while Dadabhai Naoroji’s work (Source E) shows economic drain that spurred nationalism.",
+          "correctedSentence": "While post-1858 railways connected India, exporting grain alongside high taxes still left millions starving in disasters like the 1877 Madras Famine, motivating critics like Dadabhai Naoroji."
+        },
+        {
+          "id": "s4",
+          "text": "General Delhi assault photos and printed royal proclamations let ordinary illiterate Bengal peasants describe famine and war in their own words.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "acceptedTags": [
+            "missing_voice"
+          ],
+          "validSourceUids": [
+            "aqa_migration_empires::9::A",
+            "aqa_migration_empires::9::C",
+            "aqa_migration_empires::9::D"
+          ],
+          "historianNote": "Beyond the Archive! Photographer Felice Beato (Source A), printed proclamations from rebel elites (Source C), and relief camp frames (Source D) rarely allow impoverished peasants or famine victims to speak directly.",
+          "correctedSentence": "Visual photography and printed proclamations capture battlefield damage and educated manifestos yet leave hungry peasants’ personal testimony largely unheard."
+        }
+      ]
+    },
+    {
+      "id": "aqa_me_windrush_1948",
+      "unitId": "aqa_migration_empires",
+      "keyStage": "GCSE",
+      "unitLabel": "AQA Migration, Empires & the People, c790–Present",
+      "lessonIndex": 13,
+      "lessonId": "lesson_14",
+      "lessonLabel": "KT 4.2: Legacy of Empire: Windrush, Claudia Jones & Asians from Africa",
+      "title": "Did Post-1948 Commonwealth Migrants Receive Easy Welcome Without Protesting?",
+      "examLink": "AQA Paper 2A Q1/Q2/Q3: Windrush, Colour Bar & Grassroots Civil Rights",
+      "missingVoicesPrompt": "Parliamentary laws and newspaper headlines often record politicians’ immigration curbs, whereas grassroots voices like Claudia Jones, Jayaben Desai, and ordinary migrant mothers fought hard on the streets.",
+      "sourceUids": [
+        "aqa_migration_empires::13::A",
+        "aqa_migration_empires::13::B",
+        "aqa_migration_empires::13::C",
+        "aqa_migration_empires::13::D",
+        "aqa_migration_empires::13::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Former RAF serviceman Sam King remembered boarding HMT Empire Windrush in 1948 after reading advertisements in Jamaica seeking workers to rebuild Britain.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "aqa_migration_empires::13::D"
+          ],
+          "historianNote": "Supported! Source D (Sam King’s account) describes his wartime RAF service and responding directly to £28 10s fare adverts to help rebuild Britain."
+        },
+        {
+          "id": "s2",
+          "text": "British MPs improved racial equality in the 1960s and 1970s purely out of parliamentary goodwill, without any anti-racist journalism, community carnivals, or strikes.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "acceptedTags": [
+            "fact_slip",
+            "too_sweeping"
+          ],
+          "validSourceUids": [
+            "aqa_migration_empires::13::A",
+            "aqa_migration_empires::13::B",
+            "aqa_migration_empires::13::C"
+          ],
+          "historianNote": "Contradicted! Claudia Jones’s 1959 St Pancras Carnival (Sources A–B) and Jayaben Desai’s 1976–78 Grunwick picket line (Source C) campaigned boldly against racism.",
+          "correctedSentence": "Community action—including Claudia Jones’s West Indian Gazette and 1959 Carnival (Sources A–B) alongside Jayaben Desai’s 1976–78 Grunwick strike (Source C)—pressed Britain toward equality."
+        },
+        {
+          "id": "s3",
+          "text": "When General Idi Amin ordered 80,000 Asians out of Uganda in August 1972, South Asian UK passport holders suffered zero hardship or uprooting.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "aqa_migration_empires::13::E"
+          ],
+          "historianNote": "Overstated! General Idi Amin’s August 1972 decree (Source E) forced 80,000 South Asians to quit Uganda inside ninety days.",
+          "correctedSentence": "Idi Amin’s August 1972 expulsion decree forced 80,000 South Asians out of Uganda inside just ninety days, causing sudden refugee displacement."
+        },
+        {
+          "id": "s4",
+          "text": "Official state photographs of military rulers and commemorative street murals capture every private family hardship faced by ordinary Caribbean nurses and Asian factory women.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "acceptedTags": [
+            "missing_voice"
+          ],
+          "validSourceUids": [
+            "aqa_migration_empires::13::C",
+            "aqa_migration_empires::13::E"
+          ],
+          "historianNote": "Beyond the Archive! State photos of Idi Amin (Source E) and commemorative murals like Grunwick (Source C) remember leaders rather than capturing every private household’s daily experience.",
+          "correctedSentence": "Public murals and official leader photographs remember landmark figures while leaving countless ordinary migrant families’ everyday domestic struggles unrecorded."
         }
       ]
     },

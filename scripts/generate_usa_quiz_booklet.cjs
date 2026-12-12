@@ -14,7 +14,7 @@ if (require.main === module && !process.env.ALLOW_LEGACY_COMPANION) {
  * for Pearson Edexcel GCSE History Paper 3 (1HI0/33): The USA, 1954–75: Conflict at Home and Abroad.
  *
  * Strict Compliance:
- * - Institutional neutrality (The History Department / GCSE History Revision Hub)
+ * - Institutional neutrality (The History Department / GCSE HistoryStep)
  * - Zero AI educational jargon / authentic classroom examiner standard
  * - 100% uniformity across all 16 enquiries (8 tiered questions per enquiry = 128 questions)
  * - Two-Line Dual Retrieval Format (Line 1: Core Fact / Line 2: The Explanation)
@@ -460,10 +460,10 @@ const VOCABULARY = [
 // HTML BUILDER: 24-PAGE A4 SADDLE-STITCH BOOKLET
 // --------------------------------------------------------------------------
 function buildHtml() {
-  const qrKt1 = generateQrSvg('https://historyrevisionhub.co.uk/?unit=usa#kt1');
-  const qrKt2 = generateQrSvg('https://historyrevisionhub.co.uk/?unit=usa#kt2');
-  const qrKt3 = generateQrSvg('https://historyrevisionhub.co.uk/?unit=usa#kt3');
-  const qrHub = generateQrSvg('https://historyrevisionhub.co.uk/?unit=usa');
+  const qrKt1 = generateQrSvg('https://historystep.co.uk/?unit=usa#kt1');
+  const qrKt2 = generateQrSvg('https://historystep.co.uk/?unit=usa#kt2');
+  const qrKt3 = generateQrSvg('https://historystep.co.uk/?unit=usa#kt3');
+  const qrHub = generateQrSvg('https://historystep.co.uk/?unit=usa');
 
   let html = `<!DOCTYPE html>
 <html lang="en">
@@ -1823,7 +1823,7 @@ function buildHtml() {
       <div class="back-hub-grid-wrap">
         <div class="back-hub-banner">
           <span class="back-hub-banner-title">DIGITAL REVISION HUB • DIRECT TOPIC QR REVISION GATEWAYS</span>
-          <span class="back-hub-banner-sub">historyrevisionhub.co.uk/?unit=usa • Scan with smartphone camera</span>
+          <span class="back-hub-banner-sub">historystep.co.uk/?unit=usa • Scan with smartphone camera</span>
         </div>
         <div class="back-hub-gateways-grid">
           <div class="hub-gw-card">

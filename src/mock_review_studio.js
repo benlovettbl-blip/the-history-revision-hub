@@ -7,7 +7,7 @@ import './mock_review_studio.css';
 import { buildMockReviewDocxBlob } from './utils/client_docx_builder.js';
 
 const STORAGE_KEY = 'hh_gcse_mock_review_v1';
-const SITE_ORIGIN_FALLBACK = 'https://historyrevisionhub.co.uk';
+const SITE_ORIGIN_FALLBACK = 'https://historystep.co.uk';
 
 export const EDEXCEL_OPTIONS = [
   // Paper 1: Thematic Study & Historic Environment (52 marks)
@@ -4217,7 +4217,7 @@ function renderFullStudio(root, st) {
         <div class="mrs-card-head">
           <div>
             <h2 class="mrs-card-title"><i class="fa-solid fa-clipboard-check" style="color:#1d4ed8;"></i> GCSE Mock Review &amp; Revision Builder (for Edexcel 1HI0)</h2>
-            <div style="font-size:0.76rem;color:#64748b;margin-top:2px;">Independent diagnostic tool by The History Revision Hub — not affiliated with or endorsed by Pearson Education Ltd.</div>
+            <div style="font-size:0.76rem;color:#64748b;margin-top:2px;">Independent diagnostic tool by HistoryStep — not affiliated with or endorsed by Pearson Education Ltd.</div>
           </div>
           <span class="mrs-privacy-pill"><i class="fa-solid fa-shield-halved"></i> Saved only on this device (0 server upload)</span>
         </div>

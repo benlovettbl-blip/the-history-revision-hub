@@ -146,7 +146,7 @@ const DOMESDAY_EPILOGUE_SLIDES = [
 
 const DOMESDAY_PROLOGUE_SLIDES = [
   {
-    credit: 'THE HISTORY REVISION HUB PRESENTS • CHRISTMAS 1085',
+    credit: 'HISTORYSTEP PRESENTS • CHRISTMAS 1085',
     heading: 'The King Wants Every Penny Counted',
     img: '/images/medieval_england/source_e_william_conqueror_seal.jpg',
     alt: 'The Great Seal of King William I showing him enthroned with sword and orb and mounted as a Norman knight',
@@ -1071,7 +1071,7 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
         @media print { .no-print { display: none; } body { background: #fff; padding: 0; } }
       </style></head><body>
       <div class="warrant">
-        <div class="kicker">The History Revision Hub • Key Stage 3 Medieval England (1066–1086)</div>
+        <div class="kicker">HistoryStep • Key Stage 3 Medieval England (1066–1086)</div>
         <div style="font-size:42px;margin:6px 0;">${rank.icon}</div>
         <h1>Royal 1086 Domesday Commissioner Warrant</h1>
         <div class="rank">Official Rank: ${rank.title} (${state.score} Silver Pennies)</div>
@@ -1113,7 +1113,7 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
       </style></head><body>
       <div class="wrap">
         <div class="no-print" style="margin-bottom:14px;display:flex;justify-content:space-between;align-items:center;">
-          <strong style="color:#9a3412;">The History Revision Hub • Year 7 Drama &amp; Oracy Extension</strong>
+          <strong style="color:#9a3412;">HistoryStep • Year 7 Drama &amp; Oracy Extension</strong>
           <button onclick="window.print()" style="padding:8px 18px;font-weight:800;border-radius:8px;border:none;background:#ea580c;color:#fff;cursor:pointer;">🖨️ Print Class Script</button>
         </div>
         <h1>🎭 The 1086 Domesday Survey: Stubitone — Class Voice-Acting Script</h1>
@@ -1390,7 +1390,7 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
 
           <div class="dst-cover-info-col">
             <div>
-              ${renderEscapeCoverSealHTML('THE HISTORY REVISION HUB • OFFICIAL ESCAPE ROOM')}
+              ${renderEscapeCoverSealHTML('HISTORYSTEP • OFFICIAL ESCAPE ROOM')}
               <div class="dst-lucas-kicker">⏳ 1086 TIME-TRAVEL ESCAPE ROOM • HAMPSHIRE FOLIO 46v</div>
               <h2 class="dst-lucas-title">ESCAPE THE 1086 DOMESDAY AUDIT</h2>
               <p class="dst-lucas-sub">
@@ -1424,7 +1424,7 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
     const slide = DOMESDAY_PROLOGUE_SLIDES[state.prologueIdx] || DOMESDAY_PROLOGUE_SLIDES[0];
     const isLast = state.prologueIdx >= DOMESDAY_PROLOGUE_SLIDES.length - 1;
     return renderAtmosphericCinemaHTML({
-      topLeftLabel: 'THE HISTORY REVISION HUB • 1086 DOMESDAY ARCHIVE CINEMA',
+      topLeftLabel: 'HISTORYSTEP • 1086 DOMESDAY ARCHIVE CINEMA',
       topRightLabel: `SCENE ${state.prologueIdx + 1} OF ${DOMESDAY_PROLOGUE_SLIDES.length} • 🎙️ STUDIO VOICEOVER`,
       slideIndex: state.prologueIdx,
       totalSlides: DOMESDAY_PROLOGUE_SLIDES.length,
@@ -1453,7 +1453,7 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
     const slide = DOMESDAY_EPILOGUE_SLIDES[state.epilogueIdx] || DOMESDAY_EPILOGUE_SLIDES[0];
     const isLast = state.epilogueIdx >= DOMESDAY_EPILOGUE_SLIDES.length - 1;
     return renderAtmosphericCinemaHTML({
-      topLeftLabel: 'THE HISTORY REVISION HUB • 1086 CINEMATIC ENDING',
+      topLeftLabel: 'HISTORYSTEP • 1086 CINEMATIC ENDING',
       topRightLabel: `FINALE ${state.epilogueIdx + 1} OF ${DOMESDAY_EPILOGUE_SLIDES.length} • 🎙️ STUDIO VOICEOVER`,
       slideIndex: state.epilogueIdx,
       totalSlides: DOMESDAY_EPILOGUE_SLIDES.length,

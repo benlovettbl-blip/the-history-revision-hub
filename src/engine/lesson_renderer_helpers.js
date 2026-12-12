@@ -3766,7 +3766,7 @@ export function renderLessonVideos(videos, lesson, unitId) {
             ${
               vid.hub_original
                 ? `
-              <span class="video-shelf-hub-badge" style="display:inline-flex;align-items:center;gap:4px;background:#fef3c7;color:#92400e;border:1px solid #f59e0b;padding:2px 8px;border-radius:999px;font-size:0.72rem;font-weight:800;letter-spacing:0.2px;" title="Original Painting Tour by The History Revision Hub">
+              <span class="video-shelf-hub-badge" style="display:inline-flex;align-items:center;gap:4px;background:#fef3c7;color:#92400e;border:1px solid #f59e0b;padding:2px 8px;border-radius:999px;font-size:0.72rem;font-weight:800;letter-spacing:0.2px;" title="Original Painting Tour by HistoryStep">
                 <i class="fa-solid fa-star" style="color:#d97706;"></i> Hub Original
               </span>
             `
@@ -4983,8 +4983,8 @@ export function renderSourceUtilityTaskHTML(task, lessonIndex, tIdx, unitId, les
     stimulus: [],
     sourceExtract: `<div class="proj-pair-grid">${buildProjSourcePane(sourceA, 'A')}${buildProjSourcePane(sourceB, 'B')}</div>`,
     projectorFooter: isKs3TaskUnit
-      ? 'Key Stage 3 History &bull; Primary Source Enquiry &bull; The History Revision Hub'
-      : `Pearson Edexcel GCSE History &bull; ${getCanonicalGcsePaperCode(unitId)} &bull; The History Revision Hub`,
+      ? 'Key Stage 3 History &bull; Primary Source Enquiry &bull; HistoryStep'
+      : `Pearson Edexcel GCSE History &bull; ${getCanonicalGcsePaperCode(unitId)} &bull; HistoryStep`,
   });
 
   const suHasOuterStripStem = Boolean(task.question || task.stem || task.text || task.prompt);
@@ -5325,8 +5325,8 @@ export function renderHistoricalInterpretationsTaskHTML(
     stimulus: [],
     sourceExtract: hiProjExtract,
     projectorFooter: isKs3TaskUnit
-      ? 'Key Stage 3 History &bull; Historical Interpretations &bull; The History Revision Hub'
-      : `Pearson Edexcel GCSE History &bull; ${getCanonicalGcsePaperCode(unitId)} &bull; The History Revision Hub`,
+      ? 'Key Stage 3 History &bull; Historical Interpretations &bull; HistoryStep'
+      : `Pearson Edexcel GCSE History &bull; ${getCanonicalGcsePaperCode(unitId)} &bull; HistoryStep`,
   });
 
   const hiHasOuterStripStem = Boolean(task.question || task.stem || task.text || task.prompt);

@@ -82,6 +82,9 @@
 /aqa-gcse-conflict-interwar-1918-1939*
   Cache-Control: no-cache, must-revalidate, max-age=0
 
+/aqa-gcse-conflict-in-asia-1950-1975*
+  Cache-Control: no-cache, must-revalidate, max-age=0
+
 /aqa-gcse-conflict-first-world-war-1894-1918*
   Cache-Control: no-cache, must-revalidate, max-age=0
 
@@ -95,6 +98,9 @@
   Cache-Control: no-cache, must-revalidate, max-age=0
 
 /aqa-gcse-power-and-the-people-c1170-present*
+  Cache-Control: no-cache, must-revalidate, max-age=0
+
+/aqa-gcse-migration-empires-and-the-people-c790-present*
   Cache-Control: no-cache, must-revalidate, max-age=0
 
 /aqa-gcse-elizabethan-england-c1568-1603*

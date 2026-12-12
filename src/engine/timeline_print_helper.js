@@ -107,7 +107,7 @@ export function buildPrintableTimelineHTML({
     <header class="hdr">
       <div>
         <div class="brand" data-department-name="The History Department">
-          <span class="school-brand-target">The History Revision Hub</span> &bull; ${escapeHtml(subtitle)} &bull; ${isRecall ? 'Write-On Recall Sheet' : 'Master Chronological Revision Sheet'}
+          <span class="school-brand-target">HistoryStep</span> &bull; ${escapeHtml(subtitle)} &bull; ${isRecall ? 'Write-On Recall Sheet' : 'Master Chronological Revision Sheet'}
         </div>
         <h1>${escapeHtml(courseTitle)} (${rows.length} Milestones)</h1>
       </div>
@@ -127,8 +127,8 @@ export function buildPrintableTimelineHTML({
       <tbody>${rowsHtml}</tbody>
     </table>
     <footer class="foot">
-      <span>${isRecall ? 'Retrieval Task: Complete the final column from memory in blue/black pen, then check against the Living Timeline in green pen.' : 'The History Revision Hub — Chronological Revision Summary'}</span>
-      <span>historyrevisionhub.co.uk</span>
+      <span>${isRecall ? 'Retrieval Task: Complete the final column from memory in blue/black pen, then check against the Living Timeline in green pen.' : 'HistoryStep — Chronological Revision Summary'}</span>
+      <span>historystep.co.uk</span>
     </footer>
   </div>
 </body>

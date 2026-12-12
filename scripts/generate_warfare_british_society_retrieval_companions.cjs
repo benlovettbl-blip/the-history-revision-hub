@@ -380,7 +380,7 @@ const THEMATIC_TIMELINE = [
 
 function renderThematicSpreadPage(lessonLeft, lessonRight, pageNum, totalPages, pillPrefix, footerPrefix, isLondon = false) {
   const renderCol = (lesson) => {
-    const qrSvg = generateQrSvg(`https://historyrevisionhub.co.uk/?view=lessons&unit=warfare_british_society&lesson=${encodeURIComponent(lesson.lessonId)}`);
+    const qrSvg = generateQrSvg(`https://historystep.co.uk/?view=lessons&unit=warfare_british_society&lesson=${encodeURIComponent(lesson.lessonId)}`);
     const displayNum = isLondon ? `Enquiry ${lesson.lessonNum - 16}` : `${lesson.lessonNum}`;
     const qsHtml = lesson.questions
       .map(
@@ -489,7 +489,7 @@ function renderThematicMarkingBankPage(ktHeader, lessonsFour, pageNum) {
     <div class="th-mb-grid">${cardsHtml}</div>
 
     <div class="page-footer">
-      <div>The History Revision Hub &bull; Warfare &amp; British Society Marking Bank</div>
+      <div>HistoryStep &bull; Warfare &amp; British Society Marking Bank</div>
       <div>Page ${pageNum} of 16</div>
     </div>
   </div>`;
@@ -615,7 +615,7 @@ function buildThematicCompanionHtml(thematicLessons) {
   <div class="a4-page page-container cover-page" id="page-1">
     <div>
       <div class="cover-top-banner" data-department-name="The History Department">
-        <span><span class="school-brand-target">The History Department</span> &bull; THE HISTORY REVISION HUB</span>
+        <span><span class="school-brand-target">The History Department</span> &bull; HISTORYSTEP</span>
         <span>EDEXCEL GCSE OPTION 12 (1HI0/12)</span>
       </div>
       <h1 class="cover-title">Warfare and British society, c1250–present</h1>
@@ -709,7 +709,7 @@ function buildThematicCompanionHtml(thematicLessons) {
     </div>
 
     <div class="page-footer">
-      <div>The History Revision Hub &bull; Master Chronology &amp; Thematic Matrix</div>
+      <div>HistoryStep &bull; Master Chronology &amp; Thematic Matrix</div>
       <div>Page 2 of 16</div>
     </div>
   </div>
@@ -766,7 +766,7 @@ function buildThematicCompanionHtml(thematicLessons) {
     </div>
 
     <div class="page-footer">
-      <div>The History Revision Hub &bull; 6-Factor Analytical Synthesis</div>
+      <div>HistoryStep &bull; 6-Factor Analytical Synthesis</div>
       <div>Page 11 of 16</div>
     </div>
   </div>
@@ -838,7 +838,7 @@ function buildThematicCompanionHtml(thematicLessons) {
     </div>
 
     <div class="page-footer">
-      <div>The History Revision Hub &bull; Prescribed Case Studies &amp; Section B Technique</div>
+      <div>HistoryStep &bull; Prescribed Case Studies &amp; Section B Technique</div>
       <div>Page 12 of 16</div>
     </div>
   </div>
@@ -910,7 +910,7 @@ function renderLondonMarkingBankPage(partLabel, threeLessons, pageNum, includeEx
     </div>
 
     <div class="page-footer">
-      <div>The History Revision Hub &bull; London &amp; WWII Historic Environment Marking Bank</div>
+      <div>HistoryStep &bull; London &amp; WWII Historic Environment Marking Bank</div>
       <div>Page ${pageNum} of 8</div>
     </div>
   </div>`;
@@ -993,7 +993,7 @@ function buildLondonCompanionHtml(kt5Lessons) {
   <div class="a4-page page-container cover-page" id="page-1">
     <div>
       <div class="cover-top-banner" data-department-name="The History Department">
-        <span><span class="school-brand-target">The History Department</span> &bull; THE HISTORY REVISION HUB</span>
+        <span><span class="school-brand-target">The History Department</span> &bull; HISTORYSTEP</span>
         <span>PAPER 1 SECTION A (1HI0/12)</span>
       </div>
       <h1 class="cover-title">London and the Second World War, 1939–45</h1>
@@ -1121,7 +1121,7 @@ function buildLondonCompanionHtml(kt5Lessons) {
     </div>
 
     <div class="page-footer">
-      <div>The History Revision Hub &bull; London &amp; WWII Chronology &amp; Substantive Matrix</div>
+      <div>HistoryStep &bull; London &amp; WWII Chronology &amp; Substantive Matrix</div>
       <div>Page 7 of 8</div>
     </div>
   </div>
@@ -1201,7 +1201,7 @@ function buildLondonCompanionHtml(kt5Lessons) {
     </div>
 
     <div class="page-footer">
-      <div>The History Revision Hub &bull; London &amp; WWII Archive Typology &amp; Exam Formula</div>
+      <div>HistoryStep &bull; London &amp; WWII Archive Typology &amp; Exam Formula</div>
       <div>Page 8 of 8</div>
     </div>
   </div>

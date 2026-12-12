@@ -2,7 +2,7 @@
 /**
  * scripts/generate_retrieval_companion.cjs
  *
- * THE HISTORY REVISION HUB — Unified Gen-2 Master Knowledge Retrieval Companion compiler.
+ * HISTORYSTEP — Unified Gen-2 Master Knowledge Retrieval Companion compiler.
  * Replaces every legacy per-unit companion / quiz-booklet script.
  *
  * Usage:

@@ -25,7 +25,7 @@ const SCRATCH_PREVIEWS =
   'C:\\Users\\fives\\.gemini\\antigravity\\brain\\af555b65-e764-4e7f-bf24-18e930dbf7bc\\scratch\\print_previews_aqa_norman';
 
 const TOTAL_PAGES = 32;
-const HUB_BASE = 'https://historyrevisionhub.co.uk';
+const HUB_BASE = 'https://historystep.co.uk';
 
 const UNIT_DATA = JSON.parse(
   fs.readFileSync(path.join(ROOT, 'data', 'aqa_norman_england.json'), 'utf8'),
@@ -353,7 +353,7 @@ function renderFrontCover() {
     <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%; gap: 4px;">
       <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #1b365d; padding-bottom: 2.5px; flex-shrink: 0;">
         <span style="font-family: 'Inter', sans-serif; font-size: 8.1pt; font-weight: 900; letter-spacing: 0.4px; text-transform: uppercase; color: #1b365d;">
-          <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep
         </span>
         <span style="font-family: 'Inter', sans-serif; font-size: 7.9pt; font-weight: 800; text-transform: uppercase; color: #ffffff; background: #1b365d; padding: 1.5px 8px; border-radius: 2px;">
           For AQA GCSE (9&ndash;1) &bull; Paper 2B (8145/2B/A)
@@ -460,7 +460,7 @@ function renderFrontCover() {
         </div>
       </div>
 
-      ${renderFooterStrip(1, 'Independent Publication • Not endorsed by AQA • History Revision Hub', true)}
+      ${renderFooterStrip(1, 'Independent Publication • Not endorsed by AQA • HistoryStep', true)}
     </div>
   </div>`;
 }

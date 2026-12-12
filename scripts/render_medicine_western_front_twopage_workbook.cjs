@@ -98,7 +98,7 @@ function renderFooterStrip(pageNum, _quipText, totalPages = 28) {
   } else {
     return `
       <div class="page-footer-strip">
-        <span class="footer-quip" style="text-align: left; flex: 1; margin-right: 8px; font-style: normal;">The History Department &bull; The History Revision Hub &bull; Retain for GCSE Revision</span>
+        <span class="footer-quip" style="text-align: left; flex: 1; margin-right: 8px; font-style: normal;">The History Department &bull; HistoryStep &bull; Retain for GCSE Revision</span>
         <span class="footer-page-num">Page ${pageNum} of ${totalPages}</span>
       </div>`;
   }
@@ -1425,8 +1425,8 @@ function renderWfBackCover(cfgList, quipText) {
         <div style="display: grid; grid-template-columns: repeat(6, 1fr); gap: 4px;">
           ${cfgList
             .map((cfg, idx) => {
-              const lessonUrl = `https://historyrevisionhub.co.uk/?unit=edexcel_medicine&lesson=${cfg.id}&view=lessons`;
-              const quizUrl = `https://historyrevisionhub.co.uk/?unit=edexcel_medicine&lesson=${cfg.id}&quiz=true`;
+              const lessonUrl = `https://historystep.co.uk/?unit=edexcel_medicine&lesson=${cfg.id}&view=lessons`;
+              const quizUrl = `https://historystep.co.uk/?unit=edexcel_medicine&lesson=${cfg.id}&quiz=true`;
               const lessonQrSvg = generateQrSvg(lessonUrl);
               const quizQrSvg = generateQrSvg(quizUrl);
               const shortLabels = [
@@ -1690,7 +1690,7 @@ function buildWesternFrontTwoPageWorkbook(unitData, period) {
       <!-- Top Department & Specification Header Strip -->
       <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #0f284e; padding-bottom: 4px; margin-bottom: 6px;">
         <span data-department-name="The History Department" style="font-family: 'Inter', sans-serif; font-size: 8.5pt; font-weight: 900; letter-spacing: 0.5px; text-transform: uppercase; color: #0f284e;">
-          <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep
         </span>
         <span style="font-family: 'Inter', sans-serif; font-size: 8.5pt; font-weight: 800; text-transform: uppercase; color: #0f284e;">
           For Edexcel GCSE (9-1) History &bull; Paper 1 Section A
@@ -2172,7 +2172,7 @@ function buildWesternFrontTwoPageWorkbook(unitData, period) {
 
   const wfQrLessons = wfConfigs.map((cfg) => ({
     label: `KT 5.${cfg.lessonNum}`,
-    url: `https://historyrevisionhub.co.uk/?view=reading&unit=edexcel_medicine&lesson=5.${cfg.lessonNum}`,
+    url: `https://historystep.co.uk/?view=reading&unit=edexcel_medicine&lesson=5.${cfg.lessonNum}`,
   }));
 
   // ====================================================================

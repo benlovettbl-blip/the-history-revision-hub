@@ -1,5 +1,5 @@
 /**
- * History Revision Hub — Automated Textbook Injector & Balance CLI Tool
+ * HistoryStep — Automated Textbook Injector & Balance CLI Tool
  *
  * Usage:
  *   node scripts/auto_balance_textbook.cjs [kt1 | kt2 | kt3 | all]
@@ -285,7 +285,7 @@ async function auditTextbook(config, browser) {
  */
 function printAuditTable(topicId, title, results) {
   console.log(`\n===============================================================`);
-  console.log(`📚 History Revision Hub — Automated Page & Disciplinary Audit`);
+  console.log(`📚 HistoryStep — Automated Page & Disciplinary Audit`);
   console.log(`   Target: [${topicId.toUpperCase()}] — ${title}`);
   console.log(`===============================================================\n`);
 

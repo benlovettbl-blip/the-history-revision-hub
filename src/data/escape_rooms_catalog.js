@@ -12,7 +12,7 @@ export const ESCAPE_ROOMS_GALLERY_SEO = {
   aliases: ['escape-room', 'missions', 'history-escape-rooms', 'escape_rooms'],
   heading: 'History Escape Rooms & Archival Missions',
   seoTitle:
-    'History Escape Rooms & Interactive Missions | GCSE, KS3 & KS2 | The History Revision Hub',
+    'History Escape Rooms & Interactive Missions | GCSE, KS3 & KS2 | HistoryStep',
   metaDescription:
     'Play free, zero-login UK History Escape Rooms & Archival Missions covering Edexcel & AQA GCSE Elizabethan England, American West, 1086 Norman Domesday Audit, and WW2 Home Front.',
   ogImage: '/images/eee/kt1/mary_escaping_lochleven_shirreff.jpg',
@@ -48,7 +48,7 @@ export const ALL_ESCAPE_ROOMS_CATALOG = [
     coverPosition: 'center 22%',
     coverAlt: 'Oil painting of Mary, Queen of Scots escaping Lochleven Castle by torchlight',
     seoTitle:
-      'The Cipher of Fotheringhay: Elizabethan England Escape Room (Edexcel & AQA GCSE) | The History Revision Hub',
+      'The Cipher of Fotheringhay: Elizabethan England Escape Room (Edexcel & AQA GCSE) | HistoryStep',
     metaDescription:
       'Free online Elizabethan England History Escape Room for Edexcel GCSE (1558–88), AQA GCSE Elizabethan England (c1568–1603) and KS3 Tudors. Crack the 1586 Babington Plot cipher, Ridolfi, Throckmorton & Walsingham spy traps.',
     keywords: [
@@ -88,7 +88,7 @@ export const ALL_ESCAPE_ROOMS_CATALOG = [
     coverPosition: 'center 28%',
     coverAlt: 'Norman stone keep and fortified curtain wall in southern England',
     seoTitle:
-      'Escape the 1086 Domesday Audit | Norman Conquest & Medieval England Escape Room | The History Revision Hub',
+      'Escape the 1086 Domesday Audit | Norman Conquest & Medieval England Escape Room | HistoryStep',
     metaDescription:
       'Free online 1086 Domesday Book & Norman Conquest History Escape Room for KS3 Medieval England and Edexcel GCSE Anglo-Saxon & Norman England (c1060–88). Solve Bayeux charter, tax vault, and Domesday Latin puzzles.',
     keywords: [
@@ -128,7 +128,7 @@ export const ALL_ESCAPE_ROOMS_CATALOG = [
     coverPosition: 'center 35%',
     coverAlt: '1869 Promontory Summit photograph celebrating the completion of the Transcontinental Railroad',
     seoTitle:
-      'The Frontier Chronicle: American West Escape Room (Edexcel GCSE 1835–1895) | The History Revision Hub',
+      'The Frontier Chronicle: American West Escape Room (Edexcel GCSE 1835–1895) | HistoryStep',
     metaDescription:
       'Free online American West History Escape Room for Edexcel GCSE (c1835–c1895). Navigate the Oregon Trail, 1862 Homestead Act, Transcontinental Railroad, Plains Wars & Black Hills (Pahá Sápa) crisis.',
     keywords: [
@@ -168,7 +168,7 @@ export const ALL_ESCAPE_ROOMS_CATALOG = [
     coverPosition: 'center 42%',
     coverAlt: 'Smoke rising over Tower Bridge and the River Thames during the London Blitz, 7 September 1940',
     seoTitle:
-      'The Home Front Escape (1939–1945) | World War II Classroom Escape Room (KS2 & KS3) | The History Revision Hub',
+      'The Home Front Escape (1939–1945) | World War II Classroom Escape Room (KS2 & KS3) | HistoryStep',
     metaDescription:
       'Free online World War II Home Front Escape Room for KS2 & KS3 History. Pack a 1939 evacuee suitcase, pass the Blitz shelter check, solve the Ration Vault & crack Bletchley Park Enigma rotors.',
     keywords: [
@@ -209,7 +209,7 @@ export const ALL_ESCAPE_ROOMS_CATALOG = [
     coverPosition: 'center 32%',
     coverAlt: 'Medieval illuminated manuscript illustrating a physician and apothecary compounding herbal remedies',
     seoTitle:
-      'Quacks & Cures: Medicine Through Time Game (Edexcel GCSE & AQA Health and the People) | The History Revision Hub',
+      'Quacks & Cures: Medicine Through Time Game (Edexcel GCSE & AQA Health and the People) | HistoryStep',
     metaDescription:
       'Free online Medicine Through Time & Health and the People classroom game for Edexcel GCSE (c1250–Present & Western Front) and AQA GCSE (8145/2A). Play 5 clinical eras from 1348 Black Death to Lister, 1917 RAMC triage & the NHS.',
     keywords: [
@@ -249,7 +249,7 @@ export const ALL_ESCAPE_ROOMS_CATALOG = [
     coverPosition: 'center 30%',
     coverAlt: 'November 1918 Berlin crowd demonstrating in support of the Ebert-Scheidemann Weimar Republic',
     seoTitle:
-      'Chancellor on the Brink: Weimar Germany Game (Edexcel & AQA GCSE Germany) | The History Revision Hub',
+      'Chancellor on the Brink: Weimar Germany Game (Edexcel & AQA GCSE Germany) | HistoryStep',
     metaDescription:
       'Free online Weimar & Nazi Germany classroom simulation for Edexcel GCSE (1918–39) and AQA GCSE Germany (1890–1945). Navigate 1923 hyperinflation, Kapp & Munich Putsches, Stresemann, and Article 48 decrees.',
     keywords: [
@@ -290,7 +290,7 @@ export const ALL_ESCAPE_ROOMS_CATALOG = [
     coverPosition: 'center 45%',
     coverAlt: 'Archaeological excavation of the waterlogged Bronze Age timber stilt village at Must Farm, Cambridgeshire',
     seoTitle:
-      'Embers Over the Fen: Must Farm Bronze Age Game (KS2 Stone Age to Iron Age) | The History Revision Hub',
+      'Embers Over the Fen: Must Farm Bronze Age Game (KS2 Stone Age to Iron Age) | HistoryStep',
     metaDescription:
       'Free KS2 Stone Age to Iron Age Bronze Age archaeology game exploring Must Farm in Cambridgeshire: stilted roundhouses, waterlogged preservation, Britain’s oldest complete wheel, and prehistoric trade.',
     keywords: [
@@ -328,7 +328,7 @@ export const ALL_ESCAPE_ROOMS_CATALOG = [
     coverPosition: 'center 48%',
     coverAlt: 'Panoramic view of the Vindolanda Roman frontier fort excavations and reconstructed timber watchtower near Hadrian’s Wall',
     seoTitle:
-      'Ink on the Frontier: Vindolanda Roman Britain Game (KS2 Romans & Hadrian’s Wall) | The History Revision Hub',
+      'Ink on the Frontier: Vindolanda Roman Britain Game (KS2 Romans & Hadrian’s Wall) | HistoryStep',
     metaDescription:
       'Free KS2 Romans in Britain interactive archaeology lab at Vindolanda Fort near Hadrian’s Wall. Decode Claudia Severa’s wooden birthday tablet, pack Roman soldier kit, and explore frontier diversity.',
     keywords: [
@@ -366,7 +366,7 @@ export const ALL_ESCAPE_ROOMS_CATALOG = [
     coverPosition: 'center 28%',
     coverAlt: '1923 archival photograph of Howard Carter and Egyptian archaeologists carefully dismantling Tutankhamun’s gilded shrine inside Tomb KV62',
     seoTitle:
-      'Candlelight in the Valley: Tutankhamun Tomb KV62 Game (KS2 Ancient Egypt) | The History Revision Hub',
+      'Candlelight in the Valley: Tutankhamun Tomb KV62 Game (KS2 Ancient Egypt) | HistoryStep',
     metaDescription:
       'Free KS2 Ancient Egypt interactive archaeology lab exploring the 1922 opening of Tutankhamun’s Tomb KV62 with Hussein Abdel Rassoul and Howard Carter. Conserve treasures and open the four golden shrines.',
     keywords: [

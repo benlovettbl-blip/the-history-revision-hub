@@ -78,7 +78,7 @@ function getJson(url) {
         url,
         {
           headers: {
-            'User-Agent': 'TheHistoryRevisionHub/1.0 (https://historyrevisionhub.co.uk; contact@historyrevisionhub.co.uk)',
+            'User-Agent': 'TheHistoryRevisionHub/1.0 (https://historystep.co.uk; contact@historystep.co.uk)',
           },
         },
         (res) => {
@@ -105,7 +105,7 @@ function downloadBuffer(url, redirects = 0) {
         url,
         {
           headers: {
-            'User-Agent': 'TheHistoryRevisionHub/1.0 (https://historyrevisionhub.co.uk; contact@historyrevisionhub.co.uk)',
+            'User-Agent': 'TheHistoryRevisionHub/1.0 (https://historystep.co.uk; contact@historystep.co.uk)',
           },
         },
         (res) => {
@@ -218,12 +218,12 @@ async function renderInHouseMap() {
     'crime_punishment_britain_map_ks2.png': {
       title: 'Map of Crime and Punishment Landmarks Across Britain (AD 43–Present)',
       date: '2026 (Historical Map: AD 43–Present)',
-      creator: 'The History Revision Hub Cartography Studio',
-      repository: 'The History Revision Hub Original Digital Cartography',
+      creator: 'HistoryStep Cartography Studio',
+      repository: 'HistoryStep Original Digital Cartography',
       accession_id: 'HRH-MAP-KS2-CRIME-01',
       rights_status: 'Original In-House Studio Creation — 100% Commercial Copyright Cleared',
       commercial_use_permitted: true,
-      source_url: 'https://historyrevisionhub.co.uk',
+      source_url: 'https://historystep.co.uk',
     },
   };
 

@@ -14,7 +14,7 @@
  * - Page 8: Master 25-Question Knowledge Retrieval Quiz Back Cover (Partner Quiz / Solo Practice)
  * - Dynamic Auto-Balancing Typography: Automatically calibrates font-size and leading per page
  *   to ensure 0px overflow, positive clearance (>= +20px), and >= 95% space utilization
- * - 100% Institutional Neutrality (strictly "The History Revision Hub", zero school names)
+ * - 100% Institutional Neutrality (strictly "HistoryStep", zero school names)
  */
 
 const fs = require('fs');
@@ -1024,7 +1024,7 @@ function buildHtml() {
        ======================================================================= -->
   <div class="page cover-page" id="page-1">
     <div class="cover-top-masthead">
-      <span class="cover-series">The History Revision Hub</span>
+      <span class="cover-series">HistoryStep</span>
       <span class="cover-sub-series">Key Stage 3 Companion Textbook</span>
     </div>
 
@@ -1081,7 +1081,7 @@ function buildHtml() {
     </div>
 
     <div class="running-footer">
-      <span>The History Revision Hub &bull; Master Classroom Textbook</span>
+      <span>HistoryStep &bull; Master Classroom Textbook</span>
       <span>Water &amp; Sanitation Through Time</span>
       <span class="page-pill">Page 1</span>
     </div>
@@ -1115,7 +1115,7 @@ function buildHtml() {
     </div>
 
     <div class="running-footer" style="padding: 3mm 0 0 0; margin-top: 4px;">
-      <span>The History Revision Hub &bull; Master Chronology</span>
+      <span>HistoryStep &bull; Master Chronology</span>
       <span>Water &amp; Sanitation Through Time</span>
       <span class="page-pill">Page 2</span>
     </div>
@@ -1139,8 +1139,8 @@ function buildHtml() {
         return `
     <div class="page page-lesson page-lesson-${idx + 1}" id="page-${pageNum}">
       <div class="running-header">
-        <span>${isVerso ? `Water &amp; Sanitation Through Time &bull; Enquiry ${enqNum}` : `The History Revision Hub &bull; KS3 Companion Textbook`}</span>
-        <span class="running-header-right">${isVerso ? `The History Revision Hub` : `Enquiry ${enqNum} &bull; ${lesson.short_title || lesson.title}`}</span>
+        <span>${isVerso ? `Water &amp; Sanitation Through Time &bull; Enquiry ${enqNum}` : `HistoryStep &bull; KS3 Companion Textbook`}</span>
+        <span class="running-header-right">${isVerso ? `HistoryStep` : `Enquiry ${enqNum} &bull; ${lesson.short_title || lesson.title}`}</span>
       </div>
 
       <div class="page-lesson-content">
@@ -1172,7 +1172,7 @@ function buildHtml() {
 
       <div class="running-footer">
         <span>Enquiry ${enqNum}: ${lesson.short_title || lesson.title}</span>
-        <span>The History Revision Hub</span>
+        <span>HistoryStep</span>
         <span class="page-pill">Page ${pageNum}</span>
       </div>
     </div>
@@ -1221,7 +1221,7 @@ function buildHtml() {
     </div>
 
     <div class="running-footer" style="padding: 3mm 0 0 0; margin-top: 4px;">
-      <span>The History Revision Hub &bull; Master Retrieval Quiz</span>
+      <span>HistoryStep &bull; Master Retrieval Quiz</span>
       <span>Water &amp; Sanitation Through Time</span>
       <span class="page-pill">Page 8</span>
     </div>

@@ -2252,8 +2252,8 @@ async function main() {
         artifact_title:
           'Reference Map: Arrival & Spread of the Black Death Across Europe and Medieval Britain, 1347–1350 (GIS Historical Atlas)',
         date: '1347–1350 (2026 Digital GIS Edition)',
-        creator: 'The History Revision Hub Cartographic Studio (d3-geo / Natural Earth 1:10m Medieval GIS Vectors)',
-        repository: 'The History Revision Hub Original Cartographic Archive',
+        creator: 'HistoryStep Cartographic Studio (d3-geo / Natural Earth 1:10m Medieval GIS Vectors)',
+        repository: 'HistoryStep Original Cartographic Archive',
         accession_id: 'HRH-GIS-MED-KT1-1348',
         source_url: 'https://www.naturalearthdata.com/',
         rights_status: 'Original Hub Cartographic IP (Public Domain Natural Earth 1:10m GIS Vectors)',
@@ -2270,8 +2270,8 @@ async function main() {
         artifact_title:
           'Reference Map: The Great Plague of London (1665): Out-Parishes, Walled City, Pest Houses & Plague Pits (GIS Historical Atlas)',
         date: '1665 (2026 Digital GIS Edition)',
-        creator: 'The History Revision Hub Cartographic Studio (d3-geo / ONS London Borough & Tidal Thames GIS Vectors)',
-        repository: 'The History Revision Hub Original Cartographic Archive',
+        creator: 'HistoryStep Cartographic Studio (d3-geo / ONS London Borough & Tidal Thames GIS Vectors)',
+        repository: 'HistoryStep Original Cartographic Archive',
         accession_id: 'HRH-GIS-MED-KT2-1665',
         source_url: 'https://www.naturalearthdata.com/',
         rights_status: 'Original Hub Cartographic IP (Open Government Licence v3.0 / Public Domain GIS Vectors)',
@@ -2289,8 +2289,8 @@ async function main() {
         artifact_title:
           'Reference Map: Victorian London Public Health (1854–75): John Snow’s Soho Investigation & Bazalgette’s Intercepting Sewers (GIS Historical Atlas)',
         date: '1854–1875 (2026 Digital GIS Edition)',
-        creator: 'The History Revision Hub Cartographic Studio (d3-geo / WGS84 Soho & ONS London Thames GIS Vectors)',
-        repository: 'The History Revision Hub Original Cartographic Archive',
+        creator: 'HistoryStep Cartographic Studio (d3-geo / WGS84 Soho & ONS London Thames GIS Vectors)',
+        repository: 'HistoryStep Original Cartographic Archive',
         accession_id: 'HRH-GIS-MED-KT3-1854',
         source_url: 'https://www.naturalearthdata.com/',
         rights_status: 'Original Hub Cartographic IP (Open Government Licence v3.0 / Public Domain GIS Vectors)',

@@ -35,7 +35,7 @@ const { renderGcseOpenVerso, getGcseOpenVersoScript } = require('./components/re
 const { UNIT_SPEC_MAP } = require('./components/get_canonical_spec.cjs');
 
 const ROOT = path.resolve(__dirname, '..');
-const HUB_BASE = 'https://historyrevisionhub.co.uk';
+const HUB_BASE = 'https://historystep.co.uk';
 const B1_SPEC_JSON = JSON.parse(
   fs.readFileSync(path.join(ROOT, 'public', 'data', 'specifications', 'paper2_b1_anglo_saxon_norman.json'), 'utf8'),
 );

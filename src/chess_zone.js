@@ -1,5 +1,5 @@
 /**
- * The History Revision Hub — Chess Club & Strategy Corner
+ * HistoryStep — Chess Club & Strategy Corner
  * 100% Zero-Server Architecture:
  *  - Solo Play (Historical Bots, Daily Puzzle, 2-Player Pass-and-Play)
  *  - Offline Tactical Drills (Rookie & Classic Challenges)

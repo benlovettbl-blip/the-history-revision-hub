@@ -217,6 +217,7 @@ const UNIT_TIMESCALE_META = {
   aqa_germany: { study_type: 'period', start: 1890, end: 1945, span: 55 },
   aqa_health_people: { study_type: 'thematic', start: 1000, end: 2025, span: 1025 },
   aqa_power_people: { study_type: 'thematic', start: 1170, end: 2015, span: 845 },
+  aqa_migration_empires: { study_type: 'thematic', start: 790, end: 2025, span: 1235 },
   aqa_norman_england: { study_type: 'depth', start: 1066, end: 1100, span: 34 },
   australia: { study_type: 'ks3_enquiry', start: 1770, end: 1901, span: 131 },
   cme_new: { study_type: 'period', start: 1945, end: 1995, span: 50 },
@@ -497,6 +498,9 @@ function getBoardFamily(unitId) {
   }
   if (unitId === 'aqa_power_people' || unitId === 'monarchy_religion_power') {
     return 'power_protest';
+  }
+  if (unitId === 'migrants_britain' || unitId === 'aqa_migration_empires' || unitId === 'first_british_empire' || unitId === 'second_british_empire') {
+    return 'migration_empire';
   }
   if (unitId === 'weimar_nazi_germany' || unitId === 'aqa_germany') {
     return 'germany_1918_45';

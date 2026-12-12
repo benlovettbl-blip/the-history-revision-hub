@@ -1,5 +1,5 @@
 /**
- * History Revision Hub — All-Through Master Substantive Golden Threads (KS2 → KS3 → GCSE)
+ * HistoryStep — All-Through Master Substantive Golden Threads (KS2 → KS3 → GCSE)
  *
  * Grounded in Christine Counsell's principles of vertical curriculum coherence and "hinterland" schema building.
  * Tracks 4 overarching substantive & disciplinary Golden Threads across all 30 live courses:

@@ -2,7 +2,7 @@
 /**
  * scripts/render_youtube_cram.mjs <unit_id> [options]
  *
- * $0.00-TTS Whole-Unit / Key-Topic Cram Long-Form Video Compiler for The History Revision Hub.
+ * $0.00-TTS Whole-Unit / Key-Topic Cram Long-Form Video Compiler for HistoryStep.
  * Stitches existing Studio-voiced Quick Story MP3s + Caviglioli diagrams + zero-crop archival
  * plates into 10–38 minute 1080p YouTube Cram MP4s with clickable 00:00 chapters, Key Topic
  * dividers, Lesson bumpers, custom 1280x720 thumbnails, and upload_youtube_api.mjs-ready guides.
@@ -61,8 +61,8 @@ const SEO = SEO_MAP[UNIT_ID] || {
   titleSuffix: 'GCSE History',
   playlist: `GCSE History: ${UNIT_ID}`,
   shortsPlaylist: '60-Second GCSE History Source Tours',
-  unitUrl: 'https://historyrevisionhub.co.uk/',
-  hashtags: '#GCSEHistory #HistoryRevision #TheHistoryRevisionHub',
+  unitUrl: 'https://historystep.co.uk/',
+  hashtags: '#GCSEHistory #HistoryRevision #HistoryStep',
   examCodes: 'UK GCSE History',
 };
 
@@ -367,7 +367,7 @@ async function renderCramTitleCard({ cramTitle, subtitle, lessonCount, stageCoun
     <text x="960" y="655" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="600" fill="#fde68a">${escXml(subtitle)}</text>
     <rect x="440" y="716" width="1040" height="68" rx="34" fill="#1e293b" stroke="#fbbf24" stroke-width="2"/>
     <text x="960" y="760" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#f8fafc">${lessonCount} Chronological Enquiries  •  ${stageCount} Visual Key Stages  •  2027 Exam Edition</text>
-    <text x="960" y="924" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#fbbf24">The History Revision Hub  •  historyrevisionhub.co.uk</text>
+    <text x="960" y="924" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#fbbf24">HistoryStep  •  historystep.co.uk</text>
   </svg>`;
   await sharp(Buffer.from(svg)).png({ compressionLevel: 6 }).toFile(outPath);
 }
@@ -449,7 +449,7 @@ async function renderLessonBumper({ seqIdx, totalLessons, ktNum, lessonTitle, st
            <text x="960" y="694" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="800" fill="#0f172a">${escXml(datesBadge)}</text>`
         : ''
     }
-    <text x="960" y="858" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="600" fill="#cbd5e1">The History Revision Hub  •  ${escXml(SEO.examCodes)}</text>
+    <text x="960" y="858" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="600" fill="#cbd5e1">HistoryStep  •  ${escXml(SEO.examCodes)}</text>
   </svg>`;
   await sharp(Buffer.from(svg)).png({ compressionLevel: 6 }).toFile(outPath);
 }
@@ -538,8 +538,8 @@ async function renderQuickStorySlide({ card, index, total, seqIdx, totalLessons,
     ${bodySvg}
     ${progressSvg}
 
-    <text x="68" y="1028" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="600" fill="#94a3b8">The History Revision Hub  •  Interactive lessons, sources, quizzes &amp; workbooks</text>
-    <text x="1845" y="1028" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#fbbf24">historyrevisionhub.co.uk</text>
+    <text x="68" y="1028" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="600" fill="#94a3b8">HistoryStep  •  Interactive lessons, sources, quizzes &amp; workbooks</text>
+    <text x="1845" y="1028" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#fbbf24">historystep.co.uk</text>
     <rect x="0" y="1072" width="${W}" height="8" fill="#090e1c"/>
     <rect x="0" y="1072" width="${overallBarW}" height="8" fill="#fbbf24"/>
   </svg>`;
@@ -604,7 +604,7 @@ async function renderTakeawaySlide({ seqIdx, totalLessons, takeaway, lessonTitle
     <text x="960" y="248" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" letter-spacing="2.5" fill="#fef3c7">ENQUIRY ${seqIdx}/${totalLessons}  •  KEY EXAM TAKEAWAY</text>
     <text x="960" y="330" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="600" fill="#fbbf24">${escXml(lessonTitle)}</text>
     ${textSvg}
-    <text x="960" y="885" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#fbbf24">historyrevisionhub.co.uk</text>
+    <text x="960" y="885" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#fbbf24">historystep.co.uk</text>
   </svg>`;
   await sharp(Buffer.from(svg)).png({ compressionLevel: 6 }).toFile(outPath);
 }
@@ -623,10 +623,10 @@ async function renderEndCard16x9({ ctaSubtitle, outPath }) {
     <rect x="120" y="90" width="1680" height="900" rx="30" fill="#0f172a" fill-opacity="0.88" stroke="#fbbf24" stroke-width="4"/>
 
     ${crestMarkup(888, 136, 0.72)}
-    <text x="960" y="344" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="58" font-weight="700" fill="#ffffff">The History Revision Hub</text>
+    <text x="960" y="344" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="58" font-weight="700" fill="#ffffff">HistoryStep</text>
     <text x="960" y="402" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="600" fill="#e2e8f0">${escXml(ctaSubtitle)}</text>
     <rect x="640" y="434" width="640" height="74" rx="37" fill="#fbbf24"/>
-    <text x="960" y="483" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="800" fill="#0f172a">historyrevisionhub.co.uk</text>
+    <text x="960" y="483" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="800" fill="#0f172a">historystep.co.uk</text>
 
     <rect x="230" y="564" width="600" height="320" rx="22" fill="#1e293b" fill-opacity="0.45" stroke="#fbbf24" stroke-width="2.5" stroke-dasharray="14 10" stroke-opacity="0.65"/>
     <text x="530" y="716" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" letter-spacing="2" fill="#fde68a">NEXT IN THIS COURSE</text>
@@ -687,7 +687,7 @@ async function renderCramThumbnail({ thumbImgPath, headlineTop, headlineBottom, 
     </g>
     <rect x="64" y="438" width="540" height="62" rx="31" fill="#fbbf24"/>
     <text x="334" y="479" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="800" fill="#0f172a">${escXml(durationPill)}</text>
-    <text x="64" y="646" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#e2e8f0">THE HISTORY REVISION HUB  •  <tspan fill="#fbbf24">historyrevisionhub.co.uk</tspan></text>
+    <text x="64" y="646" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#e2e8f0">HISTORYSTEP  •  <tspan fill="#fbbf24">historystep.co.uk</tspan></text>
     <rect x="${frameLeft - 4}" y="${frameTop - 4}" width="${frameW + 8}" height="${frameH + 8}" rx="16" fill="#070b14" stroke="#fbbf24" stroke-width="4"/>
   </svg>`;
 

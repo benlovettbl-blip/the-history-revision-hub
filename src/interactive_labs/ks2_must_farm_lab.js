@@ -63,7 +63,7 @@ const STEPS = [
 const MUST_FARM_PROLOGUE = [
   {
     voClip: 'mustfarm_pro_1',
-    credit: 'THE HISTORY REVISION HUB PRESENTS • CAMBRIDGESHIRE FENS, c. 850 BC',
+    credit: 'HISTORYSTEP PRESENTS • CAMBRIDGESHIRE FENS, c. 850 BC',
     heading: 'Houses Above the Slow River',
     img: ASSETS.roundhouse,
     alt: 'Reconstructed Bronze Age circular roundhouse with conical reed roof and woven wattle walls',
@@ -760,7 +760,7 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
   @media print { .no-print { display: none; } body { background: #fff; padding: 0; } }
 </style></head><body>
   <div class="cert">
-    <div class="kicker">The History Revision Hub • Key Stage 2 Prehistoric Britain (c. 850 BC)</div>
+    <div class="kicker">HistoryStep • Key Stage 2 Prehistoric Britain (c. 850 BC)</div>
     <div style="font-size:44px;margin:8px 0;">🏺</div>
     <h1>Junior Bronze Age Archaeologist Badge</h1>
     <p class="sub">Awarded for excavating and analysing primary wetland evidence in <em>Embers Over the Fen: The Must Farm Detective Lab</em></p>
@@ -1096,7 +1096,7 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
 
           <div class="ks2lab-cover-info">
             <div>
-              ${renderEscapeCoverSealHTML('THE HISTORY REVISION HUB • OFFICIAL ESCAPE LAB')}
+              ${renderEscapeCoverSealHTML('HISTORYSTEP • OFFICIAL ESCAPE LAB')}
               <div class="ks2lab-kicker">🔥 VOICED KS2 ARCHAEOLOGY ESCAPE LAB • BRONZE AGE (c. 850 BC)</div>
               <h2 class="ks2lab-hero-title">Embers Over the Fen: The Must Farm Detective Lab</h2>
               <p class="ks2lab-hero-sub">
@@ -1128,7 +1128,7 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
       const slide = MUST_FARM_PROLOGUE[idx] || MUST_FARM_PROLOGUE[0];
       const isLast = idx >= MUST_FARM_PROLOGUE.length - 1;
       return renderAtmosphericCinemaHTML({
-        topLeftLabel: 'THE HISTORY REVISION HUB • BRONZE AGE ARCHIVE CINEMA',
+        topLeftLabel: 'HISTORYSTEP • BRONZE AGE ARCHIVE CINEMA',
         topRightLabel: `SCENE ${idx + 1} OF ${MUST_FARM_PROLOGUE.length} • 🎙️ STUDIO VOICEOVER`,
         slideIndex: idx,
         totalSlides: MUST_FARM_PROLOGUE.length,
@@ -1158,7 +1158,7 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
       const slide = MUST_FARM_EPILOGUE[idx] || MUST_FARM_EPILOGUE[0];
       const isLast = idx >= MUST_FARM_EPILOGUE.length - 1;
       return renderAtmosphericCinemaHTML({
-        topLeftLabel: 'THE HISTORY REVISION HUB • MUST FARM CINEMATIC ENDING',
+        topLeftLabel: 'HISTORYSTEP • MUST FARM CINEMATIC ENDING',
         topRightLabel: `FINALE ${idx + 1} OF ${MUST_FARM_EPILOGUE.length} • 🎙️ STUDIO VOICEOVER`,
         slideIndex: idx,
         totalSlides: MUST_FARM_EPILOGUE.length,
@@ -1505,7 +1505,7 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
             ? `
           <div class="ks2lab-cert-banner">
             <div>
-              <div class="ks2lab-kicker" style="color:#fde047;">🏅 OFFICIAL FIELDWORK COMMENDATION • THE HISTORY REVISION HUB</div>
+              <div class="ks2lab-kicker" style="color:#fde047;">🏅 OFFICIAL FIELDWORK COMMENDATION • HISTORYSTEP</div>
               <h3 class="ks2lab-card-title" style="font-size:1.35rem;">Junior Bronze Age Archaeologist Badge Unlocked!</h3>
               <div class="ks2lab-cert-pillars">
                 <span class="ks2lab-cert-pill">✓ Stilted Roundhouse Architecture</span>

@@ -23,7 +23,7 @@ if (require.main === module && !process.env.ALLOW_LEGACY_COMPANION) {
  * - Page 4: Master Department Marking Bank (All 40 Questions)
  *           + Full-Width Historical Vocabulary & Disciplinary Concepts Vault (Zero DIRT / Zero Performative Lines).
  *
- * Strict School Anonymity: 100% Institutional Neutrality under 'The History Revision Hub'.
+ * Strict School Anonymity: 100% Institutional Neutrality under 'HistoryStep'.
  */
 
 const fs = require('fs');
@@ -770,7 +770,7 @@ async function compileQuizBookletHtml() {
     <div>
       <div class="sheet-masthead">
         <div class="brand-left">
-          <span class="brand-badge">THE HISTORY REVISION HUB</span>
+          <span class="brand-badge">HISTORYSTEP</span>
           <span class="brand-text">Key Stage 2 History</span>
         </div>
         <div class="masthead-right">1939–1945 • NATIONAL CURRICULUM COMPLIANT</div>
@@ -860,7 +860,7 @@ async function compileQuizBookletHtml() {
     </div>
 
     <div class="sheet-footer">
-      <span>The History Revision Hub • Independent Commercial Curriculum Standard</span>
+      <span>HistoryStep • Independent Commercial Curriculum Standard</span>
       <span>Front Cover &amp; Mastery Ledger • Page 1 of 4</span>
     </div>
   </div>
@@ -931,7 +931,7 @@ async function compileQuizBookletHtml() {
     </div>
 
     <div class="sheet-footer">
-      <span>The History Revision Hub • KS2 WWII Retrieval Companion</span>
+      <span>HistoryStep • KS2 WWII Retrieval Companion</span>
       <span>Part 1 Checkpoints (Questions 1–15) • Page 2 of 4</span>
     </div>
   </div>
@@ -1002,7 +1002,7 @@ async function compileQuizBookletHtml() {
     </div>
 
     <div class="sheet-footer">
-      <span>The History Revision Hub • KS2 WWII Retrieval Companion</span>
+      <span>HistoryStep • KS2 WWII Retrieval Companion</span>
       <span>Part 2 Checkpoints (Questions 16–33) • Page 3 of 4</span>
     </div>
   </div>
@@ -1105,7 +1105,7 @@ async function compileQuizBookletHtml() {
     </div>
 
     <div class="sheet-footer">
-      <span>The History Revision Hub • Independent Commercial Curriculum Standard</span>
+      <span>HistoryStep • Independent Commercial Curriculum Standard</span>
       <span>Department Marking Bank &amp; Concept Vault • Page 4 of 4</span>
     </div>
   </div>

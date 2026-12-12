@@ -79,6 +79,7 @@ export const OCR_RETRIEVAL_UNITS = [
   { id: 'aqa_conflict_asia', label: 'AQA Conflict Asia', title: 'AQA Paper 1B: Conflict & Tension in Asia, 1950–1975', bg: '#eff6ff', border: '#93c5fd', text: '#1e3a5f' },
   { id: 'aqa_health_people', label: 'AQA Health & People', title: 'AQA Paper 2A: Britain — Health and the People, c1000–Present', bg: '#f5f3ff', border: '#c4b5fd', text: '#5b21b6' },
   { id: 'aqa_power_people', label: 'AQA Power & People', title: 'AQA Paper 2A: Britain — Power and the People, c1170–Present', bg: '#eff6ff', border: '#93c5fd', text: '#1d4ed8' },
+  { id: 'aqa_migration_empires', label: 'AQA Migration & Empires', title: 'AQA Paper 2A: Britain — Migration, Empires and the People, c790–Present', bg: '#eff6ff', border: '#93c5fd', text: '#1d4ed8' },
   { id: 'aqa_elizabethan_england', label: 'AQA Elizabeth', title: 'AQA Paper 2B: Elizabethan England, c1568–1603', bg: '#fdf2f4', border: '#fbcfe8', text: '#6b1d2f' },
   { id: 'aqa_norman_england', label: 'AQA Norman', title: 'AQA Paper 2B: Norman England, c1066–c1100', bg: '#eff6ff', border: '#bfdbfe', text: '#1e3a8a' },
 ];
@@ -1538,7 +1539,7 @@ function createSoloQuizState({
   const cleanList = Array.isArray(questions) ? [...questions] : [];
   return {
     unitId: unitId || 'general',
-    unitTitle: unitTitle || 'The History Revision Hub',
+    unitTitle: unitTitle || 'HistoryStep',
     lessonId: lessonId || '',
     lessonTitle: lessonTitle || '',
     mode,
@@ -1613,7 +1614,7 @@ export function renderSoloQuizStageHTML(soloState, options = {}) {
         <div class="hh-receipt-header">
           <div class="hh-receipt-brand">
             <i class="fa-solid fa-shield-halved"></i>
-            <span>The History Revision Hub &bull; Revision Receipt</span>
+            <span>HistoryStep &bull; Revision Receipt</span>
           </div>
           <span class="hh-receipt-check-badge" title="Deterministic verification badge">#${checkCode}</span>
         </div>
@@ -1876,7 +1877,7 @@ export function renderGcseDoNowPanelHTML({
     questions: result.questions,
     mode: activeMode,
     unitId: currentUnitId,
-    unitTitle: activeUnit?.title || 'The History Revision Hub',
+    unitTitle: activeUnit?.title || 'HistoryStep',
     lessonId: lesson?.id || '',
     lessonTitle: lesson?.title || '',
     subtitle: result.subtitle,
@@ -2352,12 +2353,12 @@ export function initGcseDoNowEngine(currentLesson, activeUnit, db, isKs3 = null,
       .replace(/&bull;/g, '•')
       .replace(/<[^>]*>/g, '')
       .trim();
-    const cleanCourse = String(solo.unitTitle || 'The History Revision Hub')
+    const cleanCourse = String(solo.unitTitle || 'HistoryStep')
       .replace(/<[^>]*>/g, '')
       .trim();
 
     const receiptText = [
-      'THE HISTORY REVISION HUB — REVISION RECEIPT',
+      'HISTORYSTEP — REVISION RECEIPT',
       `Course: ${cleanCourse}`,
       `Starter: ${cleanSub}`,
       `Score: ${solo.firstTryCorrect} / ${totalQ} First-Try (${pct}%)`,
@@ -2396,7 +2397,7 @@ export function initGcseDoNowEngine(currentLesson, activeUnit, db, isKs3 = null,
     ) {
       try {
         await navigator.share({
-          title: 'The History Revision Hub — Revision Receipt',
+          title: 'HistoryStep — Revision Receipt',
           text: receiptText,
         });
       } catch (e) {}
@@ -2630,7 +2631,7 @@ export function initGcseDoNowEngine(currentLesson, activeUnit, db, isKs3 = null,
         questions: result.questions,
         mode,
         unitId: curUnitId,
-        unitTitle: activeUnit?.title || 'The History Revision Hub',
+        unitTitle: activeUnit?.title || 'HistoryStep',
         lessonId: lesson?.id || '',
         lessonTitle: lesson?.title || '',
         subtitle: result.subtitle,

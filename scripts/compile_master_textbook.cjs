@@ -281,7 +281,7 @@ function renderReferencePageHtml(cfg, pageNum, totalPages) {
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · ${esc(cfg.coverTitle)} · Key Figures &amp; Terminology Dossier</span>
+      <span>HistoryStep · ${esc(cfg.coverTitle)} · Key Figures &amp; Terminology Dossier</span>
       <span class="pg">Page ${pageNum} / ${totalPages}</span>
     </footer>
   </section>`;
@@ -374,7 +374,7 @@ function renderKs2VocabPageHtml(cfg, lessons, pageNum, totalPages, isKs2 = true)
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · ${esc(cfg.coverTitle)} · Historical Vocabulary Bank</span>
+      <span>HistoryStep · ${esc(cfg.coverTitle)} · Historical Vocabulary Bank</span>
       <span class="pg">Page ${pageNum} / ${totalPages}</span>
     </footer>
   </section>`;
@@ -462,7 +462,7 @@ function renderQuizPageHtml({
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · ${esc(cfg.coverTitle)} · Knowledge Retrieval Quiz</span>
+      <span>HistoryStep · ${esc(cfg.coverTitle)} · Knowledge Retrieval Quiz</span>
       <span class="pg">Page ${pageNum} / ${totalPages}</span>
     </footer>
   </section>`;
@@ -580,7 +580,7 @@ function renderSinglePageLessonHtml(cfg, lesson, lIdx, pageNum, totalPages, isKs
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · ${ftrPrefix}: ${esc(dispTitle)} · ${stageRangeLabel}</span>
+      <span>HistoryStep · ${ftrPrefix}: ${esc(dispTitle)} · ${stageRangeLabel}</span>
       <span class="pg">Page ${pageNum} / ${totalPages}</span>
     </footer>
   </section>`;
@@ -690,7 +690,7 @@ function renderTwoPageSpreadLessonHtml(cfg, lesson, lIdx, versoPageNum, totalPag
     ${versoBridgeTitles ? `<div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE ${rectoPageNum} (PART II)</span><span class="bridge-text">${esc(versoBridgeTitles)}</span></div>` : ''}
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry ${numStr}: ${esc(dispTitle)}</span>
+      <span>HistoryStep · Enquiry ${numStr}: ${esc(dispTitle)}</span>
       <span class="pg">Page ${versoPageNum} / ${totalPages}</span>
     </footer>
   </section>
@@ -717,7 +717,7 @@ function renderTwoPageSpreadLessonHtml(cfg, lesson, lIdx, versoPageNum, totalPag
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry ${numStr}: ${esc(dispTitle)}</span>
+      <span>HistoryStep · Enquiry ${numStr}: ${esc(dispTitle)}</span>
       <span class="pg">Page ${rectoPageNum} / ${totalPages}</span>
     </footer>
   </section>`;
@@ -862,7 +862,7 @@ async function buildUnitHtml(cfg) {
   <section class="page textbook-page page-cover" id="page-1" data-page="1">
     <div class="cover-body-wrap">
       <div class="cover-top-bar">
-        <span>THE HISTORY REVISION HUB · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
+        <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
         <span>${triptychPanels ? `${esc(cfg.seriesKicker)}` : `PURE NARRATIVE CLASSROOM TEXTBOOK · ${isKs2 ? 'KS2 EDITION' : 'STAGE 1–5 EDITION'}`}</span>
       </div>
 
@@ -966,7 +966,7 @@ async function buildUnitHtml(cfg) {
     </div>
 
     <footer class="ftr">
-      <span>${/aqa/i.test(cfg.seriesKicker || '') ? `The History Revision Hub · Independent Publication for AQA GCSE (Not Endorsed by AQA)` : /edexcel|gcse/i.test(cfg.seriesKicker || '') ? `The History Revision Hub · Independent Publication for Pearson Edexcel GCSE (Not Endorsed by Pearson)` : `The History Revision Hub · ${esc(cfg.coverTitle)} (${esc(cfg.period)}) · Classroom Textbook`}</span>
+      <span>${/aqa/i.test(cfg.seriesKicker || '') ? `HistoryStep · Independent Publication for AQA GCSE (Not Endorsed by AQA)` : /edexcel|gcse/i.test(cfg.seriesKicker || '') ? `HistoryStep · Independent Publication for Pearson Edexcel GCSE (Not Endorsed by Pearson)` : `HistoryStep · ${esc(cfg.coverTitle)} (${esc(cfg.period)}) · Classroom Textbook`}</span>
       <span class="pg">Page 1 / ${totalPages}</span>
     </footer>
   </section>`;
@@ -1016,7 +1016,7 @@ async function buildUnitHtml(cfg) {
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · ${esc(cfg.coverTitle)} · Master Chronological Spine</span>
+      <span>HistoryStep · ${esc(cfg.coverTitle)} · Master Chronological Spine</span>
       <span class="pg">Page ${pgNum} / ${totalPages}</span>
     </footer>
   </section>`;

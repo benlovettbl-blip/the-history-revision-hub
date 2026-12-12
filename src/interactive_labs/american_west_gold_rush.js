@@ -54,7 +54,7 @@ const STEP_MUSIC = {
 // ===========================================================================
 const PROLOGUE = [
   {
-    credit: 'THE HISTORY REVISION HUB PRESENTS • CALIFORNIA, 1848',
+    credit: 'HISTORYSTEP PRESENTS • CALIFORNIA, 1848',
     heading: 'Gold at Sutter’s Mill',
     vignette: 'gold',
     frames: [
@@ -799,7 +799,7 @@ export function mountAmericanWestGoldRush(container, poolsOrOptions = {}, maybeC
             .join('')}</div>`
         : '';
     return renderAtmosphericCinemaHTML({
-      topLeftLabel: isPrologue ? 'THE HISTORY REVISION HUB • FRONTIER ARCHIVE CINEMA' : scene.credit,
+      topLeftLabel: isPrologue ? 'HISTORYSTEP • FRONTIER ARCHIVE CINEMA' : scene.credit,
       topRightLabel: `SCENE ${idx + 1} OF ${total} • 🎵 ${esc(music.getTrackLabel())}`,
       slideIndex: idx,
       totalSlides: total,

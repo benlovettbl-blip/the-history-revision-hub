@@ -57,7 +57,7 @@ function getBase64Image(relPath) {
 
 const BARCODE_SVG = `
   <div style="font-size: 7pt; font-weight: 700; color: #52525b; letter-spacing: 0.4px; text-align: center;">
-    The History Revision Hub &bull; Independent Practice Paper &bull; Not endorsed by Pearson Education Ltd
+    HistoryStep &bull; Independent Practice Paper &bull; Not endorsed by Pearson Education Ltd
   </div>`;
 
 // ============================================================================
@@ -494,7 +494,7 @@ function buildMockQuestionBookletHtml(mock) {
 <html lang="en-GB">
 <head>
   <meta charset="UTF-8">
-  <title>${esc(mock.seriesLabel)} — Paper 1 Option 10 (1HI0/10): Crime and Punishment &amp; Whitechapel | The History Revision Hub</title>
+  <title>${esc(mock.seriesLabel)} — Paper 1 Option 10 (1HI0/10): Crime and Punishment &amp; Whitechapel | HistoryStep</title>
   <style>${PEARSON_PAPER_CSS}</style>
 </head>
 <body>
@@ -502,7 +502,7 @@ function buildMockQuestionBookletHtml(mock) {
   <div class="page cover-page" style="justify-content:space-between; padding:10mm 15mm 11mm 15mm;">
     <div>
       <div style="font-size:8pt; font-weight:700; text-align:center; margin-bottom:4px; color:#27272a;" data-department-name="The History Department">
-        <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub &bull; Independent Classroom Practice Paper
+        <span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Independent Classroom Practice Paper
       </div>
       <table style="width: 100%; border-collapse: collapse; margin-bottom: 12px; font-size: 9pt; background: #fff;">
         <tr>
@@ -512,7 +512,7 @@ function buildMockQuestionBookletHtml(mock) {
         </tr>
       </table>
 
-      <div style="font-size:18pt; font-weight:900; letter-spacing:-0.4px; margin-bottom:7px;">The History Revision Hub &bull; GCSE (9–1) Practice</div>
+      <div style="font-size:18pt; font-weight:900; letter-spacing:-0.4px; margin-bottom:7px;">HistoryStep &bull; GCSE (9–1) Practice</div>
 
       <div style="border:2px solid #000; border-radius:10px; padding:11px 14px; margin-bottom:9px; background:#fff;">
         <div style="display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:8px;">
@@ -574,7 +574,7 @@ function buildMockQuestionBookletHtml(mock) {
 
     <div style="display:flex; justify-content:space-between; align-items:flex-end; padding-top:8px; border-top:1px solid #d4d4d8;">
       <div style="font-size:7.4pt; color:#3f3f46; line-height:1.3;">
-        The History Revision Hub &bull; Independent Practice Paper<br>Not endorsed by Pearson Education Ltd
+        HistoryStep &bull; Independent Practice Paper<br>Not endorsed by Pearson Education Ltd
       </div>
       <div>${BARCODE_SVG}</div>
       <div style="display:flex; align-items:center; gap:10px;">
@@ -852,7 +852,7 @@ function buildSourcesBookletHtml(mock) {
 <html lang="en-GB">
 <head>
   <meta charset="UTF-8">
-  <title>${esc(mock.seriesLabel)} — Sources Booklet (1HI0/10) | The History Revision Hub</title>
+  <title>${esc(mock.seriesLabel)} — Sources Booklet (1HI0/10) | HistoryStep</title>
   <style>
     ${PEARSON_PAPER_CSS}
     .source-title { font-weight: 800; font-size: 9.8pt; margin-bottom: 10px; line-height: 1.42; color: #000000; }
@@ -873,7 +873,7 @@ function buildSourcesBookletHtml(mock) {
   <div class="page cover-page" style="justify-content:space-between; padding:14mm 16mm;">
     <div>
       <div style="font-size:8.5pt; font-weight:800; text-transform:uppercase; letter-spacing:0.6px; margin-bottom:6px; color:#27272a;" data-department-name="The History Department">
-        <span class="school-brand-target">The History Department</span> &bull; THE HISTORY REVISION HUB
+        <span class="school-brand-target">The History Department</span> &bull; HISTORYSTEP
       </div>
       <div style="font-size:19pt; font-weight:900; letter-spacing:-0.4px; margin-bottom:12px;">GCSE (9–1) History Practice</div>
       <div style="border:2px solid #000; border-radius:10px; padding:14px 16px; margin-bottom:20px; background:#fff;">
@@ -909,7 +909,7 @@ function buildSourcesBookletHtml(mock) {
 
     <div style="display:flex; justify-content:space-between; align-items:flex-end; padding-top:10px; border-top:1px solid #d4d4d8;">
       <div style="font-size:7.4pt; color:#3f3f46; line-height:1.3;">
-        The History Revision Hub &bull; Independent Practice Paper<br>Not endorsed by Pearson Education Ltd
+        HistoryStep &bull; Independent Practice Paper<br>Not endorsed by Pearson Education Ltd
       </div>
       <div>${BARCODE_SVG}</div>
       <div style="font-size:9pt; font-weight:800; font-style:italic;">Turn over &#9654;</div>
@@ -978,7 +978,7 @@ function buildMarkSchemeHtml(mock) {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>${esc(mock.seriesLabel)} — Teacher Mark Scheme &amp; Grade 9 WAGOLLs (1HI0/10) | The History Revision Hub</title>
+  <title>${esc(mock.seriesLabel)} — Teacher Mark Scheme &amp; Grade 9 WAGOLLs (1HI0/10) | HistoryStep</title>
   <style>
     * { box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Arial, sans-serif; }
     body { margin: 0 auto; padding: 20px; background: #f8fafc; color: #0f172a; max-width: 920px; }
@@ -1012,7 +1012,7 @@ function buildMarkSchemeHtml(mock) {
 
   <div class="banner" data-department-name="The History Department">
     <div style="font-size:8pt; font-weight:800; text-transform:uppercase; letter-spacing:0.8px; color:#fca5a5;">
-      <span class="school-brand-target">The History Department</span> &bull; THE HISTORY REVISION HUB TEACHER MARK SCHEME &amp; GRADE 9 WAGOLLS
+      <span class="school-brand-target">The History Department</span> &bull; HISTORYSTEP TEACHER MARK SCHEME &amp; GRADE 9 WAGOLLS
     </div>
     <h1 style="margin:5px 0 4px 0; font-size:15pt;">${esc(mock.seriesLabel)}: ${esc(mock.subtitle)}</h1>
     <div style="font-size:9pt; color:#e2e8f0;">Pearson Edexcel GCSE (9–1) Paper 1 Option 10 (1HI0/10) &bull; 52 Marks Total &bull; 1 Hour 20 Minutes</div>
@@ -1099,7 +1099,7 @@ function buildMarkSchemeHtml(mock) {
     })();
   </script>
   <footer style="max-width: 900px; margin: 20px auto 0 auto; padding-top: 10px; border-top: 1px solid #cbd5e1; text-align: center; font-size: 0.72rem; color: #475569;">
-    <strong>The History Revision Hub</strong> &bull; Independent Practice Material &bull; Not endorsed by Pearson Education Ltd.
+    <strong>HistoryStep</strong> &bull; Independent Practice Material &bull; Not endorsed by Pearson Education Ltd.
   </footer>
 </body>
 </html>`;
@@ -1178,7 +1178,7 @@ function buildMasteryPackLandingHtml(totalPages) {
 <html lang="en-GB">
 <head>
   <meta charset="UTF-8">
-  <title>Crime and Punishment &amp; Whitechapel (1HI0/10) — Complete Mastery Exam Pack | The History Revision Hub</title>
+  <title>Crime and Punishment &amp; Whitechapel (1HI0/10) — Complete Mastery Exam Pack | HistoryStep</title>
   <style>
     html, body { margin: 0; padding: 0; height: 100%; background: #0f172a; font-family: system-ui, -apple-system, sans-serif; color: #f8fafc; display: flex; flex-direction: column; }
     .topbar { background: #0f172a; border-bottom: 2px solid #991b1b; padding: 8px 16px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 13px; }

@@ -1,5 +1,5 @@
 /**
- * History Revision Hub — Master Two-Page Spread Pupil Workbook Engine
+ * HistoryStep — Master Two-Page Spread Pupil Workbook Engine
  *
  * Target: Conflict at Home and Abroad: the USA, 1954–1975 (Edexcel GCSE Paper 3, 1HI0/33)
  * Key Topics:

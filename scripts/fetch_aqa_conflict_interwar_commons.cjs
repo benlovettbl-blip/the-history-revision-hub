@@ -17,7 +17,7 @@ const ROOT = path.resolve(__dirname, '..');
 const OUT_DIR = path.join(ROOT, 'public', 'images', 'aqa_conflict_interwar');
 fs.mkdirSync(OUT_DIR, { recursive: true });
 
-const UA = 'TheHistoryRevisionHub/2.0 (https://historyrevisionhub.co.uk; educational archival curation)';
+const UA = 'TheHistoryRevisionHub/2.0 (https://historystep.co.uk; educational archival curation)';
 
 const AQA_GERMANY_PROV = JSON.parse(
   fs.readFileSync(path.join(ROOT, 'scripts', 'aqa_germany_provenance.json'), 'utf8'),

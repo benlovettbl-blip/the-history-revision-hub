@@ -106,7 +106,7 @@ function renderFooterStrip(pageNum, rightText, opts = {}) {
   const pageLabel = `Page ${pageNum} of ${TOTAL_PAGES}`;
   return `
     <div class="page-footer-strip ${isMono ? 'footer-mono' : 'footer-cover'}">
-      <div class="footer-brand">The History Revision Hub &bull; Year 8 Industrialisation</div>
+      <div class="footer-brand">HistoryStep &bull; Year 8 Industrialisation</div>
       <div class="footer-right">
         <span class="footer-quip">${rightText}</span>
         <span class="footer-page-num">${pageLabel}</span>
@@ -833,7 +833,7 @@ function getGlobalCss() {
 // Page 1: Full-Colour Diptych Front Cover
 // ---------------------------------------------------------------------------
 function renderFrontCover() {
-  const unitHubQr = generateQrSvg(`https://historyrevisionhub.co.uk/?unit=${UNIT_ID}`);
+  const unitHubQr = generateQrSvg(`https://historystep.co.uk/?unit=${UNIT_ID}`);
 
   const tocRows = [
     { badge: 'Enq 1', title: 'Steam, Coal & Henry Cort’s Iron Revolution (1750–1800)', sub: 'Cornell Notes + Causal Pie + PEEL Essay', pages: 'pp. 2–5' },
@@ -853,7 +853,7 @@ function renderFrontCover() {
         <div class="cover-brand-pill">
           <span class="school-brand-target" data-department-name="The History Department">The History Department</span>
           <span>&bull;</span>
-          <span>The History Revision Hub</span>
+          <span>HistoryStep</span>
         </div>
         <div class="cover-badge-right">Year 8 KS3 Pupil Workbook &bull; 1750–1872</div>
       </div>
@@ -1209,8 +1209,8 @@ function renderExtendedWritingRectoPage(cfg, pageNum) {
 // Pages 14–15: Centrefold Artworks & Audio-Guide Spread (Wyld 1852 vs Doré 1872)
 // ---------------------------------------------------------------------------
 function renderCentrefoldArtworksSpread() {
-  const qrLeft = generateQrSvg(`https://historyrevisionhub.co.uk/?unit=${UNIT_ID}&lesson=3&tour=iae_cf_cottonopolis_1852`);
-  const qrRight = generateQrSvg(`https://historyrevisionhub.co.uk/?unit=${UNIT_ID}&lesson=3&tour=iae_cf_over_london_1872`);
+  const qrLeft = generateQrSvg(`https://historystep.co.uk/?unit=${UNIT_ID}&lesson=3&tour=iae_cf_cottonopolis_1852`);
+  const qrRight = generateQrSvg(`https://historystep.co.uk/?unit=${UNIT_ID}&lesson=3&tour=iae_cf_over_london_1872`);
 
   return `
   <!-- PAGE 14: CENTREFOLD LEFT — WYLD COTTONOPOLIS (1852) -->

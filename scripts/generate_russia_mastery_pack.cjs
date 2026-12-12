@@ -130,7 +130,7 @@ function renderKtPages(ktId, lesson, pageOffset = 0, totalPagesDoc = 12) {
   const p1 = `
   <div class="a4-page exam-cover" id="page-${pageOffset + 1}">
     <div class="cover-top-strip" data-department-name="The History Department">
-      <span><span class="school-brand-target">The History Department</span> &bull; THE HISTORY REVISION HUB</span>
+      <span><span class="school-brand-target">The History Department</span> &bull; HISTORYSTEP</span>
       <span>INDEPENDENT PRACTICE PAPER &bull; ALIGNED TO 1HI0/30</span>
     </div>
     <div class="cover-hero-band">
@@ -160,7 +160,7 @@ function renderKtPages(ktId, lesson, pageOffset = 0, totalPagesDoc = 12) {
       </tbody>
     </table>
     <div class="exam-rubric-note">
-      <strong>Time Management Rule:</strong> 1 Hour 30 Minutes total. Strict 1917–41 chronological focus—write concise inferences on Q1, add a distinct 3rd factor on Q2, apply Content + Own Knowledge + Provenance on Q3(a), quote both historians on Q3(b–d), and deploy specialist Soviet terminology for full SPaG credit. <em>Independent educational resource published by The History Revision Hub — not endorsed by Pearson Education Ltd.</em>
+      <strong>Time Management Rule:</strong> 1 Hour 30 Minutes total. Strict 1917–41 chronological focus—write concise inferences on Q1, add a distinct 3rd factor on Q2, apply Content + Own Knowledge + Provenance on Q3(a), quote both historians on Q3(b–d), and deploy specialist Soviet terminology for full SPaG credit. <em>Independent educational resource published by HistoryStep — not endorsed by Pearson Education Ltd.</em>
     </div>
     ${footer(1)}
   </div>`;

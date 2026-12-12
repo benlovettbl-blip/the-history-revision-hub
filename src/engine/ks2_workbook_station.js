@@ -566,7 +566,7 @@ function buildIllustratedStripHtml(unitId, lesson, lessonEntry, task, tIdx) {
         sourceExtract: task.sourceCaption || '',
         stimulus: [],
         modelAnswerHtml: modelInnerHtml,
-        projectorFooter: 'Key Stage 2 History &bull; Illustrated Pupil Workbook &bull; The History Revision Hub',
+        projectorFooter: 'Key Stage 2 History &bull; Illustrated Pupil Workbook &bull; HistoryStep',
       },
     },
     html: `
@@ -680,7 +680,7 @@ function buildSpineStripHtml(unitId, lesson, lessonEntry, task, tIdx) {
         sourceExtract: '',
         stimulus: [],
         modelAnswerHtml: modelInnerHtml,
-        projectorFooter: 'Key Stage 2 History &bull; Structured Spine Workbook &bull; The History Revision Hub',
+        projectorFooter: 'Key Stage 2 History &bull; Structured Spine Workbook &bull; HistoryStep',
       },
     },
     html: `

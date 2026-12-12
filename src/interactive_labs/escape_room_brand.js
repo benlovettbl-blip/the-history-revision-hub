@@ -1,5 +1,5 @@
 /**
- * The History Revision Hub — Unified History Escape Rooms & Cinema Engine (v4 Gold Standard)
+ * HistoryStep — Unified History Escape Rooms & Cinema Engine (v4 Gold Standard)
  *
  * Shared primitives across ALL Escape Rooms & Showcase Simulations:
  *  1. `renderEscapeBrandBarHTML` + `renderEscapeCoverSealHTML`
@@ -44,11 +44,11 @@ export function renderEscapeBrandBarHTML({
   }).join('');
 
   return `
-    <div class="hh-er-brand-bar" role="banner" aria-label="The History Revision Hub Escape Room Brand Bar">
+    <div class="hh-er-brand-bar" role="banner" aria-label="HistoryStep Escape Room Brand Bar">
       <div class="hh-er-brand-left">
         <span class="hh-er-crest" aria-hidden="true"><i class="fa-solid fa-graduation-cap"></i></span>
         <div class="hh-er-wordmark-wrap">
-          <span class="hh-er-hub-name">The History Revision Hub</span>
+          <span class="hh-er-hub-name">HistoryStep</span>
           <span class="hh-er-series-sub">Official History Escape Rooms</span>
         </div>
         <span class="hh-er-brand-divider" aria-hidden="true"></span>
@@ -67,7 +67,7 @@ export function renderEscapeBrandBarHTML({
   `;
 }
 
-export function renderEscapeCoverSealHTML(seriesLabel = 'THE HISTORY REVISION HUB • OFFICIAL ESCAPE ROOM') {
+export function renderEscapeCoverSealHTML(seriesLabel = 'HISTORYSTEP • OFFICIAL ESCAPE ROOM') {
   return `
     <div class="hh-er-cover-seal">
       <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
@@ -252,7 +252,7 @@ export function renderHistoricalCaseFileHTML({
 }
 
 export function renderAtmosphericCinemaHTML({
-  topLeftLabel = 'THE HISTORY REVISION HUB • ARCHIVE CINEMA',
+  topLeftLabel = 'HISTORYSTEP • ARCHIVE CINEMA',
   topRightLabel = '🎙️ STUDIO VOICEOVER',
   slideIndex = 0,
   totalSlides = 1,
@@ -1510,7 +1510,7 @@ export function bindAutomatedSelfDebrief(
       const html =
         typeof buildPrintableHTML === 'function'
           ? buildPrintableHTML()
-          : `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>The History Revision Hub — Case File Revision Card</title><style>body{font-family:Arial,sans-serif;color:#1e293b;padding:28px;line-height:1.55;}h1{font-size:20px;margin:0 0 12px;}li{margin-bottom:6px;}</style></head><body><h1>The History Revision Hub — Case File Revision Card</h1>${cardEl ? cardEl.innerHTML : ''}<script>window.print();</script></body></html>`;
+          : `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>HistoryStep — Case File Revision Card</title><style>body{font-family:Arial,sans-serif;color:#1e293b;padding:28px;line-height:1.55;}h1{font-size:20px;margin:0 0 12px;}li{margin-bottom:6px;}</style></head><body><h1>HistoryStep — Case File Revision Card</h1>${cardEl ? cardEl.innerHTML : ''}<script>window.print();</script></body></html>`;
       const win = window.open('', '_blank', 'width=760,height=640');
       if (win) {
         win.document.open();

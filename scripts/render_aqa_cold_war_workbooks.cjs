@@ -33,7 +33,7 @@ const {
 const { renderGcseOpenVerso, getGcseOpenVersoScript } = require('./components/render_gcse_open_verso.cjs');
 
 const ROOT = path.resolve(__dirname, '..');
-const HUB_BASE = 'https://historyrevisionhub.co.uk';
+const HUB_BASE = 'https://historystep.co.uk';
 const TOTAL_PAGES = 32;
 const SCRATCH_PREVIEWS =
   'C:\\Users\\fives\\.gemini\\antigravity\\brain\\f038aac3-9ced-4d2d-95b4-11da47873889\\scratch\\print_previews';
@@ -334,7 +334,7 @@ function renderClassicFooter(pageNum) {
   }
   return `
       <div class="page-footer-strip">
-        <span class="footer-quip" style="text-align: left;">The History Revision Hub &bull; GCSE Pupil Workbook (Parts 1–3)</span>
+        <span class="footer-quip" style="text-align: left;">HistoryStep &bull; GCSE Pupil Workbook (Parts 1–3)</span>
         <span class="footer-page-num">Page ${pageNum} of ${TOTAL_PAGES}</span>
       </div>`;
 }
@@ -409,7 +409,7 @@ function renderFrontCover() {
     <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%; gap: 3.5px;">
       <div data-department-name="The History Department" style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2.5px solid #1e3a5f; padding-bottom: 2.5px; flex-shrink: 0;">
         <div style="font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 900; color: #1e3a5f; text-transform: uppercase; letter-spacing: 0.4px;">
-          <span class="school-brand-target">The History Department</span> &bull; THE HISTORY REVISION HUB
+          <span class="school-brand-target">The History Department</span> &bull; HISTORYSTEP
         </div>
         <div style="font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 800; color: #ffffff; background: #1e3a5f; padding: 1.5px 8px; border-radius: 2px; text-transform: uppercase;">
           For AQA GCSE (9–1) History &bull; Paper 1B (8145/1B/C)

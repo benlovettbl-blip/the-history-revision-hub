@@ -1241,7 +1241,7 @@ function ensureModalDOM() {
             <span class="search-shortcut-item"><kbd>↵</kbd> open</span>
             <span class="search-shortcut-item"><kbd>Esc</kbd> close</span>
           </div>
-          <span class="search-footer-brand">The History Revision Hub</span>
+          <span class="search-footer-brand">HistoryStep</span>
         </div>
       </div>
     </dialog>

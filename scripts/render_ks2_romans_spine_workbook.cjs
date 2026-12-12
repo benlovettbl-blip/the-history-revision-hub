@@ -382,7 +382,7 @@ function renderKs2RectoTasksPage(lesson, wCfg, pageNum) {
 function buildSpineWorkbookHtml(unitData) {
   const lessons = unitData.lessons || [];
   const heroB64 = getBase64Image('/units/ks2_romans/assets/fishbourne_cupid_dolphin_mosaic.jpg');
-  const hubQrSvg = generateQrSvg(`https://historyrevisionhub.co.uk/?view=lessons&unit=${UNIT_ID}`);
+  const hubQrSvg = generateQrSvg(`https://historystep.co.uk/?view=lessons&unit=${UNIT_ID}`);
 
   const pageRefs = ['pp. 2–3', 'pp. 4–5', 'pp. 6–7', 'pp. 10–11', 'pp. 12–13', 'pp. 14–15'];
   const plcRowsHtml = lessons
@@ -833,7 +833,7 @@ function buildSpineWorkbookHtml(unitData) {
         </table>
       </div>
 
-      ${renderFooterStrip(1, 'The History Revision Hub • Independent Primary & KS3-Bridge Curriculum Publication')}
+      ${renderFooterStrip(1, 'HistoryStep • Independent Primary & KS3-Bridge Curriculum Publication')}
     </div>
   </div>
 `;
@@ -961,7 +961,7 @@ function buildSpineWorkbookHtml(unitData) {
     pagePadding: '9mm 11mm 8.5mm 11mm',
     checkpoints: markingCheckpoints,
     footerQuip:
-      'The History Revision Hub • KS2 The Romans in Britain Structured Spine Workbook • Independent Curriculum Resource',
+      'HistoryStep • KS2 The Romans in Britain Structured Spine Workbook • Independent Curriculum Resource',
     renderFooterStrip: (p, q, t) => renderFooterStrip(p, q, t),
   });
   html += '\n</body>\n</html>';

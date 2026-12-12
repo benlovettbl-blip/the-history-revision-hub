@@ -358,7 +358,7 @@ function buildQuestionDeepLink(item) {
     window.location?.origin &&
     /^https?:\/\//i.test(window.location.origin)
       ? window.location.origin
-      : 'https://historyrevisionhub.co.uk';
+      : 'https://historystep.co.uk';
   const params = new URLSearchParams();
   if (item.unitId) params.set('unit', item.unitId);
   params.set('view', 'lessons');
@@ -668,7 +668,7 @@ function buildPlainTextExport(scope, records, { includeGaps = false } = {}) {
     }
   });
 
-  lines.push('Exported from The History Revision Hub (Laptop Mode)');
+  lines.push('Exported from HistoryStep (Laptop Mode)');
   return lines.join('\n');
 }
 
@@ -798,7 +798,7 @@ function buildPrintableOrWordHtml(scope, records, { forWord = false, includeGaps
 <html lang="en" ${wordAttrs}>
 <head>
   <meta charset="utf-8">
-  <title>${escHtml(title)} — The History Revision Hub</title>
+  <title>${escHtml(title)} — HistoryStep</title>
   ${wordXmlHead}
   <style>
     @page { size: 210mm 297mm; margin: ${forWord ? '18mm' : '15mm'}; }
@@ -992,7 +992,7 @@ function buildPrintableOrWordHtml(scope, records, { forWord = false, includeGaps
   <div class="${forWord ? 'WordSection1' : 'sheet'}">
     ${forWord ? '' : '<div class="cut-note">Cut &amp; Stick in Exercise Book</div>'}
     <div class="header-box">
-      <div class="doc-brand">The History Revision Hub &bull; Lesson Work</div>
+      <div class="doc-brand">HistoryStep &bull; Lesson Work</div>
       <h1>${escHtml(title)}</h1>
       <table class="meta-table">
         <tr>
@@ -1173,7 +1173,7 @@ export function importBackupJsonText(jsonText) {
     const parsed = JSON.parse(jsonText);
     const incoming = parsed?.records && typeof parsed.records === 'object' ? parsed.records : null;
     if (!incoming) {
-      showDrawerStatus('That file does not look like a History Revision Hub backup (.json).', 'warn');
+      showDrawerStatus('That file does not look like a HistoryStep backup (.json).', 'warn');
       return { merged: 0, skipped: 0 };
     }
     const current = getLaptopWorkStore();

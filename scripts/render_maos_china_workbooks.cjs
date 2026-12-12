@@ -1,5 +1,5 @@
 /**
- * History Revision Hub — Gold-Standard Two-Page Spread Pupil Workbook Engine
+ * HistoryStep — Gold-Standard Two-Page Spread Pupil Workbook Engine
  *
  * Target: Mao's China, 1945–76 (Pearson Edexcel GCSE Paper 3, Option 32 • 1HI0/32)
  * Compiles FOUR 20-Page Colour-Cover Monochrome-Interior Booklets (KT1–KT4)
@@ -45,7 +45,7 @@ const { MAOS_CHINA_ENQUIRY_CONFIGS } = require('./components/maos_china_enquiry_
 const MAOS_CHINA_SECTION_B = require('./components/maos_china_section_b_data.cjs');
 
 const ROOT = path.resolve(__dirname, '..');
-const HUB_BASE = 'https://historyrevisionhub.co.uk';
+const HUB_BASE = 'https://historystep.co.uk';
 
 const SPEC_JSON = JSON.parse(
   fs.readFileSync(path.join(ROOT, 'public', 'data', 'specifications', 'paper3_32_maos_china.json'), 'utf8'),
@@ -391,7 +391,7 @@ function renderMaosChinaFrontCover(ktId, ktMeta, footerText, imgMap) {
 
       <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #0f284e; padding-bottom: 3px; flex-shrink: 0;">
         <span data-department-name="The History Department" style="font-family: 'Inter', sans-serif; font-size: 8.5pt; font-weight: 900; letter-spacing: 0.45px; text-transform: uppercase; color: #0f284e;">
-          <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep
         </span>
         <span style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 800; text-transform: uppercase; color: #0f284e;">
           For Edexcel GCSE (1HI0/32) &bull; Paper 3: Modern Depth Study

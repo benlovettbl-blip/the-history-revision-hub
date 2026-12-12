@@ -31,13 +31,13 @@ function renderKs3CentrefoldSpine({
   const leftQrTarget =
     mindMapQrUrl ||
     (unitId
-      ? `https://historyrevisionhub.co.uk/?view=mindmap&unit=${unitId}`
-      : 'https://historyrevisionhub.co.uk/');
+      ? `https://historystep.co.uk/?view=mindmap&unit=${unitId}`
+      : 'https://historystep.co.uk/');
   const rightQrTarget =
     timelineQrUrl ||
     (unitId
-      ? `https://historyrevisionhub.co.uk/?view=timeline&unit=${unitId}`
-      : 'https://historyrevisionhub.co.uk/');
+      ? `https://historystep.co.uk/?view=timeline&unit=${unitId}`
+      : 'https://historystep.co.uk/');
   const leftQrHtml = renderVersoLessonQr({
     hubUrl: leftQrTarget,
     label: 'Mind-Map',

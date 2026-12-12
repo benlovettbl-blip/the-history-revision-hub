@@ -2054,8 +2054,8 @@ async function main() {
         artifact_title:
           'The German Revolution, Armistice & Flight to Weimar, Oct 1918 – Feb 1919 (GIS Historical Atlas Map)',
         date: '2026 (Historical GIS Atlas: 1918–1919)',
-        creator: 'The History Revision Hub Cartographic Studio (Natural Earth 1:10m & Historical 1914/1920 GIS Vectors)',
-        repository: 'The History Revision Hub Original Cartographic Archive',
+        creator: 'HistoryStep Cartographic Studio (Natural Earth 1:10m & Historical 1914/1920 GIS Vectors)',
+        repository: 'HistoryStep Original Cartographic Archive',
         accession_id: 'HRH-GIS-WNG-L1-1918',
         source_url: 'https://www.naturalearthdata.com/',
         rights_tier: 'Original Hub Cartographic IP (Public Domain Natural Earth & Historical GIS Vectors)',
@@ -2073,8 +2073,8 @@ async function main() {
         artifact_title:
           'Treaty of Versailles Territorial Losses (June 1919) & Occupation of the Ruhr (January 1923) (GIS Historical Atlas Map)',
         date: '2026 (Historical GIS Atlas: 1919–1923)',
-        creator: 'The History Revision Hub Cartographic Studio (Natural Earth 1:10m & Historical 1914/1920 GIS Vectors)',
-        repository: 'The History Revision Hub Original Cartographic Archive',
+        creator: 'HistoryStep Cartographic Studio (Natural Earth 1:10m & Historical 1914/1920 GIS Vectors)',
+        repository: 'HistoryStep Original Cartographic Archive',
         accession_id: 'HRH-GIS-WNG-L2-1919',
         source_url: 'https://www.naturalearthdata.com/',
         rights_tier: 'Original Hub Cartographic IP (Public Domain Natural Earth & Historical GIS Vectors)',
@@ -2092,8 +2092,8 @@ async function main() {
         artifact_title:
           'Stresemann’s Foreign Policy Recovery: Locarno, Geneva & Rhineland Evacuations, 1924–29 (GIS Historical Atlas Map)',
         date: '2026 (Historical GIS Atlas: 1924–1929)',
-        creator: 'The History Revision Hub Cartographic Studio (Natural Earth 1:10m & Historical 1920 GIS Vectors)',
-        repository: 'The History Revision Hub Original Cartographic Archive',
+        creator: 'HistoryStep Cartographic Studio (Natural Earth 1:10m & Historical 1920 GIS Vectors)',
+        repository: 'HistoryStep Original Cartographic Archive',
         accession_id: 'HRH-GIS-WNG-L3-1925',
         source_url: 'https://www.naturalearthdata.com/',
         rights_tier: 'Original Hub Cartographic IP (Public Domain Natural Earth & Historical GIS Vectors)',

@@ -51,7 +51,7 @@ export const RESEARCH_LABS_HUB_SEO = {
   aliases: ['research-lab', 'research_labs', 'labs', 'history-research-labs'],
   heading: 'History Research Labs — Interactive Archival & Source Enquiry Studio',
   seoTitle:
-    'History Research Labs | GCSE & KS3 Source Analysis, Evidence Audit & Cross-Archive | The History Revision Hub',
+    'History Research Labs | GCSE & KS3 Source Analysis, Evidence Audit & Cross-Archive | HistoryStep',
   metaDescription:
     'Explore free, zero-login History Research Labs for KS3 and GCSE History (Edexcel, AQA & OCR): Evidence Audit AI fact-checking, Cross-Archive Explorer across 2,056 primary sources, History Escape Rooms, and The Historian’s Cut.',
   priority: '0.92',
@@ -66,7 +66,7 @@ export const RESEARCH_LABS_REGISTRY = [
     title: 'Evidence Audit',
     tabLabel: 'Evidence Audit',
     seoTitle:
-      'Evidence Audit: Fact-Check AI History Against Primary Sources (KS3 & GCSE) | The History Revision Hub',
+      'Evidence Audit: Fact-Check AI History Against Primary Sources (KS3 & GCSE) | HistoryStep',
     metaDescription:
       'Free GCSE & KS3 History Research Lab: put AI-written history summaries on trial against real primary sources across 112 verified cases and 38 UK History courses (Edexcel, AQA & OCR).',
     keywords: [
@@ -126,7 +126,7 @@ export const RESEARCH_LABS_REGISTRY = [
     title: 'Cross-Archive Explorer',
     tabLabel: 'Cross-Archive Explorer',
     seoTitle:
-      'Cross-Archive Explorer: Compare 2,056 Primary Sources Across Centuries (KS3 & GCSE) | The History Revision Hub',
+      'Cross-Archive Explorer: Compare 2,056 Primary Sources Across Centuries (KS3 & GCSE) | HistoryStep',
     metaDescription:
       'Free History Research Lab indexing 2,056 primary sources across 37 UK KS3 & GCSE History courses. Compare historical sources across centuries and audit whose voices are preserved or silenced.',
     keywords: [
@@ -187,7 +187,7 @@ export const RESEARCH_LABS_REGISTRY = [
     title: 'History Escape Rooms',
     tabLabel: 'Escape Rooms',
     seoTitle:
-      'History Escape Rooms & Archival Missions | GCSE, KS3 & KS2 | The History Revision Hub',
+      'History Escape Rooms & Archival Missions | GCSE, KS3 & KS2 | HistoryStep',
     metaDescription:
       'Play free, zero-login UK History Escape Rooms grounded in real museum documents, maps, and ciphers.',
     keywords: [
@@ -240,7 +240,7 @@ export const RESEARCH_LABS_REGISTRY = [
     title: "The Historian's Cut",
     tabLabel: "The Historian's Cut",
     seoTitle:
-      "The Historian's Cut: Why Historians Disagree Using the Same Archive (KS3 & GCSE AO4) | The History Revision Hub",
+      "The Historian's Cut: Why Historians Disagree Using the Same Archive (KS3 & GCSE AO4) | HistoryStep",
     metaDescription:
       'Free KS3 & GCSE History interpretations lab (AO4): sort the exact same primary archive into two rival historical accounts to see why historians reach different conclusions without falling into simple bias.',
     keywords: [
@@ -294,7 +294,7 @@ export const RESEARCH_LABS_REGISTRY = [
   title: 'Causal Bridge Lab',
   tabLabel: 'Causal Bridge',
   seoTitle:
-    'Causal Bridge Lab: Analytical Narrative Sequencer for GCSE History (Edexcel, AQA & OCR) | The History Revision Hub',
+    'Causal Bridge Lab: Analytical Narrative Sequencer for GCSE History (Edexcel, AQA & OCR) | HistoryStep',
   metaDescription:
     'Free GCSE History Research Lab: sequence 4-card turning points, diagnose "Sequence vs Causation" links, and clear the 2-stimulus ceiling across all 28 Edexcel, AQA & OCR courses.',
   keywords: [

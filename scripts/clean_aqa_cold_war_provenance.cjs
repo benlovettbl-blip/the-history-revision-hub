@@ -57,8 +57,8 @@ for (const [webPath, title, date] of atlases) {
   d[webPath] = {
     artifact_title: title,
     date,
-    creator: 'The History Revision Hub Cartographic Studio (d3-geo / Natural Earth 1:10m Public Domain Vectors)',
-    repository: 'The History Revision Hub Original IP',
+    creator: 'HistoryStep Cartographic Studio (d3-geo / Natural Earth 1:10m Public Domain Vectors)',
+    repository: 'HistoryStep Original IP',
     accession_id: path.basename(webPath),
     rights_status: 'Original Hub Cartographic IP / Natural Earth Public Domain Vectors (Commercial Use Permitted)',
     commercial_use_permitted: true,

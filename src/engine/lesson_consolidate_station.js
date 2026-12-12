@@ -696,6 +696,7 @@ function renderQuickQuizDrawer(lessonId) {
         total,
         requestedPts: pct >= 80 ? 20 : 15,
         unitId: state.unitId,
+        lessonIndex: state.lessonIndex,
         alsoAwardLocalXp: true,
       });
     }
@@ -1154,6 +1155,7 @@ window.checkStationCloze = function (lessonId) {
         total: c.answers.length,
         requestedPts: 20,
         unitId: state.unitId,
+        lessonIndex: state.lessonIndex,
         alsoAwardLocalXp: true,
       });
     }

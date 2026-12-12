@@ -326,7 +326,7 @@ function reconstructStateFromJson(origJson, manualHowIRevised, loadedMockIndices
 
 function applyCopyrightFreeP3TopicLinks(payload, p3TopicsMap) {
   if (!p3TopicsMap || !Array.isArray(payload.topWeakTopics)) return;
-  const origin = 'https://historyrevisionhub.co.uk';
+  const origin = 'https://historystep.co.uk';
   const p3Paper = (payload.papers || []).find((p) => p.slot === 'p3' && p.code === '33');
   if (!p3Paper) return;
 

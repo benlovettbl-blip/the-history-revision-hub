@@ -3,7 +3,7 @@
  * Cloudflare R2 Audio Sync Script (`scripts/sync_audio_to_r2.mjs`)
  *
  * Syncs static audio assets (`public/audio/` — `.mp3`, `.ogg`, and `timings.json`)
- * to Cloudflare R2 (`hrh-media` -> `https://media.historyrevisionhub.co.uk/audio/...`).
+ * to Cloudflare R2 (`hrh-media` -> `https://media.historystep.co.uk/audio/...`).
  *
  * Features:
  *  - Zero external npm dependencies (uses Node.js built-in `node:crypto` + native `fetch`).

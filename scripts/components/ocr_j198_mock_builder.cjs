@@ -8,7 +8,7 @@
  *  - OCR Period Study (J198/01 Sec A, J198/02 Sec A): 65 Marks (60 + 5 SPaG), 65 mins, Q1-Q5*
  *  - OCR Depth Study (J198/01 Sec D, J198/02 Sec C): 45 Marks (0 SPaG), 45 mins, Q16-Q20* / Q11-Q15*
  *  - Zero awarding-body trade dress / barcodes / registration marks
- *  - Non-endorsement footer ("The History Revision Hub • Independent Practice Paper • Not endorsed by OCR")
+ *  - Non-endorsement footer ("HistoryStep • Independent Practice Paper • Not endorsed by OCR")
  *  - Green-Quoted Level-5 WAGOLLs (<mark class="ocr-quote-green">) in Teacher Mark Schemes ONLY
  */
 
@@ -114,7 +114,7 @@ function renderFooter(pNum, turnOver) {
   return `
     <div class="exam-footer">
       <div class="exam-page-num">${pNum}</div>
-      <div class="exam-disclaimer">The History Revision Hub &bull; Independent Practice Paper &bull; Not endorsed by OCR</div>
+      <div class="exam-disclaimer">HistoryStep &bull; Independent Practice Paper &bull; Not endorsed by OCR</div>
       <div class="exam-right">${turnOver ? 'Turn over &#9654;' : ''}</div>
     </div>`;
 }
@@ -153,7 +153,7 @@ function buildPeriodPaperPages(meta, mock) {
     <div class="page" style="justify-content:space-between;padding:12mm 15mm;">
       <div>
         <div style="font-size:8pt;font-weight:700;text-align:center;margin-bottom:6px;color:#27272a;" data-department-name="The History Department">
-          <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub &bull; Independent Classroom Practice Paper
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Independent Classroom Practice Paper
         </div>
         <table style="width:100%;border-collapse:collapse;margin-bottom:12px;font-size:9pt;background:#fff;">
           <tr>
@@ -162,7 +162,7 @@ function buildPeriodPaperPages(meta, mock) {
             <td style="border:1.5px solid #000;padding:7px 10px;width:20%;"><strong>Date:</strong></td>
           </tr>
         </table>
-        <div style="font-size:17pt;font-weight:800;margin-bottom:8px;">The History Revision Hub &bull; GCSE (9–1) Practice</div>
+        <div style="font-size:17pt;font-weight:800;margin-bottom:8px;">HistoryStep &bull; GCSE (9–1) Practice</div>
         <div style="border:2px solid #000;border-radius:8px;padding:12px 15px;margin-bottom:12px;">
           <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:8px;">
             <div>
@@ -205,10 +205,10 @@ function buildPeriodPaperPages(meta, mock) {
       </div>
 
       <div style="display:flex;justify-content:space-between;align-items:flex-end;padding-top:8px;border-top:1px solid #d4d4d8;">
-        <div style="font-size:7.5pt;color:#52525b;">The History Revision Hub &bull; Independent Practice Paper<br>Not endorsed by OCR</div>
+        <div style="font-size:7.5pt;color:#52525b;">HistoryStep &bull; Independent Practice Paper<br>Not endorsed by OCR</div>
         <div style="display:flex;align-items:center;gap:14px;">
           <span style="font-size:8.5pt;font-weight:800;font-style:italic;">Turn over &#9654;</span>
-          <span style="font-size:14pt;font-weight:900;font-family:Georgia,serif;">The History Revision Hub</span>
+          <span style="font-size:14pt;font-weight:900;font-family:Georgia,serif;">HistoryStep</span>
         </div>
       </div>
     </div>
@@ -336,7 +336,7 @@ function buildDepthPaperPages(meta, mock) {
     <div class="page" style="justify-content:space-between;padding:12mm 15mm;">
       <div>
         <div style="font-size:8pt;font-weight:700;text-align:center;margin-bottom:6px;color:#27272a;" data-department-name="The History Department">
-          <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub &bull; Independent Classroom Practice Paper
+          <span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Independent Classroom Practice Paper
         </div>
         <table style="width:100%;border-collapse:collapse;margin-bottom:12px;font-size:9pt;background:#fff;">
           <tr>
@@ -345,7 +345,7 @@ function buildDepthPaperPages(meta, mock) {
             <td style="border:1.5px solid #000;padding:7px 10px;width:20%;"><strong>Date:</strong></td>
           </tr>
         </table>
-        <div style="font-size:17pt;font-weight:800;margin-bottom:8px;">The History Revision Hub &bull; GCSE (9–1) Practice</div>
+        <div style="font-size:17pt;font-weight:800;margin-bottom:8px;">HistoryStep &bull; GCSE (9–1) Practice</div>
         <div style="border:2px solid #000;border-radius:8px;padding:12px 15px;margin-bottom:12px;">
           <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:8px;">
             <div>
@@ -388,10 +388,10 @@ function buildDepthPaperPages(meta, mock) {
       </div>
 
       <div style="display:flex;justify-content:space-between;align-items:flex-end;padding-top:8px;border-top:1px solid #d4d4d8;">
-        <div style="font-size:7.5pt;color:#52525b;">The History Revision Hub &bull; Independent Practice Paper<br>Not endorsed by OCR</div>
+        <div style="font-size:7.5pt;color:#52525b;">HistoryStep &bull; Independent Practice Paper<br>Not endorsed by OCR</div>
         <div style="display:flex;align-items:center;gap:14px;">
           <span style="font-size:8.5pt;font-weight:800;font-style:italic;">Turn over &#9654;</span>
-          <span style="font-size:14pt;font-weight:900;font-family:Georgia,serif;">The History Revision Hub</span>
+          <span style="font-size:14pt;font-weight:900;font-family:Georgia,serif;">HistoryStep</span>
         </div>
       </div>
     </div>
@@ -609,7 +609,7 @@ function buildOcrMarkSchemeHtml(meta, mock) {
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>${esc(meta.courseTitle)} (${esc(mock.paperId)}) — Mark Scheme | The History Revision Hub</title>
+  <title>${esc(meta.courseTitle)} (${esc(mock.paperId)}) — Mark Scheme | HistoryStep</title>
   <style>
     * { box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
     body { margin: 0 auto; padding: 20px; background: #f8fafc; color: #0f172a; max-width: 920px; }
@@ -638,7 +638,7 @@ function buildOcrMarkSchemeHtml(meta, mock) {
 
   <div class="banner" data-department-name="The History Department">
     <div style="font-size:0.75rem;font-weight:800;text-transform:uppercase;color:#a7f3d0;letter-spacing:0.06em;">
-      <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub &bull; Independent Practice Paper (Not endorsed by OCR)
+      <span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Independent Practice Paper (Not endorsed by OCR)
     </div>
     <h1 style="margin:4px 0;font-size:1.3rem;">${esc(mock.title)} &mdash; Teacher Mark Scheme &amp; Green-Quoted WAGOLLs</h1>
     <div style="font-size:0.85rem;color:#e2e8f0;">
@@ -649,7 +649,7 @@ function buildOcrMarkSchemeHtml(meta, mock) {
   ${cardsHtml}
 
   <footer style="text-align:center;font-size:0.72rem;color:#475569;border-top:1px solid #cbd5e1;padding-top:8px;margin-top:12px;">
-    <strong>The History Revision Hub</strong> &bull; Independent Practice Material (for OCR J198 Ancient History) &bull; Not endorsed by OCR.
+    <strong>HistoryStep</strong> &bull; Independent Practice Material (for OCR J198 Ancient History) &bull; Not endorsed by OCR.
   </footer>
 </body>
 </html>\n`;
@@ -678,7 +678,7 @@ async function compileOcrCourseMocks(meta, mocks, previewDir) {
     for (let i = 0; i < mocks.length; i++) {
       const mock = mocks[i];
       const body = meta.studyType === 'period' ? buildPeriodPaperPages(meta, mock) : buildDepthPaperPages(meta, mock);
-      const qpHtml = `<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>${esc(meta.courseTitle)} (${esc(mock.paperId)}) | The History Revision Hub</title><style>${OCR_PAPER_CSS}</style></head><body>${body}</body></html>\n`;
+      const qpHtml = `<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>${esc(meta.courseTitle)} (${esc(mock.paperId)}) | HistoryStep</title><style>${OCR_PAPER_CSS}</style></head><body>${body}</body></html>\n`;
       const msHtml = buildOcrMarkSchemeHtml(meta, mock);
 
       const qpHtmlPath = path.join(pubUnitDir, `${mock.paperId}.html`);
@@ -761,7 +761,7 @@ async function compileOcrCourseMocks(meta, mocks, previewDir) {
         displayHeaderFooter: true,
         headerTemplate: '<div></div>',
         footerTemplate:
-          '<div style="width:100%;font-family:Arial,sans-serif;font-size:7pt;color:#475569;padding:0 12mm;display:flex;justify-content:space-between;align-items:center;"><span>The History Revision Hub &bull; Independent Practice Material &bull; Not endorsed by OCR</span><span>Page <span class="pageNumber"></span> of <span class="totalPages"></span></span></div>',
+          '<div style="width:100%;font-family:Arial,sans-serif;font-size:7pt;color:#475569;padding:0 12mm;display:flex;justify-content:space-between;align-items:center;"><span>HistoryStep &bull; Independent Practice Material &bull; Not endorsed by OCR</span><span>Page <span class="pageNumber"></span> of <span class="totalPages"></span></span></div>',
       });
       const msBuf = fs.readFileSync(msPdfPath);
       if (msBuf.length >= 24 * 1024 * 1024) throw new Error(`OCR MS exceeds 24 MiB: ${msPdfPath}`);

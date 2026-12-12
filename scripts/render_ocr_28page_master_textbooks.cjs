@@ -507,7 +507,7 @@ function buildTextbookHtml(cfg) {
     spreadsHtml += `
     <div class="a4-page verso textbook-page" data-page="${versoPage}" id="page-${versoPage}">
       <header class="page-running-header">
-        <span>THE HISTORY REVISION HUB &bull; ${esc(cfg.title.toUpperCase())}</span>
+        <span>HISTORYSTEP &bull; ${esc(cfg.title.toUpperCase())}</span>
         <span>KT ${ktNum}.${ktSub} &bull; ENQUIRY ${String(enqNum).padStart(2, '0')} PART I</span>
       </header>
 
@@ -1501,7 +1501,7 @@ function buildTextbookHtml(cfg) {
   <!-- PAGE 1: MASTER FRONT COVER -->
   <div class="a4-page front-cover" id="page-1" data-page="1">
     <header class="cover-top-masthead">
-      <span class="masthead-title" data-department-name="The History Department">THE HISTORY REVISION HUB &bull; <span class="school-brand-target">The History Department</span></span>
+      <span class="masthead-title" data-department-name="The History Department">HISTORYSTEP &bull; <span class="school-brand-target">The History Department</span></span>
       <span class="masthead-badge">${esc(cfg.paperBadge)}</span>
     </header>
 
@@ -1550,7 +1550,7 @@ function buildTextbookHtml(cfg) {
   <!-- PAGE 2: INSIDE FRONT COVER SPECIFICATION DIRECTORY -->
   <div class="a4-page inside-cover-page" id="page-2" data-page="2">
     <header class="page-running-header">
-      <span>THE HISTORY REVISION HUB &bull; MASTER CURRICULUM SERIES</span>
+      <span>HISTORYSTEP &bull; MASTER CURRICULUM SERIES</span>
       <span>${esc(cfg.paperBadge)}</span>
       <span>INSIDE FRONT COVER &bull; PAGE 2</span>
     </header>
@@ -1576,7 +1576,7 @@ function buildTextbookHtml(cfg) {
   <!-- PAGE 3: MASTER CHRONOLOGICAL MILESTONE SPINE (STRICTLY ZERO MAPS) -->
   <div class="a4-page spine-page" id="page-3" data-page="3">
     <header class="page-running-header">
-      <span>THE HISTORY REVISION HUB &bull; MASTER CURRICULUM SERIES</span>
+      <span>HISTORYSTEP &bull; MASTER CURRICULUM SERIES</span>
       <span>${esc(cfg.paperBadge)}</span>
       <span>CHRONOLOGICAL SPINE &bull; PAGE 3</span>
     </header>

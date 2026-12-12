@@ -1938,7 +1938,6 @@
           }
         ]
       },
-      "hook_text": "In the early 1950s, Black Americans in the Southern states lived under the oppressive system of Jim Crow. Racial segregation was legally enforced by state laws, and voting rights were systematically denied through arbitrary tests and economic terror. To fight this institutionalised inequality, civil rights organisations deployed different strategies: the NAACP used legal litigation in federal courts, while CORE pioneered non-violent direct action protests. How did legal challenges and grassroots direct action begin to erode the entrenched system of Southern segregation?",
       "specification_anchor": "The development of the civil rights movement, 1954–60: the position of Black Americans in the early 1950s; segregation, Jim Crow laws, disenfranchisement in the South, and campaigns of the NAACP and CORE.",
       "flashcards": [
         {
@@ -2611,8 +2610,9 @@
       "banner_image": "/images/upgraded/gcse-p3/usa_l01_banner_jim_crow_cinema_belzoni_ms.jpg",
       "banner_caption": "An African American man ascending the segregated exterior staircase marked \"COLORED ADM. 10¢\" above a ground-floor \"WHITE MEN ONLY\" entrance at the Crescent Theatre in Belzoni, Mississippi (Marion Post Wolcott, October 1939, Library of Congress FSA Collection).",
       "prologue_audio": "/audio/lessons/usa/lesson_1_1_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
-      "spine_mode": "thematic"
+      "prologue_voice_label": "Cold-Open · Historian",
+      "spine_mode": "thematic",
+      "prologue": "In the early 1950s, seventeen Southern states and Washington DC enforced racial separation by law under the Supreme Court's 1896 Plessy ruling. Behind the legal claim of equal treatment lay run-down Black schools, denied votes, and a rising demand to dismantle Jim Crow."
     },
     {
       "id": "lesson_1_2",
@@ -3654,7 +3654,6 @@
           }
         ]
       },
-      "hook_text": "The desegregation of public schools became the first major battleground of the civil rights movement. In 1954, the NAACP won the landmark Brown v. Board of Education case, with the Supreme Court declaring school segregation unconstitutional. However, this sparked 'Massive Resistance' across the South, culminating in the Little Rock High School crisis in 1957. Here, Arkansas Governor Orval Faubus defied federal law, forcing President Eisenhower to deploy federal troops to protect Black students. Why did the desegregation of Little Rock Central High School force the federal government to intervene directly in the South?",
       "specification_anchor": "The development of the civil rights movement, 1954–60: progress in education and legal challenges; the Supreme Court ruling in Brown v. Board of Education (1954), white backlash, and the Little Rock Central High crisis (1957).",
       "flashcards": [
         {
@@ -4339,7 +4338,8 @@
       "banner_image": "/images/usa/kt1/usa_l02_banner_central_high_little_rock_loc.jpg",
       "banner_caption": "Little Rock Central High School in Little Rock, Arkansas — the national flashpoint of the September 1957 school desegregation crisis between Governor Orval Faubus and President Dwight D. Eisenhower (Carol M. Highsmith Archive, Library of Congress).",
       "prologue_audio": "/audio/lessons/usa/lesson_1_2_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue": "In 1951, Oliver Brown and the NAACP challenged segregated public schooling in Topeka, backing their legal case with psychological doll tests on Black children. Yet winning a landmark Supreme Court ruling soon collided with fierce Southern defiance that threatened the authority of federal law."
     },
     {
       "id": "lesson_1_3",
@@ -5952,7 +5952,6 @@
           }
         ]
       },
-      "hook_text": "The Montgomery Bus Boycott (1955–1956) was the first major grassroots test of non-violent resistance. Beginning immediately after Rosa Parks' arrest on 1 December 1955, the local Black community organised the Montgomery Improvement Association (MIA), electing Martin Luther King Jr. as president. Black citizens, who made up 70% of bus riders, walked, carpooled, and organised private cabs for 381 days. Despite bombings, arrests, and intimidation, the boycott devastated bus revenues until November 1956, when the Supreme Court ruled segregated transport unconstitutional, proving the power of mass direct action. Why was the Montgomery Bus Boycott successful, and how did it establish non-violent mass protest as a central civil rights strategy?",
       "specification_anchor": "The development of the civil rights movement, 1954–60: the Montgomery Bus Boycott (1955–56); Rosa Parks, the leadership of Martin Luther King Jr., MIA organisation, Browder v. Gayle, the creation of the SCLC, and the 1957 Civil Rights Act.",
       "flashcards": [
         {
@@ -6623,7 +6622,8 @@
       "banner_image": "/images/upgraded/gcse-p3/usa_l03_banner_dexter_ave_baptist_montgomery.jpg",
       "banner_caption": "Sanctuary and wooden pulpit of the historic Dexter Avenue Baptist Church in Montgomery, Alabama, where Dr Martin Luther King Jr. served as pastor while leading the 1955–1956 Montgomery Bus Boycott (Library of Congress).",
       "prologue_audio": "/audio/lessons/usa/lesson_1_3_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue": "On 1 December 1955 in Montgomery, Alabama, seamstress and NAACP secretary Rosa Parks refused to surrender her bus seat and was arrested under city law. That evening, Black women activists printed 52,000 leaflets, launching a community stand against humiliating daily segregation."
     },
     {
       "id": "lesson_1_4",
@@ -8301,7 +8301,6 @@
           }
         ]
       },
-      "hook_text": "In the wake of the 1954 Brown decision and the 1956 Montgomery victory, Southern white resistance hardened. Southern politicians signed the 'Southern Manifesto' in 1956, pledging to defeat integration by all legal means. Segregationists formed White Citizens' Councils, using economic retaliation, firings, and mortgage foreclosures against Black activists. Concurrently, KKK violence erupted, targeting leaders with bombings. Governors like Orval Faubus (1957) and later Ross Barnett (1962) used state forces to defy federal mandates, creating a constitutional crisis over states' rights. How and why did Southern segregationists resist integration, and why did this create a constitutional crisis between state and federal authorities?",
       "specification_anchor": "The development of the civil rights movement, 1954–60: resistance to desegregation; the Dixiecrats, White Citizens' Councils, the Southern Manifesto, and violent intimidation by the Ku Klux Klan including the murder of Emmett Till (1955).",
       "flashcards": [
         {
@@ -8975,7 +8974,8 @@
       "banner_image": "/images/upgraded/gcse-p3/usa_l04_banner_bryants_grocery_money_ms.jpg",
       "banner_caption": "Brick ruins of Bryant’s Grocery and Meat Market and Mississippi Freedom Trail marker in Money, Leflore County, Mississippi, visited by fourteen-year-old Emmett Till in August 1955.",
       "prologue_audio": "/audio/lessons/usa/lesson_1_4_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue": "Within weeks of the 1954 Brown ruling, white bankers, planters, and politicians across Mississippi organised White Citizens' Councils to defend segregation through economic pressure. Alongside lost jobs and evictions, escalating racial terror tested whether federal promises could protect ordinary Black families in the South."
     },
     {
       "id": "lesson_2_1",
@@ -10086,7 +10086,6 @@
           }
         ]
       },
-      "hook_text": "By 1960, a new generation of student activists accelerated the movement. In February 1960, four Black students staged a sit-in at a Woolworth's lunch counter in Greensboro, North Carolina, launching a wave of sit-ins that integrated over 100 lunch counters. In May 1961, the Congress of Racial Equality (CORE) launched the Freedom Rides to test desegregation on interstate buses, facing brutal mob violence and bombings in Alabama. In September 1962, James Meredith became the first Black student at the University of Mississippi, requiring federal marshals and troops to suppress a segregationist riot that left two dead. How did student sit-ins, Freedom Rides, and campus integrations escalate pressure on the federal government to act?",
       "specification_anchor": "Protest, progress and radicalism, 1960–75: progress 1960–62; the Greensboro sit-ins and founding of SNCC, the Freedom Rides (1961), white supremacist violence, and the desegregation crisis at the University of Mississippi (James Meredith, 1962).",
       "flashcards": [
         {
@@ -10775,7 +10774,8 @@
       "banner_image": "/images/upgraded/gcse-p3/usa_l05_banner_woolworth_greensboro_facade.jpg",
       "banner_caption": "Historic storefront of the F. W. Woolworth building in Greensboro, North Carolina—preserved today as the International Civil Rights Centre & Museum—where four North Carolina A&T freshmen launched the February 1960 lunch counter sit-in movement.",
       "prologue_audio": "/audio/lessons/usa/lesson_2_1_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue": "On 1 February 1960, four Black college students sat quietly at a whites-only Woolworth's lunch counter in Greensboro, North Carolina, refusing to leave. Their disciplined defiance sparked youth-led protests across the South, daring white authorities and cautious federal leaders to respond."
     },
     {
       "id": "lesson_2_2",
@@ -11813,7 +11813,6 @@
           }
         ]
       },
-      "hook_text": "In 1963 and 1965, the Southern Christian Leadership Conference (SCLC) targeted the most segregated cities. The Birmingham Campaign (April 1963) saw police chief Bull Connor use fire hoses and attack dogs on child protesters, sparking international outrage and forcing President Kennedy to draft civil rights legislation. Following the Civil Rights Act of 1964, attention shifted to voting. In March 1965, the Selma-to-Montgomery marches faced state trooper violence on 'Bloody Sunday', forcing President Johnson to pass the Voting Rights Act of 1965, which outlawed literacy tests. How did national television coverage of police brutality in Birmingham and Selma shock the American public and compel Congress to pass civil rights legislation?",
       "specification_anchor": "Protest, progress and radicalism, 1960–75: Birmingham, Washington and landmark legislation; Project 'C' and Bull Connor in Birmingham (1963), the March on Washington, the 1964 Civil Rights Act, Freedom Summer (Mississippi murders), the Selma March (1965), and the Voting Rights Act of 1965.",
       "flashcards": [
         {
@@ -12527,7 +12526,8 @@
       "banner_image": "/images/upgraded/gcse-p3/usa_l06_banner_edmund_pettus_bridge_selma.jpg",
       "banner_caption": "The steel-arch Edmund Pettus Bridge spanning the Alabama River in Selma, Alabama—where state troopers and sheriff’s posses attacked peaceful voting-rights marchers on \"Bloody Sunday\" (7 March 1965), galvanising passage of the Voting Rights Act.",
       "prologue_audio": "/audio/lessons/usa/lesson_2_2_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue": "In April 1963, Martin Luther King and the SCLC targeted Birmingham, Alabama, after quiet talks in Albany had drawn scant press attention. Confronting Bull Connor's police in a deeply segregated city endangered young marchers, yet promised to expose Jim Crow on television."
     },
     {
       "id": "lesson_2_3",
@@ -13569,7 +13569,6 @@
           }
         ]
       },
-      "hook_text": "By the mid-1960s, frustration with slow progress and continued white violence led to a major ideological split. Malcolm X, representing the Nation of Islam, criticized MLK's integrationist non-violence and championed Black nationalism and self-defence 'by any means necessary'. Following Malcolm's 1965 assassination, Stokely Carmichael popularised the term 'Black Power' at a 1966 march. This philosophy was institutionalised by the Black Panther Party (founded 1966), which organised armed neighborhood patrols and community programmes, reflecting a shift toward racial pride and economic independence. Why did the Black Power movement emerge in the mid-1960s, and how did its methods and philosophy differ from non-violent direct action?",
       "specification_anchor": "Protest, progress and radicalism, 1960–75: the rise of Black radicalism; the ideology and impact of Malcolm X and the Nation of Islam, Stokely Carmichael and the emergence of Black Power, the 1968 Mexico Olympics salute, and the founding and survival programmes of the Black Panther Party.",
       "flashcards": [
         {
@@ -14246,7 +14245,7 @@
       "banner_image": "/images/upgraded/gcse-p3/usa_l07_banner_mlk_malcolm_x_capitol_1964.jpg",
       "banner_caption": "Dr Martin Luther King Jr. and Malcolm X meeting for the only time in a corridor of the United States Capitol during the Senate filibuster debate over the Civil Rights Act (26 March 1964, Library of Congress).",
       "prologue_audio": "/audio/lessons/usa/lesson_2_3_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "extra_videos": [
         {
           "type": "youtube",
@@ -14259,7 +14258,8 @@
           "block_index": 4,
           "teacher_guidance": "BBC News interview and archival report exploring Tommie Smith and John Carlos's 1968 Mexico City Olympics Black Power salute and the fierce domestic backlash they faced."
         }
-      ]
+      ],
+      "prologue": "By the mid-1960s, Black residents in northern ghettos grew frustrated as Southern legal victories failed to end poverty, police abuse, or daily racism. Speaking from the Nation of Islam, Malcolm X challenged non-violent integration and sparked a fierce debate over pride, self-defence, and strategy."
     },
     {
       "id": "lesson_2_4",
@@ -15966,7 +15966,6 @@
           }
         ]
       },
-      "hook_text": "Between 1965 and 1967, deep-seated grievances over poverty, housing, and police brutality triggered massive urban riots in Northern and Western cities, including Watts (1965) and Detroit (1967). In response, President Johnson established the Kerner Commission, which reported in 1968 that America was moving toward 'two societies, one Black, one white—separate and unequal', blaming systemic white racism. Following Martin Luther King Jr.'s assassination in April 1968, Congress passed the Civil Rights Act of 1968 (Fair Housing Act), prohibiting racial discrimination in housing. Why did violent urban riots erupt in northern and western cities between 1965 and 1968, and what did they reveal about racial inequality beyond the South?",
       "specification_anchor": "Protest, progress and radicalism, 1960–75: urban rebellion and the end of an era; race riots in northern cities (Watts 1965, Detroit/Newark 1967), the Kerner Report (1968), King's Chicago campaign, the assassination of Martin Luther King Jr. (1968), and assessment of civil rights progress by 1975.",
       "flashcards": [
         {
@@ -16694,7 +16693,8 @@
       "banner_image": "/images/upgraded/gcse-p3/usa_l08_banner_washington_riots_troops_apr1968.jpg",
       "banner_caption": "Armed U.S. federal soldiers guarding the intersection of 7th and N Streets NW beside smouldering ruins in Washington, D.C. during the nationwide urban uprisings triggered by the assassination of Dr Martin Luther King Jr. (8 April 1968, Library of Congress).",
       "prologue_audio": "/audio/lessons/usa/lesson_2_4_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue": "Five days after the 1965 Voting Rights Act passed, a rough arrest in Watts, Los Angeles, sparked six days of deadly street unrest. Even without Southern Jim Crow signs, northern and western cities exposed deep anger that civil rights laws had yet to resolve."
     },
     {
       "id": "lesson_3_1",
@@ -17735,7 +17735,6 @@
           }
         ]
       },
-      "hook_text": "Following the 1954 Geneva Accords, which temporarily divided Vietnam at the 17th parallel, the United States committed to containing communism in Southeast Asia. Guided by President Eisenhower's 'Domino Theory'—the belief that if Vietnam fell to communism, neighbouring nations would follow—the USA backed Ngo Dinh Diem's anti-communist government in South Vietnam. However, Diem's corrupt regime, Buddhist persecutions, and refusal to hold elections alienated the populace, leading to the 1960 formation of the Vietcong and Diem's ultimate assassination in November 1963. Why did the United States back the corrupt regime of Ngo Dinh Diem, and how did his overthrow deepen American involvement in Vietnam?",
       "specification_anchor": "US involvement in the Vietnam War, 1954–75: reasons for US involvement, 1954–63; the Domino Theory, the 1954 Geneva Accords, US financial and military support for Ngo Dinh Diem in South Vietnam, the growth of the Vietcong, and Kennedy's Strategic Hamlets and Green Berets.",
       "flashcards": [
         {
@@ -18427,7 +18426,7 @@
       "banner_image": "/images/upgraded/gcse-p3/usa_l09_banner_ngo_dinh_diem_us_congress_1957.jpg",
       "banner_caption": "South Vietnamese President Ngo Dinh Diem addressing a joint session of the United States Congress in Washington, D.C. beneath Vice President Richard Nixon and Speaker Sam Rayburn during his official state visit (9 May 1957).",
       "prologue_audio": "/audio/lessons/usa/lesson_3_1_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "extra_videos": [
         {
           "type": "youtube",
@@ -18440,7 +18439,8 @@
           "block_index": 1,
           "teacher_guidance": "Edexcel GCSE revision breakdown of the 1954 French defeat at Dien Bien Phu, the 17th Parallel Geneva partition, and growing US financial and military commitment to South Vietnam."
         }
-      ]
+      ],
+      "prologue": "After Vietnamese forces defeated France at Dien Bien Phu in 1954, the Geneva Accords temporarily divided Vietnam along the 17th Parallel pending 1956 elections. Fearing a communist victory across Southeast Asia, President Eisenhower backed a fragile southern leader whose rule soon alienated his own people."
     },
     {
       "id": "lesson_3_2",
@@ -19559,7 +19559,6 @@
           }
         ]
       },
-      "hook_text": "Following President Kennedy's assassination in 1963, President Johnson inherited a rapidly deteriorating situation in South Vietnam. In August 1964, reports of US destroyers being attacked by North Vietnamese patrol boats in the Gulf of Tonkin provided the pretext Johnson needed. Congress passed the Gulf of Tonkin Resolution, granting the president power to take 'all necessary measures' to repel attacks. In early 1965, Johnson launched Operation Rolling Thunder, a massive bombing campaign, and deployed the first US combat troops to Da Nang in March, escalating the conflict dramatically. How did the Gulf of Tonkin incident enable President Johnson to commit US ground combat troops to the war in Vietnam?",
       "specification_anchor": "US involvement in the Vietnam War, 1954–75: escalation under President Johnson; the 1964 Gulf of Tonkin incident and Resolution, the start of combat troop deployment (1965), and the expansion of the US military draft.",
       "flashcards": [
         {
@@ -20275,7 +20274,8 @@
       "banner_image": "/images/upgraded/gcse-p3/usa_l10_banner_uss_maddox_herrick_aug1964.jpg",
       "banner_caption": "Captain John J. Herrick (Commander Destroyer Division 192, left) and Commander Herbert L. Ogier (Commanding Officer, right) in battle helmets aboard the destroyer USS Maddox (DD-731) following the Gulf of Tonkin Incident (13 August 1964).",
       "prologue_audio": "/audio/lessons/usa/lesson_3_2_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue": "After Ngo Dinh Diem's murder in November 1963, ten military governments rose and fell in Saigon within eighteen months as southern army desertions mounted. Facing an expanding Vietcong insurgency, President Johnson confronted a fateful choice ahead of the 1964 election."
     },
     {
       "id": "lesson_3_3",
@@ -21893,7 +21893,6 @@
           }
         ]
       },
-      "hook_text": "Between 1965 and 1968, the Vietnam War became a brutal conflict of contrasting strategies. The US military, led by General Westmoreland, relied on high-tech attrition tactics, including 'Search and Destroy' missions, massive carpet bombing, and chemical agents like Agent Orange and Napalm to clear jungles and crop cover. In contrast, the Vietcong fought a guerrilla war, avoiding pitched battles, hiding in complex underground tunnel networks, and deploying deadly booby traps, which neutralised US technological superiority and severely damaged US soldier morale. Why did advanced American military tactics, such as Operation Rolling Thunder and search-and-destroy missions, fail to break the Vietcong?",
       "specification_anchor": "US involvement in the Vietnam War, 1954–75: nature of the conflict; conventional US tactics (Operation Rolling Thunder, search-and-destroy missions, napalm, Agent Orange) contrasted with Vietcong guerrilla tactics (tunnels, booby traps, the Ho Chi Minh Trail).",
       "flashcards": [
         {
@@ -22627,8 +22626,9 @@
       "banner_image": "/images/upgraded/gcse-p3/usa_l11_banner_uh1d_helicopters_air_assault_1966.jpg",
       "banner_caption": "U.S. Army Bell UH-1D \"Huey\" helicopters airlifting infantrymen of the 25th Infantry Division during Operation Wahiawa, a search-and-destroy sweep northeast of Cu Chi, South Vietnam (16 May 1966).",
       "prologue_audio": "/audio/lessons/usa/lesson_3_3_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
-      "spine_mode": "thematic"
+      "prologue_voice_label": "Cold-Open · Historian",
+      "spine_mode": "thematic",
+      "prologue": "Outgunned by American jets, helicopters, and artillery after 1965, Vietcong fighters dressed as rice farmers and struck from hidden village trails at night. By fighting within metres of US patrols, guerrillas threatened to turn America's vast firepower against its own troops."
     },
     {
       "id": "lesson_3_4",
@@ -24387,7 +24387,6 @@
           }
         ]
       },
-      "hook_text": "Elected in 1968 on a promise of 'Peace with Honour', President Nixon sought to reduce US involvement without appearing to surrender. In 1969, he introduced 'Vietnamisation'—a policy to train and equip the South Vietnamese army (ARVN) to take over combat operations, allowing the gradual withdrawal of US troops. However, to disrupt communist supply lines along the Ho Chi Minh Trail, Nixon secretly ordered the bombing and invasion of neighbouring Cambodia (1970) and Laos (1971), expanding the war geographic scale and triggering massive protests at home. What was the strategy behind Nixon's policy of 'Vietnamisation', and why did the secret expansion into Cambodia and Laos provoke intense domestic fury?",
       "specification_anchor": "US involvement in the Vietnam War, 1954–75: the turning point; the 1968 Tet Offensive and its military versus political impact, the Cronkite broadcast, Nixon's election, the Nixon Doctrine, and the policy of Vietnamisation.",
       "flashcards": [
         {
@@ -25077,7 +25076,7 @@
       "banner_image": "/images/upgraded/gcse-p3/usa_l12_banner_nixon_cambodia_incursion_map_1970.jpg",
       "banner_caption": "President Richard Nixon pointing to North Vietnamese sanctuary zones along the Cambodian–South Vietnamese border during his televised Oval Office address announcing the Cambodian Incursion (30 April 1970).",
       "prologue_audio": "/audio/lessons/usa/lesson_3_4_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "extra_videos": [
         {
           "type": "youtube",
@@ -25090,7 +25089,8 @@
           "block_index": 2,
           "teacher_guidance": "Archival explainer showing why the January 1968 Tet Offensive was a tactical military defeat for communist forces yet a decisive political shock that shattered US public trust."
         }
-      ]
+      ],
+      "prologue": "On 30 January 1968, during the Lunar New Year truce, eighty thousand communist troops launched surprise attacks across more than a hundred South Vietnamese cities. Although US forces crushed the assault militarily, shocking television scenes shattered Washington's optimistic claims and reshaped American strategy."
     },
     {
       "id": "lesson_4_1",
@@ -26717,7 +26717,6 @@
           }
         ]
       },
-      "hook_text": "As the war dragged on, domestic opposition erupted into a powerful movement. The introduction of the draft in 1965 and the first televised war brought graphic footage of civilian casualties directly into American living rooms, creating a 'credibility gap' between government claims and reality. The shock of the 1968 Tet Offensive and the 1969 exposure of the My Lai Massacre—where US troops murdered over 500 civilians—further fuelled protests. Tension peaked in May 1970 at Kent State University, where National Guardsmen shot and killed four student protesters, polarising the nation. Why did domestic opposition to the Vietnam War intensify so dramatically following the Tet Offensive, the My Lai revelations, and the Kent State shootings?",
       "specification_anchor": "Reactions to, and the end of, US involvement in the Vietnam War, 1964–75: the anti-war movement; student protests, media and television coverage, exposure of the My Lai Massacre (1968) and Calley trial, and the Kent State shootings (1970).",
       "flashcards": [
         {
@@ -27401,7 +27400,7 @@
       "banner_image": "/images/upgraded/gcse-p3/usa_l13_banner_antiwar_protest_washington_loc.jpg",
       "banner_caption": "Anti-Vietnam War demonstrators from Women Strike for Peace picketing outside the White House in Washington, D.C. with placards reading \"NO MORE... Stop the War!\" and \"END the DRAFT!\" (19 January 1968).",
       "prologue_audio": "/audio/lessons/usa/lesson_4_1_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "extra_videos": [
         {
           "type": "youtube",
@@ -27414,7 +27413,8 @@
           "block_index": 5,
           "teacher_guidance": "Focused overview of Daniel Ellsberg's 1971 leak of the classified Pentagon Papers and how revelations of government deception deepened anti-war opposition across America."
         }
-      ]
+      ],
+      "prologue": "By the late 1960s, colour television carried uncensored footage of helicopter raids, burning villages, and body bags into ninety percent of American homes every evening. As college students gained draft deferments while working-class youths fought overseas, anger at home began fracturing national unity."
     },
     {
       "id": "lesson_4_2",
@@ -28452,7 +28452,6 @@
           }
         ]
       },
-      "hook_text": "Despite the high profile of the anti-war movement, millions of Americans supported the war or opposed the protests. In November 1969, President Nixon appealed to the 'Silent Majority'—conservative, patriotic, working-class citizens who felt alienated by radical counterculture and anti-war demonstrations. Pro-war support was fuelled by deep-seated anti-communism, respect for law and order, and the belief that protesting troops during wartime was unpatriotic. Nixon's strategy was highly successful, enabling him to secure a landslide re-election in 1972. Why did millions of Americans in the 'Silent Majority' continue to support the Vietnam War despite widespread anti-war demonstrations?",
       "specification_anchor": "Reactions to, and the end of, US involvement in the Vietnam War, 1964–75: support for the war; Nixon's 'Silent Majority' speech, anti-communist sentiment, patriotism, and the 1970 New York 'Hard Hat' counter-demonstrations.",
       "flashcards": [
         {
@@ -29134,7 +29133,7 @@
       "banner_image": "/images/upgraded/gcse-p3/usa_l14_banner_nixon_rally_silent_majority_1972.jpg",
       "banner_caption": "President Richard Nixon greeting thousands of flag-waving \"Silent Majority\" supporters at an evening rally in Ontario, California on the eve of his 49-state landslide re-election (4 November 1972).",
       "prologue_audio": "/audio/lessons/usa/lesson_4_2_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "extra_videos": [
         {
           "type": "youtube",
@@ -29146,7 +29145,8 @@
           "moment": "Lesson Recap",
           "teacher_guidance": "Comprehensive GCSE lesson reviewing Cold War patriotism, Nixon's November 1969 'Silent Majority' appeal, the 1970 Hard Hat Riots, congressional hawks, and the 1972 election."
         }
-      ]
+      ],
+      "prologue": "Despite noisy anti-war marches on evening television, millions of older American voters feared communist expansion across Asia and backed US troops overseas. When mass peace protests filled cities in autumn 1969, President Nixon appealed past campus critics to a quieter, conservative public."
     },
     {
       "id": "lesson_4_3",
@@ -30172,7 +30172,6 @@
           }
         ]
       },
-      "hook_text": "Peace negotiations began in Paris in 1968 but remained deadlocked for years. In late 1972, Nixon ordered the devastating 'Christmas Bombings' of Hanoi to pressure North Vietnam. In January 1973, the Paris Peace Accords were signed, leading to the complete withdrawal of all US combat forces. However, fighting resumed between Vietnamese forces, and without US air support, the ARVN crumbled. In April 1975, communist forces launched the Spring Offensive, capturing the capital and renaming it Ho Chi Minh City, completing the reunification of Vietnam under communist rule. How did the United States negotiate its withdrawal under the Paris Peace Accords, and why did South Vietnam collapse so rapidly in 1975?",
       "specification_anchor": "Reactions to, and the end of, US involvement in the Vietnam War, 1964–75: peace negotiations and withdrawal; the widening of the war into Cambodia and Laos, Kissinger's secret diplomacy, the 1973 Paris Peace Accords, US military exit, and the Fall of Saigon (1975).",
       "flashcards": [
         {
@@ -30853,7 +30852,7 @@
       "banner_image": "/images/upgraded/gcse-p3/usa_l15_banner_frequent_wind_uh1_overboard_1975.jpg",
       "banner_caption": "U.S. Navy flight-deck crewmen pushing an evacuated South Vietnamese Air Force UH-1 Huey helicopter overboard from USS Blue Ridge to clear deck space for incoming refugee flights during Operation Frequent Wind (29 April 1975).",
       "prologue_audio": "/audio/lessons/usa/lesson_4_3_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "extra_videos": [
         {
           "type": "youtube",
@@ -30865,7 +30864,8 @@
           "moment": "Lesson Recap",
           "teacher_guidance": "Animated historical narrative tracing US troop withdrawal after the 1973 Paris Peace Accords, North Vietnam's 1975 offensive, Operation Frequent Wind, and the fall of Saigon."
         }
-      ]
+      ],
+      "prologue": "With official four-party talks in Paris deadlocked over minor rules, Henry Kissinger began secret villa negotiations with North Vietnamese diplomat Le Duc Tho in August 1969. Reaching an American exit deal meant bargaining behind Saigon's back, risking the survival of South Vietnam's government."
     },
     {
       "id": "lesson_4_4",
@@ -32595,7 +32595,6 @@
           }
         ]
       },
-      "hook_text": "The failure of the USA to defeat communist forces in Vietnam was the result of interconnected military, political, and social factors. Militarily, the Vietcong's guerrilla tactics, local knowledge, and supplies from China and the USSR defeated US attrition strategies. Politically, the South Vietnamese government remained corrupt and unpopular, whereas the North Vietnamese exhibited absolute determination (the 'commitment bug'). Socially, the growing anti-war movement and draft resistance destroyed the domestic political support necessary to sustain a prolonged war, forcing US withdrawal. What was the decisive reason why the United States failed to achieve its military and political objectives in Vietnam?",
       "specification_anchor": "Reactions to, and the end of, US involvement in the Vietnam War, 1964–75: reasons for US failure; military, geographical, cultural, and political factors explaining why the United States failed to prevent communist victory in Vietnam.",
       "flashcards": [
         {
@@ -33299,8 +33298,9 @@
       "banner_image": "/images/upgraded/gcse-p3/usa_l16_banner_1st_cavalry_patrol_vietnam_1966.jpg",
       "banner_caption": "U.S. 1st Cavalry Division (Airmobile) infantrymen searching a thatched rural dwelling watched by an elderly Vietnamese villager and young child during Operation Irving north of Qui Nhon (6 October 1966).",
       "prologue_audio": "/audio/lessons/usa/lesson_4_4_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
-      "spine_mode": "thematic"
+      "prologue_voice_label": "Cold-Open · Historian",
+      "spine_mode": "thematic",
+      "prologue": "By late 1974, oil price shocks and deep US aid cuts left South Vietnam's army short of fuel, spare parts, and artillery shells. Confident Washington would stay out after Watergate, Hanoi prepared a decisive spring invasion that exposed twenty years of fragile American strategy."
     }
   ],
   "keyStage": "GCSE",

@@ -1,5 +1,5 @@
-const CACHE_NAME = 'history-hub-cache-v23-stage5-unified';
-const DYNAMIC_CACHE = 'history-hub-dynamic-v23-stage5-unified';
+const CACHE_NAME = 'history-hub-cache-v24-historystep';
+const DYNAMIC_CACHE = 'history-hub-dynamic-v24-historystep';
 
 const CORE_ASSETS = [
   '/',
@@ -139,7 +139,11 @@ self.addEventListener('fetch', (event) => {
   }
 
   // Never intercept Cloudflare R2 audio CDN or /audio/* streams so native HTMLAudioElement can stream HTTP 206 byte ranges cleanly
-  if (url.hostname === 'media.historyrevisionhub.co.uk' || url.pathname.startsWith('/audio/')) {
+  if (
+    url.hostname === 'media.historystep.co.uk' ||
+    url.hostname === 'media.historyrevisionhub.co.uk' ||
+    url.pathname.startsWith('/audio/')
+  ) {
     return;
   }
 

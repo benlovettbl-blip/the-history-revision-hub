@@ -1914,5 +1914,161 @@
         60.29
       ]
     ]
+  },
+  "aqa_america_opportunity_l01_prologue": {
+    "dur": 17.76,
+    "sentences": [
+      [
+        0.21,
+        8.9
+      ],
+      [
+        9.37,
+        17.35
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l02_prologue": {
+    "dur": 19.01,
+    "sentences": [
+      [
+        0.2,
+        8.69
+      ],
+      [
+        9.16,
+        18.61
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l03_prologue": {
+    "dur": 19.13,
+    "sentences": [
+      [
+        0.21,
+        8.89
+      ],
+      [
+        9.38,
+        18.71
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l04_prologue": {
+    "dur": 17.88,
+    "sentences": [
+      [
+        0.2,
+        8.99
+      ],
+      [
+        9.48,
+        17.49
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l05_prologue": {
+    "dur": 17.4,
+    "sentences": [
+      [
+        0.22,
+        8.4
+      ],
+      [
+        8.91,
+        17.05
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l06_prologue": {
+    "dur": 19.08,
+    "sentences": [
+      [
+        0.2,
+        9.19
+      ],
+      [
+        9.71,
+        18.69
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l07_prologue": {
+    "dur": 18.43,
+    "sentences": [
+      [
+        0.2,
+        8.58
+      ],
+      [
+        9.08,
+        18.04
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l08_prologue": {
+    "dur": 19.78,
+    "sentences": [
+      [
+        0.24,
+        10.28
+      ],
+      [
+        10.76,
+        19.38
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l09_prologue": {
+    "dur": 18.34,
+    "sentences": [
+      [
+        0.2,
+        9.71
+      ],
+      [
+        10.18,
+        17.97
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l10_prologue": {
+    "dur": 18.67,
+    "sentences": [
+      [
+        0.2,
+        10.06
+      ],
+      [
+        10.53,
+        18.3
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l11_prologue": {
+    "dur": 21.5,
+    "sentences": [
+      [
+        0.24,
+        11.03
+      ],
+      [
+        11.53,
+        21.08
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l12_prologue": {
+    "dur": 18.74,
+    "sentences": [
+      [
+        0.21,
+        10.31
+      ],
+      [
+        10.79,
+        18.34
+      ]
+    ]
   }
 }

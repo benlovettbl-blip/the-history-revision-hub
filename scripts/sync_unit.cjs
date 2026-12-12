@@ -422,8 +422,12 @@ async function runSync(preferDataJs = false) {
         stdio: 'inherit',
         cwd: ROOT_DIR,
       });
+      execSync(`node scripts/cold_open_engine.cjs --audit --strict ${unitId}`, {
+        stdio: 'inherit',
+        cwd: ROOT_DIR,
+      });
     } catch (err) {
-      console.error(`❌ Fatal: Key Enquiry & Age-Calibration audit failed for ${unitId}. Build aborted.`);
+      console.error(`❌ Fatal: Key Enquiry / Cold-Open audit failed for ${unitId}. Build aborted.`);
       return false;
     }
   }

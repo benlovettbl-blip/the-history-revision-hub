@@ -889,8 +889,8 @@ function buildMap1() {
       artifact_title:
         'Reference Map: German Unification, Annexed Alsace-Lorraine & Bismarck’s Europe, 1871–1890 (KS3 Historical GIS Atlas)',
       date: '1871–1890 (2026 Digital GIS Edition)',
-      creator: 'The History Revision Hub Cartographic Studio (d3-geo / 1914 Historical & Natural Earth 1:10m GIS Vectors)',
-      repository: 'The History Revision Hub Original Cartographic Archive',
+      creator: 'HistoryStep Cartographic Studio (d3-geo / 1914 Historical & Natural Earth 1:10m GIS Vectors)',
+      repository: 'HistoryStep Original Cartographic Archive',
       accession_id: 'HRH-GIS-GW1-L1-1871',
       rights_status: 'Original Hub Cartographic IP (Public Domain Natural Earth & Historical GIS Vectors)',
       rights_tier: 'Original Hub Cartographic IP (Public Domain Natural Earth & Historical GIS Vectors)',
@@ -1431,8 +1431,8 @@ function buildMap2() {
       artifact_title:
         'Reference Map: The Scramble for Africa & The Moroccan Crises, 1884–1911 (KS3 Historical GIS Atlas)',
       date: '1884–1914 (2026 Digital GIS Edition)',
-      creator: 'The History Revision Hub Cartographic Studio (d3-geo / 1914 Historical & Natural Earth 1:10m GIS Vectors)',
-      repository: 'The History Revision Hub Original Cartographic Archive',
+      creator: 'HistoryStep Cartographic Studio (d3-geo / 1914 Historical & Natural Earth 1:10m GIS Vectors)',
+      repository: 'HistoryStep Original Cartographic Archive',
       accession_id: 'HRH-GIS-GW1-L2-1911',
       rights_status: 'Original Hub Cartographic IP (Public Domain Natural Earth & Historical GIS Vectors)',
       rights_tier: 'Original Hub Cartographic IP (Public Domain Natural Earth & Historical GIS Vectors)',
@@ -1848,8 +1848,8 @@ function buildMap3() {
       artifact_title:
         'Reference Map: Rival Alliance Blocs & The Balkan Powder Keg, 1879 – August 1914 (KS3 Historical GIS Atlas)',
       date: '1879–1914 (2026 Digital GIS Edition)',
-      creator: 'The History Revision Hub Cartographic Studio (d3-geo / 1914 Historical & Natural Earth 1:10m GIS Vectors)',
-      repository: 'The History Revision Hub Original Cartographic Archive',
+      creator: 'HistoryStep Cartographic Studio (d3-geo / 1914 Historical & Natural Earth 1:10m GIS Vectors)',
+      repository: 'HistoryStep Original Cartographic Archive',
       accession_id: 'HRH-GIS-GW1-L4-1914',
       rights_status: 'Original Hub Cartographic IP (Public Domain Natural Earth & Historical GIS Vectors)',
       rights_tier: 'Original Hub Cartographic IP (Public Domain Natural Earth & Historical GIS Vectors)',

@@ -160,7 +160,7 @@ function runQualityAudit() {
   }
 
   console.log('='.repeat(92));
-  console.log('🏛️ THE HISTORY REVISION HUB — LAYER 3 LAYERS-OF-INFERENCE QUALITY & DRIFT AUDIT');
+  console.log('🏛️ HISTORYSTEP — LAYER 3 LAYERS-OF-INFERENCE QUALITY & DRIFT AUDIT');
   console.log('='.repeat(92));
 
   let auditedUnits = 0;
@@ -450,7 +450,7 @@ const unitDirs = fs.readdirSync(UNITS_DIR).filter((d) => {
 });
 
 console.log('='.repeat(80));
-console.log('🏛️ THE HISTORY REVISION HUB — LAYER 3 DISCIPLINARY SOURCES COMPREHENSIVE AUDIT');
+console.log('🏛️ HISTORYSTEP — LAYER 3 DISCIPLINARY SOURCES COMPREHENSIVE AUDIT');
 console.log('='.repeat(80));
 
 let totalUnits = 0;

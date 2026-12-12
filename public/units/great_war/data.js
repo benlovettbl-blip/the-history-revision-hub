@@ -1208,7 +1208,7 @@ export default {
           "explanation": "Dreading a simultaneous two-front war against France and Russia, Bismarck allied with Austria-Hungary and signed secret neutrality terms with Russia to keep France isolated."
         }
       ],
-      "prologue": "In 1871, in the opulent Hall of Mirrors at Versailles, Prussian Chancellor Otto von Bismarck proclaimed a united German Empire, forged through three swift military victories. France lay humiliated, stripped of Alsace-Lorraine. To protect his new empire, Bismarck built a complex web of alliances. How did German unification upset Europe’s balance of power?",
+      "prologue": "Before 1871, Central Europe was a patchwork of 39 separate German states, linked in trade by Prussia’s 1834 Zollverein customs union. When Prussian Minister-President Otto von Bismarck declared that great questions required \"iron and blood\", rival empires faced a formidable new challenger.",
       "sources": [
         {
           "letter": "A",
@@ -1648,7 +1648,7 @@ export default {
         ]
       },
       "prologue_audio": "/audio/lessons/great_war/lesson_1_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · British Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "vocab_cloze_text": "Guided by Prussian economic unity under the [Zollverein] and Otto von Bismarck’s shrewd [Realpolitik], Prussia defeated France in 1870–71 and proclaimed the German Empire at Versailles. Annexing iron-rich [Alsace-Lorraine] fuelled lasting French [Revanche], so Bismarck signed the secret 1887 [Reinsurance Treaty] with Russia to keep France diplomatically isolated and avoid a two-front war.",
       "banner": {
         "image": "/images/upgraded/ks3-empire-gw/gw1_l1_banner_champigny_1870_detaille.jpg",
@@ -2911,7 +2911,7 @@ export default {
           "explanation": "An Atlantic port at Agadir threatened vital British merchant shipping lanes, stiffening Anglo-French resolve."
         }
       ],
-      "prologue": "By the late nineteenth century, European empires raced to claim colonies across Africa and Asia. When Kaiser Wilhelm II demanded Germany’s 'place in the sun', colonial rivalries erupted into tense showdowns in Morocco. Was imperial greed in distant lands the spark that poisoned European relations before 1914?",
+      "prologue": "In November 1884, European diplomats gathered in Berlin beneath a vast wall map of Africa without inviting a single African ruler. As industrial empires raced to seize rubber, copper, and cotton, treaties meant to keep peace abroad instead deepened rivalry closer to home.",
       "sources": [
         {
           "letter": "A",
@@ -3353,7 +3353,7 @@ export default {
         ]
       },
       "prologue_audio": "/audio/lessons/great_war/lesson_2_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · British Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "vocab_cloze_text": "After dismissing Bismarck in 1890, Kaiser Wilhelm II launched ambitious [Weltpolitik] to win overseas colonies, pushing Britain and France into the 1904 [Entente Cordiale]. When Wilhelm tested their partnership in Morocco, Germany was left isolated at the 1906 [Algeciras Conference]. Sending the warship Panther to Agadir in 1911 in reckless [Gunboat Diplomacy] provoked David Lloyd George’s stern [Mansion House Speech] warning.",
       "banner": {
         "image": "/images/upgraded/ks3-empire-gw/gw1_l2_banner_algeciras_conference_1906.jpg",
@@ -4468,7 +4468,7 @@ export default {
           "explanation": "Concentrating the Royal Navy in North Sea waters bound Britain morally to help protect France's northern Channel coast."
         }
       ],
-      "prologue": "For centuries, Britain relied on the Royal Navy to rule the waves and safeguard its global empire. But in 1898, Admiral Tirpitz began building a massive German battle fleet. In 1906, Britain answered with HMS Dreadnought, making all previous warships obsolete. Did the naval arms race make European war inevitable?",
+      "prologue": "In late Victorian London, every loaf of bread on the table depended on Royal Navy ships guarding Britain’s ocean food lanes. When Admiral Alfred von Tirpitz began building a rival German battle fleet in the late 1890s, Britain’s maritime lifeline suddenly felt threatened.",
       "sources": [
         {
           "letter": "A",
@@ -4912,7 +4912,7 @@ export default {
         ]
       },
       "prologue_audio": "/audio/lessons/great_war/lesson_3_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · British Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "vocab_cloze_text": "To protect Britain’s island trade under the 1889 [Two-Power Standard], London grew alarmed when Admiral von Tirpitz passed German [Naval Laws] based on [Risk Theory (Risikotheorie)]. Britain’s revolutionary 1906 turbine battleship [Dreadnought] made older fleets obsolete and triggered a fierce North Sea shipbuilding race that the failed 1912 [Haldane Mission] in Berlin could not halt.",
       "banner": {
         "image": "/images/upgraded/ks3-empire-gw/gw1_l3_banner_first_battle_squadron_dreadnoughts.jpg",
@@ -6167,7 +6167,7 @@ export default {
           "explanation": "Terrified that Slavic nationalism would tear their multi-ethnic empire apart, Vienna's generals sought an excuse for pre-emptive war against Serbia."
         }
       ],
-      "prologue": "By 1914, Europe had divided into two heavily armed camps: the Triple Entente and the Triple Alliance. In the turbulent Balkans, crumbling Ottoman power and Slavic nationalism created a volatile 'powder keg' of regional tension. Why did interlocking alliance treaties turn a regional Balkan quarrel into a catastrophic continental war?",
+      "prologue": "From October 1879, Bismarck bound Germany to Austria-Hungary and later Italy in a secret Central European defensive pact. Designed to deter Russian attack, that central bloc instead alarmed neighbouring capitals, pushing isolated powers to forge rival treaties of their own.",
       "sources": [
         {
           "letter": "A",
@@ -6607,7 +6607,7 @@ export default {
         ]
       },
       "prologue_audio": "/audio/lessons/great_war/lesson_4_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · British Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "vocab_cloze_text": "By 1907, Europe stood divided between the Central Powers’ [Triple Alliance] and the rival [Triple Entente] of Britain, France, and Russia. Meanwhile, Ottoman decline and rising Serbian [Pan-Slavism] turned south-eastern Europe into the volatile [Balkan Powder Keg]. Austria-Hungary’s 1908 [Annexation] of Bosnia and Serbia’s gains in the 1912–13 Balkan Wars brought Vienna and St Petersburg to the brink.",
       "banner_image": "/images/upgraded/ks3-empire-gw/gw1_l4_banner_congress_of_berlin_1878_werner.jpg",
       "hero_image": "/images/upgraded/ks3-empire-gw/gw1_l4_banner_congress_of_berlin_1878_werner.jpg",
@@ -7695,7 +7695,7 @@ export default {
           "explanation": "Germany's Schlieffen Plan gambled on invading neutral Belgium to defeat France quickly before Russia mobilised, but breaking the 1839 Treaty of London brought Britain into the war."
         }
       ],
-      "prologue": "On 28 June 1914, nineteen-year-old Gavrilo Princip fired two fatal pistol shots into the carriage of Archduke Franz Ferdinand in Sarajevo. Within thirty-seven days, ultimatums, imperial mobilisations, and German troops marching into neutral Belgium plunged Europe into total war. Could the catastrophic July Crisis have been avoided, or was war unstoppable?",
+      "prologue": "On 28 June 1914, Archduke Franz Ferdinand and his wife Sophie drove through Sarajevo past young Bosnian Serb assassins. Within moments, two fatal pistol shots threatened to draw Europe’s rival empires into a crisis none could contain.",
       "sources": [
         {
           "letter": "A",
@@ -8134,7 +8134,7 @@ export default {
         ]
       },
       "prologue_audio": "/audio/lessons/great_war/lesson_5_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · British Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "vocab_cloze_text": "On 28 June 1914, Gavrilo Princip—armed by the secret [Black Hand (Crna Ruka)]—assassinated Archduke Franz Ferdinand in Sarajevo. Emboldened by Germany’s unconditional [Blank Cheque (Blankovollmacht)] on 5 July, Vienna issued a harsh ten-point [Ultimatum] to Serbia. Once Russian [Mobilisation] began, Berlin triggered the [Schlieffen Plan] through neutral Belgium, bringing Great Britain into the war on 4 August 1914.",
       "banner_image": "/images/upgraded/ks3-empire-gw/gw1_l5_banner_sarajevo_arrest_28_june_1914.jpg",
       "hero_image": "/images/upgraded/ks3-empire-gw/gw1_l5_banner_sarajevo_arrest_28_june_1914.jpg",
@@ -8174,7 +8174,7 @@ export default {
         "position": "center 68%"
       },
       "cover_image": "/images/great_war_cover.jpg",
-      "prologue": "Welcome to your Year 9 Summative Assessment Masterclass! In this workshop, you will prepare for your 30-minute formal assessment: \"Why did war break out in 1914?\". You will write three developed PEEL paragraphs choosing from four key historical catalysts: German unification, Imperial rivalry, the Naval arms race, or Alliances and the Sarajevo assassination. Remember: NO conclusion is needed for this question! Over your revision period, you are permitted to prepare ONE single sheet of A4 paper containing bullet points, mind maps, statistics, and dates to bring directly into the assessment room. Which causal factor will you argue was the most decisive in triggering continental war in August 1914?",
+      "prologue": "By summer 1914, forty years of European tension had erupted from two pistol shots in Sarajevo into general war. In this thirty-minute workshop, you must weigh three distinct causes in developed PEEL paragraphs to judge what drove Europe to collapse.",
       "assessment_notice": {
         "title": "Year 9 November Formal Assessment Timetable & Rules",
         "groups": [
@@ -9857,7 +9857,7 @@ export default {
         ]
       },
       "prologue_audio": "/audio/lessons/great_war/lesson_6_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · British Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "vocab_cloze_text": "Explaining why war broke out in 1914 using the [PEEL Technique] links Europe’s long-term [M-A-I-N Causes] to the Sarajevo spark. Seizing [Alsace-Lorraine] in 1871 bred French hatred, while Kaiser Wilhelm II’s [Weltpolitik] and construction rivals to [HMS Dreadnought] drove Britain into the [Triple Entente], ensuring Germany’s July 1914 [Blank Cheque] dragged all Europe into total war.",
       "banner_image": "/images/upgraded/ks3-empire-gw/gw1_l6_banner_outbreak_first_world_war_1914_q81832.jpg",
       "hero_image": "/images/upgraded/ks3-empire-gw/gw1_l6_banner_outbreak_first_world_war_1914_q81832.jpg",

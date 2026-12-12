@@ -620,7 +620,7 @@ async function runAudit() {
       const privacyMetrics = await page.evaluate(() => ({
         scrollWidth: document.documentElement.scrollWidth,
         innerWidth: window.innerWidth,
-        hasBrand: /The History Revision Hub/.test(document.body.innerText || ''),
+        hasBrand: /HistoryStep/.test(document.body.innerText || ''),
       }));
       check(
         privacyMetrics.hasBrand && privacyMetrics.scrollWidth <= privacyMetrics.innerWidth,

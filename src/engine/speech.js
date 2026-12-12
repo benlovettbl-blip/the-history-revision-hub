@@ -199,7 +199,7 @@ function resolveMediaSessionInfo(btn) {
         window.state?.activeUnitData?.title ||
         window.state?.activeUnitData?.unit_title)) ||
     document.querySelector('.unit-header-title, .sidebar-unit-title')?.textContent?.trim() ||
-    'The History Revision Hub';
+    'HistoryStep';
 
   const currentLessonObj =
     typeof window !== 'undefined' &&
@@ -246,7 +246,7 @@ function resolveMediaSessionInfo(btn) {
 
   return {
     title: title.slice(0, 140),
-    artist: activeStudioVoiceLabel || 'The History Revision Hub',
+    artist: activeStudioVoiceLabel || 'HistoryStep',
     album: String(unitTitle).replace(/\s+/g, ' ').trim().slice(0, 120),
   };
 }

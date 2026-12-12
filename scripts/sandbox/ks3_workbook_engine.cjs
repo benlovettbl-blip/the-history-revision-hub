@@ -1,5 +1,5 @@
 /**
- * History Revision Hub — Universal KS3 Declarative Workbook Engine (Sandbox Pilot)
+ * HistoryStep — Universal KS3 Declarative Workbook Engine (Sandbox Pilot)
  *
  * Architecture:
  * - Pure data-driven template engine for all Key Stage 3 2-page spread workbooks.
@@ -171,7 +171,7 @@ function buildKs3WorkbookHtml(unitConfig) {
       : getThematicStrandsForUnit(unitId);
 
   const hubUrl =
-    unitConfig.hubUrl || `https://historyrevisionhub.co.uk/?unit=${unitId}`;
+    unitConfig.hubUrl || `https://historystep.co.uk/?unit=${unitId}`;
   const microQrSvg = generateQrSvg(hubUrl);
 
   // ==========================================
@@ -900,7 +900,7 @@ function buildKs3WorkbookHtml(unitConfig) {
       subLabel: l.shortTitle || `Lesson ${i + 1}`,
       title: `Lesson ${i + 1}`,
       questionCount: l.questionCount || 20,
-      url: `https://historyrevisionhub.co.uk/?view=lessons&unit=${unitId}&lesson=${i + 1}`,
+      url: `https://historystep.co.uk/?view=lessons&unit=${unitId}&lesson=${i + 1}`,
     })),
     footerQuip: quips[totalPages - 1] || 'Key Stage 3 Historical Studies • Pupil Assessment Record',
   });

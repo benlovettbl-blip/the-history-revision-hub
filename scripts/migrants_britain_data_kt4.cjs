@@ -306,7 +306,7 @@ const KT4_LESSONS = [
         title: 'Reference Map: Global Commonwealth, Wartime & European Migration to Modern Britain (c1900–present)',
         type: 'Reference Cartography',
         provenance:
-          'The History Revision Hub Cartographic Studio (WGS84 / Natural Earth vectors).',
+          'HistoryStep Cartographic Studio (WGS84 / Natural Earth vectors).',
         image: '/images/migrants_britain/atlas/mb_atlas_era_4_modern_commonwealth_1900_present.svg',
         image_alt:
           'Global and UK reference map showing Caribbean, South Asian, East African Asian, Irish, and post-2004 Eastern European migration routes into modern British cities and rural towns',

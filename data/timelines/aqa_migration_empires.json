@@ -1,0 +1,1115 @@
+{
+  "unitId": "aqa_migration_empires",
+  "schemaVersion": "v1-curated-living-timeline",
+  "courseTitle": "Britain: Migration, empires and the people: c790 to the present day",
+  "eyebrow": "AQA GCSE 8145/2A/C (PAPER 2A) • 1,200-YEAR THEMATIC & 7-FACTOR TIMELINE • 24 MILESTONES",
+  "beatLabels": {
+    "catalyst": "Context",
+    "turningPoint": "Turning Point",
+    "impact": "Impact & Significance",
+    "bridgeBadge": "Leads To →"
+  },
+  "streamFilters": [
+    {
+      "id": "invasions_empire",
+      "label": "Invasions, Wars & Empire"
+    },
+    {
+      "id": "migration_identity",
+      "label": "Migration & British Identity"
+    },
+    {
+      "id": "trade_finance",
+      "label": "Trade, Wealth & Exploitation"
+    }
+  ],
+  "eras": [
+    {
+      "id": "kt1",
+      "code": "Part 1",
+      "badge": "PART 1 (KT1)",
+      "pillLabel": "Part 1: Conquered (c790–1500)",
+      "title": "Part 1: Conquered and conquerors, c790–c1500",
+      "color": "#92400e",
+      "accent": "#b45309",
+      "softBg": "#fffbeb",
+      "softBorder": "#fde68a"
+    },
+    {
+      "id": "kt2",
+      "code": "Part 2",
+      "badge": "PART 2 (KT2)",
+      "pillLabel": "Part 2: Looking West (c1500–1800)",
+      "title": "Part 2: Looking west, c1500–c1800",
+      "color": "#7c3aed",
+      "accent": "#8b5cf6",
+      "softBg": "#f5f3ff",
+      "softBorder": "#ddd6fe"
+    },
+    {
+      "id": "kt3",
+      "code": "Part 3",
+      "badge": "PART 3 (KT3)",
+      "pillLabel": "Part 3: Expansion (c1800–1900)",
+      "title": "Part 3: Expansion and empire, c1800–c1900",
+      "color": "#047857",
+      "accent": "#059669",
+      "softBg": "#ecfdf5",
+      "softBorder": "#a7f3d0"
+    },
+    {
+      "id": "kt4",
+      "code": "Part 4",
+      "badge": "PART 4 (KT4)",
+      "pillLabel": "Part 4: 20th Century (1900–Now)",
+      "title": "Part 4: Britain in the 20th century, c1900–Present",
+      "color": "#0369a1",
+      "accent": "#0284c7",
+      "softBg": "#f0f9ff",
+      "softBorder": "#bae6fd"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "aqa_migration_empires_ms_01",
+      "num": 1,
+      "order": 1,
+      "era": "kt1",
+      "stream": "invasions_empire",
+      "date": "June 793",
+      "shortDate": "June 793",
+      "shortTitle": "Lindisfarne Viking Raid",
+      "title": "Lindisfarne Viking Raid (June 793)",
+      "specTag": "Part 1: Conquered and conquerors • KT 1.1",
+      "factorTags": [
+        "Economic Resources",
+        "War"
+      ],
+      "q3Compare": "Compare the causes or effects of Lindisfarne Viking Raid across two different Parts of AQA 8145/2A/C.",
+      "lessonId": "lesson_1",
+      "lessonIndex": 0,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_migration_empires/l01_b1_lindisfarne_priory.jpg",
+      "image": "/images/aqa_migration_empires/l01_b1_lindisfarne_priory.jpg",
+      "caption": "Lindisfarne Priory ruins on Holy Island, struck by Norse raiders in June 793.",
+      "mapUrl": "/images/aqa_migration_empires/atlas/era1_conquered_conquerors.svg",
+      "mapCaption": "Part 1: Conquered and conquerors, c790–c1500",
+      "catalyst": "Rival Anglo-Saxon kingdoms left coastal monasteries unguarded along the North Sea.",
+      "turningPoint": "Clinker-built Viking longships struck Lindisfarne Priory in June 793 before sailing swiftly inland up English rivers.",
+      "impact": "Opened three centuries of Scandinavian raiding and settlement across eastern and northern Britain.",
+      "bridgeToNext": "Scarce farmland in Norway and Denmark soon turned seasonal raiding into permanent conquest.",
+      "keyAgents": [
+        "Norse Raiders",
+        "Northumbrian Monks"
+      ],
+      "keyTerms": [
+        {
+          "term": "Longship",
+          "definition": "Shallow-hulled Norse ship able to sail oceans and rivers."
+        },
+        {
+          "term": "Lindisfarne",
+          "definition": "Rich Northumbrian monastery struck by Norse raiders in June 793."
+        }
+      ]
+    },
+    {
+      "id": "aqa_migration_empires_ms_02",
+      "num": 2,
+      "order": 2,
+      "era": "kt1",
+      "stream": "migration_identity",
+      "date": "865–954",
+      "shortDate": "865–954",
+      "shortTitle": "Edington & The Danelaw",
+      "title": "Edington & The Danelaw (865–954)",
+      "specTag": "Part 1: Conquered and conquerors • KT 1.1",
+      "factorTags": [
+        "War",
+        "Government"
+      ],
+      "q3Compare": "Compare the causes or effects of Edington & The Danelaw across two different Parts of AQA 8145/2A/C.",
+      "lessonId": "lesson_1",
+      "lessonIndex": 0,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_migration_empires/l01_b3_alfred_winchester.jpg",
+      "image": "/images/aqa_migration_empires/l01_b3_alfred_winchester.jpg",
+      "caption": "Bronze statue of King Alfred in Winchester, capital of the kingdom that held out against Danish invasion.",
+      "mapUrl": "/images/aqa_migration_empires/atlas/era1_conquered_conquerors.svg",
+      "mapCaption": "Part 1: Conquered and conquerors, c790–c1500",
+      "catalyst": "From 865 the Great Heathen Army wintered across eastern England, seizing Northumbria, East Anglia, and Mercia.",
+      "turningPoint": "King Alfred of Wessex defeated Guthrum at Edington in May 878, fixing the Watling Street frontier and Danelaw.",
+      "impact": "Alfred’s walled burhs saved Wessex while Jorvik boomed as a craft hub before merging into one realm in 954.",
+      "bridgeToNext": "Fresh Danish raids under Danegeld tribute paved the way for King Cnut’s eleventh-century conquest.",
+      "keyAgents": [
+        "King Alfred",
+        "Guthrum"
+      ],
+      "keyTerms": [
+        {
+          "term": "Danelaw",
+          "definition": "Regions of northern and eastern England ruled under Danish custom."
+        },
+        {
+          "term": "Burh",
+          "definition": "Fortified Wessex market town built by Alfred within twenty miles of farms."
+        }
+      ]
+    },
+    {
+      "id": "aqa_migration_empires_ms_03",
+      "num": 3,
+      "order": 3,
+      "era": "kt1",
+      "stream": "invasions_empire",
+      "date": "1016–1035",
+      "shortDate": "1016–1035",
+      "shortTitle": "Cnut’s North Sea Empire",
+      "title": "Cnut’s North Sea Empire (1016–1035)",
+      "specTag": "Part 1: Conquered and conquerors • KT 1.2",
+      "factorTags": [
+        "Individuals",
+        "War"
+      ],
+      "q3Compare": "Compare the causes or effects of Cnut’s North Sea Empire across two different Parts of AQA 8145/2A/C.",
+      "lessonId": "lesson_2",
+      "lessonIndex": 1,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_migration_empires/l02_b1_cnut_emma_liber_vitae.jpg",
+      "image": "/images/aqa_migration_empires/l02_b1_cnut_emma_liber_vitae.jpg",
+      "caption": "Liber Vitae (c1031): Danish King Cnut and Queen Emma of Normandy gifting a gold cross at Winchester.",
+      "mapUrl": "/images/aqa_migration_empires/atlas/era1_conquered_conquerors.svg",
+      "mapCaption": "Part 1: Conquered and conquerors, c790–c1500",
+      "catalyst": "Heavy Danegeld silver taxes and the 1002 St Brice’s Day massacre drew Danish royal invasion fleets back to England.",
+      "turningPoint": "King Cnut won England in 1016 and married Emma of Normandy, ruling Denmark, Norway, and England in peace.",
+      "impact": "Protected North Sea shipping and kept English courts intact while quietly keeping ties open to Rouen in Normandy.",
+      "bridgeToNext": "Emma’s son Edward the Confessor returned from Norman exile with French allies, sparking crisis in 1066.",
+      "keyAgents": [
+        "King Cnut",
+        "Emma of Normandy"
+      ],
+      "keyTerms": [
+        {
+          "term": "North Sea Empire",
+          "definition": "Maritime realm ruled by Cnut uniting England, Denmark, and Norway."
+        },
+        {
+          "term": "Danegeld",
+          "definition": "Heavy silver tribute levied across Anglo-Saxon shires."
+        }
+      ]
+    },
+    {
+      "id": "aqa_migration_empires_ms_04",
+      "num": 4,
+      "order": 4,
+      "era": "kt1",
+      "stream": "invasions_empire",
+      "date": "1066–1086",
+      "shortDate": "1066–1086",
+      "shortTitle": "Hastings & Domesday Rule",
+      "title": "Hastings & Domesday Rule (1066–1086)",
+      "specTag": "Part 1: Conquered and conquerors • KT 1.2",
+      "factorTags": [
+        "War",
+        "Government"
+      ],
+      "q3Compare": "Compare the causes or effects of Hastings & Domesday Rule across two different Parts of AQA 8145/2A/C.",
+      "lessonId": "lesson_2",
+      "lessonIndex": 1,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_migration_empires/l02_banner_bayeux_hastings.jpg",
+      "image": "/images/aqa_migration_empires/l02_banner_bayeux_hastings.jpg",
+      "caption": "Bayeux Tapestry showing Norman mailed knights charging the Anglo-Saxon shield wall at Hastings (October 1066).",
+      "mapUrl": "/images/aqa_migration_empires/atlas/era1_conquered_conquerors.svg",
+      "mapCaption": "Part 1: Conquered and conquerors, c790–c1500",
+      "catalyst": "Edward’s childless death in 1066 drew competing Scandinavian and Norman invasion armies across English seas.",
+      "turningPoint": "After Stamford Bridge broke Hardrada, Duke William defeated Harold at Hastings (1066) and ordered the 1086 Domesday Book.",
+      "impact": "200 Norman barons, 500 castles, and Rouen Jewish financiers replaced English elites and bound England to France.",
+      "bridgeToNext": "Cross-Channel estates grew vastly under Henry II’s 1154 marriage alliance with Aquitaine.",
+      "keyAgents": [
+        "William I",
+        "Rouen Jewish Financiers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Harrying of the North",
+          "definition": "William’s 1069–70 scorched-earth crushing of northern rebels."
+        },
+        {
+          "term": "Domesday Book",
+          "definition": "1086 national royal survey counting every English manor and plough."
+        }
+      ]
+    },
+    {
+      "id": "aqa_migration_empires_ms_05",
+      "num": 5,
+      "order": 5,
+      "era": "kt1",
+      "stream": "invasions_empire",
+      "date": "1154–1215",
+      "shortDate": "1154–1215",
+      "shortTitle": "Angevin Ireland & 1204 Loss",
+      "title": "Angevin Ireland & 1204 Loss (1154–1215)",
+      "specTag": "Part 1: Conquered and conquerors • KT 1.3",
+      "factorTags": [
+        "War",
+        "Economic Resources"
+      ],
+      "q3Compare": "Compare the causes or effects of Angevin Ireland & 1204 Loss across two different Parts of AQA 8145/2A/C.",
+      "lessonId": "lesson_3",
+      "lessonIndex": 2,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_migration_empires/l03_b3_strongbow_aoife_maclise.jpg",
+      "image": "/images/aqa_migration_empires/l03_b3_strongbow_aoife_maclise.jpg",
+      "caption": "Daniel Maclise’s painting of Aoife MacMurrough marrying Anglo-Norman lord Strongbow in 1170.",
+      "mapUrl": "/images/aqa_migration_empires/atlas/era1_conquered_conquerors.svg",
+      "mapCaption": "Part 1: Conquered and conquerors, c790–c1500",
+      "catalyst": "Henry II’s 1154 crown and marriage to Eleanor made England’s king ruler over vast French duchies and Irish ventures.",
+      "turningPoint": "Strongbow and Henry II built The Pale in Ireland (1169–71), before Philip II stripped Normandy from King John by 1214.",
+      "impact": "Defeat in France split Channel estates, triggered Magna Carta (1215), and sank royal roots inside Britain.",
+      "bridgeToNext": "Gascon wine and Flemish wool still left rival royal claims sparking conflict in 1337.",
+      "keyAgents": [
+        "Henry II",
+        "Strongbow & Aoife",
+        "King John"
+      ],
+      "keyTerms": [
+        {
+          "term": "The Pale",
+          "definition": "Walled English-ruled settlement planted around medieval Dublin."
+        },
+        {
+          "term": "Magna Carta",
+          "definition": "1215 charter forcing King John to accept limits on war taxes."
+        }
+      ]
+    },
+    {
+      "id": "aqa_migration_empires_ms_06",
+      "num": 6,
+      "order": 6,
+      "era": "kt1",
+      "stream": "migration_identity",
+      "date": "1337–1453",
+      "shortDate": "1337–1453",
+      "shortTitle": "Hundred Years War & Identity",
+      "title": "Hundred Years War & Identity (1337–1453)",
+      "specTag": "Part 1: Conquered and conquerors • KT 1.4",
+      "factorTags": [
+        "War",
+        "Ideas & Identity"
+      ],
+      "q3Compare": "Compare the causes or effects of Hundred Years War & Identity across two different Parts of AQA 8145/2A/C.",
+      "lessonId": "lesson_4",
+      "lessonIndex": 3,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_migration_empires/l04_s1_agincourt_archers.jpg",
+      "image": "/images/aqa_migration_empires/l04_s1_agincourt_archers.jpg",
+      "caption": "Fifteenth-century painting showing English longbowmen and knights clashing with French troops at Agincourt (1415).",
+      "mapUrl": "/images/aqa_migration_empires/atlas/era1_conquered_conquerors.svg",
+      "mapCaption": "Part 1: Conquered and conquerors, c790–c1500",
+      "catalyst": "French threats to Gascony and England’s wool trade with Flanders drove Edward III into the Hundred Years’ War.",
+      "turningPoint": "Longbow wins at Crécy and Agincourt stalled after Joan of Arc’s revival and French cannons took Gascony in 1453.",
+      "impact": "The 1362 Statute of Pleading, Chaucer’s verse, and Flemish weavers forged distinct English identity outside France.",
+      "bridgeToNext": "Freed from continental land wars, Tudor sailors soon turned west toward Atlantic treasure and colonies.",
+      "keyAgents": [
+        "Edward III",
+        "Henry V",
+        "Joan of Arc"
+      ],
+      "keyTerms": [
+        {
+          "term": "Statute of Pleading",
+          "definition": "1362 law requiring English rather than French in law courts."
+        },
+        {
+          "term": "Calais",
+          "definition": "French Wool Staple port held by England until 1558."
+        }
+      ]
+    },
+    {
+      "id": "aqa_migration_empires_ms_07",
+      "num": 7,
+      "order": 7,
+      "era": "kt2",
+      "stream": "trade_finance",
+      "date": "1562–1672",
+      "shortDate": "1562–1672",
+      "shortTitle": "Hawkins & Atlantic Slave Trade",
+      "title": "Hawkins & Atlantic Slave Trade (1562–1672)",
+      "specTag": "Part 2: Looking west • KT 2.1",
+      "factorTags": [
+        "Economic Resources",
+        "Individuals"
+      ],
+      "q3Compare": "Compare the causes or effects of Hawkins & Atlantic Slave Trade across two different Parts of AQA 8145/2A/C.",
+      "lessonId": "lesson_5",
+      "lessonIndex": 4,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_migration_empires/l05_b1_drake_golden_hind_1579.jpg",
+      "image": "/images/aqa_migration_empires/l05_b1_drake_golden_hind_1579.jpg",
+      "caption": "Sir Francis Drake’s Golden Hind seizing Spanish treasure shipping—turning sea raids into royal policy.",
+      "mapUrl": "/images/aqa_migration_empires/atlas/era2_looking_west.svg",
+      "mapCaption": "Part 2: Looking west, c1500–c1800",
+      "catalyst": "Shut out of Spanish silver mines, Tudor seamen launched Crown-backed Atlantic piracy and human trafficking.",
+      "turningPoint": "John Hawkins captured Africans in 1562, Barbados and Jamaica grew cane sugar, and the Royal African Company formed (1672).",
+      "impact": "Three million enslaved people endured the Middle Passage while Bristol, Liverpool, Lloyd’s, and tea habits boomed.",
+      "bridgeToNext": "Equiano and Jamaican Maroons challenged slavery as British merchants also looked to Virginia tobacco.",
+      "keyAgents": [
+        "John Hawkins",
+        "Queen Nanny",
+        "Olaudah Equiano"
+      ],
+      "keyTerms": [
+        {
+          "term": "Middle Passage",
+          "definition": "Deadly forced Atlantic crossing endured by enslaved Africans."
+        },
+        {
+          "term": "Maroons",
+          "definition": "Self-freed Jamaican mountain communities led by Queen Nanny."
+        }
+      ]
+    },
+    {
+      "id": "aqa_migration_empires_ms_08",
+      "num": 8,
+      "order": 8,
+      "era": "kt2",
+      "stream": "invasions_empire",
+      "date": "1607–1620",
+      "shortDate": "1607–1620",
+      "shortTitle": "Jamestown & Pilgrim Fathers",
+      "title": "Jamestown & Pilgrim Fathers (1607–1620)",
+      "specTag": "Part 2: Looking west • KT 2.2",
+      "factorTags": [
+        "Religion",
+        "Economic Resources"
+      ],
+      "q3Compare": "Compare the causes or effects of Jamestown & Pilgrim Fathers across two different Parts of AQA 8145/2A/C.",
+      "lessonId": "lesson_6",
+      "lessonIndex": 5,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_migration_empires/l06_b3_john_white_secotan_1585.jpg",
+      "image": "/images/aqa_migration_empires/l06_b3_john_white_secotan_1585.jpg",
+      "caption": "Theodor de Bry’s engraving after John White showing Secotan—an ordered Indigenous village growing maize and tobacco.",
+      "mapUrl": "/images/aqa_migration_empires/atlas/era2_looking_west.svg",
+      "mapCaption": "Part 2: Looking west, c1500–c1800",
+      "catalyst": "After Raleigh’s 1580s Roanoke colonies vanished, pooled merchant cash launched Virginia in 1607.",
+      "turningPoint": "Powhatan maize saved Jamestown before Rolfe’s 1612 sweet tobacco bloomed; Puritans sailed on the Mayflower (1620).",
+      "impact": "Poor indentured servants, land theft, and smallpox shattered Indigenous nations while cementing Thirteen Colonies.",
+      "bridgeToNext": "Growing settler trade wealth soon collided with Westminster tax bills after 1763.",
+      "keyAgents": [
+        "Chief Powhatan",
+        "Matoaka (Pocahontas)",
+        "Pilgrim Fathers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Commodities",
+          "definition": "Cash export goods like tobacco, furs, and cod powering colonies."
+        },
+        {
+          "term": "Indentured Servants",
+          "definition": "Poor migrants contracted for 4–7 unpaid years for ship fare."
+        }
+      ]
+    },
+    {
+      "id": "aqa_migration_empires_ms_09",
+      "num": 9,
+      "order": 9,
+      "era": "kt2",
+      "stream": "migration_identity",
+      "date": "1609–1660",
+      "shortDate": "1609–1660",
+      "shortTitle": "Ulster Plantations in Ireland",
+      "title": "Ulster Plantations in Ireland (1609–1660)",
+      "specTag": "Part 2: Looking west • KT 2.4",
+      "factorTags": [
+        "Religion",
+        "Government"
+      ],
+      "q3Compare": "Compare the causes or effects of Ulster Plantations in Ireland across two different Parts of AQA 8145/2A/C.",
+      "lessonId": "lesson_8",
+      "lessonIndex": 7,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_migration_empires/l08_s3_derry_walls_ulster_1622.jpg",
+      "image": "/images/aqa_migration_empires/l08_s3_derry_walls_ulster_1622.jpg",
+      "caption": "Christ Church Spitalfields in East London, standing above streets built by French Huguenot silk weavers after 1685.",
+      "mapUrl": "/images/aqa_migration_empires/atlas/era2_looking_west.svg",
+      "mapCaption": "Part 2: Looking west, c1500–c1800",
+      "catalyst": "When Catholic Gaelic earls fled northern Ireland in 1607, the Crown moved to crush future Irish rebellion.",
+      "turningPoint": "From 1609 King James I confiscated six Ulster counties and settled Protestant Scottish and English planters via London guilds.",
+      "impact": "Walled towns like Derry/Londonderry rose beside dispossessed Gaelic tenants, seeding deep Irish conflict.",
+      "bridgeToNext": "Seventy-six years later, religious intolerance inside France drove Protestant skills straight into England.",
+      "keyAgents": [
+        "King James I",
+        "London Guilds"
+      ],
+      "keyTerms": [
+        {
+          "term": "Ulster Plantations",
+          "definition": "James I’s scheme settling Protestant British families on Ulster land."
+        },
+        {
+          "term": "Derry / Londonderry",
+          "definition": "Walled Ulster city financed by City of London merchant guilds."
+        }
+      ]
+    },
+    {
+      "id": "aqa_migration_empires_ms_10",
+      "num": 10,
+      "order": 10,
+      "era": "kt2",
+      "stream": "migration_identity",
+      "date": "1685–1740",
+      "shortDate": "1685–1740",
+      "shortTitle": "Huguenot Refugees Reach UK",
+      "title": "Huguenot Refugees Reach UK (1685–1740)",
+      "specTag": "Part 2: Looking west • KT 2.4",
+      "factorTags": [
+        "Religion",
+        "Economic Resources"
+      ],
+      "q3Compare": "Compare the causes or effects of Huguenot Refugees Reach UK across two different Parts of AQA 8145/2A/C.",
+      "lessonId": "lesson_8",
+      "lessonIndex": 7,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_migration_empires/l08_b1_revocation_edict_nantes.jpg",
+      "image": "/images/aqa_migration_empires/l08_b1_revocation_edict_nantes.jpg",
+      "caption": "Engraving of French King Louis XIV revoking the Edict of Nantes (October 1685), sparking Protestant flight.",
+      "mapUrl": "/images/aqa_migration_empires/atlas/era2_looking_west.svg",
+      "mapCaption": "Part 2: Looking west, c1500–c1800",
+      "catalyst": "Louis XIV revoked the Edict of Nantes in October 1685, smashing churches and billeting troops in homes.",
+      "turningPoint": "Over 50,000 French Protestants crossed into England under William III, gifting the English word \"refugee\".",
+      "impact": "Transformed Spitalfields floral silk weaving, glasswork, and funded seven founding Bank of England leaders.",
+      "bridgeToNext": "Meanwhile, defeat at Culloden soon broke Scottish clan protections against landlord evictions.",
+      "keyAgents": [
+        "French Huguenots",
+        "Anna Maria Garthwaite"
+      ],
+      "keyTerms": [
+        {
+          "term": "Huguenots",
+          "definition": "French Protestant artisans seeking refuge in England after 1685."
+        },
+        {
+          "term": "Spitalfields",
+          "definition": "East London silk weaving district built by Huguenot families."
+        }
+      ]
+    },
+    {
+      "id": "aqa_migration_empires_ms_11",
+      "num": 11,
+      "order": 11,
+      "era": "kt2",
+      "stream": "invasions_empire",
+      "date": "1763–1783",
+      "shortDate": "1763–1783",
+      "shortTitle": "Loss of the Thirteen Colonies",
+      "title": "Loss of the Thirteen Colonies (1763–1783)",
+      "specTag": "Part 2: Looking west • KT 2.3",
+      "factorTags": [
+        "Ideas & Identity",
+        "War"
+      ],
+      "q3Compare": "Compare the causes or effects of Loss of the Thirteen Colonies across two different Parts of AQA 8145/2A/C.",
+      "lessonId": "lesson_7",
+      "lessonIndex": 6,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_migration_empires/l07_b5_yorktown_cornwallis_1781.jpg",
+      "image": "/images/aqa_migration_empires/l07_b5_yorktown_cornwallis_1781.jpg",
+      "caption": "Surrender at Yorktown (October 1781), where French warships trapped Lord Cornwallis against allied lines.",
+      "mapUrl": "/images/aqa_migration_empires/atlas/era2_looking_west.svg",
+      "mapCaption": "Part 2: Looking west, c1500–c1800",
+      "catalyst": "Seven Years’ War debts pushed Britain into the 1765 Stamp Act, sparking Boston riots and Thomas Paine’s Common Sense.",
+      "turningPoint": "Rebel triumph at Saratoga (1777) drew French fleets to trap Cornwallis at Yorktown before the 1783 Treaty of Paris.",
+      "impact": "80,000 Loyalists and 3,000 Black Loyalists evacuated north while Britain pivoted toward India and Botany Bay.",
+      "bridgeToNext": "At home in northern Britain, high wool prices triggered forced Highland clearances abroad.",
+      "keyAgents": [
+        "Thomas Paine",
+        "George Washington",
+        "Joseph Brant"
+      ],
+      "keyTerms": [
+        {
+          "term": "Black Loyalists",
+          "definition": "Freed enslaved people promised liberty for backing Britain."
+        },
+        {
+          "term": "Treaty of Paris",
+          "definition": "1783 accord recognising independent United States of America."
+        }
+      ]
+    },
+    {
+      "id": "aqa_migration_empires_ms_12",
+      "num": 12,
+      "order": 12,
+      "era": "kt2",
+      "stream": "migration_identity",
+      "date": "1746–1850",
+      "shortDate": "1746–1850",
+      "shortTitle": "Culloden & Highland Clearances",
+      "title": "Culloden & Highland Clearances (1746–1850)",
+      "specTag": "Part 2: Looking west • KT 2.4",
+      "factorTags": [
+        "Economic Resources",
+        "War"
+      ],
+      "q3Compare": "Compare the causes or effects of Culloden & Highland Clearances across two different Parts of AQA 8145/2A/C.",
+      "lessonId": "lesson_8",
+      "lessonIndex": 7,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_migration_empires/l08_b5_battle_of_culloden_morier.jpg",
+      "image": "/images/aqa_migration_empires/l08_b5_battle_of_culloden_morier.jpg",
+      "caption": "David Morier’s painting of the Battle of Culloden (1746)—defeat ended clan chiefs’ duty to shield crofters.",
+      "mapUrl": "/images/aqa_migration_empires/atlas/era2_looking_west.svg",
+      "mapCaption": "Part 2: Looking west, c1500–c1800",
+      "catalyst": "Defeat at Culloden in 1746 stripped Highland chiefs of clan powers, leaving lairds chasing London rent money.",
+      "turningPoint": "Agents served eviction notices, burned turf cottages, and stocked Cheviot sheep across Sutherland and Skye.",
+      "impact": "Evicted Gaelic families sailed to Nova Scotia and Carolina, joining global British settler communities.",
+      "bridgeToNext": "Blocked from American colonies, British rulers meanwhile expanded inside Bengal in eastern India.",
+      "keyAgents": [
+        "Donald MacLeod",
+        "Highland Crofters"
+      ],
+      "keyTerms": [
+        {
+          "term": "Battle of Culloden",
+          "definition": "1746 defeat ending Highland clan military protections."
+        },
+        {
+          "term": "Highland Clearances",
+          "definition": "Evictions of Scottish crofters for profitable Cheviot sheep pastures."
+        }
+      ]
+    },
+    {
+      "id": "aqa_migration_empires_ms_13",
+      "num": 13,
+      "order": 13,
+      "era": "kt3",
+      "stream": "trade_finance",
+      "date": "1757–1784",
+      "shortDate": "1757–1784",
+      "shortTitle": "Clive, Plassey & India Act",
+      "title": "Clive, Plassey & India Act (1757–1784)",
+      "specTag": "Part 3: Expansion and empire • KT 3.1",
+      "factorTags": [
+        "Economic Resources",
+        "Government"
+      ],
+      "q3Compare": "Compare the causes or effects of Clive, Plassey & India Act across two different Parts of AQA 8145/2A/C.",
+      "lessonId": "lesson_9",
+      "lessonIndex": 8,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_migration_empires/l09_b3_clive_mir_jafar_plassey.jpg",
+      "image": "/images/aqa_migration_empires/l09_b3_clive_mir_jafar_plassey.jpg",
+      "caption": "Robert Clive meeting ally Mir Jafar after the Battle of Plassey (1757), which handed rich Bengal to British rule.",
+      "mapUrl": "/images/aqa_migration_empires/atlas/era3_expansion_empire.svg",
+      "mapCaption": "Part 3: Expansion and empire, c1800–c1900",
+      "catalyst": "Mughal weakness and Anglo-French rivalry turned the East India Company’s small coastal forts into armed power.",
+      "turningPoint": "Robert Clive bribed Mir Jafar at Plassey (1757) and won Bengal’s 1765 Diwani taxes before Pitt passed the 1784 India Act.",
+      "impact": "Warren Hastings faced trial while tariffs hurt Dhaka weavers and funded Chinese tea and Lancashire mills.",
+      "bridgeToNext": "Decades of arrogant annexation soon pushed north-central India into explosive war in 1857.",
+      "keyAgents": [
+        "Robert Clive",
+        "Warren Hastings"
+      ],
+      "keyTerms": [
+        {
+          "term": "Diwani",
+          "definition": "Legal right granted in 1765 letting the EIC collect Bengal land taxes."
+        },
+        {
+          "term": "Subsidiary Alliances",
+          "definition": "Deals forcing Indian princes to pay for British garrison troops."
+        }
+      ]
+    },
+    {
+      "id": "aqa_migration_empires_ms_14",
+      "num": 14,
+      "order": 14,
+      "era": "kt3",
+      "stream": "migration_identity",
+      "date": "1788–1868",
+      "shortDate": "1788–1868",
+      "shortTitle": "Convict Ships to Botany Bay",
+      "title": "Convict Ships to Botany Bay (1788–1868)",
+      "specTag": "Part 3: Expansion and empire • KT 3.4",
+      "factorTags": [
+        "Government",
+        "Economic Resources"
+      ],
+      "q3Compare": "Compare the causes or effects of Convict Ships to Botany Bay across two different Parts of AQA 8145/2A/C.",
+      "lessonId": "lesson_12",
+      "lessonIndex": 11,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_migration_empires/l12_b5_first_fleet_botany_bay.jpg",
+      "image": "/images/aqa_migration_empires/l12_b5_first_fleet_botany_bay.jpg",
+      "caption": "First Fleet at Botany Bay (1788): losing American gaols turned Australia into Britain’s penal colony.",
+      "mapUrl": "/images/aqa_migration_empires/atlas/era3_expansion_empire.svg",
+      "mapCaption": "Part 3: Expansion and empire, c1800–c1900",
+      "catalyst": "Loss of American convict gaols in 1783 left overcrowded hulks overflowing across London rivers.",
+      "turningPoint": "Between 1788 and 1868 Britain transported over 162,000 petty criminals, Tolpuddle unionists, and Irish rebels to Botany Bay.",
+      "impact": "Sheep stations and gold rushes displaced Bennelong’s Eora clan and Māori nations off ancestral hunting grounds.",
+      "bridgeToNext": "Back inside Britain itself, famine and mill wages drove massive internal and Irish city moves.",
+      "keyAgents": [
+        "First Fleet Convicts",
+        "Bennelong"
+      ],
+      "keyTerms": [
+        {
+          "term": "Transportation",
+          "definition": "Penal shipping of 162,000 British and Irish convicts to Australia."
+        },
+        {
+          "term": "Tolpuddle Martyrs",
+          "definition": "Six Dorset farm workers exiled to Australia for a union oath."
+        }
+      ]
+    },
+    {
+      "id": "aqa_migration_empires_ms_15",
+      "num": 15,
+      "order": 15,
+      "era": "kt3",
+      "stream": "migration_identity",
+      "date": "1845–1905",
+      "shortDate": "1845–1905",
+      "shortTitle": "Irish, Jewish & Aliens Act",
+      "title": "Irish, Jewish & Aliens Act (1845–1905)",
+      "specTag": "Part 3: Expansion and empire • KT 3.4",
+      "factorTags": [
+        "Economic Resources",
+        "Government"
+      ],
+      "q3Compare": "Compare the causes or effects of Irish, Jewish & Aliens Act across two different Parts of AQA 8145/2A/C.",
+      "lessonId": "lesson_12",
+      "lessonIndex": 11,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_migration_empires/l12_b1_famine_skibbereen_1847.jpg",
+      "image": "/images/aqa_migration_empires/l12_b1_famine_skibbereen_1847.jpg",
+      "caption": "Funeral at Skibbereen (1847): the Great Famine drove desperate Irish families onto overcrowded boats into British ports.",
+      "mapUrl": "/images/aqa_migration_empires/atlas/era3_expansion_empire.svg",
+      "mapCaption": "Part 3: Expansion and empire, c1800–c1900",
+      "catalyst": "Industrial mill cities pulled rural villagers before Ireland’s 1845 famine and 1881 Russian pogroms displaced thousands.",
+      "turningPoint": "Irish navvies laid British railways while 120,000 Russian Jews filled Whitechapel until the 1905 Aliens Act.",
+      "impact": "Britain gained thriving urban crafts and infrastructure, yet 1905 passed its first modern peacetime border limit.",
+      "bridgeToNext": "Abroad in 1857, explosive uprising shook Britain’s grip across northern India.",
+      "keyAgents": [
+        "Irish Navvies",
+        "Israel Zangwill"
+      ],
+      "keyTerms": [
+        {
+          "term": "Navvy",
+          "definition": "Mobile British and Irish labourer digging Victorian canals and rails."
+        },
+        {
+          "term": "1905 Aliens Act",
+          "definition": "First modern peacetime British law restricting foreign immigrants."
+        }
+      ]
+    },
+    {
+      "id": "aqa_migration_empires_ms_16",
+      "num": 16,
+      "order": 16,
+      "era": "kt3",
+      "stream": "invasions_empire",
+      "date": "1857–1885",
+      "shortDate": "1857–1885",
+      "shortTitle": "Indian Rebellion & Raj (1858)",
+      "title": "Indian Rebellion & Raj (1858) (1857–1885)",
+      "specTag": "Part 3: Expansion and empire • KT 3.2",
+      "factorTags": [
+        "War",
+        "Government"
+      ],
+      "q3Compare": "Compare the causes or effects of Indian Rebellion & Raj (1858) across two different Parts of AQA 8145/2A/C.",
+      "lessonId": "lesson_10",
+      "lessonIndex": 9,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_migration_empires/l10_b3_rani_lakshmibai_siege.jpg",
+      "image": "/images/aqa_migration_empires/l10_b3_rani_lakshmibai_siege.jpg",
+      "caption": "Rani Lakshmibai of Jhansi fighting British troops after losing her state—an enduring icon of Indian resistance.",
+      "mapUrl": "/images/aqa_migration_empires/atlas/era3_expansion_empire.svg",
+      "mapCaption": "Part 3: Expansion and empire, c1800–c1900",
+      "catalyst": "Lord Dalhousie’s Doctrine of Lapse and greased Enfield rifle cartridges enraged Hindu and Muslim sepoys.",
+      "turningPoint": "Revolt erupted at Meerut (May 1857) under Rani Lakshmibai until savage repression brought the 1858 Government of India Act.",
+      "impact": "Crown Viceroys built 25,000 miles of rail while frustrated elites like Naoroji founded Congress in 1885.",
+      "bridgeToNext": "Meanwhile, Egypt’s 1869 Suez Canal turned European ambitions straight onto interior Africa.",
+      "keyAgents": [
+        "Rani Lakshmibai",
+        "Lord Dalhousie",
+        "Dadabhai Naoroji"
+      ],
+      "keyTerms": [
+        {
+          "term": "Doctrine of Lapse",
+          "definition": "Rule letting Britain seize Indian states lacking natural male heirs."
+        },
+        {
+          "term": "British Raj",
+          "definition": "Direct Crown rule over India following the 1858 Act."
+        }
+      ]
+    },
+    {
+      "id": "aqa_migration_empires_ms_17",
+      "num": 17,
+      "order": 17,
+      "era": "kt3",
+      "stream": "invasions_empire",
+      "date": "1869–1898",
+      "shortDate": "1869–1898",
+      "shortTitle": "Suez, Berlin & Scramble",
+      "title": "Suez, Berlin & Scramble (1869–1898)",
+      "specTag": "Part 3: Expansion and empire • KT 3.3",
+      "factorTags": [
+        "Science & Technology",
+        "War"
+      ],
+      "q3Compare": "Compare the causes or effects of Suez, Berlin & Scramble across two different Parts of AQA 8145/2A/C.",
+      "lessonId": "lesson_11",
+      "lessonIndex": 10,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_migration_empires/l11_b1_berlin_conference_1884.jpg",
+      "image": "/images/aqa_migration_empires/l11_b1_berlin_conference_1884.jpg",
+      "caption": "The Berlin Conference (1884–85), where European statesmen carved African borders without a single African voice.",
+      "mapUrl": "/images/aqa_migration_empires/atlas/era3_expansion_empire.svg",
+      "mapCaption": "Part 3: Expansion and empire, c1800–c1900",
+      "catalyst": "Livingstone’s missionary trade and Egypt’s 1869 Suez Canal raised Africa’s strategic value to British India.",
+      "turningPoint": "Britain occupied Egypt (1882), European rivals partitioned Africa at Berlin (1884), and Maxim guns won Omdurman (1898).",
+      "impact": "European flags drew straight artificial borders across Africa while 32,000 Punjabi workers laid the Uganda Railway.",
+      "bridgeToNext": "Discovery of Kimberley diamonds and Witwatersrand gold soon pushed Britain into bitter war with Boers.",
+      "keyAgents": [
+        "David Livingstone",
+        "Europeans at Berlin"
+      ],
+      "keyTerms": [
+        {
+          "term": "Suez Canal",
+          "definition": "Egyptian waterway linking Europe to India, opened in 1869."
+        },
+        {
+          "term": "Maxim Machine Gun",
+          "definition": "Rapid-fire weapon firing 600 rounds a minute used at Omdurman."
+        }
+      ]
+    },
+    {
+      "id": "aqa_migration_empires_ms_18",
+      "num": 18,
+      "order": 18,
+      "era": "kt3",
+      "stream": "trade_finance",
+      "date": "1899–1902",
+      "shortDate": "1899–1902",
+      "shortTitle": "Cecil Rhodes & Boer War Shock",
+      "title": "Cecil Rhodes & Boer War Shock (1899–1902)",
+      "specTag": "Part 3: Expansion and empire • KT 3.3",
+      "factorTags": [
+        "Ideas & Identity",
+        "Economic Resources"
+      ],
+      "q3Compare": "Compare the causes or effects of Cecil Rhodes & Boer War Shock across two different Parts of AQA 8145/2A/C.",
+      "lessonId": "lesson_11",
+      "lessonIndex": 10,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_migration_empires/l11_b5_boer_war_trenches.jpg",
+      "image": "/images/aqa_migration_empires/l11_b5_boer_war_trenches.jpg",
+      "caption": "British troops digging trenches in the Boer War (1899–1902), a fierce guerrilla conflict that dented imperial pride.",
+      "mapUrl": "/images/aqa_migration_empires/atlas/era3_expansion_empire.svg",
+      "mapCaption": "Part 3: Expansion and empire, c1800–c1900",
+      "catalyst": "Gold taxes and Rhodes’s Cape-to-Cairo schemes ignited open conflict with Boer President Paul Kruger.",
+      "turningPoint": "British troops burned farms and built concentration camps where 48,000 Boer and Black civilians died by 1902.",
+      "impact": "Emily Hobhouse’s camp report and Social Darwinist doubts dented Victorian imperial confidence permanently.",
+      "bridgeToNext": "Two exhausting World Wars soon drained British power to keep vast empires intact.",
+      "keyAgents": [
+        "Cecil Rhodes",
+        "Emily Hobhouse"
+      ],
+      "keyTerms": [
+        {
+          "term": "Social Darwinism",
+          "definition": "False Victorian theory claiming European races stood above others."
+        },
+        {
+          "term": "Boer War",
+          "definition": "1899–1902 southern African war resolved via bitter camp warfare."
+        }
+      ]
+    },
+    {
+      "id": "aqa_migration_empires_ms_19",
+      "num": 19,
+      "order": 19,
+      "era": "kt4",
+      "stream": "invasions_empire",
+      "date": "1914–1947",
+      "shortDate": "1914–1947",
+      "shortTitle": "World Wars & India Freedom",
+      "title": "World Wars & India Freedom (1914–1947)",
+      "specTag": "Part 4: Britain in the 20th century • KT 4.1",
+      "factorTags": [
+        "War",
+        "Individuals"
+      ],
+      "q3Compare": "Compare the causes or effects of World Wars & India Freedom across two different Parts of AQA 8145/2A/C.",
+      "lessonId": "lesson_13",
+      "lessonIndex": 12,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_migration_empires/l13_banner_gandhi_salt_march_1930.jpg",
+      "image": "/images/aqa_migration_empires/l13_banner_gandhi_salt_march_1930.jpg",
+      "caption": "Mahatma Gandhi lifting sea salt at Dandi during the 1930 Salt March—challenging British rule without weapons.",
+      "mapUrl": "/images/aqa_migration_empires/atlas/era4_britain_20c.svg",
+      "mapCaption": "Part 4: Britain in the 20th century, c1900–Present",
+      "catalyst": "Over 1.3 million Indian plus African and Caribbean troops fought in both World Wars as Britain went broke.",
+      "turningPoint": "Gandhi’s 1930 Salt March and WWII debt pushed Attlee to grant independence and Partition in August 1947.",
+      "impact": "A million died during Partition while Britain shaped the voluntary 1949 Commonwealth Republic model.",
+      "bridgeToNext": "Nine years later, President Nasser nationalised Suez and broke Britain’s world superpower illusions.",
+      "keyAgents": [
+        "Mahatma Gandhi",
+        "Clement Attlee"
+      ],
+      "keyTerms": [
+        {
+          "term": "Salt March",
+          "definition": "Gandhi’s peaceful 1930 civil protest breaking British tax laws."
+        },
+        {
+          "term": "Partition",
+          "definition": "Chaotic August 1947 division of British India into India and Pakistan."
+        }
+      ]
+    },
+    {
+      "id": "aqa_migration_empires_ms_20",
+      "num": 20,
+      "order": 20,
+      "era": "kt4",
+      "stream": "migration_identity",
+      "date": "1948–1963",
+      "shortDate": "1948–1963",
+      "shortTitle": "Windrush & Grassroots Rights",
+      "title": "Windrush & Grassroots Rights (1948–1963)",
+      "specTag": "Part 4: Britain in the 20th century • KT 4.2",
+      "factorTags": [
+        "Government",
+        "Individuals"
+      ],
+      "q3Compare": "Compare the causes or effects of Windrush & Grassroots Rights across two different Parts of AQA 8145/2A/C.",
+      "lessonId": "lesson_14",
+      "lessonIndex": 13,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_migration_empires/l14_b1_windrush_passenger_manifest.jpg",
+      "image": "/images/aqa_migration_empires/l14_b1_windrush_passenger_manifest.jpg",
+      "caption": "Passenger list for HMT Empire Windrush (June 1948)—many aboard were WWII RAF veterans holding British citizenship.",
+      "mapUrl": "/images/aqa_migration_empires/atlas/era4_britain_20c.svg",
+      "mapCaption": "Part 4: Britain in the 20th century, c1900–Present",
+      "catalyst": "Bombed cities and the 1948 Nationality Act saw the NHS and buses recruit workers across the Caribbean.",
+      "turningPoint": "492 pioneers landed on Empire Windrush in 1948 before Claudia Jones launched Carnival and Bristol boycotted racism (1963).",
+      "impact": "Despite 1962–71 immigration limits, protests secured Britain’s landmark 1965–76 Race Relations laws.",
+      "bridgeToNext": "Meanwhile, Britain suffered public humiliation during the 1956 Suez crisis before freeing Ghana and Kenya.",
+      "keyAgents": [
+        "Sam King",
+        "Claudia Jones",
+        "Paul Stephenson"
+      ],
+      "keyTerms": [
+        {
+          "term": "Empire Windrush",
+          "definition": "1948 troopship carrying 492 Caribbean citizens to Tilbury Docks."
+        },
+        {
+          "term": "Race Relations Act",
+          "definition": "1965 law outlawing racial bans in public places across Britain."
+        }
+      ]
+    },
+    {
+      "id": "aqa_migration_empires_ms_21",
+      "num": 21,
+      "order": 21,
+      "era": "kt4",
+      "stream": "invasions_empire",
+      "date": "1956–1963",
+      "shortDate": "1956–1963",
+      "shortTitle": "Suez, Ghana & Wind of Change",
+      "title": "Suez, Ghana & Wind of Change (1956–1963)",
+      "specTag": "Part 4: Britain in the 20th century • KT 4.1",
+      "factorTags": [
+        "War",
+        "Individuals"
+      ],
+      "q3Compare": "Compare the causes or effects of Suez, Ghana & Wind of Change across two different Parts of AQA 8145/2A/C.",
+      "lessonId": "lesson_13",
+      "lessonIndex": 12,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_migration_empires/l13_b3_suez_crisis_cairo_nasser_1956.jpg",
+      "image": "/images/aqa_migration_empires/l13_b3_suez_crisis_cairo_nasser_1956.jpg",
+      "caption": "Cairo crowds cheer President Nasser after taking over the Suez Canal (1956)—humiliating Britain when troops pulled out.",
+      "mapUrl": "/images/aqa_migration_empires/atlas/era4_britain_20c.svg",
+      "mapCaption": "Part 4: Britain in the 20th century, c1900–Present",
+      "catalyst": "Nasser nationalised the Suez Canal in 1956, pushing Anthony Eden into secret invasion alongside France and Israel.",
+      "turningPoint": "US financial pressure forced retreat at Suez, speeding Macmillan’s Wind of Change for Ghana (1957) and Kenya (1963).",
+      "impact": "Proved Britain needed superpower approval abroad and accelerated rapid decolonisation across Africa.",
+      "bridgeToNext": "East African independence later left South Asian UK passport holders facing sudden expulsion in 1972.",
+      "keyAgents": [
+        "Gamal Abdel Nasser",
+        "Kwame Nkrumah",
+        "Jomo Kenyatta"
+      ],
+      "keyTerms": [
+        {
+          "term": "Suez Crisis",
+          "definition": "1956 invasion aborted under US financial pressure, exposing decline."
+        },
+        {
+          "term": "Wind of Change",
+          "definition": "Harold Macmillan’s 1960 phrase accepting unstoppable African freedom."
+        }
+      ]
+    },
+    {
+      "id": "aqa_migration_empires_ms_22",
+      "num": 22,
+      "order": 22,
+      "era": "kt4",
+      "stream": "migration_identity",
+      "date": "1972–1978",
+      "shortDate": "1972–1978",
+      "shortTitle": "Uganda Asians & Grunwick",
+      "title": "Uganda Asians & Grunwick (1972–1978)",
+      "specTag": "Part 4: Britain in the 20th century • KT 4.2",
+      "factorTags": [
+        "Government",
+        "Economic Resources"
+      ],
+      "q3Compare": "Compare the causes or effects of Uganda Asians & Grunwick across two different Parts of AQA 8145/2A/C.",
+      "lessonId": "lesson_14",
+      "lessonIndex": 13,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_migration_empires/l14_b5_belgrave_road_leicester.jpg",
+      "image": "/images/aqa_migration_empires/l14_b5_belgrave_road_leicester.jpg",
+      "caption": "Leicester’s Golden Mile (Belgrave Road)—revived into a bustling shopping district by Ugandan and South Asian arrivals.",
+      "mapUrl": "/images/aqa_migration_empires/atlas/era4_britain_20c.svg",
+      "mapCaption": "Part 4: Britain in the 20th century, c1900–Present",
+      "catalyst": "South Asian grandchildren of colonial Uganda Railway workers held British passports in East Africa.",
+      "turningPoint": "Idi Amin gave 80,000 Asians ninety days to flee in 1972; Jayaben Desai led the 1976–78 Grunwick strike.",
+      "impact": "28,000 Ugandan refugees revived Leicester’s Belgrave Road while British unions united behind Asian women.",
+      "bridgeToNext": "On the global stage, Britain still clashed inside the Commonwealth and fought over the Falklands.",
+      "keyAgents": [
+        "Idi Amin",
+        "Jayaben Desai"
+      ],
+      "keyTerms": [
+        {
+          "term": "Ugandan Asians",
+          "definition": "28,000 expelled UK passport holders resettled in Britain in 1972."
+        },
+        {
+          "term": "Grunwick Strike",
+          "definition": "1976–78 dispute led by Jayaben Desai for union rights and dignity."
+        }
+      ]
+    },
+    {
+      "id": "aqa_migration_empires_ms_23",
+      "num": 23,
+      "order": 23,
+      "era": "kt4",
+      "stream": "invasions_empire",
+      "date": "1949–1997",
+      "shortDate": "1949–1997",
+      "shortTitle": "Commonwealth, Falklands & 1997",
+      "title": "Commonwealth, Falklands & 1997 (1949–1997)",
+      "specTag": "Part 4: Britain in the 20th century • KT 4.3",
+      "factorTags": [
+        "War",
+        "Ideas & Identity"
+      ],
+      "q3Compare": "Compare the causes or effects of Commonwealth, Falklands & 1997 across two different Parts of AQA 8145/2A/C.",
+      "lessonId": "lesson_15",
+      "lessonIndex": 14,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_migration_empires/l15_b1_marines_yomping_falklands_1982.jpg",
+      "image": "/images/aqa_migration_empires/l15_b1_marines_yomping_falklands_1982.jpg",
+      "caption": "Captured Argentine troops on Port Stanley pier in June 1982 after fierce fighting across the Falklands.",
+      "mapUrl": "/images/aqa_migration_empires/atlas/era4_britain_20c.svg",
+      "mapCaption": "Part 4: Britain in the 20th century, c1900–Present",
+      "catalyst": "Former colonies transformed the Commonwealth into 56 equal states pressing Thatcher over apartheid sanctions.",
+      "turningPoint": "Argentina seized the Falklands in 1982, prompting Thatcher’s Task Force before Hong Kong’s 1997 handover.",
+      "impact": "Falklands victory aided 1983 re-election even as modern British life shifted toward multicultural Commonwealth towns.",
+      "bridgeToNext": "Closer to home, Cold War collapse and EU membership redefined Britain’s European identity.",
+      "keyAgents": [
+        "Margaret Thatcher",
+        "Julius Nyerere"
+      ],
+      "keyTerms": [
+        {
+          "term": "Commonwealth",
+          "definition": "Voluntary association of 56 free nations created in 1949."
+        },
+        {
+          "term": "Falklands War",
+          "definition": "Ten-week 1982 conflict ending Argentine occupation of Stanley."
+        }
+      ]
+    },
+    {
+      "id": "aqa_migration_empires_ms_24",
+      "num": 24,
+      "order": 24,
+      "era": "kt4",
+      "stream": "migration_identity",
+      "date": "1973–2020",
+      "shortDate": "1973–2020",
+      "shortTitle": "EEC, 2004 EU Workers & Brexit",
+      "title": "EEC, 2004 EU Workers & Brexit (1973–2020)",
+      "specTag": "Part 4: Britain in the 20th century • KT 4.4",
+      "factorTags": [
+        "Government",
+        "Economic Resources"
+      ],
+      "q3Compare": "Compare the causes or effects of EEC, 2004 EU Workers & Brexit across two different Parts of AQA 8145/2A/C.",
+      "lessonId": "lesson_16",
+      "lessonIndex": 15,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_migration_empires/l16_b3_berlin_wall_fall_1989.jpg",
+      "image": "/images/aqa_migration_empires/l16_b3_berlin_wall_fall_1989.jpg",
+      "caption": "Fall of the Berlin Wall (November 1989): the end of the Cold War opened Eastern Europe to EU entry.",
+      "mapUrl": "/images/aqa_migration_empires/atlas/era4_britain_20c.svg",
+      "mapCaption": "Part 4: Britain in the 20th century, c1900–Present",
+      "catalyst": "1947 Polish soldiers joined Britain before post-Suez decline led Edward Heath into the EEC in January 1973.",
+      "turningPoint": "Cold War collapse (1989) opened the EU; Blair welcomed 2004 Eastern migrants before voters backed Brexit in 2016.",
+      "impact": "Poland, Lithuania, NHS non-EU staff, and Brexit debates left Britain negotiating its ties across Europe and Earth.",
+      "bridgeToNext": "",
+      "keyAgents": [
+        "Edward Heath",
+        "Tony Blair",
+        "Polish & NHS Workers"
+      ],
+      "keyTerms": [
+        {
+          "term": "European Union",
+          "definition": "Economic and political bloc joined by Britain in 1973 until 2020."
+        },
+        {
+          "term": "Brexit",
+          "definition": "Britain’s January 2020 departure from the EU after the 2016 vote."
+        }
+      ]
+    }
+  ]
+}

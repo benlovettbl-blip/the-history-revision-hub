@@ -800,11 +800,27 @@ body.ks2-mode-active.hh-lesson-route-active .hh-mobile-stage-strip .hh-stage-lin
   }
 
   @media (max-width: 640px) {
+    body.hh-lesson-route-active .lesson-launchpad-container .launchpad-bar {
+      padding: 4px 5px !important;
+      gap: 2px !important;
+    }
+
     body.hh-lesson-route-active .lesson-launchpad-container .launchpad-tabs-group {
       flex-wrap: nowrap !important;
-      overflow-x: auto !important;
+      overflow-x: hidden !important;
+      justify-content: space-between;
+      gap: 2px !important;
       -webkit-overflow-scrolling: touch;
       scrollbar-width: none;
+    }
+
+    body.hh-lesson-route-active .lesson-launchpad-container .launchpad-tab-btn {
+      padding: 3px 5px !important;
+      font-size: 0.64rem !important;
+      gap: 3px !important;
+      min-height: 30px !important;
+      white-space: nowrap;
+      flex-shrink: 0;
     }
 
     body.hh-lesson-route-active .lesson-launchpad-container .launchpad-tabs-group::-webkit-scrollbar {

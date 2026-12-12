@@ -319,7 +319,7 @@ function renderKtMarkSchemeBody(ktId) {
   let out = `
     <div class="banner">
       <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
-        The History Revision Hub &bull; Page-Matched Teacher Mark Scheme, Stage Cribs &amp; Grade 9 WAGOLLs
+        HistoryStep &bull; Page-Matched Teacher Mark Scheme, Stage Cribs &amp; Grade 9 WAGOLLs
       </div>
       <h1 style="margin: 5px 0 4px 0; font-size: 1.42rem;">
         Key Topic ${ktNum}: ${esc(ktMeta.title)}
@@ -573,7 +573,7 @@ async function compileAll() {
         headerTemplate: '<div></div>',
         footerTemplate:
           '<div style="width: 100%; font-family: Inter, sans-serif; font-size: 7.5pt; color: #64748b; padding: 0 12mm; display: flex; justify-content: space-between;">' +
-          `<span>The History Revision Hub &bull; Russia &amp; Soviet Union (1917–41) &bull; ${ktId} Mark Scheme &amp; WAGOLLs</span>` +
+          `<span>HistoryStep &bull; Russia &amp; Soviet Union (1917–41) &bull; ${ktId} Mark Scheme &amp; WAGOLLs</span>` +
           '<span>Page <span class="pageNumber"></span> of <span class="totalPages"></span></span>' +
           '</div>',
       });

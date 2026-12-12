@@ -128,7 +128,7 @@ function renderPaperHtml(m) {
   <div class="mock-page" id="m${m.num}-p1" data-department-name="The History Department">
     <div style="flex:1;display:flex;flex-direction:column;justify-content:space-between;">
       <div style="border-bottom:2.5px solid #0f284e;padding-bottom:6px;display:flex;justify-content:space-between;align-items:center;">
-        <span style="font-size:9pt;font-weight:900;text-transform:uppercase;color:#0f284e;"><span class="school-brand-target">The History Department</span> &bull; The History Revision Hub</span>
+        <span style="font-size:9pt;font-weight:900;text-transform:uppercase;color:#0f284e;"><span class="school-brand-target">The History Department</span> &bull; HistoryStep</span>
         <span style="background:#0f284e;color:#fff;font-size:8.2pt;font-weight:900;padding:3px 9px;border-radius:3px;">MOCK PRACTICE PAPER ${m.num}</span>
       </div>
 
@@ -160,7 +160,7 @@ function renderPaperHtml(m) {
 
       <div style="border:1.2px solid #94a3b8;background:#f1f5f9;padding:8px 12px;font-size:8.2pt;color:#334155;text-align:center;">
         <strong>Independent Practice Resource &bull; Not endorsed by AQA.</strong><br>
-        Original practice assessment compiled for classroom revision on The History Revision Hub.
+        Original practice assessment compiled for classroom revision on HistoryStep.
       </div>
     </div>
     ${footer(1)}

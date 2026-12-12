@@ -845,7 +845,7 @@ function buildCleanHomeworkUrl(unitId, lessonIndex, explicitReading = null, expl
 
   const productionOrigin =
     (typeof import.meta !== 'undefined' && import.meta.env && import.meta.env.VITE_PUBLIC_SITE_URL) ||
-    'https://historyrevisionhub.co.uk';
+    'https://historystep.co.uk';
   const origin = isLocalhost ? productionOrigin : window.location.origin;
 
   const readings = Array.isArray(explicitReadings) && explicitReadings.length
@@ -947,7 +947,7 @@ export async function openReadingShareModal(unitId, lessonIndex, bookTitle) {
         ${
           isLocalhost
             ? `<div style="font-size: 0.71rem; color: #0369a1; background: #e0f2fe; border: 1px solid #bae6fd; border-radius: 6px; padding: 4px 10px; margin-bottom: 10px; display: inline-flex; align-items: center; gap: 6px;">
-                <i class="fa-solid fa-cloud-arrow-up"></i> <span>Targeted to live History Revision Hub URL for phone scanning</span>
+                <i class="fa-solid fa-cloud-arrow-up"></i> <span>Targeted to live HistoryStep URL for phone scanning</span>
               </div>`
             : ''
         }
@@ -1849,7 +1849,7 @@ export function initGuidedReadingTask(container, guidedReadingData, globalState 
         <div class="print-only-homework-header">
           <div>
             <div style="font-size: 8.5pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.8px;">
-              The History Revision Hub • ${enquiryLabel} Literary Companion
+              HistoryStep • ${enquiryLabel} Literary Companion
             </div>
             <div style="font-size: 9pt; margin-top: 2px;">
               Pupil Name: ____________________________ &nbsp;&nbsp; Class: __________

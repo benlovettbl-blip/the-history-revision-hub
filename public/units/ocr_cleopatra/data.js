@@ -1911,7 +1911,10 @@ export default {
             "correction": "Balance Roman literary set texts against Alexandria/Antioch/Dendera sources; Section C carries 0 SPaG and caps Q15* at Level 2 (max 8/20) without AO3 source evaluation."
           }
         ]
-      }
+      },
+      "prologue": "Born in 69 BC into Alexandria’s Greek-speaking Ptolemaic dynasty, young Cleopatra grew up beside the Great Library inside a fiercely divided royal family. Yet her father’s crushing debts to Rome meant Egypt’s gilded palaces could no longer stand without Roman goodwill.",
+      "prologue_audio": "/audio/lessons/ocr_cleopatra/lesson_1_1_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_1_2",
@@ -3353,7 +3356,10 @@ export default {
             "correction": "Balance Roman literary set texts against Alexandria/Antioch/Dendera sources; Section C carries 0 SPaG and caps Q15* at Level 2 (max 8/20) without AO3 source evaluation."
           }
         ]
-      }
+      },
+      "prologue": "In spring 51 BC, Ptolemy XII’s death handed a debt-ridden throne to eighteen-year-old Cleopatra and her ten-year-old brother Ptolemy XIII under Roman guardianship. Dropping her brother’s name from coins and documents at once guaranteed a bitter court struggle for sole power.",
+      "prologue_audio": "/audio/lessons/ocr_cleopatra/lesson_1_2_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_1_3",
@@ -4814,7 +4820,10 @@ export default {
             "correction": "Balance Roman literary set texts against Alexandria/Antioch/Dendera sources; Section C carries 0 SPaG and caps Q15* at Level 2 (max 8/20) without AO3 source evaluation."
           }
         ]
-      }
+      },
+      "prologue": "In autumn 48 BC, twenty-one-year-old Cleopatra slipped past hostile palace guards into Alexandria inside a strapped linen bed-sack to reach Julius Caesar. Winning the Roman dictator’s backing offered a bold lifeline, yet threatened to ignite open war across the royal capital.",
+      "prologue_audio": "/audio/lessons/ocr_cleopatra/lesson_1_3_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_2_1",
@@ -6307,7 +6316,10 @@ export default {
             "correction": "Balance Roman literary set texts against Alexandria/Antioch/Dendera sources; Section C carries 0 SPaG and caps Q15* at Level 2 (max 8/20) without AO3 source evaluation."
           }
         ]
-      }
+      },
+      "prologue": "Cleopatra ruled a kingdom split between Greek-speaking Alexandrians and native Nile villagers, forcing her to project royal legitimacy to two very different audiences. Turning coins, statues, and temple rituals into a twin public image proved far shrewder than Roman poets ever admitted.",
+      "prologue_audio": "/audio/lessons/ocr_cleopatra/lesson_2_1_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_2_2",
@@ -7743,7 +7755,10 @@ export default {
             "correction": "Balance Roman literary set texts against Alexandria/Antioch/Dendera sources; Section C carries 0 SPaG and caps Q15* at Level 2 (max 8/20) without AO3 source evaluation."
           }
         ]
-      }
+      },
+      "prologue": "Earlier Ptolemies had squeezed taxes from the Nile countryside without even learning Egyptian, sparking bitter southern revolts against Greek-speaking Alexandria. Speaking the native language and backing local temples offered Cleopatra calm at home while three Roman legions watched her capital.",
+      "prologue_audio": "/audio/lessons/ocr_cleopatra/lesson_2_2_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_2_3",
@@ -9166,7 +9181,10 @@ export default {
             "correction": "Balance Roman literary set texts against Alexandria/Antioch/Dendera sources; Section C carries 0 SPaG and caps Q15* at Level 2 (max 8/20) without AO3 source evaluation."
           }
         ]
-      }
+      },
+      "prologue": "In late summer 46 BC, Cleopatra sailed to Rome with infant Caesarion to secure formal Senate recognition while Egypt’s safety still hung on Caesar’s life. Living inside Caesar’s Tiber villa as his triumph paraded her captive sister soon infuriated proud Republican nobles.",
+      "prologue_audio": "/audio/lessons/ocr_cleopatra/lesson_2_3_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_3_1",
@@ -10625,7 +10643,10 @@ export default {
             "correction": "Balance Roman literary set texts against Alexandria/Antioch/Dendera sources; Section C carries 0 SPaG and caps Q15* at Level 2 (max 8/20) without AO3 source evaluation."
           }
         ]
-      }
+      },
+      "prologue": "Caesar’s assassination in 44 BC plunged Rome into civil war, pushing victorious Mark Antony east while Cleopatra walked a dangerous diplomatic tightrope. Summoned to Tarsus over suspicions of aiding Caesar’s killers, the Egyptian queen prepared an entrance that no Roman general could ignore.",
+      "prologue_audio": "/audio/lessons/ocr_cleopatra/lesson_3_1_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_3_2",
@@ -12093,7 +12114,10 @@ export default {
             "correction": "Balance Roman literary set texts against Alexandria/Antioch/Dendera sources; Section C carries 0 SPaG and caps Q15* at Level 2 (max 8/20) without AO3 source evaluation."
           }
         ]
-      }
+      },
+      "prologue": "In 40 BC, Mark Antony sealed peace at Brundisium by marrying Octavian’s sister Octavia, leaving Cleopatra alone in Alexandria for three years. Yet short of troops and silver in the East, Antony soon faced an explosive choice between two wives and empires.",
+      "prologue_audio": "/audio/lessons/ocr_cleopatra/lesson_3_2_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_3_3",
@@ -13569,7 +13593,10 @@ export default {
             "correction": "Balance Roman literary set texts against Alexandria/Antioch/Dendera sources; Section C carries 0 SPaG and caps Q15* at Level 2 (max 8/20) without AO3 source evaluation."
           }
         ]
-      }
+      },
+      "prologue": "In autumn 34 BC, Mark Antony marched Armenia’s captive king through Alexandria rather than Rome, staging a Dionysian triumph with Cleopatra enthroned beside him. Handing eastern realms to Cleopatra’s children soon handed Octavian the exact propaganda weapon needed to turn Rome against them.",
+      "prologue_audio": "/audio/lessons/ocr_cleopatra/lesson_3_3_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_4_1",
@@ -14990,7 +15017,10 @@ export default {
             "correction": "Balance Roman literary set texts against Alexandria/Antioch/Dendera sources; Section C carries 0 SPaG and caps Q15* at Level 2 (max 8/20) without AO3 source evaluation."
           }
         ]
-      }
+      },
+      "prologue": "By late 32 BC, Octavian had rallied Italy behind an oath and persuaded the Senate to declare war formally on Queen Cleopatra alone. Though Antony and Cleopatra gathered five hundred ships in Greece, their vast eastern alliance was already rotting from within.",
+      "prologue_audio": "/audio/lessons/ocr_cleopatra/lesson_4_1_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_4_2",
@@ -16446,7 +16476,10 @@ export default {
             "correction": "Balance Roman literary set texts against Alexandria/Antioch/Dendera sources; Section C carries 0 SPaG and caps Q15* at Level 2 (max 8/20) without AO3 source evaluation."
           }
         ]
-      }
+      },
+      "prologue": "By September 31 BC, malaria and desertions left Mark Antony too short of rowers to man his fleet inside the gulf of Actium. Secretly loading heavy ocean sails onto his warships hinted that the coming sea clash might really be a desperate escape.",
+      "prologue_audio": "/audio/lessons/ocr_cleopatra/lesson_4_2_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_4_3",
@@ -17904,7 +17937,10 @@ export default {
             "correction": "Balance Roman literary set texts against Alexandria/Antioch/Dendera sources; Section C carries 0 SPaG and caps Q15* at Level 2 (max 8/20) without AO3 source evaluation."
           }
         ]
-      }
+      },
+      "prologue": "Defeat at Actium stripped Cleopatra and Mark Antony of eastern allies, driving them back to Alexandria under a pact called Companions in Death. As Octavian’s legions closed in by summer 30 BC, only a final act inside her tomb could deny Rome its prize.",
+      "prologue_audio": "/audio/lessons/ocr_cleopatra/lesson_4_3_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     }
   ],
   "mock_exams": [

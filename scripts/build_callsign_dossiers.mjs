@@ -66,7 +66,7 @@ function cleanFieldText(str) {
     .replace(/#(\d+)/g, '$1')
     .replace(/\s+#\s*/g, ' ')
     .replace(/Historical Note \d+:?\s*/gi, '')
-    .replace(new RegExp(['Meon', 'cross'].join(''), 'gi'), 'The History Revision Hub')
+    .replace(new RegExp(['Meon', 'cross'].join(''), 'gi'), 'HistoryStep')
     .replace(/\s+/g, ' ')
     .trim();
 }
@@ -196,7 +196,7 @@ const BATCH_RESPONSE_SCHEMA = {
 };
 
 async function generateBatch(apiKey, batchItems, unitMenuText) {
-  const prompt = `You are the Chief Historian and Senior Curriculum Editor for The History Revision Hub (a British secondary & primary school history platform).
+  const prompt = `You are the Chief Historian and Senior Curriculum Editor for HistoryStep (a British secondary & primary school history platform).
 
 Write verified, historically accurate, engaging British-English dossier entries for each of the following ${batchItems.length} Historical Callsigns.
 

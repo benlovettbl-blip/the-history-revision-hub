@@ -17,6 +17,7 @@
 
 import { getAssetUrl } from './assets.js';
 import { renderAudioPlaybackBar } from './speech.js';
+import { renderColdOpenLede } from './cold_open_engine.js';
 import {
   renderStageSpotlightBtnHTML,
   registerActiveLessonStages,
@@ -1137,6 +1138,8 @@ export function renderAncientLesson(lesson, unitData, unitId) {
             </section>`
           : ''
       }
+
+      ${renderColdOpenLede(lesson, { isKs2: false, renderAudioPlaybackBar })}
 
       <!-- Interleaved 5-Beat Story ↔ Ancient Witness Spine -->
       ${blocks

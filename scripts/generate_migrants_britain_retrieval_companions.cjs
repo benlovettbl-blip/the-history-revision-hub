@@ -260,7 +260,7 @@ const SHARED_CSS = `
 `;
 
 function renderLessonQuestionPage(lesson, pageNum, totalPages, footerLabel) {
-  const qrUrl = `https://historyrevisionhub.co.uk/?view=lessons&unit=migrants_britain&lesson=${encodeURIComponent(lesson.lessonId)}`;
+  const qrUrl = `https://historystep.co.uk/?view=lessons&unit=migrants_britain&lesson=${encodeURIComponent(lesson.lessonId)}`;
   const qrSvg = generateQrSvg(qrUrl);
 
   const questionsHtml = lesson.questions
@@ -377,7 +377,7 @@ function renderMarkingBankPage(ktTitle, lessons, pageNum, totalPages, twoCardMod
 
 function buildThematic24PageHtml(thematicLessons) {
   const coverImageBase64 = getBase64Image('/images/migrants_britain/unit_cover_hmt_empire_windrush.jpg');
-  const hubQrSvg = generateQrSvg('https://historyrevisionhub.co.uk/?unit=migrants_britain&view=lessons');
+  const hubQrSvg = generateQrSvg('https://historystep.co.uk/?unit=migrants_britain&view=lessons');
 
   const trackingRows = thematicLessons
     .map(
@@ -583,7 +583,7 @@ function buildThematic24PageHtml(thematicLessons) {
       </div>
 
       <div class="page-footer">
-        <div class="footer-left">Edexcel &amp; Pearson Edexcel are registered trademarks of Pearson Education Ltd. Independent publication by The History Revision Hub; not endorsed by Pearson.</div>
+        <div class="footer-left">Edexcel &amp; Pearson Edexcel are registered trademarks of Pearson Education Ltd. Independent publication by HistoryStep; not endorsed by Pearson.</div>
         <div class="footer-right">Page 24 of 24</div>
       </div>
     </div>`;
@@ -598,7 +598,7 @@ function buildThematic24PageHtml(thematicLessons) {
 <body>
   <div class="a4-page page-container cover-page" id="page-1">
     <div class="cover-top-banner" data-department-name="The History Department">
-      <span class="school-brand-target">The History Department</span> &bull; GCSE (9–1) HISTORY REVISION HUB
+      <span class="school-brand-target">The History Department</span> &bull; GCSE (9–1) HISTORYSTEP
     </div>
     <h1 class="cover-title">Migrants in Britain, c800–present</h1>
     <div class="cover-subtitle">Pearson Edexcel GCSE Paper 1 (Option 13 / 1HI0/13) &bull; Thematic Study Retrieval Companion</div>
@@ -734,7 +734,7 @@ function buildNottingHill8PageHtml(nhLessons) {
 <body>
   <div class="a4-page page-container cover-page" id="page-1">
     <div class="cover-top-banner" data-department-name="The History Department">
-      <span class="school-brand-target">The History Department</span> &bull; GCSE (9–1) HISTORY REVISION HUB
+      <span class="school-brand-target">The History Department</span> &bull; GCSE (9–1) HISTORYSTEP
     </div>
     <h1 class="cover-title">Notting Hill, c1948–c1970</h1>
     <div class="cover-subtitle">Pearson Edexcel GCSE Paper 1 Section A (1HI0/13) &bull; Historic Environment Retrieval Companion</div>

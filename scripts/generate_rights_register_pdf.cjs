@@ -386,9 +386,9 @@ const repoHomepages = [
     domain: 'leventhalmap.org',
   },
   {
-    match: /The History Revision Hub/i,
-    url: 'https://historyrevisionhub.co.uk',
-    domain: 'historyrevisionhub.co.uk',
+    match: /HistoryStep/i,
+    url: 'https://historystep.co.uk',
+    domain: 'historystep.co.uk',
   },
   {
     match: /National Justice Museum/i,
@@ -1085,7 +1085,7 @@ function buildHtml(targetUnitId = null) {
             Commercial Independence, Institutional Neutrality &amp; Reprographic Certification
           </h3>
           <p style="margin-bottom: 2mm;">
-            All curriculum publications, pupil anthologies, companion workbooks, and digital archives published under <strong>The History Revision Hub</strong> are independent commercial educational products engineered for nationwide and international institutional adoption. They maintain strict commercial neutrality and zero single-school attribution.
+            All curriculum publications, pupil anthologies, companion workbooks, and digital archives published under <strong>HistoryStep</strong> are independent commercial educational products engineered for nationwide and international institutional adoption. They maintain strict commercial neutrality and zero single-school attribution.
           </p>
           <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; font-size: 6.8pt; color: var(--ink-muted);">
             <div>
@@ -1101,7 +1101,7 @@ function buildHtml(targetUnitId = null) {
       <!-- Cover Running Footer -->
       <div class="register-footer">
         <div>
-          <strong>${db.platform}</strong> • Master Legal Compliance &amp; Rights Concordance • <a href="mailto:contact@historyrevisionhub.co.uk" style="color: inherit; text-decoration: none;">contact@historyrevisionhub.co.uk</a>
+          <strong>${db.platform}</strong> • Master Legal Compliance &amp; Rights Concordance • <a href="mailto:contact@historystep.co.uk" style="color: inherit; text-decoration: none;">contact@historystep.co.uk</a>
         </div>
         <div>
           Executive Cover Sheet • Certified Neutral Commercial Edition
@@ -1927,6 +1927,7 @@ async function renderRegister() {
     'warfare_british_society',
     'russia_soviet_union',
     'maos_china',
+    'aqa_migration_empires',
   ]) {
     if (db.units && db.units[extraUnitId]) {
       console.log(`🖨️ Rendering Standalone ${extraUnitId} Unit Source Bibliography...`);

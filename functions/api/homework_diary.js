@@ -20,6 +20,7 @@ const DEFAULT_MASTER_ADMIN_DIGESTS = [];
 
 const RESERVED_HOST_PREFIXES = new Set([
   'www',
+  'historystep',
   'historyrevisionhub',
   'pages',
   'api',
@@ -109,10 +110,12 @@ function resolveSlug(request, url) {
     if (normHdr) return normHdr;
   }
   const hostRaw = (request.headers.get('Host') || url.hostname || '').split(':')[0].toLowerCase();
-  if (hostRaw.endsWith('.historyrevisionhub.co.uk')) {
-    const leftmost = hostRaw.slice(0, -'.historyrevisionhub.co.uk'.length).split('.')[0];
-    const normSub = normalizeSlug(leftmost);
-    if (normSub) return normSub;
+  for (const suffix of ['.historystep.co.uk', '.historyrevisionhub.co.uk']) {
+    if (hostRaw.endsWith(suffix)) {
+      const leftmost = hostRaw.slice(0, -suffix.length).split('.')[0];
+      const normSub = normalizeSlug(leftmost);
+      if (normSub) return normSub;
+    }
   }
   return 'default';
 }

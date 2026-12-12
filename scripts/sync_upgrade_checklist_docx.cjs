@@ -119,7 +119,7 @@ async function buildDocx(data) {
       spacing: { after: 80 },
       children: [
         new TextRun({
-          text: 'THE HISTORY REVISION HUB • MASTER UPGRADE TRACKER',
+          text: 'HISTORYSTEP • MASTER UPGRADE TRACKER',
           bold: true,
           size: 18,
           color: 'B45309',

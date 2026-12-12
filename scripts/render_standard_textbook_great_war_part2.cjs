@@ -15,7 +15,7 @@
  * - Page 8: Master 25-Question Knowledge Retrieval Quiz Back Cover (5 Enquiry Cards, 5 Qs each = Qs 1–25)
  * - Dynamic Auto-Balancing Typography: Automatically calibrates font-size and leading per page
  *   to ensure 0px overflow, positive clearance (>= +20px), and >= 95% space utilization
- * - 100% Institutional Neutrality (strictly "The History Revision Hub", zero school names)
+ * - 100% Institutional Neutrality (strictly "HistoryStep", zero school names)
  */
 
 const fs = require('fs');
@@ -937,7 +937,7 @@ function buildHtml() {
   <!-- PAGE 1: MASTER FRONT COVER -->
   <div class="page" id="page-1" data-page="1">
     <div class="cover-top-masthead">
-      <span class="cover-series">The History Revision Hub</span>
+      <span class="cover-series">HistoryStep</span>
       <span class="cover-sub-series">Key Stage 3 Disciplinary Classroom Textbook &bull; Year 9 Master Edition</span>
     </div>
 
@@ -991,7 +991,7 @@ function buildHtml() {
     </div>
 
     <div class="running-footer">
-      <span>Key Stage 3 History &bull; The History Revision Hub</span>
+      <span>Key Stage 3 History &bull; HistoryStep</span>
       <span class="page-pill">Page 1</span>
       <span>All Rights Reserved &bull; Independent Educational Publication</span>
     </div>
@@ -1000,7 +1000,7 @@ function buildHtml() {
   <!-- PAGE 2: MASTER CHRONOLOGICAL MILESTONE SPINE (13 DEFINING TURNING POINTS) -->
   <div class="page milestones-page" id="page-2" data-page="2">
     <div class="running-header">
-      <span>THE HISTORY REVISION HUB &bull; KS3 HISTORY</span>
+      <span>HISTORYSTEP &bull; KS3 HISTORY</span>
       <span class="sub-badge">Page 2 &bull; Chronological Milestone Spine</span>
       <span>THE GREAT WAR (1914&ndash;1919)</span>
     </div>
@@ -1035,7 +1035,7 @@ function buildHtml() {
     <div class="running-footer">
       <span>The Great War (1914&ndash;1919) &bull; Master Milestone Spine</span>
       <span class="page-pill">Page 2</span>
-      <span>The History Revision Hub &bull; All Rights Reserved</span>
+      <span>HistoryStep &bull; All Rights Reserved</span>
     </div>
   </div>
 
@@ -1050,7 +1050,7 @@ function buildHtml() {
       return `
     <div class="page page-lesson page-lesson-${lIdx + 1}" id="page-${pageNum}" data-page="${pageNum}">
       <div class="running-header">
-        <span>THE HISTORY REVISION HUB &bull; KS3 HISTORY</span>
+        <span>HISTORYSTEP &bull; KS3 HISTORY</span>
         <span class="sub-badge">Enquiry ${num} &bull; Page ${pageNum}</span>
         <span>THE GREAT WAR (1914&ndash;1919)</span>
       </div>
@@ -1093,7 +1093,7 @@ function buildHtml() {
       <div class="running-footer">
         <span>Enquiry ${num} &bull; Pure Narrative Architecture</span>
         <span class="page-pill">Page ${pageNum}</span>
-        <span>The History Revision Hub &bull; All Rights Reserved</span>
+        <span>HistoryStep &bull; All Rights Reserved</span>
       </div>
     </div>
     `;
@@ -1103,7 +1103,7 @@ function buildHtml() {
   <!-- PAGE 8: MASTER KNOWLEDGE RETRIEVAL QUIZ BACK COVER (25 CORE QUESTIONS) -->
   <div class="page" id="page-8" data-page="8">
     <div class="running-header">
-      <span>THE HISTORY REVISION HUB &bull; KS3 HISTORY</span>
+      <span>HISTORYSTEP &bull; KS3 HISTORY</span>
       <span class="sub-badge">BACK COVER &bull; RETRIEVAL ENGINE</span>
       <span>PAGE 8</span>
     </div>
@@ -1143,7 +1143,7 @@ function buildHtml() {
     <div class="running-footer">
       <span>The Great War (1914&ndash;1919) &bull; Knowledge Retrieval Back Cover</span>
       <span class="page-pill">Page 8</span>
-      <span>The History Revision Hub &bull; All Rights Reserved</span>
+      <span>HistoryStep &bull; All Rights Reserved</span>
     </div>
   </div>
 

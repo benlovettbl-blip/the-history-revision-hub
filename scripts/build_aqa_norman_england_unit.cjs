@@ -23,7 +23,7 @@ const { KT4_LESSONS } = require('./aqa_norman_england_data_kt4.cjs');
 const RAW_LESSONS = [...KT1_LESSONS, ...KT2_LESSONS, ...KT3_LESSONS, ...KT4_LESSONS];
 
 const NON_ENDORSEMENT_NOTICE =
-  'AQA is a registered trademark of AQA Education. Independent commercial educational resource authored by The History Revision Hub — not endorsed by AQA.';
+  'AQA is a registered trademark of AQA Education. Independent commercial educational resource authored by HistoryStep — not endorsed by AQA.';
 
 const KEY_INDIVIDUALS = [
   {

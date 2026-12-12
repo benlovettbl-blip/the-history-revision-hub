@@ -2,7 +2,7 @@
 /**
  * scripts/render_literary_companion_booklets.cjs
  *
- * THE HISTORY REVISION HUB — EDITORIAL SADDLE-STITCH LITERARY COMPANION ENGINE (v2)
+ * HISTORYSTEP — EDITORIAL SADDLE-STITCH LITERARY COMPANION ENGINE (v2)
  * Compiles Optional Home Reading & Tutor-Time Anthology HTMLs + A3 Saddle-Stitch PDFs
  * across all 20 KS2 & KS3 units (119 authentic stories, poems, myths & eyewitness voices).
  *
@@ -1876,7 +1876,7 @@ function renderCoverPageHtml(unitId, cfg, items, heroAsset, totalPages) {
   <section class="page cover-page" data-page="1" data-page-kind="cover">
     <div class="cover-main">
       <div class="cover-top-bar">
-        <span>THE HISTORY REVISION HUB &middot; <span data-department-name="The History Department"><span class="school-brand-target" data-department-name="The History Department">The History Department</span></span></span>
+        <span>HISTORYSTEP &middot; <span data-department-name="The History Department"><span class="school-brand-target" data-department-name="The History Department">The History Department</span></span></span>
         <span class="cover-opt-badge">Optional Home &amp; Tutor-Time Anthology</span>
       </div>
 
@@ -1910,7 +1910,7 @@ function renderCoverPageHtml(unitId, cfg, items, heroAsset, totalPages) {
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub &middot; ${escapeHtml(cfg.cleanTitle)} (${escapeHtml(cfg.dates)}) &middot; Literary Companion Anthology</span>
+      <span>HistoryStep &middot; ${escapeHtml(cfg.cleanTitle)} (${escapeHtml(cfg.dates)}) &middot; Literary Companion Anthology</span>
       <span class="pg-pill">Page 1 / ${totalPages}</span>
     </footer>
   </section>`;
@@ -1981,7 +1981,7 @@ function renderInsideCover7Html(cfg, items, totalPages) {
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub &middot; ${escapeHtml(cfg.cleanTitle)} &middot; Voices &amp; Phonetic Guide</span>
+      <span>HistoryStep &middot; ${escapeHtml(cfg.cleanTitle)} &middot; Voices &amp; Phonetic Guide</span>
       <span class="pg-pill">Page 2 / ${totalPages}</span>
     </footer>
   </section>`;
@@ -2048,7 +2048,7 @@ function renderInsideCover11Html(cfg, items, hubQrUri, totalPages) {
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub &middot; ${escapeHtml(cfg.cleanTitle)} &middot; Home Reading Sign-Off Passport</span>
+      <span>HistoryStep &middot; ${escapeHtml(cfg.cleanTitle)} &middot; Home Reading Sign-Off Passport</span>
       <span class="pg-pill">Page 2 / ${totalPages}</span>
     </footer>
   </section>`;
@@ -2156,7 +2156,7 @@ function renderStoryPageHtml(unitId, cfg, item, idx, totalItems, pageNum, totalP
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub &middot; ${escapeHtml(cfg.cleanTitle)} &middot; ${escapeHtml(enqLabel)}</span>
+      <span>HistoryStep &middot; ${escapeHtml(cfg.cleanTitle)} &middot; ${escapeHtml(enqLabel)}</span>
       <span class="pg-pill">Page ${pageNum} / ${totalPages}</span>
     </footer>
   </section>`;
@@ -2249,7 +2249,7 @@ function renderQuizSlicePageHtml({
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub &middot; ${escapeHtml(cfg.cleanTitle)} &middot; Story Comprehension Quiz</span>
+      <span>HistoryStep &middot; ${escapeHtml(cfg.cleanTitle)} &middot; Story Comprehension Quiz</span>
       <span class="pg-pill">Page ${pageNum} / ${totalPages}</span>
     </footer>
   </section>`;
@@ -2377,7 +2377,7 @@ function renderSinglePageGuideHtml({
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub &middot; ${escapeHtml(cfg.cleanTitle)} &middot; Parent, Carer &amp; Tutor Guide</span>
+      <span>HistoryStep &middot; ${escapeHtml(cfg.cleanTitle)} &middot; Parent, Carer &amp; Tutor Guide</span>
       <span class="pg-pill">Page ${pageNum} / ${totalPages}</span>
     </footer>
   </section>`;
@@ -2492,7 +2492,7 @@ function renderSplitQuizAndGuideFor7Html(cfg, items, startStoryPage, totalPages)
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub &middot; ${escapeHtml(cfg.cleanTitle)} &middot; Quiz Part II &amp; Guide</span>
+      <span>HistoryStep &middot; ${escapeHtml(cfg.cleanTitle)} &middot; Quiz Part II &amp; Guide</span>
       <span class="pg-pill">Page 11 / ${totalPages}</span>
     </footer>
   </section>`;
@@ -2564,7 +2564,7 @@ function renderSplitQuizAndGuideFor7Html(cfg, items, startStoryPage, totalPages)
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub &middot; ${escapeHtml(cfg.cleanTitle)} &middot; Conversation Guide &amp; Answer Key</span>
+      <span>HistoryStep &middot; ${escapeHtml(cfg.cleanTitle)} &middot; Conversation Guide &amp; Answer Key</span>
       <span class="pg-pill">Page 12 / ${totalPages}</span>
     </footer>
   </section>`;
@@ -2870,8 +2870,8 @@ async function buildUnitAnthologyHtml(unitId) {
   const { getCleanPathForReading, getSeoRouteForUnit } = await import('../src/data/seo_routes.js');
   const unitSeoRoute = getSeoRouteForUnit(unitId);
   const hubUrl = unitSeoRoute
-    ? `https://historyrevisionhub.co.uk/${unitSeoRoute.slug}/reading/`
-    : `https://historyrevisionhub.co.uk/?view=reading&unit=${unitId}`;
+    ? `https://historystep.co.uk/${unitSeoRoute.slug}/reading/`
+    : `https://historystep.co.uk/?view=reading&unit=${unitId}`;
   const hubQrUri = await generateQrDataUri(hubUrl);
 
   const pages = [];
@@ -2896,8 +2896,8 @@ async function buildUnitAnthologyHtml(unitId) {
     const artAsset = await getOptimizedBase64Asset(it.cover_image, 620);
     const cleanReadingPath = getCleanPathForReading(unitId, it, i, items);
     const storyUrl = cleanReadingPath
-      ? `https://historyrevisionhub.co.uk${cleanReadingPath}`
-      : `https://historyrevisionhub.co.uk/?view=reading&unit=${unitId}&lesson=${i + 1}`;
+      ? `https://historystep.co.uk${cleanReadingPath}`
+      : `https://historystep.co.uk/?view=reading&unit=${unitId}&lesson=${i + 1}`;
     const qrUri = await generateQrDataUri(storyUrl);
     pages.push(
       renderStoryPageHtml(
@@ -3101,7 +3101,7 @@ async function buildUnitAnthologyHtml(unitId) {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>${escapeHtml(cfg.cleanTitle)} • Literary Companion Anthology (${totalPages} Pages) | The History Revision Hub</title>
+  <title>${escapeHtml(cfg.cleanTitle)} • Literary Companion Anthology (${totalPages} Pages) | HistoryStep</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,400&display=swap" rel="stylesheet">

@@ -31,7 +31,7 @@ const PROVENANCE_MAP = JSON.parse(
 
 const UNIT_ID = 'aqa_america_opportunity';
 const NON_ENDORSEMENT_NOTICE =
-  'AQA is a registered trademark of AQA Education. Independent commercial educational resource authored by The History Revision Hub — not endorsed by AQA.';
+  'AQA is a registered trademark of AQA Education. Independent commercial educational resource authored by HistoryStep — not endorsed by AQA.';
 
 function hashText(str) {
   return crypto.createHash('sha1').update(String(str || ''), 'utf8').digest('hex').slice(0, 10);

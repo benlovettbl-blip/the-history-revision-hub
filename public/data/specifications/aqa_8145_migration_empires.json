@@ -1,0 +1,231 @@
+{
+  "id": "aqa_migration_empires",
+  "code": "8145/2A/C",
+  "examBoard": "AQA GCSE (9-1) History (8145)",
+  "paper": "Paper 2: Shaping the nation — Section A: Thematic studies (Option AC)",
+  "paperType": "aqa_p2a",
+  "title": "Britain: Migration, empires and the people: c790 to the present day",
+  "subtitle": "From Viking invasions and Atlantic empire to decolonisation and modern migration",
+  "shortTitle": "Migration, Empires & the People",
+  "overview": "This thematic study will enable students to gain an understanding of how the identity of the people of Britain has been shaped by their interaction with the wider world. It will consider invasions and conquests. It will also study the country's relationship with Europe and the wider world. It will consider the ebb and flow of peoples into and out of Britain and evaluate their motives and achievements. It considers the causes, impact and legacy of Empire upon the ruled and the ruling in the context of Britain's acquisition and retreat from Empire.",
+  "factors": [
+    "war",
+    "religion",
+    "government",
+    "economic resources",
+    "science and technology",
+    "ideas such as imperialism, Social Darwinism and civilisation",
+    "the role of individuals"
+  ],
+  "focus_questions": [
+    "How has Britain been affected by conquest, settlement, and migration?",
+    "What has motivated Britain's expansion and retreat from Empire?",
+    "How have the economy, war, religion, government, and ideas shaped migration and empire?",
+    "What impact did Empire have upon both the ruled and the ruling?",
+    "How has Britain's relationship with Europe and the wider world shaped British identity?"
+  ],
+  "exam_structure": {
+    "paper": "Paper 2: Shaping the nation (Section A: Thematic studies)",
+    "total_marks": 44,
+    "content_marks": 40,
+    "spag_marks": 4,
+    "time_minutes": 60,
+    "questions": [
+      {
+        "q": "Q1",
+        "marks": 8,
+        "type": "aqa_utility_8",
+        "stem": "How useful is Source A to an historian studying...?",
+        "ao": "AO3 (8 marks) — Content + Provenance + Contextual Knowledge"
+      },
+      {
+        "q": "Q2",
+        "marks": 8,
+        "type": "aqa_significance_8",
+        "stem": "Explain the significance of [event/individual] in the development of...",
+        "ao": "AO1 (2 marks) + AO2 (6 marks) — Short-term and Long-term Significance"
+      },
+      {
+        "q": "Q3",
+        "marks": 8,
+        "type": "aqa_compare_8",
+        "stem": "Explain two ways in which [X] and [Y] were similar/different.",
+        "ao": "AO1 (4 marks) + AO2 (4 marks) — Two Explicit Second-Order Comparisons"
+      },
+      {
+        "q": "Q4",
+        "marks": 20,
+        "content_marks": 16,
+        "spag_marks": 4,
+        "type": "aqa_factors_16_spag",
+        "stem": "Has [stated factor] been the main factor in...? Explain your answer with reference to [stated factor] and other factors. Use a range of examples from across your study of Britain: Migration, empires and the people: c790 to the present day.",
+        "ao": "AO1 (8 marks) + AO2 (8 marks) + SPaG (4 marks) — Multi-Factor Thematic Essay across at least two historical parts"
+      }
+    ]
+  },
+  "stats": {
+    "partCount": 4,
+    "lessonCount": 16,
+    "examDuration": "60 mins (Section A of 2h Paper 2)",
+    "totalMarks": "40 + 4 SPaG"
+  },
+  "sections": [
+    {
+      "id": "kt1",
+      "keyTopicNumber": 1,
+      "title": "Part one: Conquered and conquerors",
+      "topics": [
+        {
+          "number": "1.1",
+          "title": "Invasion: Vikings, Danelaw and Alfred's Wessex",
+          "lessonId": "lesson_1",
+          "points": [
+            "Invasion: Vikings and Anglo-Saxons; reasons for Viking invasions; creation of the Danelaw; Alfred and Wessex."
+          ]
+        },
+        {
+          "number": "1.2",
+          "title": "King Cnut, Emma of Normandy, North Sea Empire and Norman Kingdom",
+          "lessonId": "lesson_2",
+          "points": [
+            "King Cnut, Emma of Normandy and the North Sea Empire.",
+            "A Norman Kingdom and 'Angevin' Empire: relationship between England and France."
+          ]
+        },
+        {
+          "number": "1.3",
+          "title": "The Angevin Empire, Ireland and losses under King John",
+          "lessonId": "lesson_3",
+          "points": [
+            "A Norman Kingdom and 'Angevin' Empire: relationship between England and France; Henry II; invasion of Ireland; losses under King John."
+          ]
+        },
+        {
+          "number": "1.4",
+          "title": "The birth of English identity: the Hundred Years' War",
+          "lessonId": "lesson_4",
+          "points": [
+            "The birth of English identity: the Hundred Years' War and its impact for England's future development."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt2",
+      "keyTopicNumber": 2,
+      "title": "Part two: Looking west",
+      "topics": [
+        {
+          "number": "2.1",
+          "title": "Sugar and the Caribbean: piracy, John Hawkins and the slave trade",
+          "lessonId": "lesson_5",
+          "points": [
+            "Sugar and the Caribbean: piracy and plunder; the development of the slave trade, including John Hawkins; settlements in Barbados and the West Indies; the economic and social impact of the slave trade on Britain."
+          ]
+        },
+        {
+          "number": "2.2",
+          "title": "Colonisation in North America: Raleigh, Jamestown and Pilgrim Fathers",
+          "lessonId": "lesson_6",
+          "points": [
+            "Colonisation in North America: causes and consequences of British colonisation; Raleigh; Jamestown; contact and relations with indigenous peoples; commodities; Pilgrim Fathers; indentured servants."
+          ]
+        },
+        {
+          "number": "2.3",
+          "title": "The War of Independence and loss of the American colonies",
+          "lessonId": "lesson_7",
+          "points": [
+            "The war of independence, loss of American colonies."
+          ]
+        },
+        {
+          "number": "2.4",
+          "title": "Migrants to and from Britain: Huguenots, Ulster and Highland clearances",
+          "lessonId": "lesson_8",
+          "points": [
+            "Migrants to and from Britain: Huguenot migration; Highland clearances; Ulster plantations."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt3",
+      "keyTopicNumber": 3,
+      "title": "Part three: Expansion and empire",
+      "topics": [
+        {
+          "number": "3.1",
+          "title": "Expansion in India: East India Company, Robert Clive and Warren Hastings",
+          "lessonId": "lesson_9",
+          "points": [
+            "Expansion in India: causes and impact of British control; East India Company; Robert Clive; Warren Hastings."
+          ]
+        },
+        {
+          "number": "3.2",
+          "title": "The Indian Rebellion (1857): causes, impact and Crown rule",
+          "lessonId": "lesson_10",
+          "points": [
+            "Indian Rebellion (1857): causes and impact."
+          ]
+        },
+        {
+          "number": "3.3",
+          "title": "Expansion in Africa: Scramble for Africa, Egypt, Cecil Rhodes and Boer War",
+          "lessonId": "lesson_11",
+          "points": [
+            "Expansion in Africa: causes and impact of British involvement; trade and missionary activity; South Africa; Egypt; the Scramble for Africa; Cecil Rhodes; the Boer War (1899-1902); imperial propaganda."
+          ]
+        },
+        {
+          "number": "3.4",
+          "title": "Migrants to, from and within Britain: Irish, Jewish and imperial migration",
+          "lessonId": "lesson_12",
+          "points": [
+            "Migrants to, from and within Britain: Irish migration to Britain; Jewish migration to Britain; transportation; migration to and within the Empire, including migration of Asians to Africa; migration from rural to urban settings."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt4",
+      "keyTopicNumber": 4,
+      "title": "Part four: Britain in the 20th century",
+      "topics": [
+        {
+          "number": "4.1",
+          "title": "The end of Empire: World Wars, Suez, Gandhi, Nkrumah and Kenyatta",
+          "lessonId": "lesson_13",
+          "points": [
+            "The end of Empire: impact of the First and Second World Wars; the impact of Suez; nationalism and independence in India and Africa, including the role of Gandhi, Nkrumah and Kenyatta."
+          ]
+        },
+        {
+          "number": "4.2",
+          "title": "The legacy of Empire: Windrush, Claudia Jones and migration from Asia and Africa",
+          "lessonId": "lesson_14",
+          "points": [
+            "The legacy of Empire: 'Windrush' and the Caribbean migrants; the work of Claudia Jones in the UK; migration from Asia and Africa, including the role of Idi Amin in Uganda."
+          ]
+        },
+        {
+          "number": "4.3",
+          "title": "The legacy of Empire: the Commonwealth and the Falklands War (1982)",
+          "lessonId": "lesson_15",
+          "points": [
+            "The legacy of Empire: the Commonwealth; the Falklands War (1982)."
+          ]
+        },
+        {
+          "number": "4.4",
+          "title": "Britain's relationship with Europe: Cold War, EU and modern migration",
+          "lessonId": "lesson_16",
+          "points": [
+            "Britain's relationship with Europe and its impact: the end of the Cold War; membership of European Union; European and non-European migration."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -165,12 +165,12 @@ function seoCoursePagesPlugin() {
         '@graph': [
           {
             '@type': 'EducationalOrganization',
-            name: 'The History Revision Hub',
+            name: 'HistoryStep',
             url: `${SITE_ORIGIN}/`,
-            email: 'contact@historyrevisionhub.co.uk',
+            email: 'contact@historystep.co.uk',
             contactPoint: {
               '@type': 'ContactPoint',
-              email: 'contact@historyrevisionhub.co.uk',
+              email: 'contact@historystep.co.uk',
               contactType: 'customer support',
               areaServed: 'GB',
               availableLanguage: 'en-GB',
@@ -178,7 +178,7 @@ function seoCoursePagesPlugin() {
           },
           {
             '@type': 'WebSite',
-            name: 'The History Revision Hub',
+            name: 'HistoryStep',
             url: `${SITE_ORIGIN}/`,
             description:
               'Interactive UK History learning and revision platform for Key Stage 2, Key Stage 3, and GCSE History (Edexcel, AQA & OCR).',
@@ -198,7 +198,7 @@ function seoCoursePagesPlugin() {
 
       const homeDirectoryHtml = `
           <section class="seo-prerender-directory" style="max-width: 920px; margin: 24px auto; padding: 20px;">
-            <h1 style="font-size: 1.6rem; margin-bottom: 8px;">The History Revision Hub — UK KS2, KS3 &amp; GCSE History (Edexcel, AQA &amp; OCR)</h1>
+            <h1 style="font-size: 1.6rem; margin-bottom: 8px;">HistoryStep — UK KS2, KS3 &amp; GCSE History (Edexcel, AQA &amp; OCR)</h1>
             <p style="margin-bottom: 18px; line-height: 1.6;">Interactive History lessons, archival primary sources, studio audio read-alouds, retrieval quizzes, and printable classroom Textbooks, Pupil Workbooks, and Knowledge Retrieval Companions across Key Stage 2, Key Stage 3, and GCSE History (Pearson Edexcel, AQA, and OCR).</p>
             <nav aria-label="Interactive History Studios" style="margin-bottom: 18px; line-height: 1.8;">
               <a href="/research-labs/" style="font-weight: 700; margin-right: 12px;">History Research Labs</a>
@@ -266,7 +266,7 @@ function seoCoursePagesPlugin() {
                 {
                   '@type': 'ListItem',
                   position: 1,
-                  name: 'The History Revision Hub',
+                  name: 'HistoryStep',
                   item: `${SITE_ORIGIN}/`,
                 },
                 {
@@ -286,9 +286,9 @@ function seoCoursePagesPlugin() {
               inLanguage: 'en-GB',
               provider: {
                 '@type': 'EducationalOrganization',
-                name: 'The History Revision Hub',
+                name: 'HistoryStep',
                 url: `${SITE_ORIGIN}/`,
-                email: 'contact@historyrevisionhub.co.uk',
+                email: 'contact@historystep.co.uk',
               },
               syllabusSections: lessons.slice(0, 30).map((l, idx) => ({
                 '@type': 'Syllabus',
@@ -425,7 +425,7 @@ function seoCoursePagesPlugin() {
             ? rawLessonHero
             : `${SITE_ORIGIN}${rawLessonHero.startsWith('/') ? '' : '/'}${rawLessonHero}`;
 
-          const lessonSeoTitle = `${cleanLessonTitle} | ${shortCourseTitle} (${route.keyStage}) | The History Revision Hub`;
+          const lessonSeoTitle = `${cleanLessonTitle} | ${shortCourseTitle} (${route.keyStage}) | HistoryStep`;
           const stageSummarySnippet = stageHeadings
             .slice(0, 3)
             .map((s) => s.stTitle)
@@ -441,7 +441,7 @@ function seoCoursePagesPlugin() {
             {
               '@type': 'BreadcrumbList',
               itemListElement: [
-                { '@type': 'ListItem', position: 1, name: 'The History Revision Hub', item: `${SITE_ORIGIN}/` },
+                { '@type': 'ListItem', position: 1, name: 'HistoryStep', item: `${SITE_ORIGIN}/` },
                 { '@type': 'ListItem', position: 2, name: route.heading, item: canonicalUrl },
                 { '@type': 'ListItem', position: 3, name: rawLessonTitle, item: lessonCanonical },
               ],
@@ -461,7 +461,7 @@ function seoCoursePagesPlugin() {
               },
               provider: {
                 '@type': 'EducationalOrganization',
-                name: 'The History Revision Hub',
+                name: 'HistoryStep',
                 url: `${SITE_ORIGIN}/`,
               },
             },
@@ -623,7 +623,7 @@ function seoCoursePagesPlugin() {
               {
                 '@type': 'BreadcrumbList',
                 itemListElement: [
-                  { '@type': 'ListItem', position: 1, name: 'The History Revision Hub', item: `${SITE_ORIGIN}/` },
+                  { '@type': 'ListItem', position: 1, name: 'HistoryStep', item: `${SITE_ORIGIN}/` },
                   { '@type': 'ListItem', position: 2, name: route.heading, item: canonicalUrl },
                   { '@type': 'ListItem', position: 3, name: fullReadingTitle, item: readingCanonical },
                 ],
@@ -640,7 +640,7 @@ function seoCoursePagesPlugin() {
                 isPartOf: { '@type': 'Course', name: route.heading, url: canonicalUrl },
                 provider: {
                   '@type': 'EducationalOrganization',
-                  name: 'The History Revision Hub',
+                  name: 'HistoryStep',
                   url: `${SITE_ORIGIN}/`,
                 },
               },
@@ -735,10 +735,10 @@ function seoCoursePagesPlugin() {
     <meta name="robots" content="noindex, nofollow" />
     <meta http-equiv="refresh" content="0; url=/" />
     <link rel="canonical" href="${SITE_ORIGIN}/" />
-    <title>The History Revision Hub</title>
+    <title>HistoryStep</title>
   </head>
   <body>
-    <p>Redirecting to <a href="/">The History Revision Hub</a>&hellip;</p>
+    <p>Redirecting to <a href="/">HistoryStep</a>&hellip;</p>
     <script>window.location.replace('/');</script>
   </body>
 </html>
@@ -756,7 +756,7 @@ function seoCoursePagesPlugin() {
           {
             '@type': 'BreadcrumbList',
             itemListElement: [
-              { '@type': 'ListItem', position: 1, name: 'The History Revision Hub', item: `${SITE_ORIGIN}/` },
+              { '@type': 'ListItem', position: 1, name: 'HistoryStep', item: `${SITE_ORIGIN}/` },
               { '@type': 'ListItem', position: 2, name: ESCAPE_ROOMS_GALLERY_SEO.heading, item: escapeGalleryCanonical },
             ],
           },
@@ -843,7 +843,7 @@ function seoCoursePagesPlugin() {
             {
               '@type': 'BreadcrumbList',
               itemListElement: [
-                { '@type': 'ListItem', position: 1, name: 'The History Revision Hub', item: `${SITE_ORIGIN}/` },
+                { '@type': 'ListItem', position: 1, name: 'HistoryStep', item: `${SITE_ORIGIN}/` },
                 { '@type': 'ListItem', position: 2, name: 'Escape Rooms & Missions', item: escapeGalleryCanonical },
                 { '@type': 'ListItem', position: 3, name: item.title, item: itemCanonical },
               ],
@@ -862,7 +862,7 @@ function seoCoursePagesPlugin() {
               keywords: [...item.boardTags, ...(item.keywords || [])].join(', '),
               provider: {
                 '@type': 'EducationalOrganization',
-                name: 'The History Revision Hub',
+                name: 'HistoryStep',
                 url: `${SITE_ORIGIN}/`,
               },
             },
@@ -870,7 +870,7 @@ function seoCoursePagesPlugin() {
         };
         const itemBodyHtml = `
           <article class="seo-escape-room-detail" style="max-width: 920px; margin: 24px auto; padding: 20px;">
-            <p style="font-size: 0.85rem; font-weight: 700; margin-bottom: 6px;">The History Revision Hub &bull; ${escapeHtml(item.categoryLabel)} &bull; ${escapeHtml(item.era)}</p>
+            <p style="font-size: 0.85rem; font-weight: 700; margin-bottom: 6px;">HistoryStep &bull; ${escapeHtml(item.categoryLabel)} &bull; ${escapeHtml(item.era)}</p>
             <h1 style="font-size: 1.8rem; margin-bottom: 10px;">${escapeHtml(item.title)}</h1>
             <p style="line-height: 1.65; margin-bottom: 14px;">${escapeHtml(item.metaDescription)}</p>
             <p style="line-height: 1.6; margin-bottom: 14px;"><strong>Curriculum &amp; Exam Boards:</strong> ${escapeHtml(item.boardTags.join(' • '))}</p>
@@ -924,7 +924,7 @@ function seoCoursePagesPlugin() {
           {
             '@type': 'BreadcrumbList',
             itemListElement: [
-              { '@type': 'ListItem', position: 1, name: 'The History Revision Hub', item: `${SITE_ORIGIN}/` },
+              { '@type': 'ListItem', position: 1, name: 'HistoryStep', item: `${SITE_ORIGIN}/` },
               {
                 '@type': 'ListItem',
                 position: 2,
@@ -1011,7 +1011,7 @@ function seoCoursePagesPlugin() {
             {
               '@type': 'BreadcrumbList',
               itemListElement: [
-                { '@type': 'ListItem', position: 1, name: 'The History Revision Hub', item: `${SITE_ORIGIN}/` },
+                { '@type': 'ListItem', position: 1, name: 'HistoryStep', item: `${SITE_ORIGIN}/` },
                 { '@type': 'ListItem', position: 2, name: 'History Research Labs', item: researchLabsHubCanonical },
                 { '@type': 'ListItem', position: 3, name: lab.title, item: labCanonical },
               ],
@@ -1029,7 +1029,7 @@ function seoCoursePagesPlugin() {
               keywords: (lab.keywords || []).join(', '),
               provider: {
                 '@type': 'EducationalOrganization',
-                name: 'The History Revision Hub',
+                name: 'HistoryStep',
                 url: `${SITE_ORIGIN}/`,
               },
             },
@@ -1048,7 +1048,7 @@ function seoCoursePagesPlugin() {
           .join('\n              ');
         const labBodyHtml = `
           <article class="seo-research-lab-prerender" style="max-width: 920px; margin: 24px auto; padding: 20px;">
-            <p style="font-size: 0.85rem; font-weight: 700; margin-bottom: 6px;">The History Revision Hub &bull; History Research Labs &bull; ${escapeHtml((lab.keyStages || ['KS3', 'GCSE']).join(' &amp; '))}</p>
+            <p style="font-size: 0.85rem; font-weight: 700; margin-bottom: 6px;">HistoryStep &bull; History Research Labs &bull; ${escapeHtml((lab.keyStages || ['KS3', 'GCSE']).join(' &amp; '))}</p>
             <h1 style="font-size: 1.8rem; margin-bottom: 10px;">${escapeHtml(lab.title)}</h1>
             <p style="line-height: 1.65; margin-bottom: 14px;">${escapeHtml(stripPlainText(lab.heroSubtitle || lab.metaDescription))}</p>
             ${
@@ -1205,7 +1205,7 @@ function cloudflarePagesAssetGuardPlugin() {
     name: 'cloudflare-pages-asset-guard',
     closeBundle() {
       const distDir = path.resolve(process.cwd(), 'dist');
-      const audioCdnOrigin = (process.env.VITE_AUDIO_CDN_URL || 'https://media.historyrevisionhub.co.uk')
+      const audioCdnOrigin = (process.env.VITE_AUDIO_CDN_URL || 'https://media.historystep.co.uk')
         .trim()
         .replace(/\/+$/, '');
 
@@ -1245,7 +1245,7 @@ function cloudflarePagesAssetGuardPlugin() {
         );
       }
 
-      // 3. Exclude dist/audio/ and dist/pdfs/ from Cloudflare Pages output (served from Cloudflare R2 at media.historyrevisionhub.co.uk)
+      // 3. Exclude dist/audio/ and dist/pdfs/ from Cloudflare Pages output (served from Cloudflare R2 at media.historystep.co.uk)
       const distAudioDir = path.join(distDir, 'audio');
       if (process.env.KEEP_DIST_AUDIO !== '1' && fs.existsSync(distAudioDir)) {
         let excludedFiles = 0;

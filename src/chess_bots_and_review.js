@@ -1,5 +1,5 @@
 /**
- * The History Revision Hub — Historical Personality Bots, Opening Explorer,
+ * HistoryStep — Historical Personality Bots, Opening Explorer,
  * Daily Tactical Puzzles & Local Conquest / Profile Trackers
  */
 

@@ -281,7 +281,7 @@ function generateTabularHTML(curriculumMeta, defaultSchool) {
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <title>The History Revision Hub - Whole School History Curriculum Overview</title>
+    <title>HistoryStep - Whole School History Curriculum Overview</title>
     <style>${css}</style>
   </head>
   <body class="ed-screen-preview">
@@ -327,7 +327,7 @@ function generateTabularHTML(curriculumMeta, defaultSchool) {
         </div>
 
         <div style="border-top: 1px solid #cbd5e1; padding-top: 7px; display: flex; justify-content: space-between; align-items: center; font-size: 7.4pt; color: #475569; font-weight: 700;">
-          <span>THE HISTORY REVISION HUB &bull; SINGLE SOURCE OF TRUTH: CURRICULUM_META.JSON</span>
+          <span>HISTORYSTEP &bull; SINGLE SOURCE OF TRUTH: CURRICULUM_META.JSON</span>
           <span>STRICT INSTITUTIONAL NEUTRALITY &bull; PAGE 1 OF ${totalPages}</span>
         </div>
       </div>
@@ -360,7 +360,7 @@ function generateTabularHTML(curriculumMeta, defaultSchool) {
       html += `    <div class="ed-page ed-landscape">
       <div class="ed-page-body">
         <div class="ed-masthead" data-department-name="${escapeHtml(defaultSchool)}" style="margin-bottom: 4px;">
-          <span class="ed-masthead-brand">THE HISTORY REVISION HUB &bull; <span class="school-brand-target">${escapeHtml(defaultSchool)}</span></span>
+          <span class="ed-masthead-brand">HISTORYSTEP &bull; <span class="school-brand-target">${escapeHtml(defaultSchool)}</span></span>
           <span class="ed-masthead-meta">Whole-School Curriculum Overview &bull; ${escapeHtml(yg.year)}</span>
         </div>
         <div class="year-header" style="margin-bottom: 5px;">
@@ -375,7 +375,7 @@ function generateTabularHTML(curriculumMeta, defaultSchool) {
         </div>
       </div>
       <div class="ed-footer" style="margin-top: 4px; padding-top: 3px;">
-        <span>The History Revision Hub &bull; Whole-School Curriculum Map 2026–2027</span>
+        <span>HistoryStep &bull; Whole-School Curriculum Map 2026–2027</span>
         <span>${escapeHtml(yg.year)} &bull; ${escapeHtml(yg.ks)} &bull; <span class="ed-page-pill">Page ${idx + 2} of ${totalPages}</span></span>
       </div>
     </div>\n`;
@@ -385,7 +385,7 @@ function generateTabularHTML(curriculumMeta, defaultSchool) {
     html += `    <div class="ed-page ed-landscape">
       <div class="ed-page-body">
         <div class="ed-masthead" data-department-name="${escapeHtml(defaultSchool)}" style="margin-bottom: 4px;">
-          <span class="ed-masthead-brand">THE HISTORY REVISION HUB &bull; <span class="school-brand-target">${escapeHtml(defaultSchool)}</span></span>
+          <span class="ed-masthead-brand">HISTORYSTEP &bull; <span class="school-brand-target">${escapeHtml(defaultSchool)}</span></span>
           <span class="ed-masthead-meta">Whole-School Curriculum Overview &bull; ${escapeHtml(yg.year)}</span>
         </div>
         <div class="year-header">
@@ -465,7 +465,7 @@ function generateTabularHTML(curriculumMeta, defaultSchool) {
         </div>
       </div>
       <div class="ed-footer" style="margin-top: 4px; padding-top: 3px;">
-        <span>The History Revision Hub &bull; Whole-School Curriculum Map 2026–2027</span>
+        <span>HistoryStep &bull; Whole-School Curriculum Map 2026–2027</span>
         <span>${escapeHtml(yg.year)} &bull; ${escapeHtml(yg.ks)} &bull; <span class="ed-page-pill">Page ${idx + 2} of ${totalPages}</span></span>
       </div>
     </div>

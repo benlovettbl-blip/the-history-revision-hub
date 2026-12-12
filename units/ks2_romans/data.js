@@ -35,7 +35,6 @@ window.UNIT_DATA = {
       "enquiryQuestion": "How did Iron Age Celts live before the Roman army arrived?",
       "enquiry_question": "How did Iron Age Celts live before the Roman army arrived?",
       "prologue": "Before a single Roman road was built across Britain, dozens of proud Iron Age tribes farmed green valleys, crowned hilltops with giant earth ramparts, and twisted pure gold into gleaming neck rings. Step inside a smoky thatched roundhouse to discover how Celtic Britons really lived!",
-      "blurb": "Before a single Roman road was built across Britain, dozens of proud Iron Age tribes farmed green valleys, crowned hilltops with giant earth ramparts, and twisted pure gold into gleaming neck rings. Step inside a smoky thatched roundhouse to discover how Celtic Britons really lived!",
       "hero_image": "/images/upgraded/ks2-ancient/romans_l1_banner_british_camp.jpg",
       "card_image": "/images/upgraded/ks2-ancient/romans_l1_banner_british_camp.jpg",
       "banner_position": "center 45%",
@@ -1018,8 +1017,7 @@ window.UNIT_DATA = {
       "subtitle": "40,000 Roman Soldiers, Tortoise Shields & War Elephants at Colchester",
       "enquiryQuestion": "Why and how did Emperor Claudius invade Britain in AD 43?",
       "enquiry_question": "Why and how did Emperor Claudius invade Britain in AD 43?",
-      "prologue": "In AD 43, hundreds of Roman warships appeared through the sea mist off the coast of Kent carrying 40,000 armoured soldiers — followed weeks later by Emperor Claudius and trumpeting war elephants! Why did Claudius want Britain so badly, and what made the Roman army so tough to beat?",
-      "blurb": "In AD 43, hundreds of Roman warships appeared through the sea mist off the coast of Kent carrying 40,000 armoured soldiers — followed weeks later by Emperor Claudius and trumpeting war elephants! Why did Claudius want Britain so badly, and what made the Roman army so tough to beat?",
+      "prologue": "In AD 43, hundreds of Roman warships emerged from the mist off Kent carrying 40,000 armoured soldiers toward British shores. Step onto the beach to learn why Emperor Claudius launched this daring invasion and how Rome’s legions fought.",
       "hero_image": "/images/upgraded/ks2-ancient/romans_l2_banner_white_cliffs_dover.jpg",
       "card_image": "/images/upgraded/ks2-ancient/romans_l2_banner_white_cliffs_dover.jpg",
       "banner_position": "center 24%",
@@ -1951,7 +1949,7 @@ window.UNIT_DATA = {
       },
       "banner_caption": "Panoramic Sea View of the White Cliffs of Dover Across the English Channel",
       "prologue_audio": "/audio/lessons/ks2_romans/lesson_2_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "extra_videos": [
         {
           "type": "youtube",
@@ -1992,7 +1990,6 @@ window.UNIT_DATA = {
       "enquiryQuestion": "Why did Queen Boudicca rebel against Rome—and why did she lose?",
       "enquiry_question": "Why did Queen Boudicca rebel against Rome—and why did she lose?",
       "prologue": "Seventeen years after Claudius's invasion, Roman Britain nearly collapsed in flames! Enraged by broken Roman promises and cruel treatment, Queen Boudicca of the Iceni united rebel tribes and burned three Roman towns into red ash — before facing 10,000 Roman legionaries in a narrow valley along Watling Street.",
-      "blurb": "Seventeen years after Claudius's invasion, Roman Britain nearly collapsed in flames! Enraged by broken Roman promises and cruel treatment, Queen Boudicca of the Iceni united rebel tribes and burned three Roman towns into red ash — before facing 10,000 Roman legionaries in a narrow valley along Watling Street.",
       "hero_image": "/images/upgraded/ks2-ancient/romans_l3_banner_colchester_roman_wall.jpg",
       "card_image": "/images/upgraded/ks2-ancient/romans_l3_banner_colchester_roman_wall.jpg",
       "banner_position": "center 24%",
@@ -2997,8 +2994,7 @@ window.UNIT_DATA = {
       "subtitle": "73 Miles From Sea to Sea, Vindolanda Wooden Letters & Troops From Three Continents",
       "enquiryQuestion": "Why did Hadrian build a 73-mile wall, and who guarded it?",
       "enquiry_question": "Why did Hadrian build a 73-mile wall, and who guarded it?",
-      "prologue": "In AD 122, Emperor Hadrian ordered Roman soldiers to build a 73-mile stone wall right across northern Britain from sea to sea. Buried in wet mud and carved onto stone tombstones, amazing clues reveal birthday parties, woollen socks, and soldiers from Europe, Syria, and North Africa guarding the cold frontier!",
-      "blurb": "In AD 122, Emperor Hadrian ordered Roman soldiers to build a 73-mile stone wall right across northern Britain from sea to sea. Buried in wet mud and carved onto stone tombstones, amazing clues reveal birthday parties, woollen socks, and soldiers from Europe, Syria, and North Africa guarding the cold frontier!",
+      "prologue": "In AD 122, Emperor Hadrian ordered soldiers to build a 73-mile stone wall right across northern Britain from sea to sea. Buried in wet mud nearby, wooden ink tablets reveal birthday invitations, woollen socks, and daily life on Rome’s chilly frontier.",
       "hero_image": "/images/upgraded/ks2-ancient/romans_l4_banner_hadrians_wall_steel_rigg.jpg",
       "card_image": "/images/upgraded/ks2-ancient/romans_l4_banner_hadrians_wall_steel_rigg.jpg",
       "banner_position": "center 42%",
@@ -3945,7 +3941,7 @@ window.UNIT_DATA = {
       },
       "banner_caption": "Panoramic View of Hadrian's Wall Skirting the Volcanic Crags at Steel Rigg, Northumberland",
       "prologue_audio": "/audio/lessons/ks2_romans/lesson_4_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "extra_videos": [
         {
           "type": "youtube",
@@ -3976,8 +3972,7 @@ window.UNIT_DATA = {
       "subtitle": "Straight Stone Highways, Aquae Sulis Steam Baths, Hypocaust Heating & Mosaics",
       "enquiryQuestion": "How did Roman roads, baths, and towns change life in Britain?",
       "enquiry_question": "How did Roman roads, baths, and towns change life in Britain?",
-      "prologue": "Roman engineers laid 10,000 miles of straight stone roads, piped fresh water into steaming bathhouses like Aquae Sulis, and heated dolphin-mosaic villas from underneath! Yet out in the countryside, did life really change for everyone?",
-      "blurb": "Roman engineers laid 10,000 miles of straight stone roads, piped fresh water into steaming bathhouses like Aquae Sulis, and heated dolphin-mosaic villas from underneath! Yet out in the countryside, did life really change for everyone?",
+      "prologue": "Roman surveyors laid 10,000 miles of straight stone roads across Britain and piped spring water into steaming public bathhouses like Aquae Sulis. Step inside bustling walled towns and heated villas to see how far Roman engineering transformed everyday life.",
       "hero_image": "/images/upgraded/ks2-ancient/romans_l5_banner_corbridge_roman_town.jpg",
       "card_image": "/images/upgraded/ks2-ancient/romans_l5_banner_corbridge_roman_town.jpg",
       "banner_position": "center 58%",
@@ -4939,7 +4934,7 @@ window.UNIT_DATA = {
       },
       "banner_caption": "Excavated Stone Granaries, Columns, and Paved Main Street at Corbridge Roman Town (Coria), Northumberland",
       "prologue_audio": "/audio/lessons/ks2_romans/lesson_5_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "spine_mode": "thematic",
       "extra_videos": [
         {
@@ -4980,8 +4975,7 @@ window.UNIT_DATA = {
       "subtitle": "Emperor Honorius's Reply, Buried Silver Hoards & Roman Clues All Around Us Today",
       "enquiryQuestion": "Why did the Romans leave Britain, and what did they leave behind?",
       "enquiry_question": "Why did the Romans leave Britain, and what did they leave behind?",
-      "prologue": "By AD 410, raiders struck every coast and Emperor Honorius told Britain's towns they must defend themselves! Families buried chests of glittering silver underground as bathhouses crumbled — yet from London and straight A-roads to our ABC alphabet, July, apples, and rabbits, Roman clues still surround us every single day.",
-      "blurb": "By AD 410, raiders struck every coast and Emperor Honorius told Britain's towns they must defend themselves! Families buried chests of glittering silver underground as bathhouses crumbled — yet from London and straight A-roads to our ABC alphabet, July, apples, and rabbits, Roman clues still surround us every single day.",
+      "prologue": "By AD 410, raiders struck Britain’s coasts as legions sailed back to defend Italy, and Emperor Honorius told towns they must guard themselves. As coin wagons stopped and grand bathhouses crumbled, families buried silver chests—yet Roman clues still surround us today.",
       "hero_image": "/images/upgraded/ks2-ancient/romans_l6_banner_burgh_castle_fort.jpg",
       "card_image": "/images/upgraded/ks2-ancient/romans_l6_banner_burgh_castle_fort.jpg",
       "banner_position": "center 48%",
@@ -5928,7 +5922,7 @@ window.UNIT_DATA = {
       },
       "banner_caption": "Late-Roman Saxon Shore Stone Fort Walls and Defensive Towers at Burgh Castle (Gariannonum), Norfolk",
       "prologue_audio": "/audio/lessons/ks2_romans/lesson_6_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "extra_videos": [
         {
           "type": "youtube",

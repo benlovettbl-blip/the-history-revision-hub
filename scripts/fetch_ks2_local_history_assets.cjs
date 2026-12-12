@@ -23,7 +23,7 @@ const MANIFEST_PATH = path.join(ROOT, 'scripts', 'ks2_local_history_verified_ass
 fs.mkdirSync(PUB_DIR, { recursive: true });
 fs.mkdirSync(UNIT_DIR, { recursive: true });
 
-const UA = 'TheHistoryRevisionHub/1.0 (https://historyrevisionhub.co.uk; contact@historyrevisionhub.co.uk)';
+const UA = 'TheHistoryRevisionHub/1.0 (https://historystep.co.uk; contact@historystep.co.uk)';
 
 // [targetFile, queries, minWidth, mustBeLandscape]
 const SEARCH_PLAN = [
@@ -259,12 +259,12 @@ async function renderInHousePlaceNamesMap() {
     'local_history_place_names_detective_map_ks2.png': {
       title: 'Britain’s Place-Name Detective Map (Celtic, Roman, Anglo-Saxon, Viking and Norman Clues)',
       date: '2026 (Historical Map: Pre-Roman Britain to Present)',
-      creator: 'The History Revision Hub Cartography Studio',
-      repository: 'The History Revision Hub Original Digital Cartography',
+      creator: 'HistoryStep Cartography Studio',
+      repository: 'HistoryStep Original Digital Cartography',
       accession_id: 'HRH-MAP-KS2-LOCAL-01',
       rights_status: 'Original In-House Studio Creation — 100% Commercial Copyright Cleared',
       commercial_use_permitted: true,
-      source_url: 'https://historyrevisionhub.co.uk',
+      source_url: 'https://historystep.co.uk',
     },
   };
 

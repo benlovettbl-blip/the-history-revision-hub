@@ -951,18 +951,18 @@ async function compileCombinedWorkbook() {
 
   // Generate QR codes
   const coverQrDataUrl = await QRCode.toDataURL(
-    'https://historyrevisionhub.co.uk/?unit=great_war_part2&view=lessons',
+    'https://historystep.co.uk/?unit=great_war_part2&view=lessons',
     { margin: 1, width: 256, color: { dark: '#000000', light: '#ffffff' } }
   );
 
   const markingQrDataUrl = await QRCode.toDataURL(
-    'https://historyrevisionhub.co.uk/?view=marking&unit=great_war_part2',
+    'https://historystep.co.uk/?view=marking&unit=great_war_part2',
     { margin: 1, width: 256, color: { dark: '#000000', light: '#ffffff' } }
   );
 
   const readingQrDataUrls = [];
   for (let i = 1; i <= 5; i++) {
-    const url = `https://historyrevisionhub.co.uk/?view=reading&unit=great_war_part2&lesson=${i}`;
+    const url = `https://historystep.co.uk/?view=reading&unit=great_war_part2&lesson=${i}`;
     const qr = await QRCode.toDataURL(url, {
       margin: 1,
       width: 256,
@@ -998,7 +998,7 @@ async function compileCombinedWorkbook() {
     <div class="page-body-full">
       <div>
         <div class="cover-banner" data-department-name="The History Department">
-          <span>The History Revision Hub</span>
+          <span>HistoryStep</span>
           <span>Key Stage 3 &bull; Combined Master Scholar Workbook</span>
           <span class="school-brand-target">The History Department</span>
         </div>
@@ -1162,7 +1162,7 @@ async function compileCombinedWorkbook() {
             "focus": "Overall WWI Extended Workbook & Retrieval Mastery"
         }
     ],
-    footerQuip: 'The History Revision Hub • Master 24-Page Saddle-Stitch Scholar Workbook • Independent Curriculum Resource',
+    footerQuip: 'HistoryStep • Master 24-Page Saddle-Stitch Scholar Workbook • Independent Curriculum Resource',
     renderFooterStrip,
   });
 

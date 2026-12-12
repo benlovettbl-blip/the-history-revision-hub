@@ -1917,7 +1917,10 @@ export default {
             "note": "Supplied T-34 tanks and reversed his earlier refusal once US lines omitted Korea."
           }
         ]
-      }
+      },
+      "prologue": "When Japanese rule collapsed in August 1945, American planners hastily split Korea along the 38th parallel into rival Soviet and US occupation zones. By 1948, two hostile dictators ruled Pyongyang and Seoul, each claiming authority over the entire peninsula and waiting for a chance to strike.",
+      "prologue_audio": "/audio/lessons/aqa_conflict_asia/lesson_1_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_2",
@@ -3345,7 +3348,10 @@ export default {
             "note": "US leaders doubted Mao would risk war across the Yalu."
           }
         ]
-      }
+      },
+      "prologue": "In June 1950, North Korean armies poured across the 38th parallel, driving South Korean and hastily flown American units into a shrinking corner around Pusan. Recalling 1930s appeasement, Harry Truman seized a rare Soviet boycott at the United Nations to test whether collective action could reverse invasion.",
+      "prologue_audio": "/audio/lessons/aqa_conflict_asia/lesson_2_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_3",
@@ -4772,7 +4778,10 @@ export default {
             "note": "His Wake Island promise that China would stay out proved disastrously wrong."
           }
         ]
-      }
+      },
+      "prologue": "By October 1950, triumphant UN armies were marching straight toward China’s industrial border along the Yalu River. While General MacArthur promised victory by Christmas, Beijing quietly massed hundreds of thousands of disguised troops in freezing mountains, ready to transform a local conflict into a wider war.",
+      "prologue_audio": "/audio/lessons/aqa_conflict_asia/lesson_3_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_4",
@@ -6146,7 +6155,10 @@ export default {
             "note": "3 million dead, flattened cities and families split permanently by the DMZ."
           }
         ]
-      }
+      },
+      "prologue": "By July 1951, mobile warfare in Korea had frozen into bitter hilltop trenches near the 38th parallel while American bombers flattened northern cities overhead. Yet even after diplomats pitched truce tents at Panmunjom, one stubborn dispute kept armies bleeding in the mud for eighteen more months.",
+      "prologue_audio": "/audio/lessons/aqa_conflict_asia/lesson_4_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_5",
@@ -7587,7 +7599,10 @@ export default {
             "note": "North Vietnam quietly sent veterans and guns south along Laos trails."
           }
         ]
-      }
+      },
+      "prologue": "In May 1954, Ho Chi Minh’s nationalist fighters shattered France’s colonial army inside the remote valley of Dien Bien Phu. Two months later, world powers gathered in Geneva to draw a temporary border across Vietnam, leaving unanswered whether diplomatic compromise could prevent a Cold War showdown.",
+      "prologue_audio": "/audio/lessons/aqa_conflict_asia/lesson_5_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_6",
@@ -9033,7 +9048,10 @@ export default {
             "note": "Sent 184,000 US ground troops straight into jungle combat."
           }
         ]
-      }
+      },
+      "prologue": "Haunted by crises in Cuba and Berlin, President John Kennedy sent thousands of military advisers to rescue an unpopular Saigon regime by 1962. Yet barbed-wire village relocations and religious crackdowns soon deepened rural anger, raising the stakes for Washington’s next fateful steps.",
+      "prologue_audio": "/audio/lessons/aqa_conflict_asia/lesson_6_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_7",
@@ -10464,7 +10482,10 @@ export default {
             "note": "South Vietnamese leaders never won rural loyalty away from the NLF."
           }
         ]
-      }
+      },
+      "prologue": "From 1965, American helicopters, jet bombers, and heavy artillery poured into South Vietnam to crush a communist insurgency. Yet against invisible fighters in black pyjamas who vanished into village fields and deep underground tunnels, overwhelming industrial firepower struggled to find an enemy it could pin down.",
+      "prologue_audio": "/audio/lessons/aqa_conflict_asia/lesson_7_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_8",
@@ -11895,7 +11916,10 @@ export default {
             "note": "Exposed civilian murder and Army deceit, destroying moral faith."
           }
         ]
-      }
+      },
+      "prologue": "By late 1967, American commanders assured voters at home that victory in Vietnam was finally in sight. On 31 January 1968, seventy thousand communist fighters shattered that confidence overnight, launching shock attacks across more than a hundred towns and straight into the American Embassy.",
+      "prologue_audio": "/audio/lessons/aqa_conflict_asia/lesson_8_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_9",
@@ -13358,7 +13382,10 @@ export default {
             "note": "1971 Laos incursions proved gear could not fix a weak regime."
           }
         ]
-      }
+      },
+      "prologue": "Taking office in 1969, Richard Nixon vowed to bring half a million American troops home from Vietnam without suffering a humiliating defeat. Yet handing combat back to South Vietnamese forces while secretly widening operations across neighbouring borders exposed a dangerous contradiction at the heart of his strategy.",
+      "prologue_audio": "/audio/lessons/aqa_conflict_asia/lesson_9_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_10",
@@ -14766,7 +14793,10 @@ export default {
             "note": "Proved four presidents misled voters, ending Tonkin."
           }
         ]
-      }
+      },
+      "prologue": "Unlike earlier wars, journalists in Vietnam faced no military censorship and beamed burnt villages and wounded teenagers straight into American living rooms. As unequal conscription rules fell heaviest on working-class and Black families, television screens soon fuelled bitter unrest across universities, streets, and Congress.",
+      "prologue_audio": "/audio/lessons/aqa_conflict_asia/lesson_10_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_11",
@@ -16172,7 +16202,10 @@ export default {
             "note": "General Dung struck fast without US air cover in 55 days."
           }
         ]
-      }
+      },
+      "prologue": "Signed in January 1973, the Paris Peace Accords allowed American troops and prisoners of war to return home after years of brutal fighting. Yet over a hundred thousand northern soldiers remained dug inside South Vietnam, leaving Saigon’s fragile government facing an uncertain future alone.",
+      "prologue_audio": "/audio/lessons/aqa_conflict_asia/lesson_11_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_12",
@@ -17638,7 +17671,10 @@ export default {
             "note": "Tet TV, Kent State, Pentagon Papers & $168bn forced the 1973 War Powers Act."
           }
         ]
-      }
+      },
+      "prologue": "In 1975, the world’s richest military superpower finally watched its thirty-year effort in Indochina end in Saigon’s fall. Weighing jungle guerrillas, Cold War aid, domestic protests, and flawed American tactics reveals why unmatched firepower could not secure lasting political victory.",
+      "prologue_audio": "/audio/lessons/aqa_conflict_asia/lesson_12_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     }
   ]
 }

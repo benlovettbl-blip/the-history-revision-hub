@@ -626,7 +626,7 @@ function buildBookletConfig() {
     subtitle: 'c1250–c1500: Ideas on Causes, Prevention, Treatment, Medical Care & The Black Death',
     totalPages: 20,
     runningFooterLeft: 'Key Topic 1: Medicine in Medieval Britain (c1250–c1500) • For Edexcel GCSE (1HI0/11)',
-    runningFooterRight: 'The History Department • The History Revision Hub • Retain for GCSE Revision',
+    runningFooterRight: 'The History Department • HistoryStep • Retain for GCSE Revision',
     cover: {
       imgRel: 'public/images/flagellants_doornik_1349.jpg',
       isLandscape: true,

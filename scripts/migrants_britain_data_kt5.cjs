@@ -1890,7 +1890,7 @@ const KT5_LESSONS = [
         title: 'Reference Map: Street-Level Historic Environment Plan of Notting Hill (W11 / W10, c1948–c1970)',
         type: 'Reference Cartography',
         provenance:
-          'The History Revision Hub Cartographic Studio (WGS84 street plan plotting key 1948–70 Notting Hill sites).',
+          'HistoryStep Cartographic Studio (WGS84 street plan plotting key 1948–70 Notting Hill sites).',
         provenance_clue:
           'Accurate geographic plan mapping the exact proximity of Latimer Road, Bramley Road, Blenheim Crescent, Princedale Road, Southam Street/Golborne Road, All Saints Road, and Ladbroke Road Police Station.',
         image: '/images/migrants_britain/atlas/mb_atlas_era_5_notting_hill_1948_70.svg',

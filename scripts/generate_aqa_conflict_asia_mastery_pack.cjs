@@ -53,7 +53,7 @@ function getBase64Image(relPath) {
 
 const BARCODE_SVG = `
   <div style="font-size: 7pt; font-weight: 700; color: #52525b; letter-spacing: 0.4px; text-align: center;">
-    The History Revision Hub &bull; Independent Practice Paper &bull; Not endorsed by AQA
+    HistoryStep &bull; Independent Practice Paper &bull; Not endorsed by AQA
   </div>`;
 
 const MOCK_PAPERS = [
@@ -231,7 +231,7 @@ function buildMockQuestionBookletHtml(mock) {
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>${esc(mock.seriesLabel)}: Conflict and Tension in Asia, 1950–1975 (AQA 8145/1B/D) | The History Revision Hub</title>
+  <title>${esc(mock.seriesLabel)}: Conflict and Tension in Asia, 1950–1975 (AQA 8145/1B/D) | HistoryStep</title>
   <style>
     * { box-sizing: border-box; }
     body { margin: 0; padding: 0; background: #f1f5f9; color: #000000; font-family: Arial, Helvetica, sans-serif; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
@@ -272,7 +272,7 @@ function buildMockQuestionBookletHtml(mock) {
     <div style="padding: 14mm 16mm; height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
       <div>
         <div data-department-name="The History Department" style="display: flex; justify-content: space-between; align-items: center; border-bottom: 3px solid #000; padding-bottom: 6px; margin-bottom: 12px;">
-          <div style="font-size: 10.5pt; font-weight: 700;"><span class="school-brand-target">The History Department</span> &bull; THE HISTORY REVISION HUB</div>
+          <div style="font-size: 10.5pt; font-weight: 700;"><span class="school-brand-target">The History Department</span> &bull; HISTORYSTEP</div>
           <div style="font-size: 10pt; font-weight: 700; border: 1.5px solid #000; padding: 2px 8px;">8145/1B/D</div>
         </div>
 
@@ -332,7 +332,7 @@ function buildMockQuestionBookletHtml(mock) {
       <div style="border-top: 1.5px solid #000; padding-top: 8px; display: flex; flex-direction: column; align-items: center; gap: 6px;">
         ${BARCODE_SVG}
         <div style="font-size: 7.4pt; color: #333; text-align: center; line-height: 1.35;">
-          <strong>Independent Practice Paper &bull; Not endorsed by AQA.</strong> AQA is a registered trademark of AQA Education. The History Revision Hub (historyrevisionhub.co.uk) is an independent educational publisher and is not affiliated with or approved by AQA Education.
+          <strong>Independent Practice Paper &bull; Not endorsed by AQA.</strong> AQA is a registered trademark of AQA Education. HistoryStep (historystep.co.uk) is an independent educational publisher and is not affiliated with or approved by AQA Education.
         </div>
       </div>
     </div>
@@ -508,7 +508,7 @@ function buildMockMarkSchemeHtml(mock) {
 <body>
   <div class="banner" data-department-name="The History Department">
     <div style="font-size: 0.75rem; font-weight: 800; text-transform: uppercase; color: #fcd34d; letter-spacing: 0.06em;">
-      <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub &bull; Independent Practice Paper &bull; Not endorsed by AQA
+      <span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Independent Practice Paper &bull; Not endorsed by AQA
     </div>
     <h1 style="margin: 4px 0; font-size: 1.35rem;">${esc(mock.seriesLabel)} &mdash; AQA Paper 1B (8145/1B/D)</h1>
     <div style="font-size: 0.86rem; color: #e2e8f0;">Conflict and Tension in Asia, 1950–1975 &bull; 40 + 4 SPaG = 44 Marks Total &bull; ${esc(mock.subtitle)}</div>
@@ -543,7 +543,7 @@ function buildMockMarkSchemeHtml(mock) {
   </div>
 
   <footer style="text-align: center; font-size: 0.72rem; color: #64748b; border-top: 1px solid #cbd5e1; padding-top: 8px;">
-    <strong>Independent Practice Paper &bull; Not endorsed by AQA.</strong> AQA is a registered trademark of AQA Education. The History Revision Hub is an independent educational publisher and is not affiliated with, endorsed by, or approved by AQA Education.
+    <strong>Independent Practice Paper &bull; Not endorsed by AQA.</strong> AQA is a registered trademark of AQA Education. HistoryStep is an independent educational publisher and is not affiliated with, endorsed by, or approved by AQA Education.
   </footer>
 </body>
 </html>`;

@@ -1655,7 +1655,10 @@ export default {
             "def": "Free Anglo-Saxon peasant farmers who worked land for a lord yet remained legally free to."
           }
         ]
-      }
+      },
+      "prologue": "Around 1060, two million people lived in Anglo-Saxon England under a silver-rich monarchy praised across Europe for its law codes and sixty royal mints. Yet pious King Edward the Confessor commanded no standing army, relying instead on powerful regional earls to hold the realm.",
+      "prologue_audio": "/audio/lessons/anglo_saxon_norman/lesson_1_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_2",
@@ -3019,7 +3022,10 @@ export default {
             "def": "An official diplomatic mission sent to a foreign ruler, such as Harold Godwinson’s dispu."
           }
         ]
-      }
+      },
+      "prologue": "By 1060, Harold Godwinson and his brothers governed almost every English earldom except Mercia, drawing vast wealth that rivalled the Crown itself. When Harold sailed mysteriously to Normandy in 1064, royal succession and family loyalty were already straining toward breaking point.",
+      "prologue_audio": "/audio/lessons/anglo_saxon_norman/lesson_2_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_3",
@@ -4379,7 +4385,10 @@ export default {
             "def": "Trained shire militia fighters summoned at one warrior per five hides of land for fixed."
           }
         ]
-      }
+      },
+      "prologue": "When Edward the Confessor died in January 1066, four rivals eyed England’s throne, from teenage Edgar Aethling to Duke William in Normandy and King Harald Hardrada across the North Sea. Crowned inside Westminster within hours, King Harold faced invasion threats from two opposite horizons.",
+      "prologue_audio": "/audio/lessons/anglo_saxon_norman/lesson_3_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_4",
@@ -5927,7 +5936,10 @@ export default {
           "publish_at": "2026-12-17T18:00:00Z",
           "channel": "The History Revision Hub"
         }
-      ]
+      ],
+      "prologue": "On 28 September 1066, Duke William landed at Pevensey and torched Sussex villages inside Harold’s own earldom of Wessex. Racing south from London with weary levies, Harold rejected his brother’s advice to wait, staking England’s crown on a single battle atop Senlac Hill.",
+      "prologue_audio": "/audio/lessons/anglo_saxon_norman/lesson_4_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_5",
@@ -7282,7 +7294,10 @@ export default {
             "def": "Three compact, privileged frontier earldoms—Chester, Shrewsbury, and Hereford—created al."
           }
         ]
-      }
+      },
+      "prologue": "By December 1066, Normandy’s horsemen had burned shires around London and seized Winchester’s treasury, forcing English earls and bishops to submit at Berkhamsted. Crowned amid panicked flames at Westminster, William now had to reward greedy Norman barons without igniting a nationwide revolt.",
+      "prologue_audio": "/audio/lessons/anglo_saxon_norman/lesson_5_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_6",
@@ -8639,7 +8654,10 @@ export default {
             "def": "1069–70 Viking fleet backing Edgar and northern English rebels."
           }
         ]
-      }
+      },
+      "prologue": "Early in 1068, heavy geld taxes and harsh Norman regents drove walled Exeter to shut its gates behind Harold’s grieving mother, Gytha. To crush rebels in Devon and beyond, William gambled on summoning English levies to march alongside his Norman knights.",
+      "prologue_audio": "/audio/lessons/anglo_saxon_norman/lesson_6_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_7",
@@ -10003,7 +10021,10 @@ export default {
             "def": "Roughly 190 major barons, bishops, and abbots who held vast estates directly from King W."
           }
         ]
-      }
+      },
+      "prologue": "Having bribed Denmark’s fleet to anchor quietly on the Humber in 1069, King William still watched northern guerrillas slip back into the hills. Determined to deny future invaders any local food base, he ordered royal bands across Yorkshire to turn winter into famine.",
+      "prologue_audio": "/audio/lessons/anglo_saxon_norman/lesson_7_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_8",
@@ -11474,7 +11495,10 @@ export default {
             "def": "Last Anglo-Saxon earl, executed for his role in the 1075 conspiracy."
           }
         ]
-      }
+      },
+      "prologue": "By 1075, English rebellions had faded, yet resentment festered inside William’s own ruling circle while the King stayed in Normandy. At an illegal Cambridgeshire wedding feast, two disgruntled earls drew England’s last great Saxon noble into a plot to divide the kingdom.",
+      "prologue_audio": "/audio/lessons/anglo_saxon_norman/lesson_8_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_9",
@@ -12836,7 +12860,10 @@ export default {
             "def": "Feudal military duty requiring a knight to serve the Crown equipped with warhorse and ar."
           }
         ]
-      }
+      },
+      "prologue": "Defending conquered England required thousands of costly mounted knights, yet keeping a permanent paid army risked bankrupting the royal treasury. By tying every acre of land to solemn homage and military quotas, William reshaped English estates around conditional loyalty.",
+      "prologue_audio": "/audio/lessons/anglo_saxon_norman/lesson_9_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_10",
@@ -14198,7 +14225,10 @@ export default {
             "def": "Separate ecclesiastical courts introduced by Lanfranc under Norman rule."
           }
         ]
-      }
+      },
+      "prologue": "In 1070, papal legates deposed England’s Archbishop Stigand and consecrated Italian scholar Lanfranc at Canterbury. Within a decade, sweeping reforms replaced native bishops, rebuilt cathedrals inside fortified cities, and brought continental manners into almost every hall of English elite life.",
+      "prologue_audio": "/audio/lessons/anglo_saxon_norman/lesson_10_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_11",
@@ -15560,7 +15590,10 @@ export default {
             "def": "Vast royal hunting reserve created in Hampshire around 1079 by clearing villages and pla."
           }
         ]
-      }
+      },
+      "prologue": "Before 1066, English kings hunted only on their own estates while nobles chased game freely on theirs. Driven by passion for deer and boar, William turned nearly a fifth of England into protected royal Forest, sparking bitter hardship across cleared countryside villages.",
+      "prologue_audio": "/audio/lessons/anglo_saxon_norman/lesson_11_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_12",
@@ -17092,7 +17125,10 @@ export default {
             "def": "William I’s loyal, red-faced second surviving son crowned King William II of England in."
           }
         ]
-      }
+      },
+      "prologue": "Surviving murdered childhood guardians forged William I into an iron-willed ruler who kept roads safe across England, yet refused to share castles or income with his eldest son. That stubborn distrust soon poisoned Normandy and left his dying crown dangerously divided.",
+      "prologue_audio": "/audio/lessons/anglo_saxon_norman/lesson_12_prologue.mp3",
+      "prologue_voice_label": "Cold-Open · Historian"
     }
   ]
 }

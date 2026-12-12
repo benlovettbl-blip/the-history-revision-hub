@@ -1,0 +1,3957 @@
+{
+  "unit_id": "aqa_migration_empires",
+  "lessons": {
+    "lesson_1": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "793 Lindisfarne raid",
+            "bullet": "793 Lindisfarne raid → In June 793, Scandinavian raiders struck the rich monastery of Lindisfarne on the Northumberland coast."
+          },
+          {
+            "hint": "Shallow-hulled longships",
+            "bullet": "Shallow-hulled longships → Their clinker-built longships had shallow hulls that crossed the rough North Sea and slipped far up rivers."
+          },
+          {
+            "hint": "Divided English kingdoms",
+            "bullet": "Divided English kingdoms → Raiders beached fast on sandbanks and vanished before local English lords could gather horsemen."
+          },
+          {
+            "hint": "Lindisfarne and the",
+            "bullet": "Lindisfarne and the → These early attacks targeted church silver, sacred books, and captives for slave markets."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 2",
+            "bullet": "Land Hunger and Conquest → What pushed Norse settlers to launch the 865 Great Heathen Army invasion?"
+          },
+          {
+            "hint": "AQA KT 1.1",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Lindisfarne and the First Raids happened AND its lasting impact.",
+        "prose_hash": "9193f10bac",
+        "prose_fp": "54bd0020",
+        "question_hash": "b5b537e496"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Scarce Nordic farmland",
+            "bullet": "Scarce Nordic farmland → Economic reasons for Viking invasions went far beyond simple greed for church gold."
+          },
+          {
+            "hint": "Fertile eastern plains",
+            "bullet": "Fertile eastern plains → In Norway and western Denmark, rocky hillsides and thin soil left younger sons with no farms to inherit."
+          },
+          {
+            "hint": "865 winter camps &",
+            "bullet": "865 winter camps & → Meanwhile, eastern England offered flat fertile land, weak kings, and busy river ports linked to European trade."
+          },
+          {
+            "hint": "Push and Pull",
+            "bullet": "Push and Pull → By 865, Norse strategy shifted from summer raids to permanent conquest."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 3",
+            "bullet": "Alfred Survives the Crisis → How did Alfred of Wessex turn defeat around at Edington?"
+          },
+          {
+            "hint": "AQA KT 1.1",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Push and Pull Factors Behind Migration happened AND its lasting impact.",
+        "prose_hash": "7c539f5e74",
+        "prose_fp": "7f6458ab",
+        "question_hash": "e14b9cd17e"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "878 Athelney retreat",
+            "bullet": "878 Athelney retreat → Only Wessex survived the first storm, yet in January 878 Danish leader Guthrum staged a surprise winter raid"
+          },
+          {
+            "hint": "Edington victory",
+            "bullet": "Edington victory → Forced into the flooded Somerset marshes at Athelney, Alfred and Wessex stood close to defeat."
+          },
+          {
+            "hint": "Guthrum peace & baptism",
+            "bullet": "Guthrum peace & baptism → Loyal local reeves secretly rallied militias across Wiltshire and Somerset."
+          },
+          {
+            "hint": "Alfred of Wessex",
+            "bullet": "Alfred of Wessex → At the Battle of Edington in May 878, Alfred’s shield wall broke Guthrum’s army and trapped his fort."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 4",
+            "bullet": "The Danelaw and Burhs → How did the Danelaw and Alfred’s burh system reshape England?"
+          },
+          {
+            "hint": "AQA KT 1.1",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Alfred of Wessex and Edington happened AND its lasting impact.",
+        "prose_hash": "988269d694",
+        "prose_fp": "5a0cacb1",
+        "question_hash": "1c785430cb"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Watling Street boundary",
+            "bullet": "Watling Street boundary → The creation of the Danelaw split England along Watling Street from London toward Chester."
+          },
+          {
+            "hint": "Norse law and place-names",
+            "bullet": "Norse law and place-names → North and east of that line, Danish laws, Norse place-names ending in -by and -thorpe, and open courts"
+          },
+          {
+            "hint": "Network of walled burhs",
+            "bullet": "Network of walled burhs → South of the frontier, Alfred protected Wessex by building walled market towns called burhs ."
+          },
+          {
+            "hint": "Creating the Danelaw",
+            "bullet": "Creating the Danelaw → No village lay more than twenty miles from safety."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 5",
+            "bullet": "Jorvik and English Unity → How did Jorvik trade and Wessex kings bind settlers into England?"
+          },
+          {
+            "hint": "AQA KT 1.1",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Creating the Danelaw Frontier happened AND its lasting impact.",
+        "prose_hash": "95e513709a",
+        "prose_fp": "6c4f75f8",
+        "question_hash": "21cedf05f2"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Jorvik Coppergate crafts",
+            "bullet": "Jorvik Coppergate crafts → Norse settlers soon turned Jorvik into one of northern Europe’s busiest trading towns."
+          },
+          {
+            "hint": "North Sea commerce",
+            "bullet": "North Sea commerce → Workshops along Coppergate held comb-makers, amber jewellers, and minters working beside Anglo-Saxon neighbours."
+          },
+          {
+            "hint": "954 Danelaw merged",
+            "bullet": "954 Danelaw merged → Merchants traded wool and furs across the North Sea toward Baghdad and Byzantium."
+          },
+          {
+            "hint": "Jorvik Trade and",
+            "bullet": "Jorvik Trade and → Later Wessex rulers, including Edward the Elder and his sister Æthelflæd, steadily won back Danelaw towns with new"
+          }
+        ],
+        "context": [
+          {
+            "hint": "AQA 2A Factor Link",
+            "bullet": "Weigh War, Religion, Government, Economic Resources, Tech, Ideas & Individuals"
+          },
+          {
+            "hint": "AQA KT 1.1",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Jorvik Trade and English Merger happened AND its lasting impact.",
+        "prose_hash": "7d4b50a835",
+        "prose_fp": "6f5f0c8c",
+        "question_hash": "d9ffbf49ce"
+      }
+    ],
+    "lesson_2": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Danegeld & 1016 conquest",
+            "bullet": "Danegeld & 1016 conquest → Fresh Danish raids in the 990s exposed King Æthelred II’s weakness."
+          },
+          {
+            "hint": "England, Denmark & Norway",
+            "bullet": "England, Denmark & Norway → England paid crushing silver tribute called Danegeld ."
+          },
+          {
+            "hint": "Kept English earls &",
+            "bullet": "Kept English earls & → After England ordered the bloody St Brice’s Day massacre of Danes in 1002, Danish king Sweyn Forkbeard invaded."
+          },
+          {
+            "hint": "Danegeld and the",
+            "bullet": "Danegeld and the → His son King Cnut then won the throne in 1016."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 2",
+            "bullet": "Emma of Normandy’s Bridge → Why was Emma of Normandy key between Danish and Norman worlds?"
+          },
+          {
+            "hint": "AQA KT 1.2",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Danegeld and the North Sea Empire happened AND its lasting impact.",
+        "prose_hash": "2bac55a2ca",
+        "prose_fp": "75b4433f",
+        "question_hash": "165084a8d0"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Married Æthelred & Cnut",
+            "bullet": "Married Æthelred & Cnut → Central to Cnut’s rule was Emma of Normandy , daughter of a Norman duke whose Viking kin had"
+          },
+          {
+            "hint": "Winchester church patron",
+            "bullet": "Winchester church patron → Married first to Æthelred II in 1002 and then to Cnut in 1017, Emma bridged Danish and Norman"
+          },
+          {
+            "hint": "Edward’s French allies",
+            "bullet": "Edward’s French allies → Her steady hand protected peace in England while keeping ties back to Rouen."
+          },
+          {
+            "hint": "Emma of Normandy’s",
+            "bullet": "Emma of Normandy’s → She funded bishops, backed Winchester abbeys, and kept her sons Harthacnut and Edward the Confessor close to the"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 3",
+            "bullet": "1066: Stamford Bridge to Hastings → How did 1066 turn England away from Scandinavia toward Normandy?"
+          },
+          {
+            "hint": "AQA KT 1.2",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Emma of Normandy’s Diplomatic Power happened AND its lasting impact.",
+        "prose_hash": "50df38dfa9",
+        "prose_fp": "2440718c",
+        "question_hash": "9379e460b6"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Hardrada killed Stamford Bridge",
+            "bullet": "Hardrada killed Stamford Bridge → Edward the Confessor died childless in January 1066, triggering twin invasions across opposite seas."
+          },
+          {
+            "hint": "William invades October 1066",
+            "bullet": "William invades October 1066 → Earl Harold Godwinson claimed the crown first."
+          },
+          {
+            "hint": "Hastings breaks shield wall",
+            "bullet": "Hastings breaks shield wall → In September, Harold marched north and shattered Norwegian king Harald Hardrada at Stamford Bridge , ending Scandinavian threats"
+          },
+          {
+            "hint": "The 1066 Cross-Channel",
+            "bullet": "The 1066 Cross-Channel → Tired troops then rushed south to face Duke William of Normandy, who claimed papal support and Emma’s blood"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 4",
+            "bullet": "Norman Conquest and French Ties → How did Norman castles and barons reshape England and France?"
+          },
+          {
+            "hint": "AQA KT 1.2",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why The 1066 Cross-Channel Invasion happened AND its lasting impact.",
+        "prose_hash": "9ffaa2627c",
+        "prose_fp": "c4573b88",
+        "question_hash": "ef3febdb4e"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Harrying of the North",
+            "bullet": "Harrying of the North → Revolts flared across Exeter and Northumbria, so William crushed northern counties in the brutal Harrying of the North."
+          },
+          {
+            "hint": "200 Anglo-Norman barons",
+            "bullet": "200 Anglo-Norman barons → Soldiers burned crops and homes across Yorkshire."
+          },
+          {
+            "hint": "French language & castles",
+            "bullet": "French language & castles → Within twenty years, nearly every Anglo-Saxon noble lost land to 200 Norman Kingdom barons holding estates on both"
+          },
+          {
+            "hint": "Establishing a Norman",
+            "bullet": "Establishing a Norman → This cross-Channel nobility forged a tight relationship between England and France ."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 5",
+            "bullet": "Domesday and New Migrants → What changes did Domesday and Rouen migrants bring to towns?"
+          },
+          {
+            "hint": "AQA KT 1.2",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Establishing a Norman Kingdom happened AND its lasting impact.",
+        "prose_hash": "2523688995",
+        "prose_fp": "c7a38507",
+        "question_hash": "9c827fb19f"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "1086 Domesday tax survey",
+            "bullet": "1086 Domesday tax survey → In 1086 William ordered the Domesday Book to count every farm, plough team, and village tax value."
+          },
+          {
+            "hint": "Rouen Jewish financiers",
+            "bullet": "Rouen Jewish financiers → Along with Norman knights, French monks, Flemish weavers, and Jewish merchants from Rouen migrated to England to finance"
+          },
+          {
+            "hint": "Four centuries tied to",
+            "bullet": "Four centuries tied to → English society had turned away from Scandinavia toward mainland Europe."
+          },
+          {
+            "hint": "Domesday Survey and",
+            "bullet": "Domesday Survey and → For four hundred years, English kings spoke French, held rich provinces in France, and treated Paris as rival"
+          }
+        ],
+        "context": [
+          {
+            "hint": "AQA 2A Factor Link",
+            "bullet": "Weigh War, Religion, Government, Economic Resources, Tech, Ideas & Individuals"
+          },
+          {
+            "hint": "AQA KT 1.2",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Domesday Survey and Jewish Migration happened AND its lasting impact.",
+        "prose_hash": "c74ca04742",
+        "prose_fp": "fc53b304",
+        "question_hash": "fd0f565605"
+      }
+    ],
+    "lesson_3": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "1154 Henry II crown",
+            "bullet": "1154 Henry II crown → In 1154, Count Henry of Anjou inherited England as King Henry II , forging the huge Angevin Empire"
+          },
+          {
+            "hint": "Eleanor adds Aquitaine",
+            "bullet": "Eleanor adds Aquitaine → His 1152 marriage to Eleanor of Aquitaine added wealthy southern lands from Gascony and Poitou to Bordeaux."
+          },
+          {
+            "hint": "Vassal to French king",
+            "bullet": "Vassal to French king → As a result, England’s king ruled more French soil than France’s monarch."
+          },
+          {
+            "hint": "Henry II and",
+            "bullet": "Henry II and → Yet this empire was never a single modern country."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 2",
+            "bullet": "Cross-Channel Trade and Finance → How did French wars and Gascon trade reshape England’s role?"
+          },
+          {
+            "hint": "AQA KT 1.3",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Henry II and the Angevin Superpower happened AND its lasting impact.",
+        "prose_hash": "189d7edffd",
+        "prose_fp": "3d7fc2ea",
+        "question_hash": "5fc937cc0b"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "English silver funds France",
+            "bullet": "English silver funds France → Henry II crossed the Channel dozens of times, holding travelling courts in Rouen, Chinon, and Winchester alike."
+          },
+          {
+            "hint": "Gascon wine & wool",
+            "bullet": "Gascon wine & wool → English silver taxes paid for mercenary troops guarding French frontiers."
+          },
+          {
+            "hint": "Cross-Channel barons",
+            "bullet": "Cross-Channel barons → Meanwhile, Gascon red wine sailed into London and Southampton in return for English wool and tin."
+          },
+          {
+            "hint": "Feudal Empire and",
+            "bullet": "Feudal Empire and → For Angevin barons owning estates on both sides of the Channel, Normandy felt just as familiar as Wiltshire."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 3",
+            "bullet": "Anglo-Norman Invasion of Ireland → Why did Strongbow and Henry II invade Ireland?"
+          },
+          {
+            "hint": "AQA KT 1.3",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Feudal Empire and Wine Trade happened AND its lasting impact.",
+        "prose_hash": "e7e1201792",
+        "prose_fp": "e477940f",
+        "question_hash": "d796291f65"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "1169 Dermot MacMurrough plea",
+            "bullet": "1169 Dermot MacMurrough plea → English overseas rule expanded west in 1169 when Anglo-Norman knights joined exiled Irish king Dermot MacMurrough in an"
+          },
+          {
+            "hint": "Strongbow marries Aoife",
+            "bullet": "Strongbow marries Aoife → Warlord Richard de Clare, nicknamed Strongbow , married Dermot’s daughter Aoife and seized Waterford and Dublin."
+          },
+          {
+            "hint": "1171 Henry holds The",
+            "bullet": "1171 Henry holds The → Fearing a rival Norman kingdom across the sea, Henry II stepped in fast."
+          },
+          {
+            "hint": "The Invasion of",
+            "bullet": "The Invasion of → Using Pope Adrian IV’s earlier support, Henry landed at Waterford in 1171 with 4,000 soldiers to claim royal"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 4",
+            "bullet": "Loss of Normandy and Bouvines → Why did King John lose Normandy and Anjou by 1214?"
+          },
+          {
+            "hint": "AQA KT 1.3",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why The Invasion of Ireland happened AND its lasting impact.",
+        "prose_hash": "9211ca8f64",
+        "prose_fp": "d08bc5e6",
+        "question_hash": "3193f8cc8a"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Philip II outmanoeuvres John",
+            "bullet": "Philip II outmanoeuvres John → Angevin power fell apart fast after Henry died."
+          },
+          {
+            "hint": "1204 Château Gaillard falls",
+            "bullet": "1204 Château Gaillard falls → Clever French king Philip II Augustus used Plantagenet family quarrels and outspent King John across northern France."
+          },
+          {
+            "hint": "1214 Bouvines defeat",
+            "bullet": "1214 Bouvines defeat → When John mistreated French nobles and was suspected of murdering his nephew Arthur, Norman lords opened gates to"
+          },
+          {
+            "hint": "Losses Under King",
+            "bullet": "Losses Under King → In March 1204, Richard the Lionheart’s prized fortress Château Gaillard fell, triggering huge losses under King John across"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 5",
+            "bullet": "Magna Carta and Looking Inward → How did John’s French defeats reshape English politics and identity?"
+          },
+          {
+            "hint": "AQA KT 1.3",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Losses Under King John happened AND its lasting impact.",
+        "prose_hash": "03d7e01a6b",
+        "prose_fp": "06ae4972",
+        "question_hash": "8e5e2fd533"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Split Channel estates",
+            "bullet": "Split Channel estates → Losing Normandy broke England’s cross-Channel nobility overnight, because barons had to pick one king and forfeit lands across"
+          },
+          {
+            "hint": "1215 Magna Carta limits",
+            "bullet": "1215 Magna Carta limits → Bankrupted by repeated shield-money war taxes called scutage , King John faced rebellion at Runnymede, sealing Magna Carta"
+          },
+          {
+            "hint": "Crown focusses on Britain",
+            "bullet": "Crown focusses on Britain → No longer stretched across western France, Plantagenet monarchs slowly sank deeper roots inside Britain itself."
+          },
+          {
+            "hint": "Magna Carta and",
+            "bullet": "Magna Carta and → Defeat in France quietly laid the foundations for a more distinct English state."
+          }
+        ],
+        "context": [
+          {
+            "hint": "AQA 2A Factor Link",
+            "bullet": "Weigh War, Religion, Government, Economic Resources, Tech, Ideas & Individuals"
+          },
+          {
+            "hint": "AQA KT 1.3",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Magna Carta and English Roots happened AND its lasting impact.",
+        "prose_hash": "b89a3949ad",
+        "prose_fp": "7139b02d",
+        "question_hash": "ff766d2239"
+      }
+    ],
+    "lesson_4": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "1337 Aquitaine & wool",
+            "bullet": "1337 Aquitaine & wool → In 1337 King Edward III began the Hundred Years’ War when French King Philip VI seized Aquitaine and"
+          },
+          {
+            "hint": "Edward III claims French",
+            "bullet": "Edward III claims French → Edward claimed the French throne through his French mother."
+          },
+          {
+            "hint": "1346 Crécy longbows &",
+            "bullet": "1346 Crécy longbows & → Coastal merchants backed him eagerly to stop French Channel raids."
+          },
+          {
+            "hint": "Wool Trade and",
+            "bullet": "Wool Trade and → Massed Welsh and English longbows stunned Europe at Crécy and Poitiers."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 2",
+            "bullet": "Henry V and Agincourt → How did Henry V come close to conquering France by 1420?"
+          },
+          {
+            "hint": "AQA KT 1.4",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Wool Trade and Claims to France happened AND its lasting impact.",
+        "prose_hash": "b2171c83b6",
+        "prose_fp": "2499d0af",
+        "question_hash": "a0089eef5c"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "1415 Harfleur & Agincourt",
+            "bullet": "1415 Harfleur & Agincourt → When truces broke down, warrior king Henry V revived English claims in 1415."
+          },
+          {
+            "hint": "Mud-trapped French knights",
+            "bullet": "Mud-trapped French knights → He captured Harfleur and marched a hungry, sick army through rain toward Calais."
+          },
+          {
+            "hint": "1420 Treaty of Troyes",
+            "bullet": "1420 Treaty of Troyes → Trapped at the Battle of Agincourt on 25 October 1415, pointed stakes stopped mud-bogged French knights while arrows"
+          },
+          {
+            "hint": "Harfleur, Agincourt and",
+            "bullet": "Harfleur, Agincourt and → Under the 1420 Treaty of Troyes , Henry V became heir to the French throne."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 3",
+            "bullet": "Joan of Arc and 1453 Defeat → How did Joan of Arc and gunpowder cannons drive England from France by 1453?"
+          },
+          {
+            "hint": "AQA KT 1.4",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Harfleur, Agincourt and Henry V happened AND its lasting impact.",
+        "prose_hash": "c0a71e2076",
+        "prose_fp": "c7a34bd5",
+        "question_hash": "f547fbf629"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "1429 Joan relieves Orléans",
+            "bullet": "1429 Joan relieves Orléans → French fortunes turned sharply in 1429 when peasant teenager Joan of Arc inspired French troops to rescue besieged"
+          },
+          {
+            "hint": "French royal cannons",
+            "bullet": "French royal cannons → Declaring God supported France, Joan sparked strong French pride."
+          },
+          {
+            "hint": "1453 loss of Gascony",
+            "bullet": "1453 loss of Gascony → Even executing her at Rouen in 1431 failed to halt French morale."
+          },
+          {
+            "hint": "Joan of Arc",
+            "bullet": "Joan of Arc → Backed by powerful new royal gunpowder cannons and united French dukes, King Charles VII swept back through Paris"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 4",
+            "bullet": "Parliament and English Cloth → How did wartime taxes change Parliament and England’s wool economy?"
+          },
+          {
+            "hint": "AQA KT 1.4",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Joan of Arc and French Revival happened AND its lasting impact.",
+        "prose_hash": "e4028274a9",
+        "prose_fp": "f7e483fe",
+        "question_hash": "f3e38dd97f"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Commons control war taxes",
+            "bullet": "Commons control war taxes → Funding 116 years of conflict forced big shifts inside Britain."
+          },
+          {
+            "hint": "Flemish weavers migrate here",
+            "bullet": "Flemish weavers migrate here → Because kings depended on Parliament to vote war taxes, the Commons gained real clout."
+          },
+          {
+            "hint": "Weaving finished woollen cloth",
+            "bullet": "Weaving finished woollen cloth → At the same time, merchants invited skilled Flemish weavers to migrate into Suffolk and Yorkshire towns such as"
+          },
+          {
+            "hint": "From Wool Exports",
+            "bullet": "From Wool Exports → Instead of shipping raw fleece overseas to Flanders, England started weaving valuable finished woollen cloth itself."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 5",
+            "bullet": "Language and English Nationhood → Why did the war forge the birth of English identity after 1453?"
+          },
+          {
+            "hint": "AQA KT 1.4",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why From Wool Exports to English Cloth happened AND its lasting impact.",
+        "prose_hash": "1e69c78a23",
+        "prose_fp": "62b4c2d5",
+        "question_hash": "27033855fe"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "1362 Statute of Pleading",
+            "bullet": "1362 Statute of Pleading → Above all, the long conflict witnessed the birth of English identity ."
+          },
+          {
+            "hint": "Chaucer & Henry V",
+            "bullet": "Chaucer & Henry V → In 1362 Parliament passed the Statute of Pleading so law courts used spoken English instead of French."
+          },
+          {
+            "hint": "Island realm outside France",
+            "bullet": "Island realm outside France → Poet Geoffrey Chaucer showed English verse rivalled Europe’s finest writing, and Henry V wrote royal battle letters in"
+          },
+          {
+            "hint": "The Birth of",
+            "bullet": "The Birth of → Although defeat in 1453 sparked the Wars of the Roses at home, losing France freed England from costly"
+          }
+        ],
+        "context": [
+          {
+            "hint": "AQA 2A Factor Link",
+            "bullet": "Weigh War, Religion, Government, Economic Resources, Tech, Ideas & Individuals"
+          },
+          {
+            "hint": "AQA KT 1.4",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why The Birth of English Identity happened AND its lasting impact.",
+        "prose_hash": "f7d415d002",
+        "prose_fp": "873e1a0a",
+        "question_hash": "274531e515"
+      }
+    ],
+    "lesson_5": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Spanish treasure raids",
+            "bullet": "Spanish treasure raids → Shut out of Spanish gold mines, Tudor sailors turned to piracy and plunder across the Atlantic."
+          },
+          {
+            "hint": "1562 Hawkins Sierra Leone",
+            "bullet": "1562 Hawkins Sierra Leone → Captains such as Francis Drake and Walter Raleigh raided Spanish treasure ships under royal licences."
+          },
+          {
+            "hint": "Queen Elizabeth lent ships",
+            "bullet": "Queen Elizabeth lent ships → Their stolen gold and silver filled Elizabeth I’s treasury and urged traders west."
+          },
+          {
+            "hint": "Tudor Piracy, Plunder",
+            "bullet": "Tudor Piracy, Plunder → In 1562, Devon captain John Hawkins began the development of the slave trade in England."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 2",
+            "bullet": "Sugar Settlements in Barbados → Why did the sugar boom reshape Barbados and Jamaica from the 1620s?"
+          },
+          {
+            "hint": "AQA KT 2.1",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Tudor Piracy, Plunder and John Hawkins happened AND its lasting impact.",
+        "prose_hash": "1194beb1ef",
+        "prose_fp": "1ddd775f",
+        "question_hash": "a62fba257c"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "1620s Barbados & 1655",
+            "bullet": "1620s Barbados & 1655 → From the 1620s, raiding gave way to lasting settlements in Barbados and the West Indies ."
+          },
+          {
+            "hint": "Tobacco replaced by cane",
+            "bullet": "Tobacco replaced by cane → Oliver Cromwell later seized rich Spanish Jamaica in 1655."
+          },
+          {
+            "hint": "Harsh Slave Codes passed",
+            "bullet": "Harsh Slave Codes passed → White British indentured workers grew small tobacco plots at first, until rich planters learned Dutch methods to farm"
+          },
+          {
+            "hint": "Settlements in Barbados",
+            "bullet": "Settlements in Barbados → By the 1660s, this sugar boom swept small farms away into huge estates."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 3",
+            "bullet": "Middle Passage and Resistance → What horrors did captives face and how did enslaved people resist?"
+          },
+          {
+            "hint": "AQA KT 2.1",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Settlements in Barbados and the West Indies happened AND its lasting impact.",
+        "prose_hash": "80263af538",
+        "prose_fp": "24d4df5b",
+        "question_hash": "b8c847e438"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "1672 Royal African Company",
+            "bullet": "1672 Royal African Company → Hunger for field hands powered the Royal African Company , started by King Charles II in 1672."
+          },
+          {
+            "hint": "Crowded Middle Passage decks",
+            "bullet": "Crowded Middle Passage decks → Over three million Africans crossed the Atlantic on British vessels through the horrific Middle Passage ."
+          },
+          {
+            "hint": "Queen Nanny Maroon treaties",
+            "bullet": "Queen Nanny Maroon treaties → Chained below wooden decks, thousands died from fever, thirst, and despair."
+          },
+          {
+            "hint": "Middle Passage and",
+            "bullet": "Middle Passage and → Enslaved people never accepted chains without fighting back."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 4",
+            "bullet": "Economic Impact on British Ports → How did slave-trade profits transform Bristol, Liverpool, and British banks?"
+          },
+          {
+            "hint": "AQA KT 2.1",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Middle Passage and Enslaved Resistance happened AND its lasting impact.",
+        "prose_hash": "641be825cc",
+        "prose_fp": "00561b4e",
+        "question_hash": "ebc9f6f053"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Liverpool & Bristol docks",
+            "bullet": "Liverpool & Bristol docks → The economic and social impact of the slave trade on Britain changed towns far from the tropics."
+          },
+          {
+            "hint": "Lloyd’s insurance & banks",
+            "bullet": "Lloyd’s insurance & banks → Bristol, London, and Liverpool built huge stone docks, shipyards, and sugar refineries fed by slave-grown Barbados rum and"
+          },
+          {
+            "hint": "Sugar refineries & canals",
+            "bullet": "Sugar refineries & canals → Slave profits funded merchant banks like Heywood’s and Barclays, marine insurers at Lloyd’s of London , and Welsh"
+          },
+          {
+            "hint": "Economic Impact on",
+            "bullet": "Economic Impact on → Colonial sugar wealth also paid for early canals and factories across Britain."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 5",
+            "bullet": "Sugar, Diet and Black Britain → What social changes did West Indian sugar and slavery bring to Britain?"
+          },
+          {
+            "hint": "AQA KT 2.1",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Economic Impact on Britain’s Ports happened AND its lasting impact.",
+        "prose_hash": "6934ea8575",
+        "prose_fp": "c29140ba",
+        "question_hash": "c343b90e4b"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Cheap sweetened tea",
+            "bullet": "Cheap sweetened tea → Sugar and slavery changed British homes as well as company banks."
+          },
+          {
+            "hint": "Coffee house trade",
+            "bullet": "Coffee house trade → Hot tea sweetened with cheap West Indian sugar spread from rich parlours into working-class kitchens, transforming national diet"
+          },
+          {
+            "hint": "Equiano & Black Britons",
+            "bullet": "Equiano & Black Britons → Small Black British communities also grew in port cities through sailors, servants, and writers such as Olaudah Equiano"
+          },
+          {
+            "hint": "Social and Cultural",
+            "bullet": "Social and Cultural → By 1750, Atlantic slavery was woven tightly into British daily life, though bold voices soon rose to attack"
+          }
+        ],
+        "context": [
+          {
+            "hint": "AQA 2A Factor Link",
+            "bullet": "Weigh War, Religion, Government, Economic Resources, Tech, Ideas & Individuals"
+          },
+          {
+            "hint": "AQA KT 2.1",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Social and Cultural Impact at Home happened AND its lasting impact.",
+        "prose_hash": "79edd0d6fa",
+        "prose_fp": "9ac521bf",
+        "question_hash": "00660e6140"
+      }
+    ],
+    "lesson_6": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "1585 & 1587 Roanoke",
+            "bullet": "1585 & 1587 Roanoke → Elizabethan courtier Sir Walter Raleigh backed the first English attempts at colonisation in North America in the 1580s."
+          },
+          {
+            "hint": "Short of funds &",
+            "bullet": "Short of funds & → He named coastal lands Virginia to honour Elizabeth I and searched for bases to raid Spanish ships."
+          },
+          {
+            "hint": "Algonquian conflict",
+            "bullet": "Algonquian conflict → Raleigh sent settlers to Roanoke Island in 1585 and 1587."
+          },
+          {
+            "hint": "Raleigh’s Failed Virginia",
+            "bullet": "Raleigh’s Failed Virginia → Both efforts collapsed due to poor supply ships, drought, and violent clashes with local Algonquian tribes."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 2",
+            "bullet": "Jamestown and Chief Powhatan → Why did Jamestown struggle and how did relations with Indigenous nations shift?"
+          },
+          {
+            "hint": "AQA KT 2.2",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Raleigh’s Failed Virginia Dream happened AND its lasting impact.",
+        "prose_hash": "e16d7be308",
+        "prose_fp": "cdc7ecb4",
+        "question_hash": "8f5d46f190"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "1607 Chesapeake swamp site",
+            "bullet": "1607 Chesapeake swamp site → In 1607, the joint-stock Virginia Company pooled merchant cash to build Jamestown inside Chesapeake Bay—home of Chief Powhatan’s"
+          },
+          {
+            "hint": "Powhatan maize & Pocahontas",
+            "bullet": "Powhatan maize & Pocahontas → Set on malarial swamps while gentlemen hunted gold instead of food, two-thirds died during the \"Starving Time\" of"
+          },
+          {
+            "hint": "Smallpox & 1622–44 land",
+            "bullet": "Smallpox & 1622–44 land → Friendly contact and relations with indigenous peoples kept Jamestown alive."
+          },
+          {
+            "hint": "Jamestown and Indigenous",
+            "bullet": "Jamestown and Indigenous → Powhatan’s daughter Matoaka brokered maize gifts and married settler John Rolfe in 1614."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 3",
+            "bullet": "Tobacco and Trade Commodities → How did tobacco and commodities rescue colonial settlement in North America?"
+          },
+          {
+            "hint": "AQA KT 2.2",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Jamestown and Indigenous Contact happened AND its lasting impact.",
+        "prose_hash": "86de7043e3",
+        "prose_fp": "ed804b0d",
+        "question_hash": "4cb56000fd"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "1612 Rolfe sweet tobacco",
+            "bullet": "1612 Rolfe sweet tobacco → Jamestown survived through valuable commodities rather than silver mines."
+          },
+          {
+            "hint": "London tax & tavern",
+            "bullet": "London tax & tavern → Around 1612, John Rolfe grew smooth sweet tobacco in Virginia."
+          },
+          {
+            "hint": "Furs, cod & ship",
+            "bullet": "Furs, cod & ship → Exports exploded from 2,000 pounds to 500,000 pounds within ten years, feeding rising London tavern smoking habits and"
+          },
+          {
+            "hint": "Tobacco, Land and",
+            "bullet": "Tobacco, Land and → Further north, Newfoundland cod fisheries, New England pine ship masts, and Hudson’s Bay beaver furs tied British shops"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 4",
+            "bullet": "Pilgrim Fathers and Massachusetts → Why did the Pilgrim Fathers sail on the Mayflower to New England?"
+          },
+          {
+            "hint": "AQA KT 2.2",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Tobacco, Land and Colonial Commodities happened AND its lasting impact.",
+        "prose_hash": "9210c5a0a2",
+        "prose_fp": "ffce45af",
+        "question_hash": "a746e02377"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Puritan religious escape",
+            "bullet": "Puritan religious escape → Profitable crops were joined in 1620 by fierce religious faith when 102 settlers aboard the Mayflower landed at"
+          },
+          {
+            "hint": "Mayflower Compact self-rule",
+            "bullet": "Mayflower Compact self-rule → Called the Pilgrim Fathers , these Puritans fled Church of England rules to found Plymouth Colony."
+          },
+          {
+            "hint": "1630s Massasoit to war",
+            "bullet": "1630s Massasoit to war → On board they signed the Mayflower Compact , pledging local self-government under God."
+          },
+          {
+            "hint": "The Pilgrim Fathers",
+            "bullet": "The Pilgrim Fathers → During the 1630s, twenty thousand more Puritan families built tidy farms across Massachusetts."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 5",
+            "bullet": "Indentured Servants to Slavery → Why did planters hire British indentured servants before turning to slavery?"
+          },
+          {
+            "hint": "AQA KT 2.2",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why The Pilgrim Fathers and New England happened AND its lasting impact.",
+        "prose_hash": "34b4dfc815",
+        "prose_fp": "361190ef",
+        "question_hash": "1870d7f596"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "4–7 year fare contracts",
+            "bullet": "4–7 year fare contracts → Growing endless Virginia tobacco needed thousands of workers, met at first by poor English, Scottish, and Irish indentured"
+          },
+          {
+            "hint": "High swamp death rates",
+            "bullet": "High swamp death rates → Signing four-to-seven-year contracts to pay their ship fare, young workers cleared swamps under harsh rules in return for"
+          },
+          {
+            "hint": "1676 revolt shifts labour",
+            "bullet": "1676 revolt shifts labour → Almost half died before finishing service while rich planters kept the best river acres."
+          },
+          {
+            "hint": "Indentured Servants and",
+            "bullet": "Indentured Servants and → Fears of rebellious ex-servants after Bacon’s 1676 revolt soon pushed Virginia planters toward lifelong African slavery."
+          }
+        ],
+        "context": [
+          {
+            "hint": "AQA 2A Factor Link",
+            "bullet": "Weigh War, Religion, Government, Economic Resources, Tech, Ideas & Individuals"
+          },
+          {
+            "hint": "AQA KT 2.2",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Indentured Servants and Bound Labour happened AND its lasting impact.",
+        "prose_hash": "d5f1da16b3",
+        "prose_fp": "99484e36",
+        "question_hash": "f5b3b029fa"
+      }
+    ],
+    "lesson_7": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "1763 war debt &",
+            "bullet": "1763 war debt & → Ironically, Britain’s crisis grew straight out of victory."
+          },
+          {
+            "hint": "1765 Stamp Act taxes",
+            "bullet": "1765 Stamp Act taxes → In the Seven Years’ War, British troops won French Canada, yet London ended deep in debt."
+          },
+          {
+            "hint": "No taxation without votes",
+            "bullet": "No taxation without votes → To help pay for border forts, ministers passed the 1765 Stamp Act , taxing paper deeds, news sheets"
+          },
+          {
+            "hint": "Debt, Taxation and",
+            "bullet": "Debt, Taxation and → Angry settlers shouted \"no taxation without representation\" because they elected zero MPs to Westminster."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 2",
+            "bullet": "Boston Outrage and Thomas Paine → How did Boston protests and Thomas Paine push colonists toward rebellion?"
+          },
+          {
+            "hint": "AQA KT 2.3",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Debt, Taxation and the 1763 Proclamation happened AND its lasting impact.",
+        "prose_hash": "209be64ba6",
+        "prose_fp": "15292843",
+        "question_hash": "7ea8054562"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "1770 Boston Massacre print",
+            "bullet": "1770 Boston Massacre print → Protests turned bloody quickly in Boston."
+          },
+          {
+            "hint": "1773 Boston Tea Party",
+            "bullet": "1773 Boston Tea Party → In March 1770, panicked British troops fired into a shouting crowd during the Boston Massacre , killing five"
+          },
+          {
+            "hint": "1776 Common Sense pamphlet",
+            "bullet": "1776 Common Sense pamphlet → In 1773, rebels dressed as Mohawks threw 342 chests of taxed tea into Boston Bay during the Boston"
+          },
+          {
+            "hint": "Boston Flashpoints and",
+            "bullet": "Boston Flashpoints and → When London punished Boston by shutting its port, English-born writer Thomas Paine wrote Common Sense in January 1776."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 3",
+            "bullet": "Saratoga Brings In France → Why was Saratoga the decisive turning point of the war?"
+          },
+          {
+            "hint": "AQA KT 2.3",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Boston Flashpoints and Ideas of Liberty happened AND its lasting impact.",
+        "prose_hash": "cab0df866a",
+        "prose_fp": "f4363892",
+        "question_hash": "78b0c1678b"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "3,000-mile supply gap",
+            "bullet": "3,000-mile supply gap → War broke out at Lexington in April 1775, before Congress signed the Declaration of Independence in July 1776."
+          },
+          {
+            "hint": "1777 Burgoyne surrender",
+            "bullet": "1777 Burgoyne surrender → Early British forces seized New York and Philadelphia, yet 3,000 miles of sea supply line slowed British orders"
+          },
+          {
+            "hint": "1778 French navy &",
+            "bullet": "1778 French navy & → Everything shifted in October 1777 when British General Burgoyne gave up his army at Saratoga ."
+          },
+          {
+            "hint": "Lexington, Saratoga and",
+            "bullet": "Lexington, Saratoga and → Sure rebels could win, rival France signed a 1778 war pact with America, soon backed by Spain and"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 4",
+            "bullet": "Loyalists and Yorktown Defeat → Who backed Britain and why did Cornwallis surrender at Yorktown?"
+          },
+          {
+            "hint": "AQA KT 2.3",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Lexington, Saratoga and World War happened AND its lasting impact.",
+        "prose_hash": "81d0ebd150",
+        "prose_fp": "2359a804",
+        "question_hash": "02f76b2785"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Dunmore’s Black Loyalists",
+            "bullet": "Dunmore’s Black Loyalists → War split North American peoples sharply."
+          },
+          {
+            "hint": "Iroquois Crown alliance",
+            "bullet": "Iroquois Crown alliance → Most Iroquois nations backed George III to shield homes from frontier settlers."
+          },
+          {
+            "hint": "French fleet blocks Yorktown",
+            "bullet": "French fleet blocks Yorktown → Meanwhile, up to 20,000 enslaved people ran to British lines after Lord Dunmore’s 1775 Proclamation promised freedom for"
+          },
+          {
+            "hint": "Black Loyalists, Indigenous",
+            "bullet": "Black Loyalists, Indigenous → In October 1781, French warships blocked Chesapeake Bay, trapping British general Lord Cornwallis at Yorktown ."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 5",
+            "bullet": "1783 Peace and Empire’s Second Act → How did the 1783 loss of America reshape migration and Britain’s empire?"
+          },
+          {
+            "hint": "AQA KT 2.3",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Black Loyalists, Indigenous Allies and Yorktown happened AND its lasting impact.",
+        "prose_hash": "396e01da01",
+        "prose_fp": "d5e54279",
+        "question_hash": "008685ca48"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "80,000 Loyalists reach Canada",
+            "bullet": "80,000 Loyalists reach Canada → Defeat in 1783 sparked vast forced and chosen flights around the sea lanes."
+          },
+          {
+            "hint": "Australia & India turn",
+            "bullet": "Australia & India turn → Around 80,000 white Loyalists and 3,000 freed Black Loyalists sailed on British ships to Nova Scotia, Sierra Leone"
+          },
+          {
+            "hint": "Booming free US trade",
+            "bullet": "Booming free US trade → Meanwhile, Indigenous nations lost British shields against fast US western expansion."
+          },
+          {
+            "hint": "Migration Shock and",
+            "bullet": "Migration Shock and → Yet the War of Independence did not kill Britain’s empire—it shifted its focus."
+          }
+        ],
+        "context": [
+          {
+            "hint": "AQA 2A Factor Link",
+            "bullet": "Weigh War, Religion, Government, Economic Resources, Tech, Ideas & Individuals"
+          },
+          {
+            "hint": "AQA KT 2.3",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Migration Shock and Britain’s Imperial Pivot happened AND its lasting impact.",
+        "prose_hash": "3c8761162f",
+        "prose_fp": "0e1e9e6b",
+        "question_hash": "5d73de65c4"
+      }
+    ],
+    "lesson_8": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "1685 Edict of Nantes",
+            "bullet": "1685 Edict of Nantes → In October 1685, French king Louis XIV tore up the Edict of Nantes ."
+          },
+          {
+            "hint": "Louis XIV troop bullying",
+            "bullet": "Louis XIV troop bullying → Troops knocked down churches, ended Protestant rights, and stayed in homes."
+          },
+          {
+            "hint": "Protestant refuge in England",
+            "bullet": "Protestant refuge in England → Over 50,000 skilled Huguenot migrants slipped across the sea to England, giving English the word \"refugee\"."
+          },
+          {
+            "hint": "French Persecution and",
+            "bullet": "French Persecution and → King William III welcomed Huguenot migration with public relief cash and shared Protestant faith."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 2",
+            "bullet": "Spitalfields Silk and Finance → How did Huguenot migrants transform London’s economy and finance?"
+          },
+          {
+            "hint": "AQA KT 2.4",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why French Persecution and Huguenot Refugees happened AND its lasting impact.",
+        "prose_hash": "860506ce01",
+        "prose_fp": "1f6f6947",
+        "question_hash": "7dbf0e607a"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Spitalfields silk weavers",
+            "bullet": "Spitalfields silk weavers → Huguenots turned London’s Spitalfields into a rich silk district."
+          },
+          {
+            "hint": "Bank of England ties",
+            "bullet": "Bank of England ties → Master weavers and designer Anna Maria Garthwaite wove bright floral silk that once cost Britain huge sums in"
+          },
+          {
+            "hint": "Clockmakers & paper craft",
+            "bullet": "Clockmakers & paper craft → Builders put up tall attic workrooms along Fournier Street with wide glass panes."
+          },
+          {
+            "hint": "Spitalfields Silk and",
+            "bullet": "Spitalfields Silk and → Trained Huguenots also strengthened British banking and trade."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 3",
+            "bullet": "The Ulster Plantations → Why did James I plant Scottish and English settlers in Ulster after 1609?"
+          },
+          {
+            "hint": "AQA KT 2.4",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Spitalfields Silk and Economic Gift happened AND its lasting impact.",
+        "prose_hash": "4c1fd2eac2",
+        "prose_fp": "9070033b",
+        "question_hash": "e413d9b3c4"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Seized Catholic Gaelic lands",
+            "bullet": "Seized Catholic Gaelic lands → While exiles entered England, the Crown enforced harsh Ulster plantations in Ireland."
+          },
+          {
+            "hint": "London guilds build Londonderry",
+            "bullet": "London guilds build Londonderry → After Gaelic earls fled in 1607, King James I seized six northern counties from 1609."
+          },
+          {
+            "hint": "Lasting sectarian divide",
+            "bullet": "Lasting sectarian divide → He granted wide farms to London guilds and loyal British planters."
+          },
+          {
+            "hint": "The Ulster Plantations",
+            "bullet": "The Ulster Plantations → City guilds walled Derry / Londonderry and built tidy market towns."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 4",
+            "bullet": "Culloden Breaks Highland Clans → How did defeat at Culloden undermine Highland clan society?"
+          },
+          {
+            "hint": "AQA KT 2.4",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why The Ulster Plantations happened AND its lasting impact.",
+        "prose_hash": "b238631727",
+        "prose_fp": "6493e302",
+        "question_hash": "27f257c0d6"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "1746 Jacobite defeat",
+            "bullet": "1746 Jacobite defeat → A century later, Scottish Highlanders faced sharp upheaval at home."
+          },
+          {
+            "hint": "Tartan & arms banned",
+            "bullet": "Tartan & arms banned → After the 1745 rising, royal troops crushed Bonnie Prince Charlie’s men at the Battle of Culloden in 1746."
+          },
+          {
+            "hint": "Chiefs chase rent money",
+            "bullet": "Chiefs chase rent money → London burned estates, banned clan tartans and weapons, and broke old feudal ties."
+          },
+          {
+            "hint": "Culloden and Breaking",
+            "bullet": "Culloden and Breaking → Soon, cash-strapped Highland lairds stopped counting status in loyal fighters and chased London rent money instead."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 5",
+            "bullet": "Highland Clearances and Sheep → Why did Highland landlords evict crofters during the Clearances?"
+          },
+          {
+            "hint": "AQA KT 2.4",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Culloden and Breaking Clan Society happened AND its lasting impact.",
+        "prose_hash": "bbd49074ba",
+        "prose_fp": "8b5ec8c5",
+        "question_hash": "4f2164ca7d"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Profitable Cheviot sheep wool",
+            "bullet": "Profitable Cheviot sheep wool → Between the 1760s and 1850s, rich landlords drove brutal Highland clearances across Sutherland, Skye, and Inverness."
+          },
+          {
+            "hint": "Burned crofts & coastal",
+            "bullet": "Burned crofts & coastal → Seeing Yorkshire mills pay high sums for tough Cheviot sheep wool, agents handed out eviction slips, burned turf"
+          },
+          {
+            "hint": "Mass ships to Nova",
+            "bullet": "Mass ships to Nova → Heartbroken Gaelic folk boarded packed ships for Nova Scotia , Canada, North Carolina, and mill towns like Glasgow."
+          },
+          {
+            "hint": "Sheep, Evictions and",
+            "bullet": "Sheep, Evictions and → Huguenots, Ulster planters, and cleared Scots proved migration flowed into, across, and out of Britain at once."
+          }
+        ],
+        "context": [
+          {
+            "hint": "AQA 2A Factor Link",
+            "bullet": "Weigh War, Religion, Government, Economic Resources, Tech, Ideas & Individuals"
+          },
+          {
+            "hint": "AQA KT 2.4",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Sheep, Evictions and Highland Clearances happened AND its lasting impact.",
+        "prose_hash": "11d1eda94b",
+        "prose_fp": "4e674aa5",
+        "question_hash": "fb69899080"
+      }
+    ],
+    "lesson_9": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "1600 charter & 3",
+            "bullet": "1600 charter & 3 → Founded in 1600 to buy Asian pepper and cotton, the East India Company worked only by permission of"
+          },
+          {
+            "hint": "Mughal weakness & French",
+            "bullet": "Mughal weakness & French → Merchants held small coastal forts at Bombay, Madras, and Calcutta."
+          },
+          {
+            "hint": "Armed sepoy regiments",
+            "bullet": "Armed sepoy regiments → Trade in Dhaka muslin, silk, and Chinese tea paid huge profits to London owners."
+          },
+          {
+            "hint": "From Merchant Forts",
+            "bullet": "From Merchant Forts → By the 1740s, however, Mughal central rule weakened while French and British rivals clashed in southern India."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 2",
+            "bullet": "Robert Clive and Plassey → How did Robert Clive win Bengal at Plassey and gain Diwani tax?"
+          },
+          {
+            "hint": "AQA KT 3.1",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why From Merchant Forts to Imperial Rival happened AND its lasting impact.",
+        "prose_hash": "d989f585c7",
+        "prose_fp": "585c7eb1",
+        "question_hash": "05beab6570"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Bribed Mir Jafar at",
+            "bullet": "Bribed Mir Jafar at → Daring clerk-turned-soldier Robert Clive drove Britain’s early expansion in India ."
+          },
+          {
+            "hint": "1765 Diwani tax rights",
+            "bullet": "1765 Diwani tax rights → When young Nawab Siraj ud-Daulah seized Calcutta’s Fort William in 1756, Clive bribed Bengali commander Mir Jafar to"
+          },
+          {
+            "hint": "£200,000 personal cash",
+            "bullet": "£200,000 personal cash → Clive’s tiny force easily beat Bengal’s army and looted its treasury—personally taking £200,000."
+          },
+          {
+            "hint": "Robert Clive and",
+            "bullet": "Robert Clive and → After winning at Buxar, the Treaty of Allahabad gave the Company the Diwani : the legal right to"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 3",
+            "bullet": "Warren Hastings and Nabob Scandals → Why did Parliament appoint Warren Hastings as Governor-General?"
+          },
+          {
+            "hint": "AQA KT 3.1",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Robert Clive and the Battle of Plassey happened AND its lasting impact.",
+        "prose_hash": "1e18a380ff",
+        "prose_fp": "3bd48e17",
+        "question_hash": "dacbc134f3"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "1770 Bengal famine &",
+            "bullet": "1770 Bengal famine & → Greedy Company men known as nabobs taxed Bengal peasants hard, worsening the deadly 1770 Bengal Famine that killed"
+          },
+          {
+            "hint": "Reformed courts & tolls",
+            "bullet": "Reformed courts & tolls → Alarmed by scandal and falling profits, MPs passed the 1773 Regulating Act, naming Warren Hastings as first Governor-General."
+          },
+          {
+            "hint": "Seven-year London trial",
+            "bullet": "Seven-year London trial → Hastings ended corrupt local tolls, built Calcutta’s Madrasa college, and had Hindu and Muslim laws translated."
+          },
+          {
+            "hint": "Nabobs, Famine and",
+            "bullet": "Nabobs, Famine and → Yet he also fought costly wars against Mysore and Maratha states."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 4",
+            "bullet": "India Act and Subsidiary Alliances → How did Westminster and Subsidiary Alliances spread Company power by 1850?"
+          },
+          {
+            "hint": "AQA KT 3.1",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Nabobs, Famine and Warren Hastings happened AND its lasting impact.",
+        "prose_hash": "cdee813e7f",
+        "prose_fp": "2406868e",
+        "question_hash": "3e50482cb7"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "1784 India Act board",
+            "bullet": "1784 India Act board → Fearful of losing India right after 1783’s defeat in America, Westminster and Prime Minister William Pitt passed the"
+          },
+          {
+            "hint": "Princes pay British troops",
+            "bullet": "Princes pay British troops → It set up a London Board of Control above Company bosses."
+          },
+          {
+            "hint": "Subcontinent held by 1850",
+            "bullet": "Subcontinent held by 1850 → Under Lord Cornwallis and Richard Wellesley, British rule grew fast through Subsidiary Alliances ."
+          },
+          {
+            "hint": "Crown Control and",
+            "bullet": "Crown Control and → These harsh deals forced Indian princes to pay for British troops inside their states or give up whole"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 5",
+            "bullet": "Economic Shift: Dhaka to Lancashire → How did Company rule hurt Indian weavers while boosting British factories?"
+          },
+          {
+            "hint": "AQA KT 3.1",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Crown Control and Subsidiary Alliances happened AND its lasting impact.",
+        "prose_hash": "653e1f4644",
+        "prose_fp": "9a6fb2b1",
+        "question_hash": "83bef654ea"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Duties crush Bengal cloth",
+            "bullet": "Duties crush Bengal cloth → The causes and impact of British control under the Company changed both lands unevenly."
+          },
+          {
+            "hint": "Lancashire cotton floods India",
+            "bullet": "Lancashire cotton floods India → Before 1757, Bengal weavers sold the finest handmade Dhaka muslin worldwide."
+          },
+          {
+            "hint": "Tax buys Chinese tea",
+            "bullet": "Tax buys Chinese tea → Britain then put steep duties on Indian cloth while flooding Calcutta markets with cheap Lancashire factory cotton."
+          },
+          {
+            "hint": "Economic Impact on",
+            "bullet": "Economic Impact on → Millions of Indian artisans fell back onto crowded farms, while Bengal tax cash bought Chinese tea that sparked"
+          }
+        ],
+        "context": [
+          {
+            "hint": "AQA 2A Factor Link",
+            "bullet": "Weigh War, Religion, Government, Economic Resources, Tech, Ideas & Individuals"
+          },
+          {
+            "hint": "AQA KT 3.1",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Economic Impact on India and Britain happened AND its lasting impact.",
+        "prose_hash": "1dcc9d974d",
+        "prose_fp": "aac42c21",
+        "question_hash": "358cff4ebe"
+      }
+    ],
+    "lesson_10": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Doctrine of Lapse grabs",
+            "bullet": "Doctrine of Lapse grabs → Beneath calm appearances, anger against East India Company arrogance ran deep long before 1857."
+          },
+          {
+            "hint": "Missionary conversion fears",
+            "bullet": "Missionary conversion fears → Under Governor-General Lord Dalhousie, the Doctrine of Lapse let Britain seize princely kingdoms lacking natural male heirs."
+          },
+          {
+            "hint": "Racist officer contempt",
+            "bullet": "Racist officer contempt → Britain took Satara, Jhansi, and wealthy Muslim kingdom Oudh, home to thousands of Bengal sepoys."
+          },
+          {
+            "hint": "Lord Dalhousie and",
+            "bullet": "Lord Dalhousie and → Meanwhile, British Christian missionaries built schools and banned ancient Hindu customs like sati."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 2",
+            "bullet": "Enfield Cartridges and Meerut → Why did greased Enfield rifle cartridges spark revolt at Meerut in May 1857?"
+          },
+          {
+            "hint": "AQA KT 3.2",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Lord Dalhousie and Deep Grievances happened AND its lasting impact.",
+        "prose_hash": "f224bf15a3",
+        "prose_fp": "ec5ec2e1",
+        "question_hash": "998625e2c4"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Cow & pig fat",
+            "bullet": "Cow & pig fat → The instant flashpoint of the Indian Rebellion came from a new military weapon: the Pattern 1853 Enfield rifle"
+          },
+          {
+            "hint": "May 1857 Meerut chains",
+            "bullet": "May 1857 Meerut chains → Loading meant biting open greased paper cartridges."
+          },
+          {
+            "hint": "March to Mughal Delhi",
+            "bullet": "March to Mughal Delhi → Word spread fast, partly confirmed at Calcutta depots, that the grease mixed cow fat and pig fat."
+          },
+          {
+            "hint": "Greased Cartridges and",
+            "bullet": "Greased Cartridges and → When 85 sepoys in Meerut refused the cartridges on 9 May 1857, officers marched them off in public"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 3",
+            "bullet": "Rani Lakshmibai and Bloody War → Who joined the 1857 Rebellion and how did Britain crush resistance?"
+          },
+          {
+            "hint": "AQA KT 3.2",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Greased Cartridges and the Meerut Spark happened AND its lasting impact.",
+        "prose_hash": "4c9f314ada",
+        "prose_fp": "1606d5f9",
+        "question_hash": "f753f5987d"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Rani Lakshmibai & Kanpur",
+            "bullet": "Rani Lakshmibai & Kanpur → Far from a small barracks mutiny, fighting widened into a popular war across north-central India in 1857."
+          },
+          {
+            "hint": "Farmers & princes revolt",
+            "bullet": "Farmers & princes revolt → Angry farmers, ruined weavers, and deposed rulers joined in."
+          },
+          {
+            "hint": "Mass hangings & cannons",
+            "bullet": "Mass hangings & cannons → Warrior queen Rani Lakshmibai of Jhansi and Nana Sahib of Kanpur fought back bravely."
+          },
+          {
+            "hint": "Uprising Across Northern",
+            "bullet": "Uprising Across Northern → Rebels held forts at Lucknow and Delhi for months."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 4",
+            "bullet": "Queen Victoria’s 1858 British Raj → How did the 1858 Government of India Act change British rule?"
+          },
+          {
+            "hint": "AQA KT 3.2",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Uprising Across Northern India happened AND its lasting impact.",
+        "prose_hash": "0012614096",
+        "prose_fp": "5a6a370e",
+        "question_hash": "2a88981714"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "East India Company ended",
+            "bullet": "East India Company ended → Shocked at nearly losing its greatest possession, Westminster passed the 1858 Government of India Act , ending East"
+          },
+          {
+            "hint": "Victoria promises religious peace",
+            "bullet": "Victoria promises religious peace → Under the new British Raj , a Crown Viceroy governed from Calcutta while Queen Victoria’s Proclamation halted land"
+          },
+          {
+            "hint": "More white troops &",
+            "bullet": "More white troops & → Yet Crown reform hid deep distrust."
+          },
+          {
+            "hint": "The 1858 Government",
+            "bullet": "The 1858 Government → Britain boosted white European army units inside India, favoured loyal Sikh and Gurkha troops, and kept every heavy"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 5",
+            "bullet": "Railways, Famines and 1885 Congress → What was the long-term impact of the Raj on Indian society and nationalism?"
+          },
+          {
+            "hint": "AQA KT 3.2",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why The 1858 Government of India Act happened AND its lasting impact.",
+        "prose_hash": "6111705655",
+        "prose_fp": "605226a4",
+        "question_hash": "8510b95cc0"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Railways carry troops &",
+            "bullet": "Railways carry troops & → After 1858, Britain poured huge cash into 25,000 miles of Indian railways , telegraph wires, and tea estates."
+          },
+          {
+            "hint": "1877 famine grain exports",
+            "bullet": "1877 famine grain exports → Officials boasted modern engineering united the country."
+          },
+          {
+            "hint": "1885 Indian National Congress",
+            "bullet": "1885 Indian National Congress → Yet tracks served British armies first and carried wheat and raw cotton to export ports, worsening lethal famines"
+          },
+          {
+            "hint": "Railways, Famine and",
+            "bullet": "Railways, Famine and → Trained Indian lawyers and teachers such as Dadabhai Naoroji grew angry as racial bars blocked top posts."
+          }
+        ],
+        "context": [
+          {
+            "hint": "AQA 2A Factor Link",
+            "bullet": "Weigh War, Religion, Government, Economic Resources, Tech, Ideas & Individuals"
+          },
+          {
+            "hint": "AQA KT 3.2",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Railways, Famine and Early Nationalism happened AND its lasting impact.",
+        "prose_hash": "947d8e8747",
+        "prose_fp": "4daf1935",
+        "question_hash": "5c4466546c"
+      }
+    ],
+    "lesson_11": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Livingstone trade & faith",
+            "bullet": "Livingstone trade & faith → Before 1870, Britain mainly guarded sea ports in West Africa and the southern Cape taken from Dutch rule"
+          },
+          {
+            "hint": "1869 Suez route to",
+            "bullet": "1869 Suez route to → Early trade and missionary activity saw Scottish explorer David Livingstone preach Christian faith and clean trade against inland"
+          },
+          {
+            "hint": "1882 Egypt occupation",
+            "bullet": "1882 Egypt occupation → High stakes jumped in 1869 when Egypt opened the Suez Canal , cutting the steam voyage to India"
+          },
+          {
+            "hint": "Trade, Missionaries, Egypt",
+            "bullet": "Trade, Missionaries, Egypt → When Egyptian army leaders rose up in 1882, British warships shelled Alexandria and seized Egypt to guard the"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 2",
+            "bullet": "Berlin Conference & Scramble → How did the Berlin Conference and Maxim gun drive the Scramble for Africa?"
+          },
+          {
+            "hint": "AQA KT 3.3",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Trade, Missionaries, Egypt and Suez happened AND its lasting impact.",
+        "prose_hash": "3d1ec7eeaa",
+        "prose_fp": "d5672f23",
+        "question_hash": "5e8e7dec50"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "1884 Berlin zero Africans",
+            "bullet": "1884 Berlin zero Africans → Fierce rivalry with France, Belgium, and Germany soon drove the Scramble for Africa ."
+          },
+          {
+            "hint": "European imperial race",
+            "bullet": "European imperial race → At the 1884–85 Berlin Conference , European envoys drew straight border lines across an entire map without asking"
+          },
+          {
+            "hint": "1898 Omdurman Maxim guns",
+            "bullet": "1898 Omdurman Maxim guns → Powers agreed only \"effective rule\" proved land claims."
+          },
+          {
+            "hint": "The 1884 Berlin",
+            "bullet": "The 1884 Berlin → What followed in Britain’s expansion in Africa leaned hard on brutal factory guns."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 3",
+            "bullet": "Cecil Rhodes and South African Gold → How did Cecil Rhodes exploit diamonds, gold, and Southern Africa?"
+          },
+          {
+            "hint": "AQA KT 3.3",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why The 1884 Berlin Conference and Maxim Gun happened AND its lasting impact.",
+        "prose_hash": "6948270c0f",
+        "prose_fp": "8f6d00eb",
+        "question_hash": "bdf89164a8"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Kimberley & Transvaal gold",
+            "bullet": "Kimberley & Transvaal gold → In South Africa , finds of Kimberley diamonds and Witwatersrand gold made ruthless mining boss Cecil Rhodes rich."
+          },
+          {
+            "hint": "De Beers & Cape-to-Cairo",
+            "bullet": "De Beers & Cape-to-Cairo → Using his De Beers fortune and British South Africa Company, Rhodes grabbed Shona and Ndebele lands while chasing"
+          },
+          {
+            "hint": "Clashes with Kruger’s Boers",
+            "bullet": "Clashes with Kruger’s Boers → As Cape Premier, Rhodes also planned to topple the Dutch-speaking Boer states, Transvaal and Orange Free State."
+          },
+          {
+            "hint": "Cecil Rhodes and",
+            "bullet": "Cecil Rhodes and → Boer President Paul Kruger taxed British gold miners hard while denying them votes."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 4",
+            "bullet": "The Boer War Crisis → Why was the Boer War a military and moral shock for Britain?"
+          },
+          {
+            "hint": "AQA KT 3.3",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Cecil Rhodes and South Africa happened AND its lasting impact.",
+        "prose_hash": "5e89516803",
+        "prose_fp": "ccdc9e2a",
+        "question_hash": "cdc8eca320"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Guerrilla Black Week losses",
+            "bullet": "Guerrilla Black Week losses → After Rhodes’s 1895 Jameson Raid failed, crisis broke into the Boer War ."
+          },
+          {
+            "hint": "Scorched-earth concentration camps",
+            "bullet": "Scorched-earth concentration camps → Fast Boer riflemen stunned Britain during \"Black Week\"."
+          },
+          {
+            "hint": "Hobhouse exposes 48,000 deaths",
+            "bullet": "Hobhouse exposes 48,000 deaths → London had to ship 450,000 imperial troops across southern Africa to fight small farmer bands."
+          },
+          {
+            "hint": "The Boer War",
+            "bullet": "The Boer War → To starve Boer fighters out, Lord Kitchener burned Boer farms and locked women, children, and 100,000 Black people"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 5",
+            "bullet": "Social Darwinism & Propaganda → How did imperial propaganda and Social Darwinism justify conquest at home?"
+          },
+          {
+            "hint": "AQA KT 3.3",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why The Boer War Shock happened AND its lasting impact.",
+        "prose_hash": "109b17f865",
+        "prose_fp": "841b42be",
+        "question_hash": "80380dcaf8"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Pears Soap & 1897",
+            "bullet": "Pears Soap & 1897 → At home, bright imperial propaganda praised Queen Victoria’s pink maps as proof of British greatness."
+          },
+          {
+            "hint": "Social Darwinist hierarchy",
+            "bullet": "Social Darwinist hierarchy → Soap adverts, biscuit tins, and 1897 Jubilee parades taught voters conquest was noble duty, summed up by Kipling’s"
+          },
+          {
+            "hint": "Boer War ends blind",
+            "bullet": "Boer War ends blind → False Social Darwinism ranked human races by twisted claims."
+          },
+          {
+            "hint": "Imperial Propaganda and",
+            "bullet": "Imperial Propaganda and → Modern scholar Edward Said called Western views of Asian and African peoples as childlike \"Orientalism\"."
+          }
+        ],
+        "context": [
+          {
+            "hint": "AQA 2A Factor Link",
+            "bullet": "Weigh War, Religion, Government, Economic Resources, Tech, Ideas & Individuals"
+          },
+          {
+            "hint": "AQA KT 3.3",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Imperial Propaganda and Social Darwinism happened AND its lasting impact.",
+        "prose_hash": "e7a649ec2d",
+        "prose_fp": "f891b25c",
+        "question_hash": "ca38d60d09"
+      }
+    ],
+    "lesson_12": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Farm machines & enclosures",
+            "bullet": "Farm machines & enclosures → Inside Britain after 1800, mass migration from rural to urban settings turned a farming land into the world’s"
+          },
+          {
+            "hint": "Mill wages Manchester &",
+            "bullet": "Mill wages Manchester & → New ploughs, enclosed fields, and mill pay drew folk off Welsh, Norfolk, and Scottish farms into crowded towns"
+          },
+          {
+            "hint": "Navvy rail gangs",
+            "bullet": "Navvy rail gangs → By 1851, over half of Britain lived in towns."
+          },
+          {
+            "hint": "Rural to Urban",
+            "bullet": "Rural to Urban → Moving coal and cloth needed tough navvy gangs digging canals and rail cuts across Britain."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 2",
+            "bullet": "Irish Famine Migration to Ports → How did the 1845–52 Irish Famine affect Britain’s cities and Irish migrants?"
+          },
+          {
+            "hint": "AQA KT 3.4",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Rural to Urban Settings and Navvies happened AND its lasting impact.",
+        "prose_hash": "5e14284676",
+        "prose_fp": "b558e180",
+        "question_hash": "abbac03f40"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "1845 potato blight starvation",
+            "bullet": "1845 potato blight starvation → From 1845, potato blight struck Ireland in the Great Famine."
+          },
+          {
+            "hint": "Liverpool & Glasgow cellars",
+            "bullet": "Liverpool & Glasgow cellars → One million people starved while landlords still shipped Irish grain out."
+          },
+          {
+            "hint": "Built Victorian railways",
+            "bullet": "Built Victorian railways → Fleeing hunger, huge Irish migration to Britain packed leaky \"coffin ships\" sailing to Liverpool , Glasgow, and South"
+          },
+          {
+            "hint": "Irish Migration to",
+            "bullet": "Irish Migration to → Working as rail navvies, dockers, and mill hands, Irish families lived in damp cellars and faced fever, Church"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 3",
+            "bullet": "Jewish Refugees and the 1905 Aliens Act → Why did Russian Jews settle in Whitechapel and trigger the 1905 Aliens Act?"
+          },
+          {
+            "hint": "AQA KT 3.4",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Irish Migration to Britain happened AND its lasting impact.",
+        "prose_hash": "a69a389fac",
+        "prose_fp": "ee620e49",
+        "question_hash": "9a334be927"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "1881 Russian pogroms",
+            "bullet": "1881 Russian pogroms → Between 1881 and 1905, anti-Jewish riots called pogroms in Russia drove 120,000 Russian Jews west in a wave"
+          },
+          {
+            "hint": "Whitechapel tailoring & charities",
+            "bullet": "Whitechapel tailoring & charities → Landing poor at London docks, families crowded into East End streets like Whitechapel , plus Leeds and Manchester."
+          },
+          {
+            "hint": "1905 immigration barrier",
+            "bullet": "1905 immigration barrier → Tailors, bootmakers, and self-help aid like the Brune Street Soup Kitchen kept newcomers fed beside writer Israel Zangwill."
+          },
+          {
+            "hint": "Jewish Migration and",
+            "bullet": "Jewish Migration and → Yet fierce press scares claimed migrants stole jobs, pushing MPs to pass the 1905 Aliens Act as Britain’s"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 4",
+            "bullet": "Transportation to Botany Bay → Why did Britain ship 162,000 convicts to Australia from 1788 to 1868?"
+          },
+          {
+            "hint": "AQA KT 3.4",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Jewish Migration and the 1905 Aliens Act happened AND its lasting impact.",
+        "prose_hash": "06e7c2bfab",
+        "prose_fp": "73fba7ac",
+        "question_hash": "1fd5d4e601"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Lost US convict ports",
+            "bullet": "Lost US convict ports → Meanwhile, expanding empire drove forced transportation and settler growth."
+          },
+          {
+            "hint": "162,000 convicts & rebels",
+            "bullet": "162,000 convicts & rebels → Once losing America shut Maryland gaols, Britain shipped over 162,000 petty thieves, Tolpuddle unionists, and Irish rebels to"
+          },
+          {
+            "hint": "Aboriginal land seized",
+            "bullet": "Aboriginal land seized → Soon free sheep farmers and gold hunters poured into Australia, New Zealand, and Canada seeking fresh land."
+          },
+          {
+            "hint": "Convict Transportation to",
+            "bullet": "Convict Transportation to → Their farms pushed Aboriginal Australians like Bennelong’s Eora clan and Māori tribes off home hunting grounds."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 5",
+            "bullet": "Indentured Indians in East & South Africa → Why did Britain move Indian workers across the Empire to Africa?"
+          },
+          {
+            "hint": "AQA KT 3.4",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Convict Transportation to Australia happened AND its lasting impact.",
+        "prose_hash": "f6a4332a0d",
+        "prose_fp": "99d13a80",
+        "question_hash": "d75e213915"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Post-1833 plantation gap",
+            "bullet": "Post-1833 plantation gap → Equally, migration to and within the Empire flowed sideways across lands, including migration of Asians to Africa ."
+          },
+          {
+            "hint": "Natal sugar & 1890s",
+            "bullet": "Natal sugar & 1890s → After colonial slavery ended in 1833, sugar planters hired 1.5 million Indian workhands on five-year contracts in Natal"
+          },
+          {
+            "hint": "East African Asian shops",
+            "bullet": "East African Asian shops → In the 1890s, over 32,000 Punjabi and Gujarati builders sailed west to lay Britain’s Uganda Railway from Mombasa"
+          },
+          {
+            "hint": "Migration Within the",
+            "bullet": "Migration Within the → South Asian shopkeepers soon built proud towns whose grandchildren Idi Amin later forced out in 1972."
+          }
+        ],
+        "context": [
+          {
+            "hint": "AQA 2A Factor Link",
+            "bullet": "Weigh War, Religion, Government, Economic Resources, Tech, Ideas & Individuals"
+          },
+          {
+            "hint": "AQA KT 3.4",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Migration Within the Empire: Asians to Africa happened AND its lasting impact.",
+        "prose_hash": "db2236b4fb",
+        "prose_fp": "6e1b4c7d",
+        "question_hash": "e480c509de"
+      }
+    ],
+    "lesson_13": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Colonial troops defend Britain",
+            "bullet": "Colonial troops defend Britain → To trace the end of Empire , start with the impact of the First and Second World Wars"
+          },
+          {
+            "hint": "1942 fall of Singapore",
+            "bullet": "1942 fall of Singapore → Over 1.3 million Indian troops plus African and Caribbean units fought across Flanders, Burma, and Africa."
+          },
+          {
+            "hint": "1945 war debt &",
+            "bullet": "1945 war debt & → Huge colonial losses proved Britain could no longer guard its empire alone."
+          },
+          {
+            "hint": "Impact of the",
+            "bullet": "Impact of the → Broken home-rule vows after 1918 and Japan’s shocking fall of Singapore in 1942 smashed white imperial pride."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 2",
+            "bullet": "Gandhi and 1947 Indian Partition → How did Gandhi and Attlee bring Indian independence in 1947?"
+          },
+          {
+            "hint": "AQA KT 4.1",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Impact of the First and Second World Wars happened AND its lasting impact.",
+        "prose_hash": "c86586b581",
+        "prose_fp": "00fc590a",
+        "question_hash": "252142a4dd"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Gandhi peaceful Salt March",
+            "bullet": "Gandhi peaceful Salt March → Rising nationalism and freedom campaigns spread rapidly across India and Africa."
+          },
+          {
+            "hint": "1942 Quit India pressure",
+            "bullet": "1942 Quit India pressure → London-trained lawyer Mahatma Gandhi rejected violent revolt for peaceful marches."
+          },
+          {
+            "hint": "1947 Freedom & Partition",
+            "bullet": "1947 Freedom & Partition → He led cloth boycotts, spun homespun cotton, and walked to the sea in the 1930 Salt March "
+          },
+          {
+            "hint": "Gandhi and Indian",
+            "bullet": "Gandhi and Indian → After 1942 \"Quit India\" strikes and post-war navy mutinies, Prime Minister Clement Attlee knew Britain lacked cash or"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 3",
+            "bullet": "The 1956 Suez Humiliation → Why was the 1956 Suez Crisis a sharp turning point for British power?"
+          },
+          {
+            "hint": "AQA KT 4.1",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Gandhi and Indian Independence happened AND its lasting impact.",
+        "prose_hash": "7a3ddc2545",
+        "prose_fp": "8a069904",
+        "question_hash": "c4ec1e8193"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Nasser takes Suez Canal",
+            "bullet": "Nasser takes Suez Canal → Nine years later, the impact of Suez exposed Britain’s weak post-war rank to the whole world."
+          },
+          {
+            "hint": "Secret Eden invasion plot",
+            "bullet": "Secret Eden invasion plot → Egyptian leader Gamal Abdel Nasser took over the British-French Suez Canal in July 1956."
+          },
+          {
+            "hint": "US money threat ends",
+            "bullet": "US money threat ends → Prime Minister Anthony Eden then teamed up with Israel and France in secret to invade Port Said without"
+          },
+          {
+            "hint": "The Impact of",
+            "bullet": "The Impact of → Angry US President Dwight Eisenhower held back vital loans needed to save the falling pound."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 4",
+            "bullet": "Kwame Nkrumah Wins Freedom in Ghana → How did Kwame Nkrumah win independence for Ghana in 1957?"
+          },
+          {
+            "hint": "AQA KT 4.1",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why The Impact of the 1956 Suez Crisis happened AND its lasting impact.",
+        "prose_hash": "f68b6fbb65",
+        "prose_fp": "7d8841ea",
+        "question_hash": "c71767ea76"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Positive Action strikes &",
+            "bullet": "Positive Action strikes & → After India and Suez, Prime Minister Harold Macmillan accepted a rising Wind of Change blowing across Africa."
+          },
+          {
+            "hint": "1951 prison election sweep",
+            "bullet": "1951 prison election sweep → In the Gold Coast, London-trained leader Kwame Nkrumah rallied teachers, market women, and dockers behind his slogan \"Self-Government"
+          },
+          {
+            "hint": "1957 free Ghana beacon",
+            "bullet": "1957 free Ghana beacon → His peaceful 1950 Positive Action strikes stalled colonial trade."
+          },
+          {
+            "hint": "Kwame Nkrumah and",
+            "bullet": "Kwame Nkrumah and → Jailed by British governors, Nkrumah won a huge 1951 prison-cell vote sweep."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 5",
+            "bullet": "Jomo Kenyatta and Kenya → Why did Kenya achieve independence under Jomo Kenyatta in 1963?"
+          },
+          {
+            "hint": "AQA KT 4.1",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Kwame Nkrumah and Independence in Ghana happened AND its lasting impact.",
+        "prose_hash": "762f539db9",
+        "prose_fp": "359640e3",
+        "question_hash": "8e515fd25e"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "White Highlands & Mau",
+            "bullet": "White Highlands & Mau → Exit proved far bloodier inside settler-ruled East Africa."
+          },
+          {
+            "hint": "Harsh British camps outcry",
+            "bullet": "Harsh British camps outcry → Across Kenya’s rich White Highlands, British planters farmed prime soil stripped from Kikuyu homes, sparking the fierce 1952–60"
+          },
+          {
+            "hint": "1963 Kenyatta leads free",
+            "bullet": "1963 Kenyatta leads free → Britain built harsh prison camps holding Kikuyu villagers while jailing spokesman Jomo Kenyatta ."
+          },
+          {
+            "hint": "Jomo Kenyatta and",
+            "bullet": "Jomo Kenyatta and → Yet rising war costs and camp scandals angered British voters right after Suez."
+          }
+        ],
+        "context": [
+          {
+            "hint": "AQA 2A Factor Link",
+            "bullet": "Weigh War, Religion, Government, Economic Resources, Tech, Ideas & Individuals"
+          },
+          {
+            "hint": "AQA KT 4.1",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Jomo Kenyatta and Kenyan Independence happened AND its lasting impact.",
+        "prose_hash": "c6160900ec",
+        "prose_fp": "9076c46f",
+        "question_hash": "0cb948a1ce"
+      }
+    ],
+    "lesson_14": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "1948 British Nationality Act",
+            "bullet": "1948 British Nationality Act → Facing bombed towns and deep worker shortages in 1948, Britain passed the British Nationality Act ."
+          },
+          {
+            "hint": "NHS & bus worker",
+            "bullet": "NHS & bus worker → It confirmed 800 million Commonwealth people held full right to live and work in Britain."
+          },
+          {
+            "hint": "492 Windrush passengers Tilbury",
+            "bullet": "492 Windrush passengers Tilbury → The new NHS , London buses, and British Rail recruited staff directly across Jamaica, Barbados, and Trinidad."
+          },
+          {
+            "hint": "1948 Windrush and",
+            "bullet": "1948 Windrush and → On 22 June 1948, ‘Windrush’ and the Caribbean migrants became a lasting landmark when 492 passengers docked aboard"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 2",
+            "bullet": "Colour Bar and Claudia Jones → How did Claudia Jones respond to racism and the 1958 Notting Hill riots?"
+          },
+          {
+            "hint": "AQA KT 4.2",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why 1948 Windrush and Post-War Labour Call happened AND its lasting impact.",
+        "prose_hash": "55f1afcb1d",
+        "prose_fp": "93a8c3c0",
+        "question_hash": "547d2ac1f8"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Housing colour bar signs",
+            "bullet": "Housing colour bar signs → Warm job adverts clashed harshly with daily street racism."
+          },
+          {
+            "hint": "1958 Gazette newspaper",
+            "bullet": "1958 Gazette newspaper → Caribbean nurses and engineers saw \"colour bar\" signs reading \"No Blacks, No Irish, No Dogs\" on guest-house windows."
+          },
+          {
+            "hint": "1959 Caribbean Carnival",
+            "bullet": "1959 Caribbean Carnival → Anger boiled into white mob violence during the 1958 Notting Hill riots ."
+          },
+          {
+            "hint": "Colour Bar and",
+            "bullet": "Colour Bar and → Fighting back with pride, Trinidad-born writer Claudia Jones founded Britain’s first major Black newspaper, the West Indian Gazette"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 3",
+            "bullet": "Bristol Boycott and Race Laws → Why was the 1963 Bristol Bus Boycott crucial for civil rights in Britain?"
+          },
+          {
+            "hint": "AQA KT 4.2",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Colour Bar and Claudia Jones in Britain happened AND its lasting impact.",
+        "prose_hash": "193bcf8ec5",
+        "prose_fp": "7bc3111a",
+        "question_hash": "fbcacd5175"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Bristol bus colour bar",
+            "bullet": "Bristol bus colour bar → Facing rising public prejudice, MPs narrowed open Commonwealth entry through the 1962, 1968, and 1971 Commonwealth Immigrants Acts"
+          },
+          {
+            "hint": "1962–71 immigration curbs",
+            "bullet": "1962–71 immigration curbs → New rules imposed work vouchers and parent-born ancestry tests."
+          },
+          {
+            "hint": "1965 Race Relations Act",
+            "bullet": "1965 Race Relations Act → At the same time, local campaigners fought workplace racism head-on."
+          },
+          {
+            "hint": "Bristol Bus Boycott",
+            "bullet": "Bristol Bus Boycott → When Bristol’s bus firm refused Black or Asian crews in 1963, Paul Stephenson and local campaigners ran the"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 4",
+            "bullet": "South Asians & Idi Amin’s Uganda → Why did South Asians migrate from India, Pakistan, and Amin’s Uganda?"
+          },
+          {
+            "hint": "AQA KT 4.2",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Bristol Bus Boycott and Immigration Curbs happened AND its lasting impact.",
+        "prose_hash": "99ed939387",
+        "prose_fp": "8d6b5ec3",
+        "question_hash": "066042ca80"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Mill & motor works",
+            "bullet": "Mill & motor works → Alongside Caribbean settlers came vital migration from Asia and Africa ."
+          },
+          {
+            "hint": "1972 Idi Amin expels",
+            "bullet": "1972 Idi Amin expels → During the 1950s–60s, families from India , Pakistan, and Bangladesh filled night shifts in Yorkshire woollen mills, Coventry"
+          },
+          {
+            "hint": "28,000 rebuild Leicester",
+            "bullet": "28,000 rebuild Leicester → Then in August 1972 came an urgent crisis driven by the role of Idi Amin in Uganda ."
+          },
+          {
+            "hint": "Migration from Asia",
+            "bullet": "Migration from Asia → Military ruler Idi Amin gave 80,000 Ugandan Asians—mainly grandchildren of Uganda Railway workers holding UK passports—just ninety days"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 5",
+            "bullet": "Jayaben Desai and Equal Status → How did Jayaben Desai’s Grunwick strike show migrant impact on British rights?"
+          },
+          {
+            "hint": "AQA KT 4.2",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Migration from Asia and Idi Amin in Uganda happened AND its lasting impact.",
+        "prose_hash": "b7fa4b8d6b",
+        "prose_fp": "1b43c6a4",
+        "question_hash": "a9d41f9085"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "1976–78 Grunwick strike",
+            "bullet": "1976–78 Grunwick strike → Even after politician Enoch Powell’s divisive 1968 \"Rivers of Blood\" speech, migrants stood firm for equal rights."
+          },
+          {
+            "hint": "Union support in London",
+            "bullet": "Union support in London → From 1976 to 1978, tiny Gujarati mother Jayaben Desai led mostly South Asian women out on strike at"
+          },
+          {
+            "hint": "1976 Race Relations Act",
+            "bullet": "1976 Race Relations Act → British postmen and miners joined her picket lines in strong support."
+          },
+          {
+            "hint": "Grunwick, Rights and",
+            "bullet": "Grunwick, Rights and → Backed by stronger 1968 and 1976 Race Relations laws banning housing and job bias, Commonwealth citizens reshaped British"
+          }
+        ],
+        "context": [
+          {
+            "hint": "AQA 2A Factor Link",
+            "bullet": "Weigh War, Religion, Government, Economic Resources, Tech, Ideas & Individuals"
+          },
+          {
+            "hint": "AQA KT 4.2",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Grunwick, Rights and British Identity happened AND its lasting impact.",
+        "prose_hash": "04c5430795",
+        "prose_fp": "7f5a7955",
+        "question_hash": "c1b733567b"
+      }
+    ],
+    "lesson_15": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "1949 India Republic rule",
+            "bullet": "1949 India Republic rule → To keep trade, goodwill, and shared law alive, Britain reshaped its empire via the 1949 London Declaration ."
+          },
+          {
+            "hint": "Equal voluntary 56-state club",
+            "bullet": "Equal voluntary 56-state club → By letting India stay as a free state without swearing oaths to the Crown, Britain launched the Commonwealth"
+          },
+          {
+            "hint": "Shared law, English &",
+            "bullet": "Shared law, English & → Guided politely by Queen Elizabeth II and backed from Marlborough House, the Commonwealth linked 56 nations."
+          },
+          {
+            "hint": "From British Empire",
+            "bullet": "From British Empire → Shared law, student grants, trade ties, and four-yearly Commonwealth Games bound a third of Earth’s folk calmly together."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 2",
+            "bullet": "Apartheid Disputes and Post-Colonial Voice → How did African and Asian members challenge Britain inside the Commonwealth?"
+          },
+          {
+            "hint": "AQA KT 4.3",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why From British Empire to Modern Commonwealth happened AND its lasting impact.",
+        "prose_hash": "d6d0ea8f57",
+        "prose_fp": "d105d954",
+        "question_hash": "a4c61e312d"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "1961 South Africa leaves",
+            "bullet": "1961 South Africa leaves → Far from passive partners, former colonies pushed London fast toward racial justice."
+          },
+          {
+            "hint": "1980 Zimbabwe freedom",
+            "bullet": "1980 Zimbabwe freedom → Led by African and Asian voices like Nehru and Nkrumah, members forced racist apartheid South Africa out in"
+          },
+          {
+            "hint": "Clashes with Thatcher on",
+            "bullet": "Clashes with Thatcher on → By the 1980s, fierce rows broke out when Prime Minister Margaret Thatcher opposed strict trade bans on South"
+          },
+          {
+            "hint": "Apartheid, Sanctions and",
+            "bullet": "Apartheid, Sanctions and → Threats of Games boycotts proved new Commonwealth states held real political clout over London."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 3",
+            "bullet": "Argentina Invades Falklands → Why did Margaret Thatcher send a Task Force to the Falklands in 1982?"
+          },
+          {
+            "hint": "AQA KT 4.3",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Apartheid, Sanctions and Commonwealth Voice happened AND its lasting impact.",
+        "prose_hash": "4a3c6d7d46",
+        "prose_fp": "0df803b9",
+        "question_hash": "1be5226203"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Galtieri invades British islands",
+            "bullet": "Galtieri invades British islands → Still, Britain’s old naval habits shocked the world in April 1982 when Argentina’s military junta under General Galtieri"
+          },
+          {
+            "hint": "1,800 islanders’ wishes",
+            "bullet": "1,800 islanders’ wishes → Home to 1,800 British sheep farmers wishing to stay British, the bleak islands were a tiny UK Overseas"
+          },
+          {
+            "hint": "8,000-mile Task Force sent",
+            "bullet": "8,000-mile Task Force sent → Deeply unloved at home amidst three million jobless and 1981 riots, Prime Minister Margaret Thatcher rejected weak deals."
+          },
+          {
+            "hint": "1982 Falklands Invasion",
+            "bullet": "1982 Falklands Invasion → She quickly sent a 28,000-strong naval Task Force south in the Falklands War ."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 4",
+            "bullet": "High-Cost Victory at Sea and Stanley → How did Britain recapture the Falklands and at what human cost?"
+          },
+          {
+            "hint": "AQA KT 4.3",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why 1982 Falklands Invasion Crisis happened AND its lasting impact.",
+        "prose_hash": "99f06e89ae",
+        "prose_fp": "10aa8974",
+        "question_hash": "941dda57f6"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Belgrano & Exocet ship",
+            "bullet": "Belgrano & Exocet ship → Ten fierce weeks of sea and land combat followed across the Falklands ."
+          },
+          {
+            "hint": "Marines yomp across peat",
+            "bullet": "Marines yomp across peat → Submarine HMS Conqueror sank the cruiser General Belgrano outside the war zone, killing 323 sailors."
+          },
+          {
+            "hint": "255 British & 649",
+            "bullet": "255 British & 649 → Soon after, Argentine Exocet missiles sank HMS Sheffield and HMS Coventry in San Carlos Water."
+          },
+          {
+            "hint": "San Carlos, Stanley",
+            "bullet": "San Carlos, Stanley → Landing ashore, Royal Marines and Para troops \"yomped\" 50 miles across freezing peat bogs in wintry gales."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 5",
+            "bullet": "1983 Election Bounce and 1997 Handover → What did the Falklands War and 1997 Hong Kong handover reveal about Britain?"
+          },
+          {
+            "hint": "AQA KT 4.3",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why San Carlos, Stanley and Military Cost happened AND its lasting impact.",
+        "prose_hash": "81d674aecb",
+        "prose_fp": "592cadac",
+        "question_hash": "049fe72df7"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "1983 Thatcher win &",
+            "bullet": "1983 Thatcher win & → Victory swept Margaret Thatcher to a huge 1983 vote win as papers boasted Britain had cured the 1956"
+          },
+          {
+            "hint": "1997 Hong Kong handed",
+            "bullet": "1997 Hong Kong handed → Crowds cheered freeing small islands from junta attack, while critics saw costly \"Fortress Falklands\" forts echo fading imperial"
+          },
+          {
+            "hint": "Multicultural home legacy",
+            "bullet": "Multicultural home legacy → Fifteen years later, lowering the British flag over Hong Kong in July 1997 closed the final major colonial"
+          },
+          {
+            "hint": "Falklands Legacy and",
+            "bullet": "Falklands Legacy and → Today, empire’s truest legacy of Empire lives inside Commonwealth ties and multicultural streets like Brixton and Leicester at"
+          }
+        ],
+        "context": [
+          {
+            "hint": "AQA 2A Factor Link",
+            "bullet": "Weigh War, Religion, Government, Economic Resources, Tech, Ideas & Individuals"
+          },
+          {
+            "hint": "AQA KT 4.3",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Falklands Legacy and Post-Imperial Britain happened AND its lasting impact.",
+        "prose_hash": "1b6d28aa22",
+        "prose_fp": "5c205df1",
+        "question_hash": "93013cbcd1"
+      }
+    ],
+    "lesson_16": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "1947 Polish Resettlement",
+            "bullet": "1947 Polish Resettlement → Even before joining Europe formally, war pushed mainland refugees into British towns."
+          },
+          {
+            "hint": "Slow growth & Suez",
+            "bullet": "Slow growth & Suez → Britain took 250,000 Belgian WWI refugees, 10,000 Kindertransport Jewish children, and 150,000 Polish soldiers under the 1947 Polish"
+          },
+          {
+            "hint": "1973 Heath joins EEC",
+            "bullet": "1973 Heath joins EEC → Still, Winston Churchill thought Britain belonged outside France and Germany’s 1957 Common Market."
+          },
+          {
+            "hint": "From World War",
+            "bullet": "From World War → Yet slow 1950s–60s growth, lost colonies, and 1956 Suez shifted views fast."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 2",
+            "bullet": "Fall of Berlin Wall and Maastricht EU → How did the end of the Cold War reshape the European Union?"
+          },
+          {
+            "hint": "AQA KT 4.4",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why From World War Poles to Joining the EEC happened AND its lasting impact.",
+        "prose_hash": "bdd4997b16",
+        "prose_fp": "49b1493c",
+        "question_hash": "7ca557831b"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "1989 Berlin Wall falls",
+            "bullet": "1989 Berlin Wall falls → Britain’s relationship with Europe and its impact changed rapidly with the end of the Cold War."
+          },
+          {
+            "hint": "1992 Maastricht creates EU",
+            "bullet": "1992 Maastricht creates EU → As the Berlin Wall fell and Soviet rule collapsed across Poland, Hungary, and Lithuania, the 1992 Maastricht Treaty"
+          },
+          {
+            "hint": "2004 eight Eastern states",
+            "bullet": "2004 eight Eastern states → Britain pushed hard to welcome former communist nations to seal European peace and gain big new export markets."
+          },
+          {
+            "hint": "End of the",
+            "bullet": "End of the → When eight Eastern states joined in May 2004, Tony Blair’s government put zero temporary entry curbs on incoming"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 3",
+            "bullet": "Post-2004 European Workers in Britain → What impact did post-2004 Eastern European migration have on Britain?"
+          },
+          {
+            "hint": "AQA KT 4.4",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why End of the Cold War and EU Enlargement happened AND its lasting impact.",
+        "prose_hash": "523c31599d",
+        "prose_fp": "b52f681e",
+        "question_hash": "c555d4334e"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Blair skips 7-year curb",
+            "bullet": "Blair skips 7-year curb → Large-scale European and non-European migration soon reshaped daily towns."
+          },
+          {
+            "hint": "Polish skills aid farms",
+            "bullet": "Polish skills aid farms → Over one million Eastern EU citizens, mainly from Poland, Lithuania, and later Romania, settled across Britain."
+          },
+          {
+            "hint": "Boston school & GP",
+            "bullet": "Boston school & GP → They harvested Lincolnshire crops, staffed NHS wards, ran building trades, and paid billions in taxes, making Polish Britain’s"
+          },
+          {
+            "hint": "European Migration After",
+            "bullet": "European Migration After → High streets saw lively European shops and low joblessness."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 4",
+            "bullet": "Non-European Migrants and Global Crisis → How did non-European migration and refugee crises continue alongside EU ties?"
+          },
+          {
+            "hint": "AQA KT 4.4",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why European Migration After 2004 happened AND its lasting impact.",
+        "prose_hash": "9a2d24fa72",
+        "prose_fp": "704af508",
+        "question_hash": "df8da9cac0"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Indian IT & Filipino",
+            "bullet": "Indian IT & Filipino → Meanwhile, Britain remained tied tightly to nations outside Europe through continuous non-European migration ."
+          },
+          {
+            "hint": "Iraq/Syria asylum seekers",
+            "bullet": "Iraq/Syria asylum seekers → Post-1971 curbs flexed whenever UK skill gaps opened."
+          },
+          {
+            "hint": "Multicultural civic Britain",
+            "bullet": "Multicultural civic Britain → Indian tech engineers, Filipino nurses, Nigerian doctors, and Chinese students kept non-EU arrivals often higher than European numbers"
+          },
+          {
+            "hint": "Non-European Migration and",
+            "bullet": "Non-European Migration and → At the same time, wars in Bosnia, Iraq, Afghanistan, Syria, and Sudan drove thousands of asylum seekers across"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next Stage 5",
+            "bullet": "The 2016 Brexit Pivot and Full Arc → Why did Britain vote to leave the EU in 2016 after 43 years of membership?"
+          },
+          {
+            "hint": "AQA KT 4.4",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why Non-European Migration and Asylum Debates happened AND its lasting impact.",
+        "prose_hash": "eac9b94c64",
+        "prose_fp": "32b16d19",
+        "question_hash": "ffaf9999fe"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Sovereignty & EU law",
+            "bullet": "Sovereignty & EU law → Growing friction over Brussels laws, lost Westminster sovereignty, and high migration culminated in June 2016."
+          },
+          {
+            "hint": "Free movement border fears",
+            "bullet": "Free movement border fears → By a narrow 51.9% vote, Britain chose Brexit and formally left the EU in January 2020."
+          },
+          {
+            "hint": "51.9% Brexit split in",
+            "bullet": "51.9% Brexit split in → Leavers hailed reclaiming border control and global trade, while Remainers warned of export friction and NHS staff losses."
+          },
+          {
+            "hint": "The 2016 Brexit",
+            "bullet": "The 2016 Brexit → From Viking longships and Norman dukes through Atlantic sugar, Victoria’s Raj, and Windrush to Brexit, Britain’s island story"
+          }
+        ],
+        "context": [
+          {
+            "hint": "AQA 2A Factor Link",
+            "bullet": "Weigh War, Religion, Government, Economic Resources, Tech, Ideas & Individuals"
+          },
+          {
+            "hint": "AQA KT 4.4",
+            "bullet": "Use exact names and dates for Level 4 Paper 2A marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL FACTOR",
+            "stem": "Driven by ____________, Britain or migrants responded because"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________ and ____________, this shift mattered most when"
+          },
+          {
+            "badge": "LONG-TERM IMPACT",
+            "stem": "Consequently, ____________ left a lasting mark across Britain by"
+          }
+        ],
+        "watch_out": "Explain both why The 2016 Brexit Referendum and Century-Long Arc happened AND its lasting impact.",
+        "prose_hash": "2da9a492af",
+        "prose_fp": "dab4a589",
+        "question_hash": "ff0ce6cac3"
+      }
+    ]
+  }
+}

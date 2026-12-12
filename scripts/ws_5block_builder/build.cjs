@@ -199,7 +199,7 @@ const water_and_sanitation = {
 
 // Write output
 const fileContent = `/**
- * History Revision Hub — Master 5-Block Decimal Curriculum
+ * HistoryStep — Master 5-Block Decimal Curriculum
  * Key Stage 3 Year 7 • Water & Sanitation Through Time
  * 
  * Commercial Neutrality: 100% Institutional-neutral.

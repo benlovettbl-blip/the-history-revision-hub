@@ -234,7 +234,7 @@ function renderKs2RectoTasksPage(lesson, wCfg, pageNum) {
 function buildSpineWorkbookHtml(spec, unitData) {
   const lessons = unitData.lessons || [];
   const heroB64 = getBase64Image(spec.cover.imagePath);
-  const hubQrSvg = generateQrSvg(`https://historyrevisionhub.co.uk/?view=lessons&unit=${spec.unitId}`);
+  const hubQrSvg = generateQrSvg(`https://historystep.co.uk/?view=lessons&unit=${spec.unitId}`);
 
   const pageRefs = ['pp. 2–3', 'pp. 4–5', 'pp. 6–7', 'pp. 10–11', 'pp. 12–13', 'pp. 14–15'];
   const plcRowsHtml = lessons
@@ -685,7 +685,7 @@ function buildSpineWorkbookHtml(spec, unitData) {
         </table>
       </div>
 
-      ${renderFooterStrip(1, 'The History Revision Hub • Independent Primary & KS3-Bridge Curriculum Publication')}
+      ${renderFooterStrip(1, 'HistoryStep • Independent Primary & KS3-Bridge Curriculum Publication')}
     </div>
   </div>
 `;
@@ -726,7 +726,7 @@ function buildSpineWorkbookHtml(spec, unitData) {
     keyStageBadge: 'KEY STAGE 2 HISTORY &bull; YEARS 3–6',
     pagePadding: '9mm 11mm 8.5mm 11mm',
     checkpoints: spec.checkpoints,
-    footerQuip: `The History Revision Hub • ${spec.docTitle} Structured Spine Workbook • Independent Curriculum Resource`,
+    footerQuip: `HistoryStep • ${spec.docTitle} Structured Spine Workbook • Independent Curriculum Resource`,
     renderFooterStrip: (p, q, t) => renderFooterStrip(p, q, t),
   });
 

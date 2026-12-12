@@ -33,11 +33,11 @@ async function runTest(name, fn) {
 }
 
 function makeMockRequest(method, body, ip = '10.0.0.1') {
-  return new Request('https://historyrevisionhub.co.uk/api/coach_feedback', {
+  return new Request('https://historystep.co.uk/api/coach_feedback', {
     method,
     headers: {
       'Content-Type': 'application/json',
-      Origin: 'https://historyrevisionhub.co.uk',
+      Origin: 'https://historystep.co.uk',
       'CF-Connecting-IP': ip,
     },
     body: body !== undefined ? JSON.stringify(body) : undefined,

@@ -3,7 +3,7 @@
  * Gold Standard v3 — Official History Escape Room & Ministerial Crisis Edition
  *
  * Features:
- *   - Unified History Revision Hub Escape Room Brand Bar & Cover Launchpad
+ *   - Unified HistoryStep Escape Room Brand Bar & Cover Launchpad
  *   - 2-Scene Voiced Atmospheric 1918–1929 Cinematic Opening (`weimar_pro_1..2`)
  *   - 5 Era-Verified Archival Source Plates with Interactive 2.4× Brass Magnifying Loupe
  *   - Explicit "What To Do & Why" Task Directive Banners + Grounded 5-Record Cabinet Case File
@@ -27,7 +27,7 @@ import {
 const WEIMAR_PROLOGUE = [
   {
     voClip: 'weimar_pro_1',
-    credit: 'THE HISTORY REVISION HUB PRESENTS • BERLIN, NOVEMBER 1918',
+    credit: 'HISTORYSTEP PRESENTS • BERLIN, NOVEMBER 1918',
     heading: 'Birth of a Fragile Republic',
     img: '/images/upgraded/gcse-p3/weimar_l01_banner_berlin_revolution_1918.jpg',
     alt: 'November 1918 Berlin street crowd carrying banner supporting the Ebert-Scheidemann government',
@@ -1034,8 +1034,8 @@ export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
 
     return renderAtmosphericCinemaHTML({
       topLeftLabel: isEnding
-        ? 'THE HISTORY REVISION HUB • WEIMAR FINALE CINEMA (JANUARY 1933)'
-        : 'THE HISTORY REVISION HUB • WEIMAR ARCHIVE CINEMA (1918–1929)',
+        ? 'HISTORYSTEP • WEIMAR FINALE CINEMA (JANUARY 1933)'
+        : 'HISTORYSTEP • WEIMAR ARCHIVE CINEMA (1918–1929)',
       topRightLabel: `SCENE ${cinemaIdx + 1} OF ${slides.length} • 🎙️ STUDIO VOICEOVER`,
       slideIndex: cinemaIdx,
       totalSlides: slides.length,

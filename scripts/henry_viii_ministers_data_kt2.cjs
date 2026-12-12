@@ -224,7 +224,7 @@ const KT2_LESSONS = [
         caption:
           'Reference Map: Key power centres of Cromwell’s Reformation Parliament at Westminster, Cranmer’s Canterbury see, and state trials at the Tower (Hub Cartographic IP / Natural Earth).',
         provenance:
-          'The History Revision Hub Cartographic Studio, Era 2 GIS Atlas (1529–40).',
+          'HistoryStep Cartographic Studio, Era 2 GIS Atlas (1529–40).',
         question_badge: 'Geographic Context',
         question:
           'Why did Archbishop Cranmer hold the May 1533 annulment court quietly at Dunstable Priory rather than in central London (Pin 1 on Source B)?',
@@ -1585,7 +1585,7 @@ const KT2_LESSONS = [
         caption:
           'Reference Map: Following the Break with Rome, Cromwell’s 1539–40 Duchy of Cleves alliance across the North Sea, English Calais, Rochester, and Tower Hill (Hub Cartographic IP / Natural Earth).',
         provenance:
-          'The History Revision Hub Cartographic Studio, Era 2 GIS Atlas (1529–40).',
+          'HistoryStep Cartographic Studio, Era 2 GIS Atlas (1529–40).',
         question_badge: 'Strategic Analysis',
         question:
           'Using Source D, explain why both Cleves (Pin 4) and English Calais mattered in Cromwell’s 1540 downfall.',

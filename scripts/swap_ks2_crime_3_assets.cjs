@@ -16,7 +16,7 @@ const PUB_DIR = path.join(ROOT, 'public', 'units', 'ks2_crime_and_punishment', '
 const UNIT_DIR = path.join(ROOT, 'units', 'ks2_crime_and_punishment', 'assets');
 const MANIFEST_PATH = path.join(ROOT, 'scripts', 'ks2_crime_verified_assets.json');
 
-const UA = 'TheHistoryRevisionHub/1.0 (https://historyrevisionhub.co.uk; contact@historyrevisionhub.co.uk)';
+const UA = 'TheHistoryRevisionHub/1.0 (https://historystep.co.uk; contact@historystep.co.uk)';
 
 function getJson(url) {
   return new Promise((resolve, reject) => {

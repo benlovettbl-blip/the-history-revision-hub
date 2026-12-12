@@ -183,7 +183,7 @@ async function loadUnitManifest(unitId, request, env, customLoader = null) {
   const relPath = `/data/viva_manifests/${unitId}.json`;
   const reqUrl = new URL(request.url);
   const origin = reqUrl.hostname.endsWith('.workers.dev')
-    ? 'https://historyrevisionhub.co.uk'
+    ? 'https://historystep.co.uk'
     : reqUrl.origin;
   const targetUrl = new URL(relPath, origin);
   if (env?.ASSETS && typeof env.ASSETS.fetch === 'function') {

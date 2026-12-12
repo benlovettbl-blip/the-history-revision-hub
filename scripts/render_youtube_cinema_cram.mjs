@@ -2,7 +2,7 @@
 /**
  * scripts/render_youtube_cinema_cram.mjs <unit_id> [options]
  *
- * High-Retention v2 Cinema Cram Compiler for The History Revision Hub.
+ * High-Retention v2 Cinema Cram Compiler for HistoryStep.
  * Operationalizes the 68-source Deep Research Retention Blueprint
  * (.agents/deep_research_youtube_retention_pitch.md):
  *   - 00:00 Cold Open (zero dead opening title card — instant visual + voice match)
@@ -63,8 +63,8 @@ const SEO = SEO_MAP[UNIT_ID] || {
   boardBadge: 'GCSE HISTORY REVISION',
   titleSuffix: 'GCSE History',
   playlist: `GCSE History: ${UNIT_ID}`,
-  unitUrl: 'https://historyrevisionhub.co.uk/',
-  hashtags: '#GCSEHistory #HistoryRevision #TheHistoryRevisionHub',
+  unitUrl: 'https://historystep.co.uk/',
+  hashtags: '#GCSEHistory #HistoryRevision #HistoryStep',
   examCodes: 'UK GCSE History',
 };
 const RIGHTS_DB = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts', 'master_rights_database.json'), 'utf8'));
@@ -469,7 +469,7 @@ async function renderActiveRecallAnswer({ seqIdx, answer, feedback, outPath }) {
     ${ansSvg}
     <rect x="260" y="568" width="1400" height="3" fill="#34d399" fill-opacity="0.45"/>
     ${fbSvg}
-    <text x="960" y="910" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#6ee7b7">Full 20-question quizzes &amp; workbooks at historyrevisionhub.co.uk</text>
+    <text x="960" y="910" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#6ee7b7">Full 20-question quizzes &amp; workbooks at historystep.co.uk</text>
   </svg>`;
   await sharp(Buffer.from(svg)).png({ compressionLevel: 6 }).toFile(outPath);
 }
@@ -487,10 +487,10 @@ async function renderEndCard16x9({ ctaSubtitle, outPath }) {
     <rect width="1920" height="1080" fill="url(#ecBg)"/>
     <rect x="120" y="90" width="1680" height="900" rx="30" fill="#0f172a" fill-opacity="0.88" stroke="#fbbf24" stroke-width="4"/>
     ${crestMarkup(888, 136, 0.72)}
-    <text x="960" y="344" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="58" font-weight="700" fill="#ffffff">The History Revision Hub</text>
+    <text x="960" y="344" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="58" font-weight="700" fill="#ffffff">HistoryStep</text>
     <text x="960" y="402" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="600" fill="#e2e8f0">${escXml(ctaSubtitle)}</text>
     <rect x="640" y="434" width="640" height="74" rx="37" fill="#fbbf24"/>
-    <text x="960" y="483" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="800" fill="#0f172a">historyrevisionhub.co.uk</text>
+    <text x="960" y="483" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="800" fill="#0f172a">historystep.co.uk</text>
     <rect x="230" y="564" width="600" height="320" rx="22" fill="#1e293b" fill-opacity="0.45" stroke="#fbbf24" stroke-width="2.5" stroke-dasharray="14 10" stroke-opacity="0.65"/>
     <text x="530" y="716" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" letter-spacing="2" fill="#fde68a">NEXT IN THIS COURSE</text>
     <text x="530" y="756" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="500" fill="#94a3b8">Continue your 2027 GCSE revision</text>
@@ -550,7 +550,7 @@ async function renderCramThumbnail({ thumbImgPath, headlineTop, headlineBottom, 
     </g>
     <rect x="64" y="438" width="540" height="62" rx="31" fill="#fbbf24"/>
     <text x="334" y="479" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="800" fill="#0f172a">${escXml(durationPill)}</text>
-    <text x="64" y="646" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#e2e8f0">THE HISTORY REVISION HUB  •  <tspan fill="#fbbf24">historyrevisionhub.co.uk</tspan></text>
+    <text x="64" y="646" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#e2e8f0">HISTORYSTEP  •  <tspan fill="#fbbf24">historystep.co.uk</tspan></text>
     <rect x="${frameLeft - 4}" y="${frameTop - 4}" width="${frameW + 8}" height="${frameH + 8}" rx="16" fill="#070b14" stroke="#fbbf24" stroke-width="4"/>
   </svg>`;
 

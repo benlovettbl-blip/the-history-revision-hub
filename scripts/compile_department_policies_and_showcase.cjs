@@ -1,5 +1,5 @@
 /**
- * History Revision Hub — Department Policies & Open Evening Showcase Compiler
+ * HistoryStep — Department Policies & Open Evening Showcase Compiler
  *
  * Compiles & verifies:
  *  1. public/marking_policy_v2.html -> public/pdfs/history_marking_and_feedback_policy_v2.pdf (4p A4 Portrait)
@@ -29,13 +29,13 @@ const SCREENSHOT_DIR = path.join(ROOT_DIR, 'temp_qa_screenshots', 'policies_show
 function buildMarkingPolicyHtml(defaultSchool) {
   const pageHeader = (partLabel, pageNum, totalPages) => `
     <div class="ed-masthead" data-department-name="${escapeHtml(defaultSchool)}">
-      <span class="ed-masthead-brand">THE HISTORY REVISION HUB &bull; <span class="school-brand-target">${escapeHtml(defaultSchool)}</span></span>
+      <span class="ed-masthead-brand">HISTORYSTEP &bull; <span class="school-brand-target">${escapeHtml(defaultSchool)}</span></span>
       <span class="ed-masthead-meta">Marking Policy v2 &bull; ${partLabel}</span>
     </div>`;
 
   const pageFooter = (pageNum, totalPages) => `
     <div class="ed-footer">
-      <span>The History Revision Hub &bull; Marking &amp; Formative Feedback Policy (v2)</span>
+      <span>HistoryStep &bull; Marking &amp; Formative Feedback Policy (v2)</span>
       <span>Strict Institutional Neutrality &bull; <span class="ed-page-pill">Page ${pageNum} of ${totalPages}</span></span>
     </div>`;
 
@@ -114,7 +114,7 @@ function buildMarkingPolicyHtml(defaultSchool) {
       </div>
 
       <div style="border-top: 1px solid #cbd5e1; padding-top: 8px; display: flex; justify-content: space-between; align-items: center; font-size: 7.4pt; color: #475569; font-weight: 700;">
-        <span>THE HISTORY REVISION HUB &bull; CURRICULAR PILLAR STANDARD</span>
+        <span>HISTORYSTEP &bull; CURRICULAR PILLAR STANDARD</span>
         <span>STRICT INSTITUTIONAL NEUTRALITY &bull; PAGE 1 OF 4</span>
       </div>
     </div>

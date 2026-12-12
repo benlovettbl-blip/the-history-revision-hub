@@ -1647,7 +1647,7 @@ function compileMedievalWorkbook() {
                 "focus": "Synoptic Medieval History Assessment & Vocabulary Mastery"
           }
     ],
-    footerQuip: "The History Revision Hub • KS3 Medieval England Pupil Workbook • Independent Curriculum Resource",
+    footerQuip: "HistoryStep • KS3 Medieval England Pupil Workbook • Independent Curriculum Resource",
     renderFooterStrip,
   });
 

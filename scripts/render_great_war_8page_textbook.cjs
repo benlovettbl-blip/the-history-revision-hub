@@ -14,7 +14,7 @@
  * - Page 8: Master 25-Question Knowledge Retrieval Quiz Back Cover (Partner Quiz / Solo Practice)
  * - Dynamic Auto-Balancing Typography: Automatically calibrates font-size and leading per page
  *   to ensure 0px overflow, positive clearance (>= +25px), and >= 95% space utilization
- * - 100% Institutional Neutrality (strictly "The History Revision Hub", zero school names)
+ * - 100% Institutional Neutrality (strictly "HistoryStep", zero school names)
  */
 
 const fs = require('fs');
@@ -996,7 +996,7 @@ function buildHtml() {
   <!-- PAGE 1: MASTER FRONT COVER -->
   <div class="page cover-page" id="page-1" data-page="1">
     <div class="cover-top-masthead">
-      <div class="cover-series">The History Revision Hub</div>
+      <div class="cover-series">HistoryStep</div>
       <div class="cover-sub-series">Key Stage 3 Disciplinary Classroom Textbook &bull; Year 9 Master Edition</div>
     </div>
     <div class="cover-title-block">
@@ -1071,7 +1071,7 @@ function buildHtml() {
     </div>
 
     <div class="running-footer">
-      <span>The History Revision Hub &bull; Independent Educational Publishing Standard</span>
+      <span>HistoryStep &bull; Independent Educational Publishing Standard</span>
       <span class="page-pill">Page 1</span>
     </div>
   </div>
@@ -1080,7 +1080,7 @@ function buildHtml() {
   <div class="page" id="page-2" data-page="2">
     <div>
       <div class="running-header">
-        <span>THE HISTORY REVISION HUB</span>
+        <span>HISTORYSTEP</span>
         <span class="sub-badge">Master Chronology Spine &bull; 1871&ndash;1914</span>
       </div>
       <div class="spine-header-block">
@@ -1130,7 +1130,7 @@ function buildHtml() {
   <div class="page page-lesson page-lesson-${lessonNum}" id="page-${pageNum}" data-page="${pageNum}">
     <div>
       <div class="running-header">
-        <span>THE HISTORY REVISION HUB &bull; KS3 HISTORY</span>
+        <span>HISTORYSTEP &bull; KS3 HISTORY</span>
         <span class="sub-badge">Enquiry 0${lessonNum} &bull; Page ${pageNum}</span>
       </div>
       <div class="enquiry-banner">
@@ -1167,7 +1167,7 @@ function buildHtml() {
       </div>
     </div>
     <div class="running-footer">
-      <span>The History Revision Hub &bull; Causes of the Great War: 1871&ndash;1914</span>
+      <span>HistoryStep &bull; Causes of the Great War: 1871&ndash;1914</span>
       <span class="page-pill">Page ${pageNum}</span>
     </div>
   </div>

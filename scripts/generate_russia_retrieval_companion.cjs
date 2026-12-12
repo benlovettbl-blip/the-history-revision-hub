@@ -186,7 +186,7 @@ function renderChronologyPage(lessons) {
 }
 
 function renderLessonQuestionPage(lesson, pageNum) {
-  const qrUrl = `https://historyrevisionhub.co.uk/?view=lessons&unit=russia_soviet_union&lesson=${encodeURIComponent(lesson.lessonId)}`;
+  const qrUrl = `https://historystep.co.uk/?view=lessons&unit=russia_soviet_union&lesson=${encodeURIComponent(lesson.lessonId)}`;
   const qrSvg = generateQrSvg(qrUrl);
 
   const questionsHtml = lesson.questions
@@ -404,7 +404,7 @@ function renderFinalReferencePage() {
       </div>
 
       <footer class="page-footer">
-        <div class="footer-left">The History Revision Hub &bull; Russia and the Soviet Union, 1917–41 (Pearson Edexcel 1HI0/30)</div>
+        <div class="footer-left">HistoryStep &bull; Russia and the Soviet Union, 1917–41 (Pearson Edexcel 1HI0/30)</div>
         <div class="footer-right">Page 24 of ${EXPECTED_PAGES}</div>
       </footer>
     </div>`;
@@ -580,7 +580,7 @@ function generateHtml(lessons) {
 <body>
   <div class="a4-page page-container cover-page" id="page-1">
     <div class="cover-top-banner" data-department-name="The History Department">
-      <span class="school-brand-target">The History Department</span> &bull; THE HISTORY REVISION HUB
+      <span class="school-brand-target">The History Department</span> &bull; HISTORYSTEP
     </div>
     <h1 class="cover-title">Russia and the Soviet Union, 1917–41</h1>
     <div class="cover-subtitle">Pearson Edexcel GCSE (9–1) History Paper 3 Option 30 (1HI0/30) &bull; Master Knowledge Retrieval Companion</div>
@@ -610,7 +610,7 @@ function generateHtml(lessons) {
       </table>
     </div>
     <footer class="page-footer">
-      <div class="footer-left">Pearson Edexcel is a trademark of Pearson Education Ltd. The History Revision Hub is an independent publisher.</div>
+      <div class="footer-left">Pearson Edexcel is a trademark of Pearson Education Ltd. HistoryStep is an independent publisher.</div>
       <div class="footer-right">Page 1 of ${EXPECTED_PAGES}</div>
     </footer>
   </div>

@@ -175,7 +175,7 @@ const CATALOG = [
 ];
 
 console.log('================================================================================');
-console.log('🏛️ THE HISTORY REVISION HUB — COMPREHENSIVE TEXTBOOK PUBLISHING AUDIT');
+console.log('🏛️ HISTORYSTEP — COMPREHENSIVE TEXTBOOK PUBLISHING AUDIT');
 console.log('================================================================================\n');
 
 let totalPages = 0;

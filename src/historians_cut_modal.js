@@ -913,7 +913,7 @@ export async function openHistoriansCutCase(
     }
 
     if (typeof document !== 'undefined') {
-      document.title = `${caseObj.title} — The Historian's Cut | The History Revision Hub`;
+      document.title = `${caseObj.title} — The Historian's Cut | HistoryStep`;
     }
 
     if (typeof window !== 'undefined' && window.history) {

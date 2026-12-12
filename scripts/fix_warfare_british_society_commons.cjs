@@ -17,7 +17,7 @@ const sharp = require('sharp');
 const ROOT = path.resolve(__dirname, '..');
 const OUT_DIR = path.join(ROOT, 'public', 'images', 'warfare_british_society');
 const MANIFEST_PATH = path.join(ROOT, 'scripts', 'warfare_british_society_commons_manifest.json');
-const UA = 'TheHistoryRevisionHub/2.0 (https://historyrevisionhub.co.uk; educational archival curation)';
+const UA = 'TheHistoryRevisionHub/2.0 (https://historystep.co.uk; educational archival curation)';
 
 function fetchJson(url) {
   return new Promise((resolve, reject) => {

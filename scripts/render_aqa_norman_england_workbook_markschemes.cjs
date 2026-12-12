@@ -216,7 +216,7 @@ async function run() {
   let innerHtml = `
     <div class="banner" data-department-name="The History Department">
       <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #fcd34d; font-weight: 800;">
-        <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub &bull; Independent Publication (Not Endorsed by AQA)
+        <span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; Independent Publication (Not Endorsed by AQA)
       </div>
       <h1 style="margin: 5px 0 4px 0; font-size: 1.44rem;">Norman England, c1066&ndash;c1100 (AQA 8145/2B/A)</h1>
       <div style="font-size: 0.9rem; color: #f8fafc;">
@@ -271,7 +271,7 @@ async function run() {
   </div>
   ${innerHtml}
   <footer style="margin-top: 22px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.74rem; color: #64748b; text-align: center; line-height: 1.5;">
-    AQA is a registered trademark of AQA Education. The History Revision Hub is an independent educational publisher; not endorsed by AQA.
+    AQA is a registered trademark of AQA Education. HistoryStep is an independent educational publisher; not endorsed by AQA.
   </footer>
 </body>
 </html>`;

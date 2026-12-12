@@ -240,7 +240,7 @@ async function run() {
   let innerHtml = `
     <div class="banner" data-department-name="The History Department">
       <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #fcd34d; font-weight: 800;">
-        <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub Page-Matched Teacher Mark Scheme &amp; Level 4 WAGOLLs
+        <span class="school-brand-target">The History Department</span> &bull; HistoryStep Page-Matched Teacher Mark Scheme &amp; Level 4 WAGOLLs
       </div>
       <h1 style="margin: 5px 0 4px 0; font-size: 1.44rem;">Conflict and Tension in Asia, 1950–1975 (AQA 8145/1B/D)</h1>
       <div style="font-size: 0.9rem; color: #e2e8f0;">
@@ -304,7 +304,7 @@ async function run() {
   </div>
   ${innerHtml}
   <footer style="margin-top: 22px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.74rem; color: #64748b; text-align: center; line-height: 1.5;">
-    Independent Practice Paper &bull; Not endorsed by AQA. AQA is a registered trademark of AQA Education. The History Revision Hub is an independent educational publisher and is not affiliated with, endorsed by, or approved by AQA Education. All practice questions, mark-scheme guidance, and model answers are original works authored by The History Revision Hub.
+    Independent Practice Paper &bull; Not endorsed by AQA. AQA is a registered trademark of AQA Education. HistoryStep is an independent educational publisher and is not affiliated with, endorsed by, or approved by AQA Education. All practice questions, mark-scheme guidance, and model answers are original works authored by HistoryStep.
   </footer>
 </body>
 </html>`;

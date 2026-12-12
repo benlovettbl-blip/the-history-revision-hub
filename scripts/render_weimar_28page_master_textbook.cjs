@@ -17,7 +17,7 @@
  *   * Key Topic 3: Nazi Control and Dictatorship, 1933–1939 (Enquiries 7–9)
  *   * Key Topic 4: Life in Nazi Germany, 1933–1939 (Enquiries 10–12)
  * - Page 28: Master 60-Question Knowledge Retrieval Quiz Back Cover (6 topic cards x 10 questions)
- * - 100% Institutional Neutrality (strictly "The History Revision Hub", zero school names)
+ * - 100% Institutional Neutrality (strictly "HistoryStep", zero school names)
  * - Automated in-browser auto-fit engines:
  *   * autoFitCoverBlurb()
  *   * autoFitCoverEnquiries()
@@ -913,7 +913,7 @@ function generateTextbookHtml(unitData) {
 
           <footer class="page-footer">
             <span class="footer-left">Page ${versoPage} &bull; Weimar and Nazi Germany, 1918–1939</span>
-            <span class="footer-mid">The History Revision Hub &bull; GCSE Master Textbook Standard</span>
+            <span class="footer-mid">HistoryStep &bull; GCSE Master Textbook Standard</span>
             <span class="footer-right">Ref [${versoFirstRef}]–[${versoLastRef}]</span>
           </footer>
         </div>
@@ -941,7 +941,7 @@ function generateTextbookHtml(unitData) {
 
           <footer class="page-footer">
             <span class="footer-left">Ref [${rectoFirstRef}]–[${rectoLastRef}]</span>
-            <span class="footer-mid">The History Revision Hub &bull; GCSE Master Textbook Standard</span>
+            <span class="footer-mid">HistoryStep &bull; GCSE Master Textbook Standard</span>
             <span class="footer-right">Weimar and Nazi Germany, 1918–1939 &bull; Page ${rectoPage}</span>
           </footer>
         </div>
@@ -1839,7 +1839,7 @@ function generateTextbookHtml(unitData) {
   =========================================== -->
   <div class="page front-cover" id="page-1" data-page="1">
     <header class="cover-top-masthead">
-      <span class="masthead-title">THE HISTORY REVISION HUB &bull; MASTER CURRICULUM SERIES</span>
+      <span class="masthead-title">HISTORYSTEP &bull; MASTER CURRICULUM SERIES</span>
       <span class="masthead-badge">KEY STAGE 4 &bull; PEARSON EDEXCEL GCSE OPTION 31</span>
     </header>
 
@@ -1885,7 +1885,7 @@ function generateTextbookHtml(unitData) {
 
     <footer class="cover-footer-meta">
       <span>Page 1 &bull; Master Cover</span>
-      <span>The History Revision Hub &bull; GCSE Master Textbook Standard</span>
+      <span>HistoryStep &bull; GCSE Master Textbook Standard</span>
       <span>Course Specification &amp; Disciplinary Directory &bull; Inside Front Cover (p. 2)</span>
     </footer>
   </div>
@@ -1895,7 +1895,7 @@ function generateTextbookHtml(unitData) {
   =========================================== -->
   <div class="page inside-cover-page" id="page-2" data-page="2">
     <header class="page-running-header">
-      <span class="header-left">THE HISTORY REVISION HUB &bull; MASTER CURRICULUM SERIES</span>
+      <span class="header-left">HISTORYSTEP &bull; MASTER CURRICULUM SERIES</span>
       <span class="header-center">PEARSON EDEXCEL GCSE (9–1) HISTORY &bull; OPTION 31</span>
       <span class="header-right">INSIDE FRONT COVER &bull; PAGE 2</span>
     </header>
@@ -1924,7 +1924,7 @@ function generateTextbookHtml(unitData) {
   =========================================== -->
   <div class="page spine-page" id="page-3" data-page="3">
     <header class="page-running-header">
-      <span class="header-left">THE HISTORY REVISION HUB &bull; MASTER CURRICULUM</span>
+      <span class="header-left">HISTORYSTEP &bull; MASTER CURRICULUM</span>
       <span class="header-center">CHRONOLOGICAL MILESTONE SPINE &bull; 1918–1939</span>
       <span class="header-right">OPTION 31 &bull; PAGE 3</span>
     </header>
@@ -1973,7 +1973,7 @@ function generateTextbookHtml(unitData) {
 
       <footer class="page-footer">
         <span class="footer-left">Page 28 &bull; Master Knowledge Retrieval Quiz</span>
-        <span class="footer-mid">The History Revision Hub &bull; GCSE Master Textbook Standard</span>
+        <span class="footer-mid">HistoryStep &bull; GCSE Master Textbook Standard</span>
         <span class="footer-right">60 Essential Curriculum Questions</span>
       </footer>
     </div>

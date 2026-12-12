@@ -193,7 +193,26 @@ function scanObjectForCharterDrift(prefix, val) {
   }
 }
 
+function collectStringFields(val, prefix, out = []) {
+  if (typeof val === 'string') {
+    out.push({ path: prefix, text: val });
+  } else if (Array.isArray(val)) {
+    val.forEach((v, idx) => collectStringFields(v, `${prefix}[${idx}]`, out));
+  } else if (val && typeof val === 'object') {
+    for (const [k, v] of Object.entries(val)) {
+      if (['image', 'id', 'visualMode', 'voiceKey', 'outFolder', 'scoreFile', 'unitId', 'boardMode', 'lockedBoard'].includes(k)) continue;
+      collectStringFields(v, `${prefix}.${k}`, out);
+    }
+  }
+  return out;
+}
+
 function validateSpecGates(lesson) {
+  const boardMode = lesson.boardMode || 'shared_enquiry';
+  if (!['shared_enquiry', 'single_board'].includes(boardMode)) {
+    throw new Error(`Invalid boardMode "${boardMode}" on "${lesson.id}" (expected shared_enquiry or single_board)`);
+  }
+
   assertNoCharterDrift(`${lesson.id}.examQuestion`, lesson.examQuestion);
   assertNoCharterDrift(`${lesson.id}.headerTitle`, lesson.headerTitle);
   assertNoCharterDrift(`${lesson.id}.youtubeTitle`, lesson.youtubeTitle);
@@ -202,6 +221,56 @@ function validateSpecGates(lesson) {
   for (const b of lesson.breadcrumbs || []) {
     assertNoCharterDrift(`${lesson.id}.breadcrumb[${b.id}]`, b.label);
   }
+
+  if (boardMode === 'shared_enquiry') {
+    const sharedForbidden = [
+      { name: 'bracketed mark tariff', re: /\[\s*\d+(?:\/\d+)?\s*marks?\s*\]/i },
+      { name: 'hyphenated mark tariff', re: /\b(?:12|16|8)(?:\/(?:12|16|8))?-mark\b/i },
+      { name: 'spelled-out mark tariff', re: /\b(?:twelve|sixteen|eight)-mark\b/i },
+      { name: 'fraction score', re: /\(\s*\d+(?:[–-]\d+)?\s*\/\s*(?:8|12|16)\s*\)/i },
+      { name: 'board-specific Level 1-4', re: /\bLevel\s+(?:[1-4]|One|Two|Three|Four)\b/i },
+    ];
+    const checkTargets = [
+      { path: `${lesson.id}.examQuestion`, text: lesson.examQuestion },
+      { path: `${lesson.id}.headerTitle`, text: lesson.headerTitle },
+      { path: `${lesson.id}.youtubeTitle`, text: lesson.youtubeTitle },
+      { path: `${lesson.id}.youtubeDescriptionLead`, text: lesson.youtubeDescriptionLead },
+    ];
+    for (const seg of lesson.segments || []) {
+      collectStringFields(seg, `${lesson.id}.${seg.id}`, checkTargets);
+    }
+    for (const item of checkTargets) {
+      for (const rule of sharedForbidden) {
+        if (rule.re.test(String(item.text || ''))) {
+          throw new Error(`Shared-enquiry gate violation (${rule.name}) in ${item.path}: "${item.text}"`);
+        }
+      }
+    }
+  } else {
+    const locked = lesson.lockedBoard;
+    if (!['EDEXCEL', 'AQA', 'OCR_J198'].includes(locked)) {
+      throw new Error(`single_board lesson "${lesson.id}" requires lockedBoard in [EDEXCEL, AQA, OCR_J198]`);
+    }
+    const rivalMap = {
+      EDEXCEL: /\b(AQA|OCR)\b/i,
+      AQA: /\b(Edexcel|Pearson|OCR)\b/i,
+      OCR_J198: /\b(Edexcel|Pearson|AQA)\b/i,
+    };
+    const rivalRe = rivalMap[locked];
+    const singleTargets = [
+      { path: `${lesson.id}.mastheadBadge`, text: lesson.mastheadBadge },
+      { path: `${lesson.id}.hookBadge`, text: lesson.hookBadge },
+      { path: `${lesson.id}.endcardBoard`, text: lesson.endcardBoard },
+      { path: `${lesson.id}.youtubeTitle`, text: lesson.youtubeTitle },
+      ...(lesson.segments || []).map((s) => ({ path: `${lesson.id}.${s.id}.tag`, text: s.tag })),
+    ];
+    for (const item of singleTargets) {
+      if (item.text && rivalRe.test(item.text)) {
+        throw new Error(`single_board (${locked}) rival-board leak in ${item.path}: "${item.text}"`);
+      }
+    }
+  }
+
   const seenImages = new Map();
   for (const seg of lesson.segments) {
     scanObjectForCharterDrift(`${lesson.id}.${seg.id}`, seg);
@@ -238,7 +307,7 @@ function validateSpecGates(lesson) {
     resolvePublicImage(lesson.thumb.image);
     lookupStrictPdRights(lesson.unitId, lesson.thumb.image);
   }
-  console.log(`✅ Spec Gates Passed [${lesson.id}]: all bullets <= 8 words, <= 4 bullets/slide, 0 "Charter" drift, ${seenImages.size} unique PD/CC-BY-4.0 plates (0 CC BY-SA).`);
+  console.log(`✅ Spec Gates Passed [${lesson.id} | ${boardMode}]: all bullets <= 8 words, <= 4 bullets/slide, 0 "Charter" drift, ${seenImages.size} unique PD/CC-BY-4.0 plates (0 CC BY-SA).`);
   return seenImages;
 }
 
@@ -498,15 +567,22 @@ function buildHookExamMapSvg(lesson, seg, visibleStep) {
     : `<rect x="80" y="616" width="944" height="50" rx="12" fill="#131C2E" stroke="#334155" stroke-width="2"/>
        <text x="552" y="648" text-anchor="middle" font-family="Arial, sans-serif" font-size="19.5" font-weight="700" fill="#94A3B8">${escXml(seg.preMythBannerText)}</text>`;
 
+  const isSingleBoard = lesson.boardMode === 'single_board';
+  const hookBadgeText =
+    lesson.hookBadge ||
+    (isSingleBoard ? `GCSE EXAM QUESTION  •  ${lesson.lockedBoard}` : 'GCSE KEY ENQUIRY  •  ALL EXAM BOARDS');
+  const hookPillW = Math.min(896, Math.max(590, Math.round(hookBadgeText.length * 14 + 72)));
+  const hookTextX = Math.round(104 + hookPillW / 2);
+
   return {
     insetSpec: { x: 80, y: 390, w: 944, h: 204, position: seg.insetPosition || 'centre' },
     svg: `
       <g>
         <rect x="48" y="108" width="1008" height="880" rx="12" fill="#0D1320"/>
-        <!-- Top 12-Mark Exam Question Card -->
+        <!-- Top Exam Question / Key Enquiry Card -->
         <rect x="80" y="136" width="944" height="232" rx="18" fill="#182238" stroke="#FBBF24" stroke-width="4"/>
-        <rect x="104" y="158" width="590" height="40" rx="20" fill="#991B1B" stroke="#FBBF24" stroke-width="2"/>
-        <text x="399" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="900" letter-spacing="1.6" fill="#FEF3C7">GCSE EXAM QUESTION  •  EDEXCEL &amp; AQA</text>
+        <rect x="104" y="158" width="${hookPillW}" height="40" rx="20" fill="#991B1B" stroke="#FBBF24" stroke-width="2"/>
+        <text x="${hookTextX}" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="900" letter-spacing="1.6" fill="#FEF3C7">${escXml(hookBadgeText)}</text>
         ${stemSvg}
 
         <!-- Crisp gold frame around archival banner (composited cleanly via sharp) -->
@@ -590,7 +666,7 @@ function buildCaviglioliDominoSvg(seg, visibleStep) {
         <text x="722" y="604" font-family="Arial, sans-serif" font-size="17" font-weight="500" fill="#94A3B8">${escXml(seg.insetMeta)}</text>
 
         <rect x="704" y="652" width="324" height="244" rx="16" fill="${visibleStep >= 4 ? '#331118' : '#111827'}" stroke="${visibleStep >= 4 ? '#EF4444' : '#334155'}" stroke-width="3"/>
-        <text x="726" y="694" font-family="Arial, sans-serif" font-size="16" font-weight="900" letter-spacing="1.4" fill="${visibleStep >= 4 ? '#FCA5A5' : '#64748B'}">${escXml(seg.linkHeading || 'LINK TO 12-MARK QUESTION')}</text>
+        <text x="726" y="694" font-family="Arial, sans-serif" font-size="16" font-weight="900" letter-spacing="1.4" fill="${visibleStep >= 4 ? '#FCA5A5' : '#64748B'}">${escXml(seg.linkHeading || 'LINK TO KEY ENQUIRY')}</text>
         ${linkSvg}
       </g>`,
   };
@@ -824,10 +900,16 @@ function buildCaviglioliPyramidSvg(visibleStep) {
 /**
  * SLIDE 5: Full-Circle Grade 4 Trap vs Grade 9 Upgrade Mark-Scheme Diagnostic Card
  */
-function buildGradeCompareSvg(seg, visibleStep) {
+function buildGradeCompareSvg(lesson, seg, visibleStep) {
   const showG4 = visibleStep >= 1;
   const showG9P1 = visibleStep >= 2;
   const showG9P2 = visibleStep >= 3;
+  const isSingleBoard = lesson.boardMode === 'single_board';
+  const bannerLabel =
+    lesson.examinerBannerLabel ||
+    (isSingleBoard ? 'ANSWERING TODAY’S EXAM QUESTION' : 'ANSWERING TODAY’S KEY ENQUIRY');
+  const g4PillLabel = isSingleBoard ? '✕  GRADE 4 TRAP (LEVEL 2)' : '✕  GRADE 4 TRAP (DESCRIPTION)';
+  const g9PillLabel = isSingleBoard ? '✓  GRADE 9 UPGRADE (LEVEL 4)' : '✓  GRADE 9 UPGRADE (ANALYSIS)';
 
   const stemLines = wrapLines(seg.examStem, 54, 2);
   const stemSvg = stemLines
@@ -853,13 +935,13 @@ function buildGradeCompareSvg(seg, visibleStep) {
 
         <rect x="80" y="136" width="944" height="162" rx="16" fill="#231216" stroke="#D4AF37" stroke-width="2.5"/>
         <rect x="104" y="156" width="564" height="36" rx="18" fill="#991B1B" stroke="#FBBF24" stroke-width="1.5"/>
-        <text x="386" y="180" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="900" letter-spacing="1.6" fill="#FEF3C7">ANSWERING TODAY’S 12-MARK QUESTION</text>
+        <text x="386" y="180" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="900" letter-spacing="1.6" fill="#FEF3C7">${escXml(bannerLabel)}</text>
         ${stemSvg}
 
         <g opacity="${showG4 ? 1 : 0.25}">
           <rect x="80" y="318" width="944" height="244" rx="18" fill="#2B0E14" stroke="#EF4444" stroke-width="4"/>
-          <rect x="108" y="338" width="376" height="38" rx="19" fill="#DC2626"/>
-          <text x="296" y="364" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="900" letter-spacing="1.4" fill="#FFFFFF">✕  GRADE 4 TRAP (LEVEL 2)</text>
+          <rect x="108" y="338" width="420" height="38" rx="19" fill="#DC2626"/>
+          <text x="318" y="364" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="900" letter-spacing="1.4" fill="#FFFFFF">${escXml(g4PillLabel)}</text>
           ${g4Svg}
           <rect x="108" y="506" width="888" height="40" rx="10" fill="#450A0A" stroke="#EF4444" stroke-width="1.5"/>
           <text x="552" y="533" text-anchor="middle" font-family="Arial, sans-serif" font-size="19.5" font-weight="900" letter-spacing="1" fill="#FCA5A5">✕  ${escXml(seg.grade4Verdict)}</text>
@@ -867,9 +949,9 @@ function buildGradeCompareSvg(seg, visibleStep) {
 
         <g opacity="${showG9P1 ? 1 : 0.16}">
           <rect x="80" y="582" width="944" height="340" rx="18" fill="#09241B" stroke="${showG9P1 ? '#34D399' : '#1E3A32'}" stroke-width="4"/>
-          <rect x="108" y="606" width="424" height="40" rx="20" fill="#059669"/>
-          <text x="320" y="633" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="900" letter-spacing="1.4" fill="#FFFFFF">✓  GRADE 9 UPGRADE (LEVEL 4)</text>
-          ${showG9P1 ? g9Svg : `<text x="108" y="704" font-family="Arial, sans-serif" font-size="26" font-weight="600" fill="#6EE7B7">Watch how to turn description into Level 4 causation…</text>`}
+          <rect x="108" y="606" width="450" height="40" rx="20" fill="#059669"/>
+          <text x="333" y="633" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="900" letter-spacing="1.4" fill="#FFFFFF">${escXml(g9PillLabel)}</text>
+          ${showG9P1 ? g9Svg : `<text x="108" y="704" font-family="Arial, sans-serif" font-size="26" font-weight="600" fill="#6EE7B7">Watch how to turn description into Grade 9 analysis…</text>`}
           ${showG9P2
             ? `<rect x="108" y="858" width="888" height="44" rx="10" fill="#064E3B" stroke="#34D399" stroke-width="2"/>
                <text x="552" y="887" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="900" letter-spacing="1" fill="#A7F3D0">✓  ${escXml(seg.grade9Verdict)}</text>`
@@ -941,7 +1023,7 @@ async function renderSplitFramePng({ lesson, seo, seg, visibleBulletCount, progr
   else if (seg.visualMode === 'caviglioli_stat_split' || seg.visualMode === 'caviglioli_constitution') {
     leftSpec = buildCaviglioliStatSplitSvg(seg, visibleBulletCount);
   } else if (seg.visualMode === 'caviglioli_pyramid') leftSpec = buildCaviglioliPyramidSvg(visibleBulletCount);
-  else if (seg.visualMode === 'grade_compare') leftSpec = buildGradeCompareSvg(seg, visibleBulletCount);
+  else if (seg.visualMode === 'grade_compare') leftSpec = buildGradeCompareSvg(lesson, seg, visibleBulletCount);
 
   const tagText = String(seg.tag || '');
   const tagPillW = Math.min(712, Math.max(360, Math.round(tagText.length * 15.5 + 64)));
@@ -953,7 +1035,7 @@ async function renderSplitFramePng({ lesson, seo, seg, visibleBulletCount, progr
 
     <!-- Top header + persistent 4-step note-taking breadcrumbs -->
     ${crestMarkup(36, 12, 0.36)}
-    <text x="122" y="42" font-family="Arial, sans-serif" font-size="18" font-weight="800" letter-spacing="2.4" fill="${accent}">${escXml(seo.boardBadge)}</text>
+    <text x="122" y="42" font-family="Arial, sans-serif" font-size="18" font-weight="800" letter-spacing="2.4" fill="${accent}">${escXml(lesson.mastheadBadge || seo.boardBadge)}</text>
     <text x="122" y="78" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="${PALETTE.text}">${escXml(lesson.headerTitle)}</text>
     ${buildBreadcrumbsSvg(lesson.breadcrumbs, seg.crumbStep || 0)}
     <rect x="0" y="96" width="${W}" height="2" fill="${accent}" fill-opacity="0.5"/>
@@ -980,7 +1062,7 @@ async function renderSplitFramePng({ lesson, seo, seg, visibleBulletCount, progr
     ${bulletsSvgParts.join('\n')}
 
     <!-- Bottom footer & progress bar -->
-    <text x="48" y="1032" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="${PALETTE.muted}">${escXml(seg.noteSectionLabel || 'PAUSE TO COPY REVISION NOTES')}  •  historyrevisionhub.co.uk</text>
+    <text x="48" y="1032" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="${PALETTE.muted}">${escXml(seg.noteSectionLabel || 'PAUSE TO COPY REVISION NOTES')}  •  historystep.co.uk</text>
     <rect x="0" y="1070" width="${W}" height="10" fill="#090E1C"/>
     <rect x="0" y="1070" width="${barW}" height="10" fill="${accent}"/>
   </svg>`;
@@ -1065,7 +1147,7 @@ async function renderRecallPng({ question, countNum, outPng }) {
 async function renderAnswerPng({ answer, feedback, unitUrl, outPng }) {
   const W = 1920;
   const H = 1080;
-  const displayUrl = String(unitUrl || 'https://historyrevisionhub.co.uk/').replace(/^https?:\/\//, '');
+  const displayUrl = String(unitUrl || 'https://historystep.co.uk/').replace(/^https?:\/\//, '');
   const ansLines = wrapLines(answer, 32, 2);
   const fbLines = wrapLines(feedback, 42, 3);
   const ansSvg = ansLines
@@ -1092,7 +1174,7 @@ async function renderAnswerPng({ answer, feedback, unitUrl, outPng }) {
 async function renderEndCardPng(lesson, seo, outPng) {
   const W = 1920;
   const H = 1080;
-  const displayUrl = String(seo?.unitUrl || 'https://historyrevisionhub.co.uk/').replace(/^https?:\/\//, '');
+  const displayUrl = String(seo?.unitUrl || 'https://historystep.co.uk/').replace(/^https?:\/\//, '');
   const endcardSub = lesson.endcardSub || 'Full quizzes, primary sources & printable workbooks';
   const endcardBoard = lesson.endcardBoard || 'GCSE Edexcel & AQA Course';
   const svg = `
@@ -1100,7 +1182,7 @@ async function renderEndCardPng(lesson, seo, outPng) {
     <rect width="${W}" height="${H}" fill="${PALETTE.bg}"/>
     <rect x="110" y="84" width="1700" height="912" rx="28" fill="${PALETTE.panel}" stroke="${PALETTE.gold}" stroke-width="4"/>
     ${crestMarkup(888, 128, 0.72)}
-    <text x="960" y="336" text-anchor="middle" font-family="Arial, sans-serif" font-size="56" font-weight="800" fill="#FFFFFF">The History Revision Hub</text>
+    <text x="960" y="336" text-anchor="middle" font-family="Arial, sans-serif" font-size="56" font-weight="800" fill="#FFFFFF">HistoryStep</text>
     <text x="960" y="394" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="600" fill="#CBD5E1">${escXml(endcardSub)}</text>
     <rect x="520" y="426" width="880" height="72" rx="36" fill="${PALETTE.brightGold}"/>
     <text x="960" y="473" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="900" fill="#0F172A">${escXml(displayUrl)}</text>
@@ -1745,6 +1827,10 @@ async function renderLesson(lesson) {
     return `| ${sh.title} | \`${sh.videoId || 'TBD'}\` | ${sh.status} | ${linkCol} | \`${sh.bridgeCue}\` |`;
   });
 
+  const boardMappingBlock = Array.isArray(lesson.examBoardMapping) && lesson.examBoardMapping.length
+    ? `\n\nEXAM BOARD MAPPING:\n${lesson.examBoardMapping.join('\n')}`
+    : '';
+
   const guide = `# Upload Pack — ${lesson.unitId} / ${lesson.id.toUpperCase()} (V3.2 Gold-Standard${PREVIEW_EDGE ? ' — LOCAL EDGE PREVIEW' : ''})
 
 ## V3.2 Long-Form Video (16:9 — Exam Question First + Caviglioli Dual-Coding Diagrams + Right Notes Panel)
@@ -1759,7 +1845,7 @@ ${lesson.youtubeTitle}
 \`\`\`
 * **Description:**
 \`\`\`text
-${lesson.youtubeDescriptionLead}
+${lesson.youtubeDescriptionLead}${boardMappingBlock}
 
 👉 Interactive 20-question quiz, primary sources & workbooks:
 ${seo.unitUrl}

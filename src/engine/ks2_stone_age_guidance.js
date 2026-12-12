@@ -3,7 +3,7 @@
  * Stone Age to Iron Age Britain — Hunter-Gatherers to Hillforts (c. 800,000 BC–AD 43) [ks2_stone_to_iron_age]
  *
  * 100% Year-Neutral Key Stage 2 Primary Calibration with Universal Single-Tier Historian Scaffolding.
- * Strict Institutional Neutrality under 'The History Revision Hub'.
+ * Strict Institutional Neutrality under 'HistoryStep'.
  */
 
 export const KS2_STONE_AGE_WORKSHEETS_MAP = {

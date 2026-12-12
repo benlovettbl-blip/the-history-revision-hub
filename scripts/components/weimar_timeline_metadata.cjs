@@ -1,5 +1,5 @@
 /**
- * History Revision Hub — Weimar and Nazi Germany (1918–1939)
+ * HistoryStep — Weimar and Nazi Germany (1918–1939)
  * Key Chronology & Four Causal Turning Points per Enquiry Lesson
  *
  * Provides authentic, high-density 4-card chronological milestone sequences

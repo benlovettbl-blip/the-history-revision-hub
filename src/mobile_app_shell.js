@@ -19,7 +19,7 @@ const STORAGE_LAST_LESSON = 'hh_last_lesson';
 const STORAGE_OFFLINE_UNITS = 'hh_offline_units';
 const STORAGE_INSTALL_DISMISSED = 'hh_install_banner_dismissed';
 const DYNAMIC_CACHE_FALLBACK = 'history-hub-dynamic-v20-gdpr';
-const LIVE_HUB_ORIGIN = 'https://historyrevisionhub.co.uk';
+const LIVE_HUB_ORIGIN = 'https://historystep.co.uk';
 
 export const CANONICAL_COURSES = [
   // GCSE (Edexcel 1HI0, AQA 8145 & OCR J198)
@@ -46,6 +46,7 @@ export const CANONICAL_COURSES = [
   { id: 'aqa_conflict_asia', title: 'Conflict & Tension in Asia (1950–1975)', group: 'gcse', badge: 'AQA Paper 1B' },
   { id: 'aqa_health_people', title: 'Britain: Health & the People (c1000–Present)', group: 'gcse', badge: 'AQA Paper 2A' },
   { id: 'aqa_power_people', title: 'Britain: Power & the People (c1170–Present)', group: 'gcse', badge: 'AQA Paper 2A' },
+  { id: 'aqa_migration_empires', title: 'Britain: Migration, Empires & People (c790–Present)', group: 'gcse', badge: 'AQA Paper 2A' },
   { id: 'aqa_elizabethan_england', title: 'Elizabethan England (c1568–1603)', group: 'gcse', badge: 'AQA Paper 2B' },
   { id: 'aqa_norman_england', title: 'Norman England (c1066–c1100)', group: 'gcse', badge: 'AQA Paper 2B' },
   { id: 'ocr_persian_empire', title: 'The Persian Empire (559–465 BC)', group: 'gcse', badge: 'OCR J198 P1' },

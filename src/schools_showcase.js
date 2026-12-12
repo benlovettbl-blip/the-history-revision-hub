@@ -331,7 +331,7 @@ export function renderSchoolsShowcase() {
                 <li>Smartboard Plenary Projector &amp; Guides</li>
               </ul>
             </div>
-            <a href="mailto:contact@historyrevisionhub.co.uk?subject=Individual%20Teacher%20Licence%20Enquiry%20%E2%80%94%20The%20History%20Revision%20Hub" style="text-align: center; padding: 9px 12px; border-radius: 8px; background: #0f172a; color: #ffffff; font-weight: 700; font-size: 0.84rem; text-decoration: none;">Enquire (Teacher)</a>
+            <a href="mailto:contact@historystep.co.uk?subject=Individual%20Teacher%20Licence%20Enquiry%20%E2%80%94%20The%20History%20Revision%20Hub" style="text-align: center; padding: 9px 12px; border-radius: 8px; background: #0f172a; color: #ffffff; font-weight: 700; font-size: 0.84rem; text-decoration: none;">Enquire (Teacher)</a>
           </div>
 
           <div style="padding: 18px; border-radius: 12px; background: #f0f9ff; border: 2px solid #0284c7; display: flex; flex-direction: column; justify-content: space-between; gap: 14px;">
@@ -348,7 +348,7 @@ export function renderSchoolsShowcase() {
                 <li>School Cover Customiser &amp; PO Invoicing</li>
               </ul>
             </div>
-            <a href="mailto:contact@historyrevisionhub.co.uk?subject=Secondary%20Department%20Licence%20%2F%20Purchase%20Order%20%E2%80%94%20The%20History%20Revision%20Hub" style="text-align: center; padding: 9px 12px; border-radius: 8px; background: #0284c7; color: #ffffff; font-weight: 700; font-size: 0.84rem; text-decoration: none;">Request Department Invoice / PO</a>
+            <a href="mailto:contact@historystep.co.uk?subject=Secondary%20Department%20Licence%20%2F%20Purchase%20Order%20%E2%80%94%20The%20History%20Revision%20Hub" style="text-align: center; padding: 9px 12px; border-radius: 8px; background: #0284c7; color: #ffffff; font-weight: 700; font-size: 0.84rem; text-decoration: none;">Request Department Invoice / PO</a>
           </div>
 
           <div style="padding: 18px; border-radius: 12px; background: var(--bg-app, #f8fafc); border: 1px solid var(--border-glass, rgba(12, 35, 64, 0.12)); display: flex; flex-direction: column; justify-content: space-between; gap: 14px;">
@@ -362,7 +362,7 @@ export function renderSchoolsShowcase() {
                 <li>Strict KS2 safeguarded pupil portal</li>
               </ul>
             </div>
-            <a href="mailto:contact@historyrevisionhub.co.uk?subject=Primary%20KS2%20School%20Licence%20Enquiry%20%E2%80%94%20The%20History%20Revision%20Hub" style="text-align: center; padding: 9px 12px; border-radius: 8px; background: #4f46e5; color: #ffffff; font-weight: 700; font-size: 0.84rem; text-decoration: none;">Request Primary Invoice / PO</a>
+            <a href="mailto:contact@historystep.co.uk?subject=Primary%20KS2%20School%20Licence%20Enquiry%20%E2%80%94%20The%20History%20Revision%20Hub" style="text-align: center; padding: 9px 12px; border-radius: 8px; background: #4f46e5; color: #ffffff; font-weight: 700; font-size: 0.84rem; text-decoration: none;">Request Primary Invoice / PO</a>
           </div>
         </div>
       </section>
@@ -415,12 +415,12 @@ export function renderSchoolsShowcase() {
             Multi-Academy Trusts, Invoices &amp; Curriculum Questions
           </h2>
           <p style="font-size: 0.9rem; line-height: 1.6; margin: 0; color: var(--text-muted, #475569);">
-            For department invoices, multi-school MAT quotes, or sample packs, email <a href="mailto:contact@historyrevisionhub.co.uk" style="color: #0284c7; font-weight: 700; text-decoration: underline;">contact@historyrevisionhub.co.uk</a>. Every archival visual asset and primary extract is commercially cleared and documented in our <a href="/master_rights_register.html" target="_blank" rel="noopener" style="color: #0284c7; font-weight: 700; text-decoration: underline;">Master Provenance &amp; Copyright Register</a>.
+            For department invoices, multi-school MAT quotes, or sample packs, email <a href="mailto:contact@historystep.co.uk" style="color: #0284c7; font-weight: 700; text-decoration: underline;">contact@historystep.co.uk</a>. Every archival visual asset and primary extract is commercially cleared and documented in our <a href="/master_rights_register.html" target="_blank" rel="noopener" style="color: #0284c7; font-weight: 700; text-decoration: underline;">Master Provenance &amp; Copyright Register</a>.
           </p>
         </div>
         <div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center;">
           <a
-            href="https://www.youtube.com/@TheHistoryRevisionHub"
+            href="https://www.youtube.com/@historystep"
             target="_blank"
             rel="noopener noreferrer"
             style="
@@ -441,7 +441,7 @@ export function renderSchoolsShowcase() {
             <i class="fa-brands fa-youtube" style="color: #dc2626;"></i> YouTube Channel
           </a>
           <a
-            href="mailto:contact@historyrevisionhub.co.uk?subject=History%20Department%20Pack%20Enquiry%20%E2%80%94%20The%20History%20Revision%20Hub"
+            href="mailto:contact@historystep.co.uk?subject=History%20Department%20Pack%20Enquiry%20%E2%80%94%20The%20History%20Revision%20Hub"
             style="
               display: inline-flex;
               align-items: center;
@@ -456,7 +456,7 @@ export function renderSchoolsShowcase() {
               white-space: nowrap;
             "
           >
-            <i class="fa-solid fa-paper-plane"></i> contact@historyrevisionhub.co.uk
+            <i class="fa-solid fa-paper-plane"></i> contact@historystep.co.uk
           </a>
         </div>
       </section>

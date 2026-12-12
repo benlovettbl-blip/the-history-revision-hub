@@ -127,11 +127,11 @@ const fbeSources = [
     artifact_title: "Cartographic Diagram of the Transatlantic Triangular Trade Routes",
     date: "2024",
     creator: "Departmental Cartographic Team",
-    repository: "The History Revision Hub Primary Cartographic Archive",
+    repository: "HistoryStep Primary Cartographic Archive",
     accession_id: "HRH-MAP-TRITRADE-01",
     rights_status: "Open Educational Resource (Attribution 4.0 International)",
     commercial_use_permitted: true,
-    source_url: "https://historyrevisionhub.co.uk/images/triangular_trade.png",
+    source_url: "https://historystep.co.uk/images/triangular_trade.png",
     asset_path: "/images/triangular_trade.png"
   },
   {
