@@ -10,6 +10,17 @@
 import { state } from '../state.js';
 import { getWeakSpots, recordQuestionResult } from '../storage.js';
 import { getBoardQualifiedUnitTitle } from '../data/unit_titles.js';
+import '../engine/confidence_calibration.css';
+import { isKs2ActiveContext } from '../utils/ks2_mode.js';
+import {
+  isCalibrationEnabled,
+  setCalibrationEnabled,
+  createCalibrationSession,
+  renderCalibrationToggleHTML,
+  renderConfidenceBarHTML,
+  renderCalibrationFeedbackHTML,
+  renderCalibrationMirrorHTML,
+} from '../engine/confidence_calibration.js';
 
 export const ARCADE_COURSE_DIRECTORY = [
   // Edexcel GCSE Track
@@ -648,20 +659,51 @@ export function wireTopMissedDebriefHandlers(containerEl, missedItems) {
   const drillable = top.filter((m) => Array.isArray(m.options) && m.options.length >= 2);
   if (drillable.length === 0) return;
 
+  const isKs2 = isKs2ActiveContext(drillable[0]?.unitId);
+  let activePool = drillable;
+  let calSession = createCalibrationSession(isKs2);
   let drillIdx = 0;
   let drillHits = 0;
   let locked = false;
 
   const renderDrillComplete = () => {
+    const calSummary = calSession ? calSession.getSummary() : null;
+    const trapPractice = calSession ? calSession.getTrapPracticeItems() : [];
+    const mirrorHtml = calSummary
+      ? renderCalibrationMirrorHTML({
+          summary: calSummary,
+          isKs2,
+          compact: true,
+          trapReplayBtnId: trapPractice.length > 0 ? 'hh-drill-traps-btn' : '',
+        })
+      : '';
+
     drillStage.innerHTML = `
-      <div class="hh-drill-complete">
-        <strong>🎯 Quick-Drill Complete: ${drillHits}/${drillable.length} Locked In!</strong>
-        <button type="button" class="hh-debrief-drill-btn" id="hh-drill-restart-btn" style="padding:7px 14px;font-size:0.78rem;">
-          ↺ Drill Again
-        </button>
+      <div class="hh-drill-complete" style="flex-direction:column;align-items:stretch;gap:10px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+          <strong>🎯 Quick-Drill Complete: ${drillHits}/${activePool.length} Locked In!</strong>
+          <button type="button" class="hh-debrief-drill-btn" id="hh-drill-restart-btn" style="padding:7px 14px;font-size:0.78rem;">
+            ↺ Drill Again
+          </button>
+        </div>
+        ${mirrorHtml}
       </div>
     `;
     drillStage.querySelector('#hh-drill-restart-btn')?.addEventListener('click', () => {
+      activePool = drillable;
+      calSession = createCalibrationSession(isKs2);
+      drillIdx = 0;
+      drillHits = 0;
+      locked = false;
+      renderDrillStep();
+    });
+    drillStage.querySelector('#hh-drill-traps-btn')?.addEventListener('click', () => {
+      if (trapPractice.length === 0) return;
+      activePool = trapPractice.map((t) => ({
+        ...t,
+        options: Array.isArray(t.options) && t.options.length >= 2 ? t.options : [t.a],
+      }));
+      calSession = createCalibrationSession(isKs2);
       drillIdx = 0;
       drillHits = 0;
       locked = false;
@@ -670,70 +712,171 @@ export function wireTopMissedDebriefHandlers(containerEl, missedItems) {
   };
 
   const renderDrillStep = () => {
-    if (drillIdx >= drillable.length) {
+    if (drillIdx >= activePool.length) {
       renderDrillComplete();
       return;
     }
     locked = false;
-    const item = drillable[drillIdx];
+    let pendingIdx = null;
+    const item = activePool[drillIdx];
     const opts = localShuffle(item.options);
+    const calEnabled = isCalibrationEnabled();
 
     drillStage.hidden = false;
     drillStage.innerHTML = `
       <div class="hh-drill-box">
-        <div class="hh-drill-meta">
-          <span>🎯 Mistake ${drillIdx + 1} of ${drillable.length}</span>
-          <span>Locked in: ${drillHits}</span>
+        <div class="hh-drill-meta" style="align-items:center;flex-wrap:wrap;gap:6px;">
+          <span>🎯 ${isKs2 ? 'Question' : 'Mistake'} ${drillIdx + 1} of ${activePool.length}</span>
+          <div style="display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap;">
+            ${renderCalibrationToggleHTML({
+              enabled: calEnabled,
+              isKs2,
+              id: 'hh-drill-cal-toggle',
+              compact: true,
+            })}
+            <span>Locked in: ${drillHits}</span>
+          </div>
         </div>
         <div class="hh-drill-q">${escHtml(item.q)}</div>
         <div class="hh-drill-opts">
           ${opts
             .map(
-              (o, i) => `<button type="button" class="hh-drill-opt" data-opt-idx="${i}">${escHtml(o)}</button>`,
+              (o, i) => `<button type="button" class="hh-drill-opt" data-opt-idx="${i}" aria-pressed="false">${escHtml(o)}</button>`,
             )
             .join('')}
         </div>
+        <div class="hh-cal-slot" id="hh-drill-cal-slot">${
+          calEnabled ? renderConfidenceBarHTML({ isKs2, hasSelection: false, compact: true }) : ''
+        }</div>
         <div class="hh-drill-fb" aria-live="polite"></div>
       </div>
     `;
 
+    const calSlot = drillStage.querySelector('#hh-drill-cal-slot');
     const fbEl = drillStage.querySelector('.hh-drill-fb');
     const btns = drillStage.querySelectorAll('.hh-drill-opt');
+    const toggleBtn = drillStage.querySelector('#hh-drill-cal-toggle');
+
+    const gradeDrillSelection = (chosenIdx, confidence = null) => {
+      if (locked) return;
+      locked = true;
+      const chosen = opts[chosenIdx] || '';
+      const isCorrect = chosen.toLowerCase() === item.a.toLowerCase();
+
+      recordQuestionResult(item.id, isCorrect, item, item.unitId, { confidence });
+      const outcome = calSession.record({
+        id: item.id,
+        unitId: item.unitId,
+        q: item.q,
+        a: item.a,
+        options: item.options,
+        source: item.source,
+        explanation: item.explanation,
+        chosen,
+        confidence,
+        isCorrect,
+      });
+
+      if (calSlot) calSlot.innerHTML = '';
+
+      btns.forEach((optBtn, j) => {
+        optBtn.disabled = true;
+        optBtn.classList.remove('hh-cal-option-pending');
+        if (opts[j].toLowerCase() === item.a.toLowerCase()) optBtn.classList.add('is-right');
+        else if (j === chosenIdx && !isCorrect) optBtn.classList.add('is-wrong');
+      });
+
+      if (isCorrect) drillHits += 1;
+
+      if (fbEl) {
+        const fbContent =
+          outcome && !outcome.uncalibrated
+            ? renderCalibrationFeedbackHTML({
+                outcome,
+                chosen,
+                correctAnswer: item.a,
+                explanation: item.explanation,
+                isKs2,
+                compact: true,
+              })
+            : `
+              <div style="color:${isCorrect ? '#4ade80' : '#fca5a5'};font-weight:800;margin-bottom:4px;">
+                ${isCorrect ? '✅ Locked in!' : `❌ Answer: ${escHtml(item.a)}`}
+              </div>
+              <div style="color:#cbd5e1;font-size:0.76rem;line-height:1.4;margin-bottom:8px;">
+                ${escHtml(item.explanation)}
+              </div>
+            `;
+
+        fbEl.innerHTML = `
+          ${fbContent}
+          <button type="button" class="hh-debrief-drill-btn" id="hh-drill-next-btn" style="margin-top:8px;padding:6px 14px;font-size:0.76rem;">
+            ${drillIdx + 1 >= activePool.length ? 'Finish Drill →' : 'Next Question →'}
+          </button>
+        `;
+        fbEl.querySelector('#hh-drill-next-btn')?.addEventListener('click', () => {
+          drillIdx += 1;
+          renderDrillStep();
+        });
+      }
+    };
+
+    const bindDrillCalBar = () => {
+      if (!calSlot) return;
+      calSlot.querySelectorAll('.hh-cal-btn[data-confidence]').forEach((cBtn) => {
+        cBtn.addEventListener('click', () => {
+          if (locked || pendingIdx === null) return;
+          gradeDrillSelection(pendingIdx, cBtn.dataset.confidence);
+        });
+      });
+    };
+
+    toggleBtn?.addEventListener('click', () => {
+      if (locked) return;
+      const nextVal = !isCalibrationEnabled();
+      setCalibrationEnabled(nextVal);
+      toggleBtn.setAttribute('aria-checked', nextVal ? 'true' : 'false');
+      toggleBtn.classList.toggle('is-on', nextVal);
+      toggleBtn.classList.toggle('is-off', !nextVal);
+      const sEl = toggleBtn.querySelector('strong');
+      if (sEl) sEl.textContent = nextVal ? 'On' : 'Off';
+
+      if (!nextVal) {
+        if (calSlot) calSlot.innerHTML = '';
+        if (pendingIdx !== null) {
+          gradeDrillSelection(pendingIdx, null);
+        }
+      } else if (calSlot) {
+        calSlot.innerHTML = renderConfidenceBarHTML({
+          isKs2,
+          hasSelection: pendingIdx !== null,
+          compact: true,
+        });
+        bindDrillCalBar();
+      }
+    });
 
     btns.forEach((b) => {
       b.addEventListener('click', () => {
         if (locked) return;
-        locked = true;
         const chosenIdx = parseInt(b.dataset.optIdx || '0', 10);
-        const chosen = opts[chosenIdx] || '';
-        const isCorrect = chosen.toLowerCase() === item.a.toLowerCase();
-
-        recordQuestionResult(item.id, isCorrect, item, item.unitId);
-
-        btns.forEach((optBtn, j) => {
-          optBtn.disabled = true;
-          if (opts[j].toLowerCase() === item.a.toLowerCase()) optBtn.classList.add('is-right');
-          else if (j === chosenIdx && !isCorrect) optBtn.classList.add('is-wrong');
+        if (!isCalibrationEnabled()) {
+          gradeDrillSelection(chosenIdx, null);
+          return;
+        }
+        pendingIdx = chosenIdx;
+        btns.forEach((optBtn) => {
+          const isThis = optBtn === b;
+          optBtn.classList.toggle('hh-cal-option-pending', isThis);
+          optBtn.setAttribute('aria-pressed', isThis ? 'true' : 'false');
         });
-
-        if (isCorrect) drillHits += 1;
-
-        if (fbEl) {
-          fbEl.innerHTML = `
-            <div style="color:${isCorrect ? '#4ade80' : '#fca5a5'};font-weight:800;margin-bottom:4px;">
-              ${isCorrect ? '✅ Locked in!' : `❌ Answer: ${escHtml(item.a)}`}
-            </div>
-            <div style="color:#cbd5e1;font-size:0.76rem;line-height:1.4;margin-bottom:8px;">
-              ${escHtml(item.explanation)}
-            </div>
-            <button type="button" class="hh-debrief-drill-btn" id="hh-drill-next-btn" style="padding:6px 14px;font-size:0.76rem;">
-              ${drillIdx + 1 >= drillable.length ? 'Finish Drill →' : 'Next Question →'}
-            </button>
-          `;
-          fbEl.querySelector('#hh-drill-next-btn')?.addEventListener('click', () => {
-            drillIdx += 1;
-            renderDrillStep();
+        if (calSlot) {
+          calSlot.innerHTML = renderConfidenceBarHTML({
+            isKs2,
+            hasSelection: true,
+            compact: true,
           });
+          bindDrillCalBar();
         }
       });
     });

@@ -52,11 +52,12 @@ export function getMasteryStatus(questionId) {
   return entry.status || 'new';
 }
 
-export function updateLeitnerBox(questionId, isCorrect) {
+export function updateLeitnerBox(questionId, isCorrect, options = {}) {
   if (!state.mastery) state.mastery = {};
 
   let entry = state.mastery[questionId];
   const now = Date.now();
+  const isGuess = options?.confidence === 'guessing';
 
   if (!entry) {
     entry = {
@@ -68,23 +69,31 @@ export function updateLeitnerBox(questionId, isCorrect) {
   }
 
   if (isCorrect) {
-    const currentBox = entry.leitnerBox || 1;
-    const newBox = Math.min(5, currentBox + 1);
+    if (isGuess) {
+      // Guessing + Right does not promote past Box 1 (prevents false fluency)
+      entry.leitnerBox = Math.min(entry.leitnerBox || 1, 1);
+      entry.nextReview = now + 4 * 60 * 60 * 1000;
+      entry.status = 'new';
+      entry.timestamp = now;
+    } else {
+      const currentBox = entry.leitnerBox || 1;
+      const newBox = Math.min(5, currentBox + 1);
 
-    // Spaced repetition review intervals:
-    // Box 1: 4h, Box 2: 24h, Box 3: 3d, Box 4: 7d, Box 5: 14d
-    const intervals = {
-      1: 4 * 60 * 60 * 1000,
-      2: 24 * 60 * 60 * 1000,
-      3: 3 * 24 * 60 * 60 * 1000,
-      4: 7 * 24 * 60 * 60 * 1000,
-      5: 14 * 24 * 60 * 60 * 1000,
-    };
+      // Spaced repetition review intervals:
+      // Box 1: 4h, Box 2: 24h, Box 3: 3d, Box 4: 7d, Box 5: 14d
+      const intervals = {
+        1: 4 * 60 * 60 * 1000,
+        2: 24 * 60 * 60 * 1000,
+        3: 3 * 24 * 60 * 60 * 1000,
+        4: 7 * 24 * 60 * 60 * 1000,
+        5: 14 * 24 * 60 * 60 * 1000,
+      };
 
-    entry.leitnerBox = newBox;
-    entry.nextReview = now + intervals[newBox];
-    entry.status = newBox === 5 ? 'mastered' : 'secured';
-    entry.timestamp = now;
+      entry.leitnerBox = newBox;
+      entry.nextReview = now + intervals[newBox];
+      entry.status = newBox === 5 ? 'mastered' : 'secured';
+      entry.timestamp = now;
+    }
   } else {
     // Demote to box 1 and review immediately
     entry.leitnerBox = 1;
@@ -133,9 +142,11 @@ export function generateQuestionId(unitId, source, qText) {
  * - Incorrect: Marked as 'red' (active weakness) and added to targeted recall pool.
  * - Correct: If in weak spots, promoted from 'red' -> 'amber' -> graduated (removed).
  */
-export function recordQuestionResult(qId, isCorrect, questionObj = null, unitId = '') {
+export function recordQuestionResult(qId, isCorrect, questionObj = null, unitId = '', options = {}) {
   if (!state.weakSpots) state.weakSpots = {};
-  const effectiveUnit = unitId || window.currentUnitId || 'general';
+  const effectiveUnit =
+    unitId || (typeof window !== 'undefined' ? window.currentUnitId : '') || 'general';
+  const isGuess = options?.confidence === 'guessing';
 
   if (!qId && questionObj) {
     qId = generateQuestionId(effectiveUnit, questionObj.source, questionObj.q);
@@ -146,7 +157,7 @@ export function recordQuestionResult(qId, isCorrect, questionObj = null, unitId 
 
   if (!isCorrect) {
     // Demote in Leitner system
-    updateLeitnerBox(qId, false);
+    updateLeitnerBox(qId, false, options);
 
     // Save/update weak spot snapshot
     const existing = state.weakSpots[qId];
@@ -165,11 +176,11 @@ export function recordQuestionResult(qId, isCorrect, questionObj = null, unitId 
       lastMistakeTime: now,
     };
   } else {
-    // Advance in Leitner box
-    updateLeitnerBox(qId, true);
+    // Advance in Leitner box (unless guessing)
+    updateLeitnerBox(qId, true, options);
 
-    // Review promotion in weak spots
-    if (state.weakSpots[qId]) {
+    // Review promotion in weak spots (guesses do not graduate weak spots)
+    if (state.weakSpots[qId] && !isGuess) {
       const entry = state.weakSpots[qId];
       if (entry.tier === 'red') {
         entry.tier = 'amber';

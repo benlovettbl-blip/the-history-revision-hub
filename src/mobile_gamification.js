@@ -14,6 +14,7 @@ import {
   refreshVisibleMuseumPills,
 } from './engine/museum_archive.js';
 import { isMuseumExcludedUnit } from './data/unit_relics.js';
+import { loadRawTrapStore, saveRawTrapStore } from './engine/confidence_calibration.js';
 
 const STORAGE_KEY_GAMIFICATION = 'hh_gamification_v1';
 const STORAGE_KEY_LEGACY_STREAK = 'hh_revision_streak_v1';
@@ -880,6 +881,7 @@ export function renderShareableReceiptHTML({
   onReplayJS = '',
   onMistakesJS = '',
   mistakesCount = 0,
+  calibrationHtml = '',
 } = {}) {
   ensureGamificationStyles();
 
@@ -985,6 +987,8 @@ export function renderShareableReceiptHTML({
         </div>
       </div>
 
+      ${calibrationHtml || ''}
+
       ${museumBoxHtml}
 
       <div class="hh-receipt-actions">
@@ -1041,6 +1045,7 @@ function buildBackupCodeString() {
     w: weak && typeof weak === 'object' ? weak : {},
     l: lastLesson && typeof lastLesson === 'object' ? lastLesson : null,
     m: loadUnitMuseumState(),
+    t: loadRawTrapStore(),
   };
 
   return `${BACKUP_PREFIX}${encodeBase64UrlUtf8(JSON.stringify(payload))}`;
@@ -1131,6 +1136,10 @@ function restoreFromBackupCodeString(rawCode) {
         : [];
       saveUnitMuseumState({ byUnit: cleanByUnit, cloudIds: cleanCloudIds });
       refreshVisibleMuseumPills();
+    }
+
+    if (Array.isArray(parsed.t)) {
+      saveRawTrapStore(parsed.t);
     }
   }
 

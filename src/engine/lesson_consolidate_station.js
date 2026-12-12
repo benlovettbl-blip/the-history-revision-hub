@@ -16,6 +16,16 @@ import { renderConsolidateLabPillHTML } from '../interactive_labs/lab_registry.j
 import { isKs2ActiveContext } from '../utils/ks2_mode.js';
 import { isVivaEnabledForSchool } from './school_config.js';
 import { openHistoriansVivaModal } from './viva_studio.js';
+import './confidence_calibration.css';
+import {
+  isCalibrationEnabled,
+  setCalibrationEnabled,
+  createCalibrationSession,
+  renderCalibrationToggleHTML,
+  renderConfidenceBarHTML,
+  renderCalibrationFeedbackHTML,
+  renderCalibrationMirrorHTML,
+} from './confidence_calibration.js';
 
 window.consolidateStations = window.consolidateStations || {};
 
@@ -472,7 +482,10 @@ export function initConsolidateStation(lesson) {
     currentIndex: 0,
     score: 0,
     answered: false,
+    pendingOption: null,
     selectedOption: null,
+    lastOutcome: null,
+    calSession: createCalibrationSession(isKs2),
     cloze: buildLessonClozeState(lesson, currentIdx, lessonsList),
     arena: {
       gameMode: 'taboo', // 'taboo' | 'standoff' | 'corners'
@@ -670,16 +683,37 @@ function renderQuickQuizDrawer(lessonId) {
       });
     }
 
+    const calSummary = state.calSession ? state.calSession.getSummary() : null;
+    const trapPracticeItems = state.calSession ? state.calSession.getTrapPracticeItems() : [];
+    const mirrorHtml = calSummary
+      ? renderCalibrationMirrorHTML({
+          summary: calSummary,
+          isKs2: state.isKs2,
+          compact: true,
+          trapReplayOnclick:
+            trapPracticeItems.length > 0
+              ? `window.restartStationTrapDrill('${state.lessonId}')`
+              : '',
+        })
+      : '';
+
     bodyEl.innerHTML = `
       <div style="max-width: 620px; margin: 0 auto; text-align: center; padding: 8px 0;">
         <div style="font-size: 2.5rem; margin-bottom: 6px;">${pct >= 80 ? '🏆' : '⚡'}</div>
         <h4 style="margin: 0 0 6px 0; font-size: 1.35rem; color: #0f172a; font-family: 'Playfair Display', Georgia, serif;">
           Quick Check Complete: ${state.score}/${total} (${pct}%)
         </h4>
-        <p style="margin: 0 0 18px 0; color: #475569; font-size: 0.9rem;">
-          ${pct === 100 ? 'Flawless recall! Ready to test your speed in the Arcade?' : 'Missed items have been logged to your Spaced Repetition Weak Spots.'}
+        <p style="margin: 0 0 14px 0; color: #475569; font-size: 0.9rem;">
+          ${
+            pct === 100
+              ? 'Flawless recall! Ready to test your speed in the Arcade?'
+              : state.isKs2
+                ? 'Any missed clues are saved in your Tricky Questions boost to try again later.'
+                : 'Missed items have been logged to your Spaced Repetition Weak Spots.'
+          }
         </p>
-        <div style="display: flex; justify-content: center; gap: 10px; flex-wrap: wrap;">
+        ${mirrorHtml}
+        <div style="display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin-top: 14px;">
           <button type="button" onclick="window.restartStationQuiz('${state.lessonId}')" style="background: #2563eb; color: #ffffff; border: none; padding: 9px 18px; border-radius: 8px; font-weight: 700; font-size: 0.88rem; cursor: pointer;">
             <i class="fa-solid fa-shuffle"></i> Deal Fresh 5 Questions
           </button>
@@ -696,22 +730,33 @@ function renderQuickQuizDrawer(lessonId) {
   const total = state.questions.length;
   const currentNum = state.currentIndex + 1;
   const letters = ['A', 'B', 'C', 'D'];
+  const calEnabled = isCalibrationEnabled();
 
   bodyEl.innerHTML = `
     <div style="max-width: 800px; margin: 0 auto;">
-      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; font-size: 0.82rem; font-weight: 700; color: #64748b;">
+      <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; font-size: 0.82rem; font-weight: 700; color: #64748b;">
         <span>⚡ QUICK CHECK &bull; Question ${currentNum} of ${total}</span>
-        <span style="color: #2563eb;">Score: ${state.score}/${total}</span>
+        <div style="display: inline-flex; align-items: center; gap: 10px; flex-wrap: wrap;">
+          ${renderCalibrationToggleHTML({
+            enabled: calEnabled,
+            isKs2: state.isKs2,
+            compact: true,
+            onclickAttr: `window.toggleStationCalibration('${state.lessonId}')`,
+          })}
+          <span style="color: #2563eb;">Score: ${state.score}/${total}</span>
+        </div>
       </div>
 
       <h4 style="font-family: 'Playfair Display', Georgia, serif; font-size: 1.18rem; color: #0f172a; margin: 0 0 16px 0; line-height: 1.45;">
         ${q.q}
       </h4>
 
-      <div style="display: flex; flex-direction: column; gap: 9px; margin-bottom: 16px;">
+      <div style="display: flex; flex-direction: column; gap: 9px; margin-bottom: 12px;">
         ${q.options
           .map((opt, idx) => {
             let btnStyle = 'background:#ffffff;border:1.5px solid #cbd5e1;color:#1e293b;';
+            let extraCls = '';
+            const isPending = !state.answered && calEnabled && state.pendingOption === idx;
             if (state.answered) {
               if (idx === q.answer) {
                 btnStyle = 'background:#f0fdf4;border:2px solid #22c55e;color:#15803d;font-weight:700;';
@@ -720,9 +765,12 @@ function renderQuickQuizDrawer(lessonId) {
               } else {
                 btnStyle = 'background:#f8fafc;border:1px solid #e2e8f0;color:#94a3b8;opacity:0.65;';
               }
+            } else if (isPending) {
+              extraCls = 'hh-cal-option-pending';
+              btnStyle = 'border:2px solid #4f46e5;';
             }
             return `
-              <button type="button" onclick="window.answerStationQuestion('${state.lessonId}', ${idx})" ${state.answered ? 'disabled' : ''} style="${btnStyle} text-align:left; padding:11px 14px; border-radius:9px; cursor:${state.answered ? 'default' : 'pointer'}; display:flex; align-items:center; gap:12px; font-size:0.93rem;">
+              <button type="button" class="${extraCls}" onclick="window.answerStationQuestion('${state.lessonId}', ${idx})" aria-pressed="${isPending ? 'true' : 'false'}" ${state.answered ? 'disabled' : ''} style="${btnStyle} text-align:left; padding:11px 14px; border-radius:9px; cursor:${state.answered ? 'default' : 'pointer'}; display:flex; align-items:center; gap:12px; font-size:0.93rem;">
                 <span style="width:24px;height:24px;border-radius:6px;background:#f1f5f9;color:#334155;display:inline-flex;align-items:center;justify-content:center;font-weight:800;font-size:0.78rem;flex-shrink:0;">${letters[idx] || idx + 1}</span>
                 <span>${opt}</span>
               </button>
@@ -732,18 +780,50 @@ function renderQuickQuizDrawer(lessonId) {
       </div>
 
       ${
+        !state.answered && calEnabled
+          ? `<div class="hh-cal-slot" style="margin-bottom: 12px;">
+              ${renderConfidenceBarHTML({
+                isKs2: state.isKs2,
+                hasSelection: state.pendingOption !== null,
+                compact: true,
+                getButtonAttrs: (lvlId) =>
+                  `onclick="window.confirmStationConfidence('${state.lessonId}', '${lvlId}')"`,
+              })}
+            </div>`
+          : ''
+      }
+
+      ${
         state.answered
-          ? `
-        <div style="background:#f8fafc;border:1px solid #cbd5e1;border-left:4px solid ${state.selectedOption === q.answer ? '#22c55e' : '#f59e0b'};border-radius:8px;padding:12px 15px;margin-bottom:14px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
-          <div style="flex:1;min-width:220px;font-size:0.88rem;color:#334155;line-height:1.45;">
-            <strong style="color:${state.selectedOption === q.answer ? '#15803d' : '#b45309'};">${state.selectedOption === q.answer ? '✅ Correct!' : '💡 Key Takeaway:'}</strong>
-            ${q.explanation || `Correct answer: ${q.a}`}
-          </div>
-          <button type="button" onclick="window.nextStationQuestion('${state.lessonId}')" style="background:#2563eb;color:#ffffff;border:none;padding:9px 18px;border-radius:8px;font-weight:700;font-size:0.88rem;cursor:pointer;">
-            ${currentNum === total ? 'See Result' : 'Next'} <i class="fa-solid fa-arrow-right"></i>
-          </button>
-        </div>
-      `
+          ? state.lastOutcome && !state.lastOutcome.uncalibrated
+            ? `
+              <div style="margin-bottom: 12px;">
+                ${renderCalibrationFeedbackHTML({
+                  outcome: state.lastOutcome,
+                  chosen: q.options[state.selectedOption] || '',
+                  correctAnswer: q.a,
+                  explanation: q.explanation || `Correct answer: ${q.a}`,
+                  isKs2: state.isKs2,
+                  compact: true,
+                })}
+                <div style="display:flex;justify-content:flex-end;margin-top:10px;">
+                  <button type="button" onclick="window.nextStationQuestion('${state.lessonId}')" style="background:#2563eb;color:#ffffff;border:none;padding:9px 18px;border-radius:8px;font-weight:700;font-size:0.88rem;cursor:pointer;">
+                    ${currentNum === total ? 'See Result' : 'Next'} <i class="fa-solid fa-arrow-right"></i>
+                  </button>
+                </div>
+              </div>
+            `
+            : `
+              <div style="background:#f8fafc;border:1px solid #cbd5e1;border-left:4px solid ${state.selectedOption === q.answer ? '#22c55e' : '#f59e0b'};border-radius:8px;padding:12px 15px;margin-bottom:14px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
+                <div style="flex:1;min-width:220px;font-size:0.88rem;color:#334155;line-height:1.45;">
+                  <strong style="color:${state.selectedOption === q.answer ? '#15803d' : '#b45309'};">${state.selectedOption === q.answer ? '✅ Correct!' : '💡 Key Takeaway:'}</strong>
+                  ${q.explanation || `Correct answer: ${q.a}`}
+                </div>
+                <button type="button" onclick="window.nextStationQuestion('${state.lessonId}')" style="background:#2563eb;color:#ffffff;border:none;padding:9px 18px;border-radius:8px;font-weight:700;font-size:0.88rem;cursor:pointer;">
+                  ${currentNum === total ? 'See Result' : 'Next'} <i class="fa-solid fa-arrow-right"></i>
+                </button>
+              </div>
+            `
           : ''
       }
     </div>
@@ -1108,18 +1188,62 @@ window.revealStationCloze = function (lessonId) {
   renderQuickQuizDrawer(lessonId);
 };
 
-window.answerStationQuestion = function (lessonId, optionIdx) {
+function finalizeStationAnswer(lessonId, optionIdx, confidence = null) {
   const state = window.consolidateStations[lessonId];
   if (!state || state.answered) return;
   const q = state.questions[state.currentIndex];
   state.answered = true;
+  state.pendingOption = null;
   state.selectedOption = optionIdx;
   const isCorrect = optionIdx === q.answer;
   if (isCorrect) {
     state.score++;
   }
-  recordQuestionResult(q.id, isCorrect, q, state.unitId);
+  state.lastOutcome = state.calSession
+    ? state.calSession.record({
+        id: q.id,
+        unitId: state.unitId,
+        q: q.q,
+        a: q.a,
+        options: q.options,
+        source: q.source,
+        explanation: q.explanation,
+        chosen: q.options[optionIdx] || '',
+        confidence,
+        isCorrect,
+      })
+    : null;
+  recordQuestionResult(q.id, isCorrect, q, state.unitId, { confidence });
   renderQuickQuizDrawer(lessonId);
+}
+
+window.toggleStationCalibration = function (lessonId) {
+  const state = window.consolidateStations?.[lessonId];
+  if (!state || state.answered) return;
+  const nextVal = !isCalibrationEnabled();
+  setCalibrationEnabled(nextVal);
+  if (!nextVal && state.pendingOption !== null) {
+    finalizeStationAnswer(lessonId, state.pendingOption, null);
+  } else {
+    renderQuickQuizDrawer(lessonId);
+  }
+};
+
+window.answerStationQuestion = function (lessonId, optionIdx) {
+  const state = window.consolidateStations[lessonId];
+  if (!state || state.answered) return;
+  if (isCalibrationEnabled()) {
+    state.pendingOption = optionIdx;
+    renderQuickQuizDrawer(lessonId);
+    return;
+  }
+  finalizeStationAnswer(lessonId, optionIdx, null);
+};
+
+window.confirmStationConfidence = function (lessonId, confidence) {
+  const state = window.consolidateStations[lessonId];
+  if (!state || state.answered || state.pendingOption === null) return;
+  finalizeStationAnswer(lessonId, state.pendingOption, confidence);
 };
 
 window.nextStationQuestion = function (lessonId) {
@@ -1127,7 +1251,9 @@ window.nextStationQuestion = function (lessonId) {
   if (!state) return;
   state.currentIndex++;
   state.answered = false;
+  state.pendingOption = null;
   state.selectedOption = null;
+  state.lastOutcome = null;
   renderQuickQuizDrawer(lessonId);
 };
 
@@ -1139,7 +1265,37 @@ window.restartStationQuiz = function (lessonId) {
   state.currentIndex = 0;
   state.score = 0;
   state.answered = false;
+  state.pendingOption = null;
   state.selectedOption = null;
+  state.lastOutcome = null;
+  state.calSession = createCalibrationSession(state.isKs2);
+  state._xpAwarded = false;
+  renderQuickQuizDrawer(lessonId);
+};
+
+window.restartStationTrapDrill = function (lessonId) {
+  const state = window.consolidateStations[lessonId];
+  if (!state || !state.calSession) return;
+  const items = state.calSession.getTrapPracticeItems();
+  if (!items || items.length === 0) return;
+  const normalized = items.map((item) => {
+    const opts = Array.isArray(item.options) && item.options.length >= 2 ? [...item.options] : [item.a];
+    const ansIdx = opts.findIndex((o) => String(o).trim() === String(item.a).trim());
+    return {
+      ...item,
+      options: opts,
+      answer: ansIdx >= 0 ? ansIdx : 0,
+    };
+  });
+  state.isOpen = true;
+  state.questions = normalized;
+  state.currentIndex = 0;
+  state.score = 0;
+  state.answered = false;
+  state.pendingOption = null;
+  state.selectedOption = null;
+  state.lastOutcome = null;
+  state.calSession = createCalibrationSession(state.isKs2);
   state._xpAwarded = false;
   renderQuickQuizDrawer(lessonId);
 };

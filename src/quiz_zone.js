@@ -10,13 +10,25 @@ import { state } from './state.js';
 import { recordRetrievalXp, recordFlashcardCardMastery } from './engine/study_xp_tracker.js';
 import { getUnitRelicCollection, isMuseumExcludedUnit } from './data/unit_relics.js';
 import { getUnitCabinetProgress } from './engine/museum_archive.js';
+import './engine/confidence_calibration.css';
+import {
+  isCalibrationEnabled,
+  setCalibrationEnabled,
+  getCalibrationCopy,
+  createCalibrationSession,
+  getDueTraps,
+  renderCalibrationToggleHTML,
+  renderConfidenceBarHTML,
+  renderCalibrationFeedbackHTML,
+  renderCalibrationMirrorHTML,
+} from './engine/confidence_calibration.js';
+import { isKs2UnitId } from './utils/ks2_mode.js';
 
 export function renderQuizZone(container, unitData) {
   // --- 1. DATA PREPARATION ---
   const curUnit = unitData.id || window.currentUnitId || '';
-  const isKs2Quiz =
-    String(curUnit).toLowerCase().startsWith('ks2_') ||
-    Boolean(unitData?.is_ks2 || unitData?.keyStage === 'KS2');
+  const isKs2Quiz = isKs2UnitId(curUnit, unitData);
+  const calCopy = getCalibrationCopy(isKs2Quiz);
   let quizPack = [];
   let masterBank = [];
   let vocabBank = [];
@@ -187,6 +199,7 @@ export function renderQuizZone(container, unitData) {
   const initialWeakCount = initialWeak.length;
   const initialRedCount = initialWeak.filter((w) => w.tier === 'red').length;
   const initialAmberCount = initialWeak.filter((w) => w.tier === 'amber').length;
+  const initialDueTraps = getDueTraps(curUnit);
 
   const hasUnitMuseum = Boolean(
     curUnit && !isMuseumExcludedUnit(curUnit) && getUnitRelicCollection(curUnit),
@@ -231,6 +244,22 @@ export function renderQuizZone(container, unitData) {
                 </div>
                 <button id="btn-quick-drill-weak" style="background: ${isKs2Quiz ? '#d97706' : '#dc2626'}; color: #ffffff; border: none; padding: 9px 18px; border-radius: 6px; font-weight: 800; font-size: 0.88rem; cursor: pointer; display: flex; align-items: center; gap: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.2); transition: all 0.15s ease;">
                     <i class="fa-solid fa-bolt" style="color: #fef08a;"></i> ${isKs2Quiz ? 'Practise Tricky Questions' : 'Drill My Weak Spots'}
+                </button>
+            </div>
+
+            <!-- 7-DAY DUE TRAPS WARM-UP BANNER (OPT-IN) -->
+            <div id="due-traps-quick-banner" style="background: linear-gradient(135deg, #fffbeb, #eef2ff); border: 1.5px solid #818cf8; border-radius: 12px; padding: 12px 18px; margin-bottom: 16px; display: ${initialDueTraps.length > 0 ? 'flex' : 'none'}; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; box-shadow: 0 4px 12px rgba(79,70,229,0.08);">
+                <div style="display: flex; align-items: center; gap: 14px;">
+                    <div style="width: 42px; height: 42px; border-radius: 50%; background: #fef3c7; display: flex; align-items: center; justify-content: center; color: #b45309; font-size: 1.2rem; border: 2px solid #818cf8; flex-shrink: 0;">
+                        <i class="fa-solid fa-compass"></i>
+                    </div>
+                    <div>
+                        <div class="due-traps-title" style="font-weight: 800; color: #312e81; font-size: 0.98rem;">${calCopy.dueBannerTitle(initialDueTraps.length)}</div>
+                        <div class="due-traps-sub" style="font-size: 0.84rem; color: #475569;">${calCopy.dueBannerSub}</div>
+                    </div>
+                </div>
+                <button type="button" id="btn-quick-due-traps" style="background: #4f46e5; color: #ffffff; border: none; padding: 9px 18px; border-radius: 8px; font-weight: 800; font-size: 0.86rem; cursor: pointer; display: inline-flex; align-items: center; gap: 7px;">
+                    <i class="fa-solid fa-rotate-left"></i> ${calCopy.dueBannerBtn}
                 </button>
             </div>
 
@@ -342,12 +371,28 @@ export function renderQuizZone(container, unitData) {
         quickBanner.style.display = 'flex';
         const sub = quickBanner.querySelector('.weak-banner-sub');
         if (sub) {
-          sub.textContent = `${redCount} Urgent (Red) • ${amberCount} Recovering (Amber) • Master them with a 1-click rapid recall test`;
+          sub.textContent = isKs2Quiz
+            ? 'Turn tricky questions into gold stars with a quick practice round!'
+            : `${redCount} Urgent (Red) • ${amberCount} Recovering (Amber) • Master them with a 1-click rapid recall test`;
         }
         const title = quickBanner.querySelector('.weak-banner-title');
         if (title) {
-          title.textContent = `Spaced Repetition: ${count} Target Questions Need Review`;
+          title.textContent = isKs2Quiz
+            ? `Practice Boost: ${count} Tricky ${count === 1 ? 'Question' : 'Questions'} to Try Again!`
+            : `Spaced Repetition: ${count} Target Questions Need Review`;
         }
+      }
+    }
+
+    const dueBanner = container.querySelector('#due-traps-quick-banner');
+    if (dueBanner) {
+      const dueNow = getDueTraps(curUnit);
+      if (dueNow.length === 0) {
+        dueBanner.style.display = 'none';
+      } else {
+        dueBanner.style.display = 'flex';
+        const tEl = dueBanner.querySelector('.due-traps-title');
+        if (tEl) tEl.textContent = calCopy.dueBannerTitle(dueNow.length);
       }
     }
   }
@@ -430,6 +475,38 @@ export function renderQuizZone(container, unitData) {
   if (btnQuickDrillWeak) {
     btnQuickDrillWeak.addEventListener('click', () => {
       startWeakSpotsDrill();
+    });
+  }
+
+  const btnQuickDueTraps = container.querySelector('#btn-quick-due-traps');
+  if (btnQuickDueTraps) {
+    btnQuickDueTraps.addEventListener('click', () => {
+      const dueNow = getDueTraps(curUnit);
+      if (dueNow.length === 0) return;
+      const trapSet = dueNow.map((t) => {
+        let options = t.options;
+        if (!options || options.length < 2) {
+          const poolAnswers = quizPack.map((qp) => qp.a).filter((ans) => ans && ans !== t.a);
+          const wrongSample = poolAnswers.sort(() => 0.5 - Math.random()).slice(0, 3);
+          while (wrongSample.length < 3) wrongSample.push('Alternative Historical Factor');
+          options = [t.a, ...wrongSample].sort(() => 0.5 - Math.random());
+        }
+        return {
+          id: t.id,
+          q: t.q,
+          a: t.a,
+          options,
+          source: t.source || (isKs2Quiz ? 'Memory Re-Check' : '7-Day Trap Re-Check'),
+          explanation: t.explanation || '',
+        };
+      });
+      modeSelect.style.display = 'none';
+      uiContainer.style.display = 'block';
+      startQuiz(
+        trapSet,
+        isKs2Quiz ? `🧭 Memory Re-Check (${trapSet.length})` : `🧭 7-Day Trap Re-Check (${trapSet.length})`,
+        true,
+      );
     });
   }
 
@@ -663,6 +740,7 @@ export function renderQuizZone(container, unitData) {
   function startQuiz(questionsSet, title, trackProgress, onReplay = null) {
     let currentIndex = 0;
     let score = 0;
+    const calSession = createCalibrationSession(isKs2Quiz);
 
     const allAnswers = questionsSet.map((q) => q.a);
     const orderedQuestions = shuffleArray([...questionsSet]);
@@ -685,17 +763,27 @@ export function renderQuizZone(container, unitData) {
           typeof onReplay === 'function'
             ? onReplay
             : () => startQuiz(questionsSet, title, trackProgress);
-        renderResults(score, sessionQuestions.length, trackProgress, replayHandler);
+        renderResults(score, sessionQuestions.length, trackProgress, replayHandler, calSession);
         return;
       }
 
       const q = sessionQuestions[currentIndex];
+      const calEnabled = isCalibrationEnabled();
+      let pendingChoice = null;
+      let locked = false;
 
       let qHtml = `
                 <div style="background: white; border-radius: 12px; padding: 20px 24px; box-shadow: 0 10px 25px rgba(0,0,0,0.05); text-align: center;">
-                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; color: #64748b; font-size: 0.88rem;">
+                    <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; color: #64748b; font-size: 0.88rem;">
                         <span><strong>${title}</strong></span>
-                        <span>Question ${currentIndex + 1} of ${sessionQuestions.length}</span>
+                        <div style="display: inline-flex; align-items: center; gap: 10px; flex-wrap: wrap;">
+                            ${renderCalibrationToggleHTML({
+                              enabled: calEnabled,
+                              isKs2: isKs2Quiz,
+                              id: 'quiz-cal-toggle',
+                            })}
+                            <span>Question ${currentIndex + 1} of ${sessionQuestions.length}</span>
+                        </div>
                     </div>
                     <h2 style="font-size: 1.35rem; color: #0f172a; margin: 0 0 18px 0; line-height: 1.35;">${q.q}</h2>
                     ${q.img ? `<img src="${q.img}" style="max-height: 210px; max-width: 100%; border-radius: 8px; margin-bottom: 16px; object-fit: contain; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">` : ''}
@@ -703,7 +791,7 @@ export function renderQuizZone(container, unitData) {
                         ${q.shuffledOptions
                           .map(
                             (opt, i) => `
-                            <button class="btn-quiz-option quiz-option-btn" data-answer="${opt.replace(/"/g, '&quot;')}" style="display: flex; align-items: center; text-align: left;">
+                            <button type="button" class="btn-quiz-option quiz-option-btn" data-opt-idx="${i}" data-answer="${opt.replace(/"/g, '&quot;')}" aria-pressed="false" style="display: flex; align-items: center; text-align: left;">
                                 <span style="display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; width: 28px; height: 28px; background: #e2e8f0; border-radius: 50%; margin-right: 12px; font-weight: bold; color: #64748b; font-size: 0.85rem;">${String.fromCharCode(65 + i)}</span>
                                 <span>${opt}</span>
                             </button>
@@ -711,99 +799,202 @@ export function renderQuizZone(container, unitData) {
                           )
                           .join('')}
                     </div>
-                    <div id="quiz-feedback" style="margin-top: 16px;"></div>
+                    <div id="quiz-confidence-slot" class="hh-cal-slot" style="max-width: 740px; margin-left: auto; margin-right: auto;">${
+                      calEnabled ? renderConfidenceBarHTML({ isKs2: isKs2Quiz, hasSelection: false }) : ''
+                    }</div>
+                    <div id="quiz-feedback" style="margin-top: 16px; max-width: 740px; margin-left: auto; margin-right: auto;" aria-live="polite"></div>
                 </div>
             `;
 
       uiContainer.innerHTML = qHtml;
 
       const btns = uiContainer.querySelectorAll('.quiz-option-btn');
+      const confSlot = uiContainer.querySelector('#quiz-confidence-slot');
+      const fbEl = uiContainer.querySelector('#quiz-feedback');
+      const toggleBtn = uiContainer.querySelector('#quiz-cal-toggle');
+
+      function gradeSelection(selected, confidence) {
+        if (locked) return;
+        locked = true;
+        btns.forEach((b) => {
+          b.disabled = true;
+          b.classList.remove('hh-cal-option-pending');
+        });
+        if (confSlot) confSlot.innerHTML = '';
+
+        const correct = q.a;
+        const isCorrect = selected === correct;
+        const chosenBtn = Array.from(btns).find(
+          (b) => q.shuffledOptions[parseInt(b.dataset.optIdx || '0', 10)] === selected,
+        );
+
+        if (isCorrect) {
+          if (chosenBtn) {
+            chosenBtn.style.background = '#dcfce7';
+            chosenBtn.style.borderColor = '#22c55e';
+            chosenBtn.style.color = '#166534';
+          }
+          score++;
+        } else {
+          if (chosenBtn) {
+            chosenBtn.style.background = '#fef3c7';
+            chosenBtn.style.borderColor = '#f59e0b';
+            chosenBtn.style.color = '#78350f';
+          }
+          const correctBtn = Array.from(btns).find(
+            (b) => q.shuffledOptions[parseInt(b.dataset.optIdx || '0', 10)] === correct,
+          );
+          if (correctBtn) {
+            correctBtn.style.background = '#dcfce7';
+            correctBtn.style.borderColor = '#22c55e';
+            correctBtn.style.color = '#166534';
+          }
+        }
+
+        const outcome = calSession.record({
+          id: q.id,
+          unitId: curUnit,
+          q: q.q,
+          a: q.a,
+          options: q.options,
+          source: q.source,
+          explanation: q.explanation,
+          chosen: selected,
+          confidence,
+          isCorrect,
+        });
+
+        if (trackProgress && q.id) {
+          recordQuestionResult(q.id, isCorrect, q, curUnit, { confidence });
+        }
+
+        if (outcome.uncalibrated) {
+          const wasWeak = q.isWeakSpotDrill || (q.id && state.weakSpots && state.weakSpots[q.id]);
+          const promoBadge =
+            isCorrect && wasWeak
+              ? `<span style="display: inline-block; background: #dcfce7; color: #15803d; border: 1px solid #86efac; padding: 2px 8px; border-radius: 4px; font-size: 0.8rem; font-weight: 800; margin-left: 10px;"><i class="fa-solid fa-arrow-trend-up"></i> Promoted to Amber / Mastered!</span>`
+              : '';
+          fbEl.innerHTML = isCorrect
+            ? `<div style="color: #16a34a; font-weight: bold; font-size: 1.15rem;"><i class="fa-solid fa-circle-check"></i> Correct! ${promoBadge}</div>`
+            : `<div style="color: #b45309; font-weight: bold; font-size: 1.1rem;"><i class="fa-solid fa-lightbulb"></i> Not quite — the answer is ${correct}</div>`;
+          if (q.explanation) {
+            const expDiv = document.createElement('div');
+            expDiv.className = 'quiz-explanation-box';
+            expDiv.style.cssText =
+              'margin-top: 12px; padding: 14px 18px; background: #f8fafc; border-left: 4px solid #8b5cf6; border-radius: 6px; font-size: 0.95rem; color: #1e293b; text-align: left; line-height: 1.5; box-shadow: 0 1px 3px rgba(0,0,0,0.05);';
+            expDiv.innerHTML = `<strong style="color: #6d28d9; display: block; margin-bottom: 4px; font-size: 0.95rem;">The Explanation:</strong><span>${q.explanation}</span>`;
+            fbEl.appendChild(expDiv);
+          }
+        } else {
+          fbEl.innerHTML = renderCalibrationFeedbackHTML({
+            outcome,
+            chosen: selected,
+            correctAnswer: correct,
+            explanation: q.explanation,
+            isKs2: isKs2Quiz,
+          });
+        }
+
+        const nextBtn = document.createElement('button');
+        nextBtn.type = 'button';
+        nextBtn.innerHTML =
+          currentIndex === sessionQuestions.length - 1
+            ? 'See Results <i class="fa-solid fa-arrow-right"></i>'
+            : 'Next Question <i class="fa-solid fa-arrow-right"></i>';
+        nextBtn.style.cssText =
+          'margin-top: 15px; background: #3b82f6; color: white; border: none; padding: 12px 25px; border-radius: 8px; font-size: 1rem; font-weight: bold; cursor: pointer; transition: background 0.2s;';
+        nextBtn.addEventListener('click', () => {
+          currentIndex++;
+          renderQuestion();
+        });
+        fbEl.appendChild(nextBtn);
+      }
+
+      function bindConfidenceBar() {
+        if (!confSlot) return;
+        confSlot.querySelectorAll('.hh-cal-btn[data-confidence]').forEach((cBtn) => {
+          cBtn.addEventListener('click', () => {
+            if (locked || pendingChoice === null) return;
+            gradeSelection(pendingChoice, cBtn.dataset.confidence);
+          });
+        });
+      }
+
+      toggleBtn?.addEventListener('click', () => {
+        if (locked) return;
+        const nextVal = !isCalibrationEnabled();
+        setCalibrationEnabled(nextVal);
+        toggleBtn.setAttribute('aria-checked', nextVal ? 'true' : 'false');
+        toggleBtn.classList.toggle('is-on', nextVal);
+        toggleBtn.classList.toggle('is-off', !nextVal);
+        const strongEl = toggleBtn.querySelector('strong');
+        if (strongEl) strongEl.textContent = nextVal ? 'On' : 'Off';
+
+        if (!nextVal) {
+          if (confSlot) confSlot.innerHTML = '';
+          if (pendingChoice !== null) {
+            gradeSelection(pendingChoice, null);
+          }
+        } else if (confSlot) {
+          confSlot.innerHTML = renderConfidenceBarHTML({
+            isKs2: isKs2Quiz,
+            hasSelection: pendingChoice !== null,
+          });
+          bindConfidenceBar();
+        }
+      });
+
       btns.forEach((btn) => {
         btn.addEventListener('mouseover', () => {
-          if (!btn.disabled) {
+          if (!btn.disabled && !btn.classList.contains('hh-cal-option-pending')) {
             btn.style.background = '#eff6ff';
             btn.style.borderColor = '#bfdbfe';
           }
         });
         btn.addEventListener('mouseout', () => {
-          if (!btn.disabled) {
+          if (!btn.disabled && !btn.classList.contains('hh-cal-option-pending')) {
             btn.style.background = '#f8fafc';
             btn.style.borderColor = '#e2e8f0';
           }
         });
         btn.addEventListener('click', () => {
-          if (btn.disabled) return;
-          btns.forEach((b) => (b.disabled = true)); // Lock all
+          if (btn.disabled || locked) return;
+          const optIdx = parseInt(btn.dataset.optIdx || '0', 10);
+          const selected = q.shuffledOptions[optIdx];
 
-          const selected = btn.dataset.answer;
-          const correct = q.a;
-
-          if (selected === correct) {
-            btn.style.background = '#dcfce7';
-            btn.style.borderColor = '#22c55e';
-            btn.style.color = '#166534';
-            score++;
-
-            const wasWeak = q.isWeakSpotDrill || (q.id && state.weakSpots && state.weakSpots[q.id]);
-            const promoBadge = wasWeak
-              ? `<span style="display: inline-block; background: #dcfce7; color: #15803d; border: 1px solid #86efac; padding: 2px 8px; border-radius: 4px; font-size: 0.8rem; font-weight: 800; margin-left: 10px;"><i class="fa-solid fa-arrow-trend-up"></i> Promoted to Amber / Mastered!</span>`
-              : '';
-            uiContainer.querySelector('#quiz-feedback').innerHTML =
-              `<div style="color: #16a34a; font-weight: bold; font-size: 1.2rem;"><i class="fa-solid fa-circle-check"></i> Correct! ${promoBadge}</div>`;
-
-            if (trackProgress && q.id) {
-              updateLeitnerBox(q.id, true);
-              saveProgress();
-              recordQuestionResult(q.id, true, q, curUnit);
-            }
-          } else {
-            btn.style.background = '#fee2e2';
-            btn.style.borderColor = '#ef4444';
-            btn.style.color = '#991b1b';
-
-            const correctBtn = Array.from(btns).find((b) => b.dataset.answer === correct);
-            if (correctBtn) {
-              correctBtn.style.background = '#dcfce7';
-              correctBtn.style.borderColor = '#22c55e';
-            }
-            uiContainer.querySelector('#quiz-feedback').innerHTML =
-              `<div style="color: #dc2626; font-weight: bold; font-size: 1.2rem;"><i class="fa-solid fa-circle-xmark"></i> Incorrect. The answer was ${correct} <span style="display: inline-block; background: #fee2e2; color: #991b1b; border: 1px solid #fca5a5; padding: 2px 8px; border-radius: 4px; font-size: 0.8rem; font-weight: 800; margin-left: 10px;"><i class="fa-solid fa-crosshairs"></i> Saved to Weak Spots</span></div>`;
-
-            if (trackProgress && q.id) {
-              updateLeitnerBox(q.id, false);
-              saveProgress();
-              recordQuestionResult(q.id, false, q, curUnit);
-            }
+          if (!isCalibrationEnabled()) {
+            gradeSelection(selected, null);
+            return;
           }
 
-          if (q.explanation) {
-            const expDiv = document.createElement('div');
-            expDiv.className = 'quiz-explanation-box';
-            expDiv.style.cssText =
-              'margin-top: 15px; padding: 14px 18px; background: #f8fafc; border-left: 4px solid #8b5cf6; border-radius: 6px; font-size: 0.95rem; color: #1e293b; text-align: left; line-height: 1.5; box-shadow: 0 1px 3px rgba(0,0,0,0.05);';
-            expDiv.innerHTML = `<strong style="color: #6d28d9; display: block; margin-bottom: 4px; font-size: 0.95rem;">The Explanation:</strong><span>${q.explanation}</span>`;
-            uiContainer.querySelector('#quiz-feedback').appendChild(expDiv);
-          }
-
-          const nextBtn = document.createElement('button');
-          nextBtn.innerHTML =
-            currentIndex === sessionQuestions.length - 1
-              ? 'See Results <i class="fa-solid fa-arrow-right"></i>'
-              : 'Next Question <i class="fa-solid fa-arrow-right"></i>';
-          nextBtn.style.cssText =
-            'margin-top: 15px; background: #3b82f6; color: white; border: none; padding: 12px 25px; border-radius: 6px; font-size: 1rem; font-weight: bold; cursor: pointer; transition: background 0.2s;';
-          nextBtn.addEventListener('click', () => {
-            currentIndex++;
-            renderQuestion();
+          pendingChoice = selected;
+          btns.forEach((b) => {
+            const isThis = b === btn;
+            b.classList.toggle('hh-cal-option-pending', isThis);
+            b.setAttribute('aria-pressed', isThis ? 'true' : 'false');
+            if (!isThis) {
+              b.style.background = '#f8fafc';
+              b.style.borderColor = '#e2e8f0';
+            } else {
+              b.style.background = '';
+              b.style.borderColor = '';
+            }
           });
-          uiContainer.querySelector('#quiz-feedback').appendChild(nextBtn);
+
+          if (confSlot) {
+            confSlot.innerHTML = renderConfidenceBarHTML({
+              isKs2: isKs2Quiz,
+              hasSelection: true,
+            });
+            bindConfidenceBar();
+          }
         });
       });
     }
     renderQuestion();
   }
 
-  function renderResults(score, total, fromLevels, onReplay = null) {
+  function renderResults(score, total, fromLevels, onReplay = null, calSession = null) {
     const percentage = Math.round((score / Math.max(1, total)) * 100);
     if (total >= 1) {
       recordRetrievalXp({
@@ -821,27 +1012,45 @@ export function renderQuizZone(container, unitData) {
     let icon = '';
 
     if (percentage >= 80) {
-      message = 'Excellent work! You have a great historical memory.';
+      message = isKs2Quiz
+        ? 'Great detective work! You remembered lots of key clues.'
+        : 'Excellent work! You have a great historical memory.';
       color = '#16a34a'; // green
       icon = 'fa-trophy';
     } else if (percentage >= 50) {
-      message = "Good effort! Practise again now while it's fresh to lock in 100%.";
+      message = isKs2Quiz
+        ? 'Good effort! Have another go to lock in even more clues.'
+        : "Good effort! Practise again now while it's fresh to lock in 100%.";
       color = '#ca8a04'; // yellow
       icon = 'fa-star';
     } else {
-      message = 'Keep practising! Review the answers and run it again shuffled.';
-      color = '#dc2626'; // red
+      message = isKs2Quiz
+        ? 'Good try! Read the clues below and try again whenever you are ready.'
+        : 'Keep practising! Review the answers and run it again shuffled.';
+      color = '#0284c7'; // calm sky-blue (non-punitive)
       icon = 'fa-book-open';
     }
 
+    const calSummary = calSession ? calSession.getSummary() : null;
+    const trapPracticeItems = calSession ? calSession.getTrapPracticeItems() : [];
+    const mirrorHtml = calSummary
+      ? renderCalibrationMirrorHTML({
+          summary: calSummary,
+          isKs2: isKs2Quiz,
+          trapReplayBtnId: trapPracticeItems.length > 0 ? 'hh-cal-practise-traps-btn' : '',
+        })
+      : '';
+
     let resHtml = `
-            <div style="background: white; border-radius: 12px; padding: 40px 30px; box-shadow: 0 10px 25px rgba(0,0,0,0.05); text-align: center;">
-                <div style="font-size: 4rem; color: ${color}; margin-bottom: 10px;"><i class="fa-solid ${icon}"></i></div>
-                <h2 style="font-size: 2rem; color: #0f172a; margin-bottom: 10px;">Quiz Complete!</h2>
-                <div style="font-size: 3rem; font-weight: 800; color: ${color}; margin-bottom: 10px;">${score} / ${total}</div>
-                <p style="color: #64748b; font-size: 1.1rem; margin-bottom: 30px;">${message}</p>
-                
-                <div style="display: flex; justify-content: center; gap: 10px; flex-wrap: wrap;">
+            <div style="background: white; border-radius: 12px; padding: 34px 26px; box-shadow: 0 10px 25px rgba(0,0,0,0.05); text-align: center;">
+                <div style="font-size: 3.5rem; color: ${color}; margin-bottom: 10px;"><i class="fa-solid ${icon}"></i></div>
+                <h2 style="font-size: 1.9rem; color: #0f172a; margin-bottom: 8px;">Quiz Complete!</h2>
+                <div style="font-size: 2.8rem; font-weight: 800; color: ${color}; margin-bottom: 8px;">${score} / ${total}</div>
+                <p style="color: #64748b; font-size: 1.05rem; margin-bottom: 20px;">${message}</p>
+
+                ${mirrorHtml}
+
+                <div style="display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin-top: 20px;">
                   ${
                     typeof onReplay === 'function'
                       ? `<button id="replay-quiz-btn" style="background: #16a34a; color: white; border: none; padding: 12px 25px; border-radius: 6px; font-size: 1rem; font-weight: 800; cursor: pointer; box-shadow: 0 4px 12px rgba(22,163,74,0.28);">
@@ -864,6 +1073,15 @@ export function renderQuizZone(container, unitData) {
         `;
     uiContainer.innerHTML = resHtml;
 
+    uiContainer.querySelector('#hh-cal-practise-traps-btn')?.addEventListener('click', () => {
+      if (trapPracticeItems.length === 0) return;
+      startQuiz(
+        trapPracticeItems,
+        isKs2Quiz ? '🧭 Tricky Traps Re-Check' : '🧭 Caught Traps & Lucky Hits',
+        fromLevels,
+        onReplay,
+      );
+    });
     uiContainer.querySelector('#replay-quiz-btn')?.addEventListener('click', () => {
       onReplay();
     });

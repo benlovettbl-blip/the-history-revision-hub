@@ -399,6 +399,19 @@ body.sen-mode .hh-mqa-root {
   color: #ffffff;
 }
 
+.hh-mqa-opt-btn.is-pending {
+  background: var(--hh-cal-pending-bg, #eef2ff) !important;
+  border-color: var(--hh-cal-pending-border, #4f46e5) !important;
+  color: var(--hh-cal-pending-ink, #312e81) !important;
+  font-weight: 700;
+}
+
+.hh-mqa-opt-btn.is-pending .hh-mqa-opt-letter {
+  background: #4f46e5;
+  border-color: #4f46e5;
+  color: #ffffff;
+}
+
 .hh-mqa-opt-btn.is-dimmed {
   opacity: 0.58;
 }
@@ -435,6 +448,32 @@ body.sen-mode .hh-mqa-root {
 
 .hh-mqa-feedback-sheet.tone-wrong {
   border-top-color: #ef4444;
+}
+
+.hh-mqa-feedback-sheet.tone-cal {
+  border-top-color: #4f46e5;
+}
+
+.hh-mqa-feedback-sheet.tone-trap {
+  border-top-color: #f59e0b;
+}
+
+.hh-mqa-feedback-sheet.tone-lucky {
+  border-top-color: #0284c7;
+}
+
+.hh-mqa-feedback-sheet.tone-cal .hh-mqa-feedback-inner,
+.hh-mqa-feedback-sheet.tone-trap .hh-mqa-feedback-inner,
+.hh-mqa-feedback-sheet.tone-lucky .hh-mqa-feedback-inner {
+  gap: 8px;
+}
+
+.hh-mqa-feedback-sheet.tone-trap .hh-mqa-continue-btn {
+  background: #4f46e5;
+}
+
+.hh-mqa-feedback-sheet.tone-lucky .hh-mqa-continue-btn {
+  background: #0284c7;
 }
 
 .hh-mqa-feedback-inner {

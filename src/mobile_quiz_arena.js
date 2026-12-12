@@ -11,6 +11,7 @@ import {
 } from './mobile_gamification.js';
 import { recordRetrievalXp, recordFlashcardCardMastery } from './engine/study_xp_tracker.js';
 import './mobile_quiz_arena.css';
+import './engine/confidence_calibration.css';
 import { state } from './state.js';
 import {
   ensureUnitLoaded,
@@ -23,6 +24,18 @@ import {
   getPinnedUnits,
   pinSingleUnitQuick,
 } from './mobile_app_shell.js';
+import { isKs2UnitId } from './utils/ks2_mode.js';
+import {
+  isCalibrationEnabled,
+  setCalibrationEnabled,
+  getCalibrationCopy,
+  createCalibrationSession,
+  getDueTraps,
+  renderCalibrationToggleHTML,
+  renderConfidenceBarHTML,
+  renderCalibrationFeedbackHTML,
+  renderCalibrationMirrorHTML,
+} from './engine/confidence_calibration.js';
 
 const COURSE_LOOKUP = new Map(CANONICAL_COURSES.map((c) => [c.id, c]));
 
@@ -329,11 +342,14 @@ function collectMistakesPool(activeUnitId, activeUnitData, lessonScope = 'all') 
   return combined;
 }
 
-function buildMcqRoundState(questions, { isBlitz = false, isMistakes = false } = {}) {
+function buildMcqRoundState(
+  questions,
+  { isBlitz = false, isMistakes = false, isDueTraps = false, isKs2 = false } = {},
+) {
   const rng = isBlitz ? createSeededRandom(`blitz_${getTodayIso()}`) : Math.random;
-  let selected = isMistakes ? questions.slice(0, 10) : [];
+  let selected = isMistakes || isDueTraps ? questions.slice(0, 10) : [];
 
-  if (!isMistakes) {
+  if (!isMistakes && !isDueTraps) {
     if (isBlitz) {
       selected = shuffleWithRng(questions, rng).slice(0, 8);
     } else {
@@ -362,12 +378,17 @@ function buildMcqRoundState(questions, { isBlitz = false, isMistakes = false } =
     combo: 0,
     maxCombo: 0,
     answered: false,
+    pendingOpt: null,
     selectedOpt: null,
     isCorrect: false,
+    lastOutcome: null,
     finished: false,
     xpAwarded: 0,
     isBlitz,
     isMistakes,
+    isDueTraps,
+    dueBannerDismissed: false,
+    calSession: !isBlitz ? createCalibrationSession(isKs2) : null,
     secondsLeft: isBlitz ? 60 : 0,
     timerPaused: false,
   };
@@ -880,15 +901,33 @@ function renderMcqStage(rootEl) {
       COURSE_LOOKUP.get(arenaSession.unitId)?.title ||
       stripPlainText(arenaSession.unitData?.title || 'History Recall');
 
+    const isKs2 = isKs2UnitId(arenaSession.unitId, arenaSession.unitData);
     const receiptTitle = mcq.isBlitz
       ? '\uD83D\uDE8C Daily Bus Blitz Complete!'
       : mcq.isMistakes
         ? '\uD83C\uDFAF Mistakes Drill Complete!'
-        : 'Quick Quiz Complete!';
+        : mcq.isDueTraps
+          ? (isKs2 ? '\uD83E\uDDED Memory Re-Check Complete!' : '\uD83E\uDDED Trap Re-Check Complete!')
+          : 'Quick Quiz Complete!';
 
     const receiptSubtitle = mcq.isBlitz
       ? `${mcq.secondsLeft > 0 ? `${60 - mcq.secondsLeft}s sprint` : '60s time up'} \u00B7 Max Combo x${Math.max(1, mcq.maxCombo)}`
       : courseTitle;
+
+    const calSummary = !mcq.isBlitz && mcq.calSession ? mcq.calSession.getSummary() : null;
+    const trapPracticeItems =
+      !mcq.isBlitz && mcq.calSession ? mcq.calSession.getTrapPracticeItems() : [];
+    const calibrationHtml = calSummary
+      ? renderCalibrationMirrorHTML({
+          summary: calSummary,
+          isKs2,
+          compact: true,
+          trapReplayOnclick:
+            trapPracticeItems.length > 0
+              ? 'window.__hhMqaPracticeTraps && window.__hhMqaPracticeTraps()'
+              : '',
+        })
+      : '';
 
     const hasCloze = Array.isArray(arenaSession.unitData?.lessons) &&
       arenaSession.unitData.lessons.some(
@@ -907,6 +946,7 @@ function renderMcqStage(rootEl) {
         onReplayJS: 'window.__hhMqaReplayRound && window.__hhMqaReplayRound()',
         onMistakesJS: 'window.__hhMqaGoMistakes && window.__hhMqaGoMistakes()',
         mistakesCount: mistakesLeft,
+        calibrationHtml,
       })}
       ${
         hasCloze
@@ -926,6 +966,8 @@ function renderMcqStage(rootEl) {
   }
 
   // Active Question Render
+  const isKs2 = isKs2UnitId(arenaSession.unitId, arenaSession.unitData);
+  const calEnabled = !mcq.isBlitz && isCalibrationEnabled();
   const qItem = mcq.questions[mcq.index];
   const total = mcq.questions.length;
   const gSummary = getGamificationSummary();
@@ -937,13 +979,40 @@ function renderMcqStage(rootEl) {
     ? COURSE_LOOKUP.get(qItem.unitId)?.title?.split('(')[0]?.trim() || qItem.source
     : qItem.source;
 
+  const dueTraps =
+    !mcq.isBlitz && !mcq.isMistakes && !mcq.isDueTraps && !mcq.dueBannerDismissed && mcq.index === 0 && !mcq.answered
+      ? getDueTraps(arenaSession.unitId)
+      : [];
+  const calCopy = getCalibrationCopy(isKs2);
+
   const letters = ['A', 'B', 'C', 'D'];
 
   stageEl.innerHTML = `
+    ${
+      dueTraps.length > 0
+        ? `<div class="hh-mqa-due-traps-chip" style="margin-bottom:8px;padding:8px 10px;border-radius:11px;border:1.5px solid #818cf8;background:var(--hh-cal-trap-bg, #fffbeb);display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+            <span style="font-size:0.76rem;font-weight:800;color:var(--hh-cal-trap-ink, #451a03);">\uD83E\uDDED ${escapeHtml(calCopy.dueBannerTitle(dueTraps.length))}</span>
+            <div style="display:inline-flex;align-items:center;gap:6px;">
+              <button type="button" id="hh-mqa-due-traps-go" style="min-height:32px;padding:4px 10px;border-radius:8px;border:none;background:#4f46e5;color:#ffffff;font-size:0.74rem;font-weight:800;cursor:pointer;">${escapeHtml(calCopy.dueBannerBtn)}</button>
+              <button type="button" id="hh-mqa-due-traps-dismiss" aria-label="Dismiss" style="min-height:32px;min-width:32px;border-radius:8px;border:1px solid var(--mqa-border);background:var(--mqa-bg-card);color:var(--mqa-text-sub);font-weight:800;cursor:pointer;">&times;</button>
+            </div>
+          </div>`
+        : ''
+    }
     <div class="hh-mqa-card">
       <div class="hh-mqa-hud">
         <span>${mcq.isBlitz ? `\uD83D\uDE8C Q ${mcq.index + 1}/${total}` : `Q ${mcq.index + 1}/${total}`}</span>
         <div class="hh-mqa-hud-badges">
+          ${
+            !mcq.isBlitz
+              ? renderCalibrationToggleHTML({
+                  enabled: calEnabled,
+                  isKs2,
+                  id: 'hh-mqa-cal-toggle',
+                  compact: true,
+                })
+              : ''
+          }
           ${
             mcq.isBlitz
               ? `<span class="hh-mqa-badge combo" id="hh-mqa-blitz-timer">\u23F1 ${mcq.secondsLeft}s</span>
@@ -974,12 +1043,15 @@ function renderMcqStage(rootEl) {
               } else {
                 stateClass = 'is-dimmed';
               }
+            } else if (calEnabled && opt === mcq.pendingOpt) {
+              stateClass = 'is-pending';
             }
             return `
               <button
                 type="button"
                 class="hh-mqa-opt-btn ${stateClass}"
                 data-opt-idx="${idx}"
+                aria-pressed="${!mcq.answered && calEnabled && opt === mcq.pendingOpt ? 'true' : 'false'}"
                 ${mcq.answered ? 'disabled' : ''}
               >
                 <span class="hh-mqa-opt-letter">${letters[idx] || idx + 1}</span>
@@ -992,10 +1064,92 @@ function renderMcqStage(rootEl) {
     </div>
   `;
 
+  function gradeCurrentMcq(chosen, confidence = null) {
+    if (mcq.answered) return;
+    const isRight = chosen === qItem.a;
+
+    mcq.answered = true;
+    mcq.pendingOpt = null;
+    mcq.selectedOpt = chosen;
+    mcq.isCorrect = isRight;
+    mcq.timerPaused = true;
+
+    if (isRight) {
+      mcq.correctCount += 1;
+      mcq.combo += 1;
+      if (mcq.combo > mcq.maxCombo) mcq.maxCombo = mcq.combo;
+    } else {
+      mcq.combo = 0;
+    }
+
+    if (mcq.calSession) {
+      mcq.lastOutcome = mcq.calSession.record({
+        id: qItem.id,
+        unitId: qItem.unitId || arenaSession.unitId,
+        q: qItem.q,
+        a: qItem.a,
+        options: qItem.options,
+        source: qItem.source,
+        explanation: qItem.explanation,
+        chosen,
+        confidence,
+        isCorrect: isRight,
+      });
+    } else {
+      mcq.lastOutcome = null;
+    }
+
+    recordQuestionResult(
+      qItem.id,
+      isRight,
+      {
+        q: qItem.q,
+        a: qItem.a,
+        options: qItem.options,
+        source: qItem.source,
+        explanation: qItem.explanation,
+      },
+      qItem.unitId || arenaSession.unitId,
+      { confidence },
+    );
+
+    updateMistakesPillLive(rootEl);
+    renderMcqStage(rootEl);
+
+    // In 60s Blitz, auto-advance swiftly on correct answers if user hasn't tapped Continue
+    if (mcq.isBlitz && isRight) {
+      activeAutoAdvanceTimeout = setTimeout(() => {
+        if (arenaSession.mode === 'blitz' && arenaSession.mcq === mcq && mcq.answered) {
+          mcq.index += 1;
+          mcq.answered = false;
+          mcq.pendingOpt = null;
+          mcq.selectedOpt = null;
+          mcq.lastOutcome = null;
+          mcq.timerPaused = false;
+          if (mcq.index >= mcq.questions.length) mcq.finished = true;
+          renderMcqStage(rootEl);
+        }
+      }, 680);
+    }
+  }
+
   // Sync Pinned Zero-Jump Bottom Feedback Sheet
   if (mcq.answered) {
     const isLast = mcq.index + 1 >= total;
-    const toneClass = mcq.isCorrect ? 'tone-correct' : 'tone-wrong';
+    const outcome = mcq.lastOutcome;
+    const useCalFb = outcome && !outcome.uncalibrated;
+    const toneClass = useCalFb
+      ? outcome.bucket === 'trap'
+        ? 'tone-trap'
+        : outcome.bucket === 'lucky'
+          ? 'tone-lucky'
+          : mcq.isCorrect
+            ? 'tone-correct'
+            : 'tone-wrong'
+      : mcq.isCorrect
+        ? 'tone-correct'
+        : 'tone-wrong';
+
     const headline = mcq.isCorrect
       ? mcq.combo >= 2
         ? `\u2713 Spot On! (${mcq.combo} in a row \uD83D\uDD25)`
@@ -1010,8 +1164,19 @@ function renderMcqStage(rootEl) {
     sheetEl.className = `hh-mqa-feedback-sheet no-print is-open ${toneClass}`;
     sheetEl.innerHTML = `
       <div class="hh-mqa-feedback-inner">
-        <div class="hh-mqa-feedback-head">${headline}</div>
-        <p class="hh-mqa-feedback-expl">${formatCleanHtml(explText)}</p>
+        ${
+          useCalFb
+            ? renderCalibrationFeedbackHTML({
+                outcome,
+                chosen: mcq.selectedOpt,
+                correctAnswer: qItem.a,
+                explanation: explText,
+                isKs2,
+                compact: true,
+              })
+            : `<div class="hh-mqa-feedback-head">${headline}</div>
+               <p class="hh-mqa-feedback-expl">${formatCleanHtml(explText)}</p>`
+        }
         <button type="button" class="hh-mqa-continue-btn" id="hh-mqa-next-btn">
           <span>${isLast ? 'See Results \u2192' : 'Continue \u2192'}</span>
         </button>
@@ -1025,17 +1190,73 @@ function renderMcqStage(rootEl) {
       }
       mcq.index += 1;
       mcq.answered = false;
+      mcq.pendingOpt = null;
       mcq.selectedOpt = null;
+      mcq.lastOutcome = null;
       mcq.timerPaused = false;
       if (mcq.index >= mcq.questions.length) {
         mcq.finished = true;
       }
       renderMcqStage(rootEl);
     });
+  } else if (calEnabled && mcq.pendingOpt) {
+    sheetEl.className = 'hh-mqa-feedback-sheet no-print is-open tone-cal';
+    sheetEl.innerHTML = `
+      <div class="hh-mqa-feedback-inner">
+        ${renderConfidenceBarHTML({ isKs2, hasSelection: true, compact: true })}
+      </div>
+    `;
+    sheetEl.querySelectorAll('.hh-cal-btn[data-confidence]').forEach((cBtn) => {
+      cBtn.addEventListener('click', () => {
+        if (mcq.answered || !mcq.pendingOpt) return;
+        gradeCurrentMcq(mcq.pendingOpt, cBtn.getAttribute('data-confidence'));
+      });
+    });
   } else {
     sheetEl.className = 'hh-mqa-feedback-sheet no-print';
     sheetEl.innerHTML = '';
   }
+
+  stageEl.querySelector('#hh-mqa-due-traps-go')?.addEventListener('click', () => {
+    const trapSet = dueTraps.map((t) => {
+      let opts = Array.isArray(t.options) && t.options.length >= 2 ? t.options : null;
+      if (!opts) {
+        const pool = extractMcqPool(arenaSession.unitId, arenaSession.unitData, 'all')
+          .map((m) => m.a)
+          .filter((ans) => ans && ans !== t.a);
+        const decoys = shuffleWithRng(pool).slice(0, 3);
+        while (decoys.length < 3) decoys.push('Alternative Historical Factor');
+        opts = [t.a, ...decoys];
+      }
+      return {
+        id: t.id,
+        unitId: t.unitId || arenaSession.unitId,
+        source: t.source || (isKs2 ? 'Memory Re-Check' : '7-Day Trap Re-Check'),
+        q: t.q,
+        a: t.a,
+        options: opts,
+        explanation: t.explanation || '',
+      };
+    });
+    arenaSession.mcq = buildMcqRoundState(trapSet, { isDueTraps: true, isKs2 });
+    renderMcqStage(rootEl);
+  });
+
+  stageEl.querySelector('#hh-mqa-due-traps-dismiss')?.addEventListener('click', () => {
+    mcq.dueBannerDismissed = true;
+    renderMcqStage(rootEl);
+  });
+
+  stageEl.querySelector('#hh-mqa-cal-toggle')?.addEventListener('click', () => {
+    if (mcq.answered) return;
+    const nextVal = !isCalibrationEnabled();
+    setCalibrationEnabled(nextVal);
+    if (!nextVal && mcq.pendingOpt) {
+      gradeCurrentMcq(mcq.pendingOpt, null);
+    } else {
+      renderMcqStage(rootEl);
+    }
+  });
 
   // Bind Option Tap Handlers
   stageEl.querySelectorAll('.hh-mqa-opt-btn').forEach((btn) => {
@@ -1043,49 +1264,11 @@ function renderMcqStage(rootEl) {
       if (mcq.answered) return;
       const optIdx = parseInt(btn.getAttribute('data-opt-idx') || '0', 10);
       const chosen = qItem.shuffledOptions[optIdx];
-      const isRight = chosen === qItem.a;
-
-      mcq.answered = true;
-      mcq.selectedOpt = chosen;
-      mcq.isCorrect = isRight;
-      mcq.timerPaused = true;
-
-      if (isRight) {
-        mcq.correctCount += 1;
-        mcq.combo += 1;
-        if (mcq.combo > mcq.maxCombo) mcq.maxCombo = mcq.combo;
+      if (calEnabled) {
+        mcq.pendingOpt = chosen;
+        renderMcqStage(rootEl);
       } else {
-        mcq.combo = 0;
-      }
-
-      recordQuestionResult(
-        qItem.id,
-        isRight,
-        {
-          q: qItem.q,
-          a: qItem.a,
-          options: qItem.options,
-          source: qItem.source,
-          explanation: qItem.explanation,
-        },
-        qItem.unitId || arenaSession.unitId,
-      );
-
-      updateMistakesPillLive(rootEl);
-      renderMcqStage(rootEl);
-
-      // In 60s Blitz, auto-advance swiftly on correct answers if user hasn't tapped Continue
-      if (mcq.isBlitz && isRight) {
-        activeAutoAdvanceTimeout = setTimeout(() => {
-          if (arenaSession.mode === 'blitz' && arenaSession.mcq === mcq && mcq.answered) {
-            mcq.index += 1;
-            mcq.answered = false;
-            mcq.selectedOpt = null;
-            mcq.timerPaused = false;
-            if (mcq.index >= mcq.questions.length) mcq.finished = true;
-            renderMcqStage(rootEl);
-          }
-        }, 680);
+        gradeCurrentMcq(chosen, null);
       }
     });
   });
@@ -1764,10 +1947,12 @@ async function prepareAndRenderActiveMode(rootEl) {
   const unitData = arenaSession.unitData;
   const scope = arenaSession.lessonScope;
 
+  const isKs2 = isKs2UnitId(unitId, unitData);
+
   if (mode === 'blitz') {
     const combinedQuestions = unitData ? extractMcqPool(unitId, unitData, scope) : [];
 
-    arenaSession.mcq = buildMcqRoundState(combinedQuestions, { isBlitz: true });
+    arenaSession.mcq = buildMcqRoundState(combinedQuestions, { isBlitz: true, isKs2: false });
     renderMcqStage(rootEl);
     startBlitzCountdown(rootEl);
     return;
@@ -1775,7 +1960,7 @@ async function prepareAndRenderActiveMode(rootEl) {
 
   if (mode === 'mistakes') {
     const mistakes = collectMistakesPool(unitId, unitData, scope);
-    arenaSession.mcq = buildMcqRoundState(mistakes, { isMistakes: true });
+    arenaSession.mcq = buildMcqRoundState(mistakes, { isMistakes: true, isKs2 });
     renderMcqStage(rootEl);
     return;
   }
@@ -1802,7 +1987,7 @@ async function prepareAndRenderActiveMode(rootEl) {
 
   // Default: 'mcq'
   const mcqPool = extractMcqPool(unitId, unitData, scope);
-  arenaSession.mcq = buildMcqRoundState(mcqPool, { isBlitz: false, isMistakes: false });
+  arenaSession.mcq = buildMcqRoundState(mcqPool, { isBlitz: false, isMistakes: false, isKs2 });
   renderMcqStage(rootEl);
 }
 
@@ -1862,6 +2047,14 @@ function mountArenaShell(container) {
       if (document.body.contains(rootEl)) {
         switchArenaMode(rootEl, 'mistakes');
       }
+    };
+    window.__hhMqaPracticeTraps = () => {
+      if (!document.body.contains(rootEl) || !arenaSession.mcq?.calSession) return;
+      const items = arenaSession.mcq.calSession.getTrapPracticeItems();
+      if (!items || items.length === 0) return;
+      const isKs2 = isKs2UnitId(arenaSession.unitId, arenaSession.unitData);
+      arenaSession.mcq = buildMcqRoundState(items, { isDueTraps: true, isKs2 });
+      renderMcqStage(rootEl);
     };
   }
 
