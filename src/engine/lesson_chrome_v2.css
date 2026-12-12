@@ -552,6 +552,7 @@ body.hh-lesson-route-active .lesson-launchpad-container .launchpad-tabs-group {
   align-items: center;
   gap: 6px;
   flex-wrap: nowrap;
+  flex: 1 1 auto;
   overflow-x: auto;
   scrollbar-width: none;
 }
@@ -560,18 +561,9 @@ body.hh-lesson-route-active .lesson-launchpad-container .launchpad-tabs-group::-
   display: none;
 }
 
-body.hh-lesson-route-active .lesson-launchpad-container .hh-lp-overview-group {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  flex-shrink: 0;
-  margin-left: auto;
-  padding-left: 10px;
-  border-left: 1px solid rgba(148, 163, 184, 0.22);
-}
-
 body.hh-lesson-route-active .lesson-launchpad-container .hh-lp-more-trigger {
-  display: none;
+  display: inline-flex;
+  margin-left: auto;
 }
 
 body.hh-lesson-route-active .lesson-launchpad-container .launchpad-actions-group:has(.launchpad-close-btn[style*='display: none']) {
@@ -755,12 +747,9 @@ body.ks2-mode-active.hh-lesson-route-active .hh-mobile-stage-strip .hh-stage-lin
     gap: 4px;
   }
 
-  body.hh-lesson-route-active .lesson-launchpad-container .hh-lp-overview-group {
-    display: none !important;
-  }
-
   body.hh-lesson-route-active .lesson-launchpad-container .hh-lp-more-trigger {
     display: inline-flex;
+    margin-left: 0;
   }
 
   body.hh-lesson-route-active .lesson-launchpad-container .launchpad-tabs-group {

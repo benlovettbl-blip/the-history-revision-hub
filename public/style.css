@@ -4235,6 +4235,17 @@ img::after {
   border-top: 1px solid #e2e8f0;
   display: flex;
   justify-content: flex-end;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.dossier-pop-footer-left {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-right: auto;
 }
 
 .dossier-pop-jump-btn {
@@ -7399,6 +7410,18 @@ body.overlay-rose .primary-source-box,
 body.overlay-rose .do-now-box {
   background-color: #fff8f8 !important;
   border-color: #fecdd3 !important;
+}
+
+/* WCAG 2.2 AA Contrast Safeguard: deepen --text-muted under multiply-tinted light overlays (>= 6.5:1) */
+html:not([data-theme='space']).overlay-blue,
+html:not([data-theme='space']).overlay-yellow,
+html:not([data-theme='space']).overlay-green,
+html:not([data-theme='space']).overlay-rose,
+html:not([data-theme='space']) body.overlay-blue,
+html:not([data-theme='space']) body.overlay-yellow,
+html:not([data-theme='space']) body.overlay-green,
+html:not([data-theme='space']) body.overlay-rose {
+  --text-muted: #475569;
 }
 
 /* Authentic SEN / Dyslexia Mode */

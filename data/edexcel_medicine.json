@@ -1500,7 +1500,6 @@
           }
         ]
       },
-      "hook_text": "In medieval England, disease was never merely a malfunction of the physical body—it was a manifestation of divine will. The Roman Catholic Church dominated every aspect of intellectual and spiritual life, controlling university curricula, libraries, and the monastic scriptoria where hand-copied medical manuscripts were rigorously vetted for theological orthodoxy. Sickness was widely understood as divine retribution for human sin, a test of faith, or the corrupting touch of demonic forces. Even the movements of planets and stars were interpreted through a Christian lens, with doctors consulting astrological almanacs before daring to touch a patient. Questioning accepted medical doctrine was not treated as scientific debate, but as dangerous heresy. Why did the medieval Church fight so fiercely to preserve ancient pagan medicine alongside Christian dogma?",
       "learning_objectives": [
         "Explain how the medieval Catholic Church used monastic scriptoria, education, and censorship to control medical ideas.",
         "Analyse supernatural and religious explanations of disease, including divine punishment, original sin, and astrological alignments.",
@@ -2242,7 +2241,7 @@
       "enquiry": "Why did the medieval Catholic Church hold an unshakeable monopoly over beliefs about the causes of disease?",
       "banner_caption": "Public Penitential Procession of the Flagellants (1349, Chronicles of Gilles Li Muisis): Convinced epidemic pestilence was divine punishment for human sin, medieval Christians turned to public penance, prayer, and saintly intercession.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_1_1_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "spine_mode": "thematic",
       "extra_videos": [
         {
@@ -2256,7 +2255,8 @@
           "teacher_guidance": "Concise Edexcel GCSE explainer covering medieval beliefs in divine punishment, astrology, pilgrimage, and the Catholic Church's control over medical learning (c1250–c1500)."
         }
       ],
-      "narrative_audio_pending": true
+      "narrative_audio_pending": true,
+      "prologue": "Between 1250 and 1500, the Roman Catholic Church stood at the centre of English parish life and learning. When sudden sickness or leprosy struck, ordinary families and learned priests alike saw a spiritual test whose deeper rules bound medicine to faith."
     },
     {
       "id": "lesson_1_2",
@@ -3326,7 +3326,6 @@
           }
         ]
       },
-      "hook_text": "Alongside deep religious faith, medieval physicians inherited a powerful rational framework from the ancient Mediterranean: the natural medicine of Hippocrates and Galen. At its core was the Theory of the Four Humours—blood, phlegm, yellow bile, and black bile—fluids whose delicate balance determined not only physical health, but human personality and temperament. Galen expanded this into the Theory of Opposites, giving university-trained doctors a systematic logic for prescribing diets and remedies to counteract bodily excess. Armed with glass matula flasks to scrutinise urine charts and vigilant against the noxious stench of poisonous miasmas, medieval practitioners believed they possessed a complete, unshakeable science of the human body. Why was this logical, elegant system so fiercely defended for centuries despite failing to cure epidemic disease?",
       "learning_objectives": [
         "Explain how Hippocrates and Galen established natural, rational explanations for disease through clinical observation.",
         "Analyse the Theory of the Four Humours and Galen’s Theory of Opposites as systems for diagnosing and treating illness.",
@@ -4063,9 +4062,10 @@
       "enquiry": "Why did ancient ideas like the Four Humours and miasma dominate medieval medicine?",
       "banner_caption": "Claudius Galen enthroned holding his medical codex in an illuminated Greek edition printed in Venice (1500), reflecting how Galenic humoral theory dominated European university medicine for over 1,400 years.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_1_2_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "spine_mode": "thematic",
-      "narrative_audio_pending": true
+      "narrative_audio_pending": true,
+      "prologue": "In medieval England, university physicians at Oxford and Cambridge learned their craft from hand-copied Greek and Roman texts. Armed with ancient logic about bodily fluids and foul air, doctors treated classical authority as untouchable even when patients still died."
     },
     {
       "id": "lesson_1_3",
@@ -5124,7 +5124,6 @@
           }
         ]
       },
-      "hook_text": "To survive illness in medieval England, a patient entered a world where spiritual penance and violent physical intervention went hand in hand. If an affliction was sent by God, the first line of defence was prayer, fasting, pilgrimages to holy shrines, or self-flagellation to earn divine mercy. Yet physicians and barber-surgeons also intervened directly in the flesh: draining veins through phlebotomy, applying blood-sucking leeches, and administering violent herbal emetics or pewter clysters to purge corrupt humours from the digestive tract. The wealthy protected themselves with bespoke lifestyle regimens (the Regimen Sanitatis) and complex apothecary electuaries like Theriac, boasting dozens of exotic ingredients. Why did ordinary people eagerly submit to excruciating treatments that frequently weakened the body rather than healing it?",
       "learning_objectives": [
         "Explain why religious rituals (prayer, fasting, pilgrimages, flagellation) were prioritised for spiritual healing.",
         "Analyse humoral treatments of bloodletting (phlebotomy) and digestive purging (emetics, laxatives, clysters).",
@@ -5860,9 +5859,10 @@
       "enquiry": "Why did standard medieval medical treatments frequently endanger the lives of the patients they were meant to cure?",
       "banner_caption": "Early modern German medical manuscript painting of phlebotomy (bloodletting), showing a red tourniquet constricting the upper arm as venous blood streams into graduated bowls to rebalance the Four Humours.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_1_3_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "spine_mode": "thematic",
-      "narrative_audio_pending": true
+      "narrative_audio_pending": true,
+      "prologue": "Across medieval England, families facing sudden fever turned first to Latin prayers, fasting, and parish processions for divine mercy. Alongside spiritual penance, healers opened veins and dosed stomachs with harsh mixtures, raising a troubling puzzle about treatments that weakened bodies further."
     },
     {
       "id": "lesson_1_4",
@@ -6951,7 +6951,6 @@
           }
         ]
       },
-      "hook_text": "Medieval healthcare was defined by a rigid social hierarchy where class, wealth, and religion dictated who treated your body. At the summit sat university-trained physicians—elite Latin scholars who charged astronomical fees, examined urine charts, and debated ancient texts, but strictly refused to perform manual surgery or touch blood. Below them worked guild apothecaries mixing herbal compounds and barber-surgeons wielding razors, saws, and cautery irons to amputate limbs and pull teeth without pain relief. Yet the vast majority of ordinary peasants never saw a doctor; their health rested entirely on the herbal wisdom of local women and household mothers. When poor travellers fell destitute, over 1,200 monastic hospitals offered warmth, food, and prayer, but strictly enforced a rule of 'care not cure'. Why did medieval hospitals deliberately bar the sickest, most contagious patients from their doors?",
       "learning_objectives": [
         "Compare the training, status, and treatments of university physicians, guild apothecaries, and barber-surgeons.",
         "Analyse why medieval monastic hospitals prioritised spiritual 'care not cure' and barred contagious patients.",
@@ -7698,9 +7697,10 @@
       "enquiry": "How did social hierarchy and the Catholic Church shape who provided medical care in medieval England?",
       "banner_caption": "Hospital Ward Care in Late-Medieval Europe — Care of the Sick (Domenico di Bartolo fresco, 1440–1441, Ospedale di Santa Maria della Scala, Siena): Religious brothers wash patients and tend beds alongside visiting physicians.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_1_4_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "spine_mode": "thematic",
-      "narrative_audio_pending": true
+      "narrative_audio_pending": true,
+      "prologue": "In thirteenth-century England, fewer than a hundred university-trained physicians served kings, bishops, and wealthy lords for steep fees. Meanwhile, town guilds, village healers, and monastic houses filled the gap, creating a sharp divide over who received care and who was turned away."
     },
     {
       "id": "lesson_1_5",
@@ -8842,7 +8842,6 @@
           }
         ]
       },
-      "hook_text": "In June 1348, a merchant cog from Gascony docked at the Dorset port of Melcombe Regis, carrying a cargo far deadlier than wine: the Black Death. Within months, the epidemic swept across England with terrifying speed, extinguishing between a third and a half of the entire population. Victims suffered excruciating egg-sized buboes in the armpits and groin before spitting black blood in lethal pneumonic agonies. Faced with an apocalypse, contemporary medicine collapsed into panic: doctors lanced swellings with red-hot irons, strapped live chickens to open sores, or prescribed drinking crushed emeralds. Civic authorities banned street muck and King Edward III ordered London’s aldermen to clean the gutters to disperse corrupt miasma, but the dying continued unabated. How did the catastrophic demographic collapse of 1348 permanently shatter the feudal foundations of medieval society?",
       "learning_objectives": [
         "Explain the arrival and transmission of the Black Death (1348–49) and distinguish between bubonic and pneumonic plague.",
         "Analyse medieval attempts to treat and prevent the plague, including humoral remedies, miasma measures, and Edward III’s 1349 order.",
@@ -9578,8 +9577,9 @@
       "enquiry": "Why were medieval communities, doctors, and civic authorities completely powerless to stop the Black Death?",
       "banner_caption": "The Plague of Florence in 1348, as Described in Giovanni Boccaccio’s Decameron (Etching by Luigi Sabatelli, Wellcome Collection): Between 1348 and 1349, bubonic and pneumonic plague killed between one-third and one-half of England’s population.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_1_5_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
-      "narrative_audio_pending": true
+      "prologue_voice_label": "Cold-Open · Historian",
+      "narrative_audio_pending": true,
+      "prologue": "In June 1348, a trading ship from Gascony docked at Melcombe Regis in Dorset with infected rats and fleas hidden in its hold. Within months, agonising swellings and fevers tore through crowded English towns whose churches and healers stood defenceless against the catastrophe."
     },
     {
       "id": "lesson_2_1",
@@ -9677,7 +9677,6 @@
           ]
         }
       },
-      "hook_text": "In 1440, Johannes Gutenberg created a machine that shattered the Catholic Church’s monopoly on knowledge: the movable-type printing press. For the first time in human history, revolutionary scientific treatises and anatomical plates could be mass-produced identically across Europe without copyist errors or clerical censorship. Over two centuries later, King Charles II granted a Royal Charter to the Royal Society, uniting empirical scholars under the motto Nullius in Verba—\"Take nobody's word for it\". Yet, while scientific communication accelerated at blinding speed, everyday patients still swallowed crushed beetle shells and bled into pewter bowls. This is the profound paradox of the Renaissance. Why did revolutionary scientific ideas and anatomy fail to immediately transform everyday medical treatments during the Renaissance?",
       "teacher_notes": {
         "primer": "The overarching pedagogical goal of this lesson is to examine how the communications revolution of movable metal type and the institutionalisation of experimental science under the Royal Society dismantled ancient dogma. Students must understand the \"Renaissance Paradox\": while intellectual networks and scientific communication experienced revolutionary change, practical treatments and ordinary public beliefs about the causes of disease showed deep continuity.",
         "objectives": [
@@ -11407,7 +11406,7 @@
       "enquiry": "How did the invention of printing and the scientific method challenge 1,500 years of medical orthodoxy?",
       "banner_caption": "Historical engraving of an early modern Dutch printing workshop, where compositors set movable metal type and pressmen pull a wooden screw press to multiply new anatomical and medical texts.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_2_1_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "extra_videos": [
         {
           "id": "hub_gallery_wright_air_pump",
@@ -11424,7 +11423,8 @@
           "channel": "The History Revision Hub"
         }
       ],
-      "narrative_audio_pending": true
+      "narrative_audio_pending": true,
+      "prologue": "By 1500, Gutenberg's movable-type press and Caxton's Westminster workshop were replacing slow monastic copying across Europe. Yet even as printed anatomical woodcuts and ancient Greek scrolls undermined Church orthodoxy, everyday patients saw stubbornly little change at the sickbed."
     },
     {
       "id": "lesson_2_2",
@@ -11528,7 +11528,6 @@
           ]
         }
       },
-      "hook_text": "While European anatomists dissected corpses in lecture theatres, one London physician stepped out of the university library and into the sickroom. Thomas Sydenham, nicknamed the \"English Hippocrates\", told young doctors: \"You must go to the bedside; there alone you can learn disease.\" He rejected 1,500 years of astrological charts and complex urine wheels, arguing that illnesses were distinct biological entities with recognisable symptoms—like species of plants in a garden. Yet, even as he proved measles was separate from scarlet fever and prescribed Peruvian tree bark for malaria, Sydenham still bled patients to balance their humours. How could one man be both a revolutionary pioneer and a prisoner of ancient tradition?",
       "teacher_notes": {
         "primer": "This enquiry explores Thomas Sydenham (\"The English Hippocrates\"), examining how his bedside clinical observations, disease classification, cool therapy for smallpox, and use of Cinchona bark (quinine) challenged medieval individual humoral theory, while evaluating why everyday medical treatments remained predominantly traditional.",
         "objectives": [
@@ -13209,8 +13208,9 @@
       "enquiry": "How did Thomas Sydenham's focus on direct observation challenge traditional medical practice?",
       "banner_caption": "A Seventeenth-Century Apothecary’s Dispensary (Wellcome Collection): While traditional apothecaries still compounded classical Theriac alongside New World remedies like Peruvian cinchona bark, Dr Thomas Sydenham championed direct bedside observation.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_2_2_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
-      "narrative_audio_pending": true
+      "prologue_voice_label": "Cold-Open · Historian",
+      "narrative_audio_pending": true,
+      "prologue": "In seventeenth-century London, physician Thomas Sydenham turned away from ancient star charts and Galenic rulebooks to watch feverish patients closely. Recording pulse, skin, and breathing day by day brought fresh clinical precision, even while old traditions still clung to London sickrooms."
     },
     {
       "id": "lesson_2_3",
@@ -13314,7 +13314,6 @@
           ]
         }
       },
-      "hook_text": "In 1537, a 23-year-old professor named Andreas Vesalius shocked the University of Padua. For over a thousand years, professors of anatomy sat high above the dissection theatre in an elevated wooden throne called the cathedra, chanting ancient Latin passages from Galen while an illiterate barber-surgeon hacked away at a decaying corpse. If the body disagreed with Galen, professors insisted the body was deformed. Vesalius did the unthinkable: he climbed down from the pulpit, threw off his academic robes, took the dissecting knife into his own hands, and proved that Galen had made over 300 fundamental anatomical errors because he had never dissected a human being. Yet, as Vesalius revealed the true architecture of the human body, doctors remained completely powerless to cure diseases. Was his revolution brilliant, or practically useless?",
       "teacher_notes": {
         "primer": "This enquiry examines Andreas Vesalius and the Renaissance Anatomical Revolution: how his firsthand human dissections at Padua, proof of over 300 Galenic errors, landmark publication of De Humani Corporis Fabrica (1543), and English dissemination via Thomas Geminus transformed anatomy while exposing the persistent gap between anatomical knowledge and medical cure.",
         "objectives": [
@@ -15062,8 +15061,9 @@
       "enquiry": "Why did Andreas Vesalius succeed in overturning 1,400 years of Galenic anatomical authority?",
       "banner_caption": "Andreas Vesalius Performing Direct Human Dissection (After Edouard Hamman, Wellcome Collection): By descending from the professorial chair at Padua in 1537 to dissect human corpses himself, Vesalius exposed over 300 errors in Galenic anatomy.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_2_3_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
-      "narrative_audio_pending": true
+      "prologue_voice_label": "Cold-Open · Historian",
+      "narrative_audio_pending": true,
+      "prologue": "In 1537, twenty-two-year-old Andreas Vesalius became Professor of Surgery and Anatomy at Padua, where senior lecturers usually read Latin while barbers cut below. Stepping down to dissect human corpses himself exposed hundreds of Galenic errors, yet doctors still struggled to turn anatomy into cures."
     },
     {
       "id": "lesson_2_4",
@@ -15161,7 +15161,6 @@
           ]
         }
       },
-      "hook_text": "For 1,400 years, every physician in Europe believed that blood was created in the liver from food, pumped through the body like fuel in a furnace, and completely consumed by the muscles and organs. Then came William Harvey. Inspired by Renaissance mechanical fire pumps, Harvey did something no doctor had ever done: he used mathematics. He calculated that in just one hour, the human heart pumps 540 pints of blood—three times the weight of the entire human body! Where could all that blood possibly come from, and where could it go? Harvey’s answer shook the foundations of medicine: blood does not burn up—it travels in a continuous, one-way circular loop pumped endlessly by the heart. Yet, when he published his discovery, conservative doctors mocked him as a madman, calling him a \"circulator\" (quack). Why did one of the greatest scientific breakthroughs in human history meet such furious resistance?",
       "teacher_notes": {
         "primer": "This enquiry examines William Harvey and the Circulation of the Blood (1628): how animal vivisection, mechanical pump calculations, the tourniquet experiment, publication of De Motu Cordis, and Malpighi’s discovery of capillaries (1661) transformed physiology while leaving clinical treatments unchanged.",
         "objectives": [
@@ -16878,7 +16877,7 @@
       "enquiry": "Why did William Harvey's discovery of blood circulation meet fierce medical resistance?",
       "banner_caption": "The Entrance of the Royal College of Physicians, Warwick Lane, London (Wellcome Collection): As Lumleian Lecturer to the College from 1615, Dr William Harvey demonstrated that the heart acts as a mechanical pump driving blood in a continuous circle.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_2_4_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "extra_videos": [
         {
           "type": "youtube",
@@ -16891,7 +16890,8 @@
           "teacher_guidance": "Structured Edexcel GCSE revision guide examining William Harvey's 1628 proof of blood circulation, his challenge to Galen, and why immediate impact on treatment remained limited."
         }
       ],
-      "narrative_audio_pending": true
+      "narrative_audio_pending": true,
+      "prologue": "Trained at Padua before returning to London as a royal doctor, William Harvey examined tiny flap-like valves inside human veins. Dissecting cold-blooded animals and measuring heartbeats led him to challenge fourteen centuries of Galenic teaching, sparking fierce backlash from conservative physicians."
     },
     {
       "id": "lesson_2_5",
@@ -16989,7 +16989,6 @@
           ]
         }
       },
-      "hook_text": "In the scorching summer of 1665, London became a city of horrors. Over 100,000 people—one in every five citizens—perished as the Great Plague tore through overcrowded parishes. Dead-carts rattled through deserted streets at midnight to the cry of \"Bring out your dead!\", dumping bodies into mass lime pits. Yet this was the era of the Royal Society, of Vesalius’s anatomy, and of Harvey’s blood circulation. Why did all the brilliant breakthroughs of the Scientific Revolution fail so completely to save London? While civic authorities enforced strict padlocked quarantines with armed watchmen and painted red crosses, doctors remained as utterly helpless as medieval monks in 1348. They prescribed smoking tobacco, strapped plucked chickens to swollen buboes, and slaughtered 200,000 cats and dogs—tragically helping the plague rats multiply. Was the Great Plague a triumph of government organisation, or the ultimate proof of Renaissance medical failure?",
       "teacher_notes": {
         "primer": "This concluding case study examines the Great Plague of London (1665): the initial outbreak in St Giles, continuity of medieval humoral and miasma beliefs, municipal Plague Orders and household quarantine, the catastrophic slaughter of domestic dogs and cats, and mass burial pits alongside the eventual decline of the plague.",
         "objectives": [
@@ -18789,7 +18788,7 @@
       "enquiry": "Why did the Great Plague of 1665 reveal the severe limitations of Renaissance medical progress?",
       "banner_caption": "Eighteenth-century copperplate engraving titled 'The Great Plague in London, 1665', showing stricken victims in the street as a dead-cart carries bodies away during London’s last major bubonic plague epidemic.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_2_5_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "extra_videos": [
         {
           "type": "youtube",
@@ -18803,7 +18802,8 @@
           "teacher_guidance": "Museum of London curatorial study exploring 1665 plague remedies, miasma smoke fires, Lord Mayor quarantine orders, and Bills of Mortality in Restoration London."
         }
       ],
-      "narrative_audio_pending": true
+      "narrative_audio_pending": true,
+      "prologue": "In spring 1665, bubonic plague erupted in the crowded wooden slums of St Giles outside London's city walls. As the royal court fled and death tolls climbed, the crisis exposed how little Renaissance science had changed daily beliefs and remedies."
     },
     {
       "id": "lesson_3_1",
@@ -18900,7 +18900,6 @@
           ]
         }
       },
-      "hook_text": "In 1860, the greatest scientific minds in Europe gathered at the Sorbonne in Paris to witness a duel of ideas. For centuries, orthodox science taught that rotting meat magically generated maggots and foul swamp water spontaneously spawned microbes out of nothing. Armed with glass flasks drawn out into elegant, curving swan necks, a French industrial chemist named Louis Pasteur set out to prove that life only comes from life. Yet, when Pasteur announced that invisible, airborne microorganisms invaded human bodies to cause disease, the British medical establishment sneered. It took twenty years of forensic laboratory detective work by a German country doctor named Robert Koch—staining bacteria with purple industrial dyes and photographing them under microscope lenses—to finally smash two thousand years of superstition and bad smells. How did Pasteur's Germ Theory and Koch's bacteriological discoveries finally dismantle the ancient theory of miasma?",
       "teacher_notes": {
         "primer": "This enquiry explores the transformation in understanding disease causation between 1861 and 1890, tracing how Louis Pasteur’s Germ Theory disproved spontaneous generation and how Robert Koch used solid agar cultures, chemical dyes, and high-resolution photomicrography to identify specific pathogenic bacteria, overcoming deep-seated British medical scepticism.",
         "objectives": [
@@ -20659,8 +20658,9 @@
       "enquiry": "Why did it take over two decades for British doctors to accept Louis Pasteur’s Germ Theory?",
       "banner_caption": "Nineteenth-century engraving of Louis Pasteur peering through a microscope beside a curved swan-neck glass flask in his Paris laboratory, where his 1861 experiments disproved spontaneous generation.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_3_1_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
-      "narrative_audio_pending": true
+      "prologue_voice_label": "Cold-Open · Historian",
+      "narrative_audio_pending": true,
+      "prologue": "Into the 1850s, most British doctors blamed cholera and typhus on foul smells and believed rotting food created its own tiny germs. Even after a French chemist studied soured beetroot vats in Lille in 1861, British medicine proved fiercely reluctant to abandon old certainty."
     },
     {
       "id": "lesson_3_2",
@@ -20757,7 +20757,6 @@
           ]
         }
       },
-      "hook_text": "In the eighteenth century, smallpox was the undisputed king of death in Britain, killing one in ten infants and leaving survivors blinded, mutilated, and scarred with deep pitted craters across their faces. The only protection was terrifying: paying a doctor to cut open your arm and rub in living pus taken from an active smallpox scab—a process called inoculation that killed thousands and sparked deadly epidemics. In 1796, a quiet Gloucestershire country doctor named Edward Jenner noticed something remarkable about local milkmaids: their creamy skin was completely unblemished by smallpox. By testing rural folklore on a young boy using pus from a dairy cow’s udder, Jenner invented vaccination. Yet, rather than hailing him as a hero, London doctors denounced him as a charlatan, preachers roared from pulpits that injecting beastly matter into humans defied Almighty God, and furious mobs carried placards showing vaccinated children sprouting cow heads and cloven hooves. Why did Edward Jenner's discovery of the smallpox vaccine face such fierce initial opposition from doctors and the public?",
       "teacher_notes": {
         "primer": "This enquiry examines Edward Jenner’s pioneering development of the smallpox vaccine in 1796, analysing how empirical testing of rural folklore replaced dangerous variolation, evaluating why London physicians and church leaders resisted vaccination, and tracing how state funding and compulsory legislation eventually eradicated smallpox.",
         "objectives": [
@@ -22493,8 +22492,9 @@
       "enquiry": "Why did Edward Jenner’s smallpox vaccine face ferocious opposition despite proving scientifically successful?",
       "banner_caption": "Dr Edward Jenner Vaccinating Eight-Year-Old James Phipps, 14 May 1796 (Oil painting by Ernest Board, Wellcome Collection): Using cowpox matter from dairymaid Sarah Nelmes’s hand, Jenner proved empirically that cowpox conferred immunity against lethal smallpox.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_3_2_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
-      "narrative_audio_pending": true
+      "prologue_voice_label": "Cold-Open · Historian",
+      "narrative_audio_pending": true,
+      "prologue": "Across eighteenth-century Britain, smallpox claimed roughly forty thousand lives each year, while costly inoculation with live pus risked sparking fresh outbreaks. When Gloucestershire country doctor Edward Jenner tested a local milkmaid belief in 1796, his breakthrough met fierce hostility from clerics and rival physicians."
     },
     {
       "id": "lesson_3_3",
@@ -22591,7 +22591,6 @@
           ]
         }
       },
-      "hook_text": "In 1850, entering a British hospital was widely regarded as a death sentence. Infirmaries were squalid, airless warehouses where patients lay packed three to a bed on straw mattresses soaked with pus and blood, while surgeons moved between amputations in blood-stiffened frock coats, spreading lethal hospital gangrene. Nurses were untrained, uneducated, and stereotyped as drunken, corrupt domestic drudges. When the Crimean War erupted in 1854, dispatches in The Times shocked Victorian Britain: soldiers were dying in thousands at the military hospital in Scutari, not from Russian artillery, but from lice, typhus, and cholera. Armed with statistical charts, sweeping administrative authority, and an obsession with clean air, Florence Nightingale and volunteer nurse Mary Seacole broke into the male-dominated military establishment, permanently transforming hospital architecture and turning nursing into a respected medical science. How did Florence Nightingale and the sanitary movement transform British hospital conditions and professionalise nursing?",
       "teacher_notes": {
         "primer": "This enquiry evaluates the revolution in Victorian hospital care and nursing, analysing Florence Nightingale’s sanitary reforms at Scutari during the Crimean War, her statistical advocacy using the Coxcomb chart, the introduction of the cross-ventilated Pavilion Hospital Plan, the professionalisation of nursing at St Thomas’ Hospital, and trained Nightingale matrons’s frontline contribution.",
         "objectives": [
@@ -24304,8 +24303,9 @@
       "enquiry": "How did nursing pioneers and sanitary reform transform 19th-century hospital care?",
       "banner_caption": "Samuel Bellin’s 1857 engraving after Jerry Barrett’s The Mission of Mercy, depicting Florence Nightingale receiving wounded Crimean War soldiers at Scutari Barrack Hospital, where her nurses transformed ward hygiene.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_3_3_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
-      "narrative_audio_pending": true
+      "prologue_voice_label": "Cold-Open · Historian",
+      "narrative_audio_pending": true,
+      "prologue": "In early nineteenth-century Britain, overcrowded wards with unwashed sheets and blood-stiff surgeons' coats made hospitals more dangerous than staying home. When Crimean War reports from Scutari outraged London in 1854, reforming filthy military wards meant confronting rigid army resistance and prejudice."
     },
     {
       "id": "lesson_3_4",
@@ -24402,7 +24402,6 @@
           ]
         }
       },
-      "hook_text": "In 1840, an operating theatre was an arena of pure butchery. With no effective pain relief, patients were pinned down to blood-drenched wooden tables by muscular hospital porters while screaming in terror. The greatest surgeon in London, Robert Liston, could amputate an adult leg in twenty-eight seconds, famously operating in a dark frock coat so encrusted with dried blood that it could stand upright on its own. Yet, when James Young Simpson discovered that sniffing chloroform vapour could plunge a patient into painless unconsciousness, surgery did not become safer—it became far more deadly. During the catastrophic \"Black Period\" of surgery, surgeons operated deeper and longer than ever before, unknowingly carrying lethal gangrene bacteria on their unwashed hands deep into internal organs. It took a quiet Quaker surgeon named Joseph Lister, armed with carbolic acid and Louis Pasteur’s Germ Theory, to conquer the invisible army of wound infection. How did James Simpson's use of chloroform and Joseph Lister's introduction of antiseptics overcome the dual barriers of pain and infection?",
       "teacher_notes": {
         "primer": "This enquiry charts the revolution in Victorian surgery between 1846 and 1890, exploring the conquest of surgical pain by James Simpson’s chloroform, evaluating why conquering pain initially worsened patient mortality during the \"Black Period\", analysing Joseph Lister’s antiseptic carbolic spray, and detailing the transition to modern aseptic surgery.",
         "objectives": [
@@ -26151,8 +26150,9 @@
       "enquiry": "How did 19th-century surgeons overcome the twin killers of pain and infection?",
       "banner_caption": "Ernest Board’s painting of Robert Liston performing Europe’s first public operation under ether anaesthetic at University College Hospital, London (21 December 1846), watched from the packed surgical gallery.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_3_4_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
-      "narrative_audio_pending": true
+      "prologue_voice_label": "Cold-Open · Historian",
+      "narrative_audio_pending": true,
+      "prologue": "Before 1846, British operating theatres were places of terror where conscious patients were pinned down and surgeons raced the clock to prevent shock. New painkilling gases promised calmer operations, yet deeper cutting without clean wards soon triggered a deadly crisis on the surgical table."
     },
     {
       "id": "lesson_3_5",
@@ -26249,7 +26249,6 @@
           ]
         }
       },
-      "hook_text": "In August 1854, the densely packed slums of Soho in London became ground zero for a nightmare. Within ten days, over five hundred healthy people suffered violent vomiting, muscle spasms, and severe diarrhoea, turning a ghostly blue before dying of dehydration in their beds. Orthodox medicine insisted that the killer was miasma—a poisonous, invisible vapour rising from foul rubbish and cesspools. But an anaesthetist named Dr John Snow suspected a far more terrifying reality: Londoners were drinking their own sewage. Going door-to-door through the contaminated streets, Snow marked every corpse as a black bar on a street map, tracing the deaths back to a single iron water pump on Broad Street. Yet, when Snow removed the pump handle and halted the epidemic, the government Board of Health refused to believe him. It took a blazing summer heatwave in 1858—the \"Great Stink\" that made the River Thames smell so vile it brought Parliament to a standstill—to finally force the British state to abandon laissez-faire and build London’s underground sewers. How did John Snow's investigation of cholera and the Great Stink compel the British government to abandon laissez-faire?",
       "teacher_notes": {
         "primer": "This enquiry evaluates the public health revolution in Victorian Britain, examining how Edwin Chadwick’s 1842 report and the permissive 1848 Public Health Act were superseded by John Snow’s water-borne cholera discovery in Soho (1854), the political crisis of the Great Stink (1858) resulting in Bazalgette’s sewer network, and the compulsory 1875 Public Health Act that permanently ended laissez-faire.",
         "objectives": [
@@ -28100,8 +28099,9 @@
       "enquiry": "Why did the British government abandon its laissez-faire policy to pass the compulsory 1875 Public Health Act?",
       "banner_caption": "Cutaway engineering engraving from The Illustrated London News (22 June 1867) showing Sir Joseph Bazalgette’s Thames Embankment and low-level intercepting sewer built after the 1858 Great Stink.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_3_5_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
-      "narrative_audio_pending": true
+      "prologue_voice_label": "Cold-Open · Historian",
+      "narrative_audio_pending": true,
+      "prologue": "Rapid factory growth packed working-class families into damp British cellars without drains or clean water, fuelling lethal cholera waves from 1831. Despite Edwin Chadwick's 1842 warnings, landlords and laissez-faire ministers resisted spending until a deadly Soho outbreak and a summer stench forced change."
     },
     {
       "id": "lesson_4_1",
@@ -28141,7 +28141,6 @@
           "para_ref": "[5.1–5.2]"
         }
       ],
-      "hook_text": "For thousands of years, physicians understood that deadly illnesses could haunt family trees across generations, yet the biological mechanism remained an impenetrable mystery. The mid-twentieth-century discovery of the molecular structure of DNA, followed by the international Human Genome Project, unlocked the fundamental code of life—transforming medicine from passive symptom management into predictive, personalised genomic science. How did the discovery of the structure of DNA and the Human Genome Project revolutionise modern understanding of the causes of disease?",
       "teacher_notes": {
         "primer": "This enquiry explores how understanding disease causation transformed in the twentieth and twenty-first centuries, tracing the journey from Mendel’s laws of inheritance and early chromosomal genetics to Rosalind Franklin’s Photograph 51, Watson and Crick’s double helix model, the international Human Genome Project, and the modern gap between genetic screening and clinical gene therapy.",
         "objectives": [
@@ -29901,8 +29900,9 @@
       "enquiry": "How did unlocking the double helix and mapping the human genome revolutionise our understanding of disease causation?",
       "banner_caption": "National Cancer Institute researchers inspecting backlit X-ray autoradiograph DNA sequencing columns (late twentieth century), reading the chemical base-pair code first unlocked by Crick, Watson, Franklin, and Wilkins in 1953.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_4_1_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
-      "narrative_audio_pending": true
+      "prologue_voice_label": "Cold-Open · Historian",
+      "narrative_audio_pending": true,
+      "prologue": "By the 1940s, inherited disorders like haemophilia proved that germs could not explain every illness, yet the molecule carrying family traits remained unseen. In a King's College London basement in 1951, X-ray shadows on glass plates opened a race to crack the code of life."
     },
     {
       "id": "lesson_4_2",
@@ -29943,7 +29943,6 @@
           "para_ref": "[5.1–5.2]"
         }
       ],
-      "hook_text": "As modern sanitation, clean water, and antibiotics brought lethal bacterial plagues under control, Britain underwent an unprecedented epidemiological transition. The leading killers shifted from infectious contagion to chronic lifestyle diseases caused by smoking, alcohol, and poor diet. Simultaneously, the invention of X-rays, CT scanners, MRI, and endoscopes allowed physicians to peer deep inside living organs without a single surgical incision. How did 20th-century diagnostic technologies and awareness of lifestyle factors transform preventive healthcare?",
       "teacher_notes": {
         "primer": "This enquiry evaluates the revolution in medical diagnosis and public health during the twentieth century, analysing Wilhelm Röntgen’s discovery of X-rays (1895), the development of automated blood labs and fibre-optic endoscopy, Godfrey Hounsfield’s invention of Computerised Tomography (CT) and MRI, the epidemiological shift from infectious to chronic lifestyle diseases, and state-sponsored preventative lifestyle campaigns.",
         "objectives": [
@@ -31715,9 +31714,10 @@
       "enquiry": "How did the shift toward lifestyle diseases and the rise of diagnostic scanning transform 20th-century medicine?",
       "banner_caption": "Non-Invasive 3D Clinical Imaging: A hospital CT control console displays four axial cross-sectional scans while a radiographer prepares a patient inside the rotating scanner gantry behind leaded observation glass.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_4_2_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "spine_mode": "thematic",
-      "narrative_audio_pending": true
+      "narrative_audio_pending": true,
+      "prologue": "In November 1895, Wilhelm Röntgen's discovery of invisible X-rays let doctors see shadows of bone and shrapnel without cutting open flesh. Over the next century, new scanning tools and shifting habits reshaped how British hospitals detected hidden illness long before symptoms turned fatal."
     },
     {
       "id": "lesson_4_3",
@@ -31764,7 +31764,6 @@
           "para_ref": "[5.1–5.2]"
         }
       ],
-      "hook_text": "At the start of the 20th century, even if doctors could identify a deadly bacterium, they had no medicine to destroy it inside a patient without killing the human host. The discovery of synthetic ‘magic bullets’—Salvarsan 606 and Prontosil—proved that chemical science could target specific microbes. Simultaneously, a political revolution swept Britain: in 1948, Aneurin Bevan overcame fierce medical resistance to create the National Health Service, providing free medical care at the point of delivery for every citizen. How did the development of magic bullets and the foundation of the NHS in 1948 democratise medical care across Britain?",
       "teacher_notes": {
         "primer": "This enquiry evaluates the revolution in modern treatments and healthcare access in Britain, examining Paul Ehrlich’s search for synthetic \"magic bullets\" resulting in Salvarsan 606 (1909), Gerhard Domagk’s discovery of Prontosil (1932), the wartime solidarity of the wartime Emergency Medical Service & unequal pre-1948 access (1942), Aneurin Bevan’s political battle to launch the National Health Service in 1948, and the ongoing funding challenges of high-tech medicine.",
         "objectives": [
@@ -33544,8 +33543,9 @@
       "enquiry": "How did synthetic magic bullets and the foundation of the NHS dismantle medical inequality in Britain?",
       "banner_caption": "Uniformed nurses tending a ward at St Bartholomew’s Hospital, London (c. 1908), one of Britain’s voluntary hospitals later brought into the free National Health Service in July 1948.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_4_3_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
-      "narrative_audio_pending": true
+      "prologue_voice_label": "Cold-Open · Historian",
+      "narrative_audio_pending": true,
+      "prologue": "Even after Robert Koch stained single microbes, doctors in 1900 still lacked chemical drugs safe enough to kill germs inside patients. Searching for targeted compounds and equal hospital care meant overcoming both toxic lab failures and fierce political resistance."
     },
     {
       "id": "lesson_4_4",
@@ -33586,7 +33586,6 @@
           "para_ref": "[5.1–5.2]"
         }
       ],
-      "hook_text": "In 1928, a stray fungal spore drifted through an open London window and landed on an abandoned bacterial petri dish, producing a clear halo where deadly staphylococci had dissolved. It took another decade, an interdisciplinary Oxford scientific team, makeshift dairy churns, and American industrial factories to turn Alexander Fleming’s accidental observation into penicillin—the wonder drug that saved millions of Allied soldiers and launched the Golden Age of Antibiotics. Why did Alexander Fleming's initial discovery of penicillin require the industrial mass-production of Florey and Chain during the Second World War?",
       "teacher_notes": {
         "primer": "This enquiry evaluates the development of penicillin as humanity’s first true antibiotic wonder drug, analysing Alexander Fleming’s accidental observation in 1928, Howard Florey, Ernst Chain, and Norman Heatley’s laboratory purification at Oxford (1938–1940), the high-stakes animal and clinical trials of Albert Alexander, the industrial scale-up via American deep-tank fermentation for D-Day, and the modern emergence of antibiotic resistance.",
         "objectives": [
@@ -35379,8 +35378,9 @@
       "enquiry": "How did an accidental laboratory mould transform into humanity’s first mass-produced antibiotic wonder drug?",
       "banner_caption": "Chemist Dr Wilson Baker purifying experimental penicillin extracts with a glass separating funnel in Oxford University’s Dyson Perrins Laboratory (1944), helping turn Alexander Fleming’s mould discovery into a mass-produced antibiotic.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_4_4_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
-      "narrative_audio_pending": true
+      "prologue_voice_label": "Cold-Open · Historian",
+      "narrative_audio_pending": true,
+      "prologue": "In September 1928, a stray green mould spore drifted onto an old germ dish on Alexander Fleming's bench at St Mary's Hospital in London. Although the mould dissolved surrounding bacteria, crude extracts stayed weak, leaving a life-saving puzzle that demanded wartime chemistry and industrial scale."
     },
     {
       "id": "lesson_4_5",
@@ -35427,7 +35427,6 @@
           "para_ref": "[5.1–5.2]"
         }
       ],
-      "hook_text": "In 1900, lung cancer was so rare that hospital pathologists rarely saw a case. By 1950, machine-rolled cigarettes had created a national epidemic, killing tens of thousands of British citizens. Richard Doll and Austin Bradford Hill’s statistical research proved the indisputable causal link between tobacco and carcinoma. The ensuing struggle forced government to permanently dismantle modern laissez-faire through television ad bans, public smoking bans, and plain packaging, while oncologists developed CT screening, robotic surgery, and immunotherapy. How did government anti-smoking legislation and modern diagnostic technology combine in the fight against lung cancer?",
       "teacher_notes": {
         "primer": "This enquiry evaluates the battle against lung cancer as a modern public health case study, examining the interwar surge in smoking, Richard Doll and Austin Bradford Hill’s groundbreaking statistical epidemiology (1950–1954), the political struggle against tobacco corporate lobbying resulting in advertising bans (1965), the smoke-free legislation of the Health Act 2006, plain packaging (2016), and the multimodal limits of modern oncology.",
         "objectives": [
@@ -37182,9 +37181,10 @@
       "enquiry": "How have modern science and government action combined to fight lung cancer?",
       "banner_caption": "Epidemiology Confronts Big Tobacco (11 January 1964): Surgeon General Dr Luther Terry (at lectern) and his medical advisory panel unveil the landmark Smoking and Health report confirming the causal link between cigarette smoking and lung cancer first established in Britain by Richard Doll and Austin Bradford Hill (National Institutes of Health).",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_4_5_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "spine_mode": "thematic",
-      "narrative_audio_pending": true
+      "narrative_audio_pending": true,
+      "prologue": "By the mid-twentieth century, mass cigarette smoking had turned lung cancer into Britain's deadliest malignancy, yet spongy lung tissue hid growing tumours for months. Confronting a silent killer meant pairing sharp new hospital scanners with a political battle over personal choice and tobacco advertising."
     },
     {
       "id": "lesson_5_1",
@@ -37193,7 +37193,6 @@
       "key_topic": "KT5: The British Sector of the Western Front, 1914–18",
       "period": "western_front",
       "banner_position": "center 46%",
-      "hook_text": "In autumn 1914, the mobile war of movement ground to a shuddering halt in the mud of northern France and Flanders. Confronted by lethal rapid-firing artillery and Vickers machine guns, British and German armies dug thousands of miles of opposing earthworks stretching from the Swiss border to the North Sea. The British sector—defending key Channel ports and the precarious Ypres Salient—forced military doctors to operate inside waterlogged, shell-smashed ditches where every geological feature dictated life, death, and casualty evacuation. How did the geography and terrain of the Western Front create unprecedented logistical challenges for medical personnel?",
       "teacher_notes": {
         "primer": "This enquiry explores the environmental, geological, and architectural realities of the British sector of the Western Front in Flanders and northern France between 1914 and 1918, examining how low-lying clay, shallow water tables, zig-zag trench engineering, subterranean chalk caverns at Arras, and mass-casualty offensives at the Somme and Cambrai dictated medical evacuation and care.",
         "objectives": [
@@ -39231,7 +39230,7 @@
       "enquiry": "How did the geography of the British sector and trench design shape medical challenges on the Western Front?",
       "banner_caption": "Casualties Awaiting Evacuation Along the Menin Road, Ypres Sector (September 1917): Stretcher cases and walking wounded gather beside a ditched lorry along the shell-swept Menin Road during the Third Battle of Ypres.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_5_1_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "spine_mode": "thematic",
       "extra_videos": [
         {
@@ -39257,7 +39256,8 @@
           "teacher_guidance": "BBC 29-minute documentary exploring the Battle of the Somme through archival records, personal stories, and battlefield footage in northern France — ideal background depth for KT5.1 British Sector battles."
         }
       ],
-      "narrative_audio_pending": true
+      "narrative_audio_pending": true,
+      "prologue": "From autumn 1914, British troops in Flanders held the low-lying Ypres salient beneath German artillery observers on higher ground. As shellfire smashed farmland drains and winter rain turned clay soil into liquid mud, every battlefield rescue became a brutal struggle against terrain."
     },
     {
       "id": "lesson_5_2",
@@ -39266,7 +39266,6 @@
       "key_topic": "KT5: The British Sector of the Western Front, 1914–18",
       "period": "western_front",
       "banner_position": "center 44%",
-      "hook_text": "Long before an infantryman faced enemy machine guns or artillery barrages, he fought an agonising daily battle against the environment itself. Submerged in freezing, stagnant water saturated with human excrement and decomposing corpses, soldiers fell prey to devastating non-combat ailments. From the black, rotting necrosis of trench foot to the debilitating bone-pain of trench fever spread by swarms of body lice, maintaining the physical health of an army in the trenches demanded ruthless preventive medical discipline. How did the trench environment cause debilitating conditions like trench foot and trench fever, and how were they treated?",
       "teacher_notes": {
         "primer": "This enquiry investigates non-combat environmental health hazards on the Western Front, exploring the physiological pathology and command discipline of trench foot, the entomology and transmission of trench fever by body lice, water purification methods against dysentery, and the clinical recognition and psychological treatment of shell shock.",
         "objectives": [
@@ -41148,10 +41147,11 @@
       "enquiry": "How did the horrific physical environment of the trenches create widespread non-combat medical crises?",
       "banner_caption": "An exhausted horse team and regimental water cart bogged down in liquid Flanders mud during Passchendaele (11 August 1917), illustrating waterlogged conditions that caused trench foot and delayed evacuation.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_5_2_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "spine_mode": "thematic",
       "extra_videos": [],
-      "narrative_audio_pending": true
+      "narrative_audio_pending": true,
+      "prologue": "During the freezing winter of 1914–15, British infantrymen stood for days in flooded Flanders trenches while wet wool puttees choked blood flow to their feet. Long before shells struck, rotting limbs and swarming lice drained frontline strength faster than military doctors could treat the sick."
     },
     {
       "id": "lesson_5_3",
@@ -41166,7 +41166,6 @@
         "caption": "John Singer Sargent’s Gassed (1919), depicting blinded mustard-gas casualties led by a medical orderly along wooden duckboards toward a Western Front dressing station in August 1918."
       },
       "banner_position": "center 45%",
-      "hook_text": "The First World War was an industrial collision between high-technology steel and fragile human flesh. Over 70% of all battlefield casualties were inflicted not by rifle bullets, but by high-explosive artillery shells that tore bodies apart with jagged metal fragments. Yet the most lethal enemy was often microscopic: Flanders agricultural soil, heavily manured for centuries with animal dung, teemed with deadly soil bacteria that invaded ragged wounds, spawning lethal gas gangrene and tetanus within hours of injury. Why were shrapnel injuries, poison gas, and wound infections such lethal threats to British soldiers on the Western Front?",
       "teacher_notes": {
         "primer": "This enquiry examines the lethal combat trauma generated by industrialised artillery shrapnel and chemical gas warfare on the Western Front, exploring compound fractures, cloth contamination, soil gas gangrene caused by manured Flanders soil, the invention of the Brodie helmet, and the rapid British countermeasures developed to neutralise chlorine, phosgene, and mustard gas.",
         "objectives": [
@@ -43110,7 +43109,7 @@
       "enquiry": "How did industrialised weaponry and manured soil create terrifying new forms of wound trauma and infection?",
       "banner_caption": "John Singer Sargent’s Gassed (1919), depicting blinded mustard-gas casualties led by a medical orderly along wooden duckboards toward a Western Front dressing station in August 1918.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_5_3_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "extra_videos": [
         {
           "id": "hub_gallery_sargent_gassed",
@@ -43137,7 +43136,8 @@
           "duration": "12 mins 30 secs"
         }
       ],
-      "narrative_audio_pending": true
+      "narrative_audio_pending": true,
+      "prologue": "Across the Western Front, high-explosive shells inflicted most British wounds, blasting jagged shrapnel and muddy uniform cloth deep into torn muscle. Worse still, heavily manured Flanders soil carried lethal bacteria that turned even minor cuts into deadly infections within hours."
     },
     {
       "id": "lesson_5_4",
@@ -43152,7 +43152,6 @@
         "caption": "Loading Stretcher Cases into a Motor Ambulance at Bertrancourt Casualty Clearing Station (6 April 1918, Official Photograph by H. A. Sanders): Motorised ambulance convoys linked forward dressing stations with railhead surgical hubs."
       },
       "banner_position": "center 56%",
-      "hook_text": "When a soldier was struck down in the mud of No Man’s Land, his survival depended on a vast, integrated medical machine: the Chain of Evacuation. Operated by the Royal Army Medical Corps (RAMC) and heroic volunteers of the QAIMNS and VAD nurses, this multi-stage system ferried casualties from the frontline firing line through Regimental Aid Posts, Advanced Dressing Stations, and Casualty Clearing Stations, back to coastal Base Hospitals. In a war where untreated wounds quickly succumbed to fatal gas gangrene, every hour saved in transit was the difference between life and death. How did the Chain of Evacuation function under intense shellfire to treat and transport wounded soldiers?",
       "teacher_notes": {
         "primer": "This enquiry examines the operational structure and humanitarian logistics of the Royal Army Medical Corps (RAMC) Chain of Evacuation on the Western Front, exploring stretcher bearer retrieval, first aid at Regimental Aid Posts, intermediate triage at Dressing Stations, surgical intervention and the 3-tier triage system at Casualty Clearing Stations, coastal Base Hospitals, and transport innovations including motor ambulances and converted canal barges.",
         "objectives": [
@@ -45238,9 +45237,10 @@
       "enquiry": "How did the Chain of Evacuation move wounded soldiers from frontline trenches to hospitals?",
       "banner_caption": "Loading Stretcher Cases into a Motor Ambulance at Bertrancourt Casualty Clearing Station (6 April 1918, Official Photograph by H. A. Sanders): Motorised ambulance convoys linked forward dressing stations with railhead surgical hubs.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_5_4_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "spine_mode": "thematic",
-      "narrative_audio_pending": true
+      "narrative_audio_pending": true,
+      "prologue": "When a soldier fell in No Man's Land, unarmed battalion stretcher bearers crawled out through shell craters and wire with morphine and bandages. Moving wounded men alive from exposed frontline dugouts to distant operating tables tested British medical organisation to its limits."
     },
     {
       "id": "lesson_5_5",
@@ -45249,7 +45249,6 @@
       "key_topic": "KT5: The British Sector of the Western Front, 1914–18",
       "period": "western_front",
       "banner_position": "center 52%",
-      "hook_text": "In the opening months of the First World War, an infantryman who suffered a broken thigh bone had an 80% chance of dying before ever reaching a hospital. The violent jolting of horse ambulances caused shattered bone ends to tear through the main thigh artery, triggering fatal internal bleeding. Furthermore, standard nineteenth-century antiseptics completely failed against the soil bacteria of Flanders mud. Confronted by catastrophic mortality, military surgeons revolutionised trauma medicine through brilliant mechanical engineering, chemical irrigation, and mobile radiology. How did the Thomas Splint and mobile X-ray units drastically reduce battlefield mortality rates during the war?",
       "teacher_notes": {
         "primer": "This enquiry investigates the transformative surgical and radiological innovations developed on the Western Front, exploring radical wound debridement to prevent gas gangrene, Alexis Carrel and Henry Dakin’s continuous chemical antiseptic irrigation system, Sir Robert Jones’s introduction of the Thomas Splint to slash fractured femur mortality, and the clinical deployment and practical limitations of mobile X-ray units.",
         "objectives": [
@@ -47207,9 +47206,10 @@
       "enquiry": "How did pioneering surgical techniques and mechanical innovations conquer the crisis of compound fractures and wound sepsis?",
       "banner_caption": "A British surgical team operating beneath electric lighting inside the 34th (West Lancashire) Casualty Clearing Station on the Western Front, where prompt wound excision combated deadly gas gangrene.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_5_5_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "spine_mode": "thematic",
-      "narrative_audio_pending": true
+      "narrative_audio_pending": true,
+      "prologue": "In 1914, clean peacetime operating rules collapsed in Flanders mud as carbolic washes burned flesh and stitched wounds trapped deadly soil bacteria inside. Faced with soaring losses from broken thighs and wound sepsis, frontline surgeons had to reinvent trauma care under shellfire."
     },
     {
       "id": "lesson_5_6",
@@ -47218,7 +47218,6 @@
       "key_topic": "KT5: The British Sector of the Western Front, 1914–18",
       "period": "western_front",
       "banner_position": "center 54%",
-      "hook_text": "By 1917, the industrial violence of the Western Front was shattering human bodies in ways never before encountered in surgical history. Massive blood loss triggered fatal blood-loss shock before casualties could reach the operating table, while artillery shrapnel gouged out brains and ripped away soldiers’ faces. In response, brilliant visionaries transformed medicine forever: Captain Oswald Robertson established the world’s first blood bank on ice, Harvey Cushing pioneered microscopic brain surgery, and Harold Gillies sculpted entirely new living faces at Sidcup. How did wartime necessity drive revolutionary breakthroughs in blood transfusions, brain surgery, and plastic reconstruction?",
       "teacher_notes": {
         "primer": "This enquiry explores the lifesaving medical breakthroughs achieved on the Western Front in blood storage, neurosurgery, and plastic reconstruction, examining Albert Hustin’s sodium citrate anticoagulation, Francis Rous and Joseph Turner’s refrigerated citrate-glucose preservation, Captain Oswald Robertson’s pioneering blood bank depot at Cambrai in 1917, Harvey Cushing’s brain surgery breakthroughs under local anaesthetic, and Harold Gillies’s tubed pedicle plastic reconstruction at Queen’s Hospital, Sidcup.",
         "objectives": [
@@ -49183,8 +49182,9 @@
       "enquiry": "How did Western Front casualties drive lifesaving breakthroughs in blood storage and specialist surgery?",
       "banner_caption": "John Hodgson Lobley’s painting The Commercial Class (1918), showing wounded servicemen undergoing facial plastic reconstruction under Harold Gillies at the Queen’s Hospital, Sidcup while retraining for civilian employment.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_5_6_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
-      "narrative_audio_pending": true
+      "prologue_voice_label": "Cold-Open · Historian",
+      "narrative_audio_pending": true,
+      "prologue": "In 1914, Western Front medics could only attempt emergency blood transfusions using direct tubes beside the wounded man before blood clotted inside glass. As shattered skulls, severed faces, and fatal shock mounted, wartime surgery faced an urgent race to preserve blood and rebuild broken bodies."
     }
   ],
   "specification": [
@@ -49262,6 +49262,27 @@
     }
   ],
   "key_individuals": [
+    {
+      "id": "hippocrates",
+      "entity_type": "person",
+      "name": "Hippocrates",
+      "lifespan": "c.460 – c.370 BC",
+      "role": "Ancient Greek Physician & Pioneer of Clinical Observation",
+      "group": "c1250–c1500: Medieval Medicine",
+      "image": "/images/med_person_hippocrates.jpg",
+      "image_url": "/images/med_person_hippocrates.jpg",
+      "origins": "Born on the Greek island of Cos into an Asclepiad healing guild, Hippocrates rejected the belief that sickness was sent by angry Olympian gods and insisted every disease had a physical, natural cause.",
+      "bio": "Known as the \"Father of Medicine\", he formulated the Theory of the Four Humours, established the ethical Hippocratic Oath, and pioneered systematic bedside clinical observation.",
+      "actions": "Recorded detailed daily symptom progressions in the Hippocratic Corpus so physicians could give accurate prognoses rather than blaming spirits or astrology.",
+      "achievements": [
+        "Formulated the Theory of the Four Humours (Blood, Phlegm, Yellow Bile, Black Bile), moving diagnosis toward natural bodily balance.",
+        "Authored the Hippocratic Oath committing physicians to patient confidentiality and doing no harm.",
+        "Established clinical observation (inspecting pulse, fever, sputum, and urine) that anchored university medicine for nearly two millennia."
+      ],
+      "limitations": "Because humoral theory was wholly incorrect about microbes and pathology, it locked European doctors into ineffective bleeding and purging treatments until the 19th century.",
+      "significance": "Created the foundational framework of rational, natural medicine—yet revered so uncritically in medieval universities that his texts slowed experimental inquiry.",
+      "image_position": "center 8%"
+    },
     {
       "id": "galen",
       "entity_type": "person",
@@ -50049,6 +50070,32 @@
       "significance": "Demonstrates how industrial **War** accelerated surgical teamwork, triage, orthopaedics, neurosurgery, plastic reconstruction, and blood storage.",
       "key_distinction": "Never mix up **RAP** (bandages & morphine only, no surgery) with **CCS** (7–10 miles back — the decisive hub for urgent life-saving surgery within the \"golden hours\").",
       "limitations": "Mass battles such as the Somme overwhelmed forward evacuation lines, while Flanders mud and broken roads repeatedly delayed stretcher retrieval."
+    },
+    {
+      "id": "beauchamp",
+      "entity_type": "person",
+      "name": "Pat Beauchamp",
+      "aliases": [
+        "Catharine Marguerite Beauchamp Waddell",
+        "Fanny Goes to War",
+        "Pat Beauchamp Washington"
+      ],
+      "lifespan": "1892 – 1972",
+      "role": "FANY Ambulance Driver, Stretcher Bearer & Eyewitness Memoirist",
+      "group": "1914–1918: Western Front Historic Environment",
+      "image": "/images/med_person_beauchamp.png",
+      "image_url": "/images/med_person_beauchamp.png",
+      "origins": "Born Catharine Marguerite Beauchamp Waddell (known as \"Pat\" Beauchamp) in Cumberland in 1892, she joined the mounted First Aid Nursing Yeomanry (FANY) before the war in 1912, training in camp first aid, horsemanship, heavy motor mechanics, and ambulance driving.",
+      "bio": "Served with FANY in France and Belgium from January 1915, nursing in Calais and Lamarck before driving frontline motor ambulances (winning the Belgian Order of Leopold II and French Croix de Guerre), losing part of her lower leg in a 1917 collision with a locomotive at an unlit railway level crossing, and publishing Fanny Goes to War (1919).",
+      "actions": "Steered unheated canvas ambulances down shell-pocked, blacked-out roads in freezing rain between railway sidings, Casualty Clearing Stations, hospital barges, and coastal Base Hospitals—freeing male RAMC orderlies for frontline stretcher bearing.",
+      "achievements": [
+        "Demonstrated women’s indispensable logistical, mechanical, and nursing resilience after the British War Office initially refused female ambulance convoys until January 1916.",
+        "Authored Fanny Goes to War (1919), a vivid primary source on FANY convoy duties, disinfection, mobile bath vans, and air raids."
+      ],
+      "limitations": "Unpaid/volunteer middle-class entry requirements restricted who could join FANY, and ambulance convoys could still bog down on cratered Somme and Ypres roads.",
+      "significance": "Personifies voluntary female service (FANY & VADs) keeping the Western Front Chain of Evacuation moving under bombardment.",
+      "image_fit": "contain",
+      "image_position": "center center"
     }
   ],
   "timeline": [

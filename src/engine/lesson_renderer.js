@@ -23,6 +23,7 @@ import {
 } from './classroom_spotlight_and_locator.js';
 import { getLessonTextbookLocator } from '../digital_textbook_reader.js';
 import { renderAudioPlaybackBar } from './speech.js';
+import { renderColdOpenLede } from './cold_open_engine.js';
 import {
   parseDurationToSeconds,
   formatShortDuration,
@@ -2257,38 +2258,7 @@ export function renderLesson(lesson) {
         <div class="phase-card">
       `;
 
-    const rawPrologue = lesson.prologue || lesson.hook_text || lesson.blurb;
-    if (rawPrologue) {
-      const prologueText = rawPrologue.trim().replace(/(^|[.!?\n]\s*)([A-Z0-9"“'‘][^.!?\r\n]*?\?)/g, (fullMatch, prefix, q) => {
-        if (q.includes('<em>') || q.includes('<i>')) return fullMatch;
-        return `${prefix}<em class="historical-setting-question">${q}</em>`;
-      });
-      const prologueStudioAudio = lesson.prologue_audio || '';
-      const prologueVoiceLabel = lesson.prologue_voice_label || 'Studio Historian';
-      const prologueStudioAttrs = prologueStudioAudio
-        ? ` data-studio-audio="${prologueStudioAudio.replace(/"/g, '&quot;')}" data-studio-voice-label="${prologueVoiceLabel.replace(/"/g, '&quot;')}"`
-        : '';
-      const prologueVoiceBadge = prologueStudioAudio
-        ? `<span class="prologue-studio-badge" style="font-size: 0.68rem; font-weight: 700; color: #0369a1; background: #e0f2fe; border: 1px solid #bae6fd; padding: 2px 8px; border-radius: 999px; text-transform: none; letter-spacing: 0;">${prologueVoiceLabel}</span>`
-        : '';
-      htmlNarrative += `
-        <div class="historical-editorial-lede"${prologueStudioAttrs}>
-          <div class="lede-eyebrow" style="display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;">
-            <div style="display: inline-flex; align-items: center; gap: 8px;">
-              <i class="fa-solid fa-compass"></i>
-              <span>The Historical Setting</span>
-            </div>
-            <div style="display: inline-flex; align-items: center; gap: 8px;">
-              ${prologueVoiceBadge}
-              ${renderAudioPlaybackBar('Listen to Historical Setting', 'prologue-audio-bar')}
-            </div>
-          </div>
-          <p class="historical-editorial-lede-text">
-            ${prologueText}
-          </p>
-        </div>
-      `;
-    }
+    htmlNarrative += renderColdOpenLede(lesson, { isKs2, renderAudioPlaybackBar });
 
     if (lesson.aqa_historic_environment) {
       const mountId = `aqa-he-studio-mount-${lesson.id || 'current'}`;
@@ -2653,7 +2623,6 @@ export function renderLesson(lesson) {
       `;
     }
 
-    let renderedKeyIndividual = false;
     let renderedOralHinge = false;
     let visualPlateCounter = 0;
     const renderedInlineExtSlugs = new Set();
@@ -7313,44 +7282,6 @@ export function renderLesson(lesson) {
 
       htmlNarrative += extrasHtml;
 
-      // REC-002: Act-Level Anchoring of Key Figures
-      if (lesson.key_individual && !renderedKeyIndividual) {
-        const ki = lesson.key_individual;
-        const totalBlocks = lesson.narrative_blocks.length;
-        let isAnchor = false;
-        if (
-          ki.anchor_act &&
-          (ki.anchor_act === index + 1 ||
-            (index + 1 === totalBlocks && ki.anchor_act > totalBlocks))
-        ) {
-          isAnchor = true;
-        } else if (ki.anchor_block && ki.anchor_block === index + 1) {
-          isAnchor = true;
-        } else if (
-          ki.anchor_title &&
-          block.title &&
-          block.title.toLowerCase().includes(ki.anchor_title.toLowerCase())
-        ) {
-          isAnchor = true;
-        } else if (index === totalBlocks - 1 && !ki.anchor_act && !ki.anchor_block) {
-          isAnchor = true;
-        }
-
-        if (isAnchor) {
-          const kiCardHtml = generateKeyIndividualEmbedHTML
-            ? generateKeyIndividualEmbedHTML(ki, ki.anchor_title)
-            : `<div>${ki.name}</div>`;
-          htmlNarrative += `
-            <div class="key-individual-lesson-section" data-anchor-act="${index + 1}" style="margin: 6px 0;">
-              <div class="key-individual-embed" style="margin: 0;">
-                ${kiCardHtml}
-              </div>
-            </div>
-          `;
-          renderedKeyIndividual = true;
-        }
-      }
-
       if (block.interactive_hotspot_map && !block.stage_hook_map) {
         htmlNarrative += renderInteractiveHotspotMapHTML(block.interactive_hotspot_map, index);
       }
@@ -7415,20 +7346,6 @@ export function renderLesson(lesson) {
       htmlNarrative += `<div class="hh-vo-big-picture-stack no-print">${bpHtml}</div>`;
     }
     htmlNarrative += '</div>';
-
-    if (lesson.key_individual && !renderedKeyIndividual) {
-      const ki = lesson.key_individual;
-      const kiCardHtml = generateKeyIndividualEmbedHTML
-        ? generateKeyIndividualEmbedHTML(ki, ki.anchor_title)
-        : `<div>${ki.name}</div>`;
-      htmlNarrative += `
-        <div class="key-individual-lesson-section" style="margin: 6px 0;">
-          <div class="key-individual-embed" style="margin: 0;">
-            ${kiCardHtml}
-          </div>
-        </div>
-      `;
-    }
 
     if (!isTrip) {
       if (isKs2) {

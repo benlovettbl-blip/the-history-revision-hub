@@ -22,6 +22,7 @@ import { isOrganisationEntity } from '../key_individuals.js';
 import { highlightGlossaryInProse } from './disciplinary_glossary.js';
 import { isKs2UnitId, extractKs2ShortHook } from '../utils/ks2_mode.js';
 import { getExtensionsForPersonSync, renderInlineExtensionPillHTML } from '../extension_registry.js';
+import { getCameoTourForPerson, isSolemnTour } from './source_tour_engine.js';
 
 // Singleton registry shared across Vite code-split chunks (main + lesson-engine)
 const DOSSIER_ENTITY_REGISTRY =
@@ -726,9 +727,10 @@ export function initDossierPopover() {
       popover.style.width = 'auto';
       const rect = anchorEl.getBoundingClientRect();
       const popH = popover.offsetHeight || 280;
+      const maxTop = Math.max(12, window.innerHeight - bottomNavAllowance - popH);
       let top = rect.bottom + 10;
-      if (top + popH > window.innerHeight - bottomNavAllowance) {
-        top = Math.max(12, rect.top - popH - 10);
+      if (top > maxTop) {
+        top = Math.max(12, Math.min(maxTop, rect.top - popH - 10));
       }
       popover.style.top = `${top}px`;
       return;
@@ -740,10 +742,12 @@ export function initDossierPopover() {
     const popRect = popover.getBoundingClientRect();
     const popW = popRect.width || 390;
     const popH = popRect.height || 260;
+    const maxTop = Math.max(12, window.innerHeight - bottomNavAllowance - popH);
 
     let top = rect.bottom + 10;
-    if (top + popH > window.innerHeight - bottomNavAllowance && rect.top - popH - 10 > 10) {
-      top = rect.top - popH - 10;
+    if (top > maxTop) {
+      const aboveTop = rect.top - popH - 10;
+      top = aboveTop >= 12 ? aboveTop : Math.max(12, Math.min(maxTop, rect.top - Math.round(popH / 2)));
     }
 
     let left = rect.left + rect.width / 2 - popW / 2;
@@ -918,6 +922,29 @@ export function initDossierPopover() {
         ? dossierExts.map((ext) => renderInlineExtensionPillHTML(ext, 'dossier')).join('')
         : '';
 
+    const rawPhonetic = String(entity.phonetic || entity.pronunciation || '').trim();
+    const pronounceLabel = rawPhonetic ? `[${escapeHtml(rawPhonetic)}]` : 'Pronounce';
+    const pronounceBtnHtml = safeSpeakName
+      ? `<button type="button" class="ki-pronounce-btn no-print" onclick="event.stopPropagation(); window.speakVocabWord && window.speakVocabWord('${safeSpeakName}', this);" title="Pronounce ${escapeHtml(entity.displayName)} (British English)" aria-label="Pronounce ${escapeHtml(entity.displayName)}"><i class="fa-solid fa-volume-high" aria-hidden="true"></i><span>${pronounceLabel}</span></button>`
+      : '';
+
+    const cameoTour = getCameoTourForPerson(entity, entity.unitId);
+    const portraitAudioHtml = cameoTour
+      ? (() => {
+          const solemn = isSolemnTour(cameoTour, entity.unitId);
+          const audioLabel = solemn ? 'Archival Context' : 'Portrait Audio';
+          const audioTitle = solemn
+            ? `Listen to archival context for ${escapeHtml(entity.displayName)}`
+            : `Listen to short portrait audio for ${escapeHtml(entity.displayName)}`;
+          return `<button type="button" class="ki-portrait-audio-btn is-compact${solemn ? ' is-solemn' : ''} no-print" data-action="open-source-tour" data-tour-id="${escapeHtml(cameoTour.id || '')}" onclick="window.hideDossierPopover && window.hideDossierPopover();" title="${audioTitle}" aria-label="${audioTitle}"><i class="fa-solid fa-headphones" aria-hidden="true"></i><span>${audioLabel}</span></button>`;
+        })()
+      : '';
+
+    const footerLeftContent = `${portraitAudioHtml}${dossierExtHtml}`;
+    const footerLeftHtml = footerLeftContent
+      ? `<div class="dossier-pop-footer-left">${footerLeftContent}</div>`
+      : '';
+
     popover.innerHTML = `
       <div class="dossier-pop-header" style="border-bottom-color: ${accentBg};">
         ${thumbHtml}
@@ -927,6 +954,7 @@ export function initDossierPopover() {
               <i class="fa-solid ${badgeIcon}"></i> ${badgeLabel}
             </span>
             ${entity.lifespan ? `<span class="dossier-pop-dates">${escapeHtml(entity.lifespan)}</span>` : ''}
+            ${pronounceBtnHtml}
           </div>
           <h4 class="dossier-pop-title">${escapeHtml(entity.displayName)}</h4>
           ${entity.role ? `<div class="dossier-pop-role">${escapeHtml(entity.role)}</div>` : ''}
@@ -939,7 +967,7 @@ export function initDossierPopover() {
         ${distinctionHtml}
       </div>
       <div class="dossier-pop-footer">
-        ${dossierExtHtml}
+        ${footerLeftHtml}
         <button type="button" class="dossier-pop-jump-btn" style="color: ${accentBg}; border-color: ${isOrg ? '#99f6e4' : '#bfdbfe'}; background: ${isOrg ? '#f0fdfa' : '#eff6ff'};" onclick="window.hideDossierPopover && window.hideDossierPopover(); if(window.jumpToKeyIndividual){window.jumpToKeyIndividual('${safeJsJump}');}">
           <i class="fa-solid ${isOrg ? 'fa-building-columns' : 'fa-id-card'}"></i>
           <span>Open Full Card in Dossiers Gallery &rarr;</span>

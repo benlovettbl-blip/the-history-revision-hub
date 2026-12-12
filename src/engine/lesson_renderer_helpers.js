@@ -98,6 +98,7 @@ export const AQA_GCSE_CANONICAL_UNITS = [
   'aqa_cold_war',
   'aqa_health_people',
   'aqa_power_people',
+  'aqa_migration_empires',
   'aqa_elizabethan_england',
   'aqa_norman_england',
 ];
@@ -4774,17 +4775,8 @@ export function renderLessonLaunchpad({
     `;
   };
 
-  const desktopOverviewGroupHtml =
-    overviewTabs.length > 0
-      ? `
-        <div class="hh-lp-overview-group" aria-label="Unit overview maps">
-          ${overviewTabs.map((t) => renderLaunchpadTabItem(t, false)).join('')}
-        </div>
-      `
-      : '';
-
   const hasEraAtlasTab = overviewTabs.some((t) => t.key === 'era_atlas');
-  const mobileMoreGroupHtml =
+  const studyMapsGroupHtml =
     overviewTabs.length > 1
       ? `
         <button type="button"
@@ -4792,7 +4784,7 @@ export function renderLessonLaunchpad({
           popovertarget="${visualsPopId}"
           title="${hasEraAtlasTab ? 'Mind Map, Timeline &amp; Era Atlas' : 'Mind Map &amp; Timeline'}">
           <i class="fa-solid fa-layer-group" style="color: #38bdf8;"></i>
-          <span>More</span>
+          <span class="lp-lbl-desktop">Study Maps</span><span class="lp-lbl-mobile">Maps</span>
           <i class="fa-solid fa-chevron-down" style="font-size: 0.65rem;"></i>
         </button>
         <div id="${visualsPopId}" popover="auto" class="header-native-popover hh-lesson-menu-popover hh-lp-visuals-popover no-print">
@@ -4809,9 +4801,8 @@ export function renderLessonLaunchpad({
       <div class="launchpad-bar">
         <div class="launchpad-tabs-group" role="tablist">
           ${primaryTabs.map((t) => renderLaunchpadTabItem(t, false)).join('')}
-          ${mobileMoreGroupHtml}
+          ${studyMapsGroupHtml}
         </div>
-        ${desktopOverviewGroupHtml}
         <div class="launchpad-actions-group">
           <button type="button"
             class="launchpad-close-btn"
