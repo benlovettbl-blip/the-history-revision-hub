@@ -884,7 +884,7 @@ export function renderLesson(lesson) {
         if (deskRes.items.length) {
           printItems.push(...deskRes.items);
         }
-        if (sliceInfo && !deskRes.hasLessonWorkbookPdf && (!isKs2 || staffNow)) {
+        if (!isKs2 && sliceInfo && !deskRes.hasLessonWorkbookPdf) {
           const pgCount = sliceInfo.pageCount || topWbAnchor?.lessonPageCount || 2;
           printItems.push(
             `<button type="button" class="hh-menu-item btn-lesson-workbook-pdf" onclick="window.openSlicedLessonPdf && window.openSlicedLessonPdf('${unitId}', '${safeLessonIdJs}', ${currentIndex}, this)" title="Download printable ${pgCount}-page Lesson Worksheet (${sliceInfo.spread}) — auto-stamped with your School Name"><i class="fa-solid fa-file-pdf" style="color: #dc2626;"></i> <span>Lesson PDF (${pgCount}p)</span></button>`,
@@ -892,19 +892,9 @@ export function renderLesson(lesson) {
         }
         if (isKs2) {
           printItems.push(
-            `<button type="button" class="hh-menu-item btn-ks2-worksheet-launcher" onclick="window.openKs2WorksheetModal && window.openKs2WorksheetModal('${lesson.id}', ${currentIndex}, '${unitId}')" title="Open A4 Companion Worksheet (PDF & Print)"><i class="fa-solid fa-file-lines" style="color: #2563eb;"></i> <span>Enquiry Worksheet</span></button>`,
+            `<button type="button" class="hh-menu-item btn-ks2-worksheet-launcher" onclick="window.openKs2WorksheetModal && window.openKs2WorksheetModal('${lesson.id}', ${currentIndex}, '${unitId}')" title="Open Lesson Worksheet, Full Illustrated Workbook &amp; B&amp;W Spine Workbook (PDF &amp; Print)"><i class="fa-solid fa-file-lines" style="color: #2563eb;"></i> <span>Worksheet &amp; Workbooks</span></button>`,
           );
-          if (!deskRes.hasFullWorkbookPdf) {
-            printItems.push(
-              `<a href="/pdfs/${unitId || 'ks2_ww2'}_pupil_workbook.pdf" target="_blank" rel="noopener" class="hh-menu-item btn-ks2-workbook-launcher" title="Open complete Illustrated Pupil Workbook (PDF)"><i class="fa-solid fa-book-bookmark" style="color: #16a34a;"></i> <span>Pupil Workbook (PDF)</span></a>`,
-            );
-          }
           const unitCatalogEntry = UNIT_RESOURCES_CATALOG[unitId];
-          if (unitCatalogEntry?.spineWorkbook?.pdfUrl) {
-            printItems.push(
-              `<a href="${unitCatalogEntry.spineWorkbook.pdfUrl}" target="_blank" rel="noopener" class="hh-menu-item btn-ks2-spine-workbook-launcher" title="Open Photocopier-Friendly B&W Spine Workbook (PDF)"><i class="fa-solid fa-pen-nib" style="color: #0f766e;"></i> <span>Spine Workbook (B&amp;W PDF)</span></a>`,
-            );
-          }
           if (staffNow && unitCatalogEntry?.schemeOfWork?.htmlUrl) {
             printItems.push(
               `<a href="${unitCatalogEntry.schemeOfWork.htmlUrl}" target="_blank" rel="noopener" class="hh-menu-item hh-hide-mobile-pupil" title="Open Walk-In Teacher Guide &amp; Scheme of Work"><i class="fa-solid fa-table-list" style="color: #0369a1;"></i> <span>Teacher Guide &amp; SOW</span></a>`,

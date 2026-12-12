@@ -639,19 +639,26 @@ export function renderClassroomDeskResourcesMenuItemsHTML({
         : wbUrl
       : wbUrl;
 
-  if (wbAnchor && wbTaskAnchor?.lessonPdf) {
-    hasLessonWorkbookPdf = true;
-    const pgLabel = `${wbTaskAnchor.lessonPageCount || 4}p PDF`;
-    items.push(
-      `<a href="${escHtml(wbTaskAnchor.lessonPdf)}" target="_blank" rel="noopener" class="hh-menu-item" title="Open printable ${wbTaskAnchor.lessonPageCount || 4}-page Lesson Workbook (${escHtml(wbAnchor.shortLabel)})"><i class="fa-solid fa-pen-to-square" style="color: #d97706;"></i> <span>Workbook: ${escHtml(wbAnchor.shortLabel)} (${pgLabel})</span></a>`,
-    );
-  }
+  if (!isKs2) {
+    if (wbAnchor && wbTaskAnchor?.lessonPdf) {
+      hasLessonWorkbookPdf = true;
+      const inferredPgCount =
+        wbTaskAnchor.lessonPageCount ||
+        (wbTaskAnchor.endPage && wbTaskAnchor.page
+          ? Math.max(1, wbTaskAnchor.endPage - wbTaskAnchor.page + 1)
+          : 4);
+      const pgLabel = `${inferredPgCount}p PDF`;
+      items.push(
+        `<a href="${escHtml(wbTaskAnchor.lessonPdf)}" target="_blank" rel="noopener" class="hh-menu-item" title="Open printable ${inferredPgCount}-page Lesson Workbook (${escHtml(wbAnchor.shortLabel)})"><i class="fa-solid fa-pen-to-square" style="color: #d97706;"></i> <span>Workbook: ${escHtml(wbAnchor.shortLabel)} (${pgLabel})</span></a>`,
+      );
+    }
 
-  if (wbAnchor && wbHref) {
-    hasFullWorkbookPdf = true;
-    items.push(
-      `<a href="${escHtml(wbHref)}" target="_blank" rel="noopener" class="hh-menu-item" title="Open full unit Pupil Workbook PDF at ${escHtml(wbAnchor.label)}"><i class="fa-solid fa-book-bookmark" style="color: #92400e;"></i> <span>Full Unit Workbook (PDF)</span></a>`,
-    );
+    if (wbAnchor && wbHref) {
+      hasFullWorkbookPdf = true;
+      items.push(
+        `<a href="${escHtml(wbHref)}" target="_blank" rel="noopener" class="hh-menu-item" title="Open full unit Pupil Workbook PDF at ${escHtml(wbAnchor.label)}"><i class="fa-solid fa-book-bookmark" style="color: #92400e;"></i> <span>Full Unit Workbook (PDF)</span></a>`,
+      );
+    }
   }
 
   return { items, hasLessonWorkbookPdf, hasFullWorkbookPdf };
@@ -708,7 +715,7 @@ export function renderClassroomDeskLocatorHTML({
       );
     }
     const quietWbHref = wbAnchor && (wbTaskAnchor?.lessonPdf || wbHref);
-    if (wbAnchor && quietWbHref) {
+    if (!isKs2 && wbAnchor && quietWbHref) {
       const compactWbLabel = String(wbDisplayLabel || `Workbook ${wbAnchor.shortLabel}`).replace(/:\s*/, ' ');
       quietLinks.push(
         `<a href="${escHtml(quietWbHref)}" target="_blank" rel="noopener" class="cdl-hero-quiet-link" title="Open Pupil Workbook (${escHtml(wbAnchor.label)}) — all PDFs in Resources menu">${escHtml(compactWbLabel)}</a>`,
@@ -716,7 +723,7 @@ export function renderClassroomDeskLocatorHTML({
     }
     if (isKs2 && lesson && lesson.id) {
       quietLinks.push(
-        `<button type="button" class="cdl-hero-quiet-link" onclick="window.openKs2WorksheetModal && window.openKs2WorksheetModal('${escHtml(lesson.id)}', ${safeIdx}, '${escHtml(unitId)}')" title="Open Printable A4 Companion Worksheet for Lesson ${safeIdx + 1}">Worksheet L${safeIdx + 1}</button>`,
+        `<button type="button" class="cdl-hero-quiet-link" onclick="window.openKs2WorksheetModal && window.openKs2WorksheetModal('${escHtml(lesson.id)}', ${safeIdx}, '${escHtml(unitId)}')" title="Open Lesson ${safeIdx + 1} Worksheet &amp; Workbooks (PDF &amp; Print)">Worksheet L${safeIdx + 1}</button>`,
       );
     }
     const heroHwBtnHtml = `<button type="button" class="cdl-hero-hw-btn hh-hw-trigger-btn" onclick="event.stopPropagation(); window.openLessonHomeworkDrawer && window.openLessonHomeworkDrawer({ unitId: '${escHtml(unitId)}', lessonIndex: ${safeIdx} })" title="Set Homework or Revision Guide for VLE (Firefly, ClassCharts, Teams, Google Classroom)"><i class="fa-solid fa-clipboard-list" aria-hidden="true"></i> <span>HW</span></button>`;
@@ -758,14 +765,21 @@ export function renderClassroomDeskLocatorHTML({
     `
     : '';
 
-  const wbHtml =
-    wbAnchor && wbTaskAnchor?.lessonPdf
+  const inferredWbPgCount =
+    wbTaskAnchor?.lessonPageCount ||
+    (wbTaskAnchor?.endPage && wbTaskAnchor?.page
+      ? Math.max(1, wbTaskAnchor.endPage - wbTaskAnchor.page + 1)
+      : 4);
+
+  const wbHtml = isKs2
+    ? ''
+    : wbAnchor && wbTaskAnchor?.lessonPdf
       ? `
         <span class="cdl-pill-group cdl-pill-group-wb">
-          <a href="${escHtml(wbTaskAnchor.lessonPdf)}" target="_blank" rel="noopener" class="cdl-pill-btn cdl-pill-wb-main" title="Open printable ${wbTaskAnchor.lessonPageCount || 4}-page Lesson Workbook (${escHtml(wbAnchor.shortLabel)}) — print 1 folded A3 sheet, or Page 3 only for exercise books">
+          <a href="${escHtml(wbTaskAnchor.lessonPdf)}" target="_blank" rel="noopener" class="cdl-pill-btn cdl-pill-wb-main" title="Open printable ${inferredWbPgCount}-page Lesson Workbook (${escHtml(wbAnchor.shortLabel)}) — print 1 folded A3 sheet, or Page 3 only for exercise books">
             <i class="fa-solid fa-pen-to-square" style="color: #d97706;"></i>
             <span>${escHtml(wbDisplayLabel)}</span>
-            <span style="font-size: 0.66rem; font-weight: 800; background: #d97706; color: #ffffff; padding: 1px 5px; border-radius: 4px; margin-left: 2px;">${wbTaskAnchor.lessonPageCount || 4}p PDF</span>
+            <span style="font-size: 0.66rem; font-weight: 800; background: #d97706; color: #ffffff; padding: 1px 5px; border-radius: 4px; margin-left: 2px;">${inferredWbPgCount}p PDF</span>
           </a>
           ${
             wbHref
