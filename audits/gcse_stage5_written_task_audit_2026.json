@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T01:03:47.285Z",
+  "generatedAt": "2026-12-12T01:31:04.001Z",
   "loadErrors": [],
   "results": [
     {
@@ -2494,68 +2494,59 @@
         "present": true,
         "questionCount": 48,
         "tariffAndStemFlags": [],
-        "specIssuesCount": 16,
+        "specIssuesCount": 5,
         "sampleSpecIssues": [
           {
-            "lessonId": "lesson_1_2",
-            "capTerms": [
-              "March"
-            ],
+            "lessonId": "lesson_3_4",
+            "capTerms": [],
             "parentheticals": [],
-            "lowercasePhrases": [],
+            "lowercasePhrases": [
+              "school pupils"
+            ],
             "narrowedSubFocus": [],
-            "stem": "Explain why Tsar Nicholas II abdicated in March 1917."
+            "stem": "Give two things you can infer from Source D about life for school pupils in the USSR during the 1930s."
           },
           {
-            "lessonId": "lesson_1_3",
-            "capTerms": [
-              "March",
-              "September"
-            ],
+            "lessonId": "lesson_3_4",
+            "capTerms": [],
             "parentheticals": [],
-            "lowercasePhrases": [],
+            "lowercasePhrases": [
+              "youth organisations",
+              "history books"
+            ],
             "narrowedSubFocus": [],
-            "stem": "Explain why the Provisional Government lost control between March and September 1917."
+            "stem": "Explain why control over schools, youth organisations and history books was vital to maintaining Stalin’s dictatorship."
           },
           {
-            "lessonId": "lesson_2_1",
-            "capTerms": [
-              "March"
-            ],
+            "lessonId": "lesson_4_1",
+            "capTerms": [],
             "parentheticals": [],
-            "lowercasePhrases": [],
+            "lowercasePhrases": [
+              "catastrophic famine",
+              "livestock losses"
+            ],
             "narrowedSubFocus": [],
-            "stem": "Explain why the Bolsheviks signed the Treaty of Brest-Litovsk in March 1918."
+            "stem": "Explain why collectivisation led to catastrophic famine and livestock losses between 1929 and 1933."
           },
           {
-            "lessonId": "lesson_2_3",
-            "capTerms": [
-              "March"
-            ],
+            "lessonId": "lesson_4_3",
+            "capTerms": [],
             "parentheticals": [],
-            "lowercasePhrases": [],
+            "lowercasePhrases": [
+              "urban housing"
+            ],
             "narrowedSubFocus": [],
-            "stem": "Give two things you can infer from Source D about the aims of the Kronstadt sailors in March 1921."
+            "stem": "Give two things you can infer from Source D about urban housing in 1930s Soviet cities."
           },
           {
-            "lessonId": "lesson_3_1",
-            "capTerms": [
-              "Vladimir"
-            ],
+            "lessonId": "lesson_4_3",
+            "capTerms": [],
             "parentheticals": [],
-            "lowercasePhrases": [],
-            "narrowedSubFocus": [],
-            "stem": "Give two things you can infer from Source C about Vladimir Lenin’s view of Stalin by 1923."
-          },
-          {
-            "lessonId": "lesson_3_1",
-            "capTerms": [
-              "Joseph"
+            "lowercasePhrases": [
+              "urban gains"
             ],
-            "parentheticals": [],
-            "lowercasePhrases": [],
             "narrowedSubFocus": [],
-            "stem": "Explain why Joseph Stalin emerged as leader of the USSR by 1929."
+            "stem": "Explain why living and working conditions worsened for many ordinary Soviet citizens during the 1930s despite some urban"
           }
         ]
       }

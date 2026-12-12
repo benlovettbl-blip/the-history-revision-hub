@@ -8253,7 +8253,7 @@ const UNIT_DATA = {
             "Colonel Rainborough urged generals to restrict voting strictly to wealthy landowners"
           ],
           "answer": "Property-owning commanders feared manhood votes and rent-free farming threatened social anarchy across England",
-          "explanation": "Grandees wanted constitutional limits on kingship rather than social equality that undermined landed wealth."
+          "explanation": "Senior army commanders wanted constitutional limits on kingship rather than social equality that undermined landed wealth."
         },
         {
           "id": "aqa_pp_l7_q5",
@@ -9370,7 +9370,7 @@ const UNIT_DATA = {
             "tier": "schema",
             "question": "Why did generals who defeated the king quickly crush democratic Levellers and Diggers after 1647?",
             "answer": "Property-owning commanders feared manhood votes and rent-free farming threatened social anarchy across England",
-            "explanation": "Grandees wanted constitutional limits on kingship rather than social equality that undermined landed wealth."
+            "explanation": "Senior army commanders wanted constitutional limits on kingship rather than social equality that undermined landed wealth."
           },
           {
             "stage": 3,
@@ -9496,7 +9496,7 @@ const UNIT_DATA = {
             "Redcoats abandoned colonial towns quietly in 1770 to avoid any clashes over tariffs"
           ],
           "answer": "Parliament insisted on absolute taxing rights, turning tea protests and harbour closures militant",
-          "explanation": "Refusing to concede parliamentary supremacy turned fiscal disputes into punitive crackdowns that united all thirteen colonies."
+          "explanation": "Refusing to concede parliamentary supremacy turned tax disputes into punitive crackdowns that united all thirteen colonies."
         },
         {
           "id": "aqa_pp_l8_q9",
@@ -10573,7 +10573,7 @@ const UNIT_DATA = {
             "tier": "schema",
             "question": "How did British taxation after the Seven Years' War escalate from colonial boycotts into armed unity?",
             "answer": "Parliament insisted on absolute taxing rights, turning tea protests and harbour closures militant",
-            "explanation": "Refusing to concede parliamentary supremacy turned fiscal disputes into punitive crackdowns that united all thirteen colonies."
+            "explanation": "Refusing to concede parliamentary supremacy turned tax disputes into punitive crackdowns that united all thirteen colonies."
           },
           {
             "stage": 3,

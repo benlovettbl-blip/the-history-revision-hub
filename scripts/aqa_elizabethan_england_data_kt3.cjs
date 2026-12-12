@@ -747,7 +747,7 @@ const KT3_LESSONS = [
     prefix: 'KT 3.3',
     thematic_strand: 'Dynastic Survival, Intelligence & Justice',
     title: 'KT 3.3: Mary, Queen of Scots: Arrival, Plots, Walsingham & Execution',
-    enquiry: 'Why was Mary, Queen of Scots such a deadly danger to Elizabeth I—and why did it take 19 years to execute her?',
+    enquiry: 'Why did Mary, Queen of Scots pose such a deadly danger to Elizabeth I for nineteen years?',
     datesBadge: '1568–1587',
     topicLabel: 'Part 3 (KT3): Troubles at Home and Abroad',
     specification_anchor:

@@ -87,7 +87,7 @@ async function main() {
   for (const [a, b] of jsonPairs) {
     const ba = fs.readFileSync(path.join(ROOT, a));
     const bb = fs.readFileSync(path.join(ROOT, b));
-    if (!ba.equals(bb)) {
+    if (JSON.stringify(JSON.parse(ba.toString('utf8'))) !== JSON.stringify(JSON.parse(bb.toString('utf8')))) {
       throw new Error(`Mirror mismatch between ${a} and ${b}`);
     }
   }

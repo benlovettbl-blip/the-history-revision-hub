@@ -14,7 +14,7 @@ const KT2_LESSONS = [
     ktNum: 2,
     prefix: 'KT 2.1',
     thematic_strand: 'Society, Economy & Architecture',
-    title: 'KT 2.1: A ‘Golden Age’? Living Standards, Gentry & the Great Rebuilding',
+    title: 'KT 2.1: A ‘Golden Age’ — Living Standards, Gentry & the Great Rebuilding',
     enquiry: 'Was Elizabeth I’s reign really a ‘Golden Age’ for everyone in England?',
     datesBadge: 'c1568–1603',
     topicLabel: 'Part 2 (KT2): Life in Elizabethan Times',

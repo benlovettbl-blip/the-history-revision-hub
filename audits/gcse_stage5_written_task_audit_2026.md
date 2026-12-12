@@ -226,11 +226,11 @@
   - `lesson_4_1`: `catastrophic famine`, `livestock losses` — _Explain why collectivisation led to catastrophic famine and livestock losses between 1929 and 1933. [12 marks]_
   - `lesson_4_3`: `urban housing` — _Give two things you can infer from Source D about urban housing in 1930s Soviet cities. [4 marks]_
   - `lesson_4_3`: `urban gains` — _Explain why living and working conditions worsened for many ordinary Soviet citizens during the 1930s despite some urban gains. [12 marks]_
-- **Mock Bank Diagnostics:** 0 tariff/stem flags, 16 spec-alignment hits
-  - Mock `lesson_1_2`: `March` — _Explain why Tsar Nicholas II abdicated in March 1917._
-  - Mock `lesson_1_3`: `March`, `September` — _Explain why the Provisional Government lost control between March and September 1917._
-  - Mock `lesson_2_1`: `March` — _Explain why the Bolsheviks signed the Treaty of Brest-Litovsk in March 1918._
-  - Mock `lesson_2_3`: `March` — _Give two things you can infer from Source D about the aims of the Kronstadt sailors in March 1921._
+- **Mock Bank Diagnostics:** 0 tariff/stem flags, 5 spec-alignment hits
+  - Mock `lesson_3_4`: `school pupils` — _Give two things you can infer from Source D about life for school pupils in the USSR during the 1930s._
+  - Mock `lesson_3_4`: `youth organisations`, `history books` — _Explain why control over schools, youth organisations and history books was vital to maintaining Stalin’s dictatorship._
+  - Mock `lesson_4_1`: `catastrophic famine`, `livestock losses` — _Explain why collectivisation led to catastrophic famine and livestock losses between 1929 and 1933._
+  - Mock `lesson_4_3`: `urban housing` — _Give two things you can infer from Source D about urban housing in 1930s Soviet cities._
 
 ### `maos_china` (32) — 48 lesson Qs | 48 mock bank Qs
 - **Over-Narrowed Sub-Focus Stems (3):**

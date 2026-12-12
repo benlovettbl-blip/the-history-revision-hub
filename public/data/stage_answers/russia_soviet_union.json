@@ -46,7 +46,7 @@
             "stem": "Ultimately, __________ altered Russia because __________."
           }
         ],
-        "watch_out": "Russian armies suffered crushing First World War defeats at Tannenberg and Masurian Lakes, leaving millions dead, wounded, or captured while soldiers lacked rifles, boots, and artillery shells.",
+        "watch_out": "Russian armies suffered crushing First World War defeats at Tannenberg and Masurian Lakes, leaving millions dead, wounded, or captured while soldiers lacked rifles, boots. Artillery shells.",
         "prose_hash": "0d462b8a7b",
         "prose_fp": "ce94fc21",
         "question_hash": "05a19b5c93"
@@ -95,7 +95,7 @@
             "stem": "By closing this stage, __________ left opponents __________."
           }
         ],
-        "watch_out": "Conscripting 15 million peasants and requisitioning horses hurt villages from 1915 to 1917, while treble inflation led peasants to hoard grain rather than sell for paper roubles.",
+        "watch_out": "Conscripting 15 million peasants and requisitioning horses hurt villages from 1915 to 1917. Treble inflation led peasants to hoard grain rather than sell for paper roubles.",
         "prose_hash": "6e07682e49",
         "prose_fp": "0bd0710b",
         "question_hash": "8f254e17a0"
@@ -144,7 +144,7 @@
             "stem": "As a result, tensions pushed Russia directly toward __________."
           }
         ],
-        "watch_out": "Prices soared by 300% while factory wages lagged far behind, leaving town workers queuing in freezing streets for scarce bread and coal while railway breakdowns halted food and fuel deliveries.",
+        "watch_out": "Link facts directly to the question: turned Petrograd and Moscow factories into centres of open political protest.",
         "prose_hash": "073c0f5047",
         "prose_fp": "67fbb308",
         "question_hash": "53d408f82e"
@@ -193,7 +193,7 @@
             "stem": "Ultimately, __________ altered Russia because __________."
           }
         ],
-        "watch_out": "By naming himself commander-in-chief at Mogilev, Nicholas II took direct personal blame for every military failure and left Petrograd government in the hands of his unpopular wife.",
+        "watch_out": "Link facts directly to the question: tied every future defeat directly to the Tsar’s own name while destabilising Petrograd.",
         "prose_hash": "f98f4f5c84",
         "prose_fp": "09c8782f",
         "question_hash": "115cd218b1"
@@ -242,7 +242,7 @@
             "stem": "By closing this stage, __________ left opponents __________."
           }
         ],
-        "watch_out": "Tsarina Alexandra’s German birth and reliance on the scandalous mystic Rasputin to dismiss capable ministers convinced nobles, Duma politicians, and ordinary citizens that the court was corrupt or treasonous.",
+        "watch_out": "Tsarina Alexandra’s German birth and reliance on the scandalous mystic Rasputin to dismiss capable ministers convinced nobles, Duma politicians. Ordinary citizens that the court was corrupt or treasonous.",
         "prose_hash": "a1939aea52",
         "prose_fp": "f2ad2ea0",
         "question_hash": "6827bf6946"
@@ -293,7 +293,7 @@
             "stem": "By closing this stage, __________ left opponents __________."
           }
         ],
-        "watch_out": "When Petrograd’s giant Putilov steelworks locked out 30,000 workers and authorities announced bread rationing, International Women’s Day marches on 23 February united women and factory strikers demanding bread, peace, and an end to Tsarism.",
+        "watch_out": "When Petrograd’s giant Putilov steelworks locked out 30,000 workers and authorities announced bread rationing. International Women’s Day marches on 23 February united women and factory strikers demanding bread, peace. An end to Tsarism.",
         "prose_hash": "5e4f354f02",
         "prose_fp": "209752f5",
         "question_hash": "0dfc510c71"
@@ -342,7 +342,7 @@
             "stem": "As a result, tensions pushed Russia directly toward __________."
           }
         ],
-        "watch_out": "On 24 and 25 February 1917, over 200,000 strikers shut trams and newspapers in a general strike, middle-class citizens marched across Neva bridges, and Cossack horsemen exchanged winks instead of charging protesters.",
+        "watch_out": "On 24 and 25 February 1917, over 200,000 strikers shut trams and newspapers in a general strike, middle-class citizens marched across Neva bridges. Cossack horsemen exchanged winks instead of charging protesters.",
         "prose_hash": "c8a24218f8",
         "prose_fp": "5bbb922b",
         "question_hash": "a899787762"
@@ -391,7 +391,7 @@
             "stem": "Ultimately, __________ altered Russia because __________."
           }
         ],
-        "watch_out": "After troops reluctantly shot 40 unarmed demonstrators on 26 February, the Pavlovsky and Volynsky regiments refused further orders, shot their officers, armed workers, and joined the revolt across the city.",
+        "watch_out": "After troops reluctantly shot 40 unarmed demonstrators on 26 February, the Pavlovsky and Volynsky regiments refused further orders, shot their officers, armed workers. Joined the revolt across the city.",
         "prose_hash": "253adff484",
         "prose_fp": "9b97482a",
         "question_hash": "acb31691c3"
@@ -440,7 +440,7 @@
             "stem": "By closing this stage, __________ left opponents __________."
           }
         ],
-        "watch_out": "Absent at Mogilev and cut off by striking railway workers, Nicholas II could not direct loyal troops, allowing defiant Duma deputies and elected worker-soldier Soviets to take control of Petrograd’s Tauride Palace.",
+        "watch_out": "Link facts directly to the question: forced Duma liberals and socialist councils to seize authority before Nicholas could return.",
         "prose_hash": "949a6073b1",
         "prose_fp": "47103b23",
         "question_hash": "910a682d14"
@@ -489,7 +489,7 @@
             "stem": "As a result, tensions pushed Russia directly toward __________."
           }
         ],
-        "watch_out": "Trapped inside his train at Pskov, Nicholas II signed his abdication on 2 March after senior army generals joined Duma envoys in warning that only stepping down could prevent wider military collapse; his brother Mikhail refused the throne next day.",
+        "watch_out": "Trapped inside his train at Pskov. Nicholas II signed his abdication on 2 March after senior army generals joined. Duma envoys in warning that only stepping down could prevent wider military collapse. His brother Mikhail refused the throne next day.",
         "prose_hash": "dfc79a188a",
         "prose_fp": "e160dea7",
         "question_hash": "c028a731dd"
@@ -540,7 +540,7 @@
             "stem": "As a result, tensions pushed Russia directly toward __________."
           }
         ],
-        "watch_out": "Formed by unelected upper- and middle-class Duma politicians under Prince Lvov and Justice Minister Kerensky, the Provisional Government granted wide democratic freedoms yet lacked public legitimacy until an elected Constituent Assembly could meet.",
+        "watch_out": "Formed by unelected upper- and middle-class Duma politicians under Prince Lvov and Justice Minister Kerensky. The Provisional Government granted wide democratic freedoms yet lacked public legitimacy until an elected Constituent Assembly could meet.",
         "prose_hash": "fae5ef85f9",
         "prose_fp": "d8aa74e7",
         "question_hash": "b0b0432bdd"
@@ -589,7 +589,7 @@
             "stem": "Ultimately, __________ altered Russia because __________."
           }
         ],
-        "watch_out": "Under Dual Control, ministers had to share authority with the Petrograd Soviet, whose Order Number 1 gave elected soldier committees control over weapons and restricted officers unless the Soviet agreed.",
+        "watch_out": "Under Dual Control, ministers had to share authority with the Petrograd Soviet. Whose Order Number 1 gave elected soldier committees control over weapons and restricted officers unless the Soviet agreed.",
         "prose_hash": "518598bfd8",
         "prose_fp": "b13e3390",
         "question_hash": "dc36e7739d"
@@ -638,7 +638,7 @@
             "stem": "By closing this stage, __________ left opponents __________."
           }
         ],
-        "watch_out": "Ministers continued the First World War to secure Western Allied loans and delayed land redistribution for legal reasons, causing troops to desert and peasants to seize noble estates violently.",
+        "watch_out": "Ministers continued the First World War to secure Western Allied loans and delayed land redistribution for legal reasons. Causing troops to desert and peasants to seize noble estates violently.",
         "prose_hash": "f3052c7b5d",
         "prose_fp": "fa0703ec",
         "question_hash": "d6a004f5b2"
@@ -687,7 +687,7 @@
             "stem": "As a result, tensions pushed Russia directly toward __________."
           }
         ],
-        "watch_out": "War Minister Kerensky launched a patriotic June Offensive hoping victory would unite Russia, but German-backed counter-attacks inflicted 400,000 casualties and triggered mass desertion and angry protests back in Petrograd.",
+        "watch_out": "War Minister Kerensky launched a patriotic June Offensive hoping victory would unite Russia. But German-backed counter-attacks inflicted 400,000 casualties and triggered mass desertion and angry protests back in Petrograd.",
         "prose_hash": "021c6f40e5",
         "prose_fp": "7546f3de",
         "question_hash": "d05de46cc7"
@@ -736,7 +736,7 @@
             "stem": "Ultimately, __________ altered Russia because __________."
           }
         ],
-        "watch_out": "When General Kornilov marched troops toward Petrograd in August 1917, panicked Prime Minister Kerensky released jailed Bolsheviks and supplied 40,000 rifles to Red Guards, wrecking his own prestige while leaving Bolsheviks armed and popular.",
+        "watch_out": "When General Kornilov marched troops toward Petrograd in August 1917, panicked Prime Minister Kerensky released jailed Bolsheviks and supplied 40. 000 rifles to Red Guards, wrecking his own prestige while leaving Bolsheviks armed and popular.",
         "prose_hash": "2a9e6b1a84",
         "prose_fp": "ff424cca",
         "question_hash": "0db5681487"
@@ -787,7 +787,7 @@
             "stem": "Ultimately, __________ altered Russia because __________."
           }
         ],
-        "watch_out": "Returning from Swiss exile on 3 April 1917, Lenin issued his April Theses ending Bolshevik cooperation with the Provisional Government and rallying workers, peasants, and soldiers behind two sharp slogans: “Peace, Bread and Land” and “All Power to the Soviets”.",
+        "watch_out": "Returning from Swiss exile on 3 April 1917, Lenin issued his April Theses ending Bolshevik cooperation with the Provisional Government and rallying workers, peasants. Soldiers behind two sharp slogans. “Peace, Bread and Land” and “All Power to the Soviets”.",
         "prose_hash": "d792297fb8",
         "prose_fp": "620a772c",
         "question_hash": "02166fe331"
@@ -836,7 +836,7 @@
             "stem": "By closing this stage, __________ left opponents __________."
           }
         ],
-        "watch_out": "Although troops scattered uncoordinated July Days protests, arrested Trotsky, and forced Lenin into Finnish hiding, war fatigue and the Kornilov Revolt restored support so Bolsheviks won majorities in the Petrograd and Moscow Soviets by September.",
+        "watch_out": "Although troops scattered uncoordinated July Days protests, arrested Trotsky. Forced Lenin into Finnish hiding, war fatigue and the Kornilov Revolt restored support so Bolsheviks won majorities in the Petrograd and Moscow Soviets by September.",
         "prose_hash": "15e43d7849",
         "prose_fp": "1bde003a",
         "question_hash": "155018e333"
@@ -885,7 +885,7 @@
             "stem": "As a result, tensions pushed Russia directly toward __________."
           }
         ],
-        "watch_out": "Lenin secretly returned to bully doubting colleagues into voting for an immediate uprising before the All-Russian Congress of Soviets met, while Trotsky organised the troops, weapons, and tactics cleanly through the Military Revolutionary Committee.",
+        "watch_out": "Lenin secretly returned to bully doubting colleagues into voting for an immediate uprising before the All-Russian Congress of Soviets met. Trotsky organised the troops, weapons, and tactics cleanly through the Military Revolutionary Committee.",
         "prose_hash": "854f57b4e1",
         "prose_fp": "7f104aa2",
         "question_hash": "50fa7f2a19"
@@ -934,7 +934,7 @@
             "stem": "Ultimately, __________ altered Russia because __________."
           }
         ],
-        "watch_out": "Between 24 and 25 October 1917, Trotsky’s MRC Red Guards and Kronstadt sailors smoothly seized bridges, railways, and telegraph offices, signalled by a blank shot from the cruiser Aurora before arresting ministers inside the weakly defended Winter Palace.",
+        "watch_out": "Between 24 and 25 October 1917, Trotsky’s MRC Red Guards and Kronstadt sailors smoothly seized bridges, railways. Telegraph offices, signalled by a blank shot from the cruiser Aurora before arresting ministers inside the weakly defended Winter Palace.",
         "prose_hash": "e8db42fd88",
         "prose_fp": "3c65252b",
         "question_hash": "416f804847"
@@ -983,7 +983,7 @@
             "stem": "By closing this stage, __________ left opponents __________."
           }
         ],
-        "watch_out": "Bolshevik success combined Provisional Government weakness, popular slogans matching peasant and soldier desires, Lenin’s decisive leadership, Trotsky’s smooth MRC coordination, and rivals’ tactical walkout from the Congress of Soviets.",
+        "watch_out": "Bolshevik success combined Provisional Government weakness, popular slogans matching peasant and soldier desires, Lenin’s decisive leadership, Trotsky’s smooth MRC coordination. Rivals’ tactical walkout from the Congress of Soviets.",
         "prose_hash": "da32e4577d",
         "prose_fp": "d077cdd2",
         "question_hash": "c24e2eb731"
@@ -1034,7 +1034,7 @@
             "stem": "By closing this stage, __________ left opponents __________."
           }
         ],
-        "watch_out": "Governing through Sovnarkom on 26 October 1917, Lenin issued rapid decrees on peace and land legalising peasant seizures of aristocratic and Church estates, plus an eight-hour working day and unemployment insurance for workers.",
+        "watch_out": "Governing through Sovnarkom on 26 October 1917, Lenin issued rapid decrees on peace and land legalising peasant seizures of aristocratic and Church estates. Plus an eight-hour working day and unemployment insurance for workers.",
         "prose_hash": "4b13158040",
         "prose_fp": "72a0cb37",
         "question_hash": "6e8d50c2be"
@@ -1132,7 +1132,7 @@
             "stem": "Ultimately, __________ altered Russia because __________."
           }
         ],
-        "watch_out": "When Russia’s November 1917 election gave the Socialist Revolutionaries 370 seats against 175 Bolshevik seats, Lenin rejected parliamentary democracy as bourgeois and sent Red Guards to close the Tauride Palace.",
+        "watch_out": "When Russia’s November 1917 election gave the Socialist Revolutionaries 370 seats against 175 Bolshevik seats. Lenin rejected parliamentary democracy as bourgeois and sent Red Guards to close the Tauride Palace.",
         "prose_hash": "9e6a942429",
         "prose_fp": "90e7e331",
         "question_hash": "4425a4e05e"
@@ -1181,7 +1181,7 @@
             "stem": "By closing this stage, __________ left opponents __________."
           }
         ],
-        "watch_out": "Russia’s army had collapsed and German troops were marching on Petrograd, forcing Lenin to accept the March 1918 Treaty of Brest-Litovsk at the cost of a third of Russia’s population and half its industry.",
+        "watch_out": "Russia’s army had collapsed and German troops were marching on Petrograd. Forcing Lenin to accept the March 1918 Treaty of Brest-Litovsk at the cost of a third of Russia’s population and half its industry.",
         "prose_hash": "6934f99da7",
         "prose_fp": "83a241af",
         "question_hash": "2c226def0c"
@@ -1230,7 +1230,7 @@
             "stem": "As a result, tensions pushed Russia directly toward __________."
           }
         ],
-        "watch_out": "Brest-Litovsk bought the Bolsheviks survival and shifted the capital to Moscow, yet angry Left SRs, Russian patriots and Western Allies reacted furiously, igniting foreign intervention and Civil War.",
+        "watch_out": "Brest-Litovsk bought the Bolsheviks survival and shifted the capital to Moscow. Angry Left SRs, Russian patriots and Western Allies reacted furiously, igniting foreign intervention and Civil War.",
         "prose_hash": "c711b23d8c",
         "prose_fp": "f2381e04",
         "question_hash": "8ba247d35e"
@@ -1281,7 +1281,7 @@
             "stem": "As a result, tensions pushed Russia directly toward __________."
           }
         ],
-        "watch_out": "Anger over Brest-Litovsk, closing the Constituent Assembly and grain seizures united monarchists and SRs into White armies, sparked by the Czech Legion’s railway revolt in May 1918 while peasant Greens fought both sides.",
+        "watch_out": "Anger over Brest-Litovsk, closing the Constituent Assembly and grain seizures united monarchists and SRs into White armies. Sparked by the Czech Legion’s railway revolt in May 1918 while peasant Greens fought both sides.",
         "prose_hash": "d8f7c833b6",
         "prose_fp": "d785afc5",
         "question_hash": "af6e610f54"
@@ -1330,7 +1330,7 @@
             "stem": "Ultimately, __________ altered Russia because __________."
           }
         ],
-        "watch_out": "Unlike First World War trenches, fighting surged along railway lines with atrocities by both sides, while half-hearted foreign intervention from Britain, France, Japan and the USA let Reds pose as patriots.",
+        "watch_out": "Unlike First World War trenches, fighting surged along railway lines with atrocities by both sides. Half-hearted foreign intervention from Britain, France, Japan and the USA let Reds pose as patriots.",
         "prose_hash": "ed8c085f01",
         "prose_fp": "6cd9a8cb",
         "question_hash": "1501a8ca52"
@@ -1379,7 +1379,7 @@
             "stem": "By closing this stage, __________ left opponents __________."
           }
         ],
-        "watch_out": "As War Commissar, Trotsky expanded the Red Army to five million conscripts, forced experienced ex-tsarist officers to serve under political commissars, restored the death penalty, and rallied troops from his armoured train.",
+        "watch_out": "As War Commissar, Trotsky expanded the Red Army to five million conscripts, forced experienced ex-tsarist officers to serve under political commissars, restored the death penalty. Rallied troops from his armoured train.",
         "prose_hash": "c00227b394",
         "prose_fp": "7b121ff1",
         "question_hash": "6de89fa8c9"
@@ -1428,7 +1428,7 @@
             "stem": "As a result, tensions pushed Russia directly toward __________."
           }
         ],
-        "watch_out": "The Reds controlled central factories around Moscow and Petrograd and shifted forces rapidly along internal rail lines, whereas separated White generals Denikin, Kolchak and Yudenich quarrelled, let officers loot villages and restored landlords.",
+        "watch_out": "The Reds controlled central factories around Moscow and Petrograd and shifted forces rapidly along internal rail lines. Whereas separated White generals Denikin, Kolchak and Yudenich quarrelled, let officers loot villages and restored landlords.",
         "prose_hash": "c163ab1c21",
         "prose_fp": "dfda4969",
         "question_hash": "0bfcb92498"
@@ -1477,7 +1477,7 @@
             "stem": "Ultimately, __________ altered Russia because __________."
           }
         ],
-        "watch_out": "Although Wrangel’s defeat sealed Communist survival by 1921, war wrecked industry to one-fifth of 1913 output, ruined railways, halted European revolution in Poland, and forged a militarised dictatorship.",
+        "watch_out": "Although Wrangel’s defeat sealed Communist survival by 1921, war wrecked industry to one-fifth of 1913 output, ruined railways, halted European revolution in Poland. Forged a militarised dictatorship.",
         "prose_hash": "676423228d",
         "prose_fp": "f5f1b16c",
         "question_hash": "41bde52f54"
@@ -1528,7 +1528,7 @@
             "stem": "Ultimately, __________ altered Russia because __________."
           }
         ],
-        "watch_out": "Fearing Czech troops would rescue Tsar Nicholas II, Ural Bolsheviks executed the imperial family in July 1918; after Fanny Kaplan shot Lenin in August, Dzerzhinsky’s Cheka unleashed the Red Terror.",
+        "watch_out": "Fearing Czech troops would rescue Tsar Nicholas II, Ural Bolsheviks executed the imperial family in July 1918. After Fanny Kaplan shot Lenin in August, Dzerzhinsky’s Cheka unleashed the Red Terror.",
         "prose_hash": "e23dd307a6",
         "prose_fp": "9a3880b8",
         "question_hash": "bf27f9da95"
@@ -1577,7 +1577,7 @@
             "stem": "By closing this stage, __________ left opponents __________."
           }
         ],
-        "watch_out": "Losing Ukraine and rising inflation threatened hunger in cities and the Red Army, so Lenin launched War Communism to nationalise factories, ban strikes, outlaw private trade and use armed detachments for grain requisitioning.",
+        "watch_out": "Losing Ukraine and rising inflation threatened hunger in cities and the Red Army. Lenin launched War Communism to nationalise factories, ban strikes, outlaw private trade and use armed detachments for grain requisitioning.",
         "prose_hash": "191261702c",
         "prose_fp": "fcc4d687",
         "question_hash": "9390ec82f5"
@@ -1626,7 +1626,7 @@
             "stem": "As a result, tensions pushed Russia directly toward __________."
           }
         ],
-        "watch_out": "Peasants killed livestock and sowed half as much grain rather than surrender harvests, sparking a catastrophic 1921 famine that killed five million people alongside furious strikes in starving cities.",
+        "watch_out": "Link facts directly to the question: Driving Russia to economic breaking point",
         "prose_hash": "d8a637cb95",
         "prose_fp": "03651dbb",
         "question_hash": "e1caa46aa8"
@@ -1675,7 +1675,7 @@
             "stem": "Ultimately, __________ altered Russia because __________."
           }
         ],
-        "watch_out": "When loyal Kronstadt sailors who had spearheaded 1917 mutinied demanding free elections and \"Soviets without Bolsheviks\", Trotsky crushed them across the ice, yet Lenin realised War Communism had to end immediately.",
+        "watch_out": "When loyal Kronstadt sailors who had spearheaded 1917 mutinied demanding free elections and \"Soviets without Bolsheviks\", Trotsky crushed them across the ice. Lenin realised War Communism had to end immediately.",
         "prose_hash": "1af0a2a4a0",
         "prose_fp": "d11f4e18",
         "question_hash": "0f02fb6614"
@@ -1724,7 +1724,7 @@
             "stem": "By closing this stage, __________ left opponents __________."
           }
         ],
-        "watch_out": "Centralisation moved real decisions from local Soviets into the five-member Politburo and the 1921 Ban on Factions, before Moscow absorbed Ukraine and neighbour republics into the USSR in December 1922.",
+        "watch_out": "Centralisation moved real decisions from local Soviets into the five-member Politburo and the 1921 Ban on Factions. Before Moscow absorbed Ukraine and neighbour republics into the USSR in December 1922.",
         "prose_hash": "c1d0aa779f",
         "prose_fp": "93f7d0a1",
         "question_hash": "877569d646"
@@ -1775,7 +1775,7 @@
             "stem": "By closing this stage, __________ left opponents __________."
           }
         ],
-        "watch_out": "Facing famine, peasant revolts and the Kronstadt Mutiny, Lenin introduced the NEP in March 1921 to restore food supplies by replacing grain seizures with a fixed tax and allowing peasants to sell surplus crops for profit.",
+        "watch_out": "Facing famine, peasant revolts and the Kronstadt Mutiny. Lenin introduced the NEP in March 1921 to restore food supplies by replacing grain. Seizures with a fixed tax and allowing peasants to sell surplus crops for profit.",
         "prose_hash": "686da7946f",
         "prose_fp": "cfa98677",
         "question_hash": "78b429cb8b"
@@ -1824,7 +1824,7 @@
             "stem": "As a result, tensions pushed Russia directly toward __________."
           }
         ],
-        "watch_out": "The NEP boosted the economy and ended urban starvation while wealthy Nepmen dominated trade, yet slow factory recovery caused the 1923 Scissors Crisis and provoked angry different reactions inside the Party.",
+        "watch_out": "Link facts directly to the question: Weighing rapid recovery against sharp tensions",
         "prose_hash": "8f118ffdc8",
         "prose_fp": "fde23b72",
         "question_hash": "1a9af3f1cd"
@@ -1873,7 +1873,7 @@
             "stem": "Ultimately, __________ altered Russia because __________."
           }
         ],
-        "watch_out": "Early Bolshevik laws gave women legal equality, easy divorce and abortion rights, while Aleksandra Kollontai’s Zhenotdel built literacy and crèches, though rising divorce left many urban women raising children alone.",
+        "watch_out": "Early Bolshevik laws gave women legal equality, easy divorce and abortion rights. Aleksandra Kollontai’s Zhenotdel built literacy and crèches, though rising divorce left many urban women raising children alone.",
         "prose_hash": "7bc483bb4b",
         "prose_fp": "ea7dd6ef",
         "question_hash": "e4dfe43f78"
@@ -1922,7 +1922,7 @@
             "stem": "By closing this stage, __________ left opponents __________."
           }
         ],
-        "watch_out": "Bolshevik reforms launched the 1919 Likbez literacy drive, free secular schools and worker Rabfaks, while founding Komsomol and Young Pioneers to teach Marxist loyalty and boost reading above 85% in barracks.",
+        "watch_out": "Bolshevik reforms launched the 1919 Likbez literacy drive, free secular schools and worker Rabfaks. Founding Komsomol and Young Pioneers to teach Marxist loyalty and boost reading above 85% in barracks.",
         "prose_hash": "7fef87765f",
         "prose_fp": "3c916fb4",
         "question_hash": "5f94b126ef"
@@ -1971,7 +1971,7 @@
             "stem": "As a result, tensions pushed Russia directly toward __________."
           }
         ],
-        "watch_out": "Under Anatoly Lunacharsky, the 1920s saw bold Soviet culture—from Eisenstein’s revolutionary films and Constructivist workers’ clubs to Agitprop trains—even as the new Glavlit censorship board vetted books from 1922.",
+        "watch_out": "Under Anatoly Lunacharsky. The 1920s saw bold Soviet culture—from Eisenstein’s revolutionary films and Constructivist workers’ clubs. To Agitprop trains—even as the new Glavlit censorship board vetted books from 1922.",
         "prose_hash": "a2794a3f6f",
         "prose_fp": "24bbbf09",
         "question_hash": "e6da6e5ac8"
@@ -2022,7 +2022,7 @@
             "stem": "As a result, tensions pushed Russia directly toward __________."
           }
         ],
-        "watch_out": "Lenin left no official successor; his private Testament criticised both Trotsky’s arrogance and Stalin’s rudeness, yet Kamenev and Zinoviev persuaded the Central Committee to suppress it out of fear of Trotsky.",
+        "watch_out": "Lenin left no official successor. His private Testament criticised both Trotsky’s arrogance and Stalin’s rudeness. Kamenev and Zinoviev persuaded the Central Committee to suppress it out of fear of Trotsky.",
         "prose_hash": "fb14844155",
         "prose_fp": "ebd6bdff",
         "question_hash": "fce08bf7ca"
@@ -2071,7 +2071,7 @@
             "stem": "Ultimately, __________ altered Russia because __________."
           }
         ],
-        "watch_out": "Politburo rivals underestimated General Secretary Stalin, whose Lenin Enrolment recruited half a million loyal workers, whereas Trotsky seemed arrogant, Zinoviev and Kamenev looked hesitant over 1917, and Bukharin lacked Party organisation.",
+        "watch_out": "Politburo rivals underestimated General Secretary Stalin, whose Lenin Enrolment recruited half a million loyal workers. Whereas Trotsky seemed arrogant, Zinoviev and Kamenev looked hesitant over 1917. Bukharin lacked Party organisation.",
         "prose_hash": "de54ab8cb4",
         "prose_fp": "e9cceb3d",
         "question_hash": "5ce35b8cc5"
@@ -2120,7 +2120,7 @@
             "stem": "By closing this stage, __________ left opponents __________."
           }
         ],
-        "watch_out": "Teaming up with Kamenev and Zinoviev, Stalin painted Trotsky’s \"Permanent Revolution\" as reckless and appealed to Russian pride with \"Socialism in One Country\", forcing Trotsky to resign as War Commissar in 1925.",
+        "watch_out": "Teaming up with Kamenev and Zinoviev, Stalin painted Trotsky’s \"Permanent Revolution\" as reckless and appealed to Russian pride with \"Socialism in One Country\". Forcing Trotsky to resign as War Commissar in 1925.",
         "prose_hash": "66e35c0a43",
         "prose_fp": "301ae8e3",
         "question_hash": "7f5d66399a"
@@ -2169,7 +2169,7 @@
             "stem": "As a result, tensions pushed Russia directly toward __________."
           }
         ],
-        "watch_out": "When Zinoviev and Kamenev alarmedly joined Trotsky’s United Opposition in 1926, Stalin allied with popular NEP defender Bukharin, branded the three rivals a banned \"faction\", and expelled them from the Party in 1927.",
+        "watch_out": "Link facts directly to the question: Eliminating old Bolshevik rivals step by step",
         "prose_hash": "906570bfc4",
         "prose_fp": "e9263ccf",
         "question_hash": "710d8276d8"
@@ -2218,7 +2218,7 @@
             "stem": "Ultimately, __________ altered Russia because __________."
           }
         ],
-        "watch_out": "In 1928, a peasant grain procurement crisis over low prices let Stalin abandon the NEP, steal Trotsky’s forced grain and rapid industrialisation policies, expel \"Right Deviationist\" Bukharin from the Politburo in 1929 and emerge supreme leader.",
+        "watch_out": "Link facts directly to the question: Backers from Stalin’s Secretariat expelled Right Deviationist Bukharin from the Politburo in 1929, completing the removal of leadership rivals.",
         "prose_hash": "a57ffc4dff",
         "prose_fp": "ec2cedc4",
         "question_hash": "a00e97032f"
@@ -2269,7 +2269,7 @@
             "stem": "Ultimately, __________ altered Russia because __________."
           }
         ],
-        "watch_out": "Stalin feared popular rival Sergei Kirov, Nazi German invasion and economic chaos; Kirov’s suspicious December 1934 murder gave Stalin the pretext to hunt imaginary \"Trotskyite traitors\" and crush any remaining independent voices.",
+        "watch_out": "Stalin feared popular rival Sergei Kirov, Nazi German invasion and economic chaos. Kirov’s suspicious December 1934 murder gave Stalin the pretext to hunt imaginary \"Trotskyite traitors\" and crush any remaining independent voices.",
         "prose_hash": "e181cf364f",
         "prose_fp": "c664283d",
         "question_hash": "30be007841"
@@ -2318,7 +2318,7 @@
             "stem": "By closing this stage, __________ left opponents __________."
           }
         ],
-        "watch_out": "Filmed before foreign journalists, the three Moscow Show Trials forced Zinoviev, Kamenev and Bukharin through torture and family blackmail to confess wild plots with Trotsky and Germany before execution.",
+        "watch_out": "Filmed before foreign journalists, the three Moscow Show Trials forced Zinoviev. Kamenev and Bukharin through torture and family blackmail to confess wild plots with Trotsky and Germany before execution.",
         "prose_hash": "e354dd350b",
         "prose_fp": "4bc1a011",
         "question_hash": "fbb423dcce"
@@ -2367,7 +2367,7 @@
             "stem": "As a result, tensions pushed Russia directly toward __________."
           }
         ],
-        "watch_out": "Under Nikolai Yezhov from 1936 to 1938, the NKVD operated with regional arrest and execution quotas, midnight knocks, legalised torture and network informers—making the USSR a pervasive police state.",
+        "watch_out": "Under Nikolai Yezhov from 1936 to 1938, the NKVD operated with regional arrest and execution quotas. Midnight knocks, legalised torture and network informers—making the USSR a pervasive police state.",
         "prose_hash": "8f916b620a",
         "prose_fp": "38ab0b28",
         "question_hash": "6cc08362aa"
@@ -2416,7 +2416,7 @@
             "stem": "Ultimately, __________ altered Russia because __________."
           }
         ],
-        "watch_out": "In 1937–38 Stalin executed brilliant Marshal Tukhachevsky and purged roughly 35,000 Red Army, Navy and Air Force officers, destroying experienced command on the eve of war.",
+        "watch_out": "In 1937–38 Stalin executed brilliant Marshal Tukhachevsky and purged roughly 35,000 Red Army. Navy and Air Force officers, destroying experienced command on the eve of war.",
         "prose_hash": "a628503b7d",
         "prose_fp": "70268ed7",
         "question_hash": "cacbd7ca1d"
@@ -2465,7 +2465,7 @@
             "stem": "By closing this stage, __________ left opponents __________."
           }
         ],
-        "watch_out": "Millions of political prisoners and minor offenders were worked to exhaustion in freezing Gulag labour camps in Siberia and Kolyma; overall, around 700,000 were shot in 1937–38 alone, leaving a silent, frightened state.",
+        "watch_out": "Millions of political prisoners and minor offenders were worked to exhaustion in freezing Gulag labour camps in Siberia and Kolyma. Overall, around 700,000 were shot in 1937–38 alone, leaving a silent, frightened state.",
         "prose_hash": "f2d8d26eea",
         "prose_fp": "cc6119d8",
         "question_hash": "e004f9d62f"
@@ -2516,7 +2516,7 @@
             "stem": "By closing this stage, __________ left opponents __________."
           }
         ],
-        "watch_out": "Glavlit censored every book, play and broadcast before release, hiding famines and purges while state newspapers like Pravda and street loudspeakers saturated daily life with upbeat Soviet propaganda.",
+        "watch_out": "Glavlit censored every book, play and broadcast before release. Hiding famines and purges while state newspapers like Pravda and street loudspeakers saturated daily life with upbeat Soviet propaganda.",
         "prose_hash": "da12b76fb7",
         "prose_fp": "b139d070",
         "question_hash": "2950e9c588"
@@ -2565,7 +2565,7 @@
             "stem": "As a result, tensions pushed Russia directly toward __________."
           }
         ],
-        "watch_out": "From 1932 Stalin disbanded experimental groups into state unions and imposed socialist realism—requiring optimistic, easy-to-follow paintings, statues, novels and films praising noble workers and Soviet progress.",
+        "watch_out": "From 1932 Stalin disbanded experimental groups into state unions and imposed socialist realism—requiring optimistic. Easy-to-follow paintings, statues, novels and films praising noble workers and Soviet progress.",
         "prose_hash": "4d38f19ecf",
         "prose_fp": "e65faaf2",
         "question_hash": "0ad9d37f8d"
@@ -2614,7 +2614,7 @@
             "stem": "Ultimately, __________ altered Russia because __________."
           }
         ],
-        "watch_out": "Backed by the League of the Militant Godless, Stalin demolished Moscow’s grand Cathedral, arrested 80,000 priests and shut all but 500 Orthodox churches by 1939 alongside mosques, yet over half of citizens still admitted religious faith in 1937.",
+        "watch_out": "Backed by the League of the Militant Godless, Stalin demolished Moscow’s grand Cathedral. Arrested 80,000 priests and shut all but 500 Orthodox churches by 1939 alongside mosques. Over half of citizens still admitted religious faith in 1937.",
         "prose_hash": "26e0298a5a",
         "prose_fp": "e097c364",
         "question_hash": "fa8caac0b0"
@@ -2663,7 +2663,7 @@
             "stem": "By closing this stage, __________ left opponents __________."
           }
         ],
-        "watch_out": "Unveiled in December 1936, Stalin’s Constitution promised universal suffrage and secret ballots to the Supreme Soviet plus free speech to impress Western anti-fascists, yet Article 126 protected Communist monopoly while arrests continued.",
+        "watch_out": "Unveiled in December 1936, Stalin’s Constitution promised universal suffrage and secret ballots to the Supreme Soviet plus free speech to impress Western anti-fascists. Article 126 protected Communist monopoly while arrests continued.",
         "prose_hash": "3491e2cd10",
         "prose_fp": "bb310cb9",
         "question_hash": "e222987a22"
@@ -2712,7 +2712,7 @@
             "stem": "As a result, tensions pushed Russia directly toward __________."
           }
         ],
-        "watch_out": "Portraits, statues, cities named Stalingrad and hymns glorifying Stalin as \"Father of Peoples\" filled every classroom; while built by censorship, real pride in industrial progress led many citizens to revere him.",
+        "watch_out": "Link facts directly to the question: Turning fear into staged and real worship",
         "prose_hash": "bfa087f70f",
         "prose_fp": "fb8ac14f",
         "question_hash": "8460b53865"
@@ -2763,7 +2763,7 @@
             "stem": "As a result, tensions pushed Russia directly toward __________."
           }
         ],
-        "watch_out": "Reversing 1920s progressive freedom, Stalin restored school uniforms, strict discipline, exams and core Russian, maths and science while saturating lessons with loyalty to the Cult of Stalin.",
+        "watch_out": "Reversing 1920s progressive freedom, Stalin restored school uniforms, strict discipline. Exams and core Russian, maths and science while saturating lessons with loyalty to the Cult of Stalin.",
         "prose_hash": "ea55a6470e",
         "prose_fp": "aa0eab87",
         "question_hash": "7dccbf6839"
@@ -2812,7 +2812,7 @@
             "stem": "Ultimately, __________ altered Russia because __________."
           }
         ],
-        "watch_out": "Millions joined the Young Pioneers and Komsomol for sports, camps and career chances, while Moscow glorified boy martyr Pavlik Morozov to teach children that loyalty to Stalin ranked above parents.",
+        "watch_out": "Millions joined the Young Pioneers and Komsomol for sports, camps and career chances. Moscow glorified boy martyr Pavlik Morozov to teach children that loyalty to Stalin ranked above parents.",
         "prose_hash": "46b4a79246",
         "prose_fp": "6e1b618c",
         "question_hash": "4302b3edab"
@@ -2861,7 +2861,7 @@
             "stem": "By closing this stage, __________ left opponents __________."
           }
         ],
-        "watch_out": "By purging old photographs, withdrawing library books and issuing the compulsory 1938 Short Course textbook, Stalin deleted Trotsky and other purged rivals while inventing a glorious co-partnership between himself and Lenin.",
+        "watch_out": "By purging old photographs, withdrawing library books and issuing the compulsory 1938 Short Course textbook. Stalin deleted Trotsky and other purged rivals while inventing a glorious co-partnership between himself and Lenin.",
         "prose_hash": "580dedc054",
         "prose_fp": "55247fdb",
         "question_hash": "636ca31896"
@@ -2910,7 +2910,7 @@
             "stem": "As a result, tensions pushed Russia directly toward __________."
           }
         ],
-        "watch_out": "Self-censorship and Article 58 punishments scared citizens into keeping silent behind communal kitchen walls, yet 1930s student diaries reveal mixed mindsets—combining pride in dams and mourning Kirov with anger over shortages and arrests.",
+        "watch_out": "Self-censorship and Article 58 punishments scared citizens into keeping silent behind communal kitchen walls. 1930s student diaries reveal mixed mindsets—combining pride in dams and mourning Kirov with anger over shortages and arrests.",
         "prose_hash": "1648bc51de",
         "prose_fp": "dd86d199",
         "question_hash": "4fc0f2acb2"
@@ -2959,7 +2959,7 @@
             "stem": "Ultimately, __________ altered Russia because __________."
           }
         ],
-        "watch_out": "Stalin’s dictatorship rested on three interlocking gears: NKVD terror and the Gulag crushed dissenters, Glavlit censorship, socialist realism and the Cult of Stalin shaped daily truth, while rapid education and promotion rewarded loyal conformists.",
+        "watch_out": "Stalin’s dictatorship rested on three interlocking gears. NKVD terror and the Gulag crushed dissenters, Glavlit censorship, socialist realism and the Cult of Stalin shaped daily truth. Rapid education and promotion rewarded loyal conformists.",
         "prose_hash": "abfb1c441b",
         "prose_fp": "fb89dc06",
         "question_hash": "bb526b3135"
@@ -3010,7 +3010,7 @@
             "stem": "Ultimately, __________ altered Russia because __________."
           }
         ],
-        "watch_out": "Stalin ended Lenin’s NEP in 1928–29 to transform agriculture: feeding millions of city workers on cheap bread, exporting surplus wheat for Western machinery, promoting tractor mechanisation on kolkhozes, and smashing rural capitalist independence.",
+        "watch_out": "Stalin ended Lenin’s NEP in 1928–29 to transform agriculture. Feeding millions of city workers on cheap bread, exporting surplus wheat for Western machinery, promoting tractor mechanisation on kolkhozes, and smashing rural capitalist independence.",
         "prose_hash": "68aa4dbdd7",
         "prose_fp": "c686bd7d",
         "question_hash": "72c4e49517"
@@ -3059,7 +3059,7 @@
             "stem": "By closing this stage, __________ left opponents __________."
           }
         ],
-        "watch_out": "Stalin sent 25,000 urban activists to herd peasants into kolkhoz farms where Moscow seized quotas first, paid workers in leftover grain days, and rationed tractors through political Machine Tractor Stations.",
+        "watch_out": "Stalin sent 25,000 urban activists to herd peasants into kolkhoz farms where Moscow seized quotas first, paid workers in leftover grain days. Rationed tractors through political Machine Tractor Stations.",
         "prose_hash": "c6a333e054",
         "prose_fp": "4e3f39f9",
         "question_hash": "b5356c06a1"
@@ -3108,7 +3108,7 @@
             "stem": "As a result, tensions pushed Russia directly toward __________."
           }
         ],
-        "watch_out": "Branding any prosperous or reluctant peasant a greedy \"kulak\", Stalin ordered OGPU squads to strip farms, shoot leaders, and cram 1.8 million families into cattle wagons bound for Siberian camps and barren settlements.",
+        "watch_out": "Branding any prosperous or reluctant peasant a greedy \"kulak\", Stalin ordered OGPU squads to strip farms, shoot leaders, and cram 1. 8 million families into cattle wagons bound for Siberian camps and barren settlements.",
         "prose_hash": "e3bde2beb5",
         "prose_fp": "cac997a6",
         "question_hash": "e6a2195a88"
@@ -3157,7 +3157,7 @@
             "stem": "Ultimately, __________ altered Russia because __________."
           }
         ],
-        "watch_out": "Rather than hand livestock to the kolkhoz, desperate peasants slaughtered half of Russia’s cattle, sheep and horses and staged women’s riots, forcing Stalin into a brief March 1930 tactical pause before resuming.",
+        "watch_out": "Rather than hand livestock to the kolkhoz, desperate peasants slaughtered half of Russia’s cattle. Sheep and horses and staged women’s riots, forcing Stalin into a brief March 1930 tactical pause before resuming.",
         "prose_hash": "5ef23bf4ea",
         "prose_fp": "a2b36889",
         "question_hash": "153540246d"
@@ -3206,7 +3206,7 @@
             "stem": "By closing this stage, __________ left opponents __________."
           }
         ],
-        "watch_out": "Refusing to lower impossible quotas, Stalin sealed Ukraine’s borders, sent brigades to seize even hidden soup pots, and exported wheat abroad during the 1932–33 Famine in Ukraine—killing up to seven million people while securing cheap city bread.",
+        "watch_out": "Refusing to lower impossible quotas, Stalin sealed Ukraine’s borders, sent brigades to seize even hidden soup pots. Exported wheat abroad during the 1932–33 Famine in Ukraine—killing up to seven million people while securing cheap city bread.",
         "prose_hash": "a8e4952c80",
         "prose_fp": "1fd5cfed",
         "question_hash": "75d775513a"
@@ -3257,7 +3257,7 @@
             "stem": "By closing this stage, __________ left opponents __________."
           }
         ],
-        "watch_out": "Stalin’s motives mixed urgent defence against capitalist encirclement—warning Russia had ten years before being crushed—with socialist self-sufficiency and escaping the slow industrial failings of Lenin’s NEP.",
+        "watch_out": "Stalin’s motives mixed urgent defence against capitalist encirclement—warning Russia had ten years before. Being crushed—with socialist self-sufficiency and escaping the slow industrial failings of Lenin’s NEP.",
         "prose_hash": "bbc33ccfc8",
         "prose_fp": "ef0e24fa",
         "question_hash": "fa4d6ec44c"
@@ -3306,7 +3306,7 @@
             "stem": "As a result, tensions pushed Russia directly toward __________."
           }
         ],
-        "watch_out": "Central planning agency Gosplan set binding production targets for every Soviet mine and factory: the First Plan pushed raw coal and steel, the Second expanded transport and power, and the Third pivoted heavily to weapons against Germany.",
+        "watch_out": "Central planning agency Gosplan set binding production targets for every Soviet mine and factory. The First Plan pushed raw coal and steel, the Second expanded transport and power, and the Third pivoted heavily to weapons against Germany.",
         "prose_hash": "ff6e629622",
         "prose_fp": "4f88027f",
         "question_hash": "4be6c6e63a"
@@ -3355,7 +3355,7 @@
             "stem": "Ultimately, __________ altered Russia because __________."
           }
         ],
-        "watch_out": "Between 1928 and 1940, coal quadrupled to 166 million tonnes, steel soared to 18 million tonnes and electricity jumped tenfold—forging Magnitogorsk steelworks, Kuznetsk mines, Dnieproges dam and eastern factories vital after 1941.",
+        "watch_out": "Between 1928 and 1940, coal quadrupled to 166 million tonnes, steel soared to 18 million tonnes and electricity jumped tenfold—forging Magnitogorsk steelworks. Kuznetsk mines, Dnieproges dam and eastern factories vital after 1941.",
         "prose_hash": "bd78227323",
         "prose_fp": "2bb025b5",
         "question_hash": "e433ae9bb8"
@@ -3404,7 +3404,7 @@
             "stem": "By closing this stage, __________ left opponents __________."
           }
         ],
-        "watch_out": "Alongside successes lay glaring failures: chasing weight quotas meant factories wasted materials making brittle boots and faulty tractors, consumer clothes ran chronically short, and Gulag slaves perished building prestige projects like the Belomor Canal.",
+        "watch_out": "Alongside successes lay glaring failures. Chasing weight quotas meant factories wasted materials making brittle boots and faulty tractors, consumer clothes ran chronically short. Gulag slaves perished building prestige projects like the Belomor Canal.",
         "prose_hash": "c216e94b1e",
         "prose_fp": "078cbfd6",
         "question_hash": "168af8ad3b"
@@ -3453,7 +3453,7 @@
             "stem": "As a result, tensions pushed Russia directly toward __________."
           }
         ],
-        "watch_out": "In 1935, Alexei Stakhanov hacked 102 tonnes of coal in a staged shift; Stalin rewarded Stakhanovites with scarce flats and bonuses while raising Gosplan production norms thirty per cent, angering ordinary shopfloors.",
+        "watch_out": "In 1935, Alexei Stakhanov hacked 102 tonnes of coal in a staged shift. Stalin rewarded Stakhanovites with scarce flats and bonuses while raising Gosplan production norms thirty per cent, angering ordinary shopfloors.",
         "prose_hash": "16cab75f16",
         "prose_fp": "b8349cb3",
         "question_hash": "f734a9909e"
@@ -3504,7 +3504,7 @@
             "stem": "As a result, tensions pushed Russia directly toward __________."
           }
         ],
-        "watch_out": "Over twenty million rural migrants swelled Soviet towns far faster than flats were built, packing whole families into single kommunalka rooms or muddy barracks alongside six years of bread rationing and endless queues.",
+        "watch_out": "Over twenty million rural migrants swelled Soviet towns far faster than flats were built. Packing whole families into single kommunalka rooms or muddy barracks alongside six years of bread rationing and endless queues.",
         "prose_hash": "6741801ba4",
         "prose_fp": "f9a2ac45",
         "question_hash": "28de26aaca"
@@ -3553,7 +3553,7 @@
             "stem": "Ultimately, __________ altered Russia because __________."
           }
         ],
-        "watch_out": "To curb workers quitting harsh plants, Moscow imposed 1932 internal passports and 1938 labour work-books restricting jobs, while June 1940 decrees restored seven-day shifts and jailed workers arriving over twenty minutes late.",
+        "watch_out": "To curb workers quitting harsh plants, Moscow imposed 1932 internal passports and 1938 labour work-books restricting jobs. June 1940 decrees restored seven-day shifts and jailed workers arriving over twenty minutes late.",
         "prose_hash": "721ff17dd1",
         "prose_fp": "d2abb562",
         "question_hash": "12890fa3d5"
@@ -3602,7 +3602,7 @@
             "stem": "By closing this stage, __________ left opponents __________."
           }
         ],
-        "watch_out": "Denied internal passports after 1932 so they could not legally leave the land, kolkhoz peasants worked gruelling seasonal shifts for meagre grain leftovers, sparse electricity and minimal clinics, surviving via tiny cottage garden plots.",
+        "watch_out": "Denied internal passports after 1932 so they could not legally leave the land, kolkhoz peasants worked gruelling seasonal shifts for meagre grain leftovers. Sparse electricity and minimal clinics, surviving via tiny cottage garden plots.",
         "prose_hash": "6aeb69aa3f",
         "prose_fp": "57ce1921",
         "question_hash": "e7ee9816a6"
@@ -3651,7 +3651,7 @@
             "stem": "As a result, tensions pushed Russia directly toward __________."
           }
         ],
-        "watch_out": "By condemning equal pay in 1931, Stalin created a clear hierarchy among social groups: Party nomenklatura officials, top engineers and Stakhanovites enjoyed dachas, closed shops and cars, while unskilled labourers and kolkhoz peasants endured scarcity.",
+        "watch_out": "Link facts directly to the question: Measuring winners and losers across classes",
         "prose_hash": "5398ef3760",
         "prose_fp": "07ad97dd",
         "question_hash": "a5c7b4a631"
@@ -3700,7 +3700,7 @@
             "stem": "Ultimately, __________ altered Russia because __________."
           }
         ],
-        "watch_out": "Despite shortages, urban living improved as doctor numbers tripled by 1940, free clinics cut epidemics, factory clubs offered sports and cinema, and gleaming 1935 Moscow Metro stations created public pride.",
+        "watch_out": "Despite shortages, urban living improved as doctor numbers tripled by 1940, free clinics cut epidemics, factory clubs offered sports and cinema. Gleaming 1935 Moscow Metro stations created public pride.",
         "prose_hash": "e4453dadc2",
         "prose_fp": "43c29847",
         "question_hash": "7f96615bd7"
@@ -3751,7 +3751,7 @@
             "stem": "Ultimately, __________ altered Russia because __________."
           }
         ],
-        "watch_out": "Worried by falling birth rates, teenage street gangs and broken homes needed to raise future workers and soldiers, Stalin abolished Zhenotdel in 1930 and passed the 1936 Family Code banning abortion and taxing divorce.",
+        "watch_out": "Worried by falling birth rates, teenage street gangs and broken homes needed to raise future workers and soldiers. Stalin abolished Zhenotdel in 1930 and passed the 1936 Family Code banning abortion and taxing divorce.",
         "prose_hash": "d45548521d",
         "prose_fp": "f9b776c4",
         "question_hash": "6951fed9a2"
@@ -3800,7 +3800,7 @@
             "stem": "By closing this stage, __________ left opponents __________."
           }
         ],
-        "watch_out": "Desperate for factory labour, Stalin drew ten million more women into paid employment—making up 43 per cent of industrial workers and 79 per cent of doctors by 1940—yet scarce nurseries left women carrying a punishing double shift at work and home.",
+        "watch_out": "Desperate for factory labour. Stalin drew ten million more women into paid employment—making up 43 per cent of industrial workers and 79 per. Cent of doctors by 1940—yet scarce nurseries left women carrying a punishing double shift at work and home.",
         "prose_hash": "674b3c37e5",
         "prose_fp": "fcb2d096",
         "question_hash": "87b14e9c2b"
@@ -3849,7 +3849,7 @@
             "stem": "As a result, tensions pushed Russia directly toward __________."
           }
         ],
-        "watch_out": "Although women filled local welfare committees and comprised 19 per cent of the powerless Supreme Soviet after 1936, not a single woman sat on Stalin’s Politburo or commanded real state ministries after Zhenotdel’s closure.",
+        "watch_out": "Although women filled local welfare committees and comprised 19 per cent of the powerless Supreme Soviet after 1936. Not a single woman sat on Stalin’s Politburo or commanded real state ministries after Zhenotdel’s closure.",
         "prose_hash": "b153b49753",
         "prose_fp": "eb63725e",
         "question_hash": "a44c689384"
@@ -3898,7 +3898,7 @@
             "stem": "Ultimately, __________ altered Russia because __________."
           }
         ],
-        "watch_out": "Having encouraged local languages in the 1920s, Stalin feared regional nationalism threatened loyalty: from 1932 Moscow purged Ukrainian writers and priests, targeted minority cultures as \"bourgeois nationalists\", and made Russian compulsory in all schools in 1938.",
+        "watch_out": "Having encouraged local languages in the 1920s, Stalin feared regional nationalism threatened loyalty. From 1932 Moscow purged Ukrainian writers and priests, targeted minority cultures as \"bourgeois nationalists\", and made Russian compulsory in all schools in 1938.",
         "prose_hash": "2c2b477eae",
         "prose_fp": "c871b699",
         "question_hash": "bfb81e34e1"
@@ -3947,7 +3947,7 @@
             "stem": "By closing this stage, __________ left opponents __________."
           }
         ],
-        "watch_out": "Suspecting borderland communities of spying for Japan or Germany, Stalin deported 172,000 Soviet Koreans to Kazakhstan in 1937, launched NKVD national executions killing over 110,000 ethnic Poles, and deported Baltic elites after 1939.",
+        "watch_out": "Suspecting borderland communities of spying for Japan or Germany, Stalin deported 172. 000 Soviet Koreans to Kazakhstan in 1937, launched NKVD national executions killing over 110,000 ethnic Poles. Deported Baltic elites after 1939.",
         "prose_hash": "b2ae2eaefb",
         "prose_fp": "f3874f21",
         "question_hash": "5641b7858e"

@@ -68,6 +68,7 @@ const STAGE_MAP = {
     'ocr_alexander',
     'ocr_cleopatra',
     'ocr_foundations_of_rome',
+    'maos_china',
     'aqa_germany',
     'aqa_america_opportunity',
     'aqa_conflict_ww1',

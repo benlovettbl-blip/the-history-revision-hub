@@ -53,7 +53,7 @@ const MOCK_SUITES = [
         '<p><strong>(i) Inference:</strong> Ordinary working-class women played a central role in mobilising mass street demonstrations across central Petrograd. <em>Detail:</em> Source A shows crowds of women in headscarves packing the wide street alongside halted city trams during International Women’s Day protests.</p><p><strong>(ii) Inference:</strong> Protest leaders actively appealed for armed soldiers and male factory workers to join their movement. <em>Detail:</em> Demonstrators carry a prominent raised Russian banner reading “Comrades Workers and Soldiers, Support Our Demands.”</p>',
     },
     q2: {
-      stem: 'Explain why the Provisional Government lost support in Russia between March and October 1917.',
+      stem: 'Explain why the Provisional Government lost support in Russia between February and October 1917.',
       bullets: [
         'Continuation of the First World War and the June Offensive',
         '‘Dual Control’, Soviet Order Number 1 and the Kornilov Revolt',
@@ -131,7 +131,7 @@ const MOCK_SUITES = [
         '<p><strong>(i) Inference:</strong> Russia lost control over vast stretches of territory and major cities along its entire western frontier. <em>Detail:</em> Source A shades Warsaw, Riga, and Lithuania as “Ceded area” while marking Finland, Estonia, and huge parts of Ukraine including Kiev and Kharkov as detached territories.</p><p><strong>(ii) Inference:</strong> The Soviet capital of Petrograd became dangerously exposed close to hostile German lines. <em>Detail:</em> The map places the “Line of occupation” immediately west of Petrograd near Narva and Pskov.</p>',
     },
     q2: {
-      stem: 'Explain why Lenin replaced War Communism with the New Economic Policy (NEP) in March 1921.',
+      stem: 'Explain why Lenin replaced War Communism with the New Economic Policy (NEP) in 1921.',
       bullets: [
         'Unpopularity of War Communism and severe peasant resistance',
         'The Kronstadt Naval Mutiny (March 1921)',

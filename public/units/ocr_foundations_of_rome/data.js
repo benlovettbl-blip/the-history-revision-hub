@@ -10873,7 +10873,7 @@ export default {
           "correct": 1,
           "answer": "Etruscan cities opposed leaving a monarch exiled, while Clusium fought for its own power",
           "a": "Etruscan cities opposed leaving a monarch exiled, while Clusium fought for its own power",
-          "explanation": "Etruscan monarchies saw a new Republic as a contagious threat, though Clusium's intervention soon pursued its own hegemony rather than Tarquin's."
+          "explanation": "Etruscan monarchies saw a new Republic as a contagious threat, though Clusium's intervention soon pursued its own dominance rather than Tarquin's."
         },
         {
           "stage": 1,
@@ -11267,7 +11267,7 @@ export default {
             "tier": "schema",
             "question": "Why did powerful Etruscan cities repeatedly invade Rome immediately after the Tarquins were expelled?",
             "answer": "Etruscan cities opposed leaving a monarch exiled, while Clusium fought for its own power",
-            "explanation": "Etruscan monarchies saw a new Republic as a contagious threat, though Clusium's intervention soon pursued its own hegemony rather than Tarquin's."
+            "explanation": "Etruscan monarchies saw a new Republic as a contagious threat, though Clusium's intervention soon pursued its own dominance rather than Tarquin's."
           },
           {
             "stage": 2,
@@ -13932,7 +13932,7 @@ export default {
             "stage": 1,
             "question": "Which popular brother of Publicola was appointed Dictator in 494 BC to win plebeian enlistment?",
             "answer": "Manius Valerius",
-            "explanation": "Trusting the Valerian family reputation, plebeians enlisted in ten legions under Dictator Manius Valerius."
+            "explanation": "Trusting the Valerian family reputation, roughly forty thousand plebeian soldiers enlisted in ten legions under Dictator Manius Valerius."
           },
           {
             "stage": 2,
