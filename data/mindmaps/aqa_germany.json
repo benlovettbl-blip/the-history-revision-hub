@@ -33,18 +33,18 @@
             "id": "kt1_1",
             "code": "1.1",
             "tier": 2,
-            "label": "1 Kaiser Wilhelm II and the",
+            "label": "1.1 Kaiser Wilhelm II & Ruling Germany",
             "dateChip": "1890–1914",
             "lessonIndex": 0,
             "stageIndex": 0,
             "searchTerm": "Kaiser",
-            "q2Chain": "Kaiser Wilhelm II & the → Rapid Industrialisation → Growth of Parliamentary",
+            "q2Chain": "Kaiser Wilhelm II & Personal Rule → Industrialisation & Growth of the SPD → Prussian Militarism & Navy Laws",
             "gloss": "Kaiser Wilhelm II and the difficulties of ruling Germany: Kaiser Wilhelm II: character, personal rule, and the imperial constitution Kaiser, Chancellor, Bundesrat, Reichstag; Rapid industrialisation, social reform, and the growth of parliamentary government and the Social Democratic Party SPD; Prussian militarism, Weltpolitik, and the Navy Laws 1898–1912",
             "children": [
               {
                 "id": "kt1_1_s1",
                 "tier": 3,
-                "label": "Kaiser Wilhelm II & the Imperial",
+                "label": "Kaiser Wilhelm II & Imperial Constitution",
                 "dateChip": "1888–1890",
                 "lessonIndex": 0,
                 "stageIndex": 0,
@@ -64,20 +64,20 @@
                       {
                         "id": "kt1_1_s1_c1_t1",
                         "tier": 5,
-                        "label": "Kaiser Wilhelm II: Personal Rule",
+                        "label": "Kaiser Wilhelm II: Personal rule via ministers",
                         "lessonIndex": 0,
                         "stageIndex": 0,
                         "searchTerm": "Kaiser Wilhelm II",
-                        "gloss": "Kaiser Wilhelm II: Personal Rule"
+                        "gloss": "Personal rule allowed the Kaiser to appoint chancellors and command the army without parliament."
                       },
                       {
                         "id": "kt1_1_s1_c1_t2",
                         "tier": 5,
-                        "label": "personal rule: Concentrated executive and",
+                        "label": "personal rule: Bundesrat could block Reichstag",
                         "lessonIndex": 0,
                         "stageIndex": 0,
                         "searchTerm": "character",
-                        "gloss": "personal rule: Concentrated executive and"
+                        "gloss": "Concentrated executive and military authority in the monarch even though adult men voted for the Reichstag."
                       }
                     ]
                   },
@@ -94,20 +94,20 @@
                       {
                         "id": "kt1_1_s1_c2_t1",
                         "tier": 5,
-                        "label": "rapid industrialisation: Ruhr Steel & Coal",
+                        "label": "industrialisation: Ruhr steel & coal boom",
                         "lessonIndex": 0,
                         "stageIndex": 1,
                         "searchTerm": "rapid industrialisation",
-                        "gloss": "rapid industrialisation: Ruhr Steel & Coal"
+                        "gloss": "Ruhr steel and coal boom overtook Britain in steel output by 1914."
                       },
                       {
                         "id": "kt1_1_s1_c2_t2",
                         "tier": 5,
-                        "label": "steel and chemicals: Turned Germany into",
+                        "label": "steel & chemicals: Crowded cities urged reform",
                         "lessonIndex": 0,
                         "stageIndex": 1,
                         "searchTerm": "social reform",
-                        "gloss": "steel and chemicals: Turned Germany into"
+                        "gloss": "Turned Germany into Europe’s industrial powerhouse while packing millions of workers into crowded city tenements."
                       }
                     ]
                   }
@@ -116,7 +116,7 @@
               {
                 "id": "kt1_1_s2",
                 "tier": 3,
-                "label": "Growth of Parliamentary Government &",
+                "label": "Rise of the SPD, Weltpolitik & Navy Laws",
                 "dateChip": "1890–1912",
                 "lessonIndex": 0,
                 "stageIndex": 2,
@@ -127,7 +127,7 @@
                     "id": "kt1_1_s2_c1",
                     "tier": 4,
                     "tag": "Interp",
-                    "label": "Social Democratic Party → parliamentary",
+                    "label": "Social Democratic Party → parliamentary rule",
                     "lessonIndex": 0,
                     "stageIndex": 2,
                     "searchTerm": "Social Democratic Party",
@@ -136,20 +136,20 @@
                       {
                         "id": "kt1_1_s2_c1_t1",
                         "tier": 5,
-                        "label": "Social Democratic Party: 1912 Election",
+                        "label": "SPD: Won 110 Reichstag seats in 1912",
                         "lessonIndex": 0,
                         "stageIndex": 2,
                         "searchTerm": "Social Democratic Party",
-                        "gloss": "Social Democratic Party: 1912 Election"
+                        "gloss": "1912 election victory made the SPD the largest party in the Reichstag."
                       },
                       {
                         "id": "kt1_1_s2_c1_t2",
                         "tier": 5,
-                        "label": "parliamentary government: Forced the Kaiser",
+                        "label": "parliamentary rule: Forced Kaiser to negotiate",
                         "lessonIndex": 0,
                         "stageIndex": 2,
                         "searchTerm": "SPD",
-                        "gloss": "parliamentary government: Forced the Kaiser"
+                        "gloss": "Forced the Kaiser and his Chancellors to negotiate with an increasingly assertive parliament."
                       }
                     ]
                   },
@@ -166,20 +166,20 @@
                       {
                         "id": "kt1_1_s2_c2_t1",
                         "tier": 5,
-                        "label": "Prussian militarism: Weltpolitik",
+                        "label": "Prussian militarism: Sought world colonies",
                         "lessonIndex": 0,
                         "stageIndex": 3,
                         "searchTerm": "Prussian militarism",
-                        "gloss": "Prussian militarism: Weltpolitik"
+                        "gloss": "Weltpolitik demanded overseas colonies and a German place in the sun."
                       },
                       {
                         "id": "kt1_1_s2_c2_t2",
                         "tier": 5,
-                        "label": "Weltpolitik: Used patriotic empire-building",
+                        "label": "Weltpolitik: Rallied patriots against the SPD",
                         "lessonIndex": 0,
                         "stageIndex": 3,
                         "searchTerm": "Weltpolitik",
-                        "gloss": "Weltpolitik: Used patriotic empire-building"
+                        "gloss": "Used patriotic empire-building abroad to rally conservative voters and distract workers from socialism at home."
                       }
                     ]
                   },
@@ -187,7 +187,7 @@
                     "id": "kt1_1_s2_c3",
                     "tier": 4,
                     "tag": "Describe",
-                    "label": "Tirpitz & the Navy Laws",
+                    "label": "Tirpitz & the Navy Laws (1898–1912)",
                     "lessonIndex": 0,
                     "stageIndex": 4,
                     "searchTerm": "Navy Laws",
@@ -196,20 +196,20 @@
                       {
                         "id": "kt1_1_s2_c3_t1",
                         "tier": 5,
-                        "label": "Navy Laws: Five Navy Laws",
+                        "label": "Navy Laws: Five laws built High Seas Fleet",
                         "lessonIndex": 0,
                         "stageIndex": 4,
                         "searchTerm": "Navy Laws",
-                        "gloss": "Navy Laws: Five Navy Laws"
+                        "gloss": "Five Navy Laws funded a huge High Seas Fleet between 1898 and 1912."
                       },
                       {
                         "id": "kt1_1_s2_c3_t2",
                         "tier": 5,
-                        "label": "Admiral Tirpitz: Sparked an expensive",
+                        "label": "Admiral Tirpitz: Naval race & 5bn-mark debt",
                         "lessonIndex": 0,
                         "stageIndex": 4,
                         "searchTerm": "Navy Laws",
-                        "gloss": "Admiral Tirpitz: Sparked an expensive"
+                        "gloss": "Sparked an expensive Dreadnought race with Britain and plunged Imperial Germany into 5 billion marks of debt."
                       }
                     ]
                   }
@@ -221,18 +221,18 @@
             "id": "kt1_2",
             "code": "1.2",
             "tier": 2,
-            "label": "2 Impact of the First World War on",
+            "label": "1.2 Impact of the First World War",
             "dateChip": "1914–1919",
             "lessonIndex": 1,
             "stageIndex": 0,
             "searchTerm": "British naval blockade",
-            "q2Chain": "War Weariness, Blockade → The 1918 Kiel Mutiny & → Abdication of Kaiser",
+            "q2Chain": "War Weariness & Naval Blockade → 1918 Kiel Mutiny & Revolution → Abdication, Dolchstoss & Weimar",
             "gloss": "Impact of the First World War on Germany: War weariness, economic problems, British naval blockade, and the 1918 Kiel Mutiny and revolution; Abdication of Kaiser Wilhelm II, the November 1918 armistice, and the ‘stab in the back’ myth Dolchstoss; End of the monarchy and creation of the Weimar Republic",
             "children": [
               {
                 "id": "kt1_2_s1",
                 "tier": 3,
-                "label": "War Weariness, Blockade & Economic",
+                "label": "War Weariness, Blockade & Kiel Mutiny",
                 "dateChip": "1914–1918",
                 "lessonIndex": 1,
                 "stageIndex": 0,
@@ -252,20 +252,20 @@
                       {
                         "id": "kt1_2_s1_c1_t1",
                         "tier": 5,
-                        "label": "First World War: Turnip Winter",
+                        "label": "First World War: Blockade & 400k starved",
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "searchTerm": "First World War",
-                        "gloss": "First World War: Turnip Winter"
+                        "gloss": "Turnip Winter and the British naval blockade starved over 400,000 German civilians by 1918."
                       },
                       {
                         "id": "kt1_2_s1_c1_t2",
                         "tier": 5,
-                        "label": "war weariness: Exhausted German industry",
+                        "label": "war weariness: Bankrupted state, fuelled fury",
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "searchTerm": "war weariness",
-                        "gloss": "war weariness: Exhausted German industry"
+                        "gloss": "Exhausted German industry, tripled national debt, and turned 1914 enthusiasm into desperate hunger."
                       }
                     ]
                   },
@@ -282,20 +282,20 @@
                       {
                         "id": "kt1_2_s1_c2_t1",
                         "tier": 5,
-                        "label": "1918 Kiel Mutiny: Kiel Mutiny",
+                        "label": "1918 Kiel Mutiny: Sailors defied last attack",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "1918 Kiel Mutiny",
-                        "gloss": "1918 Kiel Mutiny: Kiel Mutiny"
+                        "gloss": "Sailors at Wilhelmshaven and Kiel mutinied against a suicidal final naval attack on Britain."
                       },
                       {
                         "id": "kt1_2_s1_c2_t2",
                         "tier": 5,
-                        "label": "revolution: Spread mutiny and socialist",
+                        "label": "revolution: Councils seized German cities",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "revolution",
-                        "gloss": "revolution: Spread mutiny and socialist"
+                        "gloss": "Spread mutiny and workers’ and soldiers’ councils from naval ports to Munich and Berlin within ten days."
                       }
                     ]
                   }
@@ -304,7 +304,7 @@
               {
                 "id": "kt1_2_s2",
                 "tier": 3,
-                "label": "Abdication of Kaiser Wilhelm II & End",
+                "label": "Kaiser’s Abdication, Armistice & Weimar",
                 "dateChip": "9 November 1918",
                 "lessonIndex": 1,
                 "stageIndex": 2,
@@ -315,7 +315,7 @@
                     "id": "kt1_2_s2_c1",
                     "tier": 4,
                     "tag": "Compare",
-                    "label": "abdication of Kaiser Wilhelm II → end of the",
+                    "label": "abdication of Wilhelm II → end of monarchy",
                     "lessonIndex": 1,
                     "stageIndex": 2,
                     "searchTerm": "abdication of Kaiser Wilhelm II",
@@ -324,20 +324,20 @@
                       {
                         "id": "kt1_2_s2_c1_t1",
                         "tier": 5,
-                        "label": "abdication of Kaiser Wilhelm II: Abdication",
+                        "label": "abdication: Wilhelm II fled into Dutch exile",
                         "lessonIndex": 1,
                         "stageIndex": 2,
                         "searchTerm": "abdication of Kaiser Wilhelm II",
-                        "gloss": "abdication of Kaiser Wilhelm II: Abdication"
+                        "gloss": "Prince Max announced the Kaiser’s abdication on 9 November 1918, ending Hohenzollern monarchy."
                       },
                       {
                         "id": "kt1_2_s2_c1_t2",
                         "tier": 5,
-                        "label": "end of the monarchy: Left SPD leader",
+                        "label": "end of monarchy: Ebert led emergency republic",
                         "lessonIndex": 1,
                         "stageIndex": 2,
                         "searchTerm": "end of the monarchy",
-                        "gloss": "end of the monarchy: Left SPD leader"
+                        "gloss": "Left SPD leader Friedrich Ebert heading an emergency republic before communists could seize Berlin."
                       }
                     ]
                   },
@@ -354,20 +354,20 @@
                       {
                         "id": "kt1_2_s2_c2_t1",
                         "tier": 5,
-                        "label": "November 1918 armistice: November 1918",
+                        "label": "Nov 1918 armistice: Signed by civilians",
                         "lessonIndex": 1,
                         "stageIndex": 3,
                         "searchTerm": "November 1918 armistice",
-                        "gloss": "November 1918 armistice: November 1918"
+                        "gloss": "November 1918 armistice was twisted by nationalist generals into the false Dolchstoss myth."
                       },
                       {
                         "id": "kt1_2_s2_c2_t2",
                         "tier": 5,
-                        "label": "stab in the back myth: Poisoned democracy",
+                        "label": "Dolchstoss myth: Blamed ‘November Criminals’",
                         "lessonIndex": 1,
                         "stageIndex": 3,
                         "searchTerm": "\"stab in the back\" myth",
-                        "gloss": "stab in the back myth: Poisoned democracy"
+                        "gloss": "Poisoned democracy from day one by blaming civilian politicians instead of the defeated generals."
                       }
                     ]
                   },
@@ -384,20 +384,20 @@
                       {
                         "id": "kt1_2_s2_c3_t1",
                         "tier": 5,
-                        "label": "creation of the Weimar Republic: January",
+                        "label": "Weimar Republic: Jan 1919 democratic vote",
                         "lessonIndex": 1,
                         "stageIndex": 4,
                         "searchTerm": "Weimar Republic",
-                        "gloss": "creation of the Weimar Republic: January"
+                        "gloss": "January 1919 elections gave democratic parties a 76% majority with women voting for the first time."
                       },
                       {
                         "id": "kt1_2_s2_c3_t2",
                         "tier": 5,
-                        "label": "Ebert-Groener Pact: Launched Europe’s most",
+                        "label": "Ebert-Groener Pact: Relied on army generals",
                         "lessonIndex": 1,
                         "stageIndex": 4,
                         "searchTerm": "Weimar Republic",
-                        "gloss": "Ebert-Groener Pact: Launched Europe’s most"
+                        "gloss": "Launched Europe’s most democratic constitution yet depended from birth on conservative army generals for survival."
                       }
                     ]
                   }
@@ -409,18 +409,18 @@
             "id": "kt1_3",
             "code": "1.3",
             "tier": 2,
-            "label": "3 Weimar democracy: political change",
+            "label": "1.3 Weimar Democracy & Unrest, 1919–23",
             "dateChip": "1919–1923",
             "lessonIndex": 2,
             "stageIndex": 0,
             "searchTerm": "Proportional representation",
-            "q2Chain": "Weimar Constitution → Impact of the Treaty of → Spartacist Uprising &",
+            "q2Chain": "Weimar Constitution & Versailles → Spartacists & Kapp Putsch → Ruhr Crisis, Hyperinflation & Munich",
             "gloss": "Weimar democracy: political change and unrest, 1919–1923: Weimar Constitution: strengths and weaknesses proportional representation, Article 48, President and Chancellor; Impact of the Treaty of Versailles 1919: territorial, military, war guilt, and reparations terms; Political uprisings: Spartacist Uprising 1919, Kapp Putsch 1920, and Munich Putsch 1923; Occupation of the Ruhr 1923 and the hyperinflation crisis",
             "children": [
               {
                 "id": "kt1_3_s1",
                 "tier": 3,
-                "label": "Weimar Constitution: Strengths &",
+                "label": "Weimar Constitution & Treaty of Versailles",
                 "dateChip": "August 1919",
                 "lessonIndex": 2,
                 "stageIndex": 0,
@@ -431,7 +431,7 @@
                     "id": "kt1_3_s1_c1",
                     "tier": 4,
                     "tag": "Interp",
-                    "label": "Weimar Constitution → proportional",
+                    "label": "Weimar Constitution → weak coalitions",
                     "lessonIndex": 2,
                     "stageIndex": 0,
                     "searchTerm": "Weimar Constitution",
@@ -440,20 +440,20 @@
                       {
                         "id": "kt1_3_s1_c1_t1",
                         "tier": 5,
-                        "label": "Weimar Constitution: Proportional",
+                        "label": "Weimar Constitution: PR & Article 48 decrees",
                         "lessonIndex": 2,
                         "stageIndex": 0,
                         "searchTerm": "Weimar Constitution",
-                        "gloss": "Weimar Constitution: Proportional"
+                        "gloss": "Proportional representation split parliament while Article 48 allowed the President to rule by decree."
                       },
                       {
                         "id": "kt1_3_s1_c1_t2",
                         "tier": 5,
-                        "label": "proportional representation: Guaranteed",
+                        "label": "PR voting: Bred fragile coalition governments",
                         "lessonIndex": 2,
                         "stageIndex": 0,
                         "searchTerm": "President",
-                        "gloss": "proportional representation: Guaranteed"
+                        "gloss": "Guaranteed modern rights and free elections yet created fragile coalitions and emergency presidential loopholes."
                       }
                     ]
                   },
@@ -470,20 +470,20 @@
                       {
                         "id": "kt1_3_s1_c2_t1",
                         "tier": 5,
-                        "label": "Treaty of Versailles: Article 231 War Guilt",
+                        "label": "Versailles: War guilt & £6.6bn reparations",
                         "lessonIndex": 2,
                         "stageIndex": 1,
                         "searchTerm": "Treaty of Versailles",
-                        "gloss": "Treaty of Versailles: Article 231 War Guilt"
+                        "gloss": "Article 231 war guilt and £6.6 billion reparations sparked furious German outrage."
                       },
                       {
                         "id": "kt1_3_s1_c2_t2",
                         "tier": 5,
-                        "label": "territorial: Branded Weimar democrats as",
+                        "label": "territorial loss: Lost 13% land & arms cuts",
                         "lessonIndex": 2,
                         "stageIndex": 1,
                         "searchTerm": "territorial",
-                        "gloss": "territorial: Branded Weimar democrats as"
+                        "gloss": "Branded Weimar democrats as traitors who accepted a dictated peace stripping German land, arms, and pride."
                       }
                     ]
                   }
@@ -492,7 +492,7 @@
               {
                 "id": "kt1_3_s2",
                 "tier": 3,
-                "label": "Spartacist Uprising & Kapp Putsch to",
+                "label": "Uprisings, Ruhr Crisis & Hyperinflation",
                 "dateChip": "1919–1920",
                 "lessonIndex": 2,
                 "stageIndex": 2,
@@ -512,20 +512,20 @@
                       {
                         "id": "kt1_3_s2_c1_t1",
                         "tier": 5,
-                        "label": "political uprisings: Violent Political",
+                        "label": "political uprisings: Left & right coups",
                         "lessonIndex": 2,
                         "stageIndex": 2,
                         "searchTerm": "political uprisings",
-                        "gloss": "political uprisings: Violent Political"
+                        "gloss": "Violent political uprisings tested Weimar from communists in 1919 and right-wing Freikorps in 1920."
                       },
                       {
                         "id": "kt1_3_s2_c1_t2",
                         "tier": 5,
-                        "label": "Spartacist Uprising: Exposed how the army",
+                        "label": "Spartacists vs Kapp: Army spared right rebels",
                         "lessonIndex": 2,
                         "stageIndex": 2,
                         "searchTerm": "Spartacist Uprising",
-                        "gloss": "Spartacist Uprising: Exposed how the army"
+                        "gloss": "Exposed how the army crushed left-wing workers brutally yet refused to fire on right-wing Kapp Putsch rebels."
                       }
                     ]
                   },
@@ -542,20 +542,20 @@
                       {
                         "id": "kt1_3_s2_c2_t1",
                         "tier": 5,
-                        "label": "Occupation of the Ruhr: Passive Resistance",
+                        "label": "Ruhr 1923: Passive resistance & note printing",
                         "lessonIndex": 2,
                         "stageIndex": 3,
                         "searchTerm": "Occupation of the Ruhr",
-                        "gloss": "Occupation of the Ruhr: Passive Resistance"
+                        "gloss": "Passive resistance and banknote printing drove bread prices to 200 billion marks in 1923."
                       },
                       {
                         "id": "kt1_3_s2_c2_t2",
                         "tier": 5,
-                        "label": "passive resistance: Wiped out life savings",
+                        "label": "hyperinflation: Wiped out middle-class savings",
                         "lessonIndex": 2,
                         "stageIndex": 3,
                         "searchTerm": "hyperinflation crisis",
-                        "gloss": "passive resistance: Wiped out life savings"
+                        "gloss": "Wiped out life savings overnight and alienated loyal middle-class citizens from the Weimar Republic."
                       }
                     ]
                   },
@@ -572,20 +572,20 @@
                       {
                         "id": "kt1_3_s2_c3_t1",
                         "tier": 5,
-                        "label": "Munich Putsch: Beer Hall Coup Attempt",
+                        "label": "Munich Putsch (1923): Failed beer hall coup",
                         "lessonIndex": 2,
                         "stageIndex": 4,
                         "searchTerm": "Munich Putsch",
-                        "gloss": "Munich Putsch: Beer Hall Coup Attempt"
+                        "gloss": "Beer hall coup attempt failed in Munich yet gave Hitler national publicity at his treason trial."
                       },
                       {
                         "id": "kt1_3_s2_c3_t2",
                         "tier": 5,
-                        "label": "Adolf Hitler: Convinced Hitler to abandon",
+                        "label": "Adolf Hitler: Shifted to winning legal votes",
                         "lessonIndex": 2,
                         "stageIndex": 4,
                         "searchTerm": "Munich Putsch",
-                        "gloss": "Adolf Hitler: Convinced Hitler to abandon"
+                        "gloss": "Convinced Hitler to abandon violent coups and instead win power legally through elections."
                       }
                     ]
                   }
@@ -597,18 +597,18 @@
             "id": "kt1_4",
             "code": "1.4",
             "tier": 2,
-            "label": "4 Stresemann era: recovery and Weimar",
+            "label": "1.4 Stresemann Era & Weimar Culture",
             "dateChip": "1924–1929",
             "lessonIndex": 3,
             "stageIndex": 0,
             "searchTerm": "Rentenmark",
-            "q2Chain": "Gustav Stresemann & the → The Dawes Plan & Young → International Rehabilita",
+            "q2Chain": "Rentenmark, Dawes & Young Plans → Locarno, League & Kellogg-Briand → Weimar Culture & Backlash",
             "gloss": "Stresemann era: recovery and Weimar culture, 1924–1929: Economic recovery under Gustav Stresemann: Rentenmark, Dawes Plan 1924, and Young Plan 1929; International rehabilitation: Locarno Pact 1925, League of Nations 1926, and Kellogg-Briand Pact 1928; Weimar culture: Bauhaus architecture, cinema, cabaret, and traditionalist opposition",
             "children": [
               {
                 "id": "kt1_4_s1",
                 "tier": 3,
-                "label": "Gustav Stresemann & the Rentenmark &",
+                "label": "Stresemann’s Recovery: Dawes & Young Plans",
                 "dateChip": "Autumn 1923",
                 "lessonIndex": 3,
                 "stageIndex": 0,
@@ -628,20 +628,20 @@
                       {
                         "id": "kt1_4_s1_c1_t1",
                         "tier": 5,
-                        "label": "economic recovery: Rentenmark Launch",
+                        "label": "economic recovery: Rentenmark halted inflation",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "Gustav Stresemann",
-                        "gloss": "economic recovery: Rentenmark Launch"
+                        "gloss": "Rentenmark launch halted hyperinflation and restored price stability in late 1923."
                       },
                       {
                         "id": "kt1_4_s1_c1_t2",
                         "tier": 5,
-                        "label": "Gustav Stresemann: Stopped runaway",
+                        "label": "Stresemann: Stabilised currency & reparations",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "economic recovery",
-                        "gloss": "Gustav Stresemann: Stopped runaway"
+                        "gloss": "Stopped runaway inflation and created the stability needed to renegotiate reparations abroad."
                       }
                     ]
                   },
@@ -658,20 +658,20 @@
                       {
                         "id": "kt1_4_s1_c2_t1",
                         "tier": 5,
-                        "label": "Dawes Plan: 800 Million Gold Marks in US",
+                        "label": "Dawes Plan (1924): 800m marks in US loans",
                         "lessonIndex": 3,
                         "stageIndex": 1,
                         "searchTerm": "Dawes Plan",
-                        "gloss": "Dawes Plan: 800 Million Gold Marks in US"
+                        "gloss": "800 million gold marks in US loans revived factories yet created deep dependence on Wall Street."
                       },
                       {
                         "id": "kt1_4_s1_c2_t2",
                         "tier": 5,
-                        "label": "Young Plan: Powered industrial output past",
+                        "label": "Young Plan (1929): Cut reparations to £2bn",
                         "lessonIndex": 3,
                         "stageIndex": 1,
                         "searchTerm": "Young Plan",
-                        "gloss": "Young Plan: Powered industrial output past"
+                        "gloss": "Powered industrial output past 1913 levels while leaving German prosperity hooked on short-term American credit."
                       }
                     ]
                   }
@@ -680,7 +680,7 @@
               {
                 "id": "kt1_4_s2",
                 "tier": 3,
-                "label": "International Rehabilitation: Locarno",
+                "label": "Foreign Policy, Weimar Culture & Cracks",
                 "dateChip": "1925–1928",
                 "lessonIndex": 3,
                 "stageIndex": 2,
@@ -700,20 +700,20 @@
                       {
                         "id": "kt1_4_s2_c1_t1",
                         "tier": 5,
-                        "label": "international rehabilitation: Locarno Pact",
+                        "label": "rehabilitation: Locarno (1925) & League (1926)",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "international rehabilitation",
-                        "gloss": "international rehabilitation: Locarno Pact"
+                        "gloss": "Locarno Pact, 1926 League of Nations entry, and 1928 Kellogg-Briand Pact restored Germany as a great power."
                       },
                       {
                         "id": "kt1_4_s2_c1_t2",
                         "tier": 5,
-                        "label": "Locarno Pact: Ended Germany’s postwar",
+                        "label": "Locarno Pact: Ended isolation, freed Rhineland",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "Locarno Pact",
-                        "gloss": "Locarno Pact: Ended Germany’s postwar"
+                        "gloss": "Ended Germany’s postwar isolation and secured early Allied troop withdrawal from the Rhineland."
                       }
                     ]
                   },
@@ -730,20 +730,20 @@
                       {
                         "id": "kt1_4_s2_c2_t1",
                         "tier": 5,
-                        "label": "Weimar culture: Ending Imperial Censorship",
+                        "label": "Weimar culture: Ended censorship, spurred arts",
                         "lessonIndex": 3,
                         "stageIndex": 3,
                         "searchTerm": "Weimar culture",
-                        "gloss": "Weimar culture: Ending Imperial Censorship"
+                        "gloss": "Ending imperial censorship unleashed world-famous modernist arts, cinema, and cabaret in Berlin."
                       },
                       {
                         "id": "kt1_4_s2_c2_t2",
                         "tier": 5,
-                        "label": "Bauhaus architecture: Made Berlin Europe’s",
+                        "label": "Bauhaus & film: Bold design vs rural values",
                         "lessonIndex": 3,
                         "stageIndex": 3,
                         "searchTerm": "Bauhaus architecture",
-                        "gloss": "Bauhaus architecture: Made Berlin Europe’s"
+                        "gloss": "Made Berlin Europe’s creative capital while widening cultural divides between cities and conservative villages."
                       }
                     ]
                   },
@@ -760,20 +760,20 @@
                       {
                         "id": "kt1_4_s2_c3_t1",
                         "tier": 5,
-                        "label": "traditionalist opposition: Traditionalist",
+                        "label": "opposition: Conservatives hated cabaret & art",
                         "lessonIndex": 3,
                         "stageIndex": 4,
                         "searchTerm": "traditionalist opposition",
-                        "gloss": "traditionalist opposition: Traditionalist"
+                        "gloss": "Traditionalist opposition and a farming slump exposed fragile foundations by 1929."
                       },
                       {
                         "id": "kt1_4_s2_c3_t2",
                         "tier": 5,
-                        "label": "cultural backlash: Showed that millions of",
+                        "label": "cultural backlash: Many still rejected Weimar",
                         "lessonIndex": 3,
                         "stageIndex": 4,
                         "searchTerm": "traditionalist opposition",
-                        "gloss": "cultural backlash: Showed that millions of"
+                        "gloss": "Showed that millions of conservative, rural, and nationalist Germans still rejected Weimar values even during prosperity."
                       }
                     ]
                   }
@@ -800,12 +800,12 @@
             "id": "kt2_1",
             "code": "2.1",
             "tier": 2,
-            "label": "1 The impact of the Wall Street Crash",
+            "label": "2.1 Wall Street Crash & Great Depression",
             "dateChip": "1929–1932",
             "lessonIndex": 4,
             "stageIndex": 0,
             "searchTerm": "Wall Street Crash",
-            "q2Chain": "The Wall Street Crash & → Bank Failures, 6 Million → Collapse of Müller &",
+            "q2Chain": "Wall Street Crash & Loan Recalls → 6m Unemployed & Homelessness → Müller Collapse & Article 48",
             "gloss": "The impact of the Wall Street Crash and Great Depression: US loan recalls, bank failures, mass unemployment reaching 6 million, and homelessness; Failure of Weimar governments Müller, Brüning, Papen, Schleicher to deal with the Depression and reliance on Article 48",
             "children": [
               {
@@ -831,20 +831,20 @@
                       {
                         "id": "kt2_1_s1_c1_t1",
                         "tier": 5,
-                        "label": "Wall Street Crash: US Loan Recalls",
+                        "label": "Wall Street Crash: US loans recalled fast",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "Wall Street Crash",
-                        "gloss": "Wall Street Crash: US Loan Recalls"
+                        "gloss": "US loan recalls pulled billions out of German factories and collapsed export orders."
                       },
                       {
                         "id": "kt2_1_s1_c1_t2",
                         "tier": 5,
-                        "label": "Great Depression: Triggered an immediate",
+                        "label": "Great Depression: Immediate domino collapse",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "Great Depression",
-                        "gloss": "Great Depression: Triggered an immediate"
+                        "gloss": "Triggered an immediate domino collapse across Germany’s loan-dependent economy."
                       }
                     ]
                   },
@@ -852,7 +852,7 @@
                     "id": "kt2_1_s1_c2",
                     "tier": 4,
                     "tag": "Impact",
-                    "label": "Bank Failures, 6 Million Unemployed &",
+                    "label": "Bank Failures, 6m Unemployed & Homelessness",
                     "lessonIndex": 4,
                     "stageIndex": 1,
                     "searchTerm": "bank failures",
@@ -861,20 +861,20 @@
                       {
                         "id": "kt2_1_s1_c2_t1",
                         "tier": 5,
-                        "label": "bank failures: 6 Million Unemployed",
+                        "label": "bank failures: 1931 crashes wiped out savings",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "bank failures",
-                        "gloss": "bank failures: 6 Million Unemployed"
+                        "gloss": "Major bank failures in 1931 wiped out savings again as unemployment soared."
                       },
                       {
                         "id": "kt2_1_s1_c2_t2",
                         "tier": 5,
-                        "label": "mass unemployment reaching 6 million",
+                        "label": "6m unemployed: 1 in 3 jobless, shanty towns",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "mass unemployment reaching 6 million",
-                        "gloss": "mass unemployment reaching 6 million"
+                        "gloss": "Left one in three German workers jobless and drove evicted families into breadlines and shanty towns."
                       }
                     ]
                   }
@@ -883,7 +883,7 @@
               {
                 "id": "kt2_1_s2",
                 "tier": 3,
-                "label": "Collapse of Müller & Brüning’s \"Hunger\"",
+                "label": "Müller’s Fall, Brüning & Article 48 Rule",
                 "dateChip": "March 1930–May 1932",
                 "lessonIndex": 4,
                 "stageIndex": 2,
@@ -903,20 +903,20 @@
                       {
                         "id": "kt2_1_s2_c1_t1",
                         "tier": 5,
-                        "label": "Weimar governments: Grand Coalition Split",
+                        "label": "Weimar governments: 1930 coalition split",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "Weimar governments",
-                        "gloss": "Weimar governments: Grand Coalition Split"
+                        "gloss": "Hermann Müller’s Grand Coalition split in March 1930 over unemployment benefit funding."
                       },
                       {
                         "id": "kt2_1_s2_c1_t2",
                         "tier": 5,
-                        "label": "Müller: Left Germany without a functioning",
+                        "label": "Müller & Brüning: ‘Hunger Chancellor’ cuts",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "Müller",
-                        "gloss": "Müller: Left Germany without a functioning"
+                        "gloss": "Left Germany without a working parliamentary majority while Brüning cut benefits and raised taxes."
                       }
                     ]
                   },
@@ -933,20 +933,20 @@
                       {
                         "id": "kt2_1_s2_c2_t1",
                         "tier": 5,
-                        "label": "reliance on Article 48: Presidential Decree",
+                        "label": "Article 48: Decrees surged from 5 to 66",
                         "lessonIndex": 4,
                         "stageIndex": 3,
                         "searchTerm": "reliance on Article 48",
-                        "gloss": "reliance on Article 48: Presidential Decree"
+                        "gloss": "Presidential Article 48 decrees jumped from 5 in 1930 to 66 in 1932 under Brüning, Papen, and Schleicher."
                       },
                       {
                         "id": "kt2_1_s2_c2_t2",
                         "tier": 5,
-                        "label": "Reichstag bypassed: Habituated Germans to",
+                        "label": "Reichstag bypassed: Normalised unelected rule",
                         "lessonIndex": 4,
                         "stageIndex": 3,
                         "searchTerm": "Papen",
-                        "gloss": "Reichstag bypassed: Habituated Germans to"
+                        "gloss": "Habituated Germans to unelected rule from above even before Adolf Hitler reached office."
                       }
                     ]
                   },
@@ -963,20 +963,20 @@
                       {
                         "id": "kt2_1_s2_c3_t1",
                         "tier": 5,
-                        "label": "political polarisation: Collapse of",
+                        "label": "polarisation: Voters deserted centre parties",
                         "lessonIndex": 4,
                         "stageIndex": 4,
                         "searchTerm": "Political Polarisation & Rise of Extremists",
-                        "gloss": "political polarisation: Collapse of"
+                        "gloss": "Collapse of moderate parties sent millions toward the Nazi Party and the Communist KPD."
                       },
                       {
                         "id": "kt2_1_s2_c3_t2",
                         "tier": 5,
-                        "label": "collapse of moderate parties: Prepared the",
+                        "label": "extremists: Fuelled Nazi & KPD breakthroughs",
                         "lessonIndex": 4,
                         "stageIndex": 4,
                         "searchTerm": "Political Polarisation & Rise of Extremists",
-                        "gloss": "collapse of moderate parties: Prepared the"
+                        "gloss": "Prepared the ground for Hitler’s mass electoral breakthroughs and street violence."
                       }
                     ]
                   }
@@ -988,18 +988,18 @@
             "id": "kt2_2",
             "code": "2.2",
             "tier": 2,
-            "label": "2 The growth in support for the Nazi",
+            "label": "2.2 Growth of Nazi & Communist Support",
             "dateChip": "1929–1932",
             "lessonIndex": 5,
             "stageIndex": 0,
             "searchTerm": "25-Point Programme",
-            "q2Chain": "Appeal of Adolf Hitler → Modern Propaganda Under → The Role of the SA",
+            "q2Chain": "Hitler’s Appeal & Goebbels → SA Street Violence & Class Appeal → Growth of the KPD & Red Fear",
             "gloss": "The growth in support for the Nazi Party and Communism: Appeal of Adolf Hitler and the Nazi Party: 25-Point Programme, propaganda under Goebbels, and role of the SA; Why different social groups middle classes, farmers, industrialists, unemployed workers backed the Nazis; Growth of the German Communist Party KPD and fear of Communism",
             "children": [
               {
                 "id": "kt2_2_s1",
                 "tier": 3,
-                "label": "Appeal of Adolf Hitler & the 25-Point",
+                "label": "Hitler’s Appeal, 25 Points & Goebbels",
                 "dateChip": "1920–1932",
                 "lessonIndex": 5,
                 "stageIndex": 0,
@@ -1019,20 +1019,20 @@
                       {
                         "id": "kt2_2_s1_c1_t1",
                         "tier": 5,
-                        "label": "appeal of Adolf Hitler: Charismatic Oratory",
+                        "label": "Hitler’s appeal: Promised ‘Work and Bread’",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "appeal of Adolf Hitler",
-                        "gloss": "appeal of Adolf Hitler: Charismatic Oratory"
+                        "gloss": "Charismatic oratory and the 25-Point Programme vowed to scrap Versailles and deliver Work and Bread."
                       },
                       {
                         "id": "kt2_2_s1_c1_t2",
                         "tier": 5,
-                        "label": "Nazi Party: Presented Hitler as a strong",
+                        "label": "Nazi Party: Posed Hitler as decisive saviour",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "Nazi Party",
-                        "gloss": "Nazi Party: Presented Hitler as a strong"
+                        "gloss": "Presented Hitler as a strong, decisive saviour standing above squabbling Weimar politicians."
                       }
                     ]
                   },
@@ -1049,20 +1049,20 @@
                       {
                         "id": "kt2_2_s1_c2_t1",
                         "tier": 5,
-                        "label": "propaganda under Goebbels: \"Hitler Over",
+                        "label": "Goebbels: 1932 ‘Hitler Over Germany’ tour",
                         "lessonIndex": 5,
                         "stageIndex": 1,
                         "searchTerm": "propaganda under Goebbels",
-                        "gloss": "propaganda under Goebbels: \"Hitler Over"
+                        "gloss": "Hitler Over Germany aeroplane tour reached millions via striking posters, film, and radio."
                       },
                       {
                         "id": "kt2_2_s1_c2_t2",
                         "tier": 5,
-                        "label": "posters and rallies: Tailored contrasting",
+                        "label": "posters & rallies: Tailored class slogans",
                         "lessonIndex": 5,
                         "stageIndex": 1,
                         "searchTerm": "propaganda under Goebbels",
-                        "gloss": "posters and rallies: Tailored contrasting"
+                        "gloss": "Tailored contrasting messages to different audiences while projecting modern energy and inevitability."
                       }
                     ]
                   }
@@ -1071,7 +1071,7 @@
               {
                 "id": "kt2_2_s2",
                 "tier": 3,
-                "label": "The Role of the SA to Growth of the KPD",
+                "label": "The SA, Social Groups & Fear of Communism",
                 "dateChip": "1930–1932",
                 "lessonIndex": 5,
                 "stageIndex": 2,
@@ -1091,20 +1091,20 @@
                       {
                         "id": "kt2_2_s2_c1_t1",
                         "tier": 5,
-                        "label": "role of the SA: 400",
+                        "label": "role of the SA: 400,000 uniformed brownshirts",
                         "lessonIndex": 5,
                         "stageIndex": 2,
                         "searchTerm": "role of the SA",
-                        "gloss": "role of the SA: 400"
+                        "gloss": "400,000 uniformed SA brownshirts projected disciplined order while beating up political rivals."
                       },
                       {
                         "id": "kt2_2_s2_c1_t2",
                         "tier": 5,
-                        "label": "Ernst Röhm: Frightened political opponents",
+                        "label": "Ernst Röhm: Intimidated rivals, calmed elites",
                         "lessonIndex": 5,
                         "stageIndex": 2,
                         "searchTerm": "role of the SA",
-                        "gloss": "Ernst Röhm: Frightened political opponents"
+                        "gloss": "Frightened political opponents off the streets while impressing anxious middle-class voters seeking order."
                       }
                     ]
                   },
@@ -1121,20 +1121,20 @@
                       {
                         "id": "kt2_2_s2_c2_t1",
                         "tier": 5,
-                        "label": "social groups: Broad Catch-All Appeal",
+                        "label": "social groups: Broad catch-all Nazi appeal",
                         "lessonIndex": 5,
                         "stageIndex": 3,
                         "searchTerm": "social groups",
-                        "gloss": "social groups: Broad Catch-All Appeal"
+                        "gloss": "Broad catch-all appeal drew votes across regions, ages, and social classes."
                       },
                       {
                         "id": "kt2_2_s2_c2_t2",
                         "tier": 5,
-                        "label": "middle classes: Drew support across middle",
+                        "label": "classes: Won farmers, elites & middle class",
                         "lessonIndex": 5,
                         "stageIndex": 3,
                         "searchTerm": "backed",
-                        "gloss": "middle classes: Drew support across middle"
+                        "gloss": "Drew support across middle classes, indebted farmers, industrialists, and some unemployed workers."
                       }
                     ]
                   },
@@ -1151,20 +1151,20 @@
                       {
                         "id": "kt2_2_s2_c3_t1",
                         "tier": 5,
-                        "label": "German Communist Party: 5.9 Million KPD",
+                        "label": "KPD: Won 100 seats & 5.9m votes (Nov 1932)",
                         "lessonIndex": 5,
                         "stageIndex": 4,
                         "searchTerm": "German Communist Party",
-                        "gloss": "German Communist Party: 5.9 Million KPD"
+                        "gloss": "5.9 million KPD votes and 100 seats terrified conservative elites into backing Hitler."
                       },
                       {
                         "id": "kt2_2_s2_c3_t2",
                         "tier": 5,
-                        "label": "fear of Communism: Split left-wing",
+                        "label": "fear of Communism: Split left, boosted Hitler",
                         "lessonIndex": 5,
                         "stageIndex": 4,
                         "searchTerm": "KPD",
-                        "gloss": "fear of Communism: Split left-wing"
+                        "gloss": "Split left-wing opposition in half while driving fearful middle-class and wealthy Germans toward Hitler."
                       }
                     ]
                   }
@@ -1176,18 +1176,18 @@
             "id": "kt2_3",
             "code": "2.3",
             "tier": 2,
-            "label": "3 How Hitler became Chancellor in",
+            "label": "2.3 How Hitler Became Chancellor, 1933",
             "dateChip": "1930–Jan 1933",
             "lessonIndex": 6,
             "stageIndex": 0,
             "searchTerm": "Electoral breakthrough",
-            "q2Chain": "Electoral Breakthroughs → Political Deadlock in → Kurt von Schleicher’s",
+            "q2Chain": "1930 & 1932 Elections → Reichstag Deadlock & Schleicher → Papen’s Backstairs Intrigue",
             "gloss": "How Hitler became Chancellor in January 1933: Electoral breakthroughs of 1930 and 1932 and political deadlock in the Reichstag; Backstairs intrigue: roles of President Hindenburg, Franz von Papen, and Kurt von Schleicher",
             "children": [
               {
                 "id": "kt2_3_s1",
                 "tier": 3,
-                "label": "Electoral Breakthroughs of 1930 & 1932",
+                "label": "Electoral Breakthroughs & Political Deadlock",
                 "dateChip": "1930–July 1932",
                 "lessonIndex": 6,
                 "stageIndex": 0,
@@ -1198,7 +1198,7 @@
                     "id": "kt2_3_s1_c1",
                     "tier": 4,
                     "tag": "Interp",
-                    "label": "electoral breakthroughs of 1930 and 1932 →",
+                    "label": "1930–32 breakthroughs → 230 Nazi seats",
                     "lessonIndex": 6,
                     "stageIndex": 0,
                     "searchTerm": "electoral breakthroughs",
@@ -1207,20 +1207,20 @@
                       {
                         "id": "kt2_3_s1_c1_t1",
                         "tier": 5,
-                        "label": "electoral breakthroughs of 1930 and 1932",
+                        "label": "elections: Grew from 107 to 230 seats (1932)",
                         "lessonIndex": 6,
                         "stageIndex": 0,
                         "searchTerm": "electoral breakthroughs",
-                        "gloss": "electoral breakthroughs of 1930 and 1932"
+                        "gloss": "230 Nazi seats in July 1932 made Hitler leader of Germany’s largest party without an overall majority."
                       },
                       {
                         "id": "kt2_3_s1_c1_t2",
                         "tier": 5,
-                        "label": "Presidential Election: Made it impossible",
+                        "label": "presidential vote: 13m backed Hitler in 1932",
                         "lessonIndex": 6,
                         "stageIndex": 0,
                         "searchTerm": "President Hindenburg",
-                        "gloss": "Presidential Election: Made it impossible"
+                        "gloss": "Made it impossible for conservative elites to ignore Hitler any longer, even without a Reichstag majority."
                       }
                     ]
                   },
@@ -1228,7 +1228,7 @@
                     "id": "kt2_3_s1_c2",
                     "tier": 4,
                     "tag": "Compare",
-                    "label": "Political Deadlock in the Reichstag & Nazi",
+                    "label": "Reichstag Deadlock & November 1932 Dip",
                     "lessonIndex": 6,
                     "stageIndex": 1,
                     "searchTerm": "Franz von Papen",
@@ -1237,20 +1237,20 @@
                       {
                         "id": "kt2_3_s1_c2_t1",
                         "tier": 5,
-                        "label": "political deadlock in the Reichstag: 512–42",
+                        "label": "deadlock: Papen lost 512–42 confidence vote",
                         "lessonIndex": 6,
                         "stageIndex": 1,
                         "searchTerm": "Franz von Papen",
-                        "gloss": "political deadlock in the Reichstag: 512–42"
+                        "gloss": "512–42 no-confidence vote proved Franz von Papen could not govern parliament."
                       },
                       {
                         "id": "kt2_3_s1_c2_t2",
                         "tier": 5,
-                        "label": "Franz von Papen: Showed both that",
+                        "label": "Nov 1932: Nazis dipped to 196 seats, broke",
                         "lessonIndex": 6,
                         "stageIndex": 1,
                         "searchTerm": "political deadlock",
-                        "gloss": "Franz von Papen: Showed both that"
+                        "gloss": "Showed both that conservative elites could not govern without Hitler and that Nazi election momentum was fading."
                       }
                     ]
                   }
@@ -1259,7 +1259,7 @@
               {
                 "id": "kt2_3_s2",
                 "tier": 3,
-                "label": "Kurt von Schleicher’s Failed",
+                "label": "Schleicher’s Fall & Backstairs Intrigue",
                 "dateChip": "December 1932–January 1933",
                 "lessonIndex": 6,
                 "stageIndex": 2,
@@ -1279,20 +1279,20 @@
                       {
                         "id": "kt2_3_s2_c1_t1",
                         "tier": 5,
-                        "label": "Kurt von Schleicher: 57-Day Failure",
+                        "label": "Schleicher: Failed in 57 days, quit Jan 1933",
                         "lessonIndex": 6,
                         "stageIndex": 2,
                         "searchTerm": "Kurt von Schleicher",
-                        "gloss": "Kurt von Schleicher: 57-Day Failure"
+                        "gloss": "Schleicher’s 57-day failure to split the Nazis left Hindenburg searching urgently for a new Chancellor."
                       },
                       {
                         "id": "kt2_3_s2_c1_t2",
                         "tier": 5,
-                        "label": "failed Nazi split: Enraged ousted rival",
+                        "label": "failed Nazi split: Papen plotted revenge",
                         "lessonIndex": 6,
                         "stageIndex": 2,
                         "searchTerm": "President Hindenburg",
-                        "gloss": "failed Nazi split: Enraged ousted rival"
+                        "gloss": "Enraged ousted rival Franz von Papen into plotting secretly with Hitler to topple Schleicher."
                       }
                     ]
                   },
@@ -1300,7 +1300,7 @@
                     "id": "kt2_3_s2_c2",
                     "tier": 4,
                     "tag": "Impact",
-                    "label": "Backstairs Intrigue: Papen’s Fatal Deal to",
+                    "label": "Backstairs Intrigue: Papen’s Fatal Deal",
                     "lessonIndex": 6,
                     "stageIndex": 3,
                     "searchTerm": "backstairs intrigue",
@@ -1309,20 +1309,20 @@
                       {
                         "id": "kt2_3_s2_c2_t1",
                         "tier": 5,
-                        "label": "backstairs intrigue: Cologne Secret Meeting",
+                        "label": "backstairs intrigue: Cologne secret meeting",
                         "lessonIndex": 6,
                         "stageIndex": 3,
                         "searchTerm": "backstairs intrigue",
-                        "gloss": "backstairs intrigue: Cologne Secret Meeting"
+                        "gloss": "Cologne secret meeting united Papen and Hitler against Schleicher and convinced Hindenburg."
                       },
                       {
                         "id": "kt2_3_s2_c2_t2",
                         "tier": 5,
-                        "label": "Franz von Papen: Rescued a cash-strapped",
+                        "label": "Franz von Papen: Thought elites could tame him",
                         "lessonIndex": 6,
                         "stageIndex": 3,
                         "searchTerm": "Franz von Papen",
-                        "gloss": "Franz von Papen: Rescued a cash-strapped"
+                        "gloss": "Rescued a cash-strapped Nazi Party from decline and handed Hitler the keys to the German state."
                       }
                     ]
                   },
@@ -1330,7 +1330,7 @@
                     "id": "kt2_3_s2_c3",
                     "tier": 4,
                     "tag": "Interp",
-                    "label": "Hitler Appointed Chancellor",
+                    "label": "Hitler Appointed Chancellor (30 Jan 1933)",
                     "lessonIndex": 6,
                     "stageIndex": 4,
                     "searchTerm": "January 1933",
@@ -1339,20 +1339,20 @@
                       {
                         "id": "kt2_3_s2_c3_t1",
                         "tier": 5,
-                        "label": "Chancellor in January 1933: Legal",
+                        "label": "30 Jan 1933: Hitler named Chancellor legally",
                         "lessonIndex": 6,
                         "stageIndex": 4,
                         "searchTerm": "January 1933",
-                        "gloss": "Chancellor in January 1933: Legal"
+                        "gloss": "Legal appointment gave Nazis only three cabinet seats yet control of the Chancellorship and key ministries."
                       },
                       {
                         "id": "kt2_3_s2_c3_t2",
                         "tier": 5,
-                        "label": "key police ministries: Placed the police of",
+                        "label": "police posts: Göring & Frick held state force",
                         "lessonIndex": 6,
                         "stageIndex": 4,
                         "searchTerm": "Chancellor",
-                        "gloss": "key police ministries: Placed the police of"
+                        "gloss": "Placed the police of Prussia and the authority of the Reich Chancellorship directly in Nazi hands."
                       }
                     ]
                   }
@@ -1364,18 +1364,18 @@
             "id": "kt2_4",
             "code": "2.4",
             "tier": 2,
-            "label": "4 The elimination of democracy and",
+            "label": "2.4 Establishing Dictatorship, 1933–34",
             "dateChip": "Feb 1933–Aug 1934",
             "lessonIndex": 7,
             "stageIndex": 0,
             "searchTerm": "Reichstag Fire Decree",
-            "q2Chain": "The Reichstag Fire & → The Enabling Act → Gleichschaltung: Banning",
+            "q2Chain": "Reichstag Fire & Enabling Act → Gleichschaltung: Unions & Parties → Night of Long Knives & Führer",
             "gloss": "The elimination of democracy and establishment of dictatorship, 1933–1934: The Reichstag Fire February 1933 and the Reichstag Fire Decree; The Enabling Act March 1933, banning of trade unions and political parties Gleichschaltung; Night of the Long Knives June 1934, death of Hindenburg, and the Army Oath to the Führer",
             "children": [
               {
                 "id": "kt2_4_s1",
                 "tier": 3,
-                "label": "The Reichstag Fire & Reichstag Fire",
+                "label": "Reichstag Fire, Decree & Enabling Act",
                 "dateChip": "27–28 February 1933",
                 "lessonIndex": 7,
                 "stageIndex": 0,
@@ -1395,20 +1395,20 @@
                       {
                         "id": "kt2_4_s1_c1_t1",
                         "tier": 5,
-                        "label": "Reichstag Fire: Reichstag Fire Decree",
+                        "label": "Reichstag Fire (Feb 1933): Suspended freedoms",
                         "lessonIndex": 7,
                         "stageIndex": 0,
                         "searchTerm": "the Reichstag Fire",
-                        "gloss": "Reichstag Fire: Reichstag Fire Decree"
+                        "gloss": "Reichstag Fire Decree suspended all Weimar civil freedoms and blamed a Communist plot."
                       },
                       {
                         "id": "kt2_4_s1_c1_t2",
                         "tier": 5,
-                        "label": "Reichstag Fire Decree: Gave the Nazis legal",
+                        "label": "Fire Decree: Jailed 4,000 KPD before election",
                         "lessonIndex": 7,
                         "stageIndex": 0,
                         "searchTerm": "Reichstag Fire Decree",
-                        "gloss": "Reichstag Fire Decree: Gave the Nazis legal"
+                        "gloss": "Gave the Nazis legal emergency powers to jail thousands of Communists and rig the March 1933 election."
                       }
                     ]
                   },
@@ -1416,7 +1416,7 @@
                     "id": "kt2_4_s1_c2",
                     "tier": 4,
                     "tag": "Describe",
-                    "label": "The Enabling Act",
+                    "label": "The Enabling Act (March 1933)",
                     "lessonIndex": 7,
                     "stageIndex": 1,
                     "searchTerm": "the Enabling Act",
@@ -1425,20 +1425,20 @@
                       {
                         "id": "kt2_4_s1_c2_t1",
                         "tier": 5,
-                        "label": "Enabling Act: Enabling Act",
+                        "label": "Enabling Act: Passed 444–94 at Kroll Opera",
                         "lessonIndex": 7,
                         "stageIndex": 1,
                         "searchTerm": "the Enabling Act",
-                        "gloss": "Enabling Act: Enabling Act"
+                        "gloss": "Enabling Act passed 444–94 under armed SA pressure, letting Hitler pass laws without the Reichstag."
                       },
                       {
                         "id": "kt2_4_s1_c2_t2",
                         "tier": 5,
-                        "label": "elimination of democracy: Handed Hitler",
+                        "label": "dictatorship: Four years of law-making power",
                         "lessonIndex": 7,
                         "stageIndex": 1,
                         "searchTerm": "elimination of democracy",
-                        "gloss": "elimination of democracy: Handed Hitler"
+                        "gloss": "Handed Hitler four years of total law-making power, formally ending Weimar parliamentary democracy."
                       }
                     ]
                   }
@@ -1447,7 +1447,7 @@
               {
                 "id": "kt2_4_s2",
                 "tier": 3,
-                "label": "Gleichschaltung: Banning Trade Unions &",
+                "label": "Gleichschaltung, Long Knives & Führer",
                 "dateChip": "April–July 1933",
                 "lessonIndex": 7,
                 "stageIndex": 2,
@@ -1458,7 +1458,7 @@
                     "id": "kt2_4_s2_c1",
                     "tier": 4,
                     "tag": "Impact",
-                    "label": "banning of trade unions and political parties",
+                    "label": "Gleichschaltung → one-party state",
                     "lessonIndex": 7,
                     "stageIndex": 2,
                     "searchTerm": "Gleichschaltung",
@@ -1467,20 +1467,20 @@
                       {
                         "id": "kt2_4_s2_c1_t1",
                         "tier": 5,
-                        "label": "banning of trade unions and political",
+                        "label": "May–July 1933: Banned unions & rival parties",
                         "lessonIndex": 7,
                         "stageIndex": 2,
                         "searchTerm": "Gleichschaltung",
-                        "gloss": "banning of trade unions and political"
+                        "gloss": "Hitler banned trade unions in May 1933 and outlawed every rival political party by July 1933."
                       },
                       {
                         "id": "kt2_4_s2_c1_t2",
                         "tier": 5,
-                        "label": "Gleichschaltung: Brought German local",
+                        "label": "Gleichschaltung: Coordinated state & courts",
                         "lessonIndex": 7,
                         "stageIndex": 2,
                         "searchTerm": "trade unions",
-                        "gloss": "Gleichschaltung: Brought German local"
+                        "gloss": "Brought German local governments, courts, workplaces, and politics under total Nazi coordination."
                       }
                     ]
                   },
@@ -1488,7 +1488,7 @@
                     "id": "kt2_4_s2_c2",
                     "tier": 4,
                     "tag": "Interp",
-                    "label": "The Night of the Long Knives",
+                    "label": "The Night of the Long Knives (June 1934)",
                     "lessonIndex": 7,
                     "stageIndex": 3,
                     "searchTerm": "Night of the Long Knives",
@@ -1497,20 +1497,20 @@
                       {
                         "id": "kt2_4_s2_c2_t1",
                         "tier": 5,
-                        "label": "Night of the Long Knives: Purge of Ernst",
+                        "label": "Long Knives: SS purged Röhm & SA leaders",
                         "lessonIndex": 7,
                         "stageIndex": 3,
                         "searchTerm": "Night of the Long Knives",
-                        "gloss": "Night of the Long Knives: Purge of Ernst"
+                        "gloss": "Purge of Ernst Röhm and SA leaders in June 1934 won total German Army loyalty."
                       },
                       {
                         "id": "kt2_4_s2_c2_t2",
                         "tier": 5,
-                        "label": "Ernst Röhm: Eliminated Hitler’s last",
+                        "label": "Ernst Röhm: Removed rival & won army backing",
                         "lessonIndex": 7,
                         "stageIndex": 3,
                         "searchTerm": "Night of the Long Knives",
-                        "gloss": "Ernst Röhm: Eliminated Hitler’s last"
+                        "gloss": "Eliminated Hitler’s last internal party rival and secured the gratitude of German Army generals."
                       }
                     ]
                   },
@@ -1518,7 +1518,7 @@
                     "id": "kt2_4_s2_c3",
                     "tier": 4,
                     "tag": "Compare",
-                    "label": "Death of Hindenburg & the Army Oath to the",
+                    "label": "Hindenburg’s Death & Army Oath to Führer",
                     "lessonIndex": 7,
                     "stageIndex": 4,
                     "searchTerm": "death of Hindenburg",
@@ -1527,20 +1527,20 @@
                       {
                         "id": "kt2_4_s2_c3_t1",
                         "tier": 5,
-                        "label": "death of Hindenburg: Personal Army Oath",
+                        "label": "Hindenburg’s death: Hitler became Führer",
                         "lessonIndex": 7,
                         "stageIndex": 4,
                         "searchTerm": "death of Hindenburg",
-                        "gloss": "death of Hindenburg: Personal Army Oath"
+                        "gloss": "Upon Hindenburg’s death in August 1934, Hitler merged President and Chancellor to become supreme Führer."
                       },
                       {
                         "id": "kt2_4_s2_c3_t2",
                         "tier": 5,
-                        "label": "Führer: Removed the final constitutional",
+                        "label": "Army Oath: Bound soldiers personally to Hitler",
                         "lessonIndex": 7,
                         "stageIndex": 4,
                         "searchTerm": "Führer",
-                        "gloss": "Führer: Removed the final constitutional"
+                        "gloss": "Removed the final constitutional check on Hitler and bound every German soldier personally to obey him."
                       }
                     ]
                   }
@@ -1567,18 +1567,18 @@
             "id": "kt3_1",
             "code": "3.1",
             "tier": 2,
-            "label": "1 Economic changes and the impact of",
+            "label": "3.1 Economic Changes & Impact of War",
             "dateChip": "1933–1945",
             "lessonIndex": 8,
             "stageIndex": 0,
             "searchTerm": "Reich Labour Service",
-            "q2Chain": "Public Works, RAD & → Rearmament & Göring’s → Workers Under the DAF",
+            "q2Chain": "Public Works, RAD & Schacht → Rearmament & Four-Year Plan → DAF, Total War & Allied Bombing",
             "gloss": "Economic changes and the impact of war: Nazi economic policies: public works autobahns, Reich Labour Service RAD, rearmament, and Schacht’s New Plan; Göring’s Four-Year Plan 1936, self-sufficiency \"autarky\", German Labour Front DAF, Strength Through Joy KdF, and Beauty of Labour; Impact of the Second World War 1939–1945: rationing, total war, Allied bombing, refugees, and labour shortages",
             "children": [
               {
                 "id": "kt3_1_s1",
                 "tier": 3,
-                "label": "Public Works, RAD & Schacht’s New Plan",
+                "label": "Public Works, RAD & Four-Year Plan",
                 "dateChip": "1933–1936",
                 "lessonIndex": 8,
                 "stageIndex": 0,
@@ -1598,20 +1598,20 @@
                       {
                         "id": "kt3_1_s1_c1_t1",
                         "tier": 5,
-                        "label": "Nazi economic policies: Autobahns &",
+                        "label": "economic policies: Autobahns, RAD & Schacht",
                         "lessonIndex": 8,
                         "stageIndex": 0,
                         "searchTerm": "Nazi economic policies",
-                        "gloss": "Nazi economic policies: Autobahns &"
+                        "gloss": "Autobahns, compulsory RAD labour, and Schacht’s New Plan cut jobless figures rapidly by 1936."
                       },
                       {
                         "id": "kt3_1_s1_c1_t2",
                         "tier": 5,
-                        "label": "public works: Put millions of unemployed",
+                        "label": "public works: Hid women & Jews from counts",
                         "lessonIndex": 8,
                         "stageIndex": 0,
                         "searchTerm": "public works",
-                        "gloss": "public works: Put millions of unemployed"
+                        "gloss": "Put millions of unemployed men back to work while masking hidden unemployment by removing women and Jews from counts."
                       }
                     ]
                   },
@@ -1628,20 +1628,20 @@
                       {
                         "id": "kt3_1_s1_c2_t1",
                         "tier": 5,
-                        "label": "rearmament: Four-Year Plan",
+                        "label": "rearmament: 1936 Four-Year Plan for autarky",
                         "lessonIndex": 8,
                         "stageIndex": 1,
                         "searchTerm": "rearmament",
-                        "gloss": "rearmament: Four-Year Plan"
+                        "gloss": "Four-Year Plan (1936) ordered Germany to achieve self-sufficiency and prepare for war within four years."
                       },
                       {
                         "id": "kt3_1_s1_c2_t2",
                         "tier": 5,
-                        "label": "Göring’s Four-Year Plan: Eliminated",
+                        "label": "Göring’s plan: Cut jobless via arms factories",
                         "lessonIndex": 8,
                         "stageIndex": 1,
                         "searchTerm": "Göring’s Four-Year Plan",
-                        "gloss": "Göring’s Four-Year Plan: Eliminated"
+                        "gloss": "Eliminated unemployment completely through conscription and arms factories while squeezing civilian consumer goods."
                       }
                     ]
                   }
@@ -1650,7 +1650,7 @@
               {
                 "id": "kt3_1_s2",
                 "tier": 3,
-                "label": "Workers Under the DAF, Strength Through",
+                "label": "Workers Under DAF, Total War & Bombing",
                 "dateChip": "1933–1939",
                 "lessonIndex": 8,
                 "stageIndex": 2,
@@ -1670,20 +1670,20 @@
                       {
                         "id": "kt3_1_s2_c1_t1",
                         "tier": 5,
-                        "label": "German Labour Front: Lost Trade Unions vs",
+                        "label": "DAF: Froze pay, raised hours, banned strikes",
                         "lessonIndex": 8,
                         "stageIndex": 2,
                         "searchTerm": "German Labour Front",
-                        "gloss": "German Labour Front: Lost Trade Unions vs"
+                        "gloss": "Replacing banned unions, the DAF froze wages, raised working hours to 49 per week, and ended strikes."
                       },
                       {
                         "id": "kt3_1_s2_c1_t2",
                         "tier": 5,
-                        "label": "Strength Through Joy: Kept workers quiet",
+                        "label": "KdF & Beauty: Offered holidays & better light",
                         "lessonIndex": 8,
                         "stageIndex": 2,
                         "searchTerm": "DAF",
-                        "gloss": "Strength Through Joy: Kept workers quiet"
+                        "gloss": "Kept workers quiet through subsidised KdF holidays and cleaner canteens even as freedoms vanished."
                       }
                     ]
                   },
@@ -1691,7 +1691,7 @@
                     "id": "kt3_1_s2_c2",
                     "tier": 4,
                     "tag": "Compare",
-                    "label": "Impact of the Second World War: Rationing &",
+                    "label": "Second World War: Rationing & Total War",
                     "lessonIndex": 8,
                     "stageIndex": 3,
                     "searchTerm": "Second World War",
@@ -1700,20 +1700,20 @@
                       {
                         "id": "kt3_1_s2_c2_t1",
                         "tier": 5,
-                        "label": "Second World War: Stalingrad Defeat",
+                        "label": "Second World War: Rationing from 1939",
                         "lessonIndex": 8,
                         "stageIndex": 3,
                         "searchTerm": "Second World War",
-                        "gloss": "Second World War: Stalingrad Defeat"
+                        "gloss": "Rationing began in 1939 before the Stalingrad defeat plunged Germany into harsh 1943 Total War mobilisation."
                       },
                       {
                         "id": "kt3_1_s2_c2_t2",
                         "tier": 5,
-                        "label": "rationing: Shattered pre-war illusions of",
+                        "label": "Total War: Women & 7m forced workers drafted",
                         "lessonIndex": 8,
                         "stageIndex": 3,
                         "searchTerm": "rationing",
-                        "gloss": "rationing: Shattered pre-war illusions of"
+                        "gloss": "Shattered pre-war illusions as consumer shops closed and severe labour shortages drew in women and forced workers."
                       }
                     ]
                   },
@@ -1730,20 +1730,20 @@
                       {
                         "id": "kt3_1_s2_c3_t1",
                         "tier": 5,
-                        "label": "Allied bombing: Allied Bombing Raids & Red",
+                        "label": "Allied bombing: 500k dead in raids by 1945",
                         "lessonIndex": 8,
                         "stageIndex": 4,
                         "searchTerm": "Allied bombing",
-                        "gloss": "Allied bombing: Allied Bombing Raids & Red"
+                        "gloss": "Allied bombing raids on Hamburg and Dresden killed around 500,000 civilians as the Red Army advanced."
                       },
                       {
                         "id": "kt3_1_s2_c3_t2",
                         "tier": 5,
-                        "label": "Hamburg and Dresden: Left Germany’s cities",
+                        "label": "refugees & 1945: Millions fled before collapse",
                         "lessonIndex": 8,
                         "stageIndex": 4,
                         "searchTerm": "refugees",
-                        "gloss": "Hamburg and Dresden: Left Germany’s cities"
+                        "gloss": "Left Germany’s cities in ruins, drove millions of refugees westward, and ended the Nazi regime in May 1945."
                       }
                     ]
                   }
@@ -1755,18 +1755,18 @@
             "id": "kt3_2",
             "code": "3.2",
             "tier": 2,
-            "label": "2 Social policy and practice: women",
+            "label": "3.2 Social Policy: Women, Youth & Church",
             "dateChip": "1933–1945",
             "lessonIndex": 9,
             "stageIndex": 0,
             "searchTerm": "Kinder, Küche, Kirche",
-            "q2Chain": "Women & the Family → Limits & Wartime Reversa → Education: Teachers &",
+            "q2Chain": "Women: Kinder, Küche, Kirche → Wartime Reversal on Women → Nazi Schools, Hitler Youth & Churches",
             "gloss": "Social policy and practice: women, youth, and religion: Women and the family: Kinder, Küche, Kirche, marriage loans, Mother’s Cross, and wartime reversal; Youth and education: Nazi curriculum, teachers, Hitler Youth, and League of German Maidens BDM; Control of religion: Concordat with the Catholic Church, Reich Church, and Confessional Church Martin Niemöller",
             "children": [
               {
                 "id": "kt3_2_s1",
                 "tier": 3,
-                "label": "Women & the Family: Kinder, Küche",
+                "label": "Women: Kinder, Küche, Kirche & War Reversal",
                 "dateChip": "1933–1939",
                 "lessonIndex": 9,
                 "stageIndex": 0,
@@ -1786,20 +1786,20 @@
                       {
                         "id": "kt3_2_s1_c1_t1",
                         "tier": 5,
-                        "label": "women and the family: Marriage Loans &",
+                        "label": "women: Marriage loans & Mother’s Cross",
                         "lessonIndex": 9,
                         "stageIndex": 0,
                         "searchTerm": "family",
-                        "gloss": "women and the family: Marriage Loans &"
+                        "gloss": "Marriage loans and the Mother’s Cross rewarded large Aryan families."
                       },
                       {
                         "id": "kt3_2_s1_c1_t2",
                         "tier": 5,
-                        "label": "Kinder, Küche, Kirche: Pushed women out of",
+                        "label": "Kinder, Küche, Kirche: Barred top professions",
                         "lessonIndex": 9,
                         "stageIndex": 0,
                         "searchTerm": "Kinder, Küche, Kirche",
-                        "gloss": "Kinder, Küche, Kirche: Pushed women out of"
+                        "gloss": "Pushed women out of top professions to raise healthy future soldiers and housewives."
                       }
                     ]
                   },
@@ -1816,20 +1816,20 @@
                       {
                         "id": "kt3_2_s1_c2_t1",
                         "tier": 5,
-                        "label": "wartime reversal: Wartime Labour Shortages",
+                        "label": "wartime reversal: Labour needs forced U-turn",
                         "lessonIndex": 9,
                         "stageIndex": 1,
                         "searchTerm": "women",
-                        "gloss": "wartime reversal: Wartime Labour Shortages"
+                        "gloss": "Wartime labour shortages forced the Nazis to scrap the job-leaving rule and call women into factories."
                       },
                       {
                         "id": "kt3_2_s1_c2_t2",
                         "tier": 5,
-                        "label": "1937 Duty Year: Proved economic and",
+                        "label": "1937 Duty Year: War need beat Nazi ideology",
                         "lessonIndex": 9,
                         "stageIndex": 1,
                         "searchTerm": "wartime reversal",
-                        "gloss": "1937 Duty Year: Proved economic and"
+                        "gloss": "Proved economic and military necessity overrode Nazi gender ideology once war drained German manpower."
                       }
                     ]
                   }
@@ -1838,7 +1838,7 @@
               {
                 "id": "kt3_2_s2",
                 "tier": 3,
-                "label": "Education: Teachers & the Nazi",
+                "label": "Nazi Education, Hitler Youth & Churches",
                 "dateChip": "1933–1945",
                 "lessonIndex": 9,
                 "stageIndex": 2,
@@ -1858,20 +1858,20 @@
                       {
                         "id": "kt3_2_s2_c1_t1",
                         "tier": 5,
-                        "label": "education: Rewritten Textbooks & Race",
+                        "label": "education: 97% joined Nazi Teachers’ League",
                         "lessonIndex": 9,
                         "stageIndex": 2,
                         "searchTerm": "youth",
-                        "gloss": "education: Rewritten Textbooks & Race"
+                        "gloss": "Rewritten textbooks, Race Studies, and the Nazi Teachers’ League turned classrooms into propaganda centres."
                       },
                       {
                         "id": "kt3_2_s2_c1_t2",
                         "tier": 5,
-                        "label": "Nazi curriculum: Indoctrinated a whole",
+                        "label": "Nazi curriculum: Drilled loyalty from age six",
                         "lessonIndex": 9,
                         "stageIndex": 2,
                         "searchTerm": "teachers",
-                        "gloss": "Nazi curriculum: Indoctrinated a whole"
+                        "gloss": "Indoctrinated a whole generation from age six so children obeyed Hitler even above their own parents."
                       }
                     ]
                   },
@@ -1888,20 +1888,20 @@
                       {
                         "id": "kt3_2_s2_c2_t1",
                         "tier": 5,
-                        "label": "Hitler Youth: Compulsory Membership",
+                        "label": "Hitler Youth: Compulsory for 8m by 1939",
                         "lessonIndex": 9,
                         "stageIndex": 3,
                         "searchTerm": "Hitler Youth",
-                        "gloss": "Hitler Youth: Compulsory Membership"
+                        "gloss": "Compulsory membership enrolled 8 million young Germans in Hitler Youth and the League of German Maidens (BDM)."
                       },
                       {
                         "id": "kt3_2_s2_c2_t2",
                         "tier": 5,
-                        "label": "League of German Maidens: Filled children’s",
+                        "label": "BDM & HJ: War drill vs growing teen boredom",
                         "lessonIndex": 9,
                         "stageIndex": 3,
                         "searchTerm": "League of German Maidens",
-                        "gloss": "League of German Maidens: Filled children’s"
+                        "gloss": "Filled children’s evenings with camping, military drill, and motherhood—though compulsion bred teenage boredom."
                       }
                     ]
                   },
@@ -1909,7 +1909,7 @@
                     "id": "kt3_2_s2_c3",
                     "tier": 4,
                     "tag": "Impact",
-                    "label": "Control of Religion: Concordat, Reich Church",
+                    "label": "Control of Religion: Concordat & Churches",
                     "lessonIndex": 9,
                     "stageIndex": 4,
                     "searchTerm": "control of religion",
@@ -1918,20 +1918,20 @@
                       {
                         "id": "kt3_2_s2_c3_t1",
                         "tier": 5,
-                        "label": "control of religion: Concordat vs",
+                        "label": "religion: Concordat & Protestant Reich Church",
                         "lessonIndex": 9,
                         "stageIndex": 4,
                         "searchTerm": "control of religion",
-                        "gloss": "control of religion: Concordat vs"
+                        "gloss": "Hitler signed and broke the 1933 Catholic Concordat and formed the pro-Nazi Reich Church."
                       },
                       {
                         "id": "kt3_2_s2_c3_t2",
                         "tier": 5,
-                        "label": "Concordat: Forced Hitler to tread carefully",
+                        "label": "Confessional Church: Niemöller resisted Nazis",
                         "lessonIndex": 9,
                         "stageIndex": 4,
                         "searchTerm": "Concordat",
-                        "gloss": "Concordat: Forced Hitler to tread carefully"
+                        "gloss": "Forced Hitler to tread carefully around Christian beliefs as Niemöller’s Confessional Church resisted control."
                       }
                     ]
                   }
@@ -1943,18 +1943,18 @@
             "id": "kt3_3",
             "code": "3.3",
             "tier": 2,
-            "label": "3 Racial policy and persecution",
+            "label": "3.3 Racial Policy & Persecution, 1933–45",
             "dateChip": "1933–1945",
             "lessonIndex": 10,
             "stageIndex": 0,
             "searchTerm": "Aryan",
-            "q2Chain": "Nazi Racial Ideology → Escalating Persecution → Kristallnacht",
+            "q2Chain": "Aryan Ideology & T4 Programme → 1933 Boycotts & Nuremberg Laws → Kristallnacht, Ghettos & Final Solution",
             "gloss": "Racial policy and persecution, 1933–1945: Nazi racial ideology: ‘Aryan’ master race, persecution of disabled people T4 programme, Roma and Sinti, and gay men; Persecution of Jews: 1933 boycotts, Nuremberg Laws 1935, and Kristallnacht November 1938; Wartime escalation: ghettos, Einsatzgruppen, the Wannsee Conference 1942, and the ‘Final Solution’",
             "children": [
               {
                 "id": "kt3_3_s1",
                 "tier": 3,
-                "label": "Nazi Racial Ideology, Eugenics &",
+                "label": "Nazi Racial Ideology, Eugenics & Boycotts",
                 "dateChip": "1933–1941",
                 "lessonIndex": 10,
                 "stageIndex": 0,
@@ -1974,20 +1974,20 @@
                       {
                         "id": "kt3_3_s1_c1_t1",
                         "tier": 5,
-                        "label": "Nazi racial ideology: Sterilisation Law &",
+                        "label": "eugenics: 350k sterilised & 70k killed in T4",
                         "lessonIndex": 10,
                         "stageIndex": 0,
                         "searchTerm": "Nazi racial ideology",
-                        "gloss": "Nazi racial ideology: Sterilisation Law &"
+                        "gloss": "Sterilisation Law and T4 programme targeted disabled people, Roma and Sinti, and over 50,000 gay men."
                       },
                       {
                         "id": "kt3_3_s1_c1_t2",
                         "tier": 5,
-                        "label": "Aryan master race: Turned false racial",
+                        "label": "Aryan master race: First gas-chamber murders",
                         "lessonIndex": 10,
                         "stageIndex": 0,
                         "searchTerm": "\"Aryan\" master race",
-                        "gloss": "Aryan master race: Turned false racial"
+                        "gloss": "Turned false racial science into state-run sterilisation, camps, and the first gas-chamber murders."
                       }
                     ]
                   },
@@ -1995,7 +1995,7 @@
                     "id": "kt3_3_s1_c2",
                     "tier": 4,
                     "tag": "Compare",
-                    "label": "Escalating Persecution of Jews: 1933 Boycotts",
+                    "label": "Persecution of Jews: 1933–35 Nuremberg Laws",
                     "lessonIndex": 10,
                     "stageIndex": 1,
                     "searchTerm": "Jews",
@@ -2004,20 +2004,20 @@
                       {
                         "id": "kt3_3_s1_c2_t1",
                         "tier": 5,
-                        "label": "persecution of Jews: Nuremberg Laws",
+                        "label": "1933–35: Shop boycotts & Nuremberg Laws",
                         "lessonIndex": 10,
                         "stageIndex": 1,
                         "searchTerm": "Jews",
-                        "gloss": "persecution of Jews: Nuremberg Laws"
+                        "gloss": "1933 shop boycotts and 1935 Nuremberg Laws stripped German Jews of citizenship and marriage rights."
                       },
                       {
                         "id": "kt3_3_s1_c2_t2",
                         "tier": 5,
-                        "label": "1933 boycotts: Systematically isolated half",
+                        "label": "Nuremberg Laws: Isolated half a million Jews",
                         "lessonIndex": 10,
                         "stageIndex": 1,
                         "searchTerm": "1933 boycotts",
-                        "gloss": "1933 boycotts: Systematically isolated half"
+                        "gloss": "Systematically isolated half a million German Jews from jobs, schools, public benches, and legal citizenship."
                       }
                     ]
                   }
@@ -2026,7 +2026,7 @@
               {
                 "id": "kt3_3_s2",
                 "tier": 3,
-                "label": "Kristallnacht to The Wannsee Conference",
+                "label": "Kristallnacht, Ghettos & the Final Solution",
                 "dateChip": "9–10 November 1938",
                 "lessonIndex": 10,
                 "stageIndex": 2,
@@ -2046,20 +2046,20 @@
                       {
                         "id": "kt3_3_s2_c1_t1",
                         "tier": 5,
-                        "label": "Kristallnacht: Nationwide Violent Pogrom",
+                        "label": "Kristallnacht (1938): 250 synagogues burned",
                         "lessonIndex": 10,
                         "stageIndex": 2,
                         "searchTerm": "Kristallnacht",
-                        "gloss": "Kristallnacht: Nationwide Violent Pogrom"
+                        "gloss": "Nationwide November 1938 pogrom burned over 250 synagogues, smashed 7,500 shops, and killed nearly 100 Jews."
                       },
                       {
                         "id": "kt3_3_s2_c1_t2",
                         "tier": 5,
-                        "label": "synagogues burned: Unleashed burning",
+                        "label": "1938 pogrom: 30,000 arrested & 1bn-mark fine",
                         "lessonIndex": 10,
                         "stageIndex": 2,
                         "searchTerm": "November 1938",
-                        "gloss": "synagogues burned: Unleashed burning"
+                        "gloss": "Unleashed 30,000 concentration camp arrests and a one-billion-mark fine on Jewish families."
                       }
                     ]
                   },
@@ -2076,20 +2076,20 @@
                       {
                         "id": "kt3_3_s2_c2_t1",
                         "tier": 5,
-                        "label": "wartime escalation: Invasion of Poland &",
+                        "label": "ghettos: 3m Polish Jews walled & starved",
                         "lessonIndex": 10,
                         "stageIndex": 3,
                         "searchTerm": "wartime escalation",
-                        "gloss": "wartime escalation: Invasion of Poland &"
+                        "gloss": "Invasion of Poland forced three million Jews into walled, starving ghettos such as Warsaw."
                       },
                       {
                         "id": "kt3_3_s2_c2_t2",
                         "tier": 5,
-                        "label": "ghettos: Transformed persecution into",
+                        "label": "Einsatzgruppen: Shot 1m+ Jews in USSR (1941)",
                         "lessonIndex": 10,
                         "stageIndex": 3,
                         "searchTerm": "ghettos",
-                        "gloss": "ghettos: Transformed persecution into"
+                        "gloss": "Transformed persecution into systematic mass murder as SS Einsatzgruppen shot over one million Jews in the USSR."
                       }
                     ]
                   },
@@ -2106,20 +2106,20 @@
                       {
                         "id": "kt3_3_s2_c3_t1",
                         "tier": 5,
-                        "label": "Wannsee Conference: Wannsee Conference",
+                        "label": "Wannsee (1942): Planned extermination camps",
                         "lessonIndex": 10,
                         "stageIndex": 4,
                         "searchTerm": "Wannsee Conference",
-                        "gloss": "Wannsee Conference: Wannsee Conference"
+                        "gloss": "January 1942 Wannsee Conference coordinated German ministries and railways to run continental extermination camps."
                       },
                       {
                         "id": "kt3_3_s2_c3_t2",
                         "tier": 5,
-                        "label": "Final Solution: Resulted in the industrial",
+                        "label": "Final Solution: Genocide of 6m European Jews",
                         "lessonIndex": 10,
                         "stageIndex": 4,
                         "searchTerm": "\"Final Solution\"",
-                        "gloss": "Final Solution: Resulted in the industrial"
+                        "gloss": "Resulted in the industrial genocide of six million European Jews—the Holocaust—before Allied liberation in 1945."
                       }
                     ]
                   }
@@ -2131,18 +2131,18 @@
             "id": "kt3_4",
             "code": "3.4",
             "tier": 2,
-            "label": "4 Control, propaganda, terror, and",
+            "label": "3.4 Terror, Propaganda & Opposition",
             "dateChip": "1933–1945",
             "lessonIndex": 11,
             "stageIndex": 0,
             "searchTerm": "Police state",
-            "q2Chain": "The Police State: SS → Propaganda & Censorship → 1936 Berlin Olympics &",
+            "q2Chain": "Police State: SS & Gestapo → Goebbels & 1936 Olympics → Youth, Church & Army Resistance",
             "gloss": "Control, propaganda, terror, and opposition: The police state: SS Himmler, Gestapo, concentration camps, and Nazi courts; Propaganda and censorship: Goebbels, rallies, radio, press, cinema, 1936 Berlin Olympics, and Nazi culture; Opposition and resistance: Edelweiss Pirates, Swing Youth, White Rose group Sophie and Hans Scholl, Dietrich Bonhoeffer, and the July Bomb Plot 1944",
             "children": [
               {
                 "id": "kt3_4_s1",
                 "tier": 3,
-                "label": "The Police State: SS, Gestapo, Camps &",
+                "label": "The Police State, Propaganda & Censorship",
                 "dateChip": "1933–1945",
                 "lessonIndex": 11,
                 "stageIndex": 0,
@@ -2153,7 +2153,7 @@
                     "id": "kt3_4_s1_c1",
                     "tier": 4,
                     "tag": "Compare",
-                    "label": "police state → SS",
+                    "label": "police state → SS & Gestapo",
                     "lessonIndex": 11,
                     "stageIndex": 0,
                     "searchTerm": "police state",
@@ -2162,20 +2162,20 @@
                       {
                         "id": "kt3_4_s1_c1_t1",
                         "tier": 5,
-                        "label": "police state: SS",
+                        "label": "police state: Himmler’s SS, camps & courts",
                         "lessonIndex": 11,
                         "stageIndex": 0,
                         "searchTerm": "police state",
-                        "gloss": "police state: SS"
+                        "gloss": "Himmler’s SS, Gestapo, concentration camps, and biased People’s Courts ruled Germany through fear."
                       },
                       {
                         "id": "kt3_4_s1_c1_t2",
                         "tier": 5,
-                        "label": "SS: Made open protest feel suicidal by",
+                        "label": "Gestapo: Relied on informers, quelled protest",
                         "lessonIndex": 11,
                         "stageIndex": 0,
                         "searchTerm": "Himmler",
-                        "gloss": "SS: Made open protest feel suicidal by"
+                        "gloss": "Made open protest feel suicidal by pairing ruthless camps with ordinary neighbours spying on neighbours."
                       }
                     ]
                   },
@@ -2183,7 +2183,7 @@
                     "id": "kt3_4_s1_c2",
                     "tier": 4,
                     "tag": "Describe",
-                    "label": "Propaganda & Censorship: Goebbels, Rallies",
+                    "label": "Propaganda & Censorship: Goebbels & Rallies",
                     "lessonIndex": 11,
                     "stageIndex": 1,
                     "searchTerm": "propaganda and censorship",
@@ -2192,20 +2192,20 @@
                       {
                         "id": "kt3_4_s1_c2_t1",
                         "tier": 5,
-                        "label": "propaganda and censorship: People’s",
+                        "label": "Goebbels: 70% radio reach & Nuremberg rallies",
                         "lessonIndex": 11,
                         "stageIndex": 1,
                         "searchTerm": "propaganda and censorship",
-                        "gloss": "propaganda and censorship: People’s"
+                        "gloss": "People’s Receiver radios in 70% of homes and Speer’s Nuremberg rallies flooded daily life with Nazi messages."
                       },
                       {
                         "id": "kt3_4_s1_c2_t2",
                         "tier": 5,
-                        "label": "Goebbels: Combined total censorship of",
+                        "label": "censorship: Controlled press, art & cinema",
                         "lessonIndex": 11,
                         "stageIndex": 1,
                         "searchTerm": "Goebbels",
-                        "gloss": "Goebbels: Combined total censorship of"
+                        "gloss": "Combined total censorship of critics with dazzling spectacles that persuaded millions to admire the Führer."
                       }
                     ]
                   }
@@ -2214,7 +2214,7 @@
               {
                 "id": "kt3_4_s2",
                 "tier": 3,
-                "label": "1936 Berlin Olympics & Nazi Culture to",
+                "label": "1936 Berlin Olympics & German Resistance",
                 "dateChip": "1933–1939",
                 "lessonIndex": 11,
                 "stageIndex": 2,
@@ -2234,20 +2234,20 @@
                       {
                         "id": "kt3_4_s2_c1_t1",
                         "tier": 5,
-                        "label": "1936 Berlin Olympics: 1936 Berlin Olympics",
+                        "label": "1936 Olympics: Showcased Nazi global prestige",
                         "lessonIndex": 11,
                         "stageIndex": 2,
                         "searchTerm": "1936 Berlin Olympics",
-                        "gloss": "1936 Berlin Olympics: 1936 Berlin Olympics"
+                        "gloss": "1936 Berlin Olympics projected global prestige while book burnings and ‘degenerate art’ bans crushed modernism."
                       },
                       {
                         "id": "kt3_4_s2_c1_t2",
                         "tier": 5,
-                        "label": "Jesse Owens: Dazzled foreign visitors in",
+                        "label": "Jesse Owens: Won 4 golds; Nazi art purged",
                         "lessonIndex": 11,
                         "stageIndex": 2,
                         "searchTerm": "Nazi culture",
-                        "gloss": "Jesse Owens: Dazzled foreign visitors in"
+                        "gloss": "Dazzled foreign visitors in 1936 while driving Germany’s finest modernist writers, musicians, and architects into exile."
                       }
                     ]
                   },
@@ -2255,7 +2255,7 @@
                     "id": "kt3_4_s2_c2",
                     "tier": 4,
                     "tag": "Interp",
-                    "label": "Youth & Church Opposition: Edelweiss Pirates",
+                    "label": "Youth & Church Opposition: Pirates & Swing",
                     "lessonIndex": 11,
                     "stageIndex": 3,
                     "searchTerm": "opposition and resistance",
@@ -2264,20 +2264,20 @@
                       {
                         "id": "kt3_4_s2_c2_t1",
                         "tier": 5,
-                        "label": "opposition and resistance: Cultural",
+                        "label": "youth dissent: Edelweiss Pirates & Swing Youth",
                         "lessonIndex": 11,
                         "stageIndex": 3,
                         "searchTerm": "opposition and resistance",
-                        "gloss": "opposition and resistance: Cultural"
+                        "gloss": "Cologne Edelweiss Pirates fought Hitler Youth patrols while Hamburg Swing Youth danced to banned jazz."
                       },
                       {
                         "id": "kt3_4_s2_c2_t2",
                         "tier": 5,
-                        "label": "Edelweiss Pirates: Showed Cologne Edelweiss",
+                        "label": "Bonhoeffer: Aided Jews & joined anti-Nazi plot",
                         "lessonIndex": 11,
                         "stageIndex": 3,
                         "searchTerm": "Edelweiss Pirates",
-                        "gloss": "Edelweiss Pirates: Showed Cologne Edelweiss"
+                        "gloss": "Pastor Dietrich Bonhoeffer helped Jews escape and joined anti-Hitler plots, proving terror never won total obedience."
                       }
                     ]
                   },
@@ -2294,20 +2294,20 @@
                       {
                         "id": "kt3_4_s2_c3_t1",
                         "tier": 5,
-                        "label": "White Rose group: Munich Leaflets & Wolf’s",
+                        "label": "White Rose: Scholls’ leaflets exposed murder",
                         "lessonIndex": 11,
                         "stageIndex": 4,
                         "searchTerm": "Sophie and Hans Scholl",
-                        "gloss": "White Rose group: Munich Leaflets & Wolf’s"
+                        "gloss": "Munich students Sophie and Hans Scholl distributed anti-Nazi leaflets until executed in 1943."
                       },
                       {
                         "id": "kt3_4_s2_c3_t2",
                         "tier": 5,
-                        "label": "July Bomb Plot: Proved German resistance",
+                        "label": "July Bomb Plot (1944): Missed, 5,000 executed",
                         "lessonIndex": 11,
                         "stageIndex": 4,
                         "searchTerm": "White Rose group",
-                        "gloss": "July Bomb Plot: Proved German resistance"
+                        "gloss": "Stauffenberg’s July 1944 bomb missed Hitler, triggering 5,000 executions and keeping Hitler in power until 1945."
                       }
                     ]
                   }

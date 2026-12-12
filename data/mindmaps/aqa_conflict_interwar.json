@@ -33,18 +33,18 @@
             "id": "kt1_1",
             "code": "1.1",
             "tier": 2,
-            "label": "1 The Armistice and aims of the",
+            "label": "1 The Armistice & Aims of the Peacemakers",
             "dateChip": "1918–1919",
             "lessonIndex": 0,
             "stageIndex": 0,
             "searchTerm": "Armistice",
-            "q2Chain": "The Armistice & Devastat → Woodrow Wilson & the → Georges Clemenceau &",
+            "q2Chain": "Armistice & Devastation → Big Three Aims in Paris → Clashes & Compromises",
             "gloss": "The Armistice and aims of the peacemakers: The November 1918 Armistice and the devastated state of Europe; Aims of the ‘Big Three’ at Paris: Woodrow Wilson Fourteen Points, Georges Clemenceau, and David Lloyd George; Clashes and compromises between the Big Three",
             "children": [
               {
                 "id": "kt1_1_s1",
                 "tier": 3,
-                "label": "The Armistice & Devastated Europe &",
+                "label": "The Armistice, Devastation & Woodrow Wilson",
                 "dateChip": "Nov 1918",
                 "lessonIndex": 0,
                 "stageIndex": 0,
@@ -55,7 +55,7 @@
                     "id": "kt1_1_s1_c1",
                     "tier": 4,
                     "tag": "Source",
-                    "label": "November 1918 Armistice → devastated state of",
+                    "label": "Nov 1918 Armistice → shattered Europe demands",
                     "lessonIndex": 0,
                     "stageIndex": 0,
                     "searchTerm": "November 1918 Armistice",
@@ -64,20 +64,20 @@
                       {
                         "id": "kt1_1_s1_c1_t1",
                         "tier": 5,
-                        "label": "November 1918 Armistice: November 1918",
+                        "label": "1918 Armistice ended four years of slaughter",
                         "lessonIndex": 0,
                         "stageIndex": 0,
                         "searchTerm": "November 1918 Armistice",
-                        "gloss": "November 1918 Armistice: November 1918"
+                        "gloss": "November 1918 Armistice ended four years of industrial slaughter across Europe."
                       },
                       {
                         "id": "kt1_1_s1_c1_t2",
                         "tier": 5,
-                        "label": "devastated state of Europe: Left thirty-two",
+                        "label": "Left 32 victors facing a shattered continent",
                         "lessonIndex": 0,
                         "stageIndex": 0,
                         "searchTerm": "devastated state of Europe",
-                        "gloss": "devastated state of Europe: Left thirty-two"
+                        "gloss": "Left thirty-two victorious nations facing a shattered continent demanding security, food, and lasting peace."
                       }
                     ]
                   },
@@ -94,20 +94,20 @@
                       {
                         "id": "kt1_1_s1_c2_t1",
                         "tier": 5,
-                        "label": "Woodrow Wilson: Fourteen Points",
+                        "label": "Wilson urged self-determination and a League",
                         "lessonIndex": 0,
                         "stageIndex": 1,
                         "searchTerm": "Paris",
-                        "gloss": "Woodrow Wilson: Fourteen Points"
+                        "gloss": "Fourteen Points proposed national self-determination and a League of Nations."
                       },
                       {
                         "id": "kt1_1_s1_c2_t2",
                         "tier": 5,
-                        "label": "Fourteen Points: Put forward an idealistic",
+                        "label": "Idealistic blueprint clashed with Allied anger",
                         "lessonIndex": 0,
                         "stageIndex": 1,
                         "searchTerm": "Big Three",
-                        "gloss": "Fourteen Points: Put forward an idealistic"
+                        "gloss": "Put forward an idealistic blueprint for a fair peace that clashed with European demands for revenge."
                       }
                     ]
                   }
@@ -116,7 +116,7 @@
               {
                 "id": "kt1_1_s2",
                 "tier": 3,
-                "label": "Georges Clemenceau & French Security to",
+                "label": "Clemenceau, Lloyd George & Paris Clashes",
                 "dateChip": "Jan–Mar 1919",
                 "lessonIndex": 0,
                 "stageIndex": 2,
@@ -127,7 +127,7 @@
                     "id": "kt1_1_s2_c1",
                     "tier": 4,
                     "tag": "Account",
-                    "label": "Georges Clemenceau → French security",
+                    "label": "Georges Clemenceau → French security demands",
                     "lessonIndex": 0,
                     "stageIndex": 2,
                     "searchTerm": "Georges Clemenceau",
@@ -136,20 +136,20 @@
                       {
                         "id": "kt1_1_s2_c1_t1",
                         "tier": 5,
-                        "label": "Georges Clemenceau: French Invasion Fear",
+                        "label": "Clemenceau feared repeat of 1870 and 1914",
                         "lessonIndex": 0,
                         "stageIndex": 2,
                         "searchTerm": "Georges Clemenceau",
-                        "gloss": "Georges Clemenceau: French Invasion Fear"
+                        "gloss": "French Invasion Fear after two German invasions in 1870 and 1914 drove Clemenceau."
                       },
                       {
                         "id": "kt1_1_s2_c1_t2",
                         "tier": 5,
-                        "label": "French security: Pushed relentlessly to",
+                        "label": "Pushed hard to cripple German military power",
                         "lessonIndex": 0,
                         "stageIndex": 2,
                         "searchTerm": "Georges Clemenceau",
-                        "gloss": "French security: Pushed relentlessly to"
+                        "gloss": "Pushed relentlessly to cripple German military and economic strength so France could never be invaded again."
                       }
                     ]
                   },
@@ -166,20 +166,20 @@
                       {
                         "id": "kt1_1_s2_c2_t1",
                         "tier": 5,
-                        "label": "David Lloyd George: Fontainebleau Memorandum",
+                        "label": "Fontainebleau Memo warned against harshness",
                         "lessonIndex": 0,
                         "stageIndex": 3,
                         "searchTerm": "David Lloyd George",
-                        "gloss": "David Lloyd George: Fontainebleau Memorandum"
+                        "gloss": "Fontainebleau Memorandum warned a harsh peace would spark another war."
                       },
                       {
                         "id": "kt1_1_s2_c2_t2",
                         "tier": 5,
-                        "label": "British Empire: Caught between British",
+                        "label": "Torn between vengeful voters and German trade",
                         "lessonIndex": 0,
                         "stageIndex": 3,
                         "searchTerm": "David Lloyd George",
-                        "gloss": "British Empire: Caught between British"
+                        "gloss": "Caught between British voters crying \"Make Germany Pay\" and Britain’s need for a stable European trading partner."
                       }
                     ]
                   },
@@ -196,20 +196,20 @@
                       {
                         "id": "kt1_1_s2_c3_t1",
                         "tier": 5,
-                        "label": "clashes: Horse-Trading Compromises",
+                        "label": "Fierce compromises left every leader unhappy",
                         "lessonIndex": 0,
                         "stageIndex": 4,
                         "searchTerm": "clashes",
-                        "gloss": "clashes: Horse-Trading Compromises"
+                        "gloss": "Horse-trading compromises left every Big Three leader partly frustrated by June 1919."
                       },
                       {
                         "id": "kt1_1_s2_c3_t2",
                         "tier": 5,
-                        "label": "compromises: Produced a stitched-together",
+                        "label": "Barred Germany and satisfied no ally fully",
                         "lessonIndex": 0,
                         "stageIndex": 4,
                         "searchTerm": "compromises",
-                        "gloss": "compromises: Produced a stitched-together"
+                        "gloss": "Produced a stitched-together treaty that barred German negotiators and satisfied none of the Big Three completely."
                       }
                     ]
                   }
@@ -221,18 +221,18 @@
             "id": "kt1_2",
             "code": "1.2",
             "tier": 2,
-            "label": "2 The Treaty of Versailles: main terms",
+            "label": "2 The Treaty of Versailles: Main Terms",
             "dateChip": "June 1919",
             "lessonIndex": 1,
             "stageIndex": 0,
             "searchTerm": "Diktat",
-            "q2Chain": "The Diktat in the Hall → Article 231 War Guilt & → European Territorial",
+            "q2Chain": "Diktat & War Guilt → Territorial Losses → Military Caps & League Exclusion",
             "gloss": "The Treaty of Versailles: main terms: Diktat, territorial losses Alsace-Lorraine, Polish Corridor, Saar, colonies, and ban on Anschluss; Military restrictions 100,000 army, no air force/submarines, Rhineland demilitarised, Article 231 War Guilt, and £6.6 billion reparations",
             "children": [
               {
                 "id": "kt1_2_s1",
                 "tier": 3,
-                "label": "The Diktat in the Hall of Mirrors &",
+                "label": "The Diktat, Article 231 & Reparations",
                 "dateChip": "28 Jun 1919",
                 "lessonIndex": 1,
                 "stageIndex": 0,
@@ -243,7 +243,7 @@
                     "id": "kt1_2_s1_c1",
                     "tier": 4,
                     "tag": "Utility",
-                    "label": "Diktat → Hall of Mirrors",
+                    "label": "Diktat → Hall of Mirrors ultimatum",
                     "lessonIndex": 1,
                     "stageIndex": 0,
                     "searchTerm": "Diktat",
@@ -252,20 +252,20 @@
                       {
                         "id": "kt1_2_s1_c1_t1",
                         "tier": 5,
-                        "label": "Diktat: 28 June 1919 Ultimatum",
+                        "label": "28 June 1919 ultimatum forced German signing",
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "searchTerm": "Diktat",
-                        "gloss": "Diktat: 28 June 1919 Ultimatum"
+                        "gloss": "28 June 1919 ultimatum forced Germany to sign without negotiation."
                       },
                       {
                         "id": "kt1_2_s1_c1_t2",
                         "tier": 5,
-                        "label": "Hall of Mirrors: Stamped the entire treaty",
+                        "label": "Stamped Versailles with lasting German hatred",
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "searchTerm": "Diktat",
-                        "gloss": "Hall of Mirrors: Stamped the entire treaty"
+                        "gloss": "Stamped the entire treaty with bitter German resentment before a single clause took effect."
                       }
                     ]
                   },
@@ -282,20 +282,20 @@
                       {
                         "id": "kt1_2_s1_c2_t1",
                         "tier": 5,
-                        "label": "Article 231: Article 231 War Guilt",
+                        "label": "Article 231 War Guilt justified £6.6bn bill",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "Article 231",
-                        "gloss": "Article 231: Article 231 War Guilt"
+                        "gloss": "Article 231 War Guilt legally justified £6.6 billion in reparations set in 1921."
                       },
                       {
                         "id": "kt1_2_s1_c2_t2",
                         "tier": 5,
-                        "label": "War Guilt: Pinning total moral blame onto",
+                        "label": "Moral blame created hook for huge repayments",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "War Guilt",
-                        "gloss": "War Guilt: Pinning total moral blame onto"
+                        "gloss": "Pinning total moral blame onto Germany created the legal hook for staggering financial repayments."
                       }
                     ]
                   }
@@ -304,7 +304,7 @@
               {
                 "id": "kt1_2_s2",
                 "tier": 3,
-                "label": "European Territorial Losses & Ban on",
+                "label": "Territorial Losses, Military Caps & League",
                 "dateChip": "1919–1920",
                 "lessonIndex": 1,
                 "stageIndex": 2,
@@ -315,7 +315,7 @@
                     "id": "kt1_2_s2_c1",
                     "tier": 4,
                     "tag": "Essay",
-                    "label": "territorial losses → Alsace-Lorraine",
+                    "label": "13% land loss → Alsace-Lorraine & Corridor",
                     "lessonIndex": 1,
                     "stageIndex": 2,
                     "searchTerm": "territorial losses",
@@ -324,20 +324,20 @@
                       {
                         "id": "kt1_2_s2_c1_t1",
                         "tier": 5,
-                        "label": "territorial losses: 13% Land Loss",
+                        "label": "Lost 13% of land; Polish Corridor split Reich",
                         "lessonIndex": 1,
                         "stageIndex": 2,
                         "searchTerm": "territorial losses",
-                        "gloss": "territorial losses: 13% Land Loss"
+                        "gloss": "13% land loss split East Prussia via the Polish Corridor and returned Alsace-Lorraine."
                       },
                       {
                         "id": "kt1_2_s2_c1_t2",
                         "tier": 5,
-                        "label": "Alsace-Lorraine: Separated six million",
+                        "label": "Cut off 6m German speakers and vital industry",
                         "lessonIndex": 1,
                         "stageIndex": 2,
                         "searchTerm": "Alsace-Lorraine",
-                        "gloss": "Alsace-Lorraine: Separated six million"
+                        "gloss": "Separated six million German speakers from Germany and stripped vital coal, iron, and farmland."
                       }
                     ]
                   },
@@ -345,7 +345,7 @@
                     "id": "kt1_2_s2_c2",
                     "tier": 4,
                     "tag": "Source",
-                    "label": "Severe Military Restrictions &",
+                    "label": "Severe Military Limits & Demilitarisation",
                     "lessonIndex": 1,
                     "stageIndex": 3,
                     "searchTerm": "military restrictions",
@@ -354,20 +354,20 @@
                       {
                         "id": "kt1_2_s2_c2_t1",
                         "tier": 5,
-                        "label": "military restrictions: 100",
+                        "label": "Army cut to 100,000; zero tanks or air force",
                         "lessonIndex": 1,
                         "stageIndex": 3,
                         "searchTerm": "military restrictions",
-                        "gloss": "military restrictions: 100"
+                        "gloss": "100,000 army cap banned conscription, tanks, submarines, and any air force."
                       },
                       {
                         "id": "kt1_2_s2_c2_t2",
                         "tier": 5,
-                        "label": "100,000 army: Stripped Germany of the proud",
+                        "label": "Rhineland demilitarised; pride stripped away",
                         "lessonIndex": 1,
                         "stageIndex": 3,
                         "searchTerm": "100,000 army",
-                        "gloss": "100,000 army: Stripped Germany of the proud"
+                        "gloss": "Demilitarised the Rhineland and stripped Germany of its proud Prussian military tradition."
                       }
                     ]
                   },
@@ -384,20 +384,20 @@
                       {
                         "id": "kt1_2_s2_c3_t1",
                         "tier": 5,
-                        "label": "League Covenant: German Exclusion from the",
+                        "label": "Germany barred from joining the new League",
                         "lessonIndex": 1,
                         "stageIndex": 4,
                         "searchTerm": "The League Covenant & Double Standards",
-                        "gloss": "League Covenant: German Exclusion from the"
+                        "gloss": "German exclusion from the League confirmed German resentment of Allied double standards."
                       },
                       {
                         "id": "kt1_2_s2_c3_t2",
                         "tier": 5,
-                        "label": "Germany barred: Embedded Germany’s",
+                        "label": "Embedded German anger inside peace settlement",
                         "lessonIndex": 1,
                         "stageIndex": 4,
                         "searchTerm": "The League Covenant & Double Standards",
-                        "gloss": "Germany barred: Embedded Germany’s"
+                        "gloss": "Embedded Germany’s grievances into the same treaty that created the new international peacekeeping order."
                       }
                     ]
                   }
@@ -409,18 +409,18 @@
             "id": "kt1_3",
             "code": "1.3",
             "tier": 2,
-            "label": "3 Reactions and satisfaction of the",
+            "label": "3 Reactions of the Allies & Germany",
             "dateChip": "1919–1923",
             "lessonIndex": 2,
             "stageIndex": 0,
             "searchTerm": "Weimar Republic",
-            "q2Chain": "German Outrage & Blow → Reparations Default → Mixed Allied Reactions",
+            "q2Chain": "German Outrage & Ruhr → Mixed Allied Reactions → Sister Treaties & Minorities",
             "gloss": "Reactions and satisfaction of the Allies and Germany: German outrage and impact on the Weimar Republic; Mixed Allied reactions: why Clemenceau, Lloyd George, and Wilson were each partly satisfied and partly dissatisfied",
             "children": [
               {
                 "id": "kt1_3_s1",
                 "tier": 3,
-                "label": "German Outrage & Blow to the Weimar",
+                "label": "German Outrage, Weimar & the Ruhr Crisis",
                 "dateChip": "1919–1920",
                 "lessonIndex": 2,
                 "stageIndex": 0,
@@ -431,7 +431,7 @@
                     "id": "kt1_3_s1_c1",
                     "tier": 4,
                     "tag": "Account",
-                    "label": "German outrage → Weimar Republic",
+                    "label": "German outrage → Weimar Republic destabilised",
                     "lessonIndex": 2,
                     "stageIndex": 0,
                     "searchTerm": "German outrage",
@@ -440,20 +440,20 @@
                       {
                         "id": "kt1_3_s1_c1_t1",
                         "tier": 5,
-                        "label": "German outrage: Dolchstoss Myth",
+                        "label": "Stab-in-the-back myth smeared Weimar leaders",
                         "lessonIndex": 2,
                         "stageIndex": 0,
                         "searchTerm": "German outrage",
-                        "gloss": "German outrage: Dolchstoss Myth"
+                        "gloss": "Dolchstoss myth smeared democratic ministers as \"November Criminals\"."
                       },
                       {
                         "id": "kt1_3_s1_c1_t2",
                         "tier": 5,
-                        "label": "Weimar Republic: Poisoned Germany’s",
+                        "label": "Poisoned young democracy and fuelled putsches",
                         "lessonIndex": 2,
                         "stageIndex": 0,
                         "searchTerm": "Weimar Republic",
-                        "gloss": "Weimar Republic: Poisoned Germany’s"
+                        "gloss": "Poisoned Germany’s brand-new democracy from birth and fuelled right-wing violence in the streets."
                       }
                     ]
                   },
@@ -461,7 +461,7 @@
                     "id": "kt1_3_s1_c2",
                     "tier": 4,
                     "tag": "Essay",
-                    "label": "Reparations Default, Ruhr Crisis &",
+                    "label": "Reparations Default, Ruhr & Hyperinflation",
                     "lessonIndex": 2,
                     "stageIndex": 1,
                     "searchTerm": "reparations crisis",
@@ -470,20 +470,20 @@
                       {
                         "id": "kt1_3_s1_c2_t1",
                         "tier": 5,
-                        "label": "reparations crisis: January 1923 Ruhr",
+                        "label": "France & Belgium occupied the Ruhr in Jan 1923",
                         "lessonIndex": 2,
                         "stageIndex": 1,
                         "searchTerm": "Reparations Default, Ruhr Crisis & Hyperinflation",
-                        "gloss": "reparations crisis: January 1923 Ruhr"
+                        "gloss": "January 1923 Ruhr occupation followed when Germany fell behind on reparations."
                       },
                       {
                         "id": "kt1_3_s1_c2_t2",
                         "tier": 5,
-                        "label": "French Ruhr occupation: Demonstrated how",
+                        "label": "Strike printing sparked ruinous hyperinflation",
                         "lessonIndex": 2,
                         "stageIndex": 1,
                         "searchTerm": "Reparations Default, Ruhr Crisis & Hyperinflation",
-                        "gloss": "French Ruhr occupation: Demonstrated how"
+                        "gloss": "Demonstrated how Versailles’s financial terms triggered hyperinflation and central European crisis."
                       }
                     ]
                   }
@@ -492,7 +492,7 @@
               {
                 "id": "kt1_3_s2",
                 "tier": 3,
-                "label": "Mixed Allied Reactions Among the Big",
+                "label": "Mixed Allied Reactions & Sister Treaties",
                 "dateChip": "1919–1920",
                 "lessonIndex": 2,
                 "stageIndex": 2,
@@ -503,7 +503,7 @@
                     "id": "kt1_3_s2_c1",
                     "tier": 4,
                     "tag": "Source",
-                    "label": "mixed Allied reactions → partly satisfied",
+                    "label": "Mixed Allied reactions → fractured peace",
                     "lessonIndex": 2,
                     "stageIndex": 2,
                     "searchTerm": "mixed Allied reactions",
@@ -512,20 +512,20 @@
                       {
                         "id": "kt1_3_s2_c1_t1",
                         "tier": 5,
-                        "label": "mixed Allied reactions: US Senate Rejection",
+                        "label": "US Senate rejected Versailles and the League",
                         "lessonIndex": 2,
                         "stageIndex": 2,
                         "searchTerm": "mixed Allied reactions",
-                        "gloss": "mixed Allied reactions: US Senate Rejection"
+                        "gloss": "US Senate rejection refused to ratify Versailles or join the League of Nations."
                       },
                       {
                         "id": "kt1_3_s2_c1_t2",
                         "tier": 5,
-                        "label": "partly satisfied: Left the wartime alliance",
+                        "label": "Left allies split; Britain doubted harshness",
                         "lessonIndex": 2,
                         "stageIndex": 2,
                         "searchTerm": "partly satisfied",
-                        "gloss": "partly satisfied: Left the wartime alliance"
+                        "gloss": "Left the wartime alliance fractured, with the USA retreating into isolation and Britain questioning French harshness."
                       }
                     ]
                   },
@@ -533,7 +533,7 @@
                     "id": "kt1_3_s2_c2",
                     "tier": 4,
                     "tag": "Utility",
-                    "label": "The Other Peace Treaties: Saint-Germain",
+                    "label": "Sister Treaties: Saint-Germain to Sèvres",
                     "lessonIndex": 2,
                     "stageIndex": 3,
                     "searchTerm": "other peace treaties",
@@ -542,20 +542,20 @@
                       {
                         "id": "kt1_3_s2_c2_t1",
                         "tier": 5,
-                        "label": "other peace treaties: Four Sister Treaties",
+                        "label": "Four sister treaties broke up defeated empires",
                         "lessonIndex": 2,
                         "stageIndex": 3,
                         "searchTerm": "other peace treaties",
-                        "gloss": "other peace treaties: Four Sister Treaties"
+                        "gloss": "Saint-Germain, Trianon, Neuilly, and Sèvres dismantled Germany’s defeated wartime allies."
                       },
                       {
                         "id": "kt1_3_s2_c2_t2",
                         "tier": 5,
-                        "label": "Saint-Germain: Applied Versailles’s harsh",
+                        "label": "Applied harsh Versailles terms across Europe",
                         "lessonIndex": 2,
                         "stageIndex": 3,
                         "searchTerm": "Saint-Germain",
-                        "gloss": "Saint-Germain: Applied Versailles’s harsh"
+                        "gloss": "Applied Versailles’s harsh template across central Europe, the Balkans, and the Middle East."
                       }
                     ]
                   },
@@ -563,7 +563,7 @@
                     "id": "kt1_3_s2_c3",
                     "tier": 4,
                     "tag": "Account",
-                    "label": "New European States & Unresolved Minority",
+                    "label": "New European States & Minority Flashpoints",
                     "lessonIndex": 2,
                     "stageIndex": 4,
                     "searchTerm": "new European states",
@@ -572,20 +572,20 @@
                       {
                         "id": "kt1_3_s2_c3_t1",
                         "tier": 5,
-                        "label": "new European states: Patchwork Borders",
+                        "label": "New borders left minorities in fragile states",
                         "lessonIndex": 2,
                         "stageIndex": 4,
                         "searchTerm": "new European states",
-                        "gloss": "new European states: Patchwork Borders"
+                        "gloss": "Patchwork borders left millions of German and Hungarian minorities inside fragile new states."
                       },
                       {
                         "id": "kt1_3_s2_c3_t2",
                         "tier": 5,
-                        "label": "Czechoslovakia: Created vibrant democratic",
+                        "label": "Sudetenland minorities later fed Nazi demands",
                         "lessonIndex": 2,
                         "stageIndex": 4,
                         "searchTerm": "new European states",
-                        "gloss": "Czechoslovakia: Created vibrant democratic"
+                        "gloss": "Created vibrant democratic hopes alongside ethnic flashpoints—like the Sudetenland—that dictators later exploited."
                       }
                     ]
                   }
@@ -597,18 +597,18 @@
             "id": "kt1_4",
             "code": "1.4",
             "tier": 2,
-            "label": "4 The wider settlement and fairness",
+            "label": "4 Wider Settlement & Fairness Debate",
             "dateChip": "1919 Context",
             "lessonIndex": 3,
             "stageIndex": 0,
             "searchTerm": "Carthaginian peace",
-            "q2Chain": "The Case Against Versail → The Brest-Litovsk Compar → The Context of 1919",
+            "q2Chain": "Keynes’s Critique → Brest-Litovsk Comparison → 1919 Context & Verdict",
             "gloss": "The wider settlement and fairness of Versailles: Other peace treaties Saint-Germain, Trianon, Neuilly, Sèvres and the creation of new European states; Debating how fair and workable the Treaty of Versailles was in the context of 1919",
             "children": [
               {
                 "id": "kt1_4_s1",
                 "tier": 3,
-                "label": "The Case Against Versailles: Keynes &",
+                "label": "Critics of Versailles: Keynes & Brest-Litovsk",
                 "dateChip": "1919",
                 "lessonIndex": 3,
                 "stageIndex": 0,
@@ -619,7 +619,7 @@
                     "id": "kt1_4_s1_c1",
                     "tier": 4,
                     "tag": "Essay",
-                    "label": "debating → John Maynard Keynes",
+                    "label": "Keynes’s critique → British guilt over 1919",
                     "lessonIndex": 3,
                     "stageIndex": 0,
                     "searchTerm": "debating",
@@ -628,20 +628,20 @@
                       {
                         "id": "kt1_4_s1_c1_t1",
                         "tier": 5,
-                        "label": "debating: Keynes’s 1919 Book",
+                        "label": "Keynes called Versailles a Carthaginian peace",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "debating",
-                        "gloss": "debating: Keynes’s 1919 Book"
+                        "gloss": "Keynes’s 1919 book condemned Versailles as an unworkable \"Carthaginian Peace\"."
                       },
                       {
                         "id": "kt1_4_s1_c1_t2",
                         "tier": 5,
-                        "label": "John Maynard Keynes: Shaped British and",
+                        "label": "Fed Anglo-American guilt before Appeasement",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "Treaty of Versailles",
-                        "gloss": "John Maynard Keynes: Shaped British and"
+                        "gloss": "Shaped British and American guilt for two decades—making later appeasement seem reasonable."
                       }
                     ]
                   },
@@ -658,20 +658,20 @@
                       {
                         "id": "kt1_4_s1_c2_t1",
                         "tier": 5,
-                        "label": "Treaty of Brest-Litovsk: Treaty of",
+                        "label": "Brest-Litovsk imposed far harsher German terms",
                         "lessonIndex": 3,
                         "stageIndex": 1,
                         "searchTerm": "The Brest-Litovsk Comparison (1918)",
-                        "gloss": "Treaty of Brest-Litovsk: Treaty of"
+                        "gloss": "Treaty of Brest-Litovsk (1918) proved Germany imposed far harsher terms on Russia."
                       },
                       {
                         "id": "kt1_4_s1_c2_t2",
                         "tier": 5,
-                        "label": "34% Russian population: Challenged German",
+                        "label": "Took 34% of Russia’s people, 54% of industry",
                         "lessonIndex": 3,
                         "stageIndex": 1,
                         "searchTerm": "The Brest-Litovsk Comparison (1918)",
-                        "gloss": "34% Russian population: Challenged German"
+                        "gloss": "Challenged German claims of unfairness by showing how ruthlessly Germany treated defeated Russia."
                       }
                     ]
                   }
@@ -680,7 +680,7 @@
               {
                 "id": "kt1_4_s2",
                 "tier": 3,
-                "label": "The Context of 1919: Impossible",
+                "label": "The Context of 1919: Fair or Fatal Flaw?",
                 "dateChip": "Jan–Jun 1919",
                 "lessonIndex": 3,
                 "stageIndex": 2,
@@ -691,7 +691,7 @@
                     "id": "kt1_4_s2_c1",
                     "tier": 4,
                     "tag": "Utility",
-                    "label": "context of 1919 → starving Europe",
+                    "label": "1919 urgency → hasty, pressured peacemaking",
                     "lessonIndex": 3,
                     "stageIndex": 2,
                     "searchTerm": "context of 1919",
@@ -700,20 +700,20 @@
                       {
                         "id": "kt1_4_s2_c1_t1",
                         "tier": 5,
-                        "label": "context of 1919: Extreme 1919 Urgency",
+                        "label": "Leaders worked fast amid famine and flu",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "context of 1919",
-                        "gloss": "context of 1919: Extreme 1919 Urgency"
+                        "gloss": "Extreme 1919 urgency forced decisions in months amid famine, Spanish flu, and revolution."
                       },
                       {
                         "id": "kt1_4_s2_c1_t2",
                         "tier": 5,
-                        "label": "starving Europe: Reminds historians to",
+                        "label": "Must judge Big Three by 1919, not 1939",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "context of 1919",
-                        "gloss": "starving Europe: Reminds historians to"
+                        "gloss": "Reminds historians to judge the Big Three by 1919 realities rather than 1939 hindsight."
                       }
                     ]
                   },
@@ -730,20 +730,20 @@
                       {
                         "id": "kt1_4_s2_c2_t1",
                         "tier": 5,
-                        "label": "Dawes Plan: Dawes Plan & Locarno",
+                        "label": "Dawes Plan and Locarno eased terms peacefully",
                         "lessonIndex": 3,
                         "stageIndex": 3,
                         "searchTerm": "Was Versailles Workable? The 1920s Recovery Test",
-                        "gloss": "Dawes Plan: Dawes Plan & Locarno"
+                        "gloss": "Dawes Plan (1924) and Locarno (1925) proved peaceful revision of Versailles was possible."
                       },
                       {
                         "id": "kt1_4_s2_c2_t2",
                         "tier": 5,
-                        "label": "Locarno: Showed Versailles did not",
+                        "label": "Showed peace worked until the 1929 Depression",
                         "lessonIndex": 3,
                         "stageIndex": 3,
                         "searchTerm": "Was Versailles Workable? The 1920s Recovery Test",
-                        "gloss": "Locarno: Showed Versailles did not"
+                        "gloss": "Showed Versailles did not automatically cause World War II—until the 1929 Depression shattered trust."
                       }
                     ]
                   },
@@ -751,7 +751,7 @@
                     "id": "kt1_4_s2_c3",
                     "tier": 4,
                     "tag": "Essay",
-                    "label": "The Fatal Flaw: Too Harsh to Reconcile, Too",
+                    "label": "Fatal Flaw: Too Harsh Yet Left Reich Strong",
                     "lessonIndex": 3,
                     "stageIndex": 4,
                     "searchTerm": "modern historical debate",
@@ -760,20 +760,20 @@
                       {
                         "id": "kt1_4_s2_c3_t1",
                         "tier": 5,
-                        "label": "modern historical debate: Middle-Ground Trap",
+                        "label": "Middle-ground trap angered yet spared Germany",
                         "lessonIndex": 3,
                         "stageIndex": 4,
                         "searchTerm": "The Fatal Flaw: Too Harsh to Reconcile, Too Mild to Restrain",
-                        "gloss": "modern historical debate: Middle-Ground Trap"
+                        "gloss": "Middle-ground trap united fierce German resentment with unbroken German industrial power."
                       },
                       {
                         "id": "kt1_4_s2_c3_t2",
                         "tier": 5,
-                        "label": "fair vs flawed: Explains why Versailles",
+                        "label": "Left Europe’s peace reliant on the new League",
                         "lessonIndex": 3,
                         "stageIndex": 4,
                         "searchTerm": "The Fatal Flaw: Too Harsh to Reconcile, Too Mild to Restrain",
-                        "gloss": "fair vs flawed: Explains why Versailles"
+                        "gloss": "Explains why Versailles left Europe balancing on a knife-edge that depended entirely on the new League of Nations."
                       }
                     ]
                   }
@@ -800,12 +800,12 @@
             "id": "kt2_1",
             "code": "2.1",
             "tier": 2,
-            "label": "1 Formation, structure, and early",
+            "label": "1 Formation & Structure of the League",
             "dateChip": "1920",
             "lessonIndex": 4,
             "stageIndex": 0,
             "searchTerm": "Covenant",
-            "q2Chain": "Birth of the League & → Assembly, Council, Court → Powers of Enforcement",
+            "q2Chain": "Covenant Aims → Core League Bodies → Enforcement & Structural Flaws",
             "gloss": "Formation, structure, and early membership of the League: Covenant aims: collective security, disarmament, improving living conditions, and upholding Versailles; Structure and powers: Assembly, Council, Permanent Court of International Justice, Secretariat, moral condemnation, and economic sanctions; Structural weaknesses: absence of the USA, USSR, and Germany, unanimity rule, and lack of a standing army",
             "children": [
               {
@@ -831,20 +831,20 @@
                       {
                         "id": "kt2_1_s1_c1_t1",
                         "tier": 5,
-                        "label": "Covenant aims: League Covenant",
+                        "label": "Covenant pledged collective security in 1920",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "Covenant",
-                        "gloss": "Covenant aims: League Covenant"
+                        "gloss": "League Covenant opened in January 1920 pledging collective security to prevent future wars."
                       },
                       {
                         "id": "kt2_1_s1_c1_t2",
                         "tier": 5,
-                        "label": "collective security: Set ambitious global",
+                        "label": "Sought disarmament yet remained tied to 1919",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "collective security",
-                        "gloss": "collective security: Set ambitious global"
+                        "gloss": "Set ambitious global goals for peace and human welfare while tying the League tightly to the 1919 treaties."
                       }
                     ]
                   },
@@ -861,20 +861,20 @@
                       {
                         "id": "kt2_1_s1_c2_t1",
                         "tier": 5,
-                        "label": "Assembly: Four Core Bodies",
+                        "label": "Assembly & Council split debate and crises",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "Assembly",
-                        "gloss": "Assembly: Four Core Bodies"
+                        "gloss": "Four core bodies balanced annual Assembly debate with great-power Council control."
                       },
                       {
                         "id": "kt2_1_s1_c2_t2",
                         "tier": 5,
-                        "label": "Council: Shared League work across the",
+                        "label": "Court judged disputes; Secretariat ran office",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "Council",
-                        "gloss": "Council: Shared League work across the"
+                        "gloss": "Shared League work across the Assembly, Council, Permanent Court in The Hague, and Secretariat."
                       }
                     ]
                   }
@@ -883,7 +883,7 @@
               {
                 "id": "kt2_1_s2",
                 "tier": 3,
-                "label": "Powers of Enforcement: Moral Pressure &",
+                "label": "Enforcement Powers & Structural Weaknesses",
                 "dateChip": "1920",
                 "lessonIndex": 4,
                 "stageIndex": 2,
@@ -894,7 +894,7 @@
                     "id": "kt2_1_s2_c1",
                     "tier": 4,
                     "tag": "Account",
-                    "label": "moral condemnation → economic sanctions",
+                    "label": "Moral condemnation → economic sanctions",
                     "lessonIndex": 4,
                     "stageIndex": 2,
                     "searchTerm": "moral condemnation",
@@ -903,20 +903,20 @@
                       {
                         "id": "kt2_1_s2_c1_t1",
                         "tier": 5,
-                        "label": "moral condemnation: Article 16 Sanctions",
+                        "label": "Article 16 used moral shame and trade bans",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "moral condemnation",
-                        "gloss": "moral condemnation: Article 16 Sanctions"
+                        "gloss": "Article 16 sanctions relied on moral shame and trade bans rather than an army."
                       },
                       {
                         "id": "kt2_1_s2_c1_t2",
                         "tier": 5,
-                        "label": "economic sanctions: Worked only when rival",
+                        "label": "Worked only if aggressors feared trade loss",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "economic sanctions",
-                        "gloss": "economic sanctions: Worked only when rival"
+                        "gloss": "Worked only when rival governments cared about world opinion and feared trade boycotts."
                       }
                     ]
                   },
@@ -933,20 +933,20 @@
                       {
                         "id": "kt2_1_s2_c2_t1",
                         "tier": 5,
-                        "label": "absence of the USA: Absence of the USA",
+                        "label": "US absence drained League’s economic clout",
                         "lessonIndex": 4,
                         "stageIndex": 3,
                         "searchTerm": "absence of the USA",
-                        "gloss": "absence of the USA: Absence of the USA"
+                        "gloss": "Absence of the USA left Britain and France to carry the League alone."
                       },
                       {
                         "id": "kt2_1_s2_c2_t2",
                         "tier": 5,
-                        "label": "USSR: Drained the League of global",
+                        "label": "USSR & German exclusion made it look biased",
                         "lessonIndex": 4,
                         "stageIndex": 3,
                         "searchTerm": "Germany",
-                        "gloss": "USSR: Drained the League of global"
+                        "gloss": "Drained the League of global financial muscle and painted it as a biased Anglo-French club."
                       }
                     ]
                   },
@@ -954,7 +954,7 @@
                     "id": "kt2_1_s2_c3",
                     "tier": 4,
                     "tag": "Source",
-                    "label": "The Unanimity Rule & Paralysing Structural",
+                    "label": "Unanimity Rule & Lack of Standing Army",
                     "lessonIndex": 4,
                     "stageIndex": 4,
                     "searchTerm": "structural weaknesses",
@@ -963,20 +963,20 @@
                       {
                         "id": "kt2_1_s2_c3_t1",
                         "tier": 5,
-                        "label": "structural weaknesses: Unanimity Rule &",
+                        "label": "Unanimity rule and vetoes stalled emergencies",
                         "lessonIndex": 4,
                         "stageIndex": 4,
                         "searchTerm": "structural weaknesses",
-                        "gloss": "structural weaknesses: Unanimity Rule &"
+                        "gloss": "Unanimity rule and Council veto allowed a single vote to block decisive action."
                       },
                       {
                         "id": "kt2_1_s2_c3_t2",
                         "tier": 5,
-                        "label": "unanimity rule: Meant the League was built",
+                        "label": "Built for polite talks, not ruthless dictators",
                         "lessonIndex": 4,
                         "stageIndex": 4,
                         "searchTerm": "unanimity rule",
-                        "gloss": "unanimity rule: Meant the League was built"
+                        "gloss": "Meant the League was built for polite peacetime debate rather than fast resistance against ruthless dictators."
                       }
                     ]
                   }
@@ -988,18 +988,18 @@
             "id": "kt2_2",
             "code": "2.2",
             "tier": 2,
-            "label": "2 The League in the 1920s: successes",
+            "label": "2 The League in the 1920s: Success & Failure",
             "dateChip": "1920–1925",
             "lessonIndex": 5,
             "stageIndex": 0,
             "searchTerm": "Aaland Islands",
-            "q2Chain": "Border Successes: Aaland → First Failure: The Polis → The Corfu Incident",
+            "q2Chain": "1920s Border Wins & Vilna → Corfu & Bulgaria → Humanitarian Commissions",
             "gloss": "The League in the 1920s: successes, failures, and diplomacy: Successes: Aaland Islands 1921, Upper Silesia 1921, Bulgaria 1925, and humanitarian commissions refugees, health, slavery, ILO; Failures: Vilna 1920, Corfu 1923, and diplomacy outside the League Locarno Treaties 1925, Kellogg-Briand Pact 1928",
             "children": [
               {
                 "id": "kt2_2_s1",
                 "tier": 3,
-                "label": "Border Successes: Aaland Islands &",
+                "label": "1920s Border Successes & Failure at Vilna",
                 "dateChip": "1921",
                 "lessonIndex": 5,
                 "stageIndex": 0,
@@ -1010,7 +1010,7 @@
                     "id": "kt2_2_s1_c1",
                     "tier": 4,
                     "tag": "Utility",
-                    "label": "Aaland Islands → Upper Silesia",
+                    "label": "Aaland Islands & Silesia → peaceful rulings",
                     "lessonIndex": 5,
                     "stageIndex": 0,
                     "searchTerm": "Aaland Islands",
@@ -1019,20 +1019,20 @@
                       {
                         "id": "kt2_2_s1_c1_t1",
                         "tier": 5,
-                        "label": "Aaland Islands: Peaceful Rulings",
+                        "label": "1921 rulings settled Aaland and Silesia calmly",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "Aaland Islands",
-                        "gloss": "Aaland Islands: Peaceful Rulings"
+                        "gloss": "Peaceful 1921 rulings proved small and medium nations could accept League verdicts."
                       },
                       {
                         "id": "kt2_2_s1_c1_t2",
                         "tier": 5,
-                        "label": "Upper Silesia: Gave early supporters real",
+                        "label": "Showed fair mediation could resolve disputes",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "Upper Silesia",
-                        "gloss": "Upper Silesia: Gave early supporters real"
+                        "gloss": "Gave early supporters real proof that calm mediation could settle tense post-war border rows."
                       }
                     ]
                   },
@@ -1049,20 +1049,20 @@
                       {
                         "id": "kt2_2_s1_c2_t1",
                         "tier": 5,
-                        "label": "Vilna: Polish Occupation of Vilna",
+                        "label": "Poland seized Vilna 1920; France backed ally",
                         "lessonIndex": 5,
                         "stageIndex": 1,
                         "searchTerm": "Vilna",
-                        "gloss": "Vilna: Polish Occupation of Vilna"
+                        "gloss": "Polish occupation of Vilna (1920) was ignored by France to keep a Polish ally."
                       },
                       {
                         "id": "kt2_2_s1_c2_t2",
                         "tier": 5,
-                        "label": "Polish seizure: Exposed right away that",
+                        "label": "Exposed early Anglo-French self-interest",
                         "lessonIndex": 5,
                         "stageIndex": 1,
                         "searchTerm": "Vilna",
-                        "gloss": "Polish seizure: Exposed right away that"
+                        "gloss": "Exposed right away that Britain and France would overlook aggression by a useful strategic ally."
                       }
                     ]
                   }
@@ -1071,7 +1071,7 @@
               {
                 "id": "kt2_2_s2",
                 "tier": 3,
-                "label": "The Corfu Incident: Mussolini Bullies",
+                "label": "Corfu, Bulgaria & Humanitarian Triumphs",
                 "dateChip": "Aug–Sep 1923",
                 "lessonIndex": 5,
                 "stageIndex": 2,
@@ -1082,7 +1082,7 @@
                     "id": "kt2_2_s2_c1",
                     "tier": 4,
                     "tag": "Essay",
-                    "label": "Corfu → Benito Mussolini",
+                    "label": "Corfu 1923 → Mussolini bullies Geneva",
                     "lessonIndex": 5,
                     "stageIndex": 2,
                     "searchTerm": "Corfu",
@@ -1091,20 +1091,20 @@
                       {
                         "id": "kt2_2_s2_c1_t1",
                         "tier": 5,
-                        "label": "Corfu: Corfu Bombardment",
+                        "label": "Mussolini bombed Corfu and bypassed Geneva",
                         "lessonIndex": 5,
                         "stageIndex": 2,
                         "searchTerm": "Corfu",
-                        "gloss": "Corfu: Corfu Bombardment"
+                        "gloss": "Corfu bombardment (1923) showed a great-power dictator could bypass the League."
                       },
                       {
                         "id": "kt2_2_s2_c1_t2",
                         "tier": 5,
-                        "label": "Benito Mussolini: Taught ruthless leaders a",
+                        "label": "Taught dictators Britain & France would cave",
                         "lessonIndex": 5,
                         "stageIndex": 2,
                         "searchTerm": "Corfu",
-                        "gloss": "Benito Mussolini: Taught ruthless leaders a"
+                        "gloss": "Taught ruthless leaders a dangerous lesson: threaten force and Britain and France would cave in."
                       }
                     ]
                   },
@@ -1112,7 +1112,7 @@
                     "id": "kt2_2_s2_c2",
                     "tier": 4,
                     "tag": "Source",
-                    "label": "The Bulgarian Crisis: Swift Success—With",
+                    "label": "Bulgaria 1925: Swift Small-State Success",
                     "lessonIndex": 5,
                     "stageIndex": 3,
                     "searchTerm": "Bulgaria",
@@ -1121,20 +1121,20 @@
                       {
                         "id": "kt2_2_s2_c2_t1",
                         "tier": 5,
-                        "label": "Bulgaria: October 1925 Border Clash",
+                        "label": "League halted Greek invasion of Bulgaria 1925",
                         "lessonIndex": 5,
                         "stageIndex": 3,
                         "searchTerm": "Bulgaria",
-                        "gloss": "Bulgaria: October 1925 Border Clash"
+                        "gloss": "October 1925 border clash was swiftly halted by League observers and threat of sanctions."
                       },
                       {
                         "id": "kt2_2_s2_c2_t2",
                         "tier": 5,
-                        "label": "swift ceasefire: Proved the League could",
+                        "label": "Proved action worked against smaller states",
                         "lessonIndex": 5,
                         "stageIndex": 3,
                         "searchTerm": "Bulgaria",
-                        "gloss": "swift ceasefire: Proved the League could"
+                        "gloss": "Proved the League could halt war in days—yet only when the aggressor was a small country."
                       }
                     ]
                   },
@@ -1142,7 +1142,7 @@
                     "id": "kt2_2_s2_c3",
                     "tier": 4,
                     "tag": "Utility",
-                    "label": "Unsung Triumphs: Humanitarian Commissions &",
+                    "label": "Humanitarian Agencies: Refugees, Health & ILO",
                     "lessonIndex": 5,
                     "stageIndex": 4,
                     "searchTerm": "humanitarian commissions",
@@ -1151,20 +1151,20 @@
                       {
                         "id": "kt2_2_s2_c3_t1",
                         "tier": 5,
-                        "label": "humanitarian commissions: Nansen Passports",
+                        "label": "Freed 200k slaves; aided 400k POWs via Nansen",
                         "lessonIndex": 5,
                         "stageIndex": 4,
                         "searchTerm": "humanitarian commissions",
-                        "gloss": "humanitarian commissions: Nansen Passports"
+                        "gloss": "Nansen Passports, ILO, and Health/Slavery campaigns saved millions of ordinary lives."
                       },
                       {
                         "id": "kt2_2_s2_c3_t2",
                         "tier": 5,
-                        "label": "refugees: Delivered lasting global",
+                        "label": "Welfare gains outlived the League’s collapse",
                         "lessonIndex": 5,
                         "stageIndex": 4,
                         "searchTerm": "refugees",
-                        "gloss": "refugees: Delivered lasting global"
+                        "gloss": "Delivered lasting global achievements that outlived the League’s later political collapse."
                       }
                     ]
                   }
@@ -1176,18 +1176,18 @@
             "id": "kt2_3",
             "code": "2.3",
             "tier": 2,
-            "label": "3 The Depression and the Manchurian",
+            "label": "3 Diplomacy, Depression & Disarmament",
             "dateChip": "1925–1933",
             "lessonIndex": 6,
             "stageIndex": 0,
             "searchTerm": "Locarno Treaties",
-            "q2Chain": "The Locarno Treaties & → The Kellogg-Briand Pact → The Wall Street Crash &",
+            "q2Chain": "Locarno & Kellogg-Briand → Great Depression Shock → Disarmament Collapse",
             "gloss": "The Depression and the Manchurian Crisis, 1931–1933: Impact of the Great Depression on international cooperation and aggression; Mukden Incident 1931, Japanese invasion of Manchuria, the Lytton Report 1932, and Japan leaving the League 1933",
             "children": [
               {
                 "id": "kt2_3_s1",
                 "tier": 3,
-                "label": "The Locarno Treaties & the \"Spirit of",
+                "label": "Locarno (1925) & Kellogg-Briand Pact (1928)",
                 "dateChip": "Oct 1925",
                 "lessonIndex": 6,
                 "stageIndex": 0,
@@ -1198,7 +1198,7 @@
                     "id": "kt2_3_s1_c1",
                     "tier": 4,
                     "tag": "Account",
-                    "label": "diplomacy outside the League → Locarno",
+                    "label": "Diplomacy outside League → Locarno Treaties",
                     "lessonIndex": 6,
                     "stageIndex": 0,
                     "searchTerm": "diplomacy outside the League",
@@ -1207,20 +1207,20 @@
                       {
                         "id": "kt2_3_s1_c1_t1",
                         "tier": 5,
-                        "label": "diplomacy outside the League: Locarno",
+                        "label": "Locarno 1925 confirmed Germany’s west borders",
                         "lessonIndex": 6,
                         "stageIndex": 0,
                         "searchTerm": "diplomacy outside the League",
-                        "gloss": "diplomacy outside the League: Locarno"
+                        "gloss": "Locarno Treaties (1925) saw Germany voluntarily confirm its western borders."
                       },
                       {
                         "id": "kt2_3_s1_c1_t2",
                         "tier": 5,
-                        "label": "Locarno Treaties 1925: Created warm",
+                        "label": "Left eastern borders open to future challenge",
                         "lessonIndex": 6,
                         "stageIndex": 0,
                         "searchTerm": "Locarno Treaties 1925",
-                        "gloss": "Locarno Treaties 1925: Created warm"
+                        "gloss": "Created warm European reconciliation while quietly leaving Germany’s eastern borders open to future challenge."
                       }
                     ]
                   },
@@ -1228,7 +1228,7 @@
                     "id": "kt2_3_s1_c2",
                     "tier": 4,
                     "tag": "Essay",
-                    "label": "The Kellogg-Briand Pact: Noble Promise, Zero",
+                    "label": "Kellogg-Briand Pact: Noble Promise, No Teeth",
                     "lessonIndex": 6,
                     "stageIndex": 1,
                     "searchTerm": "Kellogg-Briand Pact 1928",
@@ -1237,20 +1237,20 @@
                       {
                         "id": "kt2_3_s1_c2_t1",
                         "tier": 5,
-                        "label": "Kellogg-Briand Pact 1928: Kellogg-Briand",
+                        "label": "65 nations renounced war in 1928 without teeth",
                         "lessonIndex": 6,
                         "stageIndex": 1,
                         "searchTerm": "Kellogg-Briand Pact 1928",
-                        "gloss": "Kellogg-Briand Pact 1928: Kellogg-Briand"
+                        "gloss": "Kellogg-Briand Pact (1928) saw 65 nations renounce war as national policy with zero enforcement."
                       },
                       {
                         "id": "kt2_3_s1_c2_t2",
                         "tier": 5,
-                        "label": "65 nations: Raised public hopes of",
+                        "label": "Raised peace hopes yet lacked any penalties",
                         "lessonIndex": 6,
                         "stageIndex": 1,
                         "searchTerm": "Kellogg-Briand Pact 1928",
-                        "gloss": "65 nations: Raised public hopes of"
+                        "gloss": "Raised public hopes of permanent peace while creating no penalties if any nation broke its word."
                       }
                     ]
                   }
@@ -1259,7 +1259,7 @@
               {
                 "id": "kt2_3_s2",
                 "tier": 3,
-                "label": "The Wall Street Crash & Impact of the",
+                "label": "The Great Depression & Disarmament Failure",
                 "dateChip": "Oct 1929–1932",
                 "lessonIndex": 6,
                 "stageIndex": 2,
@@ -1270,7 +1270,7 @@
                     "id": "kt2_3_s2_c1",
                     "tier": 4,
                     "tag": "Source",
-                    "label": "Great Depression → US loan recalls",
+                    "label": "1929 Wall Street Crash → global trade collapse",
                     "lessonIndex": 6,
                     "stageIndex": 2,
                     "searchTerm": "Great Depression",
@@ -1279,20 +1279,20 @@
                       {
                         "id": "kt2_3_s2_c1_t1",
                         "tier": 5,
-                        "label": "Great Depression: October 1929 Wall Street",
+                        "label": "1929 Crash spread joblessness and tariff walls",
                         "lessonIndex": 6,
                         "stageIndex": 2,
                         "searchTerm": "Great Depression",
-                        "gloss": "Great Depression: October 1929 Wall Street"
+                        "gloss": "October 1929 Wall Street Crash spread mass unemployment, loan recalls, and trade wars globally."
                       },
                       {
                         "id": "kt2_3_s2_c1_t2",
                         "tier": 5,
-                        "label": "US loan recalls: Destroyed the 1920s",
+                        "label": "Wrecked 1920s prosperity and goodwill",
                         "lessonIndex": 6,
                         "stageIndex": 2,
                         "searchTerm": "international cooperation",
-                        "gloss": "US loan recalls: Destroyed the 1920s"
+                        "gloss": "Destroyed the 1920s prosperity on which international goodwill had quietly depended."
                       }
                     ]
                   },
@@ -1300,7 +1300,7 @@
                     "id": "kt2_3_s2_c2",
                     "tier": 4,
                     "tag": "Utility",
-                    "label": "Depression Drives Extremism & Military",
+                    "label": "Depression Drives Extremism & Aggression",
                     "lessonIndex": 6,
                     "stageIndex": 3,
                     "searchTerm": "aggression",
@@ -1309,20 +1309,20 @@
                       {
                         "id": "kt2_3_s2_c2_t1",
                         "tier": 5,
-                        "label": "aggression: Mass Despair",
+                        "label": "Mass despair fuelled militarists and Hitler",
                         "lessonIndex": 6,
                         "stageIndex": 3,
                         "searchTerm": "aggression",
-                        "gloss": "aggression: Mass Despair"
+                        "gloss": "Mass despair propelled extremists, Japanese militarists, and Hitler toward conquest."
                       },
                       {
                         "id": "kt2_3_s2_c2_t2",
                         "tier": 5,
-                        "label": "Japanese silk collapse: Turned economic",
+                        "label": "Turned slump into empire-building in Asia",
                         "lessonIndex": 6,
                         "stageIndex": 3,
                         "searchTerm": "aggression",
-                        "gloss": "Japanese silk collapse: Turned economic"
+                        "gloss": "Turned economic misery directly into violent empire-building across Asia and Europe."
                       }
                     ]
                   },
@@ -1339,20 +1339,20 @@
                       {
                         "id": "kt2_3_s2_c3_t1",
                         "tier": 5,
-                        "label": "World Disarmament Conference: Hitler’s",
+                        "label": "Hitler quit disarmament talks and League 1933",
                         "lessonIndex": 6,
                         "stageIndex": 4,
                         "searchTerm": "Failure of the World Disarmament Conference",
-                        "gloss": "World Disarmament Conference: Hitler’s"
+                        "gloss": "Hitler’s October 1933 walkout ended the League’s last hope of disarmament."
                       },
                       {
                         "id": "kt2_3_s2_c3_t2",
                         "tier": 5,
-                        "label": "French fear: Ended the Covenant’s dream of",
+                        "label": "Killed disarmament; opened 1930s arms race",
                         "lessonIndex": 6,
                         "stageIndex": 4,
                         "searchTerm": "Failure of the World Disarmament Conference",
-                        "gloss": "French fear: Ended the Covenant’s dream of"
+                        "gloss": "Ended the Covenant’s dream of disarmament and opened the 1930s European arms race."
                       }
                     ]
                   }
@@ -1364,18 +1364,18 @@
             "id": "kt2_4",
             "code": "2.4",
             "tier": 2,
-            "label": "4 The Abyssinian Crisis and collapse",
+            "label": "4 Manchuria & Abyssinia: League Collapse",
             "dateChip": "1931–1936",
             "lessonIndex": 7,
             "stageIndex": 0,
             "searchTerm": "Mukden Incident",
-            "q2Chain": "The Mukden Incident & → The Lytton Report & → Mussolini’s Invasion of",
+            "q2Chain": "Mukden & Lytton Report → Abyssinia 1935 → Hoare-Laval & League Failure",
             "gloss": "The Abyssinian Crisis and collapse of the League, 1935–1936: Mussolini’s invasion of Abyssinia 1935, Haile Selassie’s appeal, and failure to close the Suez Canal or ban oil; The Hoare-Laval Pact December 1935, Rome-Berlin Axis 1936, and why the League failed as a peacekeeping body",
             "children": [
               {
                 "id": "kt2_4_s1",
                 "tier": 3,
-                "label": "The Mukden Incident & Japanese Invasion",
+                "label": "Mukden Incident, Manchuria & Lytton Report",
                 "dateChip": "Sep 1931–Feb 1932",
                 "lessonIndex": 7,
                 "stageIndex": 0,
@@ -1386,7 +1386,7 @@
                     "id": "kt2_4_s1_c1",
                     "tier": 4,
                     "tag": "Essay",
-                    "label": "Mukden Incident → Japanese invasion of",
+                    "label": "Mukden Incident 1931 → Manchuria invaded",
                     "lessonIndex": 7,
                     "stageIndex": 0,
                     "searchTerm": "Mukden Incident",
@@ -1395,20 +1395,20 @@
                       {
                         "id": "kt2_4_s1_c1_t1",
                         "tier": 5,
-                        "label": "Mukden Incident: Mukden Incident",
+                        "label": "Japan staged Mukden blast to seize Manchuria",
                         "lessonIndex": 7,
                         "stageIndex": 0,
                         "searchTerm": "Mukden Incident",
-                        "gloss": "Mukden Incident: Mukden Incident"
+                        "gloss": "Mukden Incident (1931) staged a railway blast to seize Chinese Manchuria."
                       },
                       {
                         "id": "kt2_4_s1_c1_t2",
                         "tier": 5,
-                        "label": "Japanese invasion of Manchuria: Presented",
+                        "label": "Tested League against a great Council power",
                         "lessonIndex": 7,
                         "stageIndex": 0,
                         "searchTerm": "Japanese invasion of Manchuria",
-                        "gloss": "Japanese invasion of Manchuria: Presented"
+                        "gloss": "Presented the League with its first major test against a permanent Council member committing barefaced conquest."
                       }
                     ]
                   },
@@ -1425,20 +1425,20 @@
                       {
                         "id": "kt2_4_s1_c2_t1",
                         "tier": 5,
-                        "label": "Lytton Report: Lytton Report",
+                        "label": "Lytton Report took a year with zero sanctions",
                         "lessonIndex": 7,
                         "stageIndex": 1,
                         "searchTerm": "Lytton Report",
-                        "gloss": "Lytton Report: Lytton Report"
+                        "gloss": "Lytton Report arrived a full year late in 1932 with zero sanctions attached, and Japan quit in 1933."
                       },
                       {
                         "id": "kt2_4_s1_c2_t2",
                         "tier": 5,
-                        "label": "12-month delay: Proved to watching European",
+                        "label": "Showed dictators Geneva could not halt force",
                         "lessonIndex": 7,
                         "stageIndex": 1,
                         "searchTerm": "Japan leaving the League",
-                        "gloss": "12-month delay: Proved to watching European"
+                        "gloss": "Proved to watching European dictators that Geneva moved slowly, refused sanctions, and could not stop conquest."
                       }
                     ]
                   }
@@ -1447,7 +1447,7 @@
               {
                 "id": "kt2_4_s2",
                 "tier": 3,
-                "label": "Mussolini’s Invasion of Abyssinia &",
+                "label": "Mussolini’s Invasion of Abyssinia & Collapse",
                 "dateChip": "Oct 1935–Jun 1936",
                 "lessonIndex": 7,
                 "stageIndex": 2,
@@ -1458,7 +1458,7 @@
                     "id": "kt2_4_s2_c1",
                     "tier": 4,
                     "tag": "Utility",
-                    "label": "Mussolini → invasion of Abyssinia",
+                    "label": "Mussolini 1935 → invasion of Abyssinia",
                     "lessonIndex": 7,
                     "stageIndex": 2,
                     "searchTerm": "Mussolini",
@@ -1467,20 +1467,20 @@
                       {
                         "id": "kt2_4_s2_c1_t1",
                         "tier": 5,
-                        "label": "Mussolini: October 1935 Invasion of",
+                        "label": "Italy invaded Abyssinia 1935 with poison gas",
                         "lessonIndex": 7,
                         "stageIndex": 2,
                         "searchTerm": "Mussolini",
-                        "gloss": "Mussolini: October 1935 Invasion of"
+                        "gloss": "October 1935 invasion of Abyssinia tested the League right on Europe’s doorstep."
                       },
                       {
                         "id": "kt2_4_s2_c1_t2",
                         "tier": 5,
-                        "label": "invasion of Abyssinia: Removed every",
+                        "label": "Stripped away Britain & France’s Asia excuses",
                         "lessonIndex": 7,
                         "stageIndex": 2,
                         "searchTerm": "invasion of Abyssinia",
-                        "gloss": "invasion of Abyssinia: Removed every"
+                        "gloss": "Removed every geographic excuse Britain and France had used in distant Manchuria."
                       }
                     ]
                   },
@@ -1488,7 +1488,7 @@
                     "id": "kt2_4_s2_c2",
                     "tier": 4,
                     "tag": "Account",
-                    "label": "The Hoare-Laval Pact & Birth of the",
+                    "label": "The Hoare-Laval Pact & Rome-Berlin Axis",
                     "lessonIndex": 7,
                     "stageIndex": 3,
                     "searchTerm": "Hoare-Laval Pact",
@@ -1497,20 +1497,20 @@
                       {
                         "id": "kt2_4_s2_c2_t1",
                         "tier": 5,
-                        "label": "Hoare-Laval Pact: Hoare-Laval Pact",
+                        "label": "Hoare-Laval secretly offered Italy 2/3 of land",
                         "lessonIndex": 7,
                         "stageIndex": 3,
                         "searchTerm": "Hoare-Laval Pact",
-                        "gloss": "Hoare-Laval Pact: Hoare-Laval Pact"
+                        "gloss": "Hoare-Laval Pact secretly offered Mussolini two-thirds of Abyssinia behind the League’s back."
                       },
                       {
                         "id": "kt2_4_s2_c2_t2",
                         "tier": 5,
-                        "label": "secret betrayal: Exposed Anglo-French",
+                        "label": "Exposed hypocrisy; drove Italy to Hitler 1936",
                         "lessonIndex": 7,
                         "stageIndex": 3,
                         "searchTerm": "Rome-Berlin Axis",
-                        "gloss": "secret betrayal: Exposed Anglo-French"
+                        "gloss": "Exposed Anglo-French hypocrisy to the entire world and still drove Mussolini straight into Hitler’s camp."
                       }
                     ]
                   },
@@ -1527,20 +1527,20 @@
                       {
                         "id": "kt2_4_s2_c3_t1",
                         "tier": 5,
-                        "label": "peacekeeping body: Death of Collective",
+                        "label": "Missing US, no army & self-interest killed it",
                         "lessonIndex": 7,
                         "stageIndex": 4,
                         "searchTerm": "peacekeeping body",
-                        "gloss": "peacekeeping body: Death of Collective"
+                        "gloss": "Missing great powers, zero army, Depression, and Anglo-French self-interest killed collective security."
                       },
                       {
                         "id": "kt2_4_s2_c3_t2",
                         "tier": 5,
-                        "label": "self-interest: Ended the era of collective",
+                        "label": "Ended League peace; opened road to Appeasement",
                         "lessonIndex": 7,
                         "stageIndex": 4,
                         "searchTerm": "peacekeeping body",
-                        "gloss": "self-interest: Ended the era of collective"
+                        "gloss": "Ended the era of collective security and cleared the road directly toward Appeasement and World War II."
                       }
                     ]
                   }
@@ -1567,18 +1567,18 @@
             "id": "kt3_1",
             "code": "3.1",
             "tier": 2,
-            "label": "1 Hitler’s foreign policy aims and",
+            "label": "1 Hitler’s Aims & Early Challenges 1933–36",
             "dateChip": "1933–1936",
             "lessonIndex": 8,
             "stageIndex": 0,
             "searchTerm": "Lebensraum",
-            "q2Chain": "Hitler’s Foreign Policy → Leaving Disarmament → The Saar Plebiscite &",
+            "q2Chain": "Hitler’s Four Aims → Disarmament & Dollfuss → Saar, Rearmament & Rhineland",
             "gloss": "Hitler’s foreign policy aims and early challenges, 1933–1936: Hitler’s aims: overturning Versailles, Lebensraum, Grossdeutschland, and destroying Communism; German rearmament, leaving the Disarmament Conference 1933, the Dollfuss Affair 1934, Saar Plebiscite 1935, and Anglo-German Naval Agreement 1935; Remilitarisation of the Rhineland March 1936 and Allied inaction",
             "children": [
               {
                 "id": "kt3_1_s1",
                 "tier": 3,
-                "label": "Hitler’s Foreign Policy Aims in Mein",
+                "label": "Hitler’s Aims, Disarmament & Dollfuss Affair",
                 "dateChip": "1933",
                 "lessonIndex": 8,
                 "stageIndex": 0,
@@ -1589,7 +1589,7 @@
                     "id": "kt3_1_s1_c1",
                     "tier": 4,
                     "tag": "Source",
-                    "label": "overturning Versailles → Lebensraum",
+                    "label": "Overturning Versailles → eastern Lebensraum",
                     "lessonIndex": 8,
                     "stageIndex": 0,
                     "searchTerm": "overturning Versailles",
@@ -1598,20 +1598,20 @@
                       {
                         "id": "kt3_1_s1_c1_t1",
                         "tier": 5,
-                        "label": "overturning Versailles: Four Interlocking",
+                        "label": "Aims: smash Versailles, Communism & unite Volk",
                         "lessonIndex": 8,
                         "stageIndex": 0,
                         "searchTerm": "overturning Versailles",
-                        "gloss": "overturning Versailles: Four Interlocking"
+                        "gloss": "Four interlocking goals aimed to smash Versailles, unite German speakers, and destroy Communism."
                       },
                       {
                         "id": "kt3_1_s1_c1_t2",
                         "tier": 5,
-                        "label": "Lebensraum: Put Nazi Germany on a direct",
+                        "label": "Lebensraum put Germany on collision course",
                         "lessonIndex": 8,
                         "stageIndex": 0,
                         "searchTerm": "Grossdeutschland",
-                        "gloss": "Lebensraum: Put Nazi Germany on a direct"
+                        "gloss": "Put Nazi Germany on a direct collision course with the 1919 peace settlement and the Soviet Union."
                       }
                     ]
                   },
@@ -1619,7 +1619,7 @@
                     "id": "kt3_1_s1_c2",
                     "tier": 4,
                     "tag": "Utility",
-                    "label": "Leaving Disarmament Talks & the Dollfuss",
+                    "label": "Leaving Disarmament & the Dollfuss Affair",
                     "lessonIndex": 8,
                     "stageIndex": 1,
                     "searchTerm": "Disarmament Conference",
@@ -1628,20 +1628,20 @@
                       {
                         "id": "kt3_1_s1_c2_t1",
                         "tier": 5,
-                        "label": "Disarmament Conference: Dollfuss Affair",
+                        "label": "Quit Geneva 1933; Mussolini blocked 1934 coup",
                         "lessonIndex": 8,
                         "stageIndex": 1,
                         "searchTerm": "Disarmament Conference",
-                        "gloss": "Disarmament Conference: Dollfuss Affair"
+                        "gloss": "Dollfuss Affair (1934) forced Hitler to back down when Mussolini moved Italian troops to Austria’s border."
                       },
                       {
                         "id": "kt3_1_s1_c2_t2",
                         "tier": 5,
-                        "label": "Dollfuss Affair: Showed Hitler that firm",
+                        "label": "Force deterred Hitler; sought Italian ally",
                         "lessonIndex": 8,
                         "stageIndex": 1,
                         "searchTerm": "Dollfuss Affair",
-                        "gloss": "Dollfuss Affair: Showed Hitler that firm"
+                        "gloss": "Showed Hitler that firm resistance still stopped him—while convincing him he needed Italy as an ally."
                       }
                     ]
                   }
@@ -1650,7 +1650,7 @@
               {
                 "id": "kt3_1_s2",
                 "tier": 3,
-                "label": "The Saar Plebiscite & Open German",
+                "label": "Saar, Rearmament, Naval Pact & Rhineland",
                 "dateChip": "Jan–Mar 1935",
                 "lessonIndex": 8,
                 "stageIndex": 2,
@@ -1661,7 +1661,7 @@
                     "id": "kt3_1_s2_c1",
                     "tier": 4,
                     "tag": "Account",
-                    "label": "Saar Plebiscite → German rearmament",
+                    "label": "Saar Plebiscite 1935 → open German rearmament",
                     "lessonIndex": 8,
                     "stageIndex": 2,
                     "searchTerm": "Saar Plebiscite",
@@ -1670,20 +1670,20 @@
                       {
                         "id": "kt3_1_s2_c1_t1",
                         "tier": 5,
-                        "label": "Saar Plebiscite: 90% Saar Vote & March 1935",
+                        "label": "90% Saar vote & 1935 conscription broke 1919",
                         "lessonIndex": 8,
                         "stageIndex": 2,
                         "searchTerm": "Saar Plebiscite",
-                        "gloss": "Saar Plebiscite: 90% Saar Vote & March 1935"
+                        "gloss": "90% Saar vote (Jan 1935) and March 1935 conscription openly tore up Versailles’s army cap."
                       },
                       {
                         "id": "kt3_1_s2_c1_t2",
                         "tier": 5,
-                        "label": "German rearmament: Handed Hitler huge",
+                        "label": "Boosted Nazi prestige; shattered 100k limit",
                         "lessonIndex": 8,
                         "stageIndex": 2,
                         "searchTerm": "German rearmament",
-                        "gloss": "German rearmament: Handed Hitler huge"
+                        "gloss": "Handed Hitler huge domestic prestige and shattered the 100,000-man Versailles ceiling in broad daylight."
                       }
                     ]
                   },
@@ -1691,7 +1691,7 @@
                     "id": "kt3_1_s2_c2",
                     "tier": 4,
                     "tag": "Essay",
-                    "label": "The Anglo-German Naval Agreement: Splitting",
+                    "label": "Anglo-German Naval Agreement Splits Allies",
                     "lessonIndex": 8,
                     "stageIndex": 3,
                     "searchTerm": "Anglo-German Naval Agreement",
@@ -1700,20 +1700,20 @@
                       {
                         "id": "kt3_1_s2_c2_t1",
                         "tier": 5,
-                        "label": "Anglo-German Naval Agreement: Anglo-German",
+                        "label": "1935 Naval Pact allowed 35% of Royal Navy",
                         "lessonIndex": 8,
                         "stageIndex": 3,
                         "searchTerm": "Anglo-German Naval Agreement",
-                        "gloss": "Anglo-German Naval Agreement: Anglo-German"
+                        "gloss": "Anglo-German Naval Agreement (June 1935) legally allowed Germany 35% of Britain’s fleet."
                       },
                       {
                         "id": "kt3_1_s2_c2_t2",
                         "tier": 5,
-                        "label": "35% Royal Navy: Broke the Stresa Front",
+                        "label": "Wrecked Stresa Front via private UK breach",
                         "lessonIndex": 8,
                         "stageIndex": 3,
                         "searchTerm": "Anglo-German Naval Agreement",
-                        "gloss": "35% Royal Navy: Broke the Stresa Front"
+                        "gloss": "Broke the Stresa Front apart and showed Britain was willing to bypass Versailles privately."
                       }
                     ]
                   },
@@ -1721,7 +1721,7 @@
                     "id": "kt3_1_s2_c3",
                     "tier": 4,
                     "tag": "Source",
-                    "label": "Remilitarisation of the Rhineland & Allied",
+                    "label": "Remilitarisation of the Rhineland (Mar 1936)",
                     "lessonIndex": 8,
                     "stageIndex": 4,
                     "searchTerm": "Remilitarisation of the Rhineland",
@@ -1730,20 +1730,20 @@
                       {
                         "id": "kt3_1_s2_c3_t1",
                         "tier": 5,
-                        "label": "Remilitarisation of the Rhineland: March",
+                        "label": "22,000 troops marched into Rhineland unopposed",
                         "lessonIndex": 8,
                         "stageIndex": 4,
                         "searchTerm": "Remilitarisation of the Rhineland",
-                        "gloss": "Remilitarisation of the Rhineland: March"
+                        "gloss": "March 1936 Rhineland gamble succeeded completely because Britain and France took no military action."
                       },
                       {
                         "id": "kt3_1_s2_c3_t2",
                         "tier": 5,
-                        "label": "Allied inaction: Handed Hitler Germany’s",
+                        "label": "Gave Hitler west shield; proved Allies weak",
                         "lessonIndex": 8,
                         "stageIndex": 4,
                         "searchTerm": "Allied inaction",
-                        "gloss": "Allied inaction: Handed Hitler Germany’s"
+                        "gloss": "Handed Hitler Germany’s western shield and convinced him Britain and France lacked the nerve to fight."
                       }
                     ]
                   }
@@ -1755,18 +1755,18 @@
             "id": "kt3_2",
             "code": "3.2",
             "tier": 2,
-            "label": "2 Alliances, the Spanish Civil War",
+            "label": "2 Alliances, Spanish Civil War & Anschluss",
             "dateChip": "1936–1938",
             "lessonIndex": 9,
             "stageIndex": 0,
             "searchTerm": "Spanish Civil War",
-            "q2Chain": "The Spanish Civil War & → The Rome-Berlin Axis & → Pressure on Schuschnigg",
+            "q2Chain": "Spanish Civil War & Guernica → Axis & Anti-Comintern → Anschluss 1938",
             "gloss": "Alliances, the Spanish Civil War, and Anschluss, 1936–1938: Spanish Civil War Guernica, Rome-Berlin Axis, and Anti-Comintern Pact 1936–37; Anschluss with Austria March 1938: Schuschnigg, plebiscite, and British/French reactions",
             "children": [
               {
                 "id": "kt3_2_s1",
                 "tier": 3,
-                "label": "The Spanish Civil War & the Bombing of",
+                "label": "Spanish Civil War, Guernica & Axis Alliances",
                 "dateChip": "1936–1939",
                 "lessonIndex": 9,
                 "stageIndex": 0,
@@ -1777,7 +1777,7 @@
                     "id": "kt3_2_s1_c1",
                     "tier": 4,
                     "tag": "Utility",
-                    "label": "Spanish Civil War → Guernica",
+                    "label": "Spanish Civil War → bombing of Guernica",
                     "lessonIndex": 9,
                     "stageIndex": 0,
                     "searchTerm": "Spanish Civil War",
@@ -1786,20 +1786,20 @@
                       {
                         "id": "kt3_2_s1_c1_t1",
                         "tier": 5,
-                        "label": "Spanish Civil War: Bombing of Guernica",
+                        "label": "Luftwaffe tested Blitzkrieg bombing Guernica",
                         "lessonIndex": 9,
                         "stageIndex": 0,
                         "searchTerm": "Spanish Civil War",
-                        "gloss": "Spanish Civil War: Bombing of Guernica"
+                        "gloss": "Bombing of Guernica (April 1937) terrified Europe with Luftwaffe Blitzkrieg air power."
                       },
                       {
                         "id": "kt3_2_s1_c1_t2",
                         "tier": 5,
-                        "label": "Guernica: Gave Hitler combat practice and",
+                        "label": "Gave Hitler combat practice; scared voters",
                         "lessonIndex": 9,
                         "stageIndex": 0,
                         "searchTerm": "Guernica",
-                        "gloss": "Guernica: Gave Hitler combat practice and"
+                        "gloss": "Gave Hitler combat practice and terrified British and French voters about future air raids."
                       }
                     ]
                   },
@@ -1816,20 +1816,20 @@
                       {
                         "id": "kt3_2_s1_c2_t1",
                         "tier": 5,
-                        "label": "Rome-Berlin Axis: Rome-Berlin Axis &",
+                        "label": "Axis & Anti-Comintern Pact united 3 regimes",
                         "lessonIndex": 9,
                         "stageIndex": 1,
                         "searchTerm": "Rome-Berlin Axis",
-                        "gloss": "Rome-Berlin Axis: Rome-Berlin Axis &"
+                        "gloss": "Rome-Berlin Axis (1936) and Anti-Comintern Pact (1936–37) united Germany, Italy, and Japan."
                       },
                       {
                         "id": "kt3_2_s1_c2_t2",
                         "tier": 5,
-                        "label": "Anti-Comintern Pact: Cleared Italy out of",
+                        "label": "Ended Italy’s Austrian shield; stretched UK",
                         "lessonIndex": 9,
                         "stageIndex": 1,
                         "searchTerm": "Anti-Comintern Pact",
-                        "gloss": "Anti-Comintern Pact: Cleared Italy out of"
+                        "gloss": "Cleared Italy out of Austria’s defence and confronted Britain with three enemies across Europe and Asia."
                       }
                     ]
                   }
@@ -1838,7 +1838,7 @@
               {
                 "id": "kt3_2_s2",
                 "tier": 3,
-                "label": "Pressure on Schuschnigg & the Rigged",
+                "label": "Schuschnigg & the 1938 Anschluss With Austria",
                 "dateChip": "Feb–Mar 1938",
                 "lessonIndex": 9,
                 "stageIndex": 2,
@@ -1849,7 +1849,7 @@
                     "id": "kt3_2_s2_c1",
                     "tier": 4,
                     "tag": "Essay",
-                    "label": "Schuschnigg → Austrian Nazis",
+                    "label": "Schuschnigg’s poll → Nazi invasion threat",
                     "lessonIndex": 9,
                     "stageIndex": 2,
                     "searchTerm": "Schuschnigg",
@@ -1858,20 +1858,20 @@
                       {
                         "id": "kt3_2_s2_c1_t1",
                         "tier": 5,
-                        "label": "Schuschnigg: Schuschnigg’s Independence",
+                        "label": "Schuschnigg called poll; Hitler threatened war",
                         "lessonIndex": 9,
                         "stageIndex": 2,
                         "searchTerm": "Schuschnigg",
-                        "gloss": "Schuschnigg: Schuschnigg’s Independence"
+                        "gloss": "Schuschnigg’s March 1938 independence plebiscite provoked Hitler’s immediate invasion threat."
                       },
                       {
                         "id": "kt3_2_s2_c1_t2",
                         "tier": 5,
-                        "label": "Austrian Nazis: Exposed how Hitler used",
+                        "label": "Used local Nazis and bullying to topple state",
                         "lessonIndex": 9,
                         "stageIndex": 2,
                         "searchTerm": "plebiscite",
-                        "gloss": "Austrian Nazis: Exposed how Hitler used"
+                        "gloss": "Exposed how Hitler used local Nazi agitation and threats of invasion to topple neighbouring governments."
                       }
                     ]
                   },
@@ -1879,7 +1879,7 @@
                     "id": "kt3_2_s2_c2",
                     "tier": 4,
                     "tag": "Source",
-                    "label": "Anschluss with Austria & British/French",
+                    "label": "Anschluss With Austria & Allied Inaction",
                     "lessonIndex": 9,
                     "stageIndex": 3,
                     "searchTerm": "Anschluss with Austria",
@@ -1888,20 +1888,20 @@
                       {
                         "id": "kt3_2_s2_c2_t1",
                         "tier": 5,
-                        "label": "Anschluss with Austria: Anschluss",
+                        "label": "99.7% rigged poll sealed Anschluss by terror",
                         "lessonIndex": 9,
                         "stageIndex": 3,
                         "searchTerm": "Anschluss with Austria",
-                        "gloss": "Anschluss with Austria: Anschluss"
+                        "gloss": "Anschluss absorbed Austria in March 1938 under SS terror and silent Britain and France."
                       },
                       {
                         "id": "kt3_2_s2_c2_t2",
                         "tier": 5,
-                        "label": "rigged 99.7% plebiscite: Handed Hitler",
+                        "label": "Gave Hitler gold, troops and surrounded Czechs",
                         "lessonIndex": 9,
                         "stageIndex": 3,
                         "searchTerm": "British/French reactions",
-                        "gloss": "rigged 99.7% plebiscite: Handed Hitler"
+                        "gloss": "Handed Hitler Austria’s gold, iron, and 100,000 soldiers while surrounding Czechoslovakia on three sides."
                       }
                     ]
                   },
@@ -1909,7 +1909,7 @@
                     "id": "kt3_2_s2_c3",
                     "tier": 4,
                     "tag": "Utility",
-                    "label": "Czechoslovakia Surrounded: Rise of the",
+                    "label": "Czechoslovakia Surrounded: Sudeten Target",
                     "lessonIndex": 9,
                     "stageIndex": 4,
                     "searchTerm": "Sudetenland Crisis",
@@ -1918,20 +1918,20 @@
                       {
                         "id": "kt3_2_s2_c3_t1",
                         "tier": 5,
-                        "label": "Sudetenland Crisis: Sudeten German Unrest",
+                        "label": "Three million Germans lived in Sudetenland",
                         "lessonIndex": 9,
                         "stageIndex": 4,
                         "searchTerm": "Sudetenland Crisis",
-                        "gloss": "Sudetenland Crisis: Sudeten German Unrest"
+                        "gloss": "Sudeten German unrest was engineered to break democratic Czechoslovakia and seize Škoda arms works."
                       },
                       {
                         "id": "kt3_2_s2_c3_t2",
                         "tier": 5,
-                        "label": "3 million Germans: Set the stage for the",
+                        "label": "Set stage for the September 1938 Munich crisis",
                         "lessonIndex": 9,
                         "stageIndex": 4,
                         "searchTerm": "Sudetenland Crisis",
-                        "gloss": "3 million Germans: Set the stage for the"
+                        "gloss": "Set the stage for the dramatic September 1938 confrontation at Munich."
                       }
                     ]
                   }
@@ -1943,18 +1943,18 @@
             "id": "kt3_3",
             "code": "3.3",
             "tier": 2,
-            "label": "3 The Sudeten Crisis, Munich",
+            "label": "3 Sudetenland, Munich & Appeasement 1938–39",
             "dateChip": "1938–Mar 1939",
             "lessonIndex": 10,
             "stageIndex": 0,
             "searchTerm": "Appeasement",
-            "q2Chain": "Neville Chamberlain & → Critics of Appeasement → The Sudetenland Crisis",
+            "q2Chain": "Appeasement Debate → Munich Conference 1938 → Prague 1939 Ends Appeasement",
             "gloss": "The Sudeten Crisis, Munich Agreement, and Appeasement, 1938: Neville Chamberlain’s policy of Appeasement: arguments for and against; The Sudetenland Crisis, Munich Conference September 1938, and exclusion of Czechoslovakia and the USSR; Occupation of the rest of Czechoslovakia March 1939 and the end of Appeasement",
             "children": [
               {
                 "id": "kt3_3_s1",
                 "tier": 3,
-                "label": "Neville Chamberlain & Arguments For",
+                "label": "Chamberlain’s Appeasement & Its Critics",
                 "dateChip": "1937–1938",
                 "lessonIndex": 10,
                 "stageIndex": 0,
@@ -1965,7 +1965,7 @@
                     "id": "kt3_3_s1_c1",
                     "tier": 4,
                     "tag": "Account",
-                    "label": "Neville Chamberlain → Appeasement",
+                    "label": "Neville Chamberlain → Appeasement strategy",
                     "lessonIndex": 10,
                     "stageIndex": 0,
                     "searchTerm": "Neville Chamberlain",
@@ -1974,20 +1974,20 @@
                       {
                         "id": "kt3_3_s1_c1_t1",
                         "tier": 5,
-                        "label": "Neville Chamberlain: Appeasement Strategy",
+                        "label": "Appeasement bought time for radar & Spitfires",
                         "lessonIndex": 10,
                         "stageIndex": 0,
                         "searchTerm": "Neville Chamberlain",
-                        "gloss": "Neville Chamberlain: Appeasement Strategy"
+                        "gloss": "Appeasement strategy traded concessions to buy rearmament time and avoid WWI-style slaughter."
                       },
                       {
                         "id": "kt3_3_s1_c1_t2",
                         "tier": 5,
-                        "label": "Appeasement: Reflected sincere",
+                        "label": "Reflected wide British hope to avert war",
                         "lessonIndex": 10,
                         "stageIndex": 0,
                         "searchTerm": "Appeasement",
-                        "gloss": "Appeasement: Reflected sincere"
+                        "gloss": "Reflected sincere, widely supported British hopes that reasonable concessions could avert another world war."
                       }
                     ]
                   },
@@ -1995,7 +1995,7 @@
                     "id": "kt3_3_s1_c2",
                     "tier": 4,
                     "tag": "Essay",
-                    "label": "Critics of Appeasement: Churchill, Rathbone &",
+                    "label": "Critics of Appeasement: Churchill & Rathbone",
                     "lessonIndex": 10,
                     "stageIndex": 1,
                     "searchTerm": "Winston Churchill",
@@ -2004,20 +2004,20 @@
                       {
                         "id": "kt3_3_s1_c2_t1",
                         "tier": 5,
-                        "label": "Winston Churchill: Anti-Appeasement Warnings",
+                        "label": "Churchill & Rathbone warned concessions failed",
                         "lessonIndex": 10,
                         "stageIndex": 1,
                         "searchTerm": "Critics of Appeasement: Churchill, Rathbone & Moral Danger",
-                        "gloss": "Winston Churchill: Anti-Appeasement Warnings"
+                        "gloss": "Anti-appeasement warnings argued Hitler’s appetite only grew with every concession."
                       },
                       {
                         "id": "kt3_3_s1_c2_t2",
                         "tier": 5,
-                        "label": "Eleanor Rathbone: Exposed the central flaw",
+                        "label": "Exposed danger of trusting Hitler’s promises",
                         "lessonIndex": 10,
                         "stageIndex": 1,
                         "searchTerm": "Critics of Appeasement: Churchill, Rathbone & Moral Danger",
-                        "gloss": "Eleanor Rathbone: Exposed the central flaw"
+                        "gloss": "Exposed the central flaw of trusting a dictator whose aims in Mein Kampf went far beyond Versailles."
                       }
                     ]
                   }
@@ -2026,7 +2026,7 @@
               {
                 "id": "kt3_3_s2",
                 "tier": 3,
-                "label": "The Sudetenland Crisis & the Munich",
+                "label": "The Sudetenland Crisis, Munich & Prague 1939",
                 "dateChip": "Sep 1938",
                 "lessonIndex": 10,
                 "stageIndex": 2,
@@ -2037,7 +2037,7 @@
                     "id": "kt3_3_s2_c1",
                     "tier": 4,
                     "tag": "Source",
-                    "label": "Sudetenland Crisis → Munich Conference",
+                    "label": "Sudetenland Crisis → Munich Agreement 1938",
                     "lessonIndex": 10,
                     "stageIndex": 2,
                     "searchTerm": "Sudetenland Crisis",
@@ -2046,20 +2046,20 @@
                       {
                         "id": "kt3_3_s2_c1_t1",
                         "tier": 5,
-                        "label": "Sudetenland Crisis: Munich Conference",
+                        "label": "Munich (Sept 1938) ceded Sudetenland to Hitler",
                         "lessonIndex": 10,
                         "stageIndex": 2,
                         "searchTerm": "Sudetenland Crisis",
-                        "gloss": "Sudetenland Crisis: Munich Conference"
+                        "gloss": "Munich Conference (September 1938) handed the Sudetenland to Germany to save peace."
                       },
                       {
                         "id": "kt3_3_s2_c1_t2",
                         "tier": 5,
-                        "label": "Munich Conference: Prevented war in autumn",
+                        "label": "Averted war only by carving up a democracy",
                         "lessonIndex": 10,
                         "stageIndex": 2,
                         "searchTerm": "Munich Conference",
-                        "gloss": "Munich Conference: Prevented war in autumn"
+                        "gloss": "Prevented war in autumn 1938—but only by carving up a sovereign democracy behind closed doors."
                       }
                     ]
                   },
@@ -2076,20 +2076,20 @@
                       {
                         "id": "kt3_3_s2_c2_t1",
                         "tier": 5,
-                        "label": "exclusion of Czechoslovakia: Exclusion of",
+                        "label": "Prague lost forts; Stalin felt West betrayed",
                         "lessonIndex": 10,
                         "stageIndex": 3,
                         "searchTerm": "exclusion of Czechoslovakia",
-                        "gloss": "exclusion of Czechoslovakia: Exclusion of"
+                        "gloss": "Exclusion of Prague and Moscow crippled Czech defences and convinced Stalin Britain was untrustworthy."
                       },
                       {
                         "id": "kt3_3_s2_c2_t2",
                         "tier": 5,
-                        "label": "USSR: Shattered the last chance of a united",
+                        "label": "Shattered last hope of West–Soviet front",
                         "lessonIndex": 10,
                         "stageIndex": 3,
                         "searchTerm": "USSR",
-                        "gloss": "USSR: Shattered the last chance of a united"
+                        "gloss": "Shattered the last chance of a united West-Soviet front against Nazi Germany."
                       }
                     ]
                   },
@@ -2106,20 +2106,20 @@
                       {
                         "id": "kt3_3_s2_c3_t1",
                         "tier": 5,
-                        "label": "occupation of the rest of Czechoslovakia",
+                        "label": "March 1939 Prague invasion broke Munich pact",
                         "lessonIndex": 10,
                         "stageIndex": 4,
                         "searchTerm": "occupation",
-                        "gloss": "occupation of the rest of Czechoslovakia"
+                        "gloss": "March 1939 invasion of Prague proved Hitler sought European domination, not Versailles justice."
                       },
                       {
                         "id": "kt3_3_s2_c3_t2",
                         "tier": 5,
-                        "label": "end of Appeasement: Shattered every",
+                        "label": "Ended Appeasement; Britain guaranteed Poland",
                         "lessonIndex": 10,
                         "stageIndex": 4,
                         "searchTerm": "Czechoslovakia",
-                        "gloss": "end of Appeasement: Shattered every"
+                        "gloss": "Shattered every remaining excuse for trusting Hitler and forced Britain to guarantee Poland."
                       }
                     ]
                   }
@@ -2131,18 +2131,18 @@
             "id": "kt3_4",
             "code": "3.4",
             "tier": 2,
-            "label": "4 The Nazi-Soviet Pact and the",
+            "label": "4 Nazi-Soviet Pact & Outbreak of War 1939",
             "dateChip": "Mar–Sep 1939",
             "lessonIndex": 11,
             "stageIndex": 0,
             "searchTerm": "Polish Guarantee",
-            "q2Chain": "The Polish Guarantee & → The Nazi-Soviet Pact → The Invasion of Poland",
+            "q2Chain": "Polish Guarantee & Talks → Nazi-Soviet Pact → Invasion & War Declarations",
             "gloss": "The Nazi-Soviet Pact and the outbreak of war, August–September 1939: British and French guarantee to Poland and breakdown of Anglo-French-Soviet talks; The Nazi-Soviet Pact August 1939: motives of Stalin and Hitler and secret Polish partition; Invasion of Poland 1 September 1939 and British/French declarations of war 3 September 1939",
             "children": [
               {
                 "id": "kt3_4_s1",
                 "tier": 3,
-                "label": "The Polish Guarantee & Breakdown of",
+                "label": "Polish Guarantee, Failed Talks & Soviet Pact",
                 "dateChip": "Mar–Aug 1939",
                 "lessonIndex": 11,
                 "stageIndex": 0,
@@ -2153,7 +2153,7 @@
                     "id": "kt3_4_s1_c1",
                     "tier": 4,
                     "tag": "Essay",
-                    "label": "British and French guarantee to Poland →",
+                    "label": "Polish guarantee → Moscow talks collapse",
                     "lessonIndex": 11,
                     "stageIndex": 0,
                     "searchTerm": "British and French guarantee to Poland",
@@ -2162,20 +2162,20 @@
                       {
                         "id": "kt3_4_s1_c1_t1",
                         "tier": 5,
-                        "label": "British and French guarantee to Poland",
+                        "label": "Anglo-French-Soviet talks collapsed in 1939",
                         "lessonIndex": 11,
                         "stageIndex": 0,
                         "searchTerm": "British and French guarantee to Poland",
-                        "gloss": "British and French guarantee to Poland"
+                        "gloss": "Breakdown of Anglo-French-Soviet talks over Polish access and distrust left Stalin open to Berlin."
                       },
                       {
                         "id": "kt3_4_s1_c1_t2",
                         "tier": 5,
-                        "label": "breakdown of Anglo-French-Soviet talks",
+                        "label": "Drew red line on Poland without Soviet ally",
                         "lessonIndex": 11,
                         "stageIndex": 0,
                         "searchTerm": "breakdown of Anglo-French-Soviet talks",
-                        "gloss": "breakdown of Anglo-French-Soviet talks"
+                        "gloss": "Drew a clear red line in Poland while failing to secure the one eastern ally capable of defending it."
                       }
                     ]
                   },
@@ -2183,7 +2183,7 @@
                     "id": "kt3_4_s1_c2",
                     "tier": 4,
                     "tag": "Source",
-                    "label": "The Nazi-Soviet Pact: Motives & Secret Polish",
+                    "label": "The Nazi-Soviet Pact & Secret Partition",
                     "lessonIndex": 11,
                     "stageIndex": 1,
                     "searchTerm": "Nazi-Soviet Pact",
@@ -2192,20 +2192,20 @@
                       {
                         "id": "kt3_4_s1_c2_t1",
                         "tier": 5,
-                        "label": "Nazi-Soviet Pact: Nazi-Soviet Pact",
+                        "label": "Aug 1939 pact secretly carved up Poland",
                         "lessonIndex": 11,
                         "stageIndex": 1,
                         "searchTerm": "Nazi-Soviet Pact",
-                        "gloss": "Nazi-Soviet Pact: Nazi-Soviet Pact"
+                        "gloss": "Nazi-Soviet Pact (23 August 1939) stunned the world with a secret plan to split Poland."
                       },
                       {
                         "id": "kt3_4_s1_c2_t2",
                         "tier": 5,
-                        "label": "motives of Stalin and Hitler: Removed",
+                        "label": "Freed Hitler from two-front war to attack",
                         "lessonIndex": 11,
                         "stageIndex": 1,
                         "searchTerm": "secret Polish partition",
-                        "gloss": "motives of Stalin and Hitler: Removed"
+                        "gloss": "Removed Hitler’s fear of a two-front war and made the invasion of Poland practically certain."
                       }
                     ]
                   }
@@ -2214,7 +2214,7 @@
               {
                 "id": "kt3_4_s2",
                 "tier": 3,
-                "label": "The Invasion of Poland Begins to",
+                "label": "Invasion of Poland & Outbreak of World War II",
                 "dateChip": "1 Sep 1939",
                 "lessonIndex": 11,
                 "stageIndex": 2,
@@ -2234,20 +2234,20 @@
                       {
                         "id": "kt3_4_s2_c1_t1",
                         "tier": 5,
-                        "label": "Invasion of Poland: Invasion of Poland",
+                        "label": "Germany invaded Poland on 1 September 1939",
                         "lessonIndex": 11,
                         "stageIndex": 2,
                         "searchTerm": "Invasion of Poland",
-                        "gloss": "Invasion of Poland: Invasion of Poland"
+                        "gloss": "Invasion of Poland on 1 September 1939 launched Blitzkrieg across Europe."
                       },
                       {
                         "id": "kt3_4_s2_c1_t2",
                         "tier": 5,
-                        "label": "Danzig & Westerplatte: Put Britain and",
+                        "label": "Tested Britain & France’s 1939 Polish pledge",
                         "lessonIndex": 11,
                         "stageIndex": 2,
                         "searchTerm": "Invasion of Poland",
-                        "gloss": "Danzig & Westerplatte: Put Britain and"
+                        "gloss": "Put Britain and France’s March 1939 guarantee to Poland to the ultimate test."
                       }
                     ]
                   },
@@ -2264,20 +2264,20 @@
                       {
                         "id": "kt3_4_s2_c2_t1",
                         "tier": 5,
-                        "label": "British/French declarations of war",
+                        "label": "Britain and France declared war on 3 Sept 1939",
                         "lessonIndex": 11,
                         "stageIndex": 3,
                         "searchTerm": "British/French declarations of war",
-                        "gloss": "British/French declarations of war"
+                        "gloss": "British and French declarations of war on 3 September 1939 began WWII in Europe."
                       },
                       {
                         "id": "kt3_4_s2_c2_t2",
                         "tier": 5,
-                        "label": "Hitler stunned: Shattered Hitler’s gamble",
+                        "label": "Shattered Hitler’s gamble of a short war",
                         "lessonIndex": 11,
                         "stageIndex": 3,
                         "searchTerm": "British/French declarations of war",
-                        "gloss": "Hitler stunned: Shattered Hitler’s gamble"
+                        "gloss": "Shattered Hitler’s gamble of a short local war and plunged Europe into six years of global conflict."
                       }
                     ]
                   },
@@ -2285,7 +2285,7 @@
                     "id": "kt3_4_s2_c3",
                     "tier": 4,
                     "tag": "Essay",
-                    "label": "Historical Responsibility for the Outbreak of",
+                    "label": "Historical Responsibility for World War II",
                     "lessonIndex": 11,
                     "stageIndex": 4,
                     "searchTerm": "responsibility for WWII",
@@ -2294,20 +2294,20 @@
                       {
                         "id": "kt3_4_s2_c3_t1",
                         "tier": 5,
-                        "label": "responsibility for WWII: Interlocking",
+                        "label": "1919, 1929 slump & Appeasement gave openings",
                         "lessonIndex": 11,
                         "stageIndex": 4,
                         "searchTerm": "Historical Responsibility for the Outbreak of War",
-                        "gloss": "responsibility for WWII: Interlocking"
+                        "gloss": "Interlocking responsibility linked 1919 roots, 1929 Depression, League collapse, and Appeasement."
                       },
                       {
                         "id": "kt3_4_s2_c3_t2",
                         "tier": 5,
-                        "label": "Hitler’s aggression: Unites all three Parts",
+                        "label": "Primary blame rests on Hitler’s expansionism",
                         "lessonIndex": 11,
                         "stageIndex": 4,
                         "searchTerm": "Historical Responsibility for the Outbreak of War",
-                        "gloss": "Hitler’s aggression: Unites all three Parts"
+                        "gloss": "Most historians place primary responsibility squarely on Adolf Hitler’s relentless expansionist aims."
                       }
                     ]
                   }

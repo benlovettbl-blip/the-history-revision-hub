@@ -33,12 +33,12 @@
             "id": "kt1_t1",
             "code": "1.1",
             "tier": 2,
-            "label": "Constraints on kingship: barons'",
+            "label": "1.1 Barons' Dissatisfaction with King John",
             "dateChip": "c1170–1381",
             "lessonIndex": 0,
             "stageIndex": 0,
             "searchTerm": "Feudal Kingship, King",
-            "q2Chain": "Feudalism & Kingship → Normandy & John’s Ru → Interdict & Bouvines",
+            "q2Chain": "Feudalism & Kingship → Normandy & John’s Rule → Interdict & Bouvines",
             "gloss": "Constraints on kingship: barons' dissatisfaction with King John: Constraints on kingship: the barons’ dissatisfaction with King John’s rule and its resolution.",
             "children": [
               {
@@ -55,7 +55,7 @@
                     "id": "kt1_t1_s1_c1",
                     "tier": 4,
                     "tag": "Q1 Utility",
-                    "label": "Feudal land oaths, serfdom, and the 1170",
+                    "label": "Feudal Oaths, Serfdom & Becket’s 1170 Murder",
                     "lessonIndex": 0,
                     "stageIndex": 0,
                     "searchTerm": "Crown, Barons & Becket",
@@ -64,20 +64,20 @@
                       {
                         "id": "kt1_t1_s1_c1_t1",
                         "tier": 5,
-                        "label": "Feudal land oaths, serfdom, and the 1170",
+                        "label": "Feudal oaths bound barons; serfs tied to land",
                         "lessonIndex": 0,
                         "stageIndex": 0,
                         "searchTerm": "Feudalism & Kingship",
-                        "gloss": "Medieval England ran on feudalism."
+                        "gloss": "Barons swore oaths to supply knights for land, while unpaid serfdom tied villeins to manors."
                       },
                       {
                         "id": "kt1_t1_s1_c1_t2",
                         "tier": 5,
-                        "label": "Under feudalism, Henry II faced limits in",
+                        "label": "1170 Becket murder proved kings faced limits",
                         "lessonIndex": 0,
                         "stageIndex": 0,
                         "searchTerm": "Crown, Barons & Beck",
-                        "gloss": "From around c1170, the monarch claimed every acre of land by right and"
+                        "gloss": "After knights murdered Archbishop Becket in 1170, public shock forced Henry II into public penance."
                       }
                     ]
                   }
@@ -97,7 +97,7 @@
                     "id": "kt1_t1_s2_c1",
                     "tier": 4,
                     "tag": "Q2 Significance",
-                    "label": "1204 loss of Normandy and eleven heavy",
+                    "label": "1204 Normandy Loss → Eleven Heavy Scutages",
                     "lessonIndex": 0,
                     "stageIndex": 1,
                     "searchTerm": "King John & Anglo-Norm",
@@ -106,20 +106,20 @@
                       {
                         "id": "kt1_t1_s2_c1_t1",
                         "tier": 5,
-                        "label": "1204 loss of Normandy and eleven heavy",
+                        "label": "1204 Normandy loss cost barons French estates",
                         "lessonIndex": 0,
                         "stageIndex": 1,
                         "searchTerm": "Normandy & John’s Ru",
-                        "gloss": "When John became king in 1199, barons already distrusted his loyalty to"
+                        "gloss": "Philip II overran Normandy, Anjou, and Maine in 1204, costing Anglo-Norman barons prized lands."
                       },
                       {
                         "id": "kt1_t1_s2_c1_t2",
                         "tier": 5,
-                        "label": "Military failure in Normandy 1204",
+                        "label": "John levied eleven scutages and took hostages",
                         "lessonIndex": 0,
                         "stageIndex": 1,
                         "searchTerm": "King John & Anglo-No",
-                        "gloss": "Within five years, Philip II of France overran Normandy, Anjou, and Maine"
+                        "gloss": "John demanded eleven steep scutage payments in sixteen years and starved rivals like the Braoses."
                       }
                     ]
                   }
@@ -139,7 +139,7 @@
                     "id": "kt1_t1_s3_c1",
                     "tier": 4,
                     "tag": "Q3 Compare",
-                    "label": "1208 Interdict, 1213 papal submission, and",
+                    "label": "1208 Interdict → 1213 Papal Vassal & Bouvines",
                     "lessonIndex": 0,
                     "stageIndex": 2,
                     "searchTerm": "Pope Innocent III &",
@@ -148,20 +148,20 @@
                       {
                         "id": "kt1_t1_s3_c1_t1",
                         "tier": 5,
-                        "label": "1208 Interdict, 1213 papal submission",
+                        "label": "1208 Interdict halted Church burials and Mass",
                         "lessonIndex": 0,
                         "stageIndex": 2,
                         "searchTerm": "Interdict & Bouvines",
-                        "gloss": "Quarrels with the Church widened John’s isolation."
+                        "gloss": "When John rejected Stephen Langton, Pope Innocent III placed England under a punishing 1208 Interdict."
                       },
                       {
                         "id": "kt1_t1_s3_c1_t2",
                         "tier": 5,
-                        "label": "Humiliation as a papal vassal 1213",
+                        "label": "1213 papal submission & 1214 Bouvines defeat",
                         "lessonIndex": 0,
                         "stageIndex": 2,
                         "searchTerm": "Pope Innocent III &",
-                        "gloss": "When John rejected Stephen Langton as Archbishop of Canterbury, Pope"
+                        "gloss": "John knelt to papal envoy Pandulf in 1213 before Philip II crushed his allies at Bouvines in 1214."
                       }
                     ]
                   }
@@ -173,12 +173,12 @@
             "id": "kt1_t2",
             "code": "1.2",
             "tier": 2,
-            "label": "Magna Carta: terms and short and long-term",
+            "label": "1.2 Magna Carta: Terms & Impact",
             "dateChip": "c1170–1381",
             "lessonIndex": 1,
             "stageIndex": 0,
             "searchTerm": "Magna Carta: Terms",
-            "q2Chain": "Terms of Magna Carta → Clause 61 & Exclusio → First Barons’ War",
+            "q2Chain": "Terms of Magna Carta → Clause 61 & Exclusion → First Barons’ War",
             "gloss": "Magna Carta: terms and short and long-term impact: Magna Carta, its terms and its short and long-term impact.",
             "children": [
               {
@@ -195,7 +195,7 @@
                     "id": "kt1_t2_s1_c1",
                     "tier": 4,
                     "tag": "Q2 Significance",
-                    "label": "63 clauses: Church liberty, £100 relief",
+                    "label": "63 Clauses: Church Liberty, Reliefs & Clause 39",
                     "lessonIndex": 1,
                     "stageIndex": 0,
                     "searchTerm": "John, Barons & Free",
@@ -204,20 +204,20 @@
                       {
                         "id": "kt1_t2_s1_c1_t1",
                         "tier": 5,
-                        "label": "63 clauses: Church liberty, £100 relief",
+                        "label": "63 clauses protected Church and capped reliefs",
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "searchTerm": "Terms of Magna Carta",
-                        "gloss": "Sealed in June 1215, Magna Carta contained sixty-three clauses written in"
+                        "gloss": "Magna Carta guaranteed English Church liberty, capped baronial reliefs at £100, and aided merchants."
                       },
                       {
                         "id": "kt1_t2_s1_c1_t2",
                         "tier": 5,
-                        "label": "Magna Carta’s terms protected Church",
+                        "label": "Clause 12 banned tax without baronial counsel",
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "searchTerm": "John, Barons & Free",
-                        "gloss": "The charter first guaranteed freedom for the English Church before turning"
+                        "gloss": "Clauses 12 and 39 banned arbitrary scutage without counsel and promised free men lawful trial."
                       }
                     ]
                   }
@@ -237,7 +237,7 @@
                     "id": "kt1_t2_s2_c1",
                     "tier": 4,
                     "tag": "Q3 Compare",
-                    "label": "Serfs excluded from Clause 39; Clause 61",
+                    "label": "Serfs Excluded from Clause 39; Clause 61 Force",
                     "lessonIndex": 1,
                     "stageIndex": 1,
                     "searchTerm": "25 Barons & Unfree Vil",
@@ -246,20 +246,20 @@
                       {
                         "id": "kt1_t2_s2_c1_t1",
                         "tier": 5,
-                        "label": "Serfs excluded from Clause 39; Clause 61",
+                        "label": "Clause 61 let 25 barons seize royal castles",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "Clause 61 & Exclusio",
-                        "gloss": "In truth, Magna Carta served a narrow social circle in 1215."
+                        "gloss": "Clause 61 empowered an elected council of twenty-five barons to seize royal castles if John broke promises."
                       },
                       {
                         "id": "kt1_t2_s2_c1_t2",
                         "tier": 5,
-                        "label": "Magna Carta left roughly 75% unfree serfs",
+                        "label": "Clause 39 excluded ~75% unfree rural serfs",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "25 Barons & Unfree V",
-                        "gloss": "Because Clause 39 explicitly protected only free men, roughly"
+                        "gloss": "Because Clause 39 protected only free men, roughly three-quarters of rural serfs gained no protection."
                       }
                     ]
                   }
@@ -279,7 +279,7 @@
                     "id": "kt1_t2_s3_c1",
                     "tier": 4,
                     "tag": "Q4 Factors",
-                    "label": "24 Aug 1215 papal annulment, Rochester",
+                    "label": "1215 Papal Annulment → First Barons’ War",
                     "lessonIndex": 1,
                     "stageIndex": 2,
                     "searchTerm": "Innocent III, John &",
@@ -288,20 +288,20 @@
                       {
                         "id": "kt1_t2_s3_c1_t1",
                         "tier": 5,
-                        "label": "24 Aug 1215 papal annulment, Rochester",
+                        "label": "24 Aug 1215 Pope annulled Magna Carta",
                         "lessonIndex": 1,
                         "stageIndex": 2,
                         "searchTerm": "First Barons’ War",
-                        "gloss": "Within weeks of Runnymede, King John sent secret envoys urging Pope"
+                        "gloss": "On 24 August 1215, Pope Innocent III declared Magna Carta null and void as forced upon John."
                       },
                       {
                         "id": "kt1_t2_s3_c1_t2",
                         "tier": 5,
-                        "label": "Papal annulment on 24 August 1215 ended",
+                        "label": "Rochester siege & Prince Louis 1216 invasion",
                         "lessonIndex": 1,
                         "stageIndex": 2,
                         "searchTerm": "Innocent III, John &",
-                        "gloss": "On 24 August 1215, Innocent issued a papal bull declaring Magna Carta null"
+                        "gloss": "John besieged Rochester while rebel barons invited French Prince Louis until John died in October 1216."
                       }
                     ]
                   }
@@ -313,12 +313,12 @@
             "id": "kt1_t3",
             "code": "1.3",
             "tier": 2,
-            "label": "The origins of parliament: Henry III, Simon",
+            "label": "1.3 Origins of Parliament: 1258–1265",
             "dateChip": "c1170–1381",
             "lessonIndex": 2,
             "stageIndex": 0,
             "searchTerm": "Henry III, Simon de",
-            "q2Chain": "Henry III & Baronial → Provisions of Oxford → Montfort Rules at Le",
+            "q2Chain": "Henry III & Baronial Anger → Provisions of Oxford → Montfort Rules at Lewes",
             "gloss": "The origins of parliament: Henry III, Simon de Montfort and 1265: The origins of parliament: issues between King Henry III and his barons; the role of Simon de Montfort; the Provisions of Oxford and the Parliament of 1265 and their short and long-term impact.",
             "children": [
               {
@@ -335,7 +335,7 @@
                     "id": "kt1_t3_s1_c1",
                     "tier": 4,
                     "tag": "Q3 Compare",
-                    "label": "French favourites, Sicily papal debt & 1258",
+                    "label": "French Favourites, Sicily Debt & 1258 Protest",
                     "lessonIndex": 2,
                     "stageIndex": 0,
                     "searchTerm": "Henry III & English",
@@ -344,20 +344,20 @@
                       {
                         "id": "kt1_t3_s1_c1_t1",
                         "tier": 5,
-                        "label": "French favourites, Sicily papal debt &",
+                        "label": "Henry III’s French favourites & Sicily debt",
                         "lessonIndex": 2,
                         "stageIndex": 0,
                         "searchTerm": "Henry III & Baronial",
-                        "gloss": "Although Henry III reissued Magna Carta in 1225, deep issues between King"
+                        "gloss": "Barons resented Henry III favouring French Poitevin in-laws and pledging huge taxes for Sicily."
                       },
                       {
                         "id": "kt1_t3_s1_c1_t2",
                         "tier": 5,
-                        "label": "Resentment at French Poitevin favourites",
+                        "label": "1258 armed barons demanded sweeping reform",
                         "lessonIndex": 2,
                         "stageIndex": 0,
                         "searchTerm": "Henry III & English",
-                        "gloss": "English lords resented Henry filling lucrative castles and bishoprics with"
+                        "gloss": "In April 1258, armed nobles marched into Westminster Hall and refused Henry’s tax without reform."
                       }
                     ]
                   }
@@ -377,7 +377,7 @@
                     "id": "kt1_t3_s2_c1",
                     "tier": 4,
                     "tag": "Q4 Factors",
-                    "label": "Council of Fifteen + three yearly",
+                    "label": "Council of Fifteen & Three Yearly Parliaments",
                     "lessonIndex": 2,
                     "stageIndex": 1,
                     "searchTerm": "Simon de Montfort &",
@@ -386,20 +386,20 @@
                       {
                         "id": "kt1_t3_s2_c1_t1",
                         "tier": 5,
-                        "label": "Council of Fifteen + three yearly",
+                        "label": "Council of Fifteen controlled royal ministers",
                         "lessonIndex": 2,
                         "stageIndex": 1,
                         "searchTerm": "Provisions of Oxford",
-                        "gloss": "Cornered, Henry III swore to obey the Provisions of Oxford in June 1258"
+                        "gloss": "The June 1258 Provisions of Oxford forced Henry III to govern via an elected baronial Council of Fifteen."
                       },
                       {
                         "id": "kt1_t3_s2_c1_t2",
                         "tier": 5,
-                        "label": "Going further than Magna Carta, the",
+                        "label": "Three yearly parliaments seated shire knights",
                         "lessonIndex": 2,
                         "stageIndex": 1,
                         "searchTerm": "Simon de Montfort &",
-                        "gloss": "Going far beyond Magna Carta, these provisions forced the king to govern"
+                        "gloss": "Going beyond Magna Carta, the Provisions ordered three yearly parliaments with county knights present."
                       }
                     ]
                   }
@@ -419,7 +419,7 @@
                     "id": "kt1_t3_s3_c1",
                     "tier": 4,
                     "tag": "Q1 Utility",
-                    "label": "Mise of Amiens sparks war; Montfort",
+                    "label": "Mise of Amiens → Montfort Victory at Lewes",
                     "lessonIndex": 2,
                     "stageIndex": 2,
                     "searchTerm": "Simon de Montfort &",
@@ -428,20 +428,20 @@
                       {
                         "id": "kt1_t3_s3_c1_t1",
                         "tier": 5,
-                        "label": "Mise of Amiens sparks war; Montfort",
+                        "label": "1263 Mise of Amiens sparked baronial war",
                         "lessonIndex": 2,
                         "stageIndex": 2,
                         "searchTerm": "Montfort Rules at Le",
-                        "gloss": "Civil war broke out in 1263 after French King Louis IX declared the"
+                        "gloss": "Civil war broke out in 1263 after French King Louis IX annulled the Provisions in the Mise of Amiens."
                       },
                       {
                         "id": "kt1_t3_s3_c1_t2",
                         "tier": 5,
-                        "label": "Capturing Henry III and Prince Edward at",
+                        "label": "Montfort captured Henry III & Edward at Lewes",
                         "lessonIndex": 2,
                         "stageIndex": 2,
                         "searchTerm": "Simon de Montfort &",
-                        "gloss": "Armed barons, London citizens, and Oxford students rallied behind Simon de"
+                        "gloss": "On 14 May 1264, Simon de Montfort defeated royal forces at Lewes and captured both Henry III and Edward."
                       }
                     ]
                   }
@@ -453,7 +453,7 @@
             "id": "kt1_t4",
             "code": "1.4",
             "tier": 2,
-            "label": "Medieval revolt and royal authority: the",
+            "label": "1.4 Medieval Revolt: The Peasants' Revolt",
             "dateChip": "c1170–1381",
             "lessonIndex": 3,
             "stageIndex": 0,
@@ -475,7 +475,7 @@
                     "id": "kt1_t4_s1_c1",
                     "tier": 4,
                     "tag": "Q4 Factors",
-                    "label": "Black Death kills ~40%; 1351 Statute locks",
+                    "label": "Black Death (40% Loss) → 1351 Wage Freeze",
                     "lessonIndex": 3,
                     "stageIndex": 0,
                     "searchTerm": "Surviving Workers &",
@@ -484,20 +484,20 @@
                       {
                         "id": "kt1_t4_s1_c1_t1",
                         "tier": 5,
-                        "label": "Black Death kills ~40%; 1351 Statute",
+                        "label": "1348 Black Death killed ~40% of population",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "Plague & Wage Freeze",
-                        "gloss": "Until 1348, unfree villeins endured rigid manor dues quietly because land"
+                        "gloss": "The Black Death killed roughly forty percent of England’s people, making surviving farm labour scarce."
                       },
                       {
                         "id": "kt1_t4_s1_c1_t2",
                         "tier": 5,
-                        "label": "After 40% mortality made labour scarce",
+                        "label": "1351 Statute of Labourers froze pre-1346 pay",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "Surviving Workers &",
-                        "gloss": "Then the Black Death killed roughly forty percent of England’s people"
+                        "gloss": "Landlords passed the 1351 Statute of Labourers to freeze wages at 1346 rates and punish pay rises."
                       }
                     ]
                   }
@@ -517,7 +517,7 @@
                     "id": "kt1_t4_s2_c1",
                     "tier": 4,
                     "tag": "Q1 Utility",
-                    "label": "1381 flat 1s Poll Tax + Ball’s preaching",
+                    "label": "1381 Poll Tax & John Ball’s Equality Sermons",
                     "lessonIndex": 3,
                     "stageIndex": 1,
                     "searchTerm": "John Ball, John of Gau",
@@ -526,20 +526,20 @@
                       {
                         "id": "kt1_t4_s2_c1_t1",
                         "tier": 5,
-                        "label": "1381 flat 1s Poll Tax + Ball’s preaching",
+                        "label": "1381 flat 1s Poll Tax hit poor villagers hard",
                         "lessonIndex": 3,
                         "stageIndex": 1,
                         "searchTerm": "Poll Tax & John Ball",
-                        "gloss": "Explaining the social, economic and political causes of the Peasants"
+                        "gloss": "Losing war in France led Richard II’s council to levy three Poll Taxes, culminating in 1381’s flat shilling."
                       },
                       {
                         "id": "kt1_t4_s2_c1_t2",
                         "tier": 5,
-                        "label": "A third flat-rate Poll Tax 1381 for",
+                        "label": "John Ball preached equality; Essex rose 1381",
                         "lessonIndex": 3,
                         "stageIndex": 1,
                         "searchTerm": "John Ball, John of G",
-                        "gloss": "Losing war against France pushed young Richard II ’s council, led by"
+                        "gloss": "John Ball preached social equality until Essex villagers expelled tax collectors in May 1381."
                       }
                     ]
                   }
@@ -559,7 +559,7 @@
                     "id": "kt1_t4_s3_c1",
                     "tier": 4,
                     "tag": "Q2 Significance",
-                    "label": "Savoy Palace burned; 14 June Mile End",
+                    "label": "Savoy Palace Burned; 14 June Mile End Charters",
                     "lessonIndex": 3,
                     "stageIndex": 2,
                     "searchTerm": "Wat Tyler & King Richa",
@@ -568,20 +568,20 @@
                       {
                         "id": "kt1_t4_s3_c1_t1",
                         "tier": 5,
-                        "label": "Savoy Palace burned; 14 June Mile End",
+                        "label": "Wat Tyler’s rebels burned Savoy & tax rolls",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "London & Mile End",
-                        "gloss": "Coordinated actions by rebels and government unfolded with breathtaking"
+                        "gloss": "Disciplined rebels under Wat Tyler entered London, burning Gaunt’s Savoy Palace and manor tax rolls."
                       },
                       {
                         "id": "kt1_t4_s3_c1_t2",
                         "tier": 5,
-                        "label": "Rebels combined targeted destruction of",
+                        "label": "14 June Mile End charters; Sudbury executed",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "Wat Tyler & King Ric",
-                        "gloss": "Choosing veteran soldier Wat Tyler as captain and freeing John Ball from"
+                        "gloss": "Richard II granted serfdom-ending charters at Mile End on 14 June while rebels executed Archbishop Sudbury."
                       }
                     ]
                   }
@@ -608,12 +608,12 @@
             "id": "kt2_t1",
             "code": "2.1",
             "tier": 2,
-            "label": "Popular uprisings against the Crown: the",
+            "label": "2.1 Popular Uprising: Pilgrimage of Grace",
             "dateChip": "c1500–c1800",
             "lessonIndex": 4,
             "stageIndex": 0,
             "searchTerm": "The Pilgrimage of Grac",
-            "q2Chain": "Religious Anger in t → Mixed Causes & Aske’ → Implications for Roy",
+            "q2Chain": "Religious Anger in North → Mixed Causes & Aske’s Oath → Royal Authority Crisis",
             "gloss": "Popular uprisings against the Crown: the Pilgrimage of Grace: Popular uprisings against the Crown: the social, economic, religious and political causes of the Pilgrimage of Grace; the implications for royal authority; Henry VIII and his government’s reaction and the impact of the uprising.",
             "children": [
               {
@@ -630,7 +630,7 @@
                     "id": "kt2_t1_s1_c1",
                     "tier": 4,
                     "tag": "Q1 Utility",
-                    "label": "Break with Rome and Cromwell closing 376",
+                    "label": "Break with Rome → 376 Monasteries Dissolved",
                     "lessonIndex": 4,
                     "stageIndex": 0,
                     "searchTerm": "Henry VIII, Cromwell",
@@ -639,20 +639,20 @@
                       {
                         "id": "kt2_t1_s1_c1_t1",
                         "tier": 5,
-                        "label": "Break with Rome and Cromwell closing 376",
+                        "label": "Break with Rome led to 1536 northern rising",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "Religious Anger in t",
-                        "gloss": "In 1536, northern England erupted into the largest Tudor rebellion"
+                        "gloss": "Two years after Henry VIII broke with Rome, northern England erupted into the 1536 Pilgrimage of Grace."
                       },
                       {
                         "id": "kt2_t1_s1_c1_t2",
                         "tier": 5,
-                        "label": "Dissolving 376 monasteries angered",
+                        "label": "Closing 376 abbeys removed rural poor relief",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "Henry VIII, Cromwell",
-                        "gloss": "Two years earlier, King Henry VIII had broken with Rome and declared"
+                        "gloss": "Cromwell’s closure of 376 smaller monasteries destroyed rural charity, hospitality, schools, and prayers."
                       }
                     ]
                   }
@@ -672,7 +672,7 @@
                     "id": "kt2_t1_s2_c1",
                     "tier": 4,
                     "tag": "Q2 Significance",
-                    "label": "Harvests, enclosure, Statute of Uses &",
+                    "label": "Bad Harvests, Enclosure & Statute of Uses",
                     "lessonIndex": 4,
                     "stageIndex": 1,
                     "searchTerm": "Robert Aske & Northern",
@@ -681,20 +681,20 @@
                       {
                         "id": "kt2_t1_s2_c1_t1",
                         "tier": 5,
-                        "label": "Harvests, enclosure, Statute of Uses &",
+                        "label": "Bad harvests, enclosure & Statute of Uses",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "Mixed Causes & Aske’",
-                        "gloss": "Alongside faith, deep economic, social, and political frustrations drove"
+                        "gloss": "Poor 1535–36 harvests, enclosure fears, peacetime taxes, and the Statute of Uses united rebels."
                       },
                       {
                         "id": "kt2_t1_s2_c1_t2",
                         "tier": 5,
-                        "label": "Economic pressures enclosure and",
+                        "label": "Robert Aske united 30,000 under an oath",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "Robert Aske & Northe",
-                        "gloss": "Poor harvests in 1535–1536 pushed bread prices up just as Cromwell raised"
+                        "gloss": "Yorkshire lawyer Robert Aske united 30,000 pilgrims under an oath to remove evil councillors peacefully."
                       }
                     ]
                   }
@@ -714,7 +714,7 @@
                     "id": "kt2_t1_s3_c1",
                     "tier": 4,
                     "tag": "Q3 Compare",
-                    "label": "30,000 disciplined rebels outnumber",
+                    "label": "30,000 Disciplined Rebels Outnumber Norfolk",
                     "lessonIndex": 4,
                     "stageIndex": 2,
                     "searchTerm": "Duke of Norfolk & 30,0",
@@ -723,20 +723,20 @@
                       {
                         "id": "kt2_t1_s3_c1_t1",
                         "tier": 5,
-                        "label": "30,000 disciplined rebels outnumber",
+                        "label": "30,000 disciplined rebels bore Five Wounds",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "Implications for Roy",
-                        "gloss": "Calling their march the Pilgrimage of Grace, rebels wore badges and"
+                        "gloss": "Marching beneath the Five Wounds banner, Aske’s 30,000 fighters paid fairly for food and barred looting."
                       },
                       {
                         "id": "kt2_t1_s3_c1_t2",
                         "tier": 5,
-                        "label": "Without a standing army, Norfolk’s 8,000",
+                        "label": "No standing army: Norfolk held only 8,000 men",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "Duke of Norfolk & 30",
-                        "gloss": "Aske enforced strict military discipline: every man paid fairly for food"
+                        "gloss": "Without a standing army, the Duke of Norfolk mustered barely 8,000 unpaid troops across the River Don."
                       }
                     ]
                   }
@@ -748,12 +748,12 @@
             "id": "kt2_t2",
             "code": "2.2",
             "tier": 2,
-            "label": "Divine Right and parliamentary authority",
+            "label": "2.2 Divine Right & English Revolution",
             "dateChip": "c1500–c1800",
             "lessonIndex": 5,
             "stageIndex": 0,
             "searchTerm": "Causes of the English",
-            "q2Chain": "Divine Right vs Parl → Ship Money & Religio → Grand Remonstrance &",
+            "q2Chain": "Divine Right vs Parliament → Ship Money & Religion → Grand Remonstrance & Raid",
             "gloss": "Divine Right and parliamentary authority: causes of the English Revolution: Divine Right and parliamentary authority: the causes of the English Revolution; the New Model Army.",
             "children": [
               {
@@ -770,7 +770,7 @@
                     "id": "kt2_t2_s1_c1",
                     "tier": 4,
                     "tag": "Q2 Significance",
-                    "label": "Divine Right doctrine clashes with 1628",
+                    "label": "Divine Right Clashes with 1628 Petition",
                     "lessonIndex": 5,
                     "stageIndex": 0,
                     "searchTerm": "Charles I & English",
@@ -779,20 +779,20 @@
                       {
                         "id": "kt2_t2_s1_c1_t1",
                         "tier": 5,
-                        "label": "Divine Right doctrine clashes with 1628",
+                        "label": "Stuart kings preached Divine Right obedience",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "Divine Right vs Parl",
-                        "gloss": "King James I and his son Charles I passionately preached the Divine Right"
+                        "gloss": "James I and Charles I insisted God appointed monarchs and Parliament owed silent obedience."
                       },
                       {
                         "id": "kt2_t2_s1_c1_t2",
                         "tier": 5,
-                        "label": "Charles’s belief in Divine Right clashed",
+                        "label": "1628 Petition of Right led to 11-year lock",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "Charles I & English",
-                        "gloss": "MPs disagreed sharply."
+                        "gloss": "MPs forced Charles to sign the 1628 Petition of Right before he locked out Parliament in March 1629."
                       }
                     ]
                   }
@@ -812,7 +812,7 @@
                     "id": "kt2_t2_s2_c1",
                     "tier": 4,
                     "tag": "Q3 Compare",
-                    "label": "Inland Ship Money trial 1637 + Laud’s",
+                    "label": "1637 Ship Money Trial & Laud’s Prayer Book",
                     "lessonIndex": 5,
                     "stageIndex": 1,
                     "searchTerm": "John Hampden & Archbis",
@@ -821,20 +821,20 @@
                       {
                         "id": "kt2_t2_s2_c1_t1",
                         "tier": 5,
-                        "label": "Inland Ship Money trial 1637 + Laud’s",
+                        "label": "1637 Hampden Ship Money trial angered gentry",
                         "lessonIndex": 5,
                         "stageIndex": 1,
                         "searchTerm": "Ship Money & Religio",
-                        "gloss": "Understanding the causes of the English Revolution means examining both"
+                        "gloss": "Extending Ship Money inland in 1635 and prosecuting John Hampden in 1637 alienated taxpaying gentry."
                       },
                       {
                         "id": "kt2_t2_s2_c1_t2",
                         "tier": 5,
-                        "label": "Ship Money alienated taxpaying gentry",
+                        "label": "Laud’s prayer book sparked losing Scots war",
                         "lessonIndex": 5,
                         "stageIndex": 1,
                         "searchTerm": "John Hampden & Archb",
-                        "gloss": "Blocked from parliamentary grants, Charles revived archaic medieval levies"
+                        "gloss": "Archbishop Laud’s High Church reforms and 1637 Scottish prayer book provoked war, bankrupting Charles."
                       }
                     ]
                   }
@@ -854,7 +854,7 @@
                     "id": "kt2_t2_s3_c1",
                     "tier": 4,
                     "tag": "Q4 Factors",
-                    "label": "Irish Rebellion, Grand Remonstrance & 4 Jan",
+                    "label": "Irish Rebellion, Grand Remonstrance & Raid",
                     "lessonIndex": 5,
                     "stageIndex": 2,
                     "searchTerm": "John Pym & King Charle",
@@ -863,20 +863,20 @@
                       {
                         "id": "kt2_t2_s3_c1_t1",
                         "tier": 5,
-                        "label": "Irish Rebellion, Grand Remonstrance & 4",
+                        "label": "1641 Grand Remonstrance & Strafford executed",
                         "lessonIndex": 5,
                         "stageIndex": 2,
                         "searchTerm": "Grand Remonstrance &",
-                        "gloss": "Parliament’s leader John Pym seized control in 1641, executing minister"
+                        "gloss": "John Pym’s Parliament executed Strafford and narrowly passed the 1641 Grand Remonstrance after Irish revolt."
                       },
                       {
                         "id": "kt2_t2_s3_c1_t2",
                         "tier": 5,
-                        "label": "Arming Ireland divided Westminster",
+                        "label": "4 Jan 1642 Five Members raid triggered war",
                         "lessonIndex": 5,
                         "stageIndex": 2,
                         "searchTerm": "John Pym & King Char",
-                        "gloss": "Yet MPs split bitterly that autumn after an Irish Catholic rebellion broke"
+                        "gloss": "Charles marched 300 guards into Parliament on 4 January 1642 for the Five Members, making civil war certain."
                       }
                     ]
                   }
@@ -888,12 +888,12 @@
             "id": "kt2_t3",
             "code": "2.3",
             "tier": 2,
-            "label": "Political radicalism, trial of Charles I",
+            "label": "2.3 Political Radicalism & Charles I",
             "dateChip": "c1500–c1800",
             "lessonIndex": 6,
             "stageIndex": 0,
             "searchTerm": "Political Radicalism",
-            "q2Chain": "Putney Debates & Lev → Diggers & Radical Ba → Trial of Charles I",
+            "q2Chain": "Putney Debates & Levellers → Diggers & Radical Groups → Trial of Charles I",
             "gloss": "Political radicalism, trial of Charles I and the Commonwealth: The New Model Army and the development of political radicalism during the Civil War era; the short and long-term impact of the English Revolution, including the significance of trial and execution of Charles I and Oliver Cromwell and the Commonwealth.",
             "children": [
               {
@@ -910,7 +910,7 @@
                     "id": "kt2_t3_s1_c1",
                     "tier": 4,
                     "tag": "Q3 Compare",
-                    "label": "Agreement of the People demands manhood",
+                    "label": "Agreement of the People & Putney Debates",
                     "lessonIndex": 6,
                     "stageIndex": 0,
                     "searchTerm": "Lilburne, Rainborough",
@@ -919,20 +919,20 @@
                       {
                         "id": "kt2_t3_s1_c1_t1",
                         "tier": 5,
-                        "label": "Agreement of the People demands manhood",
+                        "label": "Levellers demanded manhood vote & equal seats",
                         "lessonIndex": 6,
                         "stageIndex": 0,
                         "searchTerm": "Putney Debates & Lev",
-                        "gloss": "Victory in 1646 unleashed the New Model Army and the growth of political"
+                        "gloss": "Backed by New Model Army Agitators, Levellers’ Agreement of the People demanded near-universal male votes."
                       },
                       {
                         "id": "kt2_t3_s1_c1_t2",
                         "tier": 5,
-                        "label": "Guided by John Lilburne’s Agreement of",
+                        "label": "1647 Putney Debates: Rainborough vs Cromwell",
                         "lessonIndex": 6,
                         "stageIndex": 0,
                         "searchTerm": "Lilburne, Rainboroug",
-                        "gloss": "Unpaid soldiers elected trooper Agitators and backed London writer John"
+                        "gloss": "At October 1647’s Putney Debates, Rainborough backed poor men’s rights while Cromwell defended property."
                       }
                     ]
                   }
@@ -952,7 +952,7 @@
                     "id": "kt2_t3_s2_c1",
                     "tier": 4,
                     "tag": "Q4 Factors",
-                    "label": "St George’s Hill collective farming +",
+                    "label": "Diggers at St George’s Hill & Radical Quakers",
                     "lessonIndex": 6,
                     "stageIndex": 1,
                     "searchTerm": "Gerrard Winstanley",
@@ -961,20 +961,20 @@
                       {
                         "id": "kt2_t3_s2_c1_t1",
                         "tier": 5,
-                        "label": "St George’s Hill collective farming +",
+                        "label": "1649 Diggers farmed common Surrey land",
                         "lessonIndex": 6,
                         "stageIndex": 1,
                         "searchTerm": "Diggers & Radical Ba",
-                        "gloss": "Even bolder groups blossomed while war raged."
+                        "gloss": "In April 1649, Gerrard Winstanley’s peaceful Diggers farmed St George’s Hill common land without rent."
                       },
                       {
                         "id": "kt2_t3_s2_c1_t2",
                         "tier": 5,
-                        "label": "While Diggers and Quakers challenged",
+                        "label": "Quakers rejected hierarchy; Burford crushed",
                         "lessonIndex": 6,
                         "stageIndex": 1,
                         "searchTerm": "Gerrard Winstanley",
-                        "gloss": "In April 1649, former cloth merchant Gerrard Winstanley led peaceful"
+                        "gloss": "Quakers invited women to preach while Cromwell shot Leveller mutineers at Burford in May 1649."
                       }
                     ]
                   }
@@ -994,7 +994,7 @@
                     "id": "kt2_t3_s3_c1",
                     "tier": 4,
                     "tag": "Q1 Utility",
-                    "label": "1648 Second Civil War, Pride’s Purge ->",
+                    "label": "1648 Second Civil War → Pride’s Purge & Trial",
                     "lessonIndex": 6,
                     "stageIndex": 2,
                     "searchTerm": "Charles I, Colonel Pri",
@@ -1003,20 +1003,20 @@
                       {
                         "id": "kt2_t3_s3_c1_t1",
                         "tier": 5,
-                        "label": "1648 Second Civil War, Pride’s Purge ->",
+                        "label": "1648 Second Civil War & Pride’s Purge",
                         "lessonIndex": 6,
                         "stageIndex": 2,
                         "searchTerm": "Trial of Charles I",
-                        "gloss": "Meanwhile, imprisoned Charles I sparked a brief Second Civil War in 1648"
+                        "gloss": "After Charles sparked the 1648 Second Civil War, Colonel Pride purged conservative MPs in December 1648."
                       },
                       {
                         "id": "kt2_t3_s3_c1_t2",
                         "tier": 5,
-                        "label": "Charles’s 1648 Scottish war convinced",
+                        "label": "30 Jan 1649 Charles I executed at Whitehall",
                         "lessonIndex": 6,
                         "stageIndex": 2,
                         "searchTerm": "Charles I, Colonel P",
-                        "gloss": "Calling him \"that man of blood\", Colonel Thomas Pride barred conservative"
+                        "gloss": "A loyal Rump Parliament tried Charles I for treason and executed him at Whitehall on 30 January 1649."
                       }
                     ]
                   }
@@ -1028,12 +1028,12 @@
             "id": "kt2_t4",
             "code": "2.4",
             "tier": 2,
-            "label": "Royal authority and the right to",
+            "label": "2.4 American Revolution & Representation",
             "dateChip": "c1500–c1800",
             "lessonIndex": 7,
             "stageIndex": 0,
             "searchTerm": "The American Revolutio",
-            "q2Chain": "Taxation Without MPs → Boston Clashes Escal → From Protest to War",
+            "q2Chain": "Taxation Without MPs → Boston Clashes Escalate → From Protest to War",
             "gloss": "Royal authority and the right to representation: American Revolution: Royal authority and the right to representation: the causes of the American Revolution including the relationship between the government and people; impact and significance of the American Revolution.",
             "children": [
               {
@@ -1050,7 +1050,7 @@
                     "id": "kt2_t4_s1_c1",
                     "tier": 4,
                     "tag": "Q4 Factors",
-                    "label": "£140m war debt -> 1765 Stamp Act -> \"No",
+                    "label": "£140m War Debt → 1765 Stamp Act Protests",
                     "lessonIndex": 7,
                     "stageIndex": 0,
                     "searchTerm": "George III’s Parliamen",
@@ -1059,20 +1059,20 @@
                       {
                         "id": "kt2_t4_s1_c1_t1",
                         "tier": 5,
-                        "label": "£140m war debt -> 1765 Stamp Act -> \"No",
+                        "label": "£140m Seven Years’ War debt led to Stamp Act",
                         "lessonIndex": 7,
                         "stageIndex": 0,
                         "searchTerm": "Taxation Without MPs",
-                        "gloss": "Victory over France in the 1763 Seven Years’ War left King George III ’s"
+                        "gloss": "Facing £140m war debt after 1763, Parliament passed the 1765 Stamp Act taxing colonial documents."
                       },
                       {
                         "id": "kt2_t4_s1_c1_t2",
                         "tier": 5,
-                        "label": "London’s 1765 Stamp Act provoked fierce",
+                        "label": "Boycotts & ‘no taxation without MPs’ won 1766",
                         "lessonIndex": 7,
                         "stageIndex": 0,
                         "searchTerm": "George III’s Parliam",
-                        "gloss": "Believing American colonists owed fair payment for British redcoat"
+                        "gloss": "Crying ‘No taxation without representation’, Sons of Liberty and merchant boycotts forced 1766 repeal."
                       }
                     ]
                   }
@@ -1092,7 +1092,7 @@
                     "id": "kt2_t4_s2_c1",
                     "tier": 4,
                     "tag": "Q1 Utility",
-                    "label": "Declaratory Act, 1770 Boston Massacre &",
+                    "label": "Declaratory Act, Boston Massacre & Tea Party",
                     "lessonIndex": 7,
                     "stageIndex": 1,
                     "searchTerm": "Crispus Attucks, Patri",
@@ -1101,20 +1101,20 @@
                       {
                         "id": "kt2_t4_s2_c1_t1",
                         "tier": 5,
-                        "label": "Declaratory Act, 1770 Boston Massacre &",
+                        "label": "Declaratory Act & 1770 Boston Massacre",
                         "lessonIndex": 7,
                         "stageIndex": 1,
                         "searchTerm": "Boston Clashes Escal",
-                        "gloss": "Parliament repealed stamp duties only while passing the Declaratory Act"
+                        "gloss": "The Declaratory Act asserted tax power, while new tariffs led troops to kill five at Boston in 1770."
                       },
                       {
                         "id": "kt2_t4_s2_c1_t2",
                         "tier": 5,
-                        "label": "Shootings at the 1770 Boston Massacre and",
+                        "label": "1773 Tea Party & harsh Intolerable Acts",
                         "lessonIndex": 7,
                         "stageIndex": 1,
                         "searchTerm": "Crispus Attucks, Pat",
-                        "gloss": "New import tariffs poisoned the relationship between the government and"
+                        "gloss": "Patriots dumped 342 tea chests in 1773, uniting thirteen colonies against Britain’s Intolerable Acts."
                       }
                     ]
                   }
@@ -1134,7 +1134,7 @@
                     "id": "kt2_t4_s3_c1",
                     "tier": 4,
                     "tag": "Q2 Significance",
-                    "label": "1775 Lexington fighting + 120k copies of",
+                    "label": "1775 Lexington Clash & Paine’s Common Sense",
                     "lessonIndex": 7,
                     "stageIndex": 2,
                     "searchTerm": "Thomas Paine & Colonia",
@@ -1143,20 +1143,20 @@
                       {
                         "id": "kt2_t4_s3_c1_t1",
                         "tier": 5,
-                        "label": "1775 Lexington fighting + 120k copies of",
+                        "label": "April 1775 Lexington & Concord skirmishes",
                         "lessonIndex": 7,
                         "stageIndex": 2,
                         "searchTerm": "From Protest to War",
-                        "gloss": "Fighting broke out in April 1775 at Lexington and Concord when redcoats"
+                        "gloss": "Fighting erupted in April 1775 at Lexington and Concord when redcoats marched for colonial gunpowder."
                       },
                       {
                         "id": "kt2_t4_s3_c1_t2",
                         "tier": 5,
-                        "label": "Lexington fighting paired with Thomas",
+                        "label": "1776 Common Sense sold 120k copies for break",
                         "lessonIndex": 7,
                         "stageIndex": 2,
                         "searchTerm": "Thomas Paine & Colon",
-                        "gloss": "Yet even then, most American leaders hoped to reconcile with George III"
+                        "gloss": "Thomas Paine’s 1776 pamphlet Common Sense sold 120,000 copies urging total independence from George III."
                       }
                     ]
                   }
@@ -1183,12 +1183,12 @@
             "id": "kt3_t1",
             "code": "3.1",
             "tier": 2,
-            "label": "The extension of the franchise: radical",
+            "label": "3.1 Radical Protest & Great Reform Act",
             "dateChip": "1789–1900",
             "lessonIndex": 8,
             "stageIndex": 0,
             "searchTerm": "Radical Protest & the",
-            "q2Chain": "Old Corruption & War → Peterloo Massacre → Reform Crisis & Bris",
+            "q2Chain": "Old Corruption & War Fear → Peterloo Massacre → Reform Crisis & Bristol",
             "gloss": "The extension of the franchise: radical protest and the Great Reform Act: The extension of the franchise: radical protest; the Great Reform Act, causes and impact, including further reform.",
             "children": [
               {
@@ -1205,7 +1205,7 @@
                     "id": "kt3_t1_s1_c1",
                     "tier": 4,
                     "tag": "Q1 Utility",
-                    "label": "Rotten boroughs Old Sarum, zero MPs for",
+                    "label": "Rotten Boroughs, Zero City MPs & Corn Laws",
                     "lessonIndex": 8,
                     "stageIndex": 0,
                     "searchTerm": "Tory Government & Refo",
@@ -1214,20 +1214,20 @@
                       {
                         "id": "kt3_t1_s1_c1_t1",
                         "tier": 5,
-                        "label": "Rotten boroughs Old Sarum, zero MPs for",
+                        "label": "Rotten boroughs like Old Sarum sent two MPs",
                         "lessonIndex": 8,
                         "stageIndex": 0,
                         "searchTerm": "Old Corruption & War",
-                        "gloss": "Before 1832, Britain’s Parliament looked frozen inside the Middle Ages."
+                        "gloss": "Uninhabited rotten boroughs like Old Sarum elected two MPs while booming Manchester had none."
                       },
                       {
                         "id": "kt3_t1_s1_c1_t2",
                         "tier": 5,
-                        "label": "Pre-1832 Parliament gave tiny rotten",
+                        "label": "1815 Corn Laws raised bread; clubs banned",
                         "lessonIndex": 8,
                         "stageIndex": 0,
                         "searchTerm": "Tory Government & Re",
-                        "gloss": "Fewer than four hundred thousand wealthy landowners could vote, casting"
+                        "gloss": "Fearing French revolution, Tory ministers banned reform meetings and hiked bread prices via 1815 Corn Laws."
                       }
                     ]
                   }
@@ -1247,7 +1247,7 @@
                     "id": "kt3_t1_s2_c1",
                     "tier": 4,
                     "tag": "Q2 Significance",
-                    "label": "60,000 peaceful protesters charged 18 dead",
+                    "label": "60,000 Protesters Charged → 18 Dead at Peterloo",
                     "lessonIndex": 8,
                     "stageIndex": 1,
                     "searchTerm": "Henry Hunt, Cobbett &",
@@ -1256,20 +1256,20 @@
                       {
                         "id": "kt3_t1_s2_c1_t1",
                         "tier": 5,
-                        "label": "60,000 peaceful protesters charged 18",
+                        "label": "16 Aug 1819 cavalry killed 18 at Peterloo",
                         "lessonIndex": 8,
                         "stageIndex": 1,
                         "searchTerm": "Peterloo Massacre",
-                        "gloss": "Hunger and banned assemblies fuelled waves of peaceful radical protest"
+                        "gloss": "Mounted cavalry charged 60,000 peaceful Manchester protesters on 16 August 1819, killing eighteen."
                       },
                       {
                         "id": "kt3_t1_s2_c1_t2",
                         "tier": 5,
-                        "label": "Killing eighteen peaceful reformers at",
+                        "label": "Cobbett’s 2p press met Tory 1819 Six Acts",
                         "lessonIndex": 8,
                         "stageIndex": 1,
                         "searchTerm": "Henry Hunt, Cobbett",
-                        "gloss": "Journalist William Cobbett slashed his Political Register price to two"
+                        "gloss": "Cobbett’s cheap Political Register spread reform ideas before Liverpool’s Six Acts curbed papers and rallies."
                       }
                     ]
                   }
@@ -1289,7 +1289,7 @@
                     "id": "kt3_t1_s3_c1",
                     "tier": 4,
                     "tag": "Q3 Compare",
-                    "label": "Birmingham Political Union, Bristol Queen",
+                    "label": "Political Unions, Bank Run & Bristol Riots",
                     "lessonIndex": 8,
                     "stageIndex": 2,
                     "searchTerm": "Earl Grey, Attwood &",
@@ -1298,20 +1298,20 @@
                       {
                         "id": "kt3_t1_s3_c1_t1",
                         "tier": 5,
-                        "label": "Birmingham Political Union, Bristol Queen",
+                        "label": "Political Unions & Place’s bank-run threat",
                         "lessonIndex": 8,
                         "stageIndex": 2,
                         "searchTerm": "Reform Crisis & Bris",
-                        "gloss": "Pressure returned irresistibly in 1830 after France toppled its king"
+                        "gloss": "Attwood’s Birmingham Political Union united classes while Francis Place threatened a nationwide gold run."
                       },
                       {
                         "id": "kt3_t1_s3_c1_t2",
                         "tier": 5,
-                        "label": "Facing cross-class Political Unions, bank",
+                        "label": "1831 Bristol Reform Riots forced 1832 Act",
                         "lessonIndex": 8,
                         "stageIndex": 2,
                         "searchTerm": "Earl Grey, Attwood &",
-                        "gloss": "Thomas Attwood’s Birmingham Political Union deliberately united rich"
+                        "gloss": "After Lords rejected reform, riots burned Nottingham Castle and Bristol Queen Square, forcing the 1832 Act."
                       }
                     ]
                   }
@@ -1323,12 +1323,12 @@
             "id": "kt3_t2",
             "code": "3.2",
             "tier": 2,
-            "label": "The extension of the franchise: Chartism",
+            "label": "3.2 Chartism: Causes, Actions & Impact",
             "dateChip": "1789–1900",
             "lessonIndex": 9,
             "stageIndex": 0,
             "searchTerm": "Chartism: Causes, Acti",
-            "q2Chain": "Why Workers Turned C → Moral vs Physical Fo → Petitions & Newport",
+            "q2Chain": "Why Workers Turned Chartist → Moral vs Physical Force → Petitions & Newport",
             "gloss": "The extension of the franchise: Chartism, causes, actions and impact: Chartism, causes, actions and impact.",
             "children": [
               {
@@ -1345,7 +1345,7 @@
                     "id": "kt3_t2_s1_c1",
                     "tier": 4,
                     "tag": "Q2 Significance",
-                    "label": "1832 exclusion, 1834 Poor Law workhouses &",
+                    "label": "1832 Exclusion & 1834 Workhouses → Chartism",
                     "lessonIndex": 9,
                     "stageIndex": 0,
                     "searchTerm": "William Lovett & Worke",
@@ -1354,20 +1354,20 @@
                       {
                         "id": "kt3_t2_s1_c1_t1",
                         "tier": 5,
-                        "label": "1832 exclusion, 1834 Poor Law workhouses",
+                        "label": "1832 £10 bar & 1834 workhouses angered poor",
                         "lessonIndex": 9,
                         "stageIndex": 0,
                         "searchTerm": "Why Workers Turned C",
-                        "gloss": "Tracing Chartism, causes, actions and impact begins with sharp"
+                        "gloss": "Excluded by 1832’s £10 franchise, workers hated the 1834 Poor Law’s prison-like workhouses."
                       },
                       {
                         "id": "kt3_t2_s1_c1_t2",
                         "tier": 5,
-                        "label": "Anger at 1832 exclusion, the cruel 1834",
+                        "label": "William Lovett drafted 1838 People’s Charter",
                         "lessonIndex": 9,
                         "stageIndex": 0,
                         "searchTerm": "William Lovett & Wor",
-                        "gloss": "Once £10 middle-class voters entered Parliament, Whig MPs passed the hated"
+                        "gloss": "In 1836 Lovett founded the LWMA and drafted the 1838 People’s Charter demanding democratic representation."
                       }
                     ]
                   }
@@ -1387,7 +1387,7 @@
                     "id": "kt3_t2_s2_c1",
                     "tier": 4,
                     "tag": "Q3 Compare",
-                    "label": "Six democratic demands vs bitter split over",
+                    "label": "Six Democratic Points vs Moral/Physical Split",
                     "lessonIndex": 9,
                     "stageIndex": 1,
                     "searchTerm": "William Lovett Moral",
@@ -1396,20 +1396,20 @@
                       {
                         "id": "kt3_t2_s2_c1_t1",
                         "tier": 5,
-                        "label": "Six democratic demands vs bitter split",
+                        "label": "Six Points: manhood vote & secret ballot",
                         "lessonIndex": 9,
                         "stageIndex": 1,
                         "searchTerm": "Moral vs Physical Fo",
-                        "gloss": "Mass support surged behind the Charter’s Six Points: universal male votes"
+                        "gloss": "The Charter’s Six Points demanded male suffrage, secret ballots, MP pay, equal seats, and annual polls."
                       },
                       {
                         "id": "kt3_t2_s2_c1_t2",
                         "tier": 5,
-                        "label": "United behind the 1838 Six Points",
+                        "label": "Split: Lovett Moral vs O’Connor Physical",
                         "lessonIndex": 9,
                         "stageIndex": 1,
                         "searchTerm": "William Lovett Moral",
-                        "gloss": "Crucially, Chartist leaders split furiously over actions, fighting over"
+                        "gloss": "Lovett’s Moral Force relied on petitions, while O’Connor’s Northern Star threatened Physical Force."
                       }
                     ]
                   }
@@ -1429,7 +1429,7 @@
                     "id": "kt3_t2_s3_c1",
                     "tier": 4,
                     "tag": "Q4 Factors",
-                    "label": "1.28m rejected -> 22 killed at Westgate",
+                    "label": "1.28m Petition Rejected → 22 Killed at Newport",
                     "lessonIndex": 9,
                     "stageIndex": 2,
                     "searchTerm": "John Frost & Sir Rober",
@@ -1438,20 +1438,20 @@
                       {
                         "id": "kt3_t2_s3_c1_t1",
                         "tier": 5,
-                        "label": "1.28m rejected -> 22 killed at Westgate",
+                        "label": "1839 1.28m petition rejected 235–46",
                         "lessonIndex": 9,
                         "stageIndex": 2,
                         "searchTerm": "Petitions & Newport",
-                        "gloss": "In July 1839, Chartists wheeled a massive scroll bearing 1.28 million"
+                        "gloss": "In July 1839, MPs rejected Chartism’s 1.28-million-signature petition by 235 votes to 46."
                       },
                       {
                         "id": "kt3_t2_s3_c1_t2",
                         "tier": 5,
-                        "label": "Troops crushed John Frost’s 1839 Newport",
+                        "label": "22 killed at Newport; 1842 strikes crushed",
                         "lessonIndex": 9,
                         "stageIndex": 2,
                         "searchTerm": "John Frost & Sir Rob",
-                        "gloss": "Days later, frustration exploded into armed insurrection when John Frost"
+                        "gloss": "Troops killed 22 at Newport’s Westgate Hotel in 1839, and Peel used rail-borne police to crush 1842 strikes."
                       }
                     ]
                   }
@@ -1463,12 +1463,12 @@
             "id": "kt3_t3",
             "code": "3.3",
             "tier": 2,
-            "label": "Protest and change: campaigning groups",
+            "label": "3.3 Campaigning Groups & Reform",
             "dateChip": "1789–1900",
             "lessonIndex": 10,
             "stageIndex": 0,
             "searchTerm": "Campaigning Groups",
-            "q2Chain": "Anti-Slavery Movemen → Anti-Corn Law League → Factory Reformers",
+            "q2Chain": "Anti-Slavery Movement → Anti-Corn Law League → Factory Reformers",
             "gloss": "Protest and change: campaigning groups, methods and impact: Protest and change: campaigning groups and their methods and impact, including the Anti-Slavery movement; the Anti-Corn Law League; factory reformers; social reformers.",
             "children": [
               {
@@ -1485,7 +1485,7 @@
                     "id": "kt3_t3_s1_c1",
                     "tier": 4,
                     "tag": "Q3 Compare",
-                    "label": "Personal memoirs, Wedgwood cameos, 300k",
+                    "label": "Equiano Memoirs, Wedgwood & Sugar Boycotts",
                     "lessonIndex": 10,
                     "stageIndex": 0,
                     "searchTerm": "Equiano, Prince, Heyri",
@@ -1494,20 +1494,20 @@
                       {
                         "id": "kt3_t3_s1_c1_t1",
                         "tier": 5,
-                        "label": "Personal memoirs, Wedgwood cameos, 300k",
+                        "label": "Equiano, Mary Prince & Wedgwood cameos",
                         "lessonIndex": 10,
                         "stageIndex": 0,
                         "searchTerm": "Anti-Slavery Movemen",
-                        "gloss": "Between 1787 and 1875, focused protest and change: campaigning groups and"
+                        "gloss": "Black survivors Olaudah Equiano and Mary Prince, Wedgwood cameos, and Clarkson’s evidence exposed slavery."
                       },
                       {
                         "id": "kt3_t3_s1_c1_t2",
                         "tier": 5,
-                        "label": "Uniting formerly enslaved testimonies",
+                        "label": "300k sugar boycott & bills won 1807/1833",
                         "lessonIndex": 10,
                         "stageIndex": 0,
                         "searchTerm": "Equiano, Prince, Hey",
-                        "gloss": "First came the Anti-Slavery movement, led jointly by Black survivors and"
+                        "gloss": "Elizabeth Heyrick’s 300,000-family sugar boycott and Wilberforce’s bills ended slavery in 1807 and 1833."
                       }
                     ]
                   }
@@ -1527,7 +1527,7 @@
                     "id": "kt3_t3_s2_c1",
                     "tier": 4,
                     "tag": "Q4 Factors",
-                    "label": "Wealthy mill funding, Penny Post, Exeter",
+                    "label": "Mill-Owner Funds, Penny Post & Famine Repeal",
                     "lessonIndex": 10,
                     "stageIndex": 1,
                     "searchTerm": "Richard Cobden, Bright",
@@ -1536,20 +1536,20 @@
                       {
                         "id": "kt3_t3_s2_c1_t1",
                         "tier": 5,
-                        "label": "Wealthy mill funding, Penny Post, Exeter",
+                        "label": "Cobden & Bright used railways & Penny Post",
                         "lessonIndex": 10,
                         "stageIndex": 1,
                         "searchTerm": "Anti-Corn Law League",
-                        "gloss": "While Chartists battled rejection in London, Manchester mill owners"
+                        "gloss": "Funded by Manchester mill owners, Cobden and Bright used railways, Penny Post pamphlets, and rallies."
                       },
                       {
                         "id": "kt3_t3_s2_c1_t2",
                         "tier": 5,
-                        "label": "Combining rich manufacturer backing",
+                        "label": "1845 Irish Famine led Peel to 1846 repeal",
                         "lessonIndex": 10,
                         "stageIndex": 1,
                         "searchTerm": "Richard Cobden, Brig",
-                        "gloss": "Their clear single goal was repealing 1815 grain tariffs that kept bread"
+                        "gloss": "The devastating 1845 Irish Potato Famine pushed Tory Prime Minister Robert Peel to repeal Corn Laws in 1846."
                       }
                     ]
                   }
@@ -1569,7 +1569,7 @@
                     "id": "kt3_t3_s3_c1",
                     "tier": 4,
                     "tag": "Q1 Utility",
-                    "label": "Yorkshire Slavery campaign & 1832 Sadler",
+                    "label": "‘Yorkshire Slavery’ Press & 1832 Sadler Report",
                     "lessonIndex": 10,
                     "stageIndex": 2,
                     "searchTerm": "Oastler, Sadler & Lord",
@@ -1578,20 +1578,20 @@
                       {
                         "id": "kt3_t3_s3_c1_t1",
                         "tier": 5,
-                        "label": "Yorkshire Slavery campaign & 1832 Sadler",
+                        "label": "Oastler’s press & Sadler’s 1832 inquiry",
                         "lessonIndex": 10,
                         "stageIndex": 2,
                         "searchTerm": "Factory Reformers",
-                        "gloss": "Ironically, some anti-Corn Law mill bosses fought stubbornly against"
+                        "gloss": "Richard Oastler’s ‘Yorkshire Slavery’ letters and Sadler’s 1832 child testimony shocked Parliament."
                       },
                       {
                         "id": "kt3_t3_s3_c1_t2",
                         "tier": 5,
-                        "label": "Publishing shocking child testimony via",
+                        "label": "1833 Factory, 1842 Mines & 1847 Ten Hours",
                         "lessonIndex": 10,
                         "stageIndex": 2,
                         "searchTerm": "Oastler, Sadler & Lo",
-                        "gloss": "Yorkshire Tory activist Richard Oastler shocked newspapers by calling"
+                        "gloss": "Shaftesbury’s bills won paid 1833 inspectors, the 1842 Mines Act, and the 1847 Ten Hours Act."
                       }
                     ]
                   }
@@ -1603,7 +1603,7 @@
             "id": "kt3_t4",
             "code": "3.4",
             "tier": 2,
-            "label": "Workers movements: development of trade",
+            "label": "3.4 Workers' Movements & Trade Unions",
             "dateChip": "1789–1900",
             "lessonIndex": 11,
             "stageIndex": 0,
@@ -1625,7 +1625,7 @@
                     "id": "kt3_t4_s1_c1",
                     "tier": 4,
                     "tag": "Q4 Factors",
-                    "label": "1824 Combination Repeal -> Owen’s 500k",
+                    "label": "1824 Combination Repeal → Owen’s 500k GNCTU",
                     "lessonIndex": 11,
                     "stageIndex": 0,
                     "searchTerm": "Francis Place & Robert",
@@ -1634,20 +1634,20 @@
                       {
                         "id": "kt3_t4_s1_c1_t1",
                         "tier": 5,
-                        "label": "1824 Combination Repeal -> Owen’s 500k",
+                        "label": "1824 repealed Combination Acts; 1825 curbed",
                         "lessonIndex": 11,
                         "stageIndex": 0,
                         "searchTerm": "Early Unions & GNCTU",
-                        "gloss": "Tracing Workers movements reveals how hard ordinary labourers fought"
+                        "gloss": "Place’s lobbying repealed the Combination Acts in 1824, though an 1825 law curbed strike picketing."
                       },
                       {
                         "id": "kt3_t4_s1_c1_t2",
                         "tier": 5,
-                        "label": "Although 1824 repealed the Combination",
+                        "label": "Owen’s 500k GNCTU collapsed from lockouts",
                         "lessonIndex": 11,
                         "stageIndex": 0,
                         "searchTerm": "Francis Place & Robe",
-                        "gloss": "Fearing French revolution, Tory MPs banned all unions via the 1799–1800"
+                        "gloss": "Robert Owen united 500,000 workers in the 1834 GNCTU before coordinated employer lockouts broke it."
                       }
                     ]
                   }
@@ -1667,7 +1667,7 @@
                     "id": "kt3_t4_s2_c1",
                     "tier": 4,
                     "tag": "Q1 Utility",
-                    "label": "Wage cut 9s->7s; 1797 secret-oath charge ->",
+                    "label": "Wage Cut (9s to 7s) → Tolpuddle Exile (1834)",
                     "lessonIndex": 11,
                     "stageIndex": 1,
                     "searchTerm": "George Loveless & 800k",
@@ -1676,20 +1676,20 @@
                       {
                         "id": "kt3_t4_s2_c1_t1",
                         "tier": 5,
-                        "label": "Wage cut 9s->7s; 1797 secret-oath charge",
+                        "label": "Pay cut 9s to 7s sparked Dorset farm union",
                         "lessonIndex": 11,
                         "stageIndex": 1,
                         "searchTerm": "Tolpuddle Martyrs",
-                        "gloss": "Days after Owen formed the GNCTU, rural despair struck in Dorset."
+                        "gloss": "Facing weekly wage cuts from nine shillings to seven, George Loveless formed a Dorset farm union in 1834."
                       },
                       {
                         "id": "kt3_t4_s2_c1_t2",
                         "tier": 5,
-                        "label": "Using an old 1797 oath law to transport",
+                        "label": "1797 oath law exiled six; 800k won pardon",
                         "lessonIndex": 11,
                         "stageIndex": 1,
                         "searchTerm": "George Loveless & 80",
-                        "gloss": "Having had weekly pay cut from nine shillings down to seven, Methodist"
+                        "gloss": "Magistrates used a 1797 oath law to transport six Tolpuddle Martyrs until 800,000 petitioners won 1838 pardons."
                       }
                     ]
                   }
@@ -1709,7 +1709,7 @@
                     "id": "kt3_t4_s3_c1",
                     "tier": 4,
                     "tag": "Q2 Significance",
-                    "label": "1s weekly fees, welfare benefits, 1871 Act",
+                    "label": "1s Dues, Welfare Benefits & 1871 Union Act",
                     "lessonIndex": 11,
                     "stageIndex": 2,
                     "searchTerm": "ASE Skilled Artisans",
@@ -1718,20 +1718,20 @@
                       {
                         "id": "kt3_t4_s3_c1_t1",
                         "tier": 5,
-                        "label": "1s weekly fees, welfare benefits, 1871",
+                        "label": "ASE 1851 charged 1s dues for welfare cover",
                         "lessonIndex": 11,
                         "stageIndex": 2,
                         "searchTerm": "New Model Unions",
-                        "gloss": "Learning from 1834 defeats, skilled engineers, carpenters, and printers"
+                        "gloss": "Skilled engineers in the 1851 ASE paid 1s weekly fees for sickness benefits and avoided rash strikes."
                       },
                       {
                         "id": "kt3_t4_s3_c1_t2",
                         "tier": 5,
-                        "label": "Respectable New Model Unions like the ASE",
+                        "label": "1871 & 1875 Acts protected union funds",
                         "lessonIndex": 11,
                         "stageIndex": 2,
                         "searchTerm": "ASE Skilled Artisans",
-                        "gloss": "Instead of planning general strikes, members paid steep one-shilling"
+                        "gloss": "New Model Union respectability helped win the 1871 and 1875 Acts while shutting out low-paid casual hands."
                       }
                     ]
                   }
@@ -1758,12 +1758,12 @@
             "id": "kt4_t1",
             "code": "4.1",
             "tier": 2,
-            "label": "Women's rights: the campaign for women's",
+            "label": "4.1 Campaign for Women's Suffrage",
             "dateChip": "c1900–Present",
             "lessonIndex": 12,
             "stageIndex": 0,
             "searchTerm": "Women’s Rights: Suffra",
-            "q2Chain": "Why Women Wanted the → Peaceful NUWSS Suffr → Pankhursts & Militan",
+            "q2Chain": "Why Women Wanted the Vote → Peaceful NUWSS Suffragists → Pankhursts & Militancy",
             "gloss": "Women's rights: the campaign for women's suffrage: Women’s rights: the campaign for women’s suffrage, reasons, methods and responses; role of individuals, including the Pankhursts; the reasons for the extension of the franchise and its impact.",
             "children": [
               {
@@ -1780,7 +1780,7 @@
                     "id": "kt4_t1_s1_c1",
                     "tier": 4,
                     "tag": "Q1 Utility",
-                    "label": "Barred from MPs/juries & general votes",
+                    "label": "Women Barred from Votes, Juries & Parliament",
                     "lessonIndex": 12,
                     "stageIndex": 0,
                     "searchTerm": "Working Women, Sophia",
@@ -1789,20 +1789,20 @@
                       {
                         "id": "kt4_t1_s1_c1_t1",
                         "tier": 5,
-                        "label": "Barred from MPs/juries & general votes",
+                        "label": "Women barred from votes, juries & Parliament",
                         "lessonIndex": 12,
                         "stageIndex": 0,
                         "searchTerm": "Why Women Wanted the",
-                        "gloss": "By 1900, British law treated women as second-class citizens inside the"
+                        "gloss": "By 1900, women could not vote in general elections, serve on juries, or sit as MPs, and earned half pay."
                       },
                       {
                         "id": "kt4_t1_s1_c1_t2",
                         "tier": 5,
-                        "label": "Although 1882 gave wives wage ownership",
+                        "label": "1882 Property Act left ‘separate sphere’",
                         "lessonIndex": 12,
                         "stageIndex": 0,
                         "searchTerm": "Working Women, Sophi",
-                        "gloss": "Even after the 1882 Married Women’s Property Act allowed wives to keep"
+                        "gloss": "Even after the 1882 Property Act, opponents claimed motherhood’s ‘separate sphere’ barred female votes."
                       }
                     ]
                   }
@@ -1822,7 +1822,7 @@
                     "id": "kt4_t1_s2_c1",
                     "tier": 4,
                     "tag": "Q2 Significance",
-                    "label": "Peaceful petitions, 1913 Great Pilgrimage &",
+                    "label": "NUWSS Petitions, Lobbying & 1913 Pilgrimage",
                     "lessonIndex": 12,
                     "stageIndex": 1,
                     "searchTerm": "Millicent Garrett Fawc",
@@ -1831,20 +1831,20 @@
                       {
                         "id": "kt4_t1_s2_c1_t1",
                         "tier": 5,
-                        "label": "Peaceful petitions, 1913 Great Pilgrimage",
+                        "label": "NUWSS grew to 50,000 via petitions & marches",
                         "lessonIndex": 12,
                         "stageIndex": 1,
                         "searchTerm": "Peaceful NUWSS Suffr",
-                        "gloss": "In 1897, Millicent Garrett Fawcett united local societies into the"
+                        "gloss": "Fawcett’s NUWSS grew past 50,000 members using petitions, lobbying, and the 1913 Great Pilgrimage."
                       },
                       {
                         "id": "kt4_t1_s2_c1_t2",
                         "tier": 5,
-                        "label": "NUWSS constitutional respectability built",
+                        "label": "Constitutional respectability won MP backing",
                         "lessonIndex": 12,
                         "stageIndex": 1,
                         "searchTerm": "Millicent Garrett Fa",
-                        "gloss": "Rejecting violence, Fawcett relied on patient constitutional lobbying to"
+                        "gloss": "Rejecting violence, NUWSS patient lobbying built lasting parliamentary support despite Asquith’s delays."
                       }
                     ]
                   }
@@ -1864,7 +1864,7 @@
                     "id": "kt4_t1_s3_c1",
                     "tier": 4,
                     "tag": "Q3 Compare",
-                    "label": "Conciliation Bills blocked -> WSPU arson",
+                    "label": "Conciliation Bills Blocked → WSPU Militancy",
                     "lessonIndex": 12,
                     "stageIndex": 2,
                     "searchTerm": "Emmeline, Christabel",
@@ -1873,20 +1873,20 @@
                       {
                         "id": "kt4_t1_s3_c1_t1",
                         "tier": 5,
-                        "label": "Conciliation Bills blocked -> WSPU arson",
+                        "label": "1903 WSPU turned to window-smashing & arson",
                         "lessonIndex": 12,
                         "stageIndex": 2,
                         "searchTerm": "Pankhursts & Militan",
-                        "gloss": "Frustrated by forty years of polite failure, Emmeline Pankhurst and"
+                        "gloss": "Founded in 1903, the Pankhursts’ WSPU escalated to smashing windows and arson after Conciliation Bills stalled."
                       },
                       {
                         "id": "kt4_t1_s3_c1_t2",
                         "tier": 5,
-                        "label": "The Pankhursts deliberately weaponised",
+                        "label": "‘Deeds, not words’ & Davison 1913 Derby",
                         "lessonIndex": 12,
                         "stageIndex": 2,
                         "searchTerm": "Emmeline, Christabel",
-                        "gloss": "Adopting the sharp motto \"Deeds, not words\", these Suffragettes dressed in"
+                        "gloss": "Under ‘Deeds, not words’, Suffragettes courted headlines until Emily Davison’s fatal 1913 Derby protest."
                       }
                     ]
                   }
@@ -1898,12 +1898,12 @@
             "id": "kt4_t2",
             "code": "4.2",
             "tier": 2,
-            "label": "Women's rights: progress towards equality",
+            "label": "4.2 Women's Progress Towards Equality",
             "dateChip": "c1900–Present",
             "lessonIndex": 13,
             "stageIndex": 0,
             "searchTerm": "Women’s Rights: Progre",
-            "q2Chain": "Post-War Legal & Wor → Ford Dagenham Sewing → Landmark 1970s Equal",
+            "q2Chain": "Post-War Workplace Gaps → Ford Dagenham Strike → 1970s Equality Laws",
             "gloss": "Women's rights: progress towards equality in the 20th century: Progress towards equality in the second half of the 20th century.",
             "children": [
               {
@@ -1920,7 +1920,7 @@
                     "id": "kt4_t2_s1_c1",
                     "tier": 4,
                     "tag": "Q2 Significance",
-                    "label": "Wartime nurseries closed; female wages ~53%",
+                    "label": "Nurseries Closed; Women Paid ~53% Male Wages",
                     "lessonIndex": 13,
                     "stageIndex": 0,
                     "searchTerm": "Post-War Women Workers",
@@ -1929,20 +1929,20 @@
                       {
                         "id": "kt4_t2_s1_c1_t1",
                         "tier": 5,
-                        "label": "Wartime nurseries closed; female wages",
+                        "label": "Post-1945 nurseries shut; wages stayed ~53%",
                         "lessonIndex": 13,
                         "stageIndex": 0,
                         "searchTerm": "Post-War Legal & Wor",
-                        "gloss": "Winning equal voting rights in 1928 did not give British women equal"
+                        "gloss": "After 1945, wartime nurseries closed and female factory pay lagged at roughly 53% of male wages."
                       },
                       {
                         "id": "kt4_t2_s1_c1_t2",
                         "tier": 5,
-                        "label": "Political enfranchisement left workplace",
+                        "label": "1928 vote left mortgage & work inequality",
                         "lessonIndex": 13,
                         "stageIndex": 0,
                         "searchTerm": "Post-War Women Worke",
-                        "gloss": "During the Second World War, women again ran farms, anti-aircraft"
+                        "gloss": "Despite the 1928 equal vote, women in the 1950s still needed husbands’ signatures for mortgages."
                       }
                     ]
                   }
@@ -1951,7 +1951,7 @@
               {
                 "id": "kt4_t2_s2",
                 "tier": 3,
-                "label": "Ford Dagenham Sewing Machinists Strike Jun",
+                "label": "Ford Dagenham Machinists Strike June 1968",
                 "dateChip": "Jun 1968",
                 "lessonIndex": 13,
                 "stageIndex": 1,
@@ -1962,7 +1962,7 @@
                     "id": "kt4_t2_s2_c1",
                     "tier": 4,
                     "tag": "Q3 Compare",
-                    "label": "Car-seat walkout halted Ford lines ->",
+                    "label": "Dagenham Walkout Halted Ford → 92% Pay Win",
                     "lessonIndex": 13,
                     "stageIndex": 1,
                     "searchTerm": "Rose Boland, Lilian",
@@ -1971,20 +1971,20 @@
                       {
                         "id": "kt4_t2_s2_c1_t1",
                         "tier": 5,
-                        "label": "Car-seat walkout halted Ford lines ->",
+                        "label": "187 Dagenham machinists halted Ford in 1968",
                         "lessonIndex": 13,
                         "stageIndex": 1,
                         "searchTerm": "Ford Dagenham Sewing",
-                        "gloss": "Everything sharpened in June 1968 when 187 female sewing machinists at"
+                        "gloss": "In June 1968, 187 female sewing machinists struck over ‘unskilled’ pay, halting Ford’s car lines."
                       },
                       {
                         "id": "kt4_t2_s2_c1_t2",
                         "tier": 5,
-                        "label": "Halting Ford’s vital car lines showed",
+                        "label": "Barbara Castle backed 92% pay & national law",
                         "lessonIndex": 13,
                         "stageIndex": 1,
                         "searchTerm": "Rose Boland, Lilian",
-                        "gloss": "Ford had regraded their demanding car-seat upholstery stitching as"
+                        "gloss": "Employment Secretary Barbara Castle brokered 92% male pay rates and promised national equal pay law."
                       }
                     ]
                   }
@@ -2004,7 +2004,7 @@
                     "id": "kt4_t2_s3_c1",
                     "tier": 4,
                     "tag": "Q4 Factors",
-                    "label": "Outlawed unequal female pay bands 1970/75 +",
+                    "label": "1970 Equal Pay & 1975 Sex Discrimination Acts",
                     "lessonIndex": 13,
                     "stageIndex": 2,
                     "searchTerm": "Barbara Castle & Parli",
@@ -2013,20 +2013,20 @@
                       {
                         "id": "kt4_t2_s3_c1_t1",
                         "tier": 5,
-                        "label": "Outlawed unequal female pay bands 1970/75",
+                        "label": "1970 Equal Pay Act banned female wage bands",
                         "lessonIndex": 13,
                         "stageIndex": 2,
                         "searchTerm": "Landmark 1970s Equal",
-                        "gloss": "Shocked into urgency by Dagenham, Barbara Castle steered Parliament’s"
+                        "gloss": "Barbara Castle’s 1970 Equal Pay Act (in force 1975) outlawed separate lower pay scales for women."
                       },
                       {
                         "id": "kt4_t2_s3_c1_t2",
                         "tier": 5,
-                        "label": "Between 1967 and 1975, Westminster",
+                        "label": "1975 Sex Discrimination Act barred job bias",
                         "lessonIndex": 13,
                         "stageIndex": 2,
                         "searchTerm": "Barbara Castle & Par",
-                        "gloss": "For the first time in British history, employers were legally barred from"
+                        "gloss": "The 1975 Sex Discrimination Act outlawed hiring, promotion, mortgage, and university gender bias."
                       }
                     ]
                   }
@@ -2038,12 +2038,12 @@
             "id": "kt4_t3",
             "code": "4.3",
             "tier": 2,
-            "label": "Workers' rights: General Strike 1926 and",
+            "label": "4.3 General Strike 1926 & Union Reform",
             "dateChip": "c1900–Present",
             "lessonIndex": 14,
             "stageIndex": 0,
             "searchTerm": "Workers’ Rights: The",
-            "q2Chain": "Coal Crisis & Red Fr → Nine Days of Nationa → Propaganda & 1927 Un",
+            "q2Chain": "Coal Crisis & Red Friday → Nine-Day General Strike → Propaganda & 1927 Limits",
             "gloss": "Workers' rights: General Strike (1926) and late 20th-century reform: Workers’ rights: the General Strike 1926, actions, reactions and impact; trade union reform in the late 20th century.",
             "children": [
               {
@@ -2060,7 +2060,7 @@
                     "id": "kt4_t3_s1_c1",
                     "tier": 4,
                     "tag": "Q3 Compare",
-                    "label": "13% pay cuts -> Red Friday 1925 truce ->",
+                    "label": "13% Pay Cuts → 1925 Red Friday Nine-Month Truce",
                     "lessonIndex": 14,
                     "stageIndex": 0,
                     "searchTerm": "Miners Arthur Cook",
@@ -2069,20 +2069,20 @@
                       {
                         "id": "kt4_t3_s1_c1_t1",
                         "tier": 5,
-                        "label": "13% pay cuts -> Red Friday 1925 truce ->",
+                        "label": "13% coal cuts led to 1925 Red Friday truce",
                         "lessonIndex": 14,
                         "stageIndex": 0,
                         "searchTerm": "Coal Crisis & Red Fr",
-                        "gloss": "By 1925, Britain’s traditional coal industry faced falling exports and"
+                        "gloss": "Mine owners demanded 13% wage cuts, prompting TUC backing and Baldwin’s nine-month Red Friday subsidy."
                       },
                       {
                         "id": "kt4_t3_s1_c1_t2",
                         "tier": 5,
-                        "label": "Baldwin used the July 1925 coal subsidy",
+                        "label": "Baldwin built OMS before 1926 Samuel crisis",
                         "lessonIndex": 14,
                         "stageIndex": 0,
                         "searchTerm": "Miners Arthur Cook",
-                        "gloss": "Mine owners insisted that staying competitive meant slashing miners’ pay"
+                        "gloss": "Baldwin used the nine-month truce to organise OMS volunteers before the 1926 Samuel Report revived conflict."
                       }
                     ]
                   }
@@ -2102,7 +2102,7 @@
                     "id": "kt4_t3_s2_c1",
                     "tier": 4,
                     "tag": "Q4 Factors",
-                    "label": "Trains, ports & press halted; OMS students",
+                    "label": "1.7m Strikers Halted Rail & Docks; OMS Supplies",
                     "lessonIndex": 14,
                     "stageIndex": 1,
                     "searchTerm": "1.7m TUC Strikers vs",
@@ -2111,20 +2111,20 @@
                       {
                         "id": "kt4_t3_s2_c1_t1",
                         "tier": 5,
-                        "label": "Trains, ports & press halted; OMS",
+                        "label": "4–12 May 1926: 1.7m halted trains & docks",
                         "lessonIndex": 14,
                         "stageIndex": 1,
                         "searchTerm": "Nine Days of Nationa",
-                        "gloss": "On 4 May 1926, over 1.7 million railwaymen, dockers, bus crews"
+                        "gloss": "From 4 May 1926, 1.7 million workers halted trains, ports, and newspapers in solidarity with miners."
                       },
                       {
                         "id": "kt4_t3_s2_c1_t2",
                         "tier": 5,
-                        "label": "Although rank-and-file unity shut key",
+                        "label": "OMS drivers kept supplies until TUC folded",
                         "lessonIndex": 14,
                         "stageIndex": 1,
                         "searchTerm": "1.7m TUC Strikers vs",
-                        "gloss": "Britain’s trains, ports, and newspapers halted overnight."
+                        "gloss": "OMS student drivers kept supplies flowing until cautious TUC leaders called off the strike on 12 May."
                       }
                     ]
                   }
@@ -2144,7 +2144,7 @@
                     "id": "kt4_t3_s3_c1",
                     "tier": 4,
                     "tag": "Q1 Utility",
-                    "label": "British Gazette propaganda; miners starved",
+                    "label": "British Gazette Propaganda & 1927 Union Curbs",
                     "lessonIndex": 14,
                     "stageIndex": 2,
                     "searchTerm": "Winston Churchill Brit",
@@ -2153,20 +2153,20 @@
                       {
                         "id": "kt4_t3_s3_c1_t1",
                         "tier": 5,
-                        "label": "British Gazette propaganda; miners",
+                        "label": "Churchill’s British Gazette framed strikers",
                         "lessonIndex": 14,
                         "stageIndex": 2,
                         "searchTerm": "Propaganda & 1927 Un",
-                        "gloss": "Control over news and communications proved decisive during the nine-day"
+                        "gloss": "Churchill’s British Gazette and BBC control framed strikers as revolutionaries, unnerving TUC chiefs."
                       },
                       {
                         "id": "kt4_t3_s3_c1_t2",
                         "tier": 5,
-                        "label": "Victory let Conservatives curb sympathy",
+                        "label": "1927 Trade Disputes Act banned sympathy",
                         "lessonIndex": 14,
                         "stageIndex": 2,
                         "searchTerm": "Winston Churchill Br",
-                        "gloss": "Chancellor Winston Churchill edited the government’s strident daily"
+                        "gloss": "Baldwin’s 1927 Trade Disputes Act outlawed sympathy strikes and forced Labour ‘opt-in’ union dues."
                       }
                     ]
                   }
@@ -2178,12 +2178,12 @@
             "id": "kt4_t4",
             "code": "4.4",
             "tier": 2,
-            "label": "Minority rights: multi-racial society",
+            "label": "4.4 Minority Rights, Brixton & Scarman",
             "dateChip": "c1900–Present",
             "lessonIndex": 15,
             "stageIndex": 0,
             "searchTerm": "Minority Rights: Multi",
-            "q2Chain": "Windrush & Multi-Rac → Boycotts & Race Rela → Sus Law & Mangrove N",
+            "q2Chain": "Windrush & Multi-Racial UK → Boycotts & Race Acts → Sus Law & Mangrove Nine",
             "gloss": "Minority rights: multi-racial society, Brixton Riots and Scarman Report: Minority rights: the development of multi-racial society since the Second World War; discrimination, protest and reform; the Brixton Riots, their impact, including the Scarman Report.",
             "children": [
               {
@@ -2200,7 +2200,7 @@
                     "id": "kt4_t4_s1_c1",
                     "tier": 4,
                     "tag": "Q4 Factors",
-                    "label": "1948 British Nationality Act + labour",
+                    "label": "1948 Nationality Act & Windrush Rebuilding",
                     "lessonIndex": 15,
                     "stageIndex": 0,
                     "searchTerm": "Empire Windrush Pionee",
@@ -2209,20 +2209,20 @@
                       {
                         "id": "kt4_t4_s1_c1_t1",
                         "tier": 5,
-                        "label": "1948 British Nationality Act + labour",
+                        "label": "1948 Nationality Act welcomed Windrush crew",
                         "lessonIndex": 15,
                         "stageIndex": 0,
                         "searchTerm": "Windrush & Multi-Rac",
-                        "gloss": "Faced with severe postwar labour shortages across hospitals, London buses"
+                        "gloss": "To ease severe postwar labour shortages, the 1948 Nationality Act confirmed Commonwealth right to work."
                       },
                       {
                         "id": "kt4_t4_s1_c1_t2",
                         "tier": 5,
-                        "label": "Commonwealth workers sustained postwar",
+                        "label": "1958 Notting Hill riots & Claudia Jones",
                         "lessonIndex": 15,
                         "stageIndex": 0,
                         "searchTerm": "Empire Windrush Pion",
-                        "gloss": "On 22 June 1948, HMT Empire Windrush docked at Tilbury carrying Caribbean"
+                        "gloss": "Facing racism and 1958 Notting Hill riots, Claudia Jones founded the West Indian Gazette and 1959 Carnival."
                       }
                     ]
                   }
@@ -2242,7 +2242,7 @@
                     "id": "kt4_t4_s2_c1",
                     "tier": 4,
                     "tag": "Q1 Utility",
-                    "label": "60-day Bristol bus boycott ended colour bar",
+                    "label": "1963 Bristol Bus Boycott → 1965–76 Race Acts",
                     "lessonIndex": 15,
                     "stageIndex": 1,
                     "searchTerm": "Dr Paul Stephenson",
@@ -2251,20 +2251,20 @@
                       {
                         "id": "kt4_t4_s2_c1_t1",
                         "tier": 5,
-                        "label": "60-day Bristol bus boycott ended colour",
+                        "label": "1963 Bristol Bus Boycott broke colour bar",
                         "lessonIndex": 15,
                         "stageIndex": 1,
                         "searchTerm": "Boycotts & Race Rela",
-                        "gloss": "Grassroots protests forced Westminster politicians to act against open"
+                        "gloss": "Paul Stephenson’s 60-day 1963 Bristol Bus Boycott forced the bus company to end its racial colour bar."
                       },
                       {
                         "id": "kt4_t4_s2_c1_t2",
                         "tier": 5,
-                        "label": "Peaceful civic boycotts exposed legal",
+                        "label": "1965, 1968 & 1976 Race Acts banned bias",
                         "lessonIndex": 15,
                         "stageIndex": 1,
                         "searchTerm": "Dr Paul Stephenson",
-                        "gloss": "In 1963, the Bristol Omnibus Company banned Black and Asian crews despite"
+                        "gloss": "Bristol pressure led Westminster to outlaw public, housing, and job racism via the 1965–76 Race Acts."
                       }
                     ]
                   }
@@ -2284,7 +2284,7 @@
                     "id": "kt4_t4_s3_c1",
                     "tier": 4,
                     "tag": "Q2 Significance",
-                    "label": "1824 Sus Law targeting Black youths; 1971",
+                    "label": "1824 Sus Law Harassment & 1971 Mangrove Nine",
                     "lessonIndex": 15,
                     "stageIndex": 2,
                     "searchTerm": "Olive Morris, Darcus",
@@ -2293,20 +2293,20 @@
                       {
                         "id": "kt4_t4_s3_c1_t1",
                         "tier": 5,
-                        "label": "1824 Sus Law targeting Black youths; 1971",
+                        "label": "1824 Sus Law & Olive Morris housing battles",
                         "lessonIndex": 15,
                         "stageIndex": 2,
                         "searchTerm": "Sus Law & Mangrove N",
-                        "gloss": "Even after the 1968 Act, Black communities across Notting Hill, Brixton"
+                        "gloss": "Black youths faced disproportionate Sus Law stops while Olive Morris challenged South London evictions."
                       },
                       {
                         "id": "kt4_t4_s3_c1_t2",
                         "tier": 5,
-                        "label": "Law enforcement gaps left",
+                        "label": "1971 Mangrove Nine exposed police racism",
                         "lessonIndex": 15,
                         "stageIndex": 2,
                         "searchTerm": "Olive Morris, Darcus",
-                        "gloss": "Using an outdated 1824 \"Sus Law\", officers stopped and searched young"
+                        "gloss": "In 1971, all nine Mangrove Nine defendants won acquittal and forced an Old Bailey judge to cite police racism."
                       }
                     ]
                   }

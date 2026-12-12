@@ -38,13 +38,13 @@
             "lessonIndex": 0,
             "stageIndex": 0,
             "searchTerm": "Feudal hierarchy",
-            "q2Chain": "The Feudal Hierarchy & → Knight Service & The → Knight Service & Labour",
+            "q2Chain": "Feudal Hierarchy & Homage → Knight & Labour Service → Forfeiture & the Church",
             "gloss": "The feudal system: Feudal hierarchy & the nature of feudalism landholding, homage, knight service, labour service; forfeiture; Role & influence: Church",
             "children": [
               {
                 "id": "kt1_1_s1",
                 "tier": 3,
-                "label": "The Feudal Hierarchy & Homage & Knight",
+                "label": "Feudal Hierarchy, Homage & Knight Ladder",
                 "dateChip": "1189–1216",
                 "lessonIndex": 0,
                 "stageIndex": 0,
@@ -55,7 +55,7 @@
                     "id": "kt1_1_s1_c1",
                     "tier": 4,
                     "tag": "Feature",
-                    "label": "feudal hierarchy → nature of feudalism",
+                    "label": "Feudal hierarchy → nature of feudalism",
                     "lessonIndex": 0,
                     "stageIndex": 0,
                     "searchTerm": "nature of feudalism",
@@ -64,20 +64,20 @@
                       {
                         "id": "kt1_1_s1_c1_t1",
                         "tier": 5,
-                        "label": "feudal hierarchy: Personal Oath of Homage",
+                        "label": "King owned all land; 200 barons swore homage",
                         "lessonIndex": 0,
                         "stageIndex": 0,
                         "searchTerm": "nature of feudalism",
-                        "gloss": "feudal hierarchy: Personal Oath of Homage"
+                        "gloss": "King owned all land; 200 barons swore homage"
                       },
                       {
                         "id": "kt1_1_s1_c1_t2",
                         "tier": 5,
-                        "label": "nature of feudalism: Turned every English",
+                        "label": "Estates became personal loyalty contracts",
                         "lessonIndex": 0,
                         "stageIndex": 0,
                         "searchTerm": "feudal hierarchy",
-                        "gloss": "nature of feudalism: Turned every English"
+                        "gloss": "Estates became personal loyalty contracts"
                       }
                     ]
                   },
@@ -85,7 +85,7 @@
                     "id": "kt1_1_s1_c2",
                     "tier": 4,
                     "tag": "Why",
-                    "label": "Knight Service & The Feudal Ladder",
+                    "label": "Knight Service & the Feudal Ladder",
                     "lessonIndex": 0,
                     "stageIndex": 1,
                     "searchTerm": "Tenants-in-chief",
@@ -94,20 +94,20 @@
                       {
                         "id": "kt1_1_s1_c2_t1",
                         "tier": 5,
-                        "label": "Tenants-in-chief: Sub-division of Estates",
+                        "label": "Barons split fiefs among 5,000 knights",
                         "lessonIndex": 0,
                         "stageIndex": 1,
                         "searchTerm": "Knight Service & The Feudal Ladder",
-                        "gloss": "Tenants-in-chief: Sub-division of Estates"
+                        "gloss": "Barons split fiefs among 5,000 knights"
                       },
                       {
                         "id": "kt1_1_s1_c2_t2",
                         "tier": 5,
-                        "label": "sub-tenants: Supplied the Crown with heavy",
+                        "label": "Sub-tenants supplied cavalry or cash dues",
                         "lessonIndex": 0,
                         "stageIndex": 1,
                         "searchTerm": "Knight Service & The Feudal Ladder",
-                        "gloss": "sub-tenants: Supplied the Crown with heavy"
+                        "gloss": "Sub-tenants supplied cavalry or cash dues"
                       }
                     ]
                   }
@@ -116,7 +116,7 @@
               {
                 "id": "kt1_1_s2",
                 "tier": 3,
-                "label": "Knight Service & Labour Service to The",
+                "label": "Knight Service, Forfeiture & the Church",
                 "dateChip": "1189–1216",
                 "lessonIndex": 0,
                 "stageIndex": 2,
@@ -127,7 +127,7 @@
                     "id": "kt1_1_s2_c1",
                     "tier": 4,
                     "tag": "Agree",
-                    "label": "knight service → forty days",
+                    "label": "Knight service → 40 days & labour",
                     "lessonIndex": 0,
                     "stageIndex": 2,
                     "searchTerm": "knight service",
@@ -136,20 +136,20 @@
                       {
                         "id": "kt1_1_s2_c1_t1",
                         "tier": 5,
-                        "label": "knight service: Reciprocal Duties of",
+                        "label": "Knights owed 40 days unpaid duty each year",
                         "lessonIndex": 0,
                         "stageIndex": 2,
                         "searchTerm": "knight service",
-                        "gloss": "knight service: Reciprocal Duties of"
+                        "gloss": "Knights owed 40 days unpaid duty each year"
                       },
                       {
                         "id": "kt1_1_s2_c1_t2",
                         "tier": 5,
-                        "label": "forty days: Funded every feudal estate by",
+                        "label": "Unfree villeins worked 2–3 days weekly",
                         "lessonIndex": 0,
                         "stageIndex": 2,
                         "searchTerm": "labour service",
-                        "gloss": "forty days: Funded every feudal estate by"
+                        "gloss": "Unfree villeins worked 2–3 days weekly"
                       }
                     ]
                   },
@@ -166,20 +166,20 @@
                       {
                         "id": "kt1_1_s2_c2_t1",
                         "tier": 5,
-                        "label": "forfeiture: Right of Forfeiture",
+                        "label": "Forfeiture stripped lands of disloyal vassals",
                         "lessonIndex": 0,
                         "stageIndex": 3,
                         "searchTerm": "forfeiture",
-                        "gloss": "forfeiture: Right of Forfeiture"
+                        "gloss": "Forfeiture stripped lands of disloyal vassals"
                       },
                       {
                         "id": "kt1_1_s2_c2_t2",
                         "tier": 5,
-                        "label": "wardships: Kept ambitious earls in check so",
+                        "label": "Deterred rebellion while rewarding allies",
                         "lessonIndex": 0,
                         "stageIndex": 3,
                         "searchTerm": "forfeiture",
-                        "gloss": "wardships: Kept ambitious earls in check so"
+                        "gloss": "Deterred rebellion while rewarding allies"
                       }
                     ]
                   },
@@ -196,20 +196,20 @@
                       {
                         "id": "kt1_1_s2_c3_t1",
                         "tier": 5,
-                        "label": "role and influence: Monastic Wealth and",
+                        "label": "Church held 1/5 of land & trained royal clerks",
                         "lessonIndex": 0,
                         "stageIndex": 4,
                         "searchTerm": "role",
-                        "gloss": "role and influence: Monastic Wealth and"
+                        "gloss": "Church held 1/5 of land & trained royal clerks"
                       },
                       {
                         "id": "kt1_1_s2_c3_t2",
                         "tier": 5,
-                        "label": "Church: Bound everyday parish life to royal",
+                        "label": "Shaped daily belief; answered to Pope in Rome",
                         "lessonIndex": 0,
                         "stageIndex": 4,
                         "searchTerm": "influence",
-                        "gloss": "Church: Bound everyday parish life to royal"
+                        "gloss": "Shaped daily belief; answered to Pope in Rome"
                       }
                     ]
                   }
@@ -226,13 +226,13 @@
             "lessonIndex": 1,
             "stageIndex": 0,
             "searchTerm": "Anointing",
-            "q2Chain": "The Nature of Medieval → Richard I’s Claim & → Richard I’s Character",
+            "q2Chain": "Medieval Kingship → Richard I’s Accession → John’s Claim & Arthur’s Murder",
             "gloss": "Kingship and succession: Nature of kingship: duties, rights, rituals; Richard I as king: his claim to the throne; how power was secured; his character; John as king: his claim to the throne; how power was secured & the murder of Prince Arthur; John’s character",
             "children": [
               {
                 "id": "kt1_2_s1",
                 "tier": 3,
-                "label": "The Nature of Medieval Kingship &",
+                "label": "Medieval Kingship & Richard I’s Accession",
                 "dateChip": "Sept 1189",
                 "lessonIndex": 1,
                 "stageIndex": 0,
@@ -243,7 +243,7 @@
                     "id": "kt1_2_s1_c1",
                     "tier": 4,
                     "tag": "Why",
-                    "label": "nature of kingship → duties",
+                    "label": "Nature of kingship → royal duties",
                     "lessonIndex": 1,
                     "stageIndex": 0,
                     "searchTerm": "nature of kingship",
@@ -252,20 +252,20 @@
                       {
                         "id": "kt1_2_s1_c1_t1",
                         "tier": 5,
-                        "label": "nature of kingship: Holy Anointing at",
+                        "label": "Holy anointing at Westminster crowned the king",
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "searchTerm": "nature of kingship",
-                        "gloss": "nature of kingship: Holy Anointing at"
+                        "gloss": "Holy anointing at Westminster crowned the king"
                       },
                       {
                         "id": "kt1_2_s1_c1_t2",
                         "tier": 5,
-                        "label": "duties: Set strict moral tests: monarchs",
+                        "label": "Owed defence, fair law & Church protection",
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "searchTerm": "duties",
-                        "gloss": "duties: Set strict moral tests: monarchs"
+                        "gloss": "Owed defence, fair law & Church protection"
                       }
                     ]
                   },
@@ -282,20 +282,20 @@
                       {
                         "id": "kt1_2_s1_c2_t1",
                         "tier": 5,
-                        "label": "Richard I as king: Eleanor of Aquitaine’s",
+                        "label": "Eleanor toured England freeing captives",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "claim to the throne",
-                        "gloss": "Richard I as king: Eleanor of Aquitaine’s"
+                        "gloss": "Eleanor toured England freeing captives"
                       },
                       {
                         "id": "kt1_2_s1_c2_t2",
                         "tier": 5,
-                        "label": "claim to the throne: Gave",
+                        "label": "Eldest surviving son took crown unchallenged",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "power was secured",
-                        "gloss": "claim to the throne: Gave"
+                        "gloss": "Eldest surviving son took crown unchallenged"
                       }
                     ]
                   }
@@ -304,7 +304,7 @@
               {
                 "id": "kt1_2_s2",
                 "tier": 3,
-                "label": "Richard I’s Character as King to John’s",
+                "label": "Richard’s Character vs John & Arthur",
                 "dateChip": "1189–1199",
                 "lessonIndex": 1,
                 "stageIndex": 2,
@@ -315,7 +315,7 @@
                     "id": "kt1_2_s2_c1",
                     "tier": 4,
                     "tag": "Counter",
-                    "label": "Richard’s character → brave",
+                    "label": "Richard’s character → warrior fame",
                     "lessonIndex": 1,
                     "stageIndex": 2,
                     "searchTerm": "character",
@@ -324,20 +324,20 @@
                       {
                         "id": "kt1_2_s2_c1_t1",
                         "tier": 5,
-                        "label": "Richard’s character: Warrior Reputation",
+                        "label": "Fearless warrior won Europe’s chivalric awe",
                         "lessonIndex": 1,
                         "stageIndex": 2,
                         "searchTerm": "character",
-                        "gloss": "Richard’s character: Warrior Reputation"
+                        "gloss": "Fearless warrior won Europe’s chivalric awe"
                       },
                       {
                         "id": "kt1_2_s2_c1_t2",
                         "tier": 5,
-                        "label": "brave: Left barons admiring his glory even",
+                        "label": "Visited England 6 months; drained silver",
                         "lessonIndex": 1,
                         "stageIndex": 2,
                         "searchTerm": "character",
-                        "gloss": "brave: Left barons admiring his glory even"
+                        "gloss": "Visited England 6 months; drained silver"
                       }
                     ]
                   },
@@ -354,20 +354,20 @@
                       {
                         "id": "kt1_2_s2_c2_t1",
                         "tier": 5,
-                        "label": "John as king: Rival Nephew Claim",
+                        "label": "Nephew Arthur held stronger hereditary claim",
                         "lessonIndex": 1,
                         "stageIndex": 3,
                         "searchTerm": "claim to the throne",
-                        "gloss": "John as king: Rival Nephew Claim"
+                        "gloss": "Nephew Arthur held stronger hereditary claim"
                       },
                       {
                         "id": "kt1_2_s2_c2_t2",
                         "tier": 5,
-                        "label": "claim to the throne: Split Anjou",
+                        "label": "Split Anjou & Maine away from England in 1199",
                         "lessonIndex": 1,
                         "stageIndex": 3,
                         "searchTerm": "Prince Arthur of Brittany",
-                        "gloss": "claim to the throne: Split Anjou"
+                        "gloss": "Split Anjou & Maine away from England in 1199"
                       }
                     ]
                   },
@@ -384,20 +384,20 @@
                       {
                         "id": "kt1_2_s2_c3_t1",
                         "tier": 5,
-                        "label": "murder of Prince Arthur: 1203 Disappearance",
+                        "label": "1203 murder of Arthur shattered royal honour",
                         "lessonIndex": 1,
                         "stageIndex": 4,
                         "searchTerm": "character",
-                        "gloss": "murder of Prince Arthur: 1203 Disappearance"
+                        "gloss": "1203 murder of Arthur shattered royal honour"
                       },
                       {
                         "id": "kt1_2_s2_c3_t2",
                         "tier": 5,
-                        "label": "John’s character: Permanently poisoned",
+                        "label": "Suspicious cruelty destroyed baronial trust",
                         "lessonIndex": 1,
                         "stageIndex": 4,
                         "searchTerm": "murder of Prince Arthur",
-                        "gloss": "John’s character: Permanently poisoned"
+                        "gloss": "Suspicious cruelty destroyed baronial trust"
                       }
                     ]
                   }
@@ -414,13 +414,13 @@
             "lessonIndex": 2,
             "stageIndex": 0,
             "searchTerm": "Chief Justiciar",
-            "q2Chain": "Governing England While → Governing During John’s → The Royal Demesne &",
+            "q2Chain": "Richard’s Absence (1189–99) → John’s Presence → Royal Demesne, Scutage & 1207",
             "gloss": "Royal government and finances: How England was governed when Richard was absent, 1189–99 & during King John’s continued presence in England, 1199–1216; Royal revenues: the royal demesne & sheriffs in collecting revenues; feudal incidents; scutage; taxes on moveables & income in 1207",
             "children": [
               {
                 "id": "kt1_3_s1",
                 "tier": 3,
-                "label": "Governing England While Richard Was",
+                "label": "Richard’s Absence vs John’s Presence",
                 "dateChip": "1189–1199",
                 "lessonIndex": 2,
                 "stageIndex": 0,
@@ -431,7 +431,7 @@
                     "id": "kt1_3_s1_c1",
                     "tier": 4,
                     "tag": "Agree",
-                    "label": "Richard was absent, 1189–99 → Chief Justiciar",
+                    "label": "Richard absent (1189–99) → Chief Justiciar",
                     "lessonIndex": 2,
                     "stageIndex": 0,
                     "searchTerm": "Richard was absent, 1189–99",
@@ -440,20 +440,20 @@
                       {
                         "id": "kt1_3_s1_c1_t1",
                         "tier": 5,
-                        "label": "Richard was absent, 1189–99: Hubert",
+                        "label": "Hubert Walter governed smoothly via writs",
                         "lessonIndex": 2,
                         "stageIndex": 0,
                         "searchTerm": "Richard was absent, 1189–99",
-                        "gloss": "Richard was absent, 1189–99: Hubert"
+                        "gloss": "Hubert Walter governed smoothly via writs"
                       },
                       {
                         "id": "kt1_3_s1_c1_t2",
                         "tier": 5,
-                        "label": "Chief Justiciar: Proved the English",
+                        "label": "Pipe Rolls & judges kept justice running",
                         "lessonIndex": 2,
                         "stageIndex": 0,
                         "searchTerm": "William Longchamp",
-                        "gloss": "Chief Justiciar: Proved the English"
+                        "gloss": "Pipe Rolls & judges kept justice running"
                       }
                     ]
                   },
@@ -470,20 +470,20 @@
                       {
                         "id": "kt1_3_s1_c2_t1",
                         "tier": 5,
-                        "label": "King John’s continued presence: Loss of",
+                        "label": "Loss of Normandy kept John inside England",
                         "lessonIndex": 2,
                         "stageIndex": 1,
                         "searchTerm": "King John’s continued presence in England, 1199–1216",
-                        "gloss": "King John’s continued presence: Loss of"
+                        "gloss": "Loss of Normandy kept John inside England"
                       },
                       {
                         "id": "kt1_3_s1_c2_t2",
                         "tier": 5,
-                        "label": "1199–1216: Brought royal judges closer to",
+                        "label": "John toured shires, auditing sheriffs closely",
                         "lessonIndex": 2,
                         "stageIndex": 1,
                         "searchTerm": "King John’s continued presence in England, 1199–1216",
-                        "gloss": "1199–1216: Brought royal judges closer to"
+                        "gloss": "John toured shires, auditing sheriffs closely"
                       }
                     ]
                   }
@@ -492,7 +492,7 @@
               {
                 "id": "kt1_3_s2",
                 "tier": 3,
-                "label": "The Royal Demesne & Role of Sheriffs to",
+                "label": "Royal Demesne, Sheriffs, Scutage & 1207",
                 "dateChip": "1189–1216",
                 "lessonIndex": 2,
                 "stageIndex": 2,
@@ -503,7 +503,7 @@
                     "id": "kt1_3_s2_c1",
                     "tier": 4,
                     "tag": "Feature",
-                    "label": "royal revenues → royal demesne",
+                    "label": "Royal revenues → royal demesne & sheriffs",
                     "lessonIndex": 2,
                     "stageIndex": 2,
                     "searchTerm": "royal revenues",
@@ -512,20 +512,20 @@
                       {
                         "id": "kt1_3_s2_c1_t1",
                         "tier": 5,
-                        "label": "royal revenues: Twice-Yearly Exchequer",
+                        "label": "Sheriffs paid demesne farms at Exchequer",
                         "lessonIndex": 2,
                         "stageIndex": 2,
                         "searchTerm": "royal revenues",
-                        "gloss": "royal revenues: Twice-Yearly Exchequer"
+                        "gloss": "Sheriffs paid demesne farms at Exchequer"
                       },
                       {
                         "id": "kt1_3_s2_c1_t2",
                         "tier": 5,
-                        "label": "royal demesne: Allowed kings to boost",
+                        "label": "Kings auctioned sheriffdoms to highest bidder",
                         "lessonIndex": 2,
                         "stageIndex": 2,
                         "searchTerm": "royal demesne",
-                        "gloss": "royal demesne: Allowed kings to boost"
+                        "gloss": "Kings auctioned sheriffdoms to highest bidder"
                       }
                     ]
                   },
@@ -542,20 +542,20 @@
                       {
                         "id": "kt1_3_s2_c2_t1",
                         "tier": 5,
-                        "label": "feudal incidents: Skyrocketing Scutage Rates",
+                        "label": "John raised scutage 11 times plus high reliefs",
                         "lessonIndex": 2,
                         "stageIndex": 3,
                         "searchTerm": "feudal incidents",
-                        "gloss": "feudal incidents: Skyrocketing Scutage Rates"
+                        "gloss": "John raised scutage 11 times plus high reliefs"
                       },
                       {
                         "id": "kt1_3_s2_c2_t2",
                         "tier": 5,
-                        "label": "scutage: Caused barons to feel exploited",
+                        "label": "Wardships & marriages squeezed baronial heirs",
                         "lessonIndex": 2,
                         "stageIndex": 3,
                         "searchTerm": "scutage",
-                        "gloss": "scutage: Caused barons to feel exploited"
+                        "gloss": "Wardships & marriages squeezed baronial heirs"
                       }
                     ]
                   },
@@ -563,7 +563,7 @@
                     "id": "kt1_3_s2_c3",
                     "tier": 4,
                     "tag": "Agree",
-                    "label": "Taxes on Moveables & Income",
+                    "label": "Taxes on Moveables & Income (1207)",
                     "lessonIndex": 2,
                     "stageIndex": 4,
                     "searchTerm": "taxes on moveables",
@@ -572,20 +572,20 @@
                       {
                         "id": "kt1_3_s2_c3_t1",
                         "tier": 5,
-                        "label": "taxes on moveables and income in 1207",
+                        "label": "1207 Thirteenth taxed cattle, grain & income",
                         "lessonIndex": 2,
                         "stageIndex": 4,
                         "searchTerm": "taxes on moveables",
-                        "gloss": "taxes on moveables and income in 1207"
+                        "gloss": "1207 Thirteenth taxed cattle, grain & income"
                       },
                       {
                         "id": "kt1_3_s2_c3_t2",
                         "tier": 5,
-                        "label": "£60,000 yield: Raised sixty thousand pounds",
+                        "label": "Raised £60,000 yet bred tax bitterness",
                         "lessonIndex": 2,
                         "stageIndex": 4,
                         "searchTerm": "taxes on moveables",
-                        "gloss": "£60,000 yield: Raised sixty thousand pounds"
+                        "gloss": "Raised £60,000 yet bred tax bitterness"
                       }
                     ]
                   }
@@ -602,13 +602,13 @@
             "lessonIndex": 3,
             "stageIndex": 0,
             "searchTerm": "Open-field system",
-            "q2Chain": "The Countryside: Agricul → Towns & Their Role in → Jews in Medieval England",
+            "q2Chain": "Countryside & Farming → Chartered Towns & Wool → Medieval Jews & 1189–90 Pogroms",
             "gloss": "English society: Countryside: the nature of agriculture & peasant life; Towns: life in towns; their role in the economy; Jews in Medieval England: legal status; role in moneylending; antisemitism; the causes & extent of the pogroms of 1189–90 coronation of Richard I; royal exploitation via taxes",
             "children": [
               {
                 "id": "kt1_4_s1",
                 "tier": 3,
-                "label": "The Countryside: Agriculture & Peasant",
+                "label": "Countryside Villages & Chartered Towns",
                 "dateChip": "1189–1216",
                 "lessonIndex": 3,
                 "stageIndex": 0,
@@ -619,7 +619,7 @@
                     "id": "kt1_4_s1_c1",
                     "tier": 4,
                     "tag": "Counter",
-                    "label": "countryside → nature of agriculture",
+                    "label": "Countryside → three-field agriculture",
                     "lessonIndex": 3,
                     "stageIndex": 0,
                     "searchTerm": "countryside",
@@ -628,20 +628,20 @@
                       {
                         "id": "kt1_4_s1_c1_t1",
                         "tier": 5,
-                        "label": "countryside: Three-Field Crop Rotation",
+                        "label": "9 in 10 farmed open strips in 3-field rotation",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "countryside",
-                        "gloss": "countryside: Three-Field Crop Rotation"
+                        "gloss": "9 in 10 farmed open strips in 3-field rotation"
                       },
                       {
                         "id": "kt1_4_s1_c1_t2",
                         "tier": 5,
-                        "label": "nature of agriculture: Ensured rural",
+                        "label": "Villeins endured famine risk & manor tolls",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "nature of agriculture",
-                        "gloss": "nature of agriculture: Ensured rural"
+                        "gloss": "Villeins endured famine risk & manor tolls"
                       }
                     ]
                   },
@@ -658,20 +658,20 @@
                       {
                         "id": "kt1_4_s1_c2_t1",
                         "tier": 5,
-                        "label": "Towns: Purchased Royal Charters",
+                        "label": "Royal charters freed towns from local lords",
                         "lessonIndex": 3,
                         "stageIndex": 1,
                         "searchTerm": "life in towns",
-                        "gloss": "Towns: Purchased Royal Charters"
+                        "gloss": "Royal charters freed towns from local lords"
                       },
                       {
                         "id": "kt1_4_s1_c2_t2",
                         "tier": 5,
-                        "label": "life in towns: Generated booming wool and",
+                        "label": "Craft guilds & wool ports enriched Crown",
                         "lessonIndex": 3,
                         "stageIndex": 1,
                         "searchTerm": "towns",
-                        "gloss": "life in towns: Generated booming wool and"
+                        "gloss": "Craft guilds & wool ports enriched Crown"
                       }
                     ]
                   }
@@ -680,7 +680,7 @@
               {
                 "id": "kt1_4_s2",
                 "tier": 3,
-                "label": "Jews in Medieval England: Legal Status",
+                "label": "Jews in England: Pogroms & Exploitation",
                 "dateChip": "1189–1216",
                 "lessonIndex": 3,
                 "stageIndex": 2,
@@ -691,7 +691,7 @@
                     "id": "kt1_4_s2_c1",
                     "tier": 4,
                     "tag": "Why",
-                    "label": "Jews in Medieval England → legal status",
+                    "label": "Jews in England → legal status & loans",
                     "lessonIndex": 3,
                     "stageIndex": 2,
                     "searchTerm": "Jews in Medieval England",
@@ -700,20 +700,20 @@
                       {
                         "id": "kt1_4_s2_c1_t1",
                         "tier": 5,
-                        "label": "Jews in Medieval England: Church Usury Ban",
+                        "label": "Usury ban left lending to Crown-owned Jews",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "Jews in Medieval England",
-                        "gloss": "Jews in Medieval England: Church Usury Ban"
+                        "gloss": "Usury ban left lending to Crown-owned Jews"
                       },
                       {
                         "id": "kt1_4_s2_c1_t2",
                         "tier": 5,
-                        "label": "legal status: Made Jewish financiers",
+                        "label": "Funded castles & abbeys under royal protection",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "legal status",
-                        "gloss": "legal status: Made Jewish financiers"
+                        "gloss": "Funded castles & abbeys under royal protection"
                       }
                     ]
                   },
@@ -730,20 +730,20 @@
                       {
                         "id": "kt1_4_s2_c2_t1",
                         "tier": 5,
-                        "label": "antisemitism: Coronation Brawl + Crusade",
+                        "label": "1189 coronation brawl sparked crusade pogroms",
                         "lessonIndex": 3,
                         "stageIndex": 3,
                         "searchTerm": "antisemitism",
-                        "gloss": "antisemitism: Coronation Brawl + Crusade"
+                        "gloss": "1189 coronation brawl sparked crusade pogroms"
                       },
                       {
                         "id": "kt1_4_s2_c2_t2",
                         "tier": 5,
-                        "label": "causes and extent: Culminated in the",
+                        "label": "150 died at York (1190); debt deeds burned",
                         "lessonIndex": 3,
                         "stageIndex": 3,
                         "searchTerm": "coronation of Richard I",
-                        "gloss": "causes and extent: Culminated in the"
+                        "gloss": "150 died at York (1190); debt deeds burned"
                       }
                     ]
                   },
@@ -760,20 +760,20 @@
                       {
                         "id": "kt1_4_s2_c3_t1",
                         "tier": 5,
-                        "label": "royal exploitation via taxes: 1210 Bristol",
+                        "label": "1210 Bristol Tallage extorted 66,000 marks",
                         "lessonIndex": 3,
                         "stageIndex": 4,
                         "searchTerm": "Exchequer of the Jews",
-                        "gloss": "royal exploitation via taxes: 1210 Bristol"
+                        "gloss": "1210 Bristol Tallage extorted 66,000 marks"
                       },
                       {
                         "id": "kt1_4_s2_c3_t2",
                         "tier": 5,
-                        "label": "Exchequer of the Jews: Left Jewish families",
+                        "label": "Exchequer of Jews tracked loans in chests",
                         "lessonIndex": 3,
                         "stageIndex": 4,
                         "searchTerm": "royal exploitation via taxes",
-                        "gloss": "Exchequer of the Jews: Left Jewish families"
+                        "gloss": "Exchequer of Jews tracked loans in chests"
                       }
                     ]
                   }
@@ -805,13 +805,13 @@
             "lessonIndex": 4,
             "stageIndex": 0,
             "searchTerm": "Pilgrimage",
-            "q2Chain": "The Concept of Crusade → Attitudes in England to → Composition of the Engli",
+            "q2Chain": "Concept of Crusade → Attitudes in England → Composition of the Crusader Army",
             "gloss": "The nature of crusading: Concept of crusade & attitudes in England to the crusades; Nature of the English crusading army: who they were, why they went",
             "children": [
               {
                 "id": "kt2_1_s1",
                 "tier": 3,
-                "label": "The Concept of Crusade & Attitudes in",
+                "label": "Concept of Crusade & English Attitudes",
                 "dateChip": "1187–1189",
                 "lessonIndex": 4,
                 "stageIndex": 0,
@@ -822,7 +822,7 @@
                     "id": "kt2_1_s1_c1",
                     "tier": 4,
                     "tag": "Feature",
-                    "label": "concept of crusade → holy war",
+                    "label": "Concept of crusade → holy war & indulgence",
                     "lessonIndex": 4,
                     "stageIndex": 0,
                     "searchTerm": "concept of crusade",
@@ -831,20 +831,20 @@
                       {
                         "id": "kt2_1_s1_c1_t1",
                         "tier": 5,
-                        "label": "concept of crusade: Pope Gregory VIII",
+                        "label": "Pope Gregory VIII offered full sin forgiveness",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "concept of crusade",
-                        "gloss": "concept of crusade: Pope Gregory VIII"
+                        "gloss": "Pope Gregory VIII offered full sin forgiveness"
                       },
                       {
                         "id": "kt2_1_s1_c1_t2",
                         "tier": 5,
-                        "label": "holy war: Turned sacred pilgrimage and holy",
+                        "label": "Red cross blended pilgrimage with holy war",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "pilgrimage",
-                        "gloss": "holy war: Turned sacred pilgrimage and holy"
+                        "gloss": "Red cross blended pilgrimage with holy war"
                       }
                     ]
                   },
@@ -861,20 +861,20 @@
                       {
                         "id": "kt2_1_s1_c2_t1",
                         "tier": 5,
-                        "label": "attitudes in England to the crusades",
+                        "label": "Baldwin’s sermons drew thousands of recruits",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "attitudes in England",
-                        "gloss": "attitudes in England to the crusades"
+                        "gloss": "Baldwin’s sermons drew thousands of recruits"
                       },
                       {
                         "id": "kt2_1_s1_c2_t2",
                         "tier": 5,
-                        "label": "preaching: Divided enthusiastic vow-takers",
+                        "label": "1188 Saladin Tithe drew heavy resentment",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "Archbishop Baldwin of Canterbury",
-                        "gloss": "preaching: Divided enthusiastic vow-takers"
+                        "gloss": "1188 Saladin Tithe drew heavy resentment"
                       }
                     ]
                   }
@@ -883,7 +883,7 @@
               {
                 "id": "kt2_1_s2",
                 "tier": 3,
-                "label": "Composition of the English Crusading",
+                "label": "English Crusading Army: Ranks & Motives",
                 "dateChip": "1189–1190",
                 "lessonIndex": 4,
                 "stageIndex": 2,
@@ -894,7 +894,7 @@
                     "id": "kt2_1_s2_c1",
                     "tier": 4,
                     "tag": "Agree",
-                    "label": "nature of the English crusading army → who",
+                    "label": "English crusading army → mixed ranks",
                     "lessonIndex": 4,
                     "stageIndex": 2,
                     "searchTerm": "English crusading army",
@@ -903,20 +903,20 @@
                       {
                         "id": "kt2_1_s2_c1_t1",
                         "tier": 5,
-                        "label": "nature of the English crusading army",
+                        "label": "Included earls, archers, sappers & camp women",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "English crusading army",
-                        "gloss": "nature of the English crusading army"
+                        "gloss": "Included earls, archers, sappers & camp women"
                       },
                       {
                         "id": "kt2_1_s2_c1_t2",
                         "tier": 5,
-                        "label": "who they were: Turned England’s 1190",
+                        "label": "Sailed east in 1190 aboard over 100 ships",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "who they were",
-                        "gloss": "who they were: Turned England’s 1190"
+                        "gloss": "Sailed east in 1190 aboard over 100 ships"
                       }
                     ]
                   },
@@ -933,20 +933,20 @@
                       {
                         "id": "kt2_1_s2_c2_t1",
                         "tier": 5,
-                        "label": "why they went: Faith in papal indulgences",
+                        "label": "Went for salvation, chivalry & paused debts",
                         "lessonIndex": 4,
                         "stageIndex": 3,
                         "searchTerm": "why they went",
-                        "gloss": "why they went: Faith in papal indulgences"
+                        "gloss": "Went for salvation, chivalry & paused debts"
                       },
                       {
                         "id": "kt2_1_s2_c2_t2",
                         "tier": 5,
-                        "label": "religious salvation: Moved barons",
+                        "label": "Ordinary soldiers sought silver pay & glory",
                         "lessonIndex": 4,
                         "stageIndex": 3,
                         "searchTerm": "why they went",
-                        "gloss": "religious salvation: Moved barons"
+                        "gloss": "Ordinary soldiers sought silver pay & glory"
                       }
                     ]
                   },
@@ -963,20 +963,20 @@
                       {
                         "id": "kt2_1_s2_c3_t1",
                         "tier": 5,
-                        "label": "military discipline: Richard’s strict",
+                        "label": "Strict Chinon naval laws punished ship crime",
                         "lessonIndex": 4,
                         "stageIndex": 4,
                         "searchTerm": "Knights Templar",
-                        "gloss": "military discipline: Richard’s strict"
+                        "gloss": "Strict Chinon naval laws punished ship crime"
                       },
                       {
                         "id": "kt2_1_s2_c3_t2",
                         "tier": 5,
-                        "label": "Knights Templar: Kept thousands of soldiers",
+                        "label": "Allied with veteran Templars & Hospitallers",
                         "lessonIndex": 4,
                         "stageIndex": 4,
                         "searchTerm": "Knights Templar",
-                        "gloss": "Knights Templar: Kept thousands of soldiers"
+                        "gloss": "Allied with veteran Templars & Hospitallers"
                       }
                     ]
                   }
@@ -993,13 +993,13 @@
             "lessonIndex": 5,
             "stageIndex": 0,
             "searchTerm": "Saladin",
-            "q2Chain": "Immediate Causes & Richa → Acre Captured & Quarrel → Military Victory at",
+            "q2Chain": "Crusade Causes & Motives → Acre & Philip II Quarrel → Arsuf, Jerusalem & Jaffa",
             "gloss": "Richard and the Third Crusade: Immediate causes of the Third Crusade; Richard’s motives for involvement in the Third Crusade; Richard’s quarrel with Philip II; Richard’s military victories at Acre & Arsuf; Failure to recapture Jerusalem",
             "children": [
               {
                 "id": "kt2_2_s1",
                 "tier": 3,
-                "label": "Immediate Causes & Richard’s Motives &",
+                "label": "Third Crusade Causes, Acre & Philip II",
                 "dateChip": "1187–1191",
                 "lessonIndex": 5,
                 "stageIndex": 0,
@@ -1010,7 +1010,7 @@
                     "id": "kt2_2_s1_c1",
                     "tier": 4,
                     "tag": "Why",
-                    "label": "immediate causes → Richard’s motives",
+                    "label": "Immediate causes → Richard’s motives",
                     "lessonIndex": 5,
                     "stageIndex": 0,
                     "searchTerm": "immediate causes",
@@ -1019,20 +1019,20 @@
                       {
                         "id": "kt2_2_s1_c1_t1",
                         "tier": 5,
-                        "label": "immediate causes: Conquest of Cyprus",
+                        "label": "Saladin’s 1187 Hattin win took Jerusalem",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "immediate causes",
-                        "gloss": "immediate causes: Conquest of Cyprus"
+                        "gloss": "Saladin’s 1187 Hattin win took Jerusalem"
                       },
                       {
                         "id": "kt2_2_s1_c1_t2",
                         "tier": 5,
-                        "label": "Richard’s motives: Turned Richard into the",
+                        "label": "Richard took Cyprus as vital supply base",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "Saladin",
-                        "gloss": "Richard’s motives: Turned Richard into the"
+                        "gloss": "Richard took Cyprus as vital supply base"
                       }
                     ]
                   },
@@ -1049,20 +1049,20 @@
                       {
                         "id": "kt2_2_s1_c2_t1",
                         "tier": 5,
-                        "label": "quarrel with Philip II: Philip’s Early",
+                        "label": "Quarrelled over Alice, Cyprus & Jerusalem",
                         "lessonIndex": 5,
                         "stageIndex": 1,
                         "searchTerm": "quarrel with Philip II",
-                        "gloss": "quarrel with Philip II: Philip’s Early"
+                        "gloss": "Quarrelled over Alice, Cyprus & Jerusalem"
                       },
                       {
                         "id": "kt2_2_s1_c2_t2",
                         "tier": 5,
-                        "label": "Acre: Won Outremer’s prime harbour yet left",
+                        "label": "Captured Acre (1191); Philip sailed home early",
                         "lessonIndex": 5,
                         "stageIndex": 1,
                         "searchTerm": "Acre",
-                        "gloss": "Acre: Won Outremer’s prime harbour yet left"
+                        "gloss": "Captured Acre (1191); Philip sailed home early"
                       }
                     ]
                   }
@@ -1071,7 +1071,7 @@
               {
                 "id": "kt2_2_s2",
                 "tier": 3,
-                "label": "Military Victory at Arsuf to Jaffa &",
+                "label": "Arsuf Victory, Jerusalem & Treaty of Jaffa",
                 "dateChip": "7 Sept 1191",
                 "lessonIndex": 5,
                 "stageIndex": 2,
@@ -1082,7 +1082,7 @@
                     "id": "kt2_2_s2_c1",
                     "tier": 4,
                     "tag": "Counter",
-                    "label": "military victories at Acre and Arsuf →",
+                    "label": "Acre & Arsuf → victory over Saladin",
                     "lessonIndex": 5,
                     "stageIndex": 2,
                     "searchTerm": "Arsuf",
@@ -1091,20 +1091,20 @@
                       {
                         "id": "kt2_2_s2_c1_t1",
                         "tier": 5,
-                        "label": "military victories at Acre and Arsuf: Arsuf",
+                        "label": "Richard’s Arsuf charge shattered Saladin",
                         "lessonIndex": 5,
                         "stageIndex": 2,
                         "searchTerm": "Arsuf",
-                        "gloss": "military victories at Acre and Arsuf: Arsuf"
+                        "gloss": "Richard’s Arsuf charge shattered Saladin"
                       },
                       {
                         "id": "kt2_2_s2_c1_t2",
                         "tier": 5,
-                        "label": "discipline: Opened Jaffa port cleanly yet",
+                        "label": "Secured coastal Jaffa without total defeat",
                         "lessonIndex": 5,
                         "stageIndex": 2,
                         "searchTerm": "Arsuf",
-                        "gloss": "discipline: Opened Jaffa port cleanly yet"
+                        "gloss": "Secured coastal Jaffa without total defeat"
                       }
                     ]
                   },
@@ -1121,20 +1121,20 @@
                       {
                         "id": "kt2_2_s2_c2_t1",
                         "tier": 5,
-                        "label": "failure to recapture Jerusalem: Poisoned",
+                        "label": "Winter rain, poisoned wells & rotted supplies",
                         "lessonIndex": 5,
                         "stageIndex": 3,
                         "searchTerm": "failure to recapture Jerusalem",
-                        "gloss": "failure to recapture Jerusalem: Poisoned"
+                        "gloss": "Winter rain, poisoned wells & rotted supplies"
                       },
                       {
                         "id": "kt2_2_s2_c2_t2",
                         "tier": 5,
-                        "label": "winter rains: Forced Richard to order a",
+                        "label": "Templars warned city could not be held",
                         "lessonIndex": 5,
                         "stageIndex": 3,
                         "searchTerm": "failure to recapture Jerusalem",
-                        "gloss": "winter rains: Forced Richard to order a"
+                        "gloss": "Templars warned city could not be held"
                       }
                     ]
                   },
@@ -1151,20 +1151,20 @@
                       {
                         "id": "kt2_2_s2_c3_t1",
                         "tier": 5,
-                        "label": "Treaty of Jaffa: Mutual Exhaustion & Peace",
+                        "label": "1192 Treaty of Jaffa gave 3-year pilgrim truce",
                         "lessonIndex": 5,
                         "stageIndex": 4,
                         "searchTerm": "Jaffa & the Three-Year Truce with Saladin",
-                        "gloss": "Treaty of Jaffa: Mutual Exhaustion & Peace"
+                        "gloss": "1192 Treaty of Jaffa gave 3-year pilgrim truce"
                       },
                       {
                         "id": "kt2_2_s2_c3_t2",
                         "tier": 5,
-                        "label": "Saladin mutual respect: Ended the Third",
+                        "label": "Coastal Crusader towns survived for a century",
                         "lessonIndex": 5,
                         "stageIndex": 4,
                         "searchTerm": "Jaffa & the Three-Year Truce with Saladin",
-                        "gloss": "Saladin mutual respect: Ended the Third"
+                        "gloss": "Coastal Crusader towns survived for a century"
                       }
                     ]
                   }
@@ -1181,13 +1181,13 @@
             "lessonIndex": 6,
             "stageIndex": 0,
             "searchTerm": "Aquileia",
-            "q2Chain": "Richard’s Return from → Richard’s Capture Near → The Colossal 150,000-Mar",
+            "q2Chain": "Shipwreck & Capture → 150,000-Mark Ransom → Tax Burden & 1194 Release",
             "gloss": "Aftermath of the crusade: Richard’s return from the Holy Land; Richard’s capture, the ransom & its burden on England",
             "children": [
               {
                 "id": "kt2_3_s1",
                 "tier": 3,
-                "label": "Richard’s Return from the Holy Land &",
+                "label": "Richard’s Return & Capture Near Vienna",
                 "dateChip": "Oct–Dec 1192",
                 "lessonIndex": 6,
                 "stageIndex": 0,
@@ -1198,7 +1198,7 @@
                     "id": "kt2_3_s1_c1",
                     "tier": 4,
                     "tag": "Agree",
-                    "label": "return from the Holy Land → shipwreck",
+                    "label": "Return from Holy Land → Adriatic shipwreck",
                     "lessonIndex": 6,
                     "stageIndex": 0,
                     "searchTerm": "return from the Holy Land",
@@ -1207,20 +1207,20 @@
                       {
                         "id": "kt2_3_s1_c1_t1",
                         "tier": 5,
-                        "label": "return from the Holy Land: Philip II",
+                        "label": "French ambush forced disguised overland trek",
                         "lessonIndex": 6,
                         "stageIndex": 0,
                         "searchTerm": "return from the Holy Land",
-                        "gloss": "return from the Holy Land: Philip II"
+                        "gloss": "French ambush forced disguised overland trek"
                       },
                       {
                         "id": "kt2_3_s1_c1_t2",
                         "tier": 5,
-                        "label": "shipwreck: Left England’s disguised king",
+                        "label": "Adriatic wreck sent Richard into Austria",
                         "lessonIndex": 6,
                         "stageIndex": 0,
                         "searchTerm": "return from the Holy Land",
-                        "gloss": "shipwreck: Left England’s disguised king"
+                        "gloss": "Adriatic wreck sent Richard into Austria"
                       }
                     ]
                   },
@@ -1228,7 +1228,7 @@
                     "id": "kt2_3_s1_c2",
                     "tier": 4,
                     "tag": "Counter",
-                    "label": "Richard’s Capture Near Vienna",
+                    "label": "Richard’s Capture Near Vienna (Dec 1192)",
                     "lessonIndex": 6,
                     "stageIndex": 1,
                     "searchTerm": "Richard’s capture",
@@ -1237,20 +1237,20 @@
                       {
                         "id": "kt2_3_s1_c2_t1",
                         "tier": 5,
-                        "label": "Richard’s capture: Recognised Golden Coins",
+                        "label": "Gold coins & ring gave Richard away at Vienna",
                         "lessonIndex": 6,
                         "stageIndex": 1,
                         "searchTerm": "Richard’s capture",
-                        "gloss": "Richard’s capture: Recognised Golden Coins"
+                        "gloss": "Gold coins & ring gave Richard away at Vienna"
                       },
                       {
                         "id": "kt2_3_s1_c2_t2",
                         "tier": 5,
-                        "label": "Leopold V: Handed Europe’s mightiest",
+                        "label": "Duke Leopold sold Richard to Emperor Henry VI",
                         "lessonIndex": 6,
                         "stageIndex": 1,
                         "searchTerm": "Emperor Henry VI",
-                        "gloss": "Leopold V: Handed Europe’s mightiest"
+                        "gloss": "Duke Leopold sold Richard to Emperor Henry VI"
                       }
                     ]
                   }
@@ -1259,7 +1259,7 @@
               {
                 "id": "kt2_3_s2",
                 "tier": 3,
-                "label": "The Colossal 150,000-Mark Ransom to",
+                "label": "The 150,000-Mark Ransom & Tax Burden",
                 "dateChip": "1193–1194",
                 "lessonIndex": 6,
                 "stageIndex": 2,
@@ -1270,7 +1270,7 @@
                     "id": "kt2_3_s2_c1",
                     "tier": 4,
                     "tag": "Feature",
-                    "label": "ransom → 150,000 marks",
+                    "label": "Ransom → 150,000 silver marks",
                     "lessonIndex": 6,
                     "stageIndex": 2,
                     "searchTerm": "ransom",
@@ -1279,20 +1279,20 @@
                       {
                         "id": "kt2_3_s2_c1_t1",
                         "tier": 5,
-                        "label": "ransom: Emperor’s Price",
+                        "label": "150,000 marks equalled two years’ Crown income",
                         "lessonIndex": 6,
                         "stageIndex": 2,
                         "searchTerm": "ransom",
-                        "gloss": "ransom: Emperor’s Price"
+                        "gloss": "150,000 marks equalled two years’ Crown income"
                       },
                       {
                         "id": "kt2_3_s2_c1_t2",
                         "tier": 5,
-                        "label": "150,000 marks: Tested the efficiency of",
+                        "label": "Tested Eleanor & English treasury efficiency",
                         "lessonIndex": 6,
                         "stageIndex": 2,
                         "searchTerm": "ransom",
-                        "gloss": "150,000 marks: Tested the efficiency of"
+                        "gloss": "Tested Eleanor & English treasury efficiency"
                       }
                     ]
                   },
@@ -1309,20 +1309,20 @@
                       {
                         "id": "kt2_3_s2_c2_t1",
                         "tier": 5,
-                        "label": "burden on England: Nationwide Silver Drive",
+                        "label": "25% lay income tax plus Cistercian wool clip",
                         "lessonIndex": 6,
                         "stageIndex": 3,
                         "searchTerm": "burden on England",
-                        "gloss": "burden on England: Nationwide Silver Drive"
+                        "gloss": "25% lay income tax plus Cistercian wool clip"
                       },
                       {
                         "id": "kt2_3_s2_c2_t2",
                         "tier": 5,
-                        "label": "25% income tax: Drained precious silver",
+                        "label": "Melted church chalices & squeezed towns",
                         "lessonIndex": 6,
                         "stageIndex": 3,
                         "searchTerm": "Rievaulx",
-                        "gloss": "25% income tax: Drained precious silver"
+                        "gloss": "Melted church chalices & squeezed towns"
                       }
                     ]
                   },
@@ -1330,7 +1330,7 @@
                     "id": "kt2_3_s2_c3",
                     "tier": 4,
                     "tag": "Agree",
-                    "label": "Release, Crushing John & Second Crown",
+                    "label": "1194 Release, Crushing John & Second Crown",
                     "lessonIndex": 6,
                     "stageIndex": 4,
                     "searchTerm": "1194 release",
@@ -1339,20 +1339,20 @@
                       {
                         "id": "kt2_3_s2_c3_t1",
                         "tier": 5,
-                        "label": "1194 release: Return & Forgiveness of John",
+                        "label": "Released 1194; retook John’s Nottingham rebels",
                         "lessonIndex": 6,
                         "stageIndex": 4,
                         "searchTerm": "Release, Crushing John & Second Crown",
-                        "gloss": "1194 release: Return & Forgiveness of John"
+                        "gloss": "Released 1194; retook John’s Nottingham rebels"
                       },
                       {
                         "id": "kt2_3_s2_c3_t2",
                         "tier": 5,
-                        "label": "Prince John revolt: Left England drained of",
+                        "label": "Pardoned John & sailed back to Normandy",
                         "lessonIndex": 6,
                         "stageIndex": 4,
                         "searchTerm": "Release, Crushing John & Second Crown",
-                        "gloss": "Prince John revolt: Left England drained of"
+                        "gloss": "Pardoned John & sailed back to Normandy"
                       }
                     ]
                   }
@@ -1364,18 +1364,18 @@
             "id": "kt2_4",
             "code": "2.4",
             "tier": 2,
-            "label": "4 Richard, John and the loss of",
+            "label": "4 Richard, John & loss of Normandy",
             "dateChip": "1194–1204",
             "lessonIndex": 7,
             "stageIndex": 0,
             "searchTerm": "Treaty of Le Goulet",
-            "q2Chain": "Competing Aims: Richard → Chateau Gaillard: Cost → Strategic Importance of",
+            "q2Chain": "Normandy Rivalry → Chateau Gaillard (1196–98) → 1204 Fall of Chateau Gaillard",
             "gloss": "Richard, John and the loss of Normandy: Competing aims of Richard & John & Philip II in Normandy; Richard & Chateau Gaillard: its cost & importance; John & the fall of Chateau Gaillard; the loss of Normandy 1204",
             "children": [
               {
                 "id": "kt2_4_s1",
                 "tier": 3,
-                "label": "Competing Aims: Richard, John & Philip",
+                "label": "Normandy Rivalry & Chateau Gaillard",
                 "dateChip": "1194–1200",
                 "lessonIndex": 7,
                 "stageIndex": 0,
@@ -1386,7 +1386,7 @@
                     "id": "kt2_4_s1_c1",
                     "tier": 4,
                     "tag": "Counter",
-                    "label": "competing aims → Richard and John and Philip",
+                    "label": "Normandy rivalry → Richard, John & Philip",
                     "lessonIndex": 7,
                     "stageIndex": 0,
                     "searchTerm": "competing aims",
@@ -1395,20 +1395,20 @@
                       {
                         "id": "kt2_4_s1_c1_t1",
                         "tier": 5,
-                        "label": "competing aims: Capetian Drive to the Sea",
+                        "label": "Philip II fought to expel Plantagenets",
                         "lessonIndex": 7,
                         "stageIndex": 0,
                         "searchTerm": "competing aims",
-                        "gloss": "competing aims: Capetian Drive to the Sea"
+                        "gloss": "Philip II fought to expel Plantagenets"
                       },
                       {
                         "id": "kt2_4_s1_c1_t2",
                         "tier": 5,
-                        "label": "Richard and John and Philip II in Normandy",
+                        "label": "Seine valley became Europe’s key war zone",
                         "lessonIndex": 7,
                         "stageIndex": 0,
                         "searchTerm": "Philip II",
-                        "gloss": "Richard and John and Philip II in Normandy"
+                        "gloss": "Seine valley became Europe’s key war zone"
                       }
                     ]
                   },
@@ -1425,20 +1425,20 @@
                       {
                         "id": "kt2_4_s1_c2_t1",
                         "tier": 5,
-                        "label": "Richard and Chateau Gaillard: Spending",
+                        "label": "Cost £12,000 at Les Andelys (1196–98)",
                         "lessonIndex": 7,
                         "stageIndex": 1,
                         "searchTerm": "Chateau Gaillard",
-                        "gloss": "Richard and Chateau Gaillard: Spending"
+                        "gloss": "Cost £12,000 at Les Andelys (1196–98)"
                       },
                       {
                         "id": "kt2_4_s1_c2_t2",
                         "tier": 5,
-                        "label": "cost: Made Chateau Gaillard a costly",
+                        "label": "Curved concentric walls blocked siege miners",
                         "lessonIndex": 7,
                         "stageIndex": 1,
                         "searchTerm": "Richard and Chateau Gaillard",
-                        "gloss": "cost: Made Chateau Gaillard a costly"
+                        "gloss": "Curved concentric walls blocked siege miners"
                       }
                     ]
                   }
@@ -1447,7 +1447,7 @@
               {
                 "id": "kt2_4_s2",
                 "tier": 3,
-                "label": "Strategic Importance of Chateau",
+                "label": "Fall of Chateau Gaillard & Normandy (1204)",
                 "dateChip": "1198–1203",
                 "lessonIndex": 7,
                 "stageIndex": 2,
@@ -1467,20 +1467,20 @@
                       {
                         "id": "kt2_4_s2_c1_t1",
                         "tier": 5,
-                        "label": "Chateau Gaillard importance: Seine River",
+                        "label": "Blocked Philip’s Seine route to Rouen",
                         "lessonIndex": 7,
                         "stageIndex": 2,
                         "searchTerm": "Chateau Gaillard’s importance",
-                        "gloss": "Chateau Gaillard importance: Seine River"
+                        "gloss": "Blocked Philip’s Seine route to Rouen"
                       },
                       {
                         "id": "kt2_4_s2_c1_t2",
                         "tier": 5,
-                        "label": "Rouen: Held the entire Anglo-Norman duchy",
+                        "label": "Served as Richard’s forward base toward Paris",
                         "lessonIndex": 7,
                         "stageIndex": 2,
                         "searchTerm": "Roger de Lacy",
-                        "gloss": "Rouen: Held the entire Anglo-Norman duchy"
+                        "gloss": "Served as Richard’s forward base toward Paris"
                       }
                     ]
                   },
@@ -1497,20 +1497,20 @@
                       {
                         "id": "kt2_4_s2_c2_t1",
                         "tier": 5,
-                        "label": "John and the fall of Chateau Gaillard: King",
+                        "label": "Botched 1203 relief; John retreated to England",
                         "lessonIndex": 7,
                         "stageIndex": 3,
                         "searchTerm": "John and the fall of Chateau Gaillard",
-                        "gloss": "John and the fall of Chateau Gaillard: King"
+                        "gloss": "Botched 1203 relief; John retreated to England"
                       },
                       {
                         "id": "kt2_4_s2_c2_t2",
                         "tier": 5,
-                        "label": "1203–04 siege: Left French climbers",
+                        "label": "French entered via latrine chute (March 1204)",
                         "lessonIndex": 7,
                         "stageIndex": 3,
                         "searchTerm": "John and the fall of Chateau Gaillard",
-                        "gloss": "1203–04 siege: Left French climbers"
+                        "gloss": "French entered via latrine chute (March 1204)"
                       }
                     ]
                   },
@@ -1527,20 +1527,20 @@
                       {
                         "id": "kt2_4_s2_c3_t1",
                         "tier": 5,
-                        "label": "loss of Normandy: Surrender of Rouen",
+                        "label": "Rouen fell (1204), ending 138-year union",
                         "lessonIndex": 7,
                         "stageIndex": 4,
                         "searchTerm": "loss of Normandy",
-                        "gloss": "loss of Normandy: Surrender of Rouen"
+                        "gloss": "Rouen fell (1204), ending 138-year union"
                       },
                       {
                         "id": "kt2_4_s2_c3_t2",
                         "tier": 5,
-                        "label": "Softsword: Confined John inside England and",
+                        "label": "Loss of Normandy trapped John inside England",
                         "lessonIndex": 7,
                         "stageIndex": 4,
                         "searchTerm": "loss of Normandy",
-                        "gloss": "Softsword: Confined John inside England and"
+                        "gloss": "Loss of Normandy trapped John inside England"
                       }
                     ]
                   }
@@ -1572,13 +1572,13 @@
             "lessonIndex": 8,
             "stageIndex": 0,
             "searchTerm": "Papacy",
-            "q2Chain": "Causes of the Canterbury → The Papal Interdict → John Strikes Back &",
+            "q2Chain": "Canterbury Election Dispute → Papal Interdict (1208) → 1213 Reconciliation at Dover",
             "gloss": "The dispute with the Papacy: Causes of the dispute; The Interdict & its impact on everyday life; Significance: reconciliation between John & Innocent III",
             "children": [
               {
                 "id": "kt3_1_s1",
                 "tier": 3,
-                "label": "Causes of the Canterbury Dispute & The",
+                "label": "Canterbury Dispute & Papal Interdict",
                 "dateChip": "1205–1207",
                 "lessonIndex": 8,
                 "stageIndex": 0,
@@ -1589,7 +1589,7 @@
                     "id": "kt3_1_s1_c1",
                     "tier": 4,
                     "tag": "Feature",
-                    "label": "dispute with the Papacy → Stephen Langton",
+                    "label": "Dispute with Papacy → Stephen Langton",
                     "lessonIndex": 8,
                     "stageIndex": 0,
                     "searchTerm": "dispute",
@@ -1598,20 +1598,20 @@
                       {
                         "id": "kt3_1_s1_c1_t1",
                         "tier": 5,
-                        "label": "dispute with the Papacy: Death of",
+                        "label": "1205 Hubert Walter death sparked rival picks",
                         "lessonIndex": 8,
                         "stageIndex": 0,
                         "searchTerm": "dispute",
-                        "gloss": "dispute with the Papacy: Death of"
+                        "gloss": "1205 Hubert Walter death sparked rival picks"
                       },
                       {
                         "id": "kt3_1_s1_c1_t2",
                         "tier": 5,
-                        "label": "Stephen Langton: Turned a local church",
+                        "label": "John rejected Innocent III’s pick Langton",
                         "lessonIndex": 8,
                         "stageIndex": 0,
                         "searchTerm": "Stephen Langton",
-                        "gloss": "Stephen Langton: Turned a local church"
+                        "gloss": "John rejected Innocent III’s pick Langton"
                       }
                     ]
                   },
@@ -1628,20 +1628,20 @@
                       {
                         "id": "kt3_1_s1_c2_t1",
                         "tier": 5,
-                        "label": "Interdict: John’s refusal to admit Stephen",
+                        "label": "1208 Interdict halted Mass & church burials",
                         "lessonIndex": 8,
                         "stageIndex": 1,
                         "searchTerm": "Pope Innocent III",
-                        "gloss": "Interdict: John’s refusal to admit Stephen"
+                        "gloss": "1208 Interdict halted Mass & church burials"
                       },
                       {
                         "id": "kt3_1_s1_c2_t2",
                         "tier": 5,
-                        "label": "implications for everyday life: Silenced",
+                        "label": "Silenced bells terrified ordinary Christians",
                         "lessonIndex": 8,
                         "stageIndex": 1,
                         "searchTerm": "Interdict",
-                        "gloss": "implications for everyday life: Silenced"
+                        "gloss": "Silenced bells terrified ordinary Christians"
                       }
                     ]
                   }
@@ -1650,7 +1650,7 @@
               {
                 "id": "kt3_1_s2",
                 "tier": 3,
-                "label": "John Strikes Back & Excommunication to",
+                "label": "Excommunication & 1213 Dover Submission",
                 "dateChip": "1208–1211",
                 "lessonIndex": 8,
                 "stageIndex": 2,
@@ -1661,7 +1661,7 @@
                     "id": "kt3_1_s2_c1",
                     "tier": 4,
                     "tag": "Agree",
-                    "label": "excommunication → royal confiscations",
+                    "label": "Excommunication → royal confiscations",
                     "lessonIndex": 8,
                     "stageIndex": 2,
                     "searchTerm": "excommunication",
@@ -1670,20 +1670,20 @@
                       {
                         "id": "kt3_1_s2_c1_t1",
                         "tier": 5,
-                        "label": "excommunication: Bishops proclaiming the",
+                        "label": "1209 excommunication; seized Church lands",
                         "lessonIndex": 8,
                         "stageIndex": 2,
                         "searchTerm": "John Strikes Back & Excommunication",
-                        "gloss": "excommunication: Bishops proclaiming the"
+                        "gloss": "1209 excommunication; seized Church lands"
                       },
                       {
                         "id": "kt3_1_s2_c1_t2",
                         "tier": 5,
-                        "label": "royal confiscations: Poured over £100",
+                        "label": "Raised £100,000 from vacant church sees",
                         "lessonIndex": 8,
                         "stageIndex": 2,
                         "searchTerm": "John Strikes Back & Excommunication",
-                        "gloss": "royal confiscations: Poured over £100"
+                        "gloss": "Raised £100,000 from vacant church sees"
                       }
                     ]
                   },
@@ -1691,7 +1691,7 @@
                     "id": "kt3_1_s2_c2",
                     "tier": 4,
                     "tag": "Counter",
-                    "label": "Reconciliation at Dover",
+                    "label": "Reconciliation at Dover (May 1213)",
                     "lessonIndex": 8,
                     "stageIndex": 3,
                     "searchTerm": "King Philip II",
@@ -1700,20 +1700,20 @@
                       {
                         "id": "kt3_1_s2_c2_t1",
                         "tier": 5,
-                        "label": "reconciliation with Innocent III: Innocent",
+                        "label": "French invasion threat forced John to kneel",
                         "lessonIndex": 8,
                         "stageIndex": 3,
                         "searchTerm": "King Philip II",
-                        "gloss": "reconciliation with Innocent III: Innocent"
+                        "gloss": "French invasion threat forced John to kneel"
                       },
                       {
                         "id": "kt3_1_s2_c2_t2",
                         "tier": 5,
-                        "label": "Pandulf: Swapped bitter papal hostility for",
+                        "label": "Knelt to Pandulf as Pope’s feudal vassal",
                         "lessonIndex": 8,
                         "stageIndex": 3,
                         "searchTerm": "Pandulf",
-                        "gloss": "Pandulf: Swapped bitter papal hostility for"
+                        "gloss": "Knelt to Pandulf as Pope’s feudal vassal"
                       }
                     ]
                   },
@@ -1730,20 +1730,20 @@
                       {
                         "id": "kt3_1_s2_c3_t1",
                         "tier": 5,
-                        "label": "significance of reconciliation: Innocent",
+                        "label": "Innocent III halted Philip II’s 1213 invasion",
                         "lessonIndex": 8,
                         "stageIndex": 4,
                         "searchTerm": "significance of reconciliation",
-                        "gloss": "significance of reconciliation: Innocent"
+                        "gloss": "Innocent III halted Philip II’s 1213 invasion"
                       },
                       {
                         "id": "kt3_1_s2_c3_t2",
                         "tier": 5,
-                        "label": "papal overlord: Won John Rome’s decisive",
+                        "label": "Pope later annulled Magna Carta for John",
                         "lessonIndex": 8,
                         "stageIndex": 4,
                         "searchTerm": "significance of reconciliation",
-                        "gloss": "papal overlord: Won John Rome’s decisive"
+                        "gloss": "Pope later annulled Magna Carta for John"
                       }
                     ]
                   }
@@ -1760,13 +1760,13 @@
             "lessonIndex": 9,
             "stageIndex": 0,
             "searchTerm": "Scutage",
-            "q2Chain": "Financial Impositions & → John’s Arbitrary Power → The Plot of 1212",
+            "q2Chain": "Taxes, Scutage & Fines → Arbitrary Power → 1212 Plot, Bouvines & Revolt",
             "gloss": "Worsening relations with the barons: Growing financial impositions to raise money for war with France: taxation & ‘fines’; John’s use of arbitrary power; plot of 1212; Impact of the failure to regain Normandy in 1214; Rebellion of 1215: Northampton, Lincoln, the march on London",
             "children": [
               {
                 "id": "kt3_2_s1",
                 "tier": 3,
-                "label": "Financial Impositions & Crushing Fines",
+                "label": "Baronial Taxes, Fines & Arbitrary Power",
                 "dateChip": "1204–1214",
                 "lessonIndex": 9,
                 "stageIndex": 0,
@@ -1777,7 +1777,7 @@
                     "id": "kt3_2_s1_c1",
                     "tier": 4,
                     "tag": "Why",
-                    "label": "financial impositions → fines",
+                    "label": "Financial impositions → crushing fines",
                     "lessonIndex": 9,
                     "stageIndex": 0,
                     "searchTerm": "financial impositions",
@@ -1786,20 +1786,20 @@
                       {
                         "id": "kt3_2_s1_c1_t1",
                         "tier": 5,
-                        "label": "financial impositions: Eleven heavy",
+                        "label": "11 scutages & 20,000-mark reliefs bled barons",
                         "lessonIndex": 9,
                         "stageIndex": 0,
                         "searchTerm": "financial impositions",
-                        "gloss": "financial impositions: Eleven heavy"
+                        "gloss": "11 scutages & 20,000-mark reliefs bled barons"
                       },
                       {
                         "id": "kt3_2_s1_c1_t2",
                         "tier": 5,
-                        "label": "fines: Drained noble estates across England",
+                        "label": "Heavy debt bred hatred without war victories",
                         "lessonIndex": 9,
                         "stageIndex": 0,
                         "searchTerm": "taxation",
-                        "gloss": "fines: Drained noble estates across England"
+                        "gloss": "Heavy debt bred hatred without war victories"
                       }
                     ]
                   },
@@ -1816,20 +1816,20 @@
                       {
                         "id": "kt3_2_s1_c2_t1",
                         "tier": 5,
-                        "label": "arbitrary power: John demanding nobles’",
+                        "label": "Took barons’ sons; starved Maud de Braose",
                         "lessonIndex": 9,
                         "stageIndex": 1,
                         "searchTerm": "John’s arbitrary power",
-                        "gloss": "arbitrary power: John demanding nobles’"
+                        "gloss": "Took barons’ sons; starved Maud de Braose"
                       },
                       {
                         "id": "kt3_2_s1_c2_t2",
                         "tier": 5,
-                        "label": "Poitevin favourites: Convinced nobles that",
+                        "label": "Promoted foreign favourites over English lords",
                         "lessonIndex": 9,
                         "stageIndex": 1,
                         "searchTerm": "John’s arbitrary power",
-                        "gloss": "Poitevin favourites: Convinced nobles that"
+                        "gloss": "Promoted foreign favourites over English lords"
                       }
                     ]
                   }
@@ -1838,7 +1838,7 @@
               {
                 "id": "kt3_2_s2",
                 "tier": 3,
-                "label": "The Plot of 1212 to From Tax Strike to",
+                "label": "1212 Plot, Bouvines (1214) & Tax Revolt",
                 "dateChip": "Summer 1212",
                 "lessonIndex": 9,
                 "stageIndex": 2,
@@ -1849,7 +1849,7 @@
                     "id": "kt3_2_s2_c1",
                     "tier": 4,
                     "tag": "Counter",
-                    "label": "plot of 1212 → Robert FitzWalter",
+                    "label": "Plot of 1212 → Robert FitzWalter",
                     "lessonIndex": 9,
                     "stageIndex": 2,
                     "searchTerm": "plot of 1212",
@@ -1858,20 +1858,20 @@
                       {
                         "id": "kt3_2_s2_c1_t1",
                         "tier": 5,
-                        "label": "plot of 1212: John ordering barons to",
+                        "label": "1212 muster saw treason plot to kill John",
                         "lessonIndex": 9,
                         "stageIndex": 2,
                         "searchTerm": "plot of 1212",
-                        "gloss": "plot of 1212: John ordering barons to"
+                        "gloss": "1212 muster saw treason plot to kill John"
                       },
                       {
                         "id": "kt3_2_s2_c1_t2",
                         "tier": 5,
-                        "label": "Robert FitzWalter: Revealed for the first",
+                        "label": "FitzWalter & de Vesci fled into exile",
                         "lessonIndex": 9,
                         "stageIndex": 2,
                         "searchTerm": "Robert FitzWalter",
-                        "gloss": "Robert FitzWalter: Revealed for the first"
+                        "gloss": "FitzWalter & de Vesci fled into exile"
                       }
                     ]
                   },
@@ -1888,20 +1888,20 @@
                       {
                         "id": "kt3_2_s2_c2_t1",
                         "tier": 5,
-                        "label": "failure to regain Normandy in 1214: John’s",
+                        "label": "John fled Poitou; allies smashed at Bouvines",
                         "lessonIndex": 9,
                         "stageIndex": 3,
                         "searchTerm": "Battle of Bouvines",
-                        "gloss": "failure to regain Normandy in 1214: John’s"
+                        "gloss": "John fled Poitou; allies smashed at Bouvines"
                       },
                       {
                         "id": "kt3_2_s2_c2_t2",
                         "tier": 5,
-                        "label": "Battle of Bouvines: Left John militarily",
+                        "label": "1214 defeat left John bankrupt and exposed",
                         "lessonIndex": 9,
                         "stageIndex": 3,
                         "searchTerm": "Battle of Bouvines",
-                        "gloss": "Battle of Bouvines: Left John militarily"
+                        "gloss": "1214 defeat left John bankrupt and exposed"
                       }
                     ]
                   },
@@ -1918,20 +1918,20 @@
                       {
                         "id": "kt3_2_s2_c3_t1",
                         "tier": 5,
-                        "label": "three-mark scutage: John demanding a heavy",
+                        "label": "Three-mark scutage sparked baronial tax strike",
                         "lessonIndex": 9,
                         "stageIndex": 4,
                         "searchTerm": "From Tax Strike to Armed Revolt",
-                        "gloss": "three-mark scutage: John demanding a heavy"
+                        "gloss": "Three-mark scutage sparked baronial tax strike"
                       },
                       {
                         "id": "kt3_2_s2_c3_t2",
                         "tier": 5,
-                        "label": "Army of God: Turned scattered noble",
+                        "label": "‘Army of God’ formed and marched on London",
                         "lessonIndex": 9,
                         "stageIndex": 4,
                         "searchTerm": "From Tax Strike to Armed Revolt",
-                        "gloss": "Army of God: Turned scattered noble"
+                        "gloss": "‘Army of God’ formed and marched on London"
                       }
                     ]
                   }
@@ -1943,18 +1943,18 @@
             "id": "kt3_3",
             "code": "3.3",
             "tier": 2,
-            "label": "3 Magna Carta and the First Barons’",
+            "label": "3 Magna Carta & First Barons’ War",
             "dateChip": "1215–1216",
             "lessonIndex": 10,
             "stageIndex": 0,
             "searchTerm": "Northampton",
-            "q2Chain": "Northampton, Lincoln & → Runnymede: Reasons for → Key Provisions of Magna",
+            "q2Chain": "March on London (1215) → Runnymede & Magna Carta → Rochester & Prince Louis",
             "gloss": "Magna Carta and the First Barons’ War: Runnymede: the motives of John & the barons & the main provisions of Magna Carta; Causes of outbreak of the First Baron’s War; The siege & taking of Rochester; the invasion of Prince Louis",
             "children": [
               {
                 "id": "kt3_3_s1",
                 "tier": 3,
-                "label": "Northampton, Lincoln & the March on",
+                "label": "March on London & Runnymede (June 1215)",
                 "dateChip": "May–June 1215",
                 "lessonIndex": 10,
                 "stageIndex": 0,
@@ -1965,7 +1965,7 @@
                     "id": "kt3_3_s1_c1",
                     "tier": 4,
                     "tag": "Agree",
-                    "label": "Northampton → Lincoln",
+                    "label": "Northampton → Lincoln & London fall",
                     "lessonIndex": 10,
                     "stageIndex": 0,
                     "searchTerm": "Northampton",
@@ -1974,20 +1974,20 @@
                       {
                         "id": "kt3_3_s1_c1_t1",
                         "tier": 5,
-                        "label": "Northampton: Barons renouncing homage and",
+                        "label": "Barons renounced homage & took Lincoln (1215)",
                         "lessonIndex": 10,
                         "stageIndex": 0,
                         "searchTerm": "Northampton",
-                        "gloss": "Northampton: Barons renouncing homage and"
+                        "gloss": "Barons renounced homage & took Lincoln (1215)"
                       },
                       {
                         "id": "kt3_3_s1_c1_t2",
                         "tier": 5,
-                        "label": "Lincoln: Stripped John of England’s richest",
+                        "label": "London opened gates, forcing John to parley",
                         "lessonIndex": 10,
                         "stageIndex": 0,
                         "searchTerm": "Lincoln",
-                        "gloss": "Lincoln: Stripped John of England’s richest"
+                        "gloss": "London opened gates, forcing John to parley"
                       }
                     ]
                   },
@@ -2004,20 +2004,20 @@
                       {
                         "id": "kt3_3_s1_c2_t1",
                         "tier": 5,
-                        "label": "reasons for Magna Carta: Royal loss of",
+                        "label": "Lost London forced John to stall at Runnymede",
                         "lessonIndex": 10,
                         "stageIndex": 1,
                         "searchTerm": "Stephen Langton",
-                        "gloss": "reasons for Magna Carta: Royal loss of"
+                        "gloss": "Lost London forced John to stall at Runnymede"
                       },
                       {
                         "id": "kt3_3_s1_c2_t2",
                         "tier": 5,
-                        "label": "Articles of the Barons: Bought John",
+                        "label": "Langton & barons sought written legal curbs",
                         "lessonIndex": 10,
                         "stageIndex": 1,
                         "searchTerm": "reasons for Magna Carta",
-                        "gloss": "Articles of the Barons: Bought John"
+                        "gloss": "Langton & barons sought written legal curbs"
                       }
                     ]
                   }
@@ -2026,7 +2026,7 @@
               {
                 "id": "kt3_3_s2",
                 "tier": 3,
-                "label": "Key Provisions of Magna Carta to Prince",
+                "label": "Magna Carta, Rochester & Prince Louis",
                 "dateChip": "June 1215",
                 "lessonIndex": 10,
                 "stageIndex": 2,
@@ -2037,7 +2037,7 @@
                     "id": "kt3_3_s2_c1",
                     "tier": 4,
                     "tag": "Feature",
-                    "label": "key provisions of Magna Carta → Clause 39",
+                    "label": "Magna Carta provisions → Clause 39",
                     "lessonIndex": 10,
                     "stageIndex": 2,
                     "searchTerm": "key provisions of Magna Carta",
@@ -2046,20 +2046,20 @@
                       {
                         "id": "kt3_3_s2_c1_t1",
                         "tier": 5,
-                        "label": "key provisions of Magna Carta: Codifying",
+                        "label": "63 clauses curbed scutage, reliefs & Church",
                         "lessonIndex": 10,
                         "stageIndex": 2,
                         "searchTerm": "key provisions of Magna Carta",
-                        "gloss": "key provisions of Magna Carta: Codifying"
+                        "gloss": "63 clauses curbed scutage, reliefs & Church"
                       },
                       {
                         "id": "kt3_3_s2_c1_t2",
                         "tier": 5,
-                        "label": "Clause 39: Placed even the King of England",
+                        "label": "Clauses 39–40 put the King under the law",
                         "lessonIndex": 10,
                         "stageIndex": 2,
                         "searchTerm": "key provisions of Magna Carta",
-                        "gloss": "Clause 39: Placed even the King of England"
+                        "gloss": "Clauses 39–40 put the King under the law"
                       }
                     ]
                   },
@@ -2076,20 +2076,20 @@
                       {
                         "id": "kt3_3_s2_c2_t1",
                         "tier": 5,
-                        "label": "outbreak of the Barons’ War: Pope Innocent",
+                        "label": "Pope annulled charter; First Barons’ War began",
                         "lessonIndex": 10,
                         "stageIndex": 3,
                         "searchTerm": "First Baron’s War",
-                        "gloss": "outbreak of the Barons’ War: Pope Innocent"
+                        "gloss": "Pope annulled charter; First Barons’ War began"
                       },
                       {
                         "id": "kt3_3_s2_c2_t2",
                         "tier": 5,
-                        "label": "siege and taking of Rochester: Shattered",
+                        "label": "Pig-fat fire collapsed Rochester keep (1215)",
                         "lessonIndex": 10,
                         "stageIndex": 3,
                         "searchTerm": "siege",
-                        "gloss": "siege and taking of Rochester: Shattered"
+                        "gloss": "Pig-fat fire collapsed Rochester keep (1215)"
                       }
                     ]
                   },
@@ -2097,7 +2097,7 @@
                     "id": "kt3_3_s2_c3",
                     "tier": 4,
                     "tag": "Agree",
-                    "label": "Prince Louis’s French Invasion",
+                    "label": "Prince Louis’s French Invasion (1216)",
                     "lessonIndex": 10,
                     "stageIndex": 4,
                     "searchTerm": "invasion of Prince Louis",
@@ -2106,20 +2106,20 @@
                       {
                         "id": "kt3_3_s2_c3_t1",
                         "tier": 5,
-                        "label": "invasion of Prince Louis: Desperate rebels",
+                        "label": "Desperate rebels offered crown to Prince Louis",
                         "lessonIndex": 10,
                         "stageIndex": 4,
                         "searchTerm": "invasion of Prince Louis",
-                        "gloss": "invasion of Prince Louis: Desperate rebels"
+                        "gloss": "Desperate rebels offered crown to Prince Louis"
                       },
                       {
                         "id": "kt3_3_s2_c3_t2",
                         "tier": 5,
-                        "label": "Barons’ War: Plunged England into an",
+                        "label": "Louis landed May 1216; two-thirds joined him",
                         "lessonIndex": 10,
                         "stageIndex": 4,
                         "searchTerm": "invasion of Prince Louis",
-                        "gloss": "Barons’ War: Plunged England into an"
+                        "gloss": "Louis landed May 1216; two-thirds joined him"
                       }
                     ]
                   }
@@ -2136,13 +2136,13 @@
             "lessonIndex": 11,
             "stageIndex": 0,
             "searchTerm": "The Wash",
-            "q2Chain": "The Condition of England → John’s Death & Retreat → Hastily Crowning Young",
+            "q2Chain": "1216 Civil War & Wash → John’s Death at Newark → Henry III & William Marshal",
             "gloss": "England in 1216: Condition of England at the time of John’s death; Problem of the succession; William Marshal as Protector",
             "children": [
               {
                 "id": "kt3_4_s1",
                 "tier": 3,
-                "label": "The Condition of England & Problem of",
+                "label": "1216 Civil War, Wash Disaster & Death",
                 "dateChip": "Autumn 1216",
                 "lessonIndex": 11,
                 "stageIndex": 0,
@@ -2153,7 +2153,7 @@
                     "id": "kt3_4_s1_c1",
                     "tier": 4,
                     "tag": "Counter",
-                    "label": "condition of England → problem of the",
+                    "label": "Condition of England → succession crisis",
                     "lessonIndex": 11,
                     "stageIndex": 0,
                     "searchTerm": "condition of England",
@@ -2162,20 +2162,20 @@
                       {
                         "id": "kt3_4_s1_c1_t1",
                         "tier": 5,
-                        "label": "condition of England: French forces",
+                        "label": "Louis held London & East; royalists held West",
                         "lessonIndex": 11,
                         "stageIndex": 0,
                         "searchTerm": "condition of England",
-                        "gloss": "condition of England: French forces"
+                        "gloss": "Louis held London & East; royalists held West"
                       },
                       {
                         "id": "kt3_4_s1_c1_t2",
                         "tier": 5,
-                        "label": "problem of the succession: Left England",
+                        "label": "9-year-old heir Henry faced French conquest",
                         "lessonIndex": 11,
                         "stageIndex": 0,
                         "searchTerm": "Prince Louis",
-                        "gloss": "problem of the succession: Left England"
+                        "gloss": "9-year-old heir Henry faced French conquest"
                       }
                     ]
                   },
@@ -2192,20 +2192,20 @@
                       {
                         "id": "kt3_4_s1_c2_t1",
                         "tier": 5,
-                        "label": "John’s death: High tide flooding the King’s",
+                        "label": "Rising Wash tide swallowed royal baggage",
                         "lessonIndex": 11,
                         "stageIndex": 1,
                         "searchTerm": "Newark Castle",
-                        "gloss": "John’s death: High tide flooding the King’s"
+                        "gloss": "Rising Wash tide swallowed royal baggage"
                       },
                       {
                         "id": "kt3_4_s1_c2_t2",
                         "tier": 5,
-                        "label": "Newark Castle: Removed the despised king",
+                        "label": "John died at Newark (Oct 1216), ending hatred",
                         "lessonIndex": 11,
                         "stageIndex": 1,
                         "searchTerm": "John’s death",
-                        "gloss": "Newark Castle: Removed the despised king"
+                        "gloss": "John died at Newark (Oct 1216), ending hatred"
                       }
                     ]
                   }
@@ -2214,7 +2214,7 @@
               {
                 "id": "kt3_4_s2",
                 "tier": 3,
-                "label": "Hastily Crowning Young Henry III at",
+                "label": "Henry III Crowned & William Marshal’s Rescue",
                 "dateChip": "28 October 1216",
                 "lessonIndex": 11,
                 "stageIndex": 2,
@@ -2225,7 +2225,7 @@
                     "id": "kt3_4_s2_c1",
                     "tier": 4,
                     "tag": "Why",
-                    "label": "succession → Gloucester Abbey",
+                    "label": "Succession → Gloucester Abbey coronation",
                     "lessonIndex": 11,
                     "stageIndex": 2,
                     "searchTerm": "Gloucester Abbey",
@@ -2234,20 +2234,20 @@
                       {
                         "id": "kt3_4_s2_c1_t1",
                         "tier": 5,
-                        "label": "succession: Need to crown a lawful English",
+                        "label": "Crowned 9-year-old Henry at Gloucester (1216)",
                         "lessonIndex": 11,
                         "stageIndex": 2,
                         "searchTerm": "Gloucester Abbey",
-                        "gloss": "succession: Need to crown a lawful English"
+                        "gloss": "Crowned 9-year-old Henry at Gloucester (1216)"
                       },
                       {
                         "id": "kt3_4_s2_c1_t2",
                         "tier": 5,
-                        "label": "Gloucester Abbey: Established a consecrated",
+                        "label": "Rome’s legate backed lawful Christian boy-king",
                         "lessonIndex": 11,
                         "stageIndex": 2,
                         "searchTerm": "Henry III",
-                        "gloss": "Gloucester Abbey: Established a consecrated"
+                        "gloss": "Rome’s legate backed lawful Christian boy-king"
                       }
                     ]
                   },
@@ -2255,7 +2255,7 @@
                     "id": "kt3_4_s2_c2",
                     "tier": 4,
                     "tag": "Agree",
-                    "label": "William Marshal as Protector & the Bristol",
+                    "label": "William Marshal → Bristol Magna Carta",
                     "lessonIndex": 11,
                     "stageIndex": 3,
                     "searchTerm": "William Marshal",
@@ -2264,20 +2264,20 @@
                       {
                         "id": "kt3_4_s2_c2_t1",
                         "tier": 5,
-                        "label": "William Marshal: Elderly William Marshal",
+                        "label": "Veteran William Marshal became Protector",
                         "lessonIndex": 11,
                         "stageIndex": 3,
                         "searchTerm": "William Marshal",
-                        "gloss": "William Marshal: Elderly William Marshal"
+                        "gloss": "Veteran William Marshal became Protector"
                       },
                       {
                         "id": "kt3_4_s2_c2_t2",
                         "tier": 5,
-                        "label": "Protector: Used Henry III’s Bristol Magna",
+                        "label": "Reissued Magna Carta at Bristol (Nov 1216)",
                         "lessonIndex": 11,
                         "stageIndex": 3,
                         "searchTerm": "Protector",
-                        "gloss": "Protector: Used Henry III’s Bristol Magna"
+                        "gloss": "Reissued Magna Carta at Bristol (Nov 1216)"
                       }
                     ]
                   },
@@ -2294,20 +2294,20 @@
                       {
                         "id": "kt3_4_s2_c3_t1",
                         "tier": 5,
-                        "label": "invasion defeated: English rebels deserting",
+                        "label": "Bristol charter drew rebels away from Louis",
                         "lessonIndex": 11,
                         "stageIndex": 4,
                         "searchTerm": "Nicola de la Haye",
-                        "gloss": "invasion defeated: English rebels deserting"
+                        "gloss": "Bristol charter drew rebels away from Louis"
                       },
                       {
                         "id": "kt3_4_s2_c3_t2",
                         "tier": 5,
-                        "label": "William Marshal: Turned near-certain French",
+                        "label": "Lincoln & Sandwich wins saved Henry’s crown",
                         "lessonIndex": 11,
                         "stageIndex": 4,
                         "searchTerm": "William Marshal",
-                        "gloss": "William Marshal: Turned near-certain French"
+                        "gloss": "Lincoln & Sandwich wins saved Henry’s crown"
                       }
                     ]
                   }

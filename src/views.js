@@ -2147,7 +2147,7 @@ export async function renderMindMapView() {
           </span>
           <div style="min-width: 0;">
             <h1 style="margin: 0; font-size: 1.05rem; font-weight: 900; color: #0f172a; line-height: 1.2;">${unitTitle} — Interactive Mind Map</h1>
-            <div style="font-size: 0.75rem; color: #64748b;">Tap any branch to peel out the next ring, or use <strong>− Ring / + Ring</strong> to step the whole map</div>
+            <div style="font-size: 0.75rem; color: #64748b;">Explore turning points, analytical lenses, RAG confidence &amp; printable A3 revision packs</div>
           </div>
         </div>
         <button

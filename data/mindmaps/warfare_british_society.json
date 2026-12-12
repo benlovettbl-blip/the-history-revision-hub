@@ -33,18 +33,18 @@
             "id": "kt1_1",
             "code": "1.1",
             "tier": 2,
-            "label": "1.1 The nature of warfare",
+            "label": "1.1 The Nature of Medieval Warfare",
             "dateChip": "c1250–c1500",
             "lessonIndex": 0,
             "stageIndex": 0,
             "searchTerm": "Composition of the army",
-            "q2Chain": "Social Structure & → Infantry, the Longbow → Gunpowder & the Develo",
+            "q2Chain": "Social Structure & Command → Longbows & Schiltrons → Cannon & Decline of Knights",
             "gloss": "1. The nature of warfare: Composition of the army the roles of the infantry, archer & the mounted knight; link between social structure & army command; Impact on warfare strategy, tactics & combat of new weapons & formations the longbow & schiltrons; gunpowder & the development of cannon; decline of the mounted knight",
             "children": [
               {
                 "id": "kt1_1_l1a",
                 "tier": 3,
-                "label": "Social Structure & Army Command &",
+                "label": "Social Structure, Longbows & Schiltrons",
                 "dateChip": "c1250–1300",
                 "lessonIndex": 0,
                 "stageIndex": 0,
@@ -55,7 +55,7 @@
                     "id": "kt1_1_l1a_c1",
                     "tier": 4,
                     "tag": "Weaponry",
-                    "label": "Social Structure & Army Command",
+                    "label": "Feudal Hierarchy → Noble Army Command",
                     "lessonIndex": 0,
                     "stageIndex": 0,
                     "searchTerm": "composition of the army",
@@ -64,20 +64,20 @@
                       {
                         "id": "kt1_1_l1a_c1_t1",
                         "tier": 5,
-                        "label": "composition of the army: Feudal Landholding",
+                        "label": "Barons & knights held feudal command by birth",
                         "lessonIndex": 0,
                         "stageIndex": 0,
                         "searchTerm": "composition of the army",
-                        "gloss": "composition of the army: Feudal Landholding"
+                        "gloss": "Barons & knights held feudal command by birth"
                       },
                       {
                         "id": "kt1_1_l1a_c1_t2",
                         "tier": 5,
-                        "label": "social structure: Placed wealthy landowners",
+                        "label": "Peasants served as poorly armed footmen & bows",
                         "lessonIndex": 0,
                         "stageIndex": 0,
                         "searchTerm": "infantry",
-                        "gloss": "social structure: Placed wealthy landowners"
+                        "gloss": "Peasants served as poorly armed footmen & bows"
                       }
                     ]
                   },
@@ -85,7 +85,7 @@
                     "id": "kt1_1_l1a_c2",
                     "tier": 4,
                     "tag": "Recruitment",
-                    "label": "Infantry, the Longbow & Scottish Schiltrons",
+                    "label": "Longbows & Schiltrons → Infantry Power",
                     "lessonIndex": 0,
                     "stageIndex": 1,
                     "searchTerm": "strategy",
@@ -94,20 +94,20 @@
                       {
                         "id": "kt1_1_l1a_c2_t1",
                         "tier": 5,
-                        "label": "archer: Six-Foot Yew Longbows & Dense Pike",
+                        "label": "Yew longbows fired 10–15 arrows a minute",
                         "lessonIndex": 0,
                         "stageIndex": 1,
                         "searchTerm": "strategy",
-                        "gloss": "archer: Six-Foot Yew Longbows & Dense Pike"
+                        "gloss": "Yew longbows fired 10–15 arrows a minute"
                       },
                       {
                         "id": "kt1_1_l1a_c2_t2",
                         "tier": 5,
-                        "label": "infantry: Turned disciplined foot soldiers",
+                        "label": "Scottish schiltrons halted charging knights",
                         "lessonIndex": 0,
                         "stageIndex": 1,
                         "searchTerm": "formations",
-                        "gloss": "infantry: Turned disciplined foot soldiers"
+                        "gloss": "Scottish schiltrons halted charging knights"
                       }
                     ]
                   }
@@ -116,7 +116,7 @@
               {
                 "id": "kt1_1_l1b",
                 "tier": 3,
-                "label": "Gunpowder & the Development of Cannon",
+                "label": "Gunpowder, Cannon & Decline of the Knight",
                 "dateChip": "1320–1500",
                 "lessonIndex": 0,
                 "stageIndex": 2,
@@ -127,7 +127,7 @@
                     "id": "kt1_1_l1b_c1",
                     "tier": 4,
                     "tag": "Civilians",
-                    "label": "Gunpowder & the Development of Cannon",
+                    "label": "Gunpowder Bombards → Weakened Stone Castles",
                     "lessonIndex": 0,
                     "stageIndex": 2,
                     "searchTerm": "gunpowder",
@@ -136,20 +136,20 @@
                       {
                         "id": "kt1_1_l1b_c1_t1",
                         "tier": 5,
-                        "label": "gunpowder: Saltpetre",
+                        "label": "Saltpetre, charcoal & sulphur powered cannon",
                         "lessonIndex": 0,
                         "stageIndex": 2,
                         "searchTerm": "gunpowder",
-                        "gloss": "gunpowder: Saltpetre"
+                        "gloss": "Saltpetre, charcoal & sulphur powered cannon"
                       },
                       {
                         "id": "kt1_1_l1b_c1_t2",
                         "tier": 5,
-                        "label": "development of cannon: Made stone curtain",
+                        "label": "By 1450 Mons Meg bombards cracked stone walls",
                         "lessonIndex": 0,
                         "stageIndex": 2,
                         "searchTerm": "development of cannon",
-                        "gloss": "development of cannon: Made stone curtain"
+                        "gloss": "By 1450 Mons Meg bombards cracked stone walls"
                       }
                     ]
                   },
@@ -157,7 +157,7 @@
                     "id": "kt1_1_l1b_c2",
                     "tier": 4,
                     "tag": "Impact",
-                    "label": "Decline of the Mounted Knight in Combat",
+                    "label": "Longbow Volleys → Decline of Mounted Knights",
                     "lessonIndex": 0,
                     "stageIndex": 3,
                     "searchTerm": "decline of the mounted knight",
@@ -166,20 +166,20 @@
                       {
                         "id": "kt1_1_l1b_c2_t1",
                         "tier": 5,
-                        "label": "decline of the mounted knight: Arrow",
+                        "label": "Arrow storms & mud felled costly warhorses",
                         "lessonIndex": 0,
                         "stageIndex": 3,
                         "searchTerm": "decline of the mounted knight",
-                        "gloss": "decline of the mounted knight: Arrow"
+                        "gloss": "Arrow storms & mud felled costly warhorses"
                       },
                       {
                         "id": "kt1_1_l1b_c2_t2",
                         "tier": 5,
-                        "label": "dismounted knights: Forced noble knights",
+                        "label": "Commanders dismounted nobles to steady footmen",
                         "lessonIndex": 0,
                         "stageIndex": 3,
                         "searchTerm": "decline of the mounted knight",
-                        "gloss": "dismounted knights: Forced noble knights"
+                        "gloss": "Commanders dismounted nobles to steady footmen"
                       }
                     ]
                   },
@@ -187,7 +187,7 @@
                     "id": "kt1_1_l1b_c3",
                     "tier": 4,
                     "tag": "Weaponry",
-                    "label": "Weighing Continuity & Change by 1500",
+                    "label": "Continuity & Change in Armies by 1500",
                     "lessonIndex": 0,
                     "stageIndex": 4,
                     "searchTerm": "combat",
@@ -196,20 +196,20 @@
                       {
                         "id": "kt1_1_l1b_c3_t1",
                         "tier": 5,
-                        "label": "continuity & change: Infantry Dominance",
+                        "label": "Cavalry shrank from a quarter to a tenth",
                         "lessonIndex": 0,
                         "stageIndex": 4,
                         "searchTerm": "combat",
-                        "gloss": "continuity & change: Infantry Dominance"
+                        "gloss": "Cavalry shrank from a quarter to a tenth"
                       },
                       {
                         "id": "kt1_1_l1b_c3_t2",
                         "tier": 5,
-                        "label": "infantry: Left infantry and archers",
+                        "label": "Feudal noble rank still dominated command",
                         "lessonIndex": 0,
                         "stageIndex": 4,
                         "searchTerm": "combat",
-                        "gloss": "infantry: Left infantry and archers"
+                        "gloss": "Feudal noble rank still dominated command"
                       }
                     ]
                   }
@@ -221,18 +221,18 @@
             "id": "kt1_2",
             "code": "1.2",
             "tier": 2,
-            "label": "1.2 The experience of war",
+            "label": "1.2 The Experience of Medieval War",
             "dateChip": "c1250–c1500",
             "lessonIndex": 1,
             "stageIndex": 0,
             "searchTerm": "Medieval feudal army",
-            "q2Chain": "Recruitment in the → From Feudal Levy to → Training Combatants",
+            "q2Chain": "40-Day Feudal Levy → Paid Indentures → Purveyance & Army Plunder",
             "gloss": "2. The experience of war: Recruitment & training of combatants in the medieval feudal army; Impact of war on civilians feudal duties & army plunder on civilian lives",
             "children": [
               {
                 "id": "kt1_2_l2a",
                 "tier": 3,
-                "label": "Recruitment in the Medieval Feudal",
+                "label": "Recruitment: Feudal Levy to Paid Indentures",
                 "dateChip": "1250–1320",
                 "lessonIndex": 1,
                 "stageIndex": 0,
@@ -243,7 +243,7 @@
                     "id": "kt1_2_l2a_c1",
                     "tier": 4,
                     "tag": "Weaponry",
-                    "label": "Recruitment in the Medieval Feudal Army",
+                    "label": "40-Day Feudal Limits → Desertion & Scutage",
                     "lessonIndex": 1,
                     "stageIndex": 0,
                     "searchTerm": "medieval feudal army",
@@ -252,20 +252,20 @@
                       {
                         "id": "kt1_2_l2a_c1_t1",
                         "tier": 5,
-                        "label": "medieval feudal army: Forty-Day Service",
+                        "label": "Knights owed 40 unpaid days or paid scutage",
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "searchTerm": "medieval feudal army",
-                        "gloss": "medieval feudal army: Forty-Day Service"
+                        "gloss": "Knights owed 40 unpaid days or paid scutage"
                       },
                       {
                         "id": "kt1_2_l2a_c1_t2",
                         "tier": 5,
-                        "label": "recruitment: Left kings short of reliable",
+                        "label": "Long Scottish & French wars outlasted levies",
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "searchTerm": "feudal duties",
-                        "gloss": "recruitment: Left kings short of reliable"
+                        "gloss": "Long Scottish & French wars outlasted levies"
                       }
                     ]
                   },
@@ -273,7 +273,7 @@
                     "id": "kt1_2_l2a_c2",
                     "tier": 4,
                     "tag": "Recruitment",
-                    "label": "From Feudal Levy to Paid Indenture & Militia",
+                    "label": "Feudal Levy → Written Paid Indentures",
                     "lessonIndex": 1,
                     "stageIndex": 1,
                     "searchTerm": "recruitment",
@@ -282,20 +282,20 @@
                       {
                         "id": "kt1_2_l2a_c2_t1",
                         "tier": 5,
-                        "label": "recruitment: Hundred Years’ War Indentures",
+                        "label": "Scutage & Parliament taxes funded daily wages",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "recruitment",
-                        "gloss": "recruitment: Hundred Years’ War Indentures"
+                        "gloss": "Scutage & Parliament taxes funded daily wages"
                       },
                       {
                         "id": "kt1_2_l2a_c2_t2",
                         "tier": 5,
-                        "label": "indentures: Replaced reluctant forty-day",
+                        "label": "Paid veteran retinues served full campaigns",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "recruitment",
-                        "gloss": "indentures: Replaced reluctant forty-day"
+                        "gloss": "Paid veteran retinues served full campaigns"
                       }
                     ]
                   }
@@ -304,7 +304,7 @@
               {
                 "id": "kt1_2_l2b",
                 "tier": 3,
-                "label": "Training Combatants Without Formal",
+                "label": "Medieval Training, Purveyance & Plunder",
                 "dateChip": "1285–1500",
                 "lessonIndex": 1,
                 "stageIndex": 2,
@@ -315,7 +315,7 @@
                     "id": "kt1_2_l2b_c1",
                     "tier": 4,
                     "tag": "Civilians",
-                    "label": "Training Combatants Without Formal Boot",
+                    "label": "Sunday Archery Butts & Knightly Tournaments",
                     "lessonIndex": 1,
                     "stageIndex": 2,
                     "searchTerm": "training of combatants",
@@ -324,20 +324,20 @@
                       {
                         "id": "kt1_2_l2b_c1_t1",
                         "tier": 5,
-                        "label": "training of combatants: Statute of",
+                        "label": "No formal camps; knights trained at jousts",
                         "lessonIndex": 1,
                         "stageIndex": 2,
                         "searchTerm": "training of combatants",
-                        "gloss": "training of combatants: Statute of"
+                        "gloss": "No formal camps; knights trained at jousts"
                       },
                       {
                         "id": "kt1_2_l2b_c1_t2",
                         "tier": 5,
-                        "label": "Statute of Winchester: Turned village",
+                        "label": "1363 law banned football for Sunday archery",
                         "lessonIndex": 1,
                         "stageIndex": 2,
                         "searchTerm": "training of combatants",
-                        "gloss": "Statute of Winchester: Turned village"
+                        "gloss": "1363 law banned football for Sunday archery"
                       }
                     ]
                   },
@@ -345,7 +345,7 @@
                     "id": "kt1_2_l2b_c2",
                     "tier": 4,
                     "tag": "Impact",
-                    "label": "Purveyance, Taxation & Army Plunder on",
+                    "label": "Purveyance, War Taxes & Chevauchée Plunder",
                     "lessonIndex": 1,
                     "stageIndex": 3,
                     "searchTerm": "army plunder",
@@ -354,20 +354,20 @@
                       {
                         "id": "kt1_2_l2b_c2_t1",
                         "tier": 5,
-                        "label": "impact of war on civilians: Purveyance",
+                        "label": "Royal purveyance seized peasant carts & grain",
                         "lessonIndex": 1,
                         "stageIndex": 3,
                         "searchTerm": "army plunder",
-                        "gloss": "impact of war on civilians: Purveyance"
+                        "gloss": "Royal purveyance seized peasant carts & grain"
                       },
                       {
                         "id": "kt1_2_l2b_c2_t2",
                         "tier": 5,
-                        "label": "feudal duties: Turned ordinary villages and",
+                        "label": "Wool taxes & raids devastated border villages",
                         "lessonIndex": 1,
                         "stageIndex": 3,
                         "searchTerm": "army plunder",
-                        "gloss": "feudal duties: Turned ordinary villages and"
+                        "gloss": "Wool taxes & raids devastated border villages"
                       }
                     ]
                   },
@@ -375,7 +375,7 @@
                     "id": "kt1_2_l2b_c3",
                     "tier": 4,
                     "tag": "Weaponry",
-                    "label": "Opportunities, Losses & Civic Defence",
+                    "label": "Civic Watch Duties vs War Supply Profits",
                     "lessonIndex": 1,
                     "stageIndex": 4,
                     "searchTerm": "walled towns",
@@ -384,20 +384,20 @@
                       {
                         "id": "kt1_2_l2b_c3_t1",
                         "tier": 5,
-                        "label": "walled towns: Town Walls & Royal Orders",
+                        "label": "Coastal raids forced towns to guard walls",
                         "lessonIndex": 1,
                         "stageIndex": 4,
                         "searchTerm": "Opportunities, Losses & Civic Defence",
-                        "gloss": "walled towns: Town Walls & Royal Orders"
+                        "gloss": "Coastal raids forced towns to guard walls"
                       },
                       {
                         "id": "kt1_2_l2b_c3_t2",
                         "tier": 5,
-                        "label": "ransom: Forced townsfolk into nightly watch",
+                        "label": "Armourers, bowyers & shippers profited",
                         "lessonIndex": 1,
                         "stageIndex": 4,
                         "searchTerm": "Opportunities, Losses & Civic Defence",
-                        "gloss": "ransom: Forced townsfolk into nightly watch"
+                        "gloss": "Armourers, bowyers & shippers profited"
                       }
                     ]
                   }
@@ -409,18 +409,18 @@
             "id": "kt1_3",
             "code": "1.3",
             "tier": 2,
-            "label": "1.3 Case studies",
+            "label": "1.3 Case Studies: Falkirk & Agincourt",
             "dateChip": "22 July 1298",
             "lessonIndex": 2,
             "stageIndex": 0,
             "searchTerm": "Battle of Falkirk (1298)",
-            "q2Chain": "Road to Falkirk & → Wallace’s Terrain & → Impatient English",
+            "q2Chain": "1298 Falkirk Combined Arms → 1415 Harfleur March → Mud, Stakes & Longbows",
             "gloss": "3. Case studies: The Battle of Falkirk 1298: reasons for its outcome; the roles of William Wallace & Edward I; The Battle of Agincourt 1415: reasons for its outcome; Henry V",
             "children": [
               {
                 "id": "kt1_3_l3",
                 "tier": 3,
-                "label": "The Battle of Falkirk",
+                "label": "Case Study: The Battle of Falkirk (1298)",
                 "dateChip": "1297–July 1298",
                 "lessonIndex": 2,
                 "stageIndex": 0,
@@ -431,7 +431,7 @@
                     "id": "kt1_3_l3_c1",
                     "tier": 4,
                     "tag": "Weaponry",
-                    "label": "Road to Falkirk & Opposing Forces",
+                    "label": "Stirling Bridge → 1298 Falkirk Showdown",
                     "lessonIndex": 2,
                     "stageIndex": 0,
                     "searchTerm": "William Wallace",
@@ -440,20 +440,20 @@
                       {
                         "id": "kt1_3_l3_c1_t1",
                         "tier": 5,
-                        "label": "Battle of Falkirk: Stirling Bridge",
+                        "label": "Edward I marched ~15,000 men against ~6,000",
                         "lessonIndex": 2,
                         "stageIndex": 0,
                         "searchTerm": "William Wallace",
-                        "gloss": "Battle of Falkirk: Stirling Bridge"
+                        "gloss": "Edward I marched ~15,000 men against ~6,000"
                       },
                       {
                         "id": "kt1_3_l3_c1_t2",
                         "tier": 5,
-                        "label": "Edward I: Put Wallace on the defensive on a",
+                        "label": "Wallace placed static schiltrons on a slope",
                         "lessonIndex": 2,
                         "stageIndex": 0,
                         "searchTerm": "Edward I",
-                        "gloss": "Edward I: Put Wallace on the defensive on a"
+                        "gloss": "Wallace placed static schiltrons on a slope"
                       }
                     ]
                   },
@@ -461,7 +461,7 @@
                     "id": "kt1_3_l3_c2",
                     "tier": 4,
                     "tag": "Civilians",
-                    "label": "Impatient English Cavalry & Scottish",
+                    "label": "Impatient Knights & Scottish Horse Flight",
                     "lessonIndex": 2,
                     "stageIndex": 2,
                     "searchTerm": "schiltrons",
@@ -470,20 +470,20 @@
                       {
                         "id": "kt1_3_l3_c2_t1",
                         "tier": 5,
-                        "label": "cavalry failure: Divided Cavalry Wings",
+                        "label": "Rash English knights charged around bog early",
                         "lessonIndex": 2,
                         "stageIndex": 2,
                         "searchTerm": "schiltrons",
-                        "gloss": "cavalry failure: Divided Cavalry Wings"
+                        "gloss": "Rash English knights charged around bog early"
                       },
                       {
                         "id": "kt1_3_l3_c2_t2",
                         "tier": 5,
-                        "label": "Scottish knights flee: Cleared Scotland’s",
+                        "label": "Scottish horse fled yet schiltrons stood firm",
                         "lessonIndex": 2,
                         "stageIndex": 2,
                         "searchTerm": "schiltrons",
-                        "gloss": "Scottish knights flee: Cleared Scotland’s"
+                        "gloss": "Scottish horse fled yet schiltrons stood firm"
                       }
                     ]
                   },
@@ -491,7 +491,7 @@
                     "id": "kt1_3_l3_c3",
                     "tier": 4,
                     "tag": "Weaponry",
-                    "label": "Outcome, Leadership Verdict & Wider Lesson",
+                    "label": "Welsh Longbows → Schiltrons Smashed (1298)",
                     "lessonIndex": 2,
                     "stageIndex": 4,
                     "searchTerm": "Battle of Falkirk",
@@ -500,20 +500,20 @@
                       {
                         "id": "kt1_3_l3_c3_t1",
                         "tier": 5,
-                        "label": "reasons for outcome: Superior Numbers",
+                        "label": "Longbows punched gaps for English cavalry",
                         "lessonIndex": 2,
                         "stageIndex": 4,
                         "searchTerm": "Battle of Falkirk",
-                        "gloss": "reasons for outcome: Superior Numbers"
+                        "gloss": "Longbows punched gaps for English cavalry"
                       },
                       {
                         "id": "kt1_3_l3_c3_t2",
                         "tier": 5,
-                        "label": "Wallace resignation: Revealed that combined",
+                        "label": "Combined arms broke Wallace’s field threat",
                         "lessonIndex": 2,
                         "stageIndex": 4,
                         "searchTerm": "reasons for its outcome",
-                        "gloss": "Wallace resignation: Revealed that combined"
+                        "gloss": "Combined arms broke Wallace’s field threat"
                       }
                     ]
                   }
@@ -522,7 +522,7 @@
               {
                 "id": "kt1_3_l4",
                 "tier": 3,
-                "label": "The Battle of Agincourt",
+                "label": "Case Study: The Battle of Agincourt (1415)",
                 "dateChip": "Aug–Oct 1415",
                 "lessonIndex": 3,
                 "stageIndex": 0,
@@ -533,7 +533,7 @@
                     "id": "kt1_3_l4_c1",
                     "tier": 4,
                     "tag": "Recruitment",
-                    "label": "Harfleur Siege & the Exhausting March to",
+                    "label": "Harfleur Siege → Starving March to Calais",
                     "lessonIndex": 3,
                     "stageIndex": 0,
                     "searchTerm": "Henry V",
@@ -542,20 +542,20 @@
                       {
                         "id": "kt1_3_l4_c1_t1",
                         "tier": 5,
-                        "label": "Henry V: Siege of Harfleur Losses",
+                        "label": "Dysentery cut Henry’s force to ~7,000 men",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "Henry V",
-                        "gloss": "Henry V: Siege of Harfleur Losses"
+                        "gloss": "Dysentery cut Henry’s force to ~7,000 men"
                       },
                       {
                         "id": "kt1_3_l4_c1_t2",
                         "tier": 5,
-                        "label": "Harfleur: Put a starving",
+                        "label": "~20,000 French blocked the wet Agincourt gap",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "Agincourt",
-                        "gloss": "Harfleur: Put a starving"
+                        "gloss": "~20,000 French blocked the wet Agincourt gap"
                       }
                     ]
                   },
@@ -563,7 +563,7 @@
                     "id": "kt1_3_l4_c2",
                     "tier": 4,
                     "tag": "Impact",
-                    "label": "Provoking the French Charge & Longbow Storms",
+                    "label": "250-Yard Advance → French Mud & Stake Trap",
                     "lessonIndex": 3,
                     "stageIndex": 2,
                     "searchTerm": "Sir Thomas Erpingham",
@@ -572,20 +572,20 @@
                       {
                         "id": "kt1_3_l4_c2_t1",
                         "tier": 5,
-                        "label": "Sir Thomas Erpingham: Advance to 250 Yards",
+                        "label": "Erpingham’s arrow hail baited French knights",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "Provoking the French Charge & Longbow Storms",
-                        "gloss": "Sir Thomas Erpingham: Advance to 250 Yards"
+                        "gloss": "Erpingham’s arrow hail baited French knights"
                       },
                       {
                         "id": "kt1_3_l4_c2_t2",
                         "tier": 5,
-                        "label": "longbow: Tempted impatient French knights",
+                        "label": "Heavy horses bogged in mud & hit oak stakes",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "Provoking the French Charge & Longbow Storms",
-                        "gloss": "longbow: Tempted impatient French knights"
+                        "gloss": "Heavy horses bogged in mud & hit oak stakes"
                       }
                     ]
                   },
@@ -593,7 +593,7 @@
                     "id": "kt1_3_l4_c3",
                     "tier": 4,
                     "tag": "Recruitment",
-                    "label": "Casualties, Prisoner Order & Historical",
+                    "label": "6,000 French Dead & Prisoner Execution",
                     "lessonIndex": 3,
                     "stageIndex": 4,
                     "searchTerm": "reasons for its outcome",
@@ -602,20 +602,20 @@
                       {
                         "id": "kt1_3_l4_c3_t1",
                         "tier": 5,
-                        "label": "reasons for outcome: Fears of French Rear",
+                        "label": "Henry executed prisoners fearing a rear attack",
                         "lessonIndex": 3,
                         "stageIndex": 4,
                         "searchTerm": "reasons for its outcome",
-                        "gloss": "reasons for outcome: Fears of French Rear"
+                        "gloss": "Henry executed prisoners fearing a rear attack"
                       },
                       {
                         "id": "kt1_3_l4_c3_t2",
                         "tier": 5,
-                        "label": "Agincourt casualties: Sealed England’s most",
+                        "label": "~400 English died; French knights shattered",
                         "lessonIndex": 3,
                         "stageIndex": 4,
                         "searchTerm": "Henry V",
-                        "gloss": "Agincourt casualties: Sealed England’s most"
+                        "gloss": "~400 English died; French knights shattered"
                       }
                     ]
                   }
@@ -642,18 +642,18 @@
             "id": "kt2_1",
             "code": "2.1",
             "tier": 2,
-            "label": "2.1 The nature of warfare",
+            "label": "2.1 The Nature of Early Modern Warfare",
             "dateChip": "c1500–c1700",
             "lessonIndex": 4,
             "stageIndex": 0,
             "searchTerm": "Musketeer",
-            "q2Chain": "From Longbow to Matchl → Combined Tactics → Continuity & Change",
+            "q2Chain": "Longbow to Matchlock → Pike & Musket Squares → Flintlock, Bayonet & Standing Army",
             "gloss": "1. The nature of warfare: Continuity & change: the composition of the army in the sixteenth & seventeenth centuries musketeer, pikemen, dragoons & the cavalry; development of a standing army; Impact on warfare of developments in weaponry new muskets & pistols",
             "children": [
               {
                 "id": "kt2_1_l5a",
                 "tier": 3,
-                "label": "From Longbow to Matchlock Musket &",
+                "label": "From Longbow to Matchlock & Pikemen Squares",
                 "dateChip": "1500–1640",
                 "lessonIndex": 4,
                 "stageIndex": 0,
@@ -664,7 +664,7 @@
                     "id": "kt2_1_l5a_c1",
                     "tier": 4,
                     "tag": "Weaponry",
-                    "label": "From Longbow to Matchlock Musket & Reload",
+                    "label": "Quick Gun Drill → Matchlock Replaces Longbow",
                     "lessonIndex": 4,
                     "stageIndex": 0,
                     "searchTerm": "warfare",
@@ -673,20 +673,20 @@
                       {
                         "id": "kt2_1_l5a_c1_t1",
                         "tier": 5,
-                        "label": "musketeer: Replacing Yew Bows",
+                        "label": "Recruits learned musket drill in weeks by 1595",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "warfare",
-                        "gloss": "musketeer: Replacing Yew Bows"
+                        "gloss": "Recruits learned musket drill in weeks by 1595"
                       },
                       {
                         "id": "kt2_1_l5a_c1_t2",
                         "tier": 5,
-                        "label": "new muskets: Replaced decades of boyhood",
+                        "label": "Heavy lead shot punched through plate armour",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "new muskets",
-                        "gloss": "new muskets: Replaced decades of boyhood"
+                        "gloss": "Heavy lead shot punched through plate armour"
                       }
                     ]
                   },
@@ -694,7 +694,7 @@
                     "id": "kt2_1_l5a_c2",
                     "tier": 4,
                     "tag": "Recruitment",
-                    "label": "Combined Tactics: Pikemen & Musketeers",
+                    "label": "Slow Reloading → 16-Foot Pikemen Shield",
                     "lessonIndex": 4,
                     "stageIndex": 1,
                     "searchTerm": "musketeer",
@@ -703,20 +703,20 @@
                       {
                         "id": "kt2_1_l5a_c2_t1",
                         "tier": 5,
-                        "label": "pikemen: Slow Musket Reloading",
+                        "label": "Matchlocks took a full minute to reload safely",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "musketeer",
-                        "gloss": "pikemen: Slow Musket Reloading"
+                        "gloss": "Matchlocks took a full minute to reload safely"
                       },
                       {
                         "id": "kt2_1_l5a_c2_t2",
                         "tier": 5,
-                        "label": "musketeer: Paired blocks of sixteen-foot",
+                        "label": "16-foot pikemen guarded gunners from cavalry",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "pikemen",
-                        "gloss": "musketeer: Paired blocks of sixteen-foot"
+                        "gloss": "16-foot pikemen guarded gunners from cavalry"
                       }
                     ]
                   }
@@ -725,7 +725,7 @@
               {
                 "id": "kt2_1_l5b",
                 "tier": 3,
-                "label": "Continuity & Change: Cavalry &",
+                "label": "Cavalry, Dragoons, Bayonets & Standing Army",
                 "dateChip": "1580–1690",
                 "lessonIndex": 4,
                 "stageIndex": 2,
@@ -736,7 +736,7 @@
                     "id": "kt2_1_l5b_c1",
                     "tier": 4,
                     "tag": "Civilians",
-                    "label": "Continuity & Change: Cavalry & Dragoons",
+                    "label": "Sword-and-Pistol Cavalry & Mounted Dragoons",
                     "lessonIndex": 4,
                     "stageIndex": 2,
                     "searchTerm": "cavalry",
@@ -745,20 +745,20 @@
                       {
                         "id": "kt2_1_l5b_c1_t1",
                         "tier": 5,
-                        "label": "cavalry: Lightweight Firearms on Horseback",
+                        "label": "Fast pistol troopers replaced heavy lancers",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "cavalry",
-                        "gloss": "cavalry: Lightweight Firearms on Horseback"
+                        "gloss": "Fast pistol troopers replaced heavy lancers"
                       },
                       {
                         "id": "kt2_1_l5b_c1_t2",
                         "tier": 5,
-                        "label": "dragoons: Turned heavy knightly lancers",
+                        "label": "Dragoons rode ponies to hedges then dismounted",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "pistols",
-                        "gloss": "dragoons: Turned heavy knightly lancers"
+                        "gloss": "Dragoons rode ponies to hedges then dismounted"
                       }
                     ]
                   },
@@ -766,7 +766,7 @@
                     "id": "kt2_1_l5b_c2",
                     "tier": 4,
                     "tag": "Impact",
-                    "label": "Flintlock Muskets, Bayonets & the Standing",
+                    "label": "Flintlocks & Socket Bayonets → Standing Army",
                     "lessonIndex": 4,
                     "stageIndex": 3,
                     "searchTerm": "new muskets",
@@ -775,20 +775,20 @@
                       {
                         "id": "kt2_1_l5b_c2_t1",
                         "tier": 5,
-                        "label": "new muskets: Coldstream Guards &",
+                        "label": "Flintlocks & bayonets replaced pikes by 1700",
                         "lessonIndex": 4,
                         "stageIndex": 3,
                         "searchTerm": "new muskets",
-                        "gloss": "new muskets: Coldstream Guards &"
+                        "gloss": "Flintlocks & bayonets replaced pikes by 1700"
                       },
                       {
                         "id": "kt2_1_l5b_c2_t2",
                         "tier": 5,
-                        "label": "flintlock: Replaced temporary Civil War",
+                        "label": "Coldstream Guards anchored Charles II’s army",
                         "lessonIndex": 4,
                         "stageIndex": 3,
                         "searchTerm": "development of a standing army",
-                        "gloss": "flintlock: Replaced temporary Civil War"
+                        "gloss": "Coldstream Guards anchored Charles II’s army"
                       }
                     ]
                   },
@@ -796,7 +796,7 @@
                     "id": "kt2_1_l5b_c3",
                     "tier": 4,
                     "tag": "Weaponry",
-                    "label": "Weighing Continuity & Change Across Two",
+                    "label": "Continuity & Change Across 1500–1700",
                     "lessonIndex": 4,
                     "stageIndex": 4,
                     "searchTerm": "composition",
@@ -805,20 +805,20 @@
                       {
                         "id": "kt2_1_l5b_c3_t1",
                         "tier": 5,
-                        "label": "continuity & change: State Finance & Royal",
+                        "label": "State taxes funded 40,000+ regulars by 1697",
                         "lessonIndex": 4,
                         "stageIndex": 4,
                         "searchTerm": "composition",
-                        "gloss": "continuity & change: State Finance & Royal"
+                        "gloss": "State taxes funded 40,000+ regulars by 1697"
                       },
                       {
                         "id": "kt2_1_l5b_c3_t2",
                         "tier": 5,
-                        "label": "field artillery: Turned seasonal medieval",
+                        "label": "Noble officers still led uniformed redcoats",
                         "lessonIndex": 4,
                         "stageIndex": 4,
                         "searchTerm": "cavalry",
-                        "gloss": "field artillery: Turned seasonal medieval"
+                        "gloss": "Noble officers still led uniformed redcoats"
                       }
                     ]
                   }
@@ -830,18 +830,18 @@
             "id": "kt2_2",
             "code": "2.2",
             "tier": 2,
-            "label": "2.2 The experience of war",
+            "label": "2.2 The Experience of Early Modern War",
             "dateChip": "c1500–c1700",
             "lessonIndex": 5,
             "stageIndex": 0,
             "searchTerm": "New Model Army",
-            "q2Chain": "Elizabethan Musters & → Deadlock & Founding → Promotion on Merit &",
+            "q2Chain": "1558 Militia Mustering → New Model Army → Requisitioning & Free Quarter",
             "gloss": "2. The experience of war: Recruitment & training of combatants the New Model Army; Impact of war on civilians recruitment & requisitioning",
             "children": [
               {
                 "id": "kt2_2_l6",
                 "tier": 3,
-                "label": "Recruitment, Training & the New Model",
+                "label": "Militia Training & the New Model Army (1645)",
                 "dateChip": "1558–1642",
                 "lessonIndex": 5,
                 "stageIndex": 0,
@@ -852,7 +852,7 @@
                     "id": "kt2_2_l6_c1",
                     "tier": 4,
                     "tag": "Weaponry",
-                    "label": "Elizabethan Musters & Stuart Trained Bands",
+                    "label": "1558 Militia Act & County Trained Bands",
                     "lessonIndex": 5,
                     "stageIndex": 0,
                     "searchTerm": "Trained Bands",
@@ -861,20 +861,20 @@
                       {
                         "id": "kt2_2_l6_c1_t1",
                         "tier": 5,
-                        "label": "Trained Bands: 1558 Militia Act",
+                        "label": "Lords Lieutenant called monthly county musters",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "Trained Bands",
-                        "gloss": "Trained Bands: 1558 Militia Act"
+                        "gloss": "Lords Lieutenant called monthly county musters"
                       },
                       {
                         "id": "kt2_2_l6_c1_t2",
                         "tier": 5,
-                        "label": "Elizabethan militia: Gave England local",
+                        "label": "Part-time Trained Bands resisted distant war",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "Trained Bands",
-                        "gloss": "Elizabethan militia: Gave England local"
+                        "gloss": "Part-time Trained Bands resisted distant war"
                       }
                     ]
                   },
@@ -882,7 +882,7 @@
                     "id": "kt2_2_l6_c2",
                     "tier": 4,
                     "tag": "Civilians",
-                    "label": "Promotion on Merit & Puritan Redcoat",
+                    "label": "New Model Army: Merit Promotion & Red Coats",
                     "lessonIndex": 5,
                     "stageIndex": 2,
                     "searchTerm": "New Model Army",
@@ -891,20 +891,20 @@
                       {
                         "id": "kt2_2_l6_c2_t1",
                         "tier": 5,
-                        "label": "promotion on merit: Cromwell’s Promotion",
+                        "label": "Fairfax & Cromwell promoted skilled common men",
                         "lessonIndex": 5,
                         "stageIndex": 2,
                         "searchTerm": "New Model Army",
-                        "gloss": "promotion on merit: Cromwell’s Promotion"
+                        "gloss": "Fairfax & Cromwell promoted skilled common men"
                       },
                       {
                         "id": "kt2_2_l6_c2_t2",
                         "tier": 5,
-                        "label": "discipline: Put skilled tradesmen",
+                        "label": "Regular 8d daily pay & strict flogging rules",
                         "lessonIndex": 5,
                         "stageIndex": 2,
                         "searchTerm": "New Model Army",
-                        "gloss": "discipline: Put skilled tradesmen"
+                        "gloss": "Regular 8d daily pay & strict flogging rules"
                       }
                     ]
                   },
@@ -912,7 +912,7 @@
                     "id": "kt2_2_l6_c3",
                     "tier": 4,
                     "tag": "Weaponry",
-                    "label": "Political Radicals & Lasting Army Legacy",
+                    "label": "1647 Putney Debates & Regular Army Legacy",
                     "lessonIndex": 5,
                     "stageIndex": 4,
                     "searchTerm": "New Model Army",
@@ -921,20 +921,20 @@
                       {
                         "id": "kt2_2_l6_c3_t1",
                         "tier": 5,
-                        "label": "Putney Debates: Unpaid Arrears",
+                        "label": "Unpaid arrears sparked soldier Putney Debates",
                         "lessonIndex": 5,
                         "stageIndex": 4,
                         "searchTerm": "New Model Army",
-                        "gloss": "Putney Debates: Unpaid Arrears"
+                        "gloss": "Unpaid arrears sparked soldier Putney Debates"
                       },
                       {
                         "id": "kt2_2_l6_c3_t2",
                         "tier": 5,
-                        "label": "New Model legacy: Showed trained common",
+                        "label": "Set the lasting template for redcoat regiments",
                         "lessonIndex": 5,
                         "stageIndex": 4,
                         "searchTerm": "New Model Army",
-                        "gloss": "New Model legacy: Showed trained common"
+                        "gloss": "Set the lasting template for redcoat regiments"
                       }
                     ]
                   }
@@ -943,7 +943,7 @@
               {
                 "id": "kt2_2_l7",
                 "tier": 3,
-                "label": "Civil War’s Impact on Civilians",
+                "label": "Civil War’s Civilian Toll & Free Quarter",
                 "dateChip": "1642–1648",
                 "lessonIndex": 6,
                 "stageIndex": 0,
@@ -954,7 +954,7 @@
                     "id": "kt2_2_l7_c1",
                     "tier": 4,
                     "tag": "Recruitment",
-                    "label": "Recruitment & Compulsory Disruption at Home",
+                    "label": "Home-Soil War → 1 in 4 Adult Men Mobilised",
                     "lessonIndex": 6,
                     "stageIndex": 0,
                     "searchTerm": "impact of war on civilians",
@@ -963,20 +963,20 @@
                       {
                         "id": "kt2_2_l7_c1_t1",
                         "tier": 5,
-                        "label": "impact of war on civilians: Fighting Across",
+                        "label": "English shires suffered ~200,000 war deaths",
                         "lessonIndex": 6,
                         "stageIndex": 0,
                         "searchTerm": "Recruitment & Compulsory Disruption at Home",
-                        "gloss": "impact of war on civilians: Fighting Across"
+                        "gloss": "English shires suffered ~200,000 war deaths"
                       },
                       {
                         "id": "kt2_2_l7_c1_t2",
                         "tier": 5,
-                        "label": "recruitment: Put armies directly into",
+                        "label": "Compulsory pressing stripped farms of workers",
                         "lessonIndex": 6,
                         "stageIndex": 0,
                         "searchTerm": "Recruitment & Compulsory Disruption at Home",
-                        "gloss": "recruitment: Put armies directly into"
+                        "gloss": "Compulsory pressing stripped farms of workers"
                       }
                     ]
                   },
@@ -984,7 +984,7 @@
                     "id": "kt2_2_l7_c2",
                     "tier": 4,
                     "tag": "Impact",
-                    "label": "Requisitioning, Plunder & \"Free Quarter\"",
+                    "label": "Requisitioning, Plunder & ‘Free Quarter’",
                     "lessonIndex": 6,
                     "stageIndex": 2,
                     "searchTerm": "requisitioning",
@@ -993,20 +993,20 @@
                       {
                         "id": "kt2_2_l7_c2_t1",
                         "tier": 5,
-                        "label": "requisitioning: Free Quarter & Supply",
+                        "label": "Captains seized carts, horses, iron and grain",
                         "lessonIndex": 6,
                         "stageIndex": 2,
                         "searchTerm": "requisitioning",
-                        "gloss": "requisitioning: Free Quarter & Supply"
+                        "gloss": "Captains seized carts, horses, iron and grain"
                       },
                       {
                         "id": "kt2_2_l7_c2_t2",
                         "tier": 5,
-                        "label": "free quarter: Replaced paid army markets",
+                        "label": "Soldiers forced meals & lodging for paper IOUs",
                         "lessonIndex": 6,
                         "stageIndex": 2,
                         "searchTerm": "requisitioning",
-                        "gloss": "free quarter: Replaced paid army markets"
+                        "gloss": "Soldiers forced meals & lodging for paper IOUs"
                       }
                     ]
                   },
@@ -1014,7 +1014,7 @@
                     "id": "kt2_2_l7_c3",
                     "tier": 4,
                     "tag": "Recruitment",
-                    "label": "Post-1660 Relief, Widows & the Birth of",
+                    "label": "1689 Bill of Rights → End of Free Quarter",
                     "lessonIndex": 6,
                     "stageIndex": 4,
                     "searchTerm": "1660–1700 shift",
@@ -1023,20 +1023,20 @@
                       {
                         "id": "kt2_2_l7_c3_t1",
                         "tier": 5,
-                        "label": "1660–1700 shift: Wars Moving Overseas Again",
+                        "label": "Post-1660 wars moved to Ireland & Flanders",
                         "lessonIndex": 6,
                         "stageIndex": 4,
                         "searchTerm": "Post-1660 Relief, Widows & the Birth of Taxation War",
-                        "gloss": "1660–1700 shift: Wars Moving Overseas Again"
+                        "gloss": "Post-1660 wars moved to Ireland & Flanders"
                       },
                       {
                         "id": "kt2_2_l7_c3_t2",
                         "tier": 5,
-                        "label": "overseas wars: Ended free quarter on",
+                        "label": "1689 law curbed billeting; taxes funded wars",
                         "lessonIndex": 6,
                         "stageIndex": 4,
                         "searchTerm": "Post-1660 Relief, Widows & the Birth of Taxation War",
-                        "gloss": "overseas wars: Ended free quarter on"
+                        "gloss": "1689 law curbed billeting; taxes funded wars"
                       }
                     ]
                   }
@@ -1048,18 +1048,18 @@
             "id": "kt2_3",
             "code": "2.3",
             "tier": 2,
-            "label": "2.3 Case study",
+            "label": "2.3 Case Study: Battle of Naseby 1645",
             "dateChip": "14 June 1645",
             "lessonIndex": 7,
             "stageIndex": 0,
             "searchTerm": "Battle of Naseby (1645)",
-            "q2Chain": "Fairfax’s Ridge, Drago → Rupert’s Wild Charge → Centre Infantry Salvo",
+            "q2Chain": "Fairfax’s Ridge & Dragoons → Rupert’s Baggage Charge → Cromwell’s Flanking Ironsides",
             "gloss": "3. Case study: The Battle of Naseby 1645: reasons for its outcome; Oliver Cromwell",
             "children": [
               {
                 "id": "kt2_3_l8a",
                 "tier": 3,
-                "label": "Fairfax’s Ridge, Dragoons & Opposing",
+                "label": "Naseby (1645): Ridge Terrain & Rupert’s Error",
                 "dateChip": "Morning, 14 June 1645",
                 "lessonIndex": 7,
                 "stageIndex": 0,
@@ -1070,7 +1070,7 @@
                     "id": "kt2_3_l8a_c1",
                     "tier": 4,
                     "tag": "Weaponry",
-                    "label": "Fairfax’s Ridge, Dragoons & Opposing Numbers",
+                    "label": "Fairfax’s Ridge, Okey’s Dragoons & Odds",
                     "lessonIndex": 7,
                     "stageIndex": 0,
                     "searchTerm": "Oliver Cromwell",
@@ -1079,20 +1079,20 @@
                       {
                         "id": "kt2_3_l8a_c1_t1",
                         "tier": 5,
-                        "label": "Battle of Naseby: 14",
+                        "label": "14,000 New Model troops faced ~9,000 Royalists",
                         "lessonIndex": 7,
                         "stageIndex": 0,
                         "searchTerm": "Oliver Cromwell",
-                        "gloss": "Battle of Naseby: 14"
+                        "gloss": "14,000 New Model troops faced ~9,000 Royalists"
                       },
                       {
                         "id": "kt2_3_l8a_c1_t2",
                         "tier": 5,
-                        "label": "forces: Gave Parliament superior numbers",
+                        "label": "Okey’s dragoons guarded hedged ridge flanks",
                         "lessonIndex": 7,
                         "stageIndex": 0,
                         "searchTerm": "Oliver Cromwell",
-                        "gloss": "forces: Gave Parliament superior numbers"
+                        "gloss": "Okey’s dragoons guarded hedged ridge flanks"
                       }
                     ]
                   },
@@ -1100,7 +1100,7 @@
                     "id": "kt2_3_l8a_c2",
                     "tier": 4,
                     "tag": "Recruitment",
-                    "label": "Rupert’s Wild Charge & Baggage Train Mistake",
+                    "label": "Rupert’s Charge → Unchecked Baggage Looting",
                     "lessonIndex": 7,
                     "stageIndex": 1,
                     "searchTerm": "Prince Rupert",
@@ -1109,20 +1109,20 @@
                       {
                         "id": "kt2_3_l8a_c2_t1",
                         "tier": 5,
-                        "label": "Prince Rupert: Rupert Scatters Ireton’s",
+                        "label": "Prince Rupert broke Ireton’s left-wing horse",
                         "lessonIndex": 7,
                         "stageIndex": 1,
                         "searchTerm": "Rupert’s Wild Charge & Baggage Train Mistake",
-                        "gloss": "Prince Rupert: Rupert Scatters Ireton’s"
+                        "gloss": "Prince Rupert broke Ireton’s left-wing horse"
                       },
                       {
                         "id": "kt2_3_l8a_c2_t2",
                         "tier": 5,
-                        "label": "baggage train plunder: Deprived Charles I’s",
+                        "label": "Riders looted wagons, leaving foot exposed",
                         "lessonIndex": 7,
                         "stageIndex": 1,
                         "searchTerm": "Rupert’s Wild Charge & Baggage Train Mistake",
-                        "gloss": "baggage train plunder: Deprived Charles I’s"
+                        "gloss": "Riders looted wagons, leaving foot exposed"
                       }
                     ]
                   }
@@ -1131,7 +1131,7 @@
               {
                 "id": "kt2_3_l8b",
                 "tier": 3,
-                "label": "Centre Infantry Salvo & \"Push of",
+                "label": "Naseby: Push of Pike & Cromwell’s Victory",
                 "dateChip": "10:30am, 14 June 1645",
                 "lessonIndex": 7,
                 "stageIndex": 2,
@@ -1142,7 +1142,7 @@
                     "id": "kt2_3_l8b_c1",
                     "tier": 4,
                     "tag": "Civilians",
-                    "label": "Centre Infantry Salvo & \"Push of Pike\"",
+                    "label": "Centre Salvo, Push of Pike & Second-Line Hold",
                     "lessonIndex": 7,
                     "stageIndex": 2,
                     "searchTerm": "infantry push",
@@ -1151,20 +1151,20 @@
                       {
                         "id": "kt2_3_l8b_c1_t1",
                         "tier": 5,
-                        "label": "infantry push: Hillside Proximity",
+                        "label": "Royalist veterans pushed back Fairfax’s front",
                         "lessonIndex": 7,
                         "stageIndex": 2,
                         "searchTerm": "Centre Infantry Salvo & \"Push of Pike\"",
-                        "gloss": "infantry push: Hillside Proximity"
+                        "gloss": "Royalist veterans pushed back Fairfax’s front"
                       },
                       {
                         "id": "kt2_3_l8b_c1_t2",
                         "tier": 5,
-                        "label": "Royalist veterans: Nearly broke",
+                        "label": "Parliament’s second line held the ridge slope",
                         "lessonIndex": 7,
                         "stageIndex": 2,
                         "searchTerm": "Centre Infantry Salvo & \"Push of Pike\"",
-                        "gloss": "Royalist veterans: Nearly broke"
+                        "gloss": "Parliament’s second line held the ridge slope"
                       }
                     ]
                   },
@@ -1172,7 +1172,7 @@
                     "id": "kt2_3_l8b_c2",
                     "tier": 4,
                     "tag": "Impact",
-                    "label": "Oliver Cromwell’s Ironsides Decide Victory",
+                    "label": "Cromwell Halts Pursuit → Flanks Crushed",
                     "lessonIndex": 7,
                     "stageIndex": 3,
                     "searchTerm": "Oliver Cromwell",
@@ -1181,20 +1181,20 @@
                       {
                         "id": "kt2_3_l8b_c2_t1",
                         "tier": 5,
-                        "label": "Oliver Cromwell: Cromwell Halts Pursuit",
+                        "label": "Cromwell kept half his Ironsides under control",
                         "lessonIndex": 7,
                         "stageIndex": 3,
                         "searchTerm": "Oliver Cromwell",
-                        "gloss": "Oliver Cromwell: Cromwell Halts Pursuit"
+                        "gloss": "Cromwell kept half his Ironsides under control"
                       },
                       {
                         "id": "kt2_3_l8b_c2_t2",
                         "tier": 5,
-                        "label": "Ironsides: Crushed Charles’s trapped",
+                        "label": "Disciplined flank charge smashed Royalist foot",
                         "lessonIndex": 7,
                         "stageIndex": 3,
                         "searchTerm": "Oliver Cromwell",
-                        "gloss": "Ironsides: Crushed Charles’s trapped"
+                        "gloss": "Disciplined flank charge smashed Royalist foot"
                       }
                     ]
                   },
@@ -1202,7 +1202,7 @@
                     "id": "kt2_3_l8b_c3",
                     "tier": 4,
                     "tag": "Weaponry",
-                    "label": "Destruction of Charles I’s Army & Captured",
+                    "label": "5,000 Captured & The King’s Cabinet Opened",
                     "lessonIndex": 7,
                     "stageIndex": 4,
                     "searchTerm": "reasons for outcome",
@@ -1211,20 +1211,20 @@
                       {
                         "id": "kt2_3_l8b_c3_t1",
                         "tier": 5,
-                        "label": "reasons for outcome: Total Infantry Loss &",
+                        "label": "~1,000 Royalists died & 5,000 foot captured",
                         "lessonIndex": 7,
                         "stageIndex": 4,
                         "searchTerm": "Destruction of Charles I’s Army & Captured Letters",
-                        "gloss": "reasons for outcome: Total Infantry Loss &"
+                        "gloss": "~1,000 Royalists died & 5,000 foot captured"
                       },
                       {
                         "id": "kt2_3_l8b_c3_t2",
                         "tier": 5,
-                        "label": "Naseby aftermath: Left King Charles without",
+                        "label": "Captured letters exposed Charles’s war plots",
                         "lessonIndex": 7,
                         "stageIndex": 4,
                         "searchTerm": "Destruction of Charles I’s Army & Captured Letters",
-                        "gloss": "Naseby aftermath: Left King Charles without"
+                        "gloss": "Captured letters exposed Charles’s war plots"
                       }
                     ]
                   }
@@ -1251,18 +1251,18 @@
             "id": "kt3_1",
             "code": "3.1",
             "tier": 2,
-            "label": "3.1 The nature of warfare",
+            "label": "3.1 The Nature of Industrial Warfare",
             "dateChip": "c1700–c1900",
             "lessonIndex": 8,
             "stageIndex": 0,
             "searchTerm": "Industrialisation",
-            "q2Chain": "Industrialisation & → Rifles, Bullets & → Rifled Field Guns &",
+            "q2Chain": "Steam Mass Production → Minié Rifles & Heavy Shells → Railways & Cavalry Decline",
             "gloss": "1. The nature of warfare: Continuity & change: the composition of the army the decline of the cavalry; Impact on warfare of changes in weaponry rifles & bullets & the development of field guns & heavy artillery; impact on warfare of industrialisationsteam- powered transport & the mass production of weapons",
             "children": [
               {
                 "id": "kt3_1_l9a",
                 "tier": 3,
-                "label": "Industrialisation & the Mass",
+                "label": "Industrial Mass Production & Rifled Firearms",
                 "dateChip": "1750–1860",
                 "lessonIndex": 8,
                 "stageIndex": 0,
@@ -1273,7 +1273,7 @@
                     "id": "kt3_1_l9a_c1",
                     "tier": 4,
                     "tag": "Weaponry",
-                    "label": "Industrialisation & the Mass Production of",
+                    "label": "Steam Machinery & Bessemer Mass Production",
                     "lessonIndex": 8,
                     "stageIndex": 0,
                     "searchTerm": "industrialisation",
@@ -1282,20 +1282,20 @@
                       {
                         "id": "kt3_1_l9a_c1_t1",
                         "tier": 5,
-                        "label": "industrialisation: Steam Lathes & Bessemer",
+                        "label": "Enfield & Woolwich lathes cut identical parts",
                         "lessonIndex": 8,
                         "stageIndex": 0,
                         "searchTerm": "industrialisation",
-                        "gloss": "industrialisation: Steam Lathes & Bessemer"
+                        "gloss": "Enfield & Woolwich lathes cut identical parts"
                       },
                       {
                         "id": "kt3_1_l9a_c1_t2",
                         "tier": 5,
-                        "label": "mass production of weapons: Replaced slow",
+                        "label": "Bessemer’s 1856 process made strong steel",
                         "lessonIndex": 8,
                         "stageIndex": 0,
                         "searchTerm": "mass production of weapons",
-                        "gloss": "mass production of weapons: Replaced slow"
+                        "gloss": "Bessemer’s 1856 process made strong steel"
                       }
                     ]
                   },
@@ -1303,7 +1303,7 @@
                     "id": "kt3_1_l9a_c2",
                     "tier": 4,
                     "tag": "Recruitment",
-                    "label": "Rifles, Bullets & Breech-Loading Rapid Fire",
+                    "label": "Minié Rifles & Breech-Loaders → Rapid Fire",
                     "lessonIndex": 8,
                     "stageIndex": 1,
                     "searchTerm": "rifles",
@@ -1312,20 +1312,20 @@
                       {
                         "id": "kt3_1_l9a_c2_t1",
                         "tier": 5,
-                        "label": "rifles: Minié Conical Bullet & Brass",
+                        "label": "Spiral rifles & Minié bullets hit at 600 yards",
                         "lessonIndex": 8,
                         "stageIndex": 1,
                         "searchTerm": "rifles",
-                        "gloss": "rifles: Minié Conical Bullet & Brass"
+                        "gloss": "Spiral rifles & Minié bullets hit at 600 yards"
                       },
                       {
                         "id": "kt3_1_l9a_c2_t2",
                         "tier": 5,
-                        "label": "bullets: Put 600-yard pinpoint accuracy and",
+                        "label": "Snider-Enfields fired six rounds prone in rain",
                         "lessonIndex": 8,
                         "stageIndex": 1,
                         "searchTerm": "bullets",
-                        "gloss": "bullets: Put 600-yard pinpoint accuracy and"
+                        "gloss": "Snider-Enfields fired six rounds prone in rain"
                       }
                     ]
                   }
@@ -1334,7 +1334,7 @@
               {
                 "id": "kt3_1_l9b",
                 "tier": 3,
-                "label": "Rifled Field Guns & Heavy Artillery",
+                "label": "Heavy Artillery, Steam Supply & Cavalry Shift",
                 "dateChip": "1855–1900",
                 "lessonIndex": 8,
                 "stageIndex": 2,
@@ -1345,7 +1345,7 @@
                     "id": "kt3_1_l9b_c1",
                     "tier": 4,
                     "tag": "Civilians",
-                    "label": "Rifled Field Guns & Heavy Artillery",
+                    "label": "Rifled Steel Artillery & Explosive Shells",
                     "lessonIndex": 8,
                     "stageIndex": 2,
                     "searchTerm": "field guns",
@@ -1354,20 +1354,20 @@
                       {
                         "id": "kt3_1_l9b_c1_t1",
                         "tier": 5,
-                        "label": "field guns: Rifled Steel Barrels &",
+                        "label": "Armstrong’s 1855 breech gun cut barrel recoil",
                         "lessonIndex": 8,
                         "stageIndex": 2,
                         "searchTerm": "field guns",
-                        "gloss": "field guns: Rifled Steel Barrels &"
+                        "gloss": "Armstrong’s 1855 breech gun cut barrel recoil"
                       },
                       {
                         "id": "kt3_1_l9b_c1_t2",
                         "tier": 5,
-                        "label": "heavy artillery: Turned close-range solid",
+                        "label": "Explosive shells reached ten kilometres unseen",
                         "lessonIndex": 8,
                         "stageIndex": 2,
                         "searchTerm": "heavy artillery",
-                        "gloss": "heavy artillery: Turned close-range solid"
+                        "gloss": "Explosive shells reached ten kilometres unseen"
                       }
                     ]
                   },
@@ -1375,7 +1375,7 @@
                     "id": "kt3_1_l9b_c2",
                     "tier": 4,
                     "tag": "Impact",
-                    "label": "Steam-Powered Transport & Industrial Supply",
+                    "label": "Steamships & 1855 Crimean Supply Railway",
                     "lessonIndex": 8,
                     "stageIndex": 3,
                     "searchTerm": "steam-powered transport",
@@ -1384,20 +1384,20 @@
                       {
                         "id": "kt3_1_l9b_c2_t1",
                         "tier": 5,
-                        "label": "steam-powered transport: Steamships &",
+                        "label": "Steamships crossed to Crimea in two weeks",
                         "lessonIndex": 8,
                         "stageIndex": 3,
                         "searchTerm": "steam-powered transport",
-                        "gloss": "steam-powered transport: Steamships &"
+                        "gloss": "Steamships crossed to Crimea in two weeks"
                       },
                       {
                         "id": "kt3_1_l9b_c2_t2",
                         "tier": 5,
-                        "label": "Balaclava railway: Cut ocean supply voyages",
+                        "label": "1855 railway hauled siege shells & winter food",
                         "lessonIndex": 8,
                         "stageIndex": 3,
                         "searchTerm": "steam-powered transport",
-                        "gloss": "Balaclava railway: Cut ocean supply voyages"
+                        "gloss": "1855 railway hauled siege shells & winter food"
                       }
                     ]
                   },
@@ -1405,7 +1405,7 @@
                     "id": "kt3_1_l9b_c3",
                     "tier": 4,
                     "tag": "Weaponry",
-                    "label": "Composition Shift & the Decline of the",
+                    "label": "Rifled Fire & Maxims → Decline of Cavalry",
                     "lessonIndex": 8,
                     "stageIndex": 4,
                     "searchTerm": "continuity & change",
@@ -1414,20 +1414,20 @@
                       {
                         "id": "kt3_1_l9b_c3_t1",
                         "tier": 5,
-                        "label": "continuity & change: Rifled Firepower &",
+                        "label": "Maxims & rifles made horse charges suicidal",
                         "lessonIndex": 8,
                         "stageIndex": 4,
                         "searchTerm": "continuity & change",
-                        "gloss": "continuity & change: Rifled Firepower &"
+                        "gloss": "Maxims & rifles made horse charges suicidal"
                       },
                       {
                         "id": "kt3_1_l9b_c3_t2",
                         "tier": 5,
-                        "label": "composition of the army: Shrunk horsemen",
+                        "label": "Cavalry shrank to scouts dismounting to shoot",
                         "lessonIndex": 8,
                         "stageIndex": 4,
                         "searchTerm": "composition of the army",
-                        "gloss": "composition of the army: Shrunk horsemen"
+                        "gloss": "Cavalry shrank to scouts dismounting to shoot"
                       }
                     ]
                   }
@@ -1439,18 +1439,18 @@
             "id": "kt3_2",
             "code": "3.2",
             "tier": 2,
-            "label": "3.2 The experience of war",
+            "label": "3.2 The Experience of Industrial War",
             "dateChip": "c1700–c1900",
             "lessonIndex": 9,
             "stageIndex": 0,
             "searchTerm": "Cardwell’s army reforms",
-            "q2Chain": "Volunteer Recruitment → Cardwell’s Army Reform → Impact on Civilians",
+            "q2Chain": "Purchase & Flogging → Cardwell’s 1871 Reforms → War Reporting & Photography",
             "gloss": "2. The experience of war: Recruitment & training of combatants Cardwell’s army reforms & professionalisation; Impact of war on civilians recruitment & requisitioning; impact on popular attitudes of the growth of newspaper reporting & photography in the nineteenth century, exemplified in the Crimean & Boer Wars",
             "children": [
               {
                 "id": "kt3_2_l10a",
                 "tier": 3,
-                "label": "Volunteer Recruitment, Harsh",
+                "label": "Pre-1870 Enlistment & Cardwell’s Reforms",
                 "dateChip": "1700–1868",
                 "lessonIndex": 9,
                 "stageIndex": 0,
@@ -1461,7 +1461,7 @@
                     "id": "kt3_2_l10a_c1",
                     "tier": 4,
                     "tag": "Weaponry",
-                    "label": "Volunteer Recruitment, Harsh Discipline &",
+                    "label": "21-Year Terms, Flogging & Bought Commissions",
                     "lessonIndex": 9,
                     "stageIndex": 0,
                     "searchTerm": "recruitment",
@@ -1470,20 +1470,20 @@
                       {
                         "id": "kt3_2_l10a_c1_t1",
                         "tier": 5,
-                        "label": "pre-Cardwell recruitment: Crimean",
+                        "label": "Poor recruits faced 21 years & harsh flogging",
                         "lessonIndex": 9,
                         "stageIndex": 0,
                         "searchTerm": "recruitment",
-                        "gloss": "pre-Cardwell recruitment: Crimean"
+                        "gloss": "Poor recruits faced 21 years & harsh flogging"
                       },
                       {
                         "id": "kt3_2_l10a_c1_t2",
                         "tier": 5,
-                        "label": "purchase of commissions: Kept redcoat",
+                        "label": "Untrained nobles bought officer ranks openly",
                         "lessonIndex": 9,
                         "stageIndex": 0,
                         "searchTerm": "recruitment",
-                        "gloss": "purchase of commissions: Kept redcoat"
+                        "gloss": "Untrained nobles bought officer ranks openly"
                       }
                     ]
                   },
@@ -1491,7 +1491,7 @@
                     "id": "kt3_2_l10a_c2",
                     "tier": 4,
                     "tag": "Recruitment",
-                    "label": "Cardwell’s Army Reforms &",
+                    "label": "Cardwell’s Reforms → Professional Army",
                     "lessonIndex": 9,
                     "stageIndex": 1,
                     "searchTerm": "Cardwell’s army reforms",
@@ -1500,20 +1500,20 @@
                       {
                         "id": "kt3_2_l10a_c2_t1",
                         "tier": 5,
-                        "label": "Cardwell’s army reforms: 1870 Enlistment &",
+                        "label": "1868 flogging ban & 1871 purchase abolition",
                         "lessonIndex": 9,
                         "stageIndex": 1,
                         "searchTerm": "Cardwell’s army reforms",
-                        "gloss": "Cardwell’s army reforms: 1870 Enlistment &"
+                        "gloss": "1868 flogging ban & 1871 purchase abolition"
                       },
                       {
                         "id": "kt3_2_l10a_c2_t2",
                         "tier": 5,
-                        "label": "professionalisation: Made soldiering",
+                        "label": "Six-year terms & twin county-linked battalions",
                         "lessonIndex": 9,
                         "stageIndex": 1,
                         "searchTerm": "professionalisation",
-                        "gloss": "professionalisation: Made soldiering"
+                        "gloss": "Six-year terms & twin county-linked battalions"
                       }
                     ]
                   }
@@ -1522,7 +1522,7 @@
               {
                 "id": "kt3_2_l10b",
                 "tier": 3,
-                "label": "Impact on Civilians: Indirect Tax &",
+                "label": "Civilians: Taxes, War Reporters & Photography",
                 "dateChip": "1700–1900",
                 "lessonIndex": 9,
                 "stageIndex": 2,
@@ -1533,7 +1533,7 @@
                     "id": "kt3_2_l10b_c1",
                     "tier": 4,
                     "tag": "Civilians",
-                    "label": "Impact on Civilians: Indirect Tax &",
+                    "label": "1799 Income Tax & Home-Soil Calm After 1746",
                     "lessonIndex": 9,
                     "stageIndex": 2,
                     "searchTerm": "requisitioning",
@@ -1542,20 +1542,20 @@
                       {
                         "id": "kt3_2_l10b_c1_t1",
                         "tier": 5,
-                        "label": "impact on civilians: 1799 Income Tax &",
+                        "label": "After 1746 Culloden, home soil stayed peaceful",
                         "lessonIndex": 9,
                         "stageIndex": 2,
                         "searchTerm": "requisitioning",
-                        "gloss": "impact on civilians: 1799 Income Tax &"
+                        "gloss": "After 1746 Culloden, home soil stayed peaceful"
                       },
                       {
                         "id": "kt3_2_l10b_c1_t2",
                         "tier": 5,
-                        "label": "recruitment: Spared mainland homes direct",
+                        "label": "Pitt’s 1799 Income Tax & militias funded war",
                         "lessonIndex": 9,
                         "stageIndex": 2,
                         "searchTerm": "requisitioning",
-                        "gloss": "recruitment: Spared mainland homes direct"
+                        "gloss": "Pitt’s 1799 Income Tax & militias funded war"
                       }
                     ]
                   },
@@ -1563,7 +1563,7 @@
                     "id": "kt3_2_l10b_c2",
                     "tier": 4,
                     "tag": "Impact",
-                    "label": "Crimean War Reporting & Roger Fenton’s",
+                    "label": "Russell’s Telegraph → Aberdeen’s Resignation",
                     "lessonIndex": 9,
                     "stageIndex": 3,
                     "searchTerm": "newspaper reporting",
@@ -1572,20 +1572,20 @@
                       {
                         "id": "kt3_2_l10b_c2_t1",
                         "tier": 5,
-                        "label": "newspaper reporting: Electric Telegraph &",
+                        "label": "Times telegraph reports exposed freezing camps",
                         "lessonIndex": 9,
                         "stageIndex": 3,
                         "searchTerm": "Crimean War Reporting & Roger Fenton’s Camera",
-                        "gloss": "newspaper reporting: Electric Telegraph &"
+                        "gloss": "Times telegraph reports exposed freezing camps"
                       },
                       {
                         "id": "kt3_2_l10b_c2_t2",
                         "tier": 5,
-                        "label": "photography: Forced ministers to resign by",
+                        "label": "Fenton’s photos omitted corpses; PM resigned",
                         "lessonIndex": 9,
                         "stageIndex": 3,
                         "searchTerm": "Crimean War Reporting & Roger Fenton’s Camera",
-                        "gloss": "photography: Forced ministers to resign by"
+                        "gloss": "Fenton’s photos omitted corpses; PM resigned"
                       }
                     ]
                   },
@@ -1593,7 +1593,7 @@
                     "id": "kt3_2_l10b_c3",
                     "tier": 4,
                     "tag": "Weaponry",
-                    "label": "Jingoism to Shock: Newspaper Reporting in",
+                    "label": "Boer War: Penny Jingoism vs Hobhouse Shock",
                     "lessonIndex": 9,
                     "stageIndex": 4,
                     "searchTerm": "Boer War",
@@ -1602,20 +1602,20 @@
                       {
                         "id": "kt3_2_l10b_c3_t1",
                         "tier": 5,
-                        "label": "Boer War: Mass Penny Newspapers & Kodak",
+                        "label": "Daily Mail stoked jingoism at Mafeking 1900",
                         "lessonIndex": 9,
                         "stageIndex": 4,
                         "searchTerm": "Jingoism to Shock: Newspaper Reporting in the Boer War",
-                        "gloss": "Boer War: Mass Penny Newspapers & Kodak"
+                        "gloss": "Daily Mail stoked jingoism at Mafeking 1900"
                       },
                       {
                         "id": "kt3_2_l10b_c3_t2",
                         "tier": 5,
-                        "label": "popular attitudes: Whipped up street",
+                        "label": "Hobhouse exposed 28,000 Boer camp deaths",
                         "lessonIndex": 9,
                         "stageIndex": 4,
                         "searchTerm": "Jingoism to Shock: Newspaper Reporting in the Boer War",
-                        "gloss": "popular attitudes: Whipped up street"
+                        "gloss": "Hobhouse exposed 28,000 Boer camp deaths"
                       }
                     ]
                   }
@@ -1627,18 +1627,18 @@
             "id": "kt3_3",
             "code": "3.3",
             "tier": 2,
-            "label": "3.3 Case studies",
+            "label": "3.3 Case Studies: Waterloo & Balaclava",
             "dateChip": "18 June 1815",
             "lessonIndex": 10,
             "stageIndex": 0,
             "searchTerm": "Battle of Waterloo (1815)",
-            "q2Chain": "Wellington’s Ridge & → Hougoumont, Artillery → Infantry Squares Shatt",
+            "q2Chain": "1815 Waterloo Reverse Slope → Squares & Prussians → 1854 Balaclava Miscommunication",
             "gloss": "3. Case studies: The Battle of Waterloo 1815: reasons for its outcome; Duke of Wellington; The Battle of Balaclava 1854: reasons for its outcome; Lord Raglan",
             "children": [
               {
                 "id": "kt3_3_l11",
                 "tier": 3,
-                "label": "The Battle of Waterloo",
+                "label": "Case Study: The Battle of Waterloo (1815)",
                 "dateChip": "11:30am, 18 June 1815",
                 "lessonIndex": 10,
                 "stageIndex": 0,
@@ -1649,7 +1649,7 @@
                     "id": "kt3_3_l11_c1",
                     "tier": 4,
                     "tag": "Weaponry",
-                    "label": "Wellington’s Ridge & Delay by Heavy Rain",
+                    "label": "Heavy Rain & Wellington’s Reverse Slope",
                     "lessonIndex": 10,
                     "stageIndex": 0,
                     "searchTerm": "Duke of Wellington",
@@ -1658,20 +1658,20 @@
                       {
                         "id": "kt3_3_l11_c1_t1",
                         "tier": 5,
-                        "label": "Battle of Waterloo: Sodden Clay Soil &",
+                        "label": "Sodden mud delayed French cannon until 11:30am",
                         "lessonIndex": 10,
                         "stageIndex": 0,
                         "searchTerm": "Duke of Wellington",
-                        "gloss": "Battle of Waterloo: Sodden Clay Soil &"
+                        "gloss": "Sodden mud delayed French cannon until 11:30am"
                       },
                       {
                         "id": "kt3_3_l11_c1_t2",
                         "tier": 5,
-                        "label": "Duke of Wellington: Bought crucial daylight",
+                        "label": "Mont-Saint-Jean slope hid 68,000 Allied troops",
                         "lessonIndex": 10,
                         "stageIndex": 0,
                         "searchTerm": "Duke of Wellington",
-                        "gloss": "Duke of Wellington: Bought crucial daylight"
+                        "gloss": "Mont-Saint-Jean slope hid 68,000 Allied troops"
                       }
                     ]
                   },
@@ -1679,7 +1679,7 @@
                     "id": "kt3_3_l11_c2",
                     "tier": 4,
                     "tag": "Civilians",
-                    "label": "Infantry Squares Shatter Marshal Ney’s",
+                    "label": "Infantry Squares Shatter Ney’s Cavalry",
                     "lessonIndex": 10,
                     "stageIndex": 2,
                     "searchTerm": "infantry squares",
@@ -1688,20 +1688,20 @@
                       {
                         "id": "kt3_3_l11_c2_t1",
                         "tier": 5,
-                        "label": "infantry squares: Hollow 20-Square Formation",
+                        "label": "Ney hurled twelve unsupported cavalry charges",
                         "lessonIndex": 10,
                         "stageIndex": 2,
                         "searchTerm": "infantry squares",
-                        "gloss": "infantry squares: Hollow 20-Square Formation"
+                        "gloss": "Ney hurled twelve unsupported cavalry charges"
                       },
                       {
                         "id": "kt3_3_l11_c2_t2",
                         "tier": 5,
-                        "label": "bayonet: Left French cavalry milling",
+                        "label": "Four-deep Brown Bess squares repelled horses",
                         "lessonIndex": 10,
                         "stageIndex": 2,
                         "searchTerm": "infantry squares",
-                        "gloss": "bayonet: Left French cavalry milling"
+                        "gloss": "Four-deep Brown Bess squares repelled horses"
                       }
                     ]
                   },
@@ -1709,7 +1709,7 @@
                     "id": "kt3_3_l11_c3",
                     "tier": 4,
                     "tag": "Weaponry",
-                    "label": "Wellington’s Verdict, Cost & Waterloo’s",
+                    "label": "Blücher’s Arrival → Napoleon’s Final Defeat",
                     "lessonIndex": 10,
                     "stageIndex": 4,
                     "searchTerm": "reasons for its outcome",
@@ -1718,20 +1718,20 @@
                       {
                         "id": "kt3_3_l11_c3_t1",
                         "tier": 5,
-                        "label": "reasons for outcome: 50",
+                        "label": "48,000 Prussians sealed ~50,000 casualties",
                         "lessonIndex": 10,
                         "stageIndex": 4,
                         "searchTerm": "reasons for its outcome",
-                        "gloss": "reasons for outcome: 50"
+                        "gloss": "48,000 Prussians sealed ~50,000 casualties"
                       },
                       {
                         "id": "kt3_3_l11_c3_t2",
                         "tier": 5,
-                        "label": "Waterloo casualties: Sent Napoleon",
+                        "label": "Ended Napoleonic Wars & exiled Napoleon",
                         "lessonIndex": 10,
                         "stageIndex": 4,
                         "searchTerm": "reasons for its outcome",
-                        "gloss": "Waterloo casualties: Sent Napoleon"
+                        "gloss": "Ended Napoleonic Wars & exiled Napoleon"
                       }
                     ]
                   }
@@ -1740,7 +1740,7 @@
               {
                 "id": "kt3_3_l12",
                 "tier": 3,
-                "label": "The Battle of Balaclava",
+                "label": "Case Study: The Battle of Balaclava (1854)",
                 "dateChip": "Autumn 1854",
                 "lessonIndex": 11,
                 "stageIndex": 0,
@@ -1751,7 +1751,7 @@
                     "id": "kt3_3_l12_c1",
                     "tier": 4,
                     "tag": "Recruitment",
-                    "label": "Supply Port Danger & Lord Raglan’s Divided",
+                    "label": "Balaclava Port Raid & Raglan’s Cliff View",
                     "lessonIndex": 11,
                     "stageIndex": 0,
                     "searchTerm": "Balaclava",
@@ -1760,20 +1760,20 @@
                       {
                         "id": "kt3_3_l12_c1_t1",
                         "tier": 5,
-                        "label": "Battle of Balaclava: Russian Raid on",
+                        "label": "Russians seized guns on Causeway Heights",
                         "lessonIndex": 11,
                         "stageIndex": 0,
                         "searchTerm": "Balaclava",
-                        "gloss": "Battle of Balaclava: Russian Raid on"
+                        "gloss": "Russians seized guns on Causeway Heights"
                       },
                       {
                         "id": "kt3_3_l12_c1_t2",
                         "tier": 5,
-                        "label": "Lord Raglan: Endangered Britain’s vital",
+                        "label": "Lord Raglan watched from 600ft Sapouné Ridge",
                         "lessonIndex": 11,
                         "stageIndex": 0,
                         "searchTerm": "Lord Raglan",
-                        "gloss": "Lord Raglan: Endangered Britain’s vital"
+                        "gloss": "Lord Raglan watched from 600ft Sapouné Ridge"
                       }
                     ]
                   },
@@ -1781,7 +1781,7 @@
                     "id": "kt3_3_l12_c2",
                     "tier": 4,
                     "tag": "Impact",
-                    "label": "Lord Raglan’s Ambiguous Order & Rival",
+                    "label": "Vague Ink Order & Feud → Light Brigade Doom",
                     "lessonIndex": 11,
                     "stageIndex": 2,
                     "searchTerm": "Lord Raglan",
@@ -1790,20 +1790,20 @@
                       {
                         "id": "kt3_3_l12_c2_t1",
                         "tier": 5,
-                        "label": "Lord Raglan: Vague Cliff-Top Command &",
+                        "label": "Nolan handed vague ink order to bitter Lucan",
                         "lessonIndex": 11,
                         "stageIndex": 2,
                         "searchTerm": "Lord Raglan",
-                        "gloss": "Lord Raglan: Vague Cliff-Top Command &"
+                        "gloss": "Nolan handed vague ink order to bitter Lucan"
                       },
                       {
                         "id": "kt3_3_l12_c2_t2",
                         "tier": 5,
-                        "label": "Captain Nolan: Sent 670 Light Horsemen",
+                        "label": "Cardigan led 670 down the wrong North Valley",
                         "lessonIndex": 11,
                         "stageIndex": 2,
                         "searchTerm": "Lord Raglan",
-                        "gloss": "Captain Nolan: Sent 670 Light Horsemen"
+                        "gloss": "Cardigan led 670 down the wrong North Valley"
                       }
                     ]
                   },
@@ -1811,7 +1811,7 @@
                     "id": "kt3_3_l12_c3",
                     "tier": 4,
                     "tag": "Recruitment",
-                    "label": "Outcome, Blame & Impact on Reform and",
+                    "label": "Stalemate Outcome & Outrage at Bought Ranks",
                     "lessonIndex": 11,
                     "stageIndex": 4,
                     "searchTerm": "Battle of Balaclava",
@@ -1820,20 +1820,20 @@
                       {
                         "id": "kt3_3_l12_c3_t1",
                         "tier": 5,
-                        "label": "reasons for outcome: Press Outrage & Draw",
+                        "label": "Allies saved Balaclava port; Russia kept guns",
                         "lessonIndex": 11,
                         "stageIndex": 4,
                         "searchTerm": "Battle of Balaclava",
-                        "gloss": "reasons for outcome: Press Outrage & Draw"
+                        "gloss": "Allies saved Balaclava port; Russia kept guns"
                       },
                       {
                         "id": "kt3_3_l12_c3_t2",
                         "tier": 5,
-                        "label": "stalemate: Saved Balaclava port tactically",
+                        "label": "Press fury discredited purchased commissions",
                         "lessonIndex": 11,
                         "stageIndex": 4,
                         "searchTerm": "Battle of Balaclava",
-                        "gloss": "stalemate: Saved Balaclava port tactically"
+                        "gloss": "Press fury discredited purchased commissions"
                       }
                     ]
                   }
@@ -1860,18 +1860,18 @@
             "id": "kt4_1",
             "code": "4.1",
             "tier": 2,
-            "label": "4.1 The nature of warfare",
+            "label": "4.1 The Nature of Modern Warfare",
             "dateChip": "c1900–present",
             "lessonIndex": 12,
             "stageIndex": 0,
             "searchTerm": "Logistics corps",
-            "q2Chain": "Machine Guns, Tanks → Logistics Corps, Motor → Radar, Jet Aircraft &",
+            "q2Chain": "Machine Guns, Gas & Tanks → Logistics & Bomb Disposal → Radar, Nuclear & Drones",
             "gloss": "1. The nature of warfare: Continuity & change: the composition of the army the growth of a logistics corps & specialised bomb disposal units; Impact on warfare of developments in weaponry, transport & surveillance machine guns, tanks, chemical & nuclear weapons, the use of radar & aircraft; impact of computerised high-tech warfare; increasing use of motor & air transport & aerial support; Dealing with guerrilla warfare in the twenty-first century",
             "children": [
               {
                 "id": "kt4_1_l13a",
                 "tier": 3,
-                "label": "Machine Guns, Tanks, Chemical Weapons",
+                "label": "Machine Guns, Tanks, Gas & Logistics Corps",
                 "dateChip": "1914–1945",
                 "lessonIndex": 12,
                 "stageIndex": 0,
@@ -1882,7 +1882,7 @@
                     "id": "kt4_1_l13a_c1",
                     "tier": 4,
                     "tag": "Weaponry",
-                    "label": "Machine Guns, Tanks, Chemical Weapons &",
+                    "label": "1914 Machine Guns → Gas, Tanks & Aircraft",
                     "lessonIndex": 12,
                     "stageIndex": 0,
                     "searchTerm": "machine gun",
@@ -1891,20 +1891,20 @@
                       {
                         "id": "kt4_1_l13a_c1_t1",
                         "tier": 5,
-                        "label": "machine guns: 1914–18 Industrial Deadlock",
+                        "label": "Vickers caused deadlock; gas & tanks emerged",
                         "lessonIndex": 12,
                         "stageIndex": 0,
                         "searchTerm": "machine gun",
-                        "gloss": "machine guns: 1914–18 Industrial Deadlock"
+                        "gloss": "Vickers caused deadlock; gas & tanks emerged"
                       },
                       {
                         "id": "kt4_1_l13a_c1_t2",
                         "tier": 5,
-                        "label": "tanks: Replaced slow trench stalemate with",
+                        "label": "Warplanes spotted artillery before bombing",
                         "lessonIndex": 12,
                         "stageIndex": 0,
                         "searchTerm": "chemical weapons",
-                        "gloss": "tanks: Replaced slow trench stalemate with"
+                        "gloss": "Warplanes spotted artillery before bombing"
                       }
                     ]
                   },
@@ -1912,7 +1912,7 @@
                     "id": "kt4_1_l13a_c2",
                     "tier": 4,
                     "tag": "Recruitment",
-                    "label": "Logistics Corps, Motor Transport & Bomb",
+                    "label": "Motor Transport, Logistics & Bomb Disposal",
                     "lessonIndex": 12,
                     "stageIndex": 1,
                     "searchTerm": "composition of the army",
@@ -1921,20 +1921,20 @@
                       {
                         "id": "kt4_1_l13a_c2_t1",
                         "tier": 5,
-                        "label": "composition of the army: Millions of Tons",
+                        "label": "Logistics corps fed fuel & shells by truck",
                         "lessonIndex": 12,
                         "stageIndex": 1,
                         "searchTerm": "composition of the army",
-                        "gloss": "composition of the army: Millions of Tons"
+                        "gloss": "Logistics corps fed fuel & shells by truck"
                       },
                       {
                         "id": "kt4_1_l13a_c2_t2",
                         "tier": 5,
-                        "label": "logistics corps: Put more uniformed",
+                        "label": "Blitz bombs & IEDs created bomb disposal units",
                         "lessonIndex": 12,
                         "stageIndex": 1,
                         "searchTerm": "logistics corps",
-                        "gloss": "logistics corps: Put more uniformed"
+                        "gloss": "Blitz bombs & IEDs created bomb disposal units"
                       }
                     ]
                   }
@@ -1943,7 +1943,7 @@
               {
                 "id": "kt4_1_l13b",
                 "tier": 3,
-                "label": "Radar, Jet Aircraft & Nuclear Weapons",
+                "label": "Radar, Nuclear Deterrence, Drones & Guerrillas",
                 "dateChip": "1935–1990",
                 "lessonIndex": 12,
                 "stageIndex": 2,
@@ -1954,7 +1954,7 @@
                     "id": "kt4_1_l13b_c1",
                     "tier": 4,
                     "tag": "Civilians",
-                    "label": "Radar, Jet Aircraft & Nuclear Weapons",
+                    "label": "Chain Home Radar (1940) & 1945 Nuclear Fear",
                     "lessonIndex": 12,
                     "stageIndex": 2,
                     "searchTerm": "radar",
@@ -1963,20 +1963,20 @@
                       {
                         "id": "kt4_1_l13b_c1_t1",
                         "tier": 5,
-                        "label": "radar: 1935 Chain Home Radar & 1945 Atomic",
+                        "label": "Watson-Watt’s radar warned RAF fighters 1940",
                         "lessonIndex": 12,
                         "stageIndex": 2,
                         "searchTerm": "radar",
-                        "gloss": "radar: 1935 Chain Home Radar & 1945 Atomic"
+                        "gloss": "Watson-Watt’s radar warned RAF fighters 1940"
                       },
                       {
                         "id": "kt4_1_l13b_c1_t2",
                         "tier": 5,
-                        "label": "aircraft: Replaced human skyline spotters",
+                        "label": "1945 atom bombs created Cold War deterrence",
                         "lessonIndex": 12,
                         "stageIndex": 2,
                         "searchTerm": "nuclear weapons",
-                        "gloss": "aircraft: Replaced human skyline spotters"
+                        "gloss": "1945 atom bombs created Cold War deterrence"
                       }
                     ]
                   },
@@ -1984,7 +1984,7 @@
                     "id": "kt4_1_l13b_c2",
                     "tier": 4,
                     "tag": "Impact",
-                    "label": "Computerised High-Tech Warfare & Unmanned",
+                    "label": "GPS, Stealth & Drones → High-Tech Precision",
                     "lessonIndex": 12,
                     "stageIndex": 3,
                     "searchTerm": "computerised high-tech warfare",
@@ -1993,20 +1993,20 @@
                       {
                         "id": "kt4_1_l13b_c2_t1",
                         "tier": 5,
-                        "label": "computerised high-tech warfare: GPS",
+                        "label": "Laser bombs & Stealth jets cut friendly losses",
                         "lessonIndex": 12,
                         "stageIndex": 3,
                         "searchTerm": "computerised high-tech warfare",
-                        "gloss": "computerised high-tech warfare: GPS"
+                        "gloss": "Laser bombs & Stealth jets cut friendly losses"
                       },
                       {
                         "id": "kt4_1_l13b_c2_t2",
                         "tier": 5,
-                        "label": "satellites: Replaced blind carpet-bombing",
+                        "label": "Unmanned drones gave 24-hour sky surveillance",
                         "lessonIndex": 12,
                         "stageIndex": 3,
                         "searchTerm": "computerised high-tech warfare",
-                        "gloss": "satellites: Replaced blind carpet-bombing"
+                        "gloss": "Unmanned drones gave 24-hour sky surveillance"
                       }
                     ]
                   },
@@ -2014,7 +2014,7 @@
                     "id": "kt4_1_l13b_c3",
                     "tier": 4,
                     "tag": "Weaponry",
-                    "label": "Limits of Tech: Dealing With 21st-Century",
+                    "label": "21st-Century Guerrillas & IED Limits on Tech",
                     "lessonIndex": 12,
                     "stageIndex": 4,
                     "searchTerm": "guerrilla warfare",
@@ -2023,20 +2023,20 @@
                       {
                         "id": "kt4_1_l13b_c3_t1",
                         "tier": 5,
-                        "label": "guerrilla warfare: Post-Invasion",
+                        "label": "Insurgents hid without uniforms in cities",
                         "lessonIndex": 12,
                         "stageIndex": 4,
                         "searchTerm": "Limits of Tech: Dealing With 21st-Century Guerrilla Warfare",
-                        "gloss": "guerrilla warfare: Post-Invasion"
+                        "gloss": "Insurgents hid without uniforms in cities"
                       },
                       {
                         "id": "kt4_1_l13b_c3_t2",
                         "tier": 5,
-                        "label": "twenty-first century: Forced armies back",
+                        "label": "Cheap homemade IEDs blunted high-tech armies",
                         "lessonIndex": 12,
                         "stageIndex": 4,
                         "searchTerm": "Limits of Tech: Dealing With 21st-Century Guerrilla Warfare",
-                        "gloss": "twenty-first century: Forced armies back"
+                        "gloss": "Cheap homemade IEDs blunted high-tech armies"
                       }
                     ]
                   }
@@ -2048,18 +2048,18 @@
             "id": "kt4_2",
             "code": "4.2",
             "tier": 2,
-            "label": "4.2 The experience of war",
+            "label": "4.2 The Experience of Modern War",
             "dateChip": "c1900–present",
             "lessonIndex": 13,
             "stageIndex": 0,
             "searchTerm": "Conscription",
-            "q2Chain": "Conscription, National → The Recruitment of → Conscientious Objector",
+            "q2Chain": "Conscription & Women → Conscientious Objectors → Censorship & Live War TV",
             "gloss": "2. The experience of war: Recruitment & training of combatants introducing conscription, national service, the recruitment of women & the development of a professional army; Impact of war on civilians recruitment & the organisation of a Home Front during the First & Second World Wars & fear of nuclear war post-1945; Attitudes to Conscientious Objectors; influence of war reporting in the period on attitudesincreased concern for casualties; Government use of censorship & propaganda in wartime",
             "children": [
               {
                 "id": "kt4_2_l14a",
                 "tier": 3,
-                "label": "Conscription, National Service & Back",
+                "label": "Conscription, National Service & Women’s Roles",
                 "dateChip": "1914–present",
                 "lessonIndex": 13,
                 "stageIndex": 0,
@@ -2070,7 +2070,7 @@
                     "id": "kt4_2_l14a_c1",
                     "tier": 4,
                     "tag": "Weaponry",
-                    "label": "Conscription, National Service & Back to a",
+                    "label": "WWI Losses → Conscription & National Service",
                     "lessonIndex": 13,
                     "stageIndex": 0,
                     "searchTerm": "introducing conscription",
@@ -2079,20 +2079,20 @@
                       {
                         "id": "kt4_2_l14a_c1_t1",
                         "tier": 5,
-                        "label": "introducing conscription: Colossal WWI",
+                        "label": "1916 & 1939 Acts enforced compulsory service",
                         "lessonIndex": 13,
                         "stageIndex": 0,
                         "searchTerm": "introducing conscription",
-                        "gloss": "introducing conscription: Colossal WWI"
+                        "gloss": "1916 & 1939 Acts enforced compulsory service"
                       },
                       {
                         "id": "kt4_2_l14a_c1_t2",
                         "tier": 5,
-                        "label": "national service: Swung Britain from",
+                        "label": "1948–60 National Service preceded regular army",
                         "lessonIndex": 13,
                         "stageIndex": 0,
                         "searchTerm": "national service",
-                        "gloss": "national service: Swung Britain from"
+                        "gloss": "1948–60 National Service preceded regular army"
                       }
                     ]
                   },
@@ -2100,7 +2100,7 @@
                     "id": "kt4_2_l14a_c2",
                     "tier": 4,
                     "tag": "Recruitment",
-                    "label": "The Recruitment of Women in War & Combat",
+                    "label": "Recruitment of Women From WAAC to 2018 Combat",
                     "lessonIndex": 13,
                     "stageIndex": 1,
                     "searchTerm": "recruitment of women",
@@ -2109,20 +2109,20 @@
                       {
                         "id": "kt4_2_l14a_c2_t1",
                         "tier": 5,
-                        "label": "recruitment of women: Male Frontline",
+                        "label": "~640,000 women joined ATS, WAAF & WRNS in WWII",
                         "lessonIndex": 13,
                         "stageIndex": 1,
                         "searchTerm": "recruitment of women",
-                        "gloss": "recruitment of women: Male Frontline"
+                        "gloss": "~640,000 women joined ATS, WAAF & WRNS in WWII"
                       },
                       {
                         "id": "kt4_2_l14a_c2_t2",
                         "tier": 5,
-                        "label": "ATS/WAAF/WRNS: Grew from factory",
+                        "label": "2016–18 lifted all bans on front-line combat",
                         "lessonIndex": 13,
                         "stageIndex": 1,
                         "searchTerm": "recruitment of women",
-                        "gloss": "ATS/WAAF/WRNS: Grew from factory"
+                        "gloss": "2016–18 lifted all bans on front-line combat"
                       }
                     ]
                   }
@@ -2131,7 +2131,7 @@
               {
                 "id": "kt4_2_l14b",
                 "tier": 3,
-                "label": "Conscientious Objectors: Changing",
+                "label": "Objectors, Home Front, Nuclear Fear & Media",
                 "dateChip": "1916–1945",
                 "lessonIndex": 13,
                 "stageIndex": 2,
@@ -2142,7 +2142,7 @@
                     "id": "kt4_2_l14b_c1",
                     "tier": 4,
                     "tag": "Civilians",
-                    "label": "Conscientious Objectors: Changing Public &",
+                    "label": "Conscientious Objectors: 1916 vs 1939 Shifts",
                     "lessonIndex": 13,
                     "stageIndex": 2,
                     "searchTerm": "Attitudes to Conscientious Objectors",
@@ -2151,20 +2151,20 @@
                       {
                         "id": "kt4_2_l14b_c1_t1",
                         "tier": 5,
-                        "label": "Attitudes to Conscientious Objectors: White",
+                        "label": "WWI COs faced white feathers & harsh prisons",
                         "lessonIndex": 13,
                         "stageIndex": 2,
                         "searchTerm": "Attitudes to Conscientious Objectors",
-                        "gloss": "Attitudes to Conscientious Objectors: White"
+                        "gloss": "WWI COs faced white feathers & harsh prisons"
                       },
                       {
                         "id": "kt4_2_l14b_c1_t2",
                         "tier": 5,
-                        "label": "white feathers: Shifted from vicious WWI",
+                        "label": "WWII let ~60,000 serve on farms & hospitals",
                         "lessonIndex": 13,
                         "stageIndex": 2,
                         "searchTerm": "Attitudes to Conscientious Objectors",
-                        "gloss": "white feathers: Shifted from vicious WWI"
+                        "gloss": "WWII let ~60,000 serve on farms & hospitals"
                       }
                     ]
                   },
@@ -2172,7 +2172,7 @@
                     "id": "kt4_2_l14b_c2",
                     "tier": 4,
                     "tag": "Impact",
-                    "label": "Organising Home Fronts & Cold War Fear of",
+                    "label": "DORA Home Fronts & Post-1945 Nuclear Anxiety",
                     "lessonIndex": 13,
                     "stageIndex": 3,
                     "searchTerm": "fear of nuclear war post-1945",
@@ -2181,20 +2181,20 @@
                       {
                         "id": "kt4_2_l14b_c2_t1",
                         "tier": 5,
-                        "label": "Home Front: Zeppelins",
+                        "label": "Rationing, blackout & evacuation hit kitchens",
                         "lessonIndex": 13,
                         "stageIndex": 3,
                         "searchTerm": "fear of nuclear war post-1945",
-                        "gloss": "Home Front: Zeppelins"
+                        "gloss": "Rationing, blackout & evacuation hit kitchens"
                       },
                       {
                         "id": "kt4_2_l14b_c2_t2",
                         "tier": 5,
-                        "label": "First & Second World Wars: Subjected",
+                        "label": "Post-1945 H-bomb fears sparked CND protests",
                         "lessonIndex": 13,
                         "stageIndex": 3,
                         "searchTerm": "fear of nuclear war post-1945",
-                        "gloss": "First & Second World Wars: Subjected"
+                        "gloss": "Post-1945 H-bomb fears sparked CND protests"
                       }
                     ]
                   },
@@ -2202,7 +2202,7 @@
                     "id": "kt4_2_l14b_c3",
                     "tier": 4,
                     "tag": "Weaponry",
-                    "label": "Propaganda, Censorship & Modern War",
+                    "label": "State Censorship → Live TV Casualty Concern",
                     "lessonIndex": 13,
                     "stageIndex": 4,
                     "searchTerm": "influence of war reporting",
@@ -2211,20 +2211,20 @@
                       {
                         "id": "kt4_2_l14b_c3_t1",
                         "tier": 5,
-                        "label": "war reporting: Satellite Television & Iraq",
+                        "label": "MOI propaganda & censorship steadied 1914–45",
                         "lessonIndex": 13,
                         "stageIndex": 4,
                         "searchTerm": "influence of war reporting",
-                        "gloss": "war reporting: Satellite Television & Iraq"
+                        "gloss": "MOI propaganda & censorship steadied 1914–45"
                       },
                       {
                         "id": "kt4_2_l14b_c3_t2",
                         "tier": 5,
-                        "label": "increased concern for casualties: Moved",
+                        "label": "Live TV war deaths fuelled 2003 Iraq protests",
                         "lessonIndex": 13,
                         "stageIndex": 4,
                         "searchTerm": "increased concern for casualties",
-                        "gloss": "increased concern for casualties: Moved"
+                        "gloss": "Live TV war deaths fuelled 2003 Iraq protests"
                       }
                     ]
                   }
@@ -2236,18 +2236,18 @@
             "id": "kt4_3",
             "code": "4.3",
             "tier": 2,
-            "label": "4.3 Case studies",
+            "label": "4.3 Case Studies: Somme 1916 & Iraq 2003",
             "dateChip": "July–Nov 1916",
             "lessonIndex": 14,
             "stageIndex": 0,
             "searchTerm": "Western Front",
-            "q2Chain": "The Western Front → Why the Week-Long → Adapting Mid-Battle",
+            "q2Chain": "1916 Somme Attrition → Creeping Barrage & Tanks → 2003 Iraq Satellites & Insurgency",
             "gloss": "3. Case studies: The Western Front during the First World War & the Battle of the Somme 1916: the nature of trench warfare & war of attrition; Causes of outcome of the Somme; role of General Haig; The Iraq War 2003: reasons for its outcome; use of high-tech weaponry & surveillance techniques",
             "children": [
               {
                 "id": "kt4_3_l15",
                 "tier": 3,
-                "label": "The Western Front & Battle of the",
+                "label": "Case Study: Western Front & the Somme (1916)",
                 "dateChip": "1914–June 1916",
                 "lessonIndex": 14,
                 "stageIndex": 0,
@@ -2258,7 +2258,7 @@
                     "id": "kt4_3_l15_c1",
                     "tier": 4,
                     "tag": "Weaponry",
-                    "label": "The Western Front, Trench Warfare & War of",
+                    "label": "Trench Attrition & Haig’s 1916 Somme Launch",
                     "lessonIndex": 14,
                     "stageIndex": 0,
                     "searchTerm": "Western Front",
@@ -2267,20 +2267,20 @@
                       {
                         "id": "kt4_3_l15_c1_t1",
                         "tier": 5,
-                        "label": "Western Front: Verdun Bleeding Crisis",
+                        "label": "Machine guns forced 400-mile zig-zag trenches",
                         "lessonIndex": 14,
                         "stageIndex": 0,
                         "searchTerm": "Western Front",
-                        "gloss": "Western Front: Verdun Bleeding Crisis"
+                        "gloss": "Machine guns forced 400-mile zig-zag trenches"
                       },
                       {
                         "id": "kt4_3_l15_c1_t2",
                         "tier": 5,
-                        "label": "trench warfare: Locked opposing millions",
+                        "label": "Verdun crisis drove Haig’s attrition offensive",
                         "lessonIndex": 14,
                         "stageIndex": 0,
                         "searchTerm": "war of attrition",
-                        "gloss": "trench warfare: Locked opposing millions"
+                        "gloss": "Verdun crisis drove Haig’s attrition offensive"
                       }
                     ]
                   },
@@ -2288,7 +2288,7 @@
                     "id": "kt4_3_l15_c2",
                     "tier": 4,
                     "tag": "Civilians",
-                    "label": "Adapting Mid-Battle: Creeping Barrage &",
+                    "label": "Day 1 Losses → Creeping Barrage & Mark I Tanks",
                     "lessonIndex": 14,
                     "stageIndex": 2,
                     "searchTerm": "creeping barrage",
@@ -2297,20 +2297,20 @@
                       {
                         "id": "kt4_3_l15_c2_t1",
                         "tier": 5,
-                        "label": "creeping barrage: Day 1 Catastrophe",
+                        "label": "Timed shell curtains hugged advancing lines",
                         "lessonIndex": 14,
                         "stageIndex": 2,
                         "searchTerm": "Adapting Mid-Battle: Creeping Barrage & First Tanks",
-                        "gloss": "creeping barrage: Day 1 Catastrophe"
+                        "gloss": "Timed shell curtains hugged advancing lines"
                       },
                       {
                         "id": "kt4_3_l15_c2_t2",
                         "tier": 5,
-                        "label": "Mark I tanks: Replaced slow blind walking",
+                        "label": "Mark I tanks debuted at Flers-Courcelette",
                         "lessonIndex": 14,
                         "stageIndex": 2,
                         "searchTerm": "Adapting Mid-Battle: Creeping Barrage & First Tanks",
-                        "gloss": "Mark I tanks: Replaced slow blind walking"
+                        "gloss": "Mark I tanks debuted at Flers-Courcelette"
                       }
                     ]
                   },
@@ -2318,7 +2318,7 @@
                     "id": "kt4_3_l15_c3",
                     "tier": 4,
                     "tag": "Weaponry",
-                    "label": "Home Front Shock & Somme’s Strategic Legacy",
+                    "label": "Pals Mourning, Somme Film & 1918 Lessons",
                     "lessonIndex": 14,
                     "stageIndex": 4,
                     "searchTerm": "Somme aftermath",
@@ -2327,20 +2327,20 @@
                       {
                         "id": "kt4_3_l15_c3_t1",
                         "tier": 5,
-                        "label": "Somme aftermath: Pals Lists & Cinematic Film",
+                        "label": "Wiped-out town streets ended local Pals units",
                         "lessonIndex": 14,
                         "stageIndex": 4,
                         "searchTerm": "Home Front Shock & Somme’s Strategic Legacy",
-                        "gloss": "Somme aftermath: Pals Lists & Cinematic Film"
+                        "gloss": "Wiped-out town streets ended local Pals units"
                       },
                       {
                         "id": "kt4_3_l15_c3_t2",
                         "tier": 5,
-                        "label": "Pals battalions: Taught Britain never to",
+                        "label": "Hard 1916 lessons shaped 1918 combined victory",
                         "lessonIndex": 14,
                         "stageIndex": 4,
                         "searchTerm": "Home Front Shock & Somme’s Strategic Legacy",
-                        "gloss": "Pals battalions: Taught Britain never to"
+                        "gloss": "Hard 1916 lessons shaped 1918 combined victory"
                       }
                     ]
                   }
@@ -2349,7 +2349,7 @@
               {
                 "id": "kt4_3_l16",
                 "tier": 3,
-                "label": "The Iraq War",
+                "label": "Case Study: The Iraq War (2003)",
                 "dateChip": "March 2003",
                 "lessonIndex": 15,
                 "stageIndex": 0,
@@ -2360,7 +2360,7 @@
                     "id": "kt4_3_l16_c1",
                     "tier": 4,
                     "tag": "Recruitment",
-                    "label": "Context & Britain’s Operation Telic Into",
+                    "label": "WMD Claims & Britain’s Operation Telic",
                     "lessonIndex": 15,
                     "stageIndex": 0,
                     "searchTerm": "Iraq War",
@@ -2369,20 +2369,20 @@
                       {
                         "id": "kt4_3_l16_c1_t1",
                         "tier": 5,
-                        "label": "Iraq War: WMD Claims & UN Split",
+                        "label": "Blair sent ~46,000 UK troops to southern Basra",
                         "lessonIndex": 15,
                         "stageIndex": 0,
                         "searchTerm": "Context & Britain’s Operation Telic Into Southern Iraq",
-                        "gloss": "Iraq War: WMD Claims & UN Split"
+                        "gloss": "Blair sent ~46,000 UK troops to southern Basra"
                       },
                       {
                         "id": "kt4_3_l16_c1_t2",
                         "tier": 5,
-                        "label": "Tony Blair: Put 46",
+                        "label": "UK & US forces outmatched Iraqi forces",
                         "lessonIndex": 15,
                         "stageIndex": 0,
                         "searchTerm": "Context & Britain’s Operation Telic Into Southern Iraq",
-                        "gloss": "Tony Blair: Put 46"
+                        "gloss": "UK & US forces outmatched Iraqi forces"
                       }
                     ]
                   },
@@ -2390,7 +2390,7 @@
                     "id": "kt4_3_l16_c2",
                     "tier": 4,
                     "tag": "Impact",
-                    "label": "Surveillance Satellites, Unmanned Drones &",
+                    "label": "Orbital Satellites & Drones → Rapid Victory",
                     "lessonIndex": 15,
                     "stageIndex": 2,
                     "searchTerm": "surveillance techniques",
@@ -2399,20 +2399,20 @@
                       {
                         "id": "kt4_3_l16_c2_t1",
                         "tier": 5,
-                        "label": "surveillance techniques: Orbital Spying &",
+                        "label": "J-STARS & drones tracked tanks in dust storms",
                         "lessonIndex": 15,
                         "stageIndex": 2,
                         "searchTerm": "surveillance techniques",
-                        "gloss": "surveillance techniques: Orbital Spying &"
+                        "gloss": "J-STARS & drones tracked tanks in dust storms"
                       },
                       {
                         "id": "kt4_3_l16_c2_t2",
                         "tier": 5,
-                        "label": "satellites: Eliminated blind ambush zones",
+                        "label": "Smart strikes defeated conventional units fast",
                         "lessonIndex": 15,
                         "stageIndex": 2,
                         "searchTerm": "surveillance techniques",
-                        "gloss": "satellites: Eliminated blind ambush zones"
+                        "gloss": "Smart strikes defeated conventional units fast"
                       }
                     ]
                   },
@@ -2420,7 +2420,7 @@
                     "id": "kt4_3_l16_c3",
                     "tier": 4,
                     "tag": "Recruitment",
-                    "label": "Iraq 2003 Verdict & Lessons for Modern",
+                    "label": "Missing Post-War Plan → Costly Urban Insurgency",
                     "lessonIndex": 15,
                     "stageIndex": 4,
                     "searchTerm": "reasons for its outcome",
@@ -2429,20 +2429,20 @@
                       {
                         "id": "kt4_3_l16_c3_t1",
                         "tier": 5,
-                        "label": "Iraq War outcome: 2016 Chilcot Inquiry &",
+                        "label": "Three-week win gave way to IED street fighting",
                         "lessonIndex": 15,
                         "stageIndex": 4,
                         "searchTerm": "reasons for its outcome",
-                        "gloss": "Iraq War outcome: 2016 Chilcot Inquiry &"
+                        "gloss": "Three-week win gave way to IED street fighting"
                       },
                       {
                         "id": "kt4_3_l16_c3_t2",
                         "tier": 5,
-                        "label": "media scrutiny: Taught Britain that tech",
+                        "label": "2016 Chilcot Inquiry reshaped British doctrine",
                         "lessonIndex": 15,
                         "stageIndex": 4,
                         "searchTerm": "high-tech weaponry",
-                        "gloss": "media scrutiny: Taught Britain that tech"
+                        "gloss": "2016 Chilcot Inquiry reshaped British doctrine"
                       }
                     ]
                   }
@@ -2469,18 +2469,18 @@
             "id": "kt5_1",
             "code": "5.1",
             "tier": 2,
-            "label": "5.1 London and the Second World War",
+            "label": "5.1 London & the Second World War",
             "dateChip": "1939–1940",
             "lessonIndex": 16,
             "stageIndex": 0,
             "searchTerm": "Evacuation",
-            "q2Chain": "National Government & → Port, Industrial Centr → Implementation of",
+            "q2Chain": "Government & Docks Target → 1939 Evacuation & Black Saturday → Tube Shelters & Dig for Victory",
             "gloss": "1. London and the Second World War, 1939–45: Context of London in the Second World War its role in national government, significance as a target, importance as a port & industrial centre & its accessibility for German bombers; Preparations for war in London in 1939 & ongoing measures to safeguard the population: implementation of plans for evacuation, provision of Anderson shelters & gas masks; Nature of attacks on London; Attacks on the docks & industries of the East End Black Saturday 7 September 1940 & the V2 attack on Deptford 1944; Types of bomb used in 1940–41 & 1944–45, the scale of attack & extent of devastationproblems dealing with incendiaries & V1 & V2 rockets; Impact of the Blitz on civilian life in London: air-raid precautions underground stations & ‘Mickey’s shelter’; the impact of the South Hallsville School 1940 & Bethnal Green 1943 disasters; continuance of leisure activities in Londondancehalls & theatre; Scale of disruption to daily life & work & government concerns about morale; London’s response to the war; continued presence of the Royal Family & government ministers; the Cabinet War Rooms; use of public spaces Victoria Park & the Tower of London moat, as part of the ‘Dig for Victory’ campaign; Historical context of the Second World War: the nature & purpose of the Blitz; Government use of propaganda & censorship to influence attitudes about the Blitz",
             "children": [
               {
                 "id": "kt5_1_l17",
                 "tier": 3,
-                "label": "Target London — Capital Role, Docks &",
+                "label": "Target London: Capital, Docks & 1939 Plans",
                 "dateChip": "1939–1940",
                 "lessonIndex": 16,
                 "stageIndex": 0,
@@ -2491,7 +2491,7 @@
                     "id": "kt5_1_l17_c1",
                     "tier": 4,
                     "tag": "Feature",
-                    "label": "National Government & Target Significance",
+                    "label": "Whitehall, Docks & Bomber Range → Target",
                     "lessonIndex": 16,
                     "stageIndex": 0,
                     "searchTerm": "national government",
@@ -2500,20 +2500,20 @@
                       {
                         "id": "kt5_1_l17_c1_t1",
                         "tier": 5,
-                        "label": "national government: Outbreak of WWII",
+                        "label": "Parliament, Bank & 8.6m people drew raids",
                         "lessonIndex": 16,
                         "stageIndex": 0,
                         "searchTerm": "national government",
-                        "gloss": "national government: Outbreak of WWII"
+                        "gloss": "Parliament, Bank & 8.6m people drew raids"
                       },
                       {
                         "id": "kt5_1_l17_c1_t2",
                         "tier": 5,
-                        "label": "significance as a target: Put Whitehall",
+                        "label": "East End docks made London a vital target",
                         "lessonIndex": 16,
                         "stageIndex": 0,
                         "searchTerm": "significance as a target",
-                        "gloss": "significance as a target: Put Whitehall"
+                        "gloss": "East End docks made London a vital target"
                       }
                     ]
                   },
@@ -2521,7 +2521,7 @@
                     "id": "kt5_1_l17_c2",
                     "tier": 4,
                     "tag": "Follow-Up",
-                    "label": "Implementation of Plans for Evacuation",
+                    "label": "Operation Pied Piper & Anderson Shelters",
                     "lessonIndex": 16,
                     "stageIndex": 2,
                     "searchTerm": "implementation of plans for evacuation",
@@ -2530,20 +2530,20 @@
                       {
                         "id": "kt5_1_l17_c2_t1",
                         "tier": 5,
-                        "label": "evacuation: 1 September 1939 Evacuation",
+                        "label": "Sept 1939 evacuated ~600,000 London children",
                         "lessonIndex": 16,
                         "stageIndex": 2,
                         "searchTerm": "implementation of plans for evacuation",
-                        "gloss": "evacuation: 1 September 1939 Evacuation"
+                        "gloss": "Sept 1939 evacuated ~600,000 London children"
                       },
                       {
                         "id": "kt5_1_l17_c2_t2",
                         "tier": 5,
-                        "label": "Operation Pied Piper: Shifted hundreds of",
+                        "label": "Half returned during quiet Phoney War months",
                         "lessonIndex": 16,
                         "stageIndex": 2,
                         "searchTerm": "implementation of plans for evacuation",
-                        "gloss": "Operation Pied Piper: Shifted hundreds of"
+                        "gloss": "Half returned during quiet Phoney War months"
                       }
                     ]
                   },
@@ -2551,7 +2551,7 @@
                     "id": "kt5_1_l17_c3",
                     "tier": 4,
                     "tag": "Feature",
-                    "label": "London on the Eve of Black Saturday",
+                    "label": "Blackout, Gas Masks & Thin Brick Shelters",
                     "lessonIndex": 16,
                     "stageIndex": 4,
                     "searchTerm": "Brick surface shelters",
@@ -2560,20 +2560,20 @@
                       {
                         "id": "kt5_1_l17_c3_t1",
                         "tier": 5,
-                        "label": "Brick surface shelters: Uncertain Patchwork",
+                        "label": "Barrage balloons & ARP wardens readied streets",
                         "lessonIndex": 16,
                         "stageIndex": 4,
                         "searchTerm": "London on the Eve of Black Saturday",
-                        "gloss": "Brick surface shelters: Uncertain Patchwork"
+                        "gloss": "Barrage balloons & ARP wardens readied streets"
                       },
                       {
                         "id": "kt5_1_l17_c3_t2",
                         "tier": 5,
-                        "label": "blackout: Left inner-city docks armed with",
+                        "label": "Thin brick shelters left East End exposed",
                         "lessonIndex": 16,
                         "stageIndex": 4,
                         "searchTerm": "London on the Eve of Black Saturday",
-                        "gloss": "blackout: Left inner-city docks armed with"
+                        "gloss": "Thin brick shelters left East End exposed"
                       }
                     ]
                   }
@@ -2582,7 +2582,7 @@
               {
                 "id": "kt5_1_l18",
                 "tier": 3,
-                "label": "Nature of Attacks — Black Saturday",
+                "label": "Black Saturday (1940), V1/V2 & Devastation",
                 "dateChip": "7 September 1940",
                 "lessonIndex": 17,
                 "stageIndex": 0,
@@ -2593,7 +2593,7 @@
                     "id": "kt5_1_l18_c1",
                     "tier": 4,
                     "tag": "Utility",
-                    "label": "Black Saturday & Attacks on the East End",
+                    "label": "Black Saturday (7 Sept 1940) → 57-Night Blitz",
                     "lessonIndex": 17,
                     "stageIndex": 0,
                     "searchTerm": "Black Saturday",
@@ -2602,20 +2602,20 @@
                       {
                         "id": "kt5_1_l18_c1_t1",
                         "tier": 5,
-                        "label": "Black Saturday: Black Saturday",
+                        "label": "~1,000 planes hit East End docks & killed ~436",
                         "lessonIndex": 17,
                         "stageIndex": 0,
                         "searchTerm": "Black Saturday",
-                        "gloss": "Black Saturday: Black Saturday"
+                        "gloss": "~1,000 planes hit East End docks & killed ~436"
                       },
                       {
                         "id": "kt5_1_l18_c1_t2",
                         "tier": 5,
-                        "label": "docks & industries of the East End: Ignited",
+                        "label": "Launched 57 straight nights of London bombing",
                         "lessonIndex": 17,
                         "stageIndex": 0,
                         "searchTerm": "Black Saturday",
-                        "gloss": "docks & industries of the East End: Ignited"
+                        "gloss": "Launched 57 straight nights of London bombing"
                       }
                     ]
                   },
@@ -2623,7 +2623,7 @@
                     "id": "kt5_1_l18_c2",
                     "tier": 4,
                     "tag": "Context",
-                    "label": "The \"Baby Blitz\" & Unmanned V1 Flying Bombs",
+                    "label": "Incendiaries, 1944 V1 Doodlebugs & V2 Rockets",
                     "lessonIndex": 17,
                     "stageIndex": 2,
                     "searchTerm": "V1",
@@ -2632,20 +2632,20 @@
                       {
                         "id": "kt5_1_l18_c2_t1",
                         "tier": 5,
-                        "label": "V1 rockets: June 1944 V1 Launch After D-Day",
+                        "label": "~2,400 pilotless V1s cut engines before impact",
                         "lessonIndex": 17,
                         "stageIndex": 2,
                         "searchTerm": "V1",
-                        "gloss": "V1 rockets: June 1944 V1 Launch After D-Day"
+                        "gloss": "~2,400 pilotless V1s cut engines before impact"
                       },
                       {
                         "id": "kt5_1_l18_c2_t2",
                         "tier": 5,
-                        "label": "1944–45: Tested exhausted morale again when",
+                        "label": "1944 V2 hit Deptford faster than sound",
                         "lessonIndex": 17,
                         "stageIndex": 2,
                         "searchTerm": "V1",
-                        "gloss": "1944–45: Tested exhausted morale again when"
+                        "gloss": "1944 V2 hit Deptford faster than sound"
                       }
                     ]
                   },
@@ -2653,7 +2653,7 @@
                     "id": "kt5_1_l18_c3",
                     "tier": 4,
                     "tag": "Utility",
-                    "label": "Scale of Attack & Extent of Devastation",
+                    "label": "~30,000 Dead & Over One Million Damaged Homes",
                     "lessonIndex": 17,
                     "stageIndex": 4,
                     "searchTerm": "scale of attack",
@@ -2662,20 +2662,20 @@
                       {
                         "id": "kt5_1_l18_c3_t1",
                         "tier": 5,
-                        "label": "scale of attack: Over 30",
+                        "label": "50,000+ wounded across Stepney, Poplar & City",
                         "lessonIndex": 17,
                         "stageIndex": 4,
                         "searchTerm": "Scale of Attack & Extent of Devastation Across London",
-                        "gloss": "scale of attack: Over 30"
+                        "gloss": "50,000+ wounded across Stepney, Poplar & City"
                       },
                       {
                         "id": "kt5_1_l18_c3_t2",
                         "tier": 5,
-                        "label": "extent of devastation: Left a million",
+                        "label": "1m+ buildings damaged or destroyed 1940–45",
                         "lessonIndex": 17,
                         "stageIndex": 4,
                         "searchTerm": "Scale of Attack & Extent of Devastation Across London",
-                        "gloss": "extent of devastation: Left a million"
+                        "gloss": "1m+ buildings damaged or destroyed 1940–45"
                       }
                     ]
                   }
@@ -2684,7 +2684,7 @@
               {
                 "id": "kt5_1_l19",
                 "tier": 3,
-                "label": "Blitz Shelters & Disasters — The",
+                "label": "Tube Shelters, Hallsville & Shelter Reforms",
                 "dateChip": "Sept–Oct 1940",
                 "lessonIndex": 18,
                 "stageIndex": 0,
@@ -2695,7 +2695,7 @@
                     "id": "kt5_1_l19_c1",
                     "tier": 4,
                     "tag": "Follow-Up",
-                    "label": "Air-Raid Precautions: Londoners Open the",
+                    "label": "Tube Sit-Ins → Bunks, Medical Posts & Morrison",
                     "lessonIndex": 18,
                     "stageIndex": 0,
                     "searchTerm": "underground stations",
@@ -2704,20 +2704,20 @@
                       {
                         "id": "kt5_1_l19_c1_t1",
                         "tier": 5,
-                        "label": "air-raid precautions: Black Saturday Panic",
+                        "label": "Penny tickets let Londoners shelter in Tubes",
                         "lessonIndex": 18,
                         "stageIndex": 0,
                         "searchTerm": "underground stations",
-                        "gloss": "air-raid precautions: Black Saturday Panic"
+                        "gloss": "Penny tickets let Londoners shelter in Tubes"
                       },
                       {
                         "id": "kt5_1_l19_c1_t2",
                         "tier": 5,
-                        "label": "underground stations: Forced Whitehall",
+                        "label": "State added three-tier bunks & 1941 Morrisons",
                         "lessonIndex": 18,
                         "stageIndex": 0,
                         "searchTerm": "air-raid precautions",
-                        "gloss": "underground stations: Forced Whitehall"
+                        "gloss": "State added three-tier bunks & 1941 Morrisons"
                       }
                     ]
                   },
@@ -2725,7 +2725,7 @@
                     "id": "kt5_1_l19_c2",
                     "tier": 4,
                     "tag": "Feature",
-                    "label": "The South Hallsville School Disaster",
+                    "label": "South Hallsville (1940) & Bethnal Green (1943)",
                     "lessonIndex": 18,
                     "stageIndex": 2,
                     "searchTerm": "South Hallsville School",
@@ -2734,20 +2734,20 @@
                       {
                         "id": "kt5_1_l19_c2_t1",
                         "tier": 5,
-                        "label": "South Hallsville School: Parachute Mine",
+                        "label": "10 Sept 1940 mine killed 77+ at Hallsville",
                         "lessonIndex": 18,
                         "stageIndex": 2,
                         "searchTerm": "South Hallsville School",
-                        "gloss": "South Hallsville School: Parachute Mine"
+                        "gloss": "10 Sept 1940 mine killed 77+ at Hallsville"
                       },
                       {
                         "id": "kt5_1_l19_c2_t2",
                         "tier": 5,
-                        "label": "parachute mine: Exposed broken evacuation",
+                        "label": "Bethnal Green 1943 crush forced stair rails",
                         "lessonIndex": 18,
                         "stageIndex": 2,
                         "searchTerm": "South Hallsville School",
-                        "gloss": "parachute mine: Exposed broken evacuation"
+                        "gloss": "Bethnal Green 1943 crush forced stair rails"
                       }
                     ]
                   },
@@ -2755,7 +2755,7 @@
                     "id": "kt5_1_l19_c3",
                     "tier": 4,
                     "tag": "Follow-Up",
-                    "label": "Impact on Shelter Policy & East End",
+                    "label": "Mickey’s Shelter Pressure → Better Rest Centres",
                     "lessonIndex": 18,
                     "stageIndex": 4,
                     "searchTerm": "air-raid precautions",
@@ -2764,20 +2764,20 @@
                       {
                         "id": "kt5_1_l19_c3_t1",
                         "tier": 5,
-                        "label": "impact of disasters: Disasters & Grassroots",
+                        "label": "Morrison & Wilkinson backed deep shelters",
                         "lessonIndex": 18,
                         "stageIndex": 4,
                         "searchTerm": "air-raid precautions",
-                        "gloss": "impact of disasters: Disasters & Grassroots"
+                        "gloss": "Morrison & Wilkinson backed deep shelters"
                       },
                       {
                         "id": "kt5_1_l19_c3_t2",
                         "tier": 5,
-                        "label": "Lord Horder: Moved civil defence from cheap",
+                        "label": "Clean Rest Centres & barriers raised safety",
                         "lessonIndex": 18,
                         "stageIndex": 4,
                         "searchTerm": "air-raid precautions",
-                        "gloss": "Lord Horder: Moved civil defence from cheap"
+                        "gloss": "Clean Rest Centres & barriers raised safety"
                       }
                     ]
                   }
@@ -2786,7 +2786,7 @@
               {
                 "id": "kt5_1_l20",
                 "tier": 3,
-                "label": "Everyday Survival — Work Disruption",
+                "label": "Work Disruption, Leisure & Morale Realities",
                 "dateChip": "1940–1944",
                 "lessonIndex": 19,
                 "stageIndex": 0,
@@ -2797,7 +2797,7 @@
                     "id": "kt5_1_l20_c1",
                     "tier": 4,
                     "tag": "Context",
-                    "label": "Scale of Disruption to Transport",
+                    "label": "Bombed Mains, Balham Crater & Bank Evacuation",
                     "lessonIndex": 19,
                     "stageIndex": 0,
                     "searchTerm": "disruption to daily life & work",
@@ -2806,20 +2806,20 @@
                       {
                         "id": "kt5_1_l20_c1_t1",
                         "tier": 5,
-                        "label": "disruption to daily life & work: Shattered",
+                        "label": "Flooded Tubes & cut gas forced early closing",
                         "lessonIndex": 19,
                         "stageIndex": 0,
                         "searchTerm": "Scale of Disruption to Transport, Businesses & Work",
-                        "gloss": "disruption to daily life & work: Shattered"
+                        "gloss": "Flooded Tubes & cut gas forced early closing"
                       },
                       {
                         "id": "kt5_1_l20_c1_t2",
                         "tier": 5,
-                        "label": "Balham crater: Forced firms to relocate",
+                        "label": "Clerks walked over glass; banks moved outside",
                         "lessonIndex": 19,
                         "stageIndex": 0,
                         "searchTerm": "Scale of Disruption to Transport, Businesses & Work",
-                        "gloss": "Balham crater: Forced firms to relocate"
+                        "gloss": "Clerks walked over glass; banks moved outside"
                       }
                     ]
                   },
@@ -2827,7 +2827,7 @@
                     "id": "kt5_1_l20_c2",
                     "tier": 4,
                     "tag": "Utility",
-                    "label": "Continuance of Leisure: Cinemas, Theatres &",
+                    "label": "Windmill Theatre, Cinemas & National Gallery",
                     "lessonIndex": 19,
                     "stageIndex": 2,
                     "searchTerm": "theatre",
@@ -2836,20 +2836,20 @@
                       {
                         "id": "kt5_1_l20_c2_t1",
                         "tier": 5,
-                        "label": "leisure activities: Reopening Cinemas &",
+                        "label": "Windmill revues boasted ‘We Never Closed’",
                         "lessonIndex": 19,
                         "stageIndex": 2,
                         "searchTerm": "theatre",
-                        "gloss": "leisure activities: Reopening Cinemas &"
+                        "gloss": "Windmill revues boasted ‘We Never Closed’"
                       },
                       {
                         "id": "kt5_1_l20_c2_t2",
                         "tier": 5,
-                        "label": "theatre: Used wartime comedies",
+                        "label": "Myra Hess concerts & comedies steadied nerves",
                         "lessonIndex": 19,
                         "stageIndex": 2,
                         "searchTerm": "theatre",
-                        "gloss": "theatre: Used wartime comedies"
+                        "gloss": "Myra Hess concerts & comedies steadied nerves"
                       }
                     ]
                   },
@@ -2857,7 +2857,7 @@
                     "id": "kt5_1_l20_c3",
                     "tier": 4,
                     "tag": "Context",
-                    "label": "Government Concerns About Morale: Myth vs",
+                    "label": "Home Intelligence: Endurance vs Morale Cracks",
                     "lessonIndex": 19,
                     "stageIndex": 4,
                     "searchTerm": "government concerns about morale",
@@ -2866,20 +2866,20 @@
                       {
                         "id": "kt5_1_l20_c3_t1",
                         "tier": 5,
-                        "label": "government concerns about morale: Black",
+                        "label": "Mass Observation noted black markets & fatigue",
                         "lessonIndex": 19,
                         "stageIndex": 4,
                         "searchTerm": "government concerns about morale",
-                        "gloss": "government concerns about morale: Black"
+                        "gloss": "Mass Observation noted black markets & fatigue"
                       },
                       {
                         "id": "kt5_1_l20_c3_t2",
                         "tier": 5,
-                        "label": "Blitz Spirit myth: Exposed genuine cracks",
+                        "label": "Londoners endured without effortless cheer",
                         "lessonIndex": 19,
                         "stageIndex": 4,
                         "searchTerm": "government concerns about morale",
-                        "gloss": "Blitz Spirit myth: Exposed genuine cracks"
+                        "gloss": "Londoners endured without effortless cheer"
                       }
                     ]
                   }
@@ -2888,7 +2888,7 @@
               {
                 "id": "kt5_1_l21",
                 "tier": 3,
-                "label": "London’s Response — The Royal Family",
+                "label": "Royal Solidarity, War Rooms & Dig for Victory",
                 "dateChip": "1939–1941",
                 "lessonIndex": 20,
                 "stageIndex": 0,
@@ -2899,7 +2899,7 @@
                     "id": "kt5_1_l21_c1",
                     "tier": 4,
                     "tag": "Feature",
-                    "label": "Continued Presence of the Royal Family in",
+                    "label": "King & Queen Stayed → East End Solidarity",
                     "lessonIndex": 20,
                     "stageIndex": 0,
                     "searchTerm": "Royal Family",
@@ -2908,20 +2908,20 @@
                       {
                         "id": "kt5_1_l21_c1_t1",
                         "tier": 5,
-                        "label": "Royal Family: Sixth Night Bomb on",
+                        "label": "King & Queen survived nine palace bomb strikes",
                         "lessonIndex": 20,
                         "stageIndex": 0,
                         "searchTerm": "Continued Presence of the Royal Family in London",
-                        "gloss": "Royal Family: Sixth Night Bomb on"
+                        "gloss": "King & Queen survived nine palace bomb strikes"
                       },
                       {
                         "id": "kt5_1_l21_c1_t2",
                         "tier": 5,
-                        "label": "Buckingham Palace: Turned East End tour",
+                        "label": "Palace damage helped Queen face the East End",
                         "lessonIndex": 20,
                         "stageIndex": 0,
                         "searchTerm": "Continued Presence of the Royal Family in London",
-                        "gloss": "Buckingham Palace: Turned East End tour"
+                        "gloss": "Palace damage helped Queen face the East End"
                       }
                     ]
                   },
@@ -2929,7 +2929,7 @@
                     "id": "kt5_1_l21_c2",
                     "tier": 4,
                     "tag": "Follow-Up",
-                    "label": "‘Dig for Victory’: Turning Royal & Public",
+                    "label": "Cabinet War Rooms & Parks Dug for Victory",
                     "lessonIndex": 20,
                     "stageIndex": 2,
                     "searchTerm": "‘Dig for Victory’",
@@ -2938,20 +2938,20 @@
                       {
                         "id": "kt5_1_l21_c2_t1",
                         "tier": 5,
-                        "label": "use of public spaces: U-Boat Food Blockade",
+                        "label": "Victoria Park & Tower moat grew potatoes",
                         "lessonIndex": 20,
                         "stageIndex": 2,
                         "searchTerm": "‘Dig for Victory’",
-                        "gloss": "use of public spaces: U-Boat Food Blockade"
+                        "gloss": "Victoria Park & Tower moat grew potatoes"
                       },
                       {
                         "id": "kt5_1_l21_c2_t2",
                         "tier": 5,
-                        "label": "Tower of London moat: Ploughed historic",
+                        "label": "UK allotments doubled toward 2m vs U-boats",
                         "lessonIndex": 20,
                         "stageIndex": 2,
                         "searchTerm": "use of public spaces",
-                        "gloss": "Tower of London moat: Ploughed historic"
+                        "gloss": "UK allotments doubled toward 2m vs U-boats"
                       }
                     ]
                   },
@@ -2959,7 +2959,7 @@
                     "id": "kt5_1_l21_c3",
                     "tier": 4,
                     "tag": "Feature",
-                    "label": "Judging London’s Official & Grassroots",
+                    "label": "Shared Sacrifice & Practical Food Survival",
                     "lessonIndex": 20,
                     "stageIndex": 4,
                     "searchTerm": "Cabinet War Rooms",
@@ -2968,20 +2968,20 @@
                       {
                         "id": "kt5_1_l21_c3_t1",
                         "tier": 5,
-                        "label": "response evaluation: Visible Solidarity &",
+                        "label": "Symbolic leadership joined wartime rationing",
                         "lessonIndex": 20,
                         "stageIndex": 4,
                         "searchTerm": "Cabinet War Rooms",
-                        "gloss": "response evaluation: Visible Solidarity &"
+                        "gloss": "Symbolic leadership joined wartime rationing"
                       },
                       {
                         "id": "kt5_1_l21_c3_t2",
                         "tier": 5,
-                        "label": "symbolism vs practical survival: United",
+                        "label": "Saved shipping space & sustained home morale",
                         "lessonIndex": 20,
                         "stageIndex": 4,
                         "searchTerm": "Cabinet War Rooms",
-                        "gloss": "symbolism vs practical survival: United"
+                        "gloss": "Saved shipping space & sustained home morale"
                       }
                     ]
                   }
@@ -2993,18 +2993,18 @@
             "id": "kt5_2",
             "code": "5.2",
             "tier": 2,
-            "label": "5.2 Knowledge, selection and use of",
+            "label": "5.2 Blitz Context, Censorship & Sources",
             "dateChip": "1939–1945",
             "lessonIndex": 21,
             "stageIndex": 0,
             "searchTerm": "Nature & purpose of the Blitz",
-            "q2Chain": "Historical Context → Government Propaganda → Wartime Censorship",
+            "q2Chain": "Purpose of the Blitz → MOI Propaganda & D-Notices → Local vs National Source Enquiries",
             "gloss": "2. Knowledge, selection and use of sources for historical enquiries: Local source types: personal accounts & photographs, local newspapers, local council records; National source types: government records, newspapers, Mass Observation reports, newsreels, memoirs; Evaluating source strengths & limitations for historical enquiries; Formulating targeted follow-up questions for historical enquiries; Selecting relevant archival sources for follow-up investigations",
             "children": [
               {
                 "id": "kt5_2_l22a",
                 "tier": 3,
-                "label": "Historical Context: Nature & Purpose",
+                "label": "Blitz Purpose & Ministry of Information Spin",
                 "dateChip": "1940–1945",
                 "lessonIndex": 21,
                 "stageIndex": 0,
@@ -3015,7 +3015,7 @@
                     "id": "kt5_2_l22a_c1",
                     "tier": 4,
                     "tag": "Feature",
-                    "label": "Historical Context: Nature & Purpose of the",
+                    "label": "Battle of Britain Check → City Terror Raids",
                     "lessonIndex": 21,
                     "stageIndex": 0,
                     "searchTerm": "nature & purpose of the Blitz",
@@ -3024,20 +3024,20 @@
                       {
                         "id": "kt5_2_l22a_c1_t1",
                         "tier": 5,
-                        "label": "nature & purpose of the Blitz: Battle of",
+                        "label": "Failing RAF dogfights pushed raids onto cities",
                         "lessonIndex": 21,
                         "stageIndex": 0,
                         "searchTerm": "Historical Context: Nature & Purpose of the Blitz",
-                        "gloss": "nature & purpose of the Blitz: Battle of"
+                        "gloss": "Failing RAF dogfights pushed raids onto cities"
                       },
                       {
                         "id": "kt5_2_l22a_c1_t2",
                         "tier": 5,
-                        "label": "Operation Sealion: Replaced failing",
+                        "label": "Blitz & 1944 V-weapons aimed to force peace",
                         "lessonIndex": 21,
                         "stageIndex": 0,
                         "searchTerm": "Historical Context: Nature & Purpose of the Blitz",
-                        "gloss": "Operation Sealion: Replaced failing"
+                        "gloss": "Blitz & 1944 V-weapons aimed to force peace"
                       }
                     ]
                   },
@@ -3045,7 +3045,7 @@
                     "id": "kt5_2_l22a_c2",
                     "tier": 4,
                     "tag": "Utility",
-                    "label": "Government Propaganda: Influencing",
+                    "label": "MOI Posters, Staged Photos & Newsreels",
                     "lessonIndex": 21,
                     "stageIndex": 1,
                     "searchTerm": "newsreels",
@@ -3054,20 +3054,20 @@
                       {
                         "id": "kt5_2_l22a_c2_t1",
                         "tier": 5,
-                        "label": "government use of propaganda: MOI Uplift",
+                        "label": "Staged calm milkman photo rallied morale",
                         "lessonIndex": 21,
                         "stageIndex": 1,
                         "searchTerm": "newsreels",
-                        "gloss": "government use of propaganda: MOI Uplift"
+                        "gloss": "Staged calm milkman photo rallied morale"
                       },
                       {
                         "id": "kt5_2_l22a_c2_t2",
                         "tier": 5,
-                        "label": "Keep Calm: Turned bomb survival into catchy",
+                        "label": "Upbeat radio & posters framed grit as duty",
                         "lessonIndex": 21,
                         "stageIndex": 1,
                         "searchTerm": "newsreels",
-                        "gloss": "Keep Calm: Turned bomb survival into catchy"
+                        "gloss": "Upbeat radio & posters framed grit as duty"
                       }
                     ]
                   }
@@ -3076,18 +3076,18 @@
               {
                 "id": "kt5_2_l22b",
                 "tier": 3,
-                "label": "Wartime Censorship: Hiding Bad News &",
+                "label": "Censorship, Local/National Sources & Q2 Skills",
                 "dateChip": "1939–1945",
                 "lessonIndex": 21,
                 "stageIndex": 2,
                 "searchTerm": "Nature & purpose of the Blitz",
-                "gloss": "Instead of clumsy arrests, Britain used voluntary press self-censorship and D-Notices hiding disaster sites like South Hallsville (1940), Bethnal Green (1943), and exact 1944 V2 street coordinates so neither enemy aim nor public morale benefited. Edexcel KT5.2 local sources include personal accounts, photographs, local newspapers, and local council records (LCC damage maps, ARP logs); national sources include government records, national newspapers, Mass Observation reports, newsreels, and memoirs. For Q2(a), judge both Source A and B separately on Content, London context, and Provenance strengths/limitations against the exact enquiry; for Q2(b), link a specific source detail -> targeted question -> named local/national archive -> concrete evidence expected.",
+                "gloss": "Instead of clumsy arrests, Britain used voluntary press self-censorship and D-Notices hiding disaster sites like South Hallsville (1940), Bethnal Green (1943), and exact 1944 V2 street coordinates so neither enemy aim nor public morale benefited. Edexcel KT5.2 local sources include personal accounts, photographs, local newspapers, and local council records (LCC damage maps, ARP logs); national sources include government records, national newspapers, Mass Observation reports, newsreels, and memoirs. For Q2(a), judge both Source A and B separately on Content, London context, and Provenance strengths/limitations against the exact enquiry; for Q2(b), link a specific source detail → targeted question → named local/national archive → concrete evidence expected.",
                 "children": [
                   {
                     "id": "kt5_2_l22b_c1",
                     "tier": 4,
                     "tag": "Follow-Up",
-                    "label": "Wartime Censorship: Hiding Bad News &",
+                    "label": "Voluntary D-Notices → Hidden Disaster Sites",
                     "lessonIndex": 21,
                     "stageIndex": 2,
                     "searchTerm": "censorship",
@@ -3096,20 +3096,20 @@
                       {
                         "id": "kt5_2_l22b_c1_t1",
                         "tier": 5,
-                        "label": "government use of censorship: Voluntary",
+                        "label": "Press hid Hallsville, Bethnal Green & V2 spots",
                         "lessonIndex": 21,
                         "stageIndex": 2,
                         "searchTerm": "censorship",
-                        "gloss": "government use of censorship: Voluntary"
+                        "gloss": "Press hid Hallsville, Bethnal Green & V2 spots"
                       },
                       {
                         "id": "kt5_2_l22b_c1_t2",
                         "tier": 5,
-                        "label": "self-censorship: Kept German spies blind",
+                        "label": "Kept German aim blind yet sparked rumours",
                         "lessonIndex": 21,
                         "stageIndex": 2,
                         "searchTerm": "South Hallsville School",
-                        "gloss": "self-censorship: Kept German spies blind"
+                        "gloss": "Kept German aim blind yet sparked rumours"
                       }
                     ]
                   },
@@ -3117,7 +3117,7 @@
                     "id": "kt5_2_l22b_c2",
                     "tier": 4,
                     "tag": "Context",
-                    "label": "Local Source Types vs National Source Types",
+                    "label": "Local Accounts & Logs vs National Archives",
                     "lessonIndex": 21,
                     "stageIndex": 3,
                     "searchTerm": "local source types",
@@ -3126,20 +3126,20 @@
                       {
                         "id": "kt5_2_l22b_c2_t1",
                         "tier": 5,
-                        "label": "local source types: Choosing Authentic",
+                        "label": "Local: memoirs, LCC maps, ARP logs & papers",
                         "lessonIndex": 21,
                         "stageIndex": 3,
                         "searchTerm": "local source types",
-                        "gloss": "local source types: Choosing Authentic"
+                        "gloss": "Local: memoirs, LCC maps, ARP logs & papers"
                       },
                       {
                         "id": "kt5_2_l22b_c2_t2",
                         "tier": 5,
-                        "label": "national source types: Matched specific",
+                        "label": "National: Mass Observation, reels & files",
                         "lessonIndex": 21,
                         "stageIndex": 3,
                         "searchTerm": "national source types",
-                        "gloss": "national source types: Matched specific"
+                        "gloss": "National: Mass Observation, reels & files"
                       }
                     ]
                   },
@@ -3147,7 +3147,7 @@
                     "id": "kt5_2_l22b_c3",
                     "tier": 4,
                     "tag": "Feature",
-                    "label": "Mastering Section A Exam Technique: Q1, Q2",
+                    "label": "Q2(a) Utility & Q2(b) Four-Step Follow-Up",
                     "lessonIndex": 21,
                     "stageIndex": 4,
                     "searchTerm": "evaluating strengths & limitations",
@@ -3156,20 +3156,20 @@
                       {
                         "id": "kt5_2_l22b_c3_t1",
                         "tier": 5,
-                        "label": "evaluating strengths & limitations",
+                        "label": "Judge Content, Context & Provenance per source",
                         "lessonIndex": 21,
                         "stageIndex": 4,
                         "searchTerm": "Mastering Section A Exam Technique: Q1, Q2(a) & Q2(b)",
-                        "gloss": "evaluating strengths & limitations"
+                        "gloss": "Judge Content, Context & Provenance per source"
                       },
                       {
                         "id": "kt5_2_l22b_c3_t2",
                         "tier": 5,
-                        "label": "targeted follow-up questions: Turns",
+                        "label": "Link detail → question → archive → evidence",
                         "lessonIndex": 21,
                         "stageIndex": 4,
                         "searchTerm": "Mastering Section A Exam Technique: Q1, Q2(a) & Q2(b)",
-                        "gloss": "targeted follow-up questions: Turns"
+                        "gloss": "Link detail → question → archive → evidence"
                       }
                     ]
                   }

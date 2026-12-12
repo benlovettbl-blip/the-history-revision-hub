@@ -33,12 +33,12 @@
             "id": "kt1_1",
             "code": "1.1",
             "tier": 2,
-            "label": "1. Causes of Norman Conquest",
+            "label": "1.1 Causes of Norman Conquest (1066)",
             "dateChip": "Jan–Sept 1066",
             "lessonIndex": 0,
             "stageIndex": 0,
             "searchTerm": "Succession crisis",
-            "q2Chain": "Jan–Sept 1066: The Death of Edward the Confessor & Succession Crisis",
+            "q2Chain": "Edward Dies Childless → Witan Picks Harold → Hardrada & William Mobilise",
             "gloss": "1. Causes of Norman Conquest: claimants and claims (1066): Causes of Norman Conquest, including the death of Edward the Confessor and the succession crisis; The claimants and claims to the English throne: Harold Godwinson, Harald Hardrada, William of Normandy, and Edgar Ætheling",
             "children": [
               {
@@ -54,7 +54,7 @@
                   {
                     "id": "kt1_1_crisis_c1",
                     "tier": 4,
-                    "label": "The Death of Edward the Confessor & Succession Crisis",
+                    "label": "Edward Dies Childless → 1066 Crisis",
                     "dateChip": "5 Jan 1066",
                     "lessonIndex": 0,
                     "stageIndex": 0,
@@ -64,7 +64,7 @@
                       {
                         "id": "kt1_1_crisis_c1_t1",
                         "tier": 5,
-                        "label": "Edward died childless in January 1066, leaving England rich yet dangerously undecided.",
+                        "label": "Edward died childless in January 1066",
                         "lessonIndex": 0,
                         "stageIndex": 0,
                         "searchTerm": "Edward the Confessor",
@@ -73,13 +73,14 @@
                       {
                         "id": "kt1_1_crisis_c1_t2",
                         "tier": 5,
-                        "label": "Left England without a clear adult royal son, turning private promises into an armed contest for the crown.",
+                        "label": "Empty throne sparked an armed succession race",
                         "lessonIndex": 0,
                         "stageIndex": 0,
                         "searchTerm": "succession crisis",
                         "gloss": "Left England without a clear adult royal son, turning private promises into an armed contest for the crown."
                       }
-                    ]
+                    ],
+                    "tag": "Q3 Account"
                   },
                   {
                     "id": "kt1_1_crisis_c2",
@@ -94,7 +95,7 @@
                       {
                         "id": "kt1_1_crisis_c2_t1",
                         "tier": 5,
-                        "label": "Teenage Edgar held royal blood, yet England’s council feared a boy king against foreign invasion.",
+                        "label": "Teenage Edgar held purest royal Saxon blood",
                         "lessonIndex": 0,
                         "stageIndex": 1,
                         "searchTerm": "claimants and claims",
@@ -103,13 +104,14 @@
                       {
                         "id": "kt1_1_crisis_c2_t2",
                         "tier": 5,
-                        "label": "Showed that royal birth alone could not secure the English throne when veteran armies threatened invasion.",
+                        "label": "Witan bypassed a boy king fearing invasion",
                         "lessonIndex": 0,
                         "stageIndex": 1,
                         "searchTerm": "Edgar Ætheling",
                         "gloss": "Showed that royal birth alone could not secure the English throne when veteran armies threatened invasion."
                       }
-                    ]
+                    ],
+                    "tag": "Q1 Interpret"
                   }
                 ]
               },
@@ -136,7 +138,7 @@
                       {
                         "id": "kt1_1_rivals_c1_t1",
                         "tier": 5,
-                        "label": "England’s richest earl seized the crown overnight, yet faced charges of oath-breaking and a bitter brother.",
+                        "label": "Wessex’s richest earl took crown on 6 Jan",
                         "lessonIndex": 0,
                         "stageIndex": 2,
                         "searchTerm": "Harold Godwinson",
@@ -145,18 +147,19 @@
                       {
                         "id": "kt1_1_rivals_c1_t2",
                         "tier": 5,
-                        "label": "Gave England a strong native commander while gifting Duke William a moral weapon to rally European knights.",
+                        "label": "1064 oath charge aided William’s propaganda",
                         "lessonIndex": 0,
                         "stageIndex": 2,
                         "searchTerm": "Tostig",
                         "gloss": "Gave England a strong native commander while gifting Duke William a moral weapon to rally European knights."
                       }
-                    ]
+                    ],
+                    "tag": "Q1 Interpret"
                   },
                   {
                     "id": "kt1_1_rivals_c2",
                     "tier": 4,
-                    "label": "Harald Hardrada: The Fierce Viking Claim",
+                    "label": "Hardrada & Tostig → Divided Watch",
                     "dateChip": "Spring–Sept 1066",
                     "lessonIndex": 0,
                     "stageIndex": 3,
@@ -166,7 +169,7 @@
                       {
                         "id": "kt1_1_rivals_c2_t1",
                         "tier": 5,
-                        "label": "Norway’s veteran warrior king claimed England through an old Scandinavian pact and Tostig’s betrayal.",
+                        "label": "Norway’s veteran king used a 1042 Norse pact",
                         "lessonIndex": 0,
                         "stageIndex": 3,
                         "searchTerm": "Harald Hardrada",
@@ -175,13 +178,14 @@
                       {
                         "id": "kt1_1_rivals_c2_t2",
                         "tier": 5,
-                        "label": "Forced Harold to split England’s southern coastal watch and march north right as Normandy awaited fair winds.",
+                        "label": "Tostig’s alliance drew Harold’s army north",
                         "lessonIndex": 0,
                         "stageIndex": 3,
                         "searchTerm": "Harald Hardrada",
                         "gloss": "Forced Harold to split England’s southern coastal watch and march north right as Normandy awaited fair winds."
                       }
-                    ]
+                    ],
+                    "tag": "Q2 Importance"
                   },
                   {
                     "id": "kt1_1_rivals_c3",
@@ -196,7 +200,7 @@
                       {
                         "id": "kt1_1_rivals_c3_t1",
                         "tier": 5,
-                        "label": "William framed conquest as holy justice, winning Pope Alexander II’s banner and hundreds of ships.",
+                        "label": "William cited 1051 promise and 1064 relic oath",
                         "lessonIndex": 0,
                         "stageIndex": 4,
                         "searchTerm": "William of Normandy",
@@ -205,13 +209,14 @@
                       {
                         "id": "kt1_1_rivals_c3_t2",
                         "tier": 5,
-                        "label": "Transformed a disputed family promise into an international expedition poised to cross the English Channel.",
+                        "label": "Pope Alexander II’s banner rallied 700 ships",
                         "lessonIndex": 0,
                         "stageIndex": 4,
                         "searchTerm": "Pope Alexander II’s",
                         "gloss": "Transformed a disputed family promise into an international expedition poised to cross the English Channel."
                       }
-                    ]
+                    ],
+                    "tag": "Q2 Importance"
                   }
                 ]
               }
@@ -221,12 +226,12 @@
             "id": "kt1_2",
             "code": "1.2",
             "tier": 2,
-            "label": "2. Military aspects",
+            "label": "1.2 Military Aspects & 1066 Battles",
             "dateChip": "Sept–Oct 1066",
             "lessonIndex": 1,
             "stageIndex": 0,
             "searchTerm": "Stamford Bridge",
-            "q2Chain": "Sept–Oct 1066: The Battle of Stamford Bridge",
+            "q2Chain": "Stamford Bridge Victory → Pevensey Landing → Shieldwall Breaks at Hastings",
             "gloss": "2. Military aspects: Stamford Bridge, Hastings, and tactics: Military aspects: Battle of Stamford Bridge and Battle of Hastings 1066; Anglo-Saxon and Norman tactics and military innovations, including cavalry, archers, housecarls, and castles",
             "children": [
               {
@@ -242,7 +247,7 @@
                   {
                     "id": "kt1_2_campaigns_c1",
                     "tier": 4,
-                    "label": "The Battle of Stamford Bridge",
+                    "label": "Stamford Bridge → Exhausted Housecarls",
                     "dateChip": "25 Sept 1066",
                     "lessonIndex": 1,
                     "stageIndex": 0,
@@ -252,7 +257,7 @@
                       {
                         "id": "kt1_2_campaigns_c1_t1",
                         "tier": 5,
-                        "label": "Harold marched 190 miles in four days to smash Hardrada’s unarmoured Vikings beside York.",
+                        "label": "Harold marched 190 miles in 4 days to York",
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "searchTerm": "Battle of Stamford Bridge",
@@ -261,13 +266,14 @@
                       {
                         "id": "kt1_2_campaigns_c1_t2",
                         "tier": 5,
-                        "label": "Destroyed the Viking threat permanently yet exhausted Harold’s elite housecarls days before William landed south.",
+                        "label": "Crushed Hardrada yet lost elite housecarls",
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "searchTerm": "housecarls",
                         "gloss": "Destroyed the Viking threat permanently yet exhausted Harold’s elite housecarls days before William landed south."
                       }
-                    ]
+                    ],
+                    "tag": "Q3 Account"
                   },
                   {
                     "id": "kt1_2_campaigns_c2",
@@ -282,7 +288,7 @@
                       {
                         "id": "kt1_2_campaigns_c2_t1",
                         "tier": 5,
-                        "label": "Landing unopposed in Sussex, Normans erected prefabricated castles at Pevensey and Hastings.",
+                        "label": "Normans built prefitted forts at Pevensey",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "military innovations",
@@ -291,13 +297,14 @@
                       {
                         "id": "kt1_2_campaigns_c2_t2",
                         "tier": 5,
-                        "label": "Anchored William’s coastal bridgehead using portable timber castles, forcing Harold into a hurried southern march.",
+                        "label": "Sussex raids forced Harold’s hurried march",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "castles",
                         "gloss": "Anchored William’s coastal bridgehead using portable timber castles, forcing Harold into a hurried southern march."
                       }
-                    ]
+                    ],
+                    "tag": "Q2 Importance"
                   }
                 ]
               },
@@ -324,7 +331,7 @@
                       {
                         "id": "kt1_2_hastings_c1_t1",
                         "tier": 5,
-                        "label": "Shoulder-to-shoulder on Senlac Ridge, Harold’s unbroken shieldwall halted Norman attacks for hours.",
+                        "label": "Senlac shieldwall blocked Normans for hours",
                         "lessonIndex": 1,
                         "stageIndex": 2,
                         "searchTerm": "Battle of Hastings",
@@ -333,18 +340,19 @@
                       {
                         "id": "kt1_2_hastings_c1_t2",
                         "tier": 5,
-                        "label": "Proved that disciplined infantry atop steep terrain could neutralise heavy horsemen in head-on combat.",
+                        "label": "Chainmail housecarls blocked uphill cavalry",
                         "lessonIndex": 1,
                         "stageIndex": 2,
                         "searchTerm": "Anglo-Saxon and Norman tactics",
                         "gloss": "Proved that disciplined infantry atop steep terrain could neutralise heavy horsemen in head-on combat."
                       }
-                    ]
+                    ],
+                    "tag": "Q1 Interpret"
                   },
                   {
                     "id": "kt1_2_hastings_c2",
                     "tier": 4,
-                    "label": "Cavalry, Archers & Feigned Retreats",
+                    "label": "Feigned Retreats → Shieldwall Breaks",
                     "dateChip": "14 Oct Afternoon",
                     "lessonIndex": 1,
                     "stageIndex": 3,
@@ -354,7 +362,7 @@
                       {
                         "id": "kt1_2_hastings_c2_t1",
                         "tier": 5,
-                        "label": "Combining warhorses, high-angle archers, and feigned retreats slowly pulled Harold’s wall apart.",
+                        "label": "High-angle arrows rained over Saxon shields",
                         "lessonIndex": 1,
                         "stageIndex": 3,
                         "searchTerm": "Military aspects",
@@ -363,13 +371,14 @@
                       {
                         "id": "kt1_2_hastings_c2_t2",
                         "tier": 5,
-                        "label": "Turned Norman retreat panic into a deliberate trap that lured undisciplined defenders downhill.",
+                        "label": "Feigned retreats lured fyrdmen off Senlac",
                         "lessonIndex": 1,
                         "stageIndex": 3,
                         "searchTerm": "cavalry",
                         "gloss": "Turned Norman retreat panic into a deliberate trap that lured undisciplined defenders downhill."
                       }
-                    ]
+                    ],
+                    "tag": "Q2 Importance"
                   },
                   {
                     "id": "kt1_2_hastings_c3",
@@ -384,7 +393,7 @@
                       {
                         "id": "kt1_2_hastings_c3_t1",
                         "tier": 5,
-                        "label": "With Harold and his brothers slain beneath the fighting dragon banner, England lost its leadership.",
+                        "label": "Harold and brothers fell under dragon banner",
                         "lessonIndex": 1,
                         "stageIndex": 4,
                         "searchTerm": "Death of Harold & Decisive Norman Victory",
@@ -393,13 +402,14 @@
                       {
                         "id": "kt1_2_hastings_c3_t2",
                         "tier": 5,
-                        "label": "Shattered the Anglo-Saxon royal house in a single evening, leaving survivors unable to rally another national army.",
+                        "label": "Saxons surrendered at Berkhamsted after defeat",
                         "lessonIndex": 1,
                         "stageIndex": 4,
                         "searchTerm": "Death of Harold & Decisive Norman Victory",
                         "gloss": "Shattered the Anglo-Saxon royal house in a single evening, leaving survivors unable to rally another national army."
                       }
-                    ]
+                    ],
+                    "tag": "Q3 Account"
                   }
                 ]
               }
@@ -409,12 +419,12 @@
             "id": "kt1_3",
             "code": "1.3",
             "tier": 2,
-            "label": "3. Establishing and maintaining contro",
+            "label": "1.3 Establishing Control & Revolts",
             "dateChip": "1067–1075",
             "lessonIndex": 2,
             "stageIndex": 0,
             "searchTerm": "Harrying of the North",
-            "q2Chain": "1067–1075: Motte-and-Bailey Castles & Marcher Earldoms",
+            "q2Chain": "Castles & Early Revolts → Harrying of the North → Ely & 1075 Earls",
             "gloss": "3. Establishing and maintaining control: Harrying and revolts: Establishing and maintaining control: the Harrying of the North and the building of motte-and-bailey castles; Revolts, 1067–1075 Exeter, Edwin and Morcar, Edgar Ætheling, Hereward the Wake at Ely, and the Revolt of the Earls",
             "children": [
               {
@@ -440,7 +450,7 @@
                       {
                         "id": "kt1_3_castles_revolts_c1_t1",
                         "tier": 5,
-                        "label": "Thousands of Normans ruled two million Saxons by planting timber castles inside restless towns.",
+                        "label": "Timber castles awed restless English towns",
                         "lessonIndex": 2,
                         "stageIndex": 0,
                         "searchTerm": "Establishing and maintaining control",
@@ -449,13 +459,14 @@
                       {
                         "id": "kt1_3_castles_revolts_c1_t2",
                         "tier": 5,
-                        "label": "Locked strategic roads, river crossings, and Welsh borderlands behind garrisoned strongholds.",
+                        "label": "Forts locked roads, rivers & Welsh borderlands",
                         "lessonIndex": 2,
                         "stageIndex": 0,
                         "searchTerm": "motte-and-bailey castles",
                         "gloss": "Locked strategic roads, river crossings, and Welsh borderlands behind garrisoned strongholds."
                       }
-                    ]
+                    ],
+                    "tag": "Q2 Importance"
                   },
                   {
                     "id": "kt1_3_castles_revolts_c2",
@@ -470,7 +481,7 @@
                       {
                         "id": "kt1_3_castles_revolts_c2_t1",
                         "tier": 5,
-                        "label": "Heavy taxes and Norman seizures sparked regional risings in the Welsh border, Exeter, and Mercia.",
+                        "label": "Heavy taxes sparked risings in Exeter & Mercia",
                         "lessonIndex": 2,
                         "stageIndex": 1,
                         "searchTerm": "Revolts",
@@ -479,13 +490,14 @@
                       {
                         "id": "kt1_3_castles_revolts_c2_t2",
                         "tier": 5,
-                        "label": "Showed William combined sudden military sieges with smart mercy whenever rebels lacked national coordination.",
+                        "label": "William paired quick sieges with smart mercy",
                         "lessonIndex": 2,
                         "stageIndex": 1,
                         "searchTerm": "Gytha Thorkelsdóttir",
                         "gloss": "Showed William combined sudden military sieges with smart mercy whenever rebels lacked national coordination."
                       }
-                    ]
+                    ],
+                    "tag": "Q3 Account"
                   }
                 ]
               },
@@ -502,7 +514,7 @@
                   {
                     "id": "kt1_3_harrying_earls_c1",
                     "tier": 4,
-                    "label": "Edgar Ætheling & The Harrying of the North",
+                    "label": "York Massacre → Harrying of the North",
                     "dateChip": "1069–1070",
                     "lessonIndex": 2,
                     "stageIndex": 2,
@@ -512,7 +524,7 @@
                       {
                         "id": "kt1_3_harrying_earls_c1_t1",
                         "tier": 5,
-                        "label": "When York rebels and Danish fleets slaughtered Norman garrisons, William answered with systematic famine.",
+                        "label": "York rebels and Danes killed Norman garrisons",
                         "lessonIndex": 2,
                         "stageIndex": 2,
                         "searchTerm": "Edgar Ætheling",
@@ -521,13 +533,14 @@
                       {
                         "id": "kt1_3_harrying_earls_c1_t2",
                         "tier": 5,
-                        "label": "Turned northern shires into desolate wasteland so neither Scottish raids nor Danish fleets could ever feed there again.",
+                        "label": "1069–70 scorched-earth famine broke the North",
                         "lessonIndex": 2,
                         "stageIndex": 2,
                         "searchTerm": "Harrying of the North",
                         "gloss": "Turned northern shires into desolate wasteland so neither Scottish raids nor Danish fleets could ever feed there again."
                       }
-                    ]
+                    ],
+                    "tag": "Q2 Importance"
                   },
                   {
                     "id": "kt1_3_harrying_earls_c2",
@@ -542,7 +555,7 @@
                       {
                         "id": "kt1_3_harrying_earls_c2_t1",
                         "tier": 5,
-                        "label": "Dispossessed Lincolnshire thegn Hereward united with Danes and Earls inside Ely’s misty island marshes.",
+                        "label": "Hereward joined Danes in Ely’s misty marshes",
                         "lessonIndex": 2,
                         "stageIndex": 3,
                         "searchTerm": "Hereward the Wake",
@@ -551,13 +564,14 @@
                       {
                         "id": "kt1_3_harrying_earls_c2_t2",
                         "tier": 5,
-                        "label": "Extinguished the last organised native Anglo-Saxon rebellion after William bridged two miles of swamp.",
+                        "label": "William bridged two miles of swamp to win Ely",
                         "lessonIndex": 2,
                         "stageIndex": 3,
                         "searchTerm": "Ely",
                         "gloss": "Extinguished the last organised native Anglo-Saxon rebellion after William bridged two miles of swamp."
                       }
-                    ]
+                    ],
+                    "tag": "Q3 Account"
                   },
                   {
                     "id": "kt1_3_harrying_earls_c3",
@@ -572,7 +586,7 @@
                       {
                         "id": "kt1_3_harrying_earls_c3_t1",
                         "tier": 5,
-                        "label": "In 1075, three of William’s own earls plotted his overthrow at an unauthorised wedding feast.",
+                        "label": "Three earls plotted a 1075 royal overthrow",
                         "lessonIndex": 2,
                         "stageIndex": 4,
                         "searchTerm": "Waltheof",
@@ -581,13 +595,14 @@
                       {
                         "id": "kt1_3_harrying_earls_c3_t2",
                         "tier": 5,
-                        "label": "Marked the final internal threat of William’s reign—proving both English subjects and Archbishop Lanfranc backed the king.",
+                        "label": "Lanfranc and English subjects backed the king",
                         "lessonIndex": 2,
                         "stageIndex": 4,
                         "searchTerm": "Revolt of the Earls",
                         "gloss": "Marked the final internal threat of William’s reign—proving both English subjects and Archbishop Lanfranc backed the king."
                       }
-                    ]
+                    ],
+                    "tag": "Q1 Interpret"
                   }
                 ]
               }
@@ -597,12 +612,12 @@
             "id": "kt1_4",
             "code": "1.4",
             "tier": 2,
-            "label": "4. King William’s leadership, governme",
+            "label": "1.4 William’s Rule & William II Rufus",
             "dateChip": "1066–c1100",
             "lessonIndex": 3,
             "stageIndex": 0,
             "searchTerm": "Royal writs",
-            "q2Chain": "1066–c1100: King William’s Leadership, Writs & Royal Treasury",
+            "q2Chain": "Writs & Royal Treasury → 1087 Split Inheritance → Odo’s 1088 Revolt & Rufus",
             "gloss": "4. King William’s leadership, government, and William II’s inheritance: King William’s leadership and government, patronage, writs, royal treasury, and authority; William II William Rufus and his inheritance, 1087–c1100, including Odo’s 1088 rebellion, Robert Curthose, and Rufus’s rule",
             "children": [
               {
@@ -618,7 +633,7 @@
                   {
                     "id": "kt1_4_government_c1",
                     "tier": 4,
-                    "label": "King William’s Leadership, Writs & Royal Treasury",
+                    "label": "Royal Writs & Winchester Silver Treasury",
                     "dateChip": "1066–1087",
                     "lessonIndex": 3,
                     "stageIndex": 0,
@@ -628,7 +643,7 @@
                       {
                         "id": "kt1_4_government_c1_t1",
                         "tier": 5,
-                        "label": "Because William spent half his reign in Normandy, he ruled England via sealed royal writs and Winchester silver.",
+                        "label": "Sealed writs enforced royal orders from afar",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "King William’s leadership and government",
@@ -637,13 +652,14 @@
                       {
                         "id": "kt1_4_government_c1_t2",
                         "tier": 5,
-                        "label": "Allowed Norman kingship to enforce laws and collect taxes smoothly even when the king fought overseas.",
+                        "label": "Winchester treasury kept taxes flowing",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "writs",
                         "gloss": "Allowed Norman kingship to enforce laws and collect taxes smoothly even when the king fought overseas."
                       }
-                    ]
+                    ],
+                    "tag": "Q2 Importance"
                   },
                   {
                     "id": "kt1_4_government_c2",
@@ -658,7 +674,7 @@
                       {
                         "id": "kt1_4_government_c2_t1",
                         "tier": 5,
-                        "label": "William controlled rebellious barons through land patronage, crown-wearings, and swift personal punishment.",
+                        "label": "Crown-wearings and land grants bound nobles",
                         "lessonIndex": 3,
                         "stageIndex": 1,
                         "searchTerm": "patronage",
@@ -667,13 +683,14 @@
                       {
                         "id": "kt1_4_government_c2_t2",
                         "tier": 5,
-                        "label": "Kept ambitious Norman families tied to the king’s goodwill while crushing anyone—even his half-brother—who crossed him.",
+                        "label": "William even jailed half-brother Bishop Odo",
                         "lessonIndex": 3,
                         "stageIndex": 1,
                         "searchTerm": "Bishop Odo",
                         "gloss": "Kept ambitious Norman families tied to the king’s goodwill while crushing anyone—even his half-brother—who crossed him."
                       }
-                    ]
+                    ],
+                    "tag": "Q1 Interpret"
                   }
                 ]
               },
@@ -690,7 +707,7 @@
                   {
                     "id": "kt1_4_rufus_c1",
                     "tier": 4,
-                    "label": "William’s Death & Divided Inheritance (1087)",
+                    "label": "1087 Split Inheritance → Divided Barons",
                     "dateChip": "Sept 1087",
                     "lessonIndex": 3,
                     "stageIndex": 2,
@@ -700,7 +717,7 @@
                       {
                         "id": "kt1_4_rufus_c1_t1",
                         "tier": 5,
-                        "label": "Dying in Rouen, William split Normandy and England between his eldest son Robert and favourite William Rufus.",
+                        "label": "Robert got Normandy; William Rufus got England",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "inheritance",
@@ -709,13 +726,14 @@
                       {
                         "id": "kt1_4_rufus_c1_t2",
                         "tier": 5,
-                        "label": "Forced Anglo-Norman barons holding estates on both sides of the Channel to choose between rival brothers.",
+                        "label": "Cross-Channel barons had to pick one brother",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "Robert Curthose",
                         "gloss": "Forced Anglo-Norman barons holding estates on both sides of the Channel to choose between rival brothers."
                       }
-                    ]
+                    ],
+                    "tag": "Q3 Account"
                   },
                   {
                     "id": "kt1_4_rufus_c2",
@@ -730,7 +748,7 @@
                       {
                         "id": "kt1_4_rufus_c2_t1",
                         "tier": 5,
-                        "label": "Freed from prison, Bishop Odo led barons to reunite England and Normandy under Robert Curthose.",
+                        "label": "Odo backed Robert in 1088 to reunite realms",
                         "lessonIndex": 3,
                         "stageIndex": 3,
                         "searchTerm": "Odo’s 1088 rebellion",
@@ -739,18 +757,19 @@
                       {
                         "id": "kt1_4_rufus_c2_t2",
                         "tier": 5,
-                        "label": "Proved William II survived his first crisis by promising ordinary English subjects fair laws and lower taxes.",
+                        "label": "Rufus won English backing promising fair laws",
                         "lessonIndex": 3,
                         "stageIndex": 3,
                         "searchTerm": "Odo’s 1088 rebellion",
                         "gloss": "Proved William II survived his first crisis by promising ordinary English subjects fair laws and lower taxes."
                       }
-                    ]
+                    ],
+                    "tag": "Q3 Account"
                   },
                   {
                     "id": "kt1_4_rufus_c3",
                     "tier": 4,
-                    "label": "William II Rufus’s Rule to c1100 & New Forest Death",
+                    "label": "Rufus & Flambard → New Forest Death 1100",
                     "dateChip": "1088–c1100",
                     "lessonIndex": 3,
                     "stageIndex": 4,
@@ -760,7 +779,7 @@
                       {
                         "id": "kt1_4_rufus_c3_t1",
                         "tier": 5,
-                        "label": "Once secure, Rufus forgot his promises, taxing England fiercely with Ranulf Flambard until an arrow killed him in 1100.",
+                        "label": "Flambard taxed England to fund mercenaries",
                         "lessonIndex": 3,
                         "stageIndex": 4,
                         "searchTerm": "Rufus’s rule",
@@ -769,13 +788,14 @@
                       {
                         "id": "kt1_4_rufus_c3_t2",
                         "tier": 5,
-                        "label": "Demonstrated ruthless Norman kingship through mercenaries and taxation before ending abruptly in the New Forest.",
+                        "label": "A New Forest arrow killed Rufus in 1100",
                         "lessonIndex": 3,
                         "stageIndex": 4,
                         "searchTerm": "c1100",
                         "gloss": "Demonstrated ruthless Norman kingship through mercenaries and taxation before ending abruptly in the New Forest."
                       }
-                    ]
+                    ],
+                    "tag": "Q1 Interpret"
                   }
                 ]
               }
@@ -800,12 +820,12 @@
             "id": "kt2_1",
             "code": "2.1",
             "tier": 2,
-            "label": "1. Feudalism, landholding, lordship, a",
+            "label": "2.1 Feudalism, Landholding & Elites",
             "dateChip": "1066–c1100",
             "lessonIndex": 4,
             "stageIndex": 0,
             "searchTerm": "Feudal system",
-            "q2Chain": "1066–c1100: King, Tenants-in-Chief & Feudal Landholding",
+            "q2Chain": "King & Tenants-in-Chief → Knight Service → Loss of Saxon Aristocracy",
             "gloss": "1. Feudalism, landholding, lordship, and patronage: Feudalism and government: roles, rights, and responsibilities of the king, tenants-in-chief, knights, and peasants; Landholding, lordship, patronage, military service knight service, inheritance, and changes to the Anglo-Saxon and Norman aristocracies",
             "children": [
               {
@@ -831,7 +851,7 @@
                       {
                         "id": "kt2_1_pyramid_c1_t1",
                         "tier": 5,
-                        "label": "Declaring all English soil belonged to the Crown, William leased land in return for oaths and soldiers.",
+                        "label": "King owned all soil, leasing fiefs for oaths",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "Feudalism and government",
@@ -840,18 +860,19 @@
                       {
                         "id": "kt2_1_pyramid_c1_t2",
                         "tier": 5,
-                        "label": "Bound every great Norman baron directly to the king through sworn homage and strict legal duties.",
+                        "label": "Barons owed strict homage and military duties",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "landholding",
                         "gloss": "Bound every great Norman baron directly to the king through sworn homage and strict legal duties."
                       }
-                    ]
+                    ],
+                    "tag": "Q2 Importance"
                   },
                   {
                     "id": "kt2_1_pyramid_c2",
                     "tier": 4,
-                    "label": "Knights, Knight Service & Subinfeudation",
+                    "label": "Subinfeudation → 5,000 Feudal Knights",
                     "dateChip": "1066–c1100",
                     "lessonIndex": 4,
                     "stageIndex": 1,
@@ -861,7 +882,7 @@
                       {
                         "id": "kt2_1_pyramid_c2_t1",
                         "tier": 5,
-                        "label": "Barons sub-let parts of their estates to knights who owed forty days of armed military service yearly.",
+                        "label": "Sub-let knights owed 40 days’ armed service",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "knights",
@@ -870,13 +891,14 @@
                       {
                         "id": "kt2_1_pyramid_c2_t2",
                         "tier": 5,
-                        "label": "Supplied William I and Rufus with roughly five thousand armoured cavalrymen without emptying the Winchester treasury.",
+                        "label": "Supplied ~5,000 horsemen without Crown cost",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "military service",
                         "gloss": "Supplied William I and Rufus with roughly five thousand armoured cavalrymen without emptying the Winchester treasury."
                       }
-                    ]
+                    ],
+                    "tag": "Q2 Importance"
                   },
                   {
                     "id": "kt2_1_pyramid_c3",
@@ -891,7 +913,7 @@
                       {
                         "id": "kt2_1_pyramid_c3_t1",
                         "tier": 5,
-                        "label": "At the base of feudalism, English villagers lost ancient freedoms and owed harsh weekly labour on Norman lords’ strips.",
+                        "label": "Villagers owed weekly labour on lords’ land",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "peasants",
@@ -900,13 +922,14 @@
                       {
                         "id": "kt2_1_pyramid_c3_t2",
                         "tier": 5,
-                        "label": "Turned free Anglo-Saxon ceorls into tied tenants whose sweat funded every stone keep and cathedral.",
+                        "label": "Free Saxon ceorls became tied villein tenants",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "peasants",
                         "gloss": "Turned free Anglo-Saxon ceorls into tied tenants whose sweat funded every stone keep and cathedral."
                       }
-                    ]
+                    ],
+                    "tag": "Q1 Interpret"
                   }
                 ]
               },
@@ -923,7 +946,7 @@
                   {
                     "id": "kt2_1_elites_c1",
                     "tier": 4,
-                    "label": "Patronage, Primogeniture & Feudal Inheritance",
+                    "label": "Primogeniture & Reliefs → Crown Leverage",
                     "dateChip": "1066–c1100",
                     "lessonIndex": 4,
                     "stageIndex": 3,
@@ -933,7 +956,7 @@
                       {
                         "id": "kt2_1_elites_c1_t1",
                         "tier": 5,
-                        "label": "Eldest sons inherited whole estates via primogeniture, yet had to pay crushing royal \"relief\" taxes first.",
+                        "label": "Eldest sons paid royal reliefs to inherit",
                         "lessonIndex": 4,
                         "stageIndex": 3,
                         "searchTerm": "patronage",
@@ -942,13 +965,14 @@
                       {
                         "id": "kt2_1_elites_c1_t2",
                         "tier": 5,
-                        "label": "Gave Norman kings constant financial leverage over every noble family whenever a baron died or rebelled.",
+                        "label": "Inheritance fees gave kings grip over nobles",
                         "lessonIndex": 4,
                         "stageIndex": 3,
                         "searchTerm": "primogeniture",
                         "gloss": "Gave Norman kings constant financial leverage over every noble family whenever a baron died or rebelled."
                       }
-                    ]
+                    ],
+                    "tag": "Q2 Importance"
                   },
                   {
                     "id": "kt2_1_elites_c2",
@@ -963,7 +987,7 @@
                       {
                         "id": "kt2_1_elites_c2_t1",
                         "tier": 5,
-                        "label": "By 1086, fewer than five per cent of England’s soil stayed in native English hands.",
+                        "label": "By 1086 under 5% of land stayed English-owned",
                         "lessonIndex": 4,
                         "stageIndex": 4,
                         "searchTerm": "Anglo-Saxon and Norman aristocracies",
@@ -972,13 +996,14 @@
                       {
                         "id": "kt2_1_elites_c2_t2",
                         "tier": 5,
-                        "label": "Wiped out an entire native ruling class in twenty years, replacing Old English lords with French-speaking barons.",
+                        "label": "French-speaking barons replaced Saxon lords",
                         "lessonIndex": 4,
                         "stageIndex": 4,
                         "searchTerm": "Anglo-Saxon and Norman aristocracies",
                         "gloss": "Wiped out an entire native ruling class in twenty years, replacing Old English lords with French-speaking barons."
                       }
-                    ]
+                    ],
+                    "tag": "Q3 Account"
                   }
                 ]
               }
@@ -988,12 +1013,12 @@
             "id": "kt2_2",
             "code": "2.2",
             "tier": 2,
-            "label": "2. Law, justice, Forest laws, and the",
+            "label": "2.2 Law, Forest Laws & Domesday Book",
             "dateChip": "1066–c1100",
             "lessonIndex": 5,
             "stageIndex": 0,
             "searchTerm": "Trial by ordeal",
-            "q2Chain": "1066–c1100: Continuity in Government, Courts & Trial by Ordeal",
+            "q2Chain": "Shire Continuity & Murdrum → Forest Laws → 1086 Domesday Survey",
             "gloss": "2. Law, justice, Forest laws, and the Domesday Book: Anglo-Saxon and Norman government systems, justice, trial by ordeal, trial by battle, and the murdrum fine; The Domesday Book 1085–1086 and Forest laws: purpose, impact, and significance for royal control",
             "children": [
               {
@@ -1009,7 +1034,7 @@
                   {
                     "id": "kt2_2_courts_forest_c1",
                     "tier": 4,
-                    "label": "Continuity in Government, Courts & Trial by Ordeal",
+                    "label": "Shire Courts, Tithings & Trial by Ordeal",
                     "dateChip": "1066–c1100",
                     "lessonIndex": 5,
                     "stageIndex": 0,
@@ -1019,7 +1044,7 @@
                       {
                         "id": "kt2_2_courts_forest_c1_t1",
                         "tier": 5,
-                        "label": "Rather than scrap England’s efficient laws, Normans kept shire courts, tithings, and trial by ordeal.",
+                        "label": "Normans kept shire courts, tithings & ordeal",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "Anglo-Saxon and Norman government systems",
@@ -1028,18 +1053,19 @@
                       {
                         "id": "kt2_2_courts_forest_c1_t2",
                         "tier": 5,
-                        "label": "Showed Normans respected proven local policing and courts that kept order cheaply across every village.",
+                        "label": "English policing kept cheap village order",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "sheriffs",
                         "gloss": "Showed Normans respected proven local policing and courts that kept order cheaply across every village."
                       }
-                    ]
+                    ],
+                    "tag": "Q1 Interpret"
                   },
                   {
                     "id": "kt2_2_courts_forest_c2",
                     "tier": 4,
-                    "label": "Norman Legal Changes: Trial by Battle & Murdrum Fine",
+                    "label": "Norman Law: Trial by Battle & Murdrum Fine",
                     "dateChip": "1066–c1100",
                     "lessonIndex": 5,
                     "stageIndex": 1,
@@ -1049,7 +1075,7 @@
                       {
                         "id": "kt2_2_courts_forest_c2_t1",
                         "tier": 5,
-                        "label": "Normans added knightly trial by battle and punished entire English villages with murdrum fines if a Norman died.",
+                        "label": "Added trial by battle & village murdrum fines",
                         "lessonIndex": 5,
                         "stageIndex": 1,
                         "searchTerm": "justice",
@@ -1058,18 +1084,19 @@
                       {
                         "id": "kt2_2_courts_forest_c2_t2",
                         "tier": 5,
-                        "label": "Protected a tiny conquering minority against ambush while ending traditional Anglo-Saxon cash compensation.",
+                        "label": "Protected a tiny Norman elite against ambush",
                         "lessonIndex": 5,
                         "stageIndex": 1,
                         "searchTerm": "trial by battle",
                         "gloss": "Protected a tiny conquering minority against ambush while ending traditional Anglo-Saxon cash compensation."
                       }
-                    ]
+                    ],
+                    "tag": "Q2 Importance"
                   },
                   {
                     "id": "kt2_2_courts_forest_c3",
                     "tier": 4,
-                    "label": "Forest Laws: Purpose, Impact & Social Anger",
+                    "label": "Forest Laws → Deep Saxon Resentment",
                     "dateChip": "1079–c1100",
                     "lessonIndex": 5,
                     "stageIndex": 2,
@@ -1079,7 +1106,7 @@
                       {
                         "id": "kt2_2_courts_forest_c3_t1",
                         "tier": 5,
-                        "label": "Normans turned huge swathes of countryside—including Hampshire’s New Forest—into fenced royal deer reserves.",
+                        "label": "New Forest became a strict royal deer reserve",
                         "lessonIndex": 5,
                         "stageIndex": 2,
                         "searchTerm": "Forest laws",
@@ -1088,13 +1115,14 @@
                       {
                         "id": "kt2_2_courts_forest_c3_t2",
                         "tier": 5,
-                        "label": "Provoked deep English resentment by stripping poor villagers of firewood, grazing, and meat to indulge royal hunting.",
+                        "label": "Villagers lost firewood, grazing, and hunting",
                         "lessonIndex": 5,
                         "stageIndex": 2,
                         "searchTerm": "purpose",
                         "gloss": "Provoked deep English resentment by stripping poor villagers of firewood, grazing, and meat to indulge royal hunting."
                       }
-                    ]
+                    ],
+                    "tag": "Q2 Importance"
                   }
                 ]
               },
@@ -1111,7 +1139,7 @@
                   {
                     "id": "kt2_2_domesday_c1",
                     "tier": 4,
-                    "label": "The Domesday Book (1085–1086): Purpose & Execution",
+                    "label": "1085 Invasion Scare → Domesday Survey",
                     "dateChip": "1085–1086",
                     "lessonIndex": 5,
                     "stageIndex": 3,
@@ -1121,7 +1149,7 @@
                       {
                         "id": "kt2_2_domesday_c1_t1",
                         "tier": 5,
-                        "label": "Facing a 1085 Danish invasion scare, William ordered an unprecedented village-by-village count of every ox and penny.",
+                        "label": "1085 Danish scare sparked a national tax audit",
                         "lessonIndex": 5,
                         "stageIndex": 3,
                         "searchTerm": "Domesday Book",
@@ -1130,13 +1158,14 @@
                       {
                         "id": "kt2_2_domesday_c1_t2",
                         "tier": 5,
-                        "label": "Sent seven commissioner teams questioning sworn shire panels to calculate every shilling England could yield.",
+                        "label": "Seven commissioner teams checked every shire",
                         "lessonIndex": 5,
                         "stageIndex": 3,
                         "searchTerm": "1085–1086",
                         "gloss": "Sent seven commissioner teams questioning sworn shire panels to calculate every shilling England could yield."
                       }
-                    ]
+                    ],
+                    "tag": "Q3 Account"
                   },
                   {
                     "id": "kt2_2_domesday_c2",
@@ -1151,7 +1180,7 @@
                       {
                         "id": "kt2_2_domesday_c2_t1",
                         "tier": 5,
-                        "label": "Written in iron-locked Winchester volumes, Domesday froze Norman land grabs into lawful permanence.",
+                        "label": "Winchester volumes froze Norman land grabs",
                         "lessonIndex": 5,
                         "stageIndex": 4,
                         "searchTerm": "significance",
@@ -1160,13 +1189,14 @@
                       {
                         "id": "kt2_2_domesday_c2_t2",
                         "tier": 5,
-                        "label": "Completed the conquest on parchment by locking tax dues, knight quotas, and Norman titles permanently under royal authority.",
+                        "label": "Locked tax dues and knight quotas on parchment",
                         "lessonIndex": 5,
                         "stageIndex": 4,
                         "searchTerm": "royal control",
                         "gloss": "Completed the conquest on parchment by locking tax dues, knight quotas, and Norman titles permanently under royal authority."
                       }
-                    ]
+                    ],
+                    "tag": "Q2 Importance"
                   }
                 ]
               }
@@ -1176,12 +1206,12 @@
             "id": "kt2_3",
             "code": "2.3",
             "tier": 2,
-            "label": "3. Economic and social changes in vill",
+            "label": "2.3 Rural Villages & Farming Life",
             "dateChip": "c1066–c1100",
             "lessonIndex": 6,
             "stageIndex": 0,
             "searchTerm": "Open-field system",
-            "q2Chain": "c1066–c1100: Continuity in Open-Field Farming & Village Rhythms",
+            "q2Chain": "Open-Field Continuity → Peasant Work & Cottages → Higher Rents & Harrying",
             "gloss": "3. Economic and social changes in villages and the countryside: Economic and social changes and their consequences: continuity and change in Anglo-Saxon and Norman village life; Impact on peasants, work, food, housing, and regional devastation across rural England",
             "children": [
               {
@@ -1197,7 +1227,7 @@
                   {
                     "id": "kt2_3_rural_life_c1",
                     "tier": 4,
-                    "label": "Continuity in Open-Field Farming & Village Rhythms",
+                    "label": "Open-Field Farming & Village Continuity",
                     "dateChip": "c1066–c1100",
                     "lessonIndex": 6,
                     "stageIndex": 0,
@@ -1207,7 +1237,7 @@
                       {
                         "id": "kt2_3_rural_life_c1_t1",
                         "tier": 5,
-                        "label": "Beneath new French landlords, English peasants still ploughed the same open strips by the church bells and seasons.",
+                        "label": "Peasants ploughed the same open-field strips",
                         "lessonIndex": 6,
                         "stageIndex": 0,
                         "searchTerm": "Economic and social changes",
@@ -1216,13 +1246,14 @@
                       {
                         "id": "kt2_3_rural_life_c1_t2",
                         "tier": 5,
-                        "label": "Showed that changing the lord in the manor hall rarely changed the soil, seasons, or wooden ploughs outside.",
+                        "label": "French lords rarely altered seasons or soil",
                         "lessonIndex": 6,
                         "stageIndex": 0,
                         "searchTerm": "Anglo-Saxon and Norman village life",
                         "gloss": "Showed that changing the lord in the manor hall rarely changed the soil, seasons, or wooden ploughs outside."
                       }
-                    ]
+                    ],
+                    "tag": "Q1 Interpret"
                   },
                   {
                     "id": "kt2_3_rural_life_c2",
@@ -1237,7 +1268,7 @@
                       {
                         "id": "kt2_3_rural_life_c2_t1",
                         "tier": 5,
-                        "label": "Every family member worked dawn till dusk growing barley and pottage while bad harvests threatened winter hunger.",
+                        "label": "Families worked dawn to dusk growing barley",
                         "lessonIndex": 6,
                         "stageIndex": 1,
                         "searchTerm": "peasants",
@@ -1246,13 +1277,14 @@
                       {
                         "id": "kt2_3_rural_life_c2_t2",
                         "tier": 5,
-                        "label": "Proved peasant survival depended on gruelling family labour and simple grain-and-vegetable diets before and after 1066.",
+                        "label": "Bad harvests brought hunger and simple pottage",
                         "lessonIndex": 6,
                         "stageIndex": 1,
                         "searchTerm": "work",
                         "gloss": "Proved peasant survival depended on gruelling family labour and simple grain-and-vegetable diets before and after 1066."
                       }
-                    ]
+                    ],
+                    "tag": "Q1 Interpret"
                   },
                   {
                     "id": "kt2_3_rural_life_c3",
@@ -1267,7 +1299,7 @@
                       {
                         "id": "kt2_3_rural_life_c3_t1",
                         "tier": 5,
-                        "label": "Drafty one-room timber-and-mud cottages shared winter warmth with livestock beside rebuilding parish stone churches.",
+                        "label": "One-room mud huts sheltered people & beasts",
                         "lessonIndex": 6,
                         "stageIndex": 2,
                         "searchTerm": "housing",
@@ -1276,13 +1308,14 @@
                       {
                         "id": "kt2_3_rural_life_c3_t2",
                         "tier": 5,
-                        "label": "Left peasant cottages almost unchanged in timber and thatch while Norman lords gradually rebuilt village churches in stone.",
+                        "label": "Mud huts stayed; village churches turned stone",
                         "lessonIndex": 6,
                         "stageIndex": 2,
                         "searchTerm": "housing",
                         "gloss": "Left peasant cottages almost unchanged in timber and thatch while Norman lords gradually rebuilt village churches in stone."
                       }
-                    ]
+                    ],
+                    "tag": "Q1 Interpret"
                   }
                 ]
               },
@@ -1299,7 +1332,7 @@
                   {
                     "id": "kt2_3_rural_change_c1",
                     "tier": 4,
-                    "label": "Rising Rents, Lost Freedom & Regional Devastation",
+                    "label": "Higher Rents, Lost Status & Regional Ruin",
                     "dateChip": "1066–1086",
                     "lessonIndex": 6,
                     "stageIndex": 3,
@@ -1309,7 +1342,7 @@
                       {
                         "id": "kt2_3_rural_change_c1_t1",
                         "tier": 5,
-                        "label": "Where Norman lords raised rents or marched armies through shires, thousands faced lost status or sheer ruin.",
+                        "label": "Rising rents and lost freedom hit peasants",
                         "lessonIndex": 6,
                         "stageIndex": 3,
                         "searchTerm": "peasants",
@@ -1318,13 +1351,14 @@
                       {
                         "id": "kt2_3_rural_change_c1_t2",
                         "tier": 5,
-                        "label": "Proved that while southern villages saw steady continuity, northern and border peasants suffered severe shock and poverty.",
+                        "label": "Northern and border shires faced war ruin",
                         "lessonIndex": 6,
                         "stageIndex": 3,
                         "searchTerm": "regional devastation",
                         "gloss": "Proved that while southern villages saw steady continuity, northern and border peasants suffered severe shock and poverty."
                       }
-                    ]
+                    ],
+                    "tag": "Q3 Account"
                   },
                   {
                     "id": "kt2_3_rural_change_c2",
@@ -1339,7 +1373,7 @@
                       {
                         "id": "kt2_3_rural_change_c2_t1",
                         "tier": 5,
-                        "label": "Everyday tasks and mud huts survived conquest, yet freedom shrank and foreign castles loomed above the fields.",
+                        "label": "Daily chores lasted as foreign castles loomed",
                         "lessonIndex": 6,
                         "stageIndex": 4,
                         "searchTerm": "rural England",
@@ -1348,13 +1382,14 @@
                       {
                         "id": "kt2_3_rural_change_c2_t2",
                         "tier": 5,
-                        "label": "Revealed that rural England kept its ancient farming bedrock while bowing to steeper feudal demands.",
+                        "label": "Ancient farming met steeper feudal demands",
                         "lessonIndex": 6,
                         "stageIndex": 4,
                         "searchTerm": "continuity and change",
                         "gloss": "Revealed that rural England kept its ancient farming bedrock while bowing to steeper feudal demands."
                       }
-                    ]
+                    ],
+                    "tag": "Q1 Interpret"
                   }
                 ]
               }
@@ -1364,12 +1399,12 @@
             "id": "kt2_4",
             "code": "2.4",
             "tier": 2,
-            "label": "4. Towns, trade, commerce, and daily l",
+            "label": "2.4 Towns, Trade, Stone & Language",
             "dateChip": "c1066–c1100",
             "lessonIndex": 7,
             "stageIndex": 0,
             "searchTerm": "Burgess",
-            "q2Chain": "c1066–c1100: The Growth of Norman Towns & Castle Boroughs",
+            "q2Chain": "Castle Boroughs & Trade → Burgage & Guilds → Stone Skylines & French Rule",
             "gloss": "4. Towns, trade, commerce, and daily life under Norman rule: Growth of Norman towns, markets, trade, commerce, guilds, and stone buildings; Social and economic consequences of conquest on Anglo-Saxon and Norman society, including burgage tenure and language",
             "children": [
               {
@@ -1385,7 +1420,7 @@
                   {
                     "id": "kt2_4_urban_trade_c1",
                     "tier": 4,
-                    "label": "The Growth of Norman Towns & Castle Boroughs",
+                    "label": "Castles & Cathedrals → Booming Towns",
                     "dateChip": "1066–c1100",
                     "lessonIndex": 7,
                     "stageIndex": 0,
@@ -1395,7 +1430,7 @@
                       {
                         "id": "kt2_4_urban_trade_c1_t1",
                         "tier": 5,
-                        "label": "Although houses were first cleared for urban forts, castles and cathedrals soon pulled merchants and tradesmen into booming towns.",
+                        "label": "Cleared for forts, towns soon boomed in trade",
                         "lessonIndex": 7,
                         "stageIndex": 0,
                         "searchTerm": "Norman towns",
@@ -1404,13 +1439,14 @@
                       {
                         "id": "kt2_4_urban_trade_c1_t2",
                         "tier": 5,
-                        "label": "Turned old Saxon garrison burhs and quiet castle gates into bustling French-and-English commercial hubs.",
+                        "label": "Castle gates turned Saxon burhs into busy hubs",
                         "lessonIndex": 7,
                         "stageIndex": 0,
                         "searchTerm": "Norman towns",
                         "gloss": "Turned old Saxon garrison burhs and quiet castle gates into bustling French-and-English commercial hubs."
                       }
-                    ]
+                    ],
+                    "tag": "Q3 Account"
                   },
                   {
                     "id": "kt2_4_urban_trade_c2",
@@ -1425,7 +1461,7 @@
                       {
                         "id": "kt2_4_urban_trade_c2_t1",
                         "tier": 5,
-                        "label": "Uniting England with Normandy shifted commerce away from Viking Scandinavia toward France, Flanders, and the Rhine.",
+                        "label": "Trade shifted from Scandinavia toward France",
                         "lessonIndex": 7,
                         "stageIndex": 1,
                         "searchTerm": "markets",
@@ -1434,13 +1470,14 @@
                       {
                         "id": "kt2_4_urban_trade_c2_t2",
                         "tier": 5,
-                        "label": "Boosted English east-and-south coast ports into wealthy gateways exporting raw wool for Flemish cloth and French wine.",
+                        "label": "Ports exported wool for Flemish cloth and wine",
                         "lessonIndex": 7,
                         "stageIndex": 1,
                         "searchTerm": "trade",
                         "gloss": "Boosted English east-and-south coast ports into wealthy gateways exporting raw wool for Flemish cloth and French wine."
                       }
-                    ]
+                    ],
+                    "tag": "Q2 Importance"
                   },
                   {
                     "id": "kt2_4_urban_trade_c3",
@@ -1455,7 +1492,7 @@
                       {
                         "id": "kt2_4_urban_trade_c3_t1",
                         "tier": 5,
-                        "label": "Unlike rural villeins, townsmen held \"burgage tenure\" paying cash rent and forming protective guilds.",
+                        "label": "Townsmen paid cash burgage rent without corvée",
                         "lessonIndex": 7,
                         "stageIndex": 2,
                         "searchTerm": "burgage tenure",
@@ -1464,13 +1501,14 @@
                       {
                         "id": "kt2_4_urban_trade_c3_t2",
                         "tier": 5,
-                        "label": "Made towns magnets of opportunity where cash rents replaced unpaid farm labour and craft guilds guarded quality.",
+                        "label": "Craft guilds regulated town trades and quality",
                         "lessonIndex": 7,
                         "stageIndex": 2,
                         "searchTerm": "guilds",
                         "gloss": "Made towns magnets of opportunity where cash rents replaced unpaid farm labour and craft guilds guarded quality."
                       }
-                    ]
+                    ],
+                    "tag": "Q2 Importance"
                   }
                 ]
               },
@@ -1487,7 +1525,7 @@
                   {
                     "id": "kt2_4_stone_speech_c1",
                     "tier": 4,
-                    "label": "Stone Buildings & England’s First Jewish Townsfolk",
+                    "label": "Stone Skylines & First Jewish Townsfolk",
                     "dateChip": "1070–c1100",
                     "lessonIndex": 7,
                     "stageIndex": 3,
@@ -1497,7 +1535,7 @@
                       {
                         "id": "kt2_4_stone_speech_c1_t1",
                         "tier": 5,
-                        "label": "Norman castles, cathedrals, and wealthy merchant townhouses introduced permanent stone buildings—aided by Jewish credit.",
+                        "label": "Stone keeps and townhouses reshaped skylines",
                         "lessonIndex": 7,
                         "stageIndex": 3,
                         "searchTerm": "stone buildings",
@@ -1506,18 +1544,19 @@
                       {
                         "id": "kt2_4_stone_speech_c1_t2",
                         "tier": 5,
-                        "label": "Transformed wooden English townscapes with monumental stone skylines and European credit networks.",
+                        "label": "Jewish settlers brought vital credit networks",
                         "lessonIndex": 7,
                         "stageIndex": 3,
                         "searchTerm": "stone buildings",
                         "gloss": "Transformed wooden English townscapes with monumental stone skylines and European credit networks."
                       }
-                    ]
+                    ],
+                    "tag": "Q3 Account"
                   },
                   {
                     "id": "kt2_4_stone_speech_c2",
                     "tier": 4,
-                    "label": "Language & Wide Social Consequences of Conquest",
+                    "label": "French Elites → Divided English Language",
                     "dateChip": "1066–c1100",
                     "lessonIndex": 7,
                     "stageIndex": 4,
@@ -1527,7 +1566,7 @@
                       {
                         "id": "kt2_4_stone_speech_c2_t1",
                         "tier": 5,
-                        "label": "Normandy left England speaking two tongues at once—French in courts and castles, English in barns and streets.",
+                        "label": "Courts spoke French while fields spoke English",
                         "lessonIndex": 7,
                         "stageIndex": 4,
                         "searchTerm": "Anglo-Saxon and Norman society",
@@ -1536,13 +1575,14 @@
                       {
                         "id": "kt2_4_stone_speech_c2_t2",
                         "tier": 5,
-                        "label": "Revealed how conquest reshaped culture and daily speech into the divided roots of modern English.",
+                        "label": "Conquest left twin roots in modern English",
                         "lessonIndex": 7,
                         "stageIndex": 4,
                         "searchTerm": "Social and economic consequences",
                         "gloss": "Revealed how conquest reshaped culture and daily speech into the divided roots of modern English."
                       }
-                    ]
+                    ],
+                    "tag": "Q1 Interpret"
                   }
                 ]
               }
@@ -1567,12 +1607,12 @@
             "id": "kt3_1",
             "code": "3.1",
             "tier": 2,
-            "label": "1. The Anglo-Saxon Church and Archbish",
+            "label": "3.1 Saxon Church & Lanfranc’s Reforms",
             "dateChip": "1066–1089",
             "lessonIndex": 8,
             "stageIndex": 0,
             "searchTerm": "Archbishop Stigand",
-            "q2Chain": "1066–1089: The Late Anglo-Saxon Church & Norman Criticism",
+            "q2Chain": "Stigand Deposed → Norman Bishops & Synods → Canterbury Primacy (1072)",
             "gloss": "1. The Anglo-Saxon Church and Archbishop Lanfranc’s reforms: The Anglo-Saxon Church before 1066, Archbishop Stigand, and Normanisation of bishops and clergy; Archbishop Lanfranc’s Church reforms: councils and synods, Church courts, clerical celibacy, simony, pluralism, and nepotism",
             "children": [
               {
@@ -1598,7 +1638,7 @@
                       {
                         "id": "kt3_1_purge_c1_t1",
                         "tier": 5,
-                        "label": "England’s pre-1066 Church blended sincere village piety with abuses that disgusted European reformers.",
+                        "label": "Saxon faith blended piety with Church abuses",
                         "lessonIndex": 8,
                         "stageIndex": 0,
                         "searchTerm": "Anglo-Saxon Church before 1066",
@@ -1607,18 +1647,19 @@
                       {
                         "id": "kt3_1_purge_c1_t2",
                         "tier": 5,
-                        "label": "Turned reform against simony, pluralism, nepotism, and married village priests into William’s promised 1066 mission.",
+                        "label": "Simony, pluralism, and marriage spurred reform",
                         "lessonIndex": 8,
                         "stageIndex": 0,
                         "searchTerm": "simony",
                         "gloss": "Turned reform against simony, pluralism, nepotism, and married village priests into William’s promised 1066 mission."
                       }
-                    ]
+                    ],
+                    "tag": "Q1 Interpret"
                   },
                   {
                     "id": "kt3_1_purge_c2",
                     "tier": 4,
-                    "label": "Fall of Archbishop Stigand & Normanisation of Bishops",
+                    "label": "Stigand Deposed → Normanised Bishops",
                     "dateChip": "1070",
                     "lessonIndex": 8,
                     "stageIndex": 1,
@@ -1628,7 +1669,7 @@
                       {
                         "id": "kt3_1_purge_c2_t1",
                         "tier": 5,
-                        "label": "Once revolts ended in 1070, William brought papal legates to depose Stigand and replace Saxon bishops with Normans.",
+                        "label": "1070 papal legates deposed Archbishop Stigand",
                         "lessonIndex": 8,
                         "stageIndex": 1,
                         "searchTerm": "Archbishop Stigand",
@@ -1637,18 +1678,19 @@
                       {
                         "id": "kt3_1_purge_c2_t2",
                         "tier": 5,
-                        "label": "Turned English bishoprics into loyal Norman strongholds enforcing both Church discipline and royal feudal power.",
+                        "label": "Norman bishops turned sees into loyal pillars",
                         "lessonIndex": 8,
                         "stageIndex": 1,
                         "searchTerm": "pluralism",
                         "gloss": "Turned English bishoprics into loyal Norman strongholds enforcing both Church discipline and royal feudal power."
                       }
-                    ]
+                    ],
+                    "tag": "Q3 Account"
                   },
                   {
                     "id": "kt3_1_purge_c3",
                     "tier": 4,
-                    "label": "Archbishop Lanfranc’s Moral & Administrative Reforms",
+                    "label": "Lanfranc’s Moral & Administrative Reforms",
                     "dateChip": "1070–1089",
                     "lessonIndex": 8,
                     "stageIndex": 2,
@@ -1658,7 +1700,7 @@
                       {
                         "id": "kt3_1_purge_c3_t1",
                         "tier": 5,
-                        "label": "Appointed from Caen in 1070, Italian lawyer-monk Lanfranc rooted out clerical marriage, bribery, and corruption.",
+                        "label": "Lanfranc fought clerical marriage and bribery",
                         "lessonIndex": 8,
                         "stageIndex": 2,
                         "searchTerm": "Archbishop Lanfranc",
@@ -1667,13 +1709,14 @@
                       {
                         "id": "kt3_1_purge_c3_t2",
                         "tier": 5,
-                        "label": "Aligned England cleanly with European Church standards while cementing loyal discipline across every parish.",
+                        "label": "Aligned England with European Church standards",
                         "lessonIndex": 8,
                         "stageIndex": 2,
                         "searchTerm": "Church reforms",
                         "gloss": "Aligned England cleanly with European Church standards while cementing loyal discipline across every parish."
                       }
-                    ]
+                    ],
+                    "tag": "Q2 Importance"
                   }
                 ]
               },
@@ -1700,7 +1743,7 @@
                       {
                         "id": "kt3_1_synods_c1_t1",
                         "tier": 5,
-                        "label": "Lanfranc called regular councils and synods and split clergy trials out of local shire courts.",
+                        "label": "Synods removed clergy trials from shire courts",
                         "lessonIndex": 8,
                         "stageIndex": 3,
                         "searchTerm": "councils and synods",
@@ -1709,13 +1752,14 @@
                       {
                         "id": "kt3_1_synods_c1_t2",
                         "tier": 5,
-                        "label": "Gave England’s Church uniform discipline and independent law courts supervised from Canterbury.",
+                        "label": "Church courts enforced uniform canon law",
                         "lessonIndex": 8,
                         "stageIndex": 3,
                         "searchTerm": "Church courts",
                         "gloss": "Gave England’s Church uniform discipline and independent law courts supervised from Canterbury."
                       }
-                    ]
+                    ],
+                    "tag": "Q2 Importance"
                   },
                   {
                     "id": "kt3_1_synods_c2",
@@ -1730,7 +1774,7 @@
                       {
                         "id": "kt3_1_synods_c2_t1",
                         "tier": 5,
-                        "label": "Lanfranc moved bishops out of sleepy villages into bustling towns and made York bow to Canterbury.",
+                        "label": "Lanfranc moved bishoprics into bustling towns",
                         "lessonIndex": 8,
                         "stageIndex": 4,
                         "searchTerm": "Urban Sees & Canterbury Primacy Over York (1072)",
@@ -1739,13 +1783,14 @@
                       {
                         "id": "kt3_1_synods_c2_t2",
                         "tier": 5,
-                        "label": "Centralised English Church authority in Canterbury while partnering smoothly with King William I until 1087.",
+                        "label": "1072 accord made York bow to Canterbury’s rule",
                         "lessonIndex": 8,
                         "stageIndex": 4,
                         "searchTerm": "Urban Sees & Canterbury Primacy Over York (1072)",
                         "gloss": "Centralised English Church authority in Canterbury while partnering smoothly with King William I until 1087."
                       }
-                    ]
+                    ],
+                    "tag": "Q3 Account"
                   }
                 ]
               }
@@ -1755,12 +1800,12 @@
             "id": "kt3_2",
             "code": "3.2",
             "tier": 2,
-            "label": "2. Cathedrals, Church wealth, architec",
+            "label": "3.2 Cathedrals, Wealth & Education",
             "dateChip": "1070–c1100",
             "lessonIndex": 9,
             "stageIndex": 0,
             "searchTerm": "Tithes",
-            "q2Chain": "1070–c1100: The Wealth & Political Role of the Norman Church",
+            "q2Chain": "Church Land & Wealth → Romanesque Cathedrals → Archdeacons & Latin Schools",
             "gloss": "2. Cathedrals, Church wealth, architecture, and education: The wealth and role of the Church, cathedral-building programmes, and Romanesque architecture; Changes in diocesan administration, parish priests, and education under Norman rule",
             "children": [
               {
@@ -1786,7 +1831,7 @@
                       {
                         "id": "kt3_2_buildings_c1_t1",
                         "tier": 5,
-                        "label": "Owning a quarter of all English land, Norman bishops acted as rich feudal barons, royal advisers, and tax collectors.",
+                        "label": "Church held a quarter of land as feudal barons",
                         "lessonIndex": 9,
                         "stageIndex": 0,
                         "searchTerm": "wealth",
@@ -1795,18 +1840,19 @@
                       {
                         "id": "kt3_2_buildings_c1_t2",
                         "tier": 5,
-                        "label": "Made cathedrals and abbeys indispensable partners in royal government and military defence.",
+                        "label": "Bishops served as royal advisers and taxmen",
                         "lessonIndex": 9,
                         "stageIndex": 0,
                         "searchTerm": "Norman rule",
                         "gloss": "Made cathedrals and abbeys indispensable partners in royal government and military defence."
                       }
-                    ]
+                    ],
+                    "tag": "Q1 Interpret"
                   },
                   {
                     "id": "kt3_2_buildings_c2",
                     "tier": 4,
-                    "label": "Monumental Cathedral-Building Programmes",
+                    "label": "Cathedral Rebuilding → Norman Dominance",
                     "dateChip": "1070–c1100",
                     "lessonIndex": 9,
                     "stageIndex": 1,
@@ -1816,7 +1862,7 @@
                       {
                         "id": "kt3_2_buildings_c2_t1",
                         "tier": 5,
-                        "label": "Within thirty years of Hastings, Normans tore down almost every major Anglo-Saxon cathedral to raise towering stone giants.",
+                        "label": "Normans rebuilt almost every Saxon cathedral",
                         "lessonIndex": 9,
                         "stageIndex": 1,
                         "searchTerm": "cathedral-building programmes",
@@ -1825,13 +1871,14 @@
                       {
                         "id": "kt3_2_buildings_c2_t2",
                         "tier": 5,
-                        "label": "Broadcast to every conquered town that Norman God and Norman kingship stood unshakeable forever.",
+                        "label": "Towering stone giants broadcast Norman power",
                         "lessonIndex": 9,
                         "stageIndex": 1,
                         "searchTerm": "cathedral-building programmes",
                         "gloss": "Broadcast to every conquered town that Norman God and Norman kingship stood unshakeable forever."
                       }
-                    ]
+                    ],
+                    "tag": "Q2 Importance"
                   },
                   {
                     "id": "kt3_2_buildings_c3",
@@ -1846,7 +1893,7 @@
                       {
                         "id": "kt3_2_buildings_c3_t1",
                         "tier": 5,
-                        "label": "Copying ancient Roman grandeur, Norman builders raised thick walls, rounded arches, and chevron stonework.",
+                        "label": "Thick walls, round arches & chevron stonework",
                         "lessonIndex": 9,
                         "stageIndex": 2,
                         "searchTerm": "Romanesque architecture",
@@ -1855,13 +1902,14 @@
                       {
                         "id": "kt3_2_buildings_c3_t2",
                         "tier": 5,
-                        "label": "Gave English churches an unmistakable heavy, symmetrical grandeur still towering over cities today.",
+                        "label": "Heavy symmetry still crowns cathedral cities",
                         "lessonIndex": 9,
                         "stageIndex": 2,
                         "searchTerm": "Romanesque architecture",
                         "gloss": "Gave English churches an unmistakable heavy, symmetrical grandeur still towering over cities today."
                       }
-                    ]
+                    ],
+                    "tag": "Q2 Importance"
                   }
                 ]
               },
@@ -1878,7 +1926,7 @@
                   {
                     "id": "kt3_2_education_c1",
                     "tier": 4,
-                    "label": "Diocesan Administration & Everyday Parish Priests",
+                    "label": "Archdeacons, Deaneries & Parish Priests",
                     "dateChip": "1070–c1100",
                     "lessonIndex": 9,
                     "stageIndex": 3,
@@ -1888,7 +1936,7 @@
                       {
                         "id": "kt3_2_education_c1_t1",
                         "tier": 5,
-                        "label": "Beneath cathedrals, bishops divided dioceses into archdeaconries and deaneries to keep rural parish priests in line.",
+                        "label": "Archdeacons and deaneries policed priests",
                         "lessonIndex": 9,
                         "stageIndex": 3,
                         "searchTerm": "diocesan administration",
@@ -1897,13 +1945,14 @@
                       {
                         "id": "kt3_2_education_c1_t2",
                         "tier": 5,
-                        "label": "Extended Church oversight straight down from cathedral thrones into every village altar and tithe barn.",
+                        "label": "Brought cathedral oversight to every village",
                         "lessonIndex": 9,
                         "stageIndex": 3,
                         "searchTerm": "Norman rule",
                         "gloss": "Extended Church oversight straight down from cathedral thrones into every village altar and tithe barn."
                       }
-                    ]
+                    ],
+                    "tag": "Q3 Account"
                   },
                   {
                     "id": "kt3_2_education_c2",
@@ -1918,7 +1967,7 @@
                       {
                         "id": "kt3_2_education_c2_t1",
                         "tier": 5,
-                        "label": "French and Italian masters turned cathedral cloisters into Latin schools training bright youths for Church and Crown.",
+                        "label": "Latin cathedral schools trained Church elites",
                         "lessonIndex": 9,
                         "stageIndex": 4,
                         "searchTerm": "changes in education",
@@ -1927,13 +1976,14 @@
                       {
                         "id": "kt3_2_education_c2_t2",
                         "tier": 5,
-                        "label": "Replaced native Old English literary culture with continental Latin scholarship and church law.",
+                        "label": "Latin scholarship replaced Old English texts",
                         "lessonIndex": 9,
                         "stageIndex": 4,
                         "searchTerm": "changes in education",
                         "gloss": "Replaced native Old English literary culture with continental Latin scholarship and church law."
                       }
-                    ]
+                    ],
+                    "tag": "Q2 Importance"
                   }
                 ]
               }
@@ -1943,12 +1993,12 @@
             "id": "kt3_3",
             "code": "3.3",
             "tier": 2,
-            "label": "3. Crown, Papacy, William II Rufus, an",
+            "label": "3.3 Crown, Papacy, Rufus & Anselm",
             "dateChip": "1073–c1100",
             "lessonIndex": 10,
             "stageIndex": 0,
             "searchTerm": "Pope Gregory VII",
-            "q2Chain": "1073–c1100: William I & Pope Gregory VII: Firm Royal Boundaries",
+            "q2Chain": "William I & Gregory VII → Rufus’s Empty Sees → Rockingham 1095 & Exile",
             "gloss": "3. Crown, Papacy, William II Rufus, and Archbishop Anselm: Relations with the Papacy under William I and William II William Rufus, Ranulf Flambard, and royal exploitation of Church vacancies; Archbishop Anselm, the Council of Rockingham 1095, and the Investiture Controversy over royal power versus papal authority",
             "children": [
               {
@@ -1964,7 +2014,7 @@
                   {
                     "id": "kt3_3_papacy_c1",
                     "tier": 4,
-                    "label": "William I & Pope Gregory VII: Firm Royal Boundaries",
+                    "label": "William I & Pope Gregory VII’s Boundaries",
                     "dateChip": "1073–1087",
                     "lessonIndex": 10,
                     "stageIndex": 0,
@@ -1974,7 +2024,7 @@
                       {
                         "id": "kt3_3_papacy_c1_t1",
                         "tier": 5,
-                        "label": "Reforming Pope Gregory VII pushed for supreme Church power—yet respected William I while drawing firm lines.",
+                        "label": "Gregory VII pushed reform; William held firm",
                         "lessonIndex": 10,
                         "stageIndex": 0,
                         "searchTerm": "William I",
@@ -1983,18 +2033,19 @@
                       {
                         "id": "kt3_3_papacy_c1_t2",
                         "tier": 5,
-                        "label": "Established clear royal control over English bishops and papal letters long before Rufus inherited the throne.",
+                        "label": "William controlled bishops and papal letters",
                         "lessonIndex": 10,
                         "stageIndex": 0,
                         "searchTerm": "Relations with the Papacy",
                         "gloss": "Established clear royal control over English bishops and papal letters long before Rufus inherited the throne."
                       }
-                    ]
+                    ],
+                    "tag": "Q1 Interpret"
                   },
                   {
                     "id": "kt3_3_papacy_c2",
                     "tier": 4,
-                    "label": "William II Rufus, Ranulf Flambard & Church Vacancies",
+                    "label": "Empty Canterbury See → Royal Extortion",
                     "dateChip": "1087–1093",
                     "lessonIndex": 10,
                     "stageIndex": 1,
@@ -2004,7 +2055,7 @@
                       {
                         "id": "kt3_3_papacy_c2_t1",
                         "tier": 5,
-                        "label": "After Lanfranc died in 1089, William Rufus left Canterbury empty for four years to pocket its vast rents.",
+                        "label": "Rufus kept Canterbury empty 4 yrs for rents",
                         "lessonIndex": 10,
                         "stageIndex": 1,
                         "searchTerm": "William II",
@@ -2013,13 +2064,14 @@
                       {
                         "id": "kt3_3_papacy_c2_t2",
                         "tier": 5,
-                        "label": "Turned royal-Church cooperation into angry financial extortion, shocking monks and provoking confrontation with Rome.",
+                        "label": "Flambard’s extortion turned Rome against Rufus",
                         "lessonIndex": 10,
                         "stageIndex": 1,
                         "searchTerm": "William Rufus",
                         "gloss": "Turned royal-Church cooperation into angry financial extortion, shocking monks and provoking confrontation with Rome."
                       }
-                    ]
+                    ],
+                    "tag": "Q3 Account"
                   }
                 ]
               },
@@ -2036,7 +2088,7 @@
                   {
                     "id": "kt3_3_anselm_c1",
                     "tier": 4,
-                    "label": "Anselm Becomes Reluctant Archbishop of Canterbury",
+                    "label": "Sickbed Crisis → Anselm Named Archbishop",
                     "dateChip": "1093–1094",
                     "lessonIndex": 10,
                     "stageIndex": 2,
@@ -2046,7 +2098,7 @@
                       {
                         "id": "kt3_3_anselm_c1_t1",
                         "tier": 5,
-                        "label": "Terrified of dying during sudden 1093 sickness, Rufus forced gentle scholar Anselm onto Canterbury’s throne—then instantly regretted it.",
+                        "label": "Sick in 1093, Rufus forced Anselm into office",
                         "lessonIndex": 10,
                         "stageIndex": 2,
                         "searchTerm": "Archbishop Anselm",
@@ -2055,13 +2107,14 @@
                       {
                         "id": "kt3_3_anselm_c1_t2",
                         "tier": 5,
-                        "label": "Paired an unyielding Gregorian reformer against an arrogant warrior king—making a clash inevitable.",
+                        "label": "Paired a strict reformer against a greedy king",
                         "lessonIndex": 10,
                         "stageIndex": 2,
                         "searchTerm": "Archbishop Anselm",
                         "gloss": "Paired an unyielding Gregorian reformer against an arrogant warrior king—making a clash inevitable."
                       }
-                    ]
+                    ],
+                    "tag": "Q3 Account"
                   },
                   {
                     "id": "kt3_3_anselm_c2",
@@ -2076,7 +2129,7 @@
                       {
                         "id": "kt3_3_anselm_c2_t1",
                         "tier": 5,
-                        "label": "At Rockingham Castle in 1095, Rufus ordered English bishops to condemn Anselm—yet lay barons respected Anselm’s courage.",
+                        "label": "In 1095 Rufus told bishops to condemn Anselm",
                         "lessonIndex": 10,
                         "stageIndex": 3,
                         "searchTerm": "Council of Rockingham",
@@ -2085,18 +2138,19 @@
                       {
                         "id": "kt3_3_anselm_c2_t2",
                         "tier": 5,
-                        "label": "Exposed a bitter rift between royal-dependent Norman bishops and an archbishop loyal first to Rome.",
+                        "label": "Lay barons respected Anselm’s loyalty to Rome",
                         "lessonIndex": 10,
                         "stageIndex": 3,
                         "searchTerm": "1095",
                         "gloss": "Exposed a bitter rift between royal-dependent Norman bishops and an archbishop loyal first to Rome."
                       }
-                    ]
+                    ],
+                    "tag": "Q3 Account"
                   },
                   {
                     "id": "kt3_3_anselm_c3",
                     "tier": 4,
-                    "label": "Anselm’s Exile & The Investiture Controversy",
+                    "label": "Anselm’s Exile → Investiture Controversy",
                     "dateChip": "1097–c1100",
                     "lessonIndex": 10,
                     "stageIndex": 4,
@@ -2106,7 +2160,7 @@
                       {
                         "id": "kt3_3_anselm_c3_t1",
                         "tier": 5,
-                        "label": "Harried by Rufus over knight service in Wales, Anselm fled to Rome in 1097—returning after 1100 determined to ban royal investiture.",
+                        "label": "Anselm fled to Rome in 1097 over Welsh dispute",
                         "lessonIndex": 10,
                         "stageIndex": 4,
                         "searchTerm": "Investiture Controversy",
@@ -2115,13 +2169,14 @@
                       {
                         "id": "kt3_3_anselm_c3_t2",
                         "tier": 5,
-                        "label": "Turned a personal English quarrel into part of Europe’s widest struggle over whether kings or popes chose bishops.",
+                        "label": "Joined Europe’s clash over royal investiture",
                         "lessonIndex": 10,
                         "stageIndex": 4,
                         "searchTerm": "Investiture Controversy",
                         "gloss": "Turned a personal English quarrel into part of Europe’s widest struggle over whether kings or popes chose bishops."
                       }
-                    ]
+                    ],
+                    "tag": "Q2 Importance"
                   }
                 ]
               }
@@ -2131,12 +2186,12 @@
             "id": "kt3_4",
             "code": "3.4",
             "tier": 2,
-            "label": "4. Norman monasticism, Cluniac reform,",
+            "label": "3.4 Monasticism & Cluniac Revival",
             "dateChip": "1066–c1100",
             "lessonIndex": 11,
             "stageIndex": 0,
             "searchTerm": "Monasticism",
-            "q2Chain": "1066–c1100: Reform of Monasteries & Replacement of Anglo-Saxon Abbots",
+            "q2Chain": "Abbot Purge & Cluniacs → Lanfranc’s Constitutions → Charity & Latin Chronicles",
             "gloss": "4. Norman monasticism, Cluniac reform, and monastic life: Monasticism: reform of English monasteries, replacement of Anglo-Saxon abbots, Benedictine houses, and Cluniac orders; Lanfranc’s Monastic Constitutions, monastic daily life, charity, learning, schools, and the shift to Latin usage",
             "children": [
               {
@@ -2152,7 +2207,7 @@
                   {
                     "id": "kt3_4_revival_c1",
                     "tier": 4,
-                    "label": "Reform of Monasteries & Replacement of Anglo-Saxon Abbots",
+                    "label": "Rebel Abbeys Purged → Norman Abbots Installed",
                     "dateChip": "1066–1086",
                     "lessonIndex": 11,
                     "stageIndex": 0,
@@ -2162,7 +2217,7 @@
                       {
                         "id": "kt3_4_revival_c1_t1",
                         "tier": 5,
-                        "label": "Because old English abbeys backed rebels like Hereward, Normans replaced Saxon abbots—sometimes amid bloodshed.",
+                        "label": "Normans replaced Saxon abbots amid bloodshed",
                         "lessonIndex": 11,
                         "stageIndex": 0,
                         "searchTerm": "reform of English monasteries",
@@ -2171,13 +2226,14 @@
                       {
                         "id": "kt3_4_revival_c1_t2",
                         "tier": 5,
-                        "label": "Purged rebel abbey sanctuaries while bringing strict continental discipline and new building waves.",
+                        "label": "Purged abbey sanctuaries; brought strict rule",
                         "lessonIndex": 11,
                         "stageIndex": 0,
                         "searchTerm": "replacement of Anglo-Saxon abbots",
                         "gloss": "Purged rebel abbey sanctuaries while bringing strict continental discipline and new building waves."
                       }
-                    ]
+                    ],
+                    "tag": "Q3 Account"
                   },
                   {
                     "id": "kt3_4_revival_c2",
@@ -2192,7 +2248,7 @@
                       {
                         "id": "kt3_4_revival_c2_t1",
                         "tier": 5,
-                        "label": "Barons founded dozens of Benedictine houses and strict French Cluniac priories like Lewes and Castle Acre to pray for their souls.",
+                        "label": "Barons built Cluniac houses like Lewes & Acre",
                         "lessonIndex": 11,
                         "stageIndex": 1,
                         "searchTerm": "Benedictine houses",
@@ -2201,13 +2257,14 @@
                       {
                         "id": "kt3_4_revival_c2_t2",
                         "tier": 5,
-                        "label": "Multiplied English monastic numbers dramatically while tying English priories straight to French mother abbeys.",
+                        "label": "Tied English priories to French mother abbeys",
                         "lessonIndex": 11,
                         "stageIndex": 1,
                         "searchTerm": "Cluniac orders",
                         "gloss": "Multiplied English monastic numbers dramatically while tying English priories straight to French mother abbeys."
                       }
-                    ]
+                    ],
+                    "tag": "Q2 Importance"
                   }
                 ]
               },
@@ -2224,7 +2281,7 @@
                   {
                     "id": "kt3_4_cloister_c1",
                     "tier": 4,
-                    "label": "Lanfranc’s Monastic Constitutions & Strict Discipline",
+                    "label": "Lanfranc’s Monastic Constitutions & Discipline",
                     "dateChip": "1077–c1100",
                     "lessonIndex": 11,
                     "stageIndex": 2,
@@ -2234,7 +2291,7 @@
                       {
                         "id": "kt3_4_cloister_c1_t1",
                         "tier": 5,
-                        "label": "Lanfranc wrote a clear handbook governing every prayer hour, garment, and silent rule inside English abbeys.",
+                        "label": "Constitutions set prayer hours and silent rule",
                         "lessonIndex": 11,
                         "stageIndex": 2,
                         "searchTerm": "Lanfranc’s Monastic Constitutions",
@@ -2243,13 +2300,14 @@
                       {
                         "id": "kt3_4_cloister_c1_t2",
                         "tier": 5,
-                        "label": "Standardised Benedictine practice across England so Saxon laxness gave way to disciplined continental devotion.",
+                        "label": "Enforced strict continental Benedictine life",
                         "lessonIndex": 11,
                         "stageIndex": 2,
                         "searchTerm": "Lanfranc’s Monastic Constitutions",
                         "gloss": "Standardised Benedictine practice across England so Saxon laxness gave way to disciplined continental devotion."
                       }
-                    ]
+                    ],
+                    "tag": "Q2 Importance"
                   },
                   {
                     "id": "kt3_4_cloister_c2",
@@ -2264,7 +2322,7 @@
                       {
                         "id": "kt3_4_cloister_c2_t1",
                         "tier": 5,
-                        "label": "Monks lived rigid hours from 2 a.m. prayers to silent meals while running gatehouse charity and infirmaries for the poor.",
+                        "label": "2 a.m. prayers, silent meals & daily charity",
                         "lessonIndex": 11,
                         "stageIndex": 3,
                         "searchTerm": "monastic daily life",
@@ -2273,18 +2331,19 @@
                       {
                         "id": "kt3_4_cloister_c2_t2",
                         "tier": 5,
-                        "label": "Anchored medieval communities by offering prayers for souls, herbal medicine, and daily food for beggars.",
+                        "label": "Monks ran herbal infirmaries and fed the poor",
                         "lessonIndex": 11,
                         "stageIndex": 3,
                         "searchTerm": "charity",
                         "gloss": "Anchored medieval communities by offering prayers for souls, herbal medicine, and daily food for beggars."
                       }
-                    ]
+                    ],
+                    "tag": "Q1 Interpret"
                   },
                   {
                     "id": "kt3_4_cloister_c3",
                     "tier": 4,
-                    "label": "Monastic Learning, Schools & Shift to Latin Usage",
+                    "label": "Monastic Learning, Schools & Shift to Latin",
                     "dateChip": "1070–c1100",
                     "lessonIndex": 11,
                     "stageIndex": 4,
@@ -2294,7 +2353,7 @@
                       {
                         "id": "kt3_4_cloister_c3_t1",
                         "tier": 5,
-                        "label": "Abbey scriptoria and monastic schools revived Europe-wide Latin scholarship while fading Old English writing.",
+                        "label": "Scriptoria revived Latin; Old English faded",
                         "lessonIndex": 11,
                         "stageIndex": 4,
                         "searchTerm": "learning",
@@ -2303,13 +2362,14 @@
                       {
                         "id": "kt3_4_cloister_c3_t2",
                         "tier": 5,
-                        "label": "Preserved England’s history in brilliant Latin chronicles while connecting English monasteries to European intellect.",
+                        "label": "Latin chronicles linked abbeys to Europe",
                         "lessonIndex": 11,
                         "stageIndex": 4,
                         "searchTerm": "schools",
                         "gloss": "Preserved England’s history in brilliant Latin chronicles while connecting English monasteries to European intellect."
                       }
-                    ]
+                    ],
+                    "tag": "Q1 Interpret"
                   }
                 ]
               }
@@ -2334,12 +2394,12 @@
             "id": "kt4_1",
             "code": "4.1",
             "tier": 2,
-            "label": "1. Specified Site Enquiry (5 AQA Lense",
+            "label": "4.1 Specified Historic Environment Sites",
             "dateChip": "2027–2029 Exam Sites",
             "lessonIndex": 12,
             "stageIndex": 0,
             "searchTerm": "Historic environment",
-            "q2Chain": "2027–2029 Exam Sites: Mastering the Five Historic Environment Lenses",
+            "q2Chain": "Five Historic Lenses → 2027 Hastings & 2028 Tower → 2029 Castle Acre Priory",
             "gloss": "1. Specified Site Enquiry (5 AQA Lenses: Location, Function, Structure, People, Culture): Location, physical layout, architectural/terrain features, and functions of the specified site 2027 Battle of Hastings; 2028 The White Tower; 2029 Castle Acre Priory; Key people connected with the site and how its physical features reflect Norman conquest, feudal control, architecture, or monasticism; Using site-specific physical evidence to evaluate 16-mark Paper 2B Question 4 historical statements",
             "children": [
               {
@@ -2365,7 +2425,7 @@
                       {
                         "id": "kt4_1_lenses_hastings_tower_c1_t1",
                         "tier": 5,
-                        "label": "AQA Paper 2B Question 4 tests site evidence directly against the wider Norman world.",
+                        "label": "Q4 tests site clues against the Norman world",
                         "lessonIndex": 12,
                         "stageIndex": 0,
                         "searchTerm": "historic environment",
@@ -2374,18 +2434,19 @@
                       {
                         "id": "kt4_1_lenses_hastings_tower_c1_t2",
                         "tier": 5,
-                        "label": "Converts stones, ridge contours, and cloisters into sharp historical arguments about Norman conquest and society.",
+                        "label": "Links stones and terrain to conquest arguments",
                         "lessonIndex": 12,
                         "stageIndex": 0,
                         "searchTerm": "Paper 2B Question 4",
                         "gloss": "Converts stones, ridge contours, and cloisters into sharp historical arguments about Norman conquest and society."
                       }
-                    ]
+                    ],
+                    "tag": "Q4 Site Study"
                   },
                   {
                     "id": "kt4_1_lenses_hastings_tower_c2",
                     "tier": 4,
-                    "label": "2027 Specified Site: The Battle of Hastings (1066)",
+                    "label": "2027 Site: Senlac Ridge → Battle Abbey (1066)",
                     "dateChip": "2027 Site · Oct 1066",
                     "lessonIndex": 12,
                     "stageIndex": 1,
@@ -2395,7 +2456,7 @@
                       {
                         "id": "kt4_1_lenses_hastings_tower_c2_t1",
                         "tier": 5,
-                        "label": "Senlac Ridge’s steep slope, boggy flanks, Pevensey fort, and Battle Abbey’s altar shaped the conquest’s decisive day.",
+                        "label": "Steep Senlac Ridge and bogs shaped the battle",
                         "lessonIndex": 12,
                         "stageIndex": 1,
                         "searchTerm": "2027 Battle of Hastings",
@@ -2404,13 +2465,14 @@
                       {
                         "id": "kt4_1_lenses_hastings_tower_c2_t2",
                         "tier": 5,
-                        "label": "Connects Sussex terrain and combined-arms warfare straight to Norman victory and Battle Abbey’s foundation.",
+                        "label": "Terrain & tactics won victory & Battle Abbey",
                         "lessonIndex": 12,
                         "stageIndex": 1,
                         "searchTerm": "2027 Battle of Hastings",
                         "gloss": "Connects Sussex terrain and combined-arms warfare straight to Norman victory and Battle Abbey’s foundation."
                       }
-                    ]
+                    ],
+                    "tag": "Q4 Site Study"
                   },
                   {
                     "id": "kt4_1_lenses_hastings_tower_c3",
@@ -2425,7 +2487,7 @@
                       {
                         "id": "kt4_1_lenses_hastings_tower_c3_t1",
                         "tier": 5,
-                        "label": "Begun c1078 inside London’s Roman wall, the 27-metre Caen-stone keep fused fortress terror with palace majesty.",
+                        "label": "Begun c1078, 27m Caen-stone keep awed London",
                         "lessonIndex": 12,
                         "stageIndex": 2,
                         "searchTerm": "The White Tower",
@@ -2434,13 +2496,14 @@
                       {
                         "id": "kt4_1_lenses_hastings_tower_c3_t2",
                         "tier": 5,
-                        "label": "Showcases how thick walls, first-floor doors, and St John’s Chapel broadcast irreversible Norman rule over London.",
+                        "label": "Chapel & thick walls stamped Norman control",
                         "lessonIndex": 12,
                         "stageIndex": 2,
                         "searchTerm": "conquest",
                         "gloss": "Showcases how thick walls, first-floor doors, and St John’s Chapel broadcast irreversible Norman rule over London."
                       }
-                    ]
+                    ],
+                    "tag": "Q4 Site Study"
                   }
                 ]
               },
@@ -2467,7 +2530,7 @@
                       {
                         "id": "kt4_1_priory_q4_c1_t1",
                         "tier": 5,
-                        "label": "Built half a mile from Warenne’s Norfolk castle, Castle Acre’s ornate Cluniac priory paired feudal lordship with prayer.",
+                        "label": "Half-mile from castle, Warenne backed Cluniacs",
                         "lessonIndex": 12,
                         "stageIndex": 3,
                         "searchTerm": "Castle Acre Priory",
@@ -2476,18 +2539,19 @@
                       {
                         "id": "kt4_1_priory_q4_c1_t2",
                         "tier": 5,
-                        "label": "Links Barnack-stone Romanesque arcades, cloisters, and River Nar drainage straight to Cluniac reform and baronial piety.",
+                        "label": "Barnack arcades & drains proved Cluniac piety",
                         "lessonIndex": 12,
                         "stageIndex": 3,
                         "searchTerm": "monasticism",
                         "gloss": "Links Barnack-stone Romanesque arcades, cloisters, and River Nar drainage straight to Cluniac reform and baronial piety."
                       }
-                    ]
+                    ],
+                    "tag": "Q4 Site Study"
                   },
                   {
                     "id": "kt4_1_priory_q4_c2",
                     "tier": 4,
-                    "label": "Answering Paper 2B Question 4 & Launching the Studio",
+                    "label": "Paper 2B Question 4 Method & Site Evidence",
                     "dateChip": "Exam Mastery",
                     "lessonIndex": 12,
                     "stageIndex": 4,
@@ -2497,7 +2561,7 @@
                       {
                         "id": "kt4_1_priory_q4_c2_t1",
                         "tier": 5,
-                        "label": "High-scoring Q4 essays avoid tour-guide description by weighing three factors using site-specific physical evidence.",
+                        "label": "Q4 essays weigh 3 factors using site features",
                         "lessonIndex": 12,
                         "stageIndex": 4,
                         "searchTerm": "Paper 2B Question 4",
@@ -2506,13 +2570,14 @@
                       {
                         "id": "kt4_1_priory_q4_c2_t2",
                         "tier": 5,
-                        "label": "Unlocks full interactive tours, 3-phase battle maps, Feature Linkers, and 16-mark essay sandboxes below.",
+                        "label": "Interactive tours & 16-mark essay sandboxes",
                         "lessonIndex": 12,
                         "stageIndex": 4,
                         "searchTerm": "site-specific physical evidence",
                         "gloss": "Unlocks full interactive tours, 3-phase battle maps, Feature Linkers, and 16-mark essay sandboxes below."
                       }
-                    ]
+                    ],
+                    "tag": "Q4 Site Study"
                   }
                 ]
               }

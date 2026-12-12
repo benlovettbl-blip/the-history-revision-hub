@@ -27,24 +27,24 @@
         "lessonIndex": 0,
         "stageIndex": 0,
         "searchTerm": "Hastings",
-        "gloss": "undefined — 1. Anglo-Saxon government, economy and society: Monarchy & government; power of the English monarchy; Earldoms, local government & the legal system; Economy & social system; Towns & villages; influence of the Church | 2. The last years of Edward the Confessor and the succession crisis: Power & significance of house of Godwin; Harold Godwinson’s succession as Earl of Wessex; Harold Godwinson’s embassy to Normandy; reasons for the rising against Tostig & his exile; death of Edward the Confessor | 3. The rival claimants for the throne: Motives & claims of William of Normandy, Harald Hardrada & Edgar the Aethling; The Witan & the coronation & reign of Harold Godwinson; Causes & significance: outcome of the battles of Gate Fulford & Stamford Bridge | 4. The Norman invasion: The Battle of Hastings; Causes of William’s victory the leadership skills of Harold & William, Norman & English troops & tactics",
+        "gloss": "Key topic 1: Anglo-Saxon England and the Norman Conquest, 1060–66 — 1. Anglo-Saxon government, economy and society: Monarchy & government; power of the English monarchy; Earldoms, local government & the legal system; Economy & social system; Towns & villages; influence of the Church | 2. The last years of Edward the Confessor and the succession crisis: Power & significance of house of Godwin; Harold Godwinson’s succession as Earl of Wessex; Harold Godwinson’s embassy to Normandy; reasons for the rising against Tostig & his exile; death of Edward the Confessor | 3. The rival claimants for the throne: Motives & claims of William of Normandy, Harald Hardrada & Edgar the Aethling; The Witan & the coronation & reign of Harold Godwinson; Causes & significance: outcome of the battles of Gate Fulford & Stamford Bridge | 4. The Norman invasion: The Battle of Hastings; Causes of William’s victory the leadership skills of Harold & William, Norman & English troops & tactics",
         "children": [
           {
             "id": "kt1_1",
             "code": "1.1",
             "tier": 2,
-            "label": "1.1 1. Anglo-Saxon government",
+            "label": "1.1 Anglo-Saxon government & society",
             "dateChip": "c1060",
             "lessonIndex": 0,
             "stageIndex": 0,
             "searchTerm": "Witan",
-            "q2Chain": "Ranks of Anglo-Saxon → Power of the English → Earldoms & Local Shire",
+            "q2Chain": "Anglo-Saxon Society → Royal Power & Witan → Earldoms, Shires & Law",
             "gloss": "1. Anglo-Saxon government, economy and society: Monarchy & government; power of the English monarchy; Earldoms, local government & the legal system; Economy & social system; Towns & villages; influence of the Church",
             "children": [
               {
                 "id": "kt1_1_s1",
                 "tier": 3,
-                "label": "Ranks of Anglo-Saxon Society & Power of",
+                "label": "Anglo-Saxon Society & Royal Power",
                 "dateChip": "c1060",
                 "lessonIndex": 0,
                 "stageIndex": 0,
@@ -55,7 +55,7 @@
                     "id": "kt1_1_s1_c1",
                     "tier": 4,
                     "tag": "Feature",
-                    "label": "earls → thegns",
+                    "label": "Earls & thegns → ceorls & thralls",
                     "lessonIndex": 0,
                     "stageIndex": 0,
                     "searchTerm": "Anglo-Saxon society",
@@ -64,20 +64,20 @@
                       {
                         "id": "kt1_1_s1_c1_t1",
                         "tier": 5,
-                        "label": "earls: Five-Hide Land Threshold",
+                        "label": "Five hides let rich ceorls become thegns",
                         "lessonIndex": 0,
                         "stageIndex": 0,
                         "searchTerm": "Anglo-Saxon society",
-                        "gloss": "earls: Five-Hide Land Threshold"
+                        "gloss": "Five hides let rich ceorls become thegns"
                       },
                       {
                         "id": "kt1_1_s1_c1_t2",
                         "tier": 5,
-                        "label": "thegns: Bound two million people through",
+                        "label": "Lordship oaths & wergild bound all ranks",
                         "lessonIndex": 0,
                         "stageIndex": 0,
                         "searchTerm": "social system",
-                        "gloss": "thegns: Bound two million people through"
+                        "gloss": "Lordship oaths & wergild bound all ranks"
                       }
                     ]
                   },
@@ -94,20 +94,20 @@
                       {
                         "id": "kt1_1_s1_c2_t1",
                         "tier": 5,
-                        "label": "Edward the Confessor: Sealed Royal Writs &",
+                        "label": "Sealed writs & silver mints projected power",
                         "lessonIndex": 0,
                         "stageIndex": 1,
                         "searchTerm": "monarchy and government",
-                        "gloss": "Edward the Confessor: Sealed Royal Writs &"
+                        "gloss": "Sealed writs & silver mints projected power"
                       },
                       {
                         "id": "kt1_1_s1_c2_t2",
                         "tier": 5,
-                        "label": "Witan: Combined sacred kingship with",
+                        "label": "Witan advised sacred king on law & geld tax",
                         "lessonIndex": 0,
                         "stageIndex": 1,
                         "searchTerm": "Edward the Confessor",
-                        "gloss": "Witan: Combined sacred kingship with"
+                        "gloss": "Witan advised sacred king on law & geld tax"
                       }
                     ]
                   }
@@ -116,7 +116,7 @@
               {
                 "id": "kt1_1_s2",
                 "tier": 3,
-                "label": "Earldoms & Local Shire Government to",
+                "label": "Earldoms, Shire Courts, Law & Economy",
                 "dateChip": "c1060",
                 "lessonIndex": 0,
                 "stageIndex": 2,
@@ -127,7 +127,7 @@
                     "id": "kt1_1_s2_c1",
                     "tier": 4,
                     "tag": "Agree",
-                    "label": "earldoms → shire reeve",
+                    "label": "Earldoms → shire reeve governance",
                     "lessonIndex": 0,
                     "stageIndex": 2,
                     "searchTerm": "earldoms",
@@ -136,20 +136,20 @@
                       {
                         "id": "kt1_1_s2_c1_t1",
                         "tier": 5,
-                        "label": "earldoms: Third-Penny Court Share",
+                        "label": "Earls kept third-penny share of court fines",
                         "lessonIndex": 0,
                         "stageIndex": 2,
                         "searchTerm": "earldoms",
-                        "gloss": "earldoms: Third-Penny Court Share"
+                        "gloss": "Earls kept third-penny share of court fines"
                       },
                       {
                         "id": "kt1_1_s2_c1_t2",
                         "tier": 5,
-                        "label": "shire reeve: Divided England into shires",
+                        "label": "Shire reeves balanced earls across shires",
                         "lessonIndex": 0,
                         "stageIndex": 2,
                         "searchTerm": "local government",
-                        "gloss": "shire reeve: Divided England into shires"
+                        "gloss": "Shire reeves balanced earls across shires"
                       }
                     ]
                   },
@@ -157,7 +157,7 @@
                     "id": "kt1_1_s2_c2",
                     "tier": 4,
                     "tag": "Counter",
-                    "label": "Blood Feud, Wergild & Ordeals",
+                    "label": "Tithings, Wergild & Trials by Ordeal",
                     "lessonIndex": 0,
                     "stageIndex": 3,
                     "searchTerm": "legal system",
@@ -166,20 +166,20 @@
                       {
                         "id": "kt1_1_s2_c2_t1",
                         "tier": 5,
-                        "label": "tithings: Fixed Wergild Tariffs",
+                        "label": "Fixed wergild tariffs curbed blood feuds",
                         "lessonIndex": 0,
                         "stageIndex": 3,
                         "searchTerm": "legal system",
-                        "gloss": "tithings: Fixed Wergild Tariffs"
+                        "gloss": "Fixed wergild tariffs curbed blood feuds"
                       },
                       {
                         "id": "kt1_1_s2_c2_t2",
                         "tier": 5,
-                        "label": "hue and cry: Replaced endless kin vengeance",
+                        "label": "Tithings & hue and cry policed burhs",
                         "lessonIndex": 0,
                         "stageIndex": 3,
                         "searchTerm": "tithing",
-                        "gloss": "hue and cry: Replaced endless kin vengeance"
+                        "gloss": "Tithings & hue and cry policed burhs"
                       }
                     ]
                   },
@@ -196,20 +196,20 @@
                       {
                         "id": "kt1_1_s2_c3_t1",
                         "tier": 5,
-                        "label": "economy: Wool",
+                        "label": "Wool, grain & silver trade enriched England",
                         "lessonIndex": 0,
                         "stageIndex": 4,
                         "searchTerm": "economy",
-                        "gloss": "economy: Wool"
+                        "gloss": "Wool, grain & silver trade enriched England"
                       },
                       {
                         "id": "kt1_1_s2_c3_t2",
                         "tier": 5,
-                        "label": "towns and villages: Made late Anglo-Saxon",
+                        "label": "England’s wealth tempted foreign conquerors",
                         "lessonIndex": 0,
                         "stageIndex": 4,
                         "searchTerm": "burhs",
-                        "gloss": "towns and villages: Made late Anglo-Saxon"
+                        "gloss": "England’s wealth tempted foreign conquerors"
                       }
                     ]
                   }
@@ -221,18 +221,18 @@
             "id": "kt1_2",
             "code": "1.2",
             "tier": 2,
-            "label": "1.2 2. The last years of Edward the",
+            "label": "1.2 Edward’s last years & crisis",
             "dateChip": "1053–5 Jan 1066",
             "lessonIndex": 1,
             "stageIndex": 0,
             "searchTerm": "House of Godwin",
-            "q2Chain": "Power of the House of → Harold’s Embassy to → Breton Campaign & Sacred",
+            "q2Chain": "House of Godwin → Harold’s Normandy Embassy → Tostig’s Exile & Succession",
             "gloss": "2. The last years of Edward the Confessor and the succession crisis: Power & significance of house of Godwin; Harold Godwinson’s succession as Earl of Wessex; Harold Godwinson’s embassy to Normandy; reasons for the rising against Tostig & his exile; death of Edward the Confessor",
             "children": [
               {
                 "id": "kt1_2_s1",
                 "tier": 3,
-                "label": "Power of the House of Godwin & Harold’s",
+                "label": "House of Godwin & Normandy Embassy",
                 "dateChip": "1053–1063",
                 "lessonIndex": 1,
                 "stageIndex": 0,
@@ -252,20 +252,20 @@
                       {
                         "id": "kt1_2_s1_c1_t1",
                         "tier": 5,
-                        "label": "House of Godwin: £7",
+                        "label": "Godwin lands (£7,500) beat Crown’s £6,000",
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "searchTerm": "House of Godwin",
-                        "gloss": "House of Godwin: £7"
+                        "gloss": "Godwin lands (£7,500) beat Crown’s £6,000"
                       },
                       {
                         "id": "kt1_2_s1_c1_t2",
                         "tier": 5,
-                        "label": "Earl of Wessex: Gave one noble family",
+                        "label": "Godwins held every earldom except Mercia",
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "searchTerm": "Harold Godwinson",
-                        "gloss": "Earl of Wessex: Gave one noble family"
+                        "gloss": "Godwins held every earldom except Mercia"
                       }
                     ]
                   },
@@ -273,7 +273,7 @@
                     "id": "kt1_2_s1_c2",
                     "tier": 4,
                     "tag": "Agree",
-                    "label": "Harold’s Embassy to Normandy",
+                    "label": "Harold’s Embassy to Normandy (1064)",
                     "lessonIndex": 1,
                     "stageIndex": 1,
                     "searchTerm": "Harold Godwinson",
@@ -282,20 +282,20 @@
                       {
                         "id": "kt1_2_s1_c2_t1",
                         "tier": 5,
-                        "label": "embassy to Normandy: Channel Storm Landing",
+                        "label": "Storm blew Harold ashore into Ponthieu",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "Harold Godwinson",
-                        "gloss": "embassy to Normandy: Channel Storm Landing"
+                        "gloss": "Storm blew Harold ashore into Ponthieu"
                       },
                       {
                         "id": "kt1_2_s1_c2_t2",
                         "tier": 5,
-                        "label": "Ponthieu: Placed Harold under personal",
+                        "label": "William rescued Harold, creating obligation",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "embassy to Normandy",
-                        "gloss": "Ponthieu: Placed Harold under personal"
+                        "gloss": "William rescued Harold, creating obligation"
                       }
                     ]
                   }
@@ -304,7 +304,7 @@
               {
                 "id": "kt1_2_s2",
                 "tier": 3,
-                "label": "Breton Campaign & Sacred Oath to Death",
+                "label": "Bayeux Oath, Tostig’s Exile & 1066 Crisis",
                 "dateChip": "1064",
                 "lessonIndex": 1,
                 "stageIndex": 2,
@@ -315,7 +315,7 @@
                     "id": "kt1_2_s2_c1",
                     "tier": 4,
                     "tag": "Counter",
-                    "label": "Dinan → Bayeux relics",
+                    "label": "Breton campaign → Bayeux relic oath",
                     "lessonIndex": 1,
                     "stageIndex": 2,
                     "searchTerm": "Dinan",
@@ -324,20 +324,20 @@
                       {
                         "id": "kt1_2_s2_c1_t1",
                         "tier": 5,
-                        "label": "Dinan: Oath on Two Reliquaries",
+                        "label": "Harold swore on relics at Bayeux (1064)",
                         "lessonIndex": 1,
                         "stageIndex": 2,
                         "searchTerm": "Dinan",
-                        "gloss": "Dinan: Oath on Two Reliquaries"
+                        "gloss": "Harold swore on relics at Bayeux (1064)"
                       },
                       {
                         "id": "kt1_2_s2_c1_t2",
                         "tier": 5,
-                        "label": "Bayeux relics: Allowed William to brand",
+                        "label": "William branded Harold a papal oath-breaker",
                         "lessonIndex": 1,
                         "stageIndex": 2,
                         "searchTerm": "Bayeux",
-                        "gloss": "Bayeux relics: Allowed William to brand"
+                        "gloss": "William branded Harold a papal oath-breaker"
                       }
                     ]
                   },
@@ -345,7 +345,7 @@
                     "id": "kt1_2_s2_c2",
                     "tier": 4,
                     "tag": "Feature",
-                    "label": "Rising Against Tostig & Exile",
+                    "label": "Rising Against Tostig & Exile (1065)",
                     "lessonIndex": 1,
                     "stageIndex": 3,
                     "searchTerm": "rising against Tostig",
@@ -354,20 +354,20 @@
                       {
                         "id": "kt1_2_s2_c2_t1",
                         "tier": 5,
-                        "label": "rising against Tostig: Heavy Geld & Noble",
+                        "label": "High geld & murders sparked northern revolt",
                         "lessonIndex": 1,
                         "stageIndex": 3,
                         "searchTerm": "rising against Tostig",
-                        "gloss": "rising against Tostig: Heavy Geld & Noble"
+                        "gloss": "High geld & murders sparked northern revolt"
                       },
                       {
                         "id": "kt1_2_s2_c2_t2",
                         "tier": 5,
-                        "label": "Morcar: Turned Harold’s own brother into a",
+                        "label": "Exiled Tostig sought fleets in Norway",
                         "lessonIndex": 1,
                         "stageIndex": 3,
                         "searchTerm": "Morcar",
-                        "gloss": "Morcar: Turned Harold’s own brother into a"
+                        "gloss": "Exiled Tostig sought fleets in Norway"
                       }
                     ]
                   },
@@ -384,20 +384,20 @@
                       {
                         "id": "kt1_2_s2_c3_t1",
                         "tier": 5,
-                        "label": "5 January 1066: Childless Deathbed Bequest",
+                        "label": "Edward died childless on 5 January 1066",
                         "lessonIndex": 1,
                         "stageIndex": 4,
                         "searchTerm": "death of Edward the Confessor",
-                        "gloss": "5 January 1066: Childless Deathbed Bequest"
+                        "gloss": "Edward died childless on 5 January 1066"
                       },
                       {
                         "id": "kt1_2_s2_c3_t2",
                         "tier": 5,
-                        "label": "death of Edward the Confessor: Following",
+                        "label": "Dying Edward bypassed Edgar for Harold",
                         "lessonIndex": 1,
                         "stageIndex": 4,
                         "searchTerm": "5 January 1066",
-                        "gloss": "death of Edward the Confessor: Following"
+                        "gloss": "Dying Edward bypassed Edgar for Harold"
                       }
                     ]
                   }
@@ -409,18 +409,18 @@
             "id": "kt1_3",
             "code": "1.3",
             "tier": 2,
-            "label": "1.3 3. The rival claimants for the",
+            "label": "1.3 Rival claimants for the throne",
             "dateChip": "Jan–25 Sept 1066",
             "lessonIndex": 2,
             "stageIndex": 0,
             "searchTerm": "Rival claimants",
-            "q2Chain": "Four Rival Claimants in → Coronation & Southern → Battle of Gate Fulford",
+            "q2Chain": "Four Rival Claimants → Harold’s Coronation → Fulford & Stamford Bridge",
             "gloss": "3. The rival claimants for the throne: Motives & claims of William of Normandy, Harald Hardrada & Edgar the Aethling; The Witan & the coronation & reign of Harold Godwinson; Causes & significance: outcome of the battles of Gate Fulford & Stamford Bridge",
             "children": [
               {
                 "id": "kt1_3_s1",
                 "tier": 3,
-                "label": "Four Rival Claimants in 1066 &",
+                "label": "Four Rival Claimants & Harold’s Reign",
                 "dateChip": "JAN 1066",
                 "lessonIndex": 2,
                 "stageIndex": 0,
@@ -431,7 +431,7 @@
                     "id": "kt1_3_s1_c1",
                     "tier": 4,
                     "tag": "Agree",
-                    "label": "rival claimants → Edgar Aethling",
+                    "label": "Rival claimants → Edgar Aethling",
                     "lessonIndex": 2,
                     "stageIndex": 0,
                     "searchTerm": "motives",
@@ -440,20 +440,20 @@
                       {
                         "id": "kt1_3_s1_c1_t1",
                         "tier": 5,
-                        "label": "rival claimants: Four Competing Claims",
+                        "label": "Four claims clashed: blood, oath, pact, Witan",
                         "lessonIndex": 2,
                         "stageIndex": 0,
                         "searchTerm": "motives",
-                        "gloss": "rival claimants: Four Competing Claims"
+                        "gloss": "Four claims clashed: blood, oath, pact, Witan"
                       },
                       {
                         "id": "kt1_3_s1_c1_t2",
                         "tier": 5,
-                        "label": "Edgar Aethling: Ensured that whoever took",
+                        "label": "Twin invasions loomed across sea and Channel",
                         "lessonIndex": 2,
                         "stageIndex": 0,
                         "searchTerm": "rival claimants",
-                        "gloss": "Edgar Aethling: Ensured that whoever took"
+                        "gloss": "Twin invasions loomed across sea and Channel"
                       }
                     ]
                   },
@@ -461,7 +461,7 @@
                     "id": "kt1_3_s1_c2",
                     "tier": 4,
                     "tag": "Counter",
-                    "label": "Coronation & Southern Watch",
+                    "label": "Coronation & Southern Watch (1066)",
                     "lessonIndex": 2,
                     "stageIndex": 1,
                     "searchTerm": "Harold Godwinson",
@@ -470,20 +470,20 @@
                       {
                         "id": "kt1_3_s1_c2_t1",
                         "tier": 5,
-                        "label": "coronation: 8 September Supply Exhaustion",
+                        "label": "Fyrd supplies ran out on 8 September 1066",
                         "lessonIndex": 2,
                         "stageIndex": 1,
                         "searchTerm": "Harold Godwinson",
-                        "gloss": "coronation: 8 September Supply Exhaustion"
+                        "gloss": "Fyrd supplies ran out on 8 September 1066"
                       },
                       {
                         "id": "kt1_3_s1_c2_t2",
                         "tier": 5,
-                        "label": "reign as king: Left the Sussex coast",
+                        "label": "South coast lay open as Channel winds turned",
                         "lessonIndex": 2,
                         "stageIndex": 1,
                         "searchTerm": "coronation",
-                        "gloss": "reign as king: Left the Sussex coast"
+                        "gloss": "South coast lay open as Channel winds turned"
                       }
                     ]
                   }
@@ -492,7 +492,7 @@
               {
                 "id": "kt1_3_s2",
                 "tier": 3,
-                "label": "Battle of Gate Fulford to Significance",
+                "label": "Battles of Gate Fulford & Stamford Bridge",
                 "dateChip": "20 SEPT 1066",
                 "lessonIndex": 2,
                 "stageIndex": 2,
@@ -512,20 +512,20 @@
                       {
                         "id": "kt1_3_s2_c1_t1",
                         "tier": 5,
-                        "label": "Gate Fulford: Open-Field Marsh Trap",
+                        "label": "Marsh & River Ouse trapped Edwin and Morcar",
                         "lessonIndex": 2,
                         "stageIndex": 2,
                         "searchTerm": "Edwin and Morcar",
-                        "gloss": "Gate Fulford: Open-Field Marsh Trap"
+                        "gloss": "Marsh & River Ouse trapped Edwin and Morcar"
                       },
                       {
                         "id": "kt1_3_s2_c1_t2",
                         "tier": 5,
-                        "label": "20 September 1066: Forced York to surrender",
+                        "label": "York gave hostages; Harold marched 185 miles",
                         "lessonIndex": 2,
                         "stageIndex": 2,
                         "searchTerm": "Gate Fulford",
-                        "gloss": "20 September 1066: Forced York to surrender"
+                        "gloss": "York gave hostages; Harold marched 185 miles"
                       }
                     ]
                   },
@@ -533,7 +533,7 @@
                     "id": "kt1_3_s2_c2",
                     "tier": 4,
                     "tag": "Why",
-                    "label": "Battle of Stamford Bridge",
+                    "label": "Battle of Stamford Bridge (25 Sept)",
                     "lessonIndex": 2,
                     "stageIndex": 3,
                     "searchTerm": "Stamford Bridge",
@@ -542,20 +542,20 @@
                       {
                         "id": "kt1_3_s2_c2_t1",
                         "tier": 5,
-                        "label": "Stamford Bridge: 185-Mile Five-Day March",
+                        "label": "5-day march caught Vikings without armour",
                         "lessonIndex": 2,
                         "stageIndex": 3,
                         "searchTerm": "Stamford Bridge",
-                        "gloss": "Stamford Bridge: 185-Mile Five-Day March"
+                        "gloss": "5-day march caught Vikings without armour"
                       },
                       {
                         "id": "kt1_3_s2_c2_t2",
                         "tier": 5,
-                        "label": "25 September 1066: Ended the Scandinavian",
+                        "label": "Hardrada & Tostig died, ending Viking threat",
                         "lessonIndex": 2,
                         "stageIndex": 3,
                         "searchTerm": "25 September 1066",
-                        "gloss": "25 September 1066: Ended the Scandinavian"
+                        "gloss": "Hardrada & Tostig died, ending Viking threat"
                       }
                     ]
                   },
@@ -572,20 +572,20 @@
                       {
                         "id": "kt1_3_s2_c3_t1",
                         "tier": 5,
-                        "label": "significance: 27 September Channel Wind",
+                        "label": "27 Sept wind landed William unopposed",
                         "lessonIndex": 2,
                         "stageIndex": 4,
                         "searchTerm": "significance",
-                        "gloss": "significance: 27 September Channel Wind"
+                        "gloss": "27 Sept wind landed William unopposed"
                       },
                       {
                         "id": "kt1_3_s2_c3_t2",
                         "tier": 5,
-                        "label": "housecarls: Turned Harold’s greatest",
+                        "label": "Depleted housecarls left Harold weakened",
                         "lessonIndex": 2,
                         "stageIndex": 4,
                         "searchTerm": "Pevensey Bay",
-                        "gloss": "housecarls: Turned Harold’s greatest"
+                        "gloss": "Depleted housecarls left Harold weakened"
                       }
                     ]
                   }
@@ -597,18 +597,18 @@
             "id": "kt1_4",
             "code": "1.4",
             "tier": 2,
-            "label": "1.4 4. The Norman invasion",
+            "label": "1.4 The Norman invasion",
             "dateChip": "28 Sept–Dec 1066",
             "lessonIndex": 3,
             "stageIndex": 0,
             "searchTerm": "Senlac Hill",
-            "q2Chain": "Pevensey Raids & Harold’ → Norman and English Troop → Breton Panic & William",
+            "q2Chain": "Pevensey & Senlac Ridge → Feigned Retreats & Hastings → March on London",
             "gloss": "4. The Norman invasion: The Battle of Hastings; Causes of William’s victory the leadership skills of Harold & William, Norman & English troops & tactics",
             "children": [
               {
                 "id": "kt1_4_s1",
                 "tier": 3,
-                "label": "Pevensey Raids & Harold’s Rush & Norman",
+                "label": "Pevensey Raids & Senlac Shield Wall",
                 "dateChip": "28 SEPT–13 OCT 1066",
                 "lessonIndex": 3,
                 "stageIndex": 0,
@@ -619,7 +619,7 @@
                     "id": "kt1_4_s1_c1",
                     "tier": 4,
                     "tag": "Counter",
-                    "label": "Pevensey → Hastings castle",
+                    "label": "Pevensey → Hastings castle raids",
                     "lessonIndex": 3,
                     "stageIndex": 0,
                     "searchTerm": "Pevensey",
@@ -628,20 +628,20 @@
                       {
                         "id": "kt1_4_s1_c1_t1",
                         "tier": 5,
-                        "label": "Pevensey: Burning Wessex Villages",
+                        "label": "Burning Wessex lured Harold out of London",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "Pevensey",
-                        "gloss": "Pevensey: Burning Wessex Villages"
+                        "gloss": "Burning Wessex lured Harold out of London"
                       },
                       {
                         "id": "kt1_4_s1_c1_t2",
                         "tier": 5,
-                        "label": "Hastings castle: Brought an under-strength",
+                        "label": "Rushed English lacked archers and full levies",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "Gyrth",
-                        "gloss": "Hastings castle: Brought an under-strength"
+                        "gloss": "Rushed English lacked archers and full levies"
                       }
                     ]
                   },
@@ -649,7 +649,7 @@
                     "id": "kt1_4_s1_c2",
                     "tier": 4,
                     "tag": "Feature",
-                    "label": "Norman and English Troops on Senlac",
+                    "label": "Norman & English Troops on Senlac",
                     "lessonIndex": 3,
                     "stageIndex": 1,
                     "searchTerm": "14 October 1066",
@@ -658,20 +658,20 @@
                       {
                         "id": "kt1_4_s1_c2_t1",
                         "tier": 5,
-                        "label": "Norman and English troops: Uphill Senlac",
+                        "label": "Uphill Senlac ridge blunted Norman cavalry",
                         "lessonIndex": 3,
                         "stageIndex": 1,
                         "searchTerm": "14 October 1066",
-                        "gloss": "Norman and English troops: Uphill Senlac"
+                        "gloss": "Uphill Senlac ridge blunted Norman cavalry"
                       },
                       {
                         "id": "kt1_4_s1_c2_t2",
                         "tier": 5,
-                        "label": "shield wall: Created a gruelling morning",
+                        "label": "Axe-armed shield wall held firm all morning",
                         "lessonIndex": 3,
                         "stageIndex": 1,
                         "searchTerm": "Battle of Hastings",
-                        "gloss": "shield wall: Created a gruelling morning"
+                        "gloss": "Axe-armed shield wall held firm all morning"
                       }
                     ]
                   }
@@ -680,7 +680,7 @@
               {
                 "id": "kt1_4_s2",
                 "tier": 3,
-                "label": "Breton Panic & William Unmasked to The",
+                "label": "Hastings Victory & the March on London",
                 "dateChip": "14 OCT 1066 • NOON",
                 "lessonIndex": 3,
                 "stageIndex": 2,
@@ -691,7 +691,7 @@
                     "id": "kt1_4_s2_c1",
                     "tier": 4,
                     "tag": "Why",
-                    "label": "Breton rout → helmet lifted",
+                    "label": "Breton rout → William lifts helmet",
                     "lessonIndex": 3,
                     "stageIndex": 2,
                     "searchTerm": "Senlac Hill",
@@ -700,20 +700,20 @@
                       {
                         "id": "kt1_4_s2_c1_t1",
                         "tier": 5,
-                        "label": "Breton rout: Rumour of William’s Death",
+                        "label": "William unmasked to stop death-rumour panic",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "Senlac Hill",
-                        "gloss": "Breton rout: Rumour of William’s Death"
+                        "gloss": "William unmasked to stop death-rumour panic"
                       },
                       {
                         "id": "kt1_4_s2_c1_t2",
                         "tier": 5,
-                        "label": "helmet lifted: Revealed the fatal weakness",
+                        "label": "Chasing English fyrd broke shield-wall order",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "Breton",
-                        "gloss": "helmet lifted: Revealed the fatal weakness"
+                        "gloss": "Chasing English fyrd broke shield-wall order"
                       }
                     ]
                   },
@@ -730,20 +730,20 @@
                       {
                         "id": "kt1_4_s2_c2_t1",
                         "tier": 5,
-                        "label": "leadership skills: Deliberate Feigned",
+                        "label": "Feigned retreats & arrows thinned the line",
                         "lessonIndex": 3,
                         "stageIndex": 3,
                         "searchTerm": "leadership skills",
-                        "gloss": "leadership skills: Deliberate Feigned"
+                        "gloss": "Feigned retreats & arrows thinned the line"
                       },
                       {
                         "id": "kt1_4_s2_c2_t2",
                         "tier": 5,
-                        "label": "tactics: Combined cavalry mobility",
+                        "label": "Harold & brothers fell; army broke at dusk",
                         "lessonIndex": 3,
                         "stageIndex": 3,
                         "searchTerm": "tactics",
-                        "gloss": "tactics: Combined cavalry mobility"
+                        "gloss": "Harold & brothers fell; army broke at dusk"
                       }
                     ]
                   },
@@ -751,7 +751,7 @@
                     "id": "kt1_4_s2_c3",
                     "tier": 4,
                     "tag": "Counter",
-                    "label": "The March on London",
+                    "label": "The Scorched March on London",
                     "lessonIndex": 3,
                     "stageIndex": 4,
                     "searchTerm": "Witan",
@@ -760,20 +760,20 @@
                       {
                         "id": "kt1_4_s2_c3_t1",
                         "tier": 5,
-                        "label": "March on London: Scorched-Earth Encirclement",
+                        "label": "Scorched loop cut London’s food and allies",
                         "lessonIndex": 3,
                         "stageIndex": 4,
                         "searchTerm": "Witan",
-                        "gloss": "March on London: Scorched-Earth Encirclement"
+                        "gloss": "Scorched loop cut London’s food and allies"
                       },
                       {
                         "id": "kt1_4_s2_c3_t2",
                         "tier": 5,
-                        "label": "Dover: Through the March on London via Dover",
+                        "label": "Witan submitted to William at Berkhamsted",
                         "lessonIndex": 3,
                         "stageIndex": 4,
                         "searchTerm": "Edgar Aethling",
-                        "gloss": "Dover: Through the March on London via Dover"
+                        "gloss": "Witan submitted to William at Berkhamsted"
                       }
                     ]
                   }
@@ -794,24 +794,24 @@
         "lessonIndex": 4,
         "stageIndex": 0,
         "searchTerm": "Castles",
-        "gloss": "undefined — 1. Establishing control: Submission of the earls, 1066; Rewarding followers & establishing control on the borderlands through the use of earls; The Marcher earldoms; Causes of building of castles; their key features & importance | 2. Anglo-Saxon resistance, 1068–71: Causes & outcomes of Anglo-Saxon resistance: the revolt of Earls Edwin & Morcar 1068; Edgar the Aethling & the rebellions in the North 1069; Hereward the Wake & rebellion at Ely 1070–71  | 3. The legacy of resistance to 1087: Reasons for & features of Harrying of the North 1069–70; Its immediate & long-term impact, 1069–87; Changes in landownership from Anglo-Saxon to Norman, 1066–87 | 4. Revolt of the Earls, 1075: Causes of & features of the revolt; Defeat of the revolt & its effects",
+        "gloss": "Key topic 2: William I in power: securing the kingdom, 1066–87 — 1. Establishing control: Submission of the earls, 1066; Rewarding followers & establishing control on the borderlands through the use of earls; The Marcher earldoms; Causes of building of castles; their key features & importance | 2. Anglo-Saxon resistance, 1068–71: Causes & outcomes of Anglo-Saxon resistance: the revolt of Earls Edwin & Morcar 1068; Edgar the Aethling & the rebellions in the North 1069; Hereward the Wake & rebellion at Ely 1070–71  | 3. The legacy of resistance to 1087: Reasons for & features of Harrying of the North 1069–70; Its immediate & long-term impact, 1069–87; Changes in landownership from Anglo-Saxon to Norman, 1066–87 | 4. Revolt of the Earls, 1075: Causes of & features of the revolt; Defeat of the revolt & its effects",
         "children": [
           {
             "id": "kt2_1",
             "code": "2.1",
             "tier": 2,
-            "label": "2.1 1. Establishing control",
+            "label": "2.1 Establishing control",
             "dateChip": "Dec 1066–1068",
             "lessonIndex": 4,
             "stageIndex": 0,
             "searchTerm": "Berkhamsted",
-            "q2Chain": "Submission of the Earls → Rewarding Followers & → Marcher Earldoms on the",
+            "q2Chain": "Submission of the Earls → Rewarding Followers → Marcher Earls & Castles",
             "gloss": "1. Establishing control: Submission of the earls, 1066; Rewarding followers & establishing control on the borderlands through the use of earls; The Marcher earldoms; Causes of building of castles; their key features & importance",
             "children": [
               {
                 "id": "kt2_1_s1",
                 "tier": 3,
-                "label": "Submission of the Earls & Coronation &",
+                "label": "Berkhamsted Submission & Rewarding Allies",
                 "dateChip": "DEC 1066",
                 "lessonIndex": 4,
                 "stageIndex": 0,
@@ -822,7 +822,7 @@
                     "id": "kt2_1_s1_c1",
                     "tier": 4,
                     "tag": "Feature",
-                    "label": "submission of the earls → Berkhamsted",
+                    "label": "Submission of earls → Berkhamsted",
                     "lessonIndex": 4,
                     "stageIndex": 0,
                     "searchTerm": "submission of the earls",
@@ -831,20 +831,20 @@
                       {
                         "id": "kt2_1_s1_c1_t1",
                         "tier": 5,
-                        "label": "submission of the earls: Royal Treasury",
+                        "label": "Treasury loss & scorched ring split London",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "submission of the earls",
-                        "gloss": "submission of the earls: Royal Treasury"
+                        "gloss": "Treasury loss & scorched ring split London"
                       },
                       {
                         "id": "kt2_1_s1_c1_t2",
                         "tier": 5,
-                        "label": "Berkhamsted: Gave William sacred royal",
+                        "label": "Christmas coronation bound earls to William",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "Berkhamsted",
-                        "gloss": "Berkhamsted: Gave William sacred royal"
+                        "gloss": "Christmas coronation bound earls to William"
                       }
                     ]
                   },
@@ -861,20 +861,20 @@
                       {
                         "id": "kt2_1_s1_c2_t1",
                         "tier": 5,
-                        "label": "rewarding followers: Confiscated Godwin",
+                        "label": "Godwin lands & heavy geld paid mercenaries",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "rewarding followers",
-                        "gloss": "rewarding followers: Confiscated Godwin"
+                        "gloss": "Godwin lands & heavy geld paid mercenaries"
                       },
                       {
                         "id": "kt2_1_s1_c2_t2",
                         "tier": 5,
-                        "label": "geld tax: Paid off foreign mercenaries and",
+                        "label": "English earls paraded as hostages in Normandy",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "geld tax",
-                        "gloss": "geld tax: Paid off foreign mercenaries and"
+                        "gloss": "English earls paraded as hostages in Normandy"
                       }
                     ]
                   }
@@ -883,7 +883,7 @@
               {
                 "id": "kt2_1_s2",
                 "tier": 3,
-                "label": "Marcher Earldoms on the Borderlands to",
+                "label": "Marcher Earldoms & Norman Castles",
                 "dateChip": "1067–1071",
                 "lessonIndex": 4,
                 "stageIndex": 2,
@@ -894,7 +894,7 @@
                     "id": "kt2_1_s2_c1",
                     "tier": 4,
                     "tag": "Agree",
-                    "label": "establishing control → borderlands",
+                    "label": "Establishing control → borderlands",
                     "lessonIndex": 4,
                     "stageIndex": 2,
                     "searchTerm": "establishing control",
@@ -903,20 +903,20 @@
                       {
                         "id": "kt2_1_s2_c1_t1",
                         "tier": 5,
-                        "label": "establishing control: Welsh Border Raids &",
+                        "label": "Welsh raids & Eadric demanded frontier earls",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "establishing control",
-                        "gloss": "establishing control: Welsh Border Raids &"
+                        "gloss": "Welsh raids & Eadric demanded frontier earls"
                       },
                       {
                         "id": "kt2_1_s2_c1_t2",
                         "tier": 5,
-                        "label": "borderlands: Turned the turbulent Welsh",
+                        "label": "Three Marcher earldoms formed armed buffer",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "borderlands",
-                        "gloss": "borderlands: Turned the turbulent Welsh"
+                        "gloss": "Three Marcher earldoms formed armed buffer"
                       }
                     ]
                   },
@@ -933,20 +933,20 @@
                       {
                         "id": "kt2_1_s2_c2_t1",
                         "tier": 5,
-                        "label": "building of castles: Earth Mound & Timber",
+                        "label": "Earth mound & timber tower rose in weeks",
                         "lessonIndex": 4,
                         "stageIndex": 3,
                         "searchTerm": "building of castles",
-                        "gloss": "building of castles: Earth Mound & Timber"
+                        "gloss": "Earth mound & timber tower rose in weeks"
                       },
                       {
                         "id": "kt2_1_s2_c2_t2",
                         "tier": 5,
-                        "label": "key features: Enabled a tiny minority of",
+                        "label": "Under 10,000 Normans controlled two million",
                         "lessonIndex": 4,
                         "stageIndex": 3,
                         "searchTerm": "motte-and-bailey",
-                        "gloss": "key features: Enabled a tiny minority of"
+                        "gloss": "Under 10,000 Normans controlled two million"
                       }
                     ]
                   },
@@ -963,20 +963,20 @@
                       {
                         "id": "kt2_1_s2_c3_t1",
                         "tier": 5,
-                        "label": "importance: Demolished Town Houses &",
+                        "label": "Demolished town homes for cavalry sorties",
                         "lessonIndex": 4,
                         "stageIndex": 4,
                         "searchTerm": "importance",
-                        "gloss": "importance: Demolished Town Houses &"
+                        "gloss": "Demolished town homes for cavalry sorties"
                       },
                       {
                         "id": "kt2_1_s2_c3_t2",
                         "tier": 5,
-                        "label": "burhs: Replaced communal Anglo-Saxon",
+                        "label": "Private castles replaced public Saxon burhs",
                         "lessonIndex": 4,
                         "stageIndex": 4,
                         "searchTerm": "burhs",
-                        "gloss": "burhs: Replaced communal Anglo-Saxon"
+                        "gloss": "Private castles replaced public Saxon burhs"
                       }
                     ]
                   }
@@ -988,18 +988,18 @@
             "id": "kt2_2",
             "code": "2.2",
             "tier": 2,
-            "label": "2.2 2. Anglo-Saxon resistance, 1068–71",
+            "label": "2.2 Anglo-Saxon resistance, 1068–71",
             "dateChip": "1068–1071",
             "lessonIndex": 5,
             "stageIndex": 0,
             "searchTerm": "Rougemont Castle",
-            "q2Chain": "Gytha & the Siege of → Revolt of Earls Edwin → Edgar Aethling & Norther",
+            "q2Chain": "Siege of Exeter (1068) → Edwin & Morcar Revolt → York (1069) & Ely (1071)",
             "gloss": "2. Anglo-Saxon resistance, 1068–71: Causes & outcomes of Anglo-Saxon resistance: the revolt of Earls Edwin & Morcar 1068; Edgar the Aethling & the rebellions in the North 1069; Hereward the Wake & rebellion at Ely 1070–71 ",
             "children": [
               {
                 "id": "kt2_2_s1",
                 "tier": 3,
-                "label": "Gytha & the Siege of Exeter & Revolt of",
+                "label": "Siege of Exeter & Revolt of Edwin/Morcar",
                 "dateChip": "EARLY 1068",
                 "lessonIndex": 5,
                 "stageIndex": 0,
@@ -1019,20 +1019,20 @@
                       {
                         "id": "kt2_2_s1_c1_t1",
                         "tier": 5,
-                        "label": "Anglo-Saxon resistance: Heavy Geld Demand &",
+                        "label": "Heavy geld & grief united Exeter behind Gytha",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "Anglo-Saxon resistance",
-                        "gloss": "Anglo-Saxon resistance: Heavy Geld Demand &"
+                        "gloss": "Heavy geld & grief united Exeter behind Gytha"
                       },
                       {
                         "id": "kt2_2_s1_c1_t2",
                         "tier": 5,
-                        "label": "Gytha: Showed William combined terrifying",
+                        "label": "William used mercy after 18-day siege & castle",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "1068",
-                        "gloss": "Gytha: Showed William combined terrifying"
+                        "gloss": "William used mercy after 18-day siege & castle"
                       }
                     ]
                   },
@@ -1040,7 +1040,7 @@
                     "id": "kt2_2_s1_c2",
                     "tier": 4,
                     "tag": "Agree",
-                    "label": "Revolt of Earls Edwin and Morcar",
+                    "label": "Revolt of Earls Edwin and Morcar (1068)",
                     "lessonIndex": 5,
                     "stageIndex": 1,
                     "searchTerm": "Edwin and Morcar",
@@ -1049,20 +1049,20 @@
                       {
                         "id": "kt2_2_s1_c2_t1",
                         "tier": 5,
-                        "label": "revolt of Earls Edwin and Morcar: Shrinking",
+                        "label": "Lost lands & broken marriage sparked revolt",
                         "lessonIndex": 5,
                         "stageIndex": 1,
                         "searchTerm": "Edwin and Morcar",
-                        "gloss": "revolt of Earls Edwin and Morcar: Shrinking"
+                        "gloss": "Lost lands & broken marriage sparked revolt"
                       },
                       {
                         "id": "kt2_2_s1_c2_t2",
                         "tier": 5,
-                        "label": "Warwick: Proved rapid royal castle-building",
+                        "label": "Rapid Warwick castle march ended revolt early",
                         "lessonIndex": 5,
                         "stageIndex": 1,
                         "searchTerm": "1068",
-                        "gloss": "Warwick: Proved rapid royal castle-building"
+                        "gloss": "Rapid Warwick castle march ended revolt early"
                       }
                     ]
                   }
@@ -1071,7 +1071,7 @@
               {
                 "id": "kt2_2_s2",
                 "tier": 3,
-                "label": "Edgar Aethling & Northern Rebellions to",
+                "label": "Northern Rebellions (1069) & Ely (1070–71)",
                 "dateChip": "JAN–SEPT 1069",
                 "lessonIndex": 5,
                 "stageIndex": 2,
@@ -1091,20 +1091,20 @@
                       {
                         "id": "kt2_2_s2_c1_t1",
                         "tier": 5,
-                        "label": "Edgar Aethling: Robert Cumin’s Plunder at",
+                        "label": "Durham slaughter & 240 Danish ships lit North",
                         "lessonIndex": 5,
                         "stageIndex": 2,
                         "searchTerm": "rebellions in the North",
-                        "gloss": "Edgar Aethling: Robert Cumin’s Plunder at"
+                        "gloss": "Durham slaughter & 240 Danish ships lit North"
                       },
                       {
                         "id": "kt2_2_s2_c1_t2",
                         "tier": 5,
-                        "label": "rebellions in the North: United legitimate",
+                        "label": "Edgar Aethling & Danes stormed York castles",
                         "lessonIndex": 5,
                         "stageIndex": 2,
                         "searchTerm": "1069",
-                        "gloss": "rebellions in the North: United legitimate"
+                        "gloss": "Edgar Aethling & Danes stormed York castles"
                       }
                     ]
                   },
@@ -1121,20 +1121,20 @@
                       {
                         "id": "kt2_2_s2_c2_t1",
                         "tier": 5,
-                        "label": "Hereward the Wake: Expropriated",
+                        "label": "Lost lands & Abbot Turold sparked Ely stand",
                         "lessonIndex": 5,
                         "stageIndex": 3,
                         "searchTerm": "Hereward the Wake",
-                        "gloss": "Hereward the Wake: Expropriated"
+                        "gloss": "Lost lands & Abbot Turold sparked Ely stand"
                       },
                       {
                         "id": "kt2_2_s2_c2_t2",
                         "tier": 5,
-                        "label": "rebellion at Ely: Marked the final armed",
+                        "label": "Final Saxon stand fell after Danes took loot",
                         "lessonIndex": 5,
                         "stageIndex": 3,
                         "searchTerm": "rebellion at Ely",
-                        "gloss": "rebellion at Ely: Marked the final armed"
+                        "gloss": "Final Saxon stand fell after Danes took loot"
                       }
                     ]
                   },
@@ -1151,20 +1151,20 @@
                       {
                         "id": "kt2_2_s2_c3_t1",
                         "tier": 5,
-                        "label": "fragmented leadership: Uncoordinated",
+                        "label": "Divided risings let William crush each piece",
                         "lessonIndex": 5,
                         "stageIndex": 4,
                         "searchTerm": "Edgar Aethling",
-                        "gloss": "fragmented leadership: Uncoordinated"
+                        "gloss": "Divided risings let William crush each piece"
                       },
                       {
                         "id": "kt2_2_s2_c3_t2",
                         "tier": 5,
-                        "label": "Danish bribes: Ended large-scale",
+                        "label": "Danish bribes ended Saxon noble revolts",
                         "lessonIndex": 5,
                         "stageIndex": 4,
                         "searchTerm": "Edgar Aethling",
-                        "gloss": "Danish bribes: Ended large-scale"
+                        "gloss": "Danish bribes ended Saxon noble revolts"
                       }
                     ]
                   }
@@ -1176,18 +1176,18 @@
             "id": "kt2_3",
             "code": "2.3",
             "tier": 2,
-            "label": "2.3 3. The legacy of resistance to",
+            "label": "2.3 Legacy of resistance to 1087",
             "dateChip": "1069–1087",
             "lessonIndex": 6,
             "stageIndex": 0,
             "searchTerm": "Harrying of the North",
-            "q2Chain": "Reasons & Features of → Immediate & Long-Term → Changes in Landownership",
+            "q2Chain": "Harrying of the North → Immediate & Long-Term Impact → Norman Land Transfer",
             "gloss": "3. The legacy of resistance to 1087: Reasons for & features of Harrying of the North 1069–70; Its immediate & long-term impact, 1069–87; Changes in landownership from Anglo-Saxon to Norman, 1066–87",
             "children": [
               {
                 "id": "kt2_3_s1",
                 "tier": 3,
-                "label": "Reasons & Features of the Harrying &",
+                "label": "Harrying of the North: Causes & Impact",
                 "dateChip": "WINTER 1069–70",
                 "lessonIndex": 6,
                 "stageIndex": 0,
@@ -1207,20 +1207,20 @@
                       {
                         "id": "kt2_3_s1_c1_t1",
                         "tier": 5,
-                        "label": "Harrying of the North: 3",
+                        "label": "York massacre & Danish threat provoked terror",
                         "lessonIndex": 6,
                         "stageIndex": 0,
                         "searchTerm": "Harrying of the North",
-                        "gloss": "Harrying of the North: 3"
+                        "gloss": "York massacre & Danish threat provoked terror"
                       },
                       {
                         "id": "kt2_3_s1_c1_t2",
                         "tier": 5,
-                        "label": "1069–70: Destroyed every barn",
+                        "label": "Troops burned farms, tools & herds in winter",
                         "lessonIndex": 6,
                         "stageIndex": 0,
                         "searchTerm": "1069–70",
-                        "gloss": "1069–70: Destroyed every barn"
+                        "gloss": "Troops burned farms, tools & herds in winter"
                       }
                     ]
                   },
@@ -1228,7 +1228,7 @@
                     "id": "kt2_3_s1_c2",
                     "tier": 4,
                     "tag": "Counter",
-                    "label": "Immediate & Long-Term Impact",
+                    "label": "Immediate & Long-Term Impact (1069–87)",
                     "lessonIndex": 6,
                     "stageIndex": 1,
                     "searchTerm": "immediate and long-term impact",
@@ -1237,20 +1237,20 @@
                       {
                         "id": "kt2_3_s1_c2_t1",
                         "tier": 5,
-                        "label": "immediate and long-term impact: Destroyed",
+                        "label": "Destroyed seed-corn caused mass starvation",
                         "lessonIndex": 6,
                         "stageIndex": 1,
                         "searchTerm": "immediate and long-term impact",
-                        "gloss": "immediate and long-term impact: Destroyed"
+                        "gloss": "Destroyed seed-corn caused mass starvation"
                       },
                       {
                         "id": "kt2_3_s1_c2_t2",
                         "tier": 5,
-                        "label": "100,000: Starved over 100",
+                        "label": "100,000 died; 60% of Yorkshire stayed waste",
                         "lessonIndex": 6,
                         "stageIndex": 1,
                         "searchTerm": "Harrying",
-                        "gloss": "100,000: Starved over 100"
+                        "gloss": "100,000 died; 60% of Yorkshire stayed waste"
                       }
                     ]
                   }
@@ -1259,7 +1259,7 @@
               {
                 "id": "kt2_3_s2",
                 "tier": 3,
-                "label": "Changes in Landownership to Normans to",
+                "label": "Norman Land Revolution & Royal Control",
                 "dateChip": "1066–1087",
                 "lessonIndex": 6,
                 "stageIndex": 2,
@@ -1270,7 +1270,7 @@
                     "id": "kt2_3_s2_c1",
                     "tier": 4,
                     "tag": "Feature",
-                    "label": "changes in landownership → Anglo-Saxon to",
+                    "label": "Landownership → 95% Norman control",
                     "lessonIndex": 6,
                     "stageIndex": 2,
                     "searchTerm": "changes in landownership",
@@ -1279,20 +1279,20 @@
                       {
                         "id": "kt2_3_s2_c1_t1",
                         "tier": 5,
-                        "label": "changes in landownership: Rebellion",
+                        "label": "Forfeitures & grabs transferred 95% of land",
                         "lessonIndex": 6,
                         "stageIndex": 2,
                         "searchTerm": "changes in landownership",
-                        "gloss": "changes in landownership: Rebellion"
+                        "gloss": "Forfeitures & grabs transferred 95% of land"
                       },
                       {
                         "id": "kt2_3_s2_c1_t2",
                         "tier": 5,
-                        "label": "Anglo-Saxon to Norman: Concentrated half of",
+                        "label": "King & ten barons held half of English land",
                         "lessonIndex": 6,
                         "stageIndex": 2,
                         "searchTerm": "Anglo-Saxon to Norman",
-                        "gloss": "Anglo-Saxon to Norman: Concentrated half of"
+                        "gloss": "King & ten barons held half of English land"
                       }
                     ]
                   },
@@ -1309,20 +1309,20 @@
                       {
                         "id": "kt2_3_s2_c2_t1",
                         "tier": 5,
-                        "label": "land grabs: King Owning Every Acre",
+                        "label": "King owned all land via conditional fiefs",
                         "lessonIndex": 6,
                         "stageIndex": 3,
                         "searchTerm": "the King owned every acre",
-                        "gloss": "land grabs: King Owning Every Acre"
+                        "gloss": "King owned all land via conditional fiefs"
                       },
                       {
                         "id": "kt2_3_s2_c2_t2",
                         "tier": 5,
-                        "label": "feudal relief: Eliminated independent",
+                        "label": "Heirs paid feudal relief; traitors lost land",
                         "lessonIndex": 6,
                         "stageIndex": 3,
                         "searchTerm": "relief",
-                        "gloss": "feudal relief: Eliminated independent"
+                        "gloss": "Heirs paid feudal relief; traitors lost land"
                       }
                     ]
                   },
@@ -1339,20 +1339,20 @@
                       {
                         "id": "kt2_3_s2_c3_t1",
                         "tier": 5,
-                        "label": "maintained royal power: Military Might",
+                        "label": "Castles paired with sacred Saxon rituals",
                         "lessonIndex": 6,
                         "stageIndex": 4,
                         "searchTerm": "maintained royal power",
-                        "gloss": "maintained royal power: Military Might"
+                        "gloss": "Castles paired with sacred Saxon rituals"
                       },
                       {
                         "id": "kt2_3_s2_c3_t2",
                         "tier": 5,
-                        "label": "crown-wearings: Fused visible terror and",
+                        "label": "Crown-wearings, writs & coins showed power",
                         "lessonIndex": 6,
                         "stageIndex": 4,
                         "searchTerm": "crown-wearings",
-                        "gloss": "crown-wearings: Fused visible terror and"
+                        "gloss": "Crown-wearings, writs & coins showed power"
                       }
                     ]
                   }
@@ -1364,18 +1364,18 @@
             "id": "kt2_4",
             "code": "2.4",
             "tier": 2,
-            "label": "2.4 4. Revolt of the Earls, 1075",
+            "label": "2.4 Revolt of the Earls, 1075",
             "dateChip": "1075–1076",
             "lessonIndex": 7,
             "stageIndex": 0,
             "searchTerm": "Revolt of the Earls",
-            "q2Chain": "Conspirators & Causes → Waltheof’s Confession & → Defeat of the Revolt &",
+            "q2Chain": "1075 Plot & Causes → Waltheof & Lanfranc → Defeat & Waltheof’s Execution",
             "gloss": "4. Revolt of the Earls, 1075: Causes of & features of the revolt; Defeat of the revolt & its effects",
             "children": [
               {
                 "id": "kt2_4_s1",
                 "tier": 3,
-                "label": "Conspirators & Causes of 1075 &",
+                "label": "1075 Revolt of the Earls & Lanfranc",
                 "dateChip": "SPRING 1075",
                 "lessonIndex": 7,
                 "stageIndex": 0,
@@ -1395,20 +1395,20 @@
                       {
                         "id": "kt2_4_s1_c1_t1",
                         "tier": 5,
-                        "label": "Revolt of the Earls: Shrinking",
+                        "label": "Shrunk earldoms united three earls at Exning",
                         "lessonIndex": 7,
                         "stageIndex": 0,
                         "searchTerm": "Revolt of the Earls",
-                        "gloss": "Revolt of the Earls: Shrinking"
+                        "gloss": "Shrunk earldoms united three earls at Exning"
                       },
                       {
                         "id": "kt2_4_s1_c1_t2",
                         "tier": 5,
-                        "label": "1075: United Ralph de Gael",
+                        "label": "Plotters aimed to depose William with Danes",
                         "lessonIndex": 7,
                         "stageIndex": 0,
                         "searchTerm": "1075",
-                        "gloss": "1075: United Ralph de Gael"
+                        "gloss": "Plotters aimed to depose William with Danes"
                       }
                     ]
                   },
@@ -1425,20 +1425,20 @@
                       {
                         "id": "kt2_4_s1_c2_t1",
                         "tier": 5,
-                        "label": "Lanfranc: Waltheof’s Confession to Lanfranc",
+                        "label": "Waltheof confessed plot to Regent Lanfranc",
                         "lessonIndex": 7,
                         "stageIndex": 1,
                         "searchTerm": "1075",
-                        "gloss": "Lanfranc: Waltheof’s Confession to Lanfranc"
+                        "gloss": "Waltheof confessed plot to Regent Lanfranc"
                       },
                       {
                         "id": "kt2_4_s1_c2_t2",
                         "tier": 5,
-                        "label": "Wulfstan: Pinned Roger west of the River",
+                        "label": "Wulfstan & Odo trapped Roger west of Severn",
                         "lessonIndex": 7,
                         "stageIndex": 1,
                         "searchTerm": "Waltheof",
-                        "gloss": "Wulfstan: Pinned Roger west of the River"
+                        "gloss": "Wulfstan & Odo trapped Roger west of Severn"
                       }
                     ]
                   }
@@ -1447,7 +1447,7 @@
               {
                 "id": "kt2_4_s2",
                 "tier": 3,
-                "label": "Defeat of the Revolt & Execution of",
+                "label": "Defeat of 1075 Revolt & Execution",
                 "dateChip": "AUTUMN 1075–MAY 1076",
                 "lessonIndex": 7,
                 "stageIndex": 2,
@@ -1458,7 +1458,7 @@
                     "id": "kt2_4_s2_c1",
                     "tier": 4,
                     "tag": "Why",
-                    "label": "defeat of the revolt → execution of Waltheof",
+                    "label": "Defeat of revolt → execution of Waltheof",
                     "lessonIndex": 7,
                     "stageIndex": 2,
                     "searchTerm": "Emma",
@@ -1467,20 +1467,20 @@
                       {
                         "id": "kt2_4_s2_c1_t1",
                         "tier": 5,
-                        "label": "defeat of the revolt: Three-Month Siege of",
+                        "label": "Norwich fell after 3-month siege by royalists",
                         "lessonIndex": 7,
                         "stageIndex": 2,
                         "searchTerm": "Emma",
-                        "gloss": "defeat of the revolt: Three-Month Siege of"
+                        "gloss": "Norwich fell after 3-month siege by royalists"
                       },
                       {
                         "id": "kt2_4_s2_c1_t2",
                         "tier": 5,
-                        "label": "execution of Waltheof: Showed the double",
+                        "label": "Norman Roger jailed; Saxon Waltheof beheaded",
                         "lessonIndex": 7,
                         "stageIndex": 2,
                         "searchTerm": "defeat of the revolt",
-                        "gloss": "execution of Waltheof: Showed the double"
+                        "gloss": "Norman Roger jailed; Saxon Waltheof beheaded"
                       }
                     ]
                   },
@@ -1497,20 +1497,20 @@
                       {
                         "id": "kt2_4_s2_c2_t1",
                         "tier": 5,
-                        "label": "effects: English Refusal to Back Rebels",
+                        "label": "English fyrd backed William against rebels",
                         "lessonIndex": 7,
                         "stageIndex": 3,
                         "searchTerm": "Norman",
-                        "gloss": "effects: English Refusal to Back Rebels"
+                        "gloss": "English fyrd backed William against rebels"
                       },
                       {
                         "id": "kt2_4_s2_c2_t2",
                         "tier": 5,
-                        "label": "English fyrd: Confirmed Anglo-Saxon",
+                        "label": "Internal Saxon revolt ended inside England",
                         "lessonIndex": 7,
                         "stageIndex": 3,
                         "searchTerm": "Crowland Abbey",
-                        "gloss": "English fyrd: Confirmed Anglo-Saxon"
+                        "gloss": "Internal Saxon revolt ended inside England"
                       }
                     ]
                   },
@@ -1527,20 +1527,20 @@
                       {
                         "id": "kt2_4_s2_c3_t1",
                         "tier": 5,
-                        "label": "castles: Eleven Years Without English Revolt",
+                        "label": "Eleven years passed with no English revolt",
                         "lessonIndex": 7,
                         "stageIndex": 4,
                         "searchTerm": "Lanfranc’s regency",
-                        "gloss": "castles: Eleven Years Without English Revolt"
+                        "gloss": "Eleven years passed with no English revolt"
                       },
                       {
                         "id": "kt2_4_s2_c3_t2",
                         "tier": 5,
-                        "label": "land transfer: Enabled William to spend",
+                        "label": "Secure England let William rule from Normandy",
                         "lessonIndex": 7,
                         "stageIndex": 4,
                         "searchTerm": "1076 and 1087",
-                        "gloss": "land transfer: Enabled William to spend"
+                        "gloss": "Secure England let William rule from Normandy"
                       }
                     ]
                   }
@@ -1561,24 +1561,24 @@
         "lessonIndex": 8,
         "stageIndex": 0,
         "searchTerm": "Domesday Book",
-        "gloss": "undefined — 1. The feudal system and the Church: Feudal hierarchy; role & importance of tenants-in-chief & knights; nature of feudalism landholding, homage, knight service, labour service; forfeiture; The Church in England: its role in society & relationship to government Stigand & Lanfranc; The Normanisation & reform of the Church in the reign of William I; Scale of change to Anglo-Saxon society & economy | 2. Norman government: Changes to government after the Conquest; Centralised power & the limited use of earls under William I; regents during William’s absences; Office of sheriff & the demesne; Introduction & significance of the ‘forest’; The Domesday survey & Domesday Book & their significance for Norman government & finance | 3. The Norman aristocracy: Culture & language of the Norman aristocracy; Career & significance of Bishop Odo | 4. William I and the succession: Character & personality of William I & his relations with Robert Robert’s revolt in Normandy 1077–80; William’s death & the disputed succession; William Rufus & the defeat of Robert & Odo",
+        "gloss": "Key topic 3: Norman England, 1066–88 — 1. The feudal system and the Church: Feudal hierarchy; role & importance of tenants-in-chief & knights; nature of feudalism landholding, homage, knight service, labour service; forfeiture; The Church in England: its role in society & relationship to government Stigand & Lanfranc; The Normanisation & reform of the Church in the reign of William I; Scale of change to Anglo-Saxon society & economy | 2. Norman government: Changes to government after the Conquest; Centralised power & the limited use of earls under William I; regents during William’s absences; Office of sheriff & the demesne; Introduction & significance of the ‘forest’; The Domesday survey & Domesday Book & their significance for Norman government & finance | 3. The Norman aristocracy: Culture & language of the Norman aristocracy; Career & significance of Bishop Odo | 4. William I and the succession: Character & personality of William I & his relations with Robert Robert’s revolt in Normandy 1077–80; William’s death & the disputed succession; William Rufus & the defeat of Robert & Odo",
         "children": [
           {
             "id": "kt3_1",
             "code": "3.1",
             "tier": 2,
-            "label": "3.1 1. The feudal system and the",
+            "label": "3.1 Feudal system & the Church",
             "dateChip": "1066–1087",
             "lessonIndex": 8,
             "stageIndex": 0,
             "searchTerm": "Feudal hierarchy",
-            "q2Chain": "Feudal Hierarchy & Homag → Knight Service & Peasant → Centralisation of Power",
+            "q2Chain": "Feudal Hierarchy & Homage → Knight & Labour Service → Centralised Power & Sheriffs",
             "gloss": "1. The feudal system and the Church: Feudal hierarchy; role & importance of tenants-in-chief & knights; nature of feudalism landholding, homage, knight service, labour service; forfeiture; The Church in England: its role in society & relationship to government Stigand & Lanfranc; The Normanisation & reform of the Church in the reign of William I; Scale of change to Anglo-Saxon society & economy",
             "children": [
               {
                 "id": "kt3_1_s1",
                 "tier": 3,
-                "label": "Feudal Hierarchy & Homage & Knight",
+                "label": "Feudal Hierarchy, Knight & Labour Service",
                 "dateChip": "1066–1087",
                 "lessonIndex": 8,
                 "stageIndex": 0,
@@ -1589,7 +1589,7 @@
                     "id": "kt3_1_s1_c1",
                     "tier": 4,
                     "tag": "Feature",
-                    "label": "feudal system → feudal hierarchy",
+                    "label": "Feudal system → feudal hierarchy",
                     "lessonIndex": 8,
                     "stageIndex": 0,
                     "searchTerm": "feudal system",
@@ -1598,20 +1598,20 @@
                       {
                         "id": "kt3_1_s1_c1_t1",
                         "tier": 5,
-                        "label": "feudal system: Conditional Fiefs & Sworn",
+                        "label": "Conditional fiefs & homage bound every rank",
                         "lessonIndex": 8,
                         "stageIndex": 0,
                         "searchTerm": "feudal system",
-                        "gloss": "feudal system: Conditional Fiefs & Sworn"
+                        "gloss": "Conditional fiefs & homage bound every rank"
                       },
                       {
                         "id": "kt3_1_s1_c1_t2",
                         "tier": 5,
-                        "label": "feudal hierarchy: Replaced looser",
+                        "label": "Strict feudal ladder backed by forfeiture",
                         "lessonIndex": 8,
                         "stageIndex": 0,
                         "searchTerm": "feudal hierarchy",
-                        "gloss": "feudal hierarchy: Replaced looser"
+                        "gloss": "Strict feudal ladder backed by forfeiture"
                       }
                     ]
                   },
@@ -1628,20 +1628,20 @@
                       {
                         "id": "kt3_1_s1_c2_t1",
                         "tier": 5,
-                        "label": "knights: Expensive Warhorses & Hauberks",
+                        "label": "5,000 knights owed 40 days unpaid service",
                         "lessonIndex": 8,
                         "stageIndex": 1,
                         "searchTerm": "knights",
-                        "gloss": "knights: Expensive Warhorses & Hauberks"
+                        "gloss": "5,000 knights owed 40 days unpaid service"
                       },
                       {
                         "id": "kt3_1_s1_c2_t2",
                         "tier": 5,
-                        "label": "knight service: Gave William 5",
+                        "label": "Unfree villeins owed weekly labour on manors",
                         "lessonIndex": 8,
                         "stageIndex": 1,
                         "searchTerm": "knight service",
-                        "gloss": "knight service: Gave William 5"
+                        "gloss": "Unfree villeins owed weekly labour on manors"
                       }
                     ]
                   }
@@ -1650,7 +1650,7 @@
               {
                 "id": "kt3_1_s2",
                 "tier": 3,
-                "label": "Centralisation of Power & Royal Demesne",
+                "label": "Centralisation, Royal Demesne & Sheriffs",
                 "dateChip": "1066–1087",
                 "lessonIndex": 8,
                 "stageIndex": 2,
@@ -1661,7 +1661,7 @@
                     "id": "kt3_1_s2_c1",
                     "tier": 4,
                     "tag": "Agree",
-                    "label": "changes to government → centralisation of",
+                    "label": "Changes to government → centralisation",
                     "lessonIndex": 8,
                     "stageIndex": 2,
                     "searchTerm": "changes to government",
@@ -1670,20 +1670,20 @@
                       {
                         "id": "kt3_1_s2_c1_t1",
                         "tier": 5,
-                        "label": "changes to government: Shrinking Great",
+                        "label": "Shrunk earldoms & 20% demesne curbed rivals",
                         "lessonIndex": 8,
                         "stageIndex": 2,
                         "searchTerm": "changes to government",
-                        "gloss": "changes to government: Shrinking Great"
+                        "gloss": "Shrunk earldoms & 20% demesne curbed rivals"
                       },
                       {
                         "id": "kt3_1_s2_c1_t2",
                         "tier": 5,
-                        "label": "centralisation of power: Stopped any",
+                        "label": "Regents like Lanfranc ruled when William left",
                         "lessonIndex": 8,
                         "stageIndex": 2,
                         "searchTerm": "centralisation of power",
-                        "gloss": "centralisation of power: Stopped any"
+                        "gloss": "Regents like Lanfranc ruled when William left"
                       }
                     ]
                   },
@@ -1700,20 +1700,20 @@
                       {
                         "id": "kt3_1_s2_c2_t1",
                         "tier": 5,
-                        "label": "office of sheriff: Vacant Earldoms & Fixed",
+                        "label": "Norman baron-sheriffs eclipsed old earls",
                         "lessonIndex": 8,
                         "stageIndex": 3,
                         "searchTerm": "1066",
-                        "gloss": "office of sheriff: Vacant Earldoms & Fixed"
+                        "gloss": "Norman baron-sheriffs eclipsed old earls"
                       },
                       {
                         "id": "kt3_1_s2_c2_t2",
                         "tier": 5,
-                        "label": "sheriff: Made the Norman sheriff unrivalled",
+                        "label": "Sheriffs farmed shire taxes for huge profit",
                         "lessonIndex": 8,
                         "stageIndex": 3,
                         "searchTerm": "office of sheriff",
-                        "gloss": "sheriff: Made the Norman sheriff unrivalled"
+                        "gloss": "Sheriffs farmed shire taxes for huge profit"
                       }
                     ]
                   },
@@ -1730,20 +1730,20 @@
                       {
                         "id": "kt3_1_s2_c3_t1",
                         "tier": 5,
-                        "label": "PAXS penny: Fuse of Saxon Tax/Writ",
+                        "label": "Kept Saxon shires, geld tax & silver mints",
                         "lessonIndex": 8,
                         "stageIndex": 4,
                         "searchTerm": "geld tax",
-                        "gloss": "PAXS penny: Fuse of Saxon Tax/Writ"
+                        "gloss": "Kept Saxon shires, geld tax & silver mints"
                       },
                       {
                         "id": "kt3_1_s2_c3_t2",
                         "tier": 5,
-                        "label": "murdrum fine: Kept profitable Anglo-Saxon",
+                        "label": "Added Latin writs, combat trial & murdrum",
                         "lessonIndex": 8,
                         "stageIndex": 4,
                         "searchTerm": "PAXS",
-                        "gloss": "murdrum fine: Kept profitable Anglo-Saxon"
+                        "gloss": "Added Latin writs, combat trial & murdrum"
                       }
                     ]
                   }
@@ -1755,18 +1755,18 @@
             "id": "kt3_2",
             "code": "3.2",
             "tier": 2,
-            "label": "3.2 2. Norman government",
+            "label": "3.2 Norman government",
             "dateChip": "1070–1087",
             "lessonIndex": 9,
             "stageIndex": 0,
             "searchTerm": "Pluralism",
-            "q2Chain": "Lanfranc’s Reforms & → Building of Churches & → Church-State Relations",
+            "q2Chain": "Lanfranc’s Church Reforms → Stone Cathedrals → Aristocracy & Bishop Odo",
             "gloss": "2. Norman government: Changes to government after the Conquest; Centralised power & the limited use of earls under William I; regents during William’s absences; Office of sheriff & the demesne; Introduction & significance of the ‘forest’; The Domesday survey & Domesday Book & their significance for Norman government & finance",
             "children": [
               {
                 "id": "kt3_2_s1",
                 "tier": 3,
-                "label": "Lanfranc’s Reforms & Organisation &",
+                "label": "Lanfranc’s Church Reforms & Cathedrals",
                 "dateChip": "1070–1080",
                 "lessonIndex": 9,
                 "stageIndex": 0,
@@ -1786,20 +1786,20 @@
                       {
                         "id": "kt3_2_s1_c1_t1",
                         "tier": 5,
-                        "label": "Church in England: 1070 Papal Legates &",
+                        "label": "Stigand deposed; Lanfranc led reform synods",
                         "lessonIndex": 9,
                         "stageIndex": 0,
                         "searchTerm": "pluralism",
-                        "gloss": "Church in England: 1070 Papal Legates &"
+                        "gloss": "Stigand deposed; Lanfranc led reform synods"
                       },
                       {
                         "id": "kt3_2_s1_c1_t2",
                         "tier": 5,
-                        "label": "Lanfranc’s reforms: Replaced native bishops",
+                        "label": "Separate Church courts banned simony & wives",
                         "lessonIndex": 9,
                         "stageIndex": 0,
                         "searchTerm": "Lanfranc",
-                        "gloss": "Lanfranc’s reforms: Replaced native bishops"
+                        "gloss": "Separate Church courts banned simony & wives"
                       }
                     ]
                   },
@@ -1816,20 +1816,20 @@
                       {
                         "id": "kt3_2_s1_c2_t1",
                         "tier": 5,
-                        "label": "building of churches and cathedrals",
+                        "label": "Rural sees moved to walled burh towns",
                         "lessonIndex": 9,
                         "stageIndex": 1,
                         "searchTerm": "Normans",
-                        "gloss": "building of churches and cathedrals"
+                        "gloss": "Rural sees moved to walled burh towns"
                       },
                       {
                         "id": "kt3_2_s1_c2_t2",
                         "tier": 5,
-                        "label": "Romanesque: Stamped awe-inspiring Norman",
+                        "label": "Giant Romanesque stone cathedrals rose fast",
                         "lessonIndex": 9,
                         "stageIndex": 1,
                         "searchTerm": "building of churches and cathedrals",
-                        "gloss": "Romanesque: Stamped awe-inspiring Norman"
+                        "gloss": "Giant Romanesque stone cathedrals rose fast"
                       }
                     ]
                   }
@@ -1838,7 +1838,7 @@
               {
                 "id": "kt3_2_s2",
                 "tier": 3,
-                "label": "Church-State Relations Under William I",
+                "label": "Church-State Relations, Culture & Odo",
                 "dateChip": "1073–1087",
                 "lessonIndex": 9,
                 "stageIndex": 2,
@@ -1858,20 +1858,20 @@
                       {
                         "id": "kt3_2_s2_c1_t1",
                         "tier": 5,
-                        "label": "Church-state relations: 1073 Election of",
+                        "label": "William chose bishops and vetted papal letters",
                         "lessonIndex": 9,
                         "stageIndex": 2,
                         "searchTerm": "Church-state relations",
-                        "gloss": "Church-state relations: 1073 Election of"
+                        "gloss": "William chose bishops and vetted papal letters"
                       },
                       {
                         "id": "kt3_2_s2_c1_t2",
                         "tier": 5,
-                        "label": "Pope Gregory VII: Kept William firmly",
+                        "label": "Refused Pope Gregory VII’s 1080 fealty demand",
                         "lessonIndex": 9,
                         "stageIndex": 2,
                         "searchTerm": "Pope Gregory VII",
-                        "gloss": "Pope Gregory VII: Kept William firmly"
+                        "gloss": "Refused Pope Gregory VII’s 1080 fealty demand"
                       }
                     ]
                   },
@@ -1888,20 +1888,20 @@
                       {
                         "id": "kt3_2_s2_c2_t1",
                         "tier": 5,
-                        "label": "Norman aristocracy: Replacement of Saxon",
+                        "label": "French court & chivalry replaced Saxon elites",
                         "lessonIndex": 9,
                         "stageIndex": 3,
                         "searchTerm": "Norman aristocracy",
-                        "gloss": "Norman aristocracy: Replacement of Saxon"
+                        "gloss": "French court & chivalry replaced Saxon elites"
                       },
                       {
                         "id": "kt3_2_s2_c2_t2",
                         "tier": 5,
-                        "label": "culture and language: Created a sharp",
+                        "label": "French court, Latin law & English commons",
                         "lessonIndex": 9,
                         "stageIndex": 3,
                         "searchTerm": "culture and language",
-                        "gloss": "culture and language: Created a sharp"
+                        "gloss": "French court, Latin law & English commons"
                       }
                     ]
                   },
@@ -1918,20 +1918,20 @@
                       {
                         "id": "kt3_2_s2_c3_t1",
                         "tier": 5,
-                        "label": "Bishop Odo of Bayeux: Land Seizures & 1082",
+                        "label": "Odo seized Church lands & led 1082 knights",
                         "lessonIndex": 9,
                         "stageIndex": 4,
                         "searchTerm": "Bishop Odo of Bayeux",
-                        "gloss": "Bishop Odo of Bayeux: Land Seizures & 1082"
+                        "gloss": "Odo seized Church lands & led 1082 knights"
                       },
                       {
                         "id": "kt3_2_s2_c3_t2",
                         "tier": 5,
-                        "label": "Earl of Kent: Proved that not even the",
+                        "label": "King jailed half-brother Odo as Earl of Kent",
                         "lessonIndex": 9,
                         "stageIndex": 4,
                         "searchTerm": "Earl of Kent",
-                        "gloss": "Earl of Kent: Proved that not even the"
+                        "gloss": "King jailed half-brother Odo as Earl of Kent"
                       }
                     ]
                   }
@@ -1943,18 +1943,18 @@
             "id": "kt3_3",
             "code": "3.3",
             "tier": 2,
-            "label": "3.3 3. The Norman aristocracy",
+            "label": "3.3 The Norman aristocracy",
             "dateChip": "1079–Aug 1086",
             "lessonIndex": 10,
             "stageIndex": 0,
             "searchTerm": "Royal Forest",
-            "q2Chain": "The Royal Forest & Fores → Significance of the → Why & How Domesday Was",
+            "q2Chain": "Royal Forest & Laws → Impact of Forest Laws → Domesday Book & Salisbury Oath",
             "gloss": "3. The Norman aristocracy: Culture & language of the Norman aristocracy; Career & significance of Bishop Odo",
             "children": [
               {
                 "id": "kt3_3_s1",
                 "tier": 3,
-                "label": "The Royal Forest & Forest Laws &",
+                "label": "The Royal Forest & Significance of Laws",
                 "dateChip": "c1079–1087",
                 "lessonIndex": 10,
                 "stageIndex": 0,
@@ -1965,7 +1965,7 @@
                     "id": "kt3_3_s1_c1",
                     "tier": 4,
                     "tag": "Agree",
-                    "label": "Forest → Forest laws",
+                    "label": "Royal Forest → strict Forest laws",
                     "lessonIndex": 10,
                     "stageIndex": 0,
                     "searchTerm": "Forest",
@@ -1974,20 +1974,20 @@
                       {
                         "id": "kt3_3_s1_c1_t1",
                         "tier": 5,
-                        "label": "Forest: William’s Passion for Hunting",
+                        "label": "William set aside forests like the New Forest",
                         "lessonIndex": 10,
                         "stageIndex": 0,
                         "searchTerm": "Forest",
-                        "gloss": "Forest: William’s Passion for Hunting"
+                        "gloss": "William set aside forests like the New Forest"
                       },
                       {
                         "id": "kt3_3_s1_c1_t2",
                         "tier": 5,
-                        "label": "Forest laws: Extended direct royal",
+                        "label": "Forest law protected deer outside common law",
                         "lessonIndex": 10,
                         "stageIndex": 0,
                         "searchTerm": "New Forest",
-                        "gloss": "Forest laws: Extended direct royal"
+                        "gloss": "Forest law protected deer outside common law"
                       }
                     ]
                   },
@@ -2004,20 +2004,20 @@
                       {
                         "id": "kt3_3_s1_c2_t1",
                         "tier": 5,
-                        "label": "significance: Mutilation for Killing Deer &",
+                        "label": "Poachers faced blinding; fines enriched Crown",
                         "lessonIndex": 10,
                         "stageIndex": 1,
                         "searchTerm": "significance",
-                        "gloss": "significance: Mutilation for Killing Deer &"
+                        "gloss": "Poachers faced blinding; fines enriched Crown"
                       },
                       {
                         "id": "kt3_3_s1_c2_t2",
                         "tier": 5,
-                        "label": "blinding: Boosted royal cash income and",
+                        "label": "Absolute forest rules sparked deep hatred",
                         "lessonIndex": 10,
                         "stageIndex": 1,
                         "searchTerm": "blinding",
-                        "gloss": "blinding: Boosted royal cash income and"
+                        "gloss": "Absolute forest rules sparked deep hatred"
                       }
                     ]
                   }
@@ -2026,7 +2026,7 @@
               {
                 "id": "kt3_3_s2",
                 "tier": 3,
-                "label": "Why & How Domesday Was Compiled to",
+                "label": "Domesday Book (1086) & Oath of Salisbury",
                 "dateChip": "DEC 1085–AUG 1086",
                 "lessonIndex": 10,
                 "stageIndex": 2,
@@ -2037,7 +2037,7 @@
                     "id": "kt3_3_s2_c1",
                     "tier": 4,
                     "tag": "Feature",
-                    "label": "Domesday Book → 1086",
+                    "label": "Domesday Book → 1086 national survey",
                     "lessonIndex": 10,
                     "stageIndex": 2,
                     "searchTerm": "Knut IV",
@@ -2046,20 +2046,20 @@
                       {
                         "id": "kt3_3_s2_c1_t1",
                         "tier": 5,
-                        "label": "Domesday Book: Knut IV’s 1085 Invasion",
+                        "label": "1085 Danish threat forced a wealth audit",
                         "lessonIndex": 10,
                         "stageIndex": 2,
                         "searchTerm": "Knut IV",
-                        "gloss": "Domesday Book: Knut IV’s 1085 Invasion"
+                        "gloss": "1085 Danish threat forced a wealth audit"
                       },
                       {
                         "id": "kt3_3_s2_c1_t2",
                         "tier": 5,
-                        "label": "1086: Produced Europe’s most detailed",
+                        "label": "Mixed juries checked seven shire circuits",
                         "lessonIndex": 10,
                         "stageIndex": 2,
                         "searchTerm": "Gloucester",
-                        "gloss": "1086: Produced Europe’s most detailed"
+                        "gloss": "Mixed juries checked seven shire circuits"
                       }
                     ]
                   },
@@ -2076,20 +2076,20 @@
                       {
                         "id": "kt3_3_s2_c2_t1",
                         "tier": 5,
-                        "label": "financial, legal and military significance",
+                        "label": "Unappealable record ended old tax exemptions",
                         "lessonIndex": 10,
                         "stageIndex": 3,
                         "searchTerm": "financial, legal and military significance",
-                        "gloss": "financial, legal and military significance"
+                        "gloss": "Unappealable record ended old tax exemptions"
                       },
                       {
                         "id": "kt3_3_s2_c2_t2",
                         "tier": 5,
-                        "label": "geld: Allowed William to raise geld",
+                        "label": "Fixed geld taxes and settled 20-year disputes",
                         "lessonIndex": 10,
                         "stageIndex": 3,
                         "searchTerm": "finance",
-                        "gloss": "geld: Allowed William to raise geld"
+                        "gloss": "Fixed geld taxes and settled 20-year disputes"
                       }
                     ]
                   },
@@ -2106,20 +2106,20 @@
                       {
                         "id": "kt3_3_s2_c3_t1",
                         "tier": 5,
-                        "label": "Oath of Salisbury: Survey Presentation at",
+                        "label": "Survey returns arrived at Old Sarum (1086)",
                         "lessonIndex": 10,
                         "stageIndex": 4,
                         "searchTerm": "1 August 1086",
-                        "gloss": "Oath of Salisbury: Survey Presentation at"
+                        "gloss": "Survey returns arrived at Old Sarum (1086)"
                       },
                       {
                         "id": "kt3_3_s2_c3_t2",
                         "tier": 5,
-                        "label": "1 August 1086: Crowned twenty years of",
+                        "label": "All knights swore direct fealty to the King",
                         "lessonIndex": 10,
                         "stageIndex": 4,
                         "searchTerm": "Oath of Salisbury",
-                        "gloss": "1 August 1086: Crowned twenty years of"
+                        "gloss": "All knights swore direct fealty to the King"
                       }
                     ]
                   }
@@ -2131,18 +2131,18 @@
             "id": "kt3_4",
             "code": "3.4",
             "tier": 2,
-            "label": "3.4 4. William I and the succession",
+            "label": "3.4 William I and the succession",
             "dateChip": "1077–Summer 1088",
             "lessonIndex": 11,
             "stageIndex": 0,
             "searchTerm": "Robert Curthose",
-            "q2Chain": "William I’s Character & → Robert Curthose & Revolt → William’s Death & Disput",
+            "q2Chain": "William’s Character → Robert’s Normandy Revolt → 1087 Death & Odo’s 1088 Revolt",
             "gloss": "4. William I and the succession: Character & personality of William I & his relations with Robert Robert’s revolt in Normandy 1077–80; William’s death & the disputed succession; William Rufus & the defeat of Robert & Odo",
             "children": [
               {
                 "id": "kt3_4_s1",
                 "tier": 3,
-                "label": "William I’s Character & Personality &",
+                "label": "William’s Character & Robert’s Revolt",
                 "dateChip": "1028–1087",
                 "lessonIndex": 11,
                 "stageIndex": 0,
@@ -2153,7 +2153,7 @@
                     "id": "kt3_4_s1_c1",
                     "tier": 4,
                     "tag": "Counter",
-                    "label": "character and personality → Matilda",
+                    "label": "Character & personality → Queen Matilda",
                     "lessonIndex": 11,
                     "stageIndex": 0,
                     "searchTerm": "character and personality",
@@ -2162,20 +2162,20 @@
                       {
                         "id": "kt3_4_s1_c1_t1",
                         "tier": 5,
-                        "label": "character and personality: Violent Boyhood",
+                        "label": "Violent boyhood forged stern, pious willpower",
                         "lessonIndex": 11,
                         "stageIndex": 0,
                         "searchTerm": "character and personality",
-                        "gloss": "character and personality: Violent Boyhood"
+                        "gloss": "Violent boyhood forged stern, pious willpower"
                       },
                       {
                         "id": "kt3_4_s1_c1_t2",
                         "tier": 5,
-                        "label": "Matilda: Inspired firm peace and Church",
+                        "label": "Devoted to Matilda; feared for harsh greed",
                         "lessonIndex": 11,
                         "stageIndex": 0,
                         "searchTerm": "Queen Matilda",
-                        "gloss": "Matilda: Inspired firm peace and Church"
+                        "gloss": "Devoted to Matilda; feared for harsh greed"
                       }
                     ]
                   },
@@ -2192,20 +2192,20 @@
                       {
                         "id": "kt3_4_s1_c2_t1",
                         "tier": 5,
-                        "label": "relationship with his son Robert: Denied",
+                        "label": "Denied power & mocked, Robert revolted (1077)",
                         "lessonIndex": 11,
                         "stageIndex": 1,
                         "searchTerm": "relationship with his son Robert",
-                        "gloss": "relationship with his son Robert: Denied"
+                        "gloss": "Denied power & mocked, Robert revolted (1077)"
                       },
                       {
                         "id": "kt3_4_s1_c2_t2",
                         "tier": 5,
-                        "label": "revolt in Normandy: Wounded William’s pride",
+                        "label": "Robert unhorsed William at Gerberoy in 1079",
                         "lessonIndex": 11,
                         "stageIndex": 1,
                         "searchTerm": "Robert Curthose",
-                        "gloss": "revolt in Normandy: Wounded William’s pride"
+                        "gloss": "Robert unhorsed William at Gerberoy in 1079"
                       }
                     ]
                   }
@@ -2214,7 +2214,7 @@
               {
                 "id": "kt3_4_s2",
                 "tier": 3,
-                "label": "William’s Death & Disputed Succession",
+                "label": "1087 Succession Crisis & Odo’s 1088 Revolt",
                 "dateChip": "SEPT 1087",
                 "lessonIndex": 11,
                 "stageIndex": 2,
@@ -2225,7 +2225,7 @@
                     "id": "kt3_4_s2_c1",
                     "tier": 4,
                     "tag": "Why",
-                    "label": "William’s death → September 1087",
+                    "label": "William’s death → September 1087 split",
                     "lessonIndex": 11,
                     "stageIndex": 2,
                     "searchTerm": "William’s death",
@@ -2234,20 +2234,20 @@
                       {
                         "id": "kt3_4_s2_c1_t1",
                         "tier": 5,
-                        "label": "William’s death: Saddle-Pommel Injury at",
+                        "label": "Mantes injury killed William in Sept 1087",
                         "lessonIndex": 11,
                         "stageIndex": 2,
                         "searchTerm": "William’s death",
-                        "gloss": "William’s death: Saddle-Pommel Injury at"
+                        "gloss": "Mantes injury killed William in Sept 1087"
                       },
                       {
                         "id": "kt3_4_s2_c1_t2",
                         "tier": 5,
-                        "label": "September 1087: Split the cross-Channel",
+                        "label": "Split Normandy (Robert) from England (Rufus)",
                         "lessonIndex": 11,
                         "stageIndex": 2,
                         "searchTerm": "September 1087",
-                        "gloss": "September 1087: Split the cross-Channel"
+                        "gloss": "Split Normandy (Robert) from England (Rufus)"
                       }
                     ]
                   },
@@ -2264,20 +2264,20 @@
                       {
                         "id": "kt3_4_s2_c2_t1",
                         "tier": 5,
-                        "label": "1088: Divided Feudal Loyalty Across the",
+                        "label": "Cross-Channel lords backed pliable Robert",
                         "lessonIndex": 11,
                         "stageIndex": 3,
                         "searchTerm": "William Rufus",
-                        "gloss": "1088: Divided Feudal Loyalty Across the"
+                        "gloss": "Cross-Channel lords backed pliable Robert"
                       },
                       {
                         "id": "kt3_4_s2_c2_t2",
                         "tier": 5,
-                        "label": "Bishop Odo: Pitted England’s richest Norman",
+                        "label": "Odo led six top barons against William Rufus",
                         "lessonIndex": 11,
                         "stageIndex": 3,
                         "searchTerm": "Bishop Odo",
-                        "gloss": "Bishop Odo: Pitted England’s richest Norman"
+                        "gloss": "Odo led six top barons against William Rufus"
                       }
                     ]
                   },
@@ -2294,20 +2294,20 @@
                       {
                         "id": "kt3_4_s2_c3_t1",
                         "tier": 5,
-                        "label": "William Rufus: Rufus’s Appeal to the",
+                        "label": "Rufus rallied English fyrd with tax promises",
                         "lessonIndex": 11,
                         "stageIndex": 4,
                         "searchTerm": "William Rufus",
-                        "gloss": "William Rufus: Rufus’s Appeal to the"
+                        "gloss": "Rufus rallied English fyrd with tax promises"
                       },
                       {
                         "id": "kt3_4_s2_c3_t2",
                         "tier": 5,
-                        "label": "defeat of Robert and Odo: Sealed the",
+                        "label": "Pevensey & Rochester fell; Odo exiled forever",
                         "lessonIndex": 11,
                         "stageIndex": 4,
                         "searchTerm": "defeat of Robert and Odo",
-                        "gloss": "defeat of Robert and Odo: Sealed the"
+                        "gloss": "Pevensey & Rochester fell; Odo exiled forever"
                       }
                     ]
                   }

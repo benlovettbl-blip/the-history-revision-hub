@@ -4125,11 +4125,11 @@
                       {
                         "id": "kt4_2_s1_f1_t1",
                         "tier": 5,
-                        "label": "1911 excluded women/children; WWII EMS ran hospitals free",
+                        "label": "1911 excluded women; WWII EMS ran free care",
                         "lessonIndex": 17,
                         "stageIndex": 2,
                         "searchTerm": "NHS 1948",
-                        "gloss": "1911 excluded women/children; WWII EMS ran hospitals free"
+                        "gloss": "1911 excluded women; WWII EMS ran free care"
                       },
                       {
                         "id": "kt4_2_s1_f1_t2",
@@ -5343,11 +5343,11 @@
                       {
                         "id": "kt5_2_s1_f1_t1",
                         "tier": 5,
-                        "label": "Frontline, support & reserve trench organisation",
+                        "label": "Front, support & reserve trench organisation",
                         "lessonIndex": 20,
                         "stageIndex": 2,
                         "searchTerm": "support",
-                        "gloss": "Frontline, support & reserve trench organisation"
+                        "gloss": "Front, support & reserve trench organisation"
                       },
                       {
                         "id": "kt5_2_s1_f1_t2",
@@ -5373,20 +5373,20 @@
                       {
                         "id": "kt5_2_s1_f2_t1",
                         "tier": 5,
-                        "label": "Parallel three-line organisation structured defences",
+                        "label": "Parallel three-line trenches built defences",
                         "lessonIndex": 20,
                         "stageIndex": 1,
                         "searchTerm": "trench system",
-                        "gloss": "Parallel three-line organisation structured defences"
+                        "gloss": "Parallel three-line trenches built defences"
                       },
                       {
                         "id": "kt5_2_s1_f2_t2",
                         "tier": 5,
-                        "label": "Narrow communication trenches linked lines rearward",
+                        "label": "Communication trenches linked lines rearward",
                         "lessonIndex": 20,
                         "stageIndex": 1,
                         "searchTerm": "trench system",
-                        "gloss": "Narrow communication trenches linked lines rearward"
+                        "gloss": "Communication trenches linked lines rearward"
                       }
                     ]
                   },
@@ -5403,11 +5403,11 @@
                       {
                         "id": "kt5_2_s1_p1_t1",
                         "tier": 5,
-                        "label": "Tight muddy corners stalled six-foot canvas stretchers",
+                        "label": "Muddy bends jammed six-foot canvas stretchers",
                         "lessonIndex": 20,
                         "stageIndex": 2,
                         "searchTerm": "communication",
-                        "gloss": "Tight muddy corners stalled six-foot canvas stretchers"
+                        "gloss": "Muddy bends jammed six-foot canvas stretchers"
                       },
                       {
                         "id": "kt5_2_s1_p1_t2",
@@ -5821,11 +5821,11 @@
                       {
                         "id": "kt5_3_s2_p1_t2",
                         "tier": 5,
-                        "label": "Frontline exposure caused severe skull fractures",
+                        "label": "Frontline fire caused severe skull fractures",
                         "lessonIndex": 22,
                         "stageIndex": 3,
                         "searchTerm": "Brodie",
-                        "gloss": "Frontline exposure caused severe skull fractures"
+                        "gloss": "Frontline fire caused severe skull fractures"
                       }
                     ]
                   },

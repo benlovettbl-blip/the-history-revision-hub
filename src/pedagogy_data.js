@@ -1144,4 +1144,59 @@ export const PEDAGOGY_RESEARCH_BANK = [
       },
     ],
   },
+  {
+    id: 'novak_karpicke_propositional_concept_maps',
+    author: 'Joseph Novak, Alberto Cañas, Jeffrey Karpicke, Janell Blunt, Noah Schroeder & Oliver Caviglioli',
+    affiliation: 'IHMC / Purdue University / Cognitive Science Meta-Analyses / BDA (2023)',
+    category: 'Concept Mapping & Retrieval',
+    categoryBadge: 'badge-emerald',
+    title: 'Genre-Adaptive Propositional Concept Maps & Retrieval-First Spatial Transfer',
+    subtitle:
+      'Replacing 500-Node Radiant Trees With Labelled Linking Verbs, Selective Cross-Link Lenses & CM → Prose Sequencing',
+    overview:
+      'Unlabelled radiant mind maps and 500-node specification org-charts overload working memory (Cowan, 2001/2010), hide synoptic factor links, and invite passive unfolding or open-book copying—which underperforms retrieval practice (d = 1.50; Karpicke & Blunt, 2011). Synthesising meta-analytic concept-mapping evidence (g = 0.58 overall, g = 0.72 constructing; Schroeder et al., 2018), retrieval-based concept-mapping sequencing (Lechuga et al., 2024), graph-aesthetics research (Purchase, 2002; Shneiderman, 1996), BDA (2023) formatting, and 2023–2025 UK GCSE examiner reports, The History Revision Hub adopts a 6-Law Genre-Adaptive Propositional Concept-Map standard.',
+    analysisHeading: 'Why Rigid 5-Ring Trees & Open-Book Mind Maps Fail GCSE Transfer',
+    analysisText:
+      'Forcing every unit into one hierarchical tree forbids cross-branch synthesis (e.g., War + Government + Science in Thematic studies) and produces mathematically illegible A3 prints (~3.5–4.5pt at 500–650 nodes). Moreover, Karpicke & Blunt (2011) and O’Day & Karpicke (2021) demonstrated that open-book concept mapping creates a strong fluency illusion while delivering inferior delayed retention compared with closed-book retrieval. In UK GCSE History (2023–2025 examiner reports), candidates consequently stall in Level 2 by writing isolated chronological lists or bolted-on factor paragraphs.',
+    evidenceHeading: 'Meta-Analytic, Graph-Perception & UK History Didactic Grounding',
+    evidenceText:
+      'Schroeder et al. (2018; 142 effect sizes, n = 11,814) confirmed robust gains for concept mapping (g = 0.58; constructing g = 0.72; >4 weeks g = 0.72). Blunt & Karpicke (2014), Ortega-Tudela et al. (2019), and Lechuga et al. (2024; N = 60 high-school trial) resolved the retrieval debate: closed-book retrieval-based concept mapping performed immediately before paragraph writing (CM → PW) outperforms the reverse order on 2-week delayed tests when scaffolded to protect initial retrieval success (Karpicke et al., 2014). Novak & Cañas (2008) cap focal maps at 15–25 nodes with explicit propositional linking verbs; Woodcock (2005) and Chapman (2003) show precise causal verbs unlock historical explanation; and Purchase (2002), Ware (2020), and Shneiderman (1996) establish ≤5 categorical hues and on-demand cross-link lenses (2–6 arcs max) to eliminate spaghetti crossings and bundled illusion edges.',
+    applicationHeading: 'Platform Blueprint (6 Non-Negotiable Pedagogical Design Laws)',
+    implementation: [
+      'Propositional Discipline (Zero Unlabelled Edges): Every hierarchical branch and synoptic cross-link carries a 1–4 word historical verb (triggered, accelerated, funded, persisted despite) forming a testable AO2 proposition.',
+      'Genre-Matched Spatial Topologies: Replaces one-size-fits-all trees with an Era × Factor Swimlane Matrix (Thematic), Directed Causal-Narrative Spine (Period), Convergent Causal Web + Dual-Track Interpretation Split (Depth), Site-Anchor Layered Map (Historic Environment), Enquiry Concept Hub (KS3), and Story-to-Concept Ladder (KS2).',
+      'Clean Spine + Selective Analytical Lenses: Hides cross-links behind compact node badges (↗n) on resting overviews (15–25 nodes desktop; 4–6 cards on 390px mobile Focus+Context Vertical Rail) and surfaces 2–6 cubic Bézier arcs on demand via Factor Lenses, Exam-Question Lenses, or single-node spotlights.',
+      'Lean Active Recall, Live RAG Heat-Map & Deep-Link Routing: Pairs closed-book Guided Blur-Recall, IWB Step-by-Step Reveal, Exam-Route highlighting, and live Red/Amber/Proven Green confidence status (spec_status_store.js) with direct deep-links out to Causal Bridge Lab, Cross-Archive Explorer, and the Exam Trainer—eliminating feature duplication while preserving CM → Prose transfer.',
+      'Modular BDA (2023) A3/A4 Reprographics & Ethical Restraint: Replaces unreadable whole-course posters with a 1-Page Course Spine + per-Key-Topic Completed/Monochrome Blurt pairs (12–14pt sans-serif, 8mm/10mm UK ruling, 1-bit monochrome pattern encoding) and hard-disables timers/points/role-play on sensitivityTier: "atrocity" units.',
+    ],
+    protocolHeading: 'Classroom Protocol for History Teachers',
+    teacherProtocols: [
+      '1. Model Live in IWB Mode: Strip screen chrome (24–32px type), pause on blanked linking verbs for cold-call justification, then toggle one Factor Lens at a time to model Level 4 synoptic interweaving.',
+      '2. Enforce the CM → PW Sequence: Have pupils complete a closed-book Guided Blurt skeleton (paper or screen) before immediately writing one analytical exam paragraph using 3 retrieved nodes and 1 cross-link.',
+      '3. Fade Scaffolds Over 4+ Weeks: Start novices on Guided skeletons (60% anchors visible) and step pupils to Independent Prune-to-5 and Claim → Complicate modes before mock exams.',
+    ],
+    citations: [
+      'Schroeder, N. L., Nesbit, J. C., Anguiano, C. J., & Adesope, O. O. (2018). "Studying and constructing concept maps: A meta-analysis", Educational Psychology Review, 30(2), pp. 431–455.',
+      'Blunt, J. R., & Karpicke, J. D. (2014). "Learning with retrieval-based concept mapping", Journal of Educational Psychology, 106(3), pp. 849–858.',
+      'Lechuga, M. T., Ortega-Tudela, J. M., & Gómez-Ariza, C. J. (2024). "Retrieval-based concept mapping makes a difference as a retrieval practice activity: A study with high school students", Frontiers in Education.',
+      'Novak, J. D., & Cañas, A. J. (2008). The Theory Underlying Concept Maps and How to Construct and Use Them. IHMC Technical Report.',
+      'Karpicke, J. D., Blunt, J. R., Smith, M. A., & Karpicke, S. S. (2014). "Retrieval-based learning: The need for guided retrieval in elementary school children", Journal of Applied Research in Memory and Cognition, 3(3), pp. 198–206.',
+      'Education Endowment Foundation (EEF). (2021). Cognitive Science Approaches in the Classroom: A Review of the Evidence.',
+      'Purchase, H. C. (2002). "Metrics for graph drawing aesthetics", Journal of Visual Languages & Computing, 13(5), pp. 501–516.',
+      'Ofsted. (2023). Rich Encounters with the Past: History Subject Report.',
+      'British Dyslexia Association (BDA). (2023). Dyslexia Friendly Style Guide.',
+    ],
+    links: [
+      {
+        title: 'EEF: Cognitive Science Approaches in the Classroom Review',
+        url: 'https://educationendowmentfoundation.org.uk/education-evidence/evidence-reviews/cognitive-science-approaches-in-the-classroom',
+        displayText: 'educationendowmentfoundation.org.uk (Cognitive Science Review)',
+      },
+      {
+        title: 'British Dyslexia Association: Dyslexia Friendly Style Guide',
+        url: 'https://www.bdadyslexia.org.uk/advice/employers/creating-a-dyslexia-friendly-workplace/dyslexia-friendly-style-guide',
+        displayText: 'www.bdadyslexia.org.uk (Dyslexia Style Guide)',
+      },
+    ],
+  },
 ];

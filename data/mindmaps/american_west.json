@@ -145,11 +145,11 @@
                       {
                         "id": "kt1_1_s2_c1_t2",
                         "tier": 5,
-                        "label": "Ploughing or mining viewed as harming mother earth",
+                        "label": "Ploughing and mining harmed mother earth",
                         "lessonIndex": 0,
                         "stageIndex": 3,
                         "searchTerm": "Wakan Tanka",
-                        "gloss": "Ploughing or mining viewed as harming mother earth"
+                        "gloss": "Ploughing and mining harmed mother earth"
                       }
                     ]
                   },
@@ -157,7 +157,7 @@
                     "id": "kt1_1_s2_q1",
                     "tier": 4,
                     "tag": "Conseq",
-                    "label": "Counting Coup & Clash with Settlers",
+                    "label": "Counting Coup → Land & Property Clash",
                     "lessonIndex": 0,
                     "stageIndex": 4,
                     "searchTerm": "counting coup",
@@ -166,20 +166,20 @@
                       {
                         "id": "kt1_1_s2_q1_t1",
                         "tier": 5,
-                        "label": "Bravery won by touching armed foes & taking horses",
+                        "label": "Bravery meant touching foes & taking horses",
                         "lessonIndex": 0,
                         "stageIndex": 4,
                         "searchTerm": "counting coup",
-                        "gloss": "Bravery won by touching armed foes & taking horses"
+                        "gloss": "Bravery meant touching foes & taking horses"
                       },
                       {
                         "id": "kt1_1_s2_q1_t2",
                         "tier": 5,
-                        "label": "White settlers misread unploughed land as unused",
+                        "label": "Settlers misread unploughed land as wasted",
                         "lessonIndex": 0,
                         "stageIndex": 4,
                         "searchTerm": "counting coup",
-                        "gloss": "White settlers misread unploughed land as unused"
+                        "gloss": "Settlers misread unploughed land as wasted"
                       }
                     ]
                   }
@@ -213,7 +213,7 @@
                     "id": "kt1_2_s1_c1",
                     "tier": 4,
                     "tag": "Cause",
-                    "label": "1837 Crash, Pre-emption & Manifest Destiny",
+                    "label": "1837 Crash & Destiny → Westward Migration",
                     "lessonIndex": 1,
                     "stageIndex": 1,
                     "searchTerm": "Manifest Destiny",
@@ -222,20 +222,20 @@
                       {
                         "id": "kt1_2_s1_c1_t1",
                         "tier": 5,
-                        "label": "Eastern bank collapse & 1841 Pre-emption land lure",
+                        "label": "1837 bank crash & 1841 Pre-emption Act lure",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "Manifest Destiny",
-                        "gloss": "Eastern bank collapse & 1841 Pre-emption land lure"
+                        "gloss": "1837 bank crash & 1841 Pre-emption Act lure"
                       },
                       {
                         "id": "kt1_2_s1_c1_t2",
                         "tier": 5,
-                        "label": "O’Sullivan’s 1845 Manifest Destiny & Whitman trail",
+                        "label": "1845 Manifest Destiny & Whitman wagon route",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "Manifest Destiny",
-                        "gloss": "O’Sullivan’s 1845 Manifest Destiny & Whitman trail"
+                        "gloss": "1845 Manifest Destiny & Whitman wagon route"
                       }
                     ]
                   },
@@ -243,7 +243,7 @@
                     "id": "kt1_2_s1_q1",
                     "tier": 4,
                     "tag": "Conseq",
-                    "label": "1849 Gold Rush Mass Surge",
+                    "label": "1849 Gold Rush → 100k Migrants & Trail Damage",
                     "lessonIndex": 1,
                     "stageIndex": 2,
                     "searchTerm": "Gold Rush",
@@ -261,11 +261,11 @@
                       {
                         "id": "kt1_2_s1_q1_t2",
                         "tier": 5,
-                        "label": "Heavy trail traffic scarred Plains grass & timber",
+                        "label": "Heavy wagon traffic stripped grass & timber",
                         "lessonIndex": 1,
                         "stageIndex": 2,
                         "searchTerm": "Gold Rush",
-                        "gloss": "Heavy trail traffic scarred Plains grass & timber"
+                        "gloss": "Heavy wagon traffic stripped grass & timber"
                       }
                     ]
                   }
@@ -294,20 +294,20 @@
                       {
                         "id": "kt1_2_s2_c1_t1",
                         "tier": 5,
-                        "label": "Donner Party trapped by Hastings Cutoff in Sierras",
+                        "label": "Hastings Cutoff trapped Donners in Sierras",
                         "lessonIndex": 1,
                         "stageIndex": 3,
                         "searchTerm": "Donner Party",
-                        "gloss": "Donner Party trapped by Hastings Cutoff in Sierras"
+                        "gloss": "Hastings Cutoff trapped Donners in Sierras"
                       },
                       {
                         "id": "kt1_2_s2_c1_t2",
                         "tier": 5,
-                        "label": "Brigham Young drilled companies at Winter Quarters",
+                        "label": "Young drilled Mormon bands at Winter Quarters",
                         "lessonIndex": 1,
                         "stageIndex": 3,
                         "searchTerm": "Donner Party",
-                        "gloss": "Brigham Young drilled companies at Winter Quarters"
+                        "gloss": "Young drilled Mormon bands at Winter Quarters"
                       }
                     ]
                   },
@@ -324,20 +324,20 @@
                       {
                         "id": "kt1_2_s2_q1_t1",
                         "tier": 5,
-                        "label": "Church shared land & mountain irrigation canals",
+                        "label": "Church shared land & dug irrigation canals",
                         "lessonIndex": 1,
                         "stageIndex": 4,
                         "searchTerm": "Brigham Young",
-                        "gloss": "Church shared land & mountain irrigation canals"
+                        "gloss": "Church shared land & dug irrigation canals"
                       },
                       {
                         "id": "kt1_2_s2_q1_t2",
                         "tier": 5,
-                        "label": "Perpetual Emigrating Fund brought thousands safely",
+                        "label": "Emigrating Fund brought thousands west safely",
                         "lessonIndex": 1,
                         "stageIndex": 4,
                         "searchTerm": "Brigham Young",
-                        "gloss": "Perpetual Emigrating Fund brought thousands safely"
+                        "gloss": "Emigrating Fund brought thousands west safely"
                       }
                     ]
                   }
@@ -366,20 +366,20 @@
                       {
                         "id": "kt1_2_s3_c1_t1",
                         "tier": 5,
-                        "label": "Low rainfall, blizzards & tough matted prairie sod",
+                        "label": "Drought, blizzards & thick matted prairie sod",
                         "lessonIndex": 2,
                         "stageIndex": 1,
                         "searchTerm": "sod house",
-                        "gloss": "Low rainfall, blizzards & tough matted prairie sod"
+                        "gloss": "Drought, blizzards & thick matted prairie sod"
                       },
                       {
                         "id": "kt1_2_s3_c1_t2",
                         "tier": 5,
-                        "label": "Settlers built damp sod houses & burned buffalo chips",
+                        "label": "Families built sod houses & burned dried dung",
                         "lessonIndex": 2,
                         "stageIndex": 1,
                         "searchTerm": "sod house",
-                        "gloss": "Settlers built damp sod houses & burned buffalo chips"
+                        "gloss": "Families built sod houses & burned dried dung"
                       }
                     ]
                   },
@@ -387,7 +387,7 @@
                     "id": "kt1_2_s3_q1",
                     "tier": 4,
                     "tag": "Conseq",
-                    "label": "Pioneers Bypassed the Great Plains",
+                    "label": "Crop Failures → Pioneers Bypassed Plains",
                     "lessonIndex": 2,
                     "stageIndex": 2,
                     "searchTerm": "settlement",
@@ -396,20 +396,20 @@
                       {
                         "id": "kt1_2_s3_q1_t1",
                         "tier": 5,
-                        "label": "Grasshoppers & prairie fires ruined early crops",
+                        "label": "Grasshoppers & prairie fires killed crops",
                         "lessonIndex": 2,
                         "stageIndex": 2,
                         "searchTerm": "settlement",
-                        "gloss": "Grasshoppers & prairie fires ruined early crops"
+                        "gloss": "Grasshoppers & prairie fires killed crops"
                       },
                       {
                         "id": "kt1_2_s3_q1_t2",
                         "tier": 5,
-                        "label": "Most pre-1862 families pushed on to Pacific coast",
+                        "label": "Pre-1862 migrants pushed on to the Pacific",
                         "lessonIndex": 2,
                         "stageIndex": 2,
                         "searchTerm": "settlement",
-                        "gloss": "Most pre-1862 families pushed on to Pacific coast"
+                        "gloss": "Pre-1862 migrants pushed on to the Pacific"
                       }
                     ]
                   }
@@ -443,7 +443,7 @@
                     "id": "kt1_3_s1_c1",
                     "tier": 4,
                     "tag": "Cause",
-                    "label": "Trail Traffic & Buffalo Disruption",
+                    "label": "Wagon Trails → Scarred Herds & Cholera",
                     "lessonIndex": 3,
                     "stageIndex": 1,
                     "searchTerm": "Permanent Indian Frontier",
@@ -452,11 +452,11 @@
                       {
                         "id": "kt1_3_s1_c1_t1",
                         "tier": 5,
-                        "label": "Migrants crossed 1834 Permanent Indian Frontier",
+                        "label": "Migrants broke 1834 Indian Frontier border",
                         "lessonIndex": 3,
                         "stageIndex": 1,
                         "searchTerm": "Permanent Indian Frontier",
-                        "gloss": "Migrants crossed 1834 Permanent Indian Frontier"
+                        "gloss": "Migrants broke 1834 Indian Frontier border"
                       },
                       {
                         "id": "kt1_3_s1_c1_t2",
@@ -473,7 +473,7 @@
                     "id": "kt1_3_s1_q1",
                     "tier": 4,
                     "tag": "Conseq",
-                    "label": "Fixed Boundaries & Reservations",
+                    "label": "1851 Treaties → Fixed Lands & Reservations",
                     "lessonIndex": 3,
                     "stageIndex": 3,
                     "searchTerm": "Appropriations Act",
@@ -482,20 +482,20 @@
                       {
                         "id": "kt1_3_s1_q1_t1",
                         "tier": 5,
-                        "label": "1851 Fort Laramie mapped territories & safe trails",
+                        "label": "1851 Fort Laramie mapped lands & safe trails",
                         "lessonIndex": 3,
                         "stageIndex": 3,
                         "searchTerm": "Appropriations Act",
-                        "gloss": "1851 Fort Laramie mapped territories & safe trails"
+                        "gloss": "1851 Fort Laramie mapped lands & safe trails"
                       },
                       {
                         "id": "kt1_3_s1_q1_t2",
                         "tier": 5,
-                        "label": "1851 Appropriations Act funded bounded reservations",
+                        "label": "1851 Appropriations Act set up reservations",
                         "lessonIndex": 3,
                         "stageIndex": 3,
                         "searchTerm": "Appropriations Act",
-                        "gloss": "1851 Appropriations Act funded bounded reservations"
+                        "gloss": "1851 Appropriations Act set up reservations"
                       }
                     ]
                   }
@@ -524,20 +524,20 @@
                       {
                         "id": "kt1_3_s2_c1_t1",
                         "tier": 5,
-                        "label": "Claim-jumping, saloon guns & anti-Chinese attacks",
+                        "label": "Claim-jumping, guns & anti-Chinese violence",
                         "lessonIndex": 2,
                         "stageIndex": 3,
                         "searchTerm": "claim-jumping",
-                        "gloss": "Claim-jumping, saloon guns & anti-Chinese attacks"
+                        "gloss": "Claim-jumping, guns & anti-Chinese violence"
                       },
                       {
                         "id": "kt1_3_s2_c1_t2",
                         "tier": 5,
-                        "label": "Few US Marshals or sheriffs across vast distances",
+                        "label": "Too few US Marshals policed vast distances",
                         "lessonIndex": 2,
                         "stageIndex": 3,
                         "searchTerm": "claim-jumping",
-                        "gloss": "Few US Marshals or sheriffs across vast distances"
+                        "gloss": "Too few US Marshals policed vast distances"
                       }
                     ]
                   },
@@ -545,7 +545,7 @@
                     "id": "kt1_3_s2_q1",
                     "tier": 4,
                     "tag": "Conseq",
-                    "label": "Miners’ Courts & Vigilance Committees",
+                    "label": "Weak Courts → Vigilantes & Rough Justice",
                     "lessonIndex": 2,
                     "stageIndex": 4,
                     "searchTerm": "vigilantes",
@@ -554,20 +554,20 @@
                       {
                         "id": "kt1_3_s2_q1_t1",
                         "tier": 5,
-                        "label": "1851 San Francisco vigilantes lynched without juries",
+                        "label": "1851 San Francisco vigilantes bypassed juries",
                         "lessonIndex": 2,
                         "stageIndex": 4,
                         "searchTerm": "vigilantes",
-                        "gloss": "1851 San Francisco vigilantes lynched without juries"
+                        "gloss": "1851 San Francisco vigilantes bypassed juries"
                       },
                       {
                         "id": "kt1_3_s2_q1_t2",
                         "tier": 5,
-                        "label": "Rough order achieved at cost of legal due process",
+                        "label": "Rough order came at the cost of due process",
                         "lessonIndex": 2,
                         "stageIndex": 4,
                         "searchTerm": "vigilantes",
-                        "gloss": "Rough order achieved at cost of legal due process"
+                        "gloss": "Rough order came at the cost of due process"
                       }
                     ]
                   }
@@ -625,20 +625,20 @@
                       {
                         "id": "kt2_1_s1_c1_t1",
                         "tier": 5,
-                        "label": "Federal loans & 45m acres of trackside land grants",
+                        "label": "Federal loans & 45m acres funded tracklaying",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "Pacific Railroad Act",
-                        "gloss": "Federal loans & 45m acres of trackside land grants"
+                        "gloss": "Federal loans & 45m acres funded tracklaying"
                       },
                       {
                         "id": "kt2_1_s1_c1_t2",
                         "tier": 5,
-                        "label": "Irish & 12,000 Chinese crews met at Promontory 1869",
+                        "label": "Irish & Chinese crews met at Promontory 1869",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "Pacific Railroad Act",
-                        "gloss": "Irish & 12,000 Chinese crews met at Promontory 1869"
+                        "gloss": "Irish & Chinese crews met at Promontory 1869"
                       }
                     ]
                   },
@@ -646,7 +646,7 @@
                     "id": "kt2_1_s1_q1",
                     "tier": 4,
                     "tag": "Conseq",
-                    "label": "Mass Land Sales & Two-Way Trade",
+                    "label": "1869 Rail Link → Mass Sales & Trade",
                     "lessonIndex": 4,
                     "stageIndex": 2,
                     "searchTerm": "Promontory",
@@ -655,20 +655,20 @@
                       {
                         "id": "kt2_1_s1_q1_t1",
                         "tier": 5,
-                        "label": "Railroad bureaus recruited US & European settlers",
+                        "label": "Railroad bureaus drew US & European settlers",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "Promontory",
-                        "gloss": "Railroad bureaus recruited US & European settlers"
+                        "gloss": "Railroad bureaus drew US & European settlers"
                       },
                       {
                         "id": "kt2_1_s1_q1_t2",
                         "tier": 5,
-                        "label": "Trains shipped farm tech west & grain/cattle east",
+                        "label": "Trains hauled tools west & grain/cattle east",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "Promontory",
-                        "gloss": "Trains shipped farm tech west & grain/cattle east"
+                        "gloss": "Trains hauled tools west & grain/cattle east"
                       }
                     ]
                   }
@@ -697,20 +697,20 @@
                       {
                         "id": "kt2_1_s2_c1_t1",
                         "tier": 5,
-                        "label": "1862 Act gave 160-acre plots for $10 & 5 years’ work",
+                        "label": "1862 Act gave 160 acres for $10 & 5 yrs’ work",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "Homestead Act",
-                        "gloss": "1862 Act gave 160-acre plots for $10 & 5 years’ work"
+                        "gloss": "1862 Act gave 160 acres for $10 & 5 yrs’ work"
                       },
                       {
                         "id": "kt2_1_s2_c1_t2",
                         "tier": 5,
-                        "label": "1873 Timber Culture Act added 160 acres for 40a trees",
+                        "label": "1873 Timber Act added 160 acres for 40a trees",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "Homestead Act",
-                        "gloss": "1873 Timber Culture Act added 160 acres for 40a trees"
+                        "gloss": "1873 Timber Act added 160 acres for 40a trees"
                       }
                     ]
                   },
@@ -727,20 +727,20 @@
                       {
                         "id": "kt2_1_s2_q1_t1",
                         "tier": 5,
-                        "label": "Halladay wind pumps & Deere steel ploughs broke sod",
+                        "label": "Wind pumps & Deere steel ploughs broke sod",
                         "lessonIndex": 4,
                         "stageIndex": 4,
                         "searchTerm": "barbed wire",
-                        "gloss": "Halladay wind pumps & Deere steel ploughs broke sod"
+                        "gloss": "Wind pumps & Deere steel ploughs broke sod"
                       },
                       {
                         "id": "kt2_1_s2_q1_t2",
                         "tier": 5,
-                        "label": "Glidden’s 1874 barbed wire protected unfenced crops",
+                        "label": "Glidden’s 1874 barbed wire shielded crops",
                         "lessonIndex": 4,
                         "stageIndex": 4,
                         "searchTerm": "barbed wire",
-                        "gloss": "Glidden’s 1874 barbed wire protected unfenced crops"
+                        "gloss": "Glidden’s 1874 barbed wire shielded crops"
                       }
                     ]
                   }
@@ -769,20 +769,20 @@
                       {
                         "id": "kt2_1_s3_c1_t1",
                         "tier": 5,
-                        "label": "Reno Gang train robberies & rowdy Abilene saloons",
+                        "label": "Reno Gang holdups & rowdy Abilene saloons",
                         "lessonIndex": 6,
                         "stageIndex": 1,
                         "searchTerm": "Hell on Wheels",
-                        "gloss": "Reno Gang train robberies & rowdy Abilene saloons"
+                        "gloss": "Reno Gang holdups & rowdy Abilene saloons"
                       },
                       {
                         "id": "kt2_1_s3_c1_t2",
                         "tier": 5,
-                        "label": "Armed trail hands clashed with settled townsfolk",
+                        "label": "Armed cowboys clashed with settled townsfolk",
                         "lessonIndex": 6,
                         "stageIndex": 1,
                         "searchTerm": "Hell on Wheels",
-                        "gloss": "Armed trail hands clashed with settled townsfolk"
+                        "gloss": "Armed cowboys clashed with settled townsfolk"
                       }
                     ]
                   },
@@ -790,7 +790,7 @@
                     "id": "kt2_1_s3_q1",
                     "tier": 4,
                     "tag": "Conseq",
-                    "label": "Gun Bans, Marshals & Federal Reach",
+                    "label": "Cow-Town Chaos → Gun Bans & US Marshals",
                     "lessonIndex": 6,
                     "stageIndex": 3,
                     "searchTerm": "Bass Reeves",
@@ -799,20 +799,20 @@
                       {
                         "id": "kt2_1_s3_q1_t1",
                         "tier": 5,
-                        "label": "Abilene hired Smith & Hickok then banned drives 1872",
+                        "label": "Smith & Hickok policed Abilene before 1872",
                         "lessonIndex": 6,
                         "stageIndex": 3,
                         "searchTerm": "Bass Reeves",
-                        "gloss": "Abilene hired Smith & Hickok then banned drives 1872"
+                        "gloss": "Smith & Hickok policed Abilene before 1872"
                       },
                       {
                         "id": "kt2_1_s3_q1_t2",
                         "tier": 5,
-                        "label": "Federal courts & Deputy Marshal Bass Reeves policed West",
+                        "label": "Federal courts & Bass Reeves policed the West",
                         "lessonIndex": 6,
                         "stageIndex": 3,
                         "searchTerm": "Bass Reeves",
-                        "gloss": "Federal courts & Deputy Marshal Bass Reeves policed West"
+                        "gloss": "Federal courts & Bass Reeves policed the West"
                       }
                     ]
                   }
@@ -846,7 +846,7 @@
                     "id": "kt2_2_s1_c1",
                     "tier": 4,
                     "tag": "Cause",
-                    "label": "Texas Longhorn Glut & Railhead Vision",
+                    "label": "Texas Beef Glut → Long Drives & Abilene",
                     "lessonIndex": 5,
                     "stageIndex": 1,
                     "searchTerm": "Goodnight",
@@ -855,20 +855,20 @@
                       {
                         "id": "kt2_2_s1_c1_t1",
                         "tier": 5,
-                        "label": "5m $5 Texas steers blocked from Missouri by Texas fever",
+                        "label": "5m Texas steers barred from Missouri by fever",
                         "lessonIndex": 5,
                         "stageIndex": 1,
                         "searchTerm": "Goodnight",
-                        "gloss": "5m $5 Texas steers blocked from Missouri by Texas fever"
+                        "gloss": "5m Texas steers barred from Missouri by fever"
                       },
                       {
                         "id": "kt2_2_s1_c1_t2",
                         "tier": 5,
-                        "label": "Goodnight trailed west; McCoy built Abilene yards 1867",
+                        "label": "Goodnight drove west; McCoy built Abilene 1867",
                         "lessonIndex": 5,
                         "stageIndex": 1,
                         "searchTerm": "Goodnight",
-                        "gloss": "Goodnight trailed west; McCoy built Abilene yards 1867"
+                        "gloss": "Goodnight drove west; McCoy built Abilene 1867"
                       }
                     ]
                   },
@@ -885,20 +885,20 @@
                       {
                         "id": "kt2_2_s1_q1_t1",
                         "tier": 5,
-                        "label": "Iliff fattened Shorthorn crosses on Colorado Plains",
+                        "label": "Iliff raised Shorthorn crosses in Colorado",
                         "lessonIndex": 5,
                         "stageIndex": 2,
                         "searchTerm": "Iliff",
-                        "gloss": "Iliff fattened Shorthorn crosses on Colorado Plains"
+                        "gloss": "Iliff raised Shorthorn crosses in Colorado"
                       },
                       {
                         "id": "kt2_2_s1_q1_t2",
                         "tier": 5,
-                        "label": "Eastern & British investors poured millions into beef",
+                        "label": "Eastern & British cash fuelled a beef boom",
                         "lessonIndex": 5,
                         "stageIndex": 2,
                         "searchTerm": "Iliff",
-                        "gloss": "Eastern & British investors poured millions into beef"
+                        "gloss": "Eastern & British cash fuelled a beef boom"
                       }
                     ]
                   }
@@ -927,20 +927,20 @@
                       {
                         "id": "kt2_2_s2_c1_t1",
                         "tier": 5,
-                        "label": "Diverse crews (Black cowboys & vaqueros) drove north",
+                        "label": "Black cowboys & vaqueros drove herds north",
                         "lessonIndex": 5,
                         "stageIndex": 3,
                         "searchTerm": "cowboy",
-                        "gloss": "Diverse crews (Black cowboys & vaqueros) drove north"
+                        "gloss": "Black cowboys & vaqueros drove herds north"
                       },
                       {
                         "id": "kt2_2_s2_c1_t2",
                         "tier": 5,
-                        "label": "Open-range ranches shifted work to branding & line-riding",
+                        "label": "Ranch work shifted to branding & line-riding",
                         "lessonIndex": 5,
                         "stageIndex": 3,
                         "searchTerm": "cowboy",
-                        "gloss": "Open-range ranches shifted work to branding & line-riding"
+                        "gloss": "Ranch work shifted to branding & line-riding"
                       }
                     ]
                   },
@@ -948,7 +948,7 @@
                     "id": "kt2_2_s2_q1",
                     "tier": 4,
                     "tag": "Conseq",
-                    "label": "Water Monopoly vs Barbed-Wire Fences",
+                    "label": "Fenced Waterholes → Range & Fence Wars",
                     "lessonIndex": 5,
                     "stageIndex": 4,
                     "searchTerm": "homesteaders",
@@ -957,20 +957,20 @@
                       {
                         "id": "kt2_2_s2_q1_t1",
                         "tier": 5,
-                        "label": "Cattle barons checkerboarded river strips to block farms",
+                        "label": "Cattle barons bought rivers to block farms",
                         "lessonIndex": 5,
                         "stageIndex": 4,
                         "searchTerm": "homesteaders",
-                        "gloss": "Cattle barons checkerboarded river strips to block farms"
+                        "gloss": "Cattle barons bought rivers to block farms"
                       },
                       {
                         "id": "kt2_2_s2_q1_t2",
                         "tier": 5,
-                        "label": "Homesteaders fenced waterholes, sparking fence-cutting",
+                        "label": "Fenced waterholes caused fence-cutting wars",
                         "lessonIndex": 5,
                         "stageIndex": 4,
                         "searchTerm": "homesteaders",
-                        "gloss": "Homesteaders fenced waterholes, sparking fence-cutting"
+                        "gloss": "Fenced waterholes caused fence-cutting wars"
                       }
                     ]
                   }
@@ -1004,7 +1004,7 @@
                     "id": "kt2_3_s1_c1",
                     "tier": 4,
                     "tag": "Cause",
-                    "label": "Broken Annuities & Colorado Gold Rush",
+                    "label": "Starvation & Gold → 1862 & 1864 Conflicts",
                     "lessonIndex": 7,
                     "stageIndex": 1,
                     "searchTerm": "Little Crow",
@@ -1013,20 +1013,20 @@
                       {
                         "id": "kt2_3_s1_c1_t1",
                         "tier": 5,
-                        "label": "Starving Dakota Santee rebelled under Little Crow 1862",
+                        "label": "Starving Dakota rose under Little Crow in 1862",
                         "lessonIndex": 7,
                         "stageIndex": 1,
                         "searchTerm": "Little Crow",
-                        "gloss": "Starving Dakota Santee rebelled under Little Crow 1862"
+                        "gloss": "Starving Dakota rose under Little Crow in 1862"
                       },
                       {
                         "id": "kt2_3_s1_c1_t2",
                         "tier": 5,
-                        "label": "1861 Fort Wise treaty shrank Cheyenne land after gold rush",
+                        "label": "1861 Fort Wise Treaty shrank Cheyenne lands",
                         "lessonIndex": 7,
                         "stageIndex": 1,
                         "searchTerm": "Little Crow",
-                        "gloss": "1861 Fort Wise treaty shrank Cheyenne land after gold rush"
+                        "gloss": "1861 Fort Wise Treaty shrank Cheyenne lands"
                       }
                     ]
                   },
@@ -1043,20 +1043,20 @@
                       {
                         "id": "kt2_3_s1_q1_t1",
                         "tier": 5,
-                        "label": "Chivington slaughtered 150+ peaceful Cheyenne Nov 1864",
+                        "label": "Chivington killed 150+ Cheyenne at Sand Creek",
                         "lessonIndex": 7,
                         "stageIndex": 2,
                         "searchTerm": "Sand Creek",
-                        "gloss": "Chivington slaughtered 150+ peaceful Cheyenne Nov 1864"
+                        "gloss": "Chivington killed 150+ Cheyenne at Sand Creek"
                       },
                       {
                         "id": "kt2_3_s1_q1_t2",
                         "tier": 5,
-                        "label": "Dog Soldiers united Plains bands in retaliatory raids",
+                        "label": "Dog Soldiers led Plains retaliatory raids",
                         "lessonIndex": 7,
                         "stageIndex": 2,
                         "searchTerm": "Sand Creek",
-                        "gloss": "Dog Soldiers united Plains bands in retaliatory raids"
+                        "gloss": "Dog Soldiers led Plains retaliatory raids"
                       }
                     ]
                   }
@@ -1085,20 +1085,20 @@
                       {
                         "id": "kt2_3_s2_c1_t1",
                         "tier": 5,
-                        "label": "Miners & US forts violated Lakota Powder River hunting land",
+                        "label": "Bozeman miners & forts crossed Lakota lands",
                         "lessonIndex": 7,
                         "stageIndex": 3,
                         "searchTerm": "Red Cloud",
-                        "gloss": "Miners & US forts violated Lakota Powder River hunting land"
+                        "gloss": "Bozeman miners & forts crossed Lakota lands"
                       },
                       {
                         "id": "kt2_3_s2_c1_t2",
                         "tier": 5,
-                        "label": "Red Cloud & Crazy Horse wiped out 81 troops Dec 1866",
+                        "label": "Red Cloud & Crazy Horse killed 81 troops 1866",
                         "lessonIndex": 7,
                         "stageIndex": 3,
                         "searchTerm": "Red Cloud",
-                        "gloss": "Red Cloud & Crazy Horse wiped out 81 troops Dec 1866"
+                        "gloss": "Red Cloud & Crazy Horse killed 81 troops 1866"
                       }
                     ]
                   },
@@ -1106,7 +1106,7 @@
                     "id": "kt2_3_s2_q1",
                     "tier": 4,
                     "tag": "Conseq",
-                    "label": "1868 Treaty & Great Sioux Reservation",
+                    "label": "Red Cloud’s Victory → 1868 Sioux Treaty",
                     "lessonIndex": 7,
                     "stageIndex": 4,
                     "searchTerm": "1868",
@@ -1115,20 +1115,20 @@
                       {
                         "id": "kt2_3_s2_q1_t1",
                         "tier": 5,
-                        "label": "US burned Bozeman forts & guaranteed sacred Pahá Sápa",
+                        "label": "US shut Bozeman forts & pledged Pahá Sápa",
                         "lessonIndex": 7,
                         "stageIndex": 4,
                         "searchTerm": "1868",
-                        "gloss": "US burned Bozeman forts & guaranteed sacred Pahá Sápa"
+                        "gloss": "US shut Bozeman forts & pledged Pahá Sápa"
                       },
                       {
                         "id": "kt2_3_s2_q1_t2",
                         "tier": 5,
-                        "label": "Sitting Bull refused to sign; 1874 gold broke the peace",
+                        "label": "Sitting Bull refused; 1874 gold broke peace",
                         "lessonIndex": 7,
                         "stageIndex": 4,
                         "searchTerm": "1868",
-                        "gloss": "Sitting Bull refused to sign; 1874 gold broke the peace"
+                        "gloss": "Sitting Bull refused; 1874 gold broke peace"
                       }
                     ]
                   }
@@ -1177,7 +1177,7 @@
                     "id": "kt3_1_s1_c1",
                     "tier": 4,
                     "tag": "Cause",
-                    "label": "Overstocking, Drought & 1886–87 Blizzards",
+                    "label": "Overstocking & 1886–87 Cold → Great Die-Up",
                     "lessonIndex": 8,
                     "stageIndex": 1,
                     "searchTerm": "1886–87",
@@ -1186,20 +1186,20 @@
                       {
                         "id": "kt3_1_s1_c1_t1",
                         "tier": 5,
-                        "label": "Campbell dry farming & cheap wind pumps spread farms",
+                        "label": "Dry farming & wind pumps spread Plains farms",
                         "lessonIndex": 8,
                         "stageIndex": 1,
                         "searchTerm": "1886–87",
-                        "gloss": "Campbell dry farming & cheap wind pumps spread farms"
+                        "gloss": "Dry farming & wind pumps spread Plains farms"
                       },
                       {
                         "id": "kt3_1_s1_c1_t2",
                         "tier": 5,
-                        "label": "Overstocked cattle froze against wire in -55°C winter",
+                        "label": "Overstocked herds froze in -55°C blizzards",
                         "lessonIndex": 8,
                         "stageIndex": 1,
                         "searchTerm": "1886–87",
-                        "gloss": "Overstocked cattle froze against wire in -55°C winter"
+                        "gloss": "Overstocked herds froze in -55°C blizzards"
                       }
                     ]
                   },
@@ -1216,20 +1216,20 @@
                       {
                         "id": "kt3_1_s1_q1_t1",
                         "tier": 5,
-                        "label": "Open-range companies went bust; cowboys mended fences",
+                        "label": "Open-range firms failed; cowboys fixed wire",
                         "lessonIndex": 8,
                         "stageIndex": 2,
                         "searchTerm": "open range",
-                        "gloss": "Open-range companies went bust; cowboys mended fences"
+                        "gloss": "Open-range firms failed; cowboys fixed wire"
                       },
                       {
                         "id": "kt3_1_s1_q1_t2",
                         "tier": 5,
-                        "label": "Smaller fenced ranches grew winter hay for Herefords",
+                        "label": "Smaller fenced ranches fed hay to Herefords",
                         "lessonIndex": 8,
                         "stageIndex": 2,
                         "searchTerm": "open range",
-                        "gloss": "Smaller fenced ranches grew winter hay for Herefords"
+                        "gloss": "Smaller fenced ranches fed hay to Herefords"
                       }
                     ]
                   }
@@ -1258,20 +1258,20 @@
                       {
                         "id": "kt3_1_s2_c1_t1",
                         "tier": 5,
-                        "label": "Pap Singleton inspired 40,000 Black Exodusters to Kansas",
+                        "label": "Pap Singleton led 40k Exodusters to Kansas",
                         "lessonIndex": 8,
                         "stageIndex": 3,
                         "searchTerm": "Exoduster",
-                        "gloss": "Pap Singleton inspired 40,000 Black Exodusters to Kansas"
+                        "gloss": "Pap Singleton led 40k Exodusters to Kansas"
                       },
                       {
                         "id": "kt3_1_s2_c1_t2",
                         "tier": 5,
-                        "label": "1887 Dawes Act opened unassigned Indian Territory lands",
+                        "label": "1887 Dawes Act opened Indian Territory surplus",
                         "lessonIndex": 8,
                         "stageIndex": 3,
                         "searchTerm": "Exoduster",
-                        "gloss": "1887 Dawes Act opened unassigned Indian Territory lands"
+                        "gloss": "1887 Dawes Act opened Indian Territory surplus"
                       }
                     ]
                   },
@@ -1279,7 +1279,7 @@
                     "id": "kt3_1_s2_q1",
                     "tier": 4,
                     "tag": "Conseq",
-                    "label": "1893 Land Rush & Closed Frontier",
+                    "label": "Dawes Surplus → 1893 Rush & Closed Frontier",
                     "lessonIndex": 8,
                     "stageIndex": 4,
                     "searchTerm": "Oklahoma",
@@ -1288,20 +1288,20 @@
                       {
                         "id": "kt3_1_s2_q1_t1",
                         "tier": 5,
-                        "label": "100,000 raced in 1893 Cherokee Outlet Oklahoma Run",
+                        "label": "100,000 raced in 1893 Oklahoma Land Rush",
                         "lessonIndex": 8,
                         "stageIndex": 4,
                         "searchTerm": "Oklahoma",
-                        "gloss": "100,000 raced in 1893 Cherokee Outlet Oklahoma Run"
+                        "gloss": "100,000 raced in 1893 Oklahoma Land Rush"
                       },
                       {
                         "id": "kt3_1_s2_q1_t2",
                         "tier": 5,
-                        "label": "1890 Census declared the Indian Frontier closed",
+                        "label": "1890 Census declared the frontier closed",
                         "lessonIndex": 8,
                         "stageIndex": 4,
                         "searchTerm": "Oklahoma",
-                        "gloss": "1890 Census declared the Indian Frontier closed"
+                        "gloss": "1890 Census declared the frontier closed"
                       }
                     ]
                   }
@@ -1344,20 +1344,20 @@
                       {
                         "id": "kt3_2_s1_c1_t1",
                         "tier": 5,
-                        "label": "Pat Garrett shot Billy 1881; Earps fought at OK Corral",
+                        "label": "Garrett shot Billy 1881; Earps won OK Corral",
                         "lessonIndex": 9,
                         "stageIndex": 1,
                         "searchTerm": "Billy the Kid",
-                        "gloss": "Pat Garrett shot Billy 1881; Earps fought at OK Corral"
+                        "gloss": "Garrett shot Billy 1881; Earps won OK Corral"
                       },
                       {
                         "id": "kt3_2_s1_c1_t2",
                         "tier": 5,
-                        "label": "WSGA cattle barons hired 22 Texas gunmen in April 1892",
+                        "label": "WSGA cattle barons hired 22 gunmen in 1892",
                         "lessonIndex": 9,
                         "stageIndex": 1,
                         "searchTerm": "Billy the Kid",
-                        "gloss": "WSGA cattle barons hired 22 Texas gunmen in April 1892"
+                        "gloss": "WSGA cattle barons hired 22 gunmen in 1892"
                       }
                     ]
                   },
@@ -1365,7 +1365,7 @@
                     "id": "kt3_2_s1_q1",
                     "tier": 4,
                     "tag": "Conseq",
-                    "label": "KC Ranch Stand & TA Ranch Siege",
+                    "label": "1892 Invasion → TA Siege & WSGA Decline",
                     "lessonIndex": 9,
                     "stageIndex": 4,
                     "searchTerm": "Johnson County",
@@ -1374,20 +1374,20 @@
                       {
                         "id": "kt3_2_s1_q1_t1",
                         "tier": 5,
-                        "label": "Nate Champion held KC Ranch; 300 locals besieged TA Ranch",
+                        "label": "Champion held KC Ranch; 300 trapped Invaders",
                         "lessonIndex": 9,
                         "stageIndex": 4,
                         "searchTerm": "Johnson County",
-                        "gloss": "Nate Champion held KC Ranch; 300 locals besieged TA Ranch"
+                        "gloss": "Champion held KC Ranch; 300 trapped Invaders"
                       },
                       {
                         "id": "kt3_2_s1_q1_t2",
                         "tier": 5,
-                        "label": "US Cavalry rescued Invaders, ending WSGA political rule",
+                        "label": "US Cavalry saved Invaders, ending WSGA rule",
                         "lessonIndex": 9,
                         "stageIndex": 4,
                         "searchTerm": "Johnson County",
-                        "gloss": "US Cavalry rescued Invaders, ending WSGA political rule"
+                        "gloss": "US Cavalry saved Invaders, ending WSGA rule"
                       }
                     ]
                   }
@@ -1416,20 +1416,20 @@
                       {
                         "id": "kt3_2_s2_c1_t1",
                         "tier": 5,
-                        "label": "1874 Pahá Sápa gold rush broke 1868 Fort Laramie Treaty",
+                        "label": "1874 Pahá Sápa gold broke 1868 Laramie Treaty",
                         "lessonIndex": 10,
                         "stageIndex": 1,
                         "searchTerm": "Little Bighorn",
-                        "gloss": "1874 Pahá Sápa gold rush broke 1868 Fort Laramie Treaty"
+                        "gloss": "1874 Pahá Sápa gold broke 1868 Laramie Treaty"
                       },
                       {
                         "id": "kt3_2_s2_c1_t2",
                         "tier": 5,
-                        "label": "Sitting Bull & Crazy Horse wiped out Custer’s 260 men",
+                        "label": "Sitting Bull & Crazy Horse crushed Custer 1876",
                         "lessonIndex": 10,
                         "stageIndex": 1,
                         "searchTerm": "Little Bighorn",
-                        "gloss": "Sitting Bull & Crazy Horse wiped out Custer’s 260 men"
+                        "gloss": "Sitting Bull & Crazy Horse crushed Custer 1876"
                       }
                     ]
                   },
@@ -1437,7 +1437,7 @@
                     "id": "kt3_2_s2_q1",
                     "tier": 4,
                     "tag": "Conseq",
-                    "label": "Winter Subjugation & Wounded Knee 1890",
+                    "label": "1876 Defeat → Winter Seizure & Wounded Knee",
                     "lessonIndex": 10,
                     "stageIndex": 4,
                     "searchTerm": "Wounded Knee",
@@ -1446,20 +1446,20 @@
                       {
                         "id": "kt3_2_s2_q1_t1",
                         "tier": 5,
-                        "label": "Army winter campaigns seized Pahá Sápa; Sitting Bull killed",
+                        "label": "Army seized Pahá Sápa; Sitting Bull killed",
                         "lessonIndex": 10,
                         "stageIndex": 4,
                         "searchTerm": "Wounded Knee",
-                        "gloss": "Army winter campaigns seized Pahá Sápa; Sitting Bull killed"
+                        "gloss": "Army seized Pahá Sápa; Sitting Bull killed"
                       },
                       {
                         "id": "kt3_2_s2_q1_t2",
                         "tier": 5,
-                        "label": "7th Cavalry massacred 250+ Lakota at Wounded Knee Dec 1890",
+                        "label": "7th Cavalry killed 250+ at Wounded Knee 1890",
                         "lessonIndex": 10,
                         "stageIndex": 4,
                         "searchTerm": "Wounded Knee",
-                        "gloss": "7th Cavalry massacred 250+ Lakota at Wounded Knee Dec 1890"
+                        "gloss": "7th Cavalry killed 250+ at Wounded Knee 1890"
                       }
                     ]
                   }
@@ -1502,20 +1502,20 @@
                       {
                         "id": "kt3_3_s1_c1_t1",
                         "tier": 5,
-                        "label": "Factory belt leather ($1–$3 hides) & railroads drove slaughter",
+                        "label": "Hide trade ($1–$3) & rails drove slaughter",
                         "lessonIndex": 11,
                         "stageIndex": 0,
                         "searchTerm": "hide",
-                        "gloss": "Factory belt leather ($1–$3 hides) & railroads drove slaughter"
+                        "gloss": "Hide trade ($1–$3) & rails drove slaughter"
                       },
                       {
                         "id": "kt3_3_s1_c1_t2",
                         "tier": 5,
-                        "label": "Army welcomed hide hunters destroying Plains food supply",
+                        "label": "US Army backed hunters to starve the Plains",
                         "lessonIndex": 11,
                         "stageIndex": 0,
                         "searchTerm": "hide",
-                        "gloss": "Army welcomed hide hunters destroying Plains food supply"
+                        "gloss": "US Army backed hunters to starve the Plains"
                       }
                     ]
                   },
@@ -1523,7 +1523,7 @@
                     "id": "kt3_3_s1_q1",
                     "tier": 4,
                     "tag": "Conseq",
-                    "label": "Starvation & Spiritual Collapse",
+                    "label": "Buffalo Slaughter → Starvation & Collapse",
                     "lessonIndex": 11,
                     "stageIndex": 1,
                     "searchTerm": "extermination",
@@ -1532,20 +1532,20 @@
                       {
                         "id": "kt3_3_s1_q1_t1",
                         "tier": 5,
-                        "label": "Southern herd gone by 1875; northern herd gone by 1883",
+                        "label": "Southern herd gone 1875; northern gone 1883",
                         "lessonIndex": 11,
                         "stageIndex": 1,
                         "searchTerm": "extermination",
-                        "gloss": "Southern herd gone by 1875; northern herd gone by 1883"
+                        "gloss": "Southern herd gone 1875; northern gone 1883"
                       },
                       {
                         "id": "kt3_3_s1_q1_t2",
                         "tier": 5,
-                        "label": "Ended nomadic hunting, tipi hides & Sun Dance ceremonies",
+                        "label": "Ended nomadic life, tipi hides & Sun Dances",
                         "lessonIndex": 11,
                         "stageIndex": 1,
                         "searchTerm": "extermination",
-                        "gloss": "Ended nomadic hunting, tipi hides & Sun Dance ceremonies"
+                        "gloss": "Ended nomadic life, tipi hides & Sun Dances"
                       }
                     ]
                   }
@@ -1574,20 +1574,20 @@
                       {
                         "id": "kt3_3_s2_c1_t1",
                         "tier": 5,
-                        "label": "Corrupt rations, Indian Police & banned religious dances",
+                        "label": "Poor rations, Indian Police & banned dances",
                         "lessonIndex": 11,
                         "stageIndex": 2,
                         "searchTerm": "reservations",
-                        "gloss": "Corrupt rations, Indian Police & banned religious dances"
+                        "gloss": "Poor rations, Indian Police & banned dances"
                       },
                       {
                         "id": "kt3_3_s2_c1_t2",
                         "tier": 5,
-                        "label": "Carlisle boarding school cut hair & banned native tongues",
+                        "label": "Carlisle schools cut hair & banned languages",
                         "lessonIndex": 11,
                         "stageIndex": 2,
                         "searchTerm": "reservations",
-                        "gloss": "Carlisle boarding school cut hair & banned native tongues"
+                        "gloss": "Carlisle schools cut hair & banned languages"
                       }
                     ]
                   },
@@ -1595,7 +1595,7 @@
                     "id": "kt3_3_s2_q1",
                     "tier": 4,
                     "tag": "Conseq",
-                    "label": "1887 Dawes Allotments & Surplus Loss",
+                    "label": "1887 Dawes Act → Over Half of Land Lost",
                     "lessonIndex": 11,
                     "stageIndex": 3,
                     "searchTerm": "Dawes Act",
@@ -1604,20 +1604,20 @@
                       {
                         "id": "kt3_3_s2_q1_t1",
                         "tier": 5,
-                        "label": "160-acre individual family plots broke up tribal ownership",
+                        "label": "160-acre family plots broke tribal ownership",
                         "lessonIndex": 11,
                         "stageIndex": 3,
                         "searchTerm": "Dawes Act",
-                        "gloss": "160-acre individual family plots broke up tribal ownership"
+                        "gloss": "160-acre family plots broke tribal ownership"
                       },
                       {
                         "id": "kt3_3_s2_q1_t2",
                         "tier": 5,
-                        "label": "Indigenous nations lost over half their 1887 land by 1900",
+                        "label": "Over half of reservation land lost after 1887",
                         "lessonIndex": 11,
                         "stageIndex": 3,
                         "searchTerm": "Dawes Act",
-                        "gloss": "Indigenous nations lost over half their 1887 land by 1900"
+                        "gloss": "Over half of reservation land lost after 1887"
                       }
                     ]
                   }

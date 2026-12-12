@@ -33,23 +33,23 @@
             "id": "kt1_1",
             "code": "1.1",
             "tier": 2,
-            "label": "1 Medieval medicine: natural",
+            "label": "1.1 Medieval Ideas: Natural & Supernatural",
             "dateChip": "c1000–c1500",
             "lessonIndex": 0,
             "stageIndex": 0,
             "searchTerm": "Four Humours",
-            "q2Chain": "Supernatural Beliefs → Hippocrates & the Four → Galen’s Theory of Opposi",
+            "q2Chain": "Supernatural Beliefs → Hippocrates & Four Humours → Galen’s Theory of Opposites",
             "gloss": "Medieval medicine: natural, supernatural, and Islamic influences: Approaches including natural, supernatural, ideas of Hippocratic and Galenic methods and treatments; Medieval doctors: training, beliefs about cause of illness Four Humours, miasma, astrology, God; Contribution of Christianity to medical progress and hospitals; nature and importance of Islamic medicine and surgery Rhazes, Avicenna, Abulcasis",
             "children": [
               {
                 "id": "kt1_1_s1",
                 "tier": 3,
-                "label": "Supernatural Beliefs: God & Astrology &",
+                "label": "Supernatural Beliefs, God & Four Humours",
                 "dateChip": "c1000–1500",
                 "lessonIndex": 0,
                 "stageIndex": 0,
                 "searchTerm": "Four Humours",
-                "gloss": " ",
+                "gloss": "Medieval Britons believed God sent disease to punish sin and test faith, while physicians used astrology and Zodiac Man charts to check whether planetary alignments made treatments safe. Hippocrates rejected supernatural causes and argued the body contained Four Humours—blood, phlegm, yellow bile, and black bile—which caused illness whenever they fell out of balance.",
                 "children": [
                   {
                     "id": "kt1_1_s1_c1",
@@ -64,20 +64,20 @@
                       {
                         "id": "kt1_1_s1_c1_t1",
                         "tier": 5,
-                        "label": "supernatural: Belief that God sent illness",
+                        "label": "God & astrology blamed for medieval disease",
                         "lessonIndex": 0,
                         "stageIndex": 0,
                         "searchTerm": "supernatural",
-                        "gloss": "supernatural: Belief that God sent illness"
+                        "gloss": "Medieval Britons believed God sent disease to punish sin while planets governed bodily health."
                       },
                       {
                         "id": "kt1_1_s1_c1_t2",
                         "tier": 5,
-                        "label": "God: Taught ordinary people to seek",
+                        "label": "Sinners prayed and checked star charts first",
                         "lessonIndex": 0,
                         "stageIndex": 0,
                         "searchTerm": "God",
-                        "gloss": "God: Taught ordinary people to seek"
+                        "gloss": "Patients sought spiritual forgiveness and consulted Zodiac Man star charts before questioning physical causes."
                       }
                     ]
                   },
@@ -94,20 +94,20 @@
                       {
                         "id": "kt1_1_s1_c2_t1",
                         "tier": 5,
-                        "label": "natural: Ancient Greek natural theory",
+                        "label": "Four Humours: blood, phlegm, yellow/black bile",
                         "lessonIndex": 0,
                         "stageIndex": 1,
                         "searchTerm": "natural",
-                        "gloss": "natural: Ancient Greek natural theory"
+                        "gloss": "Hippocrates argued illness struck when the body’s Four Humours fell out of natural balance."
                       },
                       {
                         "id": "kt1_1_s1_c2_t2",
                         "tier": 5,
-                        "label": "Hippocratic: Offered a logical natural",
+                        "label": "Logical natural theory endured over 1,000 yrs",
                         "lessonIndex": 0,
                         "stageIndex": 1,
                         "searchTerm": "Hippocrates",
-                        "gloss": "Hippocratic: Offered a logical natural"
+                        "gloss": "The Four Humours offered a logical natural explanation that shaped European diagnosis for a millennium."
                       }
                     ]
                   }
@@ -116,12 +116,12 @@
               {
                 "id": "kt1_1_s2",
                 "tier": 3,
-                "label": "Galen’s Theory of Opposites & Miasma to",
+                "label": "Galen’s Theory of Opposites & Medieval Doctors",
                 "dateChip": "AD 129–1500",
                 "lessonIndex": 0,
                 "stageIndex": 2,
                 "searchTerm": "Four Humours",
-                "gloss": "  ",
+                "gloss": "Galen developed the Theory of Opposites and believed one Creator designed the body, so the Christian Church approved his books, while bad smells called miasma seemed to match filthy streets. Medieval doctors studied Galen and Hippocrates in Latin at universities like Oxford for seven years without practical experiments, diagnosing wealthy patients through urine charts, pulse checks, and star charts. Medieval doctors prescribed bloodletting with lancets, leeches, or heated cups, purging with emetics and laxative clysters, and complex herbal mixtures like theriac to force excess humours out..",
                 "children": [
                   {
                     "id": "kt1_1_s2_c1",
@@ -136,20 +136,20 @@
                       {
                         "id": "kt1_1_s2_c1_t1",
                         "tier": 5,
-                        "label": "Galenic: Roman expansion of humoral",
+                        "label": "Galen’s Theory of Opposites backed by Church",
                         "lessonIndex": 0,
                         "stageIndex": 2,
                         "searchTerm": "Galenic",
-                        "gloss": "Galenic: Roman expansion of humoral"
+                        "gloss": "Galen expanded humoral theory with Opposites and one Creator, winning Christian Church approval."
                       },
                       {
                         "id": "kt1_1_s2_c1_t2",
                         "tier": 5,
-                        "label": "Theory of Opposites: Locked Christian",
+                        "label": "Questioning Galen’s books looked like heresy",
                         "lessonIndex": 0,
                         "stageIndex": 2,
                         "searchTerm": "Theory of Opposites",
-                        "gloss": "Theory of Opposites: Locked Christian"
+                        "gloss": "Church backing locked universities onto Galen’s books for centuries and deterred critics."
                       }
                     ]
                   },
@@ -166,20 +166,20 @@
                       {
                         "id": "kt1_1_s2_c2_t1",
                         "tier": 5,
-                        "label": "medieval doctors: Seven-year book-based",
+                        "label": "Doctors trained 7 years in Latin book theory",
                         "lessonIndex": 0,
                         "stageIndex": 3,
                         "searchTerm": "medieval doctors",
-                        "gloss": "medieval doctors: Seven-year book-based"
+                        "gloss": "Medieval university doctors studied Latin textbooks for seven years without bedside experiments."
                       },
                       {
                         "id": "kt1_1_s2_c2_t2",
                         "tier": 5,
-                        "label": "seven-year training: Produced expensive",
+                        "label": "Physicians used urine flasks, pulse & stars",
                         "lessonIndex": 0,
                         "stageIndex": 3,
                         "searchTerm": "urine chart",
-                        "gloss": "seven-year training: Produced expensive"
+                        "gloss": "Expensive scholarly physicians diagnosed wealthy patients via urine charts, pulse checks, and astrology."
                       }
                     ]
                   },
@@ -196,20 +196,20 @@
                       {
                         "id": "kt1_1_s2_c3_t1",
                         "tier": 5,
-                        "label": "bloodletting: Attempt to drain excess",
+                        "label": "Bloodletting & purging drained excess humours",
                         "lessonIndex": 0,
                         "stageIndex": 4,
                         "searchTerm": "Bloodletting",
-                        "gloss": "bloodletting: Attempt to drain excess"
+                        "gloss": "Doctors bled patients with lancets or leeches and prescribed emetics to rebalance humours."
                       },
                       {
                         "id": "kt1_1_s2_c3_t2",
                         "tier": 5,
-                        "label": "leeches: Frequently weakened sick patients",
+                        "label": "Bleeding weakened patients yet endured widely",
                         "lessonIndex": 0,
                         "stageIndex": 4,
                         "searchTerm": "purging",
-                        "gloss": "leeches: Frequently weakened sick patients"
+                        "gloss": "Blood loss and purging often weakened the sick, yet doctors trusted Galenic logic for centuries."
                       }
                     ]
                   }
@@ -221,23 +221,23 @@
             "id": "kt1_2",
             "code": "1.2",
             "tier": 2,
-            "label": "2 Medieval surgery and medical",
+            "label": "1.2 Islamic Medicine & Medieval Surgery",
             "dateChip": "c1000–c1500",
             "lessonIndex": 1,
             "stageIndex": 0,
             "searchTerm": "Islamic medicine",
-            "q2Chain": "Islamic Medicine: Rhazes → Abulcasis & Knowledge → Barber-Surgeons, Cauteri",
+            "q2Chain": "Islamic Medicine: Rhazes → Abulcasis & Europe → Barber-Surgeons & Arderne",
             "gloss": "Medieval surgery and medical practitioners: Surgery in medieval times: ideas and techniques barber-surgeons, John of Arderne, cauterisation, wound men; Role of apothecaries, wise women, and herbal remedies",
             "children": [
               {
                 "id": "kt1_2_s1",
                 "tier": 3,
-                "label": "Islamic Medicine: Rhazes & Avicenna &",
+                "label": "Islamic Medicine: Rhazes, Avicenna & Abulcasis",
                 "dateChip": "c850–1200",
                 "lessonIndex": 1,
                 "stageIndex": 0,
                 "searchTerm": "Islamic medicine",
-                "gloss": " ",
+                "gloss": "Islamic hospitals treated all patients for free, Rhazes distinguished smallpox from measles and tested Galen clinically, and Avicenna’s Canon of Medicine became the core European textbook for centuries. Abulcasis invented over 200 illustrated surgical instruments and dissolving catgut stitches in Al-Tasrif, while trade, the Crusades, and translators in Spain and Salerno carried Arabic texts into Latin Europe.",
                 "children": [
                   {
                     "id": "kt1_2_s1_c1",
@@ -252,20 +252,20 @@
                       {
                         "id": "kt1_2_s1_c1_t1",
                         "tier": 5,
-                        "label": "Islamic medicine: Islamic religious duty to",
+                        "label": "Baghdad House of Wisdom saved Greek texts",
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "searchTerm": "Islamic medicine",
-                        "gloss": "Islamic medicine: Islamic religious duty to"
+                        "gloss": "Islamic duty to care for the sick led scholars to translate Greek medicine at Baghdad’s House of Wisdom."
                       },
                       {
                         "id": "kt1_2_s1_c1_t2",
                         "tier": 5,
-                        "label": "Rhazes: Preserved ancient Greek medicine",
+                        "label": "Rhazes & Avicenna led wards & clinical tests",
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "searchTerm": "Rhazes",
-                        "gloss": "Rhazes: Preserved ancient Greek medicine"
+                        "gloss": "Rhazes separated smallpox from measles, while Avicenna’s Canon taught clinical pharmacology to Europe."
                       }
                     ]
                   },
@@ -282,20 +282,20 @@
                       {
                         "id": "kt1_2_s1_c2_t1",
                         "tier": 5,
-                        "label": "Abulcasis: Illustrated surgical",
+                        "label": "Abulcasis illustrated 200 surgical tools",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "Abulcasis",
-                        "gloss": "Abulcasis: Illustrated surgical"
+                        "gloss": "Abulcasis’s encyclopaedia Al-Tasrif illustrated over 200 surgical instruments and catgut stitches."
                       },
                       {
                         "id": "kt1_2_s1_c2_t2",
                         "tier": 5,
-                        "label": "200 surgical instruments: Carried advanced",
+                        "label": "Spain, Italy & Crusades brought Arabic books",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "Abulcasis",
-                        "gloss": "200 surgical instruments: Carried advanced"
+                        "gloss": "Translations in Spain and Salerno carried Greek-Arabic medical texts straight into European universities."
                       }
                     ]
                   }
@@ -304,12 +304,12 @@
               {
                 "id": "kt1_2_s2",
                 "tier": 3,
-                "label": "Barber-Surgeons, Cauterisation & Wound",
+                "label": "Barber-Surgeons, John of Arderne & Wise Women",
                 "dateChip": "c1100–1450",
                 "lessonIndex": 1,
                 "stageIndex": 2,
                 "searchTerm": "Islamic medicine",
-                "gloss": "  ",
+                "gloss": "Barber-surgeons trained through apprenticeships, used Wound Man charts, wine as a mild antiseptic, and hot iron cauterisation to stop bleeding, but pain, blood loss, and infection barred deep operations. John of Arderne gained battlefield skill in the Hundred Years’ War, invented a painkilling ointment and specialist fistula operation achieving over 50% survival, and founded the Guild of Surgeons. Apothecaries mixed affordable herbal remedies and spices in town shops, while village wise women and midwives delivered babies and treated everyday ailments using effective plants like honey, willow bark, and garlic..",
                 "children": [
                   {
                     "id": "kt1_2_s2_c1",
@@ -324,20 +324,20 @@
                       {
                         "id": "kt1_2_s2_c1_t1",
                         "tier": 5,
-                        "label": "barber-surgeons: Constant medieval warfare",
+                        "label": "Warfare forced rapid external wound repairs",
                         "lessonIndex": 1,
                         "stageIndex": 2,
                         "searchTerm": "barber-surgeons",
-                        "gloss": "barber-surgeons: Constant medieval warfare"
+                        "gloss": "Constant medieval warfare demanded fast external wound repair without safe pain relief or germ theory."
                       },
                       {
                         "id": "kt1_2_s2_c1_t2",
                         "tier": 5,
-                        "label": "cauterisation: Forced surgeons to stick to",
+                        "label": "Hot cautery stopped bleeding; deep cuts lethal",
                         "lessonIndex": 1,
                         "stageIndex": 2,
                         "searchTerm": "wound men",
-                        "gloss": "cauterisation: Forced surgeons to stick to"
+                        "gloss": "Barber-surgeons used red-hot cauterisation on surface wounds because deep operations risked fatal shock."
                       }
                     ]
                   },
@@ -354,20 +354,20 @@
                       {
                         "id": "kt1_2_s2_c2_t1",
                         "tier": 5,
-                        "label": "John of Arderne: Battlefield experience in",
+                        "label": "John of Arderne honed skill in Hundred Yrs War",
                         "lessonIndex": 1,
                         "stageIndex": 3,
                         "searchTerm": "John of Arderne",
-                        "gloss": "John of Arderne: Battlefield experience in"
+                        "gloss": "English surgeon John of Arderne gained practical battlefield experience during the Hundred Years’ War."
                       },
                       {
                         "id": "kt1_2_s2_c2_t2",
                         "tier": 5,
-                        "label": "Practica: Proved an English surgeon could",
+                        "label": "Practica taught pain relief & 50%+ survival",
                         "lessonIndex": 1,
                         "stageIndex": 3,
                         "searchTerm": "John of Arderne",
-                        "gloss": "Practica: Proved an English surgeon could"
+                        "gloss": "Arderne’s Practica shared painkilling ointments and fistula operations achieving over 50% survival."
                       }
                     ]
                   },
@@ -384,20 +384,20 @@
                       {
                         "id": "kt1_2_s2_c3_t1",
                         "tier": 5,
-                        "label": "apothecaries: Ordinary families needing",
+                        "label": "Apothecaries & wise women offered cheap cures",
                         "lessonIndex": 1,
                         "stageIndex": 4,
                         "searchTerm": "apothecaries",
-                        "gloss": "apothecaries: Ordinary families needing"
+                        "gloss": "Ordinary families relied on apothecaries and village wise women when university physicians were unaffordable."
                       },
                       {
                         "id": "kt1_2_s2_c3_t2",
                         "tier": 5,
-                        "label": "wise women: Provided Britain’s real",
+                        "label": "Wise women blended herbal remedies with charms",
                         "lessonIndex": 1,
                         "stageIndex": 4,
                         "searchTerm": "wise women",
-                        "gloss": "wise women: Provided Britain’s real"
+                        "gloss": "Wise women delivered Britain’s everyday healthcare using effective herbs alongside traditional folk charms."
                       }
                     ]
                   }
@@ -409,23 +409,23 @@
             "id": "kt1_3",
             "code": "1.3",
             "tier": 2,
-            "label": "3 Public health in the Middle Ages",
+            "label": "1.3 Christianity & Medieval Public Health",
             "dateChip": "c1000–c1500",
             "lessonIndex": 2,
             "stageIndex": 0,
             "searchTerm": "Monastic hygiene",
-            "q2Chain": "Christianity: Helping & → Christian Hospitals → Monastic Hygiene Systems",
+            "q2Chain": "Christianity & Medicine → Christian Hospitals → Monastic Hygiene & Towns",
             "gloss": "Public health in the Middle Ages: Towns and monasteries: sanitation, water supplies, cesspits, rakers, and monastic hygiene systems; Limits of medieval town councils and king’s ordinances on street cleanliness",
             "children": [
               {
                 "id": "kt1_3_s1",
                 "tier": 3,
-                "label": "Christianity: Helping & Hindering",
+                "label": "Christianity, Monasteries & Medieval Hospitals",
                 "dateChip": "c1000–1500",
                 "lessonIndex": 2,
                 "stageIndex": 0,
                 "searchTerm": "Monastic hygiene",
-                "gloss": " ",
+                "gloss": "Christianity helped by preserving medical manuscripts, founding universities, and funding hospitals, yet hindered progress by promoting Galen’s authority, banning routine human dissection, and arresting critics like Roger Bacon. Over 1,100 Christian hospitals such as St Bartholomew’s and St Leonard’s offered warm beds, clean linen, wholesome food, and daily prayers—focused on care rather than medical cure—while separate lazar houses isolated lepers.",
                 "children": [
                   {
                     "id": "kt1_3_s1_c1",
@@ -440,20 +440,20 @@
                       {
                         "id": "kt1_3_s1_c1_t1",
                         "tier": 5,
-                        "label": "Christianity: Church control over",
+                        "label": "Church copied books yet banned dissection",
                         "lessonIndex": 2,
                         "stageIndex": 0,
                         "searchTerm": "Christianity",
-                        "gloss": "Christianity: Church control over"
+                        "gloss": "Christianity preserved manuscripts and founded universities, yet discouraged routine human dissection."
                       },
                       {
                         "id": "kt1_3_s1_c1_t2",
                         "tier": 5,
-                        "label": "monastic libraries: Kept medical literacy",
+                        "label": "Monastic libraries preserved ancient texts",
                         "lessonIndex": 2,
                         "stageIndex": 0,
                         "searchTerm": "Roger Bacon",
-                        "gloss": "monastic libraries: Kept medical literacy"
+                        "gloss": "Monastic scribes kept medical literacy alive across Europe while guarding Galenic authority from challenge."
                       }
                     ]
                   },
@@ -470,20 +470,20 @@
                       {
                         "id": "kt1_3_s1_c2_t1",
                         "tier": 5,
-                        "label": "Christian hospitals: Christian charity",
+                        "label": "Church built 1,100+ hospices & infirmaries",
                         "lessonIndex": 2,
                         "stageIndex": 1,
                         "searchTerm": "hospitals",
-                        "gloss": "Christian hospitals: Christian charity"
+                        "gloss": "Christian charity founded over 1,100 small hospitals and lazar houses across medieval England."
                       },
                       {
                         "id": "kt1_3_s1_c2_t2",
                         "tier": 5,
-                        "label": "St Bartholomew’s: Offered clean bedding",
+                        "label": "St Bartholomew’s offered beds, food & prayer",
                         "lessonIndex": 2,
                         "stageIndex": 1,
                         "searchTerm": "St Bartholomew’s",
-                        "gloss": "St Bartholomew’s: Offered clean bedding"
+                        "gloss": "Medieval Christian hospitals focused on warm beds, broth, and prayer rather than curing infectious disease."
                       }
                     ]
                   }
@@ -492,12 +492,12 @@
               {
                 "id": "kt1_3_s2",
                 "tier": 3,
-                "label": "Monastic Hygiene Systems & Clean Water",
+                "label": "Monastic Hygiene, Towns & Council Limits",
                 "dateChip": "c1150–1500",
                 "lessonIndex": 2,
                 "stageIndex": 2,
                 "searchTerm": "Monastic hygiene",
-                "gloss": "  ",
+                "gloss": "Monasteries were wealthy, isolated beside fast rivers, and followed strict rules linking cleanliness to godliness, building lead conduits, settling tanks, lavatorium wash-basins, and flushing rere-dorter latrines. Medieval towns suffered from unpaved muddy streets, butchers’ offal, leaking cesspits beside drinking wells, and fouled rivers, though councils did build conduits and hire rakers and gong farmers. Although town councils issued fines and king’s ordinances like the 1388 Statute of Cambridge banned dumping dung in rivers, low tax income, few officials, and ignorance of germs meant streets stayed filthy..",
                 "children": [
                   {
                     "id": "kt1_3_s2_c1",
@@ -512,20 +512,20 @@
                       {
                         "id": "kt1_3_s2_c1_t1",
                         "tier": 5,
-                        "label": "monasteries: Monastic rules linking",
+                        "label": "Monks linked physical cleanliness to godliness",
                         "lessonIndex": 2,
                         "stageIndex": 2,
                         "searchTerm": "monasteries",
-                        "gloss": "monasteries: Monastic rules linking"
+                        "gloss": "Monastic rules linked clean bodies to spiritual purity, backed by abbey wealth and fast rivers."
                       },
                       {
                         "id": "kt1_3_s2_c1_t2",
                         "tier": 5,
-                        "label": "monastic hygiene systems: Engineered",
+                        "label": "Lead pipes & flushing drains kept abbeys clean",
                         "lessonIndex": 2,
                         "stageIndex": 2,
                         "searchTerm": "monastic hygiene systems",
-                        "gloss": "monastic hygiene systems: Engineered"
+                        "gloss": "Monasteries engineered Britain’s cleanest water pipes, settling tanks, wash-basins, and flushing latrines."
                       }
                     ]
                   },
@@ -542,20 +542,20 @@
                       {
                         "id": "kt1_3_s2_c2_t1",
                         "tier": 5,
-                        "label": "towns: Rapid urban crowding",
+                        "label": "Towns suffered leaking cesspits & raw offal",
                         "lessonIndex": 2,
                         "stageIndex": 3,
                         "searchTerm": "towns",
-                        "gloss": "towns: Rapid urban crowding"
+                        "gloss": "Rapid urban crowding, butcher waste, and leaking cesspits fouled medieval town wells and rivers."
                       },
                       {
                         "id": "kt1_3_s2_c2_t2",
                         "tier": 5,
-                        "label": "sanitation: Exposed urban citizens to",
+                        "label": "Rakers & gong farmers struggled against filth",
                         "lessonIndex": 2,
                         "stageIndex": 3,
                         "searchTerm": "water supplies",
-                        "gloss": "sanitation: Exposed urban citizens to"
+                        "gloss": "Towns hired rakers and gong farmers to clear streets, yet residents still drank polluted water."
                       }
                     ]
                   },
@@ -572,20 +572,20 @@
                       {
                         "id": "kt1_3_s2_c3_t1",
                         "tier": 5,
-                        "label": "town councils: Royal decrees and local",
+                        "label": "1388 Statute of Cambridge & town by-laws",
                         "lessonIndex": 2,
                         "stageIndex": 4,
                         "searchTerm": "town councils",
-                        "gloss": "town councils: Royal decrees and local"
+                        "gloss": "Royal decrees like the 1388 Statute of Cambridge fined street dumpers, yet lacked inspectors."
                       },
                       {
                         "id": "kt1_3_s2_c3_t2",
                         "tier": 5,
-                        "label": "king’s ordinances: Left medieval public",
+                        "label": "Low taxes & no germ theory kept towns dirty",
                         "lessonIndex": 2,
                         "stageIndex": 4,
                         "searchTerm": "king’s ordinances",
-                        "gloss": "king’s ordinances: Left medieval public"
+                        "gloss": "Medieval rulers lacked tax revenue, enforcement officers, and germ knowledge to keep streets clean."
                       }
                     ]
                   }
@@ -597,23 +597,23 @@
             "id": "kt1_4",
             "code": "1.4",
             "tier": 2,
-            "label": "4 The Black Death in Britain",
+            "label": "1.4 The Black Death in Britain, 1348–49",
             "dateChip": "1348–1350",
             "lessonIndex": 3,
             "stageIndex": 0,
             "searchTerm": "Black Death",
-            "q2Chain": "Arrival & Symptoms of → Beliefs About Causes → Supernatural Responses",
+            "q2Chain": "Arrival & Symptoms → Beliefs About Causes → Flagellants, Posies & Quarantine",
             "gloss": "The Black Death in Britain, 1348–1349: Beliefs about causes of the Black Death God, planets, miasma, humours; Treatments, prevention attempts flagellants, quarantine, herbal posies, and social/public health impact",
             "children": [
               {
                 "id": "kt1_4_s1",
                 "tier": 3,
-                "label": "Arrival & Symptoms of the Black Death &",
+                "label": "Black Death Arrival (1348) & Believed Causes",
                 "dateChip": "Jun 1348–1350",
                 "lessonIndex": 3,
                 "stageIndex": 0,
                 "searchTerm": "Black Death",
-                "gloss": " ",
+                "gloss": "Carried along trade routes to Melcombe Regis in Dorset in June 1348, the Black Death struck in bubonic form (painful swollen buboes) and airborne pneumonic form, killing victims within days. Medieval Britons blamed the Black Death on God punishing human sin, a rare 1345 alignment of planets, poisonous miasma air, and unbalanced Four Humours—never suspecting fleas or bacteria.",
                 "children": [
                   {
                     "id": "kt1_4_s1_c1",
@@ -628,20 +628,20 @@
                       {
                         "id": "kt1_4_s1_c1_t1",
                         "tier": 5,
-                        "label": "Black Death: Plague-carrying rats and fleas",
+                        "label": "Rats & fleas brought plague to Dorset in 1348",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "Black Death",
-                        "gloss": "Black Death: Plague-carrying rats and fleas"
+                        "gloss": "Plague-carrying rats and fleas reached Melcombe Regis on merchant ships in June 1348."
                       },
                       {
                         "id": "kt1_4_s1_c1_t2",
                         "tier": 5,
-                        "label": "Melcombe Regis: Swept through crowded ports",
+                        "label": "Black Death killed over a third of Britons",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "buboes",
-                        "gloss": "Melcombe Regis: Swept through crowded ports"
+                        "gloss": "Bubonic and pneumonic plague swept ports and villages within eighteen months, killing 30–40% of Britons."
                       }
                     ]
                   },
@@ -658,20 +658,20 @@
                       {
                         "id": "kt1_4_s1_c2_t1",
                         "tier": 5,
-                        "label": "God’s punishment: Total ignorance of",
+                        "label": "People blamed God, 1345 planets & miasma",
                         "lessonIndex": 3,
                         "stageIndex": 1,
                         "searchTerm": "God",
-                        "gloss": "God’s punishment: Total ignorance of"
+                        "gloss": "Ignorant of bacteria, people blamed God’s anger, a 1345 planetary alignment, miasma, and humours."
                       },
                       {
                         "id": "kt1_4_s1_c2_t2",
                         "tier": 5,
-                        "label": "planets: Prevented medieval Britons from",
+                        "label": "Wrong theories hid true rat-flea transmission",
                         "lessonIndex": 3,
                         "stageIndex": 1,
                         "searchTerm": "planets",
-                        "gloss": "planets: Prevented medieval Britons from"
+                        "gloss": "Because every trusted theory pointed elsewhere, medieval Britons never targeted rats or fleas."
                       }
                     ]
                   }
@@ -680,12 +680,12 @@
               {
                 "id": "kt1_4_s2",
                 "tier": 3,
-                "label": "Supernatural Responses: Flagellants &",
+                "label": "Flagellants, Treatments, Quarantine & Impact",
                 "dateChip": "1348–1349",
                 "lessonIndex": 3,
                 "stageIndex": 2,
                 "searchTerm": "Black Death",
-                "gloss": "  ",
+                "gloss": "Priests led fasting, prayers, and candlelit processions, people wore charms and lit huge church candles, and bands of flagellants marched from town to town whipping themselves to beg God’s forgiveness. Doctors tried bloodletting, lancing buboes, and strapping plucked chickens to sores, while prevention included carrying herbal posies, lighting sweet fires against miasma, and early quarantine of ships and sick houses. Killing around 40% of Britain’s population caused severe labour shortages, higher peasant wages, the 1351 Statute of Labourers, the 1381 Peasants’ Revolt, and temporary royal clean-up laws—yet medical beliefs barely changed..",
                 "children": [
                   {
                     "id": "kt1_4_s2_c1",
@@ -700,20 +700,20 @@
                       {
                         "id": "kt1_4_s2_c1_t1",
                         "tier": 5,
-                        "label": "flagellants: Desperate efforts to beg God",
+                        "label": "Flagellants whipped themselves to beg mercy",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "flagellants",
-                        "gloss": "flagellants: Desperate efforts to beg God"
+                        "gloss": "Desperate people marched between towns whipping themselves, fasting, and praying for God’s mercy."
                       },
                       {
                         "id": "kt1_4_s2_c1_t2",
                         "tier": 5,
-                        "label": "whipping: Gathered thousands into crowded",
+                        "label": "Crowded processions spread airborne plague",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "flagellants",
-                        "gloss": "whipping: Gathered thousands into crowded"
+                        "gloss": "Gathering thousands into crowded penitent processions accidentally spread pneumonic plague faster."
                       }
                     ]
                   },
@@ -730,20 +730,20 @@
                       {
                         "id": "kt1_4_s2_c2_t1",
                         "tier": 5,
-                        "label": "lancing buboes: Doctors drained blood",
+                        "label": "Doctors lanced buboes & bled dying victims",
                         "lessonIndex": 3,
                         "stageIndex": 3,
                         "searchTerm": "herbal posies",
-                        "gloss": "lancing buboes: Doctors drained blood"
+                        "gloss": "Doctors bled patients, lanced swollen buboes, and strapped live chickens onto sores without success."
                       },
                       {
                         "id": "kt1_4_s2_c2_t2",
                         "tier": 5,
-                        "label": "bloodletting: Quarantine and keeping",
+                        "label": "Posies & 40-day quarantine slowed spread",
                         "lessonIndex": 3,
                         "stageIndex": 3,
                         "searchTerm": "quarantine",
-                        "gloss": "bloodletting: Quarantine and keeping"
+                        "gloss": "Burning herbs failed against miasma, though isolating sick houses and forty-day ship quarantine helped."
                       }
                     ]
                   },
@@ -760,20 +760,20 @@
                       {
                         "id": "kt1_4_s2_c3_t1",
                         "tier": 5,
-                        "label": "around 40% population loss: Loss of around",
+                        "label": "~40% population loss caused labour shortages",
                         "lessonIndex": 3,
                         "stageIndex": 4,
                         "searchTerm": "Peasants’ Revolt of 1381",
-                        "gloss": "around 40% population loss: Loss of around"
+                        "gloss": "Losing around 40% of Britain’s people caused acute labour shortages and broke strict feudal control."
                       },
                       {
                         "id": "kt1_4_s2_c3_t2",
                         "tier": 5,
-                        "label": "labour shortages: Shook England’s social",
+                        "label": "1351 pay caps & 1381 revolt; Galen endured",
                         "lessonIndex": 3,
                         "stageIndex": 4,
                         "searchTerm": "Peasants’ Revolt of 1381",
-                        "gloss": "labour shortages: Shook England’s social"
+                        "gloss": "Labour shortages sparked the 1351 wage freeze and 1381 Peasants’ Revolt, while Galenic theory stayed intact."
                       }
                     ]
                   }
@@ -800,23 +800,23 @@
             "id": "kt2_1",
             "code": "2.1",
             "tier": 2,
-            "label": "1 The impact of the Renaissance on",
+            "label": "2.1 Renaissance Anatomy & Physiology",
             "dateChip": "c1500–1660",
             "lessonIndex": 4,
             "stageIndex": 0,
             "searchTerm": "Renaissance",
-            "q2Chain": "Renaissance, Print & → Andreas Vesalius & the → Ambroise Paré & Battlefi",
+            "q2Chain": "Renaissance, Print & Science → Vesalius & Anatomy → Paré, Harvey & Limits",
             "gloss": "The impact of the Renaissance on Britain: Challenge to medical authority in anatomy, physiology, and surgery: Andreas Vesalius, Ambroise Paré, and William Harvey; Role of the printing press, Royal Society, and scientific method in spreading ideas",
             "children": [
               {
                 "id": "kt2_1_s1",
                 "tier": 3,
-                "label": "Renaissance, Print & the Royal Society",
+                "label": "Renaissance Print, Royal Society & Vesalius",
                 "dateChip": "c1450–1660",
                 "lessonIndex": 4,
                 "stageIndex": 0,
                 "searchTerm": "Renaissance",
-                "gloss": " ",
+                "gloss": "The printing press spread accurate, cheap medical books and diagrams beyond Church control, while the Royal Society (1660) promoted the scientific method—testing claims through experiments and publishing Philosophical Transactions. Andreas Vesalius dissected executed criminals himself at Padua and published On the Fabric of the Human Body (1543), proving Galen wrong on the jawbone, breastbone, and heart septum.",
                 "children": [
                   {
                     "id": "kt2_1_s1_c1",
@@ -831,20 +831,20 @@
                       {
                         "id": "kt2_1_s1_c1_t1",
                         "tier": 5,
-                        "label": "Renaissance: Movable-type printing and",
+                        "label": "Printing press spread new medical books fast",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "Renaissance",
-                        "gloss": "Renaissance: Movable-type printing and"
+                        "gloss": "Movable-type printing spread accurate medical texts and drawings cheaply beyond Church censorship."
                       },
                       {
                         "id": "kt2_1_s1_c1_t2",
                         "tier": 5,
-                        "label": "printing press: Allowed accurate anatomical",
+                        "label": "1660 Royal Society championed experiments",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "printing press",
-                        "gloss": "printing press: Allowed accurate anatomical"
+                        "gloss": "Founded in 1660, the Royal Society published experimental proof in Philosophical Transactions."
                       }
                     ]
                   },
@@ -861,20 +861,20 @@
                       {
                         "id": "kt2_1_s1_c2_t1",
                         "tier": 5,
-                        "label": "Andreas Vesalius: Hands-on human",
+                        "label": "Vesalius dissected human bodies at Padua",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "anatomy",
-                        "gloss": "Andreas Vesalius: Hands-on human"
+                        "gloss": "Andreas Vesalius dissected executed criminals himself, publishing De Humani Corporis Fabrica in 1543."
                       },
                       {
                         "id": "kt2_1_s1_c2_t2",
                         "tier": 5,
-                        "label": "anatomy: Proved doctors had to inspect real",
+                        "label": "Proved 300+ Galenic anatomy errors wrong",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "Andreas Vesalius",
-                        "gloss": "anatomy: Proved doctors had to inspect real"
+                        "gloss": "Vesalius proved Galen wrong on the jawbone, breastbone, and heart septum through direct observation."
                       }
                     ]
                   }
@@ -883,12 +883,12 @@
               {
                 "id": "kt2_1_s2",
                 "tier": 3,
-                "label": "Ambroise Paré & Battlefield Surgery to",
+                "label": "Ambroise Paré, William Harvey & Care Limits",
                 "dateChip": "1536–1575",
                 "lessonIndex": 4,
                 "stageIndex": 2,
                 "searchTerm": "Renaissance",
-                "gloss": "  ",
+                "gloss": "During war in 1536, Ambroise Paré ran out of boiling oil by chance and used a soothing ointment of egg yolk, rose oil, and turpentine that healed soldiers far better, later replacing cautery with silk ligatures. William Harvey studied Padua’s vein valves, dissected cold-blooded animals, calculated how much blood the heart pumped, and proved in De Motu Cordis (1628) that the heart pumps one continuous supply of blood in a closed loop. Conservative physicians mocked Harvey and patients left him, doctors still lacked germ theory or anaesthetics and kept prescribing bloodletting, and capillaries remained unseen until Malpighi’s microscope in 1661..",
                 "children": [
                   {
                     "id": "kt2_1_s2_c1",
@@ -903,20 +903,20 @@
                       {
                         "id": "kt2_1_s2_c1_t1",
                         "tier": 5,
-                        "label": "Ambroise Paré: Chance shortage of boiling",
+                        "label": "Paré ran out of boiling oil at Turin 1536",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "Ambroise Paré",
-                        "gloss": "Ambroise Paré: Chance shortage of boiling"
+                        "gloss": "A chance shortage of boiling oil in 1536 led Ambroise Paré to test a soothing rose-oil ointment."
                       },
                       {
                         "id": "kt2_1_s2_c1_t2",
                         "tier": 5,
-                        "label": "surgery: Replaced agonising boiling oil and",
+                        "label": "Silk ligatures replaced agonising hot irons",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "surgery",
-                        "gloss": "surgery: Replaced agonising boiling oil and"
+                        "gloss": "Paré tied bleeding arteries with silk ligatures instead of burning irons, though dirty hands risked sepsis."
                       }
                     ]
                   },
@@ -933,20 +933,20 @@
                       {
                         "id": "kt2_1_s2_c2_t1",
                         "tier": 5,
-                        "label": "William Harvey: Careful measurements and",
+                        "label": "Harvey proved heart pumps blood in closed loop",
                         "lessonIndex": 4,
                         "stageIndex": 3,
                         "searchTerm": "William Harvey",
-                        "gloss": "William Harvey: Careful measurements and"
+                        "gloss": "William Harvey measured heart output and vein valves to prove blood circulates in one closed loop (1628)."
                       },
                       {
                         "id": "kt2_1_s2_c2_t2",
                         "tier": 5,
-                        "label": "physiology: Shattered Galen’s theory of how",
+                        "label": "Shattered Galen’s claim blood was burnt up",
                         "lessonIndex": 4,
                         "stageIndex": 3,
                         "searchTerm": "physiology",
-                        "gloss": "physiology: Shattered Galen’s theory of how"
+                        "gloss": "De Motu Cordis shattered Galen’s claim that the liver made new blood continuously to be burnt up."
                       }
                     ]
                   },
@@ -963,20 +963,20 @@
                       {
                         "id": "kt2_1_s2_c3_t1",
                         "tier": 5,
-                        "label": "slow acceptance: Stubborn loyalty to",
+                        "label": "Doctors clung to bleeding & humoral cures",
                         "lessonIndex": 4,
                         "stageIndex": 4,
                         "searchTerm": "capillaries",
-                        "gloss": "slow acceptance: Stubborn loyalty to"
+                        "gloss": "Conservative physicians mocked Harvey and kept bleeding patients without germ theory or anaesthetics."
                       },
                       {
                         "id": "kt2_1_s2_c3_t2",
                         "tier": 5,
-                        "label": "lost patients: Meant ordinary sick Britons",
+                        "label": "Ordinary patients saw little daily benefit",
                         "lessonIndex": 4,
                         "stageIndex": 4,
                         "searchTerm": "capillaries",
-                        "gloss": "lost patients: Meant ordinary sick Britons"
+                        "gloss": "Ordinary sick Britons felt little immediate cure in the 1600s despite major anatomical breakthroughs."
                       }
                     ]
                   }
@@ -988,23 +988,23 @@
             "id": "kt2_2",
             "code": "2.2",
             "tier": 2,
-            "label": "2 Dealing with disease and the Great",
+            "label": "2.2 Treatments, Quacks & Great Plague 1665",
             "dateChip": "c1500–1760",
             "lessonIndex": 5,
             "stageIndex": 0,
             "searchTerm": "Cinchona bark",
-            "q2Chain": "Traditional vs New Treat → Quackery & Patent Medici → The Great Plague of",
+            "q2Chain": "Traditional vs New Cures → Quackery & Patent Drugs → Great Plague & Hospitals",
             "gloss": "Dealing with disease and the Great Plague of 1665: Traditional and new methods of treatments; quackery and patent medicines; The Great Plague of London 1665: beliefs about causes, plague doctors, and Lord Mayor’s orders",
             "children": [
               {
                 "id": "kt2_2_s1",
                 "tier": 3,
-                "label": "Traditional vs New Treatments &",
+                "label": "Traditional vs New Cures & Patent Quackery",
                 "dateChip": "1500–1750",
                 "lessonIndex": 5,
                 "stageIndex": 0,
                 "searchTerm": "Cinchona bark",
-                "gloss": " ",
+                "gloss": "While bloodletting continued, global trade brought new remedies like Peruvian cinchona bark for malaria, and Thomas Sydenham championed bedside observation, iron for anaemia, and cool therapy instead of heavy bleeding. With licensed doctors expensive and no laws regulating drugs, travelling quacks used newspapers and showmanship to sell patent medicines like Daffy’s Elixir laced with alcohol or opium that numbed pain without curing disease.",
                 "children": [
                   {
                     "id": "kt2_2_s1_c1",
@@ -1019,20 +1019,20 @@
                       {
                         "id": "kt2_2_s1_c1_t1",
                         "tier": 5,
-                        "label": "traditional and new methods: Global voyages",
+                        "label": "Trade brought New World cinchona bark",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "traditional and new methods",
-                        "gloss": "traditional and new methods: Global voyages"
+                        "gloss": "Global voyages brought Peruvian cinchona bark (quinine) for malaria alongside Sydenham’s bedside study."
                       },
                       {
                         "id": "kt2_2_s1_c1_t2",
                         "tier": 5,
-                        "label": "cinchona bark: Added genuine imported cures",
+                        "label": "Sydenham championed cool therapy & iron",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "cinchona bark",
-                        "gloss": "cinchona bark: Added genuine imported cures"
+                        "gloss": "Thomas Sydenham promoted careful symptom observation, iron for anaemia, and cool fever care."
                       }
                     ]
                   },
@@ -1049,20 +1049,20 @@
                       {
                         "id": "kt2_2_s1_c2_t1",
                         "tier": 5,
-                        "label": "quackery: Growing towns",
+                        "label": "Growing towns & ads fuelled quack cure-alls",
                         "lessonIndex": 5,
                         "stageIndex": 1,
                         "searchTerm": "quackery",
-                        "gloss": "quackery: Growing towns"
+                        "gloss": "Unregulated newspapers and growing cities created a booming market for travelling medical quacks."
                       },
                       {
                         "id": "kt2_2_s1_c2_t2",
                         "tier": 5,
-                        "label": "patent medicines: Exploited desperate sick",
+                        "label": "Alcohol & opium elixirs numbed pain only",
                         "lessonIndex": 5,
                         "stageIndex": 1,
                         "searchTerm": "patent medicines",
-                        "gloss": "patent medicines: Exploited desperate sick"
+                        "gloss": "Patent medicines like Daffy’s Elixir used alcohol or opium to numb pain without curing illness."
                       }
                     ]
                   }
@@ -1071,12 +1071,12 @@
               {
                 "id": "kt2_2_s2",
                 "tier": 3,
-                "label": "The Great Plague of London to Voluntary",
+                "label": "Great Plague (1665) & Voluntary Hospitals",
                 "dateChip": "1665",
                 "lessonIndex": 5,
                 "stageIndex": 2,
                 "searchTerm": "Cinchona bark",
-                "gloss": "  ",
+                "gloss": "Killing up to 100,000 Londoners, the 1665 Great Plague revealed strong continuity with 1348: people still blamed God, planets, and miasma, and hired plague doctors wearing herb-stuffed beak masks while still missing fleas. The Lord Mayor’s orders enforced strict 40-day house quarantine marked by red crosses and armed watchmen, employed female searchers of the dead, banned theatres and funerals, burned street fires, and culled stray animals. Funded by wealthy donors, voluntary hospitals like Guy’s (1724) and Thomas Coram’s Foundling Hospital (1741) replaced closed monastic hospices, employed doctors to cure the sick, and became teaching centres..",
                 "children": [
                   {
                     "id": "kt2_2_s2_c1",
@@ -1091,20 +1091,20 @@
                       {
                         "id": "kt2_2_s2_c1_t1",
                         "tier": 5,
-                        "label": "Great Plague of London: Catastrophic return",
+                        "label": "1665 Great Plague killed ~100,000 Londoners",
                         "lessonIndex": 5,
                         "stageIndex": 2,
                         "searchTerm": "Great Plague of London",
-                        "gloss": "Great Plague of London: Catastrophic return"
+                        "gloss": "The 1665 Great Plague killed up to 100,000 Londoners while beliefs barely changed since 1348."
                       },
                       {
                         "id": "kt2_2_s2_c1_t2",
                         "tier": 5,
-                        "label": "100,000 dead: Exposed how little medical",
+                        "label": "Beak-masked plague doctors still missed fleas",
                         "lessonIndex": 5,
                         "stageIndex": 2,
                         "searchTerm": "Bills of Mortality",
-                        "gloss": "100,000 dead: Exposed how little medical"
+                        "gloss": "Plague doctors wore herb-stuffed leather beak masks against miasma while missing rat fleas completely."
                       }
                     ]
                   },
@@ -1121,20 +1121,20 @@
                       {
                         "id": "kt2_2_s2_c2_t1",
                         "tier": 5,
-                        "label": "Lord Mayor’s orders: Stronger local",
+                        "label": "Lord Mayor’s orders enforced 40-day lock-ins",
                         "lessonIndex": 5,
                         "stageIndex": 3,
                         "searchTerm": "Lord Mayor’s orders",
-                        "gloss": "Lord Mayor’s orders: Stronger local"
+                        "gloss": "Watchmen guarded quarantined houses marked with red crosses while theatres and funerals were banned."
                       },
                       {
                         "id": "kt2_2_s2_c2_t2",
                         "tier": 5,
-                        "label": "red crosses: Showed much tougher local",
+                        "label": "Culling cats & dogs accidentally aided rats",
                         "lessonIndex": 5,
                         "stageIndex": 3,
                         "searchTerm": "Lord Mayor’s orders",
-                        "gloss": "red crosses: Showed much tougher local"
+                        "gloss": "Stricter local action beat 1348, yet killing stray cats and dogs let plague-carrying rats multiply."
                       }
                     ]
                   },
@@ -1151,20 +1151,20 @@
                       {
                         "id": "kt2_2_s2_c3_t1",
                         "tier": 5,
-                        "label": "voluntary hospitals: Enlightenment charity",
+                        "label": "Donors built Guy’s (1724) & Foundling (1741)",
                         "lessonIndex": 5,
                         "stageIndex": 4,
                         "searchTerm": "voluntary hospitals",
-                        "gloss": "voluntary hospitals: Enlightenment charity"
+                        "gloss": "Enlightenment donors funded voluntary hospitals like Guy’s (1724) and Coram’s Foundling Hospital (1741)."
                       },
                       {
                         "id": "kt2_2_s2_c3_t2",
                         "tier": 5,
-                        "label": "Guy’s Hospital: Transformed British",
+                        "label": "Hospitals shifted from prayer to curing sick",
                         "lessonIndex": 5,
                         "stageIndex": 4,
                         "searchTerm": "Guy’s Hospital",
-                        "gloss": "Guy’s Hospital: Transformed British"
+                        "gloss": "Voluntary hospitals replaced closed monasteries as medical centres employing doctors to cure and teach."
                       }
                     ]
                   }
@@ -1176,23 +1176,23 @@
             "id": "kt2_3",
             "code": "2.3",
             "tier": 2,
-            "label": "3 Growth of hospitals and John Hunter",
+            "label": "2.3 Voluntary Hospitals & John Hunter",
             "dateChip": "c1745–c1800",
             "lessonIndex": 6,
             "stageIndex": 0,
             "searchTerm": "Company of Surgeons",
-            "q2Chain": "Rising Status & Training → John Hunter’s Scientific → Hunter’s Anatomical",
+            "q2Chain": "Surgeons’ Rising Status → Hunter’s Scientific Surgery → Anatomical Collections",
             "gloss": "Growth of hospitals and John Hunter: Changes to the training and status of surgeons and physicians; founding of voluntary hospitals e.g. Guy’s, Foundling Hospital; Work of John Hunter: scientific surgery, anatomical collections, and training British surgeons",
             "children": [
               {
                 "id": "kt2_3_s1",
                 "tier": 3,
-                "label": "Rising Status & Training of Surgeons &",
+                "label": "Surgeons’ Rising Status & John Hunter",
                 "dateChip": "1745–1800",
                 "lessonIndex": 6,
                 "stageIndex": 0,
                 "searchTerm": "Company of Surgeons",
-                "gloss": " ",
+                "gloss": "In 1745 surgeons split from barbers to form the Company of Surgeons (later Royal College of Surgeons, 1800), requiring hospital ward training and formal exams, while Edinburgh and London hospitals modernised medical study. Scottish pioneer John Hunter applied experiments to battlefield wounds and anatomy, famously proving in 1785 that tying an artery above a knee aneurysm saved a coachman’s leg without risky amputation.",
                 "children": [
                   {
                     "id": "kt2_3_s1_c1",
@@ -1207,20 +1207,20 @@
                       {
                         "id": "kt2_3_s1_c1_t1",
                         "tier": 5,
-                        "label": "training and status: Surgeons breaking away",
+                        "label": "1745 Company of Surgeons split from barbers",
                         "lessonIndex": 6,
                         "stageIndex": 0,
                         "searchTerm": "surgeons",
-                        "gloss": "training and status: Surgeons breaking away"
+                        "gloss": "Surgeons broke from barbers in 1745 and formed the Royal College of Surgeons in 1800 with exams."
                       },
                       {
                         "id": "kt2_3_s1_c1_t2",
                         "tier": 5,
-                        "label": "surgeons and physicians: Raised British",
+                        "label": "Ward training raised surgery to a profession",
                         "lessonIndex": 6,
                         "stageIndex": 0,
                         "searchTerm": "physicians",
-                        "gloss": "surgeons and physicians: Raised British"
+                        "gloss": "Mandatory training on voluntary hospital wards raised surgery from a manual trade to a respected profession."
                       }
                     ]
                   },
@@ -1237,20 +1237,20 @@
                       {
                         "id": "kt2_3_s1_c2_t1",
                         "tier": 5,
-                        "label": "John Hunter: Applying Enlightenment",
+                        "label": "John Hunter tested anatomy by experiment",
                         "lessonIndex": 6,
                         "stageIndex": 1,
                         "searchTerm": "John Hunter",
-                        "gloss": "John Hunter: Applying Enlightenment"
+                        "gloss": "Scottish pioneer John Hunter applied Enlightenment experiments to battlefield wounds and human anatomy."
                       },
                       {
                         "id": "kt2_3_s1_c2_t2",
                         "tier": 5,
-                        "label": "scientific surgery: Proved careful",
+                        "label": "1785 aneurysm tie saved a coachman’s leg",
                         "lessonIndex": 6,
                         "stageIndex": 1,
                         "searchTerm": "scientific surgery",
-                        "gloss": "scientific surgery: Proved careful"
+                        "gloss": "In 1785 Hunter tied an artery above a knee aneurysm, saving a coachman’s limb without amputation."
                       }
                     ]
                   }
@@ -1259,12 +1259,12 @@
               {
                 "id": "kt2_3_s2",
                 "tier": 3,
-                "label": "Hunter’s Anatomical Collections &",
+                "label": "Hunter’s 14,000 Specimens & Surgical Limits",
                 "dateChip": "1760–1793",
                 "lessonIndex": 6,
                 "stageIndex": 2,
                 "searchTerm": "Company of Surgeons",
-                "gloss": "  ",
+                "gloss": "Hunter built an anatomical collection of nearly 14,000 human and animal specimens to teach pathology and surgery, though strict limits on legal corpses forced London anatomy schools to buy bodies from grave-robbing resurrection men. As surgeon to King George III and teacher at St George’s Hospital, Hunter trained hundreds of British surgeons—including Edward Jenner—urging \"Don’t think, try\" and publishing influential books on wounds, teeth, and blood. Without anaesthetics or germ theory, operations remained agonisingly fast races against shock and infection, while male colleges excluded women and man-midwives pushed traditional female midwives aside..",
                 "children": [
                   {
                     "id": "kt2_3_s2_c1",
@@ -1279,20 +1279,20 @@
                       {
                         "id": "kt2_3_s2_c1_t1",
                         "tier": 5,
-                        "label": "anatomical collections: Collecting",
+                        "label": "Hunter amassed nearly 14,000 specimens",
                         "lessonIndex": 6,
                         "stageIndex": 2,
                         "searchTerm": "anatomical collections",
-                        "gloss": "anatomical collections: Collecting"
+                        "gloss": "John Hunter collected nearly 14,000 preserved human and animal specimens to compare healthy and sick tissue."
                       },
                       {
                         "id": "kt2_3_s2_c1_t2",
                         "tier": 5,
-                        "label": "14,000 specimens: Created Britain’s",
+                        "label": "Corpse shortage fed grave-robbing body trade",
                         "lessonIndex": 6,
                         "stageIndex": 2,
                         "searchTerm": "\"resurrection men\"",
-                        "gloss": "14,000 specimens: Created Britain’s"
+                        "gloss": "Strict legal limits on corpses forced London anatomy schools to buy bodies from resurrection men."
                       }
                     ]
                   },
@@ -1309,20 +1309,20 @@
                       {
                         "id": "kt2_3_s2_c2_t1",
                         "tier": 5,
-                        "label": "training British surgeons: Teaching",
+                        "label": "Hunter taught hundreds at St George’s",
                         "lessonIndex": 6,
                         "stageIndex": 3,
                         "searchTerm": "training British surgeons",
-                        "gloss": "training British surgeons: Teaching"
+                        "gloss": "At St George’s Hospital, Hunter taught hundreds of surgeons—including Edward Jenner—saying ‘Don’t think, try’."
                       },
                       {
                         "id": "kt2_3_s2_c2_t2",
                         "tier": 5,
-                        "label": "St George’s Hospital: Passed Hunter’s",
+                        "label": "Published manuals spread scientific surgery",
                         "lessonIndex": 6,
                         "stageIndex": 3,
                         "searchTerm": "Edward Jenner",
-                        "gloss": "St George’s Hospital: Passed Hunter’s"
+                        "gloss": "Hunter’s influential English books passed experimental methods to Britain’s next surgical generation."
                       }
                     ]
                   },
@@ -1339,20 +1339,20 @@
                       {
                         "id": "kt2_3_s2_c3_t1",
                         "tier": 5,
-                        "label": "no anaesthetics: Continued absence of",
+                        "label": "No anaesthetics or germ control kept risk high",
                         "lessonIndex": 6,
                         "stageIndex": 4,
                         "searchTerm": "anaesthetics",
-                        "gloss": "no anaesthetics: Continued absence of"
+                        "gloss": "Without pain relief or germ control, 1700s operations remained agonising races against shock and sepsis."
                       },
                       {
                         "id": "kt2_3_s2_c3_t2",
                         "tier": 5,
-                        "label": "no germ theory: Left operations",
+                        "label": "Medical colleges barred women & midwives",
                         "lessonIndex": 6,
                         "stageIndex": 4,
                         "searchTerm": "anaesthetics",
-                        "gloss": "no germ theory: Left operations"
+                        "gloss": "Male colleges excluded women doctors while man-midwives pushed traditional female midwives aside."
                       }
                     ]
                   }
@@ -1364,23 +1364,23 @@
             "id": "kt2_4",
             "code": "2.4",
             "tier": 2,
-            "label": "4 Prevention of disease: inoculation",
+            "label": "2.4 Prevention: Inoculation & Jenner",
             "dateChip": "1717–1871",
             "lessonIndex": 7,
             "stageIndex": 0,
             "searchTerm": "Smallpox",
-            "q2Chain": "Smallpox & Lady Mary → Edward Jenner’s 1796 → Opposition to Vaccinatio",
+            "q2Chain": "Smallpox & Lady Montagu → Jenner’s 1796 Vaccine → Opposition & 1853 Act",
             "gloss": "Prevention of disease: inoculation and Edward Jenner: Smallpox inoculation Lady Mary Wortley Montagu and Edward Jenner’s 1796 cowpox vaccination; Opposition to vaccination, Royal Jennerian Society, and the 1853 compulsory Vaccination Act",
             "children": [
               {
                 "id": "kt2_4_s1",
                 "tier": 3,
-                "label": "Smallpox & Lady Mary Wortley Montagu &",
+                "label": "Smallpox, Lady Montagu & Jenner’s 1796 Vaccine",
                 "dateChip": "1717–1790",
                 "lessonIndex": 7,
                 "stageIndex": 0,
                 "searchTerm": "Smallpox",
-                "gloss": " ",
+                "gloss": "Having survived smallpox herself, Lady Mary Wortley Montagu witnessed Turkish variolation in 1717 and brought smallpox inoculation to London in 1721, yet scratching live smallpox pus into arms could still kill patients or spark fresh outbreaks. In May 1796, Gloucestershire doctor Edward Jenner infected eight-year-old James Phipps with cowpox pus from milkmaid Sarah Nelmes, then proved six weeks later that live smallpox could no longer infect him, publishing his Inquiry in 1798.",
                 "children": [
                   {
                     "id": "kt2_4_s1_c1",
@@ -1395,20 +1395,20 @@
                       {
                         "id": "kt2_4_s1_c1_t1",
                         "tier": 5,
-                        "label": "smallpox: Terrifying smallpox epidemics",
+                        "label": "Lady Montagu brought variolation in 1721",
                         "lessonIndex": 7,
                         "stageIndex": 0,
                         "searchTerm": "smallpox",
-                        "gloss": "smallpox: Terrifying smallpox epidemics"
+                        "gloss": "After seeing Turkish variolation in 1717, Lady Mary Wortley Montagu introduced inoculation to London."
                       },
                       {
                         "id": "kt2_4_s1_c1_t2",
                         "tier": 5,
-                        "label": "inoculation: Introduced Britain’s first",
+                        "label": "Live smallpox inoculation could kill or spread",
                         "lessonIndex": 7,
                         "stageIndex": 0,
                         "searchTerm": "Lady Mary Wortley Montagu",
-                        "gloss": "inoculation: Introduced Britain’s first"
+                        "gloss": "Scratching live smallpox pus into arms protected many, yet remained expensive and could spark outbreaks."
                       }
                     ]
                   },
@@ -1425,20 +1425,20 @@
                       {
                         "id": "kt2_4_s1_c2_t1",
                         "tier": 5,
-                        "label": "Edward Jenner: Testing country folklore",
+                        "label": "Jenner tested cowpox on James Phipps (1796)",
                         "lessonIndex": 7,
                         "stageIndex": 1,
                         "searchTerm": "Edward Jenner",
-                        "gloss": "Edward Jenner: Testing country folklore"
+                        "gloss": "In May 1796, Edward Jenner tested cowpox pus from Sarah Nelmes on eight-year-old James Phipps."
                       },
                       {
                         "id": "kt2_4_s1_c2_t2",
                         "tier": 5,
-                        "label": "1796 cowpox vaccination: Created the",
+                        "label": "Safe cowpox vaccine resisted live smallpox",
                         "lessonIndex": 7,
                         "stageIndex": 1,
                         "searchTerm": "Sarah Nelmes’s",
-                        "gloss": "1796 cowpox vaccination: Created the"
+                        "gloss": "Phipps proved immune to live smallpox six weeks later, launching the world’s first safe vaccination."
                       }
                     ]
                   }
@@ -1447,18 +1447,18 @@
               {
                 "id": "kt2_4_s2",
                 "tier": 3,
-                "label": "Opposition to Vaccination: Doctors &",
+                "label": "Vaccination Opposition & 1853 Compulsory Act",
                 "dateChip": "1798–1820",
                 "lessonIndex": 7,
                 "stageIndex": 2,
                 "searchTerm": "Smallpox",
-                "gloss": "  ",
+                "gloss": "Opposition came from inoculators fearing lost income, clergy calling animal pus ungodly, cartoons like Gillray’s (1802) mocking cow-sprouting victims, poor storage ruining samples, and the Royal Society doubting Jenner because he could not explain how it worked. Parliament awarded Jenner £30,000 in grants, the Royal Jennerian Society (1803) vaccinated 12,000 Londoners in eighteen months, Napoleon vaccinated his army, and the 1840 Vaccination Act banned risky inoculation and funded free vaccines. The 1853 compulsory Vaccination Act made infant vaccination mandatory for the first time, breaking laissez-faire; despite Anti-Vaccination League protests, stricter 1871 enforcement slashed UK deaths and launched global eradication (1980)..",
                 "children": [
                   {
                     "id": "kt2_4_s2_c1",
                     "tier": 4,
                     "tag": "Q2 Significance",
-                    "label": "opposition to vaccination → inoculators’",
+                    "label": "Vaccination Opposition → Inoculators’ Resistance",
                     "lessonIndex": 7,
                     "stageIndex": 2,
                     "searchTerm": "opposition to vaccination",
@@ -1467,20 +1467,20 @@
                       {
                         "id": "kt2_4_s2_c1_t1",
                         "tier": 5,
-                        "label": "opposition to vaccination: Financial",
+                        "label": "Inoculators feared lost profits & mocked cows",
                         "lessonIndex": 7,
                         "stageIndex": 2,
                         "searchTerm": "opposition to vaccination",
-                        "gloss": "opposition to vaccination: Financial"
+                        "gloss": "Inoculators feared lost income while Gillray cartoons and clergy attacked using animal cowpox matter."
                       },
                       {
                         "id": "kt2_4_s2_c1_t2",
                         "tier": 5,
-                        "label": "inoculators’ profits: Delayed rapid",
+                        "label": "Jenner could not yet explain how vaccines work",
                         "lessonIndex": 7,
                         "stageIndex": 2,
                         "searchTerm": "James Gillray",
-                        "gloss": "inoculators’ profits: Delayed rapid"
+                        "gloss": "The Royal Society doubted Jenner’s 1798 Inquiry because germ theory did not yet explain immunity."
                       }
                     ]
                   },
@@ -1497,20 +1497,20 @@
                       {
                         "id": "kt2_4_s2_c2_t1",
                         "tier": 5,
-                        "label": "Parliamentary grants: Clear proof of",
+                        "label": "Parliament granted Jenner £30,000 for trials",
                         "lessonIndex": 7,
                         "stageIndex": 3,
                         "searchTerm": "Royal Jennerian Society",
-                        "gloss": "Parliamentary grants: Clear proof of"
+                        "gloss": "Falling smallpox deaths persuaded Parliament to award Jenner £30,000 and ban risky variolation (1840)."
                       },
                       {
                         "id": "kt2_4_s2_c2_t2",
                         "tier": 5,
-                        "label": "Royal Jennerian Society: Marked Britain’s",
+                        "label": "1803 Royal Jennerian Society gave free shots",
                         "lessonIndex": 7,
                         "stageIndex": 3,
                         "searchTerm": "1840 Vaccination Act",
-                        "gloss": "Royal Jennerian Society: Marked Britain’s"
+                        "gloss": "The Royal Jennerian Society vaccinated 12,000 Londoners in eighteen months with free public clinics."
                       }
                     ]
                   },
@@ -1527,20 +1527,20 @@
                       {
                         "id": "kt2_4_s2_c3_t1",
                         "tier": 5,
-                        "label": "1853 compulsory Vaccination Act: Making",
+                        "label": "1853 Compulsory Vaccination Act fined refusers",
                         "lessonIndex": 7,
                         "stageIndex": 4,
                         "searchTerm": "1853 compulsory Vaccination Act",
-                        "gloss": "1853 compulsory Vaccination Act: Making"
+                        "gloss": "The 1853 Act made infant smallpox vaccination mandatory despite fierce liberty protests."
                       },
                       {
                         "id": "kt2_4_s2_c3_t2",
                         "tier": 5,
-                        "label": "fines: Proved government enforcement could",
+                        "label": "1871 enforcement slashed British smallpox",
                         "lessonIndex": 7,
                         "stageIndex": 4,
                         "searchTerm": "1853 compulsory Vaccination Act",
-                        "gloss": "fines: Proved government enforcement could"
+                        "gloss": "Stricter 1871 enforcement slashed British smallpox deaths and led to global eradication in 1980."
                       }
                     ]
                   }
@@ -1567,23 +1567,23 @@
             "id": "kt3_1",
             "code": "3.1",
             "tier": 2,
-            "label": "1 The development of Germ Theory and",
+            "label": "3.1 Surgery: Simpson, Lister & Asepsis",
             "dateChip": "c1800–c1900",
             "lessonIndex": 8,
             "stageIndex": 0,
             "searchTerm": "Anaesthetics",
-            "q2Chain": "Three Surgical Barriers → Simpson, Chloroform → Joseph Lister & Carbolic",
-            "gloss": "The development of Germ Theory and its impact on Britain: Louis Pasteur’s Germ Theory 1861 and its challenge to spontaneous generation and miasma; Robert Koch’s microbe hunting anthrax, TB, cholera, Paul Ehrlich’s magic bullets, and British vaccines",
+            "q2Chain": "Three Surgical Barriers → Simpson & Chloroform → Joseph Lister & Carbolic Acid",
+            "gloss": "A revolution in surgery: anaesthetics and antiseptics: James Simpson and chloroform 1847, Hannah Greener, Queen Victoria, and John Snow’s inhaler; Joseph Lister’s carbolic acid 1865, opposition to Lister, and aseptic operating theatres.",
             "children": [
               {
                 "id": "kt3_1_s1",
                 "tier": 3,
-                "label": "Three Surgical Barriers & Early",
+                "label": "Three Surgical Barriers & Simpson’s Chloroform",
                 "dateChip": "1800–1846",
                 "lessonIndex": 8,
                 "stageIndex": 0,
                 "searchTerm": "Anaesthetics",
-                "gloss": " ",
+                "gloss": "Although Humphry Davy noticed nitrous oxide in 1799 and Robert Liston used ether in London in 1846, nitrous oxide was too weak for major operations while ether burned patients’ lungs and exploded near oil lamps. James Simpson discovered chloroform in 1847; after Hannah Greener’s 1848 overdose, John Snow’s inhaler regulated doses and Queen Victoria’s 1853 royal birth ended opposition—yet deeper operations caused the deadly Black Period of Surgery.",
                 "children": [
                   {
                     "id": "kt3_1_s1_c1",
@@ -1598,20 +1598,20 @@
                       {
                         "id": "kt3_1_s1_c1_t1",
                         "tier": 5,
-                        "label": "pain, bleeding, infection: Terrifying",
+                        "label": "Davy’s nitrous oxide & Liston’s 1846 ether",
                         "lessonIndex": 8,
                         "stageIndex": 0,
                         "searchTerm": "Robert Liston",
-                        "gloss": "pain, bleeding, infection: Terrifying"
+                        "gloss": "Humphry Davy tested laughing gas in 1799 and Robert Liston used ether in 1846 to stop surgical pain."
                       },
                       {
                         "id": "kt3_1_s1_c1_t2",
                         "tier": 5,
-                        "label": "Robert Liston: Showed pain could be stopped",
+                        "label": "Early gases irritated lungs & risked fire",
                         "lessonIndex": 8,
                         "stageIndex": 0,
                         "searchTerm": "ether",
-                        "gloss": "Robert Liston: Showed pain could be stopped"
+                        "gloss": "Nitrous oxide proved too weak for major surgery, while ether burned lungs and exploded near lamps."
                       }
                     ]
                   },
@@ -1628,20 +1628,20 @@
                       {
                         "id": "kt3_1_s1_c2_t1",
                         "tier": 5,
-                        "label": "James Simpson: Discovering smooth",
+                        "label": "Simpson’s 1847 chloroform & Victoria (1853)",
                         "lessonIndex": 8,
                         "stageIndex": 1,
                         "searchTerm": "James Simpson",
-                        "gloss": "James Simpson: Discovering smooth"
+                        "gloss": "James Simpson discovered chloroform in 1847; John Snow’s inhaler and Queen Victoria’s birth won trust."
                       },
                       {
                         "id": "kt3_1_s1_c2_t2",
                         "tier": 5,
-                        "label": "chloroform: Conquered pain—yet unexpectedly",
+                        "label": "Deeper surgery triggered deadly ‘Black Period’",
                         "lessonIndex": 8,
                         "stageIndex": 1,
                         "searchTerm": "chloroform",
-                        "gloss": "chloroform: Conquered pain—yet unexpectedly"
+                        "gloss": "Stopping pain led to longer, deeper operations that spread fatal infection during the Black Period."
                       }
                     ]
                   }
@@ -1650,12 +1650,12 @@
               {
                 "id": "kt3_1_s2",
                 "tier": 3,
-                "label": "Joseph Lister & Carbolic Acid",
+                "label": "Joseph Lister, Carbolic Acid & Aseptic Theatres",
                 "dateChip": "1865–1867",
                 "lessonIndex": 8,
                 "stageIndex": 2,
                 "searchTerm": "Anaesthetics",
-                "gloss": "  ",
+                "gloss": "Reading Pasteur’s Germ Theory, Joseph Lister soaked bandages, instruments, and wounds in carbolic acid to save eleven-year-old Jamie Greenlees in 1865 and slashed Glasgow ward mortality from 46% to 15%. Surgeons opposed Lister because carbolic acid burned and cracked their hands, the spray stung eyes and slowed operations, Lister kept changing his methods, and many senior doctors still refused to believe invisible germs existed. Building on Lister, German and American pioneers developed aseptic operating theatres using steam autoclaves (1886), boiled gowns, masks, and Halsted’s rubber gloves (1889) to keep germs out completely, while Elizabeth Garrett Anderson broke barriers for women doctors..",
                 "children": [
                   {
                     "id": "kt3_1_s2_c1",
@@ -1670,20 +1670,20 @@
                       {
                         "id": "kt3_1_s2_c1_t1",
                         "tier": 5,
-                        "label": "antiseptics: Connecting Louis Pasteur’s",
+                        "label": "Lister linked Pasteur’s germs to wound rot",
                         "lessonIndex": 8,
                         "stageIndex": 2,
                         "searchTerm": "Joseph Lister",
-                        "gloss": "antiseptics: Connecting Louis Pasteur’s"
+                        "gloss": "Joseph Lister connected Pasteur’s 1861 Germ Theory to rotting surgical wounds in Glasgow wards."
                       },
                       {
                         "id": "kt3_1_s2_c1_t2",
                         "tier": 5,
-                        "label": "Joseph Lister: Proved killing invisible",
+                        "label": "1865 carbolic acid slashed deaths 46% to 15%",
                         "lessonIndex": 8,
                         "stageIndex": 2,
                         "searchTerm": "carbolic acid",
-                        "gloss": "Joseph Lister: Proved killing invisible"
+                        "gloss": "Soaking instruments and bandages in carbolic acid saved Jamie Greenlees and cut deaths from 46% to 15%."
                       }
                     ]
                   },
@@ -1700,20 +1700,20 @@
                       {
                         "id": "kt3_1_s2_c2_t1",
                         "tier": 5,
-                        "label": "opposition to Lister: Harsh side-effects of",
+                        "label": "Carbolic spray cracked hands & stung eyes",
                         "lessonIndex": 8,
                         "stageIndex": 3,
                         "searchTerm": "opposition to Lister",
-                        "gloss": "opposition to Lister: Harsh side-effects of"
+                        "gloss": "Surgeons resisted Lister because carbolic spray burned hands, stung eyes, and slowed operations."
                       },
                       {
                         "id": "kt3_1_s2_c2_t2",
                         "tier": 5,
-                        "label": "cracked burning hands: Delayed full",
+                        "label": "Disbelief in invisible germs delayed take-up",
                         "lessonIndex": 8,
                         "stageIndex": 3,
                         "searchTerm": "opposition to Lister",
-                        "gloss": "cracked burning hands: Delayed full"
+                        "gloss": "Many senior surgeons refused to believe invisible microbes caused pus until Koch’s later bacteria proof."
                       }
                     ]
                   },
@@ -1730,20 +1730,20 @@
                       {
                         "id": "kt3_1_s2_c3_t1",
                         "tier": 5,
-                        "label": "aseptic surgery: Shifting from killing",
+                        "label": "1890s asepsis used steam autoclaves & gloves",
                         "lessonIndex": 8,
                         "stageIndex": 4,
                         "searchTerm": "aseptic surgery",
-                        "gloss": "aseptic surgery: Shifting from killing"
+                        "gloss": "Aseptic theatres used steam autoclaves (1886), masks, and Halsted’s rubber gloves (1889) to exclude germs."
                       },
                       {
                         "id": "kt3_1_s2_c3_t2",
                         "tier": 5,
-                        "label": "aseptic operating theatres: Made internal",
+                        "label": "Safe asepsis & Garrett Anderson broke barriers",
                         "lessonIndex": 8,
                         "stageIndex": 4,
                         "searchTerm": "rubber gloves",
-                        "gloss": "aseptic operating theatres: Made internal"
+                        "gloss": "Aseptic surgery made deep chest operations safe while Elizabeth Garrett Anderson pioneered women doctors."
                       }
                     ]
                   }
@@ -1755,23 +1755,23 @@
             "id": "kt3_2",
             "code": "3.2",
             "tier": 2,
-            "label": "2 A revolution in surgery",
+            "label": "3.2 Germ Theory: Pasteur, Koch & Ehrlich",
             "dateChip": "1861–1909",
             "lessonIndex": 9,
             "stageIndex": 0,
             "searchTerm": "Germ Theory",
-            "q2Chain": "Louis Pasteur’s Germ → Robert Koch’s Microbe → New Vaccines & Acceptanc",
-            "gloss": "A revolution in surgery: anaesthetics and antiseptics: Anaesthetics: James Simpson and chloroform 1847, Hannah Greener, Queen Victoria, and John Snow’s inhaler; Antiseptics and aseptic surgery: Joseph Lister carbolic acid, 1865, opposition to Lister, and aseptic operating theatres",
+            "q2Chain": "Louis Pasteur’s Germ Theory → Robert Koch’s Microbes → Vaccines & Magic Bullets",
+            "gloss": "The development of Germ Theory and its impact on Britain: Louis Pasteur’s Germ Theory 1861 challenging spontaneous generation and miasma; Robert Koch’s microbe hunting (anthrax, TB, cholera), Paul Ehrlich’s Salvarsan 606, and British vaccines.",
             "children": [
               {
                 "id": "kt3_2_s1",
                 "tier": 3,
-                "label": "Louis Pasteur’s Germ Theory & Robert",
+                "label": "Pasteur’s Germ Theory (1861) & Robert Koch",
                 "dateChip": "1857–1861",
                 "lessonIndex": 9,
                 "stageIndex": 0,
                 "searchTerm": "Germ Theory",
-                "gloss": " ",
+                "gloss": "Asked why French beer soured, Louis Pasteur boiled broth inside curved swan-neck flasks (1861) proving sealed broth stayed sterile until air-borne microbes entered—smashing spontaneous generation and miasma. Driven by Franco-German rivalry and funded by Germany’s government, Robert Koch grew pure bacteria on solid agar dishes and stained them with dyes to identify the exact germs causing anthrax (1876), TB (1882), and cholera (1883).",
                 "children": [
                   {
                     "id": "kt3_2_s1_c1",
@@ -1786,20 +1786,20 @@
                       {
                         "id": "kt3_2_s1_c1_t1",
                         "tier": 5,
-                        "label": "Louis Pasteur: French brewers asking",
+                        "label": "Pasteur’s 1861 swan-neck flasks proved germs",
                         "lessonIndex": 9,
                         "stageIndex": 0,
                         "searchTerm": "miasma",
-                        "gloss": "Louis Pasteur: French brewers asking"
+                        "gloss": "Asked why French beer soured, Louis Pasteur boiled broth in swan-neck flasks to prove airborne microbes."
                       },
                       {
                         "id": "kt3_2_s1_c1_t2",
                         "tier": 5,
-                        "label": "Germ Theory: Destroyed centuries-old",
+                        "label": "Smashed spontaneous generation & miasma",
                         "lessonIndex": 9,
                         "stageIndex": 0,
                         "searchTerm": "spontaneous generation",
-                        "gloss": "Germ Theory: Destroyed centuries-old"
+                        "gloss": "Pasteur’s 1861 Germ Theory destroyed centuries-old myths of spontaneous generation and bad air."
                       }
                     ]
                   },
@@ -1816,20 +1816,20 @@
                       {
                         "id": "kt3_2_s1_c2_t1",
                         "tier": 5,
-                        "label": "Robert Koch: Franco-Prussian War rivalry",
+                        "label": "Koch used agar dishes & dyes to isolate germs",
                         "lessonIndex": 9,
                         "stageIndex": 1,
                         "searchTerm": "Robert Koch",
-                        "gloss": "Robert Koch: Franco-Prussian War rivalry"
+                        "gloss": "Funded by Germany, Robert Koch grew pure bacteria on solid agar and stained them with chemical dyes."
                       },
                       {
                         "id": "kt3_2_s1_c2_t2",
                         "tier": 5,
-                        "label": "microbe hunting: Turned Pasteur’s general",
+                        "label": "Identified anthrax (1876), TB (1882) & cholera",
                         "lessonIndex": 9,
                         "stageIndex": 1,
                         "searchTerm": "microbe hunting",
-                        "gloss": "microbe hunting: Turned Pasteur’s general"
+                        "gloss": "Koch proved exact microbes caused specific killers: anthrax (1876), tuberculosis (1882), and cholera (1883)."
                       }
                     ]
                   }
@@ -1838,12 +1838,12 @@
               {
                 "id": "kt3_2_s2",
                 "tier": 3,
-                "label": "New Vaccines & Acceptance in Britain to",
+                "label": "New Vaccines, Salvarsan 606 & Germ Impact",
                 "dateChip": "1879–1895",
                 "lessonIndex": 9,
                 "stageIndex": 2,
                 "searchTerm": "Germ Theory",
-                "gloss": "  ",
+                "gloss": "By chance in 1879, Pasteur’s assistant injected weakened chicken cholera germs that gave immunity, unlocking anthrax (1881) and rabies (1885) vaccines; in Britain, John Tyndall and Lister overcame Dr Henry Bastian’s opposition, inspiring British vaccines for typhoid and diphtheria. Realising chemical dyes stained specific germs, Paul Ehrlich searched for a chemical \"magic bullet\" to kill bacteria inside blood; in 1909 Japanese bacteriologist Sahachiro Hata tested compound 606—Salvarsan 606—curing deadly syphilis. Germ Theory overturned 2,000 years of humours and miasma, proved why Lister’s surgery and Snow’s clean water worked, and launched vaccines and Salvarsan 606—yet doctors still lacked safe antibiotics for most everyday bacterial infections until the 1930s–1940s..",
                 "children": [
                   {
                     "id": "kt3_2_s2_c1",
@@ -1858,20 +1858,20 @@
                       {
                         "id": "kt3_2_s2_c1_t1",
                         "tier": 5,
-                        "label": "chicken cholera: Chance holiday mishap",
+                        "label": "1879 chicken cholera luck unlocked vaccines",
                         "lessonIndex": 9,
                         "stageIndex": 2,
                         "searchTerm": "John Tyndall",
-                        "gloss": "chicken cholera: Chance holiday mishap"
+                        "gloss": "Weakened chicken cholera germs gave immunity by chance, leading to anthrax (1881) and rabies (1885) shots."
                       },
                       {
                         "id": "kt3_2_s2_c1_t2",
                         "tier": 5,
-                        "label": "anthrax: Finally explained how Edward",
+                        "label": "Explained Jenner & inspired British vaccines",
                         "lessonIndex": 9,
                         "stageIndex": 2,
                         "searchTerm": "British vaccines",
-                        "gloss": "anthrax: Finally explained how Edward"
+                        "gloss": "Pasteur’s work explained Jenner’s 1796 vaccine and inspired British typhoid and diphtheria vaccines."
                       }
                     ]
                   },
@@ -1888,20 +1888,20 @@
                       {
                         "id": "kt3_2_s2_c2_t1",
                         "tier": 5,
-                        "label": "Paul Ehrlich: Applying chemical dye",
+                        "label": "Ehrlich & Hata hunted targeted magic bullets",
                         "lessonIndex": 9,
                         "stageIndex": 3,
                         "searchTerm": "Paul Ehrlich",
-                        "gloss": "Paul Ehrlich: Applying chemical dye"
+                        "gloss": "Using dye-staining logic, Paul Ehrlich and Sahachiro Hata tested 606 compounds to target blood bacteria."
                       },
                       {
                         "id": "kt3_2_s2_c2_t2",
                         "tier": 5,
-                        "label": "magic bullets: Created the world’s first",
+                        "label": "1909 Salvarsan 606 cured syphilis inside body",
                         "lessonIndex": 9,
                         "stageIndex": 3,
                         "searchTerm": "\"magic bullets\"",
-                        "gloss": "magic bullets: Created the world’s first"
+                        "gloss": "Salvarsan 606 became the world’s first chemical magic bullet curing syphilis without killing the patient."
                       }
                     ]
                   },
@@ -1909,7 +1909,7 @@
                     "id": "kt3_2_s2_c3",
                     "tier": 4,
                     "tag": "Q2 Significance",
-                    "label": "Why Germ Theory Was a Turning Point — & Its",
+                    "label": "Germ Theory Turning Point & Early Limits",
                     "lessonIndex": 9,
                     "stageIndex": 4,
                     "searchTerm": "end of miasma",
@@ -1918,20 +1918,20 @@
                       {
                         "id": "kt3_2_s2_c3_t1",
                         "tier": 5,
-                        "label": "end of miasma: Pasteur",
+                        "label": "Germ Theory ended 2,000 years of humours",
                         "lessonIndex": 9,
                         "stageIndex": 4,
                         "searchTerm": "Why Germ Theory Was a Turning Point — & Its Limits",
-                        "gloss": "end of miasma: Pasteur"
+                        "gloss": "Pasteur, Koch, and Ehrlich overturned Four Humours and miasma, proving Lister and Snow’s methods worked."
                       },
                       {
                         "id": "kt3_2_s2_c3_t2",
                         "tier": 5,
-                        "label": "transformed surgery & public health: Germ",
+                        "label": "Safe internal antibiotics waited until 1930s",
                         "lessonIndex": 9,
                         "stageIndex": 4,
                         "searchTerm": "Why Germ Theory Was a Turning Point — & Its Limits",
-                        "gloss": "transformed surgery & public health: Germ"
+                        "gloss": "Despite magic bullets and vaccines, doctors lacked safe antibiotics for everyday infections until the 1930s."
                       }
                     ]
                   }
@@ -1943,23 +1943,23 @@
             "id": "kt3_3",
             "code": "3.3",
             "tier": 2,
-            "label": "3 Industrial cities, cholera, and",
+            "label": "3.3 Industrial Cities, Cholera & Snow",
             "dateChip": "c1800–1854",
             "lessonIndex": 10,
             "stageIndex": 0,
             "searchTerm": "Back-to-back housing",
-            "q2Chain": "Overcrowding & Back-to-B → Cholera Epidemics & → Edwin Chadwick’s 1842",
+            "q2Chain": "Overcrowding & Back-to-Backs → Cholera & Laissez-Faire → Chadwick & John Snow",
             "gloss": "Industrial cities, cholera, and Edwin Chadwick: Public health problems in industrial Britain: overcrowding, back-to-back housing, cholera epidemics, and laissez-faire attitudes; Edwin Chadwick’s 1842 Report, the 1848 Public Health Act, and John Snow’s 1854 Broad Street pump discovery",
             "children": [
               {
                 "id": "kt3_3_s1",
                 "tier": 3,
-                "label": "Overcrowding & Back-to-Back Housing &",
+                "label": "Overcrowding, Cholera & Laissez-Faire Britain",
                 "dateChip": "1800–1850",
                 "lessonIndex": 10,
                 "stageIndex": 0,
                 "searchTerm": "Back-to-back housing",
-                "gloss": " ",
+                "gloss": "Rapid factory migration caused extreme overcrowding in cheap, damp back-to-back housing with no sewers, dozens sharing one overflowing privy, and water drawn from rivers and wells soaked in raw sewage. Cholera struck in 1831–32, 1848–49, and 1853–54 killing rich and poor alike in hours, yet Victorian governments clung to laissez-faire attitudes—believing the state should not raise taxes or meddle with landlords’ property.",
                 "children": [
                   {
                     "id": "kt3_3_s1_c1",
@@ -1974,20 +1974,20 @@
                       {
                         "id": "kt3_3_s1_c1_t1",
                         "tier": 5,
-                        "label": "industrial Britain: Explosive Industrial",
+                        "label": "Factory migration crammed slums & privies",
                         "lessonIndex": 10,
                         "stageIndex": 0,
                         "searchTerm": "back-to-back housing",
-                        "gloss": "industrial Britain: Explosive Industrial"
+                        "gloss": "Industrial migration packed millions into unsewered back-to-back houses sharing overflowing privies."
                       },
                       {
                         "id": "kt3_3_s1_c1_t2",
                         "tier": 5,
-                        "label": "overcrowding: Turned Manchester",
+                        "label": "Sewage-soaked wells bred cholera, TB & typhoid",
                         "lessonIndex": 10,
                         "stageIndex": 0,
                         "searchTerm": "overcrowding",
-                        "gloss": "overcrowding: Turned Manchester"
+                        "gloss": "Families drew drinking water from rivers and wells soaked in sewage, spreading deadly waterborne disease."
                       }
                     ]
                   },
@@ -2004,20 +2004,20 @@
                       {
                         "id": "kt3_3_s1_c2_t1",
                         "tier": 5,
-                        "label": "cholera epidemics: Terrifying Asian cholera",
+                        "label": "Cholera waves (1831–54) terrified rich & poor",
                         "lessonIndex": 10,
                         "stageIndex": 1,
                         "searchTerm": "cholera",
-                        "gloss": "cholera epidemics: Terrifying Asian cholera"
+                        "gloss": "Sudden Asian cholera epidemics in 1831, 1848, and 1854 killed victims in hours across all classes."
                       },
                       {
                         "id": "kt3_3_s1_c2_t2",
                         "tier": 5,
-                        "label": "King Cholera: Left Victorian cities",
+                        "label": "Laissez-faire rejected taxes & slum rules",
                         "lessonIndex": 10,
                         "stageIndex": 1,
                         "searchTerm": "cholera epidemics",
-                        "gloss": "King Cholera: Left Victorian cities"
+                        "gloss": "Victorian governments resisted raising local rates or interfering with landlords’ private property."
                       }
                     ]
                   }
@@ -2026,12 +2026,12 @@
               {
                 "id": "kt3_3_s2",
                 "tier": 3,
-                "label": "Edwin Chadwick’s 1842 Sanitary Report",
+                "label": "Chadwick (1842), 1848 Act & John Snow (1854)",
                 "dateChip": "1842",
                 "lessonIndex": 10,
                 "stageIndex": 2,
                 "searchTerm": "Back-to-back housing",
-                "gloss": "  ",
+                "gloss": "Edwin Chadwick’s 1842 Report used grim statistics to prove dirty slums caused disease and early deaths among breadwinners—pushing families onto workhouse poor rates—so building clean water supplies and sewers would save taxpayers money. Passed amid the 1848 cholera panic, the 1848 Public Health Act set up a Central Board of Health, yet remained voluntary for most towns; greedy \"Dirty Party\" ratepayers blocked spending and forced Chadwick out in 1854. Mapping Soho deaths around the Broad Street pump and spotting unaffected brewery and workhouse staff, John Snow removed the handle, found a leaking cesspit beside the well, and ran his Grand Experiment—yet doctors stuck to miasma until Germ Theory..",
                 "children": [
                   {
                     "id": "kt3_3_s2_c1",
@@ -2046,20 +2046,20 @@
                       {
                         "id": "kt3_3_s2_c1_t1",
                         "tier": 5,
-                        "label": "Edwin Chadwick’s 1842 Report: Shocking",
+                        "label": "Chadwick’s 1842 Report linked filth to poverty",
                         "lessonIndex": 10,
                         "stageIndex": 2,
                         "searchTerm": "Edwin Chadwick",
-                        "gloss": "Edwin Chadwick’s 1842 Report: Shocking"
+                        "gloss": "Edwin Chadwick used statistics to prove slum filth killed breadwinners and drove up poorhouse taxes."
                       },
                       {
                         "id": "kt3_3_s2_c1_t2",
                         "tier": 5,
-                        "label": "10,000 copies: Gave reformers powerful",
+                        "label": "10,000 copies argued clean towns saved money",
                         "lessonIndex": 10,
                         "stageIndex": 2,
                         "searchTerm": "Edwin Chadwick",
-                        "gloss": "10,000 copies: Gave reformers powerful"
+                        "gloss": "Selling 10,000 copies, Chadwick argued building clean water and sewers would cut taxpayer poor rates."
                       }
                     ]
                   },
@@ -2076,20 +2076,20 @@
                       {
                         "id": "kt3_3_s2_c2_t1",
                         "tier": 5,
-                        "label": "1848 Public Health Act: A second cholera",
+                        "label": "1848 Public Health Act stayed voluntary",
                         "lessonIndex": 10,
                         "stageIndex": 3,
                         "searchTerm": "1848 Public Health Act",
-                        "gloss": "1848 Public Health Act: A second cholera"
+                        "gloss": "Passed during a cholera panic, the 1848 Act created a Central Board of Health without compulsion."
                       },
                       {
                         "id": "kt3_3_s2_c2_t2",
                         "tier": 5,
-                        "label": "Central Board of Health: Set an important",
+                        "label": "‘Dirty Party’ ratepayers blocked spending",
                         "lessonIndex": 10,
                         "stageIndex": 3,
                         "searchTerm": "voluntary",
-                        "gloss": "Central Board of Health: Set an important"
+                        "gloss": "Tight-fisted town ratepayers resisted higher taxes, blocking sanitary schemes and ousting Chadwick in 1854."
                       }
                     ]
                   },
@@ -2106,20 +2106,20 @@
                       {
                         "id": "kt3_3_s2_c3_t1",
                         "tier": 5,
-                        "label": "John Snow’s 1854 Broad Street pump: Mapping",
+                        "label": "1854 John Snow mapped 500 Soho cholera deaths",
                         "lessonIndex": 10,
                         "stageIndex": 4,
                         "searchTerm": "John Snow",
-                        "gloss": "John Snow’s 1854 Broad Street pump: Mapping"
+                        "gloss": "John Snow plotted Soho deaths around the Broad Street pump and noted unaffected brewery workers."
                       },
                       {
                         "id": "kt3_3_s2_c3_t2",
                         "tier": 5,
-                        "label": "spot map: Proved cholera was waterborne",
+                        "label": "Removed pump handle; proved cholera waterborne",
                         "lessonIndex": 10,
                         "stageIndex": 4,
                         "searchTerm": "spot map",
-                        "gloss": "spot map: Proved cholera was waterborne"
+                        "gloss": "Removing the pump handle stopped Soho’s outbreak and proved polluted water—not air—spread cholera."
                       }
                     ]
                   }
@@ -2131,23 +2131,23 @@
             "id": "kt3_4",
             "code": "3.4",
             "tier": 2,
-            "label": "4 The Great Stink, Joseph Bazalgette",
+            "label": "3.4 Great Stink, Bazalgette & 1875 Act",
             "dateChip": "1858–1900",
             "lessonIndex": 11,
             "stageIndex": 0,
             "searchTerm": "Great Stink",
-            "q2Chain": "The Great Stink of Londo → Joseph Bazalgette’s → Germ Theory & the 1867",
+            "q2Chain": "The 1858 Great Stink → Bazalgette’s Sewers → 1867 Reform & 1875 Health Act",
             "gloss": "The Great Stink, Joseph Bazalgette, and the 1875 Public Health Act: The Great Stink 1858 and Joseph Bazalgette’s London sewer network; The 1867 Reform Act, the compulsory 1875 Public Health Act, and the end of laissez-faire",
             "children": [
               {
                 "id": "kt3_4_s1",
                 "tier": 3,
-                "label": "The Great Stink of London & Joseph",
+                "label": "1858 Great Stink & Joseph Bazalgette’s Sewers",
                 "dateChip": "Summer 1858",
                 "lessonIndex": 11,
                 "stageIndex": 0,
                 "searchTerm": "Great Stink",
-                "gloss": " ",
+                "gloss": "During the scorching summer of 1858, raw sewage baking on the Thames outside Westminster choked MPs despite lime-soaked curtains; fearing miasma and mocked by Punch’s Father Thames cartoon, Parliament approved £3 million for sewers in eighteen days. Chief engineer Joseph Bazalgette built 83 miles of double-width brick interceptor sewers, 1,100 miles of street sewers, huge pumping stations at Abbey Mills and Crossness, and Thames Embankments—carrying sewage safely downriver and ending London cholera permanently.",
                 "children": [
                   {
                     "id": "kt3_4_s1_c1",
@@ -2162,20 +2162,20 @@
                       {
                         "id": "kt3_4_s1_c1_t1",
                         "tier": 5,
-                        "label": "Great Stink: A scorching heatwave baking",
+                        "label": "1858 Great Stink choked MPs at Westminster",
                         "lessonIndex": 11,
                         "stageIndex": 0,
                         "searchTerm": "Great Stink",
-                        "gloss": "Great Stink: A scorching heatwave baking"
+                        "gloss": "A blistering 1858 heatwave baked raw Thames sewage right outside Parliament despite lime-soaked curtains."
                       },
                       {
                         "id": "kt3_4_s1_c1_t2",
                         "tier": 5,
-                        "label": "River Thames: Terrified MPs into approving",
+                        "label": "MPs voted £3 million for sewers in 18 days",
                         "lessonIndex": 11,
                         "stageIndex": 0,
                         "searchTerm": "Great Stink",
-                        "gloss": "River Thames: Terrified MPs into approving"
+                        "gloss": "Terrified of miasma and mocked by Punch, MPs swiftly approved £3 million for London’s sewer network."
                       }
                     ]
                   },
@@ -2192,20 +2192,20 @@
                       {
                         "id": "kt3_4_s1_c2_t1",
                         "tier": 5,
-                        "label": "Joseph Bazalgette: Metropolitan Board of",
+                        "label": "Bazalgette built 1,100+ miles of sewers",
                         "lessonIndex": 11,
                         "stageIndex": 1,
                         "searchTerm": "Joseph Bazalgette",
-                        "gloss": "Joseph Bazalgette: Metropolitan Board of"
+                        "gloss": "Joseph Bazalgette engineered 83 miles of main brick interceptors, 1,100 miles of street sewers, and pumps."
                       },
                       {
                         "id": "kt3_4_s1_c2_t2",
                         "tier": 5,
-                        "label": "London sewer network: Permanently separated",
+                        "label": "Separated sewage & wiped out London cholera",
                         "lessonIndex": 11,
                         "stageIndex": 1,
                         "searchTerm": "London sewer network",
-                        "gloss": "London sewer network: Permanently separated"
+                        "gloss": "Pumping waste downriver and building Thames Embankments permanently ended cholera in London."
                       }
                     ]
                   }
@@ -2214,12 +2214,12 @@
               {
                 "id": "kt3_4_s2",
                 "tier": 3,
-                "label": "Germ Theory & the 1867 Reform Act to",
+                "label": "1867 Reform Act, 1875 Act & End of Laissez-Faire",
                 "dateChip": "1861–1867",
                 "lessonIndex": 11,
                 "stageIndex": 2,
                 "searchTerm": "Great Stink",
-                "gloss": "  ",
+                "gloss": "Pasteur’s 1861 Germ Theory proved dirty water directly bred killer microbes, removing scientific excuses, while the 1867 Reform Act gave skilled urban working-class men the vote—forcing MPs to promise sanitary reform to win elections. Passed by Benjamin Disraeli’s government, the compulsory 1875 Public Health Act legally forced every town council to provide clean water, proper sewers, rubbish collection, street lighting, public toilets, and a paid Medical Officer of Health. The 1875 Act marked the end of laissez-faire because Parliament accepted a permanent legal duty to regulate housing, water, food, and sewers—slashing typhoid and cholera deaths and opening the path to 1906–11 Liberal Reforms..",
                 "children": [
                   {
                     "id": "kt3_4_s2_c1",
@@ -2234,20 +2234,20 @@
                       {
                         "id": "kt3_4_s2_c1_t1",
                         "tier": 5,
-                        "label": "Germ Theory: Scientific proof of waterborne",
+                        "label": "1861 Germ Theory removed scientific excuses",
                         "lessonIndex": 11,
                         "stageIndex": 2,
                         "searchTerm": "Louis Pasteur’s Germ Theory",
-                        "gloss": "Germ Theory: Scientific proof of waterborne"
+                        "gloss": "Pasteur’s Germ Theory proved foul water bred lethal microbes, shattering laissez-faire miasma doubts."
                       },
                       {
                         "id": "kt3_4_s2_c1_t2",
                         "tier": 5,
-                        "label": "1867 Reform Act: Forced Conservative and",
+                        "label": "1867 Reform Act forced MPs to woo new voters",
                         "lessonIndex": 11,
                         "stageIndex": 2,
                         "searchTerm": "1867 Reform Act",
-                        "gloss": "1867 Reform Act: Forced Conservative and"
+                        "gloss": "Giving skilled urban workers the vote in 1867 forced both parties to promise cleaner homes and towns."
                       }
                     ]
                   },
@@ -2264,20 +2264,20 @@
                       {
                         "id": "kt3_4_s2_c2_t1",
                         "tier": 5,
-                        "label": "compulsory 1875 Public Health Act",
+                        "label": "Compulsory 1875 Act bound every town council",
                         "lessonIndex": 11,
                         "stageIndex": 3,
                         "searchTerm": "Benjamin Disraeli",
-                        "gloss": "compulsory 1875 Public Health Act"
+                        "gloss": "Disraeli’s 1875 Public Health Act legally compelled every council to supply clean water and drainage."
                       },
                       {
                         "id": "kt3_4_s2_c2_t2",
                         "tier": 5,
-                        "label": "Benjamin Disraeli: Legally forced every",
+                        "label": "Required rubbish removal & Medical Officers",
                         "lessonIndex": 11,
                         "stageIndex": 3,
                         "searchTerm": "compulsory 1875 Public Health Act",
-                        "gloss": "Benjamin Disraeli: Legally forced every"
+                        "gloss": "Councils had to hire Medical Officers of Health, collect rubbish, light streets, and inspect food."
                       }
                     ]
                   },
@@ -2294,20 +2294,20 @@
                       {
                         "id": "kt3_4_s2_c3_t1",
                         "tier": 5,
-                        "label": "end of laissez-faire: Permanent acceptance",
+                        "label": "Ended laissez-faire in British public health",
                         "lessonIndex": 11,
                         "stageIndex": 4,
                         "searchTerm": "end of laissez-faire",
-                        "gloss": "end of laissez-faire: Permanent acceptance"
+                        "gloss": "The 1875 Act proved Parliament accepted a permanent legal duty to protect citizens’ public health."
                       },
                       {
                         "id": "kt3_4_s2_c3_t2",
                         "tier": 5,
-                        "label": "falling death rates: Permanently overturned",
+                        "label": "Slashed cholera & paved way for 1906 welfare",
                         "lessonIndex": 11,
                         "stageIndex": 4,
                         "searchTerm": "end of laissez-faire",
-                        "gloss": "falling death rates: Permanently overturned"
+                        "gloss": "Mandatory sanitation slashed typhoid and cholera deaths and opened the path to 1906 Liberal Reforms."
                       }
                     ]
                   }
@@ -2334,23 +2334,23 @@
             "id": "kt4_1",
             "code": "4.1",
             "tier": 2,
-            "label": "1 Modern treatment of disease",
+            "label": "4.1 Penicillin, Pharma & Resistance",
             "dateChip": "1928–Present",
             "lessonIndex": 12,
             "stageIndex": 0,
             "searchTerm": "Penicillin",
-            "q2Chain": "Alexander Fleming’s → Howard Florey, Ernst → US Wartime Mass Producti",
+            "q2Chain": "Fleming’s 1928 Discovery → Florey & Chain at Oxford → US Wartime Mass Production",
             "gloss": "Modern treatment of disease: penicillin and pharmaceuticals: Discovery and development of penicillin: Alexander Fleming 1928, Howard Florey, Ernst Chain, and US wartime mass production; Development of the pharmaceutical industry, antibiotic resistance, and alternative treatments",
             "children": [
               {
                 "id": "kt4_1_s1",
                 "tier": 3,
-                "label": "Alexander Fleming’s Chance Discovery &",
+                "label": "Fleming’s 1928 Penicillin & Oxford Purification",
                 "dateChip": "Sep 1928",
                 "lessonIndex": 12,
                 "stageIndex": 0,
                 "searchTerm": "Penicillin",
-                "gloss": " ",
+                "gloss": "Returning from holiday in 1928, Alexander Fleming spotted Penicillium mould killing Staphylococcus bacteria on an unwashed dish; yet because he could not purify pure penicillin or win funding, his 1929 paper lay ignored for ten years. Oxford scientists Howard Florey, Ernst Chain, and Norman Heatley purified penicillin in makeshift bedpans, proved it saved four infected mice in 1940, and saw policeman Albert Alexander recover in 1941 before supplies ran out.",
                 "children": [
                   {
                     "id": "kt4_1_s1_c1",
@@ -2365,20 +2365,20 @@
                       {
                         "id": "kt4_1_s1_c1_t1",
                         "tier": 5,
-                        "label": "Alexander Fleming: A stray mould spore",
+                        "label": "1928 Fleming spotted mould killing bacteria",
                         "lessonIndex": 12,
                         "stageIndex": 0,
                         "searchTerm": "Alexander Fleming",
-                        "gloss": "Alexander Fleming: A stray mould spore"
+                        "gloss": "Returning from holiday in 1928, Alexander Fleming saw Penicillium mould kill bacteria on a forgotten dish."
                       },
                       {
                         "id": "kt4_1_s1_c1_t2",
                         "tier": 5,
-                        "label": "Penicillium notatum: Revealed a natural",
+                        "label": "Unpurified broth left penicillin unused 10 yrs",
                         "lessonIndex": 12,
                         "stageIndex": 0,
                         "searchTerm": "penicillin",
-                        "gloss": "Penicillium notatum: Revealed a natural"
+                        "gloss": "Unable to purify pure penicillin or win funding, Fleming’s 1929 paper sat neglected for a decade."
                       }
                     ]
                   },
@@ -2395,20 +2395,20 @@
                       {
                         "id": "kt4_1_s1_c2_t1",
                         "tier": 5,
-                        "label": "Howard Florey: Oxford scientists",
+                        "label": "Florey, Chain & Heatley purified penicillin",
                         "lessonIndex": 12,
                         "stageIndex": 1,
                         "searchTerm": "Howard Florey",
-                        "gloss": "Howard Florey: Oxford scientists"
+                        "gloss": "Oxford’s team purified penicillin in bedpans and saved infected mice in 1940 before human trials."
                       },
                       {
                         "id": "kt4_1_s1_c2_t2",
                         "tier": 5,
-                        "label": "Ernst Chain: Proved penicillin cured deadly",
+                        "label": "1941 policeman trial ran short of drug",
                         "lessonIndex": 12,
                         "stageIndex": 1,
                         "searchTerm": "Ernst Chain",
-                        "gloss": "Ernst Chain: Proved penicillin cured deadly"
+                        "gloss": "Policeman Albert Alexander recovered at first in 1941 until Oxford’s tiny penicillin supply ran out."
                       }
                     ]
                   }
@@ -2417,12 +2417,12 @@
               {
                 "id": "kt4_1_s2",
                 "tier": 3,
-                "label": "US Wartime Mass Production & D-Day to",
+                "label": "US Wartime Mass Production & MRSA Resistance",
                 "dateChip": "1941–1945",
                 "lessonIndex": 12,
                 "stageIndex": 2,
                 "searchTerm": "Penicillin",
-                "gloss": "  ",
+                "gloss": "Because bombed British factories were busy making weapons, Florey flew to the USA in 1941; after Pearl Harbor, US government funding backed Pfizer and Merck to mass-produce 2.3 million doses in deep tanks for D-Day (1944). Following Prontosil (1932), penicillin, and streptomycin for TB (1943), a global pharmaceutical industry produced hundreds of vaccines and antibiotics—yet the 1957–61 thalidomide birth-defect tragedy forced strict testing under the 1968 Medicines Act. Over-prescribing and unfinished pill courses bred antibiotic resistance such as MRSA superbugs, while fears of chemical side-effects and stress led many Britons to try alternative treatments like acupuncture and herbalism alongside NHS care..",
                 "children": [
                   {
                     "id": "kt4_1_s2_c1",
@@ -2437,20 +2437,20 @@
                       {
                         "id": "kt4_1_s2_c1_t1",
                         "tier": 5,
-                        "label": "US wartime mass production: Second World",
+                        "label": "US invested $80m in deep-tank fermentation",
                         "lessonIndex": 12,
                         "stageIndex": 2,
                         "searchTerm": "US wartime mass production",
-                        "gloss": "US wartime mass production: Second World"
+                        "gloss": "After Pearl Harbor, US government loans backed Pfizer and Merck to grow penicillin in huge deep tanks."
                       },
                       {
                         "id": "kt4_1_s2_c1_t2",
                         "tier": 5,
-                        "label": "WWII: Turned a rare laboratory powder into",
+                        "label": "2.3 million doses shipped for 1944 D-Day",
                         "lessonIndex": 12,
                         "stageIndex": 2,
                         "searchTerm": "2.3 million doses",
-                        "gloss": "WWII: Turned a rare laboratory powder into"
+                        "gloss": "Mass-produced penicillin supplied 2.3 million doses for D-Day, saving hundreds of thousands of Allied lives."
                       }
                     ]
                   },
@@ -2467,20 +2467,20 @@
                       {
                         "id": "kt4_1_s2_c2_t1",
                         "tier": 5,
-                        "label": "pharmaceutical industry: Post-war explosion",
+                        "label": "Post-war pharma created vaccines & antibiotics",
                         "lessonIndex": 12,
                         "stageIndex": 3,
                         "searchTerm": "Prontosil",
-                        "gloss": "pharmaceutical industry: Post-war explosion"
+                        "gloss": "Following Prontosil (1932) and streptomycin (1943), pharmaceutical giants created scores of wonder drugs."
                       },
                       {
                         "id": "kt4_1_s2_c2_t2",
                         "tier": 5,
-                        "label": "Prontosil: Delivered vaccines and cures for",
+                        "label": "1957–61 thalidomide forced 1968 Medicines Act",
                         "lessonIndex": 12,
                         "stageIndex": 3,
                         "searchTerm": "pharmaceutical industry",
-                        "gloss": "Prontosil: Delivered vaccines and cures for"
+                        "gloss": "The thalidomide birth-defect tragedy forced strict clinical testing laws under the 1968 Medicines Act."
                       }
                     ]
                   },
@@ -2497,20 +2497,20 @@
                       {
                         "id": "kt4_1_s2_c3_t1",
                         "tier": 5,
-                        "label": "antibiotic resistance: Over-prescribing",
+                        "label": "Overuse bred MRSA antibiotic superbugs",
                         "lessonIndex": 12,
                         "stageIndex": 4,
                         "searchTerm": "antibiotic resistance",
-                        "gloss": "antibiotic resistance: Over-prescribing"
+                        "gloss": "Over-prescribing and unfinished pill courses allowed bacteria like MRSA to evolve drug resistance."
                       },
                       {
                         "id": "kt4_1_s2_c3_t2",
                         "tier": 5,
-                        "label": "MRSA superbugs: Reminded modern medicine",
+                        "label": "Patients also turned to alternative therapies",
                         "lessonIndex": 12,
                         "stageIndex": 4,
                         "searchTerm": "MRSA",
-                        "gloss": "MRSA superbugs: Reminded modern medicine"
+                        "gloss": "Fears of side-effects and stress led many Britons to combine NHS care with acupuncture or herbalism."
                       }
                     ]
                   }
@@ -2522,23 +2522,23 @@
             "id": "kt4_2",
             "code": "4.2",
             "tier": 2,
-            "label": "2 The impact of war and technology on",
+            "label": "4.2 War, Plastic Surgery & Technology",
             "dateChip": "1900–Present",
             "lessonIndex": 13,
             "stageIndex": 0,
             "searchTerm": "Blood transfusions",
-            "q2Chain": "WWI Surgery: X-Rays → Plastic Surgery: Harold → DNA, Genetics & Targeted",
+            "q2Chain": "WWI X-Rays & Blood Banks → Gillies & McIndoe → DNA, Scanners & Keyhole",
             "gloss": "The impact of war and technology on surgery and health: First and Second World Wars: plastic surgery Harold Gillies, Archibald McIndoe, blood transfusions, X-rays, and shell shock; Modern surgical and diagnostic technology: radiation therapy, keyhole surgery, transplants, CT/MRI scanners, and genetics",
             "children": [
               {
                 "id": "kt4_2_s1",
                 "tier": 3,
-                "label": "WWI Surgery: X-Rays, Blood Banks &",
+                "label": "WWI/WWII Surgery: X-Rays, Blood & Plastic Grafts",
                 "dateChip": "1914–1918",
                 "lessonIndex": 13,
                 "stageIndex": 0,
                 "searchTerm": "Blood transfusions",
-                "gloss": " ",
+                "gloss": "WWI deployed mobile X-rays to locate shrapnel, used Landsteiner’s blood groups and sodium citrate in Robertson’s 1917 blood banks to conquer blood loss, adopted the Thomas Splint, and forced doctors to treat shell shock at hospitals like Craiglockhart. In WWI, Harold Gillies pioneered tubed pedicle skin grafts for shattered faces at Sidcup; in WWII, his cousin Archibald McIndoe used saline baths, skin grafts, and the \"Guinea Pig Club\" to rebuild burned RAF pilots’ faces and confidence at East Grinstead.",
                 "children": [
                   {
                     "id": "kt4_2_s1_c1",
@@ -2553,20 +2553,20 @@
                       {
                         "id": "kt4_2_s1_c1_t1",
                         "tier": 5,
-                        "label": "First World War: Industrial trench warfare",
+                        "label": "WWI scaled mobile X-rays & 1917 blood banks",
                         "lessonIndex": 13,
                         "stageIndex": 0,
                         "searchTerm": "First World War",
-                        "gloss": "First World War: Industrial trench warfare"
+                        "gloss": "WWI deployed mobile X-rays, Thomas Splints, and Oswald Robertson’s stored 1917 blood banks."
                       },
                       {
                         "id": "kt4_2_s1_c1_t2",
                         "tier": 5,
-                        "label": "X-rays: Conquered surgery’s third historic",
+                        "label": "Conquered blood loss & faced shell shock",
                         "lessonIndex": 13,
                         "stageIndex": 0,
                         "searchTerm": "X-rays",
-                        "gloss": "X-rays: Conquered surgery’s third historic"
+                        "gloss": "Stored blood transfusions defeated surgical blood loss while hospitals like Craiglockhart treated shell shock."
                       }
                     ]
                   },
@@ -2574,7 +2574,7 @@
                     "id": "kt4_2_s1_c2",
                     "tier": 4,
                     "tag": "Q3 Compare",
-                    "label": "Plastic Surgery: Harold Gillies & Archibald",
+                    "label": "Plastic Surgery: Gillies & Archibald McIndoe",
                     "lessonIndex": 13,
                     "stageIndex": 1,
                     "searchTerm": "plastic surgery",
@@ -2583,20 +2583,20 @@
                       {
                         "id": "kt4_2_s1_c2_t1",
                         "tier": 5,
-                        "label": "plastic surgery: Shattered trench faces in",
+                        "label": "Gillies rebuilt WWI faces at Sidcup hospital",
                         "lessonIndex": 13,
                         "stageIndex": 1,
                         "searchTerm": "plastic surgery",
-                        "gloss": "plastic surgery: Shattered trench faces in"
+                        "gloss": "Harold Gillies pioneered tubed pedicle skin grafts for shattered trench faces at Queen’s Hospital, Sidcup."
                       },
                       {
                         "id": "kt4_2_s1_c2_t2",
                         "tier": 5,
-                        "label": "Harold Gillies: Created modern",
+                        "label": "McIndoe’s Guinea Pig Club healed RAF pilots",
                         "lessonIndex": 13,
                         "stageIndex": 1,
                         "searchTerm": "Harold Gillies",
-                        "gloss": "Harold Gillies: Created modern"
+                        "gloss": "In WWII, Archibald McIndoe used saline baths, skin grafts, and peer support to heal burned RAF airmen."
                       }
                     ]
                   }
@@ -2605,12 +2605,12 @@
               {
                 "id": "kt4_2_s2",
                 "tier": 3,
-                "label": "DNA, Genetics & Targeted Medicine to",
+                "label": "DNA Genetics, CT/MRI Scanners & Keyhole Surgery",
                 "dateChip": "1953–2003",
                 "lessonIndex": 13,
                 "stageIndex": 2,
                 "searchTerm": "Blood transfusions",
-                "gloss": "  ",
+                "gloss": "Building on Rosalind Franklin’s X-ray images, Crick and Watson discovered the DNA double helix in 1953; mapping human genes in the Human Genome Project (1990–2003) enabled genetic screening for cystic fibrosis and breast-cancer risk. Godfrey Hounsfield’s CT scanner (1971), MRI magnetic scanners, ultrasound, and fibre-optic endoscopes let doctors inspect internal organs cleanly without cutting, while targeted radiation therapy and chemotherapy destroy tumours precisely. Following Christiaan Barnard’s 1967 heart transplant and 1980s anti-rejection drugs like cyclosporine, kidney, liver, and heart transplants became routine, while keyhole and robotic surgery cut through tiny incisions to slash infection and recovery times..",
                 "children": [
                   {
                     "id": "kt4_2_s2_c1",
@@ -2625,20 +2625,20 @@
                       {
                         "id": "kt4_2_s2_c1_t1",
                         "tier": 5,
-                        "label": "genetics: Unlocking the molecular blueprint",
+                        "label": "1953 DNA double helix built on Franklin X-ray",
                         "lessonIndex": 13,
                         "stageIndex": 2,
                         "searchTerm": "DNA",
-                        "gloss": "genetics: Unlocking the molecular blueprint"
+                        "gloss": "Using Rosalind Franklin’s X-ray images, Crick and Watson unveiled the DNA double helix in 1953."
                       },
                       {
                         "id": "kt4_2_s2_c1_t2",
                         "tier": 5,
-                        "label": "DNA double helix: Explained inherited",
+                        "label": "Human Genome (2003) unlocked gene screening",
                         "lessonIndex": 13,
                         "stageIndex": 2,
                         "searchTerm": "Rosalind Franklin",
-                        "gloss": "DNA double helix: Explained inherited"
+                        "gloss": "Mapping human DNA (1990–2003) unlocked genetic screening for inherited illnesses and targeted therapies."
                       }
                     ]
                   },
@@ -2655,20 +2655,20 @@
                       {
                         "id": "kt4_2_s2_c2_t1",
                         "tier": 5,
-                        "label": "CT/MRI scanners: Harnessing computers",
+                        "label": "1971 CT, MRI & ultrasound imaged inside body",
                         "lessonIndex": 13,
                         "stageIndex": 3,
                         "searchTerm": "CT scanner",
-                        "gloss": "CT/MRI scanners: Harnessing computers"
+                        "gloss": "Godfrey Hounsfield’s 1971 CT scanner, MRI, and ultrasound let doctors see internal organs without cutting."
                       },
                       {
                         "id": "kt4_2_s2_c2_t2",
                         "tier": 5,
-                        "label": "Godfrey Hounsfield: Eliminated risky",
+                        "label": "Radiotherapy & chemotherapy targeted tumours",
                         "lessonIndex": 13,
                         "stageIndex": 3,
                         "searchTerm": "MRI scanners",
-                        "gloss": "Godfrey Hounsfield: Eliminated risky"
+                        "gloss": "Precise radiation beams and chemotherapy drugs shrank or destroyed cancers once considered untreatable."
                       }
                     ]
                   },
@@ -2685,20 +2685,20 @@
                       {
                         "id": "kt4_2_s2_c3_t1",
                         "tier": 5,
-                        "label": "transplants: Anti-rejection drugs",
+                        "label": "1967 heart transplant & anti-rejection drugs",
                         "lessonIndex": 13,
                         "stageIndex": 4,
                         "searchTerm": "cyclosporine",
-                        "gloss": "transplants: Anti-rejection drugs"
+                        "gloss": "Christiaan Barnard’s 1967 heart transplant and 1980s cyclosporine made organ transplants routine."
                       },
                       {
                         "id": "kt4_2_s2_c3_t2",
                         "tier": 5,
-                        "label": "Christiaan Barnard: Allowed failing hearts",
+                        "label": "Keyhole & robotic tools cut recovery times",
                         "lessonIndex": 13,
                         "stageIndex": 4,
                         "searchTerm": "transplants",
-                        "gloss": "Christiaan Barnard: Allowed failing hearts"
+                        "gloss": "Fibre-optic endoscopes, lasers, and robotic arms shrank surgical incisions and sped patient recovery."
                       }
                     ]
                   }
@@ -2710,29 +2710,29 @@
             "id": "kt4_3",
             "code": "4.3",
             "tier": 2,
-            "label": "3 Liberal Social Reforms and the",
+            "label": "4.3 Liberal Reforms & Beveridge Report",
             "dateChip": "1889–1945",
             "lessonIndex": 14,
             "stageIndex": 0,
             "searchTerm": "Charles Booth",
-            "q2Chain": "Booth, Rowntree & the → Liberal Reforms: School → The 1911 National Insura",
+            "q2Chain": "Booth, Rowntree & Boer War → Liberal Welfare 1906–11 → 1911 Act & 1942 Beveridge",
             "gloss": "Liberal Social Reforms and the Beveridge Report: Booth and Rowntree’s poverty surveys, Boer War fitness crisis, and the Liberal Social Reforms 1906–11: Free School Meals, Old Age Pensions, 1911 National Insurance; Impact of the Second World War, the 1942 Beveridge Report Five Giants, and changing expectations of state welfare",
             "children": [
               {
                 "id": "kt4_3_s1",
                 "tier": 3,
-                "label": "Booth, Rowntree & the Boer War Crisis &",
+                "label": "Booth, Rowntree, Boer War & Liberal Reforms",
                 "dateChip": "1889–1902",
                 "lessonIndex": 14,
                 "stageIndex": 0,
                 "searchTerm": "Charles Booth",
-                "gloss": " ",
+                "gloss": "Charles Booth found 30% of Londoners in poverty and Seebohm Rowntree proved 28% in York fell below the poverty line through low pay, illness, or old age—not laziness—while 40% of Boer War recruits failed army medicals, sparking a national fitness panic. Driven by David Lloyd George and Winston Churchill, the Liberal government introduced Free School Meals (1906), School Medical Inspections (1907), and Old Age Pensions (1908) paying five shillings weekly to over-70s outside the workhouse.",
                 "children": [
                   {
                     "id": "kt4_3_s1_c1",
                     "tier": 4,
                     "tag": "Q3 Compare",
-                    "label": "Booth and Rowntree’s poverty surveys → 30%",
+                    "label": "Booth & Rowntree Surveys → 30% Poverty Shock",
                     "lessonIndex": 14,
                     "stageIndex": 0,
                     "searchTerm": "Charles Booth",
@@ -2741,20 +2741,20 @@
                       {
                         "id": "kt4_3_s1_c1_t1",
                         "tier": 5,
-                        "label": "Booth and Rowntree’s poverty surveys",
+                        "label": "Booth (30%) & Rowntree (28%) disproved myth",
                         "lessonIndex": 14,
                         "stageIndex": 0,
                         "searchTerm": "Charles Booth",
-                        "gloss": "Booth and Rowntree’s poverty surveys"
+                        "gloss": "Surveys by Charles Booth in London and Seebohm Rowntree in York proved low pay—not laziness—caused poverty."
                       },
                       {
                         "id": "kt4_3_s1_c1_t2",
                         "tier": 5,
-                        "label": "30% London: Alarmed politicians that hunger",
+                        "label": "40% Boer War recruit rejections alarmed MPs",
                         "lessonIndex": 14,
                         "stageIndex": 0,
                         "searchTerm": "Seebohm Rowntree",
-                        "gloss": "30% London: Alarmed politicians that hunger"
+                        "gloss": "Finding 40% of Boer War volunteers physically unfit convinced politicians poverty threatened Empire defence."
                       }
                     ]
                   },
@@ -2771,20 +2771,20 @@
                       {
                         "id": "kt4_3_s1_c2_t1",
                         "tier": 5,
-                        "label": "Liberal Social Reforms: 1906 Liberal",
+                        "label": "1906 Free School Meals & 1907 health checks",
                         "lessonIndex": 14,
                         "stageIndex": 1,
                         "searchTerm": "David Lloyd George",
-                        "gloss": "Liberal Social Reforms: 1906 Liberal"
+                        "gloss": "Lloyd George and Churchill’s Liberal Reforms introduced Free School Meals (1906) and School Inspections (1907)."
                       },
                       {
                         "id": "kt4_3_s1_c2_t2",
                         "tier": 5,
-                        "label": "Free School Meals: Broke Victorian Poor Law",
+                        "label": "1908 Pensions kept elders out of workhouses",
                         "lessonIndex": 14,
                         "stageIndex": 1,
                         "searchTerm": "Liberal Social Reforms",
-                        "gloss": "Free School Meals: Broke Victorian Poor Law"
+                        "gloss": "The 1908 Old Age Pensions Act paid five shillings weekly to over-70s outside the hated workhouse."
                       }
                     ]
                   }
@@ -2793,18 +2793,18 @@
               {
                 "id": "kt4_3_s2",
                 "tier": 3,
-                "label": "The 1911 National Insurance Act & Its",
+                "label": "1911 National Insurance, WWII & Beveridge (1942)",
                 "dateChip": "1911",
                 "lessonIndex": 14,
                 "stageIndex": 2,
                 "searchTerm": "Charles Booth",
-                "gloss": "  ",
+                "gloss": "Under the 1911 National Insurance Act (\"ninepence for fourpence\"), workers paid 4d, employers 3d, and the state 2d for free GP visits and 10s weekly sick pay—yet it excluded wives, children, hospital stays, and the long-term unemployed. WWII evacuation shocked middle-class hosts by exposing slum children’s lice and rickets, rationing improved working-class nutrition, the Emergency Medical Service ran hospitals nationally, and shared Blitz sacrifice built huge demand for universal state welfare. Sir William Beveridge’s 1942 Report sold 600,000 copies by declaring war on Five Giants—Want, Disease, Ignorance, Squalor, and Idleness—proposing cradle-to-the-grave social security and a free National Health Service for all..",
                 "children": [
                   {
                     "id": "kt4_3_s2_c1",
                     "tier": 4,
                     "tag": "Q1 Utility",
-                    "label": "1911 National Insurance → 4d worker, 3d",
+                    "label": "1911 National Insurance → GP & Sick Pay Scheme",
                     "lessonIndex": 14,
                     "stageIndex": 2,
                     "searchTerm": "1911 National Insurance Act",
@@ -2813,20 +2813,20 @@
                       {
                         "id": "kt4_3_s2_c1_t1",
                         "tier": 5,
-                        "label": "1911 National Insurance: Creating Britain’s",
+                        "label": "1911 Act: 4d worker, 3d boss, 2d state",
                         "lessonIndex": 14,
                         "stageIndex": 2,
                         "searchTerm": "1911 National Insurance Act",
-                        "gloss": "1911 National Insurance: Creating Britain’s"
+                        "gloss": "Under ‘ninepence for fourpence’, low-paid workers received free GP visits and 10s weekly sick pay."
                       },
                       {
                         "id": "kt4_3_s2_c1_t2",
                         "tier": 5,
-                        "label": "4d worker, 3d employer, 2d state: Gave",
+                        "label": "Excluded wives, children & hospital stays",
                         "lessonIndex": 14,
                         "stageIndex": 2,
                         "searchTerm": "1911 National Insurance Act",
-                        "gloss": "4d worker, 3d employer, 2d state: Gave"
+                        "gloss": "National Insurance broke new ground yet left women, children, and hospital care uncovered."
                       }
                     ]
                   },
@@ -2843,20 +2843,20 @@
                       {
                         "id": "kt4_3_s2_c2_t1",
                         "tier": 5,
-                        "label": "Second World War: Total war exposing urban",
+                        "label": "WWII evacuation & rationing exposed slum need",
                         "lessonIndex": 14,
                         "stageIndex": 3,
                         "searchTerm": "Second World War",
-                        "gloss": "Second World War: Total war exposing urban"
+                        "gloss": "Evacuation shocked hosts with slum poverty while rationing and state hospitals proved collective care worked."
                       },
                       {
                         "id": "kt4_3_s2_c2_t2",
                         "tier": 5,
-                        "label": "evacuation: Convinced British voters across",
+                        "label": "Blitz solidarity drove demand for welfare",
                         "lessonIndex": 14,
                         "stageIndex": 3,
                         "searchTerm": "changing expectations of state welfare",
-                        "gloss": "evacuation: Convinced British voters across"
+                        "gloss": "Shared wartime sacrifice convinced voters Britain must never return to 1930s poverty and unemployment."
                       }
                     ]
                   },
@@ -2873,20 +2873,20 @@
                       {
                         "id": "kt4_3_s2_c3_t1",
                         "tier": 5,
-                        "label": "1942 Beveridge Report: A bestselling 1942",
+                        "label": "1942 Beveridge Report attacked Five Giants",
                         "lessonIndex": 14,
                         "stageIndex": 4,
                         "searchTerm": "Sir William Beveridge",
-                        "gloss": "1942 Beveridge Report: A bestselling 1942"
+                        "gloss": "William Beveridge declared war on Want, Disease, Ignorance, Squalor, and Idleness from cradle to grave."
                       },
                       {
                         "id": "kt4_3_s2_c3_t2",
                         "tier": 5,
-                        "label": "600,000 copies: Inspired Labour’s 1945",
+                        "label": "600,000 copies paved way for 1945 Labour NHS",
                         "lessonIndex": 14,
                         "stageIndex": 4,
                         "searchTerm": "1942 Beveridge Report",
-                        "gloss": "600,000 copies: Inspired Labour’s 1945"
+                        "gloss": "Selling 600,000 copies, the Beveridge Report inspired Labour’s 1945 victory and the 1948 Welfare State."
                       }
                     ]
                   }
@@ -2898,23 +2898,23 @@
             "id": "kt4_4",
             "code": "4.4",
             "tier": 2,
-            "label": "4 The NHS and modern public health",
+            "label": "4.4 The NHS & Modern Public Health",
             "dateChip": "1948–Present",
             "lessonIndex": 15,
             "stageIndex": 0,
             "searchTerm": "National Health Service",
-            "q2Chain": "Aneurin Bevan, BMA Oppos → Immediate Impact of the → Rising Healthcare Costs",
+            "q2Chain": "Bevan, BMA & 1948 NHS → Immediate Impact of NHS → Rising Costs & Modern Health",
             "gloss": "The NHS and modern public health challenges: Creation of the National Health Service 1948 under Aneurin Bevan and opposition from the BMA; Impact of the NHS, rising healthcare costs, ageing population, and modern public health campaigns smoking, obesity, epidemics",
             "children": [
               {
                 "id": "kt4_4_s1",
                 "tier": 3,
-                "label": "Aneurin Bevan, BMA Opposition & the NHS",
+                "label": "Aneurin Bevan, BMA Clash & 1948 NHS Impact",
                 "dateChip": "1945–1948",
                 "lessonIndex": 15,
                 "stageIndex": 0,
                 "searchTerm": "National Health Service",
-                "gloss": " ",
+                "gloss": "The BMA feared doctors would lose income and independence as state employees, voting 90% against Bevan; he overcame opposition by allowing private pay-beds and generous consultant merit awards—launching the NHS on 5 July 1948. The NHS gave working-class women, children, and families free GPs, hospitals, maternity care, dentists, and spectacles for the first time—unleashing massive demand that forced modest 1951 prescription and dental charges while life expectancy jumped.",
                 "children": [
                   {
                     "id": "kt4_4_s1_c1",
@@ -2929,20 +2929,20 @@
                       {
                         "id": "kt4_4_s1_c1_t1",
                         "tier": 5,
-                        "label": "National Health Service: Labour’s 1946 NHS",
+                        "label": "1946 NHS Act collided with 90% BMA opposition",
                         "lessonIndex": 15,
                         "stageIndex": 0,
                         "searchTerm": "Aneurin Bevan",
-                        "gloss": "National Health Service: Labour’s 1946 NHS"
+                        "gloss": "BMA doctors feared losing pay and independence until Aneurin Bevan allowed private pay-beds and merit awards."
                       },
                       {
                         "id": "kt4_4_s1_c1_t2",
                         "tier": 5,
-                        "label": "Aneurin Bevan: Created Britain’s first",
+                        "label": "5 July 1948 launched free universal healthcare",
                         "lessonIndex": 15,
                         "stageIndex": 0,
                         "searchTerm": "opposition from the BMA",
-                        "gloss": "Aneurin Bevan: Created Britain’s first"
+                        "gloss": "Bevan’s NHS launched on 5 July 1948, providing free healthcare at the point of use for every resident."
                       }
                     ]
                   },
@@ -2959,20 +2959,20 @@
                       {
                         "id": "kt4_4_s1_c2_t1",
                         "tier": 5,
-                        "label": "impact of the NHS: Removing upfront medical",
+                        "label": "Free GPs, dentists & glasses unleashed demand",
                         "lessonIndex": 15,
                         "stageIndex": 1,
                         "searchTerm": "impact of the NHS",
-                        "gloss": "impact of the NHS: Removing upfront medical"
+                        "gloss": "Working-class women and families gained free doctors, spectacles, and maternity care, sparking huge demand."
                       },
                       {
                         "id": "kt4_4_s1_c2_t2",
                         "tier": 5,
-                        "label": "free GPs, hospitals, dentists, opticians",
+                        "label": "Life expectancy jumped; 1951 fees added",
                         "lessonIndex": 15,
                         "stageIndex": 1,
                         "searchTerm": "impact of the NHS",
-                        "gloss": "free GPs, hospitals, dentists, opticians"
+                        "gloss": "Health and life expectancy soared while surging bills forced modest 1951 dental and prescription charges."
                       }
                     ]
                   }
@@ -2981,12 +2981,12 @@
               {
                 "id": "kt4_4_s2",
                 "tier": 3,
-                "label": "Rising Healthcare Costs & Ageing",
+                "label": "Ageing NHS Costs, Public Health & 7 AQA Factors",
                 "dateChip": "1970–Present",
                 "lessonIndex": 15,
                 "stageIndex": 2,
                 "searchTerm": "National Health Service",
-                "gloss": "  ",
+                "gloss": "Medical triumphs created an ageing population needing decades of chronic care for dementia, arthritis, and heart disease, while advanced CT/MRI scanners, cancer drugs, and keyhole robots sent rising healthcare costs soaring past £180 billion yearly. Following Richard Doll’s 1950 lung-cancer proof, governments banned tobacco ads, outlawed indoor smoking (2007), and introduced plain packs; they fought obesity via the 2018 sugar tax and Change4Life, and met HIV/AIDS and COVID-19 with mass warnings and vaccines. No single factor worked alone: Science & Technology unlocked core breakthroughs (Germ Theory, DNA), Individuals pioneered them (Jenner, Lister, Bevan), Communication spread them, War and Chance accelerated them, Religion shifted from dominant to limited, and Government scaled them nationwide..",
                 "children": [
                   {
                     "id": "kt4_4_s2_c1",
@@ -3001,20 +3001,20 @@
                       {
                         "id": "kt4_4_s2_c1_t1",
                         "tier": 5,
-                        "label": "rising healthcare costs: Medical success",
+                        "label": "Ageing population needed decades of care",
                         "lessonIndex": 15,
                         "stageIndex": 2,
                         "searchTerm": "ageing population",
-                        "gloss": "rising healthcare costs: Medical success"
+                        "gloss": "Longer lifespans left millions needing ongoing NHS care for dementia, arthritis, and heart disease."
                       },
                       {
                         "id": "kt4_4_s2_c1_t2",
                         "tier": 5,
-                        "label": "ageing population: Created a modern paradox",
+                        "label": "High-tech scanners & drugs pushed £180bn cost",
                         "lessonIndex": 15,
                         "stageIndex": 2,
                         "searchTerm": "rising healthcare costs",
-                        "gloss": "ageing population: Created a modern paradox"
+                        "gloss": "Expensive CT/MRI scanners, cancer drugs, and robotic surgery pushed annual NHS costs past £180 billion."
                       }
                     ]
                   },
@@ -3022,7 +3022,7 @@
                     "id": "kt4_4_s2_c2",
                     "tier": 4,
                     "tag": "Q3 Compare",
-                    "label": "Modern Public Health: Smoking, Obesity &",
+                    "label": "Modern Health: Smoking, Obesity & Pandemics",
                     "lessonIndex": 15,
                     "stageIndex": 3,
                     "searchTerm": "modern public health campaigns",
@@ -3031,20 +3031,20 @@
                       {
                         "id": "kt4_4_s2_c2_t1",
                         "tier": 5,
-                        "label": "modern public health campaigns: Rising",
+                        "label": "2007 smoking ban & 2018 sugar tax fought harm",
                         "lessonIndex": 15,
                         "stageIndex": 3,
                         "searchTerm": "modern public health campaigns",
-                        "gloss": "modern public health campaigns: Rising"
+                        "gloss": "Following Richard Doll’s 1950 lung-cancer proof, laws curbed tobacco ads, indoor smoking, and sugary drinks."
                       },
                       {
                         "id": "kt4_4_s2_c2_t2",
                         "tier": 5,
-                        "label": "smoking: Expanded British public health",
+                        "label": "State led HIV/AIDS & COVID-19 vaccine drives",
                         "lessonIndex": 15,
                         "stageIndex": 3,
                         "searchTerm": "smoking",
-                        "gloss": "smoking: Expanded British public health"
+                        "gloss": "Modern public health expanded into shaping personal habits and leading rapid pandemic vaccination drives."
                       }
                     ]
                   },
@@ -3061,20 +3061,20 @@
                       {
                         "id": "kt4_4_s2_c3_t1",
                         "tier": 5,
-                        "label": "War: Synthesising a thousand years of",
+                        "label": "Science, Individuals & Comms sparked advances",
                         "lessonIndex": 15,
                         "stageIndex": 4,
                         "searchTerm": "Superstition and Religion",
-                        "gloss": "War: Synthesising a thousand years of"
+                        "gloss": "Science (Pasteur, DNA), Individuals (Jenner, Lister, Bevan), and Communication drove medical breakthroughs."
                       },
                       {
                         "id": "kt4_4_s2_c3_t2",
                         "tier": 5,
-                        "label": "Superstition & Religion: Proves top AQA",
+                        "label": "War, Chance & Government scaled NHS care",
                         "lessonIndex": 15,
                         "stageIndex": 4,
                         "searchTerm": "Role of the Individual",
-                        "gloss": "Superstition & Religion: Proves top AQA"
+                        "gloss": "War and Chance accelerated discovery while Government funded nationwide reform as Religion’s role shrank."
                       }
                     ]
                   }

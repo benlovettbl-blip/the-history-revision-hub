@@ -23,6 +23,7 @@
 
 import './true_mindmap_engine.css';
 import { isSupportedGcseUnit, resolveGcseExamUnitId } from './engine/mobile_exam_adapter.js';
+import { getSpecStatus, setSpecStatus } from './spec_status_store.js';
 
 function resolveMindMapUnitId(rawUnitId) {
   const cleaned = String(rawUnitId || '').trim();
@@ -35,8 +36,17 @@ function resolveMindMapUnitId(rawUnitId) {
 
 const mindmapCache = new Map();
 
-const BRANCH_PALETTE = ['#2563eb', '#7c3aed', '#059669', '#dc2626', '#d97706', '#db2777'];
+const BRANCH_PALETTE = ['#1e40af', '#0f766e', '#6d28d9', '#b45309', '#be123c', '#0369a1'];
 const DIR_STORAGE_KEY = 'hh_tmm_direction_v1';
+
+const CAUSAL_BRIDGE_ROUNDS_BY_UNIT = {
+  cme_new: { kt1: 'cme_new::kt1', kt2: 'cme_new::kt2', kt3: 'cme_new::kt3a' },
+  gcse_cold_war: { kt1: 'gcse_cold_war::kt1', kt2: 'gcse_cold_war::kt2', kt3: 'gcse_cold_war::kt3' },
+  american_west: { kt1: 'american_west::kt1', kt2: 'american_west::kt2', kt3: 'american_west::kt3' },
+  weimar_nazi_germany: { kt1: 'weimar_nazi_germany::kt1', kt2: 'weimar_nazi_germany::kt2', kt3: 'weimar_nazi_germany::kt3', kt4: 'weimar_nazi_germany::kt4' },
+  eee: { kt1: 'eee::kt1', kt2: 'eee::kt2', kt3: 'eee::kt3' },
+  edexcel_medicine: { kt1: 'edexcel_medicine::kt1', kt2: 'edexcel_medicine::kt2', kt3: 'edexcel_medicine::kt3', kt4: 'edexcel_medicine::kt4' },
+};
 
 function readSavedDirection() {
   try {
@@ -61,6 +71,12 @@ const studioState = {
   fallbackSpecTree: null,
   onOpenQuestionDrawer: null,
   displayMode: 'map', // 'map' | 'outline'
+  activeKtId: 'all', // 'all' | 'kt1' | 'kt2' | ...
+  activeRoleFilter: 'all', // 'all' | 'cause' | 'conseq' | 'importance' | 'debate' | 'rag'
+  showRag: true,
+  blankVerbs: false,
+  revealedVerbLinkIds: new Set(),
+  drawerOpen: false,
   directionMode: readSavedDirection(), // 'center' | 'right' | 'left'
   maxTier: 5, // No artificial grade ceiling — every node can always unfold 1 ring deeper on tap
   showCardDetail: false, // Used only when stepping to Level 5 on legacy 4-Ring Card maps
@@ -114,10 +130,25 @@ export function resolveNodeRoleMeta(rawTag, rawForTheme = '') {
     lower === 'conseq' ||
     lower === 'consequence' ||
     lower === 'result' ||
-    lower === 'view 2'
+    lower === 'view 2' ||
+    lower === 'account' ||
+    lower === 'q3 account' ||
+    lower === 'experience'
   ) {
+    const lbl =
+      lower === 'view 2'
+        ? '20m View 2'
+        : lower === 'result'
+          ? 'Result'
+          : lower === 'account'
+            ? 'Account'
+            : lower === 'q3 account'
+              ? 'Q3 Account'
+              : lower === 'experience'
+                ? 'Experience'
+                : 'Conseq';
     return {
-      label: lower === 'view 2' ? '20m View 2' : lower === 'result' ? 'Result' : 'Conseq',
+      label: lbl,
       roleClass: 'role-conseq',
       tagClass: 'tag-conseq',
       svgBg: '#f5f3ff',
@@ -133,7 +164,10 @@ export function resolveNodeRoleMeta(rawTag, rawForTheme = '') {
     lower === 'impact' ||
     lower === 'agree' ||
     lower === 'view 1' ||
-    lower === 'solution'
+    lower === 'solution' ||
+    lower === 'essay' ||
+    lower === 'q2 significance' ||
+    lower === 'q2 importance'
   ) {
     const lbl =
       lower === 'agree'
@@ -142,15 +176,21 @@ export function resolveNodeRoleMeta(rawTag, rawForTheme = '') {
           ? 'Solution'
           : lower === 'view 1'
             ? '20m View 1'
-            : lower === 'impact'
-              ? '16m Impact'
-              : lower === 'why it mattered'
-                ? 'Why It Mattered'
-                : lower === 'significance'
-                  ? 'Significance'
-                  : theme
-                    ? `Q3 Imp → ${theme}`
-                    : 'Q3 Importance';
+            : lower === 'essay'
+              ? '16m Essay'
+              : lower === 'q2 significance'
+                ? 'Q2 Significance'
+                : lower === 'q2 importance'
+                  ? 'Q2 Importance'
+                  : lower === 'impact'
+                    ? '16m Impact'
+                    : lower === 'why it mattered'
+                      ? 'Why It Mattered'
+                      : lower === 'significance'
+                        ? 'Significance'
+                        : theme
+                          ? `Q3 Imp → ${theme}`
+                          : 'Q3 Importance';
     return {
       label: lbl,
       roleClass: 'role-importance',
@@ -161,17 +201,31 @@ export function resolveNodeRoleMeta(rawTag, rawForTheme = '') {
       svgText: '#064e3b',
     };
   }
-  if (lower === 'cause' || lower === 'why' || lower === 'factor' || lower === 'problem') {
+  if (
+    lower === 'cause' ||
+    lower === 'why' ||
+    lower === 'factor' ||
+    lower === 'problem' ||
+    lower === 'q4 factors' ||
+    lower === 'mechanism' ||
+    lower === 'recruitment'
+  ) {
     const lbl =
       lower === 'why'
         ? '12m Why'
         : lower === 'problem'
           ? 'Problem'
-          : lower === 'factor'
-            ? theme
-              ? `Factor · ${theme}`
-              : '12m Factor'
-            : 'Cause';
+          : lower === 'q4 factors'
+            ? 'Q4 Factors'
+            : lower === 'mechanism'
+              ? 'Mechanism'
+              : lower === 'recruitment'
+                ? 'Recruitment'
+                : lower === 'factor'
+                  ? theme
+                    ? `Factor · ${theme}`
+                    : '12m Factor'
+                  : 'Cause';
     return {
       label: lbl,
       roleClass: 'role-cause',
@@ -182,9 +236,35 @@ export function resolveNodeRoleMeta(rawTag, rawForTheme = '') {
       svgText: '#7c2d12',
     };
   }
-  if (lower === 'continuity' || lower === 'source check' || lower === 'source context') {
+  if (
+    lower === 'continuity' ||
+    lower === 'source check' ||
+    lower === 'source context' ||
+    lower === 'source' ||
+    lower === 'utility' ||
+    lower === 'q1 utility' ||
+    lower === 'compare' ||
+    lower === 'q3 compare' ||
+    lower === 'context'
+  ) {
+    const lbl =
+      lower === 'continuity'
+        ? 'Continuity'
+        : lower === 'source'
+          ? 'Source'
+          : lower === 'utility'
+            ? 'Utility'
+            : lower === 'q1 utility'
+              ? 'Q1 Utility'
+              : lower === 'compare'
+                ? 'Compare'
+                : lower === 'q3 compare'
+                  ? 'Q3 Compare'
+                  : lower === 'context'
+                    ? 'Context'
+                    : 'Source Check';
     return {
-      label: lower === 'continuity' ? 'Continuity' : 'Source Check',
+      label: lbl,
       roleClass: 'role-continuity',
       tagClass: 'tag-continuity',
       svgBg: '#eef2ff',
@@ -193,9 +273,14 @@ export function resolveNodeRoleMeta(rawTag, rawForTheme = '') {
       svgText: '#312e81',
     };
   }
-  if (lower === 'follow-up' || lower === 'followup' || lower === 'follow-up record') {
+  if (
+    lower === 'follow-up' ||
+    lower === 'followup' ||
+    lower === 'follow-up record' ||
+    lower === 'q4 site study'
+  ) {
     return {
-      label: 'Follow-Up',
+      label: lower === 'q4 site study' ? 'Q4 Site Study' : 'Follow-Up',
       roleClass: 'role-followup',
       tagClass: 'tag-followup',
       svgBg: '#fffbeb',
@@ -207,6 +292,8 @@ export function resolveNodeRoleMeta(rawTag, rawForTheme = '') {
   if (
     lower === 'debate' ||
     lower === 'interpretation' ||
+    lower === 'interp' ||
+    lower === 'q1 interpret' ||
     lower === 'counter' ||
     lower === 'limit' ||
     lower === 'limitation'
@@ -216,7 +303,11 @@ export function resolveNodeRoleMeta(rawTag, rawForTheme = '') {
         ? '16m Counter'
         : lower === 'limit' || lower === 'limitation'
           ? 'Limitation'
-          : 'Debate';
+          : lower === 'interp'
+            ? 'Interp'
+            : lower === 'q1 interpret'
+              ? 'Q1 Interpret'
+              : 'Debate';
     return {
       label: lbl,
       roleClass: 'role-debate',
@@ -234,7 +325,13 @@ export function resolveNodeRoleMeta(rawTag, rawForTheme = '') {
         ? 'Change'
         : lower === 'evidence'
           ? 'Evidence'
-          : t;
+          : lower === 'describe'
+            ? 'Describe'
+            : lower === 'weaponry'
+              ? 'Weaponry'
+              : lower === 'civilians'
+                ? 'Civilians'
+                : t;
   return {
     label: eventLbl,
     roleClass: 'role-event',
@@ -271,7 +368,50 @@ function getPaperLegendMeta(data) {
         '<b class="lp c">CAUSE</b><b class="lp e">EVENT</b><b class="lp q1">CONSEQ</b><b class="lp q3">SIGNIFICANCE</b>',
     };
   }
-  if (code.includes('31') || code.includes('33') || pType.includes('paper 3') || pType.includes('modern depth')) {
+  if (
+    code.includes('8145') ||
+    pType.includes('aqa')
+  ) {
+    if (code.includes('2A') || pType.includes('thematic')) {
+      return {
+        isGcse: true,
+        r2Badge: '🔄 AQA Thematic Pattern & Factors',
+        modalTagSummary: '[Source Utility], [Significance], [Compare] & [16m Factors]',
+        pillsHtml:
+          '<span class="tmm-role-tag tag-event">Q1 Utility</span><span class="tmm-role-tag tag-importance">Q2 Significance</span><span class="tmm-role-tag tag-continuity">Q3 Compare</span><span class="tmm-role-tag tag-cause">Q4 Factors</span>',
+        printPillsHtml:
+          '<b class="lp e">Q1 UTILITY</b><b class="lp q3">Q2 SIGNIFICANCE</b><b class="lp c">Q4 FACTORS</b><b class="lp q1">Q3 COMPARE</b>',
+      };
+    }
+    return {
+      isGcse: true,
+      r2Badge: '⚖️ AQA Depth & Period Enquiry',
+      modalTagSummary: '[Cause / Describe], [Source / Interp], [Account] & [Essay Judgement]',
+      pillsHtml:
+        '<span class="tmm-role-tag tag-cause">Cause / Describe</span><span class="tmm-role-tag tag-event">Source / Interp</span><span class="tmm-role-tag tag-conseq">Account</span><span class="tmm-role-tag tag-importance">Importance</span>',
+      printPillsHtml:
+        '<b class="lp c">CAUSE</b><b class="lp e">SOURCE / INTERP</b><b class="lp q1">ACCOUNT</b><b class="lp q3">IMPORTANCE</b>',
+    };
+  }
+  if (code.includes('J198') || pType.includes('ocr')) {
+    return {
+      isGcse: true,
+      r2Badge: '🏛️ OCR Ancient History Evidence & Narrative',
+      modalTagSummary: '[Origin / Cause], [Ancient Sources], [Turning Point] & [Significance]',
+      pillsHtml:
+        '<span class="tmm-role-tag tag-cause">Cause / Trigger</span><span class="tmm-role-tag tag-continuity">Ancient Sources</span><span class="tmm-role-tag tag-conseq">Result</span><span class="tmm-role-tag tag-importance">Significance</span>',
+      printPillsHtml:
+        '<b class="lp c">CAUSE / TRIGGER</b><b class="lp e">ANCIENT SOURCES</b><b class="lp q1">RESULT</b><b class="lp q3">SIGNIFICANCE</b>',
+    };
+  }
+  if (
+    code.includes('30') ||
+    code.includes('31') ||
+    code.includes('32') ||
+    code.includes('33') ||
+    pType.includes('paper 3') ||
+    pType.includes('modern depth')
+  ) {
     return {
       isGcse: true,
       r2Badge: '⚖️ Q3d Core Debate',
@@ -282,7 +422,14 @@ function getPaperLegendMeta(data) {
         '<b class="lp c">12M WHY</b><b class="lp e">EVIDENCE</b><b class="lp q3">20M VIEW 1</b><b class="lp q1">20M VIEW 2</b>',
     };
   }
-  if (code.includes('B4') || pType.includes('paper 2b') || pType.includes('british depth')) {
+  if (
+    code.includes('B1') ||
+    code.includes('B2') ||
+    code.includes('B3') ||
+    code.includes('B4') ||
+    pType.includes('paper 2b') ||
+    pType.includes('british depth')
+  ) {
     return {
       isGcse: true,
       r2Badge: '⚖️ 16m Essay & Causation Lens',
@@ -293,7 +440,14 @@ function getPaperLegendMeta(data) {
         '<b class="lp e">4M FEATURE</b><b class="lp c">12M WHY</b><b class="lp q3">16M AGREE</b><b class="lp d">16M COUNTER</b>',
     };
   }
-  if (code.includes('11') || pType.includes('paper 1') || pType.includes('thematic')) {
+  if (
+    code.includes('10') ||
+    code.includes('11') ||
+    code.includes('12') ||
+    code.includes('13') ||
+    pType.includes('paper 1') ||
+    pType.includes('thematic')
+  ) {
     return {
       isGcse: true,
       r2Badge: '🔄 Era Pattern & Enquiry Lens',
@@ -489,7 +643,7 @@ function computeRingStepperInfo(root, fourRing = false) {
 
     const hasKids =
       Array.isArray(node.children) && node.children.length > 0 && tier + 1 <= activeMaxTier;
-    const isOpen = node.id === 'root' || studioState.expandedIds.has(node.id);
+    const isOpen = tier === 0 || node.id === 'root' || studioState.expandedIds.has(node.id);
 
     if (hasKids) {
       if (isOpen) {
@@ -556,7 +710,7 @@ function stepRingUp(root, fourRing = false) {
     const tier = typeof node.tier === 'number' ? node.tier : 0;
     const hasKids =
       Array.isArray(node.children) && node.children.length > 0 && tier + 1 <= activeMaxTier;
-    const isOpen = node.id === 'root' || studioState.expandedIds.has(node.id);
+    const isOpen = tier === 0 || node.id === 'root' || studioState.expandedIds.has(node.id);
     if (hasKids && !isOpen && tier === info.shallowestClosedParentTier) {
       toExpand.push(node.id);
       return;
@@ -586,13 +740,14 @@ function stepRingDown(root, fourRing = false) {
   function pruneAtOrAbove(node) {
     if (!node) return;
     const tier = typeof node.tier === 'number' ? node.tier : 0;
-    if (node.id !== 'root' && tier >= info.deepestExpandedParentTier) {
+    if (tier !== 0 && node.id !== 'root' && tier >= info.deepestExpandedParentTier) {
       studioState.expandedIds.delete(node.id);
     }
     (node.children || []).forEach(pruneAtOrAbove);
   }
   pruneAtOrAbove(root);
   studioState.expandedIds.add('root');
+  if (root?.id) studioState.expandedIds.add(root.id);
   return true;
 }
 
@@ -600,6 +755,192 @@ function isNodeBlurredInRecall(node) {
   if (!studioState.blurRecall) return false;
   if ((node.tier || 0) < 4) return false;
   return !studioState.revealedNodeIds.has(node.id);
+}
+
+function resolveLinkingVerbForTag(rawTag) {
+  const lower = String(rawTag || '').trim().toLowerCase();
+  if (!lower) return '';
+  if (lower === 'cause' || lower === 'why' || lower === 'problem') return 'caused by';
+  if (lower === 'factor' || lower === 'q4 factors') return 'driven by';
+  if (lower === 'mechanism') return 'worked via';
+  if (lower === 'describe') return 'described via';
+  if (lower === 'conseq' || lower === 'consequence' || lower === 'result' || lower === 'impact')
+    return 'resulted in';
+  if (
+    lower === 'importance' ||
+    lower === 'significance' ||
+    lower === 'why it mattered' ||
+    lower === 'q2 significance' ||
+    lower === 'q2 importance'
+  )
+    return 'mattered for';
+  if (lower === 'agree' || lower === 'view 1') return 'supports';
+  if (lower === 'counter' || lower === 'view 2' || lower === 'limit' || lower === 'limitation')
+    return 'challenged by';
+  if (lower === 'interp' || lower === 'interpretation' || lower === 'q1 interpret')
+    return 'interpreted as';
+  if (lower === 'account' || lower === 'q3 account') return 'accounted for';
+  if (lower === 'essay') return 'argued via';
+  if (lower === 'compare' || lower === 'q3 compare') return 'compared via';
+  if (lower === 'solution') return 'solved via';
+  if (lower === 'continuity') return 'continued via';
+  if (lower === 'change') return 'changed via';
+  if (lower === 'feature') return 'key feature';
+  if (lower === 'evidence' || lower === 'source') return 'evidenced by';
+  if (lower === 'utility' || lower === 'q1 utility') return 'useful for';
+  if (lower === 'source check' || lower === 'source context') return 'source shows';
+  if (lower === 'q4 site study') return 'site shows';
+  if (lower === 'follow-up' || lower === 'followup' || lower === 'follow-up record') return 'follow up';
+  if (lower === 'weaponry') return 'fought with';
+  if (lower === 'recruitment') return 'recruited via';
+  if (lower === 'civilians') return 'affected life';
+  if (lower === 'experience') return 'experienced as';
+  if (lower === 'context') return 'set against';
+  return 'key point';
+}
+
+function getRoleBucketForTag(rawTag) {
+  const lower = String(rawTag || '').trim().toLowerCase();
+  if (['cause', 'why', 'factor', 'problem', 'q4 factors', 'mechanism', 'recruitment'].includes(lower))
+    return 'cause';
+  if (['conseq', 'consequence', 'result', 'view 2', 'impact', 'account', 'q3 account', 'experience'].includes(lower))
+    return 'conseq';
+  if (
+    [
+      'importance',
+      'significance',
+      'why it mattered',
+      'agree',
+      'view 1',
+      'solution',
+      'essay',
+      'q2 significance',
+      'q2 importance',
+    ].includes(lower)
+  )
+    return 'importance';
+  if (['debate', 'interpretation', 'interp', 'q1 interpret', 'counter', 'limit', 'limitation'].includes(lower))
+    return 'debate';
+  return 'event';
+}
+
+function countDescendantEvents(st) {
+  return Math.max(1, (st?.children || []).length);
+}
+
+/**
+ * Builds a weight-balanced centre-out radial tree for a single Key Topic (`kt1`, `kt2`, `kt3`...)
+ * so Sub-Topics balance cleanly left & right with distinct BDA-safe jewel-tone branch colours.
+ */
+function buildBalancedKtRoot(ktNode, courseTitle) {
+  const rawSubs = ktNode.children || [];
+  let leftWeight = 0;
+  let rightWeight = 0;
+  const sts = rawSubs.map((st, idx) => {
+    const w = countDescendantEvents(st);
+    const side = leftWeight <= rightWeight ? 'left' : 'right';
+    if (side === 'left') leftWeight += w;
+    else rightWeight += w;
+    const branchColor = BRANCH_PALETTE[idx % BRANCH_PALETTE.length];
+    return {
+      ...cloneNodeTree(st),
+      side,
+      color: branchColor,
+    };
+  });
+  return {
+    id: `sheet_${ktNode.id}`,
+    sourceKtId: ktNode.id,
+    tier: 0,
+    color: ktNode.color || '#1e40af',
+    label: ktNode.label,
+    subLabel: `${courseTitle}${ktNode.dateChip ? ` • ${ktNode.dateChip}` : ''}`,
+    gloss: ktNode.gloss || '',
+    lessonIndex: ktNode.lessonIndex ?? 0,
+    children: sts,
+  };
+}
+
+function getActiveScopedRoot(data) {
+  if (!data?.root) return null;
+  if (studioState.activeKtId && studioState.activeKtId !== 'all') {
+    const kt = (data.root.children || []).find((c) => c.id === studioState.activeKtId);
+    if (kt) return buildBalancedKtRoot(kt, data.root.label || data.courseTitle || '');
+  }
+  return data.root;
+}
+
+/**
+ * Matches a radial node to its canonical `specTree` anchor/sub-topic and live RAG status.
+ */
+function resolveNodeRagContext(unitId, node, specTree) {
+  if (!node || !unitId) return { status: 'none', ragId: '', anchor: null, subTopic: null };
+  // Direct Sub-Topic match (e.g. `kt1_1`)
+  if (node.tier === 2) {
+    const direct = getSpecStatus(unitId, node.id);
+    let subTopic = null;
+    for (const kt of specTree?.keyTopics || []) {
+      const found = (kt.subTopics || []).find((s) => s.id === node.id || s.code === node.code);
+      if (found) {
+        subTopic = found;
+        break;
+      }
+    }
+    if (direct && direct !== 'none') {
+      return { status: direct, ragId: node.id, anchor: null, subTopic };
+    }
+    if (subTopic) {
+      const aStats = (subTopic.anchors || []).map((a) => getSpecStatus(unitId, a.id));
+      if (aStats.includes('red')) return { status: 'red', ragId: subTopic.id, anchor: null, subTopic };
+      if (aStats.includes('amber')) return { status: 'amber', ragId: subTopic.id, anchor: null, subTopic };
+      if (aStats.length > 0 && aStats.every((s) => s === 'verified_green')) {
+        return { status: 'verified_green', ragId: subTopic.id, anchor: null, subTopic };
+      }
+      return { status: 'none', ragId: subTopic.id, anchor: null, subTopic };
+    }
+    return { status: 'none', ragId: node.id, anchor: null, subTopic: null };
+  }
+
+  // Spec Event match (Tier 3) — match inside containing sub-topic by keyword overlap or slot index
+  if (node.tier === 3 && specTree) {
+    const stMatch = String(node.id || '').match(/^(kt\d+_\d+)/i);
+    const stPrefix = stMatch ? stMatch[1] : '';
+    let subTopic = null;
+    for (const kt of specTree.keyTopics || []) {
+      const found = (kt.subTopics || []).find((s) => s.id === stPrefix);
+      if (found) {
+        subTopic = found;
+        break;
+      }
+    }
+    if (subTopic && Array.isArray(subTopic.anchors) && subTopic.anchors.length > 0) {
+      const needleTokens = String(`${node.label || ''} ${node.searchTerm || ''}`)
+        .toLowerCase()
+        .replace(/[^a-z0-9\s]/g, ' ')
+        .split(/\s+/)
+        .filter((w) => w.length >= 4);
+      let bestAnchor = null;
+      let bestScore = -1;
+      subTopic.anchors.forEach((a) => {
+        const hay = `${a.title || ''} ${a.questionSearchTerm || ''} ${a.dateTag || ''}`.toLowerCase();
+        let score = 0;
+        needleTokens.forEach((tok) => {
+          if (hay.includes(tok)) score += 2;
+        });
+        if (node.lessonIndex === a.lessonIndex) score += 1;
+        if (score > bestScore) {
+          bestScore = score;
+          bestAnchor = a;
+        }
+      });
+      if (bestAnchor) {
+        const st = getSpecStatus(unitId, bestAnchor.id);
+        const eff = st !== 'none' ? st : getSpecStatus(unitId, subTopic.id);
+        return { status: eff, ragId: bestAnchor.id, anchor: bestAnchor, subTopic };
+      }
+    }
+  }
+  return { status: 'none', ragId: '', anchor: null, subTopic: null };
 }
 
 /**
@@ -614,16 +955,21 @@ export function computeBidirectionalLayout(root, opts = null) {
   const expandAll = Boolean(opts?.expandAll);
   const directionMode = opts?.directionMode || studioState.directionMode || 'center';
   const anyCardDetailOpen = showCardDetail || (expandedCardIds && expandedCardIds.size > 0);
+  const isKtScoped = String(root?.id || '').startsWith('sheet_');
   const stepTable =
     opts?.stepTable ||
-    (anyCardDetailOpen
-      ? { 1: 295, 2: 635, 3: 1015, 4: 1515, 5: 1805 }
-      : { 1: 280, 2: 590, 3: 940, 4: 1325, 5: 1695 });
+    (isKtScoped
+      ? anyCardDetailOpen
+        ? { 1: 350, 2: 720, 3: 1185, 4: 1585, 5: 1900 }
+        : { 1: 345, 2: 710, 3: 1150, 4: 1545, 5: 1860 }
+      : anyCardDetailOpen
+        ? { 1: 300, 2: 645, 3: 1035, 4: 1530, 5: 1850 }
+        : { 1: 295, 2: 615, 3: 985, 4: 1445, 5: 1825 });
   const slotTable =
     opts?.slotTable ||
     (anyCardDetailOpen
       ? { 1: 66, 2: 56, 3: 48, 4: 78, 5: 39 }
-      : { 1: 60, 2: 50, 3: 44, 4: 40, 5: 29 });
+      : { 1: 60, 2: 52, 3: 46, 4: 42, 5: 30 });
 
   const placedNodes = [];
   const placedLinks = [];
@@ -706,12 +1052,17 @@ export function computeBidirectionalLayout(root, opts = null) {
         const childDepth = depthFromRoot + 1;
         const childX = dir * (stepTable[childDepth] || childDepth * 310);
         placedLinks.push({
+          id: `${node.id}__${ch.id}`,
+          fromId: node.id,
+          toId: ch.id,
           x1: x,
           y1: y,
           x2: childX,
           y2: cy,
           tier: ch.tier || childDepth,
           depthFromRoot: childDepth,
+          tag: ch.tag || '',
+          verb: (ch.tier || childDepth) === 4 ? resolveLinkingVerbForTag(ch.tag) : '',
           color,
         });
       });
@@ -815,16 +1166,18 @@ export function computeBidirectionalLayout(root, opts = null) {
   placedNodes.forEach((n) => {
     const padX =
       n.depthFromRoot === 0
-        ? 135
+        ? 145
         : n.tier === 4 && showCardDetail
-          ? 174
-          : n.tier >= 4
-            ? 168
-            : n.tier === 3
-              ? 165
-              : n.tier === 2
-                ? 152
-                : 138;
+          ? 220
+          : n.tier === 4
+            ? 225
+            : n.tier >= 5
+              ? 190
+              : n.tier === 3
+                ? 185
+                : n.tier === 2
+                  ? 168
+                  : 145;
     const padY = n.tier === 4 && showCardDetail ? 44 : n.tier === 5 ? 20 : 32;
     if (n.x - padX < minX) minX = n.x - padX;
     if (n.x + padX > maxX) maxX = n.x + padX;
@@ -867,26 +1220,70 @@ export function computeBidirectionalLayout(root, opts = null) {
 
 function renderSvgLinksHTML(links) {
   const OFFSET = 8000;
-  const strokeWidths = { 1: 3.6, 2: 2.4, 3: 1.8, 4: 1.45, 5: 1.2 };
-  return links
-    .map((lk) => {
-      const x1 = lk.x1 + OFFSET;
-      const y1 = lk.y1 + OFFSET;
-      const x2 = lk.x2 + OFFSET;
-      const y2 = lk.y2 + OFFSET;
-      const dx = (x2 - x1) * 0.52;
-      const sw = strokeWidths[lk.tier] || 1.4;
-      return `<path class="tmm-branch-path" d="M ${x1.toFixed(1)} ${y1.toFixed(1)} C ${(x1 + dx).toFixed(1)} ${y1.toFixed(1)}, ${(x2 - dx).toFixed(1)} ${y2.toFixed(1)}, ${x2.toFixed(1)} ${y2.toFixed(1)}" stroke="${escapeHtml(lk.color)}" stroke-width="${sw}" stroke-opacity="0.82" />`;
-    })
-    .join('');
+  const depthStrokeWidths = { 1: 6.2, 2: 3.8, 3: 2.5, 4: 1.75, 5: 1.25 };
+  const roleFilter = studioState.activeRoleFilter;
+  const paths = [];
+  const verbPills = [];
+
+  links.forEach((lk) => {
+    const x1 = lk.x1 + OFFSET;
+    const y1 = lk.y1 + OFFSET;
+    const x2 = lk.x2 + OFFSET;
+    const y2 = lk.y2 + OFFSET;
+    const dx = (x2 - x1) * 0.52;
+    const sw = depthStrokeWidths[lk.depthFromRoot] || 1.5;
+
+    let dimmed = false;
+    if (roleFilter && roleFilter !== 'all' && roleFilter !== 'rag' && lk.tier === 4) {
+      dimmed = getRoleBucketForTag(lk.tag) !== roleFilter;
+    }
+
+    paths.push(
+      `<path class="tmm-branch-path" d="M ${x1.toFixed(1)} ${y1.toFixed(1)} C ${(x1 + dx).toFixed(1)} ${y1.toFixed(1)}, ${(x2 - dx).toFixed(1)} ${y2.toFixed(1)}, ${x2.toFixed(1)} ${y2.toFixed(1)}" stroke="${escapeHtml(lk.color)}" stroke-width="${sw}" stroke-opacity="${dimmed ? '0.16' : '0.84'}" />`,
+    );
+
+    if (lk.verb && lk.tier === 4 && !dimmed) {
+      const mx = (x1 + x2) / 2;
+      const my = (y1 + y2) / 2;
+      const isBlanked = studioState.blankVerbs && !studioState.revealedVerbLinkIds.has(lk.id);
+      const txt = isBlanked ? '?' : lk.verb;
+      const pw = isBlanked ? 24 : Math.max(54, txt.length * 5.6 + 14);
+      verbPills.push(`
+        <g class="tmm-verb-pill ${isBlanked ? 'is-blanked' : ''}" data-tmm-verb="${escapeHtml(lk.id)}">
+          <rect x="${(mx - pw / 2).toFixed(1)}" y="${(my - 8.5).toFixed(1)}" width="${pw.toFixed(1)}" height="17" rx="8.5"
+            fill="${isBlanked ? '#fef3c7' : '#faf8f4'}" stroke="${isBlanked ? '#b45309' : escapeHtml(lk.color)}" stroke-width="1.15" />
+          <text x="${mx.toFixed(1)}" y="${(my + 3).toFixed(1)}" text-anchor="middle"
+            fill="${isBlanked ? '#92400e' : '#334155'}" font-size="9.2" font-weight="800">${escapeHtml(txt)}</text>
+        </g>
+      `);
+    }
+  });
+
+  return paths.join('') + verbPills.join('');
+}
+
+function hasEmbeddedDateInLabel(label, dateChip) {
+  const lbl = String(label || '').trim();
+  const chip = String(dateChip || '').trim();
+  if (!chip) return true;
+  if (lbl.includes(chip)) return true;
+  return /\(\s*(?:c\.?\s*)?\d{3,4}[^)]*\)\s*$/i.test(lbl);
+}
+
+function formatNodeTitleWithDate(label, dateChip) {
+  const lbl = String(label || '').trim();
+  const chip = String(dateChip || '').trim();
+  if (!chip || hasEmbeddedDateInLabel(lbl, chip)) return lbl;
+  return `${lbl} (${chip})`;
 }
 
 function renderMapNodesHTML(nodes) {
   const hasActiveSearch = studioState.searchQuery.trim().length >= 2 && studioState.searchMatchIds.size > 0;
+  const roleFilter = studioState.activeRoleFilter;
 
   return nodes
     .map((n) => {
-      if (n.tier === 0) {
+      if (n.depthFromRoot === 0 || n.tier === 0) {
         return `
           <button
             type="button"
@@ -906,11 +1303,25 @@ function renderMapNodesHTML(nodes) {
         : '';
       const countBadge =
         n.hiddenCount > 0 ? `<span class="tmm-count-dot">+${n.hiddenCount}</span>` : '';
-      const dateHtml = n.dateChip
-        ? `<span class="tmm-date-chip">${escapeHtml(n.dateChip)}</span>`
-        : '';
+      const dateHtml =
+        n.dateChip && !hasEmbeddedDateInLabel(n.label, n.dateChip)
+          ? `<span class="tmm-date-chip">${escapeHtml(n.dateChip)}</span>`
+          : '';
       const masteryStar =
         n.tier === 5 ? `<span class="tmm-twig-dot" aria-hidden="true"></span>` : '';
+
+      const ragCtx =
+        studioState.showRag && (n.tier === 2 || n.tier === 3)
+          ? resolveNodeRagContext(studioState.unitId, n, studioState.fallbackSpecTree)
+          : { status: 'none' };
+      const ragBadgeHtml =
+        ragCtx.status === 'red'
+          ? '<span class="tmm-rag-dot is-red" title="Flagged Need Help in Spec Checklist">!</span>'
+          : ragCtx.status === 'amber'
+            ? '<span class="tmm-rag-dot is-amber" title="Flagged Shaky in Spec Checklist">~</span>'
+            : ragCtx.status === 'verified_green'
+              ? '<span class="tmm-rag-dot is-green" title="Proven Green in Spec Checklist">✓</span>'
+              : '';
 
       const isFleshedCard =
         n.tier === 4 &&
@@ -918,12 +1329,23 @@ function renderMapNodesHTML(nodes) {
         Boolean(n.detail);
       const isBlurred = isNodeBlurredInRecall(n);
       const isMatch = hasActiveSearch && studioState.searchMatchIds.has(n.id);
-      const isDimmed = hasActiveSearch && !isMatch && n.tier >= 3;
+
+      let isRoleDimmed = false;
+      if (roleFilter === 'rag') {
+        if (n.tier === 2 || n.tier === 3) {
+          isRoleDimmed = ragCtx.status !== 'red' && ragCtx.status !== 'amber';
+        }
+      } else if (roleFilter && roleFilter !== 'all' && n.tier === 4) {
+        isRoleDimmed = getRoleBucketForTag(n.tag) !== roleFilter;
+      }
+
+      const isDimmed = (hasActiveSearch && !isMatch && n.tier >= 3) || isRoleDimmed;
 
       const extraClasses = [
         `tier-${n.tier}`,
         isFleshedCard ? 'is-fleshed-card' : '',
         roleMeta ? roleMeta.roleClass : '',
+        ragCtx.status !== 'none' ? `has-rag-${ragCtx.status}` : '',
         n.isExpanded ? 'is-expanded' : '',
         studioState.focusedNodeId === n.id ? 'is-focused' : '',
         isBlurred ? 'is-blurred-recall' : '',
@@ -958,6 +1380,7 @@ function renderMapNodesHTML(nodes) {
           style="left:${n.x.toFixed(1)}px;top:${n.y.toFixed(1)}px;--branch-color:${escapeHtml(n.color)};"
           data-tmm-node="${escapeHtml(n.id)}"
         >
+          ${ragBadgeHtml}
           ${roleTagHtml}
           ${masteryStar}
           <span class="tmm-node-text">${escapeHtml(n.label)}</span>
@@ -1136,16 +1559,20 @@ function fitCameraToBounds(bounds, glide = true) {
   const vw = rect.width || 960;
   const vh = rect.height || 620;
 
-  const padX = 84;
-  const topSafe = studioState.isFullscreen ? 104 : 46;
-  const botSafe = !studioState.whisperDismissed ? 98 : 42;
+  const rightInset = studioState.drawerOpen && vw >= 860 ? 344 : 0;
+  const usableW = Math.max(320, vw - rightInset);
+  const padX = 56;
+  const topSafe = studioState.isFullscreen ? 58 : 52;
+  const botSafe = !studioState.whisperDismissed ? 84 : 42;
   const padY = topSafe + botSafe;
-  const scaleX = (vw - padX) / Math.max(320, bounds.width);
+  const scaleX = (usableW - padX) / Math.max(320, bounds.width);
   const scaleY = (vh - padY) / Math.max(240, bounds.height);
   const minZoom =
-    vw >= 960 || (typeof window !== 'undefined' && window.innerWidth >= 1024 && vw >= 560)
-      ? 0.42
-      : 0.26;
+    bounds.width > 2200 || rightInset > 0
+      ? 0.28
+      : vw >= 960 || (typeof window !== 'undefined' && window.innerWidth >= 1024 && vw >= 560)
+        ? 0.4
+        : 0.26;
   const nextZoom = Math.max(minZoom, Math.min(1.14, Math.min(scaleX, scaleY)));
 
   const centerX = (bounds.minX + bounds.maxX) / 2;
@@ -1153,7 +1580,7 @@ function fitCameraToBounds(bounds, glide = true) {
   const midSafeY = topSafe + (vh - padY) / 2;
 
   studioState.zoom = nextZoom;
-  studioState.panX = vw / 2 - centerX * nextZoom;
+  studioState.panX = usableW / 2 - centerX * nextZoom;
   studioState.panY = midSafeY - centerY * nextZoom;
   studioState.cameraInitialized = true;
   applyWorldTransform(glide);
@@ -1303,6 +1730,119 @@ function computeAndApplySearchMatches(root, rawQuery) {
   return firstLabelHit || firstAnyHit;
 }
 
+function seedKtScopeState(ktRoot) {
+  studioState.expandedIds = new Set(['root', ktRoot.id]);
+  studioState.showCardDetail = false;
+  studioState.expandedCardIds.clear();
+  (ktRoot.children || []).forEach((st) => {
+    studioState.expandedIds.add(st.id);
+  });
+  studioState.focusedNodeId = ktRoot.id;
+  studioState.whisperDismissed = true;
+}
+
+function renderInspectorDrawerHTML(focusedCtx, data) {
+  if (!studioState.drawerOpen || !focusedCtx?.node || focusedCtx.node.tier === 0) return '';
+  const node = focusedCtx.node;
+  const ragCtx = resolveNodeRagContext(studioState.unitId, node, studioState.fallbackSpecTree);
+  const anchor = ragCtx.anchor;
+  const facts =
+    anchor?.facts?.length
+      ? anchor.facts
+      : node.gloss
+        ? [node.gloss]
+        : (node.children || []).map((c) => c.label).slice(0, 4);
+  const examPoints = anchor?.examLens?.points || [];
+  const lessonRef = formatLessonStageRef(
+    studioState.unitId,
+    focusedCtx.lessonIndex,
+    focusedCtx.stageIndex,
+  );
+  const ktKey =
+    studioState.activeKtId !== 'all'
+      ? studioState.activeKtId
+      : (String(node.id || '').match(/^(kt\d+)/i)?.[1] || '');
+  const cbRoundId = CAUSAL_BRIDGE_ROUNDS_BY_UNIT[studioState.unitId]?.[ktKey] || '';
+
+  return `
+    <aside class="tmm-inspector-drawer" aria-label="Node Evidence and Exam Actions">
+      <div class="tmm-drawer-head">
+        <div>
+          <div class="tmm-drawer-kicker">${escapeHtml(node.dateChip || (node.code ? `Sub-Topic ${node.code}` : `Ring ${node.tier}`))}</div>
+          <h3 class="tmm-drawer-title">${escapeHtml(node.label)}</h3>
+        </div>
+        <button type="button" class="tmm-drawer-close" data-tmm-action="close-drawer" aria-label="Close facts drawer">&times;</button>
+      </div>
+
+      ${
+        ragCtx.ragId
+          ? `
+            <div class="tmm-drawer-box">
+              <h4>Live RAG Confidence (Synced with Spec Checklist)</h4>
+              <div class="tmm-drawer-rag-row">
+                ${ragCtx.status === 'verified_green' ? '<span class="tmm-drawer-rag-green">✓ Proven Green</span>' : ''}
+                <button type="button" class="tmm-drawer-rag-btn ${ragCtx.status === 'red' ? 'is-red' : ''}" data-tmm-action="set-node-rag" data-rag-id="${escapeHtml(ragCtx.ragId)}" data-rag-val="${ragCtx.status === 'red' ? 'none' : 'red'}">! Need Help</button>
+                <button type="button" class="tmm-drawer-rag-btn ${ragCtx.status === 'amber' ? 'is-amber' : ''}" data-tmm-action="set-node-rag" data-rag-id="${escapeHtml(ragCtx.ragId)}" data-rag-val="${ragCtx.status === 'amber' ? 'none' : 'amber'}">~ Shaky</button>
+              </div>
+            </div>
+          `
+          : ''
+      }
+
+      ${
+        node.q2Chain
+          ? `<div class="tmm-drawer-box"><h4>Causal Narrative Chain</h4><p style="margin:0;font-size:0.78rem;line-height:1.4;">${escapeHtml(node.q2Chain)}</p></div>`
+          : ''
+      }
+
+      <div class="tmm-drawer-box">
+        <h4>${anchor ? 'Official Specification Facts' : 'Key Historical Detail'}</h4>
+        <ul class="tmm-drawer-list">
+          ${facts.map((f) => `<li>${escapeHtml(f)}</li>`).join('')}
+        </ul>
+      </div>
+
+      ${
+        examPoints.length > 0
+          ? `
+            <div class="tmm-drawer-box">
+              <h4>Exam Application Lens</h4>
+              ${examPoints
+                .map(
+                  (pt) => `
+                    <div class="tmm-drawer-exam-pt">
+                      <strong>${escapeHtml(pt.label)}</strong>
+                      <span>${escapeHtml(pt.text)}</span>
+                    </div>
+                  `,
+                )
+                .join('')}
+            </div>
+          `
+          : ''
+      }
+
+      <div class="tmm-drawer-actions">
+        ${
+          lessonRef
+            ? `<button type="button" class="tmm-drawer-act" data-tmm-action="open-focused-lesson">📖 Read ${escapeHtml(lessonRef)}</button>`
+            : ''
+        }
+        ${
+          studioState.onOpenQuestionDrawer
+            ? `<button type="button" class="tmm-drawer-act primary" data-tmm-action="practise-focused">⚡ Practise Exam Q &amp; WAGOLL</button>`
+            : ''
+        }
+        ${
+          cbRoundId
+            ? `<button type="button" class="tmm-drawer-act bridge" data-tmm-action="open-causal-bridge" data-round-id="${escapeHtml(cbRoundId)}">🔗 Practise Causal Chain Lab</button>`
+            : ''
+        }
+      </div>
+    </aside>
+  `;
+}
+
 function rerenderStudio({ autoFit = false, pinNode = null, focusNodeId = null, focusMinZoom = null } = {}) {
   const mountEl = studioState.mountEl;
   const data = studioState.data;
@@ -1317,18 +1857,21 @@ function rerenderStudio({ autoFit = false, pinNode = null, focusNodeId = null, f
     };
   }
 
+  const activeRoot = getActiveScopedRoot(data);
   const fourRing = isFourRingCardMap(data);
-  const ringInfo = computeRingStepperInfo(data.root, fourRing);
+  const ringInfo = computeRingStepperInfo(activeRoot, fourRing);
 
   const layout =
-    studioState.displayMode === 'map' ? computeBidirectionalLayout(data.root) : null;
+    studioState.displayMode === 'map' ? computeBidirectionalLayout(activeRoot) : null;
 
-  const focusedCtx = findNodeById(data.root, studioState.focusedNodeId) || {
-    node: data.root,
-    lessonIndex: studioState.unitId === 'cme_new' ? 1 : 0,
-    stageIndex: null,
-    searchTerm: data.root.label,
-  };
+  const focusedCtx =
+    findNodeById(activeRoot, studioState.focusedNodeId) ||
+    findNodeById(data.root, studioState.focusedNodeId) || {
+      node: activeRoot,
+      lessonIndex: studioState.unitId === 'cme_new' ? 1 : 0,
+      stageIndex: null,
+      searchTerm: activeRoot.label,
+    };
 
   const paperLegend = getPaperLegendMeta(data);
 
@@ -1354,26 +1897,33 @@ function rerenderStudio({ autoFit = false, pinNode = null, focusNodeId = null, f
               : '+ Supporting Fact Twigs';
   const depthLabel = `Ring ${ringInfo.currentLevel} of ${ringInfo.totalLevels} · ${ringDesc}`;
 
-  const lessonStageLabel =
-    focusedCtx.node.id !== 'root'
-      ? formatLessonStageRef(studioState.unitId, focusedCtx.lessonIndex, focusedCtx.stageIndex)
-      : '';
+  const isRootFocused = focusedCtx.node.id === 'root' || focusedCtx.node.tier === 0;
+  const lessonStageLabel = !isRootFocused
+    ? formatLessonStageRef(studioState.unitId, focusedCtx.lessonIndex, focusedCtx.stageIndex)
+    : '';
+
+  const ktKeyForBridge =
+    studioState.activeKtId !== 'all'
+      ? studioState.activeKtId
+      : (String(focusedCtx.node.id || '').match(/^(kt\d+)/i)?.[1] || '');
+  const bridgeRoundId = CAUSAL_BRIDGE_ROUNDS_BY_UNIT[studioState.unitId]?.[ktKeyForBridge] || '';
 
   const focusedIsBlurred = isNodeBlurredInRecall(focusedCtx.node);
 
-  // Compact Action Chip ONLY (Zero duplicate prose box — fixes Sweller Split-Attention!)
+  // Compact Action Chip + On-Demand Facts/RAG Drawer trigger
   const whisperHtml =
     !studioState.whisperDismissed &&
-    focusedCtx.node.id !== 'root' &&
+    !isRootFocused &&
     (lessonStageLabel || studioState.onOpenQuestionDrawer || focusedIsBlurred)
       ? `
-        <div class="tmm-whisper-pill" style="padding:6px 11px;gap:10px;">
+        <div class="tmm-whisper-pill" style="padding:6px 11px;gap:8px;">
           ${
             focusedIsBlurred
               ? `<span style="font-size:0.78rem;">🙈 <strong>Recall Check:</strong> Say this point aloud, then tap the blurred branch to reveal!</span>`
               : `<span style="font-size:0.78rem;font-weight:800;color:#93c5fd;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;">📍 ${escapeHtml(focusedCtx.node.label)}${focusedCtx.node.dateChip ? ` (${escapeHtml(focusedCtx.node.dateChip)})` : ''}</span>`
           }
-          <div style="display:flex;align-items:center;gap:6px;flex-shrink:0;">
+          <div style="display:flex;align-items:center;gap:5px;flex-shrink:0;">
+            <button type="button" class="tmm-whisper-factbtn" data-tmm-action="toggle-drawer" title="Open official AO1 facts, Exam Lens & RAG confidence">🔎 ${studioState.drawerOpen ? 'Hide Facts' : 'Facts & RAG'}</button>
             ${
               lessonStageLabel
                 ? `<button type="button" class="tmm-whisper-readbtn" data-tmm-action="open-focused-lesson" title="Open ${escapeHtml(lessonStageLabel)}">📖 ${escapeHtml(lessonStageLabel)}</button>`
@@ -1384,20 +1934,69 @@ function rerenderStudio({ autoFit = false, pinNode = null, focusNodeId = null, f
                 ? `<button type="button" class="tmm-whisper-qbtn" data-tmm-action="practise-focused">⚡ Exam Q</button>`
                 : ''
             }
+            ${
+              bridgeRoundId
+                ? `<button type="button" class="tmm-whisper-bridgebtn" data-tmm-action="open-causal-bridge" data-round-id="${escapeHtml(bridgeRoundId)}" title="Practise this Key Topic's causal chain in Causal Bridge Lab">🔗 Bridge Lab</button>`
+                : ''
+            }
             <button type="button" data-tmm-action="dismiss-whisper" title="Close" style="background:transparent;border:none;color:#94a3b8;cursor:pointer;font-size:0.85rem;padding:2px 4px;"><i class="fa-solid fa-xmark"></i></button>
           </div>
         </div>
       `
       : '';
 
+  const kts = data.root.children || [];
+  const ktTabsHtml =
+    kts.length >= 2
+      ? `
+        <div class="tmm-kt-tabs" role="tablist" aria-label="Mind Map Topic Scope">
+          <button type="button" role="tab" class="tmm-kt-tab" aria-selected="${studioState.activeKtId === 'all' ? 'true' : 'false'}" data-tmm-action="select-kt-tab" data-kt-id="all">
+            🗺️ Full Course
+          </button>
+          ${kts
+            .map(
+              (kt) => `
+                <button type="button" role="tab" class="tmm-kt-tab" aria-selected="${studioState.activeKtId === kt.id ? 'true' : 'false'}" data-tmm-action="select-kt-tab" data-kt-id="${escapeHtml(kt.id)}">
+                  📌 ${escapeHtml(kt.label)}${kt.dateChip && !hasEmbeddedDateInLabel(kt.label, kt.dateChip) ? ` <span class="tmm-kt-tab-date">(${escapeHtml(kt.dateChip)})</span>` : ''}
+                </button>
+              `,
+            )
+            .join('')}
+        </div>
+      `
+      : '';
+
+  const roleFilterPillsHtml = paperLegend.isGcse
+    ? `
+      <div class="tmm-role-filters" role="group" aria-label="Spotlight Branch Type">
+        ${[
+          { key: 'all', label: 'All' },
+          { key: 'cause', label: 'Cause' },
+          { key: 'conseq', label: 'Conseq' },
+          { key: 'importance', label: 'Importance' },
+          { key: 'rag', label: 'RAG Shaky' },
+        ]
+          .map(
+            (f) => `
+              <button type="button" class="tmm-rf-pill ${studioState.activeRoleFilter === f.key ? 'is-active' : ''}" data-tmm-action="set-role-filter" data-role-filter="${f.key}">${f.label}</button>
+            `,
+          )
+          .join('')}
+      </div>
+    `
+    : '';
+
   if (typeof document !== 'undefined') {
     document.body.classList.toggle('tmm-fullscreen-active', studioState.isFullscreen);
   }
 
   const searchActive = studioState.searchQuery.trim().length >= 2;
+  const inspectorHtml = renderInspectorDrawerHTML(focusedCtx, data);
 
   mountEl.innerHTML = `
     <div class="tmm-wrapper ${studioState.isFullscreen ? 'is-true-fullscreen' : ''}" id="tmm-studio-wrapper">
+      ${ktTabsHtml}
+
       <div class="tmm-studio-bar">
         <div class="tmm-bar-cluster">
           <div class="tmm-seg-group" role="tablist" aria-label="Mind Map vs Outline List">
@@ -1459,7 +2058,13 @@ function rerenderStudio({ autoFit = false, pinNode = null, focusNodeId = null, f
             }
           </div>
 
-          <button type="button" class="tmm-action-pill ${studioState.blurRecall ? 'is-toggled-on' : ''}" data-tmm-action="toggle-blur-recall" title="Blur outer branches while keeping role tags sharp — tap any pill to test & reveal!">
+          ${
+            paperLegend.isGcse
+              ? `<button type="button" class="tmm-action-pill ${studioState.showRag ? 'is-rag-on' : ''}" aria-pressed="${studioState.showRag ? 'true' : 'false'}" data-tmm-action="toggle-rag-map" title="Show live Red/Amber/Proven Green status from Spec Checklist">🎯 RAG</button>`
+              : ''
+          }
+
+          <button type="button" class="tmm-action-pill ${studioState.blurRecall ? 'is-toggled-on' : ''}" aria-pressed="${studioState.blurRecall ? 'true' : 'false'}" data-tmm-action="toggle-blur-recall" title="Blur outer branches while keeping role tags sharp — tap any pill to test & reveal!">
             <span>${studioState.blurRecall ? '🙈 Blur ON' : '🙈 Blur Recall'}</span>
           </button>
           ${
@@ -1467,28 +2072,31 @@ function rerenderStudio({ autoFit = false, pinNode = null, focusNodeId = null, f
               ? `<button type="button" class="tmm-action-pill" data-tmm-action="reveal-all-blur" title="Reveal all blurred pills">👁️ Reveal All</button>`
               : ''
           }
+          ${
+            ringInfo.currentLevel >= 4 && studioState.displayMode === 'map'
+              ? `<button type="button" class="tmm-action-pill ${studioState.blankVerbs ? 'is-toggled-on' : ''}" aria-pressed="${studioState.blankVerbs ? 'true' : 'false'}" data-tmm-action="toggle-blank-verbs" title="Blank causal linking verbs on branches for classroom cold-calling">❓ Verbs</button>`
+              : ''
+          }
 
-          <button type="button" class="tmm-action-pill" data-tmm-action="reset-map" title="Reset to Sub-Topic overview (Ring 2)">Reset</button>
-
-          <button type="button" class="tmm-action-pill print-cta" data-tmm-action="open-print-modal" title="Print visual A4 / A3 Landscape Mind Map (Completed Poster or Blank Write-On Blurt Branches)">
+          <button type="button" class="tmm-action-pill print-cta" data-tmm-action="open-print-modal" title="Print A3/A4 Landscape Radial Mind Map (Guided Event-Anchored Blurt or Completed Poster)">
             <i class="fa-solid fa-print"></i><span>Print Map</span>
           </button>
 
           <button type="button" class="tmm-action-pill fullscreen-cta ${studioState.isFullscreen ? 'is-exit' : ''}" data-tmm-action="toggle-fullscreen">
             <i class="fa-solid ${studioState.isFullscreen ? 'fa-compress' : 'fa-expand'}"></i>
-            <span>${studioState.isFullscreen ? 'Exit Full Screen' : 'Full Screen'}</span>
+            <span>${studioState.isFullscreen ? 'Exit Full' : 'Full Screen'}</span>
           </button>
         </div>
       </div>
 
       ${
         studioState.displayMode === 'outline'
-          ? renderOutlineViewHTML(data.root)
+          ? renderOutlineViewHTML(activeRoot)
           : `
             <div class="tmm-viewport" id="tmm-viewport">
               <div class="tmm-ring-legend">
                 <span>${escapeHtml(depthLabel)}</span>
-                ${ringInfo.currentLevel >= 4 ? paperLegend.pillsHtml : ''}
+                ${roleFilterPillsHtml}
               </div>
 
               <div class="tmm-world" id="tmm-world">
@@ -1498,6 +2106,7 @@ function rerenderStudio({ autoFit = false, pinNode = null, focusNodeId = null, f
                 ${renderMapNodesHTML(layout.nodes)}
               </div>
 
+              ${inspectorHtml}
               ${whisperHtml}
 
               <div class="tmm-zoom-hud">
@@ -1512,7 +2121,7 @@ function rerenderStudio({ autoFit = false, pinNode = null, focusNodeId = null, f
     </div>
   `;
 
-  bindStudioInteractions(layout);
+  bindStudioInteractions(layout, activeRoot);
 
   if (studioState.isFullscreen) {
     requestAnimationFrame(() => {
@@ -1608,7 +2217,7 @@ function toggleTrueFullscreen(forceVal = null) {
   rerenderStudio({ autoFit: true });
 }
 
-function bindStudioInteractions(layout) {
+function bindStudioInteractions(layout, activeRoot = studioState.data?.root) {
   const wrapper = studioState.mountEl?.querySelector('#tmm-studio-wrapper');
   if (!wrapper) return;
 
@@ -1618,7 +2227,7 @@ function bindStudioInteractions(layout) {
   if (searchInput) {
     searchInput.addEventListener('input', (e) => {
       studioState.searchQuery = e.target.value || '';
-      const bestHitId = computeAndApplySearchMatches(studioState.data?.root, studioState.searchQuery);
+      const bestHitId = computeAndApplySearchMatches(activeRoot, studioState.searchQuery);
       if (bestHitId) {
         studioState.focusedNodeId = bestHitId;
         studioState.whisperDismissed = false;
@@ -1631,10 +2240,21 @@ function bindStudioInteractions(layout) {
 
   wrapper.addEventListener(
     'click',
-    (e) => {
+    async (e) => {
       if (Date.now() < suppressClickUntil && e.target.closest('[data-tmm-node]')) {
         e.preventDefault();
         e.stopPropagation();
+        return;
+      }
+
+      const verbPill = e.target.closest('[data-tmm-verb]');
+      if (verbPill && studioState.blankVerbs) {
+        e.stopPropagation();
+        const vid = verbPill.getAttribute('data-tmm-verb');
+        if (vid) {
+          studioState.revealedVerbLinkIds.add(vid);
+          rerenderStudio({});
+        }
         return;
       }
 
@@ -1643,26 +2263,116 @@ function bindStudioInteractions(layout) {
         e.stopPropagation();
         const action = actBtn.getAttribute('data-tmm-action');
 
+        if (action === 'select-kt-tab') {
+          const nextKtId = actBtn.getAttribute('data-kt-id') || 'all';
+          studioState.activeKtId = nextKtId;
+          studioState.drawerOpen = false;
+          studioState.activeRoleFilter = 'all';
+          studioState.searchQuery = '';
+          studioState.searchMatchIds.clear();
+          const nextRoot = getActiveScopedRoot(studioState.data);
+          if (nextKtId === 'all') {
+            seedInitialFocusState(studioState.data.root);
+          } else if (nextRoot) {
+            seedKtScopeState(nextRoot);
+          }
+          studioState.cameraInitialized = false;
+          rerenderStudio({ autoFit: true });
+          return;
+        }
+
+        if (action === 'toggle-rag-map') {
+          studioState.showRag = !studioState.showRag;
+          if (!studioState.showRag && studioState.activeRoleFilter === 'rag') {
+            studioState.activeRoleFilter = 'all';
+          }
+          rerenderStudio({});
+          return;
+        }
+
+        if (action === 'toggle-blank-verbs') {
+          studioState.blankVerbs = !studioState.blankVerbs;
+          studioState.revealedVerbLinkIds.clear();
+          rerenderStudio({});
+          return;
+        }
+
+        if (action === 'set-role-filter') {
+          const rf = actBtn.getAttribute('data-role-filter') || 'all';
+          studioState.activeRoleFilter = studioState.activeRoleFilter === rf ? 'all' : rf;
+          if (studioState.activeRoleFilter === 'rag') {
+            studioState.showRag = true;
+          } else if (studioState.activeRoleFilter !== 'all') {
+            const info = computeRingStepperInfo(activeRoot, isFourRingCardMap(studioState.data));
+            if (info.currentLevel < 4) {
+              while (
+                computeRingStepperInfo(activeRoot, isFourRingCardMap(studioState.data)).currentLevel < 4 &&
+                stepRingUp(activeRoot, isFourRingCardMap(studioState.data))
+              ) {
+                // step outward to reveal tagged claims
+              }
+              rerenderStudio({ autoFit: true });
+              return;
+            }
+          }
+          rerenderStudio({});
+          return;
+        }
+
+        if (action === 'toggle-drawer') {
+          studioState.drawerOpen = !studioState.drawerOpen;
+          rerenderStudio({ autoFit: true });
+          return;
+        }
+
+        if (action === 'close-drawer') {
+          studioState.drawerOpen = false;
+          rerenderStudio({ autoFit: true });
+          return;
+        }
+
+        if (action === 'set-node-rag') {
+          const rId = actBtn.getAttribute('data-rag-id');
+          const rVal = actBtn.getAttribute('data-rag-val');
+          if (rId) {
+            setSpecStatus(studioState.unitId, rId, rVal);
+            studioState.showRag = true;
+            rerenderStudio({});
+          }
+          return;
+        }
+
+        if (action === 'open-causal-bridge') {
+          const roundId = actBtn.getAttribute('data-round-id');
+          if (roundId) {
+            try {
+              const { openCausalBridgeRound } = await import('./causal_bridge_modal.js');
+              await openCausalBridgeRound(roundId, { unitId: studioState.unitId });
+            } catch (err) {
+              console.warn('Could not open Causal Bridge Lab:', err);
+            }
+          }
+          return;
+        }
+
         if (action === 'set-display') {
           const nextDisp = actBtn.getAttribute('data-display') || 'map';
           studioState.displayMode = nextDisp;
           if (nextDisp === 'outline' && studioState.expandedIds.size <= 1) {
-            (studioState.data?.root?.children || []).forEach((t) =>
-              studioState.expandedIds.add(t.id),
-            );
+            (activeRoot?.children || []).forEach((t) => studioState.expandedIds.add(t.id));
           }
           rerenderStudio({ autoFit: nextDisp === 'map' });
           return;
         }
 
         if (action === 'step-ring-up') {
-          const changed = stepRingUp(studioState.data.root, isFourRingCardMap(studioState.data));
+          const changed = stepRingUp(activeRoot, isFourRingCardMap(studioState.data));
           if (changed) rerenderStudio({ autoFit: true });
           return;
         }
 
         if (action === 'step-ring-down') {
-          const changed = stepRingDown(studioState.data.root, isFourRingCardMap(studioState.data));
+          const changed = stepRingDown(activeRoot, isFourRingCardMap(studioState.data));
           if (changed) rerenderStudio({ autoFit: true });
           return;
         }
@@ -1670,15 +2380,15 @@ function bindStudioInteractions(layout) {
         if (action === 'toggle-ks2-extra-clues') {
           if (studioState.maxTier < 5) {
             studioState.maxTier = 5;
-            stepRingUp(studioState.data.root, isFourRingCardMap(studioState.data));
+            stepRingUp(activeRoot, isFourRingCardMap(studioState.data));
           } else {
             studioState.maxTier = 3;
             studioState.showCardDetail = false;
             studioState.expandedCardIds.clear();
             studioState.blurRecall = false;
             for (const expId of [...studioState.expandedIds]) {
-              if (expId === 'root') continue;
-              const hit = findNodeById(studioState.data.root, expId);
+              if (expId === 'root' || expId === activeRoot.id) continue;
+              const hit = findNodeById(activeRoot, expId);
               if (hit && (hit.node?.tier || 0) >= 3) {
                 studioState.expandedIds.delete(expId);
               }
@@ -1704,17 +2414,17 @@ function bindStudioInteractions(layout) {
           studioState.revealedNodeIds.clear();
           if (studioState.blurRecall) {
             const info = computeRingStepperInfo(
-              studioState.data.root,
+              activeRoot,
               isFourRingCardMap(studioState.data),
             );
             // Ensure at least Ring 4 is visible if user toggles Blur Recall from Ring 1–3
             if (info.currentLevel < 4) {
               while (
                 computeRingStepperInfo(
-                  studioState.data.root,
+                  activeRoot,
                   isFourRingCardMap(studioState.data),
                 ).currentLevel < 4 &&
-                stepRingUp(studioState.data.root, isFourRingCardMap(studioState.data))
+                stepRingUp(activeRoot, isFourRingCardMap(studioState.data))
               ) {
                 // stepped up one ring
               }
@@ -1731,7 +2441,7 @@ function bindStudioInteractions(layout) {
             if ((n.tier || 0) >= 4) studioState.revealedNodeIds.add(n.id);
             (n.children || []).forEach(collectAll);
           }
-          collectAll(studioState.data.root);
+          collectAll(activeRoot);
           rerenderStudio({});
           return;
         }
@@ -1749,20 +2459,26 @@ function bindStudioInteractions(layout) {
         }
 
         if (action === 'expand-ring') {
-          expandNextRing(studioState.data.root);
+          expandNextRing(activeRoot);
           rerenderStudio({ autoFit: true });
           return;
         }
 
         if (action === 'expand-all-visible') {
-          expandAllWithinCap(studioState.data.root, 5);
+          expandAllWithinCap(activeRoot, 5);
           if (isFourRingCardMap(studioState.data)) studioState.showCardDetail = true;
           rerenderStudio({ autoFit: true });
           return;
         }
 
         if (action === 'reset-map') {
-          seedInitialFocusState(studioState.data.root);
+          if (studioState.activeKtId !== 'all') {
+            seedKtScopeState(activeRoot);
+          } else {
+            seedInitialFocusState(studioState.data.root);
+          }
+          studioState.activeRoleFilter = 'all';
+          studioState.drawerOpen = false;
           studioState.searchQuery = '';
           studioState.searchMatchIds.clear();
           rerenderStudio({ autoFit: true });
@@ -1806,7 +2522,9 @@ function bindStudioInteractions(layout) {
         }
 
         if (action === 'open-focused-lesson') {
-          const ctx = findNodeById(studioState.data.root, studioState.focusedNodeId);
+          const ctx =
+            findNodeById(activeRoot, studioState.focusedNodeId) ||
+            findNodeById(studioState.data.root, studioState.focusedNodeId);
           if (ctx) {
             openFocusedLessonStage(studioState.unitId, ctx.lessonIndex, ctx.stageIndex);
           }
@@ -1824,7 +2542,9 @@ function bindStudioInteractions(layout) {
         }
 
         if (action === 'practise-focused' && studioState.onOpenQuestionDrawer) {
-          const ctx = findNodeById(studioState.data.root, studioState.focusedNodeId);
+          const ctx =
+            findNodeById(activeRoot, studioState.focusedNodeId) ||
+            findNodeById(studioState.data.root, studioState.focusedNodeId);
           if (ctx) {
             if (
               studioState.isFullscreen &&
@@ -1850,7 +2570,8 @@ function bindStudioInteractions(layout) {
       const nodeBtn = e.target.closest('[data-tmm-node]');
       if (nodeBtn) {
         const nodeId = nodeBtn.getAttribute('data-tmm-node');
-        const hitCtx = findNodeById(studioState.data.root, nodeId);
+        const hitCtx =
+          findNodeById(activeRoot, nodeId) || findNodeById(studioState.data.root, nodeId);
         studioState.focusedNodeId = nodeId;
         studioState.whisperDismissed = false;
 
@@ -1870,7 +2591,7 @@ function bindStudioInteractions(layout) {
           return;
         }
 
-        if (nodeId !== 'root' && hitCtx) {
+        if (nodeId !== 'root' && hitCtx && (hitCtx.node.tier || 0) > 0) {
           const clickedNode = hitCtx.node;
           const fourRing = isFourRingCardMap(studioState.data);
 
@@ -2165,19 +2886,48 @@ function cloneNodeTree(node) {
 }
 
 function buildKtSheetRoot(ktNode, courseTitle) {
-  const sts = (ktNode.children || []).map((st, idx) => ({
-    ...cloneNodeTree(st),
-    side: idx % 2 === 0 ? 'left' : 'right',
-    color: ktNode.color || '#2563eb',
-  }));
-  return {
-    id: `sheet_${ktNode.id}`,
-    tier: 0,
-    color: ktNode.color || '#2563eb',
-    label: ktNode.label,
-    subLabel: `${courseTitle}${ktNode.dateChip ? ` • ${ktNode.dateChip}` : ''}`,
-    children: sts,
-  };
+  return buildBalancedKtRoot(ktNode, courseTitle);
+}
+
+/**
+ * Guided Event-Anchored Blurt pruner: keeps 100% of Central Hub, Sub-Topics & Spec Event titles,
+ * and picks the 2 highest-value contrasting outer branches per event (1 Cause/Event/Why + 1 Conseq/Importance/View)
+ * so every A3 Blurt sheet has 22–24 roomy 8mm monochrome write-on boxes pupils can fill immediately!
+ */
+function pruneTreeForGuidedBlurt(rootNode) {
+  let eventIdx = 0;
+  function walk(node) {
+    const copy = { ...node };
+    if (copy.tier === 3 && Array.isArray(copy.children) && copy.children.length > 2) {
+      const preferImportance = eventIdx % 2 === 1;
+      eventIdx += 1;
+      const firstPick =
+        copy.children.find((c) => ['cause', 'event'].includes(getRoleBucketForTag(c.tag))) ||
+        copy.children[0];
+      const secondOrder = preferImportance
+        ? ['importance', 'debate', 'conseq']
+        : ['conseq', 'importance', 'debate'];
+      let secondPick = null;
+      for (const bucket of secondOrder) {
+        secondPick = copy.children.find(
+          (c) => c !== firstPick && getRoleBucketForTag(c.tag) === bucket,
+        );
+        if (secondPick) break;
+      }
+      if (!secondPick) {
+        secondPick = copy.children.find((c) => c !== firstPick);
+      }
+      copy.children = [firstPick, secondPick].filter(Boolean).map((c) => ({ ...c, children: [] }));
+      return copy;
+    }
+    if (copy.tier >= 4) {
+      copy.children = [];
+      return copy;
+    }
+    copy.children = (copy.children || []).map(walk);
+    return copy;
+  }
+  return walk(rootNode);
 }
 
 function wrapSvgLines(text, maxChars = 58) {
@@ -2213,25 +2963,35 @@ function renderSingleVectorSvg(
     expandAll = true,
   } = {},
 ) {
-  const isBlurt = styleMode === 'blurt';
+  const isGuidedBlurt = styleMode === 'guided-blurt';
+  const isBlurt = isGuidedBlurt || styleMode === 'blurt';
+  const isMonoPrint = styleMode === 'mono' || isBlurt;
   const useFleshedCards = Boolean(showCardDetail) && !isBlurt;
+  const workingRoot = isGuidedBlurt ? pruneTreeForGuidedBlurt(sheetRoot) : sheetRoot;
 
-  const stepTable = useFleshedCards
-    ? sheetRoot.id.startsWith('sheet_')
-      ? { 1: 285, 2: 640, 3: 1085, 4: 1510, 5: 1800 }
-      : { 1: 290, 2: 635, 3: 1020, 4: 1495, 5: 1790 }
-    : sheetRoot.id.startsWith('sheet_')
-      ? { 1: 290, 2: 635, 3: 1020, 4: 1395, 5: 1730 }
-      : { 1: 290, 2: 620, 3: 985, 4: 1375, 5: 1725 };
-
-  const slotTable = isBlurt
-    ? { 1: 58, 2: 48, 3: 42, 4: 49, 5: 32 }
+  const isKtSheet = Boolean(sheetRoot?.id && String(sheetRoot.id).startsWith('sheet_'));
+  const stepTable = isGuidedBlurt
+    ? isKtSheet
+      ? { 1: 315, 2: 655, 3: 1055, 4: 1440, 5: 1750 }
+      : { 1: 280, 2: 605, 3: 970, 4: 1385, 5: 1710 }
     : useFleshedCards
-      ? { 1: 58, 2: 48, 3: 42, 4: 55, 5: 36 }
-      : { 1: 52, 2: 44, 3: 38, 4: 34, 5: 25 };
+      ? isKtSheet
+        ? { 1: 325, 2: 685, 3: 1135, 4: 1560, 5: 1880 }
+        : { 1: 295, 2: 640, 3: 1035, 4: 1525, 5: 1840 }
+      : isKtSheet
+        ? { 1: 315, 2: 655, 3: 1095, 4: 1510, 5: 1840 }
+        : { 1: 295, 2: 625, 3: 995, 4: 1415, 5: 1780 };
 
-  const layout = computeBidirectionalLayout(sheetRoot, {
-    maxTier,
+  const slotTable = isGuidedBlurt
+    ? { 1: 72, 2: 62, 3: 58, 4: 86, 5: 38 }
+    : isBlurt
+      ? { 1: 58, 2: 48, 3: 42, 4: 49, 5: 32 }
+      : useFleshedCards
+        ? { 1: 58, 2: 48, 3: 42, 4: 55, 5: 36 }
+        : { 1: 54, 2: 46, 3: 40, 4: 40, 5: 27 };
+
+  const layout = computeBidirectionalLayout(workingRoot, {
+    maxTier: isGuidedBlurt ? 4 : maxTier,
     showCardDetail: useFleshedCards,
     expandedIds: expandedIds || studioState.expandedIds,
     expandAll,
@@ -2256,28 +3016,30 @@ function renderSingleVectorSvg(
     let h = 30;
     if (n.depthFromRoot === 0) {
       const titleW = (n.label.length + 4) * 8.6;
-      const subW = n.subLabel ? n.subLabel.length * 6.35 + 32 : 0;
-      w = Math.max(225, Math.min(390, Math.max(titleW, subW)));
-      h = 48;
+      const subW = n.subLabel ? n.subLabel.length * 6.0 + 26 : 0;
+      w = Math.max(215, Math.min(285, Math.max(titleW, subW)));
+      h = 54;
     } else if (isBlankTier) {
-      w = n.tier === 4 ? 334 : 225;
-      h = 42;
+      w = isGuidedBlurt ? 344 : n.tier === 4 ? 334 : 225;
+      h = isGuidedBlurt ? 76 : 42;
     } else if (isFleshedSvgCard) {
       const badgeEst = roleMeta ? Math.max(44, roleMeta.label.length * 5.7 + 10) : 0;
       const headNeed = (badgeEst ? badgeEst + 11 : 8) + n.label.length * 5.95 + 10;
       w = Math.max(384, Math.min(436, headNeed));
       h = 48;
     } else {
-      const charW = n.tier <= 2 ? 7.2 : n.tier === 3 ? 6.8 : 6.6;
+      const charW = n.tier <= 2 ? 7.2 : n.tier === 3 ? 7.0 : 6.7;
+      const showSvgDate = n.tier <= 3 && !hasEmbeddedDateInLabel(n.label, n.dateChip);
       const baseTextLen =
-        n.label.length + (n.dateChip && n.tier <= 3 ? n.dateChip.length * 0.8 + 3 : 0);
+        n.label.length + (showSvgDate ? n.dateChip.length * 0.8 + 3 : 0);
       const tagExtra = roleMeta
-        ? Math.max(46, roleMeta.label.length * 5.8 + 14) + 12
+        ? Math.max(44, roleMeta.label.length * 5.3 + 12) + 14
         : n.tier === 5
           ? 20
           : 0;
-      w = Math.max(132, Math.min(355, baseTextLen * charW + tagExtra + 26));
-      h = n.tier === 1 ? 36 : n.tier === 2 ? 32 : n.tier === 3 ? 29 : 26;
+      const maxW = n.tier === 4 ? 445 : 350;
+      w = Math.max(138, Math.min(maxW, baseTextLen * charW + tagExtra + 28));
+      h = n.tier === 1 ? 38 : n.tier === 2 ? 34 : n.tier === 3 ? 33 : 30;
     }
 
     if (n.x - w / 2 - 18 < minX) minX = n.x - w / 2 - 18;
@@ -2291,68 +3053,107 @@ function renderSingleVectorSvg(
   const vbW = Math.max(400, maxX - minX);
   const vbH = Math.max(260, maxY - minY);
 
+  const pillById = new Map(pillMetrics.map((m) => [m.n.id, m]));
+
   const linkPaths = layout.links
     .map((lk) => {
       const dx = (lk.x2 - lk.x1) * 0.52;
-      const stroke = isBlurt && lk.tier >= 4 ? '#475569' : lk.color;
-      const dash = isBlurt && lk.tier >= 4 ? ' stroke-dasharray="4 3"' : '';
-      const sw = lk.depthFromRoot === 1 ? 3.2 : lk.depthFromRoot === 2 ? 2.1 : 1.5;
-      return `<path d="M ${lk.x1.toFixed(1)} ${lk.y1.toFixed(1)} C ${(lk.x1 + dx).toFixed(1)} ${lk.y1.toFixed(1)}, ${(lk.x2 - dx).toFixed(1)} ${lk.y2.toFixed(1)}, ${lk.x2.toFixed(1)} ${lk.y2.toFixed(1)}" fill="none" stroke="${escapeHtml(stroke)}" stroke-width="${sw}" stroke-opacity="0.85"${dash} />`;
+      const stroke = isMonoPrint ? '#0f172a' : lk.color;
+      const dash = isBlurt && lk.tier >= 4 ? ' stroke-dasharray="5 3"' : '';
+      const sw = lk.depthFromRoot === 1 ? 5.2 : lk.depthFromRoot === 2 ? 3.2 : lk.depthFromRoot === 3 ? 2.1 : 1.4;
+      let verbSvg = '';
+      if (isGuidedBlurt && lk.tier === 4 && lk.verb) {
+        const fromM = pillById.get(lk.fromId);
+        const toM = pillById.get(lk.toId);
+        const isRight = lk.x2 >= lk.x1;
+        const gapStart = fromM ? lk.x1 + (isRight ? fromM.w / 2 : -fromM.w / 2) : lk.x1;
+        const gapEnd = toM ? lk.x2 + (isRight ? -toM.w / 2 : toM.w / 2) : lk.x2;
+        const mx = (gapStart + gapEnd) / 2;
+        const my = (lk.y1 + lk.y2) / 2;
+        const pw = Math.max(54, lk.verb.length * 5.2 + 12);
+        verbSvg = `<rect x="${(mx - pw / 2).toFixed(1)}" y="${(my - 8).toFixed(1)}" width="${pw.toFixed(1)}" height="16" rx="8" fill="#ffffff" stroke="#334155" stroke-width="1" /><text x="${mx.toFixed(1)}" y="${(my + 2.8).toFixed(1)}" text-anchor="middle" fill="#0f172a" font-size="8.2" font-weight="800">${escapeHtml(lk.verb)}</text>`;
+      }
+      return `<path d="M ${lk.x1.toFixed(1)} ${lk.y1.toFixed(1)} C ${(lk.x1 + dx).toFixed(1)} ${lk.y1.toFixed(1)}, ${(lk.x2 - dx).toFixed(1)} ${lk.y2.toFixed(1)}, ${lk.x2.toFixed(1)} ${lk.y2.toFixed(1)}" fill="none" stroke="${escapeHtml(stroke)}" stroke-width="${sw}" stroke-opacity="${isMonoPrint ? '0.92' : '0.85'}"${dash} />${verbSvg}`;
     })
     .join('');
 
   const nodeBoxes = pillMetrics
     .map(({ n, w, h, roleMeta, tagTxt, isBlankTier, isFleshedSvgCard }) => {
-      const rx = n.depthFromRoot === 0 || n.tier === 1 ? h / 2 : 7;
+      const rx = n.depthFromRoot === 0 || n.tier === 1 ? h / 2 : 8;
       const left = n.x - w / 2;
       const top = n.y - h / 2;
 
       if (n.depthFromRoot === 0) {
+        const hubFill = isMonoPrint ? '#ffffff' : '#0f172a';
+        const hubStroke = isMonoPrint ? '#0f172a' : n.color || '#1e40af';
+        const hubTitleCol = isMonoPrint ? '#0f172a' : '#ffffff';
+        const hubSubCol = isMonoPrint ? '#334155' : '#93c5fd';
         return `
           <g>
-            <rect x="${left.toFixed(1)}" y="${top.toFixed(1)}" width="${w.toFixed(1)}" height="${h}" rx="${rx}" fill="#0f172a" stroke="${escapeHtml(n.color || '#2563eb')}" stroke-width="2.6" />
+            <rect x="${left.toFixed(1)}" y="${top.toFixed(1)}" width="${w.toFixed(1)}" height="${h}" rx="${rx}" fill="${hubFill}" stroke="${escapeHtml(hubStroke)}" stroke-width="${isMonoPrint ? '3.0' : '2.6'}" />
+            ${isMonoPrint ? `<rect x="${(left + 3.5).toFixed(1)}" y="${(top + 3.5).toFixed(1)}" width="${(w - 7).toFixed(1)}" height="${(h - 7).toFixed(1)}" rx="${Math.max(6, rx - 3)}" fill="none" stroke="#0f172a" stroke-width="1" />` : ''}
             ${
               n.subLabel
-                ? `<text x="${n.x.toFixed(1)}" y="${(n.y - 7).toFixed(1)}" text-anchor="middle" fill="#93c5fd" font-size="9.5" font-weight="800">${escapeHtml(n.subLabel)}</text>
-                   <text x="${n.x.toFixed(1)}" y="${(n.y + 10).toFixed(1)}" text-anchor="middle" fill="#ffffff" font-size="13.5" font-weight="900">${escapeHtml(n.label)}</text>`
-                : `<text x="${n.x.toFixed(1)}" y="${(n.y + 5).toFixed(1)}" text-anchor="middle" fill="#ffffff" font-size="13.5" font-weight="900">${escapeHtml(n.label)}</text>`
+                ? `<text x="${n.x.toFixed(1)}" y="${(n.y - 7.5).toFixed(1)}" text-anchor="middle" fill="${hubSubCol}" font-size="9.8" font-weight="800">${escapeHtml(n.subLabel)}</text>
+                   <text x="${n.x.toFixed(1)}" y="${(n.y + 10.5).toFixed(1)}" text-anchor="middle" fill="${hubTitleCol}" font-size="14.2" font-weight="900">${escapeHtml(n.label)}</text>`
+                : `<text x="${n.x.toFixed(1)}" y="${(n.y + 5).toFixed(1)}" text-anchor="middle" fill="${hubTitleCol}" font-size="14.2" font-weight="900">${escapeHtml(n.label)}</text>`
             }
           </g>
         `;
       }
 
       if (isBlankTier) {
-        const badgeW = tagTxt ? Math.max(46, tagTxt.length * 5.8 + 12) : 36;
-        const line1Start = left + badgeW + 10;
-        const lineEnd = left + w - 9;
+        const badgeW = tagTxt ? Math.min(w - 14, Math.max(52, tagTxt.length * 5.3 + 14)) : 44;
+        const lineEnd = left + w - 10;
+        if (isGuidedBlurt) {
+          const line1Y = top + 43;
+          const line2Y = top + 67;
+          return `
+            <g>
+              <rect x="${left.toFixed(1)}" y="${top.toFixed(1)}" width="${w.toFixed(1)}" height="${h}" rx="7.5" fill="#ffffff" stroke="#0f172a" stroke-width="1.6" />
+              <rect x="${(left + 6).toFixed(1)}" y="${(top + 5).toFixed(1)}" width="${badgeW.toFixed(1)}" height="16.5" rx="4" fill="#f8fafc" stroke="#0f172a" stroke-width="1.15" />
+              <text x="${(left + 6 + badgeW / 2).toFixed(1)}" y="${(top + 16).toFixed(1)}" text-anchor="middle" fill="#0f172a" font-size="8.0" font-weight="900">${escapeHtml(tagTxt || 'POINT')}</text>
+              <line x1="${(left + 9).toFixed(1)}" y1="${line1Y.toFixed(1)}" x2="${lineEnd.toFixed(1)}" y2="${line1Y.toFixed(1)}" stroke="#475569" stroke-width="1" stroke-dasharray="3 2.5" />
+              <line x1="${(left + 9).toFixed(1)}" y1="${line2Y.toFixed(1)}" x2="${lineEnd.toFixed(1)}" y2="${line2Y.toFixed(1)}" stroke="#64748b" stroke-width="1" stroke-dasharray="3 2.5" />
+            </g>
+          `;
+        }
+        const line1Start = left + badgeW + 12;
+        const line1Y = top + 18;
+        const line2Y = top + 35;
         return `
           <g>
-            <rect x="${left.toFixed(1)}" y="${top.toFixed(1)}" width="${w.toFixed(1)}" height="${h}" rx="6.5" fill="#ffffff" stroke="#0f172a" stroke-width="1.35" />
-            <rect x="${(left + 4.5).toFixed(1)}" y="${(top + 4.5).toFixed(1)}" width="${badgeW.toFixed(1)}" height="15.5" rx="3.5" fill="#0f172a" />
-            <text x="${(left + 4.5 + badgeW / 2).toFixed(1)}" y="${(top + 15.1).toFixed(1)}" text-anchor="middle" fill="#ffffff" font-size="8.2" font-weight="900">${escapeHtml(tagTxt || 'POINT')}</text>
-            <line x1="${line1Start.toFixed(1)}" y1="${(top + 17.5).toFixed(1)}" x2="${lineEnd.toFixed(1)}" y2="${(top + 17.5).toFixed(1)}" stroke="#64748b" stroke-width="1" stroke-dasharray="2.5 2.5" />
-            <line x1="${(left + 7).toFixed(1)}" y1="${(top + 34.5).toFixed(1)}" x2="${lineEnd.toFixed(1)}" y2="${(top + 34.5).toFixed(1)}" stroke="#94a3b8" stroke-width="1" stroke-dasharray="2.5 2.5" />
+            <rect x="${left.toFixed(1)}" y="${top.toFixed(1)}" width="${w.toFixed(1)}" height="${h}" rx="7.5" fill="#ffffff" stroke="#0f172a" stroke-width="1.5" />
+            <rect x="${(left + 5).toFixed(1)}" y="${(top + 5).toFixed(1)}" width="${badgeW.toFixed(1)}" height="17" rx="4" fill="#f8fafc" stroke="#0f172a" stroke-width="1.2" />
+            <text x="${(left + 5 + badgeW / 2).toFixed(1)}" y="${(top + 16.5).toFixed(1)}" text-anchor="middle" fill="#0f172a" font-size="8.4" font-weight="900">${escapeHtml(tagTxt || 'POINT')}</text>
+            <line x1="${line1Start.toFixed(1)}" y1="${line1Y.toFixed(1)}" x2="${lineEnd.toFixed(1)}" y2="${line1Y.toFixed(1)}" stroke="#475569" stroke-width="1" stroke-dasharray="3 2.5" />
+            <line x1="${(left + 8).toFixed(1)}" y1="${line2Y.toFixed(1)}" x2="${lineEnd.toFixed(1)}" y2="${line2Y.toFixed(1)}" stroke="#64748b" stroke-width="1" stroke-dasharray="3 2.5" />
           </g>
         `;
       }
 
       let fill = '#ffffff';
-      let stroke = n.color || '#2563eb';
+      let stroke = isMonoPrint ? '#0f172a' : n.color || '#1e40af';
       let textCol = '#0f172a';
-      let sw = n.tier <= 2 ? 2.0 : 1.5;
+      let sw = n.tier <= 2 ? 2.2 : 1.6;
 
-      if (n.tier === 3) {
-        fill = '#f8fafc';
-      } else if (n.tier === 4 && roleMeta) {
-        fill = roleMeta.svgBg;
-        stroke = roleMeta.svgBorder;
-        textCol = roleMeta.svgText;
-        sw = 1.45;
-      } else if (n.tier === 5) {
-        fill = '#ffffff';
-        stroke = '#cbd5e1';
-        textCol = '#334155';
-        sw = 1.1;
+      if (!isMonoPrint) {
+        if (n.tier === 3) {
+          fill = '#faf8f4';
+        } else if (n.tier === 4 && roleMeta) {
+          fill = roleMeta.svgBg;
+          stroke = roleMeta.svgBorder;
+          textCol = roleMeta.svgText;
+          sw = 1.45;
+        } else if (n.tier === 5) {
+          fill = '#ffffff';
+          stroke = '#cbd5e1';
+          textCol = '#334155';
+          sw = 1.1;
+        }
+      } else {
+        fill = n.tier === 2 ? '#f8fafc' : '#ffffff';
+        sw = n.tier <= 2 ? 2.2 : n.tier === 3 ? 1.8 : 1.25;
       }
 
       if (isFleshedSvgCard) {
@@ -2364,8 +3165,8 @@ function renderSingleVectorSvg(
             <rect x="${left.toFixed(1)}" y="${top.toFixed(1)}" width="${w.toFixed(1)}" height="${h}" rx="7.5" fill="${fill}" stroke="${stroke}" stroke-width="${sw}" />
             ${
               roleMeta
-                ? `<rect x="${(left + 5).toFixed(1)}" y="${(top + 4.5).toFixed(1)}" width="${badgeW.toFixed(1)}" height="15" rx="3.5" fill="${roleMeta.svgBadgeBg}" />
-                   <text x="${(left + 5 + badgeW / 2).toFixed(1)}" y="${(top + 14.8).toFixed(1)}" text-anchor="middle" fill="#ffffff" font-size="8.1" font-weight="900">${escapeHtml(roleMeta.label.toUpperCase())}</text>`
+                ? `<rect x="${(left + 5).toFixed(1)}" y="${(top + 4.5).toFixed(1)}" width="${badgeW.toFixed(1)}" height="15" rx="3.5" fill="${isMonoPrint ? '#f8fafc' : roleMeta.svgBadgeBg}" stroke="${isMonoPrint ? '#0f172a' : 'none'}" stroke-width="1" />
+                   <text x="${(left + 5 + badgeW / 2).toFixed(1)}" y="${(top + 14.8).toFixed(1)}" text-anchor="middle" fill="${isMonoPrint ? '#0f172a' : '#ffffff'}" font-size="8.1" font-weight="900">${escapeHtml(roleMeta.label.toUpperCase())}</text>`
                 : ''
             }
             <text x="${headX.toFixed(1)}" y="${(top + 15.2).toFixed(1)}" text-anchor="start" fill="${textCol}" font-size="10.2" font-weight="800">${escapeHtml(n.label)}</text>
@@ -2383,20 +3184,22 @@ function renderSingleVectorSvg(
         `;
       }
 
-      const fSize = n.tier === 1 ? 12.2 : n.tier === 2 ? 11.4 : n.tier === 3 ? 10.7 : n.tier === 5 ? 9.3 : 10.1;
+      const fSize = n.tier === 1 ? 12.6 : n.tier === 2 ? 12.0 : n.tier === 3 ? 11.4 : n.tier === 5 ? 9.6 : 10.4;
       const dispText =
         n.tier === 5
           ? `• ${n.label}`
-          : `${n.label}${n.dateChip && n.tier <= 3 ? ` (${n.dateChip})` : ''}`;
+          : n.tier <= 3
+            ? formatNodeTitleWithDate(n.label, n.dateChip)
+            : n.label;
 
       if (n.tier === 4 && roleMeta) {
-        const badgeW = Math.max(42, roleMeta.label.length * 5.7 + 10);
+        const badgeW = Math.max(44, roleMeta.label.length * 5.2 + 12);
         const textCenterX = left + badgeW + 6 + (w - badgeW - 10) / 2;
         return `
           <g>
             <rect x="${left.toFixed(1)}" y="${top.toFixed(1)}" width="${w.toFixed(1)}" height="${h}" rx="${rx}" fill="${fill}" stroke="${stroke}" stroke-width="${sw}" />
-            <rect x="${(left + 4).toFixed(1)}" y="${(top + 4).toFixed(1)}" width="${badgeW.toFixed(1)}" height="${(h - 8).toFixed(1)}" rx="3.5" fill="${roleMeta.svgBadgeBg}" />
-            <text x="${(left + 4 + badgeW / 2).toFixed(1)}" y="${(n.y + 3.3).toFixed(1)}" text-anchor="middle" fill="#ffffff" font-size="8.2" font-weight="900">${escapeHtml(roleMeta.label.toUpperCase())}</text>
+            <rect x="${(left + 4).toFixed(1)}" y="${(top + 4).toFixed(1)}" width="${badgeW.toFixed(1)}" height="${(h - 8).toFixed(1)}" rx="3.5" fill="${isMonoPrint ? '#f8fafc' : roleMeta.svgBadgeBg}" stroke="${isMonoPrint ? '#0f172a' : 'none'}" stroke-width="1" />
+            <text x="${(left + 4 + badgeW / 2).toFixed(1)}" y="${(n.y + 3.0).toFixed(1)}" text-anchor="middle" fill="${isMonoPrint ? '#0f172a' : '#ffffff'}" font-size="7.6" font-weight="900">${escapeHtml(roleMeta.label.toUpperCase())}</text>
             <text x="${textCenterX.toFixed(1)}" y="${(n.y + 3.6).toFixed(1)}" text-anchor="middle" fill="${textCol}" font-size="${fSize}" font-weight="800">${escapeHtml(n.label)}</text>
           </g>
         `;
@@ -2405,13 +3208,13 @@ function renderSingleVectorSvg(
       return `
         <g>
           <rect x="${left.toFixed(1)}" y="${top.toFixed(1)}" width="${w.toFixed(1)}" height="${h}" rx="${rx}" fill="${fill}" stroke="${stroke}" stroke-width="${sw}" />
-          <text x="${n.x.toFixed(1)}" y="${(n.y + 3.9).toFixed(1)}" text-anchor="middle" fill="${textCol}" font-size="${fSize}" font-weight="800">${escapeHtml(dispText)}</text>
+          <text x="${n.x.toFixed(1)}" y="${(n.y + 4.1).toFixed(1)}" text-anchor="middle" fill="${textCol}" font-size="${fSize}" font-weight="800">${escapeHtml(dispText)}</text>
         </g>
       `;
     })
     .join('');
 
-  return `<svg viewBox="${minX.toFixed(1)} ${minY.toFixed(1)} ${vbW.toFixed(1)} ${vbH.toFixed(1)}" preserveAspectRatio="xMidYMid meet" style="width:100%;height:100%;display:block;font-family:'Segoe UI','Inter',system-ui,sans-serif;"><g style="opacity:1 !important;">${linkPaths}${nodeBoxes}</g></svg>`;
+  return `<svg viewBox="${minX.toFixed(1)} ${minY.toFixed(1)} ${vbW.toFixed(1)} ${vbH.toFixed(1)}" preserveAspectRatio="xMidYMid meet" style="width:100%;height:100%;display:block;font-family:'Open Sans','Segoe UI','Inter',Arial,sans-serif;"><g style="opacity:1 !important;">${linkPaths}${nodeBoxes}</g></svg>`;
 }
 
 /**
@@ -2424,13 +3227,16 @@ export function buildPrintableMindMapDocumentHTML(
     pageScope = 'per-kt', // 'per-kt' | 'whole-course' | 'current-view'
     maxTier = 5,
     directionMode = 'center',
-    styleMode = 'completed', // 'completed' | 'blurt'
+    styleMode = 'guided-blurt', // 'guided-blurt' | 'completed' | 'mono' | 'blurt'
   } = {},
 ) {
   const fourRing = isFourRingCardMap(data);
-  const rawMaxTier = styleMode === 'blurt' && maxTier < 4 ? 4 : maxTier;
+  const isGuidedBlurt = styleMode === 'guided-blurt';
+  const isBlurt = isGuidedBlurt || styleMode === 'blurt';
+  const isMono = styleMode === 'mono' || isBlurt;
+  const rawMaxTier = isGuidedBlurt ? 4 : isBlurt && maxTier < 4 ? 4 : maxTier;
   const effectiveMaxTier = fourRing && rawMaxTier >= 5 ? 4 : rawMaxTier;
-  const showCardDetail = fourRing && rawMaxTier >= 5 && styleMode !== 'blurt';
+  const showCardDetail = fourRing && rawMaxTier >= 5 && !isBlurt;
   const courseTitle = data?.courseTitle || data?.root?.label || 'GCSE History';
   const optionCode = data?.optionCode || '1HI0';
   const disclaimer =
@@ -2443,12 +3249,12 @@ export function buildPrintableMindMapDocumentHTML(
     (data?.root?.children || []).forEach((kt, idx) => {
       const isWfSheet = kt.id === 'kt5' || /Western Front/i.test(kt.label || '');
       sheets.push({
-        heading: `${courseTitle} (${optionCode}) — ${kt.label}${kt.dateChip ? ` (${kt.dateChip})` : ''}`,
+        heading: `${courseTitle} (${optionCode}) — ${formatNodeTitleWithDate(kt.label, kt.dateChip)}`,
         pageBadge: `Sheet ${idx + 1} of ${(data?.root?.children || []).length}`,
         legendHtml: isWfSheet
           ? '<b class="lp e">4M FEATURE</b><b class="lp c">PROBLEM</b><b class="lp q3">SOLUTION</b>'
           : paperLegend.printPillsHtml,
-        svg: renderSingleVectorSvg(buildKtSheetRoot(kt, courseTitle), {
+        svg: renderSingleVectorSvg(buildKtSheetRoot(kt, data?.root?.label || courseTitle), {
           maxTier: effectiveMaxTier,
           showCardDetail,
           directionMode,
@@ -2458,11 +3264,12 @@ export function buildPrintableMindMapDocumentHTML(
       });
     });
   } else if (pageScope === 'current-view') {
+    const scopedRoot = getActiveScopedRoot(data);
     sheets.push({
-      heading: `${courseTitle} (${optionCode}) — Custom Unfolded Mind Map`,
+      heading: `${courseTitle} (${optionCode}) — ${scopedRoot?.id?.startsWith('sheet_') ? scopedRoot.label : 'Custom Unfolded Mind Map'}`,
       pageBadge: 'Sheet 1 of 1',
       legendHtml: paperLegend.printPillsHtml,
-      svg: renderSingleVectorSvg(cloneNodeTree(data.root), {
+      svg: renderSingleVectorSvg(cloneNodeTree(scopedRoot || data.root), {
         maxTier: effectiveMaxTier,
         showCardDetail,
         directionMode,
@@ -2487,9 +3294,17 @@ export function buildPrintableMindMapDocumentHTML(
   }
 
   const isA3 = paperSize === 'A3';
-  const sheetH = isA3 ? '279mm' : '194mm';
-  const tierSummary =
-    rawMaxTier <= 3
+  const sheetH = isA3 ? '275mm' : '188mm';
+  const modeLabel = isGuidedBlurt
+    ? 'Guided Event-Anchored Radial Blurt Sheet (2 Roomy Boxes per Event)'
+    : styleMode === 'blurt'
+      ? 'Full Stretch Write-On Radial Blurt Sheet'
+      : styleMode === 'mono'
+        ? '1-Bit Monochrome Photocopier-Safe Study Mind Map'
+        : 'Specification-First Visual Mind Map';
+  const tierSummary = isGuidedBlurt
+    ? 'Ring 3 Events + 2 Guided Blurt Branches'
+    : rawMaxTier <= 3
       ? 'Ring 3 (Official Spec Events)'
       : rawMaxTier === 4
         ? 'Ring 4 (Causes, Consequences & Importance)'
@@ -2500,17 +3315,17 @@ export function buildPrintableMindMapDocumentHTML(
   const sheetsHtml = sheets
     .map(
       (sh) => `
-        <section class="print-sheet">
+        <section class="print-sheet${isMono ? ' is-mono-sheet' : ''}">
           <header class="sheet-head">
             <div>
               <div class="brand-line" data-department-name="The History Department">
-                <span class="school-brand-target">The History Revision Hub</span> &bull; ${styleMode === 'blurt' ? 'Active Recall Write-On Blurt Mind Map' : 'Specification-First Visual Mind Map'} &bull; ${escapeHtml(tierSummary)}
+                <span class="school-brand-target">The History Revision Hub</span> &bull; ${escapeHtml(modeLabel)} &bull; ${escapeHtml(tierSummary)}
               </div>
               <h1>${escapeHtml(sh.heading)}</h1>
             </div>
             <div class="head-right">
               ${
-                styleMode === 'blurt'
+                isBlurt
                   ? `<span class="pupil-fill">Name: ______________________ &nbsp; Class: ________</span>`
                   : effectiveMaxTier >= 4
                     ? `<span class="legend-pills">${sh.legendHtml}</span>`
@@ -2522,9 +3337,9 @@ export function buildPrintableMindMapDocumentHTML(
           <div class="svg-stage">${sh.svg}</div>
           <footer class="sheet-foot">
             <span>${
-              styleMode === 'blurt'
-                ? 'Blurt Task: Fill in each tagged branch from memory in blue/black pen, then check against the interactive Mind Map and add missed points in green pen!'
-                : escapeHtml(disclaimer)
+              isBlurt
+                ? '1. RETRIEVE: Fill each tagged branch from memory (blue/black pen).  2. CHECK: Open the Mind Map &amp; add missed facts in green pen.  3. WRITE (Map → Prose): Turn 1 Event &amp; its linking verbs into an analytical paragraph.'
+                : `${escapeHtml(disclaimer)} · BDA Tip: print on matt or cream/pastel stock to reduce glare &amp; show-through.`
             }</span>
             <span>historyrevisionhub.co.uk</span>
           </footer>
@@ -2539,9 +3354,9 @@ export function buildPrintableMindMapDocumentHTML(
 <meta charset="UTF-8" />
 <title>${escapeHtml(courseTitle)} — Printable ${escapeHtml(paperSize)} Landscape Mind Map</title>
 <style>
-  @page { size: ${isA3 ? 'A3' : 'A4'} landscape; margin: 8mm; }
+  @page { size: ${isA3 ? 'A3' : 'A4'} landscape; margin: 10mm; }
   * { box-sizing: border-box; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
-  html, body { margin: 0; padding: 0; font-family: 'Segoe UI', 'Inter', system-ui, sans-serif; color: #0f172a; background: #ffffff; }
+  html, body { margin: 0; padding: 0; font-family: 'Open Sans', 'Segoe UI', 'Inter', Arial, sans-serif; color: #0f172a; background: #ffffff; }
   svg g { opacity: 1 !important; }
   .screen-bar { display: none; }
   .print-sheet {
@@ -2572,7 +3387,7 @@ export function buildPrintableMindMapDocumentHTML(
     flex-shrink: 0;
   }
   .brand-line { font-size: 7pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #334155; }
-  .sheet-head h1 { margin: 1px 0 0; font-size: ${isA3 ? '12pt' : '10.2pt'}; font-weight: 900; color: #0f172a; }
+  .sheet-head h1 { margin: 1px 0 0; font-size: ${isA3 ? '12.5pt' : '10.4pt'}; font-weight: 900; color: #0f172a; }
   .head-right { display: flex; align-items: center; gap: 8px; font-size: 7.5pt; font-weight: 700; flex-shrink: 0; }
   .legend-pills { display: inline-flex; gap: 4px; }
   .lp { padding: 1.5px 5px; border-radius: 3px; font-size: 6.4pt; color: #fff; }
@@ -2584,17 +3399,21 @@ export function buildPrintableMindMapDocumentHTML(
   .lp.co { background: #4338ca; }
   .lp.fu { background: #b45309; }
   .lp.g9 { background: #b45309; }
+  .is-mono-sheet .lp { background: #ffffff !important; color: #0f172a !important; border: 1px solid #0f172a; }
   .sheet-num { background: #0f172a; color: #fff; padding: 2px 6px; border-radius: 4px; font-size: 6.8pt; font-weight: 800; }
+  .is-mono-sheet .sheet-num { background: #ffffff; color: #0f172a; border: 1.4px solid #0f172a; }
   .svg-stage { flex: 1 1 auto; min-height: 0; width: 100%; overflow: hidden; }
   .sheet-foot {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    border-top: 1px solid #cbd5e1;
-    padding-top: 2.5px;
+    gap: 10px;
+    border-top: 1px solid #94a3b8;
+    padding-top: 3px;
     margin-top: 3px;
-    font-size: 6.6pt;
-    color: #475569;
+    font-size: 6.8pt;
+    font-weight: 600;
+    color: #1e293b;
     flex-shrink: 0;
   }
   @media screen {
@@ -2649,9 +3468,9 @@ export async function openMindMapPrintModal(rawUnitId = null, fallbackSpecTree =
   const opts = {
     paperSize: 'A3',
     pageScope: 'per-kt',
-    maxTier: 5,
+    maxTier: 4,
     directionMode: 'center',
-    styleMode: 'completed',
+    styleMode: 'guided-blurt',
   };
 
   const backdrop = document.createElement('div');
@@ -2664,35 +3483,47 @@ export async function openMindMapPrintModal(rawUnitId = null, fallbackSpecTree =
 
   const renderModal = () => {
     const sheetCount = opts.pageScope === 'per-kt' ? ktCount : 1;
+    const isGuided = opts.styleMode === 'guided-blurt';
     const g89Short = fourRing
       ? 'Ring 5 Full Detail Cards'
       : 'Ring 5 (+ Supporting Fact Twigs)';
-    const recommendation =
-      opts.styleMode === 'blurt'
-        ? `✏️ Prints ${sheetCount} ${opts.paperSize} Landscape write-on Mind-Map ${sheetCount === 1 ? 'sheet' : 'sheets'} with ${stemWord} on Ring 3 and roomy 2-line ${paperLegend.modalTagSummary} boxes on Ring 4 for pupils to write both the point and supporting detail.`
-        : `📖 Prints ${sheetCount} crisp vector ${opts.paperSize} Landscape Mind-Map ${sheetCount === 1 ? 'poster' : 'posters'} (${opts.maxTier === 3 ? `Ring 3 ${stemWord}` : opts.maxTier === 4 ? `Ring 4 ${paperLegend.modalTagSummary}` : g89Short}) with zero page spillover.`;
+    const recommendation = isGuided
+      ? `✏️ Recommended for class revision: Prints ${sheetCount} 1-bit monochrome ${opts.paperSize} Landscape radial blurt ${sheetCount === 1 ? 'sheet' : 'sheets'} with every ${stemWord.slice(0, -1)} printed + 2 roomy 8mm dashed write-on branches & linking verbs per Event, plus a Map → Paragraph transfer prompt.`
+      : opts.styleMode === 'blurt'
+        ? `📝 Full Stretch Blurt: Prints ${sheetCount} ${opts.paperSize} Landscape write-on radial ${sheetCount === 1 ? 'sheet' : 'sheets'} with ${stemWord} on Ring 3 and all 4 ${paperLegend.modalTagSummary} boxes blanked for Grade 8–9 stretch.`
+        : opts.styleMode === 'mono'
+          ? `🖤 Photocopier-Safe Study Map: Prints ${sheetCount} crisp 1-bit black-and-white ${opts.paperSize} Landscape ${sheetCount === 1 ? 'poster' : 'posters'} (${opts.maxTier === 3 ? `Ring 3 ${stemWord}` : opts.maxTier === 4 ? `Ring 4 ${paperLegend.modalTagSummary}` : g89Short}) with zero toner smearing.`
+          : `📖 Colour Study Poster: Prints ${sheetCount} crisp vector ${opts.paperSize} Landscape Mind-Map ${sheetCount === 1 ? 'poster' : 'posters'} (${opts.maxTier === 3 ? `Ring 3 ${stemWord}` : opts.maxTier === 4 ? `Ring 4 ${paperLegend.modalTagSummary}` : g89Short}) with zero page spillover.`;
 
     backdrop.innerHTML = `
       <div class="tmm-print-modal" role="dialog" aria-modal="true" aria-label="Print Visual Mind Map">
         <div class="tmm-print-head">
           <div>
-            <div style="font-size:0.68rem;font-weight:800;text-transform:uppercase;letter-spacing:0.06em;color:#93c5fd;">Vector Classroom Reprographics</div>
-            <div style="font-size:1rem;font-weight:900;">🖨️ Print Visual Revision Mind Map</div>
+            <div style="font-size:0.68rem;font-weight:800;text-transform:uppercase;letter-spacing:0.06em;color:#93c5fd;">Vector Classroom Reprographics · BDA 1-Bit Ready</div>
+            <div style="font-size:1rem;font-weight:900;">🖨️ Print Radial Revision Mind Map</div>
           </div>
-          <button type="button" data-print-close style="background:transparent;border:none;color:#fff;font-size:1.1rem;cursor:pointer;"><i class="fa-solid fa-xmark"></i></button>
+          <button type="button" data-print-close aria-label="Close print dialog" style="background:transparent;border:none;color:#fff;font-size:1.1rem;cursor:pointer;"><i class="fa-solid fa-xmark"></i></button>
         </div>
 
         <div class="tmm-print-body">
           <div>
             <div class="tmm-print-field-lbl">1. Classroom Mode</div>
             <div class="tmm-print-grid">
+              <button type="button" class="tmm-print-choice ${opts.styleMode === 'guided-blurt' ? 'is-picked' : ''}" data-opt-key="styleMode" data-opt-val="guided-blurt">
+                <strong>✏️ Guided Blurt Sheet (Recommended)</strong>
+                <span>${escapeHtml(stemWord)} printed + 2 roomy 8mm write-on branches &amp; linking verbs per Event (1-bit mono)</span>
+              </button>
               <button type="button" class="tmm-print-choice ${opts.styleMode === 'completed' ? 'is-picked' : ''}" data-opt-key="styleMode" data-opt-val="completed">
-                <strong>📖 Completed Revision Map</strong>
-                <span>Full ${escapeHtml(stemWord.toLowerCase())}, ${escapeHtml(paperLegend.modalTagSummary)} &amp; supporting facts printed</span>
+                <strong>📖 Completed Study Poster (Colour)</strong>
+                <span>Full ${escapeHtml(stemWord.toLowerCase())}, ${escapeHtml(paperLegend.modalTagSummary)} &amp; supporting facts</span>
+              </button>
+              <button type="button" class="tmm-print-choice ${opts.styleMode === 'mono' ? 'is-picked' : ''}" data-opt-key="styleMode" data-opt-val="mono">
+                <strong>🖤 Completed Study Map (Monochrome)</strong>
+                <span>1-bit black &amp; white photocopy-safe completed map — zero dark toner fills</span>
               </button>
               <button type="button" class="tmm-print-choice ${opts.styleMode === 'blurt' ? 'is-picked' : ''}" data-opt-key="styleMode" data-opt-val="blurt">
-                <strong>✏️ Blank Write-On Blurt Map</strong>
-                <span>Prints ${escapeHtml(stemWord)} + empty ${escapeHtml(paperLegend.modalTagSummary)} boxes to fill by hand</span>
+                <strong>📝 Full Stretch Blurt (All 4 Branches)</strong>
+                <span>Prints ${escapeHtml(stemWord)} + all 4 empty ${escapeHtml(paperLegend.modalTagSummary)} boxes</span>
               </button>
             </div>
           </div>
@@ -2702,7 +3533,7 @@ export async function openMindMapPrintModal(rawUnitId = null, fallbackSpecTree =
             <div class="tmm-print-grid">
               <button type="button" class="tmm-print-choice ${opts.paperSize === 'A3' ? 'is-picked' : ''}" data-opt-key="paperSize" data-opt-val="A3">
                 <strong>A3 Landscape (420 × 297 mm)</strong>
-                <span>Best for Ring 4–5 full detail &amp; Write-On Blurt boxes</span>
+                <span>Best for Write-On Blurt boxes &amp; Ring 4–5 detail</span>
               </button>
               <button type="button" class="tmm-print-choice ${opts.paperSize === 'A4' ? 'is-picked' : ''}" data-opt-key="paperSize" data-opt-val="A4">
                 <strong>A4 Landscape (297 × 210 mm)</strong>
@@ -2712,38 +3543,42 @@ export async function openMindMapPrintModal(rawUnitId = null, fallbackSpecTree =
             <div class="tmm-print-grid" style="margin-top:8px;">
               <button type="button" class="tmm-print-choice ${opts.pageScope === 'per-kt' ? 'is-picked' : ''}" data-opt-key="pageScope" data-opt-val="per-kt">
                 <strong>1 ${escapeHtml(ktWord)} per Page (${ktCount} Sheets)</strong>
-                <span>Recommended — maximum font legibility across every branch</span>
+                <span>Recommended — centre-out KT hub with maximum legibility</span>
+              </button>
+              <button type="button" class="tmm-print-choice ${opts.pageScope === 'current-view' ? 'is-picked' : ''}" data-opt-key="pageScope" data-opt-val="current-view">
+                <strong>Current Open View (1 Sheet)</strong>
+                <span>Prints the exact KT tab &amp; branches currently open on screen</span>
               </button>
               <button type="button" class="tmm-print-choice ${opts.pageScope === 'whole-course' ? 'is-picked' : ''}" data-opt-key="pageScope" data-opt-val="whole-course">
                 <strong>Whole Unit on 1 Sheet</strong>
                 <span>Master overview poster of all ${ktCount} ${escapeHtml(ktWord)}s together</span>
-              </button>
-              <button type="button" class="tmm-print-choice ${opts.pageScope === 'current-view' ? 'is-picked' : ''}" data-opt-key="pageScope" data-opt-val="current-view">
-                <strong>Current Open View (1 Sheet)</strong>
-                <span>Prints the exact branches currently unfolded on your screen</span>
               </button>
             </div>
           </div>
 
           <div>
             <div class="tmm-print-field-lbl">3. Ring Depth &amp; Branch Flow</div>
-            <div class="tmm-print-grid">
-              <button type="button" class="tmm-print-choice ${opts.maxTier === 3 ? 'is-picked' : ''}" data-opt-key="maxTier" data-opt-val="3">
-                <strong>Ring 3 (${escapeHtml(stemWord)})</strong>
-                <span>Core milestones &amp; turning points</span>
-              </button>
-              <button type="button" class="tmm-print-choice ${opts.maxTier === 4 ? 'is-picked' : ''}" data-opt-key="maxTier" data-opt-val="4">
-                <strong>Ring 4 (Claims)</strong>
-                <span>1-line ${escapeHtml(paperLegend.modalTagSummary)}</span>
-              </button>
-              <button type="button" class="tmm-print-choice ${opts.maxTier === 5 ? 'is-picked' : ''}" data-opt-key="maxTier" data-opt-val="5">
-                <strong>${fourRing ? 'Ring 5 (Full Cards)' : 'Ring 5 (+ Fact Twigs)'}</strong>
-                <span>${fourRing ? 'Headlines + full detail lines' : 'Claims + 2 supporting-fact mini-twigs each'}</span>
-              </button>
-            </div>
+            ${
+              isGuided
+                ? `<div style="font-size:0.74rem;color:#475569;margin-bottom:6px;">Guided Blurt automatically anchors Ring 3 ${escapeHtml(stemWord)} with 2 spacious Ring 4 write-on branches per Event.</div>`
+                : `<div class="tmm-print-grid">
+                    <button type="button" class="tmm-print-choice ${opts.maxTier === 3 ? 'is-picked' : ''}" data-opt-key="maxTier" data-opt-val="3">
+                      <strong>Ring 3 (${escapeHtml(stemWord)})</strong>
+                      <span>Core milestones &amp; turning points</span>
+                    </button>
+                    <button type="button" class="tmm-print-choice ${opts.maxTier === 4 ? 'is-picked' : ''}" data-opt-key="maxTier" data-opt-val="4">
+                      <strong>Ring 4 (Claims)</strong>
+                      <span>1-line ${escapeHtml(paperLegend.modalTagSummary)}</span>
+                    </button>
+                    <button type="button" class="tmm-print-choice ${opts.maxTier === 5 ? 'is-picked' : ''}" data-opt-key="maxTier" data-opt-val="5">
+                      <strong>${fourRing ? 'Ring 5 (Full Cards)' : 'Ring 5 (+ Fact Twigs)'}</strong>
+                      <span>${fourRing ? 'Headlines + full detail lines' : 'Claims + 2 supporting-fact mini-twigs each'}</span>
+                    </button>
+                  </div>`
+            }
             <div class="tmm-print-grid" style="margin-top:8px;">
               <button type="button" class="tmm-print-choice ${opts.directionMode === 'center' ? 'is-picked' : ''}" data-opt-key="directionMode" data-opt-val="center">
-                <strong>↔ Centre-Out Spider</strong>
+                <strong>↔ Centre-Out Radial</strong>
                 <span>Balanced left &amp; right — fills landscape paper best</span>
               </button>
               <button type="button" class="tmm-print-choice ${opts.directionMode === 'right' ? 'is-picked' : ''}" data-opt-key="directionMode" data-opt-val="right">
@@ -2775,8 +3610,12 @@ export async function openMindMapPrintModal(rawUnitId = null, fallbackSpecTree =
         const k = b.getAttribute('data-opt-key');
         const raw = b.getAttribute('data-opt-val');
         opts[k] = k === 'maxTier' ? parseInt(raw, 10) : raw;
-        if (k === 'styleMode' && opts.styleMode === 'blurt' && opts.maxTier < 4) {
-          opts.maxTier = 4;
+        if (k === 'styleMode') {
+          if (opts.styleMode === 'guided-blurt' || opts.styleMode === 'blurt') {
+            if (opts.maxTier < 4) opts.maxTier = 4;
+          } else if (opts.maxTier === 4 && !fourRing) {
+            opts.maxTier = 5;
+          }
         }
         renderModal();
       });
@@ -2839,6 +3678,11 @@ export async function mountTrueMindMapStudio(
   const isKs2Unit = String(unitId || '').toLowerCase().startsWith('ks2_');
   if (switchedUnit) {
     studioState.maxTier = isKs2Unit ? 3 : 5;
+    studioState.activeKtId = 'all';
+    studioState.activeRoleFilter = 'all';
+    studioState.drawerOpen = false;
+    studioState.blankVerbs = false;
+    studioState.revealedVerbLinkIds.clear();
     studioState.expandedIds = new Set(['root']);
     studioState.focusedNodeId = 'root';
     studioState.cameraInitialized = false;
@@ -2864,7 +3708,21 @@ export async function mountTrueMindMapStudio(
     </div>
   `;
 
-  studioState.data = await loadMindMapSingleSource(unitId, fallbackSpecTree);
+  const [loadedMap, loadedSpecTree] = await Promise.all([
+    loadMindMapSingleSource(unitId, fallbackSpecTree),
+    fallbackSpecTree
+      ? Promise.resolve(fallbackSpecTree)
+      : typeof fetch === 'function'
+        ? fetch(`/data/spec_trees/${encodeURIComponent(unitId)}.json`)
+            .then((r) => (r.ok ? r.json() : null))
+            .catch(() => null)
+        : Promise.resolve(null),
+  ]);
+  studioState.data = loadedMap;
+  if (loadedSpecTree) {
+    studioState.fallbackSpecTree = loadedSpecTree;
+  }
+
   if (switchedUnit || studioState.expandedIds.size <= 1 || typeof pendingLessonFocus === 'number') {
     seedInitialFocusState(studioState.data.root, pendingLessonFocus);
     studioState.cameraInitialized = false;
@@ -2881,9 +3739,19 @@ export async function mountTrueMindMapStudio(
           printModal.remove();
           return;
         }
+        if (studioState.drawerOpen) {
+          studioState.drawerOpen = false;
+          rerenderStudio({});
+          return;
+        }
         if (studioState.isFullscreen) {
           toggleTrueFullscreen(false);
         }
+      }
+    });
+    window.addEventListener('hh:spec-status-updated', () => {
+      if (studioState.mountEl && studioState.data) {
+        rerenderStudio({});
       }
     });
     document.addEventListener('fullscreenchange', () => {

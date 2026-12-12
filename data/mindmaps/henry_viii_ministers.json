@@ -44,7 +44,7 @@
               {
                 "id": "kt1_1_s1",
                 "tier": 3,
-                "label": "English Society in 1509 & Tudor",
+                "label": "English Society & Tudor Government (1509)",
                 "dateChip": "April 1509",
                 "lessonIndex": 0,
                 "stageIndex": 0,
@@ -55,7 +55,7 @@
                     "id": "kt1_1_s1_c1",
                     "tier": 4,
                     "tag": "Feature",
-                    "label": "society in 1509 → Great Chain of Being",
+                    "label": "1509 society → fixed social hierarchy",
                     "lessonIndex": 0,
                     "stageIndex": 0,
                     "searchTerm": "1509",
@@ -64,20 +64,20 @@
                       {
                         "id": "kt1_1_s1_c1_t1",
                         "tier": 5,
-                        "label": "society in 1509: Fixed Social Ranks",
+                        "label": "Fixed ranks bound 2.3 million people in 1509",
                         "lessonIndex": 0,
                         "stageIndex": 0,
                         "searchTerm": "1509",
-                        "gloss": "society in 1509: Fixed Social Ranks"
+                        "gloss": "Fixed ranks bound 2.3 million people in 1509"
                       },
                       {
                         "id": "kt1_1_s1_c1_t2",
                         "tier": 5,
-                        "label": "Great Chain of Being: Held rural England",
+                        "label": "Deference & wool exports held England steady",
                         "lessonIndex": 0,
                         "stageIndex": 0,
                         "searchTerm": "England",
-                        "gloss": "Great Chain of Being: Held rural England"
+                        "gloss": "Deference & wool exports held England steady"
                       }
                     ]
                   },
@@ -94,20 +94,20 @@
                       {
                         "id": "kt1_1_s1_c2_t1",
                         "tier": 5,
-                        "label": "government in 1509: Unpaid Justices of the",
+                        "label": "Unpaid JPs enforced royal statutes in shires",
                         "lessonIndex": 0,
                         "stageIndex": 1,
                         "searchTerm": "government",
-                        "gloss": "government in 1509: Unpaid Justices of the"
+                        "gloss": "Unpaid JPs enforced royal statutes in shires"
                       },
                       {
                         "id": "kt1_1_s1_c2_t2",
                         "tier": 5,
-                        "label": "Royal Council: Allowed the monarch to",
+                        "label": "Royal Council advised; Parliament voted taxes",
                         "lessonIndex": 0,
                         "stageIndex": 1,
                         "searchTerm": "Royal Council",
-                        "gloss": "Royal Council: Allowed the monarch to"
+                        "gloss": "Royal Council advised; Parliament voted taxes"
                       }
                     ]
                   }
@@ -116,7 +116,7 @@
               {
                 "id": "kt1_1_s2",
                 "tier": 3,
-                "label": "Young Henry’s Accession to the Throne",
+                "label": "Young Henry’s Accession & Style of Rule",
                 "dateChip": "April–June 1509",
                 "lessonIndex": 0,
                 "stageIndex": 2,
@@ -127,7 +127,7 @@
                     "id": "kt1_1_s2_c1",
                     "tier": 4,
                     "tag": "Agree",
-                    "label": "young Henry → accession to the throne",
+                    "label": "Young Henry → 1509 accession goodwill",
                     "lessonIndex": 0,
                     "stageIndex": 2,
                     "searchTerm": "accession",
@@ -136,20 +136,20 @@
                       {
                         "id": "kt1_1_s2_c1_t1",
                         "tier": 5,
-                        "label": "young Henry: Arrest of Empson & Dudley",
+                        "label": "Arresting Empson & Dudley won instant acclaim",
                         "lessonIndex": 0,
                         "stageIndex": 2,
                         "searchTerm": "accession",
-                        "gloss": "young Henry: Arrest of Empson & Dudley"
+                        "gloss": "Arresting Empson & Dudley won instant acclaim"
                       },
                       {
                         "id": "kt1_1_s2_c1_t2",
                         "tier": 5,
-                        "label": "accession to the throne: Won instant elite",
+                        "label": "Cancelled 175 bonds & wed Catherine of Aragon",
                         "lessonIndex": 0,
                         "stageIndex": 2,
                         "searchTerm": "young Henry",
-                        "gloss": "accession to the throne: Won instant elite"
+                        "gloss": "Cancelled 175 bonds & wed Catherine of Aragon"
                       }
                     ]
                   },
@@ -166,20 +166,20 @@
                       {
                         "id": "kt1_1_s2_c2_t1",
                         "tier": 5,
-                        "label": "character: Dislike of Paperwork",
+                        "label": "Dislike of paperwork opened door to ministers",
                         "lessonIndex": 0,
                         "stageIndex": 3,
                         "searchTerm": "character",
-                        "gloss": "character: Dislike of Paperwork"
+                        "gloss": "Dislike of paperwork opened door to ministers"
                       },
                       {
                         "id": "kt1_1_s2_c2_t2",
                         "tier": 5,
-                        "label": "Renaissance Prince: Combined chivalric",
+                        "label": "Loved hunting & jousts; delegated daily state",
                         "lessonIndex": 0,
                         "stageIndex": 3,
                         "searchTerm": "Renaissance Prince",
-                        "gloss": "Renaissance Prince: Combined chivalric"
+                        "gloss": "Loved hunting & jousts; delegated daily state"
                       }
                     ]
                   },
@@ -196,20 +196,20 @@
                       {
                         "id": "kt1_1_s2_c3_t1",
                         "tier": 5,
-                        "label": "views on sovereignty and monarchy: Claim to",
+                        "label": "Claim to French throne drove costly wars",
                         "lessonIndex": 0,
                         "stageIndex": 4,
                         "searchTerm": "views",
-                        "gloss": "views on sovereignty and monarchy: Claim to"
+                        "gloss": "Claim to French throne drove costly wars"
                       },
                       {
                         "id": "kt1_1_s2_c3_t2",
                         "tier": 5,
-                        "label": "divine right: Demanded absolute obedience",
+                        "label": "Divine right demanded absolute obedience",
                         "lessonIndex": 0,
                         "stageIndex": 4,
                         "searchTerm": "sovereignty",
-                        "gloss": "divine right: Demanded absolute obedience"
+                        "gloss": "Divine right demanded absolute obedience"
                       }
                     ]
                   }
@@ -226,13 +226,13 @@
             "lessonIndex": 1,
             "stageIndex": 0,
             "searchTerm": "Alter rex",
-            "q2Chain": "Wolsey’s Rise, Roles & → Reforming Royal Finance → Star Chamber Justice &",
+            "q2Chain": "Wolsey’s Rise & Wealth → Reforming Royal Finance → Star Chamber & Amicable Grant",
             "gloss": "The rise of Wolsey and his policies: Causes of Wolsey’s rise to power; His personality, roles & wealth; Wolsey’s reforms: enclosures, finance & justice; The Eltham Ordinances; Causes of & reactions to the Amicable Grant",
             "children": [
               {
                 "id": "kt1_2_s1",
                 "tier": 3,
-                "label": "Wolsey’s Rise, Roles & Wealth &",
+                "label": "Wolsey’s Rise, Wealth & Finance Reforms",
                 "dateChip": "1509–1518",
                 "lessonIndex": 1,
                 "stageIndex": 0,
@@ -243,7 +243,7 @@
                     "id": "kt1_2_s1_c1",
                     "tier": 4,
                     "tag": "Why",
-                    "label": "Wolsey’s rise to power → personality",
+                    "label": "Wolsey’s rise → Lord Chancellor & Legate",
                     "lessonIndex": 1,
                     "stageIndex": 0,
                     "searchTerm": "Thomas Wolsey",
@@ -252,20 +252,20 @@
                       {
                         "id": "kt1_2_s1_c1_t1",
                         "tier": 5,
-                        "label": "Wolsey’s rise to power: 1513 French",
+                        "label": "1513 French war logistics proved his genius",
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "searchTerm": "Thomas Wolsey",
-                        "gloss": "Wolsey’s rise to power: 1513 French"
+                        "gloss": "1513 French war logistics proved his genius"
                       },
                       {
                         "id": "kt1_2_s1_c1_t2",
                         "tier": 5,
-                        "label": "personality: United Lord Chancellor",
+                        "label": "Wolsey’s vast wealth built Hampton Court",
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "searchTerm": "personality",
-                        "gloss": "personality: United Lord Chancellor"
+                        "gloss": "Wolsey’s vast wealth built Hampton Court"
                       }
                     ]
                   },
@@ -282,20 +282,20 @@
                       {
                         "id": "kt1_2_s1_c2_t1",
                         "tier": 5,
-                        "label": "reforms in finance: Outdated Fifteenth &",
+                        "label": "Old Fifteenth & Tenth quotas underfunded war",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "finance",
-                        "gloss": "reforms in finance: Outdated Fifteenth &"
+                        "gloss": "Old Fifteenth & Tenth quotas underfunded war"
                       },
                       {
                         "id": "kt1_2_s1_c2_t2",
                         "tier": 5,
-                        "label": "Tudor subsidy: Raised £322",
+                        "label": "Income-based subsidy raised £322k for wars",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "reforms",
-                        "gloss": "Tudor subsidy: Raised £322"
+                        "gloss": "Income-based subsidy raised £322k for wars"
                       }
                     ]
                   }
@@ -304,7 +304,7 @@
               {
                 "id": "kt1_2_s2",
                 "tier": 3,
-                "label": "Star Chamber Justice & Enclosures to",
+                "label": "Star Chamber, Eltham & Amicable Grant",
                 "dateChip": "1515–1529",
                 "lessonIndex": 1,
                 "stageIndex": 2,
@@ -315,7 +315,7 @@
                     "id": "kt1_2_s2_c1",
                     "tier": 4,
                     "tag": "Counter",
-                    "label": "justice → Court of Star Chamber",
+                    "label": "Justice → Court of Star Chamber & enclosures",
                     "lessonIndex": 1,
                     "stageIndex": 2,
                     "searchTerm": "justice",
@@ -324,20 +324,20 @@
                       {
                         "id": "kt1_2_s2_c1_t1",
                         "tier": 5,
-                        "label": "justice: Illegal Sheep Fencing",
+                        "label": "1517 inquiry prosecuted 264 enclosing lords",
                         "lessonIndex": 1,
                         "stageIndex": 2,
                         "searchTerm": "justice",
-                        "gloss": "justice: Illegal Sheep Fencing"
+                        "gloss": "1517 inquiry prosecuted 264 enclosing lords"
                       },
                       {
                         "id": "kt1_2_s2_c1_t2",
                         "tier": 5,
-                        "label": "Court of Star Chamber: Championed impartial",
+                        "label": "Star Chamber gave cheap justice to the poor",
                         "lessonIndex": 1,
                         "stageIndex": 2,
                         "searchTerm": "Court of Star Chamber",
-                        "gloss": "Court of Star Chamber: Championed impartial"
+                        "gloss": "Star Chamber gave cheap justice to the poor"
                       }
                     ]
                   },
@@ -345,7 +345,7 @@
                     "id": "kt1_2_s2_c2",
                     "tier": 4,
                     "tag": "Feature",
-                    "label": "The Eltham Ordinances",
+                    "label": "The Eltham Ordinances (1526)",
                     "lessonIndex": 1,
                     "stageIndex": 3,
                     "searchTerm": "Eltham Ordinances",
@@ -354,20 +354,20 @@
                       {
                         "id": "kt1_2_s2_c2_t1",
                         "tier": 5,
-                        "label": "Eltham Ordinances: Household Overspending &",
+                        "label": "Targeted court waste and Privy Chamber rivals",
                         "lessonIndex": 1,
                         "stageIndex": 3,
                         "searchTerm": "Eltham Ordinances",
-                        "gloss": "Eltham Ordinances: Household Overspending &"
+                        "gloss": "Targeted court waste and Privy Chamber rivals"
                       },
                       {
                         "id": "kt1_2_s2_c2_t2",
                         "tier": 5,
-                        "label": "Privy Chamber: Trimmed court waste and",
+                        "label": "Halved Gentlemen to six; dropped reform later",
                         "lessonIndex": 1,
                         "stageIndex": 3,
                         "searchTerm": "Privy Chamber",
-                        "gloss": "Privy Chamber: Trimmed court waste and"
+                        "gloss": "Halved Gentlemen to six; dropped reform later"
                       }
                     ]
                   },
@@ -375,7 +375,7 @@
                     "id": "kt1_2_s2_c3",
                     "tier": 4,
                     "tag": "Why",
-                    "label": "The Amicable Grant Crisis",
+                    "label": "The Amicable Grant Crisis (1525)",
                     "lessonIndex": 1,
                     "stageIndex": 4,
                     "searchTerm": "Amicable Grant",
@@ -384,20 +384,20 @@
                       {
                         "id": "kt1_2_s2_c3_t1",
                         "tier": 5,
-                        "label": "reasons for and reactions to the Amicable",
+                        "label": "Unparliamentary tax demanded 1/6th in 10 weeks",
                         "lessonIndex": 1,
                         "stageIndex": 4,
                         "searchTerm": "Amicable Grant",
-                        "gloss": "reasons for and reactions to the Amicable"
+                        "gloss": "Unparliamentary tax demanded 1/6th in 10 weeks"
                       },
                       {
                         "id": "kt1_2_s2_c3_t2",
                         "tier": 5,
-                        "label": "Lavenham rising: Inflicted Wolsey’s",
+                        "label": "4,000 Lavenham clothworkers forced tax retreat",
                         "lessonIndex": 1,
                         "stageIndex": 4,
                         "searchTerm": "reasons",
-                        "gloss": "Lavenham rising: Inflicted Wolsey’s"
+                        "gloss": "4,000 Lavenham clothworkers forced tax retreat"
                       }
                     ]
                   }
@@ -414,13 +414,13 @@
             "lessonIndex": 2,
             "stageIndex": 0,
             "searchTerm": "Battle of the Spurs",
-            "q2Chain": "Foreign Policy Aims & → Success: The Treaty of → The ‘Field of the Cloth",
+            "q2Chain": "Foreign Policy Aims → Treaty of London (1518) → Cloth of Gold & 1520s Failures",
             "gloss": "Wolsey’s foreign policy: Aims of Wolsey’s foreign policy; Successes & failures relations with France & the Holy Roman Empire, the Treaty of London 1518, the ‘Field of the Cloth of Gold’ 1520 & increasing difficulties in the 1520s",
             "children": [
               {
                 "id": "kt1_3_s1",
                 "tier": 3,
-                "label": "Foreign Policy Aims & 1513 Victories &",
+                "label": "Foreign Policy Aims & 1518 Treaty of London",
                 "dateChip": "1512–1515",
                 "lessonIndex": 2,
                 "stageIndex": 0,
@@ -431,7 +431,7 @@
                     "id": "kt1_3_s1_c1",
                     "tier": 4,
                     "tag": "Agree",
-                    "label": "aims of Wolsey’s foreign policy → Battle of",
+                    "label": "Foreign policy aims → 1513 victories",
                     "lessonIndex": 2,
                     "stageIndex": 0,
                     "searchTerm": "aims",
@@ -440,20 +440,20 @@
                       {
                         "id": "kt1_3_s1_c1_t1",
                         "tier": 5,
-                        "label": "aims of Wolsey’s foreign policy",
+                        "label": "Smaller England had to balance giant rivals",
                         "lessonIndex": 2,
                         "stageIndex": 0,
                         "searchTerm": "aims",
-                        "gloss": "aims of Wolsey’s foreign policy"
+                        "gloss": "Smaller England had to balance giant rivals"
                       },
                       {
                         "id": "kt1_3_s1_c1_t2",
                         "tier": 5,
-                        "label": "Battle of the Spurs: Delivered early",
+                        "label": "1513 Battle of Spurs brought costly prestige",
                         "lessonIndex": 2,
                         "stageIndex": 0,
                         "searchTerm": "Wolsey’s foreign policy",
-                        "gloss": "Battle of the Spurs: Delivered early"
+                        "gloss": "1513 Battle of Spurs brought costly prestige"
                       }
                     ]
                   },
@@ -461,7 +461,7 @@
                     "id": "kt1_3_s1_c2",
                     "tier": 4,
                     "tag": "Counter",
-                    "label": "Success: The Treaty of London",
+                    "label": "Success: The Treaty of London (1518)",
                     "lessonIndex": 2,
                     "stageIndex": 1,
                     "searchTerm": "successes",
@@ -470,20 +470,20 @@
                       {
                         "id": "kt1_3_s1_c2_t1",
                         "tier": 5,
-                        "label": "successes: Hijacking a Papal Crusade Plan",
+                        "label": "Hijacked papal crusade for 20-nation peace",
                         "lessonIndex": 2,
                         "stageIndex": 1,
                         "searchTerm": "successes",
-                        "gloss": "successes: Hijacking a Papal Crusade Plan"
+                        "gloss": "Hijacked papal crusade for 20-nation peace"
                       },
                       {
                         "id": "kt1_3_s1_c2_t2",
                         "tier": 5,
-                        "label": "Treaty of London: Placed London briefly at",
+                        "label": "Made Henry Europe’s arbiter until war resumed",
                         "lessonIndex": 2,
                         "stageIndex": 1,
                         "searchTerm": "Treaty of London",
-                        "gloss": "Treaty of London: Placed London briefly at"
+                        "gloss": "Made Henry Europe’s arbiter until war resumed"
                       }
                     ]
                   }
@@ -492,7 +492,7 @@
               {
                 "id": "kt1_3_s2",
                 "tier": 3,
-                "label": "The ‘Field of the Cloth of Gold’ to",
+                "label": "Field of Cloth of Gold & 1520s Failures",
                 "dateChip": "June 1520",
                 "lessonIndex": 2,
                 "stageIndex": 2,
@@ -512,20 +512,20 @@
                       {
                         "id": "kt1_3_s2_c1_t1",
                         "tier": 5,
-                        "label": "Field of the Cloth of Gold: Charles V’s",
+                        "label": "1519 Imperial election raised value of allies",
                         "lessonIndex": 2,
                         "stageIndex": 2,
                         "searchTerm": "Holy Roman Empire",
-                        "gloss": "Field of the Cloth of Gold: Charles V’s"
+                        "gloss": "1519 Imperial election raised value of allies"
                       },
                       {
                         "id": "kt1_3_s2_c1_t2",
                         "tier": 5,
-                        "label": "Calais summit: Displayed dazzling",
+                        "label": "£15k Calais pageant yielded zero firm treaty",
                         "lessonIndex": 2,
                         "stageIndex": 2,
                         "searchTerm": "Field of the Cloth of Gold",
-                        "gloss": "Calais summit: Displayed dazzling"
+                        "gloss": "£15k Calais pageant yielded zero firm treaty"
                       }
                     ]
                   },
@@ -542,20 +542,20 @@
                       {
                         "id": "kt1_3_s2_c2_t1",
                         "tier": 5,
-                        "label": "relations with France and the Holy Roman",
+                        "label": "£430k French raids drained royal treasury",
                         "lessonIndex": 2,
                         "stageIndex": 3,
                         "searchTerm": "Charles V",
-                        "gloss": "relations with France and the Holy Roman"
+                        "gloss": "£430k French raids drained royal treasury"
                       },
                       {
                         "id": "kt1_3_s2_c2_t2",
                         "tier": 5,
-                        "label": "1522–23 raids: Drained £430",
+                        "label": "1525 Pavia win let Charles V ditch England",
                         "lessonIndex": 2,
                         "stageIndex": 3,
                         "searchTerm": "relations",
-                        "gloss": "1522–23 raids: Drained £430"
+                        "gloss": "1525 Pavia win let Charles V ditch England"
                       }
                     ]
                   },
@@ -572,20 +572,20 @@
                       {
                         "id": "kt1_3_s2_c3_t1",
                         "tier": 5,
-                        "label": "increasing difficulties in the 1520s: Sack",
+                        "label": "1527 Sack of Rome made Clement VII a prisoner",
                         "lessonIndex": 2,
                         "stageIndex": 4,
                         "searchTerm": "difficulties",
-                        "gloss": "increasing difficulties in the 1520s: Sack"
+                        "gloss": "1527 Sack of Rome made Clement VII a prisoner"
                       },
                       {
                         "id": "kt1_3_s2_c3_t2",
                         "tier": 5,
-                        "label": "Failures: Left Pope Clement VII a virtual",
+                        "label": "1529 Peace of Cambrai left England isolated",
                         "lessonIndex": 2,
                         "stageIndex": 4,
                         "searchTerm": "1520s",
-                        "gloss": "Failures: Left Pope Clement VII a virtual"
+                        "gloss": "1529 Peace of Cambrai left England isolated"
                       }
                     ]
                   }
@@ -597,18 +597,18 @@
             "id": "kt1_4",
             "code": "1.4",
             "tier": 2,
-            "label": "4 Wolsey, Catherine, the succession",
+            "label": "4 Wolsey, Catherine & the annulment",
             "dateChip": "1527–1530",
             "lessonIndex": 3,
             "stageIndex": 0,
             "searchTerm": "Succession",
-            "q2Chain": "Catherine of Aragon & → Leviticus, Anne Boleyn → Opposition: Catherine",
+            "q2Chain": "Catherine & Succession → Anne Boleyn & Leviticus → Blackfriars & Wolsey’s Fall",
             "gloss": "Wolsey, Catherine, the succession and annulment: Catherine of Aragon & the succession; Henry’s reasons for & attempts to gain an annulment; Opposition to the annulment Pope Clement VII; Causes of Wolsey’s fall from power the failure of the divorce proceedings in London & the influence of the Boleyns",
             "children": [
               {
                 "id": "kt1_4_s1",
                 "tier": 3,
-                "label": "Catherine of Aragon & the Succession &",
+                "label": "Catherine, Succession & Anne Boleyn Bid",
                 "dateChip": "1509–1527",
                 "lessonIndex": 3,
                 "stageIndex": 0,
@@ -619,7 +619,7 @@
                     "id": "kt1_4_s1_c1",
                     "tier": 4,
                     "tag": "Counter",
-                    "label": "Catherine of Aragon and the succession →",
+                    "label": "Catherine’s age → 1525 succession fears",
                     "lessonIndex": 3,
                     "stageIndex": 0,
                     "searchTerm": "Catherine of Aragon",
@@ -628,20 +628,20 @@
                       {
                         "id": "kt1_4_s1_c1_t1",
                         "tier": 5,
-                        "label": "Catherine of Aragon and the succession",
+                        "label": "Catherine passed 40 with only Princess Mary",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "Catherine of Aragon",
-                        "gloss": "Catherine of Aragon and the succession"
+                        "gloss": "Catherine passed 40 with only Princess Mary"
                       },
                       {
                         "id": "kt1_4_s1_c1_t2",
                         "tier": 5,
-                        "label": "Princess Mary: Revived vivid Tudor fears of",
+                        "label": "Feared female rule would spark civil war",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "Princess Mary",
-                        "gloss": "Princess Mary: Revived vivid Tudor fears of"
+                        "gloss": "Feared female rule would spark civil war"
                       }
                     ]
                   },
@@ -658,20 +658,20 @@
                       {
                         "id": "kt1_4_s1_c2_t1",
                         "tier": 5,
-                        "label": "reasons for and attempts to gain an",
+                        "label": "Anne Boleyn refused to become a mistress",
                         "lessonIndex": 3,
                         "stageIndex": 1,
                         "searchTerm": "Anne Boleyn",
-                        "gloss": "reasons for and attempts to gain an"
+                        "gloss": "Anne Boleyn refused to become a mistress"
                       },
                       {
                         "id": "kt1_4_s1_c2_t2",
                         "tier": 5,
-                        "label": "Leviticus 20:21: Convinced Henry that Pope",
+                        "label": "Leviticus 20:21 challenged papal dispensation",
                         "lessonIndex": 3,
                         "stageIndex": 1,
                         "searchTerm": "reasons",
-                        "gloss": "Leviticus 20:21: Convinced Henry that Pope"
+                        "gloss": "Leviticus 20:21 challenged papal dispensation"
                       }
                     ]
                   }
@@ -680,7 +680,7 @@
               {
                 "id": "kt1_4_s2",
                 "tier": 3,
-                "label": "Opposition: Catherine, Charles V &",
+                "label": "Rome Opposition, Blackfriars & Wolsey Fall",
                 "dateChip": "1527–1528",
                 "lessonIndex": 3,
                 "stageIndex": 2,
@@ -691,7 +691,7 @@
                     "id": "kt1_4_s2_c1",
                     "tier": 4,
                     "tag": "Why",
-                    "label": "opposition to the annulment → Pope Clement VII",
+                    "label": "Annulment opposition → Pope Clement VII",
                     "lessonIndex": 3,
                     "stageIndex": 2,
                     "searchTerm": "attempts",
@@ -700,20 +700,20 @@
                       {
                         "id": "kt1_4_s2_c1_t1",
                         "tier": 5,
-                        "label": "opposition to the annulment: Sack of Rome",
+                        "label": "1527 Sack of Rome placed Pope under Charles V",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "attempts",
-                        "gloss": "opposition to the annulment: Sack of Rome"
+                        "gloss": "1527 Sack of Rome placed Pope under Charles V"
                       },
                       {
                         "id": "kt1_4_s2_c1_t2",
                         "tier": 5,
-                        "label": "Pope Clement VII: Blocked every technical",
+                        "label": "Clement VII blocked every legal loophole",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "opposition",
-                        "gloss": "Pope Clement VII: Blocked every technical"
+                        "gloss": "Clement VII blocked every legal loophole"
                       }
                     ]
                   },
@@ -721,7 +721,7 @@
                     "id": "kt1_4_s2_c2",
                     "tier": 4,
                     "tag": "Agree",
-                    "label": "Failure of the Blackfriars Court",
+                    "label": "Failure of the Blackfriars Court (1529)",
                     "lessonIndex": 3,
                     "stageIndex": 3,
                     "searchTerm": "Blackfriars",
@@ -730,20 +730,20 @@
                       {
                         "id": "kt1_4_s2_c2_t1",
                         "tier": 5,
-                        "label": "failure of the divorce proceedings in",
+                        "label": "Catherine appealed to Rome; Campeggio stalled",
                         "lessonIndex": 3,
                         "stageIndex": 3,
                         "searchTerm": "Blackfriars",
-                        "gloss": "failure of the divorce proceedings in"
+                        "gloss": "Catherine appealed to Rome; Campeggio stalled"
                       },
                       {
                         "id": "kt1_4_s2_c2_t2",
                         "tier": 5,
-                        "label": "Blackfriars legatine court: Shattered",
+                        "label": "Recalling case to Rome doomed Wolsey’s favour",
                         "lessonIndex": 3,
                         "stageIndex": 3,
                         "searchTerm": "divorce proceedings",
-                        "gloss": "Blackfriars legatine court: Shattered"
+                        "gloss": "Recalling case to Rome doomed Wolsey’s favour"
                       }
                     ]
                   },
@@ -760,20 +760,20 @@
                       {
                         "id": "kt1_4_s2_c3_t1",
                         "tier": 5,
-                        "label": "fall from power: Indictment Under Praemunire",
+                        "label": "1529 Praemunire took Chancery & York Place",
                         "lessonIndex": 3,
                         "stageIndex": 4,
                         "searchTerm": "Boleyns",
-                        "gloss": "fall from power: Indictment Under Praemunire"
+                        "gloss": "1529 Praemunire took Chancery & York Place"
                       },
                       {
                         "id": "kt1_4_s2_c3_t2",
                         "tier": 5,
-                        "label": "influence of the Boleyns: Ended fifteen",
+                        "label": "Boleyn & Norfolk pressure toppled Wolsey",
                         "lessonIndex": 3,
                         "stageIndex": 4,
                         "searchTerm": "Duke of Norfolk",
-                        "gloss": "influence of the Boleyns: Ended fifteen"
+                        "gloss": "Boleyn & Norfolk pressure toppled Wolsey"
                       }
                     ]
                   }
@@ -805,13 +805,13 @@
             "lessonIndex": 4,
             "stageIndex": 0,
             "searchTerm": "Reformation Parliament",
-            "q2Chain": "Early Career & Service → Election as MP & Royal → Handling of the King’s",
+            "q2Chain": "Early Career & Wolsey → MP & Royal Council → Handling Annulment & Chief Minister",
             "gloss": "Cromwell’s rise to power, 1529–34: Personality & early career service to Wolsey, election as MP & eventual membership of the Royal Council; Handling of the king’s annulment & influence over Henry; Role as the king’s Chief Minister",
             "children": [
               {
                 "id": "kt2_1_s1",
                 "tier": 3,
-                "label": "Early Career & Service to Wolsey &",
+                "label": "Cromwell’s Early Career, MP & Council Seat",
                 "dateChip": "c1485–1529",
                 "lessonIndex": 4,
                 "stageIndex": 0,
@@ -822,7 +822,7 @@
                     "id": "kt2_1_s1_c1",
                     "tier": 4,
                     "tag": "Feature",
-                    "label": "personality and early career → service to",
+                    "label": "Early career → service to Wolsey",
                     "lessonIndex": 4,
                     "stageIndex": 0,
                     "searchTerm": "Thomas Cromwell",
@@ -831,20 +831,20 @@
                       {
                         "id": "kt2_1_s1_c1_t1",
                         "tier": 5,
-                        "label": "personality and early career: Continental",
+                        "label": "Italian & Antwerp trade honed legal skill",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "Thomas Cromwell",
-                        "gloss": "personality and early career: Continental"
+                        "gloss": "Italian & Antwerp trade honed legal skill"
                       },
                       {
                         "id": "kt2_1_s1_c1_t2",
                         "tier": 5,
-                        "label": "service to Wolsey: Equipped Cromwell with",
+                        "label": "Closed small abbeys as Wolsey’s trusted aide",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "early career",
-                        "gloss": "service to Wolsey: Equipped Cromwell with"
+                        "gloss": "Closed small abbeys as Wolsey’s trusted aide"
                       }
                     ]
                   },
@@ -861,20 +861,20 @@
                       {
                         "id": "kt2_1_s1_c2_t1",
                         "tier": 5,
-                        "label": "election as MP: Loyal Defence of Fallen",
+                        "label": "1529 MP for Taunton defended fallen Wolsey",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "election as MP",
-                        "gloss": "election as MP: Loyal Defence of Fallen"
+                        "gloss": "1529 MP for Taunton defended fallen Wolsey"
                       },
                       {
                         "id": "kt2_1_s1_c2_t2",
                         "tier": 5,
-                        "label": "eventual membership of the Royal Council",
+                        "label": "Won Henry’s respect & 1530 Council seat",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "Royal Council",
-                        "gloss": "eventual membership of the Royal Council"
+                        "gloss": "Won Henry’s respect & 1530 Council seat"
                       }
                     ]
                   }
@@ -883,7 +883,7 @@
               {
                 "id": "kt2_1_s2",
                 "tier": 3,
-                "label": "Handling of the King’s Annulment to",
+                "label": "Handling the Annulment & Chief Minister",
                 "dateChip": "1532–May 1533",
                 "lessonIndex": 4,
                 "stageIndex": 2,
@@ -894,7 +894,7 @@
                     "id": "kt2_1_s2_c1",
                     "tier": 4,
                     "tag": "Agree",
-                    "label": "handling of the king’s annulment →",
+                    "label": "King’s annulment → 1533 Appeals Act",
                     "lessonIndex": 4,
                     "stageIndex": 2,
                     "searchTerm": "handling of the king’s annulment",
@@ -903,20 +903,20 @@
                       {
                         "id": "kt2_1_s2_c1_t1",
                         "tier": 5,
-                        "label": "handling of the king’s annulment",
+                        "label": "Moved annulment power from Rome to Parliament",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "handling of the king’s annulment",
-                        "gloss": "handling of the king’s annulment"
+                        "gloss": "Moved annulment power from Rome to Parliament"
                       },
                       {
                         "id": "kt2_1_s2_c1_t2",
                         "tier": 5,
-                        "label": "Supplication: Achieved in eighteen months",
+                        "label": "1533 statutes annulled marriage in 18 months",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "Submission of the Clergy",
-                        "gloss": "Supplication: Achieved in eighteen months"
+                        "gloss": "1533 statutes annulled marriage in 18 months"
                       }
                     ]
                   },
@@ -933,20 +933,20 @@
                       {
                         "id": "kt2_1_s2_c2_t1",
                         "tier": 5,
-                        "label": "influence over Henry: Imperial Preamble",
+                        "label": "1533 preamble declared England an empire",
                         "lessonIndex": 4,
                         "stageIndex": 3,
                         "searchTerm": "influence over Henry",
-                        "gloss": "influence over Henry: Imperial Preamble"
+                        "gloss": "1533 preamble declared England an empire"
                       },
                       {
                         "id": "kt2_1_s2_c2_t2",
                         "tier": 5,
-                        "label": "imperial kingship: Cemented Cromwell’s",
+                        "label": "Credited bold statutes to Henry’s own wisdom",
                         "lessonIndex": 4,
                         "stageIndex": 3,
                         "searchTerm": "influence over Henry",
-                        "gloss": "imperial kingship: Cemented Cromwell’s"
+                        "gloss": "Credited bold statutes to Henry’s own wisdom"
                       }
                     ]
                   },
@@ -963,20 +963,20 @@
                       {
                         "id": "kt2_1_s2_c3_t1",
                         "tier": 5,
-                        "label": "role as the king’s Chief Minister",
+                        "label": "Combined Secretary, Master of Rolls & Vicar",
                         "lessonIndex": 4,
                         "stageIndex": 4,
                         "searchTerm": "Chief Minister",
-                        "gloss": "role as the king’s Chief Minister"
+                        "gloss": "Combined Secretary, Master of Rolls & Vicar"
                       },
                       {
                         "id": "kt2_1_s2_c3_t2",
                         "tier": 5,
-                        "label": "Principal Secretary: Turned Principal",
+                        "label": "Made Principal Secretary the nerve centre",
                         "lessonIndex": 4,
                         "stageIndex": 4,
                         "searchTerm": "Principal Secretary",
-                        "gloss": "Principal Secretary: Turned Principal"
+                        "gloss": "Made Principal Secretary the nerve centre"
                       }
                     ]
                   }
@@ -993,13 +993,13 @@
             "lessonIndex": 5,
             "stageIndex": 0,
             "searchTerm": "Miscarriage of Jan 1536",
-            "q2Chain": "Miscarriages & Catherine → Cromwell’s Role in Anne → Marriage to Jane Seymour",
+            "q2Chain": "Anne Boleyn’s Fall (1536) → Jane Seymour & Prince Edward → Search for Foreign Bride",
             "gloss": "The king’s marriages: Causes of fall of Anne Boleyn Cromwell; Causes of marriage to Jane Seymour; her influence, heir & death; Causes of marriage to Anne of Cleves",
             "children": [
               {
                 "id": "kt2_2_s1",
                 "tier": 3,
-                "label": "Miscarriages & Catherine’s Death &",
+                "label": "Miscarriages & Fall of Anne Boleyn (1536)",
                 "dateChip": "1533–Jan 1536",
                 "lessonIndex": 5,
                 "stageIndex": 0,
@@ -1010,7 +1010,7 @@
                     "id": "kt2_2_s1_c1",
                     "tier": 4,
                     "tag": "Why",
-                    "label": "reasons for the fall of Anne Boleyn →",
+                    "label": "1536 miscarriage → Anne Boleyn’s fall",
                     "lessonIndex": 5,
                     "stageIndex": 0,
                     "searchTerm": "Anne Boleyn",
@@ -1019,20 +1019,20 @@
                       {
                         "id": "kt2_2_s1_c1_t1",
                         "tier": 5,
-                        "label": "reasons for the fall of Anne Boleyn",
+                        "label": "Catherine’s death & miscarriage freed Henry",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "Anne Boleyn",
-                        "gloss": "reasons for the fall of Anne Boleyn"
+                        "gloss": "Catherine’s death & miscarriage freed Henry"
                       },
                       {
                         "id": "kt2_2_s1_c1_t2",
                         "tier": 5,
-                        "label": "miscarriages: Removed the sole dynastic",
+                        "label": "Lack of a son made Anne’s temper fatal",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "Jane Seymour",
-                        "gloss": "miscarriages: Removed the sole dynastic"
+                        "gloss": "Lack of a son made Anne’s temper fatal"
                       }
                     ]
                   },
@@ -1049,20 +1049,20 @@
                       {
                         "id": "kt2_2_s1_c2_t1",
                         "tier": 5,
-                        "label": "role of Cromwell: Disputes Over Monastic",
+                        "label": "Clashed over monastic wealth & foreign policy",
                         "lessonIndex": 5,
                         "stageIndex": 1,
                         "searchTerm": "Cromwell",
-                        "gloss": "role of Cromwell: Disputes Over Monastic"
+                        "gloss": "Clashed over monastic wealth & foreign policy"
                       },
                       {
                         "id": "kt2_2_s1_c2_t2",
                         "tier": 5,
-                        "label": "monastic funds clash: Eliminated Anne",
+                        "label": "1536 treason coup executed Anne & five men",
                         "lessonIndex": 5,
                         "stageIndex": 1,
                         "searchTerm": "Mark Smeaton",
-                        "gloss": "monastic funds clash: Eliminated Anne"
+                        "gloss": "1536 treason coup executed Anne & five men"
                       }
                     ]
                   }
@@ -1071,7 +1071,7 @@
               {
                 "id": "kt2_2_s2",
                 "tier": 3,
-                "label": "Marriage to Jane Seymour & Seymour Rise",
+                "label": "Jane Seymour, Prince Edward & 1537 Death",
                 "dateChip": "May–July 1536",
                 "lessonIndex": 5,
                 "stageIndex": 2,
@@ -1082,7 +1082,7 @@
                     "id": "kt2_2_s2_c1",
                     "tier": 4,
                     "tag": "Counter",
-                    "label": "marriage to Jane Seymour → Second Succession",
+                    "label": "Jane Seymour → 1536 Second Succession Act",
                     "lessonIndex": 5,
                     "stageIndex": 2,
                     "searchTerm": "Jane Seymour",
@@ -1091,20 +1091,20 @@
                       {
                         "id": "kt2_2_s2_c1_t1",
                         "tier": 5,
-                        "label": "marriage to Jane Seymour: Wedding Eleven",
+                        "label": "Married Jane 11 days after Anne’s execution",
                         "lessonIndex": 5,
                         "stageIndex": 2,
                         "searchTerm": "Jane Seymour",
-                        "gloss": "marriage to Jane Seymour: Wedding Eleven"
+                        "gloss": "Married Jane 11 days after Anne’s execution"
                       },
                       {
                         "id": "kt2_2_s2_c1_t2",
                         "tier": 5,
-                        "label": "Second Succession Act: Calmed factional",
+                        "label": "1536 Act let Henry name his heir by will",
                         "lessonIndex": 5,
                         "stageIndex": 2,
                         "searchTerm": "marriage",
-                        "gloss": "Second Succession Act: Calmed factional"
+                        "gloss": "1536 Act let Henry name his heir by will"
                       }
                     ]
                   },
@@ -1121,20 +1121,20 @@
                       {
                         "id": "kt2_2_s2_c2_t1",
                         "tier": 5,
-                        "label": "heir: Birth of Prince Edward",
+                        "label": "Prince Edward born 12 October 1537",
                         "lessonIndex": 5,
                         "stageIndex": 3,
                         "searchTerm": "Prince Edward",
-                        "gloss": "heir: Birth of Prince Edward"
+                        "gloss": "Prince Edward born 12 October 1537"
                       },
                       {
                         "id": "kt2_2_s2_c2_t2",
                         "tier": 5,
-                        "label": "Prince Edward: Secured the undisputed",
+                        "label": "Secured male Tudor heir & Seymour prestige",
                         "lessonIndex": 5,
                         "stageIndex": 3,
                         "searchTerm": "heir",
-                        "gloss": "Prince Edward: Secured the undisputed"
+                        "gloss": "Secured male Tudor heir & Seymour prestige"
                       }
                     ]
                   },
@@ -1151,20 +1151,20 @@
                       {
                         "id": "kt2_2_s2_c3_t1",
                         "tier": 5,
-                        "label": "significance of Jane’s death: Postnatal",
+                        "label": "Postnatal fever killed Jane on 24 Oct 1537",
                         "lessonIndex": 5,
                         "stageIndex": 4,
                         "searchTerm": "death",
-                        "gloss": "significance of Jane’s death: Postnatal"
+                        "gloss": "Postnatal fever killed Jane on 24 Oct 1537"
                       },
                       {
                         "id": "kt2_2_s2_c3_t2",
                         "tier": 5,
-                        "label": "Whitehall mural: Immortalised Jane in",
+                        "label": "Death drove Cromwell’s risky Cleves gamble",
                         "lessonIndex": 5,
                         "stageIndex": 4,
                         "searchTerm": "death",
-                        "gloss": "Whitehall mural: Immortalised Jane in"
+                        "gloss": "Death drove Cromwell’s risky Cleves gamble"
                       }
                     ]
                   }
@@ -1181,13 +1181,13 @@
             "lessonIndex": 6,
             "stageIndex": 0,
             "searchTerm": "First Fruits and Tenths",
-            "q2Chain": "Taxing the Church & → Specialised Bureaucratic → Privy Council & Unifying",
+            "q2Chain": "Taxing Church & Valor Survey → Revenue Courts → Privy Council & Parliament",
             "gloss": "Cromwell and government, 1534–40: Reform of government & royal finance; Management & use of parliament",
             "children": [
               {
                 "id": "kt2_3_s1",
                 "tier": 3,
-                "label": "Taxing the Church & Valor Survey &",
+                "label": "Church Taxes, Valor & Revenue Courts",
                 "dateChip": "1534–1535",
                 "lessonIndex": 6,
                 "stageIndex": 0,
@@ -1198,7 +1198,7 @@
                     "id": "kt2_3_s1_c1",
                     "tier": 4,
                     "tag": "Agree",
-                    "label": "reform of royal finance → First Fruits and",
+                    "label": "Royal finance → First Fruits & Tenths",
                     "lessonIndex": 6,
                     "stageIndex": 0,
                     "searchTerm": "reform",
@@ -1207,20 +1207,20 @@
                       {
                         "id": "kt2_3_s1_c1_t1",
                         "tier": 5,
-                        "label": "reform of royal finance: Redirecting Papal",
+                        "label": "Redirected papal taxes to Crown (1534 Act)",
                         "lessonIndex": 6,
                         "stageIndex": 0,
                         "searchTerm": "reform",
-                        "gloss": "reform of royal finance: Redirecting Papal"
+                        "gloss": "Redirected papal taxes to Crown (1534 Act)"
                       },
                       {
                         "id": "kt2_3_s1_c1_t2",
                         "tier": 5,
-                        "label": "First Fruits and Tenths: Gave the Tudor",
+                        "label": "1535 Valor surveyed all Church estate wealth",
                         "lessonIndex": 6,
                         "stageIndex": 0,
                         "searchTerm": "royal finance",
-                        "gloss": "First Fruits and Tenths: Gave the Tudor"
+                        "gloss": "1535 Valor surveyed all Church estate wealth"
                       }
                     ]
                   },
@@ -1237,20 +1237,20 @@
                       {
                         "id": "kt2_3_s1_c2_t1",
                         "tier": 5,
-                        "label": "bureaucratic financial courts: Flood of",
+                        "label": "Monastic lands outgrew Henry’s private Chamber",
                         "lessonIndex": 6,
                         "stageIndex": 1,
                         "searchTerm": "Court of Augmentations",
-                        "gloss": "bureaucratic financial courts: Flood of"
+                        "gloss": "Monastic lands outgrew Henry’s private Chamber"
                       },
                       {
                         "id": "kt2_3_s1_c2_t2",
                         "tier": 5,
-                        "label": "Court of Augmentations: Replaced informal",
+                        "label": "1536 Court of Augmentations audited state cash",
                         "lessonIndex": 6,
                         "stageIndex": 1,
                         "searchTerm": "Sir Richard Rich",
-                        "gloss": "Court of Augmentations: Replaced informal"
+                        "gloss": "1536 Court of Augmentations audited state cash"
                       }
                     ]
                   }
@@ -1259,7 +1259,7 @@
               {
                 "id": "kt2_3_s2",
                 "tier": 3,
-                "label": "Privy Council & Unifying the Realm to",
+                "label": "Privy Council, Union & Parliament (1534–40)",
                 "dateChip": "1536–1540",
                 "lessonIndex": 6,
                 "stageIndex": 2,
@@ -1270,7 +1270,7 @@
                     "id": "kt2_3_s2_c1",
                     "tier": 4,
                     "tag": "Feature",
-                    "label": "reform of government → Privy Council",
+                    "label": "Reform of government → Privy Council",
                     "lessonIndex": 6,
                     "stageIndex": 2,
                     "searchTerm": "reform",
@@ -1279,20 +1279,20 @@
                       {
                         "id": "kt2_3_s2_c1_t1",
                         "tier": 5,
-                        "label": "reform of government: Unwieldy 50-Man Royal",
+                        "label": "Shrank 50-man council into 20-man executive",
                         "lessonIndex": 6,
                         "stageIndex": 2,
                         "searchTerm": "reform",
-                        "gloss": "reform of government: Unwieldy 50-Man Royal"
+                        "gloss": "Shrank 50-man council into 20-man executive"
                       },
                       {
                         "id": "kt2_3_s2_c1_t2",
                         "tier": 5,
-                        "label": "Privy Council: Created a tight",
+                        "label": "Unified Wales & ended feudal liberties (1536)",
                         "lessonIndex": 6,
                         "stageIndex": 2,
                         "searchTerm": "government",
-                        "gloss": "Privy Council: Created a tight"
+                        "gloss": "Unified Wales & ended feudal liberties (1536)"
                       }
                     ]
                   },
@@ -1309,20 +1309,20 @@
                       {
                         "id": "kt2_3_s2_c2_t1",
                         "tier": 5,
-                        "label": "management and use of Parliament: Using",
+                        "label": "Reformation Parliament passed 137 statutes",
                         "lessonIndex": 6,
                         "stageIndex": 3,
                         "searchTerm": "management",
-                        "gloss": "management and use of Parliament: Using"
+                        "gloss": "Reformation Parliament passed 137 statutes"
                       },
                       {
                         "id": "kt2_3_s2_c2_t2",
                         "tier": 5,
-                        "label": "statute law: Made King-in-Parliament the",
+                        "label": "Made King-in-Parliament supreme law-maker",
                         "lessonIndex": 6,
                         "stageIndex": 3,
                         "searchTerm": "use",
-                        "gloss": "statute law: Made King-in-Parliament the"
+                        "gloss": "Made King-in-Parliament supreme law-maker"
                       }
                     ]
                   },
@@ -1339,20 +1339,20 @@
                       {
                         "id": "kt2_3_s2_c3_t1",
                         "tier": 5,
-                        "label": "extent of change: 1540 Survival of",
+                        "label": "Departments survived Cromwell’s 1540 death",
                         "lessonIndex": 6,
                         "stageIndex": 4,
                         "searchTerm": "Privy Council",
-                        "gloss": "extent of change: 1540 Survival of"
+                        "gloss": "Departments survived Cromwell’s 1540 death"
                       },
                       {
                         "id": "kt2_3_s2_c3_t2",
                         "tier": 5,
-                        "label": "bureaucratic state vs personal monarchy",
+                        "label": "Bureaucracy grew yet Henry’s whim stayed key",
                         "lessonIndex": 6,
                         "stageIndex": 4,
                         "searchTerm": "Privy Council",
-                        "gloss": "bureaucratic state vs personal monarchy"
+                        "gloss": "Bureaucracy grew yet Henry’s whim stayed key"
                       }
                     ]
                   }
@@ -1369,13 +1369,13 @@
             "lessonIndex": 7,
             "stageIndex": 0,
             "searchTerm": "Truce of Nice",
-            "q2Chain": "1538 Invasion Scare & → Religious Backlash: Six → Rochester Humiliation &",
+            "q2Chain": "1538 Invasion Scare → Six Articles Backlash → Cleves Fiasco & 1540 Execution",
             "gloss": "The fall of Cromwell: Causes of Cromwell’s fall from power in 1540 Duke of Norfolk & the failure of the marriage to Anne of Cleves",
             "children": [
               {
                 "id": "kt2_4_s1",
                 "tier": 3,
-                "label": "1538 Invasion Scare & Cleves Treaty &",
+                "label": "1538 Invasion Scare & Six Articles (1539)",
                 "dateChip": "1538–Oct 1539",
                 "lessonIndex": 7,
                 "stageIndex": 0,
@@ -1386,7 +1386,7 @@
                     "id": "kt2_4_s1_c1",
                     "tier": 4,
                     "tag": "Counter",
-                    "label": "foreign danger → Duchy of Cleves alliance",
+                    "label": "Foreign danger → Duchy of Cleves alliance",
                     "lessonIndex": 7,
                     "stageIndex": 0,
                     "searchTerm": "Nice",
@@ -1395,20 +1395,20 @@
                       {
                         "id": "kt2_4_s1_c1_t1",
                         "tier": 5,
-                        "label": "foreign danger: Treaty of Nice & Papal",
+                        "label": "1538 Nice truce & papal bull isolated England",
                         "lessonIndex": 7,
                         "stageIndex": 0,
                         "searchTerm": "Nice",
-                        "gloss": "foreign danger: Treaty of Nice & Papal"
+                        "gloss": "1538 Nice truce & papal bull isolated England"
                       },
                       {
                         "id": "kt2_4_s1_c1_t2",
                         "tier": 5,
-                        "label": "Duchy of Cleves alliance: Pushed Cromwell",
+                        "label": "Cromwell gambled on German Cleves marriage",
                         "lessonIndex": 7,
                         "stageIndex": 0,
                         "searchTerm": "Cleves",
-                        "gloss": "Duchy of Cleves alliance: Pushed Cromwell"
+                        "gloss": "Cromwell gambled on German Cleves marriage"
                       }
                     ]
                   },
@@ -1416,7 +1416,7 @@
                     "id": "kt2_4_s1_c2",
                     "tier": 4,
                     "tag": "Feature",
-                    "label": "Religious Backlash: Six Articles",
+                    "label": "Religious Backlash: Six Articles (1539)",
                     "lessonIndex": 7,
                     "stageIndex": 1,
                     "searchTerm": "Act of Six Articles",
@@ -1425,20 +1425,20 @@
                       {
                         "id": "kt2_4_s1_c2_t1",
                         "tier": 5,
-                        "label": "Act of Six Articles: Henry’s Fear of",
+                        "label": "1539 Six Articles backed Catholic Mass & vows",
                         "lessonIndex": 7,
                         "stageIndex": 1,
                         "searchTerm": "Act of Six Articles",
-                        "gloss": "Act of Six Articles: Henry’s Fear of"
+                        "gloss": "1539 Six Articles backed Catholic Mass & vows"
                       },
                       {
                         "id": "kt2_4_s1_c2_t2",
                         "tier": 5,
-                        "label": "Stephen Gardiner: Revealed an ominous",
+                        "label": "Conservative shift aided Gardiner & Norfolk",
                         "lessonIndex": 7,
                         "stageIndex": 1,
                         "searchTerm": "transubstantiation",
-                        "gloss": "Stephen Gardiner: Revealed an ominous"
+                        "gloss": "Conservative shift aided Gardiner & Norfolk"
                       }
                     ]
                   }
@@ -1447,7 +1447,7 @@
               {
                 "id": "kt2_4_s2",
                 "tier": 3,
-                "label": "Rochester Humiliation & Cleves Fiasco",
+                "label": "Cleves Fiasco, Norfolk & Fall of Cromwell",
                 "dateChip": "Jan–July 1540",
                 "lessonIndex": 7,
                 "stageIndex": 2,
@@ -1458,7 +1458,7 @@
                     "id": "kt2_4_s2_c1",
                     "tier": 4,
                     "tag": "Why",
-                    "label": "significance of Henry’s marriage to Anne of",
+                    "label": "Anne of Cleves → Rochester humiliation",
                     "lessonIndex": 7,
                     "stageIndex": 2,
                     "searchTerm": "Rochester",
@@ -1467,20 +1467,20 @@
                       {
                         "id": "kt2_4_s2_c1_t1",
                         "tier": 5,
-                        "label": "significance of Henry’s marriage to Anne of",
+                        "label": "Disguised Rochester meeting wounded vanity",
                         "lessonIndex": 7,
                         "stageIndex": 2,
                         "searchTerm": "Rochester",
-                        "gloss": "significance of Henry’s marriage to Anne of"
+                        "gloss": "Disguised Rochester meeting wounded vanity"
                       },
                       {
                         "id": "kt2_4_s2_c1_t2",
                         "tier": 5,
-                        "label": "unconsummated union: Left Henry trapped",
+                        "label": "Unconsummated marriage made Cromwell a target",
                         "lessonIndex": 7,
                         "stageIndex": 2,
                         "searchTerm": "marriage",
-                        "gloss": "unconsummated union: Left Henry trapped"
+                        "gloss": "Unconsummated marriage made Cromwell a target"
                       }
                     ]
                   },
@@ -1497,20 +1497,20 @@
                       {
                         "id": "kt2_4_s2_c2_t1",
                         "tier": 5,
-                        "label": "influence of the Duke of Norfolk: Sudden",
+                        "label": "Norfolk used teenage Catherine Howard at court",
                         "lessonIndex": 7,
                         "stageIndex": 3,
                         "searchTerm": "Thomas Howard, Duke of Norfolk",
-                        "gloss": "influence of the Duke of Norfolk: Sudden"
+                        "gloss": "Norfolk used teenage Catherine Howard at court"
                       },
                       {
                         "id": "kt2_4_s2_c2_t2",
                         "tier": 5,
-                        "label": "Catherine Howard: Repeated the exact 1529",
+                        "label": "Charged Cromwell with heresy & treason (1540)",
                         "lessonIndex": 7,
                         "stageIndex": 3,
                         "searchTerm": "Catherine Howard",
-                        "gloss": "Catherine Howard: Repeated the exact 1529"
+                        "gloss": "Charged Cromwell with heresy & treason (1540)"
                       }
                     ]
                   },
@@ -1527,20 +1527,20 @@
                       {
                         "id": "kt2_4_s2_c3_t1",
                         "tier": 5,
-                        "label": "fall from power in 1540: Act of Attainder",
+                        "label": "Condemned by Attainder without open trial",
                         "lessonIndex": 7,
                         "stageIndex": 4,
                         "searchTerm": "fall",
-                        "gloss": "fall from power in 1540: Act of Attainder"
+                        "gloss": "Condemned by Attainder without open trial"
                       },
                       {
                         "id": "kt2_4_s2_c3_t2",
                         "tier": 5,
-                        "label": "Act of Attainder: Closed the era of",
+                        "label": "Beheaded 28 July 1540; Henry soon regretted it",
                         "lessonIndex": 7,
                         "stageIndex": 4,
                         "searchTerm": "Act of Attainder",
-                        "gloss": "Act of Attainder: Closed the era of"
+                        "gloss": "Beheaded 28 July 1540; Henry soon regretted it"
                       }
                     ]
                   }
@@ -1572,13 +1572,13 @@
             "lessonIndex": 8,
             "stageIndex": 0,
             "searchTerm": "Defender of the Faith",
-            "q2Chain": "Henry as ‘Defender of → Campaign Against Pope & → Acts of Succession &",
+            "q2Chain": "Defender of the Faith → Campaign Against Rome → 1534 Succession & Supremacy",
             "gloss": "The break with Rome: Henry as ‘Defender of the Faith’; Causes of Henry’s campaign against the Pope & the Catholic Church, 1529–33; Significance: Act of Succession & the Act of Supremacy 1534 for the break with Rome; Cromwell’s role in their enforcement oaths & treason laws",
             "children": [
               {
                 "id": "kt3_1_s1",
                 "tier": 3,
-                "label": "Henry as ‘Defender of the Faith’ &",
+                "label": "Defender of the Faith & Rome Campaign",
                 "dateChip": "1517–1521",
                 "lessonIndex": 8,
                 "stageIndex": 0,
@@ -1589,7 +1589,7 @@
                     "id": "kt3_1_s1_c1",
                     "tier": 4,
                     "tag": "Feature",
-                    "label": "Henry as Defender of the Faith → Martin Luther",
+                    "label": "Defender of the Faith → Martin Luther",
                     "lessonIndex": 8,
                     "stageIndex": 0,
                     "searchTerm": "Henry",
@@ -1598,20 +1598,20 @@
                       {
                         "id": "kt3_1_s1_c1_t1",
                         "tier": 5,
-                        "label": "Henry as Defender of the Faith: Martin",
+                        "label": "1521 book against Luther won papal title",
                         "lessonIndex": 8,
                         "stageIndex": 0,
                         "searchTerm": "Henry",
-                        "gloss": "Henry as Defender of the Faith: Martin"
+                        "gloss": "1521 book against Luther won papal title"
                       },
                       {
                         "id": "kt3_1_s1_c1_t2",
                         "tier": 5,
-                        "label": "Martin Luther: Proved Henry started out as",
+                        "label": "Henry broke with Rome over law, not Luther",
                         "lessonIndex": 8,
                         "stageIndex": 0,
                         "searchTerm": "Martin Luther",
-                        "gloss": "Martin Luther: Proved Henry started out as"
+                        "gloss": "Henry broke with Rome over law, not Luther"
                       }
                     ]
                   },
@@ -1628,20 +1628,20 @@
                       {
                         "id": "kt3_1_s1_c2_t1",
                         "tier": 5,
-                        "label": "reasons for Henry’s campaign against the",
+                        "label": "1529–33 laws hit Church fees & Annates",
                         "lessonIndex": 8,
                         "stageIndex": 1,
                         "searchTerm": "reasons",
-                        "gloss": "reasons for Henry’s campaign against the"
+                        "gloss": "1529–33 laws hit Church fees & Annates"
                       },
                       {
                         "id": "kt3_1_s1_c2_t2",
                         "tier": 5,
-                        "label": "anticlericalism: Turned MPs’ grievances",
+                        "label": "Used MPs’ anticlericalism to pressure Rome",
                         "lessonIndex": 8,
                         "stageIndex": 1,
                         "searchTerm": "campaign against the Pope",
-                        "gloss": "anticlericalism: Turned MPs’ grievances"
+                        "gloss": "Used MPs’ anticlericalism to pressure Rome"
                       }
                     ]
                   }
@@ -1650,7 +1650,7 @@
               {
                 "id": "kt3_1_s2",
                 "tier": 3,
-                "label": "Acts of Succession & Supremacy to",
+                "label": "1534 Supremacy, Oaths & Treason Laws",
                 "dateChip": "March–Nov 1534",
                 "lessonIndex": 8,
                 "stageIndex": 2,
@@ -1661,7 +1661,7 @@
                     "id": "kt3_1_s2_c1",
                     "tier": 4,
                     "tag": "Agree",
-                    "label": "significance of the Act of Succession and the",
+                    "label": "1534 Supremacy Act → Break with Rome",
                     "lessonIndex": 8,
                     "stageIndex": 2,
                     "searchTerm": "1534",
@@ -1670,20 +1670,20 @@
                       {
                         "id": "kt3_1_s2_c1_t1",
                         "tier": 5,
-                        "label": "significance of the Act of Succession and",
+                        "label": "1534 Act made Henry Supreme Head of Church",
                         "lessonIndex": 8,
                         "stageIndex": 2,
                         "searchTerm": "1534",
-                        "gloss": "significance of the Act of Succession and"
+                        "gloss": "1534 Act made Henry Supreme Head of Church"
                       },
                       {
                         "id": "kt3_1_s2_c1_t2",
                         "tier": 5,
-                        "label": "break with Rome: Transferred every power of",
+                        "label": "Severed papal power and taxes permanently",
                         "lessonIndex": 8,
                         "stageIndex": 2,
                         "searchTerm": "break with Rome",
-                        "gloss": "break with Rome: Transferred every power of"
+                        "gloss": "Severed papal power and taxes permanently"
                       }
                     ]
                   },
@@ -1700,20 +1700,20 @@
                       {
                         "id": "kt3_1_s2_c2_t1",
                         "tier": 5,
-                        "label": "Cromwell’s role in their enforcement",
+                        "label": "Mandatory 1534 Oath policed elite loyalty",
                         "lessonIndex": 8,
                         "stageIndex": 3,
                         "searchTerm": "enforcement",
-                        "gloss": "Cromwell’s role in their enforcement"
+                        "gloss": "Mandatory 1534 Oath policed elite loyalty"
                       },
                       {
                         "id": "kt3_1_s2_c2_t2",
                         "tier": 5,
-                        "label": "use of oaths and treason laws: Enforced",
+                        "label": "1534 Treason Act punished spoken dissent",
                         "lessonIndex": 8,
                         "stageIndex": 3,
                         "searchTerm": "Cromwell",
-                        "gloss": "use of oaths and treason laws: Enforced"
+                        "gloss": "1534 Treason Act punished spoken dissent"
                       }
                     ]
                   },
@@ -1730,20 +1730,20 @@
                       {
                         "id": "kt3_1_s2_c3_t1",
                         "tier": 5,
-                        "label": "nature of the 1534 settlement: Replacing",
+                        "label": "Ousted Pope while keeping Latin Mass intact",
                         "lessonIndex": 8,
                         "stageIndex": 4,
                         "searchTerm": "Schism Without Lutheranism",
-                        "gloss": "nature of the 1534 settlement: Replacing"
+                        "gloss": "Ousted Pope while keeping Latin Mass intact"
                       },
                       {
                         "id": "kt3_1_s2_c3_t2",
                         "tier": 5,
-                        "label": "schism vs Protestantism: Created a royal",
+                        "label": "Sparked clash of evangelicals vs conservatives",
                         "lessonIndex": 8,
                         "stageIndex": 4,
                         "searchTerm": "Schism Without Lutheranism",
-                        "gloss": "schism vs Protestantism: Created a royal"
+                        "gloss": "Sparked clash of evangelicals vs conservatives"
                       }
                     ]
                   }
@@ -1755,18 +1755,18 @@
             "id": "kt3_2",
             "code": "3.2",
             "tier": 2,
-            "label": "2 Opposition to, and impact of",
+            "label": "2 Opposition & impact of Reformation",
             "dateChip": "1533–1539",
             "lessonIndex": 9,
             "stageIndex": 0,
             "searchTerm": "Elizabeth Barton (Nun of Kent)",
-            "q2Chain": "Elizabeth Barton & Bisho → Significance of Sir → Carthusian Martyrs &",
+            "q2Chain": "Barton, Fisher & More → Carthusian Martyrs → Cranmer, Cromwell & Great Bible",
             "gloss": "Opposition to, and impact of, Reformation, 1534–40: Elizabeth Barton the Nun of Kent & John Fisher; Significance: opposition from Thomas More; Impact of the Reformation on the English Church Thomas Cranmer & the influence of Thomas Cromwell",
             "children": [
               {
                 "id": "kt3_2_s1",
                 "tier": 3,
-                "label": "Elizabeth Barton & Bishop John Fisher &",
+                "label": "Opposition: Barton, Fisher & Thomas More",
                 "dateChip": "1533–June 1535",
                 "lessonIndex": 9,
                 "stageIndex": 0,
@@ -1777,7 +1777,7 @@
                     "id": "kt3_2_s1_c1",
                     "tier": 4,
                     "tag": "Why",
-                    "label": "Elizabeth Barton and John Fisher → 1534",
+                    "label": "Barton & Fisher → 1534–35 executions",
                     "lessonIndex": 9,
                     "stageIndex": 0,
                     "searchTerm": "Elizabeth Barton",
@@ -1786,20 +1786,20 @@
                       {
                         "id": "kt3_2_s1_c1_t1",
                         "tier": 5,
-                        "label": "Elizabeth Barton and John Fisher",
+                        "label": "Prophetess Barton executed by Attainder (1534)",
                         "lessonIndex": 9,
                         "stageIndex": 0,
                         "searchTerm": "Elizabeth Barton",
-                        "gloss": "Elizabeth Barton and John Fisher"
+                        "gloss": "Prophetess Barton executed by Attainder (1534)"
                       },
                       {
                         "id": "kt3_2_s1_c1_t2",
                         "tier": 5,
-                        "label": "1534 Attainder: Showed Henry would execute",
+                        "label": "Bishop Fisher beheaded for rejecting Supremacy",
                         "lessonIndex": 9,
                         "stageIndex": 0,
                         "searchTerm": "Nun of Kent",
-                        "gloss": "1534 Attainder: Showed Henry would execute"
+                        "gloss": "Bishop Fisher beheaded for rejecting Supremacy"
                       }
                     ]
                   },
@@ -1816,20 +1816,20 @@
                       {
                         "id": "kt3_2_s1_c2_t1",
                         "tier": 5,
-                        "label": "significance of opposition from Thomas",
+                        "label": "More kept legal silence until Rich testified",
                         "lessonIndex": 9,
                         "stageIndex": 1,
                         "searchTerm": "significance",
-                        "gloss": "significance of opposition from Thomas"
+                        "gloss": "More kept legal silence until Rich testified"
                       },
                       {
                         "id": "kt3_2_s1_c2_t2",
                         "tier": 5,
-                        "label": "Margaret Roper: Shocked humanist Europe and",
+                        "label": "1535 execution shocked Europe & muted critics",
                         "lessonIndex": 9,
                         "stageIndex": 1,
                         "searchTerm": "opposition",
-                        "gloss": "Margaret Roper: Shocked humanist Europe and"
+                        "gloss": "1535 execution shocked Europe & muted critics"
                       }
                     ]
                   }
@@ -1838,7 +1838,7 @@
               {
                 "id": "kt3_2_s2",
                 "tier": 3,
-                "label": "Carthusian Martyrs & Muted Wider",
+                "label": "Carthusians, Cranmer & the Great Bible",
                 "dateChip": "1534–1536",
                 "lessonIndex": 9,
                 "stageIndex": 2,
@@ -1849,7 +1849,7 @@
                     "id": "kt3_2_s2_c1",
                     "tier": 4,
                     "tag": "Counter",
-                    "label": "Carthusians of London Charterhouse → why",
+                    "label": "Carthusian martyrs → muted wider dissent",
                     "lessonIndex": 9,
                     "stageIndex": 2,
                     "searchTerm": "London Charterhouse",
@@ -1858,20 +1858,20 @@
                       {
                         "id": "kt3_2_s2_c1_t1",
                         "tier": 5,
-                        "label": "Carthusians of London Charterhouse: Brutal",
+                        "label": "Six London Carthusians executed in 1535",
                         "lessonIndex": 9,
                         "stageIndex": 2,
                         "searchTerm": "London Charterhouse",
-                        "gloss": "Carthusians of London Charterhouse: Brutal"
+                        "gloss": "Six London Carthusians executed in 1535"
                       },
                       {
                         "id": "kt3_2_s2_c1_t2",
                         "tier": 5,
-                        "label": "why wider opposition was limited: Executing",
+                        "label": "Unchanged parish Mass kept laypeople calm",
                         "lessonIndex": 9,
                         "stageIndex": 2,
                         "searchTerm": "London Charterhouse",
-                        "gloss": "why wider opposition was limited: Executing"
+                        "gloss": "Unchanged parish Mass kept laypeople calm"
                       }
                     ]
                   },
@@ -1888,20 +1888,20 @@
                       {
                         "id": "kt3_2_s2_c2_t1",
                         "tier": 5,
-                        "label": "impact of the Reformation on the English",
+                        "label": "1536–38 Injunctions attacked relics & shrines",
                         "lessonIndex": 9,
                         "stageIndex": 3,
                         "searchTerm": "Thomas Cranmer",
-                        "gloss": "impact of the Reformation on the English"
+                        "gloss": "1536–38 Injunctions attacked relics & shrines"
                       },
                       {
                         "id": "kt3_2_s2_c2_t2",
                         "tier": 5,
-                        "label": "work of Thomas Cranmer and Thomas Cromwell",
+                        "label": "Smashed Becket’s shrine & cut holy days",
                         "lessonIndex": 9,
                         "stageIndex": 3,
                         "searchTerm": "impact",
-                        "gloss": "work of Thomas Cranmer and Thomas Cromwell"
+                        "gloss": "Smashed Becket’s shrine & cut holy days"
                       }
                     ]
                   },
@@ -1918,20 +1918,20 @@
                       {
                         "id": "kt3_2_s2_c3_t1",
                         "tier": 5,
-                        "label": "1539 Great Bible: April 1539 Great Bible",
+                        "label": "1539 English Great Bible chained in parishes",
                         "lessonIndex": 9,
                         "stageIndex": 4,
                         "searchTerm": "William Tyndale’s",
-                        "gloss": "1539 Great Bible: April 1539 Great Bible"
+                        "gloss": "1539 English Great Bible chained in parishes"
                       },
                       {
                         "id": "kt3_2_s2_c3_t2",
                         "tier": 5,
-                        "label": "Bishops’ Book: Left England in 1540 with an",
+                        "label": "1539 Six Articles enforced Mass & celibacy",
                         "lessonIndex": 9,
                         "stageIndex": 4,
                         "searchTerm": "Great Bible",
-                        "gloss": "Bishops’ Book: Left England in 1540 with an"
+                        "gloss": "1539 Six Articles enforced Mass & celibacy"
                       }
                     ]
                   }
@@ -1948,13 +1948,13 @@
             "lessonIndex": 10,
             "stageIndex": 0,
             "searchTerm": "Purgatory",
-            "q2Chain": "Role of Religious Houses → Reasons & 1535 Visitatio → Two Waves: 1536 Lesser",
+            "q2Chain": "Role of Religious Houses → 1535 Visitations → 1536–39 Dissolutions & Impact",
             "gloss": "The dissolution of the monasteries: Religious houses in local communities; Causes of dissolutions the findings of Cromwell’s commissions of 1535; Impact of the dissolutions; Beneficiaries & losers",
             "children": [
               {
                 "id": "kt3_3_s1",
                 "tier": 3,
-                "label": "Role of Religious Houses Locally &",
+                "label": "Religious Houses & 1535 Visitations",
                 "dateChip": "Pre-1536",
                 "lessonIndex": 10,
                 "stageIndex": 0,
@@ -1965,7 +1965,7 @@
                     "id": "kt3_3_s1_c1",
                     "tier": 4,
                     "tag": "Agree",
-                    "label": "role of religious houses in local communities",
+                    "label": "Religious houses → local community aid",
                     "lessonIndex": 10,
                     "stageIndex": 0,
                     "searchTerm": "role",
@@ -1974,20 +1974,20 @@
                       {
                         "id": "kt3_3_s1_c1_t1",
                         "tier": 5,
-                        "label": "role of religious houses in local",
+                        "label": "800+ houses held a quarter of farmed land",
                         "lessonIndex": 10,
                         "stageIndex": 0,
                         "searchTerm": "role",
-                        "gloss": "role of religious houses in local"
+                        "gloss": "800+ houses held a quarter of farmed land"
                       },
                       {
                         "id": "kt3_3_s1_c1_t2",
                         "tier": 5,
-                        "label": "purgatory prayer: Wove monasteries deeply",
+                        "label": "Gave alms, shelter, schooling & soul prayers",
                         "lessonIndex": 10,
                         "stageIndex": 0,
                         "searchTerm": "purgatory",
-                        "gloss": "purgatory prayer: Wove monasteries deeply"
+                        "gloss": "Gave alms, shelter, schooling & soul prayers"
                       }
                     ]
                   },
@@ -2004,20 +2004,20 @@
                       {
                         "id": "kt3_3_s1_c2_t1",
                         "tier": 5,
-                        "label": "reasons for the dissolutions: Need for",
+                        "label": "Needed £160k/yr monastic wealth for defences",
                         "lessonIndex": 10,
                         "stageIndex": 1,
                         "searchTerm": "reasons",
-                        "gloss": "reasons for the dissolutions: Need for"
+                        "gloss": "Needed £160k/yr monastic wealth for defences"
                       },
                       {
                         "id": "kt3_3_s1_c2_t2",
                         "tier": 5,
-                        "label": "findings of Cromwell’s commissions of 1535",
+                        "label": "1535 visits alleged fake relics & immorality",
                         "lessonIndex": 10,
                         "stageIndex": 1,
                         "searchTerm": "dissolutions",
-                        "gloss": "findings of Cromwell’s commissions of 1535"
+                        "gloss": "1535 visits alleged fake relics & immorality"
                       }
                     ]
                   }
@@ -2026,7 +2026,7 @@
               {
                 "id": "kt3_3_s2",
                 "tier": 3,
-                "label": "Two Waves: 1536 Lesser & 1539 Greater",
+                "label": "1536 & 1539 Dissolutions: Winners & Losers",
                 "dateChip": "1536–March 1540",
                 "lessonIndex": 10,
                 "stageIndex": 2,
@@ -2037,7 +2037,7 @@
                     "id": "kt3_3_s2_c1",
                     "tier": 4,
                     "tag": "Feature",
-                    "label": "1536 Dissolution of Lesser Monasteries → 1539",
+                    "label": "1536 Lesser → 1539 Greater Dissolution",
                     "lessonIndex": 10,
                     "stageIndex": 2,
                     "searchTerm": "Fountains",
@@ -2046,20 +2046,20 @@
                       {
                         "id": "kt3_3_s2_c1_t1",
                         "tier": 5,
-                        "label": "1536 Dissolution of Lesser Monasteries",
+                        "label": "1536 Act closed ~300 abbeys under £200/yr",
                         "lessonIndex": 10,
                         "stageIndex": 2,
                         "searchTerm": "Fountains",
-                        "gloss": "1536 Dissolution of Lesser Monasteries"
+                        "gloss": "1536 Act closed ~300 abbeys under £200/yr"
                       },
                       {
                         "id": "kt3_3_s2_c1_t2",
                         "tier": 5,
-                        "label": "1539 Second Dissolution Act: Wiped eight",
+                        "label": "1539 Act wiped out remaining great abbeys",
                         "lessonIndex": 10,
                         "stageIndex": 2,
                         "searchTerm": "1539 Second Dissolution Act",
-                        "gloss": "1539 Second Dissolution Act: Wiped eight"
+                        "gloss": "1539 Act wiped out remaining great abbeys"
                       }
                     ]
                   },
@@ -2076,20 +2076,20 @@
                       {
                         "id": "kt3_3_s2_c2_t1",
                         "tier": 5,
-                        "label": "who benefited: Crown Land Sales for 1540s",
+                        "label": "Crown gained £1.3m by 1547 for coastal forts",
                         "lessonIndex": 10,
                         "stageIndex": 3,
                         "searchTerm": "who benefited",
-                        "gloss": "who benefited: Crown Land Sales for 1540s"
+                        "gloss": "Crown gained £1.3m by 1547 for coastal forts"
                       },
                       {
                         "id": "kt3_3_s2_c2_t2",
                         "tier": 5,
-                        "label": "beneficiaries: Doubled Crown income",
+                        "label": "Gentry land buyers gained stake in Reformation",
                         "lessonIndex": 10,
                         "stageIndex": 3,
                         "searchTerm": "beneficiaries",
-                        "gloss": "beneficiaries: Doubled Crown income"
+                        "gloss": "Gentry land buyers gained stake in Reformation"
                       }
                     ]
                   },
@@ -2106,20 +2106,20 @@
                       {
                         "id": "kt3_3_s2_c3_t1",
                         "tier": 5,
-                        "label": "who lost out: Loss of Monastic Charity",
+                        "label": "2,000 nuns got tiny pensions & marriage ban",
                         "lessonIndex": 10,
                         "stageIndex": 4,
                         "searchTerm": "lost out",
-                        "gloss": "who lost out: Loss of Monastic Charity"
+                        "gloss": "2,000 nuns got tiny pensions & marriage ban"
                       },
                       {
                         "id": "kt3_3_s2_c3_t2",
                         "tier": 5,
-                        "label": "losers: Left destitute nuns",
+                        "label": "Poor lost charity; medieval libraries gutted",
                         "lessonIndex": 10,
                         "stageIndex": 4,
                         "searchTerm": "nuns",
-                        "gloss": "losers: Left destitute nuns"
+                        "gloss": "Poor lost charity; medieval libraries gutted"
                       }
                     ]
                   }
@@ -2136,13 +2136,13 @@
             "lessonIndex": 11,
             "stageIndex": 0,
             "searchTerm": "Lincolnshire Rising",
-            "q2Chain": "Reasons for the 1536 → Lincolnshire & Robert → Pontefract Articles &",
+            "q2Chain": "Causes of 1536 Uprising → Lincolnshire & Aske → Pontefract Truce & Defeat",
             "gloss": "The Pilgrimage of Grace, 1536: Causes of uprising; Key events of the uprising rebellions in Lincolnshire & Yorkshire & the roles of Robert Aske & the Duke of Norfolk",
             "children": [
               {
                 "id": "kt3_4_s1",
                 "tier": 3,
-                "label": "Reasons for the 1536 Uprising &",
+                "label": "1536 Uprising Causes, Lincolnshire & Aske",
                 "dateChip": "Autumn 1536",
                 "lessonIndex": 11,
                 "stageIndex": 0,
@@ -2153,7 +2153,7 @@
                     "id": "kt3_4_s1_c1",
                     "tier": 4,
                     "tag": "Counter",
-                    "label": "reasons for the uprising → monasteries &",
+                    "label": "1536 uprising → abbey & tax grievances",
                     "lessonIndex": 11,
                     "stageIndex": 0,
                     "searchTerm": "1536",
@@ -2162,20 +2162,20 @@
                       {
                         "id": "kt3_4_s1_c1_t1",
                         "tier": 5,
-                        "label": "reasons for the uprising: Three",
+                        "label": "Three autumn commissions sparked northern fury",
                         "lessonIndex": 11,
                         "stageIndex": 0,
                         "searchTerm": "1536",
-                        "gloss": "reasons for the uprising: Three"
+                        "gloss": "Three autumn commissions sparked northern fury"
                       },
                       {
                         "id": "kt3_4_s1_c1_t2",
                         "tier": 5,
-                        "label": "monasteries & parish rumours: Fused deep",
+                        "label": "Anger mixed abbey closures, tax & enclosures",
                         "lessonIndex": 11,
                         "stageIndex": 0,
                         "searchTerm": "reasons",
-                        "gloss": "monasteries & parish rumours: Fused deep"
+                        "gloss": "Anger mixed abbey closures, tax & enclosures"
                       }
                     ]
                   },
@@ -2192,20 +2192,20 @@
                       {
                         "id": "kt3_4_s1_c2_t1",
                         "tier": 5,
-                        "label": "key events of the rebellions: Louth Riot",
+                        "label": "10,000 Lincolnshire rebels dispersed by Oct 18",
                         "lessonIndex": 11,
                         "stageIndex": 1,
                         "searchTerm": "events",
-                        "gloss": "key events of the rebellions: Louth Riot"
+                        "gloss": "10,000 Lincolnshire rebels dispersed by Oct 18"
                       },
                       {
                         "id": "kt3_4_s1_c2_t2",
                         "tier": 5,
-                        "label": "Lincolnshire and Yorkshire: Collapsed",
+                        "label": "Robert Aske led 30,000 Pilgrims into York",
                         "lessonIndex": 11,
                         "stageIndex": 1,
                         "searchTerm": "rebellions",
-                        "gloss": "Lincolnshire and Yorkshire: Collapsed"
+                        "gloss": "Robert Aske led 30,000 Pilgrims into York"
                       }
                     ]
                   }
@@ -2214,7 +2214,7 @@
               {
                 "id": "kt3_4_s2",
                 "tier": 3,
-                "label": "Pontefract Articles & Norfolk’s Truce",
+                "label": "Pontefract Truce, Bigod & 1537 Defeat",
                 "dateChip": "Oct–Dec 1536",
                 "lessonIndex": 11,
                 "stageIndex": 2,
@@ -2234,20 +2234,20 @@
                       {
                         "id": "kt3_4_s2_c1_t1",
                         "tier": 5,
-                        "label": "Pontefract Castle: Outnumbered 30",
+                        "label": "30,000 Pilgrims outnumbered Norfolk 4-to-1",
                         "lessonIndex": 11,
                         "stageIndex": 2,
                         "searchTerm": "Lord Darcy",
-                        "gloss": "Pontefract Castle: Outnumbered 30"
+                        "gloss": "30,000 Pilgrims outnumbered Norfolk 4-to-1"
                       },
                       {
                         "id": "kt3_4_s2_c1_t2",
                         "tier": 5,
-                        "label": "24 Pontefract Articles: Outnumbered at",
+                        "label": "Norfolk promised pardon & Parliament to stall",
                         "lessonIndex": 11,
                         "stageIndex": 2,
                         "searchTerm": "Pontefract Castle",
-                        "gloss": "24 Pontefract Articles: Outnumbered at"
+                        "gloss": "Norfolk promised pardon & Parliament to stall"
                       }
                     ]
                   },
@@ -2264,20 +2264,20 @@
                       {
                         "id": "kt3_4_s2_c2_t1",
                         "tier": 5,
-                        "label": "reasons for the failure of the Pilgrimage",
+                        "label": "Bigod’s 1537 rising let Henry cancel pardons",
                         "lessonIndex": 11,
                         "stageIndex": 3,
                         "searchTerm": "reasons",
-                        "gloss": "reasons for the failure of the Pilgrimage"
+                        "gloss": "Bigod’s 1537 rising let Henry cancel pardons"
                       },
                       {
                         "id": "kt3_4_s2_c2_t2",
                         "tier": 5,
-                        "label": "Bigod’s rising: Turned trusting loyalty",
+                        "label": "Norfolk hanged 178 rebels including Aske",
                         "lessonIndex": 11,
                         "stageIndex": 3,
                         "searchTerm": "failure",
-                        "gloss": "Bigod’s rising: Turned trusting loyalty"
+                        "gloss": "Norfolk hanged 178 rebels including Aske"
                       }
                     ]
                   },
@@ -2294,20 +2294,20 @@
                       {
                         "id": "kt3_4_s2_c3_t1",
                         "tier": 5,
-                        "label": "significance of the uprising: Defeat of 40",
+                        "label": "Largest Tudor rising failed without gentry",
                         "lessonIndex": 11,
                         "stageIndex": 4,
                         "searchTerm": "significance",
-                        "gloss": "significance of the uprising: Defeat of 40"
+                        "gloss": "Largest Tudor rising failed without gentry"
                       },
                       {
                         "id": "kt3_4_s2_c3_t2",
                         "tier": 5,
-                        "label": "accelerated dissolutions: Closed Key Topic",
+                        "label": "Sped up 1539 dissolutions & Council of North",
                         "lessonIndex": 11,
                         "stageIndex": 4,
                         "searchTerm": "uprising",
-                        "gloss": "accelerated dissolutions: Closed Key Topic"
+                        "gloss": "Sped up 1539 dissolutions & Council of North"
                       }
                     ]
                   }

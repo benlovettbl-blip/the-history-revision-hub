@@ -33,18 +33,18 @@
             "id": "kt1_1",
             "code": "1.1",
             "tier": 2,
-            "label": "1 The end of the Second World War",
+            "label": "1 End of WWII: Yalta, Potsdam & A-Bomb",
             "dateChip": "Feb–Aug 1945",
             "lessonIndex": 0,
             "stageIndex": 0,
             "searchTerm": "Capitalism",
-            "q2Chain": "Ideological Differences → The Yalta Conference & → From Yalta to Potsdam",
+            "q2Chain": "Ideological Differences → Yalta Agreements → Potsdam & the Atom Bomb",
             "gloss": "The end of the Second World War, Yalta, Potsdam and the atom bomb: Ideological differences between capitalism and communism and the end of the Grand Alliance; The Yalta Conference February 1945 and Potsdam Conference July 1945: occupation zones in Germany and Poland; Impact of the atomic bombs on Hiroshima and Nagasaki August 1945 on superpower trust",
             "children": [
               {
                 "id": "kt1_1_s1",
                 "tier": 3,
-                "label": "Ideological Differences & the Grand",
+                "label": "Ideological Clash & the Yalta Conference",
                 "dateChip": "Spring 1945",
                 "lessonIndex": 0,
                 "stageIndex": 0,
@@ -55,7 +55,7 @@
                     "id": "kt1_1_s1_c1",
                     "tier": 4,
                     "tag": "Source",
-                    "label": "Ideological differences → capitalism",
+                    "label": "Ideological clash → Grand Alliance fractures",
                     "lessonIndex": 0,
                     "stageIndex": 0,
                     "searchTerm": "Grand Alliance",
@@ -64,20 +64,20 @@
                       {
                         "id": "kt1_1_s1_c1_t1",
                         "tier": 5,
-                        "label": "Ideological differences: Shared hatred of",
+                        "label": "Shared hatred of Hitler hid deep mistrust",
                         "lessonIndex": 0,
                         "stageIndex": 0,
                         "searchTerm": "Grand Alliance",
-                        "gloss": "Ideological differences: Shared hatred of"
+                        "gloss": "Shared hatred of Nazi Germany temporarily hid deep ideological mistrust."
                       },
                       {
                         "id": "kt1_1_s1_c1_t2",
                         "tier": 5,
-                        "label": "capitalism: Held Britain",
+                        "label": "Alliance held only until Nazi defeat in 1945",
                         "lessonIndex": 0,
                         "stageIndex": 0,
                         "searchTerm": "ideological differences",
-                        "gloss": "capitalism: Held Britain"
+                        "gloss": "Held Britain, America, and the USSR together only until Hitler faced defeat."
                       }
                     ]
                   },
@@ -94,20 +94,20 @@
                       {
                         "id": "kt1_1_s1_c2_t1",
                         "tier": 5,
-                        "label": "Yalta Conference: Yalta Conference",
+                        "label": "Yalta sketched post-war zones and the UN",
                         "lessonIndex": 0,
                         "stageIndex": 1,
                         "searchTerm": "February 1945",
-                        "gloss": "Yalta Conference: Yalta Conference"
+                        "gloss": "Yalta Conference sketched Europe’s post-war borders and occupation zones."
                       },
                       {
                         "id": "kt1_1_s1_c2_t2",
                         "tier": 5,
-                        "label": "February 1945: Agreed to divide Germany and",
+                        "label": "Agreed free elections yet clashed on Poland",
                         "lessonIndex": 0,
                         "stageIndex": 1,
                         "searchTerm": "Yalta Conference",
-                        "gloss": "February 1945: Agreed to divide Germany and"
+                        "gloss": "Agreed to divide Germany and hold free elections, yet masked sharp tension over Poland."
                       }
                     ]
                   }
@@ -127,7 +127,7 @@
                     "id": "kt1_1_s2_c1",
                     "tier": 4,
                     "tag": "Account",
-                    "label": "Potsdam Conference → July 1945",
+                    "label": "Truman replaces FDR → Potsdam suspicion",
                     "lessonIndex": 0,
                     "stageIndex": 2,
                     "searchTerm": "Potsdam Conference",
@@ -136,20 +136,20 @@
                       {
                         "id": "kt1_1_s2_c1_t1",
                         "tier": 5,
-                        "label": "Potsdam Conference: Roosevelt died in April",
+                        "label": "Truman replaced Roosevelt in April 1945",
                         "lessonIndex": 0,
                         "stageIndex": 2,
                         "searchTerm": "Potsdam Conference",
-                        "gloss": "Potsdam Conference: Roosevelt died in April"
+                        "gloss": "Roosevelt died in April 1945, replaced by blunt anti-communist Harry Truman."
                       },
                       {
                         "id": "kt1_1_s2_c1_t2",
                         "tier": 5,
-                        "label": "July 1945: Replaced Roosevelt’s warmth with",
+                        "label": "Truman’s suspicion met Soviet control in East",
                         "lessonIndex": 0,
                         "stageIndex": 2,
                         "searchTerm": "July 1945",
-                        "gloss": "July 1945: Replaced Roosevelt’s warmth with"
+                        "gloss": "Replaced Roosevelt’s warmth with Truman’s suspicion just as Soviet troops held Eastern Europe."
                       }
                     ]
                   },
@@ -166,20 +166,20 @@
                       {
                         "id": "kt1_1_s2_c2_t1",
                         "tier": 5,
-                        "label": "Potsdam Conference: Disagreements over",
+                        "label": "Leaders clashed on reparations and Poland",
                         "lessonIndex": 0,
                         "stageIndex": 3,
                         "searchTerm": "occupation zones in Germany",
-                        "gloss": "Potsdam Conference: Disagreements over"
+                        "gloss": "Disagreements over German reparations and Poland’s western Oder-Neisse border."
                       },
                       {
                         "id": "kt1_1_s2_c2_t2",
                         "tier": 5,
-                        "label": "occupation zones in Germany: Locked in",
+                        "label": "Locked in four-zone division of Germany",
                         "lessonIndex": 0,
                         "stageIndex": 3,
                         "searchTerm": "Poland",
-                        "gloss": "occupation zones in Germany: Locked in"
+                        "gloss": "Locked in Germany’s four-zone division while failing to agree on a united future."
                       }
                     ]
                   },
@@ -196,20 +196,20 @@
                       {
                         "id": "kt1_1_s2_c3_t1",
                         "tier": 5,
-                        "label": "atomic bombs: Atomic bombs on Hiroshima and",
+                        "label": "Atomic bombs on Japan shocked Stalin",
                         "lessonIndex": 0,
                         "stageIndex": 4,
                         "searchTerm": "August 1945",
-                        "gloss": "atomic bombs: Atomic bombs on Hiroshima and"
+                        "gloss": "Atomic bombs on Hiroshima and Nagasaki in August 1945 shocked Stalin."
                       },
                       {
                         "id": "kt1_1_s2_c3_t2",
                         "tier": 5,
-                        "label": "Hiroshima: Ended the Second World War while",
+                        "label": "Ended WWII while sparking a nuclear arms race",
                         "lessonIndex": 0,
                         "stageIndex": 4,
                         "searchTerm": "atomic bombs",
-                        "gloss": "Hiroshima: Ended the Second World War while"
+                        "gloss": "Ended the Second World War while triggering a secret nuclear arms race."
                       }
                     ]
                   }
@@ -221,18 +221,18 @@
             "id": "kt1_2",
             "code": "1.2",
             "tier": 2,
-            "label": "2 The Iron Curtain, Soviet expansion",
+            "label": "2 Iron Curtain, Soviet Bloc & Yugoslavia",
             "dateChip": "1945–1948",
             "lessonIndex": 1,
             "stageIndex": 0,
             "searchTerm": "Iron Curtain",
-            "q2Chain": "Churchill’s Iron Curtain → Soviet Expansion in → The Czechoslovak Coup",
+            "q2Chain": "Churchill’s Iron Curtain → Soviet Salami Tactics → Prague Coup & Tito’s Split",
             "gloss": "The Iron Curtain, Soviet expansion and Yugoslavia: Churchill’s Iron Curtain speech March 1946 and Soviet expansion in Eastern Europe; Tito’s Yugoslavia 1948: independent communism and split with Stalin",
             "children": [
               {
                 "id": "kt1_2_s1",
                 "tier": 3,
-                "label": "Churchill’s Iron Curtain Speech &",
+                "label": "Churchill’s Iron Curtain & Soviet Expansion",
                 "dateChip": "5 Mar 1946",
                 "lessonIndex": 1,
                 "stageIndex": 0,
@@ -243,7 +243,7 @@
                     "id": "kt1_2_s1_c1",
                     "tier": 4,
                     "tag": "Utility",
-                    "label": "Churchill’s Iron Curtain speech → March 1946",
+                    "label": "Churchill’s Iron Curtain → Western alarm",
                     "lessonIndex": 1,
                     "stageIndex": 0,
                     "searchTerm": "March 1946",
@@ -252,20 +252,20 @@
                       {
                         "id": "kt1_2_s1_c1_t1",
                         "tier": 5,
-                        "label": "Churchill’s Iron Curtain speech",
+                        "label": "Churchill named Europe’s Cold War divide",
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "searchTerm": "March 1946",
-                        "gloss": "Churchill’s Iron Curtain speech"
+                        "gloss": "Churchill’s March 1946 Iron Curtain speech warned that Soviet tyranny had split Europe."
                       },
                       {
                         "id": "kt1_2_s1_c1_t2",
                         "tier": 5,
-                        "label": "March 1946: Publicly sounded the alarm in",
+                        "label": "Sounded alarm in USA and angered Moscow",
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "searchTerm": "Churchill’s Iron Curtain speech",
-                        "gloss": "March 1946: Publicly sounded the alarm in"
+                        "gloss": "Publicly sounded the alarm in America while provoking fury in Moscow."
                       }
                     ]
                   },
@@ -282,20 +282,20 @@
                       {
                         "id": "kt1_2_s1_c2_t1",
                         "tier": 5,
-                        "label": "Soviet expansion in Eastern Europe: Salami",
+                        "label": "Salami tactics crushed non-communist rivals",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "Soviet expansion in Eastern Europe",
-                        "gloss": "Soviet expansion in Eastern Europe: Salami"
+                        "gloss": "Salami tactics sliced away non-communist rivals piece by piece under Red Army watch."
                       },
                       {
                         "id": "kt1_2_s1_c2_t2",
                         "tier": 5,
-                        "label": "Red Army: Turned liberated countries into",
+                        "label": "Turned liberated states into Soviet satellites",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "Soviet expansion in Eastern Europe",
-                        "gloss": "Red Army: Turned liberated countries into"
+                        "gloss": "Turned liberated countries into loyal Soviet satellite states despite Yalta promises."
                       }
                     ]
                   }
@@ -304,7 +304,7 @@
               {
                 "id": "kt1_2_s2",
                 "tier": 3,
-                "label": "The Czechoslovak Coup Completes the",
+                "label": "The Czechoslovak Coup & Tito’s Split",
                 "dateChip": "Feb 1948",
                 "lessonIndex": 1,
                 "stageIndex": 2,
@@ -315,7 +315,7 @@
                     "id": "kt1_2_s2_c1",
                     "tier": 4,
                     "tag": "Essay",
-                    "label": "Czechoslovakia → Prague Coup",
+                    "label": "1948 Prague Coup → Eastern bloc complete",
                     "lessonIndex": 1,
                     "stageIndex": 2,
                     "searchTerm": "Czechoslovakia",
@@ -324,20 +324,20 @@
                       {
                         "id": "kt1_2_s2_c1_t1",
                         "tier": 5,
-                        "label": "Czechoslovakia: Czechoslovakia",
+                        "label": "Prague fell to a communist coup in Feb 1948",
                         "lessonIndex": 1,
                         "stageIndex": 2,
                         "searchTerm": "The Czechoslovak Coup Completes the Bloc",
-                        "gloss": "Czechoslovakia: Czechoslovakia"
+                        "gloss": "Czechoslovakia, Eastern Europe’s last democracy, fell to a communist coup in February 1948."
                       },
                       {
                         "id": "kt1_2_s2_c1_t2",
                         "tier": 5,
-                        "label": "Prague Coup: Ended democracy across Eastern",
+                        "label": "Ended eastern democracy and alarmed the West",
                         "lessonIndex": 1,
                         "stageIndex": 2,
                         "searchTerm": "The Czechoslovak Coup Completes the Bloc",
-                        "gloss": "Prague Coup: Ended democracy across Eastern"
+                        "gloss": "Ended democracy across Eastern Europe and convinced the West that Stalin aimed to expand further."
                       }
                     ]
                   },
@@ -354,20 +354,20 @@
                       {
                         "id": "kt1_2_s2_c2_t1",
                         "tier": 5,
-                        "label": "satellite states: Seven satellite states",
+                        "label": "Seven satellites formed a Soviet buffer zone",
                         "lessonIndex": 1,
                         "stageIndex": 3,
                         "searchTerm": "Mapping Europe’s Divided Spheres",
-                        "gloss": "satellite states: Seven satellite states"
+                        "gloss": "Seven satellite states formed a solid Soviet buffer along Russia’s western border."
                       },
                       {
                         "id": "kt1_2_s2_c2_t2",
                         "tier": 5,
-                        "label": "buffer zone: To Stalin it was defensive",
+                        "label": "Stalin saw defence while Yugoslavia defied",
                         "lessonIndex": 1,
                         "stageIndex": 3,
                         "searchTerm": "Mapping Europe’s Divided Spheres",
-                        "gloss": "buffer zone: To Stalin it was defensive"
+                        "gloss": "To Stalin it was defensive insurance, yet Tito’s Yugoslavia refused Kremlin orders."
                       }
                     ]
                   },
@@ -384,20 +384,20 @@
                       {
                         "id": "kt1_2_s2_c3_t1",
                         "tier": 5,
-                        "label": "Tito’s Yugoslavia: Tito’s Yugoslavia",
+                        "label": "Tito’s Yugoslavia rejected Kremlin control",
                         "lessonIndex": 1,
                         "stageIndex": 4,
                         "searchTerm": "Tito’s Yugoslavia",
-                        "gloss": "Tito’s Yugoslavia: Tito’s Yugoslavia"
+                        "gloss": "Tito’s Yugoslavia rejected Soviet interference and split from Stalin in June 1948."
                       },
                       {
                         "id": "kt1_2_s2_c3_t2",
                         "tier": 5,
-                        "label": "1948: Proved communism was not completely",
+                        "label": "Proved communism was not united under Moscow",
                         "lessonIndex": 1,
                         "stageIndex": 4,
                         "searchTerm": "1948",
-                        "gloss": "1948: Proved communism was not completely"
+                        "gloss": "Proved communism was not completely united under Moscow, prompting brutal purges elsewhere."
                       }
                     ]
                   }
@@ -409,18 +409,18 @@
             "id": "kt1_3",
             "code": "1.3",
             "tier": 2,
-            "label": "3 US containment and Soviet",
+            "label": "3 US Containment & Soviet Retaliation",
             "dateChip": "1947–1949",
             "lessonIndex": 2,
             "stageIndex": 0,
             "searchTerm": "Containment",
-            "q2Chain": "Kennan’s Long Telegram → The Truman Doctrine & → The Marshall Plan Rebuil",
+            "q2Chain": "Kennan’s Long Telegram → The Truman Doctrine → Marshall Plan & Retaliation",
             "gloss": "US containment and Soviet retaliation, 1947–1949: The Truman Doctrine 1947 and US containment of communism; The Marshall Plan 1947 and Soviet retaliation through Cominform 1947 and Comecon 1949",
             "children": [
               {
                 "id": "kt1_3_s1",
                 "tier": 3,
-                "label": "Kennan’s Long Telegram & Britain’s",
+                "label": "Kennan’s Long Telegram & Truman Doctrine",
                 "dateChip": "Feb 1946–Feb 1947",
                 "lessonIndex": 2,
                 "stageIndex": 0,
@@ -431,7 +431,7 @@
                     "id": "kt1_3_s1_c1",
                     "tier": 4,
                     "tag": "Account",
-                    "label": "George Kennan → Long Telegram",
+                    "label": "Long Telegram & British crisis → Containment",
                     "lessonIndex": 2,
                     "stageIndex": 0,
                     "searchTerm": "US containment",
@@ -440,20 +440,20 @@
                       {
                         "id": "kt1_3_s1_c1_t1",
                         "tier": 5,
-                        "label": "George Kennan: Britain ran out of money to",
+                        "label": "Britain could no longer aid Greece in 1947",
                         "lessonIndex": 2,
                         "stageIndex": 0,
                         "searchTerm": "US containment",
-                        "gloss": "George Kennan: Britain ran out of money to"
+                        "gloss": "Britain ran out of money to stop communist rebels in Greece in February 1947."
                       },
                       {
                         "id": "kt1_3_s1_c1_t2",
                         "tier": 5,
-                        "label": "Long Telegram: Convinced Washington that",
+                        "label": "Kennan urged firmness; USA replaced Britain",
                         "lessonIndex": 2,
                         "stageIndex": 0,
                         "searchTerm": "US containment",
-                        "gloss": "Long Telegram: Convinced Washington that"
+                        "gloss": "Convinced Washington that America had to replace exhausted Britain to block communism."
                       }
                     ]
                   },
@@ -470,20 +470,20 @@
                       {
                         "id": "kt1_3_s1_c2_t1",
                         "tier": 5,
-                        "label": "Truman Doctrine: The Truman Doctrine",
+                        "label": "Truman pledged US aid to free peoples",
                         "lessonIndex": 2,
                         "stageIndex": 1,
                         "searchTerm": "1947",
-                        "gloss": "Truman Doctrine: The Truman Doctrine"
+                        "gloss": "The Truman Doctrine pledged $400m and US support for free peoples resisting communism."
                       },
                       {
                         "id": "kt1_3_s1_c2_t2",
                         "tier": 5,
-                        "label": "1947: Replaced American isolationism with",
+                        "label": "Replaced isolationism with global containment",
                         "lessonIndex": 2,
                         "stageIndex": 1,
                         "searchTerm": "the Truman Doctrine",
-                        "gloss": "1947: Replaced American isolationism with"
+                        "gloss": "Replaced American isolationism with an open global commitment to halt communist spread."
                       }
                     ]
                   }
@@ -492,7 +492,7 @@
               {
                 "id": "kt1_3_s2",
                 "tier": 3,
-                "label": "The Marshall Plan Rebuilds Western",
+                "label": "Marshall Plan & Soviet Retaliation",
                 "dateChip": "Jun 1947–1951",
                 "lessonIndex": 2,
                 "stageIndex": 2,
@@ -503,7 +503,7 @@
                     "id": "kt1_3_s2_c1",
                     "tier": 4,
                     "tag": "Source",
-                    "label": "Marshall Plan → 1947",
+                    "label": "Marshall Plan 1947 → Western recovery",
                     "lessonIndex": 2,
                     "stageIndex": 2,
                     "searchTerm": "1947",
@@ -512,20 +512,20 @@
                       {
                         "id": "kt1_3_s2_c1_t1",
                         "tier": 5,
-                        "label": "Marshall Plan: The Marshall Plan poured $13",
+                        "label": "Marshall Plan sent $13bn to rebuild Europe",
                         "lessonIndex": 2,
                         "stageIndex": 2,
                         "searchTerm": "1947",
-                        "gloss": "Marshall Plan: The Marshall Plan poured $13"
+                        "gloss": "The Marshall Plan poured $13 billion into rebuilding war-torn Western Europe."
                       },
                       {
                         "id": "kt1_3_s2_c1_t2",
                         "tier": 5,
-                        "label": "1947: Revived Western factories and shops",
+                        "label": "Revived economies and undercut communism",
                         "lessonIndex": 2,
                         "stageIndex": 2,
                         "searchTerm": "the Marshall Plan",
-                        "gloss": "1947: Revived Western factories and shops"
+                        "gloss": "Revived Western factories and shops so desperate voters rejected communist parties."
                       }
                     ]
                   },
@@ -542,20 +542,20 @@
                       {
                         "id": "kt1_3_s2_c2_t1",
                         "tier": 5,
-                        "label": "Soviet retaliation: Stalin banned",
+                        "label": "Stalin banned satellites from Marshall Aid",
                         "lessonIndex": 2,
                         "stageIndex": 3,
                         "searchTerm": "Soviet retaliation",
-                        "gloss": "Soviet retaliation: Stalin banned"
+                        "gloss": "Stalin banned satellites from Marshall Aid and created Cominform (1947) and Comecon (1949)."
                       },
                       {
                         "id": "kt1_3_s2_c2_t2",
                         "tier": 5,
-                        "label": "Cominform: Locked Eastern Europe into",
+                        "label": "Locked Eastern bloc to Moscow’s control",
                         "lessonIndex": 2,
                         "stageIndex": 3,
                         "searchTerm": "Cominform",
-                        "gloss": "Cominform: Locked Eastern Europe into"
+                        "gloss": "Locked Eastern Europe into Moscow’s political and economic grip in reply to US aid."
                       }
                     ]
                   },
@@ -572,20 +572,20 @@
                       {
                         "id": "kt1_3_s2_c3_t1",
                         "tier": 5,
-                        "label": "West German recovery: Marshall Aid poured",
+                        "label": "US aid rebuilt West Berlin and western zones",
                         "lessonIndex": 2,
                         "stageIndex": 4,
                         "searchTerm": "Impact on Berlin & Divided Europe",
-                        "gloss": "West German recovery: Marshall Aid poured"
+                        "gloss": "Marshall Aid poured into West Berlin and western zones, deepening Germany’s split."
                       },
                       {
                         "id": "kt1_3_s2_c3_t2",
                         "tier": 5,
-                        "label": "divided Europe: Set the stage for Stalin’s",
+                        "label": "Set the stage for the 1948 Berlin Blockade",
                         "lessonIndex": 2,
                         "stageIndex": 4,
                         "searchTerm": "Impact on Berlin & Divided Europe",
-                        "gloss": "divided Europe: Set the stage for Stalin’s"
+                        "gloss": "Set the stage for Stalin’s desperate attempt to choke West Berlin in June 1948."
                       }
                     ]
                   }
@@ -597,18 +597,18 @@
             "id": "kt1_4",
             "code": "1.4",
             "tier": 2,
-            "label": "4 The Berlin Blockade and Airlift",
+            "label": "4 The Berlin Blockade & Airlift 1948–49",
             "dateChip": "1948–1949",
             "lessonIndex": 3,
             "stageIndex": 0,
             "searchTerm": "Deutschmark",
-            "q2Chain": "Bizonia, the Deutschmark → The Allied Berlin Airlif → Why Stalin Could Not",
+            "q2Chain": "Bizonia & Deutschmark → Allied Berlin Airlift → Two Germanies & NATO",
             "gloss": "The Berlin Blockade and Airlift, 1948–1949: Stalin’s Berlin Blockade June 1948 and the Allied Berlin Airlift 1948–1949; Division of Germany into East and West FRG and GDR and formation of NATO April 1949",
             "children": [
               {
                 "id": "kt1_4_s1",
                 "tier": 3,
-                "label": "Bizonia, the Deutschmark & Stalin’s",
+                "label": "Bizonia, Deutschmark & Stalin’s Blockade",
                 "dateChip": "Jan–Jun 1948",
                 "lessonIndex": 3,
                 "stageIndex": 0,
@@ -619,7 +619,7 @@
                     "id": "kt1_4_s1_c1",
                     "tier": 4,
                     "tag": "Essay",
-                    "label": "Bizonia → Deutschmark",
+                    "label": "Bizonia & Deutschmark → Berlin Blockade",
                     "lessonIndex": 3,
                     "stageIndex": 0,
                     "searchTerm": "Deutschmark",
@@ -628,20 +628,20 @@
                       {
                         "id": "kt1_4_s1_c1_t1",
                         "tier": 5,
-                        "label": "Bizonia: Stalin’s Berlin Blockade cut off",
+                        "label": "Stalin cut road, rail and canal links in 1948",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "Deutschmark",
-                        "gloss": "Bizonia: Stalin’s Berlin Blockade cut off"
+                        "gloss": "Stalin’s Berlin Blockade cut off road, rail, and canal routes into West Berlin in June 1948."
                       },
                       {
                         "id": "kt1_4_s1_c1_t2",
                         "tier": 5,
-                        "label": "Deutschmark: Gambled on starving two",
+                        "label": "Gambled on starving two million Berliners",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "June 1948",
-                        "gloss": "Deutschmark: Gambled on starving two"
+                        "gloss": "Gambled on starving two million West Berliners into surrender without firing a shot."
                       }
                     ]
                   },
@@ -658,20 +658,20 @@
                       {
                         "id": "kt1_4_s1_c2_t1",
                         "tier": 5,
-                        "label": "Allied Berlin Airlift: The Allied Berlin",
+                        "label": "Allied planes flew supplies via air corridors",
                         "lessonIndex": 3,
                         "stageIndex": 1,
                         "searchTerm": "Allied Berlin Airlift",
-                        "gloss": "Allied Berlin Airlift: The Allied Berlin"
+                        "gloss": "The Allied Berlin Airlift flew 2.3 million tons of food and coal across three air corridors."
                       },
                       {
                         "id": "kt1_4_s1_c2_t2",
                         "tier": 5,
-                        "label": "1948–1949: Kept West Berlin alive through",
+                        "label": "Kept West Berlin alive; Stalin blinked first",
                         "lessonIndex": 3,
                         "stageIndex": 1,
                         "searchTerm": "Allied Berlin Airlift",
-                        "gloss": "1948–1949: Kept West Berlin alive through"
+                        "gloss": "Kept West Berlin alive through freezing winter and forced Stalin to blink first."
                       }
                     ]
                   }
@@ -691,7 +691,7 @@
                     "id": "kt1_4_s2_c1",
                     "tier": 4,
                     "tag": "Utility",
-                    "label": "air corridors → B-29 bombers",
+                    "label": "Air corridors & B-29s → Soviet retreat",
                     "lessonIndex": 3,
                     "stageIndex": 2,
                     "searchTerm": "air corridors",
@@ -700,20 +700,20 @@
                       {
                         "id": "kt1_4_s2_c1_t1",
                         "tier": 5,
-                        "label": "air corridors: Air supply shifted the",
+                        "label": "Airlift put war blame on Stalin if he fired",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "Why Stalin Could Not Break the Airlift",
-                        "gloss": "air corridors: Air supply shifted the"
+                        "gloss": "Air supply and US B-29 bombers shifted the burden of starting World War Three onto Stalin."
                       },
                       {
                         "id": "kt1_4_s2_c1_t2",
                         "tier": 5,
-                        "label": "B-29 bombers: Turned West Berlin into a",
+                        "label": "Turned West Berlin into a symbol of defiance",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "Why Stalin Could Not Break the Airlift",
-                        "gloss": "B-29 bombers: Turned West Berlin into a"
+                        "gloss": "Turned West Berlin into a world symbol of Western courage and Soviet failure."
                       }
                     ]
                   },
@@ -730,20 +730,20 @@
                       {
                         "id": "kt1_4_s2_c2_t1",
                         "tier": 5,
-                        "label": "Division of Germany: Germany formally split",
+                        "label": "Germany split into FRG and GDR in 1949",
                         "lessonIndex": 3,
                         "stageIndex": 3,
                         "searchTerm": "FRG",
-                        "gloss": "Division of Germany: Germany formally split"
+                        "gloss": "Germany formally split into the democratic FRG and communist GDR in 1949."
                       },
                       {
                         "id": "kt1_4_s2_c2_t2",
                         "tier": 5,
-                        "label": "East and West: Ended any real hope of a",
+                        "label": "Ended hopes of a united Germany for 40 years",
                         "lessonIndex": 3,
                         "stageIndex": 3,
                         "searchTerm": "GDR",
-                        "gloss": "East and West: Ended any real hope of a"
+                        "gloss": "Ended any real hope of a single reunited Germany for over forty years."
                       }
                     ]
                   },
@@ -760,20 +760,20 @@
                       {
                         "id": "kt1_4_s2_c3_t1",
                         "tier": 5,
-                        "label": "formation of NATO: Fear of Soviet",
+                        "label": "Twelve Western nations formed NATO in 1949",
                         "lessonIndex": 3,
                         "stageIndex": 4,
                         "searchTerm": "April 1949",
-                        "gloss": "formation of NATO: Fear of Soviet"
+                        "gloss": "Fear of Soviet aggression led twelve nations to form NATO in April 1949."
                       },
                       {
                         "id": "kt1_4_s2_c3_t2",
                         "tier": 5,
-                        "label": "April 1949: Turned political and economic",
+                        "label": "Created a permanent Western military pact",
                         "lessonIndex": 3,
                         "stageIndex": 4,
                         "searchTerm": "formation of NATO",
-                        "gloss": "April 1949: Turned political and economic"
+                        "gloss": "Turned political and economic containment into a permanent Western military alliance."
                       }
                     ]
                   }
@@ -800,18 +800,18 @@
             "id": "kt2_1",
             "code": "2.1",
             "tier": 2,
-            "label": "1 The significance of events in Asia",
+            "label": "1 Asia: China & the Korean War 1949–53",
             "dateChip": "1949–1953",
             "lessonIndex": 4,
             "stageIndex": 0,
             "searchTerm": "People’s Republic of China",
-            "q2Chain": "Mao’s 1949 Revolution & → Divided Korea & the → North Korean Invasion &",
+            "q2Chain": "Mao’s 1949 Revolution → Divided Korea → Korean War & 1953 Armistice",
             "gloss": "The significance of events in Asia: China and the Korean War: Mao Zedong’s 1949 Communist Revolution in China and the Sino-Soviet Treaty 1950; The Korean War 1950–1953: North Korean invasion, UN intervention, Chinese entry, and armistice",
             "children": [
               {
                 "id": "kt2_1_s1",
                 "tier": 3,
-                "label": "Mao’s 1949 Revolution & Sino-Soviet",
+                "label": "Mao’s 1949 Revolution & Sino-Soviet Pact",
                 "dateChip": "1949–Feb 1950",
                 "lessonIndex": 4,
                 "stageIndex": 0,
@@ -822,7 +822,7 @@
                     "id": "kt2_1_s1_c1",
                     "tier": 4,
                     "tag": "Source",
-                    "label": "Mao Zedong → 1949 Communist Revolution",
+                    "label": "Mao Zedong 1949 → Sino-Soviet alliance",
                     "lessonIndex": 4,
                     "stageIndex": 0,
                     "searchTerm": "Mao Zedong",
@@ -831,20 +831,20 @@
                       {
                         "id": "kt2_1_s1_c1_t1",
                         "tier": 5,
-                        "label": "Mao Zedong: Mao Zedong’s 1949 Communist",
+                        "label": "Mao’s 1949 victory stunned the USA",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "Mao Zedong",
-                        "gloss": "Mao Zedong: Mao Zedong’s 1949 Communist"
+                        "gloss": "Mao Zedong’s 1949 Communist Revolution in China stunned Washington."
                       },
                       {
                         "id": "kt2_1_s1_c1_t2",
                         "tier": 5,
-                        "label": "1949 Communist Revolution: United the",
+                        "label": "1950 Sino-Soviet pact panicked US planners",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "China",
-                        "gloss": "1949 Communist Revolution: United the"
+                        "gloss": "United China with Moscow in the 1950 treaty and panicked American containment planners."
                       }
                     ]
                   },
@@ -861,20 +861,20 @@
                       {
                         "id": "kt2_1_s1_c2_t1",
                         "tier": 5,
-                        "label": "38th Parallel: Post-war Korea was split at",
+                        "label": "Korea split at 38th Parallel into two zones",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "Divided Korea & the 38th Parallel Flashpoint",
-                        "gloss": "38th Parallel: Post-war Korea was split at"
+                        "gloss": "Post-war Korea was split at the 38th Parallel between rival Soviet and US zones."
                       },
                       {
                         "id": "kt2_1_s1_c2_t2",
                         "tier": 5,
-                        "label": "Kim Il-sung: Created two armed Korean",
+                        "label": "Kim Il-sung and Rhee both sought reunification",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "Divided Korea & the 38th Parallel Flashpoint",
-                        "gloss": "Kim Il-sung: Created two armed Korean"
+                        "gloss": "Created two armed Korean states under Kim Il-sung and Rhee bent on uniting Korea by force."
                       }
                     ]
                   }
@@ -894,7 +894,7 @@
                     "id": "kt2_1_s2_c1",
                     "tier": 4,
                     "tag": "Account",
-                    "label": "Korean War → 1950–1953",
+                    "label": "North invades 1950 → UN Inchon counterattack",
                     "lessonIndex": 4,
                     "stageIndex": 2,
                     "searchTerm": "North Korean invasion",
@@ -903,20 +903,20 @@
                       {
                         "id": "kt2_1_s2_c1_t1",
                         "tier": 5,
-                        "label": "Korean War: North Korea invaded the South",
+                        "label": "North Korea invaded South in June 1950",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "North Korean invasion",
-                        "gloss": "Korean War: North Korea invaded the South"
+                        "gloss": "North Korea invaded the South in June 1950, triggering swift UN intervention during a Soviet boycott."
                       },
                       {
                         "id": "kt2_1_s2_c1_t2",
                         "tier": 5,
-                        "label": "1950–1953: Reversed North Korea’s initial",
+                        "label": "MacArthur’s Inchon landings drove North back",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "UN intervention",
-                        "gloss": "1950–1953: Reversed North Korea’s initial"
+                        "gloss": "Reversed North Korea’s initial sweep within three months and pushed UN troops north."
                       }
                     ]
                   },
@@ -933,20 +933,20 @@
                       {
                         "id": "kt2_1_s2_c2_t1",
                         "tier": 5,
-                        "label": "Chinese entry: MacArthur’s push toward the",
+                        "label": "UN push to Yalu River drew China into war",
                         "lessonIndex": 4,
                         "stageIndex": 3,
                         "searchTerm": "Chinese entry",
-                        "gloss": "Chinese entry: MacArthur’s push toward the"
+                        "gloss": "MacArthur’s push toward the Yalu River provoked massive Chinese entry in October 1950."
                       },
                       {
                         "id": "kt2_1_s2_c2_t2",
                         "tier": 5,
-                        "label": "Yalu River: Shattered hopes of quick",
+                        "label": "Shattered quick victory into bloody stalemate",
                         "lessonIndex": 4,
                         "stageIndex": 3,
                         "searchTerm": "Chinese entry",
-                        "gloss": "Yalu River: Shattered hopes of quick"
+                        "gloss": "Shattered hopes of quick victory and froze the conflict along the 38th Parallel."
                       }
                     ]
                   },
@@ -963,20 +963,20 @@
                       {
                         "id": "kt2_1_s2_c3_t1",
                         "tier": 5,
-                        "label": "Korean War: Stalemate",
+                        "label": "July 1953 armistice left Korea divided",
                         "lessonIndex": 4,
                         "stageIndex": 4,
                         "searchTerm": "armistice",
-                        "gloss": "Korean War: Stalemate"
+                        "gloss": "Stalemate, Stalin’s death, and Eisenhower’s pressure produced the July 1953 Panmunjom armistice."
                       },
                       {
                         "id": "kt2_1_s2_c3_t2",
                         "tier": 5,
-                        "label": "1950–1953: Saved South Korea at colossal",
+                        "label": "Saved South Korea and tripled US arms budgets",
                         "lessonIndex": 4,
                         "stageIndex": 4,
                         "searchTerm": "Korean War",
-                        "gloss": "1950–1953: Saved South Korea at colossal"
+                        "gloss": "Saved South Korea at colossal human cost while tripling US Cold War defence budgets."
                       }
                     ]
                   }
@@ -988,18 +988,18 @@
             "id": "kt2_2",
             "code": "2.2",
             "tier": 2,
-            "label": "2 The Cold War in Asia: French",
+            "label": "2 Cold War in Asia: Indochina & Vietnam",
             "dateChip": "1945–1963",
             "lessonIndex": 5,
             "stageIndex": 0,
             "searchTerm": "French Indochina",
-            "q2Chain": "French Indochina & Domin → Dien Bien Phu & the → Diem’s Dictatorship &",
+            "q2Chain": "French Indochina → Dien Bien Phu & Geneva → Diem, Vietcong & US Advisers",
             "gloss": "The Cold War in Asia: French Indochina and early Vietnam: French defeat at Dien Bien Phu 1954 and the Geneva Accords dividing Vietnam; Rise of the Vietcong and growing US involvement in Vietnam under Eisenhower and Kennedy",
             "children": [
               {
                 "id": "kt2_2_s1",
                 "tier": 3,
-                "label": "French Indochina & Domino Theory & Dien",
+                "label": "French Indochina, Domino Theory & Geneva",
                 "dateChip": "1945–1954",
                 "lessonIndex": 5,
                 "stageIndex": 0,
@@ -1010,7 +1010,7 @@
                     "id": "kt2_2_s1_c1",
                     "tier": 4,
                     "tag": "Utility",
-                    "label": "French Indochina → Ho Chi Minh",
+                    "label": "Domino Theory fear → US funds French war",
                     "lessonIndex": 5,
                     "stageIndex": 0,
                     "searchTerm": "Eisenhower",
@@ -1019,20 +1019,20 @@
                       {
                         "id": "kt2_2_s1_c1_t1",
                         "tier": 5,
-                        "label": "French Indochina: America funded France’s",
+                        "label": "USA funded France’s colonial war in Indochina",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "Eisenhower",
-                        "gloss": "French Indochina: America funded France’s"
+                        "gloss": "America funded France’s colonial war in Indochina out of Domino Theory fear."
                       },
                       {
                         "id": "kt2_2_s1_c1_t2",
                         "tier": 5,
-                        "label": "Ho Chi Minh: Turned a colonial independence",
+                        "label": "Turned anti-colonial struggle into Cold War",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "Eisenhower",
-                        "gloss": "Ho Chi Minh: Turned a colonial independence"
+                        "gloss": "Turned Ho Chi Minh’s independence struggle into a frontline Cold War battle."
                       }
                     ]
                   },
@@ -1049,20 +1049,20 @@
                       {
                         "id": "kt2_2_s1_c2_t1",
                         "tier": 5,
-                        "label": "French defeat: French defeat at Dien Bien",
+                        "label": "French defeat at Dien Bien Phu forced talks",
                         "lessonIndex": 5,
                         "stageIndex": 1,
                         "searchTerm": "1954",
-                        "gloss": "French defeat: French defeat at Dien Bien"
+                        "gloss": "French defeat at Dien Bien Phu in May 1954 forced the Geneva Accords dividing Vietnam."
                       },
                       {
                         "id": "kt2_2_s1_c2_t2",
                         "tier": 5,
-                        "label": "Dien Bien Phu: Ended French rule while",
+                        "label": "Ended French rule; split Vietnam at 17th line",
                         "lessonIndex": 5,
                         "stageIndex": 1,
                         "searchTerm": "Dien Bien Phu",
-                        "gloss": "Dien Bien Phu: Ended French rule while"
+                        "gloss": "Ended French rule while leaving Vietnam split temporarily at the 17th Parallel."
                       }
                     ]
                   }
@@ -1071,7 +1071,7 @@
               {
                 "id": "kt2_2_s2",
                 "tier": 3,
-                "label": "Diem’s Dictatorship & Rise of the",
+                "label": "Diem’s Dictatorship & Rise of the Vietcong",
                 "dateChip": "1955–1960",
                 "lessonIndex": 5,
                 "stageIndex": 2,
@@ -1082,7 +1082,7 @@
                     "id": "kt2_2_s2_c1",
                     "tier": 4,
                     "tag": "Essay",
-                    "label": "Ngo Dinh Diem → cancelled elections",
+                    "label": "Diem cancels 1956 poll → Vietcong uprising",
                     "lessonIndex": 5,
                     "stageIndex": 2,
                     "searchTerm": "Eisenhower",
@@ -1091,20 +1091,20 @@
                       {
                         "id": "kt2_2_s2_c1_t1",
                         "tier": 5,
-                        "label": "Ngo Dinh Diem: South Vietnamese leader Diem",
+                        "label": "Diem cancelled 1956 polls and persecuted foes",
                         "lessonIndex": 5,
                         "stageIndex": 2,
                         "searchTerm": "Eisenhower",
-                        "gloss": "Ngo Dinh Diem: South Vietnamese leader Diem"
+                        "gloss": "South Vietnamese leader Diem cancelled 1956 elections, sparking the Vietcong."
                       },
                       {
                         "id": "kt2_2_s2_c1_t2",
                         "tier": 5,
-                        "label": "cancelled elections: Backed an unpopular",
+                        "label": "Drove Southern peasants to join Vietcong",
                         "lessonIndex": 5,
                         "stageIndex": 2,
                         "searchTerm": "Vietcong",
-                        "gloss": "cancelled elections: Backed an unpopular"
+                        "gloss": "Backed an unpopular Southern ruler while driving ordinary villagers toward communist guerrillas."
                       }
                     ]
                   },
@@ -1112,7 +1112,7 @@
                     "id": "kt2_2_s2_c2",
                     "tier": 4,
                     "tag": "Source",
-                    "label": "Growing US Involvement Under Eisenhower &",
+                    "label": "US Involvement: Eisenhower & Kennedy",
                     "lessonIndex": 5,
                     "stageIndex": 3,
                     "searchTerm": "Growing US involvement in Vietnam",
@@ -1121,20 +1121,20 @@
                       {
                         "id": "kt2_2_s2_c2_t1",
                         "tier": 5,
-                        "label": "growing US involvement in Vietnam: US",
+                        "label": "US advisers grew from 900 to 16,300 by 1963",
                         "lessonIndex": 5,
                         "stageIndex": 3,
                         "searchTerm": "Growing US involvement in Vietnam",
-                        "gloss": "growing US involvement in Vietnam: US"
+                        "gloss": "US advisers jumped from ~900 under Eisenhower to 16,300 under Kennedy by 1963."
                       },
                       {
                         "id": "kt2_2_s2_c2_t2",
                         "tier": 5,
-                        "label": "Eisenhower: Locked America’s global",
+                        "label": "Tied US prestige to Diem’s crumbling regime",
                         "lessonIndex": 5,
                         "stageIndex": 3,
                         "searchTerm": "Eisenhower",
-                        "gloss": "Eisenhower: Locked America’s global"
+                        "gloss": "Locked America’s global prestige into rescuing a crumbling South Vietnamese regime."
                       }
                     ]
                   },
@@ -1151,20 +1151,20 @@
                       {
                         "id": "kt2_2_s2_c3_t1",
                         "tier": 5,
-                        "label": "Vietcong guerrilla warfare: Vietcong",
+                        "label": "Guerrilla tunnels blunted high-tech US arms",
                         "lessonIndex": 5,
                         "stageIndex": 4,
                         "searchTerm": "Vietcong",
-                        "gloss": "Vietcong guerrilla warfare: Vietcong"
+                        "gloss": "Vietcong guerrilla tunnels and local support neutralised high-tech American firepower."
                       },
                       {
                         "id": "kt2_2_s2_c3_t2",
                         "tier": 5,
-                        "label": "tunnels: Exposed how Asian nationalism",
+                        "label": "Exposed limits of US power against nationalism",
                         "lessonIndex": 5,
                         "stageIndex": 4,
                         "searchTerm": "Vietcong",
-                        "gloss": "tunnels: Exposed how Asian nationalism"
+                        "gloss": "Exposed how Vietnamese nationalism frustrated superior American wealth and weapons."
                       }
                     ]
                   }
@@ -1176,18 +1176,18 @@
             "id": "kt2_3",
             "code": "2.3",
             "tier": 2,
-            "label": "3 Military rivalries: the Arms Race",
+            "label": "3 Arms Race, Warsaw Pact & Space Race",
             "dateChip": "1949–1969",
             "lessonIndex": 6,
             "stageIndex": 0,
             "searchTerm": "Arms Race",
-            "q2Chain": "Escalation of the Nuclea → Formation of the Warsaw → ICBMs, Polaris & Mutuall",
+            "q2Chain": "H-Bomb Arms Race → Warsaw Pact 1955 → ICBMs, MAD & Space Race",
             "gloss": "Military rivalries: the Arms Race, Warsaw Pact and Space Race: Formation of the Warsaw Pact 1955 and escalation of the nuclear Arms Race ICBMs and Polaris; The Space Race: Sputnik 1957, Yuri Gagarin 1961, and the Apollo programme",
             "children": [
               {
                 "id": "kt2_3_s1",
                 "tier": 3,
-                "label": "Escalation of the Nuclear Arms Race &",
+                "label": "Nuclear Arms Race & the Warsaw Pact",
                 "dateChip": "1949–1954",
                 "lessonIndex": 6,
                 "stageIndex": 0,
@@ -1198,7 +1198,7 @@
                     "id": "kt2_3_s1_c1",
                     "tier": 4,
                     "tag": "Account",
-                    "label": "nuclear Arms Race → atomic bomb",
+                    "label": "1949 Soviet A-bomb → Thermonuclear H-bombs",
                     "lessonIndex": 6,
                     "stageIndex": 0,
                     "searchTerm": "nuclear Arms Race",
@@ -1207,20 +1207,20 @@
                       {
                         "id": "kt2_3_s1_c1_t1",
                         "tier": 5,
-                        "label": "nuclear Arms Race: Both superpowers raced",
+                        "label": "Both superpowers raced to build H-bombs",
                         "lessonIndex": 6,
                         "stageIndex": 0,
                         "searchTerm": "nuclear Arms Race",
-                        "gloss": "nuclear Arms Race: Both superpowers raced"
+                        "gloss": "Both superpowers raced from atomic bombs to thermonuclear H-bombs by 1953–54."
                       },
                       {
                         "id": "kt2_3_s1_c1_t2",
                         "tier": 5,
-                        "label": "atomic bomb: Created weapons thousands of",
+                        "label": "Created bombs far deadlier than Hiroshima",
                         "lessonIndex": 6,
                         "stageIndex": 0,
                         "searchTerm": "nuclear Arms Race",
-                        "gloss": "atomic bomb: Created weapons thousands of"
+                        "gloss": "Created weapons thousands of times deadlier than Hiroshima within nine years."
                       }
                     ]
                   },
@@ -1237,20 +1237,20 @@
                       {
                         "id": "kt2_3_s1_c2_t1",
                         "tier": 5,
-                        "label": "Formation of the Warsaw Pact: When West",
+                        "label": "West Germany joining NATO triggered 1955 pact",
                         "lessonIndex": 6,
                         "stageIndex": 1,
                         "searchTerm": "Formation of the Warsaw Pact",
-                        "gloss": "Formation of the Warsaw Pact: When West"
+                        "gloss": "When West Germany joined NATO in May 1955, Moscow created the Warsaw Pact."
                       },
                       {
                         "id": "kt2_3_s1_c2_t2",
                         "tier": 5,
-                        "label": "1955: Locked Europe into two rival military",
+                        "label": "Locked Europe into two rival military blocs",
                         "lessonIndex": 6,
                         "stageIndex": 1,
                         "searchTerm": "Formation of the Warsaw Pact",
-                        "gloss": "1955: Locked Europe into two rival military"
+                        "gloss": "Locked Europe into two rival military alliances commanded from Washington and Moscow."
                       }
                     ]
                   }
@@ -1259,7 +1259,7 @@
               {
                 "id": "kt2_3_s2",
                 "tier": 3,
-                "label": "ICBMs, Polaris & Mutually Assured",
+                "label": "ICBMs, Polaris, MAD & the Space Race",
                 "dateChip": "1957–1960s",
                 "lessonIndex": 6,
                 "stageIndex": 2,
@@ -1270,7 +1270,7 @@
                     "id": "kt2_3_s2_c1",
                     "tier": 4,
                     "tag": "Source",
-                    "label": "ICBMs → Polaris",
+                    "label": "ICBMs & Polaris → Mutually Assured Destruction",
                     "lessonIndex": 6,
                     "stageIndex": 2,
                     "searchTerm": "ICBMs",
@@ -1279,20 +1279,20 @@
                       {
                         "id": "kt2_3_s2_c1_t1",
                         "tier": 5,
-                        "label": "ICBMs: ICBMs and Polaris nuclear submarines",
+                        "label": "ICBMs & Polaris cut warning time to minutes",
                         "lessonIndex": 6,
                         "stageIndex": 2,
                         "searchTerm": "ICBMs",
-                        "gloss": "ICBMs: ICBMs and Polaris nuclear submarines"
+                        "gloss": "ICBMs and Polaris nuclear submarines cut warning times from hours to minutes."
                       },
                       {
                         "id": "kt2_3_s2_c1_t2",
                         "tier": 5,
-                        "label": "Polaris: Made any nuclear first strike",
+                        "label": "Made nuclear first strike suicidal under MAD",
                         "lessonIndex": 6,
                         "stageIndex": 2,
                         "searchTerm": "nuclear Arms Race",
-                        "gloss": "Polaris: Made any nuclear first strike"
+                        "gloss": "Made any nuclear first strike suicidal under Mutually Assured Destruction (MAD)."
                       }
                     ]
                   },
@@ -1309,20 +1309,20 @@
                       {
                         "id": "kt2_3_s2_c2_t1",
                         "tier": 5,
-                        "label": "Space Race: Sputnik and Yuri Gagarin handed",
+                        "label": "Sputnik (1957) & Gagarin (1961) won early lead",
                         "lessonIndex": 6,
                         "stageIndex": 3,
                         "searchTerm": "Space Race",
-                        "gloss": "Space Race: Sputnik and Yuri Gagarin handed"
+                        "gloss": "Sputnik (1957) and Yuri Gagarin (1961) handed Moscow stunning early Space Race wins."
                       },
                       {
                         "id": "kt2_3_s2_c2_t2",
                         "tier": 5,
-                        "label": "Sputnik: Proved Soviet rocket power in",
+                        "label": "Proved Soviet rocket power; alarmed the USA",
                         "lessonIndex": 6,
                         "stageIndex": 3,
                         "searchTerm": "1957",
-                        "gloss": "Sputnik: Proved Soviet rocket power in"
+                        "gloss": "Proved Soviet rocket power in orbit and terrified Americans about missile superiority."
                       }
                     ]
                   },
@@ -1339,20 +1339,20 @@
                       {
                         "id": "kt2_3_s2_c3_t1",
                         "tier": 5,
-                        "label": "Apollo programme: To beat Moscow",
+                        "label": "Kennedy launched Apollo to reach Moon by 1969",
                         "lessonIndex": 6,
                         "stageIndex": 4,
                         "searchTerm": "Apollo programme",
-                        "gloss": "Apollo programme: To beat Moscow"
+                        "gloss": "To beat Moscow, Kennedy launched the Apollo programme culminating in the July 1969 Moon landing."
                       },
                       {
                         "id": "kt2_3_s2_c3_t2",
                         "tier": 5,
-                        "label": "1969 Moon landing: Reclaimed American",
+                        "label": "Reclaimed US prestige at vast financial cost",
                         "lessonIndex": 6,
                         "stageIndex": 4,
                         "searchTerm": "Apollo programme",
-                        "gloss": "1969 Moon landing: Reclaimed American"
+                        "gloss": "Reclaimed American technological prestige while costing both sides staggering sums."
                       }
                     ]
                   }
@@ -1364,18 +1364,18 @@
             "id": "kt2_4",
             "code": "2.4",
             "tier": 2,
-            "label": "4 The ‘Thaw’, Hungary and the U-2",
+            "label": "4 ‘Thaw’, Hungary 1956 & U-2 Crisis 1960",
             "dateChip": "1953–1960",
             "lessonIndex": 7,
             "stageIndex": 0,
             "searchTerm": "Khrushchev’s ‘Thaw’",
-            "q2Chain": "Khrushchev’s ‘Thaw’ & → The Hungarian Uprising → Soviet Tanks Crush Hunga",
+            "q2Chain": "Khrushchev’s ‘Thaw’ → Hungarian Uprising 1956 → U-2 Crisis & Paris Collapse",
             "gloss": "The ‘Thaw’, Hungary (1956) and the U-2 Crisis (1960): Khrushchev’s ‘Thaw’ and peaceful coexistence, tested by the Hungarian Uprising 1956; The U-2 Crisis May 1960, Gary Powers, and collapse of the Paris Peace Summit",
             "children": [
               {
                 "id": "kt2_4_s1",
                 "tier": 3,
-                "label": "Khrushchev’s ‘Thaw’ & Peaceful",
+                "label": "Khrushchev’s ‘Thaw’ & Peaceful Coexistence",
                 "dateChip": "1953–Feb 1956",
                 "lessonIndex": 7,
                 "stageIndex": 0,
@@ -1395,20 +1395,20 @@
                       {
                         "id": "kt2_4_s1_c1_t1",
                         "tier": 5,
-                        "label": "Khrushchev’s ‘Thaw’: After Stalin died in",
+                        "label": "Khrushchev denounced Stalin’s terror in 1956",
                         "lessonIndex": 7,
                         "stageIndex": 0,
                         "searchTerm": "Khrushchev’s ‘Thaw’",
-                        "gloss": "Khrushchev’s ‘Thaw’: After Stalin died in"
+                        "gloss": "After Stalin died in 1953, Khrushchev launched de-Stalinisation and peaceful coexistence."
                       },
                       {
                         "id": "kt2_4_s1_c1_t2",
                         "tier": 5,
-                        "label": "peaceful coexistence: Raised hopes across",
+                        "label": "Raised hopes East–West tension might ease",
                         "lessonIndex": 7,
                         "stageIndex": 0,
                         "searchTerm": "peaceful coexistence",
-                        "gloss": "peaceful coexistence: Raised hopes across"
+                        "gloss": "Raised hopes across East and West that Cold War tension might finally ease."
                       }
                     ]
                   },
@@ -1425,20 +1425,20 @@
                       {
                         "id": "kt2_4_s1_c2_t1",
                         "tier": 5,
-                        "label": "Hungarian Uprising: Hungarians toppled",
+                        "label": "Hungarians rose in 1956 and backed Imre Nagy",
                         "lessonIndex": 7,
                         "stageIndex": 1,
                         "searchTerm": "Hungarian Uprising",
-                        "gloss": "Hungarian Uprising: Hungarians toppled"
+                        "gloss": "Hungarians toppled Stalin’s statue in October 1956 and backed reformer Imre Nagy."
                       },
                       {
                         "id": "kt2_4_s1_c2_t2",
                         "tier": 5,
-                        "label": "1956: Turned calls for reform into demands",
+                        "label": "Demanded freedom and Warsaw Pact exit",
                         "lessonIndex": 7,
                         "stageIndex": 1,
                         "searchTerm": "Warsaw Pact",
-                        "gloss": "1956: Turned calls for reform into demands"
+                        "gloss": "Turned calls for reform into demands to leave the Warsaw Pact completely."
                       }
                     ]
                   }
@@ -1447,7 +1447,7 @@
               {
                 "id": "kt2_4_s2",
                 "tier": 3,
-                "label": "Soviet Tanks Crush Hungary & Western",
+                "label": "Hungary Crushed & the 1960 U-2 Crisis",
                 "dateChip": "4 Nov 1956",
                 "lessonIndex": 7,
                 "stageIndex": 2,
@@ -1458,7 +1458,7 @@
                     "id": "kt2_4_s2_c1",
                     "tier": 4,
                     "tag": "Utility",
-                    "label": "Hungarian Uprising → 1956",
+                    "label": "Hungary quits Pact → 200,000 Soviet troops",
                     "lessonIndex": 7,
                     "stageIndex": 2,
                     "searchTerm": "Hungarian Uprising",
@@ -1467,20 +1467,20 @@
                       {
                         "id": "kt2_4_s2_c1_t1",
                         "tier": 5,
-                        "label": "Hungarian Uprising: Leaving the Warsaw Pact",
+                        "label": "Leaving Warsaw Pact crossed Soviet red line",
                         "lessonIndex": 7,
                         "stageIndex": 2,
                         "searchTerm": "Soviet Tanks Crush Hungary & Western Silence",
-                        "gloss": "Hungarian Uprising: Leaving the Warsaw Pact"
+                        "gloss": "Leaving the Warsaw Pact crossed Khrushchev’s red line, prompting 200,000 Soviet troops."
                       },
                       {
                         "id": "kt2_4_s2_c1_t2",
                         "tier": 5,
-                        "label": "1956: Proved Moscow would crush satellite",
+                        "label": "Moscow crushed revolt; West avoided war risk",
                         "lessonIndex": 7,
                         "stageIndex": 2,
                         "searchTerm": "Soviet Tanks Crush Hungary & Western Silence",
-                        "gloss": "1956: Proved Moscow would crush satellite"
+                        "gloss": "Proved Moscow would crush satellite defection while the West avoided military risk."
                       }
                     ]
                   },
@@ -1497,20 +1497,20 @@
                       {
                         "id": "kt2_4_s2_c2_t1",
                         "tier": 5,
-                        "label": "U-2 Crisis: A Soviet missile shot down Gary",
+                        "label": "USSR shot down Gary Powers’ U-2 in May 1960",
                         "lessonIndex": 7,
                         "stageIndex": 3,
                         "searchTerm": "May 1960",
-                        "gloss": "U-2 Crisis: A Soviet missile shot down Gary"
+                        "gloss": "A Soviet missile shot down Gary Powers’ CIA U-2 spy plane on 1 May 1960."
                       },
                       {
                         "id": "kt2_4_s2_c2_t2",
                         "tier": 5,
-                        "label": "May 1960: Caught President Eisenhower lying",
+                        "label": "Exposed Eisenhower’s cover story before talks",
                         "lessonIndex": 7,
                         "stageIndex": 3,
                         "searchTerm": "Gary Powers",
-                        "gloss": "May 1960: Caught President Eisenhower lying"
+                        "gloss": "Caught President Eisenhower lying publicly just two weeks before crucial summit talks."
                       }
                     ]
                   },
@@ -1527,20 +1527,20 @@
                       {
                         "id": "kt2_4_s2_c3_t1",
                         "tier": 5,
-                        "label": "collapse of the Paris Peace Summit",
+                        "label": "Khrushchev stormed out of Paris in May 1960",
                         "lessonIndex": 7,
                         "stageIndex": 4,
                         "searchTerm": "Paris Peace Summit",
-                        "gloss": "collapse of the Paris Peace Summit"
+                        "gloss": "Khrushchev stormed out of the May 1960 Paris Peace Summit when Eisenhower refused to apologise."
                       },
                       {
                         "id": "kt2_4_s2_c3_t2",
                         "tier": 5,
-                        "label": "May 1960: Ended the 1950s Thaw and set up",
+                        "label": "Ended the Thaw; set up Berlin & Cuba crises",
                         "lessonIndex": 7,
                         "stageIndex": 4,
                         "searchTerm": "Paris Peace Summit",
-                        "gloss": "May 1960: Ended the 1950s Thaw and set up"
+                        "gloss": "Ended the 1950s Thaw and set up dangerous Berlin and Cuba showdowns for John F. Kennedy."
                       }
                     ]
                   }
@@ -1567,18 +1567,18 @@
             "id": "kt3_1",
             "code": "3.1",
             "tier": 2,
-            "label": "1 The Berlin Wall",
+            "label": "1 The Berlin Wall & Refugee Crisis 1961",
             "dateChip": "1958–1963",
             "lessonIndex": 8,
             "stageIndex": 0,
             "searchTerm": "Refugee crisis",
-            "q2Chain": "East Germany’s Refugee → Khrushchev’s Ultimatum → Construction of the",
+            "q2Chain": "East German Brain Drain → Khrushchev’s Ultimatum → Berlin Wall & Checkpoint Charlie",
             "gloss": "The Berlin Wall (1961): Refugee crisis, Khrushchev’s ultimatum, and construction of the Berlin Wall August 1961; Kennedy’s response and the impact of the Berlin Wall on East-West relations",
             "children": [
               {
                 "id": "kt3_1_s1",
                 "tier": 3,
-                "label": "East Germany’s Refugee Crisis & Brain",
+                "label": "East Germany’s Refugee Crisis & Brain Drain",
                 "dateChip": "1949–1961",
                 "lessonIndex": 8,
                 "stageIndex": 0,
@@ -1589,7 +1589,7 @@
                     "id": "kt3_1_s1_c1",
                     "tier": 4,
                     "tag": "Source",
-                    "label": "Refugee crisis → brain drain",
+                    "label": "Refugee crisis → East German brain drain",
                     "lessonIndex": 8,
                     "stageIndex": 0,
                     "searchTerm": "Refugee crisis",
@@ -1598,20 +1598,20 @@
                       {
                         "id": "kt3_1_s1_c1_t1",
                         "tier": 5,
-                        "label": "Refugee crisis: Millions of skilled",
+                        "label": "2.7m skilled citizens fled via West Berlin",
                         "lessonIndex": 8,
                         "stageIndex": 0,
                         "searchTerm": "Refugee crisis",
-                        "gloss": "Refugee crisis: Millions of skilled"
+                        "gloss": "Millions of skilled citizens walked across Berlin’s open sector line into the booming West."
                       },
                       {
                         "id": "kt3_1_s1_c1_t2",
                         "tier": 5,
-                        "label": "brain drain: Left East Germany’s communist",
+                        "label": "Drained GDR economy and shamed Soviet rule",
                         "lessonIndex": 8,
                         "stageIndex": 0,
                         "searchTerm": "Refugee crisis",
-                        "gloss": "brain drain: Left East Germany’s communist"
+                        "gloss": "Left East Germany’s communist economy close to collapse and embarrassed Soviet propaganda."
                       }
                     ]
                   },
@@ -1628,20 +1628,20 @@
                       {
                         "id": "kt3_1_s1_c2_t1",
                         "tier": 5,
-                        "label": "Khrushchev’s ultimatum: Khrushchev renewed",
+                        "label": "Khrushchev gave Kennedy a 6-month ultimatum",
                         "lessonIndex": 8,
                         "stageIndex": 1,
                         "searchTerm": "Khrushchev’s ultimatum",
-                        "gloss": "Khrushchev’s ultimatum: Khrushchev renewed"
+                        "gloss": "Khrushchev renewed his six-month Berlin ultimatum to young President Kennedy in Vienna."
                       },
                       {
                         "id": "kt3_1_s1_c2_t2",
                         "tier": 5,
-                        "label": "Vienna Summit: Pushed 30",
+                        "label": "Pushed 30,000 a month to flee before closure",
                         "lessonIndex": 8,
                         "stageIndex": 1,
                         "searchTerm": "Khrushchev’s ultimatum",
-                        "gloss": "Vienna Summit: Pushed 30"
+                        "gloss": "Pushed 30,000 East Germans a month to flee before the border slammed shut."
                       }
                     ]
                   }
@@ -1650,7 +1650,7 @@
               {
                 "id": "kt3_1_s2",
                 "tier": 3,
-                "label": "Construction of the Berlin Wall to",
+                "label": "Construction & Impact of the Berlin Wall",
                 "dateChip": "13 Aug 1961",
                 "lessonIndex": 8,
                 "stageIndex": 2,
@@ -1661,7 +1661,7 @@
                     "id": "kt3_1_s2_c1",
                     "tier": 4,
                     "tag": "Account",
-                    "label": "construction of the Berlin Wall → Operation",
+                    "label": "Aug 1961 wire & concrete → Berlin sealed",
                     "lessonIndex": 8,
                     "stageIndex": 2,
                     "searchTerm": "Berlin Wall",
@@ -1670,20 +1670,20 @@
                       {
                         "id": "kt3_1_s2_c1_t1",
                         "tier": 5,
-                        "label": "construction of the Berlin Wall: Overnight",
+                        "label": "Troops sealed West Berlin on 13 August 1961",
                         "lessonIndex": 8,
                         "stageIndex": 2,
                         "searchTerm": "Berlin Wall",
-                        "gloss": "construction of the Berlin Wall: Overnight"
+                        "gloss": "Overnight on 13 August 1961, troops unrolled barbed wire across every West Berlin border."
                       },
                       {
                         "id": "kt3_1_s2_c1_t2",
                         "tier": 5,
-                        "label": "Operation Rose: Physically trapped East",
+                        "label": "Trapped East Germans behind armed concrete",
                         "lessonIndex": 8,
                         "stageIndex": 2,
                         "searchTerm": "Berlin Wall",
-                        "gloss": "Operation Rose: Physically trapped East"
+                        "gloss": "Physically trapped East Germans behind concrete, watchtowers, and armed guards."
                       }
                     ]
                   },
@@ -1700,20 +1700,20 @@
                       {
                         "id": "kt3_1_s2_c2_t1",
                         "tier": 5,
-                        "label": "Kennedy’s response: Kennedy accepted Soviet",
+                        "label": "Kennedy accepted Wall yet guarded West rights",
                         "lessonIndex": 8,
                         "stageIndex": 3,
                         "searchTerm": "Kennedy’s response",
-                        "gloss": "Kennedy’s response: Kennedy accepted Soviet"
+                        "gloss": "Kennedy accepted Soviet border control while defending Western rights inside West Berlin."
                       },
                       {
                         "id": "kt3_1_s2_c2_t2",
                         "tier": 5,
-                        "label": "Checkpoint Charlie: Avoided nuclear combat",
+                        "label": "US and Soviet tanks faced off in Oct 1961",
                         "lessonIndex": 8,
                         "stageIndex": 3,
                         "searchTerm": "Checkpoint Charlie",
-                        "gloss": "Checkpoint Charlie: Avoided nuclear combat"
+                        "gloss": "Avoided nuclear combat yet brought US and Soviet tanks nose-to-nose in October 1961."
                       }
                     ]
                   },
@@ -1721,7 +1721,7 @@
                     "id": "kt3_1_s2_c3",
                     "tier": 4,
                     "tag": "Source",
-                    "label": "Impact of the Berlin Wall on East–West",
+                    "label": "Impact of the Berlin Wall on East–West Ties",
                     "lessonIndex": 8,
                     "stageIndex": 4,
                     "searchTerm": "Berlin Wall",
@@ -1730,20 +1730,20 @@
                       {
                         "id": "kt3_1_s2_c3_t1",
                         "tier": 5,
-                        "label": "impact of the Berlin Wall on East-West",
+                        "label": "Wall ended refugee crisis yet shamed Moscow",
                         "lessonIndex": 8,
                         "stageIndex": 4,
                         "searchTerm": "Berlin Wall",
-                        "gloss": "impact of the Berlin Wall on East-West"
+                        "gloss": "The Wall stabilised East Germany while handing the West an unforgettable propaganda symbol."
                       },
                       {
                         "id": "kt3_1_s2_c3_t2",
                         "tier": 5,
-                        "label": "Ich bin ein Berliner: Shifted Cold War",
+                        "label": "Shifted Cold War flashpoints toward Cuba",
                         "lessonIndex": 8,
                         "stageIndex": 4,
                         "searchTerm": "Berlin Wall",
-                        "gloss": "Ich bin ein Berliner: Shifted Cold War"
+                        "gloss": "Shifted Cold War confrontation away from Central Europe toward Cuba and global flashpoints."
                       }
                     ]
                   }
@@ -1755,18 +1755,18 @@
             "id": "kt3_2",
             "code": "3.2",
             "tier": 2,
-            "label": "2 Tensions over Cuba and the Cuban",
+            "label": "2 Cuba & the Cuban Missile Crisis 1962",
             "dateChip": "1959–1963",
             "lessonIndex": 9,
             "stageIndex": 0,
             "searchTerm": "Cuban Revolution",
-            "q2Chain": "Fidel Castro’s 1959 → The Failed Bay of Pigs → Secret Soviet Missiles",
+            "q2Chain": "Castro’s 1959 Revolution → Failed Bay of Pigs → Thirteen Days & Nuclear Limits",
             "gloss": "Tensions over Cuba and the Cuban Missile Crisis (1962): Fidel Castro’s 1959 Cuban Revolution and the failed Bay of Pigs invasion 1961; The Cuban Missile Crisis October 1962: thirteen days, naval blockade, and consequences including the Hotline and Test Ban Treaty",
             "children": [
               {
                 "id": "kt3_2_s1",
                 "tier": 3,
-                "label": "Fidel Castro’s 1959 Cuban Revolution &",
+                "label": "Castro’s 1959 Revolution & the Bay of Pigs",
                 "dateChip": "1959–1960",
                 "lessonIndex": 9,
                 "stageIndex": 0,
@@ -1777,7 +1777,7 @@
                     "id": "kt3_2_s1_c1",
                     "tier": 4,
                     "tag": "Utility",
-                    "label": "Fidel Castro’s 1959 Cuban Revolution →",
+                    "label": "Castro’s 1959 revolution → Soviet alignment",
                     "lessonIndex": 9,
                     "stageIndex": 0,
                     "searchTerm": "Fidel Castro’s 1959 Cuban Revolution",
@@ -1786,20 +1786,20 @@
                       {
                         "id": "kt3_2_s1_c1_t1",
                         "tier": 5,
-                        "label": "Fidel Castro’s 1959 Cuban Revolution",
+                        "label": "Castro ousted Batista and seized US firms",
                         "lessonIndex": 9,
                         "stageIndex": 0,
                         "searchTerm": "Fidel Castro’s 1959 Cuban Revolution",
-                        "gloss": "Fidel Castro’s 1959 Cuban Revolution"
+                        "gloss": "Castro overthrew America’s Batista ally in 1959, seized US property, and turned to Moscow."
                       },
                       {
                         "id": "kt3_2_s1_c1_t2",
                         "tier": 5,
-                        "label": "nationalisation: Put a socialist",
+                        "label": "Put a Soviet ally ninety miles from Florida",
                         "lessonIndex": 9,
                         "stageIndex": 0,
                         "searchTerm": "Fidel Castro’s 1959 Cuban Revolution",
-                        "gloss": "nationalisation: Put a socialist"
+                        "gloss": "Put a socialist revolutionary ally of Moscow just ninety miles from Florida."
                       }
                     ]
                   },
@@ -1816,20 +1816,20 @@
                       {
                         "id": "kt3_2_s1_c2_t1",
                         "tier": 5,
-                        "label": "failed Bay of Pigs invasion: In April 1961",
+                        "label": "CIA-backed exiles failed at Bay of Pigs 1961",
                         "lessonIndex": 9,
                         "stageIndex": 1,
                         "searchTerm": "Bay of Pigs",
-                        "gloss": "failed Bay of Pigs invasion: In April 1961"
+                        "gloss": "In April 1961, CIA-backed Cuban exiles landed at the Bay of Pigs and suffered rapid defeat."
                       },
                       {
                         "id": "kt3_2_s1_c2_t2",
                         "tier": 5,
-                        "label": "CIA: Humiliated President Kennedy and",
+                        "label": "Humiliated JFK; Castro sought Soviet nukes",
                         "lessonIndex": 9,
                         "stageIndex": 1,
                         "searchTerm": "Bay of Pigs",
-                        "gloss": "CIA: Humiliated President Kennedy and"
+                        "gloss": "Humiliated President Kennedy and convinced Castro he needed Soviet nuclear protection."
                       }
                     ]
                   }
@@ -1849,7 +1849,7 @@
                     "id": "kt3_2_s2_c1",
                     "tier": 4,
                     "tag": "Essay",
-                    "label": "Cuban Missile Crisis → U-2 reconnaissance",
+                    "label": "U-2 spots Cuban missiles → 13-day crisis",
                     "lessonIndex": 9,
                     "stageIndex": 2,
                     "searchTerm": "Cuban Missile Crisis",
@@ -1858,20 +1858,20 @@
                       {
                         "id": "kt3_2_s2_c1_t1",
                         "tier": 5,
-                        "label": "Cuban Missile Crisis: A US U-2 spy plane",
+                        "label": "U-2 spy plane spotted Soviet sites in Oct 1962",
                         "lessonIndex": 9,
                         "stageIndex": 2,
                         "searchTerm": "Cuban Missile Crisis",
-                        "gloss": "Cuban Missile Crisis: A US U-2 spy plane"
+                        "gloss": "A US U-2 spy plane photographed Soviet nuclear missile sites under construction in Cuba."
                       },
                       {
                         "id": "kt3_2_s2_c1_t2",
                         "tier": 5,
-                        "label": "U-2 reconnaissance: Cut warning time",
+                        "label": "Cut warning to minutes; sparked ExComm talks",
                         "lessonIndex": 9,
                         "stageIndex": 2,
                         "searchTerm": "Cuban Missile Crisis",
-                        "gloss": "U-2 reconnaissance: Cut warning time"
+                        "gloss": "Cut warning time against US cities to minutes and triggered ExComm’s urgent crisis talks."
                       }
                     ]
                   },
@@ -1888,20 +1888,20 @@
                       {
                         "id": "kt3_2_s2_c2_t1",
                         "tier": 5,
-                        "label": "thirteen days: Kennedy imposed a naval",
+                        "label": "US blockade brought ships & B-59 to the brink",
                         "lessonIndex": 9,
                         "stageIndex": 3,
                         "searchTerm": "thirteen days",
-                        "gloss": "thirteen days: Kennedy imposed a naval"
+                        "gloss": "Kennedy imposed a naval blockade, bringing Soviet ships, U-2 flights, and B-59 within minutes of war."
                       },
                       {
                         "id": "kt3_2_s2_c2_t2",
                         "tier": 5,
-                        "label": "naval blockade: Forced both leaders to",
+                        "label": "Forced both leaders to seek a peaceful deal",
                         "lessonIndex": 9,
                         "stageIndex": 3,
                         "searchTerm": "naval blockade",
-                        "gloss": "naval blockade: Forced both leaders to"
+                        "gloss": "Forced both leaders to stare directly into nuclear annihilation and search for a deal."
                       }
                     ]
                   },
@@ -1918,20 +1918,20 @@
                       {
                         "id": "kt3_2_s2_c3_t1",
                         "tier": 5,
-                        "label": "Hotline: Khrushchev withdrew the missiles",
+                        "label": "Missiles pulled for Cuba pledge & Turkey swap",
                         "lessonIndex": 9,
                         "stageIndex": 4,
                         "searchTerm": "Hotline",
-                        "gloss": "Hotline: Khrushchev withdrew the missiles"
+                        "gloss": "Khrushchev withdrew the missiles in exchange for US pledges over Cuba and secret Turkey removals."
                       },
                       {
                         "id": "kt3_2_s2_c3_t2",
                         "tier": 5,
-                        "label": "Test Ban Treaty: Replaced nuclear",
+                        "label": "Created 1963 Hotline & Limited Test Ban Treaty",
                         "lessonIndex": 9,
                         "stageIndex": 4,
                         "searchTerm": "Test Ban Treaty",
-                        "gloss": "Test Ban Treaty: Replaced nuclear"
+                        "gloss": "Replaced nuclear brinkmanship with safer communication links and the first nuclear arms limits."
                       }
                     ]
                   }
@@ -1943,18 +1943,18 @@
             "id": "kt3_3",
             "code": "3.3",
             "tier": 2,
-            "label": "3 Czechoslovakia and the Prague Spring",
+            "label": "3 Czechoslovakia & the Prague Spring 1968",
             "dateChip": "1968",
             "lessonIndex": 10,
             "stageIndex": 0,
             "searchTerm": "Alexander Dubček",
-            "q2Chain": "Economic Failure & Rise → ‘Socialism with a Human → The Warsaw Pact Invasion",
+            "q2Chain": "Dubček’s Rise → Prague Spring Reforms → Invasion & Brezhnev Doctrine",
             "gloss": "Czechoslovakia and the Prague Spring (1968): Alexander Dubček’s Prague Spring reforms ‘socialism with a human face’; The Warsaw Pact invasion August 1968 and the Brezhnev Doctrine",
             "children": [
               {
                 "id": "kt3_3_s1",
                 "tier": 3,
-                "label": "Economic Failure & Rise of Alexander",
+                "label": "Economic Failure & Rise of Alexander Dubček",
                 "dateChip": "1967–Jan 1968",
                 "lessonIndex": 10,
                 "stageIndex": 0,
@@ -1965,7 +1965,7 @@
                     "id": "kt3_3_s1_c1",
                     "tier": 4,
                     "tag": "Account",
-                    "label": "Czechoslovakia → Antonín Novotný",
+                    "label": "Economic slump → Dubček replaces Novotný",
                     "lessonIndex": 10,
                     "stageIndex": 0,
                     "searchTerm": "Alexander Dubček",
@@ -1974,20 +1974,20 @@
                       {
                         "id": "kt3_3_s1_c1_t1",
                         "tier": 5,
-                        "label": "Czechoslovakia: Stagnant wages",
+                        "label": "Stagnant wages and repression toppled Novotný",
                         "lessonIndex": 10,
                         "stageIndex": 0,
                         "searchTerm": "Alexander Dubček",
-                        "gloss": "Czechoslovakia: Stagnant wages"
+                        "gloss": "Stagnant wages, secret-police rule, and student anger toppled hardline Czech leader Novotný."
                       },
                       {
                         "id": "kt3_3_s1_c1_t2",
                         "tier": 5,
-                        "label": "Antonín Novotný: Put reform-minded",
+                        "label": "Reformist Dubček took power in January 1968",
                         "lessonIndex": 10,
                         "stageIndex": 0,
                         "searchTerm": "Prague Spring",
-                        "gloss": "Antonín Novotný: Put reform-minded"
+                        "gloss": "Put reform-minded communist Alexander Dubček in power in January 1968."
                       }
                     ]
                   },
@@ -1995,7 +1995,7 @@
                     "id": "kt3_3_s1_c2",
                     "tier": 4,
                     "tag": "Essay",
-                    "label": "‘Socialism with a Human Face’ & the Prague",
+                    "label": "‘Socialism with a Human Face’ Reforms",
                     "lessonIndex": 10,
                     "stageIndex": 1,
                     "searchTerm": "Prague Spring reforms",
@@ -2004,20 +2004,20 @@
                       {
                         "id": "kt3_3_s1_c2_t1",
                         "tier": 5,
-                        "label": "Alexander Dubček’s Prague Spring reforms",
+                        "label": "Dubček ended censorship inside Warsaw Pact",
                         "lessonIndex": 10,
                         "stageIndex": 1,
                         "searchTerm": "Prague Spring reforms",
-                        "gloss": "Alexander Dubček’s Prague Spring reforms"
+                        "gloss": "Dubček abolished press censorship and promised open debate while staying inside the Warsaw Pact."
                       },
                       {
                         "id": "kt3_3_s1_c2_t2",
                         "tier": 5,
-                        "label": "socialism with a human face: Thrilled",
+                        "label": "Thrilled citizens yet alarmed hardline allies",
                         "lessonIndex": 10,
                         "stageIndex": 1,
                         "searchTerm": "‘socialism with a human face’",
-                        "gloss": "socialism with a human face: Thrilled"
+                        "gloss": "Thrilled ordinary Czechs and Slovaks yet terrified hardline neighbours in Poland and East Germany."
                       }
                     ]
                   }
@@ -2026,7 +2026,7 @@
               {
                 "id": "kt3_3_s2",
                 "tier": 3,
-                "label": "The Warsaw Pact Invasion to Impact of",
+                "label": "Warsaw Pact Invasion & Brezhnev Doctrine",
                 "dateChip": "20–21 Aug 1968",
                 "lessonIndex": 10,
                 "stageIndex": 2,
@@ -2037,7 +2037,7 @@
                     "id": "kt3_3_s2_c1",
                     "tier": 4,
                     "tag": "Source",
-                    "label": "Warsaw Pact invasion → non-violent resistance",
+                    "label": "Warsaw Pact invasion → non-violent defiance",
                     "lessonIndex": 10,
                     "stageIndex": 2,
                     "searchTerm": "Warsaw Pact invasion",
@@ -2046,20 +2046,20 @@
                       {
                         "id": "kt3_3_s2_c1_t1",
                         "tier": 5,
-                        "label": "Warsaw Pact invasion: Brezhnev sent half a",
+                        "label": "500,000 Pact troops invaded on 20 August 1968",
                         "lessonIndex": 10,
                         "stageIndex": 2,
                         "searchTerm": "Warsaw Pact invasion",
-                        "gloss": "Warsaw Pact invasion: Brezhnev sent half a"
+                        "gloss": "Brezhnev sent half a million Warsaw Pact troops across the border overnight on 20 August 1968."
                       },
                       {
                         "id": "kt3_3_s2_c1_t2",
                         "tier": 5,
-                        "label": "non-violent resistance: Crushed Prague’s",
+                        "label": "Crushed reform despite peaceful resistance",
                         "lessonIndex": 10,
                         "stageIndex": 2,
                         "searchTerm": "Warsaw Pact invasion",
-                        "gloss": "non-violent resistance: Crushed Prague’s"
+                        "gloss": "Crushed Prague’s reform movement despite heroic peaceful resistance in the streets."
                       }
                     ]
                   },
@@ -2076,20 +2076,20 @@
                       {
                         "id": "kt3_3_s2_c2_t1",
                         "tier": 5,
-                        "label": "Brezhnev Doctrine: Brezhnev declared",
+                        "label": "Brezhnev claimed right to crush reform states",
                         "lessonIndex": 10,
                         "stageIndex": 3,
                         "searchTerm": "Brezhnev Doctrine",
-                        "gloss": "Brezhnev Doctrine: Brezhnev declared"
+                        "gloss": "Brezhnev declared Moscow’s right to invade any communist country threatening socialist rule."
                       },
                       {
                         "id": "kt3_3_s2_c2_t2",
                         "tier": 5,
-                        "label": "Gustáv Husák: Locked Eastern Europe under",
+                        "label": "Husák’s purges restored strict Kremlin rule",
                         "lessonIndex": 10,
                         "stageIndex": 3,
                         "searchTerm": "Brezhnev Doctrine",
-                        "gloss": "Gustáv Husák: Locked Eastern Europe under"
+                        "gloss": "Locked Eastern Europe under rigid Kremlin oversight and replaced Dubček with compliant Husák."
                       }
                     ]
                   },
@@ -2106,20 +2106,20 @@
                       {
                         "id": "kt3_3_s2_c3_t1",
                         "tier": 5,
-                        "label": "Cold War impact: The West condemned Moscow",
+                        "label": "West protested verbally; took no army action",
                         "lessonIndex": 10,
                         "stageIndex": 4,
                         "searchTerm": "Impact of the Invasion on Global Cold War Relations",
-                        "gloss": "Cold War impact: The West condemned Moscow"
+                        "gloss": "The West condemned Moscow verbally yet took zero military action—splitting communist unity globally."
                       },
                       {
                         "id": "kt3_3_s2_c3_t2",
                         "tier": 5,
-                        "label": "US restraint: Exposed deep splits inside",
+                        "label": "Split world communism; pushed US–USSR détente",
                         "lessonIndex": 10,
                         "stageIndex": 4,
                         "searchTerm": "Impact of the Invasion on Global Cold War Relations",
-                        "gloss": "US restraint: Exposed deep splits inside"
+                        "gloss": "Exposed deep splits inside world communism while pushing Washington and Moscow toward realistic détente."
                       }
                     ]
                   }
@@ -2131,18 +2131,18 @@
             "id": "kt3_4",
             "code": "3.4",
             "tier": 2,
-            "label": "4 Sources of tension, Soviet human",
+            "label": "4 Tension, Human Rights & Détente 1968–72",
             "dateChip": "1968–1972",
             "lessonIndex": 11,
             "stageIndex": 0,
             "searchTerm": "Détente",
-            "q2Chain": "Continuing Sources of → Soviet Human Rights → Reasons for Détente",
+            "q2Chain": "Proxy & Rights Tensions → Reasons for Détente → Ostpolitik & SALT I (1972)",
             "gloss": "Sources of tension, Soviet human rights and Détente (1968–1972): Continuing sources of Cold War tension, Soviet human rights abuses, and dissidents; Reasons for Détente and the Strategic Arms Limitation Talks SALT I, May 1972 under Nixon and Brezhnev",
             "children": [
               {
                 "id": "kt3_4_s1",
                 "tier": 3,
-                "label": "Continuing Sources of Cold War Tension",
+                "label": "Continuing Tensions & Soviet Human Rights",
                 "dateChip": "1968–1971",
                 "lessonIndex": 11,
                 "stageIndex": 0,
@@ -2153,7 +2153,7 @@
                     "id": "kt3_4_s1_c1",
                     "tier": 4,
                     "tag": "Essay",
-                    "label": "Continuing sources of Cold War tension →",
+                    "label": "Proxy wars in Vietnam & Mideast → friction",
                     "lessonIndex": 11,
                     "stageIndex": 0,
                     "searchTerm": "Cold War tension",
@@ -2162,20 +2162,20 @@
                       {
                         "id": "kt3_4_s1_c1_t1",
                         "tier": 5,
-                        "label": "Continuing sources of Cold War tension",
+                        "label": "Vietnam and Middle East kept rivalry fierce",
                         "lessonIndex": 11,
                         "stageIndex": 0,
                         "searchTerm": "Cold War tension",
-                        "gloss": "Continuing sources of Cold War tension"
+                        "gloss": "Even after Cuba and Prague, proxy wars in Vietnam and the Middle East kept tension alive."
                       },
                       {
                         "id": "kt3_4_s1_c1_t2",
                         "tier": 5,
-                        "label": "Vietnam: Showed that ideological and",
+                        "label": "Showed deep rivalry persisted beneath summits",
                         "lessonIndex": 11,
                         "stageIndex": 0,
                         "searchTerm": "Cold War tension",
-                        "gloss": "Vietnam: Showed that ideological and"
+                        "gloss": "Showed that ideological and regional rivalries persisted fiercely beneath summit diplomacy."
                       }
                     ]
                   },
@@ -2192,20 +2192,20 @@
                       {
                         "id": "kt3_4_s1_c2_t1",
                         "tier": 5,
-                        "label": "Soviet human rights abuses: Courageous",
+                        "label": "Dissidents exposed KGB prisons & censorship",
                         "lessonIndex": 11,
                         "stageIndex": 1,
                         "searchTerm": "Soviet human rights abuses",
-                        "gloss": "Soviet human rights abuses: Courageous"
+                        "gloss": "Courageous Soviet dissidents like Sakharov and Solzhenitsyn exposed censorship and KGB arrests."
                       },
                       {
                         "id": "kt3_4_s1_c2_t2",
                         "tier": 5,
-                        "label": "dissidents: Exposed cruelty inside",
+                        "label": "Stirred Western outrage over Soviet abuses",
                         "lessonIndex": 11,
                         "stageIndex": 1,
                         "searchTerm": "dissidents",
-                        "gloss": "dissidents: Exposed cruelty inside"
+                        "gloss": "Exposed cruelty inside Brezhnev’s USSR and stirred fierce criticism among Western citizens."
                       }
                     ]
                   }
@@ -2214,7 +2214,7 @@
               {
                 "id": "kt3_4_s2",
                 "tier": 3,
-                "label": "Reasons for Détente: Economic Strain",
+                "label": "Reasons for Détente, Ostpolitik & SALT I",
                 "dateChip": "1969–Feb 1972",
                 "lessonIndex": 11,
                 "stageIndex": 2,
@@ -2225,7 +2225,7 @@
                     "id": "kt3_4_s2_c1",
                     "tier": 4,
                     "tag": "Utility",
-                    "label": "Reasons for Détente → economic burden",
+                    "label": "Economic strain & China → Détente talks",
                     "lessonIndex": 11,
                     "stageIndex": 2,
                     "searchTerm": "Détente",
@@ -2234,20 +2234,20 @@
                       {
                         "id": "kt3_4_s2_c1_t1",
                         "tier": 5,
-                        "label": "Reasons for Détente: Rising costs",
+                        "label": "Vietnam costs & China visit pushed talks",
                         "lessonIndex": 11,
                         "stageIndex": 2,
                         "searchTerm": "Détente",
-                        "gloss": "Reasons for Détente: Rising costs"
+                        "gloss": "Rising costs, Vietnam exhaustion, and Nixon’s 1972 visit to China forced both sides toward talks."
                       },
                       {
                         "id": "kt3_4_s2_c1_t2",
                         "tier": 5,
-                        "label": "economic burden: Gave both Washington and",
+                        "label": "Gave both sides urgent incentives for détente",
                         "lessonIndex": 11,
                         "stageIndex": 2,
                         "searchTerm": "Richard Nixon",
-                        "gloss": "economic burden: Gave both Washington and"
+                        "gloss": "Gave both Washington and Moscow urgent practical incentives to lower superpower tension."
                       }
                     ]
                   },
@@ -2264,20 +2264,20 @@
                       {
                         "id": "kt3_4_s2_c2_t1",
                         "tier": 5,
-                        "label": "Ostpolitik: West Germany’s Ostpolitik and",
+                        "label": "Brandt’s Ostpolitik accepted eastern borders",
                         "lessonIndex": 11,
                         "stageIndex": 3,
                         "searchTerm": "Ostpolitik",
-                        "gloss": "Ostpolitik: West Germany’s Ostpolitik and"
+                        "gloss": "West Germany’s Ostpolitik and nuclear equality cleared diplomatic roadblocks across Europe."
                       },
                       {
                         "id": "kt3_4_s2_c2_t2",
                         "tier": 5,
-                        "label": "Willy Brandt: Settled Central European",
+                        "label": "Cleared European disputes before arms talks",
                         "lessonIndex": 11,
                         "stageIndex": 3,
                         "searchTerm": "nuclear parity",
-                        "gloss": "Willy Brandt: Settled Central European"
+                        "gloss": "Settled Central European border disputes before superpower nuclear negotiations opened."
                       }
                     ]
                   },
@@ -2294,20 +2294,20 @@
                       {
                         "id": "kt3_4_s2_c3_t1",
                         "tier": 5,
-                        "label": "Strategic Arms Limitation Talks: Nixon and",
+                        "label": "Nixon and Brezhnev signed SALT I in May 1972",
                         "lessonIndex": 11,
                         "stageIndex": 4,
                         "searchTerm": "Nixon and Brezhnev",
-                        "gloss": "Strategic Arms Limitation Talks: Nixon and"
+                        "gloss": "Nixon and Brezhnev signed SALT I in Moscow in May 1972, capping ICBMs and ABM defences."
                       },
                       {
                         "id": "kt3_4_s2_c3_t2",
                         "tier": 5,
-                        "label": "Nixon and Brezhnev: Marked the historic",
+                        "label": "Marked peak cooperation despite MIRV loopholes",
                         "lessonIndex": 11,
                         "stageIndex": 4,
                         "searchTerm": "Strategic Arms Limitation Talks",
-                        "gloss": "Nixon and Brezhnev: Marked the historic"
+                        "gloss": "Marked the historic high point of 1945–1972 Cold War cooperation despite remaining flaws."
                       }
                     ]
                   }

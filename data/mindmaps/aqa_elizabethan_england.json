@@ -33,18 +33,18 @@
             "id": "kt1_1",
             "code": "1.1",
             "tier": 2,
-            "label": "1.1 1. Elizabeth I and her court",
+            "label": "1.1 Elizabeth I & Her Royal Court",
             "dateChip": "c1568–1590s",
             "lessonIndex": 0,
             "stageIndex": 0,
             "searchTerm": "Patronage",
-            "q2Chain": "Elizabeth’s Background → Court Life, Patronage & → William Cecil & Christop",
+            "q2Chain": "Elizabeth’s Background → Court Life & Patronage → Cecil, Walsingham & Dudley",
             "gloss": "1. Elizabeth I and her court: background, character, and patronage: Elizabeth I’s background and character; court life including patronage and royal progresses; Key ministers: William Cecil Lord Burghley, Sir Francis Walsingham, Robert Dudley Earl of Leicester, and Sir Christopher Hatton",
             "children": [
               {
                 "id": "kt1_1_l1_s1",
                 "tier": 3,
-                "label": "Elizabeth’s Background & Character &",
+                "label": "Elizabeth’s Background, Patronage & Progresses",
                 "dateChip": "1533–1568",
                 "lessonIndex": 0,
                 "stageIndex": 0,
@@ -64,20 +64,20 @@
                       {
                         "id": "kt1_1_l1_s1_c1_t1",
                         "tier": 5,
-                        "label": "Elizabeth I: Tower imprisonment in 1554",
+                        "label": "1554 Tower captivity taught Elizabeth caution",
                         "lessonIndex": 0,
                         "stageIndex": 0,
                         "searchTerm": "Elizabeth I",
-                        "gloss": "Elizabeth I: Tower imprisonment in 1554"
+                        "gloss": "Tower imprisonment in 1554 taught Elizabeth I caution, poise, and political steel."
                       },
                       {
                         "id": "kt1_1_l1_s1_c1_t2",
                         "tier": 5,
-                        "label": "background: Turned dangerous childhood",
+                        "label": "Dangerous youth forged independent rule",
                         "lessonIndex": 0,
                         "stageIndex": 0,
                         "searchTerm": "background",
-                        "gloss": "background: Turned dangerous childhood"
+                        "gloss": "Dangerous childhood survival bred sharp political caution, personal charm, and fierce independence."
                       }
                     ]
                   },
@@ -94,20 +94,20 @@
                       {
                         "id": "kt1_1_l1_s1_c2_t1",
                         "tier": 5,
-                        "label": "court life: Patronage turned greedy nobles",
+                        "label": "Patronage turned nobles into loyal servants",
                         "lessonIndex": 0,
                         "stageIndex": 1,
                         "searchTerm": "court life",
-                        "gloss": "court life: Patronage turned greedy nobles"
+                        "gloss": "Patronage of offices, titles, and monopolies turned greedy nobles into loyal servants."
                       },
                       {
                         "id": "kt1_1_l1_s1_c2_t2",
                         "tier": 5,
-                        "label": "patronage: Bound ambitious landowners",
+                        "label": "Progresses bound landowners to royal favour",
                         "lessonIndex": 0,
                         "stageIndex": 1,
                         "searchTerm": "patronage",
-                        "gloss": "patronage: Bound ambitious landowners"
+                        "gloss": "Summer royal progresses bound ambitious landowners across English counties to the Queen’s goodwill."
                       }
                     ]
                   }
@@ -116,7 +116,7 @@
               {
                 "id": "kt1_1_l1_s2",
                 "tier": 3,
-                "label": "William Cecil & Christopher Hatton to",
+                "label": "Cecil, Hatton, Walsingham & Robert Dudley",
                 "dateChip": "1558–1598",
                 "lessonIndex": 0,
                 "stageIndex": 2,
@@ -136,20 +136,20 @@
                       {
                         "id": "kt1_1_l1_s2_c1_t1",
                         "tier": 5,
-                        "label": "William Cecil: Forty years of steady",
+                        "label": "William Cecil served 40 yrs as steady minister",
                         "lessonIndex": 0,
                         "stageIndex": 2,
                         "searchTerm": "key ministers",
-                        "gloss": "William Cecil: Forty years of steady"
+                        "gloss": "Forty years of steady administration from Lord Burghley anchored Elizabeth’s throne."
                       },
                       {
                         "id": "kt1_1_l1_s2_c1_t2",
                         "tier": 5,
-                        "label": "Lord Burghley: Gave Elizabeth reliable",
+                        "label": "Burghley kept Crown finances & MPs disciplined",
                         "lessonIndex": 0,
                         "stageIndex": 2,
                         "searchTerm": "William Cecil",
-                        "gloss": "Lord Burghley: Gave Elizabeth reliable"
+                        "gloss": "Burghley gave Elizabeth reliable financial discipline, loyal Parliament management, and legal skill."
                       }
                     ]
                   },
@@ -166,20 +166,20 @@
                       {
                         "id": "kt1_1_l1_s2_c2_t1",
                         "tier": 5,
-                        "label": "Sir Francis Walsingham: Walsingham’s",
+                        "label": "Walsingham’s spy ring cracked Catholic plots",
                         "lessonIndex": 0,
                         "stageIndex": 3,
                         "searchTerm": "Sir Francis Walsingham",
-                        "gloss": "Sir Francis Walsingham: Walsingham’s"
+                        "gloss": "Sir Francis Walsingham’s European spy network kept Catholic plots one step behind the Crown."
                       },
                       {
                         "id": "kt1_1_l1_s2_c2_t2",
                         "tier": 5,
-                        "label": "Robert Dudley: Protected Elizabeth’s life",
+                        "label": "Robert Dudley pressed militant Protestantism",
                         "lessonIndex": 0,
                         "stageIndex": 3,
                         "searchTerm": "Robert Dudley",
-                        "gloss": "Robert Dudley: Protected Elizabeth’s life"
+                        "gloss": "Dudley backed Protestant action abroad while Walsingham’s intelligence protected Elizabeth’s life."
                       }
                     ]
                   },
@@ -196,20 +196,20 @@
                       {
                         "id": "kt1_1_l1_s2_c3_t1",
                         "tier": 5,
-                        "label": "balanced ministers: Keeping Burghley and",
+                        "label": "Pitting Burghley vs Dudley stopped domination",
                         "lessonIndex": 0,
                         "stageIndex": 4,
                         "searchTerm": "Controlled Balance Among Ministers",
-                        "gloss": "balanced ministers: Keeping Burghley and"
+                        "gloss": "Keeping Burghley and Leicester at odds stopped ministers from dictating royal policy."
                       },
                       {
                         "id": "kt1_1_l1_s2_c3_t2",
                         "tier": 5,
-                        "label": "policy control: Prevented any single",
+                        "label": "Elizabeth kept final casting vote on policy",
                         "lessonIndex": 0,
                         "stageIndex": 4,
                         "searchTerm": "Controlled Balance Among Ministers",
-                        "gloss": "policy control: Prevented any single"
+                        "gloss": "Balancing rival factions kept final decisions on religion, marriage, and war in Elizabeth’s hands."
                       }
                     ]
                   }
@@ -221,18 +221,18 @@
             "id": "kt1_2",
             "code": "1.2",
             "tier": 2,
-            "label": "1.2 2. The Privy Council, Parliament",
+            "label": "1.2 Privy Council, Parliament & JPs",
             "dateChip": "c1568–1601",
             "lessonIndex": 1,
             "stageIndex": 0,
             "searchTerm": "Royal prerogative",
-            "q2Chain": "The Privy Council’s → Elizabeth & Parliament → Clashes Over Freedom of",
+            "q2Chain": "The Privy Council’s Role → Elizabeth & Parliament → Clashes Over Free Speech",
             "gloss": "2. The Privy Council, Parliament, and local government: Relations between Elizabeth I, the Privy Council, and Parliament monopolies, taxation, freedom of speech; Role of Lords Lieutenant and Justices of the Peace JPs in local government",
             "children": [
               {
                 "id": "kt1_2_l2_s1",
                 "tier": 3,
-                "label": "The Privy Council’s Role & Daily",
+                "label": "Privy Council’s Daily Role & Royal Subsidies",
                 "dateChip": "1558–1603",
                 "lessonIndex": 1,
                 "stageIndex": 0,
@@ -252,20 +252,20 @@
                       {
                         "id": "kt1_2_l2_s1_c1_t1",
                         "tier": 5,
-                        "label": "Privy Council: A small",
+                        "label": "Trimmed Privy Council met almost every day",
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "searchTerm": "Privy Council",
-                        "gloss": "Privy Council: A small"
+                        "gloss": "A small, sharp Privy Council of 12–19 advisers met almost daily to run domestic and foreign affairs."
                       },
                       {
                         "id": "kt1_2_l2_s1_c1_t2",
                         "tier": 5,
-                        "label": "daily government: Coordinated national",
+                        "label": "Council coordinated defence, tax & religion",
                         "lessonIndex": 1,
                         "stageIndex": 0,
                         "searchTerm": "royal prerogative",
-                        "gloss": "daily government: Coordinated national"
+                        "gloss": "The Privy Council directed defence, tax collection, and religion under Elizabeth’s sovereign authority."
                       }
                     ]
                   },
@@ -282,20 +282,20 @@
                       {
                         "id": "kt1_2_l2_s1_c2_t1",
                         "tier": 5,
-                        "label": "Parliament: Elizabeth summoned Parliament",
+                        "label": "Elizabeth summoned just 13 sessions for tax",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "Parliament",
-                        "gloss": "Parliament: Elizabeth summoned Parliament"
+                        "gloss": "Elizabeth summoned Parliament only when extraordinary war subsidies and new laws were needed."
                       },
                       {
                         "id": "kt1_2_l2_s1_c2_t2",
                         "tier": 5,
-                        "label": "taxation: Forced the Crown to bargain with",
+                        "label": "Crown bargained with MPs during foreign wars",
                         "lessonIndex": 1,
                         "stageIndex": 1,
                         "searchTerm": "taxation",
-                        "gloss": "taxation: Forced the Crown to bargain with"
+                        "gloss": "War crises forced the Crown to bargain with gentry MPs whenever ordinary royal income fell short."
                       }
                     ]
                   }
@@ -304,7 +304,7 @@
               {
                 "id": "kt1_2_l2_s2",
                 "tier": 3,
-                "label": "Clashes Over Freedom of Speech & Royal",
+                "label": "Free Speech, Monopolies & Local Government",
                 "dateChip": "1566–1593",
                 "lessonIndex": 1,
                 "stageIndex": 2,
@@ -324,20 +324,20 @@
                       {
                         "id": "kt1_2_l2_s2_c1_t1",
                         "tier": 5,
-                        "label": "freedom of speech: MPs like Peter Wentworth",
+                        "label": "Peter Wentworth demanded Commons free speech",
                         "lessonIndex": 1,
                         "stageIndex": 2,
                         "searchTerm": "freedom of speech",
-                        "gloss": "freedom of speech: MPs like Peter Wentworth"
+                        "gloss": "Puritan MP Peter Wentworth demanded freedom of speech to debate succession and Church reform."
                       },
                       {
                         "id": "kt1_2_l2_s2_c1_t2",
                         "tier": 5,
-                        "label": "Peter Wentworth: Exposed sharp limits on",
+                        "label": "Tower jailings showed strict royal limits",
                         "lessonIndex": 1,
                         "stageIndex": 2,
                         "searchTerm": "Peter Wentworth",
-                        "gloss": "Peter Wentworth: Exposed sharp limits on"
+                        "gloss": "Imprisoning Wentworth in the Tower exposed sharp limits whenever MPs touched forbidden royal topics."
                       }
                     ]
                   },
@@ -345,7 +345,7 @@
                     "id": "kt1_2_l2_s2_c2",
                     "tier": 4,
                     "tag": "Q1 Interpret",
-                    "label": "The Monopolies Crisis & Parliament’s Growing",
+                    "label": "1601 Monopolies Crisis & Commons Pressure",
                     "lessonIndex": 1,
                     "stageIndex": 3,
                     "searchTerm": "monopolies",
@@ -354,20 +354,20 @@
                       {
                         "id": "kt1_2_l2_s2_c2_t1",
                         "tier": 5,
-                        "label": "monopolies: Angry 1601 Commons protests",
+                        "label": "1601 MPs protested pricey salt & starch grants",
                         "lessonIndex": 1,
                         "stageIndex": 3,
                         "searchTerm": "monopolies",
-                        "gloss": "monopolies: Angry 1601 Commons protests"
+                        "gloss": "Angry 1601 Commons protests over pricey monopolies on salt and starch forced Elizabeth to retreat."
                       },
                       {
                         "id": "kt1_2_l2_s2_c2_t2",
                         "tier": 5,
-                        "label": "inflation: Proved MPs could force even an",
+                        "label": "Commons forced cancellation of abusive patents",
                         "lessonIndex": 1,
                         "stageIndex": 3,
                         "searchTerm": "monopolies",
-                        "gloss": "inflation: Proved MPs could force even an"
+                        "gloss": "Proved MPs could force even an ageing Tudor queen to cancel unpopular grants when war taxes were needed."
                       }
                     ]
                   },
@@ -375,7 +375,7 @@
                     "id": "kt1_2_l2_s2_c3",
                     "tier": 4,
                     "tag": "Q2 Importance",
-                    "label": "Local Government: Lords Lieutenant & Justices",
+                    "label": "Local Government: Lords Lieutenant & JPs",
                     "lessonIndex": 1,
                     "stageIndex": 4,
                     "searchTerm": "local government",
@@ -384,20 +384,20 @@
                       {
                         "id": "kt1_2_l2_s2_c3_t1",
                         "tier": 5,
-                        "label": "Lords Lieutenant: Unpaid gentry JPs and",
+                        "label": "Lords Lieutenant led shire militias & beacons",
                         "lessonIndex": 1,
                         "stageIndex": 4,
                         "searchTerm": "local government",
-                        "gloss": "Lords Lieutenant: Unpaid gentry JPs and"
+                        "gloss": "Noble Lords Lieutenant commanded county militias and warning beacons during invasion scares."
                       },
                       {
                         "id": "kt1_2_l2_s2_c3_t2",
                         "tier": 5,
-                        "label": "Justices of the Peace: Linked Privy Council",
+                        "label": "Unpaid gentry JPs enforced laws locally",
                         "lessonIndex": 1,
                         "stageIndex": 4,
                         "searchTerm": "Lord Lieutenant",
-                        "gloss": "Justices of the Peace: Linked Privy Council"
+                        "gloss": "Unpaid Justices of the Peace linked Privy Council commands to villages without standing royal troops."
                       }
                     ]
                   }
@@ -409,18 +409,18 @@
             "id": "kt1_3",
             "code": "1.3",
             "tier": 2,
-            "label": "1.3 3. The difficulties of a female",
+            "label": "1.3 Female Ruler: Marriage & Succession",
             "dateChip": "c1558–1592",
             "lessonIndex": 2,
             "stageIndex": 0,
             "searchTerm": "Female ruler",
-            "q2Chain": "The Difficulties of a → Early Suitors: Philip → The French Courtship",
+            "q2Chain": "Difficulties of a Female Ruler → Early Suitors: Philip & Dudley → French Courtship: Anjou",
             "gloss": "3. The difficulties of a female ruler: marriage and succession: Marriage suitors Philip II, Robert Dudley, Duke of Anjou and the succession crisis; Strength of Elizabeth’s authority at the end of her reign, including Essex’s Rebellion 1601",
             "children": [
               {
                 "id": "kt1_3_l3_s1",
                 "tier": 3,
-                "label": "The Difficulties of a Female Ruler &",
+                "label": "Female Ruler Challenges & Early Suitors",
                 "dateChip": "1558–1566",
                 "lessonIndex": 2,
                 "stageIndex": 0,
@@ -440,20 +440,20 @@
                       {
                         "id": "kt1_3_l3_s1_c1_t1",
                         "tier": 5,
-                        "label": "difficulties of a female ruler: When",
+                        "label": "1562 smallpox scare sparked succession panic",
                         "lessonIndex": 2,
                         "stageIndex": 0,
                         "searchTerm": "succession crisis",
-                        "gloss": "difficulties of a female ruler: When"
+                        "gloss": "When smallpox nearly killed Elizabeth in 1562, fear of civil war over the succession gripped England."
                       },
                       {
                         "id": "kt1_3_l3_s1_c1_t2",
                         "tier": 5,
-                        "label": "succession crisis: Convinced nobles and MPs",
+                        "label": "Unmarried rule risked Mary Stuart takeover",
                         "lessonIndex": 2,
                         "stageIndex": 0,
                         "searchTerm": "succession crisis",
-                        "gloss": "succession crisis: Convinced nobles and MPs"
+                        "gloss": "Nobles and MPs feared an unmarried queen risked a Catholic takeover by Mary, Queen of Scots."
                       }
                     ]
                   },
@@ -461,7 +461,7 @@
                     "id": "kt1_3_l3_s1_c2",
                     "tier": 4,
                     "tag": "Q4 Site Study",
-                    "label": "Early Suitors: Philip II of Spain & Robert",
+                    "label": "Early Suitors: Philip II & Robert Dudley",
                     "lessonIndex": 2,
                     "stageIndex": 1,
                     "searchTerm": "suitors",
@@ -470,20 +470,20 @@
                       {
                         "id": "kt1_3_l3_s1_c2_t1",
                         "tier": 5,
-                        "label": "suitors: Marrying Catholic Philip II risked",
+                        "label": "Stalled Philip II without Spanish control",
                         "lessonIndex": 2,
                         "stageIndex": 1,
                         "searchTerm": "suitors",
-                        "gloss": "suitors: Marrying Catholic Philip II risked"
+                        "gloss": "Elizabeth politely stalled Philip II to keep Spain friendly without surrendering England to foreign rule."
                       },
                       {
                         "id": "kt1_3_l3_s1_c2_t2",
                         "tier": 5,
-                        "label": "Philip II: Showed that every available",
+                        "label": "Rejected Dudley to avoid fierce noble rivalry",
                         "lessonIndex": 2,
                         "stageIndex": 1,
                         "searchTerm": "Philip II",
-                        "gloss": "Philip II: Showed that every available"
+                        "gloss": "Marrying Robert Dudley risked noble rebellion after his wife’s suspicious 1560 death."
                       }
                     ]
                   }
@@ -492,7 +492,7 @@
               {
                 "id": "kt1_3_l3_s2",
                 "tier": 3,
-                "label": "The French Courtship: Francis, Duke of",
+                "label": "French Courtship (Anjou) & Virgin Queen Image",
                 "dateChip": "1578–1581",
                 "lessonIndex": 2,
                 "stageIndex": 2,
@@ -512,20 +512,20 @@
                       {
                         "id": "kt1_3_l3_s2_c1_t1",
                         "tier": 5,
-                        "label": "Duke of Anjou: Courtship with Catholic Duke",
+                        "label": "1578–81 Anjou courtship deterred Spain",
                         "lessonIndex": 2,
                         "stageIndex": 2,
                         "searchTerm": "Francis, Duke of Anjou",
-                        "gloss": "Duke of Anjou: Courtship with Catholic Duke"
+                        "gloss": "Courtship with Catholic Francis, Duke of Anjou helped deter Spain despite Protestant outrage."
                       },
                       {
                         "id": "kt1_3_l3_s2_c1_t2",
                         "tier": 5,
-                        "label": "French alliance: Used marriage diplomacy",
+                        "label": "Stubbs’s protests ended final marriage talks",
                         "lessonIndex": 2,
                         "stageIndex": 2,
                         "searchTerm": "Francis, Duke of Anjou",
-                        "gloss": "French alliance: Used marriage diplomacy"
+                        "gloss": "Protests from John Stubbs and half her Council led Elizabeth to drop marriage and rule single."
                       }
                     ]
                   },
@@ -542,20 +542,20 @@
                       {
                         "id": "kt1_3_l3_s2_c2_t1",
                         "tier": 5,
-                        "label": "Virgin Queen: Elizabeth turned her",
+                        "label": "Portraits & Accession tilts built Virgin Queen",
                         "lessonIndex": 2,
                         "stageIndex": 3,
                         "searchTerm": "Virgin Queen",
-                        "gloss": "Virgin Queen: Elizabeth turned her"
+                        "gloss": "Elizabeth turned her unmarried state into the iconic ‘Virgin Queen’ married symbolically to England."
                       },
                       {
                         "id": "kt1_3_l3_s2_c2_t2",
                         "tier": 5,
-                        "label": "royal propaganda: Transformed potential",
+                        "label": "Turned female rule into mystical royal majesty",
                         "lessonIndex": 2,
                         "stageIndex": 3,
                         "searchTerm": "royal propaganda",
-                        "gloss": "royal propaganda: Transformed potential"
+                        "gloss": "Propaganda transformed perceived female weakness into semi-divine majesty on coins and portraits."
                       }
                     ]
                   },
@@ -563,7 +563,7 @@
                     "id": "kt1_3_l3_s2_c3",
                     "tier": 4,
                     "tag": "Q3 Account",
-                    "label": "Turning Marriage Diplomacy into Foreign",
+                    "label": "Marriage Diplomacy as Foreign Shield",
                     "lessonIndex": 2,
                     "stageIndex": 4,
                     "searchTerm": "marriage diplomacy",
@@ -572,20 +572,20 @@
                       {
                         "id": "kt1_3_l3_s2_c3_t1",
                         "tier": 5,
-                        "label": "marriage diplomacy: Twenty years of endless",
+                        "label": "20-year marriage talks kept rivals divided",
                         "lessonIndex": 2,
                         "stageIndex": 4,
                         "searchTerm": "Turning Marriage Diplomacy into Foreign Leverage",
-                        "gloss": "marriage diplomacy: Twenty years of endless"
+                        "gloss": "Twenty years of endless marriage talks kept France and Spain off balance without losing independence."
                       },
                       {
                         "id": "kt1_3_l3_s2_c3_t2",
                         "tier": 5,
-                        "label": "foreign alliances: Demonstrated how",
+                        "label": "Shielded English sovereignty until 1603",
                         "lessonIndex": 2,
                         "stageIndex": 4,
                         "searchTerm": "Turning Marriage Diplomacy into Foreign Leverage",
-                        "gloss": "foreign alliances: Demonstrated how"
+                        "gloss": "Flexible marriage diplomacy prevented Catholic powers uniting against Protestant England."
                       }
                     ]
                   }
@@ -597,18 +597,18 @@
             "id": "kt1_4",
             "code": "1.4",
             "tier": 2,
-            "label": "1.4 4. Factional rivalry and the late",
+            "label": "1.4 Factional Rivalry & Late Court",
             "dateChip": "1590–1603",
             "lessonIndex": 3,
             "stageIndex": 0,
             "searchTerm": "Factional rivalry",
-            "q2Chain": "Declining Prestige & → Factional Rivalry: Rober → Disaster in Ireland &",
+            "q2Chain": "Declining 1590s Prestige → Factional Rivalry: Cecil vs Essex → Disaster in Ireland & 1601",
             "gloss": "4. Factional rivalry and the late Elizabethan court: Rivalry between Robert Cecil and Robert Devereux Earl of Essex in the 1590s; Declining prestige, monopolies crisis, and the 1601 Golden Speech",
             "children": [
               {
                 "id": "kt1_4_l4_s1",
                 "tier": 3,
-                "label": "Declining Prestige & Loss of the Old",
+                "label": "1590s Declining Prestige & Cecil–Essex Rivalry",
                 "dateChip": "1588–1598",
                 "lessonIndex": 3,
                 "stageIndex": 0,
@@ -628,20 +628,20 @@
                       {
                         "id": "kt1_4_l4_s1_c1_t1",
                         "tier": 5,
-                        "label": "1590s: Four bad harvests",
+                        "label": "Four bad harvests & deaths darkened 1590s",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "declining prestige",
-                        "gloss": "1590s: Four bad harvests"
+                        "gloss": "Four failed harvests, war taxes, inflation, and old ministers’ deaths darkened the 1590s."
                       },
                       {
                         "id": "kt1_4_l4_s1_c1_t2",
                         "tier": 5,
-                        "label": "declining prestige: Left an ageing queen",
+                        "label": "Younger rivals fought over shrinking patronage",
                         "lessonIndex": 3,
                         "stageIndex": 0,
                         "searchTerm": "declining prestige",
-                        "gloss": "declining prestige: Left an ageing queen"
+                        "gloss": "An ageing queen faced sharper, hungrier young rivals competing for dwindling Crown wealth."
                       }
                     ]
                   },
@@ -649,7 +649,7 @@
                     "id": "kt1_4_l4_s1_c2",
                     "tier": 4,
                     "tag": "Q1 Interpret",
-                    "label": "Factional Rivalry: Robert Cecil vs Earl of",
+                    "label": "Factional Rivalry: Robert Cecil vs Essex",
                     "lessonIndex": 3,
                     "stageIndex": 1,
                     "searchTerm": "Robert Cecil",
@@ -658,20 +658,20 @@
                       {
                         "id": "kt1_4_l4_s1_c2_t1",
                         "tier": 5,
-                        "label": "factional rivalry: While Robert Cecil",
+                        "label": "Robert Cecil controlled royal paperwork",
                         "lessonIndex": 3,
                         "stageIndex": 1,
                         "searchTerm": "Robert Cecil",
-                        "gloss": "factional rivalry: While Robert Cecil"
+                        "gloss": "While Robert Cecil mastered quiet court administration, fiery Earl of Essex chased military glory."
                       },
                       {
                         "id": "kt1_4_l4_s1_c2_t2",
                         "tier": 5,
-                        "label": "Robert Cecil: Broke Elizabeth’s old balance",
+                        "label": "Essex refused to share power with Cecils",
                         "lessonIndex": 3,
                         "stageIndex": 1,
                         "searchTerm": "Robert Devereux",
-                        "gloss": "Robert Cecil: Broke Elizabeth’s old balance"
+                        "gloss": "Factional rivalry broke Elizabeth’s old Council balance as Essex turned reckless against Cecil."
                       }
                     ]
                   }
@@ -680,7 +680,7 @@
               {
                 "id": "kt1_4_l4_s2",
                 "tier": 3,
-                "label": "Disaster in Ireland & Loss of Sweet",
+                "label": "Ireland Failure, Essex’s Rising & Golden Speech",
                 "dateChip": "1599–1600",
                 "lessonIndex": 3,
                 "stageIndex": 2,
@@ -700,20 +700,20 @@
                       {
                         "id": "kt1_4_l4_s2_c1_t1",
                         "tier": 5,
-                        "label": "Ireland expedition: Disobeying orders in",
+                        "label": "1599 Irish truce & lost wine monopoly",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "Disaster in Ireland & Loss of Sweet Wines Monopoly",
-                        "gloss": "Ireland expedition: Disobeying orders in"
+                        "gloss": "Making an unauthorised truce with O’Neill in Ireland cost Essex his vital sweet wines monopoly."
                       },
                       {
                         "id": "kt1_4_l4_s2_c1_t2",
                         "tier": 5,
-                        "label": "1599 truce: Cut off Essex’s money",
+                        "label": "Bankruptcy pushed Essex toward 1601 treason",
                         "lessonIndex": 3,
                         "stageIndex": 2,
                         "searchTerm": "Disaster in Ireland & Loss of Sweet Wines Monopoly",
-                        "gloss": "1599 truce: Cut off Essex’s money"
+                        "gloss": "Losing money, followers, and royal access drove humiliated Essex from proud courtier to treason."
                       }
                     ]
                   },
@@ -721,7 +721,7 @@
                     "id": "kt1_4_l4_s2_c2",
                     "tier": 4,
                     "tag": "Q3 Account",
-                    "label": "Essex’s Rebellion",
+                    "label": "Essex’s Rebellion (1601)",
                     "lessonIndex": 3,
                     "stageIndex": 3,
                     "searchTerm": "Essex’s Rebellion",
@@ -730,20 +730,20 @@
                       {
                         "id": "kt1_4_l4_s2_c2_t1",
                         "tier": 5,
-                        "label": "Essex’s Rebellion: Essex’s February 1601",
+                        "label": "8 Feb 1601 Essex march failed to rally London",
                         "lessonIndex": 3,
                         "stageIndex": 3,
                         "searchTerm": "Essex’s Rebellion (February 1601)",
-                        "gloss": "Essex’s Rebellion: Essex’s February 1601"
+                        "gloss": "Essex’s February 1601 march with 200 armed men failed to rally a single London ward and led to execution."
                       },
                       {
                         "id": "kt1_4_l4_s2_c2_t2",
                         "tier": 5,
-                        "label": "1601: Proved ordinary Londoners and county",
+                        "label": "Londoners’ loyalty proved Crown strength",
                         "lessonIndex": 3,
                         "stageIndex": 3,
                         "searchTerm": "Essex’s Rebellion (February 1601)",
-                        "gloss": "1601: Proved ordinary Londoners and county"
+                        "gloss": "Ordinary Londoners bolted their doors, proving loyalty to Elizabeth remained strong despite hardship."
                       }
                     ]
                   },
@@ -751,7 +751,7 @@
                     "id": "kt1_4_l4_s2_c3",
                     "tier": 4,
                     "tag": "Q4 Site Study",
-                    "label": "The Golden Speech & Strength of Late",
+                    "label": "1601 Golden Speech & Late Royal Authority",
                     "lessonIndex": 3,
                     "stageIndex": 4,
                     "searchTerm": "monopolies crisis",
@@ -760,20 +760,20 @@
                       {
                         "id": "kt1_4_l4_s2_c3_t1",
                         "tier": 5,
-                        "label": "1601 Golden Speech: Elizabeth’s 1601 Golden",
+                        "label": "1601 Golden Speech calmed monopolies anger",
                         "lessonIndex": 3,
                         "stageIndex": 4,
                         "searchTerm": "monopolies crisis",
-                        "gloss": "1601 Golden Speech: Elizabeth’s 1601 Golden"
+                        "gloss": "Elizabeth’s 1601 Golden Speech melted Commons protests over monopolies and restored harmony."
                       },
                       {
                         "id": "kt1_4_l4_s2_c3_t2",
                         "tier": 5,
-                        "label": "monopolies crisis: Showed that despite",
+                        "label": "Queen kept public affection until 1603 death",
                         "lessonIndex": 3,
                         "stageIndex": 4,
                         "searchTerm": "Golden Speech",
-                        "gloss": "monopolies crisis: Showed that despite"
+                        "gloss": "Despite 1590s fatigue and faction, Elizabeth retained unbroken royal authority until 1603."
                       }
                     ]
                   }
@@ -800,18 +800,18 @@
             "id": "kt2_1",
             "code": "2.1",
             "tier": 2,
-            "label": "2.1 1. A ‘Golden Age’: living",
+            "label": "2.1 A ‘Golden Age’: Living & Fashions",
             "dateChip": "c1568–1603",
             "lessonIndex": 4,
             "stageIndex": 0,
             "searchTerm": "Great Chain of Being",
-            "q2Chain": "The Great Chain of Being → Growing Prosperity → The Great Rebuilding",
+            "q2Chain": "Great Chain Social Order → Growing Prosperity → The Great Rebuilding",
             "gloss": "1. A ‘Golden Age’: living standards and fashions: Growing prosperity and the rise of the gentry; Elizabethan country houses Hardwick Hall, Bess of Hardwick, Robert Smythson; Fashions, food, and the gap between the wealthy elite and the labouring poor",
             "children": [
               {
                 "id": "kt2_1_l5_s1",
                 "tier": 3,
-                "label": "The Great Chain of Being & Living",
+                "label": "Great Chain of Being & Rise of the Gentry",
                 "dateChip": "1558–1603",
                 "lessonIndex": 4,
                 "stageIndex": 0,
@@ -822,7 +822,7 @@
                     "id": "kt2_1_l5_s1_c1",
                     "tier": 4,
                     "tag": "Q1 Interpret",
-                    "label": "living standards → Great Chain of Being",
+                    "label": "living standards → Great Chain hierarchy",
                     "lessonIndex": 4,
                     "stageIndex": 0,
                     "searchTerm": "Great Chain of Being",
@@ -831,20 +831,20 @@
                       {
                         "id": "kt2_1_l5_s1_c1_t1",
                         "tier": 5,
-                        "label": "living standards: Elizabethans believed God",
+                        "label": "Great Chain of Being fixed strict social rank",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "Great Chain of Being",
-                        "gloss": "living standards: Elizabethans believed God"
+                        "gloss": "Elizabethans believed God fixed every person’s rank from monarch down to landless beggar."
                       },
                       {
                         "id": "kt2_1_l5_s1_c1_t2",
                         "tier": 5,
-                        "label": "Great Chain of Being: Created vast gaps in",
+                        "label": "Elite ate meat banquets; poor ate rye pottage",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "elite",
-                        "gloss": "Great Chain of Being: Created vast gaps in"
+                        "gloss": "Vast gaps separated rich gentry brick houses and meat feasts from labourers’ pottage and rising prices."
                       }
                     ]
                   },
@@ -852,7 +852,7 @@
                     "id": "kt2_1_l5_s1_c2",
                     "tier": 4,
                     "tag": "Q2 Importance",
-                    "label": "Growing Prosperity, Fashions & the Rise of",
+                    "label": "Growing Prosperity & Rise of the Gentry",
                     "lessonIndex": 4,
                     "stageIndex": 1,
                     "searchTerm": "growing prosperity",
@@ -861,20 +861,20 @@
                       {
                         "id": "kt2_1_l5_s1_c2_t1",
                         "tier": 5,
-                        "label": "growing prosperity: Ex-monastic land and",
+                        "label": "Ex-monastic lands & trade boomed gentry",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "growing prosperity",
-                        "gloss": "growing prosperity: Ex-monastic land and"
+                        "gloss": "Buying former abbey land and trading overseas turned country gentry into England’s booming class."
                       },
                       {
                         "id": "kt2_1_l5_s1_c2_t2",
                         "tier": 5,
-                        "label": "rise of the gentry: Shifted real wealth and",
+                        "label": "Educated squires rose above medieval barons",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "rise of the gentry",
-                        "gloss": "rise of the gentry: Shifted real wealth and"
+                        "gloss": "Wealth and local leadership shifted away from old feudal barons toward fashionable country squires."
                       }
                     ]
                   }
@@ -883,7 +883,7 @@
               {
                 "id": "kt2_1_l5_s2",
                 "tier": 3,
-                "label": "The Great Rebuilding, Robert Smythson &",
+                "label": "Great Rebuilding, Smythson & Golden Age Debate",
                 "dateChip": "1570–1597",
                 "lessonIndex": 4,
                 "stageIndex": 2,
@@ -903,20 +903,20 @@
                       {
                         "id": "kt2_1_l5_s2_c1_t1",
                         "tier": 5,
-                        "label": "Great Rebuilding: Peace at home replaced",
+                        "label": "Peace replaced stone castles with glass",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "Great Rebuilding",
-                        "gloss": "Great Rebuilding: Peace at home replaced"
+                        "gloss": "Fewer internal rebellions replaced grim castles with bright prodigy houses like Hardwick Hall."
                       },
                       {
                         "id": "kt2_1_l5_s2_c1_t2",
                         "tier": 5,
-                        "label": "Hardwick Hall: Turned elite architecture",
+                        "label": "Smythson & Bess built symmetrical Hardwick",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "Hardwick Hall",
-                        "gloss": "Hardwick Hall: Turned elite architecture"
+                        "gloss": "Architect Robert Smythson built Bess of Hardwick’s symmetrical glass palace celebrating Tudor peace."
                       }
                     ]
                   },
@@ -924,7 +924,7 @@
                     "id": "kt2_1_l5_s2_c2",
                     "tier": 4,
                     "tag": "Q4 Site Study",
-                    "label": "Education, Grammar Schools & Expanding",
+                    "label": "Grammar Schools, Oxford & Cambridge Growth",
                     "lessonIndex": 4,
                     "stageIndex": 3,
                     "searchTerm": "grammar schools",
@@ -933,20 +933,20 @@
                       {
                         "id": "kt2_1_l5_s2_c2_t1",
                         "tier": 5,
-                        "label": "grammar schools: Endowed grammar schools",
+                        "label": "Grammar schools trained gentry & merchant boys",
                         "lessonIndex": 4,
                         "stageIndex": 3,
                         "searchTerm": "grammar schools",
-                        "gloss": "grammar schools: Endowed grammar schools"
+                        "gloss": "Endowed grammar schools taught gentry and merchant sons Latin, rhetoric, and law."
                       },
                       {
                         "id": "kt2_1_l5_s2_c2_t2",
                         "tier": 5,
-                        "label": "Oxford: Equipped middling and gentry sons",
+                        "label": "Oxford & Cambridge expanded; poor barred",
                         "lessonIndex": 4,
                         "stageIndex": 3,
                         "searchTerm": "Oxford",
-                        "gloss": "Oxford: Equipped middling and gentry sons"
+                        "gloss": "Expanding Oxford and Cambridge colleges prepared boys for office while excluding girls and poor youth."
                       }
                     ]
                   },
@@ -963,20 +963,20 @@
                       {
                         "id": "kt2_1_l5_s2_c3_t1",
                         "tier": 5,
-                        "label": "Golden Age: Gloriana propaganda celebrated",
+                        "label": "‘Golden Age’ ignored plague, war & inflation",
                         "lessonIndex": 4,
                         "stageIndex": 4,
                         "searchTerm": "‘Golden Age’",
-                        "gloss": "Golden Age: Gloriana propaganda celebrated"
+                        "gloss": "Gloriana propaganda celebrated drama and peace while masking Catholic persecution, plague, and hunger."
                       },
                       {
                         "id": "kt2_1_l5_s2_c3_t2",
                         "tier": 5,
-                        "label": "Gloriana propaganda: Shows the \"Golden Age\"",
+                        "label": "Prosperity fit wealthy elites far better",
                         "lessonIndex": 4,
                         "stageIndex": 4,
                         "searchTerm": "wealthy elite",
-                        "gloss": "Gloriana propaganda: Shows the \"Golden Age\""
+                        "gloss": "Historians note the ‘Golden Age’ fit rich patrons and playwrights far better than day-labourers."
                       }
                     ]
                   }
@@ -985,7 +985,7 @@
               {
                 "id": "kt2_1_l6_s1",
                 "tier": 3,
-                "label": "Everyday Pastimes, Music & Blood Sports",
+                "label": "Everyday Pastimes, Blood Sports & First Theatres",
                 "dateChip": "1558–1603",
                 "lessonIndex": 5,
                 "stageIndex": 0,
@@ -1005,20 +1005,20 @@
                       {
                         "id": "kt2_1_l6_s1_c1_t1",
                         "tier": 5,
-                        "label": "pastimes: Before theatres opened",
+                        "label": "Rich hunted deer; crowds bet on bear-baiting",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "Everyday Pastimes, Music & Blood Sports",
-                        "gloss": "pastimes: Before theatres opened"
+                        "gloss": "Nobles hunted and played lute music while townspeople packed Southwark bear-baiting and taverns."
                       },
                       {
                         "id": "kt2_1_l6_s1_c1_t2",
                         "tier": 5,
-                        "label": "blood sports: Built lively commercial",
+                        "label": "Southwark rings launched commercial Bankside",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "Everyday Pastimes, Music & Blood Sports",
-                        "gloss": "blood sports: Built lively commercial"
+                        "gloss": "Lively Southwark entertainment districts created crowded Bankside audiences for the first playhouses."
                       }
                     ]
                   },
@@ -1035,20 +1035,20 @@
                       {
                         "id": "kt2_1_l6_s1_c2_t1",
                         "tier": 5,
-                        "label": "The Theatre 1576: City bans pushed actor",
+                        "label": "1576 The Theatre built outside city bans",
                         "lessonIndex": 5,
                         "stageIndex": 1,
                         "searchTerm": "The Theatre",
-                        "gloss": "The Theatre 1576: City bans pushed actor"
+                        "gloss": "After London bans in 1574, James Burbage built The Theatre in Shoreditch in 1576."
                       },
                       {
                         "id": "kt2_1_l6_s1_c2_t2",
                         "tier": 5,
-                        "label": "the Globe 1599: Turned roaming street",
+                        "label": "1599 Globe staged drama for thousands daily",
                         "lessonIndex": 5,
                         "stageIndex": 1,
                         "searchTerm": "the Globe",
-                        "gloss": "the Globe 1599: Turned roaming street"
+                        "gloss": "Burbage’s sons rebuilt the timbers in Southwark in 1599 as the iconic Globe playhouse."
                       }
                     ]
                   }
@@ -1057,7 +1057,7 @@
               {
                 "id": "kt2_1_l6_s2",
                 "tier": 3,
-                "label": "Inside the Theatre: Stagecraft &",
+                "label": "Inside the Globe: Shakespeare & Court Support",
                 "dateChip": "1587–1603",
                 "lessonIndex": 5,
                 "stageIndex": 2,
@@ -1077,20 +1077,20 @@
                       {
                         "id": "kt2_1_l6_s2_c1_t1",
                         "tier": 5,
-                        "label": "groundlings: A penny bought standing room",
+                        "label": "1d bought pit standing; extra bought galleries",
                         "lessonIndex": 5,
                         "stageIndex": 2,
                         "searchTerm": "groundlings",
-                        "gloss": "groundlings: A penny bought standing room"
+                        "gloss": "A penny bought standing room in the pit while gentry sat sheltered in tiered wooden galleries."
                       },
                       {
                         "id": "kt2_1_l6_s2_c1_t2",
                         "tier": 5,
-                        "label": "galleries: Mixed nobles",
+                        "label": "Shared space mixed nobles & apprentices",
                         "lessonIndex": 5,
                         "stageIndex": 2,
                         "searchTerm": "groundlings",
-                        "gloss": "galleries: Mixed nobles"
+                        "gloss": "Playhouses mixed nobles, craftsmen, and apprentices, pushing playwrights to entertain every class."
                       }
                     ]
                   },
@@ -1098,7 +1098,7 @@
                     "id": "kt2_1_l6_s2_c2",
                     "tier": 4,
                     "tag": "Q4 Site Study",
-                    "label": "William Shakespeare, Acting Companies & Noble",
+                    "label": "Shakespeare, Acting Companies & Patrons",
                     "lessonIndex": 5,
                     "stageIndex": 3,
                     "searchTerm": "acting companies",
@@ -1107,20 +1107,20 @@
                       {
                         "id": "kt2_1_l6_s2_c2_t1",
                         "tier": 5,
-                        "label": "William Shakespeare: Royal and noble",
+                        "label": "1572 vagrancy law required noble patrons",
                         "lessonIndex": 5,
                         "stageIndex": 3,
                         "searchTerm": "acting companies",
-                        "gloss": "William Shakespeare: Royal and noble"
+                        "gloss": "Under 1572 vagrancy laws, unlicensed actors faced arrest unless backed by noble patrons."
                       },
                       {
                         "id": "kt2_1_l6_s2_c2_t2",
                         "tier": 5,
-                        "label": "acting companies: Gave playwrights steady",
+                        "label": "Lord Chamberlain’s Men backed Shakespeare",
                         "lessonIndex": 5,
                         "stageIndex": 3,
                         "searchTerm": "patrons",
-                        "gloss": "acting companies: Gave playwrights steady"
+                        "gloss": "Noble patronage gave William Shakespeare and acting companies steady incomes and court audiences."
                       }
                     ]
                   },
@@ -1128,7 +1128,7 @@
                     "id": "kt2_1_l6_s2_c3",
                     "tier": 4,
                     "tag": "Q1 Interpret",
-                    "label": "Attitudes to the Theatre: Court Support vs",
+                    "label": "Theatre Attitudes: Court vs Puritans",
                     "lessonIndex": 5,
                     "stageIndex": 4,
                     "searchTerm": "attitudes to the theatre",
@@ -1137,20 +1137,20 @@
                       {
                         "id": "kt2_1_l6_s2_c3_t1",
                         "tier": 5,
-                        "label": "attitudes to the theatre: Playhouses won",
+                        "label": "Queen & Privy Council protected playhouses",
                         "lessonIndex": 5,
                         "stageIndex": 4,
                         "searchTerm": "attitudes to the theatre",
-                        "gloss": "attitudes to the theatre: Playhouses won"
+                        "gloss": "Elizabeth enjoyed court plays and taxed theatres lightly, shielding stages from total closure."
                       },
                       {
                         "id": "kt2_1_l6_s2_c3_t2",
                         "tier": 5,
-                        "label": "support from court: Kept Southwark stages",
+                        "label": "Puritans & mayors feared sin, riot & plague",
                         "lessonIndex": 5,
                         "stageIndex": 4,
                         "searchTerm": "support from court",
-                        "gloss": "support from court: Kept Southwark stages"
+                        "gloss": "Puritans attacked sinful plays and London mayors feared plague and crime, yet royal support prevailed."
                       }
                     ]
                   }
@@ -1162,18 +1162,18 @@
             "id": "kt2_2",
             "code": "2.2",
             "tier": 2,
-            "label": "2.2 2. Elizabethan theatre and culture",
+            "label": "2.2 Elizabethan Theatre and Culture",
             "dateChip": "1563–1601",
             "lessonIndex": 6,
             "stageIndex": 0,
             "searchTerm": "Inflation",
-            "q2Chain": "Population Growth, Infla → Enclosure, Cloth Trouble → Attitudes to the Poor",
+            "q2Chain": "Population Growth & Inflation → Enclosure & Cloth Slump → Attitudes to the Poor",
             "gloss": "2. Elizabethan theatre and culture: Growth of the Elizabethan theatre: the Globe, William Shakespeare, acting companies, and patrons; Attitudes towards theatre: support from court vs opposition from Puritans and London authorities",
             "children": [
               {
                 "id": "kt2_2_l7_s1",
                 "tier": 3,
-                "label": "Population Growth, Inflation & Bad",
+                "label": "Population Growth, Inflation, Enclosure & Cloth",
                 "dateChip": "1558–1597",
                 "lessonIndex": 6,
                 "stageIndex": 0,
@@ -1193,20 +1193,20 @@
                       {
                         "id": "kt2_2_l7_s1_c1_t1",
                         "tier": 5,
-                        "label": "increase in poverty: England’s population",
+                        "label": "Population hit 4m+ while inflation doubled",
                         "lessonIndex": 6,
                         "stageIndex": 0,
                         "searchTerm": "increase in poverty",
-                        "gloss": "increase in poverty: England’s population"
+                        "gloss": "Population growth from three to over four million plus coin debasement drove food prices skyward."
                       },
                       {
                         "id": "kt2_2_l7_s1_c1_t2",
                         "tier": 5,
-                        "label": "population growth: Left more mouths",
+                        "label": "1594–97 harvest failures caused starvation",
                         "lessonIndex": 6,
                         "stageIndex": 0,
                         "searchTerm": "population growth",
-                        "gloss": "population growth: Left more mouths"
+                        "gloss": "Four terrible harvests in 1594–97 left more mouths chasing fewer jobs as real wages halved."
                       }
                     ]
                   },
@@ -1214,7 +1214,7 @@
                     "id": "kt2_2_l7_s1_c2",
                     "tier": 4,
                     "tag": "Q3 Account",
-                    "label": "Enclosure, Cloth Troubles & the Dissolution",
+                    "label": "Enclosure, Cloth Slump & Abbey Closures",
                     "lessonIndex": 6,
                     "stageIndex": 1,
                     "searchTerm": "enclosure",
@@ -1223,20 +1223,20 @@
                       {
                         "id": "kt2_2_l7_s1_c2_t1",
                         "tier": 5,
-                        "label": "enclosure: Sheep fences replaced plough",
+                        "label": "Sheep enclosure & cloth slump cut farm jobs",
                         "lessonIndex": 6,
                         "stageIndex": 1,
                         "searchTerm": "enclosure",
-                        "gloss": "enclosure: Sheep fences replaced plough"
+                        "gloss": "Landlords fenced commons for sheep while the Antwerp cloth slump threw rural weavers out of work."
                       },
                       {
                         "id": "kt2_2_l7_s1_c2_t2",
                         "tier": 5,
-                        "label": "wool trade: Stripped rural villages of both",
+                        "label": "Dissolved abbeys left poor without charity",
                         "lessonIndex": 6,
                         "stageIndex": 1,
                         "searchTerm": "dissolution of monasteries",
-                        "gloss": "wool trade: Stripped rural villages of both"
+                        "gloss": "Closing the monasteries removed traditional local charity for sick and elderly villagers."
                       }
                     ]
                   }
@@ -1245,7 +1245,7 @@
               {
                 "id": "kt2_2_l7_s2",
                 "tier": 3,
-                "label": "Attitudes to the Poor: Vagabondage",
+                "label": "Attitudes to the Poor & 1601 Poor Law",
                 "dateChip": "1567–1598",
                 "lessonIndex": 6,
                 "stageIndex": 2,
@@ -1265,20 +1265,20 @@
                       {
                         "id": "kt2_2_l7_s2_c1_t1",
                         "tier": 5,
-                        "label": "attitudes to poverty: Lurid tales like",
+                        "label": "Harman’s 1567 book stoked vagabond panic",
                         "lessonIndex": 6,
                         "stageIndex": 2,
                         "searchTerm": "attitudes to poverty",
-                        "gloss": "attitudes to poverty: Lurid tales like"
+                        "gloss": "Lurid pamphlets like Thomas Harman’s 1567 book fuelled elite fears of wandering beggars."
                       },
                       {
                         "id": "kt2_2_l7_s2_c1_t2",
                         "tier": 5,
-                        "label": "vagabondage: Separated deserving poor",
+                        "label": "1572 Vagabonds Act whipped idle beggars",
                         "lessonIndex": 6,
                         "stageIndex": 2,
                         "searchTerm": "deserving poor",
-                        "gloss": "vagabondage: Separated deserving poor"
+                        "gloss": "The 1572 Vagabonds Act separated deserving widows and orphans from idle beggars who were whipped."
                       }
                     ]
                   },
@@ -1286,7 +1286,7 @@
                     "id": "kt2_2_l7_s2_c2",
                     "tier": 4,
                     "tag": "Q1 Interpret",
-                    "label": "Local Innovation: Norwich, Ipswich & Private",
+                    "label": "Local Schemes: Norwich, Ipswich & Charities",
                     "lessonIndex": 6,
                     "stageIndex": 3,
                     "searchTerm": "Norwich",
@@ -1295,20 +1295,20 @@
                       {
                         "id": "kt2_2_l7_s2_c2_t1",
                         "tier": 5,
-                        "label": "Norwich 1570: Forward-thinking towns like",
+                        "label": "Norwich (1570) taxed rich for work schemes",
                         "lessonIndex": 6,
                         "stageIndex": 3,
                         "searchTerm": "Norwich",
-                        "gloss": "Norwich 1570: Forward-thinking towns like"
+                        "gloss": "Norwich (1570), Ipswich, and York surveyed the poor and taxed wealthy citizens to fund spinning work."
                       },
                       {
                         "id": "kt2_2_l7_s2_c2_t2",
                         "tier": 5,
-                        "label": "Ipswich: Built real municipal blueprints",
+                        "label": "Town blueprints shaped national Poor Law",
                         "lessonIndex": 6,
                         "stageIndex": 3,
                         "searchTerm": "schemes",
-                        "gloss": "Ipswich: Built real municipal blueprints"
+                        "gloss": "Municipal work schemes and private almshouses built blueprints copied directly into national law."
                       }
                     ]
                   },
@@ -1316,7 +1316,7 @@
                     "id": "kt2_2_l7_s2_c3",
                     "tier": 4,
                     "tag": "Q2 Importance",
-                    "label": "Government Action & the 1601 Elizabethan Poor",
+                    "label": "1590s Famine & 1601 Elizabethan Poor Law",
                     "lessonIndex": 6,
                     "stageIndex": 4,
                     "searchTerm": "seriousness of the problem",
@@ -1325,20 +1325,20 @@
                       {
                         "id": "kt2_2_l7_s2_c3_t1",
                         "tier": 5,
-                        "label": "government action: Famine and riot threats",
+                        "label": "1590s famine & bread riots forced reform",
                         "lessonIndex": 6,
                         "stageIndex": 4,
                         "searchTerm": "seriousness of the problem",
-                        "gloss": "government action: Famine and riot threats"
+                        "gloss": "Severe 1594–97 famine, bread riots, and rising vagrancy forced Parliament into national action."
                       },
                       {
                         "id": "kt2_2_l7_s2_c3_t2",
                         "tier": 5,
-                        "label": "seriousness of the problem: Made the state",
+                        "label": "1601 Poor Law taxed every parish via Overseers",
                         "lessonIndex": 6,
                         "stageIndex": 4,
                         "searchTerm": "government action",
-                        "gloss": "seriousness of the problem: Made the state"
+                        "gloss": "The 1601 Elizabethan Poor Law made parish Overseers aid the deserving and employ the able-bodied."
                       }
                     ]
                   }
@@ -1350,18 +1350,18 @@
             "id": "kt2_3",
             "code": "2.3",
             "tier": 2,
-            "label": "2.3 3. The poor: reasons for poverty",
+            "label": "2.3 Poverty: Causes & 1601 Poor Law",
             "dateChip": "1562–1600",
             "lessonIndex": 7,
             "stageIndex": 0,
             "searchTerm": "Race-built galleon",
-            "q2Chain": "Motives, Printing & → John Hawkins & England’s → Francis Drake’s Circumna",
+            "q2Chain": "Motives, Charts & Galleons → John Hawkins & Slave Trade → Drake’s Circumnavigation",
             "gloss": "3. The poor: reasons for poverty and Elizabethan responses: Reasons for the increase in poverty: population growth, inflation, bad harvests, enclosure, and dissolution legacy; Attitudes and responses to poverty: deserving vs idle poor, local schemes Norwich, Ipswich, and the 1601 Elizabethan Poor Law",
             "children": [
               {
                 "id": "kt2_3_l8_s1",
                 "tier": 3,
-                "label": "Motives, Printing & Improved Ship",
+                "label": "Voyage Motives, Race-Built Ships & John Hawkins",
                 "dateChip": "1558–1580",
                 "lessonIndex": 7,
                 "stageIndex": 0,
@@ -1381,20 +1381,20 @@
                       {
                         "id": "kt2_3_l8_s1_c1_t1",
                         "tier": 5,
-                        "label": "voyages: Better maps",
+                        "label": "Printed charts, astrolabes & Baker’s galleons",
                         "lessonIndex": 7,
                         "stageIndex": 0,
                         "searchTerm": "voyages of discovery",
-                        "gloss": "voyages: Better maps"
+                        "gloss": "Printed sea charts, astrolabes, and Matthew Baker’s swift race-built galleons enabled ocean voyages."
                       },
                       {
                         "id": "kt2_3_l8_s1_c1_t2",
                         "tier": 5,
-                        "label": "trade: Turned island sailors locked out of",
+                        "label": "Antwerp slump pushed global spice & silver",
                         "lessonIndex": 7,
                         "stageIndex": 0,
                         "searchTerm": "race-built galleons",
-                        "gloss": "trade: Turned island sailors locked out of"
+                        "gloss": "Closing Antwerp cloth markets drove English sailors to seek direct Asian spices and American silver."
                       }
                     ]
                   },
@@ -1402,7 +1402,7 @@
                     "id": "kt2_3_l8_s1_c2",
                     "tier": 4,
                     "tag": "Q4 Site Study",
-                    "label": "John Hawkins & England’s Entry into the",
+                    "label": "John Hawkins & the Transatlantic Slave Trade",
                     "lessonIndex": 7,
                     "stageIndex": 1,
                     "searchTerm": "John Hawkins",
@@ -1411,20 +1411,20 @@
                       {
                         "id": "kt2_3_l8_s1_c2_t1",
                         "tier": 5,
-                        "label": "John Hawkins: Hawkins violently kidnapped",
+                        "label": "Hawkins started English slaving in 1562–68",
                         "lessonIndex": 7,
                         "stageIndex": 1,
                         "searchTerm": "John Hawkins",
-                        "gloss": "John Hawkins: Hawkins violently kidnapped"
+                        "gloss": "John Hawkins violently kidnapped West Africans in 1562–68 to sell in Spain’s Caribbean colonies."
                       },
                       {
                         "id": "kt2_3_l8_s1_c2_t2",
                         "tier": 5,
-                        "label": "transatlantic slave trade: Drew England",
+                        "label": "1568 San Juan de Ulúa clash ignited Spain war",
                         "lessonIndex": 7,
                         "stageIndex": 1,
                         "searchTerm": "transatlantic slave trade",
-                        "gloss": "transatlantic slave trade: Drew England"
+                        "gloss": "Spanish warships crushed Hawkins’s fleet at San Juan de Ulúa, deepening Anglo-Spanish naval hostility."
                       }
                     ]
                   }
@@ -1433,7 +1433,7 @@
               {
                 "id": "kt2_3_l8_s2",
                 "tier": 3,
-                "label": "Francis Drake’s Circumnavigation &",
+                "label": "Drake’s Circumnavigation, Roanoke & Global Trade",
                 "dateChip": "1577–1580",
                 "lessonIndex": 7,
                 "stageIndex": 2,
@@ -1453,20 +1453,20 @@
                       {
                         "id": "kt2_3_l8_s2_c1_t1",
                         "tier": 5,
-                        "label": "Francis Drake: Drake sailed around the",
+                        "label": "Drake circled globe in Golden Hind (1577–80)",
                         "lessonIndex": 7,
                         "stageIndex": 2,
                         "searchTerm": "Francis Drake",
-                        "gloss": "Francis Drake: Drake sailed around the"
+                        "gloss": "Francis Drake’s 1577–80 circumnavigation raided Pacific treasure ports and claimed Nova Albion."
                       },
                       {
                         "id": "kt2_3_l8_s2_c1_t2",
                         "tier": 5,
-                        "label": "circumnavigation 1577–1580: Multiplied",
+                        "label": "£400k plunder earned knighthood & Spain’s fury",
                         "lessonIndex": 7,
                         "stageIndex": 2,
                         "searchTerm": "circumnavigation",
-                        "gloss": "circumnavigation 1577–1580: Multiplied"
+                        "gloss": "Bringing £400,000 home repaid investors 47-fold and earned a knighthood that infuriated Philip II."
                       }
                     ]
                   },
@@ -1483,20 +1483,20 @@
                       {
                         "id": "kt2_3_l8_s2_c2_t1",
                         "tier": 5,
-                        "label": "Walter Raleigh: Raleigh raised funds for",
+                        "label": "Raleigh’s 1584 charter backed Roanoke colony",
                         "lessonIndex": 7,
                         "stageIndex": 3,
                         "searchTerm": "Sir Walter Raleigh",
-                        "gloss": "Walter Raleigh: Raleigh raised funds for"
+                        "gloss": "Walter Raleigh funded two Virginia expeditions to Roanoke Island, only for settlers to vanish."
                       },
                       {
                         "id": "kt2_3_l8_s2_c2_t2",
                         "tier": 5,
-                        "label": "Roanoke: Taught English planners brutal",
+                        "label": "Bad harvests, clashes & Armada doomed Roanoke",
                         "lessonIndex": 7,
                         "stageIndex": 3,
                         "searchTerm": "colony",
-                        "gloss": "Roanoke: Taught English planners brutal"
+                        "gloss": "Ruined supplies, Algonquian conflicts, and Armada delays taught harsh lessons for later colonies."
                       }
                     ]
                   },
@@ -1504,7 +1504,7 @@
                     "id": "kt2_3_l8_s2_c3",
                     "tier": 4,
                     "tag": "Q3 Account",
-                    "label": "Global Trading Companies & the East India",
+                    "label": "Global Trading Companies & East India Co.",
                     "lessonIndex": 7,
                     "stageIndex": 4,
                     "searchTerm": "voyages and trade",
@@ -1513,20 +1513,20 @@
                       {
                         "id": "kt2_3_l8_s2_c3_t1",
                         "tier": 5,
-                        "label": "voyages and trade: Organised merchant",
+                        "label": "Monopoly companies shifted piracy to trade",
                         "lessonIndex": 7,
                         "stageIndex": 4,
                         "searchTerm": "voyages and trade",
-                        "gloss": "voyages and trade: Organised merchant"
+                        "gloss": "Merchants pooled capital into monopoly companies trading furs with Russia and silk with Turkey."
                       },
                       {
                         "id": "kt2_3_l8_s2_c3_t2",
                         "tier": 5,
-                        "label": "Muscovy Company: Laid commercial",
+                        "label": "1600 East India Co. launched Asian commerce",
                         "lessonIndex": 7,
                         "stageIndex": 4,
                         "searchTerm": "Muscovy Company",
-                        "gloss": "Muscovy Company: Laid commercial"
+                        "gloss": "The 1600 East India Company shifted England permanently from wool exports toward Asian global trade."
                       }
                     ]
                   }
@@ -1538,18 +1538,18 @@
             "id": "kt2_4",
             "code": "2.4",
             "tier": 2,
-            "label": "2.4 4. English sailors: Hawkins",
+            "label": "2.4 English Sailors: Hawkins & Drake",
             "dateChip": "c1568–1603",
             "lessonIndex": 4,
             "stageIndex": 0,
             "searchTerm": "Great Chain of Being",
-            "q2Chain": "The Great Chain of Being → Growing Prosperity → The Great Rebuilding",
+            "q2Chain": "Great Chain Social Order → Growing Prosperity → The Great Rebuilding",
             "gloss": "4. English sailors: Hawkins, Drake, and Raleigh: Voyages of discovery, privateering, trade, and early involvement in the transatlantic slave trade John Hawkins; Sir Francis Drake’s circumnavigation 1577–80, Sir Walter Raleigh’s Roanoke colony, and the East India Company 1600",
             "children": [
               {
                 "id": "kt2_4_l5_s1",
                 "tier": 3,
-                "label": "The Great Chain of Being & Living",
+                "label": "Great Chain of Being & Rise of the Gentry",
                 "dateChip": "1558–1603",
                 "lessonIndex": 4,
                 "stageIndex": 0,
@@ -1560,7 +1560,7 @@
                     "id": "kt2_4_l5_s1_c1",
                     "tier": 4,
                     "tag": "Q4 Site Study",
-                    "label": "living standards → Great Chain of Being",
+                    "label": "living standards → Great Chain hierarchy",
                     "lessonIndex": 4,
                     "stageIndex": 0,
                     "searchTerm": "Great Chain of Being",
@@ -1569,20 +1569,20 @@
                       {
                         "id": "kt2_4_l5_s1_c1_t1",
                         "tier": 5,
-                        "label": "living standards: Elizabethans believed God",
+                        "label": "Great Chain of Being fixed strict social rank",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "Great Chain of Being",
-                        "gloss": "living standards: Elizabethans believed God"
+                        "gloss": "Elizabethans believed God fixed every person’s rank from monarch down to landless beggar."
                       },
                       {
                         "id": "kt2_4_l5_s1_c1_t2",
                         "tier": 5,
-                        "label": "Great Chain of Being: Created vast gaps in",
+                        "label": "Elite ate meat banquets; poor ate rye pottage",
                         "lessonIndex": 4,
                         "stageIndex": 0,
                         "searchTerm": "elite",
-                        "gloss": "Great Chain of Being: Created vast gaps in"
+                        "gloss": "Vast gaps separated rich gentry brick houses and meat feasts from labourers’ pottage and rising prices."
                       }
                     ]
                   },
@@ -1590,7 +1590,7 @@
                     "id": "kt2_4_l5_s1_c2",
                     "tier": 4,
                     "tag": "Q1 Interpret",
-                    "label": "Growing Prosperity, Fashions & the Rise of",
+                    "label": "Growing Prosperity & Rise of the Gentry",
                     "lessonIndex": 4,
                     "stageIndex": 1,
                     "searchTerm": "growing prosperity",
@@ -1599,20 +1599,20 @@
                       {
                         "id": "kt2_4_l5_s1_c2_t1",
                         "tier": 5,
-                        "label": "growing prosperity: Ex-monastic land and",
+                        "label": "Ex-monastic lands & trade boomed gentry",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "growing prosperity",
-                        "gloss": "growing prosperity: Ex-monastic land and"
+                        "gloss": "Buying former abbey land and trading overseas turned country gentry into England’s booming class."
                       },
                       {
                         "id": "kt2_4_l5_s1_c2_t2",
                         "tier": 5,
-                        "label": "rise of the gentry: Shifted real wealth and",
+                        "label": "Educated squires rose above medieval barons",
                         "lessonIndex": 4,
                         "stageIndex": 1,
                         "searchTerm": "rise of the gentry",
-                        "gloss": "rise of the gentry: Shifted real wealth and"
+                        "gloss": "Wealth and local leadership shifted away from old feudal barons toward fashionable country squires."
                       }
                     ]
                   }
@@ -1621,7 +1621,7 @@
               {
                 "id": "kt2_4_l5_s2",
                 "tier": 3,
-                "label": "The Great Rebuilding, Robert Smythson &",
+                "label": "Great Rebuilding, Smythson & Golden Age Debate",
                 "dateChip": "1570–1597",
                 "lessonIndex": 4,
                 "stageIndex": 2,
@@ -1641,20 +1641,20 @@
                       {
                         "id": "kt2_4_l5_s2_c1_t1",
                         "tier": 5,
-                        "label": "Great Rebuilding: Peace at home replaced",
+                        "label": "Peace replaced stone castles with glass",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "Great Rebuilding",
-                        "gloss": "Great Rebuilding: Peace at home replaced"
+                        "gloss": "Fewer internal rebellions replaced grim castles with bright prodigy houses like Hardwick Hall."
                       },
                       {
                         "id": "kt2_4_l5_s2_c1_t2",
                         "tier": 5,
-                        "label": "Hardwick Hall: Turned elite architecture",
+                        "label": "Smythson & Bess built symmetrical Hardwick",
                         "lessonIndex": 4,
                         "stageIndex": 2,
                         "searchTerm": "Hardwick Hall",
-                        "gloss": "Hardwick Hall: Turned elite architecture"
+                        "gloss": "Architect Robert Smythson built Bess of Hardwick’s symmetrical glass palace celebrating Tudor peace."
                       }
                     ]
                   },
@@ -1662,7 +1662,7 @@
                     "id": "kt2_4_l5_s2_c2",
                     "tier": 4,
                     "tag": "Q3 Account",
-                    "label": "Education, Grammar Schools & Expanding",
+                    "label": "Grammar Schools, Oxford & Cambridge Growth",
                     "lessonIndex": 4,
                     "stageIndex": 3,
                     "searchTerm": "grammar schools",
@@ -1671,20 +1671,20 @@
                       {
                         "id": "kt2_4_l5_s2_c2_t1",
                         "tier": 5,
-                        "label": "grammar schools: Endowed grammar schools",
+                        "label": "Grammar schools trained gentry & merchant boys",
                         "lessonIndex": 4,
                         "stageIndex": 3,
                         "searchTerm": "grammar schools",
-                        "gloss": "grammar schools: Endowed grammar schools"
+                        "gloss": "Endowed grammar schools taught gentry and merchant sons Latin, rhetoric, and law."
                       },
                       {
                         "id": "kt2_4_l5_s2_c2_t2",
                         "tier": 5,
-                        "label": "Oxford: Equipped middling and gentry sons",
+                        "label": "Oxford & Cambridge expanded; poor barred",
                         "lessonIndex": 4,
                         "stageIndex": 3,
                         "searchTerm": "Oxford",
-                        "gloss": "Oxford: Equipped middling and gentry sons"
+                        "gloss": "Expanding Oxford and Cambridge colleges prepared boys for office while excluding girls and poor youth."
                       }
                     ]
                   },
@@ -1701,20 +1701,20 @@
                       {
                         "id": "kt2_4_l5_s2_c3_t1",
                         "tier": 5,
-                        "label": "Golden Age: Gloriana propaganda celebrated",
+                        "label": "‘Golden Age’ ignored plague, war & inflation",
                         "lessonIndex": 4,
                         "stageIndex": 4,
                         "searchTerm": "‘Golden Age’",
-                        "gloss": "Golden Age: Gloriana propaganda celebrated"
+                        "gloss": "Gloriana propaganda celebrated drama and peace while masking Catholic persecution, plague, and hunger."
                       },
                       {
                         "id": "kt2_4_l5_s2_c3_t2",
                         "tier": 5,
-                        "label": "Gloriana propaganda: Shows the \"Golden Age\"",
+                        "label": "Prosperity fit wealthy elites far better",
                         "lessonIndex": 4,
                         "stageIndex": 4,
                         "searchTerm": "wealthy elite",
-                        "gloss": "Gloriana propaganda: Shows the \"Golden Age\""
+                        "gloss": "Historians note the ‘Golden Age’ fit rich patrons and playwrights far better than day-labourers."
                       }
                     ]
                   }
@@ -1741,18 +1741,18 @@
             "id": "kt3_1",
             "code": "3.1",
             "tier": 2,
-            "label": "3.1 1. Religious matters: the Middle",
+            "label": "3.1 Religious Matters: The Middle Way",
             "dateChip": "1559–1588",
             "lessonIndex": 8,
             "stageIndex": 0,
             "searchTerm": "Middle Way",
-            "q2Chain": "Elizabeth’s ‘Middle → The Northern Rebellion → Elizabeth’s Excommunicat",
+            "q2Chain": "Elizabeth’s ‘Middle Way’ → The 1569 Northern Rebellion → Elizabeth’s Excommunication",
             "gloss": "1. Religious matters: the Middle Way, Catholics, and Puritans: The Religious Settlement ‘Middle Way’ and challenges from Catholics Northern Rebellion 1569, 1570 Papal Bull, Jesuits, Edmund Campion; The Puritan threat: prophesyings, Archbishop Grindal, Archbishop Whitgift, and recusancy laws",
             "children": [
               {
                 "id": "kt3_1_l9_s1",
                 "tier": 3,
-                "label": "Elizabeth’s ‘Middle Way’ Religious",
+                "label": "1559 ‘Middle Way’ & Northern Rebellion",
                 "dateChip": "1559–1568",
                 "lessonIndex": 8,
                 "stageIndex": 0,
@@ -1772,20 +1772,20 @@
                       {
                         "id": "kt3_1_l9_s1_c1_t1",
                         "tier": 5,
-                        "label": "religious matters: Elizabeth designed a",
+                        "label": "1559 Settlement blended Protestant & Catholic",
                         "lessonIndex": 8,
                         "stageIndex": 0,
                         "searchTerm": "religious matters",
-                        "gloss": "religious matters: Elizabeth designed a"
+                        "gloss": "The 1559 Supremacy and Uniformity Acts named Elizabeth Supreme Governor while keeping bishops and robes."
                       },
                       {
                         "id": "kt3_1_l9_s1_c1_t2",
                         "tier": 5,
-                        "label": "Middle Way: Won quiet outward conformity",
+                        "label": "Middle Way won broad outward conformity",
                         "lessonIndex": 8,
                         "stageIndex": 0,
                         "searchTerm": "Act of Supremacy",
-                        "gloss": "Middle Way: Won quiet outward conformity"
+                        "gloss": "Elizabeth’s moderate settlement kept outward peace among most subjects during her first decade."
                       }
                     ]
                   },
@@ -1802,20 +1802,20 @@
                       {
                         "id": "kt3_1_l9_s1_c2_t1",
                         "tier": 5,
-                        "label": "Northern Rebellion 1569: Mary Queen of",
+                        "label": "1569 Northern Earls held Mass in Durham",
                         "lessonIndex": 8,
                         "stageIndex": 1,
                         "searchTerm": "Northern Rebellion",
-                        "gloss": "Northern Rebellion 1569: Mary Queen of"
+                        "gloss": "Loss of court patronage and plots for Mary Stuart pushed Catholic earls to take Durham Cathedral in 1569."
                       },
                       {
                         "id": "kt3_1_l9_s1_c2_t2",
                         "tier": 5,
-                        "label": "Earl of Northumberland: Proved northern",
+                        "label": "Revolt collapsed quickly against royal troops",
                         "lessonIndex": 8,
                         "stageIndex": 1,
                         "searchTerm": "Durham Cathedral",
-                        "gloss": "Earl of Northumberland: Proved northern"
+                        "gloss": "The Northern Rebellion lacked national support and collapsed, though it rattled Protestant councillors."
                       }
                     ]
                   }
@@ -1824,7 +1824,7 @@
               {
                 "id": "kt3_1_l9_s2",
                 "tier": 3,
-                "label": "Elizabeth’s Excommunication: The 1570",
+                "label": "1570 Papal Bull, Jesuit Priests & Recusancy Laws",
                 "dateChip": "1570",
                 "lessonIndex": 8,
                 "stageIndex": 2,
@@ -1844,20 +1844,20 @@
                       {
                         "id": "kt3_1_l9_s2_c1_t1",
                         "tier": 5,
-                        "label": "excommunication: Pope Pius V declared",
+                        "label": "1570 Papal Bull excommunicated Elizabeth",
                         "lessonIndex": 8,
                         "stageIndex": 2,
                         "searchTerm": "Pope Pius V",
-                        "gloss": "excommunication: Pope Pius V declared"
+                        "gloss": "Pope Pius V’s 1570 Bull Regnans in Excelsis absolved English Catholics from obeying Elizabeth."
                       },
                       {
                         "id": "kt3_1_l9_s2_c1_t2",
                         "tier": 5,
-                        "label": "Papal Bull 1570: Turned loyal English",
+                        "label": "Turned private Catholic faith into treason",
                         "lessonIndex": 8,
                         "stageIndex": 2,
                         "searchTerm": "Regnans in Excelsis",
-                        "gloss": "Papal Bull 1570: Turned loyal English"
+                        "gloss": "Excommunication made loyal English Catholics look like suspected traitors to Privy Councillors."
                       }
                     ]
                   },
@@ -1874,20 +1874,20 @@
                       {
                         "id": "kt3_1_l9_s2_c2_t1",
                         "tier": 5,
-                        "label": "missionaries: Young English priests trained",
+                        "label": "Douai & 1580 Jesuits hid in priest holes",
                         "lessonIndex": 8,
                         "stageIndex": 3,
                         "searchTerm": "William Allen",
-                        "gloss": "missionaries: Young English priests trained"
+                        "gloss": "Douai seminary priests and Jesuits like Edmund Campion (1580) toured gentry chapels in secret."
                       },
                       {
                         "id": "kt3_1_l9_s2_c2_t2",
                         "tier": 5,
-                        "label": "Douai seminary: Kept devout Catholic gentry",
+                        "label": "Kept gentry Catholic despite royal manhunts",
                         "lessonIndex": 8,
                         "stageIndex": 3,
                         "searchTerm": "Jesuits",
-                        "gloss": "Douai seminary: Kept devout Catholic gentry"
+                        "gloss": "Missionary priests sustained devout Catholic gentry despite Walsingham’s hunts and Campion’s execution."
                       }
                     ]
                   },
@@ -1895,7 +1895,7 @@
                     "id": "kt3_1_l9_s2_c3",
                     "tier": 4,
                     "tag": "Q1 Interpret",
-                    "label": "Recusancy Fines, Repression & Divided",
+                    "label": "Recusancy Fines, Repression & Catholic Loyalty",
                     "lessonIndex": 8,
                     "stageIndex": 4,
                     "searchTerm": "recusancy laws",
@@ -1904,20 +1904,20 @@
                       {
                         "id": "kt3_1_l9_s2_c3_t1",
                         "tier": 5,
-                        "label": "recusancy laws: Crushing £20 fines and the",
+                        "label": "£20 monthly fines (1581) & 1585 Priests Act",
                         "lessonIndex": 8,
                         "stageIndex": 4,
                         "searchTerm": "recusancy laws",
-                        "gloss": "recusancy laws: Crushing £20 fines and the"
+                        "gloss": "Parliament crushed open recusancy with £20 monthly fines (1581) and made Catholic priesthood treason (1585)."
                       },
                       {
                         "id": "kt3_1_l9_s2_c3_t2",
                         "tier": 5,
-                        "label": "£20 monthly fine: Proved relentless state",
+                        "label": "Under 2% recusants; most stayed loyal 1588",
                         "lessonIndex": 8,
                         "stageIndex": 4,
                         "searchTerm": "Margaret Clitherow",
-                        "gloss": "£20 monthly fine: Proved relentless state"
+                        "gloss": "State pressure reduced open Catholics below 2%, yet most English Catholics stayed loyal in 1588."
                       }
                     ]
                   }
@@ -1926,7 +1926,7 @@
               {
                 "id": "kt3_1_l10_s1",
                 "tier": 3,
-                "label": "Puritan Beliefs & Demands & Early",
+                "label": "Puritan Beliefs, Vestments & Archbishop Parker",
                 "dateChip": "1559–1568",
                 "lessonIndex": 9,
                 "stageIndex": 0,
@@ -1946,20 +1946,20 @@
                       {
                         "id": "kt3_1_l10_s1_c1_t1",
                         "tier": 5,
-                        "label": "Puritans: Returning Protestants praised",
+                        "label": "Puritans saw 1559 Church as half-reformed",
                         "lessonIndex": 9,
                         "stageIndex": 0,
                         "searchTerm": "Puritans",
-                        "gloss": "Puritans: Returning Protestants praised"
+                        "gloss": "Inspired by Calvin’s Geneva, Puritans viewed Elizabeth’s 1559 Church as only ‘halfly reformed’."
                       },
                       {
                         "id": "kt3_1_l10_s1_c1_t2",
                         "tier": 5,
-                        "label": "Geneva: Pushed godly clergy and sympathetic",
+                        "label": "Wanted plainer worship & Presbyterian elders",
                         "lessonIndex": 9,
                         "stageIndex": 0,
                         "searchTerm": "John Calvin",
-                        "gloss": "Geneva: Pushed godly clergy and sympathetic"
+                        "gloss": "Godly clergy campaigned to remove surplices, rings, and bishops for plainer scriptural worship."
                       }
                     ]
                   },
@@ -1967,7 +1967,7 @@
                     "id": "kt3_1_l10_s1_c2",
                     "tier": 4,
                     "tag": "Q2 Importance",
-                    "label": "Early Clashes: Vestments Controversy &",
+                    "label": "Vestments Controversy & Archbishop Parker",
                     "lessonIndex": 9,
                     "stageIndex": 1,
                     "searchTerm": "vestments",
@@ -1976,20 +1976,20 @@
                       {
                         "id": "kt3_1_l10_s1_c2_t1",
                         "tier": 5,
-                        "label": "vestments: Thirty-seven London clergy",
+                        "label": "37 London priests refused ‘popish’ surplices",
                         "lessonIndex": 9,
                         "stageIndex": 1,
                         "searchTerm": "vestments",
-                        "gloss": "vestments: Thirty-seven London clergy"
+                        "gloss": "Thirty-seven London clergy refused to wear white surplices, sparking the 1566 Vestments Controversy."
                       },
                       {
                         "id": "kt3_1_l10_s1_c2_t2",
                         "tier": 5,
-                        "label": "Matthew Parker: Revealed Elizabeth’s iron",
+                        "label": "Parker’s 1566 Advertisements suspended rebels",
                         "lessonIndex": 9,
                         "stageIndex": 1,
                         "searchTerm": "Matthew Parker",
-                        "gloss": "Matthew Parker: Revealed Elizabeth’s iron"
+                        "gloss": "Archbishop Matthew Parker enforced uniform dress on Elizabeth’s orders, suspending defiant priests."
                       }
                     ]
                   }
@@ -1998,7 +1998,7 @@
               {
                 "id": "kt3_1_l10_s2",
                 "tier": 3,
-                "label": "Prophesyings & the Suspension of",
+                "label": "Prophesyings, Grindal & Whitgift’s Crackdown",
                 "dateChip": "1576–1583",
                 "lessonIndex": 9,
                 "stageIndex": 2,
@@ -2018,20 +2018,20 @@
                       {
                         "id": "kt3_1_l10_s2_c1_t1",
                         "tier": 5,
-                        "label": "prophesyings: Grindal defended clergy",
+                        "label": "Grindal backed clergy Bible prophesyings",
                         "lessonIndex": 9,
                         "stageIndex": 2,
                         "searchTerm": "Edmund Grindal",
-                        "gloss": "prophesyings: Grindal defended clergy"
+                        "gloss": "Archbishop Edmund Grindal defended clergy prophesyings as vital training and refused to ban them."
                       },
                       {
                         "id": "kt3_1_l10_s2_c1_t2",
                         "tier": 5,
-                        "label": "Edmund Grindal: Stopped Canterbury",
+                        "label": "Elizabeth suspended Grindal for six years",
                         "lessonIndex": 9,
                         "stageIndex": 2,
                         "searchTerm": "prophesyings",
-                        "gloss": "Edmund Grindal: Stopped Canterbury"
+                        "gloss": "Elizabeth suspended Grindal until his death rather than yield royal control over Church preaching."
                       }
                     ]
                   },
@@ -2039,7 +2039,7 @@
                     "id": "kt3_1_l10_s2_c2",
                     "tier": 4,
                     "tag": "Q4 Site Study",
-                    "label": "Archbishop John Whitgift’s Crackdown & Three",
+                    "label": "Archbishop Whitgift & the Three Articles",
                     "lessonIndex": 9,
                     "stageIndex": 3,
                     "searchTerm": "John Whitgift",
@@ -2048,20 +2048,20 @@
                       {
                         "id": "kt3_1_l10_s2_c2_t1",
                         "tier": 5,
-                        "label": "John Whitgift: Elizabeth chose iron-fisted",
+                        "label": "Archbishop Whitgift enforced Three Articles",
                         "lessonIndex": 9,
                         "stageIndex": 3,
                         "searchTerm": "John Whitgift",
-                        "gloss": "John Whitgift: Elizabeth chose iron-fisted"
+                        "gloss": "Iron-fisted Archbishop John Whitgift forced clergy to swear his Three Articles supporting the Prayer Book."
                       },
                       {
                         "id": "kt3_1_l10_s2_c2_t2",
                         "tier": 5,
-                        "label": "Three Articles: Forced hundreds of doubtful",
+                        "label": "High Commission ejected ~300 refusers",
                         "lessonIndex": 9,
                         "stageIndex": 3,
                         "searchTerm": "Three Articles",
-                        "gloss": "Three Articles: Forced hundreds of doubtful"
+                        "gloss": "Using the Court of High Commission, Whitgift broke Presbyterian networks and ejected ~300 clergy."
                       }
                     ]
                   },
@@ -2069,7 +2069,7 @@
                     "id": "kt3_1_l10_s2_c3",
                     "tier": 4,
                     "tag": "Q1 Interpret",
-                    "label": "Separatists, Marprelate Tracts & Limits of",
+                    "label": "Separatists, Marprelate Tracts & Limits",
                     "lessonIndex": 9,
                     "stageIndex": 4,
                     "searchTerm": "limits",
@@ -2078,20 +2078,20 @@
                       {
                         "id": "kt3_1_l10_s2_c3_t1",
                         "tier": 5,
-                        "label": "limits of Puritan threat: Mocking secret",
+                        "label": "Marprelate Tracts (1588–89) alienated public",
                         "lessonIndex": 9,
                         "stageIndex": 4,
                         "searchTerm": "limits",
-                        "gloss": "limits of Puritan threat: Mocking secret"
+                        "gloss": "Mocking Marprelate Tracts backfired in public opinion while Leicester and Walsingham died (1588–90)."
                       },
                       {
                         "id": "kt3_1_l10_s2_c3_t2",
                         "tier": 5,
-                        "label": "Separatists: Left Elizabeth’s 1559",
+                        "label": "Separatists went underground; 1559 held firm",
                         "lessonIndex": 9,
                         "stageIndex": 4,
                         "searchTerm": "Separatists",
-                        "gloss": "Separatists: Left Elizabeth’s 1559"
+                        "gloss": "Most Puritans stayed loyal against Spain while radical Separatists faced the 1593 Act or exile."
                       }
                     ]
                   }
@@ -2103,18 +2103,18 @@
             "id": "kt3_2",
             "code": "3.2",
             "tier": 2,
-            "label": "3.2 2. Mary Queen of Scots: arrival",
+            "label": "3.2 Mary, Queen of Scots & Plots",
             "dateChip": "1568–1587",
             "lessonIndex": 10,
             "stageIndex": 0,
             "searchTerm": "Mary, Queen of Scots",
-            "q2Chain": "Mary’s Arrival in Englan → The Ridolfi Plot & Execu → The Throckmorton Plot &",
+            "q2Chain": "Mary’s Arrival in England → The 1571 Ridolfi Plot → Throckmorton & Babington",
             "gloss": "2. Mary Queen of Scots: arrival, plots, and execution: Background and arrival of Mary Queen of Scots in England 1568 and her dynastic threat to Elizabeth; Catholic plots Ridolfi 1571, Throckmorton 1583, Babington 1586, Walsingham’s spy network, trial, and execution 1587",
             "children": [
               {
                 "id": "kt3_2_l11_s1",
                 "tier": 3,
-                "label": "Mary’s Arrival in England & Elizabeth’s",
+                "label": "Mary’s 1568 Arrival & the 1571 Ridolfi Plot",
                 "dateChip": "1568",
                 "lessonIndex": 10,
                 "stageIndex": 0,
@@ -2134,20 +2134,20 @@
                       {
                         "id": "kt3_2_l11_s1_c1_t1",
                         "tier": 5,
-                        "label": "Mary Queen of Scots: Fleeing Scottish",
+                        "label": "Mary Stuart fled to England in May 1568",
                         "lessonIndex": 10,
                         "stageIndex": 0,
                         "searchTerm": "Mary, Queen of Scots",
-                        "gloss": "Mary Queen of Scots: Fleeing Scottish"
+                        "gloss": "Fleeing Scottish imprisonment in 1568, Catholic Mary Stuart held a strong blood claim to England."
                       },
                       {
                         "id": "kt3_2_l11_s1_c1_t2",
                         "tier": 5,
-                        "label": "background: Turned Elizabeth’s nearest",
+                        "label": "Anointed cousin became a magnet for plots",
                         "lessonIndex": 10,
                         "stageIndex": 0,
                         "searchTerm": "background",
-                        "gloss": "background: Turned Elizabeth’s nearest"
+                        "gloss": "Elizabeth refused to execute an anointed queen, leaving Mary as a magnet for Catholic plots."
                       }
                     ]
                   },
@@ -2164,20 +2164,20 @@
                       {
                         "id": "kt3_2_l11_s1_c2_t1",
                         "tier": 5,
-                        "label": "Ridolfi Plot 1571: Italian banker Ridolfi",
+                        "label": "1571 Ridolfi Plot planned Spanish invasion",
                         "lessonIndex": 10,
                         "stageIndex": 1,
                         "searchTerm": "plots",
-                        "gloss": "Ridolfi Plot 1571: Italian banker Ridolfi"
+                        "gloss": "Banker Roberto Ridolfi plotted with Spain and Rome to land 6,000 troops and crown Mary Stuart."
                       },
                       {
                         "id": "kt3_2_l11_s1_c2_t2",
                         "tier": 5,
-                        "label": "Duke of Norfolk: Cost England’s highest",
+                        "label": "Norfolk executed; Elizabeth spared Mary again",
                         "lessonIndex": 10,
                         "stageIndex": 1,
                         "searchTerm": "Roberto Ridolfi",
-                        "gloss": "Duke of Norfolk: Cost England’s highest"
+                        "gloss": "The Ridolfi Plot cost the Duke of Norfolk his head in 1572, yet Elizabeth spared Mary once more."
                       }
                     ]
                   }
@@ -2186,7 +2186,7 @@
               {
                 "id": "kt3_2_l11_s2",
                 "tier": 3,
-                "label": "The Throckmorton Plot & Bond of",
+                "label": "Throckmorton, Babington & 1587 Execution",
                 "dateChip": "1583–1585",
                 "lessonIndex": 10,
                 "stageIndex": 2,
@@ -2206,20 +2206,20 @@
                       {
                         "id": "kt3_2_l11_s2_c1_t1",
                         "tier": 5,
-                        "label": "Throckmorton Plot 1583: Spies exposed",
+                        "label": "1583 Throckmorton exposed Guise invasion plan",
                         "lessonIndex": 10,
                         "stageIndex": 2,
                         "searchTerm": "Francis Throckmorton",
-                        "gloss": "Throckmorton Plot 1583: Spies exposed"
+                        "gloss": "Francis Throckmorton linked Mary Stuart to a planned Spanish-funded French Guise invasion."
                       },
                       {
                         "id": "kt3_2_l11_s2_c1_t2",
                         "tier": 5,
-                        "label": "Duke of Guise: Closed legal loopholes so",
+                        "label": "1584 Bond of Association closed legal trap",
                         "lessonIndex": 10,
                         "stageIndex": 2,
                         "searchTerm": "Bond of Association",
-                        "gloss": "Duke of Guise: Closed legal loopholes so"
+                        "gloss": "Ministers passed the 1584 Bond of Association making anyone profiting from royal murder liable to death."
                       }
                     ]
                   },
@@ -2236,20 +2236,20 @@
                       {
                         "id": "kt3_2_l11_s2_c2_t1",
                         "tier": 5,
-                        "label": "Babington Plot 1586: Double agents smuggled",
+                        "label": "1586 Chartley beer-barrel sting caught ciphers",
                         "lessonIndex": 10,
                         "stageIndex": 3,
                         "searchTerm": "Sir Francis Walsingham",
-                        "gloss": "Babington Plot 1586: Double agents smuggled"
+                        "gloss": "Walsingham and cryptographer Phelippes intercepted Mary’s letters inside Chartley Hall beer barrels."
                       },
                       {
                         "id": "kt3_2_l11_s2_c2_t2",
                         "tier": 5,
-                        "label": "Walsingham: Gave Elizabeth unmistakable",
+                        "label": "Babington letters proved Mary backed murder",
                         "lessonIndex": 10,
                         "stageIndex": 3,
                         "searchTerm": "spy network",
-                        "gloss": "Walsingham: Gave Elizabeth unmistakable"
+                        "gloss": "Mary’s coded approval of Anthony Babington’s 1586 plot gave Elizabeth undeniable written proof."
                       }
                     ]
                   },
@@ -2266,20 +2266,20 @@
                       {
                         "id": "kt3_2_l11_s2_c3_t1",
                         "tier": 5,
-                        "label": "execution 1587: Mary died boldly in crimson",
+                        "label": "8 Feb 1587 Mary executed at Fotheringhay",
                         "lessonIndex": 10,
                         "stageIndex": 4,
                         "searchTerm": "trial",
-                        "gloss": "execution 1587: Mary died boldly in crimson"
+                        "gloss": "Tried under the 1585 Act, Mary died in crimson velvet at Fotheringhay Castle on 8 February 1587."
                       },
                       {
                         "id": "kt3_2_l11_s2_c3_t2",
                         "tier": 5,
-                        "label": "Fotheringhay Castle: Eliminated every",
+                        "label": "Ended domestic plots; gave Spain war pretext",
                         "lessonIndex": 10,
                         "stageIndex": 4,
                         "searchTerm": "Fotheringhay Castle",
-                        "gloss": "Fotheringhay Castle: Eliminated every"
+                        "gloss": "Mary’s execution ended English Catholic replacement plots while giving Philip II final excuse to invade."
                       }
                     ]
                   }
@@ -2288,7 +2288,7 @@
               {
                 "id": "kt3_2_l12_s1",
                 "tier": 3,
-                "label": "Reasons for Conflict: Trade, Religion &",
+                "label": "Causes of Spain War, Nonsuch & 1587 Cadiz",
                 "dateChip": "1568–1585",
                 "lessonIndex": 11,
                 "stageIndex": 0,
@@ -2308,20 +2308,20 @@
                       {
                         "id": "kt3_2_l12_s1_c1_t1",
                         "tier": 5,
-                        "label": "conflict with Spain: Privateering",
+                        "label": "Raids, faith & 1585 Treaty of Nonsuch",
                         "lessonIndex": 11,
                         "stageIndex": 0,
                         "searchTerm": "conflict with Spain",
-                        "gloss": "conflict with Spain: Privateering"
+                        "gloss": "New World privateering, religious rivalry, and the 1585 Treaty of Nonsuch backing Dutch rebels caused war."
                       },
                       {
                         "id": "kt3_2_l12_s1_c1_t2",
                         "tier": 5,
-                        "label": "reasons: Convinced Catholic Philip II that",
+                        "label": "Philip II invaded to save Spanish Netherlands",
                         "lessonIndex": 11,
                         "stageIndex": 0,
                         "searchTerm": "politics",
-                        "gloss": "reasons: Convinced Catholic Philip II that"
+                        "gloss": "Convinced England threatened his empire, Philip II resolved to conquer Protestant England."
                       }
                     ]
                   },
@@ -2338,20 +2338,20 @@
                       {
                         "id": "kt3_2_l12_s1_c2_t1",
                         "tier": 5,
-                        "label": "Cadiz 1587: Drake burned thirty Spanish",
+                        "label": "1587 Cadiz raid burned 30 ships & stave wood",
                         "lessonIndex": 11,
                         "stageIndex": 1,
                         "searchTerm": "Spanish Armada",
-                        "gloss": "Cadiz 1587: Drake burned thirty Spanish"
+                        "gloss": "Drake’s 1587 raid on Cadiz destroyed 30 ships and seasoned barrel staves, delaying Spain a year."
                       },
                       {
                         "id": "kt3_2_l12_s1_c2_t2",
                         "tier": 5,
-                        "label": "Singeing the King’s Beard: Sabotaged",
+                        "label": "Rotting food & poor tactics hurt Sidonia",
                         "lessonIndex": 11,
                         "stageIndex": 1,
                         "searchTerm": "Drake’s raids",
-                        "gloss": "Singeing the King’s Beard: Sabotaged"
+                        "gloss": "‘Singeing the King’s Beard’ left Armada food rotting and forced seasick Medina Sidonia into rigid orders."
                       }
                     ]
                   }
@@ -2360,7 +2360,7 @@
               {
                 "id": "kt3_2_l12_s2",
                 "tier": 3,
-                "label": "Channel Crescent Formation & the Calais",
+                "label": "Channel Crescent, Calais Fireships & Gravelines",
                 "dateChip": "July–7 Aug 1588",
                 "lessonIndex": 11,
                 "stageIndex": 2,
@@ -2380,20 +2380,20 @@
                       {
                         "id": "kt3_2_l12_s2_c1_t1",
                         "tier": 5,
-                        "label": "Channel crescent formation: Tight Spanish",
+                        "label": "Channel crescent shield resisted gunfire",
                         "lessonIndex": 11,
                         "stageIndex": 2,
                         "searchTerm": "Channel crescent formation",
-                        "gloss": "Channel crescent formation: Tight Spanish"
+                        "gloss": "Spain’s tight crescent formation repelled long-range English gunfire all the way to Calais."
                       },
                       {
                         "id": "kt3_2_l12_s2_c1_t2",
                         "tier": 5,
-                        "label": "Calais fireships: Broke Spain’s unbreakable",
+                        "label": "7 Aug Calais fireships scattered Spanish fleet",
                         "lessonIndex": 11,
                         "stageIndex": 2,
                         "searchTerm": "course",
-                        "gloss": "Calais fireships: Broke Spain’s unbreakable"
+                        "gloss": "Eight English fireships on 7 August 1588 forced Spanish captains to cut cables and break formation."
                       }
                     ]
                   },
@@ -2401,7 +2401,7 @@
                     "id": "kt3_2_l12_s2_c2",
                     "tier": 4,
                     "tag": "Q1 Interpret",
-                    "label": "Battle of Gravelines, Tilbury Speech &",
+                    "label": "Battle of Gravelines, Tilbury & Storms",
                     "lessonIndex": 11,
                     "stageIndex": 3,
                     "searchTerm": "8 August 1588",
@@ -2410,20 +2410,20 @@
                       {
                         "id": "kt3_2_l12_s2_c2_t1",
                         "tier": 5,
-                        "label": "Battle of Gravelines: English broadsides",
+                        "label": "8 Aug Gravelines broadsides battered galleons",
                         "lessonIndex": 11,
                         "stageIndex": 3,
                         "searchTerm": "8 August 1588",
-                        "gloss": "Battle of Gravelines: English broadsides"
+                        "gloss": "Agile race-built English ships with four-wheeled carriages battered isolated galleons off Gravelines."
                       },
                       {
                         "id": "kt3_2_l12_s2_c2_t2",
                         "tier": 5,
-                        "label": "Tilbury speech: Turned tactical English",
+                        "label": "Tilbury speech rallied troops; gales wrecked",
                         "lessonIndex": 11,
                         "stageIndex": 3,
                         "searchTerm": "Battle of Gravelines",
-                        "gloss": "Tilbury speech: Turned tactical English"
+                        "gloss": "While Elizabeth rallied troops at Tilbury, Atlantic gales sank nearly half the Armada round Ireland."
                       }
                     ]
                   },
@@ -2440,20 +2440,20 @@
                       {
                         "id": "kt3_2_l12_s2_c3_t1",
                         "tier": 5,
-                        "label": "defeat of the Spanish Armada: Technology",
+                        "label": "Ships, fireships, errors & storms won 1588",
                         "lessonIndex": 11,
                         "stageIndex": 4,
                         "searchTerm": "tactics and technology",
-                        "gloss": "defeat of the Spanish Armada: Technology"
+                        "gloss": "Agile galleons, gun carriages, Calais fireships, Parma rendezvous flaws, and storms defeated Spain."
                       },
                       {
                         "id": "kt3_2_l12_s2_c3_t2",
                         "tier": 5,
-                        "label": "English victory: Made Elizabeth an immortal",
+                        "label": "Boosted Protestant pride; war lasted to 1604",
                         "lessonIndex": 11,
                         "stageIndex": 4,
                         "searchTerm": "significance",
-                        "gloss": "English victory: Made Elizabeth an immortal"
+                        "gloss": "Victory cemented Elizabeth’s Protestant legend even though Anglo-Spanish sea war continued until 1604."
                       }
                     ]
                   }
@@ -2465,18 +2465,18 @@
             "id": "kt3_3",
             "code": "3.3",
             "tier": 2,
-            "label": "3.3 3. Conflict with Spain: causes",
+            "label": "3.3 Conflict with Spain: Causes & Navy",
             "dateChip": "1559–1588",
             "lessonIndex": 8,
             "stageIndex": 0,
             "searchTerm": "Middle Way",
-            "q2Chain": "Elizabeth’s ‘Middle → The Northern Rebellion → Elizabeth’s Excommunicat",
+            "q2Chain": "Elizabeth’s ‘Middle Way’ → The 1569 Northern Rebellion → Elizabeth’s Excommunication",
             "gloss": "3. Conflict with Spain: causes and naval rivalry: Reasons for conflict with Philip II’s Spain: religion, politics, Netherlands intervention, and Drake’s raids Cadiz 1587; Naval warfare: English race-built galleons vs Spanish galleons, tactics, and leadership",
             "children": [
               {
                 "id": "kt3_3_l9_s1",
                 "tier": 3,
-                "label": "Elizabeth’s ‘Middle Way’ Religious",
+                "label": "1559 ‘Middle Way’ & Northern Rebellion",
                 "dateChip": "1559–1568",
                 "lessonIndex": 8,
                 "stageIndex": 0,
@@ -2496,20 +2496,20 @@
                       {
                         "id": "kt3_3_l9_s1_c1_t1",
                         "tier": 5,
-                        "label": "religious matters: Elizabeth designed a",
+                        "label": "1559 Settlement blended Protestant & Catholic",
                         "lessonIndex": 8,
                         "stageIndex": 0,
                         "searchTerm": "religious matters",
-                        "gloss": "religious matters: Elizabeth designed a"
+                        "gloss": "The 1559 Supremacy and Uniformity Acts named Elizabeth Supreme Governor while keeping bishops and robes."
                       },
                       {
                         "id": "kt3_3_l9_s1_c1_t2",
                         "tier": 5,
-                        "label": "Middle Way: Won quiet outward conformity",
+                        "label": "Middle Way won broad outward conformity",
                         "lessonIndex": 8,
                         "stageIndex": 0,
                         "searchTerm": "Act of Supremacy",
-                        "gloss": "Middle Way: Won quiet outward conformity"
+                        "gloss": "Elizabeth’s moderate settlement kept outward peace among most subjects during her first decade."
                       }
                     ]
                   },
@@ -2526,20 +2526,20 @@
                       {
                         "id": "kt3_3_l9_s1_c2_t1",
                         "tier": 5,
-                        "label": "Northern Rebellion 1569: Mary Queen of",
+                        "label": "1569 Northern Earls held Mass in Durham",
                         "lessonIndex": 8,
                         "stageIndex": 1,
                         "searchTerm": "Northern Rebellion",
-                        "gloss": "Northern Rebellion 1569: Mary Queen of"
+                        "gloss": "Loss of court patronage and plots for Mary Stuart pushed Catholic earls to take Durham Cathedral in 1569."
                       },
                       {
                         "id": "kt3_3_l9_s1_c2_t2",
                         "tier": 5,
-                        "label": "Earl of Northumberland: Proved northern",
+                        "label": "Revolt collapsed quickly against royal troops",
                         "lessonIndex": 8,
                         "stageIndex": 1,
                         "searchTerm": "Durham Cathedral",
-                        "gloss": "Earl of Northumberland: Proved northern"
+                        "gloss": "The Northern Rebellion lacked national support and collapsed, though it rattled Protestant councillors."
                       }
                     ]
                   }
@@ -2548,7 +2548,7 @@
               {
                 "id": "kt3_3_l9_s2",
                 "tier": 3,
-                "label": "Elizabeth’s Excommunication: The 1570",
+                "label": "1570 Papal Bull, Jesuit Priests & Recusancy Laws",
                 "dateChip": "1570",
                 "lessonIndex": 8,
                 "stageIndex": 2,
@@ -2568,20 +2568,20 @@
                       {
                         "id": "kt3_3_l9_s2_c1_t1",
                         "tier": 5,
-                        "label": "excommunication: Pope Pius V declared",
+                        "label": "1570 Papal Bull excommunicated Elizabeth",
                         "lessonIndex": 8,
                         "stageIndex": 2,
                         "searchTerm": "Pope Pius V",
-                        "gloss": "excommunication: Pope Pius V declared"
+                        "gloss": "Pope Pius V’s 1570 Bull Regnans in Excelsis absolved English Catholics from obeying Elizabeth."
                       },
                       {
                         "id": "kt3_3_l9_s2_c1_t2",
                         "tier": 5,
-                        "label": "Papal Bull 1570: Turned loyal English",
+                        "label": "Turned private Catholic faith into treason",
                         "lessonIndex": 8,
                         "stageIndex": 2,
                         "searchTerm": "Regnans in Excelsis",
-                        "gloss": "Papal Bull 1570: Turned loyal English"
+                        "gloss": "Excommunication made loyal English Catholics look like suspected traitors to Privy Councillors."
                       }
                     ]
                   },
@@ -2598,20 +2598,20 @@
                       {
                         "id": "kt3_3_l9_s2_c2_t1",
                         "tier": 5,
-                        "label": "missionaries: Young English priests trained",
+                        "label": "Douai & 1580 Jesuits hid in priest holes",
                         "lessonIndex": 8,
                         "stageIndex": 3,
                         "searchTerm": "William Allen",
-                        "gloss": "missionaries: Young English priests trained"
+                        "gloss": "Douai seminary priests and Jesuits like Edmund Campion (1580) toured gentry chapels in secret."
                       },
                       {
                         "id": "kt3_3_l9_s2_c2_t2",
                         "tier": 5,
-                        "label": "Douai seminary: Kept devout Catholic gentry",
+                        "label": "Kept gentry Catholic despite royal manhunts",
                         "lessonIndex": 8,
                         "stageIndex": 3,
                         "searchTerm": "Jesuits",
-                        "gloss": "Douai seminary: Kept devout Catholic gentry"
+                        "gloss": "Missionary priests sustained devout Catholic gentry despite Walsingham’s hunts and Campion’s execution."
                       }
                     ]
                   },
@@ -2619,7 +2619,7 @@
                     "id": "kt3_3_l9_s2_c3",
                     "tier": 4,
                     "tag": "Q3 Account",
-                    "label": "Recusancy Fines, Repression & Divided",
+                    "label": "Recusancy Fines, Repression & Catholic Loyalty",
                     "lessonIndex": 8,
                     "stageIndex": 4,
                     "searchTerm": "recusancy laws",
@@ -2628,20 +2628,20 @@
                       {
                         "id": "kt3_3_l9_s2_c3_t1",
                         "tier": 5,
-                        "label": "recusancy laws: Crushing £20 fines and the",
+                        "label": "£20 monthly fines (1581) & 1585 Priests Act",
                         "lessonIndex": 8,
                         "stageIndex": 4,
                         "searchTerm": "recusancy laws",
-                        "gloss": "recusancy laws: Crushing £20 fines and the"
+                        "gloss": "Parliament crushed open recusancy with £20 monthly fines (1581) and made Catholic priesthood treason (1585)."
                       },
                       {
                         "id": "kt3_3_l9_s2_c3_t2",
                         "tier": 5,
-                        "label": "£20 monthly fine: Proved relentless state",
+                        "label": "Under 2% recusants; most stayed loyal 1588",
                         "lessonIndex": 8,
                         "stageIndex": 4,
                         "searchTerm": "Margaret Clitherow",
-                        "gloss": "£20 monthly fine: Proved relentless state"
+                        "gloss": "State pressure reduced open Catholics below 2%, yet most English Catholics stayed loyal in 1588."
                       }
                     ]
                   }
@@ -2653,18 +2653,18 @@
             "id": "kt3_4",
             "code": "3.4",
             "tier": 2,
-            "label": "3.4 4. The Spanish Armada: defeat and",
+            "label": "3.4 The Spanish Armada (1588)",
             "dateChip": "1559–1588",
             "lessonIndex": 8,
             "stageIndex": 0,
             "searchTerm": "Middle Way",
-            "q2Chain": "Elizabeth’s ‘Middle → The Northern Rebellion → Elizabeth’s Excommunicat",
+            "q2Chain": "Elizabeth’s ‘Middle Way’ → The 1569 Northern Rebellion → Elizabeth’s Excommunication",
             "gloss": "4. The Spanish Armada (1588): defeat and consequences: Course of the Armada: Channel crescent formation, Calais fireships, Battle of Gravelines, and storms; Reasons for English victory and the political/religious significance of defeat for Elizabeth’s reign",
             "children": [
               {
                 "id": "kt3_4_l9_s1",
                 "tier": 3,
-                "label": "Elizabeth’s ‘Middle Way’ Religious",
+                "label": "1559 ‘Middle Way’ & Northern Rebellion",
                 "dateChip": "1559–1568",
                 "lessonIndex": 8,
                 "stageIndex": 0,
@@ -2684,20 +2684,20 @@
                       {
                         "id": "kt3_4_l9_s1_c1_t1",
                         "tier": 5,
-                        "label": "religious matters: Elizabeth designed a",
+                        "label": "1559 Settlement blended Protestant & Catholic",
                         "lessonIndex": 8,
                         "stageIndex": 0,
                         "searchTerm": "religious matters",
-                        "gloss": "religious matters: Elizabeth designed a"
+                        "gloss": "The 1559 Supremacy and Uniformity Acts named Elizabeth Supreme Governor while keeping bishops and robes."
                       },
                       {
                         "id": "kt3_4_l9_s1_c1_t2",
                         "tier": 5,
-                        "label": "Middle Way: Won quiet outward conformity",
+                        "label": "Middle Way won broad outward conformity",
                         "lessonIndex": 8,
                         "stageIndex": 0,
                         "searchTerm": "Act of Supremacy",
-                        "gloss": "Middle Way: Won quiet outward conformity"
+                        "gloss": "Elizabeth’s moderate settlement kept outward peace among most subjects during her first decade."
                       }
                     ]
                   },
@@ -2714,20 +2714,20 @@
                       {
                         "id": "kt3_4_l9_s1_c2_t1",
                         "tier": 5,
-                        "label": "Northern Rebellion 1569: Mary Queen of",
+                        "label": "1569 Northern Earls held Mass in Durham",
                         "lessonIndex": 8,
                         "stageIndex": 1,
                         "searchTerm": "Northern Rebellion",
-                        "gloss": "Northern Rebellion 1569: Mary Queen of"
+                        "gloss": "Loss of court patronage and plots for Mary Stuart pushed Catholic earls to take Durham Cathedral in 1569."
                       },
                       {
                         "id": "kt3_4_l9_s1_c2_t2",
                         "tier": 5,
-                        "label": "Earl of Northumberland: Proved northern",
+                        "label": "Revolt collapsed quickly against royal troops",
                         "lessonIndex": 8,
                         "stageIndex": 1,
                         "searchTerm": "Durham Cathedral",
-                        "gloss": "Earl of Northumberland: Proved northern"
+                        "gloss": "The Northern Rebellion lacked national support and collapsed, though it rattled Protestant councillors."
                       }
                     ]
                   }
@@ -2736,7 +2736,7 @@
               {
                 "id": "kt3_4_l9_s2",
                 "tier": 3,
-                "label": "Elizabeth’s Excommunication: The 1570",
+                "label": "1570 Papal Bull, Jesuit Priests & Recusancy Laws",
                 "dateChip": "1570",
                 "lessonIndex": 8,
                 "stageIndex": 2,
@@ -2756,20 +2756,20 @@
                       {
                         "id": "kt3_4_l9_s2_c1_t1",
                         "tier": 5,
-                        "label": "excommunication: Pope Pius V declared",
+                        "label": "1570 Papal Bull excommunicated Elizabeth",
                         "lessonIndex": 8,
                         "stageIndex": 2,
                         "searchTerm": "Pope Pius V",
-                        "gloss": "excommunication: Pope Pius V declared"
+                        "gloss": "Pope Pius V’s 1570 Bull Regnans in Excelsis absolved English Catholics from obeying Elizabeth."
                       },
                       {
                         "id": "kt3_4_l9_s2_c1_t2",
                         "tier": 5,
-                        "label": "Papal Bull 1570: Turned loyal English",
+                        "label": "Turned private Catholic faith into treason",
                         "lessonIndex": 8,
                         "stageIndex": 2,
                         "searchTerm": "Regnans in Excelsis",
-                        "gloss": "Papal Bull 1570: Turned loyal English"
+                        "gloss": "Excommunication made loyal English Catholics look like suspected traitors to Privy Councillors."
                       }
                     ]
                   },
@@ -2786,20 +2786,20 @@
                       {
                         "id": "kt3_4_l9_s2_c2_t1",
                         "tier": 5,
-                        "label": "missionaries: Young English priests trained",
+                        "label": "Douai & 1580 Jesuits hid in priest holes",
                         "lessonIndex": 8,
                         "stageIndex": 3,
                         "searchTerm": "William Allen",
-                        "gloss": "missionaries: Young English priests trained"
+                        "gloss": "Douai seminary priests and Jesuits like Edmund Campion (1580) toured gentry chapels in secret."
                       },
                       {
                         "id": "kt3_4_l9_s2_c2_t2",
                         "tier": 5,
-                        "label": "Douai seminary: Kept devout Catholic gentry",
+                        "label": "Kept gentry Catholic despite royal manhunts",
                         "lessonIndex": 8,
                         "stageIndex": 3,
                         "searchTerm": "Jesuits",
-                        "gloss": "Douai seminary: Kept devout Catholic gentry"
+                        "gloss": "Missionary priests sustained devout Catholic gentry despite Walsingham’s hunts and Campion’s execution."
                       }
                     ]
                   },
@@ -2807,7 +2807,7 @@
                     "id": "kt3_4_l9_s2_c3",
                     "tier": 4,
                     "tag": "Q4 Site Study",
-                    "label": "Recusancy Fines, Repression & Divided",
+                    "label": "Recusancy Fines, Repression & Catholic Loyalty",
                     "lessonIndex": 8,
                     "stageIndex": 4,
                     "searchTerm": "recusancy laws",
@@ -2816,20 +2816,20 @@
                       {
                         "id": "kt3_4_l9_s2_c3_t1",
                         "tier": 5,
-                        "label": "recusancy laws: Crushing £20 fines and the",
+                        "label": "£20 monthly fines (1581) & 1585 Priests Act",
                         "lessonIndex": 8,
                         "stageIndex": 4,
                         "searchTerm": "recusancy laws",
-                        "gloss": "recusancy laws: Crushing £20 fines and the"
+                        "gloss": "Parliament crushed open recusancy with £20 monthly fines (1581) and made Catholic priesthood treason (1585)."
                       },
                       {
                         "id": "kt3_4_l9_s2_c3_t2",
                         "tier": 5,
-                        "label": "£20 monthly fine: Proved relentless state",
+                        "label": "Under 2% recusants; most stayed loyal 1588",
                         "lessonIndex": 8,
                         "stageIndex": 4,
                         "searchTerm": "Margaret Clitherow",
-                        "gloss": "£20 monthly fine: Proved relentless state"
+                        "gloss": "State pressure reduced open Catholics below 2%, yet most English Catholics stayed loyal in 1588."
                       }
                     ]
                   }
@@ -2856,18 +2856,18 @@
             "id": "kt4_1",
             "code": "4.1",
             "tier": 2,
-            "label": "4.1 1. Specified Site Enquiry",
+            "label": "4.1 Specified Historic Environment Sites",
             "dateChip": "2027–2029 Exam Sites",
             "lessonIndex": 12,
             "stageIndex": 0,
             "searchTerm": "Historic environment",
-            "q2Chain": "Mastering the Five Histo → 2027 Specified Site → 2028 Specified Site",
+            "q2Chain": "Five Historic Lenses → 2027 Site: Spanish Armada → 2028 Kenilworth & 2029 Burghley",
             "gloss": "1. Specified Site Enquiry (5 AQA Lenses: Location, Function, Structure, People, Culture): Location, physical layout, architectural/terrain features, and functions of the specified site 2027 Spanish Armada; 2028 Kenilworth Castle; 2029 Burghley’s Almshouses; Key people connected with the site and how its physical features reflect Elizabethan politics, wealth, religion, poverty, or warfare; Using site-specific physical evidence to evaluate 16-mark Paper 2B Question 4 historical statements",
             "children": [
               {
                 "id": "kt4_1_l13_s1",
                 "tier": 3,
-                "label": "Mastering the Five Historic Environment",
+                "label": "Five Historic Environment Lenses & 2027 Armada",
                 "dateChip": "2027–2029 Sites",
                 "lessonIndex": 12,
                 "stageIndex": 0,
@@ -2887,20 +2887,20 @@
                       {
                         "id": "kt4_1_l13_s1_c1_t1",
                         "tier": 5,
-                        "label": "historic environment: AQA Paper 2B Question",
+                        "label": "Paper 2B Q4 tests 5 site-study lenses",
                         "lessonIndex": 12,
                         "stageIndex": 0,
                         "searchTerm": "historic environment",
-                        "gloss": "historic environment: AQA Paper 2B Question"
+                        "gloss": "Examiners test location, function, structure, design, and people against Elizabethan society."
                       },
                       {
                         "id": "kt4_1_l13_s1_c1_t2",
                         "tier": 5,
-                        "label": "location: Turns architectural details",
+                        "label": "Links site features to power & values",
                         "lessonIndex": 12,
                         "stageIndex": 0,
                         "searchTerm": "Elizabethan England",
-                        "gloss": "location: Turns architectural details"
+                        "gloss": "Top answers turn naval geography and stonework into sharp arguments about Elizabethan power."
                       }
                     ]
                   },
@@ -2917,20 +2917,20 @@
                       {
                         "id": "kt4_1_l13_s1_c2_t1",
                         "tier": 5,
-                        "label": "2027 Spanish Armada: Narrow Channel",
+                        "label": "2027 Armada: Channel & shallow Dunkirk flats",
                         "lessonIndex": 12,
                         "stageIndex": 1,
                         "searchTerm": "2027",
-                        "gloss": "2027 Spanish Armada: Narrow Channel"
+                        "gloss": "Narrow Channel tides and shallow Dunkirk ports prevented Parma’s barges joining Medina Sidonia."
                       },
                       {
                         "id": "kt4_1_l13_s1_c2_t2",
                         "tier": 5,
-                        "label": "English Channel: Connects Matthew Baker’s",
+                        "label": "Baker’s galleons & beacons saved England",
                         "lessonIndex": 12,
                         "stageIndex": 1,
                         "searchTerm": "The Spanish Armada",
-                        "gloss": "English Channel: Connects Matthew Baker’s"
+                        "gloss": "Matthew Baker’s agile race-built hulls and coastal warning beacons proved decisive in 1588."
                       }
                     ]
                   }
@@ -2939,7 +2939,7 @@
               {
                 "id": "kt4_1_l13_s2",
                 "tier": 3,
-                "label": "2028 Specified Site: Kenilworth Castle",
+                "label": "2028 Kenilworth, 2029 Burghley & Q4 Strategy",
                 "dateChip": "2028 Site · 1563–1575",
                 "lessonIndex": 12,
                 "stageIndex": 2,
@@ -2959,20 +2959,20 @@
                       {
                         "id": "kt4_1_l13_s2_c1_t1",
                         "tier": 5,
-                        "label": "2028 Kenilworth Castle: Dudley turned a",
+                        "label": "2028 Kenilworth: Dudley’s Renaissance palace",
                         "lessonIndex": 12,
                         "stageIndex": 2,
                         "searchTerm": "Kenilworth Castle",
-                        "gloss": "2028 Kenilworth Castle: Dudley turned a"
+                        "gloss": "Robert Dudley rebuilt Kenilworth Castle with four-storey glass rooms and gardens for 1575’s 19-day visit."
                       },
                       {
                         "id": "kt4_1_l13_s2_c1_t2",
                         "tier": 5,
-                        "label": "Robert Dudley: Showcases Tudor patronage",
+                        "label": "Showcases patronage & shift from warfare",
                         "lessonIndex": 12,
                         "stageIndex": 2,
                         "searchTerm": "politics",
-                        "gloss": "Robert Dudley: Showcases Tudor patronage"
+                        "gloss": "Kenilworth displays Tudor court patronage, marriage ambition, and the shift from castles to display."
                       }
                     ]
                   },
@@ -2980,7 +2980,7 @@
                     "id": "kt4_1_l13_s2_c2",
                     "tier": 4,
                     "tag": "Q4 Site Study",
-                    "label": "2029 Specified Site: Lord Burghley’s",
+                    "label": "2029 Site: Lord Burghley’s Almshouses",
                     "lessonIndex": 12,
                     "stageIndex": 3,
                     "searchTerm": "2029",
@@ -2989,20 +2989,20 @@
                       {
                         "id": "kt4_1_l13_s2_c2_t1",
                         "tier": 5,
-                        "label": "2029 Burghley’s Almshouses: Elderly",
+                        "label": "2029 Burghley: 1597 stone homes for 12 elders",
                         "lessonIndex": 12,
                         "stageIndex": 3,
                         "searchTerm": "2029",
-                        "gloss": "2029 Burghley’s Almshouses: Elderly"
+                        "gloss": "William Cecil rebuilt Stamford’s bridge hospital in 1597 for twelve deserving local elderly men."
                       },
                       {
                         "id": "kt4_1_l13_s2_c2_t2",
                         "tier": 5,
-                        "label": "William Cecil: Links Great Rebuilding",
+                        "label": "Reflects Tudor divide of worthy vs idle poor",
                         "lessonIndex": 12,
                         "stageIndex": 3,
                         "searchTerm": "Lord Burghley’s Almshouses",
-                        "gloss": "William Cecil: Links Great Rebuilding"
+                        "gloss": "Strict church-going rules and stone dignity link Cecil’s charity to the 1601 Poor Law."
                       }
                     ]
                   },
@@ -3010,7 +3010,7 @@
                     "id": "kt4_1_l13_s2_c3",
                     "tier": 4,
                     "tag": "Q1 Interpret",
-                    "label": "Answering Paper 2B Question 4 & Launching the",
+                    "label": "Answering Paper 2B Question 4 & Site Studies",
                     "lessonIndex": 12,
                     "stageIndex": 4,
                     "searchTerm": "site-specific",
@@ -3019,20 +3019,20 @@
                       {
                         "id": "kt4_1_l13_s2_c3_t1",
                         "tier": 5,
-                        "label": "Paper 2B Question 4: High-scoring Question",
+                        "label": "Weigh named factor vs 2 rivals using details",
                         "lessonIndex": 12,
                         "stageIndex": 4,
                         "searchTerm": "site-specific",
-                        "gloss": "Paper 2B Question 4: High-scoring Question"
+                        "gloss": "Level 4 Q4 essays evaluate the named factor with crisp site facts before weighing two alternatives."
                       },
                       {
                         "id": "kt4_1_l13_s2_c3_t2",
                         "tier": 5,
-                        "label": "16 marks: Unlocks full access below to",
+                        "label": "Use 2027–29 site tours & 16-mark essays",
                         "lessonIndex": 12,
                         "stageIndex": 4,
                         "searchTerm": "evidence",
-                        "gloss": "16 marks: Unlocks full access below to"
+                        "gloss": "Site evidence across 2027 Armada, 2028 Kenilworth, and 2029 Burghley unlocks top Q4 marks."
                       }
                     ]
                   }
