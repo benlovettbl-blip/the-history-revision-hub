@@ -480,6 +480,14 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
           <i class="fa-solid fa-play"></i>
           <span>${mobileHasSavedResume ? `Resume L${mobileResumeIdx + 1}` : 'Start Lesson 1'}</span>
         </button>
+        ${
+          hasExamHub
+            ? `<button type="button" class="hh-mus-pill hh-mus-pill-revise" onclick="window.hhOpenGcseGuidedRevision && window.hhOpenGcseGuidedRevision('${unitId}')">
+                <i class="fa-solid fa-bolt" style="color:#fde047;"></i>
+                <span>10m Revise</span>
+              </button>`
+            : ''
+        }
         <button type="button" class="hh-mus-pill" onclick="window.switchView && window.switchView('interactive', '${unitId}', false, { mode: 'mcq' })">
           <i class="fa-solid fa-bolt" style="color:#fbbf24;"></i>
           <span>Topic Quiz</span>
@@ -595,6 +603,10 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
             ${
               hasExamHub
                 ? `
+              <button type="button" id="unit-bar-btn-revise" onclick="window.hhOpenGcseGuidedRevision && window.hhOpenGcseGuidedRevision('${unitId}')" style="background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%); color: #ffffff; border: 1px solid #60a5fa; border-radius: 7px; padding: 6px 12px; font-size: 0.78rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 2px 8px rgba(37, 99, 235, 0.3);" title="Launch 10-Minute Guided Revision on this course">
+                <i class="fa-solid fa-bolt" style="color: #fde047;"></i>
+                <span>10-Min Revision</span>
+              </button>
               <button type="button" onclick="window.switchView && window.switchView('mock-exams', '${unitId}')" style="background: #1e293b; color: #c7d2fe; border: 1px solid #6366f1; border-radius: 7px; padding: 6px 12px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;" title="Open Paper Structure, Exam Questions, Grade 9 Answers, Spec Mind Map & Mock Papers">
                 <i class="fa-solid fa-file-signature" style="color: #818cf8;"></i>
                 <span>Exam &amp; Spec Hub</span>

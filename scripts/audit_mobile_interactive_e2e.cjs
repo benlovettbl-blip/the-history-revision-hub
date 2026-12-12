@@ -423,149 +423,94 @@ async function runE2E() {
       `Exam Trainer Search/Tariff failed: ${JSON.stringify(searchAndTariff)}`,
     );
 
-    // 2B. Open Lesson 0 -> Click Practise -> Test All 4 Drills (PEEL, 60s Plan, Be the Examiner, Speak / Blurt)
+    // 2B. Open Lesson 0 -> Test Clean 3-Tool Card (Try It, Spot the Cap, Grade 9 Answer + Blur)
     await page.click('.met-lesson-row[data-lesson-index="0"]');
     await page.waitForSelector('.met-question-card', { timeout: 8000 });
 
-    // Drill 1: PEEL Builder
-    const peelResult = await page.evaluate(async () => {
+    // Tool 1: Try It (Mode toggle + input + Compare with Grade 9 Answer + Self-Check)
+    const tryResult = await page.evaluate(async () => {
       const card = document.querySelector('.met-question-card');
-      card?.querySelector('[data-met-action="toggle-practise"]')?.click();
+      card?.querySelector('[data-met-action="toggle-try"]')?.click();
       await new Promise((r) => setTimeout(r, 80));
 
-      // Tap all 4 PEEL tiles
-      const tiles = Array.from(document.querySelectorAll('.met-question-card [data-met-action="toggle-peel-tile"]'));
-      for (const t of tiles) {
-        t.click();
-        await new Promise((r) => setTimeout(r, 25));
+      const paperBtn = card?.querySelector('[data-met-action="switch-try-mode"][data-mode="paper"]');
+      const typeBtn = card?.querySelector('[data-met-action="switch-try-mode"][data-mode="type"]');
+      if (paperBtn && typeBtn && !typeBtn.classList.contains('is-active')) {
+        typeBtn.click();
+        await new Promise((r) => setTimeout(r, 50));
       }
-      // Fill spec blanks by clicking spec chips
-      for (let i = 0; i < 3; i++) {
-        const chips = Array.from(document.querySelectorAll('.met-question-card [data-met-action="pick-spec-chip"]'));
-        if (chips[i]) {
-          chips[i].click();
-          await new Promise((r) => setTimeout(r, 25));
-        }
+
+      const inputs = Array.from(document.querySelectorAll('.met-question-card .met-try-input'));
+      const firstFont = inputs[0] ? parseFloat(getComputedStyle(inputs[0]).fontSize) : 0;
+      if (inputs[0]) {
+        inputs[0].value = 'Kaiser Wilhelm II abdicated in November 1918 and Ebert signed the Armistice alongside the Treaty of Versailles in 1919.';
+        inputs[0].dispatchEvent(new Event('input', { bubbles: true }));
       }
-      document.querySelector('.met-question-card [data-met-action="check-peel"]')?.click();
-      await new Promise((r) => setTimeout(r, 60));
-      const checkedTiles = document.querySelectorAll('.met-question-card .met-peel-tile.is-correct, .met-question-card .met-peel-tile.is-wrong').length;
-      const overflow = document.documentElement.scrollWidth - window.innerWidth;
-      return { tileCount: tiles.length, checkedTiles, overflow };
-    });
-    await shot(page, 'e2e_03_exam_peel_checked.png');
+      document.querySelector('.met-question-card [data-met-action="compare-try-it"]')?.click();
+      await new Promise((r) => setTimeout(r, 80));
 
-    assertCheck(
-      peelResult.tileCount === 4 && peelResult.checkedTiles === 4 && peelResult.overflow <= 1,
-      `Exam Drill 1 (PEEL Builder): 4 tiles ordered, spec chips placed & evaluated (0px overflow)`,
-      `PEEL Builder failed: ${JSON.stringify(peelResult)}`,
-    );
+      const firstCheck = document.querySelector('.met-question-card [data-met-action="toggle-selfcheck"]');
+      firstCheck?.click();
+      await new Promise((r) => setTimeout(r, 50));
 
-    // Drill 2: 60s Plan
-    const planResult = await page.evaluate(async () => {
-      document.querySelector('.met-question-card [data-met-action="switch-drill"][data-drill="plan"]')?.click();
-      await new Promise((r) => setTimeout(r, 60));
-      document.querySelector('.met-question-card [data-met-action="toggle-plan-timer"]')?.click();
-      await new Promise((r) => setTimeout(r, 40));
-
-      const factors = Array.from(document.querySelectorAll('.met-question-card [data-met-action="toggle-plan-factor"]'));
-      factors[0]?.click();
-      await new Promise((r) => setTimeout(r, 25));
-      factors[1]?.click();
-      await new Promise((r) => setTimeout(r, 25));
-
-      const evs = Array.from(document.querySelectorAll('.met-question-card [data-met-action="toggle-plan-ev"]'));
-      evs[0]?.click();
-      await new Promise((r) => setTimeout(r, 25));
-
-      const concs = Array.from(document.querySelectorAll('.met-question-card [data-met-action="select-plan-conc"]'));
-      concs[0]?.click();
-      await new Promise((r) => setTimeout(r, 25));
-
-      document.querySelector('.met-question-card [data-met-action="check-plan"]')?.click();
-      await new Promise((r) => setTimeout(r, 60));
-      // Stop timer cleanly
-      document.querySelector('.met-question-card [data-met-action="toggle-plan-timer"]')?.click();
       const cardText = document.querySelector('.met-question-card')?.innerText || '';
       return {
-        factorCount: factors.length,
-        concCount: concs.length,
-        hasFeedback: cardText.includes('Plan') || cardText.includes('Factor') || cardText.includes('Judgement'),
+        slotCount: inputs.length,
+        firstFont,
+        hasCompare: cardText.includes('Your Notes') && cardText.includes('Grade 9'),
+        checkedCount: document.querySelectorAll('.met-question-card .met-selfcheck-item.is-checked').length,
         overflow: document.documentElement.scrollWidth - window.innerWidth,
       };
     });
+    await shot(page, 'e2e_03_exam_try_compare.png');
 
     assertCheck(
-      planResult.factorCount >= 2 && planResult.concCount >= 2 && planResult.hasFeedback && planResult.overflow <= 1,
-      `Exam Drill 2 (60s Plan): Factors, evidence & judgement selected and checked`,
-      `60s Plan failed: ${JSON.stringify(planResult)}`,
+      tryResult.slotCount >= 2 && tryResult.firstFont >= 16 && tryResult.hasCompare && tryResult.checkedCount >= 1 && tryResult.overflow <= 1,
+      `Exam Tool 1 (Try It): ${tryResult.slotCount} slots (${tryResult.firstFont}px), compared with Grade 9 & self-checked (0px overflow)`,
+      `Try It failed: ${JSON.stringify(tryResult)}`,
     );
 
-    // Drill 3: Be the Examiner
-    const examinerResult = await page.evaluate(async () => {
-      document.querySelector('.met-question-card [data-met-action="switch-drill"][data-drill="examiner"]')?.click();
+    // Tool 3 (if present): Spot the Cap
+    const capResult = await page.evaluate(async () => {
+      const capBtn = document.querySelector('.met-question-card [data-met-action="toggle-cap"]');
+      if (!capBtn) return { skipped: true, overflow: 0 };
+      capBtn.click();
       await new Promise((r) => setTimeout(r, 60));
-      const flawOpts = Array.from(document.querySelectorAll('.met-question-card [data-met-action="pick-examiner-flaw"]'));
+      const flawOpts = Array.from(document.querySelectorAll('.met-question-card [data-met-action="pick-cap-flaw"]'));
       flawOpts[0]?.click();
       await new Promise((r) => setTimeout(r, 60));
       const cardText = document.querySelector('.met-question-card')?.innerText || '';
       return {
+        skipped: false,
         optCount: flawOpts.length,
-        hasUpgrade: cardText.includes('Upgrade') || cardText.includes('Grade 9') || cardText.includes('Examiner'),
+        hasUpgrade: cardText.includes('Upgrade') || cardText.includes('Diagnosis'),
         overflow: document.documentElement.scrollWidth - window.innerWidth,
       };
     });
 
     assertCheck(
-      examinerResult.optCount >= 3 && examinerResult.hasUpgrade && examinerResult.overflow <= 1,
-      `Exam Drill 3 (Be the Examiner): Flaw diagnosed across ${examinerResult.optCount} options & Examiner Upgrade revealed`,
-      `Be the Examiner failed: ${JSON.stringify(examinerResult)}`,
+      capResult.skipped || (capResult.optCount === 3 && capResult.hasUpgrade && capResult.overflow <= 1),
+      capResult.skipped
+        ? 'Exam Tool 3 (Spot the Cap): cleanly hidden when no lower-band tier exists'
+        : `Exam Tool 3 (Spot the Cap): diagnosed across ${capResult.optCount} options & upgrade revealed`,
+      `Spot the Cap failed: ${JSON.stringify(capResult)}`,
     );
 
-    // Drill 4: Speak / Blurt
-    const blurtResult = await page.evaluate(async () => {
-      document.querySelector('.met-question-card [data-met-action="switch-drill"][data-drill="blurt"]')?.click();
-      await new Promise((r) => setTimeout(r, 60));
-      document.querySelector('.met-question-card [data-met-action="insert-starter"]')?.click();
-      await new Promise((r) => setTimeout(r, 40));
-      const ta = document.querySelector('.met-question-card .met-blurt-textarea');
-      const taFont = ta ? parseFloat(getComputedStyle(ta).fontSize) : 0;
-      if (ta) {
-        ta.value += ' Kaiser Wilhelm abdicated in November 1918, Ebert signed the Armistice and Weimar Constitution in 1919 alongside the Treaty of Versailles reparations and Article 48.';
-        ta.dispatchEvent(new Event('input', { bubbles: true }));
-      }
-      document.querySelector('.met-question-card [data-met-action="self-mark-blurt"]')?.click();
-      await new Promise((r) => setTimeout(r, 80));
-      const cardText = document.querySelector('.met-question-card')?.innerText || '';
-      return {
-        taFont,
-        selfMarked: cardText.includes('Matched') || cardText.includes('Spec') || cardText.includes('Missed') || cardText.includes('Target'),
-        overflow: document.documentElement.scrollWidth - window.innerWidth,
-      };
-    });
-    await shot(page, 'e2e_04_exam_blurt_marked.png');
-
-    assertCheck(
-      blurtResult.taFont >= 16 && blurtResult.selfMarked && blurtResult.overflow <= 1,
-      `Exam Drill 4 (Speak / Blurt): Starter inserted, ${blurtResult.taFont}px textarea self-marked against Edexcel spec targets`,
-      `Speak / Blurt failed: ${JSON.stringify(blurtResult)}`,
-    );
-
-    // 2C. Grade 9 Answer (WAGOLL) + Hide Key Dates & Terms Blur + Individual Chip Tap-to-Reveal
+    // Tool 2: Grade 9 Answer (WAGOLL) + Hide Key Dates & Terms Blur + Individual Chip Tap-to-Reveal
     const wagollResult = await page.evaluate(async () => {
       document.querySelector('.met-question-card [data-met-action="toggle-wagoll"]')?.click();
       await new Promise((r) => setTimeout(r, 80));
       document.querySelector('.met-question-card [data-met-action="toggle-recall-blur"]')?.click();
       await new Promise((r) => setTimeout(r, 80));
-      const drawer = document.querySelector('.met-question-card .met-wagoll-drawer');
-      const inRecallMode = Boolean(drawer?.classList.contains('is-recall-mode'));
-      const firstChip = drawer?.querySelector('.met-recall-chip');
+      const inner = document.querySelector('.met-question-card .met-wagoll-inner');
+      const inRecallMode = Boolean(inner?.classList.contains('is-recall-mode'));
+      const firstChip = inner?.querySelector('.met-recall-chip');
       firstChip?.click();
       await new Promise((r) => setTimeout(r, 50));
       const chipRevealed = Boolean(firstChip?.classList.contains('is-revealed'));
       return {
         inRecallMode,
-        totalChips: drawer?.querySelectorAll('.met-recall-chip').length || 0,
+        totalChips: inner?.querySelectorAll('.met-recall-chip').length || 0,
         chipRevealed,
         overflow: document.documentElement.scrollWidth - window.innerWidth,
       };

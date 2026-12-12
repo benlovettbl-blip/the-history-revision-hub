@@ -59,6 +59,44 @@ import {
   syncMobileBottomNavActiveState,
   closeAnyOpenMobileModalOrDrawer,
 } from './mobile_app_shell.js';
+import { getWeeklySessionCount } from './gcse_revision_store.js';
+
+export function refreshSidebarGcseRevisePill() {
+  if (typeof document === 'undefined') return;
+  const pill = document.getElementById('sidebar-gcse-revise-pill');
+  if (!pill) return;
+  const wk = getWeeklySessionCount();
+  pill.textContent = wk > 0 ? `${wk} this wk` : 'Guided';
+}
+
+export async function openGcseGuidedRevision(rawUnitId = null, options = {}) {
+  if (typeof document === 'undefined') return;
+  const sidebar = document.getElementById('app-sidebar');
+  const overlay = document.querySelector('.sidebar-overlay');
+  if (window.innerWidth < 933 && sidebar) {
+    sidebar.classList.remove('mobile-open');
+    overlay?.classList.remove('active');
+  }
+  const targetUnit =
+    rawUnitId ||
+    state.selectedUnitId ||
+    (typeof window !== 'undefined' && window.currentUnitId) ||
+    'edexcel_medicine';
+  const { launchGuidedRevisionSession } = await import('./gcse_guided_revision.js');
+  const userOnComplete = typeof options.onComplete === 'function' ? options.onComplete : null;
+  await launchGuidedRevisionSession(targetUnit, {
+    ...(options || {}),
+    onComplete: () => {
+      refreshSidebarGcseRevisePill();
+      if (userOnComplete) userOnComplete();
+    },
+  });
+}
+
+if (typeof window !== 'undefined') {
+  window.hhOpenGcseGuidedRevision = openGcseGuidedRevision;
+  window.hhRefreshGcseRevisePill = refreshSidebarGcseRevisePill;
+}
 
 export async function jumpToKeyIndividual(...args) {
   const mod = await import('./key_individuals.js');
@@ -2096,8 +2134,26 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     const unitWorkspace = document.getElementById('sidebar-unit-workspace');
     const staffSection = document.getElementById('sidebar-staff-section');
     const staffDetails = document.getElementById('sidebar-staff-details');
+    const gcseReviseCta = document.getElementById('sidebar-gcse-revise-cta');
     if (globalNav) globalNav.style.display = 'flex';
-    if (unitWorkspace) unitWorkspace.style.display = 'none';
+    if (unitWorkspace) {
+      unitWorkspace.style.display = 'none';
+      unitWorkspace.classList.remove('is-gcse-workspace');
+    }
+    if (gcseReviseCta) {
+      gcseReviseCta.style.display = 'none';
+      gcseReviseCta.onclick = null;
+    }
+    const unitsHeader = document.getElementById('sidebar-units-header');
+    const unitLinksEl = document.getElementById('sidebar-unit-links');
+    if (unitsHeader && !isKs2PortalSession() && !hasOnlyKs2PinnedUnits()) {
+      unitsHeader.setAttribute('aria-expanded', 'true');
+      const headerSpan = unitsHeader.querySelector('span');
+      if (headerSpan) headerSpan.textContent = 'Units of Study';
+      if (unitLinksEl && unitLinksEl.style.display === 'none') {
+        unitLinksEl.style.display = 'flex';
+      }
+    }
 
     const hideRestrictedGlobalForKs2 =
       !isStaffModeActive() && (isKs2PortalSession() || hasOnlyKs2PinnedUnits());
@@ -2625,6 +2681,58 @@ function updateSidebarForUnit(unitId, unitData = {}) {
 
   const sidebarUnitsContainer = document.getElementById('sidebar-unit-links');
   const sidebarUnitsHeader = document.getElementById('sidebar-units-header');
+  const gcseReviseCta = document.getElementById('sidebar-gcse-revise-cta');
+
+  const isTrip = unitData && unitData.type === 'trip';
+  const isOcrUnitNav = String(unitId || '').startsWith('ocr_');
+  const isAqaUnitNav = String(unitId || '').startsWith('aqa_');
+  const isGcseUnitNav =
+    !isTrip &&
+    !isKs2Active &&
+    ([
+      'crime_punishment',
+      'edexcel_medicine',
+      'migrants_britain',
+      'warfare_british_society',
+      'warfare_through_time',
+      'anglo_saxon_norman',
+      'richard_and_john',
+      'henry_viii_ministers',
+      'eee',
+      'american_west',
+      'gcse_cold_war',
+      'cme_new',
+      'russia_soviet_union',
+      'maos_china',
+      'weimar_nazi_germany',
+      'usa',
+    ].includes(unitId) ||
+      isOcrUnitNav ||
+      isAqaUnitNav);
+
+  if (unitWorkspace) {
+    unitWorkspace.classList.toggle('is-gcse-workspace', Boolean(isGcseUnitNav));
+  }
+  if (gcseReviseCta) {
+    if (isGcseUnitNav) {
+      gcseReviseCta.style.display = 'flex';
+      refreshSidebarGcseRevisePill();
+      gcseReviseCta.onclick = (e) => {
+        if (e) e.preventDefault();
+        const curV = appStore.state.currentView || state.currentView;
+        const activeLessonIdx =
+          curV === 'lessons' &&
+          typeof window.currentLessonIndex === 'number' &&
+          window.currentLessonIndex >= 0
+            ? window.currentLessonIndex
+            : null;
+        openGcseGuidedRevision(unitId, { lessonIndex: activeLessonIdx });
+      };
+    } else {
+      gcseReviseCta.style.display = 'none';
+      gcseReviseCta.onclick = null;
+    }
+  }
 
   if (isLocked) {
     if (unitBackBtn) unitBackBtn.style.display = 'none';
@@ -2660,8 +2768,13 @@ function updateSidebarForUnit(unitId, unitData = {}) {
         switchView('dashboard');
       };
     }
-    if (sidebarUnitsContainer) sidebarUnitsContainer.style.display = 'flex';
-    if (sidebarUnitsHeader) sidebarUnitsHeader.style.display = 'block';
+    if (sidebarUnitsHeader) {
+      sidebarUnitsHeader.style.display = 'flex';
+      sidebarUnitsHeader.setAttribute('aria-expanded', 'false');
+      const headerSpan = sidebarUnitsHeader.querySelector('span');
+      if (headerSpan) headerSpan.textContent = 'Switch Course';
+    }
+    if (sidebarUnitsContainer) sidebarUnitsContainer.style.display = 'none';
   }
 
   const navDecisions = document.getElementById('nav-decisions');
@@ -2681,8 +2794,6 @@ function updateSidebarForUnit(unitId, unitData = {}) {
 
   const unitKeystage = document.getElementById('sidebar-unit-keystage');
   const unitTitleEl = document.getElementById('sidebar-unit-title');
-
-  const isTrip = unitData && unitData.type === 'trip';
 
   // Set KeyStage badge
   let ksLabel = 'KS3 HISTORY';
@@ -2966,40 +3077,27 @@ function updateSidebarForUnit(unitId, unitData = {}) {
       navUnitMuseum.onclick = null;
     }
   }
+  const learnGroupLbl = document.getElementById('sidebar-unit-group-learn');
+  if (learnGroupLbl) {
+    learnGroupLbl.textContent = 'Learn';
+  }
   const playGroupLbl = document.getElementById('sidebar-unit-group-play');
   if (playGroupLbl) {
-    playGroupLbl.style.display = isGamesHubEnabledForSchool() ? '' : 'none';
+    playGroupLbl.textContent = isGcseUnitNav ? 'Toolkit' : 'Play';
+    playGroupLbl.style.display =
+      isGcseUnitNav || isGamesHubEnabledForSchool() ? '' : 'none';
   }
   const exploreGroupLbl = document.getElementById('sidebar-unit-group-explore');
   if (exploreGroupLbl) {
-    exploreGroupLbl.style.display =
-      showUnitResearchLabs || showUnitMuseum ? '' : 'none';
+    exploreGroupLbl.style.display = isGcseUnitNav
+      ? 'none'
+      : showUnitResearchLabs || showUnitMuseum
+        ? ''
+        : 'none';
   }
   const reviseGroupLbl = document.getElementById('sidebar-unit-group-revise');
   if (reviseGroupLbl) {
-    const isGcseForGroup =
-      unitId &&
-      ([
-        'crime_punishment',
-        'edexcel_medicine',
-        'anglo_saxon_norman',
-        'henry_viii_ministers',
-        'migrants_britain',
-        'eee',
-        'american_west',
-        'gcse_cold_war',
-        'cme_new',
-        'weimar_nazi_germany',
-        'usa',
-        'russia_soviet_union',
-        'maos_china',
-        'warfare_british_society',
-        'warfare_through_time',
-        'richard_and_john',
-      ].includes(unitId) ||
-        String(unitId).startsWith('aqa_') ||
-        String(unitId).startsWith('ocr_'));
-    reviseGroupLbl.textContent = isGcseForGroup ? 'Revise & Exam' : 'Revise & Recall';
+    reviseGroupLbl.textContent = isGcseUnitNav ? 'Exam Practice' : 'Revise & Recall';
   }
 
   // Interactive Quizzing & Flashcards
@@ -3058,13 +3156,6 @@ function updateSidebarForUnit(unitId, unitData = {}) {
       }, 60);
     };
   }
-
-  const isOcrUnitNav = String(unitId || '').startsWith('ocr_');
-  const isAqaUnitNav = String(unitId || '').startsWith('aqa_');
-  const isGcseUnitNav =
-    ['crime_punishment', 'edexcel_medicine', 'migrants_britain', 'warfare_british_society', 'anglo_saxon_norman', 'richard_and_john', 'henry_viii_ministers', 'eee', 'american_west', 'gcse_cold_war', 'cme_new', 'russia_soviet_union', 'maos_china', 'weimar_nazi_germany', 'usa'].includes(unitId) ||
-    isOcrUnitNav ||
-    isAqaUnitNav;
 
   // GCSE Exam Practice (visible only on GCSE assessment units)
   const hasMockExams = Boolean(

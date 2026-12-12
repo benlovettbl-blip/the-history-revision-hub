@@ -431,15 +431,18 @@ export function applySchoolBrandingAndNavGuards() {
     navArcade.style.display = 'none';
   }
 
+  const isGcseWs = Boolean(
+    document.getElementById('sidebar-unit-workspace')?.classList.contains('is-gcse-workspace'),
+  );
   const playGroupLbl = document.getElementById('sidebar-unit-group-play');
   if (playGroupLbl) {
-    playGroupLbl.style.display = gamesOn ? '' : 'none';
+    playGroupLbl.style.display = isGcseWs || gamesOn ? '' : 'none';
   }
   const exploreGroupLbl = document.getElementById('sidebar-unit-group-explore');
   if (exploreGroupLbl) {
     const labsEl = document.getElementById('nav-unit-research-labs');
     const labsVis = Boolean(labsEl && labsEl.style.display !== 'none');
-    exploreGroupLbl.style.display = labsVis ? '' : 'none';
+    exploreGroupLbl.style.display = isGcseWs ? 'none' : labsVis ? '' : 'none';
   }
 }
 

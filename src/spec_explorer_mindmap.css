@@ -621,6 +621,12 @@
   color: #ffffff;
 }
 
+.sem-act-btn.revise {
+  background: #eff6ff;
+  border-color: #3b82f6;
+  color: #1d4ed8;
+}
+
 .sem-act-btn.wagoll {
   background: #ecfdf5;
   border-color: #10b981;

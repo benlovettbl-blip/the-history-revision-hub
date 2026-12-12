@@ -371,6 +371,16 @@ function renderAnchorDetailsInnerHTML(unitId, anchor) {
             <div class="sem-action-row">
               <button
                 type="button"
+                class="sem-act-btn revise"
+                data-sem-action="launch-guided-revision"
+                data-anchor-id="${escapeHtml(anchor.id)}"
+                data-lesson-index="${anchor.lessonIndex ?? 0}"
+              >
+                <i class="fa-solid fa-bolt"></i>
+                <span>10m Revise</span>
+              </button>
+              <button
+                type="button"
                 class="sem-act-btn primary"
                 data-sem-action="open-question-drawer"
                 data-anchor-id="${escapeHtml(anchor.id)}"
@@ -738,6 +748,9 @@ function renderSpotlightMindMapHTML(tree) {
                 .join('')}
             </div>
             <div class="sem-action-row">
+              <button type="button" class="sem-act-btn revise" data-sem-action="launch-guided-revision" data-anchor-id="${escapeHtml(activeAnchor.id)}" data-lesson-index="${activeAnchor.lessonIndex ?? 0}">
+                <i class="fa-solid fa-bolt"></i><span>10m Revise</span>
+              </button>
               <button type="button" class="sem-act-btn primary" data-sem-action="open-question-drawer" data-anchor-id="${escapeHtml(activeAnchor.id)}" data-lesson-index="${activeAnchor.lessonIndex ?? 0}" data-search="${escapeHtml(activeAnchor.questionSearchTerm || activeAnchor.title)}" data-open-mode="practise">
                 <i class="fa-solid fa-bolt"></i><span>Practise Linked Question</span>
               </button>
@@ -1424,6 +1437,18 @@ function attachSpecExplorerEvents(mountEl) {
         searchTerm,
         openMode,
       });
+      return;
+    }
+
+    if (action === 'launch-guided-revision') {
+      const aId = btn.getAttribute('data-anchor-id') || '';
+      const rawIdx = parseInt(btn.getAttribute('data-lesson-index'), 10);
+      const lessonIndex = Number.isNaN(rawIdx) ? null : rawIdx;
+      const anchorStatus = aId ? getSpecStatus(explorerState.unitId, aId) : 'none';
+      const mode = anchorStatus === 'red' ? 'rusty' : null;
+      if (typeof window !== 'undefined' && typeof window.hhOpenGcseGuidedRevision === 'function') {
+        window.hhOpenGcseGuidedRevision(explorerState.unitId, { lessonIndex, mode });
+      }
       return;
     }
 

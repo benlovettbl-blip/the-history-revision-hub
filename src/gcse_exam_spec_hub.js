@@ -30,6 +30,10 @@ import {
   closeSpecOverlays,
 } from './spec_explorer_mindmap.js';
 import { computeSpecTreeProgress } from './spec_status_store.js';
+import {
+  renderGuidedRevisionHeroCard,
+  launchGuidedRevisionSession,
+} from './gcse_guided_revision.js';
 
 /**
  * Canonical Pearson Edexcel GCSE (9–1) Paper Blueprints across all 6 Hub GCSE courses.
@@ -1450,7 +1454,7 @@ const PAPER_BLUEPRINTS = {
 const hubState = {
   unitId: 'cme_new',
   activeTab: 'questions', // 'questions' | 'spec' | 'mocks' | 'review'
-  blueprintCollapsed: false,
+  blueprintCollapsed: true,
   activeSlotId: null,
   weakFocusMode: false,
   showAllBoards: false,
@@ -1839,8 +1843,26 @@ async function mountActiveTabContent(options = {}) {
   if (rWrap) rWrap.style.display = tab === 'review' ? 'block' : 'none';
 
   if (tab === 'questions') {
-    const specTree = await loadUnitSpecTree(unitId);
+    const [specTree, directory] = await Promise.all([
+      loadUnitSpecTree(unitId),
+      buildUnitExamDirectory(unitId),
+    ]);
     const specProgress = computeSpecTreeProgress(specTree);
+
+    const urlParams =
+      typeof window !== 'undefined' ? new URLSearchParams(window.location.search || '') : null;
+    const isDeepLinkedEq = Boolean(urlParams?.get('eq') || options.questionNum);
+
+    const heroMount = document.getElementById('ehub-guided-hero-mount');
+    if (heroMount) {
+      if (!isDeepLinkedEq && !hubState.activeSlotId) {
+        renderGuidedRevisionHeroCard(heroMount, unitId, directory, specTree, {
+          onComplete: () => mountActiveTabContent({}),
+        });
+      } else {
+        heroMount.innerHTML = '';
+      }
+    }
 
     const bpMount = document.getElementById('ehub-blueprint-mount');
     if (bpMount) {
@@ -1996,7 +2018,7 @@ function renderHubShellDOM(mainEl) {
           <div class="ehub-header-actions">
             <button type="button" class="ehub-rescue-btn" data-ehub-action="open-rescue">
               <i class="fa-solid fa-kit-medical"></i>
-              <span>15-Min Pre-Exam Rescue</span>
+              <span>Night-Before Rescue</span>
             </button>
             <button type="button" class="ehub-back-btn" data-ehub-action="back-to-unit">
               <i class="fa-solid fa-arrow-left"></i>
@@ -2017,7 +2039,7 @@ function renderHubShellDOM(mainEl) {
             data-tab="questions"
           >
             <i class="fa-solid fa-bolt"></i>
-            <span>Paper &amp; Questions</span>
+            <span>Revise &amp; Questions</span>
           </button>
           <button
             type="button"
@@ -2054,6 +2076,7 @@ function renderHubShellDOM(mainEl) {
       </header>
 
       <div id="ehub-panel-questions">
+        <div id="ehub-guided-hero-mount"></div>
         <div id="ehub-blueprint-mount"></div>
         <div id="ehub-trainer-mount"></div>
       </div>
@@ -2223,8 +2246,10 @@ export async function renderGcseExamSpecHub(rawUnitId, options = {}) {
 
   if (options.slotId) {
     hubState.activeSlotId = options.slotId;
+    hubState.blueprintCollapsed = false;
   } else if (urlSlot && hubState.activeTab === 'questions') {
     hubState.activeSlotId = urlSlot;
+    hubState.blueprintCollapsed = false;
   }
 
   if (isColdMobilePupilMode() && hubState.activeTab === 'mocks') {
@@ -2237,6 +2262,12 @@ export async function renderGcseExamSpecHub(rawUnitId, options = {}) {
 
   renderHubShellDOM(mainEl);
   await mountActiveTabContent(options);
+
+  if (urlParams?.get('revise') === '1' || options.autoLaunchGuided) {
+    await launchGuidedRevisionSession(unitId, {
+      onComplete: () => mountActiveTabContent({}),
+    });
+  }
 
   if (typeof window !== 'undefined' && !window.__ehubSlotClearBound) {
     window.__ehubSlotClearBound = true;

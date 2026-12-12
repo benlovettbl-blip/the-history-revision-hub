@@ -1,12 +1,14 @@
 /**
  * src/mobile_exam_trainer.js
  *
- * Interactive Mobile GCSE Exam Trainer (Pearson Edexcel 9–1).
+ * Simplified, Tariff-Honest GCSE Exam Trainer (Edexcel 1HI0, AQA 8145, OCR J198).
  * Provides:
- *  - 3-Second Topic Finder (Swipeable Course Pills, 16px Instant Search, Tariff Filter Pills)
- *  - View State A: Vertical Key Topic & Lesson Directory (< 50ms drill-down)
- *  - View State B: Dual-Mode Question Cards with 4 Zero-Jump Interactive Drills
- *    (PEEL Builder, 60s Plan, Be the Examiner, Speak / Blurt) & Scannable Grade 9 WAGOLL Reader
+ *  - 3-Second Topic Finder (Course Pills, 16px Instant Search, Tariff Filter Pills)
+ *  - View State A: Key Topic & Lesson Directory (< 50ms drill-down)
+ *  - View State B: Clean 3-Tool Question Cards:
+ *      1. Try It (tariff-matched micro-slots + Paper / Say Aloud toggle + side-by-side WAGOLL compare)
+ *      2. Grade 9 Answer (active-recall blur toggle + binary examiner self-check)
+ *      3. Spot the Cap (only shown when a genuine lower-band `model_tiers` script exists)
  *  - Native Deep-Link Support (`?eq=<n>` & `window.shareHubExamQuestion`)
  */
 
@@ -28,17 +30,16 @@ const trainerState = {
   selectedLessonIndex: null,
   searchQuery: '',
   activeTariff: 'all',
-  familyFilter: null, // Array<string> of family keys when filtered from Paper Blueprint
+  familyFilter: null,
   familySlotLabel: '',
-  weakLessonSet: null, // Optional Set<number> of flagged/unverified lessons
+  weakLessonSet: null,
   weakFilterLabel: '',
-  // Map<questionId, { openPanel: 'practise'|'wagoll'|null, activeDrill: 'peel'|'plan'|'examiner'|'blurt', ... }>
+  // Map<questionId, { openPanel: 'try'|'wagoll'|'cap'|null, recallMode, revealedChips, selfCheckedIds, tryIt, cap }>
   cardUi: new Map(),
   earnedXpSet: new Set(),
-  speakingQuestionId: null,
   activeRecognition: null,
   listeningQuestionId: null,
-  planTimers: new Map(),
+  tryTimers: new Map(),
 };
 
 function escapeHtml(val) {
@@ -63,21 +64,20 @@ function deterministicShuffle(items, seedStr = '') {
     const j = Math.abs(seed) % (i + 1);
     [arr[i], arr[j]] = [arr[j], arr[i]];
   }
-  // Ensure order differs from sorted original if length >= 3
   if (arr.length >= 3 && arr.every((it, idx) => it === items[idx])) {
     [arr[0], arr[1]] = [arr[1], arr[0]];
   }
   return arr;
 }
 
-function stopActiveSpeechAndMic() {
-  if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
-    try {
-      window.speechSynthesis.cancel();
-    } catch (e) {}
-  }
-  trainerState.speakingQuestionId = null;
+function formatCountdown(seconds) {
+  const s = Math.max(0, Math.floor(Number(seconds) || 0));
+  const mins = Math.floor(s / 60);
+  const rem = s % 60;
+  return `${mins}:${String(rem).padStart(2, '0')}`;
+}
 
+function stopActiveMic() {
   if (trainerState.activeRecognition) {
     try {
       trainerState.activeRecognition.onend = null;
@@ -88,9 +88,9 @@ function stopActiveSpeechAndMic() {
   trainerState.listeningQuestionId = null;
 }
 
-function clearAllPlanTimers() {
-  trainerState.planTimers.forEach((intervalId) => clearInterval(intervalId));
-  trainerState.planTimers.clear();
+function clearAllTryTimers() {
+  trainerState.tryTimers.forEach((intervalId) => clearInterval(intervalId));
+  trainerState.tryTimers.clear();
 }
 
 function awardDrillXpOnce(questionId, drillKey, amount, sourceName) {
@@ -109,49 +109,34 @@ function awardDrillXpOnce(questionId, drillKey, amount, sourceName) {
 
 function getOrCreateCardState(q) {
   if (!trainerState.cardUi.has(q.id)) {
-    const peelShuffled = deterministicShuffle(q.drills.peel.tiles, `${q.id}_peel`);
-    const planFactorsShuffled = deterministicShuffle(q.drills.plan.factors, `${q.id}_factors`);
-    const planConcsShuffled = deterministicShuffle(q.drills.plan.conclusions, `${q.id}_concs`);
-    const examOptsShuffled = deterministicShuffle(q.drills.examiner.options, `${q.id}_exam`);
-    const chipBankShuffled = deterministicShuffle(q.drills.peel.chipBank, `${q.id}_chips`);
-
-    const firstBlankId = q.drills.peel.blanks[0]?.blankId || null;
+    const isNarrowMobile = typeof window !== 'undefined' && window.innerWidth < 768;
+    const defaultMode = isNarrowMobile && q.marks >= 8 ? 'paper' : 'type';
+    const capOptsShuffled = q.examinerCap
+      ? deterministicShuffle(q.examinerCap.options, `${q.id}_cap`)
+      : null;
 
     trainerState.cardUi.set(q.id, {
-      openPanel: null, // 'practise' | 'wagoll' | null
-      activeDrill: 'peel', // 'peel' | 'plan' | 'examiner' | 'blurt'
+      openPanel: null, // 'try' | 'wagoll' | 'cap' | null
       recallMode: false,
       revealedChips: new Set(),
-      peel: {
-        shuffledTiles: peelShuffled,
-        chipBank: chipBankShuffled,
-        pickedTileIds: [],
-        filledBlanks: {},
-        activeBlankId: firstBlankId,
-        checked: false,
-        isPerfect: false,
-      },
-      plan: {
-        shuffledFactors: planFactorsShuffled,
-        shuffledConclusions: planConcsShuffled,
-        selectedFactorIds: new Set(),
-        selectedEvidenceIds: new Set(),
-        selectedConclusionId: null,
-        checked: false,
-        secondsLeft: 60,
-        timerRunning: false,
-      },
-      examiner: {
-        shuffledOptions: examOptsShuffled,
-        selectedOptionId: null,
-        checked: false,
-      },
-      blurt: {
-        draftText: '',
-        selfMarked: false,
+      selfCheckedIds: new Set(),
+      tryIt: {
+        mode: defaultMode,
+        slotValues: {},
+        activeSlotId: q.tryIt?.slots?.[0]?.id || 'slot_1',
+        compared: false,
         matchedLabels: [],
         missedTargets: [],
+        secondsLeft: q.tryIt?.timerSeconds || 300,
+        timerRunning: false,
       },
+      cap: capOptsShuffled
+        ? {
+            shuffledOptions: capOptsShuffled,
+            selectedOptionId: null,
+            checked: false,
+          }
+        : null,
     });
   }
   return trainerState.cardUi.get(q.id);
@@ -221,7 +206,7 @@ function renderStickyDeckHTML() {
             type="search"
             id="met-search-input"
             class="met-search-input"
-            placeholder="Search topic or question (e.g. Suez, Cholera, Berlin, Munich)..."
+            placeholder="Search topic or question (e.g. Gas, Cholera, Berlin, Munich)..."
             value="${escapeHtml(trainerState.searchQuery)}"
             autocomplete="off"
             autocorrect="off"
@@ -334,339 +319,11 @@ function getRoleBadgeToneClass(role = '') {
   return 'point';
 }
 
-function renderPeelTileContentHTML(tile, peelState) {
-  let html = escapeHtml(tile.textWithBlanks);
-  for (const bId of tile.blankIds) {
-    const val = peelState.filledBlanks[bId] || '';
-    const isActiveSlot = peelState.activeBlankId === bId && !peelState.checked;
-    const slotLabel = val ? escapeHtml(val) : 'Tap spec chip';
-    const slotSpan = `<span class="met-blank-slot ${val ? 'is-filled' : ''} ${isActiveSlot ? 'is-active-slot' : ''}" data-met-action="focus-blank" data-blank-id="${escapeHtml(bId)}" role="button" tabindex="0">${slotLabel}</span>`;
-    html = html.replace(`[[${escapeHtml(bId)}]]`, slotSpan);
-  }
-  return html;
-}
-
-function renderPeelDrillHTML(q, ui) {
-  const ps = ui.peel;
-  const earned = trainerState.earnedXpSet.has(`${q.id}:peel`);
-
-  const tilesHtml = ps.shuffledTiles
-    .map((tile) => {
-      const pickedIdx = ps.pickedTileIds.indexOf(tile.id);
-      const isSelected = pickedIdx !== -1;
-      let statusCls = '';
-      if (ps.checked) {
-        statusCls = pickedIdx === tile.orderIndex ? 'is-correct' : 'is-wrong';
-      } else if (isSelected) {
-        statusCls = 'is-selected';
-      }
-
-      const stepBadge = isSelected ? String(pickedIdx + 1) : '•';
-
-      return `
-        <div
-          class="met-peel-tile ${statusCls}"
-          data-met-action="toggle-peel-tile"
-          data-q-id="${escapeHtml(q.id)}"
-          data-tile-id="${escapeHtml(tile.id)}"
-          role="button"
-          tabindex="0"
-        >
-          <span class="met-peel-step-num">${stepBadge}</span>
-          <div style="min-width:0;flex:1 1 auto;">
-            ${
-              ps.checked
-                ? `<span class="met-role-badge role-${getRoleBadgeToneClass(tile.role)}">[${escapeHtml(tile.role)}]</span>`
-                : ''
-            }
-            <span>${renderPeelTileContentHTML(tile, ps)}</span>
-          </div>
-        </div>
-      `;
-    })
-    .join('');
-
-  const usedValues = new Set(Object.values(ps.filledBlanks));
-  const chipsHtml =
-    q.drills.peel.blanks.length > 0
-      ? `
-        <div class="met-chip-bank" aria-label="Specification Chips">
-          ${ps.chipBank
-            .map(
-              (chip) => `
-                <button
-                  type="button"
-                  class="met-spec-chip ${usedValues.has(chip) ? 'is-used' : ''}"
-                  data-met-action="pick-spec-chip"
-                  data-q-id="${escapeHtml(q.id)}"
-                  data-chip="${escapeHtml(chip)}"
-                >
-                  ${escapeHtml(chip)}
-                </button>
-              `,
-            )
-            .join('')}
-        </div>
-      `
-      : '';
-
-  let feedbackHtml = '';
-  if (ps.checked) {
-    if (ps.isPerfect) {
-      feedbackHtml = `
-        <div class="met-feedback-banner is-success">
-          <strong>Spot-on Grade 9 PEEL chain!</strong> Point &rarr; Evidence &rarr; Explain &rarr; Link/Judgement in exact causal sequence with accurate spec detail.
-        </div>
-      `;
-    } else {
-      const answerSummary = q.drills.peel.blanks.map((b) => `${b.answer}`).join(' · ');
-      feedbackHtml = `
-        <div class="met-feedback-banner is-warn">
-          <strong>Almost there!</strong> Check the <span style="font-weight:800;">[POINT] &rarr; [EVIDENCE] &rarr; [EXPLAIN] &rarr; [LINK]</span> badges above${answerSummary ? ` (Key spec terms: <strong>${escapeHtml(answerSummary)}</strong>)` : ''}, or tap Reset to retry.
-        </div>
-      `;
-    }
-  }
-
-  return `
-    <div class="met-drill-stage">
-      <div class="met-drill-prompt">
-        <span>Tap the 4 blocks in causal order (1&ndash;4)${q.drills.peel.blanks.length > 0 ? ' &amp; fill the spec gaps' : ''}:</span>
-        <span class="met-xp-pill ${earned ? 'is-earned' : ''}">${earned ? '✓ +30 XP Earned' : '+30 XP'}</span>
-      </div>
-      <div class="met-peel-tiles">
-        ${tilesHtml}
-      </div>
-      ${chipsHtml}
-      ${feedbackHtml}
-      <div class="met-drill-footer">
-        <button type="button" class="met-btn-secondary" data-met-action="reset-peel" data-q-id="${escapeHtml(q.id)}">
-          <i class="fa-solid fa-rotate-left"></i> Reset
-        </button>
-        <button type="button" class="met-btn-action" data-met-action="check-peel" data-q-id="${escapeHtml(q.id)}">
-          <i class="fa-solid fa-circle-check"></i> Check PEEL Chain
-        </button>
-      </div>
-    </div>
-  `;
-}
-
-function renderPlanDrillHTML(q, ui) {
-  const pl = ui.plan;
-  const earned = trainerState.earnedXpSet.has(`${q.id}:plan`);
-  const targetCount = q.drills.plan.targetFactorCount;
-
-  const factorsHtml = pl.shuffledFactors
-    .map((f) => {
-      const isSelected = pl.selectedFactorIds.has(f.id);
-      let cls = isSelected ? 'is-selected' : '';
-      if (pl.checked) {
-        if (f.isStrong) cls = 'is-correct';
-        else if (isSelected && !f.isStrong) cls = 'is-wrong';
-      }
-      return `
-        <button
-          type="button"
-          class="met-choice-item ${cls}"
-          data-met-action="toggle-plan-factor"
-          data-q-id="${escapeHtml(q.id)}"
-          data-factor-id="${escapeHtml(f.id)}"
-        >
-          <span>${isSelected ? '☑' : '☐'}</span>
-          <span>${escapeHtml(f.text)}</span>
-        </button>
-      `;
-    })
-    .join('');
-
-  const evChipsHtml =
-    q.drills.plan.evidenceChips.length > 0
-      ? `
-        <div class="met-plan-section-lbl">2. Pair Lesson Evidence Chips (tap 2+):</div>
-        <div class="met-ev-pill-row">
-          ${q.drills.plan.evidenceChips
-            .map((ev) => {
-              const sel = pl.selectedEvidenceIds.has(ev.id);
-              return `
-                <button
-                  type="button"
-                  class="met-ev-pill ${sel ? 'is-selected' : ''}"
-                  data-met-action="toggle-plan-ev"
-                  data-q-id="${escapeHtml(q.id)}"
-                  data-ev-id="${escapeHtml(ev.id)}"
-                  title="${escapeHtml(ev.detail)}"
-                >
-                  ${sel ? '✓ ' : '+ '}${escapeHtml(ev.label)}
-                </button>
-              `;
-            })
-            .join('')}
-        </div>
-      `
-      : '';
-
-  const concHtml = pl.shuffledConclusions
-    .map((c) => {
-      const isSelected = pl.selectedConclusionId === c.id;
-      let cls = isSelected ? 'is-selected' : '';
-      if (pl.checked) {
-        if (c.isBest) cls = 'is-correct';
-        else if (isSelected && !c.isBest) cls = 'is-wrong';
-      }
-      return `
-        <button
-          type="button"
-          class="met-choice-item ${cls}"
-          data-met-action="select-plan-conc"
-          data-q-id="${escapeHtml(q.id)}"
-          data-conc-id="${escapeHtml(c.id)}"
-        >
-          <span>${isSelected ? '●' : '○'}</span>
-          <span>${escapeHtml(c.text)}</span>
-        </button>
-      `;
-    })
-    .join('');
-
-  let feedbackHtml = '';
-  if (pl.checked) {
-    const chosenConc = pl.shuffledConclusions.find((c) => c.id === pl.selectedConclusionId);
-    const strongChosenCount = [...pl.selectedFactorIds].filter((id) =>
-      pl.shuffledFactors.find((f) => f.id === id && f.isStrong),
-    ).length;
-    const wrongFactorPicked = [...pl.selectedFactorIds].some((id) =>
-      pl.shuffledFactors.find((f) => f.id === id && !f.isStrong),
-    );
-    const isStrongPlan =
-      strongChosenCount >= Math.min(2, targetCount) &&
-      !wrongFactorPicked &&
-      Boolean(chosenConc?.isBest);
-
-    feedbackHtml = `
-      <div class="met-feedback-banner ${isStrongPlan ? 'is-success' : 'is-warn'}">
-        <strong>${isStrongPlan ? 'Rapid Grade 9 Skeleton Locked!' : 'Plan Diagnostic:'}</strong>
-        ${escapeHtml(chosenConc?.feedback || 'Select the top-band clincher highlighted in green.')}
-      </div>
-    `;
-  }
-
-  return `
-    <div class="met-drill-stage">
-      <div class="met-drill-prompt">
-        <span>Build a rapid essay plan in 60 seconds:</span>
-        <div style="display:inline-flex;align-items:center;gap:6px;">
-          <button
-            type="button"
-            class="met-xp-pill"
-            data-met-action="toggle-plan-timer"
-            data-q-id="${escapeHtml(q.id)}"
-            style="cursor:pointer;"
-          >
-            ⏱️ <span id="met-plan-timer-${escapeHtml(q.id)}">${pl.secondsLeft}s</span> ${pl.timerRunning ? 'Pause' : 'Start'}
-          </button>
-          <span class="met-xp-pill ${earned ? 'is-earned' : ''}">${earned ? '✓ +30 XP' : '+30 XP'}</span>
-        </div>
-      </div>
-
-      <div class="met-plan-section-lbl">1. Pick the ${targetCount} strongest analytical points:</div>
-      <div class="met-choice-list">${factorsHtml}</div>
-
-      ${evChipsHtml}
-
-      <div class="met-plan-section-lbl">${escapeHtml(q.drills.plan.step3Label || '3. Select the strongest sustained judgement:')}</div>
-      <div class="met-choice-list">${concHtml}</div>
-
-      ${feedbackHtml}
-
-      <div class="met-drill-footer">
-        <button type="button" class="met-btn-secondary" data-met-action="reset-plan" data-q-id="${escapeHtml(q.id)}">
-          <i class="fa-solid fa-rotate-left"></i> Reset
-        </button>
-        <button type="button" class="met-btn-action" data-met-action="check-plan" data-q-id="${escapeHtml(q.id)}">
-          <i class="fa-solid fa-check-double"></i> Check 60s Plan
-        </button>
-      </div>
-    </div>
-  `;
-}
-
-function renderExaminerDrillHTML(q, ui) {
-  const ex = ui.examiner;
-  const earned = trainerState.earnedXpSet.has(`${q.id}:examiner`);
-
-  const optsHtml = ex.shuffledOptions
-    .map((opt) => {
-      const isSelected = ex.selectedOptionId === opt.id;
-      let cls = isSelected ? 'is-selected' : '';
-      if (ex.checked) {
-        if (opt.isCorrect) cls = 'is-correct';
-        else if (isSelected && !opt.isCorrect) cls = 'is-wrong';
-      }
-      return `
-        <button
-          type="button"
-          class="met-choice-item ${cls}"
-          data-met-action="pick-examiner-flaw"
-          data-q-id="${escapeHtml(q.id)}"
-          data-opt-id="${escapeHtml(opt.id)}"
-        >
-          <span>${isSelected ? '●' : '○'}</span>
-          <span>${escapeHtml(opt.label)}</span>
-        </button>
-      `;
-    })
-    .join('');
-
-  let revealHtml = '';
-  if (ex.checked) {
-    const picked = ex.shuffledOptions.find((o) => o.id === ex.selectedOptionId);
-    revealHtml = `
-      <div class="met-feedback-banner ${picked?.isCorrect ? 'is-success' : 'is-warn'}">
-        <strong>${picked?.isCorrect ? 'Exact Examiner Diagnosis!' : 'Mark Scheme Diagnosis:'}</strong>
-        ${escapeHtml(q.drills.examiner.examinerVerdict)}
-      </div>
-      <div class="met-upgrade-box">
-        <strong>🌟 Grade 9 Examiner Upgrade:</strong>
-        ${q.drills.examiner.upgradeSnippetHtml}
-      </div>
-    `;
-  }
-
-  return `
-    <div class="met-drill-stage">
-      <div class="met-drill-prompt">
-        <span>Read this student script &amp; diagnose what holds it back:</span>
-        <span class="met-xp-pill ${earned ? 'is-earned' : ''}">${earned ? '✓ +25 XP Earned' : '+25 XP'}</span>
-      </div>
-
-      <div class="met-student-script">
-        <span class="met-student-script-badge">${escapeHtml(q.drills.examiner.attemptBadge)}</span>
-        ${q.drills.examiner.studentTextHtml}
-      </div>
-
-      <div class="met-choice-list">
-        ${optsHtml}
-      </div>
-
-      ${revealHtml}
-
-      <div class="met-drill-footer">
-        <button type="button" class="met-btn-secondary" data-met-action="reset-examiner" data-q-id="${escapeHtml(q.id)}">
-          <i class="fa-solid fa-rotate-left"></i> Retry
-        </button>
-        <button type="button" class="met-btn-action" data-met-action="check-examiner" data-q-id="${escapeHtml(q.id)}">
-          <i class="fa-solid fa-magnifying-glass-chart"></i> Reveal Examiner Upgrade
-        </button>
-      </div>
-    </div>
-  `;
-}
-
 function highlightMatchedSpecTermsHTML(rawText, specTargets) {
   let safe = escapeHtml(rawText);
   const allVariants = [];
-  specTargets.forEach((t) => {
-    t.variants.forEach((v) => {
+  (specTargets || []).forEach((t) => {
+    (t.variants || []).forEach((v) => {
       if (v && v.length >= 3) allVariants.push(v);
     });
   });
@@ -680,175 +337,56 @@ function highlightMatchedSpecTermsHTML(rawText, specTargets) {
   return safe.replace(rx, '<span class="met-spec-hit">$1</span>');
 }
 
-function renderBlurtDrillHTML(q, ui) {
-  const bl = ui.blurt;
-  const earned = trainerState.earnedXpSet.has(`${q.id}:blurt`);
-  const isListening = trainerState.listeningQuestionId === q.id;
-  const speechSupported =
-    typeof window !== 'undefined' &&
-    Boolean(window.SpeechRecognition || window.webkitSpeechRecognition);
+function renderSelfCheckStripHTML(q, ui) {
+  const checks = q.tryIt?.selfChecks || [];
+  if (checks.length === 0) return '';
 
-  let selfMarkHtml = '';
-  if (bl.selfMarked) {
-    const totalTargets = Math.max(1, q.drills.blurt.specTargets.length);
-    const hitCount = bl.matchedLabels.length;
-
-    const missedRowsHtml =
-      bl.missedTargets.length > 0
-        ? `
-          <div class="met-next-terms">
-            <div style="font-size:0.76rem;font-weight:800;color:#475569;margin-top:4px;">High-tariff spec terms to add next time:</div>
-            ${bl.missedTargets
-              .slice(0, 3)
-              .map(
-                (t) => `
-                  <div class="met-next-term-row">
-                    <strong>+ ${escapeHtml(t.label)}:</strong> ${escapeHtml(t.hint)}
-                  </div>
-                `,
-              )
-              .join('')}
-          </div>
-        `
-        : '';
-
-    selfMarkHtml = `
-      <div class="met-feedback-banner ${hitCount >= 2 ? 'is-success' : 'is-warn'}">
-        <strong>Matched ${hitCount} / ${totalTargets} High-Tariff Spec Points!</strong>
-        ${
-          bl.matchedLabels.length > 0
-            ? ` Hits: <strong>${escapeHtml(bl.matchedLabels.join(' · '))}</strong>.`
-            : ' Try adding specific 4-digit dates, key individuals, and specialist vocabulary below.'
-        }
-      </div>
-      ${
-        bl.draftText.trim()
-          ? `<div class="met-blurt-highlighted">${highlightMatchedSpecTermsHTML(bl.draftText, q.drills.blurt.specTargets)}</div>`
-          : ''
-      }
-      ${missedRowsHtml}
-    `;
-  }
+  const checkedCount = checks.filter((_, idx) => ui.selfCheckedIds.has(String(idx))).length;
+  const allDone = checkedCount === checks.length;
 
   return `
-    <div class="met-drill-stage">
-      <div class="met-drill-prompt">
-        <span>Speak or bullet-point everything you’d put in this answer:</span>
-        <span class="met-xp-pill ${earned ? 'is-earned' : ''}">${earned ? '✓ +30 XP Earned' : '+30 XP'}</span>
+    <div class="met-selfcheck-box">
+      <div class="met-selfcheck-head">
+        <span><i class="fa-solid fa-list-check" aria-hidden="true"></i> Examiner Self-Check</span>
+        <span class="met-selfcheck-count ${allDone ? 'is-complete' : ''}">${checkedCount} / ${checks.length} checked</span>
       </div>
-
-      <div class="met-blurt-toolbar">
-        ${
-          speechSupported
-            ? `<button
+      <div class="met-selfcheck-list">
+        ${checks
+          .map((label, idx) => {
+            const key = String(idx);
+            const checked = ui.selfCheckedIds.has(key);
+            return `
+              <button
                 type="button"
-                class="met-dictate-btn ${isListening ? 'is-listening' : ''}"
-                data-met-action="toggle-dictate"
+                class="met-selfcheck-item ${checked ? 'is-checked' : ''}"
+                data-met-action="toggle-selfcheck"
                 data-q-id="${escapeHtml(q.id)}"
+                data-check-idx="${key}"
+                aria-pressed="${checked ? 'true' : 'false'}"
               >
-                🎙️ <span>${isListening ? 'Stop Dictating' : 'Dictate Answer'}</span>
-              </button>`
-            : `<span style="font-size:0.76rem;color:#64748b;font-weight:600;">💡 Tip: Tap your keyboard’s 🎙️ mic icon or type quick bullets below</span>`
-        }
-        ${
-          q.starterSentence
-            ? `<button type="button" class="met-wagoll-pill" data-met-action="insert-starter" data-q-id="${escapeHtml(q.id)}">+ Add Starter</button>`
-            : ''
-        }
-      </div>
-
-      <textarea
-        id="met-blurt-input-${escapeHtml(q.id)}"
-        class="met-blurt-textarea"
-        data-q-id="${escapeHtml(q.id)}"
-        placeholder="${escapeHtml(q.drills.blurt.starterHint)}"
-        aria-label="Your quick bullet or spoken answer"
-      >${escapeHtml(bl.draftText)}</textarea>
-
-      ${selfMarkHtml}
-
-      <div class="met-drill-footer">
-        <button type="button" class="met-btn-secondary" data-met-action="clear-blurt" data-q-id="${escapeHtml(q.id)}">
-          <i class="fa-solid fa-eraser"></i> Clear
-        </button>
-        <button type="button" class="met-btn-action" data-met-action="self-mark-blurt" data-q-id="${escapeHtml(q.id)}">
-          <i class="fa-solid fa-bolt"></i> Instant Self-Mark
-        </button>
+                <span class="met-selfcheck-tick">${checked ? '✓' : ''}</span>
+                <span>${escapeHtml(label)}</span>
+              </button>
+            `;
+          })
+          .join('')}
       </div>
     </div>
   `;
 }
 
-function renderInteractiveDrillDrawerHTML(q, ui) {
-  if (ui.openPanel !== 'practise') return '';
-
-  const tabs = [
-    { key: 'peel', icon: '🧱', label: 'PEEL Builder' },
-    { key: 'plan', icon: '⏱️', label: '60s Plan' },
-    { key: 'examiner', icon: '🧐', label: 'Examiner' },
-    { key: 'blurt', icon: '🎙️', label: 'Speak / Blurt' },
-  ];
-
-  const tabsHtml = tabs
-    .map(
-      (t) => `
-        <button
-          type="button"
-          class="met-drill-tab ${ui.activeDrill === t.key ? 'is-active' : ''}"
-          data-met-action="switch-drill"
-          data-q-id="${escapeHtml(q.id)}"
-          data-drill="${t.key}"
-        >
-          <span>${t.icon}</span>
-          <span>${t.label}</span>
-        </button>
-      `,
-    )
-    .join('');
-
-  let stageHtml = '';
-  if (ui.activeDrill === 'peel') stageHtml = renderPeelDrillHTML(q, ui);
-  else if (ui.activeDrill === 'plan') stageHtml = renderPlanDrillHTML(q, ui);
-  else if (ui.activeDrill === 'examiner') stageHtml = renderExaminerDrillHTML(q, ui);
-  else stageHtml = renderBlurtDrillHTML(q, ui);
-
-  return `
-    <div class="met-drill-drawer" role="region" aria-label="Interactive Exam Practice Drills">
-      <div class="met-drill-tabs" role="tablist">
-        ${tabsHtml}
-      </div>
-      ${stageHtml}
-    </div>
-  `;
-}
-
-function renderWagollDrawerHTML(q, ui) {
-  if (ui.openPanel !== 'wagoll') return '';
-  const isSpeaking = trainerState.speakingQuestionId === q.id;
-
+function renderWagollBodyHTML(q, ui, { showSelfChecks = true, titleLabel = '' } = {}) {
   const segmentsHtml = q.wagollSegments
     .map((seg, idx) => {
       const roleLower = getRoleBadgeToneClass(seg.role);
-      // Preserve individual chip reveal state if recallMode is active
       let segHtml = seg.html;
-      if (ui.recallMode && ui.revealedChips.size > 0) {
-        let chipCounter = 0;
-        segHtml = segHtml.replace(
-          /class="met-recall-chip"/g,
-          () => {
-            const key = `${idx}_${chipCounter++}`;
-            return ui.revealedChips.has(key)
-              ? `class="met-recall-chip is-revealed" data-chip-key="${key}"`
-              : `class="met-recall-chip" data-chip-key="${key}"`;
-          },
-        );
-      } else {
-        let chipCounter = 0;
-        segHtml = segHtml.replace(
-          /class="met-recall-chip"/g,
-          () => `class="met-recall-chip" data-chip-key="${idx}_${chipCounter++}"`,
-        );
-      }
+      let chipCounter = 0;
+      segHtml = segHtml.replace(/class="met-recall-chip"/g, () => {
+        const key = `${idx}_${chipCounter++}`;
+        return ui.recallMode && ui.revealedChips.has(key)
+          ? `class="met-recall-chip is-revealed" data-chip-key="${key}"`
+          : `class="met-recall-chip" data-chip-key="${key}"`;
+      });
 
       return `
         <div class="met-wagoll-seg">
@@ -860,29 +398,27 @@ function renderWagollDrawerHTML(q, ui) {
     .join('');
 
   return `
-    <div class="met-wagoll-drawer ${ui.recallMode ? 'is-recall-mode' : ''}" data-wagoll-q="${escapeHtml(q.id)}">
+    <div class="met-wagoll-inner ${ui.recallMode ? 'is-recall-mode' : ''}" data-wagoll-q="${escapeHtml(q.id)}">
       <div class="met-wagoll-toolbar">
+        ${
+          titleLabel
+            ? `<span class="met-wagoll-heading">${escapeHtml(titleLabel)}</span>`
+            : `<span class="met-wagoll-heading">🏆 Grade 9 Model Answer</span>`
+        }
         <button
           type="button"
           class="met-wagoll-pill ${ui.recallMode ? 'is-active' : ''}"
           data-met-action="toggle-recall-blur"
           data-q-id="${escapeHtml(q.id)}"
         >
-          🎯 <span>${ui.recallMode ? 'Show All Dates & Terms' : 'Hide Key Dates & Terms'}</span>
-        </button>
-        <button
-          type="button"
-          class="met-wagoll-pill ${isSpeaking ? 'is-active' : ''}"
-          data-met-action="speak-wagoll"
-          data-q-id="${escapeHtml(q.id)}"
-        >
-          🔊 <span>${isSpeaking ? 'Stop Audio' : 'Listen'}</span>
+          <span>🎯</span>
+          <span>${ui.recallMode ? 'Show All Dates & Terms' : 'Hide Key Dates & Terms'}</span>
         </button>
       </div>
 
       ${
         ui.recallMode
-          ? '<div style="font-size:0.75rem;font-weight:700;color:#4f46e5;">Tap any blurred date or term below to test yourself and reveal it:</div>'
+          ? '<div class="met-recall-hint">Tap any blurred date or term below to test yourself and reveal it:</div>'
           : ''
       }
 
@@ -893,6 +429,281 @@ function renderWagollDrawerHTML(q, ui) {
       <div class="met-examiner-tip">
         <strong>💡 Examiner Tip:</strong> ${escapeHtml(q.examinerTip)}
       </div>
+
+      ${showSelfChecks ? renderSelfCheckStripHTML(q, ui) : ''}
+    </div>
+  `;
+}
+
+function renderTryItDrawerHTML(q, ui) {
+  if (ui.openPanel !== 'try') return '';
+  const tr = ui.tryIt;
+  const cfg = q.tryIt;
+  const isListening = trainerState.listeningQuestionId === q.id;
+  const speechSupported =
+    typeof window !== 'undefined' &&
+    Boolean(window.SpeechRecognition || window.webkitSpeechRecognition);
+  const earned = trainerState.earnedXpSet.has(`${q.id}:try`) || trainerState.earnedXpSet.has(`${q.id}:selfcheck`);
+
+  const slotsBodyHtml =
+    tr.mode === 'type'
+      ? `
+        <div class="met-try-slots">
+          ${cfg.slots
+            .map(
+              (sl) => `
+                <div class="met-try-slot">
+                  <label class="met-try-label" for="met-try-input-${escapeHtml(q.id)}-${escapeHtml(sl.id)}">${escapeHtml(sl.label)}</label>
+                  <textarea
+                    id="met-try-input-${escapeHtml(q.id)}-${escapeHtml(sl.id)}"
+                    class="met-try-input"
+                    data-q-id="${escapeHtml(q.id)}"
+                    data-slot-id="${escapeHtml(sl.id)}"
+                    rows="${sl.rows || 2}"
+                    placeholder="${escapeHtml(sl.placeholder)}"
+                  >${escapeHtml(tr.slotValues[sl.id] || '')}</textarea>
+                </div>
+              `,
+            )
+            .join('')}
+        </div>
+      `
+      : `
+        <div class="met-paper-prompts">
+          <div class="met-paper-intro">Jot short notes on paper or rehearse aloud for each step below, then tap <strong>Compare with Grade 9 Answer</strong>:</div>
+          <ol class="met-paper-list">
+            ${cfg.slots
+              .map(
+                (sl) => `
+                  <li>
+                    <strong>${escapeHtml(sl.label)}</strong>
+                    <span>${escapeHtml(sl.placeholder)}</span>
+                  </li>
+                `,
+              )
+              .join('')}
+          </ol>
+        </div>
+      `;
+
+  let compareHtml = '';
+  if (tr.compared) {
+    const filledSlots = cfg.slots.filter((sl) => String(tr.slotValues[sl.id] || '').trim().length > 0);
+    const hasStudentNotes = tr.mode === 'type' && filledSlots.length > 0;
+    const totalTargets = Math.max(1, cfg.specTargets.length);
+
+    const yourColumnHtml = hasStudentNotes
+      ? `
+        <div class="met-compare-yours">
+          <div class="met-compare-col-head">
+            <span>Your Notes</span>
+            <span class="met-xp-pill ${tr.matchedLabels.length >= 2 ? 'is-earned' : ''}">${tr.matchedLabels.length} / ${totalTargets} key terms hit</span>
+          </div>
+          <div class="met-compare-notes-list">
+            ${filledSlots
+              .map(
+                (sl) => `
+                  <div class="met-compare-note-item">
+                    <div class="met-compare-note-lbl">${escapeHtml(sl.label)}</div>
+                    <div class="met-blurt-highlighted">${highlightMatchedSpecTermsHTML(tr.slotValues[sl.id], cfg.specTargets)}</div>
+                  </div>
+                `,
+              )
+              .join('')}
+          </div>
+          ${
+            tr.missedTargets.length > 0
+              ? `
+                <div class="met-next-terms">
+                  <div class="met-next-terms-head">High-tariff details to check in your answer:</div>
+                  ${tr.missedTargets
+                    .slice(0, 3)
+                    .map(
+                      (t) => `
+                        <div class="met-next-term-row">
+                          <strong>+ ${escapeHtml(t.label)}:</strong> ${escapeHtml(t.hint)}
+                        </div>
+                      `,
+                    )
+                    .join('')}
+                </div>
+              `
+              : ''
+          }
+        </div>
+      `
+      : '';
+
+    const gentleTipHtml = !hasStudentNotes
+      ? `<div class="met-gentle-recall-tip">💡 ${tr.mode === 'paper' ? 'Check your paper notes or spoken points against the Grade 9 model below.' : 'Tip: jotting even 2 keywords before revealing boosts recall — try hiding key dates below to test yourself.'}</div>`
+      : '';
+
+    compareHtml = `
+      <div class="met-compare-wrap">
+        ${gentleTipHtml}
+        <div class="met-compare-grid ${hasStudentNotes ? 'has-student-notes' : ''}">
+          ${yourColumnHtml}
+          <div class="met-compare-model">
+            ${renderWagollBodyHTML(q, ui, { showSelfChecks: true, titleLabel: '🏆 Grade 9 Answer & Self-Check' })}
+          </div>
+        </div>
+      </div>
+    `;
+  }
+
+  return `
+    <div class="met-drill-drawer" role="region" aria-label="Try It Exam Practice">
+      <div class="met-try-header">
+        <div class="met-try-heading-row">
+          <span class="met-try-heading">${escapeHtml(cfg.heading)}</span>
+          <span class="met-xp-pill ${earned ? 'is-earned' : ''}">${earned ? '✓ +25 XP Earned' : '+25 XP'}</span>
+        </div>
+
+        <div class="met-try-controls">
+          <div class="met-mode-switch" role="group" aria-label="Practice mode">
+            <button
+              type="button"
+              class="met-mode-pill ${tr.mode === 'type' ? 'is-active' : ''}"
+              data-met-action="switch-try-mode"
+              data-mode="type"
+              data-q-id="${escapeHtml(q.id)}"
+            >
+              ✍️ Type
+            </button>
+            <button
+              type="button"
+              class="met-mode-pill ${tr.mode === 'paper' ? 'is-active' : ''}"
+              data-met-action="switch-try-mode"
+              data-mode="paper"
+              data-q-id="${escapeHtml(q.id)}"
+            >
+              📝 Paper / Say Aloud
+            </button>
+          </div>
+
+          <div class="met-try-tools-right">
+            <button
+              type="button"
+              class="met-timer-pill ${tr.timerRunning ? 'is-running' : ''}"
+              data-met-action="toggle-try-timer"
+              data-q-id="${escapeHtml(q.id)}"
+            >
+              ⏱️ <span id="met-try-timer-${escapeHtml(q.id)}">${formatCountdown(tr.secondsLeft)}</span> ${tr.timerRunning ? 'Pause' : 'Start'}
+            </button>
+            ${
+              speechSupported && tr.mode === 'type'
+                ? `<button
+                    type="button"
+                    class="met-dictate-btn ${isListening ? 'is-listening' : ''}"
+                    data-met-action="toggle-dictate"
+                    data-q-id="${escapeHtml(q.id)}"
+                  >
+                    🎙️ <span>${isListening ? 'Stop' : 'Dictate'}</span>
+                  </button>`
+                : ''
+            }
+          </div>
+        </div>
+      </div>
+
+      <div class="met-try-body">
+        ${slotsBodyHtml}
+
+        <div class="met-drill-footer">
+          <button type="button" class="met-btn-secondary" data-met-action="clear-try-it" data-q-id="${escapeHtml(q.id)}">
+            <i class="fa-solid fa-rotate-left"></i> Reset
+          </button>
+          <button type="button" class="met-btn-action" data-met-action="compare-try-it" data-q-id="${escapeHtml(q.id)}">
+            <i class="fa-solid fa-code-compare"></i> ${tr.compared ? 'Update Comparison' : 'Compare with Grade 9 Answer'}
+          </button>
+        </div>
+
+        ${compareHtml}
+      </div>
+    </div>
+  `;
+}
+
+function renderWagollDrawerHTML(q, ui) {
+  if (ui.openPanel !== 'wagoll') return '';
+  return `
+    <div class="met-wagoll-drawer" data-wagoll-q="${escapeHtml(q.id)}">
+      ${renderWagollBodyHTML(q, ui, { showSelfChecks: true })}
+    </div>
+  `;
+}
+
+function renderCapDrawerHTML(q, ui) {
+  if (ui.openPanel !== 'cap' || !q.examinerCap || !ui.cap) return '';
+  const cap = ui.cap;
+  const data = q.examinerCap;
+  const earned = trainerState.earnedXpSet.has(`${q.id}:cap`);
+
+  const optsHtml = cap.shuffledOptions
+    .map((opt) => {
+      const isSelected = cap.selectedOptionId === opt.id;
+      let cls = isSelected ? 'is-selected' : '';
+      if (cap.checked) {
+        if (opt.isCorrect) cls = 'is-correct';
+        else if (isSelected && !opt.isCorrect) cls = 'is-wrong';
+      }
+      return `
+        <button
+          type="button"
+          class="met-choice-item ${cls}"
+          data-met-action="pick-cap-flaw"
+          data-q-id="${escapeHtml(q.id)}"
+          data-opt-id="${escapeHtml(opt.id)}"
+        >
+          <span>${isSelected ? '●' : '○'}</span>
+          <span>${escapeHtml(opt.label)}</span>
+        </button>
+      `;
+    })
+    .join('');
+
+  let revealHtml = '';
+  if (cap.checked) {
+    const picked = cap.shuffledOptions.find((o) => o.id === cap.selectedOptionId);
+    revealHtml = `
+      <div class="met-feedback-banner ${picked?.isCorrect ? 'is-success' : 'is-warn'}">
+        <strong>${picked?.isCorrect ? 'Exact Examiner Diagnosis!' : 'Mark Scheme Diagnosis:'}</strong>
+        ${escapeHtml(data.examinerVerdict)}
+      </div>
+      <div class="met-upgrade-box">
+        <strong>🌟 Grade 9 Upgrade:</strong>
+        ${data.upgradeSnippetHtml}
+      </div>
+    `;
+  }
+
+  return `
+    <div class="met-cap-drawer" role="region" aria-label="Spot the Examiner Cap">
+      <div class="met-drill-prompt">
+        <span>Read this lower-band attempt &amp; spot what caps its mark:</span>
+        <span class="met-xp-pill ${earned ? 'is-earned' : ''}">${earned ? '✓ +25 XP Earned' : '+25 XP'}</span>
+      </div>
+
+      <div class="met-student-script">
+        <span class="met-student-script-badge">${escapeHtml(data.attemptBadge)}</span>
+        ${data.studentTextHtml}
+      </div>
+
+      <div class="met-choice-list">
+        ${optsHtml}
+      </div>
+
+      ${revealHtml}
+
+      ${
+        cap.checked
+          ? `<div class="met-drill-footer">
+              <button type="button" class="met-btn-secondary" data-met-action="reset-cap" data-q-id="${escapeHtml(q.id)}">
+                <i class="fa-solid fa-rotate-left"></i> Try Again
+              </button>
+            </div>`
+          : ''
+      }
     </div>
   `;
 }
@@ -906,7 +717,11 @@ function renderStimulusBlockHTML(q) {
     ? `📜 View ${q.sources.map((s) => s.label).join(' & ')} (${q.sources.length})`
     : `📌 Exam Prompt Points (${q.stimulusBullets.length})`;
 
-  const isAqaBullets = String(q.unitId || '').startsWith('aqa_') || String(q.type || '').startsWith('aqa_') || String(q.family || '').startsWith('aqa_');
+  const isAqaBullets =
+    String(q.unitId || '').startsWith('aqa_') ||
+    String(q.type || '').startsWith('aqa_') ||
+    String(q.family || '').startsWith('aqa_');
+
   const bulletsHtml = hasBullets
     ? `
       <div>
@@ -937,7 +752,6 @@ function renderStimulusBlockHTML(q) {
         .join('')
     : '';
 
-  // Auto-open primary sources & interpretations (Paper 1A & Paper 3) so pupils never miss stimuli
   const defaultOpen = hasSources;
 
   return `
@@ -960,19 +774,12 @@ function renderStimulusBlockHTML(q) {
 
 function renderQuestionCardHTML(q, cardIdx, showFullLessonTag = false) {
   const ui = getOrCreateCardState(q);
-  const spagSuffix = q.spagMarks ? ' (+4 SPaG)' : '';
+  const spagSuffix = q.spagMarks ? ` (+${q.spagMarks} SPaG)` : '';
   const stemHtml = q.stemHighlight?.html || escapeHtml(q.question);
-  const trapNoteHtml = q.stemHighlight?.trapWarning
-    ? `<div class="met-stem-trap-note"><i class="fa-solid fa-bullseye" style="margin-top:2px;flex-shrink:0;"></i><span>${escapeHtml(q.stemHighlight.trapWarning)}</span></div>`
-    : '';
-  const dateFenceHtml = q.dateFence
-    ? `
-      <div class="met-date-fence-bar">
-        <span class="met-df-badge">📅 Fence: ${escapeHtml(q.dateFence.fenceLabel)}</span>
-        ${q.dateFence.insideText ? `<span class="met-df-in">✓ Inside: ${escapeHtml(q.dateFence.insideText)}</span>` : ''}
-        ${q.dateFence.outsideText ? `<span class="met-df-out">✕ Outside (0m): ${escapeHtml(q.dateFence.outsideText)}</span>` : ''}
-      </div>
-    `
+  const hasCap = Boolean(q.examinerCap);
+
+  const scopePillHtml = q.scopePill
+    ? `<div class="met-scope-pill"><i class="fa-solid fa-bullseye" aria-hidden="true"></i><span>${escapeHtml(q.scopePill)}</span></div>`
     : '';
 
   return `
@@ -984,7 +791,7 @@ function renderQuestionCardHTML(q, cardIdx, showFullLessonTag = false) {
       <div class="met-qcard-header">
         <div class="met-qcard-badges">
           <span class="met-tariff-badge t-${escapeHtml(q.tariffKey)}">
-            ${escapeHtml(q.badgeLabel)}${escapeHtml(spagSuffix)} &middot; ~${q.minsSuggested}m
+            ${escapeHtml(q.badgeLabel)}${escapeHtml(spagSuffix)} &middot; ~${q.minsSuggested}m${q.paceHint ? ` &middot; ${escapeHtml(q.paceHint)}` : ''}
           </span>
           <span class="met-lesson-tag" title="${escapeHtml(q.lessonTitle)}">
             ${escapeHtml(showFullLessonTag ? q.lessonShortTag : q.lessonCode)}
@@ -1003,21 +810,20 @@ function renderQuestionCardHTML(q, cardIdx, showFullLessonTag = false) {
       </div>
 
       <p class="met-qstem">${stemHtml}</p>
-      ${trapNoteHtml}
-      ${dateFenceHtml}
+      ${scopePillHtml}
 
       ${renderStimulusBlockHTML(q)}
 
-      <div class="met-cta-row">
+      <div class="met-cta-row ${hasCap ? 'has-3-btns' : ''}">
         <button
           type="button"
-          class="met-cta-btn met-cta-practise ${ui.openPanel === 'practise' ? 'is-open' : ''}"
-          data-met-action="toggle-practise"
+          class="met-cta-btn met-cta-try ${ui.openPanel === 'try' ? 'is-open' : ''}"
+          data-met-action="toggle-try"
           data-q-id="${escapeHtml(q.id)}"
-          aria-expanded="${ui.openPanel === 'practise' ? 'true' : 'false'}"
+          aria-expanded="${ui.openPanel === 'try' ? 'true' : 'false'}"
         >
-          <i class="fa-solid fa-layer-group"></i>
-          <span>Practise</span>
+          <i class="fa-solid fa-pen-to-square"></i>
+          <span>Try It</span>
         </button>
         <button
           type="button"
@@ -1029,10 +835,25 @@ function renderQuestionCardHTML(q, cardIdx, showFullLessonTag = false) {
           <i class="fa-solid fa-award" style="color:#d97706;"></i>
           <span>Grade 9 Answer</span>
         </button>
+        ${
+          hasCap
+            ? `<button
+                type="button"
+                class="met-cta-btn met-cta-cap ${ui.openPanel === 'cap' ? 'is-open' : ''}"
+                data-met-action="toggle-cap"
+                data-q-id="${escapeHtml(q.id)}"
+                aria-expanded="${ui.openPanel === 'cap' ? 'true' : 'false'}"
+              >
+                <i class="fa-solid fa-magnifying-glass-chart"></i>
+                <span>Spot the Cap</span>
+              </button>`
+            : ''
+        }
       </div>
 
-      ${renderInteractiveDrillDrawerHTML(q, ui)}
+      ${renderTryItDrawerHTML(q, ui)}
       ${renderWagollDrawerHTML(q, ui)}
+      ${renderCapDrawerHTML(q, ui)}
     </article>
   `;
 }
@@ -1124,15 +945,30 @@ function renderCardsViewHTML() {
       <button type="button" class="met-nav-pill" data-met-action="back-to-directory">
         <span>${escapeHtml(backLabel)}</span>
       </button>
-      <button
-        type="button"
-        class="met-nav-pill met-nav-pill-lesson"
-        data-met-action="read-lesson"
-        data-lesson-index="${readLessonIdx}"
-      >
-        <span>📖</span>
-        <span>Read Lesson</span>
-      </button>
+      <div style="display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap;">
+        ${
+          activeLesson
+            ? `<button
+                type="button"
+                class="met-nav-pill met-nav-pill-revise"
+                data-met-action="launch-guided-lesson"
+                data-lesson-index="${activeLesson.lessonIndex}"
+              >
+                <span>⚡</span>
+                <span>10m Revise</span>
+              </button>`
+            : ''
+        }
+        <button
+          type="button"
+          class="met-nav-pill met-nav-pill-lesson"
+          data-met-action="read-lesson"
+          data-lesson-index="${readLessonIdx}"
+        >
+          <span>📖</span>
+          <span>Read Lesson</span>
+        </button>
+      </div>
     </div>
     ${headingHtml}
     ${cardsHtml}
@@ -1154,13 +990,15 @@ function updateBodyRegionOnly() {
   bodyEl.innerHTML = isInViewStateB() ? renderCardsViewHTML() : renderDirectoryViewHTML();
 }
 
-function rerenderSingleQuestionCard(qId) {
+function rerenderSingleQuestionCard(qId, scopeRoot = document, extraQuestion = null) {
   const dir = trainerState.directory;
-  if (!dir) return;
-  const q = dir.allQuestions.find((item) => item.id === qId);
-  const existingEl = document.querySelector(`.met-question-card[data-q-id="${qId}"]`);
+  const q =
+    (extraQuestion && extraQuestion.id === qId ? extraQuestion : null) ||
+    dir?.allQuestions.find((item) => item.id === qId);
+  const queryBase = scopeRoot && typeof scopeRoot.querySelector === 'function' ? scopeRoot : document;
+  const existingEl = queryBase.querySelector(`.met-question-card[data-q-id="${qId}"]`);
   if (!q || !existingEl) {
-    updateBodyRegionOnly();
+    if (queryBase === document) updateBodyRegionOnly();
     return;
   }
   const idAttr = existingEl.id || 'met-q-1';
@@ -1190,24 +1028,26 @@ function renderFullTrainerDOM() {
   attachTrainerDelegatedEvents(mainEl);
 }
 
-function findQuestionById(qId) {
+function findQuestionById(qId, extraQuestion = null) {
+  if (extraQuestion && extraQuestion.id === qId) return extraQuestion;
   return trainerState.directory?.allQuestions.find((q) => q.id === qId) || null;
 }
 
-function handleToggleDictation(q) {
+function handleToggleDictation(q, scopeRoot = document) {
   const SpeechRec =
     typeof window !== 'undefined' &&
     (window.SpeechRecognition || window.webkitSpeechRecognition);
   if (!SpeechRec) return;
 
   if (trainerState.listeningQuestionId === q.id && trainerState.activeRecognition) {
-    stopActiveSpeechAndMic();
-    rerenderSingleQuestionCard(q.id);
+    stopActiveMic();
+    rerenderSingleQuestionCard(q.id, scopeRoot, q);
     return;
   }
 
-  stopActiveSpeechAndMic();
+  stopActiveMic();
   const ui = getOrCreateCardState(q);
+  const targetSlotId = ui.tryIt.activeSlotId || q.tryIt?.slots?.[0]?.id || 'slot_1';
 
   try {
     const rec = new SpeechRec();
@@ -1215,7 +1055,8 @@ function handleToggleDictation(q) {
     rec.continuous = true;
     rec.interimResults = true;
 
-    const basePrefix = ui.blurt.draftText ? `${ui.blurt.draftText.trim()} ` : '';
+    const existingVal = ui.tryIt.slotValues[targetSlotId] || '';
+    const basePrefix = existingVal ? `${existingVal.trim()} ` : '';
     let finalAccum = '';
 
     rec.onresult = (event) => {
@@ -1228,109 +1069,88 @@ function handleToggleDictation(q) {
           interim += transcript;
         }
       }
-      ui.blurt.draftText = `${basePrefix}${finalAccum}${interim}`.trimStart();
-      const ta = document.getElementById(`met-blurt-input-${q.id}`);
-      if (ta) ta.value = ui.blurt.draftText;
+      const nextText = `${basePrefix}${finalAccum}${interim}`.trimStart();
+      ui.tryIt.slotValues[targetSlotId] = nextText;
+      const queryBase = scopeRoot && typeof scopeRoot.querySelector === 'function' ? scopeRoot : document;
+      const ta = queryBase.querySelector(`textarea[data-q-id="${q.id}"][data-slot-id="${targetSlotId}"]`);
+      if (ta) ta.value = nextText;
     };
 
     rec.onerror = () => {
-      stopActiveSpeechAndMic();
-      rerenderSingleQuestionCard(q.id);
+      stopActiveMic();
+      rerenderSingleQuestionCard(q.id, scopeRoot, q);
     };
 
     rec.onend = () => {
       trainerState.activeRecognition = null;
       trainerState.listeningQuestionId = null;
-      rerenderSingleQuestionCard(q.id);
+      rerenderSingleQuestionCard(q.id, scopeRoot, q);
     };
 
     trainerState.activeRecognition = rec;
     trainerState.listeningQuestionId = q.id;
     rec.start();
-    rerenderSingleQuestionCard(q.id);
+    rerenderSingleQuestionCard(q.id, scopeRoot, q);
   } catch (e) {
-    stopActiveSpeechAndMic();
+    stopActiveMic();
   }
 }
 
-function handleSpeakWagoll(q) {
-  if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
-
-  if (trainerState.speakingQuestionId === q.id) {
-    stopActiveSpeechAndMic();
-    rerenderSingleQuestionCard(q.id);
-    return;
-  }
-
-  stopActiveSpeechAndMic();
-  try {
-    const utter = new SpeechSynthesisUtterance(q.plainModelText);
-    utter.lang = 'en-GB';
-    utter.rate = 0.98;
-    const voices = window.speechSynthesis.getVoices?.() || [];
-    const ukVoice =
-      voices.find((v) => /en-GB/i.test(v.lang) && /Daniel|Arthur|Martha|Google UK|Libby|Sonia/i.test(v.name)) ||
-      voices.find((v) => /en-GB/i.test(v.lang));
-    if (ukVoice) utter.voice = ukVoice;
-
-    utter.onend = () => {
-      trainerState.speakingQuestionId = null;
-      rerenderSingleQuestionCard(q.id);
-    };
-    utter.onerror = () => {
-      trainerState.speakingQuestionId = null;
-      rerenderSingleQuestionCard(q.id);
-    };
-
-    trainerState.speakingQuestionId = q.id;
-    window.speechSynthesis.speak(utter);
-    rerenderSingleQuestionCard(q.id);
-  } catch (e) {
-    trainerState.speakingQuestionId = null;
-  }
-}
-
-function handleTogglePlanTimer(q) {
+function handleToggleTryTimer(q, scopeRoot = document) {
   const ui = getOrCreateCardState(q);
-  const pl = ui.plan;
+  const tr = ui.tryIt;
 
-  if (pl.timerRunning) {
-    pl.timerRunning = false;
-    const existing = trainerState.planTimers.get(q.id);
+  if (tr.timerRunning) {
+    tr.timerRunning = false;
+    const existing = trainerState.tryTimers.get(q.id);
     if (existing) clearInterval(existing);
-    trainerState.planTimers.delete(q.id);
-    rerenderSingleQuestionCard(q.id);
+    trainerState.tryTimers.delete(q.id);
+    rerenderSingleQuestionCard(q.id, scopeRoot, q);
     return;
   }
 
-  if (pl.secondsLeft <= 0) pl.secondsLeft = 60;
-  pl.timerRunning = true;
-  rerenderSingleQuestionCard(q.id);
+  if (tr.secondsLeft <= 0) tr.secondsLeft = q.tryIt?.timerSeconds || 300;
+  tr.timerRunning = true;
+  rerenderSingleQuestionCard(q.id, scopeRoot, q);
 
+  const queryBase = scopeRoot && typeof scopeRoot.querySelector === 'function' ? scopeRoot : document;
   const intervalId = setInterval(() => {
-    const liveSpan = document.getElementById(`met-plan-timer-${q.id}`);
+    const liveSpan = queryBase.querySelector(`[data-q-id="${q.id}"] [id^="met-try-timer-"]`);
     if (!liveSpan) {
       clearInterval(intervalId);
-      trainerState.planTimers.delete(q.id);
-      pl.timerRunning = false;
+      trainerState.tryTimers.delete(q.id);
+      tr.timerRunning = false;
       return;
     }
-    pl.secondsLeft = Math.max(0, pl.secondsLeft - 1);
-    liveSpan.textContent = `${pl.secondsLeft}s`;
-    if (pl.secondsLeft <= 0) {
+    tr.secondsLeft = Math.max(0, tr.secondsLeft - 1);
+    liveSpan.textContent = formatCountdown(tr.secondsLeft);
+    if (tr.secondsLeft <= 0) {
       clearInterval(intervalId);
-      trainerState.planTimers.delete(q.id);
-      pl.timerRunning = false;
-      rerenderSingleQuestionCard(q.id);
+      trainerState.tryTimers.delete(q.id);
+      tr.timerRunning = false;
+      rerenderSingleQuestionCard(q.id, scopeRoot, q);
     }
   }, 1000);
 
-  trainerState.planTimers.set(q.id, intervalId);
+  trainerState.tryTimers.set(q.id, intervalId);
 }
 
-function attachTrainerDelegatedEvents(mainEl) {
-  const root = mainEl.querySelector('#met-trainer-root');
+function emitCardActivity(q, ui, onActivity) {
+  if (typeof onActivity !== 'function') return;
+  const totalSelfChecks = q.tryIt?.selfChecks?.length || 0;
+  onActivity({
+    questionId: q.id,
+    compared: Boolean(ui.tryIt?.compared),
+    selfCheckedCount: ui.selfCheckedIds?.size || 0,
+    totalSelfChecks,
+    capChecked: Boolean(ui.cap?.checked),
+  });
+}
+
+function attachTrainerDelegatedEvents(mainEl, { scopedQuestion = null, onActivity = null } = {}) {
+  const root = mainEl.querySelector('.met-root');
   if (!root) return;
+  const scopeRoot = mainEl;
 
   const searchInput = root.querySelector('#met-search-input');
   const clearBtn = root.querySelector('#met-search-clear-btn');
@@ -1345,14 +1165,27 @@ function attachTrainerDelegatedEvents(mainEl) {
     });
   }
 
+  root.addEventListener('focusin', (e) => {
+    const target = e.target;
+    if (target && target.classList && target.classList.contains('met-try-input')) {
+      const qId = target.getAttribute('data-q-id');
+      const slotId = target.getAttribute('data-slot-id');
+      const q = findQuestionById(qId, scopedQuestion);
+      if (q && slotId) {
+        getOrCreateCardState(q).tryIt.activeSlotId = slotId;
+      }
+    }
+  });
+
   root.addEventListener('input', (e) => {
     const target = e.target;
-    if (target && target.classList && target.classList.contains('met-blurt-textarea')) {
+    if (target && target.classList && target.classList.contains('met-try-input')) {
       const qId = target.getAttribute('data-q-id');
-      const q = findQuestionById(qId);
-      if (q) {
+      const slotId = target.getAttribute('data-slot-id');
+      const q = findQuestionById(qId, scopedQuestion);
+      if (q && slotId) {
         const ui = getOrCreateCardState(q);
-        ui.blurt.draftText = target.value;
+        ui.tryIt.slotValues[slotId] = target.value;
       }
     }
   });
@@ -1361,10 +1194,10 @@ function attachTrainerDelegatedEvents(mainEl) {
     // 1. Tap-to-reveal individual blurred recall chips inside Grade 9 WAGOLL
     const recallChip = e.target.closest('.met-recall-chip');
     if (recallChip) {
-      const wagollDrawer = recallChip.closest('.met-wagoll-drawer');
-      if (wagollDrawer && wagollDrawer.classList.contains('is-recall-mode')) {
-        const qId = wagollDrawer.getAttribute('data-wagoll-q');
-        const q = findQuestionById(qId);
+      const wagollWrap = recallChip.closest('.met-wagoll-inner');
+      if (wagollWrap && wagollWrap.classList.contains('is-recall-mode')) {
+        const qId = wagollWrap.getAttribute('data-wagoll-q');
+        const q = findQuestionById(qId, scopedQuestion);
         const chipKey = recallChip.getAttribute('data-chip-key');
         const willReveal = !recallChip.classList.contains('is-revealed');
         recallChip.classList.toggle('is-revealed', willReveal);
@@ -1385,8 +1218,8 @@ function attachTrainerDelegatedEvents(mainEl) {
     if (action === 'select-course') {
       const nextUnit = actionEl.getAttribute('data-unit-id');
       if (nextUnit && nextUnit !== trainerState.unitId) {
-        stopActiveSpeechAndMic();
-        clearAllPlanTimers();
+        stopActiveMic();
+        clearAllTryTimers();
         if (typeof window !== 'undefined' && typeof window.switchView === 'function') {
           await window.switchView('exam-trainer', nextUnit, false, {});
         } else {
@@ -1446,7 +1279,7 @@ function attachTrainerDelegatedEvents(mainEl) {
     }
 
     if (action === 'back-to-directory') {
-      stopActiveSpeechAndMic();
+      stopActiveMic();
       trainerState.selectedLessonIndex = null;
       trainerState.searchQuery = '';
       trainerState.familyFilter = null;
@@ -1464,10 +1297,19 @@ function attachTrainerDelegatedEvents(mainEl) {
     }
 
     if (action === 'read-lesson') {
-      stopActiveSpeechAndMic();
+      stopActiveMic();
       const idx = parseInt(actionEl.getAttribute('data-lesson-index'), 10) || 0;
       if (typeof window !== 'undefined' && typeof window.switchView === 'function') {
         window.switchView('lessons', trainerState.unitId, false, { lessonIndex: idx });
+      }
+      return;
+    }
+
+    if (action === 'launch-guided-lesson') {
+      stopActiveMic();
+      const idx = parseInt(actionEl.getAttribute('data-lesson-index'), 10) || 0;
+      if (typeof window !== 'undefined' && typeof window.launchGcseGuidedRevision === 'function') {
+        window.launchGcseGuidedRevision(trainerState.unitId, { lessonIndex: idx });
       }
       return;
     }
@@ -1476,7 +1318,7 @@ function attachTrainerDelegatedEvents(mainEl) {
     const qId =
       actionEl.getAttribute('data-q-id') ||
       actionEl.closest('.met-question-card')?.getAttribute('data-q-id');
-    const q = findQuestionById(qId);
+    const q = findQuestionById(qId, scopedQuestion);
     if (!q) return;
     const ui = getOrCreateCardState(q);
 
@@ -1492,257 +1334,134 @@ function attachTrainerDelegatedEvents(mainEl) {
       return;
     }
 
-    if (action === 'toggle-practise') {
-      stopActiveSpeechAndMic();
-      ui.openPanel = ui.openPanel === 'practise' ? null : 'practise';
-      rerenderSingleQuestionCard(q.id);
+    if (action === 'toggle-try') {
+      stopActiveMic();
+      ui.openPanel = ui.openPanel === 'try' ? null : 'try';
+      rerenderSingleQuestionCard(q.id, scopeRoot, scopedQuestion);
       return;
     }
 
     if (action === 'toggle-wagoll') {
-      stopActiveSpeechAndMic();
+      stopActiveMic();
       ui.openPanel = ui.openPanel === 'wagoll' ? null : 'wagoll';
-      rerenderSingleQuestionCard(q.id);
+      rerenderSingleQuestionCard(q.id, scopeRoot, scopedQuestion);
       return;
     }
 
-    if (action === 'switch-drill') {
-      stopActiveSpeechAndMic();
-      const nextDrill = actionEl.getAttribute('data-drill') || 'peel';
-      ui.activeDrill = nextDrill;
-      rerenderSingleQuestionCard(q.id);
+    if (action === 'toggle-cap') {
+      stopActiveMic();
+      if (!q.examinerCap) return;
+      ui.openPanel = ui.openPanel === 'cap' ? null : 'cap';
+      rerenderSingleQuestionCard(q.id, scopeRoot, scopedQuestion);
       return;
     }
 
-    // --- Drill 1: PEEL Builder ---
-    if (action === 'focus-blank') {
-      e.stopPropagation();
-      const blankId = actionEl.getAttribute('data-blank-id');
-      if (blankId) {
-        if (ui.peel.filledBlanks[blankId]) {
-          delete ui.peel.filledBlanks[blankId];
-        }
-        ui.peel.activeBlankId = blankId;
-        ui.peel.checked = false;
-        rerenderSingleQuestionCard(q.id);
-      }
+    // --- Tool 1: Try It ---
+    if (action === 'switch-try-mode') {
+      stopActiveMic();
+      const nextMode = actionEl.getAttribute('data-mode') === 'paper' ? 'paper' : 'type';
+      ui.tryIt.mode = nextMode;
+      rerenderSingleQuestionCard(q.id, scopeRoot, scopedQuestion);
       return;
     }
 
-    if (action === 'toggle-peel-tile') {
-      const tileId = actionEl.getAttribute('data-tile-id');
-      if (!tileId) return;
-      ui.peel.checked = false;
-      const pos = ui.peel.pickedTileIds.indexOf(tileId);
-      if (pos !== -1) {
-        ui.peel.pickedTileIds.splice(pos, 1);
-      } else {
-        ui.peel.pickedTileIds.push(tileId);
-      }
-      rerenderSingleQuestionCard(q.id);
+    if (action === 'toggle-try-timer') {
+      handleToggleTryTimer(q, scopeRoot);
       return;
     }
 
-    if (action === 'pick-spec-chip') {
-      const chipVal = actionEl.getAttribute('data-chip');
-      if (!chipVal || q.drills.peel.blanks.length === 0) return;
-      ui.peel.checked = false;
-      const targetBlankId =
-        ui.peel.activeBlankId ||
-        q.drills.peel.blanks.find((b) => !ui.peel.filledBlanks[b.blankId])?.blankId ||
-        q.drills.peel.blanks[0].blankId;
-
-      ui.peel.filledBlanks[targetBlankId] = chipVal;
-      const nextEmpty = q.drills.peel.blanks.find((b) => !ui.peel.filledBlanks[b.blankId]);
-      ui.peel.activeBlankId = nextEmpty ? nextEmpty.blankId : targetBlankId;
-      rerenderSingleQuestionCard(q.id);
-      return;
-    }
-
-    if (action === 'reset-peel') {
-      ui.peel.pickedTileIds = [];
-      ui.peel.filledBlanks = {};
-      ui.peel.activeBlankId = q.drills.peel.blanks[0]?.blankId || null;
-      ui.peel.checked = false;
-      ui.peel.isPerfect = false;
-      rerenderSingleQuestionCard(q.id);
-      return;
-    }
-
-    if (action === 'check-peel') {
-      // Auto-complete remaining unpicked tiles in visual order so pupils get instant feedback
-      if (ui.peel.pickedTileIds.length < 4) {
-        ui.peel.shuffledTiles.forEach((t) => {
-          if (!ui.peel.pickedTileIds.includes(t.id)) {
-            ui.peel.pickedTileIds.push(t.id);
-          }
-        });
-      }
-      const orderCorrect = ui.peel.pickedTileIds.every((id, idx) => id === `tile_${idx}`);
-      const blanksCorrect = q.drills.peel.blanks.every(
-        (b) =>
-          String(ui.peel.filledBlanks[b.blankId] || '').toLowerCase() === b.normalizedAnswer,
-      );
-      ui.peel.checked = true;
-      ui.peel.isPerfect = orderCorrect && blanksCorrect;
-      if (ui.peel.isPerfect) {
-        awardDrillXpOnce(q.id, 'peel', 30, 'exam_peel');
-      }
-      rerenderSingleQuestionCard(q.id);
-      return;
-    }
-
-    // --- Drill 2: 60s Plan ---
-    if (action === 'toggle-plan-timer') {
-      handleTogglePlanTimer(q);
-      return;
-    }
-
-    if (action === 'toggle-plan-factor') {
-      const fId = actionEl.getAttribute('data-factor-id');
-      if (!fId) return;
-      ui.plan.checked = false;
-      if (ui.plan.selectedFactorIds.has(fId)) ui.plan.selectedFactorIds.delete(fId);
-      else ui.plan.selectedFactorIds.add(fId);
-      rerenderSingleQuestionCard(q.id);
-      return;
-    }
-
-    if (action === 'toggle-plan-ev') {
-      const evId = actionEl.getAttribute('data-ev-id');
-      if (!evId) return;
-      if (ui.plan.selectedEvidenceIds.has(evId)) ui.plan.selectedEvidenceIds.delete(evId);
-      else ui.plan.selectedEvidenceIds.add(evId);
-      rerenderSingleQuestionCard(q.id);
-      return;
-    }
-
-    if (action === 'select-plan-conc') {
-      const cId = actionEl.getAttribute('data-conc-id');
-      if (!cId) return;
-      ui.plan.checked = false;
-      ui.plan.selectedConclusionId = cId;
-      rerenderSingleQuestionCard(q.id);
-      return;
-    }
-
-    if (action === 'reset-plan') {
-      ui.plan.selectedFactorIds.clear();
-      ui.plan.selectedEvidenceIds.clear();
-      ui.plan.selectedConclusionId = null;
-      ui.plan.checked = false;
-      ui.plan.secondsLeft = 60;
-      rerenderSingleQuestionCard(q.id);
-      return;
-    }
-
-    if (action === 'check-plan') {
-      ui.plan.checked = true;
-      const chosenConc = ui.plan.shuffledConclusions.find(
-        (c) => c.id === ui.plan.selectedConclusionId,
-      );
-      const strongCount = [...ui.plan.selectedFactorIds].filter((id) =>
-        ui.plan.shuffledFactors.find((f) => f.id === id && f.isStrong),
-      ).length;
-      if (strongCount >= 2 && chosenConc?.isBest) {
-        awardDrillXpOnce(q.id, 'plan', 30, 'exam_plan');
-      }
-      rerenderSingleQuestionCard(q.id);
-      return;
-    }
-
-    // --- Drill 3: Be the Examiner ---
-    if (action === 'pick-examiner-flaw') {
-      const optId = actionEl.getAttribute('data-opt-id');
-      if (!optId) return;
-      ui.examiner.selectedOptionId = optId;
-      ui.examiner.checked = true;
-      const opt = ui.examiner.shuffledOptions.find((o) => o.id === optId);
-      if (opt?.isCorrect) {
-        awardDrillXpOnce(q.id, 'examiner', 25, 'exam_examiner');
-      }
-      rerenderSingleQuestionCard(q.id);
-      return;
-    }
-
-    if (action === 'check-examiner') {
-      ui.examiner.checked = true;
-      rerenderSingleQuestionCard(q.id);
-      return;
-    }
-
-    if (action === 'reset-examiner') {
-      ui.examiner.selectedOptionId = null;
-      ui.examiner.checked = false;
-      rerenderSingleQuestionCard(q.id);
-      return;
-    }
-
-    // --- Drill 4: Speak / Blurt ---
     if (action === 'toggle-dictate') {
-      handleToggleDictation(q);
+      handleToggleDictation(q, scopeRoot);
       return;
     }
 
-    if (action === 'insert-starter') {
-      const starter = q.starterSentence || '';
-      if (starter && !ui.blurt.draftText.includes(starter)) {
-        ui.blurt.draftText = ui.blurt.draftText
-          ? `${starter} ${ui.blurt.draftText}`
-          : `${starter} `;
-        rerenderSingleQuestionCard(q.id);
-        const ta = document.getElementById(`met-blurt-input-${q.id}`);
-        ta?.focus();
-      }
+    if (action === 'clear-try-it') {
+      stopActiveMic();
+      ui.tryIt.slotValues = {};
+      ui.tryIt.compared = false;
+      ui.tryIt.matchedLabels = [];
+      ui.tryIt.missedTargets = [];
+      ui.tryIt.secondsLeft = q.tryIt?.timerSeconds || 300;
+      rerenderSingleQuestionCard(q.id, scopeRoot, scopedQuestion);
+      emitCardActivity(q, ui, onActivity);
       return;
     }
 
-    if (action === 'clear-blurt') {
-      stopActiveSpeechAndMic();
-      ui.blurt.draftText = '';
-      ui.blurt.selfMarked = false;
-      ui.blurt.matchedLabels = [];
-      ui.blurt.missedTargets = [];
-      rerenderSingleQuestionCard(q.id);
-      return;
-    }
+    if (action === 'compare-try-it') {
+      stopActiveMic();
+      (q.tryIt?.slots || []).forEach((sl) => {
+        const ta = scopeRoot.querySelector(`textarea[data-q-id="${q.id}"][data-slot-id="${sl.id}"]`);
+        if (ta) ui.tryIt.slotValues[sl.id] = ta.value;
+      });
 
-    if (action === 'self-mark-blurt') {
-      stopActiveSpeechAndMic();
-      const ta = document.getElementById(`met-blurt-input-${q.id}`);
-      if (ta) ui.blurt.draftText = ta.value;
+      const combinedText = (q.tryIt?.slots || [])
+        .map((sl) => ui.tryIt.slotValues[sl.id] || '')
+        .join(' ')
+        .trim();
+      const lowerDraft = combinedText.toLowerCase();
 
-      const lowerDraft = String(ui.blurt.draftText || '').toLowerCase();
       const matched = [];
       const missed = [];
-
-      for (const target of q.drills.blurt.specTargets) {
+      for (const target of q.tryIt?.specTargets || []) {
         const hit = target.variants.some((v) => v && lowerDraft.includes(v));
         if (hit) matched.push(target.label);
         else missed.push(target);
       }
 
-      ui.blurt.selfMarked = true;
-      ui.blurt.matchedLabels = matched;
-      ui.blurt.missedTargets = missed;
+      ui.tryIt.compared = true;
+      ui.tryIt.matchedLabels = matched;
+      ui.tryIt.missedTargets = missed;
 
-      if (lowerDraft.trim().length >= 12) {
-        awardDrillXpOnce(q.id, 'blurt', 30, 'exam_blurt');
+      if (combinedText.length >= 12) {
+        awardDrillXpOnce(q.id, 'try', 25, 'exam_try');
       }
-      rerenderSingleQuestionCard(q.id);
+      rerenderSingleQuestionCard(q.id, scopeRoot, scopedQuestion);
+      emitCardActivity(q, ui, onActivity);
       return;
     }
 
-    // --- Grade 9 WAGOLL Controls ---
+    // --- Tool 2: Grade 9 Answer & Self-Check ---
     if (action === 'toggle-recall-blur') {
       ui.recallMode = !ui.recallMode;
       ui.revealedChips.clear();
-      rerenderSingleQuestionCard(q.id);
+      rerenderSingleQuestionCard(q.id, scopeRoot, scopedQuestion);
       return;
     }
 
-    if (action === 'speak-wagoll') {
-      handleSpeakWagoll(q);
+    if (action === 'toggle-selfcheck') {
+      const idxKey = actionEl.getAttribute('data-check-idx');
+      if (idxKey === null) return;
+      if (ui.selfCheckedIds.has(idxKey)) {
+        ui.selfCheckedIds.delete(idxKey);
+      } else {
+        ui.selfCheckedIds.add(idxKey);
+        awardDrillXpOnce(q.id, 'selfcheck', 25, 'exam_selfcheck');
+      }
+      rerenderSingleQuestionCard(q.id, scopeRoot, scopedQuestion);
+      emitCardActivity(q, ui, onActivity);
+      return;
+    }
+
+    // --- Tool 3: Spot the Cap ---
+    if (action === 'pick-cap-flaw' && ui.cap) {
+      const optId = actionEl.getAttribute('data-opt-id');
+      if (!optId) return;
+      ui.cap.selectedOptionId = optId;
+      ui.cap.checked = true;
+      const opt = ui.cap.shuffledOptions.find((o) => o.id === optId);
+      if (opt?.isCorrect) {
+        awardDrillXpOnce(q.id, 'cap', 25, 'exam_cap');
+      }
+      rerenderSingleQuestionCard(q.id, scopeRoot, scopedQuestion);
+      emitCardActivity(q, ui, onActivity);
+      return;
+    }
+
+    if (action === 'reset-cap' && ui.cap) {
+      ui.cap.selectedOptionId = null;
+      ui.cap.checked = false;
+      rerenderSingleQuestionCard(q.id, scopeRoot, scopedQuestion);
+      emitCardActivity(q, ui, onActivity);
       return;
     }
   });
@@ -1778,8 +1497,8 @@ function highlightDeepLinkedCard(questionNum) {
  * Main entrypoint wired into `src/navigation.js` (`viewName === 'exam-trainer'`).
  */
 export async function renderMobileExamTrainer(rawUnitId, options = {}) {
-  stopActiveSpeechAndMic();
-  clearAllPlanTimers();
+  stopActiveMic();
+  clearAllTryTimers();
 
   const resolvedUnitId = resolveGcseExamUnitId(rawUnitId);
   const switchedCourse = trainerState.unitId !== resolvedUnitId;
@@ -1787,7 +1506,6 @@ export async function renderMobileExamTrainer(rawUnitId, options = {}) {
   trainerState.mountId = options.mountId || 'main-content';
   trainerState.embeddedInHub = Boolean(options.embeddedInHub);
 
-  // Keep global unit context synchronized if redirected from a KS2/KS3 unit
   state.selectedUnitId = resolvedUnitId;
   if (typeof window !== 'undefined') {
     window.currentUnitId = resolvedUnitId;
@@ -1832,7 +1550,6 @@ export async function renderMobileExamTrainer(rawUnitId, options = {}) {
   }
   trainerState.directory = directory;
 
-  // Resolve incoming lessonIndex / ?lesson= / questionNum deep-link options
   const urlParams =
     typeof window !== 'undefined' ? new URLSearchParams(window.location.search || '') : null;
   const urlEq = urlParams ? parseInt(urlParams.get('eq') || '', 10) : NaN;
@@ -1884,7 +1601,7 @@ export async function renderMobileExamTrainer(rawUnitId, options = {}) {
   if (typeof options.searchQuery === 'string') {
     trainerState.searchQuery = options.searchQuery;
   }
-  if (typeof options.tariff === 'string' && ['all', '4m', '8m', '12m', '16m'].includes(options.tariff)) {
+  if (typeof options.tariff === 'string' && ['all', '4m', '5m', '6m', '8m', '10m', '12m', '15m', '16m', '20m'].includes(options.tariff)) {
     trainerState.activeTariff = options.tariff;
   }
   if (Array.isArray(options.familyFilter)) {
@@ -1902,7 +1619,6 @@ export async function renderMobileExamTrainer(rawUnitId, options = {}) {
     trainerState.weakFilterLabel = '';
   }
 
-  // Auto-open Grade 9 WAGOLL panel on deep-linked targets (from Mock Review PDF or slot buttons)
   const urlSlot = urlParams?.get('slot') || '';
   if (targetQuestionNum !== null && typeof trainerState.selectedLessonIndex === 'number') {
     const lessonQs = directory.lessons[trainerState.selectedLessonIndex]?.questions || [];
@@ -1933,7 +1649,7 @@ export async function renderMobileExamTrainer(rawUnitId, options = {}) {
 export async function renderSlideOverQuestionCards(
   containerEl,
   rawUnitId,
-  { lessonIndex = null, searchTerm = '', openMode = 'practise' } = {},
+  { lessonIndex = null, searchTerm = '', openMode = 'try' } = {},
 ) {
   if (!containerEl) return;
   const resolvedUnitId = resolveGcseExamUnitId(rawUnitId);
@@ -1975,7 +1691,6 @@ export async function renderSlideOverQuestionCards(
   ) {
     matches = directory.lessons[lessonIndex].questions;
   } else if (typeof lessonIndex === 'number' && matches.length > 0) {
-    // Rank exact lesson matches first!
     matches.sort((a, b) => {
       const aHit = a.lessonIndex === lessonIndex ? 0 : 1;
       const bHit = b.lessonIndex === lessonIndex ? 0 : 1;
@@ -1988,9 +1703,11 @@ export async function renderSlideOverQuestionCards(
   }
 
   const topMatches = matches.slice(0, 6);
-  if (topMatches[0] && (openMode === 'practise' || openMode === 'wagoll')) {
+  const mappedOpenMode = openMode === 'practise' ? 'try' : openMode;
+  if (topMatches[0] && ['try', 'wagoll', 'cap'].includes(mappedOpenMode)) {
     const firstUi = getOrCreateCardState(topMatches[0]);
-    firstUi.openPanel = openMode;
+    firstUi.openPanel =
+      mappedOpenMode === 'cap' && !topMatches[0].examinerCap ? 'try' : mappedOpenMode;
   }
 
   containerEl.innerHTML = `
@@ -2004,9 +1721,39 @@ export async function renderSlideOverQuestionCards(
   attachTrainerDelegatedEvents(containerEl);
 }
 
+/**
+ * Mounts a single Phase 1 exam card cleanly inside an isolated container
+ * (used by Step 2 of the 10-Minute Guided Revision Funnel).
+ */
+export function renderSingleExamCard(
+  containerEl,
+  rawUnitId,
+  questionObj,
+  { openPanel = 'try', onActivity = null } = {},
+) {
+  if (!containerEl || !questionObj) return;
+  trainerState.unitId = resolveGcseExamUnitId(rawUnitId);
+  const ui = getOrCreateCardState(questionObj);
+  if (['try', 'wagoll', 'cap'].includes(openPanel)) {
+    ui.openPanel = openPanel === 'cap' && !questionObj.examinerCap ? 'try' : openPanel;
+  }
+
+  containerEl.innerHTML = `
+    <div class="met-root is-hub-embedded" style="padding:0;">
+      ${renderQuestionCardHTML(questionObj, 0, false)}
+    </div>
+  `;
+
+  attachTrainerDelegatedEvents(containerEl, {
+    scopedQuestion: questionObj,
+    onActivity,
+  });
+  emitCardActivity(questionObj, ui, onActivity);
+}
+
 export function stopExamTrainerAudioAndTimers() {
-  stopActiveSpeechAndMic();
-  clearAllPlanTimers();
+  stopActiveMic();
+  clearAllTryTimers();
 }
 
 if (typeof window !== 'undefined') {

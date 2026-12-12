@@ -1,11 +1,10 @@
 /**
  * src/engine/mobile_exam_adapter.js
  *
- * Mobile Exam Trainer Data Adapter & Drill Synthesizer for Pearson Edexcel GCSE (9–1) History.
- * Aggregates and normalizes canonical lesson exam questions, unseen mock bank items,
- * and past-paper curriculum benchmarks across all 6 GCSE courses into scannable
- * Key Topic directories, clean student tariff badges, segmented Grade 9 WAGOLLs,
- * and 4 zero-jump interactive exam drills.
+ * Exam Trainer Data Adapter for GCSE (9–1) History (Edexcel 1HI0, AQA 8145, OCR J198).
+ * Normalizes canonical lesson exam questions and unseen mock bank items into
+ * Key Topic directories, tariff-matched "Try It" configurations, segmented Grade 9
+ * WAGOLLs, and real lower-band "Spot the Cap" diagnostics (zero fabricated prose).
  */
 
 import { ensureUnitLoaded } from '../storage.js';
@@ -1646,475 +1645,512 @@ function buildWagollSegments(modelHtml, vocabChips, family) {
   return segments;
 }
 
-function splitSentenceAtPivot(sentence) {
-  const pivots = [
-    ', consequently ',
-    ', directly ',
-    ', prompting ',
-    ', forcing ',
-    ', leading ',
-    ', meaning ',
-    ', proving ',
-    ', which ',
-    '; ',
-    ' because ',
-    ' while ',
-  ];
-  const lower = sentence.toLowerCase();
-  for (const piv of pivots) {
-    const pos = lower.indexOf(piv);
-    if (pos >= 28 && pos <= sentence.length - 28) {
-      const left = sentence.slice(0, pos).trim() + '.';
-      let right = sentence.slice(pos + (piv.startsWith(',') || piv.startsWith(';') ? 2 : 1)).trim();
-      right = right.charAt(0).toUpperCase() + right.slice(1);
-      return [left, right];
-    }
-  }
-  const commaMid = sentence.indexOf(', ', Math.floor(sentence.length * 0.38));
-  if (commaMid >= 24 && commaMid <= sentence.length - 24) {
-    const left = sentence.slice(0, commaMid).trim() + '.';
-    const rest = sentence.slice(commaMid + 2).trim();
-    return [left, rest.charAt(0).toUpperCase() + rest.slice(1)];
-  }
-  return [sentence];
+/**
+ * Returns a concise pace hint shown inside the question's tariff badge.
+ */
+export function getTariffPaceHint(family = '', marks = 4) {
+  if (family === 'features' && marks === 2) return '2 sentences';
+  if (family === 'features' && marks === 6) return '3 short pairs';
+  if (family === 'features' || family === 'aqa_describe_4') return '2 short pairs';
+  if (family === 'followup') return '4 linked lines';
+  if (family === 'aqa_source_know_4') return '1 detail + own fact';
+  if (family === 'inference' || family === 'ocr_learn_5') return '2 supported inferences';
+  if (family === 'ocr_discrete_5') return 'Short factual points';
+  if (family === 'ocr_outline_6') return '3 brief points';
+  if (marks <= 4) return '1–2 short paragraphs';
+  if (marks <= 8) return '2–3 short paragraphs';
+  if (marks <= 12) return '3 paragraphs';
+  return '3 paragraphs + verdict';
 }
 
 /**
- * Builds Drill 1: PEEL Builder (4 ordered structural tiles + 2–3 tap-to-fill spec chips).
+ * Returns ONE short inline guardrail pill ONLY where board examiner reports document
+ * frequent category drift; returns null otherwise to keep cards calm.
  */
-function buildPeelDrill(plainModel, questionStem, vocabChips = [], lessonStages = [], family = '') {
-  const paras = String(plainModel || '')
-    .split(/\n{2,}/)
-    .map((p) => p.replace(/\s+/g, ' ').trim())
-    .filter((p) => p.length > 35);
+export function buildScopePill(family = '', marks = 4, unitId = '', questionStem = '') {
+  const stem = String(questionStem || '');
+  if (
+    family === 'features' &&
+    unitId === 'edexcel_medicine' &&
+    /wound|injur|gas|shrapnel|helmet|shell|infection/i.test(stem)
+  ) {
+    return 'Focus on fighting injuries/infections — not trench illnesses';
+  }
+  switch (family) {
+    case 'followup':
+      return 'Link your question to BOTH the source detail & enquiry';
+    case 'inference':
+    case 'aqa_source_know_4':
+    case 'ocr_learn_5':
+      return 'Infer beyond the quote — don’t just copy';
+    case 'interp_diff':
+    case 'aqa_interp_diff_4':
+      return 'Compare what they say — save provenance for the next Q';
+    case 'interp_why':
+    case 'aqa_interp_why_4':
+      return 'Explain why views differ (evidence or provenance)';
+    case 'comparison':
+    case 'aqa_compare_8':
+      return 'Use specific facts from BOTH named periods';
+    case 'consequence_4':
+    case 'consequence_8':
+      return 'Focus on aftermath — what changed as a result';
+    case 'narrative':
+    case 'aqa_account_8':
+      return 'Link 3 chronological stages causally — don’t just list';
+    case 'utility':
+    case 'aqa_utility_8':
+    case 'aqa_utility_12':
+    case 'ocr_passage_10':
+    case 'ocr_passage_15':
+    case 'ocr_accuracy_5':
+      return 'Judge Content + Own Fact + Provenance (never “biased = useless”)';
+    case 'importance':
+    case 'aqa_importance_8':
+    case 'aqa_significance_8':
+      return 'Link every paragraph back to the second half of the question';
+    case 'aqa_interp_convincing_8':
+      return 'Test claims with own knowledge — no provenance needed';
+    case 'aqa_in_what_ways_8':
+      return 'Explain effects across groups or over time — not causes';
+    case 'causation':
+      return '3 causes (2 prompts + 1 own) — no separate conclusion needed';
+    case 'aqa_two_bullets_12':
+      return 'Evaluate BOTH bullets in depth + reach a judgement';
+    case 'verdict':
+      return 'Weigh 3+ factors across both sides + sustained verdict';
+    case 'interp_verdict':
+      return 'Evaluate BOTH interpretations + own knowledge — not source bias';
+    case 'aqa_factors_16_spag':
+      return 'Weigh named factor vs alternatives across 2+ eras';
+    case 'aqa_historic_env_16':
+      return 'Link concrete site features directly to wider context';
+    case 'aqa_essay_16_spag':
+      return 'Weigh named factor vs alternatives + clear verdict';
+    case 'ocr_period_essay':
+    case 'ocr_depth_essay':
+      return 'Weigh arguments with ancient source evidence + verdict';
+    default:
+      return null;
+  }
+}
 
-  // Choose the best body paragraph with rich factual & causal structure
-  const bestPara =
-    paras.find((p) => splitSentencesSafe(p).length >= 3) ||
-    paras[0] ||
-    String(plainModel || '').replace(/\s+/g, ' ').trim();
+/**
+ * Extracts verified dates, bolded terms, and lesson vocab for keyword matching in Try It.
+ */
+function extractSpecTargets(qInfo, lesson) {
+  const targets = [];
+  const seenLower = new Set();
 
-  let sentences;
-  if (family === 'followup' && paras.length >= 4) {
-    sentences = paras.slice(0, 4);
-  } else {
-    sentences = splitSentencesSafe(bestPara);
-    if (sentences.length < 4 && paras.length >= 2) {
-      const combined = splitSentencesSafe(`${paras[0]} ${paras[1]}`);
-      if (combined.length >= 4) {
-        sentences = combined.slice(0, 4);
-      } else if (
-        (family === 'features' || family === 'inference' || family === 'aqa_describe_4') &&
-        combined.length >= 2
-      ) {
-        sentences = combined;
+  const addTarget = (label, category, hint = '') => {
+    const clean = String(label || '')
+      .replace(/\s*\([^)]*\)\s*/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+    if (!clean || clean.length < 3 || clean.length > 36) return;
+    const low = clean.toLowerCase();
+    if (seenLower.has(low)) return;
+    seenLower.add(low);
+
+    const variants = [low];
+    const tokens = low.split(/\s+/).filter((t) => t.length >= 5);
+    if (tokens.length >= 2) {
+      const last = tokens[tokens.length - 1];
+      if (!['treaty', 'crisis', 'revolt', 'policy', 'system', 'period', 'britain', 'germany', 'america'].includes(last)) {
+        variants.push(last);
       }
     }
-  }
 
-  // Expand < 4 sentences cleanly via pivot splitting
-  while (sentences.length < 4 && sentences.length > 0) {
-    let splitDone = false;
-    let longestIdx = 0;
-    sentences.forEach((s, idx) => {
-      if (s.length > sentences[longestIdx].length) longestIdx = idx;
+    targets.push({
+      label: clean,
+      variants,
+      category,
+      hint: hint || 'Key specification detail used in top-band answers.',
     });
-    const pair = splitSentenceAtPivot(sentences[longestIdx]);
-    if (pair.length === 2) {
-      sentences.splice(longestIdx, 1, pair[0], pair[1]);
-      splitDone = true;
+  };
+
+  // 1. Dates in the Grade 9 Model Answer
+  const dateMatches = [...String(qInfo.plainModelText || '').matchAll(/\b(1[2-9]\d{2}|20[0-2]\d)\b/g)];
+  dateMatches.slice(0, 4).forEach((m) => {
+    addTarget(m[1], 'date', `Anchor your explanation chronologically using ${m[1]}.`);
+  });
+
+  // 2. Bolded terms inside modelHtml (filtering out structural rubric labels)
+  const boldMatches = [...String(qInfo.modelHtml || '').matchAll(/<strong>([^<]{3,34})<\/strong>/gi)];
+  boldMatches.forEach((m) => {
+    const clean = stripHtml(m[1])
+      .replace(/^(?:\([ivx0-9a-z]+\)|[ivx0-9]+\.)\s*/i, '')
+      .replace(/:$/, '')
+      .trim();
+    if (
+      clean.length >= 3 &&
+      !/^(?:source|sources|interpretation|feature|inference|what\s+i\s+can|details\s+in|point|evidence|explain|judgement|reason|factor|aspect|follow[- ]up|question\s+i\s+would|type\s+of\s+source|how\s+this\s+might)/i.test(
+        clean,
+      )
+    ) {
+      addTarget(clean, 'term', 'High-tariff historical evidence from the Grade 9 exemplar.');
     }
-    if (!splitDone) break;
-  }
+  });
 
-  // Collapse > 4 sentences into 4 balanced tiles
-  if (sentences.length > 4) {
-    const first = sentences[0];
-    const last = sentences[sentences.length - 1];
-    const penult = sentences[sentences.length - 2];
-    const mid = sentences.slice(1, sentences.length - 2).join(' ');
-    sentences = [first, mid, penult, last];
-  }
-
-  // Pad to 4 if still short
-  const topicFocus = questionStem
-    .replace(/^(?:explain\s+one\s+consequence\s+of|explain\s+why|describe\s+(?:one|two)\s+features?\s+of|explain\s+the\s+importance\s+of)\s+/i, '')
-    .replace(/[?.!]+$/, '')
-    .trim();
-
-  while (sentences.length < 4) {
-    if (sentences.length === 1) {
-      sentences.push(`Specifically, key historical evidence from ${topicFocus || 'this period'} demonstrates how rapidly events developed.`);
-    } else if (sentences.length === 2) {
-      sentences.push('Consequently, this directly reshaped the political and social situation at the time.');
-    } else {
-      sentences.push(`Therefore, this was a decisive turning point in ${topicFocus.slice(0, 70) || 'the period'}.`);
+  // 3. Lesson vocab terms that appear in the model answer first, then general lesson vocab
+  const modelLower = String(qInfo.plainModelText || '').toLowerCase();
+  const lessonVocab = Array.isArray(lesson?.vocab) ? lesson.vocab : [];
+  lessonVocab.forEach((v) => {
+    if (v?.term && modelLower.includes(String(v.term).toLowerCase())) {
+      addTarget(v.term, 'term', stripHtml(v.definition || ''));
     }
+  });
+  lessonVocab.slice(0, 6).forEach((v) => {
+    if (targets.length < 10 && v?.term) {
+      addTarget(v.term, 'term', stripHtml(v.definition || ''));
+    }
+  });
+
+  // 4. Workbook stage titles if still < 6 targets
+  if (targets.length < 6 && Array.isArray(lesson?.workbook_stages)) {
+    lesson.workbook_stages.forEach((st) => {
+      if (targets.length < 8 && st?.title) {
+        addTarget(st.title, 'concept', stripHtml(st.question || ''));
+      }
+    });
   }
 
-  const useMiniJudgementRole = ['causation', 'importance', 'verdict', 'interp_verdict'].includes(family);
-  const roles =
-    family === 'features'
-      ? ['FEATURE 1', 'DETAIL 1', 'FEATURE 2', 'DETAIL 2']
-      : family === 'followup'
-        ? ['DETAIL', 'QUESTION', 'SOURCE', 'HOW IT HELPS']
-        : family === 'inference' || family === 'ocr_learn_5'
-          ? ['INFERENCE 1', 'DETAIL 1', 'INFERENCE 2', 'DETAIL 2']
-          : family === 'aqa_describe_4'
-            ? ['POINT 1', 'DETAIL 1', 'POINT 2', 'DETAIL 2']
-            : [
-                'POINT',
-                'EVIDENCE',
-                'EXPLAIN',
-                useMiniJudgementRole ? 'LINK / MINI-JUDGEMENT' : 'LINK / JUDGEMENT',
-              ];
+  return targets.slice(0, 10);
+}
 
-  // Extract 2–3 high-tariff dates or spec terms from the 4 tiles to turn into tap-to-fill blanks
-  const blanks = [];
-  const usedAnswersLower = new Set();
+/**
+ * Builds the tariff-matched "Try It" micro-drafting / planning config + binary self-checks.
+ */
+export function buildTryItConfig(qInfo, lesson) {
+  const family = qInfo.family || '';
+  const marks = qInfo.marks || 4;
+  const specTargets = extractSpecTargets(qInfo, lesson);
+  const starterSentence = qInfo.starterSentence || '';
 
-  const candidateTerms = [
-    ...vocabChips.map((v) => v.term).filter((t) => t && t.length >= 4 && t.length <= 28),
-    ...lessonStages.map((s) => s.title).filter((t) => t && t.length >= 4 && t.length <= 26),
-  ];
+  let heading = 'Draft your response, then compare with the Grade 9 model:';
+  let timerSeconds = Math.max(120, (qInfo.minsSuggested || 5) * 60);
+  let timerLabel = `${Math.max(2, qInfo.minsSuggested || 5)}m`;
+  let slots = [];
+  let selfChecks = [];
 
-  const tiles = sentences.map((rawSent, idx) => {
-    let textWithBlanks = rawSent;
-    const blankIds = [];
-
-    if (blanks.length < 3) {
-      // Prefer a 4-digit year first, then a matching vocab term, then a capitalized historical proper noun
-      let chosen = null;
-      const yearMatch = textWithBlanks.match(/\b(1[2-9]\d{2}|20[0-2]\d)\b/);
-      if (yearMatch && !usedAnswersLower.has(yearMatch[1].toLowerCase())) {
-        chosen = yearMatch[1];
-      }
-
-      if (!chosen) {
-        for (const term of candidateTerms) {
-          const escaped = term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-          const rx = new RegExp(`\\b(${escaped})\\b`, 'i');
-          const m = textWithBlanks.match(rx);
-          if (m && !usedAnswersLower.has(m[1].toLowerCase())) {
-            chosen = m[1];
-            break;
-          }
-        }
-      }
-
-      if (!chosen) {
-        const properMatches = [
-          ...textWithBlanks.matchAll(/\b([A-Z][a-zA-Z'-]{3,}(?:\s+[A-Z][a-zA-Z'-]{2,})?)\b/g),
+  if (family === 'features' && marks === 2) {
+    heading = 'Write 2 crisp sentences (1 feature + 1 linked detail):';
+    timerSeconds = 180;
+    timerLabel = '3m';
+    slots = [
+      { id: 'slot_1', label: '1. Feature', placeholder: 'State one clear feature that directly answers the prompt...', rows: 2 },
+      { id: 'slot_2', label: '2. Linked supporting detail', placeholder: 'Add one specific date, name, or factual detail...', rows: 2 },
+    ];
+    selfChecks = [
+      'Named one clear feature matching the stem',
+      'Added one linked specific fact, name, or date (kept to ~2 sentences)',
+    ];
+  } else if (family === 'features' && marks === 6) {
+    heading = 'Write 3 crisp Feature + Detail pairs (2 sentences each):';
+    timerSeconds = 420;
+    timerLabel = '7m';
+    slots = [
+      { id: 'slot_1', label: '1(a) Feature + Detail', placeholder: 'Name feature 1 + one specific supporting fact...', rows: 2 },
+      { id: 'slot_2', label: '1(b) Feature + Detail', placeholder: 'Name feature 2 + one specific supporting fact...', rows: 2 },
+      { id: 'slot_3', label: '1(c) Feature + Detail', placeholder: 'Name feature 3 + one specific supporting fact...', rows: 2 },
+    ];
+    selfChecks = [
+      'Gave three distinct features matching parts (a), (b), and (c)',
+      'Backed each feature with a specific date, name, or factual detail',
+      'Kept each part crisp (~2 sentences each)',
+    ];
+  } else if (family === 'features' || family === 'aqa_describe_4') {
+    heading = 'Write 2 crisp Feature + Detail pairs:';
+    timerSeconds = 300;
+    timerLabel = '5m';
+    slots = [
+      { id: 'slot_1', label: 'Feature 1 + Specific Detail', placeholder: 'Name the first feature + one linked supporting fact...', rows: 2 },
+      { id: 'slot_2', label: 'Feature 2 + Specific Detail', placeholder: 'Name the second feature + one linked supporting fact...', rows: 2 },
+    ];
+    selfChecks = [
+      'Identified two distinct features matching the question focus',
+      'Supported each feature with a specific fact, name, or date',
+    ];
+  } else if (family === 'ocr_discrete_5' || family === 'ocr_outline_6') {
+    heading = 'Jot 3 concise factual points:';
+    timerSeconds = 360;
+    timerLabel = '6m';
+    slots = [
+      { id: 'slot_1', label: 'Point 1', placeholder: 'First crisp factual point + specific detail...', rows: 2 },
+      { id: 'slot_2', label: 'Point 2', placeholder: 'Second crisp factual point + specific detail...', rows: 2 },
+      { id: 'slot_3', label: 'Point 3', placeholder: 'Third crisp factual point + specific detail...', rows: 2 },
+    ];
+    selfChecks = [
+      'Included accurate ancient names, dates, or events across all parts',
+      'Answered every sub-question directly without waffle',
+    ];
+  } else if (family === 'followup') {
+    heading = 'Complete the 4 linked Follow-Up steps:';
+    timerSeconds = 360;
+    timerLabel = '6m';
+    slots = [
+      { id: 'slot_1', label: '1. Detail in source I would follow up', placeholder: 'Copy a short exact quote or visual detail from the source...', rows: 2 },
+      { id: 'slot_2', label: '2. Question I would ask', placeholder: 'Write one enquiry question directly linking your detail to the topic...', rows: 2 },
+      { id: 'slot_3', label: '3. Type of source I could use', placeholder: 'Name a realistic contemporary archive record (e.g. RAMC log, hospital register)...', rows: 2 },
+      { id: 'slot_4', label: '4. How this might help answer my question', placeholder: 'Explain exactly what evidence that archive would reveal...', rows: 2 },
+    ];
+    selfChecks = [
+      'Quoted or pinned a concrete detail from the source',
+      'Question links directly to BOTH the detail and the enquiry focus',
+      'Named a realistic contemporary primary record (not a modern textbook or vague diary)',
+      'Explained specifically how that record helps answer the question',
+    ];
+  } else if (family === 'inference' || family === 'ocr_learn_5') {
+    heading = 'Write 2 inferences supported by short quotes/details:';
+    timerSeconds = 360;
+    timerLabel = '6m';
+    slots = [
+      { id: 'slot_1', label: 'Inference 1 + Short Source Quote', placeholder: 'What can you work out? Back it with a short quote/detail...', rows: 2 },
+      { id: 'slot_2', label: 'Inference 2 + Short Source Quote', placeholder: 'Second distinct deduction + supporting quote/detail...', rows: 2 },
+    ];
+    selfChecks = [
+      'Made two genuine deductions beyond simply paraphrasing the source',
+      'Paired each inference with a specific quote or visual detail',
+    ];
+  } else if (family === 'aqa_source_know_4') {
+    heading = 'Pair one specific source detail with own knowledge:';
+    timerSeconds = 300;
+    timerLabel = '5m';
+    slots = [
+      { id: 'slot_1', label: '1. Specific Detail in Source A', placeholder: 'Pick a clear visual/written detail from Source A...', rows: 2 },
+      { id: 'slot_2', label: '2. Linked Own-Knowledge Fact', placeholder: 'Explain how it supports the claim using accurate historical context...', rows: 2 },
+    ];
+    selfChecks = [
+      'Identified a specific detail from Source A',
+      'Backed it with accurate own contextual knowledge (no provenance needed)',
+    ];
+  } else if (family === 'comparison' || family === 'aqa_compare_8') {
+    heading = 'Compare BOTH named periods with specific detail:';
+    timerSeconds = marks >= 8 ? 600 : 360;
+    timerLabel = marks >= 8 ? '10m' : '6m';
+    slots = [
+      { id: 'slot_1', label: '1. Period / Event A (specific detail)', placeholder: 'Identify the similarity/difference and prove it in Period A...', rows: 2 },
+      { id: 'slot_2', label: '2. Period / Event B (matching similarity/difference)', placeholder: 'Prove the matching comparison in Period B with named detail...', rows: 2 },
+    ];
+    selfChecks = [
+      'Stated a clear point of similarity or difference',
+      'Used specific factual evidence from BOTH named eras/events',
+      'Kept both halves focused on the same theme',
+    ];
+  } else if (family === 'consequence_4') {
+    heading = 'State 1 consequence and explain its aftermath:';
+    timerSeconds = 300;
+    timerLabel = '5m';
+    slots = [
+      { id: 'slot_1', label: '1. State one clear consequence', placeholder: 'One major consequence was...', rows: 2 },
+      { id: 'slot_2', label: '2. Specific historical aftermath', placeholder: 'Explain what changed afterwards with dates, names, or impacts...', rows: 2 },
+    ];
+    selfChecks = [
+      'Named a genuine aftermath (not a cause or event summary)',
+      'Supported the consequence with 2–3 sentences of specific detail',
+    ];
+  } else if (family === 'consequence_8') {
+    heading = 'Outline 2 distinct consequences and their aftermath:';
+    timerSeconds = 720;
+    timerLabel = '12m';
+    slots = [
+      { id: 'slot_1', label: 'Consequence 1 + Specific Aftermath', placeholder: 'First consequence + dates/names showing its knock-on effect...', rows: 3 },
+      { id: 'slot_2', label: 'Consequence 2 + Specific Aftermath', placeholder: 'Second distinct consequence + specific aftermath...', rows: 3 },
+    ];
+    selfChecks = [
+      'Identified two separate consequences (not causes)',
+      'Explained the specific knock-on impact of each',
+      'Used accurate dates, names, or terms in both paragraphs',
+    ];
+  } else if (family === 'interp_diff' || family === 'aqa_interp_diff_4') {
+    heading = 'Contrast the claims of BOTH interpretations using quotes:';
+    timerSeconds = 360;
+    timerLabel = '6m';
+    slots = [
+      { id: 'slot_1', label: 'View in First Interpretation + Quote', placeholder: 'What does the first historian argue? Include a short quote...', rows: 2 },
+      { id: 'slot_2', label: 'Contrasting View in Second Interpretation + Quote', placeholder: 'How does the second historian differ? Include a short quote...', rows: 2 },
+    ];
+    selfChecks = [
+      'Contrasted the main argument/claim of both interpretations',
+      'Supported each side with a brief direct quotation',
+    ];
+  } else if (family === 'interp_why' || family === 'aqa_interp_why_4') {
+    heading = 'Explain WHY the two interpretations reach different views:';
+    timerSeconds = 360;
+    timerLabel = '6m';
+    slots = [
+      { id: 'slot_1', label: 'Reason Views Differ (Provenance / Evidence Focus)', placeholder: 'Explain why their evidence, focus, author background, or purpose differs...', rows: 2 },
+      { id: 'slot_2', label: 'Specific Example from Each Interpretation', placeholder: 'Support with a short example or quote from each view...', rows: 2 },
+    ];
+    selfChecks = [
+      'Explained why the views differ (different sources/weight or provenance)',
+      'Linked directly to details from both interpretations',
+    ];
+  } else if (family === 'narrative' || family === 'aqa_account_8') {
+    heading = 'Build a 3-stage causal chain in chronological order:';
+    timerSeconds = 720;
+    timerLabel = '12m';
+    slots = [
+      { id: 'slot_1', label: 'Stage 1: Beginning (date + key event)', placeholder: 'How the sequence began + specific dates/names...', rows: 2 },
+      { id: 'slot_2', label: 'Stage 2: Catalyst (“This triggered...”)', placeholder: 'Show how Stage 1 directly caused the next turning point...', rows: 2 },
+      { id: 'slot_3', label: 'Stage 3: Outcome (“Consequently...”)', placeholder: 'Explain the final result/escalation inside the period...', rows: 2 },
+    ];
+    selfChecks = [
+      'Sequenced 3 chronological stages in accurate order',
+      'Used explicit causal links showing how one stage triggered the next',
+      'Included specific dates, names, and terms throughout',
+    ];
+  } else if (
+    family === 'utility' ||
+    family === 'aqa_utility_8' ||
+    family === 'aqa_utility_12' ||
+    family === 'ocr_passage_10' ||
+    family === 'ocr_passage_15' ||
+    family === 'ocr_accuracy_5'
+  ) {
+    heading = 'Plan or draft your Source Analysis across Content, Context & Provenance:';
+    timerSeconds = Math.max(360, marks * 90);
+    timerLabel = `${Math.max(6, Math.round((marks * 90) / 60))}m`;
+    slots = [
+      { id: 'slot_1', label: '1. Useful Content (specific quote or visual detail)', placeholder: 'What does the source show/say that helps this exact enquiry?', rows: 2 },
+      { id: 'slot_2', label: '2. Own-Knowledge Fact (testing accuracy / context)', placeholder: 'Specific historical facts that confirm or widen the source...', rows: 2 },
+      { id: 'slot_3', label: '3. Provenance Impact (author, date, purpose — for each source)', placeholder: 'How does who wrote it, when, and why affect its usefulness?', rows: 2 },
+    ];
+    selfChecks = [
+      'Used a concrete quote or visual detail from each source',
+      'Tested the source against accurate own contextual knowledge',
+      'Evaluated provenance cleanly without saying “biased = useless”',
+    ];
+  } else if (
+    family === 'importance' ||
+    family === 'aqa_importance_8' ||
+    family === 'aqa_significance_8' ||
+    family === 'aqa_interp_convincing_8' ||
+    family === 'aqa_in_what_ways_8'
+  ) {
+    heading = 'Draft or bullet 2 developed points tied to the question focus:';
+    timerSeconds = 600;
+    timerLabel = '10m';
+    slots = [
+      { id: 'slot_1', label: 'Point 1 + Specific Evidence + Link to Question Focus', placeholder: 'First point + dates/names + mini-link back to the question focus...', rows: 3 },
+      { id: 'slot_2', label: 'Point 2 + Specific Evidence + Link to Question Focus', placeholder: 'Second distinct point + specific evidence + link to the question focus...', rows: 3 },
+    ];
+    selfChecks = [
+      'Developed two clear analytical points',
+      'Included specific dates, names, or terms in both points',
+      'Linked explicitly back to the exact second half / question focus',
+    ];
+  } else if (family === 'causation' || family === 'ocr_depth_explain_10') {
+    heading = '3-Minute Factor Plan (no separate conclusion needed):';
+    timerSeconds = 180;
+    timerLabel = '3m plan';
+    slots = [
+      { id: 'slot_1', label: 'Cause 1 + Specific Evidence', placeholder: 'First cause + date/name/act + how it caused the outcome...', rows: 2 },
+      { id: 'slot_2', label: 'Cause 2 + Specific Evidence', placeholder: 'Second cause + specific evidence + link back to WHY...', rows: 2 },
+      { id: 'slot_3', label: 'Cause 3 (Own Knowledge) + Evidence', placeholder: 'Your own factor beyond any prompts + specific evidence...', rows: 2 },
+    ];
+    selfChecks = [
+      'Planned 3 distinct causes (including own knowledge beyond prompts)',
+      'Attached specific dates, names, or acts to each cause',
+      'Linked every cause explicitly back to WHY the outcome happened',
+    ];
+  } else if (family === 'aqa_two_bullets_12') {
+    heading = '3-Minute Plan across BOTH bullet points + Verdict:';
+    timerSeconds = 180;
+    timerLabel = '3m plan';
+    slots = [
+      { id: 'slot_1', label: 'Bullet 1 + Specific Evidence', placeholder: 'How Bullet 1 mattered + dates, names, and causal link...', rows: 2 },
+      { id: 'slot_2', label: 'Bullet 2 + Specific Evidence', placeholder: 'How Bullet 2 mattered + dates, names, and causal link...', rows: 2 },
+      { id: 'slot_3', label: 'Comparative Verdict (which mattered more & why)', placeholder: 'Compare how both interacted and state your sustained judgement...', rows: 2 },
+    ];
+    selfChecks = [
+      'Evaluated BOTH printed bullet points in depth',
+      'Supported each bullet with specific dates, names, or policies',
+      'Reached a comparative verdict showing which mattered more and why',
+    ];
+  } else {
+    const isInterpEssay = family === 'interp_verdict';
+    const isMultiEra = family === 'aqa_factors_16_spag';
+    const isSiteStudy = family === 'aqa_historic_env_16';
+    heading = '3-Minute Essay Blueprint (factors, evidence & sustained verdict):';
+    timerSeconds = 180;
+    timerLabel = '3m plan';
+    slots = isInterpEssay
+      ? [
+          { id: 'slot_1', label: '1. Agree with Named Interpretation + Quote + Own Fact', placeholder: 'Key claim & quote from that interpretation + supporting own knowledge...', rows: 2 },
+          { id: 'slot_2', label: '2. Challenge via Other Interpretation + Quote + Own Fact', placeholder: 'Contrasting claim & quote from the other historian + own knowledge...', rows: 2 },
+          { id: 'slot_3', label: '3. Further Counter / Complexity + Evidence', placeholder: 'Third analytical point weighing the limits of both views...', rows: 2 },
+          { id: 'slot_4', label: '4. Sustained Verdict + Judgement Criteria', placeholder: 'How far do you agree overall, and on what clear criteria?', rows: 2 },
+        ]
+      : [
+          {
+            id: 'slot_1',
+            label: isSiteStudy ? '1. Physical Site Features + Wider Context' : '1. Agree / Named Factor + Evidence',
+            placeholder: 'Analyse the named factor/site feature with specific dates, names, or details...',
+            rows: 2,
+          },
+          {
+            id: 'slot_2',
+            label: isMultiEra ? '2. Alternative Factor (Era 1) + Evidence' : '2. Counter-Argument / Alternative 1 + Evidence',
+            placeholder: 'First alternative factor + specific historical evidence...',
+            rows: 2,
+          },
+          {
+            id: 'slot_3',
+            label: isMultiEra ? '3. Alternative Factor (Era 2) + Evidence' : '3. Third Aspect / Alternative 2 + Evidence',
+            placeholder: 'Third distinct aspect/alternative + specific dates or examples...',
+            rows: 2,
+          },
+          {
+            id: 'slot_4',
+            label: '4. Sustained Verdict + Judgement Criteria',
+            placeholder: 'Clear overall verdict weighed by scale, longevity, or catalyst...',
+            rows: 2,
+          },
         ];
-        const skipWords = new Set([
-          'One', 'First', 'Firstly', 'Second', 'Secondly', 'Furthermore', 'However', 'Moreover',
-          'Consequently', 'Therefore', 'Overall', 'Ultimately', 'Specifically', 'Source',
-          'Sources', 'Interpretation', 'Interpretations', 'While', 'When', 'After', 'Before',
-          'During', 'Because', 'Although', 'Despite', 'Under', 'Between', 'Following',
-        ]);
-        for (const pm of properMatches) {
-          const cand = pm[1].trim();
-          const firstWord = cand.split(/\s+/)[0];
-          if (
-            !skipWords.has(firstWord) &&
-            cand.length >= 4 &&
-            cand.length <= 26 &&
-            !usedAnswersLower.has(cand.toLowerCase()) &&
-            pm.index > 0
-          ) {
-            chosen = cand;
-            break;
-          }
-        }
-      }
-
-      if (chosen) {
-        const blankId = `b${blanks.length + 1}`;
-        const escChosen = chosen.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-        textWithBlanks = textWithBlanks.replace(new RegExp(`\\b${escChosen}\\b`), `[[${blankId}]]`);
-        if (textWithBlanks.includes(`[[${blankId}]]`)) {
-          usedAnswersLower.add(chosen.toLowerCase());
-          blanks.push({
-            blankId,
-            answer: chosen,
-            normalizedAnswer: chosen.toLowerCase(),
-          });
-          blankIds.push(blankId);
-        }
-      }
-    }
-
-    return {
-      id: `tile_${idx}`,
-      orderIndex: idx,
-      role: roles[idx],
-      rawText: rawSent,
-      textWithBlanks,
-      blankIds,
-    };
-  });
-
-  // Build chip bank: correct answers + 2 plausible distractors from lesson vocab/stages
-  const chipBank = blanks.map((b) => b.answer);
-  for (const v of vocabChips) {
-    if (chipBank.length >= blanks.length + 2) break;
-    const t = String(v?.term || '').trim();
-    if (t && t.length <= 26 && !usedAnswersLower.has(t.toLowerCase())) {
-      usedAnswersLower.add(t.toLowerCase());
-      chipBank.push(t);
-    }
-  }
-  const fallbackDistractors = ['1921', '1952', 'Treaty Clause', 'Local Council'];
-  for (const fd of fallbackDistractors) {
-    if (chipBank.length >= blanks.length + 2) break;
-    if (!usedAnswersLower.has(fd.toLowerCase())) {
-      usedAnswersLower.add(fd.toLowerCase());
-      chipBank.push(fd);
-    }
+    selfChecks = isInterpEssay
+      ? [
+          'Evaluated BOTH interpretations using brief quotes',
+          'Integrated accurate own contextual knowledge directly into the debate',
+          'Covered 3+ aspects without treating historians as biased primary sources',
+          'Delivered a sustained, criteria-led overall verdict',
+        ]
+      : isMultiEra
+        ? [
+            'Evaluated the named factor against alternatives',
+            'Covered specific examples across at least TWO specification eras',
+            'Explained links between factors rather than listing separately',
+            'Reached a clear, criteria-led overall verdict',
+          ]
+        : isSiteStudy
+          ? [
+              'Linked concrete physical features of the historic site directly to wider context',
+              'Weighed the named factor against alternative explanations',
+              'Covered 3+ distinct aspects in depth',
+              'Reached a sustained overall verdict',
+            ]
+          : [
+              'Covered 3+ distinct aspects/factors across both sides of the debate',
+              'Backed every point with precise dates, names, or legislation',
+              'Weighed factors using explicit judgement criteria (not “equally important”)',
+              'Reached a sustained overall verdict',
+            ];
   }
 
   return {
-    tiles,
-    blanks,
-    chipBank,
+    heading,
+    timerSeconds,
+    timerLabel,
+    slots,
+    selfChecks,
+    specTargets,
+    starterSentence,
   };
 }
 
 /**
- * Builds Drill 2: 60s Plan (Analytical Factor Selector + Lesson Evidence Chips + Sustained Judgement).
- */
-function buildPlanDrill(qInfo, lesson, unitLessons = []) {
-  const paras = String(qInfo.plainModelText || '')
-    .split(/\n{2,}/)
-    .map((p) => p.trim())
-    .filter((p) => p.length > 25);
-
-  const strongFactors = [];
-
-  if (Array.isArray(qInfo.indicativeContent) && qInfo.indicativeContent.length >= 2) {
-    qInfo.indicativeContent.slice(0, 3).forEach((ic) => {
-      const concise = splitSentencesSafe(stripHtml(ic))[0] || stripHtml(ic);
-      if (concise) strongFactors.push(concise.slice(0, 125));
-    });
-  }
-
-  if (strongFactors.length < 2) {
-    paras.slice(0, 3).forEach((p) => {
-      const firstSent = splitSentencesSafe(p)[0] || p;
-      if (firstSent && !/^(?:overall|in\s+conclusion|ultimately)\b/i.test(firstSent)) {
-        strongFactors.push(firstSent.slice(0, 125));
-      }
-    });
-  }
-
-  if (strongFactors.length < 2 && Array.isArray(lesson?.workbook_stages)) {
-    lesson.workbook_stages.slice(0, 3).forEach((st) => {
-      if (st?.title && strongFactors.length < 3) {
-        strongFactors.push(`${st.title}: direct impact on the enquiry focus`);
-      }
-    });
-  }
-
-  while (strongFactors.length < 2) {
-    strongFactors.push('Focused analytical point supported by precise dates and historical evidence.');
-  }
-
-  const targetCount = Math.min(3, Math.max(2, strongFactors.length));
-  const selectedStrong = strongFactors.slice(0, targetCount);
-
-  // Pull 2 plausible off-topic distractors from distant lessons in the same course
-  // Skip distant-era lesson distractors for thematic AQA essays spanning 1000 years (e.g. Health & the People Q3/Q4)
-  const isCrossEraThematic =
-    qInfo.family === 'aqa_factors_16_spag' ||
-    qInfo.family === 'aqa_compare_8' ||
-    /\bsince\s+c\.?\d{4}\b|\bfrom\s+medieval\b/i.test(qInfo.question || '');
-  const distractors = [];
-  const totalLessons = unitLessons.length;
-  if (!isCrossEraThematic && totalLessons > 2) {
-    const farIndices = [
-      (qInfo.lessonIndex + Math.floor(totalLessons / 2)) % totalLessons,
-      (qInfo.lessonIndex + Math.max(2, totalLessons - 2)) % totalLessons,
-    ];
-    for (const fIdx of farIndices) {
-      if (fIdx === qInfo.lessonIndex) continue;
-      const farLesson = unitLessons[fIdx];
-      const farStage = farLesson?.workbook_stages?.[0]?.title || farLesson?.vocab?.[0]?.term;
-      if (farStage && distractors.length < 2) {
-        distractors.push(`${farStage} (from a separate period/topic outside this question’s dates)`);
-      }
-    }
-  }
-  while (distractors.length < 2) {
-    distractors.push(
-      distractors.length === 0
-        ? 'Pure chronological storytelling of background events without linking to the question stem.'
-        : 'Unsupported generalisation with no specific dates, names, or policies.',
-    );
-  }
-
-  const factors = [
-    ...selectedStrong.map((text, idx) => ({
-      id: `f_strong_${idx}`,
-      text: text.replace(/^\([ivx]+\)\s*/i, ''),
-      isStrong: true,
-    })),
-    ...distractors.slice(0, 2).map((text, idx) => ({
-      id: `f_weak_${idx}`,
-      text: text.replace(/\s*\(from a separate period.*$/i, ''),
-      isStrong: false,
-    })),
-  ];
-
-  // Evidence chips from lesson vocab + stimulus bullets
-  const evidenceChips = [];
-  (lesson?.vocab || []).slice(0, 4).forEach((v, idx) => {
-    if (v?.term) {
-      evidenceChips.push({
-        id: `ev_${idx}`,
-        label: v.term,
-        detail: String(v.definition || '').slice(0, 110),
-      });
-    }
-  });
-  if (evidenceChips.length < 4 && Array.isArray(lesson?.workbook_stages)) {
-    lesson.workbook_stages.slice(0, 4 - evidenceChips.length).forEach((st, idx) => {
-      if (st?.title) {
-        evidenceChips.push({
-          id: `ev_st_${idx}`,
-          label: st.title,
-          detail: String(st.question || st.summary || '').slice(0, 110),
-        });
-      }
-    });
-  }
-
-  // Sustained Judgement / Paragraph Mini-Judgement Clincher options
-  const lastPara = paras[paras.length - 1] || qInfo.plainModelText || '';
-  const firstPara = paras[0] || lastPara;
-  const targetPara =
-    qInfo.family === 'causation' || qInfo.family === 'importance' ? firstPara : lastPara;
-  const targetSentences = splitSentencesSafe(targetPara);
-  const genuineClincher =
-    targetSentences[targetSentences.length - 1] ||
-    'Therefore, this directly explains why the outcome developed across this period.';
-  const clippedClincher =
-    genuineClincher.length <= 210 ? genuineClincher : `${genuineClincher.slice(0, 205).trim()}...`;
-
-  let step3Label = '3. Select the strongest sustained judgement:';
-  let conclusions;
-
-  if (qInfo.family === 'causation') {
-    step3Label = '3. Select the strongest end-of-paragraph mini-judgement (link back to the question):';
-    conclusions = [
-      {
-        id: 'conc_best',
-        text: clippedClincher,
-        isBest: true,
-        feedback:
-          'Top-band paragraph clincher: ties your evidence directly back to the exact "why" question (no separate 4th conclusion paragraph needed on 12m!).',
-      },
-      {
-        id: 'conc_desc',
-        text: 'This event involved several major individuals, laws, and turning points during the period, which historians often study in detail.',
-        isBest: false,
-        feedback:
-          'Examiner trap: ending on a bare descriptive summary without linking back to WHY it caused the outcome caps causation marks.',
-      },
-      {
-        id: 'conc_wrong_q',
-        text: 'In conclusion, all three causes were equally important in their own way, although the first factor slightly outweighed the others.',
-        isBest: false,
-        feedback:
-          'Wrong question type: ranking causes in a separate 4th conclusion wastes time on a 12-mark "Explain why" — finish each of your 3 paragraphs with a mini-judgement back to the question instead.',
-      },
-    ];
-  } else if (qInfo.family === 'importance') {
-    step3Label = '3. Select the strongest end-of-paragraph mini-judgement (linking X to Y):';
-    conclusions = [
-      {
-        id: 'conc_best',
-        text: clippedClincher,
-        isBest: true,
-        feedback:
-          'Top-band clincher: explicitly proves why X mattered for the second half of the question ("for Y").',
-      },
-      {
-        id: 'conc_desc',
-        text: 'This was a major historical event that involved important leaders and attracted widespread public attention at the time.',
-        isBest: false,
-        feedback:
-          'Examiner trap: describing X without linking back to WHY it mattered for the second half of the question ("for Y") caps your mark.',
-      },
-      {
-        id: 'conc_vague',
-        text: 'Overall, this changed everything for everyone involved and made future events inevitable.',
-        isBest: false,
-        feedback:
-          'Examiner trap: sweeping generalisation with zero specific mechanism tying X to Y.',
-      },
-    ];
-  } else if (qInfo.family === 'aqa_in_what_ways_8') {
-    step3Label = '3. Select the strongest complexity link (comparing groups or change over time):';
-    conclusions = [
-      {
-        id: 'conc_best',
-        text: clippedClincher,
-        isBest: true,
-        feedback:
-          'Level 4 Complexity: contrasts differing social groups or short-term vs long-term impacts rather than simply listing causes.',
-      },
-      {
-        id: 'conc_causes',
-        text: 'This development was mainly caused by long-term background events earlier in the decade rather than changing how people lived.',
-        isBest: false,
-        feedback:
-          'Examiner trap: explaining causes instead of EFFECTS ("in what ways were lives affected") earns zero credit on Q5.',
-      },
-      {
-        id: 'conc_vague',
-        text: 'Overall, people’s lives changed a lot and everybody experienced things slightly differently during this time.',
-        isBest: false,
-        feedback:
-          'Level 1 assertion: lacks concrete social groups, laws, statistics, or regional contrast.',
-      },
-    ];
-  } else {
-    conclusions = [
-      {
-        id: 'conc_best',
-        text: clippedClincher,
-        isBest: true,
-        feedback:
-          'Top-band clincher: reaches a clear, substantiated verdict directly tied to the analytical focus of the question.',
-      },
-      {
-        id: 'conc_fence',
-        text: 'Overall, all of these different points were equally important in their own way, so it is impossible to decide which mattered more.',
-        isBest: false,
-        feedback:
-          'Examiner trap: sitting on the fence ("all equally important") caps evaluative essays because it avoids applying clear judgement criteria.',
-      },
-      {
-        id: 'conc_vague',
-        text: 'In conclusion, many dramatic events happened during these years that made people very angry and changed life for everyone.',
-        isBest: false,
-        feedback:
-          'Examiner trap: vague assertion with zero specific historical terminology or causal link back to the question.',
-      },
-    ];
-  }
-
-  return {
-    targetFactorCount: targetCount,
-    factors,
-    evidenceChips,
-    step3Label,
-    conclusions,
-  };
-}
-
-/**
- * Builds Drill 3: Be the Examiner (Authentic Grade 4/5 descriptive attempt + flaw diagnosis + Grade 9 upgrade).
+ * Builds "Spot the Cap" ONLY when a genuine lower-band `model_tiers` script exists.
+ * Never fabricates or pads a student script.
  */
 function buildExaminerDrill(rawQObj, qInfo) {
   const tiers = rawQObj?.model_tiers || null;
@@ -2170,7 +2206,7 @@ function buildExaminerDrill(rawQObj, qInfo) {
         pickedTierKey = key;
         break;
       }
-      if (tiers[key] && tiers[key].text) {
+      if (tiers[key] && tiers[key].text && stripHtml(tiers[key].text).trim()) {
         pickedTier = tiers[key];
         pickedTierKey = key;
         break;
@@ -2178,24 +2214,14 @@ function buildExaminerDrill(rawQObj, qInfo) {
     }
   }
 
-  let attemptBadge = `Grade 4/5 Script · ${Math.max(1, Math.floor(qInfo.marks / 2))} / ${qInfo.marks} Marks`;
-  let studentPlain = '';
-  let examinerVerdict = '';
-
-  if (pickedTier) {
-    attemptBadge = `${pickedTier.title || 'Mid-Level Attempt'} · ${pickedTier.score || attemptBadge}`;
-    studentPlain = stripHtml(pickedTier.text);
-    examinerVerdict = stripHtml(pickedTier.verdict || pickedTier.critique || '');
-  } else {
-    // Synthesize a realistic descriptive student paragraph from the opening topic without causal explanation
-    const firstSentences = splitSentencesSafe(qInfo.plainModelText);
-    const baseSent =
-      firstSentences[0] ||
-      `During this period, important events took place regarding ${qInfo.lessonShortTag}.`;
-    studentPlain = `${baseSent} Many people were affected at the time and events happened one after another, which was very significant.`;
-    examinerVerdict =
-      'Identifies a valid point on the topic, but drifts into general description without precise supporting facts or explicit causal explanation.';
+  // Zero-invention rule: if no real lower-band tier exists, hide "Spot the Cap" cleanly
+  const studentPlain = pickedTier ? stripHtml(pickedTier.text).trim() : '';
+  if (!pickedTier || !studentPlain) {
+    return null;
   }
+
+  const attemptBadge = `${pickedTier.title || 'Mid-Level Attempt'} · ${pickedTier.score || `${Math.max(1, Math.floor(qInfo.marks / 2))} / ${qInfo.marks} Marks`}`;
+  let examinerVerdict = stripHtml(pickedTier.verdict || pickedTier.critique || '');
 
   const boardOverride = buildBoardExaminerDrillOverride({
     unitId: qInfo.unitId,
@@ -2209,13 +2235,11 @@ function buildExaminerDrill(rawQObj, qInfo) {
   });
 
   let options;
-  if (boardOverride) {
-    if (!pickedTier && boardOverride.fallbackScript) {
-      studentPlain = boardOverride.fallbackScript;
-      attemptBadge = boardOverride.fallbackBadge || attemptBadge;
-    }
+  if (boardOverride && Array.isArray(boardOverride.options) && boardOverride.options.length === 3) {
     options = boardOverride.options;
-    examinerVerdict = boardOverride.examinerVerdict;
+    if (boardOverride.examinerVerdict) {
+      examinerVerdict = boardOverride.examinerVerdict;
+    }
   } else {
     const vLower = `${examinerVerdict} ${qInfo.family}`.toLowerCase();
     let correctId = 'flaw_causal';
@@ -2255,7 +2279,6 @@ function buildExaminerDrill(rawQObj, qInfo) {
     ];
   }
 
-  // Extract a crisp Grade 9 upgrade snippet
   const upgradeParas = String(qInfo.modelHtml || '')
     .split(/<br\s*\/?>\s*<br\s*\/?>|<\/p>\s*<p[^>]*>/i)
     .map((p) => stripHtml(p))
@@ -2270,103 +2293,6 @@ function buildExaminerDrill(rawQObj, qInfo) {
       examinerVerdict ||
       'To reach the top mark band, support every analytical claim with precise factual evidence and link it directly back to the question focus.',
     upgradeSnippetHtml: `<p>${escapeHtml(upgradeText)}</p>`,
-  };
-}
-
-/**
- * Builds Drill 4: Speak / Blurt (Specification keyword & date matcher + missed high-tariff suggestions).
- */
-function buildBlurtDrill(qInfo, lesson) {
-  const targets = [];
-  const seenLower = new Set();
-
-  const addTarget = (label, category, hint = '') => {
-    const clean = String(label || '')
-      .replace(/\s*\([^)]*\)\s*/g, ' ')
-      .replace(/\s+/g, ' ')
-      .trim();
-    if (!clean || clean.length < 3 || clean.length > 36) return;
-    const low = clean.toLowerCase();
-    if (seenLower.has(low)) return;
-    seenLower.add(low);
-
-    const variants = [low];
-    // Allow matching surname/core word on multi-word names (e.g. "David Ben-Gurion" -> "ben-gurion")
-    const tokens = low.split(/\s+/).filter((t) => t.length >= 5);
-    if (tokens.length >= 2) {
-      const last = tokens[tokens.length - 1];
-      if (!['treaty', 'crisis', 'revolt', 'policy', 'system', 'period', 'britain', 'germany', 'america'].includes(last)) {
-        variants.push(last);
-      }
-    }
-
-    targets.push({
-      label: clean,
-      variants,
-      category,
-      hint: hint || 'Key specification detail used in top-band answers.',
-    });
-  };
-
-  // 1. Dates in the Grade 9 Model Answer
-  const dateMatches = [...String(qInfo.plainModelText || '').matchAll(/\b(1[2-9]\d{2}|20[0-2]\d)\b/g)];
-  dateMatches.slice(0, 4).forEach((m) => {
-    addTarget(m[1], 'date', `Anchor your explanation chronologically using ${m[1]}.`);
-  });
-
-  // 2. Bolded terms inside modelHtml (filtering out structural rubric labels like "(i) What I can infer:")
-  const boldMatches = [...String(qInfo.modelHtml || '').matchAll(/<strong>([^<]{3,34})<\/strong>/gi)];
-  boldMatches.forEach((m) => {
-    const clean = stripHtml(m[1])
-      .replace(/^(?:\([ivx0-9a-z]+\)|[ivx0-9]+\.)\s*/i, '')
-      .replace(/:$/, '')
-      .trim();
-    if (
-      clean.length >= 3 &&
-      !/^(?:source|sources|interpretation|feature|inference|what\s+i\s+can|details\s+in|point|evidence|explain|judgement|reason|factor|aspect|follow[- ]up|question\s+i\s+would|type\s+of\s+source|how\s+this\s+might)/i.test(
-        clean,
-      )
-    ) {
-      addTarget(clean, 'term', 'High-tariff historical evidence from the Grade 9 exemplar.');
-    }
-  });
-
-  // 3. Lesson vocab terms that appear in the model answer (first), then general lesson vocab
-  const modelLower = String(qInfo.plainModelText || '').toLowerCase();
-  const lessonVocab = Array.isArray(lesson?.vocab) ? lesson.vocab : [];
-  lessonVocab.forEach((v) => {
-    if (v?.term && modelLower.includes(String(v.term).toLowerCase())) {
-      addTarget(v.term, 'term', stripHtml(v.definition || ''));
-    }
-  });
-  lessonVocab.slice(0, 6).forEach((v) => {
-    if (targets.length < 10 && v?.term) {
-      addTarget(v.term, 'term', stripHtml(v.definition || ''));
-    }
-  });
-
-  // 4. Workbook stages milestones if still < 6 targets
-  if (targets.length < 6 && Array.isArray(lesson?.workbook_stages)) {
-    lesson.workbook_stages.forEach((st) => {
-      if (targets.length < 8 && st?.title) {
-        addTarget(st.title, 'concept', stripHtml(st.question || ''));
-      }
-    });
-  }
-
-  const checklistPoints =
-    Array.isArray(qInfo.indicativeContent) && qInfo.indicativeContent.length > 0
-      ? qInfo.indicativeContent.slice(0, 4)
-      : splitSentencesSafe(qInfo.plainModelText).slice(0, 3);
-
-  const starterHint =
-    qInfo.starterSentence ||
-    'Speak or bullet-point key dates, names, and causal links — then tap Instant Self-Mark!';
-
-  return {
-    starterHint,
-    specTargets: targets.slice(0, 10),
-    checklistPoints,
   };
 }
 
@@ -2436,9 +2362,8 @@ function defaultExaminerTipForFamily(family, marks) {
 }
 
 /**
- * Addition #1: Second-Half Stem Highlighter & Edexcel Question Trap Decoder.
- * Visually splits Edexcel question stems into [TOPIC / EVENT] vs [MUST LINK TO / ENQUIRY LENS]
- * so Year 11 pupils stop storytelling and ignoring the second half of the stem.
+ * Inline Stem Highlighter: visually splits question stems into [TOPIC / EVENT] vs [ENQUIRY LENS]
+ * with zero noisy trapWarning wall-of-text banners.
  */
 export function parseStemHighlight(questionStem, family) {
   const s = String(questionStem || '').trim();
@@ -2454,7 +2379,7 @@ export function parseStemHighlight(questionStem, family) {
     if (impMatch) {
       return {
         html: `${escapeHtml(impMatch[1])}<span class="met-stem-topic">${escapeHtml(impMatch[2])}</span> <span class="met-stem-lens">${escapeHtml(impMatch[3].trim())}${escapeHtml(impMatch[4])}</span>`,
-        trapWarning: `Second-Half Rule: Don’t just tell the story of ${impMatch[2].replace(/the\s+/i, '')} — finish every paragraph with a mini-judgement linking directly "${impMatch[3].trim()}".`,
+        trapWarning: '',
       };
     }
   }
@@ -2466,8 +2391,7 @@ export function parseStemHighlight(questionStem, family) {
   if (utilMatch) {
     return {
       html: `${escapeHtml(utilMatch[1])}<span class="met-stem-topic">${escapeHtml(utilMatch[2])}</span> <span class="met-stem-lens">${escapeHtml(utilMatch[3].trim())}${escapeHtml(utilMatch[4] || '?')}</span>`,
-      trapWarning:
-        'Enquiry Lens Rule: Judge how useful each source is FOR THIS EXACT ENQUIRY (Content + Provenance + Own Knowledge) — avoid generic reliability claims.',
+      trapWarning: '',
     };
   }
 
@@ -2481,8 +2405,7 @@ export function parseStemHighlight(questionStem, family) {
       .trim();
     return {
       html: `${escapeHtml(interpVerdictMatch[1])}<span class="met-stem-topic">${escapeHtml(interpVerdictMatch[2])}</span> <span class="met-stem-lens">${escapeHtml(interpVerdictMatch[3].trim())}${escapeHtml(interpVerdictMatch[4] || '?')}</span>${trailing ? ` <span style="opacity:0.78;font-weight:600;">${escapeHtml(trailing)}</span>` : ''}`,
-      trapWarning:
-        'Paper 3 Essay Rule: Quote & evaluate BOTH Interpretation 2 and Interpretation 1 alongside detailed own knowledge + reach a sustained verdict.',
+      trapWarning: '',
     };
   }
 
@@ -2493,8 +2416,7 @@ export function parseStemHighlight(questionStem, family) {
   if (quoteVerdictMatch) {
     return {
       html: `<span class="met-stem-topic">${escapeHtml(quoteVerdictMatch[1].trim())}</span> <span class="met-stem-lens">${escapeHtml(quoteVerdictMatch[2].trim())}</span>`,
-      trapWarning:
-        'Judgement Rule: Weigh the named factor in the quote AGAINST at least two alternative factors using clear criteria before your final verdict.',
+      trapWarning: '',
     };
   }
 
@@ -2505,8 +2427,7 @@ export function parseStemHighlight(questionStem, family) {
   if (narrMatch) {
     return {
       html: `${escapeHtml(narrMatch[1])}<span class="met-stem-topic">${escapeHtml(narrMatch[2])}</span> <span class="met-stem-lens">${escapeHtml(narrMatch[3].trim())}${escapeHtml(narrMatch[4])}</span>`,
-      trapWarning:
-        'Causal Chain Rule: Sequence 3 stages (Beginning → Catalyst → Outcome) joined by causal links ("Consequently", "This triggered") strictly inside the date range.',
+      trapWarning: '',
     };
   }
 
@@ -2520,8 +2441,7 @@ export function parseStemHighlight(questionStem, family) {
       : escapeHtml(whyMatch[4]);
     return {
       html: `${escapeHtml(whyMatch[1])}<span class="met-stem-topic">${escapeHtml(whyMatch[2])}</span>${periodSpan}`,
-      trapWarning:
-        '3-Reason PEEL Rule: Write 3 paragraphs (2 stimulus + 1 own factor; max 8/12 without a 3rd factor). No 4th conclusion needed, but end EVERY paragraph with a mini-judgement tying your evidence back to the exact question.',
+      trapWarning: '',
     };
   }
 
@@ -2531,9 +2451,8 @@ export function parseStemHighlight(questionStem, family) {
   );
   if (consMatch) {
     return {
-      html: `${escapeHtml(consMatch[1])}<span class="met-stem-topic">${escapeHtml(consMatch[2])}</span> <span class="met-stem-lens">[Focus: What happened AS A RESULT]</span>`,
-      trapWarning:
-        'Aftermath Rule: Explain what changed AFTER and BECAUSE of this event — score 0 if you only describe causes or what happened during the event itself.',
+      html: `${escapeHtml(consMatch[1])}<span class="met-stem-topic">${escapeHtml(consMatch[2])}</span>`,
+      trapWarning: '',
     };
   }
 
@@ -2544,8 +2463,7 @@ export function parseStemHighlight(questionStem, family) {
   if (compMatch) {
     return {
       html: `${escapeHtml(compMatch[1])}<span class="met-stem-topic">${escapeHtml(compMatch[2])}</span> <span class="met-stem-lens">${escapeHtml(compMatch[3].trim())}${escapeHtml(compMatch[4])}</span>`,
-      trapWarning:
-        'Both-Periods Rule: Give specific factual evidence from BOTH named eras — naming only one period caps you at 2/4.',
+      trapWarning: '',
     };
   }
 
@@ -2568,87 +2486,14 @@ export function parseStemHighlight(questionStem, family) {
 }
 
 /**
- * Addition #2: Date-Fence Guardrail Builder.
- * Detects year spans in the question or lesson and shows Year 11 pupils which canonical events
- * sit INSIDE the fence (valid marks) vs OUTSIDE the fence (0 marks if used as a main paragraph).
+ * Pure directory builder accepting already-loaded `unitData` (used by both browser loader and Node audits).
  */
-function parseYearRangeFromText(str) {
-  const s = String(str || '');
-  // Match c1250–c1500, 1964–67, 1948–1949, 1918-39
-  const rangeMatch = s.match(/\bc?\.?(\d{4})\s*[–-]\s*c?\.?(\d{2,4})\b/i);
-  if (rangeMatch) {
-    const start = parseInt(rangeMatch[1], 10);
-    let endRaw = rangeMatch[2];
-    let end = parseInt(endRaw, 10);
-    if (endRaw.length === 2) {
-      end = Math.floor(start / 100) * 100 + end;
-    }
-    if (end >= start && start >= 1000 && end <= 2030) {
-      return { label: `${rangeMatch[0].replace(/\s+/g, '')}`, start, end };
-    }
-  }
-  const singleMatch = s.match(/\b(1[2-9]\d{2}|20[0-2]\d)\b/);
-  if (singleMatch) {
-    const yr = parseInt(singleMatch[1], 10);
-    return { label: String(yr), start: yr, end: yr };
-  }
-  return null;
-}
-
-function buildQuestionDateFence(questionStem, lesson, lessonMeta, rawLessons) {
-  const stemRange = parseYearRangeFromText(questionStem);
-  const lessonRange = parseYearRangeFromText(lessonMeta?.lessonTitle || '');
-  const activeRange = stemRange || lessonRange;
-  if (!activeRange) return null;
-
-  const insideItems = [];
-  const stages = Array.isArray(lesson?.workbook_stages) ? lesson.workbook_stages : [];
-  stages.forEach((st) => {
-    const t = stripHtml(st?.title || '').trim();
-    if (t && insideItems.length < 2) insideItems.push(t);
-  });
-
-  // Find a tempting neighbouring lesson strictly outside the date range
-  let outsideExample = '';
-  for (let i = 0; i < rawLessons.length; i++) {
-    if (i === lessonMeta.lessonIndex) continue;
-    const otherTitle = String(rawLessons[i]?.title || '');
-    const otherRange = parseYearRangeFromText(otherTitle);
-    if (
-      otherRange &&
-      (otherRange.end < activeRange.start - 1 || otherRange.start > activeRange.end + 1)
-    ) {
-      const cleanOther = otherTitle.replace(/^KT\s*\d+\.\d+\s*[:–-]\s*/i, '').trim();
-      if (cleanOther) {
-        outsideExample = `${cleanOther} (${otherRange.label})`;
-        break;
-      }
-    }
-  }
-
-  if (insideItems.length === 0 && !outsideExample) return null;
-
-  return {
-    fenceLabel: activeRange.label,
-    insideText: insideItems.join(' · '),
-    outsideText: outsideExample,
-  };
-}
-
-/**
- * Hydrates and normalizes the full Key Topic & Lesson Exam Directory for a GCSE course.
- */
-export async function buildUnitExamDirectory(rawUnitId, { forceRefresh = false } = {}) {
+export function buildUnitExamDirectoryFromData(rawUnitId, unitData = {}) {
   const unitId = resolveGcseExamUnitId(rawUnitId);
-  if (!forceRefresh && directoryCache.has(unitId)) {
-    return directoryCache.get(unitId);
-  }
-
-  const unitData = (await ensureUnitLoaded(unitId)) || {};
   const courseMeta = getGcseCourseMeta(unitId);
   const paperCode = getCanonicalGcsePaperCode(unitId);
-  const rawLessons = Array.isArray(unitData.lessons) ? unitData.lessons : [];
-  const groupings = Array.isArray(unitData.groupings) ? unitData.groupings : [];
+  const rawLessons = Array.isArray(unitData?.lessons) ? unitData.lessons : [];
+  const groupings = Array.isArray(unitData?.groupings) ? unitData.groupings : [];
 
   const ktMap = new Map();
   const normalizedLessons = [];
@@ -2656,9 +2501,14 @@ export async function buildUnitExamDirectory(rawUnitId, { forceRefresh = false }
   const tariffCounts = {
     all: 0,
     '4m': 0,
+    '5m': 0,
+    '6m': 0,
     '8m': 0,
+    '10m': 0,
     '12m': 0,
+    '15m': 0,
     '16m': 0,
+    '20m': 0,
   };
 
   rawLessons.forEach((lesson, lessonIndex) => {
@@ -2687,8 +2537,6 @@ export async function buildUnitExamDirectory(rawUnitId, { forceRefresh = false }
           }))
       : [];
 
-    const lessonStages = Array.isArray(lesson?.workbook_stages) ? lesson.workbook_stages : [];
-
     const lessonQuestions = combinedRaw
       .map((rawQ, qIdx) => {
         const questionStem = cleanQuestionStem(
@@ -2715,13 +2563,21 @@ export async function buildUnitExamDirectory(rawUnitId, { forceRefresh = false }
 
         const starterSentence = rawQ?.scaffolding?.sentence_starters?.[0] || '';
 
-        const examinerTip = stripHtml(
+        const rawTip = stripHtml(
           rawQ.examiner_tip ||
             rawQ.examinerTips ||
             (Array.isArray(rawQ.tips) ? rawQ.tips.join(' ') : rawQ.tips) ||
             rawQ?.scaffolding?.guidance ||
-            defaultExaminerTipForFamily(tariffMeta.family, tariffMeta.marks),
+            '',
         );
+        const isCorruptAutoTip =
+          !rawTip ||
+          /\u2026|\.\.\.(?!\s*$)|Study\s+Source\s+[A-E]\.\s+How\s+could\s+you\s+follow\s+up|\.\s+plus\s+one\s+specific|\b(?:on|for|about)\s+\([ivx]+\)\s+/i.test(
+            rawTip,
+          );
+        const examinerTip = isCorruptAutoTip
+          ? defaultExaminerTipForFamily(tariffMeta.family, tariffMeta.marks)
+          : rawTip;
 
         const lessonQuestionNum = qIdx + 1;
         const wagollSegments = buildWagollSegments(modelHtml, vocabChips, tariffMeta.family);
@@ -2732,7 +2588,8 @@ export async function buildUnitExamDirectory(rawUnitId, { forceRefresh = false }
             : lessonMeta.cleanTitle;
 
         const stemHighlight = parseStemHighlight(questionStem, tariffMeta.family);
-        const dateFence = buildQuestionDateFence(questionStem, lesson, lessonMeta, rawLessons);
+        const paceHint = getTariffPaceHint(tariffMeta.family, tariffMeta.marks);
+        const scopePill = buildScopePill(tariffMeta.family, tariffMeta.marks, unitId, questionStem);
 
         const baseInfo = {
           id: `${unitId}_l${lessonIndex}_q${lessonQuestionNum}`,
@@ -2749,7 +2606,9 @@ export async function buildUnitExamDirectory(rawUnitId, { forceRefresh = false }
           lessonQuestionNum,
           question: questionStem,
           stemHighlight,
-          dateFence,
+          dateFence: null,
+          paceHint,
+          scopePill,
           marks: tariffMeta.marks,
           rawMarks: tariffMeta.rawMarks,
           spagMarks: tariffMeta.spagMarks,
@@ -2769,12 +2628,8 @@ export async function buildUnitExamDirectory(rawUnitId, { forceRefresh = false }
           vocabChips,
         };
 
-        const drills = {
-          peel: buildPeelDrill(plainModelText, questionStem, vocabChips, lessonStages, tariffMeta.family),
-          plan: buildPlanDrill(baseInfo, lesson, rawLessons),
-          examiner: buildExaminerDrill(rawQ, baseInfo),
-          blurt: buildBlurtDrill(baseInfo, lesson),
-        };
+        const tryIt = buildTryItConfig(baseInfo, lesson);
+        const examinerCap = buildExaminerDrill(rawQ, baseInfo);
 
         const searchHaystack = [
           questionStem,
@@ -2789,7 +2644,12 @@ export async function buildUnitExamDirectory(rawUnitId, { forceRefresh = false }
 
         return {
           ...baseInfo,
-          drills,
+          tryIt,
+          examinerCap,
+          drills: {
+            tryIt,
+            examinerCap,
+          },
           searchHaystack,
         };
       })
@@ -2832,7 +2692,7 @@ export async function buildUnitExamDirectory(rawUnitId, { forceRefresh = false }
     ktMap.get(lessonMeta.ktId).lessons.push(lessonEntry);
   });
 
-  const directory = {
+  return {
     unitId,
     courseMeta,
     paperCode,
@@ -2842,7 +2702,19 @@ export async function buildUnitExamDirectory(rawUnitId, { forceRefresh = false }
     lessons: normalizedLessons,
     allQuestions,
   };
+}
 
+/**
+ * Hydrates and normalizes the full Key Topic & Lesson Exam Directory for a GCSE course.
+ */
+export async function buildUnitExamDirectory(rawUnitId, { forceRefresh = false } = {}) {
+  const unitId = resolveGcseExamUnitId(rawUnitId);
+  if (!forceRefresh && directoryCache.has(unitId)) {
+    return directoryCache.get(unitId);
+  }
+
+  const unitData = (await ensureUnitLoaded(unitId)) || {};
+  const directory = buildUnitExamDirectoryFromData(unitId, unitData);
   directoryCache.set(unitId, directory);
   return directory;
 }

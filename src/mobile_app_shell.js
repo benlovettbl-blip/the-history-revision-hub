@@ -911,11 +911,18 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
           <div class="hh-lp-sub">${escapeHtml(lastLesson.unitTitle)}</div>
         </div>
         <div class="hh-lp-actions">
-          <button type="button" class="hh-lp-btn hh-lp-btn-subtle" onclick="window.switchView && window.switchView('interactive', '${escapeHtml(bestQuizUnit)}', false, { mode: 'blitz' })" title="Quick warm-up questions">
-            <i class="fa-solid fa-bolt" style="color: #d97706;"></i>
-            <span class="hh-blitz-lbl-std">60s Blitz</span>
-            <span class="hh-blitz-lbl-ks2">Quick Recap</span>
-          </button>
+          ${
+            isGcseCourseId(lastLesson.unitId)
+              ? `<button type="button" class="hh-lp-btn hh-lp-btn-subtle" onclick="window.hhOpenGcseGuidedRevision && window.hhOpenGcseGuidedRevision('${escapeHtml(lastLesson.unitId)}', { lessonIndex: ${Number(lastLesson.lessonIndex || 0)} })" title="Start a 10-minute guided revision on this topic">
+                  <i class="fa-solid fa-bolt" style="color: #2563eb;"></i>
+                  <span>10m Revise</span>
+                </button>`
+              : `<button type="button" class="hh-lp-btn hh-lp-btn-subtle" onclick="window.switchView && window.switchView('interactive', '${escapeHtml(bestQuizUnit)}', false, { mode: 'blitz' })" title="Quick warm-up questions">
+                  <i class="fa-solid fa-bolt" style="color: #d97706;"></i>
+                  <span class="hh-blitz-lbl-std">60s Blitz</span>
+                  <span class="hh-blitz-lbl-ks2">Quick Recap</span>
+                </button>`
+          }
           <button type="button" class="hh-lp-btn hh-lp-btn-green" onclick="window.hhResumeLastLesson && window.hhResumeLastLesson()">
             <i class="fa-solid fa-play"></i>
             <span>Resume</span>
@@ -1102,6 +1109,14 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
         </span>
       </div>
       <div class="hh-rail-drill-list" role="group" aria-label="Quick Warm-Up Drills">
+        ${
+          showExamQuickChip
+            ? `<button type="button" class="hh-rail-drill-btn" id="hh-rail-drill-revise" onclick="window.hhOpenGcseGuidedRevision && window.hhOpenGcseGuidedRevision('${escapeHtml(bestGcseUnit)}')">
+                <i class="fa-solid fa-bolt" style="color:#2563eb;"></i>
+                <span>10-Min Revision</span>
+              </button>`
+            : ''
+        }
         <button type="button" class="hh-rail-drill-btn" onclick="window.switchView && window.switchView('interactive', '${escapeHtml(bestQuizUnit)}', false, { mode: 'blitz' })">
           <i class="fa-solid fa-bolt" style="color:#f59e0b;"></i>
           <span class="hh-blitz-lbl-std">60s Blitz</span>

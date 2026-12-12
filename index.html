@@ -121,7 +121,8 @@
         display: inline;
       }
       body:not(.hh-staff-verified) .hh-hw-trigger-btn,
-      body:not(.hh-staff-verified) #btn-header-homework-studio {
+      body:not(.hh-staff-verified) #btn-header-homework-studio,
+      body:not(.hh-staff-verified) #nav-homework-studio {
         display: none !important;
       }
     </style>
@@ -280,7 +281,7 @@
         true,
       );
     </script>
-    <link rel="stylesheet" href="style.css?v=20261210b" />
+    <link rel="stylesheet" href="style.css?v=20261212p3" />
   </head>
   <body>
     <div id="page-curtain" class="page-transition-curtain" aria-hidden="true">
@@ -392,6 +393,19 @@
               <h3 class="sidebar-unit-title" id="sidebar-unit-title">Active Unit</h3>
             </div>
 
+            <button
+              type="button"
+              class="sidebar-gcse-revise-cta"
+              id="sidebar-gcse-revise-cta"
+              style="display: none"
+            >
+              <span class="sidebar-gcse-revise-cta-main">
+                <i class="fa-solid fa-bolt"></i>
+                <span>10-Min Revision</span>
+              </span>
+              <span class="sidebar-gcse-revise-cta-pill" id="sidebar-gcse-revise-pill">Guided</span>
+            </button>
+
             <div class="sidebar-unit-group-label" id="sidebar-unit-group-learn">Learn</div>
 
             <div class="nav-item" id="nav-lessons" style="display: none" aria-expanded="false">
@@ -472,21 +486,16 @@
             <div class="sidebar-section-divider"></div>
           </div>
 
-          <div
+          <button
+            type="button"
             id="sidebar-units-header"
-            style="margin-top: 10px; padding: 0 12px; margin-bottom: 4px"
+            class="sidebar-units-toggle"
+            aria-expanded="true"
+            aria-controls="sidebar-unit-links"
           >
-            <span
-              style="
-                font-size: 0.72rem;
-                text-transform: uppercase;
-                letter-spacing: 0.1em;
-                color: rgba(255, 255, 255, 0.5);
-                font-weight: 700;
-              "
-              >Units of Study</span
-            >
-          </div>
+            <span>Units of Study</span>
+            <i class="fa-solid fa-chevron-down sidebar-units-chevron" aria-hidden="true"></i>
+          </button>
           <div id="sidebar-unit-links" style="display: flex; flex-direction: column; gap: 3px">
             <!-- Units injected here -->
           </div>

@@ -156,6 +156,7 @@
 }
 
 [data-theme='desert'] .app-sidebar .sidebar-accordion-toggle:hover,
+[data-theme='desert'] .app-sidebar .sidebar-units-toggle:hover,
 [data-theme='desert'] .app-sidebar .sidebar-staff-summary:hover {
   background: rgba(96, 108, 56, 0.1) !important;
   color: #283618 !important;
@@ -171,6 +172,7 @@
 }
 
 [data-theme='coral'] .app-sidebar .sidebar-accordion-toggle:hover,
+[data-theme='coral'] .app-sidebar .sidebar-units-toggle:hover,
 [data-theme='coral'] .app-sidebar .sidebar-staff-summary:hover {
   background: rgba(190, 18, 60, 0.08) !important;
   color: #4c0519 !important;
@@ -18434,12 +18436,129 @@ dialog::backdrop {
 
 .app-sidebar .nav-item:focus-visible,
 .sidebar-accordion-toggle:focus-visible,
+.sidebar-units-toggle:focus-visible,
+.sidebar-gcse-revise-cta:focus-visible,
 .sidebar-staff-summary:focus-visible,
 .sidebar-back-to-hub-btn:focus-visible,
 .sidebar-unit-card:focus-visible {
   outline: 2px solid #38bdf8;
   outline-offset: 2px;
 }
+
+/* Phase 3: GCSE 4-Mode Sidebar (10-Min Revision + Learn / Exam Practice / Toolkit + Collapsible Switch Course) */
+.sidebar-gcse-revise-cta {
+  width: 100%;
+  appearance: none;
+  border: 1px solid rgba(96, 165, 250, 0.55);
+  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+  color: #ffffff;
+  border-radius: 10px;
+  padding: 9px 11px;
+  margin: 0 0 6px 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-family: inherit;
+  font-size: 0.86rem;
+  font-weight: 800;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.28);
+  transition: transform 0.14s ease, box-shadow 0.14s ease, filter 0.14s ease;
+}
+
+.sidebar-gcse-revise-cta:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.06);
+  box-shadow: 0 6px 16px rgba(37, 99, 235, 0.36);
+}
+
+.sidebar-gcse-revise-cta-main {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.sidebar-gcse-revise-cta-main i {
+  color: #fde047;
+  font-size: 0.88rem;
+}
+
+.sidebar-gcse-revise-cta-pill {
+  flex-shrink: 0;
+  background: rgba(15, 23, 42, 0.35);
+  color: #e0f2fe;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 999px;
+  padding: 2px 7px;
+  font-size: 0.67rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+
+.sidebar-units-toggle {
+  width: 100%;
+  appearance: none;
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+  margin-top: 8px;
+  padding: 6px 12px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  text-align: left;
+  font-family: inherit;
+  transition: background-color 0.15s ease;
+}
+
+.sidebar-units-toggle > span {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: rgba(255, 255, 255, 0.5);
+  font-weight: 800;
+}
+
+.sidebar-units-toggle:hover {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.sidebar-units-chevron {
+  font-size: 0.66rem;
+  color: rgba(255, 255, 255, 0.5);
+  transition: transform 0.2s ease;
+  flex-shrink: 0;
+}
+
+.sidebar-units-toggle[aria-expanded='true'] .sidebar-units-chevron {
+  transform: rotate(180deg);
+}
+
+/* Scope GCSE 4-mode clustering cleanly via flex order (KS2 & KS3 untouched) */
+#sidebar-unit-workspace.is-gcse-workspace #unit-nav-back { order: 1; }
+#sidebar-unit-workspace.is-gcse-workspace #sidebar-unit-card { order: 2; }
+#sidebar-unit-workspace.is-gcse-workspace #sidebar-safeguard-badge { order: 3; }
+#sidebar-unit-workspace.is-gcse-workspace #sidebar-gcse-revise-cta { order: 4; }
+#sidebar-unit-workspace.is-gcse-workspace #sidebar-unit-group-learn { order: 10; }
+#sidebar-unit-workspace.is-gcse-workspace #nav-lessons { order: 11; }
+#sidebar-unit-workspace.is-gcse-workspace #sidebar-lessons-tree { order: 12; }
+#sidebar-unit-workspace.is-gcse-workspace #nav-unit-infographics { order: 13; }
+#sidebar-unit-workspace.is-gcse-workspace #nav-individuals { order: 14; }
+#sidebar-unit-workspace.is-gcse-workspace #nav-timeline { order: 15; }
+#sidebar-unit-workspace.is-gcse-workspace #nav-mindmap { order: 16; }
+#sidebar-unit-workspace.is-gcse-workspace #sidebar-unit-group-revise { order: 20; }
+#sidebar-unit-workspace.is-gcse-workspace #nav-mock-exams { order: 21; }
+#sidebar-unit-workspace.is-gcse-workspace #sidebar-unit-group-play { order: 30; }
+#sidebar-unit-workspace.is-gcse-workspace #nav-interactive { order: 31; }
+#sidebar-unit-workspace.is-gcse-workspace #nav-arcade { order: 32; }
+#sidebar-unit-workspace.is-gcse-workspace #nav-unit-research-labs { order: 33; }
+#sidebar-unit-workspace.is-gcse-workspace #nav-unit-museum { order: 34; }
+#sidebar-unit-workspace.is-gcse-workspace #sidebar-unit-group-explore { display: none !important; }
+#sidebar-unit-workspace.is-gcse-workspace .sidebar-section-divider { order: 40; }
 
 @supports (position-area: block-end) {
   .header-native-popover[popover] {

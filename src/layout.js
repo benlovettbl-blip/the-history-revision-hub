@@ -35,10 +35,16 @@ export function refreshSidebarUnits() {
       return;
     }
 
+    const unitWs = document.getElementById('sidebar-unit-workspace');
+    const keepCollapsed =
+      Boolean(unitWs && unitWs.style.display !== 'none') &&
+      Boolean(sidebarUnitsHeader && sidebarUnitsHeader.getAttribute('aria-expanded') === 'false');
+
     if (sidebarUnitsHeader) {
-      sidebarUnitsHeader.style.display = 'block';
+      sidebarUnitsHeader.style.display = 'flex';
+      sidebarUnitsHeader.setAttribute('aria-expanded', keepCollapsed ? 'false' : 'true');
     }
-    sidebarUnitsContainer.style.display = 'flex';
+    sidebarUnitsContainer.style.display = keepCollapsed ? 'none' : 'flex';
 
     const units = getUnits();
     const getOrderedUnits = (orderArray) => {
@@ -84,9 +90,12 @@ export function refreshSidebarUnits() {
       });
     };
 
+    const keepCollapsedTitle =
+      Boolean(document.getElementById('sidebar-unit-workspace')?.style.display !== 'none') &&
+      Boolean(sidebarUnitsHeader && sidebarUnitsHeader.getAttribute('aria-expanded') === 'false');
     if (sidebarUnitsHeader) {
       const titleSpan = sidebarUnitsHeader.querySelector('span');
-      if (titleSpan) titleSpan.textContent = 'Units of Study';
+      if (titleSpan) titleSpan.textContent = keepCollapsedTitle ? 'Switch Course' : 'Units of Study';
     }
 
     const ks3Units = getOrderedUnits([
@@ -219,6 +228,22 @@ export function bindEvents() {
     });
   }
 
+  // Bind Collapsible Lower Sidebar Units Directory Toggle
+  const unitsHeaderToggle = document.getElementById('sidebar-units-header');
+  if (unitsHeaderToggle && !unitsHeaderToggle.dataset.unitsToggleBound) {
+    unitsHeaderToggle.dataset.unitsToggleBound = '1';
+    unitsHeaderToggle.addEventListener('click', () => {
+      const linksEl = document.getElementById('sidebar-unit-links');
+      if (!linksEl) return;
+      const isCurrentlyOpen =
+        unitsHeaderToggle.getAttribute('aria-expanded') === 'true' &&
+        linksEl.style.display !== 'none';
+      const nextOpen = !isCurrentlyOpen;
+      linksEl.style.display = nextOpen ? 'flex' : 'none';
+      unitsHeaderToggle.setAttribute('aria-expanded', nextOpen ? 'true' : 'false');
+    });
+  }
+
   // Bind Sidebar navigation items
   const navDashboard = document.getElementById('nav-dashboard');
   if (navDashboard) {
@@ -333,12 +358,13 @@ export function bindEvents() {
     const lblEl = document.getElementById('display-access-label');
     const isSen = document.body.classList.contains('sen-mode');
     const isTyping = document.body.classList.contains('hh-laptop-mode-active');
+    const isGuest = document.body.classList.contains('hh-guest-mode-active');
     const hasOverlay =
       document.body.classList.contains('overlay-blue') ||
       document.body.classList.contains('overlay-yellow') ||
       document.body.classList.contains('overlay-green') ||
       document.body.classList.contains('overlay-rose');
-    const anyActive = isSen || isTyping || hasOverlay;
+    const anyActive = isSen || isTyping || isGuest || hasOverlay;
     if (triggerBtn) triggerBtn.classList.toggle('is-has-active', anyActive);
     if (dotEl) dotEl.style.display = anyActive ? 'inline-block' : 'none';
     if (lblEl) {

@@ -262,6 +262,13 @@ export function renderConsolidateStationHTML(lesson) {
     !isKs2ActiveContext(unitId, activeUnit) &&
     isVivaEnabledForSchool() &&
     activeUnit?.type !== 'trip';
+  const isGcseLesson = Boolean(
+    !isKs2ActiveContext(unitId, activeUnit) &&
+      activeUnit?.type !== 'trip' &&
+      (String(unitId).startsWith('aqa_') ||
+        String(unitId).startsWith('ocr_') ||
+        (Array.isArray(activeUnit?.mock_exams) && activeUnit.mock_exams.length > 0)),
+  );
 
   let savedScoreBadge = '';
   try {
@@ -337,6 +344,16 @@ export function renderConsolidateStationHTML(lesson) {
           <button type="button" onclick="window.launchUnitArcade && window.launchUnitArcade('${unitId}', ${currentIdx}, 'lobby')" style="padding: 7px 12px; border-radius: 8px; border: 1.5px solid #475569; background: #1e293b; color: #f8fafc; font-size: 0.8rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">
             <i class="fa-solid fa-gamepad" style="color:#38bdf8;"></i> Games Hub
           </button>
+
+          ${
+            isGcseLesson
+              ? `
+            <button type="button" onclick="window.hhOpenGcseGuidedRevision && window.hhOpenGcseGuidedRevision('${unitId}', { lessonIndex: ${currentIdx} })" style="padding: 7px 12px; border-radius: 8px; border: 1.5px solid #60a5fa; background: #1d4ed8; color: #ffffff; font-size: 0.8rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">
+              <i class="fa-solid fa-bolt" style="color:#fde047;"></i> 10m Revise Topic
+            </button>
+          `
+              : ''
+          }
 
           ${
             showVivaBtn
