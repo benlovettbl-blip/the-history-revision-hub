@@ -774,7 +774,7 @@
           ],
           "answer": "Lord Kitchener",
           "a": "Lord Kitchener",
-          "explanation": "Lord Kitchener was appointed Secretary of State for War on 5 August 1914 and immediately launched a massive recruitment campaign."
+          "explanation": "Lord Kitchener was appointed Secretary of State for War on 5 August 1914 and immediately launched a massive recruitment campaign that drew over two million volunteers—reaching 2.4 million men before conscription began in 1916."
         },
         {
           "stage": 1,
@@ -1714,7 +1714,7 @@
             "stage": 1,
             "question": "Who was appointed British Secretary of State for War on 5 August 1914?",
             "answer": "Lord Kitchener",
-            "explanation": "Lord Kitchener was appointed Secretary of State for War on 5 August 1914 and immediately launched a massive recruitment campaign."
+            "explanation": "Lord Kitchener was appointed Secretary of State for War on 5 August 1914 and immediately launched a massive recruitment campaign that drew over two million volunteers—reaching 2.4 million men before conscription began in 1916."
           },
           {
             "stage": 1,
@@ -5529,7 +5529,7 @@
           ],
           "answer": "With millions of men overseas, nearly one million women kept heavy artillery supplied",
           "a": "With millions of men overseas, nearly one million women kept heavy artillery supplied",
-          "explanation": "Despite chemical poisoning and lethal explosions, women munitions workers produced the vast majority of Britain's shells while men served at the front."
+          "explanation": "Despite chemical poisoning and lethal explosions, women munitions workers produced the vast majority of Britain's shells while men served at the front, helping pave the way for the February 1918 Representation of the People Act that enfranchised 8.4 million women aged thirty and over."
         },
         {
           "stage": 4,
@@ -6456,7 +6456,7 @@
             "tier": "schema",
             "question": "Why did women filling artillery shells become vital to Britain’s war effort despite deadly workplace risks?",
             "answer": "With millions of men overseas, nearly one million women kept heavy artillery supplied",
-            "explanation": "Despite chemical poisoning and lethal explosions, women munitions workers produced the vast majority of Britain's shells while men served at the front."
+            "explanation": "Despite chemical poisoning and lethal explosions, women munitions workers produced the vast majority of Britain's shells while men served at the front, helping pave the way for the February 1918 Representation of the People Act that enfranchised 8.4 million women aged thirty and over."
           }
         ]
       },
